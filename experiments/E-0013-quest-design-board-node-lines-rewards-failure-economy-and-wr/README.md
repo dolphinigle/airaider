@@ -28,6 +28,24 @@ What would change our minds: star budgets that leave quest odds flat across star
 
 Claude showed three voices on one quest: A tavern posting (blunt prose), B arcade callouts, C grim narrator one-liners. Designer: "your tone is incorrect by far"; "arcade callouts is closest"; "A and C are terrible". The target is E-0001 run 1 ("Suddenly a bear appears!", "Arrows from the treeline! An ambush!"); in-quest lines read like "A bear appears! (combat begins)" and "You need to cross a broken bridge! <engineering check>", and images carry the rest. Claude's reading: one plain line per moment saying what is there or what happened; exclamations fine; no metaphor, mood words or wordplay (B's "swallows half the chapel" was too cute); the engine prints the tag. Rounds after that: designer "you used ! too much?" (then: "!" only when something jumps out); "\"The priests wants them stoppped\" is worse than the erarlier, STop them! though. i think combination is good." Working rules (third sample, awaiting the read): card hook = the situation + a short order with "!" ("Make them stop!"); node lines get "!" only when something jumps out, else a plain sentence; results are plain sentences of what the merc did. **Designer: "yup those are excellent."** Then: "since we dont have images in v4, can you add icons or ascii images or somethign": Claude proposed emoji (engine icons per node type, check skill, family and effect; the AI picks one scene emoji per line; the image prompt is still written and stored), awaiting the read.
 
+
+### B: who picks the route's content (designer: "engine pick things first then ai tell story" or AI picks, or a combination)
+
+`exp/b-writer/`: `deal.mjs` (inputs + prompts per arm), `run.mjs` (gpt-5-mini, the v3 game model, reasoning low, JSON mode; ~70k tokens a run), `render.mjs` (player view). Card call once per quest, then one run call per arm on the same card. Arms: **E** engine picks check skills and foes, the AI writes; **A** the AI picks each check's skill (from all 24 checkable skills) and each fight's foes (engine count), then writes; **C** the engine offers 3 shuffled skills per check, the AI picks one. Variety seeds: v3's single-word atom pools (`keywords-v3.json`, from v3-final `src/ai/keywords.ts`: 1 quality + 1 thing/person/occasion per quest; v3's bond/tie axes left out as story-ish).
+
+- **Round 1, a keyword per check node** (12 quests, `samples/b-arms-pernode.txt`): obstacles came from the node word, not the premise (a cow at a cult well, timber at the docks); engine skills met them awkwardly (Lightning Magic "zaps the cupboard"). Designer: "for word you probably want to make it QUEST WIDE not per ecnounter … otherwise it will cause storywriting inconsistenty issues?" Agreed: keywords are quest-wide only.
+- **Round 2, quest-wide keywords** (16 quests × 3 arms, 24 checks each, `samples/b-arms-questwide.txt`):
+
+| arm | distinct skills in 24 checks | top skill |
+|---|---|---|
+| E engine picks | 15 | Survival, Fire Magic 3 each |
+| A AI picks | **8** | **Perception 9** (no Cooking, Smithing, Doctor; 1 magic) |
+| C pick 1 of 3 | 13 | 3 each |
+
+  With the premise as the only seed, the AI invents an obstacle for any dealt skill and it reads fine (a sealed hatch → Fire Magic melts the lock; green sigils → Holy Magic). Left to pick, it collapses onto Perception and Thievery, so most check skills would never appear and the preview stops being a squad puzzle (D-0059). Foes stay engine-built anyway (D-0119, D-0120); with engine counts the AI obeyed 36/36, and E's lines name engine foes naturally. One misfit left in E: a skill that fits no place (Streetwise in a crypt was written as a search). Fix: the engine draws a check's skill weighted by the place (Streetwise in towns and harbors, Animal Companion on farms), not by the AI.
+- Round 1 also showed C's position bias: 11 of 18 picks were the first option (shuffled in round 2).
+- **Tone gaps seen in every arm, for the designer's read:** lines run long and stack clauses ("A hulking Brute barrels through the gate, a Lookout cranes his neck and a Cutthroat slips from shadow!"); pass/fail lines restate the engine's effect ("making the next fight harder", "gains stress"); titles paste the keywords ("Wronged Fern Orchard", "Faded Peace Road"); some similes ("eyes like wet coins"). Engine bug: plural "Crossbowmans".
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
