@@ -13,11 +13,25 @@ How a quest plays out: fights and coin-flip skill checks, told in quick simple l
 - Quests have a **level**, which feeds the XP rules (D-0012).
 - Big coin pools are fine: coins flip together or in batches.
 
-## Text
+## Text (D-0123)
 
-- The world is **dark fantasy**; the tone is **light and fast**: short punchy lines, one beat each (D-0006).
-- Each test gets one simple line announcing it ("Bandits on the road!") and one for the result ("Atlas took a cut!"). The **engine** states the mechanical effect ("Atlas is WOUNDED"), never the prose (D-0007).
-- The AI writes only this small text; the fun is in the mechanics (D-0004).
+- The world is **dark fantasy**; the tone is **light and fast** (D-0006). The voice is **arcade callouts**, as in E-0001 run 1 ("Suddenly a bear appears!").
+- **Card hook:** the situation plus a short order with "!" ("The chapel bells ring every night. Make them stop!").
+- **Node lines:** one line per moment saying what is there; "!" only when something jumps out, otherwise a plain sentence. **Results:** a plain sentence of what the merc did.
+- The **engine** prints every tag and number ("combat begins", the check, gold, HP), never the prose (D-0007).
+- **v4 images are emoji:** fixed engine icons per node type, check skill, foe family and effect; the AI picks one scene emoji per line and writes a stored image prompt for later.
+
+Sample (designer-approved):
+```
+🏚 QUEST  The Drowned Chapel         Lv 4 ★★★ · 👤👤👤 · 💀 Undead · ⏳ 2 weeks
+  The chapel bells ring every night. Make them stop!
+  ⚔ ─ 🏊 ─ ⚔ ─ ❓ ─ 🏰
+💀 Skeletons rise from the water!                      ⚔ combat begins
+🌊 The nave is flooded. Someone has to swim across.    🏊 ATHLETICS
+     ✔ Brann swims across and ties off a rope.         💰 +30
+     ✘ Brann sinks and comes up coughing.              ❤ Brann −10%
+🏁 QUEST COMPLETE. The bells go quiet.                 💰 +180
+```
 
 ## Fights
 
