@@ -41,6 +41,18 @@ E-0012 sim, decided default rules, heuristic player, 15% breather, n=1000 per ce
 - **Retreat rule** (retreat if anyone is down or mean HP < 35%) turns a quarter to a third of wipes into retreats, −2 to −6 win points.
 - **1–2 levels under** costs 5–23 and 18–56 points; the rollout player gains +10 (3★) to +20 (5★) on boss quests, so skill matters most there.
 
+
+### C: the gold economy (`exp/c-economy.md`, `exp/c-economy.mjs`)
+
+Week-loop sim on A's outcome tables: 3-quest board, reserve, expiry, injuries, stress, rest/treat/calm, designer XP curve, recruit gacha; 40 weeks × 2000 runs; sensible, greedy and cautious players. Prices in quest pays P(L) = 100 × (1 + 0.25(L−1)) (an on-level 3★ 4-merc win).
+- **Recommended: treat an injury 0.12 P, calm 50 stress 0.10 P, recruit 3 P.** Fixing a 4-merc wipe costs 0.88 P (about 1.4 weeks of income at week 20) plus the lost pay. Fresh seeds hold within 1 point.
+- **Higher heal prices don't drain more gold:** the player takes less risk instead; healing + calming stay at 20–25% of income. The recruit price is the one cost the player can't dodge, so it sets the surplus (38% sensible, 23% greedy, 34% cautious at r = 3).
+- **Risk is priced:** greedy earns less (96 vs 105 a week), heals twice as much, 6 breakdowns per 10 weeks vs 1. Spirals need greed and dear healing (sensible ≤ 0.5% everywhere; greedy passes 5% from t 0.18).
+- **Gold piles up once the roster is full (~week 25):** bank 415 / 500 / 1767 at weeks 10 / 20 / 40. The forge and buildings must arrive as mid-game sinks or a wipe stops hurting.
+- **5★ is always the best bet** at pay ×1.7: a healthy squad's EV rises with stars. ×1.5 would level it with 4★ (not run).
+- **Reserve is lightly used** (used 25%, expires unused 31%): a fresh board of 3 usually beats last week's leftover, so time pressure is mild.
+- Placeholders that matter: stress per quest (×2 stress → surplus 24%, greedy spiral 5%), the above-level bonus.
+
 ### B: who picks the route's content (designer: "engine pick things first then ai tell story" or AI picks, or a combination)
 
 `exp/b-writer/`: `deal.mjs` (inputs + prompts per arm), `run.mjs` (gpt-5-mini, the v3 game model, reasoning low, JSON mode; ~70k tokens a run), `render.mjs` (player view). Card call once per quest, then one run call per arm on the same card. Arms: **E** engine picks check skills and foes, the AI writes; **A** the AI picks each check's skill (from all 24 checkable skills) and each fight's foes (engine count), then writes; **C** the engine offers 3 shuffled skills per check, the AI picks one. Variety seeds: v3's single-word atom pools (`keywords-v3.json`, from v3-final `src/ai/keywords.ts`: 1 quality + 1 thing/person/occasion per quest; v3's bond/tie axes left out as story-ish).
