@@ -131,4 +131,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0122](D-0122-quest-board-three-quests-a-week-with-level-stars-and-expiry-.md) | "Quest board: three quests a week with level, stars and expiry; reserve one; losing injures; mercs quest, rest or heal each week" | accepted | designer | 2026-10-24 |
 | [D-0123](D-0123-quest-text-arcade-callouts-in-the-run-1-voice-emoji-as-the-v.md) | "Quest text: arcade callouts in the run-1 voice, emoji as the v4 images" | accepted | designer | 2026-10-24 |
 | [D-0124](D-0124-v4-game-ai-model-gpt-6-luna-for-every-call.md) | "v4 game AI model: GPT-6 Luna for every call" | accepted | designer | 2026-10-24 |
+| [D-0125](D-0125-retreat-is-injury-free-resting-is-free-and-relieves-only-a-l.md) | "Retreat is injury-free; resting is free and relieves only a little stress" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
