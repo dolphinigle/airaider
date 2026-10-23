@@ -36,6 +36,7 @@ logs/
 
 # Records (D-0001): bulk experiment output stays local; the record itself is committed
 experiments/*/raw/
+experiments/*/exp/*/raw/
 # v3 storyteller lab history: local only (designer rule)
 docs/archive/v3/STORY_QUALITY.md
 .claude/worktrees/
