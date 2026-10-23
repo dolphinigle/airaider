@@ -18,6 +18,8 @@ Designer's key points: (1) enemies have stars; (2) bosses: a super version of re
 
 What would change our minds: if the sim shows a design choice makes skill (smart vs naive play), team design or level barely matter, or produces spikes no play could answer, it goes.
 
+**Focus (designer, 2026-10-23): "dont forget to FOCUS on the enemy DESIGN principles not specifically on what the enemies are."** The deliverable is the system: how a foe is built, scaled by level, starred, modded, made a boss, and how it behaves, plus the rules that keep fights fair. Concrete foes appear only as examples and sim test data, never as a bestiary.
+
 ## Plan (flexible: later steps depend on what the sims show)
 
 1. **Goals and research.** Darkest Dungeon enemy design (roles, ranks, kits, stress attacks, numbers by level, bosses, enemy AI, what players call unfair); Path of Exile monster rarity and mods; elites and bosses elsewhere (Slay the Spire intents, Battle Brothers champions). Turn them into goals and measurable targets.
