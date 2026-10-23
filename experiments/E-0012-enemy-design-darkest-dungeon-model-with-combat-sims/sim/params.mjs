@@ -1,0 +1,99 @@
+// E-0012 sim: EVERY tunable number, one object. Placeholders until the balance pass; change here, never inline.
+// A fight takes its own copy (newFight(..., { params })), so batteries can sweep any key: withParams({ landRule: 'chance' }).
+export const P = {
+  // --- coins and damage (D-0069, D-0081, D-0092)
+  hit: 1.0,                 // standard hit per head: an ability at 100% power deals P.hit per head (a Lv 1 merc flips ~11 coins → ~5.5)
+  headsBase: 0.5,           // heads chance of a coin at LUK 10
+  lukPerPoint: 0.005,       // LUK: +0.5% heads chance per point above 10 (−0.5% below; D-0081: 55% at 20)
+  headsClamp: [0.05, 0.95], // heads chance never leaves this range (Blessed/Blinded/LUK)
+  strIncPerPoint: 0.01,     // STR: 1% increased damage per point above 10 (designer)
+  mercCrit: 0.05,           // merc crit chance per flip: every coin turns heads (D-0092)
+  foeCrit: 0.05,            // foe default crit chance per attack
+  foeCritMult: 1.5,         // foe crit = 1.5× damage (D-0092)
+  minHit: 1,                // a hit whose raw damage is above 0 deals at least this
+  // --- HP
+  mercHpBase: 30,           // merc max HP at CON 10 (mercs.md placeholder)
+  mercHpPerCon: 3,          // ± max HP per CON point from 10
+  // --- speed and rounds (D-0041)
+  secondActionGap: 3,       // a foe with actions 2 acts again at speed − this
+  roundCap: 20,             // fight stops here: result 'cap' (a loss)
+  // --- status landing (D-0069: separate skill flip, threshold working 2)
+  landRule: 'skillFlip',    // merc→foe: 'skillFlip' | 'attackHeads' | 'chance'
+  landHeads: 2,             // skillFlip: skill-level coins, land on heads ≥ this (skill Lv 1 can NEVER land)
+  resistAfterFlip: true,    // skillFlip: after the flip, the foe's resist still rolls (resist = chance to shrug off)
+  statusBaseChance: 1.0,    // 'chance' rule: land chance = this − foe resist
+  foeLandRule: 'fixed',     // foe→merc: 'fixed' (chance) | 'mercSaves' (merc flips CON coins)
+  foeStatusChance: 0.6,     // default foe→merc landing chance when a spec gives none (DD style)
+  saveFrac: 0.6,            // mercSaves: saves on heads ≥ this share of CON coins (CON 10: need 6 → ~38% save)
+  // --- status numbers (count n = rounds/hits/attacks/flips/actions/charges/turns as statuses.mjs says)
+  st: {
+    Bleed: { n: 3 }, Poison: { n: 3 }, Burn: { n: 3 },   // DoT pot: merc-applied = dotShare × expected hit; foe = fixed in data
+    Shocked: { pot: 0.3, n: 1 },     // next hit takes 30% more
+    Chilled: { pot: 2, less: 0.1, n: 2 }, // speed −2 and deals 10% less (Claude's pick)
+    Stun: { n: 1 },                  // loses next turn
+    Mark: { pot: 0.3, n: 2 },        // takes 30% more
+    Sundered: { pot: 0.25, n: 2 },   // Physical defense −25 points
+    Exposed: { pot: 0.2, n: 2 },     // takes 20% more
+    Weakened: { pot: 0.25, n: 2 },   // deals 25% less
+    Slowed: { pot: 3, n: 2 },        // speed −3
+    Blinded: { pot: 0.15, n: 2 },    // merc: −15% heads chance per flip; foe: attacks deal foeBlind less
+    Blessed: { pot: 0.15, n: 1 },    // merc: +15% heads chance per flip; foe: attacks deal foeBlind more
+    Staggered: { pot: 0.2, n: 1 },   // acts last, takes 20% more
+    Haste: { pot: 3, n: 2 },         // speed +3
+    Emboldened: { pot: 0.25, n: 1 }, // next attack deals 25% more
+    Riposte: { pot: 0.6, n: 1 },     // merc: flips stored coins × 60% power; foe: pot is fixed damage
+    Regen: { n: 3 },                 // pot: merc = regenShare × expected heads; foe = fixed
+    Braced: { pot: 0.25, n: 2 },     // takes 25% less
+    Taunting: { n: 2 }, Guarded: { n: 2 }, Guarding: { n: 2 },
+    Raging: { pot: 0.4, n: 2 },      // deals 40% more
+    Keen: { pot: 0.25, n: 1 },       // +25% crit chance on the next attack (pot 1 = certain crit)
+    Empowered: { pot: 0.6, n: 1 },   // next action 60% more power
+    Grappled: { n: 2 },
+    Hidden: { pot: 0, n: 3 },        // pot = attacks it survives (Lasting Hide 1)
+    Leech: { pot: 0.15, n: 3 },      // heals 15% of damage dealt
+    Steeled: { n: 3 },               // gains no stress
+    StunResist: { n: 2 },            // set by stunResistRounds
+    Frostguard: { n: 3 },            // foes that damage you are Chilled
+    Vengeful: { n: 1 },              // until your next turn: each hit taken adds an Emboldened attack
+    Lingering: { n: 1 }, Echo: { n: 1 },  // next action: statuses +1 count / fires twice
+  },
+  strength: { light: 0.6, strong: 1.6 }, // 'light X' / 'strong X' multiply potency
+  dotShare: 0.15,           // merc DoT per round = 15% of the applying ability's expected 100% hit (3 rounds ≈ 45%)
+  regenShare: 0.15,         // merc Regen per round, same base
+  dotIgnoresDefense: true,  // DoTs skip % defense (DD: bleed/blight ignore PROT)
+  dotHitsShield: false,     // DoTs go straight to HP
+  foeBlind: 0.25,           // Blinded foe deals 25% less; Blessed foe 25% more (foes don't flip)
+  stunResist: 0.5,          // after a stun: +50% stun resist (merc: −50 points of land chance)
+  stunResistRounds: 2,      // ... for this many rounds (chain stuns can't lock)
+  guardAoE: false,          // guard also takes area hits meant for the ward
+  // --- merc ability costs and small numbers (abilities.mjs reads these when it builds the abilities)
+  darkStress: { minimal: 1, low: 3, mid: 6, high: 10 }, // Dark's stress price words (D-0072)
+  stressLittle: 5,          // 'loses a little stress' (D-0062: in-fight stress relief is rare and weak)
+  modMore: 0.1,             // each pre-rolled ability mod = 10% more power/heal/shield (CRUDE stand-in until mods are designed)
+  // --- 0 HP
+  deathsDoor: true,         // mercs at 0 HP stay in (DD); false = downed at once
+  ddSurvive: 0.5,           // chance to survive each HP-damaging hit or tick at Death's Door
+  ddStress: 10,             // stress on entering Death's Door
+  // --- stress (D-0042, D-0079)
+  stressCritTaken: 10,      // a merc takes a foe crit
+  stressAllyDowned: 15,     // each other merc when one is downed
+  resolveChance: 0.25,      // at 100: Resolved (placeholder roll; D-0079 open)
+  resolvedMore: 0.2,        // Resolved deals 20% more
+  breakdownRandom: 0.3,     // Breakdown: this share of turns acts at random
+  breakdownAllyStress: 10,  // breaking down stresses each other merc
+  // --- quest runner
+  riseHp: 0.25,             // downed mercs rise after a won fight at this share of max HP, injured
+  restHeal: 0,              // share of max HP healed between fights (0 = none)
+  ddClearsAfterFight: true, // a merc left at 0 HP leaves Death's Door at 1 HP after a won fight
+  // --- foe AI
+  foeHealAt: 0.6,           // 'allyHurt' condition: an ally under this HP share
+  foeRule: 'random',        // default target rule when an ability names none
+  // --- player proxies
+  healAt: 0.4,              // heuristic heals allies under this HP share first
+  rolloutK: 8,              // rollouts per candidate action
+  rolloutTopN: 5,           // candidates kept (best heuristic scores) before rollouts
+  rolloutDepth: 20,         // rounds simulated ahead per rollout (20 = to the end), then the position is scored
+  rolloutZ: 2.0,            // switch from the heuristic's pick only when the paired gain / its standard error beats this
+};
+
+export const withParams = (over = {}) => ({ ...P, ...over, st: { ...P.st, ...(over.st || {}) } });
