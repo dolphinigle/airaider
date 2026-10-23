@@ -50,7 +50,9 @@ Deliverable: the Artifact of suggestions, https://claude.ai/artifact/53rXcVnWr45
 
 ## Verdict
 
-Pending the designer's rulings R1-R12 (in the Artifact).
+**Designer, 2026-10-23, after the Artifact:** "for your math things does that check out from darkest dungeon design/guides for example? for ai composed foes can you make the engine picks the threat budget, the ai just picks the flavors (eg fire xxx, the "numbers" are not left to the ai, engine decides it?). for all the decisions pls just decide yourself. but rmb: darkest dungeon combat works and we want to model after it if you are unsure. can just model after it." Then: "youre also missing "encounter design", i.e., do we want fix set of monsters? how do ai pick the monsters to put on an encounter? will it always full or can sometimes only 3? etc"
+
+So Claude decides R1-R12 (DD as the tiebreaker) and records them as decisions. **Round 3** (running): DD math check and encounter-design research (`research/dd-encounters-and-math.md`); the decided rules built in; Q1 current vs DD-aligned math; Q2 encounter design (pack sizes, fixed bestiary vs generated vs mash, how monsters are picked, pacing); Q3 bosses v3 and persistent foe synergy; Q4 skin lab v2 (fixed bestiary vs engine kit + AI names vs engine numbers + AI flavors). Each is adversarially verified.
 
 ## Next
 
