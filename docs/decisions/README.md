@@ -128,4 +128,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0119](D-0119-encounters-a-fixed-core-roster-per-family-the-engine-builds-.md) | "Encounters: a fixed core roster per family, the engine builds every pack, pack size varies by context" | accepted | claude | 2026-10-24 |
 | [D-0120](D-0120-the-engine-owns-every-foe-number-the-ai-picks-flavors-from-e.md) | The engine owns every foe number; the AI picks flavors from equal-price menus and names the foe | accepted | claude | 2026-10-24 |
 | [D-0121](D-0121-merc-combat-tweaks-support-rides-the-merc-s-own-attack-heals.md) | "Merc combat tweaks: support rides the merc's own attack, heals x0.8 with no cooldown, a 15% breather between fights" | accepted | claude | 2026-10-24 |
+| [D-0122](D-0122-quest-board-three-quests-a-week-with-level-stars-and-expiry-.md) | "Quest board: three quests a week with level, stars and expiry; reserve one; losing injures; mercs quest, rest or heal each week" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

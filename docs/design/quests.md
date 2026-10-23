@@ -36,3 +36,12 @@ How a quest plays out: fights and coin-flip skill checks, told in quick simple l
 ## Nodes (D-0057)
 
 A quest is a **straight line of nodes**, no forks. Each node is a **combat** or a **skill check** ("found a treasure box!"). The line is **fixed** and the **quest preview shows it** (D-0059): `COMBAT – SURVIVAL – COMBAT – ??? – BOSS`. A check node names the skill it tests (any skill, battle or check, D-0058). **Some nodes are hidden** until reached. Working shape: a pass gives loot, a buff or knowledge for the next fight; a fail costs stress, HP, or makes the next fight harder.
+
+## The board (D-0122)
+
+- **3 random quests a week**; the player takes one. Each has a **level, stars and an expiry**.
+- **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at the end of the week if not picked; the reserved one expires only when its own expiry is due. Reserve and expiry are **the main time pressure**.
+- **Losing injures the goers.** An injury is a trait (many kinds); the infirmary heals it.
+- **A merc's week** (Darkest Dungeon): go on the quest, rest, or get healed. Losing costs gold through healing and stress relief.
+- **Rewards:** mainly gold, rarely materials (for the forge). No relics or captives in v4.
+- **Text:** the engine holds the numbers, the AI writes light, action-focused flavor (D-0120). Images are placeholders for now (AI-generated later).
