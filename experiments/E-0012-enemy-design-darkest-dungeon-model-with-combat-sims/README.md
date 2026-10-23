@@ -54,6 +54,8 @@ Deliverable: the Artifact of suggestions, https://claude.ai/artifact/53rXcVnWr45
 
 So Claude decides R1-R12 (DD as the tiebreaker) and records them as decisions. **Round 3** (running): DD math check and encounter-design research (`research/dd-encounters-and-math.md`); the decided rules built in; Q1 current vs DD-aligned math; Q2 encounter design (pack sizes, fixed bestiary vs generated vs mash, how monsters are picked, pacing); Q3 bosses v3 and persistent foe synergy; Q4 skin lab v2 (fixed bestiary vs engine kit + AI names vs engine numbers + AI flavors). Each is adversarially verified.
 
+**Designer, 2026-10-24, on Q2's quest odds above the 80% band:** "quests come out as 82-88% wins" is fine. So the quest-win band's upper edge is lifted to about 88% for the encounter structure (3-5 small fights + room fight + boss); quest odds of 82-88% no longer count as a miss.
+
 ## Next
 
 - **Playtest the encounters by playing them** (designer, 2026-10-23: "for encounters do "playtest" them ofc, and see if it hits the mark"): a hand-played text fight (`sim/play.mjs`: pick ability and target per merc turn), played by Claude and by fresh agents through regular packs, elites and bosses from the round-3 design. Judge against the mark: DD feel, hard but winnable, readable foes, decisions matter, nothing bullshit.
