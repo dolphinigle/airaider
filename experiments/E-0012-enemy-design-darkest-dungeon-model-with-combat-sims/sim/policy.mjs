@@ -111,7 +111,7 @@ export function score(f, u, a, c = context(f, u)) {
   if (isAtk(ab)) ids.forEach((t, i) => {
     if (t.side === u.side) return; const E1 = E.expectedDamage(f, u, ab, t, a.ts.shares?.[i] ?? 1), h = ehp(t), eff = Math.min(E1, h), w = 0.5 + 0.5 * c.threat(t) / c.avgThreat;
     v += eff * w * (1 + 0.4 * (1 - t.hp / t.maxHp));
-    if (E1 >= h * 0.95 || (sp.executeBelow && (t.hp - E1) / t.maxHp < sp.executeBelow)) v += 4 + c.threat(t) * 2;
+    if (!t.corpse && (E1 >= h * 0.95 || (sp.executeBelow && (t.hp - E1) / t.maxHp < sp.executeBelow))) v += 4 + c.threat(t) * 2;   // clearing a corpse is no kill
   });
   if (ab.heal) for (const t of ids) { const miss = t.maxHp - t.hp, amt = Math.min(miss, u.merc ? E.expHeads(f, u, u.coins[ab.name]) * ab.heal * P.hit : ab.heal); v += amt * (t.dd ? 4 : t.hp / t.maxHp < P.healAt ? 2.2 : 0.4); }
   if (ab.shield) for (const t of ids) { const amt = Math.min(t.maxHp - t.shield, u.merc ? E.expHeads(f, u, u.coins[ab.name]) * ab.shield * P.hit : ab.shield); v += Math.min(amt, (c.inc.get(t.id) || 0) * 1.5) * (t.hp / t.maxHp < 0.5 ? 1.4 : 0.8) * (t.shield > 0 ? 0.5 : 1); }

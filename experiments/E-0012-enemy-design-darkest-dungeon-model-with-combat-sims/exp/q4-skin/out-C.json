@@ -1,0 +1,48 @@
+{"arm":"C","contexts":[
+{"id":"C01","groupName":"Lighthouse Smuggler Crew","foes":[
+{"id":"C01.F1","name":"Smuggler Bruiser","look":"A barrel-chested dockhand in a salt-stiff coat, hauling a ship's oar.","abilities":[{"id":"C01.F1.a1","pick":0,"name":"Counter Club"},{"id":"C01.F1.a2","pick":2,"name":"Hook Sweep"},{"id":"C01.F1.a3","pick":0,"name":"Oar Through"}]},
+{"id":"C01.F2","name":"Smuggler Knifer","look":"A wiry, wet-haired runner with a fistful of gutting knives.","abilities":[{"id":"C01.F2.a1","pick":0,"name":"Gutting Throw"},{"id":"C01.F2.a2","pick":0,"name":"Finish the Cut"}]},
+{"id":"C01.F3","name":"Smuggler Duelist","look":"A lean fencer in an oilskin cloak, blade up to parry, knives at the belt.","abilities":[{"id":"C01.F3.a1","pick":0,"name":"Hooked Knife Throw"},{"id":"C01.F3.a2","pick":0,"name":"Flicked Dagger"}]},
+{"id":"C01.F4","name":"Smuggler Gunner","look":"A squinting sniper on the stair, flintlock braced on a crate of contraband.","abilities":[{"id":"C01.F4.a1","pick":0,"name":"Flintlock Snap"},{"id":"C01.F4.a2","pick":0,"name":"Long Shot"},{"id":"C01.F4.a3","pick":0,"name":"Barbed Shot"}]}]},
+{"id":"C02","groupName":"Drowned Crew","foes":[
+{"id":"C02.F1","name":"Drowned Shieldhand","look":"A waterlogged sailor behind a barnacled hatch lid, cutlass rusted to his fist.","abilities":[{"id":"C02.F1.a1","pick":0,"name":"Cutlass Chop"},{"id":"C02.F1.a2","pick":1,"name":"Cover the Crew"}]},
+{"id":"C02.F2","name":"Drowned Wailer","look":"A gaunt deckhand, seaweed in his mouth, eyes clouded and fixed on you.","abilities":[{"id":"C02.F2.a1","pick":2,"name":"Cold Clutch"},{"id":"C02.F2.a2","pick":0,"name":"Hollow Stare"}]},
+{"id":"C02.F3","name":"Drowned Chaplain","look":"A bloated chapel priest ringing a cracked bell, tide dripping from his robes.","abilities":[{"id":"C02.F3.a1","pick":0,"name":"Tolling Bell"},{"id":"C02.F3.a2","pick":2,"name":"Tidal Mend"}]}]},
+{"id":"C03","groupName":"Mill Wolf Pack","foes":[
+{"id":"C03.F1","name":"Mill Wolf","look":"A lean grey wolf, ash caked in its fur, lips peeled back.","abilities":[{"id":"C03.F1.a1","pick":0,"name":"Lunge Bite"},{"id":"C03.F1.a2","pick":0,"name":"Pack Cover"},{"id":"C03.F1.a3","pick":0,"name":"Rending Claw"}]},
+{"id":"C03.F2","name":"Cinder Dire Wolf","look":"A horse-sized wolf with a smouldering, scorched coat, filling the doorway.","abilities":[{"id":"C03.F2.a1","pick":2,"name":"Smouldering Crush"},{"id":"C03.F2.a2","pick":0,"name":"Cowing Howl"}]}]},
+{"id":"C04","groupName":"Granary Candle Cult","foes":[
+{"id":"C04.F1","name":"Wick Zealot","look":"A hooded zealot with a lit candle on his brow and a sacrificial cleaver.","abilities":[{"id":"C04.F1.a1","pick":0,"name":"Snuff the Marked"},{"id":"C04.F1.a2","pick":0,"name":"Weakling Cut"}]},
+{"id":"C04.F2","name":"Wax Brander","look":"A cultist with dripping candle stubs, pressing wax sigils onto his prey.","abilities":[{"id":"C04.F2.a1","pick":2,"name":"Candlestick Rap"},{"id":"C04.F2.a2","pick":2,"name":"Wax Mark"}]},
+{"id":"C04.F3","name":"Vigil Wailer","look":"A robed cultist at the back, chanting, eyes glowing like candle flames.","abilities":[{"id":"C04.F3.a1","pick":1,"name":"Searing Stare"},{"id":"C04.F3.a2","pick":0,"name":"Choral Wail"}]}]},
+{"id":"C05","groupName":"Vault Sentries","foes":[
+{"id":"C05.F1","name":"Clockwork Sentry","look":"A brass-plated automaton with piston fists and a hammer-arm.","abilities":[{"id":"C05.F1.a1","pick":0,"name":"Piston Punch"},{"id":"C05.F1.a2","pick":0,"name":"Hammer Stun"}]},
+{"id":"C05.F2","name":"Vault Colossus","look":"A huge geared hulk, flywheels grinding in its chest, many scything arms.","abilities":[{"id":"C05.F2.a1","pick":0,"name":"Flywheel Slam"},{"id":"C05.F2.a2","pick":0,"name":"Binding Gong"},{"id":"C05.F2.a3","pick":0,"name":"Arm Sweep"}]}]},
+{"id":"C06","groupName":"Bridge Toll Gang","foes":[
+{"id":"C06.F1","name":"Toll Skirmisher","look":"A quick, wiry guard vaulting the barricade with a belt of barbed darts.","abilities":[{"id":"C06.F1.a1","pick":1,"name":"Barbed Throw"},{"id":"C06.F1.a2","pick":0,"name":"Pivot Throw"}]},
+{"id":"C06.F2","name":"Toll Collector","look":"A heavy man with a ledger and a cudgel, waiting for his due.","abilities":[{"id":"C06.F2.a1","pick":0,"name":"Collect the Debt"},{"id":"C06.F2.a2","pick":0,"name":"Final Toll"}]},
+{"id":"C06.F3","name":"Toll Spotter","look":"A lookout on the fort wall, chalk in one hand, javelins in the other.","abilities":[{"id":"C06.F3.a1","pick":0,"name":"Rush Throw"},{"id":"C06.F3.a2","pick":0,"name":"Mark the Debtor"}]}]},
+{"id":"C07","groupName":"Plague Pit Dead","foes":[
+{"id":"C07.F1","name":"Plague Warden","look":"A masked orderly in a stained apron, a heavy cleaver and a ward-lantern.","abilities":[{"id":"C07.F1.a1","pick":2,"name":"Wasting Cleaver"},{"id":"C07.F1.a2","pick":1,"name":"Cover the Sick"}]},
+{"id":"C07.F2","name":"Pit Heap","look":"A towering mound of fused, swollen corpses, dripping black ooze.","abilities":[{"id":"C07.F2.a1","pick":2,"name":"Pestilent Slam"},{"id":"C07.F2.a2","pick":0,"name":"Stunning Stomp"}]}]},
+{"id":"C08","groupName":"Peat Bog Swarm","foes":[
+{"id":"C08.F1","name":"Peat Beetle","look":"A dog-sized beetle with a mud-black shell and heavy, snapping mandibles.","abilities":[{"id":"C08.F1.a1","pick":0,"name":"Mandible Crush"},{"id":"C08.F1.a2","pick":2,"name":"Carapace Cover"}]},
+{"id":"C08.F2","name":"Bog Wasp","look":"A bloated marsh wasp, venom dripping from its stinger, forelegs hooked.","abilities":[{"id":"C08.F2.a1","pick":2,"name":"Venom Dive"},{"id":"C08.F2.a2","pick":0,"name":"Foreleg Rake"},{"id":"C08.F2.a3","pick":0,"name":"Sapping Drone"}]},
+{"id":"C08.F3","name":"Mire Hawker","look":"A long-legged dragonfly hovering at the back, dabbing prey with musk.","abilities":[{"id":"C08.F3.a1","pick":0,"name":"Mire Lunge"},{"id":"C08.F3.a2","pick":1,"name":"Musk Mark"},{"id":"C08.F3.a3","pick":0,"name":"Swoop on Marked"}]}]},
+{"id":"C09","groupName":"Salt Mine Choir","foes":[
+{"id":"C09.F1","name":"Choir Cantor","look":"A robed singer in front, salt-crusted, with a heavy tuning-hammer.","abilities":[{"id":"C09.F1.a1","pick":0,"name":"Strike the Chosen"},{"id":"C09.F1.a2","pick":0,"name":"Final Verse"}]},
+{"id":"C09.F2","name":"Choir Deacon","look":"A pale deacon with a salt-white mouth, feeding on every hymn-struck wound.","abilities":[{"id":"C09.F2.a1","pick":0,"name":"Sacrifice Strike"},{"id":"C09.F2.a2","pick":1,"name":"Scouring Lash"}]},
+{"id":"C09.F3","name":"Choir Acolyte","look":"A thin chorister with a hymnal, hurled at foes, eyes burning with devotion.","abilities":[{"id":"C09.F3.a1","pick":0,"name":"Hymnal Hurl"},{"id":"C09.F3.a2","pick":2,"name":"Mark for the Deep"},{"id":"C09.F3.a3","pick":0,"name":"Sidestep Hurl"}]}]},
+{"id":"C10","groupName":"Tomb Guardians","foes":[
+{"id":"C10.F1","name":"Stone Warden","look":"A granite statue in a pharaoh's kilt, fists like boulders, stiff-legged.","abilities":[{"id":"C10.F1.a1","pick":0,"name":"Stone Fist Slam"},{"id":"C10.F1.a2","pick":1,"name":"Stand Before"},{"id":"C10.F1.a3","pick":0,"name":"Stone Sweep"}]},
+{"id":"C10.F2","name":"Basalt Bulwark","look":"A broad black-stone guardian with a tower shield carved into its arm.","abilities":[{"id":"C10.F2.a1","pick":0,"name":"Basalt Slam"},{"id":"C10.F2.a2","pick":0,"name":"Shelter Kin"},{"id":"C10.F2.a3","pick":0,"name":"Rubble Sweep"}]},
+{"id":"C10.F3","name":"Oracle Idol","look":"A carved stone seer with hollow eyes, dust streaming from its mouth.","abilities":[{"id":"C10.F3.a1","pick":0,"name":"Blinding Grit"},{"id":"C10.F3.a2","pick":0,"name":"Slowing Silt"},{"id":"C10.F3.a3","pick":0,"name":"Tomb Whisper"}]}]},
+{"id":"C11","groupName":"Pass Deserters","foes":[
+{"id":"C11.F1","name":"Deserter Sergeant","look":"A scarred sergeant in a torn coat, shield raised, bastard sword ready.","abilities":[{"id":"C11.F1.a1","pick":0,"name":"Riposting Haymaker"},{"id":"C11.F1.a2","pick":0,"name":"Sergeant's Lunge"}]},
+{"id":"C11.F2","name":"Deserter Veteran","look":"A grizzled old soldier with a notched axe, eyes on the weakest caravan guard.","abilities":[{"id":"C11.F2.a1","pick":0,"name":"Cut Down the Marked"},{"id":"C11.F2.a2","pick":0,"name":"Pick Off the Weak"}]},
+{"id":"C11.F3","name":"Pass Signaller","look":"A young scout on a rock ledge with a flare pouch and javelins.","abilities":[{"id":"C11.F3.a1","pick":0,"name":"Javelin Throw"},{"id":"C11.F3.a2","pick":0,"name":"Flag the Target"},{"id":"C11.F3.a3","pick":0,"name":"Stunning Flash"}]}]},
+{"id":"C12","groupName":"Frozen Honour Guard","foes":[
+{"id":"C12.F1","name":"Keep Captain","look":"A frost-rimed captain in royal plate, fast on his feet, halberd levelled.","abilities":[{"id":"C12.F1.a1","pick":0,"name":"Halberd Chop"},{"id":"C12.F1.a2","pick":0,"name":"Cover the Ranks"}]},
+{"id":"C12.F2","name":"Keep Pikeman","look":"A hollow-eyed guardsman with a long pike, bone-white plate over his chest.","abilities":[{"id":"C12.F2.a1","pick":0,"name":"Long Pike Thrust"},{"id":"C12.F2.a2","pick":1,"name":"Shield Brother"},{"id":"C12.F2.a3","pick":0,"name":"Plate Brace"}]},
+{"id":"C12.F3","name":"Royal Gravecaller","look":"A crowned, withered court-mage whispering over the keep's fallen recruits.","abilities":[{"id":"C12.F3.a1","pick":0,"name":"Grave Hex"},{"id":"C12.F3.a2","pick":2,"name":"Raise Recruit"}]}]}
+]}

@@ -1,0 +1,51 @@
+# E-0012 round 3, Q2 adversarial verify (2026-10-24)
+
+Skeptic pass on `exp/q2-encounters.md` / `.mjs`. Q2's files are untouched. Script: `exp/q2-verify.mjs`. It imports Q2's `questCell` / `fightCell` / `questFor` and adds two local test pieces, both spelled out in its header: `naiveC`, a corpse-aware naive player, and `famPatch nodef`, which zeroes family defenses. Raw: `raw/q2v/` (cell cache), `raw/q2v-report.txt`, `raw/q2v-build.txt`. Nothing committed.
+
+**Method.** Fresh block: quests 12001-12600 (Q2 used 6001-6700). n=600 per cell, 1800 fights per fight cell. Arms are paired on squads and fight rng, as in Q2. ± is 95%: binomial for a rate, per-seed paired for a Δ. Commands: `node exp/q2-verify.mjs run` (96 cells, about 13 min on 4 cores) and `node exp/q2-verify.mjs build` (builder only).
+
+## Verdicts per claim
+
+| # | Q2 claim | verdict | evidence |
+|---|---|---|---|
+| 1 | Threat isn't additive across body counts | **CONFIRMED** | Q2 raw: 2 bodies spend 105% of the budget yet cost 17% HP, while free fill spends 98% and costs 21%. Fresh run at the matched budgets: 2 bodies × 1.15 costs 20%, free 21%, 3 and 4 bodies × 1.1 cost 22%. |
+| 2 | At equal cost, quest odds don't depend on pack size | **CONFIRMED** | Fresh: Lv 5 free 77, 2 bodies 76, 3 bodies 73, 4 bodies 77 (±3-4). Lv 10: 73-75. |
+| 3a | 4-body packs are the most lethal to a hurt squad; 2-body packs are the flattest | **CONFIRMED** | Win from 30% HP at Lv 5: 4 bodies 92.1 ±1.2, 3 bodies 93.3, free 94.2, 2 bodies 96.4 ±0.9. |
+| 3b | 4-body packs reward team design most | **WEAKENED** | Paired T5 gap, 4 bodies minus 2 bodies: +4 ±5 at Lv 5 and +7 ±5 at Lv 10. Free fill equals 4 bodies at Lv 10 (+5). The direction holds but the effect is small; at Lv 5 it is not separable from noise. |
+| 4a | 2 mercs are under-budgeted at 4·(k/4)^1.5 | **CONFIRMED** | Fresh quest % at budget 1.41: 86 / 82 / 81 (Lv 1/5/10), above the band, at 11-12% HP per fight. |
+| 4b | Budget × 1.25 (1.77) matches 4 mercs | **CONFIRMED for k = 2** (the quest check Q2 left owed is now done) | Quest % 78 / 71 / 72 at 19-20% HP per fight, inside the 60-80 band. Lv 5 sits about 6 under the 4-merc flat (77 ±3). |
+| 4c | The rule budget ≈ 4·(k/4)^1.2 | **WEAKENED** | It is a one-point fit at k = 2. At k = 1 the builder fields exactly 1 foe at either budget (0.5 → 71 ±4, 0.76 → 68 ±4, bodies 1.00), so the formula does nothing there. Treat it as "2 mercs: × 1.25", not as a law. |
+| 5 | Order inside a quest barely matters | **CONFIRMED** (Q2 raw, not rerun) | Rising, front-loaded and elite arms sit within ±3 of flat. This matches DD: there is no escalation inside a dungeon (research B). |
+| 6 | **"Attrition doesn't stack; more small fights add length, not risk"** | **REFUTED** | Q2's own table already shows it: DD5 at 0.75 halls is −5 / −4 / −3 against DD3. Fresh, paired, Lv 5, two extra 0.75 halls (DD5 − DD3): **−4.7 ±3.5 at the sim's restHeal 0.15**, −8.5 ±4.1 at 0.05, and **−15.7 ±4.4 at 0**. At restHeal 0, boss entry HP falls from 61 to 50 and boss reach from 99.5 to 94.8%. The flat-vs-DD5 comparison hid this, because a hall is a smaller fight than a flat room fight. |
+| 7 | DD5 with 0.85 halls lands the quest in the band | **CONFIRMED only at restHeal 0.15** | Fresh: 78 at 0.15, 62 at 0.05, 46 at 0. `restHeal 0.15` is a sim placeholder (`params.mjs`, X1). No decision sets a between-fight heal, and DD has none: healing comes from skills, camping and food. The band landing is a restHeal calibration, not an encounter-design result. |
+| 8 | A shown elite room costs 1.3× a room fight, with ~2% spikes; skipping it when hurt is worth +2-3 (noise) | **CONFIRMED as stated** | The "opt-in <50%" arm never skips: its cells are identical to the plain elite arm. "Previewed with a reward" is untested, since there is no reward model. |
+| 9 | A fixed roster loses nothing in difficulty | **CONFIRMED, stronger** | Q2 ran one roster draw (rosterSeed 1). Fresh, bestiary N6 at roster seeds 1-6: quest 86-89 (sd 1.0), each within −1 to +2 (±3) of generated role kits. |
+| 10 | A fixed roster is more learnable (metQ 71%, R² twice that of per-quest generation) | **CONFIRMED, narrower than worded** (code reading; the campaign seeds are hard-coded) | The lab's generated role kits are also a fixed set (1 kit per role and kind): metQ 69%, R² 0.32, against N6's 71% and 0.35. The gain comes from *never regenerating per quest or per foe*, not from a bestiary over a role-kit table. The R² is an oracle measure (leave-one-out means over 2100 fights), not what a player learns. |
+| 11 | "N6 is the smallest roster that fills every shape"; N4 is too small, +5 to +9 easier | **WEAKENED** | Fill depends on the draw, not on N. Builder check over 6 roster seeds: **N6 seed 5 fills only 93%, with 13% of packs under 85%** (fresh quest 89, +2). **N5 seeds 2 and 4 fill 101-102%.** Q2's N4 (seed 1, 70% fill) is the worst N4 draw; the other N4 draws fill 79-94%, and fresh N4 seeds 2 and 3 play −4 ±3 and +2 ±3 against generated. |
+| 12 | A mash table adds nothing over budget + rules | **CONFIRMED with Q2's caveat** | The mash is generated by the same builder, so the result is close to circular. Not rerun. |
+| 13 | Memory 2 is free and gives zero in-quest repeats | **CONFIRMED** (by construction) | It is a deliberate non-DD rule: DD1 has no no-repeat rule (research B). It costs nothing. |
+| 14 | rulesPlus binds in 35% of packs, Guard + Guard 23%, and changes nothing | **CONFIRMED** | Fresh builder check: 33.3% / 21.4%. Q2's paired quest Δ was ±1. |
+| 15 | Two families cost no difficulty and raise metQ to 76% | **CONFIRMED on average; the metQ gain is partly a proxy effect** | Fresh paired Δ per family: Bandits −0, Cult −1, Undead −3 ±2, Beasts +4 ±4, Constructs −1. Guests are units of families the player meets anyway (the family is random per quest), so +5 metQ measures cross-family pre-exposure, not more readable fights. |
+| 16a | Family is a 24-33-point difficulty dial; the AI must not pick it | **CONFIRMED** | Fresh, DD3 + N6, Lv 5, across three roster draws: spread 20-22 points. Cult 96-99, Undead 92-96, Constructs 76-77. T5: Cult +11 ±3, Constructs +29 ±5. |
+| 16b | Fix: a per-family budget factor | **WEAKENED** | Zeroing defenses and resists moves Constructs **+15 ±3** (77 → 92) and Bandits +4, while Cult and Undead stay at 97 / 95 (spread with no defenses: still 20). So the dial has two parts. (i) A **matchup** part: Constructs' 30% Physical defense against the squad's damage types. This varies with the squad, so a fixed factor misprices it, and DD answers it by showing the region so the player can prep. (ii) An **intrinsic easy end** (Cult, Undead), which a budget factor does fit. |
+| 17a | Corpses shield the back rank (+18-23%) | **CONFIRMED** (Q2 raw) | Not re-measured. |
+| 17b | Corpses raise T4 by 6 at every level | **WEAKENED** (partly a policy artifact) | Fresh corpse effect on T4: +6 ±4 at Lv 1, +9 ±4 at Lv 5. With `naiveC` (the same naive player, but it hits the front-most *live* target when its card allows) the effect falls to **+2 ±3 at Lv 1** and +6 ±4 at Lv 5. Corpse hits: naive 15.8%, naiveC 10.1%, heuristic 9.5% of actions. Most of the Lv 1 gain is the proxy's "front-most foe" habit. T4 at Lv 1 with corpses on is +23 against naiveC, still failing ≥ 30. Quest cost is −3 ±2 at Lv 1 and **+2 ±2** at Lv 5, so "−2 quest points" has no stable sign. |
+| 18 | Reach dependence not detected (underpowered) | **as stated** | Not rerun. |
+
+## What Q2 missed
+1. **The pacing verdict rests on a placeholder heal.** Verdict 6 ("3-5 halls; attrition doesn't stack; the fight before the boss sets entry HP") holds only while one hall (12-14% HP) costs less than the free 15% heal after it. DD's real difficulty is attrition: stress and supplies (`research/dd-enemies.md`). A between-fight recovery rule is owed (a proposed decision for the designer, since it is a game rule), and the pacing should be recalibrated on it before the hall count is fixed. At its own heal, every extra 0.75 hall costs about 2-3 quest points.
+2. **No "squad picked knowing the family" arm.** Half the family dial is a matchup. DD's answer is a shown region plus prep. `findings.md` (E-0003) says twists are what make prep matter. That arm would turn part of the dial into the team-design reward the designer asked for, instead of pricing it away.
+3. **The roster rule should be a build-time fill check, not "N = 6".** Accept a family roster only if it fills every pack shape (3-body hall at 0.85, free room) to ≥ 90%. N ≈ 6 is the starting point, not the guarantee.
+4. **The corpse model is weaker than DD's.** DD corpses have HP equal to a share of max HP, last up to 4 rounds, and are not left by DoT or crit kills (`research/dd-enemies.md` §5). The sim's corpse has 1 HP and lasts 2 rounds, so one hit clears it. The +20% back-rank shielding is a floor.
+5. **Stress across fights (D-0042) is not reported.** At restHeal 0.15, two extra halls lower boss entry HP by only 3 points but quest odds by 5, which suggests stress or injuries. Unmeasured.
+6. **Room fights are not DD-full.** DD rooms are 4 ranks 93% of the time (research B.2). Q2's free-fill rooms average 3.45 bodies and 3.73 ranks, yet the record calls 4-body rooms "the real test". Rooms should take 4 ranks by default.
+7. **The Cult end is the bigger problem.** Cult quests run 96-99% with T4 +18 and T5 +9-11: decisions and team design barely matter against Cult. Q2 frames the family effect as a pricing item. The easy end is a design gap: the stress twist doesn't bite.
+
+## Net
+Rules 2, 3, 4 (pack size by context; 4-body rooms the hardest) and 9 survive, and so do rule 1's substance (a fixed roster, never regenerated) and rule 7's split (the AI picks flavor, the engine picks numbers and the family).
+
+- **Rule 6 (pacing): rewrite.** Attrition does stack, mildly under the 15% placeholder heal and strongly without it.
+- **Rule 5: narrow it to 2 mercs.**
+- **Rule 1: make it a fill check, not N = 6.**
+- **Rule 7's per-family budget factor: split it** into an intrinsic factor (Cult and Undead too easy) and a matchup shown to the player for prep.
+- **Rule 8 (corpses on): keep, but credit it** with about +2-6 T4, not +6, and on a weaker-than-DD corpse.

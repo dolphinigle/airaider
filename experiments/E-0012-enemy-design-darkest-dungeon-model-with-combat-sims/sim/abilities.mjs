@@ -8,8 +8,7 @@ import { SKILLS, all } from '../../E-0007-ability-brainstorm-per-battle-skill/ba
 import { P } from './params.mjs';
 import { ST, isNeg } from './statuses.mjs';
 
-export const WEAPON = new Set(['Two-handed', 'Polearm', 'Weapon and Shield', 'Dual Wield', 'Single Weapon', 'Unarmed', 'Shooting', 'Throwing']);
-export const MAGIC = new Set(['Fire', 'Frost', 'Lightning', 'Holy', 'Dark']);
+export { WEAPON, MAGIC } from './skillsets.mjs';
 // damage type by skill (Holy hits Physical; Dark is Chaos; Ancient Blood breathes its bloodline's element, Fire until a merc sets it)
 const SKILL_TYPE = { Fire: 'Fire', Frost: 'Frost', Lightning: 'Lightning', Dark: 'Chaos', 'Ancient Blood': 'Fire' };
 export const ELEMENTS = { Fire: 'Burn', Frost: 'Chilled', Lightning: 'Shocked', Chaos: 'Weakened' };   // baseline CALLS: the bloodline's status
@@ -264,17 +263,44 @@ export function withElement(ab, el = 'Fire') {
 }
 
 export const REPORT = [];   // { skill, name, q, note }
-export const ABILITIES = {}; // ABILITIES[skill][name] = ability
+export const ABILITIES = {}; // ABILITIES[skill][name] = ability: the round-3 card set (readability rules applied, setCards)
+export const ABILITIES_RAW = {}; // the E-0007 numbers as converted (round 3: levelTable's foe basis M′ reads these, R1's calibrated basis)
 for (const k of all()) {
-  ABILITIES[k.name] = {};
-  for (const a of k.abilities) { const c = convert(k.name, a); ABILITIES[k.name][a.name] = c.ab; REPORT.push({ skill: k.name, name: a.name, star: a.star, q: c.q, note: c.note, raw: a }); }
+  ABILITIES_RAW[k.name] = {};
+  for (const a of k.abilities) { const c = convert(k.name, a); ABILITIES_RAW[k.name][a.name] = c.ab; REPORT.push({ skill: k.name, name: a.name, star: a.star, q: c.q, note: c.note, raw: a }); }
 }
+// ---------- round 3: the readability card rules (x8/r2, decided 2026-10-23), one rule per class of card, applied by formula, never by name.
+// Ported from exp/x8-overrides.mjs (reachSoft, front, taunt, exposed; the 'dot' rule is P.dotShare 0.25 in params.mjs). Human foes draw on these
+// cards too (their kits come from merc skills), exactly as in round 2, where the rules mutated ABILITIES for both sides.
+const noCost = ab => !ab.cd && ab.usesBattle == null && ab.usesQuest == null, isAtk0 = ab => !!ab.power && ab.target?.side === 'foe', r2 = x => Math.round(x * 100) / 100;
+const shareOf = ab => { const t = ab.target; return t.area === 'arc' ? 1 + 2 * (ab.splash ?? 0.5) : t.area === 'chain' ? (ab.chain || [1, 0.5]).reduce((a, b) => a + b, 0) : t.area === 'pair' ? 2 : t.area === 'all' ? (t.ranks?.length || 4) : t.area === 'bounce' ? 1 + (ab.splash ?? 0.6) : 1; };
+export const CARD_RULES = {
+  // reach budget: a 0-cd any-rank single hit from the back ≤ 100%; a 0-cd area card ≤ 140% in total
+  reachSoft: ab => { if (!isAtk0(ab) || !noCost(ab)) return; const t = ab.target, anyRank = !t.pick && (!t.ranks || t.ranks.length === 4), back = !ab.from.includes(1);
+    let p = ab.power; if (anyRank && back && (!t.area || t.area === 'one')) p = Math.min(p, 1.0); const sh = shareOf(ab); if (sh > 1) p = Math.min(p, 1.4 / sh); if (p < ab.power) ab.power = r2(p); },
+  // the front premium: a 0-cd card used from rank 1 that reaches only foe ranks 1-2 deals 20% more
+  front: ab => { if (isAtk0(ab) && noCost(ab) && ab.from.includes(1) && ab.target.ranks && !ab.target.ranks.some(r => r > 2)) ab.power = r2(ab.power * 1.2); },
+  // Taunting always comes with Braced 30% for as long
+  taunt: ab => { const s = ab.statuses?.find(x => x.k === 'Taunting'); if (!s || ab.statuses.some(x => x.k === 'Braced')) return; ab.statuses = [...ab.statuses, { k: 'Braced', n: s.n ?? P.st.Taunting.n, pot: 0.3, ...(s.to ? { to: s.to } : {}) }]; },
+  // one 'takes more' status: Mark becomes a tag (no effect alone) + Exposed at Mark's old size
+  exposed: ab => { const m = ab.statuses?.find(s => s.k === 'Mark'); if (!m) return; const pot = (m.pot ?? P.st.Mark.pot) * (m.str ? P.strength[m.str] : 1);
+    ab.statuses = [...ab.statuses.map(s => (s.k === 'Mark' ? { ...s, pot: 0, str: undefined } : s)), { k: 'Exposed', n: m.n ?? P.st.Mark.n, pot: r2(pot), ...(m.to ? { to: m.to } : {}) }]; },
+};
+export const CARD_ORDER = ['reachSoft', 'front', 'taunt', 'exposed'];
+export let CARDS = null;
+// setCards('readable' (round-3 default) | 'raw' (E-0007 numbers) | [rule names]): rebuilds ABILITIES in place from fresh conversions. Call before building mercs/foes.
+export function setCards(mode = 'readable') {
+  const rules = mode === 'raw' ? [] : mode === 'readable' ? CARD_ORDER : [].concat(mode);
+  for (const k of all()) { ABILITIES[k.name] = {}; for (const a of k.abilities) { const ab = convert(k.name, a).ab; for (const r of rules) CARD_RULES[r](ab); ABILITIES[k.name][a.name] = ab; } }
+  CARDS = mode; return rules;
+}
+setCards('readable');
 // D-0050 generic fallback attacks (STR alone, skill level 0): for a merc with no 0-cd attack
 export const GENERIC = {
   Smash: { name: 'Smash', skill: 'Generic', star: 1, from: [1, 2], target: { side: 'foe', ranks: [1, 2] }, power: 1.0, type: 'Physical' },
   Kick: { name: 'Kick', skill: 'Generic', star: 1, from: [1, 2, 3], target: { side: 'foe', ranks: [1] }, power: 0.9, type: 'Physical' },
 };
-export const ability = (skill, name) => (skill === 'Generic' ? GENERIC[name] : ABILITIES[skill]?.[name]);
+export const ability = (skill, name, raw = false) => (skill === 'Generic' ? GENERIC[name] : (raw ? ABILITIES_RAW : ABILITIES)[skill]?.[name]);
 // a merc's copy of an ability with its pre-rolled mod count: each mod = P.modMore more power/heal/shield (crude stand-in)
 export function withMods(ab, mods = 0, params = P) {
   if (!mods) return ab; const m = (1 + params.modMore) ** mods, o = { ...ab, mods };

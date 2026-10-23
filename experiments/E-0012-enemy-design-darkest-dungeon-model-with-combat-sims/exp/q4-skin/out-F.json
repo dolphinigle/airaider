@@ -1,0 +1,790 @@
+{
+ "arm": "F",
+ "made": "node exp/q4-skin.mjs prep (from bestiary-F.json)",
+ "contexts": [
+  {
+   "id": "C01",
+   "groupName": "Bandit gang",
+   "foes": [
+    {
+     "id": "C01.F1",
+     "design": "Bandit Brawler",
+     "name": "Bandit Thug",
+     "look": "big man with a cudgel and a short sword, shoving to the front",
+     "abilities": [
+      {
+       "id": "C01.F1.a1",
+       "base": "Heavy Strike",
+       "name": "Cudgel Smash"
+      },
+      {
+       "id": "C01.F1.a2",
+       "base": "Slash",
+       "name": "Short-Sword Slash"
+      }
+     ]
+    },
+    {
+     "id": "C01.F2",
+     "design": "Bandit Cutter",
+     "name": "Knife-Thrower",
+     "look": "quick youth with a bandolier of throwing knives, one blade green-tipped",
+     "abilities": [
+      {
+       "id": "C01.F2.a1",
+       "base": "Deep Throw and Step",
+       "name": "Dodge and Throw"
+      },
+      {
+       "id": "C01.F2.a2",
+       "base": "Poison Throw",
+       "name": "Poisoned Knife"
+      },
+      {
+       "id": "C01.F2.a3",
+       "base": "Throw",
+       "name": "Throwing Knife"
+      }
+     ]
+    },
+    {
+     "id": "C01.F3",
+     "design": "Bandit Cutter",
+     "name": "Knife-Thrower",
+     "look": "quick youth with a bandolier of throwing knives, one blade green-tipped",
+     "abilities": [
+      {
+       "id": "C01.F3.a1",
+       "base": "Deep Throw and Step",
+       "name": "Dodge and Throw"
+      },
+      {
+       "id": "C01.F3.a2",
+       "base": "Poison Throw",
+       "name": "Poisoned Knife"
+      },
+      {
+       "id": "C01.F3.a3",
+       "base": "Throw",
+       "name": "Throwing Knife"
+      }
+     ]
+    },
+    {
+     "id": "C01.F4",
+     "design": "Bandit Shooter",
+     "name": "Bandit Archer",
+     "look": "hooded archer at the back, barbed arrows in a hip quiver",
+     "abilities": [
+      {
+       "id": "C01.F4.a1",
+       "base": "Bleeding Shot",
+       "name": "Barbed Arrow"
+      },
+      {
+       "id": "C01.F4.a2",
+       "base": "Close Shot",
+       "name": "Point-Blank Shot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "groupName": "Restless dead",
+   "foes": [
+    {
+     "id": "C02.F1",
+     "design": "Bone Warden",
+     "name": "Skeleton Shieldbearer",
+     "look": "an armoured skeleton with a tower shield, standing over the others",
+     "abilities": [
+      {
+       "id": "C02.F1.a1",
+       "base": "Grave Slash",
+       "name": "Old Blade"
+      },
+      {
+       "id": "C02.F1.a2",
+       "base": "Guard the Fallen",
+       "name": "Cover Ally"
+      },
+      {
+       "id": "C02.F1.a3",
+       "base": "Bone Shield",
+       "name": "Raise Shield"
+      }
+     ]
+    },
+    {
+     "id": "C02.F2",
+     "design": "Bone Wailer",
+     "name": "Wailing Shade",
+     "look": "a see-through figure whose touch and whispers wear down the mind",
+     "abilities": [
+      {
+       "id": "C02.F2.a1",
+       "base": "Gaze of Doubt",
+       "name": "Hollow Stare"
+      },
+      {
+       "id": "C02.F2.a2",
+       "base": "Dread Whisper",
+       "name": "Grave Whisper"
+      },
+      {
+       "id": "C02.F2.a3",
+       "base": "Haunting Touch",
+       "name": "Haunting Touch"
+      }
+     ]
+    },
+    {
+     "id": "C02.F3",
+     "design": "Bone Mender",
+     "name": "Bone-Setter",
+     "look": "a hunched dead gravedigger stitching broken bones back together",
+     "abilities": [
+      {
+       "id": "C02.F3.a1",
+       "base": "Death Knell",
+       "name": "Death Knell"
+      },
+      {
+       "id": "C02.F3.a2",
+       "base": "Unholy Mend",
+       "name": "Stitch Bones"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "groupName": "Wild beasts",
+   "foes": [
+    {
+     "id": "C03.F1",
+     "design": "Feral Brawler",
+     "name": "Tusked Boar",
+     "look": "a heavy boar that charges the front, tearing flesh with its tusks",
+     "abilities": [
+      {
+       "id": "C03.F1.a1",
+       "base": "Swarm Bite",
+       "name": "Goring Tusks"
+      },
+      {
+       "id": "C03.F1.a2",
+       "base": "Skitter Strike",
+       "name": "Charge and Wheel"
+      }
+     ]
+    },
+    {
+     "id": "C03.F2",
+     "design": "Feral Hulk",
+     "name": "Great Bear",
+     "look": "a huge bear filling two ranks, swatting at the front line",
+     "abilities": [
+      {
+       "id": "C03.F2.a1",
+       "base": "Slam",
+       "name": "Maul"
+      },
+      {
+       "id": "C03.F2.a2",
+       "base": "Stomp",
+       "name": "Stunning Swat"
+      },
+      {
+       "id": "C03.F2.a3",
+       "base": "Sweep",
+       "name": "Wide Swipe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "groupName": "The cult",
+   "foes": [
+    {
+     "id": "C04.F1",
+     "design": "Cultist Hunter",
+     "name": "Cult Sacrificer",
+     "look": "bare-armed butcher-priest with a curved ritual knife",
+     "abilities": [
+      {
+       "id": "C04.F1.a1",
+       "base": "Prey Strike",
+       "name": "Sacrifice the Marked"
+      },
+      {
+       "id": "C04.F1.a2",
+       "base": "Strike the Weakest",
+       "name": "Cull the Weak"
+      },
+      {
+       "id": "C04.F1.a3",
+       "base": "Hastening Kill",
+       "name": "Frenzied Kill"
+      }
+     ]
+    },
+    {
+     "id": "C04.F2",
+     "design": "Cultist Spotter",
+     "name": "Cult Seer",
+     "look": "masked acolyte who picks out sacrifices with a bone wand",
+     "abilities": [
+      {
+       "id": "C04.F2.a1",
+       "base": "Throw and Step In",
+       "name": "Lunge and Strike"
+      },
+      {
+       "id": "C04.F2.a2",
+       "base": "Mark Target",
+       "name": "Mark for Sacrifice"
+      }
+     ]
+    },
+    {
+     "id": "C04.F3",
+     "design": "Cultist Wailer",
+     "name": "Cult Wailer",
+     "look": "hollow-eyed singer whose hymn makes the mind ache",
+     "abilities": [
+      {
+       "id": "C04.F3.a1",
+       "base": "Gaze of Doubt",
+       "name": "Blinding Stare"
+      },
+      {
+       "id": "C04.F3.a2",
+       "base": "Dread Whisper",
+       "name": "Dread Whisper"
+      },
+      {
+       "id": "C04.F3.a3",
+       "base": "Wail",
+       "name": "Mad Hymn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "groupName": "Iron constructs",
+   "foes": [
+    {
+     "id": "C05.F1",
+     "design": "Iron Brawler",
+     "name": "Iron Grinder",
+     "look": "a squat automaton with saw-blade arms and a riveted chest plate",
+     "abilities": [
+      {
+       "id": "C05.F1.a1",
+       "base": "Nibble",
+       "name": "Piston Punch"
+      },
+      {
+       "id": "C05.F1.a2",
+       "base": "Swarm Bite",
+       "name": "Serrated Saw"
+      },
+      {
+       "id": "C05.F1.a3",
+       "base": "Bone Shield",
+       "name": "Raise Plate"
+      }
+     ]
+    },
+    {
+     "id": "C05.F2",
+     "design": "Iron Hulk",
+     "name": "Iron Juggernaut",
+     "look": "an iron giant two ranks wide, slow, its furnace roaring",
+     "abilities": [
+      {
+       "id": "C05.F2.a1",
+       "base": "Slam",
+       "name": "Hammer Fist"
+      },
+      {
+       "id": "C05.F2.a2",
+       "base": "Bellow",
+       "name": "Steam Whistle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "groupName": "Bandit gang",
+   "foes": [
+    {
+     "id": "C06.F1",
+     "design": "Bandit Cutter",
+     "name": "Knife-Thrower",
+     "look": "quick youth with a bandolier of throwing knives, one blade green-tipped",
+     "abilities": [
+      {
+       "id": "C06.F1.a1",
+       "base": "Deep Throw and Step",
+       "name": "Dodge and Throw"
+      },
+      {
+       "id": "C06.F1.a2",
+       "base": "Poison Throw",
+       "name": "Poisoned Knife"
+      },
+      {
+       "id": "C06.F1.a3",
+       "base": "Throw",
+       "name": "Throwing Knife"
+      }
+     ]
+    },
+    {
+     "id": "C06.F2",
+     "design": "Bandit Hunter",
+     "name": "Bandit Cutthroat",
+     "look": "lean knifeman circling the line, waiting for the lookout's chalk mark",
+     "abilities": [
+      {
+       "id": "C06.F2.a1",
+       "base": "Prey Strike",
+       "name": "Stab the Marked"
+      },
+      {
+       "id": "C06.F2.a2",
+       "base": "Strike the Weakest",
+       "name": "Pick Off the Weak"
+      },
+      {
+       "id": "C06.F2.a3",
+       "base": "Reaching Execution",
+       "name": "Finishing Thrust"
+      }
+     ]
+    },
+    {
+     "id": "C06.F3",
+     "design": "Bandit Spotter",
+     "name": "Bandit Lookout",
+     "look": "wiry scout with a sling and a stick of red chalk for marking targets",
+     "abilities": [
+      {
+       "id": "C06.F3.a1",
+       "base": "Throw",
+       "name": "Sling Stone"
+      },
+      {
+       "id": "C06.F3.a2",
+       "base": "Mark Target",
+       "name": "Chalk Mark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "groupName": "Restless dead",
+   "foes": [
+    {
+     "id": "C07.F1",
+     "design": "Bone Warden",
+     "name": "Skeleton Shieldbearer",
+     "look": "an armoured skeleton with a tower shield, standing over the others",
+     "abilities": [
+      {
+       "id": "C07.F1.a1",
+       "base": "Grave Slash",
+       "name": "Old Blade"
+      },
+      {
+       "id": "C07.F1.a2",
+       "base": "Guard the Fallen",
+       "name": "Cover Ally"
+      },
+      {
+       "id": "C07.F1.a3",
+       "base": "Bone Shield",
+       "name": "Raise Shield"
+      }
+     ]
+    },
+    {
+     "id": "C07.F2",
+     "design": "Bone Hulk",
+     "name": "Bone Colossus",
+     "look": "a towering heap of fused skeletons, filling two ranks",
+     "abilities": [
+      {
+       "id": "C07.F2.a1",
+       "base": "Slam",
+       "name": "Crushing Slam"
+      },
+      {
+       "id": "C07.F2.a2",
+       "base": "Sweep",
+       "name": "Bone Sweep"
+      },
+      {
+       "id": "C07.F2.a3",
+       "base": "Bellow",
+       "name": "Death Rattle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "groupName": "Wild beasts",
+   "foes": [
+    {
+     "id": "C08.F1",
+     "design": "Feral Brawler",
+     "name": "Tusked Boar",
+     "look": "a heavy boar that charges the front, tearing flesh with its tusks",
+     "abilities": [
+      {
+       "id": "C08.F1.a1",
+       "base": "Swarm Bite",
+       "name": "Goring Tusks"
+      },
+      {
+       "id": "C08.F1.a2",
+       "base": "Skitter Strike",
+       "name": "Charge and Wheel"
+      }
+     ]
+    },
+    {
+     "id": "C08.F2",
+     "design": "Feral Hunter",
+     "name": "Pack Wolf",
+     "look": "a scarred grey wolf that goes for whoever the pack has marked",
+     "abilities": [
+      {
+       "id": "C08.F2.a1",
+       "base": "Prey Strike",
+       "name": "Go for the Throat"
+      },
+      {
+       "id": "C08.F2.a2",
+       "base": "Mark Prey",
+       "name": "Pick Prey"
+      },
+      {
+       "id": "C08.F2.a3",
+       "base": "Beast Healing",
+       "name": "Lick Wounds"
+      }
+     ]
+    },
+    {
+     "id": "C08.F3",
+     "design": "Feral Spotter",
+     "name": "Pack Scout",
+     "look": "a lean hound that bays to mark prey for the pack",
+     "abilities": [
+      {
+       "id": "C08.F3.a1",
+       "base": "Pounce on the Marked Prey",
+       "name": "Pounce on Prey"
+      },
+      {
+       "id": "C08.F3.a2",
+       "base": "Mark Prey",
+       "name": "Bay at Prey"
+      },
+      {
+       "id": "C08.F3.a3",
+       "base": "Beast Healing",
+       "name": "Lick Wounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "groupName": "The cult",
+   "foes": [
+    {
+     "id": "C09.F1",
+     "design": "Cultist Hunter",
+     "name": "Cult Sacrificer",
+     "look": "bare-armed butcher-priest with a curved ritual knife",
+     "abilities": [
+      {
+       "id": "C09.F1.a1",
+       "base": "Prey Strike",
+       "name": "Sacrifice the Marked"
+      },
+      {
+       "id": "C09.F1.a2",
+       "base": "Strike the Weakest",
+       "name": "Cull the Weak"
+      },
+      {
+       "id": "C09.F1.a3",
+       "base": "Hastening Kill",
+       "name": "Frenzied Kill"
+      }
+     ]
+    },
+    {
+     "id": "C09.F2",
+     "design": "Cultist Hunter",
+     "name": "Cult Sacrificer",
+     "look": "bare-armed butcher-priest with a curved ritual knife",
+     "abilities": [
+      {
+       "id": "C09.F2.a1",
+       "base": "Prey Strike",
+       "name": "Sacrifice the Marked"
+      },
+      {
+       "id": "C09.F2.a2",
+       "base": "Strike the Weakest",
+       "name": "Cull the Weak"
+      },
+      {
+       "id": "C09.F2.a3",
+       "base": "Hastening Kill",
+       "name": "Frenzied Kill"
+      }
+     ]
+    },
+    {
+     "id": "C09.F3",
+     "design": "Cultist Spotter",
+     "name": "Cult Seer",
+     "look": "masked acolyte who picks out sacrifices with a bone wand",
+     "abilities": [
+      {
+       "id": "C09.F3.a1",
+       "base": "Throw and Step In",
+       "name": "Lunge and Strike"
+      },
+      {
+       "id": "C09.F3.a2",
+       "base": "Mark Target",
+       "name": "Mark for Sacrifice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "groupName": "Iron constructs",
+   "foes": [
+    {
+     "id": "C10.F1",
+     "design": "Iron Warden",
+     "name": "Iron Sentinel",
+     "look": "a shield-armed sentry that steps in front of its allies",
+     "abilities": [
+      {
+       "id": "C10.F1.a1",
+       "base": "Grave Slash",
+       "name": "Halberd Chop"
+      },
+      {
+       "id": "C10.F1.a2",
+       "base": "Guard the Fallen",
+       "name": "Interpose"
+      }
+     ]
+    },
+    {
+     "id": "C10.F2",
+     "design": "Iron Warden",
+     "name": "Iron Sentinel",
+     "look": "a shield-armed sentry that steps in front of its allies",
+     "abilities": [
+      {
+       "id": "C10.F2.a1",
+       "base": "Grave Slash",
+       "name": "Halberd Chop"
+      },
+      {
+       "id": "C10.F2.a2",
+       "base": "Guard the Fallen",
+       "name": "Interpose"
+      }
+     ]
+    },
+    {
+     "id": "C10.F3",
+     "design": "Iron Hexer",
+     "name": "Brass Oracle",
+     "look": "a cracked brass head on a tripod, droning and venting green fumes",
+     "abilities": [
+      {
+       "id": "C10.F3.a1",
+       "base": "Gaze of Doubt",
+       "name": "Blinding Lamp"
+      },
+      {
+       "id": "C10.F3.a2",
+       "base": "Wail",
+       "name": "Grinding Drone"
+      },
+      {
+       "id": "C10.F3.a3",
+       "base": "Spit Venom",
+       "name": "Toxic Vent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "groupName": "Bandit gang",
+   "foes": [
+    {
+     "id": "C11.F1",
+     "design": "Bandit Brawler",
+     "name": "Bandit Thug",
+     "look": "big man with a cudgel and a short sword, shoving to the front",
+     "abilities": [
+      {
+       "id": "C11.F1.a1",
+       "base": "Heavy Strike",
+       "name": "Cudgel Smash"
+      },
+      {
+       "id": "C11.F1.a2",
+       "base": "Slash",
+       "name": "Short-Sword Slash"
+      }
+     ]
+    },
+    {
+     "id": "C11.F2",
+     "design": "Bandit Hunter",
+     "name": "Bandit Cutthroat",
+     "look": "lean knifeman circling the line, waiting for the lookout's chalk mark",
+     "abilities": [
+      {
+       "id": "C11.F2.a1",
+       "base": "Prey Strike",
+       "name": "Stab the Marked"
+      },
+      {
+       "id": "C11.F2.a2",
+       "base": "Strike the Weakest",
+       "name": "Pick Off the Weak"
+      },
+      {
+       "id": "C11.F2.a3",
+       "base": "Reaching Execution",
+       "name": "Finishing Thrust"
+      }
+     ]
+    },
+    {
+     "id": "C11.F3",
+     "design": "Bandit Spotter",
+     "name": "Bandit Lookout",
+     "look": "wiry scout with a sling and a stick of red chalk for marking targets",
+     "abilities": [
+      {
+       "id": "C11.F3.a1",
+       "base": "Throw",
+       "name": "Sling Stone"
+      },
+      {
+       "id": "C11.F3.a2",
+       "base": "Mark Target",
+       "name": "Chalk Mark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "groupName": "Restless dead",
+   "foes": [
+    {
+     "id": "C12.F1",
+     "design": "Bone Warden",
+     "name": "Skeleton Shieldbearer",
+     "look": "an armoured skeleton with a tower shield, standing over the others",
+     "abilities": [
+      {
+       "id": "C12.F1.a1",
+       "base": "Grave Slash",
+       "name": "Old Blade"
+      },
+      {
+       "id": "C12.F1.a2",
+       "base": "Guard the Fallen",
+       "name": "Cover Ally"
+      },
+      {
+       "id": "C12.F1.a3",
+       "base": "Bone Shield",
+       "name": "Raise Shield"
+      }
+     ]
+    },
+    {
+     "id": "C12.F2",
+     "design": "Bone Warden",
+     "name": "Skeleton Shieldbearer",
+     "look": "an armoured skeleton with a tower shield, standing over the others",
+     "abilities": [
+      {
+       "id": "C12.F2.a1",
+       "base": "Grave Slash",
+       "name": "Old Blade"
+      },
+      {
+       "id": "C12.F2.a2",
+       "base": "Guard the Fallen",
+       "name": "Cover Ally"
+      },
+      {
+       "id": "C12.F2.a3",
+       "base": "Bone Shield",
+       "name": "Raise Shield"
+      }
+     ]
+    },
+    {
+     "id": "C12.F3",
+     "design": "Bone Caller",
+     "name": "Grave Caller",
+     "look": "a lich-priest beckoning skeletons up through the cracked floor",
+     "abilities": [
+      {
+       "id": "C12.F3.a1",
+       "base": "Hex Bolt",
+       "name": "Grave Bolt"
+      },
+      {
+       "id": "C12.F3.a2",
+       "base": "Call Fodder",
+       "name": "Raise Skeleton"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

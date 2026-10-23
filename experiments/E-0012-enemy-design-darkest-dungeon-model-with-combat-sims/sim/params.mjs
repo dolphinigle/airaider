@@ -61,7 +61,7 @@ export const P = {
     Lingering: { n: 1 }, Echo: { n: 1 },  // next action: statuses +1 count / fires twice
   },
   strength: { light: 0.6, strong: 1.6 }, // 'light X' / 'strong X' multiply potency
-  dotShare: 0.15,           // merc DoT per round = 15% of the applying ability's expected 100% hit (3 rounds ≈ 45%)
+  dotShare: 0.25,           // merc DoT per round = 25% of the applying ability's expected 100% hit (round 3 readability rule x8 'dot': 3 rounds = 75%; was 0.15)
   regenShare: 0.15,         // merc Regen per round, same base
   dotIgnoresDefense: true,  // DoTs skip % defense (DD: bleed/blight ignore PROT)
   dotHitsShield: false,     // DoTs go straight to HP
@@ -72,14 +72,23 @@ export const P = {
   // --- C4 caps (round 2): on the FINAL foe→merc damage against the target's OWN max HP, after crit, mods, auras, Mark/moreVs/Exposed
   capHit: 0.4,              // an untelegraphed foe hit deals at most this share of the target merc's max HP (riposte, mod bursts and hook hits too)
   capShown: 0.5,            // a telegraphed hit (the foe's shown intent) at most this share; telegraphed hits never crit
+  capOrder: 'r3',           // round 3 (R6, decided): 'r3' = offensive multipliers (crit, mods, auras, Mark/moreVs, Exposed, star) → cap vs the target's max HP →
+                            //   the target's defensive reductions (defense %, Braced, Bulwark; shields absorb after) · 'final' = round 2 (cap on the final number)
+  payoffShown: true,        // round 3 (R9): a payoff aimed at a Marked merc is always a shown move (planned at round start, capShown, no crit); an unshown payoff never picks a Marked merc
+  corpses: false,           // round 3 option (DD): a killed foe leaves a corpse that holds its ranks for corpseRounds or until hit (1 HP, never acts, foes can't heal it)
+  corpseRounds: 2,
+  healCap: 0.15,            // Q1 default (DD-aligned math, exp/q1-calibration.md): a merc's ally heal heals at most this share of the target's max HP (area heals half that); 0 = off.
+                            //   DD's main heal stays ~14-19% of max HP at every tier. Q1 also found that the same cap must cover SHIELD and SELF-heal cards
+                            //   (q1-calibration.mjs capSustain, option sc=0.15) to keep Lv 8-10 boss fights out of slogs; the engine caps only ally heals (build item)
   // --- support rules (round 2 options; D-0041 'everyone acts once per round'). A support card = neither damages nor heals, targets ally/self
-  support: 'none',          // 'none' | 'quick' (one support card a round for the squad, before a merc's main action) | 'quickTank' (quick only for Taunting/Guarded/shield cards)
-                            //   | 'rider' (each support card becomes its skill's basic attack at riderPower with the support as an allies: rider) | 'hybrid' (support card + hybridPower damage to a foe in reach)
-  riderPower: 0.7,          // 'rider': the converted card hits at this × its skill's basic attack power
+  support: 'rider',         // round 3 (R3, decided) 'rider' = each pure support card becomes the merc's OWN best 0-cd weapon-or-magic attack at riderPower, the support applied
+                            //   on the same use (a merc with no weapon/magic attack keeps the pure card) · 'riderSkill' (round 2: its skill's basic attack) · 'none' | 'quick' |
+                            //   'quickTank' (quick only for Taunting/Guarded/shield cards) | 'hybrid' (support card + hybridPower damage to a foe in reach)
+  riderPower: 0.7,          // 'rider' / 'riderSkill': the converted card hits at this × the attack's power
   hybridPower: 0.5,         // 'hybrid': the support card also deals this power to a foe in its skill's basic reach
   // --- heal metering (round 2 option)
-  healMeter: 'none',        // 'none' (cards as written) | 'cooldown' (every ally heal without cd or uses gets cd 1: X8 fix 3) | 'size' (DD: ally heals lose their cd, heal × healSize)
-  healSize: 0.6,            // 'size': ally heal amount multiplier
+  healMeter: 'size',        // round 3 (R4, decided): 'size' (DD: ally heals lose their cd, heal × healSize) · 'none' (cards as written) · 'cooldown' (every ally heal without cd or uses gets cd 1)
+  healSize: 0.8,            // 'size': ally heal amount multiplier (R4: ×0.8; Dark's stress price stays)
   // --- quest chain (round 2 option): N quests in a row with the same squad; stress and unhealed HP carry (D-0042: stress carries across quests)
   chain: 1,                 // quests per chain (lab chain=N)
   chainHeal: 0.5,           // between chained quests: this share of MISSING HP comes back (downed mercs rise at riseHp first)

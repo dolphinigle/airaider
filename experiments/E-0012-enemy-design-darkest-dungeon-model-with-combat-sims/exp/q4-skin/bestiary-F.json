@@ -1,0 +1,44 @@
+{
+ "note": "Arm F (fixed bestiary, DD's model): one name, look and ability names per family design (sim bestiary(family), rosterN default, rosterSeed 1), authored once by Claude as a designer would, plain and readable; reused unchanged in every quest of the family. Keys = the sim's design names and kit ability names.",
+ "families": {
+  "Bandits": { "groupName": "Bandit gang", "designs": {
+   "Bandit Hunter": { "name": "Bandit Cutthroat", "look": "lean knifeman circling the line, waiting for the lookout's chalk mark", "abilities": { "Prey Strike": "Stab the Marked", "Strike the Weakest": "Pick Off the Weak", "Reaching Execution": "Finishing Thrust" } },
+   "Bandit Spotter": { "name": "Bandit Lookout", "look": "wiry scout with a sling and a stick of red chalk for marking targets", "abilities": { "Throw": "Sling Stone", "Mark Target": "Chalk Mark" } },
+   "Bandit Shooter": { "name": "Bandit Archer", "look": "hooded archer at the back, barbed arrows in a hip quiver", "abilities": { "Bleeding Shot": "Barbed Arrow", "Close Shot": "Point-Blank Shot" } },
+   "Bandit Brawler": { "name": "Bandit Thug", "look": "big man with a cudgel and a short sword, shoving to the front", "abilities": { "Heavy Strike": "Cudgel Smash", "Slash": "Short-Sword Slash" } },
+   "Bandit Cutter": { "name": "Knife-Thrower", "look": "quick youth with a bandolier of throwing knives, one blade green-tipped", "abilities": { "Deep Throw and Step": "Dodge and Throw", "Poison Throw": "Poisoned Knife", "Throw": "Throwing Knife" } },
+   "Bandit Mender": { "name": "Hedge-Priest", "look": "defrocked priest with a cracked holy symbol and a satchel of bandages", "abilities": { "Smite": "Holy Rebuke", "Heal Ally": "Patch Up" } }
+  } },
+  "Cult": { "groupName": "The cult", "designs": {
+   "Cultist Hexer": { "name": "Cult Hexer", "look": "robed figure tracing sigils in the air; curses crawl over its victims", "abilities": { "Consume Curses": "Devour Curses", "Triple Curse": "Threefold Curse" } },
+   "Cultist Spotter": { "name": "Cult Seer", "look": "masked acolyte who picks out sacrifices with a bone wand", "abilities": { "Throw and Step In": "Lunge and Strike", "Mark Target": "Mark for Sacrifice" } },
+   "Cultist Hunter": { "name": "Cult Sacrificer", "look": "bare-armed butcher-priest with a curved ritual knife", "abilities": { "Prey Strike": "Sacrifice the Marked", "Strike the Weakest": "Cull the Weak", "Hastening Kill": "Frenzied Kill" } },
+   "Cultist Wailer": { "name": "Cult Wailer", "look": "hollow-eyed singer whose hymn makes the mind ache", "abilities": { "Gaze of Doubt": "Blinding Stare", "Dread Whisper": "Dread Whisper", "Wail": "Mad Hymn" } },
+   "Cultist Caller": { "name": "Cult Summoner", "look": "chanting elder ringing a bell that drags thralls out of the dark", "abilities": { "Hex Bolt": "Hex Bolt", "Call Fodder": "Summon Thrall" } },
+   "Cultist Mender": { "name": "Cult Nurse", "look": "veiled woman with a bowl of dark water, tending the faithful", "abilities": { "Smite": "Rebuke", "Heal Ally": "Mend Flesh" } }
+  } },
+  "Undead": { "groupName": "Restless dead", "designs": {
+   "Bone Wailer": { "name": "Wailing Shade", "look": "a see-through figure whose touch and whispers wear down the mind", "abilities": { "Gaze of Doubt": "Hollow Stare", "Dread Whisper": "Grave Whisper", "Haunting Touch": "Haunting Touch" } },
+   "Bone Hulk": { "name": "Bone Colossus", "look": "a towering heap of fused skeletons, filling two ranks", "abilities": { "Slam": "Crushing Slam", "Sweep": "Bone Sweep", "Bellow": "Death Rattle" } },
+   "Bone Caller": { "name": "Grave Caller", "look": "a lich-priest beckoning skeletons up through the cracked floor", "abilities": { "Hex Bolt": "Grave Bolt", "Call Fodder": "Raise Skeleton" } },
+   "Bone Mender": { "name": "Bone-Setter", "look": "a hunched dead gravedigger stitching broken bones back together", "abilities": { "Death Knell": "Death Knell", "Unholy Mend": "Stitch Bones" } },
+   "Bone Rabble": { "name": "Skeleton", "look": "a rattling skeleton with a rusty dagger", "abilities": { "Nibble": "Rusty Stab", "Swarm Bite": "Rusty Gash", "Skitter Strike": "Lurch and Stab" } },
+   "Bone Warden": { "name": "Skeleton Shieldbearer", "look": "an armoured skeleton with a tower shield, standing over the others", "abilities": { "Grave Slash": "Old Blade", "Guard the Fallen": "Cover Ally", "Bone Shield": "Raise Shield" } }
+  } },
+  "Beasts": { "groupName": "Wild beasts", "designs": {
+   "Feral Spotter": { "name": "Pack Scout", "look": "a lean hound that bays to mark prey for the pack", "abilities": { "Pounce on the Marked Prey": "Pounce on Prey", "Mark Prey": "Bay at Prey", "Beast Healing": "Lick Wounds" } },
+   "Feral Hunter": { "name": "Pack Wolf", "look": "a scarred grey wolf that goes for whoever the pack has marked", "abilities": { "Prey Strike": "Go for the Throat", "Mark Prey": "Pick Prey", "Beast Healing": "Lick Wounds" } },
+   "Feral Hulk": { "name": "Great Bear", "look": "a huge bear filling two ranks, swatting at the front line", "abilities": { "Slam": "Maul", "Stomp": "Stunning Swat", "Sweep": "Wide Swipe" } },
+   "Feral Cutter": { "name": "Jackal", "look": "a quick jackal darting in and out of the line", "abilities": { "Skitter Strike": "Dart and Snap", "Swarm Bite": "Bleeding Nip" } },
+   "Feral Brawler": { "name": "Tusked Boar", "look": "a heavy boar that charges the front, tearing flesh with its tusks", "abilities": { "Swarm Bite": "Goring Tusks", "Skitter Strike": "Charge and Wheel" } },
+   "Feral Shooter": { "name": "Quill Beast", "look": "a porcupine-like beast that flings barbed quills from the back", "abilities": { "Bleeding Shot": "Barbed Quill", "Slowing Shot": "Hobbling Quill", "Close Shot": "Quill Jab" } }
+  } },
+  "Constructs": { "groupName": "Iron constructs", "designs": {
+   "Iron Brawler": { "name": "Iron Grinder", "look": "a squat automaton with saw-blade arms and a riveted chest plate", "abilities": { "Nibble": "Piston Punch", "Swarm Bite": "Serrated Saw", "Bone Shield": "Raise Plate" } },
+   "Iron Hexer": { "name": "Brass Oracle", "look": "a cracked brass head on a tripod, droning and venting green fumes", "abilities": { "Gaze of Doubt": "Blinding Lamp", "Wail": "Grinding Drone", "Spit Venom": "Toxic Vent" } },
+   "Iron Hulk": { "name": "Iron Juggernaut", "look": "an iron giant two ranks wide, slow, its furnace roaring", "abilities": { "Slam": "Hammer Fist", "Bellow": "Steam Whistle" } },
+   "Iron Shooter": { "name": "Bolt Turret", "look": "a crossbow turret on iron legs, clicking as it tracks the back line", "abilities": { "Back-Rank Shot": "Long Bolt", "Slowing Shot": "Crippling Bolt" } },
+   "Iron Warden": { "name": "Iron Sentinel", "look": "a shield-armed sentry that steps in front of its allies", "abilities": { "Grave Slash": "Halberd Chop", "Guard the Fallen": "Interpose" } }
+  } }
+ }
+}

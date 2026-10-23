@@ -1,0 +1,635 @@
+{
+ "arm": "N",
+ "contexts": [
+  {
+   "id": "C01",
+   "groupName": "Lighthouse Smugglers",
+   "foes": [
+    {
+     "id": "C01.F1",
+     "name": "Hook-Fist Smuggler",
+     "look": "a barrel-chested smuggler, gaff hook in one fist, brine-soaked coat studded with fish hooks",
+     "abilities": [
+      {
+       "id": "C01.F1.a1",
+       "name": "Hook and Counter"
+      },
+      {
+       "id": "C01.F1.a2",
+       "name": "Boathook Sweep"
+      },
+      {
+       "id": "C01.F1.a3",
+       "name": "Hook Through"
+      }
+     ]
+    },
+    {
+     "id": "C01.F2",
+     "name": "Knife Runner",
+     "look": "a quick, wiry runner with a bandolier of barbed knives, perched on the stairs",
+     "abilities": [
+      {
+       "id": "C01.F2.a1",
+       "name": "Bleeding Knife"
+      },
+      {
+       "id": "C01.F2.a2",
+       "name": "Worry the Wound"
+      }
+     ]
+    },
+    {
+     "id": "C01.F3",
+     "name": "Gaff Cutthroat",
+     "look": "a lean smuggler spinning a gaff, flicking a blade back at anyone who strikes first",
+     "abilities": [
+      {
+       "id": "C01.F3.a1",
+       "name": "Bleeding Dart"
+      },
+      {
+       "id": "C01.F3.a2",
+       "name": "Quick Throw"
+      }
+     ]
+    },
+    {
+     "id": "C01.F4",
+     "name": "Gallery Crossbowman",
+     "look": "a squinting smuggler on the lamp gallery, crossbow braced on the rail",
+     "abilities": [
+      {
+       "id": "C01.F4.a1",
+       "name": "Quick Bolt"
+      },
+      {
+       "id": "C01.F4.a2",
+       "name": "Backline Bolt"
+      },
+      {
+       "id": "C01.F4.a3",
+       "name": "Bleeding Bolt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "groupName": "Drowned Crew",
+   "foes": [
+    {
+     "id": "C02.F1",
+     "name": "Drowned Bosun",
+     "look": "a waterlogged sailor behind a barnacled tower shield, rope still round his neck",
+     "abilities": [
+      {
+       "id": "C02.F1.a1",
+       "name": "Rusted Cutlass"
+      },
+      {
+       "id": "C02.F1.a2",
+       "name": "Guard the Crew"
+      }
+     ]
+    },
+    {
+     "id": "C02.F2",
+     "name": "Keening Deckhand",
+     "look": "a gaunt drowned sailor, mouth wide in a silent scream, seaweed for hair",
+     "abilities": [
+      {
+       "id": "C02.F2.a1",
+       "name": "Clammy Touch"
+      },
+      {
+       "id": "C02.F2.a2",
+       "name": "Blinding Stare"
+      }
+     ]
+    },
+    {
+     "id": "C02.F3",
+     "name": "Drowned Chaplain",
+     "look": "a bloated priest-ghost in a sodden surplice, ringing a green-crusted handbell",
+     "abilities": [
+      {
+       "id": "C02.F3.a1",
+       "name": "Funeral Toll"
+      },
+      {
+       "id": "C02.F3.a2",
+       "name": "Mending Prayer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "groupName": "Mill Wolf Pack",
+   "foes": [
+    {
+     "id": "C03.F1",
+     "name": "Cinder Wolf",
+     "look": "a scorched, rangy wolf with singed fur, snarling low as it circles the front",
+     "abilities": [
+      {
+       "id": "C03.F1.a1",
+       "name": "Snapping Bite"
+      },
+      {
+       "id": "C03.F1.a2",
+       "name": "Cover the Pack"
+      },
+      {
+       "id": "C03.F1.a3",
+       "name": "Throat Maul"
+      }
+     ]
+    },
+    {
+     "id": "C03.F2",
+     "name": "Ashen Dire Wolf",
+     "look": "a horse-sized wolf, ash-grey fur, head scarred by old burns, towering over the pack",
+     "abilities": [
+      {
+       "id": "C03.F2.a1",
+       "name": "Crushing Lunge"
+      },
+      {
+       "id": "C03.F2.a2",
+       "name": "Cowing Howl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "groupName": "Candlelit Cultists",
+   "foes": [
+    {
+     "id": "C04.F1",
+     "name": "Candle Zealot",
+     "look": "a zealot in wax-soaked robes with lit candle stubs on each shoulder",
+     "abilities": [
+      {
+       "id": "C04.F1.a1",
+       "name": "Snuff the Marked"
+      },
+      {
+       "id": "C04.F1.a2",
+       "name": "Cull the Weak"
+      }
+     ]
+    },
+    {
+     "id": "C04.F2",
+     "name": "Taper-Bearer",
+     "look": "a hooded cultist tracing a burning taper across a victim, picking who will be offered",
+     "abilities": [
+      {
+       "id": "C04.F2.a1",
+       "name": "Bleeding Cut"
+      },
+      {
+       "id": "C04.F2.a2",
+       "name": "Mark the Offering"
+      }
+     ]
+    },
+    {
+     "id": "C04.F3",
+     "name": "Vigil Chanter",
+     "look": "a hollow-eyed chanter swaying behind the others, lips moving without sound",
+     "abilities": [
+      {
+       "id": "C04.F3.a1",
+       "name": "Blinding Stare"
+      },
+      {
+       "id": "C04.F3.a2",
+       "name": "Terror Chant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "groupName": "Brass Vault Sentries",
+   "foes": [
+    {
+     "id": "C05.F1",
+     "name": "Brass Sentry",
+     "look": "a stocky clockwork guard with a piston arm, gears ticking in its chest",
+     "abilities": [
+      {
+       "id": "C05.F1.a1",
+       "name": "Gear Jab"
+      },
+      {
+       "id": "C05.F1.a2",
+       "name": "Stunning Blow"
+      }
+     ]
+    },
+    {
+     "id": "C05.F2",
+     "name": "Vault Warden",
+     "look": "a two-rank-tall brass automaton, steam leaking from its joints, gears grinding",
+     "abilities": [
+      {
+       "id": "C05.F2.a1",
+       "name": "Piston Slam"
+      },
+      {
+       "id": "C05.F2.a2",
+       "name": "Grinding Shriek"
+      },
+      {
+       "id": "C05.F2.a3",
+       "name": "Scything Arm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "groupName": "Bridge Toll-Takers",
+   "foes": [
+    {
+     "id": "C06.F1",
+     "name": "Toll Runner",
+     "look": "a nimble toll-taker with poison-greased knives, darting along the broken parapet",
+     "abilities": [
+      {
+       "id": "C06.F1.a1",
+       "name": "Poisoned Knife"
+      },
+      {
+       "id": "C06.F1.a2",
+       "name": "Throw and Shift"
+      }
+     ]
+    },
+    {
+     "id": "C06.F2",
+     "name": "Toll Collector",
+     "look": "a heavy-set man with a ledger and a cleaver, tallying who has not paid",
+     "abilities": [
+      {
+       "id": "C06.F2.a1",
+       "name": "Collect the Debt"
+      },
+      {
+       "id": "C06.F2.a2",
+       "name": "Close the Ledger"
+      }
+     ]
+    },
+    {
+     "id": "C06.F3",
+     "name": "Toll Assessor",
+     "look": "a thin official in a wax-sealed coat, chalking a cross on whoever he eyes",
+     "abilities": [
+      {
+       "id": "C06.F3.a1",
+       "name": "Throw and Close In"
+      },
+      {
+       "id": "C06.F3.a2",
+       "name": "Mark the Debtor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "groupName": "Plague Pit Dead",
+   "foes": [
+    {
+     "id": "C07.F1",
+     "name": "Ward Orderly",
+     "look": "a corpse in an orderly apron, hauling an iron bed-frame as a shield",
+     "abilities": [
+      {
+       "id": "C07.F1.a1",
+       "name": "Gurney Swing"
+      },
+      {
+       "id": "C07.F1.a2",
+       "name": "Cover the Patients"
+      }
+     ]
+    },
+    {
+     "id": "C07.F2",
+     "name": "Bloated Corpse-Heap",
+     "look": "a swollen mass of stitched corpses, hospital gowns straining over its bulk",
+     "abilities": [
+      {
+       "id": "C07.F2.a1",
+       "name": "Heap Slam"
+      },
+      {
+       "id": "C07.F2.a2",
+       "name": "Stunning Stomp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "groupName": "Bog Insect Brood",
+   "foes": [
+    {
+     "id": "C08.F1",
+     "name": "Bog Beetle",
+     "look": "a boulder-sized beetle, mud-caked shell, mandibles clacking at the front",
+     "abilities": [
+      {
+       "id": "C08.F1.a1",
+       "name": "Mandible Crush"
+      },
+      {
+       "id": "C08.F1.a2",
+       "name": "Shell Cover"
+      }
+     ]
+    },
+    {
+     "id": "C08.F2",
+     "name": "Peat Mantis",
+     "look": "a bog-green mantis with hooked forelegs, swaying and humming a thin drone",
+     "abilities": [
+      {
+       "id": "C08.F2.a1",
+       "name": "Strike the Marked"
+      },
+      {
+       "id": "C08.F2.a2",
+       "name": "Scythe Claw"
+      },
+      {
+       "id": "C08.F2.a3",
+       "name": "Weakening Drone"
+      }
+     ]
+    },
+    {
+     "id": "C08.F3",
+     "name": "Mire Hornet",
+     "look": "a dog-sized hornet with a dripping stinger, hovering low over the peat",
+     "abilities": [
+      {
+       "id": "C08.F3.a1",
+       "name": "Diving Sting"
+      },
+      {
+       "id": "C08.F3.a2",
+       "name": "Scent-Mark Prey"
+      },
+      {
+       "id": "C08.F3.a3",
+       "name": "Dive on the Marked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "groupName": "Salt Mine Choir",
+   "foes": [
+    {
+     "id": "C09.F1",
+     "name": "Brine Cantor",
+     "look": "a salt-crusted cantor in a grey surplice, one hand raised to lead the hymn",
+     "abilities": [
+      {
+       "id": "C09.F1.a1",
+       "name": "Smite the Marked"
+      },
+      {
+       "id": "C09.F1.a2",
+       "name": "Cut Down the Wounded"
+      }
+     ]
+    },
+    {
+     "id": "C09.F2",
+     "name": "Blood Chorister",
+     "look": "a pale singer in a salt-stiff surplice, lips stained red, humming as it feeds",
+     "abilities": [
+      {
+       "id": "C09.F2.a1",
+       "name": "Punish the Marked"
+      },
+      {
+       "id": "C09.F2.a2",
+       "name": "Reaping Chorus"
+      }
+     ]
+    },
+    {
+     "id": "C09.F3",
+     "name": "Frenzied Conductor",
+     "look": "a gaunt conductor with a bone baton, trembling as the hymn rises",
+     "abilities": [
+      {
+       "id": "C09.F3.a1",
+       "name": "Lunging Baton"
+      },
+      {
+       "id": "C09.F3.a2",
+       "name": "Point the Baton"
+      },
+      {
+       "id": "C09.F3.a3",
+       "name": "Fork Throw and Shift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "groupName": "Waking Tomb Guardians",
+   "foes": [
+    {
+     "id": "C10.F1",
+     "name": "Stone Sentinel",
+     "look": "a granite tomb-door carved with legs and a spear-slit face, dust sifting from it",
+     "abilities": [
+      {
+       "id": "C10.F1.a1",
+       "name": "Stone Blade"
+      },
+      {
+       "id": "C10.F1.a2",
+       "name": "Cover the Sentinels"
+      },
+      {
+       "id": "C10.F1.a3",
+       "name": "Stone Sweep"
+      }
+     ]
+    },
+    {
+     "id": "C10.F2",
+     "name": "Basalt Warden",
+     "look": "a broad black-stone warden with a cracked helm, older and heavier than the rest",
+     "abilities": [
+      {
+       "id": "C10.F2.a1",
+       "name": "Basalt Chop"
+      },
+      {
+       "id": "C10.F2.a2",
+       "name": "Shelter the Tomb"
+      },
+      {
+       "id": "C10.F2.a3",
+       "name": "Basalt Sweep"
+      }
+     ]
+    },
+    {
+     "id": "C10.F3",
+     "name": "Glyph Seer",
+     "look": "a cracked slab idol hovering behind the wardens, glowing glyphs for eyes",
+     "abilities": [
+      {
+       "id": "C10.F3.a1",
+       "name": "Blinding Flash"
+      },
+      {
+       "id": "C10.F3.a2",
+       "name": "Binding Rune"
+      },
+      {
+       "id": "C10.F3.a3",
+       "name": "Tomb Whisper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "groupName": "Pass Deserters",
+   "foes": [
+    {
+     "id": "C11.F1",
+     "name": "Deserter Sergeant",
+     "look": "a scarred ex-sergeant with a notched sword and dented breastplate, shield up",
+     "abilities": [
+      {
+       "id": "C11.F1.a1",
+       "name": "Strike and Counter"
+      },
+      {
+       "id": "C11.F1.a2",
+       "name": "Shield Advance"
+      }
+     ]
+    },
+    {
+     "id": "C11.F2",
+     "name": "Deserter Enforcer",
+     "look": "a hard-eyed deserter with a spiked mace, watching for the one who flinches",
+     "abilities": [
+      {
+       "id": "C11.F2.a1",
+       "name": "Strike the Marked"
+      },
+      {
+       "id": "C11.F2.a2",
+       "name": "Pick Off the Weakest"
+      }
+     ]
+    },
+    {
+     "id": "C11.F3",
+     "name": "Deserter Scout",
+     "look": "a lean scout in a stolen officer cloak, waving a red signal flag",
+     "abilities": [
+      {
+       "id": "C11.F3.a1",
+       "name": "Thrown Axe"
+      },
+      {
+       "id": "C11.F3.a2",
+       "name": "Flag the Target"
+      },
+      {
+       "id": "C11.F3.a3",
+       "name": "Stunning Flare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "groupName": "Frozen Honour Guard",
+   "foes": [
+    {
+     "id": "C12.F1",
+     "name": "Rimed Shieldbearer",
+     "look": "a quick dead knight in an ice-furred cloak, kite shield bearing the king crest",
+     "abilities": [
+      {
+       "id": "C12.F1.a1",
+       "name": "Longsword Cut"
+      },
+      {
+       "id": "C12.F1.a2",
+       "name": "Shield the Line"
+      }
+     ]
+    },
+    {
+     "id": "C12.F2",
+     "name": "Dead Drillmaster",
+     "look": "a hollow-eyed drill sergeant in rimed plate, barking orders, bone plate on its arm",
+     "abilities": [
+      {
+       "id": "C12.F2.a1",
+       "name": "Dread Bark"
+      },
+      {
+       "id": "C12.F2.a2",
+       "name": "Cover the Ranks"
+      },
+      {
+       "id": "C12.F2.a3",
+       "name": "Raise Bone Guard"
+      }
+     ]
+    },
+    {
+     "id": "C12.F3",
+     "name": "Court Necromancer",
+     "look": "a thin dead mage in royal robes, rot-green light in its skeletal palms",
+     "abilities": [
+      {
+       "id": "C12.F3.a1",
+       "name": "Rot Bolt"
+      },
+      {
+       "id": "C12.F3.a2",
+       "name": "Raise Conscript"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

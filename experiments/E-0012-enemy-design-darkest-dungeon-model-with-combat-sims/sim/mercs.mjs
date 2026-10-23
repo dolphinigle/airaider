@@ -6,7 +6,7 @@
 // mercAt(seed, level, progress) → a merc def for engine.newFight (SCHEMA.md). squad(seed, level, mode) → 4 defs in rank order.
 import { makeRecruit } from '../../E-0011-recruit-randomness/recruit.mjs';
 import { run as skillRun, MERC_QUESTS } from '../../E-0010-skill-ups-combat-only/skills.mjs';
-import { ability, withMods, withElement, skillAttrs, isDamaging, GENERIC, ELEMENTS } from './abilities.mjs';
+import { ability, withMods, withElement, skillAttrs, isDamaging, GENERIC, ELEMENTS, WEAPON, MAGIC, ABILITIES_RAW } from './abilities.mjs';
 import { equip, coinsFor } from './engine.mjs';
 import { P } from './params.mjs';
 
@@ -29,8 +29,28 @@ export const questsTo = level => MERC_QUESTS.slice(0, level - 1).reduce((a, b) =
 // skill level rule (E-0010 run(), used as is): starting skills from quest 0, the Lv 3 skill from quest questsTo(3)
 export const skillLevel = (level, star, fromLv = 1) => (level < fromLv ? 0 : skillRun(questsTo(level), star, questsTo(fromLv)));
 
+// round 3: the E-0011 recruit bug fixed here (recruit.mjs is not ours). Its rule "the first ability of a weapon/magic skill is a 0-cd attack" tests the power
+// column for any '%', so a heal or shield card passed (5% of Lv 1 recruits had no attack). Fix: if a weapon/magic skill's first pre-rolled ability is not a
+// 0-cd damaging card, the first later pre-rolled one that is moves into slot 1 (the two swap names and stars; levels and mod counts stay with the slot);
+// if none is, slot 1 gets a 0-cd damaging card of that skill, low stars likelier, from a separate rng (every other roll unchanged).
+const zeroCdAtk = a => a && isDamaging(a) && !a.cd && a.usesBattle == null && a.usesQuest == null;
+export function fixRecruit(m, seed) {
+  let fixed = 0; const r = rng(seed ^ 0xf1c5);
+  for (const k of [...m.battle, ...m.lv3]) {
+    if (!(WEAPON.has(k.name) || MAGIC.has(k.name)) || !k.abil?.length || zeroCdAtk(ABILITIES_RAW[k.name]?.[k.abil[0].name])) continue;
+    const j = k.abil.findIndex((a, i) => i > 0 && zeroCdAtk(ABILITIES_RAW[k.name][a.name]));
+    const [a0] = k.abil;
+    if (j > 0) { const aj = k.abil[j]; k.abil = k.abil.map((a, i) => (i === 0 ? { ...a0, name: aj.name, star: aj.star } : i === j ? { ...aj, name: a0.name, star: a0.star } : a)); }
+    else { const have = new Set(k.abil.map(a => a.name)), c = Object.values(ABILITIES_RAW[k.name]).filter(a => zeroCdAtk(a) && !have.has(a.name)); if (!c.length) continue;
+      let x = r() * c.reduce((s, a) => s + 1 / (a.star || 1), 0), pick = c.at(-1); for (const a of c) if ((x -= 1 / (a.star || 1)) <= 0) { pick = a; break; }
+      k.abil = [{ ...a0, name: pick.name, star: pick.star }, ...k.abil.slice(1)]; }
+    fixed++;
+  }
+  return fixed;
+}
+// opt: { raw: true } = the E-0007 card numbers (ABILITIES_RAW; levelTable's basis), element, params
 export function mercAt(seed, level = 1, progress = 0, opt = {}) {
-  const m = makeRecruit(seed, progress), r = rng(seed ^ 0x5eed1);
+  const m = makeRecruit(seed, progress), r = rng(seed ^ 0x5eed1), recruitFix = fixRecruit(m, seed);
   const lv3 = m.lv3[Math.floor(r() * m.lv3.length)], element = Object.keys(ELEMENTS)[Math.floor(r() * 4)];   // rolled first so every level agrees
   const st = { ...m.stats }, coinsLog = [];
   for (let lv = 2; lv <= level; lv++) coinsLog.push(levelUp(r, st, m.talents));
@@ -39,7 +59,7 @@ export function mercAt(seed, level = 1, progress = 0, opt = {}) {
   for (const k of battle) {
     const lvl = skillLevel(level, k.star, k.from); skills[k.name] = { lvl, attrs: skillAttrs(k.name), star: k.star };
     for (const a of k.abil) if (a.at <= lvl) {
-      let ab = withMods(ability(k.name, a.name), a.mods, opt.params || P);
+      let ab = withMods(ability(k.name, a.name, opt.raw), a.mods, opt.params || P);
       if (k.name === 'Ancient Blood') ab = withElement(ab, opt.element || element);
       if (abilities.some(x => x.name === ab.name)) ab = { ...ab, name: `${ab.name} (${k.name})` };   // same base name in two skills (Holy and Doctor 'Heal Ally'): the engine keys coins, cooldowns and uses by name
       abilities.push(ab); unlocked.push({ skill: k.name, name: a.name, star: a.star, mods: a.mods, at: a.at });
@@ -49,7 +69,7 @@ export function mercAt(seed, level = 1, progress = 0, opt = {}) {
   let generic = false; if (!abilities.some(a => isDamaging(a) && !a.cd)) { abilities.unshift(GENERIC.Smash); generic = true; }
   const name = NAMES[Math.abs(seed * 7 + 3) % NAMES.length];
   const def = { name, lvl: level, attrs: st, skills, abilities, stress: 0,
-    info: { seed, race: m.race, star: m.star, talents: m.talents, traits: m.traits, lv3Offer: m.lv3.map(k => k.name), lv3: level >= 3 ? lv3.name : null, element: battle.some(k => k.name === 'Ancient Blood') ? opt.element || element : null, unlocked, generic, coins: coinsLog } };
+    info: { seed, race: m.race, star: m.star, talents: m.talents, traits: m.traits, lv3Offer: m.lv3.map(k => k.name), lv3: level >= 3 ? lv3.name : null, element: battle.some(k => k.name === 'Ancient Blood') ? opt.element || element : null, unlocked, generic, coins: coinsLog, recruitFix } };
   def.equipped = equip(def).map(a => a.name);
   return def;
 }

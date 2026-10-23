@@ -1,0 +1,3662 @@
+{
+ "made": "node exp/q4-skin.mjs prep",
+ "K": {
+  "hp": 2.6,
+  "dmg": 0.25,
+  "budget": 4,
+  "dealer": "r3"
+ },
+ "fingerprint": "C01:Bruiser/1//Bandit Brawler/Strike and Riposte+Cleave+Swing Through on Kill|Skirmisher/2//Bandit Cutter/Bleeding Throw+Strike the Bleeding|Skirmisher/3/Riposting/Bandit Cutter/Bleeding Throw+Throw|Striker/1//Bandit Shooter/Close Shot+Back-Rank Shot+Bleeding Shot\nC02:Guard/1//Bone Warden/Grave Slash+Guard the Fallen|Horror/1//Bone Wailer/Haunting Touch+Gaze of Doubt|Healer/2//Bone Mender/Death Knell+Unholy Mend\nC03:Bruiser/1//Feral Brawler/Nibble+Guard the Fallen+Grave Slash|Brute/2//Feral Hulk/Slam+Bellow\nC04:Payoff/3/Volatile/Cultist Hunter/Prey Strike+Strike the Weakest|Marker/1//Cultist Spotter/Bleeding Throw+Mark Target|Horror/1//Cultist Wailer/Gaze of Doubt+Wail\nC05:Bruiser/1//Iron Brawler/Nibble+Bone Bash|Brute/2//Iron Hulk/Slam+Bellow+Sweep\nC06:Skirmisher/2//Bandit Cutter/Poison Throw+Deep Throw and Step|Payoff/1//Bandit Hunter/Prey Strike+Execute Outright|Marker/2//Bandit Spotter/Throw and Step In+Mark Target\nC07:Guard/4/Charging+Warded/Bone Warden/Grave Slash+Guard the Fallen|Brute/1//Bone Hulk/Slam+Stomp\nC08:Bruiser/1//Feral Brawler/Grave Slash+Guard the Fallen|Payoff/1//Feral Hunter/Prey Strike+Claw+Weakening Howl|Marker/2//Feral Spotter/Pounce+Mark Prey+Pounce on the Marked Prey\nC09:Payoff/2//Cultist Hunter/Prey Strike+Finishing Blow|Payoff/3/Vampiric/Cultist Hunter/Prey Strike+Two-Foe Finishing Blow|Marker/3/Enraged/Cultist Spotter/Throw and Step In+Mark Target+Deep Throw and Step\nC10:Guard/1//Iron Warden/Grave Slash+Guard the Fallen+Rattling Sweep|Guard/2//Iron Warden/Grave Slash+Guard the Fallen+Rattling Sweep|Caster/1//Iron Hexer/Gaze of Doubt+Numbing Sting+Dread Whisper\nC11:Bruiser/2//Bandit Brawler/Strike and Riposte+Rank-Adapting Strike|Payoff/1//Bandit Hunter/Prey Strike+Strike the Weakest|Marker/1//Bandit Spotter/Throw+Mark Target+Stunning Flash\nC12:Guard/3/Hasted/Bone Warden/Grave Slash+Guard the Fallen|Guard/2//Bone Warden/Death Knell+Guard the Fallen+Bone Shield|Summoner/2//Bone Caller/Hex Bolt+Call Fodder",
+ "contexts": [
+  {
+   "id": "C01",
+   "family": "Bandits",
+   "L": 1,
+   "premise": "smugglers holding a flooded lighthouse",
+   "kind": "room",
+   "budget": 4,
+   "threat": 4.298,
+   "line": "Bandits · bestiary · budget 4.00 · 4 bodies / 4 ranks · threat 4.30 (107%) · Bandit Brawler, Bandit Cutter 2★, Bandit Cutter 3★ [Riposting], Bandit Shooter",
+   "foes": [
+    {
+     "id": "C01.F1",
+     "role": "Bruiser",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 15,
+     "design": "Bandit Brawler",
+     "F": [
+      {
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 7.5 Physical"
+      },
+      {
+       "base": "Slash",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 8 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C01.F1.a1",
+       "base": "Strike and Riposte",
+       "text": "from rank 1 → 1 merc in rank 1: 7.5 Physical; it gains Riposte 3.7 ×1 charge"
+      },
+      {
+       "id": "C01.F1.a2",
+       "base": "Cleave",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.2 Physical each"
+      },
+      {
+       "id": "C01.F1.a3",
+       "base": "Swing Through on Kill",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.9 Physical; on a kill: the hit carries to the next merc in reach"
+      }
+     ],
+     "C": [
+      {
+       "id": "C01.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Strike and Riposte",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from rank 1 → 1 merc in rank 1: 7.5 Physical; it gains Riposte 3.7 ×1 charge",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from rank 1 → 1 merc in rank 1: 5 Fire; Burn 1.7/turn ×3 rounds (60% to land); it gains Riposte 3.7 ×1 charge",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from rank 1 → 1 merc in rank 1: 5 Chaos; Poison 1.7/turn ×3 rounds (60% to land); it gains Riposte 3.7 ×1 charge",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C01.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Cleave",
+       "price": 1.4,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 5.2 Physical each",
+         "price": 1.4
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.5 Chaos each; Poison 1.2/turn ×3 rounds (60% to land)",
+         "price": 1.399
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.5 Physical each; Bleed 1.2/turn ×3 rounds (60% to land)",
+         "price": 1.399
+        }
+       ]
+      },
+      {
+       "id": "C01.F1.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Swing Through on Kill",
+       "price": 1.2,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.9 Physical; on a kill: the hit carries to the next merc in reach",
+         "price": 1.2
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.6 Chaos; Weakened ×2 rounds (60% to land); on a kill: the hit carries to the next merc in reach",
+         "price": 1.2
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8 Frost; Chilled ×2 rounds (60% to land); on a kill: the hit carries to the next merc in reach",
+         "price": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C01.F2",
+     "role": "Skirmisher",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 9,
+     "design": "Bandit Cutter",
+     "F": [
+      {
+       "base": "Deep Throw and Step",
+       "text": "from ranks 1-3 → 1 merc in ranks 2-4: 7.7 Physical; steps 1 rank forward or back"
+      },
+      {
+       "base": "Poison Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4.6 Physical; Poison 1.6/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.9 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C01.F2.a1",
+       "base": "Bleeding Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.7 Physical; Bleed 2.7/turn ×3 rounds (60% to land)"
+      },
+      {
+       "id": "C01.F2.a2",
+       "base": "Strike the Bleeding",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.4 Physical; +50% vs a Bleeding target"
+      }
+     ],
+     "C": [
+      {
+       "id": "C01.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Bleeding Throw",
+       "price": 1.504,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.7 Physical; Bleed 2.7/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.7 Chaos; Poison 2.7/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.4 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1.504
+        }
+       ]
+      },
+      {
+       "id": "C01.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Strike the Bleeding",
+       "price": 0.96,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.4 Physical; +50% vs a Bleeding target",
+         "price": 0.96
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 6.2 Lightning; Shocked ×1 hit (60% to land); +50% vs a Bleeding target",
+         "price": 0.96
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 6.5 Frost; Chilled ×2 rounds (60% to land); +50% vs a Bleeding target",
+         "price": 0.96
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C01.F3",
+     "role": "Skirmisher",
+     "star": 3,
+     "mods": [
+      "Riposting"
+     ],
+     "ranks": [
+      3
+     ],
+     "hp": 9,
+     "design": "Bandit Cutter",
+     "F": [
+      {
+       "base": "Deep Throw and Step",
+       "text": "from ranks 1-3 → 1 merc in ranks 2-4: 7.7 Physical; steps 1 rank forward or back"
+      },
+      {
+       "base": "Poison Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4.6 Physical; Poison 1.6/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.9 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C01.F3.a1",
+       "base": "Bleeding Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.7 Physical; Bleed 2.7/turn ×3 rounds (60% to land)"
+      },
+      {
+       "id": "C01.F3.a2",
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.9 Physical"
+      }
+     ],
+     "C": [
+      {
+       "id": "C01.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Bleeding Throw",
+       "price": 1.504,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.7 Physical; Bleed 2.7/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.7 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.4 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1.504
+        }
+       ]
+      },
+      {
+       "id": "C01.F3.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Throw",
+       "price": 0.9,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.9 Physical",
+         "price": 0.9
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 0.9
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4.6 Physical; Bleed 1.6/turn ×3 rounds (60% to land)",
+         "price": 0.899
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C01.F4",
+     "role": "Striker",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      4
+     ],
+     "hp": 10,
+     "design": "Bandit Shooter",
+     "F": [
+      {
+       "base": "Bleeding Shot",
+       "text": "from ranks 3-4 → 1 merc in ranks 2-4: 8.2 Physical; Bleed 2.9/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Close Shot",
+       "text": "from ranks 2-4 → 1 merc in ranks 1-2: 4.9 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C01.F4.a1",
+       "base": "Close Shot",
+       "text": "from ranks 2-4 → 1 merc in ranks 1-2: 8.2 Physical"
+      },
+      {
+       "id": "C01.F4.a2",
+       "base": "Back-Rank Shot",
+       "text": "from ranks 3-4 → 1 merc in ranks 3-4: 10.7 Physical"
+      },
+      {
+       "id": "C01.F4.a3",
+       "base": "Bleeding Shot",
+       "text": "from ranks 3-4 → 1 merc in ranks 2-4: 5.7 Physical; Bleed 2/turn ×3 rounds (60% to land)"
+      }
+     ],
+     "C": [
+      {
+       "id": "C01.F4.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Close Shot",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-4 → 1 merc in ranks 1-2: 8.2 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-4 → 1 merc in ranks 1-2: 7 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-4 → 1 merc in ranks 1-2: 5.4 Fire; Burn 1.9/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C01.F4.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Back-Rank Shot",
+       "price": 1.3,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 3-4 → 1 merc in ranks 3-4: 10.7 Physical",
+         "price": 1.3
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 3-4 → 1 merc in ranks 3-4: 7.1 Physical; Bleed 2.5/turn ×3 rounds (60% to land)",
+         "price": 1.299
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 3-4 → 1 merc in ranks 3-4: 9.4 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1.3
+        }
+       ]
+      },
+      {
+       "id": "C01.F4.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Bleeding Shot",
+       "price": 1.053,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 3-4 → 1 merc in ranks 2-4: 5.7 Physical; Bleed 2/turn ×3 rounds (60% to land)",
+         "price": 1.053
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 3-4 → 1 merc in ranks 2-4: 5.7 Fire; Burn 2/turn ×3 rounds (60% to land)",
+         "price": 1.053
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 3-4 → 1 merc in ranks 2-4: 7.2 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1.053
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "family": "Undead",
+   "L": 1,
+   "premise": "drowned sailors climbing out of a sunken chapel crypt",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 3.038,
+   "line": "Undead · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 3.04 (101%) · Bone Warden, Bone Wailer, Bone Mender 2★",
+   "foes": [
+    {
+     "id": "C02.F1",
+     "role": "Guard",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 21,
+     "design": "Bone Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.5 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 2.6 shield [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C02.F1.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.5 Physical"
+      },
+      {
+       "id": "C02.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "C": [
+      {
+       "id": "C02.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.5 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3 Physical; Bleed 1/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.8 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C02.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "iron",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "grim",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C02.F2",
+     "role": "Horror",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 10,
+     "design": "Bone Wailer",
+     "F": [
+      {
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.7 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "base": "Dread Whisper",
+       "text": "from ranks 2-4 → 1 merc at any rank: 0.7 Physical; +8 stress"
+      },
+      {
+       "base": "Haunting Touch",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 2.2 Physical; +4 stress"
+      }
+     ],
+     "N": [
+      {
+       "id": "C02.F2.a1",
+       "base": "Haunting Touch",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.7 Physical; +4 stress"
+      },
+      {
+       "id": "C02.F2.a2",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 1.5 Physical; Blinded ×2 flips (60% to land)"
+      }
+     ],
+     "C": [
+      {
+       "id": "C02.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Haunting Touch",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.7 Physical; +4 stress",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 2.5 Physical; +4 stress; Bleed 0.9/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.3 Frost; +4 stress; Chilled ×2 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C02.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Gaze of Doubt",
+       "price": 0.55,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Blinded",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.5 Physical; Blinded ×2 flips (60% to land)",
+         "price": 0.55
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.5 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 0.55
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.4 Fire; Burn 0.5/turn ×3 rounds (60% to land)",
+         "price": 0.55
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C02.F3",
+     "role": "Healer",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 11,
+     "design": "Bone Mender",
+     "F": [
+      {
+       "base": "Death Knell",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.4 Physical; +4 stress"
+      },
+      {
+       "base": "Unholy Mend",
+       "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C02.F3.a1",
+       "base": "Death Knell",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.4 Physical; +4 stress"
+      },
+      {
+       "id": "C02.F3.a2",
+       "base": "Unholy Mend",
+       "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C02.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Death Knell",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-4 → 1 merc at any rank: 3.4 Physical; +4 stress",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 2-4 → 1 merc at any rank: 2.3 Chaos; +4 stress; Poison 0.8/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 2-4 → 1 merc at any rank: 2.3 Physical; +4 stress; Bleed 0.8/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C02.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Unholy Mend",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "arcane",
+         "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "iron",
+         "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "family": "Beasts",
+   "L": 2,
+   "premise": "a wolf pack denning in a burned-out mill",
+   "kind": "room",
+   "budget": 4,
+   "threat": 3.883,
+   "line": "Beasts · bestiary · budget 4.00 · 2 bodies / 3 ranks · threat 3.88 (97%) · Feral Brawler, Feral Hulk 2★ · stunner 1",
+   "foes": [
+    {
+     "id": "C03.F1",
+     "role": "Bruiser",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 16,
+     "design": "Feral Brawler",
+     "F": [
+      {
+       "base": "Swarm Bite",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Physical; light Bleed 1.7/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Skitter Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 5.6 Physical; steps 1 rank forward or back"
+      }
+     ],
+     "N": [
+      {
+       "id": "C03.F1.a1",
+       "base": "Nibble",
+       "text": "from any rank → 1 merc in ranks 1-2: 8 Physical"
+      },
+      {
+       "id": "C03.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "id": "C03.F1.a3",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8 Physical"
+      }
+     ],
+     "C": [
+      {
+       "id": "C03.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Nibble",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from any rank → 1 merc in ranks 1-2: 8 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from any rank → 1 merc in ranks 1-2: 5.3 Chaos; Poison 1.9/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from any rank → 1 merc in ranks 1-2: 5.3 Fire; Burn 1.9/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C03.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "rotten",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "holy",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "arcane",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "C03.F1.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.1 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 5.3 Chaos; Poison 1.9/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C03.F2",
+     "role": "Brute",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      2,
+      3
+     ],
+     "hp": 45,
+     "design": "Feral Hulk",
+     "F": [
+      {
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.9 Physical"
+      },
+      {
+       "base": "Stomp",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 9.1 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+      },
+      {
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 7.8 Physical each"
+      }
+     ],
+     "N": [
+      {
+       "id": "C03.F2.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.9 Physical"
+      },
+      {
+       "id": "C03.F2.a2",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C03.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Slam",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.9 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.6 Chaos; Poison 3/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.6 Fire; Burn 3/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C03.F2.a2",
+       "slot": "secondary",
+       "kind": "debuff",
+       "base": "Bellow",
+       "price": 0.36,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Slowed",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]",
+         "price": 0.36
+        },
+        {
+         "id": 1,
+         "flavor": "Blinded",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Blinded ×2 flips (36% to land) [cooldown 3]",
+         "price": 0.36
+        },
+        {
+         "id": 2,
+         "flavor": "Exposed",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Exposed ×2 rounds (30% to land) [cooldown 3]",
+         "price": 0.36
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "family": "Cult",
+   "L": 3,
+   "premise": "candle-cultists who seized a village granary",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 3.551,
+   "line": "Cult · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 3.55 (118%) · Cultist Hunter 3★ [Volatile], Cultist Spotter, Cultist Wailer",
+   "foes": [
+    {
+     "id": "C04.F1",
+     "role": "Payoff",
+     "star": 3,
+     "mods": [
+      "Volatile"
+     ],
+     "ranks": [
+      1
+     ],
+     "hp": 20,
+     "design": "Cultist Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.3 Physical"
+      },
+      {
+       "base": "Hastening Kill",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.6 Physical; on a kill: gains Haste ×2 rounds"
+      }
+     ],
+     "N": [
+      {
+       "id": "C04.F1.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C04.F1.a2",
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.3 Physical"
+      }
+     ],
+     "C": [
+      {
+       "id": "C04.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.3 Chaos; Weakened ×2 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.9 Physical; Bleed 2.1/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C04.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Strike the Weakest",
+       "price": 0.7,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.3 Physical",
+         "price": 0.7
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 4.7 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 0.7
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 4.2 Chaos; Poison 1.5/turn ×3 rounds (60% to land)",
+         "price": 0.699
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C04.F2",
+     "role": "Marker",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 14,
+     "design": "Cultist Spotter",
+     "F": [
+      {
+       "base": "Throw and Step In",
+       "text": "from ranks 2-3 → 1 merc in ranks 1-3: 5.2 Physical; steps forward 1 rank"
+      },
+      {
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "N": [
+      {
+       "id": "C04.F2.a1",
+       "base": "Bleeding Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.2 Physical; Bleed 1.8/turn ×3 rounds (60% to land)"
+      },
+      {
+       "id": "C04.F2.a2",
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "C": [
+      {
+       "id": "C04.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Bleeding Throw",
+       "price": 1.504,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.2 Physical; Bleed 1.8/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.2 Chaos; Poison 1.8/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 2,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.8 Physical",
+         "price": 1.504
+        }
+       ]
+      },
+      {
+       "id": "C04.F2.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Mark Target",
+       "price": 0.18,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 1,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C04.F3",
+     "role": "Horror",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 14,
+     "design": "Cultist Wailer",
+     "F": [
+      {
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 4.3 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "base": "Dread Whisper",
+       "text": "from ranks 2-4 → 1 merc at any rank: 0.9 Physical; +8 stress"
+      },
+      {
+       "base": "Wail",
+       "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C04.F3.a1",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 4.3 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "id": "C04.F3.a2",
+       "base": "Wail",
+       "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C04.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Gaze of Doubt",
+       "price": 1.15,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Blinded",
+         "text": "from ranks 2-4 → 1 merc at any rank: 4.3 Physical; Blinded ×2 flips (60% to land)",
+         "price": 1.15
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-4 → 1 merc at any rank: 3.3 Fire; Burn 1.2/turn ×3 rounds (60% to land)",
+         "price": 1.151
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 2-4 → 1 merc at any rank: 3.3 Physical; Bleed 1.2/turn ×3 rounds (60% to land)",
+         "price": 1.151
+        }
+       ]
+      },
+      {
+       "id": "C04.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Wail",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "holy",
+         "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "arcane",
+         "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "grim",
+         "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "family": "Constructs",
+   "L": 4,
+   "premise": "clockwork sentries guarding a dead alchemist's vault",
+   "kind": "room",
+   "budget": 4,
+   "threat": 3.883,
+   "line": "Constructs · bestiary · budget 4.00 · 2 bodies / 3 ranks · threat 3.88 (97%) · Iron Brawler, Iron Hulk 2★",
+   "foes": [
+    {
+     "id": "C05.F1",
+     "role": "Bruiser",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 25,
+     "design": "Iron Brawler",
+     "F": [
+      {
+       "base": "Nibble",
+       "text": "from any rank → 1 merc in ranks 1-2: 9.3 Physical"
+      },
+      {
+       "base": "Swarm Bite",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.6 Physical; light Bleed 1.1/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 4.2 shield [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C05.F1.a1",
+       "base": "Nibble",
+       "text": "from any rank → 1 merc in ranks 1-2: 9.3 Physical"
+      },
+      {
+       "id": "C05.F1.a2",
+       "base": "Bone Bash",
+       "text": "from rank 1 → 1 merc in rank 1: 5.6 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C05.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Nibble",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from any rank → 1 merc in ranks 1-2: 9.3 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from any rank → 1 merc in ranks 1-2: 7.9 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from any rank → 1 merc in ranks 1-2: 6.2 Chaos; Poison 2.2/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C05.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Bone Bash",
+       "price": 0.6,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from rank 1 → 1 merc in rank 1: 5.6 Physical; Stun ×1 turn (60% to land) [cooldown 3]",
+         "price": 0.6
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from rank 1 → 1 merc in rank 1: 4.2 Lightning; Stun ×1 turn (60% to land); Shocked ×1 hit (60% to land) [cooldown 3]",
+         "price": 0.6
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from rank 1 → 1 merc in rank 1: 3.7 Physical; Stun ×1 turn (60% to land); Bleed 1.3/turn ×3 rounds (60% to land) [cooldown 3]",
+         "price": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C05.F2",
+     "role": "Brute",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      2,
+      3
+     ],
+     "hp": 69,
+     "design": "Iron Hulk",
+     "F": [
+      {
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.9 Physical"
+      },
+      {
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C05.F2.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.9 Physical"
+      },
+      {
+       "id": "C05.F2.a2",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      },
+      {
+       "id": "C05.F2.a3",
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 8.9 Physical each"
+      }
+     ],
+     "C": [
+      {
+       "id": "C05.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Slam",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.9 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.9 Fire; Burn 3.5/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 13.1 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C05.F2.a2",
+       "slot": "secondary",
+       "kind": "debuff",
+       "base": "Bellow",
+       "price": 0.36,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Slowed",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]",
+         "price": 0.36
+        },
+        {
+         "id": 1,
+         "flavor": "Weakened",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Weakened ×2 rounds (30% to land) [cooldown 3]",
+         "price": 0.36
+        },
+        {
+         "id": 2,
+         "flavor": "Chilled",
+         "text": "from ranks 1-2 → every merc: +4 stress each; Chilled ×2 rounds (45% to land) [cooldown 3]",
+         "price": 0.36
+        }
+       ]
+      },
+      {
+       "id": "C05.F2.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Sweep",
+       "price": 1.2,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 8.9 Physical each",
+         "price": 1.2
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 5.9 Chaos each; Poison 2.1/turn ×3 rounds (60% to land)",
+         "price": 1.2
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 7.2 Frost each; Chilled ×2 rounds (60% to land)",
+         "price": 1.2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "family": "Bandits",
+   "L": 5,
+   "premise": "toll-takers fortifying a ruined bridge fort",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 2.935,
+   "line": "Bandits · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 2.94 (98%) · Bandit Cutter 2★, Bandit Hunter, Bandit Spotter 2★",
+   "foes": [
+    {
+     "id": "C06.F1",
+     "role": "Skirmisher",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 16,
+     "design": "Bandit Cutter",
+     "F": [
+      {
+       "base": "Deep Throw and Step",
+       "text": "from ranks 1-3 → 1 merc in ranks 2-4: 10.2 Physical; steps 1 rank forward or back"
+      },
+      {
+       "base": "Poison Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.1 Physical; Poison 2.2/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 9.2 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C06.F1.a1",
+       "base": "Poison Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.2 Physical; Poison 3.6/turn ×3 rounds (60% to land)"
+      },
+      {
+       "id": "C06.F1.a2",
+       "base": "Deep Throw and Step",
+       "text": "from ranks 1-3 → 1 merc in ranks 2-4: 11.3 Physical; steps 1 rank forward or back"
+      }
+     ],
+     "C": [
+      {
+       "id": "C06.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Poison Throw",
+       "price": 1.504,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.2 Physical; Poison 3.6/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.2 Physical; Bleed 3.6/turn ×3 rounds (60% to land)",
+         "price": 1.504
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 14.2 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1.504
+        }
+       ]
+      },
+      {
+       "id": "C06.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Deep Throw and Step",
+       "price": 1.1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 11.3 Physical; steps 1 rank forward or back",
+         "price": 1.1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 7.5 Chaos; Poison 2.6/turn ×3 rounds (60% to land); steps 1 rank forward or back",
+         "price": 1.099
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 7.5 Fire; Burn 2.6/turn ×3 rounds (60% to land); steps 1 rank forward or back",
+         "price": 1.099
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C06.F2",
+     "role": "Payoff",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 24,
+     "design": "Bandit Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.2 Physical"
+      },
+      {
+       "base": "Reaching Execution",
+       "text": "from ranks 2-3 → 1 merc in ranks 2-3: 3.6 Physical; up to +150% the more HP the target has lost"
+      }
+     ],
+     "N": [
+      {
+       "id": "C06.F2.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C06.F2.a2",
+       "base": "Execute Outright",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.3 Physical; finishes a target under 20% HP"
+      }
+     ],
+     "C": [
+      {
+       "id": "C06.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.9 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.9 Chaos; Poison 2.1/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.3 Chaos; Weakened ×2 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C06.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Execute Outright",
+       "price": 0.48,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.3 Physical; finishes a target under 20% HP",
+         "price": 0.48
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 2.8 Chaos; Poison 1/turn ×3 rounds (60% to land); finishes a target under 20% HP",
+         "price": 0.48
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.2 Frost; Chilled ×2 rounds (60% to land); finishes a target under 20% HP",
+         "price": 0.48
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C06.F3",
+     "role": "Marker",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 21,
+     "design": "Bandit Spotter",
+     "F": [
+      {
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.8 Physical"
+      },
+      {
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "N": [
+      {
+       "id": "C06.F3.a1",
+       "base": "Throw and Step In",
+       "text": "from ranks 2-3 → 1 merc in ranks 1-3: 6.8 Physical; steps forward 1 rank"
+      },
+      {
+       "id": "C06.F3.a2",
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "C": [
+      {
+       "id": "C06.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Throw and Step In",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 6.8 Physical; steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 4.5 Fire; Burn 1.6/turn ×3 rounds (60% to land); steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 5.8 Lightning; Shocked ×1 hit (60% to land); steps forward 1 rank",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C06.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Mark Target",
+       "price": 0.18,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 1,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "family": "Undead",
+   "L": 6,
+   "premise": "a plague pit beneath a city hospital",
+   "kind": "room",
+   "budget": 4,
+   "threat": 4.168,
+   "line": "Undead · bestiary · budget 4.00 · 2 bodies / 3 ranks · threat 4.17 (104%) · Bone Warden 4★ [Charging+Warded], Bone Hulk",
+   "foes": [
+    {
+     "id": "C07.F1",
+     "role": "Guard",
+     "star": 4,
+     "mods": [
+      "Charging",
+      "Warded"
+     ],
+     "ranks": [
+      1
+     ],
+     "hp": 54,
+     "design": "Bone Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.3 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 6.2 shield [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C07.F1.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.3 Physical"
+      },
+      {
+       "id": "C07.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "C": [
+      {
+       "id": "C07.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.3 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.8 Fire; Burn 1.7/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 6 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C07.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "holy",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "shadow",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C07.F2",
+     "role": "Brute",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2,
+      3
+     ],
+     "hp": 81,
+     "design": "Bone Hulk",
+     "F": [
+      {
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.8 Physical"
+      },
+      {
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 8.9 Physical each"
+      },
+      {
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C07.F2.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.8 Physical"
+      },
+      {
+       "id": "C07.F2.a2",
+       "base": "Stomp",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 10.4 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C07.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Slam",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 14.8 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.1 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.8 Chaos; Poison 3.4/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C07.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Stomp",
+       "price": 0.7,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in rank 1: 10.4 Physical; Stun ×1 turn (60% to land) [cooldown 3]",
+         "price": 0.7
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in rank 1: 8.6 Frost; Stun ×1 turn (60% to land); Chilled ×2 rounds (60% to land) [cooldown 3]",
+         "price": 0.7
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in rank 1: 6.9 Fire; Stun ×1 turn (60% to land); Burn 2.4/turn ×3 rounds (60% to land) [cooldown 3]",
+         "price": 0.699
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "family": "Beasts",
+   "L": 7,
+   "premise": "giant marsh insects nesting in a peat bog",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 3.112,
+   "line": "Beasts · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 3.11 (104%) · Feral Brawler, Feral Hunter, Feral Spotter 2★",
+   "foes": [
+    {
+     "id": "C08.F1",
+     "role": "Bruiser",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 35,
+     "design": "Feral Brawler",
+     "F": [
+      {
+       "base": "Swarm Bite",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 11.2 Physical; light Bleed 2.3/turn ×3 rounds (60% to land)"
+      },
+      {
+       "base": "Skitter Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 7.9 Physical; steps 1 rank forward or back"
+      }
+     ],
+     "N": [
+      {
+       "id": "C08.F1.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 11.2 Physical"
+      },
+      {
+       "id": "C08.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "C": [
+      {
+       "id": "C08.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 11.2 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.5 Physical; Bleed 2.6/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.5 Fire; Burn 2.6/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C08.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "holy",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "iron",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C08.F2",
+     "role": "Payoff",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 29,
+     "design": "Feral Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.1 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Mark Prey",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      },
+      {
+       "base": "Beast Healing",
+       "text": "from ranks 1-3 → itself: Regen 2.9/turn ×3 rounds [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C08.F2.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.1 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C08.F2.a2",
+       "base": "Claw",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.1 Physical"
+      },
+      {
+       "id": "C08.F2.a3",
+       "base": "Weakening Howl",
+       "text": "from ranks 1-3 → every merc: Weakened ×2 rounds (60% to land) [cooldown 3]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C08.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 10.1 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.3 Chaos; Weakened ×2 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.7 Chaos; Poison 2.4/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C08.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Claw",
+       "price": 1.2,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.1 Physical",
+         "price": 1.2
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 10.3 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1.2
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 10.9 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1.2
+        }
+       ]
+      },
+      {
+       "id": "C08.F2.a3",
+       "slot": "secondary",
+       "kind": "debuff",
+       "base": "Weakening Howl",
+       "price": 0.72,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Weakened",
+         "text": "from ranks 1-3 → every merc: Weakened ×2 rounds (60% to land) [cooldown 3]",
+         "price": 0.72
+        },
+        {
+         "id": 1,
+         "flavor": "Exposed",
+         "text": "from ranks 1-3 → every merc: Exposed ×2 rounds (60% to land) [cooldown 3]",
+         "price": 0.72
+        },
+        {
+         "id": 2,
+         "flavor": "Blinded",
+         "text": "from ranks 1-3 → every merc: Blinded ×2 flips (72% to land) [cooldown 3]",
+         "price": 0.72
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C08.F3",
+     "role": "Marker",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 26,
+     "design": "Feral Spotter",
+     "F": [
+      {
+       "base": "Pounce on the Marked Prey",
+       "text": "from ranks 2-3 → a Marked merc at any rank: 7.7 Physical; steps forward 1 rank"
+      },
+      {
+       "base": "Mark Prey",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      },
+      {
+       "base": "Beast Healing",
+       "text": "from ranks 1-3 → itself: Regen 2.9/turn ×3 rounds [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C08.F3.a1",
+       "base": "Pounce",
+       "text": "from ranks 2-3 → 1 merc in ranks 1-2: 7.7 Physical; steps forward 1 rank"
+      },
+      {
+       "id": "C08.F3.a2",
+       "base": "Mark Prey",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C08.F3.a3",
+       "base": "Pounce on the Marked Prey",
+       "text": "from ranks 2-3 → a Marked merc at any rank: 8.5 Physical; steps forward 1 rank"
+      }
+     ],
+     "C": [
+      {
+       "id": "C08.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Pounce",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-2: 7.7 Physical; steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-2: 6.4 Chaos; Weakened ×2 rounds (60% to land); steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-2: 5.2 Fire; Burn 1.8/turn ×3 rounds (60% to land); steps forward 1 rank",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C08.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Mark Prey",
+       "price": 0.18,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 1,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        }
+       ]
+      },
+      {
+       "id": "C08.F3.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Pounce on the Marked Prey",
+       "price": 1.1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-3 → a Marked merc at any rank: 8.5 Physical; steps forward 1 rank",
+         "price": 1.1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 2-3 → a Marked merc at any rank: 5.7 Chaos; Poison 2/turn ×3 rounds (60% to land); steps forward 1 rank",
+         "price": 1.099
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-3 → a Marked merc at any rank: 7.4 Lightning; Shocked ×1 hit (60% to land); steps forward 1 rank",
+         "price": 1.1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "family": "Cult",
+   "L": 8,
+   "premise": "a choir singing to something beneath the salt mine",
+   "kind": "room",
+   "budget": 4,
+   "threat": 4.029,
+   "line": "Cult · bestiary · budget 4.00 · 3 bodies / 3 ranks · threat 4.03 (101%) · Cultist Hunter 2★, Cultist Hunter 3★ [Vampiric], Cultist Spotter 3★ [Enraged]",
+   "foes": [
+    {
+     "id": "C09.F1",
+     "role": "Payoff",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 36,
+     "design": "Cultist Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 8.6 Physical"
+      },
+      {
+       "base": "Hastening Kill",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 11.9 Physical; on a kill: gains Haste ×2 rounds"
+      }
+     ],
+     "N": [
+      {
+       "id": "C09.F1.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C09.F1.a2",
+       "base": "Finishing Blow",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.4 Physical; up to +150% the more HP the target has lost"
+      }
+     ],
+     "C": [
+      {
+       "id": "C09.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.2 Physical; Bleed 2.9/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.2 Fire; Burn 2.9/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C09.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Finishing Blow",
+       "price": 0.6,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.4 Physical; up to +150% the more HP the target has lost",
+         "price": 0.6
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.9 Fire; Burn 1.7/turn ×3 rounds (60% to land); up to +150% the more HP the target has lost",
+         "price": 0.6
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.9 Chaos; Poison 1.7/turn ×3 rounds (60% to land); up to +150% the more HP the target has lost",
+         "price": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C09.F2",
+     "role": "Payoff",
+     "star": 3,
+     "mods": [
+      "Vampiric"
+     ],
+     "ranks": [
+      2
+     ],
+     "hp": 37,
+     "design": "Cultist Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 8.6 Physical"
+      },
+      {
+       "base": "Hastening Kill",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 11.9 Physical; on a kill: gains Haste ×2 rounds"
+      }
+     ],
+     "N": [
+      {
+       "id": "C09.F2.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C09.F2.a2",
+       "base": "Two-Foe Finishing Blow",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.9 Physical each; up to +150% the more HP the target has lost"
+      }
+     ],
+     "C": [
+      {
+       "id": "C09.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12.4 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.2 Fire; Burn 2.9/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8.2 Chaos; Poison 2.9/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C09.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Two-Foe Finishing Blow",
+       "price": 0.96,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 5.9 Physical each; up to +150% the more HP the target has lost",
+         "price": 0.96
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.9 Physical each; Bleed 1.4/turn ×3 rounds (60% to land); up to +150% the more HP the target has lost",
+         "price": 0.96
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.7 Chaos each; Weakened ×2 rounds (60% to land); up to +150% the more HP the target has lost",
+         "price": 0.96
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C09.F3",
+     "role": "Marker",
+     "star": 3,
+     "mods": [
+      "Enraged"
+     ],
+     "ranks": [
+      3
+     ],
+     "hp": 30,
+     "design": "Cultist Spotter",
+     "F": [
+      {
+       "base": "Throw and Step In",
+       "text": "from ranks 2-3 → 1 merc in ranks 1-3: 8.2 Physical; steps forward 1 rank"
+      },
+      {
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "N": [
+      {
+       "id": "C09.F3.a1",
+       "base": "Throw and Step In",
+       "text": "from ranks 2-3 → 1 merc in ranks 1-3: 8.2 Physical; steps forward 1 rank"
+      },
+      {
+       "id": "C09.F3.a2",
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C09.F3.a3",
+       "base": "Deep Throw and Step",
+       "text": "from ranks 1-3 → 1 merc in ranks 2-4: 9.1 Physical; steps 1 rank forward or back"
+      }
+     ],
+     "C": [
+      {
+       "id": "C09.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Throw and Step In",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 8.2 Physical; steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 6.8 Chaos; Weakened ×2 rounds (60% to land); steps forward 1 rank",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-3 → 1 merc in ranks 1-3: 5.5 Fire; Burn 1.9/turn ×3 rounds (60% to land); steps forward 1 rank",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C09.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Mark Target",
+       "price": 0.18,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 1,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        }
+       ]
+      },
+      {
+       "id": "C09.F3.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Deep Throw and Step",
+       "price": 1.1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 9.1 Physical; steps 1 rank forward or back",
+         "price": 1.1
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 8.1 Frost; Chilled ×2 rounds (60% to land); steps 1 rank forward or back",
+         "price": 1.1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 2-4: 6 Chaos; Poison 2.1/turn ×3 rounds (60% to land); steps 1 rank forward or back",
+         "price": 1.099
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "family": "Constructs",
+   "L": 9,
+   "premise": "stone guardians waking in a mountain tomb",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 3.165,
+   "line": "Constructs · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 3.16 (105%) · Iron Warden, Iron Warden 2★, Iron Hexer",
+   "foes": [
+    {
+     "id": "C10.F1",
+     "role": "Guard",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 58,
+     "design": "Iron Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.6 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "N": [
+      {
+       "id": "C10.F1.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.6 Physical"
+      },
+      {
+       "id": "C10.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "id": "C10.F1.a3",
+       "base": "Rattling Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 4.2 Physical each"
+      }
+     ],
+     "C": [
+      {
+       "id": "C10.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.6 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 5 Chaos; Poison 1.8/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 5 Fire; Burn 1.8/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C10.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "rotten",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "arcane",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "C10.F1.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Rattling Sweep",
+       "price": 1.1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 4.2 Physical each",
+         "price": 1.1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 2.8 Physical each; Bleed 1/turn ×3 rounds (60% to land)",
+         "price": 1.101
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 2.8 Fire each; Burn 1/turn ×3 rounds (60% to land)",
+         "price": 1.101
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C10.F2",
+     "role": "Guard",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 64,
+     "design": "Iron Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.7 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "N": [
+      {
+       "id": "C10.F2.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.7 Physical"
+      },
+      {
+       "id": "C10.F2.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "id": "C10.F2.a3",
+       "base": "Rattling Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 4.8 Physical each"
+      }
+     ],
+     "C": [
+      {
+       "id": "C10.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.7 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 5.8 Chaos; Poison 2/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.7 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C10.F2.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "iron",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "grim",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "C10.F2.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Rattling Sweep",
+       "price": 1.1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 4.8 Physical each",
+         "price": 1.1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.2 Chaos each; Poison 1.1/turn ×3 rounds (60% to land)",
+         "price": 1.101
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → every merc in ranks 1-2: 3.2 Physical each; Bleed 1.1/turn ×3 rounds (60% to land)",
+         "price": 1.101
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C10.F3",
+     "role": "Caster",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 29,
+     "design": "Iron Hexer",
+     "F": [
+      {
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 8.8 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "base": "Wail",
+       "text": "from ranks 3-4 → every merc: +4 stress each [cooldown 2]"
+      },
+      {
+       "base": "Spit Venom",
+       "text": "from ranks 2-4 → 1 merc at any rank: 4.4 Physical; Poison 1.5/turn ×3 rounds (60% to land)"
+      }
+     ],
+     "N": [
+      {
+       "id": "C10.F3.a1",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 8.8 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "id": "C10.F3.a2",
+       "base": "Numbing Sting",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.4 Physical; Slowed ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C10.F3.a3",
+       "base": "Dread Whisper",
+       "text": "from ranks 2-4 → 1 merc at any rank: 1.8 Physical; +8 stress"
+      }
+     ],
+     "C": [
+      {
+       "id": "C10.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Gaze of Doubt",
+       "price": 1.15,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Blinded",
+         "text": "from ranks 2-4 → 1 merc at any rank: 8.8 Physical; Blinded ×2 flips (60% to land)",
+         "price": 1.15
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-4 → 1 merc at any rank: 8.8 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1.15
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 2-4 → 1 merc at any rank: 8.6 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1.15
+        }
+       ]
+      },
+      {
+       "id": "C10.F3.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Numbing Sting",
+       "price": 0.59,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical+Slowed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.4 Physical; Slowed ×2 rounds (60% to land)",
+         "price": 0.59
+        },
+        {
+         "id": 1,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 5.2 Physical",
+         "price": 0.59
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 3.6 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 0.59
+        }
+       ]
+      },
+      {
+       "id": "C10.F3.a3",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Dread Whisper",
+       "price": 0.2,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.8 Physical; +8 stress",
+         "price": 0.2
+        },
+        {
+         "id": 1,
+         "flavor": "Fire",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.8 Fire; +8 stress",
+         "price": 0.2
+        },
+        {
+         "id": 2,
+         "flavor": "Frost",
+         "text": "from ranks 2-4 → 1 merc at any rank: 1.8 Frost; +8 stress",
+         "price": 0.2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "family": "Bandits",
+   "L": 10,
+   "premise": "army deserters taxing caravans at a mountain pass",
+   "kind": "hall",
+   "budget": 3,
+   "threat": 3.192,
+   "line": "Bandits · bestiary · budget 3.00 (×0.75) · 3 bodies / 3 ranks · threat 3.19 (106%) · Bandit Brawler 2★, Bandit Hunter, Bandit Spotter",
+   "foes": [
+    {
+     "id": "C11.F1",
+     "role": "Bruiser",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      1
+     ],
+     "hp": 51,
+     "design": "Bandit Brawler",
+     "F": [
+      {
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 15.3 Physical"
+      },
+      {
+       "base": "Slash",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 16.6 Physical"
+      }
+     ],
+     "N": [
+      {
+       "id": "C11.F1.a1",
+       "base": "Strike and Riposte",
+       "text": "from rank 1 → 1 merc in rank 1: 15.3 Physical; it gains Riposte 7.7 ×1 charge"
+      },
+      {
+       "id": "C11.F1.a2",
+       "base": "Rank-Adapting Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-2: 14.7 Physical; from rank 1: it gains 0.4 shield; from rank 2: 100% power; from rank 3: steps forward 1 rank"
+      }
+     ],
+     "C": [
+      {
+       "id": "C11.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Strike and Riposte",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from rank 1 → 1 merc in rank 1: 15.3 Physical; it gains Riposte 7.7 ×1 charge",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Frost+Chilled",
+         "text": "from rank 1 → 1 merc in rank 1: 13.5 Frost; Chilled ×2 rounds (60% to land); it gains Riposte 7.7 ×1 charge",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Physical+Bleed",
+         "text": "from rank 1 → 1 merc in rank 1: 10.2 Physical; Bleed 3.6/turn ×3 rounds (60% to land); it gains Riposte 7.7 ×1 charge",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C11.F1.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Rank-Adapting Strike",
+       "price": 0.96,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 14.7 Physical; from rank 1: it gains 0.4 shield; from rank 2: 100% power; from rank 3: steps forward 1 rank",
+         "price": 0.96
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 12 Chaos; Weakened ×2 rounds (60% to land); from rank 1: it gains 0.4 shield; from rank 2: 100% power; from rank 3: steps forward 1 rank",
+         "price": 0.96
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-2: 12.9 Frost; Chilled ×2 rounds (60% to land); from rank 1: it gains 0.4 shield; from rank 2: 100% power; from rank 3: steps forward 1 rank",
+         "price": 0.96
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C11.F2",
+     "role": "Payoff",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 39,
+     "design": "Bandit Hunter",
+     "F": [
+      {
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12 Physical; +80% vs a Marked target"
+      },
+      {
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 8.4 Physical"
+      },
+      {
+       "base": "Reaching Execution",
+       "text": "from ranks 2-3 → 1 merc in ranks 2-3: 4.8 Physical; up to +150% the more HP the target has lost"
+      }
+     ],
+     "N": [
+      {
+       "id": "C11.F2.a1",
+       "base": "Prey Strike",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12 Physical; +80% vs a Marked target"
+      },
+      {
+       "id": "C11.F2.a2",
+       "base": "Strike the Weakest",
+       "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 8.4 Physical"
+      }
+     ],
+     "C": [
+      {
+       "id": "C11.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Prey Strike",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 12 Physical; +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Physical; Bleed 2.8/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Poison",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Chaos; Poison 2.8/turn ×3 rounds (60% to land); +80% vs a Marked target",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C11.F2.a2",
+       "slot": "secondary",
+       "kind": "damage",
+       "base": "Strike the Weakest",
+       "price": 0.7,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 8.4 Physical",
+         "price": 0.7
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.6 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 0.7
+        },
+        {
+         "id": 2,
+         "flavor": "Frost+Chilled",
+         "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 7 Frost; Chilled ×2 rounds (60% to land)",
+         "price": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C11.F3",
+     "role": "Marker",
+     "star": 1,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 31,
+     "design": "Bandit Spotter",
+     "F": [
+      {
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Physical"
+      },
+      {
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      }
+     ],
+     "N": [
+      {
+       "id": "C11.F3.a1",
+       "base": "Throw",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Physical"
+      },
+      {
+       "id": "C11.F3.a2",
+       "base": "Mark Target",
+       "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C11.F3.a3",
+       "base": "Stunning Flash",
+       "text": "from ranks 1-3 → 1 merc in ranks 1-3: Stun ×1 turn (60% to land) [1× per fight]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C11.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Throw",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 8 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.6 Chaos; Weakened ×2 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.8 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C11.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Mark Target",
+       "price": 0.18,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 1,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 1-3 → 1 merc at any rank: Mark: Exposed ×2 rounds (60% to land)",
+         "price": 0.18
+        }
+       ]
+      },
+      {
+       "id": "C11.F3.a3",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Stunning Flash",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "wild",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: Stun ×1 turn (60% to land) [1× per fight]",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "rotten",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: Stun ×1 turn (60% to land) [1× per fight]",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "holy",
+         "text": "from ranks 1-3 → 1 merc in ranks 1-3: Stun ×1 turn (60% to land) [1× per fight]",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "family": "Undead",
+   "L": 10,
+   "premise": "a frozen keep where a dead king's honour guard still drills",
+   "kind": "room",
+   "budget": 4,
+   "threat": 4.21,
+   "line": "Undead · bestiary · budget 4.00 · 3 bodies / 3 ranks · threat 4.21 (105%) · Bone Warden 3★ [Hasted], Bone Warden 2★, Bone Caller 2★",
+   "foes": [
+    {
+     "id": "C12.F1",
+     "role": "Guard",
+     "star": 3,
+     "mods": [
+      "Hasted"
+     ],
+     "ranks": [
+      1
+     ],
+     "hp": 72,
+     "design": "Bone Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.2 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C12.F1.a1",
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.2 Physical"
+      },
+      {
+       "id": "C12.F1.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      }
+     ],
+     "C": [
+      {
+       "id": "C12.F1.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Grave Slash",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.2 Physical",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Physical+Bleed",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 6.1 Physical; Bleed 2.1/turn ×3 rounds (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.8 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C12.F1.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "holy",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "shadow",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "grim",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C12.F2",
+     "role": "Guard",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      2
+     ],
+     "hp": 69,
+     "design": "Bone Warden",
+     "F": [
+      {
+       "base": "Grave Slash",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.2 Physical"
+      },
+      {
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C12.F2.a1",
+       "base": "Death Knell",
+       "text": "from ranks 2-4 → 1 merc at any rank: 9.2 Physical; +4 stress"
+      },
+      {
+       "id": "C12.F2.a2",
+       "base": "Guard the Fallen",
+       "text": "from ranks 1-2 → another ally: Guarded ×2 rounds"
+      },
+      {
+       "id": "C12.F2.a3",
+       "base": "Bone Shield",
+       "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C12.F2.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Death Knell",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Physical",
+         "text": "from ranks 2-4 → 1 merc at any rank: 9.2 Physical; +4 stress",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-4 → 1 merc at any rank: 7.8 Lightning; +4 stress; Shocked ×1 hit (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Chaos+Weakened",
+         "text": "from ranks 2-4 → 1 merc at any rank: 7.6 Chaos; +4 stress; Weakened ×2 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C12.F2.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Guard the Fallen",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "holy",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "iron",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → another ally: Guarded ×2 rounds",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "C12.F2.a3",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Bone Shield",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "grim",
+         "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "storm",
+         "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "rotten",
+         "text": "from ranks 1-2 → itself: 9 shield [cooldown 2]",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C12.F3",
+     "role": "Summoner",
+     "star": 2,
+     "mods": [],
+     "ranks": [
+      3
+     ],
+     "hp": 39,
+     "design": "Bone Caller",
+     "F": [
+      {
+       "base": "Hex Bolt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 6.1 Chaos"
+      },
+      {
+       "base": "Call Fodder",
+       "text": "from ranks 2-4 → itself: calls a Fodder (HP 19) if there is room [cooldown 3]"
+      }
+     ],
+     "N": [
+      {
+       "id": "C12.F3.a1",
+       "base": "Hex Bolt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 6.1 Chaos"
+      },
+      {
+       "id": "C12.F3.a2",
+       "base": "Call Fodder",
+       "text": "from ranks 2-4 → itself: calls a Fodder (HP 19) if there is room [cooldown 3]"
+      }
+     ],
+     "C": [
+      {
+       "id": "C12.F3.a1",
+       "slot": "main",
+       "kind": "damage",
+       "base": "Hex Bolt",
+       "price": 1,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "Chaos",
+         "text": "from ranks 2-4 → 1 merc at any rank: 6.1 Chaos",
+         "price": 1
+        },
+        {
+         "id": 1,
+         "flavor": "Lightning+Shocked",
+         "text": "from ranks 2-4 → 1 merc at any rank: 5.2 Lightning; Shocked ×1 hit (60% to land)",
+         "price": 1
+        },
+        {
+         "id": 2,
+         "flavor": "Fire+Burn",
+         "text": "from ranks 2-4 → 1 merc at any rank: 4.1 Fire; Burn 1.4/turn ×3 rounds (60% to land)",
+         "price": 1
+        }
+       ]
+      },
+      {
+       "id": "C12.F3.a2",
+       "slot": "secondary",
+       "kind": "function",
+       "base": "Call Fodder",
+       "price": 0,
+       "options": [
+        {
+         "id": 0,
+         "flavor": "arcane",
+         "text": "from ranks 2-4 → itself: calls a Fodder (HP 19) if there is room [cooldown 3]",
+         "price": 0
+        },
+        {
+         "id": 1,
+         "flavor": "iron",
+         "text": "from ranks 2-4 → itself: calls a Fodder (HP 19) if there is room [cooldown 3]",
+         "price": 0
+        },
+        {
+         "id": 2,
+         "flavor": "shadow",
+         "text": "from ranks 2-4 → itself: calls a Fodder (HP 19) if there is room [cooldown 3]",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

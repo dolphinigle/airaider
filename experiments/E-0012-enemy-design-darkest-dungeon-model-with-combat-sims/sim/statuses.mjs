@@ -59,7 +59,10 @@ export function dealMult(f, u) { // more/less on damage dealt
   if (!u.merc) { if (has(u, 'Blinded')) m *= 1 - f.P.foeBlind; if (has(u, 'Blessed')) m *= 1 + f.P.foeBlind; }
   return m;
 }
-export const takenMult = u => (1 + pot(u, 'Exposed')) * (1 + pot(u, 'Mark')) * (1 + pot(u, 'Staggered')) * (1 + pot(u, 'Shocked')) * (1 - pot(u, 'Braced'));
+// round 3 (R6): 'takes more' statuses are offensive (applied before the cap), Braced is the target's defense (after the cap)
+export const takenMore = u => (1 + pot(u, 'Exposed')) * (1 + pot(u, 'Mark')) * (1 + pot(u, 'Staggered')) * (1 + pot(u, 'Shocked'));
+export const takenLess = u => 1 - pot(u, 'Braced');
+export const takenMult = u => takenMore(u) * takenLess(u);
 export const defOf = (u, type) => (u.def[type] || 0) - (type === 'Physical' ? pot(u, 'Sundered') : 0);
 export const headsShift = u => pot(u, 'Blessed') - pot(u, 'Blinded');
 export const short = s => s.k + (s.pot && s.pot >= 1 && !/Slowed|Haste|Chilled/.test(s.k) ? ' ' + s.pot : '') + (s.n && ST[s.k]?.unit !== 'fight' ? '×' + s.n : '');

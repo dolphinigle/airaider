@@ -1,0 +1,130 @@
+{
+ "seed": 8,
+ "made": "node exp/q4-skin.mjs blind",
+ "G01": {
+  "arm": "C",
+  "family": "Bandits",
+  "contexts": [
+   "C01",
+   "C06",
+   "C11"
+  ]
+ },
+ "G02": {
+  "arm": "N",
+  "family": "Bandits",
+  "contexts": [
+   "C01",
+   "C06",
+   "C11"
+  ]
+ },
+ "G03": {
+  "arm": "F",
+  "family": "Bandits",
+  "contexts": [
+   "C01",
+   "C06",
+   "C11"
+  ]
+ },
+ "G04": {
+  "arm": "C",
+  "family": "Undead",
+  "contexts": [
+   "C02",
+   "C07",
+   "C12"
+  ]
+ },
+ "G05": {
+  "arm": "N",
+  "family": "Undead",
+  "contexts": [
+   "C02",
+   "C07",
+   "C12"
+  ]
+ },
+ "G06": {
+  "arm": "F",
+  "family": "Undead",
+  "contexts": [
+   "C02",
+   "C07",
+   "C12"
+  ]
+ },
+ "G07": {
+  "arm": "C",
+  "family": "Beasts",
+  "contexts": [
+   "C03",
+   "C08"
+  ]
+ },
+ "G08": {
+  "arm": "F",
+  "family": "Beasts",
+  "contexts": [
+   "C03",
+   "C08"
+  ]
+ },
+ "G09": {
+  "arm": "N",
+  "family": "Beasts",
+  "contexts": [
+   "C03",
+   "C08"
+  ]
+ },
+ "G10": {
+  "arm": "N",
+  "family": "Cult",
+  "contexts": [
+   "C04",
+   "C09"
+  ]
+ },
+ "G11": {
+  "arm": "F",
+  "family": "Cult",
+  "contexts": [
+   "C04",
+   "C09"
+  ]
+ },
+ "G12": {
+  "arm": "C",
+  "family": "Cult",
+  "contexts": [
+   "C04",
+   "C09"
+  ]
+ },
+ "G13": {
+  "arm": "C",
+  "family": "Constructs",
+  "contexts": [
+   "C05",
+   "C10"
+  ]
+ },
+ "G14": {
+  "arm": "F",
+  "family": "Constructs",
+  "contexts": [
+   "C05",
+   "C10"
+  ]
+ },
+ "G15": {
+  "arm": "N",
+  "family": "Constructs",
+  "contexts": [
+   "C05",
+   "C10"
+  ]
+ }
+}
