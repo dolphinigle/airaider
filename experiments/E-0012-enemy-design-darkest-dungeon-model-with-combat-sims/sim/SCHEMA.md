@@ -2,7 +2,7 @@
 
 The combat sim is a **design tool**: plain data in, readable fights out. Mercs and foes share one ability schema; only the number fields differ (mercs flip coins and use **power**, foes are fixed and use **dmg**). Every tunable number is in `params.mjs` (`P`); status numbers are in `P.st`.
 
-Files: `params.mjs` (numbers) · `statuses.mjs` (status table + helpers) · `engine.mjs` (fight, quest, clone) · `policy.mjs` (naive / heuristic / rollout) · `abilities.mjs` (all 267 E-0007 baseline abilities converted, + generic Smash/Kick) · `mercs.mjs` (real mercs at any level, squads) · `foes-placeholder.mjs` (PLACEHOLDER foes and groups) · `mercs-test.mjs` (hand-made test mercs) · `run.mjs` (CLI).
+Files: `params.mjs` (numbers) · `statuses.mjs` (status table + helpers) · `engine.mjs` (fight, quest, clone) · `policy.mjs` (naive / heuristic / rollout) · `abilities.mjs` (all 267 E-0007 baseline abilities converted, + generic Smash/Kick) · `mercs.mjs` (real mercs at any level, squads) · `foes-placeholder.mjs` (PLACEHOLDER foes and groups) · `mercs-test.mjs` (hand-made test mercs) · `run.mjs` (CLI) · **`enemies.mjs`** (enemy system v1: level math, roles, kits, families, stars, mods, bosses, packs, quests) · **`metrics.mjs`** (per fight / per quest metrics and the bullshit detectors, from the event stream) · **`lab.mjs`** (experiment CLI: `quest`, `sweep`, `fight`, `pack`, `table`).
 
 ## Units
 
@@ -28,6 +28,7 @@ An ability with `skill: 'Generic'` flips STR alone (skill level 0).
   intents: false,                          // picks its action at round start; shown to policies (unit.intent)
   tags: ['beast'], mods: [mod, ...],        // mods: { name, stats(unit), hooks }
   hooks: { onRoundStart(ctx), ... },        // see Hooks
+  moreCap: 1.6,                            // cap on the product of dealMore × allies' auraMore (enemies.mjs sets K.moreCap)
   abilities: [ability, ...] }
 ```
 
@@ -149,7 +150,7 @@ Counts: **rounds** tick down at the END of the holder's turn, once a round (afte
 - The fight ends when a side is empty, or at `P.roundCap` (result `'cap'`, counts as a loss).
 
 ## Hooks
-`unit.hooks` = the def's `hooks` plus each mod's `hooks`. Each is `fn(ctx)` with `ctx = { f, u, other, amount, ab, api }`; `api` = `{ hit, heal, shield, addStatus, addStress, summon, log, rand, alive, allies, foes, rankOf }` (engine exports).
+`unit.hooks` = the def's `hooks` plus each mod's `hooks` (a hook value may be one function or a list). Each is `fn(ctx)` with `ctx = { f, u, other, amount, ab, api }`; `api` = `{ hit, heal, shield, addStatus, addStress, summon, log, rand, alive, allies, foes, rankOf }` (engine exports).
 | hook | fires | `other` / `amount` |
 |---|---|---|
 | `onRoundStart` | every round start, before speed | — |
@@ -159,6 +160,14 @@ Counts: **rounds** tick down at the END of the holder's turn, once a round (afte
 | `onDeath` | a foe holder reaches 0 HP (dies) | killer |
 | `onKill` | holder killed a foe or downed a merc | victim |
 | `onDowned` | a merc holder is downed | attacker |
+| `dealMore` | (returns a multiplier) the holder deals damage | target; product with allies' `auraMore`, capped at `def.moreCap` (E8 shared cap) |
+| `auraMore` | (returns a multiplier) a living ALLY of the holder deals damage | the attacking ally (`ctx.u` = the aura carrier) |
+| `takenMore` | (returns a multiplier) the holder takes damage, after defense and `takenMult` | attacker / damage so far (Bulwark, a boss's last stand) |
+`api` also has `flee(f, u)` (a foe leaves alive: no kill, no death hooks; Treasure) and `emit`. A hook may set **`u.held = true`** on a merc: it loses its turns until a hook clears it (hostage boss; logged `HELD`, event `lost` why `held`). Hook state lives in primitive fields on the unit (rollout clones copy units shallowly); a hook that changes a unit's abilities reassigns `u.abilities`, never pushes.
+
+## Events (engine addition for metrics.mjs)
+`newFight({ events: true })` → `f.ev` = a list of `{ t, r: round, ... }`; clones (rollouts) have `ev: null`, so only the real fight records. Types: `round` · `turn { id }` (a unit gets to act) · `lost { id, why: 'stun'|'held' }` · `endTurn { id, hp, maxHp }` (also after a lost turn) · `use { id, side, ab, skill, free }` · `dmg { src, id, n, dot }` · `dd { id }` (enters Death's Door) · `down { id, by }` · `death { id, by }` · `flee { id }` · `stress { id, n }` (actual change). `betweenFights(units, params)` is the quest runner's between-fight step (rise, Death's Door clears, rest heal, `held` cleared), shared by `runQuest` and `metrics.runQuestM`.
+Small engine fixes with the enemy system: a unit knocked out mid-action no longer steps (`selfMove`/`shift` corrupted the line when a riposte killed a foe whose ability moves it); round-start hook lines print under the round header; speeds print rounded.
 
 ## Foe AI
 Each turn: an intent (if `intents`) is used when still legal (its target re-picked if gone or redirected); else a weighted pick among usable abilities that have targets and pass `when` (`'allyHurt'` an ally under `P.foeHealAt`, `'selfHurt'` under 50%, `'noMarked'`, `'markedExists'`, or a function `(f, u) => bool`), then the target by `rule`: `random` (default `P.foeRule`) · `front` · `back` · `lowestHp` · `lowestPct` · `highestThreat` (merc's best coins × power) · `marked` · `healer` · `stressed`. No usable ability: step toward the ranks its abilities want, else wait. A foe with `actions: 2` acts again at speed − `P.secondActionGap`.
@@ -191,3 +200,13 @@ Every E-0007 `baseline.mjs` ability (imported read-only), keyed `ABILITIES[skill
   - each merc: 3 × the share of its equipped abilities usable from its rank + 0.25 × its best expected attack from there (coins × ½ × power × hits × area) + 0.5 per ally-support ability (max 2); −4 if it can neither attack, heal nor support from there;
   - rank 1: +1.5 per tank tool (Taunting, Guarded, Braced, Riposte, self shield; max 2) + (max HP − 30) / 6, +0.5 if it can attack from rank 1, else −2; rank 2: +0.5 for a tank tool, + (max HP − 30) / 12;
   - +3 if anyone can heal an ally from its rank (+0.5 for a second healer).
+
+## Enemy system v1 (`enemies.mjs`, design-v1.md)
+- **Level math, measured:** `levelTable()` runs `mercAt` over 300 seeds per level 1–12: M(L) = expected 100%-power hit with the merc's best equipped attack's coins (heads chance by LUK, STR increase); mercHP(L) = mean max HP. `H(L) = K.hp × M(L)` (foe standard HP), `F(L) = K.dmg × mercHP(L)` (foe standard hit), foe speed = role speed + `K.speedPerLv` × (L − 1). All constants in `K` (`setK`, lab `k.<name>=`).
+- **Foe** = `buildFoe(L, role, { family, star, mods, kits, r, noStun, rank })`: HP = H × role HP weight × star HP; hit unit = F × role dmg weight × star dmg; heal/shield unit = `K.heal` × H; abilities = the role's kit converted by `foeAbility` (merc `power` → fixed `dmg` = power × hit unit, clamped to `K.maxHit` × mercHP; heal/shield fixed; DoT `pot` = `K.dot` × hit unit; status `chance` = `K.chance`, Stun `K.stunChance`; `stressK` = × `K.stress`; AI weight/rule/when by what the ability does) + **Flail**, an any-rank weak fallback used only when no other attack works, that steps toward its ranks.
+- **Kits:** `'fixed'` (`ROLES[role].fixed[kind]`) or `'dealt'` (2–4 from `ROLES[role].pools[kind]`: one main attack covering the role's ranks, the role's setup/payoff/heal, then random, low stars likelier). Human roles draw on merc skills (`abilities.mjs`), monster roles on `FOE_SKILLS` (Horror, Swarm, Venom, Undeath, Brute, Summoning, Hunt) in the same format.
+- **Families** (`FAMILIES`): kind (human/monster), allowed roles, `def`, `resists`, one twist (hooks or a stat).
+- **Stars** (`K.stars`): HP, damage, mod count, reward. **Mods** (`MODS`, 19): tags, price (threat multiplier), `make(ctx)` → stats + hooks. `dealMods` obeys E8 (≤ 1 per tag among dmg/heal/aura/tempo, tempo + dmg only from 4★, Relentless 5★/boss only, auras only on a carrier in ranks 1–3); a final `caps` mod clamps defense ≤ 60% and resists ≤ 80% (never immune).
+- **Packs:** `buildPack(L, budget, r, { family, packs: 'rules'|'random', stars, kits })`: roles bought from a threat budget (`threat` = role t × √(star HP × star dmg) × mod prices). Rules: ≥ 2 roles, ≤ 1 healer, ≤ 1 Horror, ≤ 1 stunner (later foes built without Stun), a Marker comes with a Payoff (bought together), Fodder never alone, every foe placed inside its ranks. 'random': any role, no rules (placement by mean rank only). A star the budget can't buy steps down.
+- **Bosses:** `buildBoss(L, mech, o)` → `{ foes, boss }`: super frame (size 2, 2 actions, HP = `K.bossHp` × 4 × H, Stun resist + a landed Stun becomes Slowed half the time, last stand: can't drop below 1 HP before round `K.lastStand` ends, intents shown) + one mechanic: `countdown` (Doom on every merc every `K.doomEvery` rounds, counter logged, intent shown), `summoner` (raises Fodder; adds crumble with it), `core` (sits at 3–4 behind two Guards, a Guard guards it each round, a lost wall regrows weaker every `K.wallEvery` rounds), `phase` (66% / 33%: cleanses, Raging, gains a sweep), `crew` (crew load a Big Shot: 4 crew-rounds → shown all-merc hit; calls crew), `breaker` (pull 2 / push 2 attacks), `hostage` (Seize: the merc is HELD and crushed each round until the boss takes 20% of its HP or 3 rounds pass), `mirror` (a merc weapon skill's kit at boss scale), `super` (frame only), `regular` (a 5★ Brute with 3 mods, no frame).
+- **Quest:** `buildQuest(L, nFights, { seed, family, boss, ... })` → `{ family, fights, boss, all }` (`all` = foe lists for `runQuestM`).

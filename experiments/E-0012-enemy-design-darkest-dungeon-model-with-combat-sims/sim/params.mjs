@@ -18,10 +18,10 @@ export const P = {
   secondActionGap: 3,       // a foe with actions 2 acts again at speed − this
   roundCap: 20,             // fight stops here: result 'cap' (a loss)
   // --- status landing (D-0069: separate skill flip, threshold working 2)
-  landRule: 'skillFlip',    // merc→foe: 'skillFlip' | 'attackHeads' | 'chance'
+  landRule: 'chance',       // merc→foe: 'skillFlip' | 'attackHeads' | 'chance'. X2 (E-0012 exp/x123): 'chance' = DD rule, statusBaseChance − resist (70% vs a normal foe from Lv 1)
   landHeads: 2,             // skillFlip: skill-level coins, land on heads ≥ this (skill Lv 1 can NEVER land)
   resistAfterFlip: true,    // skillFlip: after the flip, the foe's resist still rolls (resist = chance to shrug off)
-  statusBaseChance: 1.0,    // 'chance' rule: land chance = this − foe resist
+  statusBaseChance: 0.9,    // 'chance' rule: land chance = this − foe resist (X2: 0.9 → 70% normal / 45% resistant / 15% strong)
   foeLandRule: 'fixed',     // foe→merc: 'fixed' (chance) | 'mercSaves' (merc flips CON coins)
   foeStatusChance: 0.6,     // default foe→merc landing chance when a spec gives none (DD style)
   saveFrac: 0.6,            // mercSaves: saves on heads ≥ this share of CON coins (CON 10: need 6 → ~38% save)
@@ -63,7 +63,7 @@ export const P = {
   dotIgnoresDefense: true,  // DoTs skip % defense (DD: bleed/blight ignore PROT)
   dotHitsShield: false,     // DoTs go straight to HP
   foeBlind: 0.25,           // Blinded foe deals 25% less; Blessed foe 25% more (foes don't flip)
-  stunResist: 0.5,          // after a stun: +50% stun resist (merc: −50 points of land chance)
+  stunResist: 1.0,          // after a stun: +100% stun resist = stun-proof for stunResistRounds (X3: no lock by rule, not by odds)
   stunResistRounds: 2,      // ... for this many rounds (chain stuns can't lock)
   guardAoE: false,          // guard also takes area hits meant for the ward
   // --- merc ability costs and small numbers (abilities.mjs reads these when it builds the abilities)
@@ -83,7 +83,7 @@ export const P = {
   breakdownAllyStress: 10,  // breaking down stresses each other merc
   // --- quest runner
   riseHp: 0.25,             // downed mercs rise after a won fight at this share of max HP, injured
-  restHeal: 0,              // share of max HP healed between fights (0 = none)
+  restHeal: 0.15,           // share of max HP healed between fights (X1: a short breather; lets T2 attrition 15-35%/fight and T3 boss odds hold together)
   ddClearsAfterFight: true, // a merc left at 0 HP leaves Death's Door at 1 HP after a won fight
   // --- foe AI
   foeHealAt: 0.6,           // 'allyHurt' condition: an ally under this HP share
