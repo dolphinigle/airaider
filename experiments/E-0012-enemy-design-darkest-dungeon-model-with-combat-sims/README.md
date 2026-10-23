@@ -56,4 +56,6 @@ So Claude decides R1-R12 (DD as the tiebreaker) and records them as decisions. *
 
 ## Next
 
+- **Playtest the encounters by playing them** (designer, 2026-10-23: "for encounters do "playtest" them ofc, and see if it hits the mark"): a hand-played text fight (`sim/play.mjs`: pick ability and target per merc turn), played by Claude and by fresh agents through regular packs, elites and bosses from the round-3 design. Judge against the mark: DD feel, hard but winnable, readable foes, decisions matter, nothing bullshit.
+
 Rulings, then proposed decisions. Optional round 3: support riding on the merc's own attack; boss answers with the cap before mitigation; persistent-state foe synergy; engine-menu skin lab; small-squad boss scaling.
