@@ -135,6 +135,8 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - A merc **equips four** abilities.
 - An ability is a fixed base plus modifiers, named by the AI (D-0025, proposed). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses are named only for now; how they are applied is open. Brainstorm: E-0007 `brainstorm.md`.
+- **Support rides the merc's own attack** (D-0121): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
+- **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
 - **Passives are traits** (D-0036, D-0038, D-0039). Traits come in four kinds: **gender, race, personality and body** (tall, short, muscular, skinny), all part of the starting position. **Gender is flavor only** (D-0110). A passive never touches stat or skill coins, **except a race trait's +1 / −1** (D-0110); otherwise it works on other axes (damage %, speed, HP, targeting, recovery, upkeep, loot) (D-0040). Often a trade-off: "Wolfkin: 10% increased damage, 10% reduced speed", "Stubborn: can't be stunned while above half HP".
 
 ## Stress (D-0042)

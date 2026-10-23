@@ -1,0 +1,122 @@
+# Enemies
+
+How foes are built, scaled, starred, modded, made into bosses and put into fights, on the Darkest Dungeon model.
+
+## Principles
+
+- **Darkest Dungeon is the model.** When unsure, do what Darkest Dungeon (DD) does (designer, 2026-10-23; D-0115).
+- **Hard but winnable.** A regular fight is almost always won. The danger is attrition across fights and the boss (D-0115).
+- **Nothing bullshit.** Big hits are capped against the target's own max HP; telegraphed hits are shown and never crit; a merc taken out of action can't be hit (D-0115, D-0117).
+- **The engine owns every number.** The AI chooses only flavor and names (D-0120).
+
+## Foe numbers (D-0115)
+
+- **Foe hit:** a flat 0.22 × merc HP at every level, so about 6 hits down a merc.
+- **Foe HP:** 2.6 × the merc's expected best hit, growing 1.5% a level on top of that. Fights at Lv 10 run about 14% longer.
+- **Size classes** (HP weight): Fodder 0.5, Skirmisher 0.6, Striker, Caster, Horror, Marker and Healer 0.7, Summoner 0.8, Payoff 1.2, Bruiser 1.7, Guard 1.9, Brute 3.5. Small foes die to 1-2 merc attacks, a Brute to about 8-9.
+- **Damage order:** attacker multipliers → cap (40% of the target's max HP for a hidden hit, 50% for a shown one) → defense and guard reductions → shields.
+- **Merc heals and shields:** at most 15% of the target's max HP (area heals half that).
+- **Speed by role:** Skirmisher 6, Marker and Fodder 5, Striker, Caster, Horror, Healer and Bruiser 4, Guard 3, Brute 2. Speeds rise with level like merc DEX (D-0121).
+
+## Stars and mods (D-0116)
+
+| star | HP | damage | mods | threat |
+|---|---|---|---|---|
+| 1★ | ×1 | ×1 | 0 | 1 |
+| 2★ | ×1.1 | ×1.15 | 0 | 1.27 |
+| 3★ | ×1.15 | ×1.15 | 1 | 1.55 |
+| 4★ | ×1.25 | ×1.15 | 2 | 2.0 |
+| 5★ | ×1.3 | ×1.15 | 3 | 2.4 |
+
+- Stars get stranger, not bigger, and are **paid from the pack's threat budget**. Stars on top of the budget appear only in an opt-in elite room.
+- **Mods** (threat price):
+  - Brutal 1.3
+  - Hasted 1.25, Commander 1.25, Bulwark 1.25
+  - Enraged 1.2, Charging 1.2
+  - Mender 1.15, Warded 1.15, Armored 1.15
+  - Regenerating 1.15
+  - Vampiric 1.15, Riposting 1.3: never on big bodies
+  - Volatile 1.4
+  - Steadfast 1.05
+  - Dreadful, Treasure
+  - Relentless: bosses only
+- **Mod rules:**
+  - at most 1 damage mod per foe;
+  - a big body gets at most 1 sustain or defense mod;
+  - effects are sized on the 1★ body and the level;
+  - damage multipliers on one foe share a +60% cap;
+  - mods are dealt blind;
+  - a mod never cancels its family's weakness;
+  - Fodder gets no stars or mods.
+- Reward follows the measured threat.
+
+## Kits (D-0118)
+
+- 2-3 abilities, including **one main attack sized to the role**.
+- Every ability is usable from the slot the foe stands in, plus a move for the ranks it can be shuffled into.
+- Kits can come from merc battle skills (a two-handed foe uses two-handed abilities).
+- At most one setup → payoff line per foe. Marks are shown on the merc; the payoff is always shown.
+- No heals on Bruisers; no self-healing Guard without a taunt.
+
+## Synergy (D-0118)
+
+- Synergy that decides a fight is **persistent and passive**. Example: a sustain carrier on a fragile back-rank body that heals its allies every round on top of its own action, in a pack small enough to reach. Then killing it first is a real choice.
+- Damage auras are threat, priced as such.
+- Active foe support cards (a heal, a stun with a cooldown) are for readability and story; each one replaces an attack.
+
+## Bosses (D-0117)
+
+- **Frame:**
+  - a size-2 body with 1.5 packs of HP;
+  - two regular-size actions a round, both shown, with any countdown number shown too;
+  - no last stand; a landed stun cancels the shown big move;
+  - escorts from one budget for every boss.
+- **Plus one rule.** A rule earns its slot when playing its answer beats default play by at least 5 boss-win points.
+  - The model rule is **a killable source in reach** (crew loading the boss's gun).
+  - Other rules (hostage, countdown, phase, summoner, mirror, breaker, core) are flavor until redesigned.
+- Each rule is priced in the boss's own damage. Adds are paid from the escort budget by damage.
+
+## Encounters (D-0119)
+
+- **Roster:**
+  - each family has a **fixed core** of about 6 named designs, never regenerated;
+  - a quest varies the core with premise flavor and never replaces it;
+  - higher tiers add designs;
+  - a roster is accepted only if it fills every pack shape.
+- **The engine builds every pack** from the budget, the roster and the kit rules:
+  - front-liners in ranks 1-2, threats in ranks 3-4;
+  - at most one healer, stress dealer and stunner, and at most one Guard, Marker, Payoff and Summoner;
+  - the native family plus at most one allowed guest unit; the boss is native;
+  - never the same group as either of the last 2 fights.
+- **Pack size by context:**
+  - hallway fights: 3 bodies at 0.85 budget;
+  - room fights: 4 ranks filled at the full budget;
+  - 2 bodies only with a size-2 unit;
+  - the body count is picked first, then the budget is matched to it;
+  - squads of 2 get ×1.25 of the Lanchester budget; a squad of 1 faces 1 foe.
+- **A quest's fights:**
+  - several hallway fights and one room fight, then the boss;
+  - at most one shown, skippable elite room;
+  - each extra fight costs about 2-3 quest points through attrition.
+- **Family:**
+  - drawn or priced by the engine, with an intrinsic per-family difficulty factor;
+  - shown in the quest preview so the squad can be picked for it.
+- **No corpses:** fallen units leave the line, and the units behind step forward (D-0041).
+- Every fight logs one line saying what the builder chose.
+
+## Authoring (D-0120)
+
+- **The engine owns:**
+  - budget, fight type and family;
+  - body count, roles, stars, mods and slots;
+  - kits and numbers;
+  - the menus.
+- **The AI owns:**
+  - one flavor per ability slot, from an equal-price menu (Fire with Burn, Poison, Bleed…);
+  - names and looks.
+- When the premise names an element, every damage slot's menu offers it.
+- A name uses a damage-type, status or area word only when the ability has that effect.
+
+## Between fights (D-0121)
+
+- After each fight, every merc recovers 15% of max HP. Quest design tunes this together with the fight count and stress.

@@ -20,6 +20,15 @@
   - Losing injures, never kills (D-0024).
 - **Skill checks** are pure coin flips (D-0013): attribute + skill level (D-0069).
 
+### Enemies ([design/enemies.md](design/enemies.md))
+- **Darkest Dungeon math** (D-0115): a foe hit is a flat 0.22 × merc HP; foe HP grows with level and size class; heals and shields are capped at 15% of max HP; the boss is 1.5 packs.
+- **Stars are paid from the budget, and mods are priced** (D-0116). Elites are opt-in.
+- **A boss is a frame plus one rule** that earns its slot with an answer (D-0117).
+- **Kits are dealt to the slot.** Synergy is passive sustain in small packs (D-0118).
+- **A fixed core roster per family.** The engine builds every pack. Hallway fights have 3 bodies; rooms fill 4 ranks (D-0119).
+- **The engine owns numbers; the AI picks flavors and names** (D-0120).
+- **Support rides the merc's own attack, plus a 15% breather between fights** (D-0121).
+
 ### Mercs ([design/mercs.md](design/mercs.md))
 - **Stats:** STR DEX INT CHA CON LUK (D-0096), about 10 → 20 over a career (D-0069). Percent effects use Path of Exile *increased* (additive) and *more* (multiplicative) (D-0082). Passives (D-0081, counted from 10 = no effect, below 10 hurts): STR 1% increased damage per point, DEX speed coins, INT 3% increased XP per point, CHA increased quest gold (summed over the squad), CON max HP, LUK (no skills) heads chance on every coin. WIL is gone; no stat touches stress. Each skill uses one attribute, a few two (D-0074, D-0099).
 - **Stars** (D-0069): every skill has a star (1★–5★, half steps) that sets its XP gain and, for battle skills, its abilities' modifier odds; the merc's star makes high skill stars likelier.
@@ -68,7 +77,7 @@
 0. **NEXT SESSION STARTS HERE: the plan to a playtest** (designer, 2026-10-23; replaces the four steps of 2026-10-22: "the abilities you created are decent enough that we can stop here"; balance-then-redo-abilities is dropped for now):
    1. **Done: baseline abilities for every battle skill (29)** (designer 2026-10-23: "all done, they look good"): E-0007 `baseline.mjs`, Artifact https://claude.ai/artifact/7Uvbcxg9cHofHe2H5TjjyW. Review rulings in E-0007 README; numbers wait for a balance pass.
    2. **Done: merc details:** level up, attributes, skill ups (cadence of new abilities, XP, stars). **Merc level up ruled (D-0102 to D-0105; E-0008); D-0105. attributes done (D-0106, races D-0108, E-0009; CON/DEX/LUK scales left to balance). skill ups (D-0109; E-0010: cap at merc level, 2× catch-up, quest-end level ups unruled). recruit randomness done (E-0011; D-0110, D-0111, D-0113, D-0114). **Merc details done; next: enemy design** (step 3)** (designer, 2026-10-23: "you do (1) then propose to me. we are not caring about GOLD yet, we're doing the combat aspect of it first"): XP curve and cap, what a merc level grants in combat; no gold, no room caps yet. Then attributes, then skill ups. Show a sample merc's Lv 1→12 career.
-   3. **NEXT SESSION STARTS HERE: enemy design: suggestions delivered, waiting on rulings R1-R12** (E-0012, Artifact https://claude.ai/artifact/53rXcVnWr451C5cYcUajiF; two sim rounds, each experiment adversarially verified). After the rulings: proposed decisions, optional round 3 (E-0012 README Next). Original brief: enemy design, after Darkest Dungeon (designer, 2026-10-23: "enemy design we'll start by having the goals, then the actual overall design will be done with you, including tests, experiments (i.e., you simulate combat, fix whats wrong etc)"):
+   3. **NEXT SESSION STARTS HERE: enemy design: decided (D-0115 to D-0121, design/enemies.md); now playtesting by hand** (E-0012; three sim rounds, each adversarially verified; Artifact https://claude.ai/artifact/53rXcVnWr451C5cYcUajiF, to update with the DD check and encounter design). Left: `sim/play.mjs` hand-played fights (regular, elite, boss) judged against the mark; balance items (T4 Lv 1, T6 Lv 10, shield cap in the sim, per-family factor, hostage/countdown redesign). Original brief: enemy design, after Darkest Dungeon (designer, 2026-10-23: "enemy design we'll start by having the goals, then the actual overall design will be done with you, including tests, experiments (i.e., you simulate combat, fix whats wrong etc)"):
       1. **Goals first**, agreed with the designer: what foes are for, what makes a fight fun, how foes differ from mercs (fixed, no flips, D-0013; foe crit 1.5×, D-0092; scale by HP, D-0069; families with a sharp twist).
       2. **Then the overall design together**, backed by experiments: Claude builds a combat sim (mercs from E-0011 `recruit.mjs`, abilities from E-0007 `baseline.mjs`, levels from E-0008/E-0010), simulates fights, finds what's wrong, fixes, repeats.
       - Merc details still unruled (Claude's working calls): skill level capped at merc level, 2× catch-up XP, skill level ups at quest end (E-0010); deal sizes (E-0011); CON/DEX/LUK scales wait for the balance pass (E-0009).
@@ -90,8 +99,6 @@
 5. Keep design/ and this page current. Start `v4/` only once the shape is settled.
 
 ## Waiting on the designer
-
-- **E-0012 enemy design rulings R1-R12** (Artifact above): landing, breather, support, heals, boss frame, cap order, boss length, late leveling, foe synergy, regular-fight safety, foe authoring, fast-role speed.
 
 - **Stress at 100 without a stat** (D-0079): always Breakdown, a flat chance, or something else? Resolve stays?
 - **Check nodes** (D-0059 notes): one named skill per node; pass gives loot/buff/knowledge, fail costs; can Scouting reveal hidden nodes?
