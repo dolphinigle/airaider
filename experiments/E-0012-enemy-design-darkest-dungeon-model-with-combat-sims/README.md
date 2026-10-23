@@ -31,8 +31,27 @@ What would change our minds: if the sim shows a design choice makes skill (smart
 
 ## Setup
 
+- `research/`: Darkest Dungeon enemies; elites, mods and bosses elsewhere (Path of Exile, Slay the Spire, Battle Brothers).
+- `sim/`: a DD line sim (engine, all 267 merc abilities, mercs at any level, naive / heuristic / rollout players, enemy system, T7 detectors, `lab.mjs` CLI; `SCHEMA.md`). `node sim/lab.mjs quest lvl=5 n=300`.
+- `design-v1.md`: Claude's draft (principles C1-C11, E1-E10, math, targets T1-T9, experiments X1-X9).
+- **Round 1** (`exp/x123`, `x4`, `x5`, `x67`, `x8`): calibration and landing, stars and mods, bosses and intents, kits and packs, merc balance. **Round 2** (`round2-brief.md`; `exp/r1`-`r5`): verified fixes built into the sim, recalibration, support rules, bosses v2, foe rules, AI skin lab (`exp/r5-skin/`, Sonnet writer, Opus blind judge). Every experiment has an adversarial `-verify.md` that reran it on fresh seeds. R3's run agent stopped before writing its record; `exp/r3-verify.md` reran all R3 commands and stands as the R3 record.
+
 ## Result
+
+Deliverable: the Artifact of suggestions, https://claude.ai/artifact/53rXcVnWr451C5cYcUajiF (copy: `suggestions.html`). In short:
+- **Math:** foe HP = 2.6 × M′(L) (the merc's real best hit), foe hit = 0.25 × (1 + 0.025(L−1)) × mercHP(L), boss 1.15 packs, 15% breather between fights: quest 67-74%, boss 69-75%, regular fight 20% HP / 3.6 rounds, T7 clean at Lv 1-10. Without the slope, quests drift 17 points easier by Lv 10 (merc sustain outgrows HP).
+- **Stars:** HP ×1/1.1/1.15/1.25/1.3, damage ×1.15 from 2★, mods 0/0/1/2/3 → threat 1/1.27/1.55/2.0/2.4 (T8 passes; the draft's table gave 4.8×). Budget-paid stars are threat-neutral; on-top stars only as opt-in elites.
+- **Mods:** 16 kept with measured prices; Executioner and Splitting cut; Relentless boss-only; ≤ 1 damage mod; sustain in level units; ≤ 1 sustain-or-defense mod and no Vampiric/Riposting on big bodies.
+- **Bosses:** frame + one rule (a 5★ elite as boss fails); stun interrupts the shown big move; no last stand; mechanics priced in boss damage (crew 0.65 … core 1.75). No mechanic yet asks for distinct answers in the sim.
+- **Foe kits:** dealt from merc skills, safe within ±15%; foe-side class rules (status priced from its ability, area by total, final-hit caps, utility rides on a hit). Spikes come from narrow reach × several attackers, not hit size.
+- **Authoring:** AI-composed foes read better (+1.7/5) but break the budget; engine-dealt kits read as noise. Suggested: engine deals a priced menu, AI picks and names (untested).
+- **Merc side:** landing on 1 head (D-0069 threshold); support riding on attacks (dead support slots 70% → 10-16%; needs the own-attack form); smaller cooldown-free heals with Dark's stress price; one "takes more" status; a reach card budget; Taunt + Braced.
+- Targets: T1, T2, T5, T7, T8 hold; T3 regular win sits at 99% (C3); T4 short at Lv 1-3; T6 fails at Lv 8-10 (late levels worth ×1.09 power); T9 fails as written.
 
 ## Verdict
 
+Pending the designer's rulings R1-R12 (in the Artifact).
+
 ## Next
+
+Rulings, then proposed decisions. Optional round 3: support riding on the merc's own attack; boss answers with the cap before mitigation; persistent-state foe synergy; engine-menu skin lab; small-squad boss scaling.

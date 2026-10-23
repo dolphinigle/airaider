@@ -1,0 +1,360 @@
+<title>Foes of the Line</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a sticky contents rail beside one reading column; rulings and scorecard set off as the only boxed objects. */
+:root{
+  --bg:#eceef0; --surface:#f7f8f9; --ink:#1b1f24; --muted:#59616b; --rule:#cfd4da;
+  --accent:#4a3c8c; --accent-soft:#e3e0f1;
+  --ok:#2f7a4f; --ok-bg:#e1f0e6; --warn:#9a6a12; --warn-bg:#f6ecd6; --bad:#a3333b; --bad-bg:#f5dfe1;
+  --f-display:"IM Fell English SC", "Iowan Old Style", Georgia, serif;
+  --f-body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14171b; --surface:#1c2026; --ink:#e4e6ea; --muted:#9aa2ad; --rule:#2e343c;
+  --accent:#a99cf0; --accent-soft:#2a2547;
+  --ok:#7fcf9c; --ok-bg:#1b3326; --warn:#e3b65c; --warn-bg:#3a2e14; --bad:#ef8f96; --bad-bg:#3d1d21;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14171b; --surface:#1c2026; --ink:#e4e6ea; --muted:#9aa2ad; --rule:#2e343c;
+  --accent:#a99cf0; --accent-soft:#2a2547;
+  --ok:#7fcf9c; --ok-bg:#1b3326; --warn:#e3b65c; --warn-bg:#3a2e14; --bad:#ef8f96; --bad-bg:#3d1d21;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);align-self:start;padding-top:40px;font-size:13px}
+nav.toc b{display:block;font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+nav.toc a{display:block;color:var(--muted);text-decoration:none;padding:3px 0 3px 10px;border-left:2px solid var(--rule)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--accent);border-left-color:var(--accent);outline:none}
+main{min-width:0;max-width:760px}
+header.top{padding:48px 0 24px;border-bottom:1px solid var(--rule)}
+.eyebrow{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font:400 52px/1.05 var(--f-display);margin:10px 0 14px;text-wrap:balance;letter-spacing:.01em}
+h2{font:400 30px/1.15 var(--f-display);margin:56px 0 12px;text-wrap:balance}
+h3{font:600 16px/1.35 var(--f-body);margin:28px 0 6px}
+p{margin:0 0 12px}
+.lede{font-size:17px;color:var(--ink);max-width:66ch}
+.meta{color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+code,.mono{font-family:var(--f-mono);font-size:.88em}
+ul{padding-left:20px;margin:0 0 12px}
+li{margin:3px 0}
+.tag{display:inline-block;font:500 11px/1.6 var(--f-mono);letter-spacing:.04em;padding:0 7px;border-radius:3px;vertical-align:1px;white-space:nowrap}
+.ok{background:var(--ok-bg);color:var(--ok)} .warn{background:var(--warn-bg);color:var(--warn)} .bad{background:var(--bad-bg);color:var(--bad)}
+.q{background:var(--accent-soft);color:var(--accent)}
+.tbl{overflow-x:auto;margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{font-family:var(--f-mono);font-size:12.5px;white-space:nowrap}
+dl.pr{margin:0}
+dl.pr div{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+dl.pr dt{font:500 13px var(--f-mono);color:var(--accent);padding-top:2px}
+dl.pr dd{margin:0}
+dl.pr dd b{font-weight:600}
+dl.pr .why{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.ans{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+.ans h3{margin:0 0 6px;font-size:14px}
+.ans .k{font:500 11px var(--f-mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.ans p{font-size:14px;margin:0}
+.ruling{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;margin:12px 0}
+.ruling h3{margin:0 0 6px}
+.ruling .rec{font-size:14px}
+.ruling .rec b{color:var(--accent);font-weight:600}
+.ruling .opts{font-size:13.5px;color:var(--muted);margin-top:6px}
+details{border-top:1px solid var(--rule);padding:8px 0}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:500}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details>div{padding:8px 0 4px;font-size:14px}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--muted);font-size:14px;margin:12px 0}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:0} nav.toc{display:none} h1{font-size:40px}}
+@media (max-width:560px){.answers{grid-template-columns:minmax(0,1fr)} h1{font-size:34px} h2{font-size:25px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <b>Contents</b>
+  <a href="#answers">Your six questions</a>
+  <a href="#combat">Combat principles</a>
+  <a href="#enemy">Enemy principles</a>
+  <a href="#math">The math</a>
+  <a href="#stars">Stars and mods</a>
+  <a href="#bosses">Bosses</a>
+  <a href="#authoring">Who designs a foe</a>
+  <a href="#mercs">Merc-side tweaks</a>
+  <a href="#score">Where the targets stand</a>
+  <a href="#failed">What didn't work</a>
+  <a href="#rulings">Your rulings</a>
+  <a href="#next">Next round</a>
+  <a href="#method">How this was tested</a>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">E-0012 · enemy design · suggestions</div>
+  <h1>Foes of the Line</h1>
+  <p class="lede">An enemy system in the Darkest Dungeon mould: how a foe is built, scaled by level, starred, modded and made a boss, plus the combat rules that keep fights hard, winnable and fair. Every suggestion below comes from combat sims, and a separate skeptic agent re-ran each one and tried to refute it. Concrete foes appear only as test data.</p>
+  <p class="meta">2026-10-23 · Claude's suggestions for the designer · nothing here is ruled · tags: <span class="tag ok">holds</span> <span class="tag warn">partly</span> <span class="tag bad">fails</span> <span class="tag q">your call</span></p>
+</header>
+
+<h2 id="answers">Your six questions, answered</h2>
+<div class="answers">
+  <div class="ans"><div class="k">1 · stars</div><h3>Yes: stars are the rarity layer, and higher stars get stranger, not bigger</h3><p>1★–5★. The body grows only a little (HP ×1 → ×1.3, damage ×1.15 from 2★); mods carry the threat (0 / 0 / 1 / 2 / 3). A 5★ is about 2.4× a 1★. In regular packs, stars are paid out of the pack's threat budget, so later quests show more stars at the same difficulty.</p></div>
+  <div class="ans"><div class="k">2 · bosses</div><h3>Something else: a boss frame plus one rule</h3><p>A 5★ with 3 mods as a boss fails: it drags (13–19% of fights run past 12 rounds) and spikes. A boss frame passes on its own: size 2, two normal-sized actions a round (both shown), HP about one pack, escorts. Then one mechanic, priced out of the boss's own damage.</p></div>
+  <div class="ans"><div class="k">3 · the math</div><h3>Foe HP follows merc damage; foe damage follows merc HP</h3><p>Foe HP = 2.6 × the merc's real best hit at that level. Foe hit = 0.25 × merc HP, rising 2.5% a level because merc healing outgrows merc HP. A foe dies in about 2.3 merc attacks; a merc drops in about 5–6 foe hits. A regular fight lasts about 3.6 rounds and costs about 20% of squad HP.</p></div>
+  <div class="ans"><div class="k">4 · fixed list or AI</div><h3>The engine owns the frame and the price; the AI picks only from a priced menu</h3><p>When the AI picked roles, it broke the threat budget by up to 1.6×. Engine-dealt kits were priced but read as noise: 2.9 out of 5 on "a player can learn this foe". AI-composed kits read best (+1.7) but piled on raw power. Suggested: the engine deals 2–3 legal, priced kits per foe, and the AI picks one for the premise and names it.</p></div>
+  <div class="ans"><div class="k">5 · mods</div><h3>Path of Exile style: one mod does one thing, priced in threat</h3><p>16 mods kept with measured prices, 2 cut, 1 boss-only. One rule did the most work: a foe gets at most one damage mod. Big bodies get at most one sustain-or-defense mod, and healing is counted in level units.</p></div>
+  <div class="ans"><div class="k">6 · merc skills as foe kits</div><h3>Safe, with four foe-side rules</h3><p>A two-handed foe with Heavy Strike and Cleave works. The role frame holds a dealt foe within about ±15% of a hand-made one, and quests couldn't tell dealt kits from fixed ones. The four rules: a status is priced from the ability that carries it, area attacks are priced by total damage, utility rides on a hit, and caps apply to the final hit.</p></div>
+</div>
+
+<h2 id="combat">Combat principles</h2>
+<p>General rules for both sides. C1–C11 were the draft; C12–C17 came out of the sims. Each says what it means in play.</p>
+<dl class="pr">
+  <div><dt>C1</dt><dd><b>Roles on a line.</b> Each foe has one job and the ranks it does it from. Moving it out of those ranks takes its threat away. <span class="tag ok">holds</span><span class="why">Packs where every foe can act from its slot are harder and easier to read than random packs.</span></dd></div>
+  <div><dt>C2</dt><dd><b>Choice before the roll; coins set the size, never whether.</b> No misses. Foes don't flip, so they are the readable side. <span class="tag ok">holds</span></dd></div>
+  <div><dt>C3</dt><dd><b>Hard by attrition, not spikes.</b> Regular fights cost; the quest is where squads fail. <span class="tag ok">holds</span><span class="why">90–92% of quest losses happen at the boss. Squads reach it at 73–76% HP. The same boss against a fresh squad wins 94–95%, so carried damage is worth about 20 points of boss odds.</span></dd></div>
+  <div><dt>C4</dt><dd><b>Every big threat is answerable.</b> A hit nobody saw coming deals at most 40% of the target's own max HP; a shown hit deals at most 50% and never crits. The cap applies to the final number, after every multiplier. <span class="tag warn">partly</span><span class="why">The cap now holds: 0 hits over it in 1,350 quests. But because it applies after damage reduction, a big shown hit takes about 48% of any merc's HP however tough that merc is, and Brace cuts it only to 41–45%. See ruling R6.</span></dd></div>
+  <div><dt>C5</dt><dd><b>Same rules both sides; locks are prevented by a rule, not by odds.</b> A stunned merc can't be stunned again for 2 rounds. At most one stunner per pack. <span class="tag ok">holds</span><span class="why">0 stun locks in every run. Lost turns grow in a straight line with the number of stunners, so the cap is a budget, not a cliff.</span></dd></div>
+  <div><dt>C6</dt><dd><b>Matchups, not gates.</b> Resists reduce and never make immune. Foes are built blind to the squad, never to counter its build. <span class="tag ok">holds</span></dd></div>
+  <div><dt>C7</dt><dd><b>Synergy is persistent state, not two-step combos.</b> A Mark tells the player who is in danger; it doesn't decide fights. Synergy that decides fights lives in state that lasts: auras, guards, healers, stunners, answered by killing the carrier first. <span class="tag warn">partly</span><span class="why">Setup-and-payoff pairs fire only 0.06–0.29 times a fight, and killing the setup first never beat default play (+2 HP worse). The persistent-state version is untested.</span></dd></div>
+  <div><dt>C8</dt><dd><b>Level keeps the fight's net shape:</b> rounds, HP cost and odds stay the same; raw hit counts may drift. <span class="tag q">your call</span><span class="why">Kill in 2.2–2.4 attacks at every level; die in 5.9 → 5.2 hits by design, to offset merc healing growing 18% → 27%. Net cost holds at 20–21% per fight. This rewords the draft's "same hits to kill and to die".</span></dd></div>
+  <div><dt>C9</dt><dd><b>Team design matters.</b> <span class="tag ok">holds</span><span class="why">Designed squads beat random ones by +17 to +28 quest points at every level. Random squads also spike more: the bullshit lives in bad team design.</span></dd></div>
+  <div><dt>C10</dt><dd><b>Danger pays.</b> XP and loot scale with measured threat, not with star count. <span class="tag ok">holds</span></dd></div>
+  <div><dt>C11</dt><dd><b>Every tool works from Lv 1.</b> <span class="tag ok">holds</span><span class="why">Under the old landing rule (2 heads on skill coins), every debuff at skill level 1 could never land. With 1 head it lands 40% at Lv 1 and 76% by Lv 5.</span></dd></div>
+  <div><dt>C12</dt><dd><b>Tempo beats value in 3–4 round fights.</b> A card that neither damages nor heals must not cost the merc its attack. <span class="tag warn">partly</span><span class="why">70% of equipped support slots went unused at Lv 5–10. Riding the support on an attack brings that down to 10–16%. Making the buffs bigger or longer did nothing.</span></dd></div>
+  <div><dt>C13</dt><dd><b>Spikes come from focus fire, not from big hits.</b> One heavy hitter never spikes under the cap. Narrow reach shared by several attackers does. <span class="tag ok">holds</span><span class="why">At equal total damage, 4 medium hitters spiked more than 3 heavy ones (12.8% vs 8.3%). Narrowing reach to rank 1 raised spikes to 66%. Keep foe reach wide and targeting soft.</span></dd></div>
+  <div><dt>C14</dt><dd><b>Removal is not punishment.</b> A merc taken out of action can't be targeted at all, area attacks included. <span class="tag ok">holds</span><span class="why">The hostage boss's spikes went from 9–13% to under the cap.</span></dd></div>
+  <div><dt>C15</dt><dd><b>Price the tail, not just the average.</b> A mod pair can cost the right amount of HP on average and still drag or kill. <span class="tag ok">holds</span><span class="why">Regenerating + Armored + Bulwark on a 5★ Brute was priced right on HP lost, but 17% of its fights ran past 12 rounds.</span></dd></div>
+  <div><dt>C16</dt><dd><b>Bodies are actions.</b> Many fragile foes are worth more than their HP suggests, especially against small squads. <span class="tag ok">holds</span><span class="why">Doubling a duo's foes at half HP dropped quest success from 70% to 44%.</span></dd></div>
+  <div><dt>C17</dt><dd><b>Speed is damage.</b> A fast foe is priced like a hard hitter. "Kill it before it acts" exists only if it is fragile and no faster than the average merc + 1. <span class="tag ok">holds</span><span class="why">Today's Skirmisher sits at merc average + 2 and is killed before acting 2–4% of the time. At average + 0 with half HP, it's 28%.</span></dd></div>
+</dl>
+
+<h2 id="enemy">Enemy principles</h2>
+<dl class="pr">
+  <div><dt>E1</dt><dd><b>A foe is assembled from priced parts:</b> role frame + kit + family + level + stars and mods. The engine prices everything. The AI picks only inside a priced menu, and names and skins. <span class="tag ok">holds</span></dd></div>
+  <div><dt>E2</dt><dd><b>One ability vocabulary.</b> Human foes use merc skills; monsters use foe-only skills written in the same format. <span class="tag ok">holds</span><span class="why">Dealt kits came within ±15% of hand-made ones, with none over 1.5×. Foe-side rules: a status is priced from the ability carrying it, area attacks deal about 1.4 standard hits in total, and utility rides on a damaging action.</span></dd></div>
+  <div><dt>E3</dt><dd><b>Role grammar</b> (table below). A role is HP weight, damage weight, ranks, speed and one job. <span class="tag ok">holds</span></dd></div>
+  <div><dt>E4</dt><dd><b>Speed trades for HP; never fast and tanky.</b> <span class="tag ok">holds</span><span class="why">Fast-and-fragile, slow-and-tanky and middle foes all cost about the same HP. Fast-and-tanky was the outlier: naive play won only 72% from a low-HP start.</span></dd></div>
+  <div><dt>E5</dt><dd><b>Packs are bought from a threat budget.</b> Stars come out of the budget. The family's role list sets difficulty, because support roles deal little damage. One stunner at most; a payoff never comes without its setup. <span class="tag ok">holds</span></dd></div>
+  <div><dt>E6</dt><dd><b>Soft AI with shown intents for big moves.</b> Mostly random targets in reach, with gentle biases. A boss shows both of its actions and any countdown number. <span class="tag warn">partly</span><span class="why">Showing intents measured near zero, because mercs rarely had an answer to the shown move (3–4% of turns). A telegraph is worth only the answers it enables.</span></dd></div>
+  <div><dt>E7</dt><dd><b>Stars are rarity, priced by threat</b> (table in Stars). <span class="tag ok">holds</span></dd></div>
+  <div><dt>E8</dt><dd><b>Mods do one thing each:</b> at most one damage mod, never immune, auras on a foe the squad can reach, effects sized from the 1★ body or the level unit (never from the star), dealt blind to the squad. <span class="tag ok">holds</span></dd></div>
+  <div><dt>E9</dt><dd><b>Boss = frame + one rule</b>, priced in the boss's own damage. <span class="tag warn">partly</span><span class="why">The frame passes. No mechanic yet asks for two or three distinct answers in the sim (see Bosses).</span></dd></div>
+  <div><dt>E10</dt><dd><b>Families are a resist profile, a small twist and a role list.</b> The role list is a difficulty dial: random packs carry 35% support roles against 25% in family packs, and they were 5–7 points easier. <span class="tag ok">holds</span></dd></div>
+  <div><dt>E11</dt><dd><b>Kits are dealt to the slot.</b> 2–3 abilities, every button usable from where the foe stands, one main attack sized to the role, no healing on Bruisers, no self-healing Guard without a taunt, no stars on Fodder. <span class="tag ok">new</span><span class="why">11 of 108 dealt abilities couldn't be used from the foe's starting rank.</span></dd></div>
+</dl>
+
+<h3>Role grammar</h3>
+<div class="tbl"><table>
+<thead><tr><th>role</th><th>ranks</th><th>HP</th><th>dmg</th><th>job</th><th>sim note</th></tr></thead>
+<tbody>
+<tr><td>Bruiser</td><td class="n">1–2</td><td class="n">1.2</td><td class="n">1.0</td><td>heavy single hits, a two-foe cleave</td><td>no tail even at 5★ with 3 mods</td></tr>
+<tr><td>Guard</td><td class="n">1–2</td><td class="n">1.6</td><td class="n">0.6</td><td>guards or taunts for an ally, a limited stun</td><td>a wall without a taunt stalls</td></tr>
+<tr><td>Skirmisher</td><td class="n">1–3</td><td class="n">0.5–0.7</td><td class="n">0.9</td><td>fast, fragile; Bleed, steps</td><td>speed band: merc average to +1</td></tr>
+<tr><td>Striker</td><td class="n">3–4</td><td class="n">0.8</td><td class="n">1.1</td><td>reaches the back line</td><td>narrow back-line reach is a spike multiplier</td></tr>
+<tr><td>Caster</td><td class="n">3–4</td><td class="n">0.8</td><td class="n">0.7</td><td>debuffs, light area</td><td>area totals about 1.4 hits</td></tr>
+<tr><td>Horror</td><td class="n">2–4</td><td class="n">0.8</td><td class="n">0.5</td><td>stress (about 8 single, 4 all)</td><td>stress is flat across levels</td></tr>
+<tr><td>Marker</td><td class="n">2–4</td><td class="n">0.8</td><td class="n">0.6</td><td>Mark on a hit</td><td>a telegraph, not a decider</td></tr>
+<tr><td>Payoff</td><td class="n">1–3</td><td class="n">1.0</td><td class="n">0.9</td><td>cashes the Mark (capped)</td><td>always comes with its Marker</td></tr>
+<tr><td>Healer</td><td class="n">3–4</td><td class="n">0.8</td><td class="n">0.4</td><td>heals an ally or Emboldens</td><td>2+ healers make packs easier, not slogs</td></tr>
+<tr><td>Summoner</td><td class="n">3–4</td><td class="n">0.9</td><td class="n">0.4</td><td>adds Fodder</td><td>summoning spends its actions</td></tr>
+<tr><td>Fodder</td><td class="n">any</td><td class="n">0.5</td><td class="n">0.6</td><td>filler, summons</td><td>no stars or mods</td></tr>
+<tr><td>Brute (size 2)</td><td class="n">1–2</td><td class="n">3.0</td><td class="n">1.4</td><td>big slow hits</td><td>threat 2.2 ≈ 2 Bruisers; at most 1 sustain-or-defense mod</td></tr>
+</tbody></table></div>
+
+<h2 id="math">The math</h2>
+<p>One formula for every level, built from two measured merc curves. <b>M′(L)</b> is the expected hit of a merc's best equipped attack at level L. <b>mercHP(L)</b> is the average merc max HP at level L.</p>
+<div class="tbl"><table>
+<thead><tr><th>quantity</th><th>formula</th><th>Lv 1</th><th>Lv 5</th><th>Lv 10</th></tr></thead>
+<tbody>
+<tr><td>foe HP (weight 1)</td><td class="n">2.6 × M′(L)</td><td class="n">≈ 13</td><td class="n">≈ 23.5</td><td class="n">≈ 41</td></tr>
+<tr><td>foe hit (weight 1)</td><td class="n">0.25 × (1 + 0.025(L−1)) × mercHP(L)</td><td class="n">≈ 7.5</td><td class="n">≈ 9.9</td><td class="n">≈ 13.4</td></tr>
+<tr><td>boss HP</td><td class="n">1.15 × a full pack</td><td colspan="3">or 1.5 packs with boss damage ×0.75, for longer boss fights (R7)</td></tr>
+<tr><td>foe speed</td><td class="n">role base + 0.29 / level</td><td colspan="3">tracks merc DEX growth, so turn order stays a race</td></tr>
+<tr><td>stress</td><td class="n">flat</td><td colspan="3">single about 8, all about 4, at every level</td></tr>
+<tr><td>pack budget</td><td class="n">4 × (mercs/4)^1.5</td><td colspan="3">4 mercs: 4 · 2 mercs: 1.4 · solo: about 0.5 (the boss also needs scaling for small squads)</td></tr>
+</tbody></table></div>
+<p>Results at these numbers, on fresh seeds (designed squad, decent player, 3 fights + boss):</p>
+<div class="tbl"><table>
+<thead><tr><th>level</th><th>quest won</th><th>boss when reached</th><th>regular fight HP cost</th><th>rounds, regular / boss</th><th>spikes</th></tr></thead>
+<tbody>
+<tr><td class="n">1</td><td class="n">67–68%</td><td class="n">69–70%</td><td class="n">20%</td><td class="n">3.7 / 6.2</td><td class="n">1.2%</td></tr>
+<tr><td class="n">3</td><td class="n">69–70%</td><td class="n">72–73%</td><td class="n">20%</td><td class="n">3.6 / 6.1</td><td class="n">1.9%</td></tr>
+<tr><td class="n">5</td><td class="n">69–70%</td><td class="n">71–72%</td><td class="n">21%</td><td class="n">3.6 / 6.5</td><td class="n">1.5%</td></tr>
+<tr><td class="n">8</td><td class="n">71–74%</td><td class="n">72–75%</td><td class="n">21%</td><td class="n">3.6 / 6.4</td><td class="n">2.1%</td></tr>
+<tr><td class="n">10</td><td class="n">71–73%</td><td class="n">73–75%</td><td class="n">20%</td><td class="n">3.7 / 6.6</td><td class="n">2.2%</td></tr>
+</tbody></table></div>
+<div class="note">Why foe damage needs a level slope: a merc's best heal grows from 17% to 28% of max HP from Lv 1 to 10, and the share of mercs carrying one grows from 10% to 43%. With flat foe damage, quests got 17 points easier from Lv 1 to Lv 10.</div>
+<p>This assumes a <b>15% breather</b> between fights (ruling R2). Without one the math still fits, but narrowly: foe hit 0.21 with a 2% slope, boss 1.05 packs, quest success 62–75%.</p>
+
+<h2 id="stars">Stars and mods</h2>
+<div class="tbl"><table>
+<thead><tr><th>star</th><th>HP</th><th>damage</th><th>mods</th><th>measured threat</th><th>reward</th></tr></thead>
+<tbody>
+<tr><td class="n">1★</td><td class="n">×1</td><td class="n">×1</td><td class="n">0</td><td class="n">1.0</td><td class="n">×1</td></tr>
+<tr><td class="n">2★ veteran</td><td class="n">×1.1</td><td class="n">×1.15</td><td class="n">0</td><td class="n">1.27</td><td class="n">= threat</td></tr>
+<tr><td class="n">3★</td><td class="n">×1.15</td><td class="n">×1.15</td><td class="n">1</td><td class="n">1.55</td><td class="n">= threat</td></tr>
+<tr><td class="n">4★</td><td class="n">×1.25</td><td class="n">×1.15</td><td class="n">2</td><td class="n">1.97–2.01</td><td class="n">= threat</td></tr>
+<tr><td class="n">5★</td><td class="n">×1.3</td><td class="n">×1.15</td><td class="n">3</td><td class="n">2.34–2.42</td><td class="n">= threat</td></tr>
+</tbody></table></div>
+<ul>
+  <li><b>Paid from the budget, stars are threat-neutral.</b> Mods per pack rise from 0.6 at Lv 1 to 1.15 at Lv 10, and quest success moves only −1 to +3.</li>
+  <li><b>Stars on top of the budget are a hidden level tax</b> (−4 to −9 points). Keep them for opt-in elite packs shown in the quest preview: about −6 quest points and +30% reward per +1 threat.</li>
+  <li>The draft's star table made a 5★ about 4.8× a 1★, twice the target. The fix was a smaller body, with the mods carrying the threat.</li>
+</ul>
+<h3>The mod list</h3>
+<div class="tbl"><table>
+<thead><tr><th>mod</th><th>does</th><th>threat ×</th><th>verdict</th></tr></thead>
+<tbody>
+<tr><td>Brutal</td><td>hits harder (damage mod)</td><td class="n">1.3</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Hasted</td><td>faster (speed is damage)</td><td class="n">1.25</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Commander</td><td>aura: allies hit harder</td><td class="n">1.25</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Bulwark</td><td>harder to hurt from the front</td><td class="n">1.25</td><td><span class="tag ok">keep</span> changes who gets attacked</td></tr>
+<tr><td>Enraged</td><td>hits harder when hurt</td><td class="n">1.2</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Charging</td><td>a shown, charged big hit</td><td class="n">1.2</td><td><span class="tag ok">keep</span> capped at ½ HP, no crit</td></tr>
+<tr><td>Mender / Warded / Armored</td><td>aura heal · magic resist · armor</td><td class="n">1.15</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Regenerating</td><td>heals each turn</td><td class="n">1.15</td><td><span class="tag warn">fix</span> heal 10% of a standard foe's HP, never of its own pool</td></tr>
+<tr><td>Vampiric</td><td>heals from damage dealt</td><td class="n">1.15</td><td><span class="tag warn">fix</span> never on big bodies</td></tr>
+<tr><td>Riposting</td><td>hits back when hit</td><td class="n">1.3</td><td><span class="tag warn">fix</span> 25% of a hit; never on big bodies</td></tr>
+<tr><td>Volatile</td><td>bursts on death</td><td class="n">1.4</td><td><span class="tag warn">fix</span> ½ hit; a flat tax, so priced high</td></tr>
+<tr><td>Steadfast</td><td>resists stun</td><td class="n">1.05</td><td><span class="tag ok">keep</span> dealt blind, never against a stun squad</td></tr>
+<tr><td>Dreadful</td><td>stress on its hits</td><td class="n">1.0 HP</td><td><span class="tag ok">keep</span> doubles fight stress; price it in stress</td></tr>
+<tr><td>Treasure</td><td>flees, drops double loot</td><td class="n">1.0</td><td><span class="tag ok">keep</span></td></tr>
+<tr><td>Relentless</td><td>a second action each round</td><td class="n">1.9–2.0</td><td><span class="tag bad">boss only</span> a second foe in one body</td></tr>
+<tr><td>Executioner</td><td>more damage to the hurt</td><td class="n">≈1.15</td><td><span class="tag bad">cut</span> asks for no decision</td></tr>
+<tr><td>Splitting</td><td>splits in two when hurt</td><td class="n">≈1.0</td><td><span class="tag bad">cut</span> moves HP around, adds none</td></tr>
+</tbody></table></div>
+<p><b>Dealing rules:</b> at most one damage mod (the one rule that measurably cut big hits). Big bodies (HP weight 2 or more) get at most one sustain-or-defense mod and never Vampiric or Riposting. Mods are dealt blind to the squad. No mod adds control. Screen every new mod on how often it drags or kills, not only on average HP lost.</p>
+
+<h2 id="bosses">Bosses</h2>
+<p><b>A boss is not a super regular.</b> Stars and mods are the elite layer. A boss is a frame plus one rule.</p>
+<div class="tbl"><table>
+<thead><tr><th>part</th><th>suggestion</th><th>why</th></tr></thead>
+<tbody>
+<tr><td>size and actions</td><td>size 2, two actions a round at normal hit size</td><td>one action at double size wins the same but spikes 2–3× more</td></tr>
+<tr><td>intents</td><td>both actions shown; countdowns show their number</td><td>a hidden second action can't be answered</td></tr>
+<tr><td>control</td><td>a landed stun cancels the shown big move</td><td>a stun on a 2-action boss was worth 0 to +5 points; turning it into Slowed halved even that</td></tr>
+<tr><td>last stand</td><td>drop it</td><td>never fired: no boss died in 2 rounds, even against squads 2 levels over</td></tr>
+<tr><td>escorts</td><td>one escort budget for every mechanic</td><td>escorts are most of the difficulty: with none, bosses win 95–97%. In the back ranks they make reach near-mandatory (+25 to +35 points)</td></tr>
+<tr><td>mechanic</td><td>one rule, priced out of the boss's own damage</td><td>see the table below</td></tr>
+</tbody></table></div>
+<h3>Mechanic prices (boss damage multiplier that matches a plain frame)</h3>
+<div class="tbl"><table>
+<thead><tr><th>mechanic</th><th>price</th><th>state</th></tr></thead>
+<tbody>
+<tr><td>crew powers a big shot</td><td class="n">0.65</td><td><span class="tag ok">passes</span> with the crew in the back: killing them is now a choice</td></tr>
+<tr><td>phase at a HP threshold</td><td class="n">0.78</td><td><span class="tag ok">passes</span> once priced</td></tr>
+<tr><td>mirror of a merc skill</td><td class="n">0.86</td><td><span class="tag warn">spiky</span> 10% spikes at Lv 10</td></tr>
+<tr><td>hostage</td><td class="n">0.95</td><td><span class="tag ok">safe</span> held merc untargetable, 1 round; freeing them barely matters</td></tr>
+<tr><td>summoner</td><td class="n">0.95</td><td><span class="tag ok">passes</span></td></tr>
+<tr><td>countdown ultimate</td><td class="n">0.98</td><td><span class="tag warn">no answer</span> the cap flattens it to about 48% of every merc's HP</td></tr>
+<tr><td>formation breaker</td><td class="n">1.08</td><td><span class="tag warn">drags</span> 3.5–4.7% slogs</td></tr>
+<tr><td>protected core</td><td class="n">1.75</td><td><span class="tag warn">easy</span> walls no longer regrow; weak back-rank kit</td></tr>
+</tbody></table></div>
+<div class="note">The honest gap: no mechanic yet makes the squad do something different from default play. On turns with a shown threat, both test players acted exactly as on any other turn. Two causes: mercs rarely carry answer tools (guard, taunt and control were worth about 0), and the cap order makes damage reduction moot against big shown hits. Both point to merc-side work (C12, R3, R6), not to more boss rules.</div>
+
+<h2 id="authoring">Who designs a foe: engine or AI?</h2>
+<p>The skin lab ran 12 quest premises through two arms with Sonnet as the writer, and one Opus judge scored all 24 packs blind.</p>
+<div class="tbl"><table>
+<thead><tr><th>criterion (1–5)</th><th>engine deals, AI names</th><th>AI composes from parts</th><th>difference</th></tr></thead>
+<tbody>
+<tr><td>reads as one group that fits the premise</td><td class="n">4.00</td><td class="n">4.75</td><td class="n">+0.75 ±0.29</td></tr>
+<tr><td>names match what the abilities do</td><td class="n">3.33</td><td class="n">4.58</td><td class="n">+1.25 ±0.48</td></tr>
+<tr><td>a player could learn and predict the foe</td><td class="n">2.92</td><td class="n">4.58</td><td class="n">+1.67 ±0.68</td></tr>
+<tr><td>the pack asks for 2+ different answers</td><td class="n">3.75</td><td class="n">3.42</td><td class="n">−0.33 (noise)</td></tr>
+<tr><td>distinct from other packs</td><td class="n">2.83</td><td class="n">3.17</td><td class="n">+0.33 (noise)</td></tr>
+</tbody></table></div>
+<ul>
+  <li><b>The AI arm's bullshit was power;</b> the engine arm's was noise. AI packs ran 0.27–3.48× the engine's threat, because role choice broke the budget. It also reused one template: 5 of 7 Bruisers got Heavy Strike + Cleave.</li>
+  <li><b>The engine arm's problem is the dealer, not the skin.</b> Renamed abilities kept 100% of their effects. The dealt kits had dead buttons, generic filler reused across creatures, and abilities that couldn't fire from the foe's rank.</li>
+  <li><b>Suggested:</b> the engine fixes role, star, slot and budget, then deals a short menu of 2–3 slot-legal, priced kits. The AI picks one with the premise in mind and names it, and the engine re-prices the result. This is the dealt-candidate pattern that already worked for merc mods (E-0003). It is untested for foes; a fixed bestiary stays the safe fallback.</li>
+  <li><b>Writer rule:</b> a name uses a damage-type, status or area word only when the ability has that effect. About 8% of AI names broke this ("Frost" on a Physical hit).</li>
+</ul>
+
+<h2 id="mercs">Merc-side tweaks</h2>
+<p>You allowed balance tweaks. Each is a rule for a class of cards, not a patch for one card.</p>
+<dl class="pr">
+  <div><dt>M1</dt><dd><b>Debuffs land on 1 head, not 2</b>, then the foe's resist applies. Leveling still pays: 40% → 76% from Lv 1 to Lv 5 against a normal foe. <span class="tag q">R1</span><span class="why">From skill level 4 a single head is near-certain, so mid-game landing is effectively one resist roll. Any landing rule moves quests by 3 points or less, and the whole debuff layer is worth only 7–8 quest points (see R9).</span></dd></div>
+  <div><dt>M2</dt><dd><b>Support rides on an attack</b> (one card, one action). <span class="tag q">R3</span><span class="why">Riding cuts unused support slots from 70% to 10–16% and keeps the skill and team gaps. The riding buff itself is worth about +4 quest points. As built, though, 42–100% of support cards ride on a generic hit, which breaks the ledger's "non-weapon skills buff the merc's own weapon or spell". Next version: the buff rides on the merc's own attack.</span></dd></div>
+  <div><dt>M3</dt><dd><b>Heals: smaller and always available</b> (×0.8, no cooldowns), the DD way. Dark's stress price meters across quests. <span class="tag q">R4</span><span class="why">The trade is power-neutral. Carried stress makes Dark Heal's price real: making it free adds 5–7 chain points and halves Breakdowns. Dark Heal is still the strongest card, +19 points across a 3-quest chain.</span></dd></div>
+  <div><dt>M4</dt><dd><b>One "takes more damage" status: Exposed.</b> Mark is a tag that payoffs and foe targeting read. Shocked stays as Lightning's next-hit spike, Sundered as the armor answer. <span class="tag ok">neutral</span><span class="why">Power-neutral; it's for readability. Two "takes more" statuses on one target occurred in 0.1% of attacks.</span></dd></div>
+  <div><dt>M5</dt><dd><b>A card budget for reach:</b> a back-rank card that hits any rank deals at most 100% to one foe and 140% in total. Front-line cards that reach only foe ranks 1–2 deal 20% more. <span class="tag ok">neutral</span><span class="why">Catches strictly better siblings: Chilling Lance against Ice Shard, Arcing Bolt against Shocking Spark. Lance is still the better sibling, by one star.</span></dd></div>
+  <div><dt>M6</dt><dd><b>Taunting always comes with Braced 30%.</b> <span class="tag ok">neutral</span><span class="why">Taunt use doubled. Its value is still about 0.</span></dd></div>
+  <div><dt>M7</dt><dd><b>Merc damage-over-time ticks 25% of the hit</b> (was 15%). <span class="tag ok">neutral</span></dd></div>
+  <div><dt>M8</dt><dd><b>Skill lines are uneven.</b> Dark, Lightning and Holy add +5 to +13 quest points per merc; Unarmed, Shooting and Polearm sit below average. The magic lines combine back-rank safety, any-rank reach and heals. <span class="tag warn">open</span></dd></div>
+  <div><dt>M9</dt><dd><b>Leveling's reward shrinks with level.</b> One level is worth ×1.26 power at Lv 3 but ×1.09 at Lv 10, so being 2 levels under is survivable late (40–42%). <span class="tag q">R8</span></dd></div>
+</dl>
+<p class="meta">Bug carried from E-0011, not fixed: the recruit filter "first ability is a 0-cooldown attack" matches any % in the power column, so 5% of Lv 1 recruits get a shield or heal and no attack.</p>
+
+<h2 id="score">Where the targets stand</h2>
+<p>At the suggested numbers, fresh seeds, designed squad, decent player.</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th>target</th><th>measured</th><th></th></tr></thead>
+<tbody>
+<tr><td>T1 length</td><td>regular 3–5 rounds, boss 6–10</td><td class="n">3.6–3.7 / 6.1–6.6</td><td><span class="tag ok">holds</span> boss at the low edge</td></tr>
+<tr><td>T2 cost</td><td>a regular fight costs 15–35% HP</td><td class="n">20–21%</td><td><span class="tag ok">holds</span></td></tr>
+<tr><td>T3 odds</td><td>quest 60–80, boss 70–85, regular win 93–99</td><td class="n">67–74 / 69–75 / 98.7–99.5</td><td><span class="tag warn">partly</span> regular win is high (R10)</td></tr>
+<tr><td>T4 decisions</td><td>decent − naive ≥ 30 points</td><td class="n">+18 / +27 / +39 / +49 / +55</td><td><span class="tag warn">partly</span> short at Lv 1–3: only about 2 real choices</td></tr>
+<tr><td>T4 skill</td><td>strong player ≥ decent</td><td class="n">+6 to +13</td><td><span class="tag ok">holds</span></td></tr>
+<tr><td>T5 team design</td><td>designed − random ≥ 15</td><td class="n">+17 to +28</td><td><span class="tag ok">holds</span></td></tr>
+<tr><td>T6 leveling</td><td>2 under ≤ half; 2 over ≥ 90%</td><td class="n">20–42% / 85–97%</td><td><span class="tag bad">fails</span> at Lv 8–10 (R8)</td></tr>
+<tr><td>T7 never bullshit</td><td>spikes &lt; 5%, locks &lt; 1%, slogs &lt; 2%, round-1 downs ~0</td><td class="n">1.2–2.2 / 0 / 0.5–1.1 / 0</td><td><span class="tag ok">holds</span></td></tr>
+<tr><td>T8 stars</td><td>5★ ≈ 2–2.5× a 1★</td><td class="n">2.34–2.42</td><td><span class="tag ok">holds</span></td></tr>
+<tr><td>T9 synergy</td><td>good play kills the setup first</td><td class="n">kill-setup-first: +2 HP worse</td><td><span class="tag bad">fails</span> restate (R9)</td></tr>
+</tbody></table></div>
+
+<h2 id="failed">What didn't work</h2>
+<p>Each of these was tried and dropped. They belong in the findings ledger.</p>
+<ul>
+  <li><b>A 5★ elite as a boss.</b> Long HP sponge: slogs 13–19%, spikes 6%.</li>
+  <li><b>Making support bigger or longer.</b> Buffs at 3 attacks of payoff still moved nothing. Tempo, not size, is the problem.</li>
+  <li><b>A free "quick" support action each round.</b> It revives support, but it is about 20% more squad actions and it breaks D-0041's "everyone acts once per round, not buff A then A attacks".</li>
+  <li><b>Two-step setup-and-payoff combos as fight deciders.</b> They fire too rarely in 3–4 round fights, and the cap caps the payoff.</li>
+  <li><b>A cap on the base hit.</b> Multipliers applied after it, so 15% of "capped" shown hits still took over half a merc's HP.</li>
+  <li><b>Pricing a foe's damage-over-time from the foe, not from the ability.</b> A light area spell put a burn bigger than its own hit on every target.</li>
+  <li><b>Counting heavy hitters per pack.</b> At equal total damage, packs without heavy hitters spiked as much or more. Reach width is the lever.</li>
+  <li><b>A last-stand buffer for bosses, and turning boss stuns into Slowed.</b> One never fired; the other halved a tool already worth little.</li>
+  <li><b>Stars scheduled on top of the budget by level.</b> A hidden difficulty curve, −4 to −9 points.</li>
+  <li><b>AI choosing foe roles.</b> Broke the threat budget by up to 1.6×.</li>
+</ul>
+
+<h2 id="rulings">Your rulings</h2>
+<p>None of these is decided. Each has my recommendation; the sims can't settle them.</p>
+
+<div class="ruling"><h3>R1 · How do debuffs land?</h3><p class="rec"><b>Recommend:</b> keep D-0069's coin flip at 1 head, then the foe's resist. It keeps coins and the leveling curve, and it is within 3 quest points of the alternatives.</p><p class="opts">Or: Darkest Dungeon's shown % on the card (base + skill level − resist, foe resist rising with star). It reads as cleaner but drops the flip.</p></div>
+<div class="ruling"><h3>R2 · A breather between fights?</h3><p class="rec"><b>Recommend:</b> yes, about 15% HP back between fights. It lets regular fights cost a real 20% while the quest still lands at 60–80%.</p><p class="opts">Without it the math fits only narrowly: the boss must be small and short.</p></div>
+<div class="ruling"><h3>R3 · How does support work?</h3><p class="rec"><b>Recommend:</b> support rides on the merc's own attack: one card is one action, and the buff lands with the hit. This needs one more test in the "own attack" form.</p><p class="opts">Or: a free quick action (most alive, breaks D-0041) · leave support as is (70% of support slots unused late).</p></div>
+<div class="ruling"><h3>R4 · How are heals limited?</h3><p class="rec"><b>Recommend:</b> smaller, always-available heals (DD), with Dark's stress price as its meter. Accept that Dark Heal stays the best card as Dark's identity (D-0072).</p><p class="opts">Or: cooldowns on every heal (costs 3 points, a one-card patch) · a bigger Dark stress price.</p></div>
+<div class="ruling"><h3>R5 · Is a boss its own thing?</h3><p class="rec"><b>Recommend:</b> yes. Boss = frame + one rule, priced in its own damage. Stars and mods stay the elite layer, and a boss may carry them on top.</p></div>
+<div class="ruling"><h3>R6 · Does the cap apply before or after damage reduction?</h3><p class="rec"><b>Recommend:</b> before. A shown big hit is capped at 50% of max HP, then Brace, shields and armor still cut it, so "brace for the countdown" becomes a real answer.</p><p class="opts">After (today): nothing gets through the cap, but defense can't answer big shown hits.</p></div>
+<div class="ruling"><h3>R7 · Long bosses or short bosses?</h3><p class="rec"><b>Recommend:</b> longer. Boss HP 1.5 packs with boss damage ×0.75 gives 7–7.5 rounds at the same odds. Today's 6.1–6.6 sits at the bottom of the 6–10 target.</p></div>
+<div class="ruling"><h3>R8 · How much should a late level matter?</h3><p class="rec"><b>Recommend:</b> steepen the late merc curve a little, so 2 levels still clearly matter at Lv 8–10. Otherwise restate the leveling target in power, not levels.</p></div>
+<div class="ruling"><h3>R9 · What does synergy mean on the foe side?</h3><p class="rec"><b>Recommend:</b> Marks are readability (who is in danger), and fight-deciding synergy is persistent state such as auras, guards, healers and stunners. Test it next. This also asks whether statuses should matter more than the sim's 7–8 quest points, as stuns and blight do in DD.</p></div>
+<div class="ruling"><h3>R10 · How safe is a regular fight?</h3><p class="rec"><b>Recommend:</b> accept a ~99% regular win. Regular fights cost HP and stress, and the quest is where squads fail (C3). Swap the regular-win band for "costs 15–35% and losses come at the boss".</p></div>
+<div class="ruling"><h3>R11 · Where do foe designs come from?</h3><p class="rec"><b>Recommend:</b> the engine fixes role, star, slot and budget and deals a menu of 2–3 priced kits; the AI picks and names. A fixed bestiary is the fallback if the menu test fails.</p></div>
+<div class="ruling"><h3>R12 · How fast is "fast"?</h3><p class="rec"><b>Recommend:</b> fast foes at the merc average to +1, with half HP, so "kill it first" exists. This collides with Striker, Caster and Horror, which are also speed 5 at Lv 1: slow those to 4 so fast still reads as fast.</p></div>
+
+<h2 id="next">Next round, if you want it</h2>
+<ul>
+  <li>Support riding on the merc's own weapon or spell attack (R3), on fair baselines.</li>
+  <li>Boss answers once the cap applies before damage reduction (R6), with guard, brace and interrupt as common merc tools.</li>
+  <li>Persistent-state foe synergy: auras, guards and healers answered by killing the carrier first (R9).</li>
+  <li>The engine-menu skin lab: menu kits plus AI pick and name, against today's dealer and a fixed list (R11).</li>
+  <li>Boss scaling for 1–2 merc quests: the solo boss wins only 61–67% when reached.</li>
+</ul>
+
+<h2 id="method">How this was tested</h2>
+<details><summary>The sim</summary><div>A Darkest Dungeon-style line sim: 4 ranks per side, speed coins flipped every round, cooldowns, statuses, Death's Door, stress. All 267 merc abilities, mercs at any level from the recruit, level-up and skill-level rules. Foes are fixed (no flips), built from role frames, kits, families, stars, mods and boss frames. Three player models: naive (default attack), decent (a heuristic that reads shown intents) and strong (rollouts that look ahead). Quests are 3 fights plus a boss, with HP and stress carried. About 200 quests a second, all seeded.</div></details>
+<details><summary>Two rounds, 26 agents, every result attacked</summary><div>Round 1 built the enemy system and ran calibration, stars and mods, bosses and intents, kits and packs, and merc balance. Round 2 built the verified fixes in and re-ran calibration, support, bosses, foe rules and the AI skin lab. After every experiment, a fresh agent re-ran it on new seeds and tried to refute it. Many claims shrank or fell: "Relentless is in every unwinnable fight" (41 of 65), "the cap caps" (it didn't), "quick action cuts the skill gap" (only at unequal difficulty), "count heavy hitters" (confounded with total damage). What survived is on this page.</div></details>
+<details><summary>Limits</summary><div>Win rates are not fun. The players are proxies, and the decent player can't read every mechanic, so "no answer found" sometimes means "these proxies don't find it". One judge and one writer run per arm in the skin lab. Sonnet stands in for the game's cheap model, which will likely do worse. Nobody has played a fight yet: the next real test is a playable text fight that you judge.</div></details>
+<details><summary>Records</summary><div><code>experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/</code>: <code>design-v1.md</code> (the draft), <code>round2-brief.md</code>, <code>exp/x*.md</code> and <code>exp/r*.md</code> (each experiment and its <code>-verify.md</code>), <code>sim/</code> (the sim and <code>SCHEMA.md</code>), <code>research/</code> (DD enemies; elites, mods and bosses elsewhere).</div></details>
+</main>
+</div>

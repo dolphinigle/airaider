@@ -33,6 +33,14 @@ Rules:
 - **Quests as the merc XP unit, and anti-grind as a cost.** The designer moved merc XP from fights won to quest ends (fights and checks feed skills only), and zero XP on easy quests wasn't enough: an overleveled merc must pay (stress per node, increased stress taken) so carrying and farming are choices with a price. Designer ruling, untested in play. (E-0008)
 - **Race as flavor, not a build.** The designer cut Claude's +2 / +1 / −1 race lean and race-weighted talents to a +1 / −1 shift plus mild randomness: races shouldn't force builds; their identity lives in passives and exclusive skills. (E-0009)
 - **The AI picks a merc's skills from engine deals, like its abilities.** The designer preferred an AI pick from legal candidates over a stat-based lean: the engine keeps the rules (one weapon skill, blood skills by race, a weapon or magic skill to open with), the AI makes the merc coherent. Designer ruling, untested in play. (E-0011)
+- **Foe HP from the merc's real hit, foe damage from merc HP, with a level slope.** H = 2.6 × the best equipped attack's expected hit, F = 0.25 × merc HP rising 2.5% a level: quests 67-74%, regular fights 20% HP and 3.6 rounds at Lv 1-10. A flat formula drifted 17 points easier by Lv 10, because merc healing outgrows merc HP. (E-0012)
+- **Stars as rarity: a small body bump, mods carry the threat.** HP ×1-1.3, damage ×1.15, mods 0/0/1/2/3 make a 5★ 2.4× a 1★; paid from the pack budget, more stars later cost no difficulty. On-top stars by level are a hidden tax. (E-0012)
+- **A boss is a frame plus one rule, not a super regular.** Size 2, two normal-sized shown actions, about one pack of HP, escorts: passes on its own. A 5★ elite as boss slogs 13-19% and spikes. Price each mechanic in the boss's own damage. (E-0012)
+- **Locks prevented by a rule, not by odds.** A 2-round stun-proof window after a stun: 0 locks in every run; lost turns grow linearly with stunners, so cap stunners per pack. (E-0012)
+- **Merc skills as foe kits by engine dealing.** The role frame holds a dealt foe within ±15% of a hand kit; quests can't tell them apart. Guard classes: price a foe status from its carrying ability, area by total, caps on the final hit. (E-0012)
+- **One mod, one effect; at most one damage mod per foe.** The only dealing rule that measurably cut big hits. Sustain mods heal in level units, and big bodies get at most one sustain-or-defense mod. (E-0012)
+- **Removal is not punishment.** A merc taken out of action must be untargetable by everything; the hostage boss's spikes fell under the cap. (E-0012)
+
 ## Doesn't work
 
 - **AI-written engaging story as the main source of fun.** v3 spent about a week on story pipelines (sagas, synopsis prompts, judge rounds) and the scorecard stayed near 6/10. (D-0002)
@@ -46,11 +54,18 @@ Rules:
 - **Exotic rare abilities and bigger copies.** 16 weird 4★s (evened HP, borrowed abilities, decoys, overwatch, spreading flames) read as bad or unclear; 4★ versions at ~2× a 1★'s power were power creep. Higher stars should be weirder, at most a little stronger. Doubling a status or power compounds into exponential damage. (E-0007)
 - **Generic attacks on non-weapon skills.** Berserk's own swings left it unclear what the merc hits with (axe? sword? spell?); non-weapon skills should mostly buff the merc's weapon or spell attacks, with only a few attacks of their own. (E-0007)
 
+- **A cap on the base hit.** Multipliers after it (Mark, crit, mods, Exposed) let 15% of "capped" hits take over half a merc. Caps go on the final number against the target's own max HP. (E-0012)
+- **Two-step setup + payoff combos as fight deciders.** In 3-4 round fights they fire 0.06-0.29 times a fight and the cap eats the payoff; killing the setup first is +2 HP worse. Marks read as telegraphs. (E-0012)
+- **Bigger or longer buffs to revive support.** At 3 attacks of payoff buffs still moved nothing: a turn without damage loses on tempo. A free quick action revives them but is 20% more actions and breaks "act once per round" (D-0041). (E-0012)
+- **Counting heavy hitters per pack against spikes.** At equal total damage, packs with no heavy hitter spiked as much or more; narrow reach shared by several attackers is the spike driver. (E-0012)
+- **AI choosing foe roles or composing freely.** It read best (+1.7/5 on predictability) but broke the threat budget up to 1.6× and piled onto the strongest attacks; engine-dealt kits as dealt today read as noise (2.9/5). (E-0012)
+
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)
 - **Is choice around the roll enough ownership without tactics?** Tactics make a loss feel like your own fault; whether dice choices do that too is unproven. (E-0002)
 - **Endgame spread.** Under player-placed growth (D-0014) a Lv 12 specialist had 13–14 next to dump stats of 2, so the wrong merc auto-failed. Random three-coin growth (D-0018) lifts untalented stats to about 6–8; whether that gap feels right in play is untested. (E-0001, D-0014, D-0018)
-- **Taunt as built was never worth a turn.** In the party sim, tanks did best just hitting; a tank tool needs teeth (free action, damage cut). Fight length is a pacing question now that fights are displayed (D-0023); wipes injure, not kill (D-0024). (E-0003, D-0023, D-0024)
+- **Taunt as built was never worth a turn.** In the party sim, tanks did best just hitting; a tank tool needs teeth (free action, damage cut). The line sim agrees: Taunt + Braced doubled use, value still about 0; as a free action tank cards beat their replacement (+5/+7) (E-0012). Fight length is a pacing question now that fights are displayed (D-0023); wipes injure, not kill (D-0024). (E-0003, D-0023, D-0024)
 - **Tactic books only matter against sharp twists.** One good slot order covered a mixed quest at 94% (re-slotting per fight 97%; books +1). With sharp twists (blade-proof skeletons, an enraging ogre, fire-immune imps) books added +17 points on the skeleton fight. Books need foe families with twists a universal order can't answer; at Lv12 best setups near 95% also mean fights get solved without harder quests. (E-0003)
 - **Modifiers landing on weak skills waste a jackpot.** A sim 5★ put all its mods on its Lv6 Potion and Lv12 basic Strike; whether mods should favour a merc's signature skills, or the equip-four choice already fixes it, is open. (E-0004)
+- **Do statuses and foe answers matter enough?** The whole merc debuff layer is worth 7-8 quest points, guard/taunt/control about 0, and shown intents about 0 because mercs rarely carry an answer; in Darkest Dungeon stuns and blight decide fights. Persistent-state synergy (auras, guards, healers) is untested. (E-0012)
