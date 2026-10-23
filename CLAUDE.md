@@ -37,4 +37,4 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - v3 code: tag `v3-final`, playable checkout at `../airaider-v3`
 
 ## Secrets
-`OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit.
+**Game AI model: `gpt-6-luna` for every call (D-0124, design/ai.md).** `OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit.

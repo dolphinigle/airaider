@@ -1,9 +1,9 @@
-// E-0013 B runner: card call once per seed, then the run call per arm (E, A, C) on the same card. gpt-5-mini (the v3 game model).
+// E-0013 B runner: card call once per seed, then the run call per arm (E, A, C) on the same card. gpt-6-luna (the v4 game model, D-0124).
 //   node run.mjs 1-12 [model]   → raw/out-<model>.json + samples printed
 import fs from 'node:fs';
 import { deal } from './deal.mjs';
 const key = (fs.readFileSync('/home/irvan/airaider/.env', 'utf8').match(/OPENAI_API_KEY=(\S+)/) || [])[1];
-const [a, b] = (process.argv[2] || '1-12').split('-').map(Number), model = process.argv[3] || 'gpt-5-mini';
+const [a, b] = (process.argv[2] || '1-12').split('-').map(Number), model = process.argv[3] || 'gpt-6-luna';
 async function call(system, user) {
   for (let t = 0; t < 3; t++) {
     const res = await fetch('https://api.openai.com/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },

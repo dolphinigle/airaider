@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 const ICON = { Athletics: '🏊', Survival: '🏕', Perception: '👁', Thievery: '🔓', Streetwise: '🗣', Persuasion: '🤝', Intimidation: '😠', Lore: '📜', Smithing: '🔨', Engineering: '🔧', Cooking: '🍲' };
 const FAMI = { Undead: '💀', Beasts: '🐺', Bandits: '🗡', Cult: '🕯', Constructs: '⚙' };
-const out = JSON.parse(fs.readFileSync(`raw/out-${process.argv[2] || 'gpt-5-mini'}.json`)), only = +process.argv[3] || 0;
+const out = JSON.parse(fs.readFileSync(`raw/out-${process.argv[2] || 'gpt-6-luna'}.json`)), only = +process.argv[3] || 0;
 const tag = (n, w) => n.type === 'check' ? `${ICON[w.skill || n.skill] || '🎲'} ${(w.skill || n.skill || '?').toUpperCase()}${n.hiddenUntilReached ? ' (hidden)' : ''}` : `${n.type === 'fight' ? '⚔' : '🏰'} ${n.type} · ${[].concat(w.foes || n.foes || '?').join(', ')}`;
 for (const o of out) {
   if (only && o.seed !== only) continue;
