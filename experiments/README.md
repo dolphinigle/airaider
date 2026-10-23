@@ -33,4 +33,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0009](E-0009-merc-attributes-combat-only/) | Merc attributes, combat only | sim | done | race +1 / −1 and mildly random starting stats (D-0106); CON, DEX and LUK scales left to the balance pass (designer) | 2026-10-23 |
 | [E-0010](E-0010-skill-ups-combat-only/) | Skill ups, combat only | sim | running |  | 2026-10-23 |
 | [E-0011](E-0011-recruit-randomness/) | Recruit randomness | sim | done | recruits roll race, star, bell-curve stats, talents, AI-picked skills (one weapon or magic) and pre-rolled abilities; race and gender are star-less traits (D-0110, D-0111, D-0113, D-0114) | 2026-10-23 |
+| [E-0012](E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/) | Enemy design, Darkest Dungeon model, with combat sims | sim | running |  | 2026-10-23 |
 <!-- index:end -->
