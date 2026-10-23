@@ -1,0 +1,248 @@
+
+######## seed 1 · Beasts · orchard · keywords: wrongful, fern · squad Hulda
+🍎 QUEST  Fernfall Orchard   Lv 2 ★★★★ · 👤 · 🐺 Beasts
+  A wrongful curse has turned the orchard beasts savage. Clear them out!
+  [IMG: overgrown orchard tangled with strange ferns, snarling beasts among the trees, eerie green dusk]
+  --- arm E
+  🚶 The squad enters Fernfall Orchard...
+  🐗 Savage beasts burst from the ferns!   ‹⚔ fight · 1 Beasts›
+  🌿 A frightened orchard poacher clutches a purse in the branches above.   ‹😠 INTIMIDATION›
+       ✔ {merc} talks the poacher down, and the squad takes the purse.   (gold)
+       ✘ {merc} spooks the poacher, whose yelling rouses the beasts.   (the next fight is harder)
+  🐺 More savage beasts charge through the trees!   ‹⚔ fight · 1 Beasts›
+  🏁 The orchard falls quiet, and the wrongful curse is broken.  /  The squad retreats from Fernfall Orchard, battered and beaten.
+
+######## seed 2 · Bandits · road · keywords: faded, peace · squad Mira, Brann
+🛣️ QUEST  Faded Road   Lv 3 ★★ · 👤👤 · 🗡 Bandits
+  Bandits have shattered the road’s fragile peace. Clear them out!
+  [IMG: worn road beneath faded peace banners, bandits lurking by a broken milestone, pale dusk light]
+  --- arm E
+  🚶 Mira and Brann set out along the faded road...
+  ⚔️ Bandits spring from behind the broken milestone!   ‹⚔ fight · 3 Bandits›
+  🪙 A bandit’s hidden trail mark is scratched beneath the peace banners. Someone has to read it.   ‹🔓 THIEVERY›
+       ✔ {merc} spots the true trail mark and uncovers the way ahead.   (reveals the next node)
+       ✘ {merc} follows a false mark and leads the squad into an ambush.   (the next fight is harder)
+  🗡️ More bandits block the road!   ‹⚔ fight · 3 Bandits›
+  🏁 The bandits flee, and the road falls quiet again.  /  The bandits drive the squad from the road.
+
+######## seed 3 · Cult · well · keywords: pledged, hoop · squad Ysolde, Oswin, Kesh
+🪣 QUEST  The Pledged Well   Lv 3 ★★★★ · 👤👤👤 · 🕯 Cult
+  The Cult pledged the well’s iron hoop to a blood rite. Stop the ritual!
+  [IMG: stone well ringed with iron hoops, Cultists chanting around it, eerie green light]
+  --- arm E
+  🚶 The squad sets out for the Pledged Well...
+  🗡️ Cultists spring from the well stones!   ‹⚔ fight · 3 Cult›
+  🍲 A bubbling offering pot feeds the rite; the squad can spoil its brew.   ‹🍲 COOKING›
+       ✔ {merc} turns the offering into a foul-smelling mess.   (the next fight starts with a buff)
+       ✘ {merc} gets a faceful of scalding broth and feels the strain.   (the merc gains stress)
+  🪓 More Cultists rush in from the chanting circle!   ‹⚔ fight · 3 Cult›
+  ❄️ Green light pulses through the iron hoop; the squad can freeze the rite’s flow.   ‹🎲 FROST MAGIC (hidden)›
+       ✔ {merc} ices the hoop and chills the ritual’s power.   (the next fight starts with a buff)
+       ✘ {merc} loses control of the frost and feels the strain.   (the merc gains stress)
+  🪣 The Cult’s last defenders charge beside the glowing well!   ‹🏰 big fight · 4 Cult›
+  🏁 The ritual breaks, and the iron hoop is safe from the Cult.  /  The squad retreats as the blood rite claims the well.
+
+######## seed 4 · Bandits · harbor · keywords: young, traveler · squad Lio, Oswin, Ysolde
+⚓ QUEST  Harbor Runaway   Lv 5 ★★★★ · 👤👤👤👤 · 🗡 Bandits
+  Bandits have seized a young traveler at the harbor. Rescue them!
+  [IMG: busy harbor at dusk, bandits cornering a young traveler among stacked cargo, lantern-gold light]
+  --- arm E
+  🚶 The squad slips into the lantern-lit harbor...
+  ⚔️ Bandits spring from between the cargo stacks!   ‹⚔ fight · 3 Bandits›
+  🩺 A wounded dockhand clutches a bloodied bandage beside the trail.   ‹🎲 DOCTOR›
+       ✔ {merc} treats the dockhand and uncovers a clear trail through the harbor.   (reveals the next node)
+       ✘ {merc} fumbles the bandage, and the dockhand's panicked cries draw trouble.   (the next fight is harder)
+  🗡️ Bandits cut off the trail between the moored ships!   ‹⚔ fight · 3 Bandits›
+  🗣️ The dockworkers eye the squad nervously as bandits patrol the pier.   ‹🤝 PERSUASION (hidden)›
+       ✔ {merc} persuades the dockworkers to help the squad catch the bandits off guard.   (the next fight starts with a buff)
+       ✘ {merc} fails to win the dockworkers over, and the standoff rattles them.   (the merc gains stress)
+  🏴‍☠️ Bandits rush in from the harbor warehouses!   ‹⚔ fight · 3 Bandits›
+  🔥 A knot of bandits blocks the way to the captive!   ‹🏰 big fight · 4 Bandits›
+  ☠️ A notorious bandit captain and her crew stand between the squad and the traveler!   ‹🏰 boss fight · Red Maggie, with 2 Bandits›
+  🏁 The squad frees the traveler and leaves the bandits to the harbor watch.  /  The bandits escape with the traveler as the squad retreats.
+
+######## seed 5 · Constructs · tower · keywords: priceless, scepter · squad Brann
+🗼 QUEST  Scepter Tower   Lv 6 ★★ · 👤 · ⚙ Constructs
+  Constructs have trapped the scepter’s keeper in the tower. Get them out!
+  [IMG: tower chamber crowded with brass constructs, a trapped keeper beside a priceless scepter, eerie green light]
+  --- arm E
+  🚶 The squad climbs toward the scepter’s eerie green glow...
+  ⚙️ Brass constructs block the tower chamber!   ‹⚔ fight · 1 Constructs›
+  🩺 The keeper is trapped beneath a sparking brass arm. Someone has to free them.   ‹🎲 DOCTOR›
+       ✔ {merc} eases the arm off the keeper, who reveals a hidden cache.   (gold)
+       ✘ {merc} fumbles the release, and the tower defenses stir.   (the next fight is harder)
+  ⚙️ Brass constructs charge through the chamber!   ‹⚔ fight · 1 Constructs›
+  🏁 The keeper escapes with the scepter, and the tower falls quiet.  /  The constructs drive the squad from the tower, leaving the keeper trapped.
+
+######## seed 6 · Bandits · fort · keywords: sleepless, father · squad Lio, Dagna
+🏰 QUEST  Sleepless Fort   Lv 4 ★ · 👤👤 · 🗡 Bandits
+  A sleepless father guards the fort from bandits. Destroy their hideout!
+  [IMG: weathered fort at night, bandits lurking along the ramparts, moonlight cutting through restless clouds]
+  --- arm E
+  🚶 Lio and Dagna set out beneath restless clouds...
+  ⚔️ Bandits leap from the fort’s shadow!   ‹⚔ fight · 3 Bandits›
+  🧗 A crumbling wall blocks the path to their hideout; someone has to climb it.   ‹🏊 ATHLETICS›
+       ✔ {merc} scales the wall and spots a clean route into the hideout.   (the next fight starts with a buff)
+       ✘ {merc} slips on loose stone and scrambles back, rattled.   (the merc gains stress)
+  🗡️ Bandits pour from the hideout to block the way!   ‹⚔ fight · 3 Bandits›
+  🏁 The bandit hideout falls, and the sleepless father can finally rest.  /  The squad retreats into the night, leaving the bandits in control.
+
+######## seed 7 · Undead · village · keywords: sacred, sail · squad Dagna, Grum, Tavi
+⛵ QUEST  Sailor’s Rest   Lv 6 ★★★★★ · 👤👤👤 · 💀 Undead
+  Undead haunt the village’s sacred shore shrine. Hunt them down!
+  [IMG: quiet village shore with a weathered sailboat beside a sacred shrine, undead rising from the shallows, cold moonlight]
+  --- arm E
+  🚶 The squad heads for Sailor’s Rest, where the moonlit shore shrine has gone quiet...
+  💀 Three undead claw up from the shallows!   ‹⚔ fight · 3 Undead›
+  🧭 The shrine path is lost beneath the tide; someone must rally the squad and find it.   ‹🎲 LEADERSHIP›
+       ✔ {merc} takes command and spots the hidden path to the shrine.   (reveals the next node)
+       ✘ {merc} leads the squad into a dead end, and the undead regroup ahead.   (the next fight is harder)
+  ☠️ Three more undead lurch out from behind the shrine!   ‹⚔ fight · 3 Undead›
+  ❄️ A freezing mist clings to the shrine steps; someone must bend it aside.   ‹🎲 FROST MAGIC (hidden)›
+       ✔ {merc} sweeps the frost mist away, giving the squad an edge in the coming fight.   (the next fight starts with a buff)
+       ✘ {merc} loses control of the frost and comes away rattled.   (the merc gains stress)
+  ⚔️ Four undead rise together from the sacred shore!   ‹🏰 big fight · 4 Undead›
+  🏁 The last undead sinks beneath the waves, and Sailor’s Rest is quiet again.  /  The undead drive the squad from the shrine, and the shore falls silent.
+
+######## seed 8 · Undead · chapel · keywords: seized, granite · squad Lio, Hulda, Ysolde
+⛪ QUEST  Granite Chapel   Lv 5 ★★★★ · 👤👤👤👤 · 💀 Undead
+  Undead have seized the granite chapel. Destroy them!
+  [IMG: seized granite chapel under a storm-dark sky, undead crowding the doorway, cold moonlight on stone]
+  --- arm E
+  🚶 The squad climbs toward the granite chapel...
+  ⚔️ Undead crowd the chapel steps!   ‹⚔ fight · 3 Undead›
+  🗝️ A rusted offering chest sits beneath the chapel’s cracked altar. Someone could pick its lock.   ‹🔓 THIEVERY›
+       ✔ {merc} picks the lock and pockets the chapel’s hidden gold.   (gold)
+       ✘ {merc} triggers a needle trap and gets hurt.   (the merc loses HP)
+  ⚔️ Undead spill from the chapel’s shadowed side aisle!   ‹⚔ fight · 3 Undead›
+  🕯️ A ghostly sexton blocks the crypt stairs, clutching a ring of keys. Someone could talk them into letting the squad pass.   ‹🤝 PERSUASION (hidden)›
+       ✔ {merc} persuades the sexton to reveal the way ahead.   (reveals the next node)
+       ✘ {merc} angers the sexton, who calls tougher undead to the fight ahead.   (the next fight is harder)
+  ⚔️ Undead claw their way out of the chapel crypt!   ‹⚔ fight · 3 Undead›
+  ⚔️ A mob of undead surges through the cracked crypt gate!   ‹🏰 big fight · 4 Undead›
+  👑 A crowned corpse rises from its stone tomb, flanked by undead!   ‹🏰 boss fight · Barrow King, with 2 Undead›
+  🏁 The Barrow King falls, and the chapel is free of undead.  /  The undead drive the squad from the chapel.
+
+######## seed 9 · Bandits · ford · keywords: lying, torch · squad Oswin
+🔥 QUEST  The Lying Ford   Lv 6 ★★★★ · 👤 · 🗡 Bandits
+  Bandits torch false trails across the ford. Stop their lies!
+  [IMG: shallow ford at night, bandits planting false trail markers, torchlight flickering across the water]
+  --- arm E
+  🚶 Oswin heads for the ford, where torchlit tracks lead in every direction...
+  🔥 Bandits plant blazing false trail markers in the ford!   ‹⚔ fight · 1 Bandits›
+  🪵 The ford’s muddy tracks twist around a half-burned trail marker. Someone has to read them.   ‹🍲 COOKING›
+       ✔ {merc} follows the smell of scorched pitch to the bandits’ real trail.   (reveals the next node)
+       ✘ {merc} slips on the muddy stones and takes a hard knock.   (the merc loses HP)
+  ⚔️ Bandits spring from the reeds beside the true trail!   ‹⚔ fight · 1 Bandits›
+  🏁 The false trails burn out, and the ford’s true path is clear.  /  The bandits’ false trails swallow the squad in the dark.
+
+######## seed 10 · Undead · crypt · keywords: penniless, tankard · squad Hulda, Lio
+🍺 QUEST  The Empty Tankard   Lv 1 ★★★ · 👤👤 · 💀 Undead
+  Penniless dead haunt the crypt, still thirsting for one last drink. Hunt them down!
+  [IMG: shadowy crypt lined with cracked tombs, shambling undead clutching rusted tankards, cold green candlelight]
+  --- arm E
+  🚶 Hulda and Lio descend into the crypt...
+  🍺 Three undead lurch from the tombs, rusted tankards raised!   ‹⚔ fight · 3 Undead›
+  🕯️ The crypt’s dead crowd around a cracked ale cask. Someone has to rally them into line.   ‹🎲 LEADERSHIP›
+       ✔ {merc} organizes the thirsty dead and finds a hidden purse.   (gold)
+       ✘ {merc} botches the order, and a bony fist lands hard.   (the merc loses HP)
+  ⚰️ Three more undead claw their way from the tombs!   ‹⚔ fight · 3 Undead›
+  🏁 The last undead falls, and the crypt’s thirst is finally silenced.  /  The dead drag the squad down among the cracked tombs.
+
+######## seed 11 · Cult · quarry · keywords: honored, birth · squad Brann, Kesh, Tavi
+⛏️ QUEST  The Quarry Rite   Lv 3 ★★★ · 👤👤👤 · 🕯 Cult
+  The Cult honors a newborn beneath the quarry. Stop the rite!
+  [IMG: moonlit quarry, robed Cultists gathered around a birth altar, harsh torchlight]
+  --- arm E
+  🚶 The squad descends into the moonlit quarry...
+  🗡️ Cultists guard the path to the birth altar!   ‹⚔ fight · 3 Cult›
+  👁️ Torchlight glints off a hidden offering in the quarry dust.   ‹👁 PERCEPTION›
+       ✔ {merc} spots a concealed purse beneath the altar stones.   (gold)
+       ✘ {merc} misses a tripwire and gets cut by a snapping blade.   (the merc loses HP)
+  🪓 More Cultists rush from the quarry tunnels!   ‹⚔ fight · 3 Cult›
+  ⚡ Crackling ward-runes seal the passage to the altar.   ‹🎲 LIGHTNING MAGIC (hidden)›
+       ✔ {merc} shatters the ward-runes with a bolt of lightning.   (the next fight starts with a buff)
+       ✘ {merc} backfires the spell, waking the ward-runes into a furious blaze.   (the next fight is harder)
+  🔥 Four Cultists close around the newborn's altar!   ‹🏰 big fight · 4 Cult›
+  🏁 The rite is broken, and the newborn is safe.  /  The Cult completes its rite beneath the quarry.
+
+######## seed 12 · Cult · cellar · keywords: alleged, grape · squad Dagna, Hulda, Brann
+🍇 QUEST  The Grape Cellar   Lv 1 ★★★★★ · 👤👤👤👤 · 🕯 Cult
+  A cellar cult swears these grapes are cursed. Stop their harvest!
+  [IMG: shadowy wine cellar, robed cultists clutching grapevines, eerie violet candlelight]
+  --- arm E
+  🚶 The squad descends into the grape cellar...
+  🍇 Three cultists leap from the grapevines!   ‹⚔ fight · 3 Cult›
+  ⚗️ A violet vapor clings to the cellar stairs, hiding what lies below.   ‹🎲 ALCHEMY›
+       ✔ {merc} brews a sharp-smelling tincture that clears the vapor.   (reveals the next node)
+       ✘ {merc} inhales the vapor and staggers back coughing.   (the merc loses HP)
+  🕯️ Three more cultists emerge between the wine racks!   ‹⚔ fight · 3 Cult›
+  🍲 A steaming pot bubbles beside a heap of freshly picked grapes.   ‹🍲 COOKING (hidden)›
+       ✔ {merc} turns the grapes into a hearty cellar stew and pockets the cult's hidden payment.   (gold)
+       ✘ {merc} tastes the stew and recoils as it burns their tongue.   (the merc loses HP)
+  🌿 Three cultists burst from a curtain of tangled vines!   ‹⚔ fight · 3 Cult›
+  🪓 Four cultists charge through the cellar's violet gloom!   ‹🏰 big fight · 4 Cult›
+  🗣️ The Voice Below booms from the deepest vat, flanked by two cultists!   ‹🏰 boss fight · The Voice Below, with 2 Cult›
+  🏁 The cult's cursed harvest is smashed, and the cellar falls silent.  /  The cult completes its harvest while the squad retreats from the cellar.
+
+######## seed 13 · Undead · graveyard · keywords: neighboring, dancer · squad Lio
+🪦 QUEST  Neighboring Graveyard   Lv 9 ★★★★ · 👤 · 💀 Undead
+  A neighboring dancer vanished among the graves. Retrieve them!
+  [IMG: moonlit graveyard beside a village, undead rising between crooked headstones, a pale spotlight on a lone dancer]
+  --- arm E
+  🚶 Lio slips from the village toward the neighboring graveyard...
+  💀 An undead claws up between the headstones!   ‹⚔ fight · 1 Undead›
+  🔎 The graves hide a trail, but their faded markings are hard to read.   ‹📜 LORE›
+       ✔ {merc} deciphers the grave markings and reveals the trail.   (reveals the next node)
+       ✘ {merc} misreads the markings and grows rattled.   (the merc gains stress)
+  🧟 An undead lurches into the pale spotlight!   ‹⚔ fight · 1 Undead›
+  🏁 Lio finds the missing dancer among the graves and brings them home.  /  Lio retreats from the graveyard without the missing dancer.
+
+######## seed 14 · Cult · manor · keywords: flooded, lady · squad Grum, Mira
+🏰 QUEST  The Flooded Manor   Lv 3 ★★★★ · 👤👤 · 🕯 Cult
+  A drowned lady leads a cult through the manor halls. Destroy their shrine!
+  [IMG: flooded manor hall, robed cultists around a drowned lady, eerie green candlelight]
+  --- arm E
+  🚶 The squad wades toward the Flooded Manor...
+  🕯️ Three cultists rise from the flooded hall!   ‹⚔ fight · 3 Cult›
+  🤫 The cultists’ candlelit patrol blocks the way to the shrine. Someone has to slip past.   ‹🎲 STEALTH›
+       ✔ {merc} sneaks through the flooded hall and finds a hidden stash of gold.   (gold)
+       ✘ {merc} splashes into a cultist’s path and leaves shaken.   (the merc gains stress)
+  🌊 Three more cultists surge from the shrine!   ‹⚔ fight · 3 Cult›
+  🏁 The squad destroys the drowned lady’s shrine.  /  The drowned lady’s cult drives the squad from the manor.
+
+######## seed 15 · Cult · manor · keywords: counterfeit, dye · squad Ysolde, Lio, Tavi
+🏰 QUEST  The Dyed Manor   Lv 4 ★★★★★ · 👤👤👤 · 🕯 Cult
+  A cult is passing counterfeit coin through the manor. Hunt them down!
+  [IMG: shadowy manor hall stained with spilled dye, robed cultists guarding counterfeit coins, eerie violet light]
+  --- arm E
+  🚶 The squad slips into the Dyed Manor...
+  🪙 Cultists burst from the dye-stained hall!   ‹⚔ fight · 3 Cult›
+  🔥 A counterfeit-coin press spits sparks beneath a vat of violet dye; someone has to tame the flames.   ‹🎲 FIRE MAGIC›
+       ✔ {merc} bends the fire around the press, giving the squad an opening.   (the next fight starts with a buff)
+       ✘ {merc} gets scorched by a burst of violet flame.   (the merc loses HP)
+  🗡️ Cultists charge from behind a curtain of dripping dye!   ‹⚔ fight · 3 Cult›
+  🕯️ A robed lookout guards the manor’s hidden passage; the squad needs to slip past unseen.   ‹🎲 STEALTH (hidden)›
+       ✔ {merc} sneaks past the lookout and spots what lies ahead.   (reveals the next node)
+       ✘ {merc} knocks over a dye jar, and the lookout catches them in the act.   (the merc loses HP)
+  🏰 Cultists swarm around the counterfeit-coin vault!   ‹🏰 big fight · 4 Cult›
+  🏁 The squad shuts down the cult’s counterfeit operation and leaves the manor in silence.  /  The cult drives the squad from the manor, leaving the counterfeit coins in their hands.
+
+######## seed 16 · Beasts · lodge · keywords: seized, wool · squad Grum, Kesh, Dagna
+🐺 QUEST  The Wool Lodge   Lv 4 ★★★★★ · 👤👤👤👤 · 🐺 Beasts
+  Beasts have seized the lodge’s wool store. Stop them!
+  [IMG: remote timber lodge, hulking beasts clutching stolen wool, warm firelight against the dark pines]
+  --- arm E
+  🚶 The squad follows a trail of wool toward the lodge...
+  🐺 Beasts spring from the stolen wool!   ‹⚔ fight · 3 Beasts›
+  🧶 The beasts huddle over their stash, and the squad spots a chance to bargain.   ‹🤝 PERSUASION›
+       ✔ {merc} talks the beasts into handing over a purse of lodge silver.   (gold)
+       ✘ {merc} botches the bargain, and the beasts rally their pack.   (the next fight is harder)
+  🔥 More beasts charge through the lodge’s firelit hall!   ‹⚔ fight · 3 Beasts›
+  👁️ A hulking shape lurks behind the wool bales, and the squad must flush it out.   ‹😠 INTIMIDATION (hidden)›
+       ✔ {merc} bellows a threat that draws the hidden beast into the open.   (reveals the next node)
+       ✘ {merc} fails to scare anything out, and the beasts grow bolder.   (the next fight is harder)
+  🪵 Beasts crash through the timber walls!   ‹⚔ fight · 3 Beasts›
+  🐾 A huge pack of beasts barrels into the wool store!   ‹🏰 big fight · 4 Beasts›
+  🌑 The Old One-Eye stalks from the pines with beasts at its heels!   ‹🏰 boss fight · Old One-Eye, with 2 Beasts›
+  🏁 The beasts flee, and the wool store is safe again.  /  The squad retreats into the pines, leaving the lodge to the beasts.

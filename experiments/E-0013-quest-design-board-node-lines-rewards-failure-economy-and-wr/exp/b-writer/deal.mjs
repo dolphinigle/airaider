@@ -17,6 +17,17 @@ const FAM = {
 export const SKILLS = ['Athletics', 'Survival', 'Perception', 'Thievery', 'Streetwise', 'Persuasion', 'Intimidation', 'Lore', 'Smithing', 'Engineering', 'Cooking',
   'Stealth', 'Doctor', 'Alchemy', 'Leadership', 'Animal Companion', 'Warfare', 'Performance', 'Carousing', 'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic'];
 const hash = (...xs) => { let h = 2166136261; for (const x of String(xs.join('|'))) h = Math.imul(h ^ x.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };  // side draws that don't shift the main stream
+// where each place sits, and where each check skill can come up (place-weighted skills; 'any' fits everywhere)
+const PLACE_TAGS = { chapel: 'holy', barrow: 'grave wild', battlefield: 'wild grave', crypt: 'grave under', village: 'town', graveyard: 'grave holy', forest: 'wild', mill: 'farm building', farm: 'farm wild',
+  swamp: 'wild water', lodge: 'wild building', orchard: 'farm wild', road: 'wild town', ford: 'water wild', fort: 'building war', market: 'town', pass: 'wild', harbor: 'town water', cellar: 'under building',
+  monastery: 'holy building', island: 'water wild', quarry: 'under wild', manor: 'building town', well: 'under town', tower: 'building', mine: 'under', vault: 'under building', foundry: 'building', workshop: 'building town', dam: 'water building' };
+const SKILL_WHERE = { Athletics: 'any', Perception: 'any', Thievery: 'any', Stealth: 'any', Lore: 'any', Leadership: 'any', Intimidation: 'any', Doctor: 'any', Alchemy: 'any',
+  'Fire Magic': 'any', 'Frost Magic': 'any', 'Lightning Magic': 'any', 'Holy Magic': 'holy grave any', 'Dark Magic': 'grave under any', Cooking: 'any',
+  Survival: 'wild water farm', 'Animal Companion': 'farm wild', Streetwise: 'town', Persuasion: 'town building holy', Carousing: 'town', Performance: 'town holy',
+  Warfare: 'war building', Smithing: 'building under war', Engineering: 'building under water' };
+const skillsAt = place => SKILLS.filter(k => SKILL_WHERE[k].split(' ').some(t => t === 'any' || PLACE_TAGS[place].split(' ').includes(t)));
+// a goal kind per quest, so hook orders vary (dealt, never asked for in prompt text)
+const GOALS = ['clear', 'rescue', 'retrieve', 'hunt', 'destroy', 'stop'];
 const PASS = ['gold', 'the next fight starts with a buff', 'reveals the next node'];
 const FAIL = ['the merc loses HP', 'the merc gains stress', 'the next fight is harder'];
 const NAMES = ['Brann', 'Hulda', 'Oswin', 'Mira', 'Tavi', 'Kesh', 'Ysolde', 'Grum', 'Lio', 'Dagna'];
@@ -41,7 +52,7 @@ export function deal(seed, arm = 'E') {
     const n = i + 1;
     if (t === 'fight' || t === 'room') { const count = t === 'room' ? 4 : size === 1 ? 1 : 3; group(count); const foes = `${count} ${famName}`; /* family + count only (designer): the fight screen shows exactly who, and D-0120 renames foes per quest */ const type = t === 'room' ? 'big fight' : 'fight'; return arm === 'A' ? { node: n, type, count } : { node: n, type, foes }; }
     if (t === 'boss') { group(2); const foes = `${f.boss}, with 2 ${famName}`; return arm === 'A' ? { node: n, type: 'boss fight', boss: f.boss, count: 2 } : { node: n, type: 'boss fight', foes }; }
-    const skill = pick(SKILLS), opts = [skill, ...[0, 1].map(() => pick(SKILLS))].filter((x, k, a) => a.indexOf(x) === k), keyword = pick(KW.THINGS), ifPass = pick(PASS), ifFail = pick(FAIL);
+    pick(SKILLS); const here = skillsAt(quest.place), skill = here[Math.floor(hash(seed, n, 'skill') * here.length)], opts = [skill, ...[0, 1].map(() => pick(SKILLS))].filter((x, k, a) => a.indexOf(x) === k), keyword = pick(KW.THINGS), ifPass = pick(PASS), ifFail = pick(FAIL);
     const base = { node: n, type: 'check', ifPass, ifFail,  // keywords are quest-wide only (designer): a per-node word pulled obstacles off-premise
       ...(t === 'hidden' ? { hiddenUntilReached: true } : {}) };
     const shuffled = [...opts].sort((x, y) => hash(seed, n, x) - hash(seed, n, y));  // C: no position bias toward the engine's own pick
@@ -53,12 +64,12 @@ export function deal(seed, arm = 'E') {
 Return only JSON: {"title": "...", "emoji": "...", "hook": "...", "image": "..."}
 - title: 2-4 words naming the place or the target.
 - emoji: one emoji for the card.
-- hook: the situation in one short sentence, then a short order ending in "!".
+- hook: the situation in one short sentence, then a short order ending in "!" that fits the goal.
 - image: one line for a painter: the place, the foes, the light.
 Build the card from the place, the keywords and the foes you are given; the keywords seed what this quest is about. The game prints the level, stars, gold and route around your words.
 Examples from other quests:
 ${Object.entries(CARD_EX).filter(([k]) => k !== famName).slice(0, 2).map(([, v]) => v).join('\n')}`;
-  const cardUser = JSON.stringify({ place: quest.place, keywords: quest.keywords.join(', '), foes: famName });
+  const cardUser = JSON.stringify({ place: quest.place, keywords: quest.keywords.join(', '), foes: famName, goal: GOALS[Math.floor(hash(seed, 'goal') * GOALS.length)] });
 
   const pickRule = {
     E: '',
@@ -73,7 +84,7 @@ For each node of the route write:
 For a check node also write:
 - "pass": one plain sentence of what the merc did when it worked, matching ifPass.
 - "fail": one plain sentence of what went wrong, matching ifFail.
-A fight gives only the foe family and how many; the fight screen shows exactly who. Each check's obstacle belongs to this quest's place and story. Write {merc} where the merc's name goes in pass and fail; the player picks who tries.${pickRule}
+A fight gives only the foe family and how many; the fight screen shows exactly who. Each check's obstacle belongs to this quest's place and story. A line speaks of the squad as a whole: the player reads it, then picks who tries. In pass and fail, write {merc} where that merc's name goes.${pickRule}
 Also write "start" (the squad setting out, ending in "..."), "win" and "lose" (one plain sentence each: how the quest ended).
 Return only JSON: {"start": "...", "nodes": [${nodeShape}, ...], "win": "...", "lose": "..."}
 Example from another quest:
