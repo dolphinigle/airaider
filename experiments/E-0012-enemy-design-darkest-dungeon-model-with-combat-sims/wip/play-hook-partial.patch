@@ -1,0 +1,102 @@
+diff --git a/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/engine.mjs b/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/engine.mjs
+index c6eff05..e1beba4 100644
+--- a/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/engine.mjs
++++ b/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/engine.mjs
+@@ -265,6 +265,8 @@ export function heal(f, u, amt) {
+   if (u.dd && u.hp > 0) { u.dd = false; say(f, `      ${u.name} leaves Death's Door`); }
+   return h;
+ }
++// P.shieldCap (D-0115 'a merc heal or shield gives at most 15% of the target's max HP'; 0 = off): a merc's shield gain on one target per use
++const capSh = (f, src, t, amt, area) => (f.P.shieldCap && src?.merc ? Math.min(amt, f.P.shieldCap * t.maxHp * (area ? 0.5 : 1)) : amt);
+ export const shieldAdd = (f, u, amt) => { const b = u.shield; u.shield = Math.min(u.maxHp, u.shield + Math.round(amt)); return u.shield - b; };
+ export function addStress(f, u, n) {
+   if (!u.merc || u.out || !n || (n > 0 && S.has(u, 'Steeled'))) return;
+@@ -294,14 +296,14 @@ function lands(f, src, t, k, spec, ctx) { // hostile negative status: does it la
+     if (P.foeLandRule === 'mercSaves') {   // the stun-proof window holds here too (x123: without it saves locked 4-18%)
+       if (k === 'Stun' && S.has(t, 'StunResist') && rand(f) < P.stunResist) { say(f, `      ${t.name} is stun-proof`); return false; }
+       const n = t.attrs.CON, r = flip(f, t, n); const ok = r.heads < Math.ceil(P.saveFrac * n); say(f, `      ${t.name} save flip ${r.row} ${ok ? 'fails' : 'saves'} (${k})`); return ok; }
+-    return rand(f) < (spec.chance ?? P.foeStatusChance) - (k === 'Stun' && S.has(t, 'StunResist') ? P.stunResist : 0);
++    const ok = rand(f) < (spec.chance ?? P.foeStatusChance) - (k === 'Stun' && S.has(t, 'StunResist') ? P.stunResist : 0); if (!ok) say(f, `      ${t.name} resists ${k}`); return ok;
+   }
+   const r = resistOf(f, t, k);
+-  if (P.landRule === 'chance') return rand(f) < P.statusBaseChance - r;
++  if (P.landRule === 'chance') { const ok = rand(f) < P.statusBaseChance - r; if (!ok) say(f, `      ${t.name} resists ${k}`); return ok; }
+   if (P.landRule === 'coscale') return rand(f) < landChance(f, src, t, k, ctx.ab);
+   if (P.landRule === 'attackHeads') { let h = ctx.heads, n = ctx.coins, c = ctx.crit; if (h == null) { const x = flip(f, src, n); h = x.heads; c = x.crit; } return c || h / Math.max(1, n) >= r; }
+-  const n = skillOf(src, ctx.ab), x = flip(f, src, n), ok = x.heads >= P.landHeads && (!P.resistAfterFlip || rand(f) >= r);   // 'flip' (D-0069) / 'skillFlip'
+-  say(f, `      ${k} flip ${x.row || '(no skill coins)'} ${ok ? 'lands' : 'fails'}`); return ok;
++  const n = skillOf(src, ctx.ab), x = flip(f, src, n), hOk = x.heads >= P.landHeads, ok = hOk && (!P.resistAfterFlip || rand(f) >= r);   // 'flip' (D-0069) / 'skillFlip'
++  say(f, `      ${k} flip ${x.row || '(no skill coins)'} ${ok ? 'lands' : hOk ? `${t.name} resists` : 'fails'}`); return ok;
+ }
+ export function applyStatus(f, src, t, spec, ctx = {}) {
+   if (t.out) return false; const P = f.P, k = spec.k, meta = S.ST[k] || {};
+@@ -362,7 +364,8 @@ function useAbility(f, u, ab0, ts, free = false, o = {}) { // free: a repeat (Ec
+     const gs = t !== t0 && S.get(t, 'Guarding');
+     const base = u.merc ? x.heads * power * P.hit * share * emp : ab.dmg * share * emp;
+     const d = rnd(f, damageOf(f, u, ab, t, base, x.crit, o.shown), capOf(f, u, t, o.shown)); if (S.has(t, 'Shocked')) S.spend(f, t, 'Shocked');
+-    const r = hit(f, u, t, d, { ab, say: n => `      ${t.name} −${n}${!u.merc && x.crit ? ' CRIT' : ''} (${hpStr(t)})` }); dealt += r.dealt;
++    const capped = f.log && damageOf(f, u, ab, t, base, x.crit, o.shown, true) > damageOf(f, u, ab, t, base, x.crit, o.shown) + 0.5;   // log only: the C4 cap bit
++    const r = hit(f, u, t, d, { ab, say: n => `      ${t.name} −${n}${!u.merc && x.crit ? ' CRIT' : ''}${capped ? ' [capped]' : ''} (${hpStr(t)})` }); dealt += r.dealt;
+     if (r.dealt > 0) {
+       t.lastAttacker = u.id; fire(f, u, 'onHit', { other: t, amount: r.dealt, ab }); fire(f, t, 'onHitTaken', { other: u, amount: r.dealt, ab });
+       const l = S.pot(u, 'Leech'); if (l) heal(f, u, r.dealt * l);
+@@ -389,9 +392,9 @@ function useAbility(f, u, ab0, ts, free = false, o = {}) { // free: a repeat (Ec
+   for (const id0 of ts.ids) {
+     const id = took.get(id0) ?? id0, t = f.units[id]; if (t.out) continue;   // a guard takes the whole hit: its statuses and stress too
+     if (ab.heal) { let a = amt(ab.heal, (sp.triage ? 1 + sp.triage * (1 - t.hp / t.maxHp) : 1) * (sp.desperate ? 1 + sp.desperate * (1 - u.hp / u.maxHp) : 1));
+-      if (P.healCap && u.merc && ab.target?.side === 'ally') a = Math.min(a, P.healCap * t.maxHp * (ab.target.area === 'all' ? 0.5 : 1));   // round 3 option: heal size capped vs the target's max HP
+-      const h = heal(f, t, a); say(f, `      ${t.name} +${h} HP (${hpStr(t)})`); }
+-    if (ab.shield) { const s = shieldAdd(f, t, amt(ab.shield)); say(f, `      ${t.name} +${s} shield`); }
++      const a0 = a; if (P.healCap && u.merc && ab.target?.side === 'ally') a = Math.min(a, P.healCap * t.maxHp * (ab.target.area === 'all' ? 0.5 : 1));   // round 3 option: heal size capped vs the target's max HP
++      const h = heal(f, t, a); say(f, `      ${t.name} +${h} HP (${hpStr(t)})${a < a0 ? ' [heal cap]' : ''}`); }
++    if (ab.shield) { const s = shieldAdd(f, t, capSh(f, u, t, amt(ab.shield), ab.target?.area === 'all')); say(f, `      ${t.name} +${s} shield`); }
+     if (t.merc && ab.stress && t.side !== u.side) { addStress(f, t, ab.stress); say(f, `      ${t.name} +${ab.stress} stress (${t.stress})`); }
+     if (ab.stressHeal && !(sp.stressOthers && t === u)) addStress(f, t, -ab.stressHeal);
+     if (sp.hurtAlly && t.side === u.side) { const d = rnd(f, damageOf(f, u, { type: ab.type || 'Physical' }, t, (fr?.heads ?? 0) * sp.hurtAlly * P.hit, false)); hit(f, u, t, d, { say: n => `      ${t.name} −${n} ${ab.type || 'Physical'} (${hpStr(t)})` }); if (t.out) continue; }
+@@ -400,7 +403,7 @@ function useAbility(f, u, ab0, ts, free = false, o = {}) { // free: a repeat (Ec
+     if (sp.onStatus && id0 === ts.main && S.has(t, sp.onStatus.k)) { for (const s of sp.onStatus.statuses || []) applyStatus(f, u, t, s, fctx); if (sp.onStatus.end) { S.dropAll(f, t, sp.onStatus.k); say(f, `      ${t.name}'s ${sp.onStatus.k} ends`); } }
+     if (sp.cashIn) { const c = sp.cashIn, ins = t.st.filter(s => (c.k === 'debuff' ? S.isNeg(s.k) : s.k === c.k)), cnt = c.count === 'n' ? ins.reduce((a, s) => a + s.n, 0) : ins.length;
+       ins.forEach(s => S.drop(f, t, s, false));
+-      if (cnt) { say(f, `      ${t.name} cashes in ${cnt} ${c.k}`); if (c.heal) say(f, `      ${t.name} +${heal(f, t, amt(c.heal, cnt))} HP (${hpStr(t)})`); if (c.shield) say(f, `      ${t.name} +${shieldAdd(f, t, amt(c.shield, cnt))} shield`); if (c.shieldSelf) cashSelf += cnt; } }
++      if (cnt) { say(f, `      ${t.name} cashes in ${cnt} ${c.k}`); if (c.heal) say(f, `      ${t.name} +${heal(f, t, amt(c.heal, cnt))} HP (${hpStr(t)})`); if (c.shield) say(f, `      ${t.name} +${shieldAdd(f, t, capSh(f, u, t, amt(c.shield, cnt)))} shield`); if (c.shieldSelf) cashSelf += cnt; } }
+     if (sp.cleanse) { const neg = t.st.filter(s => S.isNeg(s.k) && (sp.cleanse === 'all' || sp.cleanse === 'one' || sp.cleanse.includes(s.k))); for (const s of sp.cleanse === 'one' ? neg.slice(0, 1) : neg) S.drop(f, t, s, false); if (neg.length) say(f, `      ${t.name} cleansed`); }
+     if (sp.burst) { const ins = t.st.filter(s => s.k === sp.burst), tot = ins.reduce((a, s) => a + s.pot * s.n, 0); ins.forEach(s => S.drop(f, t, s, false));
+       if (tot) { if (S.ST[sp.burst]?.hot) say(f, `      ${t.name} +${heal(f, t, tot)} HP at once`); else hit(f, u, t, tot, { dot: true, say: n => `      ${t.name} takes all its ${sp.burst}: −${n} (${hpStr(t)})` }); } }
+@@ -413,12 +416,12 @@ function useAbility(f, u, ab0, ts, free = false, o = {}) { // free: a repeat (Ec
+   if (sp.swap && ts.ids.length === 2) { const L = f.lines[u.side], [a, b] = ts.ids.map(i => L.indexOf(i)); if (a >= 0 && b >= 0 && !ts.ids.some(i => S.has(f.units[i], 'Grappled'))) { [L[a], L[b]] = [L[b], L[a]]; say(f, `      swap`); } }
+   if (spreadSrc) { const st = spreadSrc.st || (main0 && S.get(main0, sp.spread)); if (st) for (const id of spreadSrc.nb) { const x = f.units[id]; if (!x.out) { S.add(f, x, { k: st.k, n: st.n, pot: st.pot }); say(f, `      ${sp.spread} spreads to ${x.name}`); } } }
+   for (const s of [...(ab.self || []), ...(ab.statuses || []).filter(s => s.to === 'self')]) applyStatus(f, u, u, s, fctx);
+-  if (sp.guardShield) { const g = S.get(u, 'Guarding'); if (g) g.shieldPer = amt(sp.guardShield); }
+-  if (cashSelf) say(f, `      ${u.name} +${shieldAdd(f, u, amt(sp.cashIn.shieldSelf, cashSelf))} shield`);
++  if (sp.guardShield) { const g = S.get(u, 'Guarding'); if (g) g.shieldPer = capSh(f, u, u, amt(sp.guardShield)); }
++  if (cashSelf) say(f, `      ${u.name} +${shieldAdd(f, u, capSh(f, u, u, amt(sp.cashIn.shieldSelf, cashSelf)))} shield`);
+   for (const k of sp.endSelf || []) S.dropAll(f, u, k);
+   if (sp.perSelf?.end) S.dropAll(f, u, sp.perSelf.k);
+   if (ling) S.spend(f, u, 'Lingering');
+-  if (sp.shieldSelf) say(f, `      ${u.name} +${shieldAdd(f, u, amt(sp.shieldSelf))} shield`);
++  if (sp.shieldSelf) say(f, `      ${u.name} +${shieldAdd(f, u, capSh(f, u, u, amt(sp.shieldSelf)))} shield`);
+   if (sp.healSelf) say(f, `      ${u.name} +${heal(f, u, amt(sp.healSelf))} HP`);
+   if (sp.selfStressHeal) addStress(f, u, -sp.selfStressHeal);
+   if (sp.cooldowns) for (const k in u.cd) if (k !== ab0.name) u.cd[k] = Math.max(0, u.cd[k] + sp.cooldowns);
+@@ -499,7 +502,7 @@ function startRound(f) {
+     let s; if (u.merc) { const p = clamp(f.P.headsBase + f.P.lukPerPoint * (u.attrs.LUK - 10), ...f.P.headsClamp); s = 0; for (let i = 0; i < u.attrs.DEX; i++) s += rand(f) < p; } else s = u.speed;
+     s += S.speedShift(u); for (let k = 0; k < (u.actions || 1); k++) order.push({ id: u.id, s: s - k * f.P.secondActionGap, r: rand(f) });
+   }
+-  order.sort((a, b) => b.s - a.s || a.r - b.r); f.queue = order.map(o => o.id);
++  order.sort((a, b) => b.s - a.s || a.r - b.r); f.queue = order.map(o => o.id); f.order = order.map(o => ({ id: o.id, s: o.s }));
+   for (const u of f.units) if (!u.out && u.intents) {   // every action of an intents foe is planned and shown at round start (both of a boss's)
+     const a = foeChoose(f, u); u.intent = a.kind === 'ab' ? { ab: a.ab, main: a.ts.main } : null;
+     if ((u.actions || 1) > 1) { const it1 = u.intent, cd0 = u.cd[it1?.ab.name]; if (it1?.ab.cd) u.cd[it1.ab.name] = 99; u.intent = null;   // the second pick can't repeat a cooldown move
+diff --git a/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/params.mjs b/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/params.mjs
+index 7de3bd5..31e361b 100644
+--- a/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/params.mjs
++++ b/experiments/E-0012-enemy-design-darkest-dungeon-model-with-combat-sims/sim/params.mjs
+@@ -80,6 +80,8 @@ export const P = {
+   healCap: 0.15,            // Q1 default (DD-aligned math, exp/q1-calibration.md): a merc's ally heal heals at most this share of the target's max HP (area heals half that); 0 = off.
+                             //   DD's main heal stays ~14-19% of max HP at every tier. Q1 also found that the same cap must cover SHIELD and SELF-heal cards
+                             //   (q1-calibration.mjs capSustain, option sc=0.15) to keep Lv 8-10 boss fights out of slogs; the engine caps only ally heals (build item)
++  shieldCap: 0,             // D-0115 'a merc heal or shield gives at most 15% of the target's max HP': a merc's shield gain on one target per use ≤ this × the target's
++                            //   max HP (area shields half; shieldSelf / cashIn / guardShield too). 0 = off (sim default until ruled); play.mjs runs with shieldCap = healCap
+   // --- support rules (round 2 options; D-0041 'everyone acts once per round'). A support card = neither damages nor heals, targets ally/self
+   support: 'rider',         // round 3 (R3, decided) 'rider' = each pure support card becomes the merc's OWN best 0-cd weapon-or-magic attack at riderPower, the support applied
+                             //   on the same use (a merc with no weapon/magic attack keeps the pure card) · 'riderSkill' (round 2: its skill's basic attack) · 'none' | 'quick' |

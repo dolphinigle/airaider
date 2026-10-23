@@ -2,10 +2,10 @@
 id: E-0012
 title: Enemy design, Darkest Dungeon model, with combat sims
 date: 2026-10-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: What enemy system (designs, stars, mods, bosses, level math) makes fights hard but winnable, rewards team design and leveling, and never feels like bullshit, in the spirit of Darkest Dungeon?
-verdict:
+verdict: "Decided D-0115 to D-0121: DD foe math (flat hits, HP slope, 15% heal and shield cap, 1.5-pack boss), budget-paid stars and priced mods, boss = frame + one rule that earns its slot, kits dealt to the slot, fixed core roster per family with engine-built packs (3-body halls, 4-rank rooms), engine numbers + AI flavors. Hand playtest dropped by the designer."
 decisions: []
 commit:
 ---
@@ -65,6 +65,4 @@ So Claude decides R1-R12 (DD as the tiebreaker) and records them as decisions. *
 
 ## Next
 
-- **Playtest the encounters by playing them** (designer, 2026-10-23: "for encounters do "playtest" them ofc, and see if it hits the mark"): a hand-played text fight (`sim/play.mjs`: pick ability and target per merc turn), played by Claude and by fresh agents through regular packs, elites and bosses from the round-3 design. Judge against the mark: DD feel, hard but winnable, readable foes, decisions matter, nothing bullshit.
-
-Then: `docs/design/enemies.md`, the Artifact update (DD check + encounter design), and the balance items above.
+**Stopped here (designer, 2026-10-24):** "eh i think thats too much. lets stop here for this, record, and save." The hand-played playtest (`sim/play.mjs`) was dropped before it ran; the draft is parked in `wip/` (unverified). Encounters get played in the v4 prototype instead. The balance items under Verdict wait for the balance pass. Next design step: quest design (NOW.md).
