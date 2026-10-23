@@ -24,7 +24,9 @@ What would change our minds: star budgets that leave quest odds flat across star
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+### Tone (designer, 2026-10-24)
+
+Claude showed three voices on one quest: A tavern posting (blunt prose), B arcade callouts, C grim narrator one-liners. Designer: "your tone is incorrect by far"; "arcade callouts is closest"; "A and C are terrible". The target is E-0001 run 1 ("Suddenly a bear appears!", "Arrows from the treeline! An ambush!"); in-quest lines read like "A bear appears! (combat begins)" and "You need to cross a broken bridge! <engineering check>", and images carry the rest. Claude's reading: one plain line per moment saying what is there or what happened; exclamations fine; no metaphor, mood words or wordplay (B's "swallows half the chapel" was too cute); the engine prints the tag. Redone sample shown, awaiting the designer's read.
 
 ## Verdict
 
