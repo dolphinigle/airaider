@@ -1,0 +1,1885 @@
+{
+ "made": "node exp/r5-skin.mjs prep",
+ "K": {
+  "hp": 2.6,
+  "dmg": 0.22,
+  "budget": 4
+ },
+ "contexts": [
+  {
+   "id": "C01",
+   "family": "Bandits",
+   "L": 1,
+   "premise": "smugglers holding a flooded lighthouse",
+   "i": 0,
+   "familyText": "10% Physical defense; twist: none (Mark/payoff pairs)",
+   "budget": 4,
+   "A": {
+    "threat": 4.027,
+    "fingerprint": "Skirmisher/1/9//Deep Throw and Step+Burst Bleed+Throw+Deep Bleeding Cut+Flail | Payoff/2/14//Prey Strike+Strike the Weakest+Two-Foe Finishing Blow+Flail | Marker/2/11//Blinding Dust+Mark Target+Slowing Trip+Exposing Strike+Flail | Healer/1/10//Smite+Heal Ally+Cure Debuffs+Bandage Ally+Flail",
+    "foes": [
+     {
+      "id": "C01.F1",
+      "role": "Skirmisher",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 9,
+      "speed": 7,
+      "mods": [],
+      "threat": 0.85,
+      "abilities": [
+       {
+        "id": "C01.F1.a1",
+        "base": "Deep Throw and Step",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 2-4: 6.5 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C01.F1.a2",
+        "base": "Burst Bleed",
+        "skill": "Dual Wield",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 1.8 Physical; the target takes all its remaining Bleed now (it ends)"
+       },
+       {
+        "id": "C01.F1.a3",
+        "base": "Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.3 Physical"
+       },
+       {
+        "id": "C01.F1.a4",
+        "base": "Deep Bleeding Cut",
+        "skill": "Dual Wield",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3 Physical; strong Bleed 1.6/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C01.F2",
+      "role": "Payoff",
+      "star": 2,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 14,
+      "speed": 4,
+      "mods": [],
+      "threat": 1.265,
+      "abilities": [
+       {
+        "id": "C01.F2.a1",
+        "base": "Prey Strike",
+        "skill": "Hunt",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.8 Physical; +80% vs a Marked target"
+       },
+       {
+        "id": "C01.F2.a2",
+        "base": "Strike the Weakest",
+        "skill": "Executioner",
+        "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 4.7 Physical"
+       },
+       {
+        "id": "C01.F2.a3",
+        "base": "Two-Foe Finishing Blow",
+        "skill": "Executioner",
+        "text": "from ranks 1-2 → every merc in ranks 1-2: 2.7 Physical each; up to +150% the more HP the target has lost"
+       }
+      ]
+     },
+     {
+      "id": "C01.F3",
+      "role": "Marker",
+      "star": 2,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 11,
+      "speed": 6,
+      "mods": [],
+      "threat": 1.012,
+      "abilities": [
+       {
+        "id": "C01.F3.a1",
+        "base": "Blinding Dust",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 1.4 Physical; Blinded ×2 flips (60% to land)"
+       },
+       {
+        "id": "C01.F3.a2",
+        "base": "Mark Target",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc at any rank: Mark ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C01.F3.a3",
+        "base": "Slowing Trip",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 1.4 Physical; Slowed ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C01.F3.a4",
+        "base": "Exposing Strike",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 1.8 Physical; Exposed ×2 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C01.F4",
+      "role": "Healer",
+      "star": 1,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 10,
+      "speed": 5,
+      "mods": [],
+      "threat": 0.9,
+      "abilities": [
+       {
+        "id": "C01.F4.a1",
+        "base": "Smite",
+        "skill": "Holy",
+        "text": "from any rank → 1 merc at any rank: 1.6 Physical"
+       },
+       {
+        "id": "C01.F4.a2",
+        "base": "Heal Ally",
+        "skill": "Holy",
+        "text": "from any rank → any ally (or itself): heals 3.2 [cooldown 1]"
+       },
+       {
+        "id": "C01.F4.a3",
+        "base": "Cure Debuffs",
+        "skill": "Doctor",
+        "text": "from ranks 2-4 → any ally (or itself): removes Stun, Slowed, Blinded, Weakened [cooldown 1]"
+       },
+       {
+        "id": "C01.F4.a4",
+        "base": "Bandage Ally",
+        "skill": "Doctor",
+        "text": "from ranks 2-4 → any ally (or itself): Regen 1.3/turn ×3 rounds; removes Bleed"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "core",
+     "mechText": "stands in ranks 3-4 behind two walls (Guards); each round a wall guards it (takes its single-target hits); a fallen wall is rebuilt weaker every 4 rounds while fewer than 2 stand",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~77 HP",
+     "hp": 77,
+     "speed": 4,
+     "abilities": [
+      {
+       "id": "C01.B.a1",
+       "base": "Aimed Shot",
+       "text": "from ranks 3-4 → 1 merc in ranks 2-4: 6.6 Physical"
+      },
+      {
+       "id": "C01.B.a2",
+       "base": "Back-Rank Shot",
+       "text": "from ranks 3-4 → 1 merc in ranks 3-4: 8.5 Physical"
+      },
+      {
+       "id": "C01.B.a3",
+       "base": "Close Shot",
+       "text": "from ranks 2-4 → 1 merc in ranks 1-2: 3.9 Physical"
+      }
+     ],
+     "adds": {
+      "what": "its two walls",
+      "role": "Guard",
+      "hp": 15,
+      "text": "from ranks 1-2 → 1 merc in ranks 1-2: 3.5 Physical | from ranks 1-2 → itself: Braced ×2 rounds | from ranks 1-2 → another ally: Guarded ×2 rounds"
+     }
+    }
+   },
+   "B": {
+    "count": 4,
+    "stars": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "family": "Undead",
+   "L": 1,
+   "premise": "drowned sailors climbing out of a sunken chapel crypt",
+   "i": 1,
+   "familyText": "takes 25% more from Fire, resists Bleed 75%, resists Poison 75%; twist: Unfeeling: Stun resist +25%",
+   "budget": 4,
+   "A": {
+    "threat": 4.042,
+    "fingerprint": "Bruiser/1/15//Skitter Strike+Unholy Mend+Nibble+Swarm Bite+Flail | Bruiser/1/15//Nibble+Skitter Strike+Flail | Healer/4/13/Commander+Vampiric/Death Knell+Unholy Mend+Flail",
+    "foes": [
+     {
+      "id": "C02.F1",
+      "role": "Bruiser",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 15,
+      "speed": 4,
+      "mods": [],
+      "threat": 1.1,
+      "abilities": [
+       {
+        "id": "C02.F1.a1",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.6 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C02.F1.a2",
+        "base": "Unholy Mend",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → any ally (or itself): heals 3.2 [cooldown 1]"
+       },
+       {
+        "id": "C02.F1.a3",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 5.2 Physical"
+       },
+       {
+        "id": "C02.F1.a4",
+        "base": "Swarm Bite",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 3.9 Physical; light Bleed 0.8/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C02.F2",
+      "role": "Bruiser",
+      "star": 1,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 15,
+      "speed": 4,
+      "mods": [],
+      "threat": 1.1,
+      "abilities": [
+       {
+        "id": "C02.F2.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 5.2 Physical"
+       },
+       {
+        "id": "C02.F2.a2",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.6 Physical; steps 1 rank forward or back"
+       }
+      ]
+     },
+     {
+      "id": "C02.F3",
+      "role": "Healer",
+      "star": 4,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 13,
+      "speed": 5,
+      "mods": [
+       "Commander",
+       "Vampiric"
+      ],
+      "threat": 1.842,
+      "abilities": [
+       {
+        "id": "C02.F3.a1",
+        "base": "Death Knell",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → 1 merc at any rank: 1.8 Physical; +4 stress"
+       },
+       {
+        "id": "C02.F3.a2",
+        "base": "Unholy Mend",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → any ally (or itself): heals 3.7 [cooldown 1]"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "crew",
+     "mechText": "stands in ranks 3-4 behind two crew; each living crew member adds 1 load per round; at 4 load it fires a shown Big Shot on every merc (10.8 each); every 3 rounds it calls fresh crew while fewer than 2 remain",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~77 HP",
+     "hp": 77,
+     "speed": 4,
+     "abilities": [
+      {
+       "id": "C02.B.a1",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 2.6 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "id": "C02.B.a2",
+       "base": "Blight Cloud",
+       "text": "from ranks 3-4 → every merc: 1.6 Physical each; light Poison 0.4/turn ×3 rounds (60% to land) [cooldown 2]"
+      },
+      {
+       "id": "C02.B.a3",
+       "base": "Spit Venom",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.3 Physical; Poison 1.1/turn ×3 rounds (60% to land)"
+      }
+     ],
+     "adds": {
+      "what": "its crew",
+      "role": "Fodder",
+      "hp": 9,
+      "text": "from any rank → 1 merc in ranks 1-2: 3.1 Physical"
+     }
+    }
+   },
+   "B": {
+    "count": 3,
+    "stars": [
+     4,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C03",
+   "family": "Beasts",
+   "L": 2,
+   "premise": "a wolf pack denning in a burned-out mill",
+   "i": 2,
+   "familyText": "takes 20% more from Fire, speed +1; twist: Blood frenzy: 25% more damage vs Bleeding mercs",
+   "budget": 4,
+   "A": {
+    "threat": 4.31,
+    "fingerprint": "Bruiser/3/19/Armored/Rattling Sweep+Nibble+Death Knell+Flail | Payoff/3/16/Volatile/Prey Shot+Prey Strike+Flail | Marker/1/11//Pounce on the Marked Prey+Mark Prey+Flail",
+    "foes": [
+     {
+      "id": "C03.F1",
+      "role": "Bruiser",
+      "star": 3,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 19,
+      "speed": 5.3,
+      "mods": [
+       "Armored"
+      ],
+      "threat": 1.658,
+      "abilities": [
+       {
+        "id": "C03.F1.a1",
+        "base": "Rattling Sweep",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → every merc in ranks 1-2: 4.4 Physical each"
+       },
+       {
+        "id": "C03.F1.a2",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 6.3 Physical"
+       },
+       {
+        "id": "C03.F1.a3",
+        "base": "Death Knell",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → 1 merc at any rank: 4.8 Physical; +4 stress"
+       }
+      ]
+     },
+     {
+      "id": "C03.F2",
+      "role": "Payoff",
+      "star": 3,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 16,
+      "speed": 5.3,
+      "mods": [
+       "Volatile"
+      ],
+      "threat": 1.851,
+      "abilities": [
+       {
+        "id": "C03.F2.a1",
+        "base": "Prey Shot",
+        "skill": "Hunt",
+        "text": "from ranks 3-4 → 1 merc at any rank: 5.7 Physical; +80% vs a Marked target"
+       },
+       {
+        "id": "C03.F2.a2",
+        "base": "Prey Strike",
+        "skill": "Hunt",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.1 Physical; +80% vs a Marked target"
+       }
+      ]
+     },
+     {
+      "id": "C03.F3",
+      "role": "Marker",
+      "star": 1,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 11,
+      "speed": 7.3,
+      "mods": [],
+      "threat": 0.8,
+      "abilities": [
+       {
+        "id": "C03.F3.a1",
+        "base": "Pounce on the Marked Prey",
+        "skill": "Beast Blood",
+        "text": "from ranks 2-3 → a Marked merc at any rank: 4.6 Physical; steps forward 1 rank"
+       },
+       {
+        "id": "C03.F3.a2",
+        "base": "Mark Prey",
+        "skill": "Beast Blood",
+        "text": "from ranks 1-3 → 1 merc at any rank: Mark ×2 rounds (60% to land)"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "core",
+     "mechText": "stands in ranks 3-4 behind two walls (Guards); each round a wall guards it (takes its single-target hits); a fallen wall is rebuilt weaker every 4 rounds while fewer than 2 stand",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~82 HP",
+     "hp": 82,
+     "speed": 5.3,
+     "abilities": [
+      {
+       "id": "C03.B.a1",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 2.8 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "id": "C03.B.a2",
+       "base": "Blight Cloud",
+       "text": "from ranks 3-4 → every merc: 1.7 Physical each; light Poison 0.4/turn ×3 rounds (60% to land) [cooldown 2]"
+      },
+      {
+       "id": "C03.B.a3",
+       "base": "Spit Venom",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.4 Physical; Poison 1.2/turn ×3 rounds (60% to land)"
+      }
+     ],
+     "adds": {
+      "what": "its two walls",
+      "role": "Guard",
+      "hp": 17,
+      "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.1 Physical | from ranks 1-2 → another ally: Guarded ×2 rounds | from ranks 1-2 → itself: 2.7 shield [cooldown 2]"
+     }
+    }
+   },
+   "B": {
+    "count": 3,
+    "stars": [
+     3,
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C04",
+   "family": "Cult",
+   "L": 3,
+   "premise": "candle-cultists who seized a village granary",
+   "i": 3,
+   "familyText": "20% Chaos defense, takes 15% more from Physical; twist: Whispers: its hits add 2 stress",
+   "budget": 4,
+   "A": {
+    "threat": 4.038,
+    "fingerprint": "Payoff/1/17//Prey Shot+Prey Strike+Flail | Fodder/3/10/Mender/Nibble+Skitter Strike+Swarm Bite+Flail | Marker/3/16/Brutal/Poison Throw+Mark Target+Throw and Step In+Weakening Cut+Flail | Horror/1/14//Gaze of Doubt+Haunting Touch+Flail",
+    "foes": [
+     {
+      "id": "C04.F1",
+      "role": "Payoff",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 17,
+      "speed": 4.6,
+      "mods": [],
+      "threat": 1,
+      "abilities": [
+       {
+        "id": "C04.F1.a1",
+        "base": "Prey Shot",
+        "skill": "Hunt",
+        "text": "from ranks 3-4 → 1 merc at any rank: 5.2 Physical; +80% vs a Marked target"
+       },
+       {
+        "id": "C04.F1.a2",
+        "base": "Prey Strike",
+        "skill": "Hunt",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 6.5 Physical; +80% vs a Marked target"
+       }
+      ]
+     },
+     {
+      "id": "C04.F2",
+      "role": "Fodder",
+      "star": 3,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 10,
+      "speed": 5.6,
+      "mods": [
+       "Mender"
+      ],
+      "threat": 0.774,
+      "abilities": [
+       {
+        "id": "C04.F2.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 4 Physical"
+       },
+       {
+        "id": "C04.F2.a2",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 3.5 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C04.F2.a3",
+        "base": "Swarm Bite",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 3 Physical; light Bleed 0.6/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C04.F3",
+      "role": "Marker",
+      "star": 3,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 16,
+      "speed": 6.6,
+      "mods": [
+       "Brutal"
+      ],
+      "threat": 1.365,
+      "abilities": [
+       {
+        "id": "C04.F3.a1",
+        "base": "Poison Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 3 Physical; Poison 1/turn ×3 rounds (60% to land)"
+       },
+       {
+        "id": "C04.F3.a2",
+        "base": "Mark Target",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc at any rank: Mark ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C04.F3.a3",
+        "base": "Throw and Step In",
+        "skill": "Throwing",
+        "text": "from ranks 2-3 → 1 merc in ranks 1-3: 5 Physical; steps forward 1 rank"
+       },
+       {
+        "id": "C04.F3.a4",
+        "base": "Weakening Cut",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 2.5 Physical; Weakened ×2 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C04.F4",
+      "role": "Horror",
+      "star": 1,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 14,
+      "speed": 5.6,
+      "mods": [],
+      "threat": 0.9,
+      "abilities": [
+       {
+        "id": "C04.F4.a1",
+        "base": "Gaze of Doubt",
+        "skill": "Horror",
+        "text": "from ranks 2-4 → 1 merc at any rank: 1.4 Physical; Blinded ×2 flips (60% to land)"
+       },
+       {
+        "id": "C04.F4.a2",
+        "base": "Haunting Touch",
+        "skill": "Horror",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 2.2 Physical; +4 stress"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "phase",
+     "mechText": "at 66% and 33% HP it changes phase: its negative statuses end and it rages (deals 20%, then 35% more); from phase 2 it also sweeps (4.3 to every merc in ranks 1-3)",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~103 HP",
+     "hp": 103,
+     "speed": 4.6,
+     "abilities": [
+      {
+       "id": "C04.B.a1",
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 8 Physical"
+      },
+      {
+       "id": "C04.B.a2",
+       "base": "Cleave",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 4.3 Physical each"
+      },
+      {
+       "id": "C04.B.a3",
+       "base": "Armor-Breaking Strike",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 5.8 Physical; Sundered ×2 rounds (60% to land)"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 4,
+    "stars": [
+     3,
+     3,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C05",
+   "family": "Constructs",
+   "L": 4,
+   "premise": "clockwork sentries guarding a dead alchemist's vault",
+   "i": 4,
+   "familyText": "30% Physical defense, takes 25% more from Lightning, resists Bleed 50%, resists Poison 75%, speed -1; twist: Plodding: speed −1",
+   "budget": 4,
+   "A": {
+    "threat": 3.783,
+    "fingerprint": "Guard/1/33//Grave Slash+Bone Shield+Unholy Mend+Flail | Brute/2/68//Slam+Stomp+Flail",
+    "foes": [
+     {
+      "id": "C05.F1",
+      "role": "Guard",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 33,
+      "speed": 2.9,
+      "mods": [],
+      "threat": 1,
+      "abilities": [
+       {
+        "id": "C05.F1.a1",
+        "base": "Grave Slash",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.5 Physical"
+       },
+       {
+        "id": "C05.F1.a2",
+        "base": "Bone Shield",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → itself: 4.1 shield [cooldown 2]"
+       },
+       {
+        "id": "C05.F1.a3",
+        "base": "Unholy Mend",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → any ally (or itself): heals 5.2 [cooldown 1]"
+       }
+      ]
+     },
+     {
+      "id": "C05.F2",
+      "role": "Brute",
+      "star": 2,
+      "ranks": [
+       2,
+       3
+      ],
+      "size": 2,
+      "hp": 68,
+      "speed": 1.9,
+      "mods": [],
+      "threat": 2.783,
+      "abilities": [
+       {
+        "id": "C05.F2.a1",
+        "base": "Slam",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 15.9 Physical"
+       },
+       {
+        "id": "C05.F2.a2",
+        "base": "Stomp",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 8.5 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "hostage",
+     "mechText": "from round 2 it can seize a merc (one at a time): that merc is out of the fight (can't act or be hurt) until the squad deals 20% of the boss's HP, 3 rounds pass, or the boss falls",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~124 HP",
+     "hp": 124,
+     "speed": 3.9,
+     "abilities": [
+      {
+       "id": "C05.B.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 9.9 Physical"
+      },
+      {
+       "id": "C05.B.a2",
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 4.5 Physical each"
+      },
+      {
+       "id": "C05.B.a3",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      },
+      {
+       "id": "C05.B.a4",
+       "base": "Seize",
+       "text": "from ranks 1-2 → 1 merc at any rank: 3.8 Physical [cooldown 4]"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 2,
+    "stars": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "family": "Bandits",
+   "L": 5,
+   "premise": "toll-takers fortifying a ruined bridge fort",
+   "i": 5,
+   "familyText": "10% Physical defense; twist: none (Mark/payoff pairs)",
+   "budget": 4,
+   "A": {
+    "threat": 4.14,
+    "fingerprint": "Payoff/1/23//Prey Strike+Strike the Weakest+Flail | Skirmisher/2/18//Poison Throw+Three-Foe Throw+Throw+Flail | Marker/1/19//Blinding Dust+Mark Target+Exposing Strike+Flail | Striker/2/21//Aimed Shot+Close Shot+Bleeding Shot+Flail",
+    "foes": [
+     {
+      "id": "C06.F1",
+      "role": "Payoff",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 23,
+      "speed": 5.2,
+      "mods": [],
+      "threat": 1,
+      "abilities": [
+       {
+        "id": "C06.F1.a1",
+        "base": "Prey Strike",
+        "skill": "Hunt",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.1 Physical; +80% vs a Marked target"
+       },
+       {
+        "id": "C06.F1.a2",
+        "base": "Strike the Weakest",
+        "skill": "Executioner",
+        "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 5 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C06.F2",
+      "role": "Skirmisher",
+      "star": 2,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 18,
+      "speed": 8.2,
+      "mods": [],
+      "threat": 1.075,
+      "abilities": [
+       {
+        "id": "C06.F2.a1",
+        "base": "Poison Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4.9 Physical; Poison 1.7/turn ×3 rounds (60% to land)"
+       },
+       {
+        "id": "C06.F2.a2",
+        "base": "Three-Foe Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → every merc in ranks 1-3: 2.9 Physical each"
+       },
+       {
+        "id": "C06.F2.a3",
+        "base": "Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 7.4 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C06.F3",
+      "role": "Marker",
+      "star": 1,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 19,
+      "speed": 7.2,
+      "mods": [],
+      "threat": 0.8,
+      "abilities": [
+       {
+        "id": "C06.F3.a1",
+        "base": "Blinding Dust",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 1.4 Physical; Blinded ×2 flips (60% to land)"
+       },
+       {
+        "id": "C06.F3.a2",
+        "base": "Mark Target",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc at any rank: Mark ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C06.F3.a3",
+        "base": "Exposing Strike",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 1.9 Physical; Exposed ×2 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C06.F4",
+      "role": "Striker",
+      "star": 2,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 21,
+      "speed": 6.2,
+      "mods": [],
+      "threat": 1.265,
+      "abilities": [
+       {
+        "id": "C06.F4.a1",
+        "base": "Aimed Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 10 Physical"
+       },
+       {
+        "id": "C06.F4.a2",
+        "base": "Close Shot",
+        "skill": "Shooting",
+        "text": "from ranks 2-4 → 1 merc in ranks 1-2: 6 Physical"
+       },
+       {
+        "id": "C06.F4.a3",
+        "base": "Bleeding Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 7 Physical; Bleed 2.5/turn ×3 rounds (60% to land)"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "breaker",
+     "mechText": "breaks the line: one move pulls a back merc (rank 3-4) forward 2 ranks, another pushes the front merc back 2 ranks",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~141 HP",
+     "hp": 141,
+     "speed": 5.2,
+     "abilities": [
+      {
+       "id": "C06.B.a1",
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 8.7 Physical"
+      },
+      {
+       "id": "C06.B.a2",
+       "base": "Cleave",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 4.8 Physical each"
+      },
+      {
+       "id": "C06.B.a3",
+       "base": "Armor-Breaking Strike",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 6.3 Physical; Sundered ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C06.B.a4",
+       "base": "Upheaval",
+       "text": "from ranks 1-2 → 1 merc in ranks 3-4: 4.8 Physical; pulls the target forward 2 ranks"
+      },
+      {
+       "id": "C06.B.a5",
+       "base": "Shove",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 6.3 Physical; pushes the target back 2 ranks"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 4,
+    "stars": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "family": "Undead",
+   "L": 6,
+   "premise": "a plague pit beneath a city hospital",
+   "i": 6,
+   "familyText": "takes 25% more from Fire, resists Bleed 75%, resists Poison 75%; twist: Unfeeling: Stun resist +25%",
+   "budget": 4,
+   "A": {
+    "threat": 3.783,
+    "fingerprint": "Brute/2/88//Stomp+Bellow+Sweep+Slam+Flail | Striker/1/21//Blight Cloud+Slowing Shot+Numbing Sting+Aimed Shot+Flail",
+    "foes": [
+     {
+      "id": "C07.F1",
+      "role": "Brute",
+      "star": 2,
+      "ranks": [
+       1,
+       2
+      ],
+      "size": 2,
+      "hp": 88,
+      "speed": 3.5,
+      "mods": [],
+      "threat": 2.783,
+      "abilities": [
+       {
+        "id": "C07.F1.a1",
+        "base": "Stomp",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 9.3 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+       },
+       {
+        "id": "C07.F1.a2",
+        "base": "Bellow",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+       },
+       {
+        "id": "C07.F1.a3",
+        "base": "Sweep",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → every merc in ranks 1-2: 8 Physical each"
+       },
+       {
+        "id": "C07.F1.a4",
+        "base": "Slam",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 17.3 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C07.F2",
+      "role": "Striker",
+      "star": 1,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 21,
+      "speed": 6.5,
+      "mods": [],
+      "threat": 1,
+      "abilities": [
+       {
+        "id": "C07.F2.a1",
+        "base": "Blight Cloud",
+        "skill": "Venom",
+        "text": "from ranks 3-4 → every merc: 2.3 Physical each; light Poison 0.5/turn ×3 rounds (60% to land) [cooldown 2]"
+       },
+       {
+        "id": "C07.F2.a2",
+        "base": "Slowing Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 5.5 Physical; Slowed ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C07.F2.a3",
+        "base": "Numbing Sting",
+        "skill": "Venom",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.5 Physical; Slowed ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C07.F2.a4",
+        "base": "Aimed Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 9.1 Physical"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "phase",
+     "mechText": "at 66% and 33% HP it changes phase: its negative statuses end and it rages (deals 20%, then 35% more); from phase 2 it also sweeps (5 to every merc in ranks 1-3)",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~161 HP",
+     "hp": 161,
+     "speed": 5.5,
+     "abilities": [
+      {
+       "id": "C07.B.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 10.7 Physical"
+      },
+      {
+       "id": "C07.B.a2",
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5 Physical each"
+      },
+      {
+       "id": "C07.B.a3",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 2,
+    "stars": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C08",
+   "family": "Beasts",
+   "L": 7,
+   "premise": "giant marsh insects nesting in a peat bog",
+   "i": 7,
+   "familyText": "takes 20% more from Fire, speed +1; twist: Blood frenzy: 25% more damage vs Bleeding mercs",
+   "budget": 4,
+   "A": {
+    "threat": 4.341,
+    "fingerprint": "Bruiser/1/35//Swarm Bite+Grave Slash+Flail | Bruiser/2/39//Nibble+Rattling Sweep+Unholy Mend+Bone Shield+Flail | Skirmisher/1/21//Nibble+Skitter Strike+Swarm Bite+Flail | Striker/1/23//Volley+Spit Venom+Ricochet Shot+Flail",
+    "foes": [
+     {
+      "id": "C08.F1",
+      "role": "Bruiser",
+      "star": 1,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 35,
+      "speed": 6.7,
+      "mods": [],
+      "threat": 1.1,
+      "abilities": [
+       {
+        "id": "C08.F1.a1",
+        "base": "Swarm Bite",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 5.2 Physical; light Bleed 1.1/turn ×3 rounds (60% to land)"
+       },
+       {
+        "id": "C08.F1.a2",
+        "base": "Grave Slash",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 8.6 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C08.F2",
+      "role": "Bruiser",
+      "star": 2,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 39,
+      "speed": 6.7,
+      "mods": [],
+      "threat": 1.392,
+      "abilities": [
+       {
+        "id": "C08.F2.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 7.9 Physical"
+       },
+       {
+        "id": "C08.F2.a2",
+        "base": "Rattling Sweep",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → every merc in ranks 1-2: 5.4 Physical each"
+       },
+       {
+        "id": "C08.F2.a3",
+        "base": "Unholy Mend",
+        "skill": "Undeath",
+        "text": "from ranks 2-4 → any ally (or itself): heals 8.4 [cooldown 1]"
+       },
+       {
+        "id": "C08.F2.a4",
+        "base": "Bone Shield",
+        "skill": "Undeath",
+        "text": "from ranks 1-2 → itself: 6.8 shield [cooldown 2]"
+       }
+      ]
+     },
+     {
+      "id": "C08.F3",
+      "role": "Skirmisher",
+      "star": 1,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 21,
+      "speed": 9.7,
+      "mods": [],
+      "threat": 0.85,
+      "abilities": [
+       {
+        "id": "C08.F3.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 6.2 Physical"
+       },
+       {
+        "id": "C08.F3.a2",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 5.4 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C08.F3.a3",
+        "base": "Swarm Bite",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4.6 Physical; light Bleed 1/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C08.F4",
+      "role": "Striker",
+      "star": 1,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 23,
+      "speed": 7.7,
+      "mods": [],
+      "threat": 1,
+      "abilities": [
+       {
+        "id": "C08.F4.a1",
+        "base": "Volley",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → every merc in ranks 2-4: 3.8 Physical each"
+       },
+       {
+        "id": "C08.F4.a2",
+        "base": "Spit Venom",
+        "skill": "Venom",
+        "text": "from ranks 2-4 → 1 merc at any rank: 4.7 Physical; Poison 1.7/turn ×3 rounds (60% to land)"
+       },
+       {
+        "id": "C08.F4.a3",
+        "base": "Ricochet Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 3-4, bouncing to a neighbour: 7.9 Physical (5.3 to the neighbour)"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "crew",
+     "mechText": "stands in ranks 3-4 behind two crew; each living crew member adds 1 load per round; at 4 load it fires a shown Big Shot on every merc (14.2 each); every 3 rounds it calls fresh crew while fewer than 2 remain",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~176 HP",
+     "hp": 176,
+     "speed": 6.7,
+     "abilities": [
+      {
+       "id": "C08.B.a1",
+       "base": "Gaze of Doubt",
+       "text": "from ranks 2-4 → 1 merc at any rank: 3.4 Physical; Blinded ×2 flips (60% to land)"
+      },
+      {
+       "id": "C08.B.a2",
+       "base": "Blight Cloud",
+       "text": "from ranks 3-4 → every merc: 2.1 Physical each; light Poison 0.5/turn ×3 rounds (60% to land) [cooldown 2]"
+      },
+      {
+       "id": "C08.B.a3",
+       "base": "Spit Venom",
+       "text": "from ranks 2-4 → 1 merc at any rank: 4.3 Physical; Poison 1.5/turn ×3 rounds (60% to land)"
+      }
+     ],
+     "adds": {
+      "what": "its crew",
+      "role": "Fodder",
+      "hp": 23,
+      "text": "from any rank → 1 merc in ranks 1-2: 4.1 Physical"
+     }
+    }
+   },
+   "B": {
+    "count": 4,
+    "stars": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C09",
+   "family": "Cult",
+   "L": 8,
+   "premise": "a choir singing to something beneath the salt mine",
+   "i": 8,
+   "familyText": "20% Chaos defense, takes 15% more from Physical; twist: Whispers: its hits add 2 stress",
+   "budget": 4,
+   "A": {
+    "threat": 3.824,
+    "fingerprint": "Payoff/3/37/Mender/Prey Strike+Strike the Weakest+Flail | Marker/2/29//Throw and Step In+Mark Target+Bleeding Throw+Flail | Summoner/2/32//Hex Bolt+Call Fodder+Flail",
+    "foes": [
+     {
+      "id": "C09.F1",
+      "role": "Payoff",
+      "star": 3,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 37,
+      "speed": 6,
+      "mods": [
+       "Mender"
+      ],
+      "threat": 1.547,
+      "abilities": [
+       {
+        "id": "C09.F1.a1",
+        "base": "Prey Strike",
+        "skill": "Hunt",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 9.3 Physical; +80% vs a Marked target"
+       },
+       {
+        "id": "C09.F1.a2",
+        "base": "Strike the Weakest",
+        "skill": "Executioner",
+        "text": "from ranks 1-3 → the lowest-HP merc in ranks 1-3: 6.5 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C09.F2",
+      "role": "Marker",
+      "star": 2,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 29,
+      "speed": 8,
+      "mods": [],
+      "threat": 1.012,
+      "abilities": [
+       {
+        "id": "C09.F2.a1",
+        "base": "Throw and Step In",
+        "skill": "Throwing",
+        "text": "from ranks 2-3 → 1 merc in ranks 1-3: 6.2 Physical; steps forward 1 rank"
+       },
+       {
+        "id": "C09.F2.a2",
+        "base": "Mark Target",
+        "skill": "Dirty Fighting",
+        "text": "from ranks 1-3 → 1 merc at any rank: Mark ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C09.F2.a3",
+        "base": "Bleeding Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 3.7 Physical; Bleed 1.3/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C09.F3",
+      "role": "Summoner",
+      "star": 2,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 32,
+      "speed": 6,
+      "mods": [],
+      "threat": 1.265,
+      "abilities": [
+       {
+        "id": "C09.F3.a1",
+        "base": "Hex Bolt",
+        "skill": "Summoning",
+        "text": "from ranks 2-4 → 1 merc at any rank: 2.5 Chaos"
+       },
+       {
+        "id": "C09.F3.a2",
+        "base": "Call Fodder",
+        "skill": "Summoning",
+        "text": "from ranks 2-4 → itself: calls a Fodder (HP 16) if there is room [cooldown 3]"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "countdown",
+     "mechText": "every 3 rounds it unleashes a blow on every merc (13.4 each), shown in advance with a countdown; stunning it while the blow is shown interrupts it",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~195 HP",
+     "hp": 195,
+     "speed": 6,
+     "abilities": [
+      {
+       "id": "C09.B.a1",
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 9.8 Physical"
+      },
+      {
+       "id": "C09.B.a2",
+       "base": "Cleave",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.4 Physical each"
+      },
+      {
+       "id": "C09.B.a3",
+       "base": "Armor-Breaking Strike",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.2 Physical; Sundered ×2 rounds (60% to land)"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 3,
+    "stars": [
+     3,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "C10",
+   "family": "Constructs",
+   "L": 9,
+   "premise": "stone guardians waking in a mountain tomb",
+   "i": 9,
+   "familyText": "30% Physical defense, takes 25% more from Lightning, resists Bleed 50%, resists Poison 75%, speed -1; twist: Plodding: speed −1",
+   "budget": 4,
+   "A": {
+    "threat": 4.048,
+    "fingerprint": "Brute/2/120//Stomp+Slam+Flail | Striker/2/32//Ricochet Shot+Back-Rank Shot+Flail",
+    "foes": [
+     {
+      "id": "C10.F1",
+      "role": "Brute",
+      "star": 2,
+      "ranks": [
+       1,
+       2
+      ],
+      "size": 2,
+      "hp": 120,
+      "speed": 3.3,
+      "mods": [],
+      "threat": 2.783,
+      "abilities": [
+       {
+        "id": "C10.F1.a1",
+        "base": "Stomp",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 10.4 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+       },
+       {
+        "id": "C10.F1.a2",
+        "base": "Slam",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 19.4 Physical"
+       }
+      ]
+     },
+     {
+      "id": "C10.F2",
+      "role": "Striker",
+      "star": 2,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 32,
+      "speed": 6.3,
+      "mods": [],
+      "threat": 1.265,
+      "abilities": [
+       {
+        "id": "C10.F2.a1",
+        "base": "Ricochet Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 3-4, bouncing to a neighbour: 9.8 Physical (6.5 to the neighbour)"
+       },
+       {
+        "id": "C10.F2.a2",
+        "base": "Back-Rank Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 3-4: 15.2 Physical"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "summoner",
+     "mechText": "calls a minion each round there is room; its minions crumble when it dies",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~217 HP",
+     "hp": 217,
+     "speed": 5.3,
+     "abilities": [
+      {
+       "id": "C10.B.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12 Physical"
+      },
+      {
+       "id": "C10.B.a2",
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.6 Physical each"
+      },
+      {
+       "id": "C10.B.a3",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      },
+      {
+       "id": "C10.B.a4",
+       "base": "Raise Minions",
+       "text": "from any rank → itself: calls a Fodder (HP 18) if there is room [cooldown 1]"
+      }
+     ],
+     "adds": {
+      "what": "its minions",
+      "role": "Fodder",
+      "hp": 18,
+      "text": "from any rank → 1 merc in ranks 1-2: 4.4 Physical"
+     }
+    }
+   },
+   "B": {
+    "count": 2,
+    "stars": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "C11",
+   "family": "Bandits",
+   "L": 10,
+   "premise": "army deserters taxing caravans at a mountain pass",
+   "i": 10,
+   "familyText": "10% Physical defense; twist: none (Mark/payoff pairs)",
+   "budget": 4,
+   "A": {
+    "threat": 4.329,
+    "fingerprint": "Skirmisher/2/30//Three-Foe Throw+Throw and Fall Back+Flail | Skirmisher/1/27//Deep Throw and Step+Deep Bleeding Cut+Throw and Fall Back+Throw and Step In+Flail | Healer/2/34//Smite+Heal Ally+Flail | Striker/2/34//Volley+Slowing Shot+Aimed Shot+Flail",
+    "foes": [
+     {
+      "id": "C11.F1",
+      "role": "Skirmisher",
+      "star": 2,
+      "ranks": [
+       1
+      ],
+      "size": 1,
+      "hp": 30,
+      "speed": 9.6,
+      "mods": [],
+      "threat": 1.075,
+      "abilities": [
+       {
+        "id": "C11.F1.a1",
+        "base": "Three-Foe Throw",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → every merc in ranks 1-3: 3.5 Physical each"
+       },
+       {
+        "id": "C11.F1.a2",
+        "base": "Throw and Fall Back",
+        "skill": "Throwing",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-3: 9.9 Physical; steps back 1 rank"
+       }
+      ]
+     },
+     {
+      "id": "C11.F2",
+      "role": "Skirmisher",
+      "star": 1,
+      "ranks": [
+       2
+      ],
+      "size": 1,
+      "hp": 27,
+      "speed": 9.6,
+      "mods": [],
+      "threat": 0.85,
+      "abilities": [
+       {
+        "id": "C11.F2.a1",
+        "base": "Deep Throw and Step",
+        "skill": "Throwing",
+        "text": "from ranks 1-3 → 1 merc in ranks 2-4: 9.5 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C11.F2.a2",
+        "base": "Deep Bleeding Cut",
+        "skill": "Dual Wield",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 4.3 Physical; strong Bleed 2.4/turn ×3 rounds (60% to land)"
+       },
+       {
+        "id": "C11.F2.a3",
+        "base": "Throw and Fall Back",
+        "skill": "Throwing",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-3: 8.6 Physical; steps back 1 rank"
+       },
+       {
+        "id": "C11.F2.a4",
+        "base": "Throw and Step In",
+        "skill": "Throwing",
+        "text": "from ranks 2-3 → 1 merc in ranks 1-3: 8.6 Physical; steps forward 1 rank"
+       }
+      ]
+     },
+     {
+      "id": "C11.F3",
+      "role": "Healer",
+      "star": 2,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 34,
+      "speed": 7.6,
+      "mods": [],
+      "threat": 1.139,
+      "abilities": [
+       {
+        "id": "C11.F3.a1",
+        "base": "Smite",
+        "skill": "Holy",
+        "text": "from any rank → 1 merc at any rank: 2.6 Physical"
+       },
+       {
+        "id": "C11.F3.a2",
+        "base": "Heal Ally",
+        "skill": "Holy",
+        "text": "from any rank → any ally (or itself): heals 11.2 [cooldown 1]"
+       }
+      ]
+     },
+     {
+      "id": "C11.F4",
+      "role": "Striker",
+      "star": 2,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 34,
+      "speed": 7.6,
+      "mods": [],
+      "threat": 1.265,
+      "abilities": [
+       {
+        "id": "C11.F4.a1",
+        "base": "Volley",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → every merc in ranks 2-4: 4.9 Physical each"
+       },
+       {
+        "id": "C11.F4.a2",
+        "base": "Slowing Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 7.3 Physical; Slowed ×2 rounds (60% to land)"
+       },
+       {
+        "id": "C11.F4.a3",
+        "base": "Aimed Shot",
+        "skill": "Shooting",
+        "text": "from ranks 3-4 → 1 merc in ranks 2-4: 12.1 Physical"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "hostage",
+     "mechText": "from round 2 it can seize a merc (one at a time): that merc is out of the fight (can't act or be hurt) until the squad deals 20% of the boss's HP, 3 rounds pass, or the boss falls",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~234 HP",
+     "hp": 234,
+     "speed": 6.6,
+     "abilities": [
+      {
+       "id": "C11.B.a1",
+       "base": "Heavy Strike",
+       "text": "from ranks 1-2 → 1 merc in rank 1: 10.5 Physical"
+      },
+      {
+       "id": "C11.B.a2",
+       "base": "Cleave",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.8 Physical each"
+      },
+      {
+       "id": "C11.B.a3",
+       "base": "Armor-Breaking Strike",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 7.7 Physical; Sundered ×2 rounds (60% to land)"
+      },
+      {
+       "id": "C11.B.a4",
+       "base": "Seize",
+       "text": "from ranks 1-2 → 1 merc at any rank: 4.8 Physical [cooldown 4]"
+      }
+     ],
+     "adds": null
+    }
+   },
+   "B": {
+    "count": 4,
+    "stars": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "family": "Undead",
+   "L": 10,
+   "premise": "a frozen keep where a dead king's honour guard still drills",
+   "i": 11,
+   "familyText": "takes 25% more from Fire, resists Bleed 75%, resists Poison 75%; twist: Unfeeling: Stun resist +25%",
+   "budget": 4,
+   "A": {
+    "threat": 4.077,
+    "fingerprint": "Brute/2/129//Slam+Bellow+Stomp+Sweep+Flail | Fodder/2/21//Nibble+Skitter Strike+Swarm Bite+Flail | Fodder/3/22/Steadfast/Nibble+Skitter Strike+Flail",
+    "foes": [
+     {
+      "id": "C12.F1",
+      "role": "Brute",
+      "star": 2,
+      "ranks": [
+       1,
+       2
+      ],
+      "size": 2,
+      "hp": 129,
+      "speed": 4.6,
+      "mods": [],
+      "threat": 2.783,
+      "abilities": [
+       {
+        "id": "C12.F1.a1",
+        "base": "Slam",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in ranks 1-2: 20.1 Physical"
+       },
+       {
+        "id": "C12.F1.a2",
+        "base": "Bellow",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+       },
+       {
+        "id": "C12.F1.a3",
+        "base": "Stomp",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → 1 merc in rank 1: 10.8 Physical; Stun ×1 turn (60% to land) [cooldown 3]"
+       },
+       {
+        "id": "C12.F1.a4",
+        "base": "Sweep",
+        "skill": "Brute",
+        "text": "from ranks 1-2 → every merc in ranks 1-2: 9.3 Physical each"
+       }
+      ]
+     },
+     {
+      "id": "C12.F2",
+      "role": "Fodder",
+      "star": 2,
+      "ranks": [
+       3
+      ],
+      "size": 1,
+      "hp": 21,
+      "speed": 7.6,
+      "mods": [],
+      "threat": 0.632,
+      "abilities": [
+       {
+        "id": "C12.F2.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 5.3 Physical"
+       },
+       {
+        "id": "C12.F2.a2",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.6 Physical; steps 1 rank forward or back"
+       },
+       {
+        "id": "C12.F2.a3",
+        "base": "Swarm Bite",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-3: 4 Physical; light Bleed 0.8/turn ×3 rounds (60% to land)"
+       }
+      ]
+     },
+     {
+      "id": "C12.F3",
+      "role": "Fodder",
+      "star": 3,
+      "ranks": [
+       4
+      ],
+      "size": 1,
+      "hp": 22,
+      "speed": 7.6,
+      "mods": [
+       "Steadfast"
+      ],
+      "threat": 0.661,
+      "abilities": [
+       {
+        "id": "C12.F3.a1",
+        "base": "Nibble",
+        "skill": "Swarm",
+        "text": "from any rank → 1 merc in ranks 1-2: 5.3 Physical"
+       },
+       {
+        "id": "C12.F3.a2",
+        "base": "Skitter Strike",
+        "skill": "Swarm",
+        "text": "from ranks 1-3 → 1 merc in ranks 1-2: 4.6 Physical; steps 1 rank forward or back"
+       }
+      ]
+     }
+    ],
+    "boss": {
+     "mech": "summoner",
+     "mechText": "calls a minion each round there is room; its minions crumble when it dies",
+     "frame": "size 2 (fills 2 ranks), acts twice per round, both actions shown in advance, ~234 HP",
+     "hp": 234,
+     "speed": 6.6,
+     "abilities": [
+      {
+       "id": "C12.B.a1",
+       "base": "Slam",
+       "text": "from ranks 1-2 → 1 merc in ranks 1-2: 12.5 Physical"
+      },
+      {
+       "id": "C12.B.a2",
+       "base": "Sweep",
+       "text": "from ranks 1-2 → every merc in ranks 1-2: 5.8 Physical each"
+      },
+      {
+       "id": "C12.B.a3",
+       "base": "Bellow",
+       "text": "from ranks 1-2 → every merc: +4 stress each; Slowed ×2 rounds (60% to land) [cooldown 3]"
+      },
+      {
+       "id": "C12.B.a4",
+       "base": "Raise Minions",
+       "text": "from any rank → itself: calls a Fodder (HP 19) if there is room [cooldown 1]"
+      }
+     ],
+     "adds": {
+      "what": "its minions",
+      "role": "Fodder",
+      "hp": 19,
+      "text": "from any rank → 1 merc in ranks 1-2: 4.6 Physical"
+     }
+    }
+   },
+   "B": {
+    "count": 3,
+    "stars": [
+     3,
+     2,
+     2
+    ]
+   }
+  }
+ ]
+}

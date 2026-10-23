@@ -1,0 +1,301 @@
+{
+  "arm": "B",
+  "contexts": [
+    {
+      "id": "C01", "groupName": "Lighthouse Smugglers",
+      "foes": [
+        { "slot": 1, "role": "Guard", "star": 2, "name": "Stairwell Guard", "look": "a gruff smuggler wedged in the lighthouse door, tarred shield and oar-club", "mods": [],
+          "abilities": [
+            { "skill": "Weapon and Shield", "ability": "Taunt and Shield", "name": "Hold the Stair" },
+            { "skill": "Defender", "ability": "Guard Ally", "name": "Cover the Keeper" },
+            { "skill": "Weapon and Shield", "ability": "Strike", "name": "Oar Bash" } ] },
+        { "slot": 2, "role": "Bruiser", "star": 2, "name": "Anchor Brawler", "look": "a barrel-chested deckhand swinging a ship's anchor on a chain", "mods": [],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Anchor Smash" },
+            { "skill": "Two-handed", "ability": "Cleave", "name": "Chain Sweep" } ] },
+        { "slot": 3, "role": "Striker", "star": 1, "name": "Gallery Crossbowman", "look": "a smuggler on the gallery rail, crossbow braced, barbed bolts at his belt", "mods": [],
+          "abilities": [
+            { "skill": "Shooting", "ability": "Aimed Shot", "name": "Crossbow Bolt" },
+            { "skill": "Shooting", "ability": "Bleeding Shot", "name": "Barbed Bolt" } ] },
+        { "slot": 4, "role": "Healer", "star": 1, "name": "Bilge Medic", "look": "a damp smuggler with a rum bottle, bandage roll and a flask of brine", "mods": [],
+          "abilities": [
+            { "skill": "Doctor", "ability": "Heal Ally", "name": "Rum Patch-Up" },
+            { "skill": "Doctor", "ability": "Bandage Ally", "name": "Wrap the Wound" },
+            { "skill": "Alchemy", "ability": "Poison Flask", "name": "Spoiled-Brine Flask" } ] }
+      ],
+      "boss": { "mechanic": "countdown", "name": "Captain of the Light", "look": "a scarred captain in an oilskin coat, lit fuse in fist, powder kegs behind", "addsName": null,
+        "abilities": [
+          { "base": "Heavy Strike", "name": "Gaff Smash" },
+          { "base": "Cleave", "name": "Boathook Sweep" },
+          { "base": "Armor-Breaking Strike", "name": "Hull-Splitter" },
+          { "base": "Doom", "name": "Keg Detonation" } ] }
+    },
+    {
+      "id": "C02", "groupName": "Drowned Crew",
+      "foes": [
+        { "slot": 1, "role": "Brute", "star": 4, "name": "Barnacled Bosun", "look": "a hulking drowned sailor crusted in barnacles, dragging a rusted anchor", "mods": ["Armored", "Brutal"],
+          "abilities": [
+            { "skill": "Brute", "ability": "Slam", "name": "Sodden Slam" },
+            { "skill": "Brute", "ability": "Sweep", "name": "Barnacle Sweep" },
+            { "skill": "Brute", "ability": "Bellow", "name": "Foghorn Bellow" } ] },
+        { "slot": 2, "role": "Striker", "star": 1, "name": "Drowned Harpooner", "look": "a gaunt sailor in the crypt's back, kelp-wrapped harpoon held long", "mods": [],
+          "abilities": [
+            { "skill": "Polearm", "ability": "Thrust", "name": "Harpoon Jab" },
+            { "skill": "Polearm", "ability": "Back-Rank Thrust", "name": "Harpoon the Rear" } ] },
+        { "slot": 3, "role": "Horror", "star": 1, "name": "Drowned Wailer", "look": "a pale drowned sailor behind the others, jaw hanging, water spilling from its cries", "mods": [],
+          "abilities": [
+            { "skill": "Horror", "ability": "Dread Whisper", "name": "Whisper of the Deep" },
+            { "skill": "Horror", "ability": "Wail", "name": "Drowning Wail" } ] }
+      ],
+      "boss": { "mechanic": "summoner", "name": "The Drowned Captain", "look": "a bloated captain in a rotted greatcoat, ship's bell for a fist", "addsName": "drowned deckhands",
+        "abilities": [
+          { "base": "Slam", "name": "Bell-Fist Slam" },
+          { "base": "Sweep", "name": "Boarding Sweep" },
+          { "base": "Bellow", "name": "Drowning Order" },
+          { "base": "Raise Minions", "name": "Call the Drowned" } ] }
+    },
+    {
+      "id": "C03", "groupName": "Burnt Mill Wolfpack",
+      "foes": [
+        { "slot": 1, "role": "Payoff", "star": 3, "name": "Marked-Prey Hunter", "look": "a scorched, scarred wolf, ash-grey, eyes fixed on the one already marked", "mods": ["Brutal"],
+          "abilities": [
+            { "skill": "Hunt", "ability": "Prey Strike", "name": "Lunge at the Marked" },
+            { "skill": "Beast Blood", "ability": "Strike the Marked Prey", "name": "Rend the Marked" } ] },
+        { "slot": 2, "role": "Marker", "star": 3, "name": "Scent-Marker Wolf", "look": "a lean soot-coated wolf, nose low, snapping at heels and howling", "mods": ["Warded"],
+          "abilities": [
+            { "skill": "Beast Blood", "ability": "Mark Prey", "name": "Single Out Prey" },
+            { "skill": "Beast Blood", "ability": "Slowing Bite", "name": "Hamstring Nip" },
+            { "skill": "Beast Blood", "ability": "Weakening Howl", "name": "Cowing Howl" } ] },
+        { "slot": 3, "role": "Skirmisher", "star": 1, "name": "Bleeding Runt", "look": "a half-grown cinder-furred wolf darting in to bite and dart back", "mods": [],
+          "abilities": [
+            { "skill": "Swarm", "ability": "Swarm Bite", "name": "Slashing Bites" },
+            { "skill": "Swarm", "ability": "Skitter Strike", "name": "Dart and Snap" } ] }
+      ],
+      "boss": { "mechanic": "hostage", "name": "Ash-Black Alpha", "look": "a huge singed wolf, ribs showing through burnt fur, jaws dripping embers", "addsName": null,
+        "abilities": [
+          { "base": "Slam", "name": "Crushing Pounce" },
+          { "base": "Sweep", "name": "Claw Sweep" },
+          { "base": "Bellow", "name": "Pack Howl" },
+          { "base": "Seize", "name": "Drag to the Den" } ] }
+    },
+    {
+      "id": "C04", "groupName": "Candle Congregation",
+      "foes": [
+        { "slot": 1, "role": "Bruiser", "star": 3, "name": "Pitchfork Zealot", "look": "a robed farmhand with a pitchfork and a candle stub tied to his brow", "mods": ["Brutal"],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Pitchfork Thrust" },
+            { "skill": "Two-handed", "ability": "Cleave", "name": "Scythe Sweep" } ] },
+        { "slot": 2, "role": "Marker", "star": 3, "name": "Wax Brander", "look": "a hooded cultist dripping hot wax, tracing a sign on his next victim", "mods": ["Mender"],
+          "abilities": [
+            { "skill": "Dark", "ability": "Curse of Marking", "name": "Wax Brand" },
+            { "skill": "Dark", "ability": "Shadow Bolt", "name": "Wick Hex" } ] },
+        { "slot": 3, "role": "Payoff", "star": 1, "name": "Snuff Slinger", "look": "a lean cultist on the sacks, sling swinging, aiming only at the branded", "mods": [],
+          "abilities": [
+            { "skill": "Hunt", "ability": "Prey Shot", "name": "Snuff the Branded" },
+            { "skill": "Throwing", "ability": "Throw", "name": "Hurl Candlestick" } ] },
+        { "slot": 4, "role": "Horror", "star": 1, "name": "Dread Hymnist", "look": "a pale cultist swaying behind the grain sacks, murmuring terrible verses", "mods": [],
+          "abilities": [
+            { "skill": "Horror", "ability": "Dread Whisper", "name": "Chanted Dread" },
+            { "skill": "Horror", "ability": "Wail", "name": "Wailing Hymn" } ] }
+      ],
+      "boss": { "mechanic": "core", "name": "High Wick", "look": "a tall robed priest at the granary's back, crown of burning candles", "addsName": "candle wardens",
+        "abilities": [
+          { "base": "Aimed Shot", "name": "Hot Wax Sling" },
+          { "base": "Back-Rank Shot", "name": "Wax Sling at the Rear" },
+          { "base": "Close Shot", "name": "Wick Jab" } ] }
+    },
+    {
+      "id": "C05", "groupName": "Vault Clockwork Sentries",
+      "foes": [
+        { "slot": 1, "role": "Guard", "star": 2, "name": "Vault Gate Sentry", "look": "a brass automaton with a door-sized plate shield, gears ticking in its chest", "mods": [],
+          "abilities": [
+            { "skill": "Weapon and Shield", "ability": "Taunt and Shield", "name": "Clang for Attention" },
+            { "skill": "Defender", "ability": "Guard Ally", "name": "Shield the Hammerer" },
+            { "skill": "Weapon and Shield", "ability": "Stunning Shield Bash", "name": "Stunning Plate Bash" } ] },
+        { "slot": 2, "role": "Bruiser", "star": 1, "name": "Hammer-Arm Sentry", "look": "a lean clockwork guard with pneumatic hammers for forearms, steam venting", "mods": [],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Hammer-Arm Blow" },
+            { "skill": "Two-handed", "ability": "Cleave", "name": "Whirling Arms" } ] }
+      ],
+      "boss": { "mechanic": "breaker", "name": "Master Clockwork Warden", "look": "a towering brass machine on rails, winch hooks and piston arms folded out", "addsName": null,
+        "abilities": [
+          { "base": "Slam", "name": "Gear-Crush Slam" },
+          { "base": "Sweep", "name": "Piston Sweep" },
+          { "base": "Bellow", "name": "Alarm Klaxon" },
+          { "base": "Upheaval", "name": "Winch Hook Haul" },
+          { "base": "Shove", "name": "Piston Shove" } ] }
+    },
+    {
+      "id": "C06", "groupName": "Bridge-Fort Toll Gang",
+      "foes": [
+        { "slot": 1, "role": "Guard", "star": 2, "name": "Gate Shieldman", "look": "a stocky toll-taker behind a barred-gate shield, mace at his hip", "mods": [],
+          "abilities": [
+            { "skill": "Weapon and Shield", "ability": "Taunt and Shield", "name": "Bar the Bridge" },
+            { "skill": "Defender", "ability": "Guard Ally", "name": "Cover the Collector" },
+            { "skill": "Weapon and Shield", "ability": "Strike", "name": "Shield Bash" } ] },
+        { "slot": 2, "role": "Payoff", "star": 2, "name": "Toll Collector", "look": "a heavy-set man with a ledger, a toll hammer, and a grin for the chalked", "mods": [],
+          "abilities": [
+            { "skill": "Hunt", "ability": "Prey Strike", "name": "Collect on the Chalked" },
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Toll Hammer" } ] },
+        { "slot": 3, "role": "Marker", "star": 1, "name": "Debt Spotter", "look": "a lookout on the fort wall with chalk and a handful of road dust", "mods": [],
+          "abilities": [
+            { "skill": "Warfare", "ability": "Mark Target", "name": "Chalk the Debtor" },
+            { "skill": "Dirty Fighting", "ability": "Blinding Dust", "name": "Fling Road Dust" } ] },
+        { "slot": 4, "role": "Striker", "star": 1, "name": "Parapet Crossbowman", "look": "a crossbowman on the rampart, quarrels laid out along the stone", "mods": [],
+          "abilities": [
+            { "skill": "Shooting", "ability": "Aimed Shot", "name": "Crossbow Quarrel" },
+            { "skill": "Shooting", "ability": "Back-Rank Shot", "name": "Snipe the Rear" } ] }
+      ],
+      "boss": { "mechanic": "crew", "name": "Ballista Master", "look": "a gunner-captain on the fort tower, ballista wound tight, loaders at the winch", "addsName": "ballista crew",
+        "abilities": [
+          { "base": "Aimed Shot", "name": "Ballista Bolt" },
+          { "base": "Back-Rank Shot", "name": "Back-Row Bolt" },
+          { "base": "Close Shot", "name": "Crossbow Poke" },
+          { "base": "Big Shot", "name": "Ballista Salvo" } ] }
+    },
+    {
+      "id": "C07", "groupName": "Plague Pit Dead",
+      "foes": [
+        { "slot": 1, "role": "Brute", "star": 2, "name": "Bloated Porter", "look": "a swollen, grey orderly in a stained apron, hauling a rusted gurney", "mods": [],
+          "abilities": [
+            { "skill": "Brute", "ability": "Slam", "name": "Gurney Slam" },
+            { "skill": "Brute", "ability": "Sweep", "name": "Gurney Sweep" },
+            { "skill": "Brute", "ability": "Bellow", "name": "Fevered Bellow" } ] },
+        { "slot": 2, "role": "Healer", "star": 1, "name": "Pit Plague-Doctor", "look": "a beaked-mask doctor, bone-thin, with a dripping flask and a stitched needle", "mods": [],
+          "abilities": [
+            { "skill": "Undeath", "ability": "Unholy Mend", "name": "Corpse Salve" },
+            { "skill": "Venom", "ability": "Spit Venom", "name": "Spit Plague" } ] }
+      ],
+      "boss": { "mechanic": "phase", "name": "Charnel Heap", "look": "a lumbering mass of fused corpses, limbs flailing, pus-green and swollen", "addsName": null,
+        "abilities": [
+          { "base": "Slam", "name": "Fleshmass Slam" },
+          { "base": "Sweep", "name": "Limb Sweep" },
+          { "base": "Bellow", "name": "Rotting Bellow" },
+          { "base": "Frenzied Sweep", "name": "Flailing Frenzy" } ] }
+    },
+    {
+      "id": "C08", "groupName": "Bog Insect Brood",
+      "foes": [
+        { "slot": 1, "role": "Bruiser", "star": 2, "name": "Rhino-Beetle", "look": "a pony-sized beetle with a thick horn and sawing forelegs, mud-caked", "mods": [],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Horn Ram" },
+            { "skill": "Two-handed", "ability": "Cleave", "name": "Forelimb Sweep" } ] },
+        { "slot": 2, "role": "Marker", "star": 1, "name": "Pheromone Gnat", "look": "a swarm-fat gnat the size of a hound, dusting its prey with scent", "mods": [],
+          "abilities": [
+            { "skill": "Beast Blood", "ability": "Mark Prey", "name": "Scent Mark" },
+            { "skill": "Venom", "ability": "Numbing Sting", "name": "Numbing Sting" } ] },
+        { "slot": 3, "role": "Payoff", "star": 1, "name": "Marsh Hornet", "look": "a barbed hornet hovering overhead, stinger tilted toward the scented", "mods": [],
+          "abilities": [
+            { "skill": "Beast Blood", "ability": "Pounce on the Marked Prey", "name": "Dive on the Scented" },
+            { "skill": "Hunt", "ability": "Prey Shot", "name": "Sting the Scented" } ] },
+        { "slot": 4, "role": "Striker", "star": 1, "name": "Peat Spitter", "look": "a bloated bog-fly squatting at the back, mouth foaming green acid", "mods": [],
+          "abilities": [
+            { "skill": "Venom", "ability": "Spit Venom", "name": "Acid Spit" },
+            { "skill": "Venom", "ability": "Blight Cloud", "name": "Spore Cloud" } ] }
+      ],
+      "boss": { "mechanic": "summoner", "name": "Bog Brood-Queen", "look": "a vast pale queen insect half-sunk in peat, abdomen pulsing with eggs", "addsName": "larvae",
+        "abilities": [
+          { "base": "Slam", "name": "Queen's Slam" },
+          { "base": "Sweep", "name": "Wing Sweep" },
+          { "base": "Bellow", "name": "Shrill Drone" },
+          { "base": "Raise Minions", "name": "Hatch Larvae" } ] }
+    },
+    {
+      "id": "C09", "groupName": "Salt-Mine Choir",
+      "foes": [
+        { "slot": 1, "role": "Bruiser", "star": 3, "name": "Pickaxe Chorister", "look": "a salt-crusted miner in a choir robe, swinging a crystal-tipped pick", "mods": ["Armored"],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Salt-Pick Smash" },
+            { "skill": "Two-handed", "ability": "Armor-Breaking Strike", "name": "Crack the Armor" } ] },
+        { "slot": 2, "role": "Horror", "star": 2, "name": "Keening Soprano", "look": "a hollow-eyed singer in white robes, a thin high note that chills", "mods": [],
+          "abilities": [
+            { "skill": "Horror", "ability": "Dread Whisper", "name": "Hum of Dread" },
+            { "skill": "Horror", "ability": "Haunting Touch", "name": "Hollow Touch" } ] },
+        { "slot": 3, "role": "Caster", "star": 2, "name": "Dirge Singer", "look": "a robed cultist with a hymnal, lips moving, shadows gathering around him", "mods": [],
+          "abilities": [
+            { "skill": "Dark", "ability": "Shadow Bolt", "name": "Shrill Bolt" },
+            { "skill": "Dark", "ability": "Weaken All Foes", "name": "Dirge of Weakness" },
+            { "skill": "Dark", "ability": "Curse of Exposure", "name": "Exposing Verse" } ] }
+      ],
+      "boss": { "mechanic": "countdown", "name": "Choirmaster of the Deep", "look": "a gaunt robed conductor, baton of bone, eyes turned toward the floor", "addsName": null,
+        "abilities": [
+          { "base": "Heavy Strike", "name": "Tuning-Fork Smash" },
+          { "base": "Cleave", "name": "Baton Sweep" },
+          { "base": "Armor-Breaking Strike", "name": "Salt-Hammer Crack" },
+          { "base": "Doom", "name": "Final Crescendo" } ] }
+    },
+    {
+      "id": "C10", "groupName": "Tomb Stone Guardians",
+      "foes": [
+        { "slot": 1, "role": "Brute", "star": 2, "name": "Tomb Colossus", "look": "a two-man-wide granite statue, moss in its cracks, fists like boulders", "mods": [],
+          "abilities": [
+            { "skill": "Brute", "ability": "Slam", "name": "Stone Fist Slam" },
+            { "skill": "Brute", "ability": "Sweep", "name": "Granite Sweep" },
+            { "skill": "Brute", "ability": "Stomp", "name": "Tomb Stomp" } ] },
+        { "slot": 2, "role": "Striker", "star": 2, "name": "Rubble Hurler", "look": "a lean stone sentinel with a cairn on its back, one arm cocked", "mods": [],
+          "abilities": [
+            { "skill": "Shooting", "ability": "Aimed Shot", "name": "Hurl Boulder" },
+            { "skill": "Shooting", "ability": "Back-Rank Shot", "name": "Rubble at the Rear" },
+            { "skill": "Shooting", "ability": "Slowing Shot", "name": "Choking Gravel" } ] }
+      ],
+      "boss": { "mechanic": "phase", "name": "Waking Stone Warden", "look": "a vast statue-king splitting open, glowing runes spreading across its chest", "addsName": null,
+        "abilities": [
+          { "base": "Slam", "name": "Granite Slam" },
+          { "base": "Sweep", "name": "Stone Arm Sweep" },
+          { "base": "Bellow", "name": "Grinding Roar" },
+          { "base": "Frenzied Sweep", "name": "Rockfall Sweep" } ] }
+    },
+    {
+      "id": "C11", "groupName": "Pass Deserters",
+      "foes": [
+        { "slot": 1, "role": "Bruiser", "star": 2, "name": "Deserter Sergeant", "look": "a bearded sergeant in a torn red coat, halberd in both hands", "mods": [],
+          "abilities": [
+            { "skill": "Two-handed", "ability": "Heavy Strike", "name": "Rifle-Butt Smash" },
+            { "skill": "Two-handed", "ability": "Cleave", "name": "Halberd Sweep" } ] },
+        { "slot": 2, "role": "Skirmisher", "star": 2, "name": "Pass Knifeman", "look": "a wiry deserter in a ragged cloak, twin knives wet and quick", "mods": [],
+          "abilities": [
+            { "skill": "Dual Wield", "ability": "Bleeding Cut", "name": "Hamstring Slash" },
+            { "skill": "Dual Wield", "ability": "Strike the Bleeding", "name": "Finish the Bleeding" } ] },
+        { "slot": 3, "role": "Striker", "star": 2, "name": "Pass Marksman", "look": "a deserter perched on a boulder, long musket resting on the rock", "mods": [],
+          "abilities": [
+            { "skill": "Shooting", "ability": "Aimed Shot", "name": "Musket Shot" },
+            { "skill": "Shooting", "ability": "Slowing Shot", "name": "Hobbling Shot" } ] },
+        { "slot": 4, "role": "Healer", "star": 1, "name": "Camp Surgeon", "look": "a bloodied army surgeon behind the line, satchel of bandages, pistol drawn", "mods": [],
+          "abilities": [
+            { "skill": "Doctor", "ability": "Heal Ally", "name": "Field Stitch" },
+            { "skill": "Doctor", "ability": "Cure Damage Statuses", "name": "Burn and Bind" },
+            { "skill": "Shooting", "ability": "Close Shot", "name": "Pistol Crack" } ] }
+      ],
+      "boss": { "mechanic": "hostage", "name": "Pass Colonel", "look": "a stern deserter colonel in a faded general's coat, saber and manacles at his belt", "addsName": null,
+        "abilities": [
+          { "base": "Heavy Strike", "name": "Saber Smash" },
+          { "base": "Cleave", "name": "Saber Sweep" },
+          { "base": "Armor-Breaking Strike", "name": "Breastplate Breaker" },
+          { "base": "Seize", "name": "Take Hostage" } ] }
+    },
+    {
+      "id": "C12", "groupName": "Frozen Keep Honour Guard",
+      "foes": [
+        { "slot": 1, "role": "Guard", "star": 3, "name": "Honour Guard Captain", "look": "a frost-rimed knight in plate, tabard stiff with ice, shield raised", "mods": ["Commander"],
+          "abilities": [
+            { "skill": "Weapon and Shield", "ability": "Strike", "name": "Shield-Edge Jab" },
+            { "skill": "Weapon and Shield", "ability": "Taunt and Shield", "name": "Stand Fast" },
+            { "skill": "Undeath", "ability": "Guard the Fallen", "name": "Cover the Comrade" } ] },
+        { "slot": 2, "role": "Bruiser", "star": 2, "name": "Frozen Halberdier", "look": "a skeletal soldier under frost, halberd swinging in drilled arcs", "mods": [],
+          "abilities": [
+            { "skill": "Undeath", "ability": "Grave Slash", "name": "Frost-Rimed Slash" },
+            { "skill": "Undeath", "ability": "Rattling Sweep", "name": "Halberd Sweep" } ] },
+        { "slot": 3, "role": "Healer", "star": 2, "name": "Keep Chaplain", "look": "a hooded dead priest with a frozen censer, icicles hanging from his sleeves", "mods": [],
+          "abilities": [
+            { "skill": "Undeath", "ability": "Unholy Mend", "name": "Grave Mending" },
+            { "skill": "Frost", "ability": "Ice Shard", "name": "Icicle Spear" },
+            { "skill": "Undeath", "ability": "Death Knell", "name": "Toll the Dread Bell" } ] }
+      ],
+      "boss": { "mechanic": "core", "name": "The Frozen King", "look": "a dead king on a frost-crusted throne, crown fused to his skull", "addsName": "honour guards",
+        "abilities": [
+          { "base": "Gaze of Doubt", "name": "Dead King's Gaze" },
+          { "base": "Blight Cloud", "name": "Rot Cloud" },
+          { "base": "Spit Venom", "name": "Cold-Rot Spit" } ] }
+    }
+  ]
+}

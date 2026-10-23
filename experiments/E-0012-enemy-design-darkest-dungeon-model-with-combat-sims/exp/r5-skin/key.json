@@ -1,0 +1,100 @@
+{
+ "seed": 5,
+ "made": "node exp/r5-skin.mjs blind",
+ "P01": {
+  "arm": "A",
+  "context": "C04"
+ },
+ "P02": {
+  "arm": "B",
+  "context": "C03"
+ },
+ "P03": {
+  "arm": "A",
+  "context": "C11"
+ },
+ "P04": {
+  "arm": "B",
+  "context": "C10"
+ },
+ "P05": {
+  "arm": "B",
+  "context": "C08"
+ },
+ "P06": {
+  "arm": "A",
+  "context": "C12"
+ },
+ "P07": {
+  "arm": "A",
+  "context": "C05"
+ },
+ "P08": {
+  "arm": "A",
+  "context": "C10"
+ },
+ "P09": {
+  "arm": "A",
+  "context": "C02"
+ },
+ "P10": {
+  "arm": "B",
+  "context": "C11"
+ },
+ "P11": {
+  "arm": "A",
+  "context": "C01"
+ },
+ "P12": {
+  "arm": "B",
+  "context": "C12"
+ },
+ "P13": {
+  "arm": "B",
+  "context": "C05"
+ },
+ "P14": {
+  "arm": "A",
+  "context": "C06"
+ },
+ "P15": {
+  "arm": "B",
+  "context": "C02"
+ },
+ "P16": {
+  "arm": "A",
+  "context": "C08"
+ },
+ "P17": {
+  "arm": "B",
+  "context": "C04"
+ },
+ "P18": {
+  "arm": "A",
+  "context": "C07"
+ },
+ "P19": {
+  "arm": "B",
+  "context": "C06"
+ },
+ "P20": {
+  "arm": "B",
+  "context": "C01"
+ },
+ "P21": {
+  "arm": "B",
+  "context": "C07"
+ },
+ "P22": {
+  "arm": "A",
+  "context": "C03"
+ },
+ "P23": {
+  "arm": "B",
+  "context": "C09"
+ },
+ "P24": {
+  "arm": "A",
+  "context": "C09"
+ }
+}

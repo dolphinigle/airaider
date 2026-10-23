@@ -37,8 +37,35 @@ export function coinsFor(def, ab) { // attribute (avg of two, rounded up) + skil
   const sk = def.skills?.[ab.skill] || { lvl: 0, attrs: [ab.attr || 'STR'] };
   return Math.ceil(sk.attrs.reduce((s, a) => s + def.attrs[a], 0) / sk.attrs.length) + sk.lvl;
 }
+// ---------- round-2 card rules (P.support, P.healMeter): applied to the EQUIPPED cards, so every rule plays the same loadout
+// a support card: neither damages nor heals, targets an ally or self (X8: the dead half of the kit)
+export const isSupport = ab => !isAttack(ab) && !ab.heal && ['ally', 'self'].includes(ab.target?.side) && !ab.allies;
+const TANK_K = new Set(['Taunting', 'Guarded']);
+export const isTankCard = ab => !!ab.shield || [...(ab.statuses || []), ...(ab.self || [])].some(s => TANK_K.has(s.k));
+// may this card be played as the squad's quick action under P.support?
+export const quickOK = (P, ab) => (P.support === 'quick' && isSupport(ab)) || (P.support === 'quickTank' && isSupport(ab) && isTankCard(ab));
+// its skill's basic attack: the merc's own first 0-cd attack in that skill (any it knows, equipped or not), else a plain 100% hit (foe ranks 1-2 from ranks 1-2, any rank from the back)
+function basicOf(d, ab) {
+  const ok = a => isAttack(a) && !a.cd && a.skill === ab.skill && !a.allies, b = (d.abilities || []).find(ok);
+  if (b) return { power: (b.power || 1) * (b.hits || 1), target: { side: 'foe', ...(b.target.ranks ? { ranks: b.target.ranks } : {}) }, type: b.type || 'Physical' };
+  return { power: 1, target: ab.from?.some(r => r <= 2) ? { side: 'foe', ranks: [1, 2] } : { side: 'foe' }, type: ab.type || 'Physical' };
+}
+// 'rider' / 'hybrid': the support card becomes an attack on a foe in its skill's basic reach; the support part rides along (ab.allies, the original
+// target spec and effects, applied after the hit with the same flip). rider: power = riderPower × basic power; hybrid: hybridPower. Costs, cd, from kept.
+export function toRider(d, ab, P = P0, mode = P.support) {
+  const b = basicOf(d, ab), { statuses, self, shield, stressHeal, special, target, ...rest } = ab;
+  const allies = { name: ab.name, skill: ab.skill, target, statuses, self, shield, stressHeal, special };
+  return { ...rest, power: +((mode === 'hybrid' ? P.hybridPower : P.riderPower * b.power)).toFixed(3), target: b.target, type: b.type, allies, rider: mode };
+}
+function meterHeal(ab, P) {
+  if (!ab.heal || ab.target?.side !== 'ally' || P.healMeter === 'none' || !P.healMeter) return ab;
+  if (P.healMeter === 'cooldown') return ab.cd || ab.usesQuest != null || ab.usesBattle != null ? ab : { ...ab, cd: 1 };
+  if (P.healMeter === 'size') { const { cd, ...o } = ab; return { ...o, heal: +(ab.heal * P.healSize).toFixed(3) }; }
+  return ab;
+}
+export const cardRules = (d, abs, P = P0) => abs.map(a => meterHeal(a, P)).map(a => ((P.support === 'rider' || P.support === 'hybrid') && isSupport(a) ? toRider(d, a, P) : a));
 export function mercUnit(d, P = P0) {
-  const maxHp = Math.max(1, P.mercHpBase + P.mercHpPerCon * (d.attrs.CON - 10)), abilities = equip(d), coins = {}, skillLvl = {};
+  const maxHp = Math.max(1, P.mercHpBase + P.mercHpPerCon * (d.attrs.CON - 10)), abilities = cardRules(d, equip(d), P), coins = {}, skillLvl = {};
   for (const ab of abilities) coins[ab.name] = coinsFor(d, ab);
   for (const [k, v] of Object.entries(d.skills || {})) skillLvl[k] = v.lvl;
   const u = { name: d.name, merc: true, d, size: 1, maxHp, hp: maxHp, shield: 0, st: [], cd: {}, usesB: {}, usesQ: {}, stress: d.stress || 0,
@@ -49,10 +76,10 @@ export function mercUnit(d, P = P0) {
 export function foeUnit(d, P = P0) {
   const u = { name: d.name, merc: false, d, size: d.size || 1, maxHp: d.hp, hp: d.hp, shield: 0, st: [], cd: {}, usesB: {}, usesQ: {},
     speed: d.speed ?? 4, crit: d.crit ?? P.foeCrit, def: { ...(d.def || {}) }, resist: d.resist ?? 0, resists: { ...(d.resists || {}) },
-    actions: d.actions || 1, intents: !!d.intents, abilities: [...d.abilities], tags: d.tags || [], hooks: {} };
+    actions: d.actions || 1, intents: !!d.intents, abilities: [...d.abilities], tags: d.tags || [], hooks: {}, level: d.level || 1, star: d.star || 1 };
   for (const m of d.mods || []) { m.stats?.(u, P); for (const [k, fn] of Object.entries(m.hooks || {})) (u.hooks[k] ||= []).push(...[].concat(fn)); }   // a hook: a function or a list of them
   for (const [k, fn] of Object.entries(d.hooks || {})) (u.hooks[k] ||= []).push(...[].concat(fn));
-  u.threat = Math.max(1, ...u.abilities.map(a => (a.dmg || 0) * (a.target?.area === 'all' ? 2.5 : 1) + (a.stress || 0) / 3 + (a.heal || 0) * 0.8));
+  u.threat = Math.max(1, ...u.abilities.map(a => (a.dmg || 0) * (a.hits || 1) * (a.target?.area === 'all' ? Math.min(4, a.target.ranks?.length || 4) : 1) + (a.stress || 0) / 3 + (a.heal || 0) * 0.8));
   return u;
 }
 const fire = (f, u, hook, ctx = {}) => { const hs = u.hooks?.[hook]; if (hs) for (const fn of hs) fn({ f, u, api, ...ctx }); };
@@ -81,10 +108,11 @@ function redirect(c) { const vis = c.filter(x => !S.has(x, 'Hidden')); if (vis.l
 export function targetSets(f, u, ab) {
   const t = ab.target || { side: 'foe' }, area = t.area || 'one';
   if (t.side === 'self') return [{ main: u.id, ids: [u.id] }];
-  const L = line(f, t.side === 'ally' ? u.side : other(u.side));
+  const L = line(f, t.side === 'ally' ? u.side : other(u.side)).filter(x => !x.held || x === u);   // a held merc is out of reach of everything (round 2: removal is not punishment)
   const reachAny = ab.special?.hidden?.reachAny && S.has(u, 'Hidden'), inR = x => reachAny || occ(f, x, t.ranks);
   if (t.side === 'ally') {
     const i = L.indexOf(u);
+    if (i < 0) return [];
     if (t.withBehind) return [{ main: u.id, ids: L[i + 1] ? [u.id, L[i + 1].id] : [u.id] }];
     let c = t.adjacent ? [L[i - 1], L[i + 1]].filter(Boolean) : L.filter(inR); if (t.other) c = c.filter(x => x !== u);
     if (area === 'all') return c.length ? [{ main: null, ids: c.map(x => x.id) }] : [];
@@ -112,9 +140,13 @@ export function usable(f, u, ab) {
   if (ab.hpCost && u.hp <= 1) return false;
   return occ(f, u, ab.from);
 }
+// target sets of a rider card: foe sets × ally sets (ts.ally = { main, ids })
+function riderSets(f, u, ab) { const fs = targetSets(f, u, ab), as = targetSets(f, u, ab.allies); if (!as.length) return [];
+  return fs.flatMap(ts => as.map(a => ({ ...ts, ally: a }))); }
+export const actionSets = (f, u, ab) => (ab.allies ? riderSets(f, u, ab) : targetSets(f, u, ab));
 export function legalActions(f, u) {
-  const acts = [];
-  for (const ab of u.abilities) if (usable(f, u, ab)) for (const ts of targetSets(f, u, ab)) acts.push({ kind: 'ab', ab, ts });
+  const acts = [], quick = u.merc && f.P.support?.startsWith?.('quick') && f.quickRound !== f.round;
+  for (const ab of u.abilities) if (usable(f, u, ab)) for (const ts of actionSets(f, u, ab)) { acts.push({ kind: 'ab', ab, ts }); if (quick && quickOK(f.P, ab)) acts.push({ kind: 'ab', ab, ts, quick: true }); }
   if (!S.has(u, 'Grappled')) { const L = f.lines[u.side], i = L.indexOf(u.id); if (i > 0) acts.push({ kind: 'move', dir: 1 }); if (i < L.length - 1) acts.push({ kind: 'move', dir: -1 }); }
   acts.push({ kind: 'pass' });
   return acts;
@@ -148,25 +180,28 @@ function moreOf(f, u, ab, t) {
   for (const id of f.lines[u.side] || []) { const a = f.units[id]; if (a !== u && a.hooks?.auraMore) for (const fn of a.hooks.auraMore) m *= fn({ f, u: a, other: u, ab, api }); }
   return Math.min(m, u.d?.moreCap ?? Infinity);
 }
-export function damageOf(f, u, ab, t, base, crit) {
+// C4 cap (round 2): foe → merc damage, on the final number against the target's OWN max HP (P.capShown for a telegraphed hit, else P.capHit)
+export const capOf = (f, u, t, shown) => (u && !u.merc && t.merc ? (shown ? f.P.capShown : f.P.capHit) * t.maxHp : Infinity);
+export function damageOf(f, u, ab, t, base, crit, shown = false, noCap = false) {
   let d = base * (u.merc ? 1 + f.P.strIncPerPoint * (u.attrs.STR - 10) : 1) * S.dealMult(f, u) * condMore(u, ab, t) * moreOf(f, u, ab, t);
   d *= 1 - Math.min(0.95, S.defOf(t, ab.type || 'Physical')); d *= S.takenMult(t);
   if (t.hooks?.takenMore) for (const fn of t.hooks.takenMore) d *= fn({ f, u: t, other: u, ab, amount: d, api });   // amount = damage so far (Bulwark, a boss's last stand)
   if (!u.merc && crit) d *= f.P.foeCritMult;
-  return d;
+  return noCap ? d : Math.min(d, capOf(f, u, t, shown));
 }
-const rnd = (f, d) => (d <= 0 ? 0 : Math.max(f.P.minHit, Math.round(d)));
+const rnd = (f, d, cap = Infinity) => (d <= 0 ? 0 : Math.max(f.P.minHit, Math.min(Math.round(d), Math.floor(cap))));   // a cap is never exceeded by rounding
 // expected damage for policies (no rng): merc E[heads] with crit folded in; foe crit folded in
-export function expectedDamage(f, u, ab, t, share = 1, powerOverride) {
+export function expectedDamage(f, u, ab, t, share = 1, powerOverride, shown = false) {
   const emp = 1 + S.pot(u, 'Empowered'), power = powerOverride ?? ((ab.special?.hidden && S.has(u, 'Hidden') && ab.special.hidden.power) || ab.power);
   if (u.merc) { const n = u.coins[ab.name] ?? 10, c = Math.min(1, critOf(f, u, ab)), eh = (1 - c) * expHeads(f, u, n) + c * n; return (ab.hits || 1) * damageOf(f, u, ab, t, eh * (power || 0) * f.P.hit * share * emp, false); }
-  return (ab.hits || 1) * damageOf(f, u, ab, t, (ab.dmg || 0) * share * emp, false) * (1 + u.crit * (f.P.foeCritMult - 1));
+  const raw = damageOf(f, u, ab, t, (ab.dmg || 0) * share * emp, false, shown, true) * (shown ? 1 : 1 + u.crit * (f.P.foeCritMult - 1));   // crit folded in, then the cap
+  return (ab.hits || 1) * Math.min(raw, capOf(f, u, t, shown));
 }
 
 // ---------- effects
 export const hpStr = u => `${u.hp}/${u.maxHp}${u.shield ? '+' + u.shield : ''}${u.dd ? ' DEATH\'S DOOR' : ''}`;
 export function hit(f, src, t, amt, o = {}) { // shield, then HP; Death's Door for mercs
-  if (t.out || amt <= 0) return { dealt: 0 };
+  if (t.out || amt <= 0 || t.held) return { dealt: 0 };
   let a = amt, sh = 0, killed = false;
   if (t.shield > 0 && !(o.dot && !f.P.dotHitsShield)) { sh = Math.min(t.shield, a); t.shield -= sh; a -= sh; }
   let door = 0; // 1 = enters Death's Door, 2 = survives a hit on it
@@ -208,16 +243,31 @@ export function addStress(f, u, n) {
   }
 }
 function resistOf(f, t, k) { return (t.resists[k] ?? t.resist ?? 0) + (k === 'Stun' && S.has(t, 'StunResist') ? f.P.stunResist : 0); }
+export const tail = (n, p, k) => { let t = 0; for (let h = Math.max(0, k); h <= n; h++) { let c = 1; for (let i = 0; i < h; i++) c = (c * (n - i)) / (i + 1); t += c * p ** h * (1 - p) ** (n - h); } return t; }; // P(heads ≥ k of n)
+// coscale resist: the foe's resist rises with its level and star (DD tiers), so on-level stays ~70% while skill levels pay off against lower content
+const coResist = (f, t, k) => resistOf(f, t, k) + f.P.coResistPerLvl * ((t.level || 1) - 1) + f.P.coResistPerStar * ((t.star || 1) - 1);
+const skillOf = (src, ab) => src.skillLvl?.[ab?.skill] ?? 0;
+// the chance a merc's hostile debuff lands (policies read this; 'attackHeads' is approximated by its expected heads share)
+export function landChance(f, src, t, k, ab) {
+  const P = f.P, r = resistOf(f, t, k);
+  if (P.landRule === 'chance') return clamp(P.statusBaseChance - r, 0, 1);
+  if (P.landRule === 'coscale') return clamp(P.coBase + P.coPerSkill * skillOf(src, ab) - coResist(f, t, k), 0, 1);
+  if (P.landRule === 'attackHeads') { const n = src.coins?.[ab?.name] || 1, c = P.mercCrit; return c + (1 - c) * tail(n, headsP(f, src), Math.ceil(r * n)); }
+  return tail(skillOf(src, ab), headsP(f, src), P.landHeads) * (P.resistAfterFlip ? 1 - clamp(r, 0, 1) : 1);   // 'flip' / 'skillFlip'
+}
 function lands(f, src, t, k, spec, ctx) { // hostile negative status: does it land?
   const P = f.P;
   if (!src.merc) { // foe → merc
-    if (P.foeLandRule === 'mercSaves') { const n = t.attrs.CON, r = flip(f, t, n); const ok = r.heads < Math.ceil(P.saveFrac * n); say(f, `      ${t.name} save flip ${r.row} ${ok ? 'fails' : 'saves'} (${k})`); return ok; }
+    if (P.foeLandRule === 'mercSaves') {   // the stun-proof window holds here too (x123: without it saves locked 4-18%)
+      if (k === 'Stun' && S.has(t, 'StunResist') && rand(f) < P.stunResist) { say(f, `      ${t.name} is stun-proof`); return false; }
+      const n = t.attrs.CON, r = flip(f, t, n); const ok = r.heads < Math.ceil(P.saveFrac * n); say(f, `      ${t.name} save flip ${r.row} ${ok ? 'fails' : 'saves'} (${k})`); return ok; }
     return rand(f) < (spec.chance ?? P.foeStatusChance) - (k === 'Stun' && S.has(t, 'StunResist') ? P.stunResist : 0);
   }
   const r = resistOf(f, t, k);
   if (P.landRule === 'chance') return rand(f) < P.statusBaseChance - r;
+  if (P.landRule === 'coscale') return rand(f) < landChance(f, src, t, k, ctx.ab);
   if (P.landRule === 'attackHeads') { let h = ctx.heads, n = ctx.coins, c = ctx.crit; if (h == null) { const x = flip(f, src, n); h = x.heads; c = x.crit; } return c || h / Math.max(1, n) >= r; }
-  const n = src.skillLvl[ctx.ab?.skill] ?? 0, x = flip(f, src, n), ok = x.heads >= P.landHeads && (!P.resistAfterFlip || rand(f) >= r);
+  const n = skillOf(src, ctx.ab), x = flip(f, src, n), ok = x.heads >= P.landHeads && (!P.resistAfterFlip || rand(f) >= r);   // 'flip' (D-0069) / 'skillFlip'
   say(f, `      ${k} flip ${x.row || '(no skill coins)'} ${ok ? 'lands' : 'fails'}`); return ok;
 }
 export function applyStatus(f, src, t, spec, ctx = {}) {
@@ -238,7 +288,7 @@ function riposte(f, h, att) {
   const s = S.get(h, 'Riposte'); if (!s || h.out || att.out || S.has(h, 'Stun')) return;
   let base, row = '';
   if (h.merc) { const x = flip(f, h, s.coins || 10); base = x.heads * s.pot * f.P.hit; row = x.row + ' '; } else base = s.pot;
-  const d = rnd(f, damageOf(f, h, { type: 'Physical' }, att, base, false)); S.spend(f, h, 'Riposte');
+  const d = rnd(f, damageOf(f, h, { type: 'Physical' }, att, base, false), capOf(f, h, att, false)); S.spend(f, h, 'Riposte');
   hit(f, h, att, d, { say: n => `      ${h.name} ripostes ${row}→ ${att.name} −${n} (${hpStr(att)})` });
 }
 // a foe leaves the fight alive (Treasure mod): no kill, no death hooks
@@ -250,7 +300,8 @@ function selfMove(f, u, mv) { if (u.out) return; const d = mv === 'either' || mv
 // ---------- one ability use
 // pick the element the main target defends worst against (Any-Element Breath)
 export function bestElement(f, ab, ts) { const t = f.units[ts.main ?? ts.ids[0]]; return ['Fire', 'Frost', 'Lightning', 'Chaos'].reduce((a, b) => (S.defOf(t, b) < S.defOf(t, a) ? b : a)); }
-function useAbility(f, u, ab0, ts, free = false) { // free: a repeat (Echo) pays no costs
+// o: { shown (a foe's telegraphed intent: never crits, capShown), quick (the squad's quick action), sub + fr (a rider's support part: no event, no costs, the attack's flip) }
+function useAbility(f, u, ab0, ts, free = false, o = {}) { // free: a repeat (Echo) pays no costs
   const P = f.P, br = ab0.special?.byRank?.[rankOf(f, u)], had = new Set(u.st); // per-use statuses held BEFORE this action are the ones it spends
   let ab = br ? { ...ab0, ...br, special: { ...ab0.special, ...(br.special || {}) } } : ab0; const sp = ab.special || {};
   for (const k in sp) if (!SPECIALS.has(k)) warnings.add('unknown special ' + k);
@@ -262,8 +313,8 @@ function useAbility(f, u, ab0, ts, free = false) { // free: a repeat (Echo) pays
     if (ab.stressCost) addStress(f, u, ab.stressCost);
     if (ab.hpCost) { const c = Math.min(u.hp - 1, Math.round(ab.hpCost * u.maxHp)); u.hp -= c; say(f, `      ${u.name} pays ${c} HP`); }
   }
-  emit(f, 'use', { id: u.id, side: u.side, ab: ab0.name, skill: ab0.skill, free });
-  if (f.log) say(f, `  ${u.name}: ${ab.name}${free ? ' (again)' : ''}${sp.anyElement ? ' (' + ab.type + ')' : ''}${ab.target?.side === 'self' ? '' : ' → ' + ts.ids.map(i => (i === u.id ? 'self' : f.units[i].name)).join(', ')}`);
+  if (!o.sub) emit(f, 'use', { id: u.id, side: u.side, ab: ab0.name, skill: ab0.skill, free, quick: !!o.quick, shown: !!o.shown });
+  if (f.log) say(f, `  ${o.sub ? '    rider:' : u.name + ':'} ${ab.name}${o.quick ? ' (quick)' : ''}${o.shown ? ' (shown)' : ''}${free && !o.sub ? ' (again)' : ''}${sp.anyElement ? ' (' + ab.type + ')' : ''}${ab.target?.side === 'self' ? '' : ' → ' + ts.ids.map(i => (i === u.id ? 'self' : f.units[i].name)).join(', ')}`);
   if (sp.moveFirst) selfMove(f, u, sp.move);
   const ling = S.has(u, 'Lingering') && !(ab.self || ab.statuses || []).some(s => s.k === 'Lingering');
   const coins = u.merc ? u.coins[ab0.name] : 0, emp = 1 + S.pot(u, 'Empowered'), ctx = { ab: ab0, coins, ling };
@@ -271,13 +322,13 @@ function useAbility(f, u, ab0, ts, free = false) { // free: a repeat (Echo) pays
   const single = (ab.target?.area || 'one') === 'one', kills = [], took = new Map(); let dealt = 0, fr = null, cashSelf = 0; // took: target id → the guard that took the hit
   const main0 = ts.main != null ? f.units[ts.main] : null, Lm = main0 ? f.lines[main0.side] : null;
   const spreadSrc = sp.spread && main0 ? { st: S.get(main0, sp.spread) && { ...S.get(main0, sp.spread) }, nb: [Lm[Lm.indexOf(main0.id) - 1], Lm[Lm.indexOf(main0.id) + 1]].filter(x => x != null) } : null;
-  const doFlip = () => (u.merc ? flip(f, u, coins, critOf(f, u, ab)) : { heads: 0, crit: rand(f) < critOf(f, u, ab) });
+  const doFlip = () => (u.merc ? flip(f, u, coins, critOf(f, u, ab)) : { heads: 0, crit: !o.shown && rand(f) < critOf(f, u, ab) });   // telegraphed foe hits never crit
   const strike = (t0, share, x) => { // one hit on one target with flip x
     let t = single || P.guardAoE ? guardOf(f, t0, u) : t0; if (t.out) return;
     if (t !== t0) { say(f, `      ${t.name} guards ${t0.name}`); took.set(t0.id, t.id); }
     const gs = t !== t0 && S.get(t, 'Guarding');
     const base = u.merc ? x.heads * power * P.hit * share * emp : ab.dmg * share * emp;
-    const d = rnd(f, damageOf(f, u, ab, t, base, x.crit)); if (S.has(t, 'Shocked')) S.spend(f, t, 'Shocked');
+    const d = rnd(f, damageOf(f, u, ab, t, base, x.crit, o.shown), capOf(f, u, t, o.shown)); if (S.has(t, 'Shocked')) S.spend(f, t, 'Shocked');
     const r = hit(f, u, t, d, { ab, say: n => `      ${t.name} −${n}${!u.merc && x.crit ? ' CRIT' : ''} (${hpStr(t)})` }); dealt += r.dealt;
     if (r.dealt > 0) {
       t.lastAttacker = u.id; fire(f, u, 'onHit', { other: t, amount: r.dealt, ab }); fire(f, t, 'onHitTaken', { other: u, amount: r.dealt, ab });
@@ -297,7 +348,8 @@ function useAbility(f, u, ab0, ts, free = false) { // free: a repeat (Echo) pays
       ts.ids.forEach((id, i) => { const t = f.units[id]; if (!t.out) strike(t, ts.shares?.[i] ?? 1, x); });
     }
     if (sp.onKill?.carry && kills.length && fr) { const nx = targetSets(f, u, ab)[0]; if (nx) { say(f, `      the swing carries on`); strike(f.units[nx.main ?? nx.ids[0]], 1, fr); } }
-  } else if (u.merc && (ab.heal || ab.shield || sp.shieldSelf || sp.healSelf || sp.cashIn || sp.hurtAlly || sp.guardShield || (ab.statuses || []).some(s => S.ST[s.k]?.dot || S.ST[s.k]?.hot) || (P.landRule === 'attackHeads' && ab.target?.side === 'foe'))) {
+  } else if (o.fr) fr = o.fr;
+  else if (u.merc && (ab.heal || ab.shield || sp.shieldSelf || sp.healSelf || sp.cashIn || sp.hurtAlly || sp.guardShield || (ab.statuses || []).some(s => S.ST[s.k]?.dot || S.ST[s.k]?.hot) || (P.landRule === 'attackHeads' && ab.target?.side === 'foe'))) {
     fr = doFlip(); if (f.log) say(f, `      ${fr.crit ? 'CRIT ' : ''}${fr.row} ${fr.heads}/${fr.n}`);
   }
   const fctx = { ...ctx, heads: fr?.heads, crit: fr?.crit }, amt = (pw, extra = 1) => (u.merc ? (fr?.heads ?? 0) * pw * P.hit * emp * extra : pw * emp * extra);
@@ -338,6 +390,8 @@ function useAbility(f, u, ab0, ts, free = false) { // free: a repeat (Echo) pays
   if (sp.summon) for (let i = 0; i < (sp.summon.n || 1); i++) summon(f, u.side, sp.summon.def);
   if (kills.length && sp.onKill) { const k = sp.onKill; if (k.heal) say(f, `      ${u.name} +${heal(f, u, amt(k.heal))} HP`); for (const s of k.self || []) applyStatus(f, u, u, s, fctx); }
   if (sp.move && !sp.moveFirst) selfMove(f, u, sp.move);
+  if (ab.allies && ts.ally && !u.out) useAbility(f, u, ab.allies, ts.ally, true, { sub: true, fr: fr || { heads: 0, n: 0 } });   // the rider: support part, same flip
+  if (o.sub) return;
   // spend per-use counts
   const use = k => { const s = S.get(u, k); if (s && had.has(s)) S.spend(f, u, k); };   // a buff gained during this action (Emboldening Kill) is kept
   if (power || ab.dmg) { use('Emboldened'); use('Keen'); if (!u.merc) { use('Blinded'); use('Blessed'); } }
@@ -360,9 +414,15 @@ function pickByRule(f, u, ab, tss) {
     default: return pickR(f, tss);
   }
 }
+// big intent (telegraph rule, x5): flagged big (mechanic ults, Charged Blow), or ≥ 30% (single) / 20% (area) of the average living merc's max HP
+export function isBigIntent(f, x, it) {
+  const ab = it?.ab; if (!ab) return false; if (ab.big) return true; const ms = line(f, 'm'), mhp = ms.reduce((s, m) => s + m.maxHp, 0) / Math.max(1, ms.length);
+  return (ab.dmg || 0) * (ab.hits || 1) >= (ab.target?.area === 'all' ? 0.2 : 0.3) * mhp;
+}
+// u.intent = the foe's next action (shown), u.intent2 = a 2-action foe's second (shown, round 2). Using the first moves the second up.
 export function foeChoose(f, u) {
-  const it = u.intent; u.intent = null;
-  if (it && usable(f, u, it.ab)) { const tss = targetSets(f, u, it.ab); if (tss.length) return { kind: 'ab', ab: it.ab, ts: tss.find(t => t.main === it.main && t.main != null) || pickByRule(f, u, it.ab, tss) }; }
+  const it = u.intent; u.intent = u.intent2 || null; u.intent2 = null;
+  if (it && usable(f, u, it.ab)) { const tss = targetSets(f, u, it.ab); if (tss.length) return { kind: 'ab', ab: it.ab, ts: tss.find(t => t.main === it.main && t.main != null) || pickByRule(f, u, it.ab, tss), shown: true }; }
   const opts = [];
   for (const ab of u.abilities) {
     if (!usable(f, u, ab)) continue; const w = ab.when && (typeof ab.when === 'function' ? ab.when(f, u) : WHEN[ab.when](f, u)); if (ab.when && !w) continue;
@@ -376,7 +436,7 @@ export function foeChoose(f, u) {
 
 // ---------- fight
 function place(f, u, side) { u.id = f.units.length; u.side = side; u.out = false; f.units.push(u); f.lines[side].push(u.id); }
-function resetForFight(u) { u.st = u.broke ? [{ k: u.broke, n: 1, pot: 0 }] : []; u.cd = {}; u.usesB = {}; u.shield = 0; u.tookSince = 0; u.lastAttacker = null; u.intent = null; u.down = false; u.dotRound = u.tickRound = 0; }
+function resetForFight(u) { u.st = u.broke ? [{ k: u.broke, n: 1, pot: 0 }] : []; u.cd = {}; u.usesB = {}; u.shield = 0; u.tookSince = 0; u.lastAttacker = null; u.intent = u.intent2 = u.countdown = null; u.down = false; u.held = false; u.dotRound = u.tickRound = 0; }
 // mercs: merc defs or merc units (a quest passes its units so HP/stress/uses carry); foes: foe defs
 export function newFight({ mercs, foes, seed = 1, params = P0, log = true, events = false }) {
   const f = { P: params, units: [], lines: { m: [], f: [] }, round: 0, queue: [], rs: seed | 0, log: log ? [] : null, ev: events ? [] : null, result: null, cur: null, stopRound: 0 };
@@ -395,11 +455,15 @@ function startRound(f) {
     s += S.speedShift(u); for (let k = 0; k < (u.actions || 1); k++) order.push({ id: u.id, s: s - k * f.P.secondActionGap, r: rand(f) });
   }
   order.sort((a, b) => b.s - a.s || a.r - b.r); f.queue = order.map(o => o.id);
-  for (const u of f.units) if (!u.out && u.intents) { const a = foeChoose(f, u); if (a.kind === 'ab') u.intent = { ab: a.ab, main: a.ts.main }; }
+  for (const u of f.units) if (!u.out && u.intents) {   // every action of an intents foe is planned and shown at round start (both of a boss's)
+    const a = foeChoose(f, u); u.intent = a.kind === 'ab' ? { ab: a.ab, main: a.ts.main } : null;
+    if ((u.actions || 1) > 1) { const it1 = u.intent, cd0 = u.cd[it1?.ab.name]; if (it1?.ab.cd) u.cd[it1.ab.name] = 99; u.intent = null;   // the second pick can't repeat a cooldown move
+      const b = foeChoose(f, u); if (it1?.ab.cd) u.cd[it1.ab.name] = cd0 || 0; u.intent = it1; u.intent2 = b.kind === 'ab' ? { ab: b.ab, main: b.ts.main } : null; }
+  }
   if (f.log) {
     const hs = f.log.splice(at);   // round-start hook lines go under the round header
     say(f, `\n── Round ${f.round} ── order: ${order.map(o => `${f.units[o.id].name} ${+o.s.toFixed(1)}`).join(', ')}`);
-    for (const side of ['m', 'f']) line(f, side).forEach((u, i) => say(f, `   ${side === 'm' ? 'M' : 'F'}${rankOf(f, u)}${u.size > 1 ? '-' + (rankOf(f, u) + 1) : ''} ${u.name.padEnd(14)} ${bar(u)} ${hpStr(u)}${u.merc ? ` st ${u.stress}` : ''}${u.held ? ' HELD' : ''}${u.st.length ? ' [' + u.st.map(S.short).join(', ') + ']' : ''}${u.intent ? ` intends ${u.intent.ab.name}${u.intent.main != null ? ' → ' + f.units[u.intent.main].name : ''}` : ''}`));
+    for (const side of ['m', 'f']) line(f, side).forEach((u, i) => say(f, `   ${side === 'm' ? 'M' : 'F'}${rankOf(f, u)}${u.size > 1 ? '-' + (rankOf(f, u) + 1) : ''} ${u.name.padEnd(14)} ${bar(u)} ${hpStr(u)}${u.merc ? ` st ${u.stress}` : ''}${u.held ? ' HELD' : ''}${u.st.length ? ' [' + u.st.map(S.short).join(', ') + ']' : ''}${[u.intent, u.intent2].filter(Boolean).map(it => ` intends ${it.ab.name}${it.main != null ? ' → ' + f.units[it.main].name : ''}`).join(', then')}${u.countdown ? ` [${u.countdown.ab.name} in ${u.countdown.in}]` : ''}`));
     f.log.push(...hs);
   }
 }
@@ -413,7 +477,11 @@ function turnStart(f, u) { // DoTs and Regen tick once per round (a 2-action foe
   }
   fire(f, u, 'onTurnStart'); if (u.out || f.result) return false;
   if (u.held) { emit(f, 'lost', { id: u.id, why: 'held' }); say(f, `  ${u.name} is held captive and loses the turn`); endTurn(f, u); return false; }   // u.held: set by a hook (hostage boss)
-  if (S.has(u, 'Stun')) { S.spend(f, u, 'Stun'); S.add(f, u, { k: 'StunResist', n: f.P.stunResistRounds }); emit(f, 'lost', { id: u.id, why: 'stun' }); say(f, `  ${u.name} is stunned and loses the turn`); endTurn(f, u); return false; }
+  if (S.has(u, 'Stun')) { S.spend(f, u, 'Stun'); S.add(f, u, { k: 'StunResist', n: f.P.stunResistRounds }); emit(f, 'lost', { id: u.id, why: 'stun' }); say(f, `  ${u.name} is stunned and loses the turn`);
+    if (!u.merc) { const lost = u.intent; u.intent = u.intent2 || null; u.intent2 = null;   // the stunned action is gone; a landed stun also interrupts the shown big move
+      if (u.intent && isBigIntent(f, u, u.intent)) { say(f, `  ${u.name}'s ${u.intent.ab.name} is INTERRUPTED`); u.intent = null; }
+      else if (lost && isBigIntent(f, u, lost)) say(f, `  ${u.name}'s ${lost.ab.name} is INTERRUPTED`); }
+    endTurn(f, u); return false; }
   return true;
 }
 // end of a turn: cooldowns and round counts tick after the unit's LAST turn of the round (a 2-action foe ticks once a round, like everyone);
@@ -440,17 +508,20 @@ export function advance(f) {
 }
 export function act(f, u, a) {
   f.cur = null;
-  if (a.kind === 'ab') {
-    const echo = S.has(u, 'Echo'); useAbility(f, u, a.ab, a.ts);
+  if (a.kind === 'ab' && a.quick) {   // P.support quick: the squad's one quick card this round; the merc then takes its main action (no turn end in between)
+    f.quickRound = f.round; useAbility(f, u, a.ab, a.ts, false, { quick: true });
+    if (!u.out && !f.result) { f.cur = u.id; return; }
+  } else if (a.kind === 'ab') {
+    const echo = S.has(u, 'Echo'); useAbility(f, u, a.ab, a.ts, false, { shown: a.shown });
     if (echo && !u.out && !f.result && S.has(u, 'Echo')) { S.spend(f, u, 'Echo'); // repeat: same targets if all still stand, else the first legal set
-      const ts = a.ts.ids.every(i => !f.units[i].out) ? a.ts : targetSets(f, u, a.ab)[0]; if (ts && occ(f, u, a.ab.from)) useAbility(f, u, a.ab, ts, true); }
+      const ts = a.ts.ids.every(i => !f.units[i].out) ? a.ts : actionSets(f, u, a.ab)[0]; if (ts && occ(f, u, a.ab.from)) useAbility(f, u, a.ab, ts, true); }
   }
   else if (a.kind === 'move') { const m = shift(f, u, a.dir); say(f, `  ${u.name} ${m ? `moves ${a.dir > 0 ? 'forward' : 'back'} to rank ${rankOf(f, u)}` : 'is held in place'}`); }
   else say(f, `  ${u.name} waits`);
   endTurn(f, u);
 }
 export function runFight(f, policy) { let u; while ((u = advance(f))) act(f, u, policy(f, u)); if (f.log) say(f, `\n== ${f.result.toUpperCase()} after ${f.round} rounds ==`); return f.result; }
-const cloneUnit = u => ({ ...u, st: u.st.map(s => ({ ...s })), cd: { ...u.cd }, usesB: { ...u.usesB }, usesQ: { ...u.usesQ }, intent: u.intent && { ...u.intent } });
+const cloneUnit = u => ({ ...u, st: u.st.map(s => ({ ...s })), cd: { ...u.cd }, usesB: { ...u.usesB }, usesQ: { ...u.usesQ }, intent: u.intent && { ...u.intent }, intent2: u.intent2 && { ...u.intent2 }, countdown: u.countdown && { ...u.countdown } });
 export const clone = f => ({ ...f, units: f.units.map(cloneUnit), lines: { m: [...f.lines.m], f: [...f.lines.f] }, queue: [...f.queue], log: null, ev: null });
 export function summary(f) {
   const ms = f.units.filter(u => u.merc);
@@ -479,5 +550,16 @@ export function betweenFights(units, params = P0) {
     u.held = false;
   }
 }
-export const api = { hit, heal, shield: shieldAdd, addStatus: (f, src, t, spec) => applyStatus(f, src, t, spec, {}), addStress, summon, flee, emit, rand,
+// hook hits from a foe on a merc (mod bursts, mechanic hits) obey the untelegraphed cap (o.shown: the telegraphed one)
+const apiHit = (f, src, t, amt, o = {}) => hit(f, src, t, o.dot ? amt : Math.min(amt, Math.floor(capOf(f, src, t, o.shown))), o);
+// between two quests of a chain (P.chain): downed mercs rise, chainHeal of the missing HP returns, stress eases by chainStress; per-quest uses refill.
+// A merc whose stress fell below 100 is no longer Resolved/Broken (it rolls again at the next 100).
+export function betweenQuests(units, params = P0) {
+  for (const u of units) {
+    if (u.down || u.out) { u.down = false; u.out = false; u.hp = Math.max(u.hp, Math.max(1, Math.round(params.riseHp * u.maxHp))); }
+    u.dd = false; u.hp = Math.max(1, Math.min(u.maxHp, u.hp + Math.round(params.chainHeal * (u.maxHp - u.hp)))); u.held = false;
+    u.stress = clamp((u.stress || 0) - params.chainStress, 0, 100); if (u.stress < 100) u.broke = null; u.usesQ = {};
+  }
+}
+export const api = { hit: apiHit, heal, shield: shieldAdd, addStatus: (f, src, t, spec) => applyStatus(f, src, t, spec, {}), addStress, summon, flee, emit, rand,
   log: say, alive: (f, side) => line(f, side), allies: (f, u) => line(f, u.side), foes: (f, u) => line(f, other(u.side)), rankOf };

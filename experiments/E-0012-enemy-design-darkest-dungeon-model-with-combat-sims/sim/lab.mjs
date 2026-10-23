@@ -6,12 +6,14 @@
 //   node lab.mjs pack lvl=5 n=4 stars=mix       packs as the builder makes them;   node lab.mjs table   the level math
 // Options: family=Bandits|Cult|Undead|Beasts|Constructs (default random per quest) · budget=4 · rn=40 (rollout quests) · usage (top abilities per side)
 //   k.<name>=v overrides an enemies.mjs K constant (k.hp=3 k.dmg=0.15 k.bossHp=1.5) · any params.mjs key overrides P (landRule=chance)
+//   round 2: support=none|quick|quickTank|rider|hybrid · healMeter=none|cooldown|size · landRule=chance|flip|coscale (landHeads=1|2) · chain=N (quests in a row,
+//   stress + unhealed HP carry; quest% = per quest attempted, 'chain' line = whole chains won) · mercs=k (squad = the designed squad's first k, budget × (k/4)^1.5)
 import { P, withParams } from './params.mjs';
 import * as E from './engine.mjs';
 import { POLICIES } from './policy.mjs';
 import { squad } from './mercs.mjs';
-import { K, setK, levelTable, H, F, M, mercHP, buildQuest, buildPack, foeSheet, rng, MECHS } from './enemies.mjs';
-import { runQuestM, runFightM, aggQuests, usage, ci } from './metrics.mjs';
+import { K, setK, levelTable, H, F, M, mercHP, buildQuest, buildPack, foeSheet, rng, MECHS, budgetFor } from './enemies.mjs';
+import { runQuestM, runFightM, runChainM, aggQuests, usage, ci } from './metrics.mjs';
 
 const args = process.argv.slice(2), cmd = args[0] || 'quest', flags = new Set(args.filter(a => !a.includes('=')).slice(1));
 const opt = Object.fromEntries(args.filter(a => a.includes('=')).map(a => a.split('=')));
@@ -20,19 +22,25 @@ const over = {}; for (const [k, v] of Object.entries(opt)) if (k in P) over[k] =
 const kOver = {}; for (const [k, v] of Object.entries(opt)) if (k.startsWith('k.')) kOver[k.slice(2)] = num(v); setK(kOver);
 const params = withParams(over), list = (k, d) => String(opt[k] ?? d).split(',');
 const L0 = +(opt.lvl || 5), n = +(opt.n || 200), rn = +(opt.rn || Math.min(n, 40)), nF = +(opt.fights ?? 3), seed0 = +(opt.seed0 || 0);
-const qopts = { boss: opt.boss || 'random', kits: opt.kits || 'fixed', packs: opt.packs || 'rules', stars: num(opt.stars ?? 1), family: opt.family, budget: opt.budget ? +opt.budget : undefined };
+const nM = +(opt.mercs || 4), qopts = { boss: opt.boss || 'random', kits: opt.kits || 'fixed', packs: opt.packs || 'rules', stars: num(opt.stars ?? 1), family: opt.family, budget: opt.budget ? +opt.budget : undefined, mercs: nM };
 const pct = (x, d = 0) => (isNaN(x) ? '   -' : (100 * x).toFixed(d).padStart(d ? 5 : 4)), f1 = x => (isNaN(x) ? '  -' : x.toFixed(1).padStart(4));
-const sqCache = new Map(), squadOf = (s, L, mode) => { const k = `${s}|${L}|${mode}`; if (!sqCache.has(k)) sqCache.set(k, squad(s, L, mode)); return sqCache.get(k); };
-const questOf = (s, L, boss = qopts.boss) => buildQuest(L, nF, { ...qopts, boss, seed: s * 1009 + L * 13 });
+const sqCache = new Map(), squadOf = (s, L, mode) => { const k = `${s}|${L}|${mode}`; if (!sqCache.has(k)) sqCache.set(k, squad(s, L, mode).slice(0, nM)); return sqCache.get(k); };
+const questOf = (s, L, boss = qopts.boss, link = 0) => buildQuest(L, nF, { ...qopts, boss, seed: s * 1009 + L * 13 + link * 7777 });
 
 function batch(L, pol, sq, off, boss) {
   const N = pol === 'rollout' ? rn : n, mL = L + off, qs = [], t0 = performance.now();
   if (mL < 1 || mL > 12) return null;
+  const chains = [];
   for (let s = 1 + seed0; s <= N + seed0; s++) {
+    if ((params.chain || 1) > 1) {   // a chain: the same squad through params.chain quests; every attempted quest counts in quest%
+      const quests = Array.from({ length: params.chain }, (_, k) => { const q = questOf(s, L, boss, k); return { fights: q.all, bossIndex: q.boss ? q.all.length - 1 : 99 }; });
+      const c = runChainM({ mercs: squadOf(s, mL, sq), quests, policy: POLICIES[pol], seed: s, params }); chains.push(c); qs.push(...c.quests); continue; }
     const q = questOf(s, L, boss), fights = q.all;
     qs.push(runQuestM({ mercs: squadOf(s, mL, sq), fights, policy: POLICIES[pol], seed: s, params, bossIndex: q.boss ? fights.length - 1 : 99 }));
   }
-  const a = aggQuests(qs); a.ms = (performance.now() - t0) / N; a.qs = qs; a.key = { L, pol, sq, off, boss }; return a;
+  const a = aggQuests(qs); a.ms = (performance.now() - t0) / N; a.qs = qs; a.key = { L, pol, sq, off, boss };
+  if (chains.length) { a.chain = { n: chains.length, won: chains.filter(c => c.won).length / chains.length, links: Array.from({ length: params.chain }, (_, k) => { const at = qs.filter(q => q.link === k); return [at.length, at.filter(q => q.won).length / Math.max(1, at.length), at.length ? at.reduce((x, q) => x + q.stressEnd, 0) / at.length : NaN]; }) }; }
+  return a;
 }
 const HEAD = 'lvl policy    squad    off boss       quest%  ±   | reg win% rnds HPlost downs  DD  strs spike lock slog r1dn | boss% rnds HPlost spike lock slog | ms/q';
 function row(a) {
@@ -46,8 +54,9 @@ function targets(a) {
   out.push(`T2 cost     regular fight costs ${pct(r.hpLost).trim()}% of squad HP (15–35: ${band(r.hpLost, 0.15, 0.35)})`);
   out.push(`T3 odds     regular win ${pct(r.win, 1).trim()}% ±${pct(ci(r.win, r.n), 1).trim()} (93–99: ${band(r.win, 0.93, 0.99)}) · quest ${pct(a.quest).trim()}% ±${pct(ci(a.quest, a.n)).trim()} (60–80: ${band(a.quest, 0.6, 0.8)}) · boss when reached ${b.n ? pct(b.win).trim() + `% of ${b.n} (70–85: ${band(b.win, 0.7, 0.85)})` : '-'}`);
   const all = a.all;
-  out.push(`T7 fairness spike ${pct(all.spike, 1).trim()}% of fights (<5: ${all.spike < 0.05 ? 'ok' : 'HIGH'}) · lock ${pct(all.lock, 1).trim()}% (<1: ${all.lock < 0.01 ? 'ok' : 'HIGH'}) · slog ${pct(all.slog, 1).trim()}% (<2: ${all.slog < 0.02 ? 'ok' : 'HIGH'}) · round-1 down ${pct(all.r1down, 1).trim()}% (~0)  [${all.n} fights]`);
+  out.push(`T7 fairness spike ${pct(all.spike, 1).trim()}% of fights (<5: ${all.spike < 0.05 ? 'ok' : 'HIGH'}) · lock ${pct(all.lock, 1).trim()}% (<1: ${all.lock < 0.01 ? 'ok' : 'HIGH'}) · slog ${pct(all.slog, 1).trim()}% (<2: ${all.slog < 0.02 ? 'ok' : 'HIGH'}) · round-1 down ${pct(all.r1down, 1).trim()}% (~0) · held ${pct(all.held, 1).trim()}% of fights  [${all.n} fights]`);
   out.push(`   also     quest end (won): HP ${pct(a.hpEnd).trim()}%, stress/merc ${a.stressEnd.toFixed(0)} · regular: downs ${r.downs.toFixed(2)}, Death's Door ${r.dd.toFixed(2)}, stress/merc ${r.stress.toFixed(1)} per fight`);
+  if (a.chain) out.push(`   chain    ${a.chain.won * 100 | 0}% ±${pct(ci(a.chain.won, a.chain.n)).trim()} of ${a.chain.n} chains of ${a.chain.links.length} won · per link (reached, won%, stress/merc at end): ${a.chain.links.map(([n, w, st]) => `${n} ${(w * 100).toFixed(0)}% ${isNaN(st) ? '-' : st.toFixed(0)}`).join(' | ')}`);
   return out.join('\n');
 }
 function compare(rs) {   // T4 decisions, T5 team design, T6 leveling, from whatever combos ran
@@ -62,10 +71,11 @@ function compare(rs) {   // T4 decisions, T5 team design, T6 leveling, from what
   }
   return out.join('\n');
 }
-const header = L => `foes Lv${L}: H ${H(L).toFixed(1)} F ${F(L).toFixed(2)} (M ${M(L).toFixed(2)}, mercHP ${mercHP(L).toFixed(1)}) · K hp ${K.hp} dmg ${K.dmg} bossHp ${K.bossHp} budget ${qopts.budget ?? K.budget} · ${nF} fights + boss ${qopts.boss} · kits ${qopts.kits} · packs ${qopts.packs} · stars ${qopts.stars}${qopts.family ? ' · ' + qopts.family : ''}`;
+const header = L => `foes Lv${L}: H ${H(L).toFixed(1)} F ${F(L).toFixed(2)} (M′ ${M(L).toFixed(2)}, mercHP ${mercHP(L).toFixed(1)}) · K hp ${K.hp} dmg ${K.dmg} bossHp ${K.bossHp} budget ${(qopts.budget ?? budgetFor(nM)).toFixed(2)}${nM !== 4 ? ` (${nM} mercs)` : ''} · ${nF} fights + boss ${qopts.boss} · kits ${qopts.kits} · packs ${qopts.packs} · stars ${qopts.stars}${qopts.family ? ' · ' + qopts.family : ''}` +
+  ` · land ${params.landRule}${params.landRule === 'flip' || params.landRule === 'skillFlip' ? '≥' + params.landHeads : ''} · support ${params.support} · heals ${params.healMeter}${params.chain > 1 ? ' · chain ' + params.chain : ''} · rest ${params.restHeal}`;
 
 if (cmd === 'table') {
-  console.log(' L    M(L)  mercHP   H(L)  F(L)'); for (const t of levelTable().slice(1)) console.log(`${String(t.L).padStart(2)} ${t.M.toFixed(2).padStart(6)} ${t.mercHP.toFixed(1).padStart(6)} ${H(t.L).toFixed(1).padStart(6)} ${F(t.L).toFixed(2).padStart(5)}`);
+  console.log(' L   M′(L)   M0(L)  mercHP   H(L)  F(L)'); for (const t of levelTable().slice(1)) console.log(`${String(t.L).padStart(2)} ${t.M.toFixed(2).padStart(6)} ${t.M0.toFixed(2).padStart(7)} ${t.mercHP.toFixed(1).padStart(6)} ${H(t.L).toFixed(1).padStart(6)} ${F(t.L).toFixed(2).padStart(5)}`);
 } else if (cmd === 'quest' || cmd === 'sweep') {
   const lvls = cmd === 'sweep' ? list('lvls', '1,3,5,8,10').map(Number) : [L0], rs = [];
   for (const L of lvls) {
@@ -87,5 +97,5 @@ if (cmd === 'table') {
   console.log(`\nmetrics: ${m.result} in ${m.rounds} rounds · HP lost ${pct(m.hpLost).trim()}% · downs ${m.downs} · Death's Door ${m.dd} · stress/merc +${m.stress.toFixed(1)} · spikes ${m.spikes} · locks ${m.locks} · held ${m.held} · r1 downs ${m.r1down}`);
   if (E.warnings.size) console.log('engine warnings:', [...E.warnings].join('; '));
 } else if (cmd === 'pack') {
-  const r = rng(+(opt.seed || 7)); for (let i = 0; i < +(opt.n || 4); i++) { const p = buildPack(L0, qopts.budget ?? K.budget, r, qopts); console.log(`\n== ${p.family} pack (Lv${L0}), threat ${p.threat.toFixed(2)}`); p.foes.forEach(d => console.log('  ' + foeSheet(d))); }
+  const r = rng(+(opt.seed || 7)); for (let i = 0; i < +(opt.n || 4); i++) { const p = buildPack(L0, qopts.budget ?? budgetFor(nM), r, qopts); console.log(`\n== ${p.family} pack (Lv${L0}), threat ${p.threat.toFixed(2)}`); p.foes.forEach(d => console.log('  ' + foeSheet(d))); }
 } else console.log('commands: quest | sweep | fight | pack | table   (see the header of lab.mjs);  boss mechanics: ' + MECHS.join(', '));

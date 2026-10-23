@@ -51,6 +51,16 @@ export function runQuestM({ mercs, fights, policy, seed = 1, params, log = false
   return { won, fights: out, reached: out.length, units, hpEnd: units.reduce((s, u) => s + u.hp, 0) / tot, stressEnd: units.reduce((s, u) => s + u.stress, 0) / units.length };
 }
 
+// a quest chain (P.chain, D-0042): quests in a row with the same units; between quests engine.betweenQuests (stress and unhealed HP carry)
+export function runChainM({ mercs, quests, policy, seed = 1, params, log = false }) {
+  const units = mercs.map(d => (d.merc ? d : E.mercUnit(d, params))), out = [];
+  for (let k = 0; k < quests.length; k++) {
+    const q = runQuestM({ mercs: units, fights: quests[k].fights, policy, seed: seed * 104729 + k, params, log, bossIndex: quests[k].bossIndex }); q.link = k; out.push(q);
+    if (!q.won) break; E.betweenQuests(units, params);
+  }
+  return { won: out.length === quests.length && out.at(-1).won, quests: out, units };
+}
+
 // ---------- aggregation
 export const mean = a => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : NaN);
 export const ci = (p, n) => 1.96 * Math.sqrt(Math.max(p * (1 - p), 0.25 / Math.max(n, 1)) / Math.max(n, 1));   // ± of a rate (95%; floor so 0%/100% still show a width)

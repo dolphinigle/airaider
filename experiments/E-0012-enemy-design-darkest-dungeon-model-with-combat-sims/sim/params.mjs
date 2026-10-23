@@ -18,11 +18,14 @@ export const P = {
   secondActionGap: 3,       // a foe with actions 2 acts again at speed − this
   roundCap: 20,             // fight stops here: result 'cap' (a loss)
   // --- status landing (D-0069: separate skill flip, threshold working 2)
-  landRule: 'chance',       // merc→foe: 'skillFlip' | 'attackHeads' | 'chance'. X2 (E-0012 exp/x123): 'chance' = DD rule, statusBaseChance − resist (70% vs a normal foe from Lv 1)
-  landHeads: 2,             // skillFlip: skill-level coins, land on heads ≥ this (skill Lv 1 can NEVER land)
-  resistAfterFlip: true,    // skillFlip: after the flip, the foe's resist still rolls (resist = chance to shrug off)
+  landRule: 'flip',         // merc→foe: 'chance' | 'flip' (= 'skillFlip', D-0069) | 'coscale' | 'attackHeads'. X2 (E-0012 exp/x123): 'chance' = statusBaseChance − resist (70% vs a normal foe from Lv 1)
+  landHeads: 1,             // 'flip': skill-level coins, land on heads ≥ this (D-0069 working 2: skill Lv 1 can NEVER land; 1 = lands from Lv 1)
+  resistAfterFlip: true,    // 'flip': after the flip, the foe's resist still rolls (resist = chance to shrug off)
   statusBaseChance: 0.9,    // 'chance' rule: land chance = this − foe resist (X2: 0.9 → 70% normal / 45% resistant / 15% strong)
-  foeLandRule: 'fixed',     // foe→merc: 'fixed' (chance) | 'mercSaves' (merc flips CON coins)
+  // 'coscale' (DD style, both sides scale): land = coBase + coPerSkill × skill level − (foe resist + coResistPerLvl × (foe level − 1) + coResistPerStar × (star − 1))
+  //   defaults: an on-level 1★ foe (resist 0.2) is hit 70% when skill level = merc level, 65% one below; each level the merc is above the foe +5; each foe star −5
+  coBase: 0.85, coPerSkill: 0.05, coResistPerLvl: 0.05, coResistPerStar: 0.05,
+  foeLandRule: 'fixed',     // foe→merc: 'fixed' (chance) | 'mercSaves' (merc flips CON coins; honours the stun-proof window like 'fixed')
   foeStatusChance: 0.6,     // default foe→merc landing chance when a spec gives none (DD style)
   saveFrac: 0.6,            // mercSaves: saves on heads ≥ this share of CON coins (CON 10: need 6 → ~38% save)
   // --- status numbers (count n = rounds/hits/attacks/flips/actions/charges/turns as statuses.mjs says)
@@ -66,6 +69,21 @@ export const P = {
   stunResist: 1.0,          // after a stun: +100% stun resist = stun-proof for stunResistRounds (X3: no lock by rule, not by odds)
   stunResistRounds: 2,      // ... for this many rounds (chain stuns can't lock)
   guardAoE: false,          // guard also takes area hits meant for the ward
+  // --- C4 caps (round 2): on the FINAL foe→merc damage against the target's OWN max HP, after crit, mods, auras, Mark/moreVs/Exposed
+  capHit: 0.4,              // an untelegraphed foe hit deals at most this share of the target merc's max HP (riposte, mod bursts and hook hits too)
+  capShown: 0.5,            // a telegraphed hit (the foe's shown intent) at most this share; telegraphed hits never crit
+  // --- support rules (round 2 options; D-0041 'everyone acts once per round'). A support card = neither damages nor heals, targets ally/self
+  support: 'none',          // 'none' | 'quick' (one support card a round for the squad, before a merc's main action) | 'quickTank' (quick only for Taunting/Guarded/shield cards)
+                            //   | 'rider' (each support card becomes its skill's basic attack at riderPower with the support as an allies: rider) | 'hybrid' (support card + hybridPower damage to a foe in reach)
+  riderPower: 0.7,          // 'rider': the converted card hits at this × its skill's basic attack power
+  hybridPower: 0.5,         // 'hybrid': the support card also deals this power to a foe in its skill's basic reach
+  // --- heal metering (round 2 option)
+  healMeter: 'none',        // 'none' (cards as written) | 'cooldown' (every ally heal without cd or uses gets cd 1: X8 fix 3) | 'size' (DD: ally heals lose their cd, heal × healSize)
+  healSize: 0.6,            // 'size': ally heal amount multiplier
+  // --- quest chain (round 2 option): N quests in a row with the same squad; stress and unhealed HP carry (D-0042: stress carries across quests)
+  chain: 1,                 // quests per chain (lab chain=N)
+  chainHeal: 0.5,           // between chained quests: this share of MISSING HP comes back (downed mercs rise at riseHp first)
+  chainStress: 10,          // between chained quests: stress relieved per merc (a short rest; town relief is not modelled)
   // --- merc ability costs and small numbers (abilities.mjs reads these when it builds the abilities)
   darkStress: { minimal: 1, low: 3, mid: 6, high: 10 }, // Dark's stress price words (D-0072)
   stressLittle: 5,          // 'loses a little stress' (D-0062: in-fight stress relief is rare and weak)
@@ -90,6 +108,7 @@ export const P = {
   foeRule: 'random',        // default target rule when an ability names none
   // --- player proxies
   healAt: 0.4,              // heuristic heals allies under this HP share first
+  readMech: true,           // round 2: the heuristic reads every shown intent (area, a boss's 2nd action), countdowns, and answers shown moves; false = round-1 reading (first single-target intent only)
   rolloutK: 8,              // rollouts per candidate action
   rolloutTopN: 5,           // candidates kept (best heuristic scores) before rollouts
   rolloutDepth: 20,         // rounds simulated ahead per rollout (20 = to the end), then the position is scored

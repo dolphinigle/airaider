@@ -2,6 +2,9 @@
 //   naive: the first usable 0-cd attack on the front-most foe; steps toward a rank where one works.
 //   heuristic: scores every legal action (kills, focus fire, heals under P.healAt, shields/guards on threatened allies, debuffs on threats, buffs before burst, cures, scarce uses saved).
 //   rollout: a skilled player: top-N heuristic candidates, K rollouts each of the rest of the fight (heuristic, P.rolloutDepth rounds), best mean outcome.
+// Round 2: every policy plays the same P.support rule (a game rule, not skill): quick actions and rider cards are legal actions for all of them.
+//   heuristic also reads mechanic state: every shown intent (single AND area, a boss's second action) and countdowns due next round feed 'incoming';
+//   it pre-heals / pre-shields / guards the merc a shown hit would drop, and kills or stuns (interrupts) the user of a shown big move. With nothing shown it plays as before.
 import * as E from './engine.mjs';
 import * as S from './statuses.mjs';
 
@@ -12,9 +15,12 @@ function stepToward(f, u, acts) {
   const fwd = want.some(x => x < r), mv = acts.find(a => a.kind === 'move' && a.dir === (fwd ? 1 : -1));
   return mv || acts.find(a => a.kind === 'pass');
 }
+// naive under the support rules, a simple fixed habit: 'quick' → the first quick card (equip order, first target) whenever the squad's quick is free;
+// 'rider'/'hybrid' → its first ready rider card (any cd) on the front-most foe and the first ally set, else its first 0-cd attack.
 export function naive(f, u) {
-  const acts = E.legalActions(f, u);
-  for (const ab of u.abilities) { if (!isAtk(ab) || ab.cd) continue; const a = acts.filter(x => x.kind === 'ab' && x.ab === ab); if (a.length) return frontMost(f, a); }
+  const acts = E.legalActions(f, u), q = acts.find(a => a.quick); if (q) return q;
+  for (const ab of u.abilities) { if (!ab.allies) continue; const a = acts.filter(x => x.kind === 'ab' && x.ab === ab && !x.quick); if (a.length) return frontMost(f, a); }
+  for (const ab of u.abilities) { if (!isAtk(ab) || ab.cd) continue; const a = acts.filter(x => x.kind === 'ab' && x.ab === ab && !x.quick); if (a.length) return frontMost(f, a); }
   return stepToward(f, u, acts);
 }
 
@@ -31,23 +37,35 @@ function context(f, u) { // per-decision cache: threats, incoming damage per mer
   c.threat = t => (S.has(t, 'Stun') ? 0.3 : 1) * t.threat * S.dealMult(f, t);
   const tot = foes.reduce((s, x) => s + c.threat(x), 0) || 1; c.avgThreat = tot / Math.max(1, foes.length);
   const taunt = allies.find(x => S.has(x, 'Taunting'));
+  // shown intents still to come this round (a boss's 2nd included; single and area), and countdowns due next round (weight 0.7)
+  c.now = new Map(); c.next = new Map(); c.single = new Map(); c.big = [];   // big: [{ x, tot }] users of a shown big move this round
+  if (u.merc && !f.P.readMech) { for (const x of foes) if (x.intent?.main != null && f.units[x.intent.main]?.merc) { const t = f.units[x.intent.main]; c.now.set(t.id, (c.now.get(t.id) || 0) + (x.intent.ab.dmg || 0)); } }   // round-1 reading: first intent, single target, raw dmg
+  else if (u.merc) for (const x of foes) {
+    for (const it of [x.intent, x.intent2]) { if (!it) continue; const tg = intentTargets(f, x, it.ab, it.main); let tot = 0;
+      for (const [t, sh] of tg) { const d = E.expectedDamage(f, x, it.ab, t, sh, undefined, true); c.now.set(t.id, (c.now.get(t.id) || 0) + d); tot += d * (d >= ehp(t) ? 2 : 1);
+        if ((it.ab.target?.area || 'one') === 'one') c.single.set(t.id, (c.single.get(t.id) || 0) + d); }
+      if (E.isBigIntent(f, x, it)) c.big.push({ x, tot }); }
+    if (x.countdown?.in === 1) for (const [t, sh] of intentTargets(f, x, x.countdown.ab, null)) c.next.set(t.id, (c.next.get(t.id) || 0) + E.expectedDamage(f, x, x.countdown.ab, t, sh, undefined, true));
+  }
+  c.danger = t => (c.now.get(t.id) || 0) + 0.7 * (c.next.get(t.id) || 0);
+  // incoming per merc: a flat guess for foes whose move is unknown + the shown moves' real damage (a shown move REPLACES the guess for that foe: no double count)
+  const guess = f.P.readMech && u.merc ? foes.filter(x => !x.intent).reduce((s, x) => s + c.threat(x), 0) : tot;
   for (const a of allies) {
     let w = E.rankOf(f, a) <= 2 ? 1.3 : 0.7; if (taunt) w = a === taunt ? 2.5 : 0.4; if (S.has(a, 'Hidden')) w *= 0.3;
-    let inc = (tot / Math.max(1, allies.length)) * w * S.takenMult(a);
-    for (const x of foes) if (x.intent && x.intent.main === a.id) inc += (x.intent.ab.dmg || 0) * 1.2;
-    c.inc.set(a.id, inc);
+    c.inc.set(a.id, (guess / Math.max(1, allies.length)) * w * S.takenMult(a) + c.danger(a) * (f.P.readMech ? 1 : 1.2));
   }
   c.best = Math.max(1, ...u.abilities.filter(isAtk).map(ab => { const t = foes[0]; return t ? E.expectedDamage(f, u, ab, t) : 0; }));
   c.team = allies.reduce((s, a) => s + (a.merc ? Math.max(0, ...a.abilities.filter(isAtk).map(ab => foes[0] ? E.expectedDamage(f, a, ab, foes[0]) : 0)) : 0), 0);
   return c;
 }
-const tail = (n, p, k) => { let t = 0; for (let h = Math.max(0, k); h <= n; h++) { let c = 1; for (let i = 0; i < h; i++) c = (c * (n - i)) / (i + 1); t += c * p ** h * (1 - p) ** (n - h); } return t; }; // P(heads ≥ k of n)
-function landP(f, u, t, k, ab) { // the chance a merc's debuff lands, per P.landRule (mirrors engine lands())
-  const P = f.P, r = (t.resists?.[k] ?? t.resist ?? 0) + (k === 'Stun' && S.has(t, 'StunResist') ? P.stunResist : 0), p = E.headsP(f, u);
-  if (P.landRule === 'chance') return Math.max(0, P.statusBaseChance - r);
-  if (P.landRule === 'attackHeads') { const n = u.coins[ab.name] || 1, c = P.mercCrit; return c + (1 - c) * tail(n, p, Math.ceil(r * n)); }
-  return tail(u.skillLvl?.[ab.skill] ?? 0, p, P.landHeads) * (P.resistAfterFlip ? 1 - r : 1);
+// the mercs a shown foe move would hit, with shares: [[unit, share]] (area: everyone in its reach; single: its chosen target)
+function intentTargets(f, x, ab, main) {
+  const area = ab.target?.area || 'one';
+  if (area === 'one') { const t = main != null ? f.units[main] : null; return t && !t.out && t.merc ? [[t, 1]] : []; }
+  const tss = E.targetSets(f, x, ab), ts = tss.find(s => s.main === main) || tss[0]; if (!ts) return [];
+  return ts.ids.map((id, i) => [f.units[id], ts.shares?.[i] ?? 1]).filter(([t]) => t && !t.out && t.merc);
 }
+const landP = (f, u, t, k, ab) => E.landChance(f, u, t, k, ab);   // per P.landRule (engine)
 function statusValue(f, u, t, s, ab, c) {
   const k = s.k, hostile = t.side !== u.side, P = f.P, d = P.st[k] || {}, n = s.n ?? d.n ?? 1;
   const pt = (s.pot ?? d.pot ?? 0) * (s.str ? P.strength[s.str] : 1), thr = hostile ? c.threat(t) : 0, lp = hostile && S.isNeg(k) ? landP(f, u, t, k, ab) : 1;
@@ -117,14 +135,32 @@ export function score(f, u, a, c = context(f, u)) {
   if (sp.move) v += moveDelta(f, u, sp.move === 'either' || sp.move === 'any' ? 1 : sp.move) * 1.5;
   if (ab.stressCost) v -= ab.stressCost * 0.25 * (u.stress > 70 ? 3 : 1);
   if (ab.hpCost) v -= ab.hpCost * u.maxHp * (u.hp / u.maxHp < 0.4 ? 2 : 0.6);
+  if (ab.allies && a.ts.ally) v += score(f, u, { kind: 'ab', ab: ab.allies, ts: a.ts.ally }, c);   // a rider's support part
+  if (P.readMech && (c.big?.length || c.now?.size || c.next?.size)) v += answers(f, u, ab, ids, c);
   if (ab.usesQuest != null) v -= 4; else if (ab.usesBattle != null) v -= 1; // spend scarce uses only when it matters
   if (ab.cd) v -= 0.5;
   return v;
 }
+// answers to shown moves (x5 'plus', extended to area intents, both boss actions and countdowns): make the merc it would drop survive; stop the user
+function answers(f, u, ab, ids, c) {
+  let v = 0; const eh = u.merc ? E.expHeads(f, u, u.coins[ab.name] || 0) * f.P.hit : 0, sts = [...(ab.statuses || []), ...(ab.self || [])];
+  for (const { x, tot } of c.big) if (ids.includes(x)) {   // stop the user: kill it, or stun it (a landed stun interrupts the shown big move)
+    if (isAtk(ab) && E.expectedDamage(f, u, ab, x) >= ehp(x) * 0.95) v += tot;
+    if ((ab.statuses || []).some(s => s.k === 'Stun' && s.to !== 'self')) v += tot * landP(f, u, x, 'Stun', ab); }
+  for (const t of ids) { if (!t.merc || t.side !== u.side) continue; const d = c.danger(t); if (!d) continue; const over = d - ehp(t) + 1;
+    const gain = (ab.heal ? eh * ab.heal * (1 + S.pot(u, 'Empowered')) : 0) + (ab.shield ? eh * ab.shield : 0);
+    if (gain && over > 0) v += 6 * Math.min(1, gain / over);                          // pre-heal / pre-shield the merc it would drop
+    const sd = c.single.get(t.id) || 0;
+    if (sd && t !== u && sts.some(s => s.k === 'Guarded')) v += sd * (sd - ehp(t) + 1 > 0 ? 1 : 0.4);   // guard takes single hits only (P.guardAoE off)
+    if (t === u && sts.some(s => s.k === 'Braced')) v += d * 0.25 * (over > 0 ? 2 : 1); }
+  if (sts.some(s => s.k === 'Taunting')) for (const t of c.allies) { if (t === u) continue; const sd = c.single.get(t.id) || 0; if (sd && u.hp > sd * 1.2) v += sd * (sd >= ehp(t) ? 1.2 : 0.5); }
+  return v;
+}
+// quick actions (P.support quick/quickTank) cost no main action: the heuristic takes the best one whose value is positive (a card's cd is no cost here), else the main action
 export function heuristic(f, u) {
-  const acts = E.legalActions(f, u), c = context(f, u); let best = acts[0], bv = -Infinity;
-  for (const a of acts) { const v = score(f, u, a, c); if (v > bv) { bv = v; best = a; } }
-  return best;
+  const acts = E.legalActions(f, u), c = context(f, u); let best = acts[0], bv = -Infinity, bq = null, qv = 0;
+  for (const a of acts) { const v = score(f, u, a, c); if (a.quick) { const w = v + (a.ab.cd ? 0.5 : 0); if (w > qv) { qv = w; bq = a; } continue; } if (v > bv) { bv = v; best = a; } }
+  return bq || best;
 }
 
 // ---------- rollout
@@ -139,7 +175,8 @@ function value(g) { // win, then team HP; unfinished positions in between
 export function makeRollout(opt = {}) {
   return function rollout(f, u) {
     const P = f.P, K = opt.K ?? P.rolloutK, N = opt.topN ?? P.rolloutTopN, D = opt.depth ?? P.rolloutDepth, Z = opt.z ?? P.rolloutZ;
-    const acts = E.legalActions(f, u), c = context(f, u);
+    const h = heuristic(f, u); if (h.quick) return h;   // quick actions are the heuristic's call; rollouts choose the main action
+    const acts = E.legalActions(f, u).filter(a => !a.quick), c = context(f, u);
     const cand = acts.map(a => [a, score(f, u, a, c)]).sort((a, b) => b[1] - a[1]).slice(0, N).map(x => x[0]);
     if (cand.length === 1) return cand[0];
     const play = a => { const out = []; for (let k = 0; k < K; k++) {
