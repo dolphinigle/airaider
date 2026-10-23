@@ -39,8 +39,8 @@ export function deal(seed, arm = 'E') {
   // every draw happens in every arm (same seeds → same quest); the arm only decides what the writer is shown
   const route = SHAPES[size].map((t, i) => {
     const n = i + 1;
-    if (t === 'fight' || t === 'room') { const count = t === 'room' ? 4 : size === 1 ? 1 : 3, foes = group(count); const type = t === 'room' ? 'big fight' : 'fight'; return arm === 'A' ? { node: n, type, count } : { node: n, type, foes }; }
-    if (t === 'boss') { const foes = `${f.boss}, with ${group(2)}`; return arm === 'A' ? { node: n, type: 'boss fight', boss: f.boss, count: 2 } : { node: n, type: 'boss fight', foes }; }
+    if (t === 'fight' || t === 'room') { const count = t === 'room' ? 4 : size === 1 ? 1 : 3; group(count); const foes = `${count} ${famName}`; /* family + count only (designer): the fight screen shows exactly who, and D-0120 renames foes per quest */ const type = t === 'room' ? 'big fight' : 'fight'; return arm === 'A' ? { node: n, type, count } : { node: n, type, foes }; }
+    if (t === 'boss') { group(2); const foes = `${f.boss}, with 2 ${famName}`; return arm === 'A' ? { node: n, type: 'boss fight', boss: f.boss, count: 2 } : { node: n, type: 'boss fight', foes }; }
     const skill = pick(SKILLS), opts = [skill, ...[0, 1].map(() => pick(SKILLS))].filter((x, k, a) => a.indexOf(x) === k), keyword = pick(KW.THINGS), ifPass = pick(PASS), ifFail = pick(FAIL);
     const base = { node: n, type: 'check', ifPass, ifFail,  // keywords are quest-wide only (designer): a per-node word pulled obstacles off-premise
       ...(t === 'hidden' ? { hiddenUntilReached: true } : {}) };
@@ -58,7 +58,7 @@ Return only JSON: {"title": "...", "emoji": "...", "hook": "...", "image": "..."
 Build the card from the place, the keywords and the foes you are given; the keywords seed what this quest is about. The game prints the level, stars, gold and route around your words.
 Examples from other quests:
 ${Object.entries(CARD_EX).filter(([k]) => k !== famName).slice(0, 2).map(([, v]) => v).join('\n')}`;
-  const cardUser = JSON.stringify({ place: quest.place, keywords: quest.keywords.join(', '), foes: `${famName}: ${f.foes.join(', ')}` });
+  const cardUser = JSON.stringify({ place: quest.place, keywords: quest.keywords.join(', '), foes: famName });
 
   const pickRule = {
     E: '',
@@ -73,7 +73,7 @@ For each node of the route write:
 For a check node also write:
 - "pass": one plain sentence of what the merc did when it worked, matching ifPass.
 - "fail": one plain sentence of what went wrong, matching ifFail.
-Each check's obstacle belongs to this quest's place and story. Write {merc} where the merc's name goes in pass and fail; the player picks who tries.${pickRule}
+A fight gives only the foe family and how many; the fight screen shows exactly who. Each check's obstacle belongs to this quest's place and story. Write {merc} where the merc's name goes in pass and fail; the player picks who tries.${pickRule}
 Also write "start" (the squad setting out, ending in "..."), "win" and "lose" (one plain sentence each: how the quest ended).
 Return only JSON: {"start": "...", "nodes": [${nodeShape}, ...], "win": "...", "lose": "..."}
 Example from another quest:

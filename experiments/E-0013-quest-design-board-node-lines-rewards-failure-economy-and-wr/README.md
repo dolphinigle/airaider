@@ -46,6 +46,9 @@ Claude showed three voices on one quest: A tavern posting (blunt prose), B arcad
 - Round 1 also showed C's position bias: 11 of 18 picks were the first option (shuffled in round 2).
 - **Tone gaps seen in every arm, for the designer's read:** lines run long and stack clauses ("A hulking Brute barrels through the gate, a Lookout cranes his neck and a Cutthroat slips from shadow!"); pass/fail lines restate the engine's effect ("making the next fight harder", "gains stress"); titles paste the keywords ("Wronged Fern Orchard", "Faded Peace Road"); some similes ("eyes like wet coins"). Engine bug: plural "Crossbowmans".
 
+- **Round 3, GPT-6 Luna (D-0124), fights as family + count only** (16 quests, arm E, `samples/b-luna-familyonly.txt`). Designer: "i dont think you want to specify the exact monsters like that or do you?" and, on the tone gaps, "its not too wordy" (no length cap). Fights now pass only "3 Undead" (the fight screen shows exactly who; D-0120 renames foes per quest, so exact names would clash). Luna reads plainer than gpt-5-mini and close to the approved sample; ~15k run-call tokens for 16 quests. Gaps: hook orders template (6/16 "Drive them out/off!"), `{merc}` leaked into 7 node lines, Streetwise in a chapel again. Planned fixes (engine side): a dealt goal kind per quest (clear, rescue, retrieve, hunt, destroy) for hook variety; `{merc}` scoped to pass/fail; place-weighted skills. Prices verified on OpenAI's pricing page: Luna $0.10/$0.50, gpt-5-mini $0.25/$2, Sol $2/$10.
+- **Designer, on order:** "shouldnt the monsters be decided after ai creatse the story?" Claude: the engine fixes family, budget and packs before; the story then names and flavors the foes (D-0120). Composition after the story hands the AI choices it collapses on (this lab) or breaks budgets with (E-0012 r5).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
