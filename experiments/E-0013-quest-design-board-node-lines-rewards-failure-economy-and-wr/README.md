@@ -29,6 +29,18 @@ What would change our minds: star budgets that leave quest odds flat across star
 Claude showed three voices on one quest: A tavern posting (blunt prose), B arcade callouts, C grim narrator one-liners. Designer: "your tone is incorrect by far"; "arcade callouts is closest"; "A and C are terrible". The target is E-0001 run 1 ("Suddenly a bear appears!", "Arrows from the treeline! An ambush!"); in-quest lines read like "A bear appears! (combat begins)" and "You need to cross a broken bridge! <engineering check>", and images carry the rest. Claude's reading: one plain line per moment saying what is there or what happened; exclamations fine; no metaphor, mood words or wordplay (B's "swallows half the chapel" was too cute); the engine prints the tag. Rounds after that: designer "you used ! too much?" (then: "!" only when something jumps out); "\"The priests wants them stoppped\" is worse than the erarlier, STop them! though. i think combination is good." Working rules (third sample, awaiting the read): card hook = the situation + a short order with "!" ("Make them stop!"); node lines get "!" only when something jumps out, else a plain sentence; results are plain sentences of what the merc did. **Designer: "yup those are excellent."** Then: "since we dont have images in v4, can you add icons or ascii images or somethign": Claude proposed emoji (engine icons per node type, check skill, family and effect; the AI picks one scene emoji per line; the image prompt is still written and stored), awaiting the read.
 
 
+
+### A: what a quest star does (`exp/a-stars.md`, `exp/a-stars.mjs`)
+
+E-0012 sim, decided default rules, heuristic player, 15% breather, n=1000 per cell, shapes S1 / S2 (FIGHT–CHECK–FIGHT), M3 (+ ??? + ROOM), L4 (+ FIGHT + ROOM + BOSS). Quest budget × m swept 0.7–4.
+- **One ladder: m = base(shape) × 1.1^(★−3).** Bases L4 0.90, M3 1.45, S2 1.85. Fresh-seed check against 97/92/85/75/62: L4 95/92/87/78/65, M3 98/94/87/75/62–67, S2 95/94/85/72/66. Level barely matters (Lv 10 L4 3–5 points under).
+- **The boss carries the risk:** L4 quest win ≈ boss win; boss-less quests only bite when each fight costs 27–47% of squad HP. The bases differ because of the boss, not squad size (L4 minus its boss ≈ M3).
+- **S1 (one merc, one foe) doesn't ladder**: odds jump when the one foe's role or star changes. Set its foe's star directly instead.
+- **Injuries track risk:** downs per merc 0.05 at 97% win → 0.45 at 62%; stress at the end 10 → 35 per merc (L4).
+- **Foe stars show up at 4–5★:** quest 1–3★ reads as more or bigger foes, 4–5★ as starred, modded ones.
+- **Retreat rule** (retreat if anyone is down or mean HP < 35%) turns a quarter to a third of wipes into retreats, −2 to −6 win points.
+- **1–2 levels under** costs 5–23 and 18–56 points; the rollout player gains +10 (3★) to +20 (5★) on boss quests, so skill matters most there.
+
 ### B: who picks the route's content (designer: "engine pick things first then ai tell story" or AI picks, or a combination)
 
 `exp/b-writer/`: `deal.mjs` (inputs + prompts per arm), `run.mjs` (gpt-5-mini, the v3 game model, reasoning low, JSON mode; ~70k tokens a run), `render.mjs` (player view). Card call once per quest, then one run call per arm on the same card. Arms: **E** engine picks check skills and foes, the AI writes; **A** the AI picks each check's skill (from all 24 checkable skills) and each fight's foes (engine count), then writes; **C** the engine offers 3 shuffled skills per check, the AI picks one. Variety seeds: v3's single-word atom pools (`keywords-v3.json`, from v3-final `src/ai/keywords.ts`: 1 quality + 1 thing/person/occasion per quest; v3's bond/tie axes left out as story-ish).
