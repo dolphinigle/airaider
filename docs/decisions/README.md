@@ -127,7 +127,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0118](D-0118-foe-kits-are-dealt-to-the-slot-with-one-main-attack-deciding.md) | Foe kits are dealt to the slot with one main attack; deciding synergy is passive sustain in small packs | accepted | claude | 2026-10-24 |
 | [D-0119](D-0119-encounters-a-fixed-core-roster-per-family-the-engine-builds-.md) | "Encounters: a fixed core roster per family, the engine builds every pack, pack size varies by context" | superseded → D-0171 | claude | 2026-10-24 |
 | [D-0120](D-0120-the-engine-owns-every-foe-number-the-ai-picks-flavors-from-e.md) | The engine owns every foe number; the AI picks flavors from equal-price menus and names the foe | accepted | claude | 2026-10-24 |
-| [D-0121](D-0121-merc-combat-tweaks-support-rides-the-merc-s-own-attack-heals.md) | "Merc combat tweaks: support rides the merc's own attack, heals x0.8 with no cooldown, a 15% breather between fights" | accepted | claude | 2026-10-24 |
+| [D-0121](D-0121-merc-combat-tweaks-support-rides-the-merc-s-own-attack-heals.md) | "Merc combat tweaks: support rides the merc's own attack, heals x0.8 with no cooldown, a 15% breather between fights" | superseded → D-0172 | claude | 2026-10-24 |
 | [D-0122](D-0122-quest-board-three-quests-a-week-with-level-stars-and-expiry-.md) | "Quest board: three quests a week with level, stars and expiry; reserve one; losing injures; mercs quest, rest or heal each week" | accepted | designer | 2026-10-24 |
 | [D-0123](D-0123-quest-text-arcade-callouts-in-the-run-1-voice-emoji-as-the-v.md) | "Quest text: arcade callouts in the run-1 voice, emoji as the v4 images" | accepted | designer | 2026-10-24 |
 | [D-0124](D-0124-v4-game-ai-model-gpt-6-luna-for-every-call.md) | "v4 game AI model: GPT-6 Luna for every call" | accepted | designer | 2026-10-24 |
@@ -171,11 +171,12 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | superseded → D-0163 | claude | 2026-10-24 |
 | [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted | designer | 2026-10-24 |
 | [D-0164](D-0164-death-s-door-gives-an-injury-the-third-injury-kills-retreat-.md) | "Death's Door gives an injury; the third injury kills; retreat is the way to prevent it" | superseded → D-0165 | designer | 2026-10-24 |
-| [D-0165](D-0165-death-s-door-restated-every-hit-on-it-is-another-injury-a-hi.md) | "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts" | accepted | designer | 2026-10-24 |
+| [D-0165](D-0165-death-s-door-restated-every-hit-on-it-is-another-injury-a-hi.md) | "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts" | superseded → D-0172 | designer | 2026-10-24 |
 | [D-0166](D-0166-retreat-always-succeeds-no-automatic-retreat.md) | "Retreat always succeeds; no automatic retreat" | accepted | designer | 2026-10-24 |
 | [D-0167](D-0167-one-starter-is-a-guaranteed-4-star-standing-in-for-the-playe.md) | "One starter is a guaranteed 4★, standing in for the player avatar" | accepted | designer | 2026-10-24 |
 | [D-0168](D-0168-body-traits-are-rare-most-mercs-have-none-two-is-very-rare.md) | "Body traits are rare: most mercs have none, two is very rare" | accepted | designer | 2026-10-24 |
 | [D-0169](D-0169-damage-and-healing-are-whole-numbers-rounded-up.md) | "Damage and healing are whole numbers, rounded up" | accepted | designer | 2026-10-24 |
 | [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | accepted | designer | 2026-10-24 |
 | [D-0171](D-0171-corpses-a-fallen-foe-leaves-a-corpse-with-50-hp-that-holds-i.md) | "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank" | accepted | designer | 2026-10-24 |
+| [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

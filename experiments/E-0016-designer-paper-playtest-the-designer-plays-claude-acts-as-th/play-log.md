@@ -44,3 +44,6 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Yuki Triage → Ulfar 3 (16). Lookout Spot! → Ulfar Marked (resist missed). Shieldman spends its turn swapping past the corpse to rank 1.
 - R2 speed: Lookout 5, Takeshi 3 (DEX 10), Ulfar 3, Shieldman 3, Yuki 1. Lookout Sling → Ulfar 6 (10). Shown: Shield Bash → Ulfar ≈ 7.
 - Kit gap (Claude): foe kits were shown by target only; "from" ranks and the Marker's attack were fixed on first use. The engine must show full kits up front.
+- Designer: "the 15% hp recovery after each fight should be deleted" → **D-0172** (supersedes D-0121, D-0165; Death's Door persists after a fight until healed, Claude's working call to confirm). Applied from now (fight 1's breather stands: Ulfar would be at 5, not 10).
+- Designer asked: "first few quests with only 3 mercs should probably only have two fight nodes right?" Short already has 2; Claude proposes 3-merc squads get Short only, Medium from squads of 4 (asked).
+- Takeshi (Emboldened) Bleeding Thrust → Lookout 5/13 heads, 6 (3 left); Bleed missed (0 of 4 now).

@@ -1,11 +1,11 @@
 ---
 id: D-0165
 title: "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0164]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0172            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015]
 sources: []
 ---

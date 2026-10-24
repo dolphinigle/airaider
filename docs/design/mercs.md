@@ -135,7 +135,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - A merc **equips four** abilities.
 - An ability is a fixed base plus modifiers, named by the AI (D-0025, proposed). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses **proc at the start of the affected unit's turn**, Darkest Dungeon style: a DoT ticks and the duration counts down then (D-0170); the buff/debuff system is revisited after the v4 build. Brainstorm: E-0007 `brainstorm.md`.
-- **Support rides the merc's own attack** (D-0121): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
+- **Support rides the merc's own attack** (D-0121 → D-0172): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
 - **Passives are traits** (D-0039, D-0145, D-0146, D-0148): see §Traits.
 

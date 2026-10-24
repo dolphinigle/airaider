@@ -116,6 +116,6 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - When the premise names an element, every damage slot's menu offers it.
 - A name uses a damage-type, status or area word only when the ability has that effect.
 
-## Between fights (D-0121)
+## Between fights (D-0172)
 
-- After each fight, every merc recovers 15% of max HP. Quest design tunes this together with the fight count and stress.
+- No HP comes back between fights; HP carries from node to node and only heals restore it. Quest design tunes fight count, foe damage and healing together.
