@@ -61,4 +61,4 @@ Sample (designer-approved):
 
 ## Fights in brief
 
-Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041 proposed). Foes: design/enemies.md.
+Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041). Foes: design/enemies.md.

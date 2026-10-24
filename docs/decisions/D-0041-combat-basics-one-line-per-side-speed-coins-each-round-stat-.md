@@ -1,7 +1,7 @@
 ---
 id: D-0041
 title: Combat basics: one line per side, speed coins each round, stat plus skill coins times base
-status: proposed
+status: accepted
 date: 2026-10-22
 decided-by: designer
 supersedes: []
@@ -49,3 +49,16 @@ The designer's words: "keep it simple and have it like in final fantasy, aka eve
   - Melee foes reach only the front, so tanks go front without needing a taunt.
   - A merc with no ability usable from its rank steps toward a rank where one is.
   - Later: knockback and pull as modifiers and foe twists.
+
+## Accepted 2026-10-24
+
+The designer: "shield last until used up yes. the rest pls decide yourself and you can change/adjust as you playtest."
+
+- **Shield lasts until used up** (designer), within D-0115's 15% cap.
+- Settled since: 4 ranks per side (D-0119); speed coins = DEX for now (D-0096), so the DEX + Athletics proposal is dropped.
+- **Claude's calls, adjustable in playtest** (decided-by: claude for these):
+  - **A debuff lands** when its skill flip reaches the ability's heads threshold; the target's debuff resistance (capped at 75%, D-0135) can then cancel it.
+  - **Each foe has a fixed targeting rule** from its role (front, lowest HP, random, the healer).
+  - **Each ability states the ranks it is used from and the ranks it reaches.** Melee reaches only the front, so tanks stand in front without a taunt.
+  - **A merc with nothing usable from its rank steps toward a rank where it has something.**
+  - **Round cap: 20 rounds**, then the squad retreats (D-0131 retreat rules).
