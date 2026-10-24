@@ -204,4 +204,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0195](D-0195-stacks-never-merge-each-application-is-its-own-instance-with.md) | "Stacks never merge: each application is its own instance with its own potency and count (DD2, not Limbus)" | accepted | designer | 2026-10-24 |
 | [D-0196](D-0196-a-damage-over-time-tick-on-death-s-door-is-a-hit-one-more-in.md) | "A damage-over-time tick on Death's Door is a hit: one more injury, all ailments ticking once together" | accepted | designer | 2026-10-24 |
 | [D-0197](D-0197-gear-mods-that-touch-statuses-restated-in-the-new-status-voc.md) | "Gear mods that touch statuses, restated in the new status vocabulary" | accepted | claude | 2026-10-24 |
+| [D-0198](D-0198-the-brainstorm-phase-closes-v4-tests-whether-the-game-is-fun.md) | "The brainstorm phase closes: v4 tests whether the game is fun; rulings from here on are logged as v4-phase" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
