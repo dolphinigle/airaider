@@ -144,5 +144,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0135](D-0135-equipment-kits-locker-forge-hone-and-the-first-mod-effects.md) | "Equipment: kits, locker, forge, hone, and the first mod effects" | superseded → D-0136 | designer | 2026-10-24 |
 | [D-0136](D-0136-equipment-restated-engine-rolled-mods-and-the-closed-v4-mod-.md) | "Equipment restated: engine-rolled mods and the closed v4 mod pool" | superseded → D-0138 | designer | 2026-10-24 |
 | [D-0137](D-0137-hone-raises-the-kit-s-level-odds-set-by-the-kit-s-star.md) | "Hone raises the kit's level; odds set by the kit's star" | accepted | designer | 2026-10-24 |
-| [D-0138](D-0138-equipment-restated-the-mod-pool-grouped-into-21-material-con.md) | "Equipment restated: the mod pool grouped into 21 material concepts" | accepted | designer | 2026-10-24 |
+| [D-0138](D-0138-equipment-restated-the-mod-pool-grouped-into-21-material-con.md) | "Equipment restated: the mod pool grouped into 21 material concepts" | superseded → D-0139 | designer | 2026-10-24 |
+| [D-0139](D-0139-material-concepts-raise-a-mod-s-odds-never-guarantee-it-weig.md) | "Material concepts raise a mod's odds, never guarantee it: weighted roll" | accepted | claude | 2026-10-24 |
 <!-- index:end -->
