@@ -6,10 +6,12 @@
 
 **Starters, take 5** (seed 791857370: Ulfar Unarmed/Leadership, Hask W&S/Executioner, Mirri Polearm/Doctor) void: "reroll, dislike these".
 
-**Starters, take 6** (`dice.mjs starters 956417258 wolfkin:4`):
-- **Ulfar**, wolfkin ♂ **4★** Noble · STR 7 DEX 12 INT 9 CHA 8 CON 6 LUK 10 · talents CHA, DEX · HP 18 · Weapon and Shield 4★ (Taunting Strike: 60% + Taunting 1 round, ranks 1–2 → foe 1–2; ◆ Guarding) · Warfare 5★ (Fall Back!: an ally at rank 1–2 steps back 1 and gains a 50% shield, ranks 1–3) · Streetwise, Athletics · 💪 Strong, 🐁 Short, 🩹 Scarred, 🍃 Fickle, 💥 Reckless
-- **Torvald**, dragonkin ♂ 2★ Farmer · STR 8 DEX 8 INT 11 CHA 11 CON 9 LUK 9 · HP 27 → 24 (Frail) · Single Weapon 2½★ (Adapting Strike: 80%, ranks 1–3 → foe 1–2; rank 1 +40% shield · rank 2 100% · rank 3 steps forward) · Retaliation 2★ (Strike and Riposte: 80% + Riposte 1 charge, ranks 1–2 → foe 1–2) · Intimidation, Smithing · 💪 Strong, 🍂 Frail, 💋 Lustful, ⏳ Patient
-- **Sabra**, wolfkin ♀ 2★ Hunter · STR 11 DEX 13 INT 13 CHA 10 CON 11 LUK 10 · HP 33 → 30 (Frail) · Dark 2★ (Shadow Bolt: 90% Chaos, ranks 2–4 → foe 1–3, minimal stress) · Doctor 2½★ (Mending Circle: 30% heal each, all allies, ranks 2–4, cd 3; ◆ Regenerating) · Athletics, Engineering · 🦴 Weak, 🍂 Frail, 🐁 Short, 💋 Lustful, 🐂 Stubborn
+**Starters, take 6** (seed 956417258: Ulfar HP 18 W&S/Warfare, Torvald, Sabra) void: "reroll until the 4* wolfkin rolls a two handed."
+
+**Starters, take 7** (`dice.mjs starters 123158153 wolfkin:4`, the 2nd seed tried whose Ulfar rolled Two-handed; nothing else filtered):
+- **Ulfar**, wolfkin ♂ **4★** Mercenary · STR 7 DEX 9 INT 10 CHA 7 CON 9 LUK 10 · talents STR, CHA · HP 27 · Two-handed 3½★ (Cleave: 60% each on foe 1 and 2, ranks 1–2; ◆ Bleeding) · Doctor 4½★ (Poison Cut: 40% + Poison, ranks 2–3 → foe 1–2; ◆ Lucky) · Athletics, Lore · 🤫 Quiet, 👑 Proud
+- **Brokk**, wolfkin ♂ 1★ Thug · STR 8 DEX 8 INT 9 CHA 12 CON 12 LUK 9 · talents CON++ · HP 36 → 40 (Tough) · Weapon and Shield 1★ (Strike: 90%, ranks 1–2 → foe 1–2) · Performance 1½★ (Haste Song: Haste on any ally, ranks 3–4 only) · Survival, Intimidation · 🪨 Tough, 🍖 Fat, 🕊 Chaste, 🙏 Humble, 😈 Cruel
+- **Amara**, human (southern) ♀ 1★ Doctor · STR 8 DEX 8 INT 9 CHA 12 CON 8 LUK 13 · talents STR, CHA · HP 24 → 22 (Frail) · Holy 1½★ (Smite: 60% any foe, any rank) · Doctor 1★ (Triage: heal 40% ×0.8, up to 100% more the more HP lost, ranks 2–4, no cd) · Streetwise, Survival · 🍂 Frail, ✝ Zealous, 👑 Proud
 
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 
