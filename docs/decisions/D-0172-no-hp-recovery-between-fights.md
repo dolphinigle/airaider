@@ -1,11 +1,11 @@
 ---
 id: D-0172
 title: "No HP recovery between fights"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0121, D-0165]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0173            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0016]
 sources: []
 ---

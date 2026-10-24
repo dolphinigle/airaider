@@ -178,5 +178,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0169](D-0169-damage-and-healing-are-whole-numbers-rounded-up.md) | "Damage and healing are whole numbers, rounded up" | accepted | designer | 2026-10-24 |
 | [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | accepted | designer | 2026-10-24 |
 | [D-0171](D-0171-corpses-a-fallen-foe-leaves-a-corpse-with-50-hp-that-holds-i.md) | "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank" | accepted | designer | 2026-10-24 |
-| [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | accepted | designer | 2026-10-24 |
+| [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | superseded → D-0173 | designer | 2026-10-24 |
+| [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

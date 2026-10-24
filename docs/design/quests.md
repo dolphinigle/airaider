@@ -8,7 +8,7 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 - **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131, D-0163).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
 - **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
-- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0165 → D-0172, D-0163). No tutorial in the prototype (D-0165).
+- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0165 → D-0173, D-0163). No tutorial in the prototype (D-0165).
 
 ## The quest line (D-0057, D-0059, D-0131)
 
@@ -17,11 +17,11 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 - **Medium:** `FIGHT – CHECK – FIGHT – ??? – ROOM`
 - **Long:** `FIGHT – CHECK – FIGHT – ??? – FIGHT – ROOM – BOSS`
 
-Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars make the longer one likelier.
+Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); level and stars make the longer one likelier.
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0171, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
-- **Between nodes:** no HP comes back; only heals restore it (D-0172). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0172).
+- **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
 - **Every merc starts a quest at full HP;** injuries and stress carry (D-0163). 
 
 ## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0165 → D-0172)
@@ -30,7 +30,7 @@ Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars 
 - **Retreat always succeeds** and is never automatic: retreating in time is the player's job (D-0166).
 - **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no new injuries**, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0163).
 - **Wipe** (the whole squad dead): 20% of the gold found so far.
-- **Death's Door** (D-0165 → D-0172, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0, also after the fight (working, D-0172). **Every hit taken on Death's Door is another injury. Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good.** No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
+- **Death's Door** (D-0165 → D-0173, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0, also after the fight (working, D-0173). **Every hit taken on Death's Door is another injury. Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good.** No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
 - **Losing is painful** (designer): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
 
 **Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
