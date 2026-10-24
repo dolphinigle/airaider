@@ -1,11 +1,11 @@
 ---
 id: D-0042
 title: "Stress: a Darkest Dungeon style bar that carries across quests"
-status: accepted
+status: superseded
 date: 2026-10-22
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0150
 evidence: [E-0005]
 sources: []
 ---

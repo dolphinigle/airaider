@@ -48,7 +48,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0039](D-0039-traits-cover-gender-race-personality-and-body.md) | Traits cover gender, race, personality and body | accepted | designer | 2026-10-21 |
 | [D-0040](D-0040-trait-passives-never-overlap-with-stats-or-skills.md) | Trait passives never overlap with stats or skills | accepted → D-0110 | designer | 2026-10-21 |
 | [D-0041](D-0041-combat-basics-one-line-per-side-speed-coins-each-round-stat-.md) | Combat basics: one line per side, speed coins each round, stat plus skill coins times base | proposed | designer | 2026-10-22 |
-| [D-0042](D-0042-stress-a-darkest-dungeon-style-bar-that-carries-across-quest.md) | "Stress: a Darkest Dungeon style bar that carries across quests" | accepted | designer | 2026-10-22 |
+| [D-0042](D-0042-stress-a-darkest-dungeon-style-bar-that-carries-across-quest.md) | "Stress: a Darkest Dungeon style bar that carries across quests" | superseded → D-0150 | designer | 2026-10-22 |
 | [D-0043](D-0043-fight-sprites-one-ai-painted-image-per-pose-as-in-darkest-du.md) | "Fight sprites: one AI-painted image per pose, as in Darkest Dungeon" | proposed | designer | 2026-10-22 |
 | [D-0044](D-0044-six-stats-per-folds-into-dex-wil-takes-willpower-from-con.md) | "Six stats: PER folds into DEX, WIL takes willpower from CON" | superseded → D-0079 | designer | 2026-10-22 |
 | [D-0045](D-0045-unarmed-is-its-own-core-skill-no-medium-weapons-weapon-tags-.md) | Unarmed is its own core skill, no medium weapons, weapon tags filter base abilities | superseded → D-0063 | designer | 2026-10-22 |
@@ -156,4 +156,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0147](D-0147-trait-stars-are-rarity-background-trait-with-39-backgrounds-.md) | "Trait stars are rarity; background trait with 39 backgrounds in five stars" | superseded → D-0148 | designer | 2026-10-24 |
 | [D-0148](D-0148-trait-stars-restated-personality-all-2-stars-1-star-for-draw.md) | "Trait stars restated: personality all 2 stars, 1 star for drawbacks; 25 backgrounds, x1.5 leans" | accepted | designer | 2026-10-24 |
 | [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted | designer | 2026-10-24 |
+| [D-0150](D-0150-stress-at-100-stress-hits-hp-the-merc-runs-on-its-own-and-ma.md) | "Stress at 100: stress hits HP, the merc runs on its own and may freeze, and refuses quests" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

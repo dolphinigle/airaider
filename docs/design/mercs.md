@@ -186,23 +186,16 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 - **Description:** one clipped arcade line: who they were, one thing that happened, where they stand now. "Ex-sailor. Survived a shipwreck. Now hates boats."
 - **Image line:** engine facts (race, people, gender, body, marks, background clothing, weapon) plus AI details (hair, a keepsake, wear). Stored for later image generation; v4 shows emoji.
 
-## Stress (D-0042)
+## Stress (D-0150)
 
 - Each merc has **stress from 0 to 100**, and it carries across quests.
-- **It rises** from:
-  - foe stress attacks;
-  - an ally dropping;
-  - heavy hits;
-  - failed skill checks;
-  - long quests.
-- **At 100** the merc flips a check:
-  - on a pass, **Resolve**, a strong buff for the rest of the fight;
-  - on a fail, a **Breakdown**: they act outside their tactics for the rest of the fight.
-- **It falls** with:
-  - rest in base buildings;
-  - Leadership and Performance abilities;
-  - personality traits, which set how fast it builds.
-- **No quirks.** **No stat touches stress** (D-0079: "stress is stress"). Open: what decides Resolve vs Breakdown at 100; whether stress matters outside fights.
+- **It rises** from foe stress attacks, an ally dropping, heavy hits, failed skill checks and long quests.
+- **At 100** (no check, no Resolve):
+  - **further stress hits HP:** each stress hit takes that many percent of max HP (+15 stress → 15% of max HP);
+  - **out of control:** the merc makes their own 0-cooldown attack on a foe the engine picks, with a **chance to freeze** and do nothing (working 25%);
+  - **refuses quests** until rest or the Tavern brings stress below 100; relief below 100 mid-fight gives control back.
+- **It falls** with rest in base buildings, the Tavern, Leadership and Performance abilities; personality traits change how fast it builds or falls (D-0146).
+- **No quirks.** **No stat touches stress** (D-0079: "stress is stress").
 
 ## Upgrade items (D-0029)
 
