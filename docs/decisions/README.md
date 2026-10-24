@@ -121,7 +121,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0112](D-0112-starting-attributes-roll-each-stat-on-its-own-like-battle-br.md) | Starting attributes roll each stat on its own, like Battle Brothers | superseded → D-0113 | designer | 2026-10-23 |
 | [D-0113](D-0113-starting-attributes-roll-5-to-15-on-a-bell-curve.md) | Starting attributes roll 5 to 15 on a bell curve | accepted | designer | 2026-10-23 |
 | [D-0114](D-0114-every-recruit-starts-with-a-weapon-or-magic-skill-the-ai-pic.md) | Every recruit starts with a weapon or magic skill; the AI picks skills from engine deals with no talent lean | accepted | designer | 2026-10-23 |
-| [D-0115](D-0115-foe-math-follows-darkest-dungeon-flat-foe-hits-foe-hp-grows-.md) | "Foe math follows Darkest Dungeon: flat foe hits, foe HP grows with level, heals and shields capped" | accepted | claude | 2026-10-24 |
+| [D-0115](D-0115-foe-math-follows-darkest-dungeon-flat-foe-hits-foe-hp-grows-.md) | "Foe math follows Darkest Dungeon: flat foe hits, foe HP grows with level, heals and shields capped" | superseded → D-0178 | claude | 2026-10-24 |
 | [D-0116](D-0116-foe-stars-and-mods-are-paid-from-the-threat-budget-elites-ar.md) | Foe stars and mods are paid from the threat budget; elites are opt-in | accepted | claude | 2026-10-24 |
 | [D-0117](D-0117-a-boss-is-a-frame-plus-one-rule-a-rule-earns-its-slot-with-a.md) | A boss is a frame plus one rule; a rule earns its slot with an answer that beats default play | accepted | claude | 2026-10-24 |
 | [D-0118](D-0118-foe-kits-are-dealt-to-the-slot-with-one-main-attack-deciding.md) | Foe kits are dealt to the slot with one main attack; deciding synergy is passive sustain in small packs | accepted | claude | 2026-10-24 |
@@ -184,4 +184,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | accepted | designer | 2026-10-24 |
 | [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted | designer | 2026-10-24 |
 | [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | accepted | designer | 2026-10-24 |
+| [D-0178](D-0178-stacks-always-land-with-coin-rolled-potency-and-fixed-count-.md) | "Stacks always land with coin-rolled potency and fixed count; tokens land on a pure % against resistance" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

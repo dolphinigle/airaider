@@ -6,7 +6,7 @@ What a merc is made of (stats, skills, talents, level) and how they grow.
 
 **Percent effects use Path of Exile wording (D-0082):** *increased/reduced* add together into one multiplier; each *more/less* multiplies on its own. Final = base × (1 + Σ increased − Σ reduced) × Π(1 ± more/less).
 
-Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); statuses land on a separate skill flip. Foes scale by HP.
+Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); a status with potency always lands and its potency comes from the flip; one without lands on a pure % (D-0115 → D-0178). Foes scale by HP.
 
 Each stat also has a small **passive**, counted from **10 = no effect**: above helps, below hurts (D-0081):
 
@@ -134,7 +134,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **Some battle-skill level ups give a new ability** from that skill, not every one (D-0069) at **skill levels 1, 2, 4, 7 and 10** (D-0175), so the first level up after the first quest fills all four slots (designer), with modifiers by the skill's star. A merc level up gives attributes only. The engine deals the AI a few random bases from that skill that fit their weapon; the AI picks one that fits the merc's theme and renames it. **Never the same base twice.**
 - A merc **equips four** abilities.
 - An ability is a fixed base plus modifiers, named by the AI (D-0025, proposed). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
-- **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses **proc at the start of the affected unit's turn**, Darkest Dungeon style (D-0170). **Two kinds (D-0177):** tokens (DD2) change one event and are gone once used, opposites cancel 1 for 1; stacks (Limbus) repeat as potency × count. **Shields are not statuses:** a layer of HP above HP. Lists, landing and resistance: E-0017 (in progress).
+- **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses **proc at the start of the affected unit's turn**, Darkest Dungeon style (D-0170). **Two kinds (D-0177):** tokens (DD2) change one event and are gone once used, opposites cancel 1 for 1; stacks (Limbus) repeat as potency × count. **Shields are not statuses:** a layer of HP above HP. **Landing (D-0178):** a stack always lands, the ability's flip sets its potency, the count is fixed, and resistance cuts the potency; a token lands on the ability's chance minus resistance, shown before the pick. Lists and resistance groups: E-0017 (in progress).
 - **Support rides the merc's own attack** (D-0121 → D-0173): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
 - **Passives are traits** (D-0039, D-0145, D-0146, D-0148): see §Traits.
