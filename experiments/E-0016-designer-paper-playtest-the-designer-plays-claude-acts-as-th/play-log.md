@@ -27,3 +27,6 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 
 **Week 1 pick:** Toll Bridge ("im scared so lets pick Toll Bridge"). Ranks (Claude's default, open to change): Ulfar [1], Takeshi [2], Yuki [3]. Reserve: asked.
 - Fight 1 (hallway): Bridge Thug (Bruiser 22, Club 100% → merc 1–2) · Cutthroat (Skirmisher 8, Shiv 80% + Bleed) · Crossbowman (Striker 9, Bolt 100% any). R1 speed (`dice.mjs flip 1001`): Ulfar 6, Cutthroat 6, Thug 4, Crossbowman 4, Takeshi 3, Yuki 2.
+- R1: Ulfar Headsplitter → Thug 10/13 heads, 12.3 (Thug 9.7). Cutthroat Shiv → Ulfar 5.2 + Bleed (Stubborn resist missed). Thug Club → Ulfar 6.6. Crossbowman Bolt → Ulfar 6.6 (target rolled 1 of 3). Ulfar 14.6/33: all three foes rolled him. Takeshi Bleeding Thrust → Cutthroat 7/13 heads, 6.4 (1.6 left); Bleed missed its 1-coin status flip.
+- Designer: "do not have a 'mid fight' ai calls like that, too much work for now" (Claude had written a bandit bark mid-fight; D-0023 already says AI lines only before and after). Fights show numbers only from here.
+- Designer asked: "damage is coin rolls right?" Yes: heads × power × bonuses; foes fixed.
