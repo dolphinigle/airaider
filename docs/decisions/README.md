@@ -170,5 +170,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0161](D-0161-no-tutorial-in-the-v4-prototype-every-quest-takes-at-least-3.md) | "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start" | superseded → D-0164 | designer | 2026-10-24 |
 | [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | superseded → D-0163 | claude | 2026-10-24 |
 | [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted | designer | 2026-10-24 |
-| [D-0164](D-0164-death-s-door-gives-an-injury-the-third-injury-kills-retreat-.md) | "Death's Door gives an injury; the third injury kills; retreat is the way to prevent it" | accepted | designer | 2026-10-24 |
+| [D-0164](D-0164-death-s-door-gives-an-injury-the-third-injury-kills-retreat-.md) | "Death's Door gives an injury; the third injury kills; retreat is the way to prevent it" | superseded → D-0165 | designer | 2026-10-24 |
+| [D-0165](D-0165-death-s-door-restated-every-hit-on-it-is-another-injury-a-hi.md) | "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
