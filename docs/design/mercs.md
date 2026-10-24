@@ -137,20 +137,43 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses are named only for now; how they are applied is open. Brainstorm: E-0007 `brainstorm.md`.
 - **Support rides the merc's own attack** (D-0121): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
-- **Passives are traits** (D-0036, D-0039, D-0145): see §Traits.
+- **Passives are traits** (D-0039, D-0145, D-0146): see §Traits.
 
-## Traits (D-0145)
+## Traits (D-0145, D-0146)
 
 - **Kinds:** gender (flavor only, D-0110), race, body, personality, injuries (D-0131). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
 - **The engine rolls every trait** in v4; the AI writes around them (to be revisited so traits fit how the merc was found).
 - **A passive never touches stat or skill coins, except race's +1 / −1** (D-0040, D-0110). **Race is that shift only**, no passive.
-- **Body: four axes**, each one end or neither; body traits are visible:
-  - Strong / Weak: increased / reduced damage
-  - Tough / Frail: increased / reduced max HP
-  - Tall / Short: increased damage, fewer speed coins / more speed coins, reduced damage
-  - Fat / Skinny: increased healing received, fewer speed coins / more speed coins, reduced healing received
-- **Marks:** Sharp-eyed (crit chance), Scarred (no effect).
-- **Personality: ten opposite pairs**; never both ends: Brave / Craven, Calm / Wrathful, Humble / Proud, Patient / Reckless, Gregarious / Quiet, Kind / Cruel, Temperate / Greedy, Stubborn / Fickle, Chaste / Lustful, Zealous / Cynical. Effects: open.
+- **Stars (D-0068):** a trait's star scales its upside only. Race, gender, Weak, Frail and Scarred have no star.
+- Sizes are working numbers for the balance pass.
+
+**Body:** four axes, each 20% one end / 60% neither / 20% the other; the merc's star leans Strong and Tough, the top stat leans its matching end. Body traits are visible.
+
+| Axis | One end | Other end |
+|---|---|---|
+| Damage | 💪 Strong: 10% increased damage | 🦴 Weak: 10% reduced damage |
+| Max HP | 🪨 Tough: 10% increased max HP | 🍂 Frail: 10% reduced max HP |
+| Height | 🦒 Tall: 10% increased damage, −1 speed coin | 🐁 Short: +1 speed coin, 10% reduced damage |
+| Build | 🍖 Fat: 15% increased healing received, −1 speed coin | 🥢 Skinny: +1 speed coin, 15% reduced healing received |
+
+**Marks** (40%, one at most): 🦅 Sharp-eyed: 5% crit chance · 🩹 Scarred: no effect.
+
+**Personality:** 1–3 traits (1 at 25%, 2 at 50%, 3 at 25%) from ten opposite pairs, never both ends. Each end is a trade-off mirroring the other.
+
+| Pair | One end | Other end |
+|---|---|---|
+| Brave / Craven | 🦁 10% increased damage, 15% reduced healing received | 🐔 15% increased healing received, 10% reduced damage |
+| Calm / Wrathful | 🧘 20% increased damage at full HP, 10% reduced below half HP | 😡 up to 30% increased damage the more HP lost, 10% reduced at full HP |
+| Humble / Proud | 🙏 15% increased healing and shields given, 15% reduced received | 👑 15% increased healing and shields received, 15% reduced given |
+| Patient / Reckless | ⏳ +1 speed coin from round 3 on, −3 speed coins in round 1 | 💥 +3 speed coins in round 1, −1 speed coin from round 3 on |
+| Gregarious / Quiet | 🍻 25% more stress removed at the Tavern, 25% less when resting | 🤫 the reverse |
+| Kind / Cruel | 🤲 15% increased healing and shields, 10% reduced damage | 😈 10% increased damage, 15% reduced healing and shields |
+| Temperate / Greedy | 🍵 10% less stress taken, 10% reduced quest gold | 💰 10% increased quest gold, 10% more stress taken |
+| Stubborn / Fickle | 🐂 +15% debuff resistance, −1 speed coin | 🍃 +1 speed coin, −15% debuff resistance |
+| Chaste / Lustful | 🕊 10% increased XP, 3% reduced crit chance | 💋 5% crit chance, 10% reduced XP |
+| Zealous / Cynical | ✝ shield worth 10% of max HP at fight start, 3% reduced crit chance | 🤨 +1 dodge charge at fight start, 10% reduced healing and shields received |
+
+Known gap: Proud's and Cruel's downside (healing given) is free for mercs who never heal (balance pass).
 
 ## Stress (D-0042)
 
@@ -178,9 +201,9 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 
 ## The recruit's gacha (E-0011)
 
-Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), personality (a second 25%), body. Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
+Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), personality (1–3, D-0146), body (D-0145). Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
 
 ## Open
 
 - Numbers: starting stat spread per race, skill XP thresholds (merc XP curve: working, D-0102).
-- Traits (D-0145): personality effects, body sizes and roll odds, personality count (D-0036: one or two), background as a trait, the description and image lines.
+- Traits: background as a trait; the description and image lines.

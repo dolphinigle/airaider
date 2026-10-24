@@ -1,11 +1,11 @@
 ---
 id: D-0036
 title: Passives come from personality traits
-status: accepted
+status: superseded
 date: 2026-10-22
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0146
 evidence: []
 sources: []
 ---

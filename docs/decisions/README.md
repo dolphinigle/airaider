@@ -42,7 +42,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0033](D-0033-abilities-one-per-level-up-from-the-merc-s-skills-never-the-.md) | Abilities: one per level up from the merc's skills, never the same base twice, four equipped | superseded → D-0047 | designer | 2026-10-21 |
 | [D-0034](D-0034-tactic-parts-are-loot-no-gear-for-now.md) | Tactic parts are loot; no gear for now | accepted | designer | 2026-10-21 |
 | [D-0035](D-0035-mercs-start-with-two-skills-rarely-three-by-star-and-pick-a-.md) | Mercs start with two skills, rarely three by star, and pick a third of three at Lv 7 | superseded → D-0102 | designer | 2026-10-22 |
-| [D-0036](D-0036-passives-come-from-personality-traits.md) | Passives come from personality traits | accepted | designer | 2026-10-22 |
+| [D-0036](D-0036-passives-come-from-personality-traits.md) | Passives come from personality traits | superseded → D-0146 | designer | 2026-10-22 |
 | [D-0037](D-0037-a-star-up-item-sets-a-merc-to-a-fixed-star-so-5-stars-stay-v.md) | A star-up item sets a merc to a fixed star, so 5 stars stay valuable | accepted | designer | 2026-10-21 |
 | [D-0038](D-0038-race-gives-a-passive-too-a-trade-off-like-the-trait-passives.md) | Race gives a passive too, a trade-off like the trait passives | superseded → D-0145 | designer | 2026-10-21 |
 | [D-0039](D-0039-traits-cover-gender-race-personality-and-body.md) | Traits cover gender, race, personality and body | accepted | designer | 2026-10-21 |
@@ -152,4 +152,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0143](D-0143-material-trait-names-restated-lightweight-inflexible-fluffy.md) | "Material trait names restated: Lightweight, Inflexible, Fluffy" | accepted | designer | 2026-10-24 |
 | [D-0144](D-0144-material-trait-count-engine-rolls-1-3-independent-of-star.md) | "Material trait count: engine rolls 1-3, independent of star" | accepted | designer | 2026-10-24 |
 | [D-0145](D-0145-merc-traits-restated-kinds-race-is-a-stat-shift-only-body-ax.md) | "Merc traits restated: kinds, race is a stat shift only, body axes and marks, ten personality pairs" | accepted | designer | 2026-10-24 |
+| [D-0146](D-0146-trait-effects-ten-personality-pairs-1-3-personality-traits-b.md) | "Trait effects: ten personality pairs, 1-3 personality traits, body sizes" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
