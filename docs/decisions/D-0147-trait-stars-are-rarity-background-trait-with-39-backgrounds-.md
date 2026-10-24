@@ -1,11 +1,11 @@
 ---
 id: D-0147
 title: "Trait stars are rarity; background trait with 39 backgrounds in five stars"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0068, D-0146]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0148      # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []
 sources: []
 ---

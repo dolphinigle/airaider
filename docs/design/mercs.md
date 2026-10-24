@@ -121,7 +121,7 @@ Expected gain per level: a ++ stat +1.00 (others +0.5); two + stats about +0.875
 
 - **Every skill has a star**, 1★–5★ in half steps (talent), battle and check skills alike (D-0069). **The star sets the skill's XP gain** (how fast it levels). A battle skill's star also sets its abilities' modifier odds: 0–4 modifiers, more at higher stars (four on about 0.1% of a 5★ skill's abilities). Working odds: E-0004 `halfstar.mjs`, now per skill.
 - **A merc's star** (1★–5★, half steps, rolled at recruitment) makes their skills likelier to roll high stars. Higher stars get more common as the game goes on.
-- **Traits have stars too**, as rarity, not strength (D-0147; §Traits). Race and gender have none (D-0111).
+- **Traits have stars too**, as rarity, not strength (D-0148; §Traits). Race and gender have none (D-0111).
 
 ## Abilities (D-0031, D-0069)
 
@@ -137,26 +137,24 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses are named only for now; how they are applied is open. Brainstorm: E-0007 `brainstorm.md`.
 - **Support rides the merc's own attack** (D-0121): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
-- **Passives are traits** (D-0039, D-0145, D-0146): see §Traits.
+- **Passives are traits** (D-0039, D-0145, D-0146, D-0148): see §Traits.
 
-## Traits (D-0145, D-0147)
+## Traits (D-0145, D-0146, D-0148)
 
 - **Kinds:** gender (flavor only, D-0110), race, background, body, personality, injuries (D-0131). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
 - **The engine rolls every trait** in v4; the AI writes around them (to be revisited so traits fit how the merc was found).
 - **A passive never touches stat or skill coins, except race's +1 / −1** (D-0040, D-0110). **Race is that shift only**, no passive.
-- **A trait's star is its rarity** (D-0147): fixed, 1★–5★; the effect never scales. A draw lands on 1★ 50%, 2★ 30%, 3★ 13%, 4★ 5%, 5★ 2% (working), shifted toward rarer stars by the merc's star. Race and gender are starless (D-0111). Personality stars are flavor rarity only.
-  - Body: 1★ Weak, Frail · 2★ Tall, Short, Fat, Skinny · 3★ Strong, Tough. Marks: 1★ Scarred · 3★ Sharp-eyed.
-  - Personality: 1★ Brave/Craven, Calm/Wrathful, Kind/Cruel, Gregarious/Quiet, Stubborn/Fickle, Temperate/Greedy · 2★ Humble/Proud, Patient/Reckless, Chaste/Lustful · 3★ Zealous/Cynical.
+- **A trait's star is its rarity** (D-0148): fixed, 1★–5★, the effect never scales. **1★ is for drawbacks.** Race and gender are starless (D-0111). Rolls use 1★ 50%, 2★ 30%, 3★ 13%, 4★ 5%, 5★ 2% (working), renormalized over the stars a kind has, shifted toward rarer stars by the merc's star.
+- **Every lean is ×1.5:** background → skills and personality, race → background, top stat → body end.
 - Sizes are working numbers for the balance pass.
 
-**Background** (D-0147): one per merc, starred, no passive; the image's clothing and the description's anchor. It makes 3 skills likelier in the skill deal (D-0139 rule); a 3★ background lifts those skills' stars ½★, 4–5★ by 1★ (cap 5★). It leans personality; race leans background.
-- **1★:** Soldier (Polearm, Weapon and Shield, Warfare) · Pirate (Dual Wield, Carousing, Intimidation) · Laborer (Two-handed, Athletics, Survivor) · Woodsman (Two-handed, Survival, Shooting) · Thug (Unarmed, Intimidation, Dirty Fighting) · Sailor (Throwing, Athletics, Carousing) · Nomad (Shooting, Survival, Animal Companion) · Thief (Dual Wield, Stealth, Thievery) · Servant (Stealth, Cooking, Persuasion) · Bandit (Throwing, Dirty Fighting, Intimidation) · Clerk (Lore, Streetwise, Engineering) · Merchant (Persuasion, Streetwise, Leadership) · Farmer (Polearm, Animal Companion, Cooking) · Entertainer (Performance, Throwing, Persuasion) · Cook (Cooking, Carousing, Doctor) · Drifter (Dirty Fighting, Streetwise, Survival)
-- **2★:** Mercenary (Berserk, Executioner, Carousing) · Monk (Unarmed, Concentration, Survivor) · Hunter (Shooting, Survival, Animal Companion) · Informer (Stealth, Streetwise, Perception) · Artisan (Smithing, Engineering, Alchemy) · Sage (Lore, Persuasion, Leadership) · Priest (Holy Magic, Doctor, Leadership) · Apprentice (Fire, Frost or Lightning Magic, Concentration, Lore) · Artist (Performance, Persuasion, Perception)
-- **3★:** Adventurer (Athletics, Perception, Survival) · Smith (Two-handed, Smithing, Survivor) · Wildman (Unarmed, Berserk, Survival) · Engineer (Shooting, Engineering, Alchemy) · Scholar (Lore, Concentration, Alchemy) · Healer (Doctor, Holy Magic, Alchemy)
-- **4★:** Knight (Weapon and Shield, Defender, Leadership) · Noble (Single Weapon, Leadership, Persuasion) · Assassin (Stealth, Executioner, Alchemy) · Mystic (Dark Magic, Concentration, Lore)
-- **5★:** Royal (Single Weapon, Leadership, Persuasion) · Crime Lord (Dirty Fighting, Intimidation, Streetwise) · Demigod (Holy Magic, Leadership, Defender) · Mistwalker (Dark Magic, Stealth, Lore)
+**Background:** one per merc, starred, no passive; the image's clothing and the description's anchor. Its skills count ×1.5 in the skill deal (a Soldier gets Polearm 37% of the time instead of 27%); a 4★ background lifts their stars ½★, a 5★ 1★ (cap 5★). No skill needs a background.
+- **2★:** Soldier (Polearm, Weapon and Shield, Defender, Warfare) · Farmer (Polearm, Animal Companion, Athletics, Cooking) · Hunter (Shooting, Animal Companion, Survival, Perception) · Thief (Dual Wield, Stealth, Thievery, Streetwise) · Sailor (Single Weapon, Carousing, Athletics) · Laborer (Two-handed, Survivor, Athletics) · Thug (Unarmed, Dirty Fighting, Intimidation) · Bandit (Throwing, Dirty Fighting, Intimidation, Survival) · Merchant (Persuasion, Streetwise) · Entertainer (Performance, Throwing, Persuasion) · Cook (Carousing, Cooking)
+- **3★:** Mercenary (Two-handed, Executioner, Carousing) · Monk (Unarmed, Concentration, Survivor) · Priest (Holy Magic, Doctor, Lore) · Apprentice (Fire, Frost and Lightning Magic, Concentration) · Smith (Two-handed, Smithing) · Doctor (Doctor, Alchemy, Lore) · Scholar (Concentration, Alchemy, Lore) · Engineer (Shooting, Engineering) · Officer (Warfare, Leadership, Single Weapon)
+- **4★:** Knight (Weapon and Shield, Defender, Leadership) · Noble (Single Weapon, Leadership, Persuasion) · Assassin (Stealth, Executioner, Alchemy) · Witch (Dark Magic, Alchemy) · Wizard (Fire, Frost and Lightning Magic, Concentration, Lore)
+- **5★:** none yet.
 
-**Body:** four axes, each one end or neither, the end picked by star odds; the top stat leans its matching end. Body traits are visible.
+**Body** (1★ Weak, Frail · 2★ Tall, Short, Fat, Skinny · 3★ Strong, Tough): four axes, each one end or neither, the end picked by star odds; the top stat leans its matching end. Body traits are visible.
 
 | Axis | One end | Other end |
 |---|---|---|
@@ -165,9 +163,9 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 | Height | 🦒 Tall: 10% increased damage, −1 speed coin | 🐁 Short: +1 speed coin, 10% reduced damage |
 | Build | 🍖 Fat: 15% increased healing received, −1 speed coin | 🥢 Skinny: +1 speed coin, 15% reduced healing received |
 
-**Marks** (40%, one at most): 🦅 Sharp-eyed: 5% crit chance · 🩹 Scarred: no effect.
+**Marks** (40%, one at most): 🦅 Sharp-eyed (3★): 5% crit chance · 🩹 Scarred (1★): no effect.
 
-**Personality:** 1–3 traits (1 at 25%, 2 at 50%, 3 at 25%) from ten opposite pairs, never both ends. Each end is a trade-off mirroring the other.
+**Personality** (all 2★): 1–3 traits (1 at 25%, 2 at 50%, 3 at 25%) from ten opposite pairs, never both ends. Each end is a trade-off mirroring the other.
 
 | Pair | One end | Other end |
 |---|---|---|
@@ -210,7 +208,7 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 
 ## The recruit's gacha (E-0011)
 
-Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), personality (1–3, D-0146), body (D-0145). Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
+Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), background, personality (1–3), body (D-0145, D-0146, D-0148). Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
 
 ## Open
 
