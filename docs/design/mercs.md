@@ -58,7 +58,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Leadership** | your side: party auras, Resolve, focus-fire orders; rare, weak stress healing (D-0062); doesn't move allies (D-0101) | CHA |
 | **Performance** | songs, Haste, distraction; rare, weak stress healing | DEX + CHA |
 | **Animal Companion** | a fighting pet, like the Houndmaster (no rank of its own) | CHA |
-| **Dirty Fighting** | their side (was Villainy, D-0074): debuffs (blind, weaken), marks, yanking foes forward (D-0101) | STR + DEX (D-0098) |
+| **Dirty Fighting** | their side (was Villainy, D-0074): debuffs (Cursed, Weak), Marked, yanking foes forward (D-0101) | STR + DEX (D-0098) |
 | **Retaliation** | (was Counter, D-0098) counters, ripostes, punishing foes that hit you or a neighbor; archers shoot back | DEX + CON |
 | **Stealth** | hiding, ambush strikes | DEX |
 | **Doctor** | healing: single-target heals, Regen, cures, minor area heals; **some** abilities have limited uses (emergency kits, D-0062); Alchemy is the limited-use skill | INT |
@@ -69,7 +69,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Lightning Magic** | lightning damage, chains | INT |
 | **Holy Magic** | healing, blessing, warding off the dead; deals mostly Physical | CHA |
 | **Dark Magic** | curses, necromancy, pacts; deals Chaos; **its abilities cost stress** (D-0072) | CHA + CON |
-| **Carousing** | (D-0099) **doping** (designer): drink or take something for a big self-buff, then pay after (drink, war-mushrooms, stimulants, pain-killing herbs); **all its abilities are one-time uses** (bottles, per quest): liquid courage (no stress gain for a few turns), drunken sway (dodge charges), spit a burning spirit (Fire), share a flask, a hangover after (Claude's draft). Skins: Tavern Brawler, Sailor's Grog, Dwarven Stout, Berserker Mushrooms, War-Snuff, Combat Chems. Alchemy brews and throws; Carousing takes it and pushes through | CHA + CON |
+| **Carousing** | (D-0099) **doping** (designer): drink or take something for a big self-buff, then pay after (drink, war-mushrooms, stimulants, pain-killing herbs); **all its abilities are one-time uses** (bottles, per quest): liquid courage (no stress gain for a few turns), drunken sway (Dodge), spit a burning spirit (Fire), share a flask, a hangover after (Claude's draft). Skins: Tavern Brawler, Sailor's Grog, Dwarven Stout, Berserker Mushrooms, War-Snuff, Combat Chems. Alchemy brews and throws; Carousing takes it and pushes through | CHA + CON |
 
 **Weapon skills are styles (D-0090). At most one per merc:** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting or Throwing (D-0091); the rest combine freely. Weapon flavor (axe, hammer, sword) comes from modifiers and the AI's pick and name. Attributes of the new ones: Claude's draft.
 
@@ -178,7 +178,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 | Temperate / Greedy | 🍵 10% less stress taken, 10% reduced quest gold (the squad's, like CHA, D-0163) | 💰 10% increased quest gold, 10% more stress taken |
 | Stubborn / Fickle | 🐂 +15% debuff resistance, −1 speed coin | 🍃 +1 speed coin, −15% debuff resistance |
 | Chaste / Lustful | 🕊 10% increased XP, 3% reduced crit chance | 💋 5% crit chance, 10% reduced XP |
-| Zealous / Cynical | ✝ shield worth 10% of max HP at fight start, 3% reduced crit chance | 🤨 +1 dodge charge at fight start, 10% reduced healing and shields received |
+| Zealous / Cynical | ✝ shield worth 10% of max HP at fight start, 3% reduced crit chance | 🤨 +1 Dodge at fight start, 10% reduced healing and shields received |
 
 Known gap: Proud's and Cruel's downside (healing given) is free for mercs who never heal (balance pass).
 

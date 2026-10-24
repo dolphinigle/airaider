@@ -57,7 +57,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - 2-3 abilities, including **one main attack sized to the role**.
 - Every ability is usable from the slot the foe stands in, plus a move for the ranks it can be shuffled into.
 - Kits can come from merc battle skills (a two-handed foe uses two-handed abilities).
-- At most one setup → payoff line per foe. Marks are shown on the merc; the payoff is always shown.
+- At most one setup → payoff line per foe. Marked (a state, D-0186) is shown on the merc; the payoff is always shown.
 - No heals on Bruisers; no self-healing Guard without a taunt.
 
 ## Synergy (D-0118)

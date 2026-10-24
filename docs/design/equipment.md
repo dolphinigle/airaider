@@ -5,7 +5,7 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 ## Kits (D-0135, D-0138)
 
 - A **kit** is a merc's whole set: one item, bound to them, no slots, never moved between mercs. It has a **level**, a **star** and **0–4 mods**.
-- **Kit level caps the coins of battle abilities** (damage, heal, shield, status flips) at **floor(13 + 1.5 × kit level)** (D-0155); checks are uncapped. On-level it costs under 1 point of win; a kit 2 levels behind costs 3–5, 4 behind 15–26 (E-0014).
+- **Kit level caps the coins of battle abilities** (damage, heal, shield, and so a stack's potency, D-0178) at **floor(13 + 1.5 × kit level)** (D-0155); checks are uncapped. On-level it costs under 1 point of win; a kit 2 levels behind costs 3–5, 4 behind 15–26 (E-0014).
 - **Starting kit:** level 1–2, 1★, no mods.
 - **Locker:** 4 per merc, 1 worn and 3 spare. Swapping between quests is free; forging past 4 scraps one for nothing.
 
@@ -23,7 +23,7 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **Kit Mod Reroll** (very rare currency, D-0152): rerolls a kit's mods, same count, steered by the material's traits; a spill chance also rerolls another kit in the locker. No currency adds a mod.
 - **Prices (D-0155):** forge = 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (Lv 5: 60 / 101 / 171 for 1★ / 3★ / 5★). Gear ≈ 20% of spend. Hone: drop chance 0.11 × clamp((tier−1)/4, 0.25, 1) per won quest; its gold cost waits on the failure-rule ruling.
 
-## The mod pool (D-0138, D-0139, D-0143, D-0144)
+## The mod pool (D-0138, D-0139 → D-0197, D-0143, D-0144)
 
 Positive only (negatives live on merc traits, which share this effect pool). No damage-type resistances, no foe-family or place mods. Sizes are working.
 
@@ -44,7 +44,7 @@ Positive only (negatives live on merc traits, which share this effect pool). No 
 | **Protective** (Shield) | 15% increased shields · a 10% max HP shield at fight start · 30% of healing past full HP becomes a shield |
 | **Serene** (Stress) | 15% less stress taken |
 | **Fluffy** (Non-combat) | 20% more stress removed at the Tavern and when resting |
-| **Flexible** (Tempo) | +3 speed coins in round 1 · +1 speed coin below 50% HP · 8% chance to act twice · 10% chance an ability skips its cooldown · one random buff for 2 turns at fight start (Claude's placement) |
-| **Translucent** (Dodge) | +1 dodge charge at fight start · +1 dodge charge the first time HP falls below 25% (once per fight) |
+| **Flexible** (Tempo) | +3 speed coins in round 1 · +1 speed coin below 50% HP · 8% chance to act twice · 10% chance an ability skips its cooldown · one random good token at fight start (D-0197) |
+| **Translucent** (Dodge) | +1 Dodge at fight start · +1 Dodge the first time HP falls below 25% (once per fight) (D-0184) |
 | **Hardened** (Defense) | 5% less damage taken |
-| **Warded** (Debuff) | +10% debuff resistance · +20% resistance to Bleed, Poison, Burn, Shock, Chill · +20% resistance to the other debuffs · 15% increased status potency · +1 coin on your debuff flips (Claude's placement) · debuff resistance capped at 75% |
+| **Warded** (Debuff) | +10% Debuff resistance · +20% DoT resistance · +20% Stun resistance · 15% increased stack potency · +10% land chance on your bad tokens · Debuff resistance capped at 75% (D-0197) |

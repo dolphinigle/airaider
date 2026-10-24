@@ -145,7 +145,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0136](D-0136-equipment-restated-engine-rolled-mods-and-the-closed-v4-mod-.md) | "Equipment restated: engine-rolled mods and the closed v4 mod pool" | superseded → D-0138 | designer | 2026-10-24 |
 | [D-0137](D-0137-hone-raises-the-kit-s-level-odds-set-by-the-kit-s-star.md) | "Hone raises the kit's level; odds set by the kit's star" | accepted | designer | 2026-10-24 |
 | [D-0138](D-0138-equipment-restated-the-mod-pool-grouped-into-21-material-con.md) | "Equipment restated: the mod pool grouped into 21 material concepts" | superseded → D-0139 | designer | 2026-10-24 |
-| [D-0139](D-0139-material-concepts-raise-a-mod-s-odds-never-guarantee-it-weig.md) | "Material concepts raise a mod's odds, never guarantee it: weighted roll" | accepted | claude | 2026-10-24 |
+| [D-0139](D-0139-material-concepts-raise-a-mod-s-odds-never-guarantee-it-weig.md) | "Material concepts raise a mod's odds, never guarantee it: weighted roll" | superseded → D-0197 | claude | 2026-10-24 |
 | [D-0140](D-0140-kit-mod-count-odds-by-material-star-every-star-can-roll-a-mo.md) | "Kit mod count odds by material star: every star can roll a mod" | superseded → D-0141 | designer | 2026-10-24 |
 | [D-0141](D-0141-kit-mod-count-odds-restated-2-star-always-modded-3-star-can-.md) | "Kit mod count odds restated: 2-star always modded, 3-star can roll three" | accepted | designer | 2026-10-24 |
 | [D-0142](D-0142-material-trait-names-and-the-ai-picks-a-material-s-traits-fr.md) | "Material trait names, and the AI picks a material's traits from a dealt menu" | superseded → D-0143 | designer | 2026-10-24 |
@@ -203,4 +203,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0194](D-0194-chilled-is-the-defensive-stack-the-holder-s-damage-is-cut-by.md) | "Chilled is the defensive stack: the holder's damage is cut by its potency, count -1 per damaging action" | accepted | designer | 2026-10-24 |
 | [D-0195](D-0195-stacks-never-merge-each-application-is-its-own-instance-with.md) | "Stacks never merge: each application is its own instance with its own potency and count (DD2, not Limbus)" | accepted | designer | 2026-10-24 |
 | [D-0196](D-0196-a-damage-over-time-tick-on-death-s-door-is-a-hit-one-more-in.md) | "A damage-over-time tick on Death's Door is a hit: one more injury, all ailments ticking once together" | accepted | designer | 2026-10-24 |
+| [D-0197](D-0197-gear-mods-that-touch-statuses-restated-in-the-new-status-voc.md) | "Gear mods that touch statuses, restated in the new status vocabulary" | accepted | claude | 2026-10-24 |
 <!-- index:end -->
