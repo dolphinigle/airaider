@@ -65,6 +65,23 @@ Building level k costs c × P(company level) × 1.8^(k−1), with `c ?`.
 - **Tier k costs** p0 × P(top merc level) × 1.6^(k−2) (`p0 ?`, ≈ 5 at Tier II).
 - **Prestige gates squad size** (D-0052's growth: small quests early, bosses later). Board quests never exceed the company's squad cap.
 
+## Darkest Dungeon calibration (research/dd-economy.md; M = a Veteran Medium reward ≈ our P)
+
+- **Stress relief ≈ 0.25 P per merc** (DD 0.2–0.33 M, flat across levels); a party of 4 costs about one quest's pay. So **calm s ≈ 0.25**, up from C's 0.10.
+- **An injury ≈ 0.15 P** (DD quirk 0.31 M, disease 0.16 M). So **treat t ≈ 0.15**.
+- **Recruits are cheap,** and there is a safety net so a wipe never locks the player out:
+  - hire fee 0.1–0.25 P, rising with the recruit's star;
+  - the merchant always stocks a plain recruit ticket at a low price.
+- **Forge ladder 1 : 2.3 : 4 : 8** across gear tiers.
+- **Merchant:**
+  - 3–6 items a week;
+  - rarity prices 1 : 1.5 : 2 : 3 : 5;
+  - sell-back 15%, and that sell value is the item's shown value.
+- **Quest drops show on the card before the pick,** with their tier set by level × length × stars (DD's trinket rule, the main reason to pick a quest).
+- **Retreat: +20 stress per goer** (DD).
+- **No ceiling on Prestige:** past Tier X, Legendary II, III… keep costing ×1.6. This avoids DD's late gold glut.
+- **DD mid-game spend:** recovery 45–55%, provisions 25–30%, upgrades 20–30%. We have no provisions, so their share goes to recruiting, the forge and Prestige.
+
 ## What the sim must show (Claude's targets)
 
 - **Losing is painful** (designer): a 4-merc Long wipe costs ≥ 1.5 weeks of income to fix, plus the lost pay. Spirals stay < 3% for a sensible player and < 10% for a greedy one.
