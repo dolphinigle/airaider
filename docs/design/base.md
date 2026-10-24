@@ -2,11 +2,11 @@
 
 The week at home: a list of buildings, every one a gold sink, and one action per merc.
 
-## The week (D-0122, D-0125, D-0127)
+## The week (D-0122, D-0125, D-0128)
 
-Each merc takes **one action a week**: go on the quest, **rest** (free, only a little stress relief), the **Infirmary**, the **Tavern**, the **Mine**, or the **Training Hall**. Losing a quest costs gold through healing and stress relief.
+Each merc takes **one action a week**: go on the quest, **rest** (free, only a little stress relief), the **Infirmary**, the **Tavern**, or the **Training Hall**. Losing a quest costs gold through healing and stress relief.
 
-## Buildings (D-0127)
+## Buildings (D-0128)
 
 A list for v4 (a grid is for the full game). Each building has a few levels, bought with gold.
 
@@ -17,7 +17,7 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.
 - **Merchant:** restocks every week with low-tier tickets and more; high-star tickets come only from quests (D-0126). Levels add stock.
 - **Forge:** forge a material into gear for gold; upgrade gear with a rare item that can fail. Levels raise the highest gear level.
-- **Mine:** a merc works the week for a low-tier material ticket; levels add shafts and better tickets.
+- **Mine:** produces low-tier material tickets on its own every week (no merc works it); levels speed it up and raise the tickets.
 - **Training Hall:** level-ups happen here, for gold (D-0102).
 
 Slots limit recovery: the Infirmary and the Tavern take only so many mercs a week, Darkest Dungeon style.
