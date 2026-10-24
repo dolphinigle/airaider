@@ -49,6 +49,7 @@ Rules:
 - **Variety from dealt quest-wide inputs.** v3's single-word atoms dealt once per quest, plus a dealt goal kind, took hook orders from 6/16 identical to 14/16 distinct. An output key that mirrors its input key stopped invented nodes. (E-0013 B, D-0132)
 - **A star ladder on the quest budget.** About ×1.1 per star gives 96–65% on-level win from 1★ to 5★ in every shape. The boss carries the risk; one foe alone doesn't ladder. (E-0013 A, D-0131)
 - **Rewards as a value split.** Every item has a value; tickets are rolled first and gold pays the rest, so every quest pays its budget. (E-0013 C2, D-0131)
+- **Gear as a level cap plus mods.** A kit cap of floor(13 + 1.5 × kit level) costs under 1pp on-level; one level of lag is nearly free, 2 costs 3–5pp, 4 costs 15–26pp; each mod +2pp at 3★, +4pp at 5★, and four mods still leave 5★ at 81–87%. Fight-start mods (dodge charge, opening shield) are the strongest. (E-0014, D-0155)
 
 ## Doesn't work
 
@@ -75,6 +76,8 @@ Rules:
 - **Raising recovery prices to make sinks real.** The player takes less risk instead; healing stays 20–25% of income. Costs the player can't dodge (hiring, Prestige, building levels) set the surplus. (E-0013 C)
 - **An exponential Prestige ladder against slow income growth.** At ×1.6 a tier against income that grows only ×3.5 in 80 weeks, Tier X is unreachable and gold idles; ×1.4 plus a deed quest works. (E-0013 C2, D-0134)
 - **A premium merchant whose stock nobody needs.** 1% of spend at any markup; a shop is a sink only if the forge or something else wants its goods. (E-0013 C2)
+- **Price as the lever for a sink's share.** Forge prices from 0.15 to 0.5 P moved gear only between 18% and 23% of spend: the player forges less as it gets dearer, and the gold moves to Prestige. A sink's share follows the reasons to use it. (E-0014)
+- **A costly upgrade that can destroy what it upgrades.** At 1.5 P per use and destroy-on-fail, the hone was used 0.03 times per run: the kits worth honing are the high-star ones with the worst odds. (E-0014)
 
 ## Open
 

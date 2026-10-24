@@ -109,7 +109,26 @@ Each cell: win % (paired Δ vs 0 mods) · downs per merc.
 
 ## Mod screen (each mod alone on every merc it fits, L6 3★, n = 1500, seeds 300001-301500)
 
-PENDING (raw/a-screen.txt)
+Each row is the squad-wide Δ win (95%) vs bare kits (base 90.5%). The mod goes on every merc it fits, so mods with a narrow fit (damage types, healing) read small. The full list is in `raw/a-screen.txt`.
+
+| tier | mods |
+|---|---|
+| **+4 to +7** | +1 dodge at fight start* +6.6 · 10% max-HP shield at fight start +5.9 · random buff at fight start* +5.3 · up to 30% inc. damage by HP lost +5.3 · 15% inc. damage with 0-cd abilities +4.6 · 15% inc. Physical +4.0 · 8% act twice +4.0 |
+| **+2 to +4** | dodge below 25%* +3.9 · 10% max HP +3.9 · +1 CON +3.3 · 25% inc. dmg in round 1 +3.1 · 10% inc. damage +2.9 · 5% crit +2.5 · +1 DEX +2.3 · 5% inc. dmg/heal/shield +2.3 |
+| **+1 to +2** | +5% crit below 50% · vs shielded/armored · +1 STR · 5% less damage taken · vs bosses · debuff resistances (3 mods) · multi-foe · at full HP · healing/shields received · +1% heads · Frost |
+| **about 0** (≤ +1, within noise) | vs debuffed · +2 skill · the other heal and shield mods · +1 speed coin · +1 LUK · +1 CHA/INT · Lightning/Fire/Chaos · speed in round 1 / below 50% · +2 max coins · potency* · cd-skip · +1 debuff coin · **re-flip** · Serene |
+
+\* approximated.
+
+Findings from the screen:
+- **Fight-start effects are the strongest mods.** Dodge, shield and buff at fight start each give +5 to +7, because every fight's opening burst lands on them. The dodge mod is an approximation (a whole foe hit negated) and probably overstated.
+- **Dead or near-dead in combat:**
+  - The **re-flip (under 20% heads)** almost never triggers at 15-25 coins (P ≈ 0.1%). As written it is a dud. A threshold like "under 35%" would make it real.
+  - **+2 max coins** is worthless on an on-level kit; it is the lag fixer, worth about 1.5 kit levels of cap.
+  - **+1 debuff coin and potency** do little: landing is mostly gated by foe resist, not coins.
+  - **Heal mods** are mostly eaten by the sim's 15% heal cap.
+  - **Serene** has no combat effect in one quest; its value is stress across weeks, which the economy sim covers.
+- **+1 INT, +1 CHA, the elemental types and the speed coins** read about 0 squad-wide. That is mostly because they fit few mercs, or because speed order rarely flips. Per merc that uses them, they would be worth a little.
 
 ## Verify: fresh seeds 500001-502000 (n = 2000)
 

@@ -5,7 +5,7 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 ## Kits (D-0135, D-0138)
 
 - A **kit** is a merc's whole set: one item, bound to them, no slots, never moved between mercs. It has a **level**, a **star** and **0–4 mods**.
-- **Kit level caps the coins of battle abilities** (damage, heal, shield, status flips); checks are uncapped. On-level gear rarely bites.
+- **Kit level caps the coins of battle abilities** (damage, heal, shield, status flips) at **floor(13 + 1.5 × kit level)** (D-0155); checks are uncapped. On-level it costs under 1 point of win; a kit 2 levels behind costs 3–5, 4 behind 15–26 (E-0014).
 - **Starting kit:** level 1–2, 1★, no mods.
 - **Locker:** 4 per merc, 1 worn and 3 spare. Swapping between quests is free; forging past 4 scraps one for nothing.
 
@@ -21,7 +21,7 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **The engine rolls the mods** at random from the pool, weighted by the material's traits, among mods that fit the merc; no mod twice. **The AI only names and flavors the kit.**
 - **Hone:** an **uncommon quest drop** (a currency, D-0152) that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity. **Each use also costs a lot of gold** (E-0014 B).
 - **Kit Mod Reroll** (very rare currency, D-0152): rerolls a kit's mods, same count, steered by the material's traits; a spill chance also rerolls another kit in the locker. No currency adds a mod.
-- Prices: set by the E-0013 C2 re-run (gear ≈ 20–30% of spend).
+- **Prices (D-0155):** forge = 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (Lv 5: 60 / 101 / 171 for 1★ / 3★ / 5★). Gear ≈ 20% of spend. Hone: drop chance 0.11 × clamp((tier−1)/4, 0.25, 1) per won quest; its gold cost waits on the failure-rule ruling.
 
 ## The mod pool (D-0138, D-0139, D-0143, D-0144)
 

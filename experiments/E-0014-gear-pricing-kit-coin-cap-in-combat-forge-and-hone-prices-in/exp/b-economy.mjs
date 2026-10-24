@@ -57,7 +57,7 @@ export const PAR = {
   h: 0.25, b: 1.0, k: 2.0,                   // hire H = h P(med) g^(2(star-1)); buy B = b M(pulled star); merchant = k × value
   starPts: 2, sellBack: 0.15, holdTickets: 3,
   // B: forge price F = f × P(kit level) × fs^(star-1), star = the pulled material star
-  f: 0.2, fs: 1.3,
+  f: 0.3, fs: 1.3,
   // B: gear win points (Part A, E-0014 raw/a-grid.txt): whole-squad points at a 3★ quest; a merc contributes its kit's points ÷ squad size
   lag: [0, 1, 3.5, 7, 15], lagPer: 10, lagStarF: [0.5, 0.75, 1, 1.25, 1.5],          // kit lag d = merc Lv − kit Lv (d ≤ 0 → 0); × quest-star factor
   modVal: [0, 2, 4, 5.8, 7.4], modStarF: [0.3, 0.4, 1, 1.6, 2.2],                     // mods (squad mean), × quest-star factor (5★ ≈ 2.2× 3★)
@@ -68,7 +68,7 @@ export const PAR = {
   hd: 0.11, hdMin: 0.25, holdHone: 3, hh: 1.5,      // using a hone also costs hh × P(kit level) gold (designer, 2026-10-24)
   // B: sensible gear policy. kp = kit points at 3★ (look = weight on the merc's next level). Need-forge: E[gain] ≥ theta and ≥ mu × cost / P(merc Lv),
   // paid at step 3b; chase-forge: E[gain] ≥ thetaC, paid last, only from gold above a cushion (chaseKeep weeks of income, and never blocking a deed-ready tier ≤ X)
-  prFirst: 1,       // B: buy a deed-ready Prestige tier ≤ X before the forge
+  prFirst: 8,       // B: from this tier up to X, a deed-ready Prestige tier is bought before the forge (0 = never, C2's order; 2 = every tier)
   look: 0.5, theta: 3, mu: 3, thetaC: 0.5, chaseKeep: 1.5, honeMin: 0.3,
   // recovery (`?`)
   t: 0.10, s: 0.25, u: 0.1,                  // treat t P(merc L); calm (-50) s P(merc L); level-up u P(new L)
@@ -107,6 +107,8 @@ function modDist(s, par) {
     out.push([v, w / tot * pb, n, f]); } });
   return (MODDIST[key] = out);
 }
+const EMV = {};
+const eModV = (s, par) => EMV[si(s) + ':' + par.pFit] ??= PULL.reduce((a, [ds, pp]) => a + pp * modDist(Math.min(5, s + ds), par).reduce((b, [v, pr]) => b + v * pr, 0), 0);
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
 const PULL = [[0, 0.6], [0.5, 0.25], [1, 0.1], [1.5, 0.05]];
 function rollKit(R, K, s, par) {
@@ -426,7 +428,11 @@ export function runOne(par, seed, log) {
     // ---- week-end spending (the sensible priority list) ----
     spend(co, par, st, R, pay, newMerc, log, week);
     // excess tickets sold back at 15% of value
-    for (const [arr, hold] of [[co.recT, par.holdTickets], [co.matT, par.holdMat]]) { arr.sort((a, b) => b.v - a.v); while (arr.length > hold) { const t = arr.pop(); co.gold += t.v * par.sellBack; st.sell += t.v * par.sellBack; } }
+    // B: material tickets are ranked by use: the best expected kit score they would make for an active merc (value breaks ties)
+    { const act = co.roster.slice().sort((a, b) => b.lvl - a.lvl).slice(0, capOf(par, co.tier)), fm = forgeMax(co);
+      for (const t of co.matT) t.use = Math.max(...act.map(m => lagPart(Math.min(t.L, fm), m.lvl, par))) + eModV(t.s, par); }
+    co.matT.sort((a, b) => b.use - a.use || b.v - a.v); co.recT.sort((a, b) => b.v - a.v);
+    for (const [arr, hold] of [[co.recT, par.holdTickets], [co.matT, par.holdMat]]) { while (arr.length > hold) { const t = arr.pop(); co.gold += t.v * par.sellBack; st.sell += t.v * par.sellBack; } }
     if (co.hones > par.holdHone) { st.honeSold += co.hones - par.holdHone; co.hones = par.holdHone; }
     for (const kk of Object.keys(co.block)) co.block[kk] *= par.blockDecay;
     // ---- metrics ----
@@ -499,7 +505,7 @@ function spend(co, par, st, R, pay, newMerc, log, week) {
       if (log) log(`  PRESTIGE → tier ${co.tier} ${TITLES[Math.min(10, co.tier)]}${co.tier > 10 ? ' ' + (co.tier - 9) : ''} for ${pc.toFixed(0)}`);
     }
   }
-  if (par.prFirst && co.tier < 10) prestigeStep();
+  if (par.prFirst && co.tier + 1 >= par.prFirst && co.tier < 10) prestigeStep();
   // 3b. B: hones (rare quest drops), then need-forges, for the active squad (top `cap` by level)
   const active = co.roster.slice().sort((a, b) => b.lvl - a.lvl).slice(0, cap), ph = phOf(week);
   const cands = () => co.matT.map(t => ({ t, s: t.s, L: t.L, price: 0, src: t.src || 'quest' }))
@@ -572,7 +578,7 @@ function spend(co, par, st, R, pay, newMerc, log, week) {
     const cost = par.c * P(coLvl(co)) * par.bldGrowth ** co.bld[b];     // level k costs c P 1.8^(k-1); next level = current + 1
     if (avail() >= cost) { pay(cost, 'buildings'); co.bld[b]++; co.block[b] = 0; st.bldLv++; if (log) log(`  build ${b} → Lv ${co.bld[b]} ${cost.toFixed(0)}`); }
   }
-  // 5. Prestige when affordable and the deed is met (B: with prFirst=1 this also runs before 3b, for tiers ≤ X)
+  // 5. Prestige when affordable and the deed is met (B: from tier prFirst up to X this also runs before 3b)
   prestigeStep();
   // 6. B: chase-forge (mods): only from gold above a cushion (chaseKeep weeks of income; before Tier X also the next tier if its deed is met)
   { let a = 0, c = 0; for (let i = Math.max(1, week - 8); i < week; i++) { a += st.incW[i]; c++; }
