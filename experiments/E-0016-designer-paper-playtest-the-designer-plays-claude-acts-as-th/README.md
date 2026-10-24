@@ -20,6 +20,7 @@ Rules: `docs/design/` at a40ea71 (through D-0166). Rolls made up, kept near expe
 
 Designer's opening ask (2026-10-24): "start by having a roster of two male melee mercs and one female healer merc" (so the starters are set to that, not rolled freely).
 Then: "guarantee that one of the starting merc is 4 star (in real non v4 game, this will be the player avatar)" → D-0167; Rurik rerolled at 4★.
+Then: "youre skeweing the stats to their roles way too much... be more realistic. repeat the game" → take 1 void; starters rolled honestly by `dice.mjs` (seed 533389152).
 
 ## Result
 
