@@ -26,7 +26,7 @@ Claude's design for E-0013 C2, built on D-0122, D-0125, D-0126, D-0129, D-0130. 
 
 ## Item values (the designer's "value" rule)
 
-- **A ticket's value is its merchant price.** Tiers the merchant doesn't sell extend the same curve.
+- **Every item has a value** on one curve; quest rewards add values up. **The merchant sells at a premium** (designer: "merchant should sell stuffs at a premium"): price = value × k, with `k ?` (≈ 1.5–2.5).
 - **Recruit ticket** "at least s★" (half steps, 1★–5★): value R(s) = r0 × g^(2(s−1)), with `r0, g ?` (g ≈ 1.3 per half star).
 - **Material ticket** "at least s★", level L: value M(s, L) = m0 × P(L) × g^(2(s−1)).
 - **After the pull:** hire cost H(star) = h × P(median roster level) × g^(2(star−1)); material buy cost B(s, L) = b × M(s, L).
@@ -35,7 +35,7 @@ Claude's design for E-0013 C2, built on D-0122, D-0125, D-0126, D-0129, D-0130. 
 ## Merchant (weekly restock)
 
 - **Stock:** 4 items at level 1, +2 per level (`?`). Recruit tickets ≤ 2★ and material tickets ≤ 1.5★, with the Prestige tier raising the cap by ½★ every two tiers. The upgrade items for gear come later.
-- **Price = the item's value.** Buying is optional, so it's a sink.
+- **Price = value × the premium k.** Buying is optional, so it's a sink, and quests stay the cheap source.
 
 ## Buildings (D-0129): slots and levels
 
@@ -81,7 +81,7 @@ Building level k costs c × P(company level) × 1.8^(k−1), with `c ?`.
 - **Merchant:**
   - 3–6 items a week;
   - rarity prices 1 : 1.5 : 2 : 3 : 5;
-  - sell-back 15%, and that sell value is the item's shown value.
+  - sell-back 15% of value.
 - **Quest drops show on the card before the pick,** with their tier set by level × length × stars (DD's trinket rule, the main reason to pick a quest).
 - **Retreat: +20 stress per goer** (DD).
 - **No ceiling on Prestige:** past Tier X, Legendary II, III… keep costing ×1.6. This avoids DD's late gold glut.
