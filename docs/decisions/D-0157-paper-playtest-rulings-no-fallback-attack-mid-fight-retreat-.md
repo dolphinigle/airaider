@@ -1,11 +1,11 @@
 ---
 id: D-0157
 title: "Paper playtest rulings: no fallback attack, mid-fight retreat, squads fill ranks from the front, melee starters, squad-size ramp, tickets for future loot"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0131]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0161# set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015]
 sources: []
 ---

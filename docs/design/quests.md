@@ -4,12 +4,11 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 
 ## The board (D-0122)
 
-- **Week 1 is a tutorial:** the board holds one very easy **Level 0** quest for 2 mercs (Short, 1★; small foes at about 0.6 of a pack's budget; pays a 1★ recruit ticket plus gold) (D-0159).
 - **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131).
 - **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131, D-0158).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
 - **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
-- **Squad size ramps:** the first quest takes 2 mercs, every later one at least 3, and 4 from Tier III (about the 4th–6th quest), ideally always (D-0157, D-0158).
+- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0161, D-0158). No tutorial in the prototype (D-0161).
 
 ## The quest line (D-0057, D-0059, D-0131)
 
@@ -18,11 +17,11 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 - **Medium:** `FIGHT – CHECK – FIGHT – ??? – ROOM`
 - **Long:** `FIGHT – CHECK – FIGHT – ??? – FIGHT – ROOM – BOSS`
 
-Squad size sets the menu (2 Short; 3 Short or Medium; 4 Medium or Long); level and stars make the longer one likelier.
+Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars make the longer one likelier.
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0158). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
-- **Between nodes:** the 15% breather (D-0121). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0157).
+- **Between nodes:** the 15% breather (D-0121). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0157, D-0161).
 - **Every merc starts a quest at full HP;** injuries and stress carry (D-0158).
 
 ## Winning, retreating, losing (D-0024, D-0125, D-0126, D-0131)
@@ -39,7 +38,7 @@ Squad size sets the menu (2 Short; 3 Short or Medium; 4 Medium or Long); level a
 - Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0157).
 - **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × length factor (Short 0.55, Medium 1, Long 1.8), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
-- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0159).
+- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0159, D-0161).
 
 ## Text (D-0123, D-0132)
 
