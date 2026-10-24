@@ -162,4 +162,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0153](D-0153-no-crafting-bench-a-usable-unit-is-reachable-a-maxed-unit-on.md) | "No crafting bench: a usable unit is reachable, a maxed unit only by luck" | superseded → D-0154 | designer | 2026-10-24 |
 | [D-0154](D-0154-no-crafting-bench-restated-no-drawback-free-narrow-reroll-re.md) | "No crafting bench restated: no drawback-free narrow reroll; rerolls are endgame drops" | accepted | designer | 2026-10-24 |
 | [D-0155](D-0155-gear-prices-kit-coin-cap-forge-price-hone-drop-rate.md) | "Gear prices: kit coin cap, forge price, hone drop rate" | accepted | claude | 2026-10-24 |
+| [D-0156](D-0156-currency-rulings-star-up-resets-level-no-currency-shop-but-r.md) | "Currency rulings: star-up resets level, no currency shop but rare hones, hone is a keep-your-favorite tool, 5-star tickets stay incredibly rare" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

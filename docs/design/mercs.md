@@ -200,10 +200,10 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 ## Currencies (D-0152)
 
 Rare quest drops, Path of Exile style; the endgame chase. Names are working. **Principle (D-0154): usable is reachable, maxed is luck.** No drawback-free reroll of one narrow aspect (it would let players roll piece by piece to perfection): every reroll is broad or carries a spill, narrow ones both. The Merchant never sells the very rare ones.
-- **Star-up, tiered** (the more common one): an N★ star-up raises a merc +1★, to at most N★. Tiers 2★ to 4½★ (extremely rare); none reaches 5★.
+- **Star-up, tiered** (the more common one): an N★ star-up raises a merc +1★, to at most N★, and **resets their level** (D-0156). Tiers 2★ to 4½★ (extremely rare); none reaches 5★.
 - **Very rare rerolls, endgame items** (before endgame a very, very rare, unfarmable drop; working gate: near zero below quest Lv 9 and 4★), each with a **spill** chance (working 25%) to hit a second target too: **Ability Reroll** (the engine rerolls one battle skill's ability mods, no AI pick; spill: another skill's), **Skill Swap** (replace a skill with a pick of 1 of 3; spill: another skill swapped), **Seed Reroll** (rerolls the level-up seed).
 - Kit currencies (Hone, Kit Mod Reroll): design/equipment.md.
-- Open: whether star-up and seed reroll reset level; any per-game cap; Merchant sales.
+- The Merchant sells no currencies except, rarely, a hone (D-0156). Working: a seed reroll also resets level; no per-game cap.
 
 ## The recruit's gacha (E-0011)
 

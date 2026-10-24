@@ -12,14 +12,14 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 ## The chase (D-0151)
 
 - **Early and mid game:** chase material **level**; mercs outgrow kits and reforge to keep up.
-- **Endgame** (mercs at about Lv 10): material level stops mattering; chase **rare materials** and forge for **a good series of mods** (more mods, mods that fit the build). An open-ended gamble beside the Legendary Prestige tiers.
+- **Endgame** (mercs at about Lv 10; after about week 80 in v4): material level stops mattering; 3★ and 4★ material tickets get more common, 5★ stay incredibly rare (D-0156); chase **rare materials** and forge for **a good series of mods** (more mods, mods that fit the build). An open-ended gamble beside the Legendary Prestige tiers.
 - **No crafting bench (D-0154):** gold and common currencies reach a usable kit; a maxed kit comes only from luck. Nothing picks or adds a mod; rerolls are broad, carry a spill, and drop at endgame.
 
 ## Forge and hone (D-0135, D-0137, D-0138)
 
 - **Forge:** material + gold → a new kit for one merc. Material level → kit level; stars → kit star and mod count, rolled (D-0141): 1★ 60/40 for 0/1 mods; 2★ 90/10 for 1/2; 3★ 50/45/5 for 1/2/3; 4★ 60/40 for 2/3; 5★ 30/60/10 for 2/3/4; half stars between.
 - **The engine rolls the mods** at random from the pool, weighted by the material's traits, among mods that fit the merc; no mod twice. **The AI only names and flavors the kit.**
-- **Hone:** an **uncommon quest drop** (a currency, D-0152) that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity. **Each use also costs a lot of gold** (E-0014 B).
+- **Hone:** an **uncommon quest drop** (a currency, D-0152; the Merchant rarely stocks one, D-0156), a niche tool **to keep a kit you love** at level, that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity. **Each use also costs a lot of gold** (E-0014 B).
 - **Kit Mod Reroll** (very rare currency, D-0152): rerolls a kit's mods, same count, steered by the material's traits; a spill chance also rerolls another kit in the locker. No currency adds a mod.
 - **Prices (D-0155):** forge = 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (Lv 5: 60 / 101 / 171 for 1★ / 3★ / 5★). Gear ≈ 20% of spend. Hone: drop chance 0.11 × clamp((tier−1)/4, 0.25, 1) per won quest; its gold cost waits on the failure-rule ruling.
 
