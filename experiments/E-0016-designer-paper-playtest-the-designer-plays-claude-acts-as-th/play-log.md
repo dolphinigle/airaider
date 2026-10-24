@@ -57,3 +57,7 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Claude slip: retreat gold after fight 1 + check is 2/3 of 35 = 23, not 12 (the check is a node).
 - Designer: "you learn new skills from leveling the skill at 1, 2, 4, 7, 10 instead of 1, 3, 5, 7, 9" → **D-0175**.
   Why (designer): "so that once the first quest is completed and you level up for the first time you can get a full set of 4 skills". Working (Claude): both battle skills reach Lv 2 at that first level up, used or not (E-0010 catch-up).
+- Ulfar (Death's Door, −25%) Headsplitter → Shieldman 10/13 heads, 10: down (a 9% roll). **Fight 2 won. Toll Bridge complete:** +35 💰 (33 × 1.05 squad CHA) → 135. Deed II 1/2.
+- End state: Ulfar 0/33 on Death's Door, 1 injury (Shaken), stress 10 · Takeshi 31/33, 15 · Yuki 33/33, 15. All three reach Lv 2 (1 quest at level); level up 13 each (0.10 × P(2), rounded up).
+- Level-up rolls (scratch lvl.mjs seed 1027): Ulfar +STR +CHA +LUK (13/14/14) · Takeshi +CHA +LUK +STR (13/12/9) · Yuki +LUK +CHA +INT (8/12/9). New abilities at skill Lv 2 (D-0175), Claude-as-AI picks from 3 dealt: Ulfar Three-Foe Cleave (Two-handed, over Swing Through on Kill, Stunning Blow) + Calm Ally (Leadership) · Takeshi Advancing Lunge (Polearm) + Pet Weakening Attack (Animal Companion) · Yuki Heal All Allies (Holy, 35% each, ranks 3–4, cd 2) + Bandage Ally (Doctor, Regen + removes Bleed; ◆ Calming).
+- Reserve was asked twice, never picked: Wolfden Hollow and Chapel of Ash expire.
