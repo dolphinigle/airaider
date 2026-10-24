@@ -2,19 +2,19 @@
 
 What the v4 prototype builds, what it leaves out, what it must still test, and the log of everything that changed once the build began.
 
-## Goal (D-0198)
+## Goal (D-0198 → D-0202)
 
 **Test whether the game is fun**, and work it into a vibe-coded game. If v4 succeeds, planning the real game starts. Claude implements; the designer plays and rules.
 
-## Before v4 and during v4 (D-0198)
+## Before v4 and during v4 (D-0198 → D-0202)
 
-- **Decided before v4:** every decision accepted up to D-0198 and experiments E-0001 to E-0017 (the brainstorm phase, 2026-10-19 to 2026-10-24). docs/design/ as of the annotated tag **`v4-design-baseline`** is that state.
-- **Fleshed out during v4:** rulings from D-0199 on. Each is logged under [Changed during v4](#changed-during-v4) below with its date; design pages cite it like any other decision. `git diff v4-design-baseline -- docs/design` shows the whole drift.
+- **Decided before v4:** every record accepted when the annotated tag **`v4-design-baseline`** was set (D-0001 to D-0204, E-0001 to E-0017; the brainstorm phase, 2026-10-19 to 2026-10-24). docs/design/ at that tag is that state.
+- **Fleshed out during v4:** rulings after the tag. Each is logged under [Changed during v4](#changed-during-v4) below with its date; design pages cite it like any other decision. `git diff v4-design-baseline -- docs/design` shows the whole drift.
 - **Working (Claude) lines** inside decisions are the engine's defaults. Play may tune them (decided-by claude); log those here too.
 
 ## What v4 builds
 
-Text first: every surface playable as text, so Claude can playtest by playing (CLAUDE.md). Images are emoji (D-0123).
+**One engine, two UIs** (D-0201): a GUI the designer plays and a fast text UI Claude playtests with, both on the same engine; no rule, number or AI call lives in a UI. The GUI shows **placeholder fight sprites** in Darkest Dungeon's style, a small fixed set generated once and reused (D-0199); elsewhere, and in the text UI, images are emoji (D-0123).
 
 | system | the short version | spec |
 |---|---|---|
@@ -25,7 +25,7 @@ Text first: every surface playable as text, so Claude can playtest by playing (C
 | Statuses | tokens (one event, plus tiers, cap 3), states (turns), stacks (instances, tick when the holder acts); stacks always land, tokens on a shown %; Defense per damage type, DoT, Debuff and Stun resistance | [statuses.md](statuses.md) |
 | Foes | Darkest Dungeon math, size classes, stars and mods paid from a threat budget, fixed family rosters, engine-built packs, bosses as a frame plus one rule | [enemies.md](enemies.md) |
 | Checks | one named skill per check node, the best merc auto-picked, heads against a threshold | [quests.md](quests.md) |
-| Mercs | six stats, 2 battle + 2 check skills to start, abilities from battle-skill levels 1, 2, 4, 7, 10, four equipped, traits, stress 0–100, twelve injuries | [mercs.md](mercs.md) |
+| Mercs | six stats, 31 battle and 11 check skills, 2 battle + 2 check to start, abilities from battle-skill levels 1, 2, 4, 7, 10, four equipped, traits, stress 0–100, twelve injuries | [mercs.md](mercs.md) |
 | Recruiting | tickets (gacha pulls with star floors), hire for gold; starters: 3 mercs, one a guaranteed 4★; a free generic ticket after the first quest | [base.md](base.md), [mercs.md](mercs.md) |
 | Gear | one bound kit per merc; its level caps coins; engine-rolled mods from material traits; Forge and Mine | [equipment.md](equipment.md) |
 | Economy and goal | gold from quest value budgets; every building a gold sink; Company Prestige tiers with deeds as the long-term goal | [base.md](base.md), [quests.md](quests.md) |
@@ -35,7 +35,7 @@ Text first: every surface playable as text, so Claude can playtest by playing (C
 
 | data | source |
 |---|---|
-| Merc abilities (31 skills' bases) | E-0007 `baseline.mjs`, translated by E-0017 `migration.md` |
+| Merc abilities (31 battle skills' bases, D-0200) | E-0007 `baseline.mjs`, translated by E-0017 `migration.md` |
 | Recruits, attributes, starters, honest dice | E-0011 `recruit.mjs`, E-0009 `attributes.mjs`, E-0016 `dice.mjs` |
 | Level and skill XP | E-0008 `career.mjs`, E-0010 `skills.mjs` |
 | Foe roster, mods, kits, fight math | E-0012 `sim/` (`enemies.mjs`, `params.mjs`), translated by E-0017 `migration.md` |
@@ -44,9 +44,9 @@ Text first: every surface playable as text, so Claude can playtest by playing (C
 
 ## Out of v4
 
-- Relics and captives (if they return, as tickets; D-0165). The tutorial (D-0161).
+- Relics and captives (if they return, as tickets; D-0165 → D-0173). The tutorial (D-0161 → D-0173).
 - The second, auto-fought weekly quest; fights run on tactics (D-0052, D-0053).
-- AI lines mid-fight (D-0023); images beyond emoji and fight sprites (D-0123, D-0043).
+- AI lines mid-fight (D-0023); per-merc portraits and per-pose art (placeholder sprites only, D-0199).
 - Skills that use corpses (D-0174); acquired traits and squad chemistry (D-0145).
 - A base grid (a list in v4, D-0129); character creation (a guaranteed 4★ stands in, D-0167); a crafting bench (D-0154).
 - Token candidates Frail and Disarmed / Silenced (statuses.md).
@@ -66,11 +66,17 @@ Text first: every surface playable as text, so Claude can playtest by playing (C
 
 Claude's working call holds until play or a ruling changes it.
 - **Crits:** what sets crit chance (working: 5% base, Keen, gear); whether checks crit.
-- **Check skills:** all three at recruitment (working); uses outside check nodes (Perception reveals `???`, Lore shows weaknesses, Persuasion prices, Cooking at a kitchen).
+- **Check skills:** uses outside check nodes (Perception reveals `???`, Lore shows weaknesses, Persuasion prices, Cooking at a kitchen).
 - **From E-0007:** the Yanking mod; whether Stunning adds a cooldown; heal fill-ins; Animal Companion's pet attack as a default attack; dealing clashing skill pairs.
-- **Statuses:** state durations per skill; no cap on stack instances; token names are working (Festering, Deathward, the vulnerabilities).
+- **Statuses:** state durations per skill; no cap on stack instances; token and state names are working (Festering, Deathward, the vulnerabilities, Empowered, Lingering, Echo, Leech, Steeled, Frostguard, Vengeful); the token value check (E-0017 `migration.md` F3, F35).
 - **Numbers:** starting stat spread per race, skill XP thresholds, Precision vs LUK.
 - **Ideas offered, not ruled:** combo bases needing two skills (Claude); Highwayman blade and pistol; skill stress healing kept rare and weak (D-0062); E-0005's inspirations (camping, bonds, foe morale).
+
+## Terms
+
+- **Card:** an ability. **Downed:** entering Death's Door (no knockouts). **Ailments:** the damage stacks (Bleed, Poison, Burn). **PROT:** Darkest Dungeon's protection, our Defense. **Resolve:** Darkest Dungeon's stress check; v4 has none at 100 stress, and Leadership's "Resolve" cards are stress-guard buffs.
+- **Company level:** the top merc level (working, Claude), which prices buildings, as it prices Prestige. **Goer:** a merc on the quest. **Level-up seed:** the stored random draws of a merc's future level ups (D-0029 → D-0152).
+- **Sim units** (in experiments only): quest points and boss-win points are win-rate points; a threat budget is the foe power a fight may spend; a standard hit is a merc's expected 100% hit.
 
 ## Changed during v4
 

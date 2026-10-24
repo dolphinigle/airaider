@@ -4,21 +4,22 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 
 ## Principles
 
-- **Darkest Dungeon is the model.** When unsure, do what Darkest Dungeon (DD) does (designer, 2026-10-23; D-0115).
-- **Hard but winnable.** A regular fight is almost always won. The danger is attrition across fights and the boss (D-0115).
-- **Nothing bullshit.** Big hits are capped against the target's own max HP; telegraphed hits are shown and never crit; a merc taken out of action can't be hit (D-0115, D-0117).
+- **Darkest Dungeon is the model.** When unsure, do what Darkest Dungeon (DD) does (designer, 2026-10-23; D-0115 → D-0178).
+- **Hard but winnable.** A regular fight is almost always won. The danger is attrition across fights and the boss (D-0115 → D-0178).
+- **Nothing bullshit.** Big hits are capped against the target's own max HP; telegraphed hits are shown and never crit (D-0115 → D-0178, D-0117).
 - **The engine owns every number.** The AI chooses only flavor and names (D-0120).
 
-## Foe numbers (D-0115)
+## Foe numbers (D-0115 → D-0178)
 
 - **Foe hit:** a flat 0.22 × merc HP at every level, so about 6 hits down a merc. Every damage number rounds up to a whole number (D-0169): 6.56 deals 7.
 - **Foe HP:** 2.6 × the merc's expected best hit, growing 1.5% a level on top of that. Fights at Lv 10 run about 14% longer.
 - **Size classes** (HP weight): Fodder 0.5, Skirmisher 0.6, Striker, Caster, Horror, Marker and Healer 0.7, Summoner 0.8, Payoff 1.2, Bruiser 1.7, Guard 1.9, Brute 3.5. Small foes die to 1-2 merc attacks, a Brute to about 8-9.
 - **Damage order:** attacker multipliers → cap (40% of the target's max HP for a hidden hit, 50% for a shown one) → defense and guard reductions → shields.
 - **Merc heals and shields:** at most 15% of the target's max HP (area heals half that).
-- **Damage types** (D-0066, D-0070 → D-0177): each family has one weakness (+25% damage taken) and one resist (−25%), an immunity rarely; shown in the quest preview. This is Defense: a % cut on direct hits and on that type's stacks, capped at 90%; DoT resistance adds to it against Bleed, Burn and Poison (D-0179 → D-0181). Keep family resists at one 25% step; a 50% resist or an immunity is rare, since that is where a kit goes dead (E-0017).
+- **Damage types** (D-0066 → D-0187, D-0070 → D-0177): each family has one weakness (+25% damage taken) and one resist (−25%), an immunity rarely; shown in the quest preview. This is Defense: a % cut on direct hits and on that type's stacks, capped at 90%; DoT resistance adds to it against Bleed, Burn and Poison (D-0179 → D-0181). Keep family resists at one 25% step; a 50% resist or an immunity is rare, since that is where a kit goes dead (E-0017).
 - **Status resistances** (D-0179 → D-0181): every foe starts at 10% Debuff and Stun and 0% DoT (DoT resistance is rare, designer); role and mods move them (bosses 50% Stun); consecutive stuns get harder.
-- **Speed by role:** Skirmisher 6, Marker and Fodder 5, Striker, Caster, Horror, Healer and Bruiser 4, Guard 3, Brute 2. Speeds rise with level like merc DEX (D-0121).
+- **Foe AI and speed** (D-0203): a foe uses its kit's best usable ability on its rule's target (E-0012 `policy.mjs`); regular moves are hidden, a boss's two actions are shown. A foe's speed is a flat number per role (mercs flip DEX coins).
+- **Speed by role:** Skirmisher 6, Marker and Fodder 5, Striker, Caster, Horror, Healer and Bruiser 4, Guard 3, Brute 2. Speeds rise with level like merc DEX (D-0121 → D-0173).
 
 ## Stars and mods (D-0116)
 
@@ -95,10 +96,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - room fights: 4 ranks filled at the full budget;
   - 2 bodies only with a size-2 unit;
   - the body count is picked first, then the budget is matched to it;
-- **A quest's fights:**
-  - several hallway fights and one room fight, then the boss;
-  - at most one shown, skippable elite room;
-  - each extra fight costs about 2-3 quest points through attrition.
+- **A quest's fights** follow its line (quests.md, D-0131 → D-0173): hallway fights, a room in Medium and Long, a boss in Long. v4's lines have no elite room. Each extra fight costs about 2-3 quest points through attrition.
 - **Family:**
   - drawn or priced by the engine, with an intrinsic per-family difficulty factor;
   - shown in the quest preview so the squad can be picked for it.

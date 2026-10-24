@@ -49,7 +49,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0040](D-0040-trait-passives-never-overlap-with-stats-or-skills.md) | Trait passives never overlap with stats or skills | accepted → D-0110 | designer | 2026-10-21 |
 | [D-0041](D-0041-combat-basics-one-line-per-side-speed-coins-each-round-stat-.md) | Combat basics: one line per side, speed coins each round, stat plus skill coins times base | superseded → D-0171 | designer | 2026-10-22 |
 | [D-0042](D-0042-stress-a-darkest-dungeon-style-bar-that-carries-across-quest.md) | "Stress: a Darkest Dungeon style bar that carries across quests" | superseded → D-0150 | designer | 2026-10-22 |
-| [D-0043](D-0043-fight-sprites-one-ai-painted-image-per-pose-as-in-darkest-du.md) | "Fight sprites: one AI-painted image per pose, as in Darkest Dungeon" | proposed | designer | 2026-10-22 |
+| [D-0043](D-0043-fight-sprites-one-ai-painted-image-per-pose-as-in-darkest-du.md) | "Fight sprites: one AI-painted image per pose, as in Darkest Dungeon" | superseded → D-0199 | designer | 2026-10-22 |
 | [D-0044](D-0044-six-stats-per-folds-into-dex-wil-takes-willpower-from-con.md) | "Six stats: PER folds into DEX, WIL takes willpower from CON" | superseded → D-0079 | designer | 2026-10-22 |
 | [D-0045](D-0045-unarmed-is-its-own-core-skill-no-medium-weapons-weapon-tags-.md) | Unarmed is its own core skill, no medium weapons, weapon tags filter base abilities | superseded → D-0063 | designer | 2026-10-22 |
 | [D-0046](D-0046-fighting-skills-the-core-skills-that-give-abilities.md) | "Fighting skills: the core skills that give abilities" | superseded → D-0058 | designer | 2026-10-22 |
@@ -105,7 +105,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0096](D-0096-skill-roster-and-attributes-round-three.md) | Skill roster and attributes, round three | superseded → D-0097 | designer | 2026-10-22 |
 | [D-0097](D-0097-skill-roster-round-four-executioner-counter-survivor.md) | Skill roster round four: Executioner, Counter, Survivor | superseded → D-0098 | designer | 2026-10-22 |
 | [D-0098](D-0098-skill-roster-round-five-concentration-retaliation-dirty-figh.md) | Skill roster round five: Concentration, Retaliation, Dirty Fighting to STR + DEX | superseded → D-0099 | designer | 2026-10-22 |
-| [D-0099](D-0099-skill-roster-round-six-carousing-roguery-renamed-thievery.md) | Skill roster round six: Carousing, Roguery renamed Thievery | accepted | designer | 2026-10-22 |
+| [D-0099](D-0099-skill-roster-round-six-carousing-roguery-renamed-thievery.md) | Skill roster round six: Carousing, Roguery renamed Thievery | superseded → D-0200 | designer | 2026-10-22 |
 | [D-0100](D-0100-which-battle-skills-can-be-checked.md) | Which battle skills can be checked | accepted | designer | 2026-10-22 |
 | [D-0101](D-0101-rank-movement-warfare-moves-allies-five-skills-move-foes.md) | Rank movement: Warfare moves allies, five skills move foes | accepted | designer | 2026-10-23 |
 | [D-0102](D-0102-merc-xp-comes-from-quest-ends-with-a-soft-cap-past-lv-10-mer.md) | Merc XP comes from quest ends with a soft cap past Lv 10; mercs start with 2 battle and 2 check skills, gain a battle skill at Lv 3 and a check skill at Lv 5 | accepted | designer | 2026-10-23 |
@@ -204,5 +204,11 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0195](D-0195-stacks-never-merge-each-application-is-its-own-instance-with.md) | "Stacks never merge: each application is its own instance with its own potency and count (DD2, not Limbus)" | accepted | designer | 2026-10-24 |
 | [D-0196](D-0196-a-damage-over-time-tick-on-death-s-door-is-a-hit-one-more-in.md) | "A damage-over-time tick on Death's Door is a hit: one more injury, all ailments ticking once together" | accepted | designer | 2026-10-24 |
 | [D-0197](D-0197-gear-mods-that-touch-statuses-restated-in-the-new-status-voc.md) | "Gear mods that touch statuses, restated in the new status vocabulary" | accepted | claude | 2026-10-24 |
-| [D-0198](D-0198-the-brainstorm-phase-closes-v4-tests-whether-the-game-is-fun.md) | "The brainstorm phase closes: v4 tests whether the game is fun; rulings from here on are logged as v4-phase" | accepted | designer | 2026-10-24 |
+| [D-0198](D-0198-the-brainstorm-phase-closes-v4-tests-whether-the-game-is-fun.md) | "The brainstorm phase closes: v4 tests whether the game is fun; rulings from here on are logged as v4-phase" | superseded → D-0202 | designer | 2026-10-24 |
+| [D-0199](D-0199-fight-sprites-in-v4-a-few-placeholder-images-in-darkest-dung.md) | "Fight sprites in v4: a few placeholder images in Darkest Dungeon style, generated once and reused" | accepted | designer | 2026-10-24 |
+| [D-0200](D-0200-blood-skills-are-two-battle-skills-beast-blood-and-ancient-b.md) | "Blood skills are two battle skills, Beast Blood and Ancient Blood: the roster is 31" | accepted | designer | 2026-10-24 |
+| [D-0201](D-0201-one-engine-two-uis-a-gui-for-the-designer-and-a-fast-text-ui.md) | "One engine, two UIs: a GUI for the designer and a fast text UI for Claude's playtests" | accepted | designer | 2026-10-24 |
+| [D-0202](D-0202-the-v4-baseline-is-what-is-accepted-when-the-tag-v4-design-b.md) | "The v4 baseline is what is accepted when the tag v4-design-baseline is set" | accepted | claude | 2026-10-24 |
+| [D-0203](D-0203-engine-defaults-for-v4-crits-turn-order-actions-foe-ai-damag.md) | "Engine defaults for v4: crits, turn order, actions, foe AI, damage order, hidden nodes, check results" | accepted | claude | 2026-10-24 |
+| [D-0204](D-0204-the-pre-v4-abilities-and-foe-kits-follow-e-0017-s-migration-.md) | "The pre-v4 abilities and foe kits follow E-0017's migration, with its proposed fixes as v4 defaults" | accepted | claude | 2026-10-24 |
 <!-- index:end -->

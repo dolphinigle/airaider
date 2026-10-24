@@ -1,11 +1,11 @@
 ---
 id: D-0043
 title: "Fight sprites: one AI-painted image per pose, as in Darkest Dungeon"
-status: proposed
+status: superseded
 date: 2026-10-22
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0199
 evidence: []
 sources: [archive/v3/UI.md §5]
 ---

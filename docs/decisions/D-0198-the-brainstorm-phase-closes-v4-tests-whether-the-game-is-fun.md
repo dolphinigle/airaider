@@ -1,11 +1,11 @@
 ---
 id: D-0198
 title: "The brainstorm phase closes: v4 tests whether the game is fun; rulings from here on are logged as v4-phase"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0202            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015, E-0016, E-0017]
 sources: []
 ---

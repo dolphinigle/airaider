@@ -2,7 +2,7 @@
 
 What a merc is made of (stats, skills, talents, level) and how they grow.
 
-## Stats (D-0096)
+## Stats (D-0096 → D-0200)
 
 **Percent effects use Path of Exile wording (D-0082):** *increased/reduced* add together into one multiplier; each *more/less* multiplies on its own. Final = base × (1 + Σ increased − Σ reduced) × Π(1 ± more/less).
 
@@ -14,7 +14,7 @@ Each stat also has a small **passive**, counted from **10 = no effect**: above h
 |---|---|---|---|
 | **STR** | strength | its battle and check skills | **1% increased damage per point above 10** (designer; reduced below), on all damage |
 | **DEX** | agility, hands, reflexes, aim | its battle and check skills | **speed coins** (turn order; scale left to the balance pass, designer; placeholder speed coins = DEX) |
-| **INT** | intelligence | its battle and check skills | **increased XP**, merc and every skill (**3% per point above 10**, D-0084; reduced below) |
+| **INT** | intelligence | its battle and check skills | **increased XP**, merc and every skill (**3% per point above 10**, D-0084 → D-0200; reduced below) |
 | **CHA** | charisma | its battle and check skills | **increased quest gold** (designer), **summed over the squad** (designer), each merc 1% per point from 10 (working; reduced below) |
 | **CON** | endurance, toughness | its battle and check skills | **max HP** (scale left to the balance pass, designer; placeholder 30 at CON 10, ±3 a point) |
 | **LUK** | luck | none (D-0095) | raises the heads chance of **every coin** (50% at 10; size per point left to the balance pass, designer) |
@@ -23,21 +23,21 @@ Each stat also has a small **passive**, counted from **10 = no effect**: above h
 
 **Races** (D-0108): **wolfkin** (DEX + / INT −), **catfolk** (CHA + / CON −), **elf** (INT + / STR −, D-0109), **dragonkin** (CON + / DEX −), **orc** (STR + / CHA −), **human** (none, D-0110). The shift is part of the race **trait** (D-0110). Humans come in four peoples, flavor only (looks, names, writing): **northerner** (Scandinavian), **western** (European), **eastern** (Japanese), **southern** (African). Orc STR + and catfolk CHA + are the designer's; the other shifts Claude's working. Exclusive skills: Beast Blood (wolfkin, catfolk), Ancient Blood (dragonkin), both also for shapeshifters.
 
-## Skills (D-0021, D-0022)
+## Skills (D-0021)
 
 A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) ●●●".
 
 - The engine knows a fixed list of **core skills**. The AI names each merc's **exact skill** (Swords, Wolf-tongue, Grave-robbing) and maps it to one core skill; the engine stores that mapping once.
 - Only the core skill counts in a test. The exact name colors the text ("Atlas swings his sword").
-- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163): skill level capped at merc level, 2× catch-up XP below it, level-ups at quest end.
+- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163, D-0175): skill level capped at merc level, 2× catch-up XP below it; skill XP banks at quest end and a skill's level-ups land with the merc's level up, so both battle skills reach Lv 2 at the first one (D-0175).
 
 **Two kinds (D-0058):** **battle skills** give abilities; **check skills** give none. Check nodes name a check skill or one of **13 checkable battle skills** (D-0100): Stealth, Doctor, Alchemy, Leadership, Animal Companion, Warfare, Performance, Carousing and all five magics. The weapon skills, Berserk, Executioner, Precision, Concentration, Defender, Survivor, Dirty Fighting and Retaliation are never checked. Quotas: 3 battle skills and **3 check skills** (D-0083): 2 + 2 at the start, a battle skill at Lv 3, a check skill at Lv 5 (D-0102). Civilians have check skills only.
 
 **Coins (D-0069):** a check flips **attribute + skill level** if the merc has the skill, else the attribute alone (Survival check: DEX + Survival, or just DEX). An attack flips **its attribute + its battle skill's level**; each head deals the ability's base damage. **Damage, healing and shields are whole numbers, rounded up** after all multipliers (D-0169). A multi-hit ability flips once per hit; a crit is per flip (D-0160).
 
-### Battle skills (29: 8 weapon + 21 others, D-0099)
+### Battle skills (31: 8 weapon + 23 others, D-0099 → D-0200)
 
-**No skill is rare** (D-0093): rarity lives in stars. **Skill names are generic categories**; the AI skins each merc's exact name over them (a greatsword skill maps to Two-handed, D-0021). **Each single attribute gets two flex skills** (not weapon, not magic; D-0097): DEX Precision + Stealth, INT Alchemy + Concentration (Doctor is INT's role skill, D-0098), CHA Leadership + Animal Companion, CON Defender + Survivor, STR Berserk + Executioner. **Most skills use one attribute, a few use two** (D-0074); a two-attribute skill flips their average, rounded half up, + skill level (D-0163). No skill is dedicated to lowering foe resistances; such effects are bases in other skills (D-0097). Pairings: D-0099 (Fire, Frost, Lightning follow Path of Exile: STR, DEX, INT).
+**No skill is rare** (D-0093): rarity lives in stars. **Skill names are generic categories**; the AI skins each merc's exact name over them (a greatsword skill maps to Two-handed, D-0021). **Each single attribute gets two flex skills** (not weapon, not magic; D-0097 → D-0200): DEX Precision + Stealth, INT Alchemy + Concentration (Doctor is INT's role skill, D-0098 → D-0200), CHA Leadership + Animal Companion, CON Defender + Survivor, STR Berserk + Executioner. **Most skills use one attribute, a few use two** (D-0074); a two-attribute skill flips their average, rounded half up, + skill level (D-0163). No skill is dedicated to lowering foe resistances; such effects are bases in other skills (D-0097 → D-0200). Pairings: D-0099 → D-0200 (Fire, Frost, Lightning follow Path of Exile: STR, DEX, INT).
 
 | skill | covers | attributes |
 |---|---|---|
@@ -51,40 +51,42 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Throwing** | knives, axes, javelins, slings: skirmisher from front or middle ranks, multi-throws, bleeds (D-0091) | STR + DEX |
 | **Defender** | shields, taunts, guarding, party shields (was Defense, designer) | CON |
 | **Berserk** | (was Fury, D-0095) the berserker (Hellion), physical AoE (whirlwind, rampage, trample): burst self-buffs, huge hits that exhaust you after, war cries, kills feed it, stronger when hurt or paid in HP (D-0089) | STR |
-| **Executioner** | (D-0097) the finisher: more damage the lower the foe's HP; Claude's draft also has kill-outright blows under a threshold, a kill refunding the turn or resetting a cooldown, and picking out the weakest foe in reach. Skins: Headsman, Butcher, Death Blow | STR |
-| **Survivor** | (was Grit, D-0097) the Leper: self-heal, shrug off statuses, survive a killing blow once, regen; keeps only itself alive (D-0089) | CON |
+| **Executioner** | (D-0097 → D-0200) the finisher: more damage the lower the foe's HP; Claude's draft also has kill-outright blows under a threshold, a kill refunding the turn or resetting a cooldown, and picking out the weakest foe in reach. Skins: Headsman, Butcher, Death Blow | STR |
+| **Survivor** | (was Grit, D-0097 → D-0200) the Leper: self-heal, shrug off statuses, survive a killing blow once, regen; keeps only itself alive (D-0089) | CON |
 | **Precision** | raises the heads chance of coin flips, self or allies, and so crits (D-0095) | DEX |
 | **Warfare** | back (D-0095): orders that **move allies between ranks** (D-0101), debuffs foes, some buffs | STR + INT |
 | **Leadership** | your side: party auras, Resolve, focus-fire orders; rare, weak stress healing (D-0062); doesn't move allies (D-0101) | CHA |
 | **Performance** | songs, Haste, distraction; rare, weak stress healing | DEX + CHA |
 | **Animal Companion** | a fighting pet, like the Houndmaster (no rank of its own) | CHA |
-| **Dirty Fighting** | their side (was Villainy, D-0074): debuffs (Cursed, Weak), Marked, yanking foes forward (D-0101) | STR + DEX (D-0098) |
-| **Retaliation** | (was Counter, D-0098) counters, ripostes, punishing foes that hit you or a neighbor; archers shoot back | DEX + CON |
+| **Dirty Fighting** | their side (was Villainy, D-0074): debuffs (Cursed, Weak), Marked, yanking foes forward (D-0101) | STR + DEX (D-0098 → D-0200) |
+| **Retaliation** | (was Counter, D-0098 → D-0200) counters, ripostes, punishing foes that hit you or a neighbor; archers shoot back | DEX + CON |
 | **Stealth** | hiding, ambush strikes | DEX |
 | **Doctor** | healing: single-target heals, Regen, cures, minor area heals; **some** abilities have limited uses (emergency kits, D-0062); Alchemy is the limited-use skill | INT |
 | **Alchemy** | potions, poisons, flasks; limited uses per quest | INT |
-| **Fire Magic** | fire damage, burns (D-0070) | STR + INT |
+| **Fire Magic** | fire damage, burns (D-0070 → D-0187) | STR + INT |
 | **Frost Magic** | frost damage, Chilled blunts foes (D-0194), slows and stuns by tokens | DEX + INT |
-| **Concentration** | (D-0098) empowers your next action, any ability, weapon or spell: charge the next ability, cut a cooldown, repeat the last, act twice, recover a per-quest use (Claude's draft). Skins: Meditation, Monastic Training, Clear Mind | INT |
+| **Concentration** | (D-0098 → D-0200) empowers your next action, any ability, weapon or spell: charge the next ability, cut a cooldown, repeat the last, act twice, recover a per-quest use (Claude's draft). Skins: Meditation, Monastic Training, Clear Mind | INT |
 | **Lightning Magic** | lightning damage, chains | INT |
 | **Holy Magic** | healing, blessing, warding off the dead; deals mostly Physical | CHA |
 | **Dark Magic** | curses, necromancy, pacts; deals Chaos; **its abilities cost stress** (D-0072) | CHA + CON |
-| **Carousing** | (D-0099) **doping** (designer): drink or take something for a big self-buff, then pay after (drink, war-mushrooms, stimulants, pain-killing herbs); **all its abilities are one-time uses** (bottles, per quest): liquid courage (no stress gain for a few turns), drunken sway (Dodge), spit a burning spirit (Fire), share a flask, a hangover after (Claude's draft). Skins: Tavern Brawler, Sailor's Grog, Dwarven Stout, Berserker Mushrooms, War-Snuff, Combat Chems. Alchemy brews and throws; Carousing takes it and pushes through | CHA + CON |
+| **Carousing** | (D-0099 → D-0200) **doping** (designer): drink or take something for a big self-buff, then pay after (drink, war-mushrooms, stimulants, pain-killing herbs); **all its abilities are one-time uses** (bottles, per quest): liquid courage (no stress gain for a few turns), drunken sway (Dodge), spit a burning spirit (Fire), share a flask, a hangover after (Claude's draft). Skins: Tavern Brawler, Sailor's Grog, Dwarven Stout, Berserker Mushrooms, War-Snuff, Combat Chems. Alchemy brews and throws; Carousing takes it and pushes through | CHA + CON |
+| **Beast Blood** | (D-0200) **exclusive:** offered only to beast races (wolfkin, catfolk) and shapeshifters (werewolves): the hunter; marks its prey, pounces forward onto it, bites to bleed | DEX + STR |
+| **Ancient Blood** | (D-0200) **exclusive:** offered only to the old-blood race (dragonkin) and shapeshifters: breath in its bloodline's element, self-mending blood, hard skin, roars; no strikes | INT + CON |
 
 **Weapon skills are styles (D-0090). At most one per merc:** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting or Throwing (D-0091); the rest combine freely. Weapon flavor (axe, hammer, sword) comes from modifiers and the AI's pick and name. Attributes of the new ones: Claude's draft.
 
-**Damage types (D-0070):** Physical, Fire, Frost, Lightning, Chaos. Poison and bleed are statuses. **One status per damage type** (designer, 2026-10-22): Physical → Bleed, Chaos → Poison, Fire → Burn, Lightning → Shocked, Frost → Chilled. What each does: [statuses.md](statuses.md) (Chilled blunts the holder's damage, D-0194).
+**Damage types (D-0070 → D-0187):** Physical, Fire, Frost, Lightning, Chaos. Poison and bleed are statuses. **One status per damage type** (designer, 2026-10-22): Physical → Bleed, Chaos → Poison, Fire → Burn, Lightning → Shocked, Frost → Chilled. What each does: [statuses.md](statuses.md) (Chilled blunts the holder's damage, D-0194).
 
 ### Check skills (11)
 
-No abilities; flipped in check nodes (D-0059). **3 per merc** (D-0083). Attributes: D-0099.
+No abilities; flipped in check nodes (D-0059). **3 per merc** (D-0083). Attributes: D-0099 → D-0200.
 
 | skill | covers | attr |
 |---|---|---|
 | **Athletics** | climbing, swimming, running, hauling | STR |
 | **Survival** | foraging, camping, weather, terrain, trails | DEX + CON |
 | **Perception** | spotting ambushes, keeping watch, searching (was Awareness) | DEX |
-| **Thievery** | (was Roguery, D-0099) locks, pockets, traps, forgery | DEX |
+| **Thievery** | (was Roguery, D-0099 → D-0200) locks, pockets, traps, forgery | DEX |
 | **Streetwise** | rumors, finding people, city ways | CHA + INT |
 | **Persuasion** | charm, diplomacy, haggling, appraising (+ Bargaining) | CHA |
 | **Intimidation** | threats, interrogation, lies, bluffs, disguises (+ Deception) | STR + CHA |
@@ -115,9 +117,9 @@ Two random draws over the six stats at recruitment. They may land on the same st
 
 Expected gain per level: a ++ stat +1.00 (others +0.5); two + stats about +0.875 each (others about +0.42), with five stats; slightly less on the others with six.
 
-**Skills are dealt by the engine and picked by the AI** at recruitment (D-0114), no talent lean, **in one ask** (designer): from a battle deal (working: 8, at least 3 weapon or magic) it picks the 2 starting skills and the 3 the Lv 3 offer will show, and from a check deal (8) the 2 starting and the 3 for Lv 5; **one starting battle skill is always a weapon or magic skill**. **The player's choice is a skill** (D-0102, replaces D-0035): a merc **starts with 2 battle skills and 2 check skills**, gains **a new battle skill at Lv 3** and **a new check skill at Lv 5**. Each is a **pick of 1 of 3** (D-0104), hidden until then, rolled at recruitment (weighted by race and background, from skills the merc lacks).
+**Skills are dealt by the engine and picked by the AI** at recruitment (D-0114), no talent lean, **in one ask** (designer): from a battle deal (working: 8, at least 3 weapon or magic) it picks the 2 starting skills and the 3 the Lv 3 offer will show, and from a check deal (8) the 2 starting and the 3 for Lv 5; **one starting battle skill is always a weapon or magic skill**. **The player's choice is a skill** (D-0102, replaces D-0035 → D-0102): a merc **starts with 2 battle skills and 2 check skills**, gains **a new battle skill at Lv 3** and **a new check skill at Lv 5**. Each is a **pick of 1 of 3** (D-0104), hidden until then, rolled at recruitment (weighted by race and background, from skills the merc lacks).
 
-## Stars (D-0067, D-0069)
+## Stars (D-0067 → D-0069, D-0069)
 
 - **Every skill has a star**, 1★–5★ in half steps (talent), battle and check skills alike (D-0069). **The star sets the skill's XP gain** (how fast it levels). A battle skill's star also sets its abilities' modifier odds: 0–4 modifiers, more at higher stars (four on about 0.1% of a 5★ skill's abilities). Working odds: E-0004 `halfstar.mjs`, now per skill.
 - **A merc's star** (1★–5★, half steps, rolled at recruitment) makes their skills likelier to roll high stars. Higher stars get more common as the game goes on.
@@ -127,23 +129,23 @@ Expected gain per level: a ++ stat +1.00 (others +0.5); two + stats about +0.875
 
 What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…) is what they know.
 
-- Every merc's **first ability is a 0-cooldown attack**, a normal ability: from their skills (most skills have one, e.g. Light Weapons' Double Attack) or, as a fallback, a **generic** attack anyone can get (Smash, Kick) (D-0050); generic bases can also come up, rarely, on any level up (D-0051).
+- Every merc's **first ability is a 0-cooldown attack** from a weapon or magic skill (one starting battle skill always is one, D-0114; D-0104). **Generic** bases (Smash, Kick) can be dealt, rarely, like any other base (D-0050, D-0051). There is no built-in fallback attack outside the four slots (D-0157 → D-0173).
 - The player sees only the AI name, never the base (D-0048).
 - Only **battle skills** give abilities (D-0058). Each has **about 10–20 base abilities** (designer 2026-10-23: 10–30 in the final game; a default attack is any 0-cooldown damaging ability, so a skill may have several; not yet a decision); weapon flavor (axe, hammer, sword) comes from modifiers and the AI's pick (D-0090).
 - **Rolled at recruitment** (D-0104): the skill offers and the bases and mods for all five abilities of each battle skill; the AI picks and names them all when the merc is made, and skill level ups only reveal them. **A weapon or magic skill's first ability has 0 cooldown** (D-0104).
-- **Some battle-skill level ups give a new ability** from that skill, not every one (D-0069) at **skill levels 1, 2, 4, 7 and 10** (D-0175), so the first level up after the first quest fills all four slots (designer), with modifiers by the skill's star. A merc level up gives attributes only. The engine deals the AI a few random bases from that skill that fit their weapon; the AI picks one that fits the merc's theme and renames it. **Never the same base twice.**
+- **Some battle-skill level ups give a new ability** from that skill, not every one (D-0069) at **skill levels 1, 2, 4, 7 and 10** (D-0175), so the first level up after the first quest fills all four slots (designer), with modifiers by the skill's star. A merc level up gives attributes only. Which ability each level gives was rolled and AI-picked at recruitment (D-0104); the level up reveals it.
 - A merc **equips four** abilities.
 - An ability is a fixed base plus modifiers, named by the AI (D-0025, proposed). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
-- **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses, landing and resistances: [statuses.md](statuses.md) (D-0177 to D-0183).
-- **Support rides the merc's own attack** (D-0121 → D-0173): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
-- **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
-- **Passives are traits** (D-0039, D-0145, D-0146, D-0148): see §Traits.
+- **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses, landing and resistances: [statuses.md](statuses.md) (D-0177 → D-0186 to D-0197, D-0204).
+- **Support rides the merc's own attack** (D-0121 → D-0173): a guard, Block, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
+- **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115 → D-0178). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121 → D-0173, D-0072).
+- **Passives are traits** (D-0039, D-0145, D-0146 → D-0148, D-0148): see §Traits.
 
-## Traits (D-0145, D-0146, D-0148, D-0149)
+## Traits (D-0145, D-0146 → D-0148, D-0148, D-0149)
 
-- **Kinds:** gender (flavor only, D-0110), race, background, body, personality, injuries (D-0131). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
+- **Kinds:** gender (flavor only, D-0110), race, background, body, personality, injuries (D-0131 → D-0173). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
 - **The engine rolls every trait** in v4; the AI writes around them (to be revisited so traits fit how the merc was found).
-- **A passive never touches stat or skill coins, except race's +1 / −1** (D-0040, D-0110). **Race is that shift only**, no passive.
+- **A passive never touches stat or skill coins, except race's +1 / −1** (D-0040 → D-0110, D-0110). **Race is that shift only**, no passive.
 - **A trait's star is its rarity** (D-0148): fixed, 1★–5★, the effect never scales. **1★ is for drawbacks.** Race and gender are starless (D-0111). Rolls use 1★ 50%, 2★ 30%, 3★ 13%, 4★ 5%, 5★ 2% (working), renormalized over the stars a kind has, shifted toward rarer stars by the merc's star.
 - **Every lean is ×1.5:** background → skills and personality, race → background, top stat → body end.
 - Sizes are working numbers for the balance pass.
@@ -194,8 +196,8 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
   - **further stress hits HP:** each stress hit takes that many percent of max HP (+15 stress → 15% of max HP);
   - **out of control:** the merc makes their own 0-cooldown attack on a foe the engine picks, with a **chance to freeze** and do nothing (working 25%);
   - **refuses quests** until rest or the Tavern brings stress below 100; relief below 100 mid-fight gives control back.
-- **It falls** with rest in base buildings, the Tavern, Leadership and Performance abilities; personality traits change how fast it builds or falls (D-0146).
-- **No quirks.** **No stat touches stress** (D-0079: "stress is stress").
+- **It falls** with rest in base buildings, the Tavern, Leadership and Performance abilities; personality traits change how fast it builds or falls (D-0146 → D-0148).
+- **No quirks.** **No stat touches stress** (D-0079 → D-0200: "stress is stress").
 
 ## Currencies (D-0152)
 
@@ -207,7 +209,7 @@ Rare quest drops, Path of Exile style; the endgame chase. Names are working. **P
 
 ## The recruit's gacha (E-0011)
 
-Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), background, personality (1–3), body (D-0145, D-0146, D-0148). Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
+Rolled when a merc is generated, in order: race (and a human's people); merc star (by game progress); starting stats (D-0113) and two talents; skills (2 battle, one weapon or magic, + 2 check) and the Lv 3 / Lv 5 offers, engine-dealt and AI-picked (D-0114); skill stars around the merc's star; all five abilities per battle skill with mods (D-0104); traits: gender (flavor), race (no star, D-0111), background, personality (1–3), body (D-0145, D-0146 → D-0148, D-0148). Working odds: E-0011 `recruit.mjs` (human 40%, other races 12% each; skill and trait stars: same as the merc 45%, ±½★ 20% each, ±1★ 7.5% each).
 
 ## Open
 

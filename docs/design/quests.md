@@ -4,13 +4,13 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 
 ## The board (D-0122)
 
-- **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131).
-- **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131, D-0163).
+- **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131 → D-0173).
+- **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131 → D-0173, D-0163).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
-- **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
-- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0165 → D-0173, D-0163). No tutorial in the prototype (D-0165).
+- **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131 → D-0173). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
+- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0165 → D-0173, D-0163). No tutorial in the prototype (D-0165 → D-0173).
 
-## The quest line (D-0057, D-0059, D-0131)
+## The quest line (D-0057, D-0059, D-0131 → D-0173)
 
 A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 - **Short:** `FIGHT – CHECK – FIGHT`
@@ -20,27 +20,30 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); level and stars make the longer one likelier.
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
-- **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
+- **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
 - **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
-- **Every merc starts a quest at full HP;** injuries and stress carry (D-0163). 
+- **Every merc starts a quest at full HP;** injuries and stress carry (D-0163).
+- **The `???` node** is rolled when the quest is made, a fight or a check at 50 / 50, and shown on arrival (D-0059, D-0203).
+- **Check results** (D-0203): the node's text names one outcome each way. Pass: the node's gold share again, or a random good token on every goer (or a bad one on every foe) at the next fight's start, or the next `???` revealed. Fail: the picked merc loses 20% of max HP, or +15 stress, or the next fight's pack gets +1★.
+- **Squad size is exact;** with too few able mercs a quest can't be taken (D-0203).
 
-## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0165 → D-0173)
+## Winning, retreating, losing (D-0125, D-0126, D-0131 → D-0173, D-0165 → D-0173)
 
 - **Win:** the full reward.
 - **Retreat always succeeds** and is never automatic: retreating in time is the player's job (D-0166).
 - **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no new injuries**, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0163).
 - **Wipe** (the whole squad dead): 20% of the gold found so far.
-- **Death's Door** (D-0165 → D-0173, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0, also after the fight (working, D-0173). **Every hit taken on Death's Door is another injury, a damage-over-time tick included; all ailments tick once together, so one injury (D-0196). Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good.** No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
+- **Death's Door** (D-0165 → D-0173, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0, also after the fight (working, D-0173). **Every hit taken on Death's Door is another injury, a damage-over-time tick included; all ailments tick once together, so one injury (D-0196). Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good,** and so does reaching 0 HP with 3 injuries already (D-0203). "Downed" in stress rules means entering Death's Door. No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
 - **Losing is painful** (designer): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
 
-**Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
+**Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131 → D-0173): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
 
-## Rewards (D-0126, D-0131, D-0133)
+## Rewards (D-0126, D-0131 → D-0173, D-0133)
 
-- Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165).
+- Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
 - **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × length factor (Short 0.55, Medium 1, Long 1.8), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
-- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0165).
+- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0165 → D-0173).
 
 ## Text (D-0123, D-0132)
 
@@ -64,4 +67,4 @@ Sample (designer-approved):
 
 ## Fights in brief
 
-Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041 → D-0171). **A squad fills ranks from the front, no gaps** (ranks 1 to n, in the player's order), so push and pull keep their value. Speed ties go to the merc, then higher DEX (D-0163). A merc with nothing that reaches has nothing to do; there is no fallback attack, and losing that way is the game (D-0165). Foes: design/enemies.md.
+Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041 → D-0174). **A squad fills ranks from the front, no gaps** (ranks 1 to n, in the player's order), so push and pull keep their value. Speed ties go to the merc, then higher DEX (D-0163). A merc with nothing that reaches has nothing to do; there is no fallback attack, and losing that way is the game (D-0165 → D-0173). **A merc's turn:** an equipped ability usable from its rank that reaches a target, or pass; retreat at the start of any merc's turn (D-0203). **Engine defaults** (D-0203): crits (a merc crit makes every coin of that hit heads, 5% per hit; a foe crit ×1.5, 5%, never on a shown hit), turn order (mercs flip DEX coins, foes use a flat role speed; highest first; Haste first, Slow last), foe AI (E-0012's policy; regular moves hidden, a boss's shown), and the damage order: coins or flat hit × increased × more (Strength / Weak, Death's Door's 25% less, foe crit) → cap against the merc's max HP (foe hits: 40% hidden, 50% shown) → × (1 − Defense) → × Block / Vulnerable → − the attacker's Chilled → + the target's Shocked → round up → shields → HP. Foes: design/enemies.md.

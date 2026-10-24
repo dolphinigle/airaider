@@ -13,22 +13,24 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 ## Landing (D-0178)
 
 - **A stack always lands.** The ability's own coin flip sets the potency; the count is fixed by the ability. Then resistance cuts the potency (rounded up, D-0169). 0 heads, no stack.
-- **A token lands on a pure %:** the ability's chance minus the target's resistance, shown before the target is picked. Buffs and moves always land.
+- **A token or a bad state lands on a pure %:** the ability's chance (working: merc cards 100%, foe cards 60%, D-0204) minus the target's resistance, shown before the target is picked. Buffs, good states and moves always land.
 
 ## Resistances (D-0179 → D-0181), all %
 
 | resistance | cuts | start |
 |---|---|---|
-| **Defense** per damage type | direct hits, and stacks of that type; cap 90%, a weakness is negative (PROT) | mercs 0% (traits, gear); foes by family, one 25% step (D-0177) |
+| **Defense** per damage type | direct hits, and stacks of that type; cap 90%, a weakness is negative (PROT) | mercs 0% (no v4 trait or gear gives it; vulnerability tokens push it below 0); foes by family, one 25% step (D-0177 → D-0186) |
 | **DoT** | Bleed, Burn and Poison potency, added to the type's Defense | 0%; rare (designer) |
 | **Debuff** | the chance of every bad token except Stun | 10% |
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
 
 ## Token rules (D-0182 to D-0187)
 
+Damage order and how tokens enter it: D-0203 (quests.md, Fights).
+
 - **Spent on use:** the attacker's tokens when it makes a damaging action, the defender's when a foe action hits it. One copy covers the whole action. DoT ticks never spend or use a token.
 - **Spent at the holder's turn start:** the rest (marked ⏱ below).
-- **Copies add uses, never strength.** Cap 3 copies (of each tier, D-0184); Stun 1.
+- **Copies add uses, never strength.** Cap 3 copies (of each tier, D-0184 → D-0187); Stun 1.
 - **Expiry:** a token not added to for 3 of its holder's turns expires; a new copy restarts the 3 turns.
 - **Opposites cancel 1 for 1:** a copy given to a unit holding its opposite removes one opposite instead.
 
@@ -42,8 +44,8 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 |---|---|---|---|---|
 | 💪 Strength | +50% damage | +75% | attacks | 🥀 Weak |
 | 🥀 Weak | −50% damage | −75% | attacks | 💪 Strength |
-| 🍀 Blessed | +15 points heads chance on its flips | +25 | attacks | 🕯 Cursed |
-| 🕯 Cursed | −15 points heads chance; on a foe, its attack misses 15% | −25; misses 25% | attacks | 🍀 Blessed |
+| 🍀 Blessed | +15 points heads chance on its flips | +25 | any action that flips coins (D-0204) | 🕯 Cursed |
+| 🕯 Cursed | −15 points heads chance; on a foe, its attack misses 15% | −25; misses 25% | any action that flips coins; a foe's attack | 🍀 Blessed |
 | 🗡 Keen | +25% crit chance | the attack crits | attacks | — |
 | 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
 | 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
@@ -55,7 +57,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −100% | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 
-A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184).
+A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184 → D-0187).
 
 **Specific** (one skill's own token):
 
@@ -63,7 +65,9 @@ A token's potency, if it has one, is fixed by the skill; only a stack's potency 
 |---|---|---|---|
 | ✊ Grappled | Unarmed | can't be moved; grapple payoffs deal more or stun | ⏱ |
 
-Candidates (checked against Darkest Dungeon 2 and Slay the Spire, E-0017): Frail (shields gained −50%), Disarmed / Silenced (boss only).
+Added by the ability port (D-0204): 💥 **Empowered** (+50% power on the next action of any kind; + tier +75%; spent on use), 🔁 **Lingering** (the next action's stacks +1 count, tokens +1 copy, states +1 turn; spent on use), 🗣 **Echo** (the next action fires twice; spent on use).
+
+Candidates (checked against Darkest Dungeon 2 and Slay the Spire, E-0017): Brittle (shields gained −50%), Disarmed / Silenced (boss only).
 
 Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed, Sundered → Vulnerable; Weakened → Weak; Blinded → Cursed; Staggered → Slow + Vulnerable on yourself.
 
@@ -73,7 +77,11 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 |---|---|
 | ↩ Riposte | strikes back at every attack, for its potency (% damage, set by the skill) |
 | 🎭 Taunt | foes must target it; giving it ends Stealth |
-| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt |
+| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt; it ends when the holder deals damage (D-0204) |
+| 🩸↩ Leech | its attacks heal 15% of the damage dealt (D-0204) |
+| 🧱 Steeled | gains no stress (D-0204) |
+| ❄🛡 Frostguard | each attacker gets Chilled (D-0204) |
+| 😤 Vengeful | each attack it takes gives it 1 Strength (D-0204) |
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
@@ -92,4 +100,4 @@ Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked
 | ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
-**On Death's Door a tick is a hit** (D-0196): all ailments tick once together, so one injury per action; Regen heals first.
+**Ailments** are the damage stacks: Bleed, Poison, Burn. **On Death's Door a tick is a hit** (D-0196): all ailments tick once together, so one injury per action; Regen heals first.

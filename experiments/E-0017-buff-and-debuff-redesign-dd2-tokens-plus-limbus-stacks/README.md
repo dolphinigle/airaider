@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: What status system replaces the DD-style durations and the E-0007 effects list, taking Darkest Dungeon 2's tokens and Limbus Company's potency × count, and with which resistances (statuses and damage types)?
 verdict: statuses are tokens (one event, plus tiers, cap 3, expire after 3 untouched turns), states (turns) and stacks (DD2 instances, tick when the holder acts); stacks always land with coin-rolled potency, tokens on a shown %; resistances are Defense per damage type (+ DoT on ailments), Debuff and Stun; all in design/statuses.md
-decisions: [D-0177, D-0178, D-0179, D-0180, D-0181, D-0182, D-0183, D-0184, D-0185, D-0186, D-0187, D-0188, D-0189, D-0190, D-0191, D-0192, D-0193, D-0194, D-0195, D-0196, D-0197]             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0177, D-0178, D-0179, D-0180, D-0181, D-0182, D-0183, D-0184, D-0185, D-0186, D-0187, D-0188, D-0189, D-0190, D-0191, D-0192, D-0193, D-0194, D-0195, D-0196, D-0197, D-0204]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -40,7 +40,7 @@ Token research (2026-10-24, darkestdungeon.wiki.gg/wiki/Tokens; slaythespire.wik
 
 Token gap check against DD2 and Slay the Spire: added Stealth (Taunt's opposite, for the Stealth skill) and Ward (StS Artifact) (designer); Crit for Keen open; Frail and Disarmed / Silenced kept as candidates.
 
-After the sim, the designer ruled tokens and stacks in quick rounds (D-0182 to D-0196): tokens spent per trigger, cap 3 per tier, plus tiers for eight tokens, expiry after 3 untouched turns, Stealth and Ward added from the DD2 / Slay the Spire gap check, Blessed and Cursed ±15 points, vulnerabilities −50% / −100%, a Death's Door ward; Riposte, Marked, Taunt, Guarded and Stealth became states; Bleed, Poison and Burn plain DoTs that tick when the holder acts, Regen first; Shocked cashes on the next direct hit, Chilled cuts the holder's damage; instances never merge (DD2, not Limbus); a DoT tick on Death's Door is one injury. Claude restated the gear mods (D-0197); `migration.md` translates every pre-v4 ability and foe effect.
+After the sim, the designer ruled tokens and stacks in quick rounds (D-0182 to D-0196): tokens spent per trigger, cap 3 per tier, plus tiers for eight tokens, expiry after 3 untouched turns, Stealth and Ward added from the DD2 / Slay the Spire gap check, Blessed and Cursed ±15 points, vulnerabilities −50% / −100%, a Death's Door ward; Riposte, Marked, Taunt, Guarded and Stealth became states; Bleed, Poison and Burn plain DoTs that tick when the holder acts, Regen first; Shocked cashes on the next direct hit, Chilled cuts the holder's damage; instances never merge (DD2, not Limbus); a DoT tick on Death's Door is one injury. Claude restated the gear mods (D-0197); `migration.md` translates every pre-v4 ability and foe effect: 267 merc abilities (172 translated, 95 unchanged), 65 mods, E-0012's foe skills, mods and riders, with 37 flags; D-0204 takes each flag's proposed fix as the v4 default.
 
 ## Verdict
 
