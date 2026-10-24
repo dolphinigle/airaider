@@ -1,11 +1,11 @@
 ---
 id: D-0158
 title: "Working calls from the paper playtest: deeds, week order, check threshold, ticket nodes, stress sizes, small rules"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: claude        # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0162# set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015]
 sources: []
 ---

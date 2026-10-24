@@ -5,8 +5,8 @@ date: 2026-10-24
 status: done           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Does the design as written run a full loop (board → squad → quest line → fights and checks → loot → recover → shop → Prestige), and where does it break?
-verdict: the design runs a full loop on paper; four design gaps ruled (D-0157, D-0159), the rest Claude's calls (D-0158, D-0160); ready for a designer-played paper session
-decisions: [D-0157, D-0158, D-0159, D-0160]
+verdict: the design runs a full loop on paper; four design gaps ruled (D-0157, D-0159), the rest Claude's calls (D-0158, D-0160); run 3 ran 10 weeks clean; two feel questions for the designer before a designer-played session
+decisions: [D-0157, D-0158, D-0159, D-0160, D-0161, D-0162]
 commit: 8b5e1a4
 ---
 
@@ -57,4 +57,6 @@ Run 1: the loop runs; gaps ruled the same day.
 
 **Run 2** (`play-log-run2.md`, weeks 1–4, rules through D-0159): the tutorial teaches fight → check → ticket → hire → Training Hall; squads of 3 with front-filled ranks end run 1's dead turns; mid-fight retreat with a ticket pinned to the room gave the best decision of both runs; injuries forced the Darkest Dungeon roster squeeze by week 4 (hire more or skip a week); gold tight but workable; stress moves (38–58 by week 3). New Claude calls (D-0160): ticket facts rolled when the quest is made, one flip per hit, no merc XP on retreat, deeds count from the game's start.
 
-Ready for the designer to play with Claude as the prototype.
+Then the designer dropped the tutorial and made every quest 3 mercs from week 1 (D-0161), and asked for 10 weeks by Claude first.
+
+**Run 3** (`play-log-run3.md`, weeks 1–10): the loop ran clean to Tier IV (II / III / IV at weeks 2 / 4 / 6), four mercs at Lv 4, 8 wins, 1 retreat, 1 skipped recovery week, 0 wipes. Worked: squad composition as a puzzle (too many front-liners; an archer hire and Warfare swaps fix it), the boss frame plus a killable source, retreat with pinned tickets, stress at 100. For the designer: recruits join at Lv 1 and never catch up (Gorm still Lv 1 at week 10; proposal: arrive at median − 1); squads of 4 on a thin roster spiral into stress (one retreat put three mercs at 91–98). Claude's calls restated in D-0162 (deed III win 5 quests; downed mercs get up after the fight; pulled results wait a week; skill XP per E-0010).
