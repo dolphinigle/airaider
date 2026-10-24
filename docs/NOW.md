@@ -15,21 +15,23 @@ Claude's plan; each step ends playable as text and playtested by playing. How to
 1. ✅ **Fight engine:** 267 abilities, foes, D-0206 mods, packs, bosses, statuses, Death's Door; Darkest Dungeon-style fight screen.
 2. ✅ **Quest loop:** board, reserve, quest lines, checks, rewards, retreat, wipe, XP.
 3. ✅ **The week and the base:** nine buildings, week actions, Training Hall, recruiting, Forge, Mine, Merchant, Prestige and deeds; town, board, road and shop screens.
-4. **AI text** (building): quest cards, run lines, recruits, materials, kits on `gpt-6-luna`; the recruit-skill switch (v4-scope owed item 1).
-5. **The designer plays;** a balance pass from play (v4-scope owed item 2); checkpoint tag `v4-playable`.
+4. ✅ **AI text:** quest cards, run lines, foe names and flavor picks, recruits, materials, kits on `gpt-6-luna` through a local proxy; offline fallback text; the recruit-skill switch built (AI picks are the default; side-by-side in `v4/test/recruit-switch.md`).
+5. ✅ A balance pass on Claude's working numbers (`v4/test/balance/report.md`) and a first-time-player GUI review; tag **`v4-playable`**. **Now: the designer plays** (`v4/NOTES.md` "How to play": `cd v4 && npm install && npm run gui`), then a balance pass from that play.
 
 Rulings made during the build: a new decision, plus a line in v4-scope's "Changed during v4". Build playtests: E-0018.
 
 ## Waiting on the designer
 
-Questions from the build playtests (E-0018; details in `v4/test/playtest-step2-3.md`), none blocking:
-1. Should the quest preview show each check's pass and fail outcome before departure?
-2. Medium and Long rooms play as a retreat-or-die gate (no HP between nodes, small heals, Death's Door with Bleed or Poison nearly fatal). Intended, or should something give?
-3. Should the first quest's XP reach the first level up even for a low-INT merc (today 81–97/100)?
-4. Should the board's bottom quest ignore a fresh Lv 1 recruit far below the rest (Beneath me makes it unplayable for the others)?
-5. Foe stars come from the threat budget, so a 1★ quest can hold a 5★ foe with three mods. Intended?
-6. Barracks start at 6 beds while squads of 4 come at Tier III: start at 8, or squads of 4 later?
-7. Stress outruns recovery (rest −8, Tavern 0.25 P): mercs sit at 90–100 stress by weeks 8–12. The fix touches your numbers (rest, Tavern) or Claude's working stress sizes (D-0163); see the balance pass.
+**Play v4** (`cd v4 && npm install && npm run gui`, http://localhost:5174). Then these, none blocking; evidence in E-0018, `v4/test/playtest-step2-3.md` and `v4/test/balance/report.md` (P1–P6):
+1. **Long quests can't be won** (a decent auto-player wins ~10–13%): the boss comes after 5–6 fights with no HP back. Boss HP 1.5 → 1 pack (D-0117), a Long line one hallway shorter, or a rest at the `???` node? (P1)
+2. **Fights are short** (hallway 3.2 rounds, room 3.2, boss 3.7). Foe HP ×1.25 with foe hit 0.22 → 0.18 gives 3.8 / 4.1 / 5.0 rounds at the same win rates. (P2)
+3. **First level up at low INT:** 37% of Lv 1 mercs end their first on-level win at 91–97/100 XP. Make the first quest always enough? (P3)
+4. **A roster of 8 is out of reach:** gold, not beds, caps it near 5 (income 36–50 gold a week vs a 40-gold ticket plus a 31–85 hire). Cheaper hires or better Short pay? (P4)
+5. **Retreat (+20 stress) is now the biggest stress source** (11 a week across the roster after the balance pass). +15 or +10? (P5)
+6. **Brutes are nearly gone** from packs at the new pack budget (1%, was 15%); Shorts carry no foe mods. Lower the Brute's threat price, or give rooms more budget? (P6)
+7. Should the quest preview show each check's pass and fail outcome before departure?
+8. Should the board's bottom quest ignore a fresh Lv 1 recruit (about one board slot in five sits 3+ levels under the main squad, so Beneath me hits everyone)?
+9. Recruit skills: keep AI-picked (more coherent with background) or engine-picked?
 
 Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
 

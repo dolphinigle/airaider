@@ -9,6 +9,7 @@ import { FAMILY_COLOR, loadManifest, spriteTint, type Manifest } from './look';
 const tintStyle = (u: Unit): CSSProperties | undefined => { const t = spriteTint(u); return t ? ({ ['--tint' as string]: t } as CSSProperties) : undefined; };
 import { familyDefense, nodeViews, poseUrl, stars, type Pose } from './camp-look';
 import { AiText, aiId } from './text-ai';
+import { TERM, familyTip } from './glossary';
 
 export const byId = (camp: Camp, id: string): Unit | undefined => camp.roster.find(u => u.id === id);
 
@@ -37,7 +38,7 @@ export function Figure({ u, m, pose = 'idle', className = '' }: { u: Unit; m: Ma
 export function Pips({ stress }: { stress: number }) {
   const full = Math.floor(stress / 10);
   return (
-    <div className={`cpips ${stress >= 100 ? 'max' : ''}`} title={`Stress ${stress}/100`}>
+    <div className={`cpips ${stress >= 100 ? 'max' : ''}`} title={`Stress ${stress}/100\n${TERM.stress}`}>
       {Array.from({ length: 10 }, (_, i) => <i key={i} className={i < full ? 'on' : ''} />)}
     </div>
   );
@@ -46,7 +47,7 @@ export function Pips({ stress }: { stress: number }) {
 export function HpBar({ u }: { u: Unit }) {
   const pct = u.maxHp ? Math.max(0, Math.min(100, (u.hp / u.maxHp) * 100)) : 0;
   return (
-    <div className={`chp ${u.deathsDoor ? 'dd' : ''}`}>
+    <div className={`chp ${u.deathsDoor ? 'dd' : ''}`} title={u.deathsDoor ? TERM.deathsDoor : `${u.hp}/${u.maxHp} HP\n${TERM.hp}`}>
       <div className="chp-fill" style={{ width: `${pct}%` }} />
       <span>{u.deathsDoor ? "Death's Door" : `${u.hp}/${u.maxHp}`}</span>
     </div>
@@ -61,7 +62,7 @@ export function XpBar({ u }: { u: Unit }) {
   const need = xpToNext(u.level), xp = u.career?.xp ?? 0;
   const pct = need === Infinity ? 100 : Math.min(100, (xp / need) * 100);
   return (
-    <div className={`xpbar ${levelsReady(u) > 0 ? 'full' : ''}`}>
+    <div className={`xpbar ${levelsReady(u) > 0 ? 'full' : ''}`} title={TERM.xp}>
       <div className="xp-fill" style={{ width: `${pct}%` }} />
       <span>{need === Infinity ? 'max level' : `XP ${xp}/${need}`}</span>
     </div>
@@ -69,7 +70,7 @@ export function XpBar({ u }: { u: Unit }) {
 }
 
 export function TicketChip({ t }: { t: Ticket }) {
-  return <span className={`tix ${t.kind}`} title={t.line}>🎟 {t.kind === 'recruit' ? 'Recruit' : `Lv ${t.level} material`} ≥{stars(t.star)}</span>;
+  return <span className={`tix ${t.kind}`} title={`${t.line.replace(/^🎟\s*/, '')}\n${t.kind === 'recruit' ? 'A recruit ticket: spend it at the Recruiting Hall to meet a recruit of at least these stars (hiring costs gold).' : 'A material ticket: spend it at the Forge to find a material of this level and at least these stars, then forge a kit from it.'}`}>🎟 {t.kind === 'recruit' ? 'Recruit' : `Lv ${t.level} material`} ≥{stars(t.star)}</span>;
 }
 
 export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Quest; camp: Camp; run?: QuestRun | null; reserved?: boolean; children?: ReactNode; compact?: boolean }) {
@@ -84,7 +85,7 @@ export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Qu
         <AiText id={aiId.quest(q.id)} className="qc-emoji emo">{q.text.emoji}</AiText>
         <div className="qc-titles">
           <div className="qc-title"><AiText id={aiId.quest(q.id)} quill>{q.text.title}</AiText></div>
-          <div className="qc-meta">Lv {q.level} · <span className="qc-stars">{stars(q.star)}</span> · {q.length}</div>
+          <div className="qc-meta"><span title="Quest level: foes are this level. Mercs far above it gain stress.">Lv {q.level}</span> · <span className="qc-stars" title={TERM.questStar}>{stars(q.star)}</span> · <span title={`${q.length}: ${q.nodes.length} stops on the road`}>{q.length}</span></div>
         </div>
       </div>
       <div className="qc-hook"><AiText id={aiId.quest(q.id)}>{q.text.hook}</AiText></div>
@@ -92,20 +93,20 @@ export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Qu
         {nodes.map((n, i) => (
           <span key={i} className="qc-node-wrap">
             {i > 0 && <span className="qc-dash">─</span>}
-            <span className={`qc-node ${n.hidden ? 'hidden' : ''} ${n.done ? 'done' : ''} ${n.now ? 'now' : ''}`} title={`${n.name}${n.ticket ? ' · holds a ticket' : ''}`}>
+            <span className={`qc-node ${n.hidden ? 'hidden' : ''} ${n.done ? 'done' : ''} ${n.now ? 'now' : ''} ${q.nodes[i]!.kind === 'check' && !n.hidden ? 'check' : ''}`} title={nodeTip(q, i, n)}>
               <span className="emo">{n.icon}</span>{n.ticket && <i className="qc-tix emo">🎟</i>}
             </span>
           </span>
         ))}
       </div>
       <div className="qc-facts">
-        <span title="Squad size">{Array.from({ length: q.size }, (_, i) => <span key={i} className="emo">👤</span>)}</span>
-        <span style={{ color: FAMILY_COLOR[q.family] }}><span className="emo">{FAMILY_EMOJI[q.family] ?? ''}</span> {q.family}</span>
-        {!run && <span className={left <= 1 ? 'qc-exp soon' : 'qc-exp'}>⏳ {left <= 1 ? 'this week' : `${left} weeks`}</span>}
+        <span title={`Takes ${q.size} mercs`}>{Array.from({ length: q.size }, (_, i) => <span key={i} className="emo">👤</span>)}</span>
+        <span style={{ color: FAMILY_COLOR[q.family] }} title={familyTip(q.family)}><span className="emo">{FAMILY_EMOJI[q.family] ?? ''}</span> {q.family}</span>
+        {!run && <span className={left <= 1 ? 'qc-exp soon' : 'qc-exp'} title={left <= 1 ? 'Leaves the board when this week ends (reserve it to keep it)' : `Stays on the board ${left} weeks`}>⏳ {left <= 1 ? 'this week' : `${left} weeks`}</span>}
       </div>
       {!compact && <div className="qc-def">{fd.weak.length > 0 && <>weak to <b>{fd.weak.join('/')}</b></>}{fd.weak.length > 0 && fd.resist.length > 0 && ' · '}{fd.resist.length > 0 && <>resists <b>{fd.resist.join('/')}</b></>}</div>}
       <div className="qc-loot">
-        <span className="qc-gold"><i className="coin-ico" />{q.gold}</span>
+        <span className="qc-gold" title="Gold reward, shared out node by node; a retreat keeps what was found"><i className="coin-ico" />{q.gold}</span>
         {q.tickets.map((t, k) => <TicketChip key={k} t={t} />)}
       </div>
       {children && <div className="qc-actions">{children}</div>}
@@ -113,9 +114,9 @@ export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Qu
   );
 }
 
-export function RosterBar({ camp, m, onClick, badge, selected, draggable, label, extra }: {
+export function RosterBar({ camp, m, onClick, badge, selected, draggable, label, extra, ranks }: {
   camp: Camp; m: Manifest | null; onClick: (u: Unit) => void; badge: (u: Unit) => { text: string; cls: string } | null;
-  selected?: (u: Unit) => boolean; draggable?: (u: Unit) => boolean; label?: string; extra?: (u: Unit) => ReactNode;
+  selected?: (u: Unit) => boolean; draggable?: (u: Unit) => boolean; label?: string; extra?: (u: Unit) => ReactNode; ranks?: boolean;
 }) {
   const list = [...camp.roster.filter(u => !u.dead), ...camp.roster.filter(u => u.dead)];
   return (
@@ -128,10 +129,10 @@ export function RosterBar({ camp, m, onClick, badge, selected, draggable, label,
           return (
             <div key={u.id} className={`rcard ${u.dead ? 'dead' : ''} ${selected?.(u) ? 'sel' : ''} ${drag ? 'can-drag' : ''}`} onClick={() => onClick(u)}
               draggable={drag} onDragStart={(e: DragEvent) => { e.dataTransfer.setData('text/merc', u.id); e.dataTransfer.effectAllowed = 'move'; }}>
-              <Portrait u={u} m={m} pose={u.dead || u.deathsDoor ? 'hurt' : 'idle'} />
+              <div className="rc-pwrap"><Portrait u={u} m={m} pose={u.dead || u.deathsDoor ? 'hurt' : 'idle'} />{ranks && !u.dead && <RankFit u={u} />}</div>
               <div className="rc-info">
                 <div className="rc-name"><AiText id={aiId.recruit(u.id)}>{u.name}</AiText></div>
-                <div className="rc-lv">Lv {u.level} <span className="stars">{stars(u.star ?? 1)}</span>{b && <span className={`rc-badge ${b.cls}`}>{b.text}</span>}</div>
+                <div className="rc-lv">Lv {u.level} <span className="stars" title={TERM.mercStar}>{stars(u.star ?? 1)}</span>{b && <span className={`rc-badge ${b.cls}`}>{b.text}</span>}</div>
                 {!u.dead && <HpBar u={u} />}
                 {!u.dead && <div className="rc-row"><Pips stress={u.stress} />{u.injuries.length > 0 && <span className="rc-inj" title={u.injuries.join(', ')}>🩹{u.injuries.length}</span>}</div>}
               </div>
@@ -156,4 +157,29 @@ export function weekBadge(camp: Camp, u: Unit): { text: string; cls: string } | 
   if (camp.phase === 'week' || camp.phase === 'prep') return { text: '💤 Rest', cls: 'rest' };
   if (levelsReady(u) > 0) return { text: '⬆ Level up', cls: 'lvl' };
   return null;
+}
+
+/** a node's tooltip: what waits there and what it holds */
+function nodeTip(q: Quest, i: number, n: ReturnType<typeof nodeViews>[number]): string {
+  const node = q.nodes[i]!;
+  const what = n.hidden ? '??? Unknown: a fight or a check, revealed when the squad gets there'
+    : node.kind === 'check' ? `${node.check!.skill} check: the merc with the best odds flips coins; pass for a reward, fail for a cost`
+    : node.kind === 'boss' ? 'Boss fight: the quest\'s end' : node.kind === 'room' ? 'Room: a fight against a full pack (4 ranks)' : 'Fight: a hallway pack (3 foes)';
+  return `${what}${n.ticket ? '\n🎟 holds a ticket' : ''}`;
+}
+
+/** which ranks a merc's equipped attacks work from (display only, read from the cards): rank 4 left, rank 1 right, as on the field.
+ *  A support card's rider attack works only from `rider.atkFrom` (its own `from` is where the support part works). */
+export function rankFit(u: Unit): Set<number> {
+  const out = new Set<number>();
+  for (const id of u.equipped) { const a = u.abilities.find(x => x.id === id); if (a?.hit || a?.rider) for (const r of a.rider?.atkFrom ?? a.from) out.add(r); }
+  return out;
+}
+export function RankFit({ u, at }: { u: Unit; at?: number }) {
+  const fit = rankFit(u);
+  return (
+    <span className={`rankfit ${at && !fit.has(at) ? 'bad' : ''}`} title={`Attacks from rank${fit.size === 1 ? '' : 's'} ${[...fit].sort().join(', ') || 'none'}${at && !fit.has(at) ? `\nNo attack works from rank ${at}: move this merc` : ''}`}>
+      {[4, 3, 2, 1].map(r => <i key={r} className={`${fit.has(r) ? 'on' : ''} ${at === r ? 'at' : ''}`} />)}
+    </span>
+  );
 }

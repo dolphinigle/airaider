@@ -1,11 +1,12 @@
 // The base (DD's hamlet): buildings around a night square, their screens (Shop.tsx), the merc sheet. The engine holds which screen is
 // open (Campaign.open, opened with an `open` command); a building with no `open` choice right now shows its look with the choices it has.
 import { useState, type CSSProperties, type ReactNode } from 'react';
-import { able, levelsReady, roman, squadSize, TITLES } from '../engine/index';
+import { able, levelsReady, P, roman, squadSize, TITLES } from '../engine/index';
 import type { Campaign as Camp, Choice, Command, Unit } from '../engine/types';
-import { bedsInfo, slots } from '../engine/base';
+import { acceptBlock, bedsInfo, forgePrice, gearMax, prestigeInfo, slots } from '../engine/base';
 import type { Manifest } from './look';
 import { BUILDINGS, buildingOf, type BKey } from './camp-look';
+import { TERM } from './glossary';
 import { ChoiceBtn, QuestCard, RosterBar, byId, weekBadge } from './camp-ui';
 import { BuildingArt, SPOTS, TownBackdrop, artRatio } from './Town';
 import { BScreen, Barracks, Care, Forge, LeaveTown, MercDetail, Merchant, Mine, Prestige, Recruiting, Training, type Cmds } from './Shop';
@@ -42,6 +43,13 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
   const living = camp.roster.filter(u => !u.dead);
   const ready = living.filter(u => levelsReady(u) > 0).length;
   const booked = (a: string): number => living.filter(u => camp.actions?.[u.id] === a).length;
+  // the Forge's work you can do now: a ticket to pull, a pulled material you can buy, a material whose forge fee you have
+  const forgeFee = (m: { level: number; star: number }): number => forgePrice(Math.min(m.level, gearMax(camp)), m.star);
+  const forgeNow = camp.tickets.filter(x => x.kind === 'material').length
+    + (camp.pending ?? []).filter(p => p.kind === 'material' && !acceptBlock(camp, p)).length
+    + (camp.materials ?? []).filter(m => camp.gold >= forgeFee(m)).length;
+  const shortNoTicket = camp.phase === 'shop' && living.length < squadSize(camp.tier) && !camp.tickets.some(x => x.kind === 'recruit') && !(camp.pending ?? []).some(x => x.kind === 'recruit');
+  const forgeShort = (camp.materials ?? []).filter(m => camp.gold < forgeFee(m)).map(forgeFee);
 
   const click = (k: BKey): void => { setDeadSel(null); const c = openChoice(cs, B_NAME(k)); if (c) onPick(c); else setLocal(k); };
   const status = (k: BKey): { text: string; hot: boolean } => {
@@ -52,8 +60,8 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
       case 'recruit': { const t = camp.tickets.filter(x => x.kind === 'recruit').length, p = (camp.pending ?? []).filter(x => x.kind === 'recruit').length; return { text: `${t} 🎟${p ? ` · ${p} waiting` : ''}`, hot: can && (t > 0 || p > 0) }; }
       case 'infirmary': return { text: `${booked('infirmary')}/${slots(camp, 'Infirmary')} beds booked`, hot: per.infirmary.length > 0 && living.some(u => u.injuries.length) };
       case 'tavern': return { text: `${booked('tavern')}/${slots(camp, 'Tavern')} seats booked`, hot: false };
-      case 'merchant': return { text: `${(camp.stock ?? []).length} wares`, hot: can && camp.phase === 'shop' };
-      case 'forge': { const mt = (camp.materials ?? []).length + camp.tickets.filter(x => x.kind === 'material').length; return { text: mt ? `${mt} material${mt === 1 ? '' : 's'}` : `Lv ${camp.buildings.Forge ?? 1}`, hot: can && mt > 0 }; }
+      case 'merchant': return { text: `${(camp.stock ?? []).length} wares`, hot: can && shortNoTicket };
+      case 'forge': { const mt = (camp.materials ?? []).length + camp.tickets.filter(x => x.kind === 'material').length; return { text: mt ? `${mt} material${mt === 1 ? '' : 's'}` : `Lv ${camp.buildings.Forge ?? 1}`, hot: can && forgeNow > 0 }; }
       case 'mine': return { text: `${Math.round((camp.mineAcc ?? 0) * 100)}% dug`, hot: false };
       case 'training': return { text: ready ? `${ready} ready to level` : 'no one ready', hot: can && ready > 0 };
       default: return { text: '', hot: false };
@@ -76,12 +84,36 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
     if (cmds.length) onCmds(cmds);
   };
   const [hov, setHov] = useState<string | null>(null);
+  // what now: the next useful steps, each a click away (display only: read from the state and the choices)
+  const todo: { text: ReactNode; k?: BKey }[] = [];
+  const pi = prestigeInfo(camp);
+  if (camp.phase === 'week') {
+    const refuse = living.filter(u => u.stress >= 100 && camp.actions?.[u.id] !== 'tavern');
+    const hurt = living.filter(u => u.injuries.length && camp.actions?.[u.id] !== 'infirmary');
+    if (refuse.length) todo.push({ text: <>🍺 {refuse.map(u => u.name).join(', ')} at 100 stress refuse{refuse.length === 1 ? 's' : ''} quests: book the <b>Tavern</b></>, k: 'tavern' });
+    if (hurt.length) todo.push({ text: <>⚕ {hurt.map(u => u.name).join(', ')} {hurt.length === 1 ? 'is' : 'are'} injured: the <b>Infirmary</b> treats one injury (costs that merc's week)</>, k: 'infirmary' });
+    const tense = living.filter(u => u.stress >= 50 && u.stress < 100 && camp.actions?.[u.id] !== 'tavern');
+    if (tense.length && !refuse.length) todo.push({ text: <>🍺 {tense.map(u => u.name).join(', ')} {tense.length === 1 ? 'is' : 'are'} stressed: a <b>Tavern</b> week helps</>, k: 'tavern' });
+    const goable = living.filter(u => able(u) && camp.actions?.[u.id] !== 'tavern' && camp.actions?.[u.id] !== 'infirmary').length, need = squadSize(camp.tier);
+    if (goable < need) todo.push({ text: <>👤 Only {goable} merc{goable === 1 ? '' : 's'} can go; quests take {need}. Take the week off at the board, then hire in the shop phase: the <b>Merchant</b> always sells a plain recruit ticket</>, k: 'board' });
+    else todo.push(camp.board.length || camp.reserve ? { text: <>📜 Pick a quest at the <b>Notice Board</b>; mercs who stay home rest (−{P.camp.rest} stress)</>, k: 'board' } : { text: <>No quests left: take the week off at the board</>, k: 'board' });
+  } else {
+    if (shortNoTicket) todo.push({ text: <>👤 {living.length} of the {squadSize(camp.tier)} mercs a quest takes: buy a recruit ticket at the <b>Merchant</b>, then hire at the <b>Recruiting Hall</b></>, k: 'merchant' });
+    if (ready) todo.push({ text: <>⬆ {ready} merc{ready === 1 ? '' : 's'} can level up at the <b>Training Hall</b></>, k: 'training' });
+    const rt = camp.tickets.filter(x => x.kind === 'recruit').length, rp = (camp.pending ?? []).filter(x => x.kind === 'recruit').length;
+    if (rt || rp) todo.push({ text: <>🎟 {rt ? `${rt} recruit ticket${rt === 1 ? '' : 's'} to pull` : `${rp} recruit${rp === 1 ? '' : 's'} waiting`} at the <b>Recruiting Hall</b></>, k: 'recruit' });
+    if (forgeNow) todo.push({ text: <>⛓ {forgeNow} material{forgeNow === 1 ? '' : 's'} at the <b>Forge</b>: better kits raise the coin cap</>, k: 'forge' });
+    else if (forgeShort.length) todo.push({ text: <>⛓ A material waits at the <b>Forge</b>: save {Math.min(...forgeShort)} gold for the forge fee</>, k: 'forge' });
+    if (!pi.block) todo.push({ text: <>🚩 Prestige {roman(pi.next)} is ready: raise the <b>banner</b></>, k: 'prestige' });
+    else if (pi.met) todo.push({ text: <>🚩 Prestige {roman(pi.next)}'s deed is done: save {pi.price} gold for it</>, k: 'prestige' });
+    todo.push({ text: <>🛒 The <b>Merchant</b> sells tickets; then <b>Leave town</b> (top right)</>, k: 'merchant' });
+  }
   const selUnit = engineMerc ? byId(camp, engineMerc) ?? null : deadSel ? byId(camp, deadSel) ?? null : null;
   return (
     <div className="hub">
       <div className="town">
         <TownBackdrop />
-        <PrestigeBanner camp={camp} onClick={() => click('prestige')} />
+        <PrestigeBanner camp={camp} hot={camp.phase === 'shop' && !pi.block} onClick={() => click('prestige')} />
         {SPOTS.map(s => {
           const k = s.key as Exclude<BKey, 'prestige'>;
           const style: CSSProperties = { left: `${s.left}%`, bottom: `${s.bottom}%`, height: `${s.h}%`, zIndex: s.z, aspectRatio: String(artRatio(k)) };
@@ -99,18 +131,20 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
           const style: CSSProperties = { left: `${s.left}%`, bottom: `${s.bottom}%`, height: `${s.h}%`, aspectRatio: String(artRatio(k)) };
           return (
             <div key={s.key} className={`bld-tag tag-${s.key} ${st.hot ? 'hot' : ''} ${hov === s.key ? 'hov' : ''}`} style={style}>
-              <div className="sign" onClick={() => click(s.key)} onMouseEnter={() => setHov(s.key)} onMouseLeave={() => setHov(h => (h === s.key ? null : h))}>
+              <div className="sign" title={b.blurb} onClick={() => click(s.key)} onMouseEnter={() => setHov(s.key)} onMouseLeave={() => setHov(h => (h === s.key ? null : h))}>
                 <span className="sign-ico emo">{b.icon}</span>
                 <span className="sign-name">{b.name}<small>{camp.buildings[b.name] != null ? ` ${roman(camp.buildings[b.name]!)}` : ''}</small></span>
                 <span className="sign-sub">{st.text}</span>
+                {st.hot && <span className="sign-bang" aria-hidden>!</span>}
               </div>
             </div>
           );
         })}
         <div className="hub-hint">
-          {camp.phase === 'week'
-            ? (camp.board.length || camp.reserve ? <>Week {camp.week}: book the Infirmary or Tavern for mercs who stay home, then pick a quest at the <b>Notice Board</b>.</> : <>No quests left this week.</>)
-            : <>The week's quest is done. The <b>shop phase</b> costs no merc-week: train, recruit, forge, trade. Then leave town for the next week.</>}
+          <div className="hh-head">{camp.phase === 'week' ? `Week ${camp.week}: plan the week` : 'Shop phase: spend freely, it costs no merc-week'}</div>
+          <ol className="hh-list">
+            {todo.map((t, i) => <li key={i} className={t.k ? 'go' : ''} onClick={t.k ? () => click(t.k!) : undefined}>{t.text}</li>)}
+          </ol>
         </div>
         <div className="hub-orders">
           {orders.filter(c => c !== endWeek).map(c => <ChoiceBtn key={c.id} c={c} onPick={onPick} />)}
@@ -157,9 +191,9 @@ function BuildingView({ k, camp, cs, m, onPick, onClose }: { k: BKey; camp: Camp
   );
 }
 
-function PrestigeBanner({ camp, onClick }: { camp: Camp; onClick: () => void }) {
+function PrestigeBanner({ camp, onClick, hot }: { camp: Camp; onClick: () => void; hot?: boolean }) {
   return (
-    <div className="pbanner" onClick={onClick} title="Company Prestige">
+    <div className={`pbanner ${hot ? 'hot' : ''}`} onClick={onClick} title={TERM.prestige}>
       <div className="pb-pole" />
       <div className="pb-cloth">
         <div className="pb-tier">{roman(camp.tier)}</div>

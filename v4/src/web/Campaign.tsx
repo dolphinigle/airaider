@@ -7,7 +7,8 @@ import { SKILL_EMOJI } from '../engine/text';
 import type { Batch, Speed } from './Fight';
 import type { Manifest } from './look';
 import { checkFromEvents, nodeViews, stars, type BKey, type CheckMoment } from './camp-look';
-import { ChoiceBtn, Figure, HpBar, Pips, Portrait, QuestCard, RosterBar, TicketChip, XpBar, byId, useManifest, weekBadge } from './camp-ui';
+import { ChoiceBtn, Figure, HpBar, Pips, Portrait, QuestCard, RankFit, RosterBar, TicketChip, XpBar, byId, rankFit, useManifest, weekBadge } from './camp-ui';
+import { TERM } from './glossary';
 import { Hub, MercSheet, openChoice } from './Base';
 import { RevealView, revealOf, type Reveal } from './Shop';
 import { TownBackdrop } from './Town';
@@ -109,16 +110,16 @@ function TopBar({ camp, speed, setSpeed, onMenu, onPrestige, aiSwitch }: { camp:
         <div className="ctop-week">Week {camp.week}</div>
         <div className="ctop-phase">{phase[camp.phase] ?? camp.phase}</div>
       </div>
-      <button className="ctop-prestige" onClick={onPrestige} title="Company Prestige">
+      <button className="ctop-prestige" onClick={onPrestige} title={`Company Prestige ${roman(camp.tier)}\n${TERM.prestige}`}>
         <span className="cp-tier">{roman(camp.tier)}</span>
         <span className="cp-title">The {TITLES[camp.tier] ?? 'Company'}</span>
         <span className={`cp-deed ${met ? 'met' : ''}`}>{next <= 10 ? `${met ? '✔' : '📜'} Next: ${deedText(next)}` : 'Legendary tiers: gold only'}</span>
       </button>
       <div className="ctop-right">
-        <span className="ctop-res gold" title="Gold"><i className="coin-ico" />{camp.gold}</span>
-        <span className="ctop-res" title="Tickets held"><span className="emo">🎟</span>{camp.tickets.length}</span>
-        <span className="ctop-res" title="Squad size"><span className="emo">👤</span>×{squadSize(camp.tier)}</span>
-        <div className="seg" role="group" aria-label="Speed">
+        <span className="ctop-res gold" title={`${camp.gold} gold\n${TERM.gold}`}><i className="coin-ico" />{camp.gold}</span>
+        <span className="ctop-res" title={`${camp.tickets.length} ticket${camp.tickets.length === 1 ? '' : 's'} held\n${TERM.tickets}`}><span className="emo">🎟</span>{camp.tickets.length}</span>
+        <span className="ctop-res" title={`Squads of ${squadSize(camp.tier)}\n${TERM.squad}`}><span className="emo">👤</span>×{squadSize(camp.tier)}</span>
+        <div className="seg" role="group" aria-label="Speed" title="Fight and check animation speed">
           {([1, 2, 0] as Speed[]).map(s => <button key={s} className={speed === s ? 'on' : ''} onClick={() => setSpeed(s)}>{s === 0 ? 'Instant' : `${s}×`}</button>)}
         </div>
         {aiSwitch}
@@ -188,7 +189,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
         </aside>
         <section className="em-stage">
           <h2 className="em-title">Choose your squad</h2>
-          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder.</div>
+          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder. Gold dots show the ranks each merc attacks from (rank 4 left, rank 1 right).</div>
           <div className="em-ranks">
             {[...slots].reverse().map(i => {
               const id = plan.squad[i], u = id ? byId(camp, id) : undefined;
@@ -205,6 +206,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
                         <div className="em-lv">Lv {u.level} {stars(u.star ?? 1)}</div>
                         <HpBar u={u} />
                         <Pips stress={u.stress} />
+                        <div className={`em-fit ${rankFit(u).has(i + 1) ? '' : 'bad'}`}><RankFit u={u} at={i + 1} />{rankFit(u).has(i + 1) ? 'attacks from here' : `no attack from rank ${i + 1}`}</div>
                       </div>
                       <div className="em-ctrl">
                         {i < plan.squad.length - 1 && up(plan.squad[i + 1]!) && <button title="Move back a rank" onClick={() => onPick(up(plan.squad[i + 1]!)!)}>◀</button>}
@@ -225,7 +227,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
           </div>
         </section>
       </div>
-      <RosterBar camp={camp} m={m} label="Click to add or remove" onClick={clickRoster}
+      <RosterBar camp={camp} m={m} label="Click to add or remove" onClick={clickRoster} ranks
         selected={u => plan.squad.includes(u.id)} draggable={u => !!add(u.id)}
         badge={u => weekBadge(camp, u)}
         extra={u => {
@@ -279,13 +281,13 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
           {nodes.map((n, i) => (
             <div key={i} className="ms-cell">
               {i > 0 && <div className={`ms-path ${i <= run.at ? 'walked' : ''}`} />}
-              <div className={`ms-node ${n.done ? 'done' : ''} ${n.now ? 'now' : ''} ${n.hidden ? 'hidden' : ''} k-${q.nodes[i]!.kind}`} title={`${n.name} · 💰 ${n.gold}`}>
+              <div className={`ms-node ${n.done ? 'done' : ''} ${n.now ? 'now' : ''} ${n.hidden ? 'hidden' : ''} k-${q.nodes[i]!.kind}`} title={`${n.name} · ${n.gold} gold here${n.ticket && !n.done ? ' · holds a 🎟 ticket' : ''}`}>
                 <span className="emo">{n.icon}</span>
                 {n.done && <i className="ms-check">✔</i>}
                 {n.ticket && !n.done && <i className="ms-tix emo">🎟</i>}
               </div>
               <div className="ms-label">{n.name}</div>
-              {n.now && <div className="ms-flag emo">🚩</div>}
+              {n.now && <div className="ms-flag" title="The squad is here">▼</div>}
             </div>
           ))}
         </div>
@@ -380,7 +382,7 @@ function CheckView({ mo, camp, m, speed, onDone }: { mo: CheckMoment; camp: Camp
         <div className="ck-mid">
           {u && <div className={`ck-merc ${verdict ? (mo.pass ? 'pass' : 'fail') : ''}`}><Figure u={u} m={m} pose={verdict ? (mo.pass ? 'attack' : 'hurt') : 'idle'} /><div className="ck-name">{u.name}</div></div>}
           <div className="ck-coins">
-            <div className="ck-need">needs <b>{mo.need}</b> heads · {Math.round(mo.pct * 100)}%</div>
+            <div className="ck-need" title="The merc flips one coin per point of skill and stat; the check passes with enough heads">{mo.coins} coins · needs <b>{mo.need}</b> heads · {Math.round(mo.pct * 100)}% to pass</div>
             <div className="ck-row">
               {order.map((h, i) => (
                 <span key={i} className={`ccoin ${i < shown ? (h ? 'heads' : 'tails') : 'pending'}`} style={{ ['--spd' as string]: String(Math.max(1, speed)) }}>
@@ -388,7 +390,7 @@ function CheckView({ mo, camp, m, speed, onDone }: { mo: CheckMoment; camp: Camp
                 </span>
               ))}
             </div>
-            <div className={`ck-count ${heads >= mo.need ? 'ok' : ''}`}>{heads} / {mo.need}</div>
+            <div className={`ck-count ${heads >= mo.need ? 'ok' : ''}`}>{heads} <small>heads of {mo.need} needed</small></div>
           </div>
         </div>
         {verdict && (
@@ -427,6 +429,7 @@ function Reckoning({ camp, cs, m, onPick, squad, hold }: { camp: Camp; cs: Choic
   const goers = ids.map(id => byId(camp, id)).filter((u): u is Unit => !!u);
   const gold = useCount(r.gold, 1400, !hold);
   const [chron, setChron] = useState(false);
+  const tense = goers.some(u => !r.dead.includes(u.id) && u.stress >= 50); // the town's to-do list uses the same line
   const title = r.outcome === 'win' ? 'Quest Complete' : r.outcome === 'retreat' ? 'Retreat' : 'Wiped Out';
   return (
     <div className={`reckon ${r.outcome}`}>
@@ -458,7 +461,7 @@ function Reckoning({ camp, cs, m, onPick, squad, hold }: { camp: Camp; cs: Choic
                     <XpBar u={u} />
                     {levelsReady(u) > 0 && <div className="rkm-lvl">⬆ Level up ready</div>}
                     <HpBar u={u} />
-                    <div className="rkm-stress"><Pips stress={u.stress} /> {u.stress}</div>
+                    <div className="rkm-stress" title={TERM.stress}><Pips stress={u.stress} /> {u.stress}</div>
                     {u.injuries.length > 0 && <div className="rkm-inj">🩹 {u.injuries.join(', ')}</div>}
                   </>
                 )}
@@ -466,6 +469,14 @@ function Reckoning({ camp, cs, m, onPick, squad, hold }: { camp: Camp; cs: Choic
             );
           })}
         </div>
+        {(goers.some(u => !r.dead.includes(u.id) && levelsReady(u) > 0) || camp.tickets.length > 0 || tense) && (
+          <div className="rk-next">Next, in town:{' '}
+            {goers.some(u => !r.dead.includes(u.id) && levelsReady(u) > 0) && <span>⬆ level ups at the <b>Training Hall</b></span>}
+            {camp.tickets.some(t => t.kind === 'recruit') && <span>🎟 recruit tickets at the <b>Recruiting Hall</b></span>}
+            {camp.tickets.some(t => t.kind === 'material') && <span>⛓ material tickets at the <b>Forge</b></span>}
+            {tense && <span>🍺 stressed mercs can sit out a week at the <b>Tavern</b></span>}
+          </div>
+        )}
         <button className="btn-link" onClick={() => setChron(c => !c)}>{chron ? 'Hide' : 'Read'} the chronicle</button>
         {chron && <div className="rk-chron">{r.lines.map((l, i) => <div key={i}>{l}</div>)}</div>}
         {ok && <button className="btn-main huge" onClick={() => onPick(ok)}>Return to the base</button>}
@@ -526,7 +537,7 @@ export function FightAfter({ ghost, game, onDone }: { ghost: GameState; game: Ga
             </div>
           ))}
         </div>
-        <div className="after-note">Wounds, stress and injuries carry to the next node.</div>
+        {!over && <div className="after-note">Wounds, stress and injuries carry to the next node.</div>}
         <div className="after-btns" style={{ marginTop: 14 }}>
           <button className="btn-main huge" onClick={onDone}>{over ? 'The reckoning ▸' : 'Back to the road ▸'}</button>
         </div>

@@ -7,7 +7,7 @@ type: playtest            # sim | playtest | lab | judge | research
 question: Does each v4 build step play right and feel fun when played by hand through the text UI, and what breaks?
 verdict:                  # one line, filled in when done: the answer
 decisions: [D-0208, D-0210]
-commit: b35e279
+commit: v4-playable
 ---
 
 ## Question
@@ -19,7 +19,8 @@ D-0201: Claude playtests every step by playing the text UI on the same engine th
 - Build: `v4/` (D-0208). Text UI: `npm run -s cli -- new --mode campaign --seed N`, then `do <id>`; `auto --weeks N` for smoke runs.
 - Step 1 (fights): an Opus agent played 10 fights by hand (levels 1, 3, 7; hallway, room, boss; 3-fight attrition runs). Notes: `v4/test/playtest-step1.md`.
 - Steps 2–3 (the loop): an Opus agent played 17 quests over 13 + 4 weeks (seeds 11, 23); Claude played week 1 of seed 101; the auto-player ran 15 weeks on seeds 3, 7, 11, 21, 42. Notes: `v4/test/playtest-step2-3.md`.
-- Step 4 (AI text): prose read across campaigns, `v4/test/prose-step4.md` (running).
+- Step 4 (AI text): prompts checked by zero-context verifiers, then prose read across 5 campaigns, `v4/test/prose-step4.md`.
+- Step 5 prep: balance sims (12 seeds × 20 weeks and a quest bench, `v4/test/balance/`), a first-time-player GUI review over 3 weeks (`v4/test/ux-review.md`).
 
 ## Result
 
@@ -36,9 +37,13 @@ D-0201: Claude playtests every step by playing the text UI on the same engine th
 - gold is tight but alive by hand; Lv 1 recruits pull the board's bottom quest down where Beneath me hits everyone.
 - Claude's week 1 (seed 101): flow clean (board → squad → fight → check fail "+1★" → win → XP → Training Hall reveals → recruit pull); a low-INT, Lustful merc ended the first quest at 81/100 XP and missed the first level up.
 
+**Step 4 (AI text):** 347 calls for $0.077 over the step. Fixed: the model pasting field descriptions and family glosses back, traits listed as the description, repeated name initials and keepsakes (now dealt), numbers reaching a prompt, fail lines contradicting the cost, foe names lost on a pack rebuild. Left: some trait clichés and sticky orders. Recruit switch (12 each): AI picks took 9 of 18 background skills at the start vs 3 of 18 for engine picks.
+
+**Step 5 prep (balance, working numbers only):** campaign Short / Medium / Long won 76 / 32 / 0% → 80 / 69 / 13%; week-15 mean stress 73 → 59; mercs on Death's Door who died 16% → 9%; deaths one per 17 weeks for a careful player. Long quests and short fights need designer numbers (proposals P1–P6 in `v4/test/balance/report.md`).
+
 ## Verdict
 
-(Running.) The fight and the loop play right by hand; the open problems are balance (stress, attrition, speed) and design questions, listed in docs/NOW.md "Waiting on the designer".
+(Running until the designer plays.) The fight and the loop play right by hand; the open problems are balance (stress, attrition, speed) and design questions, listed in docs/NOW.md "Waiting on the designer".
 
 ## Next
 

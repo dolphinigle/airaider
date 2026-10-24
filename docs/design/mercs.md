@@ -191,7 +191,7 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 ## Stress (D-0150)
 
 - Each merc has **stress from 0 to 100**, and it carries across quests.
-- **It rises** from foe stress attacks (8 on one merc, 4 on all), an ally downed (+15), being downed (+10), a crit taken (+5), a failed check (+5, unless its fail outcome is already stress) and a Long quest's end (+10) (D-0163 working sizes).
+- **It rises** from foe stress attacks (8 on one merc, 4 on all), an ally downed (+8), being downed (+6), a crit taken (+3), a failed check (+5, unless its fail outcome is already stress) and a Long quest's end (+10) (D-0163 working sizes; ally downed, downed and crit lowered from +15, +10, +5 by the v4 balance pass, 2026-10-25, v4-scope).
 - **At 100** (no check, no Resolve):
   - **further stress hits HP:** each stress hit takes that many percent of max HP (+15 stress → 15% of max HP);
   - **out of control:** the merc makes their own 0-cooldown attack on a foe the engine picks, with a **chance to freeze** and do nothing (working 25%);

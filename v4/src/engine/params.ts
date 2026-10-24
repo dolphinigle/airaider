@@ -24,6 +24,7 @@ export const P = {
   mercHpPerCon: 3,            // ± per CON point from 10
   // --- turn order (D-0041, D-0163, D-0203 → D-0205)
   secondActionGap: 3,         // a two-action foe acts again at speed − this
+  mercSpeedCoins: 0,          // working (mercs.md DEX row: speed coins = DEX placeholder, scale left to the balance pass): + coins on every merc's speed flip
   roundCap: 30,               // working: a fight stops here as a loss (E-0012 had 20; v4 boss fights run longer, findings)
   // --- landing (D-0178, D-0204 F1, D-0207)
   mercCardChance: 1.0,        // a merc card's bad token / bad state / forced move base chance, minus the target's resistance (D-0204 F1)
@@ -94,9 +95,9 @@ export const P = {
   stressMax: 100,
   stressFoeSingle: 8,         // a foe stress attack on one merc
   stressFoeAll: 4,            // ... on all mercs
-  stressAllyDowned: 15,       // each other merc when one enters Death's Door
-  stressDowned: 10,           // entering Death's Door
-  stressCritTaken: 5,         // a crit taken
+  stressAllyDowned: 8,        // each other merc when one enters Death's Door (balance pass: 15 → 8, the top working stress source)
+  stressDowned: 6,            // entering Death's Door (balance pass: 10 → 6)
+  stressCritTaken: 3,         // a crit taken (balance pass: 5 → 3)
   stressCheckFail: 5,         // a failed check (unless its fail outcome is stress)
   stressLongQuestEnd: 10,
   stressRetreat: 20,          // retreat: +20 to every goer (quests.md, D-0160)
@@ -117,6 +118,13 @@ export const P = {
   speedPerLv: 0.29,           // foe speeds rise this per level (E-0012 K.speedPerLv, like merc DEX growth)
   bossHpPacks: 1.5,           // boss HP = 1.5 × a full 1★ pack (D-0117)
   bossDmg: 0.8,               // × on every boss action (E-0012 K.bossDmg, Q1 calibration)
+  // the boss rule's numbers (D-0117 'crew', E-0012 K; working, moved here from foes.ts FOE_K for the balance pass)
+  bossEscort: 0.75,           // boss fight escort budget (× squad budget / 4-merc budget), one for every boss (E-0012 K.escort 1.5; balance pass 1.5 → 0.75)
+  bossUlt: 1.65,              // the Big Shot: × the foe hit on every merc (E-0012 crew: K.ult 1.5 × 1.1)
+  crewLoad: 4,                // load for a Big Shot; each living crew adds crewPerRound a round
+  crewPerRound: 1,
+  crewRecall: 3,              // a fresh crew joins every N rounds below crewMax
+  crewMax: 2,
   roleHp: { Fodder: 0.5, Skirmisher: 0.6, Striker: 0.7, Caster: 0.7, Horror: 0.7, Marker: 0.7, Healer: 0.7, Summoner: 0.8, Payoff: 1.2, Bruiser: 1.7, Guard: 1.9, Brute: 3.5 } as Record<Role, number>,
   roleSpeed: { Skirmisher: 6, Marker: 5, Fodder: 5, Striker: 4, Caster: 4, Horror: 4, Healer: 4, Bruiser: 4, Payoff: 4, Summoner: 4, Guard: 3, Brute: 2 } as Record<Role, number>,
   stars: {
@@ -128,7 +136,7 @@ export const P = {
   } as Record<1 | 2 | 3 | 4 | 5, { hp: number; dmg: number; mods: number; threat: number }>,
   modPlusShare: 1 / 3,        // about 1 dealt mod in 3 comes at its + tier (D-0206 working)
   familyStep: 0.25,           // a family weakness / resist is one 25% Defense step (D-0066 → D-0187)
-  packBudget: 4,              // threat budget for 4 mercs; k mercs: × (k/4)^1.5 (E-0012 K.budget)
+  packBudget: 3.5,            // working: threat budget for 4 mercs; k mercs: × (k/4)^1.5 (E-0012 K.budget 4; balance pass 4 → 3.5: Medium attrition; below 3.5 Brutes vanish)
   hallBudget: 0.85,           // hallway fights: 3 bodies at 0.85 budget (D-0119 → D-0174)
   // --- foe AI (E-0012 policy)
   foeHealAt: 0.6,             // 'allyHurt' condition: an ally under this HP share

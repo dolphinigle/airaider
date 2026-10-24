@@ -128,6 +128,8 @@ Generated once (D-0199) with `gpt-image-1.5`, transparent PNGs. `manifest.json` 
 
 ## Scripts
 
+Balance (engine only, no AI): `npx tsx test/balance/run.ts [--seeds 12] [--weeks 20] [--set k=v,...] [--label x]` (campaign tallies), `test/balance/quests.ts` (quest bench), `test/balance/fights.ts` (fight chains); the auto-player is src/cli/policy.ts.
+
 `npm run cli` · `npm run gui` (the AI proxy on 3211 + the Vite dev server on 5174) · `npm run vite` (Vite alone) · `npm run ai-proxy` · `npm test` (vitest) · `npm run typecheck` · `npm run build`.
 
 ## Build steps

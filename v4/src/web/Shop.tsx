@@ -8,11 +8,11 @@ import { INJURIES } from '../engine/data/injuries';
 import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
 import { SKILL_EMOJI } from '../engine/text';
 import {
-  buildingText, calmPrice, forgePreview, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
+  buildingText, calmPrice, forgePreview, forgePrice, hirePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
   slots, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice,
 } from '../engine/base';
 import type { BuildingKey } from '../engine/types';
-import { describe } from '../cli/screen';
+import { plainDescribe as describe, TERM, injuryTip } from './glossary';
 import { abilityIcon, injuryIcon, type Manifest } from './look';
 import { BUILDINGS, stars, type BKey, type Pose } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, XpBar, byId, weekBadge } from './camp-ui';
@@ -133,12 +133,12 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         <Figure u={u} m={m} pose={fig} className={u.dead ? 'is-dead' : ''} />
         <div className="ms-plinth">
           <div className="ms-name"><AiText id={aiId.recruit(u.id)} quill>{u.name}</AiText></div>
-          <div className="ms-star stars">{stars(u.star ?? 1)}</div>
+          <div className="ms-star stars" title={TERM.mercStar}>{stars(u.star ?? 1)}</div>
         </div>
       </div>
       <div className="ms-core">
         <div className="ms-id">
-          <span className="ms-lvl" title="Merc level"><small>Lv</small>{u.level}</span>
+          <span className="ms-lvl" title={`Merc level. ${TERM.xp}`}><small>Lv</small>{u.level}</span>
           <div className="ms-idl">
             <div className="ms-sub">{info ? `${info.race} ${info.gender} · ${info.background}` : ''}{u.dead ? ' · fallen' : ''}</div>
             <XpBar u={u} />
@@ -176,7 +176,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         </div>
         {u.injuries.length > 0 && <>
           <h4>Injuries <small>{u.injuries.length}/3</small></h4>
-          <div className="ms-traits">{u.injuries.map(i => <span key={i} className="ms-trait inj"><span><span className="emo">{injuryIcon(i)}</span>{i}</span><small>{INJURIES[i]?.text}</small></span>)}</div>
+          <div className="ms-traits">{u.injuries.map(i => <span key={i} className="ms-trait inj" title={injuryTip(i)}><span><span className="emo">{injuryIcon(i)}</span>{i}</span><small>{INJURIES[i]?.text}</small></span>)}</div>
         </>}
         {stUps.length > 0 && <div className="ms-lvup">{stUps.map(c => <ChoiceBtn key={c.id} c={c} onPick={onPick} cls="btn-alt starup">🌟 {c.label.split(':')[0]}</ChoiceBtn>)}</div>}
       </div>
@@ -262,7 +262,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
               <div className="trn-main">
                 <div className="trn-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
                 <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span><Coin n={trainPrice(u)} />{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
-                <div className="trn-coins" title="Three stat coins land at each level up, leaning on the talents">{[0, 1, 2].map(i => <i key={i} className="ccoin heads still">+1</i>)}<span>3 stat coins · talents {info?.talents.join(' / ')}</span></div>
+                <div className="trn-coins" title={`Each level up: +1 to three stats, picked at random but leaning to the talents (${info?.talents.join(', ')}). More HP, and the banked skill XP lands.`}>{[0, 1, 2].map(i => <i key={i} className="ccoin heads still">+1</i>)}<span>3 stat coins · talents {info?.talents.join(' / ')}</span></div>
                 {plain && <button className="btn-main glow" onClick={() => onPick(plain)}>⬆ Level up</button>}
                 {!list.length && <div className="trn-why">{camp.phase === 'shop' ? 'Not enough gold.' : 'Level ups happen in the shop phase, after the quest.'}</div>}
               </div>
@@ -458,7 +458,7 @@ export function Merchant({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPic
         })}
         {!stock.length && <div className="bs-empty">Sold out. New stock next week.</div>}
       </div>
-      <div className="mer-foot"><span>👤 Recruit tickets go to the <b>Recruiting Hall</b></span><span>⛓ Material tickets and 🪨 hones go to the <b>Forge</b></span><span>Held: 🎟 {camp.tickets.length} · 🪨 {camp.hones ?? 0}</span></div>
+      <div className="mer-foot"><span title={`Hiring a 1★ recruit costs about ${hirePrice(camp, 1)} gold more`}>👤 Recruit tickets go to the <b>Recruiting Hall</b> (hiring costs extra)</span><span>⛓ Material tickets and 🪨 hones go to the <b>Forge</b> (buying and forging cost extra)</span><span>Held: 🎟 {camp.tickets.length} · 🪨 {camp.hones ?? 0}</span></div>
     </div>
   );
 }
@@ -498,7 +498,7 @@ export function Forge({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m: Ma
         <div className="frg-for">
           {live.map(u => <button key={u.id} className={`frg-merc ${merc?.id === u.id ? 'sel' : ''}`} onClick={() => setMerc(u.id)} title={u.name}><Portrait u={u} m={m} className="pmini" /><span>{u.name}</span><small>kit Lv {u.kit?.level ?? 0}</small></button>)}
         </div>
-        {mat && merc ? <ForgePreview camp={camp} mt={mat} u={merc} c={forgeC} onPick={onPick} /> : <div className="frg-cold"><span className="emo">⚒</span><div>{mats.length ? 'Pick a material and a merc.' : 'The anvil is cold. Buy a material to forge a kit.'}</div></div>}
+        {mat && merc ? <ForgePreview camp={camp} mt={mat} u={merc} c={forgeC} onPick={onPick} /> : <div className="frg-cold"><span className="emo">⚒</span><div>{mats.length ? 'Pick a material and a merc.' : tickets.length ? 'The anvil is cold. Pull a material ticket (left) and buy the material to forge a kit.' : waiting.length ? 'The anvil is cold. Buy the waiting material (left) to forge a kit.' : 'The anvil is cold. Material tickets come from quests, the Mine and the Merchant.'}</div></div>}
       </section>
       <section className="frg-hone">
         <h3>Hone <small>🪨 {camp.hones ?? 0} held</small></h3>
@@ -696,7 +696,7 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
           {beat > coins.length + 1 && fresh.length > 0 && (
             <div className="lv-new">
               <div className="lv-new-h">New abilities</div>
-              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)}><span className="emo">{abilityIcon(x)}</span><b>{x.name}</b><small>{describe(x)}</small></div>)}</div>
+              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)}><span className="emo">{abilityIcon(x)}</span><b>{x.name}</b><small>{describe(x)}</small><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
             </div>
           )}
           <div className="rv-hint">{beat >= coins.length + 3 ? 'Click to continue' : 'Click to skip'}</div>
@@ -735,7 +735,7 @@ function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k
             return beat >= i + 1 ? <span key={i} className={`pstar ${extra ? 'extra' : ''} ${half ? 'half' : ''}`}>{half ? '½' : '★'}</span> : <span key={i} className="pstar ghost">★</span>;
           })}
         </div>
-        {hold && beat0 > full && <div className="pull-up ai-wait"><span className="emo">✍</span> …</div>}
+        {hold && beat0 > full && <div className="pull-up ai-wait"><span className="emo">✍</span> {r.k === 'recruit' ? 'The recruit steps in' : 'The material is unwrapped'}…<small> (AI text on its way)</small></div>}
         {beat >= full + 1 && bonus > 0 && <div className="pull-up">+{stars(bonus)} over the ticket!</div>}
         {beat >= full + 1 && (r.k === 'recruit' ? <div className="pull-who"><RecruitSheet u={p.unit!} m={m} pose={beat >= full + 2 ? 'attack' : 'idle'} /></div>
           : <div className="pull-who mat-who"><MatCard mt={p.material!} /></div>)}
@@ -745,6 +745,8 @@ function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k
               : <div className="rh-why">{r.k === 'recruit' ? 'Hire' : 'Buy'} · <Coin n={pendingPrice(camp, p)} />{r.k === 'recruit' && livingCount(camp) >= beds(camp) ? ' · no free bed' : ' · not enough gold'}</div>}
             {drop && <button className="btn-alt" onClick={() => act(drop)}>Pass</button>}
             <button className="btn-link" onClick={onDone}>Decide later (waits until the end of week {p.until})</button>
+            {r.k === 'material' && p.material && <div className="pull-note">Then the Forge makes a kit from it for <Coin n={forgePrice(Math.min(p.material.level, gearMax(camp)), p.material.star)} /> more (you hold <Coin n={camp.gold} />).</div>}
+            {r.k === 'recruit' && <div className="pull-note">A hired recruit joins the roster at once and can go on next week's quest.</div>}
           </div>
         )}
         {!done && <div className="rv-hint">Click to skip</div>}

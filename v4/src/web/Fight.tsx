@@ -2,8 +2,8 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { choices, skillLabel } from '../engine/index';
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
-import { describe } from '../cli/screen';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
+import { STATUS_HELP, TERM, familyTip, injuryTip, modTip, plainDescribe, statusTip, traitTip } from './glossary';
 import { DMG_COLOR, FAMILY_COLOR, STATUS_NAME, abilityIcon, injuryIcon, isBad, skillIcon, loadManifest, pct, poseScale, poseUrl, spriteTint, spriteUrl, statusEmoji, type Manifest, type Pose } from './look';
 
 export interface Batch { id: number; events: GameEvent[]; before: GameState | null }
@@ -394,13 +394,13 @@ function UnitView(p: {
       <div className="overhead">
         {p.acting && <div className="turn-arrow">▼</div>}
         {p.threat && !p.acting && u.side === 'merc' && <div className="threat" title="A foe's shown attack is aimed here">⚑</div>}
-        {gun && !d.corpse && <div className={`gun ${loaded ? 'loaded' : ''}`}>{loaded ? '🔫 LOADED' : `🔫 ${u.load ?? 0}/4`}</div>}
+        {gun && !d.corpse && <div className={`gun ${loaded ? 'loaded' : ''}`} title={loaded ? 'Loaded: the Big Shot fires this round at every merc. Stun the boss to cancel it.' : `The crew loads the gun each round (${u.load ?? 0}/4). Kill the crew to slow it; at 4 the boss fires a Big Shot at every merc.`}>{loaded ? '🔫 LOADED' : `🔫 ${u.load ?? 0}/4`}</div>}
         {intents.map((it, i) => {
           const ab = abilityOf(u, it.ability);
           const area = ab?.target.area && ab.target.area !== 'one' ? `${ab.target.area === 'all' ? 'all' : ab.target.area} ` : '';
           return (
-            <div key={i} className={`intent ${it.big ? 'big' : ''}`}>
-              ⚑ {ab?.name ?? it.ability} → {area}{unitName(f, it.target)}{ab?.hit?.dmg != null ? ` · ${ab.hit.dmg}${ab.hit.hits && ab.hit.hits > 1 ? '×' + ab.hit.hits : ''}` : ''}
+            <div key={i} className={`intent ${it.big ? 'big' : ''}`} title={`${it.big ? 'BIG SHOT, shown in advance' : 'Shown in advance'}: ${ab?.name ?? it.ability} aims at ${unitName(f, it.target)}${area ? ` (${area.trim()})` : ''}.${ab?.hit?.dmg != null ? ` About ${Math.round(ab.hit.dmg)} damage a hit before Block, Defense and the damage cap.` : ''}${ab ? `\n${plainDescribe(ab)}` : ''}`}>
+              ⚑ {ab?.name ?? it.ability} → {area}{unitName(f, it.target)}{ab?.hit?.dmg != null ? ` · ~${Math.round(ab.hit.dmg)}${ab.hit.hits && ab.hit.hits > 1 ? '×' + ab.hit.hits : ''} dmg` : ''}
             </div>
           );
         })}
@@ -417,15 +417,15 @@ function UnitView(p: {
           <span style={u.side === 'foe' && u.family ? { color: FAMILY_COLOR[u.family] } : undefined}>{d.corpse ? `✝ ${u.name}` : u.name}</span>
           {stars && <span className="stars">{stars}</span>}
         </div>
-        {!d.corpse && shownMods.length > 0 && <div className="umods">{shownMods.join(' · ')}</div>}
-        <div className={`hpbar ${d.dd ? 'ddbar' : ''}`}>
+        {!d.corpse && shownMods.length > 0 && <div className="umods">{shownMods.map((x, i) => <span key={x} title={modTip(x)}>{i ? ' · ' : ''}{x}</span>)}</div>}
+        <div className={`hpbar ${d.dd ? 'ddbar' : ''}`} title={d.dd ? TERM.deathsDoor : d.corpse ? 'A corpse: it holds the rank until cleared. Hitting it is no kill.' : `${d.hp}/${d.maxHp} HP${d.shield ? ` · 🛡 ${d.shield} shield: soaks damage first` : ''}`}>
           <div className="hpfill" style={{ width: `${hpPct}%` }} />
           {shPct > 0 && <div className="shfill" style={{ width: `${shPct}%` }} />}
           <span className="hptext">{d.dd ? "DEATH'S DOOR" : d.corpse ? `corpse ${d.hp}` : `${d.hp}/${d.maxHp}`}{d.shield > 0 ? `  🛡${d.shield}` : ''}</span>
         </div>
         {u.side === 'merc' && <StressPips stress={d.stress} />}
         <div className="chips">
-          {d.injuries > 0 && <span className="chip bad" title={`${d.injuries} injur${d.injuries > 1 ? 'ies' : 'y'}: ${u.injuries.join(', ')}`}>🩹<b>{d.injuries}</b></span>}
+          {d.injuries > 0 && <span className="chip bad" title={`${d.injuries} of ${3} injuries\n${u.injuries.map(injuryTip).join('\n')}`}>🩹<b>{d.injuries}</b></span>}
           {d.chips.map(ch => <StatusChip key={ch.key + ':' + ch.born} ch={ch} />)}
         </div>
       </div>
@@ -436,7 +436,7 @@ function UnitView(p: {
 
 function StatusChip({ ch }: { ch: Chip }) {
   return (
-    <span className={`chip ${isBad(ch.status) ? 'bad' : 'good'} ${ch.born ? 'pop' : ''}`} title={`${STATUS_NAME[ch.status]}${ch.plus ? '+' : ''}${ch.count ? ' ' + ch.count : ''}`}>
+    <span className={`chip ${isBad(ch.status) ? 'bad' : 'good'} ${ch.born ? 'pop' : ''}`} title={statusTip(ch.status, `${STATUS_NAME[ch.status]}${ch.plus ? '+' : ''}`, ch.count)}>
       <span className="emo">{statusEmoji(ch.status)}</span>{ch.plus ? '+' : ''}{ch.count && <b>{ch.count}</b>}
     </span>
   );
@@ -445,7 +445,7 @@ function StatusChip({ ch }: { ch: Chip }) {
 function StressPips({ stress }: { stress: number }) {
   const full = Math.floor(stress / 10);
   return (
-    <div className={`stress ${stress >= 100 ? 'max' : ''}`} title={`Stress ${stress}/100`}>
+    <div className={`stress ${stress >= 100 ? 'max' : ''}`} title={`Stress ${stress}/100\n${TERM.stress}`}>
       {Array.from({ length: 10 }, (_, i) => <i key={i} className={i < full ? 'on' : ''} />)}
       <span>{stress}</span>
     </div>
@@ -501,7 +501,7 @@ function TurnStrip({ f, m, disp }: { f: FightState; m: Manifest | null; disp: Di
       {ids.slice(0, 12).map((id, i) => {
         const u = f.units[id]!;
         return (
-          <div key={id + i} className={`ts-item ${u.side} ${i === 0 ? 'now' : ''}`} title={u.name}>
+          <div key={id + i} className={`ts-item ${u.side} ${i === 0 ? 'now' : ''}`} title={`${i === 0 ? 'Acting now: ' : `${i + 1}. `}${u.name} (${u.side === 'merc' ? 'yours' : 'foe'})`}>
             <Sprite u={u} m={m} className="ts-img" />
           </div>
         );
@@ -525,18 +525,18 @@ function MercCard({ u, f, m, foeActing }: { u?: Unit; f: FightState; m: Manifest
         <div className="mc-sub">{who.side === 'merc' ? `Level ${who.level} · rank ${rank}` : `${who.family ?? ''} ${who.role ?? ''} · Lv ${who.level}`}</div>
         {who.stats && (
           <div className="mc-stats">
-            {Object.entries(who.stats).map(([k, v]) => <span key={k}><em>{k}</em>{v}</span>)}
+            {Object.entries(who.stats).map(([k, v]) => <span key={k} title={STAT_TIP[k] ?? k}><em>{k}</em>{v}</span>)}
           </div>
         )}
         <div className="mc-line">
           <span className="hpnum">❤ {who.deathsDoor ? "Death's Door" : `${who.hp}/${who.maxHp}`}</span>
-          {who.side === 'merc' && <span className="stressnum">Stress {who.stress}</span>}
+          {who.side === 'merc' && <span className="stressnum" title={TERM.stress}>Stress {who.stress}</span>}
           {who.shield > 0 && <span className="shnum">🛡 {who.shield}</span>}
         </div>
         {who.side === 'merc' && (who.mods?.length || who.injuries.length) ? (
           <div className="mc-traits">
-            {(who.mods ?? []).map(t => <span key={t} className="trait">{t}</span>)}
-            {who.injuries.map(t => <span key={t} className="trait inj"><span className="emo">{injuryIcon(t)}</span> {t}</span>)}
+            {(who.mods ?? []).map(t => <span key={t} className="trait" title={traitTip(t)}>{t}</span>)}
+            {who.injuries.map(t => <span key={t} className="trait inj" title={injuryTip(t)}><span className="emo">{injuryIcon(t)}</span> {t}</span>)}
           </div>
         ) : null}
       </div>
@@ -557,9 +557,9 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; usable: boolean
       <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable}>
         <span className="ab-icon">{abilityIcon(ab)}</span>
         {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={skillLabel(ab)}>{skillIcon(ab)}</span>}
-        <span className="ab-ranks">{[1, 2, 3, 4].map(r => <i key={r} className={ab.from.includes(r as 1) ? 'on' : ''} />)}</span>
-        {cd > 0 && <span className="ab-cd">⌛{cd}</span>}
-        {lim != null && <span className="ab-uses">{Math.max(0, lim - used)}/{lim}</span>}
+        <span className="ab-ranks">{[4, 3, 2, 1].map(r => <i key={r} className={`${ab.from.includes(r as 1) ? 'on' : ''} ${r === rank ? 'here' : ''}`} />)}</span>
+        {cd > 0 && <span className="ab-cd" title={`On cooldown: usable again in ${cd} round${cd > 1 ? 's' : ''}`}>⌛{cd}</span>}
+        {lim != null && <span className="ab-uses" title={`${Math.max(0, lim - used)} of ${lim} uses left this ${ab.cost?.usesFight != null ? 'fight' : 'quest'}`}>{Math.max(0, lim - used)}/{lim}</span>}
       </button>
       <div className="ab-name">{ab.name}</div>
       {hover && <AbilityTip ab={ab} f={f} why={why} choices={p.choices} />}
@@ -576,13 +576,15 @@ function AbilityTip({ ab, f, why, choices: cs }: { ab: Ability; f: FightState; w
     <div className="ab-tip">
       <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
       <div className="tip-skill">{skillLabel(ab)}{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
-      <div className="tip-desc">{describe(ab)}</div>
+      <Reach ab={ab} />
+      <div className="tip-desc">{plainDescribe(ab)}</div>
       {why ? <div className="tip-why">{why}</div> : first && (
         <div className="tip-pv">
           <CoinsLine p={first} />
           {lo != null && <div className="pv-dmg">{lo}–{hi} <small>damage{dmgs.length > 1 ? ' (by target)' : ''}</small></div>}
           {first.heal && <div className="pv-heal">+{first.heal[0]}–{first.heal[1]} <small>heal</small></div>}
-          {first.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: {pct(l.pct)} on {unitName(f, l.unit)}</div>)}
+          {first.shield && <div className="pv-shield">+{first.shield[0]}–{first.shield[1]} <small>shield</small></div>}
+          {first.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: {pct(l.pct)} to land on {unitName(f, l.unit)}</div>)}
           {first.note && <div className="pv-note">{first.note}</div>}
           <div className="pv-hint">{targets.size} target choice{targets.size === 1 ? '' : 's'} · click to arm, then click a lit target</div>
         </div>
@@ -601,6 +603,7 @@ function PreviewLine({ p, f }: { p: ChoicePreview; f: FightState }) {
   if (p.dmgBy && Object.keys(p.dmgBy).length > 1) bits.push(Object.entries(p.dmgBy).map(([id, r]) => `${unitName(f, id)} ${r[0]}–${r[1]}`).join(', '));
   else if (p.dmg) bits.push(`${p.dmg[0]}–${p.dmg[1]} dmg`);
   if (p.heal) bits.push(`heal ${p.heal[0]}–${p.heal[1]}`);
+  if (p.shield) bits.push(`shield ${p.shield[0]}–${p.shield[1]}`);
   for (const l of p.land ?? []) bits.push(`${l.what} ${pct(l.pct)}`);
   if (p.note) bits.push(p.note);
   return <>{bits.join(' · ')}</>;
@@ -612,7 +615,7 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
   if (!u || !d) {
     return (
       <div className="target-card hint">
-        {active ? <><div className="tc-armed">Armed: <b>{active}</b></div><div>Lit units are valid targets. Hover one to see the odds; click to act.</div></> : <div>Hover a unit to inspect it.</div>}
+        {active ? <><div className="tc-armed">Armed: <b>{active}</b></div><div>Lit units (gold or red ring) are valid targets. Hover one to see the odds; click it to act.</div><div className="tc-tip">Pick another ability below to re-arm. Hover any icon, bar or chip for what it means.</div></> : <div>Hover a unit to inspect it. Hover any icon, bar or chip for what it means.</div>}
       </div>
     );
   }
@@ -624,7 +627,8 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
         <div>
           <div className="tc-name" style={u.family ? { color: FAMILY_COLOR[u.family] } : undefined}>{u.name} {u.side === 'foe' && (u.star ?? 1) > 1 && <span className="stars">{'★'.repeat(u.star!)}</span>}</div>
           <div className="tc-sub">{u.side === 'foe' ? `${u.family ?? ''} ${u.boss ? 'boss' : u.role ?? ''}` : `Level ${u.level} merc`} · {d.corpse ? `corpse ${d.hp} HP` : d.dd ? "Death's Door" : `${d.hp}/${d.maxHp} HP`}{d.shield ? ` · 🛡${d.shield}` : ''}</div>
-          {(u.mods ?? []).length > 0 && <div className="tc-mods">{(u.mods ?? []).join(' · ')}</div>}
+          {(u.mods ?? []).length > 0 && <div className="tc-mods">{(u.mods ?? []).map((x, i) => <span key={x} title={u.side === 'foe' ? modTip(x) : traitTip(x)}>{i ? ' · ' : ''}{x}</span>)}</div>}
+          {u.side === 'foe' && u.family && <div className="tc-fam" title={familyTip(u.family)}>{familyTip(u.family).replace(/^[^:]+: /, '')}</div>}
         </div>
       </div>
       {choice && (
@@ -635,15 +639,17 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
             ? Object.entries(p.dmgBy).map(([id, r]) => <div key={id} className="pv-dmg sm">{unitName(f, id)}: {r[0]}–{r[1]} <small>dmg</small></div>)
             : p?.dmg && <div className="pv-dmg">{p.dmg[0]}–{p.dmg[1]} <small>damage</small></div>}
           {p?.heal && <div className="pv-heal">+{p.heal[0]}–{p.heal[1]} <small>heal</small></div>}
-          {p?.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> on {unitName(f, l.unit)}</div>)}
+          {p?.shield && <div className="pv-shield">+{p.shield[0]}–{p.shield[1]} <small>shield</small></div>}
+          {p?.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> to land on {unitName(f, l.unit)}</div>)}
           {p?.note && <div className="pv-note">{p.note}</div>}
         </div>
       )}
       {!choice && (
         <div className="tc-status">
           {d.chips.length === 0 && d.injuries === 0 && <span className="muted">No statuses</span>}
-          {d.injuries > 0 && <div className="bad">🩹 {u.injuries.join(', ')}</div>}
-          {d.chips.map(ch => <div key={ch.key} className={isBad(ch.status) ? 'bad' : 'good'}>{statusEmoji(ch.status)} {STATUS_NAME[ch.status]}{ch.plus ? '+' : ''} {ch.count}</div>)}
+          {d.dd && <div className="bad" title={TERM.deathsDoor}>💀 Death's Door: the next hit is another injury</div>}
+          {d.injuries > 0 && <div className="bad" title={u.injuries.map(injuryTip).join('\n')}>🩹 {d.injuries}/3 injuries: {u.injuries.join(', ')}</div>}
+          {d.chips.map(ch => <div key={ch.key} className={isBad(ch.status) ? 'bad' : 'good'} title={statusTip(ch.status, STATUS_NAME[ch.status], ch.count)}>{statusEmoji(ch.status)} {STATUS_NAME[ch.status]}{ch.plus ? '+' : ''} {ch.count} <small className="tc-help">{STATUS_HELP[ch.status]}</small></div>)}
           {(u.intents ?? []).filter(i => i.shown).map((it, i) => <div key={'i' + i} className="intent-line">⚑ intends {abilityOf(u, it.ability)?.name ?? it.ability} → {unitName(f, it.target)}{it.big ? ' (BIG)' : ''}</div>)}
         </div>
       )}
@@ -710,3 +716,25 @@ function AfterFight({ game, m, cs, onPick, onMenu }: { game: GameState; m: Manif
 }
 
 const kindLabel = (k?: string): string => (k === 'boss' ? '☠ Boss fight' : k === 'room' ? '🚪 Room fight' : '🕯 Hallway fight');
+
+const STAT_TIP: Record<string, string> = {
+  STR: 'Strength: coins for STR skills (heavy weapons, Fire…)', DEX: 'Dexterity: coins for DEX skills, and speed coins for turn order',
+  CON: 'Constitution: max HP, and coins for CON skills', INT: 'Intelligence: coins for INT skills', CHA: 'Charisma: coins for CHA skills',
+  LUK: 'Luck: speed coins and crits',
+};
+
+/** where an ability works and what it reaches, Darkest Dungeon style: the user's ranks (gold) and the target ranks (red foe / green ally) */
+export function Reach({ ab }: { ab: Ability }) {
+  const t = ab.rider?.target ?? ab.target, from = ab.from;
+  const to = t.ranks ?? [1, 2, 3, 4];
+  const area = t.area && t.area !== 'one';
+  const own = [4, 3, 2, 1].map(r => <i key={r} className={`${from.includes(r as 1) ? 'on' : ''} ${t.side === 'ally' && to.includes(r as 1) ? 'ally' : ''}`} />);
+  return (
+    <div className="reach" title="Left: the ranks this merc can use it from (rank 1 nearest the foe). Right: the foe ranks it can hit.">
+      <span className="rch-side">{own}</span>
+      <span className="rch-gap">{t.side === 'self' ? 'self' : t.side === 'ally' ? 'ally' : '▸'}</span>
+      <span className={`rch-side foe ${area && t.side === 'foe' ? 'area' : ''}`}>{[1, 2, 3, 4].map(r => <i key={r} className={t.side === 'foe' && to.includes(r as 1) ? 'on' : ''} />)}</span>
+      <span className="rch-words">{t.side === 'self' ? 'on itself' : `${area ? (t.area === 'all' ? 'hits all' : `${t.area}:`) : 'one'} ${t.side === 'ally' ? 'ally' : 'foe'}${area && t.area !== 'all' ? '' : ''} in rank${to.length > 1 ? 's' : ''} ${to.join(', ')}`}</span>
+    </div>
+  );
+}

@@ -28,7 +28,7 @@ export function startRound(c: Ctx): void {
     let s: number;
     if (u.side === 'merc') {
       const h = H(u);
-      const n = Math.max(0, stat(u, 'DEX') + (h.speedCoins ?? 0) + (f.round === 1 ? h.speedCoinsRound1 ?? 0 : 0) + (f.round >= 3 ? h.speedCoinsFromRound3 ?? 0 : 0) + (u.hp < u.maxHp / 2 ? h.speedCoinsBelowHalf ?? 0 : 0));
+      const n = Math.max(0, stat(u, 'DEX') + P.mercSpeedCoins + (h.speedCoins ?? 0) + (f.round === 1 ? h.speedCoinsRound1 ?? 0 : 0) + (f.round >= 3 ? h.speedCoinsFromRound3 ?? 0 : 0) + (u.hp < u.maxHp / 2 ? h.speedCoinsBelowHalf ?? 0 : 0));
       s = flip(c, n, headsChance(c, u, 0), 0).heads; // speed coins = DEX, heads chance from LUK (D-0203)
     } else s = foeSpeed(u);
     const g = hasTok(u, 'haste') ? 0 : hasTok(u, 'slow') ? 2 : 1; // Haste first, Slow last, read when the order is rolled

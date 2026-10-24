@@ -1,0 +1,55 @@
+params overridden: packBudget=4,bossEscort=1.5,stressAllyDowned=15,stressDowned=10,stressCritTaken=5
+## 12 seeds × 20 weeks
+
+### Quests by length (win / retreat / wipe)
+| length | n | win | retreat | wipe |
+|---|---|---|---|---|
+| Short | 95 | 64% | 35% | 1% |
+| Medium | 59 | 7% | 86% | 7% |
+| Long | 21 | 0% | 100% | 0% |
+
+### Quests by Prestige tier
+| tier | n | win | retreat | wipe |
+|---|---|---|---|---|
+| 1 | 42 | 57% | 40% | 2% |
+| 2 | 53 | 70% | 30% | 0% |
+| 3 | 66 | 6% | 91% | 3% |
+| 4 | 14 | 0% | 86% | 14% |
+
+Retreats at (next node index / nodes, "fight" = inside a fight): 3/5: 12, 1/3: 12, 2/3 fight: 12, 2/5 fight: 10, 0/3 fight: 8, 4/5 fight: 7, 2/7 fight: 6, 3/5 fight: 6, 0/5 fight: 6, 1/5: 6, 4/5: 4, 0/7 fight: 4, 3/7: 3, 1/7: 3, 4/7 fight: 1, 5/7: 1, 2/3: 1, 6/7 fight: 1, 4/7: 1, 2/7: 1
+
+**Deaths:** 26 = 1.1 per 10 weeks (one every 9.2 weeks). Death's Door entries 116, 19% of them died later the same quest.
+First on-level win at Lv 1 that missed the level up (XP < 100): 20/46 (43%).
+
+### By week (all seeds): stress mean / p90 / locked at 100, gold, living roster
+| week | stress mean | p90 | at 100 | gold mean | gold min | roster | skipped |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 | 0 | 0.0 | 100 | 100 | 3.0 | 0 |
+| 3 | 20 | 43 | 0.1 | 47 | 27 | 4.8 | 0 |
+| 5 | 31 | 73 | 0.1 | 34 | 1 | 4.9 | 0 |
+| 7 | 53 | 92 | 0.3 | 41 | 1 | 5.0 | 1 |
+| 9 | 73 | 100 | 1.3 | 27 | 0 | 5.1 | 5 |
+| 11 | 77 | 100 | 1.3 | 33 | 9 | 4.8 | 7 |
+| 13 | 73 | 100 | 1.3 | 27 | 6 | 4.7 | 7 |
+| 15 | 68 | 100 | 1.3 | 30 | 3 | 4.8 | 4 |
+| 17 | 77 | 100 | 1.3 | 36 | 5 | 5.0 | 5 |
+| 19 | 77 | 100 | 1.0 | 34 | 15 | 4.7 | 5 |
+| 20 | 73 | 100 | 1.4 | 24 | 2 | 4.6 | 6 |
+
+Boards with a quest 3+ levels under the three best mercs (Beneath me for all of them): 4/240 weeks (2%).
+Weeks skipped: 65/240 (27%).
+
+### Fights
+| kind | n | rounds mean | p10 | p90 | win | foes first in round 1 |
+|---|---|---|---|---|---|---|
+| hallway | 327 | 3.7 | 2 | 5 | 83% | 21% |
+| room | 14 | 3.7 | 2 | 8 | 36% | 21% |
+| boss | 1 | 2.0 | 2 | 2 | 0% | 0% |
+Foe acts first, all rounds: 14%; round 1: 21%.
+
+Stress gained per week (whole roster), by source: retreat 19, ally downed 11, foe stress on hit (cards, Cult, Dreadful) 5, downed 3, own card cost (Dark) 2, crit taken 2, check fail 2, other 1, Cult / Dreadful on hit 1, foe stress attack 0, fight start / node 0
+Stress removed per week: week relief 19, in-fight relief 1
+Quest income per week: 32.
+Gold spent per week by command: accept 12, setAction 7, levelUp 7, forge 5, prestige 3, buy 2
+
+(17 s)

@@ -7,6 +7,7 @@ import { Campaign, FightAfter, endedFight, type CampBatch } from './Campaign';
 import { TownBackdrop } from './Town';
 import { createGuiAi, type GuiAi } from '../ai/browser';
 import { AiSwitch, AiWaiting } from './text-ai';
+import { TipLayer } from './tips';
 
 const SAVE = 'airaider.v4.save';          // skirmish
 const CSAVE = 'airaider.v4.campaign';     // campaign
@@ -25,6 +26,7 @@ export function App() {
   const [ghost, setGhost] = useState<GameState | null>(null); // a campaign fight that just ended: the fight screen plays it out until dismissed
   const [run, setRun] = useState(0); // remounts the fight screen for a new fight
   const batchId = useRef(1);
+  const fightMeta = useRef(''); // the live fight's top-bar line, kept while its ending plays (the run has moved on by then)
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { if (game) store(game.mode === 'campaign' ? CSAVE : SAVE, game); }, [game]);
   // step 4: AI text (src/ai/browser.ts): each waiting request goes to the local proxy; the answer is applied to the state as it is then
@@ -66,7 +68,7 @@ export function App() {
     logOpen: prefs.logOpen, setLogOpen: (b: boolean) => setPrefs(p => ({ ...p, logOpen: b })), onCommand: command, onMenu: toMenu,
   };
 
-  return <AiWaiting.Provider value={waiting}>{screen()}</AiWaiting.Provider>;
+  return <AiWaiting.Provider value={waiting}>{screen()}<TipLayer /></AiWaiting.Provider>;
 
   function screen() {
   if (!game) return <Start prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
@@ -75,9 +77,10 @@ export function App() {
     if (shown) {
       const camp = (ghost ? game : shown).campaign!;
       const q = camp.run?.quest ?? camp.last?.quest;
+      if (!ghost || !fightMeta.current) fightMeta.current = q ? `${q.text.title} · node ${(camp.run?.at ?? 0) + 1}/${q.nodes.length} · week ${camp.week}` : `Week ${camp.week}`;
       return (
         <Fight key={run} game={shown} {...fightProps}
-          meta={q ? `${q.text.title} · node ${(ghost?.campaign?.run?.at ?? camp.run?.at ?? 0) + 1}/${q.nodes.length} · week ${camp.week}` : `Week ${camp.week}`}
+          meta={fightMeta.current}
           renderAfter={ghost ? () => <FightAfter ghost={ghost} game={game} onDone={() => setGhost(null)} /> : undefined} />
       );
     }

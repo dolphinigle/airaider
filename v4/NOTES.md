@@ -4,6 +4,15 @@ Claude's running notes for the v4 build. Design truth is docs/design/; the build
 
 ## Status
 
+**How to play (for the designer)**, in `v4/`:
+1. `npm install` (once), then `npm run gui`, and open http://localhost:5174. Ctrl-C stops it.
+2. On the start screen, click **New campaign** (pick a seed, or keep 42). The campaign is the game: a Darkest Dungeon-style town (the buildings, a to-do line, "!" marks what needs you), the weekly Notice Board, pick a squad (3 mercs, 4 from Prestige III) and its order, then the road: fights, skill checks, a reckoning at the end, and back to town for the week's actions (rest, Infirmary, Tavern, Training Hall level ups, recruiting, Forge, Merchant). "Leave town" ends the week. **Skirmish** is a single fight for trying out the combat.
+3. **AI text** (quest cards, road lines, foe names, recruits, kits) comes from `gpt-6-luna` through a local proxy that `npm run gui` starts. It reads `OPENAI_API_KEY` from `../.env` or `~/.airaider/openai.env`. It costs about a tenth of a cent per week. Text still waiting on the AI pulses, then switches when the answer lands. **To turn it off**, click the ✍ switch (start screen, or the campaign's top bar). The setting is remembered. With no key or no network, the game plays on its built-in fallback text, which is plainer and repeats more. Seeds play slightly differently with AI on, because the AI picks recruit skills and foe flavor.
+4. **Saves** are kept automatically in the browser's localStorage after every step, one campaign and one skirmish. Use Export / Import save on the start screen to keep a run or move it. The text version (`npm run -s cli -- play`, below) saves to `saves/cli.json`.
+5. **Known rough edges:** stress still piles up over long runs: the auto-player has mercs at 90–100 stress by about week 17 and starts taking weeks off. Every sprite is a placeholder, and AI images are not made yet. During fight playback the status chips are approximate, and they settle when the turn ends. A fight can end on the 30-round cap, which counts as a loss. The AI sometimes writes clichés or repeats a name or title, uses an odd emoji, or names a foe from the pack before a rebuild. The auto-equip can drop cards like Smite. The first load is one big 565 kB bundle.
+
+- **Pre-play final check, 2026-10-25:** typecheck clean, 159/159 tests, build OK (the >500 kB chunk warning only). `auto --weeks 20` with no AI on seeds 5, 19 and 77: all 60 weeks ended, no crash, no stuck week, no deaths. Seed 5 went 16 W / 3 R / 1 week off. Seed 19 went 14 W / 5 R / 1 off. Seed 77 went 14 W / 3 R / 3 off: by weeks 17–20, 4 of its 5 mercs sat at 58–100 stress, so the policy rested.
+
 - **Step 0 (foundation) done, 2026-10-24:** npm package, seeded RNG, params.ts, the full type vocabulary (types.ts: GameState, Unit, Ability, HitMod, Effect, Command, Choice, GameEvent), engine skeleton (index.ts: newGame / step / choices with a skirmish STUB: placeholder units, swap / pass / retreat only, foes just watch), CLI (new / show / do / auto / play, save at saves/cli.json), minimal React shell, vitest smoke tests.
 - **Data port done, 2026-10-24** (src/engine/data/, test/data.test.ts): all 267 merc abilities (abilities.ts, from baseline.ts = E-0007 verbatim), ability mods (abilityMods.ts), foes (foes.ts: roles, families, foe skills, D-0206 mods, kit dealer, bestiary, pack builder, boss frame), merc generator (mercgen.ts, traits.ts), injuries (injuries.ts), and one run-time passive resolver for the engine (hooks.ts `unitHooks(unit)`). No types.ts additions were needed.
 - **Fight engine done, 2026-10-24:** src/engine/fight/ (core, statuses, damage, targeting, resolve, turns, choices, setup, hooks, sample). Tests: test/fight.test.ts.
@@ -305,3 +314,14 @@ Campaign:
 - Hunt goal (D-0132 names it, no meaning given): a hunt for one of them with a price on its head (gives the order a target; "Hunt them down!" was on two of three cards).
 - `npm run -s cli -- prompts [--seed 7]` renders one prompt of each call kind to test/prompts/*.txt.
 - Left: a failed check's +1★ rebuild rolls a new pack, so a fight line written at departure can name a foe that is no longer in it (the engine keeps the names of designs that stay); trait clichés (Greedy counts coins, Kind shares bread) and a few sticky orders ("Break in and bring them home!") survive at a low rate.
+
+### Balance pass (2026-10-25, test/balance/; v4-scope owed item 2)
+
+Measured with `npx tsx test/balance/run.ts --seeds 12 --weeks 20` (campaign) and `test/balance/quests.ts` (quest bench); outputs in test/balance/out/ (before.txt, after.txt, Q-before.txt, Q-after.txt, orig-policy.txt).
+- `packBudget` 4 → 3.5: Medium quests won 48% on the bench (rooms after 2–3 hallways retreat-or-die); 55% after, 69% in the campaign. Below 3.5 Brutes, Summoners and Marker/Payoff vanish from packs (3.0 gives Medium 71% with no Brutes), so 3.5 is the floor for the role mix.
+- `bossEscort` 1.5 → 0.75 (was FOE_K.escort): a fresh boss fight was won 40–57% and cost 61–70% of squad HP; Long won 1% → 10% on the bench.
+- `stressAllyDowned` 15 → 8: the top stress source (13 a week for the roster).
+- `stressDowned` 10 → 6, `stressCritTaken` 5 → 3: the same chain; week-15 stress mean 73 → 59.
+- `mercSpeedCoins` 0 (new knob, unchanged): mercs.md's speed scale; foes act before every merc in only 17–22% of round 1s.
+- Boss crew numbers moved from foes.ts FOE_K to params (`bossUlt` 1.65, `crewLoad` 4, `crewPerRound` 1, `crewRecall` 3, `crewMax` 2), unchanged.
+- The auto-player (src/cli/policy.ts) is the decent-player stand-in, superseding "Final check, steps 2–3": fights value damage up to life left (corpses little), kills, the boss crew, heals by need, stuns on a loaded boss; retreat in a fight only at 3 injuries on Death's Door, between nodes at 2 injuries on it or under 15% HP (30% before a room or boss); the wounded step back; squads of the most rested, least injured mercs (90+ stress, 2+ injuries and Beneath me stay home); risk-checked quest pick (Long +1.2); Infirmary and Tavern booked on skip weeks too; Prestige only with a bench of 2; hire toward 8; gold kept for next week's Tavern.

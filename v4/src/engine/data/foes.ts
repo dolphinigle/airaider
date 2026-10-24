@@ -23,9 +23,7 @@ import type { BossRule, UnitHooks } from './hooks';
 
 export const FOE_K = {
   stressSingle: P.stressFoeSingle, stressAll: P.stressFoeAll,   // foe stress attack sizes (D-0150)
-  escort: 1.5,          // boss fight escort budget (× squad budget / 4-merc budget), one for every boss (E-0012 K.escort)
-  ult: 1.65,            // the boss rule's Big Shot: × the foe hit on every merc (E-0012 crew: K.ult 1.5 × 1.1)
-  crewLoad: 4, crewPerRound: 1, crewRecall: 3, crewMax: 2,      // E-0012 'crew' mechanic
+  // boss escort, Big Shot and crew numbers: params.ts (bossEscort, bossUlt, crew*)
   fallbackPower: 0.35,  // the any-rank Flail fallback (E-0012)
   slack: 0.09,          // a pack may overshoot its budget by this share (E-0012 composePack)
   minFill: 0.8,         // a free pack spends at least this share of its budget, else the fullest try wins (E-0012)
@@ -667,13 +665,13 @@ export const BIG_SHOT_ID = 'Boss|Big Shot';
  * 'Crew', BossRule in hooks.ts). The crew are the escorts, paid from the one escort budget (their HP scaled to it).
  */
 export function buildBoss(rng: RngState, o: PackOpts & { family: string; idPrefix: string }): Pack {
-  const L = Math.max(1, Math.round(o.level)), fam = FAMILIES[o.family]!, sq = budgetFor(o.mercs ?? 4) / budgetFor(4), escort = FOE_K.escort * sq * (o.budgetMult ?? 1);
+  const L = Math.max(1, Math.round(o.level)), fam = FAMILIES[o.family]!, sq = budgetFor(o.mercs ?? 4) / budgetFor(4), escort = P.bossEscort * sq * (o.budgetMult ?? 1);
   const baseRole: Role = fam.kind === 'human' ? 'Striker' : 'Caster';
   const nums: FoeNums = { hit: foeHit(L), heal: P.foeHealUnit * foeHp(L), H: foeHp(L) };   // D-0203 → D-0205 / D-0117: boss actions are regular-size hits
   const kit = ROLES[baseRole].fixed[fam.kind].map(kitCard).filter(a => !stuns(a))
     .map(a => toFoeAbility(sizeRegular({ ...a, from: a.from.some(r => r >= 3) ? a.from : R(1, 2, 3, 4) }), nums));
   const bigShot: Ability = { id: BIG_SHOT_ID, name: 'Big Shot', skill: 'Boss', star: 1, from: R(1, 2, 3, 4), target: { side: 'foe', area: 'all' },
-    hit: { power: FOE_K.ult, dmg: r1(FOE_K.ult * nums.hit), type: 'Physical' }, effects: [], ai: { weight: 0, big: true } };  // fired only by the rule (shown, capShown, never crits)
+    hit: { power: P.bossUlt, dmg: r1(P.bossUlt * nums.hit), type: 'Physical' }, effects: [], ai: { weight: 0, big: true } };  // fired only by the rule (shown, capShown, never crits)
   const resist = resistFor(fam, []);
   resist.stun = Math.max(resist.stun, P.bossStunResist);
   const hp = Math.max(1, Math.round(P.bossHpPacks * 4 * foeHp(L) * sq));
@@ -687,9 +685,9 @@ export function buildBoss(rng: RngState, o: PackOpts & { family: string; idPrefi
     tokens: [], states: [], stacks: [], cooldowns: {}, uses: {}, abilities: [...kit, bigShot, flail(nums)], equipped: [], deathsDoor: false, dead: false, corpse: false,
   };
   const units = [...crew, boss], slots = [crew[0]!.id, crew[1]!.id, boss.id, boss.id];
-  const text = `${o.family} · boss (Loaded Gun: crew load ${FOE_K.crewLoad}, Big Shot ${bigShot.hit!.dmg} on every merc) · ${boss.name} HP ${hp} · crew ${crew.map(c => c.maxHp).join('/')} HP · escort budget ${escort.toFixed(2)}`;
+  const text = `${o.family} · boss (Loaded Gun: crew load ${P.crewLoad}, Big Shot ${bigShot.hit!.dmg} on every merc) · ${boss.name} HP ${hp} · crew ${crew.map(c => c.maxHp).join('/')} HP · escort budget ${escort.toFixed(2)}`;
   return { family: o.family, guest: null, kind: 'boss', units, slots, budget: escort, threat: escort, sig: `${o.family}:boss`, text };
 }
 /** The boss rule's numbers (hooks.ts BossRule), for the boss unit carrying 'Loaded Gun'. */
-export const BOSS_RULE: BossRule = { kind: 'crew', loadAt: FOE_K.crewLoad, perCrew: FOE_K.crewPerRound, recallEvery: FOE_K.crewRecall, maxCrew: FOE_K.crewMax, ability: BIG_SHOT_ID };
+export const BOSS_RULE: BossRule = { kind: 'crew', loadAt: P.crewLoad, perCrew: P.crewPerRound, recallEvery: P.crewRecall, maxCrew: P.crewMax, ability: BIG_SHOT_ID };
 FOE_MODS['Loaded Gun']!.hooks = { bossRule: BOSS_RULE };

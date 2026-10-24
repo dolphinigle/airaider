@@ -1,0 +1,189 @@
+{
+ "byLen": {
+  "Short": {
+   "n": 111,
+   "win": 0.8018018018018018,
+   "retreat": 0.1981981981981982,
+   "wipe": 0
+  },
+  "Medium": {
+   "n": 52,
+   "win": 0.6923076923076923,
+   "retreat": 0.28846153846153844,
+   "wipe": 0.019230769230769232
+  },
+  "Long": {
+   "n": 15,
+   "win": 0.13333333333333333,
+   "retreat": 0.8666666666666667,
+   "wipe": 0
+  }
+ },
+ "deathsPer10": 0.5833333333333334,
+ "weeks": {
+  "1": {
+   "stress": 0,
+   "p90": 0,
+   "locked": 0,
+   "gold": 100,
+   "roster": 3
+  },
+  "2": {
+   "stress": 10.666666666666666,
+   "p90": 34,
+   "locked": 0,
+   "gold": 75.5,
+   "roster": 4
+  },
+  "3": {
+   "stress": 16.69090909090909,
+   "p90": 39,
+   "locked": 0,
+   "gold": 42.833333333333336,
+   "roster": 4.583333333333333
+  },
+  "4": {
+   "stress": 22.98181818181818,
+   "p90": 60,
+   "locked": 0,
+   "gold": 25.25,
+   "roster": 4.583333333333333
+  },
+  "5": {
+   "stress": 21.94736842105263,
+   "p90": 57,
+   "locked": 0,
+   "gold": 28.25,
+   "roster": 4.75
+  },
+  "6": {
+   "stress": 23.29310344827586,
+   "p90": 58,
+   "locked": 0,
+   "gold": 23.583333333333332,
+   "roster": 4.833333333333333
+  },
+  "7": {
+   "stress": 27.724137931034484,
+   "p90": 72,
+   "locked": 0.08333333333333333,
+   "gold": 27.916666666666668,
+   "roster": 4.833333333333333
+  },
+  "8": {
+   "stress": 31.633333333333333,
+   "p90": 67,
+   "locked": 0.16666666666666666,
+   "gold": 34.833333333333336,
+   "roster": 5
+  },
+  "9": {
+   "stress": 31.76271186440678,
+   "p90": 89,
+   "locked": 0.25,
+   "gold": 32.75,
+   "roster": 4.916666666666667
+  },
+  "10": {
+   "stress": 34.21666666666667,
+   "p90": 100,
+   "locked": 0.5833333333333334,
+   "gold": 29.833333333333332,
+   "roster": 5
+  },
+  "11": {
+   "stress": 37.69491525423729,
+   "p90": 90,
+   "locked": 0.25,
+   "gold": 44.5,
+   "roster": 4.916666666666667
+  },
+  "12": {
+   "stress": 46.166666666666664,
+   "p90": 100,
+   "locked": 0.5833333333333334,
+   "gold": 42.916666666666664,
+   "roster": 5
+  },
+  "13": {
+   "stress": 52.11666666666667,
+   "p90": 98,
+   "locked": 0.4166666666666667,
+   "gold": 59.333333333333336,
+   "roster": 5
+  },
+  "14": {
+   "stress": 54.916666666666664,
+   "p90": 100,
+   "locked": 0.5,
+   "gold": 54.583333333333336,
+   "roster": 5
+  },
+  "15": {
+   "stress": 58.61666666666667,
+   "p90": 100,
+   "locked": 0.5,
+   "gold": 65.83333333333333,
+   "roster": 5
+  },
+  "16": {
+   "stress": 61.53333333333333,
+   "p90": 100,
+   "locked": 0.8333333333333334,
+   "gold": 72.5,
+   "roster": 5
+  },
+  "17": {
+   "stress": 59.95,
+   "p90": 100,
+   "locked": 0.5833333333333334,
+   "gold": 62.333333333333336,
+   "roster": 5
+  },
+  "18": {
+   "stress": 67.16949152542372,
+   "p90": 100,
+   "locked": 0.75,
+   "gold": 72.5,
+   "roster": 4.916666666666667
+  },
+  "19": {
+   "stress": 60.69491525423729,
+   "p90": 92,
+   "locked": 0.3333333333333333,
+   "gold": 51.166666666666664,
+   "roster": 4.916666666666667
+  },
+  "20": {
+   "stress": 68.45762711864407,
+   "p90": 100,
+   "locked": 1.3333333333333333,
+   "gold": 79.83333333333333,
+   "roster": 4.916666666666667
+  }
+ },
+ "skipped": 0.25833333333333336,
+ "fights": {
+  "hallway": {
+   "n": 384,
+   "rounds": 3.171875,
+   "win": 0.9296875,
+   "foeFirst": 0.17447916666666666
+  },
+  "room": {
+   "n": 54,
+   "rounds": 3.240740740740741,
+   "win": 0.7962962962962963,
+   "foeFirst": 0.16666666666666666
+  },
+  "boss": {
+   "n": 6,
+   "rounds": 3.6666666666666665,
+   "win": 0.3333333333333333,
+   "foeFirst": 0.16666666666666666
+  }
+ },
+ "foeFirstAll": 0.103886925795053,
+ "label": "after",
+ "text_md": "## 12 seeds × 20 weeks\n\n### Quests by length (win / retreat / wipe)\n| length | n | win | retreat | wipe |\n|---|---|---|---|---|\n| Short | 111 | 80% | 20% | 0% |\n| Medium | 52 | 69% | 29% | 2% |\n| Long | 15 | 13% | 87% | 0% |\n\n### Quests by Prestige tier\n| tier | n | win | retreat | wipe |\n|---|---|---|---|---|\n| 1 | 61 | 74% | 26% | 0% |\n| 2 | 50 | 88% | 12% | 0% |\n| 3 | 38 | 55% | 42% | 3% |\n| 4 | 29 | 59% | 41% | 0% |\n\nRetreats at (next node index / nodes, \"fight\" = inside a fight): 2/3 fight: 14, 4/5 fight: 8, 0/3 fight: 6, 6/7 fight: 4, 3/5: 2, 3/7 fight: 2, 1/3: 2, 2/5 fight: 2, 5/7 fight: 2, 4/5: 2, 4/7 fight: 1, 6/7: 1, 5/7: 1, 3/5 fight: 1, 2/7 fight: 1, 3/7: 1\n\n**Deaths:** 14 = 0.6 per 10 weeks (one every 17.1 weeks). Death's Door entries 111, 9% of them died later the same quest.\nFirst on-level win at Lv 1 that missed the level up (XP < 100): 16/43 (37%).\n\n### By week (all seeds): stress mean / p90 / locked at 100, gold, living roster\n| week | stress mean | p90 | at 100 | gold mean | gold min | roster | skipped |\n|---|---|---|---|---|---|---|---|\n| 1 | 0 | 0 | 0.0 | 100 | 100 | 3.0 | 0 |\n| 3 | 17 | 39 | 0.0 | 43 | 11 | 4.6 | 0 |\n| 5 | 22 | 57 | 0.0 | 28 | 8 | 4.8 | 1 |\n| 7 | 28 | 72 | 0.1 | 28 | 17 | 4.8 | 1 |\n| 9 | 32 | 89 | 0.3 | 33 | 1 | 4.9 | 3 |\n| 11 | 38 | 90 | 0.3 | 45 | 12 | 4.9 | 4 |\n| 13 | 52 | 98 | 0.4 | 59 | 15 | 5.0 | 6 |\n| 15 | 59 | 100 | 0.5 | 66 | 2 | 5.0 | 4 |\n| 17 | 60 | 100 | 0.6 | 62 | 2 | 5.0 | 4 |\n| 19 | 61 | 92 | 0.3 | 51 | 2 | 4.9 | 3 |\n| 20 | 68 | 100 | 1.3 | 80 | 2 | 4.9 | 6 |\n\nBoards with a quest 3+ levels under the three best mercs (Beneath me for all of them): 44/240 weeks (18%).\nWeeks skipped: 62/240 (26%).\n\n### Fights\n| kind | n | rounds mean | p10 | p90 | win | foes first in round 1 |\n|---|---|---|---|---|---|---|\n| hallway | 384 | 3.2 | 2 | 5 | 93% | 17% |\n| room | 54 | 3.2 | 2 | 4 | 80% | 17% |\n| boss | 6 | 3.7 | 3 | 6 | 33% | 17% |\nFoe acts first, all rounds: 10%; round 1: 17%.\n\nStress gained per week (whole roster), by source: retreat 11, ally downed 9, foe stress on hit (cards, Cult, Dreadful) 6, own card cost (Dark) 4, downed 3, other 2, check fail 2, crit taken 2, Cult / Dreadful on hit 2, fight start / node 1, foe stress attack 0\nStress removed per week: week relief 20, in-fight relief 1\nQuest income per week: 50.\nGold spent per week by command: setAction 17, levelUp 13, accept 13, forge 3, buy 3, prestige 3"
+}

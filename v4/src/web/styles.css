@@ -170,7 +170,7 @@ button:disabled { cursor: default; }
 .plate { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; height: 78px; width: calc(var(--slot) - 14px); min-width: 120px; margin-top: 2px; z-index: 3; }
 .uname { font-family: var(--display); font-size: 15px; line-height: 1.1; color: var(--ink); text-shadow: 0 1px 3px #000, 0 0 6px #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .stars { color: var(--gold); font-size: 12px; margin-left: 4px; letter-spacing: -1px; }
-.umods { font-size: 11px; color: #e2c48c; text-shadow: 0 1px 2px #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.umods { font-size: 12px; color: #e2c48c; text-shadow: 0 1px 2px #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .hpbar { position: relative; width: 100%; height: 15px; background: #1a0d0b; border: 1px solid #000; outline: 1px solid #4a3522; border-radius: 2px; overflow: hidden; }
 .hpfill { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(180deg, #e0574a, #a6231a 60%, #7a1710); transition: width 0.35s ease; }
 .shfill { position: absolute; right: 0; top: 0; height: 4px; background: var(--shield); box-shadow: 0 0 6px var(--shield); transition: width 0.3s; }
@@ -440,3 +440,31 @@ button:disabled { cursor: default; }
 .kit-line { font-style: italic; color: var(--ink-dim); font-size: 12.5px; margin: 3px 0 2px; }
 .sk-skin small { color: var(--ink-dim); font-size: 0.82em; }
 @media (prefers-reduced-motion: reduce) { .ai-wait, .ai-in, .ai-quill::after, .ai-switch.compact.busy .emo { animation: none; } .ai-wait { opacity: 0.7; } }
+
+/* ------------------------------------------------------------ the tooltip layer (tips.tsx): readable on every surface */
+.gtip { position: fixed; z-index: 9999; max-width: 340px; padding: 8px 11px; border-radius: 6px; pointer-events: none; white-space: pre-line;
+  background: #120c0a; border: 1px solid var(--gold-deep); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.85); color: var(--ink); font: 14px/1.35 var(--body); text-align: left; }
+.gtip.below { transform: translateX(-50%); }
+.gtip.above { transform: translate(-50%, -100%); }
+.gtip b { color: #f6dfae; }
+
+/* ability reach (Fight.tsx Reach): own ranks gold, foe ranks red, ally ranks green; rank 1s meet in the middle */
+.reach { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-dim); }
+.rch-side { display: inline-flex; gap: 3px; padding: 2px 4px; border-radius: 4px; background: rgba(0, 0, 0, 0.35); }
+.rch-side i { width: 9px; height: 9px; border-radius: 50%; background: #2a211a; border: 1px solid #000; }
+.rch-side i.on { background: var(--gold); }
+.rch-side i.ally { box-shadow: 0 0 0 2px #5fd27a; }
+.rch-side.foe i.on { background: #e0574a; }
+.rch-side.foe.area { box-shadow: inset 0 0 0 1px rgba(224, 87, 74, 0.6); }
+.rch-gap { color: var(--ink-mute); font-size: 12px; }
+.ab-ranks i.here { box-shadow: 0 0 0 1px #fff4d0; }
+.pv-shield { font-size: 20px; font-weight: 800; color: var(--shield); }
+.pv-shield small { font-size: 12px; font-weight: 500; color: var(--ink-dim); }
+.tc-help { color: var(--ink-dim); font-size: 12px; }
+.tc-status > div { width: 100%; }
+.tc-tip { color: var(--ink-mute); font-size: 12.5px; margin-top: 4px; }
+.tc-fam { color: var(--ink-dim); font-size: 12.5px; }
+.target-card.hint { color: var(--ink-dim); }
+/* the plate's bars and chips take the pointer for their tooltips; clicks still bubble to the unit */
+.unit .plate .chip, .unit .plate .hpbar, .unit .plate .stress, .unit .plate .umods span { pointer-events: auto; }
+.overhead .intent, .overhead .threat, .overhead .gun { pointer-events: auto; }
