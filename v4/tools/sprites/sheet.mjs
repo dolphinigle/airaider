@@ -16,7 +16,7 @@ const MODEL = opt('model', 'gpt-image-1.5'), QUALITY = opt('quality', 'medium'),
 const pub = path.resolve(here, '../../public/sprites');
 
 const guard = 'braced against the impact from the right, knees bent, leaning slightly back, gritting teeth';
-const fguard = 'braced against the impact from the left, knees bent, leaning slightly back';
+const fguard = 'braced against the impact from the right, knees bent, leaning slightly back';
 const MERC = {
   'merc-twohanded': { who: 'a battle-worn mercenary with a two-handed greatsword, fur-trimmed cloak, leather and plate, headband',
     attack: 'a huge diagonal downward slash: both hands on the greatsword hilt, the blade sweeping down and forward to the right with motion streaks, torso twisted into the swing, front knee deeply bent in a long lunge, back leg stretched straight behind',
@@ -47,46 +47,46 @@ const MERC = {
     defend: `blocking an incoming blow with the staff: both hands holding it horizontally across the body in front of the chest, a faint pale shimmer of a magic barrier in front of it, ${guard}` },
 };
 
-// foes face LEFT (the squad is on the left): attacks go left, blows come from the left
+// foes face LEFT (the squad is on the left): attacks go left, blows come from the right
 const FOE = {
   'foe-fodder': { who: 'a small wretched hunched dungeon minion with a rusty knife, ragged, feral',
-    attack: 'lunging forward to the left, stabbing the rusty knife out at arm\'s length, teeth bared',
+    attack: 'lunging forward to the right, stabbing the rusty knife out at arm\'s length, teeth bared',
     defend: `cowering behind its raised free forearm, knife held close to its chest, hunched even lower, ${fguard}` },
   'foe-skirmisher': { who: 'a lean hooded cutthroat with two curved knives, ragged dark cloak, masked face',
-    attack: 'springing forward to the left in a low leap, both curved knives slashing out ahead with motion streaks',
+    attack: 'springing forward to the right in a low leap, both curved knives slashing out ahead with motion streaks',
     defend: `both curved knives crossed in an X in front of the masked face, crouched, ${fguard}` },
   'foe-striker': { who: 'a hooded enemy archer with a crude bow, ragged cloak, quiver on the back',
-    attack: 'releasing an arrow to the left: the bow arm fully extended to the left, the string hand pulled back past the cheek, the arrow flying off to the left with a streak',
+    attack: 'releasing an arrow to the right: the bow arm fully extended to the right, the string hand pulled back past the cheek, the arrow flying off to the right with a streak',
     defend: `the crude bow held horizontally in both hands across the chest as a guard, ${fguard}` },
   'foe-caster': { who: 'a robed hooded sorcerer with sickly glowing green hands, face hidden in shadow',
-    attack: 'casting to the left: one arm thrust forward to the left with the palm open, a burst of sickly green magic erupting from it toward the left, robe blown back',
+    attack: 'casting to the right: one arm thrust forward to the right with the palm open, a burst of sickly green magic erupting from it toward the right, robe blown back',
     defend: `both glowing hands raised in front of the hood, a faint green ward shimmering before them, ${fguard}` },
   'foe-horror': { who: 'a twisted eldritch abomination with too many yellow eyes, a gaping fanged mouth and writhing tendrils',
-    attack: 'lurching forward to the left, the gaping mouth wide open and tendrils lashing out ahead to the left',
+    attack: 'lurching forward to the right, the gaping mouth wide open and tendrils lashing out ahead to the right',
     defend: `recoiling and curling in on itself, tendrils wrapped in front of its many eyes, ${fguard}` },
   'foe-marker': { who: 'a masked enemy scout in a ragged coat holding a hooked chain',
-    attack: 'hurling the hooked chain forward to the left, the chain whipping out in a long arc with the hook flying ahead',
+    attack: 'hurling the hooked chain forward to the right, the chain whipping out in a long arc with the hook flying ahead',
     defend: `the chain pulled taut between both fists in front of the face as a guard, ${fguard}` },
   'foe-payoff': { who: 'a brutal enemy executioner with a hooked cleaver, black hood with eye holes, bloodstained apron',
-    attack: 'a huge overhead chop to the left: both hands bringing the hooked cleaver down and forward to the left with motion streaks, stepping into the blow',
+    attack: 'a huge overhead chop to the right: both hands bringing the hooked cleaver down and forward to the right with motion streaks, stepping into the blow',
     defend: `the hooked cleaver held up flat in front of the hooded face in both hands as a guard, ${fguard}` },
   'foe-healer': { who: 'a gaunt plague-doctor-like enemy with a beaked mask, long dark coat, swinging a smoking censer on a chain',
-    attack: 'swinging the smoking censer forward to the left in a wide arc, trailing smoke, the other hand clawing forward',
+    attack: 'swinging the smoking censer forward to the right in a wide arc, trailing smoke, the other hand clawing forward',
     defend: `the beaked mask turned away, the coat sleeve raised across the face, the censer pulled close, ${fguard}` },
   'foe-summoner': { who: 'a hunched enemy occultist raising a bone totem hung with candles and charms, dark robes',
-    attack: 'thrusting the bone totem forward to the left, its candles flaring, a swirl of pale spirit smoke pouring out toward the left',
+    attack: 'thrusting the bone totem forward to the right, its candles flaring, a swirl of pale spirit smoke pouring out toward the right',
     defend: `the bone totem held across the body in both hands like a ward, candles guttering, ${fguard}` },
   'foe-bruiser': { who: 'a hulking enemy brawler with a spiked club, scarred bald head, fur and leather',
-    attack: 'a huge sideways swing to the left: both hands sweeping the spiked club forward to the left with motion streaks, torso twisted into it',
+    attack: 'a huge sideways swing to the right: both hands sweeping the spiked club forward to the right with motion streaks, torso twisted into it',
     defend: `the spiked club held up horizontally in both hands in front of the chest as a guard, ${fguard}` },
   'foe-guard': { who: 'a heavily armored enemy shieldbearer with a tall spiked tower shield and a short sword, great helm',
-    attack: 'a shield charge to the left: driving the tall spiked tower shield forward to the left with the shoulder behind it, the short sword raised behind',
+    attack: 'a shield charge to the right: driving the tall spiked tower shield forward to the right with the shoulder behind it, the short sword raised behind',
     defend: `crouched fully behind the tall spiked tower shield planted in front of it, shoulder pressed into it, ${fguard}` },
   'foe-brute': { who: 'a huge hulking ogre-like monster with a tree-trunk club, twice the size of a man, pale scarred hide', wide: true,
-    attack: 'a massive overhead smash to the left: the tree-trunk club brought down in front of it to the left with motion streaks, one huge foot stomping forward',
+    attack: 'a massive overhead smash to the right: the tree-trunk club brought down in front of it to the right with motion streaks, one huge foot stomping forward',
     defend: `the tree-trunk club held up across the face in both huge hands, hunched behind it, ${fguard}` },
-  'foe-boss': { who: 'a towering terrifying boss: an armored warlord fused with an eldritch horror, crown of horns, enormous blade, tendrils from its armor', wide: true,
-    attack: 'a colossal sweeping slash to the left: the enormous blade swung forward to the left with motion streaks, tendrils lashing out ahead',
+  'foe-boss': { who: 'a towering terrifying boss: an armored warlord fused with an eldritch horror, crown of horns, enormous blade, tendrils from its armor; drawn a little smaller than the panel so the blade fits', wide: true,
+    attack: 'a colossal two-handed overhead chop: the enormous blade raised high and coming down in front of it, tendrils lashing, the whole pose compact enough to fit its panel',
     defend: `the enormous blade raised vertically in front of its horned head, tendrils curled around it, ${fguard}` },
 };
 
@@ -94,8 +94,8 @@ const ALL = { ...MERC, ...FOE };
 const facesOf = k => (FOE[k] ? 'left' : 'right');
 
 async function one(key) {
-  const m = ALL[key], face = facesOf(key);
-  const prompt = `A character pose sheet for a 2D side-view turn-based dungeon RPG, in the art style of Darkest Dungeon: heavy black ink outlines, gothic hand-painted look, muted desaturated colors, deep shadows, grim mood. The picture is split into three equal side-by-side panels by two thin straight vertical pure white lines running the full height. The SAME character is drawn once in each panel, identical design in all three (same face, hair, armor, clothing, colors, weapon, proportions and scale), all facing ${face}, whole body visible head to feet, feet on the same baseline. Each figure stays completely inside its own panel with a margin of magenta all around it; scale the character so the widest pose (the attack) fits its panel, and use that same scale in all three panels. The character: ${m.who}.
+  const m = ALL[key], face = 'right';   // every sheet is drawn facing right; foes are mirrored on install
+  const prompt = `A character pose sheet for a 2D side-view turn-based dungeon RPG, in the art style of Darkest Dungeon: heavy black ink outlines, gothic hand-painted look, muted desaturated colors, deep shadows, grim mood. The picture is split into three equal side-by-side panels by two thin straight vertical pure white lines running the full height; no other lines, no frames or borders around the panels or the picture. The SAME character is drawn once in each panel, identical design in all three (same face, hair, armor, clothing, colors, weapon, proportions and scale), all facing ${face}, whole body visible head to feet, feet on the same baseline. Each figure stays completely inside its own panel with a margin of magenta all around it; weapons, streaks and sparks stop short of the panel lines and never cross them; scale the character so the widest pose (the attack) fits its panel, and use that same scale in all three panels. The character: ${m.who}.
 LEFT panel, IDLE: standing in a ready combat stance, weapon held ready.
 MIDDLE panel, ATTACK: ${m.attack}.
 RIGHT panel, DEFEND: ${m.defend}.
@@ -114,6 +114,8 @@ Background: flat solid pure magenta (#FF00FF) everywhere, no ground line, no cas
   return { dir, px };
 }
 function install(key, { dir, px }) {
+  if (FOE[key]) for (const p of ['idle', 'attack', 'hurt'])   // foes face left in the game
+    execFileSync('python3', ['-c', `from PIL import Image, ImageOps; f='${path.join(dir, key)}-${p}.png'; ImageOps.mirror(Image.open(f)).save(f)`]);
   fs.copyFileSync(path.join(dir, `${key}-idle.png`), path.join(pub, `${key}.png`));
   for (const p of ['attack', 'hurt']) fs.copyFileSync(path.join(dir, `${key}-${p}.png`), path.join(pub, `${key}-${p}.png`));
   const mf = path.join(pub, 'manifest.json'), man = JSON.parse(fs.readFileSync(mf, 'utf8'));

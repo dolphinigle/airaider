@@ -209,66 +209,300 @@
   "foe-fodder": {
     "file": "foe-fodder.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-fodder-attack.png",
+      "hurt": "foe-fodder-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 417,
+        "h": 413
+      },
+      "attack": {
+        "w": 772,
+        "h": 411
+      },
+      "hurt": {
+        "w": 361,
+        "h": 404
+      }
+    }
   },
   "foe-skirmisher": {
     "file": "foe-skirmisher.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-skirmisher-attack.png",
+      "hurt": "foe-skirmisher-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 422,
+        "h": 508
+      },
+      "attack": {
+        "w": 740,
+        "h": 375
+      },
+      "hurt": {
+        "w": 640,
+        "h": 397
+      }
+    }
   },
   "foe-striker": {
     "file": "foe-striker.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-striker-attack.png",
+      "hurt": "foe-striker-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 419,
+        "h": 563
+      },
+      "attack": {
+        "w": 636,
+        "h": 598
+      },
+      "hurt": {
+        "w": 460,
+        "h": 494
+      }
+    }
   },
   "foe-caster": {
     "file": "foe-caster.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-caster-attack.png",
+      "hurt": "foe-caster-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 447,
+        "h": 528
+      },
+      "attack": {
+        "w": 636,
+        "h": 530
+      },
+      "hurt": {
+        "w": 474,
+        "h": 515
+      }
+    }
   },
   "foe-horror": {
     "file": "foe-horror.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-horror-attack.png",
+      "hurt": "foe-horror-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 481,
+        "h": 546
+      },
+      "attack": {
+        "w": 606,
+        "h": 520
+      },
+      "hurt": {
+        "w": 518,
+        "h": 502
+      }
+    }
   },
   "foe-marker": {
     "file": "foe-marker.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-marker-attack.png",
+      "hurt": "foe-marker-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 448,
+        "h": 578
+      },
+      "attack": {
+        "w": 702,
+        "h": 553
+      },
+      "hurt": {
+        "w": 485,
+        "h": 563
+      }
+    }
   },
   "foe-payoff": {
     "file": "foe-payoff.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-payoff-attack.png",
+      "hurt": "foe-payoff-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 437,
+        "h": 584
+      },
+      "attack": {
+        "w": 560,
+        "h": 697
+      },
+      "hurt": {
+        "w": 499,
+        "h": 566
+      }
+    }
   },
   "foe-healer": {
     "file": "foe-healer.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-healer-attack.png",
+      "hurt": "foe-healer-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 404,
+        "h": 573
+      },
+      "attack": {
+        "w": 729,
+        "h": 635
+      },
+      "hurt": {
+        "w": 461,
+        "h": 549
+      }
+    }
   },
   "foe-summoner": {
     "file": "foe-summoner.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-summoner-attack.png",
+      "hurt": "foe-summoner-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 405,
+        "h": 501
+      },
+      "attack": {
+        "w": 803,
+        "h": 486
+      },
+      "hurt": {
+        "w": 439,
+        "h": 463
+      }
+    }
   },
   "foe-bruiser": {
     "file": "foe-bruiser.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-bruiser-attack.png",
+      "hurt": "foe-bruiser-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 468,
+        "h": 490
+      },
+      "attack": {
+        "w": 571,
+        "h": 495
+      },
+      "hurt": {
+        "w": 500,
+        "h": 465
+      }
+    }
   },
   "foe-guard": {
     "file": "foe-guard.png",
     "faces": "left",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "foe-guard-attack.png",
+      "hurt": "foe-guard-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 452,
+        "h": 458
+      },
+      "attack": {
+        "w": 511,
+        "h": 450
+      },
+      "hurt": {
+        "w": 516,
+        "h": 417
+      }
+    }
   },
   "foe-brute": {
     "file": "foe-brute.png",
     "faces": "left",
-    "wide": true
+    "wide": true,
+    "poses": {
+      "attack": "foe-brute-attack.png",
+      "hurt": "foe-brute-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 489,
+        "h": 600
+      },
+      "attack": {
+        "w": 536,
+        "h": 703
+      },
+      "hurt": {
+        "w": 514,
+        "h": 540
+      }
+    }
   },
   "foe-boss": {
     "file": "foe-boss.png",
     "faces": "left",
-    "wide": true
+    "wide": true,
+    "poses": {
+      "attack": "foe-boss-attack.png",
+      "hurt": "foe-boss-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 606,
+        "h": 675
+      },
+      "attack": {
+        "w": 552,
+        "h": 838
+      },
+      "hurt": {
+        "w": 468,
+        "h": 830
+      }
+    }
   }
 }
