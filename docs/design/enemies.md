@@ -17,7 +17,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - **Damage order:** attacker multipliers → cap (40% of the target's max HP for a hidden hit, 50% for a shown one) → defense and guard reductions → shields.
 - **Merc heals and shields:** at most 15% of the target's max HP (area heals half that).
 - **Damage types** (D-0066, D-0070 → D-0177): each family has one weakness (+25% damage taken) and one resist (−25%), an immunity rarely; shown in the quest preview. This is Defense: a % cut on direct hits and on that type's stacks, capped at 90%; DoT resistance adds to it against Bleed, Burn and Poison (D-0179 → D-0181). Keep family resists at one 25% step; a 50% resist or an immunity is rare, since that is where a kit goes dead (E-0017).
-- **Status resistances** (D-0179 → D-0181): every foe starts at 10% Debuff and Stun and 0% DoT; role and mods move them (bosses 50% Stun); consecutive stuns get harder.
+- **Status resistances** (D-0179 → D-0181): every foe starts at 10% Debuff and Stun and 0% DoT (DoT resistance is rare, designer); role and mods move them (bosses 50% Stun); consecutive stuns get harder.
 - **Speed by role:** Skirmisher 6, Marker and Fodder 5, Striker, Caster, Horror, Healer and Bruiser 4, Guard 3, Brute 2. Speeds rise with level like merc DEX (D-0121).
 
 ## Stars and mods (D-0116)
