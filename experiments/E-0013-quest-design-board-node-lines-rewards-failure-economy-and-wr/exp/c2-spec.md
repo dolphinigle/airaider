@@ -4,9 +4,14 @@ Claude's design for E-0013 C2, built on D-0122, D-0125, D-0126, D-0129, D-0130. 
 
 ## Quests
 
-- **Star rarity** (D-0126, "a lot rarer"), Prestige-shifted (D-0130):
-  - base odds 1★ 40 / 2★ 30 / 3★ 18 / 4★ 9 / 5★ 3%;
-  - each Prestige tier moves about 2 points from 1★ toward 4–5★, capped at 15 / 25 / 30 / 20 / 10.
+- **Star rarity** (D-0126, "a lot rarer"; designer: "3% at prestige 1 is way too often. probably 3 star and above are locked at 0% at initial tiers"):
+  - **Prestige unlocks each star:** Tier I up to 2★; Tier III 3★; Tier V 4★; Tier VII 5★ (D-0130).
+  - The newest star starts rare and grows over the next tiers. Working odds by tier (1★ / 2★ / 3★ / 4★ / 5★, %):
+    - I–II: 70 / 30 / 0 / 0 / 0;
+    - III–IV: 50 / 35 / 15 / 0 / 0;
+    - V–VI: 35 / 35 / 22 / 8 / 0;
+    - VII–VIII: 25 / 32 / 25 / 13 / 5;
+    - IX+: 20 / 30 / 27 / 15 / 8.
 - **Length** (D-0126: squad size + level + stars):
   - three lengths, Darkest Dungeon style:
     - **Short:** FIGHT–CHECK–FIGHT;
@@ -51,13 +56,13 @@ Building level k costs c × P(company level) × 1.8^(k−1), with `c ?`.
 
 | tier | title | deed (`?` tune) | unlocks |
 |---|---|---|---|
-| I | Sellswords | start | 1–2 merc quests, buildings Lv 1 |
+| I | Sellswords | start | 1–2 merc quests, buildings Lv 1, quests ≤ 2★ |
 | II | Free Blades | finish 3 quests | 3-merc quests |
-| III | Free Company | win a 3-merc Medium quest | 4-merc quests, buildings Lv 2 |
-| IV | Iron Company | beat a boss | high-star odds step |
-| V | Banner Company | beat a boss at Lv 5 | buildings Lv 3, merchant +½★ |
+| III | Free Company | win a 3-merc Medium quest | 4-merc quests, buildings Lv 2, 3★ quests |
+| IV | Iron Company | beat a boss | odds step |
+| V | Banner Company | beat a boss at Lv 5 | buildings Lv 3, merchant +½★, 4★ quests |
 | VI | Storm Company | win a 4★ quest | odds step |
-| VII | Crown Company | beat a boss at Lv 7 | buildings Lv 4 |
+| VII | Crown Company | beat a boss at Lv 7 | buildings Lv 4, 5★ quests |
 | VIII | Black Company | win a 5★ quest | odds step, merchant +½★ |
 | IX | Grand Company | beat a boss at Lv 9 | buildings Lv 5 |
 | X | Legendary Company | win a 5★ Long quest at Lv 10 | title |
