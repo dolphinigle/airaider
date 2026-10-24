@@ -1,11 +1,11 @@
 ---
 id: D-0203
 title: "Engine defaults for v4: crits, turn order, actions, foe AI, damage order, hidden nodes, check results"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: claude        # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0205          # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0012, E-0013, E-0016]
 sources: []
 ---

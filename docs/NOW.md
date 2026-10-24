@@ -22,15 +22,7 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 
 ## Waiting on the designer
 
-- **Three old proposed decisions**, overtaken by later rulings. Claude's recommendation for each:
-  - D-0054 (time pressure through quest deadlines): accept, since D-0122's expiry is it;
-  - D-0055 (the core loop): accept, since design/ is built on it;
-  - D-0025 (battle skills are bases plus engine-priced modifiers): accept, since E-0007 uses it.
-- **Claude's calls worth a look** (all defaults until you rule otherwise):
-  - may a merc **swap ranks with an adjacent ally as its turn** (Darkest Dungeon's move)? Today a turn is an ability or a pass (D-0203);
-  - reaching 0 HP while already holding 3 injuries kills (D-0203);
-  - Stealth ends when the holder deals damage; token land chance is 100% on merc cards, 60% on foe cards (D-0204);
-  - names: the foe mod Warded clashes with the Ward token (proposed: Spellproof); new tokens Empowered, Lingering, Echo and states Leech, Steeled, Frostguard, Vengeful came from porting the abilities (D-0204, E-0017 `migration.md`).
+- Nothing blocking. Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
 
 ## Notes
 

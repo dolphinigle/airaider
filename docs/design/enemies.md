@@ -18,10 +18,10 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - **Merc heals and shields:** at most 15% of the target's max HP (area heals half that).
 - **Damage types** (D-0066 → D-0187, D-0070 → D-0177): each family has one weakness (+25% damage taken) and one resist (−25%), an immunity rarely; shown in the quest preview. This is Defense: a % cut on direct hits and on that type's stacks, capped at 90%; DoT resistance adds to it against Bleed, Burn and Poison (D-0179 → D-0181). Keep family resists at one 25% step; a 50% resist or an immunity is rare, since that is where a kit goes dead (E-0017).
 - **Status resistances** (D-0179 → D-0181): every foe starts at 10% Debuff and Stun and 0% DoT (DoT resistance is rare, designer); role and mods move them (bosses 50% Stun); consecutive stuns get harder.
-- **Foe AI and speed** (D-0203): a foe uses its kit's best usable ability on its rule's target (E-0012 `policy.mjs`); regular moves are hidden, a boss's two actions are shown. A foe's speed is a flat number per role (mercs flip DEX coins).
+- **Foe AI and speed** (D-0203 → D-0205): a foe uses its kit's best usable ability on its rule's target (E-0012 `policy.mjs`); regular moves are hidden, a boss's two actions are shown. A foe's speed is a flat number per role (mercs flip DEX coins).
 - **Speed by role:** Skirmisher 6, Marker and Fodder 5, Striker, Caster, Horror, Healer and Bruiser 4, Guard 3, Brute 2. Speeds rise with level like merc DEX (D-0121 → D-0173).
 
-## Stars and mods (D-0116)
+## Stars and mods (D-0116 → D-0206)
 
 | star | HP | damage | mods | threat |
 |---|---|---|---|---|
@@ -31,21 +31,49 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 | 4★ | ×1.25 | ×1.15 | 2 | 2.0 |
 | 5★ | ×1.3 | ×1.15 | 3 | 2.4 |
 
-- Stars get stranger, not bigger, and are **paid from the pack's threat budget**. Stars on top of the budget appear only in an opt-in elite room.
-- **Mods** (threat price):
-  - Brutal 1.3
-  - Hasted 1.25, Commander 1.25, Bulwark 1.25
-  - Enraged 1.2, Charging 1.2
-  - Mender 1.15, Warded 1.15, Armored 1.15
-  - Regenerating 1.15
-  - Vampiric 1.15, Riposting 1.3: never on big bodies
-  - Volatile 1.4
-  - Steadfast 1.05
-  - Dreadful, Treasure
-  - Relentless: bosses only
+- Stars get stranger, not bigger, and are **paid from the pack's threat budget**. Stars on top of the budget would appear only in an opt-in elite room, which v4 leaves out.
+- **What a mod is for** (D-0116 → D-0206, designer): it surprises the squad and changes its play a little; it never forces a whole new plan. **The list grows as we get inspired**, like the token list.
+- **Tiers:** most mods have a base and a `+` tier (Brutal / Brutal+); the `+` tier costs more threat (working: about 1 dealt mod in 3 is `+`; prices from a sim re-run in the balance pass). Names are working.
+
+| mod | base | + |
+|---|---|---|
+| **Damage** (at most 1) | | |
+| Brutal | deals 25% more | 50% |
+| Enraged | below half HP, deals 30% more | 60% |
+| Deadly | 15% crit chance | 30% |
+| **On hit** | | |
+| Hexing | its hits give 1 🕯 Cursed | 1 Cursed+ |
+| Piercing | its hits ignore 🛡 Block and 💨 Dodge | — |
+| Knocking | its attacks push the target 1 rank back (lands at the foe card chance minus Move resistance) | — |
+| **Coins** (at most 1) | | |
+| Murky | mercs flip −10 points heads chance against it | −20 |
+| **Toughness** (a big body gets at most 1) | | |
+| Hulking | +25% HP | +50% |
+| Armored | +25% Physical Defense | +50% |
+| Spellproof | +25% Defense vs Fire, Frost, Lightning, Chaos | +50% |
+| Stubborn | +25% Debuff and Stun resistance | +50% |
+| Unshakable | can't be stunned (never with Stubborn) | — |
+| Immovable | can't be moved (100% Move resistance) | — |
+| Riposting | ↩ Riposte at 25% of its hit, once a round | 50% |
+| **Starts the fight with** | | |
+| Shielded | a shield of 25% of its HP | 50% |
+| Elusive | 1 💨 Dodge | 1 Dodge+ |
+| Bracing | 1 🛡 Block | 1 Block+ |
+| Sealed | 1 🔰 Ward | 2 Ward |
+| Primed | 1 💪 Strength | 1 Strength+ |
+| **Speed and aura** (at most 1 each; an aura needs its carrier in ranks 1–3) | | |
+| Hasted | +2 speed | +4 |
+| Commander | other foes deal 15% more while it lives | 30% |
+| Ominous | while it lives, mercs flip −5 points heads chance on everything | −10 |
+| Dreadful | its hits add 6 stress | 12 |
+| **Bosses only** | | |
+| Relentless | two actions a round | — |
+| Echoing | starts the fight with 1 🗣 Echo (its first action fires twice): a small Relentless | 2 Echo |
+
+- **Cut** (designer): Charging, Bulwark, Regenerating, Vampiric, Mender, Volatile, Treasure, stack-on-hit mods (Venomous and kin), Thick-skinned (fewer merc coins); also Executioner, Splitting.
 - **Mod rules:**
-  - at most 1 damage mod per foe;
-  - a big body gets at most 1 sustain or defense mod;
+  - at most 1 mod of each kind marked above;
+  - a big body gets at most 1 toughness mod;
   - effects are sized on the 1★ body and the level;
   - damage multipliers on one foe share a +60% cap;
   - mods are dealt blind;

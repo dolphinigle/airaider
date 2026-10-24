@@ -1,8 +1,8 @@
 ---
 id: D-0025
 title: Battle skills are base skills plus engine-priced modifiers, named by the AI
-status: proposed
-date: 2026-10-21
+status: accepted
+date: 2026-10-24
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -35,3 +35,7 @@ The designer said "ok sure" but also "the 2x3 grid etc stuff is not locked": thi
 - Damage scales with coins, so foe HP is set in multiples of the per-heads numbers.
 - Growth: the designer wants mercs to grow with the player, e.g. a really rare or limited item that upgrades a merc (such as adding a modifier). Not designed yet.
 - Open: whether a modifier's damage (Fiery +1 FIRE) is per heads too (assumed yes); damage types and resistances; stamina and mana pools and regeneration; how slots and tactic books (E-0003) sit on top.
+
+## Accepted
+
+2026-10-24: the designer left it to Claude ("whatever"); accepted on Claude's recommendation, since later rulings already build on it.

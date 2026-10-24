@@ -31,7 +31,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0022](D-0022-six-stats-per-joins-con-covers-willpower.md) | Six stats: PER joins, CON covers willpower | superseded → D-0044 | designer | 2026-10-21 |
 | [D-0023](D-0023-fights-are-displayed-ai-writes-only-the-start-and-end-lines-.md) | Fights are displayed; AI writes only the start and end lines and the sprites | accepted | designer | 2026-10-21 |
 | [D-0024](D-0024-losing-a-fight-injures-never-kills.md) | Losing a fight injures, never kills | superseded → D-0164 | designer | 2026-10-21 |
-| [D-0025](D-0025-battle-skills-are-base-skills-plus-engine-priced-modifiers-n.md) | Battle skills are base skills plus engine-priced modifiers, named by the AI | proposed | designer | 2026-10-21 |
+| [D-0025](D-0025-battle-skills-are-base-skills-plus-engine-priced-modifiers-n.md) | Battle skills are base skills plus engine-priced modifiers, named by the AI | accepted | designer | 2026-10-24 |
 | [D-0026](D-0026-quests-resolve-through-autobattles-and-pure-coin-flip-skill-.md) | Quests resolve through autobattles and pure coin-flip skill checks | superseded → D-0053 | designer | 2026-10-21 |
 | [D-0027](D-0027-recruits-have-half-star-rarity-that-sets-their-modifier-odds.md) | Recruits have half-star rarity that sets their modifier odds | superseded → D-0067 | designer | 2026-10-21 |
 | [D-0028](D-0028-a-merc-rolls-one-new-battle-skill-per-level-up-and-equips-fo.md) | A merc rolls one new battle skill per level up and equips four | superseded → D-0033 | designer | 2026-10-21 |
@@ -60,8 +60,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0051](D-0051-generic-bases-can-be-dealt-on-any-level-up-rarely.md) | Generic bases can be dealt on any level up, rarely | accepted | designer | 2026-10-22 |
 | [D-0052](D-0052-campaign-follows-darkest-dungeon-one-quest-a-week-the-rest-r.md) | "Campaign follows Darkest Dungeon: one quest a week, the rest recover, gold sinks" | accepted | designer | 2026-10-22 |
 | [D-0053](D-0053-fights-are-manual-by-default-some-later-quests-force-tactics.md) | Fights are manual by default; some later quests force tactics-run fights | accepted | designer | 2026-10-22 |
-| [D-0054](D-0054-time-pressure-through-quest-deadlines.md) | Time pressure through quest deadlines | proposed | designer | 2026-10-22 |
-| [D-0055](D-0055-core-loop-a-week-is-pick-quest-pick-squad-go-loot-recover-up.md) | "Core loop: a week is pick quest, pick squad, go, loot, recover, upgrade" | proposed | designer | 2026-10-22 |
+| [D-0054](D-0054-time-pressure-through-quest-deadlines.md) | Time pressure through quest deadlines | accepted | designer | 2026-10-24 |
+| [D-0055](D-0055-core-loop-a-week-is-pick-quest-pick-squad-go-loot-recover-up.md) | "Core loop: a week is pick quest, pick squad, go, loot, recover, upgrade" | accepted | designer | 2026-10-24 |
 | [D-0056](D-0056-mostly-combat-civilization-quests-mostly-gone-check-skills-m.md) | "Mostly combat: civilization quests mostly gone, check skills merge" | accepted | designer | 2026-10-22 |
 | [D-0057](D-0057-quests-are-a-sequence-of-nodes-combat-or-skill-check.md) | Quests are a sequence of nodes: combat or skill check | accepted | designer | 2026-10-22 |
 | [D-0058](D-0058-battle-skills-and-check-skills-are-separate-with-their-own-q.md) | Battle skills and check skills are separate with their own quotas | accepted | designer | 2026-10-22 |
@@ -122,7 +122,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0113](D-0113-starting-attributes-roll-5-to-15-on-a-bell-curve.md) | Starting attributes roll 5 to 15 on a bell curve | accepted | designer | 2026-10-23 |
 | [D-0114](D-0114-every-recruit-starts-with-a-weapon-or-magic-skill-the-ai-pic.md) | Every recruit starts with a weapon or magic skill; the AI picks skills from engine deals with no talent lean | accepted | designer | 2026-10-23 |
 | [D-0115](D-0115-foe-math-follows-darkest-dungeon-flat-foe-hits-foe-hp-grows-.md) | "Foe math follows Darkest Dungeon: flat foe hits, foe HP grows with level, heals and shields capped" | superseded → D-0178 | claude | 2026-10-24 |
-| [D-0116](D-0116-foe-stars-and-mods-are-paid-from-the-threat-budget-elites-ar.md) | Foe stars and mods are paid from the threat budget; elites are opt-in | accepted | claude | 2026-10-24 |
+| [D-0116](D-0116-foe-stars-and-mods-are-paid-from-the-threat-budget-elites-ar.md) | Foe stars and mods are paid from the threat budget; elites are opt-in | superseded → D-0206 | claude | 2026-10-24 |
 | [D-0117](D-0117-a-boss-is-a-frame-plus-one-rule-a-rule-earns-its-slot-with-a.md) | A boss is a frame plus one rule; a rule earns its slot with an answer that beats default play | accepted | claude | 2026-10-24 |
 | [D-0118](D-0118-foe-kits-are-dealt-to-the-slot-with-one-main-attack-deciding.md) | Foe kits are dealt to the slot with one main attack; deciding synergy is passive sustain in small packs | accepted | claude | 2026-10-24 |
 | [D-0119](D-0119-encounters-a-fixed-core-roster-per-family-the-engine-builds-.md) | "Encounters: a fixed core roster per family, the engine builds every pack, pack size varies by context" | superseded → D-0171 | claude | 2026-10-24 |
@@ -209,6 +209,9 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0200](D-0200-blood-skills-are-two-battle-skills-beast-blood-and-ancient-b.md) | "Blood skills are two battle skills, Beast Blood and Ancient Blood: the roster is 31" | accepted | designer | 2026-10-24 |
 | [D-0201](D-0201-one-engine-two-uis-a-gui-for-the-designer-and-a-fast-text-ui.md) | "One engine, two UIs: a GUI for the designer and a fast text UI for Claude's playtests" | accepted | designer | 2026-10-24 |
 | [D-0202](D-0202-the-v4-baseline-is-what-is-accepted-when-the-tag-v4-design-b.md) | "The v4 baseline is what is accepted when the tag v4-design-baseline is set" | accepted | claude | 2026-10-24 |
-| [D-0203](D-0203-engine-defaults-for-v4-crits-turn-order-actions-foe-ai-damag.md) | "Engine defaults for v4: crits, turn order, actions, foe AI, damage order, hidden nodes, check results" | accepted | claude | 2026-10-24 |
+| [D-0203](D-0203-engine-defaults-for-v4-crits-turn-order-actions-foe-ai-damag.md) | "Engine defaults for v4: crits, turn order, actions, foe AI, damage order, hidden nodes, check results" | superseded → D-0205 | claude | 2026-10-24 |
 | [D-0204](D-0204-the-pre-v4-abilities-and-foe-kits-follow-e-0017-s-migration-.md) | "The pre-v4 abilities and foe kits follow E-0017's migration, with its proposed fixes as v4 defaults" | accepted | claude | 2026-10-24 |
+| [D-0205](D-0205-a-merc-may-swap-ranks-with-an-adjacent-ally-as-its-turn-the-.md) | "A merc may swap ranks with an adjacent ally as its turn; the 3-injury death is confirmed" | accepted | designer | 2026-10-24 |
+| [D-0206](D-0206-the-v4-foe-mod-list-tiered-mods-that-surprise-never-force-a-.md) | "The v4 foe mod list: tiered mods that surprise, never force a new plan" | accepted | designer | 2026-10-24 |
+| [D-0207](D-0207-move-resistance-for-every-unit-and-a-heal-cut-token.md) | Move resistance for every unit, and a heal-cut token | accepted | designer | 2026-10-24 |
 <!-- index:end -->

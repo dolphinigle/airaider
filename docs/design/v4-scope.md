@@ -22,8 +22,8 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 | The board | 3 quests a week plus one reserve; level, stars, expiry, squad size, family and drops all shown | [quests.md](quests.md) |
 | A quest | a fixed line: Short `FIGHT – CHECK – FIGHT`, Medium and Long add hidden nodes, a room and a boss; squads of 3 Short only, 4 Medium or Long | [quests.md](quests.md) |
 | Fights | by hand on a 4-rank Darkest Dungeon line; speed coins each round; abilities flip attribute + skill level; corpses hold ranks; no HP back between fights; Death's Door, injuries, retreat any merc turn | [quests.md](quests.md), [enemies.md](enemies.md) |
-| Statuses | tokens (one event, plus tiers, cap 3), states (turns), stacks (instances, tick when the holder acts); stacks always land, tokens on a shown %; Defense per damage type, DoT, Debuff and Stun resistance | [statuses.md](statuses.md) |
-| Foes | Darkest Dungeon math, size classes, stars and mods paid from a threat budget, fixed family rosters, engine-built packs, bosses as a frame plus one rule | [enemies.md](enemies.md) |
+| Statuses | tokens (one event, plus tiers, cap 3), states (turns), stacks (instances, tick when the holder acts); stacks always land, tokens and forced moves on a shown %; Defense per damage type, DoT, Debuff, Stun and Move resistance | [statuses.md](statuses.md) |
+| Foes | Darkest Dungeon math, size classes, stars and tiered mods paid from a threat budget, fixed family rosters, engine-built packs, bosses as a frame plus one rule | [enemies.md](enemies.md) |
 | Checks | one named skill per check node, the best merc auto-picked, heads against a threshold | [quests.md](quests.md) |
 | Mercs | six stats, 31 battle and 11 check skills, 2 battle + 2 check to start, abilities from battle-skill levels 1, 2, 4, 7, 10, four equipped, traits, stress 0–100, twelve injuries | [mercs.md](mercs.md) |
 | Recruiting | tickets (gacha pulls with star floors), hire for gold; starters: 3 mercs, one a guaranteed 4★; a free generic ticket after the first quest | [base.md](base.md), [mercs.md](mercs.md) |
@@ -59,7 +59,8 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
    - the status numbers: token sizes, DoT potency at 25% of the hit, Lv 1 DoT rounding up 25%;
    - hiring before level ups is cheaper, since the hire price follows the median level (E-0016);
    - a per-family difficulty factor (findings); boss rules other than the killable source (D-0117);
-   - Taunt, guard and control worth (findings); gear re-runs with kit caps (E-0013 C2, E-0012 calibration).
+   - Taunt, guard and control worth (findings); gear re-runs with kit caps (E-0013 C2, E-0012 calibration);
+   - threat prices for the D-0206 mods and their `+` tiers (E-0012's sim).
 3. **The findings' Open list is v4's question list:** is a hand-played fight fun, do statuses decide fights, does reserve-and-expiry bite, does the endgame stat spread feel right.
 
 ## Open: settled during v4
@@ -68,7 +69,7 @@ Claude's working call holds until play or a ruling changes it.
 - **Crits:** what sets crit chance (working: 5% base, Keen, gear); whether checks crit.
 - **Check skills:** uses outside check nodes (Perception reveals `???`, Lore shows weaknesses, Persuasion prices, Cooking at a kitchen).
 - **From E-0007:** the Yanking mod; whether Stunning adds a cooldown; heal fill-ins; Animal Companion's pet attack as a default attack; dealing clashing skill pairs.
-- **Statuses:** state durations per skill; no cap on stack instances; token and state names are working (Festering, Deathward, the vulnerabilities, Empowered, Lingering, Echo, Leech, Steeled, Frostguard, Vengeful); the token value check (E-0017 `migration.md` F3, F35).
+- **Statuses:** state durations per skill; no cap on stack instances; token, state and foe mod names are working (Festering, Grievous, Deathward, the vulnerabilities, Empowered, Lingering, Echo, Leech, Steeled, Frostguard, Vengeful); the token value check (E-0017 `migration.md` F3, F35).
 - **Numbers:** starting stat spread per race, skill XP thresholds, Precision vs LUK.
 - **Ideas offered, not ruled:** combo bases needing two skills (Claude); Highwayman blade and pistol; skill stress healing kept rare and weak (D-0062); E-0005's inspirations (camping, bonds, foe morale).
 
@@ -82,4 +83,7 @@ Claude's working call holds until play or a ruling changes it.
 
 Each ruling or tuned working call after `v4-design-baseline`: date, record, one line.
 
-- (none yet)
+- 2026-10-24, D-0205: a merc's turn may be a swap with an adjacent ally; the 3-injury death is designer-ruled.
+- 2026-10-24, D-0206: the foe mod list rewritten: tiered mods that surprise, never force a new plan; Warded renamed Spellproof; seven old mods cut; the list grows as we get inspired.
+- 2026-10-24, D-0207: Move resistance for every unit; the heal-cut token 💔 Grievous.
+- 2026-10-24: D-0025, D-0054, D-0055 accepted (left to Claude by the designer).

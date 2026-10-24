@@ -1,8 +1,8 @@
 ---
 id: D-0055
 title: "Core loop: a week is pick quest, pick squad, go, loot, recover, upgrade"
-status: proposed
-date: 2026-10-22
+status: accepted
+date: 2026-10-24
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -40,3 +40,7 @@ The designer's words: "pick quest to do this week, pick squad to go, go, get loo
 - **How new quests appear.**
 - **Stopping steamrolling:** an experienced merc should not farm easy quests.
 - **Whether skill checks between fights stay.**
+
+## Accepted
+
+2026-10-24: the designer left it to Claude ("whatever"); accepted on Claude's recommendation, since later rulings already build on it.

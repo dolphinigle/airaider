@@ -13,9 +13,9 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 ## Landing (D-0178)
 
 - **A stack always lands.** The ability's own coin flip sets the potency; the count is fixed by the ability. Then resistance cuts the potency (rounded up, D-0169). 0 heads, no stack.
-- **A token or a bad state lands on a pure %:** the ability's chance (working: merc cards 100%, foe cards 60%, D-0204) minus the target's resistance, shown before the target is picked. Buffs, good states and moves always land.
+- **A token or a bad state lands on a pure %:** the ability's chance (working: merc cards 100%, foe cards 60%, D-0204) minus the target's resistance, shown before the target is picked. **A forced move** (push, pull, Knocking) lands the same way against Move resistance (D-0207). Buffs, good states, a unit's own moves and ally swaps always land.
 
-## Resistances (D-0179 → D-0181), all %
+## Resistances (D-0179 → D-0181, D-0207), all %
 
 | resistance | cuts | start |
 |---|---|---|
@@ -23,10 +23,11 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | **DoT** | Bleed, Burn and Poison potency, added to the type's Defense | 0%; rare (designer) |
 | **Debuff** | the chance of every bad token except Stun | 10% |
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
+| **Move** | the chance of a forced move (push, pull) | 10% (working); Immovable and Grappled 100% (D-0207) |
 
 ## Token rules (D-0182 to D-0187)
 
-Damage order and how tokens enter it: D-0203 (quests.md, Fights).
+Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 
 - **Spent on use:** the attacker's tokens when it makes a damaging action, the defender's when a foe action hits it. One copy covers the whole action. DoT ticks never spend or use a token.
 - **Spent at the holder's turn start:** the rest (marked ⏱ below).
@@ -56,6 +57,7 @@ Damage order and how tokens enter it: D-0203 (quests.md, Fights).
 | 🔥⬇ Fire Vulnerability (one per damage type) | −50% Defense for that type, can go below 0 | −100% | ⏱ | — |
 | 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −100% | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
+| 💔 Grievous | healing received −50% (shields unaffected); almost only foes give it (D-0207) | −75% | each heal received, Regen ticks included | — |
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184 → D-0187).
 
