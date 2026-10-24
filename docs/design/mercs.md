@@ -29,7 +29,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 - The engine knows a fixed list of **core skills**. The AI names each merc's **exact skill** (Swords, Wolf-tongue, Grave-robbing) and maps it to one core skill; the engine stores that mapping once.
 - Only the core skill counts in a test. The exact name colors the text ("Atlas swings his sword").
-- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0162): skill level capped at merc level, 2× catch-up XP below it, level-ups at quest end.
+- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163): skill level capped at merc level, 2× catch-up XP below it, level-ups at quest end.
 
 **Two kinds (D-0058):** **battle skills** give abilities; **check skills** give none. Check nodes name a check skill or one of **13 checkable battle skills** (D-0100): Stealth, Doctor, Alchemy, Leadership, Animal Companion, Warfare, Performance, Carousing and all five magics. The weapon skills, Berserk, Executioner, Precision, Concentration, Defender, Survivor, Dirty Fighting and Retaliation are never checked. Quotas: 3 battle skills and **3 check skills** (D-0083): 2 + 2 at the start, a battle skill at Lv 3, a check skill at Lv 5 (D-0102). Civilians have check skills only.
 
@@ -37,7 +37,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 ### Battle skills (29: 8 weapon + 21 others, D-0099)
 
-**No skill is rare** (D-0093): rarity lives in stars. **Skill names are generic categories**; the AI skins each merc's exact name over them (a greatsword skill maps to Two-handed, D-0021). **Each single attribute gets two flex skills** (not weapon, not magic; D-0097): DEX Precision + Stealth, INT Alchemy + Concentration (Doctor is INT's role skill, D-0098), CHA Leadership + Animal Companion, CON Defender + Survivor, STR Berserk + Executioner. **Most skills use one attribute, a few use two** (D-0074); a two-attribute skill flips their average, rounded half up, + skill level (D-0162). No skill is dedicated to lowering foe resistances; such effects are bases in other skills (D-0097). Pairings: D-0099 (Fire, Frost, Lightning follow Path of Exile: STR, DEX, INT).
+**No skill is rare** (D-0093): rarity lives in stars. **Skill names are generic categories**; the AI skins each merc's exact name over them (a greatsword skill maps to Two-handed, D-0021). **Each single attribute gets two flex skills** (not weapon, not magic; D-0097): DEX Precision + Stealth, INT Alchemy + Concentration (Doctor is INT's role skill, D-0098), CHA Leadership + Animal Companion, CON Defender + Survivor, STR Berserk + Executioner. **Most skills use one attribute, a few use two** (D-0074); a two-attribute skill flips their average, rounded half up, + skill level (D-0163). No skill is dedicated to lowering foe resistances; such effects are bases in other skills (D-0097). Pairings: D-0099 (Fire, Frost, Lightning follow Path of Exile: STR, DEX, INT).
 
 | skill | covers | attributes |
 |---|---|---|
@@ -175,7 +175,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 | Patient / Reckless | ⏳ +1 speed coin from round 3 on, −3 speed coins in round 1 | 💥 +3 speed coins in round 1, −1 speed coin from round 3 on |
 | Gregarious / Quiet | 🍻 25% more stress removed at the Tavern, 25% less when resting | 🤫 the reverse |
 | Kind / Cruel | 🤲 15% increased healing and shields, 10% reduced damage | 😈 10% increased damage, 15% reduced healing and shields |
-| Temperate / Greedy | 🍵 10% less stress taken, 10% reduced quest gold (the squad's, like CHA, D-0162) | 💰 10% increased quest gold, 10% more stress taken |
+| Temperate / Greedy | 🍵 10% less stress taken, 10% reduced quest gold (the squad's, like CHA, D-0163) | 💰 10% increased quest gold, 10% more stress taken |
 | Stubborn / Fickle | 🐂 +15% debuff resistance, −1 speed coin | 🍃 +1 speed coin, −15% debuff resistance |
 | Chaste / Lustful | 🕊 10% increased XP, 3% reduced crit chance | 💋 5% crit chance, 10% reduced XP |
 | Zealous / Cynical | ✝ shield worth 10% of max HP at fight start, 3% reduced crit chance | 🤨 +1 dodge charge at fight start, 10% reduced healing and shields received |
@@ -189,7 +189,7 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 ## Stress (D-0150)
 
 - Each merc has **stress from 0 to 100**, and it carries across quests.
-- **It rises** from foe stress attacks (8 on one merc, 4 on all), an ally downed (+15), being downed (+10), a crit taken (+5), a failed check (+5, unless its fail outcome is already stress) and a Long quest's end (+10) (D-0162 working sizes).
+- **It rises** from foe stress attacks (8 on one merc, 4 on all), an ally downed (+15), being downed (+10), a crit taken (+5), a failed check (+5, unless its fail outcome is already stress) and a Long quest's end (+10) (D-0163 working sizes).
 - **At 100** (no check, no Resolve):
   - **further stress hits HP:** each stress hit takes that many percent of max HP (+15 stress → 15% of max HP);
   - **out of control:** the merc makes their own 0-cooldown attack on a foe the engine picks, with a **chance to freeze** and do nothing (working 25%);

@@ -6,7 +6,7 @@ The week at home: a list of buildings, every one a gold sink, and one action per
 
 Recruits join at Lv 1 (D-0163). Each merc takes **one action a week**, one of four: go on the quest, **rest** (free, −8 stress), the **Infirmary** or the **Tavern**. Losing a quest costs gold through healing and stress relief.
 
-**Order** (D-0162): at the week's start the player picks the quest and sets every merc's action; the quest runs; then a free **shop phase** (Training Hall, Recruiting Hall, Forge, Merchant, Prestige) that costs no merc-week. The reserved quest keeps its own slot beside the 3 fresh ones.
+**Order** (D-0163): at the week's start the player picks the quest and sets every merc's action; the quest runs; then a free **shop phase** (Training Hall, Recruiting Hall, Forge, Merchant, Prestige) that costs no merc-week. The reserved quest keeps its own slot beside the 3 fresh ones.
 
 ## Buildings (D-0129)
 
@@ -14,7 +14,7 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 
 - **Notice Board:** the 3 weekly quests and the reserve slot (D-0122).
 - **Barracks:** the roster cap; levels add beds. **Aim for a roster of about 8** so mercs rotate through recovery; a thin roster gets squeezed by stress and injuries (D-0163).
-- **Recruiting Hall:** spend a recruit ticket, see the recruit, pay gold to hire (D-0126). A pulled recruit (or material, at the Forge) waits until the end of the next week; unpulled tickets keep (D-0162).
+- **Recruiting Hall:** spend a recruit ticket, see the recruit, pay gold to hire (D-0126). A pulled recruit (or material, at the Forge) waits until the end of the next week; unpulled tickets keep (D-0163).
 - **Infirmary:** treat one injury for gold and the merc's week; levels add beds.
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.
 - **Merchant:** restocks every week with low-tier tickets and more; high-star tickets come only from quests (D-0126). Levels add stock.
@@ -24,7 +24,7 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 
 ## Company Prestige (D-0134)
 
-The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0162; progress counts from the game's start, D-0160): II win 2 quests · III win 5 quests (unlocks squads of 4) · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
+The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0163; progress counts from the game's start, D-0160): II win 2 quests · III win 5 quests (unlocks squads of 4) · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
 
 Slots limit recovery: the Infirmary and the Tavern take only so many mercs a week, Darkest Dungeon style.
 
@@ -40,4 +40,4 @@ Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Mine:** a ≤ 1★ material ticket every 2 weeks; each level +0.25 tickets a week and +½★.
 - **Barracks:** 6 beds, +2 per level.
 - **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.
-- **Start:** 3 Lv 1 mercs, 100 gold. The starters are rolled like recruits (1★–2★, free), at least two of them able to act from rank 1 or 2 (D-0162). Mine and Merchant materials come at the roster's median level (D-0162).
+- **Start:** 3 Lv 1 mercs, 100 gold. The starters are rolled like recruits (1★–2★, free), at least two of them able to act from rank 1 or 2 (D-0163). Mine and Merchant materials come at the roster's median level (D-0163).
