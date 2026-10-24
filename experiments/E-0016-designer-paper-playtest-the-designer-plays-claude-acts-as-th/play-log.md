@@ -56,3 +56,4 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Takeshi Thrust → Shieldman 8 (10 left), Bleed missed (0 of 5). Shieldman Bash → Ulfar 7: **Death's Door**, injury 1 Shaken. Stress: Ulfar +10, Takeshi +15, Yuki +15 (working: entering Death's Door counts as "downed").
 - Claude slip: retreat gold after fight 1 + check is 2/3 of 35 = 23, not 12 (the check is a node).
 - Designer: "you learn new skills from leveling the skill at 1, 2, 4, 7, 10 instead of 1, 3, 5, 7, 9" → **D-0175**.
+  Why (designer): "so that once the first quest is completed and you level up for the first time you can get a full set of 4 skills". Working (Claude): both battle skills reach Lv 2 at that first level up, used or not (E-0010 catch-up).
