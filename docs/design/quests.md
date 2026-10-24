@@ -4,6 +4,7 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 
 ## The board (D-0122)
 
+- **Week 1 is a tutorial:** the board holds one very easy **Level 0** quest for 2 mercs (Short, 1★; small foes at about 0.6 of a pack's budget; pays a 1★ recruit ticket plus gold) (D-0159).
 - **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131).
 - **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131, D-0158).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
@@ -38,7 +39,7 @@ Squad size sets the menu (2 Short; 3 Short or Medium; 4 Medium or Long); level a
 - Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0157).
 - **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × length factor (Short 0.55, Medium 1, Long 1.8), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
-- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126).
+- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0159).
 
 ## Text (D-0123, D-0132)
 
