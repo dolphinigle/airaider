@@ -74,7 +74,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0065](D-0065-damage-attribute-coins-times-ability-base-cut-by-defense-per.md) | Damage: attribute coins times ability base, cut by defense percent; foes scale by HP | superseded → D-0069 | designer | 2026-10-22 |
 | [D-0066](D-0066-merc-defense-shield-and-guard-percent-only-from-traits-no-mi.md) | Merc defense: shield and guard, percent only from traits; no misses; eight damage types | superseded → D-0070 | designer | 2026-10-22 |
 | [D-0067](D-0067-skills-level-up-to-grant-abilities-skills-have-stars-that-se.md) | Skills level up to grant abilities; skills have stars that set modifier odds | superseded → D-0069 | designer | 2026-10-22 |
-| [D-0068](D-0068-traits-have-stars-passives-scale-a-little-with-the-star.md) | Traits have stars; passives scale a little with the star | accepted | designer | 2026-10-22 |
+| [D-0068](D-0068-traits-have-stars-passives-scale-a-little-with-the-star.md) | Traits have stars; passives scale a little with the star | superseded → D-0147 | designer | 2026-10-22 |
 | [D-0069](D-0069-coins-are-attribute-plus-skill-level-skill-stars-set-xp-gain.md) | Coins are attribute plus skill level; skill stars set XP gain; abilities come at some skill levels | accepted | designer | 2026-10-22 |
 | [D-0070](D-0070-elemental-splits-into-fire-frost-lightning-damage-types-foll.md) | Elemental splits into Fire, Frost, Lightning; damage types follow Path of Exile | accepted | designer | 2026-10-22 |
 | [D-0071](D-0071-skills-use-two-attributes-villainy-becomes-dirty-fighting.md) | Skills use two attributes; Villainy becomes Dirty Fighting | superseded → D-0074 | designer | 2026-10-22 |
@@ -152,5 +152,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0143](D-0143-material-trait-names-restated-lightweight-inflexible-fluffy.md) | "Material trait names restated: Lightweight, Inflexible, Fluffy" | accepted | designer | 2026-10-24 |
 | [D-0144](D-0144-material-trait-count-engine-rolls-1-3-independent-of-star.md) | "Material trait count: engine rolls 1-3, independent of star" | accepted | designer | 2026-10-24 |
 | [D-0145](D-0145-merc-traits-restated-kinds-race-is-a-stat-shift-only-body-ax.md) | "Merc traits restated: kinds, race is a stat shift only, body axes and marks, ten personality pairs" | accepted | designer | 2026-10-24 |
-| [D-0146](D-0146-trait-effects-ten-personality-pairs-1-3-personality-traits-b.md) | "Trait effects: ten personality pairs, 1-3 personality traits, body sizes" | accepted | designer | 2026-10-24 |
+| [D-0146](D-0146-trait-effects-ten-personality-pairs-1-3-personality-traits-b.md) | "Trait effects: ten personality pairs, 1-3 personality traits, body sizes" | superseded → D-0147 | designer | 2026-10-24 |
+| [D-0147](D-0147-trait-stars-are-rarity-background-trait-with-39-backgrounds-.md) | "Trait stars are rarity; background trait with 39 backgrounds in five stars" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

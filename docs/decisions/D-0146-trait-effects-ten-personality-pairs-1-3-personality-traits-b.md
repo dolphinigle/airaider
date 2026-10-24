@@ -1,11 +1,11 @@
 ---
 id: D-0146
 title: "Trait effects: ten personality pairs, 1-3 personality traits, body sizes"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0036]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0147      # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []
 sources: []
 ---
