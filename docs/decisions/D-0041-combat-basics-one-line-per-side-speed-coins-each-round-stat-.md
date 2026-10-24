@@ -1,11 +1,11 @@
 ---
 id: D-0041
 title: Combat basics: one line per side, speed coins each round, stat plus skill coins times base
-status: accepted
+status: superseded
 date: 2026-10-22
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0171
 evidence: [E-0003, E-0005]
 sources: []
 ---

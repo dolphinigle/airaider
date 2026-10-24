@@ -39,3 +39,8 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Breather +15%: Ulfar 13/33, Takeshi 31/33, Yuki 33/33. Working (GAP-4): statuses end with the fight.
 - 💬 INTIMIDATION (Ulfar, 14 coins vs T 5): 7 heads ✔ → the far-end bandits start fight 2 Weakened (1 round).
 - Observation: at skill Lv 1 a status lands on one coin (≈50%); Takeshi's Bleed missed 3 of 3. Feels bad on a skill whose identity is Bleed; balance pass.
+- Fight 2 (hallway): Shieldman (Guard 25, Shield Bash 80% → merc 1, from rank 1 only) · Cutthroat (8) · Lookout (Marker 9, Spot! Mark shown; Sling 70% any merc, defined when first used). All Weakened R1 (check pass). R1 speed: Takeshi 7, Ulfar 6, Cutthroat 6, Yuki 5, Lookout 5, Shieldman 3.
+- R1: Takeshi Shiro Drags → Cutthroat 2 (6), pulled to rank 1, Shieldman out of position. Ulfar Forward, Pack! (Takeshi, Yuki Emboldened) + Headsplitter 70% → Cutthroat 8: down. The Shieldman stepped back into rank 1, undoing the pull → designer: "should we have corpses like in darkest dungeon?" → "yea lets add it. it has 50% hp. we can later add skills that interact with corpse" + "kill by non direct damage doesnt leave corpse yea" → **D-0171** (supersedes D-0041, D-0119's no-corpses line). Applied from this kill: Cutthroat corpse 4 at rank 1.
+- Yuki Triage → Ulfar 3 (16). Lookout Spot! → Ulfar Marked (resist missed). Shieldman spends its turn swapping past the corpse to rank 1.
+- R2 speed: Lookout 5, Takeshi 3 (DEX 10), Ulfar 3, Shieldman 3, Yuki 1. Lookout Sling → Ulfar 6 (10). Shown: Shield Bash → Ulfar ≈ 7.
+- Kit gap (Claude): foe kits were shown by target only; "from" ranks and the Marker's attack were fixed on first use. The engine must show full kits up front.

@@ -19,7 +19,7 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 
 Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars make the longer one likelier.
 
-- **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
+- **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0171, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
 - **Between nodes:** the 15% breather (D-0121). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165).
 - **Every merc starts a quest at full HP;** injuries and stress carry (D-0163). 
@@ -64,4 +64,4 @@ Sample (designer-approved):
 
 ## Fights in brief
 
-Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041). **A squad fills ranks from the front, no gaps** (ranks 1 to n, in the player's order), so push and pull keep their value. Speed ties go to the merc, then higher DEX (D-0163). A merc with nothing that reaches has nothing to do; there is no fallback attack, and losing that way is the game (D-0165). Foes: design/enemies.md.
+Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041 → D-0171). **A squad fills ranks from the front, no gaps** (ranks 1 to n, in the player's order), so push and pull keep their value. Speed ties go to the merc, then higher DEX (D-0163). A merc with nothing that reaches has nothing to do; there is no fallback attack, and losing that way is the game (D-0165). Foes: design/enemies.md.

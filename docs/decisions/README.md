@@ -47,7 +47,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0038](D-0038-race-gives-a-passive-too-a-trade-off-like-the-trait-passives.md) | Race gives a passive too, a trade-off like the trait passives | superseded → D-0145 | designer | 2026-10-21 |
 | [D-0039](D-0039-traits-cover-gender-race-personality-and-body.md) | Traits cover gender, race, personality and body | accepted | designer | 2026-10-21 |
 | [D-0040](D-0040-trait-passives-never-overlap-with-stats-or-skills.md) | Trait passives never overlap with stats or skills | accepted → D-0110 | designer | 2026-10-21 |
-| [D-0041](D-0041-combat-basics-one-line-per-side-speed-coins-each-round-stat-.md) | Combat basics: one line per side, speed coins each round, stat plus skill coins times base | accepted | designer | 2026-10-22 |
+| [D-0041](D-0041-combat-basics-one-line-per-side-speed-coins-each-round-stat-.md) | Combat basics: one line per side, speed coins each round, stat plus skill coins times base | superseded → D-0171 | designer | 2026-10-22 |
 | [D-0042](D-0042-stress-a-darkest-dungeon-style-bar-that-carries-across-quest.md) | "Stress: a Darkest Dungeon style bar that carries across quests" | superseded → D-0150 | designer | 2026-10-22 |
 | [D-0043](D-0043-fight-sprites-one-ai-painted-image-per-pose-as-in-darkest-du.md) | "Fight sprites: one AI-painted image per pose, as in Darkest Dungeon" | proposed | designer | 2026-10-22 |
 | [D-0044](D-0044-six-stats-per-folds-into-dex-wil-takes-willpower-from-con.md) | "Six stats: PER folds into DEX, WIL takes willpower from CON" | superseded → D-0079 | designer | 2026-10-22 |
@@ -125,7 +125,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0116](D-0116-foe-stars-and-mods-are-paid-from-the-threat-budget-elites-ar.md) | Foe stars and mods are paid from the threat budget; elites are opt-in | accepted | claude | 2026-10-24 |
 | [D-0117](D-0117-a-boss-is-a-frame-plus-one-rule-a-rule-earns-its-slot-with-a.md) | A boss is a frame plus one rule; a rule earns its slot with an answer that beats default play | accepted | claude | 2026-10-24 |
 | [D-0118](D-0118-foe-kits-are-dealt-to-the-slot-with-one-main-attack-deciding.md) | Foe kits are dealt to the slot with one main attack; deciding synergy is passive sustain in small packs | accepted | claude | 2026-10-24 |
-| [D-0119](D-0119-encounters-a-fixed-core-roster-per-family-the-engine-builds-.md) | "Encounters: a fixed core roster per family, the engine builds every pack, pack size varies by context" | accepted | claude | 2026-10-24 |
+| [D-0119](D-0119-encounters-a-fixed-core-roster-per-family-the-engine-builds-.md) | "Encounters: a fixed core roster per family, the engine builds every pack, pack size varies by context" | superseded → D-0171 | claude | 2026-10-24 |
 | [D-0120](D-0120-the-engine-owns-every-foe-number-the-ai-picks-flavors-from-e.md) | The engine owns every foe number; the AI picks flavors from equal-price menus and names the foe | accepted | claude | 2026-10-24 |
 | [D-0121](D-0121-merc-combat-tweaks-support-rides-the-merc-s-own-attack-heals.md) | "Merc combat tweaks: support rides the merc's own attack, heals x0.8 with no cooldown, a 15% breather between fights" | accepted | claude | 2026-10-24 |
 | [D-0122](D-0122-quest-board-three-quests-a-week-with-level-stars-and-expiry-.md) | "Quest board: three quests a week with level, stars and expiry; reserve one; losing injures; mercs quest, rest or heal each week" | accepted | designer | 2026-10-24 |
@@ -177,4 +177,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0168](D-0168-body-traits-are-rare-most-mercs-have-none-two-is-very-rare.md) | "Body traits are rare: most mercs have none, two is very rare" | accepted | designer | 2026-10-24 |
 | [D-0169](D-0169-damage-and-healing-are-whole-numbers-rounded-up.md) | "Damage and healing are whole numbers, rounded up" | accepted | designer | 2026-10-24 |
 | [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | accepted | designer | 2026-10-24 |
+| [D-0171](D-0171-corpses-a-fallen-foe-leaves-a-corpse-with-50-hp-that-holds-i.md) | "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
