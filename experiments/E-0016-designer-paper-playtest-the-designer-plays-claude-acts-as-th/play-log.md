@@ -12,10 +12,12 @@
 
 **Starters, take 8** (seed 250858971: Ulfar Two-handed + Retaliation, Caelan, Wren) void: "dislike ulfar traits". Designer: "body traits should be rarer, so most dont have, sometimes you have 1, having 2 is very rare" → D-0168; dice updated.
 
-**Starters, take 9** (`dice.mjs starters 63545624 wolfkin:4`, first seed under D-0168; Ulfar rolled Two-handed unfiltered):
-- **Ulfar**, wolfkin ♂ **4★** Sailor · STR 9 DEX 12 INT 9 CHA 10 CON 9 LUK 11 · talents STR, LUK · HP 27 · Two-handed 4★ (Follow-Through: 100%, ranks 1–2 → foe 1–2, on a kill carries to the next foe in reach; ◆ Bleeding) · Retaliation 3★ (Strike and Riposte: 80% + Riposte 1 charge, ranks 1–2 → foe 1–2) · Athletics 4½★, Intimidation 4½★ · ⏳ Patient, 👑 Proud
-- **Corin**, elf ♂ 2★ Sailor · STR 7 DEX 9 INT 9 CHA 11 CON 11 LUK 7 · talents LUK, CON · HP 33 · Single Weapon 1½★ (Slash: 90%, ranks 1–3 → foe 1–2) · Stealth 2★ (Ambush Strike: 80%, 160% while Hidden, ranks 1–2 → foe 1–2; he has no way to hide yet) · Intimidation, Athletics · 💥 Reckless, 😡 Wrathful, 🍻 Gregarious
-- **Grenna**, orc ♀ 1½★ Monk · STR 11 DEX 12 INT 11 CHA 9 CON 8 LUK 8 · talents INT, LUK · HP 24 · Holy 1½★ (Smite: 60% any foe, any rank) · Doctor 1½★ (Heal Ally: 72%, ranks 2–4, no cd) · Thievery, Engineering · 💰 Greedy
+**Starters, take 9** (seed 63545624: Ulfar Two-handed + Retaliation, Patient, Proud; Corin; Grenna) void: "reroll again until ulfar gets the strong trait."
+
+**Starters, take 10** (`dice.mjs starters 892978840 wolfkin:4`; 190 seeds tried for Ulfar = Two-handed, not Doctor, Strong; the other two unfiltered):
+- **Ulfar**, wolfkin ♂ **4★** Monk · STR 12 DEX 9 INT 11 CHA 13 CON 11 LUK 13 · talents CHA, INT · HP 33 · Two-handed 5★ (Headsplitter: 110%, ranks 1–2 → foe 1; ◆ Lucky) · Leadership 3½★ (Forward, Pack!: all allies Emboldened for 1 attack (working: +25% damage), + Headsplitter at 70%; ◆ Quick → cd 1) · Intimidation 4★, Persuasion 4½★ · 💪 Strong, 💥 Reckless, 🐂 Stubborn
+- **Takeshi**, human (eastern) ♂ 1★ Farmer · STR 12 DEX 10 INT 10 CHA 11 CON 11 LUK 8 · talents LUK, CHA · HP 33 · Polearm 1★ (Bleeding Thrust: 90% + Bleed, ranks 2–3 → foe 1–3) · Animal Companion 1★ (Shiro Drags: the dog pulls foe 2–3 forward 1, 50%, any rank) · Thievery, Survival · 🕊 Chaste, 💥 Reckless
+- **Yuki**, human (eastern) ♀ 1★ Sailor · STR 10 DEX 8 INT 7 CHA 11 CON 11 LUK 8 · talents LUK, CHA · HP 33 · Holy 1★ (Smite: 60% any foe, any rank) · Doctor 1★ (Triage: heal 40% ×0.8, up to 100% more the more HP lost, ranks 2–4, no cd) · Persuasion, Perception · 🩹 Scarred, 🐂 Stubborn, 🙏 Humble, 💋 Lustful
 
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 
