@@ -45,7 +45,7 @@
   - **Merc level** (D-0102): XP from quest ends (fights and checks give small skill XP); curve in quests; soft cap past Lv 10, Lv 12 the practical max; 4+ levels below gives no XP; Level up at the base; a level grants attributes only. Overleveled mercs on easy quests gain stress per node and take increased stress all quest (D-0105); designer's quest curve, Lv 10 the practical max (D-0105). Skill offers (pick 1 of 3) and all five abilities per battle skill are rolled and AI-picked at recruitment; a weapon or magic skill's first ability has 0 cd (D-0104).
   - **Battle skills** (29: 8 weapon + 21 others; D-0099) and **check skills** (give none) are separate, with their own quotas: 3 battle (working) + 3 check (D-0083). 13 battle skills can be checked too (D-0100). Civilians have check skills only; v3 captives, if they return, too (D-0058).
 - **Abilities:** fights use abilities; skills are what mercs know (D-0031).
-  - A merc level up gives attributes only. **Some battle-skill level ups give a new ability** (working: skill levels 1, 3, 5, 7, 9): the AI picks one of a few dealt bases from that skill and renames it. Never the same base twice. Four equipped (D-0069).
+  - A merc level up gives attributes only. **Some battle-skill level ups give a new ability** (skill levels 1, 2, 4, 7, 10, D-0175): the AI picks one of a few dealt bases from that skill and renames it. Never the same base twice. Four equipped (D-0069).
   - 10–20 bases per battle skill (D-0069); designer 2026-10-23: 10–30 in the final game, and a default attack is any 0-cd damaging ability, so a skill can have several; ability names say what they do (to fold into a decision).
   - Weapon skills: Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing; at most one per merc (D-0090, D-0091).
   - Dark Magic abilities cost stress, no life drain; guns are Shooting (D-0072, D-0091).
@@ -101,7 +101,7 @@
    - Roster done (D-0099); 13 battle skills can be checked (D-0100). Also open: Precision vs LUK; from E-0005 round 10: Highwayman blade + pistol, stress healing.
    8. **After this paper playtest (E-0016) and the v4 build: revisit the buff/debuff system** (designer, 2026-10-24: "pls add a phase after this and v4 implementation where we want to visit the buff/debuff system"; "take inspiration from DD2 buff/debuff system and limbus company one"). Starting points: Darkest Dungeon 2's tokens (discrete, stackable, consumed on use, each with an opposite that cancels it) and Limbus Company's statuses (potency × count: how strong, how many triggers left). Replaces today's working model (DD-style durations, E-0007 effects list; list 1 below).
 1. **Battle and check skills, still open:**
-   - **Ability cadence** (Claude: a new ability at skill levels 1, 3, 5, 7, 9).
+   - **Ability cadence: done** (D-0175: skill levels 1, 2, 4, 7, 10).
    - **Status effects model:** Pokémon style or Darkest Dungeon style (Claude leans Darkest Dungeon).
    - **Crits** (D-0092): what sets crit chance (Claude: ~5% base, raised by abilities/modifiers; Precision); can checks crit (Claude: yes, bonus result).
    - **Check skills** (D-0083, 11, 3 per merc): when the 3 are gained (Claude: all at recruitment); uses outside check nodes (Perception reveals `???` nodes, Lore shows foe weaknesses, Persuasion prices, Cooking at the base kitchen); what each does in check nodes (pass: loot, buff, knowledge; fail: stress, HP, harder next fight).

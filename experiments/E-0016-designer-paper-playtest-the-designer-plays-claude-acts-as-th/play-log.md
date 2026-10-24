@@ -55,3 +55,4 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Designer caught a Claude slip: Shiro Drags on the 2-HP corpse would destroy it before the pull ("shiro drags doesnt work right because itll kill the corpse?"). Rule (D-0171 as written): damage first, so a pull/push on a corpse works only if the hit leaves it standing.
 - Takeshi Thrust → Shieldman 8 (10 left), Bleed missed (0 of 5). Shieldman Bash → Ulfar 7: **Death's Door**, injury 1 Shaken. Stress: Ulfar +10, Takeshi +15, Yuki +15 (working: entering Death's Door counts as "downed").
 - Claude slip: retreat gold after fight 1 + check is 2/3 of 35 = 23, not 12 (the check is a node).
+- Designer: "you learn new skills from leveling the skill at 1, 2, 4, 7, 10 instead of 1, 3, 5, 7, 9" → **D-0175**.

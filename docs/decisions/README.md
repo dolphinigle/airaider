@@ -181,4 +181,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | superseded → D-0173 | designer | 2026-10-24 |
 | [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted | designer | 2026-10-24 |
 | [D-0174](D-0174-corpses-have-25-hp.md) | "Corpses have 25% HP" | accepted | designer | 2026-10-24 |
+| [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
