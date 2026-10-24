@@ -150,4 +150,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0141](D-0141-kit-mod-count-odds-restated-2-star-always-modded-3-star-can-.md) | "Kit mod count odds restated: 2-star always modded, 3-star can roll three" | accepted | designer | 2026-10-24 |
 | [D-0142](D-0142-material-trait-names-and-the-ai-picks-a-material-s-traits-fr.md) | "Material trait names, and the AI picks a material's traits from a dealt menu" | superseded → D-0143 | designer | 2026-10-24 |
 | [D-0143](D-0143-material-trait-names-restated-lightweight-inflexible-fluffy.md) | "Material trait names restated: Lightweight, Inflexible, Fluffy" | accepted | designer | 2026-10-24 |
+| [D-0144](D-0144-material-trait-count-engine-rolls-1-3-independent-of-star.md) | "Material trait count: engine rolls 1-3, independent of star" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

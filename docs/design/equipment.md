@@ -16,11 +16,11 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **Hone:** a rare item that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity.
 - Prices: set by the E-0013 C2 re-run (gear ≈ 20–30% of spend).
 
-## The mod pool (D-0138, D-0139, D-0143)
+## The mod pool (D-0138, D-0139, D-0143, D-0144)
 
 Positive only (negatives live on merc traits, which share this effect pool). No damage-type resistances, no foe-family or place mods. Sizes are working.
 
-**A material has 1–2 traits (concepts).** At the pull, the engine deals ~4 and the AI picks the 1–2 that fit the ticket line and names the material, the merc way (D-0143; how many traits is open). Traits raise odds, never guarantee (D-0139): every mod that fits the merc has weight 1; each trait adds +10 split among its fitting mods; one weighted draw per mod, no mod twice. A kit shows its material's traits; mods have no names of their own.
+**A material has 1–3 traits (concepts):** the engine rolls the count (1: 45%, 2: 40%, 3: 15%, independent of star; more traits is broader, not better), deals count + 2, and the AI picks that many to fit the ticket line and names the material, the merc way (D-0143, D-0144). Traits raise odds, never guarantee (D-0139): every mod that fits the merc has weight 1; each trait adds +10 split among its fitting mods; one weighted draw per mod, no mod twice. A kit shows its material's traits; mods have no names of their own.
 
 | Trait (concept) | Mods |
 |---|---|
