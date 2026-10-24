@@ -14,7 +14,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 
 ## What v4 builds
 
-**One engine, two UIs** (D-0201): a GUI the designer plays and a fast text UI Claude playtests with, both on the same engine; no rule, number or AI call lives in a UI. The GUI shows **placeholder fight sprites** in Darkest Dungeon's style, a small fixed set generated once and reused (D-0199); elsewhere, and in the text UI, images are emoji (D-0123).
+**One engine, two UIs** (D-0201): a GUI the designer plays and a fast text UI Claude playtests with, both on the same engine; no rule, number or AI call lives in a UI. The GUI shows **placeholder fight sprites** in Darkest Dungeon's style, a small fixed set generated once and reused, each in three poses: base, attacking, damaged (D-0199 → D-0210); elsewhere, and in the text UI, images are emoji (D-0123).
 
 | system | the short version | spec |
 |---|---|---|
@@ -46,7 +46,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 
 - Relics and captives (if they return, as tickets; D-0165 → D-0173). The tutorial (D-0161 → D-0173).
 - The second, auto-fought weekly quest; fights run on tactics (D-0052, D-0053).
-- AI lines mid-fight (D-0023); per-merc portraits and per-pose art (placeholder sprites only, D-0199).
+- AI lines mid-fight (D-0023); per-merc portraits (placeholder sprites only, D-0199 → D-0210).
 - Skills that use corpses (D-0174); acquired traits and squad chemistry (D-0145).
 - A base grid (a list in v4, D-0129); character creation (a guaranteed 4★ stands in, D-0167); a crafting bench (D-0154).
 - Token candidates Frail and Disarmed / Silenced (statuses.md).
@@ -87,3 +87,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-24, D-0206: the foe mod list rewritten: tiered mods that surprise, never force a new plan; Warded renamed Spellproof; seven old mods cut; the list grows as we get inspired.
 - 2026-10-24, D-0207: Move resistance for every unit; the heal-cut token 💔 Grievous.
 - 2026-10-24: D-0025, D-0054, D-0055 accepted (left to Claude by the designer).
+- 2026-10-24, D-0208: the v4 stack: a pure TypeScript engine (`step` + `choices`), a text CLI and a React GUI on it (claude).
+- 2026-10-24, D-0209: images must be cheap; placeholders on `gpt-image-1.5` medium, never `high`; the in-game image rule (`gpt-image-1-mini` low) is for the real game.
+- 2026-10-24, D-0210: every placeholder sprite has three poses (base, attacking, damaged), one dictated prompt per unit.

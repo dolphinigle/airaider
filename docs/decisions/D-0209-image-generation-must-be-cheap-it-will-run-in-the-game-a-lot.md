@@ -28,4 +28,4 @@ The same day the designer also chose the sprite method: "B is far better" (one p
 - **Outside v4** (designer): v4 generates no images while playing (emoji, D-0123; fixed placeholder sprites, D-0199). The game-generated rule is for the real game.
 
 - design/ai.md carries the rule next to the text model rule (D-0124); CLAUDE.md repeats it.
-- v4's placeholder sprites (D-0199) use `gpt-image-1-mini`: placeholders are not reused assets (designer). Sheets already paid for at `gpt-image-1.5` stay.
+- v4's placeholder sprites (D-0199) never get `high`: placeholders are not reused assets (designer). After a side-by-side with `gpt-image-1-mini`, the designer: "ok use gpt image 1.5 medium for the placeholders for v4" (D-0210). Sheets already paid for at `high` stay.
