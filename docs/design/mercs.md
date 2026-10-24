@@ -137,7 +137,20 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses are named only for now; how they are applied is open. Brainstorm: E-0007 `brainstorm.md`.
 - **Support rides the merc's own attack** (D-0121): a guard, brace, taunt, shield or buff card also makes the merc's own best 0-cooldown weapon or magic attack at 0.7 power, so every card is worth playing on the merc's turn.
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
-- **Passives are traits** (D-0036, D-0038, D-0039). Traits come in four kinds: **gender, race, personality and body** (tall, short, muscular, skinny), all part of the starting position. **Gender is flavor only** (D-0110). A passive never touches stat or skill coins, **except a race trait's +1 / −1** (D-0110); otherwise it works on other axes (damage %, speed, HP, targeting, recovery, upkeep, loot) (D-0040). Often a trade-off: "Wolfkin: 10% increased damage, 10% reduced speed", "Stubborn: can't be stunned while above half HP".
+- **Passives are traits** (D-0036, D-0039, D-0145): see §Traits.
+
+## Traits (D-0145)
+
+- **Kinds:** gender (flavor only, D-0110), race, body, personality, injuries (D-0131). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
+- **The engine rolls every trait** in v4; the AI writes around them (to be revisited so traits fit how the merc was found).
+- **A passive never touches stat or skill coins, except race's +1 / −1** (D-0040, D-0110). **Race is that shift only**, no passive.
+- **Body: four axes**, each one end or neither; body traits are visible:
+  - Strong / Weak: increased / reduced damage
+  - Tough / Frail: increased / reduced max HP
+  - Tall / Short: increased damage, fewer speed coins / more speed coins, reduced damage
+  - Fat / Skinny: increased healing received, fewer speed coins / more speed coins, reduced healing received
+- **Marks:** Sharp-eyed (crit chance), Scarred (no effect).
+- **Personality: ten opposite pairs**; never both ends: Brave / Craven, Calm / Wrathful, Humble / Proud, Patient / Reckless, Gregarious / Quiet, Kind / Cruel, Temperate / Greedy, Stubborn / Fickle, Chaste / Lustful, Zealous / Cynical. Effects: open.
 
 ## Stress (D-0042)
 
@@ -170,4 +183,4 @@ Rolled when a merc is generated, in order: race (and a human's people); merc sta
 ## Open
 
 - Numbers: starting stat spread per race, skill XP thresholds (merc XP curve: working, D-0102).
-- Each trait's passive effect, parked by the designer: also whether race keeps its stat bias, how gender traits differ, and whether every trait is a trade-off (D-0036 to D-0040).
+- Traits (D-0145): personality effects, body sizes and roll odds, personality count (D-0036: one or two), background as a trait, the description and image lines.
