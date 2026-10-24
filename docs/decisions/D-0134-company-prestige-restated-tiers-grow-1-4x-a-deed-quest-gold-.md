@@ -1,10 +1,10 @@
 ---
 id: D-0134
 title: "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers"
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
-supersedes: [D-0130]      # on acceptance
+supersedes: [D-0130]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0013]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
@@ -17,7 +17,9 @@ D-0130 accepted Claude's numbers: each tier costs about 1.6× the last, and Tier
 - At ×1.6, Tier X is reached in at most 3% of runs, and the bank climbs to 16–23 weeks of income.
 - Tier X at 150 pays is more than the whole campaign earns.
 
-## Proposal
+## Decision
+
+The designer, 2026-10-24: "yup sounds good."
 
 Everything in D-0130 stays (one ladder, gold plus a deed, always shown, unlocks, titles, v4's long-term goal), except:
 - **Tiers grow about ×1.4:** 0.12 P(top merc level) × 1.4^(tier−2). That is Tier II 18 gold, Tier V 66, Tier X about 530, Tier XI about 800.
@@ -28,4 +30,4 @@ Everything in D-0130 stays (one ladder, gold plus a deed, always shown, unlocks,
 
 ## Consequences
 
-- If accepted, D-0130 is superseded, and design/base.md uses these numbers.
+- D-0130 is superseded; design/base.md uses these numbers.

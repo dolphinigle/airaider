@@ -136,9 +136,9 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0127](D-0127-base-building-for-v4-a-list-of-buildings-with-gold-bought-le.md) | "Base building for v4: a list of buildings with gold-bought levels, every one a gold sink" | superseded → D-0128 | claude | 2026-10-24 |
 | [D-0128](D-0128-base-building-for-v4-restated-the-mine-produces-on-its-own.md) | "Base building for v4, restated: the Mine produces on its own" | superseded → D-0129 | claude | 2026-10-24 |
 | [D-0129](D-0129-base-building-for-v4-restated-four-week-actions-level-ups-ta.md) | "Base building for v4, restated: four week actions; level-ups take no week" | accepted | claude | 2026-10-24 |
-| [D-0130](D-0130-company-prestige-a-gold-tier-ladder-with-deeds-gating-buildi.md) | "Company Prestige: a gold tier ladder with deeds, gating building levels and better quests" | accepted | designer | 2026-10-24 |
+| [D-0130](D-0130-company-prestige-a-gold-tier-ladder-with-deeds-gating-buildi.md) | "Company Prestige: a gold tier ladder with deeds, gating building levels and better quests" | superseded → D-0134 | designer | 2026-10-24 |
 | [D-0131](D-0131-quest-structure-for-v4-star-ladder-lengths-check-nodes-retre.md) | "Quest structure for v4: star ladder, lengths, check nodes, retreat and wipe pay, injuries, value-split rewards" | accepted | claude | 2026-10-24 |
 | [D-0132](D-0132-quest-writing-pipeline-engine-picks-ai-writes-quest-wide-key.md) | "Quest writing pipeline: engine picks, AI writes, quest-wide keywords, dealt goal kinds, place-weighted skills" | accepted | claude | 2026-10-24 |
 | [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted | claude | 2026-10-24 |
-| [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | proposed | designer | 2026-10-24 |
+| [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

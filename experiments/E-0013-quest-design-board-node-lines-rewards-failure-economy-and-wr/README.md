@@ -5,7 +5,7 @@ date: 2026-10-24
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: "What quest shape (stars, expiry, node lines, rewards, failure, injuries, gold) gives a Darkest Dungeon week loop where losing costs gold and picks are real choices, with light AI text on engine numbers?"
-verdict: "Quest design for v4 decided: D-0131 structure (star ladder x1.1, lengths, checks, retreat/wipe, injuries, value-split rewards), D-0132 writing (engine picks, AI writes on Luna), D-0133 price sheet (DD-calibrated), D-0134 Prestige x1.4 + deed quest (proposed)"
+verdict: "Quest design for v4 decided: D-0131 structure (star ladder x1.1, lengths, checks, retreat/wipe, injuries, value-split rewards), D-0132 writing (engine picks, AI writes on Luna), D-0133 price sheet (DD-calibrated), D-0134 Prestige x1.4 + deed quest"
 decisions: [D-0122, D-0123, D-0124, D-0125, D-0126, D-0129, D-0130, D-0131, D-0132, D-0133, D-0134]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -109,7 +109,7 @@ C2 runs the `exp/c2-spec.md` structure on C's outcome model: 80 weeks × 1000 ru
 
 ## Verdict
 
-Quest design is decided for v4. The designer ruled the frame (D-0122, D-0123, D-0125, D-0126, D-0130); Claude decided the rest from A, B, C, C2 and the Darkest Dungeon research: structure (D-0131), the writing pipeline (D-0132), the price sheet (D-0133); the Prestige numbers wait on the designer (D-0134, proposed). Base building came along (D-0127 → D-0129, delegated). Gaps carried forward: the merchant and mine aren't real sinks until the forge wants materials; reserve pressure is mild in the sims.
+Quest design is decided for v4. The designer ruled the frame (D-0122, D-0123, D-0125, D-0126, D-0130); Claude decided the rest from A, B, C, C2 and the Darkest Dungeon research: structure (D-0131), the writing pipeline (D-0132), the price sheet (D-0133); Prestige numbers D-0134 (designer: "yup sounds good"). Base building came along (D-0127 → D-0129, delegated). Gaps carried forward: the merchant and mine aren't real sinks until the forge wants materials; reserve pressure is mild in the sims.
 
 ## Next
 
