@@ -51,3 +51,7 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Ulfar Headsplitter → Shieldman 5/13 heads, 7 (18 left).
 - Shieldman Shield Bash → Ulfar 7 (3/33).
 - Designer: "corpse hp should be 25% yea 50% is too much" → **D-0174** (supersedes D-0171). Live corpse 4 → 2.
+- Yuki Smite → Lookout 2/12 heads, 2 (1 left; a 7% miss). R3 speed: Yuki 6, Lookout 5, Takeshi 4, Shieldman 3, Ulfar 2. Yuki Smite → Lookout 3: down (corpse 3).
+- Designer caught a Claude slip: Shiro Drags on the 2-HP corpse would destroy it before the pull ("shiro drags doesnt work right because itll kill the corpse?"). Rule (D-0171 as written): damage first, so a pull/push on a corpse works only if the hit leaves it standing.
+- Takeshi Thrust → Shieldman 8 (10 left), Bleed missed (0 of 5). Shieldman Bash → Ulfar 7: **Death's Door**, injury 1 Shaken. Stress: Ulfar +10, Takeshi +15, Yuki +15 (working: entering Death's Door counts as "downed").
+- Claude slip: retreat gold after fight 1 + check is 2/3 of 35 = 23, not 12 (the check is a node).
