@@ -136,4 +136,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0127](D-0127-base-building-for-v4-a-list-of-buildings-with-gold-bought-le.md) | "Base building for v4: a list of buildings with gold-bought levels, every one a gold sink" | superseded → D-0128 | claude | 2026-10-24 |
 | [D-0128](D-0128-base-building-for-v4-restated-the-mine-produces-on-its-own.md) | "Base building for v4, restated: the Mine produces on its own" | superseded → D-0129 | claude | 2026-10-24 |
 | [D-0129](D-0129-base-building-for-v4-restated-four-week-actions-level-ups-ta.md) | "Base building for v4, restated: four week actions; level-ups take no week" | accepted | claude | 2026-10-24 |
+| [D-0130](D-0130-company-prestige-a-gold-tier-ladder-with-deeds-gating-buildi.md) | "Company Prestige: a gold tier ladder with deeds, gating building levels and better quests" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
