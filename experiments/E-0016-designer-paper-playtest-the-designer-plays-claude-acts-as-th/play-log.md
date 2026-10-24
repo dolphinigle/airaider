@@ -34,3 +34,8 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Yuki Smite → Cutthroat 6/12 heads, 4: down. R2 speed: Takeshi 7, Ulfar 5, Yuki 4, Thug 4, Crossbowman 4.
 - Designer: "for status effects etc, it should be like dakrest dungeon that it procs at start of turn" → D-0170.
 - R2: Takeshi Shiro Drags → Crossbowman 7/12 heads, 4 (5 left), pulled to rank 1. Designer's read: "crossbowman should be weak at front right?" Yes (D-0118: kit usable from its own ranks; out of position it spends the turn moving). Working: moves always land, no flip. Ulfar Bleed tick 2 → 11.
+- R2 cont.: Ulfar Headsplitter → Crossbowman 9 heads, 12: down. Yuki Triage → Ulfar 3 (11 → 14). Thug Club → Takeshi 7 (26).
+- R3 (speed Yuki 6, Thug 4, Takeshi 3, Ulfar 2): Yuki Triage → Ulfar 3 (17). Thug → Ulfar 7 (10). Takeshi Thrust → Thug 8 (1 left; Bleed missed again: 0 of 3 status flips landed at skill Lv 1). Ulfar Bleed 2 (8), Headsplitter kills. **Fight 1 won**, no downs, no stress.
+- Breather +15%: Ulfar 13/33, Takeshi 31/33, Yuki 33/33. Working (GAP-4): statuses end with the fight.
+- 💬 INTIMIDATION (Ulfar, 14 coins vs T 5): 7 heads ✔ → the far-end bandits start fight 2 Weakened (1 round).
+- Observation: at skill Lv 1 a status lands on one coin (≈50%); Takeshi's Bleed missed 3 of 3. Feels bad on a skill whose identity is Bleed; balance pass.
