@@ -35,7 +35,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0026](D-0026-quests-resolve-through-autobattles-and-pure-coin-flip-skill-.md) | Quests resolve through autobattles and pure coin-flip skill checks | superseded → D-0053 | designer | 2026-10-21 |
 | [D-0027](D-0027-recruits-have-half-star-rarity-that-sets-their-modifier-odds.md) | Recruits have half-star rarity that sets their modifier odds | superseded → D-0067 | designer | 2026-10-21 |
 | [D-0028](D-0028-a-merc-rolls-one-new-battle-skill-per-level-up-and-equips-fo.md) | A merc rolls one new battle skill per level up and equips four | superseded → D-0033 | designer | 2026-10-21 |
-| [D-0029](D-0029-rare-items-raise-a-merc-s-star-or-reroll-their-seed-resettin.md) | Rare items raise a merc's star or reroll their seed, resetting their level | accepted | designer | 2026-10-21 |
+| [D-0029](D-0029-rare-items-raise-a-merc-s-star-or-reroll-their-seed-resettin.md) | Rare items raise a merc's star or reroll their seed, resetting their level | superseded → D-0152 | designer | 2026-10-21 |
 | [D-0030](D-0030-a-tactic-is-three-parts-condition-action-target.md) | "A tactic is three parts: condition, action, target" | accepted | designer | 2026-10-21 |
 | [D-0031](D-0031-names-for-the-two-kinds-of-skill.md) | Names for the two kinds of skill | accepted | designer | 2026-10-21 |
 | [D-0032](D-0032-a-reset-rerolls-only-the-level-up-seed-everything-else-stays.md) | A reset rerolls only the level-up seed; everything else stays | accepted | designer | 2026-10-21 |
@@ -158,4 +158,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted | designer | 2026-10-24 |
 | [D-0150](D-0150-stress-at-100-stress-hits-hp-the-merc-runs-on-its-own-and-ma.md) | "Stress at 100: stress hits HP, the merc runs on its own and may freeze, and refuses quests" | accepted | designer | 2026-10-24 |
 | [D-0151](D-0151-endgame-gear-chase-rare-materials-and-mod-luck-not-material-.md) | "Endgame gear chase: rare materials and mod luck, not material level" | accepted | designer | 2026-10-24 |
+| [D-0152](D-0152-currencies-rare-quest-drops-tiered-star-ups-gold-hungry-hone.md) | "Currencies: rare quest drops; tiered star-ups, gold-hungry hones, very rare rerolls with a spill drawback" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

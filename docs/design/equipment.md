@@ -18,7 +18,8 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 
 - **Forge:** material + gold → a new kit for one merc. Material level → kit level; stars → kit star and mod count, rolled (D-0141): 1★ 60/40 for 0/1 mods; 2★ 90/10 for 1/2; 3★ 50/45/5 for 1/2/3; 4★ 60/40 for 2/3; 5★ 30/60/10 for 2/3/4; half stars between.
 - **The engine rolls the mods** at random from the pool, weighted by the material's traits, among mods that fit the merc; no mod twice. **The AI only names and flavors the kit.**
-- **Hone:** a rare item that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity.
+- **Hone:** an **uncommon quest drop** (a currency, D-0152) that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity. **Each use also costs a lot of gold** (E-0014 B).
+- **Kit Mod Reroll** (very rare currency, D-0152): rerolls a kit's mods, same count, steered by the material's traits; a spill chance also rerolls another kit in the locker. No currency adds a mod.
 - Prices: set by the E-0013 C2 re-run (gear ≈ 20–30% of spend).
 
 ## The mod pool (D-0138, D-0139, D-0143, D-0144)

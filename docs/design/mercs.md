@@ -197,11 +197,13 @@ Known gap: Proud's and Cruel's downside (healing given) is free for mercs who ne
 - **It falls** with rest in base buildings, the Tavern, Leadership and Performance abilities; personality traits change how fast it builds or falls (D-0146).
 - **No quirks.** **No stat touches stress** (D-0079: "stress is stress").
 
-## Upgrade items (D-0029)
+## Currencies (D-0152)
 
-- A **star-up item** sets a merc to a fixed star within a stated range ("turns a 2–3★ into a 4★"); none reaches 5★, so 5★ stays valuable (D-0037). Very rare, probably also limited per game. It resets the merc's level and rerolls their seed.
-- A **reroll item** (like Path of Exile's Chaos Orb) rerolls the merc's seed, probably resetting their level too.
-- A reset keeps everything (the **starting position**) except the **level-up seed**, which decides only what level ups roll (D-0032).
+Rare quest drops, Path of Exile style; the endgame chase. Names are working.
+- **Star-up, tiered** (the more common one): an N★ star-up raises a merc +1★, to at most N★. Tiers 2★ to 4½★ (extremely rare); none reaches 5★.
+- **Very rare rerolls**, each with a **spill** chance (working 25%) to hit a second target too: **Ability Reroll** (the engine rerolls one battle skill's ability mods, no AI pick; spill: another skill's), **Skill Swap** (replace a skill with a pick of 1 of 3; spill: another skill swapped), **Seed Reroll** (rerolls the level-up seed).
+- Kit currencies (Hone, Kit Mod Reroll): design/equipment.md.
+- Open: whether star-up and seed reroll reset level; any per-game cap; Merchant sales.
 
 ## The recruit's gacha (E-0011)
 

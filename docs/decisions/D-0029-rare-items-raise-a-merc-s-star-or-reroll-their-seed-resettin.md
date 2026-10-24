@@ -1,11 +1,11 @@
 ---
 id: D-0029
 title: Rare items raise a merc's star or reroll their seed, resetting their level
-status: accepted
+status: superseded
 date: 2026-10-21
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0152
 evidence: []
 sources: []
 ---
