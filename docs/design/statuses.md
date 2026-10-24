@@ -81,7 +81,7 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 
 Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Working: a new application adds its potency and raises the count to at least its own.
 
-Each one triggers every time the holder acts (D-0191), except Shocked.
+Each one triggers every time the holder acts (D-0191), except Shocked. **Regen heals first**, then the damage stacks tick as one sum (D-0192).
 
 | stack | type | each trigger |
 |---|---|---|

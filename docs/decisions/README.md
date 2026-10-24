@@ -198,4 +198,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0189](D-0189-bleed-ticks-each-time-the-holder-acts.md) | "Bleed ticks each time the holder acts" | superseded → D-0191 | designer | 2026-10-24 |
 | [D-0190](D-0190-shocked-procs-only-on-direct-damage.md) | "Shocked procs only on direct damage" | accepted | designer | 2026-10-24 |
 | [D-0191](D-0191-every-stack-except-shocked-ticks-each-time-the-holder-acts.md) | "Every stack except Shocked ticks each time the holder acts" | accepted | designer | 2026-10-24 |
+| [D-0192](D-0192-regen-heals-before-damage-stacks-tick.md) | "Regen heals before damage stacks tick" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
