@@ -155,4 +155,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0146](D-0146-trait-effects-ten-personality-pairs-1-3-personality-traits-b.md) | "Trait effects: ten personality pairs, 1-3 personality traits, body sizes" | superseded → D-0147 | designer | 2026-10-24 |
 | [D-0147](D-0147-trait-stars-are-rarity-background-trait-with-39-backgrounds-.md) | "Trait stars are rarity; background trait with 39 backgrounds in five stars" | superseded → D-0148 | designer | 2026-10-24 |
 | [D-0148](D-0148-trait-stars-restated-personality-all-2-stars-1-star-for-draw.md) | "Trait stars restated: personality all 2 stars, 1 star for drawbacks; 25 backgrounds, x1.5 leans" | accepted | designer | 2026-10-24 |
+| [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

@@ -139,7 +139,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121, D-0072).
 - **Passives are traits** (D-0039, D-0145, D-0146, D-0148): see §Traits.
 
-## Traits (D-0145, D-0146, D-0148)
+## Traits (D-0145, D-0146, D-0148, D-0149)
 
 - **Kinds:** gender (flavor only, D-0110), race, background, body, personality, injuries (D-0131). All part of the starting position except injuries. **Every trait has an icon** (emoji in v4, an image later).
 - **The engine rolls every trait** in v4; the AI writes around them (to be revisited so traits fit how the merc was found).
@@ -182,6 +182,10 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 
 Known gap: Proud's and Cruel's downside (healing given) is free for mercs who never heal (balance pass).
 
+**Description and image line** (D-0149), written by the recruit call from the traits and the ticket line:
+- **Description:** one clipped arcade line: who they were, one thing that happened, where they stand now. "Ex-sailor. Survived a shipwreck. Now hates boats."
+- **Image line:** engine facts (race, people, gender, body, marks, background clothing, weapon) plus AI details (hair, a keepsake, wear). Stored for later image generation; v4 shows emoji.
+
 ## Stress (D-0042)
 
 - Each merc has **stress from 0 to 100**, and it carries across quests.
@@ -213,4 +217,3 @@ Rolled when a merc is generated, in order: race (and a human's people); merc sta
 ## Open
 
 - Numbers: starting stat spread per race, skill XP thresholds (merc XP curve: working, D-0102).
-- Traits: the description and image lines (after all traits, designer).
