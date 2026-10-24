@@ -38,7 +38,7 @@ const CARD_EX = {
   Beasts: '{"title":"Wolves at Millbrook","emoji":"🐺","hook":"Wolves took three sheep this week. Hunt them down!","image":"snowy pasture at dusk, wolf tracks to a dark treeline, a farmer with a lantern"}',
   Bandits: '{"title":"The Toll Road","emoji":"🪙","hook":"Bandits rob every cart on the toll road. Clear them out!","image":"muddy road through pines, an overturned cart, masked men behind it, grey morning"}',
 };
-const RUN_EX = `{"start":"The squad wades into the chapel...","nodes":[{"node":1,"emoji":"💀","line":"Skeletons rise from the water!"},{"node":2,"emoji":"🌊","line":"The nave is flooded. Someone has to swim across.","pass":"{merc} swims across and ties off a rope.","fail":"{merc} sinks and comes up coughing."},{"node":3,"emoji":"🦴","line":"More skeletons drop from the rafters!"},{"node":4,"emoji":"🔔","line":"Up in the bell tower, something big pulls the rope!"}],"win":"The bells go quiet.","lose":"The squad drags itself out of the water, beaten."}`;
+const RUN_EX = `{"start":"The squad wades into the chapel...","nodes":[{"node":1,"emoji":"💀","line":"Skeletons rise from the water!"},{"node":2,"emoji":"🌊","line":"The nave is flooded. Someone has to swim across.","pass":"{merc} swims across and ties off a rope.","fail":"{merc} sinks and comes up coughing."},{"node":3,"emoji":"🦴","line":"More skeletons drop from the rafters!"},{"node":4,"emoji":"🔔","line":"Up in the bell tower, something big pulls the rope!"}],"win":"The bells go quiet.","lose":"The squad drags itself out of the water, beaten.","rewards":["Cut loose from the bell rope, half drowned."]}`;
 
 export function deal(seed, arm = 'E') {
   let s = (seed * 0x9E3779B9) >>> 0;
@@ -58,6 +58,9 @@ export function deal(seed, arm = 'E') {
     const shuffled = [...opts].sort((x, y) => hash(seed, n, x) - hash(seed, n, y));  // C: no position bias toward the engine's own pick
     return arm === 'E' ? { ...base, skill } : arm === 'C' ? { ...base, skillOptions: shuffled } : base;
   });
+  // tickets in the quest's reward (D-0126); side draws so the quest stays the same
+  const STARS = ['1★', '1.5★', '2★', '2.5★', '3★', '3.5★', '4★'];
+  const tickets = [['recruit', 'r'], ['material', 'm']].filter(([, k]) => hash(seed, 'tk', k) < 0.6).map(([kind, k]) => ({ reward: kind, atLeast: STARS[Math.floor(hash(seed, 'tks', k) * (1 + quest.stars))] }));
   const squad = Array.from({ length: size }, () => pick(NAMES)).filter((x, k, a) => a.indexOf(x) === k);
 
   const cardSystem = `You write quest cards for a dark-fantasy mercenary game. The tone is light and fast, like an arcade game.
@@ -85,12 +88,13 @@ For a check node also write:
 - "pass": one plain sentence of what the merc did when it worked, matching ifPass.
 - "fail": one plain sentence of what went wrong, matching ifFail.
 A fight gives only the foe family and how many; the fight screen shows exactly who. Each check's obstacle belongs to this quest's place and story. A line speaks of the squad as a whole: the player reads it, then picks who tries. In pass and fail, write {merc} where that merc's name goes.${pickRule}
+Each reward is a person or a thing the squad brings home. A recruit is someone the squad freed, met or won over on this quest who wants to join; a material is something worth forging that the squad took. For each reward write one short line of where and how it happened. The game builds the person or the material from your line later, so their skills, looks and kind stay unsaid.
 Also write "start" (the squad setting out, ending in "..."), "win" and "lose" (one plain sentence each: how the quest ended).
-Return only JSON: {"start": "...", "nodes": [${nodeShape}, ...], "win": "...", "lose": "..."}
+Return only JSON: {"start": "...", "nodes": [${nodeShape}, ...], "win": "...", "lose": "...", "rewards": ["one line per reward, in order"]}
 Example from another quest:
 ${RUN_EX}`;
   const extra = arm === 'A' ? { skills: SKILLS.join(', '), foes: f.foes.join(', ') } : {};
-  const runUser = card => JSON.stringify({ quest: card, squad, route, ...extra });
+  const runUser = card => JSON.stringify({ quest: card, squad, route, rewards: tickets, ...extra });
   return { quest, route, squad, cardSystem, cardUser, runSystem, runUser };
 }
 

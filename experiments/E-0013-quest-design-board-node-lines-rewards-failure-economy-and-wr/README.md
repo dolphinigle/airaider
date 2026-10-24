@@ -75,6 +75,8 @@ Week-loop sim on A's outcome tables: 3-quest board, reserve, expiry, injuries, s
 
 - **Round 4, Luna, engine fixes** (`samples/b-luna-r4.txt`): a dealt goal kind per quest (clear, rescue, retrieve, hunt, destroy, stop) → 16 hooks, 14 distinct orders (was 6/16 "Drive them out/off!"); "a line speaks of the squad as a whole" → `{merc}` in node lines 7 → 0; place-weighted skills (`PLACE_TAGS`, `SKILL_WHERE`: Streetwise only in towns, Survival in the wild…) → 18 different skills in 24 checks, no misplaced one.
 
+- **Round 5, ticket lines (D-0126), Luna:** the run call writes one line per dropped ticket. Bare `ticket: recruit` read as a found object ("Found in a bandit stash"; "The squad earns a recruit ticket"). Input-shaped: "a recruit is someone the squad freed, met or won over who wants to join; a material is something worth forging the squad took"; the game builds the person or material from the line later, so skills, looks and kind stay unsaid. Then people read as people ("Freed from a bandit cart beside the ford, a captive agrees to join the squad."). One quest put its rewards in as extra route nodes; naming the output key `rewards` like the input fixed it (14/14 lines, 0 extra nodes). Claude's call: the recruit or material is generated at the pull with the ticket line as its seed, so the line never contradicts what comes out.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
