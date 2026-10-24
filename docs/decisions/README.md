@@ -148,4 +148,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0139](D-0139-material-concepts-raise-a-mod-s-odds-never-guarantee-it-weig.md) | "Material concepts raise a mod's odds, never guarantee it: weighted roll" | accepted | claude | 2026-10-24 |
 | [D-0140](D-0140-kit-mod-count-odds-by-material-star-every-star-can-roll-a-mo.md) | "Kit mod count odds by material star: every star can roll a mod" | superseded → D-0141 | designer | 2026-10-24 |
 | [D-0141](D-0141-kit-mod-count-odds-restated-2-star-always-modded-3-star-can-.md) | "Kit mod count odds restated: 2-star always modded, 3-star can roll three" | accepted | designer | 2026-10-24 |
+| [D-0142](D-0142-material-trait-names-and-the-ai-picks-a-material-s-traits-fr.md) | "Material trait names, and the AI picks a material's traits from a dealt menu" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
