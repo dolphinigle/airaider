@@ -27,6 +27,7 @@ Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars 
 ## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0165)
 
 - **Win:** the full reward.
+- **Retreat always succeeds** and is never automatic: retreating in time is the player's job (D-0166).
 - **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no new injuries**, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0163).
 - **Wipe** (the whole squad dead): 20% of the gold found so far.
 - **Death's Door** (D-0165, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0; the breather after a fight lifts them off it. **Every hit taken on Death's Door is another injury. Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good.** No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
