@@ -5,8 +5,8 @@ date: 2026-10-24
 status: done           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Does the design as written run a full loop (board → squad → quest line → fights and checks → loot → recover → shop → Prestige), and where does it break?
-verdict: the design runs a full loop on paper; four design gaps ruled (D-0157, D-0159), the rest Claude's calls (D-0158, D-0160); run 3 ran 10 weeks clean; two feel questions for the designer before a designer-played session
-decisions: [D-0157, D-0158, D-0159, D-0160, D-0161, D-0162]
+verdict: the design runs a full loop on paper; four design gaps ruled (D-0157, D-0159), the rest Claude's calls (D-0158, D-0160); run 3 ran 10 weeks clean; designer ruled the two questions (D-0163); ready for a designer-played paper session
+decisions: [D-0157, D-0158, D-0159, D-0160, D-0161, D-0162, D-0163]
 commit: 8b5e1a4
 ---
 
@@ -60,3 +60,5 @@ Run 1: the loop runs; gaps ruled the same day.
 Then the designer dropped the tutorial and made every quest 3 mercs from week 1 (D-0161), and asked for 10 weeks by Claude first.
 
 **Run 3** (`play-log-run3.md`, weeks 1–10): the loop ran clean to Tier IV (II / III / IV at weeks 2 / 4 / 6), four mercs at Lv 4, 8 wins, 1 retreat, 1 skipped recovery week, 0 wipes. Worked: squad composition as a puzzle (too many front-liners; an archer hire and Warfare swaps fix it), the boss frame plus a killable source, retreat with pinned tickets, stress at 100. For the designer: recruits join at Lv 1 and never catch up (Gorm still Lv 1 at week 10; proposal: arrive at median − 1); squads of 4 on a thin roster spiral into stress (one retreat put three mercs at 91–98). Claude's calls restated in D-0162 (deed III win 5 quests; downed mercs get up after the fight; pulled results wait a week; skill XP per E-0010).
+
+**Designer rulings on run 3 (D-0163):** an under-levelled merc earns up to 2× XP on higher quests (Claude had misapplied the below-level penalty to Gorm, who should have had full XP); recruits stay Lv 1; aim for a roster of about 8 to rotate, and the thin-roster squeeze is intended. Ready for the designer to play with Claude as the prototype.

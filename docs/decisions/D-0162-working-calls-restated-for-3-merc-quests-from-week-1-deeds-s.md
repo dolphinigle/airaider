@@ -1,11 +1,11 @@
 ---
 id: D-0162
 title: "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: claude        # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0158]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0163# set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015]
 sources: []
 ---

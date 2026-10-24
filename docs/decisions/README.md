@@ -168,5 +168,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0159](D-0159-the-first-quest-is-a-very-easy-level-0-tutorial-tickets-may-.md) | "The first quest is a very easy Level 0 tutorial; tickets may feel like bills" | superseded → D-0161 | designer | 2026-10-24 |
 | [D-0160](D-0160-working-calls-from-paper-playtest-run-2-ticket-facts-at-ques.md) | "Working calls from paper playtest run 2: ticket facts at quest creation, one flip per hit, no XP on retreat, deed progress from game start" | accepted | claude | 2026-10-24 |
 | [D-0161](D-0161-no-tutorial-in-the-v4-prototype-every-quest-takes-at-least-3.md) | "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start" | accepted | designer | 2026-10-24 |
-| [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | accepted | claude | 2026-10-24 |
+| [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | superseded → D-0163 | claude | 2026-10-24 |
+| [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
