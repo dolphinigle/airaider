@@ -77,15 +77,15 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
-## Stack list (Claude's draft; extras open, E-0017)
+## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188)
 
 Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Working: a new application adds its potency and raises the count to at least its own.
 
 | stack | type | each trigger |
 |---|---|---|
 | 🩸 Bleed | Physical | potency damage at turn start |
-| ☠ Poison | Chaos | potency damage at turn start; half healing received (open) |
-| 🔥 Burn | Fire | potency damage at turn start; jumps to the unit behind when it dies (open) |
+| ☠ Poison | Chaos | potency damage at turn start |
+| 🔥 Burn | Fire | potency damage at turn start |
 | ⚡ Shocked | Lightning | +potency damage on each hit it takes, count −1 per hit |
 | ❄ Chilled | Frost | −potency speed coins, count −1 per turn |
 | 💚 Regen | — | heals potency at turn start |

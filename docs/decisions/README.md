@@ -194,4 +194,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | superseded → D-0187 | designer | 2026-10-24 |
 | [D-0186](D-0186-a-third-kind-of-status-states-riposte-marked-taunt-and-guard.md) | "A third kind of status, states: Riposte, Marked, Taunt and Guarded last turns, with no copies or cap" | accepted | designer | 2026-10-24 |
 | [D-0187](D-0187-vulnerability-and-festering-tokens-are-50-with-plus-tiers-at.md) | "Vulnerability and Festering tokens are -50%, with plus tiers at -100%" | accepted | designer | 2026-10-24 |
+| [D-0188](D-0188-bleed-poison-and-burn-are-plain-damage-over-time-with-no-ext.md) | "Bleed, Poison and Burn are plain damage over time with no extra effect" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
