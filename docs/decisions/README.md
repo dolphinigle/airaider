@@ -199,6 +199,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0190](D-0190-shocked-procs-only-on-direct-damage.md) | "Shocked procs only on direct damage" | superseded → D-0193 | designer | 2026-10-24 |
 | [D-0191](D-0191-every-stack-except-shocked-ticks-each-time-the-holder-acts.md) | "Every stack except Shocked ticks each time the holder acts" | superseded → D-0194 | designer | 2026-10-24 |
 | [D-0192](D-0192-regen-heals-before-damage-stacks-tick.md) | "Regen heals before damage stacks tick" | accepted | designer | 2026-10-24 |
-| [D-0193](D-0193-shocked-adds-its-whole-potency-to-the-next-direct-hit-then-e.md) | "Shocked adds its whole potency to the next direct hit, then ends" | accepted | designer | 2026-10-24 |
+| [D-0193](D-0193-shocked-adds-its-whole-potency-to-the-next-direct-hit-then-e.md) | "Shocked adds its whole potency to the next direct hit, then ends" | superseded → D-0195 | designer | 2026-10-24 |
 | [D-0194](D-0194-chilled-is-the-defensive-stack-the-holder-s-damage-is-cut-by.md) | "Chilled is the defensive stack: the holder's damage is cut by its potency, count -1 per damaging action" | accepted | designer | 2026-10-24 |
+| [D-0195](D-0195-stacks-never-merge-each-application-is-its-own-instance-with.md) | "Stacks never merge: each application is its own instance with its own potency and count (DD2, not Limbus)" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

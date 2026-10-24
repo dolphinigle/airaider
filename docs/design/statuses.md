@@ -5,7 +5,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 ## Three kinds (D-0177 → D-0186)
 
 - **Tokens** change one event. They have a count of copies; each trigger spends one.
-- **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1.
+- **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1. Each application is its own instance; they never merge (D-0195).
 - **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth. No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
 - **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (the holder's damaging actions). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
@@ -79,7 +79,7 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 
 ## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0194)
 
-Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Working: a new application adds its potency and raises the count to at least its own.
+Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. **Stacks never merge** (D-0195, DD2): each application is its own instance with its own potency and count, and all instances proc together (Bleed 3×4 then 2×2 = two Bleeds, shown 🩸 5: 3×4 + 2×2).
 
 Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked and Chilled, which have their own triggers. **Regen heals first**, then the damage stacks tick as one sum (D-0192).
 
@@ -88,7 +88,7 @@ Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked
 | 🩸 Bleed | Physical | potency damage |
 | ☠ Poison | Chaos | potency damage |
 | 🔥 Burn | Fire | potency damage |
-| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then Shocked ends; no count; new applications add potency; the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0193) |
+| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then it ends; no count; every Shocked instance is cashed by that hit (D-0195); the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0195) |
 | ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
