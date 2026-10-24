@@ -33,7 +33,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 ## Token list (Claude's draft; values open, E-0017)
 
-**The list grows as needed** (designer): new tokens can be added whenever an ability or foe wants one; it is not fixed like the skill roster. A new token follows the rules above.
+**The list grows as needed** (designer): add a token whenever an ability or foe wants one, following the rules above. The skill roster differs: not final either, but it grows only with strong justification.
 
 | token | effect | spent | opposite |
 |---|---|---|---|
