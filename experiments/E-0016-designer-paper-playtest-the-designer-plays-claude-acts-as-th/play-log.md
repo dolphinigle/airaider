@@ -8,10 +8,12 @@
 
 **Starters, take 6** (seed 956417258: Ulfar HP 18 W&S/Warfare, Torvald, Sabra) void: "reroll until the 4* wolfkin rolls a two handed."
 
-**Starters, take 7** (`dice.mjs starters 123158153 wolfkin:4`, the 2nd seed tried whose Ulfar rolled Two-handed; nothing else filtered):
-- **Ulfar**, wolfkin ♂ **4★** Mercenary · STR 7 DEX 9 INT 10 CHA 7 CON 9 LUK 10 · talents STR, CHA · HP 27 · Two-handed 3½★ (Cleave: 60% each on foe 1 and 2, ranks 1–2; ◆ Bleeding) · Doctor 4½★ (Poison Cut: 40% + Poison, ranks 2–3 → foe 1–2; ◆ Lucky) · Athletics, Lore · 🤫 Quiet, 👑 Proud
-- **Brokk**, wolfkin ♂ 1★ Thug · STR 8 DEX 8 INT 9 CHA 12 CON 12 LUK 9 · talents CON++ · HP 36 → 40 (Tough) · Weapon and Shield 1★ (Strike: 90%, ranks 1–2 → foe 1–2) · Performance 1½★ (Haste Song: Haste on any ally, ranks 3–4 only) · Survival, Intimidation · 🪨 Tough, 🍖 Fat, 🕊 Chaste, 🙏 Humble, 😈 Cruel
-- **Amara**, human (southern) ♀ 1★ Doctor · STR 8 DEX 8 INT 9 CHA 12 CON 8 LUK 13 · talents STR, CHA · HP 24 → 22 (Frail) · Holy 1½★ (Smite: 60% any foe, any rank) · Doctor 1★ (Triage: heal 40% ×0.8, up to 100% more the more HP lost, ranks 2–4, no cd) · Streetwise, Survival · 🍂 Frail, ✝ Zealous, 👑 Proud
+**Starters, take 7** (seed 123158153: Ulfar Two-handed + Doctor, Brokk, Amara) void: "dislike the two-handed doctor combination."
+
+**Starters, take 8** (`dice.mjs starters 250858971 wolfkin:4`, the 1st seed whose Ulfar rolled Two-handed without Doctor):
+- **Ulfar**, wolfkin ♂ **4★** Farmer · STR 9 DEX 9 INT 8 CHA 9 CON 11 LUK 9 · talents LUK, CON · HP 33 · Two-handed 3★ (Reaper's Follow-Through: 100%, ranks 1–2 → foe 1–2, on a kill carries to the next foe in reach) · Retaliation 3½★ (Strike and Riposte: 80% + Riposte 1 charge, ranks 1–2 → foe 1–2; ◆ Lucky ◆ Bleeding ◆ Guarding) · Cooking 5★, Streetwise 4★ · 🥢 Skinny, ✝ Zealous, 😡 Wrathful, 🍃 Fickle
+- **Caelan**, elf ♂ 1★ Sailor · STR 9 DEX 10 INT 9 CHA 10 CON 11 LUK 11 · talents DEX++ · HP 33 → 30 (Frail) · Weapon and Shield 1★ (Taunting Strike: 60% + Taunting 1 round, ranks 1–2 → foe 1–2) · Dirty Fighting 1★ (Weakening Cut: 50% + Weakened, ranks 1–2 → foe 1–2) · Survival, Persuasion · 🍂 Frail, 🐁 Short, 🩹 Scarred, 🍻 Gregarious, 🤨 Cynical
+- **Wren**, wolfkin ♀ 1★ Wizard · STR 7 DEX 10 INT 8 CHA 10 CON 6 LUK 9 · talents CHA, DEX · HP 18 → 16 (Frail) · Holy 1★ (Smite: 60% any foe, any rank) · Doctor 1★ (Heal Ally: 72%, ranks 2–4, no cd) · Perception, Persuasion · 🦴 Weak, 🍂 Frail, 👑 Proud, 💋 Lustful
 
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 
