@@ -22,8 +22,20 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 
 ## Company Prestige (D-0130)
 
-The progressive sink to chase: **one tier ladder for the company, bought with gold** (each tier about 1.6× the last) **plus a deed** (e.g. beat a boss quest at Lv 5). The next tier's cost, deed and unlocks are always shown. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
+The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Proposed numbers (D-0134): each tier about 1.4× the last, a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. The next tier's cost, deed and unlocks are always shown. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
 
 Slots limit recovery: the Infirmary and the Tavern take only so many mercs a week, Darkest Dungeon style.
 
-Prices: E-0013's economy rerun.
+## Prices (D-0133)
+
+Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
+- **Infirmary:** treat an injury 0.10 P(merc level); **Tavern:** −50 stress 0.25 P(merc level); 2 slots a week each, +1 per level.
+- **Training Hall:** a level-up 0.10 P(new level).
+- **Recruiting:** a recruit ticket's value is 20 gold × 1.3 per half star above 1★; hiring costs 0.25 P(median roster level) on the same star curve.
+- **Materials:** a material ticket is 0.15 P(L) on the star curve; buying the material costs its value.
+- **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out).
+- **Forge:** 0.2 P(gear level) on a 1 : 2.3 : 4 : 8 ladder (stand-in until equipment design).
+- **Mine:** a ≤ 1★ material ticket every 2 weeks; each level +0.25 tickets a week and +½★.
+- **Barracks:** 6 beds, +2 per level.
+- **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.
+- **Start:** 3 Lv 1 mercs, 100 gold.

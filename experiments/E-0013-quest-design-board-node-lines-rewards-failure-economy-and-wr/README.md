@@ -2,11 +2,11 @@
 id: E-0013
 title: Quest design: board, node lines, rewards, failure, economy and writer lab
 date: 2026-10-24
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: "What quest shape (stars, expiry, node lines, rewards, failure, injuries, gold) gives a Darkest Dungeon week loop where losing costs gold and picks are real choices, with light AI text on engine numbers?"
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "Quest design for v4 decided: D-0131 structure (star ladder x1.1, lengths, checks, retreat/wipe, injuries, value-split rewards), D-0132 writing (engine picks, AI writes on Luna), D-0133 price sheet (DD-calibrated), D-0134 Prestige x1.4 + deed quest (proposed)"
+decisions: [D-0122, D-0123, D-0124, D-0125, D-0126, D-0129, D-0130, D-0131, D-0132, D-0133, D-0134]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -109,8 +109,8 @@ C2 runs the `exp/c2-spec.md` structure on C's outcome model: 80 weeks × 1000 ru
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Quest design is decided for v4. The designer ruled the frame (D-0122, D-0123, D-0125, D-0126, D-0130); Claude decided the rest from A, B, C, C2 and the Darkest Dungeon research: structure (D-0131), the writing pipeline (D-0132), the price sheet (D-0133); the Prestige numbers wait on the designer (D-0134, proposed). Base building came along (D-0127 → D-0129, delegated). Gaps carried forward: the merchant and mine aren't real sinks until the forge wants materials; reserve pressure is mild in the sims.
 
 ## Next
 
-Optional. The follow-up it suggests.
+Equipment design (NOW step 5): the forge replaces C2's stand-in and should make materials scarce enough that the merchant and the mine matter; then re-run C2 and the E-0012 calibration. Playtest the reserve in v4.

@@ -1,25 +1,51 @@
 # Quests
 
-How a quest plays out: fights and coin-flip skill checks, told in quick simple lines.
+The weekly board, a quest's line of fights and checks, how it pays and hurts, and how its text is written.
 
-## Structure
+## The board (D-0122)
 
-- A quest resolves through **fights** and **skill checks** (everything else) (D-0053).
+- **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131).
+- **Level** = the foes' level: one quest at the roster's top merc level, one at the median, one at the bottom (D-0131).
+- **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
+- **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131). A **deed quest** shows up when the next tier's deed is unmet (D-0134, proposed).
+- **Squad size** is capped by Prestige: 1–2 mercs at Tier I, 3 at II, 4 at III (D-0131).
 
-- A skill check is a **test** the engine rolls when the quest is made (seen in E-0001).
-- Each test names **one, two or rarely three stats** plus a core skill (D-0019, D-0021), and has a **fixed threshold**: the number of heads needed (D-0013).
-- The merc flips the coins of every named stat plus the skill together. **Heads ≥ threshold** is a success. Only the merc flips; foes have no coins (D-0013).
-- A quest states a **minimum number of successes**; harder quests need more (D-0008).
-- Quests have a **level**, which feeds the XP rules (D-0012).
-- Big coin pools are fine: coins flip together or in batches.
+## The quest line (D-0057, D-0059, D-0131)
 
-## Text (D-0123)
+A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
+- **Short:** `FIGHT – CHECK – FIGHT`
+- **Medium:** `FIGHT – CHECK – FIGHT – ??? – ROOM`
+- **Long:** `FIGHT – CHECK – FIGHT – ??? – FIGHT – ROOM – BOSS`
 
-- The world is **dark fantasy**; the tone is **light and fast** (D-0006). The voice is **arcade callouts**, as in E-0001 run 1 ("Suddenly a bear appears!").
-- **Card hook:** the situation plus a short order with "!" ("The chapel bells ring every night. Make them stop!").
-- **Node lines:** one line per moment saying what is there; "!" only when something jumps out, otherwise a plain sentence. **Results:** a plain sentence of what the merc did.
-- The **engine** prints every tag and number ("combat begins", the check, gold, HP), never the prose (D-0007).
-- **v4 images are emoji:** fixed engine icons per node type, check skill, foe family and effect; the AI picks one scene emoji per line and writes a stored image prompt for later.
+Squad size sets the menu (1–2 Short; 3 Short or Medium; 4 Medium or Long); level and stars make the longer one likelier.
+
+- **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded. A one-merc quest sets its lone foe's star directly (D-0131).
+- **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
+- **Between nodes:** the 15% breather (D-0121); **retreat** is open (below).
+
+## Winning, retreating, losing (D-0024, D-0125, D-0126, D-0131)
+
+- **Win:** the full reward.
+- **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no injuries**.
+- **Wipe:** 20% of the gold found so far; **every goer is injured**. A merc downed in any fight is injured even if the fight is won.
+- **Losing is painful** (designer; a permadeath mode comes later): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
+
+**Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
+
+## Rewards (D-0126, D-0131, D-0133)
+
+- Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4.
+- **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × length factor (Short 0.55, Medium 1, Long 1.8), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
+- **Drops show on the card** before the pick.
+- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126).
+
+## Text (D-0123, D-0132)
+
+- **Voice: arcade callouts**, E-0001 run 1 ("Suddenly a bear appears!"). Card hook = the situation + a short order with "!". Node lines: one line per moment, "!" only when something jumps out. Results: a plain sentence of what the merc did. The engine prints every tag and number.
+- **v4 images are emoji:** fixed engine icons per node type, skill, family and effect; the AI picks one scene emoji per line and writes a stored image line for later.
+- **The engine picks, the AI writes:** the engine deals level, stars, length, family, place, two quest-wide keyword atoms, a goal kind (clear, rescue, retrieve, hunt, destroy, stop), the node line and the rewards; the card call writes title, hook, emoji, image line; at departure the packs are built and named (D-0120); the run call writes the start, node, pass/fail, win/lose lines and one line per ticket.
+- Fights are written as family and count ("3 Undead"); the fight screen shows exactly who. A ticket line says where and how the squad got it; the recruit or material is built from that line at the pull.
+- Model: GPT-6 Luna (D-0124).
 
 Sample (designer-approved):
 ```
@@ -33,29 +59,6 @@ Sample (designer-approved):
 🏁 QUEST COMPLETE. The bells go quiet.                 💰 +180
 ```
 
-## Fights
+## Fights in brief
 
-- A fight is **displayed** as animation, not read. The AI writes one line at its start and one at its end, plus the sprites (D-0023).
-- Losing a fight **injures**, never kills (D-0024).
-- A fight is **played by hand**: on each merc's turn the player picks the ability and the target. Some later quests disable manual play, so their fights run on the mercs' tactics (D-0053).
-- Each merc equips **four abilities** (D-0047). A **tactic** has three slots, a condition, an action and a target (D-0030), and its parts are loot (D-0034).
-- Working model, not locked: a party on a 2×3 grid, abilities = base abilities + priced modifiers named by the AI, damage per heads (D-0025 proposed; E-0003).
-
-## Open
-
-- What happens during a quest besides the tests (choices, push or retreat), and the fight model: E-0003.
-- What failing a test or a quest costs (wounds, loot, death).
-- Presentation: pixel-art sprites (AI-made, D-0023), coin-flip animation.
-
-## Nodes (D-0057)
-
-A quest is a **straight line of nodes**, no forks. Each node is a **combat** or a **skill check** ("found a treasure box!"). The line is **fixed** and the **quest preview shows it** (D-0059): `COMBAT – SURVIVAL – COMBAT – ??? – BOSS`. A check node names the skill it tests (any skill, battle or check, D-0058). **Some nodes are hidden** until reached. Working shape: a pass gives loot, a buff or knowledge for the next fight; a fail costs stress, HP, or makes the next fight harder.
-
-## The board (D-0122)
-
-- **3 random quests a week**; the player takes one. Each has a **level, stars and an expiry**.
-- **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at the end of the week if not picked; the reserved one expires only when its own expiry is due. Reserve and expiry are **the main time pressure**.
-- **Losing injures the goers.** An injury is a trait (many kinds); the infirmary heals it.
-- **A merc's week** (Darkest Dungeon): go on the quest, rest, or get healed. Losing costs gold through healing and stress relief.
-- **Rewards:** mainly gold, rarely materials (for the forge). No relics or captives in v4.
-- **Text:** the engine holds the numbers, the AI writes light, action-focused flavor (D-0120). Images are placeholders for now (AI-generated later).
+Played by hand on a 4-rank Darkest Dungeon line; AI lines only before and after (D-0023, D-0053, D-0041 proposed). Foes: design/enemies.md.

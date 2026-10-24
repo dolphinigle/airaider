@@ -45,6 +45,10 @@ Rules:
 - **Engine numbers, AI flavors from equal-price menus.** 80/80 legal picks, 0 number attempts, threat within 0.3 HP points, fewer name lies; every bullshit flag traced to pack composition, none to the writer. (E-0012 q4, D-0120)
 - **A fixed foe roster per family, never regenerated.** Same difficulty as per-quest generation, more learnable; a frozen bestiary alone reads stale and ignores the premise, so the core is varied by premise flavor. (E-0012 q2/q4, D-0119)
 - **Pack size by context.** At equal cost pack size doesn't move quest odds, but 4-body packs are the most lethal to a hurt squad: 3-body hallway fights for attrition, full 4-rank rooms as the test. The body count comes first, the budget is matched to it. (E-0012 q2, D-0119)
+- **Engine-dealt check skills, AI-written obstacles.** With the premise as the only seed, the AI writes an obstacle that fits whatever skill it's dealt (a sealed hatch for Fire Magic). Left to pick, it collapses (Perception 9 of 24). Skills drawn by place stop misfits like Streetwise in a crypt. (E-0013 B, D-0132)
+- **Variety from dealt quest-wide inputs.** v3's single-word atoms dealt once per quest, plus a dealt goal kind, took hook orders from 6/16 identical to 14/16 distinct. An output key that mirrors its input key stopped invented nodes. (E-0013 B, D-0132)
+- **A star ladder on the quest budget.** About ×1.1 per star gives 96–65% on-level win from 1★ to 5★ in every shape. The boss carries the risk; one foe alone doesn't ladder. (E-0013 A, D-0131)
+- **Rewards as a value split.** Every item has a value; tickets are rolled first and gold pays the rest, so every quest pays its budget. (E-0013 C2, D-0131)
 
 ## Doesn't work
 
@@ -67,6 +71,10 @@ Rules:
 - **Boss mechanics that ask nothing beyond default play.** Hostage, countdown, phase, summoner, mirror, breaker and core all stayed under +5 boss win for their answer, even after the cap-before-mitigation and rider fixes. Stun-to-interrupt is worth 0 when squads rarely carry a stun. (E-0012 q3)
 - **Foe auras, re-guarding Guards, cooldown stunners and active heal cards as 'kill it first' synergy.** Kill-first is neutral or worse; an active foe heal card makes a pack easier, because each heal is a turn not attacking. (E-0012 q3)
 - **DD's 2-pack boss on our math.** Boss fights run 8-10 rounds and 8-26% drag past 12 at every heal cap and slope tried; 1.5 packs holds. (E-0012 q1)
+- **Per-node keyword seeds.** A word per check pulled obstacles off the premise (a cow at a cult well); keywords belong to the whole quest. (E-0013 B)
+- **Raising recovery prices to make sinks real.** The player takes less risk instead; healing stays 20–25% of income. Costs the player can't dodge (hiring, Prestige, building levels) set the surplus. (E-0013 C)
+- **An exponential Prestige ladder against slow income growth.** At ×1.6 a tier against income that grows only ×3.5 in 80 weeks, Tier X is unreachable and gold idles; ×1.4 plus a deed quest works. (E-0013 C2, D-0134)
+- **A premium merchant whose stock nobody needs.** 1% of spend at any markup; a shop is a sink only if the forge or something else wants its goods. (E-0013 C2)
 
 ## Open
 
@@ -79,3 +87,4 @@ Rules:
 - **Do statuses and foe answers matter enough?** The whole merc debuff layer is worth 7-8 quest points, guard/taunt/control about 0, and shown intents about 0 because mercs rarely carry an answer; in Darkest Dungeon stuns and blight decide fights. Persistent-state synergy (auras, guards, healers) is untested. (E-0012)
 - **Foe family as a difficulty dial.** Family alone moves quest odds 20 points: Cult and Undead too easy, Constructs hard (partly a Physical-defense matchup). Planned: an intrinsic per-family factor plus the family shown in the preview so the squad can prep. (E-0012 q2)
 - **Attrition across fights depends on the between-fight heal.** Two extra hallway fights cost −5 quest points at a 15% breather and −16 with none; the breather and the fight count are tuned together in quest design. (E-0012 q2)
+- **Does reserve-and-expiry bite?** In the sims the reserve gets used about a third of the time (standouts half) and expires unused a third; a fresh board of 3 usually beats last week's leftover. Untested in play. (E-0013 C, C2)
