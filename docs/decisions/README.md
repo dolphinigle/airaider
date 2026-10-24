@@ -146,4 +146,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0137](D-0137-hone-raises-the-kit-s-level-odds-set-by-the-kit-s-star.md) | "Hone raises the kit's level; odds set by the kit's star" | accepted | designer | 2026-10-24 |
 | [D-0138](D-0138-equipment-restated-the-mod-pool-grouped-into-21-material-con.md) | "Equipment restated: the mod pool grouped into 21 material concepts" | superseded → D-0139 | designer | 2026-10-24 |
 | [D-0139](D-0139-material-concepts-raise-a-mod-s-odds-never-guarantee-it-weig.md) | "Material concepts raise a mod's odds, never guarantee it: weighted roll" | accepted | claude | 2026-10-24 |
+| [D-0140](D-0140-kit-mod-count-odds-by-material-star-every-star-can-roll-a-mo.md) | "Kit mod count odds by material star: every star can roll a mod" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
