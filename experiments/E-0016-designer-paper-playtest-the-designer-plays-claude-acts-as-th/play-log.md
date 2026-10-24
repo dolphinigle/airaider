@@ -24,3 +24,6 @@ Designer on D-0121 (support rides the merc's own attack at 70%), asked what "+ H
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 
 **Board:** Toll Bridge Lv 1 ★ Short (33) · Wolfden Hollow Lv 1 ★ Medium (🎟 1★ recruit + 40) · Chapel of Ash Lv 1 ★★ Short (🎟 1★ material + 29).
+
+**Week 1 pick:** Toll Bridge ("im scared so lets pick Toll Bridge"). Ranks (Claude's default, open to change): Ulfar [1], Takeshi [2], Yuki [3]. Reserve: asked.
+- Fight 1 (hallway): Bridge Thug (Bruiser 22, Club 100% → merc 1–2) · Cutthroat (Skirmisher 8, Shiv 80% + Bleed) · Crossbowman (Striker 9, Bolt 100% any). R1 speed (`dice.mjs flip 1001`): Ulfar 6, Cutthroat 6, Thug 4, Crossbowman 4, Takeshi 3, Yuki 2.

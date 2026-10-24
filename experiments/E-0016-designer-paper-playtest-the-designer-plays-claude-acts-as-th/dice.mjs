@@ -73,3 +73,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }
   }
 }
+
+// node dice.mjs flip <seed> <coins>[@heads%] ...   → heads for each flip (heads% default 50; LUK +0.5 per point above 10)
+if (import.meta.url === `file://${process.argv[1]}` && process.argv[2] === 'flip') {
+  const r = rng(+process.argv[3]);
+  console.log(process.argv.slice(4).map(a => { const [n, p = 50] = a.split('@').map(Number); let h = 0; for (let i = 0; i < n; i++) if (r() < p / 100) h++; return `${a}→${h}`; }).join('  '));
+}
