@@ -49,7 +49,7 @@ Rules:
 - **Variety from dealt quest-wide inputs.** v3's single-word atoms dealt once per quest, plus a dealt goal kind, took hook orders from 6/16 identical to 14/16 distinct. An output key that mirrors its input key stopped invented nodes. (E-0013 B, D-0132)
 - **A star ladder on the quest budget.** About ×1.1 per star gives 96–65% on-level win from 1★ to 5★ in every shape. The boss carries the risk; one foe alone doesn't ladder. (E-0013 A, D-0131)
 - **Rewards as a value split.** Every item has a value; tickets are rolled first and gold pays the rest, so every quest pays its budget. (E-0013 C2, D-0131)
-- **A paper playtest before code.** Playing the design by hand, rolls made up, found 21 rule gaps in two runs (ranks in small squads, retreat timing, ticket placement, check thresholds, stress sizes) at no build cost. Pinning tickets to nodes plus mid-fight retreat gave the best decisions; injuries force a Darkest Dungeon roster squeeze by week 4 on their own. (E-0015)
+- **A paper playtest before code, then with the designer at the controls.** Playing the design by hand found 21 rule gaps in two runs (ranks in small squads, retreat timing, ticket placement, check thresholds, stress sizes) at no build cost; pinning tickets to nodes plus mid-fight retreat gave the best decisions. With the designer choosing every action and Claude resolving, one quest drew ten rulings (corpses, no HP between fights, whole numbers, ability cadence), most from moments Claude playing alone had passed over. (E-0015, E-0016)
 - **Gear as a level cap plus mods.** A kit cap of floor(13 + 1.5 × kit level) costs under 1pp on-level; one level of lag is nearly free, 2 costs 3–5pp, 4 costs 15–26pp; each mod +2pp at 3★, +4pp at 5★, and four mods still leave 5★ at 81–87%. Fight-start mods (dodge charge, opening shield) are the strongest. (E-0014, D-0155)
 
 ## Doesn't work
@@ -81,6 +81,8 @@ Rules:
 - **Price as the lever for a sink's share.** Forge prices from 0.15 to 0.5 P moved gear only between 18% and 23% of spend: the player forges less as it gets dearer, and the gold moves to Prestige. A sink's share follows the reasons to use it. (E-0014)
 - **A costly upgrade that can destroy what it upgrades.** At 1.5 P per use and destroy-on-fail, the hone was used 0.03 times per run: the kits worth honing are the high-star ones with the worst odds. (E-0014)
 
+- **Made-up rolls "near expected values".** Claude's hand rolls skewed starters' stats toward their roles and hid the real spread (a 4★ with HP 18 and STR 7, healers with no heal); the designer caught it at once. Roll with a seeded script (E-0016 `dice.mjs`). (E-0016)
+
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)
@@ -91,5 +93,6 @@ Rules:
 - **Modifiers landing on weak skills waste a jackpot.** A sim 5★ put all its mods on its Lv6 Potion and Lv12 basic Strike; whether mods should favour a merc's signature skills, or the equip-four choice already fixes it, is open. (E-0004)
 - **Do statuses and foe answers matter enough?** The whole merc debuff layer is worth 7-8 quest points, guard/taunt/control about 0, and shown intents about 0 because mercs rarely carry an answer; in Darkest Dungeon stuns and blight decide fights. Persistent-state synergy (auras, guards, healers) is untested. (E-0012)
 - **Foe family as a difficulty dial.** Family alone moves quest odds 20 points: Cult and Undead too easy, Constructs hard (partly a Physical-defense matchup). Planned: an intrinsic per-family factor plus the family shown in the preview so the squad can prep. (E-0012 q2)
-- **Attrition across fights depends on the between-fight heal.** Two extra hallway fights cost −5 quest points at a 15% breather and −16 with none; the breather and the fight count are tuned together in quest design. (E-0012 q2)
+- **Attrition across fights depends on the between-fight heal.** Two extra hallway fights cost −5 quest points at a 15% breather and −16 with none; the breather and the fight count are tuned together in quest design. The breather is now gone (D-0172) and squads of 3 get Short quests only (D-0173); fight count, healing and boss sizes need re-tuning against "none". (E-0012 q2, E-0016)
 - **Does reserve-and-expiry bite?** In the sims the reserve gets used about a third of the time (standouts half) and expires unused a third; a fresh board of 3 usually beats last week's leftover. Untested in play. (E-0013 C, C2)
+- **Status landing at skill Lv 1 is a coin flip.** A status lands on skill-level coins (heads ≥ 1), so a Lv 1 skill lands it about half the time; Takeshi's Bleeding Thrust missed 5 of 5, which feels bad on a skill whose identity is the status. For the buff/debuff pass. (E-0016)
