@@ -19,6 +19,7 @@ The step after E-0015: the designer plays, Claude acts as the prototype (NOW.md)
 Rules: `docs/design/` at a40ea71 (through D-0166). Rolls made up, kept near expected values. Numbers: E-0012 `sim/params.mjs` and `enemies.mjs table`; abilities: E-0007 `baseline.mjs`. The designer picks quest, squad, ranks, merc actions, each merc's ability and target, and the shop. Claude resolves foes and flips. Log: `play-log.md`.
 
 Designer's opening ask (2026-10-24): "start by having a roster of two male melee mercs and one female healer merc" (so the starters are set to that, not rolled freely).
+Then: "guarantee that one of the starting merc is 4 star (in real non v4 game, this will be the player avatar)" → D-0167; Rurik rerolled at 4★.
 
 ## Result
 
