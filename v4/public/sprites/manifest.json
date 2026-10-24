@@ -1,0 +1,112 @@
+{
+  "merc-twohanded": {
+    "file": "merc-twohanded.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-polearm": {
+    "file": "merc-polearm.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-shield": {
+    "file": "merc-shield.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-dualwield": {
+    "file": "merc-dualwield.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-singleweapon": {
+    "file": "merc-singleweapon.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-unarmed": {
+    "file": "merc-unarmed.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-shooting": {
+    "file": "merc-shooting.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-throwing": {
+    "file": "merc-throwing.png",
+    "faces": "right",
+    "wide": false
+  },
+  "merc-mage": {
+    "file": "merc-mage.png",
+    "faces": "right",
+    "wide": false
+  },
+  "foe-fodder": {
+    "file": "foe-fodder.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-skirmisher": {
+    "file": "foe-skirmisher.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-striker": {
+    "file": "foe-striker.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-caster": {
+    "file": "foe-caster.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-horror": {
+    "file": "foe-horror.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-marker": {
+    "file": "foe-marker.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-payoff": {
+    "file": "foe-payoff.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-healer": {
+    "file": "foe-healer.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-summoner": {
+    "file": "foe-summoner.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-bruiser": {
+    "file": "foe-bruiser.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-guard": {
+    "file": "foe-guard.png",
+    "faces": "left",
+    "wide": false
+  },
+  "foe-brute": {
+    "file": "foe-brute.png",
+    "faces": "left",
+    "wide": true
+  },
+  "foe-boss": {
+    "file": "foe-boss.png",
+    "faces": "left",
+    "wide": true
+  }
+}
