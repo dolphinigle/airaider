@@ -185,4 +185,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted | designer | 2026-10-24 |
 | [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | accepted | designer | 2026-10-24 |
 | [D-0178](D-0178-stacks-always-land-with-coin-rolled-potency-and-fixed-count-.md) | "Stacks always land with coin-rolled potency and fixed count; tokens land on a pure % against resistance" | accepted | designer | 2026-10-24 |
+| [D-0179](D-0179-resistances-are-percentages-ailment-cuts-stacks-debuff-and-s.md) | "Resistances are percentages: Ailment cuts stacks, Debuff and Stun cut token chances, Defense cuts direct hits by damage type" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
