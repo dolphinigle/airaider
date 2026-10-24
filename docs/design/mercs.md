@@ -64,7 +64,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Doctor** | healing: single-target heals, Regen, cures, minor area heals; **some** abilities have limited uses (emergency kits, D-0062); Alchemy is the limited-use skill | INT |
 | **Alchemy** | potions, poisons, flasks; limited uses per quest | INT |
 | **Fire Magic** | fire damage, burns (D-0070) | STR + INT |
-| **Frost Magic** | frost damage, slows | DEX + INT |
+| **Frost Magic** | frost damage, Chilled blunts foes (D-0194), slows and stuns by tokens | DEX + INT |
 | **Concentration** | (D-0098) empowers your next action, any ability, weapon or spell: charge the next ability, cut a cooldown, repeat the last, act twice, recover a per-quest use (Claude's draft). Skins: Meditation, Monastic Training, Clear Mind | INT |
 | **Lightning Magic** | lightning damage, chains | INT |
 | **Holy Magic** | healing, blessing, warding off the dead; deals mostly Physical | CHA |
@@ -73,7 +73,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 **Weapon skills are styles (D-0090). At most one per merc:** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting or Throwing (D-0091); the rest combine freely. Weapon flavor (axe, hammer, sword) comes from modifiers and the AI's pick and name. Attributes of the new ones: Claude's draft.
 
-**Damage types (D-0070):** Physical, Fire, Frost, Lightning, Chaos. Poison and bleed are statuses. **One status per damage type** (designer, 2026-10-22): Physical → Bleed, Chaos → Poison, Fire → Burn, Lightning → Shocked, Frost → Chilled. What each does is open.
+**Damage types (D-0070):** Physical, Fire, Frost, Lightning, Chaos. Poison and bleed are statuses. **One status per damage type** (designer, 2026-10-22): Physical → Bleed, Chaos → Poison, Fire → Burn, Lightning → Shocked, Frost → Chilled. What each does: [statuses.md](statuses.md) (Chilled blunts the holder's damage, D-0194).
 
 ### Check skills (11)
 

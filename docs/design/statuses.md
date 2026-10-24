@@ -8,7 +8,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1.
 - **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth. No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
-- **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked, which goes on direct hits taken. Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0191). All clear at fight end.
+- **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (the holder's damaging actions). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
 
 ## Landing (D-0178)
 
@@ -77,11 +77,11 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
-## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0191)
+## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0194)
 
 Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Working: a new application adds its potency and raises the count to at least its own.
 
-Each one triggers every time the holder acts (D-0191), except Shocked. **Regen heals first**, then the damage stacks tick as one sum (D-0192).
+Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked and Chilled, which have their own triggers. **Regen heals first**, then the damage stacks tick as one sum (D-0192).
 
 | stack | type | each trigger |
 |---|---|---|
@@ -89,7 +89,7 @@ Each one triggers every time the holder acts (D-0191), except Shocked. **Regen h
 | ☠ Poison | Chaos | potency damage |
 | 🔥 Burn | Fire | potency damage |
 | ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then Shocked ends; no count; new applications add potency; the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0193) |
-| ❄ Chilled | Frost | −potency speed coins while it lasts |
+| ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
 Open: does a DoT tick on Death's Door count as a hit (an injury)?
