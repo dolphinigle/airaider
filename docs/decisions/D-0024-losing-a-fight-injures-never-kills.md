@@ -1,11 +1,11 @@
 ---
 id: D-0024
 title: Losing a fight injures, never kills
-status: accepted
+status: superseded
 date: 2026-10-21
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0164
 evidence: [E-0003]
 sources: []
 ---

@@ -1,11 +1,11 @@
 ---
 id: D-0161
 title: "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0159, D-0157]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0164# set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0015]
 sources: []
 ---

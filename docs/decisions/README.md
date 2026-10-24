@@ -30,7 +30,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0021](D-0021-core-skills-ai-names-the-exact-skill-and-maps-it-to-one.md) | Core skills; AI names the exact skill and maps it to one | accepted | designer | 2026-10-21 |
 | [D-0022](D-0022-six-stats-per-joins-con-covers-willpower.md) | Six stats: PER joins, CON covers willpower | superseded → D-0044 | designer | 2026-10-21 |
 | [D-0023](D-0023-fights-are-displayed-ai-writes-only-the-start-and-end-lines-.md) | Fights are displayed; AI writes only the start and end lines and the sprites | accepted | designer | 2026-10-21 |
-| [D-0024](D-0024-losing-a-fight-injures-never-kills.md) | Losing a fight injures, never kills | accepted | designer | 2026-10-21 |
+| [D-0024](D-0024-losing-a-fight-injures-never-kills.md) | Losing a fight injures, never kills | superseded → D-0164 | designer | 2026-10-21 |
 | [D-0025](D-0025-battle-skills-are-base-skills-plus-engine-priced-modifiers-n.md) | Battle skills are base skills plus engine-priced modifiers, named by the AI | proposed | designer | 2026-10-21 |
 | [D-0026](D-0026-quests-resolve-through-autobattles-and-pure-coin-flip-skill-.md) | Quests resolve through autobattles and pure coin-flip skill checks | superseded → D-0053 | designer | 2026-10-21 |
 | [D-0027](D-0027-recruits-have-half-star-rarity-that-sets-their-modifier-odds.md) | Recruits have half-star rarity that sets their modifier odds | superseded → D-0067 | designer | 2026-10-21 |
@@ -167,7 +167,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0158](D-0158-working-calls-from-the-paper-playtest-deeds-week-order-check.md) | "Working calls from the paper playtest: deeds, week order, check threshold, ticket nodes, stress sizes, small rules" | superseded → D-0162 | claude | 2026-10-24 |
 | [D-0159](D-0159-the-first-quest-is-a-very-easy-level-0-tutorial-tickets-may-.md) | "The first quest is a very easy Level 0 tutorial; tickets may feel like bills" | superseded → D-0161 | designer | 2026-10-24 |
 | [D-0160](D-0160-working-calls-from-paper-playtest-run-2-ticket-facts-at-ques.md) | "Working calls from paper playtest run 2: ticket facts at quest creation, one flip per hit, no XP on retreat, deed progress from game start" | accepted | claude | 2026-10-24 |
-| [D-0161](D-0161-no-tutorial-in-the-v4-prototype-every-quest-takes-at-least-3.md) | "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start" | accepted | designer | 2026-10-24 |
+| [D-0161](D-0161-no-tutorial-in-the-v4-prototype-every-quest-takes-at-least-3.md) | "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start" | superseded → D-0164 | designer | 2026-10-24 |
 | [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | superseded → D-0163 | claude | 2026-10-24 |
 | [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted | designer | 2026-10-24 |
+| [D-0164](D-0164-death-s-door-gives-an-injury-the-third-injury-kills-retreat-.md) | "Death's Door gives an injury; the third injury kills; retreat is the way to prevent it" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

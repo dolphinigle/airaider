@@ -22,14 +22,15 @@ Squad size sets the menu (3 Short or Medium; 4 Medium or Long); level and stars 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0162). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
 - **Between nodes:** the 15% breather (D-0121). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0157, D-0161).
-- **Every merc starts a quest at full HP;** injuries and stress carry (D-0162). A merc downed in a fight gets up after it at the breather's 15%, injured (D-0162).
+- **Every merc starts a quest at full HP;** injuries and stress carry (D-0162). A merc knocked out in a fight gets up after it at the breather's 15% (D-0163, D-0164).
 
-## Winning, retreating, losing (D-0024, D-0125, D-0126, D-0131)
+## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0164)
 
 - **Win:** the full reward.
-- **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no injuries** beyond mercs already downed, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0162).
-- **Wipe:** 20% of the gold found so far; **every goer is injured**. A merc downed in any fight is injured even if the fight is won.
-- **Losing is painful** (designer; a permadeath mode comes later): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
+- **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no new injuries**, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0162).
+- **Wipe:** 20% of the gold found so far (its mercs already took their Death's Door injuries).
+- **Death's Door** (D-0164, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**; they stay in rank and keep acting (working: 25% less damage) until healed above 0. A hit on Death's Door knocks them out for the fight; they get up after it at 15% HP. **Injuries carry until treated, max 3: the third kills the merc for good.** Retreat and the Infirmary are how a death is prevented; the injury count is always shown.
+- **Losing is painful** (designer): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
 
 **Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
 
