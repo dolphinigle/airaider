@@ -26,7 +26,7 @@ const BACKGROUNDS = { 2: ['Soldier', 'Farmer', 'Hunter', 'Thief', 'Sailor', 'Lab
 const BODY = [['Strong', 3, 'Weak', 1], ['Tough', 3, 'Frail', 1], ['Tall', 2, 'Short', 2], ['Fat', 2, 'Skinny', 2]];
 
 // the AI's pick stand-in: a healer's heal first, then a 0-cd attack usable from more ranks, then the deal's first
-const fit = (dealt, healer) => (healer ? (dealt.find(a => /heal/.test(a.power) && !/self/.test(a.target)) ?? dealt.find(a => /Regen/.test(a.effect))) : null) ?? [...dealt].sort((a, b) => (/^0 cd/.test(b.cost) && /%/.test(b.power)) - (/^0 cd/.test(a.cost) && /%/.test(a.power)) || span(b.from) - span(a.from))[0];
+const fit = (dealt, healer) => (healer ? (dealt.find(a => /heal/.test(a.power) && !/self/.test(a.target) && !/use/.test(a.cost)) ?? dealt.find(a => /heal/.test(a.power) && !/self/.test(a.target)) ?? dealt.find(a => /Regen/.test(a.effect))) : null) ?? [...dealt].sort((a, b) => (/^0 cd/.test(b.cost) && /%/.test(b.power)) - (/^0 cd/.test(a.cost) && /%/.test(a.power)) || span(b.from) - span(a.from))[0];
 function span(f) { const [x, y = x] = f.split("–").map(Number); return y - x; }
 export function abilities(r, name, star, n = 1, healer = false) {
   const pool = [...B[name].abilities], out = [];
