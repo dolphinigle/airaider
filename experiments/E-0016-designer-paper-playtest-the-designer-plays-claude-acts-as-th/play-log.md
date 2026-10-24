@@ -63,3 +63,4 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Reserve was asked twice, never picked: Wolfden Hollow and Chapel of Ash expire.
 - Designer: "after first quest you should get a (part of tutorial?) recruit ticket." → **D-0176**. Pulled (`dice.mjs recruit 442069077`, new command): Zuri, human (southern) ♀ 1★ Doctor · STR 11 DEX 9 INT 11 CHA 10 CON 9 LUK 8 · talents INT, LUK · HP 27 · Single Weapon 1★ (Slash: 90%, ranks 1–3 → foe 1–2) · Doctor 1★ (Bandage Ally, Claude-as-AI over the dealt Cure Debuffs and Cure Damage Statuses) · Streetwise, Thievery · 🍂 Frail, 👑 Proud.
 - Found: the hire price uses the roster's median level, so hiring before pressing level ups is cheaper (25 at median Lv 1 vs 32 at Lv 2). A small exploit; the balance pass could price by the level after pending level ups.
+- Designer: "this ticket should be a generic ticket": no quest line, like the Merchant's; Zuri keeps her rolls, the bridge line is dropped.
