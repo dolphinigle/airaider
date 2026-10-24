@@ -137,7 +137,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0128](D-0128-base-building-for-v4-restated-the-mine-produces-on-its-own.md) | "Base building for v4, restated: the Mine produces on its own" | superseded → D-0129 | claude | 2026-10-24 |
 | [D-0129](D-0129-base-building-for-v4-restated-four-week-actions-level-ups-ta.md) | "Base building for v4, restated: four week actions; level-ups take no week" | accepted | claude | 2026-10-24 |
 | [D-0130](D-0130-company-prestige-a-gold-tier-ladder-with-deeds-gating-buildi.md) | "Company Prestige: a gold tier ladder with deeds, gating building levels and better quests" | superseded → D-0134 | designer | 2026-10-24 |
-| [D-0131](D-0131-quest-structure-for-v4-star-ladder-lengths-check-nodes-retre.md) | "Quest structure for v4: star ladder, lengths, check nodes, retreat and wipe pay, injuries, value-split rewards" | accepted | claude | 2026-10-24 |
+| [D-0131](D-0131-quest-structure-for-v4-star-ladder-lengths-check-nodes-retre.md) | "Quest structure for v4: star ladder, lengths, check nodes, retreat and wipe pay, injuries, value-split rewards" | superseded → D-0157 | claude | 2026-10-24 |
 | [D-0132](D-0132-quest-writing-pipeline-engine-picks-ai-writes-quest-wide-key.md) | "Quest writing pipeline: engine picks, AI writes, quest-wide keywords, dealt goal kinds, place-weighted skills" | accepted | claude | 2026-10-24 |
 | [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted | claude | 2026-10-24 |
 | [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted | designer | 2026-10-24 |
@@ -163,4 +163,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0154](D-0154-no-crafting-bench-restated-no-drawback-free-narrow-reroll-re.md) | "No crafting bench restated: no drawback-free narrow reroll; rerolls are endgame drops" | accepted | designer | 2026-10-24 |
 | [D-0155](D-0155-gear-prices-kit-coin-cap-forge-price-hone-drop-rate.md) | "Gear prices: kit coin cap, forge price, hone drop rate" | accepted | claude | 2026-10-24 |
 | [D-0156](D-0156-currency-rulings-star-up-resets-level-no-currency-shop-but-r.md) | "Currency rulings: star-up resets level, no currency shop but rare hones, hone is a keep-your-favorite tool, 5-star tickets stay incredibly rare" | accepted | designer | 2026-10-24 |
+| [D-0157](D-0157-paper-playtest-rulings-no-fallback-attack-mid-fight-retreat-.md) | "Paper playtest rulings: no fallback attack, mid-fight retreat, squads fill ranks from the front, melee starters, squad-size ramp, tickets for future loot" | accepted | designer | 2026-10-24 |
+| [D-0158](D-0158-working-calls-from-the-paper-playtest-deeds-week-order-check.md) | "Working calls from the paper playtest: deeds, week order, check threshold, ticket nodes, stress sizes, small rules" | accepted | claude | 2026-10-24 |
 <!-- index:end -->

@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Does the design as written run a full loop (board → squad → quest line → fights and checks → loot → recover → shop → Prestige), and where does it break?
 verdict:
-decisions: []
+decisions: [D-0157, D-0158]
 commit: 8b5e1a4
 ---
 
@@ -51,4 +51,8 @@ Run 1, weeks 1–3, 3 quests (two Short, one Medium), 4 mercs (one hired). The l
 
 ## Verdict
 
-(Open: run 2 after the designer rules GAP-1/2/3/9.)
+Run 1: the loop runs; gaps ruled the same day.
+- **Designer (D-0157):** no fallback attack (a stuck fight is lost, DD style); mid-fight retreat at any merc's turn; squads fill ranks from the front with no gaps (empty ranks would gut push and pull); starters are melee; the first quest takes 2 mercs, every later one at least 3, 4 from Tier III; relics and captives would likely use tickets. D-0131 superseded for squad sizes.
+- **Claude (D-0158):** deeds plus the working calls above.
+
+(Open: run 2 with these rules.)

@@ -93,7 +93,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - room fights: 4 ranks filled at the full budget;
   - 2 bodies only with a size-2 unit;
   - the body count is picked first, then the budget is matched to it;
-  - squads of 2 get ×1.25 of the Lanchester budget; a squad of 1 faces 1 foe.
+  - squads of 2 get ×1.25 of the Lanchester budget (D-0157: only the first quest).
 - **A quest's fights:**
   - several hallway fights and one room fight, then the boss;
   - at most one shown, skippable elite room;
