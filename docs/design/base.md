@@ -24,7 +24,7 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 
 ## Company Prestige (D-0134)
 
-The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0158): II win 2 quests · III win 2 quests with 3 mercs (unlocks squads of 4, D-0157) · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
+The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0158; progress counts from the game's start, D-0160): II win 2 quests · III win 2 quests with 3 mercs (unlocks squads of 4, D-0157) · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
 
 Slots limit recovery: the Infirmary and the Tavern take only so many mercs a week, Darkest Dungeon style.
 

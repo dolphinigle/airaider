@@ -166,4 +166,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0157](D-0157-paper-playtest-rulings-no-fallback-attack-mid-fight-retreat-.md) | "Paper playtest rulings: no fallback attack, mid-fight retreat, squads fill ranks from the front, melee starters, squad-size ramp, tickets for future loot" | accepted | designer | 2026-10-24 |
 | [D-0158](D-0158-working-calls-from-the-paper-playtest-deeds-week-order-check.md) | "Working calls from the paper playtest: deeds, week order, check threshold, ticket nodes, stress sizes, small rules" | accepted | claude | 2026-10-24 |
 | [D-0159](D-0159-the-first-quest-is-a-very-easy-level-0-tutorial-tickets-may-.md) | "The first quest is a very easy Level 0 tutorial; tickets may feel like bills" | accepted | designer | 2026-10-24 |
+| [D-0160](D-0160-working-calls-from-paper-playtest-run-2-ticket-facts-at-ques.md) | "Working calls from paper playtest run 2: ticket facts at quest creation, one flip per hit, no XP on retreat, deed progress from game start" | accepted | claude | 2026-10-24 |
 <!-- index:end -->

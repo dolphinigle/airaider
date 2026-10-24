@@ -28,7 +28,7 @@ Squad size sets the menu (2 Short; 3 Short or Medium; 4 Medium or Long); level a
 ## Winning, retreating, losing (D-0024, D-0125, D-0126, D-0131)
 
 - **Win:** the full reward.
-- **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no injuries** beyond mercs already downed. Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0158).
+- **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no injuries** beyond mercs already downed, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0158).
 - **Wipe:** 20% of the gold found so far; **every goer is injured**. A merc downed in any fight is injured even if the fight is won.
 - **Losing is painful** (designer; a permadeath mode comes later): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
 
@@ -46,7 +46,7 @@ Squad size sets the menu (2 Short; 3 Short or Medium; 4 Medium or Long); level a
 - **Voice: arcade callouts**, E-0001 run 1 ("Suddenly a bear appears!"). Card hook = the situation + a short order with "!". Node lines: one line per moment, "!" only when something jumps out. Results: a plain sentence of what the merc did. The engine prints every tag and number.
 - **v4 images are emoji:** fixed engine icons per node type, skill, family and effect; the AI picks one scene emoji per line and writes a stored image line for later.
 - **The engine picks, the AI writes:** the engine deals level, stars, length, family, place, two quest-wide keyword atoms, a goal kind (clear, rescue, retrieve, hunt, destroy, stop), the node line and the rewards; the card call writes title, hook, emoji, image line; at departure the packs are built and named (D-0120); the run call writes the start, node, pass/fail, win/lose lines and one line per ticket.
-- Fights are written as family and count ("3 Undead"); the fight screen shows exactly who. A ticket line says where and how the squad got it; the recruit or material is built from that line at the pull.
+- Fights are written as family and count ("3 Undead"); the fight screen shows exactly who. A ticket line says where and how the squad got it; the recruit or material is built from that line at the pull. The ticket's core facts (recruit: race, gender, background, weapon skill; material: level, star, trait count) are rolled when the quest is made, so the line can't contradict them (D-0160).
 - Model: GPT-6 Luna (D-0124).
 
 Sample (designer-approved):

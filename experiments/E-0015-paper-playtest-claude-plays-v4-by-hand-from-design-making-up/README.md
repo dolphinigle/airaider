@@ -2,11 +2,11 @@
 id: E-0015
 title: "Paper playtest: Claude plays v4 by hand from design/, making up the rolls"
 date: 2026-10-24
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Does the design as written run a full loop (board → squad → quest line → fights and checks → loot → recover → shop → Prestige), and where does it break?
-verdict:
-decisions: [D-0157, D-0158]
+verdict: the design runs a full loop on paper; four design gaps ruled (D-0157, D-0159), the rest Claude's calls (D-0158, D-0160); ready for a designer-played paper session
+decisions: [D-0157, D-0158, D-0159, D-0160]
 commit: 8b5e1a4
 ---
 
@@ -55,4 +55,6 @@ Run 1: the loop runs; gaps ruled the same day.
 - **Designer (D-0157):** no fallback attack (a stuck fight is lost, DD style); mid-fight retreat at any merc's turn; squads fill ranks from the front with no gaps (empty ranks would gut push and pull); starters are melee; the first quest takes 2 mercs, every later one at least 3, 4 from Tier III; relics and captives would likely use tickets. D-0131 superseded for squad sizes.
 - **Claude (D-0158):** deeds plus the working calls above.
 
-(Open: run 2 with these rules.)
+**Run 2** (`play-log-run2.md`, weeks 1–4, rules through D-0159): the tutorial teaches fight → check → ticket → hire → Training Hall; squads of 3 with front-filled ranks end run 1's dead turns; mid-fight retreat with a ticket pinned to the room gave the best decision of both runs; injuries forced the Darkest Dungeon roster squeeze by week 4 (hire more or skip a week); gold tight but workable; stress moves (38–58 by week 3). New Claude calls (D-0160): ticket facts rolled when the quest is made, one flip per hit, no merc XP on retreat, deeds count from the game's start.
+
+Ready for the designer to play with Claude as the prototype.
