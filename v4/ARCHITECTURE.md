@@ -28,10 +28,13 @@ v4/
     campaign/           the quest loop: board.ts (board, values, tickets, deeds), run.ts (quest runner), career.ts (XP, level ups, checks), index.ts (week flow, choices, commands)
     base/               the base (step 3): economy.ts (prices, buildings, slots, Prestige), gear.ts (materials, kits, forge, hone),
                         recruit.ts (pulls, hire / buy, waiting), index.ts (week actions, shop screens, Merchant, Mine, currencies, commands)
-    text/               every fallback line (cards, nodes, checks, ends, tickets, recruits, kits, materials); step 4 swaps in AI text here
+    text/               every fallback line (cards, nodes, checks, ends, tickets, recruits, kits, materials); text/ai.ts: AI text requests and the aiText command
+  src/ai/               (step 4) the AI orchestrator, shared by both UIs: index.ts (aiCommand, settle, promptFor, aiLog), prompts/ (one file per call),
+                        openai.ts (the request), node.ts (key, direct transport, file log: Node only), proxy.ts + browser.ts (the GUI's transport and hook)
   src/cli/              text UI (Node)
   src/web/              GUI (React + Vite)
-  server/               (step 4) local AI proxy holding the OpenAI key
+  server/               (step 4) local AI proxy holding the OpenAI key (port 3211)
+  scripts/gui.mjs       npm run gui: the proxy and Vite together
   public/sprites/       placeholder fight sprites (D-0199) + manifest
   test/                 vitest, engine only
   saves/                gitignored
@@ -68,6 +71,10 @@ npm run -s cli -- do a3 a1 pass              # several in a row
 npm run -s cli -- auto [n] [--stop false]    # let a simple policy pick n choices (src/cli/policy.ts, uses only choices()); stops at a fight's end
 npm run -s cli -- auto --weeks 15 [--quiet false] # campaign: the policy plays whole weeks (fights read only choices(); campaign screens read the shown state)
 npm run -s cli -- play                       # interactive loop for a human
+npm run -s cli -- <any command> --ai [--recruit-skills ai|engine]  # step 4: AI text after each step (key from ../.env)
+npm run -s cli -- ailog [--n 20] [--full] [--kind run]   # the AI call log: tokens, cost, refused fields; --full prints prompts and answers
+npm run -s cli -- recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]  # pull n recruits on fixed seeds (the switch comparison)
+npm run -s cli -- prompts [--seed 7]           # render one prompt of each AI call kind to test/prompts/*.txt
 ```
 
 - The save is the GameState JSON (`saves/cli.json` by default; `--save` to change).
@@ -83,13 +90,45 @@ npm run -s cli -- play                       # interactive loop for a human
 - **Animation from events:** the attacker lunges, the target flashes and shakes, damage and heal numbers float up (crits bigger), coin flips show as a coin row, statuses pop in and out, deaths fade to a corpse, moves slide. Events play one after another, with a speed toggle and skip.
 - Readability over atmosphere: no rotated text, contrast per surface (designer's UI rules).
 
+## AI text (`src/ai/`, step 4, D-0208)
+
+The engine stays pure: it never calls a model. When it makes something that wants AI text it records a **request** in `Campaign.ai` (`AiRequest` in types.ts, made in `engine/text/ai.ts`) with the inputs it dealt, and uses its fallback text meanwhile:
+
+| kind | made at | inputs dealt | the model writes / picks |
+|---|---|---|---|
+| `quest` | each new board quest | family, place, goal, two keyword atoms | title, hook, scene emoji, stored image line |
+| `run` | departure, after the packs are built | title, hook, nodes (fights as "3 Undead", checks by skill), tickets (core facts in words), foe designs with an equal-price flavor menu per ability slot | start, a line per node (+ pass / fail with `{m}` for checks), win, retreat, wipe, a line per ticket; per foe design a name and one menu pick per slot |
+| `recruit` | a pull (and the starters, `fixed`) | race, people, gender, background, traits, the ticket line, the skill deals, the engine's picks, a keepsake word and a name initial | name, clipped description, image line, skill skins; with the `ai` switch also the skills (D-0114) |
+| `material` | a material pull | the trait count and a deal of count + 2 traits, the ticket line | the traits (exactly count, from the deal) and the name |
+| `kit` | a forge | material, traits, the mods in words, who wears it | name and a flavor line |
+
+The orchestrator answers with `{ t: 'aiText', id, out }` (out = the model's JSON, or `null` to keep the fallback). `step` takes it outside `choices()` and checks `out` field by field against the request: lines are short, hold no digit and no markup; menu picks must be on the menu; skill picks must pass D-0114; a bad field keeps its fallback, the rest lands. Applying AI text never draws from the game's rng (a recruit's AI skill picks rebuild it from the rng state saved at its pull), so the rng stream is the same with AI on or off; only the AI's own picks (recruit skills with the `ai` switch, foe flavor menu picks) change play, by design. Offline, a seed plays out exactly as without AI. Requests whose artifact is gone (an expired quest, an ended run, a recruit who left) are pruned after every command.
+
+**The API for a UI** (`src/ai/index.ts`; tiny on purpose):
+
+```ts
+aiRequests(state)                 // engine: what waits for AI text
+await aiCommand(req, opts)        // one call (one per artifact); never throws → { t: 'aiText', id, out | null }
+step(state, cmd)                  // apply it to the state as it is now (it may have moved on; the engine finds the request by id)
+await settle(state, opts)         // or: answer every waiting request (the CLI does this after each step with --ai)
+// opts: { transport, recruitSkills?: 'ai' | 'engine', onCall?: log sink, model? }
+```
+
+- **Transports:** Node (`node.ts` `openaiTransport(loadKey())`) calls OpenAI directly; the browser (`proxy.ts`) posts to `/ai/chat`, which Vite proxies to `server/main.ts` on port 3211, which holds the key. No key or offline: every call falls back, the game runs on fallback text.
+- **GUI hook:** `createGuiAi(apply)` (`browser.ts`): `ai.feed(state)` after each state change starts a call per waiting request; `ai.enabled` / `ai.setEnabled` is the toggle (on by default when `/ai/ping` answers). App.tsx holds the one hook, the switch (start screen + a compact ✍ in the campaign top bar) and the `AiWaiting` context; `src/web/text-ai.tsx` marks text whose request still waits (`<AiText id>`), and a pull reveal holds until its recruit's AI text lands (at most 9 s).
+- **Model:** `gpt-6-luna`, reasoning effort low (D-0124), Chat Completions with strict JSON-schema structured outputs (the schema's enums hold the model to every menu). P.ai holds model, effort, price, the recruit-skill switch default and the parallel calls.
+- **Prompts** (`src/ai/prompts/`): one file per kind (`quest`, `run`, `recruit`, `material`, `kit`) plus `common.ts` (the shared system line). Rules: one call per artifact, short, positive, voice from samples marked as from another quest, each field says where the game shows it, fields ordered by dependency (run: foe picks → foe names → lines; recruit: skills → skins → name, description, image), the model never sees a number. Variety comes from engine-dealt single-word atoms derived from ids and saved state (never the game's rng). `npm run -s cli -- prompts [--seed 7]` renders one of each to `test/prompts/*.txt`.
+- **Engine-side cleanup** of answers: digits and markup, a line's own leading emoji where the engine prints its icon, non-Latin names and names handed back unchanged are refused or stripped; AI foe names and picks live on the run and are reapplied when a failed check rebuilds the next pack.
+- **Tests** never call a model: test/ai.test.ts renders prompts (`promptFor`) and sends hand-written `aiText` answers to `step`.
+- **Log:** every call goes to `aiLog` (memory) and `saves/ai-calls.jsonl` (gitignored): kind, tokens, ms, cost, ok / partial / fallback with the refused fields, the full rendered prompt and the raw answer. `npm run -s cli -- ailog [--full]` reads it.
+
 ## Sprites (`public/sprites/`)
 
 Generated once (D-0199) with `gpt-image-1.5`, transparent PNGs. `manifest.json` maps keys to files: mercs by weapon style (`merc-twohanded`, `merc-polearm`, `merc-shield`, `merc-dualwield`, `merc-singleweapon`, `merc-unarmed`, `merc-shooting`, `merc-throwing`, `merc-mage` for a magic-first merc), foes by role (`foe-fodder`, `foe-skirmisher`, `foe-striker`, `foe-caster`, `foe-horror`, `foe-marker`, `foe-payoff`, `foe-healer`, `foe-summoner`, `foe-bruiser`, `foe-guard`, `foe-brute`), `foe-boss`. Mercs face right, foes left. The GUI tints a foe by its family. Which sprite a unit uses is a UI concern (a lookup from the unit's style/role); the engine only exposes style and role.
 
 ## Scripts
 
-`npm run cli` · `npm run gui` (Vite dev server, port 5174) · `npm test` (vitest) · `npm run typecheck` · `npm run build`.
+`npm run cli` · `npm run gui` (the AI proxy on 3211 + the Vite dev server on 5174) · `npm run vite` (Vite alone) · `npm run ai-proxy` · `npm test` (vitest) · `npm run typecheck` · `npm run build`.
 
 ## Build steps
 

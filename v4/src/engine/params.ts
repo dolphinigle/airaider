@@ -155,6 +155,14 @@ export const P = {
     shaken: 10,               // +10 stress at each fight start
     deepGashShare: 0.05,      // working: Deep Gash's fight-start Bleed potency = 5% of max HP, count dotCount
   },
+  // --- step 4: AI text (design/ai.md). The engine itself never calls a model; these are the orchestrator's defaults (src/ai).
+  ai: {
+    model: 'gpt-6-luna',      // D-0124: every text call, reasoning effort low
+    effort: 'low',            // D-0124: GPT-6 has no 'minimal'
+    price: [0.1, 0.5],        // D-0124: USD per million input / output tokens (the call log's cost)
+    recruitSkills: 'ai' as 'ai' | 'engine', // v4-scope owed item 1: the AI picks a recruit's skills from the deals (D-0114) or the engine does
+    parallel: 4,              // working: calls in flight at once
+  },
   // --- campaign: the board, quests, rewards, the week (design/quests.md, design/base.md; numbers from E-0013 C2 unless noted)
   camp: {
     startGold: 100,           // base.md Start (D-0133)

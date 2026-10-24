@@ -1,10 +1,12 @@
 // GUI shell: start screen ⇄ campaign screens ⇄ fight screen; the game state lives here and is saved to localStorage after every step.
-import { useEffect, useRef, useState } from 'react';
-import { FAMILIES, FIGHT_KINDS, roman, start, step, TITLES } from '../engine/index';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { aiRequests, FAMILIES, FIGHT_KINDS, roman, start, step, TITLES } from '../engine/index';
 import type { Command, FightKind, GameEvent, GameState, NewGameOpts } from '../engine/types';
 import { Fight, type Batch, type Speed } from './Fight';
 import { Campaign, FightAfter, endedFight, type CampBatch } from './Campaign';
 import { TownBackdrop } from './Town';
+import { createGuiAi, type GuiAi } from '../ai/browser';
+import { AiSwitch, AiWaiting } from './text-ai';
 
 const SAVE = 'airaider.v4.save';          // skirmish
 const CSAVE = 'airaider.v4.campaign';     // campaign
@@ -25,6 +27,12 @@ export function App() {
   const batchId = useRef(1);
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { if (game) store(game.mode === 'campaign' ? CSAVE : SAVE, game); }, [game]);
+  // step 4: AI text (src/ai/browser.ts): each waiting request goes to the local proxy; the answer is applied to the state as it is then
+  const [, setAiTick] = useState(0);
+  const ai = useMemo(() => createGuiAi(cmd => setGame(g => (g ? step(g, cmd).state : g)), { onChange: () => setAiTick(x => x + 1) }), []);
+  useEffect(() => { if (game?.mode === 'campaign') ai.feed(game); }, [game, ai]);
+  const waiting = useMemo(() => new Set(ai.enabled && game?.mode === 'campaign' ? aiRequests(game).map(r => r.id) : []), [game, ai.enabled]);
+  const aiSwitch = <AiSwitch compact available={ai.available} enabled={ai.enabled} busy={waiting.size} onToggle={() => ai.setEnabled(!ai.enabled)} />;
 
   const begin = (opts: NewGameOpts): void => {
     const r = start(opts);
@@ -58,7 +66,10 @@ export function App() {
     logOpen: prefs.logOpen, setLogOpen: (b: boolean) => setPrefs(p => ({ ...p, logOpen: b })), onCommand: command, onMenu: toMenu,
   };
 
-  if (!game) return <Start prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} />;
+  return <AiWaiting.Provider value={waiting}>{screen()}</AiWaiting.Provider>;
+
+  function screen() {
+  if (!game) return <Start prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
   if (game.mode === 'campaign') {
     const shown = ghost ?? (game.fight ? game : null);
     if (shown) {
@@ -70,13 +81,14 @@ export function App() {
           renderAfter={ghost ? () => <FightAfter ghost={ghost} game={game} onDone={() => setGhost(null)} /> : undefined} />
       );
     }
-    return <Campaign game={game} batch={batch} speed={prefs.speed} setSpeed={fightProps.setSpeed} onCommand={command} onCommands={commands} onMenu={toMenu} />;
+    return <Campaign game={game} batch={batch} speed={prefs.speed} setSpeed={fightProps.setSpeed} onCommand={command} onCommands={commands} onMenu={toMenu} aiSwitch={aiSwitch} />;
   }
-  if (!game.fight) return <Start prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} />;
+  if (!game.fight) return <Start prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
   return <Fight key={run} game={game} {...fightProps} />;
+  }
 }
 
-function Start({ prefs, setPrefs, onBegin, onResume }: { prefs: Prefs; setPrefs: (f: (p: Prefs) => Prefs) => void; onBegin: (o: NewGameOpts) => void; onResume: (g: GameState) => void }) {
+function Start({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: (f: (p: Prefs) => Prefs) => void; onBegin: (o: NewGameOpts) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const o = prefs.opts;
   const set = (patch: Partial<Prefs['opts']>): void => setPrefs(p => ({ ...p, opts: { ...p.opts, ...patch } }));
   const saved = load<GameState>(SAVE);
@@ -123,6 +135,7 @@ function Start({ prefs, setPrefs, onBegin, onResume }: { prefs: Prefs; setPrefs:
             <button className="btn-small" title="Random seed" onClick={() => setPrefs(p => ({ ...p, campSeed: Math.floor(Math.random() * 1e6) }))}>🎲</button>
             <button className={cc ? 'btn-alt' : 'btn-main'} onClick={() => onBegin({ seed: prefs.campSeed, mode: 'campaign' })}>New campaign</button>
           </div>
+          <AiSwitch available={ai.available} enabled={ai.enabled} onToggle={() => ai.setEnabled(!ai.enabled)} />
         </section>
 
         <section className={`start-skirm ${prefs.skirmishOpen ? 'open' : ''}`}>

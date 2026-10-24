@@ -10,6 +10,7 @@ import { unitHooks } from './data/hooks';
 import { order } from './fight/core';
 import type { Choice, Command, FightKind, GameEvent, GameState, NewGameOpts, Skirmish, StepResult, Unit } from './types';
 import { campaignChoices, campaignStep, newCampaign } from './campaign';
+import { applyAiText, pruneAi } from './text/ai';
 
 export * from './types';
 export { P } from './params';
@@ -18,10 +19,12 @@ export { checkCoins, checkHeads, checkNeed, beneath, levelUpPicks, levelsReady, 
 export { deedMet, deedText, roman, squadSize, TITLES } from './campaign/board';
 export { kitCoinCap } from './fight/damage';
 export { skillLabel } from './text';
+// step 4: AI text requests (src/ai reads them, answers with { t: 'aiText' })
+export { aiRequests, auditAi, flavorMenu, skinned, validPicks } from './text/ai';
 // step 3 view helpers (the base): prices, building info, Prestige, week actions, kits
 export {
   BUILDINGS, BUILDING_EMOJI, BUILDING_ID, actionOf, beds, bedsInfo, buildingText, busy, calmPrice, companyLevel, forgePrice, gearMax, hirePrice,
-  honeChance, honePrice, itemPrice, kitModsText, lvl, maxLevel, medianLevel, mineInfo, mineRate, mineStar, pendingPrice, acceptBlock, prestigeInfo, prestigePrice,
+  forgePreview, honeChance, honePrice, itemPrice, kitModsText, lvl, maxLevel, medianLevel, mineInfo, mineRate, mineStar, pendingPrice, acceptBlock, prestigeInfo, prestigePrice,
   shortHanded, slots, stockSize, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, type PrestigeInfo,
 } from './base';
 export { KIT_MODS, MATERIAL_TRAITS, TRAIT_EMOJI, kitModText } from './data/kitmods';
@@ -56,9 +59,14 @@ export function start(opts: NewGameOpts): StepResult {
 }
 
 export function step(input: GameState, cmd: Command): StepResult {
+  if (cmd.t === 'aiText') { // step 4: AI text is no player choice; it is checked against its request, never refused with an error
+    const state = clone(input), events: GameEvent[] = [];
+    applyAiText(state, cmd.id, cmd.out, events);
+    return { state, events };
+  }
   if (!choices(input).some(c => sameCmd(c.cmd, cmd))) return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   const state = clone(input), events: GameEvent[] = [];
-  if (state.mode === 'campaign') campaignStep(state, cmd, events);
+  if (state.mode === 'campaign') { campaignStep(state, cmd, events); pruneAi(state); }
   else if (cmd.t === 'newFight') {
     const sk = state.skirmish!;
     if (cmd.fresh) {

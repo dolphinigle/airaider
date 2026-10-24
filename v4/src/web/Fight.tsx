@@ -1,10 +1,10 @@
 // The fight screen (ARCHITECTURE.md "GUI"): renders state, choices() and their previews; animates events. No rules here.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { choices } from '../engine/index';
+import { choices, skillLabel } from '../engine/index';
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
 import { describe } from '../cli/screen';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
-import { DMG_COLOR, FAMILY_COLOR, FAMILY_TINT, STATUS_NAME, abilityIcon, isBad, skillIcon, loadManifest, pct, spriteUrl, statusEmoji, type Manifest } from './look';
+import { DMG_COLOR, FAMILY_COLOR, STATUS_NAME, abilityIcon, injuryIcon, isBad, skillIcon, loadManifest, pct, poseScale, poseUrl, spriteTint, spriteUrl, statusEmoji, type Manifest, type Pose } from './look';
 
 export interface Batch { id: number; events: GameEvent[]; before: GameState | null }
 export type Speed = 1 | 2 | 0;
@@ -52,6 +52,8 @@ export function Fight(props: {
   const [focus, setFocus] = useState<string[]>([]); // units targeted by the action now playing
   const bodies = useRef<Record<string, HTMLDivElement | null>>({});
   const lunge = useRef<{ unit: string; dx: number } | null>(null);
+  const [poses, setPoses] = useState<Record<string, Pose>>({}); // D-0210: attacking pose during the lunge, damaged pose during the shake
+  const poseTok = useRef<Record<string, number>>({});
   const speedRef = useRef(speed);
   speedRef.current = speed;
 
@@ -75,6 +77,7 @@ export function Fight(props: {
   };
   const finish = (): void => {
     pushLog(queue.current);
+    poseTok.current = {}; setPoses({});
     queue.current = [];
     setDisp(fromFight(f));
     setPlaying(false);
@@ -102,12 +105,24 @@ export function Fight(props: {
   const anim = (id: string, frames: Keyframe[], ms: number): void => {
     bodies.current[id]?.animate(frames, { duration: ms / Math.max(1, speedRef.current), easing: 'ease-out' });
   };
+  /** hold a pose for ms, then back to the base pose (a later pose on the same unit wins) */
+  const pose = (unit: string, p: Pose, ms: number): void => {
+    const tok = (poseTok.current[unit] = uid++);
+    setPoses(s => ({ ...s, [unit]: p }));
+    setTimeout(() => {
+      if (poseTok.current[unit] !== tok) return;
+      delete poseTok.current[unit];
+      setPoses(s => { const n = { ...s }; delete n[unit]; return n; });
+    }, ms / Math.max(1, speedRef.current));
+  };
 
   function fx(e: GameEvent): void {
     if (lunge.current && ['flip', 'damage', 'miss', 'heal', 'shield', 'status', 'move', 'swap'].includes(e.t)) { // the attacker lunges as the action lands
       const { unit, dx } = lunge.current;
       lunge.current = null;
-      anim(unit, [{ transform: 'translateX(0) scale(1)' }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.18 }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.8 }, { transform: 'translateX(0) scale(1)' }], e.t === 'flip' ? 1400 : 900);
+      const ms = e.t === 'flip' ? 1400 : 900;
+      anim(unit, [{ transform: 'translateX(0) scale(1)' }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.18 }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.8 }, { transform: 'translateX(0) scale(1)' }], ms);
+      pose(unit, 'attack', ms * 0.85);
     }
     switch (e.t) {
       case 'round': setBig({ id: uid++, text: `Round ${e.round}`, cls: 'round' }); break;
@@ -129,6 +144,7 @@ export function Fight(props: {
         float(e.unit, `${e.crit ? 'CRIT ' : ''}−${e.amount}`, e.crit ? 'dmg crit' : e.dot ? 'dmg dot' : 'dmg', e.crit ? undefined : { color: col });
         if (e.absorbed) float(e.unit, `🛡 −${e.absorbed}`, 'shieldf small');
         anim(e.unit, [{ transform: 'translateX(0)', filter: 'brightness(1)' }, { transform: 'translateX(-10px)', filter: 'brightness(2.6) drop-shadow(0 0 18px #ff2a2a)', offset: 0.15 }, { transform: 'translateX(9px)', offset: 0.35 }, { transform: 'translateX(-6px)', offset: 0.55 }, { transform: 'translateX(3px)', offset: 0.75 }, { transform: 'translateX(0)', filter: 'brightness(1)' }], e.crit ? 650 : 480);
+        if (e.amount > 0 || e.absorbed) pose(e.unit, 'hurt', e.crit ? 800 : 620);
         break;
       }
       case 'heal': if (e.amount > 0) { float(e.unit, `+${e.amount}`, 'heal'); anim(e.unit, [{ filter: 'brightness(1)' }, { filter: 'brightness(1.6) drop-shadow(0 0 16px #5dff8a)' }, { filter: 'brightness(1)' }], 600); } break;
@@ -142,7 +158,7 @@ export function Fight(props: {
       }
       case 'tick': {
         float(e.unit, `${statusEmoji(e.status)} ${e.status === 'regen' ? '+' : '−'}${e.amount}`, e.status === 'regen' ? 'heal' : 'dmg dot');
-        if (e.status !== 'regen') anim(e.unit, [{ filter: 'brightness(1)' }, { filter: 'brightness(0.6) sepia(1) hue-rotate(-30deg) saturate(4)' }, { filter: 'brightness(1)' }], 500);
+        if (e.status !== 'regen') { anim(e.unit, [{ filter: 'brightness(1)' }, { filter: 'brightness(0.6) sepia(1) hue-rotate(-30deg) saturate(4)' }, { filter: 'brightness(1)' }], 500); pose(e.unit, 'hurt', 520); }
         break;
       }
       case 'lostTurn': float(e.unit, e.why === 'stun' ? '💫 Stunned' : '❄ Frozen', 'status bad'); break;
@@ -169,6 +185,7 @@ export function Fight(props: {
   const [hoverUnit, setHoverUnit] = useState<string | null>(null);
   const [picker, setPicker] = useState<{ unit: string; list: Choice[] } | null>(null);
   const [confirmRetreat, setConfirmRetreat] = useState(false);
+  const [peek, setPeek] = useState(false); // a finished fight: hide the after screen to look at the field as it ended
 
   const usableIds = useMemo(() => new Set(cs.flatMap(c => (c.cmd.t === 'ability' ? [c.cmd.ability] : []))), [cs]);
   useEffect(() => { // a new merc turn: arm its first usable ability (DD style)
@@ -236,7 +253,7 @@ export function Fight(props: {
           if (!d) return null;
           const span = spans[u.side][u.id]!;
           return (
-            <UnitView key={u.id} u={u} d={d} f={f} m={m} span={span}
+            <UnitView key={u.id} u={u} d={d} f={f} m={m} span={span} pose={d.corpse || d.dead ? 'idle' : poses[u.id] ?? 'idle'}
               acting={disp.acting === u.id && !ended}
               lit={idle && lit.has(u.id)} splash={idle && splash.has(u.id)} focus={focus.includes(u.id)}
               threat={threatened.has(u.id)} hovered={hoverUnit === u.id} showIntents={idle && !ended}
@@ -286,14 +303,21 @@ export function Fight(props: {
               </div>
             </>
           ) : (
-            <div className="waiting">{ended && idle ? 'The fight is over.' : curActing ? `${curActing.name} acts…` : 'The foes stir…'}</div>
+            ended && idle
+              ? <div className="waiting">The fight is over.{peek && <button className="btn-main" onClick={() => setPeek(false)}>Results ▸</button>}</div>
+              : <div className="waiting">{curActing ? `${curActing.name} acts…` : 'The foes stir…'}</div>
           )}
         </div>
         <TargetCard f={f} m={m} unitId={hoverUnit} choice={hoverChoice} disp={disp} active={acting && active ? (active === 'swap' ? 'Swap' : abilityOf(acting, active)?.name ?? null) : null} />
       </footer>
 
       {props.logOpen && <LogPanel log={log} onClose={() => props.setLogOpen(false)} />}
-      {idle && ended && (props.renderAfter ? props.renderAfter() : <AfterFight game={game} m={m} cs={cs} onPick={send} onMenu={props.onMenu} />)}
+      {idle && ended && !peek && (
+        <>
+          {props.renderAfter ? props.renderAfter() : <AfterFight game={game} m={m} cs={cs} onPick={send} onMenu={props.onMenu} />}
+          <button className="btn-small peek-btn" onClick={() => setPeek(true)} title="Hide this to see the field as the fight ended">👁 View the field</button>
+        </>
+      )}
     </div>
   );
 }
@@ -321,12 +345,29 @@ function Sprite({ u, m, className }: { u: Unit; m: Manifest | null; className?: 
   const [bad, setBad] = useState(false);
   const url = spriteUrl(m, u);
   if (!url || bad) return <div className={`emoji-sprite ${className ?? ''}`}>{u.emoji}</div>;
-  const tint = u.side === 'foe' && u.family ? FAMILY_TINT[u.family] : undefined;
+  const tint = spriteTint(u);
   return <img className={className} src={url} alt="" draggable={false} onError={() => setBad(true)} style={tint ? { filter: tint } : undefined} />;
 }
 
+/** a unit's figure in its three poses (D-0210), scaled together from the base pose's height and anchored at the feet;
+ *  all three stay loaded so a pose swap never flickers. The attacking pose keeps its back edge where the base pose stands. */
+function PoseSprite({ u, m, pose }: { u: Unit; m: Manifest | null; pose: Pose }) {
+  const [bad, setBad] = useState(false);
+  if (!poseUrl(m, u) || bad) return <div className="emoji-sprite">{u.emoji}</div>;
+  const tint = spriteTint(u);
+  return (
+    <>
+      {(['idle', 'attack', 'hurt'] as Pose[]).map(p => {
+        const sc = poseScale(m, u, p);
+        const style = { ['--iwh' as string]: String(sc?.idleWH ?? 0.667), ['--ph' as string]: String(sc?.h ?? 1), visibility: p === pose ? 'visible' : 'hidden', ...(tint ? { filter: `${tint} drop-shadow(0 6px 10px rgba(0, 0, 0, 0.8))` } : {}) } as CSSProperties;
+        return <img key={p} className={`psprite ${p === 'attack' ? 'back' : 'mid'}`} src={poseUrl(m, u, p)!} alt="" draggable={false} style={style} onError={p === 'idle' ? () => setBad(true) : undefined} />;
+      })}
+    </>
+  );
+}
+
 function UnitView(p: {
-  u: Unit; d: DUnit; f: FightState; m: Manifest | null; span: [number, number]; acting: boolean; lit: boolean; splash: boolean; focus: boolean;
+  u: Unit; d: DUnit; f: FightState; m: Manifest | null; span: [number, number]; pose: Pose; acting: boolean; lit: boolean; splash: boolean; focus: boolean;
   threat: boolean; hovered: boolean; showIntents: boolean; floaters: Floater[]; coins: CoinRow | null; picker: ReactNode;
   bodyRef: (el: HTMLDivElement | null) => void; onEnter: () => void; onLeave: () => void; onClick: () => void;
 }) {
@@ -369,7 +410,7 @@ function UnitView(p: {
         </div>
       </div>
       <div className="body" ref={p.bodyRef}>
-        <Sprite u={u} m={p.m} className="sprite" />
+        <PoseSprite u={u} m={p.m} pose={p.pose} />
       </div>
       <div className="plate">
         <div className="uname">
@@ -495,7 +536,7 @@ function MercCard({ u, f, m, foeActing }: { u?: Unit; f: FightState; m: Manifest
         {who.side === 'merc' && (who.mods?.length || who.injuries.length) ? (
           <div className="mc-traits">
             {(who.mods ?? []).map(t => <span key={t} className="trait">{t}</span>)}
-            {who.injuries.map(t => <span key={t} className="trait inj">🩹 {t}</span>)}
+            {who.injuries.map(t => <span key={t} className="trait inj"><span className="emo">{injuryIcon(t)}</span> {t}</span>)}
           </div>
         ) : null}
       </div>
@@ -515,7 +556,7 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; usable: boolean
     <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
       <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable}>
         <span className="ab-icon">{abilityIcon(ab)}</span>
-        {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={ab.skill}>{skillIcon(ab)}</span>}
+        {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={skillLabel(ab)}>{skillIcon(ab)}</span>}
         <span className="ab-ranks">{[1, 2, 3, 4].map(r => <i key={r} className={ab.from.includes(r as 1) ? 'on' : ''} />)}</span>
         {cd > 0 && <span className="ab-cd">⌛{cd}</span>}
         {lim != null && <span className="ab-uses">{Math.max(0, lim - used)}/{lim}</span>}
@@ -534,7 +575,7 @@ function AbilityTip({ ab, f, why, choices: cs }: { ab: Ability; f: FightState; w
   return (
     <div className="ab-tip">
       <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
-      <div className="tip-skill">{ab.skill}{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
+      <div className="tip-skill">{skillLabel(ab)}{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
       <div className="tip-desc">{describe(ab)}</div>
       {why ? <div className="tip-why">{why}</div> : first && (
         <div className="tip-pv">

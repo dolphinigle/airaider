@@ -5,25 +5,24 @@ import { checkCoins, checkHeads, checkNeed, choices, deedMet, deedText, levelsRe
 import type { Campaign as Camp, Choice, Command, GameEvent, GameState, Unit } from '../engine/types';
 import { SKILL_EMOJI } from '../engine/text';
 import type { Batch, Speed } from './Fight';
-import { applyEvent, fromFight } from './display';
 import type { Manifest } from './look';
 import { checkFromEvents, nodeViews, stars, type BKey, type CheckMoment } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, QuestCard, RosterBar, TicketChip, XpBar, byId, useManifest, weekBadge } from './camp-ui';
 import { Hub, MercSheet, openChoice } from './Base';
 import { RevealView, revealOf, type Reveal } from './Shop';
 import { TownBackdrop } from './Town';
+import { AiText, aiId, useAiWait } from './text-ai';
 import './campaign.css';
 
 export interface CampBatch extends Batch { cmds: Command[] }
 
-const clone = <T,>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
 let revealed = 0; // the last batch a reveal was made for: a remount never replays one
 
 // ------------------------------------------------------------ the campaign shell
 
 export function Campaign(props: {
   game: GameState; batch: CampBatch | null; speed: Speed; setSpeed: (s: Speed) => void;
-  onCommand: (cmd: Command) => void; onCommands: (cmds: Command[]) => void; onMenu: () => void;
+  onCommand: (cmd: Command) => void; onCommands: (cmds: Command[]) => void; onMenu: () => void; aiSwitch?: ReactNode;
 }) {
   const { game, batch } = props;
   const camp = game.campaign!;
@@ -85,7 +84,7 @@ export function Campaign(props: {
   }
   return (
     <div className={`camp phase-${camp.phase}`}>
-      <TopBar camp={camp} speed={props.speed} setSpeed={props.setSpeed} onMenu={props.onMenu} onPrestige={toPrestige} />
+      <TopBar camp={camp} speed={props.speed} setSpeed={props.setSpeed} onMenu={props.onMenu} onPrestige={toPrestige} aiSwitch={props.aiSwitch} />
       {screen}
       {herald && camp.phase !== 'quest' && (
         <div key={herald.id} className="herald" onClick={() => setHerald(null)}>
@@ -101,7 +100,7 @@ export function Campaign(props: {
 
 // ------------------------------------------------------------ top bar: week, gold, tickets, Prestige
 
-function TopBar({ camp, speed, setSpeed, onMenu, onPrestige }: { camp: Camp; speed: Speed; setSpeed: (s: Speed) => void; onMenu: () => void; onPrestige: () => void }) {
+function TopBar({ camp, speed, setSpeed, onMenu, onPrestige, aiSwitch }: { camp: Camp; speed: Speed; setSpeed: (s: Speed) => void; onMenu: () => void; onPrestige: () => void; aiSwitch?: ReactNode }) {
   const next = camp.tier + 1, met = next <= 10 && deedMet(camp, next);
   const phase: Record<string, string> = { week: 'Plan the week', prep: 'Embark', quest: 'On the road', result: 'The reckoning', shop: 'Shop phase' };
   return (
@@ -122,6 +121,7 @@ function TopBar({ camp, speed, setSpeed, onMenu, onPrestige }: { camp: Camp; spe
         <div className="seg" role="group" aria-label="Speed">
           {([1, 2, 0] as Speed[]).map(s => <button key={s} className={speed === s ? 'on' : ''} onClick={() => setSpeed(s)}>{s === 0 ? 'Instant' : `${s}×`}</button>)}
         </div>
+        {aiSwitch}
         <button className="btn-small" onClick={onMenu}>Menu</button>
       </div>
     </header>
@@ -248,6 +248,7 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
   const nextNode = q.nodes[run.at];
   const squad = run.squad.map(id => byId(camp, id)!).filter(Boolean);
   const logEnd = useRef<HTMLDivElement | null>(null);
+  const writing = useAiWait(aiId.run(q.id)); // the road's lines are still the engine's: the start line and the nodes ahead swap when they land
   useEffect(() => { logEnd.current?.scrollIntoView({ block: 'end' }); }, [run.lines.length]);
   useEffect(() => setConfirm(false), [run.at]);
   const swapFor = (a: string, b: string) => swaps.find(c => c.cmd.t === 'reorder' && ((c.cmd.a === a && c.cmd.b === b) || (c.cmd.a === b && c.cmd.b === a)));
@@ -315,9 +316,9 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
           </div>
         )}
         <aside className="callouts">
-          <div className="co-head">The road so far</div>
+          <div className="co-head">The road so far{writing && <span className="ai-note" title="AI text on its way (gpt-6-luna)"><span className="emo">✍</span><span className="ai-dots" /></span>}</div>
           <div className="co-body">
-            {run.lines.map((l, i) => <div key={i} className={`co-line ${i === run.lines.length - 1 ? 'new' : ''} ${/^\s*✔/.test(l) ? 'pass' : /^\s*✘/.test(l) ? 'fail' : /^\s+/.test(l) ? 'sub' : ''}`}>{l.trim()}</div>)}
+            {run.lines.map((l, i) => <div key={i} className={`co-line ${i === run.lines.length - 1 ? 'new' : ''} ${/^\s*✔/.test(l) ? 'pass' : /^\s*✘/.test(l) ? 'fail' : /^\s+/.test(l) ? 'sub' : ''}`}><AiText id={i === 0 ? aiId.run(q.id) : null}>{l.trim()}</AiText></div>)}
             <div ref={logEnd} />
           </div>
         </aside>
@@ -433,7 +434,7 @@ function Reckoning({ camp, cs, m, onPick, squad, hold }: { camp: Camp; cs: Choic
       <div className="rk-box">
         <div className="rk-quest"><span className="emo">{r.quest.text.emoji}</span> {r.quest.text.title}</div>
         <h1 className={`rk-title ${r.outcome}`}>{title}</h1>
-        <div className="rk-end">{r.lines.find(l => l.startsWith('🏁') || /QUEST|retreat|wipe/i.test(l)) ?? ''}</div>
+        <div className="rk-end">{r.lines.find(l => /^(🏁|🏳|☠)/u.test(l)) ?? ''}</div>
         <div className="rk-loot">
           <div className="rk-gold"><i className="coin-ico big" /><span>+{gold}</span><small>gold</small></div>
           {r.tickets.map((t, i) => (
@@ -489,23 +490,13 @@ function Generic({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: (c: C
 
 // ------------------------------------------------------------ campaign fights: the ended fight for playback, and its after screen
 
-/** the campaign closes a fight inside the step that ends it; rebuild its last frame from the events so the fight screen can play it out */
+/** the campaign closes a fight inside the step that ends it and keeps its last frame (Campaign.endedFight): the fight screen plays the
+ *  ending out on it. A save from before that field: the fight as it stood, with the result from the events. */
 export function endedFight(before: GameState, after: GameState, events: GameEvent[]): GameState {
-  const f = clone(before.fight!);
-  let d = fromFight(f);
-  for (const e of events) d = applyEvent(d, e, f);
-  const roster = after.campaign?.roster ?? [];
-  for (const [id, du] of Object.entries(d.units)) {
-    const u = f.units[id];
-    if (!u) continue;
-    const r = roster.find(x => x.id === id);
-    Object.assign(u, { hp: r?.hp ?? du.hp, shield: du.shield, stress: r?.stress ?? du.stress, deathsDoor: r?.deathsDoor ?? du.dd, dead: r?.dead ?? (du.dead || du.corpse), corpse: !r && du.corpse, tokens: [], states: [], stacks: [], intents: [] });
-    if (r) u.injuries = [...r.injuries];
-  }
+  const kept = after.campaign?.endedFight;
+  if (kept) return { ...after, screen: 'fight', fight: kept };
   const end = events.find((e): e is Extract<GameEvent, { t: 'fightEnd' }> => e.t === 'fightEnd');
-  f.result = end?.result ?? 'loss';
-  f.acting = null; f.queue = []; f.lines = d.lines;
-  return { ...after, screen: 'fight', fight: f };
+  return { ...after, screen: 'fight', fight: { ...before.fight!, result: end?.result ?? 'loss', acting: null, queue: [] } };
 }
 
 export function FightAfter({ ghost, game, onDone }: { ghost: GameState; game: GameState; onDone: () => void }) {

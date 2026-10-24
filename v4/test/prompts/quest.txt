@@ -1,0 +1,42 @@
+# quest_card prompt · request quest:1 · seed 7 (this header is not sent)
+
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Voice: arcade callouts: short present-tense lines, a little wry. Lines from another quest, for the voice only:
+"The chapel bells ring every night. Make them stop!" "Skeletons rise from the water!" "Brann swims across and ties off a rope."
+
+A quest notice on the company's board. Foes: the undead. Place: farmstead. The job: a rescue: they hold someone.
+Weave in beacon and thorns as images or a twist, bent to fit the place.
+
+title: the card's headline, 2 to 4 words.
+hook: the card's text, two sentences under 20 words in all: what is wrong in the place, naming who or what the job is about; then a short order ending in "!".
+emoji: the card's icon, one emoji.
+image: a picture prompt for an image model, one plain sentence under 30 words: the place, the light, the foes, one striking detail.
+
+=== response_format json_schema (strict)
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "hook",
+    "emoji",
+    "image"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "string"
+    },
+    "emoji": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    }
+  }
+}

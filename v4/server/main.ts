@@ -1,0 +1,34 @@
+// The local AI proxy (step 4, ARCHITECTURE.md "AI text"): holds the OpenAI key so the browser never sees it.
+//   GET  /ai/ping  → { ok: true when a key is loaded, model }
+//   POST /ai/chat  { prompt, model } → { text, tokensIn, tokensOut } (one OpenAI call)
+//   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
+// Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3211 (AI_PROXY_PORT to change).
+
+import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
+import { P } from '../src/engine/params';
+import { callOpenai } from '../src/ai/openai';
+import { loadKey, logToFile } from '../src/ai/node';
+import type { AiCallRecord, AiPrompt } from '../src/ai/types';
+
+const PORT = Number(process.env.AI_PROXY_PORT ?? 3211);
+const key = loadKey();
+
+const body = (req: IncomingMessage): Promise<string> => new Promise((ok, no) => {
+  let s = '';
+  req.on('data', c => { s += c; if (s.length > 2e6) { no(new Error('too big')); req.destroy(); } });
+  req.on('end', () => ok(s)); req.on('error', no);
+});
+const send = (res: ServerResponse, code: number, j: unknown): void => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(j)); };
+
+createServer(async (req, res) => {
+  try {
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key, model: P.ai.model });
+    if (req.method === 'POST' && req.url === '/ai/chat') {
+      if (!key) return send(res, 503, { error: 'no OPENAI_API_KEY' });
+      const { prompt, model } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string };
+      return send(res, 200, await callOpenai(key, prompt, model ?? P.ai.model));
+    }
+    if (req.method === 'POST' && req.url === '/ai/log') { logToFile(JSON.parse(await body(req)) as AiCallRecord); return send(res, 200, { ok: true }); }
+    send(res, 404, { error: 'not found' });
+  } catch (e) { send(res, 500, { error: e instanceof Error ? e.message : String(e) }); }
+}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (${key ? 'key loaded' : 'no key: the game uses fallback text'})`));

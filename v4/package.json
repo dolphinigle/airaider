@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "cli": "tsx src/cli/main.ts",
-    "gui": "vite",
+    "gui": "node scripts/gui.mjs",
     "build": "vite build",
     "test": "vitest run --pool=forks --maxWorkers=2",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "vite": "vite",
+    "ai-proxy": "tsx server/main.ts"
   },
   "dependencies": {
     "react": "^18.3.1",

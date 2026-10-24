@@ -43,8 +43,34 @@ export const PLACES: Place[] = [
   { name: 'Market Town', emoji: '🏘', skills: ['Streetwise', 'Persuasion', 'Intimidation', 'Carousing', 'Performance'] },
 ];
 const ADJ = ['Drowned', 'Burning', 'Silent', 'Broken', 'Hollow', 'Black', 'Red', 'Sunken', 'Rotten', 'Howling', 'Cursed', 'Frozen', 'Lost', 'Crooked'];
-const ATOMS = ['bells', 'fog', 'rats', 'blood', 'gold', 'smoke', 'bones', 'rain', 'debt', 'fever', 'wolves', 'ash', 'salt', 'oath', 'mud', 'iron'];
+/** quest-wide keyword atoms (D-0132): single words the engine deals two of, so cards vary (findings: variety comes from dealt inputs) */
+export const ATOMS = [
+  'bells', 'fog', 'rats', 'blood', 'gold', 'smoke', 'bones', 'rain', 'debt', 'fever', 'wolves', 'ash', 'salt', 'oath', 'mud', 'iron',
+  'wedding', 'funeral', 'harvest', 'tithe', 'ransom', 'feud', 'flood', 'drought', 'famine', 'plague', 'curse', 'prophecy', 'eclipse',
+  'comet', 'storm', 'snow', 'thaw', 'wine', 'ale', 'honey', 'silk', 'spices', 'coins', 'ledger', 'map', 'key', 'crown', 'banner',
+  'statue', 'mirror', 'mask', 'lantern', 'candles', 'hymn', 'drums', 'masks', 'puppets', 'circus', 'pilgrims', 'orphans', 'widow',
+  'twins', 'bride', 'heir', 'monk', 'witch', 'smuggler', 'deserter', 'hostage', 'traitor', 'bounty', 'contract', 'wager', 'duel',
+  'riddle', 'secret', 'letter', 'egg', 'antler', 'crows', 'moths', 'eels', 'spiders', 'horses', 'goats', 'bees', 'mushrooms', 'roots',
+  'thorns', 'moss', 'well', 'mill', 'kiln', 'quarry', 'gallows', 'shrine', 'orchard', 'vineyard', 'tannery', 'glassworks', 'beacon',
+];
 export const GOALS = ['clear', 'rescue', 'retrieve', 'hunt', 'destroy', 'stop'];
+/** keepsakes the engine deals for a recruit's image line (D-0149: the AI adds hair, a keepsake, wear; a dealt word keeps them varied) */
+export const KEEPSAKES = [
+  'locket', 'wolf-tooth necklace', 'ring', 'ribbon', 'feather', 'dice', 'coin', 'whistle', 'pipe', 'flask', 'charm', 'bead string', 'key',
+  'bell', 'shell', 'compass', 'letter', 'doll', 'medal', 'bird skull', 'rosary', 'bear-claw charm', 'scarf', 'spoon', 'comb', 'map', 'mask',
+  'drinking horn', 'button', 'pressed flower', 'chess piece', 'fish hook', 'broken arrow', 'tin soldier', 'lucky stone', 'earring', 'prayer book',
+];
+/** first letters the engine deals for a recruit's name (a cheap model's names collapse onto a few sounds per race otherwise) */
+export const INITIALS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'R', 'S', 'T', 'U', 'V', 'W', 'Y', 'Z'];
+/** a culture's own name openings where INITIALS doesn't fit its names (Japanese names open on these syllables, never on B, C, D, L, P, V…) */
+export const INITIALS_FOR: Record<string, string[]> = {
+  eastern: ['A', 'E', 'I', 'O', 'U', 'Ka', 'Ki', 'Ko', 'Sa', 'Shi', 'Su', 'Ta', 'To', 'Chi', 'Na', 'No', 'Ha', 'Hi', 'Ma', 'Mi', 'Mo', 'Ya', 'Yu', 'Yo', 'Ri', 'Ryo', 'Ren', 'Kei'],
+};
+/** base stuff words the engine deals for a material's name (variety from dealt inputs; working, step 4) */
+export const MATERIAL_STUFF = [
+  'iron', 'bronze', 'steel', 'copper', 'pewter', 'bone', 'horn', 'antler', 'hide', 'leather', 'scale', 'chitin', 'shell', 'oak', 'ash wood',
+  'yew', 'silk', 'wool', 'linen', 'felt', 'glass', 'stone', 'amber', 'jet', 'feather', 'resin',
+];
 
 const FOE_WORD: Record<string, string> = { Bandits: 'Bandits', Cult: 'Cultists', Undead: 'The dead', Beasts: 'Beasts', Constructs: 'Iron things' };
 const CAPTIVE = ['A merchant', "The miller's son", 'A priest', 'A scout', 'A tax collector', "The reeve's daughter"];
@@ -70,7 +96,7 @@ export function questCard(r: RngState, place: Place, family: string, goal: strin
 // ------------------------------------------------------------ node lines
 
 const FIGHT_VERB = ['block the way!', 'jump out of the dark!', 'are waiting around the corner!', 'charge!', 'come screaming in!'];
-const PLURAL: Record<string, string> = { Bandits: 'Bandits', Cult: 'Cultists', Undead: 'Undead', Beasts: 'Beasts', Constructs: 'Constructs' };
+export const PLURAL: Record<string, string> = { Bandits: 'Bandits', Cult: 'Cultists', Undead: 'Undead', Beasts: 'Beasts', Constructs: 'Constructs' };
 /** fights are written as family and count ("3 Undead"); the fight screen shows exactly who (quests.md Text) */
 export function fightLine(r: RngState, family: string, count: number, kind: NodeKind): string {
   const e = FAMILY_EMOJI[family] ?? '⚔', fam = PLURAL[family] ?? family;

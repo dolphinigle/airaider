@@ -1,22 +1,22 @@
 // The base's building screens (DD's hamlet interiors), the merc sheet, and the reveal moments (level up, gacha pull, forge, hone,
 // Prestige, a new week). Renders state, choices() and events only; a reveal diffs the state before and after the command.
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
-import { P, levelsReady, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
+import { P, skillLabel, levelsReady, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
 import type { Ability, Campaign as Camp, Choice, Command, GameEvent, GameState, Kit, Material, Pending, Ticket, Unit } from '../engine/types';
 import { TRAITS } from '../engine/data/traits';
 import { INJURIES } from '../engine/data/injuries';
-import { KIT_MODS, KIT_MOD_LIST, TRAIT_EMOJI } from '../engine/data/kitmods';
-import { ownSkills } from '../engine/campaign/career';
+import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
 import { SKILL_EMOJI } from '../engine/text';
 import {
-  buildingText, calmPrice, forgePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mercFit, mineRate, mineStar, prestigeInfo,
+  buildingText, calmPrice, forgePreview, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
   slots, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice,
 } from '../engine/base';
 import type { BuildingKey } from '../engine/types';
 import { describe } from '../cli/screen';
-import { abilityIcon, type Manifest } from './look';
+import { abilityIcon, injuryIcon, type Manifest } from './look';
 import { BUILDINGS, stars, type BKey, type Pose } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, XpBar, byId, weekBadge } from './camp-ui';
+import { AiText, aiId, useAiWait } from './text-ai';
 import './shop.css';
 
 export type Pick = (c: Choice) => void;
@@ -86,7 +86,7 @@ export function Barracks({ camp, sel, cs, m, onPick, onCmds, onSelect }: { camp:
                 <div className="bc-info">
                   <div className="bc-name">{u.name}</div>
                   <div className="bc-lv"><span className="lvl-badge">{u.level}</span><span className="stars">{stars(u.star ?? 1)}</span><span className="bc-race">{u.career?.info.race}</span></div>
-                  {!u.dead ? <><HpBar u={u} /><div className="bc-row"><Pips stress={u.stress} />{u.injuries.map(i => <span key={i} className="emo" title={`${i}: ${INJURIES[i]?.text ?? ''}`}>{INJURIES[i]?.emoji ?? '🩹'}</span>)}</div></> : <div className="bc-dead">✝ Fallen</div>}
+                  {!u.dead ? <><HpBar u={u} /><div className="bc-row"><Pips stress={u.stress} />{u.injuries.map(i => <span key={i} className="emo" title={`${i}: ${INJURIES[i]?.text ?? ''}`}>{injuryIcon(i)}</span>)}</div></> : <div className="bc-dead">✝ Fallen</div>}
                   {b && !u.dead && <span className={`rc-badge ${b.cls}`}>{b.text}</span>}
                   {!sel && !u.dead && <div className="bc-more"><span title="Kit level">⚔ kit Lv {u.kit?.level ?? 0}</span><span>{(u.mods ?? []).map(t => <span key={t} className="emo" title={`${t}: ${TRAITS[t]?.text ?? ''}`}>{TRAITS[t]?.emoji ?? ''}</span>)}</span></div>}
                 </div>
@@ -132,7 +132,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         <div className="ms-arch" />
         <Figure u={u} m={m} pose={fig} className={u.dead ? 'is-dead' : ''} />
         <div className="ms-plinth">
-          <div className="ms-name">{u.name}</div>
+          <div className="ms-name"><AiText id={aiId.recruit(u.id)} quill>{u.name}</AiText></div>
           <div className="ms-star stars">{stars(u.star ?? 1)}</div>
         </div>
       </div>
@@ -145,6 +145,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
           </div>
           {b && <span className={`rc-badge ${b.cls}`}>{b.text}</span>}
         </div>
+        {u.career?.line && <div className="ms-desc" title={u.career.image}><AiText id={aiId.recruit(u.id)}>“{u.career.line}”</AiText></div>}
         {lvls.length > 0 && (
           <div className="ms-lvup">
             <span className="msl-h">⬆ Lv {u.level + 1} · <Coin n={trainPrice(u)} />{lvls.length > 1 ? ' · learn one:' : ''}</span>
@@ -166,8 +167,8 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         )}
         <h4>Skills</h4>
         <div className="ms-skills">
-          {Object.entries(u.skills ?? {}).map(([k, v]) => <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n">{k}</span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v.level}</b></div>)}
-          {Object.entries(u.career?.checks ?? {}).map(([k, v]) => <div key={k} className="ms-skill check" title="Check skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n">{k}</span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v}</b></div>)}
+          {Object.entries(u.skills ?? {}).map(([k, v]) => <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v.level}</b></div>)}
+          {Object.entries(u.career?.checks ?? {}).map(([k, v]) => <div key={k} className="ms-skill check" title="Check skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v}</b></div>)}
         </div>
         <h4>Traits</h4>
         <div className="ms-traits">
@@ -175,7 +176,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         </div>
         {u.injuries.length > 0 && <>
           <h4>Injuries <small>{u.injuries.length}/3</small></h4>
-          <div className="ms-traits">{u.injuries.map(i => <span key={i} className="ms-trait inj"><span><span className="emo">{INJURIES[i]?.emoji ?? '🩹'}</span>{i}</span><small>{INJURIES[i]?.text}</small></span>)}</div>
+          <div className="ms-traits">{u.injuries.map(i => <span key={i} className="ms-trait inj"><span><span className="emo">{injuryIcon(i)}</span>{i}</span><small>{INJURIES[i]?.text}</small></span>)}</div>
         </>}
         {stUps.length > 0 && <div className="ms-lvup">{stUps.map(c => <ChoiceBtn key={c.id} c={c} onPick={onPick} cls="btn-alt starup">🌟 {c.label.split(':')[0]}</ChoiceBtn>)}</div>}
       </div>
@@ -189,7 +190,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             return (
               <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={describe(a)}>
                 <span className="mss-ico emo">{abilityIcon(a)}</span>
-                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.skill)}</span> {a.skill}</small><span className="mss-d">{describe(a)}</span></div>
+                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}</small><span className="mss-d">{describe(a)}</span></div>
                 {off && <button className="mss-x" title="Unequip" onClick={e => { e.stopPropagation(); onPick(off); }}>✕</button>}
               </div>
             );
@@ -201,7 +202,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             const can = live && (!!swap || !!equipC(a.id));
             return (
               <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} disabled={!can} onClick={() => clickKnown(a)} title={describe(a)}>
-                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name}</span><small>{swap ? 'swap in' : can ? 'equip' : a.skill}</small>
+                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name}</span><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small>
               </button>
             );
           })}
@@ -223,14 +224,21 @@ export function KitCard({ k, worn, children, fresh }: { k: Kit; worn?: boolean; 
     <div className={`kit s${starTier(k.star)} ${worn ? 'worn' : ''} ${fresh ? 'fresh' : ''}`}>
       <div className="kit-top">
         <span className="kit-lv"><small>Lv</small>{k.level}</span>
-        <div className="kit-n"><b>{k.name}</b><span className="stars">{stars(k.star)}</span>{k.traits.map(t => <span key={t} className="emo kit-t" title={t}>{TRAIT_EMOJI[t] ?? ''}</span>)}</div>
+        <div className="kit-n"><b><AiText id={aiId.kit(k.id)} quill>{k.name}</AiText></b><span className="stars">{stars(k.star)}</span>{k.traits.map(t => <span key={t} className="emo kit-t" title={t}>{TRAIT_EMOJI[t] ?? ''}</span>)}</div>
         {children}
       </div>
+      {k.line && <div className="kit-line"><AiText id={aiId.kit(k.id)}>{k.line}</AiText></div>}
       <div className="kit-mods">
         {k.mods.length ? k.mods.map((md, i) => <span key={i} className="kit-mod" style={{ '--i': i } as CSSProperties}><span className="emo">{TRAIT_EMOJI[KIT_MODS[md.id]?.trait ?? ''] ?? '✦'}</span>{md.skill ? `+2 ${md.skill}` : KIT_MODS[md.id]?.text ?? md.id}</span>) : <span className="kit-none">no mods</span>}
       </div>
     </div>
   );
+}
+
+/** a skill as the merc names it (D-0021): the AI's exact name, the core skill small beside it */
+function SkillName({ u, k }: { u: Unit; k: string }) {
+  const x = u.career?.skins?.[k];
+  return x && x !== k ? <span className="sk-skin" title={`${x}: counts as ${k}`}>{x} <small>{k}</small></span> : <>{k}</>;
 }
 
 // ------------------------------------------------------------ Training Hall: level ups and the Lv 3 / Lv 5 skill pick
@@ -321,15 +329,15 @@ export function RecruitSheet({ u, m, pose = 'idle' }: { u: Unit; m: Manifest | n
   const info = u.career?.info;
   return (
     <div className="rs">
-      <div className="rs-fig"><Figure u={u} m={m} pose={pose} /></div>
+      <div className="rs-fig" title={u.career?.image}><Figure u={u} m={m} pose={pose} /></div>
       <div className="rs-main">
-        <div className="rs-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
+        <div className="rs-name"><AiText id={aiId.recruit(u.id)} quill>{u.name}</AiText> <span className="stars">{stars(u.star ?? 1)}</span></div>
         <div className="rs-sub">{info ? `${info.race} ${info.gender} · ${info.background}` : ''}</div>
-        {u.career?.line && <div className="rs-line">“{u.career.line}”</div>}
+        {u.career?.line && <div className="rs-line"><AiText id={aiId.recruit(u.id)}>“{u.career.line}”</AiText></div>}
         {u.stats && <div className="ms-stats sm">{STAT_ORDER.map(k => <div key={k} className={`ms-stat ${info?.talents.includes(k as never) ? 'talent' : ''}`}><em>{k}</em><b>{u.stats![k as keyof typeof u.stats]}</b></div>)}</div>}
         <div className="rs-skills">
-          {(info?.battle ?? []).map(k => <span key={k.name} className="rs-sk"><span className="emo">{skillEmo(k.name)}</span>{k.name} <span className="stars">{stars(k.star)}</span></span>)}
-          {(info?.checks ?? []).map(k => <span key={k.name} className="rs-sk check"><span className="emo">{skillEmo(k.name)}</span>{k.name} <span className="stars">{stars(k.star)}</span></span>)}
+          {(info?.battle ?? []).map(k => <span key={k.name} className="rs-sk"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /> <span className="stars">{stars(k.star)}</span></span>)}
+          {(info?.checks ?? []).map(k => <span key={k.name} className="rs-sk check"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /> <span className="stars">{stars(k.star)}</span></span>)}
         </div>
         <div className="ms-traits">{(u.mods ?? []).map(t => <span key={t} className={`ms-trait sm k-${TRAITS[t]?.kind ?? 'x'}`} title={TRAITS[t]?.text}><span className="emo">{TRAITS[t]?.emoji ?? '•'}</span>{t}</span>)}</div>
       </div>
@@ -397,7 +405,7 @@ export function Care({ k, camp, cs, m, onPick }: { k: 'infirmary' | 'tavern'; ca
               {u ? <>
                 <Portrait u={u} m={m} pose={u.injuries.length ? 'hurt' : 'idle'} />
                 <div className="cs-name">{u.name}</div>
-                <div className="cs-what">{inf ? <><span className="emo">{INJURIES[camp.treat?.[u.id] ?? '']?.emoji ?? '🩹'}</span> {camp.treat?.[u.id] ?? 'an injury'}</> : <>−{P.base.calmStress} stress <small>({u.stress} now)</small></>}</div>
+                <div className="cs-what">{inf ? <><span className="emo">{injuryIcon(camp.treat?.[u.id] ?? '')}</span> {camp.treat?.[u.id] ?? 'an injury'}</> : <>−{P.base.calmStress} stress <small>({u.stress} now)</small></>}</div>
                 {home && <button className="btn-small" onClick={() => onPick(home)}>Send home · refund <Coin n={price(u)} /></button>}
               </> : <div className="cs-empty">{inf ? 'Empty bed' : 'Empty seat'}</div>}
             </div>
@@ -413,7 +421,7 @@ export function Care({ k, camp, cs, m, onPick }: { k: 'infirmary' | 'tavern'; ca
             <div key={u.id} className={`care-row ${list.length ? '' : 'off'}`}>
               <Portrait u={u} m={m} className="pmini" pose={u.injuries.length ? 'hurt' : 'idle'} />
               <div className="cr-who"><b>{u.name}</b><small>Lv {u.level}</small><div className="cr-v"><Pips stress={u.stress} /><span>{u.stress}</span></div></div>
-              <div className="cr-inj">{u.injuries.map(i => <span key={i} title={INJURIES[i]?.text}><span className="emo">{INJURIES[i]?.emoji ?? '🩹'}</span>{i}</span>)}{!u.injuries.length && inf && <span className="muted">unhurt</span>}</div>
+              <div className="cr-inj">{u.injuries.map(i => <span key={i} title={INJURIES[i]?.text}><span className="emo">{injuryIcon(i)}</span>{i}</span>)}{!u.injuries.length && inf && <span className="muted">unhurt</span>}</div>
               <div className="cr-btns">
                 {list.map(c => <button key={c.id} className="btn-main" onClick={() => onPick(c)}>{inf ? `Treat ${c.cmd.t === 'setAction' ? c.cmd.injury : ''}` : 'Book a seat'} · <Coin n={price(u)} /></button>)}
                 {!list.length && <span className="cr-why">{why || '—'} · <Coin n={price(u)} /></span>}
@@ -515,28 +523,24 @@ function MatCard({ mt }: { mt: Material }) {
   return (
     <div className={`mat s${starTier(mt.star)}`}>
       <span className="mat-ico emo">⛓</span>
-      <div><b>{mt.name}</b><small>Lv {mt.level} · <span className="stars">{stars(mt.star)}</span></small><div className="mat-tr">{mt.traits.map(t => <span key={t}><span className="emo">{TRAIT_EMOJI[t] ?? ''}</span>{t}</span>)}</div></div>
+      <div><b><AiText id={aiId.material(mt.id)} quill>{mt.name}</AiText></b><small>Lv {mt.level} · <span className="stars">{stars(mt.star)}</span></small><AiText id={aiId.material(mt.id)} className="mat-tr">{mt.traits.map(t => <span key={t}><span className="emo">{TRAIT_EMOJI[t] ?? ''}</span>{t}</span>)}</AiText></div>
     </div>
   );
 }
 
 /** what the anvil would make: level (≤ the Forge's cap), star, price, the mod count odds (D-0141) and the mods the traits lean to (fit the merc) */
 function ForgePreview({ camp, mt, u, c, onPick }: { camp: Camp; mt: Material; u: Unit; c?: Choice; onPick: Pick }) {
-  const kl = Math.min(mt.level, gearMax(camp));
-  const price = forgePrice(kl, mt.star);
-  const row = P.base.modCount[Math.round(mt.star * 2) / 2] ?? P.base.modCount[1]!;
-  const fit = mercFit(u), hasSkills = ownSkills(u).length > 0;
-  const pool = KIT_MOD_LIST.filter(md => (!md.fits || md.fits(fit)) && (!md.skill || hasSkills));
-  const lean = pool.filter(md => mt.traits.includes(md.trait));
+  const fp = forgePreview({ campaign: camp }, mt.id, u.id);
+  if (!fp) return null;
   return (
     <div className="fp">
       <div className="fp-out">
-        <div className={`fp-kit s${starTier(mt.star)}`}><span className="kit-lv"><small>Lv</small>{kl}</span><div><b>New kit for {u.name}</b><span className="stars">{stars(mt.star)}</span>{mt.level > kl && <small className="warn">material Lv {mt.level}, the Forge caps at {kl}</small>}</div></div>
+        <div className={`fp-kit s${starTier(fp.star)}`}><span className="kit-lv"><small>Lv</small>{fp.level}</span><div><b>New kit for {u.name}</b><span className="stars">{stars(fp.star)}</span>{fp.capped && <small className="warn">material Lv {mt.level}, the Forge caps at {fp.level}</small>}</div></div>
         <div className="fp-vs">worn now: {u.kit ? <>Lv {u.kit.level} {stars(u.kit.star)} · {u.kit.mods.length} mod{u.kit.mods.length === 1 ? '' : 's'}</> : 'none'}</div>
       </div>
-      <div className="fp-odds"><span>Mods</span>{row.map((w, n) => (w > 0 ? <span key={n} className="fp-o"><b>{n}</b><i style={{ height: `${Math.max(6, w * 0.5)}px` }} />{w}%</span> : null))}</div>
-      <div className="fp-lean"><span>Traits favour</span>{lean.length ? lean.map(md => <span key={md.id} className="kit-mod"><span className="emo">{TRAIT_EMOJI[md.trait]}</span>{md.text}</span>) : <span className="muted">no trait mod fits {u.name}: any of {pool.length} mods</span>}</div>
-      {c ? <button className="btn-main huge forge-btn" onClick={() => onPick(c)}>⚒ Forge · <Coin n={price} /></button> : <div className="fp-why"><Coin n={price} /> · {camp.phase !== 'shop' ? 'forge in the shop phase' : 'not enough gold'}</div>}
+      <div className="fp-odds"><span>Mods</span>{fp.modOdds.map((w, n) => (w > 0 ? <span key={n} className="fp-o"><b>{n}</b><i style={{ height: `${Math.max(6, w * 0.5)}px` }} />{w}%</span> : null))}</div>
+      <div className="fp-lean"><span>Traits favour</span>{fp.favoured.length ? fp.favoured.map(md => <span key={md.id} className="kit-mod"><span className="emo">{TRAIT_EMOJI[md.trait]}</span>{md.text}</span>) : <span className="muted">no trait mod fits {u.name}: any of {fp.pool.length} mods</span>}</div>
+      {c ? <button className="btn-main huge forge-btn" onClick={() => onPick(c)}>⚒ Forge · <Coin n={fp.price} /></button> : <div className="fp-why"><Coin n={fp.price} /> · {camp.phase !== 'shop' ? 'forge in the shop phase' : 'not enough gold'}</div>}
       <small className="muted">The new kit is worn at once; the old one goes to the locker.</small>
     </div>
   );
@@ -634,10 +638,10 @@ export function revealOf(before: GameState, after: GameState, cmds: Command[], e
 }
 
 /** a short timer-driven sequence: returns the current beat; a click jumps to the end */
-function useBeats(n: number, ms: number, key: number): [number, () => void] {
+function useBeats(n: number, ms: number, key: number, cap = n): [number, () => void] {
   const [beat, setBeat] = useState(0);
   useEffect(() => { setBeat(0); }, [key]);
-  useEffect(() => { if (beat >= n) return; const t = setTimeout(() => setBeat(x => x + 1), ms); return () => clearTimeout(t); }, [beat, n, ms]);
+  useEffect(() => { if (beat >= Math.min(n, cap)) return; const t = setTimeout(() => setBeat(x => x + 1), ms); return () => clearTimeout(t); }, [beat, n, ms, cap]);
   return [beat, () => setBeat(n)];
 }
 
@@ -646,7 +650,7 @@ export function RevealView({ r, camp, cs, m, onPick, onDone }: { r: Reveal; camp
     case 'level': return <LevelReveal r={r} m={m} onDone={onDone} />;
     case 'recruit': return <PullReveal r={r} camp={camp} cs={cs} m={m} onPick={onPick} onDone={onDone} />;
     case 'material': return <PullReveal r={r} camp={camp} cs={cs} m={m} onPick={onPick} onDone={onDone} />;
-    case 'forge': return <ForgeReveal r={r} m={m} onDone={onDone} />;
+    case 'forge': return <ForgeReveal r={liveForge(r, camp)} m={m} onDone={onDone} />;
     case 'hone': return <HoneReveal r={r} m={m} onDone={onDone} />;
     case 'prestige': return <PrestigeReveal r={r} onDone={onDone} />;
     case 'dawn': return <DawnReveal r={r} camp={camp} onDone={onDone} />;
@@ -702,10 +706,18 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
   );
 }
 
+const PULL_HOLD_MS = 9000; // working (step 4): the longest a pull reveal waits for the recruit's or material's AI text
+
 function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k: 'recruit' | 'material' }>; camp: Camp; cs: Choice[]; m: Manifest | null; onPick: Pick; onDone: () => void }) {
   const star = r.p.star, full = Math.ceil(star);
-  const [beat, skip] = useBeats(full + 3, 520, r.id);
   const p = (camp.pending ?? []).find(x => x.id === r.p.id) ?? r.p;
+  // the recruit steps out once its AI text is in (AI skill picks rebuild it: never show one recruit turn into another), at most P_HOLD ms
+  const writing = useAiWait(p.unit ? aiId.recruit(p.unit.id) : p.material ? aiId.material(p.material.id) : null);
+  const [late, setLate] = useState(false);
+  useEffect(() => { setLate(false); const t = setTimeout(() => setLate(true), PULL_HOLD_MS); return () => clearTimeout(t); }, [r.id]);
+  const hold = writing && !late;
+  const [beat0, skip] = useBeats(full + 3, 520, r.id, hold ? full + 1 : full + 3);
+  const beat = hold ? Math.min(beat0, full) : beat0;
   const { hire, drop } = hireOf(cs, p);
   const done = beat >= full + 3;
   const bonus = star - r.floor;
@@ -723,6 +735,7 @@ function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k
             return beat >= i + 1 ? <span key={i} className={`pstar ${extra ? 'extra' : ''} ${half ? 'half' : ''}`}>{half ? '½' : '★'}</span> : <span key={i} className="pstar ghost">★</span>;
           })}
         </div>
+        {hold && beat0 > full && <div className="pull-up ai-wait"><span className="emo">✍</span> …</div>}
         {beat >= full + 1 && bonus > 0 && <div className="pull-up">+{stars(bonus)} over the ticket!</div>}
         {beat >= full + 1 && (r.k === 'recruit' ? <div className="pull-who"><RecruitSheet u={p.unit!} m={m} pose={beat >= full + 2 ? 'attack' : 'idle'} /></div>
           : <div className="pull-who mat-who"><MatCard mt={p.material!} /></div>)}
@@ -740,6 +753,12 @@ function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k
   );
 }
 
+/** the forged kit as it is now: its AI name and line land after the forge */
+function liveForge(r: Extract<Reveal, { k: 'forge' }>, camp: Camp): Extract<Reveal, { k: 'forge' }> {
+  const u = camp.roster.find(x => x.id === r.u.id), kit = u && [u.kit, ...(u.career?.locker ?? [])].find(k => k?.id === r.kit.id);
+  return u && kit ? { ...r, u, kit } : r;
+}
+
 function ForgeReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'forge' }>; m: Manifest | null; onDone: () => void }) {
   const [beat, skip] = useBeats(3 + r.kit.mods.length, 550, r.id);
   const done = beat >= 3 + r.kit.mods.length;
@@ -749,7 +768,7 @@ function ForgeReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'forge' }>; m: 
         <div className="anvil"><span className="emo hammer">🔨</span><div className="anvil-spark" /><span className="emo">⚒</span></div>
         {beat >= 1 && <>
           <div className="rv-kicker">The Forge rings</div>
-          <div className="rv-title sm">{r.kit.name}</div>
+          <div className="rv-title sm"><AiText id={aiId.kit(r.kit.id)} quill>{r.kit.name}</AiText></div>
           <div className="fr-row">
             <div className="rv-fig sm"><Figure u={r.u} m={m} pose="attack" /></div>
             <KitCard k={{ ...r.kit, mods: r.kit.mods.slice(0, Math.max(0, beat - 2)) }} worn fresh />

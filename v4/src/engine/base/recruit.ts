@@ -7,6 +7,7 @@ import type { Race } from '../data/mercgen';
 import { newMerc } from '../campaign/career';
 import { materialValue, squadSize } from '../campaign/board';
 import * as T from '../text';
+import { materialRequest, recruitRequest } from '../text/ai';
 import { rollMaterial, rollPullStep, nextId } from './gear';
 import { beds, hirePrice } from './economy';
 
@@ -29,18 +30,22 @@ export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]
   if (t.kind === 'recruit') {
     const star = Math.min(5, t.star + rollPullStep(r)); // the gacha: the floor or above (E-0013 C2)
     const f = t.facts;
-    const taken = new Set(camp.roster.map(u => u.name));
+    const taken = new Set(camp.roster.map(u => u.name)), snap = [...r] as RngState;
     const u: Unit = newMerc(r, `m${camp.nextMerc++}`, star, taken, {
       ...(f.race ? { race: f.race as Race } : {}), ...(f.gender ? { gender: f.gender as 'man' | 'woman' } : {}),
       ...(f.background ? { background: String(f.background) } : {}), ...(f.weapon ? { weapon: String(f.weapon) } : {}),
     });
     u.career!.line = T.recruitLine(r, u.career!.info.background, u.career!.info.race);
     const p: Pending = { id: nextId(camp), kind: 'recruit', until, unit: u, star };
+    const facts = Object.fromEntries(Object.entries(f).map(([k, v]) => [k, String(v)]));
+    recruitRequest(camp, u, { rng: snap, star, facts, found: t.generic ? null : t.line, fixed: false }); // step 4: name, description, image, skills (D-0114, D-0149)
     (camp.pending ??= []).push(p);
     ev.push({ t: 'info', text: `🎟 The ticket pulls ${u.name}, a ${'★'.repeat(Math.floor(star))}${star % 1 ? '½' : ''} ${u.career!.info.race} ${u.career!.info.background.toLowerCase()}. ${u.career!.line} Hire for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });
     return;
   }
-  const m = rollMaterial(r, camp, t);
+  const deal: string[] = [];
+  const m = rollMaterial(r, camp, t, deal);
+  materialRequest(camp, m.id, m.traits.length, deal, t.generic ? null : t.line); // step 4: the AI picks the traits and names it (D-0143)
   const p: Pending = { id: nextId(camp), kind: 'material', until, material: m, star: m.star };
   (camp.pending ??= []).push(p);
   ev.push({ t: 'info', text: `🎟 The ticket pulls ${m.name}: Lv ${m.level} ${'★'.repeat(Math.floor(m.star))}${m.star % 1 ? '½' : ''}, ${m.traits.join(', ')}. Buy for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });

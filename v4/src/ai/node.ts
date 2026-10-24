@@ -1,0 +1,36 @@
+// Node-only AI pieces: the key (read at run time, never printed), the direct OpenAI transport, the call log file.
+// The CLI and the proxy server use these; the browser never imports this file.
+
+import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { callOpenai } from './openai';
+import type { AiCallRecord, Transport } from './types';
+
+export const V4_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+export const CALL_LOG = resolve(V4_ROOT, 'saves/ai-calls.jsonl');
+
+/** OPENAI_API_KEY from the environment, the repo's .env, or ~/.airaider/openai.env; null when none (everything runs on fallback text) */
+export function loadKey(): string | null {
+  if (process.env.OPENAI_API_KEY) return process.env.OPENAI_API_KEY;
+  for (const p of [resolve(V4_ROOT, '../.env'), resolve(V4_ROOT, '.env'), resolve(homedir(), '.airaider/openai.env')]) {
+    try {
+      const m = readFileSync(p, 'utf8').match(/OPENAI_API_KEY\s*=\s*"?([^"\n]+)"?/);
+      if (m) return m[1]!.trim();
+    } catch { /* next */ }
+  }
+  return null;
+}
+
+export const openaiTransport = (key: string): Transport => (p, model) => callOpenai(key, p, model);
+
+/** append one call to saves/ai-calls.jsonl (gitignored): the full prompt and raw answer, so the prose can be read later */
+export function logToFile(rec: AiCallRecord, path = CALL_LOG): void {
+  if (!existsSync(dirname(path))) mkdirSync(dirname(path), { recursive: true });
+  appendFileSync(path, JSON.stringify(rec) + '\n');
+}
+export function readLog(path = CALL_LOG): AiCallRecord[] {
+  if (!existsSync(path)) return [];
+  return readFileSync(path, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l) as AiCallRecord);
+}

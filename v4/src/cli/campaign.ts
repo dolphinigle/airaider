@@ -3,7 +3,7 @@
 
 import { FAMILIES } from '../engine/data/foes';
 import { TRAITS } from '../engine/data/traits';
-import { beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
+import { skinned, beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
 import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Unit } from '../engine/types';
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI, skillLabel } from '../engine/text';
 import {
@@ -26,6 +26,7 @@ function header(camp: Campaign): string {
   return `══ Week ${camp.week} · 💰 ${camp.gold} gold · Prestige ${roman(camp.tier)} ${titleOf(camp.tier)} (${deed}) · 🎟 ${camp.tickets.length} ticket${camp.tickets.length === 1 ? '' : 's'}${cur ? ' · ' + cur : ''} · ${bedsInfo(camp)} · squads of ${squadSize(camp.tier)}`;
 }
 const kitText = (k: Kit | undefined): string => (k ? `${k.name} Lv ${k.level} ${stars(k.star)}${k.mods.length ? ' (' + kitModsText(k) + ')' : ''}` : 'no kit');
+const kitFlavor = (k: Kit | undefined): string => (k?.line ? ` · "${k.line}"` : '');
 
 /** the node line as the card shows it: ??? stays hidden unless revealed; a check shows its skill icon */
 export function nodeLine(q: Quest, run?: QuestRun | null): string {
@@ -118,6 +119,7 @@ export function renderCampaign(state: GameState, cs: Choice[]): string {
       const plan = camp.plan!, q = camp.board.find(x => x.id === plan.quest) ?? camp.reserve!;
       out.push('QUEST PREVIEW');
       out.push(...questCard(q, camp, '   '));
+      if (q.text.image) out.push(`    🖼 ${q.text.image}`);
       const checks = q.nodes.filter(n => n.check && !n.hidden).map(n => n.check!);
       const pool = (plan.squad.length ? plan.squad.map(id => camp.roster.find(u => u.id === id)!) : camp.roster).filter(u => !u.dead);
       for (const ck of checks) { // the engine sends the goer with the best chance (D-0126)
@@ -235,8 +237,8 @@ function recruitCard(camp: Campaign, u: Unit, tag: string): string[] {
 function mercDetail(u: Unit): string[] {
   const c = u.career, i = c?.info;
   const st = u.stats ? Object.entries(u.stats).map(([k, v]) => `${k} ${v}${i?.talents.includes(k as never) ? (i.talents[0] === i.talents[1] ? '++' : '+') : ''}`).join(' ') : '';
-  const bs = (i?.battle ?? []).map(k => `${k.name} Lv ${u.skills?.[k.name]?.level ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
-  const cs = (i?.checks ?? []).map(k => `${SKILL_EMOJI[k.name] ?? ''}${k.name} Lv ${c?.checks[k.name] ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
+  const bs = (i?.battle ?? []).map(k => `${skinned(u, k.name)} Lv ${u.skills?.[k.name]?.level ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
+  const cs = (i?.checks ?? []).map(k => `${SKILL_EMOJI[k.name] ?? ''}${skinned(u, k.name)} Lv ${c?.checks[k.name] ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
   const out = [`  Stats: ${st} · ❤ ${u.maxHp} max HP`, `  Battle: ${bs.join(' · ')}`, `  Checks: ${cs.join(' · ')}`];
   const picks = u.career && levelsReady(u) ? levelUpPicks(u) : [];
   if (picks.length) { // revealed at the pick (D-0104)
@@ -252,8 +254,9 @@ function mercScreen(camp: Campaign, u: Unit): string[] {
   const out = [`MERC #${n} ${u.emoji} ${u.name} · Lv ${u.level} ${stars(u.star ?? 1)} · ${c.info.gender} ${c.info.people ?? ''} ${c.info.race} ${c.info.background}${c.line ? ' · ' + c.line : ''}`];
   out.push(`  XP ${c.xp}/${xpToNext(u.level)}${levelsReady(u) ? ` · ⬆ LEVEL UP ready (${trainPrice(u)} gold at the Training Hall)` : ''} · quests won ${c.quests} · ❤ ${u.maxHp} max · 😰${u.stress}`);
   out.push(`  Injuries ${u.injuries.length}/3: ${u.injuries.map(x => `${INJURIES[x]?.emoji ?? ''}${x} (${INJURIES[x]?.text ?? ''})`).join(' · ') || 'none'}`);
+  if (c.image) out.push(`  🖼 ${c.image}`);
   out.push(...mercDetail(u));
-  out.push(`  Kit (worn): ${kitText(u.kit)}${u.kit?.traits.length ? ' · traits ' + u.kit.traits.join(', ') : ''} · coin cap ${kitCoinCap(u) ?? '—'}`);
+  out.push(`  Kit (worn): ${kitText(u.kit)}${u.kit?.traits.length ? ' · traits ' + u.kit.traits.join(', ') : ''} · coin cap ${kitCoinCap(u) ?? '—'}${kitFlavor(u.kit)}`);
   (c.locker ?? []).forEach((k, i) => out.push(`  Locker w${i + 1}: ${kitText(k)}${(camp.hones ?? 0) ? ` · hone ${Math.round(honeChance(k.star) * 100)}%` : ''}`));
   out.push(`  Abilities (${u.equipped.length}/4 equipped${c.manualEquip ? ', your pick' : ', auto'}):`);
   u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name} (${skillLabel(a)})${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}`));

@@ -1,10 +1,14 @@
 // Shared campaign UI pieces: portraits and figures in three poses, bars, quest cards, the roster bar. Display only.
-import { useEffect, useState, type DragEvent, type ReactNode } from 'react';
+import { useEffect, useState, type CSSProperties, type DragEvent, type ReactNode } from 'react';
 import { levelsReady, xpToNext } from '../engine/index';
 import type { Campaign as Camp, Choice, Quest, QuestRun, Ticket, Unit } from '../engine/types';
 import { FAMILY_EMOJI } from '../engine/text';
-import { FAMILY_COLOR, loadManifest, type Manifest } from './look';
+import { FAMILY_COLOR, loadManifest, spriteTint, type Manifest } from './look';
+
+/** a mage's element tint as a CSS variable: each figure rule composes it with its own filter (`var(--tint,) …`) */
+const tintStyle = (u: Unit): CSSProperties | undefined => { const t = spriteTint(u); return t ? ({ ['--tint' as string]: t } as CSSProperties) : undefined; };
 import { familyDefense, nodeViews, poseUrl, stars, type Pose } from './camp-look';
+import { AiText, aiId } from './text-ai';
 
 export const byId = (camp: Camp, id: string): Unit | undefined => camp.roster.find(u => u.id === id);
 
@@ -19,7 +23,7 @@ export function Portrait({ u, m, pose = 'idle', className = '' }: { u: Unit; m: 
   const url = poseUrl(m, u, pose);
   return (
     <div className={`cportrait ${className} ${u.dead ? 'is-dead' : ''}`}>
-      {url && !bad ? <img src={url} alt="" draggable={false} onError={() => setBad(true)} /> : <span className="emo">{u.emoji}</span>}
+      {url && !bad ? <img src={url} alt="" draggable={false} onError={() => setBad(true)} style={tintStyle(u)} /> : <span className="emo">{u.emoji}</span>}
     </div>
   );
 }
@@ -27,7 +31,7 @@ export function Portrait({ u, m, pose = 'idle', className = '' }: { u: Unit; m: 
 export function Figure({ u, m, pose = 'idle', className = '' }: { u: Unit; m: Manifest | null; pose?: Pose; className?: string }) {
   const [bad, setBad] = useState(false);
   const url = poseUrl(m, u, pose);
-  return url && !bad ? <img className={`cfigure ${className}`} src={url} alt="" draggable={false} onError={() => setBad(true)} /> : <div className={`cfigure emoji ${className}`}>{u.emoji}</div>;
+  return url && !bad ? <img className={`cfigure ${className}`} src={url} alt="" draggable={false} onError={() => setBad(true)} style={tintStyle(u)} /> : <div className={`cfigure emoji ${className}`}>{u.emoji}</div>;
 }
 
 export function Pips({ stress }: { stress: number }) {
@@ -77,13 +81,13 @@ export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Qu
       <div className="qc-pin" />
       {q.deed && <div className="qc-deed" title="Winning this fulfils the next Prestige deed">📜 DEED</div>}
       <div className="qc-top">
-        <span className="qc-emoji emo">{q.text.emoji}</span>
+        <AiText id={aiId.quest(q.id)} className="qc-emoji emo">{q.text.emoji}</AiText>
         <div className="qc-titles">
-          <div className="qc-title">{q.text.title}</div>
+          <div className="qc-title"><AiText id={aiId.quest(q.id)} quill>{q.text.title}</AiText></div>
           <div className="qc-meta">Lv {q.level} · <span className="qc-stars">{stars(q.star)}</span> · {q.length}</div>
         </div>
       </div>
-      <div className="qc-hook">{q.text.hook}</div>
+      <div className="qc-hook"><AiText id={aiId.quest(q.id)}>{q.text.hook}</AiText></div>
       <div className="qc-line">
         {nodes.map((n, i) => (
           <span key={i} className="qc-node-wrap">
@@ -126,7 +130,7 @@ export function RosterBar({ camp, m, onClick, badge, selected, draggable, label,
               draggable={drag} onDragStart={(e: DragEvent) => { e.dataTransfer.setData('text/merc', u.id); e.dataTransfer.effectAllowed = 'move'; }}>
               <Portrait u={u} m={m} pose={u.dead || u.deathsDoor ? 'hurt' : 'idle'} />
               <div className="rc-info">
-                <div className="rc-name">{u.name}</div>
+                <div className="rc-name"><AiText id={aiId.recruit(u.id)}>{u.name}</AiText></div>
                 <div className="rc-lv">Lv {u.level} <span className="stars">{stars(u.star ?? 1)}</span>{b && <span className={`rc-badge ${b.cls}`}>{b.text}</span>}</div>
                 {!u.dead && <HpBar u={u} />}
                 {!u.dead && <div className="rc-row"><Pips stress={u.stress} />{u.injuries.length > 0 && <span className="rc-inj" title={u.injuries.join(', ')}>🩹{u.injuries.length}</span>}</div>}

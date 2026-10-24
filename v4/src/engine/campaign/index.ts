@@ -6,6 +6,7 @@ import type { Campaign, Choice, Command, GameEvent, GameState, Quest, Unit } fro
 import { fightStep } from '../fight';
 import { newBoard, roman, squadSize, TITLES } from './board';
 import { actsFront, starters } from './career';
+import { recruitRequest } from '../text/ai';
 import { afterQuestFight, depart, enterNode, goers, restOthers, retreatQuest } from './run';
 import { actionChoices, baseStep, baseWeekEnd, busy, ensureBase, mercOpenChoices, restock, shopChoices, weekMercChoices } from '../base';
 
@@ -17,6 +18,8 @@ export function newCampaign(state: GameState, ev: GameEvent[]): void {
     tickets: [], board: [], reserve: null, phase: 'week', plan: null, run: null, last: null, history: [], deedWeek: 0, avoid: [], freeTicket: false,
   };
   camp.roster = starters(state.rng);
+  for (const u of camp.roster) u.career!.line ??= `Ex-${u.career!.info.background.toLowerCase()}. One of the first to sign on.`; // fallback (no rng drawn)
+  for (const u of camp.roster) recruitRequest(camp, u, { rng: state.rng, star: u.star ?? 1, facts: {}, found: null, fixed: true }); // starters: skills stay the engine's (the front-rank rule), the AI writes the rest
   ensureBase(camp);
   restock(state.rng, camp);
   camp.board = newBoard(state.rng, camp);
@@ -169,6 +172,7 @@ function fill(camp: Campaign): void {
 function nextWeek(state: GameState, camp: Campaign, ev: GameEvent[]): void {
   camp.week++;
   camp.last = null;
+  camp.endedFight = null;
   for (const u of camp.roster) if (!u.dead) { u.hp = u.maxHp; u.deathsDoor = false; } // working: wounds close overnight; every quest starts at full HP anyway (D-0163), so the roster shows it
   if (camp.board.length) ev.push({ t: 'info', text: `Expired: ${camp.board.map(q => q.text.title).join(', ')}.` });
   if (camp.reserve && camp.reserve.expires < camp.week) { ev.push({ t: 'info', text: `The reserved ${camp.reserve.text.title} expires.` }); camp.reserve = null; }

@@ -14,6 +14,7 @@ import { newFightState } from '../fight/setup';
 import type { Ctx } from '../fight/core';
 import { INJURIES } from '../data/injuries';
 import * as T from '../text';
+import { kitRequest } from '../text/ai';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, hirePrice, honePrice, lvl, medianLevel, mineRate, mineStar,
   prestigeInfo, prestigePrice, shopPrice, slots, stockCapBonus, stockSize, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice,
@@ -22,7 +23,7 @@ import { hone, honeChance, kitModsText, makeKit, wear, wearNew } from './gear';
 import { accept, acceptBlock, dismiss, expirePending, livingCount, pendingPrice, pull, shortHanded } from './recruit';
 
 export * from './economy';
-export { honeChance, kitModsText, mercFit } from './gear';
+export { forgePreview, honeChance, kitModPool, kitModsText, mercFit, type ForgePreview } from './gear';
 export { pendingPrice, acceptBlock, livingCount, shortHanded } from './recruit';
 
 /** an item's price; working (a wipe never locks the player out, base.md): short-handed, with no recruit ticket and no gold for the
@@ -312,6 +313,7 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       camp.gold -= price;
       camp.materials!.splice(mi, 1);
       const scrapped = wearNew(u, kit);
+      kitRequest(camp, u, kit, m.name); // step 4: the AI names and flavors the kit (equipment.md)
       ev.push({ t: 'info', text: `⚒ The Forge turns ${m.name} into ${u.name}'s new kit: Lv ${kit.level} ${stars(kit.star)}, ${kitModsText(kit)} (${price} gold).${scrapped ? ` The locker is full: ${scrapped} is scrapped.` : ''}` });
       return true;
     }

@@ -75,6 +75,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
     else setLocal('barracks');
     if (cmds.length) onCmds(cmds);
   };
+  const [hov, setHov] = useState<string | null>(null);
   const selUnit = engineMerc ? byId(camp, engineMerc) ?? null : deadSel ? byId(camp, deadSel) ?? null : null;
   return (
     <div className="hub">
@@ -82,14 +83,23 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
         <TownBackdrop />
         <PrestigeBanner camp={camp} onClick={() => click('prestige')} />
         {SPOTS.map(s => {
-          const b = BUILDINGS.find(x => x.key === s.key)!, st = status(s.key), k = s.key as Exclude<BKey, 'prestige'>;
+          const k = s.key as Exclude<BKey, 'prestige'>;
           const style: CSSProperties = { left: `${s.left}%`, bottom: `${s.bottom}%`, height: `${s.h}%`, zIndex: s.z, aspectRatio: String(artRatio(k)) };
           return (
-            <div key={s.key} className={`bld bld-${s.key} ${st.hot ? 'hot' : ''}`} style={style} onClick={() => click(s.key)}>
+            <div key={s.key} className={`bld bld-${s.key} ${status(s.key).hot ? 'hot' : ''} ${hov === s.key ? 'hov' : ''}`} style={style} onClick={() => click(s.key)}
+              onMouseEnter={() => setHov(s.key)} onMouseLeave={() => setHov(h => (h === s.key ? null : h))}>
               <BuildingArt k={k} lit />
               {s.key === 'tavern' && <div className="smoke"><i /><i /><i /></div>}
               {s.key === 'forge' && <div className="sparks"><i /><i /><i /><i /></div>}
-              <div className="sign">
+            </div>
+          );
+        })}
+        {SPOTS.map(s => { // the signs hang in their own layer, above every roof (a front building never hides a back one's sign)
+          const b = BUILDINGS.find(x => x.key === s.key)!, st = status(s.key), k = s.key as Exclude<BKey, 'prestige'>;
+          const style: CSSProperties = { left: `${s.left}%`, bottom: `${s.bottom}%`, height: `${s.h}%`, aspectRatio: String(artRatio(k)) };
+          return (
+            <div key={s.key} className={`bld-tag tag-${s.key} ${st.hot ? 'hot' : ''} ${hov === s.key ? 'hov' : ''}`} style={style}>
+              <div className="sign" onClick={() => click(s.key)} onMouseEnter={() => setHov(s.key)} onMouseLeave={() => setHov(h => (h === s.key ? null : h))}>
                 <span className="sign-ico emo">{b.icon}</span>
                 <span className="sign-name">{b.name}<small>{camp.buildings[b.name] != null ? ` ${roman(camp.buildings[b.name]!)}` : ''}</small></span>
                 <span className="sign-sub">{st.text}</span>

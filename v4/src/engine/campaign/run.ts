@@ -12,6 +12,7 @@ import { order, stat, type Ctx } from '../fight/core';
 import { H } from '../fight/hooks';
 import { addStress, mercHpLoss } from '../fight/damage';
 import * as T from '../text';
+import { reapplyFoeText, runRequest } from '../text/ai';
 import { bankSkillXp, beneath, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
 import { genericTicket, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
@@ -49,6 +50,7 @@ export function depart(s: GameState, camp: Campaign, q: Quest, squad: string[], 
   q.nodes.forEach((n, i) => { const k = fightKind(n.kind); if (k) run.packs[i] = pack(s, camp, q, k, q.star); });
   camp.run = run;
   camp.phase = 'quest';
+  runRequest(camp, run); // step 4: the run's lines, ticket lines, foe names and flavors (D-0120, quests.md Text)
   say(run, ev, T.startLine(q.text.title, squad.length));
   const proud = squad.map(id => byId(camp, id)).filter(u => beneath(u.level, q.level)[0]);
   if (proud.length) say(run, ev, T.beneathLine(proud.map(u => u.name), q.level, beneath(Math.max(...proud.map(u => u.level)), q.level)[0]));
@@ -69,7 +71,8 @@ export function enterNode(s: GameState, camp: Campaign, ev: GameEvent[]): void {
   const k = fightKind(n.kind);
   if (k) {
     const p = run.packs[i]!;
-    n.line = T.fightLine(s.rng, q.family, p.units.length, n.kind);
+    n.line = T.fightLine(s.rng, q.family, p.units.length, n.kind); // drawn either way, so AI text never shifts the rolls
+    if (n.aiLine) n.line = `${n.aiLine}   ⚔ ${p.units.length} ${T.PLURAL[q.family] ?? q.family}`; // the engine prints the count
     say(run, ev, `${n.line}${p.star > q.star ? ' (+1★)' : ''}`);
     const boon = run.boon;
     delete run.boon;
@@ -110,7 +113,7 @@ function resolveCheck(s: GameState, camp: Campaign, c: Ctx, ev: GameEvent[]): vo
     } else if (ck.fail === 'stress') addStress(c, u, C.checkStress);
     else { // the next fight's pack gets +1★, rebuilt now (it was built at departure, unseen)
       const j = q.nodes.findIndex((x, k) => k > i && fightKind(x.kind));
-      if (j >= 0) run.packs[j] = pack(s, camp, q, fightKind(q.nodes[j]!.kind)!, run.packs[j]!.star + 1);
+      if (j >= 0) { run.packs[j] = pack(s, camp, q, fightKind(q.nodes[j]!.kind)!, run.packs[j]!.star + 1); reapplyFoeText(run, j); } // step 4: AI names and picks hold
     }
     if (ck.fail !== 'stress') addStress(c, u, P.stressCheckFail); // a failed check +5, unless its outcome is already stress (D-0150)
   }
@@ -140,6 +143,7 @@ export function afterQuestFight(s: GameState, camp: Campaign, ev: GameEvent[]): 
   }
   run.squad = [...line.filter(id => run.squad.includes(id)), ...run.squad.filter(id => !line.includes(id))];
   const result = f.result;
+  camp.endedFight = f; // its last frame stays viewable (the GUI's after-fight screen)
   s.fight = null;
   s.screen = 'campaign';
   if (result === 'win') { run.fightsWon++; nodeDone(s, camp, ev); return; }
@@ -156,7 +160,8 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
   const run = camp.run!, q = run.quest, alive = goers(camp, run), c = squadCtx(s, camp, run, ev);
   const lines: string[] = [];
   const log = (t: string): void => { lines.push(t); ev.push({ t: 'info', text: t }); };
-  log(T.endLine(outcome, q.place, q.goal));
+  const ai = run.text?.[outcome];
+  log(ai ? `${outcome === 'win' ? '🏁 QUEST COMPLETE.' : outcome === 'retreat' ? '🏳' : '☠'} ${ai}` : T.endLine(outcome, q.place, q.goal));
   let gold = run.gold, tickets: Ticket[] = run.tickets;
   if (outcome === 'retreat') for (const u of alive) { // +20 stress to every goer, no new injuries (working: capped at 100, no HP loss)
     const was = u.stress;

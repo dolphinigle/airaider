@@ -330,7 +330,8 @@ describe('a campaign with a simple base policy plays through choices only', () =
     }
     if (k.phase === 'week') {
       visited.length = 0;
-      return by(c => c.cmd.t === 'setAction' && c.cmd.action === 'infirmary') ?? by(c => c.cmd.t === 'setAction' && c.cmd.action === 'tavern' && (k.roster.find(u => u.id === (c.cmd as { merc: string }).merc)?.stress ?? 0) >= 60)
+      const resting = (c: Choice): boolean => c.cmd.t === 'setAction' && !k.actions?.[c.cmd.merc]; // book each merc once (no infirmary ⇄ tavern ping-pong)
+      return by(c => resting(c) && c.cmd.t === 'setAction' && c.cmd.action === 'infirmary') ?? by(c => resting(c) && c.cmd.t === 'setAction' && c.cmd.action === 'tavern' && (k.roster.find(u => u.id === (c.cmd as { merc: string }).merc)?.stress ?? 0) >= 60)
         ?? by(c => c.id === 'q1') ?? by(c => c.id === 'q2') ?? by(c => c.id === 'q3') ?? by(c => c.id === 'qR') ?? by(c => c.id === 'skip')!;
     }
     if (k.phase === 'shop') {

@@ -4,22 +4,23 @@
 import { P } from '../params';
 import * as R from '../rng';
 import type { RngState } from '../rng';
-import type { Campaign, Kit, KitMod, Material, Ticket, Unit } from '../types';
+import type { Campaign, GameState, Kit, KitMod, Material, Ticket, Unit } from '../types';
 import { ability } from '../data/abilities';
 import { applyMods } from '../data/abilityMods';
 import { KIT_MOD_LIST, KIT_MODS, MATERIAL_TRAITS, fitInfo, type KitModDef } from '../data/kitmods';
 import { ownSkills, rebuild } from '../campaign/career';
 import * as T from '../text';
-import { gearMax } from './economy';
+import { forgePrice, gearMax } from './economy';
 
 const B = P.base;
 
 export const nextId = (camp: Campaign): number => { camp.nextId = (camp.nextId ?? 1) + 1; return camp.nextId - 1; };
 
 /** material traits: count from the ticket (1–3, D-0144), the traits engine-picked from a deal of count + 2 (the AI's pick in step 4, D-0143) */
-export function rollMaterial(r: RngState, camp: Campaign, t: Ticket): Material {
+export function rollMaterial(r: RngState, camp: Campaign, t: Ticket, dealt?: string[]): Material {
   const count = Number(t.facts.traits ?? 1), star = t.star + Number(t.facts.bonus ?? 0), level = Number(t.facts.level ?? t.level ?? 1);
-  const traits = R.shuffle(r, MATERIAL_TRAITS).slice(0, count + 2).slice(0, count);
+  const deal = R.shuffle(r, MATERIAL_TRAITS).slice(0, count + 2), traits = deal.slice(0, count);
+  dealt?.push(...deal); // the AI's menu (step 4)
   return { id: nextId(camp), name: T.materialName(traits, Math.min(5, star)), level, star: Math.min(5, star), traits };
 }
 /** a material ticket's trait count, 1: 45% · 2: 40% · 3: 15%, independent of star (D-0144) */
@@ -45,8 +46,7 @@ export function mercFit(u: Unit): ReturnType<typeof fitInfo> {
  * adds +10 split among its fitting mods; one weighted draw per mod, no mod twice (D-0139 → D-0197).
  */
 export function rollKitMods(r: RngState, u: Unit, traits: string[], n: number): KitMod[] {
-  const f = mercFit(u), skills = ownSkills(u);
-  const pool = KIT_MOD_LIST.filter(m => (!m.fits || m.fits(f)) && (!m.skill || skills.length));
+  const skills = ownSkills(u), pool = kitModPool(u);
   const w = new Map<KitModDef, number>(pool.map(m => [m, 1]));
   for (const t of traits) { const own = pool.filter(m => m.trait === t); for (const m of own) w.set(m, w.get(m)! + B.traitWeight / own.length); }
   const out: KitMod[] = [];
@@ -56,6 +56,30 @@ export function rollKitMods(r: RngState, u: Unit, traits: string[], n: number): 
     out.push(m.skill ? { id: m.id, skill: R.pick(r, skills) } : { id: m.id });
   }
   return out;
+}
+
+/** the kit mods that fit the merc (D-0139 → D-0197): the pool the forge draws from */
+export function kitModPool(u: Unit): KitModDef[] {
+  const f = mercFit(u), skills = ownSkills(u);
+  return KIT_MOD_LIST.filter(m => (!m.fits || m.fits(f)) && (!m.skill || skills.length));
+}
+
+/** what forging this material for this merc would make, before the rolls: for the GUI's anvil preview (one place for the rule) */
+export interface ForgePreview {
+  level: number; star: number; price: number; capped: boolean;  // capped: the material's level is above the Forge's highest kit level
+  modOdds: number[];                                           // D-0141: % chance of 0, 1, 2 … mods by the material's star
+  pool: KitModDef[];                                           // every mod that fits the merc
+  favoured: KitModDef[];                                       // the fitting mods the material's traits weight up
+}
+export function forgePreview(state: Pick<GameState, 'campaign'>, materialId: number, mercId: string): ForgePreview | null {
+  const camp = state.campaign, m = camp?.materials?.find(x => x.id === materialId), u = camp?.roster.find(x => x.id === mercId);
+  if (!camp || !m || !u) return null;
+  const level = Math.min(m.level, gearMax(camp)), pool = kitModPool(u);
+  return {
+    level, star: m.star, price: forgePrice(level, m.star), capped: m.level > level,
+    modOdds: [...(B.modCount[Math.round(m.star * 2) / 2] ?? B.modCount[1]!)],
+    pool, favoured: pool.filter(md => m.traits.includes(md.trait)),
+  };
 }
 
 /** the kit a material makes for this merc: level from the material (≤ the Forge's highest gear level), star and mods rolled */

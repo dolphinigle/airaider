@@ -411,13 +411,15 @@ export interface Career {
   locker?: Kit[];                    // spare kits, up to 3 (equipment.md: locker of 4, 1 worn)
   manualEquip?: boolean;             // the player changed the equip: level ups keep it and only fill empty slots
   stats0?: Stats;                    // the recruit's Lv 1 stats (a star-up resets the level, D-0156)
-  line?: string;                     // the recruit's description (D-0149; fallback text until step 4)
+  line?: string;                     // the recruit's description (D-0149; fallback text, AI text from step 4)
+  image?: string;                    // the recruit's stored image line (D-0149; AI only)
+  skins?: Record<string, string>;    // core skill → the merc's exact skill name (D-0021: only the core counts; the exact name colors text)
 }
 
 /** one kit mod: a key into KIT_MODS (data/kitmods.ts); `skill` for "+2 to one skill the merc has" */
 export interface KitMod { id: string; skill?: string }
 /** a merc's bound kit (equipment.md, D-0135 → D-0197): level caps battle coins, star and mods from the material */
-export interface Kit { id: string; name: string; level: number; star: number; mods: KitMod[]; traits: string[] }
+export interface Kit { id: string; name: string; level: number; star: number; mods: KitMod[]; traits: string[]; line?: string } // line: the AI's flavor line
 /** a bought material, ready for the Forge (D-0143, D-0144) */
 export interface Material { id: number; name: string; level: number; star: number; traits: string[] }
 /** a pulled ticket waiting for its gold (hire / buy) until the end of the next week (D-0163) */
@@ -450,6 +452,7 @@ export interface QuestNode {
   ticket?: number;                   // index into Quest.tickets: found here (a boss holds one)
   check?: QuestCheck;
   line: string;                      // the node's fallback line (fights: written at departure from the pack)
+  aiLine?: string;                   // fight nodes: the run call's line (step 4); the engine appends the family and count tag
 }
 export type QuestLength = 'Short' | 'Medium' | 'Long';
 export interface Quest {
@@ -469,7 +472,7 @@ export interface Quest {
   nodes: QuestNode[];
   deed: boolean;                     // winning it fulfils the next tier's deed (D-0134); re-tagged when the next deed changes
   slot?: number;                     // its board number (1–3), kept when other quests leave the board
-  text: { title: string; hook: string; emoji: string };
+  text: { title: string; hook: string; emoji: string; image?: string }; // image: the stored image line (AI only, quests.md Text)
 }
 export interface QuestPack { units: Unit[]; templates?: Record<string, Unit>; text: string; sig: string; star: number }
 export interface QuestRun {
@@ -485,6 +488,8 @@ export interface QuestRun {
   boon?: { side: Side; token: TokenKind }; // a check pass: a token at the next fight's start
   goldInc: number;                   // the squad's increased quest gold (CHA summed, Greedy / Temperate)
   lines: string[];                   // the run's lines so far
+  text?: { start?: string; win?: string; retreat?: string; wipe?: string; // the run call's lines (step 4); fallback text when absent
+    foes?: Record<string, { name?: string; picks: Record<string, string> }> }; // AI foe names and flavor picks by design, for a pack rebuilt later (+1★)
 }
 export type QuestOutcome = 'win' | 'retreat' | 'wipe';
 export interface QuestResult {
@@ -529,7 +534,47 @@ export interface Campaign {
   starUps?: number[];                // currency: star-ups by tier (the max star each reaches, D-0152)
   mineAcc?: number;                  // the Mine's ticket progress (a ticket at 1)
   nextId?: number;                   // ids for pending, materials, kits
+  endedFight?: FightState | null;    // the quest fight that just ended, its last frame (the GUI shows it until dismissed); cleared at the week's turn
+  // --- step 4: AI text (ARCHITECTURE.md "AI text"): what the engine made that wants AI text, with the inputs it dealt
+  ai?: AiRequest[];
 }
+
+// ============================================================ AI text requests (step 4, D-0208; design/ai.md)
+// The engine records a request when it makes something that wants AI text and uses its fallback text meanwhile. An orchestrator
+// outside the engine (src/ai) reads the requests, calls the model and sends back { t: 'aiText', id, out }; the engine checks `out`
+// against the request (picks must come from the dealt menus) and stores what passes. No request ever holds a number for the model.
+
+/** a foe design's ability slot with its equal-price flavor menu (D-0120); the first option is the slot's current flavor */
+export interface AiFoeSlot { ability: string; name: string; menu: string[] }
+/** one foe design in a quest's packs (every unit of that design shares its name and picks) */
+export interface AiFoe {
+  key: string; role: string; slots: AiFoeSlot[];
+  family: string;                  // its own family (a pack may borrow a guest from another, enemies.md)
+  at: number[];                    // the node indexes of the fights it is in; empty for a foe only called up mid-fight (a summon)
+}
+export interface AiRunNode { kind: NodeKind; fight?: string; skill?: string; pass?: CheckPass; fail?: CheckFail } // fight: "3 Undead" (family and count, quests.md Text); a check's outcomes
+export interface AiRunTicket { node: number; kind: TicketKind; facts: string } // facts as words: "orc woman, ex-thief, Dual Wield"
+export type AiRequest =
+  | { id: string; kind: 'quest'; quest: number; family: string; place: string; goal: string; atoms: string[] }
+  | { id: string; kind: 'run'; quest: number; title: string; hook: string; family: string; place: string; goal: string; atoms: string[];
+      nodes: AiRunNode[]; tickets: AiRunTicket[]; foes: AiFoe[] }
+  | { id: string; kind: 'recruit'; merc: string; race: string; people: string | null; gender: string; background: string; traits: string[];
+      found: string | null;            // the ticket line it was pulled from (D-0149)
+      keepsake: string;                // a dealt keepsake word for the image line (variety from dealt inputs)
+      initial: string;                 // a dealt opening for the name, a letter or a consonant and vowel (same reason)
+      atom: string;                    // a dealt keyword atom for the description's deed (same reason: cheap models give one trait one deed)
+      weapon: string | null;           // the ticket's weapon skill: a starting skill (D-0160)
+      fixed: boolean;                  // skills are the engine's (starters): the AI writes only name, description, image and skins
+      deal: { battle: string[]; check: string[] }; // D-0114: the dealt skills
+      picks: AiSkillPicks;             // the engine's picks (the 'engine' switch and the fallback)
+      regen: { rng: RngState; star: number; facts: Record<string, string> } } // to rebuild the recruit on the AI's picks
+  | { id: string; kind: 'material'; material: number; found: string | null; count: number; deal: string[]; // D-0143 / D-0144
+      stuff: string }                  // a dealt base stuff word (iron, hide, bone…): variety from dealt inputs
+  | { id: string; kind: 'kit'; merc: string; kit: string; material: string; traits: string[]; mods: string[]; who: string;
+      weapon: string };                // the merc's own name for its weapon or magic skill (its skin), else the core skill; '' = bare hands
+export type AiKind = AiRequest['kind'];
+/** D-0114: the 2 starting battle skills and the Lv 3 offer, the 2 starting check skills and the Lv 5 offer */
+export interface AiSkillPicks { battle: string[]; lv3: string[]; checks: string[]; lv5: string[] }
 
 // ============================================================ commands, choices, events (ARCHITECTURE.md "The engine API")
 
@@ -564,7 +609,9 @@ export type Command =
   | { t: 'wear'; merc: string; kit: string }      // swap the worn kit with a spare (free between quests)
   | { t: 'equip'; merc: string; ability: string } // toggle an ability in the four equipped slots
   | { t: 'starUp'; merc: string; tier: number }   // use a star-up: +1★ up to the tier, the level resets (D-0152, D-0156)
-  | { t: 'prestige' };                            // buy the next Company Prestige tier (D-0134)
+  | { t: 'prestige' }                             // buy the next Company Prestige tier (D-0134)
+  // --- step 4: AI text, sent by the orchestrator (src/ai), never a choice; out = the model's validated JSON, null = keep the fallback
+  | { t: 'aiText'; id: string; out: Record<string, unknown> | null };
 
 export interface LandPreview { unit: string; what: string; pct: number }
 export interface ChoicePreview {

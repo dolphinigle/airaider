@@ -1,17 +1,9 @@
 // Campaign presentation lookups: buildings, which choices belong to which building, sprite poses, check moments. No rules here.
-import type { Choice, GameEvent, Quest, QuestRun, Unit } from '../engine/types';
+import type { Choice, GameEvent, Quest, QuestRun } from '../engine/types';
 import { FAMILIES } from '../engine/data/foes';
 import { NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
-import { spriteKey, type Manifest } from './look';
 
-export type Pose = 'idle' | 'attack' | 'hurt';
-/** every placeholder sprite has three poses (D-0210): base, attacking, damaged */
-export function poseUrl(m: Manifest | null, u: Unit, pose: Pose = 'idle'): string | null {
-  const e = m?.[spriteKey(u)] as (Manifest[string] & { poses?: Record<string, string> }) | undefined;
-  if (!e) return null;
-  const file = pose === 'idle' ? e.file : e.poses?.[pose] ?? e.file;
-  return `/sprites/${file}`;
-}
+export { poseUrl, type Pose } from './look'; // the three-pose helper is shared with the fight screen
 
 export const stars = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 

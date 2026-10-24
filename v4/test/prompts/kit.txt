@@ -1,0 +1,29 @@
+# kit prompt · request kit:k99 · seed 7 (this header is not sent)
+
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A mercenary's new kit (their whole set of arms and armor), just forged, for a human man who fights with a single weapon.
+Material: Lucky Sturdy iron: Lucky (charmed), Sturdy (tough and solid).
+
+name: the kit's title on the merc's sheet, 2 to 4 words; it can nod to the material, the weapon or the owner.
+line: the flavor text under the title, one short sentence on how it looks or feels, plain and a little wry.
+
+=== response_format json_schema (strict)
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "line"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "line": {
+      "type": "string"
+    }
+  }
+}

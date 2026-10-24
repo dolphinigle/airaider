@@ -11,6 +11,7 @@ import { RACE_WEIGHT, type Race } from '../data/mercgen';
 import { SKILLS } from '../data/abilities';
 import { traitsOf } from '../data/traits';
 import * as T from '../text';
+import { questRequest } from '../text/ai';
 
 const C = P.camp;
 
@@ -189,6 +190,6 @@ export function newBoard(r: RngState, camp: Campaign): Quest[] {
     }
     if (board.some(q => q.deed)) camp.deedWeek = camp.week;
   }
-  board.forEach((q, i) => { q.slot = i + 1; });
+  board.forEach((q, i) => { q.slot = i + 1; questRequest(camp, q); }); // step 4: each card wants its AI text (quests.md Text)
   return board;
 }

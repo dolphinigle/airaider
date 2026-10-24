@@ -1,0 +1,70 @@
+# recruit prompt · request recruit:m4 · seed 7 · recruitSkills=engine (this header is not sent)
+
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A recruit's hire card. Who: orc man, ex-merchant. Traits: Humble, Sharp-eyed.
+Found: An orc merchant with a two-handed skill offers to join in the crypt.
+Skills: starts with Two-handed (weapon), Retaliation (striking back), Streetwise, Perception; may learn Dark (magic), Stealth (sneaking), Doctor (healing), Persuasion, Survival, Lore later.
+
+skins: for each of the 10 skills above, the name this merc's sheet shows beside it, 1 or 2 plain words: their weapon, their school of magic, or their word for the knack.
+name: a given name that fits them, starting with Ha.
+description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed with fog in it that shows a trait, a habit today that shows another; the traits stay unnamed.
+image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the bead string they carry, wear and tear.
+
+=== response_format json_schema (strict)
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "skins",
+    "name",
+    "description",
+    "image"
+  ],
+  "properties": {
+    "skins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "skill",
+          "skin"
+        ],
+        "properties": {
+          "skill": {
+            "type": "string",
+            "enum": [
+              "Two-handed",
+              "Retaliation",
+              "Dark",
+              "Stealth",
+              "Doctor",
+              "Streetwise",
+              "Perception",
+              "Persuasion",
+              "Survival",
+              "Lore"
+            ]
+          },
+          "skin": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    }
+  }
+}

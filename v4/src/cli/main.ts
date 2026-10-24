@@ -9,6 +9,10 @@ import type { Choice, FightKind, GameEvent, GameState, Mode } from '../engine/ty
 import { autoPick, campaignPick, newMem } from './policy';
 import { describe, eventLine, renderScreen } from './screen';
 import { FOE_MODS, splitMod } from '../engine/data/foes';
+import { aiRequests } from '../engine/index';
+import { settle, type AiOptions, type RecruitSkills } from '../ai/index';
+import { loadKey, logToFile, openaiTransport } from '../ai/node';
+import { ailog, recruitLab, renderPrompts } from './ailab';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
@@ -42,6 +46,24 @@ function apply(state: GameState, c: Choice): GameState {
   return r.state;
 }
 
+// ------------------------------------------------------------ AI text (step 4): --ai answers every waiting request after each step
+let AI: AiOptions | null = null;
+function aiSetup(flags: Record<string, string>): void {
+  if (flags.ai !== 'true' && flags.ai !== 'on') return;
+  const key = loadKey();
+  if (!key) { console.log('! --ai: no OPENAI_API_KEY found; fallback text only.'); return; }
+  const rs = flags['recruit-skills'];
+  if (rs && rs !== 'ai' && rs !== 'engine') throw new Error('--recruit-skills must be ai or engine');
+  AI = { transport: openaiTransport(key), onCall: r => logToFile(r), ...(rs ? { recruitSkills: rs as RecruitSkills } : {}) };
+}
+/** answer the engine's AI text requests (no-op without --ai); prints what the AI changed */
+async function withAi(state: GameState, print = true): Promise<GameState> {
+  if (!AI || !aiRequests(state).length) return state;
+  const r = await settle(state, AI);
+  if (print) printEvents(r.events);
+  return r.state;
+}
+
 function newOpts(flags: Record<string, string>): Parameters<typeof newGame>[0] {
   const kind = flags.kind as FightKind | undefined;
   if (kind && !['hallway', 'room', 'boss'].includes(kind)) throw new Error(`--kind must be hallway, room or boss`);
@@ -52,8 +74,10 @@ function newOpts(flags: Record<string, string>): Parameters<typeof newGame>[0] {
   };
 }
 
+/** a quest's own line (node, outcome, end), printed even in quiet mode when it comes out of a fight step */
+const questLine = (s: GameState, e: GameEvent): boolean => e.t === 'info' && !!(s.campaign?.run?.lines.includes(e.text) || s.campaign?.last?.lines.includes(e.text));
 /** auto-play whole campaign weeks; quiet prints only the campaign lines (no fight blow-by-blow) and one summary per week */
-function autoWeeks(state: GameState, weeks: number, quiet: boolean): GameState {
+async function autoWeeks(state: GameState, weeks: number, quiet: boolean): Promise<GameState> {
   const camp = () => state.campaign!, end = camp().week + weeks, mem = newMem();
   let steps = 0, weekSteps = 0, week = camp().week;
   while (camp().week < end) {
@@ -65,9 +89,9 @@ function autoWeeks(state: GameState, weeks: number, quiet: boolean): GameState {
     const inFight = fight || r.state.screen === 'fight';
     for (const e of r.events) {
       if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
-      else if (!quiet || !inFight || ['fightEnd', 'death', 'check'].includes(e.t)) { const l = eventLine(e); if (l) console.log(l); }
+      else if (!quiet || !inFight || ['fightEnd', 'death', 'check'].includes(e.t) || questLine(r.state, e)) { const l = eventLine(e); if (l) console.log(l); }
     }
-    state = r.state; steps++;
+    state = await withAi(r.state, !quiet || !inFight); steps++;
     if (camp().week !== week) {
       const k = camp(), alive = k.roster.filter(u => !u.dead);
       console.log(`=== end of week ${week}: ${k.gold} gold · Prestige ${k.tier} · ${alive.length} mercs (${alive.map(u => `${u.name} Lv${u.level} ${u.stress}s${u.injuries.length ? ' ' + u.injuries.length + 'inj' : ''}`).join(', ')}) · fallen ${k.roster.length - alive.length} · last: ${k.history.at(-1)?.week === week ? k.history.at(-1)!.outcome : 'no quest'}\n`);
@@ -82,14 +106,15 @@ function autoWeeks(state: GameState, weeks: number, quiet: boolean): GameState {
 async function main(): Promise<void> {
   const { cmd, rest, flags } = parseArgs(process.argv.slice(2));
   const path = flags.save ? resolve(process.cwd(), flags.save) : DEFAULT_SAVE;
+  aiSetup(flags);
   let state: GameState;
   switch (cmd) {
     case 'new': {
       const r = start(newOpts(flags));
-      state = r.state;
-      save(path, state);
-      console.log(`seed ${state.seed}${state.skirmish ? ' · ' + (state.skirmish.pack ?? '') : ' · campaign'}`);
+      console.log(`seed ${r.state.seed}${r.state.skirmish ? ' · ' + (r.state.skirmish.pack ?? '') : ' · campaign'}`);
       printEvents(r.events);
+      state = await withAi(r.state);
+      save(path, state);
       console.log(renderScreen(state, choices(state)));
       return;
     }
@@ -115,7 +140,7 @@ async function main(): Promise<void> {
       for (const key of rest) {
         const c = find(choices(state), key);
         if (!c) { console.log(`! No choice "${key}" now.`); break; }
-        state = apply(state, c);
+        state = await withAi(apply(state, c));
       }
       save(path, state);
       console.log(renderScreen(state, choices(state)));
@@ -123,21 +148,21 @@ async function main(): Promise<void> {
     }
     case 'auto': {
       state = load(path);
-      if (flags.weeks) { state = autoWeeks(state, Number(flags.weeks), flags.quiet !== 'false'); save(path, state); console.log(renderScreen(state, choices(state))); return; }
+      if (flags.weeks) { state = await autoWeeks(state, Number(flags.weeks), flags.quiet !== 'false'); save(path, state); console.log(renderScreen(state, choices(state))); return; }
       const n = Number(rest[0] ?? 1), mem = newMem();
       for (let i = 0; i < n; i++) {
         const cs = choices(state);
         if (flags.stop !== 'false' && i > 0 && (cs.every(c => c.cmd.t === 'newFight') || (state.mode === 'campaign' && state.screen !== 'fight'))) break; // stop at a fight's end unless --stop false
         const c = state.mode === 'campaign' ? campaignPick(state, cs, mem) : autoPick(cs);
         if (!c) break;
-        state = apply(state, c);
+        state = await withAi(apply(state, c));
       }
       save(path, state);
       console.log(renderScreen(state, choices(state)));
       return;
     }
     case 'play': {
-      state = existsSync(path) && !flags.seed ? load(path) : newGame(newOpts(flags));
+      state = await withAi(existsSync(path) && !flags.seed ? load(path) : newGame(newOpts(flags)));
       const rl = createInterface({ input: process.stdin, output: process.stdout });
       try {
         for (;;) {
@@ -147,14 +172,21 @@ async function main(): Promise<void> {
           if (key === 'q' || key === 'quit') break;
           const c = find(cs, key);
           if (!c) { console.log(`! No choice "${key}".`); continue; }
-          state = apply(state, c);
+          state = await withAi(apply(state, c));
           save(path, state);
         }
       } finally { rl.close(); }
       return;
     }
+    case 'ai': // answer the save's waiting AI text requests now (with --ai)
+      state = await withAi(load(path));
+      save(path, state);
+      return;
+    case 'ailog': ailog(flags); return;
+    case 'prompts': renderPrompts(flags); return;
+    case 'recruits': await recruitLab(flags, AI); return;
     default:
-      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--recruit-skills ai|engine]: AI text (gpt-6-luna) after each step | ai | ailog [--n 20] [--full] [--kind run]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
   }
 }
 

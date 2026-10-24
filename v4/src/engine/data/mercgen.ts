@@ -75,6 +75,7 @@ export interface MercInfo {
   bloodline: DamageType | null;
   lv3Rolled?: MercSkillInfo[];   // campaign: the Lv 3 offer's skills with stars and pre-rolled abilities (D-0104)
   lv5Rolled?: MercSkillInfo[];   // campaign: the Lv 5 offer's check skills with stars
+  deal?: { battle: string[]; check: string[] }; // D-0114: the dealt skills the picks came from (the AI's menu, step 4)
 }
 export interface MercGenOpts {
   id: string;
@@ -88,13 +89,16 @@ export interface MercGenOpts {
   gender?: 'man' | 'woman';
   background?: string;
   weapon?: string;         // the starting weapon skill
+  /** D-0114: the AI's skill picks from this merc's deals (checked by the caller against `info.deal`); the deals and every roll before
+   *  them stay the same, so the same rng state + picks rebuilds the same recruit on other skills */
+  picks?: { battle: string[]; lv3: string[]; checks: string[]; lv5: string[] };
 }
 
 const rollStat = (rng: RngState): number => weighted(rng, Object.keys(STAT_ODDS).map(Number), v => STAT_ODDS[v]!);
 const near = (rng: RngState, st: number): number => Math.min(5, Math.max(1, st + weighted(rng, NEAR, x => x[1])[0]));
 const coins = (stats: Stats, attrs: Stat[], level: number, kitLevel: number): number =>
   Math.min(Math.ceil(attrs.reduce((s, a) => s + stats[a], 0) / attrs.length) + level, Math.floor(P.kitCoinBase + P.kitCoinPerLevel * kitLevel));
-const isWM = (skill: string) => SKILLS[skill]?.kind === 'weapon' || SKILLS[skill]?.kind === 'magic';
+export const isWM = (skill: string) => SKILLS[skill]?.kind === 'weapon' || SKILLS[skill]?.kind === 'magic';
 
 /** D-0018 (E-0008, reimplemented in E-0012 mercs.mjs): exactly three coins a level, at most one per stat, talent-led. */
 export function levelUpStats(rng: RngState, stats: Stats, [t1, t2]: [Stat, Stat]): Stat[] {
@@ -115,7 +119,7 @@ export function skillLevelAt(mercLevel: number, from: 1 | 3): number {
   return Math.min(SKILL_CAP, from === 1 ? mercLevel : Math.min(mercLevel, 1 + 2 * (mercLevel - 3)));
 }
 
-function legalBattle(race: Race, have: string[]): string[] {
+export function legalBattle(race: Race, have: string[]): string[] {
   return Object.values(SKILLS).filter(k => !have.includes(k.name)
     && !(k.kind === 'weapon' && have.some(h => SKILLS[h]!.kind === 'weapon'))            // at most one weapon skill (D-0090)
     && (!k.blood || k.blood.includes(race))                                               // exclusive blood skills (D-0200)
@@ -215,9 +219,14 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const wm = forced ?? pick(rng, bDeal.filter(isWM));
   const seconds = legalBattle(race, [wm]).filter(s => bDeal.includes(s));
   const second = seconds.length ? pick(rng, seconds) : pick(rng, legalBattle(race, [wm]));
-  const battleNames = [wm, second];
-  const lv3Offer = shuffle(rng, legalBattle(race, battleNames).filter(s => bDeal.includes(s))).slice(0, OFFER);
-  const cDeal = deal(rng, Object.keys(CHECK_SKILLS), CHECK_DEAL, lean), checkNames = cDeal.slice(0, 2), lv5Offer = shuffle(rng, cDeal.slice(2)).slice(0, OFFER);
+  let battleNames = [wm, second];
+  let lv3Offer = shuffle(rng, legalBattle(race, battleNames).filter(s => bDeal.includes(s))).slice(0, OFFER);
+  const cDeal = deal(rng, Object.keys(CHECK_SKILLS), CHECK_DEAL, lean);
+  let checkNames = cDeal.slice(0, 2), lv5Offer = shuffle(rng, cDeal.slice(2)).slice(0, OFFER);
+  if (o.picks) { // the AI's picks replace the engine's (rolled anyway, so the rolls after them line up); weapon / magic first
+    battleNames = [...o.picks.battle].sort((a, b) => Number(isWM(b)) - Number(isWM(a)));
+    lv3Offer = [...o.picks.lv3]; checkNames = [...o.picks.checks]; lv5Offer = [...o.picks.lv5];
+  }
   const skillStar = () => Math.min(5, near(rng, star) + (background.star >= 5 ? 1 : background.star >= 4 ? 0.5 : 0));
   const battle: MercSkillInfo[] = battleNames.map(name => ({ name, star: skillStar(), from: 1 }));
   if (level >= 3 && lv3Offer.length) battle.push({ name: lv3Offer[0]!, star: skillStar(), from: 3 });
@@ -239,7 +248,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
     resist: { defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 }, dot: P.resistStart.dot, debuff, stun: P.resistStart.stun, move: P.resistStart.move },
     stunBonus: 0, tokens: [], states: [], stacks: [], cooldowns: {}, uses: {}, abilities, equipped, deathsDoor: false, dead: false, corpse: false,
   };
-  const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline };
+  const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline, deal: { battle: [...bDeal], check: [...cDeal] } };
   if (o.offers) {
     info.lv3Rolled = lv3Offer.map(name => { const st = skillStar(); return { name, star: st, from: 3, abilities: rollSkillAbilities(rng, name, st) }; });
     info.lv5Rolled = lv5Offer.map(name => ({ name, star: skillStar(), from: 1 }));
