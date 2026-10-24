@@ -37,4 +37,4 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - v3 code: tag `v3-final`, playable checkout at `../airaider-v3`
 
 ## Secrets
-**Game AI model: `gpt-6-luna` for every call (D-0124, design/ai.md).** **Images MUST be cheap (D-0209): game-generated images ALWAYS use a cheap model (`gpt-image-1-mini`, lowest quality that reads); ONLY images made once and reused (final UI art; NEVER placeholders) may use `high` or a pricier model. Price every batch first.** `OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit.
+**Game AI model: `gpt-6-luna` for every call (D-0124, design/ai.md).** **Images MUST be cheap (D-0209): game-generated images ALWAYS use a cheap model (`gpt-image-1-mini` at `low`); ONLY images made once and reused (final UI art; NEVER placeholders) may use `high` or a pricier model. Price every batch first.** `OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit.

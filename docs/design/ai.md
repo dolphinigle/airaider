@@ -6,7 +6,7 @@ Which model writes what, and the rules every AI call follows.
 
 - **Every call uses `gpt-6-luna`** (the cheapest GPT-6, $0.10 / $0.50 per million tokens), reasoning effort `low` (GPT-6 has no `minimal`).
 - A model choice comes only from a v4 decision, never from `docs/archive/`.
-- **Images must be cheap** (D-0209, designer): **game-generated images always use a cheap model** (default **`gpt-image-1-mini`**, lowest quality that reads), since the game makes them a lot. **Only images made once and reused** (final fixed assets such as UI art; never placeholders) may use `high` quality or a pricier model. Price every batch before running it; one combined image beats many calls; no edit calls where a fresh generation works.
+- **Images must be cheap** (D-0209, designer): **game-generated images always use a cheap model** (default **`gpt-image-1-mini` at `low`**; `medium` only if `low` doesn't read), since the game makes them a lot. **Only images made once and reused** (final fixed assets such as UI art; never placeholders) may use `high` quality or a pricier model. Price every batch before running it; one combined image beats many calls; no edit calls where a fresh generation works.
 
 ## Rules
 
