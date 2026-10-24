@@ -76,7 +76,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - Other rules (hostage, countdown, phase, summoner, mirror, breaker, core) are flavor until redesigned.
 - Each rule is priced in the boss's own damage. Adds are paid from the escort budget by damage.
 
-## Encounters (D-0119 → D-0171)
+## Encounters (D-0119 → D-0174)
 
 - **Roster:**
   - each family has a **fixed core** of about 6 named designs, never regenerated;
@@ -100,7 +100,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - **Family:**
   - drawn or priced by the engine, with an intrinsic per-family difficulty factor;
   - shown in the quest preview so the squad can be picked for it.
-- **Corpses** (D-0171): a fallen foe leaves a corpse in its rank with 50% of its max HP; the units behind don't step forward. Corpses don't act, can be hit (area hits and multi-hits strike them), and are moved by push and pull; at 0 HP the corpse is gone and the line closes up. A kill by non-direct damage (a DoT tick and the like) leaves no corpse. Skills that use corpses come later.
+- **Corpses** (D-0171 → D-0174): a fallen foe leaves a corpse in its rank with **25%** of its max HP; the units behind don't step forward. Corpses don't act, can be hit (area hits and multi-hits strike them), and are moved by push and pull; at 0 HP the corpse is gone and the line closes up. A kill by non-direct damage (a DoT tick and the like) leaves no corpse. Skills that use corpses come later.
 - Every fight logs one line saying what the builder chose.
 
 ## Authoring (D-0120)

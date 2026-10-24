@@ -49,3 +49,5 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Takeshi (Emboldened) Bleeding Thrust → Lookout 5/13 heads, 6 (3 left); Bleed missed (0 of 4 now).
 - Designer: "agree. squad of 3 only get short quests." → **D-0173** (supersedes D-0172). Wolfden Hollow re-dealt as a Short when the board next shows. Death's Door persisting after a fight stays Claude's working call.
 - Ulfar Headsplitter → Shieldman 5/13 heads, 7 (18 left).
+- Shieldman Shield Bash → Ulfar 7 (3/33).
+- Designer: "corpse hp should be 25% yea 50% is too much" → **D-0174** (supersedes D-0171). Live corpse 4 → 2.

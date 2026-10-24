@@ -19,7 +19,7 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 
 Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); level and stars make the longer one likelier.
 
-- **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0171, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
+- **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131).
 - **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
 - **Every merc starts a quest at full HP;** injuries and stress carry (D-0163). 

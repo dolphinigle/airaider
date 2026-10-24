@@ -1,11 +1,11 @@
 ---
 id: D-0171
 title: "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0041, D-0119]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0174            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0016]
 sources: []
 ---
