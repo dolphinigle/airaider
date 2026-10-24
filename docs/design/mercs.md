@@ -154,7 +154,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - **4★:** Knight (Weapon and Shield, Defender, Leadership) · Noble (Single Weapon, Leadership, Persuasion) · Assassin (Stealth, Executioner, Alchemy) · Witch (Dark Magic, Alchemy) · Wizard (Fire, Frost and Lightning Magic, Concentration, Lore)
 - **5★:** none yet.
 
-**Body** (1★ Weak, Frail · 2★ Tall, Short, Fat, Skinny · 3★ Strong, Tough): four axes, each one end or neither, the end picked by star odds; the top stat leans its matching end. Body traits are visible.
+**Body** (1★ Weak, Frail · 2★ Tall, Short, Fat, Skinny · 3★ Strong, Tough): four axes, at most one end each; **most mercs have none, some one, two is very rare** (working: 70% / 27% / 3%, D-0168); the end is picked by star odds, and the top stat leans its matching end. Body traits are visible.
 
 | Axis | One end | Other end |
 |---|---|---|

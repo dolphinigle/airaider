@@ -174,4 +174,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0165](D-0165-death-s-door-restated-every-hit-on-it-is-another-injury-a-hi.md) | "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts" | accepted | designer | 2026-10-24 |
 | [D-0166](D-0166-retreat-always-succeeds-no-automatic-retreat.md) | "Retreat always succeeds; no automatic retreat" | accepted | designer | 2026-10-24 |
 | [D-0167](D-0167-one-starter-is-a-guaranteed-4-star-standing-in-for-the-playe.md) | "One starter is a guaranteed 4★, standing in for the player avatar" | accepted | designer | 2026-10-24 |
+| [D-0168](D-0168-body-traits-are-rare-most-mercs-have-none-two-is-very-rare.md) | "Body traits are rare: most mercs have none, two is very rare" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

@@ -10,10 +10,12 @@
 
 **Starters, take 7** (seed 123158153: Ulfar Two-handed + Doctor, Brokk, Amara) void: "dislike the two-handed doctor combination."
 
-**Starters, take 8** (`dice.mjs starters 250858971 wolfkin:4`, the 1st seed whose Ulfar rolled Two-handed without Doctor):
-- **Ulfar**, wolfkin ♂ **4★** Farmer · STR 9 DEX 9 INT 8 CHA 9 CON 11 LUK 9 · talents LUK, CON · HP 33 · Two-handed 3★ (Reaper's Follow-Through: 100%, ranks 1–2 → foe 1–2, on a kill carries to the next foe in reach) · Retaliation 3½★ (Strike and Riposte: 80% + Riposte 1 charge, ranks 1–2 → foe 1–2; ◆ Lucky ◆ Bleeding ◆ Guarding) · Cooking 5★, Streetwise 4★ · 🥢 Skinny, ✝ Zealous, 😡 Wrathful, 🍃 Fickle
-- **Caelan**, elf ♂ 1★ Sailor · STR 9 DEX 10 INT 9 CHA 10 CON 11 LUK 11 · talents DEX++ · HP 33 → 30 (Frail) · Weapon and Shield 1★ (Taunting Strike: 60% + Taunting 1 round, ranks 1–2 → foe 1–2) · Dirty Fighting 1★ (Weakening Cut: 50% + Weakened, ranks 1–2 → foe 1–2) · Survival, Persuasion · 🍂 Frail, 🐁 Short, 🩹 Scarred, 🍻 Gregarious, 🤨 Cynical
-- **Wren**, wolfkin ♀ 1★ Wizard · STR 7 DEX 10 INT 8 CHA 10 CON 6 LUK 9 · talents CHA, DEX · HP 18 → 16 (Frail) · Holy 1★ (Smite: 60% any foe, any rank) · Doctor 1★ (Heal Ally: 72%, ranks 2–4, no cd) · Perception, Persuasion · 🦴 Weak, 🍂 Frail, 👑 Proud, 💋 Lustful
+**Starters, take 8** (seed 250858971: Ulfar Two-handed + Retaliation, Caelan, Wren) void: "dislike ulfar traits". Designer: "body traits should be rarer, so most dont have, sometimes you have 1, having 2 is very rare" → D-0168; dice updated.
+
+**Starters, take 9** (`dice.mjs starters 63545624 wolfkin:4`, first seed under D-0168; Ulfar rolled Two-handed unfiltered):
+- **Ulfar**, wolfkin ♂ **4★** Sailor · STR 9 DEX 12 INT 9 CHA 10 CON 9 LUK 11 · talents STR, LUK · HP 27 · Two-handed 4★ (Follow-Through: 100%, ranks 1–2 → foe 1–2, on a kill carries to the next foe in reach; ◆ Bleeding) · Retaliation 3★ (Strike and Riposte: 80% + Riposte 1 charge, ranks 1–2 → foe 1–2) · Athletics 4½★, Intimidation 4½★ · ⏳ Patient, 👑 Proud
+- **Corin**, elf ♂ 2★ Sailor · STR 7 DEX 9 INT 9 CHA 11 CON 11 LUK 7 · talents LUK, CON · HP 33 · Single Weapon 1½★ (Slash: 90%, ranks 1–3 → foe 1–2) · Stealth 2★ (Ambush Strike: 80%, 160% while Hidden, ranks 1–2 → foe 1–2; he has no way to hide yet) · Intimidation, Athletics · 💥 Reckless, 😡 Wrathful, 🍻 Gregarious
+- **Grenna**, orc ♀ 1½★ Monk · STR 11 DEX 12 INT 11 CHA 9 CON 8 LUK 8 · talents INT, LUK · HP 24 · Holy 1½★ (Smite: 60% any foe, any rank) · Doctor 1½★ (Heal Ally: 72%, ranks 2–4, no cd) · Thievery, Engineering · 💰 Greedy
 
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 

@@ -40,7 +40,8 @@ export function abilities(r, name, star, n = 1, healer = false) {
 }
 function traits(r, st) {
   const w = TRAIT_W(st), out = [];
-  for (const [a, sa, b, sb] of BODY) if (r() < 0.35) out.push(r() < w[sa - 1] / (w[sa - 1] + w[sb - 1]) ? a : b);
+  const nb = [0, 1, 2][pick(r, [70, 27, 3])], axes = [...BODY];   // D-0168: most none, some one, two very rare
+  for (let i = 0; i < nb; i++) { const [a, sa, b, sb] = axes.splice(Math.floor(r() * axes.length), 1)[0]; out.push(r() < w[sa - 1] / (w[sa - 1] + w[sb - 1]) ? a : b); }
   if (r() < 0.4) out.push(r() < w[2] / (w[2] + w[0]) ? 'Sharp-eyed' : 'Scarred');
   const n = [1, 2, 3][pick(r, [25, 50, 25])], pairs = [...PAIRS];
   for (let i = 0; i < n; i++) out.push(choose(r, pairs.splice(Math.floor(r() * pairs.length), 1)[0]));
