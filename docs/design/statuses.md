@@ -2,10 +2,11 @@
 
 Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeon 2) and stacks (Limbus Company).
 
-## Two kinds (D-0177)
+## Three kinds (D-0177 → D-0186)
 
 - **Tokens** change one event. They have a count of copies; each trigger spends one.
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1.
+- **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth. No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
 - Statuses proc at the start of the affected unit's turn (D-0170). All clear at fight end.
 
@@ -47,19 +48,24 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
 | 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
 | 💨 Dodge | 50% to dodge the attack | 75% | attacked | — |
-| ↩ Riposte | strikes back for its potency (% damage, set by the skill) | — | attacked | — |
 | 🔰 Ward | stops the next bad token or stack that would land | — | when it stops one | — |
 | 💫 Stun | skips the turn (cap 1) | — | ⏱ | — |
 | ⏩ Haste / ⏪ Slow | acts first / last | — | ⏱ | each other |
-| 🤝 Guarded | the guard takes the attacks meant for it | — | ⏱ | — |
-| 🎭 Taunt | foes must target it | — | ⏱ | 🌑 Stealth |
-| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit) | — | ⏱ | 🎭 Taunt |
-| ⊕ Marked | mark payoffs deal more (payoff only) | — | ⏱ | — |
 | 🔥⬇ Fire Vulnerability (one per damage type) | −25% Defense for that type, can go below 0 | — | ⏱ | — |
 | 🩸⬇ Festering | −25% DoT resistance, can go below 0 | — | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184).
+
+## State list (D-0186; Claude's draft)
+
+| state | effect |
+|---|---|
+| ↩ Riposte | strikes back at every attack, for its potency (% damage, set by the skill) |
+| 🎭 Taunt | foes must target it; giving it ends Stealth |
+| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt |
+| 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
+| ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
 **Specific** (one skill's own token):
 

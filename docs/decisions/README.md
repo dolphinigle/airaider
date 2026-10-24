@@ -183,7 +183,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0174](D-0174-corpses-have-25-hp.md) | "Corpses have 25% HP" | accepted | designer | 2026-10-24 |
 | [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | accepted | designer | 2026-10-24 |
 | [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted | designer | 2026-10-24 |
-| [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | accepted | designer | 2026-10-24 |
+| [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | superseded → D-0186 | designer | 2026-10-24 |
 | [D-0178](D-0178-stacks-always-land-with-coin-rolled-potency-and-fixed-count-.md) | "Stacks always land with coin-rolled potency and fixed count; tokens land on a pure % against resistance" | accepted | designer | 2026-10-24 |
 | [D-0179](D-0179-resistances-are-percentages-ailment-cuts-stacks-debuff-and-s.md) | "Resistances are percentages: Ailment cuts stacks, Debuff and Stun cut token chances, Defense cuts direct hits by damage type" | superseded → D-0180 | designer | 2026-10-24 |
 | [D-0180](D-0180-no-ailment-resistance-a-stack-is-cut-by-the-target-s-defense.md) | "No Ailment resistance: a stack is cut by the target's Defense for its damage type" | superseded → D-0181 | designer | 2026-10-24 |
@@ -192,4 +192,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0183](D-0183-token-rules-spent-on-use-or-at-turn-start-cap-3-copies-add-u.md) | "Token rules: spent on use or at turn start, cap 3, copies add uses, untouched tokens expire after 3 turns" | accepted | designer | 2026-10-24 |
 | [D-0184](D-0184-token-tiers-and-fixes-plus-versions-for-eight-tokens-dodge-i.md) | "Token tiers and fixes: plus versions for eight tokens, Dodge is a chance, Cursed, Marked payoff-only, Riposte potency, Stealth untargetable" | superseded → D-0185 | designer | 2026-10-24 |
 | [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | accepted | designer | 2026-10-24 |
+| [D-0186](D-0186-a-third-kind-of-status-states-riposte-marked-taunt-and-guard.md) | "A third kind of status, states: Riposte, Marked, Taunt and Guarded last turns, with no copies or cap" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
