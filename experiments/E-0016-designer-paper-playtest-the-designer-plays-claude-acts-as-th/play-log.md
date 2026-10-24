@@ -30,3 +30,4 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - R1: Ulfar Headsplitter → Thug 10/13 heads, 12.3 (Thug 9.7). Cutthroat Shiv → Ulfar 5.2 + Bleed (Stubborn resist missed). Thug Club → Ulfar 6.6. Crossbowman Bolt → Ulfar 6.6 (target rolled 1 of 3). Ulfar 14.6/33: all three foes rolled him. Takeshi Bleeding Thrust → Cutthroat 7/13 heads, 6.4 (1.6 left); Bleed missed its 1-coin status flip.
 - Designer: "do not have a 'mid fight' ai calls like that, too much work for now" (Claude had written a bandit bark mid-fight; D-0023 already says AI lines only before and after). Fights show numbers only from here.
 - Designer asked: "damage is coin rolls right?" Yes: heads × power × bonuses; foes fixed.
+- Designer: "in real game damage is just rounded i think, rounded up" → D-0169. Fight 1 re-stated in whole numbers: Thug 22 − 13 = 9; Ulfar 33 − 6 − 7 − 7 = 13, Bleed 2 a round; Cutthroat 8 − 7 = 1.

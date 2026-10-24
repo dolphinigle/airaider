@@ -175,4 +175,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0166](D-0166-retreat-always-succeeds-no-automatic-retreat.md) | "Retreat always succeeds; no automatic retreat" | accepted | designer | 2026-10-24 |
 | [D-0167](D-0167-one-starter-is-a-guaranteed-4-star-standing-in-for-the-playe.md) | "One starter is a guaranteed 4★, standing in for the player avatar" | accepted | designer | 2026-10-24 |
 | [D-0168](D-0168-body-traits-are-rare-most-mercs-have-none-two-is-very-rare.md) | "Body traits are rare: most mercs have none, two is very rare" | accepted | designer | 2026-10-24 |
+| [D-0169](D-0169-damage-and-healing-are-whole-numbers-rounded-up.md) | "Damage and healing are whole numbers, rounded up" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
