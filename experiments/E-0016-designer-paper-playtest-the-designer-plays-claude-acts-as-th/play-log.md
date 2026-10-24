@@ -19,6 +19,8 @@
 - **Takeshi**, human (eastern) ♂ 1★ Farmer · STR 12 DEX 10 INT 10 CHA 11 CON 11 LUK 8 · talents LUK, CHA · HP 33 · Polearm 1★ (Bleeding Thrust: 90% + Bleed, ranks 2–3 → foe 1–3) · Animal Companion 1★ (Shiro Drags: the dog pulls foe 2–3 forward 1, 50%, any rank) · Thievery, Survival · 🕊 Chaste, 💥 Reckless
 - **Yuki**, human (eastern) ♀ 1★ Sailor · STR 10 DEX 8 INT 7 CHA 11 CON 11 LUK 8 · talents LUK, CHA · HP 33 · Holy 1★ (Smite: 60% any foe, any rank) · Doctor 1★ (Triage: heal 40% ×0.8, up to 100% more the more HP lost, ranks 2–4, no cd) · Persuasion, Perception · 🩹 Scarred, 🐂 Stubborn, 🙏 Humble, 💋 Lustful
 
+Designer on D-0121 (support rides the merc's own attack at 70%), asked what "+ Headsplitter at 70%" was: "oh followup attack with default attack is a good idea yea." (Claude's call, now designer-endorsed.)
+
 GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "per debuff" effects.
 
 **Board:** Toll Bridge Lv 1 ★ Short (33) · Wolfden Hollow Lv 1 ★ Medium (🎟 1★ recruit + 40) · Chapel of Ash Lv 1 ★★ Short (🎟 1★ material + 29).
