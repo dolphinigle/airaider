@@ -24,7 +24,7 @@ Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); lev
 - **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
 - **Every merc starts a quest at full HP;** injuries and stress carry (D-0163). 
 
-## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0165 → D-0172)
+## Winning, retreating, losing (D-0125, D-0126, D-0131, D-0165 → D-0173)
 
 - **Win:** the full reward.
 - **Retreat always succeeds** and is never automatic: retreating in time is the player's job (D-0166).
