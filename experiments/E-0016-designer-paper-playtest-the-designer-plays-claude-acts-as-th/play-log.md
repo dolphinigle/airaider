@@ -33,3 +33,4 @@ GAP-3 (working call): Bleed and the other damage statuses count as debuffs for "
 - Designer: "in real game damage is just rounded i think, rounded up" → D-0169. Fight 1 re-stated in whole numbers: Thug 22 − 13 = 9; Ulfar 33 − 6 − 7 − 7 = 13, Bleed 2 a round; Cutthroat 8 − 7 = 1.
 - Yuki Smite → Cutthroat 6/12 heads, 4: down. R2 speed: Takeshi 7, Ulfar 5, Yuki 4, Thug 4, Crossbowman 4.
 - Designer: "for status effects etc, it should be like dakrest dungeon that it procs at start of turn" → D-0170.
+- R2: Takeshi Shiro Drags → Crossbowman 7/12 heads, 4 (5 left), pulled to rank 1. Designer's read: "crossbowman should be weak at front right?" Yes (D-0118: kit usable from its own ranks; out of position it spends the turn moving). Working: moves always land, no flip. Ulfar Bleed tick 2 → 11.
