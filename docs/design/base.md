@@ -40,4 +40,4 @@ Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Mine:** a ≤ 1★ material ticket every 2 weeks; each level +0.25 tickets a week and +½★.
 - **Barracks:** 6 beds, +2 per level.
 - **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.
-- **Start:** 3 Lv 1 mercs, 100 gold. The starters are rolled like recruits (1★–2★, free), at least two of them able to act from rank 1 or 2 (D-0163); **one is a guaranteed 4★**, the stand-in for the full game's player avatar made in character creation (D-0167). Mine and Merchant materials come at the roster's median level (D-0163).
+- **Start:** 3 Lv 1 mercs, 100 gold. The starters are rolled like recruits (1★–2★, free), at least two of them able to act from rank 1 or 2 (D-0163); **one is a guaranteed 4★**, the stand-in for the full game's player avatar made in character creation (D-0167). **After the first quest the company gets a free 1★ recruit ticket** (hire still paid, D-0176). Mine and Merchant materials come at the roster's median level (D-0163).

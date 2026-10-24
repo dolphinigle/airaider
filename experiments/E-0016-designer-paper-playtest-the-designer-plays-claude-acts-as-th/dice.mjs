@@ -50,8 +50,10 @@ function traits(r, st) {
 function merc(r, { gender, role, star, race }) {
   race ??= choose(r, Object.keys(RACE_W), x => RACE_W[x]); const s = rollStats(r, race);
   star ??= [1, 1.5, 2][pick(r, [30, 22, 18])];
+  if (star === 'ticket') star = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5][pick(r, [30, 22, 18, 12, 8, 5, 3, 1.5, 0.5])];   // E-0004 early pull odds, floor 1★
   let battle;
-  if (role === 'melee') battle = [choose(r, MELEE), choose(r, SUPPORT)];
+  if (role === 'any') battle = [choose(r, [...WEAPON, ...MAGIC]), choose(r, SUPPORT)];
+  else if (role === 'melee') battle = [choose(r, MELEE), choose(r, SUPPORT)];
   else { const h = choose(r, HEALERS); battle = h === 'Holy' ? ['Holy', 'Doctor'] : [choose(r, [...WEAPON, ...MAGIC.filter(m => m !== 'Holy')]), 'Doctor']; }
   const checks = [...CHECKS].sort(() => r() - 0.5).slice(0, 2);
   const bw = TRAIT_W(star), bst = [2, 3, 4][pick(r, [bw[1], bw[2], bw[3]])];
@@ -62,6 +64,10 @@ function merc(r, { gender, role, star, race }) {
 const S = st => `${Math.floor(st)}${st % 1 ? '½' : ''}★`;
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [cmd, seed, first] = process.argv.slice(2);
+  if (cmd === 'recruit') { const r = rng(+seed || 1); console.log('seed', +seed || 1); const m = merc(r, { gender: r() < 0.5 ? '♂' : '♀', role: 'any', star: 'ticket' });
+    console.log(`${m.people ? m.people + ' ' : ''}${m.race} ${m.gender} ${S(m.star)} ${m.background} · ${Object.entries(m.st).map(([k, v]) => `${k} ${v}`).join(' ')} · talents ${m.talents.join(', ')} · HP ${m.hp}`);
+    for (const k of m.battle) for (const x of k.abil) console.log(`  ${k.name} ${S(k.star)}: ${x.name} | ranks ${x.from} | ${x.target} | ${x.power} | ${x.effect} | ${x.cost} | mods ${x.mods} | dealt: ${x.dealt.join(' / ')}`);
+    console.log(`  checks: ${m.checks.map(c => `${c.name} ${S(c.star)}`).join(', ')} · traits: ${m.traits.join(', ')}`); }
   if (cmd === 'starters') {
     console.log('seed', +seed || 1); const r = rng(+seed || 1), four = first ? 0 : Math.floor(r() * 3), [fr, fs] = (first ?? '').split(':');
     const asks = [{ gender: '♂', role: 'melee' }, { gender: '♂', role: 'melee' }, { gender: '♀', role: 'healer' }].map((a, i) => i === four ? { ...a, star: +fs || 4, ...(fr ? { race: fr } : {}) } : a);
