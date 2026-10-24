@@ -34,4 +34,8 @@ Stack-resistance sim (`results.md`, seed 17017):
 - Foe card: 5 numbers under A, 4 under B.
 - Designer picked B: D-0180 (no Ailment resistance; Defense by type cuts stacks); then D-0181 brings back a DoT resistance, added to the type's Defense.
 
+Token research (2026-10-24, darkestdungeon.wiki.gg/wiki/Tokens; slaythespire.wiki.gg/wiki/Debuffs):
+- **DD2:** each copy is spent by its use (Strength and Weak on the next attack, Block and Vulnerable on the next damaging attack taken, Guard when an attack is redirected, Stun on the next action). Unused copies expire after 3 turns. Caps: Stun, Speed, Daze 1; Strength, Weak, Vulnerable, Blind, Crit 2; Block, Dodge, Guard, Taunt 3. A token and its opposite never coexist. Copies add uses, not strength. After a stun: +50% Stun resistance for 1 turn.
+- **Slay the Spire:** Weak and Vulnerable are durations; each stack is one turn, ticking down each round; stacks add turns, never intensity (Weak −25%, Vulnerable +50%).
+
 ## Verdict
