@@ -141,4 +141,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0132](D-0132-quest-writing-pipeline-engine-picks-ai-writes-quest-wide-key.md) | "Quest writing pipeline: engine picks, AI writes, quest-wide keywords, dealt goal kinds, place-weighted skills" | accepted | claude | 2026-10-24 |
 | [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted | claude | 2026-10-24 |
 | [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted | designer | 2026-10-24 |
+| [D-0135](D-0135-equipment-kits-locker-forge-hone-and-the-first-mod-effects.md) | "Equipment: kits, locker, forge, hone, and the first mod effects" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
