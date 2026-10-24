@@ -92,4 +92,4 @@ Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked
 | ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
-Open: does a DoT tick on Death's Door count as a hit (an injury)?
+**On Death's Door a tick is a hit** (D-0196): all ailments tick once together, so one injury per action; Regen heals first.

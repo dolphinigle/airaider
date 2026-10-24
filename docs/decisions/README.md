@@ -202,4 +202,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0193](D-0193-shocked-adds-its-whole-potency-to-the-next-direct-hit-then-e.md) | "Shocked adds its whole potency to the next direct hit, then ends" | superseded → D-0195 | designer | 2026-10-24 |
 | [D-0194](D-0194-chilled-is-the-defensive-stack-the-holder-s-damage-is-cut-by.md) | "Chilled is the defensive stack: the holder's damage is cut by its potency, count -1 per damaging action" | accepted | designer | 2026-10-24 |
 | [D-0195](D-0195-stacks-never-merge-each-application-is-its-own-instance-with.md) | "Stacks never merge: each application is its own instance with its own potency and count (DD2, not Limbus)" | accepted | designer | 2026-10-24 |
+| [D-0196](D-0196-a-damage-over-time-tick-on-death-s-door-is-a-hit-one-more-in.md) | "A damage-over-time tick on Death's Door is a hit: one more injury, all ailments ticking once together" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
