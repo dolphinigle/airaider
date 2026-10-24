@@ -191,6 +191,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0182](D-0182-tokens-are-spent-by-their-trigger-one-copy-per-attack-made-p.md) | "Tokens are spent by their trigger: one copy per attack made, per attack taken, or per turn start" | accepted | designer | 2026-10-24 |
 | [D-0183](D-0183-token-rules-spent-on-use-or-at-turn-start-cap-3-copies-add-u.md) | "Token rules: spent on use or at turn start, cap 3, copies add uses, untouched tokens expire after 3 turns" | accepted | designer | 2026-10-24 |
 | [D-0184](D-0184-token-tiers-and-fixes-plus-versions-for-eight-tokens-dodge-i.md) | "Token tiers and fixes: plus versions for eight tokens, Dodge is a chance, Cursed, Marked payoff-only, Riposte potency, Stealth untargetable" | superseded → D-0185 | designer | 2026-10-24 |
-| [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | accepted | designer | 2026-10-24 |
+| [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | superseded → D-0187 | designer | 2026-10-24 |
 | [D-0186](D-0186-a-third-kind-of-status-states-riposte-marked-taunt-and-guard.md) | "A third kind of status, states: Riposte, Marked, Taunt and Guarded last turns, with no copies or cap" | accepted | designer | 2026-10-24 |
+| [D-0187](D-0187-vulnerability-and-festering-tokens-are-50-with-plus-tiers-at.md) | "Vulnerability and Festering tokens are -50%, with plus tiers at -100%" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

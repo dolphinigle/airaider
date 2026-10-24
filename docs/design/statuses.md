@@ -24,7 +24,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | **Debuff** | the chance of every bad token except Stun | 10% |
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
 
-## Token rules (D-0182 to D-0185)
+## Token rules (D-0182 to D-0187)
 
 - **Spent on use:** the attacker's tokens when it makes a damaging action, the defender's when a foe action hits it. One copy covers the whole action. DoT ticks never spend or use a token.
 - **Spent at the holder's turn start:** the rest (marked ⏱ below).
@@ -36,7 +36,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 **The list grows as needed** (designer): add a token whenever an ability or foe wants one, following the rules above. The skill roster differs: not final either, but it grows only with strong justification.
 
-**Generic** (used across skills and foes). **Plus tiers** (D-0184 → D-0185): 3 of each tier may sit together; one copy per trigger, the plus one first; an opposite cancels either tier, the plus one first. Working: a plus tier is 1.5× the base.
+**Generic** (used across skills and foes). **Plus tiers** (D-0184 → D-0187): 3 of each tier may sit together; one copy per trigger, the plus one first; an opposite cancels either tier, the plus one first. Working: a plus tier is 1.5× the base.
 
 | token | effect | plus | spent | opposite |
 |---|---|---|---|---|
@@ -51,21 +51,11 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | 🔰 Ward | stops the next bad token or stack that would land | — | when it stops one | — |
 | 💫 Stun | skips the turn (cap 1) | — | ⏱ | — |
 | ⏩ Haste / ⏪ Slow | acts first / last | — | ⏱ | each other |
-| 🔥⬇ Fire Vulnerability (one per damage type) | −25% Defense for that type, can go below 0 | — | ⏱ | — |
-| 🩸⬇ Festering | −25% DoT resistance, can go below 0 | — | ⏱ | — |
+| 🔥⬇ Fire Vulnerability (one per damage type) | −50% Defense for that type, can go below 0 | −100% | ⏱ | — |
+| 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −100% | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184).
-
-## State list (D-0186; Claude's draft)
-
-| state | effect |
-|---|---|
-| ↩ Riposte | strikes back at every attack, for its potency (% damage, set by the skill) |
-| 🎭 Taunt | foes must target it; giving it ends Stealth |
-| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt |
-| 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
-| ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
 **Specific** (one skill's own token):
 
@@ -76,6 +66,16 @@ A token's potency, if it has one, is fixed by the skill; only a stack's potency 
 Candidates (checked against Darkest Dungeon 2 and Slay the Spire, E-0017): Frail (shields gained −50%), Disarmed / Silenced (boss only).
 
 Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed, Sundered → Vulnerable; Weakened → Weak; Blinded → Cursed; Staggered → Slow + Vulnerable on yourself.
+
+## State list (D-0186; Claude's draft)
+
+| state | effect |
+|---|---|
+| ↩ Riposte | strikes back at every attack, for its potency (% damage, set by the skill) |
+| 🎭 Taunt | foes must target it; giving it ends Stealth |
+| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt |
+| 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
+| ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
 ## Stack list (Claude's draft; extras open, E-0017)
 
