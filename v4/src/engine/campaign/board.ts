@@ -1,0 +1,194 @@
+// The Notice Board: 3 quests a week + the reserve slot, value budgets and tickets, Company Prestige deeds.
+// design/quests.md The board, The quest line, Rewards (D-0122, D-0126, D-0131 → D-0173, D-0133); base.md Company Prestige (D-0134, D-0163).
+// Numbers: E-0013 C2 (exp/c2-economy.mjs makeQuest), in P.camp.
+
+import { P } from '../params';
+import * as R from '../rng';
+import type { RngState } from '../rng';
+import type { Campaign, CheckFail, CheckPass, NodeKind, Quest, QuestLength, QuestNode, Ticket, TokenKind, Unit } from '../types';
+import { FAMILY_NAMES } from '../data/foes';
+import { RACE_WEIGHT, type Race } from '../data/mercgen';
+import { SKILLS } from '../data/abilities';
+import { traitsOf } from '../data/traits';
+import * as T from '../text';
+
+const C = P.camp;
+
+// ------------------------------------------------------------ values (D-0133)
+
+export const Pv = (L: number): number => C.pUnit * (1 + C.pSlope * (L - 1));
+const curve = (s: number): number => C.starStep ** (2 * (s - 1));
+export const recruitValue = (s: number): number => C.recruitValue * curve(s);
+export const materialValue = (s: number, L: number): number => C.materialValue * Pv(L) * curve(s);
+export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number => (t.kind === 'recruit' ? recruitValue(t.star) : materialValue(t.star, t.level ?? 1));
+/** V = P(L) × star factor × length factor (quests.md Rewards) */
+export const questValue = (L: number, star: number, len: QuestLength): number => Pv(L) * C.starF[star - 1]! * C.lenF[len]!;
+
+// ------------------------------------------------------------ shape
+
+export const LINES: Record<QuestLength, (NodeKind | '???')[]> = {
+  Short: ['fight', 'check', 'fight'],
+  Medium: ['fight', 'check', 'fight', '???', 'room'],
+  Long: ['fight', 'check', 'fight', '???', 'fight', 'room', 'boss'],
+};
+/** squads of 3 from week 1, 4 from Tier III (D-0165 → D-0173, D-0163); working: from Tier III every quest takes 4 */
+export const squadSize = (tier: number): 3 | 4 => (tier >= C.squadBigTier ? C.squadBig : C.squadSmall) as 3 | 4;
+/** stars unlocked by Prestige, each new star rare at first (D-0126) */
+export const rollQuestStar = (r: RngState, tier: number): number => {
+  const w = C.starOdds[Math.min(tier, C.starOdds.length) - 1]!;
+  return 1 + R.weighted(r, w.map((_, i) => i), i => w[i]!);
+};
+/** 3 mercs Short only; 4 Medium or Long, level and stars making Long likelier (D-0173; E-0013 working odds) */
+export function rollLength(r: RngState, size: number, L: number, star: number): QuestLength {
+  if (size <= 3) return 'Short';
+  const [b, lv, st] = C.pLong;
+  const p = Math.min(0.9, b + lv * (L - 1) + st * (star - 1));
+  return (L >= C.longMinLevel || star >= C.longMinStar) && R.chance(r, p) ? 'Long' : 'Medium';
+}
+
+const GOOD: TokenKind[] = ['strength', 'block', 'dodge', 'blessed', 'keen', 'haste'];
+const BAD: TokenKind[] = ['weak', 'vulnerable', 'cursed', 'slow'];
+const WEAPONS = Object.values(SKILLS).filter(k => k.kind === 'weapon').map(k => k.name);
+const pickKey = <K extends string>(r: RngState, odds: Record<string, number>, keys: K[]): K => R.weighted(r, keys, k => odds[k] ?? 0);
+
+/** a ticket with its core facts rolled now, so its line can't contradict the pull (D-0160) */
+export function makeTicket(r: RngState, kind: Ticket['kind'], star: number, level: number, place: string | null): Ticket {
+  const facts: Ticket['facts'] = kind === 'recruit'
+    ? { race: R.weighted(r, Object.keys(RACE_WEIGHT) as Race[], x => RACE_WEIGHT[x]), gender: R.chance(r, 0.5) ? 'man' : 'woman', background: R.pick(r, traitsOf('background')).name, weapon: R.pick(r, WEAPONS) }
+    : { level, star, traits: R.weighted(r, P.base.traitCount, x => x[1])[0], bonus: R.weighted(r, P.base.pullSteps, x => x[1])[0] }; // D-0144: 1–3 traits; D-0160: the star (floor + bonus) rolled now
+  const t: Ticket = { kind, star, ...(kind === 'material' ? { level } : {}), value: 0, facts, line: '' };
+  t.value = Math.round(ticketValue(t));
+  t.line = T.ticketLine(t, place);
+  return t;
+}
+export function genericTicket(star: number): Ticket {
+  return { kind: 'recruit', star, value: Math.round(recruitValue(star)), facts: {}, line: `🎟 A free ${star}★ recruit ticket (generic).`, generic: true };
+}
+/** a ticket with no quest line (the Mine's, the Merchant's): recruit facts roll at the pull; material facts now (D-0160) */
+export function plainTicket(r: RngState, kind: Ticket['kind'], star: number, level: number, line: string): Ticket {
+  if (kind === 'recruit') return { kind, star, value: Math.round(recruitValue(star)), facts: {}, line, generic: true };
+  const t = makeTicket(r, 'material', star, level, null);
+  return { ...t, line, generic: true };
+}
+
+export interface QuestSpec { level: number; star?: number; length?: QuestLength; beside?: Quest[] } // beside: quests on the same new board
+
+/** a quest: line, ??? roll, checks with their outcomes, the value split into tickets and gold (quests.md) */
+export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
+  const size = squadSize(camp.tier), L = Math.max(1, spec.level);
+  const star = spec.star ?? rollQuestStar(r, camp.tier);
+  const length = spec.length ?? rollLength(r, size, L, star);
+  const shown = [...camp.board, ...(camp.reserve ? [camp.reserve] : []), ...(spec.beside ?? [])];
+  const places = T.PLACES.filter(p => !shown.some(q => q.place === p.name));
+  const family = R.pick(r, FAMILY_NAMES), place = R.pick(r, places.length ? places : T.PLACES), goal = R.pick(r, T.GOALS);
+  const card = T.questCard(r, place, family, goal, shown.map(q => q.text.title));
+  // the line: ??? is a fight or a check at 50 / 50, rolled now, shown on arrival (D-0059, D-0203 → D-0205)
+  const kinds = LINES[length].map(k => (k === '???' ? { kind: (R.chance(r, 0.5) ? 'fight' : 'check') as NodeKind, hidden: true } : { kind: k, hidden: false }));
+  const nodes: QuestNode[] = kinds.map((k, i) => {
+    const n: QuestNode = { kind: k.kind, hidden: k.hidden, gold: 0, line: '' };
+    if (k.kind === 'check') {
+      const skill = R.pick(r, place.skills);
+      const laterHidden = kinds.slice(i + 1).some(x => x.hidden);
+      const pass = pickKey<CheckPass>(r, C.passOdds, laterHidden ? ['gold', 'buff', 'debuff', 'reveal'] : ['gold', 'buff', 'debuff']);
+      const fail = pickKey<CheckFail>(r, C.failOdds, ['hurt', 'stress', 'harder']);
+      const lines = T.checkLines(skill, fail);
+      n.check = { skill, pass, fail, line: lines.line, passLine: lines.pass, failLine: lines.fail, ...(pass === 'buff' ? { token: R.pick(r, GOOD) } : pass === 'debuff' ? { token: R.pick(r, BAD) } : {}) };
+      n.line = lines.line;
+    }
+    return n;
+  });
+  // rewards: tickets rolled and subtracted, the rest is gold split evenly over the nodes; a boss always drops one (quests.md, D-0163)
+  const V = questValue(L, star, length);
+  const tStar = Math.max(1, Math.min(5, star - 1 + C.ticketStar[length]!));
+  const roll = (): Ticket => makeTicket(r, R.chance(r, C.recruitShare) ? 'recruit' : 'material', tStar, L, place.name);
+  const tickets: { t: Ticket; boss: boolean }[] = [];
+  if (length === 'Long') tickets.push({ t: roll(), boss: true });
+  if (R.chance(r, C.drop[length]! + C.dropStar * (star - 1))) tickets.push({ t: roll(), boss: false });
+  const total = (): number => tickets.reduce((s, x) => s + ticketValue(x.t), 0);
+  while (total() > C.ticketCap * V) { // downgrade the highest, then drop the extra ticket (E-0013 C2)
+    const hi = [...tickets].sort((a, b) => b.t.star - a.t.star)[0]!;
+    if (hi.t.star > 1) hi.t.star -= 0.5;
+    else if (tickets.length > 1) tickets.splice(tickets.findIndex(x => !x.boss), 1);
+    else break;
+  }
+  for (const x of tickets) { x.t.value = Math.round(ticketValue(x.t)); if (x.t.kind === 'material') x.t.facts.star = x.t.star; x.t.line = T.ticketLine(x.t, place.name); }
+  const gold = Math.max(0, Math.round(V - total()));
+  const per = Math.floor(gold / nodes.length);
+  nodes.forEach((n, i) => { n.gold = i === nodes.length - 1 ? gold - per * (nodes.length - 1) : per; });
+  const free = nodes.map((n, i) => i).filter(i => nodes[i]!.kind !== 'boss');
+  tickets.forEach((x, k) => { const at = x.boss ? nodes.length - 1 : R.pick(r, free); nodes[at]!.ticket = k; });
+  const q: Quest = {
+    id: camp.nextQuest++, level: L, star, size, length, family, place: place.name, goal, atoms: card.atoms,
+    expires: camp.week + R.int(r, C.expiry[0], C.expiry[1]) - 1, value: Math.round(V), gold, tickets: tickets.map(x => x.t), nodes, deed: false,
+    text: { title: card.title, hook: card.hook, emoji: card.emoji },
+  };
+  q.deed = isDeed(camp, q);
+  return q;
+}
+
+/** does this quest serve the next tier's deed right now? (tiers II–III count any win, so no quest is singled out for them) */
+export const isDeed = (camp: Campaign, q: Quest): boolean => { const next = camp.tier + 1; return next >= 4 && next <= 10 && !deedMet(camp, next) && deedFits(next, q); };
+/** re-tag the board and the reserve after the next deed changed (a Prestige purchase, D-0134) */
+export function retagDeeds(camp: Campaign): void { for (const q of [...camp.board, ...(camp.reserve ? [camp.reserve] : [])]) q.deed = isDeed(camp, q); }
+
+// ------------------------------------------------------------ Company Prestige deeds (base.md, D-0134, D-0163)
+
+export const TITLES = ['', 'Sellswords', 'Free Blades', 'Free Company', 'Iron Company', 'Banner Company', 'Storm Company', 'Crown Company', 'Black Company', 'Grand Company', 'Legendary Company'];
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+export const roman = (n: number): string => ROMAN[n] ?? `X+${n - 10}`;
+type Won = { level: number; star: number; length: QuestLength };
+/** does winning this quest fulfil the deed of tier `next`? (tiers II–III count wins, so every quest serves them) */
+export function deedFits(next: number, q: Won): boolean {
+  if (next <= 3 || next > 10) return true;
+  if (next === 4) return q.star >= 2 && q.length !== 'Short';             // win a 2★ Medium quest (working: or longer)
+  return q.length === 'Long' && q.level >= next && (next < C.deedStarFrom || q.star >= 2); // V: a boss quest at Lv 5; VI–X at Lv 6–10, starred from VII
+}
+export function deedText(next: number): string {
+  if (next === 2) return 'win 2 quests';
+  if (next === 3) return 'win 5 quests (unlocks squads of 4)';
+  if (next === 4) return 'win a 2★ Medium quest';
+  if (next <= 10) return `beat a boss quest at Lv ${next}${next >= C.deedStarFrom ? ', 2★ or more' : ''}`;
+  return 'gold only';
+}
+/** deed progress counts from the game's start (D-0160) */
+export function deedMet(camp: Campaign, next: number): boolean {
+  const wins = camp.history.filter(h => h.outcome === 'win');
+  if (next === 2) return wins.length >= 2;
+  if (next === 3) return wins.length >= 5;
+  if (next > 10) return true;
+  return wins.some(w => deedFits(next, w));
+}
+/** the deed quest's shape for tier `next`, at the slot's level or the deed's */
+function deedSpec(next: number, level: number): Pick<QuestSpec, 'star' | 'length'> & { level: number } {
+  if (next === 4) return { level, star: 2, length: 'Medium' };
+  return { level: Math.max(level, next), length: 'Long', ...(next >= C.deedStarFrom ? { star: 2 } : {}) };
+}
+
+// ------------------------------------------------------------ the weekly board
+
+const living = (camp: Campaign): Unit[] => camp.roster.filter(u => !u.dead);
+/** levels: the roster's top, median (rounded down) and bottom merc level (D-0131 → D-0173, D-0163) */
+export function boardLevels(camp: Campaign): number[] {
+  const ls = living(camp).map(u => u.level).sort((a, b) => a - b);
+  if (!ls.length) return [1, 1, 1];
+  return [ls[ls.length - 1]!, ls[Math.floor((ls.length - 1) / 2)]!, ls[0]!];
+}
+
+export function newBoard(r: RngState, camp: Campaign): Quest[] {
+  const levels = boardLevels(camp);
+  const board: Quest[] = [];
+  for (const level of levels.slice(0, C.board)) board.push(makeQuest(r, camp, { level, beside: board }));
+  const next = camp.tier + 1;
+  retagDeeds(camp);
+  if (next >= 4 && next <= 10 && !deedMet(camp, next)) {
+    const offered = board.some(q => q.deed) || !!camp.reserve?.deed;
+    if (!offered && camp.week - camp.deedWeek >= C.deedEvery) { // a deed quest at least every 2 weeks (D-0134)
+      const i = R.int(r, 0, board.length - 1);
+      board[i] = makeQuest(r, camp, { ...deedSpec(next, levels[i]!), beside: board.filter((_, k) => k !== i) });
+      board[i]!.deed = true;
+    }
+    if (board.some(q => q.deed)) camp.deedWeek = camp.week;
+  }
+  board.forEach((q, i) => { q.slot = i + 1; });
+  return board;
+}

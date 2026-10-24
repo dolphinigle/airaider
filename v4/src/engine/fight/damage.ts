@@ -22,8 +22,14 @@ export function coinsFor(u: Unit, ab: Pick<Ability, 'skill'>): number {
   const sk = u.skills?.[ab.skill];
   const attrs = sk?.attrs?.length ? sk.attrs : (['STR'] as const);
   const avg = attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length;
-  const n = Math.max(0, Math.floor(avg + 0.5) + (sk?.level ?? 0));
-  return u.kitLevel != null ? Math.min(n, Math.floor(P.kitCoinBase + P.kitCoinPerLevel * u.kitLevel)) : n;
+  const h = H(u);
+  const n = Math.max(0, Math.floor(avg + 0.5) + (sk?.level ?? 0) + (h.skillCoins?.[ab.skill] ?? 0)); // Masterwork +2 to a skill (kit)
+  const cap = kitCoinCap(u);
+  return cap != null ? Math.min(n, cap) : n;
+}
+/** the worn kit's coin cap on battle flips, Masterwork's +2 max coins included (equipment.md); null with no kit level */
+export function kitCoinCap(u: Unit): number | null {
+  return u.kitLevel != null ? Math.floor(P.kitCoinBase + P.kitCoinPerLevel * u.kitLevel) + (H(u).kitCap ?? 0) : null;
 }
 
 /** what an action's held tokens do; read at the action's start and spent then (statuses.md "spent on use") */
@@ -34,6 +40,7 @@ export const NO_BUFFS: Buffs = { str: 0, weak: 0, keen: 0, keenPlus: false, bles
 export function headsChance(c: Ctx, u: Unit, bless: number, ab?: Pick<Ability, 'coin'>, target?: Unit): number {
   let p = P.headsBase + P.lukPerPoint * (stat(u, 'LUK') - 10) + bless + (ab?.coin?.heads ?? 0);
   if (u.side === 'merc') {
+    p += H(u).heads ?? 0; // Lucky kit mod
     for (const x of alive(c.f, 'foe')) { const a = H(x).aura?.heads; if (a && occupies(c.f, x, P.auraRanks)) p += a; } // Ominous aura (D-0206)
     if (target?.side === 'foe') p += H(target).headsAgainst ?? 0; // Murky
   }
@@ -98,9 +105,16 @@ function hitModsMore(c: Ctx, att: Unit, hit: HitSpec | undefined, t: Unit): numb
 }
 
 /** base × increased × more: everything on the attacker's side, before the cap */
-export function offense(c: Ctx, att: Unit, ab: Pick<Ability, 'skill'>, hit: HitSpec | undefined, t: Unit, base: number, b: Buffs, foeCrit: boolean): number {
+export function offense(c: Ctx, att: Unit, ab: Pick<Ability, 'skill'> & Partial<Pick<Ability, 'cost' | 'target'>>, hit: HitSpec | undefined, t: Unit, base: number, b: Buffs, foeCrit: boolean): number {
   const h = H(att), lost = 1 - att.hp / att.maxHp;
   let inc = (h.incDamage ?? 0) + (lost <= 0 ? h.incDamageFullHp ?? 0 : 0) + (lost > 0.5 ? h.incDamageBelowHalf ?? 0 : 0) + (h.incDamageByHpLost ?? 0) * lost;
+  // kit mods (equipment.md): by damage type, by cooldown, multi-target, conditions
+  if (hit && h.incDamageType) inc += h.incDamageType[(hit.type === 'bloodline' ? att.bloodline : hit.type) as DamageType] ?? 0;
+  if (hit && ab.target) {
+    inc += ab.cost?.cd ? h.incCd ?? 0 : h.incZeroCd ?? 0;
+    if (ab.target.area && ab.target.area !== 'one') inc += h.incMulti ?? 0;
+  }
+  for (const x of h.incVs ?? []) if (cond(c, att, t, x.cond)) inc += x.inc;
   if (att.side === 'merc') inc += P.strIncPerPoint * (stat(att, 'STR') - 10); // D-0081
   if (isWeaponSkill(ab.skill)) inc += h.incWeaponDamage ?? 0; // Broken Arm
   for (const x of hit?.mods ?? []) if (x.k === 'increased' && (!x.cond || cond(c, att, t, x.cond))) inc += x.inc;
@@ -122,6 +136,7 @@ export function finish(att: Unit | null, t: Unit, type: DamageType, pre: number,
   let d = pre;
   if (att?.side === 'foe' && t.side === 'merc') d = Math.min(d, (o.shown ? P.capShown : P.capHidden) * t.maxHp);
   d *= 1 - defense(t, type);
+  d *= 1 - (H(t).lessDamageTaken ?? 0); // Hardened kit mod
   d *= o.gmult;
   if (att) d = Math.max(0, d - stackSum(att, 'chilled')); // D-0194
   let shocked = 0;
@@ -133,7 +148,7 @@ export function finish(att: Unit | null, t: Unit, type: DamageType, pre: number,
 
 export interface Dealt { dealt: number; toHp: number; killed: boolean }
 
-export function applyDamage(c: Ctx, src: Unit | null, t: Unit, amount: number, o: { type: DamageType; direct: boolean; crit?: boolean; shocked?: number; dot?: boolean; label?: string }): Dealt {
+export function applyDamage(c: Ctx, src: Unit | null, t: Unit, amount: number, o: { type: DamageType; direct: boolean; crit?: boolean; shocked?: number; dot?: boolean; label?: string; onDoor?: boolean }): Dealt {
   if (amount <= 0 || (t.dead && !t.corpse)) return { dealt: 0, toHp: 0, killed: false };
   const absorbed = Math.min(t.shield, amount);
   t.shield -= absorbed;
@@ -149,17 +164,23 @@ export function applyDamage(c: Ctx, src: Unit | null, t: Unit, amount: number, o
     return { dealt: amount, toHp, killed: false };
   }
   const was = t.dead;
-  if (t.side === 'merc') mercHpLoss(c, t, toHp, src);
+  if (t.side === 'merc') mercHpLoss(c, t, toHp, src, o.onDoor);
   else if (toHp > 0) { t.hp -= toHp; if (t.hp <= 0) die(c, t, src, o.direct); }
   return { dealt: amount, toHp, killed: !was && t.dead };
 }
 
 /** a merc losing HP: 0 HP → Death's Door; a hit on it → an injury; with 3 injuries → death (D-0165 → D-0173, D-0203 → D-0205) */
-export function mercHpLoss(c: Ctx, t: Unit, toHp: number, src: Unit | null): void {
+export function mercHpLoss(c: Ctx, t: Unit, toHp: number, src: Unit | null, onDoor = false): void {
   if (toHp <= 0 || t.dead) return;
   if (t.deathsDoor) { injureOrKill(c, t, src); return; }
   if (toHp < t.hp) { t.hp -= toHp; return; }
   t.hp = 0;
+  if (onDoor) { // back on the door within one tick group (Regen lifted it): one hit on it, not a new downing (no downed stress, D-0196)
+    t.deathsDoor = true;
+    emit(c, { t: 'deathsDoor', unit: t.id, text: `${t.name} is back at DEATH'S DOOR.` });
+    injureOrKill(c, t, src);
+    return;
+  }
   if (hasTok(t, 'deathward')) { spendTok(c, t, 'deathward'); enterDoor(c, t, false); return; }
   if (t.injuries.length >= P.injuryCap) { die(c, t, src, true); return; }
   enterDoor(c, t, true);
@@ -235,12 +256,13 @@ export function addShield(c: Ctx, src: Unit | null, t: Unit, amt: number): numbe
 
 // ------------------------------------------------------------ stress (D-0150, mercs.md Stress)
 
-export function addStress(c: Ctx, u: Unit, n: number): void {
+/** `ownQuestInc` false: Beneath me's own per-node stress, which its increased-stress part doesn't raise again (D-0105) */
+export function addStress(c: Ctx, u: Unit, n: number, ownQuestInc = true): void {
   if (u.side !== 'merc' || u.dead || !n) return;
   if (n > 0) {
     if (hasState(u, 'steeled')) { emit(c, { t: 'info', text: `${u.name} is steeled against stress.` }); return; }
     const h = H(u);
-    n = ceil(n * Math.max(0, 1 + (h.stressTakenInc ?? 0)) * Math.max(0, 1 + (h.stressTakenMore ?? 0))); // D-0082: Fever increased, Temperate / Greedy more
+    n = ceil(n * Math.max(0, 1 + (h.stressTakenInc ?? 0) + (ownQuestInc ? u.questStressInc ?? 0 : 0)) * Math.max(0, 1 + (h.stressTakenMore ?? 0))); // D-0082: Fever / Beneath me increased, Temperate / Greedy more
     const gain = Math.min(n, Math.max(0, P.stressMax - u.stress)), over = n - gain;
     if (gain) { u.stress += gain; emit(c, { t: 'stress', unit: u.id, amount: gain, total: u.stress, text: `${u.name} +${gain} stress (${u.stress}).` }); }
     // at 100, further stress hits HP: 1% of max HP per point (D-0150); not a hit, shields don't take it (working).

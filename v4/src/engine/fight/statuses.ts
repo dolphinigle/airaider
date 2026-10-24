@@ -13,9 +13,9 @@ import { H } from './hooks';
 
 /** Defense for a damage type: cap 90%, minus that type's Vulnerability token, can go below 0 */
 export const defense = (u: Unit, type: DamageType): number => Math.min(P.defenseCap, u.resist.defense[type] ?? 0) - tokPot(u, VULN_OF[type]);
-export const dotRes = (u: Unit): number => u.resist.dot - tokPot(u, 'festering');
-export const debuffRes = (u: Unit): number => Math.min(P.debuffResistCap, u.resist.debuff);
-export const stunRes = (u: Unit): number => (H(u).unstunnable ? 1 : Math.min(P.stunResistCap, u.resist.stun) + u.stunBonus);
+export const dotRes = (u: Unit): number => u.resist.dot + (H(u).resistAdd?.dot ?? 0) - tokPot(u, 'festering');
+export const debuffRes = (u: Unit): number => Math.min(P.debuffResistCap, u.resist.debuff + (H(u).resistAdd?.debuff ?? 0));
+export const stunRes = (u: Unit): number => (H(u).unstunnable ? 1 : Math.min(P.stunResistCap, u.resist.stun + (H(u).resistAdd?.stun ?? 0)) + u.stunBonus);
 /** a unit that can't be displaced at all: Grappled, or Immovable (100% Move resistance) (D-0207) */
 export const pinned = (u: Unit): boolean => !u.corpse && (hasTok(u, 'grappled') || u.resist.move >= P.immovableMove);
 export const moveRes = (u: Unit): number => (u.corpse ? 0 : pinned(u) ? P.immovableMove : u.resist.move);

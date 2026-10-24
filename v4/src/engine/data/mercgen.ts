@@ -73,6 +73,8 @@ export interface MercInfo {
   background: string; traits: string[];
   battle: MercSkillInfo[]; checks: MercSkillInfo[]; lv3Offer: string[]; lv5Offer: string[];
   bloodline: DamageType | null;
+  lv3Rolled?: MercSkillInfo[];   // campaign: the Lv 3 offer's skills with stars and pre-rolled abilities (D-0104)
+  lv5Rolled?: MercSkillInfo[];   // campaign: the Lv 5 offer's check skills with stars
 }
 export interface MercGenOpts {
   id: string;
@@ -81,6 +83,11 @@ export interface MercGenOpts {
   progress?: number;       // game progress 0..1 for the star roll (default 0)
   race?: Race;
   name?: string;
+  offers?: boolean;        // campaign: also pre-roll the Lv 3 / Lv 5 offers (drawn last, so skirmish rolls are unchanged)
+  // a ticket's core facts, rolled when the quest was made (D-0160): they hold at the pull
+  gender?: 'man' | 'woman';
+  background?: string;
+  weapon?: string;         // the starting weapon skill
 }
 
 const rollStat = (rng: RngState): number => weighted(rng, Object.keys(STAT_ODDS).map(Number), v => STAT_ODDS[v]!);
@@ -134,9 +141,9 @@ export function rollSkillAbilities(rng: RngState, skill: string, skillStar: numb
   return out;
 }
 
-function rollTraits(rng: RngState, star: number, stats: Stats): { background: TraitDef; traits: TraitDef[] } {
+function rollTraits(rng: RngState, star: number, stats: Stats, bg?: string): { background: TraitDef; traits: TraitDef[] } {
   const roll = (list: TraitDef[], lean: (t: TraitDef) => number = () => 1): TraitDef => { const w = starWeights(list, star); return weighted(rng, list, t => w.get(t)! * lean(t)); };
-  const background = roll(traitsOf('background'));
+  const background = (bg ? TRAITS[bg] : undefined) ?? roll(traitsOf('background'));
   const traits: TraitDef[] = [background];
   // personality: 1-3 from the ten pairs, never both ends
   const nP = weighted(rng, PERSONALITY_COUNT, x => x[1])[0];
@@ -169,7 +176,7 @@ export function withRider(card: Ability, atk: Ability): Ability {
   return {
     ...card, skill: atk.skill, target: atk.target,
     hit: { ...h, power: Math.round(atk.hit!.power * P.supportRider * 1000) / 1000 }, effects: [],
-    rider: { target: card.target, effects: card.effects, atkFrom: [...atk.from] as Rank[] },
+    rider: { target: card.target, effects: card.effects, atkFrom: [...atk.from] as Rank[], skill: card.skill },
   };
 }
 
@@ -198,13 +205,14 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const stats = Object.fromEntries(STATS.map(s => [s, rollStat(rng)])) as Stats;
   const shift = RACE_SHIFT[race]; if (shift) { stats[shift[0]]++; stats[shift[1]]--; }
   const talents: [Stat, Stat] = [pick(rng, STATS), pick(rng, STATS)];
-  const { background, traits } = rollTraits(rng, star, stats);
+  const { background, traits } = rollTraits(rng, star, stats, o.background);
   const lean = (s: string) => (background.skills?.includes(s) ? BG_LEAN : 1);
   // skills (D-0114): one battle deal of 8 (≥3 weapon or magic) → 2 starting (one weapon or magic) + the Lv 3 offer; one check deal → 2 + the Lv 5 offer
   const L0 = legalBattle(race, []), wmPool = L0.filter(isWM);
-  const bDeal = deal(rng, wmPool, BATTLE_DEAL_WM, lean);
+  const forced = o.weapon && wmPool.includes(o.weapon) ? o.weapon : null; // a ticket's weapon skill (D-0160)
+  const bDeal = forced ? [forced, ...deal(rng, wmPool.filter(s => s !== forced && SKILLS[s]!.kind !== 'weapon'), BATTLE_DEAL_WM - 1, lean)] : deal(rng, wmPool, BATTLE_DEAL_WM, lean);
   bDeal.push(...deal(rng, legalBattle(race, bDeal).filter(s => !bDeal.includes(s)), BATTLE_DEAL - bDeal.length, lean));
-  const wm = pick(rng, bDeal.filter(isWM));
+  const wm = forced ?? pick(rng, bDeal.filter(isWM));
   const seconds = legalBattle(race, [wm]).filter(s => bDeal.includes(s));
   const second = seconds.length ? pick(rng, seconds) : pick(rng, legalBattle(race, [wm]));
   const battleNames = [wm, second];
@@ -216,16 +224,41 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   for (const k of battle) k.abilities = rollSkillAbilities(rng, k.name, k.star);
   const checks: MercSkillInfo[] = checkNames.map(name => ({ name, star: skillStar(), from: 1 }));
   const bloodline = battle.some(k => k.name === 'Ancient Blood') ? pick(rng, BLOODLINES) : null;
-  const gender = chance(rng, 0.5) ? 'man' : 'woman';
+  const gender = o.gender ?? (chance(rng, 0.5) ? 'man' : 'woman');
   // level ups (D-0018), skill levels, kit level = merc level (equipment.md)
   for (let lv = 2; lv <= level; lv++) levelUpStats(rng, stats, talents);
   const skills: Unit['skills'] = {};
   for (const k of battle) skills[k.name] = { level: skillLevelAt(level, k.from), attrs: SKILLS[k.name]!.attrs };
-  const coinsOf = (a: Ability) => { const s = skills[a.skill]; return s ? coins(stats, s.attrs, s.level, level) : stats.STR; };
-  // unlocked abilities: base + mods, the bloodline's element
+  const { abilities, equipped, style } = mercKit(battle, bloodline, skills, stats, level);
+  const maxHp = baseMaxHp(stats, traits.map(t => t.name));
+  const debuff = Math.min(P.debuffResistCap, P.resistStart.debuff + traits.reduce((s, t) => s + (t.build?.debuff ?? 0), 0));
+  const names = NAMES[people ?? race] ?? NAMES.western!;
+  const unit: Unit = {
+    id: o.id, side: 'merc', name: o.name ?? pick(rng, names), emoji: STYLE_EMOJI[style], style, star, mods: traits.map(t => t.name), size: 1, level,
+    stats, skills, kitLevel: level, maxHp, hp: maxHp, shield: 0, stress: 0, injuries: [],
+    resist: { defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 }, dot: P.resistStart.dot, debuff, stun: P.resistStart.stun, move: P.resistStart.move },
+    stunBonus: 0, tokens: [], states: [], stacks: [], cooldowns: {}, uses: {}, abilities, equipped, deathsDoor: false, dead: false, corpse: false,
+  };
+  const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline };
+  if (o.offers) {
+    info.lv3Rolled = lv3Offer.map(name => { const st = skillStar(); return { name, star: st, from: 3, abilities: rollSkillAbilities(rng, name, st) }; });
+    info.lv5Rolled = lv5Offer.map(name => ({ name, star: skillStar(), from: 1 }));
+  }
+  return { unit, info };
+}
+
+/** max HP from CON and the build traits (Tough / Frail), before injuries (mercs.md placeholder: 30 at CON 10, ±3 a point) */
+export function baseMaxHp(stats: Stats, traits: string[]): number {
+  const maxHpInc = traits.reduce((s, t) => s + (TRAITS[t]?.build?.maxHpInc ?? 0), 0);
+  return Math.max(1, Math.ceil((P.mercHpBase + P.mercHpPerCon * (stats.CON - 10)) * (1 + maxHpInc)));
+}
+
+/** the abilities a merc's skill levels unlock (D-0175), support riders (D-0121 → D-0173), the auto equip and the sprite style. No rng. */
+export function mercKit(battle: MercSkillInfo[], bloodline: DamageType | null, skills: NonNullable<Unit['skills']>, stats: Stats, kitLevel: number): { abilities: Ability[]; equipped: string[]; style: WeaponStyle } {
+  const coinsOf = (a: Ability) => { const s = skills[a.skill]; return s ? coins(stats, s.attrs, s.level, kitLevel) : stats.STR; };
   let abilities: Ability[] = [];
-  for (const k of battle) for (const pa of k.abilities!) {
-    if (pa.at > skills[k.name]!.level) continue;
+  for (const k of battle) for (const pa of k.abilities ?? []) {
+    if (pa.at > (skills[k.name]?.level ?? 0)) continue;
     let a = applyMods(ability(pa.id), pa.mods);
     if (bloodline && a.hit?.type === 'bloodline') a = { ...a, hit: { ...a.hit, type: bloodline } };
     abilities.push(a);
@@ -236,18 +269,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const wSkill = battle.find(k => SKILLS[k.name]!.kind === 'weapon')?.name;
   const style: WeaponStyle = firstAtk && SKILLS[firstAtk.skill]?.kind === 'magic' ? 'mage'
     : STYLE[firstAtk?.skill ?? ''] ?? (wSkill ? STYLE[wSkill]! : 'unarmed');
-  const maxHpInc = traits.reduce((s, t) => s + (t.build?.maxHpInc ?? 0), 0);
-  const maxHp = Math.max(1, Math.ceil((P.mercHpBase + P.mercHpPerCon * (stats.CON - 10)) * (1 + maxHpInc)));
-  const debuff = Math.min(P.debuffResistCap, P.resistStart.debuff + traits.reduce((s, t) => s + (t.build?.debuff ?? 0), 0));
-  const names = NAMES[people ?? race] ?? NAMES.western!;
-  const unit: Unit = {
-    id: o.id, side: 'merc', name: o.name ?? pick(rng, names), emoji: STYLE_EMOJI[style], style, star, mods: traits.map(t => t.name), size: 1, level,
-    stats, skills, kitLevel: level, maxHp, hp: maxHp, shield: 0, stress: 0, injuries: [],
-    resist: { defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 }, dot: P.resistStart.dot, debuff, stun: P.resistStart.stun, move: P.resistStart.move },
-    stunBonus: 0, tokens: [], states: [], stacks: [], cooldowns: {}, uses: {}, abilities, equipped, deathsDoor: false, dead: false, corpse: false,
-  };
-  const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline };
-  return { unit, info };
+  return { abilities, equipped, style };
 }
 
 /** A skirmish squad of n mercs at a level (ids m1..mn), front first by their equipped cards' mean rank. */

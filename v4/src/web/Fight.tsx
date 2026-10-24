@@ -33,6 +33,7 @@ const primary = (c: Choice): string => (c.cmd.t === 'ability' ? c.cmd.target : c
 export function Fight(props: {
   game: GameState; batch: Batch | null; speed: Speed; setSpeed: (s: Speed) => void;
   onCommand: (cmd: Command) => void; onMenu: () => void; logOpen: boolean; setLogOpen: (b: boolean) => void;
+  meta?: string; renderAfter?: () => ReactNode; // campaign: the top bar's quest line and its own after-fight screen
 }) {
   const { game, batch, speed } = props;
   const f = game.fight!;
@@ -212,7 +213,7 @@ export function Fight(props: {
       <header className="topbar">
         <div className="tb-left">
           <span className="tb-round">Round {disp.round}</span>
-          <span className="tb-meta">Lv {game.level} · {sk?.kind} #{sk?.fights} · {sk?.wins}W {sk?.losses}L</span>
+          <span className="tb-meta">{props.meta ?? `Lv ${game.level} · ${sk?.kind} #${sk?.fights} · ${sk?.wins}W ${sk?.losses}L`}</span>
         </div>
         <TurnStrip f={f} m={m} disp={disp} />
         <div className="tb-right">
@@ -271,6 +272,10 @@ export function Fight(props: {
                 ))}
               </div>
               <div className="moves">
+                {cs.some(c => c.cmd.t === 'begin') && (
+                  <button className="move-btn selected" onClick={() => { const c = cs.find(x => x.cmd.t === 'begin'); if (c) send(c); }}
+                    title="Its stacks tick now; retreat first if they would be fatal">▶ Begin turn</button>
+                )}
                 <button className={`move-btn ${sel === 'swap' ? 'selected' : ''}`} disabled={!cs.some(c => c.cmd.t === 'swap')}
                   onClick={() => { setSel('swap'); setPicker(null); }} onMouseEnter={() => setHoverAb('swap')} onMouseLeave={() => setHoverAb(null)}
                   title="Swap places with an adjacent ally (uses the turn)">⇄ Swap</button>
@@ -288,7 +293,7 @@ export function Fight(props: {
       </footer>
 
       {props.logOpen && <LogPanel log={log} onClose={() => props.setLogOpen(false)} />}
-      {idle && ended && <AfterFight game={game} m={m} cs={cs} onPick={send} onMenu={props.onMenu} />}
+      {idle && ended && (props.renderAfter ? props.renderAfter() : <AfterFight game={game} m={m} cs={cs} onPick={send} onMenu={props.onMenu} />)}
     </div>
   );
 }
@@ -502,7 +507,7 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; usable: boolean
   const { ab, u, f } = p;
   const cd = u.cooldowns[ab.id] ?? 0;
   const lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
-  const used = u.uses[ab.id] ?? 0;
+  const used = ab.cost?.usesFight != null ? u.uses[ab.id] ?? 0 : u.questUses?.[ab.id] ?? 0;
   const rank = f.lines.merc.indexOf(u.id) + 1;
   const why = p.usable ? '' : cd > 0 ? `Cooldown: ${cd} round${cd > 1 ? 's' : ''}` : lim != null && used >= lim ? 'Used up' : !ab.from.includes(rank as 1) ? `Not usable from rank ${rank}` : 'No target in reach';
   const [hover, setHover] = useState(false);

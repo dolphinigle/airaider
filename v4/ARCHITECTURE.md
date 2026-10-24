@@ -23,9 +23,12 @@ v4/
     rng.ts              seeded RNG (sfc32 or mulberry32), state kept in GameState
     params.ts           every tunable
     types.ts            GameState, Command, Choice, GameEvent, Unit, Ability, Effect, …
-    data/               ported data: abilities, foes (families, roles, kits, mods), names, …
+    data/               ported data: abilities, foes (families, roles, kits, mods), names, kit mods (kitmods.ts), …
     fight/              the fight: setup, turn order, ability resolution, statuses, damage, Death's Door, foe AI
-    …                   later steps add quest/, base/, recruit/, …
+    campaign/           the quest loop: board.ts (board, values, tickets, deeds), run.ts (quest runner), career.ts (XP, level ups, checks), index.ts (week flow, choices, commands)
+    base/               the base (step 3): economy.ts (prices, buildings, slots, Prestige), gear.ts (materials, kits, forge, hone),
+                        recruit.ts (pulls, hire / buy, waiting), index.ts (week actions, shop screens, Merchant, Mine, currencies, commands)
+    text/               every fallback line (cards, nodes, checks, ends, tickets, recruits, kits, materials); step 4 swaps in AI text here
   src/cli/              text UI (Node)
   src/web/              GUI (React + Vite)
   server/               (step 4) local AI proxy holding the OpenAI key
@@ -44,7 +47,7 @@ choices(state: GameState): Choice[]      // every legal command right now
 
 - **Command** is plain JSON with a `t` tag (`{ t: 'ability', unit, ability, target }`, `{ t: 'swap', unit, with }`, `{ t: 'pass', unit }`, `{ t: 'retreat' }`, …). The engine rejects an illegal command with an error event and an unchanged state.
 - **Choice** = `{ id, label, cmd, group?, preview? }`. `id` is short and stable within the current state (`a1`, `a2`, `swap`, `pass`, `retreat`); `preview` holds what the player must see before choosing (D-0178/D-0207: land % for tokens and forced moves, the coins flipped and damage range, targets hit). A choice is a complete action: an ability choice already names its target, so one pick = one action.
-- **GameEvent** is a typed union, emitted in the order things happen: `round`, `turnOrder`, `turn`, `flip` (coins, heads, crit), `damage` (amount, type, crit, shield absorbed, Shocked bonus), `heal`, `shield`, `status` (gained / spent / expired / resisted / cancelled), `tick`, `move`, `deathsDoor`, `injury`, `death`, `corpse`, `stress`, `fightEnd`, `error`, … Each carries unit ids and a ready-made `text` line (the CLI prints it; the GUI may use it in the log). The GUI animates from the structured fields, never by parsing `text`.
+- **GameEvent** is a typed union, emitted in the order things happen: `round`, `turnOrder`, `turn`, `flip` (coins, heads, crit), `damage` (amount, type, crit, shield absorbed, Shocked bonus), `heal`, `shield`, `status` (gained / spent / expired / resisted / cancelled), `tick`, `move`, `deathsDoor`, `injury`, `death`, `corpse`, `stress`, `fightEnd`, `check` (a check node's flip), `error`, … Each carries unit ids and a ready-made `text` line (the CLI prints it; the GUI may use it in the log). The GUI animates from the structured fields, never by parsing `text`.
 - The engine runs foe turns by itself inside `step` until a player decision is needed (or the fight ends), emitting their events. So after any `step`, `choices` is either the player's options or the next screen's.
 - **Fallback text:** the engine writes plain fallback names and lines itself (no AI). Step 4 adds AI text from outside the engine, delivered as commands.
 
@@ -63,10 +66,13 @@ npm run -s cli -- info                       # every unit's full kit, Defense, r
 npm run -s cli -- do a3                      # apply a choice by id (or its list number); prints the events, then the new screen
 npm run -s cli -- do a3 a1 pass              # several in a row
 npm run -s cli -- auto [n] [--stop false]    # let a simple policy pick n choices (src/cli/policy.ts, uses only choices()); stops at a fight's end
+npm run -s cli -- auto --weeks 15 [--quiet false] # campaign: the policy plays whole weeks (fights read only choices(); campaign screens read the shown state)
 npm run -s cli -- play                       # interactive loop for a human
 ```
 
 - The save is the GameState JSON (`saves/cli.json` by default; `--save` to change).
+- **Campaign (Step 2):** `npm run -s cli -- new --mode campaign --seed N`, then the same `show` / `do` / `auto`. Screens: the week (roster, board cards, reserve), the quest preview with squad pick (`a<n>` add, `x<n>` remove, `u<n>` up, `fill`, `go`), the quest run (`go` next node, `s12` swap ranks, `retreat`), fights on the fight screen, the result (`ok`), the shop phase (`lv<n>` level ups, `done`). Roster numbers (#n) key the choices.
+- **The base (Step 3):** the week phase adds week actions (`i<n>` Infirmary, `t<n>` Tavern, `rest<n>`) and merc screens (`m<n>`: stats, skills with levels and stars, abilities known and equipped with `e<k>` toggles, traits, kit and locker with `w<k>` wear, injuries, XP). The shop phase is the base: every building with its level and upgrade price (`board barracks hall inf tav shop forge mine train`), `prestige`, merc screens, `done`. Inside a building: its actions, `up` (upgrade), `back`. The open screen is `Campaign.open`.
 - **Skirmish (Step 1):** `newGame` / `start` (newGame plus the first fight's events) build a squad at the level and a pack of the kind. At a fight's end the choices are the next fight with the same squad (any kind; HP, stress, injuries, Death's Door and deaths carry, D-0173) or a new squad.
 - **The screen** is compact and complete: round, turn order, both lines rank by rank (emoji for role/style, name, HP bar and number, shield, every status with count and potency, Death's Door, injuries, stress), the acting merc, then the numbered choices with previews. Emoji per D-0123. Everything a GUI player could see.
 

@@ -317,7 +317,7 @@ describe('public API', () => {
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 300 && !s.fight?.result; i++) {
       const cs = choices(s);
-      const pick = cs.find(x => x.cmd.t === 'ability') ?? cs.find(x => x.id === 'pass')!;
+      const pick = cs.find(x => x.cmd.t === 'ability') ?? cs.find(x => x.id === 'pass') ?? cs.find(x => x.cmd.t === 'begin')!;
       const r = step(s, pick.cmd);
       expect(r.events.some(e => e.t === 'error')).toBe(false);
       s = r.state;

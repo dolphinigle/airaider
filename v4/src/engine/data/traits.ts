@@ -75,16 +75,16 @@ pers('humble', 'Humble', '🙏', '15% increased healing and shields given, 15% r
 pers('humble', 'Proud', '👑', '15% increased healing and shields received, 15% reduced given', { hooks: { incHealGiven: -0.15, incShieldGiven: -0.15, incHealReceived: 0.15, incShieldReceived: 0.15 } });
 pers('patient', 'Patient', '⏳', '+1 speed coin from round 3 on, −3 speed coins in round 1', { hooks: { speedCoinsFromRound3: 1, speedCoinsRound1: -3 } });
 pers('patient', 'Reckless', '💥', '+3 speed coins in round 1, −1 speed coin from round 3 on', { hooks: { speedCoinsFromRound3: -1, speedCoinsRound1: 3 } });
-pers('gregarious', 'Gregarious', '🍻', '25% more stress removed at the Tavern, 25% less when resting');
-pers('gregarious', 'Quiet', '🤫', '25% more stress removed when resting, 25% less at the Tavern');
+pers('gregarious', 'Gregarious', '🍻', '25% more stress removed at the Tavern, 25% less when resting', { hooks: { tavernMore: 0.25, restMore: -0.25 } });
+pers('gregarious', 'Quiet', '🤫', '25% more stress removed when resting, 25% less at the Tavern', { hooks: { tavernMore: -0.25, restMore: 0.25 } });
 pers('kind', 'Kind', '🤲', '15% increased healing and shields, 10% reduced damage', { hooks: { incHealGiven: 0.15, incShieldGiven: 0.15, incDamage: -0.1 } });
 pers('kind', 'Cruel', '😈', '10% increased damage, 15% reduced healing and shields', { hooks: { incHealGiven: -0.15, incShieldGiven: -0.15, incDamage: 0.1 } });
-pers('temperate', 'Temperate', '🍵', '10% less stress taken, 10% reduced quest gold', { hooks: { stressTakenMore: -0.1 } });
-pers('temperate', 'Greedy', '💰', '10% increased quest gold, 10% more stress taken', { hooks: { stressTakenMore: 0.1 } });
+pers('temperate', 'Temperate', '🍵', '10% less stress taken, 10% reduced quest gold', { hooks: { stressTakenMore: -0.1, questGoldInc: -0.1 } });
+pers('temperate', 'Greedy', '💰', '10% increased quest gold, 10% more stress taken', { hooks: { stressTakenMore: 0.1, questGoldInc: 0.1 } });
 pers('stubborn', 'Stubborn', '🐂', '+15% debuff resistance, −1 speed coin', { build: { debuff: 0.15 }, hooks: { speedCoins: -1 } });
 pers('stubborn', 'Fickle', '🍃', '+1 speed coin, −15% debuff resistance', { build: { debuff: -0.15 }, hooks: { speedCoins: 1 } });
-pers('chaste', 'Chaste', '🕊', '10% increased XP, 3% reduced crit chance', { hooks: { crit: -0.03 } });
-pers('chaste', 'Lustful', '💋', '5% crit chance, 10% reduced XP', { hooks: { crit: 0.05 } });
+pers('chaste', 'Chaste', '🕊', '10% increased XP, 3% reduced crit chance', { hooks: { crit: -0.03, xpInc: 0.1 } });
+pers('chaste', 'Lustful', '💋', '5% crit chance, 10% reduced XP', { hooks: { crit: 0.05, xpInc: -0.1 } });
 pers('zealous', 'Zealous', '✝', 'a shield worth 10% of max HP at fight start, 3% reduced crit chance', { hooks: { startShieldShare: 0.1, crit: -0.03 } });
 pers('zealous', 'Cynical', '🤨', '+1 Dodge at fight start, 10% reduced healing and shields received', { hooks: { startTokens: [{ token: 'dodge', copies: 1 }], incHealReceived: -0.1, incShieldReceived: -0.1 } });
 

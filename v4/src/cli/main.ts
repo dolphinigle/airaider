@@ -6,7 +6,7 @@ import { createInterface } from 'node:readline/promises';
 import { fileURLToPath } from 'node:url';
 import { choices, newGame, start, step } from '../engine/index';
 import type { Choice, FightKind, GameEvent, GameState, Mode } from '../engine/types';
-import { autoPick } from './policy';
+import { autoPick, campaignPick, newMem } from './policy';
 import { describe, eventLine, renderScreen } from './screen';
 import { FOE_MODS, splitMod } from '../engine/data/foes';
 
@@ -28,7 +28,7 @@ const load = (path: string): GameState => {
   return JSON.parse(readFileSync(path, 'utf8')) as GameState;
 };
 const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
-const printEvents = (evs: GameEvent[]): void => { for (const e of evs) console.log(eventLine(e)); };
+const printEvents = (evs: GameEvent[]): void => { for (const e of evs) { const l = eventLine(e); if (l) console.log(l); } };
 
 /** a choice by id, or by its 1-based list number */
 function find(cs: Choice[], key: string): Choice | undefined {
@@ -52,6 +52,33 @@ function newOpts(flags: Record<string, string>): Parameters<typeof newGame>[0] {
   };
 }
 
+/** auto-play whole campaign weeks; quiet prints only the campaign lines (no fight blow-by-blow) and one summary per week */
+function autoWeeks(state: GameState, weeks: number, quiet: boolean): GameState {
+  const camp = () => state.campaign!, end = camp().week + weeks, mem = newMem();
+  let steps = 0, weekSteps = 0, week = camp().week;
+  while (camp().week < end) {
+    const cs = choices(state), c = campaignPick(state, cs, mem);
+    if (!c) { console.log(`! STUCK: no choice at week ${camp().week} ${camp().phase} ${state.screen}`); break; }
+    if (++weekSteps > 4000) { console.log(`! STUCK: week ${camp().week} did not end after 4000 picks (${camp().phase} ${state.screen}, open ${camp().open})`); break; }
+    const r = step(state, c.cmd), fight = state.screen === 'fight';
+    if (!quiet || !fight || c.cmd.t === 'retreat') console.log(`> [${c.id}] ${c.label}`);
+    const inFight = fight || r.state.screen === 'fight';
+    for (const e of r.events) {
+      if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
+      else if (!quiet || !inFight || ['fightEnd', 'death', 'check'].includes(e.t)) { const l = eventLine(e); if (l) console.log(l); }
+    }
+    state = r.state; steps++;
+    if (camp().week !== week) {
+      const k = camp(), alive = k.roster.filter(u => !u.dead);
+      console.log(`=== end of week ${week}: ${k.gold} gold · Prestige ${k.tier} · ${alive.length} mercs (${alive.map(u => `${u.name} Lv${u.level} ${u.stress}s${u.injuries.length ? ' ' + u.injuries.length + 'inj' : ''}`).join(', ')}) · fallen ${k.roster.length - alive.length} · last: ${k.history.at(-1)?.week === week ? k.history.at(-1)!.outcome : 'no quest'}\n`);
+      week = k.week; weekSteps = 0;
+    }
+  }
+  const h = camp().history;
+  console.log(`=== ${steps} picks · quests ${h.length}: ${['win', 'retreat', 'wipe'].map(o => `${h.filter(x => x.outcome === o).length} ${o}`).join(', ')}`);
+  return state;
+}
+
 async function main(): Promise<void> {
   const { cmd, rest, flags } = parseArgs(process.argv.slice(2));
   const path = flags.save ? resolve(process.cwd(), flags.save) : DEFAULT_SAVE;
@@ -61,7 +88,7 @@ async function main(): Promise<void> {
       const r = start(newOpts(flags));
       state = r.state;
       save(path, state);
-      console.log(`seed ${state.seed} · ${state.skirmish?.pack ?? ''}`);
+      console.log(`seed ${state.seed}${state.skirmish ? ' · ' + (state.skirmish.pack ?? '') : ' · campaign'}`);
       printEvents(r.events);
       console.log(renderScreen(state, choices(state)));
       return;
@@ -96,11 +123,12 @@ async function main(): Promise<void> {
     }
     case 'auto': {
       state = load(path);
-      const n = Number(rest[0] ?? 1);
+      if (flags.weeks) { state = autoWeeks(state, Number(flags.weeks), flags.quiet !== 'false'); save(path, state); console.log(renderScreen(state, choices(state))); return; }
+      const n = Number(rest[0] ?? 1), mem = newMem();
       for (let i = 0; i < n; i++) {
         const cs = choices(state);
-        if (flags.stop !== 'false' && cs.every(c => c.cmd.t === 'newFight') && i > 0) break; // stop at a fight's end unless --stop false
-        const c = autoPick(cs);
+        if (flags.stop !== 'false' && i > 0 && (cs.every(c => c.cmd.t === 'newFight') || (state.mode === 'campaign' && state.screen !== 'fight'))) break; // stop at a fight's end unless --stop false
+        const c = state.mode === 'campaign' ? campaignPick(state, cs, mem) : autoPick(cs);
         if (!c) break;
         state = apply(state, c);
       }
@@ -126,7 +154,7 @@ async function main(): Promise<void> {
       return;
     }
     default:
-      console.log('usage: cli new [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | play');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play');
   }
 }
 

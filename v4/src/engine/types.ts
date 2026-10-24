@@ -4,6 +4,7 @@
 // E-0017 migration.md (D-0204). Every value here is plain JSON (ARCHITECTURE.md rule 2): no classes, Maps or functions.
 
 import type { RngState } from './rng';
+import type { MercInfo } from './data/mercgen';
 
 // ============================================================ basics
 
@@ -276,7 +277,7 @@ export interface Ability {
    * `from` stays the support card's own ranks; `rider.atkFrom` is where the attack works. Where it doesn't (or reaches no foe), the card is
    * played as its support part alone.
    */
-  rider?: { target: Targeting; effects: Effect[]; atkFrom?: Rank[] };
+  rider?: { target: Targeting; effects: Effect[]; atkFrom?: Rank[]; skill?: string }; // skill: the support card's own skill (labels; the flip uses `skill`)
   mods?: string[];         // ability mod names rolled at recruitment (data port resolves them into hit/effects/coin)
   ai?: FoeAi;              // foe only
 }
@@ -326,7 +327,10 @@ export interface Unit {
   states: StateInst[];
   stacks: StackInst[];
   cooldowns: Record<string, number>; // ability id → rounds left
-  uses: Record<string, number>;      // ability id → uses spent (fight; quest uses tracked by the quest layer)
+  uses: Record<string, number>;      // ability id → uses spent this fight
+  questUses?: Record<string, number>; // ability id → uses spent this quest (usesQuest cards; reset when a quest starts)
+  questStressInc?: number;  // merc: increased stress taken for this quest (Beneath me, D-0105)
+  career?: Career;          // merc in campaign mode: XP, skill XP, check skills, the recruit's rolled facts
   abilities: Ability[];    // all known (merc) or the kit (foe)
   equipped: string[];      // ability ids, up to 4 (merc); foes use every kit ability
   deathsDoor: boolean;     // merc at 0 HP, still acting (D-0165 → D-0173)
@@ -336,6 +340,7 @@ export interface Unit {
   damageSinceTurn?: number; // for payback
   intents?: Intent[];      // foe: planned, shown actions this round (a boss's two; a payoff on a Marked merc) (D-0117, D-0203)
   bloodline?: DamageType;  // merc: Ancient Blood element (HitSpec type 'bloodline')
+  kit?: Kit;               // merc in campaign mode: the worn kit (equipment.md); kitLevel mirrors kit.level
   riposteRound?: number;   // foe Riposting mod: the round it last struck back (once a round, D-0206)
   load?: number;           // boss rule 'crew': the gun's load (D-0117)
   stunCancelled?: boolean; // foe: a landed stun already cancelled a shown big move, so its stunned turn costs no other shown action (D-0117)
@@ -356,13 +361,14 @@ export interface FightState {
   lines: Record<Side, string[]>;
   queue: string[];         // unit ids still to act this round, in order
   acting: string | null;   // whose turn it is (a merc when waiting on the player)
+  pendingStart?: boolean;  // the acting merc's turn is paused before its stacks tick (begin or retreat)
   result: null | 'win' | 'loss' | 'retreat';
   nextId: number;          // for summons
   templates?: Record<string, Unit>; // summon templates by role (set by the pack builder)
 }
 
 export type Mode = 'skirmish' | 'campaign';
-export type Screen = 'fight' | 'fightEnd';
+export type Screen = 'fight' | 'fightEnd' | 'campaign';
 
 export interface GameState {
   v: 1;
@@ -373,6 +379,7 @@ export interface GameState {
   level: number;
   fight: FightState | null;
   skirmish?: Skirmish;
+  campaign?: Campaign;
 }
 
 export type FightKind = 'hallway' | 'room' | 'boss';
@@ -392,14 +399,172 @@ export interface Skirmish {
 
 export interface NewGameOpts { seed: number; mode?: Mode; level?: number; size?: 3 | 4; family?: string; kind?: FightKind }
 
+// ============================================================ campaign (Step 2: the quest loop; design/quests.md, design/base.md)
+
+/** a merc's career in campaign mode (mercs.md Level and XP; E-0010 skill XP working model) */
+export interface Career {
+  info: MercInfo;                    // the recruit's rolled facts: race, star, talents, skills with stars and pre-rolled abilities, offers (D-0104)
+  xp: number;                        // merc XP toward the next level; overflows (D-0102)
+  skillXp: Record<string, number>;   // banked per skill (battle and check); lands with the merc's level up (E-0010, D-0175)
+  checks: Record<string, number>;    // check skill → level
+  quests: number;                    // quests won
+  locker?: Kit[];                    // spare kits, up to 3 (equipment.md: locker of 4, 1 worn)
+  manualEquip?: boolean;             // the player changed the equip: level ups keep it and only fill empty slots
+  stats0?: Stats;                    // the recruit's Lv 1 stats (a star-up resets the level, D-0156)
+  line?: string;                     // the recruit's description (D-0149; fallback text until step 4)
+}
+
+/** one kit mod: a key into KIT_MODS (data/kitmods.ts); `skill` for "+2 to one skill the merc has" */
+export interface KitMod { id: string; skill?: string }
+/** a merc's bound kit (equipment.md, D-0135 → D-0197): level caps battle coins, star and mods from the material */
+export interface Kit { id: string; name: string; level: number; star: number; mods: KitMod[]; traits: string[] }
+/** a bought material, ready for the Forge (D-0143, D-0144) */
+export interface Material { id: number; name: string; level: number; star: number; traits: string[] }
+/** a pulled ticket waiting for its gold (hire / buy) until the end of the next week (D-0163) */
+export interface Pending { id: number; kind: TicketKind; until: number; unit?: Unit; material?: Material; star: number }
+/** a Merchant item (base.md Merchant): a ticket or a hone, at 2 × value */
+export interface ShopItem { kind: 'ticket' | 'hone'; ticket?: Ticket; price: number }
+export type BuildingKey = 'Notice Board' | 'Barracks' | 'Recruiting Hall' | 'Infirmary' | 'Tavern' | 'Merchant' | 'Forge' | 'Mine' | 'Training Hall';
+
+export type TicketKind = 'recruit' | 'material';
+/** a gacha ticket (D-0126): "at least star", facts rolled when the quest is made (D-0160) */
+export interface Ticket {
+  kind: TicketKind;
+  star: number;                      // the floor, half steps
+  level?: number;                    // material: its level
+  value: number;                     // D-0133 value (gold)
+  facts: Record<string, string | number>; // recruit: race, gender, background, weapon · material: level, star, traits
+  line: string;                      // where and how the squad got it (fallback text; AI later)
+  generic?: boolean;                 // no quest line (the free starter ticket, the Merchant's)
+}
+
+export type NodeKind = 'fight' | 'check' | 'room' | 'boss';
+export type CheckPass = 'gold' | 'buff' | 'debuff' | 'reveal';
+export type CheckFail = 'hurt' | 'stress' | 'harder';
+/** a check node: one named skill fitting the place; one outcome each way, rolled when the quest is made (D-0126, D-0203 → D-0205) */
+export interface QuestCheck { skill: string; pass: CheckPass; fail: CheckFail; token?: TokenKind; line: string; passLine: string; failLine: string }
+export interface QuestNode {
+  kind: NodeKind;                    // what it is (a ??? node's roll, D-0059)
+  hidden: boolean;                   // shown as ??? until arrival (or a reveal)
+  gold: number;                      // this node's share of the quest gold (D-0163)
+  ticket?: number;                   // index into Quest.tickets: found here (a boss holds one)
+  check?: QuestCheck;
+  line: string;                      // the node's fallback line (fights: written at departure from the pack)
+}
+export type QuestLength = 'Short' | 'Medium' | 'Long';
+export interface Quest {
+  id: number;
+  level: number;
+  star: number;
+  size: 3 | 4;                       // exact squad size (D-0203 → D-0205)
+  length: QuestLength;
+  family: string;
+  place: string;
+  goal: string;                      // clear, rescue, retrieve, hunt, destroy, stop (D-0132)
+  atoms: string[];                   // two quest-wide keyword atoms (D-0132)
+  expires: number;                   // the last week it can be taken (1-3 weeks, D-0122)
+  value: number;                     // the value budget V (quests.md Rewards)
+  gold: number;                      // V minus the tickets' value
+  tickets: Ticket[];
+  nodes: QuestNode[];
+  deed: boolean;                     // winning it fulfils the next tier's deed (D-0134); re-tagged when the next deed changes
+  slot?: number;                     // its board number (1–3), kept when other quests leave the board
+  text: { title: string; hook: string; emoji: string };
+}
+export interface QuestPack { units: Unit[]; templates?: Record<string, Unit>; text: string; sig: string; star: number }
+export interface QuestRun {
+  quest: Quest;
+  squad: string[];                   // goer ids, formation order (rank 1 first)
+  at: number;                        // index of the next node
+  revealed: boolean[];               // ??? nodes revealed early (a check's reveal)
+  gold: number;                      // found so far
+  tickets: Ticket[];                 // found so far
+  fightsWon: number;
+  checked: { merc: string; skill: string }[];
+  packs: Record<number, QuestPack>;  // built at departure (D-0120); a check fail rebuilds the next one at +1★
+  boon?: { side: Side; token: TokenKind }; // a check pass: a token at the next fight's start
+  goldInc: number;                   // the squad's increased quest gold (CHA summed, Greedy / Temperate)
+  lines: string[];                   // the run's lines so far
+}
+export type QuestOutcome = 'win' | 'retreat' | 'wipe';
+export interface QuestResult {
+  quest: Quest;
+  outcome: QuestOutcome;
+  gold: number;
+  tickets: Ticket[];
+  xp: Record<string, number>;        // merc id → merc XP gained
+  squad: string[];                   // who went (merc ids, the formation at the end)
+  dead: string[];
+  lines: string[];
+}
+export type MercAction = 'quest' | 'rest' | 'infirmary' | 'tavern';
+export type CampaignPhase = 'week' | 'prep' | 'quest' | 'result' | 'shop';
+export interface Campaign {
+  week: number;
+  gold: number;
+  tier: number;                      // Company Prestige tier, I = 1 (D-0134)
+  roster: Unit[];                    // living and dead (dead kept, marked; shown as fallen)
+  nextMerc: number;
+  nextQuest: number;
+  buildings: Record<string, number>; // building → level (step 3 fills the base)
+  tickets: Ticket[];
+  board: Quest[];                    // this week's fresh quests
+  reserve: Quest | null;             // at most one (D-0122)
+  phase: CampaignPhase;
+  plan: { quest: number | null; squad: string[]; actions: Record<string, MercAction> } | null;
+  run: QuestRun | null;
+  last: QuestResult | null;
+  history: { week: number; level: number; star: number; length: QuestLength; outcome: QuestOutcome }[]; // deed progress from the start (D-0160)
+  deedWeek: number;                  // the last week the board showed a deed quest
+  avoid: string[];                   // the last two pack signatures
+  freeTicket: boolean;               // the post-first-quest ticket was given (D-0176)
+  // --- step 3: the base and economy (base.md, equipment.md, mercs.md Currencies)
+  actions?: Record<string, MercAction>; // this week's merc actions besides the quest (rest is the default)
+  treat?: Record<string, string>;    // merc id → the injury the Infirmary treats this week
+  open?: string | null;              // the open screen: a building, 'merc:<id>' or 'Prestige' (null = the base)
+  stock?: ShopItem[];                // the Merchant's stock this week
+  pending?: Pending[];               // pulled recruits and materials waiting for their gold
+  materials?: Material[];            // bought materials, ready to forge
+  hones?: number;                    // currency: Hone (D-0137, D-0152)
+  starUps?: number[];                // currency: star-ups by tier (the max star each reaches, D-0152)
+  mineAcc?: number;                  // the Mine's ticket progress (a ticket at 1)
+  nextId?: number;                   // ids for pending, materials, kits
+}
+
 // ============================================================ commands, choices, events (ARCHITECTURE.md "The engine API")
 
 export type Command =
-  | { t: 'ability'; unit: string; ability: string; target: string; ally?: string; element?: DamageType } // target = the main target's unit id (for 'pair' the first of the pair; self cards: the user); ally = the support rider's own target when it picks one (D-0121 → D-0173); element = the player's pick for an any-element hit
+  | { t: 'ability'; unit: string; ability: string; target: string; ally?: string; element?: DamageType; dir?: 1 | -1 } // dir = the player's pick for a "step either" card; target = the main target's unit id (for 'pair' the first of the pair; self cards: the user); ally = the support rider's own target when it picks one (D-0121 → D-0173); element = the player's pick for an any-element hit
   | { t: 'swap'; unit: string; with: string }   // swap ranks with an adjacent ally as the turn (D-0205)
   | { t: 'pass'; unit: string }
-  | { t: 'retreat' }                            // at the start of any merc's turn (D-0165 → D-0173)
-  | { t: 'newFight'; kind?: FightKind; fresh?: boolean }; // fight end screen: another fight of a kind (default the last), with the same squad or a fresh one
+  | { t: 'retreat' }                            // at the start of any merc's turn (D-0165 → D-0173); between quest nodes
+  | { t: 'begin' }                              // begin a merc turn paused before its stacks tick
+  | { t: 'newFight'; kind?: FightKind; fresh?: boolean } // fight end screen: another fight of a kind (default the last), with the same squad or a fresh one
+  // --- campaign
+  | { t: 'plan'; quest: number }                  // week: open a quest's preview and squad pick
+  | { t: 'reserve'; quest: number }               // week: reserve a fresh quest (replaces the reserve, D-0122)
+  | { t: 'skipQuest' }                            // week: take no quest; every merc rests
+  | { t: 'squad'; merc: string; op: 'add' | 'remove' | 'up' | 'down' } // prep: the squad and its order (= formation)
+  | { t: 'squadFill' }                            // prep: fill the open slots with the fittest able mercs
+  | { t: 'setAction'; merc: string; action: MercAction; injury?: string } // week / prep: a non-goer's week action (Infirmary: which injury)
+  | { t: 'depart' } | { t: 'back' }
+  | { t: 'node' }                                 // quest: go to the next node
+  | { t: 'reorder'; a: string; b: string }        // quest, between nodes: swap two goers, free (working)
+  | { t: 'levelUp'; merc: string; pick?: string } // a merc's Level up (Training Hall in step 3; free for now); pick = the Lv 3 / Lv 5 skill
+  | { t: 'continue' }                             // result → shop phase → next week
+  // --- step 3: the base (base.md, equipment.md)
+  | { t: 'open'; place: string | null }           // open a screen: a building, 'merc:<id>', 'Prestige'; null = back to the base
+  | { t: 'upgrade'; building: BuildingKey }       // buy the building's next level (≤ the Prestige tier)
+  | { t: 'pull'; ticket: number }                 // spend a ticket (index into Campaign.tickets): recruit at the Recruiting Hall, material at the Forge
+  | { t: 'accept'; pending: number }              // hire the pulled recruit / buy the pulled material
+  | { t: 'dismiss'; pending: number }             // let it go
+  | { t: 'buy'; item: number }                    // a Merchant item (index into Campaign.stock)
+  | { t: 'forge'; material: number; merc: string } // forge a bought material into a new kit for a merc (worn at once)
+  | { t: 'hone'; merc: string; kit: string }      // hone a kit: +1 level or destroyed (D-0137)
+  | { t: 'wear'; merc: string; kit: string }      // swap the worn kit with a spare (free between quests)
+  | { t: 'equip'; merc: string; ability: string } // toggle an ability in the four equipped slots
+  | { t: 'starUp'; merc: string; tier: number }   // use a star-up: +1★ up to the tier, the level resets (D-0152, D-0156)
+  | { t: 'prestige' };                            // buy the next Company Prestige tier (D-0134)
 
 export interface LandPreview { unit: string; what: string; pct: number }
 export interface ChoicePreview {
@@ -445,6 +610,7 @@ export type GameEvent =
   | { t: 'death'; unit: string; text: string }
   | { t: 'corpse'; unit: string; gone: boolean; text: string }
   | { t: 'stress'; unit: string; amount: number; total: number; text: string }
+  | { t: 'check'; unit: string; merc: string; skill: string; coins: number; heads: number; need: number; pct: number; pass: boolean; text: string } // a check node's flip (pct 0–1); the same line also goes out as info
   | { t: 'summon'; unit: string; text: string }
   | { t: 'fightEnd'; result: 'win' | 'loss' | 'retreat'; text: string }
   | { t: 'info'; text: string }

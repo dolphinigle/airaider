@@ -4,7 +4,7 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { Ability, FoeAi, Intent, StackKind, Unit } from '../types';
 import {
-  AILMENTS, TIMED_TOKENS, active, uniqueName, alive, emit, hasState, hasTok, occupies, onLine, order, rankOf, stat, statusEmoji, toks, type Ctx,
+  AILMENTS, TIMED_TOKENS, active, uniqueName, alive, emit, hasState, hasTok, occupies, onLine, order, rankOf, setOrder, stat, statusEmoji, toks, type Ctx,
 } from './core';
 import { addStress, applyDamage, checkEnd, cond, endFight, flip, headsChance, healUnit, injureOrKill } from './damage';
 import { foeHit, perform, shiftUnit } from './resolve';
@@ -28,7 +28,7 @@ export function startRound(c: Ctx): void {
     let s: number;
     if (u.side === 'merc') {
       const h = H(u);
-      const n = Math.max(0, stat(u, 'DEX') + (h.speedCoins ?? 0) + (f.round === 1 ? h.speedCoinsRound1 ?? 0 : 0) + (f.round >= 3 ? h.speedCoinsFromRound3 ?? 0 : 0));
+      const n = Math.max(0, stat(u, 'DEX') + (h.speedCoins ?? 0) + (f.round === 1 ? h.speedCoinsRound1 ?? 0 : 0) + (f.round >= 3 ? h.speedCoinsFromRound3 ?? 0 : 0) + (u.hp < u.maxHp / 2 ? h.speedCoinsBelowHalf ?? 0 : 0));
       s = flip(c, n, headsChance(c, u, 0), 0).heads; // speed coins = DEX, heads chance from LUK (D-0203)
     } else s = foeSpeed(u);
     const g = hasTok(u, 'haste') ? 0 : hasTok(u, 'slow') ? 2 : 1; // Haste first, Slow last, read when the order is rolled
@@ -54,11 +54,19 @@ export function startRound(c: Ctx): void {
 function crewRule(c: Ctx, u: Unit): void {
   const rule = H(u).bossRule!, f = c.f;
   const crew = alive(f, 'foe').filter(x => H(x).crew), loaders = crew.length; // E-0012: load first, then fresh crew join (they load from next round)
-  if (f.round > 1 && f.round % rule.recallEvery === 0 && crew.length < rule.maxCrew && f.lines.foe.length < 4 && f.templates?.crew) {
+  // working (playtest step 1): with no free rank, a fresh crew replaces the backmost corpse, so corpses can't switch the rule off
+  const corpse = f.lines.foe.length < 4 ? null : [...order(f, 'foe')].reverse().map(id => f.units[id]!).find(x => x.corpse && x.size === 1);
+  if (f.round > 1 && f.round % rule.recallEvery === 0 && crew.length < rule.maxCrew && (f.lines.foe.length < 4 || corpse) && f.templates?.crew) {
     const id = `s${f.nextId++}`, x: Unit = { ...(JSON.parse(JSON.stringify(f.templates.crew)) as Unit), id };
     f.units[id] = x;
     uniqueName(f, x);
-    f.lines.foe = [id, ...f.lines.foe];
+    if (corpse) {
+      const ids = order(f, 'foe');
+      ids[ids.indexOf(corpse.id)] = id;
+      corpse.corpse = false; corpse.hp = 0;
+      setOrder(f, 'foe', ids);
+      emit(c, { t: 'corpse', unit: corpse.id, gone: true, text: `${corpse.name}'s corpse is dragged aside.` });
+    } else f.lines.foe = [id, ...f.lines.foe];
     emit(c, { t: 'summon', unit: id, text: `${x.name} rushes in to crew the gun!` });
     crew.push(x);
   }
@@ -105,11 +113,14 @@ const isPayoff = (ab: Ability): boolean => ab.target.pick === 'marked' || !!ab.h
 
 // ------------------------------------------------------------ turn start and end
 
-/** returns true if the unit takes an action this turn */
-export function turnStart(c: Ctx, u: Unit): boolean {
+/** a merc whose stacks are about to tick (Regen, ailments) pauses first, so retreat can come before them (quests.md: at the start of any merc's turn) */
+export const ticksPending = (u: Unit): boolean => u.side === 'merc' && u.stress < P.stressMax && u.stacks.some(s => s.kind === 'regen' || AILMENTS.has(s.kind));
+
+/** returns true if the unit takes an action this turn; `announced`: the turn line was already emitted (a paused start) */
+export function turnStart(c: Ctx, u: Unit, announced = false): boolean {
   const f = c.f;
   f.acting = u.id;
-  emit(c, { t: 'turn', unit: u.id, text: `${u.emoji} ${u.name}'s turn.` });
+  if (!announced) emit(c, { t: 'turn', unit: u.id, text: `${u.emoji} ${u.name}'s turn.` });
   ageTokens(c, u);
   tickStacks(c, u);
   if (!active(f, u) || f.result) { if (!f.result) f.acting = null; return false; }
@@ -132,6 +143,7 @@ export function turnStart(c: Ctx, u: Unit): boolean {
 
 /** stacks tick each time the holder acts, stunned turns included: Regen first, then every ailment as one sum (D-0191, D-0192, D-0196) */
 export function tickStacks(c: Ctx, u: Unit): void {
+  const onDoor = u.deathsDoor; // working: a tick group that starts on Death's Door and ends at 0 HP is one Death's Door hit (D-0196)
   const regen = u.stacks.filter(s => s.kind === 'regen');
   if (regen.length) {
     const tot = regen.reduce((a, s) => a + s.potency, 0);
@@ -148,7 +160,7 @@ export function tickStacks(c: Ctx, u: Unit): void {
   }
   const top = ail.reduce((a, s) => (s.potency > a.potency ? s : a));
   // one hit for all ailments: on Death's Door one injury (D-0196); a DoT kill leaves no corpse (D-0171 → D-0174)
-  applyDamage(c, null, u, tot, { type: top.kind === 'bleed' ? 'Physical' : top.kind === 'poison' ? 'Chaos' : 'Fire', direct: false, dot: true, label: '(ailments)' });
+  applyDamage(c, null, u, tot, { type: top.kind === 'bleed' ? 'Physical' : top.kind === 'poison' ? 'Chaos' : 'Fire', direct: false, dot: true, label: '(ailments)', onDoor });
   if (!u.dead) for (const k of ['bleed', 'poison', 'burn'] as const) countDown(c, u, k);
 }
 function countDown(c: Ctx, u: Unit, k: StackKind): void {
@@ -181,12 +193,31 @@ export function advance(c: Ctx): void {
     if (!f.queue.length) { startRound(c); continue; }
     const u = f.units[f.queue.shift()!];
     if (!u || !active(f, u)) continue;
+    if (ticksPending(u)) { // working: pause before the ticks; the player begins the turn or retreats
+      f.acting = u.id; f.pendingStart = true;
+      emit(c, { t: 'turn', unit: u.id, text: `${u.emoji} ${u.name}'s turn (stacks about to tick).` });
+      return;
+    }
     if (!turnStart(c, u)) continue;
-    if (u.side === 'merc') {
-      if (u.stress < P.stressMax) return; // the player decides
-      outOfControl(c, u);
-    } else foeTurn(c, u);
+    if (afterStart(c, u)) return;
   }
+}
+
+/** true when the player decides now */
+function afterStart(c: Ctx, u: Unit): boolean {
+  if (u.side === 'merc') {
+    if (u.stress < P.stressMax) return true; // the player decides
+    outOfControl(c, u);
+  } else foeTurn(c, u);
+  return false;
+}
+
+/** the player began a paused merc turn: its stacks tick, then it acts (or not) */
+export function beginTurn(c: Ctx): void {
+  const f = c.f, u = f.units[f.acting!]!;
+  delete f.pendingStart;
+  if (turnStart(c, u, true) && afterStart(c, u)) return;
+  advance(c);
 }
 
 /** at 100 stress the merc makes its own 0-cooldown attack on a foe the engine picks, or freezes (D-0150) */

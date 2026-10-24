@@ -12,8 +12,19 @@ Claude's running notes for the v4 build. Design truth is docs/design/; the build
 - **Playtest fixes, 2026-10-24:** 10 fights by hand, 8 bugs fixed with regression tests (test/playtest.test.ts, notes test/playtest-step1.md).
 - **Step 0-1 final check, 2026-10-24:** typecheck clean, 80/80 tests, build OK; 30 CLI auto fights (levels 1-10, hallway/room/boss, all 5 families, 3 and 4 mercs) all ended cleanly, no errors, longest 13 rounds (23 W / 7 L, every loss a boss); fresh GUI screenshot test/screens/final-check.png, no page errors.
 
+- **Step 2 quest loop, 2026-10-25:** campaign mode (`newGame({ seed, mode: 'campaign' })`): starters, the weekly board with reserve and expiry, deed quests, value budgets with tickets pinned to nodes, the squad pick and formation, the quest runner (fights, checks, ??? reveal, carry-over, retreat between nodes and in fights, wipe), merc and skill XP, free level ups with the Lv 3 / Lv 5 skill picks, rest for non-goers, the free ticket after the first quest, a shop-phase placeholder. Fallback text in src/engine/text/. CLI screens for every campaign phase. Step-1 playtest fixes A1–A5. Tests: test/campaign.test.ts. Played 3 weeks by hand (seed 42: 3 wins, Lv 3 picks).
+
+- **Step 3 base and economy, 2026-10-25:** every building as a list with levels for gold (≤ the Prestige tier): Notice Board, Barracks (beds), Recruiting Hall, Infirmary, Tavern, Merchant, Forge, Mine, Training Hall (src/engine/base/). Week actions (rest, Infirmary, Tavern with slots), level ups paid at the Training Hall, the player's equip, recruit and material tickets (pull → wait → hire / buy), kits (forge with rolled mods, locker of 4, hone, mods through hooks: data/kitmods.ts), the Merchant's weekly stock, the Mine, currencies (hone, star-up), Company Prestige tiers with deeds and Legendary gold-only tiers. CLI: the base, each building, merc screens, Prestige. Tests: test/base.test.ts. Played 8 weeks by hand (seed 7: Prestige III by week 7, a Medium deed quest won in week 8).
+
+- **Steps 2–3 audit fixes, 2026-10-25:** 4 audit findings and the playtest's clear open bugs fixed with tests (test/audit-step3.test.ts); played 3 weeks on seed 21 through the CLI (a week-1 wipe, the short-handed recovery, a win).
+
+- **Steps 2–3 final check, 2026-10-25:** typecheck clean, 147/147 tests, build OK. CLI: `auto --weeks 15` on seeds 3, 7, 11, 21, 42: no errors, no stuck week (58 quests: 24 W / 31 R / 3 wipes; the wipes recovered through the Merchant's free plain ticket). GUI: one full week by clicking in playwright (seed 7: town, board, embark, fight, Survival check, fight, Quest Complete, a level up, a Merchant buy, a recruit pull and hire, leave town, week 2), screenshots test/screens/final-*.png, no page errors. Fixed: stale HP in town after a quest, engine keys in ability text (`targetShielded`), the auto policy for whole weeks (test/campaign-auto.test.ts).
+
+- **Steps 2–3 playtest, 2026-10-25:** 13 weeks by hand on seed 11 + 4 on seed 23 through the CLI (17 quests: 14 W / 3 R, 1 death). 6 bugs fixed with tests (test/playtest-step3.test.ts); notes, economy findings and designer questions in test/playtest-step2-3.md.
+
 **How to run** (in v4/):
 - Text UI: `npm run -s cli -- new --seed 7 --level 3 --kind boss --family Undead --size 4`, then `npm run -s cli -- show | do <id or number...> | auto [n] | info`, or `npm run -s cli -- play` (interactive). Save: saves/cli.json (`--save path` for another).
+- Campaign: `npm run -s cli -- new --mode campaign --seed 7`, then the same `show` / `do` / `play`; `auto --weeks 15` lets the policy play whole weeks (a summary line per week; `--quiet false` for every event). GUI: New campaign on the start screen.
 - GUI: `npm run gui` → http://localhost:5174 (stop it by port). `npm run build` → dist/.
 - Checks: `npm run typecheck`, `npm test`.
 
@@ -24,7 +35,11 @@ Claude's running notes for the v4 build. Design truth is docs/design/; the build
 - Retreat on a merc's own turn comes after its poison tick; monster boss casters hit Physical; Shield Ally's line doesn't name the ally.
 - GUI: statuses during playback are approximate (snap right at the end); the panel shows the acting merc's final rank during playback.
 - Skipped ability mods (abilityMods.ts `SKIPPED_MODS`); `usesQuest` counted per fight until the quest layer exists.
-- **Next:** Step 2 (see docs/NOW.md).
+- **Step 2 gaps** (closed by step 3): recruiting, Prestige purchase, the Infirmary and Tavern, the player's equip.
+- **Step 3 gaps:** kit mods left out of the pool (no rule to hang them on yet): Masterwork's once-a-fight re-flip, Healing's "on allies with a negative status", Protective's overheal-to-shield, Flexible's 8% act twice, Translucent's Dodge below 25% HP, Warded's stack potency, bad-token land chance and Debuff-cap mods; Inflexible's "armored" half (shielded foes only). Currencies left out: Kit Mod Reroll, Ability Reroll, Skill Swap, Seed Reroll (very rare endgame items, D-0152). A currency does not count against the quest's value budget yet. The GUI has the base only as far as the other agent's screens go.
+- **Step 3 finding (for the designer): stress outruns recovery.** A rough sensible-player bot (tests' policy, retreats at danger) spirals by week 12 in 4 of 6 seeds: mercs hit 100 stress, refuse quests, weeks get skipped, no gold for the Tavern. Stress sources over 4 × 12 weeks: being downed and allies downed (10 + 15 each) ≈ 35%, foe stress hits ≈ 28%, retreats ≈ 25%, crits ≈ 6%. Rest −8 a week can't keep up, and the Tavern costs about a week's early income per merc. By hand (seed 7) the company stayed afloat 8 weeks but ended with 2 of 5 mercs at 100. E-0013 C2 assumed about 1 breakdown per 10 weeks; the engine gives far more. Candidates: downed stress, rest size, the Tavern price, the early roster. A balance-pass item, not tuned here.
+- **Final-check gaps (steps 2–3):** the auto policy (a rough player) still spirals on stress in most seeds by week 8–12 (mercs at 92–100, many retreats; the stress finding above). Every check pass with Thievery reads "picks the lock in a few breaths": one fallback line per skill outcome until step 4's AI text. Starters can roll three magic-first mercs (seed 42), so a squad shows three identical mage sprites. A GUI fight played by "first lit foe" clicks can hit the 30-round cap against a healer (falls back as a retreat, no XP). Still open from the audit: `forgePreview` engine helper, a finished fight kept in state, the GUI using `skillLabel`; the auto-equip rule drops cards like Smite (design question); test/playtest-step2-3.md Q1–Q6.
+- **Next:** Step 4 (see docs/NOW.md).
 
 ## Working calls
 
@@ -138,3 +153,92 @@ What the engine reads: `ABILITIES` / `ability(id)` (merc cards, card rules alrea
 - A Haste / Slow copy is spent at a turn start only once it has set a turn order (one gained mid-round waits for the next round's order).
 - Cleanse-only support riders offer only allies with a bad status (one pick when none has any): no dead choices.
 - Previews: shield range (`ChoicePreview.shield`), heal capped at missing HP, a Gamble card notes "all heads or all tails". Event text names vulnerabilities in full; resist lines say the land chance ("it had 65% to land").
+
+### Step 2: the quest loop (2026-10-25)
+
+Step-1 playtest fixes:
+- Boss crew: with no free rank, a fresh crew replaces the backmost corpse (dragged aside, the crew takes its slot), so corpses can't switch the boss rule off.
+- Regen on Death's Door: a tick group that starts on Death's Door and ends at 0 HP is one hit on the door (one injury, D-0196): no new downing, no downed stress to anyone.
+- A merc's "step either" card (self step or ally step): one choice per direction the mover can go (`Command.dir`); foes still pick their best.
+- A merc whose Regen or ailments would tick pauses at its turn start (`FightState.pendingStart`): `begin` (stacks tick) or retreat. Mercs at 100 stress don't pause (no retreat on out-of-control turns). The GUI shows a "Begin turn" button.
+- A support card's use line names its ally ("→ foe + ally").
+- `usesQuest` counts on `Unit.questUses`, reset at departure; skirmish never resets it within a squad (a squad's run = one quest).
+
+Campaign:
+- Squads of 3 until Tier III; from Tier III every quest takes 4 (quests.md "ideally always").
+- Quest stars by tier, Long's gate (Lv ≥ 4 or ≥ 3★) and its odds, ticket drop rates, recruit share, ticket floor and the 75% cap: E-0013 C2 numbers (P.camp).
+- A quest star scales its packs' budget ×1.1 per star above 1★ (1★ = the base budget); pack foe stars stay 'mix' by level. A check fail's "+1★" rebuilds the next fight's pack one quest-star higher (packs are built at departure, unseen).
+- Gold split: floor(gold / nodes) a node, the remainder on the last. A node's gold is found when the node is done (fight won, check passed or failed); a check's gold pass pays the share again. Gold paid × (1 + squad increased quest gold: CHA 1%/point from 10 summed, Greedy +10%, Temperate −10%).
+- Tickets: a boss ticket on the boss node, any other on a random non-boss node. Material trait count 1 + floor(rand × (1 + star/2)), cap 4. A wipe loses the tickets found.
+- Check outcomes: equal odds per side; a reveal pass only when a later ??? exists; buff tokens Strength, Block, Dodge, Blessed, Keen, Haste (1 copy each goer); debuff tokens Weak, Vulnerable, Cursed, Slow (1 copy each foe). A failed check adds +5 stress to the picked merc unless its outcome is the +15 stress. The hurt fail can put the merc on Death's Door (injury, downed stress) like any HP loss.
+- Check skills come from the place (a list of places, each with 5-6 fitting check and checkable battle skills). Check skills start at Lv 1, gain skill XP like battle skills, cap at merc level. Ties for the best chance go to the front-most goer.
+- A fight lost to the round cap (squad standing) ends the quest as a retreat.
+- Retreat's +20 stress is a plain add capped at 100 (no Fever, no HP overflow), as in skirmish.
+- The Long quest end stress (+10) comes on a win only.
+- Merc XP only on a win, to living goers. Skill XP: every skill +70 on a win, battle skills +10 per won fight, the checked skill +10 (all outcomes, D-0160); × skill star (0.625 + ★/8) × increased XP (INT 3%/point, Chaste/Lustful) × the below-level penalty × 2 catch-up when the skill is below the level the merc's XP has earned (so the first quest's level up lifts both battle skills to Lv 2, D-0175). Thresholds E-0010 (100, 200, 200, 300 …).
+- Level up: free and pressed by the player in the week or shop phase (step 3 puts it in the Training Hall); at Lv 3 / Lv 5 the choice is the skill (1 of 3, pre-rolled at recruitment with stars and abilities: `generateMerc({ offers: true })`); the new skill starts at Lv 1. The equip is re-done by the auto rule after each level up. Kit level follows merc level until the Forge.
+- Starters: one random slot is the 4★; the 1★–2★ slots re-roll until two starters can act from rank 1 or 2.
+- Rest: −8 stress for every living merc that didn't go (Quiet +25%, Gregarious −25%), applied when the quest ends (or at once when the week has no quest).
+- Deed quests: tiers II–III count any win, so no quest is singled out; from IV a deed quest replaces a random board slot when none was offered in the last 2 weeks; it takes the slot's level or the deed's (Lv 5 boss for V). Deed IV accepts Medium or Long; VII–X want ≥ 2★.
+- The squad between nodes: free reorder (adjacent swaps); after a fight the formation is as the fight left it.
+
+
+### Step 3: the base and economy (2026-10-25)
+
+- Every building starts at Lv 1 (E-0013 C2 assumption 8), so the first upgrades open at Prestige II. Max levels from the C2 table: Barracks 5, Infirmary 4, Tavern 4, Merchant 4, Forge 5, Mine 4; Notice Board, Recruiting Hall and Training Hall have one level.
+- Prices round to whole gold, at least 1. Company level = the top living merc's level (v4-scope Terms).
+- The Forge's highest kit level: 3 at Lv 1, +2 per level (C2 table). A material above it makes a kit at the cap; a hone never lifts a kit past it.
+- Mine: 0.5 tickets a week at Lv 1 (+0.25 per level), the ticket's star 1★ (+½★ per level), at the roster's median level; it digs at each week's turn.
+- Merchant: the plain 1★ recruit ticket is always item 1; the others are recruit or material tickets at 50 / 50, stars uniform in half steps up to the cap (2★ recruit / 1.5★ material, +½★ at Tier V and VIII, C2); a hone replaces one item 8% of weeks, priced at 2 × 0.5 P(median level). Stock tickets are generic (recruit facts roll at the pull).
+- Week actions: booked in the week phase (or the squad screen) for mercs not in the squad; Infirmary and Tavern are paid when booked and refunded when changed back; a booked merc can't join the squad; the effects land when the week's quest ends (or at once on a skipped week). The Infirmary treats the injury the player picks. Mercs who went on the quest get no week action.
+- Level ups happen only in the shop phase (Training Hall, or the merc screen). The Lv 3 / Lv 5 skill pick is made once: a star-up's level reset never offers it again.
+- The equip: the auto rule until the player toggles an ability (merc screen, any time between quests); then the player's picks stay, and abilities newly revealed by a level up fill empty slots only. Fewer than four equipped is allowed.
+- Pulls: a recruit's star = the ticket's floor + ½★ steps (60 / 25 / 10 / 5%, C2); a material's star bonus and trait count (1–3 at 45 / 40 / 15%, D-0144, replacing step 2's star-leaning count) are rolled when the ticket is made (D-0160). A recruit ticket's race, gender, background and weapon skill are forced on mercgen at the pull. Material traits are engine-picked (a deal of count + 2, the first count kept) until step 4's AI pick.
+- Hire price follows the median roster level at hire time, so hiring before level ups is cheaper (owed balance item, v4-scope).
+- **A wipe never locks the player out** (base.md): with fewer living mercs than a squad, no recruit ticket or pending recruit, and less gold than the plain ticket plus its hire, the Merchant's plain ticket is free; a pending recruit's hire is free while short-handed and unable to pay. Found in play: a week-2 wipe left 2 mercs and 26 gold against a 40-gold ticket and a 31-gold hire.
+- Kits: a starting kit is Lv 1–2, 1★, no mods, named from a short list. A forged kit is worn at once; the old one goes to the locker; past 4 kits the lowest-level spare is scrapped. Swapping is free between quests. A worn kit destroyed by a hone is replaced by the best spare, else the merc has no kit (the cap at kit level 0: 13 coins).
+- Kit mods are hooks merged like traits (data/kitmods.ts). "Fits the merc" reads every ability the merc has or will reveal (all five per battle skill, D-0104): type mods need a hit of that type, heal / shield mods a heal / shield card, cooldown mods a cooldown attack, multi-target mods an area attack, damage mods any attack. "+2 to one skill" picks a random skill the merc has, at forge time; it adds coins to battle flips and checks. "+2 max coins" raises the kit cap. Hardened's 5% less applies to direct hits only. +1 CON counts for max HP.
+- Hone: costs 1.5 P(kit level) gold (E-0014 B sheet) plus the hone; success by kit star, half stars the mean of their neighbours.
+- Currencies: a hone drops on a won quest at 0.11 × clamp((tier − 1)/4, 0.25, 1) (D-0155); a star-up drops on 2% of won ≥ 2★ quests, its tier the quest's star (2–4), a 5★ quest's 4½★ one time in 10. A star-up: merc star +1 (≤ its tier), every skill star rises by as much (≤ 5★), the level resets to 1 with XP, skill XP, stats back to the recruit's Lv 1 stats and every skill at Lv 1 (D-0156).
+- Prestige: buyable in the shop phase (base.md order); the Prestige screen shows the next tier's price, deed and unlocks, and the tier after. Squads of 4 start with the next week's board.
+- Screens: `Campaign.open` holds the open screen (a building, `merc:<id>` or `Prestige`); the shop phase's top level lists buildings, Prestige, merc screens and End week; the week phase opens merc screens only. Choice ids: buildings `board barracks hall inf tav shop forge mine train`, `prestige`, `m<n>`, `back`; inside: `up`, `p<k>` pull, `h<id>` hire / buy, `x<id>` let go, `buy<k>`, `f<material>-<n>` forge, `hn<n>` hone, `lv<n>` level up, `e<k>` equip toggle, `w<k>` wear, `su<tier>` star-up; week actions `i<n>` Infirmary, `t<n>` Tavern, `rest<n>`.
+
+### Playtest fixes, steps 2–3 (2026-10-25, test/playtest-step2-3.md)
+
+- Reserving over the reserve puts the old reserved quest back on the board, unreserved: still takeable this week, expires at week end (D-0122).
+- The Lv 3 / Lv 5 skill pick shows each offer's star and its first card at the pick (label + merc screen; D-0104 "hidden until then"). Engine: `pickOffer`.
+- Beneath me's per-node stress is the flat 25 / 50; its own increased stress raises other stress, not that amount (D-0105). Departure names the mercs who feel it; the quest preview warns before the pick.
+- A support rider that cleanses at an HP price (hurt + cleanse, Cauterize Wounds) is offered alone only on allies with an ailment; any rider with `hurt` says "hurts the ally (N% type)" in its preview.
+- CLI: materials show their forge price; a waiting recruit or material says why it can't be hired or bought.
+
+### Audit fixes, steps 2–3 (2026-10-25, tests test/audit-step3.test.ts)
+
+- A node whose Beneath-me stress kills the last goer ends the quest as a wipe on arrival (quests.md Wipe), at a check or a fight.
+- `Quest.deed` = serves the next tier's unmet deed now (`isDeed`); the board and the reserve are re-tagged at each new board, Prestige purchase and quest end, so a stale reserve no longer blocks the forced deed quest (D-0134).
+- More / less hooks multiply source by source in `unitHooks` (D-0082): `restMore`, `tavernMore`, `stressTakenMore`, `moreDamage`, `moreBelowHalf`, and `lessDamageTaken` as × (1 − v).
+- The kit coin cap shown anywhere comes from the engine (`kitCoinCap`, Masterwork's +2 included).
+- Check fail lines: per skill the attempt fails ("{m} can't crack the lock."), then the outcome's cost is appended ("{m} gets hurt." / "It shakes {m}." / "The foes ahead hear it."), so a line never contradicts its outcome.
+- Board numbers are slots (`Quest.slot`, 1–3) kept when a quest leaves; the reserve's old quest returns in the freed slot. A quest that expires this week offers no reserve (D-0122: reserving gains it nothing).
+- A new board deals no place and no title adjective twice (also avoiding the reserve's and last week's), until step 4's AI text.
+- A support card keeps its own skill in `rider.skill`; labels read `Taunt (Defender, flips Unarmed)` (`skillLabel`).
+- A level up that changes the four says so: `Equipped: +X, −Y` (the auto rule itself is unchanged).
+- CLI roster lists only the living, then `✝ Fallen: …`; roster numbers (#n) are unchanged.
+- For the GUI: a `check` event (`unit`, `merc` = id, `skill`, `coins`, `heads`, `need`, `pct` 0–1, `pass`) beside the flip's info line (the CLI prints the info line only); `QuestResult.squad`; the free first-quest ticket is in `QuestResult.tickets`.
+- Left as is: foe speeds print with one decimal (4.6) because that is the real value the order compares (mercs win ties on heads); rounding would show an order that isn't the one used.
+
+### GUI: the base and shop screens (2026-10-25)
+
+- Every building opens a full DD-style interior (src/web/Shop.tsx, shop.css): sign with level pips, the next level's effect and price (or why not), the purse, Back to the square. Choices a screen doesn't draw still show as plain buttons.
+- The Barracks holds the merc sheet: the engine's merc screen (`merc:<id>`) renders inside it; switching mercs sends `open null` + `open merc:<id>`; the fallen get a read-only sheet (no engine screen). Upgrading from a merc sheet sends `open null`, `open Barracks`, `upgrade`.
+- Equip swap: click an equipped slot, then a known ability: `equip` (off) + `equip` (on) in one batch.
+- Unrevealed abilities show as "??? · skill Lv N" (when, not what, D-0104); the Lv 3 / Lv 5 pick cards show the star and the Lv 1 card (`pickOffer`).
+- Reveal moments diff the state before and after one command (never parse text): level up (the three stat coins land, skill ups, new abilities), recruit / material pull (stars one by one, the bonus over the ticket's floor, then Hire / Pass / decide later), forge (mods pop in), hone (holds or shatters, damaged pose), Prestige (banner), a new week (dawn, the turn's info lines). A remount never replays one.
+- Leaving town asks first and lists what's left (level ups ready, unpulled tickets, who leaves for good at week end, materials).
+- Forge preview: kit level (≤ the Forge cap), star, price, the D-0141 mod count odds from P.base.modCount, and the fitting mods the traits favour (gear.ts's fit filter, no weights shown). Gap: a `forgePreview(camp, material, merc)` engine helper would keep that filter in one place.
+- Sprites: every merc picture uses the three poses (D-0210): idle by default, attacking on hover / a level up / a reveal, damaged when fallen, on Death's Door, injured (Infirmary, bunks) or after a shattered hone.
+
+### Final check, steps 2–3 (2026-10-25)
+
+- Wounds close at the week's turn: living mercs go back to full HP (Death's Door off) in `nextWeek`, so the town roster shows true HP; quests started at full HP already (D-0163), so play is unchanged.
+- `auto --weeks N` (CLI) plays whole campaign weeks with `campaignPick` (src/cli/policy.ts): fights still read only `choices()`; campaign screens also read the state the screen shows (roster, board). Quest pick: the richest quest whose level and star sit within about one step of the top free mercs (deeds ×1.5); non-goers: Tavern at 80+ stress, else Infirmary, else Tavern at 50+; retreat between nodes when a goer is on Death's Door or under 20% HP or the squad averages under 40%, and in a fight at two on Death's Door or one with 2 injuries; base: level ups, Prestige, pull, hire to the beds, the plain recruit ticket when below 5 mercs (free when short-handed), a material when rich, forge an upgrade, one building upgrade a week with 120 gold to spare. `--quiet false` prints every fight event.
+- Ability text names every hit mod and condition in words ("+20% vs shielded target", "if target under 50% HP"), never an engine key (`condText`, CLI and GUI tooltips).

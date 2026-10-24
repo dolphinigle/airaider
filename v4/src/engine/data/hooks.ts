@@ -3,12 +3,13 @@
 // Where the names live on a Unit: foe mods and the boss rule in `unit.mods` ('Brutal+' = plus tier), the family in `unit.family`,
 // merc traits in `unit.mods` too (working: Unit has no trait slot; side decides the table), injuries in `unit.injuries`.
 // Build-time effects (HP, Defense, resistances, speed, actions, crit chance) are already in the Unit's numbers and are NOT repeated here.
-// Numbers: increased/reduced add up, more/less multiply (D-0082).
+// Numbers: increased/reduced add up, more/less multiply (D-0082; merge() keeps that).
 
-import type { Condition, StackKind, Stats, TokenKind, Unit } from '../types';
+import type { Condition, DamageType, StackKind, Stats, TokenKind, Unit } from '../types';
 import { FAMILIES, FOE_MODS, splitMod } from './foes';
 import { TRAITS } from './traits';
 import { INJURIES } from './injuries';
+import { KIT_MODS } from './kitmods';
 
 export interface StartToken { token: TokenKind; plus?: boolean; copies: number }
 
@@ -41,7 +42,7 @@ export interface UnitHooks {
   headsAgainst?: number;            // foe: mercs flip this many points heads chance against it (Murky: −0.1)
   // --- stress
   stressTakenInc?: number;          // increased stress taken (Fever +30%)
-  stressTakenMore?: number;         // more / less stress taken, multiplied on its own (Temperate −10%, Greedy +10%; one per merc, a pair)
+  stressTakenMore?: number;         // more / less stress taken, multiplied on its own (Temperate −10%, Greedy +10%, Serene kits −15%)
   // --- foe passives
   onHitTokens?: StartToken[];       // its hits give these (Hexing: Cursed), landing at P.foeCardChance − Debuff resistance
   onHitStress?: number;             // its hits add this stress (Dreadful, Cult)
@@ -55,7 +56,27 @@ export interface UnitHooks {
   // --- merc injuries (mercs' traits are applied to stats at generation)
   statDelta?: Partial<Stats>;       // the engine adds this to the merc's stats while the injury stands (Torn Muscle −3 STR)
   checkCoins?: number;              // check coins (Concussion −3); quest layer
+  // --- campaign (quest layer)
+  questGoldInc?: number;            // increased quest gold, summed over the squad (Greedy +10%, Temperate −10%, D-0163)
+  xpInc?: number;                   // increased XP, merc and skills (Chaste +10%, Lustful −10%)
+  restMore?: number;                // more / less stress removed by rest (Quiet +25%, Gregarious −25%)
+  tavernMore?: number;              // ... at the Tavern (Gregarious +25%, Quiet −25%)
   maxHpInc?: number;                // increased max HP while it stands (Cracked Ribs −20%)
+  // --- kit mods (equipment.md mod pool; the merc's worn kit)
+  heads?: number;                   // + heads chance points on every coin (Lucky)
+  incDamageType?: Partial<Record<DamageType, number>>; // increased damage of one type (Sharp, Fiery …)
+  incZeroCd?: number;               // increased damage with 0-cooldown abilities
+  incCd?: number;                   // ... with cooldown abilities
+  incMulti?: number;                // ... with abilities that hit more than one foe
+  incVs?: { cond: Condition; inc: number }[]; // increased damage when cond holds (debuffed foes, bosses, shielded, round 1)
+  critBelowHalf?: number;           // + crit chance below 50% HP
+  skillCoins?: Record<string, number>; // + coins on one skill (battle and check)
+  kitCap?: number;                  // + to the kit's coin cap
+  speedCoinsBelowHalf?: number;     // + speed coins below 50% HP
+  cdSkip?: number;                  // chance an ability skips its cooldown
+  startRandomGood?: number;         // this many random good tokens at fight start (D-0197)
+  lessDamageTaken?: number;         // less direct damage taken
+  resistAdd?: { debuff?: number; dot?: number; stun?: number }; // + resistances (Warded)
 }
 
 /**
@@ -67,16 +88,21 @@ export interface UnitHooks {
 export interface BossRule { kind: 'crew'; loadAt: number; perCrew: number; recallEvery: number; maxCrew: number; ability: string }
 
 type Mergeable = Record<string, unknown>;
+/** more / less hooks multiply source by source (D-0082): stored as the signed share, × (1 + v); `less` keys as × (1 − v) */
+const MORE = new Set(['moreDamage', 'moreBelowHalf', 'stressTakenMore', 'restMore', 'tavernMore']);
+const LESS = new Set(['lessDamageTaken']);
 function merge(into: UnitHooks, h: UnitHooks | undefined): void {
   if (!h) return;
   const o = into as Mergeable;
   for (const [k, v] of Object.entries(h)) {
     if (v == null) continue;
     const cur = o[k];
-    if (typeof v === 'number') o[k] = ((cur as number) ?? 0) + v;
+    if (typeof v === 'number' && MORE.has(k)) o[k] = (1 + ((cur as number) ?? 0)) * (1 + v) - 1;
+    else if (typeof v === 'number' && LESS.has(k)) o[k] = 1 - (1 - ((cur as number) ?? 0)) * (1 - v);
+    else if (typeof v === 'number') o[k] = ((cur as number) ?? 0) + v;
     else if (typeof v === 'boolean') o[k] = (cur as boolean) || v;
     else if (Array.isArray(v)) o[k] = [...((cur as unknown[]) ?? []), ...v];
-    else if (k === 'statDelta' || k === 'aura') { const c = { ...((cur as Record<string, number>) ?? {}) }; for (const [kk, vv] of Object.entries(v as Record<string, number>)) c[kk] = (c[kk] ?? 0) + vv; o[k] = c; }
+    else if (k === 'statDelta' || k === 'aura' || k === 'incDamageType' || k === 'skillCoins' || k === 'resistAdd') { const c = { ...((cur as Record<string, number>) ?? {}) }; for (const [kk, vv] of Object.entries(v as Record<string, number>)) c[kk] = (c[kk] ?? 0) + vv; o[k] = c; }
     else o[k] = v;
   }
 }
@@ -92,6 +118,7 @@ export function unitHooks(u: Unit): UnitHooks {
     }
   } else {
     for (const name of u.mods ?? []) merge(out, TRAITS[name]?.hooks);
+    for (const m of u.kit?.mods ?? []) merge(out, m.skill ? { skillCoins: { [m.skill]: 2 } } : KIT_MODS[m.id]?.hooks); // the worn kit (equipment.md)
   }
   for (const name of u.injuries) merge(out, INJURIES[name]?.hooks);
   return out;

@@ -9,9 +9,22 @@ import { setHooksResolver } from './fight/hooks';
 import { unitHooks } from './data/hooks';
 import { order } from './fight/core';
 import type { Choice, Command, FightKind, GameEvent, GameState, NewGameOpts, Skirmish, StepResult, Unit } from './types';
+import { campaignChoices, campaignStep, newCampaign } from './campaign';
 
 export * from './types';
 export { P } from './params';
+export { able, findQuest } from './campaign';
+export { checkCoins, checkHeads, checkNeed, beneath, levelUpPicks, levelsReady, passChance, pickOffer, skillLevel, xpToNext } from './campaign/career';
+export { deedMet, deedText, roman, squadSize, TITLES } from './campaign/board';
+export { kitCoinCap } from './fight/damage';
+export { skillLabel } from './text';
+// step 3 view helpers (the base): prices, building info, Prestige, week actions, kits
+export {
+  BUILDINGS, BUILDING_EMOJI, BUILDING_ID, actionOf, beds, bedsInfo, buildingText, busy, calmPrice, companyLevel, forgePrice, gearMax, hirePrice,
+  honeChance, honePrice, itemPrice, kitModsText, lvl, maxLevel, medianLevel, mineInfo, mineRate, mineStar, pendingPrice, acceptBlock, prestigeInfo, prestigePrice,
+  shortHanded, slots, stockSize, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, type PrestigeInfo,
+} from './base';
+export { KIT_MODS, MATERIAL_TRAITS, TRAIT_EMOJI, kitModText } from './data/kitmods';
 
 setHooksResolver(unitHooks); // run-time passives from the data port (foe mods, family twists, traits, injuries)
 
@@ -26,6 +39,12 @@ export function start(opts: NewGameOpts): StepResult {
   const level = Math.max(1, Math.min(10, Math.round(opts.level ?? 1)));
   const size = opts.size === 3 ? 3 : 4;
   const family = opts.family && FAMILY_NAMES.includes(opts.family) ? opts.family : null;
+  if (opts.mode === 'campaign') {
+    const state: GameState = { v: 1, seed: opts.seed, rng: seedRng(opts.seed), mode: 'campaign', screen: 'campaign', level: 1, fight: null };
+    const events: GameEvent[] = [];
+    newCampaign(state, events);
+    return { state, events };
+  }
   const state: GameState = {
     v: 1, seed: opts.seed, rng: seedRng(opts.seed), mode: opts.mode ?? 'skirmish', screen: 'fight', level, fight: null,
     skirmish: { size, family, kind: opts.kind ?? 'hallway', squad: [], fights: 0, wins: 0, losses: 0, avoid: [] },
@@ -39,7 +58,8 @@ export function start(opts: NewGameOpts): StepResult {
 export function step(input: GameState, cmd: Command): StepResult {
   if (!choices(input).some(c => sameCmd(c.cmd, cmd))) return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   const state = clone(input), events: GameEvent[] = [];
-  if (cmd.t === 'newFight') {
+  if (state.mode === 'campaign') campaignStep(state, cmd, events);
+  else if (cmd.t === 'newFight') {
     const sk = state.skirmish!;
     if (cmd.fresh) {
       sk.squad = generateSquad(state.rng, sk.size, state.level);
@@ -55,6 +75,7 @@ export function step(input: GameState, cmd: Command): StepResult {
 }
 
 export function choices(state: GameState): Choice[] {
+  if (state.mode === 'campaign') return state.screen === 'fight' && state.fight && !state.fight.result ? fightChoices(state) : campaignChoices(state);
   if (state.screen === 'fightEnd' || !state.fight || state.fight.result) return endChoices(state);
   return fightChoices(state);
 }

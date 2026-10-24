@@ -11,7 +11,22 @@ import { atRank, attackReady, guardOf, setKey, supportOnly, targetSets, usable, 
 
 const ELEMENTS: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
 
-export interface AbilityOption { ab: Ability; ts: TargetSet; ally: TargetSet | null; element?: DamageType; solo?: boolean }
+export interface AbilityOption { ab: Ability; ts: TargetSet; ally: TargetSet | null; element?: DamageType; solo?: boolean; dir?: 1 | -1 }
+
+/** the directions a "step either" card can move its mover (the user, or the target ally): each is its own choice (playtest step 1) */
+function stepDirs(c: Ctx, u: Unit, ab: Ability, o: AbilityOption): (1 | -1)[] {
+  const effs = [...ab.effects, ...(ab.rider?.effects ?? [])];
+  const self = effs.some(e => e.k === 'step' && e.dir === 'either'), ally = effs.find(e => e.k === 'allyStep' && e.dir === 'either');
+  const mover = self ? u : ally ? c.f.units[(o.ally ?? o.ts).main ?? (o.ally ?? o.ts).ids[0]!] : undefined;
+  if (!mover || (ally && mover === u)) return [];
+  const ids = order(c.f, mover.side), i = ids.indexOf(mover.id), out: (1 | -1)[] = [];
+  if (i > 0 && !pinned(c.f.units[ids[i - 1]!]!)) out.push(1);
+  if (i >= 0 && i < ids.length - 1 && !pinned(c.f.units[ids[i + 1]!]!)) out.push(-1);
+  return out;
+}
+function withDirs(c: Ctx, u: Unit, opts: AbilityOption[]): AbilityOption[] {
+  return opts.flatMap(o => { const ds = stepDirs(c, u, atRank(c, u, o.ab), o); return ds.length ? ds.map(dir => ({ ...o, dir })) : [o]; });
+}
 
 /** every (ability, target[, rider ally]) a merc can use now */
 export function abilityOptions(c: Ctx, u: Unit): AbilityOption[] {
@@ -24,21 +39,24 @@ export function abilityOptions(c: Ctx, u: Unit): AbilityOption[] {
     if (ab.rider) {
       const allSets = targetSets(c, u, { target: ab.rider.target });
       const cleanseOnly = ab.rider.effects.every(e => e.k === 'cleanse'), dirty = allSets.filter(a => a.ids.some(id => badKinds(c.f.units[id]!).length));
+      // a cleanse that costs the ally HP (Cauterize Wounds): alone it only hurts a clean ally, so it is offered on dirty allies only
+      const pricedCleanse = !cleanseOnly && ab.rider.effects.some(e => e.k === 'cleanse') && ab.rider.effects.every(e => e.k === 'cleanse' || e.k === 'hurt');
       const allySets = cleanseOnly && !dirty.length ? allSets.slice(0, 1) : cleanseOnly ? dirty : allSets; // working: no cleanse picks on clean allies
       const atk = attackReady(c, u, ab) ? sets : [];
       if (atk.length) { for (const ts of atk) for (const a of allySets) out.push({ ab: ab0, ts, ally: a }); }
-      else { const solo = supportOnly(ab0); for (const a of allySets) out.push({ ab: solo, ts: a, ally: null, solo: true }); } // the support still works
+      else { const solo = supportOnly(ab0); for (const a of pricedCleanse ? dirty : allySets) out.push({ ab: solo, ts: a, ally: null, solo: true }); } // the support still works
     } else if (ab.hit?.type === 'anyElement') {
       for (const ts of sets) for (const element of ELEMENTS) out.push({ ab: ab0, ts, ally: null, element }); // the player picks the element each use
     } else for (const ts of sets) out.push({ ab: ab0, ts, ally: null });
   }
-  return out;
+  return withDirs(c, u, out);
 }
 
 export const abilityCmd = (u: Unit, o: AbilityOption): Command => {
   const cmd: Command = { t: 'ability', unit: u.id, ability: o.ab.id, target: setKey(o.ts) };
   if (o.ally && o.ab.rider?.target.side !== 'self') cmd.ally = setKey(o.ally);
   if (o.element) cmd.element = o.element;
+  if (o.dir) cmd.dir = o.dir;
   return cmd;
 };
 
@@ -49,9 +67,11 @@ export function mercChoices(c: Ctx, u: Unit): Choice[] {
     const ab = atRank(c, u, o.ab);
     const names = o.ts.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name + (c.f.units[id]!.corpse ? ' (corpse)' : ''))).join(', ');
     const allyNames = o.ally && o.ab.rider?.target.side !== 'self' ? ' + ' + o.ally.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name)).join(', ') : '';
-    const el = o.element ? ` (${o.element})` : '';
+    const el = (o.element ? ` (${o.element})` : '') + (o.dir ? (o.dir > 0 ? ' (step fwd)' : ' (step back)') : '');
     const pv = preview(c, u, o.element && ab.hit ? { ...ab, hit: { ...ab.hit, type: o.element } } : ab, o.ts, o.ally);
     if (o.solo) pv.note = (pv.note ? pv.note + ' · ' : '') + 'support only: its attack has no foe from here';
+    const hurt = (o.ab.rider?.effects ?? (o.solo ? o.ab.effects : [])).find(e => e.k === 'hurt'); // say the price to the ally
+    if (hurt && hurt.k === 'hurt') pv.note = (pv.note ? pv.note + ' · ' : '') + `hurts the ally (${hurt.power != null ? Math.round(hurt.power * 100) + "% " : ""}${hurt.type})`;
     out.push({ id: `a${++n}`, label: `${ab.name}${el} → ${ab.target.side === 'self' ? 'self' : names}${allyNames}`, group: ab.name, cmd: abilityCmd(u, o), preview: pv });
   }
   const ids = order(c.f, 'merc'), i = ids.indexOf(u.id);

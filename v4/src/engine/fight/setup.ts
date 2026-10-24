@@ -1,12 +1,15 @@
 // Starting a fight: lines filled from the front, per-fight resets, foe mods and boss frame, the support rider, fight-start injuries.
 
 import { P } from '../params';
+import * as R from '../rng';
 import type { Ability, FightState, Unit } from '../types';
 import { ceil, emit, setOrder, uniqueName, type Ctx } from './core';
 import { H } from './hooks';
 import { addStress, coinsFor, isMagicSkill, isWeaponSkill } from './damage';
 import { addTok, pushStack } from './statuses';
 import { isAttack } from './targeting';
+
+const GOOD_START = ['strength', 'block', 'dodge', 'blessed', 'keen', 'haste'] as const;
 
 export function newFightState(mercs: Unit[], foes: Unit[], templates?: Record<string, Unit>): FightState {
   const f: FightState = { round: 0, units: {}, lines: { merc: [], foe: [] }, queue: [], acting: null, result: null, nextId: 1, ...(templates ? { templates } : {}) };
@@ -39,6 +42,7 @@ function startHooks(c: Ctx, u: Unit): void {
   const h = H(u);
   if (u.boss) u.resist.stun = Math.max(u.resist.stun, P.bossStunResist);
   for (const t of h.startTokens ?? []) addTok(c, u, t.token, !!t.plus, t.copies);
+  for (let i = 0; i < (h.startRandomGood ?? 0); i++) addTok(c, u, R.pick(c.s.rng, GOOD_START), false, 1); // Flexible kit mod (D-0197)
   if (h.startShieldShare) { // Shielded: sized on the 1★ body (enemies.md mod rules)
     u.shield = ceil(h.startShieldShare * (u.baseHp ?? u.maxHp));
     emit(c, { t: 'shield', unit: u.id, amount: u.shield, text: `${u.name} starts with ${u.shield} shield.` });

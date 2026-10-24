@@ -38,9 +38,10 @@ interface Act {
   kills: string[];
   spread: Record<string, { potency: number; count: number | null }[]>; // pre-hit stack snapshot of the main target
   selfGot: Set<string>;   // states this action gave its user (shared with the rider part)
+  dir?: 1 | -1;           // the player's pick for a "step either" card (forward / back)
 }
 
-export interface UseOpts { shown?: boolean; free?: boolean; ally?: TargetSet | null; element?: DamageType }
+export interface UseOpts { shown?: boolean; free?: boolean; ally?: TargetSet | null; element?: DamageType; dir?: 1 | -1 }
 
 export const foeHit = (u: Unit, hit?: HitSpec): number => hit?.dmg ?? (hit?.power ?? 1) * P.foeHitShare * P.mercHpBase;
 const mainHitOf = (u: Unit): HitSpec | undefined => u.abilities.find(a => a.hit)?.hit;
@@ -107,8 +108,10 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
     ab = { ...ab, hit: { ...ab.hit, type } };
   }
   if (!o.free) payCosts(c, u, ab0, ab);
-  const names = ts.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name)).join(', ');
-  emit(c, { t: 'use', unit: u.id, ability: ab0.id, targets: [...ts.ids], shown: o.shown, text: `${u.name} uses ${ab.name}${o.shown ? ' (shown)' : ''}${ab.target.side === 'self' ? '' : ' → ' + names}${o.free ? ' (again)' : ''}.` });
+  const nm = (id: string): string => (id === u.id ? 'self' : c.f.units[id]!.name);
+  const names = ts.ids.map(nm).join(', ');
+  const allyNames = ab.rider && o.ally && ab.rider.target.side !== 'self' ? ' + ' + o.ally.ids.map(nm).join(', ') : ''; // every target is named (playtest step 1)
+  emit(c, { t: 'use', unit: u.id, ability: ab0.id, targets: [...ts.ids], shown: o.shown, text: `${u.name} uses ${ab.name}${o.shown ? ' (shown)' : ''}${ab.target.side === 'self' ? '' : ' → ' + names}${allyNames}${o.free ? ' (again)' : ''}.` });
 
   const attack = !!ab.hit;
   const flips = u.side === 'merc' && (attack || needsFlip(ab.effects));
@@ -117,10 +120,10 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
   const b = takeBuffs(c, u, attack, flips);
   const act: Act = {
     u, ab, card: ab.target, ts, shown: !!o.shown, b, coins: coinsFor(u, ab), flip: null, pre: {}, took: {}, touched: new Set(), gm: {}, missed: new Set(),
-    shockDone: new Set(), dealt: 0, kills: [], spread: {}, selfGot: new Set(),
+    shockDone: new Set(), dealt: 0, kills: [], spread: {}, selfGot: new Set(), ...(o.dir ? { dir: o.dir } : {}),
   };
   for (const e of ab.effects) if (e.k === 'spread' && mainU) act.spread[e.stack] = mainU.stacks.filter(s => s.kind === e.stack).map(s => ({ potency: s.potency, count: s.count }));
-  for (const e of ab.effects) if (e.k === 'step' && e.first) selfStep(c, u, e.dir, e.n ?? 1);
+  for (const e of ab.effects) if (e.k === 'step' && e.first) selfStep(c, u, e.dir, e.n ?? 1, o.dir);
 
   if (ab.hit) {
     if (foeCursed && R.chance(c.s.rng, foeCursed)) { // a Cursed foe's attack misses (statuses.md)
@@ -143,8 +146,10 @@ const defaultTo = (t: Targeting): EffectTo => (t.side === 'self' ? 'self' : 'tar
 
 function payCosts(c: Ctx, u: Unit, ab0: Ability, ab: Ability): void {
   const cost = ab.cost;
-  if (cost?.cd) u.cooldowns[ab0.id] = cost.cd + (u.cdRound === c.f.round ? 0 : 1); // ticks at the end of the user's last turn this round: cd N = N rounds out
-  if (cost?.usesFight != null || cost?.usesQuest != null) u.uses[ab0.id] = (u.uses[ab0.id] ?? 0) + 1;
+  if (cost?.cd && R.chance(c.s.rng, H(u).cdSkip ?? 0)) emit(c, { t: 'info', text: `${u.name}'s ${ab.name} skips its cooldown!` }); // Flexible kit mod
+  else if (cost?.cd) u.cooldowns[ab0.id] = cost.cd + (u.cdRound === c.f.round ? 0 : 1); // ticks at the end of the user's last turn this round: cd N = N rounds out
+  if (cost?.usesFight != null) u.uses[ab0.id] = (u.uses[ab0.id] ?? 0) + 1;
+  if (cost?.usesQuest != null) (u.questUses ??= {})[ab0.id] = (u.questUses[ab0.id] ?? 0) + 1; // counted per quest; the quest layer resets it
   if (cost?.stress) addStress(c, u, cost.stress); // D-0072
   if (cost?.hpShare) {
     const loss = Math.min(u.hp - 1, ceil(cost.hpShare * u.maxHp));
@@ -162,7 +167,7 @@ function doHits(c: Ctx, act: Act): void {
   for (let h = 0; h < (hit.hits ?? 1); h++) {
     let x: Flip;
     if (u.side === 'merc') {
-      x = flip(c, act.coins, p, b.keenPlus ? 1 : P.mercCrit + (H(u).crit ?? 0) + b.keen + critAdd, ab.coin); // D-0092: 5% per hit
+      x = flip(c, act.coins, p, b.keenPlus ? 1 : P.mercCrit + (H(u).crit ?? 0) + (u.hp < u.maxHp / 2 ? H(u).critBelowHalf ?? 0 : 0) + b.keen + critAdd, ab.coin); // D-0092: 5% per hit
       emit(c, { t: 'flip', unit: u.id, coins: x.coins, heads: x.heads, crit: x.crit, text: flipText(u, x) });
     } else {
       x = { coins: 0, heads: 0, crit: !act.shown && R.chance(c.s.rng, b.keenPlus ? 1 : (u.crit ?? P.foeCrit) + b.keen) }; // never on a shown hit (D-0203); Deadly is baked into crit
@@ -288,7 +293,7 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
         applyDamage(c, u, t, r.dmg, { type: e.type, direct: true });
       }); break;
       case 'leechHit': if (act.dealt > 0) healUnit(c, u, u, act.dealt * e.share); break;
-      case 'step': if (!e.first) selfStep(c, u, e.dir, e.n ?? 1); break;
+      case 'step': if (!e.first) selfStep(c, u, e.dir, e.n ?? 1, act.dir); break;
       case 'push': case 'pull': {
         const id0 = act.ts.main ?? act.ts.ids[0]!, m = c.f.units[act.took[id0] ?? id0]!; // D-0207: lands on the unit attacked, the guard if it took it
         if (!onLine(c.f, m) || (m.dead && !m.corpse) || act.missed.has(m.id) || m.side === u.side) break;
@@ -298,7 +303,7 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
       }
       case 'allyStep': each(t => {
         if (t === u) return;
-        const d = e.dir === 'either' ? bestDir(c, t) : e.dir;
+        const d = e.dir === 'either' ? act.dir ?? bestDir(c, t) : e.dir; // a merc card's direction is the player's pick
         if (shiftUnit(c, t, d, false)) applyEffects(c, act, (d > 0 ? e.onForward : e.onBack) ?? [], t, 'target');
       }); break;
       case 'swapPair': {
@@ -558,7 +563,7 @@ function bestDir(c: Ctx, u: Unit): 1 | -1 {
   const fw = i > 0 ? fitAt(u, r - 1) : -1, bk = i < ids.length - 1 ? fitAt(u, r + u.size) : -1;
   return fw >= bk ? 1 : -1;
 }
-export function selfStep(c: Ctx, u: Unit, dir: 1 | -1 | 'either' | 'any', n: number): void {
+export function selfStep(c: Ctx, u: Unit, dir: 1 | -1 | 'either' | 'any', n: number, pick?: 1 | -1): void {
   if (dir === 'any') {
     const r = rankOf(c.f, u);
     let best = r, bv = fitAt(u, r);
@@ -566,7 +571,7 @@ export function selfStep(c: Ctx, u: Unit, dir: 1 | -1 | 'either' | 'any', n: num
     if (best !== r) shiftUnit(c, u, r - best, false);
     return;
   }
-  shiftUnit(c, u, (dir === 'either' ? bestDir(c, u) : dir) * n, false);
+  shiftUnit(c, u, (dir === 'either' ? pick ?? bestDir(c, u) : dir) * n, false);
 }
 
 function summon(c: Ctx, u: Unit, role: string, n: number): void {

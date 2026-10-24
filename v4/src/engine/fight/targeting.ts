@@ -18,7 +18,7 @@ export function usable(c: Ctx, u: Unit, ab: Ability): boolean {
   if ((u.cooldowns[ab.id] ?? 0) > 0) return false;
   const used = u.uses[ab.id] ?? 0;
   if (ab.cost?.usesFight != null && used >= ab.cost.usesFight) return false;
-  if (ab.cost?.usesQuest != null && used >= ab.cost.usesQuest) return false;
+  if (ab.cost?.usesQuest != null && (u.questUses?.[ab.id] ?? 0) >= ab.cost.usesQuest) return false;
   if (ab.cost?.hpShare && u.hp <= 1) return false;
   if (ab.effects.length && ab.effects.every(e => e.k === 'summon' && !canSummon(c, u, e.role))) return false; // working: no wasted call
   return occupies(c.f, u, ab.from);

@@ -155,6 +155,89 @@ export const P = {
     shaken: 10,               // +10 stress at each fight start
     deepGashShare: 0.05,      // working: Deep Gash's fight-start Bleed potency = 5% of max HP, count dotCount
   },
+  // --- campaign: the board, quests, rewards, the week (design/quests.md, design/base.md; numbers from E-0013 C2 unless noted)
+  camp: {
+    startGold: 100,           // base.md Start (D-0133)
+    starters: 3,              // 3 Lv 1 mercs rolled like recruits (D-0163, D-0167)
+    starterStars: [[1, 30], [1.5, 22], [2, 18]] as [number, number][], // 1★–2★ (E-0016 dice.mjs odds)
+    starterTop: 4,            // one guaranteed 4★ (D-0167)
+    starterFront: 2,          // at least two able to act from rank 1 or 2 (D-0163)
+    board: 3,                 // 3 quests a week + the reserve slot (D-0122)
+    expiry: [1, 3] as [number, number], // weeks (D-0131 → D-0173)
+    squadSmall: 3, squadBig: 4, squadBigTier: 3, // 3 from week 1, 4 from Tier III (D-0165 → D-0173, D-0163); working: from Tier III every quest takes 4
+    starOdds: [[70, 30, 0, 0, 0], [70, 30, 0, 0, 0], [50, 35, 15, 0, 0], [50, 35, 15, 0, 0], [35, 35, 22, 8, 0], [35, 35, 22, 8, 0],
+      [25, 32, 25, 13, 5], [25, 32, 25, 13, 5], [20, 30, 27, 15, 8]] as number[][], // by tier I..IX+ (E-0013 c2-spec, D-0126)
+    longMinLevel: 4, longMinStar: 3, // working (E-0013): Long needs Lv ≥ 4 or ≥ 3★
+    pLong: [0.3, 0.06, 0.1] as [number, number, number], // chance of Long over Medium: base + per level above 1 + per star above 1 (E-0013)
+    pUnit: 100, pSlope: 0.25, // P(L) = 100 × (1 + 0.25(L−1)) (D-0133)
+    starF: [0.6, 0.8, 1, 1.25, 1.5], // value budget star factor (quests.md Rewards)
+    lenF: { Short: 0.55, Medium: 1, Long: 1.8 } as Record<string, number>,
+    drop: { Short: 0.2, Medium: 0.35, Long: 0.3 } as Record<string, number>, // a non-boss ticket's chance, + dropStar per star above 1 (E-0013 C2)
+    dropStar: 0.05,
+    recruitShare: 0.45,       // a dropped ticket is a recruit ticket, else a material ticket (E-0013 C2)
+    ticketStar: { Short: 0, Medium: 0.5, Long: 1 } as Record<string, number>, // ticket floor = quest star − 1 + this, 1★–5★ (E-0013 C2)
+    ticketCap: 0.75,          // tickets ≤ 75% of V: downgrade, then drop the extra ticket (E-0013 C2)
+    recruitValue: 20, starStep: 1.3, materialValue: 0.15, // R(s) = 20 × 1.3^(2(s−1)); M(s, L) = 0.15 P(L) × 1.3^(2(s−1)) (D-0133)
+    freeTicketStar: 1,        // after the first quest: a free generic 1★ recruit ticket (D-0176)
+    deedEvery: 2,             // a deed quest at least every 2 weeks while the deed is unmet (D-0134)
+    deedStarFrom: 7,          // deeds VII–X want a starred boss quest (base.md); working: ≥ 2★
+    questStarBudget: 1.1,     // a quest star scales its packs' threat budget ×1.1 (quests.md); working: 1★ = the base budget
+    checkBase: 9,             // heads needed T = ceil((9 + L) / 2) + (★ − 1) (D-0163)
+    checkHurt: 0.2,           // a fail: the picked merc loses 20% of max HP (D-0203 → D-0205)
+    checkStress: 15,          // ... or +15 stress
+    passOdds: { gold: 1, buff: 1, debuff: 1, reveal: 1 } as Record<string, number>, // working: equal odds (reveal only with a later ???)
+    failOdds: { hurt: 1, stress: 1, harder: 1 } as Record<string, number>,
+    wipePay: 0.2,             // a wipe pays 20% of the gold found (quests.md)
+    chaGold: 0.01,            // 1% increased quest gold per CHA point from 10, summed over the squad (mercs.md working)
+    rest: 8,                  // rest: −8 stress (base.md)
+    // merc XP (mercs.md, D-0105, D-0163)
+    xpQuest: 100,             // XP for a quest at the merc's level
+    questsToLevel: [1, 2, 2, 3, 3, 4, 5, 10, 20, 100, 1000, 10000], // on-level quests from Lv n to n+1 (D-0105)
+    levelCap: 12,
+    xpAbove: [1.5, 2],        // ×1.5 one level above the merc, ×2 for two or more (D-0163)
+    xpBelow: [1, 1, 0.5, 0.2, 0], // by levels below the merc: 0, 1, 2, 3, 4+ (D-0102, mercs.md working)
+    intXp: 0.03,              // 3% increased XP per INT point above 10 (D-0084 → D-0200)
+    beneath: [[3, 25, 0.5], [4, 50, 1]] as [number, number, number][], // levels above the quest → stress per node, increased stress taken (D-0105)
+    // skill XP (E-0010 working model; D-0175)
+    skillToNext: [100, 200, 200, 300, 300, 400, 500, 1000, 2000], // skill Lv n → n+1
+    skillQuestEnd: 70, skillFight: 10, skillCheck: 10, // every skill at a won quest's end / battle skills per won fight / the checked skill
+    skillCatchUp: 2,          // a skill below the merc's (earned) level gains 2× (E-0010)
+    skillCap: 10,
+  },
+  // --- base and economy (design/base.md Prices, D-0133; equipment.md, D-0155; numbers from E-0013 C2 / E-0014 B unless noted)
+  base: {
+    // building level k costs 0.4 P(company level) × 1.8^(k−1), never above the Prestige tier (D-0133); every building starts at Lv 1 (E-0013 C2)
+    bldCost: 0.4, bldGrowth: 1.8,
+    bldMax: { 'Notice Board': 1, Barracks: 5, 'Recruiting Hall': 1, Infirmary: 4, Tavern: 4, Merchant: 4, Forge: 5, Mine: 4, 'Training Hall': 1 } as Record<string, number>, // E-0013 C2 table
+    beds: 6, bedsPer: 2,                // Barracks: 6 beds, +2 per level
+    slots: 2, slotsPer: 1,              // Infirmary / Tavern: 2 a week, +1 per level
+    treat: 0.1,                         // Infirmary: treat one injury, 0.10 P(merc level)
+    calm: 0.25, calmStress: 50,         // Tavern: −50 stress, 0.25 P(merc level)
+    train: 0.1,                         // Training Hall: a level up 0.10 P(new level)
+    hire: 0.25,                         // hire 0.25 P(median roster level) × 1.3^(2(★−1))
+    pullSteps: [[0, 60], [0.5, 25], [1, 10], [1.5, 5]] as [number, number][], // a pull: the floor + ½★ steps (E-0013 C2 working)
+    merchantK: 2, stock: 4, stockPer: 2, // Merchant: 2 × value; 4 items, +2 per level
+    stockRecruitCap: 2, stockMaterialCap: 1.5, stockCapTiers: [5, 8] as number[], // stock stars ≤ 2★ / 1.5★, +½★ at Tier V and VIII (E-0013 C2)
+    stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
+    honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
+    mineRate: 0.5, mineRatePer: 0.25, mineStar: 1, mineStarPer: 0.5, // Mine: a ≤ 1★ ticket every 2 weeks; +0.25 a week and +½★ per level
+    forge: 0.3, forgeStep: 1.3,         // forge 0.3 P(kit level) × 1.3^(★−1) (D-0155)
+    gearMax: 3, gearMaxPer: 2,          // Forge: highest kit level 3, +2 per level (E-0013 C2)
+    startKit: [1, 2] as [number, number], // starting kit level 1–2, 1★, no mods (equipment.md)
+    locker: 4,                          // 4 kits a merc, 1 worn; forging past 4 scraps one (equipment.md)
+    hone: 1.5,                          // hone use: 1.5 P(kit level) gold (E-0014 B sheet; the cost waits on the failure-rule ruling)
+    honeOdds: { 1: 0.7, 2: 0.5, 3: 0.3, 4: 0.15, 5: 0.1 } as Record<number, number>, // success by kit star; a fail destroys the kit (D-0137)
+    honeDrop: 0.11,                     // per won quest: 0.11 × clamp((tier−1)/4, 0.25, 1) (D-0155)
+    starUpDrop: 0.02,                   // working: a star-up per won quest of ≥ 2★ (D-0152: rare); tier = the quest star (2–4), 4½ rarer
+    starUpTop: 0.1,                     // working: a 5★ quest's star-up is the 4½★ tier this often
+    traitCount: [[1, 45], [2, 40], [3, 15]] as [number, number][], // material traits 1–3, independent of star (D-0144)
+    traitWeight: 10,                    // each material trait adds +10 split among its fitting mods; every fitting mod weight 1 (D-0139 → D-0197)
+    // kit mod count by material star, [0, 1, 2, 3, 4 mods] % (D-0141)
+    modCount: { 1: [60, 40, 0, 0, 0], 1.5: [30, 65, 5, 0, 0], 2: [0, 90, 10, 0, 0], 2.5: [0, 70, 28, 2, 0], 3: [0, 50, 45, 5, 0],
+      3.5: [0, 25, 55, 20, 0], 4: [0, 0, 60, 40, 0], 4.5: [0, 0, 40, 55, 5], 5: [0, 0, 30, 60, 10] } as Record<number, number[]>,
+    // Company Prestige: tier k costs 0.12 P(top merc level) × 1.4^(k−2) (D-0134); deeds base.md; gold-only Legendary tiers past X
+    prestige: 0.12, prestigeGrowth: 1.4,
+  },
 } as const;
 
 export type Params = typeof P;

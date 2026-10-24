@@ -1,7 +1,9 @@
 // Text rendering of the current screen (ARCHITECTURE.md "Text UI"). Reads state + choices only; no rules here.
 
 import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
-import type { Ability, Choice, Effect, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
+import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
+import { renderCampaign } from './campaign';
+import { skillLabel } from '../engine/text';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -99,7 +101,7 @@ function effText(e: Effect): string {
     case 'burst': return `burst ${STK[e.stack]}`;
     case 'cashIn': return `cash in ${e.what}`;
     case 'spread': return `spread ${STK[e.stack]}`;
-    case 'if': return `if ${e.cond.k}${'status' in e.cond ? ' ' + e.cond.status : ''}: ${e.then.map(effText).join(', ')}${e.else?.length ? ' else ' + e.else.map(effText).join(', ') : ''}`;
+    case 'if': return `if ${condText(e.cond)}: ${e.then.map(effText).join(', ')}${e.else?.length ? ' else ' + e.else.map(effText).join(', ') : ''}`;
     case 'onKill': return `on kill: ${[...e.then.map(effText), e.carry ? 'carry on' : '', e.keepStealth ? 'keep Stealth' : ''].filter(Boolean).join(', ')}`;
     case 'executeBelow': return `execute <${pct(e.share)}`;
     case 'cooldowns': return `cooldowns ${e.delta > 0 ? '+' : ''}${e.delta}${toTxt(e.to)}`;
@@ -120,6 +122,36 @@ const costText = (c: Ability['cost']): string =>
   [c?.cd ? `cd ${c.cd}` : '', c?.usesFight != null ? `${c.usesFight}/fight` : '', c?.usesQuest != null ? `${c.usesQuest}/quest` : '', c?.stress ? `${c.stress} stress` : '', c?.hpShare ? `${pct(c.hpShare)} HP` : ''].filter(Boolean).join(' ');
 const landName = (w: string): string => (w.endsWith('Vuln') ? w.slice(0, -4) + ' Vuln' : w);
 
+/** a Condition in words (payoffs, gear "when" clauses) */
+export function condText(c: Condition): string {
+  switch (c.k) {
+    case 'targetHas': return `target has ${c.status === 'any' ? 'any status' : c.status === 'bad' ? 'a bad status' : c.status}`;
+    case 'selfHas': return `you have ${c.status === 'any' ? 'any status' : c.status === 'bad' ? 'a bad status' : c.status}`;
+    case 'targetHpBelow': return `target under ${pct(c.share)} HP`;
+    case 'selfHpBelow': return `you under ${pct(c.share)} HP`;
+    case 'selfHpFull': return 'you at full HP';
+    case 'targetShielded': return 'shielded target';
+    case 'targetIsBoss': return 'a boss';
+    case 'round': return c.max === 1 ? 'round 1' : `rounds 1-${c.max}`;
+    case 'fromRank': return `from rank ${ranks(c.ranks)}`;
+    case 'allyHurt': return `an ally under ${pct(c.share)} HP`;
+    case 'not': return `not ${condText(c.cond)}`;
+  }
+}
+const hitModText = (m: HitMod): string => {
+  switch (m.k) {
+    case 'moreVs': return `+${pct(m.more)} vs ${condText(m.cond)}`;
+    case 'morePerBad': return `+${pct(m.more)} per bad status${m.consume ? ', ends them' : ''}`;
+    case 'execute': return `up to +${pct(m.upTo)} by target HP lost`;
+    case 'desperate': return `up to +${pct(m.upTo)} by your HP lost`;
+    case 'payback': return `up to +${pct(m.upTo)} by damage taken`;
+    case 'perSelf': return `+${pct(m.more)} per ${m.status} on you${m.end ? ', ends it' : ''}`;
+    case 'whileStealth': return `stealth ${pct(m.power)}`;
+    case 'crit': return `+${pct(m.add)} crit`;
+    case 'increased': return `+${pct(m.inc)} increased${m.cond ? ' vs ' + condText(m.cond) : ''}`;
+  }
+};
+
 export function describe(ab: Ability): string {
   if (ab.rider) { // a support card: its own part, then the attack it brings from the attack's own ranks (D-0121 → D-0173)
     const { rider, cost, ...atk } = ab;
@@ -129,7 +161,7 @@ export function describe(ab: Ability): string {
   if (ab.hit) {
     const h = ab.hit;
     const extra = [h.hits && h.hits > 1 ? `×${h.hits}` : '', h.splash ? ` splash ${pct(h.splash)}` : '', h.chain ? ` chain ${h.chain.map(pct).join('/')}` : ''].join('');
-    const mods = (h.mods ?? []).map(m => m.k === 'moreVs' ? `+${pct(m.more)} vs ${m.cond.k}${'status' in m.cond ? ' ' + m.cond.status : ''}` : m.k === 'whileStealth' ? `stealth ${pct(m.power)}` : m.k).join(', ');
+    const mods = (h.mods ?? []).map(hitModText).join(', ');
     parts.push(`${h.dmg != null ? h.dmg : pct(h.power)} ${TYPE[h.type] ?? h.type}${extra}${mods ? ' (' + mods + ')' : ''}`);
   }
   if (ab.effects.length) parts.push(ab.effects.map(effText).join(', '));
@@ -143,11 +175,11 @@ function kitBlock(f: FightState, u: Unit, cs: Choice[]): string[] {
   return u.equipped.map(id => {
     const ab = u.abilities.find(a => a.id === id);
     if (!ab) return `    ? ${id}`;
-    const cd = u.cooldowns[id] ?? 0, used = u.uses[id] ?? 0, lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
+    const cd = u.cooldowns[id] ?? 0, used = ab.cost?.usesFight != null ? u.uses[id] ?? 0 : u.questUses?.[id] ?? 0, lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
     const offered = cs.some(c => c.cmd.t === 'ability' && c.cmd.ability === id);
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
     const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
-    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + ab.skill + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}`;
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + skillLabel(ab) + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}`;
   });
 }
 
@@ -177,9 +209,10 @@ export function choiceLine(state: GameState, c: Choice, n: number): string {
 }
 
 export function renderScreen(state: GameState, cs: Choice[]): string {
-  const f = state.fight, sk = state.skirmish;
+  if (state.campaign && state.screen !== 'fight') return renderCampaign(state, cs);
+  const f = state.fight, sk = state.skirmish, run = state.campaign?.run;
   const out: string[] = [];
-  const head = [`Lv ${state.level} ${state.mode}`];
+  const head = run ? [`Week ${state.campaign!.week} · ${run.quest.text.title} Lv ${run.quest.level} ${'★'.repeat(run.quest.star)} · node ${run.at + 1}/${run.quest.nodes.length}`] : [`Lv ${state.level} ${state.mode}`];
   if (sk) head.push(`${sk.kind} fight #${sk.fights}`, `${sk.wins}W ${sk.losses}L`);
   if (f) head.push(`round ${f.round}`);
   if (f?.result) head.push(f.result.toUpperCase());
@@ -215,5 +248,6 @@ export function eventLine(e: GameEvent): string {
   if (e.t === 'turn') return `▸ ${e.text}`;
   if (e.t === 'error') return `! ${e.text}`;
   if (e.t === 'fightEnd') return `\n★ ${e.text}`;
+  if (e.t === 'check') return ''; // its line also comes as info
   return `  ${e.text}`;
 }
