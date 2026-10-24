@@ -20,6 +20,17 @@ Inputs: E-0007 effects list (brainstorm.md), D-0066 / D-0070 (damage types, % pe
 
 Claude's proposal: `proposal.md`. Designer rulings go below as they land.
 
+Stack-resistance sim (A Ailment / B Defense by type / C none): `node sim.mjs`, read in `results.md` (Claude leans B; unruled).
+
 ## Result
+
+Rulings so far: D-0177 (tokens vs stacks, shields an HP layer, damage-type steps of 25%), D-0178 (stacks always land with coin-rolled potency and fixed count, tokens on a pure %), D-0179 (resistances in %, consecutive stuns get harder, Defense cap 90%).
+
+Stack-resistance sim (`results.md`, seed 17017):
+- A as recorded plays like C at base: potency 1–4 rounds up through a 10% cut.
+- B gives the widest squad-per-family spread (0.30–0.75 vs 0.21–0.68).
+- B kills a kit only at a 50% resist or an immunity; at one 25% step every kit stays at 80 or above.
+- Cost of B: Bleed stops answering armor (index 74 under A, 56 under B); the answer becomes switching damage type or an armor-break token.
+- Foe card: 5 numbers under A, 4 under B.
 
 ## Verdict
