@@ -1,11 +1,11 @@
 ---
 id: D-0179
 title: "Resistances are percentages: Ailment cuts stacks, Debuff and Stun cut token chances, Defense cuts direct hits by damage type"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0180            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0017]
 sources: []
 ---

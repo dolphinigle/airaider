@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: What status system replaces the DD-style durations and the E-0007 effects list, taking Darkest Dungeon 2's tokens and Limbus Company's potency × count, and with which resistances (statuses and damage types)?
 verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0177, D-0178, D-0179, D-0180]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -32,5 +32,6 @@ Stack-resistance sim (`results.md`, seed 17017):
 - B kills a kit only at a 50% resist or an immunity; at one 25% step every kit stays at 80 or above.
 - Cost of B: Bleed stops answering armor (index 74 under A, 56 under B); the answer becomes switching damage type or an armor-break token.
 - Foe card: 5 numbers under A, 4 under B.
+- Designer picked B: D-0180 (no Ailment resistance; Defense by type cuts stacks).
 
 ## Verdict
