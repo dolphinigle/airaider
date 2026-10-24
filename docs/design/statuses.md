@@ -23,11 +23,11 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | **Debuff** | the chance of every bad token except Stun | 10% |
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
 
-## Token rules (D-0182, D-0183)
+## Token rules (D-0182 to D-0184)
 
 - **Spent on use:** the attacker's tokens when it makes a damaging action, the defender's when a foe action hits it. One copy covers the whole action. DoT ticks never spend or use a token.
 - **Spent at the holder's turn start:** the rest (marked ⏱ below).
-- **Copies add uses, never strength.** Cap 3 copies; Stun 1.
+- **Copies add uses, never strength.** Cap 3 copies (of each tier, D-0184); Stun 1.
 - **Expiry:** a token not added to for 3 of its holder's turns expires; a new copy restarts the 3 turns.
 - **Opposites cancel 1 for 1:** a copy given to a unit holding its opposite removes one opposite instead.
 
@@ -35,23 +35,28 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 **The list grows as needed** (designer): add a token whenever an ability or foe wants one, following the rules above. The skill roster differs: not final either, but it grows only with strong justification.
 
-**Generic** (used across skills and foes):
+**Generic** (used across skills and foes). **Plus tiers** (D-0184): 3 of each tier may sit together; one copy per trigger, the plus one first; an opposite cancels either tier, the plus one first. Working: a plus tier is 1.5× the base.
 
-| token | effect | spent | opposite |
-|---|---|---|---|
-| 💪 Strength | +50% damage | attacks | 🥀 Weak: −50% damage |
-| 🍀 Blessed | better heads chance on its flips | attacks | 🌫 Blinded: worse heads chance |
-| 🗡 Keen | more crit chance (or Crit: the attack crits; open) | attacks | — |
-| 🛡 Block | −75% direct damage | attacked | 🎯 Vulnerable: +50% direct damage |
-| 💨 Dodge | the attack misses | attacked | ⊕ Marked |
-| ↩ Riposte | hits the attacker back | attacked | — |
-| 🔰 Ward | stops the next bad token or stack that would land | when it stops one | — |
-| 💫 Stun | skips the turn | ⏱ | — |
-| ⏩ Haste | acts first | ⏱ | ⏪ Slow: acts last |
-| 🤝 Guarded | the guard takes the attacks meant for it | ⏱ | — |
-| 🎭 Taunt | foes must target it | ⏱ | 🌑 Stealth |
-| 🌑 Stealth | single-target attacks can't pick it (the Stealth skill) | ⏱ | 🎭 Taunt |
-| ⊕ Marked | no dodging; mark payoffs deal more | ⏱ | 💨 Dodge |
+| token | effect | plus | spent | opposite |
+|---|---|---|---|---|
+| 💪 Strength | +50% damage | +75% | attacks | 🥀 Weak |
+| 🥀 Weak | −50% damage | −75% | attacks | 💪 Strength |
+| 🍀 Blessed | its flips land heads 65% | 75% | attacks | 🕯 Cursed |
+| 🕯 Cursed | its flips land heads 35%; on a foe, its attack misses 25% | 25%; misses 50% | attacks | 🍀 Blessed |
+| 🗡 Keen | +25% crit chance | the attack crits | attacks | — |
+| 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
+| 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
+| 💨 Dodge | 50% to dodge the attack | 75% | attacked | — |
+| ↩ Riposte | strikes back for its potency (% damage, set by the skill) | — | attacked | — |
+| 🔰 Ward | stops the next bad token or stack that would land | — | when it stops one | — |
+| 💫 Stun | skips the turn (cap 1) | — | ⏱ | — |
+| ⏩ Haste / ⏪ Slow | acts first / last | — | ⏱ | each other |
+| 🤝 Guarded | the guard takes the attacks meant for it | — | ⏱ | — |
+| 🎭 Taunt | foes must target it | — | ⏱ | 🌑 Stealth |
+| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit) | — | ⏱ | 🎭 Taunt |
+| ⊕ Marked | mark payoffs deal more (payoff only) | — | ⏱ | — |
+
+A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184).
 
 **Specific** (one skill's own token):
 
@@ -61,7 +66,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 Candidates (checked against Darkest Dungeon 2 and Slay the Spire, E-0017): Frail (shields gained −50%), Disarmed / Silenced (boss only).
 
-Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed, Sundered → Vulnerable; Weakened → Weak; Staggered → Slow + Vulnerable on yourself.
+Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed, Sundered → Vulnerable; Weakened → Weak; Blinded → Cursed; Staggered → Slow + Vulnerable on yourself.
 
 ## Stack list (Claude's draft; extras open, E-0017)
 

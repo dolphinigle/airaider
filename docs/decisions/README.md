@@ -76,7 +76,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0067](D-0067-skills-level-up-to-grant-abilities-skills-have-stars-that-se.md) | Skills level up to grant abilities; skills have stars that set modifier odds | superseded → D-0069 | designer | 2026-10-22 |
 | [D-0068](D-0068-traits-have-stars-passives-scale-a-little-with-the-star.md) | Traits have stars; passives scale a little with the star | superseded → D-0147 | designer | 2026-10-22 |
 | [D-0069](D-0069-coins-are-attribute-plus-skill-level-skill-stars-set-xp-gain.md) | Coins are attribute plus skill level; skill stars set XP gain; abilities come at some skill levels | accepted | designer | 2026-10-22 |
-| [D-0070](D-0070-elemental-splits-into-fire-frost-lightning-damage-types-foll.md) | Elemental splits into Fire, Frost, Lightning; damage types follow Path of Exile | accepted | designer | 2026-10-22 |
+| [D-0070](D-0070-elemental-splits-into-fire-frost-lightning-damage-types-foll.md) | Elemental splits into Fire, Frost, Lightning; damage types follow Path of Exile | superseded → D-0184 | designer | 2026-10-22 |
 | [D-0071](D-0071-skills-use-two-attributes-villainy-becomes-dirty-fighting.md) | Skills use two attributes; Villainy becomes Dirty Fighting | superseded → D-0074 | designer | 2026-10-22 |
 | [D-0072](D-0072-dark-magic-costs-stress-not-hp-and-does-not-drain-life.md) | Dark Magic costs stress, not HP, and does not drain life | accepted | designer | 2026-10-22 |
 | [D-0073](D-0073-warfare-is-deleted-leadership-works-on-your-side-dirty-fight.md) | Warfare is deleted; Leadership works on your side, Dirty Fighting on theirs | superseded → D-0101 | designer | 2026-10-22 |
@@ -190,4 +190,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0181](D-0181-dot-resistance-comes-back-added-to-the-damage-type-s-defense.md) | "DoT resistance comes back, added to the damage type's Defense" | accepted | designer | 2026-10-24 |
 | [D-0182](D-0182-tokens-are-spent-by-their-trigger-one-copy-per-attack-made-p.md) | "Tokens are spent by their trigger: one copy per attack made, per attack taken, or per turn start" | accepted | designer | 2026-10-24 |
 | [D-0183](D-0183-token-rules-spent-on-use-or-at-turn-start-cap-3-copies-add-u.md) | "Token rules: spent on use or at turn start, cap 3, copies add uses, untouched tokens expire after 3 turns" | accepted | designer | 2026-10-24 |
+| [D-0184](D-0184-token-tiers-and-fixes-plus-versions-for-eight-tokens-dodge-i.md) | "Token tiers and fixes: plus versions for eight tokens, Dodge is a chance, Cursed, Marked payoff-only, Riposte potency, Stealth untargetable" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
