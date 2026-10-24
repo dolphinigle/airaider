@@ -57,17 +57,18 @@ export const PAR = {
   h: 0.25, b: 1.0, k: 2.0,                   // hire H = h P(med) g^(2(star-1)); buy B = b M(pulled star); merchant = k × value
   starPts: 2, sellBack: 0.15, holdTickets: 3,
   // B: forge price F = f × P(kit level) × fs^(star-1), star = the pulled material star
-  f: 0.3, fs: 1.3,
+  f: 0.2, fs: 1.3,
   // B: gear win points (Part A, E-0014 raw/a-grid.txt): whole-squad points at a 3★ quest; a merc contributes its kit's points ÷ squad size
   lag: [0, 1, 3.5, 7, 15], lagPer: 10, lagStarF: [0.5, 0.75, 1, 1.25, 1.5],          // kit lag d = merc Lv − kit Lv (d ≤ 0 → 0); × quest-star factor
   modVal: [0, 2, 4, 5.8, 7.4], modStarF: [0.3, 0.4, 1, 1.6, 2.2],                     // mods (squad mean), × quest-star factor (5★ ≈ 2.2× 3★)
-  engineGap: 5.5,   // today's engine vs E-0013 A's tables (on-level squad, on-level 0-mod kit): E-0014 A is ≈ +5.5 pp easier at 3★ (≈ +11 at 5★); × modStarF, whole squad
+  engineGap: 8,     // calibration: E-0014 A vs E-0013 A tables (on-level, 0-mod kit) is +5.5 pp at 3★ (+11 at 5★); 8 puts week-80 income back on C2 (b-economy.md finding 1); × modStarF, whole squad
   pFit: 0.5,                                                                           // a rolled mod fits the merc's build; fit counts 1, misfit 0.5, normalised so E = Part A's random mods
   kitStart: [1, 2], locker: 4, holdMat: 4,
   // B: hone = rare quest drop; chance per won quest = hd × ramp(tier), ramp = clamp((tier-1)/4, hdMin, 1); a retreat keeps a found one with the share cleared
   hd: 0.11, hdMin: 0.25, holdHone: 3, hh: 1.5,      // using a hone also costs hh × P(kit level) gold (designer, 2026-10-24)
   // B: sensible gear policy. kp = kit points at 3★ (look = weight on the merc's next level). Need-forge: E[gain] ≥ theta and ≥ mu × cost / P(merc Lv),
   // paid at step 3b; chase-forge: E[gain] ≥ thetaC, paid last, only from gold above a cushion (chaseKeep weeks of income, and never blocking a deed-ready tier ≤ X)
+  prFirst: 1,       // B: buy a deed-ready Prestige tier ≤ X before the forge
   look: 0.5, theta: 3, mu: 3, thetaC: 0.5, chaseKeep: 1.5, honeMin: 0.3,
   // recovery (`?`)
   t: 0.10, s: 0.25, u: 0.1,                  // treat t P(merc L); calm (-50) s P(merc L); level-up u P(new L)
@@ -83,6 +84,8 @@ export const PAR = {
   greedyMinWin: 0.5, calmAt: 60, maxStressGo: 80, maxInjGo: 1, safetyP: 0.5, coreExtra: 2, rosterTarget: 2.5, blockTrigger: 1.5, slotNeed: 1, blockDecay: 0.7,
 };
 export const P = L => 100 * (1 + 0.25 * (L - 1));
+const phOf = w => w <= 20 ? 0 : w <= 50 ? 1 : w <= 80 ? 2 : 3;   // phases w1-20 / 21-50 / 51-80 / 81+ (only with weeks > 80)
+const PHN = ['w1-20', 'w21-50', 'w51-80', 'w81+'];
 // ---------- B: kits ----------
 // kit = { K, s (star), n (mods), fit (mods that fit the build) }; m.kit = worn (best by kp), m.locker = all kits incl. worn (≤ par.locker); null = no kit (K 0)
 const MODODDS = [[60, 40], [30, 65, 5], [0, 90, 10], [0, 70, 28, 2], [0, 50, 45, 5], [0, 25, 55, 20], [0, 0, 60, 40], [0, 0, 40, 55, 5], [0, 0, 30, 60, 10]];  // D-0141, 1★..5★ in ½★
@@ -294,16 +297,16 @@ export function runOne(par, seed, log) {
   const st = { sink, income: 0, valueIn: 0, sell: 0, taken: 0, win: 0, ret: 0, wipe: 0, benched: 0, breakdowns: 0, injuries: 0,
     tierW: new Array(W + 1).fill(0), bankW: new Array(W + 1).fill(0), incW: new Array(W + 1).fill(0), rosterW: new Array(W + 1).fill(0), bedsW: new Array(W + 1).fill(0), top4W: new Array(W + 1).fill(0), topW: new Array(W + 1).fill(0),
     tierAt: {}, tierCostWk: {}, spiral: 0, streak: 0, stuck: 0, sstreak: 0, prGold: 0, prDeed: 0, prBoth: 0, atTier: new Array(11).fill(0), deedHeld: new Array(11).fill(0),
-    phase: [0, 1, 2].map(() => Object.fromEntries(Object.keys(sink).map(k => [k, 0]))), lastSink: { ...sink }, phaseInc: [0, 0, 0],
+    phase: [0, 1, 2, 3].map(() => Object.fromEntries(Object.keys(sink).map(k => [k, 0]))), lastSink: { ...sink }, phaseInc: [0, 0, 0, 0],
     wipe4L: [], five: { offered: 0, picked: 0, top: 0, rankSum: 0, offH: 0, pickH: 0, offU: 0, pickU: 0 },
     res: { made: 0, used: 0, expired: 0, replaced: 0, standMade: 0, standUsed: 0, standExpired: 0 },
     lenTaken: [0, 0, 0], starTaken: [0, 0, 0, 0, 0], hires: 0, refused: 0, pulls: 0, forged: 0, levelUps: 0, bldLv: 0, matBought: 0,
     blockedInf: 0, blockedTav: 0,
     // B: gear
     lagW: new Array(W + 1).fill(0), modW: new Array(W + 1).fill(0), qW: new Array(W + 1).fill(0), gearPh: [0, 0, 0],
-    forgeBy: [0, 1, 2].map(() => ({ lag: 0, mods: 0, need: 0, chase: 0 })), matSrc: { quest: 0, mine: 0, shop: 0 }, matRefused: 0, matStar: [0, 1, 2].map(() => new Array(9).fill(0)),
-    kitN: [0, 1, 2].map(() => new Array(5).fill(0)), jackpot: [0, 0, 0], hiStarMat: [0, 0, 0],
-    honeGot: [0, 0, 0], honeUsed: [0, 0, 0], honeOk: 0, honeFail: 0, honeWhy: { need: 0, chase: 0 }, honeSold: 0, honeHeld80: 0, noKit: 0, scrapped: 0, forgeCapped: 0 };
+    forgeBy: [0, 1, 2, 3].map(() => ({ lag: 0, mods: 0, need: 0, chase: 0 })), matSrc: { quest: 0, mine: 0, shop: 0 }, matRefused: 0, matStar: [0, 1, 2, 3].map(() => new Array(9).fill(0)),
+    kitN: [0, 1, 2, 3].map(() => new Array(5).fill(0)), jackpot: [0, 0, 0, 0], hiStarMat: [0, 0, 0, 0],
+    honeGot: [0, 0, 0, 0], honeUsed: [0, 0, 0, 0], honeOk: 0, honeFail: 0, honeWhy: { need: 0, chase: 0 }, honeSold: 0, honeHeld80: 0, noKit: 0, scrapped: 0, forgeCapped: 0 };
   const pay = (amt, cat) => { co.gold -= amt; sink[cat] += amt; };
   for (let week = 1; week <= W; week++) {
     const cap = capOf(par, co.tier);
@@ -392,7 +395,7 @@ export function runOne(par, seed, log) {
       co.gold += weekGold; st.income += weekGold; st.valueIn += weekGold + got.reduce((a, t) => a + t.v, 0);
       for (const t of got) (t.type === 'rec' ? co.recT : co.matT).push({ ...t, src: 'quest' });
       // B: the hone, a rare quest drop
-      const ph0 = week <= 20 ? 0 : week <= 50 ? 1 : 2, pH = par.hd * clamp((co.tier - 1) / 4, par.hdMin, 1);
+      const ph0 = phOf(week), pH = par.hd * clamp((co.tier - 1) / 4, par.hdMin, 1);
       if ((out === 'win' && R() < pH) || (out === 'ret' && R() < pH * frac)) { co.hones++; st.honeGot[ph0]++; if (log) log('  + hone'); }
       st.taken++; st[out]++; st.lenTaken[LEN.indexOf(q.len)]++; st.starTaken[q.star - 1]++;
       if (out === 'wipe' && q.boss) {
@@ -443,7 +446,7 @@ export function runOne(par, seed, log) {
     { const pc = par.p0 * P(topLvl(co)) * par.prGrowth ** (co.tier - 1), dd = deedDone(co), rich = co.gold >= pc;
       if (dd && !rich) st.prGold++; else if (!dd && rich) st.prDeed++; else if (!dd && !rich) st.prBoth++;
       const T = Math.min(co.tier, 10); st.atTier[T]++; if (!dd) st.deedHeld[T]++; }
-    const ph = week <= 20 ? 0 : week <= 50 ? 1 : 2;
+    const ph = phOf(week);
     for (const kk of Object.keys(sink)) { st.phase[ph][kk] += sink[kk] - st.lastSink[kk]; st.lastSink[kk] = sink[kk]; }
     st.phaseInc[ph] += weekGold;
   }
@@ -488,8 +491,17 @@ function spend(co, par, st, R, pay, newMerc, log, week) {
       }
     }
   }
+  function prestigeStep() {
+    const pc = par.p0 * P(topLvl(co)) * par.prGrowth ** (co.tier + 1 - 2);
+    if (deedDone(co) && avail() >= pc) {
+      { let a = 0, c = 0; for (let i = Math.max(1, week - 8); i < week; i++) { a += st.incW[i]; c++; } st.tierCostWk[Math.min(co.tier + 1, 11)] = pc / Math.max(1, a / Math.max(1, c)); }
+      pay(pc, 'prestige'); co.tier++; co.deed = false; st.tierAt[co.tier] = week;
+      if (log) log(`  PRESTIGE → tier ${co.tier} ${TITLES[Math.min(10, co.tier)]}${co.tier > 10 ? ' ' + (co.tier - 9) : ''} for ${pc.toFixed(0)}`);
+    }
+  }
+  if (par.prFirst && co.tier < 10) prestigeStep();
   // 3b. B: hones (rare quest drops), then need-forges, for the active squad (top `cap` by level)
-  const active = co.roster.slice().sort((a, b) => b.lvl - a.lvl).slice(0, cap), ph = week <= 20 ? 0 : week <= 50 ? 1 : 2;
+  const active = co.roster.slice().sort((a, b) => b.lvl - a.lvl).slice(0, cap), ph = phOf(week);
   const cands = () => co.matT.map(t => ({ t, s: t.s, L: t.L, price: 0, src: t.src || 'quest' }))
     .concat(co.stock.filter(i => i.type === 'mat').map(i => ({ shop: i, s: i.s, L: i.L, price: i.price, src: 'shop' })));
   const needNet = (m, cs) => { const o = bestForge(m, co, par, cs, 'need'); return o ? o.score : 0; };
@@ -560,13 +572,8 @@ function spend(co, par, st, R, pay, newMerc, log, week) {
     const cost = par.c * P(coLvl(co)) * par.bldGrowth ** co.bld[b];     // level k costs c P 1.8^(k-1); next level = current + 1
     if (avail() >= cost) { pay(cost, 'buildings'); co.bld[b]++; co.block[b] = 0; st.bldLv++; if (log) log(`  build ${b} → Lv ${co.bld[b]} ${cost.toFixed(0)}`); }
   }
-  // 5. Prestige when affordable and the deed is met
-  const pc = par.p0 * P(topLvl(co)) * par.prGrowth ** (co.tier + 1 - 2);
-  if (deedDone(co) && avail() >= pc) {
-    { let a = 0, c = 0; for (let i = Math.max(1, week - 8); i < week; i++) { a += st.incW[i]; c++; } st.tierCostWk[Math.min(co.tier + 1, 11)] = pc / Math.max(1, a / Math.max(1, c)); }
-    pay(pc, 'prestige'); co.tier++; co.deed = false; st.tierAt[co.tier] = week;
-    if (log) log(`  PRESTIGE → tier ${co.tier} ${TITLES[Math.min(10, co.tier)]}${co.tier > 10 ? ' ' + (co.tier - 9) : ''} for ${pc.toFixed(0)}`);
-  }
+  // 5. Prestige when affordable and the deed is met (B: with prFirst=1 this also runs before 3b, for tiers ≤ X)
+  prestigeStep();
   // 6. B: chase-forge (mods): only from gold above a cushion (chaseKeep weeks of income; before Tier X also the next tier if its deed is met)
   { let a = 0, c = 0; for (let i = Math.max(1, week - 8); i < week; i++) { a += st.incW[i]; c++; }
     const inc = a / Math.max(1, c), pc2 = par.p0 * P(topLvl(co)) * par.prGrowth ** (co.tier + 1 - 2);
@@ -611,8 +618,8 @@ const SK = ['recovery', 'hiring', 'merchant', 'merchMat', 'material', 'forge', '
 const pct = (arr, p) => { const s = arr.slice().sort((a, b) => a - b); return s[Math.min(s.length - 1, Math.floor(p * s.length))]; };
 export function runConfig(par, runs, seed0) {
   const acc = []; for (let i = 0; i < runs; i++) acc.push(runOne(par, seed0 + i));
-  const W = par.weeks, m = f => acc.reduce((a, s) => a + f(s), 0) / acc.length;
-  const WK = [10, 20, 30, 40, 50, 60, 70, 80].filter(w => w <= W);
+  const W = par.weeks, PHS = W > 80 ? [0, 1, 2, 3] : [0, 1, 2], m = f => acc.reduce((a, s) => a + f(s), 0) / acc.length;
+  const WK = [10, 20, 30, 40, 50, 60, 70, 80, 100, 120].filter(w => w <= W);
   const trail = (s, w, n = 8) => { let a = 0, c = 0; for (let i = Math.max(1, w - n + 1); i <= w; i++) { a += s.incW[i]; c++; } return a / c; };
   const tiers = {}, bank = {}, roster = {}, inc = {};
   for (const w of WK) {
@@ -649,7 +656,7 @@ export function runConfig(par, runs, seed0) {
             pickH: f('pickH') / Math.max(1e-9, f('offH')), pickU: f('pickU') / Math.max(1e-9, f('offU')), offH: f('offH'), offU: f('offU') },
     res: { made: res('made'), used: res('used') / Math.max(1e-9, res('made')), expired: res('expired') / Math.max(1e-9, res('made')),
            standMade: res('standMade'), standUsed: res('standUsed') / Math.max(1e-9, res('standMade')), standExpired: res('standExpired') / Math.max(1e-9, res('standMade')) },
-    lenSh: [0, 1, 2].map(i => m(s => s.lenTaken[i]) / m(s => s.taken)), starSh: [0, 1, 2, 3, 4].map(i => m(s => s.starTaken[i]) / m(s => s.taken)),
+    lenSh: PHS.map(i => m(s => s.lenTaken[i]) / m(s => s.taken)), starSh: [0, 1, 2, 3, 4].map(i => m(s => s.starTaken[i]) / m(s => s.taken)),
     hires: m(s => s.hires), refused: m(s => s.refused), pulls: m(s => s.pulls), forged: m(s => s.forged), levelUps: m(s => s.levelUps), bldLv: m(s => s.bldLv), matBought: m(s => s.matBought),
     finalTier: m(s => s.finalTier), finalGold: m(s => s.finalGold),
     topLv80: m(s => Math.max(...s.finalRoster.map(x => x.lvl))), meanLv80: m(s => s.finalRoster.reduce((a, x) => a + x.lvl, 0) / s.finalRoster.length),
@@ -657,19 +664,19 @@ export function runConfig(par, runs, seed0) {
     star80: m(s => s.finalRoster.reduce((a, x) => a + x.star, 0) / s.finalRoster.length),
     bld80: Object.fromEntries(Object.keys(acc[0].bld).map(k => [k, m(s => s.bld[k])])),
     blockedInf: m(s => s.blockedInf) / W, blockedTav: m(s => s.blockedTav) / W,
-    phaseShare: [0, 1, 2].map(i => { const t = m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)); return Object.fromEntries(Object.keys(acc[0].sink).map(k => [k, m(s => s.phase[i][k]) / Math.max(1e-9, t)])); }),
-    phaseSpendOfInc: [0, 1, 2].map(i => m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)) / Math.max(1e-9, m(s => s.phaseInc[i]))),
+    phaseShare: PHS.map(i => { const t = m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)); return Object.fromEntries(Object.keys(acc[0].sink).map(k => [k, m(s => s.phase[i][k]) / Math.max(1e-9, t)])); }),
+    phaseSpendOfInc: PHS.map(i => m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)) / Math.max(1e-9, m(s => s.phaseInc[i]))),
     atTier: Array.from({ length: 11 }, (_, T) => m(s => s.atTier[T])), deedHeld: Array.from({ length: 11 }, (_, T) => m(s => s.deedHeld[T])),
     prGold: m(s => s.prGold) / W, prDeed: m(s => s.prDeed) / W, prBoth: m(s => s.prBoth) / W,
     // B: gear
-    gear: GEAR.reduce((a, k) => a + share[k], 0), gearPh: [0, 1, 2].map(i => { const t = m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)); return GEAR.reduce((a, k) => a + m(s => s.phase[i][k]), 0) / Math.max(1e-9, t); }),
+    gear: GEAR.reduce((a, k) => a + share[k], 0), gearPh: PHS.map(i => { const t = m(s => Object.values(s.phase[i]).reduce((a, b) => a + b, 0)); return GEAR.reduce((a, k) => a + m(s => s.phase[i][k]), 0) / Math.max(1e-9, t); }),
     merchAll: share.merchant + share.merchMat,
     lagWk: Object.fromEntries(WK.map(w => [w, m(s => s.lagW[w])])), modWk: Object.fromEntries(WK.map(w => [w, m(s => s.modW[w])])), fitWk: Object.fromEntries(WK.map(w => [w, m(s => s.qW[w])])),
-    forgeBy: [0, 1, 2].map(i => Object.fromEntries(['lag', 'mods', 'need', 'chase'].map(k => [k, m(s => s.forgeBy[i][k])]))),
+    forgeBy: PHS.map(i => Object.fromEntries(['lag', 'mods', 'need', 'chase'].map(k => [k, m(s => s.forgeBy[i][k])]))),
     matSrc: Object.fromEntries(['quest', 'mine', 'shop'].map(k => [k, m(s => s.matSrc[k])])), matRefused: m(s => s.matRefused),
-    hiStarMat: [0, 1, 2].map(i => m(s => s.hiStarMat[i])), jackpot: [0, 1, 2].map(i => m(s => s.jackpot[i])),
-    kitN: [0, 1, 2].map(i => [0, 1, 2, 3, 4].map(n => m(s => s.kitN[i][n]))),
-    honeGot: [0, 1, 2].map(i => m(s => s.honeGot[i])), honeUsed: [0, 1, 2].map(i => m(s => s.honeUsed[i])), honeOk: m(s => s.honeOk), honeFail: m(s => s.honeFail), honeChase: m(s => s.honeWhy.chase),
+    hiStarMat: PHS.map(i => m(s => s.hiStarMat[i])), jackpot: PHS.map(i => m(s => s.jackpot[i])),
+    kitN: PHS.map(i => [0, 1, 2, 3, 4].map(n => m(s => s.kitN[i][n]))),
+    honeGot: PHS.map(i => m(s => s.honeGot[i])), honeUsed: PHS.map(i => m(s => s.honeUsed[i])), honeOk: m(s => s.honeOk), honeFail: m(s => s.honeFail), honeChase: m(s => s.honeWhy.chase),
     honeSold: m(s => s.honeSold), honeHeld80: m(s => s.honeHeld80), noKit: m(s => s.noKit) / W, scrapped: m(s => s.scrapped), forgeCapped: m(s => s.forgeCapped),
   };
 }
@@ -686,7 +693,7 @@ export function report(x) {
   L.push(`bank in weeks of income (mean / median / p90): ` + Object.entries(x.bank).map(([w, b]) => `w${w} ${f1(b.mean)}/${f1(b.med)}/${f1(b.p90)}`).join(' · '));
   L.push(`income/wk (trailing 8): ` + Object.entries(x.inc).map(([w, v]) => `w${w} ${f0(v)}`).join(' · ') + ` · mean gold ${f0(x.incomeWk)} value ${f0(x.valueWk)} sell-back ${f1(x.sellWk)}`);
   L.push(`spend shares %: ` + Object.entries(x.share).map(([k, v]) => `${k} ${pc0(v)}`).join(' / ') + ` · spend/wk ${f0(x.tot)}`);
-  L.push(`spend shares by phase % (${SK.join('/')}; spend ÷ gold income): ` + ['w1-20', 'w21-50', 'w51-80'].map((n, i) => `${n} ${SK.map(k => pc0(x.phaseShare[i][k])).join('/')} (${pc0(x.phaseSpendOfInc[i])})`).join(' · '));
+  L.push(`spend shares by phase % (${SK.join('/')}; spend ÷ gold income): ` + x.phaseShare.map((_, i) => PHN[i]).map((n, i) => `${n} ${SK.map(k => pc0(x.phaseShare[i][k])).join('/')} (${pc0(x.phaseSpendOfInc[i])})`).join(' · '));
   L.push(`weeks at tier (of which deed not yet met): ` + x.atTier.map((v, T) => T ? `${T}: ${f1(v)} (${f1(x.deedHeld[T])})` : '').filter(Boolean).join(' · '));
   L.push(`roster / beds: ` + Object.entries(x.roster).map(([w, r]) => `w${w} ${f1(r[0])}/${f1(r[1])}`).join(' · '));
   L.push(`top-4 mean Lv / top Lv: ` + Object.entries(x.roster).map(([w, r]) => `w${w} ${f1(r[2])}/${f1(r[3])}`).join(' · '));
@@ -696,7 +703,7 @@ export function report(x) {
   L.push(`reserve: made ${f1(x.res.made)}/run used ${pc0(x.res.used)}% expired ${pc0(x.res.expired)}% · standouts (boss/5★) made ${f1(x.res.standMade)} used ${pc0(x.res.standUsed)}% expired ${pc0(x.res.standExpired)}%`);
   L.push(`hires ${f1(x.hires)} (pulls ${f1(x.pulls)}, refused ${f1(x.refused)}) · level-ups ${f1(x.levelUps)} · forged ${f1(x.forged)} (materials ${f1(x.matBought)}) · building levels ${f1(x.bldLv)} [${Object.entries(x.bld80).map(([k, v]) => k + ' ' + f1(v)).join(', ')}]`);
   L.push(`GEAR share ${pc0(x.gear)}% (by phase ${x.gearPh.map(pc0).join('/')}) · merchant all ${pc0(x.merchAll)}% · top-4 kit lag / mods / fit mods by week: ` + Object.keys(x.lagWk).map(w => `w${w} ${f1(x.lagWk[w])}/${f1(x.modWk[w])}/${f1(x.fitWk[w])}`).join(' · '));
-  L.push(`forges by phase (lag-driven/mod-driven · need/chase): ` + x.forgeBy.map((b, i) => `${['w1-20', 'w21-50', 'w51-80'][i]} ${f1(b.lag)}/${f1(b.mods)} · ${f1(b.need)}/${f1(b.chase)}`).join(' | ') + ` · materials from quest/mine/shop ${f1(x.matSrc.quest)}/${f1(x.matSrc.mine)}/${f1(x.matSrc.shop)} (refused ${f1(x.matRefused)}) · scrapped ${f1(x.scrapped)} · forge-capped ${f1(x.forgeCapped)}`);
+  L.push(`forges by phase (lag-driven/mod-driven · need/chase): ` + x.forgeBy.map((b, i) => `${PHN[i]} ${f1(b.lag)}/${f1(b.mods)} · ${f1(b.need)}/${f1(b.chase)}`).join(' | ') + ` · materials from quest/mine/shop ${f1(x.matSrc.quest)}/${f1(x.matSrc.mine)}/${f1(x.matSrc.shop)} (refused ${f1(x.matRefused)}) · scrapped ${f1(x.scrapped)} · forge-capped ${f1(x.forgeCapped)}`);
   L.push(`4★+ materials pulled by phase ${x.hiStarMat.map(f2).join('/')} · jackpots (≥3 mods all fit) ${x.jackpot.map(f2).join('/')} · kits by mod count (0..4) by phase ` + x.kitN.map(r => r.map(f1).join('/')).join(' | '));
   L.push(`hones: got ${x.honeGot.map(f2).join('/')} used ${x.honeUsed.map(f2).join('/')} by phase (chase ${f2(x.honeChase)}) · ok ${f2(x.honeOk)} fail ${f2(x.honeFail)} · overflow ${f2(x.honeSold)} · held @80 ${f2(x.honeHeld80)} · mercs without a kit ${f2(x.noKit)}/wk`);
   L.push(`@80: tier ${f1(x.finalTier)} · top Lv ${f1(x.topLv80)} mean Lv ${f1(x.meanLv80)} · top-4 mods ${f2(x.gear80)} · roster star ${f2(x.star80)} · gold ${f0(x.finalGold)} · core blocked: infirmary ${f2(x.blockedInf)}/wk tavern ${f2(x.blockedTav)}/wk · prestige held by gold ${pc0(x.prGold)}% / deed ${pc0(x.prDeed)}% / both ${pc0(x.prBoth)}% of weeks`);

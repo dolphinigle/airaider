@@ -113,7 +113,25 @@ PENDING (raw/a-screen.txt)
 
 ## Verify: fresh seeds 500001-502000 (n = 2000)
 
-PENDING (raw/a-verify.txt)
+Run: lags none/0/1/2/4, one merc d 4, mods 0/1/2/4. Paired Δ vs d = 0 (or vs 0 mods); grid values in brackets.
+
+| Lv | ★ | no cap | d 1 | d 2 | d 4 | one merc d 4 | 1 mod | 2 mods | 4 mods |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | 3 | +0.1 (+0.3) | 0.0 (−0.3) | −3.8* (−5.3) | = d 2 | −1.4 (−1.2) | +2.2 (+1.3) | +4.3 (+3.9) | +8.1 (+7.1) |
+| 3 | 5 | +0.1 (+0.3) | −0.2 (+0.1) | −5.3* (−7.3) | = d 2 | −0.7 (−1.1) | +7.2 (+5.8) | +11.2 (+10.3) | +19.4 (+17.8) |
+| 6 | 3 | +0.2 (+0.4) | −0.4 (−1.6) | −1.3 (−3.4) | −16.7 (−15.6) | −3.2 (−2.9) | +2.4 (+2.5) | +4.3 (+4.2) | +6.4 (+6.4) |
+| 6 | 5 | +1.4 (+0.3) | −2.5 (−2.0) | −4.7 (−5.3) | −25.0 (−25.8) | −5.3 (−5.9) | +5.9 (+3.5) | +10.2 (+7.5) | +16.2 (+14.3) |
+| 9 | 3 | +0.3 (+0.7) | −1.2 (−0.6) | −3.8 (−2.7) | −15.9 (−14.8) | −1.8 (−3.1) | +2.9 (+2.0) | +6.8 (+4.4) | +9.7 (+8.8) |
+| 9 | 5 | +0.4 (+1.1) | −1.1 (−1.8) | −6.0 (−5.8) | −20.9 (−19.4) | −3.5 (−5.7) | +5.0 (+5.4) | +8.7 (+8.8) | +16.9 (+15.6) |
+
+Base win at d = 0, 0 mods: 88.7 / 65.2 (Lv 3), 90.1 / 71.0 (Lv 6), 84.6 / 64.3 (Lv 9), against the grid's 89.2 / 67.6, 90.2 / 73.0, 84.9 / 65.2. Flips capped at d = 0: 2 / 4 / 12%, the same as the grid.
+
+**The verify holds.** Every Δ agrees with the grid within its ±1-2. Averaged over both seed sets, at 3★:
+- lag d 1 / 2 / 4: −1.0 / −2.8 (Lv 6-9) / −15.8;
+- per mod: +2.0;
+- 5★: about +4.2 per mod and −22.8 at d 4.
+
+The quadratic lag fit is 0.93·d², rounded to 0.9. At d 2 the model runs about 1 point pessimistic; at d 4, 1 point optimistic.
 
 ## Gear win-point model for the economy sim (C2 `mercPts`)
 
