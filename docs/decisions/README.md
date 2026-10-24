@@ -188,4 +188,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0179](D-0179-resistances-are-percentages-ailment-cuts-stacks-debuff-and-s.md) | "Resistances are percentages: Ailment cuts stacks, Debuff and Stun cut token chances, Defense cuts direct hits by damage type" | superseded → D-0180 | designer | 2026-10-24 |
 | [D-0180](D-0180-no-ailment-resistance-a-stack-is-cut-by-the-target-s-defense.md) | "No Ailment resistance: a stack is cut by the target's Defense for its damage type" | superseded → D-0181 | designer | 2026-10-24 |
 | [D-0181](D-0181-dot-resistance-comes-back-added-to-the-damage-type-s-defense.md) | "DoT resistance comes back, added to the damage type's Defense" | accepted | designer | 2026-10-24 |
+| [D-0182](D-0182-tokens-are-spent-by-their-trigger-one-copy-per-attack-made-p.md) | "Tokens are spent by their trigger: one copy per attack made, per attack taken, or per turn start" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
