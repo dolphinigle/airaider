@@ -143,4 +143,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted | designer | 2026-10-24 |
 | [D-0135](D-0135-equipment-kits-locker-forge-hone-and-the-first-mod-effects.md) | "Equipment: kits, locker, forge, hone, and the first mod effects" | superseded → D-0136 | designer | 2026-10-24 |
 | [D-0136](D-0136-equipment-restated-engine-rolled-mods-and-the-closed-v4-mod-.md) | "Equipment restated: engine-rolled mods and the closed v4 mod pool" | accepted | designer | 2026-10-24 |
+| [D-0137](D-0137-hone-raises-the-kit-s-level-odds-set-by-the-kit-s-star.md) | "Hone raises the kit's level; odds set by the kit's star" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

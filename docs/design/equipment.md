@@ -9,11 +9,11 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **Starting kit:** level 1–2, 1★, no mods.
 - **Locker:** 4 per merc, 1 worn and 3 spare. Swapping between quests is free; forging past 4 scraps one for nothing.
 
-## Forge and hone (D-0135, D-0136)
+## Forge and hone (D-0135, D-0136, D-0137)
 
 - **Forge:** material + gold → a new kit for one merc. Material level → kit level; stars → kit star and mod count (1★ 0–1, 2★ 1, 3★ 1–2, 4★ 2–3, 5★ 2–4).
 - **The engine rolls the mods** at random from the pool, weighted by the material's traits, among mods that fit the merc; no mod twice. **The AI only names and flavors the kit.**
-- **Hone:** a rare item; success by the kit's star, ~70% at 1★→2★ down to ~10% at 4★→5★; a fail destroys the kit; no pity. (Open: raises star or level.)
+- **Hone:** a rare item that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity.
 - Prices: set by the E-0013 C2 re-run (gear ≈ 20–30% of spend).
 
 ## The mod pool (D-0136)
