@@ -34,7 +34,7 @@ Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Recruiting:** a recruit ticket's value is 20 gold × 1.3 per half star above 1★; hiring costs 0.25 P(median roster level) on the same star curve.
 - **Materials:** a material ticket is 0.15 P(L) on the star curve; buying the material costs its value.
 - **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out).
-- **Forge:** 0.2 P(gear level) on a 1 : 2.3 : 4 : 8 ladder (stand-in until equipment design).
+- **Forge:** 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (D-0155; design/equipment.md).
 - **Mine:** a ≤ 1★ material ticket every 2 weeks; each level +0.25 tickets a week and +½★.
 - **Barracks:** 6 beds, +2 per level.
 - **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.
