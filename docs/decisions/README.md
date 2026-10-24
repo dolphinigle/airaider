@@ -189,4 +189,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0180](D-0180-no-ailment-resistance-a-stack-is-cut-by-the-target-s-defense.md) | "No Ailment resistance: a stack is cut by the target's Defense for its damage type" | superseded → D-0181 | designer | 2026-10-24 |
 | [D-0181](D-0181-dot-resistance-comes-back-added-to-the-damage-type-s-defense.md) | "DoT resistance comes back, added to the damage type's Defense" | accepted | designer | 2026-10-24 |
 | [D-0182](D-0182-tokens-are-spent-by-their-trigger-one-copy-per-attack-made-p.md) | "Tokens are spent by their trigger: one copy per attack made, per attack taken, or per turn start" | accepted | designer | 2026-10-24 |
+| [D-0183](D-0183-token-rules-spent-on-use-or-at-turn-start-cap-3-copies-add-u.md) | "Token rules: spent on use or at turn start, cap 3, copies add uses, untouched tokens expire after 3 turns" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
