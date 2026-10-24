@@ -9,6 +9,11 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **Starting kit:** level 1–2, 1★, no mods.
 - **Locker:** 4 per merc, 1 worn and 3 spare. Swapping between quests is free; forging past 4 scraps one for nothing.
 
+## The chase (D-0151)
+
+- **Early and mid game:** chase material **level**; mercs outgrow kits and reforge to keep up.
+- **Endgame** (mercs at about Lv 10): material level stops mattering; chase **rare materials** and forge for **a good series of mods** (more mods, mods that fit the build). An open-ended gamble beside the Legendary Prestige tiers.
+
 ## Forge and hone (D-0135, D-0137, D-0138)
 
 - **Forge:** material + gold → a new kit for one merc. Material level → kit level; stars → kit star and mod count, rolled (D-0141): 1★ 60/40 for 0/1 mods; 2★ 90/10 for 1/2; 3★ 50/45/5 for 1/2/3; 4★ 60/40 for 2/3; 5★ 30/60/10 for 2/3/4; half stars between.

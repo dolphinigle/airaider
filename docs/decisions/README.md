@@ -157,4 +157,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0148](D-0148-trait-stars-restated-personality-all-2-stars-1-star-for-draw.md) | "Trait stars restated: personality all 2 stars, 1 star for drawbacks; 25 backgrounds, x1.5 leans" | accepted | designer | 2026-10-24 |
 | [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted | designer | 2026-10-24 |
 | [D-0150](D-0150-stress-at-100-stress-hits-hp-the-merc-runs-on-its-own-and-ma.md) | "Stress at 100: stress hits HP, the merc runs on its own and may freeze, and refuses quests" | accepted | designer | 2026-10-24 |
+| [D-0151](D-0151-endgame-gear-chase-rare-materials-and-mod-luck-not-material-.md) | "Endgame gear chase: rare materials and mod luck, not material level" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
