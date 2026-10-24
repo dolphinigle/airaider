@@ -1,11 +1,11 @@
 ---
 id: D-0142
 title: "Material trait names, and the AI picks a material's traits from a dealt menu"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded         # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0143    # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0013]
 sources: [archive/v3/GENERATION_FLOW.md W13]   # v3 relic traits sturdy, heavy, light
 ---

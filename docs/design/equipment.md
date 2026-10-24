@@ -16,27 +16,27 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 - **Hone:** a rare item that raises a kit's **level** by 1, keeping its star and mods. Success is set by the kit's star: 1★ 70%, 2★ 50%, 3★ 30%, 4★ 15%, 5★ 10% (D-0137). A fail destroys the kit; no pity.
 - Prices: set by the E-0013 C2 re-run (gear ≈ 20–30% of spend).
 
-## The mod pool (D-0138, D-0139, D-0142)
+## The mod pool (D-0138, D-0139, D-0143)
 
 Positive only (negatives live on merc traits, which share this effect pool). No damage-type resistances, no foe-family or place mods. Sizes are working.
 
-**A material has 1–2 traits (concepts).** At the pull, the engine deals ~4 and the AI picks the 1–2 that fit the ticket line and names the material, the merc way (D-0142). Traits raise odds, never guarantee (D-0139): every mod that fits the merc has weight 1; each trait adds +10 split among its fitting mods; one weighted draw per mod, no mod twice. A kit shows its material's traits; mods have no names of their own.
+**A material has 1–2 traits (concepts).** At the pull, the engine deals ~4 and the AI picks the 1–2 that fit the ticket line and names the material, the merc way (D-0143; how many traits is open). Traits raise odds, never guarantee (D-0139): every mod that fits the merc has weight 1; each trait adds +10 split among its fitting mods; one weighted draw per mod, no mod twice. A kit shows its material's traits; mods have no names of their own.
 
 | Trait (concept) | Mods |
 |---|---|
 | **Heavy** (STR) | +1 STR · 10% increased damage |
-| **Light** (DEX) | +1 DEX · +1 speed coin |
+| **Lightweight** (DEX) | +1 DEX · +1 speed coin |
 | **Arcane** (INT) | +1 INT · 10% increased XP |
 | **Ornate** (CHA) | +1 CHA · 10% increased quest gold |
 | **Sturdy** (CON) | +1 CON · 10% increased max HP |
 | **Lucky** (LUK) | +1 LUK · +1% heads chance |
 | **Sharp / Fiery / Shocking / Frozen / Tainted** (Physical / Fire / Lightning / Frost / Chaos) | 15% increased damage of that type (one concept each) |
-| **Solid** (Damage) | 5% increased damage, healing and shields · 15% increased damage with 0-cooldown abilities · with cooldown abilities · with abilities that hit more than one foe · against debuffed foes · against bosses · against shielded or armored foes · 20% increased damage at full HP · up to 30% increased damage, the more HP you have lost · 25% increased damage in round 1 |
+| **Inflexible** (Damage) | 5% increased damage, healing and shields · 15% increased damage with 0-cooldown abilities · with cooldown abilities · with abilities that hit more than one foe · against debuffed foes · against bosses · against shielded or armored foes · 20% increased damage at full HP · up to 30% increased damage, the more HP you have lost · 25% increased damage in round 1 |
 | **Masterwork** (Coin) | 5% crit chance · +5% crit chance below 50% HP · once per fight, re-flip an attack that came up badly (under 20% heads) · +2 to one skill the merc has · +2 max coins (raises the kit's cap) |
 | **Healing** (Healing) | 15% increased healing · 10% increased healing and shields · 15% increased healing on allies with a negative status · 15% increased healing and shields received |
 | **Protective** (Shield) | 15% increased shields · a 10% max HP shield at fight start · 30% of healing past full HP becomes a shield |
 | **Serene** (Stress) | 15% less stress taken |
-| **Soft** (Non-combat) | 20% more stress removed at the Tavern and when resting |
+| **Fluffy** (Non-combat) | 20% more stress removed at the Tavern and when resting |
 | **Flexible** (Tempo) | +3 speed coins in round 1 · +1 speed coin below 50% HP · 8% chance to act twice · 10% chance an ability skips its cooldown · one random buff for 2 turns at fight start (Claude's placement) |
 | **Translucent** (Dodge) | +1 dodge charge at fight start · +1 dodge charge the first time HP falls below 25% (once per fight) |
 | **Hardened** (Defense) | 5% less damage taken |
