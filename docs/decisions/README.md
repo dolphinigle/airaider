@@ -190,5 +190,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0181](D-0181-dot-resistance-comes-back-added-to-the-damage-type-s-defense.md) | "DoT resistance comes back, added to the damage type's Defense" | accepted | designer | 2026-10-24 |
 | [D-0182](D-0182-tokens-are-spent-by-their-trigger-one-copy-per-attack-made-p.md) | "Tokens are spent by their trigger: one copy per attack made, per attack taken, or per turn start" | accepted | designer | 2026-10-24 |
 | [D-0183](D-0183-token-rules-spent-on-use-or-at-turn-start-cap-3-copies-add-u.md) | "Token rules: spent on use or at turn start, cap 3, copies add uses, untouched tokens expire after 3 turns" | accepted | designer | 2026-10-24 |
-| [D-0184](D-0184-token-tiers-and-fixes-plus-versions-for-eight-tokens-dodge-i.md) | "Token tiers and fixes: plus versions for eight tokens, Dodge is a chance, Cursed, Marked payoff-only, Riposte potency, Stealth untargetable" | accepted | designer | 2026-10-24 |
+| [D-0184](D-0184-token-tiers-and-fixes-plus-versions-for-eight-tokens-dodge-i.md) | "Token tiers and fixes: plus versions for eight tokens, Dodge is a chance, Cursed, Marked payoff-only, Riposte potency, Stealth untargetable" | superseded → D-0185 | designer | 2026-10-24 |
+| [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
