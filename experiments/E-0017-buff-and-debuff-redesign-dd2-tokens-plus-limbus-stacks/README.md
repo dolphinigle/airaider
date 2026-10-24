@@ -38,4 +38,6 @@ Token research (2026-10-24, darkestdungeon.wiki.gg/wiki/Tokens; slaythespire.wik
 - **DD2:** each copy is spent by its use (Strength and Weak on the next attack, Block and Vulnerable on the next damaging attack taken, Guard when an attack is redirected, Stun on the next action). Unused copies expire after 3 turns. Caps: Stun, Speed, Daze 1; Strength, Weak, Vulnerable, Blind, Crit 2; Block, Dodge, Guard, Taunt 3. A token and its opposite never coexist. Copies add uses, not strength. After a stun: +50% Stun resistance for 1 turn.
 - **Slay the Spire:** Weak and Vulnerable are durations; each stack is one turn, ticking down each round; stacks add turns, never intensity (Weak −25%, Vulnerable +50%).
 
+Token gap check against DD2 and Slay the Spire: added Stealth (Taunt's opposite, for the Stealth skill) and Ward (StS Artifact) (designer); Crit for Keen open; Frail and Disarmed / Silenced kept as candidates.
+
 ## Verdict

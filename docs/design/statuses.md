@@ -35,20 +35,31 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 **The list grows as needed** (designer): add a token whenever an ability or foe wants one, following the rules above. The skill roster differs: not final either, but it grows only with strong justification.
 
+**Generic** (used across skills and foes):
+
 | token | effect | spent | opposite |
 |---|---|---|---|
 | 💪 Strength | +50% damage | attacks | 🥀 Weak: −50% damage |
 | 🍀 Blessed | better heads chance on its flips | attacks | 🌫 Blinded: worse heads chance |
-| 🗡 Keen | more crit chance | attacks | — |
+| 🗡 Keen | more crit chance (or Crit: the attack crits; open) | attacks | — |
 | 🛡 Block | −75% direct damage | attacked | 🎯 Vulnerable: +50% direct damage |
 | 💨 Dodge | the attack misses | attacked | ⊕ Marked |
 | ↩ Riposte | hits the attacker back | attacked | — |
+| 🔰 Ward | stops the next bad token or stack that would land | when it stops one | — |
 | 💫 Stun | skips the turn | ⏱ | — |
 | ⏩ Haste | acts first | ⏱ | ⏪ Slow: acts last |
 | 🤝 Guarded | the guard takes the attacks meant for it | ⏱ | — |
-| 🎭 Taunt | foes must target it | ⏱ | — |
+| 🎭 Taunt | foes must target it | ⏱ | 🌑 Stealth |
+| 🌑 Stealth | single-target attacks can't pick it (the Stealth skill) | ⏱ | 🎭 Taunt |
 | ⊕ Marked | no dodging; mark payoffs deal more | ⏱ | 💨 Dodge |
-| ✊ Grappled | can't be moved; grapple payoffs deal more or stun | ⏱ | — |
+
+**Specific** (one skill's own token):
+
+| token | skill | effect | spent |
+|---|---|---|---|
+| ✊ Grappled | Unarmed | can't be moved; grapple payoffs deal more or stun | ⏱ |
+
+Candidates (checked against Darkest Dungeon 2 and Slay the Spire, E-0017): Frail (shields gained −50%), Disarmed / Silenced (boss only).
 
 Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed, Sundered → Vulnerable; Weakened → Weak; Staggered → Slow + Vulnerable on yourself.
 
