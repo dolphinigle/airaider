@@ -86,7 +86,7 @@ Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Worki
 | 🩸 Bleed | Physical | potency damage **each time the holder acts**, before the action (D-0189) |
 | ☠ Poison | Chaos | potency damage at turn start |
 | 🔥 Burn | Fire | potency damage at turn start |
-| ⚡ Shocked | Lightning | +potency damage on each hit it takes, count −1 per hit |
+| ⚡ Shocked | Lightning | +potency Lightning damage on each **direct** hit it takes, count −1 per hit; DoT ticks never proc it (D-0190) |
 | ❄ Chilled | Frost | −potency speed coins, count −1 per turn |
 | 💚 Regen | — | heals potency at turn start |
 

@@ -196,4 +196,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0187](D-0187-vulnerability-and-festering-tokens-are-50-with-plus-tiers-at.md) | "Vulnerability and Festering tokens are -50%, with plus tiers at -100%" | accepted | designer | 2026-10-24 |
 | [D-0188](D-0188-bleed-poison-and-burn-are-plain-damage-over-time-with-no-ext.md) | "Bleed, Poison and Burn are plain damage over time with no extra effect" | superseded → D-0189 | designer | 2026-10-24 |
 | [D-0189](D-0189-bleed-ticks-each-time-the-holder-acts.md) | "Bleed ticks each time the holder acts" | accepted | designer | 2026-10-24 |
+| [D-0190](D-0190-shocked-procs-only-on-direct-damage.md) | "Shocked procs only on direct damage" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
