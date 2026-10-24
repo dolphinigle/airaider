@@ -8,7 +8,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1.
 - **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth. No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
-- Statuses proc at the start of the affected unit's turn (D-0170). All clear at fight end.
+- Statuses proc at the start of the affected unit's turn, except Bleed, which ticks each time the holder acts (D-0170 → D-0189). All clear at fight end.
 
 ## Landing (D-0178)
 
@@ -77,13 +77,13 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
 
-## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188)
+## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0189)
 
 Damage per tick: potency = ceil(25% of the ability's actual hit), count 3. Working: a new application adds its potency and raises the count to at least its own.
 
 | stack | type | each trigger |
 |---|---|---|
-| 🩸 Bleed | Physical | potency damage at turn start |
+| 🩸 Bleed | Physical | potency damage **each time the holder acts**, before the action (D-0189) |
 | ☠ Poison | Chaos | potency damage at turn start |
 | 🔥 Burn | Fire | potency damage at turn start |
 | ⚡ Shocked | Lightning | +potency damage on each hit it takes, count −1 per hit |

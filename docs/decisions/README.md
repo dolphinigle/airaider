@@ -176,7 +176,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0167](D-0167-one-starter-is-a-guaranteed-4-star-standing-in-for-the-playe.md) | "One starter is a guaranteed 4★, standing in for the player avatar" | accepted | designer | 2026-10-24 |
 | [D-0168](D-0168-body-traits-are-rare-most-mercs-have-none-two-is-very-rare.md) | "Body traits are rare: most mercs have none, two is very rare" | accepted | designer | 2026-10-24 |
 | [D-0169](D-0169-damage-and-healing-are-whole-numbers-rounded-up.md) | "Damage and healing are whole numbers, rounded up" | accepted | designer | 2026-10-24 |
-| [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | accepted | designer | 2026-10-24 |
+| [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | superseded → D-0189 | designer | 2026-10-24 |
 | [D-0171](D-0171-corpses-a-fallen-foe-leaves-a-corpse-with-50-hp-that-holds-i.md) | "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank" | superseded → D-0174 | designer | 2026-10-24 |
 | [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | superseded → D-0173 | designer | 2026-10-24 |
 | [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted | designer | 2026-10-24 |
@@ -194,5 +194,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0185](D-0185-blessed-and-cursed-shift-heads-by-15-points-new-tokens-eleme.md) | "Blessed and Cursed shift heads by 15 points; new tokens: elemental vulnerability, DoT vulnerability, a Death's Door injury ward" | superseded → D-0187 | designer | 2026-10-24 |
 | [D-0186](D-0186-a-third-kind-of-status-states-riposte-marked-taunt-and-guard.md) | "A third kind of status, states: Riposte, Marked, Taunt and Guarded last turns, with no copies or cap" | accepted | designer | 2026-10-24 |
 | [D-0187](D-0187-vulnerability-and-festering-tokens-are-50-with-plus-tiers-at.md) | "Vulnerability and Festering tokens are -50%, with plus tiers at -100%" | accepted | designer | 2026-10-24 |
-| [D-0188](D-0188-bleed-poison-and-burn-are-plain-damage-over-time-with-no-ext.md) | "Bleed, Poison and Burn are plain damage over time with no extra effect" | accepted | designer | 2026-10-24 |
+| [D-0188](D-0188-bleed-poison-and-burn-are-plain-damage-over-time-with-no-ext.md) | "Bleed, Poison and Burn are plain damage over time with no extra effect" | superseded → D-0189 | designer | 2026-10-24 |
+| [D-0189](D-0189-bleed-ticks-each-time-the-holder-acts.md) | "Bleed ticks each time the holder acts" | accepted | designer | 2026-10-24 |
 <!-- index:end -->
