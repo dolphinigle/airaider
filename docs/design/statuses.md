@@ -88,7 +88,7 @@ Each one triggers every time the holder acts (D-0191), except Shocked. **Regen h
 | 🩸 Bleed | Physical | potency damage |
 | ☠ Poison | Chaos | potency damage |
 | 🔥 Burn | Fire | potency damage |
-| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then Shocked ends; no count; new applications add potency (D-0190 → D-0193) |
+| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then Shocked ends; no count; new applications add potency; the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0193) |
 | ❄ Chilled | Frost | −potency speed coins while it lasts |
 | 💚 Regen | — | heals potency |
 
