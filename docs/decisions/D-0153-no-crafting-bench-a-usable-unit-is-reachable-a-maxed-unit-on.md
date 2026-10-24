@@ -1,11 +1,11 @@
 ---
 id: D-0153
 title: "No crafting bench: a usable unit is reachable, a maxed unit only by luck"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0154
 evidence: []
 sources: []
 ---

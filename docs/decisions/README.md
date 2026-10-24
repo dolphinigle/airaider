@@ -159,5 +159,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0150](D-0150-stress-at-100-stress-hits-hp-the-merc-runs-on-its-own-and-ma.md) | "Stress at 100: stress hits HP, the merc runs on its own and may freeze, and refuses quests" | accepted | designer | 2026-10-24 |
 | [D-0151](D-0151-endgame-gear-chase-rare-materials-and-mod-luck-not-material-.md) | "Endgame gear chase: rare materials and mod luck, not material level" | accepted | designer | 2026-10-24 |
 | [D-0152](D-0152-currencies-rare-quest-drops-tiered-star-ups-gold-hungry-hone.md) | "Currencies: rare quest drops; tiered star-ups, gold-hungry hones, very rare rerolls with a spill drawback" | accepted | designer | 2026-10-24 |
-| [D-0153](D-0153-no-crafting-bench-a-usable-unit-is-reachable-a-maxed-unit-on.md) | "No crafting bench: a usable unit is reachable, a maxed unit only by luck" | accepted | designer | 2026-10-24 |
+| [D-0153](D-0153-no-crafting-bench-a-usable-unit-is-reachable-a-maxed-unit-on.md) | "No crafting bench: a usable unit is reachable, a maxed unit only by luck" | superseded → D-0154 | designer | 2026-10-24 |
+| [D-0154](D-0154-no-crafting-bench-restated-no-drawback-free-narrow-reroll-re.md) | "No crafting bench restated: no drawback-free narrow reroll; rerolls are endgame drops" | accepted | designer | 2026-10-24 |
 <!-- index:end -->

@@ -13,7 +13,7 @@ Kits: one bound equipment set per merc, forged from materials, with a level that
 
 - **Early and mid game:** chase material **level**; mercs outgrow kits and reforge to keep up.
 - **Endgame** (mercs at about Lv 10): material level stops mattering; chase **rare materials** and forge for **a good series of mods** (more mods, mods that fit the build). An open-ended gamble beside the Legendary Prestige tiers.
-- **No crafting bench (D-0153):** gold and common currencies reach a usable kit; a maxed kit comes only from luck. Nothing picks or adds a mod.
+- **No crafting bench (D-0154):** gold and common currencies reach a usable kit; a maxed kit comes only from luck. Nothing picks or adds a mod; rerolls are broad, carry a spill, and drop at endgame.
 
 ## Forge and hone (D-0135, D-0137, D-0138)
 
