@@ -50,7 +50,7 @@ function merc(r, { gender, role, star }) {
   star ??= [1, 1.5, 2][pick(r, [30, 22, 18])];
   let battle;
   if (role === 'melee') battle = [choose(r, MELEE), choose(r, SUPPORT)];
-  else { const h = choose(r, HEALERS); battle = h === 'Holy' ? ['Holy', choose(r, SUPPORT.filter(x => x !== 'Doctor').concat(['Doctor']))] : [choose(r, [...WEAPON, ...MAGIC.filter(m => m !== 'Holy')]), 'Doctor']; }
+  else { const h = choose(r, HEALERS); battle = h === 'Holy' ? ['Holy', 'Doctor'] : [choose(r, [...WEAPON, ...MAGIC.filter(m => m !== 'Holy')]), 'Doctor']; }
   const checks = [...CHECKS].sort(() => r() - 0.5).slice(0, 2);
   const bw = TRAIT_W(star), bst = [2, 3, 4][pick(r, [bw[1], bw[2], bw[3]])];
   return { race, people: race === 'human' ? choose(r, PEOPLES) : null, gender, star, background: `${choose(r, BACKGROUNDS[bst])} ${bst}★`, ...s,
