@@ -1,0 +1,449 @@
+// Merc abilities: all 267 bases of the 31 battle skills (E-0007 baseline.mjs, D-0200), converted to the types.ts schema.
+// Structure after E-0012 sim/abilities.mjs (column parsers + a hand-written FX table); every status goes through E-0017
+// migration.md with its flag fixes as defaults (D-0204). Numbers are the E-0007 card numbers (no E-0012 reach/front tuning).
+// Card rules applied here, once, so the engine must not apply them again:
+//  - ally heals: heal × P.allyHealMult and no cooldown (D-0121 → D-0173; E-0012 healMeter 'size'), merc side only (BASE_ABILITIES = without it);
+//  - Taunt N turns comes with N Block (E-0012 card rule `taunt`, restated by migration.md);
+//  - "strong" stacks ×1.6, "light" ×0.6 (D-0204 F5); F5's low-power cards at their stated share.
+// Support riders (D-0121 → D-0173) depend on the merc's own attack, so mercgen.ts sets them per merc.
+
+import type { Ability, AbilityCost, Condition, DamageType, Effect, EffectTo, HitMod, Rank, Stat, StackKind, StateKind, StatusKey, Targeting, TokenKind } from '../types';
+import { P } from '../params';
+import { BASELINE } from './baseline';
+
+// ============================================================ skills (mercs.md battle skill table)
+
+export type SkillKind = 'weapon' | 'magic' | 'flex';
+export interface SkillDef {
+  name: string;
+  attrs: Stat[];                    // coins = ceil(avg) + skill level (D-0074, D-0163)
+  kind: SkillKind;                  // weapon: at most one per merc (D-0090); one starting skill is weapon or magic (D-0114)
+  type: DamageType | 'bloodline';   // the skill's damage type: Holy is Physical, Dark Chaos, Ancient Blood the merc's bloodline
+  blood?: string[];                 // exclusive: races it is offered to (D-0200)
+  checkable?: boolean;              // one of the 13 checkable battle skills (D-0100)
+}
+
+const sk = (name: string, attrs: Stat[], kind: SkillKind, type: DamageType | 'bloodline' = 'Physical', o: Partial<SkillDef> = {}): SkillDef => ({ name, attrs, kind, type, ...o });
+export const SKILLS: Record<string, SkillDef> = Object.fromEntries([
+  sk('Two-handed', ['STR'], 'weapon'),
+  sk('Polearm', ['STR'], 'weapon'),
+  sk('Weapon and Shield', ['STR', 'CON'], 'weapon'),
+  sk('Dual Wield', ['DEX', 'STR'], 'weapon'),
+  sk('Single Weapon', ['STR', 'DEX'], 'weapon'),
+  sk('Unarmed', ['STR', 'DEX'], 'weapon'),
+  sk('Shooting', ['DEX'], 'weapon'),
+  sk('Throwing', ['STR', 'DEX'], 'weapon'),
+  sk('Fire', ['STR', 'INT'], 'magic', 'Fire', { checkable: true }),
+  sk('Frost', ['DEX', 'INT'], 'magic', 'Frost', { checkable: true }),
+  sk('Lightning', ['INT'], 'magic', 'Lightning', { checkable: true }),
+  sk('Holy', ['CHA'], 'magic', 'Physical', { checkable: true }),
+  sk('Dark', ['CHA', 'CON'], 'magic', 'Chaos', { checkable: true }),
+  sk('Defender', ['CON'], 'flex'),
+  sk('Berserk', ['STR'], 'flex'),
+  sk('Executioner', ['STR'], 'flex'),
+  sk('Survivor', ['CON'], 'flex'),
+  sk('Precision', ['DEX'], 'flex'),
+  sk('Warfare', ['STR', 'INT'], 'flex', 'Physical', { checkable: true }),
+  sk('Leadership', ['CHA'], 'flex', 'Physical', { checkable: true }),
+  sk('Performance', ['DEX', 'CHA'], 'flex', 'Physical', { checkable: true }),
+  sk('Animal Companion', ['CHA'], 'flex', 'Physical', { checkable: true }),
+  sk('Dirty Fighting', ['STR', 'DEX'], 'flex'),
+  sk('Retaliation', ['DEX', 'CON'], 'flex'),
+  sk('Stealth', ['DEX'], 'flex', 'Physical', { checkable: true }),
+  sk('Doctor', ['INT'], 'flex', 'Physical', { checkable: true }),
+  sk('Alchemy', ['INT'], 'flex', 'Physical', { checkable: true }),
+  sk('Concentration', ['INT'], 'flex'),
+  sk('Carousing', ['CHA', 'CON'], 'flex', 'Physical', { checkable: true }),
+  sk('Beast Blood', ['DEX', 'STR'], 'flex', 'Physical', { blood: ['wolfkin', 'catfolk'] }),
+  sk('Ancient Blood', ['INT', 'CON'], 'flex', 'bloodline', { blood: ['dragonkin'] }),
+].map(s => [s.name, s]));
+
+/** Check skills (mercs.md, 11): no abilities, flipped in check nodes. */
+export const CHECK_SKILLS: Record<string, Stat[]> = {
+  Athletics: ['STR'], Survival: ['DEX', 'CON'], Perception: ['DEX'], Thievery: ['DEX'], Streetwise: ['CHA', 'INT'], Persuasion: ['CHA'],
+  Intimidation: ['STR', 'CHA'], Lore: ['INT'], Smithing: ['INT', 'CON'], Engineering: ['INT'], Cooking: ['CON'],
+};
+
+// ============================================================ effect helpers
+
+type TokenFx = Extract<Effect, { k: 'token' }>;
+type StateFx = Extract<Effect, { k: 'state' }>;
+type StackFx = Extract<Effect, { k: 'stack' }>;
+const tok = (token: TokenKind, copies?: number, o: Partial<TokenFx> = {}): Effect => ({ k: 'token', token, copies: copies ?? P.defaultCopies[token], ...o });
+const selfTok = (token: TokenKind, copies?: number, o: Partial<TokenFx> = {}): Effect => tok(token, copies, { to: 'self', ...o });
+const st = (state: StateKind, turns?: number, o: Partial<StateFx> = {}): Effect => ({ k: 'state', state, turns: turns ?? P.defaultTurns[state], ...o });
+const stack = (s: StackKind, o: Partial<StackFx> = {}): Effect => ({ k: 'stack', stack: s, ...o });
+const regen = (share?: number, o: Partial<StackFx> = {}): Effect => stack('regen', { of: 'heal100', ...(share ? { share } : {}), ...o });
+const shieldFx = (power: number, to?: EffectTo): Effect => ({ k: 'shield', power, ...(to ? { to } : {}) });
+const healFx = (power: number, to?: EffectTo, o: Partial<Extract<Effect, { k: 'heal' }>> = {}): Effect => ({ k: 'heal', power, ...(to ? { to } : {}), ...o });
+const step = (dir: 1 | -1 | 'either' | 'any', o: { first?: boolean } = {}): Effect => ({ k: 'step', dir, n: 1, ...o });
+const push = (n: number): Effect => ({ k: 'push', n });
+const pull = (n: number): Effect => ({ k: 'pull', n });
+const stress = (n: number, to?: EffectTo): Effect => ({ k: 'stress', n, ...(to ? { to } : {}) });
+const has = (status: StatusKey): Condition => ({ k: 'targetHas', status });
+
+// ============================================================ column parsers (E-0012 abilities.mjs)
+
+const R4: Rank[] = [1, 2, 3, 4];
+function ranks(s: string): Rank[] {
+  const m = s.match(/^(\d)(?:–(\d))?$/);
+  if (!m) throw new Error('ranks ' + s);
+  const a = +m[1]!, b = +(m[2] ?? m[1]!), out: Rank[] = [];
+  for (let i = a; i <= b; i++) out.push(i as Rank);
+  return out;
+}
+
+function target(s: string): Targeting | null {
+  let m: RegExpMatchArray | null;
+  if (s === 'self') return { side: 'self' };
+  if (s === 'any foe') return { side: 'foe' };
+  if (s === 'all foes') return { side: 'foe', area: 'all' };
+  if (s === 'any ally') return { side: 'ally' };
+  if (s === 'another ally') return { side: 'ally', other: true };
+  if (s === 'all allies') return { side: 'ally', area: 'all' };
+  if (s === 'all other allies') return { side: 'ally', area: 'all', other: true };
+  if (s === 'ally next to you') return { side: 'ally', adjacent: true };
+  if (s === 'self and the ally behind you') return { side: 'ally', withBehind: true };
+  if (s === 'two foes next to each other') return { side: 'foe', area: 'pair' };
+  if (s === 'two allies next to each other') return { side: 'ally', area: 'pair' };
+  if (s === 'a foe, and the foes next to it') return { side: 'foe', area: 'arc' };
+  if (s === 'a foe, then the next 2 in a line') return { side: 'foe', area: 'chain' };
+  if (s === 'the last foe that hit you, at any rank') return { side: 'foe', pick: 'lastAttacker' };
+  if ((m = s.match(/^the foe with the lowest HP in foe (\S+)$/))) return { side: 'foe', ranks: ranks(m[1]!), pick: 'lowestHp' };
+  if ((m = s.match(/^ally at rank (\S+)$/))) return { side: 'ally', ranks: ranks(m[1]!) };
+  if ((m = s.match(/^foe (\d) and (\d)$/))) return { side: 'foe', ranks: [+m[1]!, +m[2]!] as Rank[], area: 'all' };
+  if ((m = s.match(/^foe (\d), (\d) and (\d)$/))) return { side: 'foe', ranks: [+m[1]!, +m[2]!, +m[3]!] as Rank[], area: 'all' };
+  if ((m = s.match(/^foe (\d(?:–\d)?)$/))) return { side: 'foe', ranks: ranks(m[1]!) };
+  return null;
+}
+
+interface Draft extends Ability { _amountTo: EffectTo }
+const r3 = (x: number) => Math.round(x * 1000) / 1000;
+
+/** The power column → hit / heal / shield / HP cost. Returns false if it needs an FX entry. */
+function amount(s: string, d: Draft, type: DamageType | 'bloodline'): boolean {
+  let m: RegExpMatchArray | null;
+  if (!s) return true;
+  if ((m = s.match(/^(\d+)%(?: each)?$/))) { d.hit = { power: +m[1]! / 100, type }; return true; }
+  if ((m = s.match(/^(\d+)% (shield|heal)(?: each)?$/))) {
+    d.effects.push(m[2] === 'shield' ? shieldFx(+m[1]! / 100, d._amountTo) : healFx(+m[1]! / 100, d._amountTo));
+    return true;
+  }
+  if ((m = s.match(/^(\d+)% (Chaos|Fire|Frost|Lightning)$/))) { d.hit = { power: +m[1]! / 100, type: m[2] as DamageType }; return true; }
+  if ((m = s.match(/^(\d+)%(?: each)?, the bloodline's element$/))) { d.hit = { power: +m[1]! / 100, type: 'bloodline' }; return true; }
+  if ((m = s.match(/^(\d+)% \/ (\d+)% each$/))) { d.hit = { power: +m[1]! / 100, type, splash: r3(+m[2]! / +m[1]!) }; return true; }                              // arc
+  if ((m = s.match(/^(\d+)% \/ (\d+)% \/ (\d+)%$/))) { d.hit = { power: +m[1]! / 100, type, chain: [1, r3(+m[2]! / +m[1]!), r3(+m[3]! / +m[1]!)] }; return true; } // chain
+  if ((m = s.match(/^you take (\d+)% of your HP$/))) { d.cost = { ...d.cost, hpShare: +m[1]! / 100 }; return true; }
+  return false;
+}
+
+function cost(s: string): AbilityCost | undefined {
+  const o: AbilityCost = {};
+  for (const part of s.split(', ')) {
+    let m: RegExpMatchArray | null;
+    if (part === '0 cd') continue;
+    if ((m = part.match(/^cd (\d)$/))) o.cd = +m[1]!;
+    else if ((m = part.match(/^(\d) uses? per quest$/))) o.usesQuest = +m[1]!;
+    else if ((m = part.match(/^(\d) uses? per battle$/))) o.usesFight = +m[1]!;
+    else if ((m = part.match(/^(minimal|low|mid|high) stress$/))) o.stress = P.darkStress[m[1] as keyof typeof P.darkStress]; // D-0072
+    else throw new Error('cost ' + s);
+  }
+  return Object.keys(o).length ? o : undefined;
+}
+
+// ---------- plain statuses: old name → new vocabulary (migration.md rules 1-3, D-0204 F2/F5/F6/F8/F11/F12)
+type Strength = 'strong' | 'light' | undefined;
+const GOOD = new Set(['Haste', 'Emboldened', 'Braced', 'Keen', 'Blessed', 'Taunting', 'Riposte', 'Hidden', 'Raging', 'Regen']);
+const PLAIN: Record<string, (s: Strength, n?: number) => Effect> = {
+  Bleed: s => stack('bleed', stackShare(s)),
+  Poison: s => stack('poison', stackShare(s)),
+  Burn: s => stack('burn', stackShare(s)),
+  Chilled: s => stack('chilled', stackShare(s)),
+  Shocked: s => stack('shocked', s ? { share: P.shockedShare * (s === 'strong' ? P.strongStack : P.lightStack) } : {}),
+  Regen: s => regen(s === 'strong' ? 0.25 : undefined),                 // migration rule 2: strong Regen ⌈25%⌉
+  Stun: () => tok('stun', 1),
+  Weakened: (s, n) => tok('weak', n, plusIf(s)),
+  Exposed: (s, n) => tok('vulnerable', n, plusIf(s)),
+  Sundered: (s, n) => tok('physicalVuln', n, plusIf(s)),                // F6: armor break = Physical Vulnerability
+  Slowed: (s, n) => tok('slow', n),
+  Blinded: (s, n) => tok('cursed', n, plusIf(s)),
+  Haste: (s, n) => tok('haste', n),
+  Emboldened: (s, n) => tok('strength', n, plusIf(s)),
+  Raging: (s, n) => tok('strength', n ?? 1, { plus: true }),            // F8: Raging → Strength+
+  Braced: (s, n) => tok('block', n, plusIf(s)),
+  Keen: (s, n) => tok('keen', n),
+  Blessed: (s, n) => tok('blessed', n),
+  Grappled: (s, n) => tok('grappled', n),
+  Mark: (s, n) => st('marked', n ?? (s === 'strong' ? P.defaultTurns.marked + 1 : undefined)), // F11: states have no tier, strong = +1 turn
+  Taunting: (s, n) => st('taunt', n),
+  Guarded: (s, n) => st('guarded', n),
+  Riposte: (s, n) => { const t = n ?? P.defaultTurns.riposte; return st('riposte', t, { potency: t >= 2 ? P.riposte2 : P.riposte1 }); }, // F12
+  Hidden: () => st('stealth'),                                           // F15
+};
+function stackShare(s: Strength): Partial<StackFx> { return s ? { share: r3(P.dotShare * (s === 'strong' ? P.strongStack : P.lightStack)) } : {}; }
+function plusIf(s: Strength): Partial<TokenFx> { return s === 'strong' ? { plus: true } : {}; }
+const STATUS_RE = new RegExp(`^(light |strong )?(${Object.keys(PLAIN).join('|')})(?:,? (\\d) (?:rounds?|charges?|flips?|attacks?))?$`);
+
+/** "Burn" · "strong Poison" · "Taunting 2 rounds" · "Riposte, 2 charges" · "Weakened, Exposed and Slowed". null = not plain. */
+function plainStatuses(effect: string, onFoeCard: boolean): Effect[] | null {
+  const out: Effect[] = [];
+  for (const p of effect.split(/; | and |, (?!\d)/)) {
+    const m = p.match(STATUS_RE);
+    if (!m) return null;
+    const name = m[2]!, s = m[1]?.trim() as Strength, n = m[3] ? +m[3] : undefined;
+    const isStack = ['Bleed', 'Poison', 'Burn', 'Chilled', 'Shocked', 'Regen'].includes(name);
+    const fx = PLAIN[name]!(s, isStack ? undefined : n);
+    out.push(onFoeCard && GOOD.has(name) ? { ...fx, to: 'self' } as Effect : fx); // a buff on an attack is yours (Taunting Strike)
+  }
+  return out;
+}
+
+// ============================================================ hand-written effects (E-0012 FX, in migration.md's new vocabulary)
+// Key 'Skill|Name'. Each mutates the draft after the columns are parsed; it may replace the effects the parser made.
+
+type FxFn = (d: Draft) => void;
+const add = (...fx: Effect[]): FxFn => d => { d.effects.push(...fx); };
+const set = (...fx: Effect[]): FxFn => d => { d.effects = fx; };
+const hitMod = (...mods: HitMod[]): FxFn => d => { d.hit = { ...d.hit!, mods: [...(d.hit!.mods ?? []), ...mods] }; };
+const both = (...fns: FxFn[]): FxFn => d => { for (const f of fns) f(d); };
+const flavor: FxFn = () => {};                      // the effect column is only flavor text ("weak but usable anywhere")
+const markedPayoff = hitMod({ k: 'moreVs', cond: has('marked'), more: 0.5 }); // D-0204 F11 (working size: 50% more)
+
+const FX: Record<string, FxFn> = {
+  // Two-handed
+  'Two-handed|Knockback Strike': add(push(1)),
+  'Two-handed|Three-Foe Cleave': add(selfTok('slow', 1), selfTok('vulnerable', 1)),          // F7 Staggered → Slow + Vulnerable
+  'Two-handed|Reckless Strike': add(selfTok('vulnerable', 1)),                                 // F7
+  'Two-handed|Swing Through on Kill': add({ k: 'onKill', then: [], carry: true }),
+  // Polearm
+  'Polearm|Advancing Lunge': add(step(1)),
+  'Polearm|Retreating Jab': add(step(-1)),
+  'Polearm|Pulling Strike': add(pull(1)),
+  'Polearm|Pushing Strike': add(push(1)),
+  'Polearm|Advancing Back-Rank Thrust': add(step(1)),
+  'Polearm|Advancing Hook Lunge': add(step(1), pull(1)),
+  // Weapon and Shield
+  'Weapon and Shield|Taunt and Shield': set(st('taunt', 2), shieldFx(0.4)),
+  'Weapon and Shield|Knockback Shield Bash': add(push(1)),
+  // Dual Wield
+  'Dual Wield|Twin Strike': d => { d.hit = { ...d.hit!, power: 0.5, hits: 2 }; },
+  'Dual Wield|Heavy Slash and Fall Back': add(step(-1)),
+  'Dual Wield|Heavy Slash and Step In': add(step(1)),
+  'Dual Wield|Deep Bleeding Cut': set(stack('bleed', { share: 0.8 })),                          // F5: = 40% of a standard hit
+  'Dual Wield|Strike the Bleeding': hitMod({ k: 'moreVs', cond: has('bleed'), more: 0.5 }),
+  'Dual Wield|Spinning Slash and Step': add(step('either')),
+  'Dual Wield|Burst Bleed': add({ k: 'burst', stack: 'bleed' }),
+  // Single Weapon
+  'Single Weapon|Rank-Adapting Strike': d => {
+    d.byRank = { 1: { effects: [shieldFx(0.4, 'self')] }, 2: { hit: { ...d.hit!, power: 1.0 } }, 3: { effects: [step(1)] } };
+  },
+  'Single Weapon|Advancing Lunge': add(step(1)),
+  'Single Weapon|Strike and Shield': add(shieldFx(0.5, 'self')),
+  'Single Weapon|Strike and Fall Back': add(step(-1)),
+  // Unarmed
+  'Unarmed|Knockback Kick': add(push(1)),
+  'Unarmed|Far Knockback Throw': add(push(2)),
+  'Unarmed|Strike the Grappled': hitMod({ k: 'moreVs', cond: has('grappled'), more: 0.8 }),
+  'Unarmed|Grapple Slam': set({ k: 'if', cond: has('grappled'), then: [tok('stun', 1), { k: 'end', what: ['grappled'] }] }),
+  // Shooting
+  'Shooting|Close Shot': flavor,
+  'Shooting|Ricochet Shot': d => { d.target = { side: 'foe', ranks: [3, 4], area: 'bounce' }; d.hit = { ...d.hit!, splash: r3(0.6 / 0.9) }; },
+  // Throwing
+  'Throwing|Throw and Fall Back': add(step(-1)),
+  'Throwing|Throw and Step In': add(step(1)),
+  'Throwing|Deep Throw and Step': add(step('either')),
+  'Throwing|Leap and Throw': add(step('any', { first: true })),
+  // Fire
+  'Fire|Strong Burn': set(stack('burn', { share: 1.0 })),                                       // F5
+  'Fire|Cauterize Wounds': set({ k: 'hurt', type: 'Fire', power: 0.2 }, { k: 'cleanse', what: ['bleed', 'poison', 'burn'] }),
+  'Fire|Detonate Burn': add({ k: 'burst', stack: 'burn' }),
+  // Frost
+  'Frost|Strong Chill': set(stack('chilled', { share: 0.8 })),                                  // F5
+  'Frost|Frost Strike and Shield': add(shieldFx(0.4, 'self')),
+  'Frost|Chilling Ice Shield': add(st('frostguard', 3, { potency: P.dotShare })),               // F19: potency = Chilled share, flipped at cast
+  'Frost|Chill Into Shield': set({ k: 'cashIn', what: 'chilled', per: 'instance', shield: 0.2, gainTo: 'self' }),
+  // Lightning
+  'Lightning|Arcing Bolt': set(stack('shocked', { to: 'main' })),
+  'Lightning|Spread Shock': add({ k: 'spread', stack: 'shocked' }),
+  // Holy
+  'Holy|Smite': flavor,
+  'Holy|Shield Strike': add(shieldFx(0.4, 'self')),                                             // E-0012: baseline gives no size
+  'Holy|Bless Ally': set(tok('blessed', 1)),                                                    // F44
+  'Holy|Cleanse Ally': set({ k: 'cleanse', what: 'all' }),
+  'Holy|Cleanse All Allies': set({ k: 'cleanse', what: 'one' }),                                // F14
+  'Holy|Bless All Allies': set(tok('blessed', 1)),
+  'Holy|Cash In Blessings': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.25, gainTo: 'target' }),
+  // Dark
+  'Dark|Shadow Bolt': markedPayoff,                                                             // F11: Dark's Marked payoff
+  'Dark|Consume Curses': hitMod({ k: 'morePerBad', more: 0.4, consume: true }),                 // F14
+  // Defender
+  'Defender|Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2)]; },
+  'Defender|Shield and Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [shieldFx(0.4), st('guarded', 2)]; },
+  'Defender|Hardening Guard': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2, { guardShield: 0.2 })]; },
+  // Berserk
+  'Berserk|Battle Trance': set(tok('strength', 1, { plus: true }), tok('vulnerable', 1)),       // F7, F8
+  'Berserk|Reckless Strike': add(selfTok('vulnerable', 1)),
+  'Berserk|Blood Rage and Haste': set(tok('strength', 2, { plus: true }), tok('haste', 2)),     // F8
+  'Berserk|Bloodthirst': set(st('leech', 3)),                                                   // F17
+  'Berserk|Catch Breath': add({ k: 'end', what: ['strength'], to: 'self' }),
+  'Berserk|Feeding Strike': add({ k: 'onKill', then: [healFx(0.4, 'self')] }),
+  'Berserk|Wounded Fury': set(tok('strength', 1, { plus: true, copiesPerThirdHpLost: true })),  // F8, F9
+  'Berserk|Bloody Three-Foe Whirl': d => { d.cost = { ...d.cost, hpShare: 0.2 }; d.effects = []; },
+  // Executioner
+  'Executioner|Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
+  'Executioner|Reaching Execution': hitMod({ k: 'execute', upTo: 1.5 }),
+  'Executioner|Emboldening Kill': add({ k: 'onKill', then: [selfTok('strength', 1)] }),
+  'Executioner|Hastening Kill': add({ k: 'onKill', then: [selfTok('haste', 2)] }),
+  'Executioner|Steep Finishing Blow': hitMod({ k: 'execute', upTo: 3.0 }),
+  'Executioner|Two-Foe Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
+  'Executioner|Execute Outright': add({ k: 'executeBelow', share: 0.2 }),
+  // Survivor
+  'Survivor|Cleanse Self': set({ k: 'cleanse', what: 'all' }),
+  'Survivor|Steel Yourself': add(stress(-P.stressLittle, 'self')),
+  'Survivor|Desperate Heal': set(healFx(0.4, 'self', { desperate: 2.0 })),                      // up to 120%
+  'Survivor|Shrug Off and Heal': set({ k: 'cashIn', what: 'bad', per: 'kind', heal: 0.3, gainTo: 'self', to: 'self' }), // F14
+  // Precision
+  'Precision|Sharpen': set(tok('keen', 1)),
+  'Precision|Clear Sight': set({ k: 'cleanse', what: ['cursed'] }, tok('blessed', 1)),
+  'Precision|Certain Crit': set(tok('keen', 1, { plus: true })),
+  // Warfare
+  'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either', onForward: [tok('strength', 1)], onBack: [tok('block', 2)] }]; },
+  'Warfare|Swap Allies': set({ k: 'swapPair' }, tok('haste', 2)),
+  'Warfare|Order Armor Break': set({ k: 'if', cond: has('marked'), then: [tok('physicalVuln', 2, { plus: true })], else: [tok('physicalVuln', 2)] }), // F6, F11
+  'Warfare|Order Fall Back': add({ k: 'allyStep', dir: -1 }),
+  'Warfare|Order Flank': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 1), tok('haste', 2)]; },
+  // Leadership
+  'Leadership|Embolden All Allies': set(tok('strength', 1)),
+  'Leadership|Calm Ally': set(stress(-P.stressLittle)),
+  'Leadership|Order Ally to Act Again': set({ k: 'extraTurn' }),
+  'Leadership|Embolden and Calm All Allies': set(tok('strength', 1), stress(-P.stressLittle, 'otherAllies')),
+  // Performance
+  'Performance|Calming Song': set(stress(-P.stressLittle)),
+  'Performance|Encore': set({ k: 'cooldowns', delta: -1, to: 'target' }),
+  'Performance|Ally Acts Again': set({ k: 'extraTurn' }),
+  // Animal Companion
+  'Animal Companion|Pet Attack, Short Range': flavor,
+  'Animal Companion|Pet Attack, Mid Range': markedPayoff,                                       // F11: Animal Companion's Marked payoff
+  'Animal Companion|Pet Pulling Attack': add(pull(1)),
+  'Animal Companion|Pet Comforts Ally': set(stress(-P.stressLittle)),
+  // Dirty Fighting
+  'Dirty Fighting|Yank Forward': add(pull(1)),
+  'Dirty Fighting|Strike the Debuffed': hitMod({ k: 'morePerBad', more: 0.4 }),                 // F14
+  // Retaliation
+  'Retaliation|Payback Strike': hitMod({ k: 'payback', upTo: 1.5 }),
+  'Retaliation|Grow Angry When Hit': set(st('vengeful', 1)),                                    // F20
+  'Retaliation|Unleash Ripostes': hitMod({ k: 'perSelf', status: 'riposte', more: 0.5, end: true }), // F13
+  // Stealth
+  'Stealth|Ambush Strike': hitMod({ k: 'whileStealth', power: 1.6 }),
+  'Stealth|Ambush Shot': hitMod({ k: 'whileStealth', power: 1.5 }),
+  'Stealth|Hide and Fall Back': set(st('stealth'), step(-1)),
+  'Stealth|Hide and Step': set(st('stealth'), step('either')),
+  'Stealth|Lasting Hide': set(st('stealth', undefined, { survive: 1 })),                        // F15
+  'Stealth|Ambush and Stay Hidden': both(hitMod({ k: 'whileStealth', power: 1.4 }), set({ k: 'onKill', then: [], keepStealth: true })),
+  'Stealth|Ambush Anywhere': hitMod({ k: 'whileStealth', power: 1.4, reachAny: true }),
+  // Doctor
+  'Doctor|Bandage Ally': set(regen(), { k: 'cleanse', what: ['bleed'] }),
+  'Doctor|Cure Damage Statuses': set({ k: 'cleanse', what: ['poison', 'bleed', 'burn'] }),
+  'Doctor|Cure Debuffs': set({ k: 'cleanse', what: ['stun', 'slow', 'cursed', 'weak'] }),
+  'Doctor|Triage Heal': d => { d.effects = d.effects.map(e => (e.k === 'heal' ? { ...e, triage: 1.0 } : e)); },
+  'Doctor|Instant Regen': set({ k: 'burst', stack: 'regen' }),
+  // Alchemy
+  'Alchemy|Poison Flask': set(stack('poison', { share: 0.8 })),                                 // F5
+  'Alchemy|Fire Bomb': d => { d.hit = { ...d.hit!, type: 'Fire' }; },
+  'Alchemy|Poison All Foes': set(stack('poison', { of: 'flip100' })),                           // a no-hit card flips at 100% for the potency
+  'Alchemy|Burst Poison': add({ k: 'burst', stack: 'poison' }),
+  // Concentration
+  'Concentration|Empower Next Action': set(tok('empowered', 1)),                                // F10
+  'Concentration|Cut Cooldowns': set({ k: 'cooldowns', delta: -2, to: 'self' }),
+  'Concentration|Slow Heavy Empower': set(tok('empowered', 1, { plus: true }), tok('slow', 1)), // F10
+  'Concentration|Lengthen Next Statuses': set(tok('lingering', 1)),                             // F21
+  'Concentration|Repeat Next Action': set(tok('echo', 1)),                                      // F21
+  // Carousing (F16: the hangover lands when the buff's last copy goes, or the state ends)
+  'Carousing|Stress-Proof Drink': set(st('steeled', 3, { then: [tok('weak', 1)] })),            // F18
+  'Carousing|Emboldening Drink': set(tok('strength', 3, { then: [tok('slow', 1)] })),
+  'Carousing|Bracing Painkiller': set(tok('block', 3, { then: [tok('weak', 1)] })),
+  'Carousing|Haste Stimulant': set(tok('haste', 2, { then: [tok('weak', 2)] }), tok('strength', 1)),
+  'Carousing|All-Out Bender': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
+  // Beast Blood
+  'Beast Blood|Pounce': add(step(1)),
+  'Beast Blood|Strike the Marked Prey': hitMod({ k: 'moreVs', cond: has('marked'), more: 0.8 }),
+  'Beast Blood|Pounce on the Marked Prey': d => { d.target = { side: 'foe', pick: 'marked' }; d.effects.push(step(1)); },
+  // Ancient Blood (the bloodline's status: the hit type's own stack, D-0204 F22)
+  'Ancient Blood|Short Breath': set({ k: 'elementStack' }),
+  'Ancient Blood|Wide Breath': set({ k: 'elementStack' }),
+  'Ancient Blood|Long Breath': set({ k: 'elementStack' }),
+  'Ancient Blood|Shed Skin': set({ k: 'cleanse', what: 'all' }, tok('vulnerable', 1)),          // F7
+  'Ancient Blood|Emboldening Roar': set(tok('strength', 2)),
+  'Ancient Blood|Blood-Fed Breath': d => { d.effects = [{ k: 'elementStack' }]; d.cost = { ...d.cost, hpShare: 0.15 }; },
+  'Ancient Blood|Any-Element Breath': d => { d.hit = { power: 0.6, type: 'anyElement' }; d.effects = [{ k: 'elementStack' }]; },
+};
+/** FX entries that model the power column themselves. */
+const OWN_POWER = new Set(['Fire|Cauterize Wounds', 'Survivor|Desperate Heal', 'Survivor|Shrug Off and Heal', 'Ancient Blood|Any-Element Breath']);
+
+// ============================================================ build
+
+function convert(skill: SkillDef, line: string): Ability {
+  const [star, name, from, tgt, power, effect, cst] = line.split('|') as [string, string, string, string, string, string, string];
+  const id = `${skill.name}|${name}`;
+  const t = target(tgt);
+  if (!t) throw new Error(`${id}: target "${tgt}"`);
+  const d: Draft = { id, name, skill: skill.name, star: +star, from: ranks(from), target: t, effects: [], _amountTo: t.side === 'self' ? 'self' : 'target' };
+  const c = cost(cst); if (c) d.cost = c;
+  const powerOk = amount(power, d, skill.type);
+  const fx = FX[id];
+  if (!powerOk && !OWN_POWER.has(id)) throw new Error(`${id}: power "${power}"`);
+  if (effect) {
+    const plain = plainStatuses(effect, t.side === 'foe');
+    if (plain) d.effects.push(...plain);
+    else if (!fx) throw new Error(`${id}: effect "${effect}"`);
+  }
+  fx?.(d);
+  tauntRule(d);
+  const { _amountTo, ...ab } = d;
+  void _amountTo;
+  return ab;
+}
+
+/** Card rules: one per class of card, applied by formula (never by name). Taunt N turns comes with N Block (E-0012 `taunt`, migration.md constants). */
+function tauntRule(d: Draft): void {
+  const taunt = d.effects.find((e): e is StateFx => e.k === 'state' && e.state === 'taunt');
+  if (taunt && !d.effects.some(e => e.k === 'token' && e.token === 'block')) d.effects.push(tok('block', taunt.turns, taunt.to ? { to: taunt.to } : {}));
+}
+/** Merc side only: ally heals ×0.8 with no cooldown (D-0121 → D-0173). Foe kits use the card as written (E-0012 applied it to mercs only). */
+function allyHealRule(a: Ability): Ability {
+  if (a.target.side !== 'ally' || !a.effects.some(e => e.k === 'heal')) return a;
+  const o: Ability = { ...a, effects: a.effects.map(e => (e.k === 'heal' && e.power ? { ...e, power: r3(e.power * P.allyHealMult) } : e)) };
+  if (o.cost?.cd) { const { cd, ...rest } = o.cost; void cd; if (Object.keys(rest).length) o.cost = rest; else delete o.cost; }
+  return o;
+}
+
+/** Every merc ability by id ('Skill|Name'), in baseline order, with the merc-side card rules. */
+export const ABILITIES: Record<string, Ability> = {};
+/** The same cards before the merc-only ally-heal rule: what foe kits draw on. */
+export const BASE_ABILITIES: Record<string, Ability> = {};
+/** Ability ids per skill, in baseline order. */
+export const SKILL_ABILITIES: Record<string, string[]> = {};
+for (const [skillName, lines] of Object.entries(BASELINE)) {
+  const skill = SKILLS[skillName];
+  if (!skill) throw new Error('unknown skill ' + skillName);
+  SKILL_ABILITIES[skillName] = [];
+  for (const line of lines) { const ab = convert(skill, line); BASE_ABILITIES[ab.id] = ab; ABILITIES[ab.id] = allyHealRule(ab); SKILL_ABILITIES[skillName].push(ab.id); }
+}
+
+export const ability = (id: string): Ability => {
+  const a = ABILITIES[id];
+  if (!a) throw new Error('no ability ' + id);
+  return JSON.parse(JSON.stringify(a)) as Ability; // callers get their own copy
+};
+export const skillAbilities = (skill: string): Ability[] => (SKILL_ABILITIES[skill] ?? []).map(ability);
+
+// ============================================================ card classes (shared by mercgen, foes, mods)
+
+export const isDamaging = (a: Ability): boolean => !!a.hit && a.target.side === 'foe';
+export const isLimited = (a: Ability): boolean => !!(a.cost?.cd || a.cost?.usesFight != null || a.cost?.usesQuest != null);
+/** A default attack: any 0-cd damaging ability with unlimited uses (E-0007). */
+export const isZeroCdAttack = (a: Ability): boolean => isDamaging(a) && !isLimited(a);
+export const healsTarget = (a: Ability): boolean => a.effects.some(e => e.k === 'heal');
+/** A support card: neither damages nor heals, targets an ally or self (E-0012 isSupport; D-0121 → D-0173 riders). */
+export const isSupport = (a: Ability): boolean => !isDamaging(a) && !healsTarget(a) && (a.target.side === 'ally' || a.target.side === 'self');
+export const ALL_RANKS = R4;

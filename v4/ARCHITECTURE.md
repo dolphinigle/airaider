@@ -48,20 +48,26 @@ choices(state: GameState): Choice[]      // every legal command right now
 - The engine runs foe turns by itself inside `step` until a player decision is needed (or the fight ends), emitting their events. So after any `step`, `choices` is either the player's options or the next screen's.
 - **Fallback text:** the engine writes plain fallback names and lines itself (no AI). Step 4 adds AI text from outside the engine, delivered as commands.
 
+## Effect schema
+
+`src/engine/types.ts` is the contract the fight engine, the data port and the UIs share. An **Ability** (shared by mercs and foes, after E-0012 `sim/SCHEMA.md`) has `from` ranks, a `target` (**Targeting**: side, ranks, area one/all/pair/arc/chain/bounce, auto-picks), an optional `hit` (**HitSpec**: power per head or a foe's flat `dmg`, type, hits, splash, chain, plus **HitMod**s that change the hit's number: payoffs, per-bad-status, execute, desperate, payback, per-own-status, Stealth power, crit), a list of **Effect**s (a discriminated union on `k`: token, state, stack, elementStack, heal, shield, hurt, leechHit, step, push, pull, allyStep, swapPair, cleanse, end, burst, cashIn, spread, if, onKill, executeBelow, cooldowns, extraTurn, stress, summon, text), `cost` (cd, uses per fight/quest, stress, HP), `coin` mods, `byRank` patches, a support `rider` (D-0121 → D-0173) and foe `ai` hints. **Condition** is the shared test used by HitMods, `if` effects and foe AI. Statuses on a unit: `tokens` (kind, plus tier, copies, idle turns), `states` (turns, potency, source), `stacks` (instances never merge). The vocabulary is E-0017 `migration.md` (D-0204); every E-0012 FX special maps onto it. Add a variant only when a card can't be written with the existing ones.
+
 ## Text UI (`src/cli/`)
 
 Built for Claude to playtest fast through Bash, one command per call:
 
 ```
-npm run -s cli -- new --seed 7 [--mode skirmish] [--level 3] [--save saves/cli.json]
+npm run -s cli -- new [--seed 7] [--level 1-10] [--size 3|4] [--family Undead] [--kind hallway|room|boss] [--save saves/cli.json]
 npm run -s cli -- show                       # current screen
+npm run -s cli -- info                       # every unit's full kit, Defense, resistances, foe mod texts
 npm run -s cli -- do a3                      # apply a choice by id (or its list number); prints the events, then the new screen
 npm run -s cli -- do a3 a1 pass              # several in a row
-npm run -s cli -- auto [n]                   # let a simple policy pick n choices (smoke runs; the policy lives in the CLI, uses only choices())
+npm run -s cli -- auto [n] [--stop false]    # let a simple policy pick n choices (src/cli/policy.ts, uses only choices()); stops at a fight's end
 npm run -s cli -- play                       # interactive loop for a human
 ```
 
 - The save is the GameState JSON (`saves/cli.json` by default; `--save` to change).
+- **Skirmish (Step 1):** `newGame` / `start` (newGame plus the first fight's events) build a squad at the level and a pack of the kind. At a fight's end the choices are the next fight with the same squad (any kind; HP, stress, injuries, Death's Door and deaths carry, D-0173) or a new squad.
 - **The screen** is compact and complete: round, turn order, both lines rank by rank (emoji for role/style, name, HP bar and number, shield, every status with count and potency, Death's Door, injuries, stress), the acting merc, then the numbered choices with previews. Emoji per D-0123. Everything a GUI player could see.
 
 ## GUI (`src/web/`)

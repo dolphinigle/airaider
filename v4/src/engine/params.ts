@@ -1,0 +1,172 @@
+// Every tunable number of the v4 engine, one object (ARCHITECTURE.md rule 4). Each cites its decision, or `working` (Claude's call, NOTES.md).
+// Started from E-0012 sim/params.mjs + enemies.mjs K, updated to docs/design/. Rules the design removed are gone:
+// flip landing (D-0178), Resolve/Breakdown (D-0150), the Death's Door save roll (D-0165 → D-0173), merged stacking (D-0195), rest heal (D-0173).
+
+import type { DamageType, Role, StackKind, StateKind, TokenKind } from './types';
+
+export const P = {
+  // --- coins and damage (D-0069, D-0081, D-0092)
+  hit: 1.0,                   // a standard hit per head: an ability at 100% power deals hit × heads (D-0069; abilities are % of a standard hit, mercs.md)
+  headsBase: 0.5,             // heads chance of a coin at LUK 10 (D-0081)
+  lukPerPoint: 0.005,         // +0.5 points heads chance per LUK point above 10, − below (D-0081)
+  headsClamp: [0.05, 0.95] as [number, number], // working: heads chance never leaves this range (Blessed, Cursed, Murky, Ominous, LUK)
+  strIncPerPoint: 0.01,       // 1% increased damage per STR point above 10 (D-0081, designer)
+  kitCoinBase: 13,            // kit coin cap = floor(kitCoinBase + kitCoinPerLevel × kit level) on battle flips; checks uncapped (D-0155, equipment.md)
+  kitCoinPerLevel: 1.5,
+  // --- crits (D-0092, D-0203 → D-0205)
+  mercCrit: 0.05,             // a merc crit turns every coin of that hit heads; 5% per hit, + Keen, + gear
+  foeCrit: 0.05,              // a foe crit: ×foeCritMult, 5% per attack, never on a shown hit
+  foeCritMult: 1.5,
+  // --- rounding (D-0169)
+  minHit: 1,                  // every damage number rounds up, so a hit above 0 deals at least 1
+  // --- HP (mercs.md: placeholder, scale left to the balance pass)
+  mercHpBase: 30,             // max HP at CON 10
+  mercHpPerCon: 3,            // ± per CON point from 10
+  // --- turn order (D-0041, D-0163, D-0203 → D-0205)
+  secondActionGap: 3,         // a two-action foe acts again at speed − this
+  roundCap: 30,               // working: a fight stops here as a loss (E-0012 had 20; v4 boss fights run longer, findings)
+  // --- landing (D-0178, D-0204 F1, D-0207)
+  mercCardChance: 1.0,        // a merc card's bad token / bad state / forced move base chance, minus the target's resistance (D-0204 F1)
+  foeCardChance: 0.6,         // a foe card's base chance (D-0204 F1; E-0012 K.chance)
+  // --- resistances, all shares (statuses.md, D-0179 → D-0181, D-0207)
+  resistStart: { debuff: 0.1, stun: 0.1, move: 0.1, dot: 0 }, // every unit at start; mercs Defense 0, foes by family (D-0177 → D-0186)
+  bossStunResist: 0.5,        // bosses start at 50% Stun (statuses.md)
+  stunStreakBonus: 0.5,       // working (statuses.md): +50% Stun resistance after each stun until the unit acts
+  defenseCap: 0.9,            // Defense per type caps at 90%; a weakness is negative (D-0179 → D-0181)
+  debuffResistCap: 0.75,      // Debuff and Stun resistance cap, before the post-stun bonus (E-0017 migration, D-0179)
+  stunResistCap: 0.75,
+  immovableMove: 1.0,         // Immovable and Grappled: 100% Move resistance (D-0207)
+  // --- tokens (D-0182 to D-0187)
+  tokenCap: 3,                // copies per tier (D-0184 → D-0187)
+  stunCap: 1,                 // Stun caps at 1 copy
+  tokenExpiryTurns: 3,        // a token not added to for 3 of its holder's turns expires; a new copy restarts the count
+  plusTierMult: 1.5,          // working: a plus tier is 1.5× the base (statuses.md)
+  // token potency, [base, plus] (statuses.md token list; values open, E-0017)
+  token: {
+    strength: [0.5, 0.75],    // +% damage dealt
+    weak: [0.5, 0.75],        // −% damage dealt
+    blessed: [0.15, 0.25],    // + points heads chance on one flipping action (D-0204 F44)
+    cursed: [0.15, 0.25],     // − points heads chance; on a foe, its attack misses this share
+    keen: [0.25, 1.0],        // + crit chance; Keen+ = the attack crits
+    block: [0.5, 0.75],       // −% direct damage taken
+    vulnerable: [0.5, 0.75],  // +% direct damage taken
+    dodge: [0.5, 0.75],       // chance to dodge the attack
+    typeVuln: [0.5, 1.0],     // −Defense for that type (Fire Vulnerability etc.), can go below 0
+    festering: [0.5, 1.0],    // −DoT resistance, can go below 0
+    grievous: [0.5, 0.75],    // −% healing received (D-0207)
+    empowered: [0.5, 0.75],   // +% power on the next action of any kind (D-0204 F10)
+  } as Record<string, [number, number]>,
+  // default copies / turns when a card names no number (D-0204 F2, E-0012 P.st)
+  defaultCopies: {
+    vulnerable: 2, weak: 2, slow: 2, cursed: 2, block: 2, haste: 2, grappled: 2,
+    strength: 1, blessed: 1, keen: 1, dodge: 1, ward: 1, stun: 1, empowered: 1, lingering: 1, echo: 1,
+    physicalVuln: 2, fireVuln: 2, frostVuln: 2, lightningVuln: 2, chaosVuln: 2, festering: 2, grievous: 2, deathward: 1,
+  } as Record<TokenKind, number>,
+  defaultTurns: {
+    marked: 2, taunt: 2, guarded: 2, riposte: 1, stealth: 3, leech: 3, steeled: 3, frostguard: 3, vengeful: 1,
+  } as Record<StateKind, number>,
+  // --- states (statuses.md, D-0204)
+  riposte1: 0.6,              // Riposte for 1 turn strikes back at 60% (D-0204 F12)
+  riposte2: 0.4,              // Riposte for 2+ turns at 40% (D-0204 F12)
+  foeRiposte: 0.5,            // foe Riposte = 50% of its hit unit (E-0012 K.riposte; E-0017 migration)
+  leechShare: 0.15,           // Leech: attacks heal 15% of damage dealt (D-0204 F17)
+  // --- stacks (D-0188 → D-0196, D-0204, E-0017 migration rule 2)
+  dotShare: 0.25,             // Bleed/Poison/Burn/Chilled potency = ceil(25% of this ability's actual hit on that target)
+  dotCount: 3,                // count 3
+  shockedShare: 0.25,         // Shocked potency = ceil(25% of the hit), no count
+  regenShare: 0.15,           // Regen potency = ceil(15% of the heal flip at 100% power), count 3 (strong 0.25)
+  strongStack: 1.6,           // "strong X" stack ×1.6 potency (D-0204 F5)
+  lightStack: 0.6,            // "light X" ×0.6
+  foeDotShare: 0.35,          // foe stacks: 35% of the foe's actual hit (foes don't flip; D-0204 F38, E-0012 K.dot)
+  foeRegen: 0.1,              // foe Regen per tick = 10% of a standard foe HP (E-0012 K.regen)
+  // --- caps (D-0115 → D-0178, D-0121 → D-0173)
+  capHidden: 0.4,             // a foe hit on a merc is capped at 40% of the merc's max HP (hidden move)
+  capShown: 0.5,              // 50% for a shown (telegraphed) move
+  healCap: 0.15,              // a merc heal or shield gives at most 15% of the target's max HP
+  areaHealCapMult: 0.5,       // area heals and shields: half the cap
+  allyHealMult: 0.8,          // merc ally heals ×0.8, no cooldown (D-0121 → D-0173); Dark Heal keeps its stress price (D-0072)
+  supportRider: 0.7,          // a support card also makes the merc's own best 0-cd weapon/magic attack at 0.7 power (D-0121 → D-0173)
+  modDamageCap: 0.6,          // damage multipliers from foe mods and auras on one foe share a +60% cap (D-0116 → D-0206)
+  // --- Death's Door (D-0165 → D-0173, D-0196, D-0203 → D-0205): no save roll
+  ddDamageLess: 0.25,         // working: a merc on Death's Door deals 25% less
+  injuryCap: 3,               // 1 injury on entry, 1 per hit (or ailment tick round) on it; with 3, the next is death
+  // --- stress (D-0150, D-0163 working sizes)
+  stressMax: 100,
+  stressFoeSingle: 8,         // a foe stress attack on one merc
+  stressFoeAll: 4,            // ... on all mercs
+  stressAllyDowned: 15,       // each other merc when one enters Death's Door
+  stressDowned: 10,           // entering Death's Door
+  stressCritTaken: 5,         // a crit taken
+  stressCheckFail: 5,         // a failed check (unless its fail outcome is stress)
+  stressLongQuestEnd: 10,
+  stressRetreat: 20,          // retreat: +20 to every goer (quests.md, D-0160)
+  stressOverflowHp: 0.01,     // at 100, each stress point of a stress hit takes 1% of max HP (D-0150)
+  outOfControlFreeze: 0.25,   // at 100, an out-of-control merc freezes on 25% of its turns (D-0150 working)
+  darkStress: { minimal: 1, low: 3, mid: 6, high: 10 }, // Dark's stress price words (D-0072)
+  stressLittle: 5,            // "loses a little stress" (D-0062: in-fight relief rare and weak)
+  // --- between fights and quests
+  restHeal: 0,                // no HP back between fights (D-0173)
+  // --- corpses (D-0171 → D-0174)
+  corpseHpShare: 0.25,        // a fallen foe's corpse holds its rank with 25% of its max HP; a DoT kill leaves none
+  // --- foes (D-0115 → D-0178, D-0116 → D-0206, D-0121 → D-0173; E-0012 K)
+  foeHitShare: 0.22,          // foe standard hit = 0.22 × merc HP at every level
+  foeHpK: 2.6,                // foe standard HP = 2.6 × the merc's expected best hit
+  foeHpSlope: 0.015,          // + 1.5% a level on top
+  foeHealUnit: 0.25,          // foe heal/shield per 100% = 0.25 × standard foe HP (E-0012 K.heal)
+  foeAreaTotal: 1.4,          // a foe area attack deals at most 1.4 standard hits in total over its reach (E-0012 round 2)
+  speedPerLv: 0.29,           // foe speeds rise this per level (E-0012 K.speedPerLv, like merc DEX growth)
+  bossHpPacks: 1.5,           // boss HP = 1.5 × a full 1★ pack (D-0117)
+  bossDmg: 0.8,               // × on every boss action (E-0012 K.bossDmg, Q1 calibration)
+  roleHp: { Fodder: 0.5, Skirmisher: 0.6, Striker: 0.7, Caster: 0.7, Horror: 0.7, Marker: 0.7, Healer: 0.7, Summoner: 0.8, Payoff: 1.2, Bruiser: 1.7, Guard: 1.9, Brute: 3.5 } as Record<Role, number>,
+  roleSpeed: { Skirmisher: 6, Marker: 5, Fodder: 5, Striker: 4, Caster: 4, Horror: 4, Healer: 4, Bruiser: 4, Payoff: 4, Summoner: 4, Guard: 3, Brute: 2 } as Record<Role, number>,
+  stars: {
+    1: { hp: 1, dmg: 1, mods: 0, threat: 1 },
+    2: { hp: 1.1, dmg: 1.15, mods: 0, threat: 1.27 },
+    3: { hp: 1.15, dmg: 1.15, mods: 1, threat: 1.55 },
+    4: { hp: 1.25, dmg: 1.15, mods: 2, threat: 2.0 },
+    5: { hp: 1.3, dmg: 1.15, mods: 3, threat: 2.4 },
+  } as Record<1 | 2 | 3 | 4 | 5, { hp: number; dmg: number; mods: number; threat: number }>,
+  modPlusShare: 1 / 3,        // about 1 dealt mod in 3 comes at its + tier (D-0206 working)
+  familyStep: 0.25,           // a family weakness / resist is one 25% Defense step (D-0066 → D-0187)
+  packBudget: 4,              // threat budget for 4 mercs; k mercs: × (k/4)^1.5 (E-0012 K.budget)
+  hallBudget: 0.85,           // hallway fights: 3 bodies at 0.85 budget (D-0119 → D-0174)
+  // --- foe AI (E-0012 policy)
+  foeHealAt: 0.6,             // 'allyHurt' condition: an ally under this HP share
+  // --- fight engine (src/engine/fight/)
+  badFlipShare: 0.2,          // Consistent / Masterwork re-flip a bad flip once: under 20% heads (E-0007 Mod catalog, equipment.md)
+  // foe mods, [base, plus] (D-0116 → D-0206)
+  mods: {
+    Brutal: [0.25, 0.5], Enraged: [0.3, 0.6], Deadly: [0.15, 0.3], Murky: [0.1, 0.2], Hulking: [0.25, 0.5],
+    Armored: [0.25, 0.5], Spellproof: [0.25, 0.5], Stubborn: [0.25, 0.5], Riposting: [0.25, 0.5], Shielded: [0.25, 0.5],
+    Hasted: [2, 4], Commander: [0.15, 0.3], Ominous: [0.05, 0.1], Dreadful: [6, 12],
+  } as Record<string, [number, number]>,
+  enragedBelow: 0.5,          // Enraged: below half HP (D-0206)
+  auraRanks: [1, 2, 3] as number[], // an aura needs its carrier in ranks 1-3 (D-0206)
+  // injuries (quests.md, D-0131 → D-0173): the 12 traits, applied as effects
+  injuries: ['Broken Arm', 'Cracked Ribs', 'Twisted Ankle', 'Concussion', 'Deep Gash', 'Torn Muscle', 'Sprained Wrist',
+    'Ringing Ears', 'Black Eye', 'Fever', 'Bad Back', 'Shaken'] as string[],
+  injury: {
+    brokenArm: 0.25,          // 25% reduced weapon damage
+    crackedRibs: 0.2,         // 20% reduced max HP
+    twistedAnkle: 2,          // −2 speed coins
+    statLoss: { 'Torn Muscle': ['STR', 3], 'Sprained Wrist': ['DEX', 3], 'Ringing Ears': ['INT', 3], 'Black Eye': ['LUK', 2] } as Record<string, [string, number]>,
+    fever: 0.3,               // 30% increased stress taken
+    badBack: 0.25,            // 25% reduced healing received
+    shaken: 10,               // +10 stress at each fight start
+    deepGashShare: 0.05,      // working: Deep Gash's fight-start Bleed potency = 5% of max HP, count dotCount
+  },
+} as const;
+
+export type Params = typeof P;
+
+/** Status emoji (D-0123 style, statuses.md). UI may use these; engine text lines use them too. */
+export const TOKEN_EMOJI: Record<TokenKind, string> = {
+  strength: '💪', weak: '🥀', blessed: '🍀', cursed: '🕯', keen: '🗡', block: '🛡', vulnerable: '🎯', dodge: '💨', ward: '🔰',
+  stun: '💫', haste: '⏩', slow: '⏪', physicalVuln: '⚔⬇', fireVuln: '🔥⬇', frostVuln: '❄⬇', lightningVuln: '⚡⬇', chaosVuln: '☠⬇',
+  festering: '🩸⬇', deathward: '🪦', grievous: '💔', grappled: '✊', empowered: '💥', lingering: '🔁', echo: '🗣',
+};
+export const STATE_EMOJI: Record<StateKind, string> = {
+  riposte: '↩', taunt: '🎭', stealth: '🌑', leech: '🩸↩', steeled: '🧱', frostguard: '❄🛡', vengeful: '😤', guarded: '🤝', marked: '⊕',
+};
+export const STACK_EMOJI: Record<StackKind, string> = { bleed: '🩸', poison: '☠', burn: '🔥', chilled: '❄', shocked: '⚡', regen: '💚' };
+export const DAMAGE_TYPES: readonly DamageType[] = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'];

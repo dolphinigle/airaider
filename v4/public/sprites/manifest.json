@@ -2,47 +2,209 @@
   "merc-twohanded": {
     "file": "merc-twohanded.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-twohanded-attack.png",
+      "hurt": "merc-twohanded-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 452,
+        "h": 438
+      },
+      "attack": {
+        "w": 606,
+        "h": 491
+      },
+      "hurt": {
+        "w": 474,
+        "h": 417
+      }
+    }
   },
   "merc-polearm": {
     "file": "merc-polearm.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-polearm-attack.png",
+      "hurt": "merc-polearm-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 449,
+        "h": 372
+      },
+      "attack": {
+        "w": 739,
+        "h": 324
+      },
+      "hurt": {
+        "w": 425,
+        "h": 343
+      }
+    }
   },
   "merc-shield": {
     "file": "merc-shield.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-shield-attack.png",
+      "hurt": "merc-shield-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 425,
+        "h": 416
+      },
+      "attack": {
+        "w": 585,
+        "h": 420
+      },
+      "hurt": {
+        "w": 469,
+        "h": 413
+      }
+    }
   },
   "merc-dualwield": {
     "file": "merc-dualwield.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-dualwield-attack.png",
+      "hurt": "merc-dualwield-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 456,
+        "h": 518
+      },
+      "attack": {
+        "w": 742,
+        "h": 373
+      },
+      "hurt": {
+        "w": 455,
+        "h": 432
+      }
+    }
   },
   "merc-singleweapon": {
     "file": "merc-singleweapon.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-singleweapon-attack.png",
+      "hurt": "merc-singleweapon-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 383,
+        "h": 399
+      },
+      "attack": {
+        "w": 784,
+        "h": 369
+      },
+      "hurt": {
+        "w": 437,
+        "h": 403
+      }
+    }
   },
   "merc-unarmed": {
     "file": "merc-unarmed.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-unarmed-attack.png",
+      "hurt": "merc-unarmed-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 425,
+        "h": 644
+      },
+      "attack": {
+        "w": 746,
+        "h": 646
+      },
+      "hurt": {
+        "w": 440,
+        "h": 634
+      }
+    }
   },
   "merc-shooting": {
     "file": "merc-shooting.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-shooting-attack.png",
+      "hurt": "merc-shooting-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 458,
+        "h": 606
+      },
+      "attack": {
+        "w": 634,
+        "h": 743
+      },
+      "hurt": {
+        "w": 503,
+        "h": 568
+      }
+    }
   },
   "merc-throwing": {
     "file": "merc-throwing.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-throwing-attack.png",
+      "hurt": "merc-throwing-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 408,
+        "h": 512
+      },
+      "attack": {
+        "w": 687,
+        "h": 479
+      },
+      "hurt": {
+        "w": 482,
+        "h": 502
+      }
+    }
   },
   "merc-mage": {
     "file": "merc-mage.png",
     "faces": "right",
-    "wide": false
+    "wide": false,
+    "poses": {
+      "attack": "merc-mage-attack.png",
+      "hurt": "merc-mage-hurt.png"
+    },
+    "px": {
+      "idle": {
+        "w": 476,
+        "h": 593
+      },
+      "attack": {
+        "w": 532,
+        "h": 694
+      },
+      "hurt": {
+        "w": 557,
+        "h": 563
+      }
+    }
   },
   "foe-fodder": {
     "file": "foe-fodder.png",

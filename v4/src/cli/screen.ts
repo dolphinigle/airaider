@@ -1,0 +1,219 @@
+// Text rendering of the current screen (ARCHITECTURE.md "Text UI"). Reads state + choices only; no rules here.
+
+import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
+import type { Ability, Choice, Effect, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
+
+const TOK: Record<TokenKind, string> = {
+  strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
+  stun: 'Stun', haste: 'Haste', slow: 'Slow', physicalVuln: 'PhysVuln', fireVuln: 'FireVuln', frostVuln: 'FrostVuln', lightningVuln: 'LightVuln',
+  chaosVuln: 'ChaosVuln', festering: 'Fester', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled', empowered: 'Empower', lingering: 'Linger', echo: 'Echo',
+};
+const STA: Record<StateKind, string> = {
+  riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech', steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked',
+};
+const STK: Record<StackKind, string> = { bleed: 'Bleed', poison: 'Poison', burn: 'Burn', chilled: 'Chill', shocked: 'Shock', regen: 'Regen' };
+const TYPE: Record<string, string> = { Physical: 'Phys', Fire: 'Fire', Frost: 'Frost', Lightning: 'Light', Chaos: 'Chaos', bloodline: 'Blood', anyElement: 'AnyElem' };
+
+const bar = (hp: number, max: number, w = 8): string => {
+  const n = max > 0 ? Math.max(0, Math.min(w, Math.round((hp / max) * w))) : 0;
+  return '█'.repeat(n) + '░'.repeat(w - n);
+};
+const pct = (x: number): string => `${Math.round(x * 100)}%`;
+const ranks = (rs: number[]): string => (rs.length ? (rs.length > 1 && rs[rs.length - 1]! - rs[0]! === rs.length - 1 ? `${rs[0]}-${rs[rs.length - 1]}` : rs.join(',')) : '-');
+
+export function statusLine(u: Unit, f?: FightState): string {
+  const parts: string[] = [];
+  for (const t of u.tokens) parts.push(`${TOKEN_EMOJI[t.kind]}${TOK[t.kind]}${t.plus ? '+' : ''}${t.copies > 1 ? '×' + t.copies : ''}`);
+  for (const s of u.states) {
+    const by = s.kind === 'guarded' && s.source && f ? ` by ${f.units[s.source]?.name ?? s.source}` : '';
+    const pot = s.potency ? (s.potency < 1 ? ' ' + pct(s.potency) : ' ' + s.potency) : '';
+    parts.push(`${STATE_EMOJI[s.kind]}${STA[s.kind]} ${s.turns}t${pot}${by}`);
+  }
+  const byKind = new Map<StackKind, string[]>();
+  for (const s of u.stacks) {
+    const list = byKind.get(s.kind) ?? [];
+    list.push(s.count == null ? `${s.potency}` : `${s.potency}×${s.count}`);
+    byKind.set(s.kind, list);
+  }
+  for (const [k, list] of byKind) parts.push(`${STACK_EMOJI[k]}${STK[k]} ${list.join('+')}`);
+  return parts.join(' ');
+}
+
+function rankLabel(f: FightState, u: Unit): string {
+  const rs: number[] = [];
+  f.lines[u.side].forEach((id, i) => { if (id === u.id) rs.push(i + 1); });
+  return ranks(rs).padStart(3);
+}
+
+function unitLine(f: FightState, u: Unit): string {
+  const mark = f.acting === u.id ? '▶' : ' ';
+  const r = rankLabel(f, u);
+  if (u.corpse) return `${mark}${r} ✝ ${u.name} (corpse ${u.hp} HP)`;
+  const tag = u.side === 'foe' ? `${(u.star ?? 1) > 1 ? ' ' + u.star + '★' : ''}${u.mods?.length ? ' [' + u.mods.join(', ') + ']' : ''}` : '';
+  const bits = [
+    `${bar(u.hp, u.maxHp)} ${u.hp}/${u.maxHp}`,
+    u.shield ? `🛡${u.shield}` : '',
+    u.side === 'merc' ? `😰${u.stress}` : '',
+    u.deathsDoor ? "💀DEATH'S DOOR" : '',
+    u.injuries.length ? `🩹${u.injuries.length}/3 (${u.injuries.join(', ')})` : '',
+    statusLine(u, f),
+  ].filter(Boolean);
+  let line = `${mark}${r} ${u.emoji} ${u.name}${tag}  ${bits.join(' ')}`;
+  if (u.load != null || u.mods?.includes('Loaded Gun')) line += u.intents?.some(i => i.big) ? '  🔫 gun LOADED' : `  🔫 gun ${u.load ?? 0}/4`;
+  for (const it of u.intents ?? []) {
+    const ab = u.abilities.find(a => a.id === it.ability);
+    const area = ab?.target.area ?? 'one', name = f.units[it.target]?.name ?? it.target;
+    const who = area === 'all' ? 'every merc' : area !== 'one' ? `${area} around ${name}` : name;
+    const fx = ab?.effects.length ? ' + ' + ab.effects.map(effText).join(', ') : '';
+    line += `\n       ⚑ intends ${ab?.name ?? it.ability} → ${who}${ab?.hit?.dmg != null ? ` (${ab.hit.dmg}${ab.hit.hits && ab.hit.hits > 1 ? '×' + ab.hit.hits : ''} ${TYPE[ab.hit.type] ?? ab.hit.type}${fx})` : fx ? ` (${fx.slice(3)})` : ''}${it.big ? ' BIG' : ''}`;
+  }
+  return line;
+}
+
+function lineBlock(f: FightState, side: Side): string[] {
+  const seen = new Set<string>(), out: string[] = [];
+  for (const id of f.lines[side]) if (!seen.has(id)) { seen.add(id); out.push(unitLine(f, f.units[id]!)); }
+  return out;
+}
+
+// ------------------------------------------------------------ ability cards (what a GUI tooltip would show)
+
+const toTxt = (to?: string): string => (to && to !== 'target' ? ` (${to})` : '');
+function effText(e: Effect): string {
+  switch (e.k) {
+    case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}`;
+    case 'state': return `${STA[e.state]}${e.turns ? ' ' + e.turns + 't' : ''}${e.potency ? ' ' + (e.potency < 1 ? pct(e.potency) : e.potency) : ''}${toTxt(e.to)}`;
+    case 'stack': return `${STK[e.stack]}${e.share ? ' ' + pct(e.share) : ''}${e.count ? '×' + e.count : ''}${toTxt(e.to)}`;
+    case 'elementStack': return `element status${toTxt(e.to)}`;
+    case 'heal': return `heal${e.power ? ' ' + pct(e.power) : ''}${e.flat ? ' ' + e.flat : ''}${toTxt(e.to)}`;
+    case 'shield': return `shield${e.power ? ' ' + pct(e.power) : ''}${e.flat ? ' ' + e.flat : ''}${e.maxHpShare ? ' ' + pct(e.maxHpShare) + ' HP' : ''}${toTxt(e.to)}`;
+    case 'hurt': return `hurt ${TYPE[e.type]}${toTxt(e.to)}`;
+    case 'leechHit': return `lifesteal ${pct(e.share)}`;
+    case 'step': return `step ${e.dir === 1 ? 'fwd' : e.dir === -1 ? 'back' : e.dir}${e.n && e.n > 1 ? ' ' + e.n : ''}${e.first ? ' first' : ''}`;
+    case 'push': return `push ${e.n}`;
+    case 'pull': return `pull ${e.n}`;
+    case 'allyStep': return 'move ally';
+    case 'swapPair': return 'swap pair';
+    case 'cleanse': return `cleanse ${Array.isArray(e.what) ? e.what.join('/') : e.what}${toTxt(e.to)}`;
+    case 'end': return `end ${e.what.join('/')}${toTxt(e.to)}`;
+    case 'burst': return `burst ${STK[e.stack]}`;
+    case 'cashIn': return `cash in ${e.what}`;
+    case 'spread': return `spread ${STK[e.stack]}`;
+    case 'if': return `if ${e.cond.k}${'status' in e.cond ? ' ' + e.cond.status : ''}: ${e.then.map(effText).join(', ')}${e.else?.length ? ' else ' + e.else.map(effText).join(', ') : ''}`;
+    case 'onKill': return `on kill: ${[...e.then.map(effText), e.carry ? 'carry on' : '', e.keepStealth ? 'keep Stealth' : ''].filter(Boolean).join(', ')}`;
+    case 'executeBelow': return `execute <${pct(e.share)}`;
+    case 'cooldowns': return `cooldowns ${e.delta > 0 ? '+' : ''}${e.delta}${toTxt(e.to)}`;
+    case 'extraTurn': return 'ally acts again';
+    case 'stress': return `stress ${e.n > 0 ? '+' : ''}${e.n}${toTxt(e.to)}`;
+    case 'summon': return `summon ${e.n} ${e.role}`;
+    case 'text': return e.line;
+    default: return '?';
+  }
+}
+function targetText(t: Ability['target']): string {
+  if (t.side === 'self') return 'self';
+  const who = t.side === 'ally' ? 'ally' : 'foe';
+  const area = t.area && t.area !== 'one' ? ' ' + t.area : '';
+  return `${who} r${ranks(t.ranks ?? [1, 2, 3, 4])}${area}${t.pick ? ' ' + t.pick : ''}${t.adjacent ? ' adjacent' : ''}${t.other ? ' other' : ''}${t.withBehind ? ' +behind' : ''}`;
+}
+const costText = (c: Ability['cost']): string =>
+  [c?.cd ? `cd ${c.cd}` : '', c?.usesFight != null ? `${c.usesFight}/fight` : '', c?.usesQuest != null ? `${c.usesQuest}/quest` : '', c?.stress ? `${c.stress} stress` : '', c?.hpShare ? `${pct(c.hpShare)} HP` : ''].filter(Boolean).join(' ');
+const landName = (w: string): string => (w.endsWith('Vuln') ? w.slice(0, -4) + ' Vuln' : w);
+
+export function describe(ab: Ability): string {
+  if (ab.rider) { // a support card: its own part, then the attack it brings from the attack's own ranks (D-0121 → D-0173)
+    const { rider, cost, ...atk } = ab;
+    return [`r${ranks(ab.from)}→${targetText(rider.target)}: ${rider.effects.map(effText).join(', ')}`, `+ attack ${describe({ ...atk, from: rider.atkFrom ?? ab.from })}`, costText(cost)].filter(Boolean).join(' · ');
+  }
+  const parts = [`r${ranks(ab.from)}→${targetText(ab.target)}`];
+  if (ab.hit) {
+    const h = ab.hit;
+    const extra = [h.hits && h.hits > 1 ? `×${h.hits}` : '', h.splash ? ` splash ${pct(h.splash)}` : '', h.chain ? ` chain ${h.chain.map(pct).join('/')}` : ''].join('');
+    const mods = (h.mods ?? []).map(m => m.k === 'moreVs' ? `+${pct(m.more)} vs ${m.cond.k}${'status' in m.cond ? ' ' + m.cond.status : ''}` : m.k === 'whileStealth' ? `stealth ${pct(m.power)}` : m.k).join(', ');
+    parts.push(`${h.dmg != null ? h.dmg : pct(h.power)} ${TYPE[h.type] ?? h.type}${extra}${mods ? ' (' + mods + ')' : ''}`);
+  }
+  if (ab.effects.length) parts.push(ab.effects.map(effText).join(', '));
+  const cost = costText(ab.cost);
+  if (cost) parts.push(cost);
+  return parts.join(' · ');
+}
+
+function kitBlock(f: FightState, u: Unit, cs: Choice[]): string[] {
+  const rank = f.lines[u.side].indexOf(u.id) + 1;
+  return u.equipped.map(id => {
+    const ab = u.abilities.find(a => a.id === id);
+    if (!ab) return `    ? ${id}`;
+    const cd = u.cooldowns[id] ?? 0, used = u.uses[id] ?? 0, lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
+    const offered = cs.some(c => c.cmd.t === 'ability' && c.cmd.ability === id);
+    const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
+    const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + ab.skill + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}`;
+  });
+}
+
+// ------------------------------------------------------------ choices and the screen
+
+export function choiceLine(state: GameState, c: Choice, n: number): string {
+  const p = c.preview, bits: string[] = [];
+  const name = (id: string): string => state.fight?.units[id]?.name ?? id;
+  if (p?.coins != null && (p.dmg || p.heal)) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}`);
+  if (p?.dmgBy && Object.keys(p.dmgBy).length > 1) {
+    const rs = Object.entries(p.dmgBy);
+    const same = rs.every(([, r]) => r[0] === rs[0]![1][0] && r[1] === rs[0]![1][1]);
+    bits.push(same ? `dmg ${rs[0]![1][0]}-${rs[0]![1][1]} each` : 'dmg ' + rs.map(([id, r]) => `${name(id)} ${r[0]}-${r[1]}`).join(', '));
+  } else if (p?.dmg) bits.push(`dmg ${p.dmg[0]}-${p.dmg[1]}`);
+  if (p?.heal) bits.push(`heal ${p.heal[0]}-${p.heal[1]}`);
+  if (p?.shield) bits.push(`shield ${p.shield[0]}-${p.shield[1]}`);
+  if (p?.land?.length) {
+    const by = new Map<string, string[]>();
+    for (const l of p.land) { const k = l.what; by.set(k, [...(by.get(k) ?? []), `${name(l.unit)} ${pct(l.pct)}`]); }
+    for (const [what, list] of by) {
+      const ps = p.land.filter(l => l.what === what).map(l => l.pct);
+      bits.push(ps.every(x => x === ps[0]) ? `${landName(what)} ${pct(ps[0]!)}` : `${landName(what)} ${list.join('/')}`);
+    }
+  }
+  if (p?.note) bits.push(p.note);
+  return `  ${String(n).padStart(2)}. [${c.id}] ${c.label}${bits.length ? '  (' + bits.join(' · ') + ')' : ''}`;
+}
+
+export function renderScreen(state: GameState, cs: Choice[]): string {
+  const f = state.fight, sk = state.skirmish;
+  const out: string[] = [];
+  const head = [`Lv ${state.level} ${state.mode}`];
+  if (sk) head.push(`${sk.kind} fight #${sk.fights}`, `${sk.wins}W ${sk.losses}L`);
+  if (f) head.push(`round ${f.round}`);
+  if (f?.result) head.push(f.result.toUpperCase());
+  out.push('══ ' + head.join(' · '));
+  if (f && !f.result) {
+    const next = f.queue.map(id => f.units[id]!).filter(u => !u.dead && !u.corpse);
+    if (next.length) out.push('Next: ' + next.map(u => u.name).join(' ▸ '));
+    out.push('MERCS (rank 1 = front)');
+    out.push(...lineBlock(f, 'merc'));
+    const fallen = Object.values(f.units).filter(u => u.side === 'merc' && u.dead);
+    for (const u of fallen) out.push(`    ✝ ${u.name} (dead)`);
+    out.push('FOES');
+    out.push(...lineBlock(f, 'foe'));
+    if (f.acting) {
+      const u = f.units[f.acting]!;
+      out.push(`Acting: ${u.emoji} ${u.name} (rank ${f.lines.merc.indexOf(u.id) + 1}) · ${u.stats ? Object.entries(u.stats).map(([k, v]) => k + ' ' + v).join(' ') : ''}${u.mods?.length ? ' · traits ' + u.mods.join(', ') : ''}`);
+      out.push(...kitBlock(f, u, cs));
+    }
+  }
+  if (f?.result && sk) {
+    out.push('Squad:');
+    for (const u of sk.squad) out.push(`  ${u.emoji} ${u.name}${u.dead ? ' ✝ dead' : `  ${u.hp}/${u.maxHp} HP 😰${u.stress}${u.deathsDoor ? " 💀DEATH'S DOOR" : ''}${u.injuries.length ? ' 🩹' + u.injuries.join(', ') : ''}`}`);
+  }
+  out.push('Choices:');
+  cs.forEach((c, i) => out.push(choiceLine(state, c, i + 1)));
+  if (!cs.length) out.push('  (none)');
+  return out.join('\n');
+}
+
+/** one readable line per event; turn and round headers stand out */
+export function eventLine(e: GameEvent): string {
+  if (e.t === 'round') return `\n${e.text}`;
+  if (e.t === 'turn') return `▸ ${e.text}`;
+  if (e.t === 'error') return `! ${e.text}`;
+  if (e.t === 'fightEnd') return `\n★ ${e.text}`;
+  return `  ${e.text}`;
+}
