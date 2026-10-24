@@ -1,5 +1,5 @@
 // E-0016 dice: honest rolls for the paper prototype, so stats don't drift toward roles (designer, 2026-10-24: "the rng wont be that kind").
-//   node dice.mjs starters [seed]   → the three starters: two male melee, one female healer (designer's ask), one of them 4★ (D-0167)
+//   node dice.mjs starters [seed] [race:star for the first, e.g. wolfkin:4]   → the three starters: two male melee, one female healer (designer's ask), one of them 4★ (D-0167)
 // Stats: E-0009 (D-0113 bell + race shift). Skills: the role is the designer's ask, everything else is rolled. Abilities: E-0007 bases,
 // first of a weapon/magic skill a 0-cd attack (D-0104), mods by skill star (E-0004 odds). Traits: design/mercs.md, working odds.
 import { all } from '../E-0007-ability-brainstorm-per-battle-skill/baseline.mjs';
@@ -26,13 +26,14 @@ const BACKGROUNDS = { 2: ['Soldier', 'Farmer', 'Hunter', 'Thief', 'Sailor', 'Lab
 const BODY = [['Strong', 3, 'Weak', 1], ['Tough', 3, 'Frail', 1], ['Tall', 2, 'Short', 2], ['Fat', 2, 'Skinny', 2]];
 
 // the AI's pick stand-in: a healer's heal first, then a 0-cd attack usable from more ranks, then the deal's first
-const fit = dealt => dealt.find(a => /heal/.test(a.power) && !/self/.test(a.target)) ?? [...dealt].sort((a, b) => (/^0 cd/.test(b.cost) && /%/.test(b.power)) - (/^0 cd/.test(a.cost) && /%/.test(a.power)) || b.from.length - a.from.length)[0];
-export function abilities(r, name, star, n = 1) {
+const fit = (dealt, healer) => (healer ? (dealt.find(a => /heal/.test(a.power) && !/self/.test(a.target)) ?? dealt.find(a => /Regen/.test(a.effect))) : null) ?? [...dealt].sort((a, b) => (/^0 cd/.test(b.cost) && /%/.test(b.power)) - (/^0 cd/.test(a.cost) && /%/.test(a.power)) || span(b.from) - span(a.from))[0];
+function span(f) { const [x, y = x] = f.split("–").map(Number); return y - x; }
+export function abilities(r, name, star, n = 1, healer = false) {
   const pool = [...B[name].abilities], out = [];
   for (let i = 0; i < n; i++) {
-    const elig = pool.filter(a => i > 0 || !(WEAPON.includes(name) || MAGIC.includes(name)) || (/^0 cd/.test(a.cost) && /%/.test(a.power)));
+    const elig = pool.filter(a => i > 0 || !(WEAPON.includes(name) || MAGIC.includes(name)) || (/^0 cd/.test(a.cost) && /%/.test(a.power) && !/heal|shield/.test(a.power)));
     const e = [...elig], dealt = []; for (let j = 0; j < 3 && e.length; j++) dealt.push(e.splice(pick(r, e.map(a => DEAL_W(star)[a.star])), 1)[0]);
-    const a = fit(dealt); pool.splice(pool.indexOf(a), 1);   // the engine deals 3, the AI picks the one that fits the merc (mercs.md)
+    const a = fit(dealt, healer); pool.splice(pool.indexOf(a), 1);   // the engine deals 3, the AI picks the one that fits the merc (mercs.md)
     out.push({ ...a, mods: pick(r, modOdds(star)), dealt: dealt.map(x => x.name) });
   }
   return out;
@@ -45,8 +46,8 @@ function traits(r, st) {
   for (let i = 0; i < n; i++) out.push(choose(r, pairs.splice(Math.floor(r() * pairs.length), 1)[0]));
   return out;
 }
-function merc(r, { gender, role, star }) {
-  const race = choose(r, Object.keys(RACE_W), x => RACE_W[x]), s = rollStats(r, race);
+function merc(r, { gender, role, star, race }) {
+  race ??= choose(r, Object.keys(RACE_W), x => RACE_W[x]); const s = rollStats(r, race);
   star ??= [1, 1.5, 2][pick(r, [30, 22, 18])];
   let battle;
   if (role === 'melee') battle = [choose(r, MELEE), choose(r, SUPPORT)];
@@ -54,15 +55,15 @@ function merc(r, { gender, role, star }) {
   const checks = [...CHECKS].sort(() => r() - 0.5).slice(0, 2);
   const bw = TRAIT_W(star), bst = [2, 3, 4][pick(r, [bw[1], bw[2], bw[3]])];
   return { race, people: race === 'human' ? choose(r, PEOPLES) : null, gender, star, background: `${choose(r, BACKGROUNDS[bst])} ${bst}★`, ...s,
-    battle: battle.map(n => { const ks = near(r, star); return { name: n, star: ks, abil: abilities(r, n, ks) }; }),
+    battle: battle.map(n => { const ks = near(r, star); return { name: n, star: ks, abil: abilities(r, n, ks, 1, role === 'healer') }; }),
     checks: checks.map(n => ({ name: n, star: near(r, star) })), traits: traits(r, star) };
 }
 const S = st => `${Math.floor(st)}${st % 1 ? '½' : ''}★`;
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const [cmd, seed] = process.argv.slice(2);
+  const [cmd, seed, first] = process.argv.slice(2);
   if (cmd === 'starters') {
-    console.log('seed', +seed || 1); const r = rng(+seed || 1), four = Math.floor(r() * 3);
-    const asks = [{ gender: '♂', role: 'melee' }, { gender: '♂', role: 'melee' }, { gender: '♀', role: 'healer' }].map((a, i) => i === four ? { ...a, star: 4 } : a);
+    console.log('seed', +seed || 1); const r = rng(+seed || 1), four = first ? 0 : Math.floor(r() * 3), [fr, fs] = (first ?? '').split(':');
+    const asks = [{ gender: '♂', role: 'melee' }, { gender: '♂', role: 'melee' }, { gender: '♀', role: 'healer' }].map((a, i) => i === four ? { ...a, star: +fs || 4, ...(fr ? { race: fr } : {}) } : a);
     for (const a of asks) {
       const m = merc(r, a);
       console.log(`${m.people ? m.people + ' ' : ''}${m.race} ${m.gender} ${S(m.star)} ${m.background} · ${Object.entries(m.st).map(([k, v]) => `${k} ${v}`).join(' ')} · talents ${m.talents.join(', ')} · HP ${m.hp}`);
