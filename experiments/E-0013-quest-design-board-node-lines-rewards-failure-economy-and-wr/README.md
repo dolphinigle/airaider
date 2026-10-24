@@ -53,6 +53,36 @@ Week-loop sim on A's outcome tables: 3-quest board, reserve, expiry, injuries, s
 - **Reserve is lightly used** (used 25%, expires unused 31%): a fresh board of 3 usually beats last week's leftover, so time pressure is mild.
 - Placeholders that matter: stress per quest (×2 stress → surplus 24%, greedy spiral 5%), the above-level bonus.
 
+### C2: the whole gold system priced (`exp/c2-economy.md`, `exp/c2-economy.mjs`, `exp/c2-search.mjs`)
+
+C2 runs the `exp/c2-spec.md` structure on C's outcome model: 80 weeks × 1000 runs, with sensible, greedy and cautious players. Every `?` is now priced, and the sheet passed a self-check on fresh seeds.
+- **Sheet:**
+  - lengths 0.55 / 1 / 1.8;
+  - r0 20 gold, g 1.3, m0 0.15;
+  - hire h 0.25, buy b 1, merchant k 2, forge f 0.2 (DD's ladder);
+  - treat t 0.10, calm s 0.25;
+  - level-up u 0.10, building c 0.4;
+  - Prestige p0 0.12 × P(top) × **1.4**^(k−2).
+- **Targets met:**
+  - Tier III / V / X at weeks 8 / 23 / 75, with 74% reaching X by week 80;
+  - fixing a 4-merc Long wipe costs 2.5 weeks of income;
+  - spirals: 0.5% for the sensible player, 4.2% for the greedy one;
+  - recovery takes 35% of mid-game spend;
+  - the bank holds 1.7–2.1 weeks of income through week 60 and 3.5 at week 80;
+  - 5★ is the top-EV pick only 39% of the time, and is taken 59% of the time when the roster is healthy against 33% when hurt.
+- **The spec's structure breaks on Prestige.** At ×1.6 growth, Tier X is reached in ≤ 3% of runs at any p0, and the bank climbs to 16–23 weeks of income. Four fixes are measured:
+  - ×1.4 growth;
+  - a **deed quest** the Notice Board offers at least every 2 weeks;
+  - gold-only Legendary tiers;
+  - recovery slots below the squad cap count as a bottleneck.
+
+  D-0130's "Tier X ≈ 150 quest pays" can't fit 80 weeks. **Needs a designer ruling.**
+- **Misses:**
+  - hiring is never the main early sink: 6 beds and 3 starting mercs leave room for only about 3 early hires;
+  - Prestige is paced by its deeds, and tiers II–VI cost under a week of income;
+  - DD's t of 0.15 spirals the greedy player at 14%;
+  - the merchant is not a sink (1% of spend; k doesn't matter).
+
 ### B: who picks the route's content (designer: "engine pick things first then ai tell story" or AI picks, or a combination)
 
 `exp/b-writer/`: `deal.mjs` (inputs + prompts per arm), `run.mjs` (gpt-5-mini, the v3 game model, reasoning low, JSON mode; ~70k tokens a run), `render.mjs` (player view). Card call once per quest, then one run call per arm on the same card. Arms: **E** engine picks check skills and foes, the AI writes; **A** the AI picks each check's skill (from all 24 checkable skills) and each fight's foes (engine count), then writes; **C** the engine offers 3 shuffled skills per check, the AI picks one. Variety seeds: v3's single-word atom pools (`keywords-v3.json`, from v3-final `src/ai/keywords.ts`: 1 quality + 1 thing/person/occasion per quest; v3's bond/tie axes left out as story-ish).
