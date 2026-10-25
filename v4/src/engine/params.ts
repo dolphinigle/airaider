@@ -238,6 +238,7 @@ export const P = {
     stockRecruitCap: 2, stockMaterialCap: 1.5, stockCapTiers: [5, 8] as number[], // stock stars ≤ 2★ / 1.5★, +½★ at Tier V and VIII (E-0013 C2)
     stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
     honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
+    stockMaterialLevelPerTier: 2, // D-0242 working: the Merchant sells material tickets up to Lv 2 per Prestige tier
     mineRate: 0, mineRatePer: 0, mineStar: 1, mineStarPer: 0, // D-0236: the Mine digs nothing; material tickets come from quests and the Merchant
     forge: 0.3, forgeStep: 1.3,         // forge 0.3 P(kit level) × 1.3^(★−1) (D-0155)
     gearMax: 3, gearMaxPer: 2,          // Forge: highest kit level 3, +2 per level (E-0013 C2)

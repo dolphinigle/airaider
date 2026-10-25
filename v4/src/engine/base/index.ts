@@ -61,9 +61,11 @@ export function ensureBase(camp: Campaign): void {
 /** the Merchant's weekly stock: always one plain 1★ recruit ticket; recruit tickets ≤ 2★, materials ≤ 1.5★ (+½★ at V and VIII); rarely a hone */
 export function restock(r: RngState, camp: Campaign): void {
   const L = medianLevel(camp), bonus = stockCapBonus(camp);
+  const ML = Math.min(L, B.stockMaterialLevelPerTier * camp.tier); // D-0242: Prestige caps the level of material tickets sold
   const item = (kind: 'recruit' | 'material', star: number): ShopItem => {
-    const t = plainTicket(r, kind, star, L, T.shopTicketLine(kind, star));
-    return { kind: 'ticket', ticket: t, price: shopPrice(kind === 'recruit' ? recruitValue(star) : materialValue(star, L)) };
+    const lv = kind === 'material' ? ML : L;
+    const t = plainTicket(r, kind, star, lv, T.shopTicketLine(kind, star));
+    return { kind: 'ticket', ticket: t, price: shopPrice(kind === 'recruit' ? recruitValue(star) : materialValue(star, lv)) };
   };
   const stock: ShopItem[] = [item('recruit', 1)]; // a wipe never locks the player out (base.md)
   for (let i = 1; i < stockSize(camp); i++) {
@@ -369,7 +371,8 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       retagDeeds(camp); // the reserve now serves the new next deed or not (D-0134)
       ev.push({ t: 'info', text: `👑 Prestige ${roman(camp.tier)}! The company is now the ${titleOf(camp.tier)} (${price} gold).` });
       camp.board = newBoard(state.rng, camp); // D-0236: a new tier, a new board (its stars and squad size); the reserve stays
-      ev.push({ t: 'info', text: 'The Notice Board posts new work for the company.' });
+      restock(state.rng, camp); // D-0242: and a new Merchant stock, at the new tier's levels
+      ev.push({ t: 'info', text: 'The Notice Board posts new work for the company, and the Merchant restocks.' });
       return true;
     }
     default: return false;
