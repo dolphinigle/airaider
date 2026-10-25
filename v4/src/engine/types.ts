@@ -277,7 +277,7 @@ export interface Ability {
    * `from` stays the support card's own ranks; `rider.atkFrom` is where the attack works. Where it doesn't (or reaches no foe), the card is
    * played as its support part alone.
    */
-  rider?: { target: Targeting; effects: Effect[]; atkFrom?: Rank[]; skill?: string }; // skill: the support card's own skill (labels; the flip uses `skill`)
+  rider?: { target: Targeting; effects: Effect[]; atkFrom?: Rank[]; skill?: string; atkName?: string }; // skill: the support card's own skill (labels; the flip uses `skill`); atkName: the attack it brings
   mods?: string[];         // ability mod names rolled at recruitment (data port resolves them into hit/effects/coin)
   ai?: FoeAi;              // foe only
 }
@@ -614,6 +614,8 @@ export type Command =
   | { t: 'aiText'; id: string; out: Record<string, unknown> | null };
 
 export interface LandPreview { unit: string; what: string; pct: number }
+/** a number's spread (D-0212): the lowest and highest it can roll and its average (expected value), all hits summed */
+export interface Estimate { min: number; max: number; avg: number }
 export interface ChoicePreview {
   targets?: string[];      // every unit the action hits
   coins?: number;          // coins flipped
@@ -622,6 +624,10 @@ export interface ChoicePreview {
   dmgBy?: Record<string, [number, number]>; // damage range per hit on every target
   heal?: [number, number];
   shield?: [number, number]; // shield range on its receiver (merc cap applied)
+  est?: Estimate;          // D-0212: the whole action's damage on the main target (all hits), with the average
+  estBy?: Record<string, Estimate>; // the same on every target
+  healEst?: Estimate;      // heal on its receiver (capped, cut to missing HP), with the average
+  shieldEst?: Estimate;    // shield on its receiver, with the average
   land?: LandPreview[];    // land % for tokens, bad states and forced moves (D-0178, D-0207)
   note?: string;
 }

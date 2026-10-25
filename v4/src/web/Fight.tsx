@@ -1,6 +1,7 @@
 // The fight screen (ARCHITECTURE.md "GUI"): renders state, choices() and their previews; animates events. No rules here.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { choices, skillLabel } from '../engine/index';
+import { abilityEstimate, choices, skillLabel } from '../engine/index';
+import { InfoDot, Reach, estStr, useInfoGestures } from './ability-info';
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
 import { STATUS_HELP, TERM, familyTip, injuryTip, modTip, plainDescribe, statusTip, traitTip } from './glossary';
@@ -283,7 +284,7 @@ export function Fight(props: {
                   const ab = abilityOf(acting, id);
                   if (!ab) return null;
                   return (
-                    <AbilityButton key={id} ab={ab} u={acting} f={f} usable={usableIds.has(id)} selected={sel === id}
+                    <AbilityButton key={id} ab={ab} u={acting} f={f} game={game} usable={usableIds.has(id)} selected={sel === id}
                       choices={cs.filter(c => c.cmd.t === 'ability' && c.cmd.ability === id)}
                       onHover={h => setHoverAb(h ? id : null)} onClick={() => { setSel(id); setPicker(null); }}
                     />
@@ -549,7 +550,7 @@ function MercCard({ u, f, m, foeActing }: { u?: Unit; f: FightState; m: Manifest
   );
 }
 
-function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; usable: boolean; selected: boolean; choices: Choice[]; onHover: (h: boolean) => void; onClick: () => void }) {
+function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState; usable: boolean; selected: boolean; choices: Choice[]; onHover: (h: boolean) => void; onClick: () => void }) {
   const { ab, u, f } = p;
   const cd = u.cooldowns[ab.id] ?? 0;
   const lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
@@ -557,25 +558,33 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; usable: boolean
   const rank = f.lines.merc.indexOf(u.id) + 1;
   const why = p.usable ? '' : cd > 0 ? `Cooldown: ${cd} round${cd > 1 ? 's' : ''}` : lim != null && used >= lim ? 'Used up' : !ab.from.includes(rank as 1) ? `Not usable from rank ${rank}` : 'No target in reach';
   const [hover, setHover] = useState(false);
+  const est = abilityEstimate(u, ab, p.game); // D-0212: the plain estimate, right on the button
+  const req = { u, ab, state: p.game };
+  const gest = useInfoGestures(req);
+  const estLine = est.dmg ? <div className="ab-est" title="Damage: lowest–highest roll · the average (hover a target for its exact numbers)"><small>dmg</small> {estStr(est.dmg)}</div>
+    : est.heal ? <div className="ab-est heal" title="Heal: lowest–highest roll · the average"><small>heal</small> {estStr(est.heal)}</div>
+    : est.shield ? <div className="ab-est shield" title="Shield: lowest–highest roll · the average"><small>shield</small> {estStr(est.shield)}</div> : null;
   return (
     <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
-      <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable}>
+      <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable} {...gest}>
         <span className="ab-icon">{abilityIcon(ab)}</span>
         {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={skillLabel(ab)}>{skillIcon(ab)}</span>}
         <span className="ab-ranks">{[4, 3, 2, 1].map(r => <i key={r} className={`${ab.from.includes(r as 1) ? 'on' : ''} ${r === rank ? 'here' : ''}`} />)}</span>
         {cd > 0 && <span className="ab-cd" title={`On cooldown: usable again in ${cd} round${cd > 1 ? 's' : ''}`}>⌛{cd}</span>}
         {lim != null && <span className="ab-uses" title={`${Math.max(0, lim - used)} of ${lim} uses left this ${ab.cost?.usesFight != null ? 'fight' : 'quest'}`}>{Math.max(0, lim - used)}/{lim}</span>}
       </button>
+      <InfoDot req={req} />
       <div className="ab-name">{ab.name}</div>
-      {hover && <AbilityTip ab={ab} f={f} why={why} choices={p.choices} />}
+      {estLine}
+      {hover && <AbilityTip ab={ab} f={f} why={why} choices={p.choices} plain={est} />}
     </div>
   );
 }
 
-function AbilityTip({ ab, f, why, choices: cs }: { ab: Ability; f: FightState; why: string; choices: Choice[] }) {
+function AbilityTip({ ab, f, why, choices: cs, plain }: { ab: Ability; f: FightState; why: string; choices: Choice[]; plain: ReturnType<typeof abilityEstimate> }) {
   const first = cs[0]?.preview;
-  const dmgs = cs.map(c => c.preview?.dmg).filter((x): x is [number, number] => !!x);
-  const lo = dmgs.length ? Math.min(...dmgs.map(d => d[0])) : null, hi = dmgs.length ? Math.max(...dmgs.map(d => d[1])) : null;
+  const byT = new Map<string, NonNullable<ChoicePreview['est']>>(); // every target's exact estimate, from the engine's previews
+  for (const c of cs) for (const [id, e] of Object.entries(c.preview?.estBy ?? {})) if (!byT.has(id)) byT.set(id, e);
   const targets = new Set(cs.map(primary));
   return (
     <div className="ab-tip">
@@ -583,17 +592,20 @@ function AbilityTip({ ab, f, why, choices: cs }: { ab: Ability; f: FightState; w
       <div className="tip-skill">{skillLabel(ab)}{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
       <Reach ab={ab} />
       <div className="tip-desc">{plainDescribe(ab)}</div>
+      {plain.dmg && <div className="pv-dmg sm">{estStr(plain.dmg)} <small>damage, before the target's Defense and statuses</small></div>}
       {why ? <div className="tip-why">{why}</div> : first && (
         <div className="tip-pv">
           <CoinsLine p={first} />
-          {lo != null && <div className="pv-dmg">{lo}–{hi} <small>damage{dmgs.length > 1 ? ' (by target)' : ''}</small></div>}
-          {first.heal && <div className="pv-heal">+{first.heal[0]}–{first.heal[1]} <small>heal</small></div>}
-          {first.shield && <div className="pv-shield">+{first.shield[0]}–{first.shield[1]} <small>shield</small></div>}
+          {[...byT].slice(0, 4).map(([id, e]) => <div key={id} className="pv-land">{unitName(f, id)}: <b>{estStr(e)}</b> dmg</div>)}
+          {byT.size > 4 && <div className="pv-hint">and {byT.size - 4} more: hover a target</div>}
+          {first.healEst && <div className="pv-heal">+{estStr(first.healEst)} <small>heal</small></div>}
+          {first.shieldEst && <div className="pv-shield">+{estStr(first.shieldEst)} <small>shield</small></div>}
           {first.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: {pct(l.pct)} to land on {unitName(f, l.unit)}</div>)}
           {first.note && <div className="pv-note">{first.note}</div>}
-          <div className="pv-hint">{targets.size} target choice{targets.size === 1 ? '' : 's'} · click to arm, then click a lit target</div>
+          <div className="pv-hint">{targets.size} target choice{targets.size === 1 ? '' : 's'} · click to arm, then click a lit target · ⓘ or right-click: full details</div>
         </div>
       )}
+      {why && <div className="pv-hint">ⓘ or right-click: full details</div>}
     </div>
   );
 }
@@ -605,10 +617,10 @@ function CoinsLine({ p }: { p: ChoicePreview }) {
 
 function PreviewLine({ p, f }: { p: ChoicePreview; f: FightState }) {
   const bits: string[] = [];
-  if (p.dmgBy && Object.keys(p.dmgBy).length > 1) bits.push(Object.entries(p.dmgBy).map(([id, r]) => `${unitName(f, id)} ${r[0]}–${r[1]}`).join(', '));
-  else if (p.dmg) bits.push(`${p.dmg[0]}–${p.dmg[1]} dmg`);
-  if (p.heal) bits.push(`heal ${p.heal[0]}–${p.heal[1]}`);
-  if (p.shield) bits.push(`shield ${p.shield[0]}–${p.shield[1]}`);
+  if (p.estBy && Object.keys(p.estBy).length > 1) bits.push(Object.entries(p.estBy).map(([id, r]) => `${unitName(f, id)} ${estStr(r)}`).join(', '));
+  else if (p.est) bits.push(`${estStr(p.est)} dmg`);
+  if (p.healEst) bits.push(`heal ${estStr(p.healEst)}`);
+  if (p.shieldEst) bits.push(`shield ${estStr(p.shieldEst)}`);
   for (const l of p.land ?? []) bits.push(`${l.what} ${pct(l.pct)}`);
   if (p.note) bits.push(p.note);
   return <>{bits.join(' · ')}</>;
@@ -633,18 +645,18 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
           <div className="tc-name" style={u.family ? { color: FAMILY_COLOR[u.family] } : undefined}>{u.name} {u.side === 'foe' && (u.star ?? 1) > 1 && <span className="stars">{'★'.repeat(u.star!)}</span>}</div>
           <div className="tc-sub">{u.side === 'foe' ? `${u.family ?? ''} ${u.boss ? 'boss' : u.role ?? ''}` : `Level ${u.level} merc`} · {d.corpse ? `corpse ${d.hp} HP` : d.dd ? "Death's Door" : `${d.hp}/${d.maxHp} HP`}{d.shield ? ` · 🛡${d.shield}` : ''}</div>
           {(u.mods ?? []).length > 0 && <div className="tc-mods">{(u.mods ?? []).map((x, i) => <span key={x} title={u.side === 'foe' ? modTip(x) : traitTip(x)}>{i ? ' · ' : ''}{x}</span>)}</div>}
-          {u.side === 'foe' && u.family && <div className="tc-fam" title={familyTip(u.family)}>{familyTip(u.family).replace(/^[^:]+: /, '')}</div>}
+          {u.side === 'foe' && u.family && <div className={`tc-fam ${choice ? 'one' : ''}`} title={familyTip(u.family)}>{familyTip(u.family).replace(/^[^:]+: /, '')}</div>}
         </div>
       </div>
       {choice && (
         <div className="tc-pv">
           <div className="tc-pv-title">{choice.label}</div>
           {p && <CoinsLine p={p} />}
-          {p?.dmgBy && Object.keys(p.dmgBy).length > 1
-            ? Object.entries(p.dmgBy).map(([id, r]) => <div key={id} className="pv-dmg sm">{unitName(f, id)}: {r[0]}–{r[1]} <small>dmg</small></div>)
-            : p?.dmg && <div className="pv-dmg">{p.dmg[0]}–{p.dmg[1]} <small>damage</small></div>}
-          {p?.heal && <div className="pv-heal">+{p.heal[0]}–{p.heal[1]} <small>heal</small></div>}
-          {p?.shield && <div className="pv-shield">+{p.shield[0]}–{p.shield[1]} <small>shield</small></div>}
+          {p?.estBy && Object.keys(p.estBy).length > 1
+            ? Object.entries(p.estBy).map(([id, r]) => <div key={id} className="pv-dmg sm">{unitName(f, id)}: {r.min === r.max ? r.min : `${r.min}–${r.max}`}<span className="pv-avg">avg {r.avg}</span> <small>dmg</small></div>)
+            : p?.est && <div className="pv-dmg" title="Lowest–highest roll and the average, with this target's Defense, Block, Vulnerable and the rest">{p.est.min === p.est.max ? p.est.min : `${p.est.min}–${p.est.max}`}<span className="pv-avg">avg {p.est.avg}</span> <small>damage</small></div>}
+          {p?.healEst && <div className="pv-heal">+{estStr(p.healEst)} <small>heal</small></div>}
+          {p?.shieldEst && <div className="pv-shield">+{estStr(p.shieldEst)} <small>shield</small></div>}
           {p?.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> to land on {unitName(f, l.unit)}</div>)}
           {p?.note && <div className="pv-note">{p.note}</div>}
         </div>
@@ -728,18 +740,4 @@ const STAT_TIP: Record<string, string> = {
   LUK: 'Luck: speed coins and crits',
 };
 
-/** where an ability works and what it reaches, Darkest Dungeon style: the user's ranks (gold) and the target ranks (red foe / green ally) */
-export function Reach({ ab }: { ab: Ability }) {
-  const t = ab.rider?.target ?? ab.target, from = ab.from;
-  const to = t.ranks ?? [1, 2, 3, 4];
-  const area = t.area && t.area !== 'one';
-  const own = [4, 3, 2, 1].map(r => <i key={r} className={`${from.includes(r as 1) ? 'on' : ''} ${t.side === 'ally' && to.includes(r as 1) ? 'ally' : ''}`} />);
-  return (
-    <div className="reach" title="Left: the ranks this merc can use it from (rank 1 nearest the foe). Right: the foe ranks it can hit.">
-      <span className="rch-side">{own}</span>
-      <span className="rch-gap">{t.side === 'self' ? 'self' : t.side === 'ally' ? 'ally' : '▸'}</span>
-      <span className={`rch-side foe ${area && t.side === 'foe' ? 'area' : ''}`}>{[1, 2, 3, 4].map(r => <i key={r} className={t.side === 'foe' && to.includes(r as 1) ? 'on' : ''} />)}</span>
-      <span className="rch-words">{t.side === 'self' ? 'on itself' : `${area ? (t.area === 'all' ? 'hits all' : `${t.area}:`) : 'one'} ${t.side === 'ally' ? 'ally' : 'foe'}${area && t.area !== 'all' ? '' : ''} in rank${to.length > 1 ? 's' : ''} ${to.join(', ')}`}</span>
-    </div>
-  );
-}
+export { Reach } from './ability-info';

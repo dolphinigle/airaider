@@ -48,7 +48,7 @@ const mainHitOf = (u: Unit): HitSpec | undefined => u.abilities.find(a => a.hit)
 const DMG_TYPES: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
 
 /** a card with no hit still flips its coins when something in it scales with the flip */
-function needsFlip(effs: Effect[]): boolean {
+export function needsFlip(effs: Effect[]): boolean {
   return effs.some(e =>
     ((e.k === 'heal' || e.k === 'shield' || e.k === 'hurt') && e.power != null) || e.k === 'stack' || e.k === 'cashIn' ||
     (e.k === 'state' && e.state === 'frostguard') || (e.k === 'state' && e.state === 'guarded' && !!e.guardShield) ||

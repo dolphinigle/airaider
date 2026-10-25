@@ -14,6 +14,7 @@ import {
 import type { BuildingKey } from '../engine/types';
 import { plainDescribe as describe, TERM, injuryTip } from './glossary';
 import { abilityIcon, injuryIcon, type Manifest } from './look';
+import { EstTag, InfoDot, pressHandlers, useAbilityInfo } from './ability-info';
 import { BUILDINGS, stars, type BKey, type Pose } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, XpBar, byId, weekBadge } from './camp-ui';
 import { AiText, aiId, useAiWait } from './text-ai';
@@ -104,6 +105,7 @@ export function Barracks({ camp, sel, cs, m, onPick, onCmds, onSelect }: { camp:
 /** the merc sheet: sprite, stats, skills, the four equipped abilities (swap), traits, injuries, kit and locker, XP and Level up */
 export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: Camp; m: Manifest | null; cs: Choice[]; onPick: Pick; onCmds: Cmds }) {
   const info = u.career?.info;
+  const openInfo = useAbilityInfo(); // D-0212: ⓘ, right-click or long-press on any ability: its full details
   const [pose, setPose] = useState<Pose>('idle');
   const [swap, setSwap] = useState<string | null>(null);
   useEffect(() => setSwap(null), [u.id, u.equipped.join()]);
@@ -188,10 +190,11 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             if (!a) return <div key={i} className="ms-slot empty">empty slot</div>;
             const off = equipC(a.id);
             return (
-              <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={describe(a)}>
+              <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
                 <span className="mss-ico emo">{abilityIcon(a)}</span>
-                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}</small><span className="mss-d">{describe(a)}</span></div>
+                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}</small><EstTag u={u} ab={a} /><span className="mss-d">{describe(a)}</span></div>
                 {off && <button className="mss-x" title="Unequip" onClick={e => { e.stopPropagation(); onPick(off); }}>✕</button>}
+                <InfoDot req={{ u, ab: a }} className="mss-i" />
               </div>
             );
           })}
@@ -201,8 +204,8 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
           {known.map(a => {
             const can = live && (!!swap || !!equipC(a.id));
             return (
-              <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} disabled={!can} onClick={() => clickKnown(a)} title={describe(a)}>
-                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name}</span><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small>
+              <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} aria-disabled={!can} onClick={() => can && clickKnown(a)} title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
+                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name} <EstTag u={u} ab={a} /></span><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small><InfoDot req={{ u, ab: a }} />
               </button>
             );
           })}
@@ -244,6 +247,7 @@ function SkillName({ u, k }: { u: Unit; k: string }) {
 // ------------------------------------------------------------ Training Hall: level ups and the Lv 3 / Lv 5 skill pick
 
 export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m: Manifest | null; onPick: Pick }) {
+  const openInfo = useAbilityInfo();
   const live = camp.roster.filter(u => !u.dead);
   const ready = live.filter(u => levelsReady(u) > 0), rest = live.filter(u => !levelsReady(u));
   return (
@@ -282,11 +286,11 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                       const c = picks.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k.name);
                       const first = pickOffer(u, k.name)?.first ?? null; // D-0104: the pick shows the star and the Lv 1 card only
                       return (
-                        <button key={k.name} className={`pick-card s${starTier(k.star)}`} disabled={!c} onClick={() => c && onPick(c)}>
+                        <button key={k.name} className={`pick-card s${starTier(k.star)}`} aria-disabled={!c} onClick={() => c && onPick(c)} {...(first ? pressHandlers(openInfo, { u, ab: first }) : {})}>
                           <span className="pc-ico emo">{skillEmo(k.name)}</span>
                           <span className="pc-name">{k.name}</span>
                           <span className="stars">{stars(k.star)}</span>
-                          {first ? <span className="pc-abs" title={describe(first)}><span><span className="emo">{abilityIcon(first)}</span> <b>{first.name}</b></span><small>{describe(first)}</small><small>4 more cards, revealed by skill levels</small></span> : <span className="pc-abs"><span>check skill: coins on its checks</span></span>}
+                          {first ? <span className="pc-abs" title={describe(first)}><span><span className="emo">{abilityIcon(first)}</span> <b>{first.name}</b> <InfoDot req={{ u, ab: first }} /></span><EstTag u={u} ab={first} /><small>{describe(first)}</small><small>4 more cards, revealed by skill levels</small></span> : <span className="pc-abs"><span>check skill: coins on its checks</span></span>}
                           <span className="pc-go">{c ? 'Learn' : '—'}</span>
                         </button>
                       );
@@ -327,6 +331,7 @@ export function TicketCard({ t, children, i = 0 }: { t: Ticket; children?: React
 
 export function RecruitSheet({ u, m, pose = 'idle' }: { u: Unit; m: Manifest | null; pose?: Pose }) {
   const info = u.career?.info;
+  const openInfo = useAbilityInfo();
   return (
     <div className="rs">
       <div className="rs-fig" title={u.career?.image}><Figure u={u} m={m} pose={pose} /></div>
@@ -340,6 +345,13 @@ export function RecruitSheet({ u, m, pose = 'idle' }: { u: Unit; m: Manifest | n
           {(info?.checks ?? []).map(k => <span key={k.name} className="rs-sk check"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /> <span className="stars">{stars(k.star)}</span></span>)}
         </div>
         <div className="ms-traits">{(u.mods ?? []).map(t => <span key={t} className={`ms-trait sm k-${TRAITS[t]?.kind ?? 'x'}`} title={TRAITS[t]?.text}><span className="emo">{TRAITS[t]?.emoji ?? '•'}</span>{t}</span>)}</div>
+        {u.abilities.length > 0 && ( // the abilities it shows now; the rest stay hidden until skill levels reveal them (D-0104)
+          <div className="rs-abs">{u.abilities.map(a => (
+            <span key={a.id} className="rs-ab" title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
+              <span className="emo">{abilityIcon(a)}</span>{a.name} <EstTag u={u} ab={a} /> <InfoDot req={{ u, ab: a }} />
+            </span>
+          ))}</div>
+        )}
       </div>
     </div>
   );
@@ -666,6 +678,7 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
     ...Object.entries(a.career?.checks ?? {}).map(([k, v]) => ({ k, from: b.career?.checks[k] ?? 0, to: v })),
   ].filter(x => x.to > x.from);
   const fresh = a.abilities.filter(x => !b.abilities.some(y => y.id === x.id));
+  const openInfo = useAbilityInfo();
   const [beat, skip] = useBeats(coins.length + 3, 650, r.id);
   const landed = (k: string): number => coins.slice(0, Math.max(0, beat - 1)).filter(x => x === k).length;
   return (
@@ -696,7 +709,7 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
           {beat > coins.length + 1 && fresh.length > 0 && (
             <div className="lv-new">
               <div className="lv-new-h">New abilities</div>
-              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)}><span className="emo">{abilityIcon(x)}</span><b>{x.name}</b><small>{describe(x)}</small><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
+              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)} {...pressHandlers(openInfo, { u: a, ab: x })}><span className="emo">{abilityIcon(x)}</span><b>{x.name} <InfoDot req={{ u: a, ab: x }} /></b><EstTag u={a} ab={x} /><small>{describe(x)}</small><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
             </div>
           )}
           <div className="rv-hint">{beat >= coins.length + 3 ? 'Click to continue' : 'Click to skip'}</div>

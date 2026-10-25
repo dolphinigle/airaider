@@ -4,6 +4,7 @@ import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
 import { skillLabel } from '../engine/text';
+import { abilityDetails, abilityEstimate, estText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -170,7 +171,7 @@ export function describe(ab: Ability): string {
   return parts.join(' · ');
 }
 
-function kitBlock(f: FightState, u: Unit, cs: Choice[]): string[] {
+function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): string[] {
   const rank = f.lines[u.side].indexOf(u.id) + 1;
   return u.equipped.map(id => {
     const ab = u.abilities.find(a => a.id === id);
@@ -179,8 +180,32 @@ function kitBlock(f: FightState, u: Unit, cs: Choice[]): string[] {
     const offered = cs.some(c => c.cmd.t === 'ability' && c.cmd.ability === id);
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
     const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
-    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + skillLabel(ab) + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}`;
+    const est = estLine(abilityEstimate(u, ab, state));
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + skillLabel(ab) + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
   });
+}
+
+/** the plain estimate in one bit (D-0212): "dmg 0–10 · avg 5 · heal 2–6 · avg 4" */
+export function estLine(e: PlainEstimate): string {
+  return [e.dmg ? `dmg ${estText(e.dmg)}` : '', e.heal ? `heal ${estText(e.heal)}` : '', e.shield ? `shield ${estText(e.shield)}` : ''].filter(Boolean).join(' · ');
+}
+
+/** an ability's full details as text lines (the GUI's details panel, D-0212) */
+export function detailLines(u: Unit, ab: Ability, state?: GameState | null, target?: string, indent = '    '): string[] {
+  const d = abilityDetails(u, ab, { state, target });
+  const out = [`${ab.name} (${skillLabel(ab)})${d.mods.length ? ' {' + d.mods.join(', ') + '}' : ''}`, d.summary];
+  const est = [estLine(d.estimate), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
+  if (est) out.push(`Estimate: ${est}${d.hits > 1 ? ` (all ${d.hits} hits)` : ''}`);
+  out.push(`Ranks: ${d.fromText} → ${d.targets}`);
+  if (d.power) out.push(`Power: ${d.power}${d.type ? ', ' + d.type : ''}`);
+  if (d.coins) out.push(`Coins: ${d.coins.text} · ${pct(d.coins.headsPct)} heads each${d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}`);
+  for (const m of d.hitMods) out.push(`Hit: ${m}`);
+  for (const e of d.effects) out.push(`Effect: ${e.text}`);
+  if (d.rider) out.push(`Rider: ${d.rider.text}`);
+  const cost = [d.cooldown ? `cooldown ${d.cooldown} round${d.cooldown > 1 ? 's' : ''}` : 'no cooldown', d.uses ?? '', ...d.costs].filter(Boolean).join(' · ');
+  out.push(`Cost: ${cost}`);
+  for (const n of d.notes) out.push(`Note: ${n}`);
+  return out.map((l, i) => (i ? indent + '  ' : indent) + l);
 }
 
 // ------------------------------------------------------------ choices and the screen
@@ -188,14 +213,14 @@ function kitBlock(f: FightState, u: Unit, cs: Choice[]): string[] {
 export function choiceLine(state: GameState, c: Choice, n: number): string {
   const p = c.preview, bits: string[] = [];
   const name = (id: string): string => state.fight?.units[id]?.name ?? id;
-  if (p?.coins != null && (p.dmg || p.heal)) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}`);
-  if (p?.dmgBy && Object.keys(p.dmgBy).length > 1) {
-    const rs = Object.entries(p.dmgBy);
-    const same = rs.every(([, r]) => r[0] === rs[0]![1][0] && r[1] === rs[0]![1][1]);
-    bits.push(same ? `dmg ${rs[0]![1][0]}-${rs[0]![1][1]} each` : 'dmg ' + rs.map(([id, r]) => `${name(id)} ${r[0]}-${r[1]}`).join(', '));
-  } else if (p?.dmg) bits.push(`dmg ${p.dmg[0]}-${p.dmg[1]}`);
-  if (p?.heal) bits.push(`heal ${p.heal[0]}-${p.heal[1]}`);
-  if (p?.shield) bits.push(`shield ${p.shield[0]}-${p.shield[1]}`);
+  if (p?.coins != null && (p.est || p.healEst || p.shieldEst)) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}`);
+  if (p?.estBy && Object.keys(p.estBy).length > 1) { // D-0212: range and average, all hits summed
+    const rs = Object.entries(p.estBy);
+    const same = rs.every(([, r]) => estText(r) === estText(rs[0]![1]));
+    bits.push(same ? `dmg ${estText(rs[0]![1])} each` : 'dmg ' + rs.map(([id, r]) => `${name(id)} ${estText(r)}`).join(', '));
+  } else if (p?.est) bits.push(`dmg ${estText(p.est)}`);
+  if (p?.healEst) bits.push(`heal ${estText(p.healEst)}`);
+  if (p?.shieldEst) bits.push(`shield ${estText(p.shieldEst)}`);
   if (p?.land?.length) {
     const by = new Map<string, string[]>();
     for (const l of p.land) { const k = l.what; by.set(k, [...(by.get(k) ?? []), `${name(l.unit)} ${pct(l.pct)}`]); }
@@ -229,7 +254,7 @@ export function renderScreen(state: GameState, cs: Choice[]): string {
     if (f.acting) {
       const u = f.units[f.acting]!;
       out.push(`Acting: ${u.emoji} ${u.name} (rank ${f.lines.merc.indexOf(u.id) + 1}) · ${u.stats ? Object.entries(u.stats).map(([k, v]) => k + ' ' + v).join(' ') : ''}${u.mods?.length ? ' · traits ' + u.mods.join(', ') : ''}`);
-      out.push(...kitBlock(f, u, cs));
+      out.push(...kitBlock(state, f, u, cs));
     }
   }
   if (f?.result && sk) {

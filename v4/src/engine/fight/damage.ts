@@ -18,14 +18,18 @@ export const isMagicSkill = (skill: string): boolean => /magic$/.test(norm(skill
 
 /** attribute (avg of two, rounded half up) + skill level, capped by the kit (equipment.md); 'Generic' / unknown = STR at level 0 */
 export function coinsFor(u: Unit, ab: Pick<Ability, 'skill'>): number {
-  if (u.side !== 'merc') return 0;
+  return coinParts(u, ab).n;
+}
+/** the parts of coinsFor, for ability details (D-0212): attrs and their rounded average, skill level, kit bonus, kit cap */
+export function coinParts(u: Unit, ab: Pick<Ability, 'skill'>): { n: number; attrs: string[]; attr: number; level: number; bonus: number; cap: number | null; raw: number } {
+  if (u.side !== 'merc') return { n: 0, attrs: [], attr: 0, level: 0, bonus: 0, cap: null, raw: 0 };
   const sk = u.skills?.[ab.skill];
   const attrs = sk?.attrs?.length ? sk.attrs : (['STR'] as const);
-  const avg = attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length;
-  const h = H(u);
-  const n = Math.max(0, Math.floor(avg + 0.5) + (sk?.level ?? 0) + (h.skillCoins?.[ab.skill] ?? 0)); // Masterwork +2 to a skill (kit)
+  const attr = Math.floor(attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length + 0.5);
+  const level = sk?.level ?? 0, bonus = H(u).skillCoins?.[ab.skill] ?? 0; // Masterwork +2 to a skill (kit)
+  const raw = Math.max(0, attr + level + bonus);
   const cap = kitCoinCap(u);
-  return cap != null ? Math.min(n, cap) : n;
+  return { n: cap != null ? Math.min(raw, cap) : raw, attrs: [...attrs], attr, level, bonus, cap, raw };
 }
 /** the worn kit's coin cap on battle flips, Masterwork's +2 max coins included (equipment.md); null with no kit level */
 export function kitCoinCap(u: Unit): number | null {

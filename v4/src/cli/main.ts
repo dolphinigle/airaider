@@ -4,10 +4,10 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { createInterface } from 'node:readline/promises';
 import { fileURLToPath } from 'node:url';
-import { choices, newGame, start, step } from '../engine/index';
-import type { Choice, FightKind, GameEvent, GameState, Mode } from '../engine/types';
+import { abilityEstimate, choices, levelsReady, levelUpPicks, newGame, pickOffer, start, step } from '../engine/index';
+import type { Ability, Choice, FightKind, GameEvent, GameState, Mode, Unit } from '../engine/types';
 import { autoPick, campaignPick, newMem } from './policy';
-import { describe, eventLine, renderScreen } from './screen';
+import { describe, detailLines, estLine, eventLine, renderScreen } from './screen';
 import { FOE_MODS, splitMod } from '../engine/data/foes';
 import { aiRequests } from '../engine/index';
 import { settle, type AiOptions, type RecruitSkills } from '../ai/index';
@@ -106,6 +106,38 @@ async function autoWeeks(state: GameState, weeks: number, quiet: boolean): Promi
   return state;
 }
 
+/** info <key>: a choice id (aN: vs its target), e<k> on an open merc screen, or an ability name (acting merc first, then every unit, roster, recruits) */
+function infoAbility(state: GameState, key: string): void {
+  const f = state.fight && !state.fight.result ? state.fight : null;
+  const ch = /^a\d+$/.test(key) ? choices(state).find(c => c.id === key) : undefined;
+  if (ch && ch.cmd.t === 'ability' && f) {
+    const u = f.units[ch.cmd.unit]!, a = u.abilities.find(x => x.id === (ch.cmd as { ability: string }).ability)!;
+    console.log(detailLines(u, a, state, ch.cmd.target, '').join('\n'));
+    return;
+  }
+  const camp = state.campaign, open = camp?.open?.startsWith('merc:') ? camp.roster.find(u => u.id === camp.open!.slice(5)) : undefined;
+  const ek = /^e(\d+)$/.exec(key);
+  if (ek && open) { const a = open.abilities[Number(ek[1]) - 1]; if (a) { console.log(detailLines(open, a, state, undefined, '').join('\n')); return; } }
+  const units: Unit[] = [];
+  if (f?.acting) units.push(f.units[f.acting]!);
+  if (f) units.push(...Object.values(f.units));
+  if (open) units.push(open);
+  if (camp) units.push(...camp.roster, ...(camp.pending ?? []).flatMap(p => (p.unit ? [p.unit] : [])));
+  const low = key.toLowerCase();
+  for (const u of units) {
+    const a: Ability | undefined = u.abilities.find(x => x.name.toLowerCase() === low) ?? u.abilities.find(x => x.name.toLowerCase().includes(low));
+    if (a) { console.log(`${u.name}:\n${detailLines(u, a, state, undefined, '').join('\n')}`); return; }
+  }
+  for (const u of camp?.roster ?? []) { // a level-up pick's first card (the Training Hall shows it, D-0104)
+    if (!u.career || !levelsReady(u)) continue;
+    for (const p of levelUpPicks(u)) {
+      const a = pickOffer(u, p)?.first;
+      if (a && (a.name.toLowerCase() === low || a.name.toLowerCase().includes(low))) { console.log(`${u.name} (Lv ${u.level + 1} pick, ${p}):\n${detailLines(u, a, state, undefined, '').join('\n')}`); return; }
+    }
+  }
+  console.log(`! No ability "${key}" here.`);
+}
+
 async function main(): Promise<void> {
   const { cmd, rest, flags } = parseArgs(process.argv.slice(2));
   const path = flags.save ? resolve(process.cwd(), flags.save) : DEFAULT_SAVE;
@@ -121,15 +153,19 @@ async function main(): Promise<void> {
       console.log(renderScreen(state, choices(state)));
       return;
     }
-    case 'info': { // every unit's full kit and what each foe mod does (a GUI's tooltips, as text)
+    case 'info': { // every unit's full kit and what each foe mod does (a GUI's tooltips, as text); info <ability|aN|eK>: one ability's full details (D-0212)
       state = load(path);
+      if (rest.length) { infoAbility(state, rest.join(' ')); return; }
       const f = state.fight;
-      if (!f) return;
+      if (!f || f.result) { const camp = state.campaign, open = camp?.open?.startsWith('merc:') ? camp.roster.find(u => u.id === camp.open!.slice(5)) : undefined;
+        if (open) for (const a of open.abilities) console.log(detailLines(open, a, state).join('\n'));
+        else console.log('info <ability name>: an ability\'s full details (open a merc screen, m<n>, for all of its abilities)');
+        if (!f) return; }
       for (const u of Object.values(f.units).filter(x => !x.dead || x.corpse)) {
         console.log(`${u.emoji} ${u.name}${u.side === 'foe' ? ` (${u.role}${u.family ? ', ' + u.family : ''}) speed ${u.speed}` : ''} · Defense ${Object.entries(u.resist.defense).filter(([, v]) => v).map(([k, v]) => `${k} ${Math.round(v * 100)}%`).join(' ') || 'none'} · resist debuff ${Math.round(u.resist.debuff * 100)}% stun ${Math.round(u.resist.stun * 100)}% move ${Math.round(u.resist.move * 100)}%`);
         for (const m of u.mods ?? []) { const { base, plus } = splitMod(m), d = FOE_MODS[base]; if (d) console.log(`    [${m}] ${plus ? d.text[1] ?? d.text[0] : d.text[0]}`); }
         const kit = u.side === 'merc' ? u.abilities.filter(a => u.equipped.includes(a.id)) : u.abilities;
-        for (const a of kit) console.log(`    • ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}`);
+        for (const a of kit) { const e = estLine(abilityEstimate(u, a, state)); console.log(`    • ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${e ? ` · ${e}` : ''}`); }
       }
       return;
     }
@@ -189,7 +225,7 @@ async function main(): Promise<void> {
     case 'prompts': renderPrompts(flags); return;
     case 'recruits': await recruitLab(flags, AI); return;
     default:
-      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider sonnet]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info [ability name | aN | eK] | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider sonnet]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
   }
 }
 

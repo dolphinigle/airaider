@@ -180,7 +180,7 @@ export function withRider(card: Ability, atk: Ability): Ability {
   return {
     ...card, skill: atk.skill, target: atk.target,
     hit: { ...h, power: Math.round(atk.hit!.power * P.supportRider * 1000) / 1000 }, effects: [],
-    rider: { target: card.target, effects: card.effects, atkFrom: [...atk.from] as Rank[], skill: card.skill },
+    rider: { target: card.target, effects: card.effects, atkFrom: [...atk.from] as Rank[], skill: card.skill, atkName: atk.name },
   };
 }
 

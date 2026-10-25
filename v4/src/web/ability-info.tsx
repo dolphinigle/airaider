@@ -1,0 +1,121 @@
+// Ability details (D-0212): one panel, opened from every place an ability shows (fight buttons, merc sheet, equip swap, level-up reveals,
+// skill-pick cards, recruit sheets) by an ⓘ, a right-click or a long-press. Every number comes from the engine's abilityDetails.
+import { createContext, useContext, useEffect, useState, type ReactNode, type MouseEvent, type TouchEvent } from 'react';
+import { abilityDetails, skillLabel, type Ability, type Estimate, type GameState, type Unit } from '../engine/index';
+import { STATUS_HELP } from './glossary';
+import { abilityIcon, pct, statusEmoji } from './look';
+
+export interface InfoReq { u: Unit; ab: Ability; state?: GameState | null; target?: string }
+const InfoCtx = createContext<(r: InfoReq) => void>(() => {});
+export const useAbilityInfo = (): ((r: InfoReq) => void) => useContext(InfoCtx);
+
+export function AbilityInfoProvider({ children }: { children: ReactNode }) {
+  const [req, setReq] = useState<InfoReq | null>(null);
+  return (
+    <InfoCtx.Provider value={setReq}>
+      {children}
+      {req && <AbilityPanel req={req} onClose={() => setReq(null)} />}
+    </InfoCtx.Provider>
+  );
+}
+
+/** "0–10 · avg 5" (one number when it can't vary) */
+export const estStr = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`} · avg ${Math.round(e.avg * 10) / 10}`;
+
+let press: ReturnType<typeof setTimeout> | null = null; // one long-press at a time
+const unpress = (): void => { if (press) clearTimeout(press); press = null; };
+/** right-click and long-press open the details (spread onto the element that shows the ability; no hook, so usable in lists) */
+export function pressHandlers(open: (r: InfoReq) => void, req: InfoReq): { onContextMenu: (e: MouseEvent) => void; onTouchStart: (e: TouchEvent) => void; onTouchEnd: () => void; onTouchMove: () => void } {
+  return {
+    onContextMenu: e => { e.preventDefault(); e.stopPropagation(); unpress(); open(req); },
+    onTouchStart: () => { unpress(); press = setTimeout(() => { press = null; open(req); }, 500); },
+    onTouchEnd: unpress, onTouchMove: unpress,
+  };
+}
+export const useInfoGestures = (req: InfoReq): ReturnType<typeof pressHandlers> => pressHandlers(useAbilityInfo(), req);
+
+/** the ⓘ: a click opens the details and does nothing else (it sits on buttons that equip or arm) */
+export function InfoDot({ req, className = '' }: { req: InfoReq; className?: string }) {
+  const open = useAbilityInfo();
+  return (
+    <span role="button" tabIndex={0} className={`ab-info ${className}`} title="Ability details (or right-click / long-press)"
+      onClick={e => { e.stopPropagation(); e.preventDefault(); open(req); }}
+      onMouseDown={e => e.stopPropagation()}
+      onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.stopPropagation(); e.preventDefault(); open(req); } }}>ⓘ</span>
+  );
+}
+
+/** a small plain estimate line for sheets and buttons: "⚔ 0–10 · avg 5" */
+export function EstTag({ u, ab, state, className = '' }: { u: Unit; ab: Ability; state?: GameState | null; className?: string }) {
+  const e = abilityDetails(u, ab, { state }).estimate;
+  const bits = [e.dmg ? `dmg ${estStr(e.dmg)}` : '', e.heal ? `heal ${estStr(e.heal)}` : '', e.shield ? `shield ${estStr(e.shield)}` : ''].filter(Boolean); // the fight buttons' words
+  if (!bits.length) return null;
+  return <span className={`est-tag ${className}`} title={`${e.dmg ? 'Damage' : e.heal ? 'Heal' : 'Shield'}: lowest–highest roll · the average (no target modifiers)`}>{bits.join(' · ')}</span>;
+}
+
+/** where an ability works and what it reaches, Darkest Dungeon style: the user's ranks (gold) and the target ranks (red foe / green ally) */
+export function Reach({ ab }: { ab: Ability }) {
+  const t = ab.rider?.target ?? ab.target, from = ab.from;
+  const to = t.ranks ?? [1, 2, 3, 4];
+  const area = t.area && t.area !== 'one';
+  const own = [4, 3, 2, 1].map(r => <i key={r} className={`${from.includes(r as 1) ? 'on' : ''} ${t.side === 'ally' && to.includes(r as 1) ? 'ally' : ''}`} />);
+  return (
+    <div className="reach" title="Left: the ranks this merc can use it from (rank 1 nearest the foe). Right: the foe ranks it can hit.">
+      <span className="rch-side">{own}</span>
+      <span className="rch-gap">{t.side === 'self' ? 'self' : t.side === 'ally' ? 'ally' : '▸'}</span>
+      <span className={`rch-side foe ${area && t.side === 'foe' ? 'area' : ''}`}>{[1, 2, 3, 4].map(r => <i key={r} className={t.side === 'foe' && to.includes(r as 1) ? 'on' : ''} />)}</span>
+      <span className="rch-words">{t.side === 'self' ? 'on itself' : `${area ? (t.area === 'all' ? 'every' : `${t.area}:`) : 'one'} ${t.side === 'ally' ? 'ally' : 'foe'} in rank${to.length > 1 ? 's' : ''} ${to.join(', ')}`}</span>
+    </div>
+  );
+}
+
+function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
+  const { u, ab, state, target } = req;
+  const d = abilityDetails(u, ab, { state, target });
+  useEffect(() => {
+    const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [onClose]);
+  const e = d.estimate;
+  return (
+    <div className="abi-ov" onClick={onClose} onContextMenu={ev => { ev.preventDefault(); onClose(); }}>
+      <div className="abi-panel" role="dialog" aria-label={`${d.name} details`} onClick={ev => ev.stopPropagation()}>
+        <div className="abi-head">
+          <span className="abi-ico emo">{abilityIcon(ab)}</span>
+          <div className="abi-t">
+            <div className="abi-name">{d.name}</div>
+            <div className="abi-sub">{skillLabel(ab)}{d.mods.length ? ` · ${d.mods.join(', ')}` : ''} · {u.name}</div>
+          </div>
+          <button className="x" onClick={onClose} aria-label="Close">✕</button>
+        </div>
+        <div className="abi-sum">{d.summary}</div>
+        {(e.dmg || e.heal || e.shield) && (
+          <div className="abi-est">
+            {e.dmg && <div className="abi-e dmg"><b>{estStr(e.dmg)}</b><small>damage{d.hits > 1 ? ` (all ${d.hits} hits)` : ''}{e.vsDmg ? ', plain' : ''}</small></div>}
+            {e.vsDmg && <div className="abi-e dmg vs"><b>{estStr(e.vsDmg)}</b><small>vs {e.vs}</small></div>}
+            {e.heal && <div className="abi-e heal"><b>{estStr(e.heal)}</b><small>heal</small></div>}
+            {e.shield && <div className="abi-e shield"><b>{estStr(e.shield)}</b><small>shield</small></div>}
+            <div className="abi-e-note">lowest–highest roll · the average roll</div>
+          </div>
+        )}
+        <Reach ab={ab} />
+        <dl className="abi-rows">
+          <dt>Ranks</dt><dd>{d.fromText} → {d.targets}</dd>
+          {d.power && <><dt>Power</dt><dd>{d.power}{d.type ? ` · ${d.type}` : ''}</dd></>}
+          {d.coins && <><dt>Coins</dt><dd>{d.coins.text} · {pct(d.coins.headsPct)} heads each{d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}</dd></>}
+          {d.hitMods.length > 0 && <><dt>Hit</dt><dd>{d.hitMods.map((m, i) => <div key={i}>{m}</div>)}</dd></>}
+          {d.effects.length > 0 && <><dt>Effects</dt><dd>{d.effects.map((l, i) => (
+            <div key={i} className="abi-fx" title={l.status ? STATUS_HELP[l.status] : undefined}>
+              {l.status && <span className="emo">{statusEmoji(l.status)} </span>}{l.text}
+            </div>
+          ))}</dd></>}
+          {d.rider && <><dt>Attack</dt><dd>{d.rider.text}</dd></>}
+          <dt>Cost</dt><dd>{[d.cooldown ? `cooldown ${d.cooldown} round${d.cooldown > 1 ? 's' : ''}` : 'no cooldown', d.uses ?? '', ...d.costs].filter(Boolean).join(' · ')}</dd>
+          {d.notes.length > 0 && <><dt>Notes</dt><dd>{d.notes.map((n, i) => <div key={i}>{n}</div>)}</dd></>}
+        </dl>
+        <div className="abi-hint">Esc or click outside to close</div>
+      </div>
+    </div>
+  );
+}

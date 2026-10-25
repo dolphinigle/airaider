@@ -2,9 +2,10 @@
 
 import { P } from '../params';
 import type { Ability, Choice, ChoicePreview, Command, DamageType, Effect, LandPreview, Unit } from '../types';
-import { BAD_STATES, BAD_TOKENS, active, ceil, hasTok, order, plusHeld, tokPot, type Ctx } from './core';
+import { BAD_STATES, BAD_TOKENS, active, ceil, hasTok, order, tokPot, type Ctx } from './core';
 import { H } from './hooks';
-import { coinsFor, finish, guardMult, headsChance, healReceived, offense, type Buffs } from './damage';
+import { coinsFor, finish, guardMult, headsChance, healReceived, offense } from './damage';
+import { castOutcomes, damageEstimate, findHeal, findShield, healEstimate, hitOutcomes, peekBuffs, shieldEstimate } from './estimate';
 import { foeHit } from './resolve';
 import { badKinds, defense, landPct, pinned } from './statuses';
 import { atRank, attackReady, guardOf, setKey, supportOnly, targetSets, usable, type TargetSet } from './targeting';
@@ -84,14 +85,7 @@ export function mercChoices(c: Ctx, u: Unit): Choice[] {
   return out;
 }
 
-/** the held tokens an action would use, unspent */
-function peekBuffs(u: Unit, ab: Ability): Buffs {
-  const attack = !!ab.hit;
-  return {
-    str: attack ? tokPot(u, 'strength') : 0, weak: attack ? tokPot(u, 'weak') : 0, keen: attack ? tokPot(u, 'keen') : 0, keenPlus: attack && plusHeld(u, 'keen'),
-    bless: tokPot(u, 'blessed') - tokPot(u, 'cursed'), emp: tokPot(u, 'empowered'), ling: hasTok(u, 'lingering'),
-  };
-}
+const viaGuardHit = (c: Ctx, u: Unit, ab: Ability, t: Unit): Unit => ((ab.target.area ?? 'one') === 'one' && t.side !== u.side ? guardOf(c, t, u) : t);
 
 function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | null): ChoicePreview {
   const p: ChoicePreview = { targets: [...new Set([...ts.ids, ...(ally?.ids ?? [])])] };
@@ -107,11 +101,16 @@ function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | 
     const sp = hit.mods?.find(m => m.k === 'whileStealth');
     const power = sp && sp.k === 'whileStealth' && u.states.some(s => s.kind === 'stealth') ? sp.power : hit.power;
     p.dmgBy = {};
+    p.estBy = {};
     const single = (ab.target.area ?? 'one') === 'one';
+    const outs = hitOutcomes(c, u, ab, b, main), piercing = !!H(u).piercing, dodgers: string[] = [];
     ts.ids.forEach((id, i) => {
       const t0 = c.f.units[id]!, t = single && t0.side !== u.side ? guardOf(c, t0, u) : t0; // a guard takes single-target hits
       if (t !== t0) p.note = `${t.name} guards ${t0.name}`;
       const share = ts.shares[i] ?? 1;
+      const { pre: _pre, ...est } = damageEstimate(c, u, { ...ab, hit: { ...hit, power } }, t, outs, b, { share, type }); void _pre;
+      p.estBy![t.id] = est;
+      if (!t.corpse && t.side !== u.side && !piercing && hasTok(t, 'dodge')) dodgers.push(`${t.name} may dodge (${Math.round(tokPot(t, 'dodge') * 100)}%)`);
       const at = (h: number): number => {
         const base = (u.side === 'merc' ? h * power * P.hit : foeHit(u, hit)) * share * (1 + b.emp);
         const pre = offense(c, u, ab, hit, t, base, b, false);
@@ -120,7 +119,15 @@ function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | 
       p.dmgBy![t.id] = [at(0), at(coins)];
     });
     p.dmg = p.dmgBy[main.id] ?? Object.values(p.dmgBy)[0];
+    p.est = p.estBy[main.id] ?? p.estBy[viaGuardHit(c, u, ab, main).id] ?? Object.values(p.estBy)[0];
+    if (dodgers.length) p.note = [p.note, ...dodgers].filter(Boolean).join(' · ');
   }
+  const effs = ab.effects.concat(ab.rider?.effects ?? []);
+  const flipOuts = ab.hit ? hitOutcomes(c, u, ab, b, main) : castOutcomes(c, u, ab, b);
+  const recvOf = (to: string | undefined, inRider: boolean): Unit => (to === 'self' ? u : inRider && ally ? c.f.units[ally.ids[0]!]! : ab.target.side === 'self' ? u : main);
+  const he = findHeal(effs), se = findShield(effs);
+  if (he) { const inR = !!ab.rider?.effects.includes(he); p.healEst = healEstimate(u, ab, he, recvOf(he.to, inR), flipOuts, b, true, inR ? { target: ab.rider!.target } : ab); }
+  if (se) { const inR = !!ab.rider?.effects.includes(se); p.shieldEst = shieldEstimate(u, ab, se, recvOf(se.to, inR), flipOuts, b, inR ? { target: ab.rider!.target } : ab); }
   const heal = ab.effects.concat(ab.rider?.effects ?? []).find((e): e is Extract<Effect, { k: 'heal' }> => e.k === 'heal');
   if (heal && (heal.power != null || heal.flat != null || heal.maxHpShare != null)) {
     const recv = heal.to === 'self' ? u : ally ? c.f.units[ally.ids[0]!]! : ab.target.side === 'self' ? u : main;

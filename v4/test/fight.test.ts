@@ -298,7 +298,7 @@ describe('support rider and heal caps (D-0121 → D-0173, D-0115 → D-0178)', (
     expect(r.hit?.power).toBeCloseTo(0.84);
     expect(r.target).toEqual(atk.target);
     expect(r.from).toEqual([1, 2, 3]); // the support keeps its own ranks; the attack joins from its own
-    expect(r.rider).toEqual({ target: { side: 'self' }, effects: brace.effects, atkFrom: [1, 2] });
+    expect(r.rider).toEqual({ target: { side: 'self' }, effects: brace.effects, atkFrom: [1, 2], skill: 'Defender', atkName: atk.name });
   });
   it('merc heals cap at 15% of max HP (area half); the ally ×0.8 is baked into the cards by the data port', () => {
     const heal: Ability = { id: 'Doc|Mend', name: 'Mend', skill: 'Doc', from: [1, 2, 3, 4], target: { side: 'ally' }, effects: [{ k: 'heal', maxHpShare: 0.5 }] };

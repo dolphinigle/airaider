@@ -65,6 +65,6 @@ export function withRider(u: Unit, ab: Ability): Ability {
   return {
     ...ab, skill: best.skill, target: best.target,
     hit: { ...best.hit!, power: +(P.supportRider * best.hit!.power).toFixed(3) },
-    effects: [], rider: { target: ab.target, effects: ab.effects, atkFrom: [...best.from] },
+    effects: [], rider: { target: ab.target, effects: ab.effects, atkFrom: [...best.from], skill: ab.skill, atkName: best.name },
   };
 }
