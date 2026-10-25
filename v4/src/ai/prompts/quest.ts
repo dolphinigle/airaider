@@ -12,13 +12,13 @@ export function questPrompt(r: Req): AiPrompt {
   // designer 2026-10-25: simpler hooks, one plain line ("Bandits infest a deep cave rumoured full of riches!"); one dealt word, used plainly
   const user = [
     'Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:',
-    '"Bandits infest a deep cave rumoured full of riches!" "Skeletons rise from the old well!"',
+    '"Bandits infest a deep cave rumoured full of riches!" "Hunt the wolf that drags off the miller\'s goats!"',
     '',
     `A quest notice on the company's board. Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place.toLowerCase()}. The job: ${GOAL[r.goal] ?? r.goal}.`,
-    `It may mention ${r.atoms[0]}, as a plain thing in the place.`,
+    `The hook or the image may mention ${r.atoms[0]}, as a plain thing in the place.`,
     '',
-    "title: the card's headline, 2 to 4 plain words.",
-    "hook: the card's text, a single plain clause under 14 words ending in \"!\": the foes, the place, and the danger or the prize that draws a mercenary.",
+    "title: the card's headline, 2 to 4 plain words naming the foes, the place or the prize.",
+    "hook: the card's text, a single plain clause under 14 words ending in \"!\": the foes, the place, and the job: the danger to stop or the prize to take.",
     "emoji: the card's icon, one emoji.",
     'image: a picture prompt for an image model, one plain sentence under 30 words: the place, the light, the foes, one striking detail.',
   ].join('\n');
