@@ -80,7 +80,7 @@ export interface StateInst {
   potency?: number;     // riposte: share of a hit; frostguard: Chilled potency (flipped at cast); leech: share
   source?: string;      // unit id: the guard for 'guarded', the applier otherwise
   survive?: number;     // stealth: damaging actions it survives (Lasting Hide 1)
-  guardShield?: number; // guarded: the guard gains this × the ability's flip as shield per attack it takes for the ward (Hardening Guard)
+  guardShield?: number; // guarded: the guard gains this × the ability's flip as shield per attack it takes for the ward (Guard Ally and Brace)
   then?: Effect[];      // hangover when it ends (Stress-Proof Drink → 1 Weak)
   coins?: number;       // riposte (merc): coins flipped when it strikes back
   fresh?: boolean;      // gained during the holder's own turn: skips that turn's end tick
@@ -187,11 +187,11 @@ export interface Amount {
 export type Effect =
   // --- statuses
   | { k: 'token'; token: TokenKind; plus?: boolean; copies?: number; to?: EffectTo; chance?: number;
-      copiesPerThirdHpLost?: boolean;   // Wounded Fury: + 1 copy per third of the user's HP lost (cap by tokenCap) (D-0204 F9)
+      copiesPerThirdHpLost?: boolean;   // Desperate Rage: + 1 copy per third of the user's HP lost (cap by tokenCap) (D-0204 F9)
       then?: Effect[] }                 // hangover on the receiver when its last copy goes (D-0204 F16)
   | { k: 'state'; state: StateKind; turns?: number; potency?: number; to?: EffectTo; chance?: number;
       survive?: number;                 // stealth: damaging actions it survives (Lasting Hide)
-      guardShield?: number;             // guarded: shield share per attack the guard takes for it (Hardening Guard)
+      guardShield?: number;             // guarded: shield share per attack the guard takes for it (Guard Ally and Brace)
       then?: Effect[] }
   | { k: 'stack'; stack: StackKind; to?: EffectTo;
       share?: number;                   // potency = ceil(share × this ability's actual hit on that target); default P.dotShare / P.shockedShare
@@ -216,17 +216,17 @@ export type Effect =
   | { k: 'swapPair' }                           // a 'pair' of allies swap places (Swap Allies)
   // --- removal and conversion
   | { k: 'cleanse'; what: 'all' | 'one' | StatusKey[]; to?: EffectTo } // removes bad statuses: all of them, one (one token kind / state / stack kind, F14), or the listed kinds (all tiers, all instances)
-  | { k: 'end'; what: StatusKey[]; to?: EffectTo }  // ends these statuses, good or bad (Catch Breath ends your Strength; Grapple Slam ends Grappled)
+  | { k: 'end'; what: StatusKey[]; to?: EffectTo }  // ends these statuses, good or bad ("Heal Self, End Rage" ends your Strength; Grapple Slam ends Grappled)
   | { k: 'burst'; stack: StackKind; to?: EffectTo } // sum of potency × count of every instance of that stack, dealt (or healed) now; all end (Burst Bleed, Instant Regen)
   | { k: 'cashIn'; what: StatusKey | 'bad'; per: 'copy' | 'instance' | 'kind'; heal?: number; shield?: number; gainTo: 'target' | 'self'; to?: EffectTo }
-      // removes the status from each `to` unit; per removed copy/instance/kind: heal / shield (× flip) to the target or to you, summed (Chill Into Shield, Cash In Blessings, Shrug Off and Heal)
+      // removes the status from each `to` unit; per removed copy/instance/kind: heal / shield (× flip) to the target or to you, summed (Chill Into Shield, Cash In Blessings, Cure and Heal Self)
   | { k: 'spread'; stack: StackKind }            // the main target's instances of the stack, as they stood before this hit, are copied onto its neighbours (Spread Shock)
   // --- conditionals and triggers
   | { k: 'if'; cond: Condition; then: Effect[]; else?: Effect[] } // e.g. Grapple Slam: if target has grappled → stun + end grappled
   | { k: 'onKill'; then: Effect[]; carry?: boolean; keepStealth?: boolean } // on a kill by this action: effects (on the user unless they say), carry the hit to the next foe in reach, keep Stealth
   | { k: 'executeBelow'; share: number }         // after the hit, a foe under share of max HP dies outright
   // --- tempo
-  | { k: 'cooldowns'; delta: number; to?: EffectTo } // the user's other cooldowns (to 'self') or the target's (to 'target') change by delta (Cut Cooldowns −2, Encore −1)
+  | { k: 'cooldowns'; delta: number; to?: EffectTo } // the user's other cooldowns (to 'self') or the target's (to 'target') change by delta (Cut Cooldowns −2, Ally Repeats Next Action −1)
   | { k: 'extraTurn'; to?: EffectTo }            // the target ally acts again right after this turn (Order Ally to Act Again)
   // --- stress (D-0150)
   | { k: 'stress'; n: number; to?: EffectTo }    // + adds stress (foe stress attacks), − relieves (Calm Ally); scaled by P.stressFoeSingle/All in data
@@ -246,7 +246,7 @@ export interface AbilityCost {
   usesFight?: number;      // uses per fight
   usesQuest?: number;      // uses per quest (Carousing bottles)
   stress?: number;         // stress paid on use (Dark Magic, D-0072)
-  hpShare?: number;        // share of max HP paid on use, never below 1 HP (Blood Rage 0.2)
+  hpShare?: number;        // share of max HP paid on use, never below 1 HP (Self-Wounding Rage 0.2)
 }
 
 /** Coin-level ability mods (E-0017 migration §Mods; equipment.md Masterwork). */

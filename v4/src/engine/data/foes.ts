@@ -134,7 +134,7 @@ export const ROLES: Record<Role, RoleDef> = {
   Striker: { ranks: R(3, 4), size: 1, dmg: 1.1, t: 1.0, hpOld: 0.8, pools: { human: ['Shooting'], monster: ['Venom', 'Shooting'] },
     fixed: { human: k('Shooting', 'Aimed Shot', 'Back-Rank Shot', 'Close Shot'), monster: [...k('Venom', 'Spit Venom'), ...k('Shooting', 'Aimed Shot')] } },
   Caster: { ranks: R(3, 4), size: 1, dmg: 0.7, t: 0.9, hpOld: 0.8, pools: { human: ['Dark', 'Frost'], monster: ['Horror', 'Venom'] },
-    fixed: { human: [...k('Dark', 'Seeking Shadow', 'Curse of Weakness', 'Curse of Exposure'), ...k('Frost', 'Ice Shard')], monster: [...k('Horror', 'Gaze of Doubt'), ...k('Venom', 'Blight Cloud', 'Spit Venom')] } },
+    fixed: { human: [...k('Dark', 'Marked-Seeking Bolt', 'Curse of Weakness', 'Curse of Exposure'), ...k('Frost', 'Ice Shard')], monster: [...k('Horror', 'Gaze of Doubt'), ...k('Venom', 'Blight Cloud', 'Spit Venom')] } },
   Horror: { ranks: R(2, 3, 4), size: 1, dmg: 0.5, t: 0.9, hpOld: 0.8, horror: true, pools: { human: ['Horror'], monster: ['Horror'] },
     fixed: { human: k('Horror', 'Dread Whisper', 'Wail', 'Gaze of Doubt'), monster: k('Horror', 'Dread Whisper', 'Wail', 'Gaze of Doubt') } },
   Marker: { ranks: R(2, 3), size: 1, dmg: 0.6, t: 0.8, hpOld: 0.8, setup: 'marked', pools: { human: ['Dirty Fighting', 'Throwing'], monster: ['Beast Blood'] },

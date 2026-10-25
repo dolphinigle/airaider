@@ -7,8 +7,8 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 Tendai, a mercenary: human woman, ex-bandit These are the moves they fight with, each by a plain name that says what it does, then (in brackets) their weapon or school:
 - Deep Lunge (Single Weapon)
 - Advancing Lunge (Single Weapon)
-- Parrying Strike (Single Weapon)
-- Feinting Strike (Single Weapon)
+- Shielding Strike (Single Weapon)
+- Exposing Slash (Single Weapon)
 - Strike and Riposte (Single Weapon)
 - Yank Forward (Dirty Fighting)
 - Exposing Strike (Dirty Fighting)
@@ -17,14 +17,14 @@ Tendai, a mercenary: human woman, ex-bandit These are the moves they fight with,
 - Strike the Marked (Dirty Fighting)
 - Consume Curses (Dark)
 - Dark Heal (Dark)
-- Seeking Shadow (Dark)
+- Marked-Seeking Bolt (Dark)
 - Curse of Exposure (Dark)
 - Curse of Marking (Dark)
 - Strike and Riposte (Retaliation)
 - Weakening Strike Back (Retaliation)
 - Shoot Back at Attacker (Retaliation)
 - Stunning Counter (Retaliation)
-- Provoke (Retaliation)
+- Taunt and Riposte (Retaliation)
 - Healing Mist (Alchemy)
 - Poison Flask (Alchemy)
 - Healing Potion (Alchemy)
@@ -56,8 +56,8 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
             "enum": [
               "Deep Lunge (Single Weapon)",
               "Advancing Lunge (Single Weapon)",
-              "Parrying Strike (Single Weapon)",
-              "Feinting Strike (Single Weapon)",
+              "Shielding Strike (Single Weapon)",
+              "Exposing Slash (Single Weapon)",
               "Strike and Riposte (Single Weapon)",
               "Yank Forward (Dirty Fighting)",
               "Exposing Strike (Dirty Fighting)",
@@ -66,14 +66,14 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
               "Strike the Marked (Dirty Fighting)",
               "Consume Curses (Dark)",
               "Dark Heal (Dark)",
-              "Seeking Shadow (Dark)",
+              "Marked-Seeking Bolt (Dark)",
               "Curse of Exposure (Dark)",
               "Curse of Marking (Dark)",
               "Strike and Riposte (Retaliation)",
               "Weakening Strike Back (Retaliation)",
               "Shoot Back at Attacker (Retaliation)",
               "Stunning Counter (Retaliation)",
-              "Provoke (Retaliation)",
+              "Taunt and Riposte (Retaliation)",
               "Healing Mist (Alchemy)",
               "Poison Flask (Alchemy)",
               "Healing Potion (Alchemy)",

@@ -23,7 +23,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Reckless Strike | 148 | 150 | 101% | 2 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10, 1 vulnerable on you +28 → 150% 150 |
 | Swing Through on Kill | 100 | 105 | 105% | 2 | base +100 → 70% 70, on kill: carry on 35 |
 | Sundering Cleave | 100 | 108 | 108% | 2 | base +100 → 40% on 2 (÷1.3) 62, 1 physicalVuln 46 |
-| Crushing Blow | 100 | 100 | 100% | 1 | base +100 → 80% 80, +50% on a condition 20 |
+| Strike the Sundered | 100 | 100 | 100% | 1 | base +100 → 80% 80, +50% on a condition 20 |
 
 ## Polearm
 
@@ -36,8 +36,8 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Pulling Strike | 85 | 90 | 106% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 60% 60, pull 1 30 |
 | Pushing Strike | 95 | 90 | 95% | 2 | base +100, used from rank 3 (position) -5 → 60% 60, push 1 30 |
 | Bleeding Thrust | 90 | 90 | 100% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 60% 60, bleed 25%×3 30 |
-| Halberd Sweep | 95 | 92 | 97% | 1 | base +100, used from rank 3 (position) -5 → 60% on 2 (÷1.3) 92 |
-| Advancing Hook Lunge | 125 | 140 | 112% | 3 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10, Polearm's theme at a cost: steps you forward +40 → 110% 110, pull 1 30 |
+| Two-Foe Sweep | 95 | 92 | 97% | 1 | base +100, used from rank 3 (position) -5 → 60% on 2 (÷1.3) 92 |
+| Lunge In and Pull | 125 | 140 | 112% | 3 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10, Polearm's theme at a cost: steps you forward +40 → 110% 110, pull 1 30 |
 | Piercing Thrust | 95 | 100 | 105% | 1 | base +100, used from rank 3 (position) -5 → 40% 40, chain 100/63/38 60 |
 
 ## Weapon and Shield
@@ -67,7 +67,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Strike the Bleeding | 100 | 100 | 100% | 1 | base +100 → 80% 80, +50% on a condition 20 |
 | Spinning Slash and Step | 100 | 92 | 92% | 2 | base +100 → 60% on 2 (÷1.3) 92 |
 | Burst Bleed | 100 | 98 | 98% | 2 | base +100 → 60% 60, burst bleed (if there) 38 |
-| Blade Flurry | 100 | 105 | 105% | 1 | base +100 → 35% ×3 105 |
+| Triple Strike | 100 | 105 | 105% | 1 | base +100 → 35% ×3 105 |
 | Bleeding Spin | 100 | 104 | 104% | 2 | base +100 → 45% on 2 (÷1.3) 69, bleed 25%×3 35 |
 
 ## Single Weapon
@@ -75,15 +75,15 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
 | Slash | 95 | 90 | 95% | 1 | base +100, used from rank 3 (position) -5 → 90% 90 |
-| Disarming Cut | 100 | 105 | 105% | 2 | base +100 → 65% 65, 1 weak 40 |
+| Weakening Slash | 100 | 105 | 105% | 2 | base +100 → 65% 65, 1 weak 40 |
 | Advancing Lunge | 95 | 100 | 105% | 2 | base +100, used from rank 3 (position) -5 → 100% 100 |
 | Strike and Riposte | 120 | 113 | 94% | 2 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 100% 100, riposte 1t 13 |
-| Parrying Strike | 100 | 110 | 110% | 2 | base +100 → 60% 60, shield 50% 50 |
+| Shielding Strike | 100 | 110 | 110% | 2 | base +100 → 60% 60, shield 50% 50 |
 | Strike and Fall Back | 110 | 110 | 100% | 2 | base +100, hits rank 1 (position) +10 → 110% 110 |
 | Deep Lunge | 95 | 95 | 100% | 1 | base +100, hits rank 3 (position) -5 → 95% 95 |
 | Riposte Stance | 85 | 83 | 97% | 2 | base +100, damage skill's support card -15 → shield 65% 65, riposte 2t 18 |
 | Precise Thrust | 100 | 98 | 98% | 1 | base +100 → 75% 75, +30% crit 23 |
-| Feinting Strike | 100 | 100 | 100% | 2 | base +100 → 60% 60, 1 vulnerable 40 |
+| Exposing Slash | 100 | 100 | 100% | 2 | base +100 → 60% 60, 1 vulnerable 40 |
 
 ## Unarmed
 
@@ -97,8 +97,8 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Grapple Throw | 120 | 120 | 100% | 4 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 105% 105, if: push 2 15 |
 | Strike the Grappled | 120 | 112 | 93% | 1 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 80% 80, +80% on a condition 32 |
 | Grapple Slam | 140 | 140 | 100% | 3 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10, cooldown 2 +20 → 110% 110, if: 1 stun 30 |
-| Leg Sweep | 120 | 119 | 99% | 2 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 100% 100, 2 slow 19 |
-| Flurry of Blows | 120 | 120 | 100% | 1 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 40% ×3 120 |
+| Slowing Kick | 120 | 119 | 99% | 2 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 100% 100, 2 slow 19 |
+| Triple Punch | 120 | 120 | 100% | 1 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 40% ×3 120 |
 
 ## Shooting
 
@@ -107,7 +107,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Aimed Shot | 80 | 80 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 80% 80 |
 | Back-Rank Shot | 100 | 100 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 100% 100 |
 | Close Shot | 90 | 80 | 89% | 1 | base +100, used from rank 4 (position) -10 → 80% 80 |
-| Volley | 80 | 75 | 94% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 40% on 3 (÷1.6) 75 |
+| Three-Foe Shot | 80 | 75 | 94% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 40% on 3 (÷1.6) 75 |
 | Bleeding Shot | 80 | 83 | 103% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 55% 55, bleed 25%×3 28 |
 | Slowing Shot | 80 | 79 | 98% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 60% 60, 2 slow 19 |
 | Ricochet Shot | 80 | 80 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 50% 50, splash 60% on a neighbour 30 |
@@ -124,11 +124,11 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Throw and Step In | 90 | 100 | 111% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 100% 100 |
 | Three-Foe Throw | 90 | 84 | 94% | 1 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 45% on 3 (÷1.6) 84 |
 | Bleeding Throw | 90 | 90 | 100% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 60% 60, bleed 25%×3 30 |
-| Barbed Throw | 90 | 88 | 97% | 1 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 70% 70, +50% on a condition 18 |
+| Throw at the Bleeding | 90 | 88 | 97% | 1 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 70% 70, +50% on a condition 18 |
 | Deep Throw and Step | 85 | 85 | 100% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 85% 85 |
 | Leap and Throw | 90 | 90 | 100% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 90% 90 |
 | Twin Throw | 90 | 90 | 100% | 1 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 45% ×2 90 |
-| Bola Throw | 90 | 89 | 98% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 70% 70, 2 slow 19 |
+| Slowing Throw | 90 | 89 | 98% | 2 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 70% 70, 2 slow 19 |
 
 ## Fire
 
@@ -138,7 +138,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Fire Bolt | 90 | 90 | 100% | 2 | base +100, used from rank 4 (position) -10 → 60% 60, burn 25%×3 30 |
 | Strong Burn | 80 | 81 | 101% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 27% 27, burn 100%×3 54 |
 | Close Fire Sweep | 100 | 92 | 92% | 2 | base +100 → 40% on 2 (÷1.3) 62, burn 25%×3 31 |
-| Stoke the Flames | 120 | 119 | 99% | 1 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 95% 95, +50% on a condition 24 |
+| Strike the Burning | 120 | 119 | 99% | 1 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 95% 95, +50% on a condition 24 |
 | Back-Rank Fire Lash | 85 | 83 | 97% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 55% 55, burn 25%×3 28 |
 | Fireball | 105 | 98 | 94% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, cooldown 2 +20 → 35% on 3 (÷1.6) 66, burn 25%×3 33 |
 | Detonate Burn | 90 | 88 | 97% | 2 | base +100, used from rank 4 (position) -10 → 50% 50, burst burn (if there) 38 |
@@ -158,7 +158,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Chilling Ice Shield | 115 | 115 | 100% | 2 | base +100, damage skill's support card -15, cooldown 3 +30 → shield 85% 85, frostguard 3t 30 |
 | Chill Into Shield | 95 | 95 | 100% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15, cooldown 2 +20 → cash in chilled (if there) 95 |
 | Slowing Ice Shard | 85 | 89 | 104% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5 → 70% 70, 2 slow 19 |
-| Blizzard | 100 | 95 | 95% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 30% on 4 (÷1.9) 63, chilled 25%×3 32 |
+| Chill All Foes | 100 | 95 | 95% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 30% on 4 (÷1.9) 63, chilled 25%×3 32 |
 
 ## Lightning
 
@@ -169,7 +169,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Close Shock | 95 | 93 | 98% | 2 | base +100, used from rank 3 (position) -5 → 80% 80, shocked 25%×1 13 |
 | Chain Lightning | 100 | 108 | 108% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 40% 40, chain 100/75/50 68 |
 | Twin Bolt | 90 | 81 | 90% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 1 +10 → 45% on 2 (÷1.3) 69, shocked 25%×1 12 |
-| Overcharge | 120 | 120 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20, 10% HP +20 → 120% 120 |
+| Self-Wounding Heavy Bolt | 120 | 120 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20, 10% HP +20 → 120% 120 |
 | Shock All Foes | 100 | 98 | 98% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 40% on 4 (÷1.9) 84, shocked 25%×1 14 |
 | Spread Shock | 80 | 82 | 102% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 70% 70, spread shocked (if there) 12 |
 | Strike the Shocked | 80 | 81 | 102% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 65% 65, +50% on a condition 16 |
@@ -187,14 +187,14 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Ward Two Allies | 100 | 92 | 92% | 1 | base +100 → 3 ward 92 |
 | Bless All Allies | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 blessed 156 |
 | Cash In Blessings | 120 | 111 | 92% | 1 | base +100, cooldown 2 +20 → cash in blessed (if there) 111 |
-| Mending Prayer | 100 | 100 | 100% | 1 | base +100 → regen 50%×3 100 |
+| Regen Ally | 100 | 100 | 100% | 1 | base +100 → regen 50%×3 100 |
 | Ward All Allies | 120 | 125 | 104% | 1 | base +100, cooldown 2 +20 → 3 ward 125 |
 
 ## Dark
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Seeking Shadow | 78 | 81 | 104% | 1 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10, 1 stress +3 → 65% 65, +50% on a condition 16 |
+| Marked-Seeking Bolt | 78 | 81 | 104% | 1 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10, 1 stress +3 → 65% 65, +50% on a condition 16 |
 | Curse of Weakness | 99 | 111 | 112% | 1 | base +100, hits rank 4 (position) -10, 3 stress +9 → 2 weak+ 111 |
 | Curse of Exposure | 99 | 111 | 112% | 1 | base +100, hits rank 4 (position) -10, 3 stress +9 → 2 vulnerable+ 111 |
 | Curse of Marking | 93 | 104 | 112% | 2 | base +100, hits rank 4 (position) -10, 1 stress +3 → marked 3t 30, 2 vulnerable 74 |
@@ -216,7 +216,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Shield Self | 110 | 110 | 100% | 1 | base +100, cooldown 1 +10 → shield 110% 110 |
 | Rallying Taunt | 110 | 111 | 101% | 2 | base +100, cooldown 1 +10 → taunt 2t 27, 1 block 84 |
 | Shield All Allies | 120 | 116 | 96% | 1 | base +100, cooldown 2 +20 → shield 55% 116 |
-| Hardening Guard | 130 | 144 | 111% | 2 | base +100, cooldown 3 +30 → guarded 2t 70, 2 block 74 |
+| Guard Ally and Brace | 130 | 144 | 111% | 2 | base +100, cooldown 3 +30 → guarded 2t 70, 2 block 74 |
 | Shield Strike | 70 | 70 | 100% | 2 | base +100, support skill's attack -30 → 40% 40, shield 30% 30 |
 | Shield Two Allies | 100 | 100 | 100% | 1 | base +100 → shield 65% 100 |
 
@@ -224,15 +224,15 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Blood Rage | 140 | 153 | 109% | 1 | base +100, 20% HP +40 → 3 strength+ 153 |
-| Battle Trance | 152 | 153 | 101% | 2 | base +100, 2 vulnerable on you +52 → 3 strength+ 153 |
+| Self-Wounding Rage | 140 | 153 | 109% | 1 | base +100, 20% HP +40 → 3 strength+ 153 |
+| Reckless Rage | 152 | 153 | 101% | 2 | base +100, 2 vulnerable on you +52 → 3 strength+ 153 |
 | Reckless Strike | 118 | 130 | 110% | 2 | base +100, mixed skill's attack -10, 1 vulnerable on you +28 → 130% 130 |
-| Blood Rage and Haste | 140 | 130 | 93% | 2 | base +100, 20% HP +40 → 2 strength+ 111, 2 haste 19 |
-| Bloodthirst | 100 | 104 | 104% | 2 | base +100 → leech 3t 30, 2 strength 74 |
-| Catch Breath | 148 | 140 | 95% | 2 | base +100, cooldown 2 +20, ends your strength +28 → heal 140% 140 |
-| Feeding Strike | 90 | 90 | 100% | 3 | base +100, mixed skill's attack -10 → 70% 70, on kill: heal 40% 20 |
-| Wounded Fury | 100 | 106 | 107% | 1 | base +100 → 1 strength+ 60, up to +2 by HP lost 46 |
-| Bloody Three-Foe Whirl | 155 | 150 | 97% | 1 | base +100, used from rank 1 (position) +10, hits rank 3 (position) -5, mixed skill's attack -10, cooldown 2 +20, 20% HP +40 → 80% on 3 (÷1.6) 150 |
+| Self-Wounding Rage and Haste | 140 | 130 | 93% | 2 | base +100, 20% HP +40 → 2 strength+ 111, 2 haste 19 |
+| Lifesteal and Embolden | 100 | 104 | 104% | 2 | base +100 → leech 3t 30, 2 strength 74 |
+| Heal Self, End Rage | 148 | 140 | 95% | 2 | base +100, cooldown 2 +20, ends your strength +28 → heal 140% 140 |
+| Healing Kill | 90 | 90 | 100% | 3 | base +100, mixed skill's attack -10 → 70% 70, on kill: heal 40% 20 |
+| Desperate Rage | 100 | 106 | 107% | 1 | base +100 → 1 strength+ 60, up to +2 by HP lost 46 |
+| Self-Wounding Three-Foe Whirl | 155 | 150 | 97% | 1 | base +100, used from rank 1 (position) +10, hits rank 3 (position) -5, mixed skill's attack -10, cooldown 2 +20, 20% HP +40 → 80% on 3 (÷1.6) 150 |
 | Desperate Strike | 90 | 89 | 99% | 1 | base +100, mixed skill's attack -10 → 65% 65, up to +150% 24 |
 
 ## Executioner
@@ -244,7 +244,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Reaching Execution | 90 | 89 | 99% | 1 | base +100, used from rank 3 (position) -5, hits rank 3 (position) -5 → 65% 65, up to +150% 24 |
 | Emboldening Kill | 100 | 100 | 100% | 3 | base +100 → 80% 80, on kill: 1 strength 20 |
 | Hastening Kill | 100 | 99 | 99% | 3 | base +100 → 90% 90, on kill: 2 haste 9 |
-| Headsman's Blow | 120 | 120 | 100% | 3 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 100% 100, on kill: cooldowns -3 20 |
+| Cooldown-Cutting Kill | 120 | 120 | 100% | 3 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 100% 100, on kill: cooldowns -3 20 |
 | Two-Foe Finishing Blow | 100 | 96 | 96% | 1 | base +100 → 50% on 2 (÷1.3) 77, up to +150% 19 |
 | Execute Outright | 100 | 100 | 100% | 2 | base +100 → 60% 60, execute <20% 40 |
 | Strike the Wounded | 100 | 98 | 98% | 1 | base +100 → 70% 70, +80% on a condition 28 |
@@ -257,25 +257,25 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Heal Self | 120 | 120 | 100% | 1 | base +100, cooldown 2 +20 → heal 120% 120 |
 | Regenerate | 110 | 110 | 100% | 1 | base +100, cooldown 1 +10 → regen 55%×3 110 |
 | Brace | 100 | 102 | 102% | 1 | base +100 → 3 block 102 |
-| Grit Your Teeth | 120 | 118 | 98% | 2 | base +100, cooldown 2 +20 → heal 70% 70, stress -4 48 |
-| Refuse to Die | 100 | 104 | 104% | 2 | base +100 → 1 deathward 30, 2 block 74 |
+| Heal and Calm Self | 120 | 118 | 98% | 2 | base +100, cooldown 2 +20 → heal 70% 70, stress -4 48 |
+| Deathward and Brace | 100 | 104 | 104% | 2 | base +100 → 1 deathward 30, 2 block 74 |
 | Regenerate and Brace | 110 | 104 | 95% | 2 | base +100, cooldown 1 +10 → regen 15%×3 30, 2 block 74 |
 | Desperate Heal | 100 | 100 | 100% | 1 | base +100 → heal 100% 100 |
-| Shrug Off and Heal | 120 | 105 | 88% | 1 | base +100, cooldown 2 +20 → cash in bad (if there) 105 |
-| Second Wind | 150 | 150 | 100% | 1 | base +100, 1/fight +50 → heal 150% 150 |
+| Cure and Heal Self | 120 | 105 | 88% | 1 | base +100, cooldown 2 +20 → cash in bad (if there) 105 |
+| Big Heal Self | 150 | 150 | 100% | 1 | base +100, 1/fight +50 → heal 150% 150 |
 | Ward and Regenerate | 100 | 93 | 93% | 2 | base +100 → 2 ward 43, regen 25%×3 50 |
 
 ## Precision
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Clear Sight | 110 | 114 | 104% | 2 | base +100, cooldown 1 +10 → cleanse some 40, 2 blessed 74 |
-| Lucky Flips and Sharpen | 110 | 114 | 104% | 2 | base +100, cooldown 1 +10 → 2 blessed 74, 1 keen 40 |
+| Cure Blind and Bless | 110 | 114 | 104% | 2 | base +100, cooldown 1 +10 → cleanse some 40, 2 blessed 74 |
+| Bless and Sharpen Self | 110 | 114 | 104% | 2 | base +100, cooldown 1 +10 → 2 blessed 74, 1 keen 40 |
 | Precise Strike | 70 | 70 | 100% | 1 | base +100, support skill's attack -30 → 50% 50, +40% crit 20 |
 | Strong Bless Ally | 110 | 111 | 101% | 1 | base +100, cooldown 1 +10 → 2 blessed+ 111 |
 | Bless All Allies | 150 | 156 | 104% | 1 | base +100, cooldown 5 +50 → 2 blessed 156 |
 | Sharpen All Allies | 150 | 156 | 104% | 1 | base +100, cooldown 5 +50 → 2 keen 156 |
-| Throw Off Aim | 100 | 102 | 102% | 1 | base +100, hits rank 4 (position) -10, cooldown 1 +10 → 3 cursed 102 |
+| Blind Foe | 100 | 102 | 102% | 1 | base +100, hits rank 4 (position) -10, cooldown 1 +10 → 3 cursed 102 |
 | Strike and Sharpen | 70 | 70 | 100% | 2 | base +100, support skill's attack -30 → 30% 30, 1 keen 40 |
 | Sharpen Two Allies | 110 | 111 | 101% | 1 | base +100, cooldown 1 +10 → 1 keen+ 111 |
 | Sharpen | 100 | 102 | 102% | 1 | base +100 → 3 keen 102 |
@@ -288,7 +288,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Move Ally | 100 | 104 | 104% | 2 | base +100 → ally steps 30, 2 strength 74 |
 | Mark Target | 90 | 86 | 95% | 2 | base +100, hits rank 4 (position) -10 → marked 3t 30, 2 physicalVuln 56 |
 | Order Fall Back | 100 | 100 | 100% | 2 | base +100 → shield 70% 70, ally steps 30 |
-| Order Flank | 110 | 122 | 111% | 2 | base +100, cooldown 1 +10 → swap 30, 1 strength+ 92 |
+| Swap and Embolden Allies | 110 | 122 | 111% | 2 | base +100, cooldown 1 +10 → swap 30, 1 strength+ 92 |
 | Weaken All Foes | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 weak 84 |
 | Expose Foe | 95 | 102 | 107% | 1 | base +100, hits rank 3 (position) -5 → 3 vulnerable 102 |
 | Weaken Foe | 95 | 102 | 107% | 1 | base +100, hits rank 3 (position) -5 → 3 weak 102 |
@@ -308,21 +308,21 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Brace All Allies | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 block 156 |
 | Order Ally to Act Again | 110 | 100 | 91% | 1 | base +100, cooldown 1 +10 → ally acts again 100 |
 | Embolden and Calm All Allies | 140 | 152 | 108% | 2 | base +100, cooldown 4 +40 → 1 strength 84, stress -3 68 |
-| Order Focus Fire | 90 | 94 | 104% | 2 | base +100, hits rank 4 (position) -10 → marked 2t 20, 2 vulnerable 74 |
+| Mark and Expose Foe | 90 | 94 | 104% | 2 | base +100, hits rank 4 (position) -10 → marked 2t 20, 2 vulnerable 74 |
 | Steady All Allies | 110 | 114 | 103% | 2 | base +100, cooldown 1 +10 → steeled 3t 63, stress -2 51 |
 
 ## Performance
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Quickening Tune | 100 | 101 | 101% | 2 | base +100 → 3 haste 39, 1 dodge 62 |
+| Haste Two Allies | 100 | 101 | 101% | 2 | base +100 → 3 haste 39, 1 dodge 62 |
 | Regen Song | 110 | 110 | 100% | 1 | base +100, cooldown 1 +10 → regen 55%×3 110 |
-| Dazzling Chorus | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 dodge 156 |
+| Dodge All Allies | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 dodge 156 |
 | Calming Song | 120 | 113 | 94% | 1 | base +100, cooldown 2 +20 → stress -5 113 |
-| Encore | 110 | 99 | 90% | 2 | base +100, cooldown 1 +10 → 1 echo 80, 2 haste 19 |
+| Ally Repeats Next Action | 110 | 99 | 90% | 2 | base +100, cooldown 1 +10 → 1 echo 80, 2 haste 19 |
 | Haste and Regen All Allies | 140 | 144 | 103% | 2 | base +100, cooldown 4 +40 → 2 haste 39, regen 25%×3 105 |
-| Distracting Song | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 cursed 84 |
-| Mocking Song | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 weak 84 |
+| Blinding Song | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 cursed 84 |
+| Weakening Song | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 weak 84 |
 | Dodging Dance | 100 | 102 | 102% | 1 | base +100 → 3 dodge 102 |
 | Haste and Embolden All Allies | 120 | 123 | 103% | 2 | base +100, cooldown 2 +20 → 2 haste 39, 1 strength 84 |
 
@@ -332,7 +332,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 |---|---|---|---|---|---|
 | Pet Attack, Short Range | 80 | 90 | 113% | 1 | base +100, used from rank 4 (position) -10, mixed skill's attack -10 → 90% 90 |
 | Pet Hunts the Marked | 75 | 75 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10 → 60% 60, +50% on a condition 15 |
-| Pet Harries Foe | 90 | 102 | 113% | 1 | base +100, hits rank 4 (position) -10 → 3 weak 102 |
+| Pet Weakens Foe | 90 | 102 | 113% | 1 | base +100, hits rank 4 (position) -10 → 3 weak 102 |
 | Pet Slowing Attack, Long Range | 70 | 69 | 98% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, mixed skill's attack -10 → 50% 50, 2 slow 19 |
 | Pet Shields You | 100 | 100 | 100% | 1 | base +100 → shield 100% 100 |
 | Pet Bleeding Attack | 90 | 90 | 100% | 2 | base +100, used from rank 4 (position) -10, hits rank 1 (position) +10, mixed skill's attack -10 → 60% 60, bleed 25%×3 30 |
@@ -355,7 +355,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Exposing Strike | 100 | 114 | 114% | 2 | base +100, hits rank 1 (position) +10, mixed skill's attack -10 → 40% 40, 2 vulnerable 74 |
 | Marking Strike | 90 | 90 | 100% | 2 | base +100, mixed skill's attack -10 → 70% 70, marked 2t 20 |
 | Strike the Marked | 90 | 94 | 104% | 1 | base +100, mixed skill's attack -10 → 75% 75, +50% on a condition 19 |
-| Low Blow | 120 | 120 | 100% | 2 | base +100, hits rank 1 (position) +10, mixed skill's attack -10, cooldown 2 +20 → 60% 60, 1 stun 60 |
+| Stunning Strike | 120 | 120 | 100% | 2 | base +100, hits rank 1 (position) +10, mixed skill's attack -10, cooldown 2 +20 → 60% 60, 1 stun 60 |
 | Two-Foe Blinding Dust | 110 | 114 | 103% | 1 | base +100, hits rank 4 (position) -10, cooldown 2 +20 → 2 cursed 114 |
 
 ## Retaliation
@@ -364,7 +364,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 |---|---|---|---|---|---|
 | Strike and Riposte | 90 | 93 | 104% | 2 | base +100, mixed skill's attack -10 → 80% 80, riposte 1t 13 |
 | Payback Strike | 90 | 89 | 99% | 1 | base +100, mixed skill's attack -10 → 65% 65, up to +150% 24 |
-| Provoke | 110 | 118 | 108% | 3 | base +100, cooldown 1 +10 → taunt 2t 27, riposte 2t 18, 2 block 74 |
+| Taunt and Riposte | 110 | 118 | 108% | 3 | base +100, cooldown 1 +10 → taunt 2t 27, riposte 2t 18, 2 block 74 |
 | Strike Back at Attacker | 75 | 75 | 100% | 1 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10, mixed skill's attack -10 → 75% 75 |
 | Brace and Riposte | 120 | 115 | 96% | 2 | base +100, cooldown 2 +20 → 3 block 102, riposte 1t 13 |
 | Unleash Ripostes | 90 | 88 | 97% | 1 | base +100, mixed skill's attack -10 → 70% 70, +50% per riposte 18 |
@@ -380,13 +380,13 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Hide | 100 | 105 | 105% | 1 | base +100 → stealth 3t 105 |
 | Ambush Strike | 90 | 90 | 100% | 1 | base +100, mixed skill's attack -10 → 50% 50, 130% from Stealth 40 |
 | Ambush Shot | 70 | 70 | 100% | 1 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, mixed skill's attack -10 → 40% 40, 100% from Stealth 30 |
-| Vanishing Retreat | 100 | 105 | 105% | 2 | base +100 → stealth 3t 105 |
+| Hide and Fall Back | 100 | 105 | 105% | 2 | base +100 → stealth 3t 105 |
 | Hide and Step | 100 | 105 | 105% | 2 | base +100 → stealth 3t 105 |
-| Cover Ally | 110 | 105 | 95% | 1 | base +100, cooldown 1 +10 → stealth 3t 105 |
+| Hide Ally | 110 | 105 | 95% | 1 | base +100, cooldown 1 +10 → stealth 3t 105 |
 | Ambush and Stay Hidden | 90 | 90 | 100% | 2 | base +100, mixed skill's attack -10 → 60% 60, 120% from Stealth 30 |
 | Ambush Anywhere | 80 | 80 | 100% | 1 | base +100, used from rank 4 (position) -10, mixed skill's attack -10 → 50% 50, 110% from Stealth 30 |
 | Bleeding Ambush | 90 | 90 | 100% | 2 | base +100, mixed skill's attack -10 → 40% 40, 100% from Stealth 30, bleed 25%×3 20 |
-| Strike and Vanish | 90 | 90 | 100% | 2 | base +100, mixed skill's attack -10 → 55% 55, stealth 1t 35 |
+| Strike and Hide | 90 | 90 | 100% | 2 | base +100, mixed skill's attack -10 → 55% 55, stealth 1t 35 |
 
 ## Doctor
 
@@ -394,9 +394,9 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 |---|---|---|---|---|---|
 | Heal Ally | 100 | 100 | 100% | 1 | base +100 → heal 100% 100 |
 | Bandage Ally | 100 | 100 | 100% | 2 | base +100 → regen 30%×3 60, cleanse some 40 |
-| Triage Heal | 100 | 102 | 102% | 1 | base +100 → heal 102% 102 |
+| Heal the Frailest | 100 | 102 | 102% | 1 | base +100 → heal 102% 102 |
 | Big Heal Kit | 180 | 180 | 100% | 1 | base +100, 2/quest +80 → heal 180% 180 |
-| Stabilize | 100 | 98 | 98% | 2 | base +100 → heal 68% 68, 1 deathward 30 |
+| Heal and Deathward | 100 | 98 | 98% | 2 | base +100 → heal 68% 68, 1 deathward 30 |
 | Heal All Allies | 100 | 93 | 93% | 1 | base +100 → heal 44% 93 |
 | Cure and Heal | 100 | 100 | 100% | 2 | base +100 → heal 40% 40, cleanse all 60 |
 | Heal Two Allies | 100 | 98 | 98% | 1 | base +100 → heal 64% 98 |
@@ -424,14 +424,14 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 |---|---|---|---|---|---|
 | Empower Next Action | 100 | 102 | 102% | 1 | base +100 → 3 empowered 102 |
 | Slow Heavy Empower | 107 | 111 | 104% | 2 | base +100, 1 slow on you +7 → 2 empowered+ 111 |
-| Calm Focus | 100 | 97 | 97% | 2 | base +100 → 1 ward 23, 2 empowered 74 |
-| Clear Mind | 100 | 101 | 101% | 2 | base +100 → cooldowns -2 27, 2 empowered 74 |
-| Focused Flow | 110 | 106 | 96% | 2 | base +100, cooldown 1 +10 → 3 haste 26, 1 echo 80 |
+| Warded Focus | 100 | 97 | 97% | 2 | base +100 → 1 ward 23, 2 empowered 74 |
+| Cooldown-Cutting Focus | 100 | 101 | 101% | 2 | base +100 → cooldowns -2 27, 2 empowered 74 |
+| Haste and Repeat Action | 110 | 106 | 96% | 2 | base +100, cooldown 1 +10 → 3 haste 26, 1 echo 80 |
 | Repeat Next Action | 140 | 148 | 106% | 1 | base +100, cooldown 4 +40 → 2 echo 148 |
 | Quick Focus | 100 | 100 | 100% | 2 | base +100 → 3 haste 26, 2 empowered 74 |
 | Cleansing Focus | 100 | 100 | 100% | 2 | base +100 → cleanse all 60, 1 empowered 40 |
 | Lingering Focus | 100 | 100 | 100% | 2 | base +100 → 3 lingering 60, 1 empowered 40 |
-| Perfect Focus | 120 | 120 | 100% | 2 | base +100, cooldown 2 +20 → 1 empowered+ 60, 3 lingering 60 |
+| Strong Lingering Focus | 120 | 120 | 100% | 2 | base +100, cooldown 2 +20 → 1 empowered+ 60, 3 lingering 60 |
 
 ## Carousing
 
@@ -440,12 +440,12 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Emboldening Drink | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 strength+ 153 |
 | Bracing Painkiller | 178 | 153 | 86% | 1 | base +100, 1/fight +50, then 1 weak on you (hangover) +28 → 3 block+ 153 |
 | Bottle Strike | 180 | 180 | 100% | 1 | base +100, hits rank 1 (position) +10, support skill's attack -30, 1/quest +100 → 180% 180 |
-| Share a Flask | 160 | 162 | 101% | 2 | base +100, against Carousing's theme: relieves an ally's stress -40, 1/quest +100 → stress -11 132, steeled 3t 30 |
+| Calm and Steady Ally | 160 | 162 | 101% | 2 | base +100, against Carousing's theme: relieves an ally's stress -40, 1/quest +100 → stress -11 132, steeled 3t 30 |
 | Haste Stimulant | 202 | 179 | 88% | 2 | base +100, 3/quest +50, then 2 weak on you (hangover) +52 → 3 haste 26, 3 strength+ 153 |
 | Fire Breath | 170 | 165 | 97% | 2 | base +100, support skill's attack -30, 1/quest +100 → 110% 110, burn 25%×3 55 |
-| All-Out Bender | 242 | 230 | 95% | 3 | base +100, 1/quest +100, then 1 stun on you (hangover) +42 → 3 strength 102, 3 haste 26, 3 block 102 |
-| Drunken Sway | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 dodge+ 153 |
-| Round for Everyone | 200 | 200 | 100% | 1 | base +100, 1/quest +100 → 3 strength 215, then 1 slow on the ally (hangover) -15 |
+| Triple-Buff Drink | 242 | 230 | 95% | 3 | base +100, 1/quest +100, then 1 stun on you (hangover) +42 → 3 strength 102, 3 haste 26, 3 block 102 |
+| Dodging Drink | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 dodge+ 153 |
+| Emboldening Drink for All | 200 | 200 | 100% | 1 | base +100, 1/quest +100 → 3 strength 215, then 1 slow on the ally (hangover) -15 |
 | Broken Bottle Slash | 170 | 171 | 101% | 2 | base +100, support skill's attack -30, 1/quest +100 → 95% 95, bleed 40%×3 76 |
 
 ## Beast Blood
@@ -467,13 +467,13 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Short Breath | 100 | 98 | 98% | 2 | base +100 → 65% 65, element 25%×3 33 |
-| Hardened Scales | 85 | 74 | 87% | 1 | base +100, damage skill's support card -15 → 2 block 74 |
-| Dragon Blood Mending | 105 | 105 | 100% | 1 | base +100, damage skill's support card -15, cooldown 2 +20 → heal 105% 105 |
-| Wide Breath | 125 | 113 | 90% | 2 | base +100, hits rank 3 (position) -5, cooldown 3 +30 → 40% on 3 (÷1.6) 75, element 25%×3 38 |
-| Long Breath | 85 | 83 | 97% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 55% 55, element 25%×3 28 |
+| Close Breath | 100 | 98 | 98% | 2 | base +100 → 65% 65, element 25%×3 33 |
+| Brace Self | 85 | 74 | 87% | 1 | base +100, damage skill's support card -15 → 2 block 74 |
+| Mend Self | 105 | 105 | 100% | 1 | base +100, damage skill's support card -15, cooldown 2 +20 → heal 105% 105 |
+| Three-Foe Breath | 125 | 113 | 90% | 2 | base +100, hits rank 3 (position) -5, cooldown 3 +30 → 40% on 3 (÷1.6) 75, element 25%×3 38 |
+| Back-Rank Breath | 85 | 83 | 97% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 55% 55, element 25%×3 28 |
 | Emboldening Roar | 85 | 74 | 87% | 1 | base +100, damage skill's support card -15 → 2 strength 74 |
-| Blood-Fed Breath | 150 | 138 | 92% | 2 | base +100, cooldown 2 +20, 15% HP +30 → 60% on 2 (÷1.3) 92, element 25%×3 46 |
+| Self-Wounding Breath | 150 | 138 | 92% | 2 | base +100, cooldown 2 +20, 15% HP +30 → 60% on 2 (÷1.3) 92, element 25%×3 46 |
 | Any-Element Breath | 120 | 115 | 96% | 2 | base +100, cooldown 2 +20 → 50% on 2 (÷1.3) 77, element 25%×3 38 |
-| Dread Roar | 115 | 114 | 99% | 1 | base +100, damage skill's support card -15, cooldown 3 +30 → 2 weak 114 |
-| Shaking Roar | 95 | 84 | 89% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15, cooldown 2 +20 → 1 vulnerable 84 |
+| Weakening Roar | 115 | 114 | 99% | 1 | base +100, damage skill's support card -15, cooldown 3 +30 → 2 weak 114 |
+| Exposing Roar | 95 | 84 | 89% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15, cooldown 2 +20 → 1 vulnerable 84 |

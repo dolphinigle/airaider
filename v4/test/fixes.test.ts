@@ -196,7 +196,7 @@ describe('data: mercs', () => {
   });
   it('Potent and Lingering fit only damaging cards that inflict a status, and leave self-drawbacks alone', () => {
     const fitsOf = (id: string) => modsFitting(ability(id)).map(m => m.name);
-    for (const id of ['Berserk|Blood Rage and Haste', 'Two-handed|Reckless Strike']) {
+    for (const id of ['Berserk|Self-Wounding Rage and Haste', 'Two-handed|Reckless Strike']) {
       expect(fitsOf(id)).not.toContain('Potent');
       expect(fitsOf(id)).not.toContain('Lingering');
     }

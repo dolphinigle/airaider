@@ -33,7 +33,7 @@ export function sampleMercs(level: number): Unit[] {
     abilities: [
       ab('Shooting|Aimed Shot', { skill: 'Shooting', from: [2, 3, 4], target: { side: 'foe', ranks: [2, 3, 4] }, hit: { power: 1.0, type: 'Physical' } }),
       ab('Shooting|Bleeding Arrow', { skill: 'Shooting', from: [2, 3, 4], target: { side: 'foe' }, hit: { power: 0.6, type: 'Physical' }, effects: [{ k: 'stack', stack: 'bleed' }] }),
-      ab('Shooting|Volley', { skill: 'Shooting', from: [3, 4], target: { side: 'foe', area: 'all' }, hit: { power: 0.4, type: 'Physical' }, cost: { cd: 2 } }),
+      ab('Shooting|Three-Foe Shot', { skill: 'Shooting', from: [3, 4], target: { side: 'foe', area: 'all' }, hit: { power: 0.4, type: 'Physical' }, cost: { cd: 2 } }),
       ab('Dirty Fighting|Hook and Pull', { skill: 'Dirty Fighting', from: [2, 3], target: { side: 'foe', ranks: [2, 3, 4] }, hit: { power: 0.4, type: 'Physical' }, effects: [{ k: 'pull', n: 1 }, { k: 'state', state: 'marked', turns: 2 }] }),
     ],
   };
