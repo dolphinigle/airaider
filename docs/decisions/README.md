@@ -228,5 +228,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0219](D-0219-ability-mods-are-shown-with-what-they-do-wherever-the-abilit.md) | Ability mods are shown with what they do, wherever the ability shows | accepted | designer | 2026-10-25 |
 | [D-0220](D-0220-rank-circles-at-the-top-of-every-ability-view-descriptions-d.md) | Rank circles at the top of every ability view; descriptions drop the ranks | accepted | designer | 2026-10-25 |
 | [D-0221](D-0221-ability-value-budget-every-battle-card-costs-100-points-supp.md) | Ability value budget: every battle card costs 100 points; support cards lose the attack rider | superseded → D-0222 | designer | 2026-10-25 |
-| [D-0222](D-0222-ability-budget-guard-and-stealth-cost-35-a-turn-with-no-dela.md) | Ability budget: Guard and Stealth cost 35 a turn with no delay | accepted | designer | 2026-10-25 |
+| [D-0222](D-0222-ability-budget-guard-and-stealth-cost-35-a-turn-with-no-dela.md) | Ability budget: Guard and Stealth cost 35 a turn with no delay | superseded → D-0223 | designer | 2026-10-25 |
+| [D-0223](D-0223-ability-budget-area-totals-130-160-and-190.md) | Ability budget: area totals 130, 160 and 190% | accepted | designer | 2026-10-25 |
 <!-- index:end -->

@@ -20,7 +20,7 @@ export const VALUE = {
   selfBadShare: 0.7,       // (d) a bad token on yourself pays 70% of what it would be worth on a foe
   stress: 3,               // (d) each point of stress the card costs
   hpPct: 2,                // (d) each % of max HP the card costs
-  areaTotal: { 1: 1, 2: 1.2, 3: 1.5, 4: 1.8 } as Record<number, number>, // (d) the total an area card spreads over its targets: more targets, more bonus
+  areaTotal: { 1: 1, 2: 1.3, 3: 1.6, 4: 1.9 } as Record<number, number>, // (d, D-0223) the total an area card spreads over its targets: more targets, more bonus
   delay: 2 / 3,            // what pays off on a later turn counts ×⅔ (d: delayed damage may be 150% of a direct hit)
   copies: [1, 0.85, 0.7],  // (d: the first copy costs the most) each further copy of a token
   token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 30, haste: 15, slow: 15,
