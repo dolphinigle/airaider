@@ -1,4 +1,5 @@
-// Node-only AI pieces: the key (read at run time, never printed), the direct OpenAI transport, the call log file.
+// Node-only AI pieces: the key (read at run time, never printed), the transports (OpenAI direct for luna, the claude CLI for sonnet),
+// the call log file.
 // The CLI and the proxy server use these; the browser never imports this file.
 
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -6,7 +7,8 @@ import { homedir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { callOpenai } from './openai';
-import type { AiCallRecord, Transport } from './types';
+import { callClaude, claudeBin } from './claude';
+import type { AiCallRecord, Provider, Transport } from './types';
 
 export const V4_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const CALL_LOG = resolve(V4_ROOT, 'saves/ai-calls.jsonl');
@@ -24,6 +26,13 @@ export function loadKey(): string | null {
 }
 
 export const openaiTransport = (key: string): Transport => (p, model) => callOpenai(key, p, model);
+
+/** the Node transport for a provider, or why there is none (luna needs OPENAI_API_KEY, sonnet the claude CLI, logged in) */
+export function nodeTransport(provider: Provider): { transport: Transport } | { missing: string } {
+  if (provider === 'sonnet') return claudeBin() ? { transport: (p, model) => callClaude(p, model) } : { missing: 'no claude CLI found' };
+  const key = loadKey();
+  return key ? { transport: openaiTransport(key) } : { missing: 'no OPENAI_API_KEY found' };
+}
 
 /** append one call to saves/ai-calls.jsonl (gitignored): the full prompt and raw answer, so the prose can be read later */
 export function logToFile(rec: AiCallRecord, path = CALL_LOG): void {

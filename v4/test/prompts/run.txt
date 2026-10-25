@@ -15,18 +15,19 @@ The foes first. sN: the element its skill deals (or the wound it leaves), to mat
 f1: construct, shields the others. s1 (Grave Slash): Physical, Fire, Frost, Lightning, Chaos.
 f2: undead, spreads dread. s1 (Dread Whisper): Physical, Fire, Frost, Lightning, Chaos. s2 (Gaze of Doubt): Physical, Fire, Frost, Lightning, Chaos.
 f3: undead, mends its allies. s1 (Death Knell): Physical, Fire, Frost, Lightning, Chaos.
-f4: undead, shoots from the back. s1 (Aimed Shot): Physical, Fire, Frost, Lightning, Chaos. s2 (Bleeding Shot): Bleed, Burn, Poison (wound).
+f4: undead, hits hard up front. s1 (Swarm Bite): Bleed, Burn, Poison (wound). s2 (Rattling Sweep): Physical, Fire, Frost, Lightning, Chaos.
+f5: cultist, weak, comes in numbers. s1 (Nibble): Physical, Fire, Frost, Lightning, Chaos.
 
 start: the first sight on the way in.
 n1: a fight with f1, f2, f3. line: the moment they show up.
 n2: an Animal Companion challenge. line: what stands in the way. pass: what {m} does that works (the game then shows the reward: it turns up coin). fail: how {m}'s try goes wrong (the game then shows the cost: {m} gets hurt).
-n3: a fight with f1, f2, f4. line: the moment they show up.
+n3: a fight with f3, f4, f5. line: the moment they show up.
 win: the last line when the job is done: one image of how it ends.
 retreat: the last line if the squad runs for it, at any step.
 wipe: the last line if the whole squad falls, at any step: a grim image of the place after.
 
 Every field except names is one sentence. start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.
-Write {m} just so; the game puts in the merc's name.
+pass and fail name the merc as {m}, written just so; the game puts in the name.
 
 === response_format json_schema (strict)
 {
@@ -37,6 +38,7 @@ Write {m} just so; the game puts in the merc's name.
     "f2",
     "f3",
     "f4",
+    "f5",
     "start",
     "n1",
     "n2",
@@ -138,6 +140,14 @@ Write {m} just so; the game puts in the merc's name.
         "s1": {
           "type": "string",
           "enum": [
+            "Bleed",
+            "Burn",
+            "Poison"
+          ]
+        },
+        "s2": {
+          "type": "string",
+          "enum": [
             "Physical",
             "Fire",
             "Frost",
@@ -145,12 +155,27 @@ Write {m} just so; the game puts in the merc's name.
             "Chaos"
           ]
         },
-        "s2": {
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "s1",
+        "name"
+      ],
+      "properties": {
+        "s1": {
           "type": "string",
           "enum": [
-            "Bleed",
-            "Burn",
-            "Poison"
+            "Physical",
+            "Fire",
+            "Frost",
+            "Lightning",
+            "Chaos"
           ]
         },
         "name": {

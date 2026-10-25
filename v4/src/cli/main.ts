@@ -11,7 +11,8 @@ import { describe, eventLine, renderScreen } from './screen';
 import { FOE_MODS, splitMod } from '../engine/data/foes';
 import { aiRequests } from '../engine/index';
 import { settle, type AiOptions, type RecruitSkills } from '../ai/index';
-import { loadKey, logToFile, openaiTransport } from '../ai/node';
+import { logToFile, nodeTransport } from '../ai/node';
+import { PROVIDERS, isProvider } from '../ai/providers';
 import { ailog, recruitLab, renderPrompts } from './ailab';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -50,11 +51,13 @@ function apply(state: GameState, c: Choice): GameState {
 let AI: AiOptions | null = null;
 function aiSetup(flags: Record<string, string>): void {
   if (flags.ai !== 'true' && flags.ai !== 'on') return;
-  const key = loadKey();
-  if (!key) { console.log('! --ai: no OPENAI_API_KEY found; fallback text only.'); return; }
+  const provider = flags.provider ?? 'luna';
+  if (!isProvider(provider)) throw new Error('--provider must be luna or sonnet');
   const rs = flags['recruit-skills'];
   if (rs && rs !== 'ai' && rs !== 'engine') throw new Error('--recruit-skills must be ai or engine');
-  AI = { transport: openaiTransport(key), onCall: r => logToFile(r), ...(rs ? { recruitSkills: rs as RecruitSkills } : {}) };
+  const t = nodeTransport(provider);
+  if ('missing' in t) { console.log(`! --ai (${PROVIDERS[provider].label}): ${t.missing}; fallback text only.`); return; }
+  AI = { transport: t.transport, provider, onCall: r => logToFile(r), ...(rs ? { recruitSkills: rs as RecruitSkills } : {}) };
 }
 /** answer the engine's AI text requests (no-op without --ai); prints what the AI changed */
 async function withAi(state: GameState, print = true): Promise<GameState> {
@@ -186,7 +189,7 @@ async function main(): Promise<void> {
     case 'prompts': renderPrompts(flags); return;
     case 'recruits': await recruitLab(flags, AI); return;
     default:
-      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--recruit-skills ai|engine]: AI text (gpt-6-luna) after each step | ai | ailog [--n 20] [--full] [--kind run]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider sonnet]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
   }
 }
 

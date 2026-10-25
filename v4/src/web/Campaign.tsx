@@ -318,7 +318,7 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
           </div>
         )}
         <aside className="callouts">
-          <div className="co-head">The road so far{writing && <span className="ai-note" title="AI text on its way (gpt-6-luna)"><span className="emo">✍</span><span className="ai-dots" /></span>}</div>
+          <div className="co-head">The road so far{writing && <span className="ai-note" title="AI text on its way"><span className="emo">✍</span><span className="ai-dots" /></span>}</div>
           <div className="co-body">
             {run.lines.map((l, i) => <div key={i} className={`co-line ${i === run.lines.length - 1 ? 'new' : ''} ${/^\s*✔/.test(l) ? 'pass' : /^\s*✘/.test(l) ? 'fail' : /^\s+/.test(l) ? 'sub' : ''}`}><AiText id={i === 0 ? aiId.run(q.id) : null}>{l.trim()}</AiText></div>)}
             <div ref={logEnd} />

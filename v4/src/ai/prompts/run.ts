@@ -73,7 +73,7 @@ export function runPrompt(r: Req): AiPrompt {
   lines.push(
     '',
     'Every field except names is one sentence. start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.',
-    'Write {m} just so; the game puts in the merc\'s name.',
+    'pass and fail name the merc as {m}, written just so; the game puts in the name.',
   );
   return { name: 'quest_run', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };
 }

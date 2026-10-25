@@ -1,44 +1,57 @@
 // The GUI's AI hook (browser): feed it every new state; it calls the proxy once per waiting request and hands back the aiText command
-// to apply to whatever the state is by then. AI mode defaults on when the proxy answers; the toggle is remembered per browser.
+// to apply to whatever the state is by then. The AI choice is off / Luna / Sonnet (D-0211), remembered per browser; with no choice
+// remembered it is Luna when the proxy holds a key (else Sonnet when the proxy found the claude CLI).
 //
 //   const ai = createGuiAi(cmd => setState(s => step(s, cmd).state));
-//   useEffect(() => ai.feed(state), [state]);       // and a toggle: ai.enabled / ai.setEnabled(v)
+//   useEffect(() => ai.feed(state), [state]);       // and the choice: ai.mode / ai.setMode('off' | 'luna' | 'sonnet')
 
 import { aiRequests } from '../engine/index';
 import type { Command, GameState } from '../engine/types';
 import { aiCommand } from './index';
+import { DEFAULT_PROVIDER, isProvider, type Provider } from './providers';
 import { proxyAlive, proxyLog, proxyTransport } from './proxy';
 import type { RecruitSkills } from './types';
 
 const PREF = 'airaider.v4.ai';
+export type AiMode = 'off' | Provider;
 
 export interface GuiAi {
-  readonly enabled: boolean;         // AI mode on (proxy up and not switched off)
-  readonly available: boolean;       // the proxy answered with a key
-  setEnabled(on: boolean): void;
+  readonly mode: AiMode;             // what runs now: 'off', or a provider the proxy can serve
+  readonly enabled: boolean;         // mode !== 'off'
+  readonly available: Record<Provider, boolean>; // what the proxy can serve (luna: a key; sonnet: the claude CLI)
+  readonly any: boolean;             // the proxy can serve some provider
+  setMode(m: AiMode): void;
   feed(state: GameState): void;      // start a call for every waiting request not already in flight
   ready: Promise<void>;              // resolves once the proxy was pinged
 }
 
 export function createGuiAi(apply: (cmd: Extract<Command, { t: 'aiText' }>) => void, o: { base?: string; recruitSkills?: RecruitSkills; onChange?: () => void } = {}): GuiAi {
   const base = o.base ?? '/ai', inFlight = new Set<string>();
-  let available = false, pref: boolean | null = null, last: GameState | null = null;
-  try { const v = localStorage.getItem(PREF); pref = v == null ? null : v === 'on'; } catch { /* no storage */ }
-  const opts = { transport: proxyTransport(base), onCall: proxyLog(base), ...(o.recruitSkills ? { recruitSkills: o.recruitSkills } : {}) };
+  let available: Record<Provider, boolean> = { luna: false, sonnet: false }, pref: AiMode | null = null, last: GameState | null = null;
+  try {
+    const v = localStorage.getItem(PREF);
+    pref = v === 'off' ? 'off' : v === 'on' ? 'luna' : isProvider(v) ? v : null; // 'on' was step 4's toggle
+  } catch { /* no storage */ }
+  const transport = proxyTransport(base), onCall = proxyLog(base);
+  const fallbackPick = (): AiMode => (available[DEFAULT_PROVIDER] ? DEFAULT_PROVIDER : available.sonnet ? 'sonnet' : available.luna ? 'luna' : 'off');
   const api: GuiAi = {
-    get enabled() { return available && pref !== false; },
+    get mode() { const m = pref ?? fallbackPick(); return m !== 'off' && available[m] ? m : 'off'; },
+    get enabled() { return api.mode !== 'off'; },
     get available() { return available; },
-    setEnabled(on) { pref = on; try { localStorage.setItem(PREF, on ? 'on' : 'off'); } catch { /* ignore */ } o.onChange?.(); if (on && last) api.feed(last); },
+    get any() { return available.luna || available.sonnet; },
+    setMode(m) { pref = m; try { localStorage.setItem(PREF, m); } catch { /* ignore */ } o.onChange?.(); if (m !== 'off' && last) api.feed(last); },
     feed(state) {
       last = state;
-      if (!api.enabled) return;
+      const provider = api.mode;
+      if (provider === 'off') return;
+      const opts = { transport, onCall, provider, ...(o.recruitSkills ? { recruitSkills: o.recruitSkills } : {}) };
       for (const req of aiRequests(state)) {
         if (inFlight.has(req.id)) continue;
         inFlight.add(req.id);
         void aiCommand(req, opts).then(cmd => apply(cmd)).finally(() => inFlight.delete(req.id));
       }
     },
-    ready: proxyAlive(base).then(ok => { available = ok; o.onChange?.(); if (last) api.feed(last); }),
+    ready: proxyAlive(base).then(a => { available = a; o.onChange?.(); if (last) api.feed(last); }),
   };
   return api;
 }

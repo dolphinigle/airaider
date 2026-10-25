@@ -15,14 +15,18 @@ import { V4_ROOT, readLog } from '../ai/node';
 export function ailog(flags: Record<string, string>): void {
   let recs = readLog();
   if (flags.kind) recs = recs.filter(r => r.kind === flags.kind);
+  if (flags.provider) recs = recs.filter(r => (r.provider ?? 'luna') === flags.provider);
   const n = Number(flags.n ?? 20), shown = recs.slice(-n);
+  const costText = (r: typeof recs[number]): string => (typeof r.cost === 'number' ? `$${r.cost.toFixed(5)}` : `sub (list $${(r.listUsd ?? 0).toFixed(4)})`);
   for (const r of shown) {
-    console.log(`${r.at.slice(0, 19)} ${r.kind.padEnd(8)} ${r.id.padEnd(14)} ${String(r.ms).padStart(6)}ms ${String(r.tokensIn).padStart(5)}/${String(r.tokensOut).padStart(4)} tok $${r.cost.toFixed(5)} ${r.status}${r.mode ? ' [' + r.mode + ']' : ''}${r.rejected ? ' rejected: ' + r.rejected.join(', ') : ''}${r.error ? ' ERROR ' + r.error : ''}`);
+    console.log(`${r.at.slice(0, 19)} ${(r.provider ?? 'luna').padEnd(6)} ${r.kind.padEnd(8)} ${r.id.padEnd(14)} ${String(r.ms).padStart(6)}ms ${String(r.tokensIn).padStart(5)}/${String(r.tokensOut).padStart(4)} tok ${costText(r)} ${r.status}${r.mode ? ' [' + r.mode + ']' : ''}${r.rejected ? ' rejected: ' + r.rejected.join(', ') : ''}${r.error ? ' ERROR ' + r.error : ''}`);
     if (flags.full === 'true') console.log(`--- system\n${r.prompt.system}\n--- user\n${r.prompt.user}\n--- answer\n${r.raw}\n`);
   }
   const sum = (f: (r: typeof recs[number]) => number) => recs.reduce((s, r) => s + f(r), 0);
   const by = (st: string) => recs.filter(r => r.status === st).length;
-  console.log(`=== ${recs.length} calls · ${sum(r => r.tokensIn)} in / ${sum(r => r.tokensOut)} out tokens · $${sum(r => r.cost).toFixed(4)} · ok ${by('ok')} · partial ${by('partial')} · fallback ${by('fallback')} · mean ${Math.round(sum(r => r.ms) / Math.max(1, recs.length))}ms`);
+  const sub = recs.filter(r => r.cost === 'subscription');
+  const subText = sub.length ? ` (+ ${sub.length} on the subscription, list $${sum(r => r.listUsd ?? 0).toFixed(4)})` : '';
+  console.log(`=== ${recs.length} calls · ${sum(r => r.tokensIn)} in / ${sum(r => r.tokensOut)} out tokens · $${sum(r => (typeof r.cost === 'number' ? r.cost : 0)).toFixed(4)}${subText} · ok ${by('ok')} · partial ${by('partial')} · fallback ${by('fallback')} · mean ${Math.round(sum(r => r.ms) / Math.max(1, recs.length))}ms`);
 }
 
 const stars = (n: number): string => `${'★'.repeat(Math.floor(n))}${n % 1 ? '½' : ''}`;

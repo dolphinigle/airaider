@@ -34,7 +34,7 @@ export function App() {
   const ai = useMemo(() => createGuiAi(cmd => setGame(g => (g ? step(g, cmd).state : g)), { onChange: () => setAiTick(x => x + 1) }), []);
   useEffect(() => { if (game?.mode === 'campaign') ai.feed(game); }, [game, ai]);
   const waiting = useMemo(() => new Set(ai.enabled && game?.mode === 'campaign' ? aiRequests(game).map(r => r.id) : []), [game, ai.enabled]);
-  const aiSwitch = <AiSwitch compact available={ai.available} enabled={ai.enabled} busy={waiting.size} onToggle={() => ai.setEnabled(!ai.enabled)} />;
+  const aiSwitch = <AiSwitch compact mode={ai.mode} available={ai.available} busy={waiting.size} onPick={m => ai.setMode(m)} />;
 
   const begin = (opts: NewGameOpts): void => {
     const r = start(opts);
@@ -138,7 +138,7 @@ function Start({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPr
             <button className="btn-small" title="Random seed" onClick={() => setPrefs(p => ({ ...p, campSeed: Math.floor(Math.random() * 1e6) }))}>🎲</button>
             <button className={cc ? 'btn-alt' : 'btn-main'} onClick={() => onBegin({ seed: prefs.campSeed, mode: 'campaign' })}>New campaign</button>
           </div>
-          <AiSwitch available={ai.available} enabled={ai.enabled} onToggle={() => ai.setEnabled(!ai.enabled)} />
+          <AiSwitch mode={ai.mode} available={ai.available} onPick={m => ai.setMode(m)} />
         </section>
 
         <section className={`start-skirm ${prefs.skirmishOpen ? 'open' : ''}`}>

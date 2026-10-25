@@ -11,13 +11,15 @@ import { P } from '../engine/params';
 import { aiRequests, auditAi, step } from '../engine/index';
 import type { AiRequest, Command, GameEvent, GameState } from '../engine/types';
 import type { AiCallRecord, AiOptions, AiPrompt, RecruitSkills } from './types';
+import { DEFAULT_PROVIDER, PROVIDERS } from './providers';
 import { questPrompt } from './prompts/quest';
 import { runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
 import { materialPrompt } from './prompts/material';
 import { kitPrompt } from './prompts/kit';
 
-export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, RecruitSkills } from './types';
+export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, RecruitSkills, Provider } from './types';
+export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
 
 /** every call this process made (the CLI's `ailog` reads the file log instead, across runs) */
 export const aiLog: AiCallRecord[] = [];
@@ -36,16 +38,20 @@ export function promptFor(req: AiRequest, recruitSkills: RecruitSkills = P.ai.re
 
 /** one call for one request: the aiText command to send to the engine (out null on any failure: the fallback stays) */
 export async function aiCommand(req: AiRequest, opts: AiOptions): Promise<Extract<Command, { t: 'aiText' }>> {
-  const model = opts.model ?? P.ai.model, mode = opts.recruitSkills ?? P.ai.recruitSkills;
+  const provider = opts.provider ?? DEFAULT_PROVIDER, model = opts.model ?? PROVIDERS[provider].model, mode = opts.recruitSkills ?? P.ai.recruitSkills;
   const prompt = promptFor(req, mode), t0 = Date.now();
   const rec: AiCallRecord = {
-    at: new Date().toISOString(), kind: req.kind, id: req.id, model, ms: 0, tokensIn: 0, tokensOut: 0, cost: 0, status: 'fallback',
+    at: new Date().toISOString(), kind: req.kind, id: req.id, provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
+    cost: provider === 'sonnet' ? 'subscription' : 0, status: 'fallback',
     ...(req.kind === 'recruit' ? { mode: req.fixed ? 'fixed' : mode } : {}), prompt: { system: prompt.system, user: prompt.user }, raw: '',
   };
   let out: Record<string, unknown> | null = null;
   try {
-    const reply = await opts.transport(prompt, model);
-    Object.assign(rec, { raw: reply.text, tokensIn: reply.tokensIn, tokensOut: reply.tokensOut, cost: callCost(reply.tokensIn, reply.tokensOut) });
+    const reply = await opts.transport(prompt, model, provider);
+    Object.assign(rec, { raw: reply.text, tokensIn: reply.tokensIn, tokensOut: reply.tokensOut });
+    if (reply.model) rec.model = reply.model;
+    if (provider === 'luna') rec.cost = callCost(reply.tokensIn, reply.tokensOut);
+    if (reply.listUsd != null) rec.listUsd = reply.listUsd;
     const parsed: unknown = JSON.parse(reply.text);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('not a JSON object');
     out = parsed as Record<string, unknown>;

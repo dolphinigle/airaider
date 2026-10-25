@@ -36,23 +36,47 @@ export function AiText({ id, children, className, quill, title }: { id: string |
   return <span className={cls || undefined} title={title}>{children}</span>;
 }
 
-/** the AI switch, for the start screen and the top bar: on / off when the proxy holds a key, else says why there is none */
-export function AiSwitch({ available, enabled, onToggle, busy, compact }: { available: boolean; enabled: boolean; onToggle: () => void; busy?: number; compact?: boolean }) {
+/** the AI choice, for the start screen (three buttons and a note) and the top bar (a compact ✍ menu): off / Luna / Sonnet (D-0211);
+ *  a provider the proxy cannot serve is greyed out with the reason */
+export type AiPick = 'off' | 'luna' | 'sonnet';
+const PICKS: { m: AiPick; label: string; model: string; missing: string }[] = [
+  { m: 'off', label: 'Off', model: '', missing: '' },
+  { m: 'luna', label: 'Luna', model: 'gpt-6-luna', missing: 'the AI proxy holds no OPENAI_API_KEY' },
+  { m: 'sonnet', label: 'Sonnet', model: 'Sonnet on your Claude subscription', missing: 'the AI proxy found no claude CLI' },
+];
+const NOTE: Record<AiPick, string> = {
+  off: 'Plain engine text only.',
+  luna: 'gpt-6-luna writes quests, roads, recruits and gear; the plain text shows until it lands.',
+  sonnet: 'Sonnet writes quests, roads, recruits and gear, through the claude CLI on your Claude subscription. Slower: about 6 s a call, 2 at a time.',
+};
+
+export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiPick; available: Record<'luna' | 'sonnet', boolean>; onPick: (m: AiPick) => void; busy?: number; compact?: boolean }) {
+  const any = available.luna || available.sonnet;
+  const can = (m: AiPick): boolean => m === 'off' || available[m];
   if (compact) {
-    if (!available) return null;
+    if (!any) return null;
+    const cur = PICKS.find(p => p.m === mode)!;
     return (
-      <button className={`ai-switch compact ${enabled ? 'on' : 'off'} ${busy ? 'busy' : ''}`} onClick={onToggle}
-        title={`AI text ${enabled ? 'on' : 'off'} (gpt-6-luna)${busy ? ` · writing ${busy}` : ''} · click to switch ${enabled ? 'off' : 'on'}`}>
-        <span className="emo">✍</span>{enabled ? (busy ? <span className="ai-dots" /> : null) : <s>AI</s>}
-      </button>
+      <label className={`ai-switch compact ${mode !== 'off' ? 'on' : 'off'} ${busy ? 'busy' : ''}`}
+        title={`AI text: ${mode === 'off' ? 'off' : cur.model}${busy ? ` · writing ${busy}` : ''}`}>
+        <span className="emo">✍</span>
+        <select value={mode} onChange={e => onPick(e.target.value as AiPick)} aria-label="AI text">
+          {PICKS.map(p => <option key={p.m} value={p.m} disabled={!can(p.m)}>{p.label}</option>)}
+        </select>
+        {mode !== 'off' && busy ? <span className="ai-dots" /> : null}
+      </label>
     );
   }
   return (
     <div className="ai-row">
-      <button className={`ai-switch ${enabled ? 'on' : 'off'}`} disabled={!available} onClick={onToggle} aria-pressed={enabled}>
-        <span className="emo">✍</span> AI text <b>{available ? (enabled ? 'on' : 'off') : 'offline'}</b>
-      </button>
-      <small>{available ? (enabled ? 'Quests, roads, recruits and gear get AI-written text; the plain text shows until it lands.' : 'Plain engine text only.') : 'No AI proxy (npm run gui starts it): plain engine text only.'}</small>
+      <span className="ai-label"><span className="emo">✍</span> AI text</span>
+      <span className="ai-pick" role="radiogroup" aria-label="AI text">
+        {PICKS.map(p => (
+          <button key={p.m} role="radio" aria-checked={mode === p.m} className={`ai-switch ${mode === p.m ? 'on' : 'off'}`} disabled={!can(p.m)}
+            title={can(p.m) ? (p.model || 'plain engine text') : `Unavailable: ${p.missing}`} onClick={() => onPick(p.m)}>{p.label}</button>
+        ))}
+      </span>
+      <small>{any ? NOTE[mode] : 'No AI proxy (npm run gui starts it): plain engine text only.'}</small>
     </div>
   );
 }
