@@ -117,7 +117,7 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
 
   const attack = !!ab.hit;
   const flips = u.side === 'merc' && (attack || needsFlip(ab.effects));
-  const foeCursed = u.side === 'foe' && attack ? tokPot(u, 'cursed') : 0;
+  const foeCursed = u.side === 'foe' && attack ? Math.min(1, tokPot(u, 'cursed') * P.cursedFoeMiss) : 0;
   if (foeCursed) spendTok(c, u, 'cursed');
   const b = takeBuffs(c, u, attack, flips);
   const act: Act = {

@@ -23,8 +23,9 @@ export const VALUE = {
   areaTotal: { 1: 1, 2: 1.3, 3: 1.6, 4: 1.9 } as Record<number, number>, // (d, D-0223) the total an area card spreads over its targets: more targets, more bonus
   delay: 2 / 3,            // what pays off on a later turn counts ×⅔ (d: delayed damage may be 150% of a direct hit)
   copies: [1, 0.85, 0.7],  // (d: the first copy costs the most) each further copy of a token
-  token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 60, haste: 15, slow: 15,
-    physicalVuln: 30, fireVuln: 30, frostVuln: 30, lightningVuln: 30, chaosVuln: 30, festering: 25, grievous: 30, grappled: 25, ward: 35,
+  token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 60, cursed: 60, keen: 60, haste: 15, slow: 15,
+    // D-0228: every token that changes a number sits at the 50% baseline; one that touches only one damage type, DoT or healing is priced lower
+    physicalVuln: 45, fireVuln: 45, frostVuln: 45, lightningVuln: 45, chaosVuln: 45, festering: 40, grievous: 45, grappled: 25, ward: 35,
     empowered: 60, lingering: 35, echo: 120, deathward: 45 } as Record<string, number>,
   stun: 60,                // (d) Stun: flat, no delay, no copies
   plus: 1.5,               // a plus tier

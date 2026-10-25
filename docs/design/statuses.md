@@ -46,8 +46,8 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 |---|---|---|---|---|
 | 💪 Strength | +50% damage | +75% | attacks | 🥀 Weak |
 | 🥀 Weak | −50% damage | −75% | attacks | 💪 Strength |
-| 🍀 Blessed | +15 points heads chance on its flips | +25 | any action that flips coins (D-0204) | 🕯 Cursed |
-| 🕯 Cursed | −15 points heads chance; on a foe, its attack misses 15% | −25; misses 25% | any action that flips coins; a foe's attack | 🍀 Blessed |
+| 🍀 Blessed | +25 points heads chance on its flips (D-0228) | +37 | any action that flips coins (D-0204) | 🕯 Cursed |
+| 🕯 Cursed | −25 points heads chance; on a foe, its attack misses 50% (D-0228) | −37; misses 75% | any action that flips coins; a foe's attack | 🍀 Blessed |
 | 🗡 Keen | +50% crit chance (D-0226) | the attack crits | attacks | — |
 | 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
 | 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
@@ -55,10 +55,12 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 | 🔰 Ward | stops the next bad token or stack that would land | — | when it stops one | — |
 | 💫 Stun | skips the turn (cap 1) | — | ⏱ | — |
 | ⏩ Haste / ⏪ Slow | acts first / last | — | ⏱ | each other |
-| 🔥⬇ Fire Vulnerability (one per damage type) | −50% Defense for that type, can go below 0 | −100% | ⏱ | — |
-| 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −100% | ⏱ | — |
+| 🔥⬇ Fire Vulnerability (one per damage type) | −50% Defense for that type, can go below 0 | −75% (D-0228) | ⏱ | — |
+| 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −75% (D-0228) | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 | 💔 Grievous | healing received −50% (shields unaffected); almost only foes give it (D-0207) | −75% | each heal received, Regen ticks included | — |
+
+**Every token that changes a number sits near 50% in value** (D-0228): +50% damage, −50% damage taken, a 50% dodge or miss, +25 heads points (about +50% heads), +50% crit chance; a plus tier is 1.5×, except Keen+ (a sure crit, D-0226). Haste and Slow change order, not a number, and stay as they are.
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184 → D-0187).
 

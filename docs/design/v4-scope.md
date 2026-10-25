@@ -108,3 +108,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0225: a card's status keeps its kind whatever element the card deals; its size follows the damage (mod texts name the status, not an element).
 - 2026-10-25, D-0226: Keen gives +50% crit chance; Keen+ stays a sure crit; the budget prices Keen at 60 and Keen+ at 1.8×.
 - 2026-10-25, D-0227: cards that give plus tokens are 3★ or higher; rarity never changes a card's budget.
+- 2026-10-25, D-0228: every number-changing token sits near 50% in value: Blessed/Cursed +25/−25 heads points (a Cursed foe misses 50%), type Vulnerability and Festering plus −75%; Haste and Slow unchanged.

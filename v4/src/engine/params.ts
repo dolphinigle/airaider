@@ -44,18 +44,19 @@ export const P = {
   stunCap: 1,                 // Stun caps at 1 copy
   tokenExpiryTurns: 3,        // a token not added to for 3 of its holder's turns expires; a new copy restarts the count
   plusTierMult: 1.5,          // working: a plus tier is 1.5× the base (statuses.md)
+  cursedFoeMiss: 2,           // D-0228: a Cursed foe misses 2× the token's heads points (−25 points ≈ a 50% miss, the token baseline)
   // token potency, [base, plus] (statuses.md token list; values open, E-0017)
   token: {
     strength: [0.5, 0.75],    // +% damage dealt
     weak: [0.5, 0.75],        // −% damage dealt
-    blessed: [0.15, 0.25],    // + points heads chance on one flipping action (D-0204 F44)
-    cursed: [0.15, 0.25],     // − points heads chance; on a foe, its attack misses this share
+    blessed: [0.25, 0.375],   // + points heads chance on one flipping action (D-0204 F44); D-0228: +25 points ≈ +50% heads, the token baseline
+    cursed: [0.25, 0.375],    // − points heads chance; on a foe, its attack misses twice this share (cursedFoeMiss)
     keen: [0.5, 1.0],         // + crit chance (D-0226: a crit about doubles the hit, so +50% crit ≈ Strength's +50%); Keen+ = the attack crits
     block: [0.5, 0.75],       // −% direct damage taken
     vulnerable: [0.5, 0.75],  // +% direct damage taken
     dodge: [0.5, 0.75],       // chance to dodge the attack
-    typeVuln: [0.5, 1.0],     // −Defense for that type (Fire Vulnerability etc.), can go below 0
-    festering: [0.5, 1.0],    // −DoT resistance, can go below 0
+    typeVuln: [0.5, 0.75],    // −Defense for that type (Fire Vulnerability etc.), can go below 0; plus 1.5× like every tier (D-0228)
+    festering: [0.5, 0.75],   // −DoT resistance, can go below 0; plus 1.5× (D-0228)
     grievous: [0.5, 0.75],    // −% healing received (D-0207)
     empowered: [0.5, 0.75],   // +% power on the next action of any kind (D-0204 F10)
   } as Record<string, [number, number]>,

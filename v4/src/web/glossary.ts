@@ -13,8 +13,8 @@ const pc = (x: number): string => `${Math.round(x * 100)}%`;
 export const STATUS_HELP: Record<StatusKey, string> = {
   strength: '+50% damage on its next attack (Strength+ +75%).',
   weak: '−50% damage on its next attack (Weak+ −75%).',
-  blessed: '+15 points heads chance on its next coin flip (+25 for Blessed+).',
-  cursed: '−15 points heads chance; a Cursed foe misses 15% of attacks.',
+  blessed: '+25 points heads chance on its next coin flip (+37 for Blessed+).',
+  cursed: '−25 points heads chance; a Cursed foe misses 50% of attacks (75% for Cursed+).',
   keen: '+50% crit chance on its next attack (Keen+: a sure crit).',
   block: '−50% damage from the next hit taken (Block+ −75%).',
   vulnerable: '+50% damage from the next hit taken (Vulnerable+ +75%).',
