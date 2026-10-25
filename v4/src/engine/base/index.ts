@@ -7,7 +7,7 @@ import * as R from '../rng';
 import type { RngState } from '../rng';
 import type { BuildingKey, Campaign, Choice, Command, GameEvent, GameState, MercAction, Quest, QuestOutcome, ShopItem, Unit } from '../types';
 import { Pv, newBoard, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
-import { levelUp, levelUpPicks, levelsReady, pickOffer, rebuild } from '../campaign/career';
+import { levelUp, levelUpPicks, levelsReady, pickOffer, rebuild, skillsFollow } from '../campaign/career';
 import { H } from '../fight/hooks';
 import { addStress } from '../fight/damage';
 import { newFightState } from '../fight/setup';
@@ -191,11 +191,9 @@ function starUp(camp: Campaign, u: Unit, tier: number, ev: GameEvent[]): void {
   const c = u.career!, was = u.star ?? 1, now = Math.min(tier, was + 1), d = now - was;
   u.star = now; c.info.star = now;
   for (const k of [...c.info.battle, ...c.info.checks, ...(c.info.lv3Rolled ?? []), ...(c.info.lv5Rolled ?? [])]) k.star = Math.min(5, k.star + d);
-  u.level = 1; c.xp = 0; c.skillXp = {};
+  u.level = 1; c.xp = 0;
   if (c.stats0) u.stats = { ...c.stats0 };
-  for (const k of Object.keys(u.skills ?? {})) u.skills![k] = { ...u.skills![k]!, level: 1 };
-  for (const k of Object.keys(c.checks)) c.checks[k] = 1;
-  rebuild(u);
+  skillsFollow(u); // D-0244: every skill follows the merc back to Lv 1
   ev.push({ t: 'info', text: `🌟 ${u.name} rises to ${stars(now)}! Back to Lv 1, every skill to Lv 1.` });
 }
 
@@ -212,7 +210,7 @@ const offerText = (u: Unit, name: string): string => {
   const o = pickOffer(u, name);
   if (!o) return skillWithAttr(name);
   const st = '★'.repeat(Math.floor(o.star)) + (o.star % 1 ? '½' : '');
-  return `${skillWithAttr(name)} ${st}${o.first ? `, first card: ${o.first.name}` : ''}`; // D-0218: "Holy (CHA) ★★, first card: Smite"
+  return `${skillWithAttr(name)} ${st}${o.cards.length ? `, cards: ${o.cards.map(a => a.name).join(', ')}` : ''}`; // D-0218 → D-0244: "Holy (CHA) ★★, cards: Smite, Bless"
 };
 
 /** level ups at the Training Hall: 0.10 P(new level), no week; the Lv 3 / Lv 5 skill pick (D-0102, D-0104) */

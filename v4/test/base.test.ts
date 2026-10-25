@@ -98,7 +98,7 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     s = doCmd(s, picks[1]!.cmd);
     const v = camp(s).roster[0]!, name = (picks[1]!.cmd as { pick: string }).pick;
     expect(v.level).toBe(3);
-    expect(v.skills![name]!.level).toBe(1);
+    expect(v.skills![name]!.level).toBe(2); // D-0244: the Lv 3 battle skill starts at 2
     expect(levelUpPicks({ ...v, level: 2 })).toEqual([]); // a star-up reset never offers it again
   });
   it('the player picks the four: equip toggles stick through a level up', () => {

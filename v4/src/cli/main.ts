@@ -128,11 +128,10 @@ function infoAbility(state: GameState, key: string): void {
     const a: Ability | undefined = u.abilities.find(x => x.name.toLowerCase() === low) ?? u.abilities.find(x => x.name.toLowerCase().includes(low));
     if (a) { console.log(`${u.name}:\n${detailLines(u, a, state, undefined, '').join('\n')}`); return; }
   }
-  for (const u of camp?.roster ?? []) { // a level-up pick's first card (the Training Hall shows it, D-0104)
+  for (const u of camp?.roster ?? []) { // a level-up pick's cards (the Training Hall shows them, D-0104, D-0244)
     if (!u.career || !levelsReady(u)) continue;
-    for (const p of levelUpPicks(u)) {
-      const a = pickOffer(u, p)?.first;
-      if (a && (a.name.toLowerCase() === low || a.name.toLowerCase().includes(low))) { console.log(`${u.name} (Lv ${u.level + 1} pick, ${p}):\n${detailLines(u, a, state, undefined, '').join('\n')}`); return; }
+    for (const p of levelUpPicks(u)) for (const a of pickOffer(u, p)?.cards ?? []) {
+      if (a.name.toLowerCase() === low || a.name.toLowerCase().includes(low)) { console.log(`${u.name} (Lv ${u.level + 1} pick, ${p}):\n${detailLines(u, a, state, undefined, '').join('\n')}`); return; }
     }
   }
   console.log(`! No ability "${key}" here.`);

@@ -5,7 +5,7 @@ import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Command, GameState, Quest } from '../src/engine/types';
 import { LINES, deedFits, makeQuest, newBoard, questValue, ticketValue } from '../src/engine/campaign/board';
-import { actsFront, bankSkillXp, beneath, checkNeed, levelUp, levelsReady, passChance, questXp, xpMult, xpToNext } from '../src/engine/campaign/career';
+import { actsFront, beneath, levelUpPicks, checkNeed, levelUp, levelsReady, passChance, questXp, xpMult, xpToNext } from '../src/engine/campaign/career';
 import { afterQuestFight, depart, enterNode } from '../src/engine/campaign/run';
 import { fightChoices, fightStep } from '../src/engine/fight';
 import { applyDamage } from '../src/engine/fight/damage';
@@ -269,22 +269,35 @@ describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
     u.career!.xp = 350;
     expect(levelsReady(u)).toBe(2); // 100 + 200
   });
-  it('the first quest\'s level up takes both battle skills to Lv 2 and fills four abilities (D-0175)', () => {
+  it('skill levels follow the merc: Lv 2 takes both battle skills to 2 and fills four abilities (D-0244)', () => {
     for (let seed = 1; seed <= 12; seed++) {
       const s = fresh(seed), k = camp(s);
       for (const u of k.roster) {
-        u.career!.xp += questXp(u, 1);
-        const base: Record<string, number> = {};
-        for (const sk of Object.keys(u.skills!)) base[sk] = C.skillQuestEnd + 2 * C.skillFight;
-        bankSkillXp(u, base, 1);
-        if (levelsReady(u) < 1) continue; // a low-INT merc may fall short of 100 XP
+        u.career!.xp += 100;
         levelUp(s.rng, u);
         expect(Object.values(u.skills!).map(x => x.level)).toEqual([2, 2]);
+        expect(Object.values(u.career!.checks)).toEqual([2, 2]);
         expect(u.abilities.length).toBeGreaterThanOrEqual(4);
       }
     }
   });
-  it('a won quest gives merc XP and skill XP; the level up is pressed by the player (free for now)', () => {
+  it('the Lv 3 battle skill starts at 2 with two cards and lags 1; the Lv 5 check skill starts at 3 and lags 2 (D-0244)', () => {
+    const s = fresh(3), k = camp(s), u = k.roster[0]!;
+    const cards = () => u.abilities.length;
+    for (let lv = 2; lv <= 10; lv++) {
+      u.career!.xp += 100000;
+      const picks = levelUpPicks(u), had = cards();
+      levelUp(s.rng, u, picks[0]);
+      const [b1, b2, b3] = u.career!.info.battle.map(x => u.skills![x.name]!.level);
+      expect([b1, b2]).toEqual([lv, lv]);
+      if (lv >= 3) expect(b3).toBe(lv - 1);
+      if (lv === 3) expect(cards() - had).toBe(2);
+      const ch = u.career!.info.checks.map(x => u.career!.checks[x.name]);
+      if (lv >= 5) expect(ch[2]).toBe(lv - 2);
+      if (lv >= 4) expect(cards() - had).toBe(lv % 2 ? 1 : 2); // every odd level one card, every even level two
+    }
+  });
+  it('a won quest gives merc XP; the level up is pressed by the player (free for now)', () => {
     let s = departed(15), k = camp(s);
     const ids = [...k.run!.squad];
     k.run!.at = k.run!.quest.nodes.length - 1;
@@ -296,7 +309,7 @@ describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
     k = camp(s);
     expect(k.phase).toBe('result');
     if (k.last!.outcome === 'win') {
-      for (const id of ids) { const u = k.roster.find(x => x.id === id)!; if (!u.dead) { expect(k.last!.xp[id]).toBeGreaterThan(0); expect(Object.values(u.career!.skillXp).some(v => v > 0)).toBe(true); } }
+      for (const id of ids) { const u = k.roster.find(x => x.id === id)!; if (!u.dead) { expect(k.last!.xp[id]).toBeGreaterThan(0); } }
     }
   });
 });

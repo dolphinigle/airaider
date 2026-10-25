@@ -6,7 +6,7 @@ import type { Ability, Unit } from '../src/engine/types';
 import { foe, merc, stats } from './fixtures/units';
 
 const ab = (skill: string, o: Partial<Ability> = {}): Ability => ({ id: `${skill}|X`, name: 'X', skill, from: [1, 2, 3, 4], target: { side: 'foe' }, hit: { power: 1, type: 'Physical' }, effects: [], ...o });
-const withCareer = (u: Unit, checks: Record<string, number>): Unit => ({ ...u, career: { checks, skillXp: {}, xp: 0, quests: 0, locker: [] } as never });
+const withCareer = (u: Unit, checks: Record<string, number>): Unit => ({ ...u, career: { checks, xp: 0, quests: 0, locker: [] } as never });
 
 describe('skillAttrText (D-0218)', () => {
   it('reads the skill tables: one attribute, two, check skills, Generic; nothing for an unknown or a foe skill', () => {

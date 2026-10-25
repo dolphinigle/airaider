@@ -30,13 +30,13 @@ describe('the reserve slot (playtest: taking the reserved quest wasted the slot 
 });
 
 describe('the Lv 3 skill pick is shown at the pick (playtest: the player picked blind, D-0104)', () => {
-  it('each pick choice names the skill star and its first card', () => {
+  it('each pick choice names the skill star and the two cards it comes with (D-0244)', () => {
     const s = fresh(3), k = camp(s), u = k.roster[0]!;
     u.level = 2; u.career!.xp = 200; k.gold = 500; k.phase = 'shop';
     const s2 = doCmd(s, { t: 'open', place: 'Training Hall' });
     const picks = choices(s2).filter(c => c.cmd.t === 'levelUp' && c.cmd.merc === u.id);
     expect(picks.length).toBe(3);
-    for (const c of picks) expect(c.label).toMatch(/learn \S.* \([A-Z+]+\) ★[★½]*, first card: .+/); // D-0218: the skill's attribute
+    for (const c of picks) expect(c.label).toMatch(/learn \S.* \([A-Z+]+\) ★[★½]*, cards: .+, .+/); // D-0218: the skill's attribute
   });
 });
 

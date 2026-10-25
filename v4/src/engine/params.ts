@@ -214,13 +214,8 @@ export const P = {
     levelCap: 12,
     xpAbove: [1.5, 2],        // ×1.5 one level above the merc, ×2 for two or more (D-0163)
     xpBelow: [1, 1, 0.5, 0.2, 0], // by levels below the merc: 0, 1, 2, 3, 4+ (D-0102, mercs.md working)
-    intXp: 0.03,              // 3% increased XP per INT point above 10 (D-0084 → D-0200)
+    intXp: 0.03,              // 3% increased merc XP per INT point above 10 (D-0084 → D-0200; no skill XP, D-0244)
     beneath: [[3, 25, 0.5], [4, 50, 1]] as [number, number, number][], // levels above the quest → stress per node, increased stress taken (D-0105)
-    // skill XP (E-0010 working model; D-0175)
-    skillToNext: [100, 200, 200, 300, 300, 400, 500, 1000, 2000], // skill Lv n → n+1
-    skillQuestEnd: 70, skillFight: 10, skillCheck: 10, // every skill at a won quest's end / battle skills per won fight / the checked skill
-    skillCatchUp: 2,          // a skill below the merc's (earned) level gains 2× (E-0010)
-    skillCap: 10,
   },
   // --- base and economy (design/base.md Prices, D-0133; equipment.md, D-0155; numbers from E-0013 C2 / E-0014 B unless noted)
   base: {

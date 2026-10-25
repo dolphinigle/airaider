@@ -1,7 +1,7 @@
 // The base's building screens (DD's hamlet interiors), the merc sheet, and the reveal moments (level up, gacha pull, forge, hone,
 // Prestige, a new week). Renders state, choices() and events only; a reveal diffs the state before and after the command.
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
-import { P, skillLabel, levelsReady, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
+import { P, skillLabel, levelsReady, nextLevelGain, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
 import type { Ability, Campaign as Camp, Choice, Command, GameEvent, GameState, Kit, Material, Pending, Ticket, Unit } from '../engine/types';
 import { TRAITS } from '../engine/data/traits';
 import { INJURIES } from '../engine/data/injuries';
@@ -280,16 +280,18 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
               <div className="trn-main">
                 <div className="trn-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
                 <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span><Coin n={trainPrice(u)} />{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
-                <div className="trn-coins" title={`Each level up: +1 to three stats, picked at random but leaning to the talents (${info?.talents.join(', ')}). More HP, and the banked skill XP lands.`}>{[0, 1, 2].map(i => <i key={i} className="ccoin heads still">+1</i>)}<span>3 stat coins · talents {info?.talents.join(' / ')}</span></div>
+                <div className="trn-coins" title={`Each level up: +1 to three stats, picked at random but leaning to the talents (${info?.talents.join(', ')}). More HP, and every skill rises with the merc's level.`}>{[0, 1, 2].map(i => <i key={i} className="ccoin heads still">+1</i>)}<span>3 stat coins · talents {info?.talents.join(' / ')}</span></div>
                 {plain && <button className="btn-main glow" onClick={() => onPick(plain)}>⬆ Level up</button>}
                 {!list.length && <div className="trn-why">{camp.phase === 'shop' ? 'Not enough gold.' : 'Level ups happen in the shop phase, after the quest.'}</div>}
               </div>
               {!(picks.length > 0 || (rolled && !list.length && (u.level + 1 === 3 || u.level + 1 === 5))) && (
                 <div className="trn-skills">
-                  <div className="trn-pick-h">Banked skill XP lands with the level up</div>
-                  {[...Object.entries(u.skills ?? {}).map(([k, v]) => [k, v.level] as const), ...Object.entries(u.career?.checks ?? {})].map(([k, lv]) => (
-                    <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n">{k}<AttrTag skill={k} u={u} /></span><small>{u.career?.skillXp[k] ? `+${u.career.skillXp[k]} XP` : ''}</small><b>Lv {lv}</b></div>
-                  ))}
+                  {(() => { const g = nextLevelGain(u); return (<>
+                    <div className="trn-pick-h">Skills rise with the level up{g.cards ? ` · ${g.cards} new card${g.cards > 1 ? 's' : ''}` : ''}</div>
+                    {g.skills.map(k => (
+                      <div key={k.name} className="ms-skill"><span className="emo">{skillEmo(k.name)}</span><span className="msk-n">{k.name}<AttrTag skill={k.name} u={u} /></span><small /><b>{k.to > k.from ? `Lv ${k.from} ➜ ${k.to}` : `Lv ${k.from}`}</b></div>
+                    ))}
+                  </>); })()}
                 </div>
               )}
               {(picks.length > 0 || (rolled && !list.length && (u.level + 1 === 3 || u.level + 1 === 5))) && (
@@ -298,13 +300,13 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                   <div className="trn-pick-row">
                     {(rolled ?? []).map(k => {
                       const c = picks.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k.name);
-                      const first = pickOffer(u, k.name)?.first ?? null; // D-0104: the pick shows the star and the Lv 1 card only
+                      const o = pickOffer(u, k.name), cards = o?.cards ?? [], first = cards[0] ?? null; // D-0104 → D-0244: the pick shows the star and the two cards it comes with
                       return (
                         <button key={k.name} className={`pick-card s${starTier(k.star)}`} aria-disabled={!c} onClick={() => c && onPick(c)} {...(first ? pressHandlers(openInfo, { u, ab: first }) : {})}>
                           <span className="pc-ico emo">{skillEmo(k.name)}</span>
                           <span className="pc-name">{k.name}<AttrTag skill={k.name} /></span>
                           <span className="stars">{stars(k.star)}</span>
-                          {first ? <span className="pc-abs" title={abTitle(first, describe(first))}><span><span className="emo">{abilityIcon(first)}</span> <b>{first.name}</b> <InfoDot req={{ u, ab: first }} /></span><Reach ab={first} sm /><EstTag u={u} ab={first} /><small>{describe(first)}</small><ModList ab={first} /><small>4 more cards, revealed by skill levels</small></span> : <span className="pc-abs"><span>check skill: coins on its checks</span></span>}
+                          {first ? cards.map(a => <span key={a.id} className="pc-abs" title={abTitle(a, describe(a))}><span><span className="emo">{abilityIcon(a)}</span> <b>{a.name}</b> <InfoDot req={{ u, ab: a }} /></span><Reach ab={a} sm /><EstTag u={u} ab={a} /><small>{describe(a)}</small><ModList ab={a} /></span>) : <span className="pc-abs"><span>check skill: coins on its checks, starts at Lv {u.level - 1}</span></span>}
                           <span className="pc-go">{c ? 'Learn' : '—'}</span>
                         </button>
                       );

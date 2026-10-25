@@ -33,8 +33,8 @@ const dealWeight = (skillStar: number, abStar: number): number => {
   const w = [0, 8, 6, 3, Math.max(0, 2 + (skillStar - 3)), 1][Math.min(5, abStar)] ?? 0;
   return abStar >= 3 ? w * (0.5 + skillStar / 4) : w;
 };
-/** D-0175: a battle skill gives its five abilities at these skill levels. */
-export const ABILITY_LEVELS = [1, 2, 4, 7, 10];
+/** D-0244: a battle skill gives its six abilities at these skill levels. */
+export const ABILITY_LEVELS = [1, 2, 4, 6, 8, 10];
 /** mercs.md: 2 battle + 2 check skills at the start; a battle skill at Lv 3, a check skill at Lv 5. Deals of 8, at least 3 weapon or magic. */
 const BATTLE_DEAL = 8, BATTLE_DEAL_WM = 3, CHECK_DEAL = 8, OFFER = 3;
 const BG_LEAN = 1.5;           // mercs.md: every lean is ×1.5 (background → skills)
@@ -68,7 +68,7 @@ export const NAMES: Record<string, string[]> = {
 // ============================================================ the merc
 
 export interface PrerolledAbility { id: string; at: number; mods: string[]; name?: string } // name: the merc's own name for it (AI)
-export interface MercSkillInfo { name: string; star: number; from: 1 | 3; abilities?: PrerolledAbility[] }
+export interface MercSkillInfo { name: string; star: number; from: 1 | 3 | 5; abilities?: PrerolledAbility[] } // from: the merc level it is learned at
 export interface MercInfo {
   race: Race; people: People | null; gender: 'man' | 'woman'; star: number; talents: [Stat, Stat];
   background: string; traits: string[];
@@ -111,13 +111,15 @@ export function levelUpStats(rng: RngState, stats: Stats, [t1, t2]: [Stat, Stat]
   return [...got];
 }
 
+/** D-0244: levels a skill trails the merc by: the starting skills none, the Lv 3 battle skill 1, the Lv 5 check skill 2 */
+export const SKILL_LAG: Record<1 | 3 | 5, number> = { 1: 0, 3: 1, 5: 2 };
 /**
- * Skill levels follow merc level (working, mercs.md / D-0175): starting skills = merc level (both reach Lv 2 at the first level up);
- * the Lv 3 skill starts at 1 and gains 2 a level (2× catch-up XP) until it meets merc level; capped at 10.
+ * A skill's level is the merc's level minus its lag, capped at 10 (D-0244: no skill XP). `learned`: the merc already has it (a star-up's
+ * reset to Lv 1 keeps learned skills at Lv 1 or more); otherwise a skill learned at a later level is 0 below that level.
  */
-export function skillLevelAt(mercLevel: number, from: 1 | 3): number {
-  if (mercLevel < from) return 0;
-  return Math.min(SKILL_CAP, from === 1 ? mercLevel : Math.min(mercLevel, 1 + 2 * (mercLevel - 3)));
+export function skillLevelAt(mercLevel: number, from: 1 | 3 | 5, learned = false): number {
+  if (!learned && mercLevel < from) return 0;
+  return Math.min(SKILL_CAP, Math.max(1, mercLevel - SKILL_LAG[from]));
 }
 
 export function legalBattle(race: Race, have: string[]): string[] {
@@ -132,7 +134,7 @@ function deal(rng: RngState, pool: string[], n: number, w: (s: string) => number
   return out;
 }
 
-/** D-0104: all five abilities of a battle skill, pre-rolled (3 dealt by rarity, the AI stand-in takes the first); a weapon/magic skill's first is a 0-cd attack. */
+/** D-0104: all six abilities of a battle skill (D-0244), pre-rolled (3 dealt by rarity, the AI stand-in takes the first); a weapon/magic skill's first is a 0-cd attack. */
 export function rollSkillAbilities(rng: RngState, skill: string, skillStar: number): PrerolledAbility[] {
   const pool = [...(SKILL_ABILITIES[skill] ?? [])].map(id => ability(id)), out: PrerolledAbility[] = [];
   for (let i = 0; i < ABILITY_LEVELS.length && pool.length; i++) {
@@ -252,7 +254,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline, deal: { battle: [...bDeal], check: [...cDeal] } };
   if (o.offers) {
     info.lv3Rolled = lv3Offer.map(name => { const st = skillStar(); return { name, star: st, from: 3, abilities: rollSkillAbilities(rng, name, st) }; });
-    info.lv5Rolled = lv5Offer.map(name => ({ name, star: skillStar(), from: 1 }));
+    info.lv5Rolled = lv5Offer.map(name => ({ name, star: skillStar(), from: 5 }));
   }
   return { unit, info };
 }

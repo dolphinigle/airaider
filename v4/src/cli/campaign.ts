@@ -248,13 +248,18 @@ function skillName(u: Unit, k: string): string {
 function mercDetail(u: Unit): string[] {
   const c = u.career, i = c?.info;
   const st = u.stats ? Object.entries(u.stats).map(([k, v]) => `${k} ${v}${i?.talents.includes(k as never) ? (i.talents[0] === i.talents[1] ? '++' : '+') : ''}`).join(' ') : '';
-  const bs = (i?.battle ?? []).map(k => `${skillName(u, k.name)} Lv ${u.skills?.[k.name]?.level ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
-  const cs = (i?.checks ?? []).map(k => `${SKILL_EMOJI[k.name] ?? ''}${skillName(u, k.name)} Lv ${c?.checks[k.name] ?? 0} ${stars(k.star)}${c?.skillXp[k.name] ? ` (${c.skillXp[k.name]} XP)` : ''}`);
+  const bs = (i?.battle ?? []).map(k => `${skillName(u, k.name)} Lv ${u.skills?.[k.name]?.level ?? 0} ${stars(k.star)}`);
+  const cs = (i?.checks ?? []).map(k => `${SKILL_EMOJI[k.name] ?? ''}${skillName(u, k.name)} Lv ${c?.checks[k.name] ?? 0} ${stars(k.star)}`);
   const out = [`  Stats: ${st} · ❤ ${u.maxHp} max HP`, `  Battle: ${bs.join(' · ')}`, `  Checks: ${cs.join(' · ')}`];
   const picks = u.career && levelsReady(u) ? levelUpPicks(u) : [];
   if (picks.length) { // revealed at the pick (D-0104)
     out.push(`  Lv ${u.level + 1} pick, 1 of 3:`);
-    for (const p of picks) { const o = pickOffer(u, p); if (o) out.push(`    ${skillWithAttr(p)} ${stars(o.star)}${o.first ? ` · first card ${o.first.name}${o.first.mods?.length ? ' {' + o.first.mods.join(', ') + '}' : ''}: ${describe(o.first)}${withEst(u, o.first)}` : ''}`, ...(o.first ? modLines(o.first, '        ') : [])); }
+    for (const p of picks) {
+      const o = pickOffer(u, p);
+      if (!o) continue;
+      out.push(`    ${skillWithAttr(p)} ${stars(o.star)}${o.cards.length ? ', comes with:' : ''}`);
+      for (const a of o.cards) out.push(`      ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        '));
+    }
   } else if (i?.lv3Rolled && !i.battle.some(k => k.from === 3)) out.push(`  Lv 3 pick: 1 of 3 (hidden until then)`);
   out.push(`  Traits: ${(u.mods ?? []).map(t => `${TRAITS[t]?.emoji ?? ''}${t} (${TRAITS[t]?.text ?? ''})`).join(' · ')}`);
   return out;

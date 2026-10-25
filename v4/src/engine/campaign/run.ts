@@ -13,7 +13,7 @@ import { H } from '../fight/hooks';
 import { addStress, mercHpLoss } from '../fight/damage';
 import * as T from '../text';
 import { reapplyFoeText, runRequest } from '../text/ai';
-import { bankSkillXp, beneath, landSkillXp, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
+import { beneath, skillsFollow, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
 import { genericTicket, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
 import { coinBreakdown, skillAttrText } from '../coins';
@@ -175,18 +175,12 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
   camp.gold += gold;
   camp.tickets.push(...tickets);
   log(`💰 +${gold} gold${tickets.length ? ` · 🎟 ${tickets.length} ticket${tickets.length > 1 ? 's' : ''}` : ''} (bank ${camp.gold})`);
-  // XP: merc XP only from a won quest (retreat gives none, D-0160); skill XP from the fights and checks done counts either way
+  // XP: merc XP only from a won quest (retreat gives none, D-0160); skills have none (D-0244)
   const xp: Record<string, number> = {};
   for (const u of alive) {
     if (outcome === 'win') { xp[u.id] = questXp(u, q.level); u.career!.xp += xp[u.id]!; u.career!.quests++; }
-    const base: Record<string, number> = {};
-    for (const k of Object.keys(u.skills ?? {})) base[k] = (outcome === 'win' ? C.skillQuestEnd : 0) + C.skillFight * run.fightsWon;
-    if (outcome === 'win') for (const k of Object.keys(u.career!.checks)) base[k] = (base[k] ?? 0) + C.skillQuestEnd;
-    for (const ch of run.checked) if (ch.merc === u.id) base[ch.skill] = (base[ch.skill] ?? 0) + C.skillCheck;
-    const got = bankSkillXp(u, base, q.level);
-    const sk = Object.entries(got).map(([k, v]) => `${k} +${v}`).join(', ');
-    log(`${u.name}: ${xp[u.id] ? `+${xp[u.id]} XP` : 'no XP'}${sk ? ` · skill XP ${sk}` : ''}`);
-    const ups = u.dead ? [] : landSkillXp(u); // D-0237: skills level as soon as their XP is there, capped at the merc's level
+    log(`${u.name}: ${xp[u.id] ? `+${xp[u.id]} XP` : 'no XP'}`);
+    const ups = u.dead ? [] : skillsFollow(u); // only a save from before D-0244 has skills out of step with the merc's level
     if (ups.length) log(`${u.name}: ${ups.join(' ')}`);
   }
   for (const u of camp.roster) { delete u.questStressInc; if (!u.dead) { u.hp = u.maxHp; u.deathsDoor = false; u.shield = 0; } } // D-0234: HP heals on the way home; injuries and stress stay

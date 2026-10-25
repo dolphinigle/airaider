@@ -332,7 +332,7 @@ export interface Unit {
   uses: Record<string, number>;      // ability id → uses spent this fight
   questUses?: Record<string, number>; // ability id → uses spent this quest (usesQuest cards; reset when a quest starts)
   questStressInc?: number;  // merc: increased stress taken for this quest (Beneath me, D-0105)
-  career?: Career;          // merc in campaign mode: XP, skill XP, check skills, the recruit's rolled facts
+  career?: Career;          // merc in campaign mode: XP, check skills, the recruit's rolled facts
   abilities: Ability[];    // all known (merc) or the kit (foe)
   equipped: string[];      // ability ids, up to 4 (merc); foes use every kit ability
   deathsDoor: boolean;     // merc at 0 HP, still acting (D-0165 → D-0173)
@@ -403,11 +403,10 @@ export interface NewGameOpts { seed: number; mode?: Mode; level?: number; size?:
 
 // ============================================================ campaign (Step 2: the quest loop; design/quests.md, design/base.md)
 
-/** a merc's career in campaign mode (mercs.md Level and XP; E-0010 skill XP working model) */
+/** a merc's career in campaign mode (mercs.md Level and XP; skill levels follow the merc's, D-0244) */
 export interface Career {
   info: MercInfo;                    // the recruit's rolled facts: race, star, talents, skills with stars and pre-rolled abilities, offers (D-0104)
   xp: number;                        // merc XP toward the next level; overflows (D-0102)
-  skillXp: Record<string, number>;   // banked per skill (battle and check); lands with the merc's level up (E-0010, D-0175)
   checks: Record<string, number>;    // check skill → level
   quests: number;                    // quests won
   locker?: Kit[];                    // spare kits, up to 3 (equipment.md: locker of 4, 1 worn)

@@ -1,5 +1,5 @@
 // A merc's career in campaign mode: starters, merc XP and level ups, skill XP, check coins.
-// mercs.md Level and XP (D-0102, D-0105, D-0163), Level up (D-0018, D-0102, D-0104, D-0175); E-0010 skill XP working model; base.md Start.
+// mercs.md Level and XP (D-0102, D-0105, D-0163), Level up (D-0018, D-0102, D-0104, D-0244: skill levels follow the merc's); base.md Start.
 
 import { P } from '../params';
 import * as R from '../rng';
@@ -8,7 +8,7 @@ import type { Ability, Career, Stat, Unit } from '../types';
 import { ability } from '../data/abilities';
 import { applyMods } from '../data/abilityMods';
 import { CHECK_SKILLS, SKILLS } from '../data/abilities';
-import { STYLE_EMOJI, baseMaxHp, equipFour, generateMerc, levelUpStats, mercKit, NAMES, type MercGenOpts } from '../data/mercgen';
+import { STYLE_EMOJI, baseMaxHp, equipFour, generateMerc, levelUpStats, mercKit, NAMES, skillLevelAt, type MercGenOpts } from '../data/mercgen';
 import * as T from '../text';
 import { H } from '../fight/hooks';
 import { stat } from '../fight/core';
@@ -28,7 +28,7 @@ export function newMerc(rng: RngState, id: string, star: number, taken: Set<stri
   }
   const checks: Record<string, number> = {};
   for (const k of info.checks) checks[k.name] = 1; // check skills start at Lv 1 like the battle skills (working)
-  unit.career = { info, xp: 0, skillXp: {}, checks, quests: 0, locker: [], stats0: { ...unit.stats! } } satisfies Career;
+  unit.career = { info, xp: 0, checks, quests: 0, locker: [], stats0: { ...unit.stats! } } satisfies Career;
   unit.kit = { id: `k${id}`, name: T.starterKitName(rng), level: R.int(rng, P.base.startKit[0], P.base.startKit[1]), star: 1, mods: [], traits: [] }; // equipment.md starting kit
   rebuild(unit);
   return unit;
@@ -79,29 +79,40 @@ export function beneath(mercLevel: number, questLevel: number): [number, number]
   return r;
 }
 
-// ------------------------------------------------------------ skill XP (E-0010 working model, D-0175)
+// ------------------------------------------------------------ skill levels (D-0244: no skill XP; they follow the merc's level)
 
-export const skillStarMult = (st: number): number => 0.625 + st / 8; // 1★ 0.75× · 3★ 1× · 5★ 1.25× (E-0010)
 export const skillLevel = (u: Unit, name: string): number => u.skills?.[name]?.level ?? u.career?.checks[name] ?? 0;
-function skillStar(u: Unit, name: string): number {
-  const i = u.career?.info;
-  return i?.battle.find(k => k.name === name)?.star ?? i?.checks.find(k => k.name === name)?.star ?? 1;
-}
 export const ownSkills = (u: Unit): string[] => [...Object.keys(u.skills ?? {}), ...Object.keys(u.career?.checks ?? {})];
 
-/**
- * Bank skill XP: base points per skill × star × increased XP × catch-up × the below-level penalty. The catch-up (2×) counts against the
- * level the merc's XP has earned, so a quest that pays a level up also lifts its skills to it (both battle skills reach Lv 2 at the first, D-0175).
- */
-export function bankSkillXp(u: Unit, base: Record<string, number>, questLevel: number): Record<string, number> {
-  const c = u.career!, earned = u.level + levelsReady(u), got: Record<string, number> = {};
-  for (const [name, pts] of Object.entries(base)) {
-    if (!pts || !ownSkills(u).includes(name)) continue;
-    const catchUp = skillLevel(u, name) < earned ? C.skillCatchUp : 1;
-    const n = Math.round(pts * skillStarMult(skillStar(u, name)) * Math.max(0, 1 + xpInc(u)) * catchUp * belowPenalty(questLevel, u.level));
-    if (n > 0) { c.skillXp[name] = (c.skillXp[name] ?? 0) + n; got[name] = n; }
-  }
-  return got;
+/** the merc level a skill is learned at: its lag behind the merc (D-0244); a pre-D-0244 save's third check skill is the Lv 5 one */
+function skillFrom(u: Unit, name: string): 1 | 3 | 5 {
+  const i = u.career?.info, b = i?.battle.find(k => k.name === name);
+  if (b) return b.from;
+  const ci = i?.checks.findIndex(k => k.name === name) ?? -1;
+  return ci >= 2 ? 5 : (i?.checks[ci]?.from ?? 1);
+}
+/** what the next level up gives: each skill's new level and how many new cards it reveals (D-0244; the cards stay hidden until then, D-0104) */
+export function nextLevelGain(u: Unit): { skills: { name: string; from: number; to: number }[]; cards: number } {
+  const skills = ownSkills(u).map(name => ({ name, from: skillLevel(u, name), to: skillLevelAt(u.level + 1, skillFrom(u, name), true) }));
+  const cards = (u.career?.info.battle ?? []).reduce((n, k) => {
+    const a = skillLevel(u, k.name), b = skillLevelAt(u.level + 1, k.from, true);
+    return n + (k.abilities ?? []).filter(pa => pa.at > a && pa.at <= b).length;
+  }, 0);
+  return { skills, cards };
+}
+
+/** sets every skill to the merc's level minus its lag (the Lv 3 battle skill 1, the Lv 5 check skill 2); the changes, as lines */
+function syncSkills(u: Unit): string[] {
+  const c = u.career!, lines: string[] = [];
+  const set = (name: string, from: 1 | 3 | 5, battle: boolean): void => {
+    const was = skillLevel(u, name), lv = skillLevelAt(u.level, from, true);
+    if (lv === was) return;
+    if (battle) u.skills![name] = { ...u.skills![name]!, level: lv }; else c.checks[name] = lv;
+    lines.push(was ? `${name} ${was} → ${lv}.` : `${name} Lv ${lv}.`);
+  };
+  for (const k of c.info.battle) if (u.skills?.[k.name]) set(k.name, k.from, true);
+  for (const k of c.info.checks) if (c.checks[k.name] != null) set(k.name, skillFrom(u, k.name), false);
+  return lines;
 }
 
 // ------------------------------------------------------------ level up (D-0018, D-0102, D-0104, D-0175)
@@ -115,15 +126,15 @@ export function levelUpPicks(u: Unit): string[] {
   return [];
 }
 
-/** what a level up's skill pick shows (D-0104: revealed at the pick): the skill's star and, for the Lv 3 battle skill, its Lv 1 card */
-export function pickOffer(u: Unit, name: string): { name: string; star: number; first: Ability | null } | null {
+/** what a level up's skill pick shows (D-0104: revealed at the pick): the skill's star and, for the Lv 3 battle skill, the two cards it comes with (D-0244) */
+export function pickOffer(u: Unit, name: string): { name: string; star: number; first: Ability | null; cards: Ability[] } | null {
   const i = u.career?.info, k = u.level + 1 === 3 ? i?.lv3Rolled?.find(x => x.name === name) : i?.lv5Rolled?.find(x => x.name === name);
   if (!k) return null;
-  const pa = (k.abilities ?? []).find(a => a.at <= 1);
-  return { name, star: k.star, first: pa ? applyMods(ability(pa.id), pa.mods) : null };
+  const cards = (k.abilities ?? []).filter(a => a.at <= skillLevelAt(u.level + 1, k.from)).map(pa => applyMods(ability(pa.id), pa.mods));
+  return { name, star: k.star, first: cards[0] ?? null, cards };
 }
 
-/** one level up, paid from banked XP: three stat coins, the picked skill, banked skill XP lands (capped at merc level), kit rebuilt */
+/** one level up, paid from banked XP: three stat coins, the picked skill, every skill follows the merc's level (D-0244), kit rebuilt */
 export function levelUp(rng: RngState, u: Unit, pick?: string): string[] {
   const c = u.career!, lines: string[] = [];
   c.xp -= xpToNext(u.level);
@@ -132,33 +143,19 @@ export function levelUp(rng: RngState, u: Unit, pick?: string): string[] {
   lines.push(`${u.name} reaches Lv ${u.level}! +1 ${coins.join(', +1 ')}.`);
   if (pick && u.level === 3) {
     const k = c.info.lv3Rolled?.find(x => x.name === pick);
-    if (k) { c.info.battle.push({ ...k, from: 3 }); u.skills = { ...u.skills, [pick]: { level: 1, attrs: SKILLS[pick]!.attrs } }; lines.push(`${u.name} learns ${pick}.`); }
+    if (k) { c.info.battle.push({ ...k, from: 3 }); u.skills = { ...u.skills, [pick]: { level: 0, attrs: SKILLS[pick]!.attrs } }; lines.push(`${u.name} learns ${pick} in the company.`); }
   }
   if (pick && u.level === 5) {
     const k = c.info.lv5Rolled?.find(x => x.name === pick);
-    if (k) { c.info.checks.push(k); c.checks[pick] = 1; lines.push(`${u.name} learns ${pick}.`); }
+    if (k) { c.info.checks.push({ ...k, from: 5 }); c.checks[pick] = 0; lines.push(`${u.name} learns ${pick} in the company.`); }
   }
-  lines.push(...landSkillXp(u, true)); // a level up always rebuilds (max HP, coins)
+  lines.push(...skillsFollow(u));
   return lines;
 }
 
-/** banked skill XP turns into skill levels, capped at the merc's level (D-0237: at quest end too, not only at a level up);
- *  then the newly revealed abilities and the equip changes, as lines */
-export function landSkillXp(u: Unit, always = false): string[] {
-  const c = u.career!, lines: string[] = [];
-  let up = false;
-  for (const name of ownSkills(u)) {
-    const battle = !!u.skills?.[name];
-    let lv = skillLevel(u, name), xp = c.skillXp[name] ?? 0;
-    const was = lv;
-    while (lv < Math.min(u.level, C.skillCap) && xp >= C.skillToNext[lv - 1]!) { xp -= C.skillToNext[lv - 1]!; lv++; }
-    c.skillXp[name] = xp;
-    if (lv === was) continue;
-    up = true;
-    if (battle) u.skills![name] = { ...u.skills![name]!, level: lv }; else c.checks[name] = lv;
-    lines.push(`${name} ${was} → ${lv}.`);
-  }
-  if (!up && !always) return lines;
+/** skills follow the merc's level (D-0244), then the kit rebuilds (max HP, coins); the skill changes, new abilities and equip changes, as lines */
+export function skillsFollow(u: Unit): string[] {
+  const lines = syncSkills(u);
   const had = new Set(u.abilities.map(a => a.id)), wasEq = [...u.equipped], names = new Map(u.abilities.map(a => [a.id, a.name]));
   rebuild(u);
   const fresh = u.abilities.filter(a => !had.has(a.id));
