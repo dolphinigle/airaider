@@ -202,7 +202,7 @@ function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): strin
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
     const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
     const est = estLine(abilityEstimate(u, ab, state));
-    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.base ? ` (${ab.base})` : ''}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
   });
 }
 
@@ -215,7 +215,7 @@ export function estLine(e: PlainEstimate, withAvg = false): string {
 /** an ability's full details as text lines (the GUI's details panel, D-0212) */
 export function detailLines(u: Unit, ab: Ability, state?: GameState | null, target?: string, indent = '    '): string[] {
   const d = abilityDetails(u, ab, { state, target });
-  const out = [`${ab.name} [${abilitySkillText(ab, u)}]${d.mods.length ? ' {' + d.mods.map(m => m.name).join(', ') + '}' : ''}`, d.summary];
+  const out = [`${ab.name}${ab.base ? ` (${ab.base})` : ''} [${abilitySkillText(ab, u)}]${d.mods.length ? ' {' + d.mods.map(m => m.name).join(', ') + '}' : ''}`, d.summary];
   for (const m of d.mods) out.push(`Mod: ✦ ${m.name}: ${m.text}`);
   const est = [estLine(d.estimate, true), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
   if (est) out.push(`Estimate: ${est}${d.hits > 1 ? ` (all ${d.hits} hits)` : ''}`);

@@ -137,7 +137,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
         <div className="abi-head">
           <span className="abi-ico emo">{abilityIcon(ab)}</span>
           <div className="abi-t">
-            <div className="abi-name">{d.name}</div>
+            <div className="abi-name">{d.name}{ab.base && <small className="abi-base"> · {ab.base}</small>}</div>
             <div className="abi-sub">{skillLabel(ab)} <AttrTag ab={ab} u={u} />{d.mods.length ? ` · ✦ ${d.mods.map(m => m.name).join(', ')}` : ''} · {u.name}</div>
           </div>
           <button className="x" onClick={onClose} aria-label="Close">✕</button>

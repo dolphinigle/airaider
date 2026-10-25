@@ -580,7 +580,7 @@ function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Uni
   const targets = new Set(cs.map(primary));
   return (
     <div className="ab-tip">
-      <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
+      <div className="tip-title">{abilityIcon(ab)} {ab.name}{ab.base && <small className="tip-base"> · {ab.base}</small>}</div>
       <Reach ab={ab} />
       <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} /></div>
       <ModList ab={ab} className="tip-mods" />

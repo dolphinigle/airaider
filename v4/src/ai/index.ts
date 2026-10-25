@@ -15,6 +15,7 @@ import { DEFAULT_PROVIDER, PROVIDERS } from './providers';
 import { questPrompt } from './prompts/quest';
 import { runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
+import { abilitiesPrompt } from './prompts/abilities';
 import { materialPrompt } from './prompts/material';
 import { kitPrompt } from './prompts/kit';
 
@@ -33,6 +34,7 @@ export function promptFor(req: AiRequest, recruitSkills: RecruitSkills = P.ai.re
     case 'recruit': return recruitPrompt(req, recruitSkills);
     case 'material': return materialPrompt(req);
     case 'kit': return kitPrompt(req);
+    case 'abilities': return abilitiesPrompt(req);
   }
 }
 

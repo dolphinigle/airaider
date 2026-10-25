@@ -275,7 +275,7 @@ function mercScreen(camp: Campaign, u: Unit): string[] {
   out.push(`  Kit (worn): ${kitText(u.kit)}${u.kit?.traits.length ? ' · traits ' + u.kit.traits.join(', ') : ''} · coin cap ${kitCoinCap(u) ?? '—'}${kitFlavor(u.kit)}`);
   (c.locker ?? []).forEach((k, i) => out.push(`  Locker w${i + 1}: ${kitText(k)}${(camp.hones ?? 0) ? ` · hone ${Math.round(honeChance(k.star) * 100)}%` : ''}`));
   out.push(`  Abilities (${u.equipped.length}/4 equipped${c.manualEquip ? ', your pick' : ', auto'}):`);
-  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        ')));
+  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name}${a.base ? ` (${a.base})` : ''} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        ')));
   out.push(`  (info <ability name> or info e<k>: an ability's full details)`);
   return out;
 }

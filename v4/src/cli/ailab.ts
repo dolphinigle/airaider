@@ -58,6 +58,8 @@ export async function recruitLab(flags: Record<string, string>, ai: AiOptions | 
     if (ai) s = (await settle(s, ai)).state;
     const u = s.campaign!.pending!.at(-1)!.unit!;
     console.log(`#${k + 1} ` + recruitText(u, t.line).join('\n'));
+    const named = [...u.career!.info.battle, ...(u.career!.info.lv3Rolled ?? [])].flatMap(sk => (sk.abilities ?? []).map(pa => `${pa.id.split('|')[1]} → ${pa.name ?? '(base)'}`));
+    if (named.length) console.log(`  moves: ${named.join(' · ')}`);
   }
 }
 
@@ -79,6 +81,9 @@ export function renderPrompts(flags: Record<string, string>): void {
   const u = k.roster[0]!;
   kitRequest(k, u, { id: 'k99', name: 'Lucky iron kit', level: 1, star: 2, mods: [], traits: ['Lucky', 'Sturdy'] }, 'Lucky Sturdy iron');
   out.push(['kit', aiRequests(t).find(r => r.kind === 'kit')!, 'ai']);
+  const info = u.career!.info; // the abilities call (the recruit's second call): u's moves, as the engine would ask after the recruit call
+  out.push(['abilities', { id: `abilities:${u.id}`, kind: 'abilities', merc: u.id, name: u.name, who: `${info.race} ${info.gender}, ex-${info.background.toLowerCase()}`,
+    moves: [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(sk => (sk.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1]!, skill: u.career?.skins?.[sk.name] ?? sk.name }))) }, 'ai']);
   for (const [name, r, mode] of out) {
     const p = promptFor(r, mode);
     const text = `# ${p.name} prompt · request ${r.id} · seed ${seed}${r.kind === 'recruit' ? ' · recruitSkills=' + mode : ''} (this header is not sent)\n\n=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== response_format json_schema (strict)\n${JSON.stringify(p.schema, null, 2)}\n`;

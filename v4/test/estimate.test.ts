@@ -98,7 +98,7 @@ describe('ability details (D-0212)', () => {
     expect(d.type).toBe('Physical');
     expect(d.cooldown).toBe(2);
     expect(d.effects[0]).toMatchObject({ status: 'weak', pct: 0.9 });
-    expect(d.effects[1]!.text).toMatch(/Bleed on the target: 25% of the hit/);
+    expect(d.effects[1]!.text).toMatch(/Bleed on the target: \d+ damage each turn, 3 turns/);
     expect(d.estimate.dmg).toEqual({ min: 0, max: 10, avg: 5.3 });
     expect(d.estimate.vsDmg).toEqual({ min: 0, max: 10, avg: 5.3 });
     expect(d.summary).toMatch(/Hits one foe in any rank for 0–10 Physical damage \(avg 5\.3\)/);

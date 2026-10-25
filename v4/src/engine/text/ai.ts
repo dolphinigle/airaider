@@ -219,6 +219,7 @@ export function applyAiText(s: GameState, id: string, out: Record<string, unknow
     case 'quest': return applyQuest(camp, req, out);
     case 'run': return applyRun(s, camp, req, out, ev);
     case 'recruit': return applyRecruit(camp, req, out, ev);
+    case 'abilities': return applyAbilities(camp, req, out, ev);
     case 'material': return applyMaterial(camp, req, out, ev);
     case 'kit': return applyKit(camp, req, out, ev);
   }
@@ -362,6 +363,47 @@ function applyRecruit(camp: Campaign, req: Extract<AiRequest, { kind: 'recruit' 
   }
   const skills = Object.keys(u.skills ?? {}).map(k => skinned(u, k)).join(', ');
   ev.push({ t: 'info', text: `✍ ${was === u.name ? u.name : `${was} is ${u.name}`}: ${c.line ?? ''} Skills: ${skills}; ${Object.keys(c.checks).map(k => skinned(u, k)).join(', ')}.` });
+  abilitiesRequest(camp, u, req);
+}
+
+/** the second call (designer: two calls at most): the merc's own names for every ability it has or may learn (starting skills and the
+ *  Lv 3 offer), asked once its skills are final */
+function abilitiesRequest(camp: Campaign, u: Unit, rec: Extract<AiRequest, { kind: 'recruit' }>): void {
+  const info = u.career?.info;
+  if (!info) return;
+  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name })));
+  if (!moves.length) return;
+  const pp = rec.people ? `${rec.people} human` : rec.race;
+  const card = u.career?.line ? ` Their hire card: ${u.career.line}` : ''; // the voice the recruit call already set
+  put(camp, { id: `abilities:${u.id}`, kind: 'abilities', merc: u.id, name: u.name, who: `${pp} ${rec.gender}, ex-${rec.background.toLowerCase()}.${card}`, moves });
+}
+
+/** a living merc, pending or hired, by id */
+function findMerc(camp: Campaign, id: string): Unit | null {
+  const u = (camp.pending ?? []).find(x => x.kind === 'recruit' && x.unit?.id === id)?.unit ?? camp.roster.find(x => x.id === id);
+  return u && !u.dead ? u : null;
+}
+
+/** the merc's names for its abilities: each a short name, distinct; a name that fails keeps the base name */
+function abilityNames(req: Extract<AiRequest, { kind: 'abilities' }>, out: Record<string, unknown>): Map<string, string> {
+  const got = new Map<string, string>(), seen = new Set<string>();
+  for (const x of Array.isArray(out.moves) ? out.moves : []) {
+    const o = obj(x), m = req.moves.find(mv => mv.base === o?.move || `${mv.base} (${mv.skill})` === o?.move), nm = line(o?.name, 28, { min: 3 });
+    if (!m || !nm || !NAME.test(nm) || seen.has(nm.toLowerCase()) || got.has(m.id) || nm.toLowerCase() === m.base.toLowerCase()) continue; // the base name again is no name
+    seen.add(nm.toLowerCase());
+    got.set(m.id, nm.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')); // title case by word (Hurtman's, not Hurtman'S)
+  }
+  return got;
+}
+
+function applyAbilities(camp: Campaign, req: Extract<AiRequest, { kind: 'abilities' }>, out: Record<string, unknown>, ev: GameEvent[]): void {
+  const u = findMerc(camp, req.merc), info = u?.career?.info;
+  if (!u || !info) return;
+  const got = abilityNames(req, out);
+  if (!got.size) return;
+  for (const k of [...info.battle, ...(info.lv3Rolled ?? [])]) for (const pa of k.abilities ?? []) { const nm = got.get(pa.id); if (nm) pa.name = nm; }
+  u.abilities = u.abilities.map(a => { const nm = got.get(a.id); return nm ? { ...a, base: a.base ?? a.name, name: nm } : a; });
+  ev.push({ t: 'info', text: `✍ ${u.name} names their moves: ${[...got].map(([id, nm]) => `${nm} (${id.split('|')[1]})`).join(', ')}.` });
 }
 
 /** the recruit's description, unless it just lists the traits it was given (an input echoed back is no description) */
@@ -409,6 +451,7 @@ export function pruneAi(s: GameState): void {
       case 'quest': return onBoard.has(r.quest);
       case 'run': return camp.run?.quest.id === r.quest;
       case 'recruit': return !!findRecruit(camp, r.merc);
+      case 'abilities': return !!findMerc(camp, r.merc);
       case 'material': return (camp.pending ?? []).some(p => p.material?.id === r.material) || (camp.materials ?? []).some(m => m.id === r.material);
       case 'kit': { const u = camp.roster.find(x => x.id === r.merc); return !!u && !u.dead && [u.kit, ...(u.career?.locker ?? [])].some(k => k?.id === r.kit); }
     }
@@ -434,6 +477,7 @@ export function auditAi(req: AiRequest, out: Record<string, unknown>): string[] 
       sk.forEach((x, k) => need(`skins.${k}`, nm(obj(x)?.skin ?? obj(x)?.name, 28)));
       break;
     }
+    case 'abilities': { const got = abilityNames(req, out); if (got.size < req.moves.length) bad.push(`moves (${got.size} of ${req.moves.length} kept)`); break; }
     case 'material': { const t = names(out.traits); need('traits', t && t.length === req.count && distinct(t) && t.every(x => req.deal.includes(x))); need('name', nm(out.name, 32)); break; }
     case 'kit': need('name', nm(out.name, 40)); need('line', line(out.line, 150, { min: 8 })); break;
   }

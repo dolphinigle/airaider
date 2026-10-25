@@ -67,7 +67,7 @@ export const NAMES: Record<string, string[]> = {
 
 // ============================================================ the merc
 
-export interface PrerolledAbility { id: string; at: number; mods: string[] }
+export interface PrerolledAbility { id: string; at: number; mods: string[]; name?: string } // name: the merc's own name for it (AI)
 export interface MercSkillInfo { name: string; star: number; from: 1 | 3; abilities?: PrerolledAbility[] }
 export interface MercInfo {
   race: Race; people: People | null; gender: 'man' | 'woman'; star: number; talents: [Stat, Stat];
@@ -273,6 +273,7 @@ export function mercKit(battle: MercSkillInfo[], bloodline: DamageType | null, s
   for (const k of battle) for (const pa of k.abilities ?? []) {
     if (pa.at > (skills[k.name]?.level ?? 0)) continue;
     let a = applyMods(ability(pa.id), pa.mods);
+    if (pa.name) a = { ...a, base: a.name, name: pa.name }; // the merc's own name over the base (the AI's ability names)
     if (bloodline && a.hit?.type === 'bloodline') a = { ...a, hit: { ...a.hit, type: bloodline } };
     abilities.push(a);
   }

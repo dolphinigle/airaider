@@ -241,4 +241,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0232](D-0232-ability-mods-priced-by-the-budget-a-mod-is-worth-about-10-po.md) | Ability mods priced by the budget: a mod is worth about 10 points; added effects pay their price minus 10 | superseded → D-0233 | designer | 2026-10-25 |
 | [D-0233](D-0233-mod-tweaks-haste-slow-and-marked-mods-cost-nothing-ally-move.md) | Mod tweaks: Haste, Slow and Marked mods cost nothing; ally moves +10%; Reckless +30%; no 100%-to-land text | accepted | designer | 2026-10-25 |
 | [D-0234](D-0234-hp-heals-when-the-squad-returns-home-injuries-and-stress-sta.md) | HP heals when the squad returns home; injuries and stress stay | accepted | designer | 2026-10-25 |
+| [D-0235](D-0235-the-ai-names-each-merc-s-abilities-in-a-second-call-after-th.md) | The AI names each merc's abilities in a second call after the recruit call; two calls at most a recruit | accepted | designer | 2026-10-25 |
 <!-- index:end -->

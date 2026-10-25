@@ -267,6 +267,7 @@ export interface Ability {
   from: Rank[];            // ranks it is used from (a size-2 unit: any occupied rank counts)
   target: Targeting;
   hit?: HitSpec;           // absent = no damage (heal, buff, move card)
+  base?: string;           // the card's plain base name when the merc names it its own way (the AI's ability names)
   effects: Effect[];
   cost?: AbilityCost;
   coin?: CoinMods;
@@ -559,6 +560,8 @@ export type AiRequest =
   | { id: string; kind: 'quest'; quest: number; family: string; place: string; goal: string; atoms: string[] }
   | { id: string; kind: 'run'; quest: number; title: string; hook: string; family: string; place: string; goal: string; atoms: string[];
       nodes: AiRunNode[]; tickets: AiRunTicket[]; foes: AiFoe[] }
+  | { id: string; kind: 'abilities'; merc: string; name: string; who: string; // a second call after the recruit call: the merc's own names for its abilities (designer 2026-10-25)
+      moves: { id: string; base: string; skill: string }[] }   // id = the ability id ('Skill|Base'); base = its plain name; skill = the merc's word for the skill
   | { id: string; kind: 'recruit'; merc: string; race: string; people: string | null; gender: string; background: string; traits: string[];
       found: string | null;            // the ticket line it was pulled from (D-0149)
       keepsake: string;                // a dealt keepsake word for the image line (variety from dealt inputs)

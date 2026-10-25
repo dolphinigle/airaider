@@ -42,7 +42,7 @@ export function recruitPrompt(r: Req, mode: RecruitSkills): AiPrompt {
   lines.push(
     `skins: for each of the ${n} skills ${pick ? 'you picked' : 'above'}, the name this merc's sheet shows beside it, 1 or 2 plain words: their weapon, their school of magic, or their word for the knack.`,
     `name: a given name that fits them, ${r.syllables ? `${r.syllables} syllable${r.syllables > 1 ? 's' : ''}, ` : ''}starting with ${r.initial}.`,
-    `description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed${r.atom ? ` with ${r.atom} in it` : ""} that shows a trait, a habit today${r.habit ? ` with ${r.habit} in it` : ''} that shows another; the traits stay unnamed.`,
+    `description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed${r.atom ? ` with the word "${r.atom}" in it` : ""} that shows a trait, a habit today${r.habit ? ` with the word "${r.habit}" in it` : ''} that shows another; the traits stay unnamed.`,
     `image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the ${r.keepsake} they carry, wear and tear.`,
   );
   props.skins = arr(obj({ skill: strEnum(skins), skin: str }), n);

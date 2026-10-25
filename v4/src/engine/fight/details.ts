@@ -161,15 +161,16 @@ function stackPotency(x: WordCtx, k: StackKind, e: { share?: number; of?: string
 function stackWords(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number; count?: number }, who: string): DetailLine {
   const share = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : x.u.side === 'foe' ? P.foeDotShare : P.dotShare);
   const basis = e.flat != null ? 'flat' : e.of ?? (k === 'regen' || !x.ab.hit ? 'flip100' : 'hit');
-  const of = basis === 'flat' ? '' : basis === 'hit' ? `${pc(share)} of the hit` : basis === 'heal100' ? `${pc(share)} of a 100% heal flip` : `${pc(share)} of a 100% flip`;
-  const pot = stackPotency(x, k, e), about = pot > 0 ? `${of ? ' ≈' : ''}${pot}` : '';
+  // designer 2026-10-25: the number first, in plain words ("heals 6 each turn, 3 turns"); the share only when no number can be known
+  const pot = stackPotency(x, k, e);
+  const n = pot > 0 ? `${pot}` : basis === 'hit' ? `${pc(share)} of the hit` : `${pc(share)} of a full flip`;
   const count = e.count ?? P.dotCount;
-  const name = STATUS_WORD[k];
+  const name = STATUS_WORD[k], turns = `${count} turn${count === 1 ? '' : 's'}`;
   let text: string;
-  if (k === 'shocked') text = `${name} on ${who}: its next direct hit taken deals +${of}${about ? ` (${about.trim()})` : ''}`;
-  else if (k === 'chilled') text = `${name} on ${who}: each hit of its next ${count} damaging actions is cut by ${of}${about ? ` (${about.trim()})` : ''}`;
-  else if (k === 'regen') text = `${name} on ${who}: heals ${of}${about ? ` (${about.trim()})` : ''} each time it acts, ${count} times`;
-  else text = `${name} on ${who}: ${of}${about ? ` (${about.trim()})` : ''} ${k === 'bleed' ? 'Physical' : k === 'burn' ? 'Fire' : 'Chaos'} damage each time it acts, ${count} times`;
+  if (k === 'shocked') text = `${name} on ${who}: the next hit it takes deals ${n} more`;
+  else if (k === 'chilled') text = `${name} on ${who}: its next ${count} attack${count === 1 ? '' : 's'} deal ${n} less each hit`;
+  else if (k === 'regen') text = `${name} on ${who}: heals ${n} each turn, ${turns}`;
+  else text = `${name} on ${who}: ${n} damage each turn, ${turns}`;
   return { text, status: k };
 }
 

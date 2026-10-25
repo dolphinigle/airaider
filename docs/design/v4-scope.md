@@ -115,3 +115,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0232: ability mods priced by the budget: about +10 points each; an added effect pays its price minus 10 (a token 30% less damage, Stun 50%); moves free; double-edged mods give their self-cost plus 10.
 - 2026-10-25, D-0233 (D-0232 → D-0233): Haste, Slow and Marked mods cost nothing; ally-move mods +10%; Reckless +30%; land chances show only under 100%.
 - 2026-10-25, D-0234: HP heals when the squad returns from a quest; injuries and stress stay.
+- 2026-10-25, D-0235: the AI names each merc's abilities in a second call after the recruit call (two calls at most a recruit); recruits get more dealt words (a habit, a name length).

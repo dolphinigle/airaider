@@ -44,12 +44,12 @@ export const STATUS_HELP: Record<StatusKey, string> = {
   vengeful: 'Each attack it takes gives it 1 Strength.',
   guarded: 'An ally takes every attack meant for it.',
   marked: 'Mark payoffs deal more to it.',
-  bleed: 'Physical damage each time it acts (potency × turns left).',
-  poison: 'Chaos damage each time it acts (potency × turns left).',
-  burn: 'Fire damage each time it acts (potency × turns left).',
+  bleed: 'Physical damage each turn, for its turns left.',
+  poison: 'Chaos damage each turn, for its turns left.',
+  burn: 'Fire damage each turn, for its turns left.',
   chilled: 'Each hit of its next damaging actions is cut by the potency.',
   shocked: 'The next direct hit it takes deals +potency.',
-  regen: 'Heals the potency each time it acts.',
+  regen: 'Heals each turn, for its turns left.',
 };
 const STACKS = new Set<StatusKey>(['bleed', 'poison', 'burn', 'chilled', 'shocked', 'regen']);
 const STATES = new Set<StatusKey>(['riposte', 'taunt', 'stealth', 'leech', 'steeled', 'frostguard', 'vengeful', 'guarded', 'marked']);
