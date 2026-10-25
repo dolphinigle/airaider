@@ -47,7 +47,7 @@ export function headsChance(c: Ctx, u: Unit, bless: number, ab?: Pick<Ability, '
   if (u.side === 'merc') {
     p += H(u).heads ?? 0; // Lucky kit mod
     for (const x of alive(c.f, 'foe')) { const a = H(x).aura?.heads; if (a && occupies(c.f, x, P.auraRanks)) p += a; } // Ominous aura (D-0206)
-    if (target?.side === 'foe') p += H(target).headsAgainst ?? 0; // Murky
+    if (target?.side === 'foe') p += (H(target).headsAgainst ?? 0) + tokPot(target, 'cursed'); // Murky; D-0230: coins against a Cursed foe gain heads (adds with Blessed: 50 + 20 + 20 = 90%)
   }
   return clamp(p, P.headsClamp[0], P.headsClamp[1]);
 }

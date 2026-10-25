@@ -235,5 +235,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0226](D-0226-keen-gives-50-crit-chance-keen-stays-a-sure-crit-priced-at-w.md) | Keen gives +50% crit chance; Keen+ stays a sure crit, priced at what it is worth | accepted | designer | 2026-10-25 |
 | [D-0227](D-0227-cards-that-give-plus-tokens-are-rarer-rarity-never-changes-t.md) | Cards that give plus tokens are rarer; rarity never changes the budget | accepted | designer | 2026-10-25 |
 | [D-0228](D-0228-every-number-changing-token-sits-near-the-50-baseline-plus-t.md) | Every number-changing token sits near the 50% baseline; plus tiers 1.5x | superseded → D-0229 | designer | 2026-10-25 |
-| [D-0229](D-0229-blessed-and-cursed-at-20-heads-points-a-bit-under-the-baseli.md) | Blessed and Cursed at 20 heads points: a bit under the baseline because they work on every flip | accepted | designer | 2026-10-25 |
+| [D-0229](D-0229-blessed-and-cursed-at-20-heads-points-a-bit-under-the-baseli.md) | Blessed and Cursed at 20 heads points: a bit under the baseline because they work on every flip | superseded → D-0230 | designer | 2026-10-25 |
+| [D-0230](D-0230-a-cursed-foe-doesn-t-miss-coins-flipped-against-it-gain-head.md) | A Cursed foe doesn't miss: coins flipped against it gain heads, adding with Blessed | accepted | designer | 2026-10-25 |
 <!-- index:end -->

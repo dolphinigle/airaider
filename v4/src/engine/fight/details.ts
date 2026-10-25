@@ -65,7 +65,7 @@ function tokenWhat(k: TokenKind, plus: boolean): string {
     case 'strength': return `+${pc(v)} damage on the next attack`;
     case 'weak': return `−${pc(v)} damage on the next attack`;
     case 'blessed': return `+${Math.round(v * 100)} points heads chance on the next flip`;
-    case 'cursed': return `−${Math.round(v * 100)} points heads chance; a Cursed foe misses ${pc(Math.min(1, v * P.cursedFoeMiss))} of attacks`;
+    case 'cursed': return `−${Math.round(v * 100)} points heads chance on its flips; coins flipped against a Cursed foe get +${Math.round(v * 100)} points`;
     case 'keen': return plus ? 'the next attack crits' : `+${pc(v)} crit chance on the next attack`;
     case 'block': return `−${pc(v)} damage from the next hit`;
     case 'vulnerable': return `+${pc(v)} damage from the next hit`;

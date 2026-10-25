@@ -47,7 +47,7 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 | 💪 Strength | +50% damage | +75% | attacks | 🥀 Weak |
 | 🥀 Weak | −50% damage | −75% | attacks | 💪 Strength |
 | 🍀 Blessed | +20 points heads chance on its flips (D-0229) | +30 | any action that flips coins (D-0204) | 🕯 Cursed |
-| 🕯 Cursed | −20 points heads chance; on a foe, its attack misses 40% (D-0229) | −30; misses 60% | any action that flips coins; a foe's attack | 🍀 Blessed |
+| 🕯 Cursed | −20 points heads chance on its own flips; on a foe, coins flipped against it get +20 points (D-0229, D-0230) | −30; +30 | any action that flips coins; on a foe, a merc's attack on it | 🍀 Blessed |
 | 🗡 Keen | +50% crit chance (D-0226) | the attack crits | attacks | — |
 | 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
 | 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
@@ -60,7 +60,7 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 | 💔 Grievous | healing received −50% (shields unaffected); almost only foes give it (D-0207) | −75% | each heal received, Regen ticks included | — |
 
-**Every token that changes a number sits near 50% in value** (D-0228): +50% damage, −50% damage taken, a 50% dodge or miss, +50% crit chance; Blessed and Cursed a bit lower (±20 heads points), since they work on every flip (D-0229); a plus tier is 1.5×, except Keen+ (a sure crit, D-0226). Haste and Slow change order, not a number, and stay as they are.
+**Every token that changes a number sits near 50% in value** (D-0228): +50% damage, −50% damage taken, a 50% dodge or miss, +50% crit chance; Blessed and Cursed a bit lower (±20 heads points), since they work on every flip (D-0229); heads bonuses add up (Blessed 20 + a Cursed target 20: 50 → 90%, cap 95%, D-0230); a plus tier is 1.5×, except Keen+ (a sure crit, D-0226). Haste and Slow change order, not a number, and stay as they are.
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184 → D-0187).
 

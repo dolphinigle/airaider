@@ -14,7 +14,7 @@ export const STATUS_HELP: Record<StatusKey, string> = {
   strength: '+50% damage on its next attack (Strength+ +75%).',
   weak: '−50% damage on its next attack (Weak+ −75%).',
   blessed: '+20 points heads chance on its next coin flip (+30 for Blessed+).',
-  cursed: '−20 points heads chance; a Cursed foe misses 40% of attacks (60% for Cursed+).',
+  cursed: '−20 points heads chance on its own flips; coins flipped against a Cursed foe get +20 points (30 for Cursed+). Adds with Blessed: 50 + 20 + 20 = 90%.',
   keen: '+50% crit chance on its next attack (Keen+: a sure crit).',
   block: '−50% damage from the next hit taken (Block+ −75%).',
   vulnerable: '+50% damage from the next hit taken (Vulnerable+ +75%).',

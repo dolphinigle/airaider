@@ -42,12 +42,12 @@ function spent(u: Unit, kinds: TokenKind[]): Unit {
  */
 export function hitView(c: Ctx, u: Unit, ab: Pick<Ability, 'hit' | 'cost'>, t?: Unit, o: { noShock?: boolean; plain?: boolean } = {}): { c: Ctx; u: Unit; t?: Unit } {
   const attack = !!ab.hit;
-  let uV = spent(u, [...(attack ? (['strength', 'weak', 'keen'] as const) : []), ...(u.side === 'merc' ? (['blessed', 'cursed'] as const) : attack ? (['cursed'] as const) : []), 'empowered', 'lingering']);
+  let uV = spent(u, [...(attack ? (['strength', 'weak', 'keen'] as const) : []), ...(u.side === 'merc' ? (['blessed', 'cursed'] as const) : []), 'empowered', 'lingering']);
   if (ab.cost?.hpShare) { const loss = Math.min(u.hp - 1, ceil(ab.cost.hpShare * u.maxHp)); if (loss > 0) uV = { ...uV, hp: u.hp - loss }; }
   let tV = t;
   if (t && t.id === u.id) tV = uV;
   else if (t && !o.plain && !t.corpse && t.side !== u.side) {
-    tV = spent(t, [...(H(u).piercing ? [] : (['dodge', 'block'] as const)), 'vulnerable']);
+    tV = spent(t, [...(H(u).piercing ? [] : (['dodge', 'block'] as const)), 'vulnerable', ...(u.side === 'merc' && attack ? (['cursed'] as const) : [])]); // D-0230: a Cursed foe's copy goes with the flip
     if (o.noShock && tV.stacks.some(s => s.kind === 'shocked')) tV = { ...tV, stacks: tV.stacks.filter(s => s.kind !== 'shocked') };
   }
   if (uV === u && tV === t) return { c, u, t };

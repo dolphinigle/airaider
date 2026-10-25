@@ -117,8 +117,6 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
 
   const attack = !!ab.hit;
   const flips = u.side === 'merc' && (attack || needsFlip(ab.effects));
-  const foeCursed = u.side === 'foe' && attack ? Math.min(1, tokPot(u, 'cursed') * P.cursedFoeMiss) : 0;
-  if (foeCursed) spendTok(c, u, 'cursed');
   const b = takeBuffs(c, u, attack, flips);
   const act: Act = {
     u, ab, card: ab.target, ts, shown: !!o.shown, b, coins: coinsFor(u, ab), flip: null, pre: {}, took: {}, touched: new Set(), gm: {}, missed: new Set(),
@@ -128,9 +126,7 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
   for (const e of ab.effects) if (e.k === 'step' && e.first) selfStep(c, u, e.dir, e.n ?? 1, o.dir);
 
   if (ab.hit) {
-    if (foeCursed && R.chance(c.s.rng, foeCursed)) { // a Cursed foe's attack misses (statuses.md)
-      for (const id of ts.ids) { act.missed.add(id); emit(c, { t: 'miss', unit: u.id, target: id, why: 'cursed', text: `${u.name}'s attack misses ${c.f.units[id]!.name} (🕯 Cursed).` }); }
-    } else doHits(c, act);
+    doHits(c, act);
   } else if (flips) {
     const x = flip(c, act.coins, headsChance(c, u, b.bless, ab), 0, ab.coin);
     act.flip = x;
@@ -166,6 +162,7 @@ function doHits(c: Ctx, act: Act): void {
   const power = sp && sp.k === 'whileStealth' && hasState(u, 'stealth') ? sp.power : hit.power;
   const critAdd = (hit.mods ?? []).reduce((s, m) => s + (m.k === 'crit' ? m.add : 0), 0);
   const p = headsChance(c, u, b.bless, ab, mainU);
+  if (u.side === 'merc' && mainU?.side === 'foe' && hasTok(mainU, 'cursed')) spendTok(c, mainU, 'cursed'); // D-0230: the Cursed foe's copy goes with the flip it helped
   for (let h = 0; h < (hit.hits ?? 1); h++) {
     let x: Flip;
     if (u.side === 'merc') {
