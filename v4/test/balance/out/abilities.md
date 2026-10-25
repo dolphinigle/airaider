@@ -231,7 +231,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Bloodthirst | 100 | 100 | 100% | 1 | base +100 → leech 10t 100 |
 | Catch Breath | 148 | 140 | 95% | 2 | base +100, cooldown 2 +20, ends your strength +28 → heal 140% 140 |
 | Feeding Strike | 90 | 90 | 100% | 3 | base +100, mixed skill's attack -10 → 70% 70, on kill: heal 40% 20 |
-| Wounded Fury | 100 | 111 | 111% | 1 | base +100 → 2 strength+ 111 |
+| Wounded Fury | 100 | 106 | 107% | 1 | base +100 → 1 strength+ 60, up to +2 by HP lost 46 |
 | Bloody Three-Foe Whirl | 155 | 150 | 97% | 1 | base +100, used from rank 1 (position) +10, hits rank 3 (position) -5, mixed skill's attack -10, cooldown 2 +20, 20% HP +40 → 80% on 3 (÷1.6) 150 |
 | Desperate Strike | 90 | 89 | 99% | 1 | base +100, mixed skill's attack -10 → 65% 65, up to +150% 24 |
 
@@ -437,15 +437,15 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
-| Emboldening Drink | 150 | 153 | 102% | 1 | base +100, 1/fight +50 → 3 strength+ 153 |
-| Bracing Painkiller | 150 | 153 | 102% | 1 | base +100, 1/fight +50 → 3 block+ 153 |
+| Emboldening Drink | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 strength+ 153 |
+| Bracing Painkiller | 178 | 153 | 86% | 1 | base +100, 1/fight +50, then 1 weak on you (hangover) +28 → 3 block+ 153 |
 | Bottle Strike | 180 | 180 | 100% | 1 | base +100, hits rank 1 (position) +10, support skill's attack -30, 1/quest +100 → 180% 180 |
 | Share a Flask | 200 | 200 | 100% | 2 | base +100, 1/quest +100 → stress -12 120, steeled 8t 80 |
-| Haste Stimulant | 180 | 179 | 99% | 2 | base +100, 2/quest +80 → 3 haste 26, 3 strength+ 153 |
+| Haste Stimulant | 202 | 179 | 88% | 2 | base +100, 3/quest +50, then 2 weak on you (hangover) +52 → 3 haste 26, 3 strength+ 153 |
 | Fire Breath | 170 | 165 | 97% | 2 | base +100, support skill's attack -30, 1/quest +100 → 110% 110, burn 25%×3 55 |
-| All-Out Bender | 200 | 230 | 115% | 3 | base +100, 1/quest +100 → 3 strength 102, 3 haste 26, 3 block 102 |
-| Drunken Sway | 150 | 153 | 102% | 1 | base +100, 1/fight +50 → 3 dodge+ 153 |
-| Round for Everyone | 200 | 215 | 107% | 1 | base +100, 1/quest +100 → 3 strength 215 |
+| All-Out Bender | 242 | 230 | 95% | 3 | base +100, 1/quest +100, then 1 stun on you (hangover) +42 → 3 strength 102, 3 haste 26, 3 block 102 |
+| Drunken Sway | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 dodge+ 153 |
+| Round for Everyone | 200 | 200 | 100% | 1 | base +100, 1/quest +100 → 3 strength 215, then 1 slow on the ally (hangover) -15 |
 | Broken Bottle Slash | 170 | 171 | 101% | 2 | base +100, support skill's attack -30, 1/quest +100 → 95% 95, bleed 40%×3 76 |
 
 ## Beast Blood

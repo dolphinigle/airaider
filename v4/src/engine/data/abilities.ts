@@ -298,7 +298,7 @@ const FX: Record<string, FxFn> = {
   'Berserk|Bloodthirst': set(st('leech', 10)),                                                   // F17
   'Berserk|Catch Breath': add({ k: 'end', what: ['strength'], to: 'self' }),
   'Berserk|Feeding Strike': add({ k: 'onKill', then: [healFx(0.4, 'self')] }),
-  'Berserk|Wounded Fury': set(tok('strength', 2, { plus: true, copiesPerThirdHpLost: true })),  // F8, F9
+  'Berserk|Wounded Fury': set(tok('strength', 1, { plus: true, copiesPerThirdHpLost: true })),  // F8, F9: 1, up to 3 by HP lost (budget)
   'Berserk|Bloody Three-Foe Whirl': d => { d.cost = { ...d.cost, hpShare: 0.2 }; d.effects = []; },
   'Berserk|Desperate Strike': hitMod({ k: 'desperate', upTo: 1.5 }),
   // Executioner

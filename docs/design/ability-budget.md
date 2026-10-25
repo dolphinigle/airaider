@@ -23,6 +23,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **Delay:** what pays off on a later turn counts ×⅔ (delayed damage may be 150% of a direct hit).
 - **Tokens:** the first copy costs the most (Strength, Weak, Block, Vulnerable, Dodge, Keen, Blessed, Cursed 60; a type Vulnerability or Grievous 45, Festering 40, D-0228 → D-0229), then 85% and 70% of it. A plus tier is 1.5×, except Keen+ (a sure crit) 1.8× (D-0226). Stun is 60 flat: no delay, no copies.
 - **States, each turn:** Guarded and Stealth 35 with no delay (they work at once: 3 turns is a card), Taunt and Riposte 20, Marked and the rest 15.
+- **Conditional and after-effects** (priced by Claude, D-0221's new-mechanic rule): burst a stack = half of one full application; cash in = half of 1.5 × the gain per status; spread = half of the stack on both neighbours; copies that grow with HP lost = half the extra copies; a hangover (a bad token when a buff wears off) = 70% of its price, paid like a cost.
 - **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 10; execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
 - **Out of the budget:** ability mods (the upgrades a star buys) and foes (their threat budget, [enemies.md](enemies.md)).
 - **Rarity never changes the budget.** A card that gives a plus token is 3★ or higher (D-0227).

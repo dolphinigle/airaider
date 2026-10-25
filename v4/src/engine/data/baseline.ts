@@ -346,7 +346,7 @@ export const BASELINE: Record<string, string[]> = {
     "3|Bracing Painkiller|1–4|self||strong Braced 3 rounds; then Weakened 1 round|1 use per battle|new",
     "2|Bottle Strike|1–2|foe 1|180%||1 use per quest|new",
     "2|Share a Flask|1–4|another ally||the ally loses 12 stress and gains no stress for 8 rounds|1 use per quest|new",
-    "3|Haste Stimulant|1–4|self||Haste 3 rounds and strong Emboldened, 3 attacks; then Weakened 2 rounds|2 uses per quest|new",
+    "3|Haste Stimulant|1–4|self||Haste 3 rounds and strong Emboldened, 3 attacks; then Weakened 2 rounds|3 uses per quest|new",
     "3|Fire Breath|1–2|foe 1–2|110% Fire|Burn|1 use per quest|new",
     "4|All-Out Bender|1–4|self||Emboldened, Haste and Braced 3 rounds; then you lose your next turn|1 use per quest|new",
     "3|Drunken Sway|1–4|self||strong Dodge, 3 attacks; then Slowed 1 round|1 use per battle|new",

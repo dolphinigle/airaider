@@ -94,7 +94,7 @@ const toTxt = (to?: string): string => (to && to !== 'target' ? ` (${TO_WORD[to]
 const STEP_DIR: Record<string, string> = { '1': 'fwd', '-1': 'back', either: 'fwd or back', any: 'to any rank 1-3' };
 function effText(e: Effect, type?: string): string {
   switch (e.k) {
-    case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}`;
+    case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}${e.copiesPerThirdHpLost ? ' (+1 for each third of your HP lost)' : ''}${e.then?.length ? `, then ${e.then.map(x => effText(x, type)).join(', ')} when it wears off` : ''}`;
     case 'state': return `${STA[e.state]}${e.turns ? ' ' + e.turns + 't' : ''}${e.potency ? ' ' + (e.potency < 1 ? pct(e.potency) : e.potency) : ''}${toTxt(e.to)}`;
     case 'stack': { // always with its size, defaults included, so every card reads the same (Regen 15%×3, Bleed 25%×3, Shock 25%)
       const share = e.share ?? (e.stack === 'regen' ? P.regenShare : e.stack === 'shocked' ? P.shockedShare : P.dotShare);
