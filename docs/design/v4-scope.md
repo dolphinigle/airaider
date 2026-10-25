@@ -105,3 +105,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0222 (D-0221 → D-0222): Guard and Stealth cost 35 a turn with no delay, so a pure guard or hide is 3 turns.
 - 2026-10-25, D-0223 (D-0222 → D-0223): an area card spreads 130% over 2 targets, 160% over 3, 190% over 4.
 - 2026-10-25, D-0224: cards that can't carry 100 points alone are cut; every battle skill has at least 10 base cards; a third part only on rarer core cards.
+- 2026-10-25, D-0225: a card's status keeps its kind whatever element the card deals; its size follows the damage (mod texts name the status, not an element).

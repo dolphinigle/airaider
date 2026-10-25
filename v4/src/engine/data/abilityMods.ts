@@ -110,11 +110,12 @@ const elemName = (b: Ability) => { const t = b.hit?.type; return t && t in ELEME
 const inflictedFx = (fx: Effect[]): Effect[] => fx.flatMap(e => (e.k === 'if' ? inflictedFx([...e.then, ...(e.else ?? [])]) : e.k === 'onKill' ? inflictedFx(e.then) : inflicted(e) ? [e] : []));
 /** each status the card inflicts, how a mod changes it: "Bleed 50% stronger", "Weak → Weak+" (deduped, in card order) */
 const statusChanges = (b: Ability, f: (e: Effect) => string): string => [...new Set(inflictedFx(b.effects).map(f).filter(Boolean))].join(', ');
+/** a status mod in words: the status it adds, sized by the card's damage whatever its element (designer 2026-10-25) */
 const stackW = (stack: 'bleed' | 'poison' | 'burn' | 'chilled' | 'shocked', share: number) => {
-  const of = `${pcw(share)} of the hit`;
+  const of = `${pcw(share)} of the damage`;
   if (stack === 'chilled') return `also inflicts Chilled: the target's next ${P.dotCount} attacks deal less, by ${of}`;
   if (stack === 'shocked') return `also inflicts Shocked: the next direct hit the target takes deals more, by ${of}`;
-  return `also inflicts ${STATUS_WORD[stack]}: ${of} as ${stack === 'bleed' ? 'Physical' : stack === 'burn' ? 'Fire' : 'Chaos'} damage each turn, ${P.dotCount} turns`;
+  return `also inflicts ${STATUS_WORD[stack]}: ${of} each turn, ${P.dotCount} turns`;
 };
 
 // ---------- element (1, damage): converts the damage to that type, + 10% more (only the more if already that type)
@@ -123,7 +124,7 @@ for (const [name, type] of [['Fiery', 'Fire'], ['Frosty', 'Frost'], ['Charged', 
     fits: a => isDamaging(a) && !typeless(a),
     apply: a => { a.hit = { ...a.hit!, type }; more(a, 0.1); } });
 }
-// ---------- status (damage): adds that stack ⌈10%⌉×3, always lands (migration F29)
+// ---------- status (damage): adds that stack ⌈10% of the damage⌉×3 whatever the card's element (a Bleeding mod on a Fire card still bleeds), always lands (migration F29)
 for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['Burning', 'burn'], ['Chilling', 'chilled'], ['Shocking', 'shocked']] as const) {
   mod({ name, family: 'status', text: () => stackW(stack, 0.1), fits: isDamaging, apply: a => add(a, { k: 'stack', stack, share: 0.1 }) });
 }
