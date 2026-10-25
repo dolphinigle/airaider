@@ -567,3 +567,11 @@ button:disabled { cursor: default; }
 .snd-vol { width: 64px; accent-color: var(--gold); cursor: pointer; }
 .snd.off .snd-vol { opacity: 0.45; }
 @media (max-width: 900px) { .snd-vol { display: none; } }
+
+/* the crash screen (crash.tsx): what broke, whether it was logged, a way back */
+.crash { position: fixed; inset: 0; z-index: 99999; overflow: auto; padding: 40px max(16px, 6vw); background: #120c0a; color: var(--ink); font-family: var(--body); display: flex; flex-direction: column; gap: 12px; }
+.crash h2 { font-family: var(--display); color: var(--gold); font-size: 32px; margin: 0; }
+.crash-msg { font-size: 18px; color: #ffb3a6; margin: 0; }
+.crash-log { color: var(--ink-dim); margin: 0; }
+.crash-acts { display: flex; gap: 10px; flex-wrap: wrap; }
+.crash-stack { white-space: pre-wrap; font-size: 12px; color: var(--ink-mute); background: rgba(0, 0, 0, 0.4); padding: 12px; border-radius: 6px; max-width: 100%; overflow: auto; }
