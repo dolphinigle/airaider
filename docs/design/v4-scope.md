@@ -95,3 +95,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0212: ability details viewable everywhere; damage, heal and shield estimates as a range and an average, on the battle buttons and per target.
 - 2026-10-25, D-0213: merc HP grows 3 a level and CON scales it as a percentage; foe hits follow the level's standard merc HP.
 - 2026-10-25, D-0214 (D-0212 → D-0214): estimates show only the range in descriptions, buttons, tooltips and choices; the average stays in the details panel.
+- 2026-10-25, D-0215: Move Ally moves the ally and gives it 2 Strength, with no attack rider.
