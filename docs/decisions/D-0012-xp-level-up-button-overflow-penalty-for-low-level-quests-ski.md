@@ -5,7 +5,7 @@ status: accepted
 date: 2026-10-21
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0244 
 evidence: [E-0001]
 sources: []
 ---

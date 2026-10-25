@@ -124,3 +124,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0241 (D-0240 → D-0241): stress relief costs 12 a stress; relieving an ally's stress is against Carousing's theme (Share a Flask 11).
 - 2026-10-25, D-0242: a new Prestige tier restocks the Merchant; its material tickets are capped in level by the tier (working: 2 per tier).
 - 2026-10-25, D-0243: base card names say plainly what the card does (the AI names carry flavor); no card is limited to the ally next to you.
+- 2026-10-25, D-0244: skills have no XP; skill level follows merc level (Lv 3 battle skill lags 1, Lv 5 check skill lags 2); abilities at skill levels 1, 2, 4, 6, 8, 10.
+- 2026-10-25, D-0245: three Short quests while squads are 3; from squads of 4 (Prestige II) every board has one Short, one Medium and one Long; lines grow with quest level; pay and XP grow with length and risk.
+- 2026-10-25, D-0246: foe damage runs against foe HP (one-shot foes hit hard, tanks soft), so speed matters.

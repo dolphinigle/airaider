@@ -13,11 +13,16 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 ## The quest line (D-0057, D-0059, D-0131 → D-0173)
 
 A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
-- **Short:** `FIGHT – CHECK – FIGHT`
-- **Medium:** `FIGHT – CHECK – FIGHT – ??? – ROOM`
-- **Long:** `FIGHT – CHECK – FIGHT – ??? – FIGHT – ROOM – BOSS`
+**Squads of 3 get three Short quests** (D-0173); **once squads are 4 (Prestige II, D-0236), every board has one Short, one Medium and one Long quest** (D-0245); the three levels are dealt to the three lengths at random (working). **Lines grow with quest level; Medium and Long are much riskier and pay much more.** Fights per line (B = boss; working, D-0245):
 
-Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); level and stars make the longer one likelier.
+| quest Lv | Short | Medium | Long |
+|---|---|---|---|
+| 1–3 | 2 | 3 | 4 + B |
+| 4–6 | 3 | 4 + B | 5 + B |
+| 7–9 | 3 + B | 5 + B | 6 + B |
+| 10+ | 4 + B | 6 + B | 7 + B |
+
+A check after every two fights; Medium has one `???` node, Long two; the last fight before the boss (or the line's end) is a 4-rank room (working).
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
@@ -41,7 +46,7 @@ Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); lev
 ## Rewards (D-0126, D-0131 → D-0173, D-0133)
 
 - Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
-- **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × length factor (Short 0.55, Medium 1, Long 1.8), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
+- **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × 0.25 × fight count (a boss counts 2) × risk factor (Short 1, Medium 1.25, Long 1.5) (D-0245, working; replaces the flat length factor), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
 - After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0165 → D-0173).
 

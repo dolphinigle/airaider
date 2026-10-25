@@ -14,7 +14,7 @@ Each stat also has a small **passive**, counted from **10 = no effect**: above h
 |---|---|---|---|
 | **STR** | strength | its battle and check skills | **1% increased damage per point above 10** (designer; reduced below), on all damage |
 | **DEX** | agility, hands, reflexes, aim | its battle and check skills | **speed coins** (turn order; scale left to the balance pass, designer; placeholder speed coins = DEX) |
-| **INT** | intelligence | its battle and check skills | **increased XP**, merc and every skill (**3% per point above 10**, D-0084 → D-0200; reduced below) |
+| **INT** | intelligence | its battle and check skills | **increased merc XP** (**3% per point above 10**, D-0084 → D-0200; reduced below; no skill XP since D-0244) |
 | **CHA** | charisma | its battle and check skills | **increased quest gold** (designer), **summed over the squad** (designer), each merc 1% per point from 10 (working; reduced below) |
 | **CON** | endurance, toughness | its battle and check skills | **max HP**: (30 + 3 × (level − 1)) × (1 + 10% per point above 10, reduced below) (D-0213; working sizes) |
 | **LUK** | luck | none (D-0095) | raises the heads chance of **every coin** (50% at 10; size per point left to the balance pass, designer) |
@@ -29,7 +29,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 - The engine knows a fixed list of **core skills**. The AI names each merc's **exact skill** (Swords, Wolf-tongue, Grave-robbing) and maps it to one core skill; the engine stores that mapping once.
 - Only the core skill counts in a test. The exact name colors the text ("Atlas swings his sword").
-- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163, D-0175): skill level capped at merc level, 2× catch-up XP below it; skill XP banks at quest end and a skill levels up as soon as its XP is enough, at quest end or at a level up, capped at the merc's level (D-0175 → D-0237).
+- **Skills have no XP; a skill's level follows the merc's level** (D-0244, replaces D-0012's skill XP, D-0175, D-0237). The starting skills sit at the merc's level; the **Lv 3 battle skill lags 1** (it starts at skill Lv 2 with its first two abilities); the **Lv 5 check skill lags 2** (it starts at Lv 3). Skill cap 10. A Training Hall level-up is the only way skills grow. After a star-up's reset, a learned skill is the merc's level minus its lag, at least 1 (working).
 
 **Two kinds (D-0058):** **battle skills** give abilities; **check skills** give none. Check nodes name a check skill or one of **13 checkable battle skills** (D-0100): Stealth, Doctor, Alchemy, Leadership, Animal Companion, Warfare, Performance, Carousing and all five magics. The weapon skills, Berserk, Executioner, Precision, Concentration, Defender, Survivor, Dirty Fighting and Retaliation are never checked. Quotas: 3 battle skills and **3 check skills** (D-0083): 2 + 2 at the start, a battle skill at Lv 3, a check skill at Lv 5 (D-0102). Civilians have check skills only.
 
@@ -102,11 +102,11 @@ Two random draws over the six stats at recruitment. They may land on the same st
 ## Level and XP (D-0012, D-0018, D-0102)
 
 - Every merc has a level, starting at **Lv 1**. **Soft cap:** from Lv 10 each level costs much more XP, so **Lv 12** is the maximum in normal play (D-0102).
-- **Merc XP comes from quest ends** (D-0102); the curve counts quests done. Fights and skill checks give small **skill** XP only; quest ends give skill XP too.
+- **Merc XP comes from quest ends** (D-0102); the curve counts on-level Medium quests, and a quest's XP scales with its pay factor (D-0245: Short less, Long more).
 - XP from quests **below the merc's level is penalized**, as in Path of Exile; **4+ levels below gives none** (D-0102). Quests have levels.
 - At the XP threshold a **Level up** button appears; the player presses it **at the base, between quests** (D-0102). XP overflows into the next level.
 - Working: 100 XP for a quest at the merc's level (Claude). **Quests at level to the next level** (designer, D-0105; replaces D-0102's working curve): 1, 2, 2, 3, 3, 4, 5, 10, 20, 100, 1000, 10000, so Lv 8 after 20 quests, Lv 10 after 50, Lv 11 after 150, Lv 12 after 1150: in practice mercs end at Lv 10. **A quest above the merc's level pays more:** ×1.5 one level above, ×2 for two or more (at most 2×, D-0163); a ×2 quest counts as two. Penalty: full XP down to 1 below, 2 below 50%, 3 below 20% (Claude).
-- **Beneath me** (D-0105): a merc 3 levels above the quest gains 25 stress at every node and takes 50% increased stress all quest; 4+ above, 50 a node and 100% increased (working); skill XP follows the same penalty.
+- **Beneath me** (D-0105): a merc 3 levels above the quest gains 25 stress at every node and takes 50% increased stress all quest; 4+ above, 50 a node and 100% increased (working).
 
 ## Level up
 
@@ -121,7 +121,7 @@ Expected gain per level: a ++ stat +1.00 (others +0.5); two + stats about +0.875
 
 ## Stars (D-0067 → D-0069, D-0069)
 
-- **Every skill has a star**, 1★–5★ in half steps (talent), battle and check skills alike (D-0069). **The star sets the skill's XP gain** (how fast it levels). A battle skill's star also sets its abilities' modifier odds: 0–4 modifiers, more at higher stars (four on about 0.1% of a 5★ skill's abilities). Working odds: E-0004 `halfstar.mjs`, now per skill.
+- **Every skill has a star**, 1★–5★ in half steps (talent), battle and check skills alike (D-0069). A skill's star no longer sets an XP gain (D-0244; what a check skill's star does is open). A battle skill's star sets its abilities' modifier odds: 0–4 modifiers, more at higher stars (four on about 0.1% of a 5★ skill's abilities). Working odds: E-0004 `halfstar.mjs`, now per skill.
 - **A merc's star** (1★–5★, half steps, rolled at recruitment) makes their skills likelier to roll high stars. Higher stars get more common as the game goes on.
 - **Traits have stars too**, as rarity, not strength (D-0148; §Traits). Race and gender have none (D-0111).
 
@@ -132,8 +132,8 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - Every merc's **first ability is a 0-cooldown attack** from a weapon or magic skill (one starting battle skill always is one, D-0114; D-0104). **Generic** bases (Smash, Kick) can be dealt, rarely, like any other base (D-0050, D-0051). There is no built-in fallback attack outside the four slots (D-0157 → D-0173).
 - The player sees only the AI name, never the base (D-0048).
 - Only **battle skills** give abilities (D-0058). Each has **about 10–20 base abilities** (designer 2026-10-23: 10–30 in the final game; a default attack is any 0-cooldown damaging ability, so a skill may have several; not yet a decision); weapon flavor (axe, hammer, sword) comes from modifiers and the AI's pick (D-0090).
-- **Rolled at recruitment** (D-0104): the skill offers and the bases and mods for all five abilities of each battle skill; the AI picks and names them all when the merc is made, and skill level ups only reveal them. **A weapon or magic skill's first ability has 0 cooldown** (D-0104).
-- **Some battle-skill level ups give a new ability** from that skill, not every one (D-0069) at **skill levels 1, 2, 4, 7 and 10** (D-0175), so the first level up after the first quest fills all four slots (designer), with modifiers by the skill's star. A merc level up gives attributes only. Which ability each level gives was rolled and AI-picked at recruitment (D-0104); the level up reveals it.
+- **Rolled at recruitment** (D-0104): the skill offers and the bases and mods for all six abilities of each battle skill (D-0244); the AI picks and names them all when the merc is made, and skill level ups only reveal them. **A weapon or magic skill's first ability has 0 cooldown** (D-0104).
+- **Some battle-skill levels give a new ability** from that skill (D-0069) at **skill levels 1, 2, 4, 6, 8 and 10** (D-0244, replaces D-0175's 1, 2, 4, 7, 10). With the Lv 3 skill's lag, every merc level gives something: 2 cards at Lv 2, 4, 6, 8, 10; the Lv 3 skill (with 2 cards); 1 card at Lv 5 (with the check skill), 7, 9 and 11. Modifiers by the skill's star. A merc level up also gives three stat coins. Which ability each level gives was rolled and AI-picked at recruitment (D-0104); the level up reveals it.
 - A merc **equips four** abilities.
 - An ability is a fixed base plus modifiers; the AI gives each the merc's own name in a second call after the recruit call (D-0235). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses, landing and resistances: [statuses.md](statuses.md) (D-0177 → D-0186 to D-0197, D-0204). A merc's resistances: Defense per damage type, DoT, Debuff, Stun and Move (D-0207).

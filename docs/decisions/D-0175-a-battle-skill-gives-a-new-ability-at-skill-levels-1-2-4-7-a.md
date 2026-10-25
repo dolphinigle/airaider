@@ -1,11 +1,11 @@
 ---
 id: D-0175
 title: "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-24
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0244     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0016]
 sources: []
 ---

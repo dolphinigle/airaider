@@ -18,7 +18,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0009](D-0009-mercs-have-five-stats-and-leveled-skills.md) | Mercs have five stats and leveled skills | superseded → D-0022 | designer | 2026-10-20 |
 | [D-0010](D-0010-mercs-have-a-level-and-one-or-two-random-talents.md) | Mercs have a level and one or two random talents | superseded → D-0016 | designer | 2026-10-21 |
 | [D-0011](D-0011-level-up-pick-a-stat-flip-a-coin-per-talent-mark.md) | Level up: pick a stat, flip a coin per talent mark | rejected | designer | 2026-10-21 |
-| [D-0012](D-0012-xp-level-up-button-overflow-penalty-for-low-level-quests-ski.md) | XP: level-up button, overflow, penalty for low-level quests, skill XP | accepted | designer | 2026-10-21 |
+| [D-0012](D-0012-xp-level-up-button-overflow-penalty-for-low-level-quests-ski.md) | XP: level-up button, overflow, penalty for low-level quests, skill XP | accepted → D-0244 | designer | 2026-10-21 |
 | [D-0013](D-0013-tests-have-fixed-thresholds-only-the-merc-flips.md) | Tests have fixed thresholds; only the merc flips | accepted | designer | 2026-10-21 |
 | [D-0014](D-0014-level-up-gives-three-coins-at-most-one-per-stat.md) | Level up gives three coins, at most one per stat | superseded → D-0016 | designer | 2026-10-21 |
 | [D-0015](D-0015-talents-at-level-up-a-free-extra-coin-on-heads.md) | Talents at level up: a free extra coin on heads | rejected | designer | 2026-10-21 |
@@ -75,7 +75,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0066](D-0066-merc-defense-shield-and-guard-percent-only-from-traits-no-mi.md) | Merc defense: shield and guard, percent only from traits; no misses; eight damage types | superseded → D-0070 | designer | 2026-10-22 |
 | [D-0067](D-0067-skills-level-up-to-grant-abilities-skills-have-stars-that-se.md) | Skills level up to grant abilities; skills have stars that set modifier odds | superseded → D-0069 | designer | 2026-10-22 |
 | [D-0068](D-0068-traits-have-stars-passives-scale-a-little-with-the-star.md) | Traits have stars; passives scale a little with the star | superseded → D-0147 | designer | 2026-10-22 |
-| [D-0069](D-0069-coins-are-attribute-plus-skill-level-skill-stars-set-xp-gain.md) | Coins are attribute plus skill level; skill stars set XP gain; abilities come at some skill levels | accepted | designer | 2026-10-22 |
+| [D-0069](D-0069-coins-are-attribute-plus-skill-level-skill-stars-set-xp-gain.md) | Coins are attribute plus skill level; skill stars set XP gain; abilities come at some skill levels | accepted → D-0244 | designer | 2026-10-22 |
 | [D-0070](D-0070-elemental-splits-into-fire-frost-lightning-damage-types-foll.md) | Elemental splits into Fire, Frost, Lightning; damage types follow Path of Exile | superseded → D-0184 | designer | 2026-10-22 |
 | [D-0071](D-0071-skills-use-two-attributes-villainy-becomes-dirty-fighting.md) | Skills use two attributes; Villainy becomes Dirty Fighting | superseded → D-0074 | designer | 2026-10-22 |
 | [D-0072](D-0072-dark-magic-costs-stress-not-hp-and-does-not-drain-life.md) | Dark Magic costs stress, not HP, and does not drain life | accepted | designer | 2026-10-22 |
@@ -179,9 +179,9 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0170](D-0170-statuses-proc-at-the-start-of-the-affected-unit-s-turn-darke.md) | "Statuses proc at the start of the affected unit's turn, Darkest Dungeon style" | superseded → D-0189 | designer | 2026-10-24 |
 | [D-0171](D-0171-corpses-a-fallen-foe-leaves-a-corpse-with-50-hp-that-holds-i.md) | "Corpses: a fallen foe leaves a corpse with 50% HP that holds its rank" | superseded → D-0174 | designer | 2026-10-24 |
 | [D-0172](D-0172-no-hp-recovery-between-fights.md) | "No HP recovery between fights" | superseded → D-0173 | designer | 2026-10-24 |
-| [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted | designer | 2026-10-24 |
+| [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted → D-0245 | designer | 2026-10-24 |
 | [D-0174](D-0174-corpses-have-25-hp.md) | "Corpses have 25% HP" | accepted | designer | 2026-10-24 |
-| [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | accepted | designer | 2026-10-24 |
+| [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | superseded → D-0244 | designer | 2026-10-24 |
 | [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted | designer | 2026-10-24 |
 | [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | superseded → D-0186 | designer | 2026-10-24 |
 | [D-0178](D-0178-stacks-always-land-with-coin-rolled-potency-and-fixed-count-.md) | "Stacks always land with coin-rolled potency and fixed count; tokens land on a pure % against resistance" | accepted | designer | 2026-10-24 |
@@ -243,11 +243,14 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0234](D-0234-hp-heals-when-the-squad-returns-home-injuries-and-stress-sta.md) | HP heals when the squad returns home; injuries and stress stay | accepted | designer | 2026-10-25 |
 | [D-0235](D-0235-the-ai-names-each-merc-s-abilities-in-a-second-call-after-th.md) | The AI names each merc's abilities in a second call after the recruit call; two calls at most a recruit | accepted | designer | 2026-10-25 |
 | [D-0236](D-0236-squads-of-4-on-every-quest-from-prestige-ii-a-new-prestige-t.md) | Squads of 4 on every quest from Prestige II; a new Prestige tier posts a new board; the Mine digs nothing | accepted | designer | 2026-10-25 |
-| [D-0237](D-0237-skill-levels-land-as-soon-as-their-xp-is-there-capped-at-the.md) | Skill levels land as soon as their XP is there, capped at the merc's level | accepted | designer | 2026-10-25 |
+| [D-0237](D-0237-skill-levels-land-as-soon-as-their-xp-is-there-capped-at-the.md) | Skill levels land as soon as their XP is there, capped at the merc's level | superseded → D-0244 | designer | 2026-10-25 |
 | [D-0238](D-0238-a-merc-can-be-dismissed-between-quests-the-gui-plays-short-s.md) | A merc can be dismissed between quests; the GUI plays short synthesized sound effects | accepted | designer | 2026-10-25 |
 | [D-0239](D-0239-a-card-s-state-lasts-3-turns-4-at-a-stretch-a-card-short-of-.md) | A card's state lasts 3 turns, 4 at a stretch; a card short of budget adds a second status | accepted | designer | 2026-10-25 |
 | [D-0240](D-0240-stress-relief-costs-20-points-a-stress-in-the-ability-budget.md) | Stress relief costs 20 points a stress in the ability budget | superseded → D-0241 | designer | 2026-10-25 |
 | [D-0241](D-0241-stress-relief-costs-12-a-stress-relieving-an-ally-s-stress-i.md) | Stress relief costs 12 a stress; relieving an ally's stress is against Carousing's theme | accepted | designer | 2026-10-25 |
 | [D-0242](D-0242-prestige-restocks-the-merchant-and-caps-the-level-of-the-mat.md) | Prestige restocks the Merchant and caps the level of the material tickets it sells | accepted | designer | 2026-10-25 |
 | [D-0243](D-0243-base-card-names-say-plainly-what-the-card-does-the-ai-s-name.md) | Base card names say plainly what the card does; the AI's names carry the flavor | accepted | designer | 2026-10-25 |
+| [D-0244](D-0244-skill-levels-follow-the-merc-s-level-the-lv-3-battle-skill-l.md) | "Skill levels follow the merc's level; the Lv 3 battle skill lags 1, the Lv 5 check skill lags 2; no skill XP" | accepted | designer | 2026-10-25 |
+| [D-0245](D-0245-the-board-offers-one-short-one-medium-and-one-long-quest-lin.md) | "With squads of 4 the board offers one Short, one Medium and one Long quest; lines grow with quest level and pay grows with length and risk" | accepted | designer | 2026-10-25 |
+| [D-0246](D-0246-foe-damage-runs-against-foe-hp-one-shot-foes-hit-hard-tanks-.md) | "Foe damage runs against foe HP: one-shot foes hit hard, tanks hit soft, so speed matters" | accepted | designer | 2026-10-25 |
 <!-- index:end -->

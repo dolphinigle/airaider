@@ -14,6 +14,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - **Foe hit:** 0.22 × the merc HP of the foe's level at that level's expected CON (working: CON 10 + 0.45 × (level − 1); D-0213 → D-0217), so hits-to-down holds at every level (about 6 hits down an average merc). Every damage number rounds up to a whole number (D-0169): 6.56 deals 7.
 - **Foe HP:** 2.6 × the merc's expected best hit, growing 1.5% a level on top of that. Fights at Lv 10 run about 14% longer.
 - **Size classes** (HP weight): Fodder 0.5, Skirmisher 0.6, Striker, Caster, Horror, Marker and Healer 0.7, Summoner 0.8, Payoff 1.2, Bruiser 1.7, Guard 1.9, Brute 3.5. Small foes die to 1-2 merc attacks, a Brute to about 8-9.
+- **Damage runs against HP** (D-0246, Darkest Dungeon): some foes die to one or two hits, some are tanks; tanks hit soft, fragile foes hit hard, so going first (speed) avoids damage. Working: a damage role's damage ≈ 0.85 ÷ √(HP weight), clamped 0.5–1.4; support roles (Caster, Horror, Marker, Healer, Summoner) keep low damage; fragile roles fast, tanks slow.
 - **Damage order:** attacker multipliers → cap (40% of the target's max HP for a hidden hit, 50% for a shown one) → defense and guard reductions → shields.
 - **Merc heals and shields:** at most 15% of the target's max HP (area heals half that).
 - **Damage types** (D-0066 → D-0187, D-0070 → D-0177): each family has one weakness (+25% damage taken) and one resist (−25%), an immunity rarely; shown in the quest preview. This is Defense: a % cut on direct hits and on that type's stacks, capped at 90%; DoT resistance adds to it against Bleed, Burn and Poison (D-0179 → D-0181). Keep family resists at one 25% step; a 50% resist or an immunity is rare, since that is where a kit goes dead (E-0017).
@@ -124,7 +125,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - room fights: 4 ranks filled at the full budget;
   - 2 bodies only with a size-2 unit;
   - the body count is picked first, then the budget is matched to it;
-- **A quest's fights** follow its line (quests.md, D-0131 → D-0173): hallway fights, a room in Medium and Long, a boss in Long. v4's lines have no elite room. Each extra fight costs about 2-3 quest points through attrition.
+- **A quest's fights** follow its line (quests.md, D-0131 → D-0245): hallway fights, a room before the end, and a boss as the D-0245 table sets (Long always; Medium from Lv 4; Short from Lv 7). v4's lines have no elite room. Each extra fight costs about 2-3 quest points through attrition.
 - **Family:**
   - drawn or priced by the engine, with an intrinsic per-family difficulty factor;
   - shown in the quest preview so the squad can be picked for it.
