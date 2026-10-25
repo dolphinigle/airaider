@@ -6,7 +6,7 @@ import { BAD_STATES, BAD_TOKENS, active, ceil, hasTok, order, tokPot, type Ctx }
 import { H } from './hooks';
 import { coinsFor, finish, guardMult, headsChance, healReceived, offense } from './damage';
 import { castOutcomes, damageEstimate, findHeal, findShield, healEstimate, hitOutcomes, peekBuffs, shieldEstimate } from './estimate';
-import { foeHit } from './resolve';
+import { foeHit, needsFlip } from './resolve';
 import { badKinds, defense, landPct, pinned } from './statuses';
 import { atRank, attackReady, guardOf, setKey, supportOnly, targetSets, usable, type TargetSet } from './targeting';
 
@@ -92,8 +92,10 @@ function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | 
   const b = peekBuffs(u, ab);
   const main = c.f.units[ts.main ?? ts.ids[0]!]!;
   const coins = coinsFor(u, ab);
-  p.coins = coins;
-  p.headsPct = headsChance(c, u, b.bless, ab, main);
+  if (u.side !== 'merc' || ab.hit || needsFlip([...ab.effects, ...(ab.rider?.effects ?? [])])) { // resolve.ts: a merc's card flips only for a hit or a flip-scaled number; one that flips nothing shows no coins
+    p.coins = coins;
+    p.headsPct = headsChance(c, u, b.bless, ab, main);
+  }
   if (ab.hit) {
     const hit = ab.hit;
     const type: DamageType = hit.type === 'bloodline' ? (u.bloodline ?? 'Fire') : hit.type === 'anyElement'

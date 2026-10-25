@@ -95,7 +95,7 @@ function effText(e: Effect): string {
     case 'step': return `step ${e.dir === 1 ? 'fwd' : e.dir === -1 ? 'back' : e.dir}${e.n && e.n > 1 ? ' ' + e.n : ''}${e.first ? ' first' : ''}`;
     case 'push': return `push ${e.n}`;
     case 'pull': return `pull ${e.n}`;
-    case 'allyStep': return 'move ally';
+    case 'allyStep': return `ally steps ${e.dir === 1 ? 'fwd' : e.dir === -1 ? 'back' : 'fwd or back'}`;
     case 'swapPair': return 'swap pair';
     case 'cleanse': return `cleanse ${Array.isArray(e.what) ? e.what.join('/') : e.what}${toTxt(e.to)}`;
     case 'end': return `end ${e.what.join('/')}${toTxt(e.to)}`;

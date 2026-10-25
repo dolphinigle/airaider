@@ -43,11 +43,11 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
   const living = camp.roster.filter(u => !u.dead);
   const ready = living.filter(u => levelsReady(u) > 0).length;
   const booked = (a: string): number => living.filter(u => camp.actions?.[u.id] === a).length;
-  // the Forge's work you can do now: a ticket to pull, a pulled material you can buy, a material whose forge fee you have
+  // the Mine's work you can do now (D-0216): a material ticket to pull, a pulled material you can buy; the Forge's: a material whose forge fee you have
   const forgeFee = (m: { level: number; star: number }): number => forgePrice(Math.min(m.level, gearMax(camp)), m.star);
-  const forgeNow = camp.tickets.filter(x => x.kind === 'material').length
-    + (camp.pending ?? []).filter(p => p.kind === 'material' && !acceptBlock(camp, p)).length
-    + (camp.materials ?? []).filter(m => camp.gold >= forgeFee(m)).length;
+  const mineTix = camp.tickets.filter(x => x.kind === 'material').length, mineWait = (camp.pending ?? []).filter(p => p.kind === 'material').length;
+  const mineBuy = (camp.pending ?? []).filter(p => p.kind === 'material' && !acceptBlock(camp, p)).length;
+  const forgeNow = (camp.materials ?? []).filter(m => camp.gold >= forgeFee(m)).length;
   const shortNoTicket = camp.phase === 'shop' && living.length < squadSize(camp.tier) && !camp.tickets.some(x => x.kind === 'recruit') && !(camp.pending ?? []).some(x => x.kind === 'recruit');
   const forgeShort = (camp.materials ?? []).filter(m => camp.gold < forgeFee(m)).map(forgeFee);
 
@@ -61,8 +61,8 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
       case 'infirmary': return { text: `${booked('infirmary')}/${slots(camp, 'Infirmary')} beds booked`, hot: per.infirmary.length > 0 && living.some(u => u.injuries.length) };
       case 'tavern': return { text: `${booked('tavern')}/${slots(camp, 'Tavern')} seats booked`, hot: false };
       case 'merchant': return { text: `${(camp.stock ?? []).length} wares`, hot: can && shortNoTicket };
-      case 'forge': { const mt = (camp.materials ?? []).length + camp.tickets.filter(x => x.kind === 'material').length; return { text: mt ? `${mt} material${mt === 1 ? '' : 's'}` : `Lv ${camp.buildings.Forge ?? 1}`, hot: can && forgeNow > 0 }; }
-      case 'mine': return { text: `${Math.round((camp.mineAcc ?? 0) * 100)}% dug`, hot: false };
+      case 'forge': { const mt = (camp.materials ?? []).length; return { text: mt ? `${mt} material${mt === 1 ? '' : 's'}` : `Lv ${camp.buildings.Forge ?? 1}`, hot: can && forgeNow > 0 }; }
+      case 'mine': return { text: mineTix || mineWait ? `${mineTix} 🎟${mineWait ? ` · ${mineWait} waiting` : ''}` : `${Math.round((camp.mineAcc ?? 0) * 100)}% dug`, hot: can && (mineTix > 0 || mineBuy > 0) };
       case 'training': return { text: ready ? `${ready} ready to level` : 'no one ready', hot: can && ready > 0 };
       default: return { text: '', hot: false };
     }
@@ -102,6 +102,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
     if (ready) todo.push({ text: <>⬆ {ready} merc{ready === 1 ? '' : 's'} can level up at the <b>Training Hall</b></>, k: 'training' });
     const rt = camp.tickets.filter(x => x.kind === 'recruit').length, rp = (camp.pending ?? []).filter(x => x.kind === 'recruit').length;
     if (rt || rp) todo.push({ text: <>🎟 {rt ? `${rt} recruit ticket${rt === 1 ? '' : 's'} to pull` : `${rp} recruit${rp === 1 ? '' : 's'} waiting`} at the <b>Recruiting Hall</b></>, k: 'recruit' });
+    if (mineTix || mineWait) todo.push({ text: <>⛏ {mineTix ? `${mineTix} material ticket${mineTix === 1 ? '' : 's'} to pull` : `${mineWait} material${mineWait === 1 ? '' : 's'} waiting`} at the <b>Mine</b></>, k: 'mine' });
     if (forgeNow) todo.push({ text: <>⛓ {forgeNow} material{forgeNow === 1 ? '' : 's'} at the <b>Forge</b>: better kits raise the coin cap</>, k: 'forge' });
     else if (forgeShort.length) todo.push({ text: <>⛓ A material waits at the <b>Forge</b>: save {Math.min(...forgeShort)} gold for the forge fee</>, k: 'forge' });
     if (!pi.block) todo.push({ text: <>🚩 Prestige {roman(pi.next)} is ready: raise the <b>banner</b></>, k: 'prestige' });
@@ -169,7 +170,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
 function BuildingView({ k, camp, cs, m, onPick, onClose }: { k: BKey; camp: Camp; cs: Choice[]; m: Manifest | null; onPick: Pick; onClose: () => void }) {
   const drawn: Record<string, string[]> = {
     training: ['levelUp'], recruit: ['pull', 'accept', 'dismiss'], infirmary: ['setAction'], tavern: ['setAction'], merchant: ['buy'],
-    forge: ['pull', 'accept', 'dismiss', 'forge', 'hone'], prestige: ['prestige'], mine: [],
+    forge: ['forge', 'hone'], prestige: ['prestige'], mine: ['pull', 'accept', 'dismiss'],
   };
   const mine = cs.filter(c => c.cmd.t !== 'upgrade' && !(drawn[k] ?? []).includes(c.cmd.t));
   let body: ReactNode = null;
@@ -179,7 +180,7 @@ function BuildingView({ k, camp, cs, m, onPick, onClose }: { k: BKey; camp: Camp
     case 'infirmary': case 'tavern': body = <Care k={k} camp={camp} cs={cs} m={m} onPick={onPick} />; break;
     case 'merchant': body = <Merchant camp={camp} cs={cs} onPick={onPick} />; break;
     case 'forge': body = <Forge camp={camp} cs={cs} m={m} onPick={onPick} />; break;
-    case 'mine': body = <Mine camp={camp} />; break;
+    case 'mine': body = <Mine camp={camp} cs={cs} onPick={onPick} />; break;
     case 'prestige': body = <Prestige camp={camp} buy={cs.find(c => c.cmd.t === 'prestige')} onPick={onPick} />; break;
     default: break;
   }

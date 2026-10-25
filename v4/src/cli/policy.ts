@@ -95,7 +95,7 @@ export function fightPick(s: GameState, cs: Choice[]): Choice | undefined {
 export interface AutoMem { week: number; phase: string; visited: string[]; onScreen: number; upgraded: boolean }
 export const newMem = (): AutoMem => ({ week: 0, phase: '', visited: [], onScreen: 0, upgraded: false });
 
-const SHOP_ROUTE = ['train', 'prestige', 'shop', 'hall', 'forge', 'barracks', 'inf', 'tav', 'board', 'mine', 'done'];
+const SHOP_ROUTE = ['train', 'prestige', 'shop', 'hall', 'mine', 'forge', 'barracks', 'inf', 'tav', 'board', 'done']; // the Mine before the Forge: pull, buy, then forge (D-0216)
 const hpShare = (u: Unit): number => u.hp / Math.max(1, u.maxHp);
 const living = (k: Campaign): Unit[] => k.roster.filter(u => !u.dead);
 const priceIn = (c: Choice): number => Number(/(\d+) gold/.exec(c.label)?.[1] ?? 0);

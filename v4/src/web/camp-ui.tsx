@@ -75,7 +75,7 @@ export function XpBar({ u }: { u: Unit }) {
 }
 
 export function TicketChip({ t }: { t: Ticket }) {
-  return <span className={`tix ${t.kind}`} title={`${t.line.replace(/^🎟\s*/, '')}\n${t.kind === 'recruit' ? 'A recruit ticket: spend it at the Recruiting Hall to meet a recruit of at least these stars (hiring costs gold).' : 'A material ticket: spend it at the Forge to find a material of this level and at least these stars, then forge a kit from it.'}`}>🎟 {t.kind === 'recruit' ? 'Recruit' : `Lv ${t.level} material`} ≥{stars(t.star)}</span>;
+  return <span className={`tix ${t.kind}`} title={`${t.line.replace(/^🎟\s*/, '')}\n${t.kind === 'recruit' ? 'A recruit ticket: spend it at the Recruiting Hall to meet a recruit of at least these stars (hiring costs gold).' : 'A material ticket: spend it at the Mine to find a material of this level and at least these stars (buying costs gold), then forge a kit from it at the Forge.'}`}>🎟 {t.kind === 'recruit' ? 'Recruit' : `Lv ${t.level} material`} ≥{stars(t.star)}</span>;
 }
 
 export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Quest; camp: Camp; run?: QuestRun | null; reserved?: boolean; children?: ReactNode; compact?: boolean }) {

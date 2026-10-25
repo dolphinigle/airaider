@@ -307,7 +307,7 @@ const FX: Record<string, FxFn> = {
   'Precision|Clear Sight': set({ k: 'cleanse', what: ['cursed'] }, tok('blessed', 1)),
   'Precision|Certain Crit': set(tok('keen', 1, { plus: true })),
   // Warfare
-  'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either', onForward: [tok('strength', 1)], onBack: [tok('block', 2)] }]; },
+  'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 2)]; d.noRider = true; }, // D-0215: steps either way + 2 Strength, no rider
   'Warfare|Swap Allies': set({ k: 'swapPair' }, tok('haste', 2)),
   'Warfare|Order Armor Break': set({ k: 'if', cond: has('marked'), then: [tok('physicalVuln', 2, { plus: true })], else: [tok('physicalVuln', 2)] }), // F6, F11
   'Warfare|Order Fall Back': add({ k: 'allyStep', dir: -1 }),

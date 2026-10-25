@@ -1,4 +1,4 @@
-// The base (Step 3): week actions (rest, Infirmary, Tavern), the free shop phase (Training Hall, Recruiting Hall, Forge, Merchant, Mine,
+// The base (Step 3): week actions (rest, Infirmary, Tavern), the free shop phase (Training Hall, Recruiting Hall, Mine pulls (D-0216), Forge, Merchant,
 // building levels, Company Prestige), merc screens (equip, kits, star-ups), the Merchant's restock, the Mine, currency drops.
 // design/base.md (D-0122, D-0125, D-0129, D-0133, D-0134, D-0163), equipment.md (D-0137, D-0155), mercs.md Currencies (D-0152, D-0156).
 
@@ -229,8 +229,11 @@ function mercChoices(state: GameState, camp: Campaign, u: Unit): Choice[] {
   return out;
 }
 
+/** the Mine (D-0216): pull material tickets and buy or let go of what comes out, like recruits at the Recruiting Hall */
+const mineChoices = (camp: Campaign): Choice[] => [...pullChoices(camp, 'material'), ...pendingChoices(camp, 'material'), ...upgradeChoice(camp, 'Mine')];
+
 function forgeChoices(camp: Campaign): Choice[] {
-  const out: Choice[] = [...pullChoices(camp, 'material'), ...pendingChoices(camp, 'material')];
+  const out: Choice[] = [];
   (camp.materials ?? []).forEach((m, mi) => {
     const kl = Math.min(m.level, gearMax(camp)), price = forgePrice(kl, m.star);
     if (camp.gold < price) return;
@@ -255,6 +258,7 @@ export function shopChoices(state: GameState): Choice[] {
     case 'Training Hall': return [...levelChoices(camp), back];
     case 'Recruiting Hall': return [...pullChoices(camp, 'recruit'), ...pendingChoices(camp, 'recruit'), back];
     case 'Forge': return [...forgeChoices(camp), back];
+    case 'Mine': return [...mineChoices(camp), back];
     case 'Merchant': return [...(camp.stock ?? []).flatMap((it, i) => (camp.gold >= itemPrice(camp, i) ? [{ id: `buy${i + 1}`, label: `Buy ${it.kind === 'hone' ? 'a hone' : `a ${it.ticket!.kind} ticket ≥${stars(it.ticket!.star)}${it.ticket!.level ? ` Lv ${it.ticket!.level}` : ''}`} for ${itemPrice(camp, i)} gold`, group: 'buy', cmd: { t: 'buy', item: i } as Command }] : [])), ...upgradeChoice(camp, 'Merchant'), back];
     case 'Prestige': { const pi = prestigeInfo(camp); return [...(pi.block ? [] : [{ id: 'buy', label: `Buy Prestige ${roman(pi.next)}: ${pi.title} for ${pi.price} gold`, cmd: { t: 'prestige' } as Command }]), back]; }
     case null: break;

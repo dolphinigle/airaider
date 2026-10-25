@@ -299,6 +299,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   if (ab.cost?.usesFight != null) d.uses = `${ab.cost.usesFight} use${ab.cost.usesFight > 1 ? 's' : ''} a fight`;
   if (ab.cost?.usesQuest != null) d.uses = `${ab.cost.usesQuest} use${ab.cost.usesQuest > 1 ? 's' : ''} a quest`;
   if (ab.coin?.heads) d.notes.push(`+${Math.round(ab.coin.heads * 100)} points heads chance`);
+  if (ab.noRider) d.notes.push('no attack: unlike other support cards, it brings no attack' /* D-0215 */);
   if (ab.coin?.gamble) d.notes.push('Gamble: all heads or all tails');
   if (ab.coin?.reroll) d.notes.push(`re-flips once when under ${pc(P.badFlipShare)} heads`);
   if (ab.coin?.land) d.notes.push(`+${pc(ab.coin.land)} land chance on its bad statuses and moves`);

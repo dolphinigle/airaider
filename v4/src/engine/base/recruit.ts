@@ -1,4 +1,4 @@
-// Pulling tickets: a recruit at the Recruiting Hall, a material at the Forge (base.md, D-0126, D-0163). The pull shows what came out;
+// Pulling tickets: a recruit at the Recruiting Hall, a material at the Mine (base.md, D-0126, D-0163, D-0216). The pull shows what came out;
 // gold is still owed (hire / buy). A pulled one waits until the end of the next week; unpulled tickets keep (D-0163).
 
 import type { RngState } from '../rng';

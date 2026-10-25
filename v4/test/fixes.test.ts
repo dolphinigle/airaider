@@ -107,6 +107,29 @@ describe('support rider (D-0121 → D-0173)', () => {
   });
 });
 
+describe('Move Ally (D-0215): steps either way, 2 Strength, no rider', () => {
+  const atk: Ability = strikeAb(1, { id: 'Single Weapon|Lunge', skill: 'Single Weapon', from: [1, 2], target: { side: 'foe', ranks: [1, 2] } });
+  it('the card has no rider: never converted, a choice per direction, usable with no foe in reach', () => {
+    const mv = ability('Warfare|Move Ally');
+    expect(mv.noRider).toBe(true);
+    expect(mv.effects).toEqual([{ k: 'allyStep', dir: 'either' }, expect.objectContaining({ k: 'token', token: 'strength', copies: 2 })]);
+    const m0 = merc('m', { abilities: [atk, mv] });
+    expect(withRider(m0, mv)).toBe(mv);
+    const m = merc('m', { abilities: [atk, mv], equipped: [atk.id, mv.id] });
+    const { s, c, ev } = setup([merc('a'), m, merc('b')], [foe('f')]);
+    prepareFight(c);
+    c.f.acting = 'm';
+    expect(c.f.units.m!.abilities.find(a => a.id === mv.id)!.rider).toBeUndefined();
+    const chs = fightChoices(s).filter(x => x.cmd.t === 'ability' && x.cmd.ability === mv.id);
+    expect(chs.map(x => x.cmd.t === 'ability' && `${x.cmd.target}${x.cmd.dir}`).sort()).toEqual(['a-1', 'b1']); // a is at rank 1 (back only), b at rank 3 (forward; nothing behind)
+    const back = chs.find(x => x.cmd.t === 'ability' && x.cmd.target === 'a')!;
+    fightStep(s, back.cmd, ev);
+    expect(order(c.f, 'merc')).toEqual(['m', 'a', 'b']);
+    expect(c.f.units.a!.tokens.find(t => t.kind === 'strength')?.copies).toBe(2);
+    expect(ev.some(e => e.t === 'damage')).toBe(false);
+  });
+});
+
 describe('previews match the engine (ARCHITECTURE rule 1)', () => {
   it('the heal preview includes Grievous', () => {
     const mend: Ability = { id: 'Doc|Mend', name: 'Mend', skill: 'Doc', from: [1, 2, 3, 4], target: { side: 'ally' }, effects: [{ k: 'heal', maxHpShare: 0.1 }] };

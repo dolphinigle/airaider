@@ -278,6 +278,7 @@ export interface Ability {
    * played as its support part alone.
    */
   rider?: { target: Targeting; effects: Effect[]; atkFrom?: Rank[]; skill?: string; atkName?: string }; // skill: the support card's own skill (labels; the flip uses `skill`); atkName: the attack it brings
+  noRider?: boolean;       // D-0215: a support card that never takes the support rider (Move Ally); it is played as its support part only
   mods?: string[];         // ability mod names rolled at recruitment (data port resolves them into hit/effects/coin)
   ai?: FoeAi;              // foe only
 }
@@ -600,7 +601,7 @@ export type Command =
   // --- step 3: the base (base.md, equipment.md)
   | { t: 'open'; place: string | null }           // open a screen: a building, 'merc:<id>', 'Prestige'; null = back to the base
   | { t: 'upgrade'; building: BuildingKey }       // buy the building's next level (≤ the Prestige tier)
-  | { t: 'pull'; ticket: number }                 // spend a ticket (index into Campaign.tickets): recruit at the Recruiting Hall, material at the Forge
+  | { t: 'pull'; ticket: number }                 // spend a ticket (index into Campaign.tickets): recruit at the Recruiting Hall, material at the Mine (D-0216)
   | { t: 'accept'; pending: number }              // hire the pulled recruit / buy the pulled material
   | { t: 'dismiss'; pending: number }             // let it go
   | { t: 'buy'; item: number }                    // a Merchant item (index into Campaign.stock)

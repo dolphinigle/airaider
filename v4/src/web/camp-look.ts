@@ -19,7 +19,7 @@ export const BUILDINGS: BDef[] = [
   { key: 'tavern', name: 'Tavern', icon: '🍺', blurb: 'A big stress drop for gold and the merc’s week.', words: /tavern|drink/ },
   { key: 'merchant', name: 'Merchant', icon: '🛒', blurb: 'Weekly stock: low-tier tickets and more.', words: /merchant|buy|sell|stock|wares/ },
   { key: 'forge', name: 'Forge', icon: '⚒', blurb: 'Forge a material into gear; upgrade gear.', words: /forge|gear|craft|upgrade|smith/ },
-  { key: 'mine', name: 'Mine', icon: '⛏', blurb: 'Digs up low-tier material tickets every week.', words: /\bmine\b|dig/ },
+  { key: 'mine', name: 'Mine', icon: '⛏', blurb: 'Spend a material ticket, see the material, pay to buy it; also digs material tickets every week.', words: /\bmine\b|dig/ },
   { key: 'training', name: 'Training Hall', icon: '⚔', blurb: 'Level ups, for gold. A level up takes no week.', words: /^levelup\b|level|train/ },
   { key: 'prestige', name: 'Company Prestige', icon: '🚩', blurb: 'The tier ladder: gold plus a deed.', words: /prestige|tier|deed/ },
 ];

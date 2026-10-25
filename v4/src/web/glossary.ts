@@ -69,7 +69,7 @@ export const TERM = {
   mercStar: 'Merc stars (1–5): talent. Higher-star mercs roll higher-star skills, which level faster and roll better ability mods.',
   questStar: 'Quest stars: difficulty. Each star makes the foes tougher and the checks need one more head; the loot is better.',
   prestige: 'Company Prestige: the company\'s tier. Raise it with gold once its deed is done. Tiers unlock building levels, bigger squads and starred quests. Click to see the ladder.',
-  tickets: 'Tickets: a recruit ticket is spent at the Recruiting Hall to meet a recruit (hiring costs gold); a material ticket at the Forge (buying the material costs gold).',
+  tickets: 'Tickets: a recruit ticket is spent at the Recruiting Hall to meet a recruit (hiring costs gold); a material ticket at the Mine (buying the material costs gold; the Forge makes it into a kit).',
   gold: 'Gold: quest rewards. Spent on level ups, recruits, materials, the Forge, the Tavern and Infirmary, buildings and Prestige.',
   squad: 'Squad size: how many mercs a quest takes. Prestige III raises it to 4.',
   coins: 'Coins: each action flips coins (from the skill and stats); each heads adds power. More heads, more damage.',

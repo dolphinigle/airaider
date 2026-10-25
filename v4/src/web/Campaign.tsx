@@ -473,7 +473,7 @@ function Reckoning({ camp, cs, m, onPick, squad, hold }: { camp: Camp; cs: Choic
           <div className="rk-next">Next, in town:{' '}
             {goers.some(u => !r.dead.includes(u.id) && levelsReady(u) > 0) && <span>⬆ level ups at the <b>Training Hall</b></span>}
             {camp.tickets.some(t => t.kind === 'recruit') && <span>🎟 recruit tickets at the <b>Recruiting Hall</b></span>}
-            {camp.tickets.some(t => t.kind === 'material') && <span>⛓ material tickets at the <b>Forge</b></span>}
+            {camp.tickets.some(t => t.kind === 'material') && <span>⛏ material tickets at the <b>Mine</b></span>}
             {tense && <span>🍺 stressed mercs can sit out a week at the <b>Tavern</b></span>}
           </div>
         )}

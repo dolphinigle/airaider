@@ -143,6 +143,30 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     expect(camp(s).pending).toHaveLength(0);
     expect(camp(s).tickets.filter(x => x.kind === 'recruit')).toHaveLength(2); // the Mine adds material tickets
   });
+  it('the Mine pulls material tickets like the Recruiting Hall (D-0216): pull, see it, buy or let go; the Forge only forges', () => {
+    let s = shop(12, 1000);
+    const k = camp(s);
+    k.tickets = [makeTicket(s.rng, 'material', 1.5, 3, 'Mine'), makeTicket(s.rng, 'recruit', 1, 1, null), makeTicket(s.rng, 'material', 1, 2, 'Mine')];
+    s = open(s, 'Forge');
+    expect(has(s, c => c.cmd.t === 'pull' || c.cmd.t === 'accept' || c.cmd.t === 'dismiss')).toBe(false);
+    s = open(s, 'Mine');
+    const pulls = choices(s).filter(c => c.cmd.t === 'pull');
+    expect(pulls.map(c => c.cmd.t === 'pull' && c.cmd.ticket)).toEqual([0, 2]); // material tickets only
+    s = doCmd(s, pulls[0]!.cmd);
+    const p = camp(s).pending!.at(-1)!;
+    expect(p.kind).toBe('material');
+    expect(p.material!.level).toBe(3);
+    expect(p.star).toBeGreaterThanOrEqual(1.5);
+    expect(p.until).toBe(camp(s).week + 1);
+    expect(camp(s).tickets).toHaveLength(2); // the others keep
+    const buy = choices(s).find(c => c.cmd.t === 'accept' && c.cmd.pending === p.id)!;
+    expect(buy.label).toMatch(/^Buy .* for \d+ gold$/);
+    expect(has(s, c => c.cmd.t === 'dismiss' && c.cmd.pending === p.id)).toBe(true);
+    s = doCmd(s, buy.cmd);
+    expect(camp(s).materials!.map(m => m.id)).toContain(p.material!.id);
+    s = open(s, 'Forge');
+    expect(has(s, c => c.cmd.t === 'forge' && c.cmd.material === p.material!.id)).toBe(true);
+  });
   it('the Barracks cap the roster (6 beds at Lv 1)', () => {
     let s = shop(8, 5000);
     const k = camp(s);
@@ -336,7 +360,7 @@ describe('a campaign with a simple base policy plays through choices only', () =
     }
     if (k.phase === 'shop') {
       if (!k.open) {
-        const next = ['hall', 'train', 'forge', 'prestige', 'barracks', 'shop', 'done'].find(id => !visited.includes(id))!;
+        const next = ['hall', 'train', 'mine', 'forge', 'prestige', 'barracks', 'shop', 'done'].find(id => !visited.includes(id))!;
         visited.push(next);
         return by(c => c.id === next)!;
       }

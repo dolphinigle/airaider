@@ -126,7 +126,7 @@ describe('AI text requests (step 4)', () => {
     let s = newGame({ seed: 3, mode: 'campaign' });
     const k = camp(s);
     k.tickets = [makeTicket(s.rng, 'material', 1, 2, 'Mine')];
-    k.phase = 'shop'; k.open = 'Forge';
+    k.phase = 'shop'; k.open = 'Mine'; // D-0216: material tickets are pulled at the Mine
     s = pick(s, 'p1');
     const r = req(s, 'material');
     expect(r.deal).toHaveLength(r.count + 2);

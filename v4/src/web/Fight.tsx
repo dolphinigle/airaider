@@ -386,7 +386,7 @@ function UnitView(p: {
   };
   const wide = u.size === 2;
   const cls = ['unit', u.side, wide ? 'wide' : '', p.acting ? 'acting' : '', p.lit ? 'lit' : '', p.splash ? 'splash' : '', p.focus ? 'focus' : '',
-    d.dead ? 'dead' : '', d.corpse ? 'corpse' : '', d.gone ? 'gone' : '', d.dd ? 'dd' : '', p.hovered ? 'hovered' : ''].filter(Boolean).join(' ');
+    d.dead ? 'dead' : '', d.corpse ? 'corpse' : '', d.gone ? 'gone' : '', d.dd ? 'dd' : '', p.hovered ? 'hovered' : '', p.picker ? 'picking' : ''].filter(Boolean).join(' ');
   const hpPct = d.maxHp ? Math.max(0, Math.min(100, (d.hp / d.maxHp) * 100)) : 0;
   const shPct = d.maxHp ? Math.min(100, (d.shield / d.maxHp) * 100) : 0;
   const intents = p.showIntents ? (u.intents ?? []).filter(i => i.shown) : [];
@@ -478,8 +478,9 @@ function commonPrefix(xs: string[]): string {
   if (xs.length < 2) return '';
   let p = xs[0]!;
   for (const x of xs) while (!x.startsWith(p)) p = p.slice(0, -1);
-  const cut = p.lastIndexOf(' ');
-  return cut > 0 ? p.slice(0, cut + 1) : '';
+  p = p.slice(0, p.lastIndexOf(' ') + 1);
+  while ((p.match(/\(/g) ?? []).length > (p.match(/\)/g) ?? []).length) p = p.slice(0, p.lastIndexOf('(')); // never split a bracket: "Move Ally (step fwd)" / "(step back)" → head "Move Ally"
+  return p.trim() ? p : '';
 }
 
 function Picker({ list, f, onPick, onClose }: { list: Choice[]; f: FightState; onPick: (c: Choice) => void; onClose: () => void }) {

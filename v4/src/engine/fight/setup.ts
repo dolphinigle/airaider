@@ -56,7 +56,7 @@ function startHooks(c: Ctx, u: Unit): void {
  * 0-cooldown weapon or magic attack at P.supportRider power. Usable where the support works; the attack joins from its own ranks.
  */
 export function withRider(u: Unit, ab: Ability): Ability {
-  if (ab.rider || ab.hit || ab.target.side === 'foe' || ab.effects.some(e => e.k === 'heal')) return ab;
+  if (ab.rider || ab.noRider || ab.hit || ab.target.side === 'foe' || ab.effects.some(e => e.k === 'heal')) return ab;
   const own = u.abilities.filter(a => isAttack(a) && !a.cost?.cd && a.cost?.usesFight == null && a.cost?.usesQuest == null && !a.rider && (isWeaponSkill(a.skill) || isMagicSkill(a.skill)));
   if (!own.length) return ab;
   const val = (a: Ability): number => coinsFor(u, a) * (a.hit!.power) * (a.hit!.hits ?? 1) * (a.target.area === 'all' ? 1.8 : a.target.area && a.target.area !== 'one' ? 1.4 : 1);

@@ -324,9 +324,6 @@
 .mat-tr { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 12px; margin-top: 2px; }
 .frg-pickmat { display: block; width: 100%; padding: 0; margin-bottom: 6px; background: none; border: 0; border-radius: 8px; }
 .frg-pickmat.sel .mat { box-shadow: 0 0 0 2px var(--gold), 0 0 16px var(--tier-glow); }
-.frg-wait { display: flex; flex-direction: column; gap: 5px; padding: 6px; margin-bottom: 8px; border-radius: 8px; background: rgba(0, 0, 0, 0.25); border: 1px dashed #5a4326; }
-.fw-btns { display: flex; gap: 6px; align-items: center; }
-.fw-btns .btn-main { padding: 4px 12px; font-size: 13.5px; }
 .frg-anvil { display: flex; flex-direction: column; border-radius: 10px; padding: 10px 14px !important;
   background: radial-gradient(ellipse 60% 40% at 50% 100%, rgba(255, 110, 30, 0.22), transparent 70%), rgba(0, 0, 0, 0.25); border: 1px solid #4a3622; }
 .frg-for { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
@@ -384,6 +381,23 @@
 .mo-bar i { display: block; height: 100%; background: linear-gradient(180deg, #d9a441, #6a4510); }
 .mo-bar span { position: absolute; inset: 0; text-align: center; line-height: 24px; font-weight: 800; text-shadow: 0 1px 2px #000; }
 .mo-eta { font-family: var(--display); font-size: 17px; color: var(--ink); }
+
+/* the Mine as a pull screen (D-0216): the Recruiting Hall's layout, a dig panel under the tickets */
+.mine2 .mine-dig { display: grid; grid-template-columns: 56px 1fr; gap: 10px; align-items: center; margin-top: 14px; padding: 10px 12px; border-radius: 9px; background: linear-gradient(180deg, #2a2018, #16100b); border: 1px solid #6b4f2a; }
+.mine2 .md-cart { font-size: 40px; text-align: center; }
+.mine2 .md-main { display: flex; flex-direction: column; gap: 6px; }
+.mine2 .md-main b { font-family: var(--display); font-weight: 400; font-size: 18px; }
+.mine2 .md-main small { color: var(--ink-dim); }
+.mine2 .mo-eta { font-size: 15px; }
+.mine2 .mat-card .mw-main { display: flex; flex-direction: column; gap: 6px; }
+.mine2 .mat-card .mat { padding: 10px 12px; }
+.mine2 .mat-card .mat b { font-size: 17px; }
+.mine2 .mat-card .mat-ico { font-size: 32px; }
+.mine2 .mat-card .muted { color: var(--ink-mute); font-size: 12.5px; }
+.mine-owned { margin-top: 10px; }
+.mo-mats { display: flex; flex-wrap: wrap; gap: 8px; }
+.frg-mine { padding: 8px 10px; margin-bottom: 8px; border-radius: 8px; background: rgba(0, 0, 0, 0.25); border: 1px dashed #5a4326; font-size: 13.5px; color: var(--ink-dim); }
+.frg-mine b { color: var(--gold); }
 
 /* ------------------------------------------------------------ Prestige: the banner ladder */
 .prs { display: flex; flex-direction: column; gap: 18px; }

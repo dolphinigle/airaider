@@ -276,7 +276,7 @@ export function mercKit(battle: MercSkillInfo[], bloodline: DamageType | null, s
     if (bloodline && a.hit?.type === 'bloodline') a = { ...a, hit: { ...a.hit, type: bloodline } };
     abilities.push(a);
   }
-  abilities = abilities.map(a => { if (!isSupport(a)) return a; const atk = ownAttack(abilities, a, coinsOf); return atk ? withRider(a, atk) : a; });
+  abilities = abilities.map(a => { if (!isSupport(a) || a.noRider) return a; /* D-0215: a no-rider card stays its support part */ const atk = ownAttack(abilities, a, coinsOf); return atk ? withRider(a, atk) : a; });
   const equipped = equipFour(abilities);
   const firstAtk = abilities.find(a => a.id === equipped[0]);
   const wSkill = battle.find(k => SKILLS[k.name]!.kind === 'weapon')?.name;

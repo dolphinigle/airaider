@@ -139,6 +139,7 @@ button:disabled { cursor: default; }
 .unit.lit { cursor: pointer; }
 .unit.acting { z-index: 5; }
 .unit.focus { z-index: 4; }
+.unit.picking { z-index: 21; } /* its open picker draws over the neighbouring units */
 .stage.in-action .unit:not(.focus):not(.acting) .body { filter: brightness(0.5) saturate(0.7); transition: filter 0.25s; }
 .stage.in-action .unit:not(.focus):not(.acting) .plate { opacity: 0.6; }
 .unit.lit .floor-ring { border: 2px solid rgba(227, 180, 90, 0.75); box-shadow: 0 0 16px rgba(227, 180, 90, 0.35), inset 0 0 12px rgba(227, 180, 90, 0.3); }
