@@ -272,5 +272,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0263](D-0263-recruit-tickets-have-a-level-the-recruit-joins-at-lv-1-with-.md) | "Recruit tickets have a level; the recruit joins at Lv 1 with the XP to reach it" | accepted | designer | 2026-10-26 |
 | [D-0264](D-0264-level-ups-are-mandatory-and-free-the-training-hall-s-share-o.md) | "Level ups are mandatory and free; the Training Hall's share of spending moves onto every other price" | accepted | designer | 2026-10-26 |
 | [D-0265](D-0265-harsher-xp-for-quests-below-the-merc-s-level.md) | "Harsher XP for quests below the merc's level" | accepted | designer | 2026-10-26 |
-| [D-0266](D-0266-slower-merc-level-curve-from-lv-3.md) | "Slower merc level curve from Lv 3" | accepted | claude | 2026-10-26 |
+| [D-0266](D-0266-slower-merc-level-curve-from-lv-3.md) | "Slower merc level curve from Lv 3" | superseded → D-0267 | claude | 2026-10-26 |
+| [D-0267](D-0267-level-curve-4-6-9-13-20-40-80-from-lv-3-for-grinding-before-.md) | "Level curve 4, 6, 9, 13, 20, 40, 80 from Lv 3, for grinding before stronger foes" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

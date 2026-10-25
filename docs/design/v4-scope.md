@@ -61,7 +61,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
    - a per-family difficulty factor (findings); boss rules other than the killable source (D-0117);
    - Taunt, guard and control worth (findings); gear re-runs with kit caps (E-0013 C2, E-0012 calibration);
    - threat prices for the D-0206 mods and their `+` tiers (E-0012's sim);
-   - (designer, 2026-10-26, not now) **some foes need move resistance**, e.g. the big two-space ones, and **foes should hit harder in general at higher levels**.
+   - (designer, 2026-10-26, not now) **some foes need move resistance**, e.g. the big two-space ones, and **foes should hit harder in general at higher levels**; the planned bump starts at Lv 4 (D-0267 slowed levelling for it).
 3. **A text pass on every AI call** (designer, 2026-10-25: "refine texts / prompts for quests etc, they look samey now"): quest cards, run lines (start, fights, checks, healing point, end), recruits, foe names, materials, kits. Read many real outputs side by side per call type, find what repeats (openers, sentence shapes, word choices), trace each to its prompt line or dealt input, and widen variety through the dealt inputs (atoms, places, goals), not ban lists. Every changed prompt goes through the context-free verifier, then real outputs are read; the designer judges tone. Merc names leave the AI here too (D-0251). **Check nodes too** (designer, 2026-10-26: "make the skillcheck reward/text more varied"): more kinds of pass rewards and fail outcomes than today's gold / buff / debuff / reveal and hurt / stress / harder, and check lines that don't repeat.
 4. **The findings' Open list is v4's question list:** is a hand-played fight fun, do statuses decide fights, does reserve-and-expiry bite, does the endgame stat spread feel right.
 
@@ -151,5 +151,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0264: level ups are mandatory and free (the week can't end with one owed); every other gold price × 1.6 takes the Training Hall's 39% share of spending.
 - 2026-10-26, D-0265: harsher XP below the merc's level: 1 below ×0.5, 2 below ×0.2, 3+ none.
 - 2026-10-26, D-0266 (claude, at the designer's ask): slower level curve from Lv 3: 1, 2, 4, 5, 6, 8, 10, 15, 25, 100 on-level quests.
+- 2026-10-26, D-0267: the designer's curve replaces D-0266: 1, 2, 4, 6, 9, 13, 20, 40, 80 on-level quests (time to grind before the foe power bump from Lv 4).
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).
