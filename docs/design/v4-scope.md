@@ -129,3 +129,5 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0246: foe damage runs against foe HP (one-shot foes hit hard, tanks soft), so speed matters.
 - 2026-10-25, D-0247: the shipped game runs AI calls through our own server; players buy AI tokens (Grand Plan item).
 - 2026-10-25, D-0248: AI tokens sell at about 2× provider cost ($6 buys $3 of calls).
+- 2026-10-25, D-0245 working, tuned while building (Claude): merc XP counts a Short at the quest's level as one quest (Medium about 1.7–2.5, Long 2.3–4.5), so the first Short still levels a merc as before; a Short without a boss keeps its hallways (no room).
+- 2026-10-25, D-0246 working (Claude): role damage Fodder 1.2, Skirmisher 1.1, Striker 1.0, Payoff 0.8, Bruiser 0.65, Guard 0.6, Brute 0.5; a role's threat scales with its damage as with its HP.

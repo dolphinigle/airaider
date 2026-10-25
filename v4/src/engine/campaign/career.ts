@@ -70,7 +70,8 @@ export function xpMult(questLevel: number, mercLevel: number): number {
 export const belowPenalty = (questLevel: number, mercLevel: number): number => C.xpBelow[Math.min(4, Math.max(0, mercLevel - questLevel))]!;
 /** increased XP: INT 3% a point from 10 (D-0084 → D-0200), Chaste / Lustful */
 export const xpInc = (u: Unit): number => C.intXp * (stat(u, 'INT') - 10) + (H(u).xpInc ?? 0);
-export const questXp = (u: Unit, questLevel: number): number => Math.round(C.xpQuest * xpMult(questLevel, u.level) * Math.max(0, 1 + xpInc(u)));
+/** `length`: the quest's length XP (board.ts lengthXp, D-0245: a Short counts 1) */
+export const questXp = (u: Unit, questLevel: number, length = 1): number => Math.round(C.xpQuest * length * xpMult(questLevel, u.level) * Math.max(0, 1 + xpInc(u)));
 
 /** Beneath me (D-0105): [stress per node, increased stress taken] for a merc this far above the quest */
 export function beneath(mercLevel: number, questLevel: number): [number, number] {

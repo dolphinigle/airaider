@@ -14,7 +14,7 @@ import { addStress, mercHpLoss } from '../fight/damage';
 import * as T from '../text';
 import { reapplyFoeText, runRequest } from '../text/ai';
 import { beneath, skillsFollow, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
-import { genericTicket, retagDeeds } from './board';
+import { genericTicket, lengthXp, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
 import { coinBreakdown, skillAttrText } from '../coins';
 
@@ -178,7 +178,7 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
   // XP: merc XP only from a won quest (retreat gives none, D-0160); skills have none (D-0244)
   const xp: Record<string, number> = {};
   for (const u of alive) {
-    if (outcome === 'win') { xp[u.id] = questXp(u, q.level); u.career!.xp += xp[u.id]!; u.career!.quests++; }
+    if (outcome === 'win') { xp[u.id] = questXp(u, q.level, lengthXp(q.length, q.level)); u.career!.xp += xp[u.id]!; u.career!.quests++; }
     log(`${u.name}: ${xp[u.id] ? `+${xp[u.id]} XP` : 'no XP'}`);
     const ups = u.dead ? [] : skillsFollow(u); // only a save from before D-0244 has skills out of step with the merc's level
     if (ups.length) log(`${u.name}: ${ups.join(' ')}`);

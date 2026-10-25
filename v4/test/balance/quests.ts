@@ -6,18 +6,23 @@ import './set';
 import { choices, newGame, step } from '../../src/engine/index';
 import { fightPick, shouldRetreat } from '../../src/cli/policy';
 import { seedRng, chance } from '../../src/engine/rng';
+import { questLine } from '../../src/engine/campaign/board';
+import { ROLES } from '../../src/engine/data/foes';
 import type { FightKind, GameState, Unit } from '../../src/engine/types';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1]! : d; };
 const N = Number(arg('n', '60'));
-const LINES: Record<string, (FightKind | '?')[]> = { Short: ['hallway', 'hallway'], Medium: ['hallway', 'hallway', '?', 'room'], Long: ['hallway', 'hallway', '?', 'hallway', 'room', 'boss'] };
+if (process.argv.includes('--olddmg')) for (const d of Object.values(ROLES)) if (d.dmgOld != null) d.dmg = d.dmgOld; // the role damage before D-0246
+/** the quest's fights at its level (D-0245): fight → hallway, room, boss; ??? a hallway half the time; checks left out */
+const fightsOf = (len: string, L: number, r: ReturnType<typeof seedRng>): FightKind[] =>
+  questLine(len as 'Short', L).flatMap(k => (k === 'fight' ? ['hallway'] : k === 'room' ? ['room'] : k === 'boss' ? ['boss'] : k === '???' && chance(r, 0.5) ? ['hallway'] : [])) as FightKind[];
 const LV = arg('levels', ''); // --levels 8,10: every length at these levels instead of the default plan
 const PLAN: [string, 3 | 4, number[]][] = LV ? (['Short', 'Medium', 'Long'] as const).map(l => [l, l === 'Short' ? 3 : 4, LV.split(',').map(Number)] as [string, 3 | 4, number[]])
-  : [['Short', 3, [1, 3, 5]], ['Medium', 4, [3, 5]], ['Long', 4, [4, 6]]];
+  : [['Short', 3, [1, 3]], ['Short', 4, [5, 8]], ['Medium', 4, [3, 5, 8]], ['Long', 4, [3, 5, 8]]];
 
 export function runQuest(len: string, size: 3 | 4, L: number, seed: number): { outcome: string; deaths: number; dd: number; rounds: Record<string, number[]> } {
   const r = seedRng(seed * 31 + 7);
-  const line = LINES[len]!.map(k => (k === '?' ? (chance(r, 0.5) ? 'hallway' : null) : k)).filter(Boolean) as FightKind[];
+  const line = fightsOf(len, L, r);
   let s: GameState = newGame({ seed, mode: 'skirmish', level: L, size, kind: line[0] });
   let deaths = 0, dd = 0;
   const rounds: Record<string, number[]> = {};

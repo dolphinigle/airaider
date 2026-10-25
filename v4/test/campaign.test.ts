@@ -4,7 +4,7 @@ import { choices, clone, newGame, step } from '../src/engine/index';
 import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Command, GameState, Quest } from '../src/engine/types';
-import { LINES, deedFits, makeQuest, newBoard, questValue, ticketValue } from '../src/engine/campaign/board';
+import { deedFits, lengthXp, makeQuest, newBoard, questLine, questValue, ticketValue } from '../src/engine/campaign/board';
 import { actsFront, beneath, levelUpPicks, checkNeed, levelUp, levelsReady, passChance, questXp, xpMult, xpToNext } from '../src/engine/campaign/career';
 import { afterQuestFight, depart, enterNode } from '../src/engine/campaign/run';
 import { fightChoices, fightStep } from '../src/engine/fight';
@@ -71,18 +71,25 @@ describe('the board (quests.md, D-0122)', () => {
       expect(q.expires).toBeLessThanOrEqual(3);
     }
   });
-  it('Tier III: squads of 4, Medium or Long; Long needs Lv 4 or 3★; 3★ appears, never 4★', () => {
+  it('Tier III: squads of 4, one Short, one Medium and one Long a week (D-0245); 3★ appears, never 4★', () => {
     const qs = quests(3, [1, 2, 6], 80);
-    expect(qs.every(q => q.size === 4 && q.length !== 'Short')).toBe(true);
-    expect(qs.filter(q => q.length === 'Long').every(q => q.level >= C.longMinLevel || q.star >= C.longMinStar)).toBe(true);
-    expect(qs.some(q => q.length === 'Long')).toBe(true);
+    expect(qs.every(q => q.size === 4)).toBe(true);
+    for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length).sort()).toEqual(['Long', 'Medium', 'Short']);
     expect(qs.some(q => q.star === 3)).toBe(true);
     expect(qs.every(q => q.star <= 3)).toBe(true);
   });
-  it('node lines follow the length; ??? is a fight or a check, hidden', () => {
+  it('node lines follow the length and grow with the level (D-0245); ??? is a fight or a check, hidden', () => {
+    expect(questLine('Short', 3)).toEqual(['fight', 'check', 'fight']);
+    expect(questLine('Short', 4).filter(k => k !== 'check')).toEqual(['fight', 'fight', 'fight']);
+    expect(questLine('Short', 7).at(-1)).toBe('boss');
+    expect(questLine('Medium', 1)).toEqual(['fight', 'check', 'fight', '???', 'room']);
+    for (const len of ['Short', 'Medium', 'Long'] as const) expect(questLine(len, 10).length).toBeGreaterThan(questLine(len, 1).length);
+    expect(lengthXp('Long', 1)).toBeGreaterThan(lengthXp('Medium', 1));
+    expect(lengthXp('Short', 5)).toBe(1);
     for (const q of quests(4, [3, 5, 7], 40)) {
-      expect(q.nodes.map((n, i) => (LINES[q.length][i] === '???' ? '???' : n.kind))).toEqual(LINES[q.length]);
-      q.nodes.forEach((n, i) => { if (LINES[q.length][i] === '???') { expect(n.hidden).toBe(true); expect(['fight', 'check']).toContain(n.kind); } else expect(n.hidden).toBe(false); });
+      const line = questLine(q.length, q.level);
+      expect(q.nodes.map((n, i) => (line[i] === '???' ? '???' : n.kind))).toEqual(line);
+      q.nodes.forEach((n, i) => { if (line[i] === '???') { expect(n.hidden).toBe(true); expect(['fight', 'check']).toContain(n.kind); } else expect(n.hidden).toBe(false); });
       for (const n of q.nodes) if (n.kind === 'check') expect(n.check?.skill).toBeTruthy();
     }
   });

@@ -185,11 +185,18 @@ export const P = {
     squadSmall: 3, squadBig: 4, squadBigTier: 2, // 3 from week 1, 4 on every quest from Prestige II (D-0236)
     starOdds: [[70, 30, 0, 0, 0], [70, 30, 0, 0, 0], [50, 35, 15, 0, 0], [50, 35, 15, 0, 0], [35, 35, 22, 8, 0], [35, 35, 22, 8, 0],
       [25, 32, 25, 13, 5], [25, 32, 25, 13, 5], [20, 30, 27, 15, 8]] as number[][], // by tier I..IX+ (E-0013 c2-spec, D-0126)
-    longMinLevel: 4, longMinStar: 3, // working (E-0013): Long needs Lv ≥ 4 or ≥ 3★
-    pLong: [0.3, 0.06, 0.1] as [number, number, number], // chance of Long over Medium: base + per level above 1 + per star above 1 (E-0013)
+    // D-0245 (working): fights per line by quest level, [fights, boss 0/1]; boards of squads of 4 deal one Short, one Medium, one Long
+    lines: [
+      { upTo: 3, Short: [2, 0], Medium: [3, 0], Long: [4, 1] },
+      { upTo: 6, Short: [3, 0], Medium: [4, 1], Long: [5, 1] },
+      { upTo: 9, Short: [3, 1], Medium: [5, 1], Long: [6, 1] },
+      { upTo: 99, Short: [4, 1], Medium: [6, 1], Long: [7, 1] },
+    ] as ({ upTo: number } & Record<'Short' | 'Medium' | 'Long', [number, number]>)[],
+    hidden: { Short: 0, Medium: 1, Long: 2 } as Record<string, number>, // ??? nodes per line (D-0245)
     pUnit: 100, pSlope: 0.25, // P(L) = 100 × (1 + 0.25(L−1)) (D-0133)
     starF: [0.6, 0.8, 1, 1.25, 1.5], // value budget star factor (quests.md Rewards)
-    lenF: { Short: 0.55, Medium: 1, Long: 1.8 } as Record<string, number>,
+    fightF: 0.25, bossFights: 2, // V's length part: 0.25 a fight, a boss counts 2 (D-0245)
+    riskF: { Short: 1, Medium: 1.25, Long: 1.5 } as Record<string, number>, // Medium and Long are riskier, so pay more (D-0245)
     drop: { Short: 0.2, Medium: 0.35, Long: 0.3 } as Record<string, number>, // a non-boss ticket's chance, + dropStar per star above 1 (E-0013 C2)
     dropStar: 0.05,
     recruitShare: 0.45,       // a dropped ticket is a recruit ticket, else a material ticket (E-0013 C2)

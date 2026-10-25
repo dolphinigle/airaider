@@ -113,7 +113,8 @@ const skillCards = (skill: string): Ability[] => (FOE_SKILL_IDS[skill] ?? SKILL_
 export interface RoleDef {
   ranks: Rank[];
   size: 1 | 2;
-  dmg: number;          // damage weight: the role's hit = foe hit × dmg
+  dmg: number;          // damage weight: the role's hit = foe hit × dmg (D-0246: a damage role's runs against its HP, ≈ 0.85 ÷ √HP weight, 0.5–1.4)
+  dmgOld?: number;      // the weight E-0012 priced `t` at, where D-0246 moved it; threat scales with damage: roleThreat()
   t: number;            // 1★ threat at E-0012's old HP weight (hpOld); threat scales with HP: roleThreat()
   hpOld: number;
   setup?: 'marked';     // brings the Marked setup card
@@ -125,13 +126,13 @@ export interface RoleDef {
 }
 const k = (skill: string, ...names: string[]) => names.map(n => `${skill}|${n}`);
 export const ROLES: Record<Role, RoleDef> = {
-  Bruiser: { ranks: R(1, 2), size: 1, dmg: 1.0, t: 1.1, hpOld: 1.2, pools: { human: ['Two-handed', 'Single Weapon'], monster: ['Undeath', 'Swarm'] },
+  Bruiser: { ranks: R(1, 2), size: 1, dmg: 0.65, dmgOld: 1.0, t: 1.1, hpOld: 1.2, pools: { human: ['Two-handed', 'Single Weapon'], monster: ['Undeath', 'Swarm'] },
     fixed: { human: k('Two-handed', 'Heavy Strike', 'Cleave', 'Armor-Breaking Strike'), monster: k('Undeath', 'Grave Slash', 'Rattling Sweep') } },
   Guard: { ranks: R(1, 2), size: 1, dmg: 0.6, t: 1.0, hpOld: 1.6, pools: { human: ['Weapon and Shield', 'Defender'], monster: ['Undeath'] },
     fixed: { human: [...k('Weapon and Shield', 'Strike', 'Stunning Shield Bash', 'Brace'), ...k('Defender', 'Guard Ally')], monster: k('Undeath', 'Grave Slash', 'Guard the Fallen', 'Bone Bash', 'Bone Shield') } },
-  Skirmisher: { ranks: R(1, 2, 3), size: 1, dmg: 0.9, t: 0.73, hpOld: 0.6, pools: { human: ['Dual Wield', 'Throwing'], monster: ['Swarm', 'Venom'] },
+  Skirmisher: { ranks: R(1, 2, 3), size: 1, dmg: 1.1, dmgOld: 0.9, t: 0.73, hpOld: 0.6, pools: { human: ['Dual Wield', 'Throwing'], monster: ['Swarm', 'Venom'] },
     fixed: { human: [...k('Dual Wield', 'Bleeding Cut', 'Twin Strike'), ...k('Throwing', 'Throw')], monster: [...k('Swarm', 'Swarm Bite', 'Skitter Strike'), ...k('Venom', 'Venom Bite')] } },
-  Striker: { ranks: R(3, 4), size: 1, dmg: 1.1, t: 1.0, hpOld: 0.8, pools: { human: ['Shooting'], monster: ['Venom', 'Shooting'] },
+  Striker: { ranks: R(3, 4), size: 1, dmg: 1.0, dmgOld: 1.1, t: 1.0, hpOld: 0.8, pools: { human: ['Shooting'], monster: ['Venom', 'Shooting'] },
     fixed: { human: k('Shooting', 'Aimed Shot', 'Back-Rank Shot', 'Close Shot'), monster: [...k('Venom', 'Spit Venom'), ...k('Shooting', 'Aimed Shot')] } },
   Caster: { ranks: R(3, 4), size: 1, dmg: 0.7, t: 0.9, hpOld: 0.8, pools: { human: ['Dark', 'Frost'], monster: ['Horror', 'Venom'] },
     fixed: { human: [...k('Dark', 'Bolt the Marked', 'Curse of Weakness', 'Curse of Exposure'), ...k('Frost', 'Ice Shard')], monster: [...k('Horror', 'Gaze of Doubt'), ...k('Venom', 'Blight Cloud', 'Spit Venom')] } },
@@ -139,19 +140,19 @@ export const ROLES: Record<Role, RoleDef> = {
     fixed: { human: k('Horror', 'Dread Whisper', 'Wail', 'Gaze of Doubt'), monster: k('Horror', 'Dread Whisper', 'Wail', 'Gaze of Doubt') } },
   Marker: { ranks: R(2, 3), size: 1, dmg: 0.6, t: 0.8, hpOld: 0.8, setup: 'marked', pools: { human: ['Dirty Fighting', 'Throwing'], monster: ['Beast Blood'] },
     fixed: { human: [...k('Dirty Fighting', 'Marking Strike', 'Blinding Dust'), ...k('Throwing', 'Throw')], monster: k('Beast Blood', 'Mark Prey', 'Pounce') } },
-  Payoff: { ranks: R(1, 2, 3), size: 1, dmg: 0.9, t: 1.0, hpOld: 1.0, payoff: 'marked', pools: { human: ['Hunt', 'Executioner'], monster: ['Hunt', 'Beast Blood'] },
+  Payoff: { ranks: R(1, 2, 3), size: 1, dmg: 0.8, dmgOld: 0.9, t: 1.0, hpOld: 1.0, payoff: 'marked', pools: { human: ['Hunt', 'Executioner'], monster: ['Hunt', 'Beast Blood'] },
     fixed: { human: [...k('Hunt', 'Prey Strike'), ...k('Executioner', 'Finishing Blow', 'Strike the Frailest')], monster: [...k('Hunt', 'Prey Strike'), ...k('Beast Blood', 'Strike the Marked Prey', 'Claw')] } },
   Healer: { ranks: R(3, 4), size: 1, dmg: 0.4, t: 0.9, hpOld: 0.8, healer: true, pools: { human: ['Holy', 'Doctor'], monster: ['Undeath'] },
     fixed: { human: k('Holy', 'Heal Ally', 'Smite', 'Bless Ally'), monster: k('Undeath', 'Unholy Mend', 'Death Knell') } },
   Summoner: { ranks: R(3, 4), size: 1, dmg: 0.4, t: 1.0, hpOld: 0.9, pools: { human: ['Summoning'], monster: ['Summoning'] },
     fixed: { human: k('Summoning', 'Call Fodder', 'Hex Bolt'), monster: k('Summoning', 'Call Fodder', 'Hex Bolt') } },
-  Fodder: { ranks: R(1, 2, 3, 4), size: 1, dmg: 0.6, t: 0.5, hpOld: 0.5, pools: { human: ['Swarm'], monster: ['Swarm'] },
+  Fodder: { ranks: R(1, 2, 3, 4), size: 1, dmg: 1.2, dmgOld: 0.6, t: 0.5, hpOld: 0.5, pools: { human: ['Swarm'], monster: ['Swarm'] },
     fixed: { human: k('Swarm', 'Nibble'), monster: k('Swarm', 'Nibble') } },
-  Brute: { ranks: R(1, 2), size: 2, dmg: 1.4, t: 2.2, hpOld: 3.0, pools: { human: ['Brute'], monster: ['Brute'] },
+  Brute: { ranks: R(1, 2), size: 2, dmg: 0.5, dmgOld: 1.4, t: 2.2, hpOld: 3.0, pools: { human: ['Brute'], monster: ['Brute'] },
     fixed: { human: k('Brute', 'Slam', 'Sweep', 'Bellow'), monster: k('Brute', 'Slam', 'Sweep', 'Bellow') } },
 };
-/** 1★ threat of a role (threat ∝ HP, E-0012 roleT). */
-export const roleThreat = (r: Role): number => ROLES[r].t * P.roleHp[r] / ROLES[r].hpOld;
+/** 1★ threat of a role (threat ∝ HP and ∝ damage, E-0012 roleT; D-0246 moved the damage of the damage roles). */
+export const roleThreat = (r: Role): number => ROLES[r].t * (P.roleHp[r] / ROLES[r].hpOld) * (ROLES[r].dmg / (ROLES[r].dmgOld ?? ROLES[r].dmg));
 /** Pack-budget price of a role at a star (P.stars[].threat bakes in FOE_K.modPrice per expected mod). Fodder is always 1★. */
 export const threatOf = (r: Role, star = 1): number => roleThreat(r) * P.stars[(r === 'Fodder' ? 1 : star) as 1 | 2 | 3 | 4 | 5].threat;
 export const budgetFor = (mercs = 4): number => P.packBudget * (mercs / 4) ** 1.5;
