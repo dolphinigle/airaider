@@ -44,13 +44,13 @@ export const P = {
   stunCap: 1,                 // Stun caps at 1 copy
   tokenExpiryTurns: 3,        // a token not added to for 3 of its holder's turns expires; a new copy restarts the count
   plusTierMult: 1.5,          // working: a plus tier is 1.5× the base (statuses.md)
-  cursedFoeMiss: 2,           // D-0228: a Cursed foe misses 2× the token's heads points (−25 points ≈ a 50% miss, the token baseline)
+  cursedFoeMiss: 2,           // D-0228: a Cursed foe misses 2× the token's heads points (−20 points: a 40% miss, D-0229)
   // token potency, [base, plus] (statuses.md token list; values open, E-0017)
   token: {
     strength: [0.5, 0.75],    // +% damage dealt
     weak: [0.5, 0.75],        // −% damage dealt
-    blessed: [0.25, 0.375],   // + points heads chance on one flipping action (D-0204 F44); D-0228: +25 points ≈ +50% heads, the token baseline
-    cursed: [0.25, 0.375],    // − points heads chance; on a foe, its attack misses twice this share (cursedFoeMiss)
+    blessed: [0.2, 0.3],      // + points heads chance on one flipping action (D-0204 F44); D-0229: a bit under the 50% baseline, since it works on every flip (heals, shields, attacks)
+    cursed: [0.2, 0.3],       // − points heads chance; on a foe, its attack misses twice this share (cursedFoeMiss); D-0229
     keen: [0.5, 1.0],         // + crit chance (D-0226: a crit about doubles the hit, so +50% crit ≈ Strength's +50%); Keen+ = the attack crits
     block: [0.5, 0.75],       // −% direct damage taken
     vulnerable: [0.5, 0.75],  // +% direct damage taken

@@ -21,7 +21,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **Costs:** cooldown +10 a round (cooldown 1: used on turn 1, usable on turn 3); once a fight +50; twice a quest +80; once a quest +100; a bad token on yourself 70% of its price; stress +3 a point; HP +2 a 1% of max HP.
 - **Area:** an area card spreads a bigger total over more targets: 2 share 130%, 3 share 160%, 4 share 190%.
 - **Delay:** what pays off on a later turn counts ×⅔ (delayed damage may be 150% of a direct hit).
-- **Tokens:** the first copy costs the most (Strength, Weak, Block, Vulnerable, Dodge, Keen, Blessed, Cursed 60; a type Vulnerability or Grievous 45, Festering 40, D-0228), then 85% and 70% of it. A plus tier is 1.5×, except Keen+ (a sure crit) 1.8× (D-0226). Stun is 60 flat: no delay, no copies.
+- **Tokens:** the first copy costs the most (Strength, Weak, Block, Vulnerable, Dodge, Keen, Blessed, Cursed 60; a type Vulnerability or Grievous 45, Festering 40, D-0228 → D-0229), then 85% and 70% of it. A plus tier is 1.5×, except Keen+ (a sure crit) 1.8× (D-0226). Stun is 60 flat: no delay, no copies.
 - **States, each turn:** Guarded and Stealth 35 with no delay (they work at once: 3 turns is a card), Taunt and Riposte 20, Marked and the rest 15.
 - **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 10; execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
 - **Out of the budget:** ability mods (the upgrades a star buys) and foes (their threat budget, [enemies.md](enemies.md)).

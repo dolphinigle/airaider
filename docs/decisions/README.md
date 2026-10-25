@@ -234,5 +234,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0225](D-0225-a-card-s-status-keeps-its-kind-whatever-element-the-card-dea.md) | A card's status keeps its kind whatever element the card deals; its size follows the damage | accepted | designer | 2026-10-25 |
 | [D-0226](D-0226-keen-gives-50-crit-chance-keen-stays-a-sure-crit-priced-at-w.md) | Keen gives +50% crit chance; Keen+ stays a sure crit, priced at what it is worth | accepted | designer | 2026-10-25 |
 | [D-0227](D-0227-cards-that-give-plus-tokens-are-rarer-rarity-never-changes-t.md) | Cards that give plus tokens are rarer; rarity never changes the budget | accepted | designer | 2026-10-25 |
-| [D-0228](D-0228-every-number-changing-token-sits-near-the-50-baseline-plus-t.md) | Every number-changing token sits near the 50% baseline; plus tiers 1.5x | accepted | designer | 2026-10-25 |
+| [D-0228](D-0228-every-number-changing-token-sits-near-the-50-baseline-plus-t.md) | Every number-changing token sits near the 50% baseline; plus tiers 1.5x | superseded → D-0229 | designer | 2026-10-25 |
+| [D-0229](D-0229-blessed-and-cursed-at-20-heads-points-a-bit-under-the-baseli.md) | Blessed and Cursed at 20 heads points: a bit under the baseline because they work on every flip | accepted | designer | 2026-10-25 |
 <!-- index:end -->
