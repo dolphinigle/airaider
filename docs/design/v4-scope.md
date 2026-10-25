@@ -113,3 +113,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0230 (D-0229 → D-0230): a Cursed foe doesn't miss; coins flipped against it get +20 heads (Cursed+ +30), adding with Blessed (50 + 20 + 20 = 90%).
 - 2026-10-25, D-0231: no foe-class-specific cards; cards answer foes through damage types and elemental weaknesses.
 - 2026-10-25, D-0232: ability mods priced by the budget: about +10 points each; an added effect pays its price minus 10 (a token 30% less damage, Stun 50%); moves free; double-edged mods give their self-cost plus 10.
+- 2026-10-25, D-0233 (D-0232 → D-0233): Haste, Slow and Marked mods cost nothing; ally-move mods +10%; Reckless +30%; land chances show only under 100%.

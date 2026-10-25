@@ -145,8 +145,9 @@ const foeSideTo = (to: EffectTo, x: WordCtx): boolean => x.ab.target.side === 'f
 
 function landWords(x: WordCtx, what: Parameters<typeof landPct>[2], chance: number | undefined, resName: string): { text: string; pct?: number } {
   const base = (chance ?? (x.u.side === 'merc' ? P.mercCardChance : P.foeCardChance)) + x.plusLand;
-  if (x.target && x.target.side !== x.u.side) { const p = landPct(x.u, x.target, what, chance, x.plusLand); return { text: `${pc(p)} to land on ${x.target.name}`, pct: p }; }
-  return { text: `${pc(Math.min(1, base))} to land, minus the target's ${resName} resistance` };
+  // designer 2026-10-25: "100% to land" says nothing; the chance shows only when it is under 100%
+  if (x.target && x.target.side !== x.u.side) { const p = landPct(x.u, x.target, what, chance, x.plusLand); return { text: p < 1 ? `${pc(p)} to land on ${x.target.name}` : '', pct: p }; }
+  return { text: base < 1 ? `${pc(base)} to land, minus the target's ${resName} resistance` : '' };
 }
 
 function stackPotency(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number }): number {
@@ -185,7 +186,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
       let text = `${n > 1 ? n + ' ' : ''}${name} on ${who} (${tokenWhat(e.token, !!e.plus)}${n > 1 ? ', each copy once' : ''})`;
       if (e.copiesPerThirdHpLost) text += ', +1 copy per third of your HP lost';
       let pct: number | undefined;
-      if (BAD_TOKENS.has(e.token) && foeSideTo(to, x)) { const l = landWords(x, { token: e.token }, e.chance, e.token === 'stun' ? 'Stun' : 'Debuff'); text += ` · ${l.text}`; pct = l.pct; }
+      if (BAD_TOKENS.has(e.token) && foeSideTo(to, x)) { const l = landWords(x, { token: e.token }, e.chance, e.token === 'stun' ? 'Stun' : 'Debuff'); if (l.text) text += ` · ${l.text}`; pct = l.pct; }
       else if (e.chance != null && e.chance < 1) text += ` · ${pc(e.chance)} chance`;
       const out: DetailLine[] = [{ text, status: e.token, ...(pct != null ? { pct } : {}) }];
       if (e.then?.length) out.push(...e.then.flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `when it ends: ${l.text}` })));
@@ -202,7 +203,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
       };
       let text = `${name} on ${who} for ${turns} turn${turns > 1 ? 's' : ''} (${what[e.state] ?? ''})`;
       let pct: number | undefined;
-      if (BAD_STATES.has(e.state) && foeSideTo(to, x)) { const l = landWords(x, { state: e.state }, e.chance, 'Debuff'); text += ` · ${l.text}`; pct = l.pct; }
+      if (BAD_STATES.has(e.state) && foeSideTo(to, x)) { const l = landWords(x, { state: e.state }, e.chance, 'Debuff'); if (l.text) text += ` · ${l.text}`; pct = l.pct; }
       const out: DetailLine[] = [{ text, status: e.state, ...(pct != null ? { pct } : {}) }];
       if (e.then?.length) out.push(...e.then.flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `when it ends: ${l.text}` })));
       return out;
@@ -219,7 +220,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
     case 'step': return [{ text: `you step ${e.dir === 1 ? 'forward' : e.dir === -1 ? 'back' : e.dir === 'either' ? 'forward or back (your pick)' : 'to your best rank'}${(e.n ?? 1) > 1 ? ` ${e.n} ranks` : ''}${e.first ? ', before the hit' : ''}` }];
     case 'push': case 'pull': {
       const l = landWords(x, { move: true }, e.chance, 'Move');
-      return [{ text: `${e.k === 'push' ? 'pushes the target back' : 'pulls the target forward'} ${e.n} rank${e.n > 1 ? 's' : ''} · ${l.text}`, ...(l.pct != null ? { pct: l.pct } : {}) }];
+      return [{ text: `${e.k === 'push' ? 'pushes the target back' : 'pulls the target forward'} ${e.n} rank${e.n > 1 ? 's' : ''}${l.text ? ` · ${l.text}` : ''}`, ...(l.pct != null ? { pct: l.pct } : {}) }];
     }
     case 'allyStep': return [{ text: `the ally steps ${e.dir === 1 ? 'forward' : e.dir === -1 ? 'back' : 'forward or back (your pick)'}` }, ...(e.onForward ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if forward: ${l.text}` })), ...(e.onBack ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if back: ${l.text}` }))];
     case 'swapPair': return [{ text: 'the two allies swap places' }];

@@ -603,7 +603,7 @@ function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Uni
           {byT.size > 4 && <div className="pv-hint">and {byT.size - 4} more: hover a target</div>}
           {first.healEst && <div className="pv-heal">+{estStr(first.healEst)} <small>heal</small></div>}
           {first.shieldEst && <div className="pv-shield">+{estStr(first.shieldEst)} <small>shield</small></div>}
-          {first.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: {pct(l.pct)} to land on {unitName(f, l.unit)}</div>)}
+          {first.land?.filter(l => l.pct < 1).map((l, i) => <div key={i} className="pv-land">{l.what}: {pct(l.pct)} to land on {unitName(f, l.unit)}</div>)}
           {first.note && <div className="pv-note">{first.note}</div>}
           <div className="pv-hint">{targets.size} target choice{targets.size === 1 ? '' : 's'} · click to arm, then click a lit target · ⓘ or right-click: full details</div>
         </div>
@@ -664,7 +664,7 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
             : p?.est && <div className="pv-dmg" title="Lowest–highest roll, with this target's Defense, Block, Vulnerable and the rest">{p.est.min === p.est.max ? p.est.min : `${p.est.min}–${p.est.max}`} <small>damage</small></div>}
           {p?.healEst && <div className="pv-heal">+{estStr(p.healEst)} <small>heal</small></div>}
           {p?.shieldEst && <div className="pv-shield">+{estStr(p.shieldEst)} <small>shield</small></div>}
-          {p?.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> to land on {unitName(f, l.unit)}</div>)}
+          {p?.land?.filter(l => l.pct < 1).map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> to land on {unitName(f, l.unit)}</div>)}
           {p?.note && <div className="pv-note">{p.note}</div>}
         </div>
       )}

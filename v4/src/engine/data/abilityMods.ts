@@ -130,27 +130,27 @@ for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['B
   mod({ name, family: 'status', text: () => stackW(stack, 0.1), fits: isDamaging, apply: a => add(a, { k: 'stack', stack, share: 0.1 }) });
 }
 // D-0232: a mod is worth about +10 points (D-0221 budget); one that adds an effect pays its price back minus those 10, as less damage or
-// healing (rounded to tens); moves are free (designer). [label, effect, words, the share of damage it pays]
+// healing (rounded to tens); Haste, Slow and Marked are free, and so is a foe knock-back (designer). [label, effect, words, the share of damage it pays]
 // ---------- debuff (1, damage, single target)
 const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string, number][] = [
   ['Weak', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Vulnerable', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
-  ['Cursed', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slow', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0.1],
-  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marked', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0.1],
+  ['Cursed', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slow', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
+  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marked', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0],
   ['Type Vulnerability', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
     a => `1 ${STATUS_WORD[VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType]]}`, 0.2],
 ];
 for (const [label, fx, says, pay] of debuffs) {
-  mod({ name: `Debuffing: ${label}`, family: 'debuff', limit: 1, text: b => `also inflicts ${says(b)}; ${lessW(b, pay)}`, fits: a => isDamaging(a) && single(a),
-    apply: a => { add(a, fx(a)); more(a, -pay); } });
+  mod({ name: `Debuffing: ${label}`, family: 'debuff', limit: 1, text: b => `also inflicts ${says(b)}${pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => isDamaging(a) && single(a),
+    apply: a => { add(a, fx(a)); if (pay) more(a, -pay); } });
 }
 mod({ name: 'Heavy', family: 'debuff', limit: 1, rare: true, text: () => 'knocks the target back 1 rank', fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'push', n: 1 }); } });
 mod({ name: 'Stunning', family: 'debuff', limit: 1, text: b => `stuns the target (it skips its next turn); ${b.cost?.cd ? lessW(b, 0.5) : `${lessW(b, 0.4)}; ${cdW(b, 1)}`}`, fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'token', token: 'stun', copies: 1 }); if (a.cost?.cd) more(a, -0.5); else { more(a, -0.4); cd(a, 1); } } });
 // ---------- ally buff (1, heal or buff, single ally): a heal pays for the buff
-for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0.1], ['Emboldening', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.3], ['Blessed', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.3]] as [string, Effect, string, number][]) {
-  mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) ? `; ${lessW(b, pay)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
-    apply: a => { add(a, fx); if (healsTarget(a)) more(a, -pay); } });
+for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0], ['Emboldening', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.3], ['Blessed', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.3]] as [string, Effect, string, number][]) {
+  mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) && pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+    apply: a => { add(a, fx); if (healsTarget(a) && pay) more(a, -pay); } });
 }
 // ---------- self buff (1)
 mod({ name: 'Swift', family: 'selfBuff', limit: 1, text: () => 'you also gain 2 Haste', fits: a => isDamaging(a) || healsTarget(a) || isBuff(a), apply: a => add(a, selfTok('haste', 2)) });
@@ -179,10 +179,10 @@ mod({ name: 'Advancing', family: 'selfMove', limit: 1, text: b => `you step forw
 mod({ name: 'Retreating', family: 'selfMove', limit: 1, text: b => `you step back 1 rank; ${moreW(b, 0.1)}`, fits: a => !a.from.every(r => r === 4),
   apply: a => { add(a, { k: 'step', dir: -1, n: 1 }); more(a, 0.1); } });
 // ---------- target move (1, heal or buff, single ally): +10% more power
-mod({ name: 'Rallying', family: 'targetMove', limit: 1, text: () => 'the ally steps forward 1 rank', fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
-  apply: a => { add(a, { k: 'allyStep', dir: 1 }); } }); // D-0232: the move is the mod
-mod({ name: 'Sheltering', family: 'targetMove', limit: 1, text: () => 'the ally steps back 1 rank', fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
-  apply: a => { add(a, { k: 'allyStep', dir: -1 }); } });
+mod({ name: 'Rallying', family: 'targetMove', limit: 1, text: b => `the ally steps forward 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+  apply: a => { add(a, { k: 'allyStep', dir: 1 }); more(a, 0.1); } });
+mod({ name: 'Sheltering', family: 'targetMove', limit: 1, text: b => `the ally steps back 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+  apply: a => { add(a, { k: 'allyStep', dir: -1 }); more(a, 0.1); } });
 // ---------- reach
 mod({ name: 'Reaching', family: 'reach', text: b => (b.target.ranks ? `also reaches rank ${Math.max(...b.target.ranks) + 1}` : 'reaches 1 rank further'),
   fits: a => !!a.target.ranks && a.target.ranks.length < 4 && Math.max(...a.target.ranks) < 4 && !a.target.pick && a.target.area !== 'all',
@@ -214,8 +214,8 @@ mod({ name: 'Consistent', family: 'coins', text: b => (tokenOnly(b) ? '+10% chan
 mod({ name: 'Gamble', family: 'coins', text: b => `its coins land all heads or all tails; ${moreW(b, 0.1)}`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { a.coin = { ...a.coin, gamble: true }; more(a, 0.1); } });
 // ---------- double-edged (D-0232: the self-cost's price plus the mod's 10, as more damage or healing)
-mod({ name: 'Reckless', family: 'doubleEdged', text: b => `${moreW(b, 0.4)}; you get 1 Vulnerable`, fits: a => isDamaging(a) || healsTarget(a),
-  apply: a => { more(a, 0.4); add(a, selfTok('vulnerable', 1)); } });
+mod({ name: 'Reckless', family: 'doubleEdged', text: b => `${moreW(b, 0.3)}; you get 1 Vulnerable`, fits: a => isDamaging(a) || healsTarget(a),
+  apply: a => { more(a, 0.3); add(a, selfTok('vulnerable', 1)); } });
 mod({ name: 'Ponderous', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.2)}; you get 1 Slow`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.2); add(a, selfTok('slow', 1)); } });
 mod({ name: 'Fraught', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.3)}; you gain ${P.stressLittle} stress`, fits: a => isDamaging(a) || healsTarget(a),
