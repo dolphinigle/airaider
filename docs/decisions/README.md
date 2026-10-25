@@ -268,4 +268,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0259](D-0259-merc-ailment-coins-share-x-the-merc-s-coins-or-share-x-the-h.md) | "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins" | accepted | designer | 2026-10-26 |
 | [D-0260](D-0260-medium-quests-from-prestige-iv-marathons-from-vii-squads-of-.md) | "Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II" | accepted | designer | 2026-10-26 |
 | [D-0261](D-0261-no-magic-skill-checks.md) | "No magic skill checks" | accepted | designer | 2026-10-26 |
+| [D-0262](D-0262-having-the-check-skill-adds-8-coins-checks-need-6-half-the-q.md) | "Having the check skill adds 8 coins; checks need 6 + half the quest level" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

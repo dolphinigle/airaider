@@ -210,7 +210,8 @@ export const P = {
     deedEvery: 2,             // a deed quest at least every 2 weeks while the deed is unmet (D-0134)
     deedStarFrom: 7,          // deeds VII–X want a starred boss quest (base.md); working: ≥ 2★
     questStarBudget: 1.1,     // a quest star scales its packs' threat budget ×1.1 (quests.md); working: 1★ = the base budget
-    checkBase: 9,             // heads needed T = ceil((9 + L) / 2) + (★ − 1) (D-0163)
+    checkBase: 6,             // heads needed T = 6 + ceil(L / 2) + (★ − 1) (D-0163 → D-0262)
+    checkTrained: 8,          // having the check's skill: +8 coins on top of its level (D-0262)
     checkHurt: 0.2,           // a fail: the picked merc loses 20% of max HP (D-0203 → D-0205)
     checkStress: 15,          // ... or +15 stress
     passOdds: { gold: 1, buff: 1, debuff: 1, reveal: 1 } as Record<string, number>, // working: equal odds (reveal only with a later ???)

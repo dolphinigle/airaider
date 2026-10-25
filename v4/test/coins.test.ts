@@ -59,11 +59,11 @@ describe('coinBreakdown (D-0218)', () => {
     const m = merc('m', { stats: stats({ CHA: 13, STR: 8 }) });
     expect(coinBreakdown(m, ab('Holy'))!.text).toBe('CHA 13 + Holy 0 = 13 coins');
   });
-  it('a check: no kit cap, the check skill level, Concussion −3; the total is checkCoins', () => {
+  it('a check: no kit cap, the check skill level, trained +8 (D-0262), Concussion −3; the total is checkCoins', () => {
     const m = withCareer(merc('m', { stats: stats({ CHA: 12, INT: 9 }), kitLevel: 0, injuries: ['Concussion'] }), { Streetwise: 3 });
     const cb = coinBreakdown(m, 'Streetwise')!;
     expect(cb.kitCap).toBeNull();
-    expect(cb.text).toBe('avg(CHA 12, INT 9) = 11 + Streetwise 3 − injury 3 = 11 coins');
+    expect(cb.text).toBe('avg(CHA 12, INT 9) = 11 + Streetwise 3 + trained 8 − injury 3 = 19 coins');
     expect(cb.total).toBe(checkCoins(m, 'Streetwise'));
   });
   it('a foe has no breakdown', () => {

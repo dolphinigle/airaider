@@ -54,7 +54,7 @@ export function coinBreakdown(u: Unit, x: Pick<Ability, 'skill'> | string): Coin
   } else {
     const cp = checkParts(u, skill);
     attrs = cp.attrs; attrPart = cp.attr; level = cp.level; cap = null; raw = cp.n; total = cp.n;
-    extras = [...(cp.kit ? [{ what: 'kit', n: cp.kit }] : []), ...(cp.other ? [{ what: cp.other < 0 ? 'injury' : 'bonus', n: cp.other }] : [])];
+    extras = [...(cp.trained ? [{ what: 'trained', n: cp.trained }] : []), ...(cp.kit ? [{ what: 'kit', n: cp.kit }] : []), ...(cp.other ? [{ what: cp.other < 0 ? 'injury' : 'bonus', n: cp.other }] : [])];
   }
   const vals = attrs.map(a => ({ attr: a, value: stat(u, a) }));
   const head = vals.length > 1 ? `avg(${vals.map(v => `${v.attr} ${v.value}`).join(', ')}) = ${attrPart}` : `${vals[0]?.attr ?? 'STR'} ${attrPart}`;

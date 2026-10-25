@@ -245,10 +245,10 @@ describe('the quest runner (quests.md The quest line)', () => {
     expect(k.last!.tickets.every(t => t.generic)).toBe(true); // found tickets are lost; the free first-quest ticket still comes (D-0176)
     expect(k.roster.filter(u => u.dead)).toHaveLength(3);
   });
-  it('check math: T = ceil((9 + L) / 2) + (★ − 1); pass chance is the binomial tail', () => {
-    expect(checkNeed(1, 1)).toBe(5);
-    expect(checkNeed(4, 3)).toBe(9);
-    expect(checkNeed(10, 5)).toBe(14);
+  it('check math: T = 6 + ceil(L / 2) + (★ − 1) (D-0262); pass chance is the binomial tail', () => {
+    expect(checkNeed(1, 1)).toBe(7);
+    expect(checkNeed(4, 3)).toBe(10);
+    expect(checkNeed(10, 5)).toBe(15);
     const brute = (n: number, p: number, t: number): number => {
       let s = 0; for (let mask = 0; mask < 1 << n; mask++) { let h = 0, pr = 1; for (let i = 0; i < n; i++) { const b = (mask >> i) & 1; h += b; pr *= b ? p : 1 - p; } if (h >= t) s += pr; }
       return s;

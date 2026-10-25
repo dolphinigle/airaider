@@ -202,20 +202,21 @@ export function rebuild(u: Unit): void {
 
 // ------------------------------------------------------------ checks (D-0069, D-0126, D-0163)
 
-/** attribute (avg of two, rounded half up) + skill level if the merc has it, Concussion −3; checks have no kit cap */
+/** attribute (avg of two, rounded half up) + skill level and +8 if the merc has it (D-0262), Concussion −3; checks have no kit cap */
 export function checkCoins(u: Unit, skill: string): number {
   return checkParts(u, skill).n;
 }
-/** the parts of checkCoins, for the coin breakdown (D-0218): attrs, their rounded average, skill level, kit +2, other hooks */
-export function checkParts(u: Unit, skill: string): { n: number; attrs: Stat[]; attr: number; level: number; kit: number; other: number } {
+/** the parts of checkCoins, for the coin breakdown (D-0218): attrs, their rounded average, skill level, the trained bonus (D-0262), kit +2, other hooks */
+export function checkParts(u: Unit, skill: string): { n: number; attrs: Stat[]; attr: number; level: number; trained: number; kit: number; other: number } {
   const attrs: Stat[] = SKILLS[skill]?.attrs ?? CHECK_SKILLS[skill] ?? ['STR'];
   const attr = Math.floor(attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length + 0.5);
   const level = skillLevel(u, skill), kit = H(u).skillCoins?.[skill] ?? 0, other = H(u).checkCoins ?? 0;
-  return { n: Math.max(0, attr + level + other + kit), attrs: [...attrs], attr, level, kit, other };
+  const trained = ownSkills(u).includes(skill) ? C.checkTrained : 0;
+  return { n: Math.max(0, attr + level + trained + other + kit), attrs: [...attrs], attr, level, trained, kit, other };
 }
 export const checkHeads = (u: Unit): number => Math.max(P.headsClamp[0], Math.min(P.headsClamp[1], P.headsBase + P.lukPerPoint * (stat(u, 'LUK') - 10) + (H(u).heads ?? 0)));
-/** heads needed: T = ceil((9 + L) / 2) + (★ − 1) (D-0163) */
-export const checkNeed = (level: number, star: number): number => Math.ceil((C.checkBase + level) / 2) + (star - 1);
+/** heads needed: T = 6 + ceil(L / 2) + (★ − 1) (D-0163 → D-0262) */
+export const checkNeed = (level: number, star: number): number => C.checkBase + Math.ceil(level / 2) + (star - 1);
 /** P(at least t heads in n coins at p) */
 export function passChance(n: number, p: number, t: number): number {
   if (t <= 0) return 1;
