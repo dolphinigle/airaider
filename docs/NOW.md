@@ -42,7 +42,7 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 12. Holy and Alchemy now have no card that gives a plus token (three cards took the base token to stay low rarity). Keep, or make them 3★ with the plus?
 13. Carousing: lore says every drink is one use per quest with a hangover after; some drinks are still once a fight. Move them all to per quest (with stronger hangovers to pay for it)?
 15. **Grand Plan, Round A** ([grand-plan.md](grand-plan.md)): the v4 verdict and how fights are controlled; the pitch, team and budget; the main chase and run structure; the real-time budget. These unblock everything after.
-16. **Long quests are longer now** (D-0245) with no HP back between fights: camping, provisions, a rest node, or smaller fights? (E-0020 measures the damage.)
+16. **Long quests are longer now** (D-0245) with no HP back between fights, and E-0020 shows it: Medium from Lv 5 and every Long win near 0% for the auto-player (Short Lv 1–3 still 88%). Camping, provisions, a rest node, or smaller fights? Claude recommends a camp node in Medium and Long (heal and stress relief, Darkest Dungeon style).
 17. **Short-only until Prestige II or III?** (you asked "II or III?"; built at II, D-0236).
 18. **A check skill's star does nothing now** (D-0244 took away skill XP): give it an effect, or drop check-skill stars?
 14. **Rename the game** (designer, 2026-10-25): now that the structure is settled (squad, quests, base, coins, cards), "airaider" is a working name; pick the real one.
