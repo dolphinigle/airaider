@@ -29,15 +29,15 @@ export const REST_LINE = '⛺ A quiet spot to catch your breath. The squad patch
 
 export interface Place { name: string; emoji: string; skills: string[] }
 export const PLACES: Place[] = [
-  { name: 'Chapel', emoji: '⛪', skills: ['Athletics', 'Lore', 'Holy', 'Perception', 'Thievery'] },
-  { name: 'Crypt', emoji: '⚰', skills: ['Lore', 'Holy', 'Dark', 'Perception', 'Thievery', 'Stealth'] },
-  { name: 'Mine', emoji: '⛏', skills: ['Engineering', 'Athletics', 'Smithing', 'Survival', 'Fire'] },
+  { name: 'Chapel', emoji: '⛪', skills: ['Athletics', 'Lore', 'Perception', 'Thievery'] },
+  { name: 'Crypt', emoji: '⚰', skills: ['Lore', 'Perception', 'Thievery', 'Stealth'] },
+  { name: 'Mine', emoji: '⛏', skills: ['Engineering', 'Athletics', 'Smithing', 'Survival'] },
   { name: 'Forest Road', emoji: '🌲', skills: ['Survival', 'Perception', 'Animal Companion', 'Stealth', 'Athletics'] },
-  { name: 'Bridge', emoji: '🌉', skills: ['Engineering', 'Athletics', 'Intimidation', 'Frost'] },
+  { name: 'Bridge', emoji: '🌉', skills: ['Engineering', 'Athletics', 'Intimidation'] },
   { name: 'Marsh', emoji: '🐸', skills: ['Survival', 'Alchemy', 'Doctor', 'Athletics', 'Cooking'] },
   { name: 'Manor', emoji: '🏚', skills: ['Thievery', 'Persuasion', 'Lore', 'Stealth', 'Performance'] },
   { name: 'Harbor', emoji: '⚓', skills: ['Streetwise', 'Athletics', 'Persuasion', 'Carousing', 'Intimidation'] },
-  { name: 'Caves', emoji: '🕳', skills: ['Survival', 'Perception', 'Athletics', 'Fire', 'Lightning'] },
+  { name: 'Caves', emoji: '🕳', skills: ['Survival', 'Perception', 'Athletics'] },
   { name: 'Watchtower', emoji: '🗼', skills: ['Athletics', 'Warfare', 'Engineering', 'Perception', 'Leadership'] },
   { name: 'Farmstead', emoji: '🌾', skills: ['Cooking', 'Animal Companion', 'Persuasion', 'Survival', 'Doctor'] },
   { name: 'Old Fort', emoji: '🏯', skills: ['Warfare', 'Engineering', 'Smithing', 'Leadership', 'Intimidation'] },

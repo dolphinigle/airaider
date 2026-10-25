@@ -8,7 +8,7 @@ import type { RngState } from '../rng';
 import type { Campaign, CheckFail, CheckPass, NodeKind, Quest, QuestLength, QuestNode, Ticket, TokenKind, Unit } from '../types';
 import { FAMILY_NAMES } from '../data/foes';
 import { RACE_WEIGHT, type Race } from '../data/mercgen';
-import { SKILLS } from '../data/abilities';
+import { CHECK_SKILLS, SKILLS } from '../data/abilities';
 import { traitsOf } from '../data/traits';
 import * as T from '../text';
 import { questRequest } from '../text/ai';
@@ -117,7 +117,7 @@ export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
   const nodes: QuestNode[] = kinds.map((k, i) => {
     const n: QuestNode = { kind: k.kind, hidden: k.hidden, gold: 0, line: '' };
     if (k.kind === 'check') {
-      const skill = R.pick(r, place.skills);
+      const skill = R.pick(r, place.skills.filter(k => CHECK_SKILLS[k] || SKILLS[k]?.checkable)); // D-0261: never a magic skill
       const laterHidden = kinds.slice(i + 1).some(x => x.hidden);
       const pass = pickKey<CheckPass>(r, C.passOdds, laterHidden ? ['gold', 'buff', 'debuff', 'reveal'] : ['gold', 'buff', 'debuff']);
       const fail = pickKey<CheckFail>(r, C.failOdds, ['hurt', 'stress', 'harder']);

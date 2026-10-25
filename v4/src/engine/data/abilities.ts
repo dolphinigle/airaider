@@ -20,7 +20,7 @@ export interface SkillDef {
   kind: SkillKind;                  // weapon: at most one per merc (D-0090); one starting skill is weapon or magic (D-0114)
   type: DamageType | 'bloodline';   // the skill's damage type: Holy is Physical, Dark Chaos, Ancient Blood the merc's bloodline
   blood?: string[];                 // exclusive: races it is offered to (D-0200)
-  checkable?: boolean;              // one of the 13 checkable battle skills (D-0100)
+  checkable?: boolean;              // a battle skill quest checks may use (D-0100 → D-0261: never a magic skill)
 }
 
 const sk = (name: string, attrs: Stat[], kind: SkillKind, type: DamageType | 'bloodline' = 'Physical', o: Partial<SkillDef> = {}): SkillDef => ({ name, attrs, kind, type, ...o });
@@ -33,11 +33,11 @@ export const SKILLS: Record<string, SkillDef> = Object.fromEntries([
   sk('Unarmed', ['STR', 'DEX'], 'weapon'),
   sk('Shooting', ['DEX'], 'weapon'),
   sk('Throwing', ['STR', 'DEX'], 'weapon'),
-  sk('Fire', ['STR', 'INT'], 'magic', 'Fire', { checkable: true }),
-  sk('Frost', ['DEX', 'INT'], 'magic', 'Frost', { checkable: true }),
-  sk('Lightning', ['INT'], 'magic', 'Lightning', { checkable: true }),
-  sk('Holy', ['CHA'], 'magic', 'Physical', { checkable: true }),
-  sk('Dark', ['CHA', 'CON'], 'magic', 'Chaos', { checkable: true }),
+  sk('Fire', ['STR', 'INT'], 'magic', 'Fire'),
+  sk('Frost', ['DEX', 'INT'], 'magic', 'Frost'),
+  sk('Lightning', ['INT'], 'magic', 'Lightning'),
+  sk('Holy', ['CHA'], 'magic', 'Physical'),
+  sk('Dark', ['CHA', 'CON'], 'magic', 'Chaos'),
   sk('Defender', ['CON'], 'flex'),
   sk('Berserk', ['STR'], 'flex'),
   sk('Executioner', ['STR'], 'flex'),

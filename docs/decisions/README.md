@@ -106,7 +106,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0097](D-0097-skill-roster-round-four-executioner-counter-survivor.md) | Skill roster round four: Executioner, Counter, Survivor | superseded → D-0098 | designer | 2026-10-22 |
 | [D-0098](D-0098-skill-roster-round-five-concentration-retaliation-dirty-figh.md) | Skill roster round five: Concentration, Retaliation, Dirty Fighting to STR + DEX | superseded → D-0099 | designer | 2026-10-22 |
 | [D-0099](D-0099-skill-roster-round-six-carousing-roguery-renamed-thievery.md) | Skill roster round six: Carousing, Roguery renamed Thievery | superseded → D-0200 | designer | 2026-10-22 |
-| [D-0100](D-0100-which-battle-skills-can-be-checked.md) | Which battle skills can be checked | accepted | designer | 2026-10-22 |
+| [D-0100](D-0100-which-battle-skills-can-be-checked.md) | Which battle skills can be checked | accepted → D-0261 | designer | 2026-10-22 |
 | [D-0101](D-0101-rank-movement-warfare-moves-allies-five-skills-move-foes.md) | Rank movement: Warfare moves allies, five skills move foes | accepted | designer | 2026-10-23 |
 | [D-0102](D-0102-merc-xp-comes-from-quest-ends-with-a-soft-cap-past-lv-10-mer.md) | Merc XP comes from quest ends with a soft cap past Lv 10; mercs start with 2 battle and 2 check skills, gain a battle skill at Lv 3 and a check skill at Lv 5 | accepted | designer | 2026-10-23 |
 | [D-0103](D-0103-mercs-sent-on-quests-far-below-their-level-gain-stress-and-e.md) | Mercs sent on quests far below their level gain stress and earn no XP | superseded → D-0105 | designer | 2026-10-23 |
@@ -267,4 +267,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0258](D-0258-d-0255-in-the-engine-one-flip-per-number-per-action-hit-base.md) | "D-0255 in the engine: one flip per number per action, hit-based ailments keep the hit's scaling, a crit makes the card's later hits all heads" | accepted | claude | 2026-10-26 |
 | [D-0259](D-0259-merc-ailment-coins-share-x-the-merc-s-coins-or-share-x-the-h.md) | "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins" | accepted | designer | 2026-10-26 |
 | [D-0260](D-0260-medium-quests-from-prestige-iv-marathons-from-vii-squads-of-.md) | "Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II" | accepted | designer | 2026-10-26 |
+| [D-0261](D-0261-no-magic-skill-checks.md) | "No magic skill checks" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
