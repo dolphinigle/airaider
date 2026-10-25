@@ -97,16 +97,16 @@ export function familyTip(f: string): string {
 
 const ABBR: [RegExp, string][] = [
   [/\bPhys\b/g, 'Physical'], [/\bLight\b/g, 'Lightning'], [/\bStr\b/g, 'Strength'], [/\bBless\b/g, 'Blessed'], [/\bCurse\b/g, 'Cursed'],
-  [/\bPhysVuln\b/g, 'Physical Vuln.'], [/\bFireVuln\b/g, 'Fire Vuln.'], [/\bFrostVuln\b/g, 'Frost Vuln.'], [/\bLightVuln\b/g, 'Lightning Vuln.'],
-  [/\bChaosVuln\b/g, 'Chaos Vuln.'], [/\bVuln\b/g, 'Vulnerable'], [/\bFester\b/g, 'Festering'], [/\bEmpower\b/g, 'Empowered'], [/\bLinger\b/g, 'Lingering'],
+  [/\bPhysVuln\b/g, 'Physical Vulnerability'], [/\bFireVuln\b/g, 'Fire Vulnerability'], [/\bFrostVuln\b/g, 'Frost Vulnerability'], [/\bLightVuln\b/g, 'Lightning Vulnerability'],
+  [/\bChaosVuln\b/g, 'Chaos Vulnerability'], [/\bVuln\b/g, 'Vulnerable'], [/\bFester\b/g, 'Festering'], [/\bEmpower\b/g, 'Empowered'], [/\bLinger\b/g, 'Lingering'],
   [/\bChill\b/g, 'Chilled'], [/\bShock\b/g, 'Shocked'], [/\bfwd\b/g, 'forward'], [/\bAnyElem\b/g, 'any element'], [/\bBlood\b(?= )/g, 'bloodline'],
 ];
 /** what a card's target is beyond its ranks, in words: the rank circles (Reach) show the ranks, the sides and "all"; '' when they say it all */
 export function targetNote(t: Ability['target']): string {
   if (t.side === 'self') return '';
   const who = t.side === 'ally' ? 'ally' : 'foe', whos = t.side === 'ally' ? 'allies' : 'foes';
-  const area = ({ pair: `two neighbouring ${whos}`, arc: `one ${who} and its neighbours`, chain: 'chains down the line', bounce: 'bounces to the next' } as Record<string, string>)[t.area ?? ''] ?? '';
-  const pick = ({ lowestHp: `the weakest ${who}`, marked: 'a Marked foe, any rank', lastAttacker: 'the last foe that hit you, any rank' } as Record<string, string>)[t.pick ?? ''] ?? '';
+  const area = ({ pair: `two neighbouring ${whos}`, arc: `one ${who} and its neighbours`, chain: '', bounce: '' } as Record<string, string>)[t.area ?? ''] ?? '';
+  const pick = ({ lowestHp: `the most wounded ${who} (lowest HP %)`, marked: 'a Marked foe, any rank', lastAttacker: 'the last foe that hit you, any rank' } as Record<string, string>)[t.pick ?? ''] ?? '';
   return [area, pick, t.adjacent ? 'an ally next to you' : '', t.other ? 'not yourself' : '', t.withBehind ? 'you and the ally behind you' : ''].filter(Boolean).join(', ');
 }
 
@@ -114,6 +114,11 @@ export function targetNote(t: Ability['target']): string {
 export function plainDescribe(ab: Ability): string {
   let s = describe(ab, (_, t) => targetNote(t));
   s = s.replace(/(\d+)% (Phys|Fire|Frost|Light|Chaos|Blood|AnyElem)\b/g, '$1% power per head, $2');
+  // a stack: "Bleed 25%×3" → "Bleed: 25% of the damage each turn, 3 turns" (D-0225: sized by the damage, whatever the element)
+  s = s.replace(/\b(Bleed|Poison|Burn) (\d+)%×(\d+)/g, '$1: $2% of the damage each turn, $3 turns');
+  s = s.replace(/\bChill (\d+)%×(\d+)/g, "Chilled: the target's next $2 attacks deal $1% of this damage less");
+  s = s.replace(/\bShock (\d+)%/g, 'Shocked: the next hit it takes deals $1% of this damage more');
+  s = s.replace(/\bRegen (\d+)%×(\d+)/g, 'Regen: heals $1% each turn, $2 turns');
   s = s.replace(/ (\d+)t\b/g, (_, n: string) => ` ${n} turn${n === '1' ? '' : 's'}`);
   s = s.replace(/\bcd (\d+)/g, 'cooldown $1');
   for (const [re, w] of ABBR) s = s.replace(re, w);
