@@ -138,7 +138,7 @@ What a merc does in a fight is an **ability**; a **skill** (Survival, Swords…)
 - An ability is a fixed base plus modifiers; the AI gives each the merc's own name in a second call after the recruit call (D-0235). **The AI is shown every mod that fits the ability and picks as many as were rolled** (designer, 2026-10-22; replaces the dealt-3-candidates idea).
 - **Ability damage is written as a % of a standard hit** (designer, 2026-10-22, Darkest Dungeon style; Cleave 60% on each of two foes). Statuses, landing and resistances: [statuses.md](statuses.md) (D-0177 → D-0186 to D-0197, D-0204). A merc's resistances: Defense per damage type, DoT, Debuff, Stun and Move (D-0207).
 - **Every card is sized by the ability budget** ([ability-budget.md](ability-budget.md), D-0221): 100 points plus what its drawbacks pay. Support cards carry no attack; they spend the whole budget on support (D-0121 → D-0173 → D-0221).
-- **Heals and shields** give at most 15% of the target's max HP; area heals give half that (D-0115 → D-0178). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121 → D-0173, D-0072).
+- **Heals and shields** give at most 25% of the target's max HP (working, 15% → 25%, E-0021); area heals give half that (D-0115 → D-0178). Ally heals are ×0.8 with no cooldown; Dark Heal keeps its stress price (D-0121 → D-0173, D-0072).
 - **Passives are traits** (D-0039, D-0145, D-0146 → D-0148, D-0148): see §Traits.
 
 ## Traits (D-0145, D-0146 → D-0148, D-0148, D-0149)

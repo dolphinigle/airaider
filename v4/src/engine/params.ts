@@ -85,7 +85,7 @@ export const P = {
   // --- caps (D-0115 → D-0178, D-0121 → D-0173)
   capHidden: 0.4,             // a foe hit on a merc is capped at 40% of the merc's max HP (hidden move)
   capShown: 0.5,              // 50% for a shown (telegraphed) move
-  healCap: 0.15,              // a merc heal or shield gives at most 15% of the target's max HP
+  healCap: 0.25,              // a merc heal or shield gives at most 25% of the target's max HP (D-0115 working 15% → 25%: tuned when a between-fight heal existed; no slog at 25%, E-0021)
   areaHealCapMult: 0.5,       // area heals and shields: half the cap
   allyHealMult: 0.8,          // merc ally heals ×0.8, no cooldown (D-0121 → D-0173); Dark Heal keeps its stress price (D-0072)
   supportRider: 0.7,          // unused since D-0221 (support cards carry no attack); was: a support card also makes the merc's own best 0-cd weapon/magic attack at 0.7 power (D-0121 → D-0173)

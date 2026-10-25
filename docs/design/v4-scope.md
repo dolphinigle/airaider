@@ -134,3 +134,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0249: Short 2–3 fights, Medium 3–5, the Long becomes the Marathon (5–8) with a healing point midway that heals the squad to full (working).
 - 2026-10-25, D-0250: the real game's sprite sets need more poses (a buffing pose first); not in v4 for now.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
+- 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

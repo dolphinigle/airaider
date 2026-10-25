@@ -300,15 +300,15 @@ describe('support rider and heal caps (D-0121 → D-0173, D-0115 → D-0178)', (
     expect(r.from).toEqual([1, 2, 3]); // the support keeps its own ranks; the attack joins from its own
     expect(r.rider).toEqual({ target: { side: 'self' }, effects: brace.effects, atkFrom: [1, 2], skill: 'Defender', atkName: atk.name });
   });
-  it('merc heals cap at 15% of max HP (area half); the ally ×0.8 is baked into the cards by the data port', () => {
+  it('merc heals cap at 25% of max HP (area half, E-0021); the ally ×0.8 is baked into the cards by the data port', () => {
     const heal: Ability = { id: 'Doc|Mend', name: 'Mend', skill: 'Doc', from: [1, 2, 3, 4], target: { side: 'ally' }, effects: [{ k: 'heal', maxHpShare: 0.5 }] };
     const healAll: Ability = { ...heal, id: 'Doc|All', target: { side: 'ally', area: 'all' } };
     const m = merc('m', { abilities: [heal, healAll] }), t = merc('t', { hp: 10 }), t2 = merc('t2', { hp: 10 });
     const { c } = setup([m, t, t2], [foe('f')]);
     useAbility(c, m, heal, one('t'));
-    expect(t.hp).toBe(15); // 15, cap 4.5 → 5
+    expect(t.hp).toBe(18); // 15, cap 7.5 → 8
     useAbility(c, m, healAll, { main: null, ids: ['t2'], shares: [1] });
-    expect(t2.hp).toBe(13); // area cap 2.25 → 3
+    expect(t2.hp).toBe(14); // area cap 3.75 → 4
   });
 });
 

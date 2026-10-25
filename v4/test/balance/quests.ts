@@ -8,11 +8,14 @@ import { fightPick, shouldRetreat } from '../../src/cli/policy';
 import { seedRng, chance } from '../../src/engine/rng';
 import { questLine } from '../../src/engine/campaign/board';
 import { ROLES } from '../../src/engine/data/foes';
+import { healsTarget } from '../../src/engine/data/abilities';
 import type { FightKind, GameState, Unit } from '../../src/engine/types';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1]! : d; };
 const N = Number(arg('n', '60'));
-const NO_RETREAT = process.argv.includes('--noretreat'); // fight every node to the end: wins vs wipes, no between-fight retreat
+const NO_RETREAT = process.argv.includes('--noretreat');
+const HEALER = process.argv.includes('--healer'); // re-roll the squad until a merc has an ally heal equipped (designer: assume each squad has healing)
+const hasHealer = (sq: Unit[]): boolean => sq.some(u => u.abilities.some(a => u.equipped.includes(a.id) && healsTarget(a) && a.target.side === 'ally')); // fight every node to the end: wins vs wipes, no between-fight retreat
 if (process.argv.includes('--olddmg')) for (const d of Object.values(ROLES)) if (d.dmgOld != null) d.dmg = d.dmgOld; // the role damage before D-0246
 /** the quest's fights at its level (D-0245): fight → hallway, room, boss; ??? a hallway half the time; checks left out */
 const fightsOf = (len: string, L: number, r: ReturnType<typeof seedRng>): (FightKind | 'rest')[] =>
@@ -25,6 +28,7 @@ export function runQuest(len: string, size: 3 | 4, L: number, seed: number): { o
   const r = seedRng(seed * 31 + 7);
   const line = fightsOf(len, L, r);
   let s: GameState = newGame({ seed, mode: 'skirmish', level: L, size, kind: line[0] as FightKind });
+  for (let k = 1; HEALER && k < 60 && !hasHealer(s.skirmish!.squad); k++) s = newGame({ seed: seed + 100000 * k, mode: 'skirmish', level: L, size, kind: line[0] as FightKind });
   let deaths = 0, dd = 0;
   const rounds: Record<string, number[]> = {};
   for (let j = 0; j < line.length; j++) {
