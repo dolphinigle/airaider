@@ -19,9 +19,10 @@ export const P = {
   foeCritMult: 1.5,
   // --- rounding (D-0169)
   minHit: 1,                  // every damage number rounds up, so a hit above 0 deals at least 1
-  // --- HP (mercs.md: placeholder, scale left to the balance pass)
-  mercHpBase: 30,             // max HP at CON 10
-  mercHpPerCon: 3,            // ± per CON point from 10
+  // --- HP (D-0213: max HP = (base + perLevel × (level − 1)) × (1 + conPct × (CON − 10)); sizes working for the balance pass)
+  mercHpBase: 30,             // D-0213: max HP at Lv 1, CON 10
+  mercHpPerLevel: 3,          // D-0213: + per level above 1
+  mercHpConPct: 0.1,          // D-0213: ± 10% per CON point from 10
   // --- turn order (D-0041, D-0163, D-0203 → D-0205)
   secondActionGap: 3,         // a two-action foe acts again at speed − this
   mercSpeedCoins: 0,          // working (mercs.md DEX row: speed coins = DEX placeholder, scale left to the balance pass): + coins on every merc's speed flip
@@ -110,7 +111,7 @@ export const P = {
   // --- corpses (D-0171 → D-0174)
   corpseHpShare: 0.25,        // a fallen foe's corpse holds its rank with 25% of its max HP; a DoT kill leaves none
   // --- foes (D-0115 → D-0178, D-0116 → D-0206, D-0121 → D-0173; E-0012 K)
-  foeHitShare: 0.22,          // foe standard hit = 0.22 × merc HP at every level
+  foeHitShare: 0.22,          // D-0213: foe standard hit = 0.22 × the standard merc HP of the foe's level (CON 10)
   foeHpK: 2.6,                // foe standard HP = 2.6 × the merc's expected best hit
   foeHpSlope: 0.015,          // + 1.5% a level on top
   foeHealUnit: 0.25,          // foe heal/shield per 100% = 0.25 × standard foe HP (E-0012 K.heal)

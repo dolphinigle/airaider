@@ -2,6 +2,7 @@
 
 import { P } from '../params';
 import type { Ability, Role, Stats, Unit } from '../types';
+import { mercHpRaw, roundMaxHp, stdMercHp } from '../data/hp';
 
 const RES0 = (): Unit['resist'] => ({ defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 }, ...P.resistStart });
 
@@ -17,7 +18,7 @@ const ab = (id: string, a: Omit<Ability, 'id' | 'name' | 'effects'> & { effects?
 export function sampleMercs(level: number): Unit[] {
   const lv = Math.max(1, level);
   const brann: Unit = {
-    ...base('m1', 'merc', 'Brann', '⚔', P.mercHpBase + 6, lv), style: 'twohanded', stats: stats({ STR: 13, CON: 12, DEX: 9 }),
+    ...base('m1', 'merc', 'Brann', '⚔', roundMaxHp(mercHpRaw(lv, 12)), lv), style: 'twohanded', stats: stats({ STR: 13, CON: 12, DEX: 9 }),
     skills: { 'Two-handed': { level: lv, attrs: ['STR'] }, Defender: { level: lv, attrs: ['CON'] } },
     abilities: [
       ab('Two-handed|Heavy Strike', { skill: 'Two-handed', from: [1, 2], target: { side: 'foe', ranks: [1, 2] }, hit: { power: 1.1, type: 'Physical' } }),
@@ -27,7 +28,7 @@ export function sampleMercs(level: number): Unit[] {
     ],
   };
   const ysolde: Unit = {
-    ...base('m2', 'merc', 'Ysolde', '🏹', P.mercHpBase - 3, lv), style: 'shooting', stats: stats({ DEX: 13, LUK: 11, CON: 9 }),
+    ...base('m2', 'merc', 'Ysolde', '🏹', roundMaxHp(mercHpRaw(lv, 9)), lv), style: 'shooting', stats: stats({ DEX: 13, LUK: 11, CON: 9 }),
     skills: { Shooting: { level: lv, attrs: ['DEX'] }, 'Dirty Fighting': { level: lv, attrs: ['STR', 'DEX'] } },
     abilities: [
       ab('Shooting|Aimed Shot', { skill: 'Shooting', from: [2, 3, 4], target: { side: 'foe', ranks: [2, 3, 4] }, hit: { power: 1.0, type: 'Physical' } }),
@@ -37,7 +38,7 @@ export function sampleMercs(level: number): Unit[] {
     ],
   };
   const mira: Unit = {
-    ...base('m3', 'merc', 'Mira', '🔥', P.mercHpBase, lv), style: 'mage', stats: stats({ INT: 13, STR: 11, LUK: 10 }),
+    ...base('m3', 'merc', 'Mira', '🔥', roundMaxHp(mercHpRaw(lv, 10)), lv), style: 'mage', stats: stats({ INT: 13, STR: 11, LUK: 10 }),
     skills: { 'Fire Magic': { level: lv, attrs: ['STR', 'INT'] }, Doctor: { level: lv, attrs: ['INT'] } },
     abilities: [
       ab('Fire Magic|Firebolt', { skill: 'Fire Magic', from: [2, 3, 4], target: { side: 'foe', ranks: [1, 2, 3] }, hit: { power: 0.9, type: 'Fire' }, effects: [{ k: 'elementStack' }] }),
@@ -52,7 +53,7 @@ export function sampleMercs(level: number): Unit[] {
 
 export function sampleFoes(level: number): Unit[] {
   const lv = Math.max(1, level);
-  const hit = P.foeHitShare * P.mercHpBase, hpStd = 16 * (1 + P.foeHpSlope * (lv - 1));
+  const hit = P.foeHitShare * stdMercHp(lv), hpStd = 16 * (1 + P.foeHpSlope * (lv - 1));
   const foe = (id: string, name: string, emoji: string, role: Role, abilities: Ability[]): Unit => ({
     ...base(id, 'foe', name, emoji, Math.max(1, Math.round(hpStd * P.roleHp[role])), lv), role, family: 'Bandits', star: 1, abilities,
   });

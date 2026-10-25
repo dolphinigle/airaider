@@ -8,6 +8,7 @@ import { ceil, clamp, hasState, hasTok, plusHeld, tokPot, toks, type Ctx } from 
 import { H } from './hooks';
 import { coinsFor, finish, guardMult, headsChance, healReceived, offense, type Buffs } from './damage';
 import { foeHit } from './resolve';
+import { stdMercHp } from '../data/hp';
 import { defense } from './statuses';
 
 const ELEMENTS: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
@@ -263,7 +264,7 @@ export function dummyUnit(side: Unit['side'], maxHp: number, id = '~dummy'): Uni
 }
 /** a Ctx around the unit and a neutral foe when there is no fight (merc sheets, recruits, level-up reveals); never stepped */
 export function standaloneCtx(u: Unit): Ctx {
-  const foe = dummyUnit(u.side === 'merc' ? 'foe' : 'merc', u.side === 'merc' ? P.mercHpBase : P.mercHpBase, '~foe');
+  const foe = dummyUnit(u.side === 'merc' ? 'foe' : 'merc', stdMercHp(u.level ?? 1), '~foe');
   const f: FightState = { round: 1, units: { [u.id]: u, [foe.id]: foe }, lines: { merc: [], foe: [] }, queue: [], acting: null, result: null, nextId: 1 };
   f.lines[u.side] = Array<string>(u.size).fill(u.id);
   f.lines[foe.side] = [foe.id];
@@ -279,7 +280,7 @@ export function plainEstimate(c: Ctx, u: Unit, ab: Ability): PlainEstimate {
   const out: PlainEstimate = { hits: ab.hit?.hits ?? 1, coins, headsPct, critPct: ab.hit ? (u.side === 'merc' ? mercCritChance(u, ab.hit, b) : foeCritChance(u, b, false)) : 0 };
   const outs = ab.hit ? hitOutcomes(c, u, ab, b) : castOutcomes(c, u, ab, b);
   if (ab.hit) {
-    const t = dummyUnit(u.side === 'merc' ? 'foe' : 'merc', P.mercHpBase);
+    const t = dummyUnit(u.side === 'merc' ? 'foe' : 'merc', stdMercHp(u.level ?? 1));
     const { pre: _p, ...e } = damageEstimate(c, u, ab, t, outs, b, { plain: true, type: hitType(u, ab.hit) }); void _p;
     out.dmg = e;
   }

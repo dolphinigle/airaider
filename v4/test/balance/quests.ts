@@ -1,7 +1,7 @@
 // Quest bench: a fresh skirmish squad (generateSquad, full HP) plays a quest's fight line with no HP back, the decent-player policy in
 // every fight (fightPick) and between fights (shouldRetreat). Checks are left out (their fails add −20% HP, +15 stress or +1★ a third
 // of the time each), so this is a slightly kind measure of the quest's fights. A ??? node is a fight half the time (D-0059).
-//   npx tsx test/balance/quests.ts [--n 60] [--set k=v,...]
+//   npx tsx test/balance/quests.ts [--n 60] [--levels 8,10] [--set k=v,...]
 import './set';
 import { choices, newGame, step } from '../../src/engine/index';
 import { fightPick, shouldRetreat } from '../../src/cli/policy';
@@ -11,7 +11,9 @@ import type { FightKind, GameState, Unit } from '../../src/engine/types';
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1]! : d; };
 const N = Number(arg('n', '60'));
 const LINES: Record<string, (FightKind | '?')[]> = { Short: ['hallway', 'hallway'], Medium: ['hallway', 'hallway', '?', 'room'], Long: ['hallway', 'hallway', '?', 'hallway', 'room', 'boss'] };
-const PLAN: [string, 3 | 4, number[]][] = [['Short', 3, [1, 3, 5]], ['Medium', 4, [3, 5]], ['Long', 4, [4, 6]]];
+const LV = arg('levels', ''); // --levels 8,10: every length at these levels instead of the default plan
+const PLAN: [string, 3 | 4, number[]][] = LV ? (['Short', 'Medium', 'Long'] as const).map(l => [l, l === 'Short' ? 3 : 4, LV.split(',').map(Number)] as [string, 3 | 4, number[]])
+  : [['Short', 3, [1, 3, 5]], ['Medium', 4, [3, 5]], ['Long', 4, [4, 6]]];
 
 export function runQuest(len: string, size: 3 | 4, L: number, seed: number): { outcome: string; deaths: number; dd: number; rounds: Record<string, number[]> } {
   const r = seedRng(seed * 31 + 7);
@@ -48,7 +50,7 @@ if (process.argv[1]?.endsWith('quests.ts')) {
     for (let i = 0; i < N; i++) {
       const q = runQuest(len, size, L, 5000 + 100 * L + i);
       out.push(q.outcome); d += q.deaths; dd += q.dd;
-      for (const [k, v] of Object.entries(q.rounds)) (rnd[k] ??= []).push(...v);
+      for (const [k, v] of Object.entries(q.rounds)) { (rnd[k] ??= []).push(...v); (rnd[`${k} L${L}`] ??= []).push(...v); }
     }
     (tot[len] ??= []).push(...out);
     const pc = (o: string): string => `${Math.round((100 * out.filter(x => x === o).length) / N)}%`;
@@ -56,6 +58,7 @@ if (process.argv[1]?.endsWith('quests.ts')) {
   }
   for (const [len, out] of Object.entries(tot)) console.log(`${len}: win ${Math.round((100 * out.filter(x => x === 'win').length) / out.length)}%`);
   const mean = (a: number[]): string => (a.reduce((x, y) => x + y, 0) / a.length).toFixed(1);
-  console.log(`rounds per fight: ${Object.entries(rnd).map(([k, v]) => `${k} ${mean(v)}`).join(', ')}`);
+  console.log(`rounds per fight: ${Object.entries(rnd).filter(([k]) => !k.includes(' ')).map(([k, v]) => `${k} ${mean(v)}`).join(', ')}`);
+  console.log(`by squad level: ${Object.entries(rnd).filter(([k]) => k.includes(' ')).sort().map(([k, v]) => `${k} ${mean(v)} (n ${v.length})`).join(', ')}`);
   console.log(`(${((Date.now() - t0) / 1000).toFixed(0)} s)`);
 }

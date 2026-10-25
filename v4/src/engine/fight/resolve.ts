@@ -9,6 +9,7 @@ import {
   onLine, order, other, plusHeld, rankOf, setOrder, tokPot, uniqueName, type Ctx,
 } from './core';
 import { H } from './hooks';
+import { stdMercHp } from '../data/hp';
 import {
   NO_BUFFS, addShield, addStress, applyDamage, checkEnd, coinsFor, cond, die, finish, flip, flipText, guardMult, headsChance, healUnit, offense,
   type Buffs, type Flip,
@@ -43,7 +44,8 @@ interface Act {
 
 export interface UseOpts { shown?: boolean; free?: boolean; ally?: TargetSet | null; element?: DamageType; dir?: 1 | -1 }
 
-export const foeHit = (u: Unit, hit?: HitSpec): number => hit?.dmg ?? (hit?.power ?? 1) * P.foeHitShare * P.mercHpBase;
+/** a foe card's flat damage, else its power × the standard foe hit of its level (D-0213) */
+export const foeHit = (u: Unit, hit?: HitSpec): number => hit?.dmg ?? (hit?.power ?? 1) * P.foeHitShare * stdMercHp(u.level ?? 1);
 const mainHitOf = (u: Unit): HitSpec | undefined => u.abilities.find(a => a.hit)?.hit;
 const DMG_TYPES: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
 

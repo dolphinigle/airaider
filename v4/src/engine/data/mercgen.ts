@@ -8,6 +8,7 @@ import { P } from '../params';
 import { chance, float, pick, shuffle, weighted, type RngState } from '../rng';
 import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
 import { applyMods, rollModCount, rollMods } from './abilityMods';
+import { mercHpRaw, roundMaxHp } from './hp';
 import { BODY_LEAN, TRAITS, starWeights, traitsOf, type TraitDef } from './traits';
 
 export const STATS: Stat[] = ['STR', 'DEX', 'INT', 'CHA', 'CON', 'LUK'];
@@ -239,7 +240,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const skills: Unit['skills'] = {};
   for (const k of battle) skills[k.name] = { level: skillLevelAt(level, k.from), attrs: SKILLS[k.name]!.attrs };
   const { abilities, equipped, style } = mercKit(battle, bloodline, skills, stats, level);
-  const maxHp = baseMaxHp(stats, traits.map(t => t.name));
+  const maxHp = baseMaxHp(stats, traits.map(t => t.name), level);
   const debuff = Math.min(P.debuffResistCap, P.resistStart.debuff + traits.reduce((s, t) => s + (t.build?.debuff ?? 0), 0));
   const names = NAMES[people ?? race] ?? NAMES.western!;
   const unit: Unit = {
@@ -256,10 +257,13 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   return { unit, info };
 }
 
-/** max HP from CON and the build traits (Tough / Frail), before injuries (mercs.md placeholder: 30 at CON 10, ±3 a point) */
-export function baseMaxHp(stats: Stats, traits: string[]): number {
+/**
+ * max HP from level, CON and the build traits (Tough / Frail), times `inc` (kit and injuries, e.g. Sturdy, Cracked Ribs): D-0213
+ * (30 + 3 × (level − 1)) × (1 + 10% per CON point from 10) × (1 + traits) × (1 + inc), rounded up, min 1
+ */
+export function baseMaxHp(stats: Stats, traits: string[], level: number, inc = 0): number {
   const maxHpInc = traits.reduce((s, t) => s + (TRAITS[t]?.build?.maxHpInc ?? 0), 0);
-  return Math.max(1, Math.ceil((P.mercHpBase + P.mercHpPerCon * (stats.CON - 10)) * (1 + maxHpInc)));
+  return roundMaxHp(mercHpRaw(level, stats.CON) * (1 + maxHpInc) * (1 + inc));
 }
 
 /** the abilities a merc's skill levels unlock (D-0175), support riders (D-0121 → D-0173), the auto equip and the sprite style. No rng. */

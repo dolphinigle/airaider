@@ -14,10 +14,12 @@ const SEEDS = Number(arg('seeds', '10')), WEEKS_ARG = Number(arg('weeks', '20'))
 
 type Kind = 'hallway' | 'room' | 'boss';
 const KIND: Record<string, Kind> = { fight: 'hallway', room: 'room', boss: 'boss' };
+/** merc level band of a fight: the squad's mean level at round 1 */
+export const bandOf = (L: number): string => (L < 3.5 ? 'Lv 1-3' : L < 6.5 ? 'Lv 4-6' : 'Lv 7-10');
 
 export interface Tally {
   quests: { len: string; tier: number; outcome: string; where: string; week: number }[];
-  fights: { kind: Kind; rounds: number; result: string; foeFirstR1: boolean }[];
+  fights: { kind: Kind; rounds: number; result: string; foeFirstR1: boolean; band: string }[];
   rounds: { all: number; foeFirst: number };
   weeks: { week: number; gold: number; roster: number; stress: number[]; locked: number; skipped: boolean; lowQuest: boolean }[];
   deaths: number; dd: number; ddDeaths: number;
@@ -37,7 +39,7 @@ function play(seed: number, WEEKS = WEEKS_ARG): Tally {
       lowQuest: top.length === 3 && k.board.some(q => top.every(L => L - q.level >= 3)) });
   };
   snap();
-  let fight: { kind: Kind; round: number; foeFirstR1: boolean } | null = null;
+  let fight: { kind: Kind; round: number; foeFirstR1: boolean; band: string } | null = null;
   let ddUnits = new Set<string>();
   let guard = 0;
   while (s.campaign!.week <= WEEKS) {
@@ -62,7 +64,10 @@ function play(seed: number, WEEKS = WEEKS_ARG): Tally {
       if (e.t === 'round') inFight = true;
       if (e.t === 'fightEnd') inFight = false;
       if (e.t === 'round') {
-        if (e.round === 1) fight = { kind: KIND[k0.run?.quest.nodes[k0.run.at]?.kind ?? 'fight'] ?? 'hallway', round: 1, foeFirstR1: false };
+        if (e.round === 1) {
+          const ms = Object.values(units()).filter(u => u.side === 'merc' && !u.dead), lvl = ms.reduce((a, u) => a + u.level, 0) / Math.max(1, ms.length);
+          fight = { kind: KIND[k0.run?.quest.nodes[k0.run.at]?.kind ?? 'fight'] ?? 'hallway', round: 1, foeFirstR1: false, band: bandOf(lvl) };
+        }
         if (fight) fight.round = e.round;
       } else if (e.t === 'turnOrder') {
         const first = e.order[0];
@@ -74,7 +79,7 @@ function play(seed: number, WEEKS = WEEKS_ARG): Tally {
           console.log(`--- s${seed} w${k0.week} ${e.result} round ${fight.round}`);
           for (const [id, u] of Object.entries(units())) if (!u.dead || u.side === 'merc') console.log(`   ${u.side} ${u.name} ${u.hp}/${u.maxHp}${u.deathsDoor ? ' DD' : ''}${u.corpse ? ' corpse' : ''}${u.dead ? ' dead' : ''} inj ${u.injuries.length} stacks ${u.stacks.map(x => x.kind).join('+')} ${id}`);
         }
-        if (fight) T.fights.push({ kind: fight.kind, rounds: fight.round, result: e.result, foeFirstR1: fight.foeFirstR1 });
+        if (fight) T.fights.push({ kind: fight.kind, rounds: fight.round, result: e.result, foeFirstR1: fight.foeFirstR1, band: fight.band });
         fight = null;
       } else if (e.t === 'deathsDoor' && isMerc(e.unit)) { T.dd++; ddUnits.add(e.unit); ddAt = e.unit; }
       else if (e.t === 'death' && isMerc(e.unit)) { T.deaths++; if (ddUnits.has(e.unit)) T.ddDeaths++; }
@@ -182,6 +187,15 @@ export function summarize(all: Tally[], weeks: number): Record<string, unknown> 
     say(`| ${kind} | ${f.length} | ${f1(mean(r))} | ${pct(r, 0.1)} | ${pct(r, 0.9)} | ${pc(f.filter(x => x.result === 'win').length, f.length)} | ${pc(f.filter(x => x.foeFirstR1).length, f.length)} |`);
   }
   out.fights = fk;
+  say('\n| kind × squad level band | n | rounds mean | win |'); say('|---|---|---|---|');
+  const fb: Record<string, unknown> = {};
+  for (const kind of ['hallway', 'room', 'boss'] as Kind[]) for (const band of ['Lv 1-3', 'Lv 4-6', 'Lv 7-10']) {
+    const f = F.filter(x => x.kind === kind && x.band === band); if (!f.length) continue;
+    const r = f.map(x => x.rounds), w = f.filter(x => x.result === 'win').length;
+    fb[`${kind} ${band}`] = { n: f.length, rounds: mean(r), win: w / f.length };
+    say(`| ${kind} ${band} | ${f.length} | ${f1(mean(r))} | ${pc(w, f.length)} |`);
+  }
+  out.fightsByBand = fb;
   const ra = all.reduce((a, t) => a + t.rounds.all, 0), rf = all.reduce((a, t) => a + t.rounds.foeFirst, 0);
   out.foeFirstAll = rf / ra;
   say(`Foe acts first, all rounds: ${pc(rf, ra)}; round 1: ${pc(F.filter(x => x.foeFirstR1).length, F.length)}.`);

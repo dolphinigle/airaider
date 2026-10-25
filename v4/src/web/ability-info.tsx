@@ -19,8 +19,10 @@ export function AbilityInfoProvider({ children }: { children: ReactNode }) {
   );
 }
 
-/** "0–10 · avg 5" (one number when it can't vary) */
-export const estStr = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`} · avg ${Math.round(e.avg * 10) / 10}`;
+/** "0–10" (one number when it can't vary): buttons, tooltips, sheets; no average there (D-0214) */
+export const estStr = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`}`;
+/** "0–10 · avg 5": the details panel only (D-0212 → D-0214) */
+const estFull = (e: Estimate): string => `${estStr(e)} · avg ${Math.round(e.avg * 10) / 10}`;
 
 let press: ReturnType<typeof setTimeout> | null = null; // one long-press at a time
 const unpress = (): void => { if (press) clearTimeout(press); press = null; };
@@ -45,7 +47,7 @@ export function InfoDot({ req, className = '' }: { req: InfoReq; className?: str
   );
 }
 
-/** a small plain estimate line for sheets and buttons: "⚔ 0–10 · avg 5" */
+/** a small plain estimate line for sheets and buttons: "dmg 0–10" */
 export function EstTag({ u, ab, state, className = '' }: { u: Unit; ab: Ability; state?: GameState | null; className?: string }) {
   const e = abilityDetails(u, ab, { state }).estimate;
   const bits = [e.dmg ? `dmg ${estStr(e.dmg)}` : '', e.heal ? `heal ${estStr(e.heal)}` : '', e.shield ? `shield ${estStr(e.shield)}` : ''].filter(Boolean); // the fight buttons' words
@@ -92,10 +94,10 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
         <div className="abi-sum">{d.summary}</div>
         {(e.dmg || e.heal || e.shield) && (
           <div className="abi-est">
-            {e.dmg && <div className="abi-e dmg"><b>{estStr(e.dmg)}</b><small>damage{d.hits > 1 ? ` (all ${d.hits} hits)` : ''}{e.vsDmg ? ', plain' : ''}</small></div>}
-            {e.vsDmg && <div className="abi-e dmg vs"><b>{estStr(e.vsDmg)}</b><small>vs {e.vs}</small></div>}
-            {e.heal && <div className="abi-e heal"><b>{estStr(e.heal)}</b><small>heal</small></div>}
-            {e.shield && <div className="abi-e shield"><b>{estStr(e.shield)}</b><small>shield</small></div>}
+            {e.dmg && <div className="abi-e dmg"><b>{estFull(e.dmg)}</b><small>damage{d.hits > 1 ? ` (all ${d.hits} hits)` : ''}{e.vsDmg ? ', plain' : ''}</small></div>}
+            {e.vsDmg && <div className="abi-e dmg vs"><b>{estFull(e.vsDmg)}</b><small>vs {e.vs}</small></div>}
+            {e.heal && <div className="abi-e heal"><b>{estFull(e.heal)}</b><small>heal</small></div>}
+            {e.shield && <div className="abi-e shield"><b>{estFull(e.shield)}</b><small>shield</small></div>}
             <div className="abi-e-note">lowest–highest roll · the average roll</div>
           </div>
         )}

@@ -10,6 +10,7 @@ import { atRank } from './targeting';
 import { castOutcomes, damageEstimate, dummyUnit, hitOutcomes, hitType, peekBuffs, plainEstimate, standaloneCtx, type PlainEstimate } from './estimate';
 import { foeHit, needsFlip } from './resolve';
 import { SKILLS } from '../data/abilities';
+import { stdMercHp } from '../data/hp';
 
 export interface DetailLine { text: string; status?: StatusKey; pct?: number }
 export interface AbilityDetails {
@@ -45,8 +46,10 @@ const rankText = (rs: number[]): string => {
 };
 const ranksWord = (rs: number[]): string => `rank${rs.length > 1 ? 's' : ''} ${rankText(rs)}`;
 const num = (x: number): string => String(Math.round(x * 10) / 10);
-/** an estimate as the UIs print it: "0–10 · avg 5" */
-export const estText = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`} · avg ${num(e.avg)}`;
+/** an estimate with its average, for the details panel only (D-0212 → D-0214): "0–10 · avg 5" */
+export const estText = (e: Estimate): string => `${rangeText(e)} · avg ${num(e.avg)}`;
+/** an estimate as descriptions, buttons and choices print it (D-0214: no average there): "0–10" */
+export const rangeText = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`}`;
 
 export const STATUS_WORD: Record<StatusKey, string> = {
   strength: 'Strength', weak: 'Weak', blessed: 'Blessed', cursed: 'Cursed', keen: 'Keen', block: 'Block', vulnerable: 'Vulnerable', dodge: 'Dodge',
@@ -260,7 +263,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const outs = ab.hit ? hitOutcomes(c, u, ab, b, target) : castOutcomes(c, u, ab, b);
   const heads = outs.reduce((s, o) => s + o.p * o.heads, 0);
   const dmgT = ab.hit && target ? damageEstimate(c, u, ab, target, outs, b) : undefined;
-  const plainPre = ab.hit ? damageEstimate(c, u, ab, dummyUnit(u.side === 'merc' ? 'foe' : 'merc', P.mercHpBase), outs, b, { plain: true }).pre : 0;
+  const plainPre = ab.hit ? damageEstimate(c, u, ab, dummyUnit(u.side === 'merc' ? 'foe' : 'merc', stdMercHp(u.level ?? 1)), outs, b, { plain: true }).pre : 0;
   const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {

@@ -4,7 +4,7 @@ import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
 import { skillLabel } from '../engine/text';
-import { abilityDetails, abilityEstimate, estText, type PlainEstimate } from '../engine/index';
+import { abilityDetails, abilityEstimate, estText, rangeText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -185,16 +185,17 @@ function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): strin
   });
 }
 
-/** the plain estimate in one bit (D-0212): "dmg 0–10 · avg 5 · heal 2–6 · avg 4" */
-export function estLine(e: PlainEstimate): string {
-  return [e.dmg ? `dmg ${estText(e.dmg)}` : '', e.heal ? `heal ${estText(e.heal)}` : '', e.shield ? `shield ${estText(e.shield)}` : ''].filter(Boolean).join(' · ');
+/** the plain estimate in one bit: "dmg 0–10 · heal 2–6"; the average only in the details (D-0212 → D-0214) */
+export function estLine(e: PlainEstimate, withAvg = false): string {
+  const t = withAvg ? estText : rangeText;
+  return [e.dmg ? `dmg ${t(e.dmg)}` : '', e.heal ? `heal ${t(e.heal)}` : '', e.shield ? `shield ${t(e.shield)}` : ''].filter(Boolean).join(' · ');
 }
 
 /** an ability's full details as text lines (the GUI's details panel, D-0212) */
 export function detailLines(u: Unit, ab: Ability, state?: GameState | null, target?: string, indent = '    '): string[] {
   const d = abilityDetails(u, ab, { state, target });
   const out = [`${ab.name} (${skillLabel(ab)})${d.mods.length ? ' {' + d.mods.join(', ') + '}' : ''}`, d.summary];
-  const est = [estLine(d.estimate), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
+  const est = [estLine(d.estimate, true), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
   if (est) out.push(`Estimate: ${est}${d.hits > 1 ? ` (all ${d.hits} hits)` : ''}`);
   out.push(`Ranks: ${d.fromText} → ${d.targets}`);
   if (d.power) out.push(`Power: ${d.power}${d.type ? ', ' + d.type : ''}`);
@@ -216,11 +217,11 @@ export function choiceLine(state: GameState, c: Choice, n: number): string {
   if (p?.coins != null && (p.est || p.healEst || p.shieldEst)) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}`);
   if (p?.estBy && Object.keys(p.estBy).length > 1) { // D-0212: range and average, all hits summed
     const rs = Object.entries(p.estBy);
-    const same = rs.every(([, r]) => estText(r) === estText(rs[0]![1]));
-    bits.push(same ? `dmg ${estText(rs[0]![1])} each` : 'dmg ' + rs.map(([id, r]) => `${name(id)} ${estText(r)}`).join(', '));
-  } else if (p?.est) bits.push(`dmg ${estText(p.est)}`);
-  if (p?.healEst) bits.push(`heal ${estText(p.healEst)}`);
-  if (p?.shieldEst) bits.push(`shield ${estText(p.shieldEst)}`);
+    const same = rs.every(([, r]) => rangeText(r) === rangeText(rs[0]![1]));
+    bits.push(same ? `dmg ${rangeText(rs[0]![1])} each` : 'dmg ' + rs.map(([id, r]) => `${name(id)} ${rangeText(r)}`).join(', '));
+  } else if (p?.est) bits.push(`dmg ${rangeText(p.est)}`);
+  if (p?.healEst) bits.push(`heal ${rangeText(p.healEst)}`);
+  if (p?.shieldEst) bits.push(`shield ${rangeText(p.shieldEst)}`);
   if (p?.land?.length) {
     const by = new Map<string, string[]>();
     for (const l of p.land) { const k = l.what; by.set(k, [...(by.get(k) ?? []), `${name(l.unit)} ${pct(l.pct)}`]); }

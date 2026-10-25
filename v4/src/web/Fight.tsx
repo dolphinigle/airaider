@@ -561,9 +561,9 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState
   const est = abilityEstimate(u, ab, p.game); // D-0212: the plain estimate, right on the button
   const req = { u, ab, state: p.game };
   const gest = useInfoGestures(req);
-  const estLine = est.dmg ? <div className="ab-est" title="Damage: lowest–highest roll · the average (hover a target for its exact numbers)"><small>dmg</small> {estStr(est.dmg)}</div>
-    : est.heal ? <div className="ab-est heal" title="Heal: lowest–highest roll · the average"><small>heal</small> {estStr(est.heal)}</div>
-    : est.shield ? <div className="ab-est shield" title="Shield: lowest–highest roll · the average"><small>shield</small> {estStr(est.shield)}</div> : null;
+  const estLine = est.dmg ? <div className="ab-est" title="Damage: lowest–highest roll (hover a target for its exact numbers; ⓘ for the average)"><small>dmg</small> {estStr(est.dmg)}</div>
+    : est.heal ? <div className="ab-est heal" title="Heal: lowest–highest roll"><small>heal</small> {estStr(est.heal)}</div>
+    : est.shield ? <div className="ab-est shield" title="Shield: lowest–highest roll"><small>shield</small> {estStr(est.shield)}</div> : null;
   return (
     <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
       <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable} {...gest}>
@@ -653,8 +653,8 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
           <div className="tc-pv-title">{choice.label}</div>
           {p && <CoinsLine p={p} />}
           {p?.estBy && Object.keys(p.estBy).length > 1
-            ? Object.entries(p.estBy).map(([id, r]) => <div key={id} className="pv-dmg sm">{unitName(f, id)}: {r.min === r.max ? r.min : `${r.min}–${r.max}`}<span className="pv-avg">avg {r.avg}</span> <small>dmg</small></div>)
-            : p?.est && <div className="pv-dmg" title="Lowest–highest roll and the average, with this target's Defense, Block, Vulnerable and the rest">{p.est.min === p.est.max ? p.est.min : `${p.est.min}–${p.est.max}`}<span className="pv-avg">avg {p.est.avg}</span> <small>damage</small></div>}
+            ? Object.entries(p.estBy).map(([id, r]) => <div key={id} className="pv-dmg sm">{unitName(f, id)}: {r.min === r.max ? r.min : `${r.min}–${r.max}`} <small>dmg</small></div>)
+            : p?.est && <div className="pv-dmg" title="Lowest–highest roll, with this target's Defense, Block, Vulnerable and the rest">{p.est.min === p.est.max ? p.est.min : `${p.est.min}–${p.est.max}`} <small>damage</small></div>}
           {p?.healEst && <div className="pv-heal">+{estStr(p.healEst)} <small>heal</small></div>}
           {p?.shieldEst && <div className="pv-shield">+{estStr(p.shieldEst)} <small>shield</small></div>}
           {p?.land?.map((l, i) => <div key={i} className="pv-land">{l.what}: <b>{pct(l.pct)}</b> to land on {unitName(f, l.unit)}</div>)}

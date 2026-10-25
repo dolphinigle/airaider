@@ -18,6 +18,7 @@ import { P } from '../params';
 import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import { BASE_ABILITIES, SKILL_ABILITIES, isDamaging, isLimited } from './abilities';
 import type { BossRule, UnitHooks } from './hooks';
+import { stdMercHp } from './hp';
 
 // ============================================================ constants (E-0012 K; candidates for params.ts if tuned)
 
@@ -34,14 +35,14 @@ export const FOE_K = {
 
 // ============================================================ the level math (D-0115 → D-0178)
 
-/** Measured by E-0012 (`node enemies.mjs table`, 300 mercs per level): M = a merc's expected best hit, mercHP = average merc max HP. */
-export const LEVEL_TABLE: { M: number; mercHP: number }[] = [
-  { M: 4.96, mercHP: 29.8 }, { M: 5.29, mercHP: 31.3 }, { M: 6.70, mercHP: 32.9 }, { M: 8.01, mercHP: 34.5 }, { M: 9.09, mercHP: 36.0 }, { M: 10.35, mercHP: 37.6 },
-  { M: 11.32, mercHP: 39.1 }, { M: 12.53, mercHP: 40.6 }, { M: 13.95, mercHP: 42.0 }, { M: 15.00, mercHP: 43.6 }, { M: 15.78, mercHP: 45.0 }, { M: 16.31, mercHP: 46.4 },
+/** Measured by E-0012 (`node enemies.mjs table`, 300 mercs per level): M = a merc's expected best hit (its merc-HP column left with D-0213). */
+export const LEVEL_TABLE: { M: number }[] = [
+  { M: 4.96 }, { M: 5.29 }, { M: 6.70 }, { M: 8.01 }, { M: 9.09 }, { M: 10.35 },
+  { M: 11.32 }, { M: 12.53 }, { M: 13.95 }, { M: 15.00 }, { M: 15.78 }, { M: 16.31 },
 ];
 const lv = (L: number) => LEVEL_TABLE[Math.max(1, Math.min(12, Math.round(L))) - 1]!;
-/** Foe standard hit: a flat 0.22 × merc HP at every level. */
-export const foeHit = (L: number): number => P.foeHitShare * lv(L).mercHP;
+/** Foe standard hit: 0.22 × the standard merc HP of the foe's level (CON 10), so hits-to-down holds as both sides climb (D-0213). */
+export const foeHit = (L: number): number => P.foeHitShare * stdMercHp(Math.max(1, L));
 /** Foe standard HP: 2.6 × the merc's expected best hit, +1.5% a level on top. */
 export const foeHp = (L: number): number => P.foeHpK * lv(L).M * (1 + P.foeHpSlope * (L - 1));
 export const foeSpeedAt = (L: number, base: number): number => base + P.speedPerLv * (L - 1);

@@ -172,9 +172,9 @@ export function rebuild(u: Unit): void {
   u.abilities = kit.abilities; u.equipped = c.manualEquip ? [...kept, ...fill].slice(0, 4) : kit.equipped;
   u.style = kit.style; u.emoji = STYLE_EMOJI[kit.style];
   const h = H(u), stats = { ...u.stats!, CON: u.stats!.CON + (h.statDelta?.CON ?? 0) }; // a kit's +1 CON counts for max HP
-  const was = u.maxHp, max = Math.max(1, Math.round(baseMaxHp(stats, c.info.traits) * (1 + (h.maxHpInc ?? 0)))); // Cracked Ribs stays
+  const was = u.maxHp, max = baseMaxHp(stats, c.info.traits, u.level, h.maxHpInc ?? 0); // D-0213: level and CON; Cracked Ribs stays
   u.maxHp = max;
-  u.hp = Math.max(0, Math.min(max, u.hp + (max - was)));
+  u.hp = Math.max(u.hp > 0 ? 1 : 0, Math.min(max, u.hp + (max - was))); // a gain (level up) adds the difference; a loss never downs
 }
 
 // ------------------------------------------------------------ checks (D-0069, D-0126, D-0163)
