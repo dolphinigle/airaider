@@ -38,6 +38,10 @@ export const VALUE = {
   executePct: 2,           // (d: depends on X) each % of an execute threshold
   condition: 0.5,          // a payoff on a condition (vs Marked, on kill, an "if") counts half
   unpriced: 40,            // a card shape with no rule yet (burst, cash in, spread): flagged
+  // priced by Claude (D-0221: a mechanic gets its price before cards use it); each needs the status already there, so half (condition)
+  burst: { bleed: 75, burn: 75, poison: 75, chilled: 75, shocked: 25, regen: 45 } as Record<string, number>, // one full application, dealt now
+  cashInCopies: 1.5,       // statuses a cash in expects to remove
+  spreadTo: 2,             // a spread copies the stack onto both neighbours
   // a skill's role (designer 2026-10-25: "being weak from the skill (eg attack skills of the holy magic category) also adds a malus"):
   // an attack from a support skill gets a smaller budget; damage skills keep the full one
   roleMalus: { damage: 0, mixed: -10, support: -30 }, // (d) support −30
@@ -159,7 +163,17 @@ export function abilityValue(ab0: Ability): AbilityValue {
         case 'swapPair': v(`${label}swap`, VALUE.move * mult); break;
         case 'cleanse': v(`${label}cleanse ${Array.isArray(e.what) ? 'some' : e.what}`, (Array.isArray(e.what) ? VALUE.cleanse.list : VALUE.cleanse[e.what]) * onArea * mult); break;
         case 'end': if (self || e.to === 'self') b(`${label}ends your ${e.what.join('/')}`, (VALUE.token[e.what[0]!] ?? 30) * D * VALUE.selfBadShare); break;
-        case 'burst': case 'cashIn': case 'spread': flags.push(`${e.k}: unpriced`); v(`${label}${e.k}`, VALUE.unpriced * onArea * mult); break;
+        case 'burst': v(`${label}burst ${e.stack} (if there)`, (VALUE.burst[e.stack] ?? 50) * VALUE.condition * onArea * mult); break;
+        case 'cashIn': {
+          const per = ((e.heal ?? 0) + (e.shield ?? 0)) * 100, clean = e.what === 'bad' ? VALUE.cleanse.all : VALUE.cleanse.one;
+          v(`${label}cash in ${e.what} (if there)`, (per * VALUE.cashInCopies + (BAD_TOKENS.has(e.what as never) || e.what === 'bad' ? clean : 0)) * VALUE.condition * onArea * mult);
+          break;
+        }
+        case 'spread': {
+          const share = e.stack === 'shocked' ? P.shockedShare : P.dotShare, cnt = e.stack === 'shocked' ? 1 : P.dotCount;
+          v(`${label}spread ${e.stack} (if there)`, power * share * cnt * D * VALUE.spreadTo * VALUE.condition * mult);
+          break;
+        }
         case 'if': walk(e.then, mult * VALUE.condition, `${label}if: `); if (e.else) walk(e.else, mult * VALUE.condition, `${label}else: `); break;
         case 'onKill': walk(e.then, mult * VALUE.condition, `${label}on kill: `); if (e.carry) v(`${label}on kill: carry on`, power * VALUE.condition * mult); break;
         case 'executeBelow': v(`${label}execute <${Math.round(e.share * 100)}%`, e.share * 100 * VALUE.executePct * mult); break;

@@ -7,16 +7,14 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 
 | skill | card | now | budget | value | % |
 |---|---|---|---|---|---|
-| Lightning | Spread Shock | r3-4→foe r1-4 · 70% Light · spread Shock | 80 | 110 | 138% |
 | Berserk | Bloody Three-Foe Whirl | r1→foe r1-3 all · 70% Phys · cd 2 20% HP | 155 | 131 | 85% |
 | Warfare | Weaken All Foes | r1-3→foe r1-4 all · Weak · cd 1 | 100 | 84 | 84% |
 | Leadership | Embolden All Allies | r1-4→ally r1-4 all · Str | 100 | 84 | 84% |
 | Leadership | Brace All Allies | r1-4→ally r1-4 all · Block | 100 | 84 | 84% |
-| Fire | Detonate Burn | r3-4→foe r1-2 · 30% Fire · burst Burn | 90 | 70 | 78% |
 | Precision | Certain Crit | r1-4→self · 3 Keen+ | 100 | 77 | 77% |
-| Holy | Cash In Blessings | r1-4→ally r1-4 all · cash in blessed · cd 2 | 120 | 84 | 70% |
-| Dual Wield | Burst Bleed | r1-2→foe r1-2 · 30% Phys · burst Bleed | 100 | 70 | 70% |
+| Fire | Detonate Burn | r3-4→foe r1-2 · 30% Fire · burst Burn | 90 | 68 | 75% |
 | Warfare | Swap Allies | r1-3→ally r1-4 pair · swap pair, 3 Haste | 100 | 69 | 69% |
+| Dual Wield | Burst Bleed | r1-2→foe r1-2 · 30% Phys · burst Bleed | 100 | 68 | 68% |
 | Warfare | Order Armor Break | r1-3→foe r1-2 · if target has marked: 3 PhysVuln+ else 3 PhysVuln | 100 | 64 | 64% |
 | Holy | Cleanse All Allies | r1-4→ally r1-4 all · cleanse one | 100 | 63 | 63% |
 | Holy | Cleanse Ally | r1-4→ally r1-4 · cleanse all | 100 | 60 | 60% |
@@ -30,13 +28,14 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Ancient Blood | Stunning Roar | r1-3→foe r1-2 · Stun · cd 3 | 115 | 60 | 52% |
 | Precision | Sharpen | r1-4→self · 3 Keen | 100 | 51 | 51% |
 | Precision | Sharpen Ally | r1-4→ally r1-4 · 3 Keen | 100 | 51 | 51% |
-| Alchemy | Burst Poison | r3-4→foe r1-3 · 30% Phys · burst Poison · 1/quest | 155 | 70 | 45% |
+| Survivor | Shrug Off and Heal | r1-4→self · cash in bad · cd 2 | 120 | 53 | 44% |
+| Alchemy | Burst Poison | r3-4→foe r1-3 · 30% Phys · burst Poison · 1/quest | 155 | 68 | 44% |
 | Doctor | Cure Damage Statuses | r2-4→ally r1-4 · cleanse poison/bleed/burn | 100 | 40 | 40% |
 | Doctor | Cure Debuffs | r2-4→ally r1-4 · cleanse stun/slow/cursed/weak | 100 | 40 | 40% |
 | Fire | Cauterize Wounds | r1-4→ally r1-4 · hurt Fire, cleanse bleed/poison/burn | 105 | 40 | 38% |
-| Doctor | Instant Regen | r2-4→ally r1-4 · burst Regen · cd 1 | 110 | 40 | 36% |
 | Dirty Fighting | Stunning Flash | r1-3→foe r1-3 · Stun · 2/quest | 175 | 60 | 34% |
-| Survivor | Shrug Off and Heal | r1-4→self · cash in bad · cd 2 | 120 | 40 | 33% |
+| Frost | Chill Into Shield | r2-4→foe r1-4 all · cash in chilled · cd 2 | 95 | 32 | 33% |
+| Holy | Cash In Blessings | r1-4→ally r1-4 all · cash in blessed · cd 2 | 120 | 39 | 33% |
 | Performance | Slowing Note | r3-4→foe r1-4 · 3 Slow | 90 | 26 | 28% |
 | Performance | Encore | r3-4→ally r1-4 · cooldowns -2 | 100 | 27 | 27% |
 | Concentration | Cut Cooldowns | r1-4→self · cooldowns -2 (self) | 100 | 27 | 27% |
@@ -44,6 +43,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Concentration | Quickened Mind | r1-4→self · 3 Haste | 100 | 26 | 26% |
 | Animal Companion | Pet Marks Foe | r1-4→foe r1-4 · Marked 2t | 90 | 20 | 22% |
 | Dirty Fighting | Mark Target | r1-3→foe r1-4 · Marked 2t | 90 | 20 | 22% |
+| Doctor | Instant Regen | r2-4→ally r1-4 · burst Regen · cd 1 | 110 | 23 | 20% |
 | Retaliation | Riposte Stance | r1-3→self · Riposte 2t 40% | 100 | 18 | 18% |
 | Carousing | Stress-Proof Drink | r1-4→self · Steeled 3t · 1/quest | 200 | 30 | 15% |
 | Retaliation | Grow Angry When Hit | r1-3→self · Vengeful 1t | 100 | 10 | 10% |
@@ -102,7 +102,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Bleeding Cut | 100 | 98 | 98% | 2 | base +100 → 65% 65, bleed 25%×3 33 |
 | Strike the Bleeding | 100 | 100 | 100% | 1 | base +100 → 80% 80, +50% on a condition 20 |
 | Spinning Slash and Step | 100 | 92 | 92% | 2 | base +100 → 60% on 2 (÷1.3) 92 |
-| Burst Bleed | 100 | 70 | 70% | 2 | base +100 → 30% 30, burst 40 ⚑ burst: unpriced |
+| Burst Bleed | 100 | 68 | 68% | 2 | base +100 → 30% 30, burst bleed (if there) 38 |
 
 ## Single Weapon
 
@@ -167,7 +167,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Back-Rank Fire Lash | 85 | 83 | 97% | 2 | base +100, used from rank 3 (position) -5, hits rank 4 (position) -10 → 55% 55, burn 25%×3 28 |
 | Cauterize Wounds | 105 | 40 | 38% | 2 | base +100, damage skill's support card -15, hurts the ally 20% +20 → cleanse some 40 |
 | Fireball | 105 | 98 | 94% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, cooldown 2 +20 → 35% on 3 (÷1.6) 66, burn 25%×3 33 |
-| Detonate Burn | 90 | 70 | 78% | 2 | base +100, used from rank 4 (position) -10 → 30% 30, burst 40 ⚑ burst: unpriced |
+| Detonate Burn | 90 | 68 | 75% | 2 | base +100, used from rank 4 (position) -10 → 30% 30, burst burn (if there) 38 |
 
 ## Frost
 
@@ -180,7 +180,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Chilling Lance | 80 | 83 | 103% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 55% 55, chilled 25%×3 28 |
 | Freezing Blast | 115 | 115 | 100% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, cooldown 3 +30 → 55% 55, 1 stun 60 |
 | Chilling Ice Shield | 115 | 115 | 100% | 2 | base +100, damage skill's support card -15, cooldown 3 +30 → shield 85% 85, frostguard 3t 30 |
-| Chill Into Shield | 95 | 84 | 89% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15, cooldown 2 +20 → cashIn 84 ⚑ cashIn: unpriced |
+| Chill Into Shield | 95 | 32 | 33% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15, cooldown 2 +20 → cash in chilled (if there) 32 |
 
 ## Lightning
 
@@ -193,7 +193,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Twin Bolt | 90 | 81 | 90% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 1 +10 → 45% on 2 (÷1.3) 69, shocked 25%×1 12 |
 | Lightning Bolt | 100 | 99 | 99% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 85% 85, shocked 25%×1 14 |
 | Shock All Foes | 100 | 98 | 98% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, cooldown 2 +20 → 40% on 4 (÷1.9) 84, shocked 25%×1 14 |
-| Spread Shock | 80 | 110 | 138% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 70% 70, spread 40 ⚑ spread: unpriced |
+| Spread Shock | 80 | 82 | 102% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10 → 70% 70, spread shocked (if there) 12 |
 
 ## Holy
 
@@ -208,7 +208,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Shield Ally | 100 | 100 | 100% | 1 | base +100 → shield 100% 100 |
 | Cleanse All Allies | 100 | 63 | 63% | 1 | base +100 → cleanse one 63 |
 | Bless All Allies | 130 | 125 | 96% | 1 | base +100, cooldown 3 +30 → 3 blessed 125 |
-| Cash In Blessings | 120 | 84 | 70% | 1 | base +100, cooldown 2 +20 → cashIn 84 ⚑ cashIn: unpriced |
+| Cash In Blessings | 120 | 39 | 33% | 1 | base +100, cooldown 2 +20 → cash in blessed (if there) 39 |
 
 ## Dark
 
@@ -277,7 +277,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Adrenaline Rush | 120 | 121 | 100% | 2 | base +100, cooldown 2 +20 → 2 haste 19, 3 strength 102 |
 | Regenerate and Brace | 110 | 104 | 95% | 2 | base +100, cooldown 1 +10 → regen 15%×3 30, 2 block 74 |
 | Desperate Heal | 120 | 115 | 96% | 1 | base +100, cooldown 2 +20 → heal 115% 115 |
-| Shrug Off and Heal | 120 | 40 | 33% | 1 | base +100, cooldown 2 +20 → cashIn 40 ⚑ cashIn: unpriced |
+| Shrug Off and Heal | 120 | 53 | 44% | 1 | base +100, cooldown 2 +20 → cash in bad (if there) 53 |
 
 ## Precision
 
@@ -401,7 +401,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Big Heal Kit | 180 | 180 | 100% | 1 | base +100, 2/quest +80 → heal 180% 180 |
 | Poison Cut | 65 | 60 | 92% | 2 | base +100, used from rank 3 (position) -5, support skill's attack -30 → 40% 40, poison 25%×3 20 |
 | Heal All Allies | 100 | 93 | 93% | 1 | base +100 → heal 44% 93 |
-| Instant Regen | 110 | 40 | 36% | 1 | base +100, cooldown 1 +10 → burst 40 ⚑ burst: unpriced |
+| Instant Regen | 110 | 23 | 20% | 1 | base +100, cooldown 1 +10 → burst regen (if there) 23 |
 
 ## Alchemy
 
@@ -414,7 +414,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Fire Bomb | 155 | 141 | 91% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, support skill's attack -30, 1/quest +100 → 50% on 3 (÷1.6) 94, burn 25%×3 47 |
 | Regen and Haste Potion | 200 | 196 | 98% | 2 | base +100, 1/quest +100 → regen 85%×3 170, 3 haste 26 |
 | Poison All Foes | 190 | 168 | 89% | 1 | base +100, hits rank 4 (position) -10, 1/quest +100 → poison 40%×3 168 |
-| Burst Poison | 155 | 70 | 45% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, support skill's attack -30, 1/quest +100 → 30% 30, burst 40 ⚑ burst: unpriced |
+| Burst Poison | 155 | 68 | 44% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, support skill's attack -30, 1/quest +100 → 30% 30, burst poison (if there) 38 |
 
 ## Concentration
 

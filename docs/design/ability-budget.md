@@ -8,7 +8,9 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 
 - **New mechanics are priced first.** A mechanic the budget doesn't price yet (a new effect, status, hit shape or cost) gets its price in the table and on the page before any card uses it.
 - **Baseline:** a 0-cooldown card used from ranks 1–2, hitting one foe in ranks 1–2, is worth 100.
-- **Simple cards:** one idea a card: a hit plus at most one effect, or one support effect. A card over budget loses parts before numbers; one under budget grows its number (3 Strength), not its list.
+- **Simple cards:** one idea a card: a hit plus at most one effect, or one support effect. A card over budget loses parts before numbers; one under budget grows its number (3 Strength), not its list. A third part only on a rarer card (3★ and up) when it matters to the skill or its lore (D-0224).
+- **A card that can't carry 100 points on its own is cut** (D-0224).
+- **Every battle skill has at least 10 base cards** (D-0224).
 - **No free attack:** support cards spend their whole budget on support (replaces the rider of D-0121 → D-0173).
 - **Melee beats ranged:** the ranks a card is used from (attacks) and the ranks it hits (any card aimed at foes) each give rank 1 +10, rank 2 0, rank 3 −5, rank 4 −10; the lowest of the card's ranks counts. A card that picks its target anywhere counts as hitting rank 4.
 - **The theme sets the strength:** each skill has a role and a theme.

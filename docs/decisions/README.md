@@ -230,4 +230,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0221](D-0221-ability-value-budget-every-battle-card-costs-100-points-supp.md) | Ability value budget: every battle card costs 100 points; support cards lose the attack rider | superseded → D-0222 | designer | 2026-10-25 |
 | [D-0222](D-0222-ability-budget-guard-and-stealth-cost-35-a-turn-with-no-dela.md) | Ability budget: Guard and Stealth cost 35 a turn with no delay | superseded → D-0223 | designer | 2026-10-25 |
 | [D-0223](D-0223-ability-budget-area-totals-130-160-and-190.md) | Ability budget: area totals 130, 160 and 190% | accepted | designer | 2026-10-25 |
+| [D-0224](D-0224-ability-budget-cards-that-can-t-carry-100-alone-are-cut-ever.md) | Ability budget: cards that can't carry 100 alone are cut; every skill has at least 10 cards; a third part only on rarer core cards | accepted | designer | 2026-10-25 |
 <!-- index:end -->
