@@ -164,7 +164,7 @@ function foeStackPotency(x: WordCtx, k: StackKind, e: { share?: number; of?: str
 }
 /** `tgt`: the foe-side target the resistance cut is read on */
 function stackWords(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number; count?: number }, who: string, tgt?: Unit): DetailLine {
-  const share = stackShareOf(x.u, k, e);
+  const share = stackShareOf(x.u, k, e, x.ab);
   const basis = e.flat != null ? 'flat' : e.of ?? (k === 'regen' || !x.ab.hit ? 'flip100' : 'hit');
   // designer 2026-10-25: the number first, in plain words ("heals 6 each turn, 3 turns"); the share only when no number can be known
   // D-0255: a merc's stack shows its coins ("🪙3"), with the potency range when a target's resistance or Empowered moves it off 1–coins

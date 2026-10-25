@@ -46,15 +46,15 @@ describe('one coin is one point (D-0255)', () => {
     expect(describeAb(m.abilities[0]!)).toMatch(/80% Phys/); // no merc: the % form
   });
 
-  it('an ailment flips its own round(share × coins), not the hit: a 60% hit with Bleed flips 8 for the hit and 3 for Bleed', () => {
+  it('an ailment flips its own coins, round(share × the hit\'s power × coins) (D-0259): a 60% hit with Bleed flips 8 for the hit and 2 for Bleed', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const m = m13([strikeAb(0.6, { effects: [{ k: 'stack', stack: 'bleed' }] })]), f = bigFoe();
       const { c, ev } = setup([m], [f], seed);
       useAbility(c, m, m.abilities[0]!, one('f'));
       const [hit, bleed] = flips(ev);
       expect(hit).toMatchObject({ coins: 8 });
-      expect(bleed).toMatchObject({ coins: 3, for: 'Bleed' }); // 25% × 13 = 3.25 → 3
-      expect(bleed!.text).toMatch(/flips [●○]+ \d\/3 for Bleed/);
+      expect(bleed).toMatchObject({ coins: 2, for: 'Bleed' }); // 25% × 60% × 13 = 1.95 → 2
+      expect(bleed!.text).toMatch(/flips [●○]+ \d\/2 for Bleed/);
       expect(f.stacks).toEqual([{ kind: 'bleed', potency: Math.max(1, bleed!.heads), count: 3, source: 'm' }]);
     }
   });

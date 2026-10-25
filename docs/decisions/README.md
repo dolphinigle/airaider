@@ -265,6 +265,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0256](D-0256-prestige-tiers-come-automatically-once-the-deed-is-met-gold-.md) | "Prestige tiers come automatically once the deed is met; gold buys only the tiers past X" | accepted | designer | 2026-10-26 |
 | [D-0257](D-0257-company-prestige-is-the-game-s-main-chase.md) | "Company Prestige is the game's main chase" | accepted | designer | 2026-10-26 |
 | [D-0258](D-0258-d-0255-in-the-engine-one-flip-per-number-per-action-hit-base.md) | "D-0255 in the engine: one flip per number per action, hit-based ailments keep the hit's scaling, a crit makes the card's later hits all heads" | accepted | claude | 2026-10-26 |
-| [D-0259](D-0259-merc-ailment-coins-share-x-the-merc-s-coins-or-share-x-the-h.md) | "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins" | proposed | designer | 2026-10-26 |
+| [D-0259](D-0259-merc-ailment-coins-share-x-the-merc-s-coins-or-share-x-the-h.md) | "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins" | accepted | designer | 2026-10-26 |
 | [D-0260](D-0260-medium-quests-from-prestige-iv-marathons-from-vii-squads-of-.md) | "Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

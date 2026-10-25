@@ -460,9 +460,17 @@ function retarget(c: Ctx, side: 'merc' | 'foe'): void {
 }
 
 type StackEff = { share?: number; of?: 'hit' | 'flip100' | 'heal100'; flat?: number; count?: number };
-/** a stack's share: the merc's coins for it (D-0255) or the foe's share of its hit */
-const stackShare = (act: Act, k: StackKind, e: StackEff): number | undefined =>
-  e.flat != null ? undefined : e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : act.u.side === 'foe' ? P.foeDotShare : P.dotShare);
+/** a hit's power on the card's flips, all its hits together (whileStealth counts): what a hit-based merc stack's coins scale with (D-0259) */
+export const hitQ = (u: Unit, hit: HitSpec): number => {
+  const sp = hit.mods?.find(m => m.k === 'whileStealth');
+  return (sp && sp.k === 'whileStealth' && hasState(u, 'stealth') ? sp.power : hit.power) * (hit.hits ?? 1);
+};
+/** a stack's share: the merc's coins for it (D-0255; a hit-based one × the hit's power, D-0259) or the foe's share of its hit */
+const stackShare = (act: Act, k: StackKind, e: StackEff): number | undefined => {
+  if (e.flat != null) return undefined;
+  const s = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : act.u.side === 'foe' ? P.foeDotShare : P.dotShare);
+  return act.u.side === 'merc' && act.ab.hit && stackBasis(act.ab, k, e) === 'hit' ? s * hitQ(act.u, act.ab.hit) : s;
+};
 /** what a stack is sized on: the card's hit, or a full flip (no-hit cards, Regen, `of`) */
 export const stackBasis = (ab: Pick<Ability, 'hit'>, k: StackKind, e: { of?: string }): string => e.of ?? (k === 'regen' || !ab.hit ? 'flip100' : 'hit');
 /** `hd`: a merc stack's own heads (D-0255) */

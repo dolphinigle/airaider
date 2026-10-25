@@ -8,7 +8,7 @@ import type { Ability, DamageType, Effect, Estimate, FightState, GameState, HitS
 import { BAD_STACKS, ceil, clamp, hasState, hasTok, plusHeld, tokPot, toks, type Ctx } from './core';
 import { H } from './hooks';
 import { coinsFor, coinsOf, finish, guardMult, headsChance, healReceived, offense, type Buffs } from './damage';
-import { foeHit, stackBasis } from './resolve';
+import { foeHit, hitQ, stackBasis } from './resolve';
 import { expectedMercHp } from '../data/hp';
 import { SKILLS } from '../data/abilities';
 import { cutPotency, defense } from './statuses';
@@ -266,9 +266,11 @@ export function shieldEstimate(u: Unit, ab: Ability, sh: ShieldEff, recv: Unit, 
 }
 
 type StackLike = { share?: number; flat?: number; of?: string };
-/** a stack's share: merc coins for it (D-0255), or a foe's share of its hit (resolve.ts stackShare) */
-export const stackShareOf = (u: Unit, k: StackKind, e: StackLike): number =>
-  e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : u.side === 'foe' ? P.foeDotShare : P.dotShare);
+/** a stack's share: merc coins for it (D-0255; a hit-based one × the hit's power, D-0259), or a foe's share of its hit (resolve.ts stackShare) */
+export function stackShareOf(u: Unit, k: StackKind, e: StackLike, ab?: Pick<Ability, 'hit'>): number {
+  const s = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : u.side === 'foe' ? P.foeDotShare : P.dotShare);
+  return u.side === 'merc' && ab?.hit && stackBasis(ab, k, e) === 'hit' ? s * hitQ(u, ab.hit) : s;
+}
 /**
  * A merc stack's potency (resolve.ts giveStack, D-0255): the heads of its own flip, at least 1, × Empowered, × the hit's offense on the
  * main target for a hit-based stack (Strength / Weak, damage mods, D-0258), then the target's resistance cut (a bad stack on a foe-side
@@ -276,7 +278,7 @@ export const stackShareOf = (u: Unit, k: StackKind, e: StackLike): number =>
  */
 export function stackEstimate(c: Ctx, u: Unit, ab: Ability, b: Buffs, k: StackKind, e: StackLike, target?: Unit): (Estimate & { coins: number }) | null {
   if (u.side !== 'merc' || e.flat != null) return null;
-  const q = stackShareOf(u, k, e), outs = numberOutcomes(c, u, ab, b, q, target);
+  const q = stackShareOf(u, k, e, ab), outs = numberOutcomes(c, u, ab, b, q, target);
   const cut = target && BAD_STACKS.has(k) && target.side !== u.side;
   let sc = 1;
   if (ab.hit && stackBasis(ab, k, e) === 'hit') {

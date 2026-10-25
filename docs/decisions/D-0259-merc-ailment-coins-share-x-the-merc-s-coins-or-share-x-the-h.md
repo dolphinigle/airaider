@@ -1,7 +1,7 @@
 ---
 id: D-0259
 title: "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins"
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-26
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []
@@ -18,7 +18,9 @@ Built as D-0255 is written (v4, uncommitted 2026-10-26). Examples at 13 coins, 5
 
 ## Decision
 
-Open; the designer picks one.
+**The designer chose (a)**, 2026-10-26: a stack riding a hit flips round(its share × the hit's power × the merc's coins), all the hit's hits together (a multi-hit card counts each). Averages return to before D-0255; each ailment is still its own flip, 1 coin = 1 potency, at least 1.
+
+The options were:
 
 - **(a) Keep the averages:** a stack riding a hit flips round(its share × the hit's power × the merc's coins). Strong Burn at 13 coins flips round(1.0 × 0.27 × 13) = 4. D-0255's consequence holds; no data change.
 - **(b) Keep share × coins as written:** re-price the hit-based shares once (multiply each by its card's power) so averages return. A data change, so it needs a ruling past D-0221's frozen budget.
