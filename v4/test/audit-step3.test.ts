@@ -129,17 +129,12 @@ describe('the board (playtest: shifting numbers, a dead reserve choice, repeated
   });
 });
 
-describe('support cards are labelled with their own skill (playtest: "Taunt (Unarmed)")', () => {
-  it('a rider card names its own skill and the skill it flips', () => {
-    let found = false;
-    for (let seed = 1; seed <= 200 && !found; seed++) {
+describe('support cards carry no attack (D-0221 removes the rider)', () => {
+  it('no generated merc has a rider card', () => {
+    for (let seed = 1; seed <= 60; seed++) {
       const u = generateMerc(seedRng(seed), { id: 'm1', level: 5 }).unit;
-      const a = u.abilities.find(x => x.rider?.skill && x.rider.skill !== x.skill);
-      if (!a) continue;
-      found = true;
-      expect(skillLabel(a)).toBe(`${a.rider!.skill}, flips ${a.skill}`);
+      expect(u.abilities.filter(x => x.rider)).toEqual([]);
     }
-    expect(found).toBe(true);
   });
 });
 

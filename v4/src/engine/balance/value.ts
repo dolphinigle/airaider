@@ -5,7 +5,8 @@ import { P } from '../params';
 import { BAD_TOKENS } from '../fight/core';
 import type { Ability, Effect, HitMod, Targeting } from '../types';
 
-/** the price table, in points (1 = 1% of a standard hit); status prices are raw here and then × delay. Designer rulings 2026-10-25 are marked (d). */
+/** the price table, in points (1 = 1% of a standard hit); status prices are raw here and then × delay. Designer rulings 2026-10-25 are marked (d); the rest the designer left to Claude (D-0221).
+ * A new mechanic gets its price here before any card uses it (D-0221). */
 export const VALUE = {
   base: 100,               // a 0-cd card used from ranks 1-2, reaching one foe in ranks 1-2
   rank: 10,                // width: each "from" or foe target rank fewer than 2 pays +10, each one more costs −10
@@ -19,7 +20,7 @@ export const VALUE = {
   selfBadShare: 0.7,       // (d) a bad token on yourself pays 70% of what it would be worth on a foe
   stress: 3,               // (d) each point of stress the card costs
   hpPct: 2,                // (d) each % of max HP the card costs
-  areaTotal: { 1: 1, 2: 1.2, 3: 1.45, 4: 1.75 } as Record<number, number>, // (d: more targets, more bonus) the total an area card spreads over its targets
+  areaTotal: { 1: 1, 2: 1.2, 3: 1.5, 4: 1.8 } as Record<number, number>, // (d) the total an area card spreads over its targets: more targets, more bonus
   delay: 2 / 3,            // what pays off on a later turn counts ×⅔ (d: delayed damage may be 150% of a direct hit)
   copies: [1, 0.85, 0.7],  // (d: the first copy costs the most) each further copy of a token
   token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 30, haste: 15, slow: 15,
@@ -39,6 +40,7 @@ export const VALUE = {
   // a skill's role (designer 2026-10-25: "being weak from the skill (eg attack skills of the holy magic category) also adds a malus"):
   // an attack from a support skill gets a smaller budget; damage skills keep the full one
   roleMalus: { damage: 0, mixed: -10, support: -30 }, // (d) support −30
+  offRoleSupport: -15,     // a damage skill's card that doesn't attack (Frost's Ice Shield): weaker than a support skill's
   role: {
     'Two-handed': 'damage', Polearm: 'damage', 'Dual Wield': 'damage', 'Single Weapon': 'damage', Unarmed: 'damage', Shooting: 'damage', Throwing: 'damage',
     Fire: 'damage', Frost: 'damage', Lightning: 'damage', Executioner: 'damage', 'Beast Blood': 'damage', 'Ancient Blood': 'damage',
@@ -101,6 +103,7 @@ export function abilityValue(ab0: Ability): AbilityValue {
   if (foe) { const rs = t.pick === 'marked' || t.pick === 'lastAttacker' ? [1, 2, 3, 4] : t.ranks ?? [1, 2, 3, 4]; b(`hits rank ${Math.max(...rs)} (position)`, Math.min(...rs.map(r => VALUE.posTarget[r] ?? 0))); }
   const role = VALUE.role[ab0.rider?.skill ?? ab0.skill] ?? 'damage';
   if (ab.hit) b(`${role} skill's attack`, VALUE.roleMalus[role]);
+  if (!ab.hit && role === 'damage') b("damage skill's support card", VALUE.offRoleSupport);
   for (const w of themeRules(ab0, 'against')) b(`against ${ab0.rider?.skill ?? ab0.skill}'s theme: ${w}`, VALUE.againstTheme);
   for (const w of themeRules(ab0, 'for')) b(`${ab0.rider?.skill ?? ab0.skill}'s theme at a cost: ${w}`, VALUE.forTheme);
   const c = ab.cost;

@@ -34,7 +34,7 @@ export function prepareFight(c: Ctx): void {
 }
 
 function prepareMerc(c: Ctx, u: Unit): void {
-  u.abilities = u.abilities.map(a => (u.equipped.includes(a.id) ? withRider(u, a) : a));
+  void u; // D-0221: support cards carry no attack; the rider is no longer added at fight start
 }
 
 /** fight-start passives (hooks): tokens, shields, stacks (Deep Gash), stress (Shaken); D-0206 starting mods */

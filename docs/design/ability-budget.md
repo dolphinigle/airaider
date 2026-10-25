@@ -1,0 +1,26 @@
+# Ability budget
+
+What every battle card may be worth: 100 points plus what its drawbacks pay, priced from one table (D-0221).
+
+A point is 1% of a standard hit (D-0115). The full price list is the engine table `VALUE` in `v4/src/engine/balance/value.ts`; `npx tsx test/balance/abilities.ts` scores every base card against it (`v4/test/balance/out/abilities.md`), and the page "Ability Budget" (a copy at `v4/test/balance/out/ability-budget.html`) lays it out with the skill themes and worked examples.
+
+## Rules (D-0221)
+
+- **New mechanics are priced first.** A mechanic the budget doesn't price yet (a new effect, status, hit shape or cost) gets its price in the table and on the page before any card uses it.
+- **Baseline:** a 0-cooldown card used from ranks 1–2, hitting one foe in ranks 1–2, is worth 100.
+- **Simple cards:** one idea a card: a hit plus at most one effect, or one support effect. A card over budget loses parts before numbers; one under budget grows its number (3 Strength), not its list.
+- **No free attack:** support cards spend their whole budget on support (replaces the rider of D-0121 → D-0173).
+- **Melee beats ranged:** the ranks a card is used from (attacks) and the ranks it hits (any card aimed at foes) each give rank 1 +10, rank 2 0, rank 3 −5, rank 4 −10; the lowest of the card's ranks counts. A card that picks its target anywhere counts as hitting rank 4.
+- **The theme sets the strength:** each skill has a role and a theme.
+  - an attack from a support skill −30, from a mixed skill −10;
+  - a damage skill's card that doesn't attack −15;
+  - a card against its skill's theme −40 (Polearm stepping you back);
+  - a card doing its theme at a cost +40 (Polearm stepping you forward, out of position).
+- **Costs:** cooldown +10 a round (cooldown 1: used on turn 1, usable on turn 3); once a fight +50; twice a quest +80; once a quest +100; a bad token on yourself 70% of its price; stress +3 a point; HP +2 a 1% of max HP.
+- **Area:** an area card spreads a bigger total over more targets: 2 share 120%, 3 share 150%, 4 share 180%.
+- **Delay:** what pays off on a later turn counts ×⅔ (delayed damage may be 150% of a direct hit).
+- **Tokens:** the first copy costs the most (Strength, Block, Weak, Vulnerable, Dodge 60), then 85% and 70% of it. Stun is 60 flat: no delay, no copies.
+- **States, each turn:** Guarded and Stealth 50, Taunt and Riposte 20, Marked and the rest 15.
+- **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 10; execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
+- **Out of the budget:** ability mods (the upgrades a star buys) and foes (their threat budget, [enemies.md](enemies.md)).
+- **On budget** is within ±15%.

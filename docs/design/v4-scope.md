@@ -101,3 +101,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0218: every skill and ability shows the attribute it flips.
 - 2026-10-25, D-0219: ability mods are shown with what they do, wherever the ability shows.
 - 2026-10-25, D-0220: rank circles at the top of every ability view, Darkest Dungeon style; GUI descriptions drop the ranks.
+- 2026-10-25, D-0221: the ability budget: every battle card is worth 100 points plus what its drawbacks pay (position, theme, costs, area, delay, token and effect prices); support cards lose the attack rider; new mechanics are priced in the budget first (design/ability-budget.md).

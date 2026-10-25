@@ -88,7 +88,7 @@ export const P = {
   healCap: 0.15,              // a merc heal or shield gives at most 15% of the target's max HP
   areaHealCapMult: 0.5,       // area heals and shields: half the cap
   allyHealMult: 0.8,          // merc ally heals ×0.8, no cooldown (D-0121 → D-0173); Dark Heal keeps its stress price (D-0072)
-  supportRider: 0.7,          // a support card also makes the merc's own best 0-cd weapon/magic attack at 0.7 power (D-0121 → D-0173)
+  supportRider: 0.7,          // unused since D-0221 (support cards carry no attack); was: a support card also makes the merc's own best 0-cd weapon/magic attack at 0.7 power (D-0121 → D-0173)
   modDamageCap: 0.6,          // damage multipliers from foe mods and auras on one foe share a +60% cap (D-0116 → D-0206)
   // --- Death's Door (D-0165 → D-0173, D-0196, D-0203 → D-0205): no save roll
   ddDamageLess: 0.25,         // working: a merc on Death's Door deals 25% less
