@@ -155,7 +155,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0146](D-0146-trait-effects-ten-personality-pairs-1-3-personality-traits-b.md) | "Trait effects: ten personality pairs, 1-3 personality traits, body sizes" | superseded → D-0147 | designer | 2026-10-24 |
 | [D-0147](D-0147-trait-stars-are-rarity-background-trait-with-39-backgrounds-.md) | "Trait stars are rarity; background trait with 39 backgrounds in five stars" | superseded → D-0148 | designer | 2026-10-24 |
 | [D-0148](D-0148-trait-stars-restated-personality-all-2-stars-1-star-for-draw.md) | "Trait stars restated: personality all 2 stars, 1 star for drawbacks; 25 backgrounds, x1.5 leans" | accepted | designer | 2026-10-24 |
-| [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted | designer | 2026-10-24 |
+| [D-0149](D-0149-merc-description-is-a-clipped-arcade-line-image-line-is-engi.md) | "Merc description is a clipped arcade line; image line is engine facts plus AI details" | accepted → D-0251 | designer | 2026-10-24 |
 | [D-0150](D-0150-stress-at-100-stress-hits-hp-the-merc-runs-on-its-own-and-ma.md) | "Stress at 100: stress hits HP, the merc runs on its own and may freeze, and refuses quests" | accepted | designer | 2026-10-24 |
 | [D-0151](D-0151-endgame-gear-chase-rare-materials-and-mod-luck-not-material-.md) | "Endgame gear chase: rare materials and mod luck, not material level" | accepted | designer | 2026-10-24 |
 | [D-0152](D-0152-currencies-rare-quest-drops-tiered-star-ups-gold-hungry-hone.md) | "Currencies: rare quest drops; tiered star-ups, gold-hungry hones, very rare rerolls with a spill drawback" | accepted | designer | 2026-10-24 |
@@ -257,4 +257,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0248](D-0248-ai-tokens-sell-at-about-twice-their-provider-cost.md) | "AI tokens sell at about twice their provider cost" | accepted | designer | 2026-10-25 |
 | [D-0249](D-0249-short-2-3-fights-medium-3-5-long-becomes-the-marathon-5-8-wi.md) | "Short 2-3 fights, Medium 3-5, Long becomes the Marathon (5-8) with a healing point midway" | accepted | designer | 2026-10-25 |
 | [D-0250](D-0250-sprite-sets-will-need-more-poses-than-base-attacking-and-dam.md) | "Sprite sets will need more poses than base, attacking and damaged (a buffing pose first); not in v4 for now" | accepted | designer | 2026-10-25 |
+| [D-0251](D-0251-merc-names-come-from-the-engine-s-lists-not-the-ai.md) | Merc names come from the engine's lists, not the AI | accepted | designer | 2026-10-25 |
 <!-- index:end -->
