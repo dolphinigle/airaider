@@ -254,4 +254,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0245](D-0245-the-board-offers-one-short-one-medium-and-one-long-quest-lin.md) | "With squads of 4 the board offers one Short, one Medium and one Long quest; lines grow with quest level and pay grows with length and risk" | accepted | designer | 2026-10-25 |
 | [D-0246](D-0246-foe-damage-runs-against-foe-hp-one-shot-foes-hit-hard-tanks-.md) | "Foe damage runs against foe HP: one-shot foes hit hard, tanks hit soft, so speed matters" | accepted | designer | 2026-10-25 |
 | [D-0247](D-0247-the-shipped-game-runs-its-ai-through-our-own-server-players-.md) | "The shipped game runs its AI through our own server; players buy AI tokens" | accepted | designer | 2026-10-25 |
+| [D-0248](D-0248-ai-tokens-sell-at-about-twice-their-provider-cost.md) | "AI tokens sell at about twice their provider cost" | accepted | designer | 2026-10-25 |
 <!-- index:end -->
