@@ -267,7 +267,7 @@ describe('the quest runner (quests.md The quest line)', () => {
 
 describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
   it('quests at level and the above / below multipliers', () => {
-    expect([1, 2, 3, 4, 8, 9, 10].map(xpToNext)).toEqual([100, 200, 200, 300, 1000, 2000, 10000]);
+    expect([1, 2, 3, 4, 8, 9, 10].map(xpToNext)).toEqual([100, 200, 400, 500, 1500, 2500, 10000]); // D-0266
     expect(xpMult(5, 5)).toBe(1); expect(xpMult(6, 5)).toBe(1.5); expect(xpMult(9, 5)).toBe(2);
     expect(xpMult(4, 5)).toBe(0.5); expect(xpMult(3, 5)).toBe(0.2); expect(xpMult(2, 5)).toBe(0); expect(xpMult(1, 5)).toBe(0); // D-0265
     expect(beneath(5, 2)).toEqual([25, 0.5]); expect(beneath(6, 2)).toEqual([50, 1]); expect(beneath(4, 2)).toEqual([0, 0]);

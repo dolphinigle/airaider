@@ -222,7 +222,7 @@ export const P = {
     rest: 8,                  // rest: −8 stress (base.md)
     // merc XP (mercs.md, D-0105, D-0163)
     xpQuest: 100,             // XP for a quest at the merc's level
-    questsToLevel: [1, 2, 2, 3, 3, 4, 5, 10, 20, 100, 1000, 10000], // on-level quests from Lv n to n+1 (D-0105)
+    questsToLevel: [1, 2, 4, 5, 6, 8, 10, 15, 25, 100, 1000, 10000], // on-level quests from Lv n to n+1 (D-0105 → D-0266: slower from Lv 3)
     levelCap: 12,
     xpAbove: [1.5, 2],        // ×1.5 one level above the merc, ×2 for two or more (D-0163)
     xpBelow: [1, 0.5, 0.2, 0, 0], // by levels below the merc: 0, 1, 2, 3, 4+ (D-0102 → D-0265: harsher)
