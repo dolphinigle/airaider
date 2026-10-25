@@ -224,4 +224,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0215](D-0215-move-ally-the-ally-steps-and-gains-2-strength-with-no-attack.md) | "Move Ally: the ally steps and gains 2 Strength, with no attack rider" | accepted | designer | 2026-10-25 |
 | [D-0216](D-0216-the-mine-is-where-material-tickets-are-pulled-like-the-recru.md) | "The Mine is where material tickets are pulled, like the Recruiting Hall for recruits" | accepted | designer | 2026-10-25 |
 | [D-0217](D-0217-foe-hits-follow-the-merc-hp-at-the-level-s-expected-con.md) | "Foe hits follow the merc HP at the level's expected CON" | accepted | claude | 2026-10-25 |
+| [D-0218](D-0218-every-skill-and-ability-shows-the-attribute-it-flips.md) | Every skill and ability shows the attribute it flips | accepted | designer | 2026-10-25 |
 <!-- index:end -->
