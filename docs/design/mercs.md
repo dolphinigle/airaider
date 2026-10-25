@@ -16,7 +16,7 @@ Each stat also has a small **passive**, counted from **10 = no effect**: above h
 | **DEX** | agility, hands, reflexes, aim | its battle and check skills | **speed coins** (turn order; scale left to the balance pass, designer; placeholder speed coins = DEX) |
 | **INT** | intelligence | its battle and check skills | **increased XP**, merc and every skill (**3% per point above 10**, D-0084 → D-0200; reduced below) |
 | **CHA** | charisma | its battle and check skills | **increased quest gold** (designer), **summed over the squad** (designer), each merc 1% per point from 10 (working; reduced below) |
-| **CON** | endurance, toughness | its battle and check skills | **max HP** (scale left to the balance pass, designer; placeholder 30 at CON 10, ±3 a point) |
+| **CON** | endurance, toughness | its battle and check skills | **max HP**: (30 + 3 × (level − 1)) × (1 + 10% per point above 10, reduced below) (D-0213; working sizes) |
 | **LUK** | luck | none (D-0095) | raises the heads chance of **every coin** (50% at 10; size per point left to the balance pass, designer) |
 
 **Starting stats** (D-0113): **each stat rolled on its own, 5–15 on a bell curve**, as in Battle Brothers (5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8%), then the **race trait gives +1 to one stat and −1 to another** (a wolfkin: DEX +1, INT −1; D-0110), so races don't force builds; humans get none. Talents are not weighted by race (Claude).

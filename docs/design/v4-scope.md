@@ -93,3 +93,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, working calls (balance pass, `v4/test/balance/report.md`): stress sizes ally downed 15 → 8, downed 10 → 6, crit taken 5 → 3 (D-0163 working sizes); engine pack budget 4 → 3.5 and boss escort budget 1.5 → 0.75 packs (Medium rooms were retreat-or-die, a fresh boss was won 40–57%). Proposals for designer numbers (Long quests, fight length, first level up, roster of 8, retreat stress, Brutes) wait in docs/NOW.md.
 - 2026-10-25, D-0211: Sonnet at medium effort as a second AI text provider, on the Claude subscription, switchable.
 - 2026-10-25, D-0212: ability details viewable everywhere; damage, heal and shield estimates as a range and an average, on the battle buttons and per target.
+- 2026-10-25, D-0213: merc HP grows 3 a level and CON scales it as a percentage; foe hits follow the level's standard merc HP.
