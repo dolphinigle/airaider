@@ -249,4 +249,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0240](D-0240-stress-relief-costs-20-points-a-stress-in-the-ability-budget.md) | Stress relief costs 20 points a stress in the ability budget | superseded → D-0241 | designer | 2026-10-25 |
 | [D-0241](D-0241-stress-relief-costs-12-a-stress-relieving-an-ally-s-stress-i.md) | Stress relief costs 12 a stress; relieving an ally's stress is against Carousing's theme | accepted | designer | 2026-10-25 |
 | [D-0242](D-0242-prestige-restocks-the-merchant-and-caps-the-level-of-the-mat.md) | Prestige restocks the Merchant and caps the level of the material tickets it sells | accepted | designer | 2026-10-25 |
+| [D-0243](D-0243-base-card-names-say-plainly-what-the-card-does-the-ai-s-name.md) | Base card names say plainly what the card does; the AI's names carry the flavor | accepted | designer | 2026-10-25 |
 <!-- index:end -->

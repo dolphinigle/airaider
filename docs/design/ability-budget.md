@@ -9,6 +9,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **New mechanics are priced first.** A mechanic the budget doesn't price yet (a new effect, status, hit shape or cost) gets its price in the table and on the page before any card uses it.
 - **Baseline:** a 0-cooldown card used from ranks 1–2, hitting one foe in ranks 1–2, is worth 100.
 - **Simple cards:** one idea a card: a hit plus at most one effect, or one support effect. A card over budget loses parts before numbers; one under budget grows its number (3 Strength), not its list. A third part only on a rarer card (3★ and up) when it matters to the skill or its lore (D-0224).
+- **A base card's name says plainly what it does**; the AI's names carry the flavor (D-0243). No card is limited to the ally next to you (D-0243).
 - **A card that can't carry 100 points on its own is cut** (D-0224).
 - **Every battle skill has at least 10 base cards** (D-0224).
 - **No free attack:** support cards spend their whole budget on support (replaces the rider of D-0121 → D-0173).

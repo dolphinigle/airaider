@@ -123,3 +123,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0240: stress relief costs 20 points a stress (was 10); the seven relief cards are halved.
 - 2026-10-25, D-0241 (D-0240 → D-0241): stress relief costs 12 a stress; relieving an ally's stress is against Carousing's theme (Share a Flask 11).
 - 2026-10-25, D-0242: a new Prestige tier restocks the Merchant; its material tickets are capped in level by the tier (working: 2 per tier).
+- 2026-10-25, D-0243: base card names say plainly what the card does (the AI names carry flavor); no card is limited to the ally next to you.
