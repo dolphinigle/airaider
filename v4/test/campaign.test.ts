@@ -332,18 +332,16 @@ describe('step-1 playtest fixes', () => {
     const dirs = abilityOptions(c, m).map(o => o.dir).sort();
     expect(dirs).toEqual([-1, 1]);
   });
-  it('retreat comes before a merc\'s stacks tick at its turn start', () => {
-    const m = merc('m', { hp: 3, abilities: [strikeAb(1)] }), f = foe('f', { speed: 0 });
+  it('a merc\'s stacks tick at its turn start, with no pause (designer: no "Begin turn" button)', () => {
+    const m = merc('m', { hp: 30, abilities: [strikeAb(1)] }), f = foe('f', { speed: 0 });
     const { s, c } = setup([m], [f]);
     m.stacks = [{ kind: 'poison', potency: 5, count: 3, source: 'f' }];
     s.fight!.round = 0;
     advance(c);
-    expect(s.fight!.pendingStart).toBe(true);
-    expect(fightChoices(s).map(x => x.cmd.t).sort()).toEqual(['begin', 'retreat']);
-    expect(m.hp).toBe(3);
-    fightStep(s, { t: 'retreat' }, []);
-    expect(s.fight!.result).toBe('retreat');
-    expect(m.hp).toBe(3);
+    expect(s.fight!.pendingStart).toBeUndefined();
+    expect(m.hp).toBe(25); // the potency once, then count −1
+    expect(m.stacks[0]!.count).toBe(2);
+    expect(fightChoices(s).some(x => x.cmd.t === 'ability')).toBe(true);
   });
   it('a support card\'s use line names the ally it helps', () => {
     const sup = strikeAb(1, { id: 'Def|Shield Ally', name: 'Shield Ally', rider: { target: { side: 'ally', other: true }, effects: [{ k: 'shield', power: 1 }] } });

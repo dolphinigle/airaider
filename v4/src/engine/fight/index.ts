@@ -28,10 +28,6 @@ export function fightChoices(s: GameState): Choice[] {
   if (!f || f.result || !f.acting) return [];
   const u = f.units[f.acting]!;
   if (u.side !== 'merc') return [];
-  if (f.pendingStart) return [
-    { id: 'go', label: `Begin ${u.name}'s turn (stacks tick)`, cmd: { t: 'begin' } },
-    { id: 'retreat', label: 'Retreat (end the fight)', cmd: { t: 'retreat' } },
-  ];
   return mercChoices(ctx(s), u);
 }
 

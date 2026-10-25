@@ -56,7 +56,7 @@ const STATES = new Set<StatusKey>(['riposte', 'taunt', 'stealth', 'leech', 'stee
 /** a status chip's tooltip: name, what it does, and what its number means */
 export function statusTip(k: StatusKey, name: string, count?: string | number | null, turns?: number): string {
   const n = count != null && count !== '' ? String(count).replace(/t$/, '') : '';
-  const what = STACKS.has(k) ? `${n ? ` · ${n} = total damage or effect left` : ''}${turns != null ? ` · ${turns} turn${turns === 1 ? '' : 's'} left` : ''}` : STATES.has(k) ? (n ? ` · ${n} turn${n === '1' ? '' : 's'} left` : '') : (n ? ` · ${n} cop${n === '1' ? 'y' : 'ies'}: each trigger spends one` : '');
+  const what = STACKS.has(k) ? `${n ? ` · ${n} ${k === 'chilled' ? 'less on each of its attacks' : k === 'shocked' ? 'more on the next hit it takes' : k === 'regen' ? 'healed each turn' : 'damage each turn'}` : ''}${turns != null ? `, ${turns} ${k === 'chilled' ? 'attack' : 'turn'}${turns === 1 ? '' : 's'} left` : ''}` : STATES.has(k) ? (n ? ` · ${n} turn${n === '1' ? '' : 's'} left` : '') : (n ? ` · ${n} cop${n === '1' ? 'y' : 'ies'}: each trigger spends one` : '');
   return `${name}${what}\n${STATUS_HELP[k] ?? ''}`;
 }
 

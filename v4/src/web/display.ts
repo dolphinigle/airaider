@@ -20,7 +20,7 @@ export function chipsOf(u: Unit): Chip[] {
   for (const s of u.states) out.push({ key: s.kind, status: s.kind, plus: false, count: `${s.turns}t`, born: 0 });
   const by = new Map<string, number>(), turns = new Map<string, number>();
   for (const s of u.stacks) {
-    by.set(s.kind, (by.get(s.kind) ?? 0) + s.potency * (s.count ?? 1));
+    by.set(s.kind, (by.get(s.kind) ?? 0) + s.potency); // what it does each tick (each instance its potency, then count −1)
     if (s.count != null) turns.set(s.kind, Math.max(turns.get(s.kind) ?? 0, s.count));
   }
   for (const [k, n] of by) out.push({ key: k, status: k as StatusKey, plus: false, count: String(n), born: 0, ...(turns.has(k) ? { turns: turns.get(k)! } : {}) });
@@ -110,7 +110,7 @@ export function applyEvent(d0: Display, e: GameEvent, f: FightState): Display {
         const prev = i >= 0 ? u.chips[i]! : null;
         let count = prev?.count ?? '';
         if (STATES.has(e.status)) count = e.n != null ? `${e.n}t` : count;
-        else if (STACKS.has(e.status) && e.potency != null) count = String((Number(prev?.count) || 0) + e.potency * (e.n ?? 1));
+        else if (STACKS.has(e.status) && e.potency != null) count = String((Number(prev?.count) || 0) + e.potency);
         else count = String((Number(prev?.count) || (prev ? 1 : 0)) + (e.n ?? 1));
         if (count === '1') count = '';
         const t = STACKS.has(e.status) && e.n != null && e.status !== 'shocked' ? Math.max(prev?.turns ?? 0, e.n) : prev?.turns;
@@ -126,7 +126,7 @@ export function applyEvent(d0: Display, e: GameEvent, f: FightState): Display {
     case 'tick': {
       const u = touch(e.unit); if (!u) break;
       const i = u.chips.findIndex(c => c.status === e.status);
-      if (i >= 0) { const c = u.chips[i]!, left = Number(c.count) || 0; u.chips[i] = { ...c, count: String(Math.max(0, left - e.amount)), born: born++, ...(c.turns != null ? { turns: Math.max(0, c.turns - 1) } : {}) }; }
+      if (i >= 0) { const c = u.chips[i]!; u.chips[i] = { ...c, born: born++, ...(c.turns != null ? { turns: Math.max(0, c.turns - 1) } : {}) }; } // the per-tick number holds; the real state snaps back after playback
       break;
     }
     case 'move': {

@@ -193,11 +193,6 @@ export function advance(c: Ctx): void {
     if (!f.queue.length) { startRound(c); continue; }
     const u = f.units[f.queue.shift()!];
     if (!u || !active(f, u)) continue;
-    if (ticksPending(u)) { // working: pause before the ticks; the player begins the turn or retreats
-      f.acting = u.id; f.pendingStart = true;
-      emit(c, { t: 'turn', unit: u.id, text: `${u.emoji} ${u.name}'s turn (stacks about to tick).` });
-      return;
-    }
     if (!turnStart(c, u)) continue;
     if (afterStart(c, u)) return;
   }
