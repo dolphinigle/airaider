@@ -106,7 +106,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
     if (forgeNow) todo.push({ text: <>⛓ {forgeNow} material{forgeNow === 1 ? '' : 's'} at the <b>Forge</b>: better kits raise the coin cap</>, k: 'forge' });
     else if (forgeShort.length) todo.push({ text: <>⛓ A material waits at the <b>Forge</b>: save {Math.min(...forgeShort)} gold for the forge fee</>, k: 'forge' });
     if (!pi.block) todo.push({ text: <>🚩 Prestige {roman(pi.next)} is ready: raise the <b>banner</b></>, k: 'prestige' });
-    else if (pi.met) todo.push({ text: <>🚩 Prestige {roman(pi.next)}'s deed is done: save {pi.price} gold for it</>, k: 'prestige' });
+    else if (pi.met && !pi.auto) todo.push({ text: <>🚩 Prestige {roman(pi.next)}'s deed is done: save {pi.price} gold for it</>, k: 'prestige' });
     todo.push({ text: <>🛒 The <b>Merchant</b> sells tickets; then <b>Leave town</b> (top right)</>, k: 'merchant' });
   }
   const selUnit = engineMerc ? byId(camp, engineMerc) ?? null : deadSel ? byId(camp, deadSel) ?? null : null;

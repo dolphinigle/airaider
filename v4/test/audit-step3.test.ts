@@ -39,7 +39,7 @@ describe('deed tags follow the next deed (audit: a reserve kept a stale deed fla
   it('a Prestige purchase re-tags the reserve, and the new deed quest is forced on time', () => {
     const s = fresh(5), k = camp(s);
     k.tier = 3;
-    const q = makeQuest(s.rng, k, { level: 3, star: 2, length: 'Medium' });
+    const q = makeQuest(s.rng, k, { level: 3, star: 3, length: 'Short' }); // IV: a 3★ quest (D-0260)
     expect(q.deed).toBe(true);
     k.reserve = q;
     k.tier = 4; k.week = 6; k.deedWeek = 1;
@@ -48,13 +48,13 @@ describe('deed tags follow the next deed (audit: a reserve kept a stale deed fla
     const board = newBoard(s.rng, k);
     expect(board.some(x => x.deed)).toBe(true);
   });
-  it('the Prestige command re-tags', () => {
+  it('the automatic tier up re-tags (D-0256)', () => {
     const s = fresh(5), k = camp(s);
     k.tier = 3; k.phase = 'shop'; k.gold = 10000;
-    k.history = [{ week: 1, level: 3, star: 2, length: 'Medium', outcome: 'win' }, ...Array.from({ length: 5 }, () => ({ week: 1, level: 1, star: 1, length: 'Short' as const, outcome: 'win' as const }))];
-    k.reserve = makeQuest(s.rng, k, { level: 3, star: 2, length: 'Medium' });
+    k.reserve = makeQuest(s.rng, k, { level: 3, star: 3, length: 'Short' });
     k.reserve.deed = true; // made before the IV deed was met
-    const s2 = doCmd(doCmd(s, { t: 'open', place: 'Prestige' }), { t: 'prestige' });
+    k.history = [{ week: 1, level: 3, star: 3, length: 'Short', outcome: 'win' }, ...Array.from({ length: 5 }, () => ({ week: 1, level: 1, star: 1, length: 'Short' as const, outcome: 'win' as const }))];
+    const s2 = doCmd(s, { t: 'open', place: 'Prestige' }); // any step checks the deed
     expect(camp(s2).tier).toBe(4);
     expect(camp(s2).reserve!.deed).toBe(isDeed(camp(s2), camp(s2).reserve!));
     expect(camp(s2).reserve!.deed).toBe(false);

@@ -6,7 +6,7 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { RngState } from '../rng';
 import type { BuildingKey, Campaign, Choice, Command, GameEvent, GameState, MercAction, Quest, QuestOutcome, ShopItem, Unit } from '../types';
-import { Pv, newBoard, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
+import { Pv, deedMet, deedText, newBoard, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
 import { levelOffer, levelUp, levelUpPicks, levelsReady, pickOffer, rebuild, skillsFollow } from '../campaign/career';
 import { H } from '../fight/hooks';
 import { addStress } from '../fight/damage';
@@ -292,10 +292,30 @@ export function shopChoices(state: GameState): Choice[] {
     default: return [...upgradeChoice(camp, open as BuildingKey), back];
   }
   const out: Choice[] = BUILDINGS.map(b => ({ id: BUILDING_ID[b], label: `${BUILDING_EMOJI[b]} ${b} Lv ${lvl(camp, b)}`, group: 'buildings', cmd: { t: 'open', place: b } }));
-  out.push({ id: 'prestige', label: `👑 Company Prestige (next: ${roman(camp.tier + 1)}, ${prestigePrice(camp)} gold${prestigeInfo(camp).met ? ', deed met' : ''})`, cmd: { t: 'open', place: 'Prestige' } });
+  { const pi = prestigeInfo(camp); out.push({ id: 'prestige', label: `👑 Company Prestige (next: ${roman(pi.next)}, ${pi.auto ? `deed: ${pi.deed}` : `${pi.price} gold${pi.met ? ', deed met' : ''}`})`, cmd: { t: 'open', place: 'Prestige' } }); }
   for (const u of camp.roster) if (!u.dead) out.push({ id: `m${num(camp, u)}`, label: `${u.name}: merc screen`, group: 'mercs', cmd: { t: 'open', place: `merc:${u.id}` } });
   out.push({ id: 'done', label: `End week ${camp.week}`, cmd: { t: 'continue' } });
   return out;
+}
+
+/** a new tier: its board and Merchant stock (D-0236, D-0242); `why` ends the line (the gold, or the deed) */
+function tierUp(state: GameState, why: string, ev: GameEvent[]): void {
+  const camp = state.campaign!;
+  camp.tier++;
+  retagDeeds(camp); // the reserve now serves the new next deed or not (D-0134)
+  ev.push({ t: 'info', text: `👑 Prestige ${roman(camp.tier)}! The company is now the ${titleOf(camp.tier)} (${why}).` });
+  camp.board = newBoard(state.rng, camp); // D-0236: a new tier, a new board (its stars and squad size); the reserve stays
+  restock(state.rng, camp); // D-0242: and a new Merchant stock, at the new tier's levels
+  ev.push({ t: 'info', text: 'The Notice Board posts new work for the company, and the Merchant restocks.' });
+}
+
+/** D-0256: a deed tier (II–X) comes the moment its deed is met, free; checked after every campaign step outside a planned or running quest */
+export function autoPrestige(state: GameState, ev: GameEvent[]): void {
+  const camp = state.campaign;
+  if (!camp || camp.run || state.screen === 'fight' || camp.phase === 'prep' || camp.phase === 'quest') return;
+  const n = ev.length;
+  while (camp.tier + 1 <= P.camp.autoTierTo && deedMet(camp, camp.tier + 1)) tierUp(state, `deed met: ${deedText(camp.tier + 1)}`, ev);
+  if (camp.phase === 'result' && camp.last) for (const e of ev.slice(n)) if (e.t === 'info') camp.last.lines.push(e.text); // the result screen shows it
 }
 
 /** the week phase's extras: merc screens (equip, kits) open from the board */
@@ -365,15 +385,10 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       return true;
     }
     case 'starUp': starUp(camp, byId(camp, cmd.merc), cmd.tier, ev); return true;
-    case 'prestige': {
+    case 'prestige': { // past X only: the deed tiers come by themselves (D-0256)
       const price = prestigePrice(camp);
       camp.gold -= price;
-      camp.tier++;
-      retagDeeds(camp); // the reserve now serves the new next deed or not (D-0134)
-      ev.push({ t: 'info', text: `👑 Prestige ${roman(camp.tier)}! The company is now the ${titleOf(camp.tier)} (${price} gold).` });
-      camp.board = newBoard(state.rng, camp); // D-0236: a new tier, a new board (its stars and squad size); the reserve stays
-      restock(state.rng, camp); // D-0242: and a new Merchant stock, at the new tier's levels
-      ev.push({ t: 'info', text: 'The Notice Board posts new work for the company, and the Merchant restocks.' });
+      tierUp(state, `${price} gold`, ev);
       return true;
     }
     default: return false;

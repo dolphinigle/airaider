@@ -664,10 +664,10 @@ export function Prestige({ camp, buy, onPick }: { camp: Camp; buy?: Choice; onPi
         <div className="pn-h">Next: <b>{roman(pi.next)} · The {pi.title}</b></div>
         <div className="pn-grid">
           <div className={`pn-deed ${pi.met ? 'met' : ''}`}><label>Deed</label>{pi.met ? '✔ ' : '📜 '}{pi.deed}</div>
-          <div className="pn-cost"><label>Cost</label><Coin n={pi.price} big /></div>
+          <div className="pn-cost"><label>Cost</label>{pi.auto ? <span>free: comes the moment the deed is met</span> : <Coin n={pi.price} big />}</div>
           <div className="pn-unl"><label>Unlocks</label>{pi.unlocks.map(x => <span key={x}>{x}</span>)}</div>
         </div>
-        {buy ? <button className="btn-main huge" onClick={() => onPick(buy)}>Raise the banner</button> : <div className="pn-why">{pi.block ?? ''}{camp.phase !== 'shop' ? ' · Prestige is bought in the shop phase' : ''}</div>}
+        {buy ? <button className="btn-main huge" onClick={() => onPick(buy)}>Raise the banner</button> : <div className="pn-why">{pi.auto ? 'The banner rises by itself when the deed is met (D-0256).' : `${pi.block ?? ''}${camp.phase !== 'shop' ? ' · Prestige is bought in the shop phase' : ''}`}</div>}
       </div>
     </div>
   );

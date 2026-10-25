@@ -21,7 +21,7 @@ const pad = (s: string, n: number): string => s + ' '.repeat(Math.max(1, n - [..
 function header(camp: Campaign): string {
   const pi = prestigeInfo(camp), wins = camp.history.filter(h => h.outcome === 'win').length;
   const prog = pi.next === 2 ? ` ${Math.min(wins, 2)}/2` : pi.next === 3 ? ` ${Math.min(wins, 5)}/5` : '';
-  const deed = `next ${roman(pi.next)} ${pi.price}g: ${pi.deed}${prog}${pi.met ? ' ✔' : ''}`;
+  const deed = `next ${roman(pi.next)}${pi.auto ? '' : ` ${pi.price}g`}: ${pi.deed}${prog}${pi.met ? ' ✔' : ''}`;
   const cur = [(camp.hones ?? 0) ? `⚒ ${camp.hones} hone${camp.hones === 1 ? '' : 's'}` : '', (camp.starUps ?? []).length ? `🌟 star-ups ${camp.starUps!.map(stars).join(' ')}` : ''].filter(Boolean).join(' · ');
   return `══ Week ${camp.week} · 💰 ${camp.gold} gold · Prestige ${roman(camp.tier)} ${titleOf(camp.tier)} (${deed}) · 🎟 ${camp.tickets.length} ticket${camp.tickets.length === 1 ? '' : 's'}${cur ? ' · ' + cur : ''} · ${bedsInfo(camp)} · squads of ${squadSize(camp.tier)}`;
 }
@@ -223,7 +223,7 @@ function shopScreen(camp: Campaign): string[] {
     case 'Prestige': {
       const pi = prestigeInfo(camp);
       out.push(`COMPANY PRESTIGE ${roman(camp.tier)} · ${titleOf(camp.tier)}`);
-      out.push(`  Next: ${roman(pi.next)} ${pi.title} · ${pi.price} gold · deed: ${pi.deed} ${pi.met ? '✔' : '✘'}`);
+      out.push(`  Next: ${roman(pi.next)} ${pi.title} · ${pi.auto ? 'free, comes the moment the deed is met' : `${pi.price} gold`} · deed: ${pi.deed} ${pi.met ? '✔' : '✘'}`);
       out.push(`  Unlocks: ${pi.unlocks.join(' · ')}`);
       out.push(`  Then: ${roman(pi.next + 1)} · deed: ${deedText(pi.next + 1)} · ${tierUnlocks(pi.next + 1).join(' · ')}`);
       out.push(`  Wins so far: ${camp.history.filter(h => h.outcome === 'win').length} · ${camp.history.map(h => `${h.outcome[0]!.toUpperCase()} Lv${h.level}${stars(h.star)} ${h.length}`).join(', ')}`);

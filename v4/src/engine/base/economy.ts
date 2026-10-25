@@ -84,7 +84,9 @@ export const titleOf = (tier: number): string => (tier <= 10 ? TITLES[tier]! : `
 export function tierUnlocks(tier: number): string[] {
   const out: string[] = [`title: ${titleOf(tier)}`];
   if (tier <= 5) out.push(`building levels up to ${tier}`);
-  if (squadSize(tier) > squadSize(tier - 1)) out.push(`squads of ${squadSize(tier)} (Medium and Long quests)`);
+  if (squadSize(tier) > squadSize(tier - 1)) out.push(`squads of ${squadSize(tier)}`);
+  if (tier === P.camp.mediumTier) out.push('Medium quests'); // D-0260
+  if (tier === P.camp.marathonTier) out.push('Marathon quests');
   const odds = P.camp.starOdds, i = Math.min(tier, odds.length) - 1, j = Math.min(tier - 1, odds.length) - 1;
   if (j >= 0 && odds[i]!.join() !== odds[j]!.join()) {
     const top = odds[i]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1), prevTop = odds[j]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1);
@@ -93,10 +95,11 @@ export function tierUnlocks(tier: number): string[] {
   if (B.stockCapTiers.includes(tier)) out.push('Merchant stock +½★');
   return out;
 }
-export interface PrestigeInfo { next: number; price: number; deed: string; met: boolean; unlocks: string[]; title: string; block: string | null }
+export interface PrestigeInfo { next: number; price: number; auto: boolean; deed: string; met: boolean; unlocks: string[]; title: string; block: string | null }
 /** the next tier's cost, deed and unlocks, always shown (base.md) */
 export function prestigeInfo(camp: Campaign): PrestigeInfo {
-  const next = camp.tier + 1, price = prestigePrice(camp), met = deedMet(camp, next);
-  const block = !met ? 'deed not met' : camp.gold < price ? 'not enough gold' : null;
-  return { next, price, deed: deedText(next), met, unlocks: tierUnlocks(next), title: titleOf(next), block };
+  const next = camp.tier + 1, auto = next <= P.camp.autoTierTo, price = auto ? 0 : prestigePrice(camp), met = deedMet(camp, next);
+  // D-0256: a deed tier comes by itself, so it is never bought
+  const block = auto ? 'comes by itself when the deed is met' : !met ? 'deed not met' : camp.gold < price ? 'not enough gold' : null;
+  return { next, price, auto, deed: deedText(next), met, unlocks: tierUnlocks(next), title: titleOf(next), block };
 }

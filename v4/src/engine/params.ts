@@ -183,6 +183,8 @@ export const P = {
     board: 3,                 // 3 quests a week + the reserve slot (D-0122)
     expiry: [1, 3] as [number, number], // weeks (D-0131 → D-0173)
     squadSmall: 3, squadBig: 4, squadBigTier: 2, // 3 from week 1, 4 on every quest from Prestige II (D-0236)
+    mediumTier: 4, marathonTier: 7, // Medium quests from Prestige IV, Marathons from VII (D-0260)
+    autoTierTo: 10,           // the deed tiers II–X come by themselves once the deed is met; past X gold buys them (D-0256)
     starOdds: [[70, 30, 0, 0, 0], [70, 30, 0, 0, 0], [50, 35, 15, 0, 0], [50, 35, 15, 0, 0], [35, 35, 22, 8, 0], [35, 35, 22, 8, 0],
       [25, 32, 25, 13, 5], [25, 32, 25, 13, 5], [20, 30, 27, 15, 8]] as number[][], // by tier I..IX+ (E-0013 c2-spec, D-0126)
     // D-0249 (working): fights per line by quest level, [fights before the boss, boss 0/1]: Short 2–3, Medium 3–5, Marathon 5–8 (boss included);

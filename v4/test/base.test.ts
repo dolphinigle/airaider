@@ -338,28 +338,31 @@ describe('the Forge and kits (equipment.md, D-0137, D-0139 → D-0197, D-0141, D
 });
 
 describe('Company Prestige (base.md, D-0134, D-0163)', () => {
-  it('a tier needs its deed and its gold; it unlocks building levels and squads of 4 at III', () => {
+  it('D-0256: a deed tier comes by itself, free, the moment its deed is met; III also wants a merc at Lv 3; squads of 4 from II', () => {
     let s = shop(18, 1000);
     s = open(s, 'Prestige');
-    expect(has(s, c => c.cmd.t === 'prestige')).toBe(false); // deed II: win 2 quests
-    const k = camp(s);
-    k.history.push({ week: 1, level: 1, star: 1, length: 'Short', outcome: 'win' }, { week: 1, level: 1, star: 1, length: 'Short', outcome: 'win' });
-    s = doCmd(s, { t: 'prestige' });
-    expect(camp(s).tier).toBe(2);
-    expect(camp(s).gold).toBe(1000 - prestigePrice(k, 2));
-    expect(has(s, c => c.cmd.t === 'prestige')).toBe(false); // III: win 5
-    for (let i = 0; i < 3; i++) camp(s).history.push({ week: 2, level: 1, star: 1, length: 'Short', outcome: 'win' });
-    s = doCmd(s, { t: 'prestige' });
-    expect(camp(s).tier).toBe(3);
+    expect(has(s, c => c.cmd.t === 'prestige')).toBe(false); // deed tiers are never bought
+    camp(s).history.push({ week: 1, level: 1, star: 1, length: 'Short', outcome: 'win' }, { week: 1, level: 1, star: 1, length: 'Short', outcome: 'win' });
     s = open(s, null);
-    s = doCmd(s, { t: 'continue' });
-    expect(camp(s).board.every(q => q.size === 4)).toBe(true);
-    const k2 = camp(s);
-    k2.gold = 0;
-    camp(s).phase = 'shop';
+    expect(camp(s).tier).toBe(2);
+    expect(camp(s).gold).toBe(1000);
+    expect(camp(s).board.every(q => q.size === 4 && q.length === 'Short')).toBe(true); // D-0260: Shorts only until IV
+    for (let i = 0; i < 3; i++) camp(s).history.push({ week: 2, level: 1, star: 1, length: 'Short', outcome: 'win' });
     s = open(s, 'Prestige');
-    expect(has(s, c => c.cmd.t === 'prestige')).toBe(false);
-    void levelsReady;
+    expect(camp(s).tier).toBe(2); // 5 wins, no merc at Lv 3 yet
+    camp(s).roster[0]!.level = 3;
+    s = open(s, null);
+    expect(camp(s).tier).toBe(3);
+    void levelsReady; void prestigePrice;
+  });
+  it('D-0256: past X, Prestige is bought with gold', () => {
+    let s = shop(18, 100000);
+    camp(s).tier = 10;
+    s = open(s, 'Prestige');
+    expect(has(s, c => c.cmd.t === 'prestige')).toBe(true);
+    s = doCmd(s, { t: 'prestige' });
+    expect(camp(s).tier).toBe(11);
+    expect(camp(s).gold).toBeLessThan(100000);
   });
 });
 

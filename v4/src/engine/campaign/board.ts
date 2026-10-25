@@ -70,8 +70,10 @@ export const rollQuestStar = (r: RngState, tier: number): number => {
   return 1 + R.weighted(r, w.map((_, i) => i), i => w[i]!);
 };
 /** squads of 3: three Short quests (D-0173); squads of 4: one Short, one Medium, one Marathon, dealt to the board's levels at random (D-0245) */
-export function boardLengths(r: RngState, size: number): QuestLength[] {
-  return size <= 3 ? ['Short', 'Short', 'Short'] : R.shuffle(r, ['Short', 'Medium', 'Marathon'] as QuestLength[]);
+/** D-0249 → D-0260: a squad of 4 deals Short, Medium and Marathon; a length the tier hasn't opened is dealt as a Short */
+export function boardLengths(r: RngState, size: number, tier: number = 99): QuestLength[] {
+  if (size <= 3) return ['Short', 'Short', 'Short'];
+  return R.shuffle(r, ['Short', tier >= C.mediumTier ? 'Medium' : 'Short', tier >= C.marathonTier ? 'Marathon' : 'Short'] as QuestLength[]);
 }
 
 const GOOD: TokenKind[] = ['strength', 'block', 'dodge', 'blessed', 'keen', 'haste'];
@@ -168,13 +170,13 @@ type Won = { level: number; star: number; length: QuestLength };
 /** does winning this quest fulfil the deed of tier `next`? (tiers II–III count wins, so every quest serves them) */
 export function deedFits(next: number, q: Won): boolean {
   if (next <= 3 || next > 10) return true;
-  if (next === 4) return q.star >= 2 && q.length !== 'Short';             // win a 2★ Medium quest (working: or longer)
+  if (next === 4) return q.star >= 3;                                      // D-0260: win a 3★ quest (3★ quests open at III)
   return lineShape(q.length, q.level).boss && q.level >= next && (next < C.deedStarFrom || q.star >= 2); // V: a boss quest at Lv 5; VI–X at Lv 6–10, starred from VII
 }
 export function deedText(next: number): string {
   if (next === 2) return 'win 2 quests';
-  if (next === 3) return 'win 5 quests (unlocks squads of 4)';
-  if (next === 4) return 'win a 2★ Medium quest';
+  if (next === 3) return 'win 5 quests and have a merc at Lv 3';
+  if (next === 4) return 'win a 3★ quest';
   if (next <= 10) return `beat a boss quest at Lv ${next}${next >= C.deedStarFrom ? ', 2★ or more' : ''}`;
   return 'gold only';
 }
@@ -182,14 +184,15 @@ export function deedText(next: number): string {
 export function deedMet(camp: Campaign, next: number): boolean {
   const wins = camp.history.filter(h => h.outcome === 'win');
   if (next === 2) return wins.length >= 2;
-  if (next === 3) return wins.length >= 5;
+  if (next === 3) return wins.length >= 5 && camp.roster.some(u => u.level >= 3); // D-0256
   if (next > 10) return true;
   return wins.some(w => deedFits(next, w));
 }
 /** the deed quest's shape for tier `next`, at the slot's level or the deed's */
-function deedSpec(next: number, level: number): Pick<QuestSpec, 'star' | 'length'> & { level: number } {
-  if (next === 4) return { level, star: 2, length: 'Medium' };
-  return { level: Math.max(level, next), length: 'Marathon', ...(next >= C.deedStarFrom ? { star: 2 } : {}) };
+function deedSpec(next: number, level: number, tier: number): Pick<QuestSpec, 'star' | 'length'> & { level: number } {
+  if (next === 4) return { level, star: 3, length: 'Short' };
+  // D-0260: the longest open length; a Medium from Lv 4 ends in a boss (D-0249), so V and VI are met on one
+  return { level: Math.max(level, next), length: tier >= C.marathonTier ? 'Marathon' : 'Medium', ...(next >= C.deedStarFrom ? { star: 2 } : {}) };
 }
 
 // ------------------------------------------------------------ the weekly board
@@ -203,7 +206,7 @@ export function boardLevels(camp: Campaign): number[] {
 }
 
 export function newBoard(r: RngState, camp: Campaign): Quest[] {
-  const levels = boardLevels(camp), lengths = boardLengths(r, squadSize(camp.tier));
+  const levels = boardLevels(camp), lengths = boardLengths(r, squadSize(camp.tier), camp.tier);
   const board: Quest[] = [];
   levels.slice(0, C.board).forEach((level, i) => board.push(makeQuest(r, camp, { level, length: lengths[i], beside: board })));
   const next = camp.tier + 1;
@@ -212,7 +215,7 @@ export function newBoard(r: RngState, camp: Campaign): Quest[] {
     const offered = board.some(q => q.deed) || !!camp.reserve?.deed;
     if (!offered && camp.week - camp.deedWeek >= C.deedEvery) { // a deed quest at least every 2 weeks (D-0134)
       const i = R.int(r, 0, board.length - 1);
-      board[i] = makeQuest(r, camp, { ...deedSpec(next, levels[i]!), beside: board.filter((_, k) => k !== i) });
+      board[i] = makeQuest(r, camp, { ...deedSpec(next, levels[i]!, camp.tier), beside: board.filter((_, k) => k !== i) });
       board[i]!.deed = true;
     }
     if (board.some(q => q.deed)) camp.deedWeek = camp.week;

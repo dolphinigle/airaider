@@ -4,7 +4,7 @@ import { choices, clone, newGame, step } from '../src/engine/index';
 import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Command, GameState, Quest } from '../src/engine/types';
-import { deedFits, lengthXp, makeQuest, newBoard, questLine, questValue, ticketValue } from '../src/engine/campaign/board';
+import { boardLengths, deedFits, lengthXp, makeQuest, newBoard, questLine, questValue, ticketValue } from '../src/engine/campaign/board';
 import { actsFront, beneath, levelUpPicks, checkNeed, levelUp, levelsReady, passChance, questXp, xpMult, xpToNext } from '../src/engine/campaign/career';
 import { afterQuestFight, depart, enterNode } from '../src/engine/campaign/run';
 import { fightChoices, fightStep } from '../src/engine/fight';
@@ -71,10 +71,13 @@ describe('the board (quests.md, D-0122)', () => {
       expect(q.expires).toBeLessThanOrEqual(3);
     }
   });
-  it('Tier III: squads of 4, one Short, one Medium and one Long a week (D-0245); 3★ appears, never 4★', () => {
+  it('squads of 4: Shorts until IV, a Medium from IV, a Marathon from VII (D-0260); III: 3★ appears, never 4★', () => {
     const qs = quests(3, [1, 2, 6], 80);
     expect(qs.every(q => q.size === 4)).toBe(true);
-    for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length).sort()).toEqual(['Marathon', 'Medium', 'Short']);
+    for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length)).toEqual(['Short', 'Short', 'Short']);
+    expect(boardLengths(seedRng(1), 4, 4).sort()).toEqual(['Medium', 'Short', 'Short']);
+    expect(boardLengths(seedRng(1), 4, 7).sort()).toEqual(['Marathon', 'Medium', 'Short']);
+    expect(boardLengths(seedRng(1), 3, 9)).toEqual(['Short', 'Short', 'Short']);
     expect(qs.some(q => q.star === 3)).toBe(true);
     expect(qs.every(q => q.star <= 3)).toBe(true);
   });
@@ -115,13 +118,13 @@ describe('the board (quests.md, D-0122)', () => {
   });
   it('a deed quest shows up while the next deed is unmet, at least every 2 weeks (D-0134)', () => {
     const s = fresh(5), k = camp(s);
-    k.tier = 3; k.week = 3; k.deedWeek = 0; // next: IV, win a 2★ Medium quest
+    k.tier = 3; k.week = 3; k.deedWeek = 0; // next: IV, win a 3★ quest (D-0260)
     const b = newBoard(s.rng, k);
-    expect(b.some(q => q.deed && q.star >= 2 && q.length !== 'Short')).toBe(true);
+    expect(b.some(q => q.deed && q.star >= 3)).toBe(true);
     expect(k.deedWeek).toBe(3);
     k.tier = 4; k.week = 5;
     const b5 = newBoard(s.rng, k);
-    expect(b5.some(q => q.deed && q.length === 'Marathon' && q.level >= 5)).toBe(true);
+    expect(b5.some(q => q.deed && q.length === 'Medium' && q.level >= 5)).toBe(true); // D-0260: no Marathon before VII
     expect(deedFits(5, { level: 5, star: 1, length: 'Marathon' })).toBe(true);
     expect(deedFits(5, { level: 4, star: 3, length: 'Marathon' })).toBe(false);
     expect(deedFits(7, { level: 7, star: 1, length: 'Marathon' })).toBe(false);

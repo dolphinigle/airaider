@@ -10,6 +10,7 @@ import { unitHooks } from './data/hooks';
 import { order } from './fight/core';
 import type { Choice, Command, FightKind, GameEvent, GameState, NewGameOpts, Skirmish, StepResult, Unit } from './types';
 import { campaignChoices, campaignStep, newCampaign } from './campaign';
+import { autoPrestige } from './base';
 import { applyAiText, pruneAi } from './text/ai';
 
 export * from './types';
@@ -71,7 +72,7 @@ export function step(input: GameState, cmd: Command): StepResult {
   }
   if (!choices(input).some(c => sameCmd(c.cmd, cmd))) return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   const state = clone(input), events: GameEvent[] = [];
-  if (state.mode === 'campaign') { campaignStep(state, cmd, events); pruneAi(state); }
+  if (state.mode === 'campaign') { campaignStep(state, cmd, events); autoPrestige(state, events); pruneAi(state); }
   else if (cmd.t === 'newFight') {
     const sk = state.skirmish!;
     if (cmd.fresh) {
