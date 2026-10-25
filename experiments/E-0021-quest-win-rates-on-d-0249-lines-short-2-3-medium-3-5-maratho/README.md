@@ -47,11 +47,11 @@ One boss fight, fresh squad of 4:
 - Rooms with a fresh squad win 100% at every level. Bosses were far over size: since the ability-budget retune (E-0019) squads hit less, and bosses were never re-sized.
 - With no retreat, losses become wipes (3–4 deaths a quest), so the auto-player's caution is not what loses these quests: the fights do.
 - Attrition is steep: 3 hallway fights already cost a quarter of the wins (Short 5: 58%, 85% without retreats), and a boss after them finishes the squad.
-- A 25% heal cap helps little: most random squads carry no strong healer.
+- A 25% heal cap helps little: most random squads carry no strong healer. Re-run with every squad carrying an equipped ally heal (`--healer`, 25% cap, `out/heal25-healer.md`; designer: assume each squad has healing): Short 83 / 88 / 73 / 38%, Medium 60 / 10 / 3%, Marathon 38 / 15 / 8%; all 70 / 24 / 20%. A healer lifts Short Lv 5 (58 → 73%) but not a boss after 3 fights.
 
 ## Verdict
 
-Boss HP 1 pack and escort 0.5 are now the build (D-0117's working numbers; Claude's). D-0249's Short and the Lv 1–3 lines are fine. Medium from Lv 4 (3 + boss) and the Marathon from Lv 4 stay under about 10%, because a boss after 3 fights with no recovery kills the squad. The levers left: a heal between fights (D-0172 removed it; the designer's), fewer fights before the boss, a second healing point, or lighter hallways. The level slope (P8, Lv 8 always worst) adds to it.
+Boss HP 1 pack, escort 0.5 and a 25% heal cap are now the build (D-0117's working numbers; Claude's). D-0249's Short and the Lv 1–3 lines are fine. Medium from Lv 4 (3 + boss) and the Marathon from Lv 4 stay under about 10%, because a boss after 3 fights with no recovery kills the squad. The levers left: a heal between fights (D-0172 removed it; the designer's), fewer fights before the boss, a second healing point, or lighter hallways. The level slope (P8, Lv 8 always worst) adds to it.
 
 ## Next
 
