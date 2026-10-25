@@ -209,6 +209,15 @@
 .trn-lv small { font-size: 12px; }
 .trn-coins { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--ink-mute); }
 .trn-coins span { margin-left: 6px; }
+.stat-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0; }
+.sp-coin { padding: 4px 9px; border-radius: 999px; font-size: 13px; font-weight: 700; color: #3a2606; background: radial-gradient(circle at 35% 30%, #ffe9a8, #e0a93a); border: 1px solid #b07a1c; white-space: nowrap; }
+.stat-pick .sp-plus { color: var(--ink-mute); }
+.sp-stat { padding: 5px 10px; border-radius: 7px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; color: #ffe3a0; background: rgba(60, 44, 20, 0.6); border: 1px solid rgba(255, 210, 120, 0.45); }
+.sp-stat:hover:not(:disabled), .sp-stat:focus-visible { border-color: #ffd278; background: rgba(90, 64, 24, 0.8); }
+.sp-stat.on, .sp-stat.on:hover:not(:disabled) { color: #10210f; background: #8fe39f; border-color: #8fe39f; }
+.sp-stat.go { color: #10210f; background: #8fe39f; border-color: #6ee08a; }
+.sp-stat.go:hover:not(:disabled) { background: #b3f0be; }
+.sp-stat:disabled { opacity: 0.45; cursor: default; }
 .ccoin.still { width: 30px; height: 30px; font-size: 12px; font-style: normal; animation: none; color: #5a3a08; }
 .trn-skills { display: flex; flex-direction: column; gap: 3px; max-width: 420px; }
 .trn-skills .ms-skill small { color: #b9f5c6; font-size: 12px; text-align: right; }

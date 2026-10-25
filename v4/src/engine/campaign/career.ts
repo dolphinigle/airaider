@@ -8,7 +8,7 @@ import type { Ability, Career, Stat, Unit } from '../types';
 import { ability } from '../data/abilities';
 import { applyMods } from '../data/abilityMods';
 import { CHECK_SKILLS, SKILLS } from '../data/abilities';
-import { STYLE_EMOJI, baseMaxHp, equipFour, generateMerc, levelUpStats, mercKit, NAMES, skillLevelAt, type MercGenOpts } from '../data/mercgen';
+import { STYLE_EMOJI, baseMaxHp, equipFour, generateMerc, levelPlan, mercKit, NAMES, seedOf, skillLevelAt, type MercGenOpts } from '../data/mercgen';
 import * as T from '../text';
 import { H } from '../fight/hooks';
 import { stat } from '../fight/core';
@@ -21,7 +21,9 @@ const C = P.camp;
 export const actsFront = (u: Unit): boolean => u.abilities.some(a => u.equipped.includes(a.id) && !!a.hit && a.from.some(r => r <= 2));
 
 export function newMerc(rng: RngState, id: string, star: number, taken: Set<string>, facts: Partial<MercGenOpts> = {}): Unit {
+  const seed = seedOf(rng); // D-0252: read from the dice state, drawing nothing
   const { unit, info } = generateMerc(rng, { ...facts, id, level: 1, star, offers: true });
+  info.seed = seed;
   if (taken.has(unit.name)) { // names stay unique in the roster, so every line says who
     const free = (NAMES[info.people ?? info.race] ?? NAMES.western!).filter(n => !taken.has(n));
     unit.name = free.length ? R.pick(rng, free) : `${unit.name} ${id.slice(1)}`;
@@ -135,12 +137,24 @@ export function pickOffer(u: Unit, name: string): { name: string; star: number; 
   return { name, star: k.star, first: cards[0] ?? null, cards };
 }
 
-/** one level up, paid from banked XP: three stat coins, the picked skill, every skill follows the merc's level (D-0244), kit rebuilt */
-export function levelUp(rng: RngState, u: Unit, pick?: string): string[] {
+/** the merc's seed (D-0252); a merc from an older save takes one from its id and starting stats */
+const mercSeed = (u: Unit): number => u.career!.info.seed ?? seedOf([...u.id].map(ch => ch.charCodeAt(0)).concat(Object.values(u.career!.stats0 ?? u.stats!)));
+/** the next level up's two rolled coins and the three stats offered for the third (D-0252) */
+export const levelOffer = (u: Unit): { coins: Stat[]; offer: Stat[] } => levelPlan(mercSeed(u), u.level + 1, u.career!.info.talents);
+/** the auto-player's pick: the offered stat the main battle skill uses, else CON (HP), else the first offered */
+export function bestLevelStat(u: Unit): Stat {
+  const { offer } = levelOffer(u), main = u.career!.info.battle[0]?.name, attrs = main ? SKILLS[main]?.attrs ?? [] : [];
+  return offer.find(s => attrs.includes(s)) ?? (offer.includes('CON') ? 'CON' : offer[0]!);
+}
+
+/** one level up, paid from banked XP: two rolled coins and the picked third (D-0252), the picked skill, every skill follows the merc's level (D-0244), kit rebuilt */
+export function levelUp(u: Unit, pick?: string, stat?: Stat): string[] {
   const c = u.career!, lines: string[] = [];
+  const plan = levelOffer(u), third = stat && plan.offer.includes(stat) ? stat : bestLevelStat(u);
   c.xp -= xpToNext(u.level);
   u.level++;
-  const coins = levelUpStats(rng, u.stats!, c.info.talents);
+  const coins = [...plan.coins, third];
+  for (const s of coins) u.stats![s]++;
   lines.push(`${u.name} reaches Lv ${u.level}! +1 ${coins.join(', +1 ')}.`);
   if (pick && u.level === 3) {
     const k = c.info.lv3Rolled?.find(x => x.name === pick);

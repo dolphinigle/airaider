@@ -3,13 +3,13 @@ import { describe, expect, it } from 'vitest';
 import { choices, clone, newGame, step } from '../src/engine/index';
 import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
-import type { Campaign, Choice, Command, GameState, Material, Unit } from '../src/engine/types';
+import type { Campaign, Choice, Command, GameState, Material, Stat, Unit } from '../src/engine/types';
 import {
   calmPrice, forgePrice, hirePrice, prestigePrice, restock, trainPrice, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
 } from '../src/engine/base';
 import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
-import { levelUpPicks, levelsReady, xpToNext } from '../src/engine/campaign/career';
+import { levelOffer, levelUpPicks, levelsReady, xpToNext } from '../src/engine/campaign/career';
 import { makeTicket } from '../src/engine/campaign/board';
 import { coinsFor } from '../src/engine/fight/damage';
 import { stat } from '../src/engine/fight/core';
@@ -94,12 +94,34 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     s = open(s, 'Training Hall');
     s = doCmd(s, choices(s).find(x => x.cmd.t === 'levelUp')!.cmd);
     const picks = choices(s).filter(x => x.cmd.t === 'levelUp');
-    expect(picks).toHaveLength(3);
+    expect(picks).toHaveLength(9); // 3 skills × 3 offered stats (D-0252)
+    expect(new Set(picks.map(c => (c.cmd as { pick: string }).pick)).size).toBe(3);
     s = doCmd(s, picks[1]!.cmd);
     const v = camp(s).roster[0]!, name = (picks[1]!.cmd as { pick: string }).pick;
     expect(v.level).toBe(3);
     expect(v.skills![name]!.level).toBe(2); // D-0244: the Lv 3 battle skill starts at 2
     expect(levelUpPicks({ ...v, level: 2 })).toEqual([]); // a star-up reset never offers it again
+  });
+  it('D-0252: the third coin is the player\'s pick of three; the offer is fixed by the merc\'s seed', () => {
+    let s = shop(7, 1000);
+    const u = camp(s).roster[0]!;
+    u.career!.xp = xpToNext(1);
+    const plan = levelOffer(u);
+    expect(plan.coins).toHaveLength(2);
+    expect(plan.offer).toHaveLength(3);
+    expect(plan.offer.some(x => plan.coins.includes(x))).toBe(false); // still at most one coin per stat
+    s = open(s, 'Training Hall');
+    const lv = choices(s).filter(x => x.cmd.t === 'levelUp');
+    expect(lv.map(c => (c.cmd as { stat: string }).stat).sort()).toEqual([...plan.offer].sort());
+    const pick = lv[2]!.cmd as { stat: Stat }, before = { ...camp(s).roster[0]!.stats! };
+    s = doCmd(s, lv[2]!.cmd);
+    const after = camp(s).roster[0]!.stats!;
+    for (const st of [...plan.coins, pick.stat]) expect(after[st]).toBe(before[st] + 1);
+    expect(Object.values(after).reduce((a, b) => a + b, 0)).toBe(Object.values(before).reduce((a, b) => a + b, 0) + 3);
+    // the same seed always deals the same offer: a second campaign from the same seed agrees
+    const t = shop(7, 1000), w = camp(t).roster[0]!;
+    w.career!.xp = xpToNext(1);
+    expect(levelOffer(w)).toEqual(plan);
   });
   it('the player picks the four: equip toggles stick through a level up', () => {
     let s = shop(6, 1000);

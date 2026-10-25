@@ -5,7 +5,7 @@
 
 import type { Ability, DamageType, Rank, Stat, Stats, Unit, WeaponStyle } from '../types';
 import { P } from '../params';
-import { chance, float, pick, shuffle, weighted, type RngState } from '../rng';
+import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
 import { applyMods, rollModCount, rollMods } from './abilityMods';
 import { mercHpRaw, roundMaxHp } from './hp';
@@ -74,6 +74,7 @@ export interface MercInfo {
   background: string; traits: string[];
   battle: MercSkillInfo[]; checks: MercSkillInfo[]; lv3Offer: string[]; lv5Offer: string[];
   bloodline: DamageType | null;
+  seed?: number;                 // campaign: the merc's own seed; fixes every level up's coins and stat offer (D-0252)
   lv3Rolled?: MercSkillInfo[];   // campaign: the Lv 3 offer's skills with stars and pre-rolled abilities (D-0104)
   lv5Rolled?: MercSkillInfo[];   // campaign: the Lv 5 offer's check skills with stars
   deal?: { battle: string[]; check: string[] }; // D-0114: the dealt skills the picks came from (the AI's menu, step 4)
@@ -109,6 +110,22 @@ export function levelUpStats(rng: RngState, stats: Stats, [t1, t2]: [Stat, Stat]
   got.add(rand());
   for (const s of got) stats[s]++;
   return [...got];
+}
+
+/** a seed from a dice state, drawing nothing (D-0252: a merc's seed must not shift the campaign's rolls) */
+export const seedOf = (r: readonly number[]): number => r.reduce((h, x) => Math.imul(h ^ x, 0x01000193) >>> 0, 0x811c9dc5);
+/**
+ * D-0252: a level up's two rolled coins (D-0018's first two) and the three stats offered for the third, out of the four the coins missed.
+ * Fixed by the merc's seed and the level reached: no reload or order of play changes it.
+ */
+export function levelPlan(seed: number, level: number, talents: [Stat, Stat]): { coins: Stat[]; offer: Stat[] } {
+  const rng = seedRng(seedOf([seed, level]));
+  const got: Stat[] = [], rand = (): Stat => pick(rng, STATS.filter(s => !got.includes(s)));
+  const [t1, t2] = talents;
+  if (t1 === t2) { got.push(t1); got.push(rand()); }
+  else { const [a, b] = chance(rng, 0.5) ? [t1, t2] : [t2, t1]; got.push(a); got.push(chance(rng, 0.5) ? b : rand()); }
+  const offer = shuffle(rng, STATS.filter(s => !got.includes(s))).slice(0, 3);
+  return { coins: got, offer: STATS.filter(s => offer.includes(s)) };
 }
 
 /** D-0244: levels a skill trails the merc by: the starting skills none, the Lv 3 battle skill 1, the Lv 5 check skill 2 */

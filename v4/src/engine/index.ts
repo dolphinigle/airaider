@@ -15,7 +15,7 @@ import { applyAiText, pruneAi } from './text/ai';
 export * from './types';
 export { P } from './params';
 export { able, findQuest } from './campaign';
-export { checkCoins, checkHeads, checkNeed, beneath, levelUpPicks, levelsReady, nextLevelGain, passChance, pickOffer, skillLevel, xpToNext } from './campaign/career';
+export { bestLevelStat, checkCoins, checkHeads, checkNeed, beneath, levelOffer, levelUpPicks, levelsReady, nextLevelGain, passChance, pickOffer, skillLevel, xpToNext } from './campaign/career';
 export { deedMet, deedText, roman, squadSize, TITLES } from './campaign/board';
 export { kitCoinCap } from './fight/damage';
 export { abilityAttrText, abilitySkillText, coinBreakdown, skillAttrs, skillAttrText, skillWithAttr, type CoinBreakdown } from './coins';

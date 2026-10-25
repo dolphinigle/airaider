@@ -281,7 +281,7 @@ describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
       const s = fresh(seed), k = camp(s);
       for (const u of k.roster) {
         u.career!.xp += 100;
-        levelUp(s.rng, u);
+        levelUp(u);
         expect(Object.values(u.skills!).map(x => x.level)).toEqual([2, 2]);
         expect(Object.values(u.career!.checks)).toEqual([2, 2]);
         expect(u.abilities.length).toBeGreaterThanOrEqual(4);
@@ -294,7 +294,7 @@ describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
     for (let lv = 2; lv <= 10; lv++) {
       u.career!.xp += 100000;
       const picks = levelUpPicks(u), had = cards();
-      levelUp(s.rng, u, picks[0]);
+      levelUp(u, picks[0]);
       const [b1, b2, b3] = u.career!.info.battle.map(x => u.skills![x.name]!.level);
       expect([b1, b2]).toEqual([lv, lv]);
       if (lv >= 3) expect(b3).toBe(lv - 1);

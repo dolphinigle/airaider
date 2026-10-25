@@ -3,7 +3,7 @@
 
 import { FAMILIES } from '../engine/data/foes';
 import { TRAITS } from '../engine/data/traits';
-import { abilityEstimate, abilitySkillText, coinBreakdown, skillAttrText, skillWithAttr, beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
+import { abilityEstimate, abilitySkillText, coinBreakdown, skillAttrText, skillWithAttr, beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelOffer, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
 import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Unit } from '../engine/types';
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
 import {
@@ -252,6 +252,7 @@ function mercDetail(u: Unit): string[] {
   const cs = (i?.checks ?? []).map(k => `${SKILL_EMOJI[k.name] ?? ''}${skillName(u, k.name)} Lv ${c?.checks[k.name] ?? 0} ${stars(k.star)}`);
   const out = [`  Stats: ${st} · ❤ ${u.maxHp} max HP`, `  Battle: ${bs.join(' · ')}`, `  Checks: ${cs.join(' · ')}`];
   const picks = u.career && levelsReady(u) ? levelUpPicks(u) : [];
+  if (u.career && levelsReady(u)) { const o = levelOffer(u); out.push(`  Lv ${u.level + 1} level up: +1 ${o.coins.join(', +1 ')}, and +1 to one you pick: ${o.offer.join(' / ')}`); } // D-0252
   if (picks.length) { // revealed at the pick (D-0104)
     out.push(`  Lv ${u.level + 1} pick, 1 of 3:`);
     for (const p of picks) {

@@ -2,7 +2,7 @@
 // the way a player reads the roster and the board. Pure, so the smoke tests use it too.
 
 import { P, able, actionOf, beds, beneath, busy, findQuest, shortHanded, squadSize } from '../engine/index';
-import { actsFront } from '../engine/campaign/career';
+import { actsFront, bestLevelStat } from '../engine/campaign/career';
 import type { Campaign, Choice, FightState, GameState, Quest, Unit } from '../engine/types';
 
 const avg = (r?: [number, number]): number => (r ? (r[0] + r[1]) / 2 : 0);
@@ -204,7 +204,8 @@ export function campaignPick(s: GameState, cs: Choice[], mem: AutoMem): Choice |
       const seats = P.base.slots + P.base.slotsPer * ((k.buildings.Tavern ?? 1) - 1);
       const tav = living(k).filter(u => u.stress >= TAVERN_AT + 10).sort((a, b) => b.stress - a.stress).slice(0, seats).reduce((a, u) => a + Math.round(P.base.calm * pL(u.level)), 0);
       const n = living(k).length, room = n < beds(k), short = shortHanded(k), spare = (c: Choice, keep: number): boolean => k.gold - priceIn(c) >= (short ? 0 : keep + tav);
-      const act = by(c => c.cmd.t === 'levelUp')
+      const act = by(c => c.cmd.t === 'levelUp' && c.cmd.stat === bestLevelStat(k.roster.find(u => u.id === (c.cmd as { merc: string }).merc)!)) // D-0252: the main skill's stat
+        ?? by(c => c.cmd.t === 'levelUp')
         ?? by(c => c.cmd.t === 'prestige' && n >= squadSize(k.tier + 1) + BENCH) // a bench before bigger squads
         ?? by(c => c.cmd.t === 'pull' && (room || (k.tickets[c.cmd.ticket]?.kind === 'material')))
         ?? by(c => c.cmd.t === 'accept' && (k.pending?.find(p => p.id === (c.cmd as { pending: number }).pending)?.kind === 'material' || room) && spare(c, 5))

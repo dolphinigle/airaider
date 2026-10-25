@@ -600,7 +600,7 @@ export type Command =
   | { t: 'depart' } | { t: 'back' }
   | { t: 'node' }                                 // quest: go to the next node
   | { t: 'reorder'; a: string; b: string }        // quest, between nodes: swap two goers, free (working)
-  | { t: 'levelUp'; merc: string; pick?: string } // a merc's Level up (Training Hall in step 3; free for now); pick = the Lv 3 / Lv 5 skill
+  | { t: 'levelUp'; merc: string; pick?: string; stat?: Stat } // a merc's Level up at the Training Hall; pick = the Lv 3 / Lv 5 skill; stat = the picked third coin (D-0252)
   | { t: 'continue' }                             // result → shop phase → next week
   // --- step 3: the base (base.md, equipment.md)
   | { t: 'open'; place: string | null }           // open a screen: a building, 'merc:<id>', 'Prestige'; null = back to the base

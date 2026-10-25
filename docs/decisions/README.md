@@ -24,7 +24,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0015](D-0015-talents-at-level-up-a-free-extra-coin-on-heads.md) | Talents at level up: a free extra coin on heads | rejected | designer | 2026-10-21 |
 | [D-0016](D-0016-stats-grow-at-random-led-by-talents-level-ups-unlock-skills.md) | Stats grow at random, led by talents; level ups unlock skills | superseded → D-0018 | designer | 2026-10-21 |
 | [D-0017](D-0017-skill-unlocks-every-3-levels-pick-1-of-2-rolled-at-recruitme.md) | Skill unlocks: every 3 levels, pick 1 of 2, rolled at recruitment | superseded → D-0020 | designer | 2026-10-21 |
-| [D-0018](D-0018-stat-growth-always-three-coins-per-level-led-by-talents.md) | Stat growth: always three coins per level, led by talents | accepted | designer | 2026-10-21 |
+| [D-0018](D-0018-stat-growth-always-three-coins-per-level-led-by-talents.md) | Stat growth: always three coins per level, led by talents | accepted → D-0252 | designer | 2026-10-21 |
 | [D-0019](D-0019-a-test-pools-one-two-or-rarely-three-stats.md) | A test pools one, two, or rarely three stats | accepted | designer | 2026-10-21 |
 | [D-0020](D-0020-skill-unlocks-every-3-levels-pick-1-of-2-hidden-until-the-le.md) | Skill unlocks: every 3 levels, pick 1 of 2, hidden until the level up | superseded → D-0035 | designer | 2026-10-21 |
 | [D-0021](D-0021-core-skills-ai-names-the-exact-skill-and-maps-it-to-one.md) | Core skills; AI names the exact skill and maps it to one | accepted | designer | 2026-10-21 |
@@ -258,4 +258,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0249](D-0249-short-2-3-fights-medium-3-5-long-becomes-the-marathon-5-8-wi.md) | "Short 2-3 fights, Medium 3-5, Long becomes the Marathon (5-8) with a healing point midway" | accepted | designer | 2026-10-25 |
 | [D-0250](D-0250-sprite-sets-will-need-more-poses-than-base-attacking-and-dam.md) | "Sprite sets will need more poses than base, attacking and damaged (a buffing pose first); not in v4 for now" | accepted | designer | 2026-10-25 |
 | [D-0251](D-0251-merc-names-come-from-the-engine-s-lists-not-the-ai.md) | Merc names come from the engine's lists, not the AI | accepted | designer | 2026-10-25 |
+| [D-0252](D-0252-each-level-up-the-player-picks-one-of-three-offered-stats-of.md) | "Each level up the player picks one of three offered stats; offers fixed by the merc's seed" | accepted | designer | 2026-10-25 |
 <!-- index:end -->

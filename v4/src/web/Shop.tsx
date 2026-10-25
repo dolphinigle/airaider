@@ -1,8 +1,8 @@
 // The base's building screens (DD's hamlet interiors), the merc sheet, and the reveal moments (level up, gacha pull, forge, hone,
 // Prestige, a new week). Renders state, choices() and events only; a reveal diffs the state before and after the command.
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
-import { P, skillLabel, levelsReady, nextLevelGain, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
-import type { Ability, Campaign as Camp, Choice, Command, GameEvent, GameState, Kit, Material, Pending, Ticket, Unit } from '../engine/types';
+import { P, bestLevelStat, skillLabel, levelOffer, levelsReady, nextLevelGain, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
+import type { Ability, Campaign as Camp, Choice, Command, GameEvent, GameState, Kit, Material, Pending, Stat, Ticket, Unit } from '../engine/types';
 import { TRAITS } from '../engine/data/traits';
 import { INJURIES } from '../engine/data/injuries';
 import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
@@ -116,6 +116,9 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
   const live = cs.length > 0 && !u.dead;
   const equipC = (id: string) => cs.find(c => c.cmd.t === 'equip' && c.cmd.ability === id);
   const lvls = cs.filter(c => c.cmd.t === 'levelUp');
+  const lvPicks = [...new Set(lvls.flatMap(c => (c.cmd.t === 'levelUp' && c.cmd.pick ? [c.cmd.pick] : [])))];
+  const [lvSel, setLvSel] = useState<Stat | null>(null);
+  useEffect(() => setLvSel(lvls.length && u.career ? bestLevelStat(u) : null), [u.id, u.level, lvls.length]);
   const wears = cs.filter(c => c.cmd.t === 'wear');
   const stUps = cs.filter(c => c.cmd.t === 'starUp');
   const eq = u.equipped.map(id => u.abilities.find(a => a.id === id)).filter((a): a is Ability => !!a);
@@ -154,8 +157,10 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         {u.career?.line && <div className="ms-desc" title={u.career.image}><AiText id={aiId.recruit(u.id)}>“{u.career.line}”</AiText></div>}
         {lvls.length > 0 && (
           <div className="ms-lvup">
-            <span className="msl-h">⬆ Lv {u.level + 1} · <Coin n={trainPrice(u)} />{lvls.length > 1 ? ' · learn one:' : ''}</span>
-            {lvls.map(c => <button key={c.id} className="btn-main glow" onClick={() => onPick(c)}>{c.cmd.t === 'levelUp' && c.cmd.pick ? <><span className="emo">{skillEmo(c.cmd.pick)}</span> {c.cmd.pick}<AttrTag skill={c.cmd.pick} /></> : 'Level up'}</button>)}
+            <span className="msl-h">⬆ Lv {u.level + 1} · <Coin n={trainPrice(u)} /></span>
+            <StatPick u={u} list={lvls} sel={lvSel} onSel={lvPicks.length ? setLvSel : undefined} onPick={onPick} />
+            {lvPicks.length > 0 && <span className="msl-h">learn one:</span>}
+            {lvPicks.map(k => { const c = lvls.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k && x.cmd.stat === lvSel); return c && <button key={k} className="btn-main glow" onClick={() => onPick(c)}><span className="emo">{skillEmo(k)}</span> {k}<AttrTag skill={k} /></button>; })}
           </div>
         )}
         {!u.dead && <div className="ms-vitals"><div><label>HP</label><HpBar u={u} /></div><div><label>Stress {u.stress}</label><Pips stress={u.stress} /></div></div>}
@@ -260,10 +265,32 @@ function SkillName({ u, k }: { u: Unit; k: string }) {
 
 // ------------------------------------------------------------ Training Hall: level ups and the Lv 3 / Lv 5 skill pick
 
+/**
+ * D-0252: the level up's two rolled coins, then the three offered stats. With no skill pick, each stat button levels up at once;
+ * with one (onSel), the buttons choose the stat and the skill card levels up.
+ */
+function StatPick({ u, list, sel, onSel, onPick }: { u: Unit; list: Choice[]; sel: Stat | null; onSel?: (s: Stat) => void; onPick: Pick }) {
+  if (!u.career) return null;
+  const { coins, offer } = levelOffer(u);
+  return (
+    <div className="stat-pick">
+      {coins.map(st => <span key={st} className="sp-coin" title={`${STAT_NAME[st]}: rolled`}>+1 {st}</span>)}
+      <span className="sp-plus">+</span>
+      {offer.map(st => {
+        const c = list.find(x => x.cmd.t === 'levelUp' && x.cmd.stat === st && !x.cmd.pick);
+        if (onSel) return <button key={st} className={`sp-stat ${sel === st ? 'on' : ''}`} aria-pressed={sel === st} title={STAT_NAME[st]} onClick={() => onSel(st)}>+1 {st}</button>;
+        return <button key={st} className="sp-stat go" disabled={!c} title={`Level up with +1 ${STAT_NAME[st]}`} onClick={() => c && onPick(c)}>+1 {st}</button>;
+      })}
+    </div>
+  );
+}
+
 export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m: Manifest | null; onPick: Pick }) {
   const openInfo = useAbilityInfo();
   const live = camp.roster.filter(u => !u.dead);
   const ready = live.filter(u => levelsReady(u) > 0), rest = live.filter(u => !levelsReady(u));
+  const [sel, setSel] = useState<Record<string, Stat>>({}); // D-0252: the stat picked before the Lv 3 / Lv 5 skill
+  useEffect(() => setSel({}), [ready.map(u => `${u.id}:${u.level}`).join()]);
   return (
     <div className="trn">
       {ready.length === 0 && <div className="bs-empty">No merc has the XP for a level up yet. Won quests bring XP.</div>}
@@ -271,7 +298,8 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
         {ready.map(u => {
           const list = cs.filter(c => c.cmd.t === 'levelUp' && c.cmd.merc === u.id);
           const picks = list.filter(c => c.cmd.t === 'levelUp' && c.cmd.pick);
-          const plain = list.find(c => c.cmd.t === 'levelUp' && !c.cmd.pick);
+          const plain = list.some(c => c.cmd.t === 'levelUp' && !c.cmd.pick);
+          const statSel = sel[u.id] ?? (u.career ? bestLevelStat(u) : null);
           const info = u.career?.info;
           const rolled = u.level + 1 === 3 ? info?.lv3Rolled : info?.lv5Rolled;
           return (
@@ -280,8 +308,8 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
               <div className="trn-main">
                 <div className="trn-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
                 <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span><Coin n={trainPrice(u)} />{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
-                <div className="trn-coins" title={`Each level up: +1 to three stats, picked at random but leaning to the talents (${info?.talents.join(', ')}). More HP, and every skill rises with the merc's level.`}>{[0, 1, 2].map(i => <i key={i} className="ccoin heads still">+1</i>)}<span>3 stat coins · talents {info?.talents.join(' / ')}</span></div>
-                {plain && <button className="btn-main glow" onClick={() => onPick(plain)}>⬆ Level up</button>}
+                <div className="trn-coins" title={`Each level up: +1 to three stats. Two are rolled, leaning to the talents (${info?.talents.join(', ')}); you pick the third from three. More HP, and every skill rises with the merc's level.`}><span>talents {info?.talents.join(' / ')} · {plain || !list.length ? 'level up and +1 to one you pick:' : 'pick a stat, then a skill:'}</span></div>
+                <StatPick u={u} list={list} sel={statSel} onSel={plain || !list.length ? undefined : st => setSel(x => ({ ...x, [u.id]: st }))} onPick={onPick} />
                 {!list.length && <div className="trn-why">{camp.phase === 'shop' ? 'Not enough gold.' : 'Level ups happen in the shop phase, after the quest.'}</div>}
               </div>
               {!(picks.length > 0 || (rolled && !list.length && (u.level + 1 === 3 || u.level + 1 === 5))) && (
@@ -299,7 +327,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                   <div className="trn-pick-h">Lv {u.level + 1}: learn one new {u.level + 1 === 5 ? 'check' : 'battle'} skill</div>
                   <div className="trn-pick-row">
                     {(rolled ?? []).map(k => {
-                      const c = picks.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k.name);
+                      const c = picks.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k.name && x.cmd.stat === statSel);
                       const o = pickOffer(u, k.name), cards = o?.cards ?? [], first = cards[0] ?? null; // D-0104 → D-0244: the pick shows the star and the two cards it comes with
                       return (
                         <button key={k.name} className={`pick-card s${starTier(k.star)}`} aria-disabled={!c} onClick={() => c && onPick(c)} {...(first ? pressHandlers(openInfo, { u, ab: first }) : {})}>

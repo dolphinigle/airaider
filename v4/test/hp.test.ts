@@ -27,11 +27,11 @@ describe('D-0213 merc max HP', () => {
     u.career!.xp = 1e6;
     u.hp = u.maxHp - 5;
     const was = u.maxHp;
-    levelUp(seedRng(6), u);
+    levelUp(u);
     expect(u.level).toBe(2);
     expect(u.maxHp).toBeGreaterThan(was);
     expect(u.hp).toBe(u.maxHp - 5);
-    for (let i = 0; i < 8; i++) levelUp(seedRng(7 + i), u);
+    for (let i = 0; i < 8; i++) levelUp(u);
     const high = u.maxHp;
     u.hp = 3; u.level = 1; rebuild(u);
     expect(u.maxHp).toBeLessThan(high);

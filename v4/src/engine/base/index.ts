@@ -7,7 +7,7 @@ import * as R from '../rng';
 import type { RngState } from '../rng';
 import type { BuildingKey, Campaign, Choice, Command, GameEvent, GameState, MercAction, Quest, QuestOutcome, ShopItem, Unit } from '../types';
 import { Pv, newBoard, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
-import { levelUp, levelUpPicks, levelsReady, pickOffer, rebuild, skillsFollow } from '../campaign/career';
+import { levelOffer, levelUp, levelUpPicks, levelsReady, pickOffer, rebuild, skillsFollow } from '../campaign/career';
 import { H } from '../fight/hooks';
 import { addStress } from '../fight/damage';
 import { newFightState } from '../fight/setup';
@@ -218,9 +218,12 @@ function levelChoices(camp: Campaign, only?: Unit): Choice[] {
   const out: Choice[] = [];
   for (const u of only ? [only] : camp.roster) {
     if (u.dead || !levelsReady(u) || camp.gold < trainPrice(u)) continue;
-    const picks = levelUpPicks(u), n = num(camp, u), price = trainPrice(u);
-    if (picks.length) picks.forEach((p, i) => out.push({ id: `lv${n}${'abc'[i]}`, label: `Level up ${u.name} to Lv ${u.level + 1} (${price} gold), learn ${offerText(u, p)}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, pick: p } }));
-    else out.push({ id: `lv${n}`, label: `Level up ${u.name} to Lv ${u.level + 1} (${price} gold)`, group: 'level', cmd: { t: 'levelUp', merc: u.id } });
+    const picks = levelUpPicks(u), n = num(camp, u), price = trainPrice(u), { coins, offer } = levelOffer(u);
+    const head = `Level up ${u.name} to Lv ${u.level + 1} (${price} gold): +1 ${coins.join(', +1 ')}, and +1`;
+    for (const st of offer) { // D-0252: the third coin is the player's pick of three
+      if (picks.length) picks.forEach((p, i) => out.push({ id: `lv${n}${'abc'[i]}${st.toLowerCase()}`, label: `${head} ${st}; learn ${offerText(u, p)}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, pick: p, stat: st } }));
+      else out.push({ id: `lv${n}${st.toLowerCase()}`, label: `${head} ${st}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, stat: st } });
+    }
   }
   return out;
 }
@@ -322,7 +325,7 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       const u = byId(camp, cmd.merc), price = trainPrice(u);
       camp.gold -= price;
       ev.push({ t: 'info', text: `🎯 The Training Hall: ${price} gold.` });
-      for (const text of levelUp(r, u, cmd.pick)) ev.push({ t: 'info', text });
+      for (const text of levelUp(u, cmd.pick, cmd.stat)) ev.push({ t: 'info', text });
       return true;
     }
     case 'pull': pull(r, camp, cmd.ticket, ev); return true;

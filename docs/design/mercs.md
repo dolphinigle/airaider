@@ -110,10 +110,12 @@ Two random draws over the six stats at recruitment. They may land on the same st
 
 ## Level up
 
-**A merc level up grants attributes only** (D-0069). **Stats grow at random: exactly three coins per level, at most one per stat** (D-0018):
+**A merc level up grants attributes only** (D-0069). **Stats grow by exactly three coins per level, at most one per stat** (D-0018 → D-0252):
 1. one coin on a random talented stat;
 2. one coin on the second talented stat with a 50% chance; on a miss, or with no second talented stat, it goes to a random stat;
-3. one coin on a random stat.
+3. **the player picks the third** from three offered stats, out of the four the first two missed (D-0252, to be playtested).
+
+**Every level is fixed by the merc's own seed** (D-0252): the two rolled coins and the offer never change on a reload, and a star-up's reset replays them. A recruit that comes at a higher level starts at Lv 1 with the banked XP to level at once, so the player makes every pick.
 
 Expected gain per level: a ++ stat +1.00 (others +0.5); two + stats about +0.875 each (others about +0.42), with five stats; slightly less on the others with six.
 
