@@ -22,7 +22,12 @@ let uid = 1;
 
 function useManifest(): Manifest | null {
   const [m, setM] = useState<Manifest | null>(null);
-  useEffect(() => { void loadManifest().then(setM); }, []);
+  useEffect(() => {   // retry until the sprite list loads (a failed load would leave emoji for the session)
+    let live = true;
+    const go = () => void loadManifest().then(x => { if (!live) return; if (Object.keys(x).length) setM(x); else setTimeout(go, 2000); });
+    go();
+    return () => { live = false; };
+  }, []);
   return m;
 }
 

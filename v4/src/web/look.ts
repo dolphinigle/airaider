@@ -13,7 +13,12 @@ let manifest: Manifest | null = null;
 let loading: Promise<Manifest> | null = null;
 export function loadManifest(): Promise<Manifest> {
   if (manifest) return Promise.resolve(manifest);
-  loading ??= fetch('/sprites/manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then((m: Manifest) => (manifest = m));
+  // a failed or empty load is never cached, so the screens' hooks can retry it
+  loading ??= fetch('/sprites/manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then((m: Manifest) => {
+    if (Object.keys(m).length) manifest = m;
+    else loading = null;
+    return m;
+  });
   return loading;
 }
 
