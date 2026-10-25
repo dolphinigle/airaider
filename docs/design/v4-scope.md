@@ -107,3 +107,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0224: cards that can't carry 100 points alone are cut; every battle skill has at least 10 base cards; a third part only on rarer core cards.
 - 2026-10-25, D-0225: a card's status keeps its kind whatever element the card deals; its size follows the damage (mod texts name the status, not an element).
 - 2026-10-25, D-0226: Keen gives +50% crit chance; Keen+ stays a sure crit; the budget prices Keen at 60 and Keen+ at 1.8×.
+- 2026-10-25, D-0227: cards that give plus tokens are 3★ or higher; rarity never changes a card's budget.

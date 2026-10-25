@@ -25,4 +25,5 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **States, each turn:** Guarded and Stealth 35 with no delay (they work at once: 3 turns is a card), Taunt and Riposte 20, Marked and the rest 15.
 - **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 10; execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
 - **Out of the budget:** ability mods (the upgrades a star buys) and foes (their threat budget, [enemies.md](enemies.md)).
+- **Rarity never changes the budget.** A card that gives a plus token is 3★ or higher (D-0227).
 - **On budget** is within ±15%.
