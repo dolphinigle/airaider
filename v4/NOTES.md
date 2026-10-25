@@ -344,3 +344,8 @@ Measured with `npx tsx test/balance/run.ts --seeds 12 --weeks 20` (campaign) and
 - `ms` in the log includes the queue wait: with 6 calls and 2 slots, the third pair logs ~20–25 s. A lone call: quest ~8 s, recruit ~12 s (more output: medium effort thinks).
 - GUI: the start screen's switch is three buttons (Off / Luna / Sonnet; one the proxy cannot serve is greyed, its tooltip says why); the top bar's ✍ is a small menu with the same three. The old `on` preference reads as Luna. With nothing remembered: Luna when the proxy holds a key, else Sonnet when it found the CLI.
 - A Sonnet call that fails (not logged in, timeout, exit code, an error result) is a normal fallback; the CLI's error text lands in the log's `error`.
+
+### Check lines and the Marathon (2026-10-25, E-0022, D-0249)
+
+- Run call check lines: "what is in the way, then Someone has to and the job" with one shape sample from a skill the quest doesn't check; the atoms go into the start or a fight line. Riddle-like lines are gone (E-0022).
+- The Long is the Marathon; a `rest` node (⛺ healing point) after half its fights heals every goer to full HP, engine line only for now (D-0249).

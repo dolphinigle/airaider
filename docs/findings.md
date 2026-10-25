@@ -52,6 +52,7 @@ Rules:
 - **A paper playtest before code, then with the designer at the controls.** Playing the design by hand found 21 rule gaps in two runs (ranks in small squads, retreat timing, ticket placement, check thresholds, stress sizes) at no build cost; pinning tickets to nodes plus mid-fight retreat gave the best decisions. With the designer choosing every action and Claude resolving, one quest drew ten rulings (corpses, no HP between fights, whole numbers, ability cadence), most from moments Claude playing alone had passed over. (E-0015, E-0016)
 - **Gear as a level cap plus mods.** A kit cap of floor(13 + 1.5 × kit level) costs under 1pp on-level; one level of lag is nearly free, 2 costs 3–5pp, 4 costs 15–26pp; each mod +2pp at 3★, +4pp at 5★, and four mods still leave 5★ at 81–87%. Fight-start mods (dodge charge, opening shield) are the strongest. (E-0014, D-0155)
 - **Damage-type Defense on stacks, at one 25% step.** Letting the type's Defense cut its stack (Bleed by Physical, Burn by Fire…) gave the widest squad-per-family spread (0.30–0.75 vs 0.21–0.68 for a separate ailment stat) and no kit fell under 80% of par; kits die only at 50% resists or immunities, so keep those rare and shown. Sim, not play. (D-0180, D-0181) (E-0017)
+- **Ask for the job, not the obstacle.** Check lines read as riddles when the prompt asked only for "what stands in the way"; a two-beat shape (what is in the way, then "Someone has to" and the job) plus a shape sample from another skill made 11 of 11 lines plain at one read. (E-0022)
 
 ## Doesn't work
 

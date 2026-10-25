@@ -4,34 +4,39 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Tendai, a mercenary: human woman, ex-bandit These are the moves they fight with, each by a plain name that says what it does, then (in brackets) their weapon or school:
+Sefu, a mercenary: human woman, ex-bandit These are the moves they fight with, each by a plain name that says what it does, then (in brackets) their weapon or school:
 - Deep Lunge (Single Weapon)
 - Advancing Lunge (Single Weapon)
 - Shielding Strike (Single Weapon)
 - Exposing Slash (Single Weapon)
 - Strike and Riposte (Single Weapon)
-- Yank Forward (Dirty Fighting)
-- Exposing Strike (Dirty Fighting)
-- Strike the Debuffed (Dirty Fighting)
+- Weakening Slash (Single Weapon)
+- Blinding Dust (Dirty Fighting)
 - Slowing Trip (Dirty Fighting)
-- Strike the Marked (Dirty Fighting)
-- Consume Curses (Dark)
-- Dark Heal (Dark)
+- Weakening Cut (Dirty Fighting)
+- Stunning Strike (Dirty Fighting)
+- Two-Foe Blinding Dust (Dirty Fighting)
+- Marking Strike (Dirty Fighting)
 - Bolt the Marked (Dark)
-- Curse of Exposure (Dark)
+- Triple Curse (Dark)
+- Dark Heal (Dark)
+- Curse of Weakness (Dark)
 - Marking and Exposing Curse (Dark)
+- Blinding Curse (Dark)
+- Payback Strike (Retaliation)
+- Shoot Back at Attacker (Retaliation)
+- Taunt and Riposte (Retaliation)
+- Stunning Counter (Retaliation)
 - Strike and Riposte (Retaliation)
 - Weakening Strike Back (Retaliation)
-- Shoot Back at Attacker (Retaliation)
-- Stunning Counter (Retaliation)
-- Taunt and Riposte (Retaliation)
-- Healing Mist (Alchemy)
-- Poison Flask (Alchemy)
+- Regen and Haste Potion (Alchemy)
 - Healing Potion (Alchemy)
-- Blinding and Weakening Powder (Alchemy)
-- Fire Bomb (Alchemy)
+- Poison All Foes (Alchemy)
+- Armor-Breaking Acid (Alchemy)
+- Poison Flask (Alchemy)
+- Stunning Flask (Alchemy)
 
-moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from their weapon, their school or their old trade, that still hints at what the move does. Every name is new and different from the others.
+moves: for each move, a new name in Sefu's own voice, 1 to 3 words, built from their weapon, their school or their old trade, that still hints at what the move does. Every name is new and different from the others.
 
 === response_format json_schema (strict)
 {
@@ -59,26 +64,31 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
               "Shielding Strike (Single Weapon)",
               "Exposing Slash (Single Weapon)",
               "Strike and Riposte (Single Weapon)",
-              "Yank Forward (Dirty Fighting)",
-              "Exposing Strike (Dirty Fighting)",
-              "Strike the Debuffed (Dirty Fighting)",
+              "Weakening Slash (Single Weapon)",
+              "Blinding Dust (Dirty Fighting)",
               "Slowing Trip (Dirty Fighting)",
-              "Strike the Marked (Dirty Fighting)",
-              "Consume Curses (Dark)",
-              "Dark Heal (Dark)",
+              "Weakening Cut (Dirty Fighting)",
+              "Stunning Strike (Dirty Fighting)",
+              "Two-Foe Blinding Dust (Dirty Fighting)",
+              "Marking Strike (Dirty Fighting)",
               "Bolt the Marked (Dark)",
-              "Curse of Exposure (Dark)",
+              "Triple Curse (Dark)",
+              "Dark Heal (Dark)",
+              "Curse of Weakness (Dark)",
               "Marking and Exposing Curse (Dark)",
+              "Blinding Curse (Dark)",
+              "Payback Strike (Retaliation)",
+              "Shoot Back at Attacker (Retaliation)",
+              "Taunt and Riposte (Retaliation)",
+              "Stunning Counter (Retaliation)",
               "Strike and Riposte (Retaliation)",
               "Weakening Strike Back (Retaliation)",
-              "Shoot Back at Attacker (Retaliation)",
-              "Stunning Counter (Retaliation)",
-              "Taunt and Riposte (Retaliation)",
-              "Healing Mist (Alchemy)",
-              "Poison Flask (Alchemy)",
+              "Regen and Haste Potion (Alchemy)",
               "Healing Potion (Alchemy)",
-              "Blinding and Weakening Powder (Alchemy)",
-              "Fire Bomb (Alchemy)"
+              "Poison All Foes (Alchemy)",
+              "Armor-Breaking Acid (Alchemy)",
+              "Poison Flask (Alchemy)",
+              "Stunning Flask (Alchemy)"
             ]
           },
           "name": {
@@ -86,8 +96,8 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
           }
         }
       },
-      "minItems": 25,
-      "maxItems": 25
+      "minItems": 30,
+      "maxItems": 30
     }
   }
 }

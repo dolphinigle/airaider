@@ -22,6 +22,13 @@ const ROLE: Record<string, string> = {
   Healer: 'mends its allies', Summoner: 'calls up more foes', Fodder: 'weak, comes in numbers', Brute: 'big, slow and brutal', boss: 'the boss',
 };
 const FAIL: Record<string, string> = { hurt: '{m} gets hurt', stress: '{m} is shaken', harder: 'the next fight gets tougher' };
+/** the challenge shape sample: one per skill, the first whose skill this quest doesn't check is shown, so the model can't copy it */
+const CHALLENGE: [string, string][] = [
+  ['Athletics', 'line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank and ties off a rope." fail "{m} steps on a rotten plank and drops through."'],
+  ['Thievery', 'line "The gate is chained shut with a rusted padlock. Someone has to pick it." pass "{m} works the lock open in a few breaths." fail "{m} snaps the pick in the lock."'],
+  ['Lore', 'line "Old runes cover the sealed door. Someone has to read them." pass "{m} reads the runes aloud and the door grinds open." fail "{m} reads them wrong and the runes flare."'],
+];
+const an = (w: string): string => `${/^[AEIOU]/.test(w) ? 'an' : 'a'} ${w}`;
 
 export function runPrompt(r: Req): AiPrompt {
   const props: Record<string, Schema> = {};
@@ -32,7 +39,7 @@ export function runPrompt(r: Req): AiPrompt {
     '',
     'The lines of one quest run, in the order the game shows them.',
     `Quest: ${r.title}. ${r.hook}`,
-    `Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place.toLowerCase()}. Weave in ${r.atoms[0]} and ${r.atoms[1]} as images or a twist.`,
+    `Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place.toLowerCase()}. Weave ${r.atoms[0]} and ${r.atoms[1]} into the start or a fight line, as an image or a twist.`,
     '',
   ];
   if (r.foes.length) lines.push("The foes first. sN: the element its skill deals (or the wound it leaves), to match the skill's name. name: what the squad calls it on the fight screen, 1 to 3 words naming what it is, fitting its skills.");
@@ -47,10 +54,16 @@ export function runPrompt(r: Req): AiPrompt {
   });
   lines.push('', 'start: the first sight on the way in.');
   props.start = str;
+  const checked = new Set(r.nodes.map(n => n.skill).filter(Boolean));
+  if (checked.size) lines.push( // designer 2026-10-25: check lines read like riddles; say the problem and the job plainly
+    'A challenge says plainly what is in the way and what someone has to do, so a player gets it in one read. A challenge from another quest, for the shape only:',
+    (CHALLENGE.find(([k]) => !checked.has(k)) ?? CHALLENGE[0]!)[1],
+  );
   r.nodes.forEach((n, i) => {
     const k = `n${i + 1}`;
+    if (n.kind === 'rest') return; // the healing point's line is the engine's for now (D-0249)
     if (n.skill) {
-      lines.push(`${k}: ${/^[AEIOU]/.test(n.skill) ? 'an' : 'a'} ${n.skill} challenge. line: what stands in the way. pass: what {m} does that works (the game then shows the reward: ${PASS[n.pass ?? ''] ?? 'it pays off'}). fail: how {m}'s try goes wrong (the game then shows the cost: ${FAIL[n.fail ?? ''] ?? 'it hurts'}).`);
+      lines.push(`${k}: ${an(n.skill)} challenge. line: what is in the way, then "Someone has to" and the job, ${an(n.skill)} job. pass: {m} does the job (the game then shows the reward: ${PASS[n.pass ?? ''] ?? 'it pays off'}). fail: how {m}'s try goes wrong (the game then shows the cost: ${FAIL[n.fail ?? ''] ?? 'it hurts'}).`);
       props[k] = obj({ line: str, pass: str, fail: str });
     } else {
       lines.push(`${k}: ${n.kind === 'boss' ? 'the boss fight' : 'a fight'} with ${inFight(i)}. line: the moment they show up.`);
@@ -72,7 +85,7 @@ export function runPrompt(r: Req): AiPrompt {
   });
   lines.push(
     '',
-    'Every field except names is one sentence. start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.',
+    'Every field except names is one short sentence (a challenge line is two). start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.',
     'pass and fail name the merc as {m}, written just so; the game puts in the name.',
   );
   return { name: 'quest_run', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };
