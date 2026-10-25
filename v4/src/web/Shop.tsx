@@ -552,10 +552,8 @@ function ForgePreview({ camp, mt, u, c, onPick }: { camp: Camp; mt: Material; u:
 
 // ------------------------------------------------------------ Mine
 
-/** the Mine (D-0216): pull material tickets like recruits at the Recruiting Hall (pull -> reveal -> buy or let go), plus its own dig */
+/** the Mine (D-0216 → D-0236): pull material tickets like recruits at the Recruiting Hall (pull -> reveal -> buy or let go); it digs nothing */
 export function Mine({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: Pick }) {
-  const acc = camp.mineAcc ?? 0, rate = mineRate(camp);
-  const weeks = rate > 0 ? Math.ceil((1 - acc) / rate - 1e-9) : Infinity;
   const tickets = camp.tickets.map((t, i) => ({ t, i })).filter(x => x.t.kind === 'material');
   const waiting = (camp.pending ?? []).filter(p => p.kind === 'material');
   const mats = camp.materials ?? [];
@@ -565,16 +563,7 @@ export function Mine({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: P
       <section className="rh-tix">
         <h3>Material tickets <small>pulling is free; buying costs gold</small></h3>
         {tickets.length ? <div className="tk-row">{tickets.map(({ t, i }, n) => { const c = pullOf(i); return <TicketCard key={i} t={t} i={n}>{c ? <button className="btn-main pull" onClick={() => onPick(c)}>Pull the ticket</button> : <small className="muted">pull in the shop phase</small>}</TicketCard>; })}</div>
-          : <div className="bs-empty">No material tickets. The Mine digs them, quests drop them, and the Merchant sells them.</div>}
-        <div className="mine-dig">
-          <div className="md-cart emo">⛏</div>
-          <div className="md-main">
-            <b>The dig: a Lv {medianLevel(camp)} material ticket</b>
-            <small>at least <span className="stars">{stars(mineStar(camp))}</span> · {rate} a week · level is the roster’s median</small>
-            <div className="mo-bar"><i style={{ width: `${Math.min(100, acc * 100)}%` }} /><span>{Math.round(acc * 100)}% dug</span></div>
-            <div className="mo-eta">{weeks <= 1 ? 'The next ticket turns up when this week ends.' : `The next ticket in ${weeks} weeks.`}</div>
-          </div>
-        </div>
+          : <div className="bs-empty">No material tickets. Quests drop them, and the Merchant sells them.</div>}
       </section>
       <section className="rh-wait">
         <h3>At the pithead <small>a pulled material waits until the end of the next week</small></h3>

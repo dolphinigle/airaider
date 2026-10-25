@@ -49,7 +49,7 @@ export function buildingText(camp: Campaign, b: BuildingKey, at = lvl(camp, b)):
     case 'Tavern': return `−${B.calmStress} stress, ${slots(camp, 'Tavern', at)} seats a week (costs the merc's week)`;
     case 'Merchant': return `${stockSize(camp, at)} items a week`;
     case 'Forge': return `forge kits up to Lv ${gearMax(camp, at)}; hone`;
-    case 'Mine': return `digs ${mineRate(camp, at)} material tickets a week, ${mineStar(camp, at)}★; pull material tickets here`; // D-0216
+    case 'Mine': return 'pull material tickets here: see the material, buy it or let it go'; // D-0216 → D-0236: it digs nothing
     case 'Training Hall': return 'level ups for gold, no week';
   }
 }

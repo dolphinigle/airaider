@@ -38,6 +38,7 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 11. **Card ideas that need a new mechanic** (from the card review, not built; "Turn the Dead" rejected by D-0231): Concentration "Recall" (recover a used per-quest card), a self "act again" and a kill that resets the card's own cooldown (the engine skips the user for both). Want any of them?
 12. Holy and Alchemy now have no card that gives a plus token (three cards took the base token to stay low rarity). Keep, or make them 3★ with the plus?
 13. Carousing: lore says every drink is one use per quest with a hangover after; some drinks are still once a fight. Move them all to per quest (with stronger hangovers to pay for it)?
+14. **Rename the game** (designer, 2026-10-25): now that the structure is settled (squad, quests, base, coins, cards), "airaider" is a working name; pick the real one.
 
 Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
 

@@ -116,3 +116,5 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0233 (D-0232 → D-0233): Haste, Slow and Marked mods cost nothing; ally-move mods +10%; Reckless +30%; land chances show only under 100%.
 - 2026-10-25, D-0234: HP heals when the squad returns from a quest; injuries and stress stay.
 - 2026-10-25, D-0235: the AI names each merc's abilities in a second call after the recruit call (two calls at most a recruit); recruits get more dealt words (a habit, a name length).
+- 2026-10-25, D-0236: squads of 4 on every quest from Prestige II; a new Prestige tier posts a new board; the Mine digs nothing (tickets come from quests and the Merchant) and has no levels.
+- 2026-10-25, D-0237: skills level up as soon as their XP is there (at quest end too), capped at the merc's level.

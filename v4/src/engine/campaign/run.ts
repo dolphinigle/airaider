@@ -13,7 +13,7 @@ import { H } from '../fight/hooks';
 import { addStress, mercHpLoss } from '../fight/damage';
 import * as T from '../text';
 import { reapplyFoeText, runRequest } from '../text/ai';
-import { bankSkillXp, beneath, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
+import { bankSkillXp, beneath, landSkillXp, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
 import { genericTicket, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
 import { coinBreakdown, skillAttrText } from '../coins';
@@ -186,6 +186,8 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
     const got = bankSkillXp(u, base, q.level);
     const sk = Object.entries(got).map(([k, v]) => `${k} +${v}`).join(', ');
     log(`${u.name}: ${xp[u.id] ? `+${xp[u.id]} XP` : 'no XP'}${sk ? ` · skill XP ${sk}` : ''}`);
+    const ups = u.dead ? [] : landSkillXp(u); // D-0237: skills level as soon as their XP is there, capped at the merc's level
+    if (ups.length) log(`${u.name}: ${ups.join(' ')}`);
   }
   for (const u of camp.roster) { delete u.questStressInc; if (!u.dead) { u.hp = u.maxHp; u.deathsDoor = false; u.shield = 0; } } // D-0234: HP heals on the way home; injuries and stress stay
   const dead = run.squad.filter(id => byId(camp, id).dead);

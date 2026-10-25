@@ -29,7 +29,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 - The engine knows a fixed list of **core skills**. The AI names each merc's **exact skill** (Swords, Wolf-tongue, Grave-robbing) and maps it to one core skill; the engine stores that mapping once.
 - Only the core skill counts in a test. The exact name colors the text ("Atlas swings his sword").
-- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163, D-0175): skill level capped at merc level, 2× catch-up XP below it; skill XP banks at quest end and a skill's level-ups land with the merc's level up, so both battle skills reach Lv 2 at the first one (D-0175).
+- Skills have their **own XP** and level up separately from the merc (D-0012). Working model (E-0010, D-0163, D-0175): skill level capped at merc level, 2× catch-up XP below it; skill XP banks at quest end and a skill levels up as soon as its XP is enough, at quest end or at a level up, capped at the merc's level (D-0175 → D-0237).
 
 **Two kinds (D-0058):** **battle skills** give abilities; **check skills** give none. Check nodes name a check skill or one of **13 checkable battle skills** (D-0100): Stealth, Doctor, Alchemy, Leadership, Animal Companion, Warfare, Performance, Carousing and all five magics. The weapon skills, Berserk, Executioner, Precision, Concentration, Defender, Survivor, Dirty Fighting and Retaliation are never checked. Quotas: 3 battle skills and **3 check skills** (D-0083): 2 + 2 at the start, a battle skill at Lv 3, a check skill at Lv 5 (D-0102). Civilians have check skills only.
 

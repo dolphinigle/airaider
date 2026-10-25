@@ -6,7 +6,7 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { RngState } from '../rng';
 import type { BuildingKey, Campaign, Choice, Command, GameEvent, GameState, MercAction, Quest, QuestOutcome, ShopItem, Unit } from '../types';
-import { Pv, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
+import { Pv, newBoard, plainTicket, recruitValue, materialValue, retagDeeds, roman } from '../campaign/board';
 import { levelUp, levelUpPicks, levelsReady, pickOffer, rebuild } from '../campaign/career';
 import { H } from '../fight/hooks';
 import { addStress } from '../fight/damage';
@@ -344,6 +344,8 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       camp.tier++;
       retagDeeds(camp); // the reserve now serves the new next deed or not (D-0134)
       ev.push({ t: 'info', text: `👑 Prestige ${roman(camp.tier)}! The company is now the ${titleOf(camp.tier)} (${price} gold).` });
+      camp.board = newBoard(state.rng, camp); // D-0236: a new tier, a new board (its stars and squad size); the reserve stays
+      ev.push({ t: 'info', text: 'The Notice Board posts new work for the company.' });
       return true;
     }
     default: return false;

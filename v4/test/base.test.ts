@@ -237,13 +237,11 @@ describe('week actions and slots (base.md The week, Prices)', () => {
     expect(80 - b.stress).toBeGreaterThanOrEqual(37); expect(80 - b.stress).toBeLessThanOrEqual(63); // −50, Quiet / Gregarious ±25%
     expect(30 - c.stress).toBeGreaterThanOrEqual(6); expect(30 - c.stress).toBeLessThanOrEqual(10);
   });
-  it('the Mine makes a material ticket every 2 weeks at Lv 1, at the roster\'s median level', () => {
+  it('the Mine digs nothing (D-0236): skipped weeks bring no material tickets', () => {
     let s = fresh(13);
-    const n0 = camp(s).tickets.length;
+    const n0 = camp(s).tickets.filter(t => t.kind === 'material').length;
     for (let w = 0; w < 4; w++) { s = doCmd(s, { t: 'skipQuest' }); s = doCmd(s, { t: 'continue' }); }
-    const mine = camp(s).tickets.slice(n0).filter(t => t.kind === 'material');
-    expect(mine).toHaveLength(2);
-    expect(mine.every(t => t.level === 1 && t.star === 1)).toBe(true);
+    expect(camp(s).tickets.filter(t => t.kind === 'material')).toHaveLength(n0);
   });
 });
 

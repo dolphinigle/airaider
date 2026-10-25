@@ -215,8 +215,6 @@ function shopScreen(camp: Campaign): string[] {
       out.push(`  Booked in the week phase: ${camp.roster.filter(u => !u.dead).map(u => `${u.name} ${open === 'Infirmary' ? `${u.injuries.length} injuries (${treatPrice(u)}g)` : `😰${u.stress} (${calmPrice(u)}g)`}`).join(' · ')}`);
       break;
     case 'Mine': { // D-0216: pull material tickets here, like recruits at the Recruiting Hall
-      { const rate = mineRate(camp), w = rate > 0 ? Math.ceil((1 - (camp.mineAcc ?? 0)) / rate - 1e-9) : Infinity;
-        out.push(`  Digs ${mineInfo(camp)} · ${w <= 1 ? 'the next ticket when this week ends' : `the next ticket in ${w} weeks`}`); }
       out.push(...ticketsLine(camp, 'material'));
       for (const p of (camp.pending ?? []).filter(x => x.kind === 'material')) out.push(`  WAITING until week ${p.until}: ${p.material!.name} Lv ${p.material!.level} ${stars(p.star)} · ${p.material!.traits.map(t => (TRAIT_EMOJI[t] ?? '') + t).join(' ')} · buy ${pendingPrice(camp, p)}g${acceptBlock(camp, p) ? ` (${acceptBlock(camp, p)})` : ''} · then the Forge: ${forgePrice(Math.min(p.material!.level, gearMax(camp)), p.star)}g`);
       if ((camp.materials ?? []).length) out.push(`  Bought, at the Forge: ${camp.materials!.map(m => `${m.name} Lv ${m.level} ${stars(m.star)}`).join(' · ')}`);

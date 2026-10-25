@@ -19,12 +19,12 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.
 - **Merchant:** restocks every week with low-tier tickets and more; high-star tickets come only from quests (D-0126). Levels add stock.
 - **Forge:** forge a material (pulled at the Mine, D-0216) into gear for gold; upgrade gear with a rare item that can fail. Levels raise the highest gear level.
-- **Mine:** where material tickets are pulled, as the Recruiting Hall pulls recruits: spend a ticket, see the random material, buy it or let it go (D-0216). It also produces low-tier material tickets on its own every week (no merc works it); levels speed it up and raise the tickets.
+- **Mine:** where material tickets are pulled, as the Recruiting Hall pulls recruits: spend a ticket, see the random material, buy it or let it go (D-0216). It digs nothing and has no levels; material tickets come from quests and the Merchant (D-0236).
 - **Training Hall:** level-ups happen here, for gold (D-0102); a level-up takes no week.
 
 ## Company Prestige (D-0134)
 
-The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. **Tier price:** 0.12 P(top merc level) × 1.4^(tier − 2): Tier II 18 gold, V 66, X about 530 (D-0134). While the next deed is unmet, the Notice Board offers a quest that fulfils it at least every 2 weeks (D-0134). The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0163; progress counts from the game's start, D-0160): II win 2 quests · III win 5 quests (unlocks squads of 4) · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). It is v4's long-term goal.
+The progressive sink to chase: **one tier ladder for the company, bought with gold plus a deed** (e.g. beat a boss quest at Lv 5). Each tier (D-0134) about 1.4× the last; a deed quest on the board while a deed is unmet, and gold-only Legendary tiers past X with no ceiling. **Tier price:** 0.12 P(top merc level) × 1.4^(tier − 2): Tier II 18 gold, V 66, X about 530 (D-0134). While the next deed is unmet, the Notice Board offers a quest that fulfils it at least every 2 weeks (D-0134). The next tier's cost, deed and unlocks are always shown. **Deeds** (D-0163; progress counts from the game's start, D-0160): II win 2 quests (squads of 4 on every quest, D-0236) · III win 5 quests · IV win a 2★ Medium quest · V beat a boss quest at Lv 5 · VI–X beat a boss quest at Lv 6–10, starred from VII. A tier unlocks building levels (no building above the company tier), better quest stars, better merchant stock, and a title and banner (Sellswords → … → Legendary Company). Each new tier posts a new Notice Board; the reserve stays (D-0236). It is v4's long-term goal.
 
 Slots limit recovery: the Infirmary and the Tavern take only so many mercs a week, Darkest Dungeon style.
 
@@ -37,7 +37,6 @@ Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Materials:** a material ticket is 0.15 P(L) on the star curve; buying the material costs its value.
 - **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out).
 - **Forge:** 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (D-0155; design/equipment.md).
-- **Mine:** a ≤ 1★ material ticket every 2 weeks; each level +0.25 tickets a week and +½★.
 - **Barracks:** 6 beds, +2 per level.
 - **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.
 - **Start:** 3 Lv 1 mercs, 100 gold. The starters are rolled like recruits (1★–2★, free), at least two of them able to act from rank 1 or 2 (D-0163); **one is a guaranteed 4★**, the stand-in for the full game's player avatar made in character creation (D-0167). **After the first quest the company gets a free 1★ recruit ticket** (hire still paid, D-0176), a **generic** one with no quest line, like the Merchant's (designer). Mine and Merchant materials come at the roster's median level (D-0163).

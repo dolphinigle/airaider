@@ -138,16 +138,27 @@ export function levelUp(rng: RngState, u: Unit, pick?: string): string[] {
     const k = c.info.lv5Rolled?.find(x => x.name === pick);
     if (k) { c.info.checks.push(k); c.checks[pick] = 1; lines.push(`${u.name} learns ${pick}.`); }
   }
-  for (const name of ownSkills(u)) { // E-0010: banked skill XP lands with the merc's level up, capped at merc level
+  lines.push(...landSkillXp(u, true)); // a level up always rebuilds (max HP, coins)
+  return lines;
+}
+
+/** banked skill XP turns into skill levels, capped at the merc's level (D-0237: at quest end too, not only at a level up);
+ *  then the newly revealed abilities and the equip changes, as lines */
+export function landSkillXp(u: Unit, always = false): string[] {
+  const c = u.career!, lines: string[] = [];
+  let up = false;
+  for (const name of ownSkills(u)) {
     const battle = !!u.skills?.[name];
     let lv = skillLevel(u, name), xp = c.skillXp[name] ?? 0;
     const was = lv;
     while (lv < Math.min(u.level, C.skillCap) && xp >= C.skillToNext[lv - 1]!) { xp -= C.skillToNext[lv - 1]!; lv++; }
     c.skillXp[name] = xp;
     if (lv === was) continue;
+    up = true;
     if (battle) u.skills![name] = { ...u.skills![name]!, level: lv }; else c.checks[name] = lv;
     lines.push(`${name} ${was} → ${lv}.`);
   }
+  if (!up && !always) return lines;
   const had = new Set(u.abilities.map(a => a.id)), wasEq = [...u.equipped], names = new Map(u.abilities.map(a => [a.id, a.name]));
   rebuild(u);
   const fresh = u.abilities.filter(a => !had.has(a.id));

@@ -182,7 +182,7 @@ export const P = {
     starterFront: 2,          // at least two able to act from rank 1 or 2 (D-0163)
     board: 3,                 // 3 quests a week + the reserve slot (D-0122)
     expiry: [1, 3] as [number, number], // weeks (D-0131 → D-0173)
-    squadSmall: 3, squadBig: 4, squadBigTier: 3, // 3 from week 1, 4 from Tier III (D-0165 → D-0173, D-0163); working: from Tier III every quest takes 4
+    squadSmall: 3, squadBig: 4, squadBigTier: 2, // 3 from week 1, 4 on every quest from Prestige II (D-0236)
     starOdds: [[70, 30, 0, 0, 0], [70, 30, 0, 0, 0], [50, 35, 15, 0, 0], [50, 35, 15, 0, 0], [35, 35, 22, 8, 0], [35, 35, 22, 8, 0],
       [25, 32, 25, 13, 5], [25, 32, 25, 13, 5], [20, 30, 27, 15, 8]] as number[][], // by tier I..IX+ (E-0013 c2-spec, D-0126)
     longMinLevel: 4, longMinStar: 3, // working (E-0013): Long needs Lv ≥ 4 or ≥ 3★
@@ -226,7 +226,7 @@ export const P = {
   base: {
     // building level k costs 0.4 P(company level) × 1.8^(k−1), never above the Prestige tier (D-0133); every building starts at Lv 1 (E-0013 C2)
     bldCost: 0.4, bldGrowth: 1.8,
-    bldMax: { 'Notice Board': 1, Barracks: 5, 'Recruiting Hall': 1, Infirmary: 4, Tavern: 4, Merchant: 4, Forge: 5, Mine: 4, 'Training Hall': 1 } as Record<string, number>, // E-0013 C2 table
+    bldMax: { 'Notice Board': 1, Barracks: 5, 'Recruiting Hall': 1, Infirmary: 4, Tavern: 4, Merchant: 4, Forge: 5, Mine: 1, 'Training Hall': 1 } as Record<string, number>, // E-0013 C2 table
     beds: 6, bedsPer: 2,                // Barracks: 6 beds, +2 per level
     slots: 2, slotsPer: 1,              // Infirmary / Tavern: 2 a week, +1 per level
     treat: 0.1,                         // Infirmary: treat one injury, 0.10 P(merc level)
@@ -238,7 +238,7 @@ export const P = {
     stockRecruitCap: 2, stockMaterialCap: 1.5, stockCapTiers: [5, 8] as number[], // stock stars ≤ 2★ / 1.5★, +½★ at Tier V and VIII (E-0013 C2)
     stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
     honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
-    mineRate: 0.5, mineRatePer: 0.25, mineStar: 1, mineStarPer: 0.5, // Mine: a ≤ 1★ ticket every 2 weeks; +0.25 a week and +½★ per level
+    mineRate: 0, mineRatePer: 0, mineStar: 1, mineStarPer: 0, // D-0236: the Mine digs nothing; material tickets come from quests and the Merchant
     forge: 0.3, forgeStep: 1.3,         // forge 0.3 P(kit level) × 1.3^(★−1) (D-0155)
     gearMax: 3, gearMaxPer: 2,          // Forge: highest kit level 3, +2 per level (E-0013 C2)
     startKit: [1, 2] as [number, number], // starting kit level 1–2, 1★, no mods (equipment.md)

@@ -4,7 +4,7 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 
 ## The board (D-0122)
 
-- **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131 → D-0173).
+- **3 random quests a week**; the player takes one. Each has a **level, stars, an expiry (1–3 weeks), a squad size, a family and its rewards**, all shown (D-0122, D-0131 → D-0173). Squads of 3 until Prestige II, then 4 on every quest (D-0236).
 - **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131 → D-0173, D-0163).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
 - **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131 → D-0173). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
