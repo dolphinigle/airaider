@@ -91,3 +91,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-24, D-0209: images must be cheap; placeholders on `gpt-image-1.5` medium, never `high`; the in-game image rule (`gpt-image-1-mini` low) is for the real game.
 - 2026-10-24, D-0210: every placeholder sprite has three poses (base, attacking, damaged), one dictated prompt per unit.
 - 2026-10-25, working calls (balance pass, `v4/test/balance/report.md`): stress sizes ally downed 15 → 8, downed 10 → 6, crit taken 5 → 3 (D-0163 working sizes); engine pack budget 4 → 3.5 and boss escort budget 1.5 → 0.75 packs (Medium rooms were retreat-or-die, a fresh boss was won 40–57%). Proposals for designer numbers (Long quests, fight length, first level up, roster of 8, retreat stress, Brutes) wait in docs/NOW.md.
+- 2026-10-25, D-0211: Sonnet at medium effort as a second AI text provider, on the Claude subscription, switchable.

@@ -217,4 +217,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0208](D-0208-v4-stack-and-architecture-typescript-engine-as-a-pure-step-f.md) | "v4 stack and architecture: TypeScript engine as a pure step function, a text CLI and a React GUI on it" | accepted | claude | 2026-10-24 |
 | [D-0209](D-0209-image-generation-must-be-cheap-it-will-run-in-the-game-a-lot.md) | "Image generation must be cheap: it will run in the game a lot" | accepted | designer | 2026-10-24 |
 | [D-0210](D-0210-every-placeholder-sprite-has-three-poses-base-attacking-dama.md) | "Every placeholder sprite has three poses: base, attacking, damaged" | accepted | designer | 2026-10-24 |
+| [D-0211](D-0211-sonnet-at-medium-effort-as-a-second-ai-text-provider-on-the-.md) | Sonnet at medium effort as a second AI text provider, on the Claude subscription | accepted | designer | 2026-10-25 |
 <!-- index:end -->
