@@ -4,19 +4,21 @@
 
 import type { AiRequest } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { CALLOUT, FAMILY, GOAL, SYSTEM, obj, str } from './common';
+import { FAMILY, GOAL, SYSTEM, obj, str } from './common';
 
 type Req = Extract<AiRequest, { kind: 'quest' }>;
 
 export function questPrompt(r: Req): AiPrompt {
+  // designer 2026-10-25: simpler hooks, one plain line ("Bandits infest a deep cave rumoured full of riches!"); one dealt word, used plainly
   const user = [
-    CALLOUT,
+    'Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:',
+    '"Bandits infest a deep cave rumoured full of riches!" "Skeletons rise from the old well!"',
     '',
     `A quest notice on the company's board. Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place.toLowerCase()}. The job: ${GOAL[r.goal] ?? r.goal}.`,
-    `Weave in ${r.atoms[0]} and ${r.atoms[1]} as images or a twist, bent to fit the place.`,
+    `It may mention ${r.atoms[0]}, as a plain thing in the place.`,
     '',
-    "title: the card's headline, 2 to 4 words.",
-    "hook: the card's text, two sentences under 20 words in all: what is wrong in the place, naming who or what the job is about; then a short order ending in \"!\".",
+    "title: the card's headline, 2 to 4 plain words.",
+    "hook: the card's text, a single plain clause under 14 words ending in \"!\": the foes, the place, and the danger or the prize that draws a mercenary.",
     "emoji: the card's icon, one emoji.",
     'image: a picture prompt for an image model, one plain sentence under 30 words: the place, the light, the foes, one striking detail.',
   ].join('\n');
