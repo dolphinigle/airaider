@@ -21,7 +21,7 @@ export const VALUE = {
     physicalVuln: 25, fireVuln: 25, frostVuln: 25, lightningVuln: 25, chaosVuln: 25, festering: 20, grievous: 25, grappled: 20, ward: 30,
     empowered: 50, lingering: 30, echo: 100, deathward: 40 } as Record<string, number>,
   plus: 1.5,               // a plus tier
-  stateTurn: 10,           // Marked, Taunt, Guarded, Riposte, Stealth and the rest, each turn
+  state: { guarded: 25, stealth: 25, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
   move: 20,                // a push or pull on a foe, an ally moved or swapped
   cleanse: { all: 40, one: 30, list: 30 },
   stressPoint: 5,          // each point of ally stress relieved (−5 = 25)
@@ -29,7 +29,36 @@ export const VALUE = {
   cooldownRound: 20,       // each round of cooldown cut
   condition: 0.5,          // a payoff on a condition (vs Marked, on kill, an "if") counts half
   unpriced: 40,            // a card shape with no rule yet (burst, cash in, spread): flagged
+  // a skill's role (designer 2026-10-25: "being weak from the skill (eg attack skills of the holy magic category) also adds a malus"):
+  // an attack from a support skill gets a smaller budget; damage skills keep the full one
+  roleMalus: { damage: 0, mixed: -10, support: -25 },
+  role: {
+    'Two-handed': 'damage', Polearm: 'damage', 'Dual Wield': 'damage', 'Single Weapon': 'damage', Unarmed: 'damage', Shooting: 'damage', Throwing: 'damage',
+    Fire: 'damage', Frost: 'damage', Lightning: 'damage', Executioner: 'damage', 'Beast Blood': 'damage', 'Ancient Blood': 'damage',
+    'Weapon and Shield': 'mixed', Dark: 'mixed', Berserk: 'mixed', Stealth: 'mixed', Retaliation: 'mixed', 'Dirty Fighting': 'mixed', 'Animal Companion': 'mixed',
+    Holy: 'support', Doctor: 'support', Alchemy: 'support', Leadership: 'support', Performance: 'support', Warfare: 'support', Defender: 'support',
+    Survivor: 'support', Precision: 'support', Concentration: 'support', Carousing: 'support',
+  } as Record<string, 'damage' | 'mixed' | 'support'>,
+  // a card that goes against its skill's theme (designer 2026-10-25: "polearm main theme is advancing, so any attack that moves user
+  // backwards has a big malus") gets a smaller budget; each skill names what is against it
+  againstTheme: -30,
+  against: {
+    Polearm: ['stepBack'], 'Beast Blood': ['stepBack'], Shooting: ['frontOnly'], Unarmed: ['backRanks'],
+  } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks')[]>,
 };
+
+/** which of a skill's against-theme rules a card breaks */
+export function againstTheme(ab: Ability): string[] {
+  const skill = ab.rider?.skill ?? ab.skill, out: string[] = [];
+  const steps = [...ab.effects, ...(ab.rider?.effects ?? [])].filter((e): e is Extract<Effect, { k: 'step' }> => e.k === 'step');
+  for (const r of VALUE.against[skill] ?? []) {
+    if (r === 'stepBack' && steps.some(e => e.dir === -1)) out.push('steps you back');
+    if (r === 'stepForward' && steps.some(e => e.dir === 1)) out.push('steps you forward');
+    if (r === 'frontOnly' && ab.from.every(x => x <= 2)) out.push('used only from the front');
+    if (r === 'backRanks' && ab.from.some(x => x >= 3)) out.push('used from the back');
+  }
+  return out;
+}
 
 export interface ValueLine { what: string; pts: number }
 export interface AbilityValue { budget: number; value: number; ratio: number; budgetLines: ValueLine[]; valueLines: ValueLine[]; flags: string[]; effects: number }
@@ -58,6 +87,9 @@ export function abilityValue(ab0: Ability): AbilityValue {
   b(`used from ${ab.from.length} rank${ab.from.length > 1 ? 's' : ''}`, (2 - ab.from.length) * VALUE.rank);
   if (foe && !area && !t.pick) b(`reaches ${count(t)} foe rank${count(t) > 1 ? 's' : ''}`, (2 - count(t)) * VALUE.rank);
   if (t.pick === 'marked' || t.pick === 'lastAttacker') b(`reaches ${t.pick === 'marked' ? 'a Marked foe' : 'the last attacker'} anywhere`, -2 * VALUE.rank);
+  const role = VALUE.role[ab0.rider?.skill ?? ab0.skill] ?? 'damage';
+  if (ab.hit) b(`${role} skill's attack`, VALUE.roleMalus[role]);
+  for (const w of againstTheme(ab0)) b(`against ${ab0.rider?.skill ?? ab0.skill}'s theme: ${w}`, VALUE.againstTheme);
   const c = ab.cost;
   if (c?.cd) b(`cooldown ${c.cd}`, c.cd * VALUE.cd);
   if (c?.usesFight != null) b(`${c.usesFight}/fight`, c.usesFight === 1 ? VALUE.usesFight : VALUE.usesFight * 0.6);
@@ -87,11 +119,11 @@ export function abilityValue(ab0: Ability): AbilityValue {
           v(`${label}${copies} ${e.token}${e.plus ? '+' : ''}`, base * copies * (e.plus ? VALUE.plus : 1) * D * onArea * mult * (e.chance ?? 1));
           break;
         }
-        case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, VALUE.stateTurn * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * D * onArea * mult); break;
+        case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * D * onArea * mult); break;
         case 'stack': case 'elementStack': {
           const s = 'stack' in e ? e.stack : 'element';
-          const share = e.share ?? (s === 'shocked' ? P.shockedShare : P.dotShare), cnt = s === 'shocked' ? 1 : ('count' in e ? e.count : undefined) ?? P.dotCount;
-          const basis = 'of' in e && e.of && e.of !== 'hit' ? 100 : power;
+          const share = e.share ?? (s === 'shocked' ? P.shockedShare : s === 'regen' ? P.regenShare : P.dotShare), cnt = s === 'shocked' ? 1 : ('count' in e ? e.count : undefined) ?? P.dotCount;
+          const basis = s === 'regen' || ('of' in e && e.of && e.of !== 'hit') ? 100 : power;
           v(`${label}${s} ${Math.round(share * 100)}%×${cnt}`, basis * share * cnt * D * onArea * mult);
           break;
         }
