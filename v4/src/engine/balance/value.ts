@@ -23,11 +23,12 @@ export const VALUE = {
   areaTotal: { 1: 1, 2: 1.3, 3: 1.6, 4: 1.9 } as Record<number, number>, // (d, D-0223) the total an area card spreads over its targets: more targets, more bonus
   delay: 2 / 3,            // what pays off on a later turn counts ×⅔ (d: delayed damage may be 150% of a direct hit)
   copies: [1, 0.85, 0.7],  // (d: the first copy costs the most) each further copy of a token
-  token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 30, haste: 15, slow: 15,
+  token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 60, haste: 15, slow: 15,
     physicalVuln: 30, fireVuln: 30, frostVuln: 30, lightningVuln: 30, chaosVuln: 30, festering: 25, grievous: 30, grappled: 25, ward: 35,
     empowered: 60, lingering: 35, echo: 120, deathward: 45 } as Record<string, number>,
   stun: 60,                // (d) Stun: flat, no delay, no copies
   plus: 1.5,               // a plus tier
+  plusOf: { keen: 1.8 } as Record<string, number>, // D-0226: Keen+ is a sure crit (about +90% damage at usual heads odds) against Keen's +50%
   state: { guarded: 35, stealth: 35, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
   stateNow: ['guarded', 'stealth'] as string[], // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)") they work at once: no delay
   move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
@@ -136,7 +137,7 @@ export function abilityValue(ab0: Ability): AbilityValue {
       switch (e.k) {
         case 'token': {
           const copies = e.copies ?? 1, bad = BAD_TOKENS.has(e.token);
-          const worth = e.token === 'stun' ? VALUE.stun : (VALUE.token[e.token] ?? 30) * VALUE.copies.slice(0, copies).reduce((a, x) => a + x, 0) * (e.plus ? VALUE.plus : 1) * D;
+          const worth = e.token === 'stun' ? VALUE.stun : (VALUE.token[e.token] ?? 30) * VALUE.copies.slice(0, copies).reduce((a, x) => a + x, 0) * (e.plus ? VALUE.plusOf[e.token] ?? VALUE.plus : 1) * D;
           if (bad && (self || (t.side !== 'foe' && e.to !== 'target'))) { b(`${label}${copies} ${e.token} on you`, worth * VALUE.selfBadShare); break; }
           v(`${label}${copies} ${e.token}${e.plus ? '+' : ''}`, worth * onArea * mult * (e.chance ?? 1));
           break;

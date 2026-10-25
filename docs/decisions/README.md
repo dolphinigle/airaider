@@ -232,4 +232,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0223](D-0223-ability-budget-area-totals-130-160-and-190.md) | Ability budget: area totals 130, 160 and 190% | accepted | designer | 2026-10-25 |
 | [D-0224](D-0224-ability-budget-cards-that-can-t-carry-100-alone-are-cut-ever.md) | Ability budget: cards that can't carry 100 alone are cut; every skill has at least 10 cards; a third part only on rarer core cards | accepted | designer | 2026-10-25 |
 | [D-0225](D-0225-a-card-s-status-keeps-its-kind-whatever-element-the-card-dea.md) | A card's status keeps its kind whatever element the card deals; its size follows the damage | accepted | designer | 2026-10-25 |
+| [D-0226](D-0226-keen-gives-50-crit-chance-keen-stays-a-sure-crit-priced-at-w.md) | Keen gives +50% crit chance; Keen+ stays a sure crit, priced at what it is worth | accepted | designer | 2026-10-25 |
 <!-- index:end -->

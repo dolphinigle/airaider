@@ -50,7 +50,7 @@ export const P = {
     weak: [0.5, 0.75],        // −% damage dealt
     blessed: [0.15, 0.25],    // + points heads chance on one flipping action (D-0204 F44)
     cursed: [0.15, 0.25],     // − points heads chance; on a foe, its attack misses this share
-    keen: [0.25, 1.0],        // + crit chance; Keen+ = the attack crits
+    keen: [0.5, 1.0],         // + crit chance (D-0226: a crit about doubles the hit, so +50% crit ≈ Strength's +50%); Keen+ = the attack crits
     block: [0.5, 0.75],       // −% direct damage taken
     vulnerable: [0.5, 0.75],  // +% direct damage taken
     dodge: [0.5, 0.75],       // chance to dodge the attack

@@ -48,7 +48,7 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 | 🥀 Weak | −50% damage | −75% | attacks | 💪 Strength |
 | 🍀 Blessed | +15 points heads chance on its flips | +25 | any action that flips coins (D-0204) | 🕯 Cursed |
 | 🕯 Cursed | −15 points heads chance; on a foe, its attack misses 15% | −25; misses 25% | any action that flips coins; a foe's attack | 🍀 Blessed |
-| 🗡 Keen | +25% crit chance | the attack crits | attacks | — |
+| 🗡 Keen | +50% crit chance (D-0226) | the attack crits | attacks | — |
 | 🛡 Block | −50% direct damage | −75% | attacked | 🎯 Vulnerable |
 | 🎯 Vulnerable | +50% direct damage | +75% | attacked | 🛡 Block |
 | 💨 Dodge | 50% to dodge the attack | 75% | attacked | — |
