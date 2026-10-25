@@ -197,7 +197,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Seeking Shadow | 78 | 81 | 104% | 1 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10, 1 stress +3 → 65% 65, +50% on a condition 16 |
 | Curse of Weakness | 99 | 111 | 112% | 1 | base +100, hits rank 4 (position) -10, 3 stress +9 → 2 weak+ 111 |
 | Curse of Exposure | 99 | 111 | 112% | 1 | base +100, hits rank 4 (position) -10, 3 stress +9 → 2 vulnerable+ 111 |
-| Curse of Marking | 93 | 90 | 97% | 1 | base +100, hits rank 4 (position) -10, 1 stress +3 → marked 9t 90 |
+| Curse of Marking | 93 | 104 | 112% | 2 | base +100, hits rank 4 (position) -10, 1 stress +3 → marked 3t 30, 2 vulnerable 74 |
 | Blinding Curse | 79 | 80 | 101% | 2 | base +100, used from rank 4 (position) -10, hits rank 4 (position) -10, mixed skill's attack -10, 3 stress +9 → 40% 40, 1 cursed 40 |
 | Dark Heal | 118 | 120 | 102% | 1 | base +100, 6 stress +18 → heal 120% 120 |
 | Triple Curse | 150 | 167 | 111% | 3 | base +100, hits rank 4 (position) -10, cooldown 3 +30, 10 stress +30 → 2 weak 74, 2 vulnerable 74, 2 slow 19 |
@@ -228,7 +228,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Battle Trance | 152 | 153 | 101% | 2 | base +100, 2 vulnerable on you +52 → 3 strength+ 153 |
 | Reckless Strike | 118 | 130 | 110% | 2 | base +100, mixed skill's attack -10, 1 vulnerable on you +28 → 130% 130 |
 | Blood Rage and Haste | 140 | 130 | 93% | 2 | base +100, 20% HP +40 → 2 strength+ 111, 2 haste 19 |
-| Bloodthirst | 100 | 100 | 100% | 1 | base +100 → leech 10t 100 |
+| Bloodthirst | 100 | 104 | 104% | 2 | base +100 → leech 3t 30, 2 strength 74 |
 | Catch Breath | 148 | 140 | 95% | 2 | base +100, cooldown 2 +20, ends your strength +28 → heal 140% 140 |
 | Feeding Strike | 90 | 90 | 100% | 3 | base +100, mixed skill's attack -10 → 70% 70, on kill: heal 40% 20 |
 | Wounded Fury | 100 | 106 | 107% | 1 | base +100 → 1 strength+ 60, up to +2 by HP lost 46 |
@@ -286,7 +286,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | card | budget | value | % | effects | lines |
 |---|---|---|---|---|---|
 | Move Ally | 100 | 104 | 104% | 2 | base +100 → ally steps 30, 2 strength 74 |
-| Mark Target | 90 | 90 | 100% | 1 | base +100, hits rank 4 (position) -10 → marked 9t 90 |
+| Mark Target | 90 | 86 | 95% | 2 | base +100, hits rank 4 (position) -10 → marked 3t 30, 2 physicalVuln 56 |
 | Order Fall Back | 100 | 100 | 100% | 2 | base +100 → shield 70% 70, ally steps 30 |
 | Order Flank | 110 | 122 | 111% | 2 | base +100, cooldown 1 +10 → swap 30, 1 strength+ 92 |
 | Weaken All Foes | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 weak 84 |
@@ -309,7 +309,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Order Ally to Act Again | 110 | 100 | 91% | 1 | base +100, cooldown 1 +10 → ally acts again 100 |
 | Embolden and Calm All Allies | 140 | 140 | 100% | 2 | base +100, cooldown 4 +40 → 1 strength 84, stress -3 56 |
 | Order Focus Fire | 90 | 94 | 104% | 2 | base +100, hits rank 4 (position) -10 → marked 2t 20, 2 vulnerable 74 |
-| Steady All Allies | 110 | 105 | 96% | 1 | base +100, cooldown 1 +10 → steeled 5t 105 |
+| Steady All Allies | 110 | 105 | 96% | 2 | base +100, cooldown 1 +10 → steeled 3t 63, stress -2 42 |
 
 ## Performance
 
@@ -440,7 +440,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Emboldening Drink | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 strength+ 153 |
 | Bracing Painkiller | 178 | 153 | 86% | 1 | base +100, 1/fight +50, then 1 weak on you (hangover) +28 → 3 block+ 153 |
 | Bottle Strike | 180 | 180 | 100% | 1 | base +100, hits rank 1 (position) +10, support skill's attack -30, 1/quest +100 → 180% 180 |
-| Share a Flask | 200 | 200 | 100% | 2 | base +100, 1/quest +100 → stress -12 120, steeled 8t 80 |
+| Share a Flask | 200 | 200 | 100% | 2 | base +100, 1/quest +100 → stress -17 170, steeled 3t 30 |
 | Haste Stimulant | 202 | 179 | 88% | 2 | base +100, 3/quest +50, then 2 weak on you (hangover) +52 → 3 haste 26, 3 strength+ 153 |
 | Fire Breath | 170 | 165 | 97% | 2 | base +100, support skill's attack -30, 1/quest +100 → 110% 110, burn 25%×3 55 |
 | All-Out Bender | 242 | 230 | 95% | 3 | base +100, 1/quest +100, then 1 stun on you (hangover) +42 → 3 strength 102, 3 haste 26, 3 block 102 |
@@ -455,7 +455,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Claw | 100 | 100 | 100% | 1 | base +100 → 100% 100 |
 | Bleeding Bite | 120 | 120 | 100% | 2 | base +100, used from rank 1 (position) +10, hits rank 1 (position) +10 → 80% 80, bleed 25%×3 40 |
 | Pounce | 95 | 95 | 100% | 2 | base +100, used from rank 3 (position) -5 → 95% 95 |
-| Mark Prey | 75 | 70 | 93% | 1 | base +100, hits rank 4 (position) -10, damage skill's support card -15 → marked 7t 70 |
+| Mark Prey | 75 | 70 | 93% | 2 | base +100, hits rank 4 (position) -10, damage skill's support card -15 → marked 3t 30, 1 vulnerable 40 |
 | Slowing Bite | 100 | 99 | 99% | 2 | base +100 → 80% 80, 2 slow 19 |
 | Strike the Marked Prey | 100 | 98 | 98% | 1 | base +100 → 70% 70, +80% on a condition 28 |
 | Beast Healing | 105 | 100 | 95% | 1 | base +100, damage skill's support card -15, cooldown 2 +20 → regen 50%×3 100 |

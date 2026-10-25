@@ -295,7 +295,7 @@ const FX: Record<string, FxFn> = {
   'Berserk|Battle Trance': set(tok('strength', 3, { plus: true }), tok('vulnerable', 2)),       // F7, F8; 3 Strength+ paid with 2 Vulnerable
   'Berserk|Reckless Strike': add(selfTok('vulnerable', 1)),
   'Berserk|Blood Rage and Haste': set(tok('strength', 2, { plus: true }), tok('haste', 2)),     // F8
-  'Berserk|Bloodthirst': set(st('leech', 10)),                                                   // F17
+  'Berserk|Bloodthirst': set(st('leech', 3), tok('strength', 2)),                                // F17; states ≤3 turns (2026-10-25): Strength fills the budget
   'Berserk|Catch Breath': add({ k: 'end', what: ['strength'], to: 'self' }),
   'Berserk|Feeding Strike': add({ k: 'onKill', then: [healFx(0.4, 'self')] }),
   'Berserk|Wounded Fury': set(tok('strength', 1, { plus: true, copiesPerThirdHpLost: true })),  // F8, F9: 1, up to 3 by HP lost (budget)
@@ -333,7 +333,7 @@ const FX: Record<string, FxFn> = {
   'Leadership|Calm Ally': set(stress(-10)),
   'Leadership|Order Ally to Act Again': set({ k: 'extraTurn' }),
   'Leadership|Embolden and Calm All Allies': set(tok('strength', 1), stress(-3, 'otherAllies')),
-  'Leadership|Steady All Allies': set(st('steeled', 5)),                                        // F18 Steeled: gains no stress
+  'Leadership|Steady All Allies': set(st('steeled', 3), stress(-2)),                            // F18 Steeled: gains no stress
   // Performance
   'Performance|Calming Song': set(stress(-6)),
   'Performance|Regen Song': set(regen(0.55)),
@@ -393,7 +393,7 @@ const FX: Record<string, FxFn> = {
   'Carousing|All-Out Bender': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
   'Carousing|Drunken Sway': set(tok('dodge', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Round for Everyone': set(tok('strength', 3, { then: [tok('slow', 1)] })),
-  'Carousing|Share a Flask': set(stress(-12), st('steeled', 8)),                                // liquid courage
+  'Carousing|Share a Flask': set(stress(-17), st('steeled', 3)),                                // liquid courage
   // Beast Blood
   'Beast Blood|Pounce': add(step(1)),
   'Beast Blood|Beast Healing': set(regen(0.5)),
