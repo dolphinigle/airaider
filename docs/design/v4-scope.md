@@ -140,5 +140,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0254: the real game's ability text names statuses by icon, "Inflict 15% ⚡ 3", with the rule on hover; not in v4.
 - 2026-10-26, D-0255: one coin is one point: each number on a merc card flips round(power × the merc's coins) coins, each heads 1 damage, heal or potency; ailments flip their own coins and land with potency at least 1.
 - 2026-10-26, D-0256: Prestige tiers II–X come automatically the moment their deed is met (no gold); gold buys only the Legendary tiers past X; Tier III's deed adds a merc at Lv 3. In the real game the gold sinks are base building, recruitment and the Merchant.
+- 2026-10-26, D-0257: Company Prestige is the game's main chase, in v4 and the real game; every tier must be worth reaching.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

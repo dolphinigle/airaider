@@ -263,4 +263,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0254](D-0254-real-game-ability-text-shows-statuses-as-a-chance-an-icon-an.md) | "Real game: ability text shows statuses as a chance, an icon and a number, with the rule on hover" | accepted | designer | 2026-10-26 |
 | [D-0255](D-0255-one-coin-is-one-point-a-card-flips-power-x-the-merc-s-coins-.md) | "One coin is one point: a card flips power x the merc's coins, each heads 1 damage, heal or ailment potency" | accepted | designer | 2026-10-26 |
 | [D-0256](D-0256-prestige-tiers-come-automatically-once-the-deed-is-met-gold-.md) | "Prestige tiers come automatically once the deed is met; gold buys only the tiers past X" | accepted | designer | 2026-10-26 |
+| [D-0257](D-0257-company-prestige-is-the-game-s-main-chase.md) | "Company Prestige is the game's main chase" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
