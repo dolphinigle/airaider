@@ -14,7 +14,7 @@ import {
 import type { BuildingKey } from '../engine/types';
 import { plainDescribe as describe, TERM, injuryTip } from './glossary';
 import { abilityIcon, injuryIcon, type Manifest } from './look';
-import { EstTag, InfoDot, pressHandlers, useAbilityInfo } from './ability-info';
+import { AttrTag, EstTag, InfoDot, pressHandlers, useAbilityInfo } from './ability-info';
 import { BUILDINGS, stars, type BKey, type Pose } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, XpBar, byId, weekBadge } from './camp-ui';
 import { AiText, aiId, useAiWait } from './text-ai';
@@ -151,7 +151,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         {lvls.length > 0 && (
           <div className="ms-lvup">
             <span className="msl-h">⬆ Lv {u.level + 1} · <Coin n={trainPrice(u)} />{lvls.length > 1 ? ' · learn one:' : ''}</span>
-            {lvls.map(c => <button key={c.id} className="btn-main glow" onClick={() => onPick(c)}>{c.cmd.t === 'levelUp' && c.cmd.pick ? <><span className="emo">{skillEmo(c.cmd.pick)}</span> {c.cmd.pick}</> : 'Level up'}</button>)}
+            {lvls.map(c => <button key={c.id} className="btn-main glow" onClick={() => onPick(c)}>{c.cmd.t === 'levelUp' && c.cmd.pick ? <><span className="emo">{skillEmo(c.cmd.pick)}</span> {c.cmd.pick}<AttrTag skill={c.cmd.pick} /></> : 'Level up'}</button>)}
           </div>
         )}
         {!u.dead && <div className="ms-vitals"><div><label>HP</label><HpBar u={u} /></div><div><label>Stress {u.stress}</label><Pips stress={u.stress} /></div></div>}
@@ -169,8 +169,8 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         )}
         <h4>Skills</h4>
         <div className="ms-skills">
-          {Object.entries(u.skills ?? {}).map(([k, v]) => <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v.level}</b></div>)}
-          {Object.entries(u.career?.checks ?? {}).map(([k, v]) => <div key={k} className="ms-skill check" title="Check skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v}</b></div>)}
+          {Object.entries(u.skills ?? {}).map(([k, v]) => <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /><AttrTag skill={k} u={u} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v.level}</b></div>)}
+          {Object.entries(u.career?.checks ?? {}).map(([k, v]) => <div key={k} className="ms-skill check" title="Check skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n"><SkillName u={u} k={k} /><AttrTag skill={k} u={u} /></span><span className="stars">{skillStar(k) != null ? stars(skillStar(k)!) : ''}</span><b>Lv {v}</b></div>)}
         </div>
         <h4>Traits</h4>
         <div className="ms-traits">
@@ -192,7 +192,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             return (
               <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
                 <span className="mss-ico emo">{abilityIcon(a)}</span>
-                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}</small><EstTag u={u} ab={a} /><span className="mss-d">{describe(a)}</span></div>
+                <div className="mss-main"><b>{a.name}</b><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}<AttrTag ab={a} u={u} /></small><EstTag u={u} ab={a} /><span className="mss-d">{describe(a)}</span></div>
                 {off && <button className="mss-x" title="Unequip" onClick={e => { e.stopPropagation(); onPick(off); }}>✕</button>}
                 <InfoDot req={{ u, ab: a }} className="mss-i" />
               </div>
@@ -205,11 +205,11 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             const can = live && (!!swap || !!equipC(a.id));
             return (
               <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} aria-disabled={!can} onClick={() => can && clickKnown(a)} title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
-                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name} <EstTag u={u} ab={a} /></span><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small><InfoDot req={{ u, ab: a }} />
+                <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name}<AttrTag ab={a} u={u} /> <EstTag u={u} ab={a} /></span><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small><InfoDot req={{ u, ab: a }} />
               </button>
             );
           })}
-          {locked.map((l, i) => <div key={i} className="ms-ab locked" title={`Revealed when ${l.skill} reaches Lv ${l.at}`}><span className="emo">🔒</span><span className="msa-n">??? <span className="emo">{skillEmo(l.skill)}</span></span><small>{l.skill} Lv {l.at}</small></div>)}
+          {locked.map((l, i) => <div key={i} className="ms-ab locked" title={`Revealed when ${l.skill} reaches Lv ${l.at}`}><span className="emo">🔒</span><span className="msa-n">??? <span className="emo">{skillEmo(l.skill)}</span></span><small>{l.skill}<AttrTag skill={l.skill} u={u} /> Lv {l.at}</small></div>)}
         </div>
         <h4>Kit <small>caps battle coins by its level</small></h4>
         {u.kit ? <KitCard k={u.kit} worn /> : <div className="ms-nokit">No kit: bare hands cap the coins.</div>}
@@ -274,7 +274,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                 <div className="trn-skills">
                   <div className="trn-pick-h">Banked skill XP lands with the level up</div>
                   {[...Object.entries(u.skills ?? {}).map(([k, v]) => [k, v.level] as const), ...Object.entries(u.career?.checks ?? {})].map(([k, lv]) => (
-                    <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n">{k}</span><small>{u.career?.skillXp[k] ? `+${u.career.skillXp[k]} XP` : ''}</small><b>Lv {lv}</b></div>
+                    <div key={k} className="ms-skill"><span className="emo">{skillEmo(k)}</span><span className="msk-n">{k}<AttrTag skill={k} u={u} /></span><small>{u.career?.skillXp[k] ? `+${u.career.skillXp[k]} XP` : ''}</small><b>Lv {lv}</b></div>
                   ))}
                 </div>
               )}
@@ -288,7 +288,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                       return (
                         <button key={k.name} className={`pick-card s${starTier(k.star)}`} aria-disabled={!c} onClick={() => c && onPick(c)} {...(first ? pressHandlers(openInfo, { u, ab: first }) : {})}>
                           <span className="pc-ico emo">{skillEmo(k.name)}</span>
-                          <span className="pc-name">{k.name}</span>
+                          <span className="pc-name">{k.name}<AttrTag skill={k.name} /></span>
                           <span className="stars">{stars(k.star)}</span>
                           {first ? <span className="pc-abs" title={describe(first)}><span><span className="emo">{abilityIcon(first)}</span> <b>{first.name}</b> <InfoDot req={{ u, ab: first }} /></span><EstTag u={u} ab={first} /><small>{describe(first)}</small><small>4 more cards, revealed by skill levels</small></span> : <span className="pc-abs"><span>check skill: coins on its checks</span></span>}
                           <span className="pc-go">{c ? 'Learn' : '—'}</span>
@@ -341,14 +341,14 @@ export function RecruitSheet({ u, m, pose = 'idle' }: { u: Unit; m: Manifest | n
         {u.career?.line && <div className="rs-line"><AiText id={aiId.recruit(u.id)}>“{u.career.line}”</AiText></div>}
         {u.stats && <div className="ms-stats sm">{STAT_ORDER.map(k => <div key={k} className={`ms-stat ${info?.talents.includes(k as never) ? 'talent' : ''}`}><em>{k}</em><b>{u.stats![k as keyof typeof u.stats]}</b></div>)}</div>}
         <div className="rs-skills">
-          {(info?.battle ?? []).map(k => <span key={k.name} className="rs-sk"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /> <span className="stars">{stars(k.star)}</span></span>)}
-          {(info?.checks ?? []).map(k => <span key={k.name} className="rs-sk check"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /> <span className="stars">{stars(k.star)}</span></span>)}
+          {(info?.battle ?? []).map(k => <span key={k.name} className="rs-sk"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /><AttrTag skill={k.name} u={u} /> <span className="stars">{stars(k.star)}</span></span>)}
+          {(info?.checks ?? []).map(k => <span key={k.name} className="rs-sk check"><span className="emo">{skillEmo(k.name)}</span><SkillName u={u} k={k.name} /><AttrTag skill={k.name} u={u} /> <span className="stars">{stars(k.star)}</span></span>)}
         </div>
         <div className="ms-traits">{(u.mods ?? []).map(t => <span key={t} className={`ms-trait sm k-${TRAITS[t]?.kind ?? 'x'}`} title={TRAITS[t]?.text}><span className="emo">{TRAITS[t]?.emoji ?? '•'}</span>{t}</span>)}</div>
         {u.abilities.length > 0 && ( // the abilities it shows now; the rest stay hidden until skill levels reveal them (D-0104)
           <div className="rs-abs">{u.abilities.map(a => (
             <span key={a.id} className="rs-ab" title={describe(a)} {...pressHandlers(openInfo, { u, ab: a })}>
-              <span className="emo">{abilityIcon(a)}</span>{a.name} <EstTag u={u} ab={a} /> <InfoDot req={{ u, ab: a }} />
+              <span className="emo">{abilityIcon(a)}</span>{a.name}<AttrTag ab={a} u={u} /> <EstTag u={u} ab={a} /> <InfoDot req={{ u, ab: a }} />
             </span>
           ))}</div>
         )}
@@ -730,13 +730,13 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
           {beat > coins.length && (
             <div className="lv-after">
               {a.maxHp !== b.maxHp && <span className="lv-chip">❤ Max HP {b.maxHp} ➜ {a.maxHp}</span>}
-              {skillUps.map(s => <span key={s.k} className="lv-chip"><span className="emo">{skillEmo(s.k)}</span>{s.k} {s.from ? `${s.from} ➜ ${s.to}` : 'learned!'}</span>)}
+              {skillUps.map(s => <span key={s.k} className="lv-chip"><span className="emo">{skillEmo(s.k)}</span>{s.k}<AttrTag skill={s.k} u={a} /> {s.from ? `${s.from} ➜ ${s.to}` : 'learned!'}</span>)}
             </div>
           )}
           {beat > coins.length + 1 && fresh.length > 0 && (
             <div className="lv-new">
               <div className="lv-new-h">New abilities</div>
-              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)} {...pressHandlers(openInfo, { u: a, ab: x })}><span className="emo">{abilityIcon(x)}</span><b>{x.name} <InfoDot req={{ u: a, ab: x }} /></b><EstTag u={a} ab={x} /><small>{describe(x)}</small><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
+              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={describe(x)} {...pressHandlers(openInfo, { u: a, ab: x })}><span className="emo">{abilityIcon(x)}</span><b>{x.name}<AttrTag ab={x} u={a} /> <InfoDot req={{ u: a, ab: x }} /></b><EstTag u={a} ab={x} /><small>{describe(x)}</small><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
             </div>
           )}
           <div className="rv-hint">{beat >= coins.length + 3 ? 'Click to continue' : 'Click to skip'}</div>

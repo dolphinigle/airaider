@@ -63,20 +63,20 @@ export function nodeViews(q: Quest, run?: QuestRun | null): NodeView[] {
 
 // ------------------------------------------------------------ the check moment
 
-export interface CheckMoment { id: number; skill: string; line: string; merc: string; coins: number; heads: number; need: number; pct: number; pass: boolean; result: string; tag: string }
+export interface CheckMoment { id: number; skill: string; attr?: string; coinsText?: string; line: string; merc: string; coins: number; heads: number; need: number; pct: number; pass: boolean; result: string; tag: string }
 
 /** a check node's resolution from its events.
  *  Stopgap: the engine emits a check as `info` lines only (no structured check event yet), so the coin row is read from the
  *  line the engine prints for it; a future `{ t: 'check', merc, skill, coins, heads, need, pct, pass }` event is used first. */
 export function checkFromEvents(events: GameEvent[], skill: string, id: number): CheckMoment | null {
-  const ev = events.find(e => (e as { t: string }).t === 'check') as unknown as { merc?: string; unit?: string; skill: string; coins: number; heads: number; need: number; pct: number; pass: boolean; text?: string } | undefined;
+  const ev = events.find(e => (e as { t: string }).t === 'check') as unknown as { merc?: string; unit?: string; skill: string; attr?: string; coinsText?: string; coins: number; heads: number; need: number; pct: number; pass: boolean; text?: string } | undefined;
   const infos = events.filter((e): e is Extract<GameEvent, { t: 'info' }> => e.t === 'info').map(e => e.text);
   const flipAt = infos.findIndex(t => /\bflips [●○]+ \d+\/\d+, needs \d+/.test(t));
   const resLine = infos.slice(Math.max(0, flipAt)).find(t => /^\s*[✔✘]/.test(t)) ?? '';
   const split = (t: string): [string, string] => { const s = t.trim().replace(/^[✔✘]\s*/, ''); const i = s.search(/\s{3,}/); return i > 0 ? [s.slice(0, i), s.slice(i).trim()] : [s, '']; };
   const [result, tag] = split(resLine);
   const head = flipAt > 0 ? infos[flipAt - 1]!.split(/\s{3,}/)[0]!.trim() : '';
-  if (ev) return { id, skill: ev.skill, line: head, merc: ev.merc ?? ev.unit ?? '', coins: ev.coins, heads: ev.heads, need: ev.need, pct: ev.pct > 1 ? ev.pct / 100 : ev.pct, pass: ev.pass, result, tag };
+  if (ev) return { id, skill: ev.skill, attr: ev.attr, coinsText: ev.coinsText, line: head, merc: ev.merc ?? ev.unit ?? '', coins: ev.coins, heads: ev.heads, need: ev.need, pct: ev.pct > 1 ? ev.pct / 100 : ev.pct, pass: ev.pass, result, tag };
   if (flipAt < 0) return null;
   const m = /^\s*(.+?) flips ([●○]+) (\d+)\/(\d+), needs (\d+) \((\d+)%\)/.exec(infos[flipAt]!);
   if (!m) return null;

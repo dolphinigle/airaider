@@ -93,7 +93,7 @@ describe('ability details (D-0212)', () => {
     c.f.acting = 'm';
     const d = abilityDetails(m, ab, { state: s, target: 'f' });
     expect(d.coins!.n).toBe(10);
-    expect(d.coins!.text).toMatch(/STR 10 \+ Blade Lv 0/);
+    expect(d.coins!.text).toBe('STR 10 + Blade 0 = 10 coins'); // D-0218
     expect(d.power).toBe('100% power per head');
     expect(d.type).toBe('Physical');
     expect(d.cooldown).toBe(2);

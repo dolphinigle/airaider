@@ -15,6 +15,7 @@ import type { Ctx } from '../fight/core';
 import { INJURIES } from '../data/injuries';
 import * as T from '../text';
 import { kitRequest } from '../text/ai';
+import { skillWithAttr } from '../coins';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, hirePrice, honePrice, lvl, medianLevel, mineRate, mineStar,
   prestigeInfo, prestigePrice, shopPrice, slots, stockCapBonus, stockSize, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice,
@@ -185,9 +186,9 @@ function upgradeChoice(camp: Campaign, b: BuildingKey): Choice[] {
 
 const offerText = (u: Unit, name: string): string => {
   const o = pickOffer(u, name);
-  if (!o) return name;
+  if (!o) return skillWithAttr(name);
   const st = '★'.repeat(Math.floor(o.star)) + (o.star % 1 ? '½' : '');
-  return `${name} ${st}${o.first ? ` (first card: ${o.first.name})` : ''}`;
+  return `${skillWithAttr(name)} ${st}${o.first ? `, first card: ${o.first.name}` : ''}`; // D-0218: "Holy (CHA) ★★, first card: Smite"
 };
 
 /** level ups at the Training Hall: 0.10 P(new level), no week; the Lv 3 / Lv 5 skill pick (D-0102, D-0104) */

@@ -7,6 +7,7 @@ import { H } from './hooks';
 import { coinsFor, finish, guardMult, headsChance, healReceived, offense } from './damage';
 import { castOutcomes, damageEstimate, findHeal, findShield, healEstimate, hitOutcomes, peekBuffs, shieldEstimate } from './estimate';
 import { foeHit, needsFlip } from './resolve';
+import { coinBreakdown } from '../coins';
 import { badKinds, defense, landPct, pinned } from './statuses';
 import { atRank, attackReady, guardOf, setKey, supportOnly, targetSets, usable, type TargetSet } from './targeting';
 
@@ -94,6 +95,8 @@ function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | 
   const coins = coinsFor(u, ab);
   if (u.side !== 'merc' || ab.hit || needsFlip([...ab.effects, ...(ab.rider?.effects ?? [])])) { // resolve.ts: a merc's card flips only for a hit or a flip-scaled number; one that flips nothing shows no coins
     p.coins = coins;
+    const cb = coinBreakdown(u, ab); // D-0218: the attribute and skill behind the coins
+    if (cb) p.coinsText = cb.kitCap != null && cb.raw > cb.kitCap ? `${cb.parts}, kit cap ${cb.kitCap}` : cb.parts;
     p.headsPct = headsChance(c, u, b.bless, ab, main);
   }
   if (ab.hit) {

@@ -3,8 +3,7 @@
 import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
-import { skillLabel } from '../engine/text';
-import { abilityDetails, abilityEstimate, estText, rangeText, type PlainEstimate } from '../engine/index';
+import { abilityDetails, abilityEstimate, abilitySkillText, estText, rangeText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -181,7 +180,7 @@ function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): strin
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
     const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
     const est = estLine(abilityEstimate(u, ab, state));
-    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' (' + skillLabel(ab) + ')' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
   });
 }
 
@@ -194,7 +193,7 @@ export function estLine(e: PlainEstimate, withAvg = false): string {
 /** an ability's full details as text lines (the GUI's details panel, D-0212) */
 export function detailLines(u: Unit, ab: Ability, state?: GameState | null, target?: string, indent = '    '): string[] {
   const d = abilityDetails(u, ab, { state, target });
-  const out = [`${ab.name} (${skillLabel(ab)})${d.mods.length ? ' {' + d.mods.join(', ') + '}' : ''}`, d.summary];
+  const out = [`${ab.name} [${abilitySkillText(ab, u)}]${d.mods.length ? ' {' + d.mods.join(', ') + '}' : ''}`, d.summary];
   const est = [estLine(d.estimate, true), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
   if (est) out.push(`Estimate: ${est}${d.hits > 1 ? ` (all ${d.hits} hits)` : ''}`);
   out.push(`Ranks: ${d.fromText} → ${d.targets}`);

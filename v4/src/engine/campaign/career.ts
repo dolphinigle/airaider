@@ -181,9 +181,14 @@ export function rebuild(u: Unit): void {
 
 /** attribute (avg of two, rounded half up) + skill level if the merc has it, Concussion −3; checks have no kit cap */
 export function checkCoins(u: Unit, skill: string): number {
+  return checkParts(u, skill).n;
+}
+/** the parts of checkCoins, for the coin breakdown (D-0218): attrs, their rounded average, skill level, kit +2, other hooks */
+export function checkParts(u: Unit, skill: string): { n: number; attrs: Stat[]; attr: number; level: number; kit: number; other: number } {
   const attrs: Stat[] = SKILLS[skill]?.attrs ?? CHECK_SKILLS[skill] ?? ['STR'];
-  const avg = attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length;
-  return Math.max(0, Math.floor(avg + 0.5) + skillLevel(u, skill) + (H(u).checkCoins ?? 0) + (H(u).skillCoins?.[skill] ?? 0));
+  const attr = Math.floor(attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length + 0.5);
+  const level = skillLevel(u, skill), kit = H(u).skillCoins?.[skill] ?? 0, other = H(u).checkCoins ?? 0;
+  return { n: Math.max(0, attr + level + other + kit), attrs: [...attrs], attr, level, kit, other };
 }
 export const checkHeads = (u: Unit): number => Math.max(P.headsClamp[0], Math.min(P.headsClamp[1], P.headsBase + P.lukPerPoint * (stat(u, 'LUK') - 10) + (H(u).heads ?? 0)));
 /** heads needed: T = ceil((9 + L) / 2) + (★ − 1) (D-0163) */

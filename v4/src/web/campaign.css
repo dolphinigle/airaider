@@ -268,6 +268,7 @@
 .em-checks h4 { margin: 0 0 6px; font-family: var(--display); font-weight: 400; font-size: 17px; color: var(--gold); }
 .em-check { font-size: 14px; }
 .em-best { color: var(--ink-dim); }
+.em-ck-coins { font-size: 12.5px; color: var(--ink-dim); margin: 1px 0 0 26px; } /* D-0218: the best goer's coin sum */
 .em-stage { display: flex; flex-direction: column; align-items: center; min-height: 0; }
 .em-title { margin: 0; font-family: var(--banner); font-weight: 400; font-size: 40px; color: var(--gold); text-shadow: 0 3px 0 #120a05; }
 .em-sub { color: var(--ink-dim); font-size: 15px; margin-bottom: 8px; text-align: center; }
@@ -339,6 +340,7 @@
 @keyframes bob { to { transform: translateY(-5px); } }
 .ah-title { font-family: var(--banner); font-size: 30px; color: var(--gold); line-height: 1; }
 .ah-sub { font-size: 14px; color: var(--ink-dim); }
+.ah-coins { color: var(--ink); margin-top: 3px; } /* D-0218: the goer's coin sum */
 .ahead.k-boss { border-color: #a82a1e; }
 .ahead.k-boss .ah-title { color: #ff8070; }
 .ahead.hidden .ah-icon { filter: drop-shadow(0 0 16px rgba(170, 140, 255, 0.6)); }
@@ -385,6 +387,8 @@
 .ck-coins { display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .ck-need { font-size: 15px; color: var(--ink-dim); }
 .ck-need b { color: var(--gold); font-size: 18px; }
+.ck-sum { font-size: 14px; color: var(--ink); margin-top: 3px; } /* D-0218: "CHA 11 + Holy 2 = 13 coins" */
+.attr-tag.big { font-size: 15px; line-height: 20px; padding: 0 6px; margin-left: 10px; vertical-align: 5px; letter-spacing: 0.06em; }
 .ck-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; perspective: 600px; max-width: 460px; }
 .ccoin { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-weight: 800; }
 .ccoin.pending { background: rgba(255, 255, 255, 0.04); border: 2px dashed #4a3622; }

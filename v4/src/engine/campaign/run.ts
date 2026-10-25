@@ -16,6 +16,7 @@ import { reapplyFoeText, runRequest } from '../text/ai';
 import { bankSkillXp, beneath, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
 import { genericTicket, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
+import { coinBreakdown, skillAttrText } from '../coins';
 
 const C = P.camp;
 const clone = <X>(x: X): X => JSON.parse(JSON.stringify(x)) as X;
@@ -90,9 +91,10 @@ function resolveCheck(s: GameState, camp: Campaign, c: Ctx, ev: GameEvent[]): vo
   const opts = goers(camp, run).map(u => { const coins = checkCoins(u, ck.skill), p = checkHeads(u); return { u, coins, p, pct: passChance(coins, p, need) }; });
   const best = opts.reduce((a, b) => (b.pct > a.pct ? b : a));
   const heads = R.flipCoins(s.rng, best.coins, best.p), pass = heads >= need, u = best.u;
-  say(run, ev, `${ck.line}   ${T.SKILL_EMOJI[ck.skill] ?? '🎲'} ${ck.skill.toUpperCase()}`);
-  const flipText = `   ${u.name} flips ${'●'.repeat(heads)}${'○'.repeat(best.coins - heads)} ${heads}/${best.coins}, needs ${need} (${Math.round(best.pct * 100)}%)`;
-  ev.push({ t: 'check', unit: u.id, merc: u.id, skill: ck.skill, coins: best.coins, heads, need, pct: best.pct, pass, text: flipText.trim() });
+  const attr = skillAttrText(ck.skill), cb = coinBreakdown(u, ck.skill)!; // D-0218: the check's attribute and the goer's coin sum
+  say(run, ev, `${ck.line}   ${T.SKILL_EMOJI[ck.skill] ?? '🎲'} ${ck.skill.toUpperCase()}${attr ? ` (${attr})` : ''}`);
+  const flipText = `   ${u.name} flips ${'●'.repeat(heads)}${'○'.repeat(best.coins - heads)} ${heads}/${best.coins}, needs ${need} (${Math.round(best.pct * 100)}%) · ${cb.parts}`;
+  ev.push({ t: 'check', unit: u.id, merc: u.id, skill: ck.skill, attr, coins: best.coins, coinsText: cb.text, heads, need, pct: best.pct, pass, text: flipText.trim() });
   say(run, ev, flipText);
   run.checked.push({ merc: u.id, skill: ck.skill });
   if (pass) {

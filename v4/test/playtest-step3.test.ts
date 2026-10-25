@@ -36,7 +36,7 @@ describe('the Lv 3 skill pick is shown at the pick (playtest: the player picked 
     const s2 = doCmd(s, { t: 'open', place: 'Training Hall' });
     const picks = choices(s2).filter(c => c.cmd.t === 'levelUp' && c.cmd.merc === u.id);
     expect(picks.length).toBe(3);
-    for (const c of picks) expect(c.label).toMatch(/learn \S.* ★[★½]* \(first card: .+\)/);
+    for (const c of picks) expect(c.label).toMatch(/learn \S.* \([A-Z+]+\) ★[★½]*, first card: .+/); // D-0218: the skill's attribute
   });
 });
 

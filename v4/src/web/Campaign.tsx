@@ -1,7 +1,7 @@
 // Campaign screens (ARCHITECTURE.md "GUI"): the shell, the embark, the quest run with its check moments, the reckoning, campaign
 // fights' after screen. The base lives in Base.tsx. Renders state, choices() and events only; every rule and number comes from the engine.
 import { useEffect, useMemo, useRef, useState, type DragEvent, type ReactNode } from 'react';
-import { checkCoins, checkHeads, checkNeed, choices, deedMet, deedText, levelsReady, passChance, roman, skillLevel, squadSize, TITLES } from '../engine/index';
+import { checkCoins, checkHeads, coinBreakdown, skillWithAttr, checkNeed, choices, deedMet, deedText, levelsReady, passChance, roman, skillLevel, squadSize, TITLES } from '../engine/index';
 import type { Campaign as Camp, Choice, Command, GameEvent, GameState, Unit } from '../engine/types';
 import { SKILL_EMOJI } from '../engine/text';
 import type { Batch, Speed } from './Fight';
@@ -13,6 +13,7 @@ import { Hub, MercSheet, openChoice } from './Base';
 import { RevealView, revealOf, type Reveal } from './Shop';
 import { TownBackdrop } from './Town';
 import { AiText, aiId, useAiWait } from './text-ai';
+import { AttrTag } from './ability-info';
 import './campaign.css';
 
 export interface CampBatch extends Batch { cmds: Command[] }
@@ -179,8 +180,9 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
                 const best = pool.map(u => ({ u, c: checkCoins(u, ck.skill), pct: passChance(checkCoins(u, ck.skill), checkHeads(u), need) })).sort((a, b) => b.pct - a.pct)[0];
                 return (
                   <div key={i} className="em-check">
-                    <span className="emo">{SKILL_EMOJI[ck.skill] ?? '🎲'}</span> <b>{ck.skill}</b> · {need} heads
+                    <span className="emo">{SKILL_EMOJI[ck.skill] ?? '🎲'}</span> <b>{ck.skill}</b><AttrTag skill={ck.skill} /> · {need} heads
                     {best && <span className="em-best"> · {best.u.name} {Math.round(best.pct * 100)}%{skillLevel(best.u, ck.skill) ? '' : ' (untrained)'}</span>}
+                    {best && <div className="em-ck-coins">{coinBreakdown(best.u, ck.skill)?.text}</div>}
                   </div>
                 );
               })}
@@ -262,7 +264,7 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
     if (nextNode.kind === 'check') {
       const ck = nextNode.check!;
       const best = live.map(u => ({ u, pct: passChance(checkCoins(u, ck.skill), checkHeads(u), need) })).sort((a, b) => b.pct - a.pct)[0];
-      return { icon: next.icon, title: `${ck.skill} check`, sub: `${need} heads needed${best ? ` · ${best.u.name} steps up, ${Math.round(best.pct * 100)}%` : ''}` };
+      return { icon: next.icon, title: `${ck.skill} check`, skill: ck.skill, sub: `${need} heads needed${best ? ` · ${best.u.name} steps up, ${Math.round(best.pct * 100)}%` : ''}`, coins: best ? coinBreakdown(best.u, ck.skill)?.text : undefined };
     }
     const k = nextNode.kind;
     return { icon: next.icon, title: k === 'boss' ? 'The boss' : k === 'room' ? 'A room' : 'A fight', sub: `${q.family} ahead${k === 'boss' ? ': the quest’s end' : ''}` };
@@ -313,8 +315,9 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
           <div className={`ahead k-${nextNode?.kind ?? ''} ${next?.hidden ? 'hidden' : ''}`}>
             <div className="ah-label">Ahead · node {run.at + 1} of {q.nodes.length}</div>
             <div className="ah-icon emo">{ahead.icon}</div>
-            <div className="ah-title">{ahead.title}</div>
+            <div className="ah-title">{ahead.title}{'skill' in ahead && ahead.skill && <AttrTag skill={ahead.skill} className="big" />}</div>
             <div className="ah-sub">{ahead.sub}</div>
+            {'coins' in ahead && ahead.coins && <div className="ah-sub ah-coins">{ahead.coins}</div>}
           </div>
         )}
         <aside className="callouts">
@@ -348,7 +351,7 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
               {confirm ? 'Really retreat? +20 stress' : '🏳 Retreat'}
             </button>
           )}
-          {go && <button className="btn-main huge onward" disabled={busy} onClick={() => onPick(go)}>Onward ▸ <small>{ahead?.title ?? ''}</small></button>}
+          {go && <button className="btn-main huge onward" disabled={busy} onClick={() => onPick(go)}>Onward ▸ <small>{ahead && 'skill' in ahead && ahead.skill ? `${skillWithAttr(ahead.skill)} check` : ahead?.title ?? ''}</small></button>}
         </div>
       </footer>
     </div>
@@ -377,12 +380,13 @@ function CheckView({ mo, camp, m, speed, onDone }: { mo: CheckMoment; camp: Camp
   return (
     <div className="overlay check-ov" onClick={() => (verdict ? onDone() : (setShown(mo.coins), setVerdict(true)))}>
       <div className={`checkbox ${verdict ? (mo.pass ? 'pass' : 'fail') : ''}`} onClick={e => e.stopPropagation()}>
-        <div className="ck-skill"><span className="emo">{SKILL_EMOJI[mo.skill] ?? '🎲'}</span> {mo.skill.toUpperCase()} CHECK</div>
+        <div className="ck-skill"><span className="emo">{SKILL_EMOJI[mo.skill] ?? '🎲'}</span> {mo.skill.toUpperCase()} CHECK<AttrTag skill={mo.skill} className="big" /></div>
         <div className="ck-line">{mo.line}</div>
         <div className="ck-mid">
           {u && <div className={`ck-merc ${verdict ? (mo.pass ? 'pass' : 'fail') : ''}`}><Figure u={u} m={m} pose={verdict ? (mo.pass ? 'attack' : 'hurt') : 'idle'} /><div className="ck-name">{u.name}</div></div>}
           <div className="ck-coins">
             <div className="ck-need" title="The merc flips one coin per point of skill and stat; the check passes with enough heads">{mo.coins} coins · needs <b>{mo.need}</b> heads · {Math.round(mo.pct * 100)}% to pass</div>
+            {(mo.coinsText ?? (u ? coinBreakdown(u, mo.skill)?.text : '')) && <div className="ck-sum" title="Where the coins come from: the attribute (the average of two, rounded half up) plus the skill level">{mo.coinsText ?? coinBreakdown(u!, mo.skill)?.text}</div>}
             <div className="ck-row">
               {order.map((h, i) => (
                 <span key={i} className={`ccoin ${i < shown ? (h ? 'heads' : 'tails') : 'pending'}`} style={{ ['--spd' as string]: String(Math.max(1, speed)) }}>

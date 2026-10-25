@@ -1,7 +1,7 @@
 // Ability details (D-0212): one panel, opened from every place an ability shows (fight buttons, merc sheet, equip swap, level-up reveals,
 // skill-pick cards, recruit sheets) by an ⓘ, a right-click or a long-press. Every number comes from the engine's abilityDetails.
 import { createContext, useContext, useEffect, useState, type ReactNode, type MouseEvent, type TouchEvent } from 'react';
-import { abilityDetails, skillLabel, type Ability, type Estimate, type GameState, type Unit } from '../engine/index';
+import { abilityAttrText, abilityDetails, skillAttrText, skillLabel, type Ability, type Estimate, type GameState, type Unit } from '../engine/index';
 import { STATUS_HELP } from './glossary';
 import { abilityIcon, pct, statusEmoji } from './look';
 
@@ -35,6 +35,15 @@ export function pressHandlers(open: (r: InfoReq) => void, req: InfoReq): { onCon
   };
 }
 export const useInfoGestures = (req: InfoReq): ReturnType<typeof pressHandlers> => pressHandlers(useAbilityInfo(), req);
+
+/** D-0218: the attribute(s) a skill or an ability flips, as a small tag: "CHA", "DEX+STR" (from the engine's skill tables) */
+export function AttrTag({ skill, ab, u, className = '' }: { skill?: string; ab?: Pick<Ability, 'skill'>; u?: Unit | null; className?: string }) {
+  const a = ab ? abilityAttrText(ab, u) : skill ? skillAttrText(skill, u) : '';
+  if (!a) return null;
+  const two = a.split('+');
+  const tip = two.length > 1 ? `Flips ${two.join(' and ')}: coins = their average (rounded half up) + the skill level` : `Flips ${a}: coins = ${a} + the skill level`;
+  return <span className={`attr-tag ${className}`} title={tip}>{a}</span>;
+}
 
 /** the ⓘ: a click opens the details and does nothing else (it sits on buttons that equip or arm) */
 export function InfoDot({ req, className = '' }: { req: InfoReq; className?: string }) {
@@ -87,7 +96,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
           <span className="abi-ico emo">{abilityIcon(ab)}</span>
           <div className="abi-t">
             <div className="abi-name">{d.name}</div>
-            <div className="abi-sub">{skillLabel(ab)}{d.mods.length ? ` · ${d.mods.join(', ')}` : ''} · {u.name}</div>
+            <div className="abi-sub">{skillLabel(ab)} <AttrTag ab={ab} u={u} />{d.mods.length ? ` · ${d.mods.join(', ')}` : ''} · {u.name}</div>
           </div>
           <button className="x" onClick={onClose} aria-label="Close">✕</button>
         </div>
@@ -105,7 +114,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
         <dl className="abi-rows">
           <dt>Ranks</dt><dd>{d.fromText} → {d.targets}</dd>
           {d.power && <><dt>Power</dt><dd>{d.power}{d.type ? ` · ${d.type}` : ''}</dd></>}
-          {d.coins && <><dt>Coins</dt><dd>{d.coins.text} · {pct(d.coins.headsPct)} heads each{d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}</dd></>}
+          {d.coins && <><dt>Coins</dt><dd><div>{d.coins.text}</div><div className="abi-dim">{pct(d.coins.headsPct)} heads each{d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}</div></dd></>}
           {d.hitMods.length > 0 && <><dt>Hit</dt><dd>{d.hitMods.map((m, i) => <div key={i}>{m}</div>)}</dd></>}
           {d.effects.length > 0 && <><dt>Effects</dt><dd>{d.effects.map((l, i) => (
             <div key={i} className="abi-fx" title={l.status ? STATUS_HELP[l.status] : undefined}>

@@ -1,7 +1,7 @@
 // The fight screen (ARCHITECTURE.md "GUI"): renders state, choices() and their previews; animates events. No rules here.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { abilityEstimate, choices, skillLabel } from '../engine/index';
-import { InfoDot, Reach, estStr, useInfoGestures } from './ability-info';
+import { abilitySkillText, abilityEstimate, choices, skillLabel } from '../engine/index';
+import { AttrTag, InfoDot, Reach, estStr, useInfoGestures } from './ability-info';
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
 import { STATUS_HELP, TERM, familyTip, injuryTip, modTip, plainDescribe, statusTip, traitTip } from './glossary';
@@ -569,7 +569,7 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState
     <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
       <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable} {...gest}>
         <span className="ab-icon">{abilityIcon(ab)}</span>
-        {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={skillLabel(ab)}>{skillIcon(ab)}</span>}
+        {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={abilitySkillText(ab, u)}>{skillIcon(ab)}</span>}
         <span className="ab-ranks">{[4, 3, 2, 1].map(r => <i key={r} className={`${ab.from.includes(r as 1) ? 'on' : ''} ${r === rank ? 'here' : ''}`} />)}</span>
         {cd > 0 && <span className="ab-cd" title={`On cooldown: usable again in ${cd} round${cd > 1 ? 's' : ''}`}>⌛{cd}</span>}
         {lim != null && <span className="ab-uses" title={`${Math.max(0, lim - used)} of ${lim} uses left this ${ab.cost?.usesFight != null ? 'fight' : 'quest'}`}>{Math.max(0, lim - used)}/{lim}</span>}
@@ -577,12 +577,12 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState
       <InfoDot req={req} />
       <div className="ab-name">{ab.name}</div>
       {estLine}
-      {hover && <AbilityTip ab={ab} f={f} why={why} choices={p.choices} plain={est} />}
+      {hover && <AbilityTip ab={ab} u={u} f={f} why={why} choices={p.choices} plain={est} />}
     </div>
   );
 }
 
-function AbilityTip({ ab, f, why, choices: cs, plain }: { ab: Ability; f: FightState; why: string; choices: Choice[]; plain: ReturnType<typeof abilityEstimate> }) {
+function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Unit; f: FightState; why: string; choices: Choice[]; plain: ReturnType<typeof abilityEstimate> }) {
   const first = cs[0]?.preview;
   const byT = new Map<string, NonNullable<ChoicePreview['est']>>(); // every target's exact estimate, from the engine's previews
   for (const c of cs) for (const [id, e] of Object.entries(c.preview?.estBy ?? {})) if (!byT.has(id)) byT.set(id, e);
@@ -590,7 +590,7 @@ function AbilityTip({ ab, f, why, choices: cs, plain }: { ab: Ability; f: FightS
   return (
     <div className="ab-tip">
       <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
-      <div className="tip-skill">{skillLabel(ab)}{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
+      <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} />{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
       <Reach ab={ab} />
       <div className="tip-desc">{plainDescribe(ab)}</div>
       {plain.dmg && <div className="pv-dmg sm">{estStr(plain.dmg)} <small>damage, before the target's Defense and statuses</small></div>}
@@ -613,7 +613,11 @@ function AbilityTip({ ab, f, why, choices: cs, plain }: { ab: Ability; f: FightS
 
 function CoinsLine({ p }: { p: ChoicePreview }) {
   if (p.coins == null) return null;
-  return <div className="pv-coins"><span className="mini-coin" /> {p.coins} coin{p.coins === 1 ? '' : 's'} · {pct(p.headsPct ?? 0)} heads each</div>;
+  return (
+    <div className="pv-coins"><span className="mini-coin" /> {p.coins} coin{p.coins === 1 ? '' : 's'} · {pct(p.headsPct ?? 0)} heads each
+      {p.coinsText && <div className="pv-coins-src" title="Where the coins come from: the attribute (the average of two, rounded half up) plus the skill level (D-0218)">{p.coinsText}</div>}
+    </div>
+  );
 }
 
 function PreviewLine({ p, f }: { p: ChoicePreview; f: FightState }) {

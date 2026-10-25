@@ -620,6 +620,7 @@ export interface Estimate { min: number; max: number; avg: number }
 export interface ChoicePreview {
   targets?: string[];      // every unit the action hits
   coins?: number;          // coins flipped
+  coinsText?: string;      // merc: where the coins come from, "CHA 11 + Holy 2" (D-0218)
   headsPct?: number;       // heads chance per coin
   dmg?: [number, number];  // damage range per hit on the main target
   dmgBy?: Record<string, [number, number]>; // damage range per hit on every target
@@ -664,7 +665,7 @@ export type GameEvent =
   | { t: 'death'; unit: string; text: string }
   | { t: 'corpse'; unit: string; gone: boolean; text: string }
   | { t: 'stress'; unit: string; amount: number; total: number; text: string }
-  | { t: 'check'; unit: string; merc: string; skill: string; coins: number; heads: number; need: number; pct: number; pass: boolean; text: string } // a check node's flip (pct 0–1); the same line also goes out as info
+  | { t: 'check'; unit: string; merc: string; skill: string; attr: string; coins: number; coinsText: string; heads: number; need: number; pct: number; pass: boolean; text: string } // a check node's flip (pct 0–1; attr "CHA", coinsText "CHA 11 + Holy 2 = 13 coins", D-0218); the same line also goes out as info
   | { t: 'summon'; unit: string; text: string }
   | { t: 'fightEnd'; result: 'win' | 'loss' | 'retreat'; text: string }
   | { t: 'info'; text: string }

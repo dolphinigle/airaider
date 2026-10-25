@@ -64,6 +64,7 @@ Claude's running notes for the v4 build. Design truth is docs/design/; the build
 
 ## Working calls
 
+- D-0218 display: a coin breakdown reads "CHA 11 + Holy 2 = 13 coins", two attributes "avg(DEX 12, STR 9) = 11 + Dual Wield 2 = 13 coins, kit cap 14"; over the cap "… = 17, kit cap 14: 14 coins". A battle skill the merc has not learned (a Lv 3 pick's first card) now flips its own attributes at Lv 0 in previews (was STR); Generic stays STR.
 - Fight round cap 30 rounds, then a loss (E-0012 had 20; v4 bosses run longer with no HP back between fights). params `roundCap`.
 - A unit holds one token entry per (kind, tier): `{ kind, plus, copies, idle }`; base and plus tiers each cap at 3.
 - Plus-tier sizes follow statuses.md's table; where it gives none: Fire/Physical/... Vulnerability+ and Festering+ −100%, Grievous+ −75%, Empowered+ +75%, Keen+ = certain crit.

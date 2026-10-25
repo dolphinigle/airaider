@@ -1,6 +1,6 @@
 // Shared campaign UI pieces: portraits and figures in three poses, bars, quest cards, the roster bar. Display only.
 import { useEffect, useState, type CSSProperties, type DragEvent, type ReactNode } from 'react';
-import { levelsReady, xpToNext } from '../engine/index';
+import { levelsReady, skillWithAttr, xpToNext } from '../engine/index';
 import type { Campaign as Camp, Choice, Quest, QuestRun, Ticket, Unit } from '../engine/types';
 import { FAMILY_EMOJI } from '../engine/text';
 import { FAMILY_COLOR, loadManifest, spriteTint, type Manifest } from './look';
@@ -168,7 +168,7 @@ export function weekBadge(camp: Camp, u: Unit): { text: string; cls: string } | 
 function nodeTip(q: Quest, i: number, n: ReturnType<typeof nodeViews>[number]): string {
   const node = q.nodes[i]!;
   const what = n.hidden ? '??? Unknown: a fight or a check, revealed when the squad gets there'
-    : node.kind === 'check' ? `${node.check!.skill} check: the merc with the best odds flips coins; pass for a reward, fail for a cost`
+    : node.kind === 'check' ? `${skillWithAttr(node.check!.skill)} check: the merc with the best odds flips coins; pass for a reward, fail for a cost`
     : node.kind === 'boss' ? 'Boss fight: the quest\'s end' : node.kind === 'room' ? 'Room: a fight against a full pack (4 ranks)' : 'Fight: a hallway pack (3 foes)';
   return `${what}${n.ticket ? '\n🎟 holds a ticket' : ''}`;
 }

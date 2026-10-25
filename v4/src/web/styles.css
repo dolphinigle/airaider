@@ -299,7 +299,8 @@ button:disabled { cursor: default; }
 .tip-desc { font-size: 13px; color: var(--ink); line-height: 1.35; border-top: 1px solid #3c2c1c; padding-top: 5px; }
 .tip-why { margin-top: 6px; color: #ff9d8a; font-weight: 700; }
 .tip-pv { margin-top: 6px; border-top: 1px solid #3c2c1c; padding-top: 6px; display: flex; flex-direction: column; gap: 2px; }
-.pv-coins { font-size: 13.5px; color: #ffe6a4; display: flex; align-items: center; gap: 4px; }
+.pv-coins { font-size: 13.5px; color: #ffe6a4; display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; }
+.pv-coins-src { flex-basis: 100%; font-size: 12px; color: var(--ink-dim); } /* D-0218: "CHA 11 + Holy 2" */
 .mini-coin { display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff1a8, #e8b53a 45%, #9a6a10); }
 .pv-dmg { font-size: 24px; font-weight: 800; color: #ffd9c9; line-height: 1.05; }
 .pv-dmg.sm { font-size: 16px; }
@@ -488,6 +489,9 @@ button:disabled { cursor: default; }
 }
 .ab-info:hover, .ab-info:focus-visible { background: #ffd98a; outline: none; }
 .est-tag { font-size: 12px; font-weight: 700; color: #ffd9c9; letter-spacing: 0.01em; white-space: nowrap; }
+/* D-0218: the attribute(s) a skill or ability flips: a small stat-label pill beside the name */
+.attr-tag { display: inline-block; margin-left: 5px; padding: 0 4px; border: 1px solid rgba(227, 180, 90, 0.4); border-radius: 3px; background: rgba(0, 0, 0, 0.35);
+  font-family: var(--body); font-style: normal; font-size: 11px; font-weight: 700; line-height: 15px; letter-spacing: 0.04em; color: #d9c9a6; white-space: nowrap; vertical-align: 1px; text-transform: none; }
 .ab-wrap .ab-info { position: absolute; top: -6px; right: 0; z-index: 3; }
 .ab-est { font-size: 13px; font-weight: 700; color: #ffe2d4; line-height: 1.15; text-align: center; white-space: nowrap; text-shadow: 0 1px 2px #000; margin-top: 1px; }
 .ab-est small { font-size: 11px; font-weight: 600; color: #c9a993; letter-spacing: 0.02em; }
@@ -517,6 +521,7 @@ button:disabled { cursor: default; }
 .abi-rows { display: grid; grid-template-columns: 76px 1fr; gap: 5px 10px; margin: 8px 0 0; }
 .abi-rows dt { font-family: var(--display); font-size: 15px; color: var(--gold); }
 .abi-rows dd { margin: 0; color: var(--ink); }
+.abi-rows dd .abi-dim { color: var(--ink-dim); font-size: 0.95em; }
 .abi-fx { padding: 1px 0; }
 .abi-fx[title] { cursor: help; }
 .abi-hint { margin-top: 8px; font-size: 11.5px; color: var(--ink-mute); text-align: right; }

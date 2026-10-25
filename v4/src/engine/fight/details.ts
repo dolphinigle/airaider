@@ -4,7 +4,8 @@
 import { P } from '../params';
 import type { Ability, Condition, DamageType, Effect, EffectTo, Estimate, GameState, HitMod, StackKind, StateKind, StatusKey, TokenKind, Unit } from '../types';
 import { BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, tokSize, type Ctx } from './core';
-import { coinParts, headsChance } from './damage';
+import { headsChance } from './damage';
+import { abilityAttrText, coinBreakdown } from '../coins';
 import { cutPotency, landPct } from './statuses';
 import { atRank } from './targeting';
 import { castOutcomes, damageEstimate, dummyUnit, hitOutcomes, hitType, peekBuffs, plainEstimate, standaloneCtx, type PlainEstimate } from './estimate';
@@ -17,6 +18,7 @@ export interface AbilityDetails {
   id: string;
   name: string;
   skill: string;             // the skill its coins flip
+  attr: string;              // the attribute(s) that skill flips: "CHA", "DEX+STR"; '' for a foe (D-0218)
   ownSkill: string;          // the card's own skill (a support card's, when it brings an attack)
   mods: string[];            // ability mods rolled at recruitment
   summary: string;           // what it does, in plain words
@@ -267,17 +269,13 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {
-    id: ab.id, name: ab.name, skill: ab.skill, ownSkill: ab.rider?.skill ?? ab.skill, mods: ab.mods ?? [], summary: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
+    id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: ab.mods ?? [], summary: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
     targets: targetWords(ab.rider ? ab.rider.target : ab.target), hits: ab.hit?.hits ?? 1, hitMods: (ab.hit?.mods ?? []).map(hitModWords), effects: [],
     estimate: { ...est, ...(target && dmgT ? { vs: target.name, vsDmg: { min: dmgT.min, max: dmgT.max, avg: dmgT.avg } } : {}) }, costs: costList(ab), notes: [],
   };
   if (u.side === 'merc' && (ab.hit || needsFlip([...ab.effects, ...(ab.rider?.effects ?? [])]))) { // resolve.ts: a card flips only for a hit or a flip-scaled number
-    const cp = coinParts(u, ab);
-    const parts = [`${cp.attrs.join('+')} ${cp.attr}`, `${ab.skill} Lv ${cp.level}`, cp.bonus ? `kit +${cp.bonus}` : ''].filter(Boolean).join(' + ');
-    d.coins = {
-      n: cp.n, headsPct: target ? headsChance(c, u, b.bless, ab, target) : est.headsPct, ...(ab.hit ? { critPct: est.critPct } : {}),
-      text: `${cp.n} coin${cp.n === 1 ? '' : 's'} (${parts}${cp.cap != null ? `; kit cap ${cp.cap}${cp.raw > cp.cap ? ', capped' : ''}` : ''})`,
-    };
+    const cb = coinBreakdown(u, ab)!; // D-0218: "CHA 11 + Holy 2 = 13 coins"
+    d.coins = { n: cb.total, headsPct: target ? headsChance(c, u, b.bless, ab, target) : est.headsPct, ...(ab.hit ? { critPct: est.critPct } : {}), text: cb.text };
   }
   if (ab.hit) {
     const h = ab.hit;
