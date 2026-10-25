@@ -194,9 +194,10 @@ export function campaignPick(s: GameState, cs: Choice[], mem: AutoMem): Choice |
       return id('ok');
     case 'shop': {
       if (!k.open) {
-        const next = SHOP_ROUTE.find(x => !mem.visited.includes(x) && id(x))!;
+        const next = SHOP_ROUTE.find(x => !mem.visited.includes(x) && id(x));
+        if (!next) return id('done') ?? by(c => c.cmd.t === 'open' && c.cmd.place === 'Training Hall'); // D-0264: a level up owed blocks the week's end
         mem.visited.push(next); mem.onScreen = 0;
-        return id(next) ?? id('done');
+        return id(next);
       }
       if (++mem.onScreen > 40) return id('back');
       // gold kept for next week's Tavern seats (the most stressed mercs), before hires, tickets, forging and upgrades

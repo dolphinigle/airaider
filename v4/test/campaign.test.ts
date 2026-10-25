@@ -269,7 +269,7 @@ describe('XP (mercs.md Level and XP, D-0105, D-0163)', () => {
   it('quests at level and the above / below multipliers', () => {
     expect([1, 2, 3, 4, 8, 9, 10].map(xpToNext)).toEqual([100, 200, 200, 300, 1000, 2000, 10000]);
     expect(xpMult(5, 5)).toBe(1); expect(xpMult(6, 5)).toBe(1.5); expect(xpMult(9, 5)).toBe(2);
-    expect(xpMult(4, 5)).toBe(1); expect(xpMult(3, 5)).toBe(0.5); expect(xpMult(2, 5)).toBe(0.2); expect(xpMult(1, 5)).toBe(0);
+    expect(xpMult(4, 5)).toBe(0.5); expect(xpMult(3, 5)).toBe(0.2); expect(xpMult(2, 5)).toBe(0); expect(xpMult(1, 5)).toBe(0); // D-0265
     expect(beneath(5, 2)).toEqual([25, 0.5]); expect(beneath(6, 2)).toEqual([50, 1]); expect(beneath(4, 2)).toEqual([0, 0]);
   });
   it('INT and Chaste raise XP; banked XP pays level ups and overflows', () => {
@@ -384,7 +384,8 @@ describe('a campaign plays through choices only', () => {
         const cs = choices(s);
         if (!cs.length) break;
         const pick = cs.find(c => c.cmd.t === 'levelUp') ?? cs.find(c => c.cmd.t === 'ability') ?? cs.find(c => c.cmd.t === 'begin')
-          ?? ['go', 'fill', 'ok', 'done', 'q1', 'q2', 'q3', 'qR', 'skip'].map(id => cs.find(c => c.id === id)).find(Boolean) ?? cs.find(c => c.id === 'pass')!;
+          ?? ['go', 'fill', 'ok', 'done', 'q1', 'q2', 'q3', 'qR', 'skip'].map(id => cs.find(c => c.id === id)).find(Boolean)
+          ?? cs.find(c => c.cmd.t === 'open' && c.cmd.place === 'Training Hall') ?? cs.find(c => c.id === 'back') ?? cs.find(c => c.id === 'pass')!; // D-0264: an owed level up blocks End week
         s = doCmd(s, pick.cmd);
       }
       expect(JSON.parse(JSON.stringify(s))).toEqual(s);

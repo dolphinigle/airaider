@@ -8,7 +8,7 @@ import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Un
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
 import {
   BUILDINGS, BUILDING_EMOJI, actionOf, bedsInfo, buildingText, calmPrice, forgePrice, gearMax, honeChance, kitModsText, lvl, medianLevel, mineInfo, mineRate,
-  itemPrice, pendingPrice, acceptBlock, prestigeInfo, slots, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, hirePrice, tierUnlocks,
+  itemPrice, pendingPrice, acceptBlock, prestigeInfo, slots, titleOf, treatPrice, upgradeBlock, upgradePrice, hirePrice, tierUnlocks,
 } from '../engine/base';
 import { INJURIES } from '../engine/data/injuries';
 import { TRAIT_EMOJI } from '../engine/data/kitmods';
@@ -71,7 +71,7 @@ function mercLine(camp: Campaign, u: Unit, extra = ''): string[] {
   const c = u.career;
   const bits = [
     `Lv ${u.level} ${stars(u.star ?? 1)}`,
-    `XP ${c?.xp ?? 0}/${need === Infinity ? '—' : need}${ready ? ` ⬆ LEVEL UP (${trainPrice(u)}g)` : ''}`,
+    `XP ${c?.xp ?? 0}/${need === Infinity ? '—' : need}${ready ? ' ⬆ LEVEL UP' : ''}`,
     `⚔kit Lv ${u.kit?.level ?? 0}`,
     camp.phase === 'quest' || camp.phase === 'result' ? `❤ ${u.hp}/${u.maxHp}${u.deathsDoor ? " 💀DEATH'S DOOR" : ''}` : `❤ ${u.maxHp}`, // every quest starts at full HP (D-0163)
     `😰${u.stress}${u.stress >= 100 ? ' (refuses quests)' : ''}`,
@@ -189,7 +189,7 @@ function shopScreen(camp: Campaign): string[] {
       break;
     }
     case 'Training Hall':
-      out.push(...camp.roster.filter(u => !u.dead).map(u => `  ${u.name} Lv ${u.level} · XP ${u.career?.xp ?? 0}/${xpToNext(u.level)}${levelsReady(u) ? ` · ⬆ ready, ${trainPrice(u)} gold` : ''}`));
+      out.push(...camp.roster.filter(u => !u.dead).map(u => `  ${u.name} Lv ${u.level} · XP ${u.career?.xp ?? 0}/${xpToNext(u.level)}${levelsReady(u) ? ' · ⬆ ready (must level up before the week ends)' : ''}`));
       break;
     case 'Recruiting Hall': {
       out.push(`  ${bedsInfo(camp)} · hire price ${hirePrice(camp, 1)}g at 1★ (median roster Lv ${medianLevel(camp)}), ×1.69 a star`);
@@ -272,7 +272,7 @@ const withEst = (u: Unit, a: Parameters<typeof abilityEstimate>[1]): string => {
 function mercScreen(camp: Campaign, u: Unit): string[] {
   const c = u.career!, n = camp.roster.indexOf(u) + 1;
   const out = [`MERC #${n} ${u.emoji} ${u.name} · Lv ${u.level} ${stars(u.star ?? 1)} · ${c.info.gender} ${c.info.people ?? ''} ${c.info.race} ${c.info.background}${c.line ? ' · ' + c.line : ''}`];
-  out.push(`  XP ${c.xp}/${xpToNext(u.level)}${levelsReady(u) ? ` · ⬆ LEVEL UP ready (${trainPrice(u)} gold at the Training Hall)` : ''} · quests won ${c.quests} · ❤ ${u.maxHp} max · 😰${u.stress}`);
+  out.push(`  XP ${c.xp}/${xpToNext(u.level)}${levelsReady(u) ? ' · ⬆ LEVEL UP ready at the Training Hall (before the week ends)' : ''} · quests won ${c.quests} · ❤ ${u.maxHp} max · 😰${u.stress}`);
   out.push(`  Injuries ${u.injuries.length}/3: ${u.injuries.map(x => `${INJURIES[x]?.emoji ?? ''}${x} (${INJURIES[x]?.text ?? ''})`).join(' · ') || 'none'}`);
   if (c.image) out.push(`  🖼 ${c.image}`);
   out.push(...mercDetail(u));

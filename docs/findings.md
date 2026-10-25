@@ -10,6 +10,7 @@ Rules:
 
 ## Works
 
+- **The ability gacha.** Each merc's cards are rolled at recruitment and revealed one by one as its skills level (D-0104, D-0244); the designer, playing v4 2026-10-26: "the abilities gacha is very fun". (E-0018, D-0104)
 - **Rolls that pay off a player decision.** Research: every loved chance game puts a choice before the roll (who, approach, spend); dice can replace combat this way. Not yet tested in v4. (E-0002)
 - **Visible odds and stakes on a named merc.** Research: the emotional core of XCOM, Darkest Dungeon, Battle Brothers; hidden math reads as cheating. (E-0002)
 - **Failure that leaves a mark.** Research: wounds, scars, quirks and deaths that stick to the person make failure content instead of dead air. (E-0002)

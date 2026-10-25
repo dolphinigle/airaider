@@ -99,7 +99,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
     else todo.push(camp.board.length || camp.reserve ? { text: <>📜 Pick a quest at the <b>Notice Board</b>; mercs who stay home rest (−{P.camp.rest} stress)</>, k: 'board' } : { text: <>No quests left: take the week off at the board</>, k: 'board' });
   } else {
     if (shortNoTicket) todo.push({ text: <>👤 {living.length} of the {squadSize(camp.tier)} mercs a quest takes: buy a recruit ticket at the <b>Merchant</b>, then hire at the <b>Recruiting Hall</b></>, k: 'merchant' });
-    if (ready) todo.push({ text: <>⬆ {ready} merc{ready === 1 ? '' : 's'} can level up at the <b>Training Hall</b></>, k: 'training' });
+    if (ready) todo.push({ text: <>⬆ {ready} merc{ready === 1 ? '' : 's'} must level up at the <b>Training Hall</b> before you leave town</>, k: 'training' });
     const rt = camp.tickets.filter(x => x.kind === 'recruit').length, rp = (camp.pending ?? []).filter(x => x.kind === 'recruit').length;
     if (rt || rp) todo.push({ text: <>🎟 {rt ? `${rt} recruit ticket${rt === 1 ? '' : 's'} to pull` : `${rp} recruit${rp === 1 ? '' : 's'} waiting`} at the <b>Recruiting Hall</b></>, k: 'recruit' });
     if (mineTix || mineWait) todo.push({ text: <>⛏ {mineTix ? `${mineTix} material ticket${mineTix === 1 ? '' : 's'} to pull` : `${mineWait} material${mineWait === 1 ? '' : 's'} waiting`} at the <b>Mine</b></>, k: 'mine' });

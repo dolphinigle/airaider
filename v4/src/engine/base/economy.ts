@@ -9,6 +9,8 @@ import { deedMet, deedText, roman, squadSize, TITLES } from '../campaign/board';
 
 const B = P.base;
 const g = (n: number): number => Math.max(1, Math.round(n));
+/** a gold sink's price: D-0264 moved the Training Hall's share of spending onto every other price */
+const gs = (n: number): number => g(n * B.sinkScale);
 const curve = (s: number): number => P.camp.starStep ** (2 * (s - 1)); // ×1.3 per half star above 1★ (D-0133)
 
 export const BUILDINGS: BuildingKey[] = ['Notice Board', 'Barracks', 'Recruiting Hall', 'Infirmary', 'Tavern', 'Merchant', 'Forge', 'Mine', 'Training Hall'];
@@ -30,7 +32,7 @@ export const lvl = (camp: Campaign, b: BuildingKey): number => camp.buildings[b]
 
 export const maxLevel = (b: BuildingKey): number => B.bldMax[b] ?? 1;
 /** level k costs 0.4 P(company level) × 1.8^(k−1) */
-export const upgradePrice = (camp: Campaign, b: BuildingKey): number => g(B.bldCost * Pv(companyLevel(camp)) * B.bldGrowth ** lvl(camp, b));
+export const upgradePrice = (camp: Campaign, b: BuildingKey): number => gs(B.bldCost * Pv(companyLevel(camp)) * B.bldGrowth ** lvl(camp, b));
 /** why the next level can't be bought, or null */
 export function upgradeBlock(camp: Campaign, b: BuildingKey): string | null {
   const next = lvl(camp, b) + 1;
@@ -50,7 +52,7 @@ export function buildingText(camp: Campaign, b: BuildingKey, at = lvl(camp, b)):
     case 'Merchant': return `${stockSize(camp, at)} items a week`;
     case 'Forge': return `forge kits up to Lv ${gearMax(camp, at)}; hone`;
     case 'Mine': return 'pull material tickets here: see the material, buy it or let it go'; // D-0216 → D-0236: it digs nothing
-    case 'Training Hall': return 'level ups for gold, no week';
+    case 'Training Hall': return 'level ups, free and mandatory before the week ends';
   }
 }
 
@@ -67,18 +69,17 @@ export const stockCapBonus = (camp: Campaign): number => 0.5 * B.stockCapTiers.f
 
 // ------------------------------------------------------------ prices (D-0133, D-0155)
 
-export const treatPrice = (u: Unit): number => g(B.treat * Pv(u.level));
-export const calmPrice = (u: Unit): number => g(B.calm * Pv(u.level));
-export const trainPrice = (u: Unit): number => g(B.train * Pv(u.level + 1));
-export const hirePrice = (camp: Campaign, star: number): number => g(B.hire * Pv(medianLevel(camp)) * curve(star));
-export const forgePrice = (kitLevel: number, star: number): number => g(B.forge * Pv(kitLevel) * B.forgeStep ** (star - 1));
-export const honePrice = (kitLevel: number): number => g(B.hone * Pv(kitLevel));
-export const shopPrice = (value: number): number => g(value * B.merchantK);
+export const treatPrice = (u: Unit): number => gs(B.treat * Pv(u.level));
+export const calmPrice = (u: Unit): number => gs(B.calm * Pv(u.level));
+export const hirePrice = (camp: Campaign, star: number): number => gs(B.hire * Pv(medianLevel(camp)) * curve(star));
+export const forgePrice = (kitLevel: number, star: number): number => gs(B.forge * Pv(kitLevel) * B.forgeStep ** (star - 1));
+export const honePrice = (kitLevel: number): number => gs(B.hone * Pv(kitLevel));
+export const shopPrice = (value: number): number => gs(value * B.merchantK);
 
 // ------------------------------------------------------------ Company Prestige (D-0134, base.md)
 
 /** tier k costs 0.12 P(top merc level) × 1.4^(k−2) */
-export const prestigePrice = (camp: Campaign, tier = camp.tier + 1): number => g(B.prestige * Pv(companyLevel(camp)) * B.prestigeGrowth ** (tier - 2));
+export const prestigePrice = (camp: Campaign, tier = camp.tier + 1): number => gs(B.prestige * Pv(companyLevel(camp)) * B.prestigeGrowth ** (tier - 2));
 export const titleOf = (tier: number): string => (tier <= 10 ? TITLES[tier]! : `Legendary Company ${roman(tier - 9)}`);
 /** what a tier unlocks: building levels, quest stars, merchant stock, squads, the title */
 export function tierUnlocks(tier: number): string[] {

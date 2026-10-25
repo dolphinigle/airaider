@@ -5,7 +5,7 @@ import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Choice, Command, GameState, Material, Stat, Unit } from '../src/engine/types';
 import {
-  calmPrice, forgePrice, hirePrice, prestigePrice, restock, trainPrice, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
+  calmPrice, forgePrice, hirePrice, prestigePrice, restock, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
 } from '../src/engine/base';
 import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
@@ -36,28 +36,28 @@ const open = (s: GameState, place: string | null): GameState => {
 const P_ = (L: number): number => 100 * (1 + 0.25 * (L - 1));
 
 describe('prices (base.md Prices, D-0133, D-0134, D-0155)', () => {
-  it('Infirmary 0.10 P, Tavern 0.25 P, Training 0.10 P(new level), hire 0.25 P(median) × 1.3^(2(★−1)), forge 0.3 P × 1.3^(★−1)', () => {
+  it('Infirmary 0.10 P, Tavern 0.25 P, hire 0.25 P(median) × 1.3^(2(★−1)), forge 0.3 P × 1.3^(★−1), all × 1.6 (D-0264); level ups free', () => {
+    const k6 = 1.6;
     const s = fresh(1), k = camp(s), u = k.roster[0]!;
     u.level = 5;
-    expect(treatPrice(u)).toBe(Math.round(0.1 * P_(5)));
-    expect(calmPrice(u)).toBe(Math.round(0.25 * P_(5)));
-    expect(trainPrice(u)).toBe(Math.round(0.1 * P_(6)));
+    expect(treatPrice(u)).toBe(Math.round(0.1 * P_(5) * k6));
+    expect(calmPrice(u)).toBe(Math.round(0.25 * P_(5) * k6));
     for (const x of k.roster) x.level = 3;
-    expect(hirePrice(k, 1)).toBe(Math.round(0.25 * P_(3)));
-    expect(hirePrice(k, 3)).toBe(Math.round(0.25 * P_(3) * 1.3 ** 4)); // 107 (E-0013 sheet)
-    expect([forgePrice(5, 1), forgePrice(5, 3), forgePrice(5, 5)]).toEqual([60, 101, 171]); // equipment.md
+    expect(hirePrice(k, 1)).toBe(Math.round(0.25 * P_(3) * k6));
+    expect(hirePrice(k, 3)).toBe(Math.round(0.25 * P_(3) * 1.3 ** 4 * k6));
+    expect([forgePrice(5, 1), forgePrice(5, 3), forgePrice(5, 5)]).toEqual([60, 101, 171].map(x => Math.round(x * k6 + (x === 101 ? 0.1 : 0)) ));
   });
   it('Prestige 0.12 P(top) × 1.4^(tier−2): II 18 at top Lv 3, V 66 at Lv 5 (base.md)', () => {
     const s = fresh(2), k = camp(s);
     k.roster[0]!.level = 3;
-    expect(prestigePrice(k, 2)).toBe(18);
+    expect(prestigePrice(k, 2)).toBe(Math.round(0.12 * P_(3) * 1.6));
     k.roster[0]!.level = 5;
-    expect(prestigePrice(k, 5)).toBe(66);
+    expect(prestigePrice(k, 5)).toBe(Math.round(0.12 * P_(5) * 1.4 ** 3 * 1.6));
   });
   it('building levels: 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier, capped per building', () => {
     const s = shop(3), k = camp(s);
     expect(Object.values(k.buildings).every(l => l === 1)).toBe(true);
-    expect(upgradePrice(k, 'Barracks')).toBe(Math.round(0.4 * P_(1) * 1.8));
+    expect(upgradePrice(k, 'Barracks')).toBe(Math.round(0.4 * P_(1) * 1.8 * 1.6));
     expect(upgradeBlock(k, 'Barracks')).toMatch(/Prestige II/);
     expect(upgradeBlock(k, 'Recruiting Hall')).toBe('max level');
     k.tier = 2;
@@ -65,24 +65,23 @@ describe('prices (base.md Prices, D-0133, D-0134, D-0155)', () => {
     let t = open(s, 'Barracks');
     t = doCmd(t, { t: 'upgrade', building: 'Barracks' });
     expect(camp(t).buildings.Barracks).toBe(2);
-    expect(camp(t).gold).toBe(1000 - Math.round(0.4 * P_(1) * 1.8));
+    expect(camp(t).gold).toBe(1000 - Math.round(0.4 * P_(1) * 1.8 * 1.6));
     expect(has(t, c => c.cmd.t === 'upgrade')).toBe(false); // Lv 3 needs Prestige III
   });
 });
 
 describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () => {
-  it('a level up costs 0.10 P(new level), only in the shop phase and only with the gold', () => {
-    let s = shop(4, 1000);
+  it('D-0264: a level up is free and mandatory: the week cannot end while one is owed; only in the shop phase', () => {
+    let s = shop(4, 0);
     const u = camp(s).roster[0]!;
     u.career!.xp = xpToNext(1);
+    expect(has(s, x => x.cmd.t === 'continue')).toBe(false); // owed: no End week
     s = open(s, 'Training Hall');
     const c = choices(s).find(x => x.cmd.t === 'levelUp')!;
     s = doCmd(s, c.cmd);
     expect(camp(s).roster[0]!.level).toBe(2);
-    expect(camp(s).gold).toBe(1000 - Math.round(0.1 * P_(2)));
-    const s2 = shop(4, 5);
-    camp(s2).roster[0]!.career!.xp = xpToNext(1);
-    expect(has(open(s2, 'Training Hall'), x => x.cmd.t === 'levelUp')).toBe(false);
+    expect(camp(s).gold).toBe(0);
+    expect(has(open(s, null), x => x.cmd.t === 'continue')).toBe(true);
     const s3 = fresh(4);
     camp(s3).roster[0]!.career!.xp = xpToNext(1);
     expect(has(s3, x => x.cmd.t === 'levelUp')).toBe(false); // the week phase has no Training Hall
@@ -219,7 +218,7 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     expect(k.stock).toHaveLength(4);
     expect(k.stock![0]!.ticket!.kind).toBe('recruit');
     expect(k.stock![0]!.ticket!.star).toBe(1);
-    expect(k.stock![0]!.price).toBe(2 * P.camp.recruitValue);
+    expect(k.stock![0]!.price).toBe(Math.round(2 * P.camp.recruitValue * P.base.sinkScale));
     k.buildings.Merchant = 3;
     restock(s.rng, k);
     expect(k.stock).toHaveLength(8);

@@ -147,5 +147,7 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0261: no magic skill checks (Fire, Frost, Lightning, Holy, Dark leave the checkable list and the places).
 - 2026-10-26, D-0262: having the check skill adds +8 coins; checks need 6 + ceil(L/2) + (★ − 1) heads.
 - 2026-10-26, D-0263: recruit tickets have a level (set like materials'); the recruit joins at Lv 1 with the XP to reach it; value ×(1 + 0.1 (L − 1)), the star still the main driver.
+- 2026-10-26, D-0264: level ups are mandatory and free (the week can't end with one owed); every other gold price × 1.6 takes the Training Hall's 39% share of spending.
+- 2026-10-26, D-0265: harsher XP below the merc's level: 1 below ×0.5, 2 below ×0.2, 3+ none.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

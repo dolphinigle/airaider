@@ -31,7 +31,7 @@ export { aiRequests, auditAi, flavorMenu, skinned, validPicks } from './text/ai'
 export {
   BUILDINGS, BUILDING_EMOJI, BUILDING_ID, actionOf, beds, bedsInfo, buildingText, busy, calmPrice, companyLevel, forgePrice, gearMax, hirePrice,
   forgePreview, honeChance, honePrice, itemPrice, kitModsText, lvl, maxLevel, medianLevel, mineInfo, mineRate, mineStar, pendingPrice, acceptBlock, prestigeInfo, prestigePrice,
-  shortHanded, slots, stockSize, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, type PrestigeInfo,
+  shortHanded, slots, stockSize, tierUnlocks, titleOf, treatPrice, upgradeBlock, upgradePrice, type PrestigeInfo,
 } from './base';
 export { KIT_MODS, MATERIAL_TRAITS, TRAIT_EMOJI, kitModText } from './data/kitmods';
 

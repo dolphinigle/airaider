@@ -9,7 +9,7 @@ import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
 import { SKILL_EMOJI } from '../engine/text';
 import {
   buildingText, calmPrice, forgePreview, forgePrice, hirePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
-  slots, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice, dismissBlock,
+  slots, tierUnlocks, titleOf, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice, dismissBlock,
 } from '../engine/base';
 import type { BuildingKey } from '../engine/types';
 import { plainDescribe as describe, TERM, injuryTip } from './glossary';
@@ -157,7 +157,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         {u.career?.line && <div className="ms-desc" title={u.career.image}><AiText id={aiId.recruit(u.id)}>“{u.career.line}”</AiText></div>}
         {lvls.length > 0 && (
           <div className="ms-lvup">
-            <span className="msl-h">⬆ Lv {u.level + 1} · <Coin n={trainPrice(u)} /></span>
+            <span className="msl-h">⬆ Lv {u.level + 1}</span>
             <StatPick u={u} list={lvls} sel={lvSel} onSel={lvPicks.length ? setLvSel : undefined} onPick={onPick} />
             {lvPicks.length > 0 && <span className="msl-h">learn one:</span>}
             {lvPicks.map(k => { const c = lvls.find(x => x.cmd.t === 'levelUp' && x.cmd.pick === k && x.cmd.stat === lvSel); return c && <button key={k} className="btn-main glow" onClick={() => onPick(c)}><span className="emo">{skillEmo(k)}</span> {k}<AttrTag skill={k} /></button>; })}
@@ -307,10 +307,10 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
               <div className="trn-fig"><Figure u={u} m={m} pose={list.length ? 'attack' : 'idle'} /></div>
               <div className="trn-main">
                 <div className="trn-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
-                <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span><Coin n={trainPrice(u)} />{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
+                <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span>{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
                 <div className="trn-coins" title={`Each level up: +1 to three stats. Two are rolled, leaning to the talents (${info?.talents.join(', ')}); you pick the third from two. More HP, and every skill rises with the merc's level.`}><span>talents {info?.talents.join(' / ')} · {plain || !list.length ? 'level up and +1 to one you pick:' : 'pick a stat, then a skill:'}</span></div>
                 <StatPick u={u} list={list} sel={statSel} onSel={plain || !list.length ? undefined : st => setSel(x => ({ ...x, [u.id]: st }))} onPick={onPick} />
-                {!list.length && <div className="trn-why">{camp.phase === 'shop' ? 'Not enough gold.' : 'Level ups happen in the shop phase, after the quest.'}</div>}
+                {!list.length && <div className="trn-why">Level ups happen in the shop phase, after the quest.</div>}
               </div>
               {!(picks.length > 0 || (rolled && !list.length && (u.level + 1 === 3 || u.level + 1 === 5))) && (
                 <div className="trn-skills">

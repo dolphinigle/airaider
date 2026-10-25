@@ -18,7 +18,7 @@ import { kitRequest } from '../text/ai';
 import { skillWithAttr } from '../coins';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, hirePrice, honePrice, lvl, medianLevel, mineRate, mineStar,
-  prestigeInfo, prestigePrice, shopPrice, slots, stockCapBonus, stockSize, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice,
+  prestigeInfo, prestigePrice, shopPrice, slots, stockCapBonus, stockSize, titleOf, treatPrice, upgradeBlock, upgradePrice,
 } from './economy';
 import { hone, honeChance, kitModsText, makeKit, wear, wearNew } from './gear';
 import { accept, acceptBlock, dismiss, expirePending, livingCount, pendingPrice, pull, shortHanded } from './recruit';
@@ -217,9 +217,9 @@ const offerText = (u: Unit, name: string): string => {
 function levelChoices(camp: Campaign, only?: Unit): Choice[] {
   const out: Choice[] = [];
   for (const u of only ? [only] : camp.roster) {
-    if (u.dead || !levelsReady(u) || camp.gold < trainPrice(u)) continue;
-    const picks = levelUpPicks(u), n = num(camp, u), price = trainPrice(u), { coins, offer } = levelOffer(u);
-    const head = `Level up ${u.name} to Lv ${u.level + 1} (${price} gold): +1 ${coins.join(', +1 ')}, and +1`;
+    if (u.dead || !levelsReady(u)) continue;
+    const picks = levelUpPicks(u), n = num(camp, u), { coins, offer } = levelOffer(u);
+    const head = `Level up ${u.name} to Lv ${u.level + 1}: +1 ${coins.join(', +1 ')}, and +1`;
     for (const st of offer) { // D-0252 → D-0253: the third coin is the player's pick of two
       if (picks.length) picks.forEach((p, i) => out.push({ id: `lv${n}${'abc'[i]}${st.toLowerCase()}`, label: `${head} ${st}; learn ${offerText(u, p)}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, pick: p, stat: st } }));
       else out.push({ id: `lv${n}${st.toLowerCase()}`, label: `${head} ${st}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, stat: st } });
@@ -294,7 +294,8 @@ export function shopChoices(state: GameState): Choice[] {
   const out: Choice[] = BUILDINGS.map(b => ({ id: BUILDING_ID[b], label: `${BUILDING_EMOJI[b]} ${b} Lv ${lvl(camp, b)}`, group: 'buildings', cmd: { t: 'open', place: b } }));
   { const pi = prestigeInfo(camp); out.push({ id: 'prestige', label: `👑 Company Prestige (next: ${roman(pi.next)}, ${pi.auto ? `deed: ${pi.deed}` : `${pi.price} gold${pi.met ? ', deed met' : ''}`})`, cmd: { t: 'open', place: 'Prestige' } }); }
   for (const u of camp.roster) if (!u.dead) out.push({ id: `m${num(camp, u)}`, label: `${u.name}: merc screen`, group: 'mercs', cmd: { t: 'open', place: `merc:${u.id}` } });
-  out.push({ id: 'done', label: `End week ${camp.week}`, cmd: { t: 'continue' } });
+  const owed = camp.roster.filter(u => !u.dead && levelsReady(u) > 0); // D-0264: level ups are mandatory before the week ends
+  if (!owed.length) out.push({ id: 'done', label: `End week ${camp.week}`, cmd: { t: 'continue' } });
   return out;
 }
 
@@ -342,9 +343,7 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       return true;
     }
     case 'levelUp': {
-      const u = byId(camp, cmd.merc), price = trainPrice(u);
-      camp.gold -= price;
-      ev.push({ t: 'info', text: `🎯 The Training Hall: ${price} gold.` });
+      const u = byId(camp, cmd.merc); // D-0264: free
       for (const text of levelUp(u, cmd.pick, cmd.stat)) ev.push({ t: 'info', text });
       return true;
     }

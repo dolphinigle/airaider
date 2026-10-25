@@ -225,7 +225,7 @@ export const P = {
     questsToLevel: [1, 2, 2, 3, 3, 4, 5, 10, 20, 100, 1000, 10000], // on-level quests from Lv n to n+1 (D-0105)
     levelCap: 12,
     xpAbove: [1.5, 2],        // ×1.5 one level above the merc, ×2 for two or more (D-0163)
-    xpBelow: [1, 1, 0.5, 0.2, 0], // by levels below the merc: 0, 1, 2, 3, 4+ (D-0102, mercs.md working)
+    xpBelow: [1, 0.5, 0.2, 0, 0], // by levels below the merc: 0, 1, 2, 3, 4+ (D-0102 → D-0265: harsher)
     intXp: 0.03,              // 3% increased merc XP per INT point above 10 (D-0084 → D-0200; no skill XP, D-0244)
     beneath: [[3, 25, 0.5], [4, 50, 1]] as [number, number, number][], // levels above the quest → stress per node, increased stress taken (D-0105)
   },
@@ -238,7 +238,7 @@ export const P = {
     slots: 2, slotsPer: 1,              // Infirmary / Tavern: 2 a week, +1 per level
     treat: 0.1,                         // Infirmary: treat one injury, 0.10 P(merc level)
     calm: 0.25, calmStress: 50,         // Tavern: −50 stress, 0.25 P(merc level)
-    train: 0.1,                         // Training Hall: a level up 0.10 P(new level)
+    sinkScale: 1.6,                     // D-0264: level ups are free; the 39% of spending they took moves onto every other price (×1/(1 − 0.39))
     hire: 0.25,                         // hire 0.25 P(median roster level) × 1.3^(2(★−1))
     pullSteps: [[0, 60], [0.5, 25], [1, 10], [1.5, 5]] as [number, number][], // a pull: the floor + ½★ steps (E-0013 C2 working)
     merchantK: 2, stock: 4, stockPer: 2, // Merchant: 2 × value; 4 items, +2 per level

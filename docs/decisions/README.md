@@ -270,4 +270,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0261](D-0261-no-magic-skill-checks.md) | "No magic skill checks" | accepted | designer | 2026-10-26 |
 | [D-0262](D-0262-having-the-check-skill-adds-8-coins-checks-need-6-half-the-q.md) | "Having the check skill adds 8 coins; checks need 6 + half the quest level" | accepted | designer | 2026-10-26 |
 | [D-0263](D-0263-recruit-tickets-have-a-level-the-recruit-joins-at-lv-1-with-.md) | "Recruit tickets have a level; the recruit joins at Lv 1 with the XP to reach it" | accepted | designer | 2026-10-26 |
+| [D-0264](D-0264-level-ups-are-mandatory-and-free-the-training-hall-s-share-o.md) | "Level ups are mandatory and free; the Training Hall's share of spending moves onto every other price" | accepted | designer | 2026-10-26 |
+| [D-0265](D-0265-harsher-xp-for-quests-below-the-merc-s-level.md) | "Harsher XP for quests below the merc's level" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
