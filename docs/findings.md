@@ -85,8 +85,8 @@ Rules:
 - **Made-up rolls "near expected values".** Claude's hand rolls skewed starters' stats toward their roles and hid the real spread (a 4★ with HP 18 and STR 7, healers with no heal); the designer caught it at once. Roll with a seeded script (E-0016 `dice.mjs`). (E-0016)
 - **A small % resistance on low status potency.** At Lv 1–5 a DoT's potency is 1–4, so rounding up erases a 10% cut: a separate 10% ailment resistance played exactly like none, while adding a number to every foe card. Start such stats at 0 and raise them in big steps. (D-0181) (E-0017)
 - **Landing a status on a skill-coin flip.** Heads ≥ 1 on skill-level coins made a Lv 1 status a coin flip (Takeshi's Bleed missed 5 of 5), which feels bad on a skill whose identity is the status. Now stacks always land with coin-rolled potency and tokens land on a shown % (D-0178). (E-0016)
-- ****Long lines with no HP back between fights are unwinnable.** With D-0245's level-grown lines, every line with a boss after 3+ fights wins near 0% for the auto-player (Medium Lv 5+, every Long, Short Lv 8); quest length needs recovery inside the quest or smaller fights per node.** (E-0020)
-- ****Foe threat linear in damage under-prices walls.** Re-pricing D-0246's role threat by damage made the Brute a third the price, packs bought more HP, fights ran a round longer and Short wins fell 61% → 46%.** (E-0020)
+- **Long lines with no HP back between fights are unwinnable.** With D-0245's level-grown lines, every line with a boss after 3+ fights wins near 0% for the auto-player (Medium Lv 5+, every Long, Short Lv 8); quest length needs recovery inside the quest or smaller fights per node. (E-0020)
+- **Foe threat linear in damage under-prices walls.** Re-pricing D-0246's role threat by damage made the Brute a third the price, packs bought more HP, fights ran a round longer and Short wins fell 61% → 46%. (E-0020)
 
 ## Open
 
