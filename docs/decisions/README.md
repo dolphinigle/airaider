@@ -251,8 +251,10 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0242](D-0242-prestige-restocks-the-merchant-and-caps-the-level-of-the-mat.md) | Prestige restocks the Merchant and caps the level of the material tickets it sells | accepted | designer | 2026-10-25 |
 | [D-0243](D-0243-base-card-names-say-plainly-what-the-card-does-the-ai-s-name.md) | Base card names say plainly what the card does; the AI's names carry the flavor | accepted | designer | 2026-10-25 |
 | [D-0244](D-0244-skill-levels-follow-the-merc-s-level-the-lv-3-battle-skill-l.md) | "Skill levels follow the merc's level; the Lv 3 battle skill lags 1, the Lv 5 check skill lags 2; no skill XP" | accepted | designer | 2026-10-25 |
-| [D-0245](D-0245-the-board-offers-one-short-one-medium-and-one-long-quest-lin.md) | "With squads of 4 the board offers one Short, one Medium and one Long quest; lines grow with quest level and pay grows with length and risk" | accepted | designer | 2026-10-25 |
+| [D-0245](D-0245-the-board-offers-one-short-one-medium-and-one-long-quest-lin.md) | "With squads of 4 the board offers one Short, one Medium and one Long quest; lines grow with quest level and pay grows with length and risk" | superseded → D-0249 | designer | 2026-10-25 |
 | [D-0246](D-0246-foe-damage-runs-against-foe-hp-one-shot-foes-hit-hard-tanks-.md) | "Foe damage runs against foe HP: one-shot foes hit hard, tanks hit soft, so speed matters" | accepted | designer | 2026-10-25 |
 | [D-0247](D-0247-the-shipped-game-runs-its-ai-through-our-own-server-players-.md) | "The shipped game runs its AI through our own server; players buy AI tokens" | accepted | designer | 2026-10-25 |
 | [D-0248](D-0248-ai-tokens-sell-at-about-twice-their-provider-cost.md) | "AI tokens sell at about twice their provider cost" | accepted | designer | 2026-10-25 |
+| [D-0249](D-0249-short-2-3-fights-medium-3-5-long-becomes-the-marathon-5-8-wi.md) | "Short 2-3 fights, Medium 3-5, Long becomes the Marathon (5-8) with a healing point midway" | accepted | designer | 2026-10-25 |
+| [D-0250](D-0250-sprite-sets-will-need-more-poses-than-base-attacking-and-dam.md) | "Sprite sets will need more poses than base, attacking and damaged (a buffing pose first); not in v4 for now" | accepted | designer | 2026-10-25 |
 <!-- index:end -->

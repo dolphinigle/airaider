@@ -138,7 +138,7 @@ export function summarize(all: Tally[], weeks: number): Record<string, unknown> 
   say('\n### Quests by length (win / retreat / wipe)');
   say('| length | n | win | retreat | wipe |'); say('|---|---|---|---|---|');
   const byLen: Record<string, unknown> = {};
-  for (const len of ['Short', 'Medium', 'Long']) {
+  for (const len of ['Short', 'Medium', 'Marathon']) {
     const q = Q.filter(x => x.len === len); if (!q.length) continue;
     const w = q.filter(x => x.outcome === 'win').length, r = q.filter(x => x.outcome === 'retreat').length, x = q.filter(x => x.outcome === 'wipe').length;
     byLen[len] = { n: q.length, win: w / q.length, retreat: r / q.length, wipe: x / q.length };

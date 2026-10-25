@@ -269,6 +269,7 @@ function Road({ camp, cs, m, onPick, onSheet, busy }: { camp: Camp; cs: Choice[]
       return { icon: next.icon, title: `${ck.skill} check`, skill: ck.skill, sub: `${need} heads needed${best ? ` · ${best.u.name} steps up, ${Math.round(best.pct * 100)}%` : ''}`, coins: best ? coinBreakdown(best.u, ck.skill)?.text : undefined };
     }
     const k = nextNode.kind;
+    if (k === 'rest') return { icon: next.icon, title: 'A healing point', sub: 'The squad stops and heals to full HP.' };
     return { icon: next.icon, title: k === 'boss' ? 'The boss' : k === 'room' ? 'A room' : 'A fight', sub: `${q.family} ahead${k === 'boss' ? ': the quest’s end' : ''}` };
   })();
   return (

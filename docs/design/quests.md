@@ -13,16 +13,16 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 ## The quest line (D-0057, D-0059, D-0131 → D-0173)
 
 A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
-**Squads of 3 get three Short quests** (D-0173); **once squads are 4 (Prestige II, D-0236), every board has one Short, one Medium and one Long quest** (D-0245); the three levels are dealt to the three lengths at random (working). **Lines grow with quest level; Medium and Long are much riskier and pay much more.** Fights per line (B = boss; working, D-0245):
+**Squads of 3 get three Short quests** (D-0173); **once squads are 4 (Prestige II, D-0236), every board has one Short, one Medium and one Marathon** (D-0245, D-0249); the three levels are dealt to the three lengths at random (working). **Short 2–3 fights, Medium 3–5, Marathon 5–8** (the Long, renamed, D-0249), growing with quest level; Medium and Marathon are much riskier and pay much more. Fights per line, the boss included (working, D-0249):
 
-| quest Lv | Short | Medium | Long |
+| quest Lv | Short | Medium | Marathon |
 |---|---|---|---|
-| 1–3 | 2 | 3 | 4 + B |
-| 4–6 | 3 | 4 + B | 5 + B |
-| 7–9 | 3 + B | 5 + B | 6 + B |
-| 10+ | 4 + B | 6 + B | 7 + B |
+| 1–3 | 2 | 3 | 5 (4 + B) |
+| 4–6 | 3 | 4 (3 + B) | 6 (5 + B) |
+| 7–9 | 3 (2 + B) | 5 (4 + B) | 7 (6 + B) |
+| 10+ | 3 (2 + B) | 5 (4 + B) | 8 (7 + B) |
 
-A check after every two fights; Medium has one `???` node, Long two; the last fight before the boss (or the line's end) is a 4-rank room (working).
+A check after the first fight and every second one after it; Medium has one `???` node, the Marathon two; the last fight before the boss (or the line's end, Short excepted) is a 4-rank room. **The Marathon has a healing point after half its fights** (⛺): every living goer heals to full HP; stress and injuries stay (D-0249; the line is the engine's for now, an AI line later).
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
@@ -39,14 +39,14 @@ A check after every two fights; Medium has one `???` node, Long two; the last fi
 - **Retreat:** keeps the gold and tickets found so far, +20 stress to every goer, **no new injuries**, and no merc XP (D-0160). Each ticket is pinned to a node when the quest is made and shown in the preview (a boss holds one); gold splits evenly over the nodes (D-0163).
 - **Wipe** (the whole squad dead): 20% of the gold found so far.
 - **Death's Door** (D-0165 → D-0173, Darkest Dungeon without the save roll): at 0 HP a merc enters Death's Door and **takes 1 injury**. They stay in rank and keep acting (working: 25% less damage) until healed above 0, also after the fight (working, D-0173). **Every hit taken on Death's Door is another injury, a damage-over-time tick included; all ailments tick once together, so one injury (D-0196). Injuries cap at 3: a hit on Death's Door with 3 injuries kills the merc for good,** and so does reaching 0 HP with 3 injuries already (D-0203 → D-0205). "Downed" in stress rules means entering Death's Door. No knockouts. Retreat and the Infirmary prevent deaths; the injury count is always shown.
-- **Losing is painful** (designer): a 4-merc Long wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
+- **Losing is painful** (designer): a 4-merc Marathon wipe costs about 2.5 weeks of income to fix, plus the lost pay (D-0133).
 
 **Injuries** are traits with one effect, kept until treated in the Infirmary; an injured merc can still quest (D-0131 → D-0173): Broken Arm (25% reduced weapon damage), Cracked Ribs (20% reduced max HP), Twisted Ankle (−2 speed coins), Concussion (−3 check coins), Deep Gash (starts fights Bleeding), Torn Muscle (−3 STR), Sprained Wrist (−3 DEX), Ringing Ears (−3 INT), Black Eye (−2 LUK), Fever (30% increased stress taken), Bad Back (25% reduced healing received), Shaken (+10 stress at each fight start).
 
 ## Rewards (D-0126, D-0131 → D-0173, D-0133)
 
 - Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
-- **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × 0.25 × fight count (a boss counts 2) × risk factor (Short 1, Medium 1.25, Long 1.5) (D-0245, working; replaces the flat length factor), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
+- **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × 0.25 × fight count (a boss counts 2) × risk factor (Short 1, Medium 1.25, Marathon 1.5) (D-0245, working; replaces the flat length factor), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
 - After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0165 → D-0173).
 

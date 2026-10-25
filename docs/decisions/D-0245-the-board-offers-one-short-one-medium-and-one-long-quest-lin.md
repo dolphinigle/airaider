@@ -1,11 +1,11 @@
 ---
 id: D-0245
 title: "With squads of 4 the board offers one Short, one Medium and one Long quest; lines grow with quest level and pay grows with length and risk"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-10-25
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0173]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0249 # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0019]
 sources: []
 ---

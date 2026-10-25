@@ -39,7 +39,7 @@ export function nodeLine(q: Quest, run?: QuestRun | null): string {
 }
 const nodeNames = (q: Quest, run?: QuestRun | null): string => q.nodes.map((n, i) => {
   const hidden = n.hidden && !(run && (run.revealed[i] || i < run.at));
-  return hidden ? '???' : n.kind === 'check' ? n.check!.skill.toUpperCase() : n.kind.toUpperCase();
+  return hidden ? '???' : n.kind === 'check' ? n.check!.skill.toUpperCase() : n.kind === 'rest' ? 'HEALING POINT' : n.kind.toUpperCase();
 }).join(' – ');
 
 function familyDefense(f: string): string {

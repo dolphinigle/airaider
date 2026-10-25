@@ -14,14 +14,16 @@ const cap = (w: string): string => w.charAt(0).toUpperCase() + w.slice(1);
 // ------------------------------------------------------------ fixed engine icons (D-0123)
 
 export const FAMILY_EMOJI: Record<string, string> = { Bandits: '🏴', Cult: '🕯', Undead: '💀', Beasts: '🐺', Constructs: '⚙' };
-export const NODE_EMOJI: Record<NodeKind | 'hidden', string> = { fight: '⚔', check: '🎲', room: '🏰', boss: '👑', hidden: '❓' };
+export const NODE_EMOJI: Record<NodeKind | 'hidden', string> = { fight: '⚔', check: '🎲', room: '🏰', boss: '👑', rest: '⛺', hidden: '❓' };
 export const SKILL_EMOJI: Record<string, string> = {
   Athletics: '🧗', Survival: '🏕', Perception: '👁', Thievery: '🗝', Streetwise: '🏘', Persuasion: '🗣', Intimidation: '😠', Lore: '📜',
   Smithing: '⚒', Engineering: '🔧', Cooking: '🍲', Stealth: '🥷', Doctor: '⚕', Alchemy: '⚗', Leadership: '📯', 'Animal Companion': '🐕',
   Warfare: '🚩', Performance: '🎻', Carousing: '🍺', Fire: '🔥', Frost: '❄', Lightning: '⚡', Holy: '✨', Dark: '🌑',
 };
 export const GOAL_EMOJI: Record<string, string> = { clear: '🗡', rescue: '🆘', retrieve: '📦', hunt: '🎯', destroy: '💥', stop: '✋' };
-export const LENGTH_EMOJI: Record<QuestLength, string> = { Short: '·', Medium: '··', Long: '···' };
+export const LENGTH_EMOJI: Record<QuestLength, string> = { Short: '·', Medium: '··', Marathon: '···' };
+/** the healing point's line (D-0249: the engine's for now; an AI line can come later) */
+export const REST_LINE = '⛺ A quiet spot to catch your breath. The squad patches up.';
 
 // ------------------------------------------------------------ places: each fits a few check skills (quests.md: one named skill fitting the place)
 

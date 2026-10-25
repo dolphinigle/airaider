@@ -127,7 +127,7 @@ export function squadFor(k: Campaign, q: Quest): Unit[] {
 export function questRisk(q: Quest, sq: Unit[]): number {
   const lv = sq.reduce((a, u) => a + u.level, 0) / sq.length, star = sq.reduce((a, u) => a + (u.star ?? 1), 0) / sq.length;
   const wear = sq.reduce((a, u) => a + u.stress / 200 + 0.15 * u.injuries.length, 0) / sq.length;
-  return (q.level - lv) + (q.star - Math.max(1.5, star)) * 0.75 + ({ Short: 0, Medium: 0.3, Long: 1.2 } as Record<string, number>)[q.length]! + wear;
+  return (q.level - lv) + (q.star - Math.max(1.5, star)) * 0.75 + ({ Short: 0, Medium: 0.3, Marathon: 1.2 } as Record<string, number>)[q.length]! + wear;
 }
 
 /** book the stay-at-homes: the Infirmary for the injured, the Tavern for the stressed (most in need first), keeping a little gold */

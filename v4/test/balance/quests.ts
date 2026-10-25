@@ -12,29 +12,31 @@ import type { FightKind, GameState, Unit } from '../../src/engine/types';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1]! : d; };
 const N = Number(arg('n', '60'));
+const NO_RETREAT = process.argv.includes('--noretreat'); // fight every node to the end: wins vs wipes, no between-fight retreat
 if (process.argv.includes('--olddmg')) for (const d of Object.values(ROLES)) if (d.dmgOld != null) d.dmg = d.dmgOld; // the role damage before D-0246
 /** the quest's fights at its level (D-0245): fight → hallway, room, boss; ??? a hallway half the time; checks left out */
-const fightsOf = (len: string, L: number, r: ReturnType<typeof seedRng>): FightKind[] =>
-  questLine(len as 'Short', L).flatMap(k => (k === 'fight' ? ['hallway'] : k === 'room' ? ['room'] : k === 'boss' ? ['boss'] : k === '???' && chance(r, 0.5) ? ['hallway'] : [])) as FightKind[];
+const fightsOf = (len: string, L: number, r: ReturnType<typeof seedRng>): (FightKind | 'rest')[] =>
+  questLine(len as 'Short', L).flatMap(k => (k === 'fight' ? ['hallway'] : k === 'room' ? ['room'] : k === 'boss' ? ['boss'] : k === 'rest' ? ['rest'] : k === '???' && chance(r, 0.5) ? ['hallway'] : [])) as (FightKind | 'rest')[];
 const LV = arg('levels', ''); // --levels 8,10: every length at these levels instead of the default plan
-const PLAN: [string, 3 | 4, number[]][] = LV ? (['Short', 'Medium', 'Long'] as const).map(l => [l, l === 'Short' ? 3 : 4, LV.split(',').map(Number)] as [string, 3 | 4, number[]])
-  : [['Short', 3, [1, 3]], ['Short', 4, [5, 8]], ['Medium', 4, [3, 5, 8]], ['Long', 4, [3, 5, 8]]];
+const PLAN: [string, 3 | 4, number[]][] = LV ? (['Short', 'Medium', 'Marathon'] as const).map(l => [l, l === 'Short' ? 3 : 4, LV.split(',').map(Number)] as [string, 3 | 4, number[]])
+  : [['Short', 3, [1, 3]], ['Short', 4, [5, 8]], ['Medium', 4, [3, 5, 8]], ['Marathon', 4, [3, 5, 8]]];
 
 export function runQuest(len: string, size: 3 | 4, L: number, seed: number): { outcome: string; deaths: number; dd: number; rounds: Record<string, number[]> } {
   const r = seedRng(seed * 31 + 7);
   const line = fightsOf(len, L, r);
-  let s: GameState = newGame({ seed, mode: 'skirmish', level: L, size, kind: line[0] });
+  let s: GameState = newGame({ seed, mode: 'skirmish', level: L, size, kind: line[0] as FightKind });
   let deaths = 0, dd = 0;
   const rounds: Record<string, number[]> = {};
   for (let j = 0; j < line.length; j++) {
+    if (line[j] === 'rest') { for (const u of s.skirmish!.squad) if (!u.dead) { u.hp = u.maxHp; u.deathsDoor = false; } continue; } // D-0249 healing point
     if (j > 0) {
       const goers = s.skirmish!.squad.filter((u: Unit) => !u.dead);
-      if (shouldRetreat(goers, line[j]!)) return { outcome: 'retreat', deaths, dd, rounds };
-      s = step(s, { t: 'newFight', kind: line[j] }).state;
+      if (!NO_RETREAT && shouldRetreat(goers, line[j] as FightKind)) return { outcome: 'retreat', deaths, dd, rounds };
+      s = step(s, { t: 'newFight', kind: line[j] as FightKind }).state;
     }
     let guard = 0;
     while (s.screen === 'fight' && !s.fight!.result && ++guard < 3000) {
-      const res = step(s, fightPick(s, choices(s))!.cmd);
+      const res = step(s, fightPick(s, choices(s).filter(c => !NO_RETREAT || c.cmd.t !== 'retreat'))!.cmd);
       for (const e of res.events) { if (e.t === 'deathsDoor') dd++; if (e.t === 'death' && s.fight!.units[e.unit]?.side === 'merc') deaths++; }
       s = res.state;
     }

@@ -441,7 +441,7 @@ export interface Ticket {
   generic?: boolean;                 // no quest line (the free starter ticket, the Merchant's)
 }
 
-export type NodeKind = 'fight' | 'check' | 'room' | 'boss';
+export type NodeKind = 'fight' | 'check' | 'room' | 'boss' | 'rest'; // rest: the Marathon's healing point (D-0249)
 export type CheckPass = 'gold' | 'buff' | 'debuff' | 'reveal';
 export type CheckFail = 'hurt' | 'stress' | 'harder';
 /** a check node: one named skill fitting the place; one outcome each way, rolled when the quest is made (D-0126, D-0203 → D-0205) */
@@ -455,7 +455,7 @@ export interface QuestNode {
   line: string;                      // the node's fallback line (fights: written at departure from the pack)
   aiLine?: string;                   // fight nodes: the run call's line (step 4); the engine appends the family and count tag
 }
-export type QuestLength = 'Short' | 'Medium' | 'Long';
+export type QuestLength = 'Short' | 'Medium' | 'Marathon'; // the Long became the Marathon (D-0249)
 export interface Quest {
   id: number;
   level: number;

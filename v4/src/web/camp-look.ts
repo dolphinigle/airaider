@@ -56,7 +56,7 @@ export function nodeViews(q: Quest, run?: QuestRun | null): NodeView[] {
   return q.nodes.map((n, i) => {
     const hidden = n.hidden && !(run && (run.revealed[i] || i < run.at));
     const icon = hidden ? NODE_EMOJI.hidden : n.kind === 'check' ? SKILL_EMOJI[n.check!.skill] ?? NODE_EMOJI.check : NODE_EMOJI[n.kind];
-    const name = hidden ? '???' : n.kind === 'check' ? n.check!.skill : n.kind === 'fight' ? 'Fight' : n.kind === 'room' ? 'Room' : 'Boss';
+    const name = hidden ? '???' : n.kind === 'check' ? n.check!.skill : n.kind === 'fight' ? 'Fight' : n.kind === 'room' ? 'Room' : n.kind === 'rest' ? 'Healing point' : 'Boss';
     return { icon, name, hidden, done: !!run && i < run.at, now: !!run && i === run.at, ticket: n.ticket != null && !hidden, gold: n.gold };
   });
 }

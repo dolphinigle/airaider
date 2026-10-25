@@ -99,7 +99,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 ## Bosses (D-0117)
 
 - **Frame:**
-  - a size-2 body with 1.5 packs of HP;
+  - a size-2 body with 1 pack of HP (working; was 1.5 packs, E-0021);
   - two regular-size actions a round, both shown, with any countdown number shown too;
   - no last stand; a landed stun cancels the shown big move;
   - escorts from one budget for every boss.
@@ -125,7 +125,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - room fights: 4 ranks filled at the full budget;
   - 2 bodies only with a size-2 unit;
   - the body count is picked first, then the budget is matched to it;
-- **A quest's fights** follow its line (quests.md, D-0131 → D-0245): hallway fights, a room before the end, and a boss as the D-0245 table sets (Long always; Medium from Lv 4; Short from Lv 7). v4's lines have no elite room. Each extra fight costs about 2-3 quest points through attrition.
+- **A quest's fights** follow its line (quests.md, D-0131 → D-0245): hallway fights, a room before the end, and a boss as the D-0249 table sets (Marathon always; Medium from Lv 4; Short from Lv 7). v4's lines have no elite room. Each extra fight costs about 2-3 quest points through attrition.
 - **Family:**
   - drawn or priced by the engine, with an intrinsic per-family difficulty factor;
   - shown in the quest preview so the squad can be picked for it.

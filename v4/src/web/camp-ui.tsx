@@ -169,7 +169,7 @@ function nodeTip(q: Quest, i: number, n: ReturnType<typeof nodeViews>[number]): 
   const node = q.nodes[i]!;
   const what = n.hidden ? '??? Unknown: a fight or a check, revealed when the squad gets there'
     : node.kind === 'check' ? `${skillWithAttr(node.check!.skill)} check: the merc with the best odds flips coins; pass for a reward, fail for a cost`
-    : node.kind === 'boss' ? 'Boss fight: the quest\'s end' : node.kind === 'room' ? 'Room: a fight against a full pack (4 ranks)' : 'Fight: a hallway pack (3 foes)';
+    : node.kind === 'rest' ? 'Healing point: the squad heals to full HP' : node.kind === 'boss' ? 'Boss fight: the quest\'s end' : node.kind === 'room' ? 'Room: a fight against a full pack (4 ranks)' : 'Fight: a hallway pack (3 foes)';
   return `${what}${n.ticket ? '\n🎟 holds a ticket' : ''}`;
 }
 

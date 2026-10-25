@@ -101,7 +101,7 @@ export const P = {
   stressDowned: 6,            // entering Death's Door (balance pass: 10 → 6)
   stressCritTaken: 3,         // a crit taken (balance pass: 5 → 3)
   stressCheckFail: 5,         // a failed check (unless its fail outcome is stress)
-  stressLongQuestEnd: 10,
+  stressLongQuestEnd: 10,       // a won Marathon (the old Long, D-0249)
   stressRetreat: 20,          // retreat: +20 to every goer (quests.md, D-0160)
   stressOverflowHp: 0.01,     // at 100, each stress point of a stress hit takes 1% of max HP (D-0150)
   outOfControlFreeze: 0.25,   // at 100, an out-of-control merc freezes on 25% of its turns (D-0150 working)
@@ -118,10 +118,10 @@ export const P = {
   foeHealUnit: 0.25,          // foe heal/shield per 100% = 0.25 × standard foe HP (E-0012 K.heal)
   foeAreaTotal: 1.4,          // a foe area attack deals at most 1.4 standard hits in total over its reach (E-0012 round 2)
   speedPerLv: 0.29,           // foe speeds rise this per level (E-0012 K.speedPerLv, like merc DEX growth)
-  bossHpPacks: 1.5,           // boss HP = 1.5 × a full 1★ pack (D-0117)
+  bossHpPacks: 1.0,           // boss HP = 1 full 1★ pack (D-0117 working 1.5 → 1: a fresh squad won 78 / 63 / 43% at Lv 3 / 5 / 8, E-0021)
   bossDmg: 0.8,               // × on every boss action (E-0012 K.bossDmg, Q1 calibration)
   // the boss rule's numbers (D-0117 'crew', E-0012 K; working, moved here from foes.ts FOE_K for the balance pass)
-  bossEscort: 0.75,           // boss fight escort budget (× squad budget / 4-merc budget), one for every boss (E-0012 K.escort 1.5; balance pass 1.5 → 0.75)
+  bossEscort: 0.5,            // boss fight escort budget (× squad budget / 4-merc budget), one for every boss (E-0012 K.escort 1.5; balance pass 1.5 → 0.75; E-0021 → 0.5)
   bossUlt: 1.65,              // the Big Shot: × the foe hit on every merc (E-0012 crew: K.ult 1.5 × 1.1)
   crewLoad: 4,                // load for a Big Shot; each living crew adds crewPerRound a round
   crewPerRound: 1,
@@ -185,22 +185,23 @@ export const P = {
     squadSmall: 3, squadBig: 4, squadBigTier: 2, // 3 from week 1, 4 on every quest from Prestige II (D-0236)
     starOdds: [[70, 30, 0, 0, 0], [70, 30, 0, 0, 0], [50, 35, 15, 0, 0], [50, 35, 15, 0, 0], [35, 35, 22, 8, 0], [35, 35, 22, 8, 0],
       [25, 32, 25, 13, 5], [25, 32, 25, 13, 5], [20, 30, 27, 15, 8]] as number[][], // by tier I..IX+ (E-0013 c2-spec, D-0126)
-    // D-0245 (working): fights per line by quest level, [fights, boss 0/1]; boards of squads of 4 deal one Short, one Medium, one Long
+    // D-0249 (working): fights per line by quest level, [fights before the boss, boss 0/1]: Short 2–3, Medium 3–5, Marathon 5–8 (boss included);
+    // boards of squads of 4 deal one Short, one Medium, one Marathon (D-0245)
     lines: [
-      { upTo: 3, Short: [2, 0], Medium: [3, 0], Long: [4, 1] },
-      { upTo: 6, Short: [3, 0], Medium: [4, 1], Long: [5, 1] },
-      { upTo: 9, Short: [3, 1], Medium: [5, 1], Long: [6, 1] },
-      { upTo: 99, Short: [4, 1], Medium: [6, 1], Long: [7, 1] },
-    ] as ({ upTo: number } & Record<'Short' | 'Medium' | 'Long', [number, number]>)[],
-    hidden: { Short: 0, Medium: 1, Long: 2 } as Record<string, number>, // ??? nodes per line (D-0245)
+      { upTo: 3, Short: [2, 0], Medium: [3, 0], Marathon: [4, 1] },
+      { upTo: 6, Short: [3, 0], Medium: [3, 1], Marathon: [5, 1] },
+      { upTo: 9, Short: [2, 1], Medium: [4, 1], Marathon: [6, 1] },
+      { upTo: 99, Short: [2, 1], Medium: [4, 1], Marathon: [7, 1] },
+    ] as ({ upTo: number } & Record<'Short' | 'Medium' | 'Marathon', [number, number]>)[],
+    hidden: { Short: 0, Medium: 1, Marathon: 2 } as Record<string, number>, // ??? nodes per line (D-0245)
     pUnit: 100, pSlope: 0.25, // P(L) = 100 × (1 + 0.25(L−1)) (D-0133)
     starF: [0.6, 0.8, 1, 1.25, 1.5], // value budget star factor (quests.md Rewards)
     fightF: 0.25, bossFights: 2, // V's length part: 0.25 a fight, a boss counts 2 (D-0245)
-    riskF: { Short: 1, Medium: 1.25, Long: 1.5 } as Record<string, number>, // Medium and Long are riskier, so pay more (D-0245)
-    drop: { Short: 0.2, Medium: 0.35, Long: 0.3 } as Record<string, number>, // a non-boss ticket's chance, + dropStar per star above 1 (E-0013 C2)
+    riskF: { Short: 1, Medium: 1.25, Marathon: 1.5 } as Record<string, number>, // Medium and Marathon are riskier, so pay more (D-0245)
+    drop: { Short: 0.2, Medium: 0.35, Marathon: 0.3 } as Record<string, number>, // a non-boss ticket's chance, + dropStar per star above 1 (E-0013 C2)
     dropStar: 0.05,
     recruitShare: 0.45,       // a dropped ticket is a recruit ticket, else a material ticket (E-0013 C2)
-    ticketStar: { Short: 0, Medium: 0.5, Long: 1 } as Record<string, number>, // ticket floor = quest star − 1 + this, 1★–5★ (E-0013 C2)
+    ticketStar: { Short: 0, Medium: 0.5, Marathon: 1 } as Record<string, number>, // ticket floor = quest star − 1 + this, 1★–5★ (E-0013 C2)
     ticketCap: 0.75,          // tickets ≤ 75% of V: downgrade, then drop the extra ticket (E-0013 C2)
     recruitValue: 20, starStep: 1.3, materialValue: 0.15, // R(s) = 20 × 1.3^(2(s−1)); M(s, L) = 0.15 P(L) × 1.3^(2(s−1)) (D-0133)
     freeTicketStar: 1,        // after the first quest: a free generic 1★ recruit ticket (D-0176)

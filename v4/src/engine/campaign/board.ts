@@ -27,13 +27,13 @@ export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number 
 /** fights (not counting the boss) and whether a boss ends the line, for a length at a quest level */
 export function lineShape(len: QuestLength, L: number): { fights: number; boss: boolean } {
   const band = C.lines.find(b => L <= b.upTo) ?? C.lines[C.lines.length - 1]!;
-  const [fights, boss] = band[len];
+  const [fights, boss] = band[len] ?? band.Marathon; // a save from before D-0249 may hold a 'Marathon'
   return { fights, boss: !!boss };
 }
 /**
- * The line (working, D-0245): a check after the first fight and after every second one after it; Medium's `???` sits before the last
- * fight, Long's two before the last fight and after the first check; the last fight is a 4-rank room when a boss follows or the line is
- * Medium or Long (a Short without a boss keeps its hallways, as in the squads-of-3 weeks).
+ * The line (working, D-0245, D-0249): a check after the first fight and after every second one after it; Medium's `???` sits before the
+ * last fight, the Marathon's two before the last fight and after the first check; the last fight is a 4-rank room when a boss follows or
+ * the line is Medium or Marathon (a Short without a boss keeps its hallways); the Marathon's healing point sits after half its fights.
  */
 export function questLine(len: QuestLength, L: number): (NodeKind | '???')[] {
   const { fights, boss } = lineShape(len, L), out: (NodeKind | '???')[] = [];
@@ -45,6 +45,12 @@ export function questLine(len: QuestLength, L: number): (NodeKind | '???')[] {
   if (hidden >= 1) out.splice(out.length - 1, 0, '???');
   if (hidden >= 2) out.splice(out.indexOf('check') + 1, 0, '???');
   if (boss) out.push('boss');
+  if (len === 'Marathon') { // after half the fights, the boss counted (D-0249)
+    const half = Math.ceil((fights + (boss ? 1 : 0)) / 2);
+    let seen = 0, at = out.length;
+    for (let i = 0; i < out.length; i++) if (out[i] !== 'check' && out[i] !== '???' && ++seen === half) { at = i + 1; break; }
+    out.splice(at, 0, 'rest');
+  }
   return out;
 }
 /** the length part of V: 0.25 a fight (a boss counts 2) × the risk factor (D-0245) */
@@ -63,9 +69,9 @@ export const rollQuestStar = (r: RngState, tier: number): number => {
   const w = C.starOdds[Math.min(tier, C.starOdds.length) - 1]!;
   return 1 + R.weighted(r, w.map((_, i) => i), i => w[i]!);
 };
-/** squads of 3: three Short quests (D-0173); squads of 4: one Short, one Medium, one Long, dealt to the board's levels at random (D-0245) */
+/** squads of 3: three Short quests (D-0173); squads of 4: one Short, one Medium, one Marathon, dealt to the board's levels at random (D-0245) */
 export function boardLengths(r: RngState, size: number): QuestLength[] {
-  return size <= 3 ? ['Short', 'Short', 'Short'] : R.shuffle(r, ['Short', 'Medium', 'Long'] as QuestLength[]);
+  return size <= 3 ? ['Short', 'Short', 'Short'] : R.shuffle(r, ['Short', 'Medium', 'Marathon'] as QuestLength[]);
 }
 
 const GOOD: TokenKind[] = ['strength', 'block', 'dodge', 'blessed', 'keen', 'haste'];
@@ -183,7 +189,7 @@ export function deedMet(camp: Campaign, next: number): boolean {
 /** the deed quest's shape for tier `next`, at the slot's level or the deed's */
 function deedSpec(next: number, level: number): Pick<QuestSpec, 'star' | 'length'> & { level: number } {
   if (next === 4) return { level, star: 2, length: 'Medium' };
-  return { level: Math.max(level, next), length: 'Long', ...(next >= C.deedStarFrom ? { star: 2 } : {}) };
+  return { level: Math.max(level, next), length: 'Marathon', ...(next >= C.deedStarFrom ? { star: 2 } : {}) };
 }
 
 // ------------------------------------------------------------ the weekly board

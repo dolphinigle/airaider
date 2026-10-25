@@ -81,7 +81,23 @@ export function enterNode(s: GameState, camp: Campaign, ev: GameEvent[]): void {
     if (s.fight?.result) afterQuestFight(s, camp, ev); // a fight can end before any merc acts
     return;
   }
+  if (n.kind === 'rest') { restNode(s, camp, ev); return; }
   resolveCheck(s, camp, c, ev);
+}
+
+/** the Marathon's healing point (D-0249): every living goer back to full HP; stress and injuries stay */
+function restNode(s: GameState, camp: Campaign, ev: GameEvent[]): void {
+  const run = camp.run!;
+  say(run, ev, T.REST_LINE);
+  for (const u of goers(camp, run)) {
+    const gain = u.maxHp - u.hp;
+    u.deathsDoor = false;
+    if (gain <= 0) continue;
+    u.hp = u.maxHp;
+    ev.push({ t: 'heal', unit: u.id, amount: gain, text: `   ${u.name} heals ${gain} HP → ${u.hp}/${u.maxHp}.` });
+    say(run, ev, `   ${u.name} heals ${gain} HP → ${u.hp}/${u.maxHp}.`);
+  }
+  nodeDone(s, camp, ev);
 }
 
 /** a check node: the engine picks the goer with the best chance; T heads of attribute + skill coins (D-0126, D-0163) */
@@ -171,7 +187,7 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
     if (u.stress > was) ev.push({ t: 'stress', unit: u.id, amount: u.stress - was, total: u.stress, text: `${u.name} +${u.stress - was} stress from the retreat (${u.stress}).` });
   }
   if (outcome === 'wipe') { gold = Math.round(run.gold * C.wipePay); tickets = []; } // working: tickets found are lost with the squad
-  if (outcome === 'win' && q.length === 'Long') for (const u of alive) addStress(c, u, P.stressLongQuestEnd);
+  if (outcome === 'win' && q.length === 'Marathon') for (const u of alive) addStress(c, u, P.stressLongQuestEnd);
   camp.gold += gold;
   camp.tickets.push(...tickets);
   log(`💰 +${gold} gold${tickets.length ? ` · 🎟 ${tickets.length} ticket${tickets.length > 1 ? 's' : ''}` : ''} (bank ${camp.gold})`);

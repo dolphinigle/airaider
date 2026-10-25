@@ -74,7 +74,7 @@ describe('the board (quests.md, D-0122)', () => {
   it('Tier III: squads of 4, one Short, one Medium and one Long a week (D-0245); 3★ appears, never 4★', () => {
     const qs = quests(3, [1, 2, 6], 80);
     expect(qs.every(q => q.size === 4)).toBe(true);
-    for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length).sort()).toEqual(['Long', 'Medium', 'Short']);
+    for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length).sort()).toEqual(['Marathon', 'Medium', 'Short']);
     expect(qs.some(q => q.star === 3)).toBe(true);
     expect(qs.every(q => q.star <= 3)).toBe(true);
   });
@@ -83,8 +83,8 @@ describe('the board (quests.md, D-0122)', () => {
     expect(questLine('Short', 4).filter(k => k !== 'check')).toEqual(['fight', 'fight', 'fight']);
     expect(questLine('Short', 7).at(-1)).toBe('boss');
     expect(questLine('Medium', 1)).toEqual(['fight', 'check', 'fight', '???', 'room']);
-    for (const len of ['Short', 'Medium', 'Long'] as const) expect(questLine(len, 10).length).toBeGreaterThan(questLine(len, 1).length);
-    expect(lengthXp('Long', 1)).toBeGreaterThan(lengthXp('Medium', 1));
+    for (const len of ['Short', 'Medium', 'Marathon'] as const) expect(questLine(len, 10).length).toBeGreaterThan(questLine(len, 1).length);
+    expect(lengthXp('Marathon', 1)).toBeGreaterThan(lengthXp('Medium', 1));
     expect(lengthXp('Short', 5)).toBe(1);
     for (const q of quests(4, [3, 5, 7], 40)) {
       const line = questLine(q.length, q.level);
@@ -103,7 +103,7 @@ describe('the board (quests.md, D-0122)', () => {
       const g = q.nodes.map(n => n.gold);
       expect(Math.max(...g.slice(0, -1)) - Math.min(...g.slice(0, -1))).toBe(0);
       q.tickets.forEach((_, k) => expect(q.nodes.filter(n => n.ticket === k)).toHaveLength(1));
-      if (q.length === 'Long') { expect(q.nodes[q.nodes.length - 1]!.kind).toBe('boss'); expect(q.nodes[q.nodes.length - 1]!.ticket).not.toBeUndefined(); }
+      if (q.length === 'Marathon') { expect(q.nodes[q.nodes.length - 1]!.kind).toBe('boss'); expect(q.nodes[q.nodes.length - 1]!.ticket).not.toBeUndefined(); }
       if (q.tickets.length > 1 || q.tickets.some(t => t.star > 1)) expect(tv).toBeLessThanOrEqual(C.ticketCap * V + 1e-9);
       for (const t of q.tickets) expect(Object.keys(t.facts).length).toBeGreaterThan(0); // D-0160: facts rolled now
     }
@@ -121,10 +121,10 @@ describe('the board (quests.md, D-0122)', () => {
     expect(k.deedWeek).toBe(3);
     k.tier = 4; k.week = 5;
     const b5 = newBoard(s.rng, k);
-    expect(b5.some(q => q.deed && q.length === 'Long' && q.level >= 5)).toBe(true);
-    expect(deedFits(5, { level: 5, star: 1, length: 'Long' })).toBe(true);
-    expect(deedFits(5, { level: 4, star: 3, length: 'Long' })).toBe(false);
-    expect(deedFits(7, { level: 7, star: 1, length: 'Long' })).toBe(false);
+    expect(b5.some(q => q.deed && q.length === 'Marathon' && q.level >= 5)).toBe(true);
+    expect(deedFits(5, { level: 5, star: 1, length: 'Marathon' })).toBe(true);
+    expect(deedFits(5, { level: 4, star: 3, length: 'Marathon' })).toBe(false);
+    expect(deedFits(7, { level: 7, star: 1, length: 'Marathon' })).toBe(false);
   });
 });
 
