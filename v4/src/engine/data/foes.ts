@@ -152,7 +152,7 @@ export const ROLES: Record<Role, RoleDef> = {
     fixed: { human: k('Brute', 'Slam', 'Sweep', 'Bellow'), monster: k('Brute', 'Slam', 'Sweep', 'Bellow') } },
 };
 /** 1★ threat of a role (threat ∝ HP and ∝ damage, E-0012 roleT; D-0246 moved the damage of the damage roles). */
-export const roleThreat = (r: Role): number => ROLES[r].t * (P.roleHp[r] / ROLES[r].hpOld) * (ROLES[r].dmg / (ROLES[r].dmgOld ?? ROLES[r].dmg));
+export const roleThreat = (r: Role): number => ROLES[r].t * (P.roleHp[r] / ROLES[r].hpOld) * Math.sqrt(ROLES[r].dmg / (ROLES[r].dmgOld ?? ROLES[r].dmg)); // √: linear under-priced walls (E-0020)
 /** Pack-budget price of a role at a star (P.stars[].threat bakes in FOE_K.modPrice per expected mod). Fodder is always 1★. */
 export const threatOf = (r: Role, star = 1): number => roleThreat(r) * P.stars[(r === 'Fodder' ? 1 : star) as 1 | 2 | 3 | 4 | 5].threat;
 export const budgetFor = (mercs = 4): number => P.packBudget * (mercs / 4) ** 1.5;
