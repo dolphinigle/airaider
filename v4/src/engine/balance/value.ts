@@ -2,36 +2,43 @@
 // standard hit. abilityValue prices a card's effects against its budget, so a script can list the cards that are off. Design tool only:
 // the fight never reads it.
 import { P } from '../params';
-import { BAD_STACKS, BAD_TOKENS } from '../fight/core';
+import { BAD_TOKENS } from '../fight/core';
 import type { Ability, Effect, HitMod, Targeting } from '../types';
 
-/** the price table, in points (1 = 1% of a standard hit); statuses are priced raw here and then × delay */
+/** the price table, in points (1 = 1% of a standard hit); status prices are raw here and then × delay. Designer rulings 2026-10-25 are marked (d). */
 export const VALUE = {
-  base: 100,               // a 0-cd card used from 2 ranks, reaching 2 foe ranks, one target
-  rank: 10,                // each "from" or foe target rank fewer than 2 pays +10, each one more costs −10
-  cd: 10,                  // each round of cooldown
+  base: 100,               // a 0-cd card used from ranks 1-2, reaching one foe in ranks 1-2
+  rank: 10,                // width: each "from" or foe target rank fewer than 2 pays +10, each one more costs −10
+  width: false,            // proposed: position replaces width (both together price the same thing twice: Heavy Strike 120, Smite 10)
+  // position (d: "melee > ranged", "hitting backline is harder"): the card takes the lowest value of its ranks, for both sides
+  posFrom: { 1: 10, 2: 0, 3: -5, 4: -10 } as Record<number, number>,
+  posTarget: { 1: 10, 2: 0, 3: -5, 4: -10 } as Record<number, number>,
+  cd: 10,                  // (d) each round of cooldown (cooldown 1: used turn 1, usable again turn 3)
   usesFight: 50,           // 1 a fight
-  usesQuest: { 1: 120, 2: 80 } as Record<number, number>,
-  selfBadToken: 20,        // each bad token you put on yourself
-  stress: 2,               // each point of stress the card costs
-  hpPct: 1.5,              // each % of max HP the card costs
-  areaShare: 1.2,          // an area card splits 120% of its budget between its targets
-  delay: 2 / 3,            // what pays off on a later turn (statuses, stacks, setup) counts ×⅔
-  token: { strength: 50, block: 50, vulnerable: 50, weak: 50, dodge: 50, blessed: 30, cursed: 30, keen: 25, haste: 15, slow: 15, stun: 90,
-    physicalVuln: 25, fireVuln: 25, frostVuln: 25, lightningVuln: 25, chaosVuln: 25, festering: 20, grievous: 25, grappled: 20, ward: 30,
-    empowered: 50, lingering: 30, echo: 100, deathward: 40 } as Record<string, number>,
+  usesQuest: { 1: 100, 2: 80 } as Record<number, number>, // (d)
+  selfBadShare: 0.7,       // (d) a bad token on yourself pays 70% of what it would be worth on a foe
+  stress: 3,               // (d) each point of stress the card costs
+  hpPct: 2,                // (d) each % of max HP the card costs
+  areaTotal: { 1: 1, 2: 1.2, 3: 1.45, 4: 1.75 } as Record<number, number>, // (d: more targets, more bonus) the total an area card spreads over its targets
+  delay: 2 / 3,            // what pays off on a later turn counts ×⅔ (d: delayed damage may be 150% of a direct hit)
+  copies: [1, 0.85, 0.7],  // (d: the first copy costs the most) each further copy of a token
+  token: { strength: 60, block: 60, vulnerable: 60, weak: 60, dodge: 60, blessed: 35, cursed: 35, keen: 30, haste: 15, slow: 15,
+    physicalVuln: 30, fireVuln: 30, frostVuln: 30, lightningVuln: 30, chaosVuln: 30, festering: 25, grievous: 30, grappled: 25, ward: 35,
+    empowered: 60, lingering: 35, echo: 120, deathward: 45 } as Record<string, number>,
+  stun: 60,                // (d) Stun: flat, no delay, no copies
   plus: 1.5,               // a plus tier
-  state: { guarded: 25, stealth: 25, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
-  move: 20,                // a push or pull on a foe, an ally moved or swapped
-  cleanse: { all: 40, one: 30, list: 30 },
-  stressPoint: 5,          // each point of ally stress relieved (−5 = 25)
+  state: { guarded: 50, stealth: 50, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
+  move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
+  cleanse: { all: 60, one: 30, list: 40 }, // (d) every bad status 60, one kind 30
+  stressPoint: 10,         // (d) each point of ally stress relieved
   extraTurn: 100,
   cooldownRound: 20,       // each round of cooldown cut
+  executePct: 2,           // (d: depends on X) each % of an execute threshold
   condition: 0.5,          // a payoff on a condition (vs Marked, on kill, an "if") counts half
   unpriced: 40,            // a card shape with no rule yet (burst, cash in, spread): flagged
   // a skill's role (designer 2026-10-25: "being weak from the skill (eg attack skills of the holy magic category) also adds a malus"):
   // an attack from a support skill gets a smaller budget; damage skills keep the full one
-  roleMalus: { damage: 0, mixed: -10, support: -25 },
+  roleMalus: { damage: 0, mixed: -10, support: -30 }, // (d) support −30
   role: {
     'Two-handed': 'damage', Polearm: 'damage', 'Dual Wield': 'damage', 'Single Weapon': 'damage', Unarmed: 'damage', Shooting: 'damage', Throwing: 'damage',
     Fire: 'damage', Frost: 'damage', Lightning: 'damage', Executioner: 'damage', 'Beast Blood': 'damage', 'Ancient Blood': 'damage',
@@ -41,17 +48,20 @@ export const VALUE = {
   } as Record<string, 'damage' | 'mixed' | 'support'>,
   // a card that goes against its skill's theme (designer 2026-10-25: "polearm main theme is advancing, so any attack that moves user
   // backwards has a big malus") gets a smaller budget; each skill names what is against it
-  againstTheme: -30,
+  againstTheme: -40,       // (d)
+  // a card that does its skill's theme at a cost (d: "FOR skill theme is +40 (ie polearm advancing and putting you in a wrong position)")
+  forTheme: 40,
+  for: { Polearm: ['stepForward'] } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks')[]>,
   against: {
     Polearm: ['stepBack'], 'Beast Blood': ['stepBack'], Shooting: ['frontOnly'], Unarmed: ['backRanks'],
   } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks')[]>,
 };
 
-/** which of a skill's against-theme rules a card breaks */
-export function againstTheme(ab: Ability): string[] {
+/** which of a skill's theme rules a card meets: `against` (a malus) or `for` (its theme at a cost, a bonus) */
+export function themeRules(ab: Ability, which: 'against' | 'for'): string[] {
   const skill = ab.rider?.skill ?? ab.skill, out: string[] = [];
   const steps = [...ab.effects, ...(ab.rider?.effects ?? [])].filter((e): e is Extract<Effect, { k: 'step' }> => e.k === 'step');
-  for (const r of VALUE.against[skill] ?? []) {
+  for (const r of VALUE[which][skill] ?? []) {
     if (r === 'stepBack' && steps.some(e => e.dir === -1)) out.push('steps you back');
     if (r === 'stepForward' && steps.some(e => e.dir === 1)) out.push('steps you forward');
     if (r === 'frontOnly' && ab.from.every(x => x <= 2)) out.push('used only from the front');
@@ -81,15 +91,18 @@ export function abilityValue(ab0: Ability): AbilityValue {
   const b = (what: string, pts: number): void => { if (pts) B.push({ what, pts }); };
   const v = (what: string, pts: number): void => { if (pts) V.push({ what, pts }); };
   const t = ab.target, foe = t.side === 'foe', area = (t.area ?? 'one') === 'all' || t.area === 'pair';
-  const n = areaN(t), split = area ? n / VALUE.areaShare : 1; // area: n targets at 1/1.2 each
+  const n = areaN(t), split = area ? n / (VALUE.areaTotal[Math.min(4, n)] ?? 1) : 1; // area: n targets share the area total
 
   b('base', VALUE.base);
-  b(`used from ${ab.from.length} rank${ab.from.length > 1 ? 's' : ''}`, (2 - ab.from.length) * VALUE.rank);
-  if (foe && !area && !t.pick) b(`reaches ${count(t)} foe rank${count(t) > 1 ? 's' : ''}`, (2 - count(t)) * VALUE.rank);
-  if (t.pick === 'marked' || t.pick === 'lastAttacker') b(`reaches ${t.pick === 'marked' ? 'a Marked foe' : 'the last attacker'} anywhere`, -2 * VALUE.rank);
+  if (VALUE.width) b(`used from ${ab.from.length} rank${ab.from.length > 1 ? 's' : ''}`, (2 - ab.from.length) * VALUE.rank);
+  if (VALUE.width && foe && !area && !t.pick) b(`reaches ${count(t)} foe rank${count(t) > 1 ? 's' : ''}`, (2 - count(t)) * VALUE.rank);
+  if (VALUE.width && (t.pick === 'marked' || t.pick === 'lastAttacker')) b(`reaches ${t.pick === 'marked' ? 'a Marked foe' : 'the last attacker'} anywhere`, -2 * VALUE.rank);
+  if (ab.hit) { const pf = Math.min(...ab.from.map(r => VALUE.posFrom[r] ?? 0)); b(`used from rank ${Math.max(...ab.from)} (position)`, pf); }
+  if (foe) { const rs = t.pick === 'marked' || t.pick === 'lastAttacker' ? [1, 2, 3, 4] : t.ranks ?? [1, 2, 3, 4]; b(`hits rank ${Math.max(...rs)} (position)`, Math.min(...rs.map(r => VALUE.posTarget[r] ?? 0))); }
   const role = VALUE.role[ab0.rider?.skill ?? ab0.skill] ?? 'damage';
   if (ab.hit) b(`${role} skill's attack`, VALUE.roleMalus[role]);
-  for (const w of againstTheme(ab0)) b(`against ${ab0.rider?.skill ?? ab0.skill}'s theme: ${w}`, VALUE.againstTheme);
+  for (const w of themeRules(ab0, 'against')) b(`against ${ab0.rider?.skill ?? ab0.skill}'s theme: ${w}`, VALUE.againstTheme);
+  for (const w of themeRules(ab0, 'for')) b(`${ab0.rider?.skill ?? ab0.skill}'s theme at a cost: ${w}`, VALUE.forTheme);
   const c = ab.cost;
   if (c?.cd) b(`cooldown ${c.cd}`, c.cd * VALUE.cd);
   if (c?.usesFight != null) b(`${c.usesFight}/fight`, c.usesFight === 1 ? VALUE.usesFight : VALUE.usesFight * 0.6);
@@ -100,7 +113,7 @@ export function abilityValue(ab0: Ability): AbilityValue {
   const h = ab.hit, power = h ? h.power * 100 : 100; // a no-hit card's flip is a 100% flip
   if (h) {
     const hits = h.hits ?? 1;
-    v(`${Math.round(power)}%${hits > 1 ? ` ×${hits}` : ''}${area ? ` on ${n} (÷${VALUE.areaShare})` : ''}`, power * hits * split);
+    v(`${Math.round(power)}%${hits > 1 ? ` ×${hits}` : ''}${area ? ` on ${n} (÷${VALUE.areaTotal[Math.min(4, n)]})` : ''}`, power * hits * split);
     if (h.splash) v(`splash ${Math.round(h.splash * 100)}% on a neighbour`, power * h.splash);
     if (h.chain) v(`chain ${h.chain.map(x => Math.round(x * 100)).join('/')}`, power * h.chain.reduce((s, x) => s + x, 0) * 0.75); // later links often miss
     for (const m of h.mods ?? []) v(...hitMod(m, power));
@@ -114,9 +127,10 @@ export function abilityValue(ab0: Ability): AbilityValue {
       const D = VALUE.delay;
       switch (e.k) {
         case 'token': {
-          const base = VALUE.token[e.token] ?? 30, copies = e.copies ?? 1, bad = BAD_TOKENS.has(e.token);
-          if (bad && (self || (t.side !== 'foe' && e.to !== 'target'))) { b(`${label}${e.token} on you`, VALUE.selfBadToken * copies); break; }
-          v(`${label}${copies} ${e.token}${e.plus ? '+' : ''}`, base * copies * (e.plus ? VALUE.plus : 1) * D * onArea * mult * (e.chance ?? 1));
+          const copies = e.copies ?? 1, bad = BAD_TOKENS.has(e.token);
+          const worth = e.token === 'stun' ? VALUE.stun : (VALUE.token[e.token] ?? 30) * VALUE.copies.slice(0, copies).reduce((a, x) => a + x, 0) * (e.plus ? VALUE.plus : 1) * D;
+          if (bad && (self || (t.side !== 'foe' && e.to !== 'target'))) { b(`${label}${copies} ${e.token} on you`, worth * VALUE.selfBadShare); break; }
+          v(`${label}${copies} ${e.token}${e.plus ? '+' : ''}`, worth * onArea * mult * (e.chance ?? 1));
           break;
         }
         case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * D * onArea * mult); break;
@@ -140,14 +154,14 @@ export function abilityValue(ab0: Ability): AbilityValue {
         case 'allyStep': v(`${label}ally steps`, VALUE.move * mult); walk([...(e.onForward ?? []), ...(e.onBack ?? [])], mult * 0.5, label); break;
         case 'swapPair': v(`${label}swap`, VALUE.move * mult); break;
         case 'cleanse': v(`${label}cleanse ${Array.isArray(e.what) ? 'some' : e.what}`, (Array.isArray(e.what) ? VALUE.cleanse.list : VALUE.cleanse[e.what]) * onArea * mult); break;
-        case 'end': if (self || e.to === 'self') b(`${label}ends your ${e.what.join('/')}`, VALUE.selfBadToken); break;
+        case 'end': if (self || e.to === 'self') b(`${label}ends your ${e.what.join('/')}`, (VALUE.token[e.what[0]!] ?? 30) * D * VALUE.selfBadShare); break;
         case 'burst': case 'cashIn': case 'spread': flags.push(`${e.k}: unpriced`); v(`${label}${e.k}`, VALUE.unpriced * onArea * mult); break;
         case 'if': walk(e.then, mult * VALUE.condition, `${label}if: `); if (e.else) walk(e.else, mult * VALUE.condition, `${label}else: `); break;
         case 'onKill': walk(e.then, mult * VALUE.condition, `${label}on kill: `); if (e.carry) v(`${label}on kill: carry on`, power * VALUE.condition * mult); break;
-        case 'executeBelow': v(`${label}execute <${Math.round(e.share * 100)}%`, 30 * mult); break;
+        case 'executeBelow': v(`${label}execute <${Math.round(e.share * 100)}%`, e.share * 100 * VALUE.executePct * mult); break;
         case 'cooldowns': v(`${label}cooldowns ${e.delta}`, Math.abs(e.delta) * VALUE.cooldownRound * D * mult * (e.delta < 0 ? 1 : -1)); break;
         case 'extraTurn': v(`${label}ally acts again`, VALUE.extraTurn * mult); break;
-        case 'stress': if (e.n < 0) v(`${label}stress ${e.n}`, -e.n * VALUE.stressPoint * (e.to === 'otherAllies' ? 3 / VALUE.areaShare : onArea) * mult); break;
+        case 'stress': if (e.n < 0) v(`${label}stress ${e.n}`, -e.n * VALUE.stressPoint * (e.to === 'otherAllies' ? 3 / VALUE.areaTotal[3]! : onArea) * mult); break;
       }
     }
   };
