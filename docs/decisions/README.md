@@ -260,4 +260,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0251](D-0251-merc-names-come-from-the-engine-s-lists-not-the-ai.md) | Merc names come from the engine's lists, not the AI | accepted | designer | 2026-10-25 |
 | [D-0252](D-0252-each-level-up-the-player-picks-one-of-three-offered-stats-of.md) | "Each level up the player picks one of three offered stats; offers fixed by the merc's seed" | accepted → D-0253 | designer | 2026-10-25 |
 | [D-0253](D-0253-level-up-stat-offer-is-two-stats-not-three.md) | "Level-up stat offer is two stats, not three" | accepted | designer | 2026-10-26 |
+| [D-0254](D-0254-real-game-ability-text-shows-statuses-as-a-chance-an-icon-an.md) | "Real game: ability text shows statuses as a chance, an icon and a number, with the rule on hover" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
