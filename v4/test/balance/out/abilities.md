@@ -257,7 +257,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Heal Self | 120 | 120 | 100% | 1 | base +100, cooldown 2 +20 → heal 120% 120 |
 | Regenerate | 110 | 110 | 100% | 1 | base +100, cooldown 1 +10 → regen 55%×3 110 |
 | Brace | 100 | 102 | 102% | 1 | base +100 → 3 block 102 |
-| Grit Your Teeth | 120 | 120 | 100% | 2 | base +100, cooldown 2 +20 → heal 70% 70, stress -5 50 |
+| Grit Your Teeth | 120 | 110 | 92% | 2 | base +100, cooldown 2 +20 → heal 70% 70, stress -2 40 |
 | Refuse to Die | 100 | 104 | 104% | 2 | base +100 → 1 deathward 30, 2 block 74 |
 | Regenerate and Brace | 110 | 104 | 95% | 2 | base +100, cooldown 1 +10 → regen 15%×3 30, 2 block 74 |
 | Desperate Heal | 100 | 100 | 100% | 1 | base +100 → heal 100% 100 |
@@ -304,12 +304,12 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Brace Ally | 100 | 102 | 102% | 1 | base +100 → 3 block 102 |
 | Embolden Self and Ally | 100 | 102 | 102% | 1 | base +100 → 3 strength 102 |
 | Embolden All Allies | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 strength 156 |
-| Calm Ally | 110 | 100 | 91% | 1 | base +100, cooldown 1 +10 → stress -10 100 |
+| Calm Ally | 110 | 100 | 91% | 1 | base +100, cooldown 1 +10 → stress -5 100 |
 | Brace All Allies | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 block 156 |
 | Order Ally to Act Again | 110 | 100 | 91% | 1 | base +100, cooldown 1 +10 → ally acts again 100 |
-| Embolden and Calm All Allies | 140 | 140 | 100% | 2 | base +100, cooldown 4 +40 → 1 strength 84, stress -3 56 |
+| Embolden and Calm All Allies | 140 | 159 | 114% | 2 | base +100, cooldown 4 +40 → 1 strength 84, stress -2 75 |
 | Order Focus Fire | 90 | 94 | 104% | 2 | base +100, hits rank 4 (position) -10 → marked 2t 20, 2 vulnerable 74 |
-| Steady All Allies | 110 | 105 | 96% | 2 | base +100, cooldown 1 +10 → steeled 3t 63, stress -2 42 |
+| Steady All Allies | 110 | 105 | 96% | 2 | base +100, cooldown 1 +10 → steeled 3t 63, stress -1 42 |
 
 ## Performance
 
@@ -318,7 +318,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Quickening Tune | 100 | 101 | 101% | 2 | base +100 → 3 haste 39, 1 dodge 62 |
 | Regen Song | 110 | 110 | 100% | 1 | base +100, cooldown 1 +10 → regen 55%×3 110 |
 | Dazzling Chorus | 140 | 156 | 111% | 1 | base +100, cooldown 4 +40 → 2 dodge 156 |
-| Calming Song | 120 | 113 | 94% | 1 | base +100, cooldown 2 +20 → stress -6 113 |
+| Calming Song | 120 | 113 | 94% | 1 | base +100, cooldown 2 +20 → stress -3 113 |
 | Encore | 110 | 99 | 90% | 2 | base +100, cooldown 1 +10 → 1 echo 80, 2 haste 19 |
 | Haste and Regen All Allies | 140 | 144 | 103% | 2 | base +100, cooldown 4 +40 → 2 haste 39, regen 25%×3 105 |
 | Distracting Song | 90 | 84 | 94% | 1 | base +100, hits rank 4 (position) -10 → 1 cursed 84 |
@@ -339,7 +339,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Pet Poison Attack | 80 | 75 | 94% | 2 | base +100, used from rank 4 (position) -10, mixed skill's attack -10 → 50% 50, poison 25%×3 25 |
 | Pet Pulling Attack | 75 | 80 | 107% | 2 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10 → 50% 50, pull 1 30 |
 | Pet Heals Ally | 100 | 100 | 100% | 1 | base +100 → heal 100% 100 |
-| Pet Comforts Ally | 120 | 120 | 100% | 1 | base +100, cooldown 2 +20 → stress -12 120 |
+| Pet Comforts Ally | 120 | 120 | 100% | 1 | base +100, cooldown 2 +20 → stress -6 120 |
 | Pet Stunning Attack | 120 | 120 | 100% | 2 | base +100, used from rank 4 (position) -10, hits rank 1 (position) +10, mixed skill's attack -10, cooldown 3 +30 → 60% 60, 1 stun 60 |
 | Pet Three-Foe Attack | 95 | 94 | 99% | 1 | base +100, used from rank 4 (position) -10, hits rank 3 (position) -5, mixed skill's attack -10, cooldown 2 +20 → 50% on 3 (÷1.6) 94 |
 
@@ -440,7 +440,7 @@ Value over budget: 100% is on budget. The support rider is priced out (D-0221 re
 | Emboldening Drink | 157 | 153 | 97% | 1 | base +100, 1/fight +50, then 1 slow on you (hangover) +7 → 3 strength+ 153 |
 | Bracing Painkiller | 178 | 153 | 86% | 1 | base +100, 1/fight +50, then 1 weak on you (hangover) +28 → 3 block+ 153 |
 | Bottle Strike | 180 | 180 | 100% | 1 | base +100, hits rank 1 (position) +10, support skill's attack -30, 1/quest +100 → 180% 180 |
-| Share a Flask | 200 | 200 | 100% | 2 | base +100, 1/quest +100 → stress -17 170, steeled 3t 30 |
+| Share a Flask | 200 | 190 | 95% | 2 | base +100, 1/quest +100 → stress -8 160, steeled 3t 30 |
 | Haste Stimulant | 202 | 179 | 88% | 2 | base +100, 3/quest +50, then 2 weak on you (hangover) +52 → 3 haste 26, 3 strength+ 153 |
 | Fire Breath | 170 | 165 | 97% | 2 | base +100, support skill's attack -30, 1/quest +100 → 110% 110, burn 25%×3 55 |
 | All-Out Bender | 242 | 230 | 95% | 3 | base +100, 1/quest +100, then 1 stun on you (hangover) +42 → 3 strength 102, 3 haste 26, 3 block 102 |

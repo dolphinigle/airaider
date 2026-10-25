@@ -34,7 +34,7 @@ export const VALUE = {
   stateNow: ['guarded', 'stealth'] as string[], // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)") they work at once: no delay
   move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
   cleanse: { all: 60, one: 30, list: 40 }, // (d) every bad status 60, one kind 30
-  stressPoint: 10,         // (d) each point of ally stress relieved
+  stressPoint: 20,         // D-0240: each point of ally stress relieved (stress carries between quests; in-fight relief stays rare and weak, D-0062)
   extraTurn: 100,
   cooldownRound: 20,       // each round of cooldown cut
   executePct: 2,           // (d: depends on X) each % of an execute threshold

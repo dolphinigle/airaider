@@ -120,3 +120,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0237: skills level up as soon as their XP is there (at quest end too), capped at the merc's level.
 - 2026-10-25, D-0238: a merc can be dismissed between quests; the GUI plays short synthesized sound effects with a mute toggle and volume.
 - 2026-10-25, D-0239: a card's state lasts 3 turns, 4 at a stretch; a card short of budget adds a second status instead.
+- 2026-10-25, D-0240: stress relief costs 20 points a stress (was 10); the seven relief cards are halved.

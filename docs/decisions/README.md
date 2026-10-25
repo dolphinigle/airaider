@@ -246,4 +246,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0237](D-0237-skill-levels-land-as-soon-as-their-xp-is-there-capped-at-the.md) | Skill levels land as soon as their XP is there, capped at the merc's level | accepted | designer | 2026-10-25 |
 | [D-0238](D-0238-a-merc-can-be-dismissed-between-quests-the-gui-plays-short-s.md) | A merc can be dismissed between quests; the GUI plays short synthesized sound effects | accepted | designer | 2026-10-25 |
 | [D-0239](D-0239-a-card-s-state-lasts-3-turns-4-at-a-stretch-a-card-short-of-.md) | A card's state lasts 3 turns, 4 at a stretch; a card short of budget adds a second status | accepted | designer | 2026-10-25 |
+| [D-0240](D-0240-stress-relief-costs-20-points-a-stress-in-the-ability-budget.md) | Stress relief costs 20 points a stress in the ability budget | accepted | designer | 2026-10-25 |
 <!-- index:end -->
