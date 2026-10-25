@@ -1,0 +1,24 @@
+params overridden: mercExpectedConPerLevel=0
+| quest | level | n | win | retreat | wipe | deaths / quest | DD / quest |
+|---|---|---|---|---|---|---|---|
+| Short | 1 | 50 | 86% | 14% | 0% | 0.04 | 0.38 |
+| Short | 3 | 50 | 90% | 10% | 0% | 0.00 | 0.16 |
+| Short | 5 | 50 | 94% | 6% | 0% | 0.02 | 0.22 |
+| Short | 8 | 50 | 98% | 2% | 0% | 0.00 | 0.12 |
+| Short | 10 | 50 | 96% | 4% | 0% | 0.00 | 0.14 |
+| Medium | 1 | 50 | 64% | 36% | 0% | 0.04 | 0.80 |
+| Medium | 3 | 50 | 68% | 32% | 0% | 0.04 | 0.70 |
+| Medium | 5 | 50 | 78% | 22% | 0% | 0.00 | 0.50 |
+| Medium | 8 | 50 | 80% | 20% | 0% | 0.04 | 0.66 |
+| Medium | 10 | 50 | 78% | 22% | 0% | 0.00 | 0.48 |
+| Long | 1 | 50 | 8% | 92% | 0% | 0.14 | 1.54 |
+| Long | 3 | 50 | 20% | 80% | 0% | 0.06 | 1.64 |
+| Long | 5 | 50 | 6% | 94% | 0% | 0.04 | 1.68 |
+| Long | 8 | 50 | 32% | 66% | 2% | 0.18 | 1.88 |
+| Long | 10 | 50 | 30% | 70% | 0% | 0.08 | 1.66 |
+Short: win 93%
+Medium: win 74%
+Long: win 19%
+rounds per fight: hallway 3.4, room 3.7, boss 5.4
+by squad level: boss L1 4.3 (n 15), boss L10 6.0 (n 28), boss L3 4.2 (n 24), boss L5 4.9 (n 18), boss L8 6.5 (n 33), hallway L1 3.4 (n 363), hallway L10 3.7 (n 388), hallway L3 3.1 (n 394), hallway L5 3.2 (n 405), hallway L8 3.6 (n 396), room L1 3.3 (n 74), room L10 4.2 (n 88), room L3 3.5 (n 78), room L5 3.4 (n 86), room L8 4.0 (n 85)
+(270 s)

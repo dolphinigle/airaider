@@ -29,9 +29,10 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 4. **A roster of 8 is out of reach:** gold, not beds, caps it near 5 (income 36–50 gold a week vs a 40-gold ticket plus a 31–85 hire). Cheaper hires or better Short pay? (P4)
 5. **Retreat (+20 stress) is now the biggest stress source** (11 a week across the roster after the balance pass). +15 or +10? (P5)
 6. **Brutes are nearly gone** from packs at the new pack budget (1%, was 15%); Shorts carry no foe mods. Lower the Brute's threat price, or give rooms more budget? (P6)
-7. Should the quest preview show each check's pass and fail outcome before departure?
-8. Should the board's bottom quest ignore a fresh Lv 1 recruit (about one board slot in five sits 3+ levels under the main squad, so Beneath me hits everyone)?
-9. Recruit skills: keep AI-picked (more coherent with background) or engine-picked?
+7. **Medium dips at Lv 9–10** (bench 49–40% vs 62–64% at Lv 1–8) though hits-to-down is flat (D-0217): foe HP's +1.5% a level (D-0115 → D-0178) outgrows merc damage at the top, so hallways run longer. Lower or drop the slope? (P8)
+8. Should the quest preview show each check's pass and fail outcome before departure?
+9. Should the board's bottom quest ignore a fresh Lv 1 recruit (about one board slot in five sits 3+ levels under the main squad, so Beneath me hits everyone)?
+10. Recruit skills: keep AI-picked (more coherent with background) or engine-picked?
 
 Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
 

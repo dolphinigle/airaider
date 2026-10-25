@@ -2,7 +2,7 @@
 
 import { P } from '../params';
 import type { Ability, Role, Stats, Unit } from '../types';
-import { mercHpRaw, roundMaxHp, stdMercHp } from '../data/hp';
+import { mercHpRaw, roundMaxHp, expectedMercHp } from '../data/hp';
 
 const RES0 = (): Unit['resist'] => ({ defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 }, ...P.resistStart });
 
@@ -53,7 +53,7 @@ export function sampleMercs(level: number): Unit[] {
 
 export function sampleFoes(level: number): Unit[] {
   const lv = Math.max(1, level);
-  const hit = P.foeHitShare * stdMercHp(lv), hpStd = 16 * (1 + P.foeHpSlope * (lv - 1));
+  const hit = P.foeHitShare * expectedMercHp(lv), hpStd = 16 * (1 + P.foeHpSlope * (lv - 1));
   const foe = (id: string, name: string, emoji: string, role: Role, abilities: Ability[]): Unit => ({
     ...base(id, 'foe', name, emoji, Math.max(1, Math.round(hpStd * P.roleHp[role])), lv), role, family: 'Bandits', star: 1, abilities,
   });

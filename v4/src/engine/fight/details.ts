@@ -10,7 +10,7 @@ import { atRank } from './targeting';
 import { castOutcomes, damageEstimate, dummyUnit, hitOutcomes, hitType, peekBuffs, plainEstimate, standaloneCtx, type PlainEstimate } from './estimate';
 import { foeHit, needsFlip } from './resolve';
 import { SKILLS } from '../data/abilities';
-import { stdMercHp } from '../data/hp';
+import { expectedMercHp } from '../data/hp';
 
 export interface DetailLine { text: string; status?: StatusKey; pct?: number }
 export interface AbilityDetails {
@@ -263,7 +263,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const outs = ab.hit ? hitOutcomes(c, u, ab, b, target) : castOutcomes(c, u, ab, b);
   const heads = outs.reduce((s, o) => s + o.p * o.heads, 0);
   const dmgT = ab.hit && target ? damageEstimate(c, u, ab, target, outs, b) : undefined;
-  const plainPre = ab.hit ? damageEstimate(c, u, ab, dummyUnit(u.side === 'merc' ? 'foe' : 'merc', stdMercHp(u.level ?? 1)), outs, b, { plain: true }).pre : 0;
+  const plainPre = ab.hit ? damageEstimate(c, u, ab, dummyUnit(u.side === 'merc' ? 'foe' : 'merc', expectedMercHp(u.level ?? 1)), outs, b, { plain: true }).pre : 0;
   const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {

@@ -1,0 +1,23 @@
+| quest | level | n | win | retreat | wipe | deaths / quest | DD / quest |
+|---|---|---|---|---|---|---|---|
+| Short | 1 | 50 | 86% | 14% | 0% | 0.04 | 0.38 |
+| Short | 3 | 50 | 90% | 10% | 0% | 0.00 | 0.30 |
+| Short | 5 | 50 | 88% | 12% | 0% | 0.02 | 0.40 |
+| Short | 8 | 50 | 96% | 4% | 0% | 0.02 | 0.42 |
+| Short | 10 | 50 | 92% | 8% | 0% | 0.02 | 0.56 |
+| Medium | 1 | 50 | 64% | 36% | 0% | 0.04 | 0.80 |
+| Medium | 3 | 50 | 62% | 38% | 0% | 0.06 | 0.80 |
+| Medium | 5 | 50 | 64% | 36% | 0% | 0.06 | 0.98 |
+| Medium | 8 | 50 | 62% | 38% | 0% | 0.04 | 1.04 |
+| Medium | 10 | 50 | 40% | 60% | 0% | 0.08 | 1.58 |
+| Long | 1 | 50 | 8% | 92% | 0% | 0.14 | 1.54 |
+| Long | 3 | 50 | 14% | 86% | 0% | 0.06 | 1.72 |
+| Long | 5 | 50 | 4% | 94% | 2% | 0.14 | 1.60 |
+| Long | 8 | 50 | 12% | 86% | 2% | 0.12 | 1.90 |
+| Long | 10 | 50 | 4% | 96% | 0% | 0.02 | 1.96 |
+Short: win 90%
+Medium: win 58%
+Long: win 8%
+rounds per fight: hallway 3.4, room 3.6, boss 4.2
+by squad level: boss L1 4.3 (n 15), boss L10 3.8 (n 11), boss L3 3.8 (n 19), boss L5 3.8 (n 12), boss L8 5.2 (n 16), hallway L1 3.4 (n 363), hallway L10 3.6 (n 372), hallway L3 3.1 (n 390), hallway L5 3.2 (n 399), hallway L8 3.6 (n 380), room L1 3.3 (n 74), room L10 3.9 (n 62), room L3 3.3 (n 76), room L5 3.8 (n 74), room L8 3.7 (n 70)
+(154 s)

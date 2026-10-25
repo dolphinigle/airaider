@@ -1,0 +1,216 @@
+{
+ "byLen": {
+  "Short": {
+   "n": 146,
+   "win": 0.7808219178082192,
+   "retreat": 0.2191780821917808,
+   "wipe": 0
+  },
+  "Medium": {
+   "n": 33,
+   "win": 0.696969696969697,
+   "retreat": 0.30303030303030304,
+   "wipe": 0
+  },
+  "Long": {
+   "n": 7,
+   "win": 0,
+   "retreat": 1,
+   "wipe": 0
+  }
+ },
+ "deathsPer10": 0.4583333333333333,
+ "weeks": {
+  "1": {
+   "stress": 0,
+   "p90": 0,
+   "locked": 0,
+   "gold": 100,
+   "roster": 3
+  },
+  "2": {
+   "stress": 11.708333333333334,
+   "p90": 34,
+   "locked": 0,
+   "gold": 74.83333333333333,
+   "roster": 4
+  },
+  "3": {
+   "stress": 17.4,
+   "p90": 39,
+   "locked": 0,
+   "gold": 40.416666666666664,
+   "roster": 4.583333333333333
+  },
+  "4": {
+   "stress": 25.145454545454545,
+   "p90": 60,
+   "locked": 0,
+   "gold": 24.333333333333332,
+   "roster": 4.583333333333333
+  },
+  "5": {
+   "stress": 27.771929824561404,
+   "p90": 74,
+   "locked": 0.08333333333333333,
+   "gold": 31,
+   "roster": 4.75
+  },
+  "6": {
+   "stress": 33.49122807017544,
+   "p90": 82,
+   "locked": 0.08333333333333333,
+   "gold": 28.25,
+   "roster": 4.75
+  },
+  "7": {
+   "stress": 38.03508771929825,
+   "p90": 84,
+   "locked": 0,
+   "gold": 30.333333333333332,
+   "roster": 4.75
+  },
+  "8": {
+   "stress": 44.280701754385966,
+   "p90": 86,
+   "locked": 0,
+   "gold": 39.666666666666664,
+   "roster": 4.75
+  },
+  "9": {
+   "stress": 54.40350877192982,
+   "p90": 100,
+   "locked": 0.6666666666666666,
+   "gold": 43.833333333333336,
+   "roster": 4.75
+  },
+  "10": {
+   "stress": 56.73684210526316,
+   "p90": 100,
+   "locked": 0.5833333333333334,
+   "gold": 43.083333333333336,
+   "roster": 4.75
+  },
+  "11": {
+   "stress": 55,
+   "p90": 92,
+   "locked": 0.25,
+   "gold": 48.666666666666664,
+   "roster": 4.75
+  },
+  "12": {
+   "stress": 52.08771929824562,
+   "p90": 92,
+   "locked": 0.25,
+   "gold": 39.416666666666664,
+   "roster": 4.75
+  },
+  "13": {
+   "stress": 59.392857142857146,
+   "p90": 95,
+   "locked": 0.3333333333333333,
+   "gold": 63.833333333333336,
+   "roster": 4.666666666666667
+  },
+  "14": {
+   "stress": 56.96363636363636,
+   "p90": 88,
+   "locked": 0.4166666666666667,
+   "gold": 51.166666666666664,
+   "roster": 4.583333333333333
+  },
+  "15": {
+   "stress": 58.5,
+   "p90": 96,
+   "locked": 0.4166666666666667,
+   "gold": 41.416666666666664,
+   "roster": 4.666666666666667
+  },
+  "16": {
+   "stress": 64.10714285714286,
+   "p90": 100,
+   "locked": 0.6666666666666666,
+   "gold": 66.08333333333333,
+   "roster": 4.666666666666667
+  },
+  "17": {
+   "stress": 60.92857142857143,
+   "p90": 95,
+   "locked": 0.4166666666666667,
+   "gold": 42.75,
+   "roster": 4.666666666666667
+  },
+  "18": {
+   "stress": 68.125,
+   "p90": 100,
+   "locked": 0.75,
+   "gold": 79.66666666666667,
+   "roster": 4.666666666666667
+  },
+  "19": {
+   "stress": 65,
+   "p90": 94,
+   "locked": 0.25,
+   "gold": 74.83333333333333,
+   "roster": 4.666666666666667
+  },
+  "20": {
+   "stress": 64.375,
+   "p90": 100,
+   "locked": 0.5,
+   "gold": 68.75,
+   "roster": 4.666666666666667
+  }
+ },
+ "skipped": 0.225,
+ "fights": {
+  "hallway": {
+   "n": 390,
+   "rounds": 3.3333333333333335,
+   "win": 0.9179487179487179,
+   "foeFirst": 0.16923076923076924
+  },
+  "room": {
+   "n": 34,
+   "rounds": 3.088235294117647,
+   "win": 0.7941176470588235,
+   "foeFirst": 0.08823529411764706
+  },
+  "boss": {
+   "n": 3,
+   "rounds": 4,
+   "win": 0,
+   "foeFirst": 0
+  }
+ },
+ "fightsByBand": {
+  "hallway Lv 1-3": {
+   "n": 234,
+   "rounds": 3.534188034188034,
+   "win": 0.8846153846153846
+  },
+  "hallway Lv 4-6": {
+   "n": 156,
+   "rounds": 3.032051282051282,
+   "win": 0.967948717948718
+  },
+  "room Lv 1-3": {
+   "n": 10,
+   "rounds": 3.1,
+   "win": 0.8
+  },
+  "room Lv 4-6": {
+   "n": 24,
+   "rounds": 3.0833333333333335,
+   "win": 0.7916666666666666
+  },
+  "boss Lv 4-6": {
+   "n": 3,
+   "rounds": 4,
+   "win": 0
+  }
+ },
+ "foeFirstAll": 0.13761467889908258,
+ "label": "fh-d0217",
+ "text_md": "## 12 seeds × 20 weeks\n\n### Quests by length (win / retreat / wipe)\n| length | n | win | retreat | wipe |\n|---|---|---|---|---|\n| Short | 146 | 78% | 22% | 0% |\n| Medium | 33 | 70% | 30% | 0% |\n| Long | 7 | 0% | 100% | 0% |\n\n### Quests by Prestige tier\n| tier | n | win | retreat | wipe |\n|---|---|---|---|---|\n| 1 | 68 | 69% | 31% | 0% |\n| 2 | 78 | 86% | 14% | 0% |\n| 3 | 14 | 43% | 57% | 0% |\n| 4 | 26 | 65% | 35% | 0% |\n\nRetreats at (next node index / nodes, \"fight\" = inside a fight): 2/3 fight: 21, 0/3 fight: 6, 4/5 fight: 5, 1/3: 5, 2/5 fight: 3, 6/7 fight: 3, 5/7 fight: 2, 6/7: 1, 3/7 fight: 1, 3/5 fight: 1, 3/5: 1\n\n**Deaths:** 11 = 0.5 per 10 weeks (one every 21.8 weeks). Death's Door entries 104, 5% of them died later the same quest.\nFirst on-level win at Lv 1 that missed the level up (XP < 100): 17/45 (38%).\n\n### By week (all seeds): stress mean / p90 / locked at 100, gold, living roster\n| week | stress mean | p90 | at 100 | gold mean | gold min | roster | skipped |\n|---|---|---|---|---|---|---|---|\n| 1 | 0 | 0 | 0.0 | 100 | 100 | 3.0 | 0 |\n| 3 | 17 | 39 | 0.0 | 40 | 11 | 4.6 | 0 |\n| 5 | 28 | 74 | 0.1 | 31 | 5 | 4.8 | 1 |\n| 7 | 38 | 84 | 0.0 | 30 | 5 | 4.8 | 1 |\n| 9 | 54 | 100 | 0.7 | 44 | 1 | 4.8 | 5 |\n| 11 | 55 | 92 | 0.3 | 49 | 17 | 4.8 | 3 |\n| 13 | 59 | 95 | 0.3 | 64 | 15 | 4.7 | 5 |\n| 15 | 59 | 96 | 0.4 | 41 | 9 | 4.7 | 3 |\n| 17 | 61 | 95 | 0.4 | 43 | 9 | 4.7 | 2 |\n| 19 | 65 | 94 | 0.3 | 75 | 15 | 4.7 | 5 |\n| 20 | 64 | 100 | 0.5 | 69 | 15 | 4.7 | 4 |\n\nBoards with a quest 3+ levels under the three best mercs (Beneath me for all of them): 25/240 weeks (10%).\nWeeks skipped: 54/240 (23%).\n\n### Fights\n| kind | n | rounds mean | p10 | p90 | win | foes first in round 1 |\n|---|---|---|---|---|---|---|\n| hallway | 390 | 3.3 | 2 | 5 | 92% | 17% |\n| room | 34 | 3.1 | 2 | 4 | 79% | 9% |\n| boss | 3 | 4.0 | 2 | 5 | 0% | 0% |\n\n| kind × squad level band | n | rounds mean | win |\n|---|---|---|---|\n| hallway Lv 1-3 | 234 | 3.5 | 88% |\n| hallway Lv 4-6 | 156 | 3.0 | 97% |\n| room Lv 1-3 | 10 | 3.1 | 80% |\n| room Lv 4-6 | 24 | 3.1 | 79% |\n| boss Lv 4-6 | 3 | 4.0 | 0% |\nFoe acts first, all rounds: 14%; round 1: 16%.\n\nStress gained per week (whole roster), by source: retreat 11, ally downed 8, foe stress on hit (cards, Cult, Dreadful) 7, own card cost (Dark) 4, downed 3, check fail 2, other 2, crit taken 1, Cult / Dreadful on hit 1, foe stress attack 0\nStress removed per week: week relief 19, in-fight relief 1\nQuest income per week: 47.\nGold spent per week by command: setAction 16, levelUp 13, accept 10, buy 4, prestige 2, forge 2"
+}

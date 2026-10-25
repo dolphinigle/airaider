@@ -1,10 +1,10 @@
-// D-0213: merc max HP grows with level, CON scales it as a percentage, foe hits follow the level's standard merc HP.
+// D-0213: merc max HP grows with level, CON scales it as a percentage; D-0217: foe hits follow the level's merc HP at its expected CON.
 import { describe, expect, it } from 'vitest';
 import { seedRng } from '../src/engine/rng';
 import { baseMaxHp } from '../src/engine/data/mercgen';
 import { foeHit } from '../src/engine/data/foes';
 import { foeHit as foeCardHit } from '../src/engine/fight/resolve';
-import { stdMercHp } from '../src/engine/data/hp';
+import { expectedMercHp, stdMercHp } from '../src/engine/data/hp';
 import { levelUp, newMerc, rebuild } from '../src/engine/campaign/career';
 import type { Stats } from '../src/engine/types';
 
@@ -40,16 +40,17 @@ describe('D-0213 merc max HP', () => {
   });
 });
 
-describe('D-0213 foe hit', () => {
-  it('= 0.22 × the standard merc HP of the level: Lv 1 6.6, Lv 10 12.54', () => {
-    expect(stdMercHp(1)).toBe(30);
+describe('D-0217 foe hit', () => {
+  it('= 0.22 × the merc HP of the level at its expected CON (10 + 0.45 × (L − 1)): Lv 1 6.6, Lv 10 17.62', () => {
     expect(stdMercHp(10)).toBe(57);
+    expect(expectedMercHp(1)).toBe(30);
+    expect(expectedMercHp(10)).toBeCloseTo(57 * 1.405, 6); // CON 14.05
     expect(foeHit(1)).toBeCloseTo(6.6, 6);
-    expect(foeHit(10)).toBeCloseTo(12.54, 6);
+    expect(foeHit(10)).toBeCloseTo(0.22 * 57 * 1.405, 6); // 17.6187
   });
   it('a foe card with no flat damage falls back to its own level', () => {
     const u = { level: 10 } as Parameters<typeof foeCardHit>[0];
-    expect(foeCardHit(u, { power: 1, type: 'Physical' })).toBeCloseTo(12.54, 6);
+    expect(foeCardHit(u, { power: 1, type: 'Physical' })).toBeCloseTo(0.22 * 57 * 1.405, 6);
     expect(foeCardHit({ ...u, level: 1 }, { power: 0.5, type: 'Physical' })).toBeCloseTo(3.3, 6);
   });
 });

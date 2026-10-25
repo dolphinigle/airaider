@@ -18,7 +18,7 @@ import { P } from '../params';
 import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import { BASE_ABILITIES, SKILL_ABILITIES, isDamaging, isLimited } from './abilities';
 import type { BossRule, UnitHooks } from './hooks';
-import { stdMercHp } from './hp';
+import { expectedMercHp } from './hp';
 
 // ============================================================ constants (E-0012 K; candidates for params.ts if tuned)
 
@@ -41,8 +41,8 @@ export const LEVEL_TABLE: { M: number }[] = [
   { M: 11.32 }, { M: 12.53 }, { M: 13.95 }, { M: 15.00 }, { M: 15.78 }, { M: 16.31 },
 ];
 const lv = (L: number) => LEVEL_TABLE[Math.max(1, Math.min(12, Math.round(L))) - 1]!;
-/** Foe standard hit: 0.22 × the standard merc HP of the foe's level (CON 10), so hits-to-down holds as both sides climb (D-0213). */
-export const foeHit = (L: number): number => P.foeHitShare * stdMercHp(Math.max(1, L));
+/** Foe standard hit: 0.22 × the merc HP of the foe's level at its expected CON, so hits-to-down holds as both sides climb (D-0217). */
+export const foeHit = (L: number): number => P.foeHitShare * expectedMercHp(Math.max(1, L));
 /** Foe standard HP: 2.6 × the merc's expected best hit, +1.5% a level on top. */
 export const foeHp = (L: number): number => P.foeHpK * lv(L).M * (1 + P.foeHpSlope * (L - 1));
 export const foeSpeedAt = (L: number, base: number): number => base + P.speedPerLv * (L - 1);
