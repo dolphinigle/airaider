@@ -560,3 +560,10 @@ button:disabled { cursor: default; }
 
 /* the card's plain base name beside the merc's own name for it (AI ability names) */
 .abi-base, .tip-base { font-family: var(--body); font-size: 0.6em; color: var(--ink-mute); letter-spacing: 0; text-transform: none; }
+
+/* sound: mute toggle + volume (sound.tsx), in the fight and campaign top bars */
+.snd { display: inline-flex; align-items: center; gap: 4px; }
+.snd-btn { padding: 4px 7px; line-height: 1; }
+.snd-vol { width: 64px; accent-color: var(--gold); cursor: pointer; }
+.snd.off .snd-vol { opacity: 0.45; }
+@media (max-width: 900px) { .snd-vol { display: none; } }

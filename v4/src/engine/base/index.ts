@@ -148,6 +148,28 @@ export function applyWeekActions(s: GameState, camp: Campaign, ev: GameEvent[], 
   }
 }
 
+// ------------------------------------------------------------ dismiss a merc (designer 2026-10-25, working)
+
+/** why a merc can't be dismissed now, or null: only between quests (the week and shop phases), never a goer in the planned squad, never the last living merc */
+export function dismissBlock(camp: Campaign, u: Unit): string | null {
+  if (u.dead) return 'fallen';
+  if (camp.plan?.squad.includes(u.id)) return 'in the planned squad';
+  if (camp.phase !== 'week' && camp.phase !== 'shop') return 'only between quests';
+  if (livingCount(camp) <= 1) return 'the last merc stays';
+  return null;
+}
+
+/** the merc leaves for good with its worn kit and locker; the bed frees up; no refund (a booked Infirmary / Tavern week is refunded, it never happens) */
+function dismissMerc(camp: Campaign, u: Unit, ev: GameEvent[]): void {
+  const a = actionOf(camp, u), refund = actionPrice(u, a);
+  camp.gold += refund;
+  delete camp.actions![u.id]; delete camp.treat![u.id];
+  camp.roster.splice(camp.roster.indexOf(u), 1);
+  camp.open = camp.phase === 'shop' ? 'Barracks' : null;
+  const kits = [u.kit, ...(u.career?.locker ?? [])].filter((k): k is NonNullable<typeof k> => !!k).map(k => k.name);
+  ev.push({ t: 'info', text: `👋 ${u.name} leaves the company${kits.length ? `, taking ${kits.join(', ')}` : ''}. ${bedsInfo(camp)}.${refund ? ` The ${a === 'infirmary' ? 'Infirmary' : 'Tavern'} booking is refunded (${refund} gold).` : ''}` });
+}
+
 // ------------------------------------------------------------ currencies (mercs.md Currencies, equipment.md; D-0152, D-0155, D-0156)
 
 /** rare drops on a won quest: a hone (0.11 × clamp((tier−1)/4, 0.25, 1), D-0155) and, very rarely, a star-up */
@@ -226,6 +248,7 @@ function mercChoices(state: GameState, camp: Campaign, u: Unit): Choice[] {
     (u.career?.locker ?? []).forEach((k, i) => out.push({ id: `w${i + 1}`, label: `Wear ${k.name} (Lv ${k.level} ${stars(k.star)}, ${kitModsText(k)})`, group: 'kit', cmd: { t: 'wear', merc: u.id, kit: k.id } }));
     for (const tier of [...new Set(camp.starUps ?? [])]) if ((u.star ?? 1) < tier && camp.phase === 'shop') out.push({ id: `su${tier}`, label: `Use a ${stars(tier)} star-up on ${u.name}: ${stars(u.star ?? 1)} → ${stars(Math.min(tier, (u.star ?? 1) + 1))}, back to Lv 1`, group: 'currency', cmd: { t: 'starUp', merc: u.id, tier } });
   }
+  if (!dismissBlock(camp, u)) out.push({ id: 'dismiss', label: `Dismiss ${u.name} for good (leaves with the worn kit and the locker, frees a bed, no refund)`, group: 'dismiss', cmd: { t: 'dismissMerc', merc: u.id } });
   void state;
   return out;
 }
@@ -305,6 +328,7 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
     case 'pull': pull(r, camp, cmd.ticket, ev); return true;
     case 'accept': accept(camp, cmd.pending, ev); return true;
     case 'dismiss': dismiss(camp, cmd.pending, ev); return true;
+    case 'dismissMerc': dismissMerc(camp, byId(camp, cmd.merc), ev); return true;
     case 'buy': {
       const price = itemPrice(camp, cmd.item), it = camp.stock!.splice(cmd.item, 1)[0]!;
       camp.gold -= price;

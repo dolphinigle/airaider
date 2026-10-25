@@ -5,6 +5,7 @@ import { AttrTag, InfoDot, ModBadge, ModList, Reach, estStr, useInfoGestures } f
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
 import { STATUS_HELP, TERM, familyTip, injuryTip, modTip, plainDescribe, statusTip, traitTip } from './glossary';
+import { SoundControl, sfx } from './sound';
 import { DMG_COLOR, FAMILY_COLOR, STATUS_NAME, abilityIcon, injuryIcon, isBad, skillIcon, loadManifest, pct, poseScale, poseUrl, spriteTint, spriteUrl, statusEmoji, type Manifest, type Pose } from './look';
 
 export interface Batch { id: number; events: GameEvent[]; before: GameState | null }
@@ -121,7 +122,38 @@ export function Fight(props: {
     }, ms / Math.max(1, speedRef.current));
   };
 
+  /** the sound for an event, scaled to the playback speed (fx only runs at 1x / 2x: Instant skips playback, so it is silent) */
+  function sound(e: GameEvent): void {
+    const rate = speedRef.current;
+    if (!rate) return;
+    const u = 'unit' in e ? f.units[e.unit] : undefined;
+    switch (e.t) {
+      case 'round': sfx('round', { rate }); break;
+      case 'turn': sfx('turn', { rate, foe: u?.side === 'foe' }); break;
+      case 'use': if (e.targets.some(t => f.units[t]?.side !== u?.side)) sfx('swing', { rate }); break;
+      case 'flip': sfx('coins', { rate, n: e.coins }); break;
+      case 'miss': sfx('miss', { rate }); break;
+      case 'damage':
+        if (e.amount > 0) sfx(e.crit ? 'crit' : 'hit', { rate, k: (e.dot ? 0.5 : 1) * Math.min(1, (e.amount / Math.max(1, u?.maxHp ?? 30)) * 2.5) });
+        else if (e.absorbed) sfx('shield', { rate });
+        break;
+      case 'heal': if (e.amount > 0) sfx('heal', { rate }); break;
+      case 'shield': sfx('shield', { rate }); break;
+      case 'status':
+        if (e.change === 'gained') sfx(isBad(e.status) ? 'statusBad' : 'statusGood', { rate });
+        else if (e.change === 'resisted' || e.change === 'warded') sfx('shield', { rate });
+        break;
+      case 'tick': if (e.status === 'regen') sfx('heal', { rate }); else sfx('hit', { rate, k: 0.1 }); break;
+      case 'lostTurn': sfx('statusBad', { rate }); break;
+      case 'deathsDoor': sfx('deathsDoor', { rate }); break;
+      case 'death': sfx('death', { rate }); break;
+      case 'fightEnd': sfx(e.result === 'win' ? 'win' : 'loss', { rate }); break;
+      default: break;
+    }
+  }
+
   function fx(e: GameEvent): void {
+    sound(e);
     switch (e.t) {
       case 'round': setBig({ id: uid++, text: `Round ${e.round}`, cls: 'round' }); break;
       case 'turn': setFocus([]); setCoins(null); break;
@@ -205,7 +237,7 @@ export function Fight(props: {
   const hoverChoice = hoverUnit && byPrimary[hoverUnit] ? byPrimary[hoverUnit]![0]! : null;
   const splash = new Set(hoverChoice?.preview?.targets ?? (hoverChoice?.cmd.t === 'swap' ? [hoverChoice.cmd.with, hoverChoice.cmd.unit] : []));
 
-  const send = (c: Choice): void => { setPicker(null); setHoverUnit(null); setHoverAb(null); props.onCommand(c.cmd); };
+  const send = (c: Choice): void => { if (c.cmd.t === 'ability' || c.cmd.t === 'swap') sfx('click'); setPicker(null); setHoverUnit(null); setHoverAb(null); props.onCommand(c.cmd); };
   const clickUnit = (id: string): void => {
     const list = byPrimary[id];
     if (!list?.length) return;
@@ -239,6 +271,7 @@ export function Fight(props: {
               <button key={s} className={speed === s ? 'on' : ''} onClick={() => props.setSpeed(s)}>{s === 0 ? 'Instant' : `${s}×`}</button>
             ))}
           </div>
+          <SoundControl />
           <button className="btn-small" disabled={!playing} onClick={finish}>Skip ⏭</button>
           <button className={`btn-small ${props.logOpen ? 'on' : ''}`} onClick={() => props.setLogOpen(!props.logOpen)}>Log</button>
           <button className="btn-small" onClick={props.onMenu}>Menu</button>
@@ -556,8 +589,8 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState
     : est.heal ? <div className="ab-est heal" title="Heal: lowest–highest roll"><small>heal</small> {estStr(est.heal)}</div>
     : est.shield ? <div className="ab-est shield" title="Shield: lowest–highest roll"><small>shield</small> {estStr(est.shield)}</div> : null;
   return (
-    <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
-      <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable} {...gest}>
+    <div className="ab-wrap" onMouseEnter={() => { setHover(true); p.onHover(true); if (p.usable) sfx('hover'); }} onMouseLeave={() => { setHover(false); p.onHover(false); }}>
+      <button className={`ab-btn ${p.usable ? '' : 'off'} ${p.selected ? 'selected' : ''}`} data-sfx={p.usable ? 'arm' : 'deny'} onClick={() => p.usable && p.onClick()} aria-disabled={!p.usable} {...gest}>
         <span className="ab-icon">{abilityIcon(ab)}</span>
         {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={abilitySkillText(ab, u)}>{skillIcon(ab)}</span>}
         <span className="ab-ranks">{[4, 3, 2, 1].map(r => <i key={r} className={`${ab.from.includes(r as 1) ? 'on' : ''} ${r === rank ? 'here' : ''}`} />)}</span>

@@ -578,6 +578,9 @@
 .ms-slot .est-tag { margin-top: 1px; }
 .ms-ab { grid-template-columns: 24px 1fr auto auto; }
 .ms-ab[aria-disabled="true"] { cursor: default; }
+.ms-dismiss { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+.ms-dismiss span { flex: 1 1 100%; color: #ffb4a8; }
+.ms-dismiss .btn-alt[aria-disabled="true"] { opacity: 0.45; cursor: default; }
 .ms-ab .est-tag { font-size: 11px; margin-left: 4px; }
 .pick-card[aria-disabled="true"] { filter: grayscale(0.5) brightness(0.8); cursor: default; }
 .pick-card[aria-disabled="true"]:hover { transform: none; }

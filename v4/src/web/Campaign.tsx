@@ -14,6 +14,7 @@ import { RevealView, revealOf, type Reveal } from './Shop';
 import { TownBackdrop } from './Town';
 import { AiText, aiId, useAiWait } from './text-ai';
 import { AttrTag } from './ability-info';
+import { SoundControl, sfx } from './sound';
 import './campaign.css';
 
 export interface CampBatch extends Batch { cmds: Command[] }
@@ -123,6 +124,7 @@ function TopBar({ camp, speed, setSpeed, onMenu, onPrestige, aiSwitch }: { camp:
         <div className="seg" role="group" aria-label="Speed" title="Fight and check animation speed">
           {([1, 2, 0] as Speed[]).map(s => <button key={s} className={speed === s ? 'on' : ''} onClick={() => setSpeed(s)}>{s === 0 ? 'Instant' : `${s}×`}</button>)}
         </div>
+        <SoundControl />
         {aiSwitch}
         <button className="btn-small" onClick={onMenu}>Menu</button>
       </div>
@@ -377,6 +379,8 @@ function CheckView({ mo, camp, m, speed, onDone }: { mo: CheckMoment; camp: Camp
     return () => clearTimeout(t);
   }, [shown, done, speed]);
   const heads = order.slice(0, shown).filter(Boolean).length;
+  useEffect(() => { if (speed && shown > 0 && !verdict) sfx('coin', { heads: order[shown - 1], rate: speed }); }, [shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (speed && verdict) sfx(mo.pass ? 'success' : 'failure'); }, [verdict]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="overlay check-ov" onClick={() => (verdict ? onDone() : (setShown(mo.coins), setVerdict(true)))}>
       <div className={`checkbox ${verdict ? (mo.pass ? 'pass' : 'fail') : ''}`} onClick={e => e.stopPropagation()}>

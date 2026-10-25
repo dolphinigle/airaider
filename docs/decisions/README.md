@@ -244,4 +244,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0235](D-0235-the-ai-names-each-merc-s-abilities-in-a-second-call-after-th.md) | The AI names each merc's abilities in a second call after the recruit call; two calls at most a recruit | accepted | designer | 2026-10-25 |
 | [D-0236](D-0236-squads-of-4-on-every-quest-from-prestige-ii-a-new-prestige-t.md) | Squads of 4 on every quest from Prestige II; a new Prestige tier posts a new board; the Mine digs nothing | accepted | designer | 2026-10-25 |
 | [D-0237](D-0237-skill-levels-land-as-soon-as-their-xp-is-there-capped-at-the.md) | Skill levels land as soon as their XP is there, capped at the merc's level | accepted | designer | 2026-10-25 |
+| [D-0238](D-0238-a-merc-can-be-dismissed-between-quests-the-gui-plays-short-s.md) | A merc can be dismissed between quests; the GUI plays short synthesized sound effects | accepted | designer | 2026-10-25 |
 <!-- index:end -->

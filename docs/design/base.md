@@ -13,7 +13,7 @@ Recruits join at Lv 1 (D-0163). Each merc takes **one action a week**, one of fo
 A list for v4 (a grid is for the full game). Each building has a few levels, bought with gold.
 
 - **Notice Board:** the 3 weekly quests and the reserve slot (D-0122).
-- **Barracks:** the roster cap; levels add beds. **Aim for a roster of about 8** so mercs rotate through recovery; a thin roster gets squeezed by stress and injuries (D-0163).
+- **Barracks:** the roster cap; levels add beds. A merc can be dismissed between quests (it leaves with its kit, no refund; never the last merc, D-0238). **Aim for a roster of about 8** so mercs rotate through recovery; a thin roster gets squeezed by stress and injuries (D-0163).
 - **Recruiting Hall:** spend a recruit ticket, see the recruit, pay gold to hire (D-0126). A pulled recruit (or material, at the Forge) waits until the end of the next week; unpulled tickets keep (D-0163).
 - **Infirmary:** treat one injury for gold and the merc's week; levels add beds.
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.

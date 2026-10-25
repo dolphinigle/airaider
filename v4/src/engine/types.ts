@@ -609,6 +609,7 @@ export type Command =
   | { t: 'pull'; ticket: number }                 // spend a ticket (index into Campaign.tickets): recruit at the Recruiting Hall, material at the Mine (D-0216)
   | { t: 'accept'; pending: number }              // hire the pulled recruit / buy the pulled material
   | { t: 'dismiss'; pending: number }             // let it go
+  | { t: 'dismissMerc'; merc: string }            // a merc leaves the company for good, with its kits; no refund (designer 2026-10-25, working)
   | { t: 'buy'; item: number }                    // a Merchant item (index into Campaign.stock)
   | { t: 'forge'; material: number; merc: string } // forge a bought material into a new kit for a merc (worn at once)
   | { t: 'hone'; merc: string; kit: string }      // hone a kit: +1 level or destroyed (D-0137)

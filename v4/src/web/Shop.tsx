@@ -9,7 +9,7 @@ import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
 import { SKILL_EMOJI } from '../engine/text';
 import {
   buildingText, calmPrice, forgePreview, forgePrice, hirePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
-  slots, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice,
+  slots, tierUnlocks, titleOf, trainPrice, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice, dismissBlock,
 } from '../engine/base';
 import type { BuildingKey } from '../engine/types';
 import { plainDescribe as describe, TERM, injuryTip } from './glossary';
@@ -18,6 +18,7 @@ import { AttrTag, EstTag, InfoDot, ModBadge, ModList, Reach, abTitle, pressHandl
 import { BUILDINGS, stars, type BKey, type Pose } from './camp-look';
 import { ChoiceBtn, Figure, HpBar, Pips, Portrait, XpBar, byId, weekBadge } from './camp-ui';
 import { AiText, aiId, useAiWait } from './text-ai';
+import { sfx } from './sound';
 import './shop.css';
 
 export type Pick = (c: Choice) => void;
@@ -109,6 +110,9 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
   const [pose, setPose] = useState<Pose>('idle');
   const [swap, setSwap] = useState<string | null>(null);
   useEffect(() => setSwap(null), [u.id, u.equipped.join()]);
+  const [sure, setSure] = useState(false); // the dismiss confirm, built into the sheet
+  useEffect(() => setSure(false), [u.id]);
+  const fire = cs.find(c => c.cmd.t === 'dismissMerc');
   const live = cs.length > 0 && !u.dead;
   const equipC = (id: string) => cs.find(c => c.cmd.t === 'equip' && c.cmd.ability === id);
   const lvls = cs.filter(c => c.cmd.t === 'levelUp');
@@ -181,6 +185,16 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
           <div className="ms-traits">{u.injuries.map(i => <span key={i} className="ms-trait inj" title={injuryTip(i)}><span><span className="emo">{injuryIcon(i)}</span>{i}</span><small>{INJURIES[i]?.text}</small></span>)}</div>
         </>}
         {stUps.length > 0 && <div className="ms-lvup">{stUps.map(c => <ChoiceBtn key={c.id} c={c} onPick={onPick} cls="btn-alt starup">🌟 {c.label.split(':')[0]}</ChoiceBtn>)}</div>}
+        {!u.dead && (
+          <div className="ms-dismiss">
+            {sure && fire ? <>
+              <span>Dismiss {u.name} for good? The kit and locker leave too; no refund.</span>
+              <button className="btn-alt danger armed" onClick={() => { setSure(false); onPick(fire); }}>Yes</button>
+              <button className="btn-alt" onClick={() => setSure(false)}>Cancel</button>
+            </> : <button className="btn-alt danger" aria-disabled={!fire} onClick={() => fire && setSure(true)}
+              title={fire ? fire.label : `Can't dismiss: ${dismissBlock(camp, u) ?? 'open the merc at the Barracks'}`}>Dismiss</button>}
+          </div>
+        )}
       </div>
       <div className="ms-gear">
         <h4>Equipped <small>{eq.length}/4 · {live ? (swap ? 'now pick one to swap in' : 'click a slot to swap') : 'between quests'}</small></h4>
@@ -696,6 +710,7 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
   const fresh = a.abilities.filter(x => !b.abilities.some(y => y.id === x.id));
   const openInfo = useAbilityInfo();
   const [beat, skip] = useBeats(coins.length + 3, 650, r.id);
+  useEffect(() => { sfx('levelUp'); }, [r.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const landed = (k: string): number => coins.slice(0, Math.max(0, beat - 1)).filter(x => x === k).length;
   return (
     <div className="rv-ov" onClick={beat >= coins.length + 3 ? onDone : skip}>
