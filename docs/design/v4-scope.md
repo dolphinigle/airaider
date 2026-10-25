@@ -61,7 +61,8 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
    - a per-family difficulty factor (findings); boss rules other than the killable source (D-0117);
    - Taunt, guard and control worth (findings); gear re-runs with kit caps (E-0013 C2, E-0012 calibration);
    - threat prices for the D-0206 mods and their `+` tiers (E-0012's sim).
-3. **The findings' Open list is v4's question list:** is a hand-played fight fun, do statuses decide fights, does reserve-and-expiry bite, does the endgame stat spread feel right.
+3. **A text pass on every AI call** (designer, 2026-10-25: "refine texts / prompts for quests etc, they look samey now"): quest cards, run lines (start, fights, checks, healing point, end), recruits, foe names, materials, kits. Read many real outputs side by side per call type, find what repeats (openers, sentence shapes, word choices), trace each to its prompt line or dealt input, and widen variety through the dealt inputs (atoms, places, goals), not ban lists. Every changed prompt goes through the context-free verifier, then real outputs are read; the designer judges tone. Merc names leave the AI here too (D-0251).
+4. **The findings' Open list is v4's question list:** is a hand-played fight fun, do statuses decide fights, does reserve-and-expiry bite, does the endgame stat spread feel right.
 
 ## Open: settled during v4
 
