@@ -11,7 +11,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 
 ## Foe numbers (D-0115 → D-0178)
 
-- **Foe hit:** 0.22 × the standard merc HP of the foe's level (CON 10: 30 + 3 × (level − 1), D-0213), so about 6 hits down a merc at every level. Every damage number rounds up to a whole number (D-0169): 6.56 deals 7.
+- **Foe hit:** 0.22 × the merc HP of the foe's level at that level's expected CON (working: CON 10 + 0.45 × (level − 1); D-0213 → D-0217), so hits-to-down holds at every level (about 6 hits down an average merc). Every damage number rounds up to a whole number (D-0169): 6.56 deals 7.
 - **Foe HP:** 2.6 × the merc's expected best hit, growing 1.5% a level on top of that. Fights at Lv 10 run about 14% longer.
 - **Size classes** (HP weight): Fodder 0.5, Skirmisher 0.6, Striker, Caster, Horror, Marker and Healer 0.7, Summoner 0.8, Payoff 1.2, Bruiser 1.7, Guard 1.9, Brute 3.5. Small foes die to 1-2 merc attacks, a Brute to about 8-9.
 - **Damage order:** attacker multipliers → cap (40% of the target's max HP for a hidden hit, 50% for a shown one) → defense and guard reductions → shields.
