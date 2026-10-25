@@ -12,7 +12,7 @@ export interface Batch { id: number; events: GameEvent[]; before: GameState | nu
 export type Speed = 1 | 2 | 0;
 
 interface Floater { id: number; unit: string; text: string; cls: string; style?: CSSProperties }
-interface CoinRow { id: number; unit: string; coins: number; heads: number; crit: boolean }
+interface CoinRow { id: number; unit: string; coins: number; heads: number; crit: boolean; for?: string } // for: an extra flip's number (D-0255), none = the hit
 interface LogLine { id: number; t: GameEvent['t']; text: string }
 
 const DELAY: Partial<Record<GameEvent['t'], number>> = {
@@ -169,7 +169,7 @@ export function Fight(props: {
         pose(e.unit, 'attack', ms * 0.85);
         break;
       }
-      case 'flip': setCoins({ id: uid++, unit: e.unit, coins: e.coins, heads: e.heads, crit: e.crit }); break;
+      case 'flip': setCoins({ id: uid++, unit: e.unit, coins: e.coins, heads: e.heads, crit: e.crit, ...(e.for ? { for: e.for } : {}) }); break;
       case 'miss': float(e.target, e.why === 'dodge' ? 'Dodged' : 'Miss', 'miss'); break;
       case 'damage': {
         const col = DMG_COLOR[e.type] ?? '#fff';
@@ -492,7 +492,7 @@ function Coins({ c }: { c: CoinRow }) {
           </span>
         ))}
       </div>
-      <div className="coin-sum">{c.heads}/{n} heads{c.crit ? ' · CRIT!' : ''}</div>
+      <div className="coin-sum">{c.heads}/{n} heads{c.for ? ` for ${c.for}` : ''}{c.crit ? ' · CRIT!' : ''}</div>
     </div>
   );
 }
@@ -617,7 +617,7 @@ function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Uni
       <Reach ab={ab} />
       <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} /></div>
       <ModList ab={ab} className="tip-mods" />
-      <div className="tip-desc">{plainDescribe(ab)}</div>
+      <div className="tip-desc">{plainDescribe(ab, u)}</div>
       {plain.dmg && <div className="pv-dmg sm">{estStr(plain.dmg)} <small>damage, before the target's Defense and statuses</small></div>}
       {why ? <div className="tip-why">{why}</div> : first && (
         <div className="tip-pv">

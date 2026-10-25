@@ -361,7 +361,7 @@ const FX: Record<string, FxFn> = {
   'Stealth|Hide and Step': set(st('stealth'), step('either')),
   'Stealth|Ambush and Stay Hidden': both(hitMod({ k: 'whileStealth', power: 1.2 }), set({ k: 'onKill', then: [], keepStealth: true })),
   'Stealth|Ambush Anywhere': hitMod({ k: 'whileStealth', power: 1.1, reachAny: true }),
-  'Stealth|Bleeding Ambush': both(hitMod({ k: 'whileStealth', power: 1.0 }), set(stack('bleed'))), // the Bleed is sized by the hit it rides
+  'Stealth|Bleeding Ambush': both(hitMod({ k: 'whileStealth', power: 1.0 }), set(stack('bleed'))), // the Bleed flips its own coins, not the Stealth hit's (D-0255; open: D-0259)
   'Stealth|Strike and Hide': set(st('stealth', 1, { to: 'self' })),                          // gained this turn: lasts through your next turn
   // Doctor
   'Doctor|Bandage Ally': set(regen(0.3), { k: 'cleanse', what: ['bleed'] }),

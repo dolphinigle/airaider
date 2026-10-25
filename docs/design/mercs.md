@@ -6,7 +6,7 @@ What a merc is made of (stats, skills, talents, level) and how they grow.
 
 **Percent effects use Path of Exile wording (D-0082):** *increased/reduced* add together into one multiplier; each *more/less* multiplies on its own. Final = base × (1 + Σ increased − Σ reduced) × Π(1 ± more/less).
 
-Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); a status with potency always lands and its potency comes from the flip; one without lands on a pure % (D-0115 → D-0178). Foes scale by HP.
+Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); a status with potency always lands and its potency comes from its own flip (D-0255); one without lands on a pure % (D-0115 → D-0178). Foes scale by HP.
 
 Each stat also has a small **passive**, counted from **10 = no effect**: above helps, below hurts (D-0081):
 
@@ -33,7 +33,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 
 **Two kinds (D-0058):** **battle skills** give abilities; **check skills** give none. Check nodes name a check skill or one of **13 checkable battle skills** (D-0100): Stealth, Doctor, Alchemy, Leadership, Animal Companion, Warfare, Performance, Carousing and all five magics. The weapon skills, Berserk, Executioner, Precision, Concentration, Defender, Survivor, Dirty Fighting and Retaliation are never checked. Quotas: 3 battle skills and **3 check skills** (D-0083): 2 + 2 at the start, a battle skill at Lv 3, a check skill at Lv 5 (D-0102). Civilians have check skills only.
 
-**Coins (D-0069):** a check flips **attribute + skill level** if the merc has the skill, else the attribute alone (Survival check: DEX + Survival, or just DEX). An attack flips **its attribute + its battle skill's level**; each head deals the ability's base damage. **Damage, healing and shields are whole numbers, rounded up** after all multipliers (D-0169). A multi-hit ability flips once per hit; a crit is per flip (D-0160).
+**Coins (D-0069):** a check flips **attribute + skill level** if the merc has the skill, else the attribute alone (Survival check: DEX + Survival, or just DEX). A card's coins are **its attribute + its battle skill's level** (kit-capped). **One coin is one point (D-0255):** every number on the card (the hit, each ailment, heal or shield) flips its own round(its power or share × the coins), at least 1, and each heads is 1 damage, 1 HP or 1 potency; tokens, mods, Defense and resistances scale it after. **Damage, healing and shields are whole numbers, rounded up** after all multipliers (D-0169). A multi-hit ability flips once per hit (D-0160). A crit makes every coin heads; once a hit crits, every later flip of that action (later hits, ailments, heals, shields) is all heads too (D-0092, D-0255, D-0258).
 
 ### Battle skills (31: 8 weapon + 23 others, D-0099 → D-0200)
 

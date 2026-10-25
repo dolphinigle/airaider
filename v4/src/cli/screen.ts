@@ -3,7 +3,7 @@
 import { P, STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
-import { abilityDetails, abilityEstimate, abilitySkillText, estText, modDetails, rangeText, type PlainEstimate } from '../engine/index';
+import { abilityDetails, abilityEstimate, abilitySkillText, estText, modDetails, numberCoins, rangeText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -92,18 +92,24 @@ function lineBlock(f: FightState, side: Side): string[] {
 const TO_WORD: Record<string, string> = { self: 'self', allies: 'all allies', otherAllies: 'other allies', main: 'main target', mainNeighbours: "main target's neighbours" };
 const toTxt = (to?: string): string => (to && to !== 'target' ? ` (${TO_WORD[to] ?? to})` : '');
 const STEP_DIR: Record<string, string> = { '1': 'fwd', '-1': 'back', either: 'fwd or back', any: 'to any rank 1-3' };
-function effText(e: Effect, type?: string): string {
+/** k: a merc's coins for a number of power / share q on this card (D-0255); without a merc the % form */
+type CoinsFn = ((q: number) => number) | undefined;
+const qt = (q: number, k: CoinsFn): string => (k ? `🪙${k(q)}` : pct(q));
+function effText(e: Effect, type?: string, k?: CoinsFn): string {
   switch (e.k) {
-    case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}${e.copiesPerThirdHpLost ? ' (+1 for each third of your HP lost)' : ''}${e.then?.length ? `, then ${e.then.map(x => effText(x, type)).join(', ')} when it wears off` : ''}`;
-    case 'state': return `${STA[e.state]}${e.turns ? ' ' + e.turns + 't' : ''}${e.potency ? ' ' + (e.potency < 1 ? pct(e.potency) : e.potency) : ''}${toTxt(e.to)}`;
-    case 'stack': { // always with its size, defaults included, so every card reads the same (Regen 15%×3, Bleed 25%×3, Shock 25%)
-      const share = e.share ?? (e.stack === 'regen' ? P.regenShare : e.stack === 'shocked' ? P.shockedShare : P.dotShare);
-      return `${STK[e.stack]} ${pct(share)}${e.stack === 'shocked' ? '' : '×' + (e.count ?? P.dotCount)}${toTxt(e.to)}`;
+    case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}${e.copiesPerThirdHpLost ? ' (+1 for each third of your HP lost)' : ''}${e.then?.length ? `, then ${e.then.map(x => effText(x, type, k)).join(', ')} when it wears off` : ''}`;
+    case 'state': { // a merc's Riposte and Frostguard show their coins (D-0255)
+      const q = !k ? undefined : e.state === 'riposte' ? e.potency ?? ((e.turns ?? 1) <= 1 ? P.riposte1 : P.riposte2) : e.state === 'frostguard' ? e.potency ?? P.dotShare : undefined;
+      return `${STA[e.state]}${e.turns ? ' ' + e.turns + 't' : ''}${q != null ? ' ' + qt(q, k) : e.potency ? ' ' + (e.potency < 1 ? pct(e.potency) : e.potency) : ''}${toTxt(e.to)}`;
     }
-    case 'elementStack': return `${ELEMENT_WORD[type ?? ''] ?? 'its element\'s status'}${toTxt(e.to)}`;
-    case 'heal': return `heal${e.power ? ' ' + pct(e.power) : ''}${e.flat ? ' ' + e.flat : ''}${toTxt(e.to)}`;
-    case 'shield': return `shield${e.power ? ' ' + pct(e.power) : ''}${e.flat ? ' ' + e.flat : ''}${e.maxHpShare ? ' ' + pct(e.maxHpShare) + ' HP' : ''}${toTxt(e.to)}`;
-    case 'hurt': return `hurts the ally${e.power ? ' ' + pct(e.power) : ''} ${TYPE[e.type]}${toTxt(e.to)}`;
+    case 'stack': { // always with its size, defaults included, so every card reads the same (Regen 15%×3, Bleed 25%×3, Shock 25%); a merc's: its coins (Bleed 🪙3×3)
+      const share = e.share ?? (e.stack === 'regen' ? P.regenShare : e.stack === 'shocked' ? P.shockedShare : P.dotShare);
+      return `${STK[e.stack]} ${qt(share, e.flat == null ? k : undefined)}${e.stack === 'shocked' ? '' : '×' + (e.count ?? P.dotCount)}${toTxt(e.to)}`;
+    }
+    case 'elementStack': return `${ELEMENT_WORD[type ?? ''] ?? 'its element\'s status'}${k && type ? ' ' + qt(e.share ?? (type === 'Lightning' ? P.shockedShare : P.dotShare), k) : ''}${toTxt(e.to)}`;
+    case 'heal': return `heal${e.power ? ' ' + qt(e.power, k) : ''}${e.flat ? ' ' + e.flat : ''}${toTxt(e.to)}`;
+    case 'shield': return `shield${e.power ? ' ' + qt(e.power, k) : ''}${e.flat ? ' ' + e.flat : ''}${e.maxHpShare ? ' ' + pct(e.maxHpShare) + ' HP' : ''}${toTxt(e.to)}`;
+    case 'hurt': return `hurts the ally${e.power ? ' ' + qt(e.power, k) : ''} ${TYPE[e.type]}${toTxt(e.to)}`;
     case 'leechHit': return `lifesteal ${pct(e.share)}`;
     case 'step': return `${e.first ? 'first ' : ''}${e.dir === 'any' ? 'move' : 'step'} ${STEP_DIR[String(e.dir)]}${e.n && e.n > 1 ? ' ' + e.n + ' ranks' : ''}`;
     case 'push': return `push ${e.n}`;
@@ -114,12 +120,12 @@ function effText(e: Effect, type?: string): string {
     case 'end': return e.to === 'self' ? `then lose your ${e.what.map(full).join('/')}` : `ends ${e.what.map(full).join('/')}${toTxt(e.to)}`;
     case 'burst': return e.stack === 'regen' ? 'heals all its Regen now, then it ends' : `deals all its ${full(e.stack)} now, then it ends`;
     case 'cashIn': {
-      const gain = [e.heal ? `heal ${pct(e.heal)}` : '', e.shield ? `shield ${pct(e.shield)}` : ''].filter(Boolean).join(' and ');
+      const gain = [e.heal ? `heal ${qt(e.heal, k)}` : '', e.shield ? `shield ${qt(e.shield, k)}` : ''].filter(Boolean).join(' and ');
       return `ends ${e.what === 'bad' ? 'every bad status' : full(e.what)}${toTxt(e.to)}${gain ? `; ${gain} for each ${e.per === 'copy' ? 'copy' : e.per === 'kind' ? 'kind' : 'one'} ended${e.gainTo === 'self' ? ' (to you)' : ''}` : ''}`;
     }
     case 'spread': return `copies the target's ${full(e.stack)} to its neighbours`;
-    case 'if': return `${condText(e.cond).startsWith('a foe with') ? 'against ' : 'if '}${condText(e.cond)}: ${e.then.map(x => effText(x, type)).join(', ')}${e.else?.length ? ' else ' + e.else.map(x => effText(x, type)).join(', ') : ''}`;
-    case 'onKill': return `on a kill: ${[...e.then.map(x => effText(x, type)), e.carry ? 'the hit carries on to the next foe in reach' : '', e.keepStealth ? 'you stay hidden' : ''].filter(Boolean).join(', ')}`;
+    case 'if': return `${condText(e.cond).startsWith('a foe with') ? 'against ' : 'if '}${condText(e.cond)}: ${e.then.map(x => effText(x, type, k)).join(', ')}${e.else?.length ? ' else ' + e.else.map(x => effText(x, type, k)).join(', ') : ''}`;
+    case 'onKill': return `on a kill: ${[...e.then.map(x => effText(x, type, k)), e.carry ? 'the hit carries on to the next foe in reach' : '', e.keepStealth ? 'you stay hidden' : ''].filter(Boolean).join(', ')}`;
     case 'executeBelow': return `kills outright a foe under ${pct(e.share)} HP`;
     case 'cooldowns': return `${e.to === 'self' ? 'your other cooldowns' : "the ally's cooldowns"} ${e.delta > 0 ? '+' : ''}${e.delta}`;
     case 'extraTurn': return 'ally acts again';
@@ -155,7 +161,7 @@ export function condText(c: Condition): string {
     case 'not': return `not ${condText(c.cond)}`;
   }
 }
-const hitModText = (m: HitMod): string => {
+const hitModText = (m: HitMod, k?: CoinsFn): string => {
   switch (m.k) {
     case 'moreVs': return `+${pct(m.more)} vs ${condText(m.cond)}`;
     case 'morePerBad': return `+${pct(m.more)} per bad status${m.consume ? ', ends them' : ''}`;
@@ -163,7 +169,7 @@ const hitModText = (m: HitMod): string => {
     case 'desperate': return `up to +${pct(m.upTo)} by your HP lost`;
     case 'payback': return `up to +${pct(m.upTo)} by damage taken since your last turn`;
     case 'perSelf': return `+${pct(m.more)} per ${m.status === 'riposte' ? 'turn of Riposte' : full(m.status)} on you${m.end ? ', ends it' : ''}`;
-    case 'whileStealth': return `${pct(m.power)} from Stealth`;
+    case 'whileStealth': return `${qt(m.power, k)} from Stealth`;
     case 'crit': return `+${pct(m.add)} crit`;
     case 'increased': return `+${pct(m.inc)} increased${m.cond ? ' vs ' + condText(m.cond) : ''}`;
   }
@@ -172,21 +178,25 @@ const hitModText = (m: HitMod): string => {
 /** D-0219: each mod on the ability with what it does, one a line: "✦ Frosty: deals Frost instead of Physical; 10% more damage" */
 export const modLines = (ab: Ability, indent: string): string[] => modDetails(ab).map(m => `${indent}✦ ${m.name}: ${m.text}`);
 
-/** where: the card's ranks and target as text (the CLI's "r1-3→foe r1-2"); the GUI passes its own, the rank circles showing the ranks */
-export function describe(ab: Ability, where: (from: Ability['from'], t: Ability['target']) => string = (from, t) => `r${ranks(from)}→${targetText(t)}`): string {
+/**
+ * where: the card's ranks and target as text (the CLI's "r1-3→foe r1-2"); the GUI passes its own, the rank circles showing the ranks.
+ * u: the merc holding it: each number shows its own coins ("🪙10 Phys", "Bleed 🪙3×3", D-0255); without one (a foe, a budget table) the % form.
+ */
+export function describe(ab: Ability, where: (from: Ability['from'], t: Ability['target']) => string = (from, t) => `r${ranks(from)}→${targetText(t)}`, u?: Unit): string {
+  const k: CoinsFn = u?.side === 'merc' ? q => numberCoins(u, ab, q) : undefined;
   if (ab.rider) { // a support card: its own part, then the attack it brings from the attack's own ranks (D-0121 → D-0173)
     const { rider, cost, ...atk } = ab;
     const w = where(ab.from, rider.target);
-    return [`${w ? w + ': ' : ''}${rider.effects.map(e => effText(e)).join(', ')}`, `+ attack ${describe({ ...atk, from: rider.atkFrom ?? ab.from }, where)}`, costText(cost)].filter(Boolean).join(' · ');
+    return [`${w ? w + ': ' : ''}${rider.effects.map(e => effText(e, undefined, k)).join(', ')}`, `+ attack ${describe({ ...atk, from: rider.atkFrom ?? ab.from }, where, u)}`, costText(cost)].filter(Boolean).join(' · ');
   }
   const parts = [where(ab.from, ab.target)];
   if (ab.hit) {
     const h = ab.hit;
     const extra = [h.hits && h.hits > 1 ? `×${h.hits}` : '', h.splash ? `, ${pct(h.splash)} of it to the foe beside` : '', h.chain ? `, then ${h.chain.slice(1).map(pct).join('/')} of it to the foes behind` : ''].join('');
-    const mods = (h.mods ?? []).map(hitModText).join(', ');
-    parts.push(`${h.dmg != null ? h.dmg : pct(h.power)} ${TYPE[h.type] ?? h.type}${extra}${mods ? ' (' + mods + ')' : ''}`);
+    const mods = (h.mods ?? []).map(m => hitModText(m, k)).join(', ');
+    parts.push(`${h.dmg != null ? h.dmg : qt(h.power, k)} ${TYPE[h.type] ?? h.type}${extra}${mods ? ' (' + mods + ')' : ''}`);
   }
-  if (ab.effects.length) parts.push(ab.effects.map(e => effText(e, ab.hit?.type)).join(', '));
+  if (ab.effects.length) parts.push(ab.effects.map(e => effText(e, ab.hit?.type, k)).join(', '));
   const cost = costText(ab.cost);
   if (cost) parts.push(cost);
   return parts.filter(Boolean).join(' · ');
@@ -202,7 +212,7 @@ function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): strin
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
     const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
     const est = estLine(abilityEstimate(u, ab, state));
-    return `    ${why ? '✗' : '•'} ${ab.name}${ab.base ? ` (${ab.base})` : ''}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab)}${est ? ` · ${est}` : ''}`;
+    return `    ${why ? '✗' : '•'} ${ab.name}${ab.base ? ` (${ab.base})` : ''}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab, undefined, u)}${est ? ` · ${est}` : ''}`;
   });
 }
 
@@ -236,7 +246,7 @@ export function detailLines(u: Unit, ab: Ability, state?: GameState | null, targ
 export function choiceLine(state: GameState, c: Choice, n: number): string {
   const p = c.preview, bits: string[] = [];
   const name = (id: string): string => state.fight?.units[id]?.name ?? id;
-  if (p?.coins != null && (p.est || p.healEst || p.shieldEst)) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}`);
+  if (p?.coins != null) bits.push(`${p.coins}🪙@${pct(p.headsPct ?? 0)}${p.coinsText ? ` [${p.coinsText}]` : ''}`); // the GUI preview's coins and their source (D-0218, D-0255)
   if (p?.estBy && Object.keys(p.estBy).length > 1) { // D-0212: range and average, all hits summed
     const rs = Object.entries(p.estBy);
     const same = rs.every(([, r]) => rangeText(r) === rangeText(rs[0]![1]));

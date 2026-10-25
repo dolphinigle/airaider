@@ -5,13 +5,13 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { Ability, DamageType, Effect, EffectTo, HitSpec, StackKind, Targeting, Unit } from '../types';
 import {
-  BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, STACK_TYPE, active, alive, ceil, emit, getState, hasState, hasTok, lineUnits,
+  BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, STACK_TYPE, STATUS_WORD, active, alive, ceil, emit, getState, hasState, hasTok, lineUnits,
   onLine, order, other, plusHeld, rankOf, setOrder, tokPot, uniqueName, type Ctx,
 } from './core';
 import { H } from './hooks';
 import { expectedMercHp } from '../data/hp';
 import {
-  NO_BUFFS, addShield, addStress, applyDamage, checkEnd, coinsFor, cond, die, finish, flip, flipText, guardMult, headsChance, healUnit, offense,
+  NO_BUFFS, addShield, addStress, applyDamage, checkEnd, coinsFor, coinsOf, cond, die, finish, flip, flipText, guardMult, headsChance, healUnit, offense,
   type Buffs, type Flip,
 } from './damage';
 import {
@@ -27,9 +27,12 @@ interface Act {
   ts: TargetSet;
   shown: boolean;
   b: Buffs;
-  coins: number;
-  flip: Flip | null;      // the first flip: heals, shields and flip-based potencies reuse it
-  pre: Record<string, number>;  // per target: the hit before the cap and the target's Defense (stack potency basis)
+  coins: number;          // the merc's coins for the card (D-0069); each number flips its own share of them (D-0255)
+  p: number;              // the card's heads chance, for every flip it makes
+  crit: boolean;          // a hit crit: every coin of every flip this action makes is heads (D-0092, D-0255)
+  flip: Flip | null;      // the first hit flip (the carry-on swing reuses it)
+  pre: Record<string, number>;  // per target: the hit before the cap and the target's Defense (foe stack potency basis)
+  sc: Record<string, number>;   // per target: what scales a merc's hit-based stack after its flip, read at the first hit (splash share × offense, D-0255)
   took: Record<string, string>; // target → the guard that took it
   touched: Set<string>;   // targets attacked (first hit seen)
   gm: Record<string, number>;   // per target: Block / Vulnerable multiplier, read at the first hit
@@ -49,10 +52,10 @@ export const foeHit = (u: Unit, hit?: HitSpec): number => hit?.dmg ?? (hit?.powe
 const mainHitOf = (u: Unit): HitSpec | undefined => u.abilities.find(a => a.hit)?.hit;
 const DMG_TYPES: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
 
-/** a card with no hit still flips its coins when something in it scales with the flip */
+/** a merc card with no hit still flips coins when a number in it has coins (D-0255: each its own flip) */
 export function needsFlip(effs: Effect[]): boolean {
   return effs.some(e =>
-    ((e.k === 'heal' || e.k === 'shield' || e.k === 'hurt') && e.power != null) || e.k === 'stack' || e.k === 'cashIn' ||
+    ((e.k === 'heal' || e.k === 'shield' || e.k === 'hurt') && e.power != null) || (e.k === 'stack' && e.flat == null) || e.k === 'cashIn' ||
     (e.k === 'state' && e.state === 'frostguard') || (e.k === 'state' && e.state === 'guarded' && !!e.guardShield) ||
     (e.k === 'if' && (needsFlip(e.then) || needsFlip(e.else ?? []))) || (e.k === 'onKill' && needsFlip(e.then)));
 }
@@ -119,22 +122,17 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
   const flips = u.side === 'merc' && (attack || needsFlip(ab.effects));
   const b = takeBuffs(c, u, attack, flips);
   const act: Act = {
-    u, ab, card: ab.target, ts, shown: !!o.shown, b, coins: coinsFor(u, ab), flip: null, pre: {}, took: {}, touched: new Set(), gm: {}, missed: new Set(),
+    u, ab, card: ab.target, ts, shown: !!o.shown, b, coins: coinsFor(u, ab), p: u.side === 'merc' ? headsChance(c, u, b.bless, ab, attack ? mainU : undefined) : 0, crit: false,
+    flip: null, pre: {}, sc: {}, took: {}, touched: new Set(), gm: {}, missed: new Set(),
     shockDone: new Set(), dealt: 0, kills: [], spread: {}, selfGot: new Set(), ...(o.dir ? { dir: o.dir } : {}),
   };
   for (const e of ab.effects) if (e.k === 'spread' && mainU) act.spread[e.stack] = mainU.stacks.filter(s => s.kind === e.stack).map(s => ({ potency: s.potency, count: s.count }));
   for (const e of ab.effects) if (e.k === 'step' && e.first) selfStep(c, u, e.dir, e.n ?? 1, o.dir);
 
-  if (ab.hit) {
-    doHits(c, act);
-  } else if (flips) {
-    const x = flip(c, act.coins, headsChance(c, u, b.bless, ab), 0, ab.coin);
-    act.flip = x;
-    emit(c, { t: 'flip', unit: u.id, coins: x.coins, heads: x.heads, crit: false, text: flipText(u, x) });
-  }
+  if (ab.hit) doHits(c, act); // a no-hit card's numbers each flip their own coins as they resolve (D-0255)
   applyEffects(c, act, ab.effects, null, defaultTo(ab.target));
   if (ab.rider && o.ally && active(c.f, u)) {
-    const sub: Act = { ...act, card: ab.rider.target, ts: o.ally, took: {}, missed: new Set(), pre: {} };
+    const sub: Act = { ...act, card: ab.rider.target, ts: o.ally, took: {}, missed: new Set(), pre: {}, sc: {} };
     applyEffects(c, sub, ab.rider.effects, null, defaultTo(ab.rider.target));
   }
   if (attack) afterAttack(c, act);
@@ -161,27 +159,28 @@ function doHits(c: Ctx, act: Act): void {
   const sp = hit.mods?.find(m => m.k === 'whileStealth');
   const power = sp && sp.k === 'whileStealth' && hasState(u, 'stealth') ? sp.power : hit.power;
   const critAdd = (hit.mods ?? []).reduce((s, m) => s + (m.k === 'crit' ? m.add : 0), 0);
-  const p = headsChance(c, u, b.bless, ab, mainU);
   if (u.side === 'merc' && mainU?.side === 'foe' && hasTok(mainU, 'cursed')) spendTok(c, mainU, 'cursed'); // D-0230: the Cursed foe's copy goes with the flip it helped
   for (let h = 0; h < (hit.hits ?? 1); h++) {
     let x: Flip;
-    if (u.side === 'merc') {
-      x = flip(c, act.coins, p, b.keenPlus ? 1 : P.mercCrit + (H(u).crit ?? 0) + (u.hp < u.maxHp / 2 ? H(u).critBelowHalf ?? 0 : 0) + b.keen + critAdd, ab.coin); // D-0092: 5% per hit
+    if (u.side === 'merc') { // D-0255: round(power × coins) coins, each heads 1 damage; after a crit, the card's later hits are all heads too
+      const n = coinsOf(power, act.coins);
+      x = act.crit ? { coins: n, heads: n, crit: true } : flip(c, n, act.p, b.keenPlus ? 1 : P.mercCrit + (H(u).crit ?? 0) + (u.hp < u.maxHp / 2 ? H(u).critBelowHalf ?? 0 : 0) + b.keen + critAdd, ab.coin); // D-0092: 5% per hit
       emit(c, { t: 'flip', unit: u.id, coins: x.coins, heads: x.heads, crit: x.crit, text: flipText(u, x) });
+      if (x.crit) act.crit = true;
     } else {
       x = { coins: 0, heads: 0, crit: !act.shown && R.chance(c.s.rng, b.keenPlus ? 1 : (u.crit ?? P.foeCrit) + b.keen) }; // never on a shown hit (D-0203); Deadly is baked into crit
     }
     act.flip ??= x;
-    act.ts.ids.forEach((id, i) => strike(c, act, c.f.units[id]!, act.ts.shares[i] ?? 1, x, power));
+    act.ts.ids.forEach((id, i) => strike(c, act, c.f.units[id]!, act.ts.shares[i] ?? 1, x));
   }
   const carry = ab.effects.find(e => e.k === 'onKill' && e.carry);
   if (carry && act.kills.length && act.flip && active(c.f, u)) {
     const nx = targetSets(c, u, ab)[0];
-    if (nx) { emit(c, { t: 'info', text: 'The swing carries on!' }); strike(c, act, c.f.units[nx.main ?? nx.ids[0]!]!, 1, act.flip, power); }
+    if (nx) { emit(c, { t: 'info', text: 'The swing carries on!' }); strike(c, act, c.f.units[nx.main ?? nx.ids[0]!]!, 1, act.flip); }
   }
 }
 
-function strike(c: Ctx, act: Act, t0: Unit, share: number, x: Flip, power: number): void {
+function strike(c: Ctx, act: Act, t0: Unit, share: number, x: Flip): void {
   const { u, ab, b } = act, hit = ab.hit!;
   const single = (ab.target.area ?? 'one') === 'one';
   const t = single && t0.side !== u.side ? guardOf(c, t0, u) : t0;
@@ -212,8 +211,9 @@ function strike(c: Ctx, act: Act, t0: Unit, share: number, x: Flip, power: numbe
       act.gm[t.id] = gm;
     }
   } else gm = act.gm[t.id] ?? 1;
-  const base = (u.side === 'merc' ? x.heads * power * P.hit : foeHit(u, hit)) * share * (1 + b.emp);
+  const base = (u.side === 'merc' ? x.heads * P.hit : foeHit(u, hit)) * share * (1 + b.emp); // D-0255: the merc's flip already holds the power
   const pre = offense(c, u, ab, hit, t, base, b, u.side === 'foe' && x.crit);
+  if (u.side === 'merc') act.sc[t.id] ??= share * offense(c, u, ab, hit, t, 1, b, false); // D-0255: what still scales a hit-based stack after its own flip
   const shock = !act.shockDone.has(t.id) && t.stacks.some(s => s.kind === 'shocked');
   const r = finish(u, t, hit.type as DamageType, pre, { shown: act.shown, gmult: gm, shock });
   act.pre[t.id] = (act.pre[t.id] ?? 0) + pre;
@@ -245,11 +245,23 @@ function targetsFor(c: Ctx, act: Act, to: EffectTo, focus: Unit | null): Unit[] 
   }
 }
 
-const heads = (act: Act): number => act.flip?.heads ?? 0;
-function amountOf(act: Act, a: { power?: number; flat?: number; maxHpShare?: number }, t: Unit): number {
+/** D-0255: one number's own flip on a merc card: round(q × coins) coins at the card's heads chance and coin mods, all heads after a hit crit */
+function ownFlip(c: Ctx, act: Act, q: number, what: string): number {
+  const n = coinsOf(q, act.coins);
+  const x: Flip = act.crit ? { coins: n, heads: n, crit: true } : flip(c, n, act.p, 0, act.ab.coin);
+  emit(c, { t: 'flip', unit: act.u.id, coins: x.coins, heads: x.heads, crit: x.crit, for: what, text: flipText(act.u, x, what) });
+  return x.heads;
+}
+/** an effect's flip, made once on first use (shared by all its targets, like the hit's) */
+const lazyFlip = (c: Ctx, act: Act, q: number | undefined, what: string): (() => number) => {
+  let h: number | undefined;
+  return () => (h ??= act.u.side === 'merc' && q != null ? ownFlip(c, act, q, what) : 0);
+};
+/** `hd`: the effect's own heads (D-0255) */
+function amountOf(act: Act, a: { power?: number; flat?: number; maxHpShare?: number }, t: Unit, hd: () => number): number {
   const { u, b } = act;
   let v = 0;
-  if (a.power != null) v += u.side === 'merc' ? heads(act) * a.power * P.hit : a.power * P.foeHealUnit * u.maxHp;
+  if (a.power != null) v += u.side === 'merc' ? hd() * P.hit : a.power * P.foeHealUnit * u.maxHp;
   if (a.flat != null) v += a.flat;
   v *= 1 + b.emp;
   if (a.maxHpShare != null) v += a.maxHpShare * t.maxHp;
@@ -271,26 +283,29 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
     switch (e.k) {
       case 'token': each(t => giveToken(c, act, t, e)); break;
       case 'state': each(t => giveState(c, act, t, e)); break;
-      case 'stack': each(t => giveStack(c, act, t, e.stack, e)); break;
+      case 'stack': { const hd = lazyFlip(c, act, stackShare(act, e.stack, e), STATUS_WORD[e.stack]); each(t => giveStack(c, act, t, e.stack, e, hd)); break; }
       case 'elementStack': {
         const type = ab.hit?.type;
-        if (type && type in ELEMENT_STACK) each(t => giveStack(c, act, t, ELEMENT_STACK[type as DamageType], { share: e.share }));
+        if (type && type in ELEMENT_STACK) {
+          const k = ELEMENT_STACK[type as DamageType], hd = lazyFlip(c, act, stackShare(act, k, e), STATUS_WORD[k]);
+          each(t => giveStack(c, act, t, k, { share: e.share }, hd));
+        }
         break;
       }
-      case 'heal': each(t => {
-        let a = amountOf(act, e, t);
+      case 'heal': { const hd = lazyFlip(c, act, e.power, 'heal'); each(t => {
+        let a = amountOf(act, e, t, hd);
         if (e.triage) a *= 1 + e.triage * (1 - t.hp / t.maxHp);
         if (e.desperate) a *= 1 + e.desperate * (1 - u.hp / u.maxHp);
         a *= Math.max(0, 1 + (H(u).incHealGiven ?? 0));
         const r = healUnit(c, u, t, Math.min(a, healCap(act, t, e.to)));
         if (e.overflowShield && r.over > 0) addShield(c, u, t, r.over * e.overflowShield);
-      }); break;
-      case 'shield': each(t => addShield(c, u, t, Math.min(amountOf(act, e, t) * Math.max(0, 1 + (H(u).incShieldGiven ?? 0)), healCap(act, t, e.to)))); break;
-      case 'hurt': each(t => {
-        const pre = offense(c, u, ab, undefined, t, amountOf(act, e, t), NO_BUFFS, false);
+      }); break; }
+      case 'shield': { const hd = lazyFlip(c, act, e.power, 'shield'); each(t => addShield(c, u, t, Math.min(amountOf(act, e, t, hd) * Math.max(0, 1 + (H(u).incShieldGiven ?? 0)), healCap(act, t, e.to)))); break; }
+      case 'hurt': { const hd = lazyFlip(c, act, e.power, `${e.type} damage`); each(t => {
+        const pre = offense(c, u, ab, undefined, t, amountOf(act, e, t, hd), NO_BUFFS, false);
         const r = finish(u, t, e.type, pre, { shown: act.shown, gmult: 1, shock: false });
         applyDamage(c, u, t, r.dmg, { type: e.type, direct: true });
-      }); break;
+      }); break; }
       case 'leechHit': if (act.dealt > 0) healUnit(c, u, u, act.dealt * e.share); break;
       case 'step': if (!e.first) selfStep(c, u, e.dir, e.n ?? 1, act.dir); break;
       case 'push': case 'pull': {
@@ -382,10 +397,12 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
   }
 }
 
+/** cash-in: per status removed, heal / shield power; a merc flips round(power × n × coins) for the total (D-0255) */
 function gain(c: Ctx, act: Act, t: Unit, e: { heal?: number; shield?: number }, n: number): void {
-  const unitAmt = act.u.side === 'merc' ? heads(act) * P.hit * (1 + act.b.emp) : P.foeHealUnit * act.u.maxHp;
-  if (e.heal) healUnit(c, act.u, t, Math.min(unitAmt * e.heal * n, healCap(act, t, undefined)));
-  if (e.shield) addShield(c, act.u, t, Math.min(unitAmt * e.shield * n, healCap(act, t, undefined)));
+  const merc = act.u.side === 'merc', emp = merc ? 1 + act.b.emp : 1, foeUnit = P.foeHealUnit * act.u.maxHp;
+  const amt = (q: number, what: string): number => (merc ? ownFlip(c, act, q * n, what) * P.hit * emp : foeUnit * q * n);
+  if (e.heal) healUnit(c, act.u, t, Math.min(amt(e.heal, 'heal'), healCap(act, t, undefined)));
+  if (e.shield) addShield(c, act.u, t, Math.min(amt(e.shield, 'shield'), healCap(act, t, undefined)));
 }
 
 type TokenEff = Extract<Effect, { k: 'token' }>;
@@ -418,8 +435,9 @@ function giveState(c: Ctx, act: Act, t: Unit, e: StateEff): void {
   if (e.state === 'riposte') potency ??= u.side === 'merc' ? (turns <= 1 ? P.riposte1 : P.riposte2) : P.foeRiposte; // D-0204 F12
   if (e.state === 'leech') potency ??= P.leechShare;
   if (e.state === 'riposte' && u.side === 'foe') potency = e.potency ?? P.foeRiposte * foeHit(u, mainHitOf(u)); // foe cards: a flat number
-  if (e.state === 'frostguard') potency = u.side === 'merc' ? ceil((e.potency ?? P.dotShare) * heads(act) * P.hit) : e.potency ?? ceil(P.foeDotShare * foeHit(u, mainHitOf(u))); // merc: a share flipped at cast
-  const guardShield = e.guardShield ? (u.side === 'merc' ? e.guardShield * heads(act) * P.hit : e.guardShield * P.foeHealUnit * u.maxHp) : undefined;
+  // D-0255: a merc's Frostguard potency and guard shield are their own flips at cast (round(share × coins) coins), potency at least 1
+  if (e.state === 'frostguard') potency = u.side === 'merc' ? Math.max(1, ownFlip(c, act, e.potency ?? P.dotShare, 'Frostguard')) * P.hit : e.potency ?? ceil(P.foeDotShare * foeHit(u, mainHitOf(u)));
+  const guardShield = e.guardShield ? (u.side === 'merc' ? ownFlip(c, act, e.guardShield, 'guard shield') * P.hit : e.guardShield * P.foeHealUnit * u.maxHp) : undefined;
   addState(c, t, e.state, turns, {
     potency, source: u.id, survive: e.survive, then: e.then,
     ...(guardShield ? { guardShield } : {}), ...(e.state === 'riposte' && u.side === 'merc' ? { coins: act.coins } : {}),
@@ -441,18 +459,27 @@ function retarget(c: Ctx, side: 'merc' | 'foe'): void {
   }
 }
 
-function giveStack(c: Ctx, act: Act, t: Unit, k: StackKind, e: { share?: number; of?: 'hit' | 'flip100' | 'heal100'; flat?: number; count?: number }): void {
+type StackEff = { share?: number; of?: 'hit' | 'flip100' | 'heal100'; flat?: number; count?: number };
+/** a stack's share: the merc's coins for it (D-0255) or the foe's share of its hit */
+const stackShare = (act: Act, k: StackKind, e: StackEff): number | undefined =>
+  e.flat != null ? undefined : e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : act.u.side === 'foe' ? P.foeDotShare : P.dotShare);
+/** what a stack is sized on: the card's hit, or a full flip (no-hit cards, Regen, `of`) */
+export const stackBasis = (ab: Pick<Ability, 'hit'>, k: StackKind, e: { of?: string }): string => e.of ?? (k === 'regen' || !ab.hit ? 'flip100' : 'hit');
+/** `hd`: a merc stack's own heads (D-0255) */
+function giveStack(c: Ctx, act: Act, t: Unit, k: StackKind, e: StackEff, hd: () => number): void {
   const { u } = act;
   if (t.dead || t.corpse) return;
   let raw: number;
   if (e.flat != null) raw = e.flat;
-  else {
-    const share = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : u.side === 'foe' ? P.foeDotShare : P.dotShare);
-    const basis = e.of ?? (k === 'regen' || !act.ab.hit ? 'flip100' : 'hit');
-    if (basis === 'hit') raw = share * (act.pre[t.id] ?? 0); // the ability's actual hit on that target (E-0017 rule 2)
-    else raw = share * (u.side === 'merc' ? heads(act) * P.hit * (1 + act.b.emp) : k === 'regen' ? P.foeRegen * u.maxHp : foeHit(u, mainHitOf(u)));
+  else if (u.side === 'merc') { // D-0255: heads of its own flip, at least 1 when it lands (replaces D-0178's 0 heads = none)
+    raw = Math.max(1, hd()) * P.hit * (1 + act.b.emp);
+    if (stackBasis(act.ab, k, e) === 'hit') raw *= act.sc[t.id] ?? 1; // a hit-based stack keeps the hit's splash share, Strength / Weak and damage mods (D-0255, D-0258)
+  } else {
+    const share = stackShare(act, k, e)!;
+    if (stackBasis(act.ab, k, e) === 'hit') raw = share * (act.pre[t.id] ?? 0); // the foe's actual hit on that target (E-0017 rule 2)
+    else raw = share * (k === 'regen' ? P.foeRegen * u.maxHp : foeHit(u, mainHitOf(u)));
   }
-  if (raw <= 0) return; // 0 heads, no stack (D-0178)
+  if (raw <= 0) return;
   const potency = BAD_STACKS.has(k) ? cutPotency(t, k, raw) : ceil(raw);
   const count = (e.count ?? P.dotCount) + (act.b.ling ? 1 : 0);
   if (t.side !== u.side && BAD_STACKS.has(k) && wardStops(c, t, k)) return;
@@ -511,9 +538,9 @@ export function riposte(c: Ctx, h: Unit, att: Unit): void {
   let base: number;
   if (!st) { const mh = mainHitOf(h); base = pot * (h.baseHit ?? foeHit(h, mh) * (mh?.hits ?? 1)); } // Riposting: a share of its 1★ body's hit (enemies.md)
   else if (h.side === 'merc') {
-    const x = flip(c, st?.coins ?? coinsFor(h, { skill: 'Generic' }), headsChance(c, h, 0, undefined, att), 0);
-    emit(c, { t: 'flip', unit: h.id, coins: x.coins, heads: x.heads, crit: false, text: flipText(h, x) });
-    base = x.heads * pot * P.hit;
+    const x = flip(c, coinsOf(pot, st?.coins ?? coinsFor(h, { skill: 'Generic' })), headsChance(c, h, 0, undefined, att), 0); // D-0255: round(power × the stored coins)
+    emit(c, { t: 'flip', unit: h.id, coins: x.coins, heads: x.heads, crit: false, for: 'Riposte', text: flipText(h, x, 'Riposte') });
+    base = x.heads * P.hit;
   } else base = pot; // a foe's Riposte state is a flat number
   const pre = offense(c, h, { skill: 'Generic' }, undefined, att, base, NO_BUFFS, false);
   const shock = att.stacks.some(s => s.kind === 'shocked');

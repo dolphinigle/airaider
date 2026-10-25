@@ -209,9 +209,9 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
             if (!a) return <div key={i} className="ms-slot empty">empty slot</div>;
             const off = equipC(a.id);
             return (
-              <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={abTitle(a, describe(a))} {...pressHandlers(openInfo, { u, ab: a })}>
+              <div key={a.id} className={`ms-slot ${swap === a.id ? 'swap' : ''} ${live ? 'live' : ''}`} onClick={() => live && setSwap(swap === a.id ? null : a.id)} title={abTitle(a, describe(a, u))} {...pressHandlers(openInfo, { u, ab: a })}>
                 <span className="mss-ico emo">{abilityIcon(a)}</span>
-                <div className="mss-main"><b>{a.name}</b><Reach ab={a} sm /><ModBadge ab={a} names className="mss-mods" /><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}<AttrTag ab={a} u={u} /></small><EstTag u={u} ab={a} /><span className="mss-d">{describe(a)}</span></div>
+                <div className="mss-main"><b>{a.name}</b><Reach ab={a} sm /><ModBadge ab={a} names className="mss-mods" /><small><span className="emo">{skillEmo(a.rider?.skill ?? a.skill)}</span> {skillLabel(a)}<AttrTag ab={a} u={u} /></small><EstTag u={u} ab={a} /><span className="mss-d">{describe(a, u)}</span></div>
                 {off && <button className="mss-x" title="Unequip" onClick={e => { e.stopPropagation(); onPick(off); }}>✕</button>}
                 <InfoDot req={{ u, ab: a }} className="mss-i" />
               </div>
@@ -223,7 +223,7 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
           {known.map(a => {
             const can = live && (!!swap || !!equipC(a.id));
             return (
-              <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} aria-disabled={!can} onClick={() => can && clickKnown(a)} title={abTitle(a, describe(a))} {...pressHandlers(openInfo, { u, ab: a })}>
+              <button key={a.id} className={`ms-ab ${can ? 'can' : ''} ${swap ? 'swapping' : ''}`} aria-disabled={!can} onClick={() => can && clickKnown(a)} title={abTitle(a, describe(a, u))} {...pressHandlers(openInfo, { u, ab: a })}>
                 <span className="emo">{abilityIcon(a)}</span><span className="msa-n">{a.name}<AttrTag ab={a} u={u} /> <ModBadge ab={a} tip={false} /> <EstTag u={u} ab={a} /></span><Reach ab={a} sm /><small>{swap ? 'swap in' : can ? 'equip' : skillLabel(a)}</small><InfoDot req={{ u, ab: a }} />
               </button>
             );
@@ -334,7 +334,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
                           <span className="pc-ico emo">{skillEmo(k.name)}</span>
                           <span className="pc-name">{k.name}<AttrTag skill={k.name} /></span>
                           <span className="stars">{stars(k.star)}</span>
-                          {first ? cards.map(a => <span key={a.id} className="pc-abs" title={abTitle(a, describe(a))}><span><span className="emo">{abilityIcon(a)}</span> <b>{a.name}</b> <InfoDot req={{ u, ab: a }} /></span><Reach ab={a} sm /><EstTag u={u} ab={a} /><small>{describe(a)}</small><ModList ab={a} /></span>) : <span className="pc-abs"><span>check skill: coins on its checks, starts at Lv {u.level - 1}</span></span>}
+                          {first ? cards.map(a => <span key={a.id} className="pc-abs" title={abTitle(a, describe(a, u))}><span><span className="emo">{abilityIcon(a)}</span> <b>{a.name}</b> <InfoDot req={{ u, ab: a }} /></span><Reach ab={a} sm /><EstTag u={u} ab={a} /><small>{describe(a, u)}</small><ModList ab={a} /></span>) : <span className="pc-abs"><span>check skill: coins on its checks, starts at Lv {u.level - 1}</span></span>}
                           <span className="pc-go">{c ? 'Learn' : '—'}</span>
                         </button>
                       );
@@ -391,7 +391,7 @@ export function RecruitSheet({ u, m, pose = 'idle' }: { u: Unit; m: Manifest | n
         <div className="ms-traits">{(u.mods ?? []).map(t => <span key={t} className={`ms-trait sm k-${TRAITS[t]?.kind ?? 'x'}`} title={TRAITS[t]?.text}><span className="emo">{TRAITS[t]?.emoji ?? '•'}</span>{t}</span>)}</div>
         {u.abilities.length > 0 && ( // the abilities it shows now; the rest stay hidden until skill levels reveal them (D-0104)
           <div className="rs-abs">{u.abilities.map(a => (
-            <span key={a.id} className="rs-ab" title={abTitle(a, describe(a))} {...pressHandlers(openInfo, { u, ab: a })}>
+            <span key={a.id} className="rs-ab" title={abTitle(a, describe(a, u))} {...pressHandlers(openInfo, { u, ab: a })}>
               <span className="emo">{abilityIcon(a)}</span>{a.name}<AttrTag ab={a} u={u} /> <ModBadge ab={a} tip={false} /> <EstTag u={u} ab={a} /> <InfoDot req={{ u, ab: a }} /><Reach ab={a} sm />
             </span>
           ))}</div>
@@ -770,7 +770,7 @@ function LevelReveal({ r, m, onDone }: { r: Extract<Reveal, { k: 'level' }>; m: 
           {beat > coins.length + 1 && fresh.length > 0 && (
             <div className="lv-new">
               <div className="lv-new-h">New abilities</div>
-              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={abTitle(x, describe(x))} {...pressHandlers(openInfo, { u: a, ab: x })}><span className="emo">{abilityIcon(x)}</span><b>{x.name}<AttrTag ab={x} u={a} /> <InfoDot req={{ u: a, ab: x }} /></b><Reach ab={x} sm /><EstTag u={a} ab={x} /><small>{describe(x)}</small><ModList ab={x} /><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
+              <div className="lv-new-row">{fresh.map((x, i) => <div key={x.id} className="lv-ab" style={{ '--i': i } as CSSProperties} title={abTitle(x, describe(x, a))} {...pressHandlers(openInfo, { u: a, ab: x })}><span className="emo">{abilityIcon(x)}</span><b>{x.name}<AttrTag ab={x} u={a} /> <InfoDot req={{ u: a, ab: x }} /></b><Reach ab={x} sm /><EstTag u={a} ab={x} /><small>{describe(x, a)}</small><ModList ab={x} /><em className={a.equipped.includes(x.id) ? 'eq' : 'kn'}>{a.equipped.includes(x.id) ? 'equipped' : 'known: swap it in at the Barracks (merc sheet)'}</em></div>)}</div>
             </div>
           )}
           <div className="rv-hint">{beat >= coins.length + 3 ? 'Click to continue' : 'Click to skip'}</div>

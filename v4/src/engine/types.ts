@@ -80,7 +80,7 @@ export interface StateInst {
   potency?: number;     // riposte: share of a hit; frostguard: Chilled potency (flipped at cast); leech: share
   source?: string;      // unit id: the guard for 'guarded', the applier otherwise
   survive?: number;     // stealth: damaging actions it survives (Lasting Hide 1)
-  guardShield?: number; // guarded: the guard gains this × the ability's flip as shield per attack it takes for the ward (Guard Ally and Brace)
+  guardShield?: number; // guarded: the shield the guard gains per attack it takes for the ward, flipped at cast (D-0255) (Guard Ally and Brace)
   then?: Effect[];      // hangover when it ends (Stress-Proof Drink → 1 Weak)
   coins?: number;       // riposte (merc): coins flipped when it strikes back
   fresh?: boolean;      // gained during the holder's own turn: skips that turn's end tick
@@ -124,11 +124,11 @@ export interface Targeting {
 }
 
 /**
- * The hit: one coin flip per hit, shared by every target of that hit (E-0012). Mercs: heads × power × P.hit; foes: `dmg` flat.
- * Heals and shields in `effects` reuse the same flip (heads × their power × P.hit).
+ * The hit: one coin flip per hit, shared by every target of that hit (E-0012). Mercs: round(power × coins) coins, heads × P.hit (D-0255); foes: `dmg` flat.
+ * Heals, shields and ailments in `effects` flip their own coins the same way (D-0255).
  */
 export interface HitSpec {
-  power: number;           // merc: damage per head as a multiple of P.hit (1.1 = 110%); foes: kept for pricing
+  power: number;           // merc: the hit's coins as a share of the merc's coins (1.1 = 110%, D-0255); foes: kept for pricing
   dmg?: number;            // foe: fixed damage per target (level-scaled by the data port); overrides power
   type: DamageType | 'bloodline' | 'anyElement'; // 'bloodline' = the merc's Ancient Blood element; 'anyElement' = the type the main target defends worst against
   hits?: number;           // separate hits, each its own flip (Twin Strike 2 × 50%)
@@ -173,7 +173,7 @@ export type EffectTo = 'target' | 'main' | 'self' | 'allies' | 'otherAllies' | '
 
 /** The amount part shared by heal / shield / hurt: mercs scale the action's flip, foes use a flat number. */
 export interface Amount {
-  power?: number;          // merc: heads × power × P.hit (the action's flip; a card with no hit flips its own coins)
+  power?: number;          // merc: its own flip of round(power × coins) coins, heads × P.hit (D-0255)
   flat?: number;           // foe: fixed number (data port scales by level)
   maxHpShare?: number;     // a share of the RECEIVER's max HP (Shielded mod: 25% of its own HP)
 }
@@ -191,11 +191,11 @@ export type Effect =
       then?: Effect[] }                 // hangover on the receiver when its last copy goes (D-0204 F16)
   | { k: 'state'; state: StateKind; turns?: number; potency?: number; to?: EffectTo; chance?: number;
       survive?: number;                 // stealth: damaging actions it survives (Lasting Hide)
-      guardShield?: number;             // guarded: shield share per attack the guard takes for it (Guard Ally and Brace)
+      guardShield?: number;             // guarded: shield per attack the guard takes for it; merc: its own flip of round(guardShield × coins) (D-0255)
       then?: Effect[] }
   | { k: 'stack'; stack: StackKind; to?: EffectTo;
-      share?: number;                   // potency = ceil(share × this ability's actual hit on that target); default P.dotShare / P.shockedShare
-      of?: 'hit' | 'flip100' | 'heal100'; // potency basis: the actual hit (default), a 100%-power flip (no-hit cards, Poison All Foes), the heal flip at 100% (Regen)
+      share?: number;                   // merc: potency = heads of its own flip of round(share × coins) coins, at least 1 (D-0255); foe: share × its hit; default P.dotShare / P.shockedShare
+      of?: 'hit' | 'flip100' | 'heal100'; // foe potency basis; mercs ignore it (D-0255: every merc stack flips its own coins)
       flat?: number;                    // foe: fixed potency (35% of its hit, set by the data port)
       count?: number }                  // default P.dotCount; ignored for Shocked
   | { k: 'elementStack'; to?: EffectTo; share?: number } // the hit type's own status: Fire 🔥, Frost ❄, Lightning ⚡, Chaos ☠ (D-0204 F22; Ancient Blood breaths)
@@ -656,7 +656,7 @@ export type GameEvent =
   | { t: 'turn'; unit: string; text: string }
   | { t: 'lostTurn'; unit: string; why: 'stun' | 'frozen'; text: string }
   | { t: 'use'; unit: string; ability: string; targets: string[]; shown?: boolean; text: string }
-  | { t: 'flip'; unit: string; coins: number; heads: number; crit: boolean; text: string }
+  | { t: 'flip'; unit: string; coins: number; heads: number; crit: boolean; for?: string; text: string } // for: an extra flip's number (D-0255: 'Bleed', 'heal'); none = the hit
   | { t: 'miss'; unit: string; target: string; why: 'dodge' | 'cursed'; text: string }
   | { t: 'damage'; unit: string; source?: string; amount: number; type: DamageType; crit: boolean; absorbed: number; shocked: number; dot?: boolean; text: string }
   | { t: 'heal'; unit: string; source?: string; amount: number; text: string }

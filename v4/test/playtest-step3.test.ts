@@ -71,7 +71,7 @@ describe('a cleanse that hurts its ally (playtest: Cauterize Wounds burned clean
     expect(picks().length).toBe(0); // foe only at rank 1, everyone clean: nothing worth doing
     m3.stacks.push({ kind: 'bleed', potency: 2, count: 2, source: 'f' });
     expect(picks().length).toBe(1);
-    expect(picks()[0]!.preview!.note).toMatch(/hurts the ally \(20% Fire\)/);
+    expect(picks()[0]!.preview!.note).toMatch(/hurts the ally \(🪙2 Fire\)/); // D-0255: round(20% × 10 coins)
   });
 });
 

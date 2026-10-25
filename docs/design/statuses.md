@@ -12,8 +12,8 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 ## Landing (D-0178)
 
-- **A card's status keeps its kind whatever element the card deals; its size follows the damage** (D-0225): a Bleeding Cut turned to Fire still bleeds.
-- **A stack always lands.** The ability's own coin flip sets the potency; the count is fixed by the ability. Then resistance cuts the potency (rounded up, D-0169). 0 heads, no stack.
+- **A card's status keeps its kind whatever element the card deals** (D-0225); its size is its own flip (D-0255): a Bleeding Cut turned to Fire still bleeds.
+- **A stack always lands.** On a merc card the stack flips its own coins: round(its share × the merc's coins), each heads 1 potency, **at least 1** (D-0255). A stack that rides a hit keeps the hit's Strength / Weak, damage mods and splash share after its flip (D-0258); a coin-share question is open (D-0259, proposed). The count is fixed by the ability. Then resistance cuts the potency (rounded up, D-0169). A foe stack is a share of the foe's hit.
 - **A token or a bad state lands on a pure %:** the ability's chance (working: merc cards 100%, foe cards 60%, D-0204) minus the target's resistance, shown before the target is picked. **A forced move** (push, pull, Knocking) lands the same way against Move resistance (D-0207). Buffs, good states, a unit's own moves and ally swaps always land.
 
 ## Resistances (D-0179 → D-0181, D-0207), all %

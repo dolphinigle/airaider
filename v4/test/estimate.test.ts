@@ -94,11 +94,11 @@ describe('ability details (D-0212)', () => {
     const d = abilityDetails(m, ab, { state: s, target: 'f' });
     expect(d.coins!.n).toBe(10);
     expect(d.coins!.text).toBe('STR 10 + Blade 0 = 10 coins'); // D-0218
-    expect(d.power).toBe('100% power per head');
+    expect(d.power).toBe('🪙10 damage (100% of 10 coins, each heads 1 damage)'); // D-0255
     expect(d.type).toBe('Physical');
     expect(d.cooldown).toBe(2);
     expect(d.effects[0]).toMatchObject({ status: 'weak', pct: 0.9 });
-    expect(d.effects[1]!.text).toMatch(/Bleed on the target: \d+ damage each turn, 3 turns/);
+    expect(d.effects[1]!.text).toBe('Bleed on the target: 🪙3 damage each turn, 3 turns'); // D-0255: round(25% × 10) coins
     expect(d.estimate.dmg).toEqual({ min: 0, max: 10, avg: 5.3 });
     expect(d.estimate.vsDmg).toEqual({ min: 0, max: 10, avg: 5.3 });
     expect(d.summary).toMatch(/Hits one foe in any rank for 0–10 Physical damage \(avg 5\.3\)/);
@@ -107,6 +107,6 @@ describe('ability details (D-0212)', () => {
   it('works out of a fight (a merc sheet) without a state', () => {
     const m = merc('m', { abilities: [strikeAb(1.5)] });
     const d = abilityDetails(m, m.abilities[0]!);
-    expect(d.estimate.dmg).toEqual({ min: 0, max: 15, avg: 8.1 }); // ceil(1.5h): odd heads round up +0.5 (half the time) → 7.75; 0.95 × 7.75 + 0.05 × 15 = 8.1125
+    expect(d.estimate.dmg).toEqual({ min: 0, max: 15, avg: 7.9 }); // D-0255: 15 coins, 1 damage a heads: 0.95 × 7.5 + 0.05 × 15 = 7.875
   });
 });

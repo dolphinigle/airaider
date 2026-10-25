@@ -62,7 +62,10 @@ export function flip(c: Ctx, n: number, p: number, crit: number, coin?: Ability[
   if (coin?.reroll && n > 0 && h < n * P.badFlipShare) h = once();
   return { coins: n, heads: h, crit: false };
 }
-export const flipText = (u: Unit, x: Flip): string => `${u.name} flips ${'●'.repeat(x.heads)}${'○'.repeat(Math.max(0, x.coins - x.heads))} ${x.heads}/${x.coins}${x.crit ? ' CRIT!' : ''}`;
+/** `what`: the number an extra flip is for (D-0255: "Ana flips ●●○ 2/3 for Bleed") */
+export const flipText = (u: Unit, x: Flip, what?: string): string => `${u.name} flips ${'●'.repeat(x.heads)}${'○'.repeat(Math.max(0, x.coins - x.heads))} ${x.heads}/${x.coins}${what ? ' for ' + what : ''}${x.crit ? ' CRIT!' : ''}`;
+/** D-0255: a number's own coins on a merc card: round(its power or share × the merc's coins), at least 1; each heads is 1 point */
+export const coinsOf = (q: number, n: number): number => Math.max(1, Math.floor(q * n + 0.5 + 1e-9));
 
 // ------------------------------------------------------------ conditions (types.ts Condition)
 

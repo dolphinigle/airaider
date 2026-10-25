@@ -6,7 +6,7 @@ import type { DamageType, Role, StackKind, StateKind, TokenKind } from './types'
 
 export const P = {
   // --- coins and damage (D-0069, D-0081, D-0092)
-  hit: 1.0,                   // a standard hit per head: an ability at 100% power deals hit × heads (D-0069; abilities are % of a standard hit, mercs.md)
+  hit: 1.0,                   // one heads = 1 point (D-0255): a merc number flips round(power × coins) coins and deals hit × heads (D-0069)
   headsBase: 0.5,             // heads chance of a coin at LUK 10 (D-0081)
   lukPerPoint: 0.005,         // +0.5 points heads chance per LUK point above 10, − below (D-0081)
   headsClamp: [0.05, 0.95] as [number, number], // working: heads chance never leaves this range (Blessed, Cursed, Murky, Ominous, LUK)
@@ -14,7 +14,7 @@ export const P = {
   kitCoinBase: 13,            // kit coin cap = floor(kitCoinBase + kitCoinPerLevel × kit level) on battle flips; checks uncapped (D-0155, equipment.md)
   kitCoinPerLevel: 1.5,
   // --- crits (D-0092, D-0203 → D-0205)
-  mercCrit: 0.05,             // a merc crit turns every coin of that hit heads; 5% per hit, + Keen, + gear
+  mercCrit: 0.05,             // a merc crit turns every coin of that hit, and of every other flip of that action, heads (D-0092, D-0255); 5% per hit, + Keen, + gear
   foeCrit: 0.05,              // a foe crit: ×foeCritMult, 5% per attack, never on a shown hit
   foeCritMult: 1.5,
   // --- rounding (D-0169)
@@ -69,16 +69,16 @@ export const P = {
     marked: 2, taunt: 2, guarded: 2, riposte: 1, stealth: 3, leech: 3, steeled: 3, frostguard: 3, vengeful: 1,
   } as Record<StateKind, number>,
   // --- states (statuses.md, D-0204)
-  riposte1: 0.6,              // Riposte for 1 turn strikes back at 60% (D-0204 F12)
+  riposte1: 0.6,              // Riposte for 1 turn strikes back at 60% (D-0204 F12); merc: flips round(60% × its coins) (D-0255)
   riposte2: 0.4,              // Riposte for 2+ turns at 40% (D-0204 F12)
   foeRiposte: 0.5,            // foe Riposte = 50% of its hit unit (E-0012 K.riposte; E-0017 migration)
   leechShare: 0.15,           // Leech: attacks heal 15% of damage dealt (D-0204 F17)
   // --- stacks (D-0188 → D-0196, D-0204, E-0017 migration rule 2)
-  dotShare: 0.25,             // Bleed/Poison/Burn/Chilled potency = ceil(25% of this ability's actual hit on that target)
+  dotShare: 0.25,             // Bleed/Poison/Burn/Chilled: merc potency = heads of its own flip of round(25% × coins) coins, at least 1 (D-0255); also merc Frostguard
   dotCount: 3,                // count 3
-  shockedShare: 0.25,         // Shocked potency = ceil(25% of the hit), no count
-  regenShare: 0.15,           // Regen potency = ceil(15% of the heal flip at 100% power), count 3 (strong 0.25)
-  strongStack: 1.6,           // "strong X" stack ×1.6 potency (D-0204 F5)
+  shockedShare: 0.25,         // Shocked: merc coin share as dotShare (D-0255), no count
+  regenShare: 0.15,           // Regen: merc coin share as dotShare (D-0255), count 3 (strong 0.25)
+  strongStack: 1.6,           // "strong X" stack ×1.6 share, so ×1.6 coins (D-0204 F5, D-0255)
   lightStack: 0.6,            // "light X" ×0.6
   foeDotShare: 0.35,          // foe stacks: 35% of the foe's actual hit (foes don't flip; D-0204 F38, E-0012 K.dot)
   foeRegen: 0.1,              // foe Regen per tick = 10% of a standard foe HP (E-0012 K.regen)

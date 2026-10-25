@@ -259,7 +259,7 @@ function mercDetail(u: Unit): string[] {
       const o = pickOffer(u, p);
       if (!o) continue;
       out.push(`    ${skillWithAttr(p)} ${stars(o.star)}${o.cards.length ? ', comes with:' : ''}`);
-      for (const a of o.cards) out.push(`      ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        '));
+      for (const a of o.cards) out.push(`      ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a, undefined, u)}${withEst(u, a)}`, ...modLines(a, '        '));
     }
   } else if (i?.lv3Rolled && !i.battle.some(k => k.from === 3)) out.push(`  Lv 3 pick: 1 of 3 (hidden until then)`);
   out.push(`  Traits: ${(u.mods ?? []).map(t => `${TRAITS[t]?.emoji ?? ''}${t} (${TRAITS[t]?.text ?? ''})`).join(' · ')}`);
@@ -279,7 +279,7 @@ function mercScreen(camp: Campaign, u: Unit): string[] {
   out.push(`  Kit (worn): ${kitText(u.kit)}${u.kit?.traits.length ? ' · traits ' + u.kit.traits.join(', ') : ''} · coin cap ${kitCoinCap(u) ?? '—'}${kitFlavor(u.kit)}`);
   (c.locker ?? []).forEach((k, i) => out.push(`  Locker w${i + 1}: ${kitText(k)}${(camp.hones ?? 0) ? ` · hone ${Math.round(honeChance(k.star) * 100)}%` : ''}`));
   out.push(`  Abilities (${u.equipped.length}/4 equipped${c.manualEquip ? ', your pick' : ', auto'}):`);
-  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name}${a.base ? ` (${a.base})` : ''} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        ')));
+  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name}${a.base ? ` (${a.base})` : ''} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a, undefined, u)}${withEst(u, a)}`, ...modLines(a, '        ')));
   out.push(`  (info <ability name> or info e<k>: an ability's full details)`);
   return out;
 }

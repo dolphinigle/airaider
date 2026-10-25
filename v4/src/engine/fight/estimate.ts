@@ -1,15 +1,17 @@
-// Damage, heal and shield estimates (D-0212): min, max and the AVERAGE (the expected value of exactly what resolve.ts does).
+// Damage, heal, shield and stack estimates (D-0212): min, max and the AVERAGE (the expected value of exactly what resolve.ts does).
 // Computed analytically from the coin distribution (binomial over heads, Gamble, Consistent's re-flip, the crit that turns every coin
 // heads); never draws from the game's rng. Per target (Defense, Block / Vulnerable, Chilled, Shocked, caps…) or plain (no target).
+// D-0255: each number on a merc card flips its own round(power × coins) coins, each heads 1 point (numberCoins).
 
 import { P } from '../params';
-import type { Ability, DamageType, Effect, Estimate, FightState, GameState, HitSpec, TokenKind, Unit } from '../types';
-import { ceil, clamp, hasState, hasTok, plusHeld, tokPot, toks, type Ctx } from './core';
+import type { Ability, DamageType, Effect, Estimate, FightState, GameState, HitSpec, StackKind, TokenKind, Unit } from '../types';
+import { BAD_STACKS, ceil, clamp, hasState, hasTok, plusHeld, tokPot, toks, type Ctx } from './core';
 import { H } from './hooks';
-import { coinsFor, finish, guardMult, headsChance, healReceived, offense, type Buffs } from './damage';
-import { foeHit } from './resolve';
+import { coinsFor, coinsOf, finish, guardMult, headsChance, healReceived, offense, type Buffs } from './damage';
+import { foeHit, stackBasis } from './resolve';
 import { expectedMercHp } from '../data/hp';
-import { defense } from './statuses';
+import { SKILLS } from '../data/abilities';
+import { cutPotency, defense } from './statuses';
 
 const ELEMENTS: DamageType[] = ['Fire', 'Frost', 'Lightning', 'Chaos'];
 const r1 = (x: number): number => Math.round(x * 10) / 10;
@@ -91,15 +93,28 @@ export function mercCritChance(u: Unit, hit: HitSpec | undefined, b: Buffs): num
 /** a foe's crit chance (never on a shown hit, D-0203) */
 export const foeCritChance = (u: Unit, b: Buffs, shown: boolean): number => (shown ? 0 : clamp(b.keenPlus ? 1 : (u.crit ?? P.foeCrit) + b.keen, 0, 1));
 
-/** the outcomes of one hit's flip (each hit flips on its own) */
+/** D-0255: the coins a number of power / share q flips on the unit's card (round(q × coins), at least 1); 0 for a foe. A skill not learned
+ *  yet (a level-up pick's card) counts as it will start, Lv 1 (details.ts prep) */
+export function numberCoins(u: Unit, ab: Pick<Ability, 'skill'>, q: number): number {
+  if (u.side !== 'merc') return 0;
+  const sk = SKILLS[ab.skill], v = !u.skills?.[ab.skill] && sk ? { ...u, skills: { ...u.skills, [ab.skill]: { level: 1, attrs: [...sk.attrs] } } } : u;
+  return coinsOf(q, coinsFor(v, ab));
+}
+
+/** the outcomes of one hit's flip (each hit flips on its own, round(power × coins) coins, D-0255) */
 export function hitOutcomes(c: Ctx, u: Unit, ab: Ability, b: Buffs, main?: Unit, shown = false): Outcome[] {
-  if (u.side === 'merc') return flipOutcomes(coinsFor(u, ab), headsChance(c, u, b.bless, ab, main), mercCritChance(hitView(c, u, ab).u, ab.hit, b), ab.coin); // crit after the HP cost
+  if (u.side === 'merc') return flipOutcomes(numberCoins(u, ab, hitPower(u, ab.hit!)), headsChance(c, u, b.bless, ab, main), mercCritChance(hitView(c, u, ab).u, ab.hit, b), ab.coin); // crit after the HP cost
   const pc = foeCritChance(u, b, shown);
   return [{ p: 1 - pc, heads: 0, crit: false }, { p: pc, heads: 0, crit: true }].filter(o => o.p > 1e-12);
 }
-/** the outcomes of a no-hit card's own flip (no crit, no target: resolve.ts useAbility) */
-export function castOutcomes(c: Ctx, u: Unit, ab: Ability, b: Buffs): Outcome[] {
-  return u.side === 'merc' ? flipOutcomes(coinsFor(u, ab), headsChance(c, u, b.bless, ab), 0, ab.coin) : [{ p: 1, heads: 0, crit: false }];
+/**
+ * The outcomes of one of the card's other numbers (a heal, shield, stack, …) of power / share q: its own flip of round(q × coins) at the
+ * card's heads chance, all heads when any of the card's hits crits (resolve.ts ownFlip, D-0255); a no-hit card never crits. Foe: one flat outcome.
+ */
+export function numberOutcomes(c: Ctx, u: Unit, ab: Ability, b: Buffs, q: number | undefined, main?: Unit): Outcome[] {
+  if (u.side !== 'merc' || q == null) return [{ p: 1, heads: 0, crit: false }];
+  const pc = ab.hit ? 1 - (1 - mercCritChance(hitView(c, u, ab).u, ab.hit, b)) ** (ab.hit.hits ?? 1) : 0;
+  return flipOutcomes(numberCoins(u, ab, q), headsChance(c, u, b.bless, ab, ab.hit ? main : undefined), pc, ab.coin);
 }
 
 /** min / max / average of one value per outcome */
@@ -119,7 +134,7 @@ export function hitType(u: Unit, hit: HitSpec, main?: Unit): DamageType {
   const inc = H(u).incDamageType ?? {};
   return ELEMENTS.reduce((a, x) => ((inc[x] ?? 0) > (inc[a] ?? 0) ? x : a));
 }
-/** the hit's power per head now (Stealth power) */
+/** the hit's power now (Stealth power): its share of the merc's coins (D-0255) */
 export function hitPower(u: Unit, hit: HitSpec): number {
   const sp = hit.mods?.find(m => m.k === 'whileStealth');
   return sp && sp.k === 'whileStealth' && hasState(u, 'stealth') ? sp.power : hit.power;
@@ -129,7 +144,7 @@ export interface DmgOpts { share?: number; shown?: boolean; plain?: boolean; typ
 
 /** the target between an action's hits: what the next hit reads (HP, shield, Shocked still held) and whether it is still there */
 interface TgtState { hp: number; shield: number; shock: boolean; mode: 'live' | 'corpse' | 'gone'; door: boolean; inj: number; ward: boolean }
-interface Path { p: number; sum: number; lo: number; hi: number; st: TgtState }
+interface Path { p: number; sum: number; lo: number; hi: number; st: TgtState; cr: boolean } // cr: a merc hit already crit (later hits all heads, D-0258)
 
 /** a hit of `amt` landing (damage.ts applyDamage → mercHpLoss / die → corpse); the injury roll itself doesn't change the numbers */
 function land(t: Unit, st: TgtState, amt: number): TgtState {
@@ -158,7 +173,7 @@ function land(t: Unit, st: TgtState, amt: number): TgtState {
  * a Dodge is not counted (the preview notes it).
  */
 export function damageEstimate(c: Ctx, u: Unit, ab: Ability, t: Unit, outs: Outcome[], b: Buffs, o: DmgOpts = {}): Estimate & { pre: number } {
-  const hit = ab.hit!, hits = hit.hits ?? 1, share = o.share ?? 1, power = hitPower(u, hit);
+  const hit = ab.hit!, hits = hit.hits ?? 1, share = o.share ?? 1;
   const type = o.type ?? hitType(u, hit, t);
   const h2 = { ...hit, type };
   const foeSide = !t.corpse && t.side !== u.side && !o.plain;
@@ -180,7 +195,7 @@ export function damageEstimate(c: Ctx, u: Unit, ab: Ability, t: Unit, outs: Outc
     if (!r) {
       const v = viewOf(st);
       r = outs.map(x => {
-        const base = (u.side === 'merc' ? x.heads * power * P.hit : foeHit(u, hit)) * share * (1 + b.emp);
+        const base = (u.side === 'merc' ? x.heads * P.hit : foeHit(u, hit)) * share * (1 + b.emp); // D-0255: the flip already holds the power
         const pre = offense(v.c, v0.u, ab, h2, v.t, base, b, u.side === 'foe' && x.crit);
         return { ...finish(v0.u, v.t, type, pre, { shown: !!o.shown, gmult: gm, shock: st.shock }), pre };
       });
@@ -188,23 +203,25 @@ export function damageEstimate(c: Ctx, u: Unit, ab: Ability, t: Unit, outs: Outc
     }
     return r;
   };
+  const ci = u.side === 'merc' ? outs.findIndex(x => x.crit) : -1; // D-0255/D-0258: after a merc crit, the card's later hits are all heads
   const st0: TgtState = { hp: t.hp, shield: t.shield, shock: !o.plain && v0.t!.stacks.some(x => x.kind === 'shocked'), mode: t.corpse ? 'corpse' : 'live', door: t.deathsDoor, inj: t.injuries.length, ward: hasTok(t, 'deathward') };
-  let paths: Path[] = [{ p: 1, sum: 0, lo: 0, hi: 0, st: st0 }];
+  let paths: Path[] = [{ p: 1, sum: 0, lo: 0, hi: 0, st: st0, cr: false }];
   let preAvg = 0;
   for (let k = 0; k < hits; k++) {
     const next = new Map<string, Path>();
     for (const q of paths) {
       if (q.st.mode === 'gone') { const key = 'gone'; const m = next.get(key); if (m) { m.p += q.p; m.sum += q.sum; m.lo = Math.min(m.lo, q.lo); m.hi = Math.max(m.hi, q.hi); } else next.set(key, { ...q }); continue; }
       const r = hitOn(q.st);
-      outs.forEach((x, i) => {
+      (q.cr ? [ci] : outs.map((_, i) => i)).forEach(i => {
+        const x = outs[i]!, xp = q.cr ? 1 : x.p, cr = q.cr || i === ci;
         const { dmg, shocked } = r[i]!;
         if (k === 0) preAvg += x.p * r[i]!.pre;
         let st = o.plain ? q.st : land(t, q.st, dmg);
         if (shocked && st.shock) st = { ...st, shock: false }; // every instance is cashed by that hit (D-0195)
-        const key = `${st.mode}|${st.hp}|${st.shield}|${st.shock}|${st.door}|${st.inj}|${st.ward}`;
-        const p = q.p * x.p, m = next.get(key);
-        if (m) { m.p += p; m.sum += q.sum * x.p + p * dmg; m.lo = Math.min(m.lo, q.lo + dmg); m.hi = Math.max(m.hi, q.hi + dmg); }
-        else next.set(key, { p, sum: q.sum * x.p + p * dmg, lo: q.lo + dmg, hi: q.hi + dmg, st });
+        const key = `${st.mode}|${st.hp}|${st.shield}|${st.shock}|${st.door}|${st.inj}|${st.ward}|${cr}`;
+        const p = q.p * xp, m = next.get(key);
+        if (m) { m.p += p; m.sum += q.sum * xp + p * dmg; m.lo = Math.min(m.lo, q.lo + dmg); m.hi = Math.max(m.hi, q.hi + dmg); }
+        else next.set(key, { p, sum: q.sum * xp + p * dmg, lo: q.lo + dmg, hi: q.hi + dmg, st, cr });
       });
     }
     paths = [...next.values()];
@@ -218,14 +235,15 @@ export function damageEstimate(c: Ctx, u: Unit, ab: Ability, t: Unit, outs: Outc
 type HealEff = Extract<Effect, { k: 'heal' }>;
 type ShieldEff = Extract<Effect, { k: 'shield' }>;
 
+/** h: the heads of the amount's own flip (D-0255) */
 const amount = (u: Unit, a: { power?: number; flat?: number; maxHpShare?: number }, h: number, emp: number, recv: Unit): number =>
-  ((a.power != null ? (u.side === 'merc' ? h * a.power * P.hit : a.power * P.foeHealUnit * u.maxHp) : 0) + (a.flat ?? 0)) * (1 + emp) + (a.maxHpShare ?? 0) * recv.maxHp;
+  ((a.power != null ? (u.side === 'merc' ? h * P.hit : a.power * P.foeHealUnit * u.maxHp) : 0) + (a.flat ?? 0)) * (1 + emp) + (a.maxHpShare ?? 0) * recv.maxHp;
 
 const isArea = (ab: Pick<Ability, 'target'>, to?: string): boolean => ab.target.area === 'all' || ab.target.area === 'pair' || to === 'allies' || to === 'otherAllies';
 /** merc heals and shields: at most 15% of the receiver's max HP, area half (D-0115 → D-0178) */
 export const healCapOf = (u: Unit, recv: Unit, area: boolean): number => (u.side === 'merc' ? P.healCap * recv.maxHp * (area ? P.areaHealCapMult : 1) : Infinity);
 
-/** what a heal restores on recv; `missing` false = the plain number, not cut to the HP it is missing */
+/** what a heal restores on recv; `outs`: its own flip (numberOutcomes with its power); `missing` false = the plain number, not cut to the HP it is missing */
 export function healEstimate(u: Unit, ab: Ability, heal: HealEff, recv: Unit, outs: Outcome[], b: Buffs, missing = true, cardTarget: Pick<Ability, 'target'> = ab): Estimate {
   const capV = healCapOf(u, recv, isArea(cardTarget, heal.to));
   return distEst(outs, outs.map(x => {
@@ -238,13 +256,34 @@ export function healEstimate(u: Unit, ab: Ability, heal: HealEff, recv: Unit, ou
     return missing ? Math.min(got, Math.max(0, recv.maxHp - recv.hp)) : got;
   }));
 }
-/** the shield a card gives recv (shields given → cap → shields received, rounded up) */
+/** the shield a card gives recv (shields given → cap → shields received, rounded up); `outs`: its own flip */
 export function shieldEstimate(u: Unit, ab: Ability, sh: ShieldEff, recv: Unit, outs: Outcome[], b: Buffs, cardTarget: Pick<Ability, 'target'> = ab): Estimate {
   const capV = healCapOf(u, recv, isArea(cardTarget, sh.to));
   return distEst(outs, outs.map(x => {
     const a = Math.min(amount(u, sh, x.heads, b.emp, recv) * Math.max(0, 1 + (H(u).incShieldGiven ?? 0)), capV);
     return a > 0 ? ceil(a * Math.max(0, 1 + (H(recv).incShieldReceived ?? 0))) : 0;
   }));
+}
+
+type StackLike = { share?: number; flat?: number; of?: string };
+/** a stack's share: merc coins for it (D-0255), or a foe's share of its hit (resolve.ts stackShare) */
+export const stackShareOf = (u: Unit, k: StackKind, e: StackLike): number =>
+  e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : u.side === 'foe' ? P.foeDotShare : P.dotShare);
+/**
+ * A merc stack's potency (resolve.ts giveStack, D-0255): the heads of its own flip, at least 1, × Empowered, × the hit's offense on the
+ * main target for a hit-based stack (Strength / Weak, damage mods, D-0258), then the target's resistance cut (a bad stack on a foe-side
+ * target). null for a foe card or a flat stack (no flip).
+ */
+export function stackEstimate(c: Ctx, u: Unit, ab: Ability, b: Buffs, k: StackKind, e: StackLike, target?: Unit): (Estimate & { coins: number }) | null {
+  if (u.side !== 'merc' || e.flat != null) return null;
+  const q = stackShareOf(u, k, e), outs = numberOutcomes(c, u, ab, b, q, target);
+  const cut = target && BAD_STACKS.has(k) && target.side !== u.side;
+  let sc = 1;
+  if (ab.hit && stackBasis(ab, k, e) === 'hit') {
+    const t = target ?? dummyUnit('foe', expectedMercHp(u.level ?? 1)), v = hitView(c, u, ab, t, { plain: !target });
+    sc = offense(v.c, v.u, ab, { ...ab.hit, type: hitType(u, ab.hit, target) }, v.t!, 1, b, false);
+  }
+  return { ...distEst(outs, outs.map(x => { const raw = Math.max(1, x.heads) * P.hit * (1 + b.emp) * sc; return cut ? cutPotency(target, k, raw) : ceil(raw); })), coins: numberCoins(u, ab, q) };
 }
 
 export const findHeal = (effs: Effect[]): HealEff | undefined =>
@@ -271,24 +310,27 @@ export function standaloneCtx(u: Unit): Ctx {
   return { s: { fight: f } as unknown as GameState, f, ev: [] };
 }
 
-export interface PlainEstimate { dmg?: Estimate; heal?: Estimate; shield?: Estimate; hits: number; coins: number; headsPct: number; critPct: number }
+/** coins: the merc's coins for the card; hitCoins / healCoins / shieldCoins: what each number flips (D-0255) */
+export interface PlainEstimate { dmg?: Estimate; heal?: Estimate; shield?: Estimate; hits: number; coins: number; hitCoins?: number; healCoins?: number; shieldCoins?: number; headsPct: number; critPct: number }
 
 /** the ability's estimate with no target modifiers: the user's own side counts (stats, tokens, traits, kit, auras), the target's doesn't */
 export function plainEstimate(c: Ctx, u: Unit, ab: Ability): PlainEstimate {
   const b = peekBuffs(u, ab);
   const coins = coinsFor(u, ab), headsPct = u.side === 'merc' ? headsChance(c, u, b.bless, ab) : 0;
   const out: PlainEstimate = { hits: ab.hit?.hits ?? 1, coins, headsPct, critPct: ab.hit ? (u.side === 'merc' ? mercCritChance(u, ab.hit, b) : foeCritChance(u, b, false)) : 0 };
-  const outs = ab.hit ? hitOutcomes(c, u, ab, b) : castOutcomes(c, u, ab, b);
   if (ab.hit) {
     const t = dummyUnit(u.side === 'merc' ? 'foe' : 'merc', expectedMercHp(u.level ?? 1));
-    const { pre: _p, ...e } = damageEstimate(c, u, ab, t, outs, b, { plain: true, type: hitType(u, ab.hit) }); void _p;
+    const { pre: _p, ...e } = damageEstimate(c, u, ab, t, hitOutcomes(c, u, ab, b), b, { plain: true, type: hitType(u, ab.hit) }); void _p;
     out.dmg = e;
+    if (u.side === 'merc') out.hitCoins = numberCoins(u, ab, hitPower(u, ab.hit));
   }
   const effs = ab.effects.concat(ab.rider?.effects ?? []);
   const heal = findHeal(effs), sh = findShield(effs);
   const cardOf = (e: Effect): Pick<Ability, 'target'> => (ab.rider?.effects.includes(e) ? { target: ab.rider.target } : ab);
   const recvFor = (to?: string, card: Pick<Ability, 'target'> = ab): Unit => (to === 'self' || card.target.side === 'self' ? u : { ...dummyUnit(u.side, u.maxHp), id: '~ally' });
-  if (heal) out.heal = healEstimate(u, ab, heal, recvFor(heal.to, cardOf(heal)), outs, b, false, cardOf(heal));
-  if (sh) out.shield = shieldEstimate(u, ab, sh, recvFor(sh.to, cardOf(sh)), outs, b, cardOf(sh));
+  if (heal) out.heal = healEstimate(u, ab, heal, recvFor(heal.to, cardOf(heal)), numberOutcomes(c, u, ab, b, heal.power), b, false, cardOf(heal));
+  if (sh) out.shield = shieldEstimate(u, ab, sh, recvFor(sh.to, cardOf(sh)), numberOutcomes(c, u, ab, b, sh.power), b, cardOf(sh));
+  if (u.side === 'merc' && heal?.power != null) out.healCoins = numberCoins(u, ab, heal.power);
+  if (u.side === 'merc' && sh?.power != null) out.shieldCoins = numberCoins(u, ab, sh.power);
   return out;
 }

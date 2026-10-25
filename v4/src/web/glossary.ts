@@ -5,7 +5,7 @@ import { FOE_MODS, splitMod, FAMILIES } from '../engine/data/foes';
 import { TRAITS } from '../engine/data/traits';
 import { INJURIES } from '../engine/data/injuries';
 import { describe } from '../cli/screen';
-import type { Ability, StatusKey } from '../engine/types';
+import type { Ability, StatusKey, Unit } from '../engine/types';
 
 const pc = (x: number): string => `${Math.round(x * 100)}%`;
 
@@ -72,7 +72,7 @@ export const TERM = {
   tickets: 'Tickets: a recruit ticket is spent at the Recruiting Hall to meet a recruit (hiring costs gold); a material ticket at the Mine (buying the material costs gold; the Forge makes it into a kit).',
   gold: 'Gold: quest rewards. Spent on level ups, recruits, materials, the Forge, the Tavern and Infirmary, buildings and Prestige.',
   squad: 'Squad size: how many mercs a quest takes. Prestige III raises it to 4.',
-  coins: 'Coins: each action flips coins (from the skill and stats); each heads adds power. More heads, more damage.',
+  coins: 'Coins: the skill and stats give a merc coins; each number on a card flips its share of them (an 80% hit flips 8 of 10). Each heads is 1 damage, 1 HP healed or 1 potency.',
   xp: 'XP: won quests give merc XP. A full bar means a level up is ready at the Training Hall (costs gold, takes no week).',
   defense: 'Foe families resist one damage type (25% less) and are weak to another (25% more).',
   rank: 'Ranks: rank 1 is the front. Each ability works only from some ranks and reaches only some foe ranks.',
@@ -110,10 +110,18 @@ export function targetNote(t: Ability['target']): string {
   return [area, pick, t.adjacent ? 'an ally next to you' : '', t.other ? 'not yourself' : '', t.withBehind ? 'you and the ally behind you' : ''].filter(Boolean).join(', ');
 }
 
-/** the CLI's compact ability line in words, without its ranks (the rank circles show them): "r1-3→foe r1-2 · 60% Phys · Bleed 30%×3 · cd 2" → "60% power per head, Physical · …" */
-export function plainDescribe(ab: Ability): string {
-  let s = describe(ab, (_, t) => targetNote(t));
-  s = s.replace(/(\d+)% (Phys|Fire|Frost|Light|Chaos|Blood|AnyElem)\b/g, '$1% power per head, $2');
+/**
+ * The CLI's compact ability line in words, without its ranks (the rank circles show them): "r1-3→foe r1-2 · 60% Phys · Bleed 30%×3 · cd 2" →
+ * "60% power, Physical · …". With the merc holding it, each number is its coins (D-0255): "🪙8 Phys · Bleed 🪙3×3" → "🪙8 damage, Physical · Bleed: 🪙3 damage each turn, 3 turns".
+ */
+export function plainDescribe(ab: Ability, u?: Unit): string {
+  let s = describe(ab, (_, t) => targetNote(t), u);
+  s = s.replace(/(\d+)% (Phys|Fire|Frost|Light|Chaos|Blood|AnyElem)\b/g, '$1% power, $2');
+  s = s.replace(/🪙(\d+) (Phys|Fire|Frost|Light|Chaos|Blood|AnyElem)\b/g, '🪙$1 damage, $2');
+  s = s.replace(/\b(Bleed|Poison|Burn) 🪙(\d+)×(\d+)/g, '$1: 🪙$2 damage each turn, $3 turns');
+  s = s.replace(/\bChill 🪙(\d+)×(\d+)/g, "Chilled: the target's next $2 attacks deal 🪙$1 less");
+  s = s.replace(/\bShock 🪙(\d+)/g, 'Shocked: the next hit it takes deals 🪙$1 more');
+  s = s.replace(/\bRegen 🪙(\d+)×(\d+)/g, 'Regen: heals 🪙$1 each turn, $2 turns');
   // a stack: "Bleed 25%×3" → "Bleed: 25% of the damage each turn, 3 turns" (D-0225: sized by the damage, whatever the element)
   s = s.replace(/\b(Bleed|Poison|Burn) (\d+)%×(\d+)/g, '$1: $2% of the damage each turn, $3 turns');
   s = s.replace(/\bChill (\d+)%×(\d+)/g, "Chilled: the target's next $2 attacks deal $1% of this damage less");

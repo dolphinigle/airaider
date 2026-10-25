@@ -21,7 +21,7 @@ export { kitCoinCap } from './fight/damage';
 export { abilityAttrText, abilitySkillText, coinBreakdown, skillAttrs, skillAttrText, skillWithAttr, type CoinBreakdown } from './coins';
 // D-0212: ability details and damage / heal / shield estimates (range and average)
 export { abilityDetails, abilityEstimate, condWords, estText, rangeText, hitModWords, STATUS_WORD, type AbilityDetails, type DetailLine } from './fight/details';
-export type { PlainEstimate } from './fight/estimate';
+export { numberCoins, type PlainEstimate } from './fight/estimate';
 export { skillLabel } from './text';
 export { modDetails, modLabel, type ModDetail } from './data/abilityMods';
 // step 4: AI text requests (src/ai reads them, answers with { t: 'aiText' })

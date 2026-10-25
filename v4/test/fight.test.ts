@@ -120,14 +120,14 @@ describe('landing % (D-0178, D-0204 F1, D-0207)', () => {
 });
 
 describe('stacks (D-0188 → D-0196)', () => {
-  it('instances never merge; potency = 25% of the hit before Defense, then cut by Defense', () => {
+  it('instances never merge; potency = heads of its own round(25% × coins) flip, then cut by Defense (D-0255)', () => {
     const a = merc('a', { abilities: [strikeAb(1, { effects: [{ k: 'stack', stack: 'bleed' }] })] }), t = foe('t', { maxHp: 100, hp: 100 });
     t.resist.defense.Physical = 0.5;
     const { c } = setup([a], [t]);
     keenPlus(a); useAbility(c, a, a.abilities[0]!, one('t'));
     keenPlus(a); useAbility(c, a, a.abilities[0]!, one('t'));
     expect(t.stacks).toEqual([
-      { kind: 'bleed', potency: 2, count: 3, source: 'a' }, // 25% × 10 = 2.5, × (1 − 50%) = 1.25 → 2
+      { kind: 'bleed', potency: 2, count: 3, source: 'a' }, // round(25% × 10) = 3 coins, all heads on the crit, × (1 − 50%) = 1.5 → 2
       { kind: 'bleed', potency: 2, count: 3, source: 'a' },
     ]);
   });

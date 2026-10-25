@@ -4,11 +4,11 @@
 import { P } from '../params';
 import type { Ability, Condition, DamageType, Effect, EffectTo, Estimate, GameState, HitMod, StackKind, StateKind, StatusKey, TokenKind, Unit } from '../types';
 import { BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, STATUS_WORD, tokSize, type Ctx } from './core';
-import { headsChance } from './damage';
+import { coinsFor, coinsOf, headsChance, type Buffs } from './damage';
 import { abilityAttrText, coinBreakdown } from '../coins';
 import { cutPotency, landPct } from './statuses';
 import { atRank } from './targeting';
-import { castOutcomes, damageEstimate, dummyUnit, hitOutcomes, hitType, peekBuffs, plainEstimate, standaloneCtx, type PlainEstimate } from './estimate';
+import { damageEstimate, dummyUnit, hitOutcomes, hitPower, hitType, peekBuffs, plainEstimate, stackEstimate, stackShareOf, standaloneCtx, type PlainEstimate } from './estimate';
 import { foeHit, needsFlip } from './resolve';
 import { SKILLS } from '../data/abilities';
 import { expectedMercHp } from '../data/hp';
@@ -27,7 +27,7 @@ export interface AbilityDetails {
   from: number[];            // ranks it is used from
   fromText: string;
   targets: string;           // who it reaches, in words
-  power?: string;            // "110% power per head" / "12 a hit"
+  power?: string;            // merc: "🪙14 damage (110% of 13 coins)" (D-0255); foe: "12 a hit"
   type?: DamageType;
   hits: number;
   coins?: { n: number; text: string; headsPct: number; critPct?: number }; // only for a card that flips (a hit, or a number scaled by the flip); crit only on a hit
@@ -103,8 +103,8 @@ export function condWords(c: Condition): string {
   }
 }
 
-/** a hit mod in words */
-export function hitModWords(m: HitMod): string {
+/** a hit mod in words; `n`: the merc's coins for the card, to say a power as coins (D-0255) */
+export function hitModWords(m: HitMod, n?: number): string {
   switch (m.k) {
     case 'moreVs': return `+${pc(m.more)} damage when ${condWords(m.cond)}`;
     case 'morePerBad': return `+${pc(m.more)} damage per bad status on the target${m.consume ? ' (they end after)' : ''}`;
@@ -112,7 +112,7 @@ export function hitModWords(m: HitMod): string {
     case 'desperate': return `up to +${pc(m.upTo)} damage by your HP lost`;
     case 'payback': return `up to +${pc(m.upTo)} damage by the damage you took since your last turn`;
     case 'perSelf': return `+${pc(m.more)} damage per ${STATUS_WORD[m.status] ?? m.status} on you${m.end ? ' (it ends after)' : ''}`;
-    case 'whileStealth': return `${pc(m.power)} power while in Stealth${m.reachAny ? ', reaching any rank' : ''}`;
+    case 'whileStealth': return `${n != null ? `🪙${coinsOf(m.power, n)} damage` : `${pc(m.power)} power`} while in Stealth${m.reachAny ? ', reaching any rank' : ''}`;
     case 'crit': return `+${pc(m.add)} crit chance`;
     case 'increased': return `+${pc(m.inc)} increased damage${m.cond ? ` when ${condWords(m.cond)}` : ''}`;
   }
@@ -129,7 +129,10 @@ function targetWords(t: Ability['target'], withRanks = true): string {
   return extra ? `${base} (${extra})` : base;
 }
 
-interface WordCtx { c: Ctx; u: Unit; ab: Ability; target?: Unit; plusLand: number; pre: number; heads: number; defTo: EffectTo }
+/** n: the merc's coins for the card (null for a foe); each number shows its own coins (D-0255) */
+interface WordCtx { c: Ctx; u: Unit; ab: Ability; b: Buffs; n: number | null; target?: Unit; plusLand: number; pre: number; defTo: EffectTo }
+/** a number's coins on a merc card: "🪙5" (D-0255) */
+const coinWord = (x: WordCtx, q: number): string => `🪙${coinsOf(q, x.n ?? 0)}`;
 
 function toWords(to: EffectTo, x: WordCtx): string {
   switch (to) {
@@ -150,20 +153,25 @@ function landWords(x: WordCtx, what: Parameters<typeof landPct>[2], chance: numb
   return { text: base < 1 ? `${pc(base)} to land, minus the target's ${resName} resistance` : '' };
 }
 
-function stackPotency(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number }): number {
+/** a foe card's stack potency (flat, or a share of its hit) */
+function foeStackPotency(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number }, tgt?: Unit): number {
   if (e.flat != null) return e.flat;
-  const share = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : x.u.side === 'foe' ? P.foeDotShare : P.dotShare);
+  const share = stackShareOf(x.u, k, e);
   const basis = e.of ?? (k === 'regen' || !x.ab.hit ? 'flip100' : 'hit');
-  const raw = basis === 'hit' ? share * x.pre : share * (x.u.side === 'merc' ? x.heads * P.hit * (1 + peekBuffs(x.u, x.ab).emp) : foeHit(x.u, x.u.abilities.find(a => a.hit)?.hit));
+  const raw = basis === 'hit' ? share * x.pre : share * foeHit(x.u, x.u.abilities.find(a => a.hit)?.hit);
   if (raw <= 0) return 0;
-  return x.target && BAD_STACKS.has(k) && x.target.side !== x.u.side ? cutPotency(x.target, k, raw) : Math.ceil(raw - 1e-9);
+  return tgt && BAD_STACKS.has(k) ? cutPotency(tgt, k, raw) : Math.ceil(raw - 1e-9);
 }
-function stackWords(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number; count?: number }, who: string): DetailLine {
-  const share = e.share ?? (k === 'shocked' ? P.shockedShare : k === 'regen' ? P.regenShare : x.u.side === 'foe' ? P.foeDotShare : P.dotShare);
+/** `tgt`: the foe-side target the resistance cut is read on */
+function stackWords(x: WordCtx, k: StackKind, e: { share?: number; of?: string; flat?: number; count?: number }, who: string, tgt?: Unit): DetailLine {
+  const share = stackShareOf(x.u, k, e);
   const basis = e.flat != null ? 'flat' : e.of ?? (k === 'regen' || !x.ab.hit ? 'flip100' : 'hit');
   // designer 2026-10-25: the number first, in plain words ("heals 6 each turn, 3 turns"); the share only when no number can be known
-  const pot = stackPotency(x, k, e);
-  const n = pot > 0 ? `${pot}` : basis === 'hit' ? `${pc(share)} of the hit` : `${pc(share)} of a full flip`;
+  // D-0255: a merc's stack shows its coins ("🪙3"), with the potency range when a target's resistance or Empowered moves it off 1–coins
+  const me = stackEstimate(x.c, x.u, x.ab, x.b, k, e, tgt);
+  const pot = me ? 0 : foeStackPotency(x, k, e, tgt);
+  const n = me ? `🪙${me.coins}${me.min !== 1 || me.max !== me.coins ? ` (${rangeText(me)}${tgt ? ` on ${tgt.name}` : ''})` : ''}`
+    : pot > 0 ? `${pot}` : basis === 'hit' ? `${pc(share)} of the hit` : `${pc(share)} of a full flip`;
   const count = e.count ?? P.dotCount;
   const name = STATUS_WORD[k], turns = `${count} turn${count === 1 ? '' : 's'}`;
   let text: string;
@@ -175,7 +183,7 @@ function stackWords(x: WordCtx, k: StackKind, e: { share?: number; of?: string; 
 }
 
 function amountWords(x: WordCtx, a: { power?: number; flat?: number; maxHpShare?: number }): string {
-  return [a.power != null ? (x.u.side === 'merc' ? `${pc(a.power)} power per head` : `${pc(a.power)} of a foe heal unit`) : '', a.flat != null ? `${num(a.flat)}` : '', a.maxHpShare != null ? `${pc(a.maxHpShare)} of max HP` : ''].filter(Boolean).join(' + ');
+  return [a.power != null ? (x.n != null ? coinWord(x, a.power) : `${pc(a.power)} of a foe heal unit`) : '', a.flat != null ? `${num(a.flat)}` : '', a.maxHpShare != null ? `${pc(a.maxHpShare)} of max HP` : ''].filter(Boolean).join(' + ');
 }
 
 function effWords(e: Effect, x: WordCtx): DetailLine[] {
@@ -195,11 +203,12 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
     }
     case 'state': {
       const turns = e.turns ?? P.defaultTurns[e.state] ?? 1, name = STATUS_WORD[e.state];
+      const rp = e.potency ?? (x.u.side === 'merc' ? (turns <= 1 ? P.riposte1 : P.riposte2) : P.foeRiposte);
       const what: Partial<Record<StateKind, string>> = {
-        riposte: `strikes back at every attack at ${pc(e.potency ?? (x.u.side === 'merc' ? (turns <= 1 ? P.riposte1 : P.riposte2) : P.foeRiposte))} power`,
+        riposte: x.n != null ? `strikes back at every attack for ${coinWord(x, rp)} damage` : `strikes back at every attack at ${pc(rp)} power`,
         taunt: 'foes must target it', stealth: `foes can't single it out${e.survive ? `; survives ${e.survive} damaging action${e.survive > 1 ? 's' : ''}` : ''}`,
-        leech: `its attacks heal ${pc(e.potency ?? P.leechShare)} of the damage`, steeled: 'gains no stress', frostguard: 'every attacker gets Chilled',
-        vengeful: 'each attack it takes gives it 1 Strength', guarded: `you take every single-target attack meant for it${e.guardShield ? ` (+${pc(e.guardShield)} power per head shield each time)` : ''}`,
+        leech: `its attacks heal ${pc(e.potency ?? P.leechShare)} of the damage`, steeled: 'gains no stress', frostguard: `every attacker gets Chilled${x.n != null ? ` ${coinWord(x, e.potency ?? P.dotShare)}` : ''}`,
+        vengeful: 'each attack it takes gives it 1 Strength', guarded: `you take every single-target attack meant for it${e.guardShield ? ` (+${x.n != null ? coinWord(x, e.guardShield) : `${pc(e.guardShield)} of a foe heal unit`} shield each time)` : ''}`,
         marked: 'Mark payoffs deal more to it',
       };
       let text = `${name} on ${who} for ${turns} turn${turns > 1 ? 's' : ''} (${what[e.state] ?? ''})`;
@@ -209,10 +218,10 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
       if (e.then?.length) out.push(...e.then.flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `when it ends: ${l.text}` })));
       return out;
     }
-    case 'stack': return [stackWords(x, e.stack, e, who)];
+    case 'stack': return [stackWords(x, e.stack, e, who, foeSideTo(to, x) ? x.target : undefined)];
     case 'elementStack': {
       const type = x.ab.hit ? hitType(x.u, x.ab.hit, x.target) : undefined;
-      return type && type in ELEMENT_STACK ? [stackWords(x, ELEMENT_STACK[type], { share: e.share }, who)] : [{ text: `the hit type's own status on ${who}` }];
+      return type && type in ELEMENT_STACK ? [stackWords(x, ELEMENT_STACK[type], { share: e.share }, who, foeSideTo(to, x) ? x.target : undefined)] : [{ text: `the hit type's own status on ${who}` }];
     }
     case 'heal': return [{ text: `heals ${who}: ${amountWords(x, e)}${e.triage ? `, up to +${pc(e.triage)} by its HP lost` : ''}${e.desperate ? `, up to +${pc(e.desperate)} by your HP lost` : ''}${x.u.side === 'merc' ? ` (at most ${pc(P.healCap)} of its max HP, half for an area)` : ''}${e.overflowShield ? `; ${pc(e.overflowShield)} of the overheal becomes shield` : ''}` }];
     case 'shield': return [{ text: `shields ${who}: ${amountWords(x, e)}${x.u.side === 'merc' ? ` (at most ${pc(P.healCap)} of its max HP, half for an area)` : ''}` }];
@@ -228,7 +237,10 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
     case 'cleanse': return [{ text: `removes ${e.what === 'all' ? 'every bad status' : e.what === 'one' ? 'one bad status' : e.what.map(k => STATUS_WORD[k]).join(', ')} from ${who}` }];
     case 'end': return [{ text: `ends ${e.what.map(k => STATUS_WORD[k]).join(', ')} on ${who}` }];
     case 'burst': return [{ text: e.stack === 'regen' ? `${who === 'you' ? 'you heal' : `${who} heals`} all its Regen now (potency × ticks left)` : `${who} takes all its ${STATUS_WORD[e.stack]} now (potency × ticks left)`, status: e.stack }];
-    case 'cashIn': return [{ text: `removes ${e.what === 'bad' ? 'every bad status' : STATUS_WORD[e.what]} from ${who}; per ${e.per} removed, ${[e.heal ? `heals ${pc(e.heal)}` : '', e.shield ? `shields ${pc(e.shield)}` : ''].filter(Boolean).join(' and ')} power per head to ${e.gainTo === 'self' ? 'you' : 'it'}` }];
+    case 'cashIn': { // D-0255: a merc flips round(share × removed × coins) for the total
+      const g = (q: number): string => (x.n != null ? `${pc(q)} of your coins (${coinWord(x, q)} for one)` : `${pc(q)} of a foe heal unit`);
+      return [{ text: `removes ${e.what === 'bad' ? 'every bad status' : STATUS_WORD[e.what]} from ${who}; per ${e.per} removed, ${[e.heal ? `heals ${g(e.heal)}` : '', e.shield ? `shields ${g(e.shield)}` : ''].filter(Boolean).join(' and ')} to ${e.gainTo === 'self' ? 'you' : 'it'}` }];
+    }
     case 'spread': return [{ text: `copies the main target's ${STATUS_WORD[e.stack]} onto its neighbours`, status: e.stack }];
     case 'if': {
       const then = e.then.flatMap(t => effWords(t, x)).map(l => l.text).join('; '), els = (e.else ?? []).flatMap(t => effWords(t, x)).map(l => l.text).join('; ');
@@ -259,15 +271,15 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const target = inFight && ctx?.target ? f.units[ctx.target] : undefined;
   const b = peekBuffs(u, ab);
   const est = plainEstimate(c, u, ab);
-  const outs = ab.hit ? hitOutcomes(c, u, ab, b, target) : castOutcomes(c, u, ab, b);
-  const heads = outs.reduce((s, o) => s + o.p * o.heads, 0);
+  const outs = ab.hit ? hitOutcomes(c, u, ab, b, target) : [];
   const dmgT = ab.hit && target ? damageEstimate(c, u, ab, target, outs, b) : undefined;
   const plainPre = ab.hit ? damageEstimate(c, u, ab, dummyUnit(u.side === 'merc' ? 'foe' : 'merc', expectedMercHp(u.level ?? 1)), outs, b, { plain: true }).pre : 0;
-  const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
+  const n = u.side === 'merc' ? coinsFor(u, ab) : null;
+  const x: WordCtx = { c, u, ab, b, n, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {
     id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: modDetails(ab), summary: '', gist: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
-    targets: targetWords(ab.rider ? ab.rider.target : ab.target), hits: ab.hit?.hits ?? 1, hitMods: (ab.hit?.mods ?? []).map(hitModWords), effects: [],
+    targets: targetWords(ab.rider ? ab.rider.target : ab.target), hits: ab.hit?.hits ?? 1, hitMods: (ab.hit?.mods ?? []).map(m => hitModWords(m, n ?? undefined)), effects: [],
     estimate: { ...est, ...(target && dmgT ? { vs: target.name, vsDmg: { min: dmgT.min, max: dmgT.max, avg: dmgT.avg } } : {}) }, costs: costList(ab), notes: [],
   };
   if (u.side === 'merc' && (ab.hit || needsFlip([...ab.effects, ...(ab.rider?.effects ?? [])]))) { // resolve.ts: a card flips only for a hit or a flip-scaled number
@@ -277,7 +289,9 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   if (ab.hit) {
     const h = ab.hit;
     d.type = hitType(u, h, target);
-    d.power = h.dmg != null ? `${num(h.dmg)} a hit${h.hits && h.hits > 1 ? ` × ${h.hits} hits` : ''}` : `${pc(h.power)} power per head${h.hits && h.hits > 1 ? ` × ${h.hits} hits, each its own flip` : ''}`;
+    const many = h.hits && h.hits > 1 ? ` × ${h.hits} hits, each its own flip` : '';
+    d.power = h.dmg != null ? `${num(h.dmg)} a hit${h.hits && h.hits > 1 ? ` × ${h.hits} hits` : ''}`
+      : n != null ? `${coinWord(x, hitPower(u, h))} damage${many} (${pc(hitPower(u, h))} of ${n} coins, each heads 1 damage)` : `${pc(h.power)} power${many}`; // D-0255
     if (h.type === 'anyElement') d.notes.push("any element: you pick Fire, Frost, Lightning or Chaos each use");
     if (h.type === 'bloodline') d.notes.push(`your bloodline element (${d.type})`);
     if (h.splash) d.notes.push(`neighbours take ${pc(h.splash)} of the hit`);
@@ -285,10 +299,11 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   }
   d.effects = (ab.rider ? ab.rider.effects : ab.effects).flatMap(e => effWords(e, ab.rider ? { ...x, ab: { ...ab, target: ab.rider.target }, defTo: ab.rider.target.side === 'self' ? 'self' : 'target' } : x));
   if (ab.rider) {
+    const riderPow = n != null && ab.hit ? `${coinWord(x, hitPower(u, ab.hit))} damage` : `${pc(ab.hit?.power ?? 0)} power`;
     d.rider = {
       attack: ab.rider.atkName ?? 'your best 0-cooldown attack', from: `from ${ranksWord(ab.rider.atkFrom ?? ab.from)}`,
-      text: `also attacks ${targetWords(ab.target)} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${pc(ab.hit?.power ?? 0)} per head, ${d.type ?? ''}), from ${ranksWord(ab.rider.atkFrom ?? ab.from)}; where it can't, the support part works alone`,
-      gist: `also attacks ${targetWords(ab.target, false).replace(/ {2,}/g, ' ').trim()} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${pc(ab.hit?.power ?? 0)} per head, ${d.type ?? ''}); where it can't reach, the support part works alone`,
+      text: `also attacks ${targetWords(ab.target)} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${riderPow}, ${d.type ?? ''}), from ${ranksWord(ab.rider.atkFrom ?? ab.from)}; where it can't, the support part works alone`,
+      gist: `also attacks ${targetWords(ab.target, false).replace(/ {2,}/g, ' ').trim()} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${riderPow}, ${d.type ?? ''}); where it can't reach, the support part works alone`,
     };
   }
   if (ab.cost?.cd) d.cooldown = ab.cost.cd;

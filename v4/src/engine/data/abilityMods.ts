@@ -111,9 +111,9 @@ const elemName = (b: Ability) => { const t = b.hit?.type; return t && t in ELEME
 const inflictedFx = (fx: Effect[]): Effect[] => fx.flatMap(e => (e.k === 'if' ? inflictedFx([...e.then, ...(e.else ?? [])]) : e.k === 'onKill' ? inflictedFx(e.then) : inflicted(e) ? [e] : []));
 /** each status the card inflicts, how a mod changes it: "Bleed 50% stronger", "Weak → Weak+" (deduped, in card order) */
 const statusChanges = (b: Ability, f: (e: Effect) => string): string => [...new Set(inflictedFx(b.effects).map(f).filter(Boolean))].join(', ');
-/** a status mod in words: the status it adds, sized by the card's damage whatever its element (designer 2026-10-25) */
+/** a status mod in words: the status it adds whatever the card's element (designer 2026-10-25); its potency flips its own share of the coins (D-0255) */
 const stackW = (stack: 'bleed' | 'poison' | 'burn' | 'chilled' | 'shocked', share: number) => {
-  const of = `${pcw(share)} of the damage`;
+  const of = `${pcw(share)} of the coins`;
   if (stack === 'chilled') return `also inflicts Chilled: the target's next ${P.dotCount} attacks deal less, by ${of}`;
   if (stack === 'shocked') return `also inflicts Shocked: the next direct hit the target takes deals more, by ${of}`;
   return `also inflicts ${STATUS_WORD[stack]}: ${of} each turn, ${P.dotCount} turns`;
@@ -125,7 +125,7 @@ for (const [name, type] of [['Fiery', 'Fire'], ['Frosty', 'Frost'], ['Charged', 
     fits: a => isDamaging(a) && !typeless(a),
     apply: a => { a.hit = { ...a.hit!, type }; more(a, 0.1); } });
 }
-// ---------- status (damage): adds that stack ⌈10% of the damage⌉×3 whatever the card's element (a Bleeding mod on a Fire card still bleeds), always lands (migration F29)
+// ---------- status (damage): adds that stack (merc: 10% of the coins, D-0255)×3 whatever the card's element (a Bleeding mod on a Fire card still bleeds), always lands (migration F29)
 for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['Burning', 'burn'], ['Chilling', 'chilled'], ['Shocking', 'shocked']] as const) {
   mod({ name, family: 'status', text: () => stackW(stack, 0.1), fits: isDamaging, apply: a => add(a, { k: 'stack', stack, share: 0.1 }) });
 }
@@ -167,7 +167,7 @@ mod({ name: 'Empathic', family: 'sustain', rare: true, text: b => `you also heal
   apply: a => add(a, { k: 'heal', power: r3(0.3 * cardPower(a)), to: 'self' }) });
 mod({ name: 'Overflow', family: 'sustain', rare: true, text: () => '30% of the healing past full HP becomes a shield', fits: healsTarget,
   apply: a => { a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, overflowShield: 0.3 } : e)); } });
-mod({ name: 'Mending', family: 'sustain', text: b => `${allyW(b)} also heals a little (20% power per head)`, fits: a => isBuff(a) && onAlly(a), apply: a => add(a, { k: 'heal', power: 0.2 }) });
+mod({ name: 'Mending', family: 'sustain', text: b => `${allyW(b)} also heals a little (20% of the coins)`, fits: a => isBuff(a) && onAlly(a), apply: a => add(a, { k: 'heal', power: 0.2 }) });
 // ---------- over time: part of the heal becomes a Regen instance (count 3), more in total
 mod({ name: 'Regenerating', family: 'overTime',
   text: b => `${gainsW(b)} Regen: heals each turn for ${P.dotCount} turns${healsTarget(b) ? '; 20% less healing up front, more in total' : ''}`,
