@@ -63,9 +63,9 @@ export function restock(r: RngState, camp: Campaign): void {
   const L = medianLevel(camp), bonus = stockCapBonus(camp);
   const ML = Math.min(L, B.stockMaterialLevelPerTier * camp.tier); // D-0242: Prestige caps the level of material tickets sold
   const item = (kind: 'recruit' | 'material', star: number): ShopItem => {
-    const lv = kind === 'material' ? ML : L;
+    const lv = ML; // D-0263: recruit tickets take the material level rule (median, capped by the tier, D-0242)
     const t = plainTicket(r, kind, star, lv, T.shopTicketLine(kind, star));
-    return { kind: 'ticket', ticket: t, price: shopPrice(kind === 'recruit' ? recruitValue(star) : materialValue(star, lv)) };
+    return { kind: 'ticket', ticket: t, price: shopPrice(kind === 'recruit' ? recruitValue(star, lv) : materialValue(star, lv)) };
   };
   const stock: ShopItem[] = [item('recruit', 1)]; // a wipe never locks the player out (base.md)
   for (let i = 1; i < stockSize(camp); i++) {

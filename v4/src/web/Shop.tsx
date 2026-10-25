@@ -365,7 +365,7 @@ export function TicketCard({ t, children, i = 0 }: { t: Ticket; children?: React
     <div className={`tk k-${t.kind} s${starTier(t.star)}`} style={{ '--i': i } as CSSProperties}>
       <div className="tk-stub"><span className="emo">{t.kind === 'recruit' ? '👤' : '⛓'}</span><span className="tk-floor">≥{stars(t.star)}</span></div>
       <div className="tk-body">
-        <div className="tk-kind">{t.kind === 'recruit' ? 'Recruit ticket' : `Lv ${t.level ?? '?'} material ticket`}</div>
+        <div className="tk-kind">{t.kind === 'recruit' ? `${(t.level ?? 1) > 1 ? `Lv ${t.level} r` : 'R'}ecruit ticket` : `Lv ${t.level ?? '?'} material ticket`}</div>
         <div className="tk-line">{t.line.replace(/^🎟\s*/, '')}</div>
         {children}
       </div>

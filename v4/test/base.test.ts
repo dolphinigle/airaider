@@ -10,7 +10,7 @@ import {
 import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
 import { levelOffer, levelUpPicks, levelsReady, xpToNext } from '../src/engine/campaign/career';
-import { makeTicket } from '../src/engine/campaign/board';
+import { makeTicket, recruitValue } from '../src/engine/campaign/board';
 import { coinsFor } from '../src/engine/fight/damage';
 import { stat } from '../src/engine/fight/core';
 
@@ -101,6 +101,18 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     expect(v.level).toBe(3);
     expect(v.skills![name]!.level).toBe(2); // D-0244: the Lv 3 battle skill starts at 2
     expect(levelUpPicks({ ...v, level: 2 })).toEqual([]); // a star-up reset never offers it again
+  });
+  it('D-0263: a recruit ticket has a level; the recruit joins at Lv 1 with the XP to reach it, and its value grows less with level than with star', () => {
+    let s = shop(9, 1000);
+    const k = camp(s);
+    k.tickets = [makeTicket(s.rng, 'recruit', 1, 4, null)];
+    s = open(s, 'Recruiting Hall');
+    s = doCmd(s, choices(s).find(c => c.cmd.t === 'pull')!.cmd);
+    const u = camp(s).pending!.at(-1)!.unit!;
+    expect(u.level).toBe(1);
+    expect(levelsReady(u)).toBe(3);
+    expect(recruitValue(1, 10)).toBeLessThan(recruitValue(2, 1) * 1.2); // Lv 10 is worth about one star
+    expect(recruitValue(1, 4)).toBeGreaterThan(recruitValue(1, 1));
   });
   it('D-0252: the third coin is the player\'s pick of two (D-0253); the offer is fixed by the merc\'s seed', () => {
     let s = shop(7, 1000);

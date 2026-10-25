@@ -4,7 +4,7 @@
 import type { RngState } from '../rng';
 import type { Campaign, GameEvent, Pending, Unit } from '../types';
 import type { Race } from '../data/mercgen';
-import { newMerc } from '../campaign/career';
+import { newMerc, xpToNext } from '../campaign/career';
 import { materialValue, squadSize } from '../campaign/board';
 import * as T from '../text';
 import { materialRequest, recruitRequest } from '../text/ai';
@@ -36,11 +36,13 @@ export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]
       ...(f.background ? { background: String(f.background) } : {}), ...(f.weapon ? { weapon: String(f.weapon) } : {}),
     });
     u.career!.line = T.recruitLine(r, u.career!.info.background, u.career!.info.race);
+    const L = Math.max(1, t.level ?? 1); // D-0263: Lv 1 with the XP to reach the ticket's level; the Training Hall makes each level's picks (D-0252)
+    for (let l = 1; l < L; l++) u.career!.xp += xpToNext(l);
     const p: Pending = { id: nextId(camp), kind: 'recruit', until, unit: u, star };
     const facts = Object.fromEntries(Object.entries(f).map(([k, v]) => [k, String(v)]));
     recruitRequest(camp, u, { rng: snap, star, facts, found: t.generic ? null : t.line, fixed: false }); // step 4: name, description, image, skills (D-0114, D-0149)
     (camp.pending ??= []).push(p);
-    ev.push({ t: 'info', text: `🎟 The ticket pulls ${u.name}, a ${'★'.repeat(Math.floor(star))}${star % 1 ? '½' : ''} ${u.career!.info.race} ${u.career!.info.background.toLowerCase()}. ${u.career!.line} Hire for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });
+    ev.push({ t: 'info', text: `🎟 The ticket pulls ${u.name}, a ${'★'.repeat(Math.floor(star))}${star % 1 ? '½' : ''} ${u.career!.info.race} ${u.career!.info.background.toLowerCase()}${(t.level ?? 1) > 1 ? ` with the XP for Lv ${t.level} (level up at the Training Hall)` : ''}. ${u.career!.line} Hire for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });
     return;
   }
   const deal: string[] = [];

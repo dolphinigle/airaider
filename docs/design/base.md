@@ -4,7 +4,7 @@ The week at home: a list of buildings, every one a gold sink, and one action per
 
 ## The week (D-0122, D-0125, D-0129)
 
-Recruits join at Lv 1 (D-0163). Each merc takes **one action a week**, one of four: go on the quest, **rest** (free, −8 stress), the **Infirmary** or the **Tavern**. Losing a quest costs gold through healing and stress relief.
+Recruits join at Lv 1 (D-0163), **with the banked XP to reach their ticket's level** (D-0263), levelled at the Training Hall. Each merc takes **one action a week**, one of four: go on the quest, **rest** (free, −8 stress), the **Infirmary** or the **Tavern**. Losing a quest costs gold through healing and stress relief.
 
 **Order** (D-0163): at the week's start the player picks the quest and sets every merc's action; the quest runs; then a free **shop phase** (Training Hall, Recruiting Hall, Forge, Merchant, Prestige) that costs no merc-week. The reserved quest keeps its own slot beside the 3 fresh ones.
 
@@ -33,7 +33,7 @@ Slots limit recovery: the Infirmary and the Tavern take only so many mercs a wee
 Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Infirmary:** treat an injury 0.10 P(merc level); **Tavern:** −50 stress 0.25 P(merc level); 2 slots a week each, +1 per level.
 - **Training Hall:** a level-up 0.10 P(new level).
-- **Recruiting:** a recruit ticket's value is 20 gold × 1.3 per half star above 1★; hiring costs 0.25 P(median roster level) on the same star curve.
+- **Recruiting:** a recruit ticket's value is 20 gold × 1.3 per half star above 1★, × (1 + 0.1 per level above 1) (D-0263; tickets have a level like materials'); hiring costs 0.25 P(median roster level) on the same star curve.
 - **Materials:** a material ticket is 0.15 P(L) on the star curve; buying the material costs its value.
 - **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out). Its material tickets are capped in level by the Prestige tier (working: 2 levels per tier), and a new tier restocks it (D-0242).
 - **Forge:** 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (D-0155; design/equipment.md).

@@ -434,7 +434,7 @@ export type TicketKind = 'recruit' | 'material';
 export interface Ticket {
   kind: TicketKind;
   star: number;                      // the floor, half steps
-  level?: number;                    // material: its level
+  level?: number;                    // its level (material; recruit too, D-0263: the recruit comes with the XP to reach it)
   value: number;                     // D-0133 value (gold)
   facts: Record<string, string | number>; // recruit: race, gender, background, weapon · material: level, star, traits
   line: string;                      // where and how the squad got it (fallback text; AI later)

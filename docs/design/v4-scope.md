@@ -146,5 +146,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0260: Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II; Tier IV's deed becomes a 3★ quest.
 - 2026-10-26, D-0261: no magic skill checks (Fire, Frost, Lightning, Holy, Dark leave the checkable list and the places).
 - 2026-10-26, D-0262: having the check skill adds +8 coins; checks need 6 + ceil(L/2) + (★ − 1) heads.
+- 2026-10-26, D-0263: recruit tickets have a level (set like materials'); the recruit joins at Lv 1 with the XP to reach it; value ×(1 + 0.1 (L − 1)), the star still the main driver.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

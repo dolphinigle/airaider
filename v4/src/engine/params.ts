@@ -206,6 +206,7 @@ export const P = {
     ticketStar: { Short: 0, Medium: 0.5, Marathon: 1 } as Record<string, number>, // ticket floor = quest star − 1 + this, 1★–5★ (E-0013 C2)
     ticketCap: 0.75,          // tickets ≤ 75% of V: downgrade, then drop the extra ticket (E-0013 C2)
     recruitValue: 20, starStep: 1.3, materialValue: 0.15, // R(s) = 20 × 1.3^(2(s−1)); M(s, L) = 0.15 P(L) × 1.3^(2(s−1)) (D-0133)
+    recruitLevelStep: 0.1,    // D-0263: a recruit ticket's value × (1 + 0.1 (L − 1)); the star stays the main driver (Lv 10 ≈ one star)
     freeTicketStar: 1,        // after the first quest: a free generic 1★ recruit ticket (D-0176)
     deedEvery: 2,             // a deed quest at least every 2 weeks while the deed is unmet (D-0134)
     deedStarFrom: 7,          // deeds VII–X want a starred boss quest (base.md); working: ≥ 2★

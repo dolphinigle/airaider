@@ -19,9 +19,9 @@ const C = P.camp;
 
 export const Pv = (L: number): number => C.pUnit * (1 + C.pSlope * (L - 1));
 const curve = (s: number): number => C.starStep ** (2 * (s - 1));
-export const recruitValue = (s: number): number => C.recruitValue * curve(s);
+export const recruitValue = (s: number, L = 1): number => C.recruitValue * curve(s) * (1 + C.recruitLevelStep * (Math.max(1, L) - 1)); // D-0263
 export const materialValue = (s: number, L: number): number => C.materialValue * Pv(L) * curve(s);
-export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number => (t.kind === 'recruit' ? recruitValue(t.star) : materialValue(t.star, t.level ?? 1));
+export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number => (t.kind === 'recruit' ? recruitValue(t.star, t.level ?? 1) : materialValue(t.star, t.level ?? 1));
 // ------------------------------------------------------------ shape (D-0245: lines grow with quest level)
 
 /** fights (not counting the boss) and whether a boss ends the line, for a length at a quest level */
@@ -86,17 +86,17 @@ export function makeTicket(r: RngState, kind: Ticket['kind'], star: number, leve
   const facts: Ticket['facts'] = kind === 'recruit'
     ? { race: R.weighted(r, Object.keys(RACE_WEIGHT) as Race[], x => RACE_WEIGHT[x]), gender: R.chance(r, 0.5) ? 'man' : 'woman', background: R.pick(r, traitsOf('background')).name, weapon: R.pick(r, WEAPONS) }
     : { level, star, traits: R.weighted(r, P.base.traitCount, x => x[1])[0], bonus: R.weighted(r, P.base.pullSteps, x => x[1])[0] }; // D-0144: 1–3 traits; D-0160: the star (floor + bonus) rolled now
-  const t: Ticket = { kind, star, ...(kind === 'material' ? { level } : {}), value: 0, facts, line: '' };
+  const t: Ticket = { kind, star, level, value: 0, facts, line: '' }; // D-0263: recruit tickets have a level too
   t.value = Math.round(ticketValue(t));
   t.line = T.ticketLine(t, place);
   return t;
 }
 export function genericTicket(star: number): Ticket {
-  return { kind: 'recruit', star, value: Math.round(recruitValue(star)), facts: {}, line: `🎟 A free ${star}★ recruit ticket (generic).`, generic: true };
+  return { kind: 'recruit', star, level: 1, value: Math.round(recruitValue(star)), facts: {}, line: `🎟 A free ${star}★ recruit ticket (generic).`, generic: true };
 }
 /** a ticket with no quest line (the Mine's, the Merchant's): recruit facts roll at the pull; material facts now (D-0160) */
 export function plainTicket(r: RngState, kind: Ticket['kind'], star: number, level: number, line: string): Ticket {
-  if (kind === 'recruit') return { kind, star, value: Math.round(recruitValue(star)), facts: {}, line, generic: true };
+  if (kind === 'recruit') return { kind, star, level, value: Math.round(recruitValue(star, level)), facts: {}, line, generic: true };
   const t = makeTicket(r, 'material', star, level, null);
   return { ...t, line, generic: true };
 }
