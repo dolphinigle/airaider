@@ -140,7 +140,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0131](D-0131-quest-structure-for-v4-star-ladder-lengths-check-nodes-retre.md) | "Quest structure for v4: star ladder, lengths, check nodes, retreat and wipe pay, injuries, value-split rewards" | superseded → D-0157 | claude | 2026-10-24 |
 | [D-0132](D-0132-quest-writing-pipeline-engine-picks-ai-writes-quest-wide-key.md) | "Quest writing pipeline: engine picks, AI writes, quest-wide keywords, dealt goal kinds, place-weighted skills" | accepted | claude | 2026-10-24 |
 | [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted | claude | 2026-10-24 |
-| [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted | designer | 2026-10-24 |
+| [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted → D-0256 | designer | 2026-10-24 |
 | [D-0135](D-0135-equipment-kits-locker-forge-hone-and-the-first-mod-effects.md) | "Equipment: kits, locker, forge, hone, and the first mod effects" | superseded → D-0136 | designer | 2026-10-24 |
 | [D-0136](D-0136-equipment-restated-engine-rolled-mods-and-the-closed-v4-mod-.md) | "Equipment restated: engine-rolled mods and the closed v4 mod pool" | superseded → D-0138 | designer | 2026-10-24 |
 | [D-0137](D-0137-hone-raises-the-kit-s-level-odds-set-by-the-kit-s-star.md) | "Hone raises the kit's level; odds set by the kit's star" | accepted | designer | 2026-10-24 |
@@ -169,7 +169,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0160](D-0160-working-calls-from-paper-playtest-run-2-ticket-facts-at-ques.md) | "Working calls from paper playtest run 2: ticket facts at quest creation, one flip per hit, no XP on retreat, deed progress from game start" | accepted | claude | 2026-10-24 |
 | [D-0161](D-0161-no-tutorial-in-the-v4-prototype-every-quest-takes-at-least-3.md) | "No tutorial in the v4 prototype; every quest takes at least 3 mercs from the start" | superseded → D-0164 | designer | 2026-10-24 |
 | [D-0162](D-0162-working-calls-restated-for-3-merc-quests-from-week-1-deeds-s.md) | "Working calls restated for 3-merc quests from week 1: deeds, starters, downed mercs, pulled results, skill XP" | superseded → D-0163 | claude | 2026-10-24 |
-| [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted | designer | 2026-10-24 |
+| [D-0163](D-0163-under-levelled-mercs-earn-up-to-2x-xp-on-higher-quests-recru.md) | "Under-levelled mercs earn up to 2x XP on higher quests; recruits stay Lv 1; aim for a roster of about 8 to rotate" | accepted → D-0256 | designer | 2026-10-24 |
 | [D-0164](D-0164-death-s-door-gives-an-injury-the-third-injury-kills-retreat-.md) | "Death's Door gives an injury; the third injury kills; retreat is the way to prevent it" | superseded → D-0165 | designer | 2026-10-24 |
 | [D-0165](D-0165-death-s-door-restated-every-hit-on-it-is-another-injury-a-hi.md) | "Death's Door restated: every hit on it is another injury; a hit with 3 injuries kills; no knockouts" | superseded → D-0172 | designer | 2026-10-24 |
 | [D-0166](D-0166-retreat-always-succeeds-no-automatic-retreat.md) | "Retreat always succeeds; no automatic retreat" | accepted | designer | 2026-10-24 |
@@ -262,4 +262,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0253](D-0253-level-up-stat-offer-is-two-stats-not-three.md) | "Level-up stat offer is two stats, not three" | accepted | designer | 2026-10-26 |
 | [D-0254](D-0254-real-game-ability-text-shows-statuses-as-a-chance-an-icon-an.md) | "Real game: ability text shows statuses as a chance, an icon and a number, with the rule on hover" | accepted | designer | 2026-10-26 |
 | [D-0255](D-0255-one-coin-is-one-point-a-card-flips-power-x-the-merc-s-coins-.md) | "One coin is one point: a card flips power x the merc's coins, each heads 1 damage, heal or ailment potency" | accepted | designer | 2026-10-26 |
+| [D-0256](D-0256-prestige-tiers-come-automatically-once-the-deed-is-met-gold-.md) | "Prestige tiers come automatically once the deed is met; gold buys only the tiers past X" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
