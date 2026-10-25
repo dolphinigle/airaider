@@ -2,7 +2,7 @@
 // (amounts, flags, ranks the engine reports); snapped back to the real state when playback ends. No rules here.
 import type { FightState, GameEvent, Side, StatusKey, Unit } from '../engine/types';
 
-export interface Chip { key: string; status: StatusKey; plus: boolean; count: string; born: number }
+export interface Chip { key: string; status: StatusKey; plus: boolean; count: string; born: number; turns?: number } // turns: a stack's turns left (its longest instance)
 export interface DUnit { hp: number; maxHp: number; shield: number; stress: number; dd: boolean; dead: boolean; corpse: boolean; gone: boolean; injuries: number; chips: Chip[] }
 export interface Display {
   units: Record<string, DUnit>;
@@ -18,9 +18,12 @@ export function chipsOf(u: Unit): Chip[] {
   const out: Chip[] = [];
   for (const t of u.tokens) out.push({ key: t.kind + (t.plus ? '+' : ''), status: t.kind, plus: t.plus, count: t.copies > 1 ? String(t.copies) : '', born: 0 });
   for (const s of u.states) out.push({ key: s.kind, status: s.kind, plus: false, count: `${s.turns}t`, born: 0 });
-  const by = new Map<string, number>();
-  for (const s of u.stacks) by.set(s.kind, (by.get(s.kind) ?? 0) + s.potency * (s.count ?? 1));
-  for (const [k, n] of by) out.push({ key: k, status: k as StatusKey, plus: false, count: String(n), born: 0 });
+  const by = new Map<string, number>(), turns = new Map<string, number>();
+  for (const s of u.stacks) {
+    by.set(s.kind, (by.get(s.kind) ?? 0) + s.potency * (s.count ?? 1));
+    if (s.count != null) turns.set(s.kind, Math.max(turns.get(s.kind) ?? 0, s.count));
+  }
+  for (const [k, n] of by) out.push({ key: k, status: k as StatusKey, plus: false, count: String(n), born: 0, ...(turns.has(k) ? { turns: turns.get(k)! } : {}) });
   return out;
 }
 
@@ -110,7 +113,8 @@ export function applyEvent(d0: Display, e: GameEvent, f: FightState): Display {
         else if (STACKS.has(e.status) && e.potency != null) count = String((Number(prev?.count) || 0) + e.potency * (e.n ?? 1));
         else count = String((Number(prev?.count) || (prev ? 1 : 0)) + (e.n ?? 1));
         if (count === '1') count = '';
-        const chip: Chip = { key, status: e.status, plus: !!e.plus, count, born: born++ };
+        const t = STACKS.has(e.status) && e.n != null && e.status !== 'shocked' ? Math.max(prev?.turns ?? 0, e.n) : prev?.turns;
+        const chip: Chip = { key, status: e.status, plus: !!e.plus, count, born: born++, ...(t != null ? { turns: t } : {}) };
         if (i >= 0) u.chips[i] = chip; else u.chips.push(chip);
       } else if (e.change === 'spent' && e.n != null && e.n > 0 && i >= 0) {
         u.chips[i] = { ...u.chips[i]!, count: e.n > 1 ? String(e.n) : '' };
@@ -122,7 +126,7 @@ export function applyEvent(d0: Display, e: GameEvent, f: FightState): Display {
     case 'tick': {
       const u = touch(e.unit); if (!u) break;
       const i = u.chips.findIndex(c => c.status === e.status);
-      if (i >= 0) { const left = Number(u.chips[i]!.count) || 0; u.chips[i] = { ...u.chips[i]!, count: String(Math.max(0, left - e.amount)), born: born++ }; }
+      if (i >= 0) { const c = u.chips[i]!, left = Number(c.count) || 0; u.chips[i] = { ...c, count: String(Math.max(0, left - e.amount)), born: born++, ...(c.turns != null ? { turns: Math.max(0, c.turns - 1) } : {}) }; }
       break;
     }
     case 'move': {

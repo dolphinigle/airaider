@@ -442,8 +442,8 @@ function UnitView(p: {
 
 function StatusChip({ ch }: { ch: Chip }) {
   return (
-    <span className={`chip ${isBad(ch.status) ? 'bad' : 'good'} ${ch.born ? 'pop' : ''}`} title={statusTip(ch.status, `${STATUS_NAME[ch.status]}${ch.plus ? '+' : ''}`, ch.count)}>
-      <span className="emo">{statusEmoji(ch.status)}</span>{ch.plus ? '+' : ''}{ch.count && <b>{ch.count}</b>}
+    <span className={`chip ${isBad(ch.status) ? 'bad' : 'good'} ${ch.born ? 'pop' : ''}`} title={statusTip(ch.status, `${STATUS_NAME[ch.status]}${ch.plus ? '+' : ''}`, ch.count, ch.turns)}>
+      <span className="emo">{statusEmoji(ch.status)}</span>{ch.plus ? '+' : ''}{ch.count && <b>{ch.count}</b>}{ch.turns != null && <i className="chip-t">{ch.turns}t</i>}
     </span>
   );
 }
@@ -673,7 +673,7 @@ function TargetCard({ f, m, unitId, choice, disp, active }: { f: FightState; m: 
           {d.chips.length === 0 && d.injuries === 0 && <span className="muted">No statuses</span>}
           {d.dd && <div className="bad" title={TERM.deathsDoor}>💀 Death's Door: the next hit is another injury</div>}
           {d.injuries > 0 && <div className="bad" title={u.injuries.map(injuryTip).join('\n')}>🩹 {d.injuries}/3 injuries: {u.injuries.join(', ')}</div>}
-          {d.chips.map(ch => <div key={ch.key} className={isBad(ch.status) ? 'bad' : 'good'} title={statusTip(ch.status, STATUS_NAME[ch.status], ch.count)}>{statusEmoji(ch.status)} {STATUS_NAME[ch.status]}{ch.plus ? '+' : ''} {ch.count} <small className="tc-help">{STATUS_HELP[ch.status]}</small></div>)}
+          {d.chips.map(ch => <div key={ch.key} className={isBad(ch.status) ? 'bad' : 'good'} title={statusTip(ch.status, STATUS_NAME[ch.status], ch.count, ch.turns)}>{statusEmoji(ch.status)} {STATUS_NAME[ch.status]}{ch.plus ? '+' : ''} {ch.count}{ch.turns != null ? ` · ${ch.turns} turn${ch.turns === 1 ? '' : 's'} left` : ''} <small className="tc-help">{STATUS_HELP[ch.status]}</small></div>)}
           {(u.intents ?? []).filter(i => i.shown).map((it, i) => <div key={'i' + i} className="intent-line">⚑ intends {abilityOf(u, it.ability)?.name ?? it.ability} → {unitName(f, it.target)}{it.big ? ' (BIG)' : ''}</div>)}
         </div>
       )}

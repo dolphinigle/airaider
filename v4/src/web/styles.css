@@ -186,6 +186,7 @@ button:disabled { cursor: default; }
 .chip { display: inline-flex; align-items: center; gap: 1px; font-size: 14px; padding: 0 4px; height: 21px; border-radius: 3px; background: rgba(10, 30, 14, 0.85); border: 1px solid #3e7a48; line-height: 1; }
 .chip.bad { background: rgba(40, 8, 8, 0.85); border-color: #9a3a2c; }
 .chip b { font-size: 11px; color: #fff; font-weight: 800; margin-left: 1px; }
+.chip .chip-t { font-style: normal; font-size: 10px; color: #e8cfa0; font-weight: 700; margin-left: 3px; opacity: 0.9; } /* a stack's turns left */
 .chip.pop { animation: pop 0.45s ease-out; }
 @keyframes pop { 0% { transform: scale(2); filter: brightness(2); } 100% { transform: scale(1); } }
 
