@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Does each v4 build step play right and feel fun when played by hand through the text UI, and what breaks?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-0208, D-0210]
+decisions: [D-0208, D-0210, D-0211, D-0212, D-0213, D-0214, D-0215, D-0216, D-0217, D-0218, D-0219]
 commit: v4-playable
 ---
 
@@ -41,9 +41,11 @@ D-0201: Claude playtests every step by playing the text UI on the same engine th
 
 **Step 5 prep (balance, working numbers only):** campaign Short / Medium / Long won 76 / 32 / 0% → 80 / 69 / 13%; week-15 mean stress 73 → 59; mercs on Death's Door who died 16% → 9%; deaths one per 17 weeks for a careful player. Long quests and short fights need designer numbers (proposals P1–P6 in `v4/test/balance/report.md`).
 
+**Designer's first play (2026-10-25), notes and what they led to:** sprites missing in one session (a failed sprite-list load was cached; now retried); "need to be able to view ability details", "damage estimate … like damage 0-10" (D-0212 → D-0214: range on buttons, average only in details); "mercs should get a baseline HP increase per level" and "CON should give noticable hp" (D-0213; the re-run showed hits-to-down drifting 4.6 → 6.5 with level, so D-0217 sizes foe hits at the level's expected CON: flat 4.5–4.8); "move ally is too overloaded" (D-0215); "mine should work the same way as recruiting hall" (D-0216); "see what attribute a skill/ability is based on" (D-0218); "see ability mods" (D-0219); Sonnet as a second text provider (D-0211; side-by-side in `v4/test/sonnet-vs-luna.md`); the GUI lagged on a CPU loaded by other work (played from another PC via `npm run gui:lan`).
+
 ## Verdict
 
-(Running until the designer plays.) The fight and the loop play right by hand; the open problems are balance (stress, attrition, speed) and design questions, listed in docs/NOW.md "Waiting on the designer".
+(Running while the designer plays.) The fight and the loop play right by hand; the open problems are balance (stress, attrition, speed) and design questions, listed in docs/NOW.md "Waiting on the designer".
 
 ## Next
 

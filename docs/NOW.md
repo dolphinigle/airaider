@@ -16,7 +16,9 @@ Claude's plan; each step ends playable as text and playtested by playing. How to
 2. ✅ **Quest loop:** board, reserve, quest lines, checks, rewards, retreat, wipe, XP.
 3. ✅ **The week and the base:** nine buildings, week actions, Training Hall, recruiting, Forge, Mine, Merchant, Prestige and deeds; town, board, road and shop screens.
 4. ✅ **AI text:** quest cards, run lines, foe names and flavor picks, recruits, materials, kits on `gpt-6-luna` through a local proxy; offline fallback text; the recruit-skill switch built (AI picks are the default; side-by-side in `v4/test/recruit-switch.md`).
-5. ✅ A balance pass on Claude's working numbers (`v4/test/balance/report.md`) and a first-time-player GUI review; tag **`v4-playable`**. **Now: the designer plays** (`v4/NOTES.md` "How to play": `cd v4 && npm install && npm run gui`), then a balance pass from that play.
+5. ✅ A balance pass on Claude's working numbers (`v4/test/balance/report.md`) and a first-time-player GUI review; tag **`v4-playable`**.
+6. **Now: the designer plays** (`cd v4 && npm run gui`, or `npm run gui:lan` to play from another PC on the network at http://<this machine>:5174). Changes made from their play so far (2026-10-25): Sonnet as a second AI text provider (D-0211); ability details and range estimates (D-0212 → D-0214); merc HP grows with level and CON (D-0213), foe hits at the level's expected CON (D-0217); Move Ally without its attack rider (D-0215); material pulls at the Mine (D-0216); attributes shown on skills and abilities (D-0218); ability mods shown (D-0219). Next: keep taking the designer's play notes; then a balance pass from their play (owed item 2) once the open numbers below are ruled.
+- **Claude's test servers use port 5199**; never start, stop or kill anything on 5174 or 3211 while the designer may be playing.
 
 Rulings made during the build: a new decision, plus a line in v4-scope's "Changed during v4". Build playtests: E-0018.
 
