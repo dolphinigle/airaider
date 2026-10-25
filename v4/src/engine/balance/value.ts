@@ -28,7 +28,8 @@ export const VALUE = {
     empowered: 60, lingering: 35, echo: 120, deathward: 45 } as Record<string, number>,
   stun: 60,                // (d) Stun: flat, no delay, no copies
   plus: 1.5,               // a plus tier
-  state: { guarded: 50, stealth: 50, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
+  state: { guarded: 35, stealth: 35, taunt: 20, riposte: 20, marked: 15, leech: 15, steeled: 15, frostguard: 15, vengeful: 15 } as Record<string, number>, // each turn; Riposte at 60% potency
+  stateNow: ['guarded', 'stealth'] as string[], // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)") they work at once: no delay
   move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
   cleanse: { all: 60, one: 30, list: 40 }, // (d) every bad status 60, one kind 30
   stressPoint: 10,         // (d) each point of ally stress relieved
@@ -136,7 +137,7 @@ export function abilityValue(ab0: Ability): AbilityValue {
           v(`${label}${copies} ${e.token}${e.plus ? '+' : ''}`, worth * onArea * mult * (e.chance ?? 1));
           break;
         }
-        case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * D * onArea * mult); break;
+        case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * (VALUE.stateNow.includes(e.state) ? 1 : D) * onArea * mult); break;
         case 'stack': case 'elementStack': {
           const s = 'stack' in e ? e.stack : 'element';
           const share = e.share ?? (s === 'shocked' ? P.shockedShare : s === 'regen' ? P.regenShare : P.dotShare), cnt = s === 'shocked' ? 1 : ('count' in e ? e.count : undefined) ?? P.dotCount;

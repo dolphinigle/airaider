@@ -1,10 +1,10 @@
 # Ability budget
 
-What every battle card may be worth: 100 points plus what its drawbacks pay, priced from one table (D-0221).
+What every battle card may be worth: 100 points plus what its drawbacks pay, priced from one table (D-0221 → D-0222).
 
 A point is 1% of a standard hit (D-0115). The full price list is the engine table `VALUE` in `v4/src/engine/balance/value.ts`; `npx tsx test/balance/abilities.ts` scores every base card against it (`v4/test/balance/out/abilities.md`), and the page "Ability Budget" (a copy at `v4/test/balance/out/ability-budget.html`) lays it out with the skill themes and worked examples.
 
-## Rules (D-0221)
+## Rules (D-0221 → D-0222)
 
 - **New mechanics are priced first.** A mechanic the budget doesn't price yet (a new effect, status, hit shape or cost) gets its price in the table and on the page before any card uses it.
 - **Baseline:** a 0-cooldown card used from ranks 1–2, hitting one foe in ranks 1–2, is worth 100.
@@ -20,7 +20,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **Area:** an area card spreads a bigger total over more targets: 2 share 120%, 3 share 150%, 4 share 180%.
 - **Delay:** what pays off on a later turn counts ×⅔ (delayed damage may be 150% of a direct hit).
 - **Tokens:** the first copy costs the most (Strength, Block, Weak, Vulnerable, Dodge 60), then 85% and 70% of it. Stun is 60 flat: no delay, no copies.
-- **States, each turn:** Guarded and Stealth 50, Taunt and Riposte 20, Marked and the rest 15.
+- **States, each turn:** Guarded and Stealth 35 with no delay (they work at once: 3 turns is a card), Taunt and Riposte 20, Marked and the rest 15.
 - **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 10; execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
 - **Out of the budget:** ability mods (the upgrades a star buys) and foes (their threat budget, [enemies.md](enemies.md)).
 - **On budget** is within ±15%.
