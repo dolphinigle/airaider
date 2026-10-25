@@ -18,8 +18,8 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 - **Infirmary:** treat one injury for gold and the merc's week; levels add beds.
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.
 - **Merchant:** restocks every week with low-tier tickets and more; high-star tickets come only from quests (D-0126). Levels add stock.
-- **Forge:** forge a material into gear for gold; upgrade gear with a rare item that can fail. Levels raise the highest gear level.
-- **Mine:** produces low-tier material tickets on its own every week (no merc works it); levels speed it up and raise the tickets.
+- **Forge:** forge a material (pulled at the Mine, D-0216) into gear for gold; upgrade gear with a rare item that can fail. Levels raise the highest gear level.
+- **Mine:** where material tickets are pulled, as the Recruiting Hall pulls recruits: spend a ticket, see the random material, buy it or let it go (D-0216). It also produces low-tier material tickets on its own every week (no merc works it); levels speed it up and raise the tickets.
 - **Training Hall:** level-ups happen here, for gold (D-0102); a level-up takes no week.
 
 ## Company Prestige (D-0134)
