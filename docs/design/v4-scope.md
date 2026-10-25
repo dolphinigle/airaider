@@ -152,5 +152,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0265: harsher XP below the merc's level: 1 below ×0.5, 2 below ×0.2, 3+ none.
 - 2026-10-26, D-0266 (claude, at the designer's ask): slower level curve from Lv 3: 1, 2, 4, 5, 6, 8, 10, 15, 25, 100 on-level quests.
 - 2026-10-26, D-0267: the designer's curve replaces D-0266: 1, 2, 4, 6, 9, 13, 20, 40, 80 on-level quests (time to grind before the foe power bump from Lv 4).
+- 2026-10-26, D-0268: foes are balanced by their own math and may cheat (not bound by the merc budget, coins or caps); the threat budget and enemies.md's principles bound them.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

@@ -8,6 +8,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 - **Hard but winnable.** A regular fight is almost always won. The danger is attrition across fights and the boss (D-0115 → D-0178).
 - **Nothing bullshit.** Big hits are capped against the target's own max HP; telegraphed hits are shown and never crit (D-0115 → D-0178, D-0117).
 - **The engine owns every number.** The AI chooses only flavor and names (D-0120).
+- **Foes have their own math and may cheat** (D-0268): they needn't follow the mercs' rules (ability budget, coins, caps, limits). The pack's threat budget and the principles above bound them.
 
 ## Foe numbers (D-0115 → D-0178)
 
