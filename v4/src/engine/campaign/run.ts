@@ -187,7 +187,7 @@ function finishQuest(s: GameState, camp: Campaign, outcome: QuestOutcome, ev: Ga
     const sk = Object.entries(got).map(([k, v]) => `${k} +${v}`).join(', ');
     log(`${u.name}: ${xp[u.id] ? `+${xp[u.id]} XP` : 'no XP'}${sk ? ` · skill XP ${sk}` : ''}`);
   }
-  for (const u of camp.roster) { delete u.questStressInc; }
+  for (const u of camp.roster) { delete u.questStressInc; if (!u.dead) { u.hp = u.maxHp; u.deathsDoor = false; u.shield = 0; } } // D-0234: HP heals on the way home; injuries and stress stay
   const dead = run.squad.filter(id => byId(camp, id).dead);
   if (dead.length) log(`✝ Lost: ${dead.map(id => byId(camp, id).name).join(', ')}.`);
   camp.history.push({ week: camp.week, level: q.level, star: q.star, length: q.length, outcome });

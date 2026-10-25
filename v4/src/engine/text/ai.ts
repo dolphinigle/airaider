@@ -14,7 +14,7 @@ import { SKILLS } from '../data/abilities';
 import { isWM, legalBattle, type Race } from '../data/mercgen';
 import { KIT_MODS } from '../data/kitmods';
 import { newMerc } from '../campaign/career';
-import { ATOMS, FAMILY_EMOJI, INITIALS, INITIALS_FOR, KEEPSAKES, MATERIAL_STUFF, PLURAL, SKILL_EMOJI } from './index';
+import { ATOMS, FAMILY_EMOJI, HABITS, INITIALS, INITIALS_FOR, KEEPSAKES, MATERIAL_STUFF, PLURAL, SKILL_EMOJI } from './index';
 
 const clone = <X>(x: X): X => JSON.parse(JSON.stringify(x)) as X;
 const queue = (camp: Campaign): AiRequest[] => (camp.ai ??= []);
@@ -74,6 +74,8 @@ export function recruitRequest(camp: Campaign, u: Unit, o: { rng: RngState; star
     keepsake: KEEPSAKES[((o.rng[0] ^ salt) >>> 0) % KEEPSAKES.length]!, // dealt from the pull's rng state without drawing from the game's rng
     initial: dealInitial(INITIALS_FOR[i.people ?? i.race] ?? INITIALS, (o.rng[1] ^ salt) >>> 0, (o.rng[3] ^ salt) >>> 0),
     atom: ATOMS[((o.rng[2] ^ salt) >>> 0) % ATOMS.length]!,
+    habit: HABITS[(((o.rng[2] >>> 7) ^ salt) >>> 0) % HABITS.length]!,
+    syllables: 1 + ((((o.rng[3] >>> 5) ^ salt) >>> 0) % 3),
     deal: { battle: [...(i.deal?.battle ?? i.battle.map(k => k.name))], check: [...(i.deal?.check ?? i.checks.map(k => k.name))] },
     picks: enginePicks(u), regen: { rng: [...o.rng] as RngState, star: o.star, facts: { ...o.facts } },
   });

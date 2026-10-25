@@ -54,6 +54,13 @@ export const ATOMS = [
   'thorns', 'moss', 'well', 'mill', 'kiln', 'quarry', 'gallows', 'shrine', 'orchard', 'vineyard', 'tannery', 'glassworks', 'beacon',
 ];
 export const GOALS = ['clear', 'rescue', 'retrieve', 'hunt', 'destroy', 'stop'];
+/** single words the engine deals for a recruit's habit today (designer 2026-10-25: more dealt words for varied recruits); things and pastimes, never traits */
+export const HABITS = [
+  'knots', 'whittling', 'dice', 'cards', 'birds', 'stars', 'tea', 'pipe', 'hymns', 'ballads', 'letters', 'ledgers', 'maps', 'knives', 'boots',
+  'beard', 'braids', 'rings', 'coins', 'bread', 'onions', 'garlic', 'snuff', 'cats', 'dogs', 'horses', 'pigeons', 'frogs', 'beetles', 'flowers',
+  'herbs', 'pebbles', 'feathers', 'teeth', 'scars', 'tattoos', 'prayers', 'curses', 'jokes', 'riddles', 'rhymes', 'whistling', 'humming', 'counting',
+  'sleep', 'dreams', 'mirrors', 'candles', 'ash', 'rust', 'oil', 'polish', 'needles', 'thread', 'buttons', 'bells', 'chalk', 'charcoal', 'ink',
+];
 /** keepsakes the engine deals for a recruit's image line (D-0149: the AI adds hair, a keepsake, wear; a dealt word keeps them varied) */
 export const KEEPSAKES = [
   'locket', 'wolf-tooth necklace', 'ring', 'ribbon', 'feather', 'dice', 'coin', 'whistle', 'pipe', 'flask', 'charm', 'bead string', 'key',

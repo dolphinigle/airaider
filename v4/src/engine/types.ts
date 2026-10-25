@@ -564,6 +564,8 @@ export type AiRequest =
       keepsake: string;                // a dealt keepsake word for the image line (variety from dealt inputs)
       initial: string;                 // a dealt opening for the name, a letter or a consonant and vowel (same reason)
       atom: string;                    // a dealt keyword atom for the description's deed (same reason: cheap models give one trait one deed)
+      habit?: string;                  // a dealt word for the description's habit today (designer: more dealt words, more varied recruits)
+      syllables?: number;              // a dealt name length, 1 to 3 syllables (same reason: one name per people and opening otherwise)
       weapon: string | null;           // the ticket's weapon skill: a starting skill (D-0160)
       fixed: boolean;                  // skills are the engine's (starters): the AI writes only name, description, image and skins
       deal: { battle: string[]; check: string[] }; // D-0114: the dealt skills

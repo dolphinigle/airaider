@@ -22,7 +22,7 @@ Squad size sets the menu: **3 mercs Short only**, 4 Medium or Long (D-0173); lev
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
 - **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Heads needed: T = ceil((9 + L) / 2) + (★ − 1), so an untrained on-level merc passes about half the time (D-0163). Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
 - **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
-- **Every merc starts a quest at full HP;** injuries and stress carry (D-0163).
+- **Every merc starts a quest at full HP, and HP heals on the way home** (D-0163, D-0234); injuries and stress carry.
 - **The `???` node** is rolled when the quest is made, a fight or a check at 50 / 50, and shown on arrival (D-0059, D-0203 → D-0205).
 - **Check results** (D-0203 → D-0205): the node's text names one outcome each way. Pass: the node's gold share again, or a random good token on every goer (or a bad one on every foe) at the next fight's start, or the next `???` revealed. Fail: the picked merc loses 20% of max HP, or +15 stress, or the next fight's pack gets +1★.
 - **Squad size is exact;** with too few able mercs a quest can't be taken (D-0203 → D-0205).
