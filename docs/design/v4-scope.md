@@ -138,5 +138,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0252: each level up the player picks the third stat coin from three offered stats (the two others still talent-led); every level fixed by the merc's seed; a higher-level recruit starts at Lv 1 with banked XP. To be playtested.
 - 2026-10-26, D-0253: the level-up stat offer is two stats, not three (a stat outside the talents offered on half the levels).
 - 2026-10-26, D-0254: the real game's ability text names statuses by icon, "Inflict 15% ⚡ 3", with the rule on hover; not in v4.
+- 2026-10-26, D-0255: one coin is one point: each number on a merc card flips round(power × the merc's coins) coins, each heads 1 damage, heal or potency; ailments flip their own coins and land with potency at least 1.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).
