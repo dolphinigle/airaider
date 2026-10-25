@@ -189,7 +189,7 @@ Step-1 playtest fixes:
 - `usesQuest` counts on `Unit.questUses`, reset at departure; skirmish never resets it within a squad (a squad's run = one quest).
 
 Campaign:
-- Squads of 3 until Tier III; from Tier III every quest takes 4 (quests.md "ideally always").
+- Squads of 3 until Prestige II; from Prestige II every quest takes 4 (D-0236), and the board deals one Short, one Medium, one Long (D-0245).
 - Quest stars by tier, Long's gate (Lv ≥ 4 or ≥ 3★) and its odds, ticket drop rates, recruit share, ticket floor and the 75% cap: E-0013 C2 numbers (P.camp).
 - A quest star scales its packs' budget ×1.1 per star above 1★ (1★ = the base budget); pack foe stars stay 'mix' by level. A check fail's "+1★" rebuilds the next fight's pack one quest-star higher (packs are built at departure, unseen).
 - Gold split: floor(gold / nodes) a node, the remainder on the last. A node's gold is found when the node is done (fight won, check passed or failed); a check's gold pass pays the share again. Gold paid × (1 + squad increased quest gold: CHA 1%/point from 10 summed, Greedy +10%, Temperate −10%).

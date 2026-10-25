@@ -6,6 +6,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 |---|---|---|---|
 | What the game is for: pillars, the feel, the fun | [vision.md](vision.md) | prose | rewritten, but only to match a decision |
 | Where we are right now: phase, next steps, what waits on the designer | [NOW.md](NOW.md) | short list | rewritten every session |
+| The road to Steam Early Access: phases, gates, the ordered decision backlog | [grand-plan.md](grand-plan.md) | plan | updated when a gate passes or a cluster closes |
 | A choice that was made, and why (design ruling, process rule, architecture) | [decisions/](decisions/README.md) `D-NNNN-slug.md` | decision record | **immutable** once accepted; replaced by a new record that supersedes it |
 | How a system works today (the spec the code is built from) | [design/](design/README.md) `<system>.md` | spec | rewritten; every rule cites the decision behind it |
 | A test, sim, playtest, prompt lab, judge round or research sweep | [../experiments/](../experiments/README.md) `E-NNNN-slug/` | experiment record + its files | append-only once done |

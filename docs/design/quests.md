@@ -8,7 +8,7 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 - **Level** = the foes' level: one quest at the roster's top merc level, one at the median (rounded down), one at the bottom (D-0131 → D-0173, D-0163).
 - **Reserve at most one.** Reserving another replaces it. Unreserved quests expire at week end; the reserved one when its own expiry is due. Reserve and expiry are **the main time pressure** (D-0122).
 - **Stars are rare and unlocked by Company Prestige:** 3★ at Tier III, 4★ at V, 5★ at VII, each new star rare at first (D-0126, D-0131 → D-0173). A **deed quest** shows up when the next tier's deed is unmet (D-0134).
-- **Squad size:** every quest takes at least 3 mercs from week 1, and 4 from Tier III, ideally always (D-0165 → D-0173, D-0163). No tutorial in the prototype (D-0165 → D-0173).
+- **Squad size:** every quest takes 3 mercs from week 1, and 4 on every quest from Prestige II (D-0165 → D-0173, D-0163 → D-0236). No tutorial in the prototype (D-0165 → D-0173).
 
 ## The quest line (D-0057, D-0059, D-0131 → D-0173)
 

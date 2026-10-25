@@ -6,6 +6,8 @@
 
 **Goal:** test whether the game is fun, and work it into a vibe-coded game; if it succeeds, planning the real game starts (D-0198). **One engine, two UIs** (D-0201): a GUI for the designer, a fast text UI for Claude's playtests, same engine. Claude implements from [design/](design/README.md); the designer plays and rules.
 
+**Final goal: Steam Early Access** (designer, 2026-10-25). The road, its gates and the ordered decision backlog: **[grand-plan.md](grand-plan.md)**. The next phase after v4: refine the design docs until the real game can start.
+
 **Start here:** [design/v4-scope.md](design/v4-scope.md): what v4 builds, what it leaves out, what it owes, what's open, and the log of changes since the baseline.
 
 ## Next: build v4 in `v4/`
@@ -39,6 +41,10 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 11. **Card ideas that need a new mechanic** (from the card review, not built; "Turn the Dead" rejected by D-0231): Concentration "Recall" (recover a used per-quest card), a self "act again" and a kill that resets the card's own cooldown (the engine skips the user for both). Want any of them?
 12. Holy and Alchemy now have no card that gives a plus token (three cards took the base token to stay low rarity). Keep, or make them 3★ with the plus?
 13. Carousing: lore says every drink is one use per quest with a hangover after; some drinks are still once a fight. Move them all to per quest (with stronger hangovers to pay for it)?
+15. **Grand Plan, Round A** ([grand-plan.md](grand-plan.md)): the v4 verdict and how fights are controlled; the pitch, team and budget; the main chase and run structure; the real-time budget. These unblock everything after.
+16. **Long quests are longer now** (D-0245) with no HP back between fights: camping, provisions, a rest node, or smaller fights? (E-0020 measures the damage.)
+17. **Short-only until Prestige II or III?** (you asked "II or III?"; built at II, D-0236).
+18. **A check skill's star does nothing now** (D-0244 took away skill XP): give it an effect, or drop check-skill stars?
 14. **Rename the game** (designer, 2026-10-25): now that the structure is settled (squad, quests, base, coins, cards), "airaider" is a working name; pick the real one.
 
 Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
