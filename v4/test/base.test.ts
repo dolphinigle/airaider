@@ -94,7 +94,7 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     s = open(s, 'Training Hall');
     s = doCmd(s, choices(s).find(x => x.cmd.t === 'levelUp')!.cmd);
     const picks = choices(s).filter(x => x.cmd.t === 'levelUp');
-    expect(picks).toHaveLength(9); // 3 skills × 3 offered stats (D-0252)
+    expect(picks).toHaveLength(6); // 3 skills × 2 offered stats (D-0253)
     expect(new Set(picks.map(c => (c.cmd as { pick: string }).pick)).size).toBe(3);
     s = doCmd(s, picks[1]!.cmd);
     const v = camp(s).roster[0]!, name = (picks[1]!.cmd as { pick: string }).pick;
@@ -102,19 +102,19 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     expect(v.skills![name]!.level).toBe(2); // D-0244: the Lv 3 battle skill starts at 2
     expect(levelUpPicks({ ...v, level: 2 })).toEqual([]); // a star-up reset never offers it again
   });
-  it('D-0252: the third coin is the player\'s pick of three; the offer is fixed by the merc\'s seed', () => {
+  it('D-0252: the third coin is the player\'s pick of two (D-0253); the offer is fixed by the merc\'s seed', () => {
     let s = shop(7, 1000);
     const u = camp(s).roster[0]!;
     u.career!.xp = xpToNext(1);
     const plan = levelOffer(u);
     expect(plan.coins).toHaveLength(2);
-    expect(plan.offer).toHaveLength(3);
+    expect(plan.offer).toHaveLength(2);
     expect(plan.offer.some(x => plan.coins.includes(x))).toBe(false); // still at most one coin per stat
     s = open(s, 'Training Hall');
     const lv = choices(s).filter(x => x.cmd.t === 'levelUp');
     expect(lv.map(c => (c.cmd as { stat: string }).stat).sort()).toEqual([...plan.offer].sort());
-    const pick = lv[2]!.cmd as { stat: Stat }, before = { ...camp(s).roster[0]!.stats! };
-    s = doCmd(s, lv[2]!.cmd);
+    const pick = lv[1]!.cmd as { stat: Stat }, before = { ...camp(s).roster[0]!.stats! };
+    s = doCmd(s, lv[1]!.cmd);
     const after = camp(s).roster[0]!.stats!;
     for (const st of [...plan.coins, pick.stat]) expect(after[st]).toBe(before[st] + 1);
     expect(Object.values(after).reduce((a, b) => a + b, 0)).toBe(Object.values(before).reduce((a, b) => a + b, 0) + 3);

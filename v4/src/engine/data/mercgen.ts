@@ -115,7 +115,7 @@ export function levelUpStats(rng: RngState, stats: Stats, [t1, t2]: [Stat, Stat]
 /** a seed from a dice state, drawing nothing (D-0252: a merc's seed must not shift the campaign's rolls) */
 export const seedOf = (r: readonly number[]): number => r.reduce((h, x) => Math.imul(h ^ x, 0x01000193) >>> 0, 0x811c9dc5);
 /**
- * D-0252: a level up's two rolled coins (D-0018's first two) and the three stats offered for the third, out of the four the coins missed.
+ * D-0252: a level up's two rolled coins (D-0018's first two) and the two stats offered for the third, out of the four the coins missed (D-0253).
  * Fixed by the merc's seed and the level reached: no reload or order of play changes it.
  */
 export function levelPlan(seed: number, level: number, talents: [Stat, Stat]): { coins: Stat[]; offer: Stat[] } {
@@ -124,7 +124,7 @@ export function levelPlan(seed: number, level: number, talents: [Stat, Stat]): {
   const [t1, t2] = talents;
   if (t1 === t2) { got.push(t1); got.push(rand()); }
   else { const [a, b] = chance(rng, 0.5) ? [t1, t2] : [t2, t1]; got.push(a); got.push(chance(rng, 0.5) ? b : rand()); }
-  const offer = shuffle(rng, STATS.filter(s => !got.includes(s))).slice(0, 3);
+  const offer = shuffle(rng, STATS.filter(s => !got.includes(s))).slice(0, 2); // D-0253: two
   return { coins: got, offer: STATS.filter(s => offer.includes(s)) };
 }
 

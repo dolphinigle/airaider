@@ -220,7 +220,7 @@ function levelChoices(camp: Campaign, only?: Unit): Choice[] {
     if (u.dead || !levelsReady(u) || camp.gold < trainPrice(u)) continue;
     const picks = levelUpPicks(u), n = num(camp, u), price = trainPrice(u), { coins, offer } = levelOffer(u);
     const head = `Level up ${u.name} to Lv ${u.level + 1} (${price} gold): +1 ${coins.join(', +1 ')}, and +1`;
-    for (const st of offer) { // D-0252: the third coin is the player's pick of three
+    for (const st of offer) { // D-0252 → D-0253: the third coin is the player's pick of two
       if (picks.length) picks.forEach((p, i) => out.push({ id: `lv${n}${'abc'[i]}${st.toLowerCase()}`, label: `${head} ${st}; learn ${offerText(u, p)}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, pick: p, stat: st } }));
       else out.push({ id: `lv${n}${st.toLowerCase()}`, label: `${head} ${st}`, group: 'level', cmd: { t: 'levelUp', merc: u.id, stat: st } });
     }

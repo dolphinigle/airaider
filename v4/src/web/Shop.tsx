@@ -266,7 +266,7 @@ function SkillName({ u, k }: { u: Unit; k: string }) {
 // ------------------------------------------------------------ Training Hall: level ups and the Lv 3 / Lv 5 skill pick
 
 /**
- * D-0252: the level up's two rolled coins, then the three offered stats. With no skill pick, each stat button levels up at once;
+ * D-0252: the level up's two rolled coins, then the two offered stats (D-0253). With no skill pick, each stat button levels up at once;
  * with one (onSel), the buttons choose the stat and the skill card levels up.
  */
 function StatPick({ u, list, sel, onSel, onPick }: { u: Unit; list: Choice[]; sel: Stat | null; onSel?: (s: Stat) => void; onPick: Pick }) {
@@ -308,7 +308,7 @@ export function Training({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m:
               <div className="trn-main">
                 <div className="trn-name">{u.name} <span className="stars">{stars(u.star ?? 1)}</span></div>
                 <div className="trn-lv"><span className="lvl-badge">{u.level}</span> ➜ <span className="lvl-badge next">{u.level + 1}</span><Coin n={trainPrice(u)} />{levelsReady(u) > 1 && <small> · {levelsReady(u)} levels banked</small>}</div>
-                <div className="trn-coins" title={`Each level up: +1 to three stats. Two are rolled, leaning to the talents (${info?.talents.join(', ')}); you pick the third from three. More HP, and every skill rises with the merc's level.`}><span>talents {info?.talents.join(' / ')} · {plain || !list.length ? 'level up and +1 to one you pick:' : 'pick a stat, then a skill:'}</span></div>
+                <div className="trn-coins" title={`Each level up: +1 to three stats. Two are rolled, leaning to the talents (${info?.talents.join(', ')}); you pick the third from two. More HP, and every skill rises with the merc's level.`}><span>talents {info?.talents.join(' / ')} · {plain || !list.length ? 'level up and +1 to one you pick:' : 'pick a stat, then a skill:'}</span></div>
                 <StatPick u={u} list={list} sel={statSel} onSel={plain || !list.length ? undefined : st => setSel(x => ({ ...x, [u.id]: st }))} onPick={onPick} />
                 {!list.length && <div className="trn-why">{camp.phase === 'shop' ? 'Not enough gold.' : 'Level ups happen in the shop phase, after the quest.'}</div>}
               </div>

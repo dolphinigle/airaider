@@ -258,5 +258,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0249](D-0249-short-2-3-fights-medium-3-5-long-becomes-the-marathon-5-8-wi.md) | "Short 2-3 fights, Medium 3-5, Long becomes the Marathon (5-8) with a healing point midway" | accepted | designer | 2026-10-25 |
 | [D-0250](D-0250-sprite-sets-will-need-more-poses-than-base-attacking-and-dam.md) | "Sprite sets will need more poses than base, attacking and damaged (a buffing pose first); not in v4 for now" | accepted | designer | 2026-10-25 |
 | [D-0251](D-0251-merc-names-come-from-the-engine-s-lists-not-the-ai.md) | Merc names come from the engine's lists, not the AI | accepted | designer | 2026-10-25 |
-| [D-0252](D-0252-each-level-up-the-player-picks-one-of-three-offered-stats-of.md) | "Each level up the player picks one of three offered stats; offers fixed by the merc's seed" | accepted | designer | 2026-10-25 |
+| [D-0252](D-0252-each-level-up-the-player-picks-one-of-three-offered-stats-of.md) | "Each level up the player picks one of three offered stats; offers fixed by the merc's seed" | accepted → D-0253 | designer | 2026-10-25 |
+| [D-0253](D-0253-level-up-stat-offer-is-two-stats-not-three.md) | "Level-up stat offer is two stats, not three" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

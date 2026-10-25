@@ -35,7 +35,7 @@ describe('the Lv 3 skill pick is shown at the pick (playtest: the player picked 
     u.level = 2; u.career!.xp = 200; k.gold = 500; k.phase = 'shop';
     const s2 = doCmd(s, { t: 'open', place: 'Training Hall' });
     const picks = choices(s2).filter(c => c.cmd.t === 'levelUp' && c.cmd.merc === u.id);
-    expect(picks.length).toBe(9); // 3 skills × 3 offered stats (D-0252)
+    expect(picks.length).toBe(6); // 3 skills × 2 offered stats (D-0253)
     for (const c of picks) expect(c.label).toMatch(/learn \S.* \([A-Z+]+\) ★[★½]*, cards: .+, .+/); // D-0218: the skill's attribute
   });
 });

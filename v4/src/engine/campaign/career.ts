@@ -139,7 +139,7 @@ export function pickOffer(u: Unit, name: string): { name: string; star: number; 
 
 /** the merc's seed (D-0252); a merc from an older save takes one from its id and starting stats */
 const mercSeed = (u: Unit): number => u.career!.info.seed ?? seedOf([...u.id].map(ch => ch.charCodeAt(0)).concat(Object.values(u.career!.stats0 ?? u.stats!)));
-/** the next level up's two rolled coins and the three stats offered for the third (D-0252) */
+/** the next level up's two rolled coins and the two stats offered for the third (D-0252 → D-0253) */
 export const levelOffer = (u: Unit): { coins: Stat[]; offer: Stat[] } => levelPlan(mercSeed(u), u.level + 1, u.career!.info.talents);
 /** the auto-player's pick: the offered stat the main battle skill uses, else CON (HP), else the first offered */
 export function bestLevelStat(u: Unit): Stat {
