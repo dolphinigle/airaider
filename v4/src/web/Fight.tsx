@@ -15,7 +15,7 @@ interface CoinRow { id: number; unit: string; coins: number; heads: number; crit
 interface LogLine { id: number; t: GameEvent['t']; text: string }
 
 const DELAY: Partial<Record<GameEvent['t'], number>> = {
-  round: 900, turnOrder: 120, turn: 380, lostTurn: 650, use: 650, flip: 800, miss: 550, damage: 560, heal: 460, shield: 360, status: 300,
+  round: 900, turnOrder: 120, turn: 380, lostTurn: 650, use: 250, flip: 800, miss: 550, damage: 560, heal: 460, shield: 360, status: 300,
   tick: 520, move: 420, swap: 420, deathsDoor: 750, injury: 650, death: 850, corpse: 320, stress: 360, summon: 520, fightEnd: 1000, info: 60,
 };
 
@@ -57,7 +57,6 @@ export function Fight(props: {
   const [big, setBig] = useState<{ id: number; text: string; cls: string } | null>(null);
   const [focus, setFocus] = useState<string[]>([]); // units targeted by the action now playing
   const bodies = useRef<Record<string, HTMLDivElement | null>>({});
-  const lunge = useRef<{ unit: string; dx: number } | null>(null);
   const [poses, setPoses] = useState<Record<string, Pose>>({}); // D-0210: attacking pose during the lunge, damaged pose during the shake
   const poseTok = useRef<Record<string, number>>({});
   const speedRef = useRef(speed);
@@ -123,24 +122,19 @@ export function Fight(props: {
   };
 
   function fx(e: GameEvent): void {
-    if (lunge.current && ['flip', 'damage', 'miss', 'heal', 'shield', 'status', 'move', 'swap'].includes(e.t)) { // the attacker lunges as the action lands
-      const { unit, dx } = lunge.current;
-      lunge.current = null;
-      const ms = e.t === 'flip' ? 1400 : 900;
-      anim(unit, [{ transform: 'translateX(0) scale(1)' }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.18 }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.8 }, { transform: 'translateX(0) scale(1)' }], ms);
-      pose(unit, 'attack', ms * 0.85);
-    }
     switch (e.t) {
       case 'round': setBig({ id: uid++, text: `Round ${e.round}`, cls: 'round' }); break;
-      case 'turn': setFocus([]); setCoins(null); lunge.current = null; break;
+      case 'turn': setFocus([]); setCoins(null); break;
       case 'use': {
         const u = f.units[e.unit];
         const ab = abilityOf(u, e.ability);
         setBanner({ id: uid++, text: ab?.name ?? e.ability, side: u?.side ?? 'merc' });
         setFocus(e.targets.filter(t => t !== e.unit));
         const enemy = e.targets.some(t => f.units[t]?.side !== u?.side);
-        lunge.current = { unit: e.unit, dx: (u?.side === 'merc' ? 1 : -1) * (enemy ? 90 : 24) };
-        anim(e.unit, [{ transform: 'translateX(0)' }, { transform: `translateX(${-lunge.current.dx / 6}px)` }, { transform: 'translateX(0)' }], 500); // wind-up
+        // designer: no wind-up, the attacker lunges at once (faster fights); it holds through the flip and the hit
+        const dx = (u?.side === 'merc' ? 1 : -1) * (enemy ? 90 : 24), ms = 1300;
+        anim(e.unit, [{ transform: 'translateX(0) scale(1)' }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.15 }, { transform: `translateX(${dx}px) scale(1.07)`, offset: 0.8 }, { transform: 'translateX(0) scale(1)' }], ms);
+        pose(e.unit, 'attack', ms * 0.85);
         break;
       }
       case 'flip': setCoins({ id: uid++, unit: e.unit, coins: e.coins, heads: e.heads, crit: e.crit }); break;
