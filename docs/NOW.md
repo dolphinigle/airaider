@@ -35,7 +35,7 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 8. Should the quest preview show each check's pass and fail outcome before departure?
 9. Should the board's bottom quest ignore a fresh Lv 1 recruit (about one board slot in five sits 3+ levels under the main squad, so Beneath me hits everyone)?
 10. Recruit skills: keep AI-picked (more coherent with background) or engine-picked?
-11. **Card ideas that need a new mechanic** (from the card review, not built): Holy "Turn the Dead" (a bonus against undead foes: needs an undead tag), Concentration "Recall" (recover a used per-quest card), a self "act again" and a kill that resets the card's own cooldown (the engine skips the user for both). Want any of them?
+11. **Card ideas that need a new mechanic** (from the card review, not built; "Turn the Dead" rejected by D-0231): Concentration "Recall" (recover a used per-quest card), a self "act again" and a kill that resets the card's own cooldown (the engine skips the user for both). Want any of them?
 12. Holy and Alchemy now have no card that gives a plus token (three cards took the base token to stay low rarity). Keep, or make them 3★ with the plus?
 13. Carousing: lore says every drink is one use per quest with a hangover after; some drinks are still once a fight. Move them all to per quest (with stronger hangovers to pay for it)?
 

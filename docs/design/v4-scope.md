@@ -111,3 +111,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0228: every number-changing token sits near 50% in value: Blessed/Cursed +25/−25 heads points (a Cursed foe misses 50%), type Vulnerability and Festering plus −75%; Haste and Slow unchanged.
 - 2026-10-25, D-0229 (D-0228 → D-0229): Blessed and Cursed at ±20 heads points (plus ±30; a Cursed foe misses 40%, Cursed+ 60%), a bit under the baseline since they work on every flip.
 - 2026-10-25, D-0230 (D-0229 → D-0230): a Cursed foe doesn't miss; coins flipped against it get +20 heads (Cursed+ +30), adding with Blessed (50 + 20 + 20 = 90%).
+- 2026-10-25, D-0231: no foe-class-specific cards; cards answer foes through damage types and elemental weaknesses.

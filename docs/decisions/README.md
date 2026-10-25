@@ -237,4 +237,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0228](D-0228-every-number-changing-token-sits-near-the-50-baseline-plus-t.md) | Every number-changing token sits near the 50% baseline; plus tiers 1.5x | superseded → D-0229 | designer | 2026-10-25 |
 | [D-0229](D-0229-blessed-and-cursed-at-20-heads-points-a-bit-under-the-baseli.md) | Blessed and Cursed at 20 heads points: a bit under the baseline because they work on every flip | superseded → D-0230 | designer | 2026-10-25 |
 | [D-0230](D-0230-a-cursed-foe-doesn-t-miss-coins-flipped-against-it-gain-head.md) | A Cursed foe doesn't miss: coins flipped against it gain heads, adding with Blessed | accepted | designer | 2026-10-25 |
+| [D-0231](D-0231-no-foe-class-specific-cards-cards-answer-foes-through-damage.md) | No foe-class-specific cards: cards answer foes through damage types and elemental weaknesses | accepted | designer | 2026-10-25 |
 <!-- index:end -->

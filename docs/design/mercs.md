@@ -67,7 +67,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Frost Magic** | frost damage, Chilled blunts foes (D-0194), slows and stuns by tokens | DEX + INT |
 | **Concentration** | (D-0098 → D-0200) empowers your next action, any ability, weapon or spell: charge the next ability, cut a cooldown, repeat the last, act twice, recover a per-quest use (Claude's draft). Skins: Meditation, Monastic Training, Clear Mind | INT |
 | **Lightning Magic** | lightning damage, chains | INT |
-| **Holy Magic** | healing, blessing, warding off the dead; deals mostly Physical | CHA |
+| **Holy Magic** | healing, blessing, warding (flavor: no anti-undead rule, D-0231); deals mostly Physical | CHA |
 | **Dark Magic** | curses, necromancy, pacts; deals Chaos; **its abilities cost stress** (D-0072) | CHA + CON |
 | **Carousing** | (D-0099 → D-0200) **doping** (designer): drink or take something for a big self-buff, then pay after (drink, war-mushrooms, stimulants, pain-killing herbs); **all its abilities are one-time uses** (bottles, per quest): liquid courage (no stress gain for a few turns), drunken sway (Dodge), spit a burning spirit (Fire), share a flask, a hangover after (Claude's draft). Skins: Tavern Brawler, Sailor's Grog, Dwarven Stout, Berserker Mushrooms, War-Snuff, Combat Chems. Alchemy brews and throws; Carousing takes it and pushes through | CHA + CON |
 | **Beast Blood** | (D-0200) **exclusive:** offered only to beast races (wolfkin, catfolk) and shapeshifters (werewolves): the hunter; marks its prey, pounces forward onto it, bites to bleed | DEX + STR |
