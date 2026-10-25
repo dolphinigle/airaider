@@ -34,7 +34,7 @@ export const VALUE = {
   stateNow: ['guarded', 'stealth'] as string[], // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)") they work at once: no delay
   move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
   cleanse: { all: 60, one: 30, list: 40 }, // (d) every bad status 60, one kind 30
-  stressPoint: 20,         // D-0240: each point of ally stress relieved (stress carries between quests; in-fight relief stays rare and weak, D-0062)
+  stressPoint: 12,         // D-0240 → D-0241: each point of ally stress relieved
   extraTurn: 100,
   cooldownRound: 20,       // each round of cooldown cut
   executePct: 2,           // (d: depends on X) each % of an execute threshold
@@ -60,10 +60,10 @@ export const VALUE = {
   againstTheme: -40,       // (d)
   // a card that does its skill's theme at a cost (d: "FOR skill theme is +40 (ie polearm advancing and putting you in a wrong position)")
   forTheme: 40,
-  for: { Polearm: ['stepForward'] } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks')[]>,
+  for: { Polearm: ['stepForward'] } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks' | 'allyStress')[]>,
   against: {
-    Polearm: ['stepBack'], 'Beast Blood': ['stepBack'], Shooting: ['frontOnly'], Unarmed: ['backRanks'],
-  } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks')[]>,
+    Polearm: ['stepBack'], 'Beast Blood': ['stepBack'], Shooting: ['frontOnly'], Unarmed: ['backRanks'], Carousing: ['allyStress'], // D-0241: relieving an ally's stress isn't Carousing's theme
+  } as Record<string, ('stepBack' | 'stepForward' | 'frontOnly' | 'backRanks' | 'allyStress')[]>,
 };
 
 /** which of a skill's theme rules a card meets: `against` (a malus) or `for` (its theme at a cost, a bonus) */
@@ -75,6 +75,7 @@ export function themeRules(ab: Ability, which: 'against' | 'for'): string[] {
     if (r === 'stepForward' && steps.some(e => e.dir === 1)) out.push('steps you forward');
     if (r === 'frontOnly' && ab.from.every(x => x <= 2)) out.push('used only from the front');
     if (r === 'backRanks' && ab.from.some(x => x >= 3)) out.push('used from the back');
+    if (r === 'allyStress' && [...ab.effects, ...(ab.rider?.effects ?? [])].some(e => e.k === 'stress' && e.n < 0 && e.to !== 'self')) out.push("relieves an ally's stress");
   }
   return out;
 }

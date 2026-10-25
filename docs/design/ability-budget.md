@@ -16,7 +16,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **The theme sets the strength:** each skill has a role and a theme.
   - an attack from a support skill −30, from a mixed skill −10;
   - a damage skill's card that doesn't attack −15;
-  - a card against its skill's theme −40 (Polearm stepping you back);
+  - a card against its skill's theme −40 (Polearm stepping you back; Carousing relieving an ally's stress, D-0241);
   - a card doing its theme at a cost +40 (Polearm stepping you forward, out of position).
 - **Costs:** cooldown +10 a round (cooldown 1: used on turn 1, usable on turn 3); once a fight +50; twice a quest +80; once a quest +100; a bad token on yourself 70% of its price; stress +3 a point; HP +2 a 1% of max HP.
 - **Area:** an area card spreads a bigger total over more targets: 2 share 130%, 3 share 160%, 4 share 190%.
@@ -24,7 +24,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **Tokens:** the first copy costs the most (Strength, Weak, Block, Vulnerable, Dodge, Keen, Blessed, Cursed 60; a type Vulnerability or Grievous 45, Festering 40, D-0228 → D-0229), then 85% and 70% of it. A plus tier is 1.5×, except Keen+ (a sure crit) 1.8× (D-0226). Stun is 60 flat: no delay, no copies.
 - **States, each turn:** Guarded and Stealth 35 with no delay (they work at once: 3 turns is a card), Taunt and Riposte 20, Marked and the rest 15. A state lasts 3 turns on a card, 4 at a stretch; past that a card adds a second status instead (D-0239).
 - **Conditional and after-effects** (priced by Claude, D-0221's new-mechanic rule): burst a stack = half of one full application; cash in = half of 1.5 × the gain per status; spread = half of the stack on both neighbours; copies that grow with HP lost = half the extra copies; a hangover (a bad token when a buff wears off) = 70% of its price, paid like a cost.
-- **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 20 (stress carries between quests, D-0240); execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
+- **Other prices:** push or pull 30; cleanse everything 60, one kind 30; each point of ally stress relieved 12 (D-0240 → D-0241); execute under X%: 2 a 1% of X; heals and shields their % (capped as in [mercs.md](mercs.md)); stacks their total over every tick.
 - **Ability mods** are the upgrades a star buys, worth about +10 points each: a mod that adds an effect pays its price minus 10 as less damage or healing (a token 30%, Stun 50%); Haste, Slow, Marked and a foe knock-back cost nothing; a move mod gives 10% more; a double-edged mod gives its self-cost plus 10 as more, Reckless 30% (D-0232 → D-0233). A land chance shows only under 100%.
 - **Out of the budget:** foes (their threat budget, [enemies.md](enemies.md)).
 - **No card works only against a foe class** (undead, beasts, a family): cards answer foes through damage types and elemental weaknesses, as in Path of Exile (D-0231).

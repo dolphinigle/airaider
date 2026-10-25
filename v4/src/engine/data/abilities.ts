@@ -313,7 +313,7 @@ const FX: Record<string, FxFn> = {
   'Executioner|Finish the Frailest Anywhere': hitMod({ k: 'execute', upTo: 1.5 }),
   // Survivor
   'Survivor|Regenerate': set(regen(0.55)),
-  'Survivor|Grit Your Teeth': add(stress(-2, 'self')),
+  'Survivor|Grit Your Teeth': add(stress(-4, 'self')),
   'Survivor|Refuse to Die': set(tok('deathward', 1), tok('block', 2)),                          // survive a killing blow once
   'Survivor|Desperate Heal': set(healFx(0.5, 'self', { desperate: 1.0 })),                      // 50%, up to 100% when nearly dead; no cooldown
   'Survivor|Shrug Off and Heal': set({ k: 'cashIn', what: 'bad', per: 'kind', heal: 1.0, gainTo: 'self', to: 'self' }), // F14
@@ -330,12 +330,12 @@ const FX: Record<string, FxFn> = {
   'Warfare|Order Flank': set({ k: 'swapPair' }, tok('strength', 1, { plus: true })),            // the pair swap places, each gains Strength+
   'Warfare|Swap and Shield Allies': add({ k: 'swapPair' }),
   // Leadership
-  'Leadership|Calm Ally': set(stress(-5)),
+  'Leadership|Calm Ally': set(stress(-9)),
   'Leadership|Order Ally to Act Again': set({ k: 'extraTurn' }),
-  'Leadership|Embolden and Calm All Allies': set(tok('strength', 1), stress(-2, 'otherAllies')),
-  'Leadership|Steady All Allies': set(st('steeled', 3), stress(-1)),                            // F18 Steeled: gains no stress
+  'Leadership|Embolden and Calm All Allies': set(tok('strength', 1), stress(-3, 'otherAllies')),
+  'Leadership|Steady All Allies': set(st('steeled', 3), stress(-2)),                            // F18 Steeled: gains no stress
   // Performance
-  'Performance|Calming Song': set(stress(-3)),
+  'Performance|Calming Song': set(stress(-5)),
   'Performance|Regen Song': set(regen(0.55)),
   'Performance|Encore': set(tok('echo', 1), tok('haste', 2)),                                   // the ally's next action fires twice
   'Performance|Dodging Dance': set(tok('dodge', 3)),
@@ -345,7 +345,7 @@ const FX: Record<string, FxFn> = {
   'Animal Companion|Pet Attack, Short Range': flavor,
   'Animal Companion|Pet Hunts the Marked': markedPayoff,                                       // F11: Animal Companion's Marked payoff
   'Animal Companion|Pet Pulling Attack': add(pull(1)),
-  'Animal Companion|Pet Comforts Ally': set(stress(-6)),
+  'Animal Companion|Pet Comforts Ally': set(stress(-10)),
   // Dirty Fighting
   'Dirty Fighting|Yank Forward': add(pull(1)),
   'Dirty Fighting|Strike the Debuffed': hitMod({ k: 'morePerBad', more: 0.4 }),                 // F14
@@ -393,7 +393,7 @@ const FX: Record<string, FxFn> = {
   'Carousing|All-Out Bender': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
   'Carousing|Drunken Sway': set(tok('dodge', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Round for Everyone': set(tok('strength', 3, { then: [tok('slow', 1)] })),
-  'Carousing|Share a Flask': set(stress(-8), st('steeled', 3)),                                // liquid courage
+  'Carousing|Share a Flask': set(stress(-11), st('steeled', 3)),                                // liquid courage
   // Beast Blood
   'Beast Blood|Pounce': add(step(1)),
   'Beast Blood|Beast Healing': set(regen(0.5)),

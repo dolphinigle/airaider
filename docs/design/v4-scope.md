@@ -121,3 +121,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0238: a merc can be dismissed between quests; the GUI plays short synthesized sound effects with a mute toggle and volume.
 - 2026-10-25, D-0239: a card's state lasts 3 turns, 4 at a stretch; a card short of budget adds a second status instead.
 - 2026-10-25, D-0240: stress relief costs 20 points a stress (was 10); the seven relief cards are halved.
+- 2026-10-25, D-0241 (D-0240 → D-0241): stress relief costs 12 a stress; relieving an ally's stress is against Carousing's theme (Share a Flask 11).
