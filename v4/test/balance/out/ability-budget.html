@@ -148,7 +148,7 @@ footer { margin-top: 60px; color: var(--ink-mute); font-size: 0.85rem; border-to
     <p class="lede">Every battle card is worth 100 points, plus whatever its drawbacks pay for. A point is 1% of a standard hit. Every price below comes from one table in the engine (<code>src/engine/balance/value.ts</code>), and the scorecard at the bottom runs that table over all 267 base cards.</p>
     <div class="formula">
       <div class="big">what the card does <b>=</b> 100 <b>+</b> what its drawbacks pay</div>
-      <small>Within ±15% counts as on budget. Mods stay on top: they are the upgrades a star buys.</small>
+      <small>Within ±15% counts as on budget. Mods are the upgrades a star buys, worth about +10 points each.</small>
     </div>
   </header>
 
@@ -307,6 +307,8 @@ footer { margin-top: 60px; color: var(--ink-mute); font-size: 0.85rem; border-to
         <tr><td>Three parts</td><td>Only on a 3★+ card where it matters to the skill or its lore <span class="chip ruled">designer</span></td></tr>
         <tr><td>Tokens</td><td>Near 50% each: Keen +50% crit, Keen+ a sure crit; Blessed and Cursed ±20 heads; a Cursed foe gives +20 heads to coins against it <span class="chip ruled">designer</span></td></tr>
         <tr><td>Rarity</td><td>Never changes the budget; plus-token cards are 3★+ <span class="chip ruled">designer</span></td></tr>
+        <tr><td>Ability mods</td><td>About +10 points each: an added effect pays its price minus 10 (a token 30% less damage, Stun 50%); moves are free; double-edged mods give their self-cost plus 10 (Reckless 40% more) <span class="chip ruled">designer</span></td></tr>
+        <tr><td>Foe classes</td><td>No card works only against a foe class; damage types and elemental weaknesses instead, as in Path of Exile <span class="chip ruled">designer</span></td></tr>
         <tr><td>Haste and Slow</td><td>15 a copy</td></tr>
         <tr><td>Execute</td><td>2 points per 1% of the threshold</td></tr>
         <tr><td>Off-role cards</td><td>Mixed skills' attacks −10; a damage skill's card that doesn't attack −15</td></tr>
