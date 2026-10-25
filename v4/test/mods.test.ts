@@ -35,7 +35,7 @@ describe('modDetails (D-0219)', () => {
 
   it('each mod reads the card as the earlier mods left it', () => {
     const d = modDetails(applyMods(ability('Two-handed|Stunning Blow'), ['Quick', 'Measured']));
-    expect(d.map(x => x.text)).toEqual(['cooldown 2 → 1', '30% more damage; cooldown 1 → 2']);
+    expect(d.map(x => x.text)).toEqual(['cooldown 2 → 1', '20% more damage; cooldown 1 → 2']);
   });
 
   it('abilityDetails carries the mods with their words; a rolled merc shows one line per mod', () => {
