@@ -12,7 +12,7 @@ import {
 } from '../engine/base';
 import { INJURIES } from '../engine/data/injuries';
 import { TRAIT_EMOJI } from '../engine/data/kitmods';
-import { describe, estLine } from './screen';
+import { describe, estLine, modLines } from './screen';
 import { P } from '../engine/params';
 
 const stars = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
@@ -256,7 +256,7 @@ function mercDetail(u: Unit): string[] {
   const picks = u.career && levelsReady(u) ? levelUpPicks(u) : [];
   if (picks.length) { // revealed at the pick (D-0104)
     out.push(`  Lv ${u.level + 1} pick, 1 of 3:`);
-    for (const p of picks) { const o = pickOffer(u, p); if (o) out.push(`    ${skillWithAttr(p)} ${stars(o.star)}${o.first ? ` · first card ${o.first.name}: ${describe(o.first)}${withEst(u, o.first)}` : ''}`); }
+    for (const p of picks) { const o = pickOffer(u, p); if (o) out.push(`    ${skillWithAttr(p)} ${stars(o.star)}${o.first ? ` · first card ${o.first.name}${o.first.mods?.length ? ' {' + o.first.mods.join(', ') + '}' : ''}: ${describe(o.first)}${withEst(u, o.first)}` : ''}`, ...(o.first ? modLines(o.first, '        ') : [])); }
   } else if (i?.lv3Rolled && !i.battle.some(k => k.from === 3)) out.push(`  Lv 3 pick: 1 of 3 (hidden until then)`);
   out.push(`  Traits: ${(u.mods ?? []).map(t => `${TRAITS[t]?.emoji ?? ''}${t} (${TRAITS[t]?.text ?? ''})`).join(' · ')}`);
   return out;
@@ -275,7 +275,7 @@ function mercScreen(camp: Campaign, u: Unit): string[] {
   out.push(`  Kit (worn): ${kitText(u.kit)}${u.kit?.traits.length ? ' · traits ' + u.kit.traits.join(', ') : ''} · coin cap ${kitCoinCap(u) ?? '—'}${kitFlavor(u.kit)}`);
   (c.locker ?? []).forEach((k, i) => out.push(`  Locker w${i + 1}: ${kitText(k)}${(camp.hones ?? 0) ? ` · hone ${Math.round(honeChance(k.star) * 100)}%` : ''}`));
   out.push(`  Abilities (${u.equipped.length}/4 equipped${c.manualEquip ? ', your pick' : ', auto'}):`);
-  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`));
+  u.abilities.forEach((a, i) => out.push(`   e${i + 1} ${u.equipped.includes(a.id) ? '◆' : '◇'} ${a.name} [${abilitySkillText(a, u)}]${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${withEst(u, a)}`, ...modLines(a, '        ')));
   out.push(`  (info <ability name> or info e<k>: an ability's full details)`);
   return out;
 }

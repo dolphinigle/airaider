@@ -3,7 +3,7 @@
 import { STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
-import { abilityDetails, abilityEstimate, abilitySkillText, estText, rangeText, type PlainEstimate } from '../engine/index';
+import { abilityDetails, abilityEstimate, abilitySkillText, estText, modDetails, rangeText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -80,7 +80,8 @@ function lineBlock(f: FightState, side: Side): string[] {
 
 // ------------------------------------------------------------ ability cards (what a GUI tooltip would show)
 
-const toTxt = (to?: string): string => (to && to !== 'target' ? ` (${to})` : '');
+const TO_WORD: Record<string, string> = { self: 'self', allies: 'all allies', otherAllies: 'other allies', main: 'main target', mainNeighbours: "main target's neighbours" };
+const toTxt = (to?: string): string => (to && to !== 'target' ? ` (${TO_WORD[to] ?? to})` : '');
 function effText(e: Effect): string {
   switch (e.k) {
     case 'token': return `${e.copies && e.copies > 1 ? e.copies + ' ' : ''}${TOK[e.token]}${e.plus ? '+' : ''}${e.chance != null ? ' ' + pct(e.chance) : ''}${toTxt(e.to)}`;
@@ -152,6 +153,9 @@ const hitModText = (m: HitMod): string => {
   }
 };
 
+/** D-0219: each mod on the ability with what it does, one a line: "✦ Frosty: deals Frost instead of Physical; 10% more damage" */
+export const modLines = (ab: Ability, indent: string): string[] => modDetails(ab).map(m => `${indent}✦ ${m.name}: ${m.text}`);
+
 export function describe(ab: Ability): string {
   if (ab.rider) { // a support card: its own part, then the attack it brings from the attack's own ranks (D-0121 → D-0173)
     const { rider, cost, ...atk } = ab;
@@ -193,7 +197,8 @@ export function estLine(e: PlainEstimate, withAvg = false): string {
 /** an ability's full details as text lines (the GUI's details panel, D-0212) */
 export function detailLines(u: Unit, ab: Ability, state?: GameState | null, target?: string, indent = '    '): string[] {
   const d = abilityDetails(u, ab, { state, target });
-  const out = [`${ab.name} [${abilitySkillText(ab, u)}]${d.mods.length ? ' {' + d.mods.join(', ') + '}' : ''}`, d.summary];
+  const out = [`${ab.name} [${abilitySkillText(ab, u)}]${d.mods.length ? ' {' + d.mods.map(m => m.name).join(', ') + '}' : ''}`, d.summary];
+  for (const m of d.mods) out.push(`Mod: ✦ ${m.name}: ${m.text}`);
   const est = [estLine(d.estimate, true), d.estimate.vsDmg ? `vs ${d.estimate.vs}: dmg ${estText(d.estimate.vsDmg)}` : ''].filter(Boolean).join(' · ');
   if (est) out.push(`Estimate: ${est}${d.hits > 1 ? ` (all ${d.hits} hits)` : ''}`);
   out.push(`Ranks: ${d.fromText} → ${d.targets}`);

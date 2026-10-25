@@ -1,7 +1,7 @@
 // Ability details (D-0212): one panel, opened from every place an ability shows (fight buttons, merc sheet, equip swap, level-up reveals,
 // skill-pick cards, recruit sheets) by an ⓘ, a right-click or a long-press. Every number comes from the engine's abilityDetails.
 import { createContext, useContext, useEffect, useState, type ReactNode, type MouseEvent, type TouchEvent } from 'react';
-import { abilityAttrText, abilityDetails, skillAttrText, skillLabel, type Ability, type Estimate, type GameState, type Unit } from '../engine/index';
+import { abilityAttrText, abilityDetails, modDetails, skillAttrText, skillLabel, type Ability, type Estimate, type GameState, type Unit } from '../engine/index';
 import { STATUS_HELP } from './glossary';
 import { abilityIcon, pct, statusEmoji } from './look';
 
@@ -43,6 +43,29 @@ export function AttrTag({ skill, ab, u, className = '' }: { skill?: string; ab?:
   const two = a.split('+');
   const tip = two.length > 1 ? `Flips ${two.join(' and ')}: coins = their average (rounded half up) + the skill level` : `Flips ${a}: coins = ${a} + the skill level`;
   return <span className={`attr-tag ${className}`} title={tip}>{a}</span>;
+}
+
+/** D-0219: each mod with what it does, one a line ("✦ Frosty: deals Frost instead of Physical; 10% more damage"), for title tooltips */
+export const modLines = (ab: Ability): string => modDetails(ab).map(m => `✦ ${m.name}: ${m.text}`).join('\n');
+/** an ability's hover title: its description, then its mods with their words (D-0219) */
+export const abTitle = (ab: Ability, desc: string): string => [desc, modLines(ab)].filter(Boolean).join('\n');
+
+/** D-0219: the mod badge on a button or sheet entry: "✦2", or the names with `names`; hovering lists each mod with what it does */
+export function ModBadge({ ab, names, tip = true, className = '' }: { ab: Ability; names?: boolean; tip?: boolean; className?: string }) {
+  const ms = modDetails(ab);
+  if (!ms.length) return null;
+  return (
+    <span className={`mod-badge ${names ? 'names' : ''} ${className}`} title={tip ? modLines(ab) : undefined} aria-label={`${ms.length} mod${ms.length > 1 ? 's' : ''}: ${ms.map(m => m.name).join(', ')}`}>
+      <i className="mb-star">✦</i>{names ? ` ${ms.map(m => m.name).join(' · ')}` : ms.length}
+    </span>
+  );
+}
+
+/** D-0219: the mods spelled out, one a line: name in gold, then what it changes (tooltips, reveals, the details panel) */
+export function ModList({ ab, className = '' }: { ab: Ability; className?: string }) {
+  const ms = modDetails(ab);
+  if (!ms.length) return null;
+  return <div className={`mod-list ${className}`}>{ms.map(m => <div key={m.name} className="mod-row"><b>✦ {m.name}:</b> <span>{m.text}</span></div>)}</div>;
 }
 
 /** the ⓘ: a click opens the details and does nothing else (it sits on buttons that equip or arm) */
@@ -96,7 +119,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
           <span className="abi-ico emo">{abilityIcon(ab)}</span>
           <div className="abi-t">
             <div className="abi-name">{d.name}</div>
-            <div className="abi-sub">{skillLabel(ab)} <AttrTag ab={ab} u={u} />{d.mods.length ? ` · ${d.mods.join(', ')}` : ''} · {u.name}</div>
+            <div className="abi-sub">{skillLabel(ab)} <AttrTag ab={ab} u={u} />{d.mods.length ? ` · ✦ ${d.mods.map(m => m.name).join(', ')}` : ''} · {u.name}</div>
           </div>
           <button className="x" onClick={onClose} aria-label="Close">✕</button>
         </div>
@@ -112,6 +135,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
         )}
         <Reach ab={ab} />
         <dl className="abi-rows">
+          {d.mods.length > 0 && <><dt>Mods</dt><dd className="mod-list">{d.mods.map(m => <div key={m.name} className="mod-row"><b>✦ {m.name}:</b> <span>{m.text}</span></div>)}</dd></>}
           <dt>Ranks</dt><dd>{d.fromText} → {d.targets}</dd>
           {d.power && <><dt>Power</dt><dd>{d.power}{d.type ? ` · ${d.type}` : ''}</dd></>}
           {d.coins && <><dt>Coins</dt><dd><div>{d.coins.text}</div><div className="abi-dim">{pct(d.coins.headsPct)} heads each{d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}</div></dd></>}

@@ -23,6 +23,7 @@ export { abilityAttrText, abilitySkillText, coinBreakdown, skillAttrs, skillAttr
 export { abilityDetails, abilityEstimate, condWords, estText, rangeText, hitModWords, STATUS_WORD, type AbilityDetails, type DetailLine } from './fight/details';
 export type { PlainEstimate } from './fight/estimate';
 export { skillLabel } from './text';
+export { modDetails, modLabel, type ModDetail } from './data/abilityMods';
 // step 4: AI text requests (src/ai reads them, answers with { t: 'aiText' })
 export { aiRequests, auditAi, flavorMenu, skinned, validPicks } from './text/ai';
 // step 3 view helpers (the base): prices, building info, Prestige, week actions, kits

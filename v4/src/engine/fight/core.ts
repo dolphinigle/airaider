@@ -55,6 +55,15 @@ export const isStack = (k: StatusKey): k is StackKind => k in STACK_EMOJI;
 const VULN_NAME: Record<string, string> = { physicalVuln: 'Physical Vulnerability', fireVuln: 'Fire Vulnerability', frostVuln: 'Frost Vulnerability', lightningVuln: 'Lightning Vulnerability', chaosVuln: 'Chaos Vulnerability' };
 /** a status key as event text reads it */
 export const statusName = (k: string): string => VULN_NAME[k] ?? k;
+/** every status by its player-facing name (details, mod words, both UIs) */
+export const STATUS_WORD: Record<StatusKey, string> = {
+  strength: 'Strength', weak: 'Weak', blessed: 'Blessed', cursed: 'Cursed', keen: 'Keen', block: 'Block', vulnerable: 'Vulnerable', dodge: 'Dodge',
+  ward: 'Ward', stun: 'Stun', haste: 'Haste', slow: 'Slow', physicalVuln: 'Physical Vulnerability', fireVuln: 'Fire Vulnerability', frostVuln: 'Frost Vulnerability',
+  lightningVuln: 'Lightning Vulnerability', chaosVuln: 'Chaos Vulnerability', festering: 'Festering', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled',
+  empowered: 'Empowered', lingering: 'Lingering', echo: 'Echo', riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech',
+  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', bleed: 'Bleed', poison: 'Poison',
+  burn: 'Burn', chilled: 'Chilled', shocked: 'Shocked', regen: 'Regen',
+};
 export const statusEmoji = (k: StatusKey): string => (isToken(k) ? TOKEN_EMOJI[k] : isState(k) ? STATE_EMOJI[k] : STACK_EMOJI[k as StackKind]);
 
 // ------------------------------------------------------------ token reads

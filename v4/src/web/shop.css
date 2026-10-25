@@ -587,3 +587,6 @@
 .rs-ab { display: inline-flex; align-items: center; gap: 4px; padding: 2px 6px; font-size: 13px; border: 1px solid #3c2c1c; border-radius: 4px; background: rgba(0, 0, 0, 0.3); color: var(--ink); }
 .rs-ab .est-tag { font-size: 11px; }
 .ms-slot .mss-d { padding-right: 16px; }
+/* D-0219: mods on the sheets */
+.ms-slot .mss-mods { display: block; width: fit-content; margin: 1px 0; font-size: 11px; }
+.lv-ab .mod-list, .pc-abs .mod-list { margin-top: 2px; text-align: left; }

@@ -1,7 +1,7 @@
 // The fight screen (ARCHITECTURE.md "GUI"): renders state, choices() and their previews; animates events. No rules here.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { abilitySkillText, abilityEstimate, choices, skillLabel } from '../engine/index';
-import { AttrTag, InfoDot, Reach, estStr, useInfoGestures } from './ability-info';
+import { AttrTag, InfoDot, ModBadge, ModList, Reach, estStr, useInfoGestures } from './ability-info';
 import type { Ability, Choice, ChoicePreview, Command, FightState, GameEvent, GameState, Unit } from '../engine/types';
 import { applyEvent, fromFight, rankSpans, rewind, type Chip, type Display, type DUnit } from './display';
 import { STATUS_HELP, TERM, familyTip, injuryTip, modTip, plainDescribe, statusTip, traitTip } from './glossary';
@@ -572,6 +572,7 @@ function AbilityButton(p: { ab: Ability; u: Unit; f: FightState; game: GameState
         {abilityIcon(ab) !== skillIcon(ab) && <span className="ab-skill" title={abilitySkillText(ab, u)}>{skillIcon(ab)}</span>}
         <span className="ab-ranks">{[4, 3, 2, 1].map(r => <i key={r} className={`${ab.from.includes(r as 1) ? 'on' : ''} ${r === rank ? 'here' : ''}`} />)}</span>
         {cd > 0 && <span className="ab-cd" title={`On cooldown: usable again in ${cd} round${cd > 1 ? 's' : ''}`}>⌛{cd}</span>}
+        <ModBadge ab={ab} tip={false} className="ab-mods" />
         {lim != null && <span className="ab-uses" title={`${Math.max(0, lim - used)} of ${lim} uses left this ${ab.cost?.usesFight != null ? 'fight' : 'quest'}`}>{Math.max(0, lim - used)}/{lim}</span>}
       </button>
       <InfoDot req={req} />
@@ -590,7 +591,8 @@ function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Uni
   return (
     <div className="ab-tip">
       <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
-      <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} />{ab.mods?.length ? ` · ${ab.mods.join(', ')}` : ''}</div>
+      <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} /></div>
+      <ModList ab={ab} className="tip-mods" />
       <Reach ab={ab} />
       <div className="tip-desc">{plainDescribe(ab)}</div>
       {plain.dmg && <div className="pv-dmg sm">{estStr(plain.dmg)} <small>damage, before the target's Defense and statuses</small></div>}

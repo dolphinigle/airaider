@@ -7,14 +7,16 @@
 import type { Ability, DamageType, Effect, Rank, TokenKind } from '../types';
 import { P } from '../params';
 import { chance, float, shuffle, type RngState } from '../rng';
-import { isDamaging, healsTarget } from './abilities';
+import { ability, isDamaging, healsTarget } from './abilities';
+import { ELEMENT_STACK, STATUS_WORD } from '../fight/core';
 
 export interface ModDef {
   name: string;
   family: string;
   limit?: 1;                         // at most one mod of this family on an ability
   rare?: boolean;                    // offered only when it wins its own flip (P-free working: MOD_RARE_FLIP)
-  text: string;
+  /** what it changes on this card, in a player's words (D-0219); `b` is the card before this mod */
+  text: (b: Ability) => string;
   fits: (a: Ability) => boolean;
   apply: (a: Ability) => void;       // mutates the ability copy it is given
 }
@@ -94,113 +96,151 @@ const mapStatus = (fx: Effect[], f: (e: Effect) => Effect): Effect[] => fx.map(e
 const M: ModDef[] = [];
 const mod = (d: ModDef) => { M.push(d); };
 
+// ---------- mod words (D-0219): what the mod changes on this card, in a player's words, with its numbers. `b` is the card before the mod.
+const pcw = (x: number) => `${Math.round(x * 100)}%`;
+const what = (b: Ability) => (isDamaging(b) ? 'damage' : healsTarget(b) ? 'healing' : b.effects.some(e => e.k === 'shield') ? 'shielding' : 'power');
+const moreW = (b: Ability, x: number) => `${pcw(x)} more ${what(b)}`;
+const halfW = (b: Ability) => `half ${what(b)}`;
+const cdW = (b: Ability, d: number) => { const o = b.cost?.cd ?? 0, n = Math.max(0, o + d); return o ? `cooldown ${o} → ${n}` : `adds a ${n}-round cooldown`; };
+const n2 = (n: number, name: string) => `${n} ${name}`;
+/** who the card's ally part lands on: "you", "the ally", "each ally" */
+const allyW = (b: Ability) => (b.target.side === 'self' ? 'you' : (b.target.area ?? 'one') !== 'one' ? 'each ally' : 'the ally');
+const gainsW = (b: Ability) => (allyW(b) === 'you' ? 'you gain' : `${allyW(b)} gains`);
+const elemName = (b: Ability) => { const t = b.hit?.type; return t && t in ELEMENT_STACK ? STATUS_WORD[ELEMENT_STACK[t as DamageType]] : 'its element\'s status'; };
+const inflictedFx = (fx: Effect[]): Effect[] => fx.flatMap(e => (e.k === 'if' ? inflictedFx([...e.then, ...(e.else ?? [])]) : e.k === 'onKill' ? inflictedFx(e.then) : inflicted(e) ? [e] : []));
+/** each status the card inflicts, how a mod changes it: "Bleed 50% stronger", "Weak → Weak+" (deduped, in card order) */
+const statusChanges = (b: Ability, f: (e: Effect) => string): string => [...new Set(inflictedFx(b.effects).map(f).filter(Boolean))].join(', ');
+const stackW = (stack: 'bleed' | 'poison' | 'burn' | 'chilled' | 'shocked', share: number) => {
+  const of = `${pcw(share)} of the hit`;
+  if (stack === 'chilled') return `also inflicts Chilled: the target's next ${P.dotCount} attacks deal less, by ${of}`;
+  if (stack === 'shocked') return `also inflicts Shocked: the next direct hit the target takes deals more, by ${of}`;
+  return `also inflicts ${STATUS_WORD[stack]}: ${of} as ${stack === 'bleed' ? 'Physical' : stack === 'burn' ? 'Fire' : 'Chaos'} damage each turn, ${P.dotCount} turns`;
+};
+
 // ---------- element (1, damage): converts the damage to that type, + 10% more (only the more if already that type)
 for (const [name, type] of [['Fiery', 'Fire'], ['Frosty', 'Frost'], ['Charged', 'Lightning'], ['Dark', 'Chaos'], ['Brutal', 'Physical']] as [string, DamageType][]) {
-  mod({ name, family: 'element', limit: 1, text: `the damage becomes ${type}, 10% more`, fits: a => isDamaging(a) && !typeless(a),
+  mod({ name, family: 'element', limit: 1, text: b => (b.hit?.type === type ? `10% more damage (already ${type})` : `deals ${type} instead of ${b.hit?.type ?? 'its type'}; 10% more damage`),
+    fits: a => isDamaging(a) && !typeless(a),
     apply: a => { a.hit = { ...a.hit!, type }; more(a, 0.1); } });
 }
 // ---------- status (damage): adds that stack ⌈10%⌉×3, always lands (migration F29)
 for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['Burning', 'burn'], ['Chilling', 'chilled'], ['Shocking', 'shocked']] as const) {
-  mod({ name, family: 'status', text: `adds ${stack} at 10% of the hit`, fits: isDamaging, apply: a => add(a, { k: 'stack', stack, share: 0.1 }) });
+  mod({ name, family: 'status', text: () => stackW(stack, 0.1), fits: isDamaging, apply: a => add(a, { k: 'stack', stack, share: 0.1 }) });
 }
 // ---------- debuff (1, damage, single target): 50% reduced damage
-const debuffs: [string, (a: Ability) => Effect][] = [
-  ['Weak', () => ({ k: 'token', token: 'weak', copies: 2 })], ['Vulnerable', () => ({ k: 'token', token: 'vulnerable', copies: 2 })],
-  ['Cursed', () => ({ k: 'token', token: 'cursed', copies: 2 })], ['Slow', () => ({ k: 'token', token: 'slow', copies: 2 })],
-  ['Festering', () => ({ k: 'token', token: 'festering', copies: 2 })], ['Marked', () => ({ k: 'state', state: 'marked', turns: 2 })],
-  ['Type Vulnerability', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 2 })],
+const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string][] = [
+  ['Weak', () => ({ k: 'token', token: 'weak', copies: 2 }), () => n2(2, 'Weak')], ['Vulnerable', () => ({ k: 'token', token: 'vulnerable', copies: 2 }), () => n2(2, 'Vulnerable')],
+  ['Cursed', () => ({ k: 'token', token: 'cursed', copies: 2 }), () => n2(2, 'Cursed')], ['Slow', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow')],
+  ['Festering', () => ({ k: 'token', token: 'festering', copies: 2 }), () => n2(2, 'Festering')], ['Marked', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns'],
+  ['Type Vulnerability', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 2 }),
+    a => n2(2, STATUS_WORD[VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType]])],
 ];
-for (const [what, fx] of debuffs) {
-  mod({ name: `Debuffing: ${what}`, family: 'debuff', limit: 1, text: `inflicts ${what}; 50% reduced damage`, fits: a => isDamaging(a) && single(a),
+for (const [label, fx, says] of debuffs) {
+  mod({ name: `Debuffing: ${label}`, family: 'debuff', limit: 1, text: b => `also inflicts ${says(b)}; half damage`, fits: a => isDamaging(a) && single(a),
     apply: a => { add(a, fx(a)); more(a, -0.5); } });
 }
-mod({ name: 'Heavy', family: 'debuff', limit: 1, rare: true, text: 'knocks the target back 1 rank; 50% reduced damage', fits: a => isDamaging(a) && single(a),
+mod({ name: 'Heavy', family: 'debuff', limit: 1, rare: true, text: () => 'knocks the target back 1 rank; half damage', fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'push', n: 1 }); more(a, -0.5); } });
-mod({ name: 'Stunning', family: 'debuff', limit: 1, text: 'Stun; 50% reduced damage; +1 cd on a 0-cd ability', fits: a => isDamaging(a) && single(a),
+mod({ name: 'Stunning', family: 'debuff', limit: 1, text: b => `stuns the target (it skips its next turn); half damage${b.cost?.cd ? '' : `; ${cdW(b, 1)}`}`, fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'token', token: 'stun', copies: 1 }); more(a, -0.5); if (!a.cost?.cd) cd(a, 1); } });
 // ---------- ally buff (1, heal or buff, single ally): reduced power 50% on heals (brainstorm, mirroring debuffs)
-for (const [name, fx] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }], ['Emboldening', { k: 'token', token: 'strength', copies: 1 }], ['Blessed', { k: 'token', token: 'blessed', copies: 1 }]] as [string, Effect][]) {
-  mod({ name, family: 'allyBuff', limit: 1, text: `the target also gains ${name === 'Blessed' ? 'Blessed' : name.replace('ing', '')}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+for (const [name, fx, gain] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste'], ['Emboldening', { k: 'token', token: 'strength', copies: 1 }, '1 Strength'], ['Blessed', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed']] as [string, Effect, string][]) {
+  mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) ? '; half healing' : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
     apply: a => { add(a, fx); if (healsTarget(a)) more(a, -0.5); } });
 }
 // ---------- self buff (1)
-mod({ name: 'Swift', family: 'selfBuff', limit: 1, text: 'you gain 2 Haste', fits: a => isDamaging(a) || healsTarget(a) || isBuff(a), apply: a => add(a, selfTok('haste', 2)) });
+mod({ name: 'Swift', family: 'selfBuff', limit: 1, text: () => 'you also gain 2 Haste', fits: a => isDamaging(a) || healsTarget(a) || isBuff(a), apply: a => add(a, selfTok('haste', 2)) });
 // ---------- cure (1, heal or buff, single ally): 50% reduced healing
-mod({ name: 'Purifying', family: 'cure', limit: 1, text: 'removes every bad status from the target; 50% reduced healing', fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+mod({ name: 'Purifying', family: 'cure', limit: 1, text: b => `also removes every bad status from the ally${healsTarget(b) ? '; half healing' : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'cleanse', what: 'all' }); if (healsTarget(a)) more(a, -0.5); } });
 // ---------- sustain
-mod({ name: 'Guarding', family: 'sustain', text: 'a shield worth 10% of the damage or healing', fits: a => isDamaging(a) || healsTarget(a) || isBuff(a),
+mod({ name: 'Guarding', family: 'sustain',
+  text: b => (isDamaging(b) ? 'you also gain a shield worth 10% of the hit' : `${gainsW(b).replace(/ gains?$/, m => ' also' + m)} a shield worth 10% of the ${healsTarget(b) ? 'heal' : 'power'}`),
+  fits: a => isDamaging(a) || healsTarget(a) || isBuff(a),
   apply: a => add(a, { k: 'shield', power: r3(0.1 * cardPower(a)), to: isDamaging(a) || a.target.side === 'self' ? 'self' : 'target' }) });
-mod({ name: 'Vampiric', family: 'sustain', rare: true, text: 'you heal 10% of the damage dealt', fits: isDamaging, apply: a => add(a, { k: 'leechHit', share: 0.1 }) });
-mod({ name: 'Empathic', family: 'sustain', rare: true, text: 'you also heal 30% of it', fits: a => healsTarget(a) && a.target.side !== 'self',
+mod({ name: 'Vampiric', family: 'sustain', rare: true, text: () => 'you heal 10% of the damage dealt', fits: isDamaging, apply: a => add(a, { k: 'leechHit', share: 0.1 }) });
+mod({ name: 'Empathic', family: 'sustain', rare: true, text: b => `you also heal, 30% as much as ${allyW(b)}`, fits: a => healsTarget(a) && a.target.side !== 'self',
   apply: a => add(a, { k: 'heal', power: r3(0.3 * cardPower(a)), to: 'self' }) });
-mod({ name: 'Overflow', family: 'sustain', rare: true, text: '30% of healing past full HP becomes a shield', fits: healsTarget,
+mod({ name: 'Overflow', family: 'sustain', rare: true, text: () => '30% of the healing past full HP becomes a shield', fits: healsTarget,
   apply: a => { a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, overflowShield: 0.3 } : e)); } });
-mod({ name: 'Mending', family: 'sustain', text: 'the target also heals 20%', fits: a => isBuff(a) && onAlly(a), apply: a => add(a, { k: 'heal', power: 0.2 }) });
+mod({ name: 'Mending', family: 'sustain', text: b => `${allyW(b)} also heals a little (20% power per head)`, fits: a => isBuff(a) && onAlly(a), apply: a => add(a, { k: 'heal', power: 0.2 }) });
 // ---------- over time: part of the heal becomes a Regen instance (count 3), more in total
-mod({ name: 'Regenerating', family: 'overTime', text: 'part of the heal comes later as Regen, more in total', fits: a => (healsTarget(a) || isBuff(a)) && a.target.side !== 'foe',
+mod({ name: 'Regenerating', family: 'overTime',
+  text: b => `${gainsW(b)} Regen: heals each turn for ${P.dotCount} turns${healsTarget(b) ? '; 30% less healing up front, more in total' : ''}`,
+  fits: a => (healsTarget(a) || isBuff(a)) && a.target.side !== 'foe',
   apply: a => { if (healsTarget(a)) more(a, -0.3); add(a, { k: 'stack', stack: 'regen', of: 'heal100' }); } });
 // ---------- self-move (1): +10% more power
-mod({ name: 'Advancing', family: 'selfMove', limit: 1, text: 'you step forward 1 rank; 10% more power', fits: a => !a.from.every(r => r === 1),
+mod({ name: 'Advancing', family: 'selfMove', limit: 1, text: b => `you step forward 1 rank; ${moreW(b, 0.1)}`, fits: a => !a.from.every(r => r === 1),
   apply: a => { add(a, { k: 'step', dir: 1, n: 1 }); more(a, 0.1); } });
-mod({ name: 'Retreating', family: 'selfMove', limit: 1, text: 'you step back 1 rank; 10% more power', fits: a => !a.from.every(r => r === 4),
+mod({ name: 'Retreating', family: 'selfMove', limit: 1, text: b => `you step back 1 rank; ${moreW(b, 0.1)}`, fits: a => !a.from.every(r => r === 4),
   apply: a => { add(a, { k: 'step', dir: -1, n: 1 }); more(a, 0.1); } });
 // ---------- target move (1, heal or buff, single ally): +10% more power
-mod({ name: 'Rallying', family: 'targetMove', limit: 1, text: 'the ally steps forward 1 rank; 10% more power', fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+mod({ name: 'Rallying', family: 'targetMove', limit: 1, text: b => `the ally steps forward 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'allyStep', dir: 1 }); more(a, 0.1); } });
-mod({ name: 'Sheltering', family: 'targetMove', limit: 1, text: 'the ally steps back 1 rank; 10% more power', fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+mod({ name: 'Sheltering', family: 'targetMove', limit: 1, text: b => `the ally steps back 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'allyStep', dir: -1 }); more(a, 0.1); } });
 // ---------- reach
-mod({ name: 'Reaching', family: 'reach', text: 'reaches 1 rank further', fits: a => !!a.target.ranks && a.target.ranks.length < 4 && Math.max(...a.target.ranks) < 4 && !a.target.pick && a.target.area !== 'all',
+mod({ name: 'Reaching', family: 'reach', text: b => (b.target.ranks ? `also reaches rank ${Math.max(...b.target.ranks) + 1}` : 'reaches 1 rank further'),
+  fits: a => !!a.target.ranks && a.target.ranks.length < 4 && Math.max(...a.target.ranks) < 4 && !a.target.pick && a.target.area !== 'all',
   apply: a => { const r = a.target.ranks!; a.target = { ...a.target, ranks: [...r, (Math.max(...r) + 1) as Rank] }; } });
-mod({ name: 'Footwork', family: 'reach', text: 'usable from 1 more rank', fits: a => a.from.length < 4,
-  apply: a => { const hi = Math.max(...a.from), lo = Math.min(...a.from); a.from = [...a.from, (hi < 4 ? hi + 1 : lo - 1) as Rank].sort() as Rank[]; } });
+const footworkRank = (a: Ability): Rank => { const hi = Math.max(...a.from), lo = Math.min(...a.from); return (hi < 4 ? hi + 1 : lo - 1) as Rank; };
+mod({ name: 'Footwork', family: 'reach', text: b => `also usable from rank ${footworkRank(b)}`, fits: a => a.from.length < 4,
+  apply: a => { a.from = [...a.from, footworkRank(a)].sort() as Rank[]; } });
 // ---------- scaling (smooth, never a threshold)
-mod({ name: 'Executing', family: 'scaling', text: 'up to 30% more the more HP the target has lost', fits: isDamaging,
+mod({ name: 'Executing', family: 'scaling', text: () => 'up to 30% more damage, the more HP the target has lost', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'execute', upTo: 0.3 }] }; } });
-mod({ name: 'Triage', family: 'scaling', text: 'up to 30% more healing the more HP the target has lost', fits: healsTarget,
+mod({ name: 'Triage', family: 'scaling', text: b => `up to 30% more healing, the more HP ${allyW(b) === 'you' ? 'you have' : `${allyW(b) === 'each ally' ? 'each ally' : 'the ally'} has`} lost`, fits: healsTarget,
   apply: a => { a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, triage: (e.triage ?? 0) + 0.3 } : e)); } });
-mod({ name: 'Desperate', family: 'scaling', text: 'up to 30% more power the more HP you have lost', fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Desperate', family: 'scaling', text: b => `up to 30% more ${what(b)}, the more HP you have lost`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => {
     if (a.hit) a.hit = { ...a.hit, mods: [...(a.hit.mods ?? []), { k: 'desperate', upTo: 0.3 }] };
     a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, desperate: (e.desperate ?? 0) + 0.3 } : e));
   } });
 // ---------- condition
-mod({ name: 'Opportunist', family: 'condition', text: '15% more damage on a foe with any status', fits: isDamaging,
+mod({ name: 'Opportunist', family: 'condition', text: () => '15% more damage against a target with any status', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetHas', status: 'any' }, more: 0.15 }] }; } });
-mod({ name: 'Crushing', family: 'condition', text: '20% more damage against a shielded foe', fits: isDamaging,
+mod({ name: 'Crushing', family: 'condition', text: () => '20% more damage against a shielded target', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetShielded' }, more: 0.2 }] }; } });
 // ---------- coins (coin mods also fit token-only cards: there they add land %)
-mod({ name: 'Lucky', family: 'coins', text: '+5 points heads chance (token-only: +5% land)', fits: a => coinCard(a) || statusCard(a),
+mod({ name: 'Lucky', family: 'coins', text: b => (tokenOnly(b) ? '+5% chance for its statuses to land' : '+5% heads chance on each coin'), fits: a => coinCard(a) || statusCard(a),
   apply: a => { a.coin = { ...a.coin, ...(tokenOnly(a) ? { land: (a.coin?.land ?? 0) + 0.05 } : { heads: (a.coin?.heads ?? 0) + 0.05 }) }; } });
-mod({ name: 'Consistent', family: 'coins', text: 'rerolls a bad flip once (token-only: +10% land, F26)', fits: a => coinCard(a) || statusCard(a),
+mod({ name: 'Consistent', family: 'coins', text: b => (tokenOnly(b) ? '+10% chance for its statuses to land' : `re-flips once when under ${pcw(P.badFlipShare)} of the coins land heads`),
+  fits: a => coinCard(a) || statusCard(a),
   apply: a => { a.coin = { ...a.coin, ...(tokenOnly(a) ? { land: (a.coin?.land ?? 0) + 0.1 } : { reroll: true }) }; } });
-mod({ name: 'Gamble', family: 'coins', text: 'all heads or all tails; 10% more power (F27)', fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Gamble', family: 'coins', text: b => `its coins land all heads or all tails; ${moreW(b, 0.1)}`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { a.coin = { ...a.coin, gamble: true }; more(a, 0.1); } });
 // ---------- double-edged
-mod({ name: 'Reckless', family: 'doubleEdged', text: '15% more power; 1 Vulnerable on you (F28)', fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Reckless', family: 'doubleEdged', text: b => `${moreW(b, 0.15)}; you get 1 Vulnerable`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.15); add(a, selfTok('vulnerable', 1)); } });
-mod({ name: 'Ponderous', family: 'doubleEdged', rare: true, text: '20% more power; 1 Slow on you', fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Ponderous', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.2)}; you get 1 Slow`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.2); add(a, selfTok('slow', 1)); } });
-mod({ name: 'Fraught', family: 'doubleEdged', rare: true, text: '20% more power; you gain 5 stress', fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Fraught', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.2)}; you gain ${P.stressLittle} stress`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.2); add(a, { k: 'stress', n: P.stressLittle, to: 'self' }); } });
-mod({ name: 'Blood Price', family: 'doubleEdged', rare: true, text: 'costs 10% of your HP; 20% more damage', fits: isDamaging,
+mod({ name: 'Blood Price', family: 'doubleEdged', rare: true, text: () => '20% more damage; costs 10% of your max HP', fits: isDamaging,
   apply: a => { more(a, 0.2); a.cost = { ...a.cost, hpShare: r3((a.cost?.hpShare ?? 0) + 0.1) }; } });
-mod({ name: 'Transfusion', family: 'doubleEdged', rare: true, text: 'costs 10% of your HP; 20% more healing', fits: a => healsTarget(a) && a.target.side !== 'self',
+mod({ name: 'Transfusion', family: 'doubleEdged', rare: true, text: () => '20% more healing; costs 10% of your max HP', fits: a => healsTarget(a) && a.target.side !== 'self',
   apply: a => { more(a, 0.2); a.cost = { ...a.cost, hpShare: r3((a.cost?.hpShare ?? 0) + 0.1) }; } });
 // ---------- other
-mod({ name: 'Double Strike', family: 'other', text: '15% chance to fire again (Echo on non-attacks)', fits: () => true,
+mod({ name: 'Double Strike', family: 'other', text: () => '15% chance to happen twice', fits: () => true,
   apply: a => { a.coin = { ...a.coin, repeatChance: 0.15 }; } });
-mod({ name: 'Soothing', family: 'other', rare: true, text: 'you lose 5 stress', fits: () => true, apply: a => add(a, { k: 'stress', n: -P.stressLittle, to: 'self' }) });
-mod({ name: 'Calming', family: 'other', rare: true, text: 'the target loses 5 stress', fits: a => onAlly(a) && (healsTarget(a) || isBuff(a)), apply: a => add(a, { k: 'stress', n: -P.stressLittle }) });
+mod({ name: 'Soothing', family: 'other', rare: true, text: () => `you lose ${P.stressLittle} stress`, fits: () => true, apply: a => add(a, { k: 'stress', n: -P.stressLittle, to: 'self' }) });
+mod({ name: 'Calming', family: 'other', rare: true, text: b => `${allyW(b)} ${allyW(b) === 'you' ? 'lose' : 'loses'} ${P.stressLittle} stress`, fits: a => onAlly(a) && (healsTarget(a) || isBuff(a)), apply: a => add(a, { k: 'stress', n: -P.stressLittle }) });
 // ---------- conditional
-mod({ name: 'Quick', family: 'conditional', text: '−1 cooldown', fits: a => (a.cost?.cd ?? 0) >= 1, apply: a => cd(a, -1) });
-mod({ name: 'Measured', family: 'conditional', text: '30% more power; +1 cooldown', fits: a => (a.cost?.cd ?? 0) >= 1 && cdPriced(a) && (isDamaging(a) || healsTarget(a)),
+mod({ name: 'Quick', family: 'conditional', text: b => cdW(b, -1), fits: a => (a.cost?.cd ?? 0) >= 1, apply: a => cd(a, -1) });
+mod({ name: 'Measured', family: 'conditional', text: b => `${moreW(b, 0.3)}; ${cdW(b, 1)}`, fits: a => (a.cost?.cd ?? 0) >= 1 && cdPriced(a) && (isDamaging(a) || healsTarget(a)),
   apply: a => { more(a, 0.3); cd(a, 1); } });
-mod({ name: 'Composed', family: 'conditional', text: 'softens its self-drawback (drops the Vulnerable)',
+mod({ name: 'Composed', family: 'conditional', text: () => 'drops the Vulnerable it puts on you',
   fits: a => a.effects.filter(e => e.k === 'token' && e.to === 'self' && (e.token === 'slow' || e.token === 'vulnerable')).length >= 2,
   apply: a => { a.effects = a.effects.filter(e => !(e.k === 'token' && e.to === 'self' && e.token === 'vulnerable')); } });
-mod({ name: 'Potent', family: 'conditional', text: 'the statuses it inflicts are stronger: stacks ×1.5, tokens + tier (else +1 copy), states +1 turn', fits: inflictsCard,
+mod({ name: 'Potent', family: 'conditional',
+  text: b => `stronger statuses: ${statusChanges(b, e => {
+    if (e.k === 'stack') return `${STATUS_WORD[e.stack]} 50% stronger`;
+    if (e.k === 'elementStack') return `${elemName(b)} 50% stronger`;
+    if (e.k === 'token') return PLUSABLE.has(e.token) && !e.plus ? `${STATUS_WORD[e.token]} → ${STATUS_WORD[e.token]}+` : `+1 ${STATUS_WORD[e.token]}`;
+    if (e.k === 'state') return e.potency != null ? `${STATUS_WORD[e.state]} 50% stronger` : `${STATUS_WORD[e.state]} +1 turn`;
+    return '';
+  })}`,
+  fits: inflictsCard,
   apply: a => {
     a.effects = mapStatus(a.effects, e => {
       if (e.k === 'stack') return { ...e, share: r3((e.share ?? (e.stack === 'regen' ? P.regenShare : e.stack === 'shocked' ? P.shockedShare : P.dotShare)) * 1.5) };
@@ -210,7 +250,14 @@ mod({ name: 'Potent', family: 'conditional', text: 'the statuses it inflicts are
       return e;
     });
   } });
-mod({ name: 'Lingering', family: 'conditional', rare: true, text: 'the statuses it inflicts +1 count / copy / turn; +2 cooldown', fits: a => inflictsCard(a) && cdPriced(a),
+mod({ name: 'Lingering', family: 'conditional', rare: true,
+  text: b => [statusChanges(b, e => {
+    if (e.k === 'stack' && e.stack !== 'shocked') return `${STATUS_WORD[e.stack]} lasts 1 more turn`;
+    if (e.k === 'token') return `+1 ${STATUS_WORD[e.token]}`;
+    if (e.k === 'state') return `${STATUS_WORD[e.state]} +1 turn`;
+    return '';
+  }), cdW(b, 2)].filter(Boolean).join('; '),
+  fits: a => inflictsCard(a) && cdPriced(a),
   apply: a => {
     a.effects = mapStatus(a.effects, e => {
       if (e.k === 'stack' && e.stack !== 'shocked') return { ...e, count: (e.count ?? P.dotCount) + 1 };
@@ -220,13 +267,15 @@ mod({ name: 'Lingering', family: 'conditional', rare: true, text: 'the statuses 
     });
     cd(a, 2);
   } });
-mod({ name: 'Well-stocked', family: 'conditional', rare: true, text: '+1 use', fits: a => a.cost?.usesFight != null || a.cost?.usesQuest != null,
+const usesW = (b: Ability) => { const q = b.cost?.usesQuest, f = b.cost?.usesFight; return q != null ? `uses a quest ${q} → ${q + 1}` : f != null ? `uses a fight ${f} → ${f + 1}` : '+1 use'; };
+mod({ name: 'Well-stocked', family: 'conditional', rare: true, text: usesW, fits: a => a.cost?.usesFight != null || a.cost?.usesQuest != null,
   apply: a => { a.cost = { ...a.cost, ...(a.cost!.usesQuest != null ? { usesQuest: a.cost!.usesQuest + 1 } : {}), ...(a.cost!.usesFight != null ? { usesFight: a.cost!.usesFight + 1 } : {}) }; } });
 // ---------- Bless mods (brainstorm §Buff mods)
 const blesses = (a: Ability) => a.effects.some(e => e.k === 'token' && e.token === 'blessed' && e.to !== 'self');
-mod({ name: 'Lasting', family: 'bless', rare: true, text: '+1 Blessed copy; +2 cooldown', fits: a => blesses(a) && cdPriced(a),
+const blessCopies = (a: Ability) => (a.effects.find(e => e.k === 'token' && e.token === 'blessed') as Extract<Effect, { k: 'token' }> | undefined)?.copies ?? 1;
+mod({ name: 'Lasting', family: 'bless', rare: true, text: b => `Blessed ${blessCopies(b)} → ${Math.min(P.tokenCap, blessCopies(b) + 1)} copies; ${cdW(b, 2)}`, fits: a => blesses(a) && cdPriced(a),
   apply: a => { a.effects = a.effects.map(e => (e.k === 'token' && e.token === 'blessed' ? { ...e, copies: Math.min(P.tokenCap, (e.copies ?? 1) + 1) } : e)); cd(a, 2); } });
-mod({ name: 'Self-blessing', family: 'bless', rare: true, text: 'you gain the same Blessed copies; +2 cooldown', fits: a => blesses(a) && cdPriced(a) && a.target.side !== 'self',
+mod({ name: 'Self-blessing', family: 'bless', rare: true, text: b => `you also gain ${blessCopies(b)} Blessed; ${cdW(b, 2)}`, fits: a => blesses(a) && cdPriced(a) && a.target.side !== 'self',
   apply: a => { const b = a.effects.find(e => e.k === 'token' && e.token === 'blessed') as Extract<Effect, { k: 'token' }>; add(a, { ...b, to: 'self' }); cd(a, 2); } });
 
 /** Every ability mod by name. */
@@ -273,4 +322,26 @@ export function applyMods(base: Ability, names: string[]): Ability {
   }
   if (names.length) a.mods = [...(base.mods ?? []), ...names];
   return a;
+}
+
+/** id: the stored mod name (Ability.mods); name: as players read it ("Debuffing (Weak)"); text: what it changes on this card */
+export interface ModDetail { id: string; name: string; text: string }
+/** a mod's name as players read it: a family-qualified name loses its colon, which the "name: what it does" lines use ("Debuffing: Weak" → "Debuffing (Weak)") */
+export const modLabel = (id: string): string => id.replace(/^(.+?): (.+)$/, '$1 ($2)');
+/**
+ * Each mod on the ability by name, with what it changes on this card in plain words (D-0219: shown wherever the ability shows).
+ * The words read the card as it was before each mod (replayed from its catalog base), so "deals Frost instead of Physical" names the old type.
+ */
+export function modDetails(ab: Ability): ModDetail[] {
+  const names = ab.mods ?? [];
+  if (!names.length) return [];
+  let b: Ability | null;
+  try { b = ability(ab.id); } catch { b = null; }
+  return names.map(name => {
+    const m = ABILITY_MODS[name];
+    if (!m) return { id: name, name: modLabel(name), text: '' };
+    const text = m.text(b ?? ab);
+    if (b) { const next = JSON.parse(JSON.stringify(b)) as Ability; m.apply(next); b = next; }
+    return { id: name, name: modLabel(name), text };
+  });
 }

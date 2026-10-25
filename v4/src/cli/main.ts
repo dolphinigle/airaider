@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { abilityEstimate, choices, levelsReady, levelUpPicks, newGame, pickOffer, start, step } from '../engine/index';
 import type { Ability, Choice, FightKind, GameEvent, GameState, Mode, Unit } from '../engine/types';
 import { autoPick, campaignPick, newMem } from './policy';
-import { describe, detailLines, estLine, eventLine, renderScreen } from './screen';
+import { describe, detailLines, estLine, eventLine, modLines, renderScreen } from './screen';
 import { FOE_MODS, splitMod } from '../engine/data/foes';
 import { aiRequests } from '../engine/index';
 import { settle, type AiOptions, type RecruitSkills } from '../ai/index';
@@ -165,7 +165,7 @@ async function main(): Promise<void> {
         console.log(`${u.emoji} ${u.name}${u.side === 'foe' ? ` (${u.role}${u.family ? ', ' + u.family : ''}) speed ${u.speed}` : ''} · Defense ${Object.entries(u.resist.defense).filter(([, v]) => v).map(([k, v]) => `${k} ${Math.round(v * 100)}%`).join(' ') || 'none'} · resist debuff ${Math.round(u.resist.debuff * 100)}% stun ${Math.round(u.resist.stun * 100)}% move ${Math.round(u.resist.move * 100)}%`);
         for (const m of u.mods ?? []) { const { base, plus } = splitMod(m), d = FOE_MODS[base]; if (d) console.log(`    [${m}] ${plus ? d.text[1] ?? d.text[0] : d.text[0]}`); }
         const kit = u.side === 'merc' ? u.abilities.filter(a => u.equipped.includes(a.id)) : u.abilities;
-        for (const a of kit) { const e = estLine(abilityEstimate(u, a, state)); console.log(`    • ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${e ? ` · ${e}` : ''}`); }
+        for (const a of kit) { const e = estLine(abilityEstimate(u, a, state)); console.log([`    • ${a.name}${a.mods?.length ? ' {' + a.mods.join(', ') + '}' : ''}: ${describe(a)}${e ? ` · ${e}` : ''}`, ...modLines(a, '        ')].join('\n')); }
       }
       return;
     }

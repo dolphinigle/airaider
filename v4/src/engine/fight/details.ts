@@ -3,7 +3,7 @@
 
 import { P } from '../params';
 import type { Ability, Condition, DamageType, Effect, EffectTo, Estimate, GameState, HitMod, StackKind, StateKind, StatusKey, TokenKind, Unit } from '../types';
-import { BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, tokSize, type Ctx } from './core';
+import { BAD_STACKS, BAD_STATES, BAD_TOKENS, ELEMENT_STACK, STATUS_WORD, tokSize, type Ctx } from './core';
 import { headsChance } from './damage';
 import { abilityAttrText, coinBreakdown } from '../coins';
 import { cutPotency, landPct } from './statuses';
@@ -12,6 +12,7 @@ import { castOutcomes, damageEstimate, dummyUnit, hitOutcomes, hitType, peekBuff
 import { foeHit, needsFlip } from './resolve';
 import { SKILLS } from '../data/abilities';
 import { expectedMercHp } from '../data/hp';
+import { modDetails, type ModDetail } from '../data/abilityMods';
 
 export interface DetailLine { text: string; status?: StatusKey; pct?: number }
 export interface AbilityDetails {
@@ -20,7 +21,7 @@ export interface AbilityDetails {
   skill: string;             // the skill its coins flip
   attr: string;              // the attribute(s) that skill flips: "CHA", "DEX+STR"; '' for a foe (D-0218)
   ownSkill: string;          // the card's own skill (a support card's, when it brings an attack)
-  mods: string[];            // ability mods rolled at recruitment
+  mods: ModDetail[];         // ability mods rolled at recruitment, each by name with what it changes (D-0219)
   summary: string;           // what it does, in plain words
   from: number[];            // ranks it is used from
   fromText: string;
@@ -53,14 +54,7 @@ export const estText = (e: Estimate): string => `${rangeText(e)} · avg ${num(e.
 /** an estimate as descriptions, buttons and choices print it (D-0214: no average there): "0–10" */
 export const rangeText = (e: Estimate): string => `${e.min === e.max ? e.min : `${e.min}–${e.max}`}`;
 
-export const STATUS_WORD: Record<StatusKey, string> = {
-  strength: 'Strength', weak: 'Weak', blessed: 'Blessed', cursed: 'Cursed', keen: 'Keen', block: 'Block', vulnerable: 'Vulnerable', dodge: 'Dodge',
-  ward: 'Ward', stun: 'Stun', haste: 'Haste', slow: 'Slow', physicalVuln: 'Physical Vulnerability', fireVuln: 'Fire Vulnerability', frostVuln: 'Frost Vulnerability',
-  lightningVuln: 'Lightning Vulnerability', chaosVuln: 'Chaos Vulnerability', festering: 'Festering', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled',
-  empowered: 'Empowered', lingering: 'Lingering', echo: 'Echo', riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech',
-  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', bleed: 'Bleed', poison: 'Poison',
-  burn: 'Burn', chilled: 'Chilled', shocked: 'Shocked', regen: 'Regen',
-};
+export { STATUS_WORD }; // lives in core.ts (shared with the ability mods' words, D-0219)
 const VULN_TYPE: Partial<Record<TokenKind, string>> = { physicalVuln: 'Physical', fireVuln: 'Fire', frostVuln: 'Frost', lightningVuln: 'Lightning', chaosVuln: 'Chaos' };
 
 /** what one copy of a token does, with its size */
@@ -269,7 +263,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {
-    id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: ab.mods ?? [], summary: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
+    id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: modDetails(ab), summary: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
     targets: targetWords(ab.rider ? ab.rider.target : ab.target), hits: ab.hit?.hits ?? 1, hitMods: (ab.hit?.mods ?? []).map(hitModWords), effects: [],
     estimate: { ...est, ...(target && dmgT ? { vs: target.name, vsDmg: { min: dmgT.min, max: dmgT.max, avg: dmgT.avg } } : {}) }, costs: costList(ab), notes: [],
   };
