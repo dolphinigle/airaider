@@ -68,10 +68,10 @@ describe('abilities', () => {
     expect(a('Two-handed|Armor-Breaking Strike').effects).toContainEqual(expect.objectContaining({ k: 'token', token: 'physicalVuln' })); // F6 (copies follow the budget)
     expect(a('Berserk|Blood Rage').effects).toContainEqual({ k: 'token', token: 'strength', copies: 3, plus: true });     // F8
     expect(a('Single Weapon|Riposte Stance').effects).toContainEqual({ k: 'state', state: 'riposte', turns: 2, potency: P.riposte2 }); // F12
-    expect(a('Dual Wield|Deep Bleeding Cut').effects).toEqual([{ k: 'stack', stack: 'bleed', share: 0.8 }]);                // F5
+    expect(a('Carousing|Broken Bottle Slash').effects).toContainEqual(expect.objectContaining({ k: 'stack', stack: 'bleed' })); // F5: 'strong Bleed'
     expect(a('Defender|Taunt').effects).toContainEqual({ k: 'token', token: 'block', copies: 2 });                          // taunt card rule
     expect(a('Holy|Heal Ally').cost?.cd).toBeUndefined();                                                                   // ally heal: no cd
-    expect(a('Dark|Shadow Bolt').cost?.stress).toBe(P.darkStress.minimal);
+    expect(a('Dark|Seeking Shadow').cost?.stress).toBe(P.darkStress.minimal);
   });
 });
 

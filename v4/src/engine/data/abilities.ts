@@ -221,7 +221,6 @@ const FX: Record<string, FxFn> = {
   'Polearm|Retreating Jab': add(step(-1)),
   'Polearm|Pulling Strike': add(pull(1)),
   'Polearm|Pushing Strike': add(push(1)),
-  'Polearm|Advancing Back-Rank Thrust': add(step(1)),
   'Polearm|Advancing Hook Lunge': add(step(1), pull(1)),
   'Polearm|Piercing Thrust': d => { d.target = { ...d.target, ranks: [1, 2] }; },              // the thrust starts at foe 1–2 and runs down the line
   // Weapon and Shield
@@ -230,22 +229,19 @@ const FX: Record<string, FxFn> = {
   'Dual Wield|Twin Strike': d => { d.hit = { ...d.hit!, power: 0.5, hits: 2 }; },
   'Dual Wield|Heavy Slash and Fall Back': add(step(-1)),
   'Dual Wield|Heavy Slash and Step In': add(step(1)),
-  'Dual Wield|Deep Bleeding Cut': set(stack('bleed', { share: 0.8 })),                          // F5: = 40% of a standard hit
+  'Dual Wield|Twin Bleeding Cuts': d => { d.hit = { ...d.hit!, power: 0.35, hits: 2 }; d.effects = [stack('bleed', { of: 'flip100', share: 0.15 })]; }, // sized by one flip: both hits' Bleed
   'Dual Wield|Strike the Bleeding': hitMod({ k: 'moreVs', cond: has('bleed'), more: 0.5 }),
   'Dual Wield|Spinning Slash and Step': add(step('either')),
   'Dual Wield|Burst Bleed': add({ k: 'burst', stack: 'bleed' }),
   'Dual Wield|Blade Flurry': d => { d.hit = { ...d.hit!, power: 0.35, hits: 3 }; },
   // Single Weapon
-  'Single Weapon|Rank-Adapting Strike': d => {
-    d.byRank = { 1: { effects: [shieldFx(0.4, 'self')] }, 2: { hit: { ...d.hit!, power: 1.0 } }, 3: { effects: [step(1)] } };
-  },
   'Single Weapon|Advancing Lunge': add(step(1)),
-  'Single Weapon|Strike and Shield': add(shieldFx(0.5, 'self')),
+  'Single Weapon|Parrying Strike': add(shieldFx(0.5, 'self')),
   'Single Weapon|Strike and Fall Back': add(step(-1)),
   'Single Weapon|Precise Thrust': hitMod({ k: 'crit', add: 0.3 }),
   // Unarmed
   'Unarmed|Knockback Kick': add(push(1)),
-  'Unarmed|Far Knockback Throw': add(push(2)),
+  'Unarmed|Grapple Throw': set({ k: 'if', cond: has('grappled'), then: [{ k: 'end', what: ['grappled'] }, push(2)] }), // the Grapple ends first: a Grappled foe can't be moved
   'Unarmed|Strike the Grappled': hitMod({ k: 'moreVs', cond: has('grappled'), more: 0.8 }),
   'Unarmed|Grapple Slam': set({ k: 'if', cond: has('grappled'), then: [tok('stun', 1)] }),
   'Unarmed|Flurry of Blows': d => { d.hit = { ...d.hit!, power: 0.4, hits: 3 }; },
@@ -258,39 +254,45 @@ const FX: Record<string, FxFn> = {
   'Throwing|Throw and Step In': add(step(1)),
   'Throwing|Deep Throw and Step': add(step('either')),
   'Throwing|Leap and Throw': add(step('any', { first: true })),
+  'Throwing|Barbed Throw': hitMod({ k: 'moreVs', cond: has('bleed'), more: 0.5 }),
   'Throwing|Twin Throw': d => { d.hit = { ...d.hit!, power: 0.45, hits: 2 }; },
   // Fire
   'Fire|Strong Burn': set(stack('burn', { share: 1.0 })),                                       // F5
+  'Fire|Stoke the Flames': hitMod({ k: 'moreVs', cond: has('burn'), more: 0.5 }),
   'Fire|Detonate Burn': add({ k: 'burst', stack: 'burn' }),
   'Fire|Scorching Bolt': set(tok('fireVuln', 1)),
+  'Fire|Scorch All Foes': set(tok('fireVuln', 2)),
   // Frost
   'Frost|Strong Chill': set(stack('chilled', { share: 0.8 })),                                  // F5
   'Frost|Frost Strike and Shield': add(shieldFx(0.3, 'self')),
   'Frost|Chilling Ice Shield': add(st('frostguard', 3, { potency: P.dotShare })),               // F19: potency = Chilled share, flipped at cast
   'Frost|Chill Into Shield': set({ k: 'cashIn', what: 'chilled', per: 'instance', shield: 0.6, gainTo: 'self' }),
   // Lightning
+  'Lightning|Overcharge': d => { d.effects = []; d.cost = { ...d.cost, hpShare: 0.1 }; },
   'Lightning|Arcing Bolt': set(stack('shocked', { to: 'main' })),
   'Lightning|Spread Shock': add({ k: 'spread', stack: 'shocked' }),
   'Lightning|Strike the Shocked': hitMod({ k: 'moreVs', cond: has('shocked'), more: 0.5 }),
   'Lightning|Static Bolt': set(tok('lightningVuln', 1)),
   // Holy
   'Holy|Smite': flavor,
-  'Holy|Shield Strike': add(shieldFx(0.3, 'self')),                                             // E-0012: baseline gives no size
+  'Holy|Warding Strike': add(selfTok('ward', 1)),
   'Holy|Bless Ally': set(tok('blessed', 3)),                                                    // F44; D-0227: plain Blessed on a 2★
   'Holy|Bless All Allies': set(tok('blessed', 2)),
   'Holy|Cash In Blessings': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.7, gainTo: 'target' }),
   'Holy|Mending Prayer': set(regen(0.5)),
   'Holy|Ward All Allies': set(tok('ward', 3)),
+  'Holy|Ward Two Allies': set(tok('ward', 3)),
   // Dark
-  'Dark|Shadow Bolt': markedPayoff,                                                             // F11: Dark's Marked payoff
+  'Dark|Seeking Shadow': markedPayoff,                                                          // F11: Dark's Marked payoff
   'Dark|Consume Curses': hitMod({ k: 'morePerBad', more: 0.4, consume: true }),                 // F14
   // Defender
   'Defender|Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 3)]; },
-  'Defender|Shield and Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [shieldFx(0.4), st('guarded', 2)]; },
-  'Defender|Hardening Guard': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 3, { guardShield: 0.2 })]; },
+  'Defender|Shield and Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2), shieldFx(0.4, 'self')]; }, // the guard takes the hits, so the shield is the guard's
+  'Defender|Hardening Guard': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2), selfTok('block', 2)]; },
+  'Defender|Rallying Taunt': set(st('taunt', 2, { to: 'self' }), tok('block', 1)),             // you Taunt; every ally gains 1 Block
   'Defender|Shield Strike': add(shieldFx(0.3, 'self')),
   // Berserk
-  'Berserk|Battle Trance': set(tok('strength', 2, { plus: true }), tok('vulnerable', 1)),       // F7, F8
+  'Berserk|Battle Trance': set(tok('strength', 3, { plus: true }), tok('vulnerable', 2)),       // F7, F8; 3 Strength+ paid with 2 Vulnerable
   'Berserk|Reckless Strike': add(selfTok('vulnerable', 1)),
   'Berserk|Blood Rage and Haste': set(tok('strength', 2, { plus: true }), tok('haste', 2)),     // F8
   'Berserk|Bloodthirst': set(st('leech', 10)),                                                   // F17
@@ -304,15 +306,16 @@ const FX: Record<string, FxFn> = {
   'Executioner|Reaching Execution': hitMod({ k: 'execute', upTo: 1.5 }),
   'Executioner|Emboldening Kill': add({ k: 'onKill', then: [selfTok('strength', 1)] }),
   'Executioner|Hastening Kill': add({ k: 'onKill', then: [selfTok('haste', 2)] }),
-  'Executioner|Steep Finishing Blow': hitMod({ k: 'execute', upTo: 3.0 }),
+  "Executioner|Headsman's Blow": add({ k: 'onKill', then: [{ k: 'cooldowns', delta: -3 }] }),  // a kill resets your other cards
   'Executioner|Two-Foe Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
   'Executioner|Execute Outright': add({ k: 'executeBelow', share: 0.2 }),
   'Executioner|Strike the Wounded': hitMod({ k: 'moreVs', cond: { k: 'targetHpBelow', share: 0.5 }, more: 0.8 }),
-  'Executioner|Finish the Weakest Anywhere': hitMod({ k: 'execute', upTo: 1.5 }),
+  'Executioner|Finish the Frailest Anywhere': hitMod({ k: 'execute', upTo: 1.5 }),
   // Survivor
   'Survivor|Regenerate': set(regen(0.55)),
-  'Survivor|Steel Yourself': add(stress(-P.stressLittle, 'self')),
-  'Survivor|Desperate Heal': set(healFx(0.4, 'self', { desperate: 1.5 })),                      // up to 100%
+  'Survivor|Grit Your Teeth': add(stress(-P.stressLittle, 'self')),
+  'Survivor|Refuse to Die': set(tok('deathward', 1), tok('block', 2)),                          // survive a killing blow once
+  'Survivor|Desperate Heal': set(healFx(0.5, 'self', { desperate: 1.0 })),                      // 50%, up to 100% when nearly dead; no cooldown
   'Survivor|Shrug Off and Heal': set({ k: 'cashIn', what: 'bad', per: 'kind', heal: 1.0, gainTo: 'self', to: 'self' }), // F14
   'Survivor|Ward and Regenerate': set(tok('ward', 2), regen(0.25)),
   // Precision
@@ -324,7 +327,7 @@ const FX: Record<string, FxFn> = {
   // Warfare
   'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 2)]; d.noRider = true; }, // D-0215: steps either way + 2 Strength, no rider
   'Warfare|Order Fall Back': add({ k: 'allyStep', dir: -1 }),
-  'Warfare|Order Flank': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 1, { plus: true })]; },
+  'Warfare|Order Flank': set({ k: 'swapPair' }, tok('strength', 1, { plus: true })),            // the pair swap places, each gains Strength+
   'Warfare|Swap and Shield Allies': add({ k: 'swapPair' }),
   // Leadership
   'Leadership|Calm Ally': set(stress(-10)),
@@ -334,11 +337,13 @@ const FX: Record<string, FxFn> = {
   // Performance
   'Performance|Calming Song': set(stress(-6)),
   'Performance|Regen Song': set(regen(0.55)),
-  'Performance|Ally Acts Again': set({ k: 'extraTurn' }),
+  'Performance|Encore': set(tok('echo', 1), tok('haste', 2)),                                   // the ally's next action fires twice
   'Performance|Dodging Dance': set(tok('dodge', 3)),
+  'Performance|Quickening Tune': set(tok('haste', 3), tok('dodge', 1)),
+  'Performance|Dazzling Chorus': set(tok('dodge', 2)),
   // Animal Companion
   'Animal Companion|Pet Attack, Short Range': flavor,
-  'Animal Companion|Pet Attack, Mid Range': markedPayoff,                                       // F11: Animal Companion's Marked payoff
+  'Animal Companion|Pet Hunts the Marked': markedPayoff,                                       // F11: Animal Companion's Marked payoff
   'Animal Companion|Pet Pulling Attack': add(pull(1)),
   'Animal Companion|Pet Comforts Ally': set(stress(-12)),
   // Dirty Fighting
@@ -352,9 +357,8 @@ const FX: Record<string, FxFn> = {
   // Stealth
   'Stealth|Ambush Strike': hitMod({ k: 'whileStealth', power: 1.3 }),
   'Stealth|Ambush Shot': hitMod({ k: 'whileStealth', power: 1.0 }),
-  'Stealth|Hide and Fall Back': set(st('stealth'), step(-1)),
+  'Stealth|Vanishing Retreat': set(st('stealth'), { k: 'step', dir: -1, n: 2 }),
   'Stealth|Hide and Step': set(st('stealth'), step('either')),
-  'Stealth|Lasting Hide': set(st('stealth', undefined, { survive: 1 })),                        // F15
   'Stealth|Ambush and Stay Hidden': both(hitMod({ k: 'whileStealth', power: 1.2 }), set({ k: 'onKill', then: [], keepStealth: true })),
   'Stealth|Ambush Anywhere': hitMod({ k: 'whileStealth', power: 1.1, reachAny: true }),
   'Stealth|Bleeding Ambush': both(hitMod({ k: 'whileStealth', power: 1.0 }), set(stack('bleed'))), // the Bleed is sized by the hit it rides
@@ -363,7 +367,8 @@ const FX: Record<string, FxFn> = {
   'Doctor|Bandage Ally': set(regen(0.3), { k: 'cleanse', what: ['bleed'] }),
   'Doctor|Cure and Heal': add({ k: 'cleanse', what: 'all' }),
   'Doctor|Cure All Allies': set({ k: 'cleanse', what: 'all' }),
-  'Doctor|Triage Heal': d => { d.effects = d.effects.map(e => (e.k === 'heal' ? { ...e, triage: 1.0 } : e)); },
+  'Doctor|Triage Heal': d => { d.target = { side: 'ally', pick: 'lowestHp' }; d.effects = d.effects.map(e => (e.k === 'heal' ? { ...e, triage: 1.0 } : e)); }, // picks the ally with the lowest HP share
+  'Doctor|Stabilize': add(tok('deathward', 1)),
   // Alchemy
   'Alchemy|Poison Flask': set(stack('poison', { share: 0.8 })),                                 // F5
   'Alchemy|Fire Bomb': d => { d.hit = { ...d.hit!, type: 'Fire' }; },
@@ -376,8 +381,11 @@ const FX: Record<string, FxFn> = {
   'Concentration|Repeat Next Action': set(tok('echo', 2)),                                      // F21
   'Concentration|Quick Focus': set(tok('haste', 3), tok('empowered', 2)),
   'Concentration|Cleansing Focus': set({ k: 'cleanse', what: 'all' }, tok('empowered', 1)),
-  'Concentration|Evasive Calm': set(tok('dodge', 3)),
-  'Concentration|Perfect Focus': set(tok('keen', 2, { plus: true })),                           // Keen+: a sure crit (D-0226)
+  'Concentration|Calm Focus': set(tok('ward', 1), tok('empowered', 2)),                        // nothing breaks your focus
+  'Concentration|Clear Mind': set({ k: 'cooldowns', delta: -2 }, tok('empowered', 2)),
+  'Concentration|Focused Flow': set(tok('haste', 3), tok('echo', 1)),
+  'Concentration|Lingering Focus': set(tok('lingering', 3), tok('empowered', 1)),
+  'Concentration|Perfect Focus': set(tok('empowered', 1, { plus: true }), tok('lingering', 3)),
   // Carousing (F16: the hangover lands when the buff's last copy goes, or the state ends)
   'Carousing|Emboldening Drink': set(tok('strength', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Bracing Painkiller': set(tok('block', 3, { plus: true, then: [tok('weak', 1)] })),
@@ -385,6 +393,7 @@ const FX: Record<string, FxFn> = {
   'Carousing|All-Out Bender': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
   'Carousing|Drunken Sway': set(tok('dodge', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Round for Everyone': set(tok('strength', 3, { then: [tok('slow', 1)] })),
+  'Carousing|Share a Flask': set(stress(-12), st('steeled', 8)),                                // liquid courage
   // Beast Blood
   'Beast Blood|Pounce': add(step(1)),
   'Beast Blood|Beast Healing': set(regen(0.5)),
