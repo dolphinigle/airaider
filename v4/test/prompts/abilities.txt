@@ -17,9 +17,9 @@ Tendai, a mercenary: human woman, ex-bandit These are the moves they fight with,
 - Strike the Marked (Dirty Fighting)
 - Consume Curses (Dark)
 - Dark Heal (Dark)
-- Marked-Seeking Bolt (Dark)
+- Bolt the Marked (Dark)
 - Curse of Exposure (Dark)
-- Curse of Marking (Dark)
+- Marking and Exposing Curse (Dark)
 - Strike and Riposte (Retaliation)
 - Weakening Strike Back (Retaliation)
 - Shoot Back at Attacker (Retaliation)
@@ -28,7 +28,7 @@ Tendai, a mercenary: human woman, ex-bandit These are the moves they fight with,
 - Healing Mist (Alchemy)
 - Poison Flask (Alchemy)
 - Healing Potion (Alchemy)
-- Blinding Powder (Alchemy)
+- Blinding and Weakening Powder (Alchemy)
 - Fire Bomb (Alchemy)
 
 moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from their weapon, their school or their old trade, that still hints at what the move does. Every name is new and different from the others.
@@ -66,9 +66,9 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
               "Strike the Marked (Dirty Fighting)",
               "Consume Curses (Dark)",
               "Dark Heal (Dark)",
-              "Marked-Seeking Bolt (Dark)",
+              "Bolt the Marked (Dark)",
               "Curse of Exposure (Dark)",
-              "Curse of Marking (Dark)",
+              "Marking and Exposing Curse (Dark)",
               "Strike and Riposte (Retaliation)",
               "Weakening Strike Back (Retaliation)",
               "Shoot Back at Attacker (Retaliation)",
@@ -77,7 +77,7 @@ moves: for each move, a new name in Tendai's own voice, 1 to 3 words, built from
               "Healing Mist (Alchemy)",
               "Poison Flask (Alchemy)",
               "Healing Potion (Alchemy)",
-              "Blinding Powder (Alchemy)",
+              "Blinding and Weakening Powder (Alchemy)",
               "Fire Bomb (Alchemy)"
             ]
           },

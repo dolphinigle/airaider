@@ -260,8 +260,8 @@ const FX: Record<string, FxFn> = {
   'Fire|Strong Burn': set(stack('burn', { share: 1.0 })),                                       // F5
   'Fire|Strike the Burning': hitMod({ k: 'moreVs', cond: has('burn'), more: 0.5 }),
   'Fire|Detonate Burn': add({ k: 'burst', stack: 'burn' }),
-  'Fire|Scorching Bolt': set(tok('fireVuln', 1)),
-  'Fire|Scorch All Foes': set(tok('fireVuln', 2)),
+  'Fire|Fire-Vulnerability Bolt': set(tok('fireVuln', 1)),
+  'Fire|Make All Foes Fire-Vulnerable': set(tok('fireVuln', 2)),
   // Frost
   'Frost|Strong Chill': set(stack('chilled', { share: 0.8 })),                                  // F5
   'Frost|Frost Strike and Shield': add(shieldFx(0.3, 'self')),
@@ -272,24 +272,24 @@ const FX: Record<string, FxFn> = {
   'Lightning|Arcing Bolt': set(stack('shocked', { to: 'main' })),
   'Lightning|Spread Shock': add({ k: 'spread', stack: 'shocked' }),
   'Lightning|Strike the Shocked': hitMod({ k: 'moreVs', cond: has('shocked'), more: 0.5 }),
-  'Lightning|Static Bolt': set(tok('lightningVuln', 1)),
+  'Lightning|Lightning-Vulnerability Bolt': set(tok('lightningVuln', 1)),
   // Holy
   'Holy|Smite': flavor,
   'Holy|Warding Strike': add(selfTok('ward', 1)),
   'Holy|Bless Ally': set(tok('blessed', 3)),                                                    // F44; D-0227: plain Blessed on a 2★
   'Holy|Bless All Allies': set(tok('blessed', 2)),
-  'Holy|Cash In Blessings': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.7, gainTo: 'target' }),
+  'Holy|Heal All per Blessing': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.7, gainTo: 'target' }),
   'Holy|Regen Ally': set(regen(0.5)),
   'Holy|Ward All Allies': set(tok('ward', 3)),
   'Holy|Ward Two Allies': set(tok('ward', 3)),
   // Dark
-  'Dark|Marked-Seeking Bolt': markedPayoff,                                                          // F11: Dark's Marked payoff
+  'Dark|Bolt the Marked': markedPayoff,                                                          // F11: Dark's Marked payoff
   'Dark|Consume Curses': hitMod({ k: 'morePerBad', more: 0.4, consume: true }),                 // F14
   // Defender
   'Defender|Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 3)]; },
   'Defender|Shield and Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2), shieldFx(0.4, 'self')]; }, // the guard takes the hits, so the shield is the guard's
   'Defender|Guard Ally and Brace': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 2), selfTok('block', 2)]; },
-  'Defender|Rallying Taunt': set(st('taunt', 2, { to: 'self' }), tok('block', 1)),             // you Taunt; every ally gains 1 Block
+  'Defender|Taunt and Block All Allies': set(st('taunt', 2, { to: 'self' }), tok('block', 1)),             // you Taunt; every ally gains 1 Block
   'Defender|Shield Strike': add(shieldFx(0.3, 'self')),
   // Berserk
   'Berserk|Reckless Rage': set(tok('strength', 3, { plus: true }), tok('vulnerable', 2)),       // F7, F8; 3 Strength+ paid with 2 Vulnerable
@@ -326,7 +326,7 @@ const FX: Record<string, FxFn> = {
   'Precision|Certain Crit': set(tok('keen', 2, { plus: true })),                               // Keen+: a sure crit (D-0226)
   // Warfare
   'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 2)]; d.noRider = true; }, // D-0215: steps either way + 2 Strength, no rider
-  'Warfare|Order Fall Back': add({ k: 'allyStep', dir: -1 }),
+  'Warfare|Shield and Move Back Ally': add({ k: 'allyStep', dir: -1 }),
   'Warfare|Swap and Embolden Allies': set({ k: 'swapPair' }, tok('strength', 1, { plus: true })),            // the pair swap places, each gains Strength+
   'Warfare|Swap and Shield Allies': add({ k: 'swapPair' }),
   // Leadership
@@ -339,7 +339,7 @@ const FX: Record<string, FxFn> = {
   'Performance|Regen Song': set(regen(0.55)),
   'Performance|Ally Repeats Next Action': set(tok('echo', 1), tok('haste', 2)),                                   // the ally's next action fires twice
   'Performance|Dodging Dance': set(tok('dodge', 3)),
-  'Performance|Haste Two Allies': set(tok('haste', 3), tok('dodge', 1)),
+  'Performance|Haste and Dodge Two Allies': set(tok('haste', 3), tok('dodge', 1)),
   'Performance|Dodge All Allies': set(tok('dodge', 2)),
   // Animal Companion
   'Animal Companion|Pet Attack, Short Range': flavor,
@@ -389,21 +389,21 @@ const FX: Record<string, FxFn> = {
   // Carousing (F16: the hangover lands when the buff's last copy goes, or the state ends)
   'Carousing|Emboldening Drink': set(tok('strength', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Bracing Painkiller': set(tok('block', 3, { plus: true, then: [tok('weak', 1)] })),
-  'Carousing|Haste Stimulant': set(tok('haste', 3, { then: [tok('weak', 2)] }), tok('strength', 3, { plus: true })),
+  'Carousing|Haste and Embolden Stimulant': set(tok('haste', 3, { then: [tok('weak', 2)] }), tok('strength', 3, { plus: true })),
   'Carousing|Triple-Buff Drink': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
   'Carousing|Dodging Drink': set(tok('dodge', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Emboldening Drink for All': set(tok('strength', 3, { then: [tok('slow', 1)] })),
   'Carousing|Calm and Steady Ally': set(stress(-11), st('steeled', 3)),                                // liquid courage
   // Beast Blood
   'Beast Blood|Pounce': add(step(1)),
-  'Beast Blood|Beast Healing': set(regen(0.5)),
+  'Beast Blood|Regen Self': set(regen(0.5)),
   'Beast Blood|Strike the Marked Prey': hitMod({ k: 'moreVs', cond: has('marked'), more: 0.8 }),
   'Beast Blood|Pounce on the Marked Prey': d => { d.target = { side: 'foe', pick: 'marked' }; d.effects.push(step(1)); },
   // Ancient Blood (the bloodline's status: the hit type's own stack, D-0204 F22)
   'Ancient Blood|Close Breath': set({ k: 'elementStack' }),
   'Ancient Blood|Three-Foe Breath': set({ k: 'elementStack' }),
   'Ancient Blood|Back-Rank Breath': set({ k: 'elementStack' }),
-  'Ancient Blood|Emboldening Roar': set(tok('strength', 2)),
+  'Ancient Blood|Embolden Self': set(tok('strength', 2)),
   'Ancient Blood|Self-Wounding Breath': d => { d.effects = [{ k: 'elementStack' }]; d.cost = { ...d.cost, hpShare: 0.15 }; },
   'Ancient Blood|Any-Element Breath': d => { d.hit = { power: 0.5, type: 'anyElement' }; d.effects = [{ k: 'elementStack' }]; },
 };

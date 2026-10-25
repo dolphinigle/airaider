@@ -219,7 +219,7 @@ export type Effect =
   | { k: 'end'; what: StatusKey[]; to?: EffectTo }  // ends these statuses, good or bad ("Heal Self, End Rage" ends your Strength; Grapple Slam ends Grappled)
   | { k: 'burst'; stack: StackKind; to?: EffectTo } // sum of potency × count of every instance of that stack, dealt (or healed) now; all end (Burst Bleed, Instant Regen)
   | { k: 'cashIn'; what: StatusKey | 'bad'; per: 'copy' | 'instance' | 'kind'; heal?: number; shield?: number; gainTo: 'target' | 'self'; to?: EffectTo }
-      // removes the status from each `to` unit; per removed copy/instance/kind: heal / shield (× flip) to the target or to you, summed (Chill Into Shield, Cash In Blessings, Cure and Heal Self)
+      // removes the status from each `to` unit; per removed copy/instance/kind: heal / shield (× flip) to the target or to you, summed (Chill Into Shield, Heal All per Blessing, Cure and Heal Self)
   | { k: 'spread'; stack: StackKind }            // the main target's instances of the stack, as they stood before this hit, are copied onto its neighbours (Spread Shock)
   // --- conditionals and triggers
   | { k: 'if'; cond: Condition; then: Effect[]; else?: Effect[] } // e.g. Grapple Slam: if target has grappled → stun + end grappled
