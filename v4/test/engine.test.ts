@@ -40,7 +40,7 @@ describe('engine skeleton', () => {
   });
   it('state round-trips through JSON', () => {
     let s = newGame({ seed: 3 });
-    for (let i = 0; i < 5; i++) s = step(s, choices(s).find(c => c.cmd.t === 'pass')!.cmd).state;
+    for (let i = 0; i < 5; i++) { const cs = choices(s); s = step(s, (cs.find(c => c.cmd.t === 'pass') ?? cs[0]!).cmd).state; } // any legal path round-trips
     expect(JSON.parse(JSON.stringify(s))).toEqual(s);
     expect(clone(s)).toEqual(s);
   });

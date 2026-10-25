@@ -215,6 +215,7 @@ const FX: Record<string, FxFn> = {
   'Two-handed|Three-Foe Cleave': add(selfTok('slow', 1), selfTok('vulnerable', 1)),          // F7 Staggered → Slow + Vulnerable
   'Two-handed|Reckless Strike': add(selfTok('vulnerable', 1)),                                 // F7
   'Two-handed|Swing Through on Kill': add({ k: 'onKill', then: [], carry: true }),
+  'Two-handed|Crushing Blow': hitMod({ k: 'moreVs', cond: has('physicalVuln'), more: 0.5 }),
   // Polearm
   'Polearm|Advancing Lunge': add(step(1)),
   'Polearm|Retreating Jab': add(step(-1)),
@@ -222,8 +223,8 @@ const FX: Record<string, FxFn> = {
   'Polearm|Pushing Strike': add(push(1)),
   'Polearm|Advancing Back-Rank Thrust': add(step(1)),
   'Polearm|Advancing Hook Lunge': add(step(1), pull(1)),
+  'Polearm|Piercing Thrust': d => { d.target = { ...d.target, ranks: [1, 2] }; },              // the thrust starts at foe 1–2 and runs down the line
   // Weapon and Shield
-  'Weapon and Shield|Taunt and Shield': set(st('taunt', 1), shieldFx(0.5)),
   'Weapon and Shield|Knockback Shield Bash': add(push(1)),
   // Dual Wield
   'Dual Wield|Twin Strike': d => { d.hit = { ...d.hit!, power: 0.5, hits: 2 }; },
@@ -233,6 +234,7 @@ const FX: Record<string, FxFn> = {
   'Dual Wield|Strike the Bleeding': hitMod({ k: 'moreVs', cond: has('bleed'), more: 0.5 }),
   'Dual Wield|Spinning Slash and Step': add(step('either')),
   'Dual Wield|Burst Bleed': add({ k: 'burst', stack: 'bleed' }),
+  'Dual Wield|Blade Flurry': d => { d.hit = { ...d.hit!, power: 0.35, hits: 3 }; },
   // Single Weapon
   'Single Weapon|Rank-Adapting Strike': d => {
     d.byRank = { 1: { effects: [shieldFx(0.4, 'self')] }, 2: { hit: { ...d.hit!, power: 1.0 } }, 3: { effects: [step(1)] } };
@@ -240,39 +242,45 @@ const FX: Record<string, FxFn> = {
   'Single Weapon|Advancing Lunge': add(step(1)),
   'Single Weapon|Strike and Shield': add(shieldFx(0.5, 'self')),
   'Single Weapon|Strike and Fall Back': add(step(-1)),
+  'Single Weapon|Precise Thrust': hitMod({ k: 'crit', add: 0.3 }),
   // Unarmed
   'Unarmed|Knockback Kick': add(push(1)),
   'Unarmed|Far Knockback Throw': add(push(2)),
   'Unarmed|Strike the Grappled': hitMod({ k: 'moreVs', cond: has('grappled'), more: 0.8 }),
-  'Unarmed|Grapple Slam': set({ k: 'if', cond: has('grappled'), then: [tok('stun', 1), { k: 'end', what: ['grappled'] }] }),
+  'Unarmed|Grapple Slam': set({ k: 'if', cond: has('grappled'), then: [tok('stun', 1)] }),
+  'Unarmed|Flurry of Blows': d => { d.hit = { ...d.hit!, power: 0.4, hits: 3 }; },
   // Shooting
   'Shooting|Close Shot': flavor,
+  'Shooting|Weak-Point Shot': hitMod({ k: 'crit', add: 0.3 }),
   'Shooting|Ricochet Shot': d => { d.target = { side: 'foe', ranks: [3, 4], area: 'bounce' }; d.hit = { ...d.hit!, splash: r3(0.3 / 0.5) }; },
   // Throwing
   'Throwing|Throw and Fall Back': add(step(-1)),
   'Throwing|Throw and Step In': add(step(1)),
   'Throwing|Deep Throw and Step': add(step('either')),
   'Throwing|Leap and Throw': add(step('any', { first: true })),
+  'Throwing|Twin Throw': d => { d.hit = { ...d.hit!, power: 0.45, hits: 2 }; },
   // Fire
   'Fire|Strong Burn': set(stack('burn', { share: 1.0 })),                                       // F5
-  'Fire|Cauterize Wounds': set({ k: 'hurt', type: 'Fire', power: 0.2 }, { k: 'cleanse', what: ['bleed', 'poison', 'burn'] }),
   'Fire|Detonate Burn': add({ k: 'burst', stack: 'burn' }),
+  'Fire|Scorching Bolt': set(tok('fireVuln', 1)),
   // Frost
   'Frost|Strong Chill': set(stack('chilled', { share: 0.8 })),                                  // F5
   'Frost|Frost Strike and Shield': add(shieldFx(0.3, 'self')),
   'Frost|Chilling Ice Shield': add(st('frostguard', 3, { potency: P.dotShare })),               // F19: potency = Chilled share, flipped at cast
-  'Frost|Chill Into Shield': set({ k: 'cashIn', what: 'chilled', per: 'instance', shield: 0.2, gainTo: 'self' }),
+  'Frost|Chill Into Shield': set({ k: 'cashIn', what: 'chilled', per: 'instance', shield: 0.6, gainTo: 'self' }),
   // Lightning
   'Lightning|Arcing Bolt': set(stack('shocked', { to: 'main' })),
   'Lightning|Spread Shock': add({ k: 'spread', stack: 'shocked' }),
+  'Lightning|Strike the Shocked': hitMod({ k: 'moreVs', cond: has('shocked'), more: 0.5 }),
+  'Lightning|Static Bolt': set(tok('lightningVuln', 1)),
   // Holy
   'Holy|Smite': flavor,
   'Holy|Shield Strike': add(shieldFx(0.3, 'self')),                                             // E-0012: baseline gives no size
-  'Holy|Bless Ally': set(tok('blessed', 3, { plus: true })),                                    // F44
-  'Holy|Cleanse Ally': set({ k: 'cleanse', what: 'all' }),
-  'Holy|Cleanse All Allies': set({ k: 'cleanse', what: 'one' }),                                // F14
-  'Holy|Bless All Allies': set(tok('blessed', 3)),
-  'Holy|Cash In Blessings': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.25, gainTo: 'target' }),
+  'Holy|Bless Ally': set(tok('blessed', 3)),                                                    // F44; D-0227: plain Blessed on a 2★
+  'Holy|Bless All Allies': set(tok('blessed', 2)),
+  'Holy|Cash In Blessings': set({ k: 'cashIn', what: 'blessed', per: 'copy', heal: 0.7, gainTo: 'target' }),
+  'Holy|Mending Prayer': set(regen(0.5)),
+  'Holy|Ward All Allies': set(tok('ward', 3)),
   // Dark
   'Dark|Shadow Bolt': markedPayoff,                                                             // F11: Dark's Marked payoff
   'Dark|Consume Curses': hitMod({ k: 'morePerBad', more: 0.4, consume: true }),                 // F14
@@ -280,6 +288,7 @@ const FX: Record<string, FxFn> = {
   'Defender|Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 3)]; },
   'Defender|Shield and Guard Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [shieldFx(0.4), st('guarded', 2)]; },
   'Defender|Hardening Guard': d => { d.target = { side: 'ally', other: true }; d.effects = [st('guarded', 3, { guardShield: 0.2 })]; },
+  'Defender|Shield Strike': add(shieldFx(0.3, 'self')),
   // Berserk
   'Berserk|Battle Trance': set(tok('strength', 2, { plus: true }), tok('vulnerable', 1)),       // F7, F8
   'Berserk|Reckless Strike': add(selfTok('vulnerable', 1)),
@@ -289,6 +298,7 @@ const FX: Record<string, FxFn> = {
   'Berserk|Feeding Strike': add({ k: 'onKill', then: [healFx(0.4, 'self')] }),
   'Berserk|Wounded Fury': set(tok('strength', 2, { plus: true, copiesPerThirdHpLost: true })),  // F8, F9
   'Berserk|Bloody Three-Foe Whirl': d => { d.cost = { ...d.cost, hpShare: 0.2 }; d.effects = []; },
+  'Berserk|Desperate Strike': hitMod({ k: 'desperate', upTo: 1.5 }),
   // Executioner
   'Executioner|Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
   'Executioner|Reaching Execution': hitMod({ k: 'execute', upTo: 1.5 }),
@@ -297,32 +307,35 @@ const FX: Record<string, FxFn> = {
   'Executioner|Steep Finishing Blow': hitMod({ k: 'execute', upTo: 3.0 }),
   'Executioner|Two-Foe Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
   'Executioner|Execute Outright': add({ k: 'executeBelow', share: 0.2 }),
+  'Executioner|Strike the Wounded': hitMod({ k: 'moreVs', cond: { k: 'targetHpBelow', share: 0.5 }, more: 0.8 }),
+  'Executioner|Finish the Weakest Anywhere': hitMod({ k: 'execute', upTo: 1.5 }),
   // Survivor
   'Survivor|Regenerate': set(regen(0.55)),
-  'Survivor|Cleanse Self': set({ k: 'cleanse', what: 'all' }),
   'Survivor|Steel Yourself': add(stress(-P.stressLittle, 'self')),
   'Survivor|Desperate Heal': set(healFx(0.4, 'self', { desperate: 1.5 })),                      // up to 100%
-  'Survivor|Shrug Off and Heal': set({ k: 'cashIn', what: 'bad', per: 'kind', heal: 0.3, gainTo: 'self', to: 'self' }), // F14
+  'Survivor|Shrug Off and Heal': set({ k: 'cashIn', what: 'bad', per: 'kind', heal: 1.0, gainTo: 'self', to: 'self' }), // F14
+  'Survivor|Ward and Regenerate': set(tok('ward', 2), regen(0.25)),
   // Precision
-  'Precision|Sharpen': set(tok('keen', 3)),
-  'Precision|Clear Sight': set({ k: 'cleanse', what: ['cursed'] }, tok('blessed', 3)),
-  'Precision|Certain Crit': set(tok('keen', 3, { plus: true })),
+  'Precision|Clear Sight': set({ k: 'cleanse', what: ['cursed'] }, tok('blessed', 2)),
+  'Precision|Precise Strike': hitMod({ k: 'crit', add: 0.4 }),
+  'Precision|Strong Bless Ally': set(tok('blessed', 2, { plus: true })),
+  'Precision|Sharpen Two Allies': set(tok('keen', 1, { plus: true })),                         // Keen+ = the attack crits
+  'Precision|Certain Crit': set(tok('keen', 2, { plus: true })),                               // Keen+: a sure crit (D-0226)
   // Warfare
   'Warfare|Move Ally': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 2)]; d.noRider = true; }, // D-0215: steps either way + 2 Strength, no rider
-  'Warfare|Swap Allies': set({ k: 'swapPair' }, tok('haste', 3)),
-  'Warfare|Order Armor Break': set({ k: 'if', cond: has('marked'), then: [tok('physicalVuln', 3, { plus: true })], else: [tok('physicalVuln', 3)] }), // F6, F11
   'Warfare|Order Fall Back': add({ k: 'allyStep', dir: -1 }),
-  'Warfare|Order Flank': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 1), tok('haste', 3)]; },
+  'Warfare|Order Flank': d => { d.target = { side: 'ally', other: true }; d.effects = [{ k: 'allyStep', dir: 'either' }, tok('strength', 1, { plus: true })]; },
+  'Warfare|Swap and Shield Allies': add({ k: 'swapPair' }),
   // Leadership
-  'Leadership|Embolden All Allies': set(tok('strength', 1)),
   'Leadership|Calm Ally': set(stress(-10)),
   'Leadership|Order Ally to Act Again': set({ k: 'extraTurn' }),
   'Leadership|Embolden and Calm All Allies': set(tok('strength', 1), stress(-3, 'otherAllies')),
+  'Leadership|Steady All Allies': set(st('steeled', 5)),                                        // F18 Steeled: gains no stress
   // Performance
   'Performance|Calming Song': set(stress(-6)),
-  'Performance|Encore': set({ k: 'cooldowns', delta: -2, to: 'target' }),
   'Performance|Regen Song': set(regen(0.55)),
   'Performance|Ally Acts Again': set({ k: 'extraTurn' }),
+  'Performance|Dodging Dance': set(tok('dodge', 3)),
   // Animal Companion
   'Animal Companion|Pet Attack, Short Range': flavor,
   'Animal Companion|Pet Attack, Mid Range': markedPayoff,                                       // F11: Animal Companion's Marked payoff
@@ -331,9 +344,10 @@ const FX: Record<string, FxFn> = {
   // Dirty Fighting
   'Dirty Fighting|Yank Forward': add(pull(1)),
   'Dirty Fighting|Strike the Debuffed': hitMod({ k: 'morePerBad', more: 0.4 }),                 // F14
+  'Dirty Fighting|Strike the Marked': markedPayoff,                                             // Dirty Fighting's Marked payoff
   // Retaliation
   'Retaliation|Payback Strike': hitMod({ k: 'payback', upTo: 1.5 }),
-  'Retaliation|Grow Angry When Hit': set(st('vengeful', 1)),                                    // F20
+  'Retaliation|Payback Sweep': hitMod({ k: 'payback', upTo: 1.5 }),
   'Retaliation|Unleash Ripostes': hitMod({ k: 'perSelf', status: 'riposte', more: 0.5, end: true }), // F13
   // Stealth
   'Stealth|Ambush Strike': hitMod({ k: 'whileStealth', power: 1.3 }),
@@ -343,12 +357,13 @@ const FX: Record<string, FxFn> = {
   'Stealth|Lasting Hide': set(st('stealth', undefined, { survive: 1 })),                        // F15
   'Stealth|Ambush and Stay Hidden': both(hitMod({ k: 'whileStealth', power: 1.2 }), set({ k: 'onKill', then: [], keepStealth: true })),
   'Stealth|Ambush Anywhere': hitMod({ k: 'whileStealth', power: 1.1, reachAny: true }),
+  'Stealth|Bleeding Ambush': both(hitMod({ k: 'whileStealth', power: 1.0 }), set(stack('bleed'))), // the Bleed is sized by the hit it rides
+  'Stealth|Strike and Vanish': set(st('stealth', 1, { to: 'self' })),                          // gained this turn: lasts through your next turn
   // Doctor
   'Doctor|Bandage Ally': set(regen(0.3), { k: 'cleanse', what: ['bleed'] }),
-  'Doctor|Cure Damage Statuses': set({ k: 'cleanse', what: ['poison', 'bleed', 'burn'] }),
-  'Doctor|Cure Debuffs': set({ k: 'cleanse', what: ['stun', 'slow', 'cursed', 'weak'] }),
+  'Doctor|Cure and Heal': add({ k: 'cleanse', what: 'all' }),
+  'Doctor|Cure All Allies': set({ k: 'cleanse', what: 'all' }),
   'Doctor|Triage Heal': d => { d.effects = d.effects.map(e => (e.k === 'heal' ? { ...e, triage: 1.0 } : e)); },
-  'Doctor|Instant Regen': set({ k: 'burst', stack: 'regen' }),
   // Alchemy
   'Alchemy|Poison Flask': set(stack('poison', { share: 0.8 })),                                 // F5
   'Alchemy|Fire Bomb': d => { d.hit = { ...d.hit!, type: 'Fire' }; },
@@ -357,16 +372,19 @@ const FX: Record<string, FxFn> = {
   'Alchemy|Burst Poison': add({ k: 'burst', stack: 'poison' }),
   // Concentration
   'Concentration|Empower Next Action': set(tok('empowered', 3)),                                // F10
-  'Concentration|Cut Cooldowns': set({ k: 'cooldowns', delta: -2, to: 'self' }),
   'Concentration|Slow Heavy Empower': set(tok('empowered', 2, { plus: true }), tok('slow', 1)), // F10
-  'Concentration|Lengthen Next Statuses': set(tok('lingering', 3)),                             // F21
   'Concentration|Repeat Next Action': set(tok('echo', 2)),                                      // F21
+  'Concentration|Quick Focus': set(tok('haste', 3), tok('empowered', 2)),
+  'Concentration|Cleansing Focus': set({ k: 'cleanse', what: 'all' }, tok('empowered', 1)),
+  'Concentration|Evasive Calm': set(tok('dodge', 3)),
+  'Concentration|Perfect Focus': set(tok('keen', 2, { plus: true })),                           // Keen+: a sure crit (D-0226)
   // Carousing (F16: the hangover lands when the buff's last copy goes, or the state ends)
-  'Carousing|Stress-Proof Drink': set(st('steeled', 3, { then: [tok('weak', 1)] })),            // F18
   'Carousing|Emboldening Drink': set(tok('strength', 3, { plus: true, then: [tok('slow', 1)] })),
   'Carousing|Bracing Painkiller': set(tok('block', 3, { plus: true, then: [tok('weak', 1)] })),
   'Carousing|Haste Stimulant': set(tok('haste', 3, { then: [tok('weak', 2)] }), tok('strength', 3, { plus: true })),
   'Carousing|All-Out Bender': set(tok('strength', 3), tok('haste', 3), tok('block', 3, { then: [tok('stun', 1)] })),
+  'Carousing|Drunken Sway': set(tok('dodge', 3, { plus: true, then: [tok('slow', 1)] })),
+  'Carousing|Round for Everyone': set(tok('strength', 3, { then: [tok('slow', 1)] })),
   // Beast Blood
   'Beast Blood|Pounce': add(step(1)),
   'Beast Blood|Beast Healing': set(regen(0.5)),
@@ -376,13 +394,12 @@ const FX: Record<string, FxFn> = {
   'Ancient Blood|Short Breath': set({ k: 'elementStack' }),
   'Ancient Blood|Wide Breath': set({ k: 'elementStack' }),
   'Ancient Blood|Long Breath': set({ k: 'elementStack' }),
-  'Ancient Blood|Shed Skin': set({ k: 'cleanse', what: 'all' }, tok('vulnerable', 1)),          // F7
   'Ancient Blood|Emboldening Roar': set(tok('strength', 2)),
   'Ancient Blood|Blood-Fed Breath': d => { d.effects = [{ k: 'elementStack' }]; d.cost = { ...d.cost, hpShare: 0.15 }; },
   'Ancient Blood|Any-Element Breath': d => { d.hit = { power: 0.5, type: 'anyElement' }; d.effects = [{ k: 'elementStack' }]; },
 };
 /** FX entries that model the power column themselves. */
-const OWN_POWER = new Set(['Fire|Cauterize Wounds', 'Survivor|Desperate Heal', 'Survivor|Shrug Off and Heal', 'Ancient Blood|Any-Element Breath']);
+const OWN_POWER = new Set(['Survivor|Desperate Heal', 'Survivor|Shrug Off and Heal', 'Ancient Blood|Any-Element Breath']);
 
 // ============================================================ build
 

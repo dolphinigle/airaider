@@ -53,10 +53,10 @@ function unitErrors(u: Unit): string[] {
 }
 
 describe('abilities', () => {
-  it('ports all 267 abilities of the 31 battle skills into the schema', () => {
+  it('ports every base ability of the 31 battle skills into the schema, at least 10 a skill (D-0224)', () => {
     expect(Object.keys(SKILLS)).toHaveLength(31);
-    expect(Object.keys(ABILITIES)).toHaveLength(267);
-    expect(Object.values(SKILL_ABILITIES).flat()).toHaveLength(267);
+    expect(Object.keys(ABILITIES)).toHaveLength(Object.values(SKILL_ABILITIES).flat().length);
+    for (const ids of Object.values(SKILL_ABILITIES)) expect(ids.length).toBeGreaterThanOrEqual(10);
     const errs = Object.values(ABILITIES).flatMap(abilityErrors);
     expect(errs).toEqual([]);
   });
@@ -65,7 +65,7 @@ describe('abilities', () => {
   });
   it('translates statuses through migration.md', () => {
     const a = (id: string) => ABILITIES[id]!;
-    expect(a('Two-handed|Armor-Breaking Strike').effects).toContainEqual({ k: 'token', token: 'physicalVuln', copies: 2 }); // F6
+    expect(a('Two-handed|Armor-Breaking Strike').effects).toContainEqual(expect.objectContaining({ k: 'token', token: 'physicalVuln' })); // F6 (copies follow the budget)
     expect(a('Berserk|Blood Rage').effects).toContainEqual({ k: 'token', token: 'strength', copies: 3, plus: true });     // F8
     expect(a('Single Weapon|Riposte Stance').effects).toContainEqual({ k: 'state', state: 'riposte', turns: 2, potency: P.riposte2 }); // F12
     expect(a('Dual Wield|Deep Bleeding Cut').effects).toEqual([{ k: 'stack', stack: 'bleed', share: 0.8 }]);                // F5
@@ -89,7 +89,7 @@ describe('ability mods', () => {
     const r = seedRng(3);
     for (let i = 0; i < 300; i++) {
       const n = rollModCount(r, 1 + (i % 9) / 2); expect(n).toBeGreaterThanOrEqual(0); expect(n).toBeLessThanOrEqual(4);
-      const a = Object.values(ABILITIES)[i % 267]!, mods = rollMods(r, a, 3);
+      const a = Object.values(ABILITIES)[i % Object.keys(ABILITIES).length]!, mods = rollMods(r, a, 3);
       const fams = mods.map(x => ABILITY_MODS[x]!).filter(x => x.limit).map(x => x.family);
       expect(new Set(fams).size).toBe(fams.length);
       expect(abilityErrors(applyMods(a, mods))).toEqual([]);
