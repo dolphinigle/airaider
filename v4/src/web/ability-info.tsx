@@ -87,18 +87,37 @@ export function EstTag({ u, ab, state, className = '' }: { u: Unit; ab: Ability;
   return <span className={`est-tag ${className}`} title={`${e.dmg ? 'Damage' : e.heal ? 'Heal' : 'Shield'}: lowest–highest roll · the average (no target modifiers)`}>{bits.join(' · ')}</span>;
 }
 
-/** where an ability works and what it reaches, Darkest Dungeon style: the user's ranks (gold) and the target ranks (red foe / green ally) */
-export function Reach({ ab }: { ab: Ability }) {
-  const t = ab.rider?.target ?? ab.target, from = ab.from;
-  const to = t.ranks ?? [1, 2, 3, 4];
-  const area = t.area && t.area !== 'one';
-  const own = [4, 3, 2, 1].map(r => <i key={r} className={`${from.includes(r as 1) ? 'on' : ''} ${t.side === 'ally' && to.includes(r as 1) ? 'ally' : ''}`} />);
+const rankList = (rs: readonly number[]): string => { const s = [...rs].sort((a, b) => a - b); return s.length > 1 && s[s.length - 1]! - s[0]! === s.length - 1 ? `${s[0]}–${s[s.length - 1]}` : s.join(', '); };
+
+/** one row of rank circles, Darkest Dungeon style: the user's line (4 3 2 1, gold where it works from), then the targets:
+ *  foe ranks 1 2 3 4 in red, ally ranks 4 3 2 1 in green, joined by a line when it hits them all; the circles replace the ranks in words */
+function ReachRow({ from, t, label }: { from: readonly number[]; t: Ability['target']; label?: string }) {
+  const to: readonly number[] = t.ranks ?? [1, 2, 3, 4];
+  const all = t.area === 'all';
+  const side = t.side === 'ally' ? 'ally' : 'foe';
+  const order = side === 'foe' ? [1, 2, 3, 4] : [4, 3, 2, 1];
+  const words = `Used from rank${from.length > 1 ? 's' : ''} ${rankList(from)}${t.side === 'self' ? ', on itself' : ` · ${all ? 'hits every' : 'reaches one'} ${side} in rank${to.length > 1 ? 's' : ''} ${rankList(to)}`}`;
   return (
-    <div className="reach" title="Left: the ranks this merc can use it from (rank 1 nearest the foe). Right: the foe ranks it can hit.">
-      <span className="rch-side">{own}</span>
-      <span className="rch-gap">{t.side === 'self' ? 'self' : t.side === 'ally' ? 'ally' : '▸'}</span>
-      <span className={`rch-side foe ${area && t.side === 'foe' ? 'area' : ''}`}>{[1, 2, 3, 4].map(r => <i key={r} className={t.side === 'foe' && to.includes(r as 1) ? 'on' : ''} />)}</span>
-      <span className="rch-words">{t.side === 'self' ? 'on itself' : `${area ? (t.area === 'all' ? 'every' : `${t.area}:`) : 'one'} ${t.side === 'ally' ? 'ally' : 'foe'} in rank${to.length > 1 ? 's' : ''} ${to.join(', ')}`}</span>
+    <div className="rch-row" title={`${words}\n(rank 1 is the front: the two front ranks meet in the middle)`} aria-label={words}>
+      {label && <span className="rch-label">{label}</span>}
+      <span className="rch-side own">{[4, 3, 2, 1].map(r => <i key={r} className={from.includes(r) ? 'on' : ''} />)}</span>
+      {t.side === 'self'
+        ? <span className="rch-self">self</span>
+        : <span className={`rch-side ${side}`}>{order.map((r, i) => {
+            const on = to.includes(r), next = order[i + 1];
+            return <i key={r} className={`${on ? 'on' : ''} ${all && on && next != null && to.includes(next) ? 'link' : ''}`} />;
+          })}</span>}
+    </div>
+  );
+}
+
+/** where an ability works and what it reaches, as rank circles; a support card shows its support row and the attack it brings */
+export function Reach({ ab, sm = false, className = '' }: { ab: Ability; sm?: boolean; className?: string }) {
+  return (
+    <div className={`reach ${sm ? 'sm' : ''} ${className}`}>
+      {ab.rider
+        ? <><ReachRow from={ab.from} t={ab.rider.target} label="support" /><ReachRow from={ab.rider.atkFrom ?? ab.from} t={ab.target} label="attack" /></>
+        : <ReachRow from={ab.from} t={ab.target} />}
     </div>
   );
 }
@@ -123,7 +142,8 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
           </div>
           <button className="x" onClick={onClose} aria-label="Close">✕</button>
         </div>
-        <div className="abi-sum">{d.summary}</div>
+        <Reach ab={ab} className="abi-reach" />
+        <div className="abi-sum">{d.gist}</div>
         {(e.dmg || e.heal || e.shield) && (
           <div className="abi-est">
             {e.dmg && <div className="abi-e dmg"><b>{estFull(e.dmg)}</b><small>damage{d.hits > 1 ? ` (all ${d.hits} hits)` : ''}{e.vsDmg ? ', plain' : ''}</small></div>}
@@ -133,10 +153,8 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
             <div className="abi-e-note">lowest–highest roll · the average roll</div>
           </div>
         )}
-        <Reach ab={ab} />
         <dl className="abi-rows">
           {d.mods.length > 0 && <><dt>Mods</dt><dd className="mod-list">{d.mods.map(m => <div key={m.name} className="mod-row"><b>✦ {m.name}:</b> <span>{m.text}</span></div>)}</dd></>}
-          <dt>Ranks</dt><dd>{d.fromText} → {d.targets}</dd>
           {d.power && <><dt>Power</dt><dd>{d.power}{d.type ? ` · ${d.type}` : ''}</dd></>}
           {d.coins && <><dt>Coins</dt><dd><div>{d.coins.text}</div><div className="abi-dim">{pct(d.coins.headsPct)} heads each{d.coins.critPct != null ? ` · ${pct(d.coins.critPct)} crit` : ''}</div></dd></>}
           {d.hitMods.length > 0 && <><dt>Hit</dt><dd>{d.hitMods.map((m, i) => <div key={i}>{m}</div>)}</dd></>}
@@ -145,7 +163,7 @@ function AbilityPanel({ req, onClose }: { req: InfoReq; onClose: () => void }) {
               {l.status && <span className="emo">{statusEmoji(l.status)} </span>}{l.text}
             </div>
           ))}</dd></>}
-          {d.rider && <><dt>Attack</dt><dd>{d.rider.text}</dd></>}
+          {d.rider && <><dt>Attack</dt><dd>{d.rider.gist}</dd></>}
           <dt>Cost</dt><dd>{[d.cooldown ? `cooldown ${d.cooldown} round${d.cooldown > 1 ? 's' : ''}` : 'no cooldown', d.uses ?? '', ...d.costs].filter(Boolean).join(' · ')}</dd>
           {d.notes.length > 0 && <><dt>Notes</dt><dd>{d.notes.map((n, i) => <div key={i}>{n}</div>)}</dd></>}
         </dl>

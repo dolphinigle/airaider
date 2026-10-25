@@ -101,11 +101,18 @@ const ABBR: [RegExp, string][] = [
   [/\bChaosVuln\b/g, 'Chaos Vuln.'], [/\bVuln\b/g, 'Vulnerable'], [/\bFester\b/g, 'Festering'], [/\bEmpower\b/g, 'Empowered'], [/\bLinger\b/g, 'Lingering'],
   [/\bChill\b/g, 'Chilled'], [/\bShock\b/g, 'Shocked'], [/\bfwd\b/g, 'forward'], [/\bAnyElem\b/g, 'any element'], [/\bBlood\b(?= )/g, 'bloodline'],
 ];
-/** the CLI's compact ability line in words: "r1-3→foe r1-2 · 60% Phys · Bleed 30%×3 · cd 2" → "from rank 1–3 → foe rank 1–2 · 60% power per head, Physical · …" */
+/** what a card's target is beyond its ranks, in words: the rank circles (Reach) show the ranks, the sides and "all"; '' when they say it all */
+export function targetNote(t: Ability['target']): string {
+  if (t.side === 'self') return '';
+  const who = t.side === 'ally' ? 'ally' : 'foe', whos = t.side === 'ally' ? 'allies' : 'foes';
+  const area = ({ pair: `two neighbouring ${whos}`, arc: `one ${who} and its neighbours`, chain: 'chains down the line', bounce: 'bounces to the next' } as Record<string, string>)[t.area ?? ''] ?? '';
+  const pick = ({ lowestHp: `the weakest ${who}`, marked: 'a Marked foe, any rank', lastAttacker: 'the last foe that hit you, any rank' } as Record<string, string>)[t.pick ?? ''] ?? '';
+  return [area, pick, t.adjacent ? 'an ally next to you' : '', t.other ? 'not yourself' : '', t.withBehind ? 'you and the ally behind you' : ''].filter(Boolean).join(', ');
+}
+
+/** the CLI's compact ability line in words, without its ranks (the rank circles show them): "r1-3→foe r1-2 · 60% Phys · Bleed 30%×3 · cd 2" → "60% power per head, Physical · …" */
 export function plainDescribe(ab: Ability): string {
-  let s = describe(ab);
-  s = s.replace(/\br([\d,-]+)→/g, (_, r: string) => `from rank ${r.replace('-', '–')} → `);
-  s = s.replace(/\b(foe|ally) r([\d,-]+)/g, (_, w: string, r: string) => `${w} rank${/[-,]/.test(r) ? 's' : ''} ${r.replace('-', '–')}`);
+  let s = describe(ab, (_, t) => targetNote(t));
   s = s.replace(/(\d+)% (Phys|Fire|Frost|Light|Chaos|Blood|AnyElem)\b/g, '$1% power per head, $2');
   s = s.replace(/ (\d+)t\b/g, (_, n: string) => ` ${n} turn${n === '1' ? '' : 's'}`);
   s = s.replace(/\bcd (\d+)/g, 'cooldown $1');

@@ -226,4 +226,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0217](D-0217-foe-hits-follow-the-merc-hp-at-the-level-s-expected-con.md) | "Foe hits follow the merc HP at the level's expected CON" | accepted | claude | 2026-10-25 |
 | [D-0218](D-0218-every-skill-and-ability-shows-the-attribute-it-flips.md) | Every skill and ability shows the attribute it flips | accepted | designer | 2026-10-25 |
 | [D-0219](D-0219-ability-mods-are-shown-with-what-they-do-wherever-the-abilit.md) | Ability mods are shown with what they do, wherever the ability shows | accepted | designer | 2026-10-25 |
+| [D-0220](D-0220-rank-circles-at-the-top-of-every-ability-view-descriptions-d.md) | Rank circles at the top of every ability view; descriptions drop the ranks | accepted | designer | 2026-10-25 |
 <!-- index:end -->

@@ -156,12 +156,14 @@ const hitModText = (m: HitMod): string => {
 /** D-0219: each mod on the ability with what it does, one a line: "✦ Frosty: deals Frost instead of Physical; 10% more damage" */
 export const modLines = (ab: Ability, indent: string): string[] => modDetails(ab).map(m => `${indent}✦ ${m.name}: ${m.text}`);
 
-export function describe(ab: Ability): string {
+/** where: the card's ranks and target as text (the CLI's "r1-3→foe r1-2"); the GUI passes its own, the rank circles showing the ranks */
+export function describe(ab: Ability, where: (from: Ability['from'], t: Ability['target']) => string = (from, t) => `r${ranks(from)}→${targetText(t)}`): string {
   if (ab.rider) { // a support card: its own part, then the attack it brings from the attack's own ranks (D-0121 → D-0173)
     const { rider, cost, ...atk } = ab;
-    return [`r${ranks(ab.from)}→${targetText(rider.target)}: ${rider.effects.map(effText).join(', ')}`, `+ attack ${describe({ ...atk, from: rider.atkFrom ?? ab.from })}`, costText(cost)].filter(Boolean).join(' · ');
+    const w = where(ab.from, rider.target);
+    return [`${w ? w + ': ' : ''}${rider.effects.map(effText).join(', ')}`, `+ attack ${describe({ ...atk, from: rider.atkFrom ?? ab.from }, where)}`, costText(cost)].filter(Boolean).join(' · ');
   }
-  const parts = [`r${ranks(ab.from)}→${targetText(ab.target)}`];
+  const parts = [where(ab.from, ab.target)];
   if (ab.hit) {
     const h = ab.hit;
     const extra = [h.hits && h.hits > 1 ? `×${h.hits}` : '', h.splash ? ` splash ${pct(h.splash)}` : '', h.chain ? ` chain ${h.chain.map(pct).join('/')}` : ''].join('');
@@ -171,7 +173,7 @@ export function describe(ab: Ability): string {
   if (ab.effects.length) parts.push(ab.effects.map(effText).join(', '));
   const cost = costText(ab.cost);
   if (cost) parts.push(cost);
-  return parts.join(' · ');
+  return parts.filter(Boolean).join(' · ');
 }
 
 function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): string[] {

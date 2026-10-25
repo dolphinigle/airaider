@@ -23,6 +23,7 @@ export interface AbilityDetails {
   ownSkill: string;          // the card's own skill (a support card's, when it brings an attack)
   mods: ModDetail[];         // ability mods rolled at recruitment, each by name with what it changes (D-0219)
   summary: string;           // what it does, in plain words
+  gist: string;              // the summary without ranks, for a UI that draws them as rank circles
   from: number[];            // ranks it is used from
   fromText: string;
   targets: string;           // who it reaches, in words
@@ -36,7 +37,7 @@ export interface AbilityDetails {
   cooldown?: number;
   uses?: string;
   costs: string[];
-  rider?: { attack: string; from: string; text: string }; // a support card's attack (D-0121 → D-0173)
+  rider?: { attack: string; from: string; text: string; gist: string }; // a support card's attack (D-0121 → D-0173); gist: without ranks
   notes: string[];
 }
 
@@ -117,10 +118,10 @@ export function hitModWords(m: HitMod): string {
   }
 }
 
-function targetWords(t: Ability['target']): string {
+function targetWords(t: Ability['target'], withRanks = true): string {
   if (t.side === 'self') return 'yourself';
   const who = t.side === 'ally' ? 'ally' : 'foe', whos = t.side === 'ally' ? 'allies' : 'foes';
-  const rs = t.ranks ?? [1, 2, 3, 4], where = rs.length >= 4 ? 'in any rank' : `in ${ranksWord(rs)}`;
+  const rs = t.ranks ?? [1, 2, 3, 4], where = !withRanks ? '' : rs.length >= 4 ? 'in any rank' : `in ${ranksWord(rs)}`;
   const extra = [t.pick === 'lowestHp' ? 'the weakest' : t.pick === 'marked' ? 'a Marked one' : t.pick === 'lastAttacker' ? 'the last one that hit you' : '', t.adjacent ? 'next to you' : '', t.other ? 'not you' : '', t.withBehind ? 'you and the one behind you' : ''].filter(Boolean).join(', ');
   const area = t.area ?? 'one';
   const base = area === 'all' ? `every ${who} ${where}` : area === 'pair' ? `two neighbouring ${whos} ${where}` : area === 'arc' ? `one ${who} ${where} and its neighbours (splash)`
@@ -263,7 +264,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const x: WordCtx = { c, u, ab, target, plusLand: ab.coin?.land ?? 0, pre: dmgT?.pre ?? plainPre, heads, defTo: ab.target.side === 'self' ? 'self' : 'target' };
 
   const d: AbilityDetails = {
-    id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: modDetails(ab), summary: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
+    id: ab.id, name: ab.name, skill: ab.skill, attr: abilityAttrText(ab, u), ownSkill: ab.rider?.skill ?? ab.skill, mods: modDetails(ab), summary: '', gist: '', from: [...ab.from], fromText: `from ${ranksWord(ab.from)}`,
     targets: targetWords(ab.rider ? ab.rider.target : ab.target), hits: ab.hit?.hits ?? 1, hitMods: (ab.hit?.mods ?? []).map(hitModWords), effects: [],
     estimate: { ...est, ...(target && dmgT ? { vs: target.name, vsDmg: { min: dmgT.min, max: dmgT.max, avg: dmgT.avg } } : {}) }, costs: costList(ab), notes: [],
   };
@@ -285,6 +286,7 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
     d.rider = {
       attack: ab.rider.atkName ?? 'your best 0-cooldown attack', from: `from ${ranksWord(ab.rider.atkFrom ?? ab.from)}`,
       text: `also attacks ${targetWords(ab.target)} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${pc(ab.hit?.power ?? 0)} per head, ${d.type ?? ''}), from ${ranksWord(ab.rider.atkFrom ?? ab.from)}; where it can't, the support part works alone`,
+      gist: `also attacks ${targetWords(ab.target, false).replace(/ {2,}/g, ' ').trim()} with ${ab.rider.atkName ?? 'your best 0-cooldown attack'} at ${pc(P.supportRider)} power (${pc(ab.hit?.power ?? 0)} per head, ${d.type ?? ''}); where it can't reach, the support part works alone`,
     };
   }
   if (ab.cost?.cd) d.cooldown = ab.cost.cd;
@@ -302,15 +304,20 @@ export function abilityDetails(unit: Unit, ability: Ability, ctx?: { state?: Gam
   const e = target && d.estimate.vsDmg ? d.estimate.vsDmg : est.dmg;
   const range = (x: Estimate): string => (x.min === x.max ? `${x.min}` : `${x.min}–${x.max}`);
   const dmg = ab.hit && e ? ` for ${range(e)} ${d.type} damage (avg ${num(e.avg)})${d.hits > 1 ? ` over ${d.hits} hits` : ''}${target ? ` vs ${target.name}` : ''}` : '';
-  const head = ab.rider ? `Supports ${targetWords(ab.rider.target)}` : ab.hit ? `Hits ${d.targets}${dmg}` : ab.target.side === 'self' ? 'Used on yourself' : `Used on ${d.targets}`;
+  const sum = (wr: boolean): string => {
+    const tw = (t: Ability['target']): string => targetWords(t, wr).replace(/ {2,}/g, ' ').replace(/ (?=[,)])/g, '').trim();
+    const head = ab.rider ? `Supports ${tw(ab.rider.target)}` : ab.hit ? `Hits ${tw(ab.target)}${dmg}` : ab.target.side === 'self' ? 'Used on yourself' : `Used on ${tw(ab.target)}`;
+    return [
+      `${head}${sup ? `; ${sup}` : ''}.`, fx ? `${cap(fx)}${rest.length > 3 ? '; …' : ''}.` : '',
+      ab.rider ? `Also attacks ${tw(ab.target)}${dmg} with ${d.rider!.attack}.` : '', wr ? `Used ${d.fromText}.` : '',
+    ].filter(Boolean).join(' ');
+  };
   const sup = [est.heal ? `heals ${range(est.heal)} (avg ${num(est.heal.avg)})` : '', est.shield ? `shields ${range(est.shield)} (avg ${num(est.shield.avg)})` : ''].filter(Boolean).join(', ');
   const rest = d.effects.filter(l => !/^(heals|shields) /.test(l.text));
   const fx = rest.slice(0, 3).map(l => l.text.replace(/ \(.*?\)/, '')).join('; ');
   const cap = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
-  d.summary = [
-    `${head}${sup ? `; ${sup}` : ''}.`, fx ? `${cap(fx)}${rest.length > 3 ? '; …' : ''}.` : '',
-    ab.rider ? `Also attacks ${targetWords(ab.target)}${dmg} with ${d.rider!.attack}.` : '', `Used ${d.fromText}.`,
-  ].filter(Boolean).join(' ');
+  d.summary = sum(true);
+  d.gist = sum(false);
   return d;
 }
 

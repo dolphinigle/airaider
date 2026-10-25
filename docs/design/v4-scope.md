@@ -100,3 +100,4 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0217 (D-0213 → D-0217, left to Claude): foe hits follow the merc HP at the level's expected CON, so hits-to-down holds as mercs level.
 - 2026-10-25, D-0218: every skill and ability shows the attribute it flips.
 - 2026-10-25, D-0219: ability mods are shown with what they do, wherever the ability shows.
+- 2026-10-25, D-0220: rank circles at the top of every ability view, Darkest Dungeon style; GUI descriptions drop the ranks.

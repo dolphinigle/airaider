@@ -591,9 +591,9 @@ function AbilityTip({ ab, u, f, why, choices: cs, plain }: { ab: Ability; u: Uni
   return (
     <div className="ab-tip">
       <div className="tip-title">{abilityIcon(ab)} {ab.name}</div>
+      <Reach ab={ab} />
       <div className="tip-skill">{skillLabel(ab)}<AttrTag ab={ab} u={u} /></div>
       <ModList ab={ab} className="tip-mods" />
-      <Reach ab={ab} />
       <div className="tip-desc">{plainDescribe(ab)}</div>
       {plain.dmg && <div className="pv-dmg sm">{estStr(plain.dmg)} <small>damage, before the target's Defense and statuses</small></div>}
       {why ? <div className="tip-why">{why}</div> : first && (
