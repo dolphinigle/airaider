@@ -10,7 +10,8 @@
     "test": "vitest run --pool=forks --maxWorkers=2",
     "typecheck": "tsc --noEmit",
     "vite": "vite",
-    "ai-proxy": "tsx server/main.ts"
+    "ai-proxy": "tsx server/main.ts",
+    "gui:lan": "node scripts/gui.mjs --host"
   },
   "dependencies": {
     "react": "^18.3.1",
