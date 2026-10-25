@@ -218,6 +218,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0209](D-0209-image-generation-must-be-cheap-it-will-run-in-the-game-a-lot.md) | "Image generation must be cheap: it will run in the game a lot" | accepted | designer | 2026-10-24 |
 | [D-0210](D-0210-every-placeholder-sprite-has-three-poses-base-attacking-dama.md) | "Every placeholder sprite has three poses: base, attacking, damaged" | accepted | designer | 2026-10-24 |
 | [D-0211](D-0211-sonnet-at-medium-effort-as-a-second-ai-text-provider-on-the-.md) | Sonnet at medium effort as a second AI text provider, on the Claude subscription | accepted | designer | 2026-10-25 |
-| [D-0212](D-0212-ability-details-viewable-everywhere-damage-estimates-show-ra.md) | Ability details viewable everywhere; damage estimates show range and average | accepted | designer | 2026-10-25 |
+| [D-0212](D-0212-ability-details-viewable-everywhere-damage-estimates-show-ra.md) | Ability details viewable everywhere; damage estimates show range and average | superseded → D-0214 | designer | 2026-10-25 |
 | [D-0213](D-0213-merc-hp-grows-with-level-con-scales-hp-as-a-percentage-foe-h.md) | "Merc HP grows with level; CON scales HP as a percentage; foe hits follow the level's merc HP" | accepted | designer | 2026-10-25 |
+| [D-0214](D-0214-estimates-show-only-the-range-the-average-stays-in-the-detai.md) | "Estimates show only the range; the average stays in the details panel" | accepted | designer | 2026-10-25 |
 <!-- index:end -->
