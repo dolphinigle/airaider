@@ -17,7 +17,7 @@ Claude's plan; each step ends playable as text and playtested by playing. How to
 3. ✅ **The week and the base:** nine buildings, week actions, Training Hall, recruiting, Forge, Mine, Merchant, Prestige and deeds; town, board, road and shop screens.
 4. ✅ **AI text:** quest cards, run lines, foe names and flavor picks, recruits, materials, kits on `gpt-6-luna` through a local proxy; offline fallback text; the recruit-skill switch built (AI picks are the default; side-by-side in `v4/test/recruit-switch.md`).
 5. ✅ A balance pass on Claude's working numbers (`v4/test/balance/report.md`) and a first-time-player GUI review; tag **`v4-playable`**.
-6. **Now: the designer plays** (`cd v4 && npm run gui`, or `npm run gui:lan` to play from another PC on the network at http://<this machine>:5174). Changes made from their play so far (2026-10-25): Sonnet as a second AI text provider (D-0211); ability details and range estimates (D-0212 → D-0214); merc HP grows with level and CON (D-0213), foe hits at the level's expected CON (D-0217); Move Ally without its attack rider (D-0215); material pulls at the Mine (D-0216); attributes shown on skills and abilities (D-0218); ability mods shown (D-0219). Next: keep taking the designer's play notes; then a balance pass from their play (owed item 2) once the open numbers below are ruled.
+6. **Now: the designer plays** (`cd v4 && npm run gui`, or `npm run gui:lan` to play from another PC on the network at http://<this machine>:5174). Changes made from their play so far (2026-10-25): Sonnet as a second AI text provider (D-0211); ability details and range estimates (D-0212 → D-0214); merc HP grows with level and CON (D-0213), foe hits at the level's expected CON (D-0217); Move Ally without its attack rider (D-0215); material pulls at the Mine (D-0216); attributes shown on skills and abilities (D-0218); ability mods shown (D-0219); rank circles at the top of every ability view (D-0220); **the ability budget** (D-0221 → D-0223, [design/ability-budget.md](design/ability-budget.md)): every card worth 100 points plus its drawbacks, support cards without the attack rider, every skill 10+ cards and all 313 on budget (D-0224, D-0227; E-0019); tokens near 50% (Keen +50% crit, Keen+ a sure crit, Blessed/Cursed ±20 heads, a Cursed foe gives heads instead of missing; D-0226, D-0228 → D-0230); a card's status keeps its kind whatever its element (D-0225). Next: keep taking the designer's play notes; then a balance pass from their play (owed item 2) once the open numbers below are ruled.
 - **Claude's test servers use port 5199**; never start, stop or kill anything on 5174 or 3211 while the designer may be playing.
 
 Rulings made during the build: a new decision, plus a line in v4-scope's "Changed during v4". Build playtests: E-0018.
@@ -26,7 +26,7 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 
 **Play v4** (`cd v4 && npm install && npm run gui`, http://localhost:5174). Then these, none blocking; evidence in E-0018, `v4/test/playtest-step2-3.md` and `v4/test/balance/report.md` (P1–P6):
 1. **Long quests can't be won** (a decent auto-player wins ~10–13%): the boss comes after 5–6 fights with no HP back. Boss HP 1.5 → 1 pack (D-0117), a Long line one hallway shorter, or a rest at the `???` node? (P1)
-2. **Fights are short** (hallway 3.2 rounds, room 3.2, boss 3.7). Foe HP ×1.25 with foe hit 0.22 → 0.18 gives 3.8 / 4.1 / 5.0 rounds at the same win rates. (P2)
+2. **Fights are longer now, squads weaker** (E-0019, after the ability budget): hallway 3.8 rounds, room 4.4, boss 5.8 (was 3.2 / 3.4 / 4.2, the old P2), but Medium wins fell 63% → 48% on the bench (campaign 70% → 37%). Play the new cards first; then give some power back (foe HP or damage) if Medium feels too hard?
 3. **First level up at low INT:** 37% of Lv 1 mercs end their first on-level win at 91–97/100 XP. Make the first quest always enough? (P3)
 4. **A roster of 8 is out of reach:** gold, not beds, caps it near 5 (income 36–50 gold a week vs a 40-gold ticket plus a 31–85 hire). Cheaper hires or better Short pay? (P4)
 5. **Retreat (+20 stress) is now the biggest stress source** (11 a week across the roster after the balance pass). +15 or +10? (P5)
@@ -35,6 +35,9 @@ Rulings made during the build: a new decision, plus a line in v4-scope's "Change
 8. Should the quest preview show each check's pass and fail outcome before departure?
 9. Should the board's bottom quest ignore a fresh Lv 1 recruit (about one board slot in five sits 3+ levels under the main squad, so Beneath me hits everyone)?
 10. Recruit skills: keep AI-picked (more coherent with background) or engine-picked?
+11. **Card ideas that need a new mechanic** (from the card review, not built): Holy "Turn the Dead" (a bonus against undead foes: needs an undead tag), Concentration "Recall" (recover a used per-quest card), a self "act again" and a kill that resets the card's own cooldown (the engine skips the user for both). Want any of them?
+12. Holy and Alchemy now have no card that gives a plus token (three cards took the base token to stay low rarity). Keep, or make them 3★ with the plus?
+13. Carousing: lore says every drink is one use per quest with a hangover after; some drinks are still once a fight. Move them all to per quest (with stronger hangovers to pay for it)?
 
 Names stay working until renamed: tokens Empowered, Lingering, Echo, Grievous; states Leech, Steeled, Frostguard, Vengeful; the D-0206 foe mods.
 
