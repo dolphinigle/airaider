@@ -274,5 +274,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0265](D-0265-harsher-xp-for-quests-below-the-merc-s-level.md) | "Harsher XP for quests below the merc's level" | accepted | designer | 2026-10-26 |
 | [D-0266](D-0266-slower-merc-level-curve-from-lv-3.md) | "Slower merc level curve from Lv 3" | superseded → D-0267 | claude | 2026-10-26 |
 | [D-0267](D-0267-level-curve-4-6-9-13-20-40-80-from-lv-3-for-grinding-before-.md) | "Level curve 4, 6, 9, 13, 20, 40, 80 from Lv 3, for grinding before stronger foes" | accepted | designer | 2026-10-26 |
-| [D-0268](D-0268-foes-don-t-follow-the-mercs-balance-math-they-may-cheat.md) | "Foes don't follow the mercs' balance math; they may cheat" | accepted | designer | 2026-10-26 |
+| [D-0268](D-0268-foes-don-t-follow-the-mercs-balance-math-they-may-cheat.md) | "Foes don't follow the mercs' balance math; they may cheat" | accepted → D-0269 | designer | 2026-10-26 |
+| [D-0269](D-0269-foe-spikes-are-fair-when-they-carry-a-counter.md) | "Foe spikes are fair when they carry a counter" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

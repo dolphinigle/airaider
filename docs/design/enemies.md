@@ -6,7 +6,7 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
 
 - **Darkest Dungeon is the model.** When unsure, do what Darkest Dungeon (DD) does (designer, 2026-10-23; D-0115 → D-0178).
 - **Hard but winnable.** A regular fight is almost always won. The danger is attrition across fights and the boss (D-0115 → D-0178).
-- **Nothing bullshit.** Big hits are capped against the target's own max HP; telegraphed hits are shown and never crit (D-0115 → D-0178, D-0117).
+- **Nothing bullshit: every spike has a counter** (D-0269). By default big hits are capped against the target's own max HP; telegraphed hits are shown and never crit (D-0115 → D-0178, D-0117). A foe may hit far past the cap when it carries a counter the player can read and play to (Darkest Dungeon's big two-space foes: a hit to Death's Door, but weak to stuns).
 - **The engine owns every number.** The AI chooses only flavor and names (D-0120).
 - **Foes have their own math and may cheat** (D-0268): they needn't follow the mercs' rules (ability budget, coins, caps, limits). The pack's threat budget and the principles above bound them.
 
