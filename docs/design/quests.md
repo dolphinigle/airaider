@@ -13,7 +13,7 @@ The weekly board, a quest's line of fights and checks, how it pays and hurts, an
 ## The quest line (D-0057, D-0059, D-0131 → D-0173)
 
 A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
-**Squads of 3 get three Short quests** (D-0173); **once squads are 4 (Prestige II, D-0236), every board has one Short, one Medium and one Marathon** (D-0245, D-0249); the three levels are dealt to the three lengths at random (working). **Short 2–3 fights, Medium 3–5, Marathon 5–8** (the Long, renamed, D-0249), growing with quest level; Medium and Marathon are much riskier and pay much more. Fights per line, the boss included (working, D-0249):
+**Squads of 3 get three Short quests** (D-0173); **lengths open with Prestige** (D-0260 → D-0271): all Shorts until IV; **from IV at most one Short** (IV–VI: Short, Medium, Medium; from VII: Short, Medium, Marathon) (D-0245, D-0249); the three levels are dealt to the three lengths at random (working). **Short 2–3 fights, Medium 3–5, Marathon 5–8** (the Long, renamed, D-0249), growing with quest level; Medium and Marathon are much riskier and pay much more. Fights per line, the boss included (working, D-0249):
 
 | quest Lv | Short | Medium | Marathon |
 |---|---|---|---|
@@ -48,7 +48,8 @@ A check after the first fight and every second one after it; Medium has one `???
 - Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
 - **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × 0.25 × fight count (a boss counts 2) × risk factor (Short 1, Medium 1.25, Marathon 1.5) (D-0245, working; replaces the flat length factor), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
-- After a pull, gold is still owed: to **hire** the recruit, to **buy** the material (D-0126). A ticket may feel like a bill; that is fine (D-0165 → D-0173).
+- **Every board offers at least one ticket** (D-0271): if none of the three quests rolled one, one is dealt again with a ticket.
+- After a pull, **hiring the recruit or taking the material is free** (D-0126 → D-0270); the choice is take it or let it go. (Real game, the designer's lean: tickets become the main reward and selling them makes gold, D-0272.)
 
 ## Text (D-0123, D-0132)
 

@@ -8,8 +8,8 @@ import { INJURIES } from '../engine/data/injuries';
 import { KIT_MODS, TRAIT_EMOJI } from '../engine/data/kitmods';
 import { SKILL_EMOJI } from '../engine/text';
 import {
-  buildingText, calmPrice, forgePreview, forgePrice, hirePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
-  slots, tierUnlocks, titleOf, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, pendingPrice, dismissBlock,
+  buildingText, calmPrice, forgePreview, forgePrice, gearMax, honeChance, honePrice, lvl, maxLevel, medianLevel, mineRate, mineStar, prestigeInfo,
+  slots, tierUnlocks, titleOf, treatPrice, upgradeBlock, upgradePrice, beds, livingCount, dismissBlock,
 } from '../engine/base';
 import type { BuildingKey } from '../engine/types';
 import { plainDescribe as describe, TERM, injuryTip } from './glossary';
@@ -408,7 +408,7 @@ export function Recruiting({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; 
   return (
     <div className="rh">
       <section className="rh-tix">
-        <h3>Recruit tickets <small>pulling is free; hiring costs gold</small></h3>
+        <h3>Recruit tickets <small>pulling and hiring are free</small></h3>
         {tickets.length ? <div className="tk-row">{tickets.map(({ t, i }, n) => { const c = pullOf(i); return <TicketCard key={i} t={t} i={n}>{c ? <button className="btn-main pull" onClick={() => onPick(c)}>Pull the ticket</button> : <small className="muted">pull in the shop phase</small>}</TicketCard>; })}</div>
           : <div className="bs-empty">No recruit tickets. Quests drop them, and the Merchant always sells a plain one.</div>}
       </section>
@@ -424,13 +424,12 @@ function hireOf(cs: Choice[], p: Pending) { return { hire: cs.find(c => c.cmd.t 
 
 function WaitingRecruit({ p, camp, cs, m, onPick }: { p: Pending; camp: Camp; cs: Choice[]; m: Manifest | null; onPick: Pick }) {
   const { hire, drop } = hireOf(cs, p);
-  const price = pendingPrice(camp, p);
   return (
     <div className={`rh-card s${starTier(p.star)}`}>
       <RecruitSheet u={p.unit!} m={m} />
       <div className="rh-act">
         <div className="rh-until">{p.until <= camp.week ? 'Leaves when this week ends' : `Waits until the end of week ${p.until}`}</div>
-        {hire ? <button className="btn-main" onClick={() => onPick(hire)}>Hire · <Coin n={price} /></button> : <div className="rh-why">Hire · <Coin n={price} />{livingCount(camp) >= beds(camp) ? ' · no free bed' : camp.phase !== 'shop' ? ' · shop phase' : ' · not enough gold'}</div>}
+        {hire ? <button className="btn-main" onClick={() => onPick(hire)}>Hire · free</button> : <div className="rh-why">Hire{livingCount(camp) >= beds(camp) ? ' · no free bed' : ' · shop phase'}</div>}
         {drop && <button className="btn-alt" onClick={() => onPick(drop)}>Pass</button>}
       </div>
     </div>
@@ -514,7 +513,7 @@ export function Merchant({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPic
         })}
         {!stock.length && <div className="bs-empty">Sold out. New stock next week.</div>}
       </div>
-      <div className="mer-foot"><span title={`Hiring a 1★ recruit costs about ${hirePrice(camp, 1)} gold more`}>👤 Recruit tickets go to the <b>Recruiting Hall</b> (hiring costs extra)</span><span>⛓ Material tickets go to the <b>Mine</b>, 🪨 hones to the <b>Forge</b> (buying and forging cost extra)</span><span>Held: 🎟 {camp.tickets.length} · 🪨 {camp.hones ?? 0}</span></div>
+      <div className="mer-foot"><span>👤 Recruit tickets go to the <b>Recruiting Hall</b> (hiring is free)</span><span>⛓ Material tickets go to the <b>Mine</b> (taking is free), 🪨 hones to the <b>Forge</b> (forging costs extra)</span><span>Held: 🎟 {camp.tickets.length} · 🪨 {camp.hones ?? 0}</span></div>
     </div>
   );
 }
@@ -536,17 +535,17 @@ export function Forge({ camp, cs, m, onPick }: { camp: Camp; cs: Choice[]; m: Ma
     <div className="frg">
       <section className="frg-mats">
         <h3>Materials</h3>
-        {(tickets > 0 || waiting > 0) && <div className="frg-mine">⛏ {[tickets ? `${tickets} material ticket${tickets === 1 ? '' : 's'} to pull` : '', waiting ? `${waiting} pulled material${waiting === 1 ? '' : 's'} to buy` : ''].filter(Boolean).join(' · ')} at the <b>Mine</b>.</div>}
+        {(tickets > 0 || waiting > 0) && <div className="frg-mine">⛏ {[tickets ? `${tickets} material ticket${tickets === 1 ? '' : 's'} to pull` : '', waiting ? `${waiting} pulled material${waiting === 1 ? '' : 's'} to take` : ''].filter(Boolean).join(' · ')} at the <b>Mine</b>.</div>}
         {mats.length > 0 && <div className="frg-sub">Ready to forge</div>}
         {mats.map(mt => <button key={mt.id} className={`frg-pickmat ${mat?.id === mt.id ? 'sel' : ''}`} onClick={() => setMat(mt.id)}><MatCard mt={mt} /></button>)}
-        {!mats.length && <div className="bs-empty">No materials. Pull material tickets at the Mine and buy what comes out; quests, the Mine and the Merchant bring the tickets.</div>}
+        {!mats.length && <div className="bs-empty">No materials. Pull material tickets at the Mine and take what comes out; quests, the Mine and the Merchant bring the tickets.</div>}
       </section>
       <section className="frg-anvil">
         <h3>The anvil <small>kits up to Lv {cap}</small></h3>
         <div className="frg-for">
           {live.map(u => <button key={u.id} className={`frg-merc ${merc?.id === u.id ? 'sel' : ''}`} onClick={() => setMerc(u.id)} title={u.name}><Portrait u={u} m={m} className="pmini" /><span>{u.name}</span><small>kit Lv {u.kit?.level ?? 0}</small></button>)}
         </div>
-        {mat && merc ? <ForgePreview camp={camp} mt={mat} u={merc} c={forgeC} onPick={onPick} /> : <div className="frg-cold"><span className="emo">⚒</span><div>{mats.length ? 'Pick a material and a merc.' : tickets || waiting ? 'The anvil is cold. Pull a material ticket at the Mine and buy the material to forge a kit.' : 'The anvil is cold. Material tickets come from quests, the Mine and the Merchant; pull them at the Mine.'}</div></div>}
+        {mat && merc ? <ForgePreview camp={camp} mt={mat} u={merc} c={forgeC} onPick={onPick} /> : <div className="frg-cold"><span className="emo">⚒</span><div>{mats.length ? 'Pick a material and a merc.' : tickets || waiting ? 'The anvil is cold. Pull a material ticket at the Mine and take the material to forge a kit.' : 'The anvil is cold. Material tickets come from quests, the Mine and the Merchant; pull them at the Mine.'}</div></div>}
       </section>
       <section className="frg-hone">
         <h3>Hone <small>🪨 {camp.hones ?? 0} held</small></h3>
@@ -596,7 +595,7 @@ function ForgePreview({ camp, mt, u, c, onPick }: { camp: Camp; mt: Material; u:
 
 // ------------------------------------------------------------ Mine
 
-/** the Mine (D-0216 → D-0236): pull material tickets like recruits at the Recruiting Hall (pull -> reveal -> buy or let go); it digs nothing */
+/** the Mine (D-0216 → D-0236): pull material tickets like recruits at the Recruiting Hall (pull -> reveal -> take or let go); it digs nothing */
 export function Mine({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: Pick }) {
   const tickets = camp.tickets.map((t, i) => ({ t, i })).filter(x => x.t.kind === 'material');
   const waiting = (camp.pending ?? []).filter(p => p.kind === 'material');
@@ -605,14 +604,14 @@ export function Mine({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: P
   return (
     <div className="rh mine2">
       <section className="rh-tix">
-        <h3>Material tickets <small>pulling is free; buying costs gold</small></h3>
+        <h3>Material tickets <small>pulling and taking are free</small></h3>
         {tickets.length ? <div className="tk-row">{tickets.map(({ t, i }, n) => { const c = pullOf(i); return <TicketCard key={i} t={t} i={n}>{c ? <button className="btn-main pull" onClick={() => onPick(c)}>Pull the ticket</button> : <small className="muted">pull in the shop phase</small>}</TicketCard>; })}</div>
           : <div className="bs-empty">No material tickets. Quests drop them, and the Merchant sells them.</div>}
       </section>
       <section className="rh-wait">
         <h3>At the pithead <small>a pulled material waits until the end of the next week</small></h3>
         {waiting.length ? waiting.map(p => <WaitingMaterial key={p.id} p={p} camp={camp} cs={cs} onPick={onPick} />) : <div className="bs-empty">Nothing waits. Pull a ticket to dig up a material.</div>}
-        {mats.length > 0 && <div className="mine-owned"><div className="frg-sub">Bought, ready at the Forge</div><div className="mo-mats">{mats.map(mt => <MatCard key={mt.id} mt={mt} />)}</div></div>}
+        {mats.length > 0 && <div className="mine-owned"><div className="frg-sub">Taken, ready at the Forge</div><div className="mo-mats">{mats.map(mt => <MatCard key={mt.id} mt={mt} />)}</div></div>}
       </section>
     </div>
   );
@@ -620,7 +619,7 @@ export function Mine({ camp, cs, onPick }: { camp: Camp; cs: Choice[]; onPick: P
 
 function WaitingMaterial({ p, camp, cs, onPick }: { p: Pending; camp: Camp; cs: Choice[]; onPick: Pick }) {
   const { hire, drop } = hireOf(cs, p);
-  const price = pendingPrice(camp, p), mt = p.material!;
+  const mt = p.material!;
   return (
     <div className={`rh-card mat-card s${starTier(p.star)}`}>
       <div className="mw-main">
@@ -629,7 +628,7 @@ function WaitingMaterial({ p, camp, cs, onPick }: { p: Pending; camp: Camp; cs: 
       </div>
       <div className="rh-act">
         <div className="rh-until">{p.until <= camp.week ? 'Sold to someone else when this week ends' : `Waits until the end of week ${p.until}`}</div>
-        {hire ? <button className="btn-main" onClick={() => onPick(hire)}>Buy · <Coin n={price} /></button> : <div className="rh-why">Buy · <Coin n={price} />{camp.phase !== 'shop' ? ' · shop phase' : ' · not enough gold'}</div>}
+        {hire ? <button className="btn-main" onClick={() => onPick(hire)}>Take · free</button> : <div className="rh-why">Take · shop phase</div>}
         {drop && <button className="btn-alt" onClick={() => onPick(drop)}>Let go</button>}
       </div>
     </div>
@@ -815,8 +814,8 @@ function PullReveal({ r, camp, cs, m, onPick, onDone }: { r: Extract<Reveal, { k
           : <div className="pull-who mat-who"><MatCard mt={p.material!} /></div>)}
         {done && (
           <div className="pull-act">
-            {hire ? <button className="btn-main huge" onClick={() => act(hire)}>{r.k === 'recruit' ? 'Hire' : 'Buy'} · <Coin n={pendingPrice(camp, p)} /></button>
-              : <div className="rh-why">{r.k === 'recruit' ? 'Hire' : 'Buy'} · <Coin n={pendingPrice(camp, p)} />{r.k === 'recruit' && livingCount(camp) >= beds(camp) ? ' · no free bed' : ' · not enough gold'}</div>}
+            {hire ? <button className="btn-main huge" onClick={() => act(hire)}>{r.k === 'recruit' ? 'Hire' : 'Take'} · free</button>
+              : <div className="rh-why">{r.k === 'recruit' ? 'Hire' : 'Take'}{r.k === 'recruit' && livingCount(camp) >= beds(camp) ? ' · no free bed' : ' · shop phase'}</div>}
             {drop && <button className="btn-alt" onClick={() => act(drop)}>{r.k === 'recruit' ? 'Pass' : 'Let go'}</button>}
             <button className="btn-link" onClick={onDone}>Decide later (waits until the end of week {p.until})</button>
             {r.k === 'material' && p.material && <div className="pull-note">Then the Forge makes a kit from it for <Coin n={forgePrice(Math.min(p.material.level, gearMax(camp)), p.material.star)} /> more (you hold <Coin n={camp.gold} />).</div>}

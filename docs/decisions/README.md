@@ -132,14 +132,14 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0123](D-0123-quest-text-arcade-callouts-in-the-run-1-voice-emoji-as-the-v.md) | "Quest text: arcade callouts in the run-1 voice, emoji as the v4 images" | accepted | designer | 2026-10-24 |
 | [D-0124](D-0124-v4-game-ai-model-gpt-6-luna-for-every-call.md) | "v4 game AI model: GPT-6 Luna for every call" | accepted | designer | 2026-10-24 |
 | [D-0125](D-0125-retreat-is-injury-free-resting-is-free-and-relieves-only-a-l.md) | "Retreat is injury-free; resting is free and relieves only a little stress" | accepted | designer | 2026-10-24 |
-| [D-0126](D-0126-quest-rewards-gold-plus-recruit-and-material-tickets-a-weekl.md) | "Quest rewards: gold plus recruit and material tickets; a weekly merchant; rarer high stars; length from size, level and stars; checks auto-pick the best merc" | accepted | designer | 2026-10-24 |
+| [D-0126](D-0126-quest-rewards-gold-plus-recruit-and-material-tickets-a-weekl.md) | "Quest rewards: gold plus recruit and material tickets; a weekly merchant; rarer high stars; length from size, level and stars; checks auto-pick the best merc" | accepted → D-0270 | designer | 2026-10-24 |
 | [D-0127](D-0127-base-building-for-v4-a-list-of-buildings-with-gold-bought-le.md) | "Base building for v4: a list of buildings with gold-bought levels, every one a gold sink" | superseded → D-0128 | claude | 2026-10-24 |
 | [D-0128](D-0128-base-building-for-v4-restated-the-mine-produces-on-its-own.md) | "Base building for v4, restated: the Mine produces on its own" | superseded → D-0129 | claude | 2026-10-24 |
 | [D-0129](D-0129-base-building-for-v4-restated-four-week-actions-level-ups-ta.md) | "Base building for v4, restated: four week actions; level-ups take no week" | accepted | claude | 2026-10-24 |
 | [D-0130](D-0130-company-prestige-a-gold-tier-ladder-with-deeds-gating-buildi.md) | "Company Prestige: a gold tier ladder with deeds, gating building levels and better quests" | superseded → D-0134 | designer | 2026-10-24 |
 | [D-0131](D-0131-quest-structure-for-v4-star-ladder-lengths-check-nodes-retre.md) | "Quest structure for v4: star ladder, lengths, check nodes, retreat and wipe pay, injuries, value-split rewards" | superseded → D-0157 | claude | 2026-10-24 |
 | [D-0132](D-0132-quest-writing-pipeline-engine-picks-ai-writes-quest-wide-key.md) | "Quest writing pipeline: engine picks, AI writes, quest-wide keywords, dealt goal kinds, place-weighted skills" | accepted | claude | 2026-10-24 |
-| [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted | claude | 2026-10-24 |
+| [D-0133](D-0133-economy-price-sheet-for-v4.md) | "Economy price sheet for v4" | accepted → D-0270 | claude | 2026-10-24 |
 | [D-0134](D-0134-company-prestige-restated-tiers-grow-1-4x-a-deed-quest-gold-.md) | "Company Prestige restated: tiers grow 1.4x, a deed quest, gold-only Legendary tiers" | accepted → D-0256 | designer | 2026-10-24 |
 | [D-0135](D-0135-equipment-kits-locker-forge-hone-and-the-first-mod-effects.md) | "Equipment: kits, locker, forge, hone, and the first mod effects" | superseded → D-0136 | designer | 2026-10-24 |
 | [D-0136](D-0136-equipment-restated-engine-rolled-mods-and-the-closed-v4-mod-.md) | "Equipment restated: engine-rolled mods and the closed v4 mod pool" | superseded → D-0138 | designer | 2026-10-24 |
@@ -182,7 +182,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0173](D-0173-squads-of-3-get-short-quests-only.md) | "Squads of 3 get Short quests only" | accepted → D-0245 | designer | 2026-10-24 |
 | [D-0174](D-0174-corpses-have-25-hp.md) | "Corpses have 25% HP" | accepted | designer | 2026-10-24 |
 | [D-0175](D-0175-a-battle-skill-gives-a-new-ability-at-skill-levels-1-2-4-7-a.md) | "A battle skill gives a new ability at skill levels 1, 2, 4, 7 and 10" | superseded → D-0244 | designer | 2026-10-24 |
-| [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted | designer | 2026-10-24 |
+| [D-0176](D-0176-the-first-quest-win-gives-a-free-recruit-ticket.md) | "The first quest win gives a free recruit ticket" | accepted → D-0270 | designer | 2026-10-24 |
 | [D-0177](D-0177-statuses-are-tokens-or-stacks-shields-stay-a-separate-hp-lay.md) | "Statuses are tokens or stacks; shields stay a separate HP layer; damage types step 25%" | superseded → D-0186 | designer | 2026-10-24 |
 | [D-0178](D-0178-stacks-always-land-with-coin-rolled-potency-and-fixed-count-.md) | "Stacks always land with coin-rolled potency and fixed count; tokens land on a pure % against resistance" | accepted → D-0255 | designer | 2026-10-24 |
 | [D-0179](D-0179-resistances-are-percentages-ailment-cuts-stacks-debuff-and-s.md) | "Resistances are percentages: Ailment cuts stacks, Debuff and Stun cut token chances, Defense cuts direct hits by damage type" | superseded → D-0180 | designer | 2026-10-24 |
@@ -222,7 +222,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0213](D-0213-merc-hp-grows-with-level-con-scales-hp-as-a-percentage-foe-h.md) | "Merc HP grows with level; CON scales HP as a percentage; foe hits follow the level's merc HP" | superseded → D-0217 | designer | 2026-10-25 |
 | [D-0214](D-0214-estimates-show-only-the-range-the-average-stays-in-the-detai.md) | "Estimates show only the range; the average stays in the details panel" | accepted | designer | 2026-10-25 |
 | [D-0215](D-0215-move-ally-the-ally-steps-and-gains-2-strength-with-no-attack.md) | "Move Ally: the ally steps and gains 2 Strength, with no attack rider" | accepted | designer | 2026-10-25 |
-| [D-0216](D-0216-the-mine-is-where-material-tickets-are-pulled-like-the-recru.md) | "The Mine is where material tickets are pulled, like the Recruiting Hall for recruits" | accepted | designer | 2026-10-25 |
+| [D-0216](D-0216-the-mine-is-where-material-tickets-are-pulled-like-the-recru.md) | "The Mine is where material tickets are pulled, like the Recruiting Hall for recruits" | accepted → D-0270 | designer | 2026-10-25 |
 | [D-0217](D-0217-foe-hits-follow-the-merc-hp-at-the-level-s-expected-con.md) | "Foe hits follow the merc HP at the level's expected CON" | accepted | claude | 2026-10-25 |
 | [D-0218](D-0218-every-skill-and-ability-shows-the-attribute-it-flips.md) | Every skill and ability shows the attribute it flips | accepted | designer | 2026-10-25 |
 | [D-0219](D-0219-ability-mods-are-shown-with-what-they-do-wherever-the-abilit.md) | Ability mods are shown with what they do, wherever the ability shows | accepted | designer | 2026-10-25 |
@@ -266,7 +266,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0257](D-0257-company-prestige-is-the-game-s-main-chase.md) | "Company Prestige is the game's main chase" | accepted | designer | 2026-10-26 |
 | [D-0258](D-0258-d-0255-in-the-engine-one-flip-per-number-per-action-hit-base.md) | "D-0255 in the engine: one flip per number per action, hit-based ailments keep the hit's scaling, a crit makes the card's later hits all heads" | accepted | claude | 2026-10-26 |
 | [D-0259](D-0259-merc-ailment-coins-share-x-the-merc-s-coins-or-share-x-the-h.md) | "Merc ailment coins: share x the merc's coins, or share x the hit's power x the merc's coins" | accepted | designer | 2026-10-26 |
-| [D-0260](D-0260-medium-quests-from-prestige-iv-marathons-from-vii-squads-of-.md) | "Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II" | accepted | designer | 2026-10-26 |
+| [D-0260](D-0260-medium-quests-from-prestige-iv-marathons-from-vii-squads-of-.md) | "Medium quests from Prestige IV, Marathons from VII; squads of 4 stay at II" | accepted → D-0271 | designer | 2026-10-26 |
 | [D-0261](D-0261-no-magic-skill-checks.md) | "No magic skill checks" | accepted | designer | 2026-10-26 |
 | [D-0262](D-0262-having-the-check-skill-adds-8-coins-checks-need-6-half-the-q.md) | "Having the check skill adds 8 coins; checks need 6 + half the quest level" | accepted | designer | 2026-10-26 |
 | [D-0263](D-0263-recruit-tickets-have-a-level-the-recruit-joins-at-lv-1-with-.md) | "Recruit tickets have a level; the recruit joins at Lv 1 with the XP to reach it" | accepted | designer | 2026-10-26 |
@@ -276,4 +276,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0267](D-0267-level-curve-4-6-9-13-20-40-80-from-lv-3-for-grinding-before-.md) | "Level curve 4, 6, 9, 13, 20, 40, 80 from Lv 3, for grinding before stronger foes" | accepted | designer | 2026-10-26 |
 | [D-0268](D-0268-foes-don-t-follow-the-mercs-balance-math-they-may-cheat.md) | "Foes don't follow the mercs' balance math; they may cheat" | accepted → D-0269 | designer | 2026-10-26 |
 | [D-0269](D-0269-foe-spikes-are-fair-when-they-carry-a-counter.md) | "Foe spikes are fair when they carry a counter" | accepted | designer | 2026-10-26 |
+| [D-0270](D-0270-hiring-and-taking-a-material-are-free-the-merchant-sells-rar.md) | "Hiring and taking a material are free; the Merchant sells rarer tickets each Prestige tier" | accepted | designer | 2026-10-26 |
+| [D-0271](D-0271-from-prestige-iv-medium-quests-are-the-norm-every-board-offe.md) | "From Prestige IV Medium quests are the norm; every board offers a ticket" | accepted | designer | 2026-10-26 |
+| [D-0272](D-0272-real-game-tickets-are-the-main-quest-reward-and-selling-them.md) | "Real game: tickets are the main quest reward and selling them makes gold" | accepted | designer | 2026-10-26 |
 <!-- index:end -->

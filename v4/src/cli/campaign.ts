@@ -8,7 +8,7 @@ import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Un
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
 import {
   BUILDINGS, BUILDING_EMOJI, actionOf, bedsInfo, buildingText, calmPrice, forgePrice, gearMax, honeChance, kitModsText, lvl, medianLevel, mineInfo, mineRate,
-  itemPrice, pendingPrice, acceptBlock, prestigeInfo, slots, titleOf, treatPrice, upgradeBlock, upgradePrice, hirePrice, tierUnlocks,
+  itemPrice, acceptBlock, prestigeInfo, slots, titleOf, treatPrice, upgradeBlock, upgradePrice, tierUnlocks,
 } from '../engine/base';
 import { INJURIES } from '../engine/data/injuries';
 import { TRAIT_EMOJI } from '../engine/data/kitmods';
@@ -184,7 +184,7 @@ function shopScreen(camp: Campaign): string[] {
       out.push(...BUILDINGS.map(b => buildingLine(camp, b)));
       out.push(...roster(camp));
       out.push(...ticketsLine(camp));
-      if ((camp.pending ?? []).length) out.push('WAITING: ' + camp.pending!.map(p => `${p.kind === 'recruit' ? p.unit!.name : p.material!.name} ${stars(p.star)} (${pendingPrice(camp, p)}g, until week ${p.until})`).join(' · '));
+      if ((camp.pending ?? []).length) out.push('WAITING: ' + camp.pending!.map(p => `${p.kind === 'recruit' ? p.unit!.name : p.material!.name} ${stars(p.star)} (until week ${p.until})`).join(' · '));
       if ((camp.materials ?? []).length) out.push('MATERIALS: ' + camp.materials!.map(m => `${m.name} Lv ${m.level} ${stars(m.star)}`).join(' · '));
       break;
     }
@@ -192,15 +192,15 @@ function shopScreen(camp: Campaign): string[] {
       out.push(...camp.roster.filter(u => !u.dead).map(u => `  ${u.name} Lv ${u.level} · XP ${u.career?.xp ?? 0}/${xpToNext(u.level)}${levelsReady(u) ? ' · ⬆ ready (must level up before the week ends)' : ''}`));
       break;
     case 'Recruiting Hall': {
-      out.push(`  ${bedsInfo(camp)} · hire price ${hirePrice(camp, 1)}g at 1★ (median roster Lv ${medianLevel(camp)}), ×1.69 a star`);
+      out.push(`  ${bedsInfo(camp)} · hiring is free (D-0270)`);
       out.push(...ticketsLine(camp, 'recruit'));
-      for (const p of (camp.pending ?? []).filter(x => x.kind === 'recruit')) out.push(...recruitCard(camp, p.unit!, `WAITING until week ${p.until} · hire ${pendingPrice(camp, p)}g${acceptBlock(camp, p) ? ` (can't hire: ${acceptBlock(camp, p)})` : ''}`));
+      for (const p of (camp.pending ?? []).filter(x => x.kind === 'recruit')) out.push(...recruitCard(camp, p.unit!, `WAITING until week ${p.until} · hire free${acceptBlock(camp, p) ? ` (can't hire: ${acceptBlock(camp, p)})` : ''}`));
       break;
     }
     case 'Forge': {
       out.push(`  Highest kit level ${gearMax(camp)} · ⚒ hones ${camp.hones ?? 0}`);
       { const t = camp.tickets.filter(x => x.kind === 'material').length, w = (camp.pending ?? []).filter(x => x.kind === 'material').length;
-        if (t || w) out.push(`  ⛏ Material tickets are pulled at the Mine (${t} ticket${t === 1 ? '' : 's'}, ${w} waiting to buy).`); } // D-0216
+        if (t || w) out.push(`  ⛏ Material tickets are pulled at the Mine (${t} ticket${t === 1 ? '' : 's'}, ${w} waiting to take).`); } // D-0216
       out.push('MATERIALS: ' + ((camp.materials ?? []).map(m => `${m.name} Lv ${m.level} ${stars(m.star)} (${m.traits.join(', ')}) · forge ${forgePrice(Math.min(m.level, gearMax(camp)), m.star)}g`).join(' · ') || 'none'));
       out.push('KITS (worn · spares)');
       for (const u of camp.roster.filter(x => !x.dead)) out.push(`  ${u.name} Lv ${u.level}: ${kitText(u.kit)}${(u.career?.locker ?? []).length ? ' · ' + u.career!.locker!.map(k => kitText(k)).join(' · ') : ''}`);
@@ -216,8 +216,8 @@ function shopScreen(camp: Campaign): string[] {
       break;
     case 'Mine': { // D-0216: pull material tickets here, like recruits at the Recruiting Hall
       out.push(...ticketsLine(camp, 'material'));
-      for (const p of (camp.pending ?? []).filter(x => x.kind === 'material')) out.push(`  WAITING until week ${p.until}: ${p.material!.name} Lv ${p.material!.level} ${stars(p.star)} · ${p.material!.traits.map(t => (TRAIT_EMOJI[t] ?? '') + t).join(' ')} · buy ${pendingPrice(camp, p)}g${acceptBlock(camp, p) ? ` (${acceptBlock(camp, p)})` : ''} · then the Forge: ${forgePrice(Math.min(p.material!.level, gearMax(camp)), p.star)}g`);
-      if ((camp.materials ?? []).length) out.push(`  Bought, at the Forge: ${camp.materials!.map(m => `${m.name} Lv ${m.level} ${stars(m.star)}`).join(' · ')}`);
+      for (const p of (camp.pending ?? []).filter(x => x.kind === 'material')) out.push(`  WAITING until week ${p.until}: ${p.material!.name} Lv ${p.material!.level} ${stars(p.star)} · ${p.material!.traits.map(t => (TRAIT_EMOJI[t] ?? '') + t).join(' ')} · take free · then the Forge: ${forgePrice(Math.min(p.material!.level, gearMax(camp)), p.star)}g`);
+      if ((camp.materials ?? []).length) out.push(`  Taken, at the Forge: ${camp.materials!.map(m => `${m.name} Lv ${m.level} ${stars(m.star)}`).join(' · ')}`);
       break;
     }
     case 'Prestige': {

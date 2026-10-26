@@ -26,7 +26,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 | Foes | Darkest Dungeon math, size classes, stars and tiered mods paid from a threat budget, fixed family rosters, engine-built packs, bosses as a frame plus one rule | [enemies.md](enemies.md) |
 | Checks | one named skill per check node, the best merc auto-picked, heads against a threshold | [quests.md](quests.md) |
 | Mercs | six stats, 31 battle and 11 check skills, 2 battle + 2 check to start, abilities from battle-skill levels 1, 2, 4, 7, 10, four equipped, traits, stress 0–100, twelve injuries | [mercs.md](mercs.md) |
-| Recruiting | tickets (gacha pulls with star floors), hire for gold; starters: 3 mercs, one a guaranteed 4★; a free generic ticket after the first quest | [base.md](base.md), [mercs.md](mercs.md) |
+| Recruiting | tickets (gacha pulls with star floors), hire free (D-0270); starters: 3 mercs, one a guaranteed 4★; a free generic ticket after the first quest | [base.md](base.md), [mercs.md](mercs.md) |
 | Gear | one bound kit per merc; its level caps coins; engine-rolled mods from material traits; Forge and Mine | [equipment.md](equipment.md) |
 | Economy and goal | gold from quest value budgets; every building a gold sink; Company Prestige tiers with deeds as the long-term goal | [base.md](base.md), [quests.md](quests.md) |
 | AI text | `gpt-6-luna`, one call per artifact; the engine owns numbers and menus, the AI writes cards, run lines and recruit flavor; no lines mid-fight | [ai.md](ai.md), [quests.md](quests.md) |
@@ -57,7 +57,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 2. **A balance pass from play**, starting from these known items:
    - attrition with no HP between fights: fight count, healing, boss size (findings);
    - the status numbers: token sizes, DoT potency at 25% of the hit, Lv 1 DoT rounding up 25%;
-   - hiring before level ups is cheaper, since the hire price follows the median level (E-0016);
+   - the ×1.6 sink scale (D-0264) was set while hiring still cost gold; with hiring free (D-0270) the Merchant must carry the sink: check its share in real play;
    - a per-family difficulty factor (findings); boss rules other than the killable source (D-0117);
    - Taunt, guard and control worth (findings); gear re-runs with kit caps (E-0013 C2, E-0012 calibration);
    - threat prices for the D-0206 mods and their `+` tiers (E-0012's sim);
@@ -154,5 +154,8 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0267: the designer's curve replaces D-0266: 1, 2, 4, 6, 9, 13, 20, 40, 80 on-level quests (time to grind before the foe power bump from Lv 4).
 - 2026-10-26, D-0268: foes are balanced by their own math and may cheat (not bound by the merc budget, coins or caps); the threat budget and enemies.md's principles bound them.
 - 2026-10-26, D-0269 (supersedes D-0268 in part): "nothing bullshit" means every spike has a counter; a foe may hit past the max-HP cap when it carries a readable counter (big two-space foes: huge hits, weak to stuns).
+- 2026-10-26, D-0270 (designer; the odds are Claude's): hiring and taking a pulled material are free; the Merchant is the gold sink, its ticket stars rolled on odds by Prestige tier (higher each tier, up to 5★).
+- 2026-10-26, D-0271 (designer): from Prestige IV at most one Short on the board (IV–VI Short, Medium, Medium); every board offers at least one ticket.
+- 2026-10-26, D-0272 (designer, real game): tickets (recruit, material, relic, captive) are likely the main quest reward, and selling them the main way to make gold.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

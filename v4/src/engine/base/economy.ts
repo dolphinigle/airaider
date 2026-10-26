@@ -51,7 +51,7 @@ export function buildingText(camp: Campaign, b: BuildingKey, at = lvl(camp, b)):
     case 'Tavern': return `−${B.calmStress} stress, ${slots(camp, 'Tavern', at)} seats a week (costs the merc's week)`;
     case 'Merchant': return `${stockSize(camp, at)} items a week`;
     case 'Forge': return `forge kits up to Lv ${gearMax(camp, at)}; hone`;
-    case 'Mine': return 'pull material tickets here: see the material, buy it or let it go'; // D-0216 → D-0236: it digs nothing
+    case 'Mine': return 'pull material tickets here: see the material, take it free or let it go'; // D-0216 → D-0236: it digs nothing
     case 'Training Hall': return 'level ups, free and mandatory before the week ends';
   }
 }
@@ -64,14 +64,13 @@ export const stockSize = (camp: Campaign, at = lvl(camp, 'Merchant')): number =>
 export const gearMax = (camp: Campaign, at = lvl(camp, 'Forge')): number => B.gearMax + B.gearMaxPer * (at - 1);
 export const mineRate = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineRate + B.mineRatePer * (at - 1);
 export const mineStar = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineStar + B.mineStarPer * (at - 1);
-/** Merchant stock stars rise ½★ at Tier V and again at VIII (E-0013 C2) */
-export const stockCapBonus = (camp: Campaign): number => 0.5 * B.stockCapTiers.filter(t => camp.tier >= t).length;
+/** D-0270: the Merchant's ticket star odds at a tier (1★..5★ weights; past the table, its last row) */
+export const stockOdds = (tier: number): number[] => B.stockStarOdds[Math.min(tier, B.stockStarOdds.length) - 1]!;
 
 // ------------------------------------------------------------ prices (D-0133, D-0155)
 
 export const treatPrice = (u: Unit): number => gs(B.treat * Pv(u.level));
 export const calmPrice = (u: Unit): number => gs(B.calm * Pv(u.level));
-export const hirePrice = (camp: Campaign, star: number): number => gs(B.hire * Pv(medianLevel(camp)) * curve(star));
 export const forgePrice = (kitLevel: number, star: number): number => gs(B.forge * Pv(kitLevel) * B.forgeStep ** (star - 1));
 export const honePrice = (kitLevel: number): number => gs(B.hone * Pv(kitLevel));
 export const shopPrice = (value: number): number => gs(value * B.merchantK);
@@ -93,7 +92,7 @@ export function tierUnlocks(tier: number): string[] {
     const top = odds[i]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1), prevTop = odds[j]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1);
     out.push(top > prevTop ? `${top}★ quests` : 'starred quests more often');
   }
-  if (B.stockCapTiers.includes(tier)) out.push('Merchant stock +½★');
+  if (tier > 1 && tier <= B.stockStarOdds.length) out.push('rarer Merchant stock'); // D-0270
   return out;
 }
 export interface PrestigeInfo { next: number; price: number; auto: boolean; deed: string; met: boolean; unlocks: string[]; title: string; block: string | null }

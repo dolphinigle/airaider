@@ -5,7 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-26
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0236, D-0249, D-0163]   # partial: D-0236's Medium and Long with squads of 4 at II; D-0249's board of three lengths for squads of 4; D-0163's Tier IV deed
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0271          # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

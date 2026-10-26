@@ -1,27 +1,19 @@
 // Pulling tickets: a recruit at the Recruiting Hall, a material at the Mine (base.md, D-0126, D-0163, D-0216). The pull shows what came out;
-// gold is still owed (hire / buy). A pulled one waits until the end of the next week; unpulled tickets keep (D-0163).
+// taking it is free (D-0270): hire the recruit or take the material, or let it go. A pulled one waits until the end of the next week; unpulled tickets keep (D-0163).
 
 import type { RngState } from '../rng';
 import type { Campaign, GameEvent, Pending, Unit } from '../types';
 import type { Race } from '../data/mercgen';
 import { newMerc, xpToNext } from '../campaign/career';
-import { materialValue, squadSize } from '../campaign/board';
+import { squadSize } from '../campaign/board';
 import * as T from '../text';
 import { materialRequest, recruitRequest } from '../text/ai';
 import { rollMaterial, rollPullStep, nextId } from './gear';
-import { beds, hirePrice } from './economy';
+import { beds } from './economy';
 
-/** a material's buy price = its value at its pulled star and level (D-0133) */
-export const buyPrice = (p: Pending): number => Math.max(1, Math.round(materialValue(p.material!.star, p.material!.level)));
 export const livingCount = (camp: Campaign): number => camp.roster.filter(u => !u.dead).length;
-/** too few mercs left for a squad (working: the lock-out rescue below) */
+/** too few mercs left for a squad (working: the Merchant's lock-out rescue) */
 export const shortHanded = (camp: Campaign): boolean => livingCount(camp) < squadSize(camp.tier);
-/** working: a wipe never locks the player out (base.md Merchant): short-handed and unable to pay, the hire is free */
-export function pendingPrice(camp: Campaign, p: Pending): number {
-  if (p.kind !== 'recruit') return buyPrice(p);
-  const price = hirePrice(camp, p.star);
-  return shortHanded(camp) && camp.gold < price ? 0 : price;
-}
 
 /** spend a ticket: the recruit (mercgen at Lv 1, D-0163) or the material comes out; facts rolled at quest creation hold (D-0160) */
 export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]): void {
@@ -42,7 +34,7 @@ export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]
     const facts = Object.fromEntries(Object.entries(f).map(([k, v]) => [k, String(v)]));
     recruitRequest(camp, u, { rng: snap, star, facts, found: t.generic ? null : t.line, fixed: false }); // step 4: name, description, image, skills (D-0114, D-0149)
     (camp.pending ??= []).push(p);
-    ev.push({ t: 'info', text: `🎟 The ticket pulls ${u.name}, a ${'★'.repeat(Math.floor(star))}${star % 1 ? '½' : ''} ${u.career!.info.race} ${u.career!.info.background.toLowerCase()}${(t.level ?? 1) > 1 ? ` with the XP for Lv ${t.level} (level up at the Training Hall)` : ''}. ${u.career!.line} Hire for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });
+    ev.push({ t: 'info', text: `🎟 The ticket pulls ${u.name}, a ${'★'.repeat(Math.floor(star))}${star % 1 ? '½' : ''} ${u.career!.info.race} ${u.career!.info.background.toLowerCase()}${(t.level ?? 1) > 1 ? ` with the XP for Lv ${t.level} (level up at the Training Hall)` : ''}. ${u.career!.line} Hire free or pass (waits until the end of week ${until}).` });
     return;
   }
   const deal: string[] = [];
@@ -50,28 +42,25 @@ export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]
   materialRequest(camp, m.id, m.traits.length, deal, t.generic ? null : t.line); // step 4: the AI picks the traits and names it (D-0143)
   const p: Pending = { id: nextId(camp), kind: 'material', until, material: m, star: m.star };
   (camp.pending ??= []).push(p);
-  ev.push({ t: 'info', text: `🎟 The ticket pulls ${m.name}: Lv ${m.level} ${'★'.repeat(Math.floor(m.star))}${m.star % 1 ? '½' : ''}, ${m.traits.join(', ')}. Buy for ${pendingPrice(camp, p)} gold (waits until the end of week ${until}).` });
+  ev.push({ t: 'info', text: `🎟 The ticket pulls ${m.name}: Lv ${m.level} ${'★'.repeat(Math.floor(m.star))}${m.star % 1 ? '½' : ''}, ${m.traits.join(', ')}. Take it free or let it go (waits until the end of week ${until}).` });
 }
 
 /** why the pending one can't be taken, or null */
 export function acceptBlock(camp: Campaign, p: Pending): string | null {
   if (p.kind === 'recruit' && livingCount(camp) >= beds(camp)) return `the Barracks are full (${beds(camp)} beds)`;
-  if (camp.gold < pendingPrice(camp, p)) return 'not enough gold';
   return null;
 }
 
-/** hire the recruit / buy the material */
+/** hire the recruit / take the material, free (D-0270) */
 export function accept(camp: Campaign, id: number, ev: GameEvent[]): void {
   const list = camp.pending ?? [], i = list.findIndex(p => p.id === id), p = list[i]!;
-  const price = pendingPrice(camp, p);
-  camp.gold -= price;
   list.splice(i, 1);
   if (p.kind === 'recruit') {
     camp.roster.push(p.unit!);
-    ev.push({ t: 'info', text: `🤝 ${p.unit!.name} joins the company for ${price} gold.` });
+    ev.push({ t: 'info', text: `🤝 ${p.unit!.name} joins the company.` });
   } else {
     (camp.materials ??= []).push(p.material!);
-    ev.push({ t: 'info', text: `⛏ Bought ${p.material!.name} for ${price} gold. It waits at the Forge.` });
+    ev.push({ t: 'info', text: `⛏ Took ${p.material!.name}. It waits at the Forge.` });
   }
 }
 

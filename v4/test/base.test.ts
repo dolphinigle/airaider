@@ -5,7 +5,7 @@ import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Choice, Command, GameState, Material, Stat, Unit } from '../src/engine/types';
 import {
-  calmPrice, forgePrice, hirePrice, prestigePrice, restock, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
+  calmPrice, forgePrice, prestigePrice, restock, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
 } from '../src/engine/base';
 import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
@@ -36,15 +36,12 @@ const open = (s: GameState, place: string | null): GameState => {
 const P_ = (L: number): number => 100 * (1 + 0.25 * (L - 1));
 
 describe('prices (base.md Prices, D-0133, D-0134, D-0155)', () => {
-  it('Infirmary 0.10 P, Tavern 0.25 P, hire 0.25 P(median) × 1.3^(2(★−1)), forge 0.3 P × 1.3^(★−1), all × 1.6 (D-0264); level ups free', () => {
+  it('Infirmary 0.10 P, Tavern 0.25 P, forge 0.3 P × 1.3^(★−1), all × 1.6 (D-0264); level ups and hiring free (D-0270)', () => {
     const k6 = 1.6;
     const s = fresh(1), k = camp(s), u = k.roster[0]!;
     u.level = 5;
     expect(treatPrice(u)).toBe(Math.round(0.1 * P_(5) * k6));
     expect(calmPrice(u)).toBe(Math.round(0.25 * P_(5) * k6));
-    for (const x of k.roster) x.level = 3;
-    expect(hirePrice(k, 1)).toBe(Math.round(0.25 * P_(3) * k6));
-    expect(hirePrice(k, 3)).toBe(Math.round(0.25 * P_(3) * 1.3 ** 4 * k6));
     expect([forgePrice(5, 1), forgePrice(5, 3), forgePrice(5, 5)]).toEqual([60, 101, 171].map(x => Math.round(x * k6 + (x === 101 ? 0.1 : 0)) ));
   });
   it('Prestige 0.12 P(top) × 1.4^(tier−2): II 18 at top Lv 3, V 66 at Lv 5 (base.md)', () => {
@@ -163,10 +160,9 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     expect(u.level).toBe(1);
     expect(p.star).toBeGreaterThanOrEqual(1.5);
     expect(camp(s).tickets).toHaveLength(3); // the others keep
-    const price = hirePrice(camp(s), p.star);
     s = doCmd(s, { t: 'accept', pending: p.id });
     expect(camp(s).roster).toHaveLength(4);
-    expect(camp(s).gold).toBe(1000 - price);
+    expect(camp(s).gold).toBe(1000); // hiring is free (D-0270)
     s = doCmd(s, { t: 'pull', ticket: 0 });
     s = open(s, null);
     s = doCmd(s, { t: 'continue' }); // end week 1: it waits through week 2
@@ -176,7 +172,7 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     expect(camp(s).pending).toHaveLength(0);
     expect(camp(s).tickets.filter(x => x.kind === 'recruit')).toHaveLength(2); // the Mine adds material tickets
   });
-  it('the Mine pulls material tickets like the Recruiting Hall (D-0216): pull, see it, buy or let go; the Forge only forges', () => {
+  it('the Mine pulls material tickets like the Recruiting Hall (D-0216): pull, see it, take it free or let it go (D-0270); the Forge only forges', () => {
     let s = shop(12, 1000);
     const k = camp(s);
     k.tickets = [makeTicket(s.rng, 'material', 1.5, 3, 'Mine'), makeTicket(s.rng, 'recruit', 1, 1, null), makeTicket(s.rng, 'material', 1, 2, 'Mine')];
@@ -193,10 +189,12 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     expect(p.until).toBe(camp(s).week + 1);
     expect(camp(s).tickets).toHaveLength(2); // the others keep
     const buy = choices(s).find(c => c.cmd.t === 'accept' && c.cmd.pending === p.id)!;
-    expect(buy.label).toMatch(/^Buy .* for \d+ gold$/);
+    expect(buy.label).toMatch(/^Take .* \(free\)$/);
     expect(has(s, c => c.cmd.t === 'dismiss' && c.cmd.pending === p.id)).toBe(true);
+    const gold = camp(s).gold;
     s = doCmd(s, buy.cmd);
     expect(camp(s).materials!.map(m => m.id)).toContain(p.material!.id);
+    expect(camp(s).gold).toBe(gold);
     s = open(s, 'Forge');
     expect(has(s, c => c.cmd.t === 'forge' && c.cmd.material === p.material!.id)).toBe(true);
   });
@@ -222,6 +220,20 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     k.buildings.Merchant = 3;
     restock(s.rng, k);
     expect(k.stock).toHaveLength(8);
+  });
+  it('the Merchant\'s ticket stars rise with the Prestige tier (D-0270): 1★–3★ at I, up to 5★ late, the average climbing every tier', () => {
+    const s = fresh(9), k = camp(s);
+    k.buildings.Merchant = 4;
+    const avg: number[] = [];
+    for (let tier = 1; tier <= 10; tier++) {
+      k.tier = tier;
+      const st: number[] = [];
+      for (let i = 0; i < 300; i++) { restock(s.rng, k); for (const it of k.stock!.slice(1)) if (it.ticket) st.push(it.ticket.star); }
+      if (tier === 1) expect(Math.max(...st)).toBe(3);
+      if (tier === 10) { expect(Math.max(...st)).toBe(5); expect(Math.min(...st)).toBeGreaterThanOrEqual(2); }
+      avg.push(st.reduce((a, b) => a + b, 0) / st.length);
+    }
+    for (let i = 1; i < avg.length; i++) expect(avg[i]!).toBeGreaterThan(avg[i - 1]!);
   });
   it('a wipe never locks the player out: short-handed and broke, the plain ticket and its hire are free (working)', () => {
     let s = shop(10, 10);

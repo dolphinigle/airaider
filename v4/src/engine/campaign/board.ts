@@ -70,10 +70,11 @@ export const rollQuestStar = (r: RngState, tier: number): number => {
   return 1 + R.weighted(r, w.map((_, i) => i), i => w[i]!);
 };
 /** squads of 3: three Short quests (D-0173); squads of 4: one Short, one Medium, one Marathon, dealt to the board's levels at random (D-0245) */
-/** D-0249 → D-0260: a squad of 4 deals Short, Medium and Marathon; a length the tier hasn't opened is dealt as a Short */
+/** D-0249 → D-0260 → D-0271: a squad of 4 deals Short, Medium and Marathon; once Medium opens it is the norm (at most one Short), so a
+ *  Marathon not yet open is dealt as a Medium; before Medium opens, all Shorts */
 export function boardLengths(r: RngState, size: number, tier: number = 99): QuestLength[] {
-  if (size <= 3) return ['Short', 'Short', 'Short'];
-  return R.shuffle(r, ['Short', tier >= C.mediumTier ? 'Medium' : 'Short', tier >= C.marathonTier ? 'Marathon' : 'Short'] as QuestLength[]);
+  if (size <= 3 || tier < C.mediumTier) return ['Short', 'Short', 'Short'];
+  return R.shuffle(r, ['Short', 'Medium', tier >= C.marathonTier ? 'Marathon' : 'Medium'] as QuestLength[]);
 }
 
 const GOOD: TokenKind[] = ['strength', 'block', 'dodge', 'blessed', 'keen', 'haste'];
@@ -101,7 +102,7 @@ export function plainTicket(r: RngState, kind: Ticket['kind'], star: number, lev
   return { ...t, line, generic: true };
 }
 
-export interface QuestSpec { level: number; star?: number; length?: QuestLength; beside?: Quest[] } // beside: quests on the same new board
+export interface QuestSpec { level: number; star?: number; length?: QuestLength; beside?: Quest[]; ticket?: boolean } // beside: quests on the same new board; ticket: at least one (D-0271)
 
 /** a quest: line, ??? roll, checks with their outcomes, the value split into tickets and gold (quests.md) */
 export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
@@ -133,7 +134,7 @@ export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
   const roll = (): Ticket => makeTicket(r, R.chance(r, C.recruitShare) ? 'recruit' : 'material', tStar, L, place.name);
   const tickets: { t: Ticket; boss: boolean }[] = [];
   if (lineShape(length, L).boss) tickets.push({ t: roll(), boss: true });
-  if (R.chance(r, C.drop[length]! + C.dropStar * (star - 1))) tickets.push({ t: roll(), boss: false });
+  if (R.chance(r, C.drop[length]! + C.dropStar * (star - 1)) || (spec.ticket && !tickets.length)) tickets.push({ t: roll(), boss: false });
   const total = (): number => tickets.reduce((s, x) => s + ticketValue(x.t), 0);
   while (total() > C.ticketCap * V) { // downgrade the highest, then drop the extra ticket (E-0013 C2)
     const hi = [...tickets].sort((a, b) => b.t.star - a.t.star)[0]!;
@@ -207,19 +208,25 @@ export function boardLevels(camp: Campaign): number[] {
 
 export function newBoard(r: RngState, camp: Campaign): Quest[] {
   const levels = boardLevels(camp), lengths = boardLengths(r, squadSize(camp.tier), camp.tier);
-  const board: Quest[] = [];
-  levels.slice(0, C.board).forEach((level, i) => board.push(makeQuest(r, camp, { level, length: lengths[i], beside: board })));
-  const next = camp.tier + 1;
+  const board: Quest[] = [], specs: QuestSpec[] = [];
+  levels.slice(0, C.board).forEach((level, i) => { specs.push({ level, length: lengths[i] }); board.push(makeQuest(r, camp, { ...specs[i]!, beside: board })); });
+  const next = camp.tier + 1, deedOpen = next >= 4 && next <= 10 && !deedMet(camp, next);
   retagDeeds(camp);
-  if (next >= 4 && next <= 10 && !deedMet(camp, next)) {
+  if (deedOpen) {
     const offered = board.some(q => q.deed) || !!camp.reserve?.deed;
     if (!offered && camp.week - camp.deedWeek >= C.deedEvery) { // a deed quest at least every 2 weeks (D-0134)
       const i = R.int(r, 0, board.length - 1);
-      board[i] = makeQuest(r, camp, { ...deedSpec(next, levels[i]!, camp.tier), beside: board.filter((_, k) => k !== i) });
+      specs[i] = deedSpec(next, levels[i]!, camp.tier);
+      board[i] = makeQuest(r, camp, { ...specs[i]!, beside: board.filter((_, k) => k !== i) });
       board[i]!.deed = true;
     }
-    if (board.some(q => q.deed)) camp.deedWeek = camp.week;
   }
+  if (!board.some(q => q.tickets.length)) { // D-0271: at least one quest on the board offers a ticket; re-deal a quest that isn't the deed
+    const free = board.map((_, k) => k).filter(k => !board[k]!.deed), at = free.length ? free : board.map((_, k) => k);
+    const i = R.pick(r, at); // makeQuest tags the deed itself; a forced deed's spec keeps it one
+    board[i] = makeQuest(r, camp, { ...specs[i]!, ticket: true, beside: board.filter((_, k) => k !== i) });
+  }
+  if (deedOpen && board.some(q => q.deed)) camp.deedWeek = camp.week;
   board.forEach((q, i) => { q.slot = i + 1; questRequest(camp, q); }); // step 4: each card wants its AI text (quests.md Text)
   return board;
 }

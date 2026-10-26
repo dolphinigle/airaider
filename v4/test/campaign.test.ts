@@ -71,15 +71,25 @@ describe('the board (quests.md, D-0122)', () => {
       expect(q.expires).toBeLessThanOrEqual(3);
     }
   });
-  it('squads of 4: Shorts until IV, a Medium from IV, a Marathon from VII (D-0260); III: 3★ appears, never 4★', () => {
+  it('squads of 4: Shorts until IV, then at most one Short (two Mediums from IV, D-0271), a Marathon from VII (D-0260); III: 3★ appears, never 4★', () => {
     const qs = quests(3, [1, 2, 6], 80);
     expect(qs.every(q => q.size === 4)).toBe(true);
     for (let i = 0; i < qs.length; i += 3) if (!qs.slice(i, i + 3).some(q => q.deed)) expect(qs.slice(i, i + 3).map(q => q.length)).toEqual(['Short', 'Short', 'Short']);
-    expect(boardLengths(seedRng(1), 4, 4).sort()).toEqual(['Medium', 'Short', 'Short']);
+    expect(boardLengths(seedRng(1), 4, 4).sort()).toEqual(['Medium', 'Medium', 'Short']);
     expect(boardLengths(seedRng(1), 4, 7).sort()).toEqual(['Marathon', 'Medium', 'Short']);
     expect(boardLengths(seedRng(1), 3, 9)).toEqual(['Short', 'Short', 'Short']);
     expect(qs.some(q => q.star === 3)).toBe(true);
     expect(qs.every(q => q.star <= 3)).toBe(true);
+  });
+  it('every board offers at least one ticket (D-0271); from IV at most one Short', () => {
+    for (let seed = 1; seed <= 60; seed++) for (const tier of [1, 3, 4, 6, 8]) {
+      const s = fresh(seed), k = camp(s);
+      k.tier = tier; k.week = 2; k.deedWeek = 2;
+      const b = newBoard(s.rng, k);
+      expect(b.some(q => q.tickets.length > 0)).toBe(true);
+      for (const q of b) if (q.deed) expect(deedFits(tier + 1, q)).toBe(true); // the ticket re-deal never leaves a false deed tag
+      if (tier >= 4) expect(b.filter(q => q.length === 'Short').length).toBeLessThanOrEqual(1);
+    }
   });
   it('node lines follow the length and grow with the level (D-0245); ??? is a fight or a check, hidden', () => {
     expect(questLine('Short', 3)).toEqual(['fight', 'check', 'fight']);

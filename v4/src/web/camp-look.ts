@@ -14,12 +14,12 @@ export interface BDef { key: BKey; name: string; icon: string; blurb: string; wo
 export const BUILDINGS: BDef[] = [
   { key: 'board', name: 'Notice Board', icon: '📜', blurb: 'Three quests a week and the reserve slot.', words: /^(plan|reserve|skipquest)\b|quest|board/ },
   { key: 'barracks', name: 'Barracks', icon: '🛏', blurb: 'The roster. Beds cap how many mercs the company keeps.', words: /barrack|bed|dismiss|equip|loadout/ },
-  { key: 'recruit', name: 'Recruiting Hall', icon: '🎟', blurb: 'Spend a recruit ticket, meet the recruit, pay to hire.', words: /recruit|hire|pull|ticket/ },
+  { key: 'recruit', name: 'Recruiting Hall', icon: '🎟', blurb: 'Spend a recruit ticket, meet the recruit, hire free.', words: /recruit|hire|pull|ticket/ },
   { key: 'infirmary', name: 'Infirmary', icon: '⚕', blurb: 'Treat one injury for gold and the merc’s week.', words: /infirm|treat|injur/ },
   { key: 'tavern', name: 'Tavern', icon: '🍺', blurb: 'A big stress drop for gold and the merc’s week.', words: /tavern|drink/ },
-  { key: 'merchant', name: 'Merchant', icon: '🛒', blurb: 'Weekly stock: low-tier tickets and more.', words: /merchant|buy|sell|stock|wares/ },
+  { key: 'merchant', name: 'Merchant', icon: '🛒', blurb: 'Weekly stock: rarer tickets each Prestige tier.', words: /merchant|buy|sell|stock|wares/ },
   { key: 'forge', name: 'Forge', icon: '⚒', blurb: 'Forge a material into gear; upgrade gear.', words: /forge|gear|craft|upgrade|smith/ },
-  { key: 'mine', name: 'Mine', icon: '⛏', blurb: 'Spend a material ticket, see the material, pay to buy it; also digs material tickets every week.', words: /\bmine\b|dig/ },
+  { key: 'mine', name: 'Mine', icon: '⛏', blurb: 'Spend a material ticket, see the material, take it free.', words: /\bmine\b|dig/ },
   { key: 'training', name: 'Training Hall', icon: '⚔', blurb: 'Level ups, for gold. A level up takes no week.', words: /^levelup\b|level|train/ },
   { key: 'prestige', name: 'Company Prestige', icon: '🚩', blurb: 'The tier ladder: gold plus a deed.', words: /prestige|tier|deed/ },
 ];

@@ -43,7 +43,7 @@ export function Hub({ camp, cs, m, onPick, onCmds, onSheet, local, setLocal }: {
   const living = camp.roster.filter(u => !u.dead);
   const ready = living.filter(u => levelsReady(u) > 0).length;
   const booked = (a: string): number => living.filter(u => camp.actions?.[u.id] === a).length;
-  // the Mine's work you can do now (D-0216): a material ticket to pull, a pulled material you can buy; the Forge's: a material whose forge fee you have
+  // the Mine's work you can do now (D-0216): a material ticket to pull, a pulled material you can take; the Forge's: a material whose forge fee you have
   const forgeFee = (m: { level: number; star: number }): number => forgePrice(Math.min(m.level, gearMax(camp)), m.star);
   const mineTix = camp.tickets.filter(x => x.kind === 'material').length, mineWait = (camp.pending ?? []).filter(p => p.kind === 'material').length;
   const mineBuy = (camp.pending ?? []).filter(p => p.kind === 'material' && !acceptBlock(camp, p)).length;

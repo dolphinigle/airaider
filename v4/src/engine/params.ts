@@ -239,10 +239,11 @@ export const P = {
     treat: 0.1,                         // Infirmary: treat one injury, 0.10 P(merc level)
     calm: 0.25, calmStress: 50,         // Tavern: −50 stress, 0.25 P(merc level)
     sinkScale: 1.6,                     // D-0264: level ups are free; the 39% of spending they took moves onto every other price (×1/(1 − 0.39))
-    hire: 0.25,                         // hire 0.25 P(median roster level) × 1.3^(2(★−1))
     pullSteps: [[0, 60], [0.5, 25], [1, 10], [1.5, 5]] as [number, number][], // a pull: the floor + ½★ steps (E-0013 C2 working)
     merchantK: 2, stock: 4, stockPer: 2, // Merchant: 2 × value; 4 items, +2 per level
-    stockRecruitCap: 2, stockMaterialCap: 1.5, stockCapTiers: [5, 8] as number[], // stock stars ≤ 2★ / 1.5★, +½★ at Tier V and VIII (E-0013 C2)
+    // D-0270 working: the Merchant's ticket stars by tier I..X+ (1★..5★ weights); each tier makes higher stars likelier
+    stockStarOdds: [[45, 40, 15, 0, 0], [35, 40, 20, 5, 0], [25, 40, 25, 10, 0], [15, 35, 32, 15, 3], [10, 30, 33, 20, 7],
+      [5, 25, 35, 25, 10], [0, 20, 35, 30, 15], [0, 15, 30, 35, 20], [0, 10, 30, 35, 25], [0, 5, 25, 40, 30]] as number[][],
     stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
     honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
     stockMaterialLevelPerTier: 2, // D-0242 working: the Merchant sells material tickets up to Lv 2 per Prestige tier

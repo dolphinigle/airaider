@@ -17,23 +17,23 @@ import * as T from '../text';
 import { kitRequest } from '../text/ai';
 import { skillWithAttr } from '../coins';
 import {
-  BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, hirePrice, honePrice, lvl, medianLevel, mineRate, mineStar,
-  prestigeInfo, prestigePrice, shopPrice, slots, stockCapBonus, stockSize, titleOf, treatPrice, upgradeBlock, upgradePrice,
+  BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, honePrice, lvl, medianLevel, mineRate, mineStar,
+  prestigeInfo, prestigePrice, shopPrice, slots, stockOdds, stockSize, titleOf, treatPrice, upgradeBlock, upgradePrice,
 } from './economy';
 import { hone, honeChance, kitModsText, makeKit, wear, wearNew } from './gear';
-import { accept, acceptBlock, dismiss, expirePending, livingCount, pendingPrice, pull, shortHanded } from './recruit';
+import { accept, acceptBlock, dismiss, expirePending, livingCount, pull, shortHanded } from './recruit';
 
 export * from './economy';
 export { forgePreview, honeChance, kitModPool, kitModsText, mercFit, type ForgePreview } from './gear';
-export { pendingPrice, acceptBlock, livingCount, shortHanded } from './recruit';
+export { acceptBlock, livingCount, shortHanded } from './recruit';
 
 /** an item's price; working (a wipe never locks the player out, base.md): short-handed, with no recruit ticket and no gold for the
- *  plain ticket plus its hire, the Merchant's plain 1★ recruit ticket is free */
+ *  plain ticket, the Merchant's plain 1★ recruit ticket is free (hiring is free, D-0270) */
 export function itemPrice(camp: Campaign, i: number): number {
   const it = camp.stock![i]!;
   const plain = i === 0 && it.ticket?.kind === 'recruit' && it.ticket.star === 1;
   if (plain && shortHanded(camp) && !camp.tickets.some(t => t.kind === 'recruit') && !(camp.pending ?? []).some(p => p.kind === 'recruit')
-    && camp.gold < it.price + hirePrice(camp, 1)) return 0;
+    && camp.gold < it.price) return 0;
   return it.price;
 }
 
@@ -58,9 +58,9 @@ export function ensureBase(camp: Campaign): void {
   }
 }
 
-/** the Merchant's weekly stock: always one plain 1★ recruit ticket; recruit tickets ≤ 2★, materials ≤ 1.5★ (+½★ at V and VIII); rarely a hone */
+/** the Merchant's weekly stock: always one plain 1★ recruit ticket; the rest on the tier's star odds, rarer each tier (D-0270); rarely a hone */
 export function restock(r: RngState, camp: Campaign): void {
-  const L = medianLevel(camp), bonus = stockCapBonus(camp);
+  const L = medianLevel(camp), odds = stockOdds(camp.tier);
   const ML = Math.min(L, B.stockMaterialLevelPerTier * camp.tier); // D-0242: Prestige caps the level of material tickets sold
   const item = (kind: 'recruit' | 'material', star: number): ShopItem => {
     const lv = ML; // D-0263: recruit tickets take the material level rule (median, capped by the tier, D-0242)
@@ -69,8 +69,8 @@ export function restock(r: RngState, camp: Campaign): void {
   };
   const stock: ShopItem[] = [item('recruit', 1)]; // a wipe never locks the player out (base.md)
   for (let i = 1; i < stockSize(camp); i++) {
-    const kind = R.chance(r, 0.5) ? 'recruit' : 'material', cap = (kind === 'recruit' ? B.stockRecruitCap : B.stockMaterialCap) + bonus;
-    stock.push(item(kind, 1 + 0.5 * R.int(r, 0, Math.round((cap - 1) * 2))));
+    const kind = R.chance(r, 0.5) ? 'recruit' : 'material';
+    stock.push(item(kind, 1 + R.weighted(r, odds.map((_, k) => k), k => odds[k]!)));
   }
   if (stock.length > 1 && R.chance(r, B.stockHone)) stock[R.int(r, 1, stock.length - 1)] = { kind: 'hone', price: shopPrice(B.honeValue * Pv(L)) }; // D-0156
   camp.stock = stock;
@@ -232,7 +232,7 @@ function pendingChoices(camp: Campaign, kind: 'recruit' | 'material'): Choice[] 
   const out: Choice[] = [];
   for (const p of (camp.pending ?? []).filter(x => x.kind === kind)) {
     const what = kind === 'recruit' ? `${p.unit!.name} (${stars(p.star)})` : `${p.material!.name} (Lv ${p.material!.level} ${stars(p.star)})`;
-    if (!acceptBlock(camp, p)) out.push({ id: `h${p.id}`, label: `${kind === 'recruit' ? 'Hire' : 'Buy'} ${what} for ${pendingPrice(camp, p)} gold`, group: 'pending', cmd: { t: 'accept', pending: p.id } });
+    if (!acceptBlock(camp, p)) out.push({ id: `h${p.id}`, label: `${kind === 'recruit' ? 'Hire' : 'Take'} ${what} (free)`, group: 'pending', cmd: { t: 'accept', pending: p.id } });
     out.push({ id: `x${p.id}`, label: `Let ${what} go`, group: 'pending', cmd: { t: 'dismiss', pending: p.id } });
   }
   return out;

@@ -209,7 +209,7 @@ export function campaignPick(s: GameState, cs: Choice[], mem: AutoMem): Choice |
         ?? by(c => c.cmd.t === 'levelUp')
         ?? by(c => c.cmd.t === 'prestige' && n >= squadSize(k.tier + 1) + BENCH) // a bench before bigger squads
         ?? by(c => c.cmd.t === 'pull' && (room || (k.tickets[c.cmd.ticket]?.kind === 'material')))
-        ?? by(c => c.cmd.t === 'accept' && (k.pending?.find(p => p.id === (c.cmd as { pending: number }).pending)?.kind === 'material' || room) && spare(c, 5))
+        ?? by(c => c.cmd.t === 'accept' && (k.pending?.find(p => p.id === (c.cmd as { pending: number }).pending)?.kind === 'material' || room))  // free (D-0270)
         ?? by(c => c.cmd.t === 'buy' && /recruit ticket ≥★ /.test(c.label) && n < Math.min(ROSTER_AIM, beds(k)) && !k.tickets.some(t => t.kind === 'recruit') && !(k.pending ?? []).some(p => p.kind === 'recruit') && spare(c, 30))
         ?? by(c => c.cmd.t === 'upgrade' && c.cmd.building === 'Barracks' && n >= beds(k) - 1 && n < ROSTER_AIM + 2 && spare(c, 0))
         ?? by(c => c.cmd.t === 'buy' && /material ticket/.test(c.label) && k.gold - priceIn(c) >= 150 && !(k.materials ?? []).length)
