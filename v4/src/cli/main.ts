@@ -14,6 +14,7 @@ import { settle, type AiOptions, type RecruitSkills } from '../ai/index';
 import { logToFile, nodeTransport } from '../ai/node';
 import { PROVIDERS, isProvider } from '../ai/providers';
 import { ailog, recruitLab, renderPrompts } from './ailab';
+import { seedSearch } from './seeds';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
@@ -223,8 +224,9 @@ async function main(): Promise<void> {
     case 'ailog': ailog(flags); return;
     case 'prompts': renderPrompts(flags); return;
     case 'recruits': await recruitLab(flags, AI); return;
+    case 'seeds': seedSearch(flags); return;
     default:
-      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info [ability name | aN | eK] | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet|haiku] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet, haiku = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider luna|sonnet|haiku]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info [ability name | aN | eK] | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet|haiku] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet, haiku = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider luna|sonnet|haiku]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them\n       | seeds [--star 4] [--race wolfkin] [--gender man|woman] [--skill Two-handed] [--talent STR] [--trait Strong] [--from 1] [--to N] [--n 10]: campaign seeds whose starting squad has such a merc (comma lists: all of them)');
   }
 }
 

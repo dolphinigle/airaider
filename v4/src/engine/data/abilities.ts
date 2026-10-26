@@ -640,6 +640,12 @@ export const ability = (id0: string): Ability => {
   if (!a) throw new Error('no ability ' + id);
   return JSON.parse(JSON.stringify(a)) as Ability; // callers get their own copy
 };
+/** the catalog's own card, not a copy: for reading only (hot paths like the merc roll, where a copy per lookup was most of the cost) */
+export const abilityRef = (id0: string): Readonly<Ability> => {
+  const id = abilityId(id0), a = ABILITIES[id];
+  if (!a) throw new Error('no ability ' + id);
+  return a;
+};
 export const skillAbilities = (skill: string): Ability[] => (SKILL_ABILITIES[skill] ?? []).map(ability);
 
 // ============================================================ card classes (shared by mercgen, foes, mods)

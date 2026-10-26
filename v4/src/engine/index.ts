@@ -10,6 +10,7 @@ import { unitHooks } from './data/hooks';
 import { order } from './fight/core';
 import type { Choice, Command, FightKind, GameEvent, GameState, NewGameOpts, Skirmish, StepResult, Unit } from './types';
 import { campaignChoices, campaignStep, newCampaign } from './campaign';
+import { starters } from './campaign/career';
 import { autoPrestige } from './base';
 import { applyAiText, pruneAi } from './text/ai';
 
@@ -42,6 +43,8 @@ export const FIGHT_KINDS: FightKind[] = ['hallway', 'room', 'boss'];
 export const FAMILIES = FAMILY_NAMES;
 
 export const newGame = (opts: NewGameOpts): GameState => start(opts).state;
+/** a campaign seed's starting squad, as newGame rolls it (the starters are the first draw), without the rest of the campaign: for seed search */
+export const startingSquad = (seed: number): Unit[] => starters(seedRng(seed));
 
 /** newGame plus the events of the first fight up to the first merc decision (foes may act first) */
 export function start(opts: NewGameOpts): StepResult {

@@ -6,7 +6,7 @@
 import type { Ability, DamageType, Rank, Stat, Stats, Unit, WeaponStyle } from '../types';
 import { P } from '../params';
 import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
-import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, abilityId, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
+import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, abilityId, abilityRef, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
 import { applyMods, fitMods, modOffer, rollModCount } from './abilityMods';
 import { mercHpRaw, roundMaxHp } from './hp';
 import { BODY_LEAN, TRAITS, starWeights, traitsOf, type TraitDef } from './traits';
@@ -157,17 +157,17 @@ function deal(rng: RngState, pool: string[], n: number, w: (s: string) => number
  *  the skill's star (capped at what the offer can fit together) and an offer of count + 3 fitting mod names. Fixed draw order: the bases, then per base its count and offer. */
 export const ABILITY_DEAL = 12;
 export function rollSkillDeal(rng: RngState, skill: string, skillStar: number): DealtAbility[] {
-  const ids = shuffle(rng, deal(rng, SKILL_ABILITIES[skill] ?? [], ABILITY_DEAL, id => Math.max(0.001, dealWeight(skillStar, ability(id).star ?? 1))));
+  const ids = shuffle(rng, deal(rng, SKILL_ABILITIES[skill] ?? [], ABILITY_DEAL, id => Math.max(0.001, dealWeight(skillStar, abilityRef(id).star ?? 1))));
   return ids.map(id => {
-    const n = rollModCount(rng, skillStar), offer = modOffer(rng, ability(id), n);
-    return { id, take: fitMods(seedRng(0), ability(id), offer, n, offer).length, offer }; // at most what fits together from the offer (family limits), drawing nothing
+    const n = rollModCount(rng, skillStar), offer = modOffer(rng, abilityRef(id), n);
+    return { id, take: fitMods(seedRng(0), abilityRef(id), offer, n, offer).length, offer }; // at most what fits together from the offer (family limits), drawing nothing
   });
 }
 /** the skill's 0-cooldown attack bases among `ids` (D-0104: a weapon or magic skill's first ability) */
-export const zeroCdBases = (ids: string[]): string[] => ids.filter(id => isZeroCdAttack(ability(id)));
+export const zeroCdBases = (ids: string[]): string[] => ids.filter(id => isZeroCdAttack(abilityRef(id)));
 /** D-0281: a card usable only from Stealth needs a card in the kit that hides you */
-export const needsHide = (id: string): boolean => { const o = ability(id).cost?.only; return o?.k === 'selfHas' && o.status === 'stealth'; };
-export const hidesYou = (id: string): boolean => { const a = ability(id); return a.effects.some(e => e.k === 'state' && e.state === 'stealth' && (e.to === 'self' || a.target.side === 'self')); };
+export const needsHide = (id: string): boolean => { const o = abilityRef(id).cost?.only; return o?.k === 'selfHas' && o.status === 'stealth'; };
+export const hidesYou = (id: string): boolean => { const a = abilityRef(id); return a.effects.some(e => e.k === 'state' && e.state === 'stealth' && (e.to === 'self' || a.target.side === 'self')); };
 /** a card the kit can use once it holds `have`: an only-from-Stealth card comes after a card that hides you (unlock order, D-0244) */
 export const usableAfter = (id: string, have: string[]): boolean => !needsHide(id) || have.some(hidesYou);
 /**
@@ -175,7 +175,7 @@ export const usableAfter = (id: string, have: string[]): boolean => !needsHide(i
  * from each offer; a weapon or magic skill's first is a 0-cd attack (D-0104: from the deal, else from the skill's bases) and stays 0-cd.
  */
 export function pickFromDeal(rng: RngState, skill: string, skillStar: number, dl: DealtAbility[]): PrerolledAbility[] {
-  const pool = dl.map(d => d.id), out: PrerolledAbility[] = [], w = (id: string) => Math.max(0.001, dealWeight(skillStar, ability(id).star ?? 1));
+  const pool = dl.map(d => d.id), out: PrerolledAbility[] = [], w = (id: string) => Math.max(0.001, dealWeight(skillStar, abilityRef(id).star ?? 1));
   for (let i = 0; i < ABILITY_LEVELS.length; i++) {
     let src = pool;
     if (i === 0 && isWM(skill)) { const z = zeroCdBases(pool); src = z.length ? z : zeroCdBases(SKILL_ABILITIES[skill] ?? []); if (!src.length) src = pool; }
@@ -185,7 +185,7 @@ export function pickFromDeal(rng: RngState, skill: string, skillStar: number, dl
     else { const hide = (SKILL_ABILITIES[skill] ?? []).filter(id => hidesYou(id) && !have.includes(id)); if (hide.length) src = hide; }
     const id = weighted(rng, src, w), d = dl.find(x => x.id === id);
     if (pool.includes(id)) pool.splice(pool.indexOf(id), 1);
-    out.push({ id, at: ABILITY_LEVELS[i]!, mods: d ? fitMods(rng, ability(id), d.offer, d.take, [], { zeroCd: i === 0 && isWM(skill) }) : [] });
+    out.push({ id, at: ABILITY_LEVELS[i]!, mods: d ? fitMods(rng, abilityRef(id), d.offer, d.take, [], { zeroCd: i === 0 && isWM(skill) }) : [] });
   }
   return out;
 }
