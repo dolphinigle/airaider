@@ -43,7 +43,7 @@ export const BAD_TOKENS = new Set<TokenKind>(['weak', 'cursed', 'vulnerable', 's
 /** ⏱ tokens: one copy goes at the holder's turn start (D-0170 → D-0194) */
 export const TIMED_TOKENS = new Set<TokenKind>(['stun', 'haste', 'slow', 'physicalVuln', 'fireVuln', 'frostVuln', 'lightningVuln', 'chaosVuln', 'festering', 'grappled']);
 export const OPPOSITE: Partial<Record<TokenKind, TokenKind>> = { strength: 'weak', weak: 'strength', blessed: 'cursed', cursed: 'blessed', block: 'vulnerable', vulnerable: 'block', haste: 'slow', slow: 'haste' };
-export const BAD_STATES = new Set<StateKind>(['marked']);
+export const BAD_STATES = new Set<StateKind>(['marked', 'dread']);
 export const BAD_STACKS = new Set<StackKind>(['bleed', 'poison', 'burn', 'chilled', 'shocked']);
 export const AILMENTS = new Set<StackKind>(['bleed', 'poison', 'burn']);
 export const STACK_TYPE: Record<StackKind, DamageType | null> = { bleed: 'Physical', poison: 'Chaos', burn: 'Fire', chilled: 'Frost', shocked: 'Lightning', regen: null };
@@ -61,7 +61,7 @@ export const STATUS_WORD: Record<StatusKey, string> = {
   ward: 'Ward', stun: 'Stun', haste: 'Haste', slow: 'Slow', physicalVuln: 'Physical Vulnerability', fireVuln: 'Fire Vulnerability', frostVuln: 'Frost Vulnerability',
   lightningVuln: 'Lightning Vulnerability', chaosVuln: 'Chaos Vulnerability', festering: 'Festering', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled',
   empowered: 'Empowered', lingering: 'Lingering', echo: 'Echo', riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech',
-  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', bleed: 'Bleed', poison: 'Poison',
+  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', dread: 'Dread', bleed: 'Bleed', poison: 'Poison',
   burn: 'Burn', chilled: 'Chilled', shocked: 'Shocked', regen: 'Regen',
 };
 export const statusEmoji = (k: StatusKey): string => (isToken(k) ? TOKEN_EMOJI[k] : isState(k) ? STATE_EMOJI[k] : STACK_EMOJI[k as StackKind]);

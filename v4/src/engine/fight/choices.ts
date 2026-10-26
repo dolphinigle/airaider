@@ -67,10 +67,14 @@ export function mercChoices(c: Ctx, u: Unit): Choice[] {
   let n = 0;
   for (const o of abilityOptions(c, u)) {
     const ab = atRank(c, u, o.ab);
-    const names = o.ts.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name + (c.f.units[id]!.corpse ? ' (corpse)' : ''))).join(', ');
+    const names = ab.target.pick === 'random' ? 'a random foe' : o.ts.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name + (c.f.units[id]!.corpse ? ' (corpse)' : ''))).join(', ');
     const allyNames = o.ally && o.ab.rider?.target.side !== 'self' ? ' + ' + o.ally.ids.map(id => (id === u.id ? 'self' : c.f.units[id]!.name)).join(', ') : '';
     const el = (o.element ? ` (${o.element})` : '') + (o.dir ? (o.dir > 0 ? ' (step fwd)' : ' (step back)') : '');
-    const pv = preview(c, u, o.element && ab.hit ? { ...ab, hit: { ...ab.hit, type: o.element } } : ab, o.ts, o.ally);
+    // D-0281: a random card previews every foe it may roll, and says so
+    const pool = ab.target.pick === 'random' ? targetSets(c, u, { ...ab, target: { ...ab.target, pick: undefined } }).filter(ts => ts.ids.every(id => !c.f.units[id]!.corpse)).map(ts => ts.main ?? ts.ids[0]!) : [];
+    const pts = pool.length ? { main: pool[0]!, ids: pool, shares: pool.map(() => 1) } : o.ts;
+    const pv = preview(c, u, o.element && ab.hit ? { ...ab, hit: { ...ab.hit, type: o.element } } : ab, pts, o.ally);
+    if (pool.length) pv.note = (pv.note ? pv.note + ' · ' : '') + 'hits one of these foes at random';
     if (o.solo) pv.note = (pv.note ? pv.note + ' · ' : '') + 'support only: its attack has no foe from here';
     const hurt = (o.ab.rider?.effects ?? (o.solo ? o.ab.effects : [])).find(e => e.k === 'hurt'); // say the price to the ally
     if (hurt && hurt.k === 'hurt') pv.note = (pv.note ? pv.note + ' · ' : '') + `hurts the ally (${hurt.power != null ? `🪙${numberCoins(u, ab, hurt.power)} ` : ''}${hurt.type})`;

@@ -7,7 +7,7 @@
 import type { Ability, DamageType, Effect, Rank, TokenKind } from '../types';
 import { P } from '../params';
 import { chance, float, shuffle, type RngState } from '../rng';
-import { ability, isDamaging, healsTarget } from './abilities';
+import { VS_MORE, ability, isDamaging, healsTarget } from './abilities';
 import { ELEMENT_STACK, STATUS_WORD } from '../fight/core';
 
 export interface ModDef {
@@ -42,7 +42,7 @@ export const SKIPPED_MODS: Record<string, string> = {
   Serene: 'power scaled by your low stress: as Haunted',
   Comforting: 'healing scaled by the target\'s stress: as Haunted',
   Remedial: 'more healing on an ally with a bad status: heals have no conditional size yet',
-  Wild: 'random target: needs targeting randomness in the engine',
+  Wild: "random target: the engine has it now (D-0281 pick 'random', priced on cards), no mod rule for it yet",
   Unsteady: 'random step back or forward: as Wild',
   Unique: 'uses drop one step for massive power: no-doubling rule and use tiers unsettled',
   Splitting: 'damage condenses onto fewer foes: needs per-target redistribution',
@@ -136,6 +136,8 @@ const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string, number][
   ['Weakening', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Exposing', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
   ['Cursing', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slowing', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
   ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marking', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0],
+  // D-0281: Dread 2 turns (15 a turn × ⅔ = 20 points) pays 20 − 10
+  ['Terrifying', () => ({ k: 'state', state: 'dread', turns: 2 }), () => `Dread for 2 turns (${P.dreadStress} stress each turn; a foe loses ${P.dreadStress}% of its max HP instead)`, 0.1],
   ['Sundering', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
     a => `1 ${STATUS_WORD[VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType]]}`, 0.2],
 ];
@@ -203,8 +205,16 @@ mod({ name: 'Desperate', family: 'scaling', text: b => `up to 30% more ${what(b)
 // ---------- condition
 mod({ name: 'Exploiting', family: 'condition', text: () => '15% more damage against a target with any status', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetHas', status: 'any' }, more: 0.15 }] }; } });
-mod({ name: 'Shieldbreaker', family: 'condition', text: () => '20% more damage against a shielded target', fits: isDamaging,
-  apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetShielded' }, more: 0.2 }] }; } });
+// D-0281: "more damage against X" is +80%, priced 20 points; a mod pays 20 − 10 as 10% less damage (D-0232), as the Hunter mods
+mod({ name: 'Shieldbreaker', family: 'condition', text: b => `80% more damage against a shielded target; ${lessW(b, 0.1)}`, fits: isDamaging,
+  apply: a => { more(a, -0.1); a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetShielded' }, more: VS_MORE }] }; } });
+// ---------- hunter (1, damage; D-0281): +80% damage against a foe with that ailment, one at a time. +80% on a condition is 20 points,
+// so it pays 20 − 10 as 10% less damage (D-0232 mod rule)
+for (const [name, stack] of [['Bleed Hunter', 'bleed'], ['Poison Hunter', 'poison'], ['Burn Hunter', 'burn'], ['Chill Hunter', 'chilled'], ['Shock Hunter', 'shocked']] as const) {
+  const vsIt = (a: Ability) => !!a.hit?.mods?.some(m => m.k === 'moreVs' && m.cond.k === 'targetHas' && m.cond.status === stack);
+  mod({ name, family: 'hunter', limit: 1, text: b => `80% more damage against a foe with ${STATUS_WORD[stack]}; ${lessW(b, 0.1)}`, fits: a => isDamaging(a) && !vsIt(a),
+    apply: a => { more(a, -0.1); a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetHas', status: stack }, more: VS_MORE }] }; } });
+}
 // ---------- coins (coin mods also fit token-only cards: there they add land %)
 mod({ name: 'Lucky', family: 'coins', text: b => (tokenOnly(b) ? '+5% chance for its statuses to land' : '+5% heads chance on each coin'), fits: a => coinCard(a) || statusCard(a),
   apply: a => { a.coin = { ...a.coin, ...(tokenOnly(a) ? { land: (a.coin?.land ?? 0) + 0.05 } : { heads: (a.coin?.heads ?? 0) + 0.05 }) }; } });

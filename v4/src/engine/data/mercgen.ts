@@ -6,7 +6,7 @@
 import type { Ability, DamageType, Rank, Stat, Stats, Unit, WeaponStyle } from '../types';
 import { P } from '../params';
 import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
-import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
+import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, abilityId, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
 import { applyMods, fitMods, modOffer, rollModCount } from './abilityMods';
 import { mercHpRaw, roundMaxHp } from './hp';
 import { BODY_LEAN, TRAITS, starWeights, traitsOf, type TraitDef } from './traits';
@@ -165,6 +165,11 @@ export function rollSkillDeal(rng: RngState, skill: string, skillStar: number): 
 }
 /** the skill's 0-cooldown attack bases among `ids` (D-0104: a weapon or magic skill's first ability) */
 export const zeroCdBases = (ids: string[]): string[] => ids.filter(id => isZeroCdAttack(ability(id)));
+/** D-0281: a card usable only from Stealth needs a card in the kit that hides you */
+export const needsHide = (id: string): boolean => { const o = ability(id).cost?.only; return o?.k === 'selfHas' && o.status === 'stealth'; };
+export const hidesYou = (id: string): boolean => { const a = ability(id); return a.effects.some(e => e.k === 'state' && e.state === 'stealth' && (e.to === 'self' || a.target.side === 'self')); };
+/** a card the kit can use once it holds `have`: an only-from-Stealth card comes after a card that hides you (unlock order, D-0244) */
+export const usableAfter = (id: string, have: string[]): boolean => !needsHide(id) || have.some(hidesYou);
 /**
  * D-0279: the engine's pick from a deal, used until or without the AI: six bases in unlock order (D-0244), weighted by rarity, mods at random
  * from each offer; a weapon or magic skill's first is a 0-cd attack (D-0104: from the deal, else from the skill's bases) and stays 0-cd.
@@ -175,6 +180,9 @@ export function pickFromDeal(rng: RngState, skill: string, skillStar: number, dl
     let src = pool;
     if (i === 0 && isWM(skill)) { const z = zeroCdBases(pool); src = z.length ? z : zeroCdBases(SKILL_ABILITIES[skill] ?? []); if (!src.length) src = pool; }
     if (!src.length) break;
+    const have = out.map(p => p.id), ok = src.filter(id => usableAfter(id, have));
+    if (ok.length) src = ok; // an ambush waits for a card that hides you (D-0281); a deal with nothing else left takes the skill's hiding card
+    else { const hide = (SKILL_ABILITIES[skill] ?? []).filter(id => hidesYou(id) && !have.includes(id)); if (hide.length) src = hide; }
     const id = weighted(rng, src, w), d = dl.find(x => x.id === id);
     if (pool.includes(id)) pool.splice(pool.indexOf(id), 1);
     out.push({ id, at: ABILITY_LEVELS[i]!, mods: d ? fitMods(rng, ability(id), d.offer, d.take, [], { zeroCd: i === 0 && isWM(skill) }) : [] });
@@ -314,6 +322,7 @@ export function mercKit(battle: MercSkillInfo[], bloodline: DamageType | null, s
   let abilities: Ability[] = [];
   for (const k of battle) for (const pa of k.abilities ?? []) {
     if (pa.at > (skills[k.name]?.level ?? 0)) continue;
+    if (abilities.some(x => x.id === abilityId(pa.id))) continue; // an old save's renamed card can land on one the merc already has (D-0281)
     let a = applyMods(ability(pa.id), pa.mods);
     if (pa.name) a = { ...a, base: a.name, name: pa.name }; // the merc's own name over the base (the AI's ability names)
     if (bloodline && a.hit?.type === 'bloodline') a = { ...a, hit: { ...a.hit, type: bloodline } };

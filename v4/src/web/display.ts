@@ -53,7 +53,7 @@ export function rewind(d: Display, events: GameEvent[]): Display {
 }
 
 let born = 1;
-const STATES = new Set<string>(['riposte', 'taunt', 'stealth', 'leech', 'steeled', 'frostguard', 'vengeful', 'guarded', 'marked']);
+const STATES = new Set<string>(['riposte', 'taunt', 'stealth', 'leech', 'steeled', 'frostguard', 'vengeful', 'guarded', 'marked', 'dread']);
 const STACKS = new Set<string>(['bleed', 'poison', 'burn', 'chilled', 'shocked', 'regen']);
 
 /** patch the display from one event's fields */

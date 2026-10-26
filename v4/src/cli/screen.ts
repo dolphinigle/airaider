@@ -11,7 +11,7 @@ const TOK: Record<TokenKind, string> = {
   chaosVuln: 'ChaosVuln', festering: 'Fester', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled', empowered: 'Empower', lingering: 'Linger', echo: 'Echo',
 };
 const STA: Record<StateKind, string> = {
-  riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech', steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked',
+  riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech', steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', dread: 'Dread',
 };
 const STK: Record<StackKind, string> = { bleed: 'Bleed', poison: 'Poison', burn: 'Burn', chilled: 'Chill', shocked: 'Shock', regen: 'Regen' };
 const TYPE: Record<string, string> = { Physical: 'Phys', Fire: 'Fire', Frost: 'Frost', Lightning: 'Light', Chaos: 'Chaos', bloodline: 'Blood', anyElement: 'AnyElem' };
@@ -114,7 +114,7 @@ function effText(e: Effect, type?: string, k?: CoinsFn): string {
     case 'step': return `${e.first ? 'first ' : ''}${e.dir === 'any' ? 'move' : 'step'} ${STEP_DIR[String(e.dir)]}${e.n && e.n > 1 ? ' ' + e.n + ' ranks' : ''}`;
     case 'push': return `push ${e.n}`;
     case 'pull': return `pull ${e.n}`;
-    case 'allyStep': return `ally steps ${e.dir === 1 ? 'fwd' : e.dir === -1 ? 'back' : 'fwd or back'}`;
+    case 'allyStep': return `ally steps ${e.dir === 1 ? 'fwd' : e.dir === -1 ? 'back' : 'fwd or back'}${e.n && e.n > 1 ? ' ' + e.n + ' ranks' : ''}`;
     case 'swapPair': return 'swap pair';
     case 'cleanse': return `cleanse ${Array.isArray(e.what) ? e.what.map(full).join('/') : e.what === 'all' ? 'every bad status' : 'one bad status'}${toTxt(e.to)}`;
     case 'end': return e.to === 'self' ? `then lose your ${e.what.map(full).join('/')}` : `ends ${e.what.map(full).join('/')}${toTxt(e.to)}`;
@@ -127,8 +127,9 @@ function effText(e: Effect, type?: string, k?: CoinsFn): string {
     case 'if': return `${condText(e.cond).startsWith('a foe with') ? 'against ' : 'if '}${condText(e.cond)}: ${e.then.map(x => effText(x, type, k)).join(', ')}${e.else?.length ? ' else ' + e.else.map(x => effText(x, type, k)).join(', ') : ''}`;
     case 'onKill': return `on a kill: ${[...e.then.map(x => effText(x, type, k)), e.carry ? 'the hit carries on to the next foe in reach' : '', e.keepStealth ? 'you stay hidden' : ''].filter(Boolean).join(', ')}`;
     case 'executeBelow': return `kills outright a foe under ${pct(e.share)} HP`;
+    case 'clearCorpses': return `clears every corpse it hits${e.then?.length ? `; if it clears one: ${e.then.map(x => effText(x, type, k)).join(', ')}` : ''}`;
     case 'cooldowns': return `${e.to === 'self' ? 'your other cooldowns' : "the ally's cooldowns"} ${e.delta > 0 ? '+' : ''}${e.delta}`;
-    case 'extraTurn': return 'ally acts again';
+    case 'extraTurn': return e.to === 'self' ? 'you act again' : 'ally acts again';
     case 'stress': return `stress ${e.n > 0 ? '+' : ''}${e.n}${toTxt(e.to)}`;
     case 'summon': return `summon ${e.n} ${e.role}`;
     case 'text': return e.line;
@@ -142,7 +143,7 @@ function targetText(t: Ability['target']): string {
   return `${who} r${ranks(t.ranks ?? [1, 2, 3, 4])}${area}${t.pick ? ' ' + t.pick : ''}${t.adjacent ? ' adjacent' : ''}${t.other ? ' other' : ''}${t.withBehind ? ' +behind' : ''}`;
 }
 const costText = (c: Ability['cost']): string =>
-  [c?.cd ? `cd ${c.cd}` : '', c?.usesFight != null ? `${c.usesFight}/fight` : '', c?.usesQuest != null ? `${c.usesQuest}/quest` : '', c?.stress ? `costs ${c.stress} stress` : '', c?.hpShare ? `costs ${pct(c.hpShare)} of your max HP` : ''].filter(Boolean).join(' · ');
+  [c?.only ? `only when ${condText(c.only)}` : '', c?.cd ? `cd ${c.cd}` : '', c?.usesFight != null ? `${c.usesFight}/fight` : '', c?.usesQuest != null ? `${c.usesQuest}/quest` : '', c?.stress ? `costs ${c.stress} stress` : '', c?.hpShare ? `costs ${pct(c.hpShare)} of your max HP` : ''].filter(Boolean).join(' · ');
 const landName = (w: string): string => (w.endsWith('Vuln') ? w.slice(0, -4) + ' Vuln' : w);
 
 /** a Condition in words (payoffs, gear "when" clauses) */
@@ -158,7 +159,7 @@ export function condText(c: Condition): string {
     case 'round': return c.max === 1 ? 'round 1' : `rounds 1-${c.max}`;
     case 'fromRank': return `from rank ${ranks(c.ranks)}`;
     case 'allyHurt': return `an ally under ${pct(c.share)} HP`;
-    case 'not': return `not ${condText(c.cond)}`;
+    case 'not': return c.cond.k === 'selfHpFull' ? 'you are hurt (not at full HP)' : `not ${condText(c.cond)}`;
   }
 }
 const hitModText = (m: HitMod, k?: CoinsFn): string => {

@@ -2,7 +2,9 @@
 
 import type { Ability, Targeting, Unit } from '../types';
 import { P } from '../params';
+import * as R from '../rng';
 import { getState, hasState, lineUnits, occupies, other, rankOf, type Ctx } from './core';
+import { cond } from './damage';
 
 export interface TargetSet { main: string | null; ids: string[]; shares: number[] }
 /** the id a command names for a set */
@@ -20,6 +22,7 @@ export function usable(c: Ctx, u: Unit, ab: Ability): boolean {
   if (ab.cost?.usesFight != null && used >= ab.cost.usesFight) return false;
   if (ab.cost?.usesQuest != null && (u.questUses?.[ab.id] ?? 0) >= ab.cost.usesQuest) return false;
   if (ab.cost?.hpShare && u.hp <= 1) return false;
+  if (ab.cost?.only && !cond(c, u, null, ab.cost.only)) return false; // D-0281: only from Stealth, only while hurt
   if (ab.effects.length && ab.effects.every(e => e.k === 'summon' && !canSummon(c, u, e.role))) return false; // working: no wasted call
   return occupies(c.f, u, ab.from);
 }
@@ -70,6 +73,7 @@ export function targetSets(c: Ctx, u: Unit, ab: { target: Targeting; hit?: Abili
   if (area === 'pair') return pairs(L, cand);
   cand = redirect(cand);
   if (t.pick === 'lowestHp') cand = [cand.reduce((a, b) => (b.hp + b.shield < a.hp + a.shield ? b : a))];
+  if (t.pick === 'random') return [one(cand[0]!)]; // D-0281: one choice; randomTarget rolls the foe when the card is used
   const splash = ab.hit?.splash;
   if (area === 'arc') return cand.map(x => {
     const i = L.indexOf(x), s: TargetSet = { main: x.id, ids: [x.id], shares: [1] };
@@ -87,6 +91,13 @@ export function targetSets(c: Ctx, u: Unit, ab: { target: Targeting; hit?: Abili
     return s;
   });
   return cand.map(one);
+}
+
+/** D-0281: a 'random' card's foe, rolled now among the foes it could reach (Stealth and Taunt redirect as for any single pick) */
+export function randomTarget(c: Ctx, u: Unit, ab: { target: Targeting; hit?: Ability['hit'] }): TargetSet | null {
+  if (ab.target.pick !== 'random') return null;
+  const all = targetSets(c, u, { ...ab, target: { ...ab.target, pick: undefined } }).filter(ts => ts.ids.every(id => !c.f.units[id]!.corpse));
+  return all.length ? R.pick(c.s.rng, all) : null;
 }
 
 function pairs(L: Unit[], cand: Unit[]): TargetSet[] {

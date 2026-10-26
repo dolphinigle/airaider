@@ -53,7 +53,8 @@ export type StateKind =
   | 'frostguard'  // each attacker gets ❄ Chilled at the potency flipped at cast (F19)
   | 'vengeful'    // each attack taken gives 1 Strength (F20)
   | 'guarded'     // `source` (the guard) takes every attack meant for it; one guard at a time
-  | 'marked';     // mark payoffs deal more; a bad state (Debuff resistance, Ward)
+  | 'marked'      // mark payoffs deal more; a bad state (Debuff resistance, Ward)
+  | 'dread';      // D-0281: a horror; each of the holder's turns a merc gains `potency` stress (default P.dreadStress), a foe (no stress) loses that many % of its max HP; a bad state
 
 /** Stacks repeat: potency × count. Every application is its own instance, never merged (D-0195). */
 export type StackKind =
@@ -109,7 +110,8 @@ export interface Resistances {
  *  - area: 'one' (pick one, default) | 'all' (everyone in `ranks`) | 'pair' (two adjacent units inside `ranks`) |
  *          'arc' (one + its neighbours at `splash`) | 'chain' (one, then the next units behind it at `chain` shares) |
  *          'bounce' (one, then the unit behind it, else the one in front, at `splash`: Ricochet Shot).
- *  - pick: auto-picked target: 'lowestHp' in reach | 'marked' (only ⊕ Marked foes, any rank) | 'lastAttacker' (the last foe that hit you, any rank).
+ *  - pick: auto-picked target: 'lowestHp' in reach | 'marked' (only ⊕ Marked foes, any rank) | 'lastAttacker' (the last foe that hit you, any rank) |
+ *          'random' (a random foe in `ranks`, rolled when the card is used, D-0281).
  *  - adjacent: an ally next to you · other: not yourself · withBehind: you and the ally behind you.
  * Redirects (single picks): Stealth units are skipped unless all are; Taunt forces taunters; Guarded hits go to the guard.
  */
@@ -117,7 +119,7 @@ export interface Targeting {
   side: 'foe' | 'ally' | 'self';
   ranks?: Rank[];          // default all 1-4
   area?: 'one' | 'all' | 'pair' | 'arc' | 'chain' | 'bounce';
-  pick?: 'lowestHp' | 'marked' | 'lastAttacker';
+  pick?: 'lowestHp' | 'marked' | 'lastAttacker' | 'random';
   adjacent?: boolean;
   other?: boolean;
   withBehind?: boolean;
@@ -212,7 +214,7 @@ export type Effect =
   | { k: 'step'; dir: 1 | -1 | 'either' | 'any'; n?: number; first?: boolean } // the user moves: 1 = forward (toward rank 1), -1 = back; 'any' = the best rank 1-3; first = before the hit (Leap and Throw)
   | { k: 'push'; n: number; chance?: number }   // the main target moves back n ranks
   | { k: 'pull'; n: number; chance?: number }   // the main target moves forward n ranks
-  | { k: 'allyStep'; dir: 1 | -1 | 'either'; onForward?: Effect[]; onBack?: Effect[] } // the target ally steps (willing); effects on it by direction (Move Ally)
+  | { k: 'allyStep'; dir: 1 | -1 | 'either'; n?: number; onForward?: Effect[]; onBack?: Effect[] } // the target ally steps n ranks (default 1, willing); effects on it by direction (Move Ally)
   | { k: 'swapPair' }                           // a 'pair' of allies swap places (Swap Allies)
   // --- removal and conversion
   | { k: 'cleanse'; what: 'all' | 'one' | StatusKey[]; to?: EffectTo } // removes bad statuses: all of them, one (one token kind / state / stack kind, F14), or the listed kinds (all tiers, all instances)
@@ -225,9 +227,10 @@ export type Effect =
   | { k: 'if'; cond: Condition; then: Effect[]; else?: Effect[] } // e.g. Grapple Slam: if target has grappled → stun + end grappled
   | { k: 'onKill'; then: Effect[]; carry?: boolean; keepStealth?: boolean } // on a kill by this action: effects (on the user unless they say), carry the hit to the next foe in reach, keep Stealth
   | { k: 'executeBelow'; share: number }         // after the hit, a foe under share of max HP dies outright
+  | { k: 'clearCorpses'; then?: Effect[] }       // D-0281 (Holy): every corpse this action's hit touched is cleared; if any was, `then` (on the user unless they say)
   // --- tempo
   | { k: 'cooldowns'; delta: number; to?: EffectTo } // the user's other cooldowns (to 'self') or the target's (to 'target') change by delta (Cut Cooldowns −2, Ally Repeats Next Action −1)
-  | { k: 'extraTurn'; to?: EffectTo }            // the target ally acts again right after this turn (Order Ally to Act Again)
+  | { k: 'extraTurn'; to?: EffectTo }            // the target ally acts again right after this turn (Order Ally to Act Again); to 'self' (or a self card): the user acts again (D-0281)
   // --- stress (D-0150)
   | { k: 'stress'; n: number; to?: EffectTo }    // + adds stress (foe stress attacks), − relieves (Calm Ally); scaled by P.stressFoeSingle/All in data
   // --- foe only
@@ -247,6 +250,7 @@ export interface AbilityCost {
   usesQuest?: number;      // uses per quest (Carousing bottles)
   stress?: number;         // stress paid on use (Dark Magic, D-0072)
   hpShare?: number;        // share of max HP paid on use, never below 1 HP (Self-Wounding Rage 0.2)
+  only?: Condition;        // D-0281: usable only while this holds for the user (only from Stealth: selfHas stealth; only while hurt: not selfHpFull)
 }
 
 /** Coin-level ability mods (E-0017 migration §Mods; equipment.md Masterwork). */

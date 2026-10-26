@@ -4,12 +4,13 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { Ability, FoeAi, Intent, StackKind, Unit } from '../types';
 import {
-  AILMENTS, TIMED_TOKENS, active, uniqueName, alive, emit, hasState, hasTok, occupies, onLine, order, rankOf, setOrder, stat, statusEmoji, toks, type Ctx,
+  AILMENTS, TIMED_TOKENS, active, uniqueName, alive, emit, getState, hasState, hasTok, occupies, onLine, order, rankOf, setOrder, stat, statusEmoji, toks, type Ctx,
 } from './core';
-import { addStress, applyDamage, checkEnd, cond, endFight, flip, headsChance, healUnit, injureOrKill } from './damage';
+import { addStress, applyDamage, checkEnd, cond, die, endFight, flip, headsChance, healUnit, injureOrKill } from './damage';
 import { foeHit, perform, shiftUnit } from './resolve';
 import { ageTokens, spendTok, tickStates } from './statuses';
 import { H } from './hooks';
+import { foeHp } from '../data/foes';
 import { atRank, attackReady, isAttack, targetSets, usable, type TargetSet } from './targeting';
 
 // ------------------------------------------------------------ rounds and turn order (D-0041, D-0163, D-0203 → D-0205)
@@ -123,6 +124,7 @@ export function turnStart(c: Ctx, u: Unit, announced = false): boolean {
   if (!announced) emit(c, { t: 'turn', unit: u.id, text: `${u.emoji} ${u.name}'s turn.` });
   ageTokens(c, u);
   tickStacks(c, u);
+  if (active(f, u) && !f.result) tickDread(c, u);
   if (!active(f, u) || f.result) { if (!f.result) f.acting = null; return false; }
   const stunned = hasTok(u, 'stun');
   for (const k of [...new Set(u.tokens.map(t => t.kind))]) { // ⏱ tokens go at the turn start
@@ -162,6 +164,20 @@ export function tickStacks(c: Ctx, u: Unit): void {
   // one hit for all ailments: on Death's Door one injury (D-0196); a DoT kill leaves no corpse (D-0171 → D-0174)
   applyDamage(c, null, u, tot, { type: top.kind === 'bleed' ? 'Physical' : top.kind === 'poison' ? 'Chaos' : 'Fire', direct: false, dot: true, label: '(ailments)', onDoor });
   if (!u.dead) for (const k of ['bleed', 'poison', 'burn'] as const) countDown(c, u, k);
+}
+/** D-0281 Dread, each of the holder's turns (stunned ones too): a merc gains its stress; a foe has no stress, so it loses that many % of its
+ * max HP, as a merc's stress past 100 does (D-0150): not a hit, shields don't take it. The % is of a standard foe's HP at most (D-0282):
+ * a boss's big HP pool doesn't make it hurt more than its price */
+export function tickDread(c: Ctx, u: Unit): void {
+  const d = getState(u, 'dread');
+  if (!d) return;
+  const n = d.potency ?? P.dreadStress;
+  if (u.side === 'merc') { emit(c, { t: 'info', text: `${u.name} ${statusEmoji('dread')} is filled with dread.` }); addStress(c, u, n); return; }
+  const loss = Math.min(u.hp, Math.max(1, Math.ceil(n * P.stressOverflowHp * Math.min(u.maxHp, foeHp(u.level)) - 1e-9)));
+  emit(c, { t: 'damage', unit: u.id, amount: loss, type: 'Chaos', crit: false, absorbed: 0, shocked: 0, dot: true, text: `${u.name} ${statusEmoji('dread')} quails in dread: −${loss} HP → ${u.hp - loss}/${u.maxHp} HP.` });
+  u.hp -= loss;
+  u.damageSinceTurn = (u.damageSinceTurn ?? 0) + loss;
+  if (u.hp <= 0) die(c, u, null, false);
 }
 function countDown(c: Ctx, u: Unit, k: StackKind): void {
   const had = u.stacks.some(s => s.kind === k);

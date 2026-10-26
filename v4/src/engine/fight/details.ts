@@ -99,7 +99,7 @@ export function condWords(c: Condition): string {
     case 'round': return c.max === 1 ? 'in round 1' : `in rounds 1–${c.max}`;
     case 'fromRank': return `used from ${ranksWord(c.ranks)}`;
     case 'allyHurt': return `an ally is under ${pc(c.share)} HP`;
-    case 'not': return `not (${condWords(c.cond)})`;
+    case 'not': return c.cond.k === 'selfHpFull' ? 'you are not at full HP' : `not (${condWords(c.cond)})`;
   }
 }
 
@@ -122,7 +122,7 @@ function targetWords(t: Ability['target'], withRanks = true): string {
   if (t.side === 'self') return 'yourself';
   const who = t.side === 'ally' ? 'ally' : 'foe', whos = t.side === 'ally' ? 'allies' : 'foes';
   const rs = t.ranks ?? [1, 2, 3, 4], where = !withRanks ? '' : rs.length >= 4 ? 'in any rank' : `in ${ranksWord(rs)}`;
-  const extra = [t.pick === 'lowestHp' ? 'the weakest' : t.pick === 'marked' ? 'a Marked one' : t.pick === 'lastAttacker' ? 'the last one that hit you' : '', t.adjacent ? 'next to you' : '', t.other ? 'not you' : '', t.withBehind ? 'you and the one behind you' : ''].filter(Boolean).join(', ');
+  const extra = [t.pick === 'lowestHp' ? 'the weakest' : t.pick === 'random' ? 'a random one, rolled when used' : t.pick === 'marked' ? 'a Marked one' : t.pick === 'lastAttacker' ? 'the last one that hit you' : '', t.adjacent ? 'next to you' : '', t.other ? 'not you' : '', t.withBehind ? 'you and the one behind you' : ''].filter(Boolean).join(', ');
   const area = t.area ?? 'one';
   const base = area === 'all' ? `every ${who} ${where}` : area === 'pair' ? `two neighbouring ${whos} ${where}` : area === 'arc' ? `one ${who} ${where} and its neighbours (splash)`
     : area === 'bounce' ? `one ${who} ${where}, bouncing to the next` : area === 'chain' ? `one ${who} ${where}, chaining down the line` : `one ${who} ${where}`;
@@ -210,6 +210,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
         leech: `its attacks heal ${pc(e.potency ?? P.leechShare)} of the damage`, steeled: 'gains no stress', frostguard: `every attacker gets Chilled${x.n != null ? ` ${coinWord(x, e.potency ?? P.dotShare)}` : ''}`,
         vengeful: 'each attack it takes gives it 1 Strength', guarded: `you take every single-target attack meant for it${e.guardShield ? ` (+${x.n != null ? coinWord(x, e.guardShield) : `${pc(e.guardShield)} of a foe heal unit`} shield each time)` : ''}`,
         marked: 'Mark payoffs deal more to it',
+        dread: `+${e.potency ?? P.dreadStress} stress each turn; a foe loses ${e.potency ?? P.dreadStress}% of its max HP instead`,
       };
       let text = `${name} on ${who} for ${turns} turn${turns > 1 ? 's' : ''} (${what[e.state] ?? ''})`;
       let pct: number | undefined;
@@ -232,7 +233,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
       const l = landWords(x, { move: true }, e.chance, 'Move');
       return [{ text: `${e.k === 'push' ? 'pushes the target back' : 'pulls the target forward'} ${e.n} rank${e.n > 1 ? 's' : ''}${l.text ? ` · ${l.text}` : ''}`, ...(l.pct != null ? { pct: l.pct } : {}) }];
     }
-    case 'allyStep': return [{ text: `the ally steps ${e.dir === 1 ? 'forward' : e.dir === -1 ? 'back' : 'forward or back (your pick)'}` }, ...(e.onForward ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if forward: ${l.text}` })), ...(e.onBack ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if back: ${l.text}` }))];
+    case 'allyStep': return [{ text: `the ally steps ${e.dir === 1 ? 'forward' : e.dir === -1 ? 'back' : 'forward or back (your pick)'}${(e.n ?? 1) > 1 ? ` ${e.n} ranks` : ''}` }, ...(e.onForward ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if forward: ${l.text}` })), ...(e.onBack ?? []).flatMap(t => effWords(t, x)).map(l => ({ ...l, text: `if back: ${l.text}` }))];
     case 'swapPair': return [{ text: 'the two allies swap places' }];
     case 'cleanse': return [{ text: `removes ${e.what === 'all' ? 'every bad status' : e.what === 'one' ? 'one bad status' : e.what.map(k => STATUS_WORD[k]).join(', ')} from ${who}` }];
     case 'end': return [{ text: `ends ${e.what.map(k => STATUS_WORD[k]).join(', ')} on ${who}` }];
@@ -248,8 +249,9 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
     }
     case 'onKill': return [{ text: `on a kill: ${[...e.then.flatMap(t => effWords(t, { ...x, defTo: 'self' })).map(l => l.text), e.carry ? 'the swing carries on to the next foe in reach' : '', e.keepStealth ? 'you keep Stealth' : ''].filter(Boolean).join('; ')}` }];
     case 'executeBelow': return [{ text: `after the hit, a foe under ${pc(e.share)} HP dies outright (not a boss)` }];
+    case 'clearCorpses': return [{ text: `clears every corpse it hits${e.then?.length ? `; if it clears one: ${e.then.flatMap(t => effWords(t, { ...x, defTo: 'self' })).map(l => l.text).join('; ')}` : ''}` }];
     case 'cooldowns': return [{ text: `${to === 'self' ? 'your other' : `${who}'s`} cooldowns ${e.delta < 0 ? '−' : '+'}${Math.abs(e.delta)}` }];
-    case 'extraTurn': return [{ text: 'the ally acts again right after this turn' }];
+    case 'extraTurn': return [{ text: who === 'you' ? 'you act again right after this turn' : 'the ally acts again right after this turn' }];
     case 'stress': return [{ text: e.n > 0 ? `+${e.n} stress to ${who}` : `${who === 'you' ? 'you lose' : `${who} loses`} ${-e.n} stress` }];
     case 'summon': return [{ text: `summons ${e.n} ${e.role}` }];
     case 'text': return [{ text: e.line }];
@@ -258,7 +260,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
 }
 
 const costList = (ab: Ability): string[] => [
-  ab.cost?.stress ? `costs ${ab.cost.stress} stress` : '', ab.cost?.hpShare ? `costs ${pc(ab.cost.hpShare)} of your max HP (never below 1 HP)` : '',
+  ab.cost?.only ? `usable only when ${condWords(ab.cost.only)}` : '', ab.cost?.stress ? `costs ${ab.cost.stress} stress` : '', ab.cost?.hpShare ? `costs ${pc(ab.cost.hpShare)} of your max HP (never below 1 HP)` : '',
 ].filter(Boolean);
 
 /**

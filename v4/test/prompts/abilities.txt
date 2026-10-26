@@ -4,20 +4,20 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Tendai, a mercenary: southern human woman. Their hire card: Ex-bandit. One of the first to sign on.
+Tendai, a mercenary: southern human man. Their hire card: Ex-bandit. One of the first to sign on.
 Their Single Weapon moves to pick from:
-- Close Thrust: heavy melee hit on a front foe. Mods: take 1 of Steady, Vampiric, Executing, Knockback
-- Shielding Strike: light melee hit on a front foe, shields you.
-- Advancing Lunge: hit on a front foe, you step forward.
-- Slash: hit on a front foe.
-- Sweeping Slash: melee hit on two front foes. Mods: take 1 of Shielding, Lightning, Blood magic, Lumbering
-- Exposing Slash: light melee hit on a front foe, inflicts Vulnerable.
-- Deep Lunge: melee hit on any foe.
-- Strike and Dodge: light melee hit on a front foe, you gain Dodge. Mods: take 1 of Stunning, Festering, Soothing, Reckless
+- Slash the Marked: melee hit on a front foe, more against a foe with Marked. Mods: take 1 of Vampiric, Lucky, Knockback, Chill Hunter
+- Precise Thrust: melee hit on a front foe, more likely to crit.
+- Slash and Riposte: melee hit on a front foe, you gain Riposte.
+- Slash: hit on a front foe. Mods: take 1 of Sundering, Ice, Shocking, Marking
+- Bleeding Slash: melee hit on a front foe, inflicts Bleed.
+- Slash and Sharpen: light melee hit on a front foe, you gain Keen. Mods: take 1 of Soothing, Harrowing, Weakening, Long reach
+- Shield and Riposte: from the front, shields you, you gain Riposte. Mods: take 1 of Repeating, Versatile, Steady, Retreating
+- Strike and Dodge: light melee hit on a front foe, you gain Dodge. Mods: take 1 of Soothing, Knockback, Poisoning, Stunning
+- Deep Lunge: melee hit on any foe. Mods: take 1 of Vampiric, Marking, Chaos, Bleed Hunter
+- Strike the Exposed: melee hit on a front foe, more against a foe with Vulnerable.
 - Strike and Fall Back: melee hit on a front foe, you step back.
-- Strike and Sharpen: light melee hit on a front foe, you gain Keen.
-- Shield and Riposte: from the front, shields you, you gain Riposte.
-- Strike the Exposed: melee hit on a front foe, more against a foe with Vulnerable. Mods: take 1 of Vampiric, Stunning, Swift, Executing
+- Close Thrust: heavy melee hit on a front foe.
 
 picks: 6 different moves, in the order Tendai learns them.
 mods: the number its line says to take, from its own line; none if its line has no Mods.
@@ -45,18 +45,18 @@ name: 1 to 3 words in Tendai's voice, from their weapon, school or old trade, hi
           "move": {
             "type": "string",
             "enum": [
-              "Close Thrust",
-              "Shielding Strike",
-              "Advancing Lunge",
+              "Slash the Marked",
+              "Precise Thrust",
+              "Slash and Riposte",
               "Slash",
-              "Sweeping Slash",
-              "Exposing Slash",
-              "Deep Lunge",
-              "Strike and Dodge",
-              "Strike and Fall Back",
-              "Strike and Sharpen",
+              "Bleeding Slash",
+              "Slash and Sharpen",
               "Shield and Riposte",
-              "Strike the Exposed"
+              "Strike and Dodge",
+              "Deep Lunge",
+              "Strike the Exposed",
+              "Strike and Fall Back",
+              "Close Thrust"
             ]
           },
           "mods": {
@@ -64,19 +64,26 @@ name: 1 to 3 words in Tendai's voice, from their weapon, school or old trade, hi
             "items": {
               "type": "string",
               "enum": [
-                "Steady",
                 "Vampiric",
-                "Executing",
+                "Lucky",
                 "Knockback",
-                "Shielding",
-                "Lightning",
-                "Blood magic",
-                "Lumbering",
-                "Stunning",
-                "Festering",
+                "Chill Hunter",
+                "Sundering",
+                "Ice",
+                "Shocking",
+                "Marking",
                 "Soothing",
-                "Reckless",
-                "Swift"
+                "Harrowing",
+                "Weakening",
+                "Long reach",
+                "Repeating",
+                "Versatile",
+                "Steady",
+                "Retreating",
+                "Poisoning",
+                "Stunning",
+                "Chaos",
+                "Bleed Hunter"
               ]
             }
           },

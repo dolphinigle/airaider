@@ -11,7 +11,7 @@ import type {
 } from '../types';
 import { DAMAGE_TYPES } from '../params';
 import { SKILLS, SKILL_ABILITIES, ability, isDamaging } from '../data/abilities';
-import { ABILITY_LEVELS, isWM, legalBattle, seedOf, zeroCdBases, type PrerolledAbility, type Race } from '../data/mercgen';
+import { ABILITY_LEVELS, isWM, legalBattle, seedOf, zeroCdBases, usableAfter, hidesYou, type PrerolledAbility, type Race } from '../data/mercgen';
 import { KIT_MODS } from '../data/kitmods';
 import { fitMods } from '../data/abilityMods';
 import { actsFront, newMerc, rebuild } from '../campaign/career';
@@ -420,7 +420,8 @@ function findMerc(camp: Campaign, id: string): Unit | null {
  * missing ones filled at random from the deal; each pick's mods come from its own offer at its count (wrong or illegal ones replaced at random);
  * a name fails on the NAME rules or a repeat (the base name shows). A weapon or magic skill's first ability is a 0-cd attack reaching `home`
  * (D-0104, D-0163): the first such pick in the answer moves first, or a random one from the deal (else the skill's) takes the first slot and the
- * last pick drops; `front` (the merc would lose its place in front, D-0163): any skill's first is a damaging card reaching rank 1 or 2.
+ * last pick drops; `front` (the merc would lose its place in front, D-0163): any skill's first is a damaging card reaching rank 1 or 2, with no use
+ * condition. A card usable only from Stealth comes after a card that hides you, else gives way to one (D-0281).
  * `learned`: abilities the merc has, kept in their slots; the answer fills the rest and may name them. `taken`: names the
  * merc's other skills already use. `bad`: the refused fields, for the call log.
  */
@@ -439,7 +440,7 @@ export function fixAbilityPicks(req: Extract<AiRequest, { kind: 'abilities' }>, 
   const has = (id: string): boolean => learned.some(l => l.id === id), room = N - learned.length;
   const wm = isWM(req.core), pool = asked.filter(a => !has(a.d.id)), lead: Slot[] = [];
   if ((wm || front) && !learned.length) {
-    const strike = (id: string): boolean => (wm ? zeroCdBases([id]).length > 0 : isDamaging(ability(id))) && (!front || ability(id).from.some(r => r <= 2));
+    const strike = (id: string): boolean => (wm ? zeroCdBases([id]).length > 0 : isDamaging(ability(id)) && !ability(id).cost?.only) && (!front || ability(id).from.some(r => r <= 2)); // a card with a use condition (only from Stealth) is no strike
     const fits = (id: string): boolean => strike(id) && reaches(ability(id).from, home);
     const z = pool.findIndex(sl => fits(sl.d.id)); // every pick in the answer, before extras are cut
     if (z >= 0) lead.push(...pool.splice(z, 1));
@@ -451,6 +452,17 @@ export function fixAbilityPicks(req: Extract<AiRequest, { kind: 'abilities' }>, 
   }
   const slots = [...lead, ...pool.filter(sl => !lead.some(l => l.d === sl.d))].slice(0, room); // a replaced first card drops the last pick
   for (const d of shuffle(rng, req.deal.filter(e => !has(e.id) && !slots.some(sl => sl.d === e)))) if (slots.length < room) slots.push({ d, mods: null, name: null, asked: false });
+  // D-0281: a card usable only from Stealth comes after a card that hides you: a later pick that hides moves up; with none, the card gives way
+  // to a dealt card that hides you, else to a dealt card with no such need (no draw: the deal's order)
+  for (let j = 0; j < slots.length; j++) {
+    const before = [...learned.map(l => l.id), ...slots.slice(0, j).map(sl => sl.d.id)];
+    if (usableAfter(slots[j]!.d.id, before)) continue;
+    const k = slots.findIndex((sl, i) => i > j && hidesYou(sl.d.id));
+    if (k > j) { slots.splice(j, 0, ...slots.splice(k, 1)); continue; }
+    const free = req.deal.filter(e => !has(e.id) && !slots.some(sl => sl.d === e));
+    const sub = free.find(e => hidesYou(e.id)) ?? free.find(e => usableAfter(e.id, before));
+    if (sub) { bad.push(`picks.${slots[j]!.d.base}.move (no card hides you)`); slots[j] = { d: sub, mods: null, name: null, asked: false }; }
+  }
   const seen = new Set(taken.map(t => t.toLowerCase())), named = new Map(asked.map(a => [a.d.id, a.name]));
   const nameOf = (id: string, base: string): string | undefined => {
     if (!named.has(id)) return undefined;

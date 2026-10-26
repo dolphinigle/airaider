@@ -150,7 +150,11 @@ describe('the engine checks and fixes the answer (D-0279)', () => {
   });
 
   it('each pick takes exactly its count of mods from its own offer; foreign, extra and missing mods are fixed at random; repeated names fall back', () => {
-    const r = base(), good = goodAnswer(r), withMods = good.picks.findIndex((_, i) => r.deal.find(d => d.base === good.picks[i]!.move)!.take > 0);
+    // the first seeded recruit whose 6 picks include one with mods (the deal moves with the catalog, so the seed is searched, not fixed)
+    const withModsIn = (r: AbReq): number => { const g = goodAnswer(r); return g.picks.findIndex((_, i) => r.deal.find(d => d.base === g.picks[i]!.move)!.take > 0); };
+    let r = base();
+    for (let seed = 22; seed < 80 && withModsIn(r) < 0; seed++) { const x = abReqs(hired(seed).s).find(y => isWM(y.core)); if (x) r = x; }
+    const good = goodAnswer(r), withMods = withModsIn(r);
     expect(withMods).toBeGreaterThanOrEqual(0);
     const d = r.deal.find(x => x.base === good.picks[withMods]!.move)!;
     const foreign = r.deal.flatMap(x => x.offer).find(m => !d.offer.includes(m)) ?? 'Vampiric';

@@ -17,7 +17,7 @@ import { unitHooks } from '../src/engine/data/hooks';
 const RANKS = [1, 2, 3, 4];
 const TYPES = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos', 'bloodline', 'anyElement'];
 const EFFECT_KS = new Set(['token', 'state', 'stack', 'elementStack', 'heal', 'shield', 'hurt', 'leechHit', 'step', 'push', 'pull', 'allyStep', 'swapPair',
-  'cleanse', 'end', 'burst', 'cashIn', 'spread', 'if', 'onKill', 'executeBelow', 'cooldowns', 'extraTurn', 'stress', 'summon', 'text']);
+  'cleanse', 'end', 'burst', 'cashIn', 'spread', 'if', 'onKill', 'executeBelow', 'clearCorpses', 'cooldowns', 'extraTurn', 'stress', 'summon', 'text']);
 const TOKENS = Object.keys(P.defaultCopies), STATES = Object.keys(P.defaultTurns), STACKS = ['bleed', 'poison', 'burn', 'chilled', 'shocked', 'regen'];
 function effectErrors(e: Effect, where: string): string[] {
   const out: string[] = [];
@@ -28,6 +28,7 @@ function effectErrors(e: Effect, where: string): string[] {
   if ((e.k === 'heal' || e.k === 'shield' || e.k === 'hurt') && e.power == null && e.flat == null && e.maxHpShare == null) out.push(`${where}: ${e.k} without amount`);
   if (e.k === 'if') { out.push(...e.then.flatMap(x => effectErrors(x, where))); out.push(...(e.else ?? []).flatMap(x => effectErrors(x, where))); }
   if (e.k === 'onKill') out.push(...e.then.flatMap(x => effectErrors(x, where)));
+  if (e.k === 'clearCorpses') out.push(...(e.then ?? []).flatMap(x => effectErrors(x, where)));
   if ((e.k === 'token' || e.k === 'state') && e.then) out.push(...e.then.flatMap(x => effectErrors(x, where)));
   return out;
 }
@@ -40,7 +41,7 @@ function abilityErrors(a: Ability): string[] {
   if (a.hit && (!(a.hit.power > 0) || !TYPES.includes(a.hit.type))) out.push(`${w}: hit ${JSON.stringify(a.hit)}`);
   if (!a.hit && !a.effects.length && !a.rider) out.push(`${w}: does nothing`);
   for (const e of [...a.effects, ...(a.rider?.effects ?? [])]) out.push(...effectErrors(e, w));
-  for (const v of Object.values(a.cost ?? {})) if (!(typeof v === 'number' && v >= 0)) out.push(`${w}: cost`);
+  for (const [k, v] of Object.entries(a.cost ?? {})) if (k !== 'only' && !(typeof v === 'number' && v >= 0)) out.push(`${w}: cost`); // only: a condition (D-0281)
   return out;
 }
 function unitErrors(u: Unit): string[] {
@@ -54,14 +55,14 @@ function unitErrors(u: Unit): string[] {
 }
 
 describe('abilities', () => {
-  it('ports every base ability of the 31 battle skills into the schema: 15 a skill, 17 for a kit that attacks (its two plain alternatives) (D-0224 → D-0279 → D-0280)', () => {
+  it('ports every base ability of the 31 battle skills into the schema: at least the 12 a deal needs, two plain alternatives in a kit that attacks (D-0224 → D-0279 → D-0280 → D-0281)', () => {
     expect(Object.keys(SKILLS)).toHaveLength(31);
     expect(Object.keys(ABILITIES)).toHaveLength(Object.values(SKILL_ABILITIES).flat().length);
-    // D-0280: the D-0279 kit is the first 15 rows; a kit that attacks at 0 cd there gets two more rows, both plain 0-cd hits; a pure support kit keeps 15
+    // D-0281: a skill has what its kit needs (no fixed 15/17), at least a full deal of 12; a kit that attacks at 0 cd keeps two plain 0-cd hits (D-0280)
     const plainHit = (a: Ability) => isZeroCdAttack(a) && !a.effects.length && !a.rider;
     for (const [skill, ids] of Object.entries(SKILL_ABILITIES)) {
-      expect(ids.length, skill).toBe(ids.slice(0, 15).some(id => isZeroCdAttack(ABILITIES[id]!)) ? 17 : 15);
-      for (const id of ids.slice(15)) expect(plainHit(ABILITIES[id]!), id).toBe(true);
+      expect(ids.length, skill).toBeGreaterThanOrEqual(12);  // a deal is 12 bases (D-0279)
+      if (ids.some(id => isZeroCdAttack(ABILITIES[id]!))) expect(ids.filter(id => plainHit(ABILITIES[id]!)).length, skill).toBeGreaterThanOrEqual(2);
     }
     const errs = Object.values(ABILITIES).flatMap(abilityErrors);
     expect(errs).toEqual([]);
@@ -72,8 +73,12 @@ describe('abilities', () => {
       expect(new Set(lines).size, ids[0]!.split('|')[0]).toBe(lines.length);
     }
   });
-  it('gives every weapon and magic skill a 0-cd attack (the first ability rule, D-0104)', () => {
-    for (const s of Object.values(SKILLS).filter(k => k.kind !== 'flex')) expect(SKILL_ABILITIES[s.name]!.some(id => isZeroCdAttack(ABILITIES[id]!)), s.name).toBe(true);
+  it('gives every weapon and magic skill a 0-cd attack from each of its home ranks (the first ability rule, D-0104 → D-0281)', () => {
+    for (const s of Object.values(SKILLS).filter(k => k.kind !== 'flex')) {
+      const ids = SKILL_ABILITIES[s.name]!, home = ABILITIES[ids[0]!]!.from; // home: the first card's ranks (ai.ts homeOf)
+      expect(isZeroCdAttack(ABILITIES[ids[0]!]!), s.name).toBe(true);
+      for (const r of home) expect(ids.some(id => isZeroCdAttack(ABILITIES[id]!) && ABILITIES[id]!.from.includes(r)), `${s.name} rank ${r}`).toBe(true);
+    }
   });
   it('translates statuses through migration.md', () => {
     const a = (id: string) => ABILITIES[id]!;
@@ -81,7 +86,7 @@ describe('abilities', () => {
     expect(a('Berserk|Self-Wounding Rage').effects).toContainEqual({ k: 'token', token: 'strength', copies: 3, plus: true });     // F8
     expect(a('Single Weapon|Shield and Riposte').effects).toContainEqual({ k: 'state', state: 'riposte', turns: 2, potency: P.riposte2 }); // F12
     expect(a('Carousing|Broken Bottle Slash').effects).toContainEqual(expect.objectContaining({ k: 'stack', stack: 'bleed' })); // F5: 'strong Bleed'
-    expect(a('Defender|Taunt').effects).toContainEqual({ k: 'token', token: 'block', copies: 2 });                          // taunt card rule
+    expect(a('Defender|Taunt and Shield Self').effects).toContainEqual({ k: 'token', token: 'block', copies: 1 });          // taunt card rule: 1 Block (D-0281)
     expect(a('Holy|Heal Ally').cost?.cd).toBeUndefined();                                                                   // ally heal: no cd
     expect(a('Dark|Bolt the Marked').cost?.stress).toBe(P.darkStress.minimal);
   });

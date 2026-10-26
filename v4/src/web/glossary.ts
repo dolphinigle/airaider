@@ -44,6 +44,7 @@ export const STATUS_HELP: Record<StatusKey, string> = {
   vengeful: 'Each attack it takes gives it 1 Strength.',
   guarded: 'An ally takes every attack meant for it.',
   marked: 'Mark payoffs deal more to it.',
+  dread: 'Gains stress each turn; a foe loses some of its max HP instead.',
   bleed: 'Physical damage each turn, for its turns left.',
   poison: 'Chaos damage each turn, for its turns left.',
   burn: 'Fire damage each turn, for its turns left.',
@@ -52,7 +53,7 @@ export const STATUS_HELP: Record<StatusKey, string> = {
   regen: 'Heals each turn, for its turns left.',
 };
 const STACKS = new Set<StatusKey>(['bleed', 'poison', 'burn', 'chilled', 'shocked', 'regen']);
-const STATES = new Set<StatusKey>(['riposte', 'taunt', 'stealth', 'leech', 'steeled', 'frostguard', 'vengeful', 'guarded', 'marked']);
+const STATES = new Set<StatusKey>(['riposte', 'taunt', 'stealth', 'leech', 'steeled', 'frostguard', 'vengeful', 'guarded', 'marked', 'dread']);
 /** a status chip's tooltip: name, what it does, and what its number means */
 export function statusTip(k: StatusKey, name: string, count?: string | number | null, turns?: number): string {
   const n = count != null && count !== '' ? String(count).replace(/t$/, '') : '';
@@ -106,7 +107,7 @@ export function targetNote(t: Ability['target']): string {
   if (t.side === 'self') return '';
   const who = t.side === 'ally' ? 'ally' : 'foe', whos = t.side === 'ally' ? 'allies' : 'foes';
   const area = ({ pair: `two neighbouring ${whos}`, arc: `one ${who} and its neighbours`, chain: '', bounce: '' } as Record<string, string>)[t.area ?? ''] ?? '';
-  const pick = ({ lowestHp: `the most wounded ${who} (lowest HP %)`, marked: 'a Marked foe, any rank', lastAttacker: 'the last foe that hit you, any rank' } as Record<string, string>)[t.pick ?? ''] ?? '';
+  const pick = ({ lowestHp: `the most wounded ${who} (lowest HP %)`, random: `a random ${who}, rolled when used`, marked: 'a Marked foe, any rank', lastAttacker: 'the last foe that hit you, any rank' } as Record<string, string>)[t.pick ?? ''] ?? '';
   return [area, pick, t.adjacent ? 'an ally next to you' : '', t.other ? 'not yourself' : '', t.withBehind ? 'you and the ally behind you' : ''].filter(Boolean).join(', ');
 }
 

@@ -11,13 +11,13 @@ import {
 import { H } from './hooks';
 import { expectedMercHp } from '../data/hp';
 import {
-  NO_BUFFS, addShield, addStress, applyDamage, checkEnd, coinsFor, coinsOf, cond, die, finish, flip, flipText, guardMult, headsChance, healUnit, offense,
+  NO_BUFFS, addShield, addStress, applyDamage, checkEnd, clearCorpse, coinsFor, coinsOf, cond, die, finish, flip, flipText, guardMult, headsChance, healUnit, offense,
   type Buffs, type Flip,
 } from './damage';
 import {
   addState, addTok, badKinds, cutPotency, defense, dropStacks, endState, isBad, pinned, pushStack, removeStatus, rollLand, spendTok, wardStops,
 } from './statuses';
-import { atRank, guardOf, targetSets, type TargetSet } from './targeting';
+import { atRank, guardOf, randomTarget, targetSets, type TargetSet } from './targeting';
 
 /** one action in progress */
 interface Act {
@@ -42,6 +42,7 @@ interface Act {
   kills: string[];
   spread: Record<string, { potency: number; count: number | null }[]>; // pre-hit stack snapshot of the main target
   selfGot: Set<string>;   // states this action gave its user (shared with the rider part)
+  corpses?: string[];     // D-0281 clearCorpses: the targets that were corpses when the action began
   dir?: 1 | -1;           // the player's pick for a "step either" card (forward / back)
 }
 
@@ -57,7 +58,7 @@ export function needsFlip(effs: Effect[]): boolean {
   return effs.some(e =>
     ((e.k === 'heal' || e.k === 'shield' || e.k === 'hurt') && e.power != null) || (e.k === 'stack' && e.flat == null) || e.k === 'cashIn' ||
     (e.k === 'state' && e.state === 'frostguard') || (e.k === 'state' && e.state === 'guarded' && !!e.guardShield) ||
-    (e.k === 'if' && (needsFlip(e.then) || needsFlip(e.else ?? []))) || (e.k === 'onKill' && needsFlip(e.then)));
+    (e.k === 'if' && (needsFlip(e.then) || needsFlip(e.else ?? []))) || (e.k === 'onKill' && needsFlip(e.then)) || (e.k === 'clearCorpses' && needsFlip(e.then ?? [])));
 }
 
 /** read the user's action tokens and spend one copy of each that applies (statuses.md: spent on use; D-0204 F44) */
@@ -104,8 +105,9 @@ function performHeld(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, o: UseOpts): v
   }
 }
 
-export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseOpts = {}): void {
+export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts0: TargetSet, o: UseOpts = {}): void {
   let ab = atRank(c, u, ab0);
+  const ts = randomTarget(c, u, ab) ?? ts0; // D-0281: a random card rolls its foe now
   const mainU = ts.main ? c.f.units[ts.main] : c.f.units[ts.ids[0]!];
   if (ab.hit && (ab.hit.type === 'bloodline' || ab.hit.type === 'anyElement')) {
     const type: DamageType = ab.hit.type === 'bloodline' ? (u.bloodline ?? 'Fire')
@@ -126,6 +128,7 @@ export function useAbility(c: Ctx, u: Unit, ab0: Ability, ts: TargetSet, o: UseO
     flip: null, pre: {}, sc: {}, took: {}, touched: new Set(), gm: {}, missed: new Set(),
     shockDone: new Set(), dealt: 0, kills: [], spread: {}, selfGot: new Set(), ...(o.dir ? { dir: o.dir } : {}),
   };
+  if (ab.effects.some(e => e.k === 'clearCorpses')) act.corpses = ts.ids.filter(id => c.f.units[id]!.corpse);
   for (const e of ab.effects) if (e.k === 'spread' && mainU) act.spread[e.stack] = mainU.stacks.filter(s => s.kind === e.stack).map(s => ({ potency: s.potency, count: s.count }));
   for (const e of ab.effects) if (e.k === 'step' && e.first) selfStep(c, u, e.dir, e.n ?? 1, o.dir);
 
@@ -318,7 +321,7 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
       case 'allyStep': each(t => {
         if (t === u) return;
         const d = e.dir === 'either' ? act.dir ?? bestDir(c, t) : e.dir; // a merc card's direction is the player's pick
-        if (shiftUnit(c, t, d, false)) applyEffects(c, act, (d > 0 ? e.onForward : e.onBack) ?? [], t, 'target');
+        if (shiftUnit(c, t, d * (e.n ?? 1), false)) applyEffects(c, act, (d > 0 ? e.onForward : e.onBack) ?? [], t, 'target'); // D-0281: n ranks
       }); break;
       case 'swapPair': {
         const [a, b2] = act.ts.ids.map(id => c.f.units[id]!);
@@ -373,6 +376,12 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
         break;
       }
       case 'onKill': if (act.kills.length) applyEffects(c, act, e.then, null, 'self'); break;
+      case 'clearCorpses': { // D-0281: the corpses the hit touched are cleared (the hit may have cleared them already)
+        const hit = (act.corpses ?? []).filter(id => act.touched.has(id) && !act.missed.has(id));
+        for (const id of hit) { const x = c.f.units[id]!; if (x.corpse) clearCorpse(c, x); }
+        if (hit.length && e.then?.length) applyEffects(c, act, e.then, null, 'self');
+        break;
+      }
       case 'executeBelow': each(t => {
         if (t.side === u.side || t.boss || t.hp / t.maxHp >= e.share) return;
         emit(c, { t: 'info', text: `${t.name} is executed!` });
@@ -385,7 +394,11 @@ export function applyEffects(c: Ctx, act: Act, effs: Effect[], focus: Unit | nul
         emit(c, { t: 'info', text: `Cooldowns ${e.delta < 0 ? 'cut' : 'raised'} by ${Math.abs(e.delta)}.` });
         break;
       }
-      case 'extraTurn': each(t => { if (t !== u) { c.f.queue.unshift(t.id); emit(c, { t: 'info', text: `${t.name} acts again next!` }); } }); break;
+      case 'extraTurn': each(t => { // D-0281: the user acting again (to 'self') takes its extra turn once, right after this one
+        if (t === u && c.f.queue[0] === u.id) return;
+        c.f.queue.unshift(t.id);
+        emit(c, { t: 'info', text: `${t.name} acts again next!` });
+      }); break;
       case 'stress': each(t => addStress(c, t, e.n)); break;
       case 'summon': summon(c, u, e.role, e.n); break;
       case 'text': emit(c, { t: 'info', text: e.line }); break;

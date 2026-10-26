@@ -90,7 +90,7 @@ export const skillIcon = (ab: Ability): string => SKILL_ICON[ab.rider?.skill ?? 
 
 const STACK_ICON: Record<string, string> = { bleed: '🩸', poison: '🧪', burn: '🔥', chilled: '❄️', shocked: '⚡', regen: '💚' };
 const TOKEN_ICON: Partial<Record<string, string>> = { stun: '💫', strength: '💪', keen: '🗡️', blessed: '🍀', block: '🛡️', dodge: '💨', weak: '🥀', cursed: '🕯️', vulnerable: '🎯', haste: '⏩', slow: '🐌', ward: '🔰', empowered: '💥', echo: '🔁', lingering: '⏳', deathward: '🪦' };
-const STATE_ICON: Partial<Record<string, string>> = { taunt: '🎭', stealth: '🌑', riposte: '↩️', marked: '🎯', guarded: '🤝', leech: '🦇', steeled: '🧱', frostguard: '❄️', vengeful: '😤' };
+const STATE_ICON: Partial<Record<string, string>> = { taunt: '🎭', stealth: '🌑', riposte: '↩️', marked: '🎯', guarded: '🤝', leech: '🦇', steeled: '🧱', frostguard: '❄️', vengeful: '😤', dread: '😱' };
 
 /** the big icon on an ability button: what the card mainly does, read from its data (the skill shows as a corner badge) */
 export function abilityIcon(ab: Ability): string {
@@ -131,7 +131,7 @@ export const STATUS_NAME: Record<StatusKey, string> = {
   ward: 'Ward', stun: 'Stun', haste: 'Haste', slow: 'Slow', physicalVuln: 'Physical Vuln.', fireVuln: 'Fire Vuln.', frostVuln: 'Frost Vuln.',
   lightningVuln: 'Lightning Vuln.', chaosVuln: 'Chaos Vuln.', festering: 'Festering', deathward: 'Deathward', grievous: 'Grievous', grappled: 'Grappled',
   empowered: 'Empowered', lingering: 'Lingering', echo: 'Echo', riposte: 'Riposte', taunt: 'Taunt', stealth: 'Stealth', leech: 'Leech',
-  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', bleed: 'Bleed', poison: 'Poison',
+  steeled: 'Steeled', frostguard: 'Frostguard', vengeful: 'Vengeful', guarded: 'Guarded', marked: 'Marked', dread: 'Dread', bleed: 'Bleed', poison: 'Poison',
   burn: 'Burn', chilled: 'Chilled', shocked: 'Shocked', regen: 'Regen',
 };
 // text-default symbols get the emoji presentation selector so they render as icons, not glyphs

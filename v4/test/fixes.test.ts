@@ -196,12 +196,12 @@ describe('data: mercs', () => {
   });
   it('Potent and Lingering fit only damaging cards that inflict a status, and leave self-drawbacks alone', () => {
     const fitsOf = (id: string) => modsFitting(ability(id)).map(m => m.name);
-    for (const id of ['Berserk|Self-Wounding Rage and Haste', 'Two-handed|Reckless Strike']) {
+    for (const id of ['Berserk|Self-Wounding Rage and Haste', 'Two-handed|Reckless Swing']) {
       expect(fitsOf(id)).not.toContain('Potent');
       expect(fitsOf(id)).not.toContain('Lingering');
     }
-    const r = applyMods(ability('Two-handed|Reckless Strike'), ['Potent']);
-    expect(r.effects).toEqual(ability('Two-handed|Reckless Strike').effects);
+    const r = applyMods(ability('Two-handed|Reckless Swing'), ['Potent']);
+    expect(r.effects).toEqual(ability('Two-handed|Reckless Swing').effects);
   });
   it('background star odds are per star, split over its traits (mercs.md Traits)', () => {
     const bgs = traitsOf('background'), w = starWeights(bgs, 1), tot = [...w.values()].reduce((a, b) => a + b, 0);

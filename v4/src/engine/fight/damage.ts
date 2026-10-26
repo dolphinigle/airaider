@@ -233,7 +233,7 @@ export function die(c: Ctx, u: Unit, src: Unit | null, direct: boolean): void {
   }
   checkEnd(c);
 }
-function clearCorpse(c: Ctx, u: Unit): void {
+export function clearCorpse(c: Ctx, u: Unit): void {
   u.corpse = false; u.hp = 0;
   setOrder(c.f, u.side, order(c.f, u.side).filter(id => id !== u.id));
   emit(c, { t: 'corpse', unit: u.id, gone: true, text: `${u.name}'s corpse is cleared; the line closes up.` });

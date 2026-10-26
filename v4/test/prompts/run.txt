@@ -8,24 +8,26 @@ Voice: arcade callouts: short present-tense lines, a little wry. Lines from anot
 "The chapel bells ring every night. Make them stop!" "Skeletons rise from the water!" "Brann swims across and ties off a rope."
 
 The lines of one quest run, in the order the game shows them.
-Quest: The Frozen Manor. Bandits in the manor are planning a raid on the village. Stop them!
-Foes: bandits. Place: manor. Weave flood and quarry into the start or a fight line, as an image or a twist.
+Quest: The Red Bridge. A wagon of grain was taken into the bridge by the dead. Bring it back!
+Foes: the undead. Place: bridge. Weave wager and crown into the start or a fight line, as an image or a twist.
 
 The foes first. sN: the element its skill deals (or the wound it leaves), to match the skill's name. name: what the squad calls it on the fight screen, 1 to 3 words naming what it is, fitting its skills.
-f1: bandit, darts in and out. s1 (Throw): Physical, Fire, Frost, Lightning, Chaos. s2 (Twin Throw): Physical, Fire, Frost, Lightning, Chaos.
-f2: beast, weak, comes in numbers. s1 (Nibble): Physical, Fire, Frost, Lightning, Chaos. s2 (Skitter Strike): Physical, Fire, Frost, Lightning, Chaos.
-f3: bandit, mends its allies. s1 (Smite): Physical, Fire, Frost, Lightning, Chaos.
+f1: construct, shields the others. s1 (Grave Slash): Physical, Fire, Frost, Lightning, Chaos.
+f2: undead, spreads dread. s1 (Dread Whisper): Physical, Fire, Frost, Lightning, Chaos. s2 (Gaze of Doubt): Physical, Fire, Frost, Lightning, Chaos.
+f3: undead, mends its allies. s1 (Death Knell): Physical, Fire, Frost, Lightning, Chaos.
+f4: undead, hits hard up front. s1 (Swarm Bite): Bleed, Burn, Poison (wound). s2 (Rattling Sweep): Physical, Fire, Frost, Lightning, Chaos.
+f5: cultist, weak, comes in numbers. s1 (Nibble): Physical, Fire, Frost, Lightning, Chaos. s2 (Skitter Strike): Physical, Fire, Frost, Lightning, Chaos.
 
 start: the first sight on the way in.
 A challenge says plainly what is in the way and what someone has to do, so a player gets it in one read. A challenge from another quest, for the shape only:
-line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank and ties off a rope." fail "{m} steps on a rotten plank and drops through."
+line "The gate is chained shut with a rusted padlock. Someone has to pick it." pass "{m} works the lock open in a few breaths." fail "{m} snaps the pick in the lock."
 n1: a fight with f1, f2, f3. line: the moment they show up.
-n2: a Stealth challenge. line: what is in the way, then "Someone has to" and the job, a Stealth job. pass: {m} does the job (the game then shows the reward: the foes start the next fight weakened). fail: how {m}'s try goes wrong (the game then shows the cost: {m} is shaken).
-n3: a fight with f1, f2. line: the moment they show up.
+n2: an Athletics challenge. line: what is in the way, then "Someone has to" and the job, an Athletics job. pass: {m} does the job (the game then shows the reward: the foes start the next fight weakened). fail: how {m}'s try goes wrong (the game then shows the cost: {m} gets hurt).
+n3: a fight with f2, f4, f5. line: the moment they show up.
 win: the last line when the job is done: one image of how it ends.
 retreat: the last line if the squad runs for it, at any step.
 wipe: the last line if the whole squad falls, at any step: a grim image of the place after.
-t1: a recruit found once n3 is done (orc man, entertainer, thrown weapons): where the squad finds them and what they are doing.
+t1: a recruit found once n3 is done (dragonkin woman, sailor, a weapon and shield): where the squad finds them and what they are doing.
 A recruit is called by what they are, as "an orc soldier"; the game gives them their name when they join.
 
 Every field except names is one short sentence (a challenge line is two). start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.
@@ -39,6 +41,8 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
     "f1",
     "f2",
     "f3",
+    "f4",
+    "f5",
     "start",
     "n1",
     "n2",
@@ -54,21 +58,10 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
       "additionalProperties": false,
       "required": [
         "s1",
-        "s2",
         "name"
       ],
       "properties": {
         "s1": {
-          "type": "string",
-          "enum": [
-            "Physical",
-            "Fire",
-            "Frost",
-            "Lightning",
-            "Chaos"
-          ]
-        },
-        "s2": {
           "type": "string",
           "enum": [
             "Physical",
@@ -126,6 +119,72 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
       ],
       "properties": {
         "s1": {
+          "type": "string",
+          "enum": [
+            "Physical",
+            "Fire",
+            "Frost",
+            "Lightning",
+            "Chaos"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "f4": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "s1",
+        "s2",
+        "name"
+      ],
+      "properties": {
+        "s1": {
+          "type": "string",
+          "enum": [
+            "Bleed",
+            "Burn",
+            "Poison"
+          ]
+        },
+        "s2": {
+          "type": "string",
+          "enum": [
+            "Physical",
+            "Fire",
+            "Frost",
+            "Lightning",
+            "Chaos"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "s1",
+        "s2",
+        "name"
+      ],
+      "properties": {
+        "s1": {
+          "type": "string",
+          "enum": [
+            "Physical",
+            "Fire",
+            "Frost",
+            "Lightning",
+            "Chaos"
+          ]
+        },
+        "s2": {
           "type": "string",
           "enum": [
             "Physical",
