@@ -120,7 +120,7 @@ const stackW = (stack: 'bleed' | 'poison' | 'burn' | 'chilled' | 'shocked', shar
 };
 
 // ---------- element (1, damage): converts the damage to that type, + 10% more (only the more if already that type)
-for (const [name, type] of [['Fiery', 'Fire'], ['Frosty', 'Frost'], ['Charged', 'Lightning'], ['Dark', 'Chaos'], ['Brutal', 'Physical']] as [string, DamageType][]) {
+for (const [name, type] of [['Fire', 'Fire'], ['Ice', 'Frost'], ['Lightning', 'Lightning'], ['Chaos', 'Chaos'], ['Physical', 'Physical']] as [string, DamageType][]) {
   mod({ name, family: 'element', limit: 1, text: b => (b.hit?.type === type ? `10% more damage (already ${type})` : `deals ${type} instead of ${b.hit?.type ?? 'its type'}; 10% more damage`),
     fits: a => isDamaging(a) && !typeless(a),
     apply: a => { a.hit = { ...a.hit!, type }; more(a, 0.1); } });
@@ -131,24 +131,24 @@ for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['B
 }
 // D-0232: a mod is worth about +10 points (D-0221 budget); one that adds an effect pays its price back minus those 10, as less damage or
 // healing (rounded to tens); Haste, Slow and Marked are free, and so is a foe knock-back (designer). [label, effect, words, the share of damage it pays]
-// ---------- debuff (1, damage, single target)
+// ---------- debuff (1, damage, single target): [mod name, effect, words, the share of damage it pays]
 const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string, number][] = [
-  ['Weak', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Vulnerable', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
-  ['Cursed', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slow', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
-  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marked', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0],
-  ['Type Vulnerability', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
+  ['Weakening', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Exposing', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
+  ['Cursing', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slowing', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
+  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marking', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0],
+  ['Sundering', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
     a => `1 ${STATUS_WORD[VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType]]}`, 0.2],
 ];
-for (const [label, fx, says, pay] of debuffs) {
-  mod({ name: `Debuffing: ${label}`, family: 'debuff', limit: 1, text: b => `also inflicts ${says(b)}${pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => isDamaging(a) && single(a),
+for (const [name, fx, says, pay] of debuffs) {
+  mod({ name, family: 'debuff', limit: 1, text: b => `also inflicts ${says(b)}${pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => isDamaging(a) && single(a),
     apply: a => { add(a, fx(a)); if (pay) more(a, -pay); } });
 }
-mod({ name: 'Heavy', family: 'debuff', limit: 1, rare: true, text: () => 'knocks the target back 1 rank', fits: a => isDamaging(a) && single(a),
+mod({ name: 'Knockback', family: 'debuff', limit: 1, rare: true, text: () => 'knocks the target back 1 rank', fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'push', n: 1 }); } });
 mod({ name: 'Stunning', family: 'debuff', limit: 1, text: b => `stuns the target (it skips its next turn); ${b.cost?.cd ? lessW(b, 0.5) : `${lessW(b, 0.4)}; ${cdW(b, 1)}`}`, fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'token', token: 'stun', copies: 1 }); if (a.cost?.cd) more(a, -0.5); else { more(a, -0.4); cd(a, 1); } } });
 // ---------- ally buff (1, heal or buff, single ally): a heal pays for the buff
-for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0], ['Emboldening', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.3], ['Blessed', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.3]] as [string, Effect, string, number][]) {
+for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0], ['Empowering', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.3], ['Blessing', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.3]] as [string, Effect, string, number][]) {
   mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) && pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
     apply: a => { add(a, fx); if (healsTarget(a) && pay) more(a, -pay); } });
 }
@@ -158,14 +158,14 @@ mod({ name: 'Swift', family: 'selfBuff', limit: 1, text: () => 'you also gain 2 
 mod({ name: 'Purifying', family: 'cure', limit: 1, text: b => `also removes every bad status from the ally${healsTarget(b) ? `; ${lessW(b, 0.5)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'cleanse', what: 'all' }); if (healsTarget(a)) more(a, -0.5); } });
 // ---------- sustain
-mod({ name: 'Guarding', family: 'sustain',
+mod({ name: 'Shielding', family: 'sustain',
   text: b => (isDamaging(b) ? 'you also gain a shield worth 10% of the hit' : `${gainsW(b).replace(/ gains?$/, m => ' also' + m)} a shield worth 10% of the ${healsTarget(b) ? 'heal' : 'power'}`),
   fits: a => isDamaging(a) || healsTarget(a) || isBuff(a),
   apply: a => add(a, { k: 'shield', power: r3(0.1 * cardPower(a)), to: isDamaging(a) || a.target.side === 'self' ? 'self' : 'target' }) });
 mod({ name: 'Vampiric', family: 'sustain', rare: true, text: () => 'you heal 10% of the damage dealt', fits: isDamaging, apply: a => add(a, { k: 'leechHit', share: 0.1 }) });
-mod({ name: 'Empathic', family: 'sustain', rare: true, text: b => `you also heal, 30% as much as ${allyW(b)}`, fits: a => healsTarget(a) && a.target.side !== 'self',
+mod({ name: 'Sharing', family: 'sustain', rare: true, text: b => `you also heal, 30% as much as ${allyW(b)}`, fits: a => healsTarget(a) && a.target.side !== 'self',
   apply: a => add(a, { k: 'heal', power: r3(0.3 * cardPower(a)), to: 'self' }) });
-mod({ name: 'Overflow', family: 'sustain', rare: true, text: () => '30% of the healing past full HP becomes a shield', fits: healsTarget,
+mod({ name: 'Overheal Shield', family: 'sustain', rare: true, text: () => '30% of the healing past full HP becomes a shield', fits: healsTarget,
   apply: a => { a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, overflowShield: 0.3 } : e)); } });
 mod({ name: 'Mending', family: 'sustain', text: b => `${allyW(b)} also heals a little (20% of the coins)`, fits: a => isBuff(a) && onAlly(a), apply: a => add(a, { k: 'heal', power: 0.2 }) });
 // ---------- over time: part of the heal becomes a Regen instance (count 3), more in total
@@ -179,16 +179,16 @@ mod({ name: 'Advancing', family: 'selfMove', limit: 1, text: b => `you step forw
 mod({ name: 'Retreating', family: 'selfMove', limit: 1, text: b => `you step back 1 rank; ${moreW(b, 0.1)}`, fits: a => !a.from.every(r => r === 4),
   apply: a => { add(a, { k: 'step', dir: -1, n: 1 }); more(a, 0.1); } });
 // ---------- target move (1, heal or buff, single ally): +10% more power
-mod({ name: 'Rallying', family: 'targetMove', limit: 1, text: b => `the ally steps forward 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+mod({ name: 'Pull Forward', family: 'targetMove', limit: 1, text: b => `the ally steps forward 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'allyStep', dir: 1 }); more(a, 0.1); } });
-mod({ name: 'Sheltering', family: 'targetMove', limit: 1, text: b => `the ally steps back 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+mod({ name: 'Pull Back', family: 'targetMove', limit: 1, text: b => `the ally steps back 1 rank; ${moreW(b, 0.1)}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
   apply: a => { add(a, { k: 'allyStep', dir: -1 }); more(a, 0.1); } });
 // ---------- reach
-mod({ name: 'Reaching', family: 'reach', text: b => (b.target.ranks ? `also reaches rank ${Math.max(...b.target.ranks) + 1}` : 'reaches 1 rank further'),
+mod({ name: 'Long reach', family: 'reach', text: b => (b.target.ranks ? `also reaches rank ${Math.max(...b.target.ranks) + 1}` : 'reaches 1 rank further'),
   fits: a => !!a.target.ranks && a.target.ranks.length < 4 && Math.max(...a.target.ranks) < 4 && !a.target.pick && a.target.area !== 'all',
   apply: a => { const r = a.target.ranks!; a.target = { ...a.target, ranks: [...r, (Math.max(...r) + 1) as Rank] }; } });
 const footworkRank = (a: Ability): Rank => { const hi = Math.max(...a.from), lo = Math.min(...a.from); return (hi < 4 ? hi + 1 : lo - 1) as Rank; };
-mod({ name: 'Footwork', family: 'reach', text: b => `also usable from rank ${footworkRank(b)}`, fits: a => a.from.length < 4,
+mod({ name: 'Versatile', family: 'reach', text: b => `also usable from rank ${footworkRank(b)}`, fits: a => a.from.length < 4,
   apply: a => { a.from = [...a.from, footworkRank(a)].sort() as Rank[]; } });
 // ---------- scaling (smooth, never a threshold)
 mod({ name: 'Executing', family: 'scaling', text: () => 'up to 30% more damage, the more HP the target has lost', fits: isDamaging,
@@ -201,39 +201,39 @@ mod({ name: 'Desperate', family: 'scaling', text: b => `up to 30% more ${what(b)
     a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, desperate: (e.desperate ?? 0) + 0.3 } : e));
   } });
 // ---------- condition
-mod({ name: 'Opportunist', family: 'condition', text: () => '15% more damage against a target with any status', fits: isDamaging,
+mod({ name: 'Exploiting', family: 'condition', text: () => '15% more damage against a target with any status', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetHas', status: 'any' }, more: 0.15 }] }; } });
-mod({ name: 'Crushing', family: 'condition', text: () => '20% more damage against a shielded target', fits: isDamaging,
+mod({ name: 'Shieldbreaker', family: 'condition', text: () => '20% more damage against a shielded target', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetShielded' }, more: 0.2 }] }; } });
 // ---------- coins (coin mods also fit token-only cards: there they add land %)
 mod({ name: 'Lucky', family: 'coins', text: b => (tokenOnly(b) ? '+5% chance for its statuses to land' : '+5% heads chance on each coin'), fits: a => coinCard(a) || statusCard(a),
   apply: a => { a.coin = { ...a.coin, ...(tokenOnly(a) ? { land: (a.coin?.land ?? 0) + 0.05 } : { heads: (a.coin?.heads ?? 0) + 0.05 }) }; } });
-mod({ name: 'Consistent', family: 'coins', text: b => (tokenOnly(b) ? '+10% chance for its statuses to land' : `re-flips once when under ${pcw(P.badFlipShare)} of the coins land heads`),
+mod({ name: 'Steady', family: 'coins', text: b => (tokenOnly(b) ? '+10% chance for its statuses to land' : `re-flips once when under ${pcw(P.badFlipShare)} of the coins land heads`),
   fits: a => coinCard(a) || statusCard(a),
   apply: a => { a.coin = { ...a.coin, ...(tokenOnly(a) ? { land: (a.coin?.land ?? 0) + 0.1 } : { reroll: true }) }; } });
-mod({ name: 'Gamble', family: 'coins', text: b => `its coins land all heads or all tails; ${moreW(b, 0.1)}`, fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'All-or-Nothing', family: 'coins', text: b => `its coins land all heads or all tails; ${moreW(b, 0.1)}`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { a.coin = { ...a.coin, gamble: true }; more(a, 0.1); } });
 // ---------- double-edged (D-0232: the self-cost's price plus the mod's 10, as more damage or healing)
 mod({ name: 'Reckless', family: 'doubleEdged', text: b => `${moreW(b, 0.3)}; you get 1 Vulnerable`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.3); add(a, selfTok('vulnerable', 1)); } });
-mod({ name: 'Ponderous', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.2)}; you get 1 Slow`, fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Lumbering', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.2)}; you get 1 Slow`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.2); add(a, selfTok('slow', 1)); } });
-mod({ name: 'Fraught', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.3)}; you gain ${P.stressLittle} stress`, fits: a => isDamaging(a) || healsTarget(a),
+mod({ name: 'Harrowing', family: 'doubleEdged', rare: true, text: b => `${moreW(b, 0.3)}; you gain ${P.stressLittle} stress`, fits: a => isDamaging(a) || healsTarget(a),
   apply: a => { more(a, 0.3); add(a, { k: 'stress', n: P.stressLittle, to: 'self' }); } });
-mod({ name: 'Blood Price', family: 'doubleEdged', rare: true, text: () => '30% more damage; costs 10% of your max HP', fits: isDamaging,
+mod({ name: 'Blood magic', family: 'doubleEdged', rare: true, text: () => '30% more damage; costs 10% of your max HP', fits: isDamaging,
   apply: a => { more(a, 0.3); a.cost = { ...a.cost, hpShare: r3((a.cost?.hpShare ?? 0) + 0.1) }; } });
 mod({ name: 'Transfusion', family: 'doubleEdged', rare: true, text: () => '30% more healing; costs 10% of your max HP', fits: a => healsTarget(a) && a.target.side !== 'self',
   apply: a => { more(a, 0.3); a.cost = { ...a.cost, hpShare: r3((a.cost?.hpShare ?? 0) + 0.1) }; } });
 // ---------- other
-mod({ name: 'Double Strike', family: 'other', text: () => '15% chance to happen twice', fits: () => true,
+mod({ name: 'Repeating', family: 'other', text: () => '15% chance to happen twice', fits: () => true,
   apply: a => { a.coin = { ...a.coin, repeatChance: 0.15 }; } });
 mod({ name: 'Soothing', family: 'other', rare: true, text: () => `you lose ${P.stressLittle} stress`, fits: () => true, apply: a => add(a, { k: 'stress', n: -P.stressLittle, to: 'self' }) });
 mod({ name: 'Calming', family: 'other', rare: true, text: b => `${allyW(b)} ${allyW(b) === 'you' ? 'lose' : 'loses'} ${P.stressLittle} stress`, fits: a => onAlly(a) && (healsTarget(a) || isBuff(a)), apply: a => add(a, { k: 'stress', n: -P.stressLittle }) });
 // ---------- conditional
 mod({ name: 'Quick', family: 'conditional', text: b => cdW(b, -1), fits: a => (a.cost?.cd ?? 0) >= 1, apply: a => cd(a, -1) });
-mod({ name: 'Measured', family: 'conditional', text: b => `${moreW(b, 0.2)}; ${cdW(b, 1)}`, fits: a => (a.cost?.cd ?? 0) >= 1 && cdPriced(a) && (isDamaging(a) || healsTarget(a)),
+mod({ name: 'Patient', family: 'conditional', text: b => `${moreW(b, 0.2)}; ${cdW(b, 1)}`, fits: a => (a.cost?.cd ?? 0) >= 1 && cdPriced(a) && (isDamaging(a) || healsTarget(a)),
   apply: a => { more(a, 0.2); cd(a, 1); } }); // D-0232: a round of cooldown (+10) plus the mod's 10
-mod({ name: 'Composed', family: 'conditional', text: () => 'drops the Vulnerable it puts on you',
+mod({ name: 'Safe', family: 'conditional', text: () => 'drops the Vulnerable it puts on you',
   fits: a => a.effects.filter(e => e.k === 'token' && e.to === 'self' && (e.token === 'slow' || e.token === 'vulnerable')).length >= 2,
   apply: a => { a.effects = a.effects.filter(e => !(e.k === 'token' && e.to === 'self' && e.token === 'vulnerable')); } });
 mod({ name: 'Potent', family: 'conditional',
@@ -279,11 +279,26 @@ const blesses = (a: Ability) => a.effects.some(e => e.k === 'token' && e.token =
 const blessCopies = (a: Ability) => (a.effects.find(e => e.k === 'token' && e.token === 'blessed') as Extract<Effect, { k: 'token' }> | undefined)?.copies ?? 1;
 mod({ name: 'Lasting', family: 'bless', rare: true, text: b => `Blessed ${blessCopies(b)} → ${Math.min(P.tokenCap, blessCopies(b) + 1)} copies; ${cdW(b, 2)}`, fits: a => blesses(a) && cdPriced(a),
   apply: a => { a.effects = a.effects.map(e => (e.k === 'token' && e.token === 'blessed' ? { ...e, copies: Math.min(P.tokenCap, (e.copies ?? 1) + 1) } : e)); cd(a, 2); } });
-mod({ name: 'Self-blessing', family: 'bless', rare: true, text: b => `you also gain ${blessCopies(b)} Blessed; ${cdW(b, 2)}`, fits: a => blesses(a) && cdPriced(a) && a.target.side !== 'self',
+mod({ name: 'Self-buffing', family: 'bless', rare: true, text: b => `you also gain ${blessCopies(b)} Blessed; ${cdW(b, 2)}`, fits: a => blesses(a) && cdPriced(a) && a.target.side !== 'self',
   apply: a => { const b = a.effects.find(e => e.k === 'token' && e.token === 'blessed') as Extract<Effect, { k: 'token' }>; add(a, { ...b, to: 'self' }); cd(a, 2); } });
 
 /** Every ability mod by name. */
 export const ABILITY_MODS: Record<string, ModDef> = Object.fromEntries(M.map(m => [m.name, m]));
+
+/** Old mod name → its name now (D-0279: names a player and the AI can guess), so old saves' Ability.mods / PrerolledAbility.mods still resolve. */
+export const MOD_RENAMED: Record<string, string> = {
+  Fiery: 'Fire', Frosty: 'Ice', Charged: 'Lightning', Dark: 'Chaos', Brutal: 'Physical',
+  'Debuffing: Weak': 'Weakening', 'Debuffing: Vulnerable': 'Exposing', 'Debuffing: Cursed': 'Cursing', 'Debuffing: Slow': 'Slowing',
+  'Debuffing: Festering': 'Festering', 'Debuffing: Marked': 'Marking', 'Debuffing: Type Vulnerability': 'Sundering',
+  Heavy: 'Knockback', Blessed: 'Blessing', Emboldening: 'Empowering', Guarding: 'Shielding', Empathic: 'Sharing', Overflow: 'Overheal Shield',
+  Rallying: 'Pull Forward', Sheltering: 'Pull Back', Reaching: 'Long reach', Footwork: 'Versatile', Opportunist: 'Exploiting', Crushing: 'Shieldbreaker',
+  Consistent: 'Steady', Gamble: 'All-or-Nothing', Ponderous: 'Lumbering', Fraught: 'Harrowing', 'Blood Price': 'Blood magic', 'Double Strike': 'Repeating',
+  Measured: 'Patient', Composed: 'Safe', 'Self-blessing': 'Self-buffing',
+};
+/** a stored mod name as it is called now (an old save's name maps to the new one) */
+export const modId = (name: string): string => MOD_RENAMED[name] ?? name;
+/** the mod a stored name means, old names included; every lookup of a stored mod name goes through here */
+export const modDef = (name: string): ModDef | undefined => ABILITY_MODS[modId(name)];
 
 export const modsFitting = (a: Ability): ModDef[] => M.filter(m => m.fits(a));
 
@@ -316,22 +331,23 @@ export function rollModCount(rng: RngState, skillStar: number): number {
   return 0;
 }
 
-/** A copy of the ability with these mods applied, in order, and their names in `mods`. */
+/** A copy of the ability with these mods applied, in order, and their names (as called now) in `mods`. */
 export function applyMods(base: Ability, names: string[]): Ability {
   const a = JSON.parse(JSON.stringify(base)) as Ability;
-  for (const n of names) {
+  const ids = names.map(modId);
+  for (const n of ids) {
     const m = ABILITY_MODS[n];
     if (!m) throw new Error('no ability mod ' + n);
     m.apply(a);
   }
-  if (names.length) a.mods = [...(base.mods ?? []), ...names];
+  if (ids.length) a.mods = [...(base.mods ?? []), ...ids];
   return a;
 }
 
-/** id: the stored mod name (Ability.mods); name: as players read it ("Debuffing (Weak)"); text: what it changes on this card */
+/** id: the stored mod name (Ability.mods); name: as players read it ("Weakening"); text: what it changes on this card */
 export interface ModDetail { id: string; name: string; text: string }
-/** a mod's name as players read it: a family-qualified name loses its colon, which the "name: what it does" lines use ("Debuffing: Weak" → "Debuffing (Weak)") */
-export const modLabel = (id: string): string => id.replace(/^(.+?): (.+)$/, '$1 ($2)');
+/** a stored mod's name as players read it: its name now, and a qualified "X: Y" name loses its colon, which the "name: what it does" lines use ("X (Y)") */
+export const modLabel = (id: string): string => modId(id).replace(/^(.+?): (.+)$/, '$1 ($2)');
 /**
  * Each mod on the ability by name, with what it changes on this card in plain words (D-0219: shown wherever the ability shows).
  * The words read the card as it was before each mod (replayed from its catalog base), so "deals Frost instead of Physical" names the old type.
@@ -342,7 +358,7 @@ export function modDetails(ab: Ability): ModDetail[] {
   let b: Ability | null;
   try { b = ability(ab.id); } catch { b = null; }
   return names.map(name => {
-    const m = ABILITY_MODS[name];
+    const m = modDef(name);
     if (!m) return { id: name, name: modLabel(name), text: '' };
     const text = m.text(b ?? ab);
     if (b) { const next = JSON.parse(JSON.stringify(b)) as Ability; m.apply(next); b = next; }

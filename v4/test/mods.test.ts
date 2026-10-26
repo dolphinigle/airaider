@@ -1,7 +1,7 @@
 // D-0219: every ability mod is shown with what it does, from one engine helper (modDetails), carried by abilityDetails.
 import { describe, expect, it } from 'vitest';
 import { abilityDetails, modDetails } from '../src/engine/index';
-import { ABILITY_MODS, applyMods, modsFitting } from '../src/engine/data/abilityMods';
+import { ABILITY_MODS, MOD_RENAMED, applyMods, modsFitting } from '../src/engine/data/abilityMods';
 import { ABILITIES, ability } from '../src/engine/data/abilities';
 import { generateMerc } from '../src/engine/data/mercgen';
 import { seedRng } from '../src/engine/rng';
@@ -29,12 +29,24 @@ describe('modDetails (D-0219)', () => {
   });
 
   it('says what changes on this card: the element names the old type', () => {
-    expect(modDetails(applyMods(ability('Two-handed|Heavy Strike'), ['Frosty']))).toEqual([{ id: 'Frosty', name: 'Frosty', text: 'deals Frost instead of Physical; 10% more damage' }]);
-    expect(modDetails(applyMods(ability('Fire|Fireball'), ['Fiery']))[0]!.text).toBe('10% more damage (already Fire)');
+    expect(modDetails(applyMods(ability('Two-handed|Heavy Strike'), ['Ice']))).toEqual([{ id: 'Ice', name: 'Ice', text: 'deals Frost instead of Physical; 10% more damage' }]);
+    expect(modDetails(applyMods(ability('Fire|Fireball'), ['Fire']))[0]!.text).toBe('10% more damage (already Fire)');
+  });
+
+  it('an old save\'s mod names still resolve, as the new names (D-0279)', () => {
+    const old = applyMods(ability('Two-handed|Heavy Strike'), ['Debuffing: Weak', 'Fiery', 'Double Strike']);
+    expect(old).toEqual(applyMods(ability('Two-handed|Heavy Strike'), ['Weakening', 'Fire', 'Repeating']));
+    expect(old.mods).toEqual(['Weakening', 'Fire', 'Repeating']);
+    // an ability saved with the old names on it reads as the new ones
+    const saved = { ...old, mods: ['Debuffing: Weak', 'Fiery', 'Double Strike'] };
+    expect(modDetails(saved)).toEqual(modDetails(old).map((d, i) => ({ ...d, id: saved.mods[i]! })));
+    expect(modDetails(saved).map(d => d.name)).toEqual(['Weakening', 'Fire', 'Repeating']);
+    expect(modDetails(saved).every(d => d.text)).toBe(true);
+    for (const [from, to] of Object.entries(MOD_RENAMED)) { expect(ABILITY_MODS[from], from).toBeUndefined(); expect(ABILITY_MODS[to], to).toBeDefined(); }
   });
 
   it('each mod reads the card as the earlier mods left it', () => {
-    const d = modDetails(applyMods(ability('Two-handed|Stunning Blow'), ['Quick', 'Measured']));
+    const d = modDetails(applyMods(ability('Two-handed|Stunning Blow'), ['Quick', 'Patient']));
     expect(d.map(x => x.text)).toEqual(['cooldown 2 → 1', '20% more damage; cooldown 1 → 2']);
   });
 

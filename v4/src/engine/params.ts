@@ -144,7 +144,7 @@ export const P = {
   // --- foe AI (E-0012 policy)
   foeHealAt: 0.6,             // 'allyHurt' condition: an ally under this HP share
   // --- fight engine (src/engine/fight/)
-  badFlipShare: 0.2,          // Consistent / Masterwork re-flip a bad flip once: under 20% heads (E-0007 Mod catalog, equipment.md)
+  badFlipShare: 0.2,          // Steady / Masterwork re-flip a bad flip once: under 20% heads (E-0007 Mod catalog, equipment.md)
   // foe mods, [base, plus] (D-0116 → D-0206)
   mods: {
     Brutal: [0.25, 0.5], Enraged: [0.3, 0.6], Deadly: [0.15, 0.3], Murky: [0.1, 0.2], Hulking: [0.25, 0.5],

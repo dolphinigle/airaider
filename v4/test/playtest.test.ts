@@ -109,7 +109,7 @@ describe('previews (playtest)', () => {
     expect(got).toBeGreaterThanOrEqual(sh[0]);
     expect(got).toBeLessThanOrEqual(sh[1]);
   });
-  it('a cleanse rider offers no picks on clean allies, and a Gamble card says so', () => {
+  it('a cleanse rider offers no picks on clean allies, and an All-or-Nothing card says so', () => {
     const cleanse: Ability = { id: 'Holy|Cleanse Ally', name: 'Cleanse Ally', skill: 'Blade', from: [1, 2, 3, 4], target: { side: 'ally' }, effects: [{ k: 'cleanse', what: 'all' }] as Ability['effects'],
       hit: { power: 0.5, type: 'Physical' }, rider: { target: { side: 'ally' }, effects: [{ k: 'cleanse', what: 'all' }] as Ability['effects'], atkFrom: [1, 2, 3, 4] } };
     const fixed: Ability = { ...cleanse, target: { side: 'foe' }, effects: [] };
@@ -122,7 +122,7 @@ describe('previews (playtest)', () => {
     m3.stacks.push({ kind: 'poison', potency: 2, count: 2, source: 'f' });
     expect(picks()).toBe(1);
     expect(fightChoices(s).find(x => x.cmd.t === 'ability' && x.cmd.ability === 'Holy|Cleanse Ally')!.cmd).toMatchObject({ ally: 'm3' });
-    expect(fightChoices(s).find(x => x.cmd.t === 'ability' && x.cmd.ability === 'Blade|Gamble')!.preview!.note).toMatch(/Gamble/);
+    expect(fightChoices(s).find(x => x.cmd.t === 'ability' && x.cmd.ability === 'Blade|Gamble')!.preview!.note).toMatch(/All-or-Nothing/);
   });
 });
 

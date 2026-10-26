@@ -191,7 +191,7 @@ function preview(c: Ctx, u: Unit, ab: Ability, ts: TargetSet, ally: TargetSet | 
   const tgt = [...new Set(ts.ids.map(id => viaGuard(c.f.units[id]!)))];
   scan(ab.effects.filter(e => !('to' in e) || !e.to || e.to === 'target' || e.to === 'main'), tgt);
   if (land.length) p.land = land;
-  if (ab.coin?.gamble) p.note = 'Gamble: all heads or all tails';
+  if (ab.coin?.gamble) p.note = 'All-or-Nothing: all heads or all tails';
   if (ab.rider) p.note = p.note ? p.note + ' · rider' : 'rider';
   return p;
 }

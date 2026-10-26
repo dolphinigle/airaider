@@ -45,7 +45,7 @@ export function AttrTag({ skill, ab, u, className = '' }: { skill?: string; ab?:
   return <span className={`attr-tag ${className}`} title={tip}>{a}</span>;
 }
 
-/** D-0219: each mod with what it does, one a line ("✦ Frosty: deals Frost instead of Physical; 10% more damage"), for title tooltips */
+/** D-0219: each mod with what it does, one a line ("✦ Ice: deals Frost instead of Physical; 10% more damage"), for title tooltips */
 export const modLines = (ab: Ability): string => modDetails(ab).map(m => `✦ ${m.name}: ${m.text}`).join('\n');
 /** an ability's hover title: its description, then its mods with their words (D-0219) */
 export const abTitle = (ab: Ability, desc: string): string => [desc, modLines(ab)].filter(Boolean).join('\n');

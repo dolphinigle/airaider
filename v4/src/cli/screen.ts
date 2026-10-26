@@ -3,7 +3,7 @@
 import { P, STACK_EMOJI, STATE_EMOJI, TOKEN_EMOJI } from '../engine/params';
 import type { Ability, Choice, Condition, Effect, HitMod, FightState, GameEvent, GameState, Side, StackKind, StateKind, TokenKind, Unit } from '../engine/types';
 import { renderCampaign } from './campaign';
-import { abilityDetails, abilityEstimate, abilitySkillText, estText, modDetails, numberCoins, rangeText, type PlainEstimate } from '../engine/index';
+import { abilityDetails, abilityEstimate, abilitySkillText, estText, modDetails, modLabel, numberCoins, rangeText, type PlainEstimate } from '../engine/index';
 
 const TOK: Record<TokenKind, string> = {
   strength: 'Str', weak: 'Weak', blessed: 'Bless', cursed: 'Curse', keen: 'Keen', block: 'Block', vulnerable: 'Vuln', dodge: 'Dodge', ward: 'Ward',
@@ -175,7 +175,7 @@ const hitModText = (m: HitMod, k?: CoinsFn): string => {
   }
 };
 
-/** D-0219: each mod on the ability with what it does, one a line: "✦ Frosty: deals Frost instead of Physical; 10% more damage" */
+/** D-0219: each mod on the ability with what it does, one a line: "✦ Ice: deals Frost instead of Physical; 10% more damage" */
 export const modLines = (ab: Ability, indent: string): string[] => modDetails(ab).map(m => `${indent}✦ ${m.name}: ${m.text}`);
 
 /**
@@ -210,7 +210,7 @@ function kitBlock(state: GameState, f: FightState, u: Unit, cs: Choice[]): strin
     const cd = u.cooldowns[id] ?? 0, used = ab.cost?.usesFight != null ? u.uses[id] ?? 0 : u.questUses?.[id] ?? 0, lim = ab.cost?.usesFight ?? ab.cost?.usesQuest;
     const offered = cs.some(c => c.cmd.t === 'ability' && c.cmd.ability === id);
     const why = cd > 0 ? `cd ${cd}` : lim != null && used >= lim ? 'used up' : !ab.from.includes(rank as 1) ? 'wrong rank' : !offered ? 'no target in reach' : '';
-    const mods = ab.mods?.length ? ` {${ab.mods.join(', ')}}` : '';
+    const mods = ab.mods?.length ? ` {${ab.mods.map(modLabel).join(', ')}}` : '';
     const est = estLine(abilityEstimate(u, ab, state));
     return `    ${why ? '✗' : '•'} ${ab.name}${ab.base ? ` (${ab.base})` : ''}${ab.skill ? ' [' + abilitySkillText(ab, u) + ']' : ''}${mods}${why ? ' [' + why + ']' : ''}: ${describe(ab, undefined, u)}${est ? ` · ${est}` : ''}`;
   });

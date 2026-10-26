@@ -179,7 +179,7 @@ describe('stress multipliers (D-0082)', () => {
   });
 });
 
-describe('Consistent re-flips only a bad flip (E-0007: under 20% heads)', () => {
+describe('Steady re-flips only a bad flip (E-0007: under 20% heads)', () => {
   it('the threshold is 20%', () => { expect(P.badFlipShare).toBe(0.2); });
 });
 

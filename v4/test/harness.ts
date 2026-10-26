@@ -33,6 +33,7 @@ function seed(c: Ctx, m: Unit): void {
     x.hp = Math.max(1, Math.floor(x.hp * 0.6));
     pushStack(c, x, 'regen', 2, 2, x.id);
     pushStack(c, x, 'poison', 1, 2, 'f1');
+    addState(c, x, 'marked', 2, { source: 'f1' }); // foe cards that hunt the Marked always find prey (not left to the squad seed)
     addTok(c, x, 'blessed', false, 1);
     addTok(c, x, 'block', false, 1);
   }

@@ -151,7 +151,15 @@ export function abilityValue(ab0: Ability): AbilityValue {
           }
           break;
         }
-        case 'state': v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * (VALUE.stateNow.includes(e.state) ? 1 : D) * onArea * mult); break;
+        case 'state': {
+          v(`${label}${e.state} ${e.turns ?? 1}t`, (VALUE.state[e.state] ?? 15) * (e.turns ?? 1) * (e.state === 'riposte' ? (e.potency ?? 0.6) / 0.6 : 1) * (VALUE.stateNow.includes(e.state) ? 1 : D) * onArea * mult);
+          for (const h of e.then ?? []) if (h.k === 'token') { // a hangover when the state ends: priced as a token's hangover
+            const hw = h.token === 'stun' ? VALUE.stun : (VALUE.token[h.token] ?? 30) * VALUE.copies.slice(0, h.copies ?? 1).reduce((a, x) => a + x, 0) * D;
+            if (self || t.side === 'self') b(`${label}then ${h.copies ?? 1} ${h.token} on you (hangover)`, hw * VALUE.selfBadShare);
+            else v(`${label}then ${h.copies ?? 1} ${h.token} on the ally (hangover)`, -hw * VALUE.selfBadShare * onArea * mult);
+          }
+          break;
+        }
         case 'stack': case 'elementStack': {
           const s = 'stack' in e ? e.stack : 'element';
           const share = e.share ?? (s === 'shocked' ? P.shockedShare : s === 'regen' ? P.regenShare : P.dotShare), cnt = s === 'shocked' ? 1 : ('count' in e ? e.count : undefined) ?? P.dotCount;

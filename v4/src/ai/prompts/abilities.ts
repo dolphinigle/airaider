@@ -1,7 +1,7 @@
 // The abilities call (designer 2026-10-25: "name the skills too"; two calls at most a recruit): asked right after the recruit call,
 // once the merc's skills are final. The model gives each ability the merc's own name over its plain base name; the base stays the
 // card's description, the rank circles and numbers stay the engine's. One name per move, in the order given. Each move's mod names ride
-// along (designer 2026-10-26), so the name fits the card as modded: a Fiery move deals fire, whatever its base says.
+// along (designer 2026-10-26), so the name fits the card as modded: a Fire move deals fire, whatever its base says.
 import type { AiRequest } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { SYSTEM, arr, obj, str, strEnum } from './common';

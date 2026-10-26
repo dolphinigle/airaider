@@ -13,6 +13,7 @@ import { DAMAGE_TYPES } from '../params';
 import { SKILLS } from '../data/abilities';
 import { isWM, legalBattle, type Race } from '../data/mercgen';
 import { KIT_MODS } from '../data/kitmods';
+import { modId } from '../data/abilityMods';
 import { newMerc } from '../campaign/career';
 import { ATOMS, FAMILY_EMOJI, HABITS, INITIALS, INITIALS_FOR, KEEPSAKES, MATERIAL_STUFF, PLURAL, SKILL_EMOJI } from './index';
 
@@ -377,8 +378,8 @@ function abilitiesRequest(camp: Campaign, u: Unit, rec: Extract<AiRequest, { kin
   const info = u.career?.info;
   if (!info) return;
   // the mod names ride along, so a name can fit them (designer 2026-10-26, D-0278: names only; more info swamps a cheap model).
-  // A family-qualified name keeps its qualifier only ("Debuffing: Marked" → "Marked"), as brackets already mean the school
-  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name, mods: pa.mods.map(m => m.replace(/^.+?: /, '')) })));
+  // each as called now (old saves' names map to the new ones); a qualified "X: Y" name would keep only Y, as brackets already mean the school
+  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name, mods: pa.mods.map(m => modId(m).replace(/^.+?: /, '')) })));
   if (!moves.length) return;
   const pp = rec.people ? `${rec.people} human` : rec.race;
   const card = u.career?.line ? ` Their hire card: ${u.career.line}` : ''; // the voice the recruit call already set

@@ -1,5 +1,5 @@
 // Damage, heal, shield and stack estimates (D-0212): min, max and the AVERAGE (the expected value of exactly what resolve.ts does).
-// Computed analytically from the coin distribution (binomial over heads, Gamble, Consistent's re-flip, the crit that turns every coin
+// Computed analytically from the coin distribution (binomial over heads, All-or-Nothing, Steady's re-flip, the crit that turns every coin
 // heads); never draws from the game's rng. Per target (Defense, Block / Vulnerable, Chilled, Shocked, caps…) or plain (no target).
 // D-0255: each number on a merc card flips its own round(power × coins) coins, each heads 1 point (numberCoins).
 
@@ -62,7 +62,7 @@ export function hitView(c: Ctx, u: Unit, ab: Pick<Ability, 'hit' | 'cost'>, t?: 
 /** one possible flip result and its probability; `crit` = a merc crit (all heads) or a foe crit (×foeCritMult) */
 export interface Outcome { p: number; heads: number; crit: boolean }
 
-/** n coins at heads chance p, Gamble (all or nothing), Consistent's one re-flip of a bad flip, then a crit chance that turns every coin heads */
+/** n coins at heads chance p, All-or-Nothing, Steady's one re-flip of a bad flip, then a crit chance that turns every coin heads */
 export function flipOutcomes(n: number, p: number, crit: number, coin?: Ability['coin']): Outcome[] {
   let base: number[];
   if (n <= 0) base = [1];

@@ -203,7 +203,7 @@ export type Effect =
   | ({ k: 'heal'; to?: EffectTo;
       triage?: number;                  // up to +triage more by the target's HP lost
       desperate?: number;               // up to +desperate more by the user's HP lost (Desperate Heal)
-      overflowShield?: number }         // share of healing past full HP that becomes shield (gear/mod Overflow)
+      overflowShield?: number }         // share of healing past full HP that becomes shield (gear/mod Overheal Shield)
       & Amount)
   | ({ k: 'shield'; to?: EffectTo } & Amount)
   | ({ k: 'hurt'; type: DamageType; to?: EffectTo } & Amount) // direct damage to non-hit targets, e.g. Cauterize Wounds hurting the ally it cleanses
@@ -252,10 +252,10 @@ export interface AbilityCost {
 /** Coin-level ability mods (E-0017 migration §Mods; equipment.md Masterwork). */
 export interface CoinMods {
   heads?: number;          // + points heads chance (Lucky 0.05)
-  gamble?: boolean;        // all heads or all tails (Gamble)
-  reroll?: boolean;        // re-flip a bad flip once (Consistent); on a token-only card see `land`
+  gamble?: boolean;        // all heads or all tails (All-or-Nothing)
+  reroll?: boolean;        // re-flip a bad flip once (Steady); on a token-only card see `land`
   land?: number;           // + land chance on its bad tokens / forced moves
-  repeatChance?: number;   // chance the action fires again (Double Strike / Echo mod)
+  repeatChance?: number;   // chance the action fires again (Repeating / Echo mod)
 }
 
 export interface Ability {
@@ -560,7 +560,7 @@ export type AiRequest =
   | { id: string; kind: 'run'; quest: number; title: string; hook: string; family: string; place: string; goal: string; atoms: string[];
       nodes: AiRunNode[]; tickets: AiRunTicket[]; foes: AiFoe[] }
   | { id: string; kind: 'abilities'; merc: string; name: string; who: string; // a second call after the recruit call: the merc's own names for its abilities (designer 2026-10-25)
-      moves: { id: string; base: string; skill: string; mods?: string[] }[] }   // id = the ability id ('Skill|Base'); base = its plain name; skill = the merc's word for the skill; mods: its mod names, "Fiery", "Weak"
+      moves: { id: string; base: string; skill: string; mods?: string[] }[] }   // id = the ability id ('Skill|Base'); base = its plain name; skill = the merc's word for the skill; mods: its mod names, "Fire", "Weakening"
   | { id: string; kind: 'recruit'; merc: string; race: string; people: string | null; gender: string; background: string; traits: string[];
       found: string | null;            // the ticket line it was pulled from (D-0149)
       keepsake: string;                // a dealt keepsake word for the image line (variety from dealt inputs)

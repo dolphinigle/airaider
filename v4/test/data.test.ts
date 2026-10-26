@@ -53,10 +53,10 @@ function unitErrors(u: Unit): string[] {
 }
 
 describe('abilities', () => {
-  it('ports every base ability of the 31 battle skills into the schema, at least 10 a skill (D-0224)', () => {
+  it('ports every base ability of the 31 battle skills into the schema, exactly 15 a skill (D-0224 → D-0279)', () => {
     expect(Object.keys(SKILLS)).toHaveLength(31);
     expect(Object.keys(ABILITIES)).toHaveLength(Object.values(SKILL_ABILITIES).flat().length);
-    for (const ids of Object.values(SKILL_ABILITIES)) expect(ids.length).toBeGreaterThanOrEqual(10);
+    for (const [skill, ids] of Object.entries(SKILL_ABILITIES)) expect(ids.length, skill).toBe(15);
     const errs = Object.values(ABILITIES).flatMap(abilityErrors);
     expect(errs).toEqual([]);
   });
