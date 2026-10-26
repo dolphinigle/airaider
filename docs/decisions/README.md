@@ -287,4 +287,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0278](D-0278-prompts-for-cheap-models-are-short-and-simple-detail-that-he.md) | Prompts for cheap models are short and simple; detail that helps Opus swamps them | accepted | designer | 2026-10-26 |
 | [D-0279](D-0279-the-ai-picks-each-battle-skill-s-6-abilities-and-their-mods-.md) | The AI picks each battle skill's 6 abilities and their mods from an engine deal, one call per skill; 15 bases per skill; mod renames | accepted | designer | 2026-10-26 |
 | [D-0280](D-0280-two-alternative-standard-attacks-for-most-battle-skills.md) | Two alternative standard attacks for most battle skills | accepted | designer | 2026-10-26 |
+| [D-0281](D-0281-card-pass-per-skill-and-budget-fixes-from-the-skill-list-rev.md) | Card pass per skill and budget fixes from the skill list review | accepted | designer | 2026-10-26 |
 <!-- index:end -->
