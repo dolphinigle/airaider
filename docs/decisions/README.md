@@ -241,7 +241,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0232](D-0232-ability-mods-priced-by-the-budget-a-mod-is-worth-about-10-po.md) | Ability mods priced by the budget: a mod is worth about 10 points; added effects pay their price minus 10 | superseded → D-0233 | designer | 2026-10-25 |
 | [D-0233](D-0233-mod-tweaks-haste-slow-and-marked-mods-cost-nothing-ally-move.md) | Mod tweaks: Haste, Slow and Marked mods cost nothing; ally moves +10%; Reckless +30%; no 100%-to-land text | accepted | designer | 2026-10-25 |
 | [D-0234](D-0234-hp-heals-when-the-squad-returns-home-injuries-and-stress-sta.md) | HP heals when the squad returns home; injuries and stress stay | accepted | designer | 2026-10-25 |
-| [D-0235](D-0235-the-ai-names-each-merc-s-abilities-in-a-second-call-after-th.md) | The AI names each merc's abilities in a second call after the recruit call; two calls at most a recruit | accepted | designer | 2026-10-25 |
+| [D-0235](D-0235-the-ai-names-each-merc-s-abilities-in-a-second-call-after-th.md) | The AI names each merc's abilities in a second call after the recruit call; two calls at most a recruit | superseded → D-0279 | designer | 2026-10-25 |
 | [D-0236](D-0236-squads-of-4-on-every-quest-from-prestige-ii-a-new-prestige-t.md) | Squads of 4 on every quest from Prestige II; a new Prestige tier posts a new board; the Mine digs nothing | accepted | designer | 2026-10-25 |
 | [D-0237](D-0237-skill-levels-land-as-soon-as-their-xp-is-there-capped-at-the.md) | Skill levels land as soon as their XP is there, capped at the merc's level | superseded → D-0244 | designer | 2026-10-25 |
 | [D-0238](D-0238-a-merc-can-be-dismissed-between-quests-the-gui-plays-short-s.md) | A merc can be dismissed between quests; the GUI plays short synthesized sound effects | accepted | designer | 2026-10-25 |
@@ -285,4 +285,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0276](D-0276-1-star-recruit-tickets-are-a-common-reward-and-cheap-so-a-no.md) | "1★ recruit tickets are a common reward and cheap, so a normal week pulls 1–2 recruits" | accepted | designer | 2026-10-26 |
 | [D-0277](D-0277-a-two-attribute-skill-flips-80-of-the-stronger-attribute-and.md) | A two-attribute skill flips 80% of the stronger attribute and 20% of the weaker | accepted | designer | 2026-10-26 |
 | [D-0278](D-0278-prompts-for-cheap-models-are-short-and-simple-detail-that-he.md) | Prompts for cheap models are short and simple; detail that helps Opus swamps them | accepted | designer | 2026-10-26 |
+| [D-0279](D-0279-the-ai-picks-each-battle-skill-s-6-abilities-and-their-mods-.md) | The AI picks each battle skill's 6 abilities and their mods from an engine deal, one call per skill; 15 bases per skill; mod renames | accepted | designer | 2026-10-26 |
 <!-- index:end -->
