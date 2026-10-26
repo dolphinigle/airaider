@@ -282,4 +282,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0273](D-0273-merchant-stock-tops-out-at-4-stars-5-stars-only-from-legenda.md) | "Merchant stock tops out at 4★; 5★ only from the Legendary tiers" | accepted → D-0274 | designer | 2026-10-26 |
 | [D-0274](D-0274-tickets-guarantee-a-floor-on-one-fixed-star-ladder-merchant-.md) | "Tickets guarantee a floor on one fixed star ladder; Merchant stock in half stars" | accepted | designer | 2026-10-26 |
 | [D-0275](D-0275-haiku-as-a-third-ai-text-option-the-cheapest.md) | "Haiku as a third AI text option, the cheapest" | accepted | designer | 2026-10-26 |
+| [D-0276](D-0276-1-star-recruit-tickets-are-a-common-reward-and-cheap-so-a-no.md) | "1★ recruit tickets are a common reward and cheap, so a normal week pulls 1–2 recruits" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
