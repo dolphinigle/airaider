@@ -158,5 +158,7 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0271 (designer): from Prestige IV at most one Short on the board (IV–VI Short, Medium, Medium); every board offers at least one ticket.
 - 2026-10-26, D-0272 (designer, real game): tickets (recruit, material, relic, captive) are likely the main quest reward, and selling them the main way to make gold.
 - 2026-10-26, D-0273 (designer; the odds are Claude's): the Merchant stocks up to 4★ (Tier I up to 2★); 5★ only from the Legendary tiers, +1% a tier.
+- 2026-10-26, D-0274 (designer; numbers Claude's): one fixed pull ladder; a ticket guarantees its star and every ticket can climb to 5★; Merchant stock in half stars, 90% 1★ at Tier I, never a 5★ ticket, Legendary tiers add 4½★. Not built yet.
+- 2026-10-26, D-0275 (designer): Haiku as a third AI text option. Not built yet.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).
