@@ -1,103 +1,93 @@
-# abilities prompt · request abilities:m1 · seed 7 (this header is not sent)
+# abilities prompt · request abilities:m1:Single Weapon · seed 7 (this header is not sent)
 
 === system
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Sefu, a mercenary: human woman, ex-bandit These are the moves they fight with, each by a plain name that says what it does, then (in brackets) their weapon or school:
-- Deep Lunge (Single Weapon)
-- Advancing Lunge (Single Weapon)
-- Shielding Strike (Single Weapon)
-- Exposing Slash (Single Weapon)
-- Strike and Riposte (Single Weapon)
-- Weakening Slash (Single Weapon)
-- Blinding Dust (Dirty Fighting)
-- Slowing Trip (Dirty Fighting)
-- Weakening Cut (Dirty Fighting)
-- Stunning Strike (Dirty Fighting)
-- Two-Foe Blinding Dust (Dirty Fighting)
-- Marking Strike (Dirty Fighting)
-- Bolt the Marked (Dark)
-- Triple Curse (Dark)
-- Dark Heal (Dark)
-- Curse of Weakness (Dark)
-- Marking and Exposing Curse (Dark)
-- Blinding Curse (Dark)
-- Payback Strike (Retaliation)
-- Shoot Back at Attacker (Retaliation)
-- Taunt and Riposte (Retaliation)
-- Stunning Counter (Retaliation)
-- Strike and Riposte (Retaliation)
-- Weakening Strike Back (Retaliation)
-- Regen and Haste Potion (Alchemy)
-- Healing Potion (Alchemy)
-- Poison All Foes (Alchemy)
-- Armor-Breaking Acid (Alchemy)
-- Poison Flask (Alchemy)
-- Stunning Flask (Alchemy)
+Tendai, a mercenary: southern human woman. Their hire card: Ex-bandit. One of the first to sign on.
+Their Single Weapon moves to pick from:
+- Lunge and Riposte: hit on a front foe, you step forward, you gain Riposte. Mods: take 1 of Vampiric, Knockback, Shieldbreaker, Fire
+- Deep Lunge: melee hit on any foe.
+- Advancing Lunge: hit on a front foe, you step forward.
+- Slash: hit on a front foe. Mods: take 1 of Weakening, Harrowing, Vampiric, Stunning
+- Strike the Exposed: melee hit on a front foe, more against a foe with Vulnerable. Mods: take 1 of Lumbering, Stunning, Chaos, Vampiric
+- Precise Thrust: melee hit on a front foe, more likely to crit. Mods: take 1 of Chaos, Blood magic, Reckless, Shielding
+- Strike and Fall Back: melee hit on a front foe, you step back.
+- Exposing Slash: light melee hit on a front foe, inflicts Vulnerable.
+- Shielding Strike: light melee hit on a front foe, shields you. Mods: take 1 of Lumbering, Reckless, Blood magic, Steady
+- Strike and Dodge: light melee hit on a front foe, you gain Dodge. Mods: take 1 of Lumbering, Marking, Chaos, Steady
+- Strike and Riposte: melee hit on a front foe, you gain Riposte.
+- Strike and Sharpen: light melee hit on a front foe, you gain Keen.
 
-moves: for each move, a new name in Sefu's own voice, 1 to 3 words, built from their weapon, their school or their old trade, that still hints at what the move does. Every name is new and different from the others.
+picks: 6 different moves, in the order Tendai learns them.
+mods: the number its line says to take, from its own line; none if its line has no Mods.
+name: 1 to 3 words in Tendai's voice, from their weapon, school or old trade, hinting at the move and its mods. Every name different.
 
 === response_format json_schema (strict)
 {
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "moves"
+    "picks"
   ],
   "properties": {
-    "moves": {
+    "picks": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
         "required": [
           "move",
+          "mods",
           "name"
         ],
         "properties": {
           "move": {
             "type": "string",
             "enum": [
-              "Deep Lunge (Single Weapon)",
-              "Advancing Lunge (Single Weapon)",
-              "Shielding Strike (Single Weapon)",
-              "Exposing Slash (Single Weapon)",
-              "Strike and Riposte (Single Weapon)",
-              "Weakening Slash (Single Weapon)",
-              "Blinding Dust (Dirty Fighting)",
-              "Slowing Trip (Dirty Fighting)",
-              "Weakening Cut (Dirty Fighting)",
-              "Stunning Strike (Dirty Fighting)",
-              "Two-Foe Blinding Dust (Dirty Fighting)",
-              "Marking Strike (Dirty Fighting)",
-              "Bolt the Marked (Dark)",
-              "Triple Curse (Dark)",
-              "Dark Heal (Dark)",
-              "Curse of Weakness (Dark)",
-              "Marking and Exposing Curse (Dark)",
-              "Blinding Curse (Dark)",
-              "Payback Strike (Retaliation)",
-              "Shoot Back at Attacker (Retaliation)",
-              "Taunt and Riposte (Retaliation)",
-              "Stunning Counter (Retaliation)",
-              "Strike and Riposte (Retaliation)",
-              "Weakening Strike Back (Retaliation)",
-              "Regen and Haste Potion (Alchemy)",
-              "Healing Potion (Alchemy)",
-              "Poison All Foes (Alchemy)",
-              "Armor-Breaking Acid (Alchemy)",
-              "Poison Flask (Alchemy)",
-              "Stunning Flask (Alchemy)"
+              "Lunge and Riposte",
+              "Deep Lunge",
+              "Advancing Lunge",
+              "Slash",
+              "Strike the Exposed",
+              "Precise Thrust",
+              "Strike and Fall Back",
+              "Exposing Slash",
+              "Shielding Strike",
+              "Strike and Dodge",
+              "Strike and Riposte",
+              "Strike and Sharpen"
             ]
+          },
+          "mods": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Vampiric",
+                "Knockback",
+                "Shieldbreaker",
+                "Fire",
+                "Weakening",
+                "Harrowing",
+                "Stunning",
+                "Lumbering",
+                "Chaos",
+                "Blood magic",
+                "Reckless",
+                "Shielding",
+                "Steady",
+                "Marking"
+              ]
+            }
           },
           "name": {
             "type": "string"
           }
         }
       },
-      "minItems": 30,
-      "maxItems": 30
+      "minItems": 6,
+      "maxItems": 6
     }
   }
 }

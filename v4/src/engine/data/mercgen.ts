@@ -1,13 +1,13 @@
 // Merc generator for skirmish mode (no AI): E-0011 recruit.mjs + E-0009 attributes.mjs + E-0012 mercs.mjs (level-ups, equip rule),
 // on the v4 rules: mercs.md (stats, races, skills, stars, traits, level up), D-0175 (abilities at skill levels 1, 2, 4, 7, 10),
-// D-0018 (3 coins a level), D-0104 (all five abilities per battle skill pre-rolled at recruitment), D-0121 → D-0173 (support riders).
+// D-0018 (3 coins a level), D-0104 → D-0279 (each battle skill's deal of 12 bases with mod offers rolled at recruitment, the engine's pick of 6), D-0121 → D-0173 (support riders).
 // The AI's picks (skills, abilities, mods, names) are random stand-ins here.
 
 import type { Ability, DamageType, Rank, Stat, Stats, Unit, WeaponStyle } from '../types';
 import { P } from '../params';
 import { chance, float, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import { CHECK_SKILLS, SKILLS, SKILL_ABILITIES, ability, isDamaging, isSupport, isZeroCdAttack, healsTarget } from './abilities';
-import { applyMods, rollModCount, rollMods } from './abilityMods';
+import { applyMods, fitMods, modOffer, rollModCount } from './abilityMods';
 import { mercHpRaw, roundMaxHp } from './hp';
 import { BODY_LEAN, TRAITS, starWeights, traitsOf, type TraitDef } from './traits';
 
@@ -68,7 +68,9 @@ export const NAMES: Record<string, string[]> = {
 // ============================================================ the merc
 
 export interface PrerolledAbility { id: string; at: number; mods: string[]; name?: string } // name: the merc's own name for it (AI)
-export interface MercSkillInfo { name: string; star: number; from: 1 | 3 | 5; abilities?: PrerolledAbility[] } // from: the merc level it is learned at
+/** D-0279: a base dealt for a battle skill's AI call: how many mods it takes and the mod names offered for them */
+export interface DealtAbility { id: string; take: number; offer: string[] }
+export interface MercSkillInfo { name: string; star: number; from: 1 | 3 | 5; abilities?: PrerolledAbility[]; deal?: DealtAbility[] } // from: the merc level it is learned at; deal: D-0279 (none in an old save)
 export interface MercInfo {
   race: Race; people: People | null; gender: 'man' | 'woman'; star: number; talents: [Stat, Stat];
   background: string; traits: string[];
@@ -151,19 +153,40 @@ function deal(rng: RngState, pool: string[], n: number, w: (s: string) => number
   return out;
 }
 
-/** D-0104: all six abilities of a battle skill (D-0244), pre-rolled (3 dealt by rarity, the AI stand-in takes the first); a weapon/magic skill's first is a 0-cd attack. */
-export function rollSkillAbilities(rng: RngState, skill: string, skillStar: number): PrerolledAbility[] {
-  const pool = [...(SKILL_ABILITIES[skill] ?? [])].map(id => ability(id)), out: PrerolledAbility[] = [];
-  for (let i = 0; i < ABILITY_LEVELS.length && pool.length; i++) {
-    const elig = pool.filter(a => i > 0 || !isWM(skill) || isZeroCdAttack(a));
-    const src = elig.length ? elig : pool;
-    const dealt = deal(rng, src.map(a => a.id), 3, id => Math.max(0.001, dealWeight(skillStar, src.find(a => a.id === id)!.star ?? 1)));
-    const a = pool.find(x => x.id === dealt[0])!;
-    pool.splice(pool.indexOf(a), 1);
-    out.push({ id: a.id, at: ABILITY_LEVELS[i]!, mods: rollMods(rng, a, rollModCount(rng, skillStar), { zeroCd: i === 0 && isWM(skill) }) }); // D-0104: the first stays 0-cd
+/** D-0279: a battle skill's deal for its AI call: 12 of its 15 bases (rarer ones less likely at lower skill stars), each with its mod count by
+ *  the skill's star (capped at what the offer can fit together) and an offer of count + 3 fitting mod names. Fixed draw order: the bases, then per base its count and offer. */
+export const ABILITY_DEAL = 12;
+export function rollSkillDeal(rng: RngState, skill: string, skillStar: number): DealtAbility[] {
+  const ids = shuffle(rng, deal(rng, SKILL_ABILITIES[skill] ?? [], ABILITY_DEAL, id => Math.max(0.001, dealWeight(skillStar, ability(id).star ?? 1))));
+  return ids.map(id => {
+    const n = rollModCount(rng, skillStar), offer = modOffer(rng, ability(id), n);
+    return { id, take: fitMods(seedRng(0), ability(id), offer, n, offer).length, offer }; // at most what fits together from the offer (family limits), drawing nothing
+  });
+}
+/** the skill's 0-cooldown attack bases among `ids` (D-0104: a weapon or magic skill's first ability) */
+export const zeroCdBases = (ids: string[]): string[] => ids.filter(id => isZeroCdAttack(ability(id)));
+/**
+ * D-0279: the engine's pick from a deal, used until or without the AI: six bases in unlock order (D-0244), weighted by rarity, mods at random
+ * from each offer; a weapon or magic skill's first is a 0-cd attack (D-0104: from the deal, else from the skill's bases) and stays 0-cd.
+ */
+export function pickFromDeal(rng: RngState, skill: string, skillStar: number, dl: DealtAbility[]): PrerolledAbility[] {
+  const pool = dl.map(d => d.id), out: PrerolledAbility[] = [], w = (id: string) => Math.max(0.001, dealWeight(skillStar, ability(id).star ?? 1));
+  for (let i = 0; i < ABILITY_LEVELS.length; i++) {
+    let src = pool;
+    if (i === 0 && isWM(skill)) { const z = zeroCdBases(pool); src = z.length ? z : zeroCdBases(SKILL_ABILITIES[skill] ?? []); if (!src.length) src = pool; }
+    if (!src.length) break;
+    const id = weighted(rng, src, w), d = dl.find(x => x.id === id);
+    if (pool.includes(id)) pool.splice(pool.indexOf(id), 1);
+    out.push({ id, at: ABILITY_LEVELS[i]!, mods: d ? fitMods(rng, ability(id), d.offer, d.take, [], { zeroCd: i === 0 && isWM(skill) }) : [] });
   }
   return out;
 }
+/** D-0279 (was D-0104's six pre-rolled abilities): a battle skill's deal and the engine's pick from it */
+export function rollSkill(rng: RngState, skill: string, skillStar: number): { deal: DealtAbility[]; abilities: PrerolledAbility[] } {
+  const dl = rollSkillDeal(rng, skill, skillStar);
+  return { deal: dl, abilities: pickFromDeal(rng, skill, skillStar, dl) };
+}
+export const rollSkillAbilities = (rng: RngState, skill: string, skillStar: number): PrerolledAbility[] => rollSkill(rng, skill, skillStar).abilities;
 
 function rollTraits(rng: RngState, star: number, stats: Stats, bg?: string): { background: TraitDef; traits: TraitDef[] } {
   const roll = (list: TraitDef[], lean: (t: TraitDef) => number = () => 1): TraitDef => { const w = starWeights(list, star); return weighted(rng, list, t => w.get(t)! * lean(t)); };
@@ -250,7 +273,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   const skillStar = () => Math.min(5, near(rng, star) + (background.star >= 5 ? 1 : background.star >= 4 ? 0.5 : 0));
   const battle: MercSkillInfo[] = battleNames.map(name => ({ name, star: skillStar(), from: 1 }));
   if (level >= 3 && lv3Offer.length) battle.push({ name: lv3Offer[0]!, star: skillStar(), from: 3 });
-  for (const k of battle) k.abilities = rollSkillAbilities(rng, k.name, k.star);
+  for (const k of battle) Object.assign(k, rollSkill(rng, k.name, k.star));
   const checks: MercSkillInfo[] = checkNames.map(name => ({ name, star: skillStar(), from: 1 }));
   const bloodline = battle.some(k => k.name === 'Ancient Blood') ? pick(rng, BLOODLINES) : null;
   const gender = o.gender ?? (chance(rng, 0.5) ? 'man' : 'woman');
@@ -270,7 +293,7 @@ export function generateMerc(rng: RngState, o: MercGenOpts): { unit: Unit; info:
   };
   const info: MercInfo = { race, people, gender, star, talents, background: background.name, traits: traits.map(t => t.name), battle, checks, lv3Offer, lv5Offer, bloodline, deal: { battle: [...bDeal], check: [...cDeal] } };
   if (o.offers) {
-    info.lv3Rolled = lv3Offer.map(name => { const st = skillStar(); return { name, star: st, from: 3, abilities: rollSkillAbilities(rng, name, st) }; });
+    info.lv3Rolled = lv3Offer.map(name => { const st = skillStar(); return { name, star: st, from: 3, ...rollSkill(rng, name, st) }; });
     info.lv5Rolled = lv5Offer.map(name => ({ name, star: skillStar(), from: 5 }));
   }
   return { unit, info };

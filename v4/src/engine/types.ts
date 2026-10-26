@@ -554,13 +554,19 @@ export interface AiFoe {
   at: number[];                    // the node indexes of the fights it is in; empty for a foe only called up mid-fight (a summon)
 }
 export interface AiRunNode { kind: NodeKind; fight?: string; skill?: string; pass?: CheckPass; fail?: CheckFail } // fight: "3 Undead" (family and count, quests.md Text); a check's outcomes
+/** D-0279: a dealt base as the AI sees it: id 'Skill|Base', its plain name, plainAbility's line, how many mods it takes and the mod names offered */
+export interface AiDealt { id: string; base: string; line: string; take: number; offer: string[] }
 export interface AiRunTicket { node: number; kind: TicketKind; facts: string; pass?: boolean } // pass: a check pays it, shown right after the pass line (D-0276) // facts as words: "orc woman, ex-thief, Dual Wield"
 export type AiRequest =
   | { id: string; kind: 'quest'; quest: number; family: string; place: string; goal: string; atoms: string[] }
   | { id: string; kind: 'run'; quest: number; title: string; hook: string; family: string; place: string; goal: string; atoms: string[];
       nodes: AiRunNode[]; tickets: AiRunTicket[]; foes: AiFoe[] }
-  | { id: string; kind: 'abilities'; merc: string; name: string; who: string; // a second call after the recruit call: the merc's own names for its abilities (designer 2026-10-25)
-      moves: { id: string; base: string; skill: string; mods?: string[] }[] }   // id = the ability id ('Skill|Base'); base = its plain name; skill = the merc's word for the skill; mods: its mod names, "Fire", "Weakening"
+  | { id: string; kind: 'abilities'; merc: string; name: string; who: string; // D-0279: one call per battle skill: the AI picks 6 of its dealt bases, their mods, and names them
+      skill: string; core: string;     // the merc's word for the skill (its skin; the core name without one) and the core skill
+      deal: AiDealt[];
+      known?: { id: string; at: number; mods: string[]; name?: string }[]; // the abilities already learned (kept; the prompt lists them first)
+      taken?: string[];                // names the merc's other skills already use
+      home?: Rank[] }                  // a weapon or magic skill's first ability reaches one of these ranks (the engine's first card's), the front if it did
   | { id: string; kind: 'recruit'; merc: string; race: string; people: string | null; gender: string; background: string; traits: string[];
       found: string | null;            // the ticket line it was pulled from (D-0149)
       keepsake: string;                // a dealt keepsake word for the image line (variety from dealt inputs)

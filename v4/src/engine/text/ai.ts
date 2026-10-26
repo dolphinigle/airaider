@@ -5,16 +5,17 @@
 // applying AI text never draws from the game's rng, so the game plays the same with AI on or off (a recruit's AI skill picks
 // rebuild it from the rng state saved at its pull).
 
-import type { RngState } from '../rng';
+import { pick, seedRng, shuffle, type RngState } from '../rng';
 import type {
-  Ability, AiFoe, AiRequest, AiSkillPicks, Campaign, DamageType, Effect, GameEvent, GameState, Kit, Quest, QuestRun, StackKind, Ticket, Unit,
+  Ability, AiDealt, AiFoe, AiRequest, AiSkillPicks, Campaign, DamageType, Effect, GameEvent, GameState, Kit, Quest, QuestRun, Rank, StackKind, Ticket, Unit,
 } from '../types';
 import { DAMAGE_TYPES } from '../params';
-import { SKILLS } from '../data/abilities';
-import { isWM, legalBattle, type Race } from '../data/mercgen';
+import { SKILLS, SKILL_ABILITIES, ability, isDamaging } from '../data/abilities';
+import { ABILITY_LEVELS, isWM, legalBattle, seedOf, zeroCdBases, type PrerolledAbility, type Race } from '../data/mercgen';
 import { KIT_MODS } from '../data/kitmods';
-import { modId } from '../data/abilityMods';
-import { newMerc } from '../campaign/career';
+import { fitMods } from '../data/abilityMods';
+import { actsFront, newMerc, rebuild } from '../campaign/career';
+import { plainAbility } from './plain-ability';
 import { ATOMS, FAMILY_EMOJI, HABITS, INITIALS, INITIALS_FOR, KEEPSAKES, MATERIAL_STUFF, PLURAL, SKILL_EMOJI } from './index';
 
 const clone = <X>(x: X): X => JSON.parse(JSON.stringify(x)) as X;
@@ -25,7 +26,9 @@ function put(camp: Campaign, r: AiRequest): void {
   if (i >= 0) q[i] = r; else q.push(r);
 }
 /** every request still waiting for AI text (the orchestrator's input) */
-export const aiRequests = (s: GameState): AiRequest[] => s.campaign?.ai ?? [];
+export const aiRequests = (s: GameState): AiRequest[] => (s.campaign?.ai ?? []).filter(current);
+/** an old save's single abilities call (D-0235, no deal) is no request any more (D-0279) */
+const current = (r: AiRequest): boolean => r.kind !== 'abilities' || Array.isArray(r.deal);
 /** emoji and tags out of an engine line, for the model (it sees words, never the engine's numbers) */
 const plain = (line: string): string => line.replace(/\p{Extended_Pictographic}|️/gu, '').replace(/\([^)]*\d[^)]*\)/g, '')
   .replace(/\b(Lv|level)\s*\d+\S*/gi, '').replace(/\S*\d\S*/g, '').replace(/\s+([.,;:!?])/g, '$1').replace(/\s+/g, ' ').trim();
@@ -369,22 +372,42 @@ function applyRecruit(camp: Campaign, req: Extract<AiRequest, { kind: 'recruit' 
   }
   const skills = Object.keys(u.skills ?? {}).map(k => skinned(u, k)).join(', ');
   ev.push({ t: 'info', text: `✍ ${was === u.name ? u.name : `${was} is ${u.name}`}: ${c.line ?? ''} Skills: ${skills}; ${Object.keys(c.checks).map(k => skinned(u, k)).join(', ')}.` });
-  abilitiesRequest(camp, u, req);
+  for (const k of c.info.battle) if (k.from === 1) abilitiesRequest(camp, u, k.name); // D-0279: then one call per starting battle skill
 }
 
-/** the second call (designer: two calls at most): the merc's own names for every ability it has or may learn (starting skills and the
- *  Lv 3 offer), asked once its skills are final */
-function abilitiesRequest(camp: Campaign, u: Unit, rec: Extract<AiRequest, { kind: 'recruit' }>): void {
-  const info = u.career?.info;
-  if (!info) return;
-  // the mod names ride along, so a name can fit them (designer 2026-10-26, D-0278: names only; more info swamps a cheap model).
-  // each as called now (old saves' names map to the new ones); a qualified "X: Y" name would keep only Y, as brackets already mean the school
-  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name, mods: pa.mods.map(m => modId(m).replace(/^.+?: /, '')) })));
-  if (!moves.length) return;
-  const pp = rec.people ? `${rec.people} human` : rec.race;
-  const card = u.career?.line ? ` Their hire card: ${u.career.line}` : ''; // the voice the recruit call already set
-  put(camp, { id: `abilities:${u.id}`, kind: 'abilities', merc: u.id, name: u.name, who: `${pp} ${rec.gender}, ex-${rec.background.toLowerCase()}.${card}`, moves });
+/**
+ * D-0279: a battle skill's call, after the recruit call (the starting skills: they need its name, hire card and skins) or when the Lv 3 skill is
+ * picked: the merc's facts, the skill, and its deal of 12 bases, each a plain line (D-0278: no numbers), its mod count and its mod offer;
+ * the abilities already learned (kept), the names the other skills use and the starting card's ranks, so the call log checks as the apply does.
+ * A skill from an old save has no deal: its abilities stay.
+ */
+export function abilitiesRequest(camp: Campaign, u: Unit, core: string): void {
+  const c = u.career, k = c?.info.battle.find(x => x.name === core);
+  if (!c || !k?.deal?.length) return;
+  const i = c.info, pp = i.people ? `${i.people} human` : i.race, ex = `ex-${i.background.toLowerCase()}`;
+  // the hire card is the voice the recruit call already set; a fact it already says is not said twice
+  const who = c.line ? `${pp} ${i.gender}${c.line.toLowerCase().includes(ex) ? '' : `, ${ex}`}. Their hire card: ${c.line}` : `${pp} ${i.gender}, ${ex}.`;
+  const known = learnedOf(camp, u, k), home = homeOf(k);
+  put(camp, {
+    id: `abilities:${u.id}:${core}`, kind: 'abilities', merc: u.id, name: u.name, who, skill: c.skins?.[core] ?? core, core,
+    deal: k.deal.map(d => { const a = ability(d.id); return { id: d.id, base: a.name, line: plainAbility(a), take: d.take, offer: [...d.offer] }; }),
+    known: clone(known), taken: takenOf(c, k), ...(home ? { home } : {}),
+  });
 }
+
+type BattleInfo = NonNullable<Unit['career']>['info']['battle'][number];
+/** D-0244: what a merc has learned in a skill; a recruit not hired yet, or one who has done nothing, has only previewed its cards (as findRecruit) */
+function learnedOf(camp: Campaign, u: Unit, k: BattleInfo): PrerolledAbility[] {
+  const pending = (camp.pending ?? []).some(p => p.kind === 'recruit' && p.unit?.id === u.id);
+  const lv = pending || fresh(u) ? 0 : (u.skills?.[k.name]?.level ?? 0);
+  return (k.abilities ?? []).filter(pa => pa.at <= lv);
+}
+/** names the merc's other battle skills already use */
+const takenOf = (c: NonNullable<Unit['career']>, k: BattleInfo): string[] => c.info.battle.filter(x => x !== k).flatMap(x => (x.abilities ?? []).flatMap(pa => (pa.name ? [pa.name] : [])));
+/** a weapon or magic skill's starting card's ranks (D-0163: the AI's first card keeps the merc's place, the front if it had it) */
+const homeOf = (k: BattleInfo): Rank[] | undefined => { const f = k.abilities?.[0]; return isWM(k.name) && f ? [...ability(f.id).from] : undefined; };
+/** a card reaching `home`: one of its ranks, and the front if home has it */
+const reaches = (from: Rank[], home?: Rank[]): boolean => !home?.length || (from.some(r => home.includes(r)) && (!home.some(r => r <= 2) || from.some(r => r <= 2)));
 
 /** a living merc, pending or hired, by id */
 function findMerc(camp: Campaign, id: string): Unit | null {
@@ -392,26 +415,74 @@ function findMerc(camp: Campaign, id: string): Unit | null {
   return u && !u.dead ? u : null;
 }
 
-/** the merc's names for its abilities: each a short name, distinct; a name that fails keeps the base name */
-function abilityNames(req: Extract<AiRequest, { kind: 'abilities' }>, out: Record<string, unknown>): Map<string, string> {
-  const got = new Map<string, string>(), seen = new Set<string>();
-  for (const x of Array.isArray(out.moves) ? out.moves : []) {
-    const o = obj(x), m = req.moves.find(mv => mv.base === o?.move || `${mv.base} (${mv.skill})` === o?.move), nm = line(o?.name, 28, { min: 3 });
-    if (!m || !nm || !NAME.test(nm) || seen.has(nm.toLowerCase()) || got.has(m.id) || nm.toLowerCase() === m.base.toLowerCase()) continue; // the base name again is no name
-    seen.add(nm.toLowerCase());
-    got.set(m.id, nm.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')); // title case by word (Hurtman's, not Hurtman'S)
+/**
+ * D-0279: the AI's picks for a battle skill, checked and fixed (draws only from `rng`): unknown or repeated moves are dropped, extra ones cut,
+ * missing ones filled at random from the deal; each pick's mods come from its own offer at its count (wrong or illegal ones replaced at random);
+ * a name fails on the NAME rules or a repeat (the base name shows). A weapon or magic skill's first ability is a 0-cd attack reaching `home`
+ * (D-0104, D-0163): the first such pick in the answer moves first, or a random one from the deal (else the skill's) takes the first slot and the
+ * last pick drops; `front` (the merc would lose its place in front, D-0163): any skill's first is a damaging card reaching rank 1 or 2.
+ * `learned`: abilities the merc has, kept in their slots; the answer fills the rest and may name them. `taken`: names the
+ * merc's other skills already use. `bad`: the refused fields, for the call log.
+ */
+export function fixAbilityPicks(req: Extract<AiRequest, { kind: 'abilities' }>, out: Record<string, unknown>, rng: RngState,
+  learned: PrerolledAbility[] = req.known ?? [], taken: string[] = req.taken ?? [], home: Rank[] | undefined = req.home, front = false): { picks: PrerolledAbility[]; bad: string[] } {
+  const bad: string[] = [], N = ABILITY_LEVELS.length, key = (x: unknown): string => (typeof x === 'string' ? x.trim().toLowerCase() : '');
+  const raw = Array.isArray(out.picks) ? out.picks : [];
+  if (raw.length !== N) bad.push(`picks (${raw.length} of ${N})`);
+  interface Slot { d: AiDealt; mods: unknown; name: unknown; asked: boolean }
+  const asked: Slot[] = [];
+  raw.forEach((x, j) => {
+    const o = obj(x), d = req.deal.find(e => e.base.toLowerCase() === key(o?.move));
+    if (!d || asked.some(a => a.d === d)) { bad.push(`picks.${j + 1}.move`); return; }
+    asked.push({ d, mods: o!.mods, name: o!.name, asked: true });
+  });
+  const has = (id: string): boolean => learned.some(l => l.id === id), room = N - learned.length;
+  const wm = isWM(req.core), pool = asked.filter(a => !has(a.d.id)), lead: Slot[] = [];
+  if ((wm || front) && !learned.length) {
+    const strike = (id: string): boolean => (wm ? zeroCdBases([id]).length > 0 : isDamaging(ability(id))) && (!front || ability(id).from.some(r => r <= 2));
+    const fits = (id: string): boolean => strike(id) && reaches(ability(id).from, home);
+    const z = pool.findIndex(sl => fits(sl.d.id)); // every pick in the answer, before extras are cut
+    if (z >= 0) lead.push(...pool.splice(z, 1));
+    else {
+      const all = SKILL_ABILITIES[req.core] ?? [], asDeal = (id: string): AiDealt => req.deal.find(e => e.id === id) ?? (a => ({ id, base: a.name, line: '', take: 0, offer: [] }))(ability(id));
+      const src = [req.deal.map(e => e.id).filter(fits), all.filter(fits), ...(front ? [] : [req.deal.map(e => e.id).filter(strike), all.filter(strike)])].find(x => x.length);
+      if (src) { bad.push(front ? 'picks (no front attack)' : 'picks (no starting attack)'); lead.push({ d: asDeal(pick(rng, src)), mods: null, name: null, asked: false }); }
+    }
   }
-  return got;
+  const slots = [...lead, ...pool.filter(sl => !lead.some(l => l.d === sl.d))].slice(0, room); // a replaced first card drops the last pick
+  for (const d of shuffle(rng, req.deal.filter(e => !has(e.id) && !slots.some(sl => sl.d === e)))) if (slots.length < room) slots.push({ d, mods: null, name: null, asked: false });
+  const seen = new Set(taken.map(t => t.toLowerCase())), named = new Map(asked.map(a => [a.d.id, a.name]));
+  const nameOf = (id: string, base: string): string | undefined => {
+    if (!named.has(id)) return undefined;
+    const nm = line(named.get(id), 28, { min: 3 });
+    if (!nm || !NAME.test(nm) || seen.has(nm.toLowerCase()) || nm.toLowerCase() === base.toLowerCase()) { bad.push(`picks.${base}.name`); return undefined; } // the base name again is no name
+    seen.add(nm.toLowerCase());
+    return nm.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '); // title case by word (Hurtman's, not Hurtman'S)
+  };
+  const picks: PrerolledAbility[] = learned.map((l, i) => { const nm = nameOf(l.id, ability(l.id).name); return { ...l, at: ABILITY_LEVELS[i]!, ...(nm ? { name: nm } : {}) }; });
+  slots.forEach((sl, j) => {
+    const i = learned.length + j, offer = sl.d.offer, want = names(sl.mods) ?? [];
+    const wanted = want.map(w => offer.find(o => o.toLowerCase() === key(w)));
+    const mods = fitMods(rng, ability(sl.d.id), offer, sl.d.take, wanted.filter((x): x is string => !!x), { zeroCd: wm && i === 0 });
+    if (sl.asked && (want.length !== sl.d.take || JSON.stringify(wanted) !== JSON.stringify(mods))) bad.push(`picks.${sl.d.base}.mods`);
+    const nm = nameOf(sl.d.id, sl.d.base);
+    picks.push({ id: sl.d.id, at: ABILITY_LEVELS[i]!, mods, ...(nm ? { name: nm } : {}) });
+  });
+  return { picks, bad };
 }
 
+/** D-0279: a battle skill's picks become its six abilities (the fixes seeded from the merc's own seed, drawing nothing from the game's rng), the merc rebuilt */
 function applyAbilities(camp: Campaign, req: Extract<AiRequest, { kind: 'abilities' }>, out: Record<string, unknown>, ev: GameEvent[]): void {
-  const u = findMerc(camp, req.merc), info = u?.career?.info;
-  if (!u || !info) return;
-  const got = abilityNames(req, out);
-  if (!got.size) return;
-  for (const k of [...info.battle, ...(info.lv3Rolled ?? [])]) for (const pa of k.abilities ?? []) { const nm = got.get(pa.id); if (nm) pa.name = nm; }
-  u.abilities = u.abilities.map(a => { const nm = got.get(a.id); return nm ? { ...a, base: a.base ?? a.name, name: nm } : a; });
-  ev.push({ t: 'info', text: `✍ ${u.name} names their moves: ${[...got].map(([id, nm]) => `${nm} (${id.split('|')[1]})`).join(', ')}.` });
+  if (!current(req)) return; // an old save's single naming call: dropped
+  const u = findMerc(camp, req.merc), c = u?.career, k = c?.info.battle.find(x => x.name === req.core);
+  if (!u || !c || !k) return;
+  const learned = learnedOf(camp, u, k), home = homeOf(k), front = actsFront(u);
+  const rng = (): RngState => seedRng(seedOf([c.info.seed ?? 0, ...[...req.core].map(ch => ch.charCodeAt(0))]));
+  k.abilities = fixAbilityPicks(req, out, rng(), learned, takenOf(c, k), home).picks;
+  rebuild(u);
+  // D-0163: a merc who could strike from rank 1 or 2 still can: else this skill's first card is a damaging one reaching the front
+  if (front && !actsFront(u)) { k.abilities = fixAbilityPicks(req, out, rng(), learned, takenOf(c, k), home, true).picks; rebuild(u); }
+  ev.push({ t: 'info', text: `✍ ${u.name}'s ${skinned(u, k.name)} moves: ${k.abilities.map(pa => { const b = ability(pa.id).name; return pa.name ? `${pa.name} (${b})` : b; }).join(', ')}.` });
 }
 
 /** the recruit's description, unless it just lists the traits it was given (an input echoed back is no description) */
@@ -459,11 +530,17 @@ export function pruneAi(s: GameState): void {
       case 'quest': return onBoard.has(r.quest);
       case 'run': return camp.run?.quest.id === r.quest;
       case 'recruit': return !!findRecruit(camp, r.merc);
-      case 'abilities': return !!findMerc(camp, r.merc);
+      case 'abilities': return current(r) && unlearned(camp, r);
       case 'material': return (camp.pending ?? []).some(p => p.material?.id === r.material) || (camp.materials ?? []).some(m => m.id === r.material);
       case 'kit': { const u = camp.roster.find(x => x.id === r.merc); return !!u && !u.dead && [u.kit, ...(u.career?.locker ?? [])].some(k => k?.id === r.kit); }
     }
   });
+}
+
+/** an abilities call still has a slot to fill: its merc lives and has not learned all six (a Lv 3 call queued with AI off waits until then) */
+function unlearned(camp: Campaign, r: Extract<AiRequest, { kind: 'abilities' }>): boolean {
+  const u = findMerc(camp, r.merc), k = u?.career?.info.battle.find(x => x.name === r.core);
+  return !!u && !!k && learnedOf(camp, u, k).length < ABILITY_LEVELS.length;
 }
 
 /** the fields of `out` the engine will refuse (they keep the fallback): for the call log, with the same checks the apply runs */
@@ -485,7 +562,7 @@ export function auditAi(req: AiRequest, out: Record<string, unknown>): string[] 
       sk.forEach((x, k) => need(`skins.${k}`, nm(obj(x)?.skin ?? obj(x)?.name, 28)));
       break;
     }
-    case 'abilities': { const got = abilityNames(req, out); if (got.size < req.moves.length) bad.push(`moves (${got.size} of ${req.moves.length} kept)`); break; }
+    case 'abilities': if (current(req)) bad.push(...fixAbilityPicks(req, out, seedRng(0)).bad); break;
     case 'material': { const t = names(out.traits); need('traits', t && t.length === req.count && distinct(t) && t.every(x => req.deal.includes(x))); need('name', nm(out.name, 32)); break; }
     case 'kit': need('name', nm(out.name, 40)); need('line', line(out.line, 150, { min: 8 })); break;
   }

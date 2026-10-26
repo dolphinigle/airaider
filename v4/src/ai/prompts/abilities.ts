@@ -1,23 +1,30 @@
-// The abilities call (designer 2026-10-25: "name the skills too"; two calls at most a recruit): asked right after the recruit call,
-// once the merc's skills are final. The model gives each ability the merc's own name over its plain base name; the base stays the
-// card's description, the rank circles and numbers stay the engine's. One name per move, in the order given. Each move's mod names ride
-// along (designer 2026-10-26), so the name fits the card as modded: a Fire move deals fire, whatever its base says.
+// A battle skill's abilities call (D-0279; one per battle skill, after the recruit call or when the Lv 3 skill is picked): the engine deals
+// 12 of the skill's bases, each a plain line with its mod count and mod offer; the model picks 6 in unlock order, their mods, and names
+// them in the merc's voice. Short and simple for a cheap model (D-0278): one line per move, mod names only, no numbers. The engine
+// checks and fixes every pick (engine/text/ai.ts fixAbilityPicks).
 import type { AiRequest } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { SYSTEM, arr, obj, str, strEnum } from './common';
 
 type Req = Extract<AiRequest, { kind: 'abilities' }>;
 
-/** each move as the model sees it: "Heavy Strike (Greataxe)"; the skill tells two same-named bases apart */
-const label = (m: Req['moves'][number]): string => `${m.base} (${m.skill})`;
+/** "- Cleave: melee hit on two front foes. Mods: take 1 of Fire, Bleeding, Lucky, Long reach" */
+const move = (d: Req['deal'][number]): string => `- ${d.line}${d.take > 0 && d.offer.length ? ` Mods: take ${d.take} of ${d.offer.join(', ')}` : ''}`;
 
 export function abilitiesPrompt(r: Req): AiPrompt {
+  const skill = r.skill && r.skill !== r.core ? `${r.skill} (${r.core})` : r.core;
+  const known = (r.known ?? []).flatMap(k => r.deal.find(d => d.id === k.id)?.base ?? []); // learned already: their slots stay, the model may name them
   const user = [
-    `${r.name}, a mercenary: ${r.who} The moves they fight with, each by its plain game name, then their weapon or school in parentheses, then its mods, if any:`,
-    ...r.moves.map(m => `- ${label(m)}${m.mods?.length ? ` - modded with: ${m.mods.join(', ')}` : ''}`),
+    `${r.name}, a mercenary: ${r.who}`,
+    `Their ${skill} moves to pick from:`,
+    ...r.deal.map(move),
+    ...(known.length ? [`${r.name} already knows ${known.join(' and ')}.`] : []),
     '',
-    `moves: for each move, the name the player sees on its button in a fight, 1 to 3 words, as ${r.name} would call it: built from their weapon, their school or their old trade, hinting at what the move does and its mods. Every name is new and different from the others.`,
+    `picks: 6 different moves, in the order ${r.name} learns them${known.length ? ', the known ones first' : ''}.`,
+    'mods: the number its line says to take, from its own line; none if its line has no Mods.',
+    `name: 1 to 3 words in ${r.name}'s voice, from their weapon, school or old trade, hinting at the move and its mods. Every name different.`,
   ].join('\n');
-  const schema = obj({ moves: arr(obj({ move: strEnum(r.moves.map(label)), name: str }), r.moves.length) });
+  const mods = [...new Set(r.deal.flatMap(d => d.offer))];
+  const schema = obj({ picks: arr(obj({ move: strEnum(r.deal.map(d => d.base)), mods: mods.length ? arr(strEnum(mods)) : arr(str, 0), name: str }), 6) });
   return { name: 'abilities', system: SYSTEM, user, schema };
 }

@@ -14,5 +14,5 @@ Which model writes what, and the rules every AI call follows.
 
 - **The engine owns every number; the AI writes flavor** and picks only from engine-dealt menus (D-0120, D-0122).
 - **Prompts for cheap models are short and simple** (D-0278, designer): the fewest, plainest inputs that carry the job; detail that helps Opus swamps Luna. When a prompt reads wrong, cut inputs before adding rules; the Opus verifier's asks for more detail are weighed, not obeyed.
-- **One call per artifact** (single-shot; findings). **A recruit takes two calls at most** (D-0235): the recruit call, then one call naming its abilities once its skills are final.
+- **One call per artifact** (single-shot; findings). **A merc's calls** (D-0279, supersedes D-0235): the recruit call, then **one call per battle skill**: the two starting skills right after the recruit call (they use its name, hire card and skins), the Lv 3 skill's call when the player picks it. A battle skill's call deals 12 of its bases (a plain line each, its mod count and a small offer of mod names); the AI picks 6 in unlock order, their mods, and names them; the engine checks and fixes every pick.
 - Quest text follows D-0123's voice.

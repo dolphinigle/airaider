@@ -13,7 +13,7 @@ import { H } from '../fight/hooks';
 import { addStress, mercHpLoss } from '../fight/damage';
 import * as T from '../text';
 import { reapplyFoeText, runRequest } from '../text/ai';
-import { beneath, skillsFollow, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
+import { beneath, rebuild, skillsFollow, checkCoins, checkHeads, checkNeed, passChance, questXp } from './career';
 import { genericTicket, lengthXp, retagDeeds } from './board';
 import { applyWeekActions, questDrops } from '../base';
 import { coinBreakdown, skillAttrText } from '../coins';
@@ -159,7 +159,11 @@ export function afterQuestFight(s: GameState, camp: Campaign, ev: GameEvent[]): 
   const line = order(f, 'merc');
   for (const u of units) {
     const i = camp.roster.findIndex(x => x.id === u.id);
-    if (i >= 0) camp.roster[i] = { ...clone(u), tokens: [], states: [], stacks: [], shield: 0, intents: [] };
+    if (i < 0) continue;
+    const was = camp.roster[i]!, n: Unit = { ...clone(u), tokens: [], states: [], stacks: [], shield: 0, intents: [] };
+    // an AI answer applied mid-fight changed the roster merc's career (D-0279: its abilities): that career stays, the cards follow it
+    if (was.career && JSON.stringify(was.career) !== JSON.stringify(u.career)) { n.career = was.career; rebuild(n); }
+    camp.roster[i] = n;
   }
   run.squad = [...line.filter(id => run.squad.includes(id)), ...run.squad.filter(id => !line.includes(id))];
   const result = f.result;

@@ -4,11 +4,11 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A crafting material for the company's forge, a kind of bone.
+A crafting material for the company's forge, a kind of shell.
 Found: A material turns up in the mine.
 
-traits: the 2 traits that fit it best, from: Fluffy (soft and comforting), Arcane (touched by magic), Lucky (charmed), Heavy (heavy, hits hard).
-name: what the forge shelf calls it, 1 to 3 plain words: a kind of bone that shows those traits in its own words. The game shows the trait words beside it.
+traits: the 2 traits that fit it best, from: Tainted (rotten, cursed), Serene (calming), Lightweight (light and quick), Ornate (showy, worth a lot).
+name: what the forge shelf calls it, 1 to 3 plain words: a kind of shell that shows those traits in its own words. The game shows the trait words beside it.
 
 === response_format json_schema (strict)
 {
@@ -24,10 +24,10 @@ name: what the forge shelf calls it, 1 to 3 plain words: a kind of bone that sho
       "items": {
         "type": "string",
         "enum": [
-          "Fluffy",
-          "Arcane",
-          "Lucky",
-          "Heavy"
+          "Tainted",
+          "Serene",
+          "Lightweight",
+          "Ornate"
         ]
       },
       "minItems": 2,

@@ -1,7 +1,7 @@
 // Ability modifiers (E-0007 brainstorm §Mod catalog + §Buff mods, restated by E-0017 migration.md "## Mods", D-0204).
 // A mod is data: its family (limit), what it fits, whether it is rare, and how it rewrites the ability (hit / effects / coin / cost).
-// The engine rolls how many mods an ability gets from its skill's star (E-0004 halfstar.mjs odds, mercs.md Stars); the AI would pick which
-// from an offer of ~10 fitting commons plus each rare that wins its flip (brainstorm, designer); without AI the engine picks at random.
+// The engine rolls how many mods an ability gets from its skill's star (E-0004 halfstar.mjs odds, mercs.md Stars) and an offer of count + 3
+// fitting names (rares only on their flip); the AI picks which in its battle skill's call (D-0279); without AI the engine picks at random.
 // "more power" = the hit's power and the card's heal / shield power, multiplied (D-0082). Skipped mods: SKIPPED_MODS (NOTES.md).
 
 import type { Ability, DamageType, Effect, Rank, TokenKind } from '../types';
@@ -320,6 +320,31 @@ export function rollMods(rng: RngState, a: Ability, n: number, o: { zeroCd?: boo
     if (o.zeroCd && applyMods(probe, [m.name]).cost?.cd) continue;
     out.push(m);
   }
+  return out.map(m => m.name);
+}
+
+/** D-0279: mod names offered beyond an ability's count, for the AI to pick from */
+export const MOD_OFFER_EXTRA = 3;
+/** D-0279: the offer for an ability that takes `n` mods: n + 3 fitting names, each fitting rare that wins its flip first, then commons; fewer if fewer fit */
+export function modOffer(rng: RngState, a: Ability, n: number): string[] {
+  if (n <= 0) return [];
+  const fit = modsFitting(a), rares = fit.filter(m => m.rare && chance(rng, MOD_RARE_FLIP));
+  return shuffle(rng, [...rares, ...shuffle(rng, fit.filter(m => !m.rare))].slice(0, n + MOD_OFFER_EXTRA)).map(m => m.name);
+}
+/**
+ * D-0279: up to `n` mods for the card from its offer: the wanted ones first, in order, then random others from the offer; within family limits,
+ * each fitting the card as rewritten so far; `zeroCd` keeps it 0-cooldown (a weapon or magic skill's first ability, D-0104). Names as called now.
+ */
+export function fitMods(rng: RngState, a: Ability, offer: string[], n: number, want: string[] = [], o: { zeroCd?: boolean } = {}): string[] {
+  const out: ModDef[] = [];
+  const ok = (m: ModDef | undefined): m is ModDef => {
+    if (!m || out.length >= n || out.includes(m) || (m.limit && out.some(x => x.family === m.family))) return false;
+    const probe = applyMods(a, out.map(x => x.name));
+    return m.fits(probe) && !(o.zeroCd && applyMods(probe, [m.name]).cost?.cd);
+  };
+  const ids = offer.map(modId);
+  for (const w of want) { const m = ids.includes(modId(w)) ? ABILITY_MODS[modId(w)] : undefined; if (ok(m)) out.push(m); }
+  for (const id of shuffle(rng, ids)) { const m = ABILITY_MODS[id]; if (ok(m)) out.push(m); }
   return out.map(m => m.name);
 }
 

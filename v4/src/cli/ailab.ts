@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { aiRequests, choices, newGame, skinned, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Unit } from '../engine/types';
-import { kitRequest } from '../engine/text/ai';
+import { abilitiesRequest, kitRequest } from '../engine/text/ai';
 import { makeTicket } from '../engine/campaign/board';
 import { pull } from '../engine/base/recruit';
 import { PLACES } from '../engine/text';
@@ -58,8 +58,10 @@ export async function recruitLab(flags: Record<string, string>, ai: AiOptions | 
     if (ai) s = (await settle(s, ai)).state;
     const u = s.campaign!.pending!.at(-1)!.unit!;
     console.log(`#${k + 1} ` + recruitText(u, t.line).join('\n'));
-    const named = [...u.career!.info.battle, ...(u.career!.info.lv3Rolled ?? [])].flatMap(sk => (sk.abilities ?? []).map(pa => `${pa.id.split('|')[1]} → ${pa.name ?? '(base)'}`));
-    if (named.length) console.log(`  moves: ${named.join(' · ')}`);
+    for (const sk of u.career!.info.battle) { // D-0279: each battle skill's six picks in unlock order, with their mods and names
+      const named = (sk.abilities ?? []).map(pa => `${pa.id.split('|')[1]}${pa.mods.length ? ` +${pa.mods.join(' +')}` : ''} → ${pa.name ?? '(base)'}`);
+      if (named.length) console.log(`  ${skinned(u, sk.name)} moves: ${named.join(' · ')}`);
+    }
   }
 }
 
@@ -81,9 +83,8 @@ export function renderPrompts(flags: Record<string, string>): void {
   const u = k.roster[0]!;
   kitRequest(k, u, { id: 'k99', name: 'Lucky iron kit', level: 1, star: 2, mods: [], traits: ['Lucky', 'Sturdy'] }, 'Lucky Sturdy iron');
   out.push(['kit', aiRequests(t).find(r => r.kind === 'kit')!, 'ai']);
-  const info = u.career!.info; // the abilities call (the recruit's second call): u's moves, as the engine would ask after the recruit call
-  out.push(['abilities', { id: `abilities:${u.id}`, kind: 'abilities', merc: u.id, name: u.name, who: `${info.race} ${info.gender}, ex-${info.background.toLowerCase()}`,
-    moves: [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(sk => (sk.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1]!, skill: u.career?.skins?.[sk.name] ?? sk.name }))) }, 'ai']);
+  abilitiesRequest(k, u, u.career!.info.battle[0]!.name); // a starting skill's abilities call (D-0279), as the engine asks after the recruit call
+  out.push(['abilities', aiRequests(t).find(r => r.kind === 'abilities')!, 'ai']);
   for (const [name, r, mode] of out) {
     const p = promptFor(r, mode);
     const text = `# ${p.name} prompt · request ${r.id} · seed ${seed}${r.kind === 'recruit' ? ' · recruitSkills=' + mode : ''} (this header is not sent)\n\n=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== response_format json_schema (strict)\n${JSON.stringify(p.schema, null, 2)}\n`;

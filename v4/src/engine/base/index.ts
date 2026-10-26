@@ -14,7 +14,7 @@ import { newFightState } from '../fight/setup';
 import type { Ctx } from '../fight/core';
 import { INJURIES } from '../data/injuries';
 import * as T from '../text';
-import { kitRequest } from '../text/ai';
+import { abilitiesRequest, kitRequest } from '../text/ai';
 import { skillWithAttr } from '../coins';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, honePrice, lvl, medianLevel, mineRate, mineStar,
@@ -343,8 +343,10 @@ export function baseStep(state: GameState, cmd: Command, ev: GameEvent[]): boole
       return true;
     }
     case 'levelUp': {
-      const u = byId(camp, cmd.merc); // D-0264: free
+      const u = byId(camp, cmd.merc), had = u.career?.info.battle.length ?? 0; // D-0264: free
       for (const text of levelUp(u, cmd.pick, cmd.stat)) ev.push({ t: 'info', text });
+      const k = u.career?.info.battle[had];
+      if (k?.from === 3) abilitiesRequest(camp, u, k.name); // D-0279: the Lv 3 skill's call when it is picked
       return true;
     }
     case 'pull': pull(r, camp, cmd.ticket, ev); return true;
