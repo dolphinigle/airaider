@@ -50,6 +50,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 - Skills that use corpses (D-0174); acquired traits and squad chemistry (D-0145).
 - A base grid (a list in v4, D-0129); character creation (a guaranteed 4★ stands in, D-0167); a crafting bench (D-0154).
 - Token candidates Frail and Disarmed / Silenced (statuses.md).
+- A "being chosen" state for a merc's cards while their abilities call is out: the engine's default picks show until the AI's land (designer, 2026-10-27).
 
 ## Owed during the build
 
