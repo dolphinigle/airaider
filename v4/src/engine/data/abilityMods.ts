@@ -136,8 +136,6 @@ const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string, number][
   ['Weakening', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Exposing', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
   ['Cursing', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slowing', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
   ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marking', () => ({ k: 'state', state: 'marked', turns: 1 }), () => 'Marked for 1 turn', 0],
-  // D-0281: Dread 2 turns (15 a turn × ⅔ = 20 points) pays 20 − 10
-  ['Terrifying', () => ({ k: 'state', state: 'dread', turns: 2 }), () => `Dread for 2 turns (${P.dreadStress} stress each turn; a foe loses ${P.dreadStress}% of its max HP instead)`, 0.1],
   ['Sundering', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
     a => `1 ${STATUS_WORD[VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType]]}`, 0.2],
 ];
@@ -306,10 +304,14 @@ export const MOD_RENAMED: Record<string, string> = {
   Consistent: 'Steady', Gamble: 'All-or-Nothing', Ponderous: 'Lumbering', Fraught: 'Harrowing', 'Blood Price': 'Blood magic', 'Double Strike': 'Repeating',
   Measured: 'Patient', Composed: 'Safe', 'Self-blessing': 'Self-buffing',
 };
+/** D-0284 cut mods (names as called now): an old save's ability drops them and keeps its other mods; never offered again (Terrifying: Dread is a foe mechanic) */
+export const MOD_CUT: ReadonlySet<string> = new Set(['Terrifying']);
 /** a stored mod name as it is called now (an old save's name maps to the new one) */
 export const modId = (name: string): string => MOD_RENAMED[name] ?? name;
 /** the mod a stored name means, old names included; every lookup of a stored mod name goes through here */
 export const modDef = (name: string): ModDef | undefined => ABILITY_MODS[modId(name)];
+/** a stored mod name still in the game (not cut, D-0284); stored names are filtered through this before they apply, show or are offered */
+export const liveMod = (name: string): boolean => !MOD_CUT.has(modId(name));
 
 export const modsFitting = (a: Ability): ModDef[] => M.filter(m => m.fits(a));
 
@@ -353,7 +355,7 @@ export function fitMods(rng: RngState, a: Ability, offer: string[], n: number, w
     const probe = applyMods(a, out.map(x => x.name));
     return m.fits(probe) && !(o.zeroCd && applyMods(probe, [m.name]).cost?.cd);
   };
-  const ids = offer.map(modId);
+  const ids = offer.filter(liveMod).map(modId);
   for (const w of want) { const m = ids.includes(modId(w)) ? ABILITY_MODS[modId(w)] : undefined; if (ok(m)) out.push(m); }
   for (const id of shuffle(rng, ids)) { const m = ABILITY_MODS[id]; if (ok(m)) out.push(m); }
   return out.map(m => m.name);
@@ -367,10 +369,10 @@ export function rollModCount(rng: RngState, skillStar: number): number {
   return 0;
 }
 
-/** A copy of the ability with these mods applied, in order, and their names (as called now) in `mods`. */
+/** A copy of the ability with these mods applied, in order, and their names (as called now) in `mods`; cut mods are dropped (D-0284). */
 export function applyMods(base: Ability, names: string[]): Ability {
   const a = JSON.parse(JSON.stringify(base)) as Ability;
-  const ids = names.map(modId);
+  const ids = names.filter(liveMod).map(modId);
   for (const n of ids) {
     const m = ABILITY_MODS[n];
     if (!m) throw new Error('no ability mod ' + n);
@@ -389,7 +391,7 @@ export const modLabel = (id: string): string => modId(id).replace(/^(.+?): (.+)$
  * The words read the card as it was before each mod (replayed from its catalog base), so "deals Frost instead of Physical" names the old type.
  */
 export function modDetails(ab: Ability): ModDetail[] {
-  const names = ab.mods ?? [];
+  const names = (ab.mods ?? []).filter(liveMod);
   if (!names.length) return [];
   let b: Ability | null;
   try { b = ability(ab.id); } catch { b = null; }

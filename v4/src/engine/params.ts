@@ -107,7 +107,7 @@ export const P = {
   stressOverflowHp: 0.01,     // at 100, each stress point of a stress hit takes 1% of max HP (D-0150)
   outOfControlFreeze: 0.25,   // at 100, an out-of-control merc freezes on 25% of its turns (D-0150 working)
   darkStress: { minimal: 1, low: 3, mid: 6, high: 10 }, // Dark's stress price words (D-0072)
-  dreadStress: 4,             // D-0281: Dread, each of the holder's turns: a merc +4 stress; a foe (no stress) loses 4% of its max HP (at most of a standard foe's HP, D-0282), as stress past 100 does (D-0150)
+  dreadStress: 4,             // D-0281: Dread, each of the holder's turns: a merc +4 stress; a foe (no stress) loses nothing (D-0284)
   stressLittle: 5,            // "loses a little stress" (D-0062: in-fight relief rare and weak)
   // --- between fights and quests
   restHeal: 0,                // no HP back between fights (D-0173)

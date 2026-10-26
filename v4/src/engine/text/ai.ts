@@ -13,7 +13,7 @@ import { DAMAGE_TYPES } from '../params';
 import { SKILLS, SKILL_ABILITIES, ability, isDamaging } from '../data/abilities';
 import { ABILITY_LEVELS, isWM, legalBattle, seedOf, zeroCdBases, usableAfter, hidesYou, type PrerolledAbility, type Race } from '../data/mercgen';
 import { KIT_MODS } from '../data/kitmods';
-import { fitMods } from '../data/abilityMods';
+import { fitMods, liveMod } from '../data/abilityMods';
 import { actsFront, newMerc, rebuild } from '../campaign/career';
 import { plainAbility } from './plain-ability';
 import { ATOMS, FAMILY_EMOJI, HABITS, INITIALS, INITIALS_FOR, KEEPSAKES, MATERIAL_STUFF, PLURAL, SKILL_EMOJI } from './index';
@@ -390,7 +390,10 @@ export function abilitiesRequest(camp: Campaign, u: Unit, core: string): void {
   const known = learnedOf(camp, u, k), home = homeOf(k);
   put(camp, {
     id: `abilities:${u.id}:${core}`, kind: 'abilities', merc: u.id, name: u.name, who, skill: c.skins?.[core] ?? core, core,
-    deal: k.deal.map(d => { const a = ability(d.id); return { id: d.id, base: a.name, line: plainAbility(a), take: d.take, offer: [...d.offer] }; }),
+    deal: k.deal.map(d => { // an old deal drops its cut mods (D-0284); take stays what fits together from what is left
+      const a = ability(d.id), offer = d.offer.filter(liveMod);
+      return { id: d.id, base: a.name, line: plainAbility(a), take: Math.min(d.take, fitMods(seedRng(0), a, offer, d.take, offer).length), offer };
+    }),
     known: clone(known), taken: takenOf(c, k), ...(home ? { home } : {}),
   });
 }

@@ -54,7 +54,7 @@ export type StateKind =
   | 'vengeful'    // each attack taken gives 1 Strength (F20)
   | 'guarded'     // `source` (the guard) takes every attack meant for it; one guard at a time
   | 'marked'      // mark payoffs deal more; a bad state (Debuff resistance, Ward)
-  | 'dread';      // D-0281: a horror; each of the holder's turns a merc gains `potency` stress (default P.dreadStress), a foe (no stress) loses that many % of its max HP; a bad state
+  | 'dread';      // D-0281: a horror; each of the holder's turns a merc gains `potency` stress (default P.dreadStress), a foe (no stress) nothing (D-0284); a bad state
 
 /** Stacks repeat: potency × count. Every application is its own instance, never merged (D-0195). */
 export type StackKind =

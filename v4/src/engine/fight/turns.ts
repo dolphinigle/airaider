@@ -6,11 +6,10 @@ import type { Ability, FoeAi, Intent, StackKind, Unit } from '../types';
 import {
   AILMENTS, TIMED_TOKENS, active, uniqueName, alive, emit, getState, hasState, hasTok, occupies, onLine, order, rankOf, setOrder, stat, statusEmoji, toks, type Ctx,
 } from './core';
-import { addStress, applyDamage, checkEnd, cond, die, endFight, flip, headsChance, healUnit, injureOrKill } from './damage';
+import { addStress, applyDamage, checkEnd, cond, endFight, flip, headsChance, healUnit, injureOrKill } from './damage';
 import { foeHit, perform, shiftUnit } from './resolve';
 import { ageTokens, spendTok, tickStates } from './statuses';
 import { H } from './hooks';
-import { foeHp } from '../data/foes';
 import { atRank, attackReady, isAttack, targetSets, usable, type TargetSet } from './targeting';
 
 // ------------------------------------------------------------ rounds and turn order (D-0041, D-0163, D-0203 → D-0205)
@@ -165,19 +164,12 @@ export function tickStacks(c: Ctx, u: Unit): void {
   applyDamage(c, null, u, tot, { type: top.kind === 'bleed' ? 'Physical' : top.kind === 'poison' ? 'Chaos' : 'Fire', direct: false, dot: true, label: '(ailments)', onDoor });
   if (!u.dead) for (const k of ['bleed', 'poison', 'burn'] as const) countDown(c, u, k);
 }
-/** D-0281 Dread, each of the holder's turns (stunned ones too): a merc gains its stress; a foe has no stress, so it loses that many % of its
- * max HP, as a merc's stress past 100 does (D-0150): not a hit, shields don't take it. The % is of a standard foe's HP at most (D-0282):
- * a boss's big HP pool doesn't make it hurt more than its price */
+/** D-0281 Dread, each of the holder's turns (stunned ones too): a merc gains its stress; a foe has no stress, so it loses nothing (D-0284) */
 export function tickDread(c: Ctx, u: Unit): void {
   const d = getState(u, 'dread');
-  if (!d) return;
-  const n = d.potency ?? P.dreadStress;
-  if (u.side === 'merc') { emit(c, { t: 'info', text: `${u.name} ${statusEmoji('dread')} is filled with dread.` }); addStress(c, u, n); return; }
-  const loss = Math.min(u.hp, Math.max(1, Math.ceil(n * P.stressOverflowHp * Math.min(u.maxHp, foeHp(u.level)) - 1e-9)));
-  emit(c, { t: 'damage', unit: u.id, amount: loss, type: 'Chaos', crit: false, absorbed: 0, shocked: 0, dot: true, text: `${u.name} ${statusEmoji('dread')} quails in dread: −${loss} HP → ${u.hp - loss}/${u.maxHp} HP.` });
-  u.hp -= loss;
-  u.damageSinceTurn = (u.damageSinceTurn ?? 0) + loss;
-  if (u.hp <= 0) die(c, u, null, false);
+  if (!d || u.side !== 'merc') return;
+  emit(c, { t: 'info', text: `${u.name} ${statusEmoji('dread')} is filled with dread.` });
+  addStress(c, u, d.potency ?? P.dreadStress);
 }
 function countDown(c: Ctx, u: Unit, k: StackKind): void {
   const had = u.stacks.some(s => s.kind === k);

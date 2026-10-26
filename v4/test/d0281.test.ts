@@ -11,12 +11,12 @@ import { targetSets, usable } from '../src/engine/fight/targeting';
 import { mercChoices } from '../src/engine/fight/choices';
 import { abilityDetails } from '../src/engine/fight/details';
 import { ABILITIES, ability, convertRow } from '../src/engine/data/abilities';
-import { applyMods, modsFitting } from '../src/engine/data/abilityMods';
+import { ABILITY_MODS, applyMods, fitMods, modDetails, modsFitting } from '../src/engine/data/abilityMods';
 import { abilityValue } from '../src/engine/balance/value';
 import { plainAbility } from '../src/engine/text/plain-ability';
 import type { Ability } from '../src/engine/types';
 import { foe, merc, setup, strikeAb } from './fixtures/units';
-import { foeHp } from '../src/engine/data/foes';
+import { seedRng } from '../src/engine/rng';
 
 const one = (id: string) => ({ main: id, ids: [id], shares: [1] });
 const line = (ab: Ability): string => plainAbility(ab);
@@ -79,7 +79,7 @@ describe('usable only from Stealth / only while hurt (cost.only)', () => {
 });
 
 describe('Dread (stress each turn)', () => {
-  it('a merc gains stress at each of its turns; a foe loses that many % of its max HP', () => {
+  it('a merc gains stress at each of its turns; a foe loses nothing (D-0284)', () => {
     const m = merc('m'), f = foe('f', { maxHp: 200, hp: 200 });
     const { c } = setup([m], [f]);
     addState(c, m, 'dread', 2, {});
@@ -87,16 +87,9 @@ describe('Dread (stress each turn)', () => {
     turnStart(c, m);
     expect(m.stress).toBe(P.dreadStress);
     turnStart(c, f);
-    expect(f.hp).toBe(200 - Math.ceil(P.dreadStress * P.stressOverflowHp * Math.min(200, foeHp(f.level))));
+    expect(f.hp).toBe(200);
   });
-  it('a foe with a big HP pool (a boss) loses that % of a standard foe\'s HP, not of its own', () => {
-    const big = foeHp(3) * 5, f = foe('f', { level: 3, maxHp: big, hp: big, boss: true });
-    const { c } = setup([merc('m')], [f]);
-    addState(c, f, 'dread', 2, {});
-    turnStart(c, f);
-    expect(big - f.hp).toBe(Math.ceil(P.dreadStress * P.stressOverflowHp * foeHp(3)));
-  });
-  it('a card gives it ("Dread 3 rounds"); Ward stops it; it reads in both texts; the Terrifying mod adds it', () => {
+  it('a card gives it ("Dread 3 rounds"); Ward stops it; it reads in both texts', () => {
     const ab = convertRow('Dark', '2|Dread Bolt|2–4|foe 1–3|50% Chaos|Dread 3 rounds|0 cd, minimal stress|new');
     expect(ab.effects).toContainEqual({ k: 'state', state: 'dread', turns: 3 });
     const m = merc('m', { abilities: [ab], skills: { Dark: { level: 1, attrs: ['CHA', 'CON'] } } }), f = foe('f', { maxHp: 999, hp: 999 }), g = foe('g', { maxHp: 999, hp: 999 });
@@ -108,9 +101,17 @@ describe('Dread (stress each turn)', () => {
     expect(g.states.some(s => s.kind === 'dread')).toBe(false);
     expect(line(ab)).toContain('Dread');
     expect(details(ab)).toContain('stress each turn');
-    const t = applyMods(ability('Two-handed|Heavy Strike'), ['Terrifying']);
-    expect(t.effects).toContainEqual({ k: 'state', state: 'dread', turns: 2 });
-    expect(t.hit!.power).toBeCloseTo(ability('Two-handed|Heavy Strike').hit!.power * 0.9);
+  });
+  it('D-0284: the Terrifying mod is cut: never offered, and an old ability holding it drops it and keeps its other mods and full damage', () => {
+    const base = ability('Two-handed|Heavy Strike');
+    expect(ABILITY_MODS.Terrifying).toBeUndefined();
+    expect(modsFitting(base).map(m => m.name)).not.toContain('Terrifying');
+    const t = applyMods(base, ['Terrifying', 'Fire']);
+    expect(t.mods).toEqual(['Fire']);
+    expect(t.effects.some(e => e.k === 'state' && e.state === 'dread')).toBe(false);
+    expect(t.hit!.power).toBeCloseTo(applyMods(base, ['Fire']).hit!.power);
+    expect(modDetails({ ...t, mods: ['Terrifying', 'Fire'] }).map(d => d.name)).toEqual(['Fire']);
+    expect(fitMods(seedRng(1), base, ['Terrifying'], 1, ['Terrifying'])).toEqual([]);
   });
 });
 

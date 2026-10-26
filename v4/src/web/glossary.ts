@@ -44,7 +44,7 @@ export const STATUS_HELP: Record<StatusKey, string> = {
   vengeful: 'Each attack it takes gives it 1 Strength.',
   guarded: 'An ally takes every attack meant for it.',
   marked: 'Mark payoffs deal more to it.',
-  dread: 'Gains stress each turn; a foe loses some of its max HP instead.',
+  dread: 'Gains stress each turn.',
   bleed: 'Physical damage each turn, for its turns left.',
   poison: 'Chaos damage each turn, for its turns left.',
   burn: 'Fire damage each turn, for its turns left.',

@@ -158,13 +158,14 @@ describe('the engine checks and fixes the answer (D-0279)', () => {
     expect(withMods).toBeGreaterThanOrEqual(0);
     const d = r.deal.find(x => x.base === good.picks[withMods]!.move)!;
     const foreign = r.deal.flatMap(x => x.offer).find(m => !d.offer.includes(m)) ?? 'Vampiric';
-    const bad = { picks: good.picks.map((p, i) => (i === withMods ? { ...p, mods: [foreign, ...d.offer] } : i === 5 ? { ...p, name: good.picks[0]!.name } : p)) };
+    const rep = withMods === 5 ? 4 : 5; // the slot that repeats pick 1's name: never the one with broken mods
+    const bad = { picks: good.picks.map((p, i) => (i === withMods ? { ...p, mods: [foreign, ...d.offer] } : i === rep ? { ...p, name: good.picks[0]!.name } : p)) };
     const f = fixAbilityPicks(r, bad, rng());
     const got = f.picks.find(p => p.id === d.id)!;
     expect(got.mods).toHaveLength(d.take);
     for (const m of got.mods) expect(d.offer).toContain(m);
-    expect(f.bad).toEqual(expect.arrayContaining([`picks.${d.base}.mods`, `picks.${good.picks[5]!.move}.name`]));
-    expect(f.picks[5]!.name).toBeUndefined(); // the repeat shows the base name
+    expect(f.bad).toEqual(expect.arrayContaining([`picks.${d.base}.mods`, `picks.${good.picks[rep]!.move}.name`]));
+    expect(f.picks[rep]!.name).toBeUndefined(); // the repeat shows the base name
     for (const [i, p] of f.picks.entries()) { const dd = r.deal.find(x => x.id === p.id)!; expect(p.mods.length, `slot ${i}`).toBeLessThanOrEqual(dd.take); }
     const none = fixAbilityPicks(r, { picks: good.picks.map(p => ({ ...p, mods: [] })) }, rng());
     for (const p of none.picks) expect(p.mods.length).toBe(r.deal.find(x => x.id === p.id)!.take); // too few: filled from the offer (all fit here)

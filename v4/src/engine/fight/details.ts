@@ -210,7 +210,7 @@ function effWords(e: Effect, x: WordCtx): DetailLine[] {
         leech: `its attacks heal ${pc(e.potency ?? P.leechShare)} of the damage`, steeled: 'gains no stress', frostguard: `every attacker gets Chilled${x.n != null ? ` ${coinWord(x, e.potency ?? P.dotShare)}` : ''}`,
         vengeful: 'each attack it takes gives it 1 Strength', guarded: `you take every single-target attack meant for it${e.guardShield ? ` (+${x.n != null ? coinWord(x, e.guardShield) : `${pc(e.guardShield)} of a foe heal unit`} shield each time)` : ''}`,
         marked: 'Mark payoffs deal more to it',
-        dread: `+${e.potency ?? P.dreadStress} stress each turn; a foe loses ${e.potency ?? P.dreadStress}% of its max HP instead`,
+        dread: `+${e.potency ?? P.dreadStress} stress each turn`,
       };
       let text = `${name} on ${who} for ${turns} turn${turns > 1 ? 's' : ''} (${what[e.state] ?? ''})`;
       let pct: number | undefined;
