@@ -135,7 +135,7 @@ for (const [name, stack] of [['Bleeding', 'bleed'], ['Poisoning', 'poison'], ['B
 const debuffs: [string, (a: Ability) => Effect, (a: Ability) => string, number][] = [
   ['Weakening', () => ({ k: 'token', token: 'weak', copies: 1 }), () => '1 Weak', 0.3], ['Exposing', () => ({ k: 'token', token: 'vulnerable', copies: 1 }), () => '1 Vulnerable', 0.3],
   ['Cursing', () => ({ k: 'token', token: 'cursed', copies: 1 }), () => '1 Cursed', 0.3], ['Slowing', () => ({ k: 'token', token: 'slow', copies: 2 }), () => n2(2, 'Slow'), 0],
-  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marking', () => ({ k: 'state', state: 'marked', turns: 2 }), () => 'Marked for 2 turns', 0],
+  ['Festering', () => ({ k: 'token', token: 'festering', copies: 1 }), () => '1 Festering', 0.2], ['Marking', () => ({ k: 'state', state: 'marked', turns: 1 }), () => 'Marked for 1 turn', 0],
   // D-0281: Dread 2 turns (15 a turn × ⅔ = 20 points) pays 20 − 10
   ['Terrifying', () => ({ k: 'state', state: 'dread', turns: 2 }), () => `Dread for 2 turns (${P.dreadStress} stress each turn; a foe loses ${P.dreadStress}% of its max HP instead)`, 0.1],
   ['Sundering', a => ({ k: 'token', token: VULN[(typeless(a) ? 'Physical' : a.hit!.type) as DamageType], copies: 1 }),
@@ -202,7 +202,7 @@ mod({ name: 'Desperate', family: 'scaling', text: b => `up to 30% more ${what(b)
     if (a.hit) a.hit = { ...a.hit, mods: [...(a.hit.mods ?? []), { k: 'desperate', upTo: 0.3 }] };
     a.effects = a.effects.map(e => (e.k === 'heal' ? { ...e, desperate: (e.desperate ?? 0) + 0.3 } : e));
   } });
-// ---------- condition
+// ---------- condition (D-0283: Exploiting keeps a small bonus, the exception to D-0281's +80%: "any status" is on almost every foe)
 mod({ name: 'Exploiting', family: 'condition', text: () => '15% more damage against a target with any status', fits: isDamaging,
   apply: a => { a.hit = { ...a.hit!, mods: [...(a.hit!.mods ?? []), { k: 'moreVs', cond: { k: 'targetHas', status: 'any' }, more: 0.15 }] }; } });
 // D-0281: "more damage against X" is +80%, priced 20 points; a mod pays 20 − 10 as 10% less damage (D-0232), as the Hunter mods

@@ -1,7 +1,7 @@
 ---
 id: D-0283
 title: Designer questions left by the D-0281 card pass
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-26
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
@@ -16,11 +16,11 @@ Building D-0281 left a few cases where its rules clash with older rulings, or wh
 
 ## Decision
 
-Proposed. Claude's suggestion is given for each one:
-1. **The Marking mod gives Marked for 2 turns free.** The older mod rule makes Marked free on mods, but D-0281 prices Marked at 35 a turn, so the mod is now worth about 70 points against a mod's usual 10. Suggestion: the mod gives Marked 1 turn and costs 25% less damage (35 − 10, the usual mod rule).
-2. **Exploiting (+15% against a foe with any status).** D-0281 says "more damage against X" is always +80%, but "any status" is true on almost every foe after the first turn, so +80% would be about a 70% buff for 10% less damage. Suggestion: cut the mod. Shieldbreaker (a shielded foe) already follows the +80% rule.
-3. **Ice Bolt at 110% (D-0281 (10)).** 110% from ranks 3–4 into foe 1–2 is 122% of budget, so it is built at 100%. Suggestion: keep 100%, or allow 110% with a 1-round cooldown.
-4. **Pounce "should deal more with marked" (D-0281 (30)).** It was built as a new card, Rake the Marked Prey, and Pounce itself has no Marked bonus. Suggestion: keep it that way, since adding the bonus to Pounce would make it a three-part card below 3★.
+The designer, 2026-10-26: "1. eh just make it 1 turn without damage penalty. 2) just reduce the 80%. 3) sure 100%. 4) up to u."
+1. **The Marking mod gives Marked for 1 turn, free** (no damage paid back).
+2. **Exploiting keeps a small bonus** (+15% against a foe with any status): the one exception to D-0281's +80%, since "any status" is on almost every foe.
+3. **Ice Bolt stays at 100%.**
+4. **Pounce keeps no Marked bonus** (Claude's call, given to Claude): Rake the Marked Prey carries it, so Pounce stays a two-part card.
 
 ## Consequences
 
