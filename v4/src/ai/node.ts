@@ -40,6 +40,15 @@ export function logToFile(rec: AiCallRecord, path = CALL_LOG): void {
   if (!existsSync(dirname(path))) mkdirSync(dirname(path), { recursive: true });
   appendFileSync(path, JSON.stringify(rec) + '\n');
 }
+/** the last n calls, oldest first; a torn line (a write cut short) is skipped */
+export function tailLog(n: number, path = CALL_LOG): AiCallRecord[] {
+  if (!existsSync(path) || n <= 0) return [];
+  const out: AiCallRecord[] = [];
+  for (const l of readFileSync(path, 'utf8').split('\n').filter(Boolean).slice(-n)) {
+    try { out.push(JSON.parse(l) as AiCallRecord); } catch { /* torn line */ }
+  }
+  return out;
+}
 export function readLog(path = CALL_LOG): AiCallRecord[] {
   if (!existsSync(path)) return [];
   return readFileSync(path, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l) as AiCallRecord);

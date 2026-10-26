@@ -3,6 +3,7 @@
 //   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet, haiku: claude CLI found } }
 //   POST /ai/chat  { prompt, model, provider? } → { text, tokensIn, tokensOut, model?, listUsd? } (one OpenAI call, or one claude call)
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
+//   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log, src/web/ai-log.tsx)
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
 // Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3211 (AI_PROXY_PORT to change).
 
@@ -13,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { P } from '../src/engine/params';
 import { callOpenai } from '../src/ai/openai';
 import { callClaude, claudeBin } from '../src/ai/claude';
-import { loadKey, logToFile } from '../src/ai/node';
+import { loadKey, logToFile, tailLog } from '../src/ai/node';
 import { PROVIDERS, isClaudeProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
 
@@ -40,6 +41,10 @@ createServer(async (req, res) => {
       if (provider != null && !isProvider(provider)) return send(res, 400, { error: `unknown provider ${provider}` });
       if (!key) return send(res, 503, { error: 'no OPENAI_API_KEY' });
       return send(res, 200, await callOpenai(key, prompt, model ?? P.ai.model));
+    }
+    if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/log') { // designer 2026-10-26: AI query/response log, as v3's AI ledger
+      const q = new URL(req.url, 'http://x').searchParams.get('n'), n = q ? Number(q) : 200;
+      return send(res, 200, tailLog(Number.isFinite(n) ? Math.min(1000, Math.max(1, Math.floor(n))) : 200).reverse());
     }
     if (req.method === 'POST' && req.url === '/ai/log') { logToFile(JSON.parse(await body(req)) as AiCallRecord); return send(res, 200, { ok: true }); }
     if (req.method === 'POST' && req.url === '/ai/crash') { // the GUI's crash reports (src/web/crash.tsx), the saves included

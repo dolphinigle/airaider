@@ -41,7 +41,7 @@ Claude's running notes for the v4 build. Design truth is docs/design/; the build
 
 **How to run** (in v4/):
 - Text UI: `npm run -s cli -- new --seed 7 --level 3 --kind boss --family Undead --size 4`, then `npm run -s cli -- show | do <id or number...> | auto [n] | info`, or `npm run -s cli -- play` (interactive). Save: saves/cli.json (`--save path` for another).
-- AI text: add `--ai` to any CLI command (`--provider luna|sonnet|haiku`, luna by default; `--recruit-skills ai|engine`); `ailog [--full] [--provider haiku]` reads the call log; `prompts [--seed 7]` re-renders one prompt of each kind. GUI: `npm run gui` starts the proxy too.
+- AI text: add `--ai` to any CLI command (`--provider luna|sonnet|haiku`, luna by default; `--recruit-skills ai|engine`); `ailog [--full] [--provider haiku]` reads the call log; `prompts [--seed 7]` re-renders one prompt of each kind. GUI: `npm run gui` starts the proxy too; the 🧾 button beside the ✍ AI choice (top bar, start screen) opens the AI log: every call from `saves/ai-calls.jsonl` (GUI, CLI and labs; or only this page's), calls in flight, totals, each prompt and raw answer (designer 2026-10-26, as v3's AI ledger; the proxy serves `GET /ai/log?n=`).
 - Campaign: `npm run -s cli -- new --mode campaign --seed 7`, then the same `show` / `do` / `play`; `auto --weeks 15` lets the policy play whole weeks (a summary line per week; `--quiet false` for every event). GUI: New campaign on the start screen.
 - GUI: `npm run gui` → http://localhost:5174 (stop it by port). `npm run build` → dist/.
 - Checks: `npm run typecheck`, `npm test`.

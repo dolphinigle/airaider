@@ -1,5 +1,6 @@
 // Browser-side AI pieces: the transport that posts to the local proxy (server/main.ts holds the key; Vite proxies /ai to port 3211),
-// a ping to switch AI mode on when the proxy answers, and a log sink that sends each call record to the proxy's file log.
+// a ping to switch AI mode on when the proxy answers, a log sink that sends each call record to the proxy's file log, and the log read back
+// (designer 2026-10-26: AI query/response log, as v3's AI ledger).
 
 import type { AiCallRecord, AiReply, Provider, Transport } from './types';
 
@@ -19,6 +20,15 @@ export async function proxyAlive(base = '/ai'): Promise<Record<Provider, boolean
   } catch { return { luna: false, sonnet: false, haiku: false }; }
 }
 
-export const proxyLog = (base = '/ai') => (rec: AiCallRecord): void => {
-  void fetch(`${base}/log`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(rec) }).catch(() => undefined);
-};
+/** the log sink; resolves once the proxy has the record (or failed), so a log view can read it back */
+export const proxyLog = (base = '/ai') => (rec: AiCallRecord): Promise<void> =>
+  fetch(`${base}/log`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(rec) }).then(() => undefined, () => undefined);
+
+/** the last n logged calls (saves/ai-calls.jsonl), newest first; null when the proxy is down */
+export async function proxyHistory(base = '/ai', n = 200): Promise<AiCallRecord[] | null> {
+  try {
+    const r = await fetch(`${base}/log?n=${n}`);
+    const j = (await r.json()) as unknown;
+    return r.ok && Array.isArray(j) ? (j as AiCallRecord[]) : null;
+  } catch { return null; }
+}

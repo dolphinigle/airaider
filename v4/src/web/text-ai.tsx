@@ -37,7 +37,8 @@ export function AiText({ id, children, className, quill, title }: { id: string |
 }
 
 /** the AI choice, for the start screen (four buttons and a note) and the top bar (a compact ✍ menu): off / Luna / Sonnet (D-0211) / Haiku (D-0275);
- *  a provider the proxy cannot serve is greyed out with the reason */
+ *  a provider the proxy cannot serve is greyed out with the reason; onLog adds the AI log button beside it (designer 2026-10-26: AI query/response log,
+ *  as v3's AI ledger; src/web/ai-log.tsx) */
 export type AiPick = 'off' | 'luna' | 'sonnet' | 'haiku';
 const PICKS: { m: AiPick; label: string; model: string; missing: string }[] = [
   { m: 'off', label: 'Off', model: '', missing: '' },
@@ -52,13 +53,14 @@ const NOTE: Record<AiPick, string> = {
   haiku: 'Haiku writes quests, roads, recruits and gear, through the claude CLI on your Claude subscription. Cheaper than Sonnet (about a tenth of its list price), 3 at a time.',
 };
 
-export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiPick; available: Record<Exclude<AiPick, 'off'>, boolean>; onPick: (m: AiPick) => void; busy?: number; compact?: boolean }) {
+export function AiSwitch({ mode, available, onPick, busy, compact, onLog }: { mode: AiPick; available: Record<Exclude<AiPick, 'off'>, boolean>; onPick: (m: AiPick) => void; busy?: number; compact?: boolean; onLog?: () => void }) {
   const any = available.luna || available.sonnet || available.haiku;
   const can = (m: AiPick): boolean => m === 'off' || available[m];
+  const log = onLog ? <button className={`btn-small ai-log-btn ${compact ? 'compact' : ''}`} title="AI log" aria-label="AI log" onClick={onLog}><span className="emo">🧾</span>{compact ? '' : ' AI log'}</button> : null;
   if (compact) {
-    if (!any) return null;
+    if (!any) return log;
     const cur = PICKS.find(p => p.m === mode)!;
-    return (
+    return (<>
       <label className={`ai-switch compact ${mode !== 'off' ? 'on' : 'off'} ${busy ? 'busy' : ''}`}
         title={`AI text: ${mode === 'off' ? 'off' : cur.model}${busy ? ` · writing ${busy}` : ''}`}>
         <span className="emo">✍</span>
@@ -67,7 +69,8 @@ export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiP
         </select>
         {mode !== 'off' && busy ? <span className="ai-dots" /> : null}
       </label>
-    );
+      {log}
+    </>);
   }
   return (
     <div className="ai-row">
@@ -78,6 +81,7 @@ export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiP
             title={can(p.m) ? (p.model || 'plain engine text') : `Unavailable: ${p.missing}`} onClick={() => onPick(p.m)}>{p.label}</button>
         ))}
       </span>
+      {log}
       <small>{any ? NOTE[mode] : 'No AI proxy (npm run gui starts it): plain engine text only.'}</small>
     </div>
   );
