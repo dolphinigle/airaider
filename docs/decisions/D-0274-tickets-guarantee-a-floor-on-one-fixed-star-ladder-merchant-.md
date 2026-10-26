@@ -1,0 +1,38 @@
+---
+id: D-0274
+title: "Tickets guarantee a floor on one fixed star ladder; Merchant stock in half stars"
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-10-26
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: [D-0273]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+---
+
+## Context
+
+The designer, 2026-10-26, after D-0273: tickets come in half stars; 4★ should be very rare; Legendary tiers should add a chance of 4.5★ tickets, never 5★; a 5★ ticket's spawn rate is fixed at about 0.1%. Pulls: "star ticket should GUARANTEE the pull will be at least that rarity, i.e., it 'deletes' the chance of lower tier. all tickets, even 1* ticket, should have a chance for ALL stars, like in most gachas. this chance is actually fixed. higher star ticket just means it deletes the lower probability and readjust. baseline: a 4.5* ticket should have 85% chance of 4.5* and 15% chance of 5*. 4* tix is like 80% chance of 4* and the rest is the above. 1* is like, 50% 1*, 30% 1.5*, 15% 2*, etc." Then: Merchant odds should "start with 90% 1star", and "1* tickets should remain available throughout".
+
+## Proposal (the rules are the designer's; the numbers are Claude's)
+
+**The pull ladder.** One fixed chain over 1★ … 5★ in half steps. A pull starts at the ticket's star and stops at each step with that step's chance, else climbs ½★. This is exactly "delete the lower stars and renormalize" on one fixed distribution. Stop chances: 1★ 50% · 1.5★ 60% · 2★ 75% · 2½★–4★ 80% · 4½★ 85% · 5★ 100%.
+
+| ticket | 1 | 1½ | 2 | 2½ | 3 | 3½ | 4 | 4½ | 5 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1★ | 50 | 30 | 15 | 4 | 0.8 | 0.16 | 0.03 | 0.007 | 0.001 |
+| 2★ | | | 75 | 20 | 4 | 0.8 | 0.16 | 0.03 | 0.006 |
+| 3★ | | | | | 80 | 16 | 3.2 | 0.68 | 0.12 |
+| 4★ | | | | | | | 80 | 17 | 3 |
+| 4½★ | | | | | | | | 85 | 15 |
+
+It replaces the pull bonus table (pullSteps: +0 60%, +½ 25%, +1 10%, +1½ 5%) for recruit and material tickets alike.
+
+**Merchant stock, ticket floors in half stars, by tier** (%, 1 / 1½ / 2 / 2½ / 3 / 3½ / 4): I 90/8/2 · II 82/12/5/1 · III 74/15/7/3/1 · IV 66/17/9/5/2/1 · V 58/19/11/6/4/1.5/0.5 · VI 50/21/13/8/5/2/1 · VII 43/22/14/10/6/3.5/1.5 · VIII 36/23/16/11/8/4/2 · IX 30/23/17/13/9/5.5/2.5 · X 25/22/18/14/11/7/3. **Each Legendary tier past X moves 0.5% from 1★ to 4½★**, and 1★ never drops below 15% (so 4½★ tops out at 10%). **A 5★ ticket: a fixed 0.1% a slot at every tier.** The always-present plain 1★ recruit ticket stays.
+
+What a Merchant slot pulls, after the ladder: Tier I averages 1.43★ (≥3★ 1.3%, ≥4★ 0.15%) · V 1.73★ (≥3★ 8.8%, ≥4★ 1.2%) · X 2.21★ (≥3★ 25%, ≥4★ 5.1%, 5★ 0.25%) · X+10 2.37★ (≥4★ 10%, 5★ 1%).
+
+## Open
+
+- The 5★ ticket at 0.1% from Tier I on, or only from some tier?
+- Quest tickets keep their floors from the quest star (D-0126); they use the same ladder.
