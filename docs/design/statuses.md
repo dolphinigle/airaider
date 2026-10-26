@@ -6,7 +6,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 - **Tokens** change one event. They have a count of copies; each trigger spends one.
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1. Each application is its own instance; they never merge (D-0195).
-- **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth. No copies, no cap; giving one again keeps the longer duration.
+- **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth, Dread (foe-only). No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
 - **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (the holder's damaging actions). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
 
@@ -89,6 +89,7 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 | 😤 Vengeful | each attack it takes gives it 1 Strength (D-0204) |
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
+| 😱 Dread | **foes only give it, to mercs**: +4 stress at each of the holder's turns; a bad state (Debuff resistance, Ward). Stress does nothing to foes, so no merc card or mod gives it (D-0281 → D-0284) |
 
 ## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0194)
 
