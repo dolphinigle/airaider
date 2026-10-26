@@ -376,7 +376,9 @@ function applyRecruit(camp: Campaign, req: Extract<AiRequest, { kind: 'recruit' 
 function abilitiesRequest(camp: Campaign, u: Unit, rec: Extract<AiRequest, { kind: 'recruit' }>): void {
   const info = u.career?.info;
   if (!info) return;
-  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name })));
+  // the mod names ride along, so a name can fit them (designer 2026-10-26, D-0278: names only; more info swamps a cheap model).
+  // A family-qualified name keeps its qualifier only ("Debuffing: Marked" → "Marked"), as brackets already mean the school
+  const moves = [...info.battle, ...(info.lv3Rolled ?? [])].flatMap(k => (k.abilities ?? []).map(pa => ({ id: pa.id, base: pa.id.split('|')[1] ?? pa.id, skill: u.career?.skins?.[k.name] ?? k.name, mods: pa.mods.map(m => m.replace(/^.+?: /, '')) })));
   if (!moves.length) return;
   const pp = rec.people ? `${rec.people} human` : rec.race;
   const card = u.career?.line ? ` Their hire card: ${u.career.line}` : ''; // the voice the recruit call already set

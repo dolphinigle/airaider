@@ -20,7 +20,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **Be terse. Save tokens.** Short answers, minimal preamble, no recap of what you just did.
 - **Principles, not instance-patches.** In prompts and code alike, fix the class, never bolt on the specific example that failed. Examples are sticky, and instance-patches are brittle.
 - **Positive instructions, no ban lists.** Say what to do; steer voice with samples.
-- **Prompts are written for cheap models.** A rule buried in a long prompt does not exist for a small model. Adding a rule means merging or cutting another first.
+- **Prompts are written for cheap models, short and simple (D-0278).** A rule buried in a long prompt does not exist for a small model; every input it sees becomes material. Adding a rule or input means merging or cutting another first; detail that helps Opus swamps Luna.
 - **You can't drive a browser.** Every player-facing surface must also be playable as text, so you can playtest by playing, never by simulating a UI you can't run.
 - **Division of labor (designer-ruled 2026-07-19): Fable plans, Opus codes.** Plans, prompt design and judging stay with the main session. Manual coding is delegated to Opus subagents, whose output is verified.
 - **The designer judges design, not code.** Keep engine constraints out of design discussions. The engine is Claude's to solve, and recorded as `decided-by: claude`.

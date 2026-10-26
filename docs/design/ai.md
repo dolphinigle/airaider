@@ -13,5 +13,6 @@ Which model writes what, and the rules every AI call follows.
 ## Rules
 
 - **The engine owns every number; the AI writes flavor** and picks only from engine-dealt menus (D-0120, D-0122).
+- **Prompts for cheap models are short and simple** (D-0278, designer): the fewest, plainest inputs that carry the job; detail that helps Opus swamps Luna. When a prompt reads wrong, cut inputs before adding rules; the Opus verifier's asks for more detail are weighed, not obeyed.
 - **One call per artifact** (single-shot; findings). **A recruit takes two calls at most** (D-0235): the recruit call, then one call naming its abilities once its skills are final.
 - Quest text follows D-0123's voice.
