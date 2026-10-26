@@ -37,9 +37,9 @@ export function questRequest(camp: Campaign, q: Quest): void {
 
 const fightKinds = new Set(['fight', 'room', 'boss']);
 /** the run's tickets in the request's order: the quest's, then those its checks pay on a pass (D-0276) */
-const runTickets = (q: Quest): { t: Ticket; node: number }[] => [
+const runTickets = (q: Quest): { t: Ticket; node: number; pass?: boolean }[] => [
   ...q.tickets.map((t, k) => ({ t, node: q.nodes.findIndex(n => n.ticket === k) })),
-  ...q.nodes.flatMap((n, node) => (n.check?.ticket ? [{ t: n.check.ticket, node }] : [])),
+  ...q.nodes.flatMap((n, node) => (n.check?.ticket ? [{ t: n.check.ticket, node, pass: true }] : [])),
 ];
 /** a ticket's core facts in words (D-0160): the ticket line may not contradict them */
 function ticketFacts(t: Ticket): string {
@@ -65,7 +65,7 @@ export function runRequest(camp: Campaign, run: QuestRun): void {
     id: `run:${q.id}`, kind: 'run', quest: q.id, title: q.text.title, hook: q.text.hook, family: q.family, place: q.place, goal: q.goal, atoms: [...q.atoms],
     nodes: q.nodes.map((n, i) => (fightKinds.has(n.kind) ? { kind: n.kind, fight: `${run.packs[i]?.units.length ?? 0} ${PLURAL[q.family] ?? q.family}` }
       : { kind: n.kind, skill: n.check?.skill ?? '', ...(n.check ? { pass: n.check.pass, fail: n.check.fail } : {}) })),
-    tickets: runTickets(q).map(({ t, node }) => ({ node, kind: t.kind, facts: ticketFacts(t) })),
+    tickets: runTickets(q).map(({ t, node, pass }) => ({ node, kind: t.kind, facts: ticketFacts(t), ...(pass ? { pass } : {}) })),
     foes: foeMenus(run),
   });
 }

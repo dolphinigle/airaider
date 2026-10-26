@@ -554,7 +554,7 @@ export interface AiFoe {
   at: number[];                    // the node indexes of the fights it is in; empty for a foe only called up mid-fight (a summon)
 }
 export interface AiRunNode { kind: NodeKind; fight?: string; skill?: string; pass?: CheckPass; fail?: CheckFail } // fight: "3 Undead" (family and count, quests.md Text); a check's outcomes
-export interface AiRunTicket { node: number; kind: TicketKind; facts: string } // facts as words: "orc woman, ex-thief, Dual Wield"
+export interface AiRunTicket { node: number; kind: TicketKind; facts: string; pass?: boolean } // pass: a check pays it, shown right after the pass line (D-0276) // facts as words: "orc woman, ex-thief, Dual Wield"
 export type AiRequest =
   | { id: string; kind: 'quest'; quest: number; family: string; place: string; goal: string; atoms: string[] }
   | { id: string; kind: 'run'; quest: number; title: string; hook: string; family: string; place: string; goal: string; atoms: string[];
