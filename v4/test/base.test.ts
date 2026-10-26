@@ -5,9 +5,9 @@ import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Choice, Command, GameState, Material, Stat, Unit } from '../src/engine/types';
 import {
-  calmPrice, forgePrice, prestigePrice, restock, stockOdds, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
+  calmPrice, forgePrice, prestigePrice, restock, shopPrice, stockOdds, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
 } from '../src/engine/base';
-import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
+import { hone, makeKit, mercFit, pullOdds, rollKitMods, rollModCount, rollPull, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
 import { levelOffer, levelUpPicks, levelsReady, xpToNext } from '../src/engine/campaign/career';
 import { makeTicket, recruitValue } from '../src/engine/campaign/board';
@@ -109,6 +109,11 @@ describe('the Training Hall and level ups (D-0018, D-0102, D-0104, D-0175)', () 
     expect(levelsReady(u)).toBe(3);
     expect(recruitValue(1, 10)).toBeLessThan(recruitValue(2, 1) * 1.2); // Lv 10 is worth about one star
     expect(recruitValue(1, 4)).toBeGreaterThan(recruitValue(1, 1));
+  });
+  it('D-0276: one steeper recruit curve: 1★ is 2.5, 5★ about 163; at Lv 1 the Merchant asks 8 / 23 / 65 / 184 for 1★–4★', () => {
+    expect(recruitValue(1)).toBe(2.5);
+    expect(Math.round(recruitValue(5))).toBe(163);
+    expect([1, 2, 3, 4].map(s => shopPrice(recruitValue(s)))).toEqual([8, 23, 65, 184]);
   });
   it('D-0252: the third coin is the player\'s pick of two (D-0253); the offer is fixed by the merc\'s seed', () => {
     let s = shop(7, 1000);
@@ -221,7 +226,7 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     restock(s.rng, k);
     expect(k.stock).toHaveLength(8);
   });
-  it('the Merchant\'s ticket stars rise with the Prestige tier (D-0270 → D-0273): 1★–2★ at I, 4★ at most through X, 5★ +1% a Legendary tier', () => {
+  it('the Merchant\'s ticket stars rise with the Prestige tier (D-0274): half stars, 90% 1★ at I, 4★ at most through X, 4½★ +0.5% a Legendary tier, never 5★', () => {
     const s = fresh(9), k = camp(s);
     k.buildings.Merchant = 4;
     const avg: number[] = [];
@@ -230,16 +235,46 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
       const st: number[] = [];
       for (let i = 0; i < 300; i++) { restock(s.rng, k); for (const it of k.stock!.slice(1)) if (it.ticket) st.push(it.ticket.star); }
       expect(Math.max(...st)).toBeLessThanOrEqual(4);
-      if (tier === 1) expect(Math.max(...st)).toBe(2);
-      if (tier === 10) { expect(Math.max(...st)).toBe(4); expect(Math.min(...st)).toBeGreaterThanOrEqual(2); }
+      if (tier === 1) { expect(Math.max(...st)).toBe(2); expect(st.some(x => x === 1.5)).toBe(true); expect(st.filter(x => x === 1).length / st.length).toBeGreaterThan(0.85); }
+      if (tier === 10) expect(Math.max(...st)).toBe(4);
       avg.push(st.reduce((a, b) => a + b, 0) / st.length);
     }
     for (let i = 1; i < avg.length; i++) expect(avg[i]!).toBeGreaterThan(avg[i - 1]!);
-    expect([10, 11, 13, 30].map(t => stockOdds(t)[4])).toEqual([0, 1, 3, 20]);
-    expect(stockOdds(15).reduce((a, b) => a + b, 0)).toBe(100);
+    expect(stockOdds(1)).toEqual([90, 8, 2, 0, 0, 0, 0, 0]);
+    expect(stockOdds(10)).toEqual([25, 22, 18, 14, 11, 7, 3, 0]);
+    expect([10, 11, 14, 30, 40].map(t => stockOdds(t)[7])).toEqual([0, 0.5, 2, 10, 10]); // 1★ never below 15%
+    expect(stockOdds(40)[0]).toBe(15);
+    for (const t of [1, 5, 10, 15, 40]) { expect(stockOdds(t)).toHaveLength(8); expect(stockOdds(t).reduce((a, b) => a + b, 0)).toBeCloseTo(100, 9); }
+    k.tier = 30;
+    for (let i = 0; i < 300; i++) { restock(s.rng, k); for (const it of k.stock!) if (it.ticket) expect(it.ticket.star).toBeLessThanOrEqual(4.5); }
+  });
+  it('D-0274: the pull ladder\'s exact odds match the decision\'s rows (a ticket deletes the stars below and renormalizes)', () => {
+    const row = (f: number): Record<number, number> => Object.fromEntries(pullOdds(f).map(([s, p]) => [s, p * 100]));
+    const one = row(1);
+    for (const [s, p] of [[1, 50], [1.5, 30], [2, 14], [2.5, 3.12], [3, 2.02], [3.5, 0.65], [4, 0.17], [4.5, 0.037], [5, 0.006]] as const) expect(Math.abs(one[s]! - p)).toBeLessThanOrEqual(0.5 * 10 ** -(String(p).split('.')[1]?.length ?? 0) + 1e-9); // within the row's rounding
+    expect(row(2)[3]).toBeCloseTo(10.08, 6); // the designer: a 2★ ticket pulls 3★ 10%
+    expect(row(2)[2]).toBe(70); expect(row(2)[2.5]).toBeCloseTo(15.6, 6);
+    expect(row(3)[4]).toBeCloseTo(6, 6);     // ... and a 3★ ticket 4★ 6%
+    expect(row(3)[3]).toBe(70); expect(row(3)[3.5]).toBeCloseTo(22.5, 6);
+    expect(row(4)).toEqual({ 4: 80, 4.5: expect.closeTo(17, 6), 5: expect.closeTo(3, 6) });
+    expect(row(4.5)).toEqual({ 4.5: 85, 5: expect.closeTo(15, 6) });
+    expect(row(5)).toEqual({ 5: 100 });
+    for (const f of [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]) expect(pullOdds(f).reduce((a, [, p]) => a + p, 0)).toBeCloseTo(1, 9);
+  });
+  it('D-0274: a pull never lands below its ticket nor above 5★, and seeded pulls follow the ladder', () => {
+    const r = seedRng(11);
+    for (const f of [1, 2, 3, 4, 4.5]) {
+      const n = 4000, got: number[] = [];
+      for (let i = 0; i < n; i++) got.push(rollPull(r, f));
+      expect(Math.min(...got)).toBe(f);
+      expect(Math.max(...got)).toBeLessThanOrEqual(5);
+      expect(got.every(x => (x * 2) % 1 === 0)).toBe(true);
+      expect(got.filter(x => x === f).length / n).toBeCloseTo(P.base.pullStop[f]! / 100, 1);
+    }
+    for (let i = 0; i < 200; i++) { const t = makeTicket(r, 'material', 2.5, 3, null), b = Number(t.facts.bonus); expect(b).toBeGreaterThanOrEqual(0); expect(2.5 + b).toBeLessThanOrEqual(5); }
   });
   it('a wipe never locks the player out: short-handed and broke, the plain ticket and its hire are free (working)', () => {
-    let s = shop(10, 10);
+    let s = shop(10, 3);
     const k = camp(s);
     k.roster[1]!.dead = true; k.roster[2]!.dead = true;
     expect(itemPrice(k, 0)).toBe(0);
@@ -248,7 +283,7 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     s = open(s, 'Recruiting Hall');
     s = doCmd(s, { t: 'pull', ticket: camp(s).tickets.length - 1 });
     s = doCmd(s, { t: 'accept', pending: camp(s).pending![0]!.id });
-    expect(camp(s).gold).toBe(10);
+    expect(camp(s).gold).toBe(3);
     expect(camp(s).roster.filter(u => !u.dead)).toHaveLength(2);
   });
 });

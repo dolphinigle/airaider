@@ -13,7 +13,7 @@ const AILMENTS = new Set(['Bleed', 'Burn', 'Poison']);
 /** a check's outcomes in words (the engine prints the numbers in the tag after the line) */
 const PASS: Record<string, string> = {
   gold: 'it turns up coin', buff: 'the squad goes into the next fight with an edge', debuff: 'the foes start the next fight weakened',
-  reveal: 'it shows what lies ahead',
+  reveal: 'it shows what lies ahead', ticket: 'someone there offers to join the company',
 };
 /** what a foe role does in a fight, in plain words (enemies.md roles), so the name comes from what it is and does */
 const ROLE: Record<string, string> = {

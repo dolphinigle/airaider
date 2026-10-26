@@ -54,6 +54,7 @@ Rules:
 - **Gear as a level cap plus mods.** A kit cap of floor(13 + 1.5 × kit level) costs under 1pp on-level; one level of lag is nearly free, 2 costs 3–5pp, 4 costs 15–26pp; each mod +2pp at 3★, +4pp at 5★, and four mods still leave 5★ at 81–87%. Fight-start mods (dodge charge, opening shield) are the strongest. (E-0014, D-0155)
 - **Damage-type Defense on stacks, at one 25% step.** Letting the type's Defense cut its stack (Bleed by Physical, Burn by Fire…) gave the widest squad-per-family spread (0.30–0.75 vs 0.21–0.68 for a separate ailment stat) and no kit fell under 80% of par; kits die only at 50% resists or immunities, so keep those rare and shown. Sim, not play. (D-0180, D-0181) (E-0017)
 - **Ask for the job, not the obstacle.** Check lines read as riddles when the prompt asked only for "what stands in the way"; a two-beat shape (what is in the way, then "Someone has to" and the job) plus a shape sample from another skill made 11 of 11 lines plain at one read. (E-0022)
+- **Cheap common floor tickets, one steep value curve.** A check outcome that pays a 1★ recruit ticket, plus R(1★) 20 → 2.5 on one curve that keeps 5★ (×1.686 a half star), took free recruit tickets from 0.1–0.4 to 0.4–0.5 a week and a 1★ ticket to about 15% of a week's income, so 1–2 pulls a week. Cheaper tickets also raise quest gold 10–40%, since gold pays the rest of the value. The auto-player pulls only into free beds, so it understates pulls. (E-0023, D-0276)
 
 ## Doesn't work
 

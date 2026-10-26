@@ -8,7 +8,7 @@ import { newMerc, xpToNext } from '../campaign/career';
 import { squadSize } from '../campaign/board';
 import * as T from '../text';
 import { materialRequest, recruitRequest } from '../text/ai';
-import { rollMaterial, rollPullStep, nextId } from './gear';
+import { rollMaterial, rollPull, nextId } from './gear';
 import { beds } from './economy';
 
 export const livingCount = (camp: Campaign): number => camp.roster.filter(u => !u.dead).length;
@@ -20,7 +20,7 @@ export function pull(r: RngState, camp: Campaign, index: number, ev: GameEvent[]
   const t = camp.tickets.splice(index, 1)[0]!;
   const until = camp.week + 1;
   if (t.kind === 'recruit') {
-    const star = Math.min(5, t.star + rollPullStep(r)); // the gacha: the floor or above (E-0013 C2)
+    const star = rollPull(r, t.star); // the gacha: the floor or above, up to 5★ (D-0274)
     const f = t.facts;
     const taken = new Set(camp.roster.map(u => u.name)), snap = [...r] as RngState;
     const u: Unit = newMerc(r, `m${camp.nextMerc++}`, star, taken, {

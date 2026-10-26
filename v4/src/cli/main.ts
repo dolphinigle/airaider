@@ -52,7 +52,7 @@ let AI: AiOptions | null = null;
 function aiSetup(flags: Record<string, string>): void {
   if (flags.ai !== 'true' && flags.ai !== 'on') return;
   const provider = flags.provider ?? 'luna';
-  if (!isProvider(provider)) throw new Error('--provider must be luna or sonnet');
+  if (!isProvider(provider)) throw new Error('--provider must be luna, sonnet or haiku');
   const rs = flags['recruit-skills'];
   if (rs && rs !== 'ai' && rs !== 'engine') throw new Error('--recruit-skills must be ai or engine');
   const t = nodeTransport(provider);
@@ -224,7 +224,7 @@ async function main(): Promise<void> {
     case 'prompts': renderPrompts(flags); return;
     case 'recruits': await recruitLab(flags, AI); return;
     default:
-      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info [ability name | aN | eK] | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider sonnet]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
+      console.log('usage: cli new [--mode skirmish|campaign] [--seed N] [--level 1-10] [--size 3|4] [--family Bandits|Cult|Undead|Beasts|Constructs] [--kind hallway|room|boss] [--save path]\n       | show | info [ability name | aN | eK] | do <id or number...> | auto [n] [--stop false] | auto --weeks N [--quiet false] | play\n       any command + --ai [--provider luna|sonnet|haiku] [--recruit-skills ai|engine]: AI text after each step (luna = gpt-6-luna, the default; sonnet, haiku = the claude CLI) | ai | ailog [--n 20] [--full] [--kind run] [--provider luna|sonnet|haiku]\n       | recruits --ai [--n 12] [--seed 1] [--recruit-skills ai|engine]: pull n recruits and print them');
   }
 }
 

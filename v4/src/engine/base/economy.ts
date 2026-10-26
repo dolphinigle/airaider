@@ -64,12 +64,13 @@ export const stockSize = (camp: Campaign, at = lvl(camp, 'Merchant')): number =>
 export const gearMax = (camp: Campaign, at = lvl(camp, 'Forge')): number => B.gearMax + B.gearMaxPer * (at - 1);
 export const mineRate = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineRate + B.mineRatePer * (at - 1);
 export const mineStar = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineStar + B.mineStarPer * (at - 1);
-/** D-0270 → D-0273: the Merchant's ticket star odds at a tier (1★..5★ weights, of 100): the tier's row up to X; each Legendary tier past X
- *  moves 1% from 2★ to 5★ */
+/** D-0274: the Merchant's ticket star odds at a tier: 8 weights (of 100) for 1, 1½, 2, 2½, 3, 3½, 4, 4½★ (index k = star 1 + k/2); the
+ *  tier's row up to X; each Legendary tier past X moves 0.5% from 1★ to 4½★, 1★ never below 15%. Never 5★ */
+export const STOCK_STARS = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5];
 export function stockOdds(tier: number): number[] {
   const rows = B.stockStarOdds, row = [...rows[Math.min(tier, rows.length) - 1]!, 0];
-  const five = Math.min(row[1]!, B.stockLegendary5 * Math.max(0, tier - rows.length));
-  row[1] = row[1]! - five; row[4] = five;
+  const top = Math.min(Math.max(0, row[0]! - B.stockFloor1), B.stockLegendary45 * Math.max(0, tier - rows.length));
+  row[0] = row[0]! - top; row[7] = top;
   return row;
 }
 
@@ -98,7 +99,7 @@ export function tierUnlocks(tier: number): string[] {
     const top = odds[i]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1), prevTop = odds[j]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1);
     out.push(top > prevTop ? `${top}★ quests` : 'starred quests more often');
   }
-  if (tier > 1) out.push(tier <= B.stockStarOdds.length ? 'rarer Merchant stock' : `Merchant 5★ tickets ${stockOdds(tier)[4]}%`); // D-0270 → D-0273
+  if (tier > 1) out.push(tier <= B.stockStarOdds.length ? 'rarer Merchant stock' : `Merchant 4½★ tickets ${stockOdds(tier)[7]}%`); // D-0270 → D-0274
   return out;
 }
 export interface PrestigeInfo { next: number; price: number; auto: boolean; deed: string; met: boolean; unlocks: string[]; title: string; block: string | null }

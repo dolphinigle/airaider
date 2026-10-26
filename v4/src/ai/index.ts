@@ -11,7 +11,7 @@ import { P } from '../engine/params';
 import { aiRequests, auditAi, step } from '../engine/index';
 import type { AiRequest, Command, GameEvent, GameState } from '../engine/types';
 import type { AiCallRecord, AiOptions, AiPrompt, RecruitSkills } from './types';
-import { DEFAULT_PROVIDER, PROVIDERS } from './providers';
+import { DEFAULT_PROVIDER, PROVIDERS, isClaudeProvider } from './providers';
 import { questPrompt } from './prompts/quest';
 import { runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
@@ -44,7 +44,7 @@ export async function aiCommand(req: AiRequest, opts: AiOptions): Promise<Extrac
   const prompt = promptFor(req, mode), t0 = Date.now();
   const rec: AiCallRecord = {
     at: new Date().toISOString(), kind: req.kind, id: req.id, provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
-    cost: provider === 'sonnet' ? 'subscription' : 0, status: 'fallback',
+    cost: isClaudeProvider(provider) ? 'subscription' : 0, status: 'fallback',
     ...(req.kind === 'recruit' ? { mode: req.fixed ? 'fixed' : mode } : {}), prompt: { system: prompt.system, user: prompt.user }, raw: '',
   };
   let out: Record<string, unknown> | null = null;

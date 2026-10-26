@@ -1,9 +1,10 @@
-// D-0211: the Sonnet provider (claude CLI transport) — offline: no claude process is spawned and no model is called here.
+// D-0211, D-0275: the Sonnet and Haiku providers (claude CLI transport) — offline: no claude process is spawned and no model is called here.
 import { describe, expect, it } from 'vitest';
 import { aiRequests, newGame } from '../src/engine/index';
 import { aiCommand, aiLog, promptFor } from '../src/ai/index';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
 import type { AiReply, Transport } from '../src/ai/types';
+import { PROVIDERS, isProvider } from '../src/ai/providers';
 
 const quest = () => aiRequests(newGame({ seed: 5, mode: 'campaign' })).find(r => r.kind === 'quest')!;
 const answer = JSON.stringify({ title: 'The Ash Vault', hook: 'Something below the chapel keeps the dead awake.', emoji: '🕯️', image: 'a chapel at dusk' });
@@ -13,6 +14,11 @@ describe('Sonnet provider (D-0211)', () => {
     const p = promptFor(quest()), a = claudeArgs(p);
     expect(a.slice(0, 5)).toEqual(['-p', '--model', 'sonnet', '--effort', 'medium']);
     expect(a[a.indexOf('--system-prompt') + 1]).toBe(p.system);
+    // D-0275: Haiku is the same command with --model haiku and no --effort
+    const h = claudeArgs(p, 'haiku');
+    expect(h.slice(0, 4)).toEqual(['-p', '--model', 'haiku', '--system-prompt']);
+    expect(h).not.toContain('--effort');
+    expect(h.slice(3)).toEqual(a.slice(5));
     expect(JSON.parse(a[a.indexOf('--json-schema') + 1]!)).toEqual(p.schema);
     expect(a[a.indexOf('--tools') + 1]).toBe('');
     for (const f of ['--no-session-persistence', '--strict-mcp-config']) expect(a).toContain(f);
@@ -38,6 +44,12 @@ describe('Sonnet provider (D-0211)', () => {
     expect(peak).toBe(2);
   });
 
+  it('three providers; each claude provider has its own parallel limit (D-0275)', () => {
+    expect(['luna', 'sonnet', 'haiku'].every(isProvider)).toBe(true);
+    expect(isProvider('opus')).toBe(false);
+    expect([PROVIDERS.sonnet.parallel, PROVIDERS.haiku.parallel]).toEqual([2, 3]);
+  });
+
   it('logs provider, model and cost: subscription with the list price for Sonnet, USD for Luna', async () => {
     const seen: string[] = [];
     const fake = (extra: Partial<AiReply>): Transport => async (_p, model, provider) => { seen.push(`${provider}:${model}`); return { text: answer, tokensIn: 1000, tokensOut: 100, ...extra }; };
@@ -49,7 +61,10 @@ describe('Sonnet provider (D-0211)', () => {
     const l = aiLog.at(-1)!;
     expect(l).toMatchObject({ provider: 'luna', model: 'gpt-6-luna' });
     expect(typeof l.cost).toBe('number');
-    expect(seen).toEqual(['sonnet:sonnet', 'luna:gpt-6-luna']);
+    expect(seen.slice(0, 2)).toEqual(['sonnet:sonnet', 'luna:gpt-6-luna']);
+    await aiCommand(quest(), { transport: fake({ model: 'claude-haiku-x', listUsd: 0.002 }), provider: 'haiku' });
+    expect(aiLog.at(-1)).toMatchObject({ provider: 'haiku', model: 'claude-haiku-x', cost: 'subscription', listUsd: 0.002 });
+    expect(seen.at(-1)).toBe('haiku:haiku');
     // a failed Sonnet call falls back like any other
     const f = await aiCommand(quest(), { transport: async () => { throw new Error('claude: timed out after 60 s'); }, provider: 'sonnet' });
     expect(f.out).toBeNull();

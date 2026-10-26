@@ -25,11 +25,11 @@ A straight, fixed line of nodes, shown in the preview, some hidden (`???`):
 A check after the first fight and every second one after it; Medium has one `???` node, the Marathon two; the last fight before the boss (or the line's end, Short excepted) is a 4-rank room. **The Marathon has a healing point after half its fights** (⛺): every living goer heals to full HP; stress and injuries stay (D-0249; the line is the engine's for now, an AI line later).
 
 - **Fights:** hallways 3 bodies, rooms 4 ranks, the boss a frame plus one rule (D-0119 → D-0174, D-0117). A star scales the threat budget about ×1.1 (on-level win ≈ 96 / 92 / 86 / 76 / 65%); 4–5★ foes come starred and modded.
-- **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Coins: the attribute + the skill level, **+8 if the merc has the skill** (D-0262). Heads needed: T = 6 + ceil(L / 2) + (★ − 1) (D-0163 → D-0262), so an on-level merc with the skill passes about 95%, one without it about 30% on a strong stat. Pass: gold, a buff for the next fight, or a reveal. Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
+- **Checks:** one named skill fitting the place; the **engine picks the merc with the best chance** (D-0126). Coins: the attribute + the skill level, **+8 if the merc has the skill** (D-0262). Heads needed: T = 6 + ceil(L / 2) + (★ − 1) (D-0163 → D-0262), so an on-level merc with the skill passes about 95%, one without it about 30% on a strong stat. Pass: gold, a buff for the next fight, a reveal, or a 1★ recruit ticket (D-0276). Fail: HP, stress, or a harder next fight (D-0131 → D-0173).
 - **Between nodes:** no HP comes back; only heals restore it (D-0173). **Retreat** is open between nodes and at the start of any merc's turn in a fight (D-0165 → D-0173).
 - **Every merc starts a quest at full HP, and HP heals on the way home** (D-0163, D-0234); injuries and stress carry.
 - **The `???` node** is rolled when the quest is made, a fight or a check at 50 / 50, and shown on arrival (D-0059, D-0203 → D-0205).
-- **Check results** (D-0203 → D-0205): the node's text names one outcome each way. Pass: the node's gold share again, or a random good token on every goer (or a bad one on every foe) at the next fight's start, or the next `???` revealed. Fail: the picked merc loses 20% of max HP, or +15 stress, or the next fight's pack gets +1★.
+- **Check results** (D-0203 → D-0205): the node's text names one outcome each way. Pass: the node's gold share again, or a random good token on every goer (or a bad one on every foe) at the next fight's start, or the next `???` revealed, or a 1★ recruit ticket at the quest's level, its facts rolled with the quest (D-0276; working odds: the ticket 2, each other outcome 1). A check's ticket is found like a node's: a retreat keeps it, a wipe loses it. Fail: the picked merc loses 20% of max HP, or +15 stress, or the next fight's pack gets +1★.
 - **Squad size is exact;** with too few able mercs a quest can't be taken (D-0203 → D-0205).
 
 ## Winning, retreating, losing (D-0125, D-0126, D-0131 → D-0173, D-0165 → D-0173)
@@ -45,7 +45,7 @@ A check after the first fight and every second one after it; Medium has one `???
 
 ## Rewards (D-0126, D-0131 → D-0173, D-0133)
 
-- Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; rarer tickets guarantee at least a given star, in half steps). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
+- Mostly **gold**, plus **recruit tickets** and **material tickets** (a gacha pull; a ticket guarantees its star, in half steps, and can climb to 5★ on the pull ladder, D-0274, base.md). Relics and captives are out of v4; if they come back they likely use tickets too (D-0165 → D-0173).
 - **Every reward has a value.** A quest's value budget V = P(L) × star factor (0.6 / 0.8 / 1 / 1.25 / 1.5) × 0.25 × fight count (a boss counts 2) × risk factor (Short 1, Medium 1.25, Marathon 1.5) (D-0245, working; replaces the flat length factor), with P(L) = 100 × (1 + 0.25(L−1)). The engine rolls the tickets, subtracts their value, and pays the rest as gold. A boss always drops a ticket.
 - **Drops show on the card** before the pick.
 - **Every board offers at least one ticket** (D-0271): if none of the three quests rolled one, one is dealt again with a ticket.

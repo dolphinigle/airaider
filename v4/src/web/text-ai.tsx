@@ -36,22 +36,24 @@ export function AiText({ id, children, className, quill, title }: { id: string |
   return <span className={cls || undefined} title={title}>{children}</span>;
 }
 
-/** the AI choice, for the start screen (three buttons and a note) and the top bar (a compact ✍ menu): off / Luna / Sonnet (D-0211);
+/** the AI choice, for the start screen (four buttons and a note) and the top bar (a compact ✍ menu): off / Luna / Sonnet (D-0211) / Haiku (D-0275);
  *  a provider the proxy cannot serve is greyed out with the reason */
-export type AiPick = 'off' | 'luna' | 'sonnet';
+export type AiPick = 'off' | 'luna' | 'sonnet' | 'haiku';
 const PICKS: { m: AiPick; label: string; model: string; missing: string }[] = [
   { m: 'off', label: 'Off', model: '', missing: '' },
   { m: 'luna', label: 'Luna', model: 'gpt-6-luna', missing: 'the AI proxy holds no OPENAI_API_KEY' },
   { m: 'sonnet', label: 'Sonnet', model: 'Sonnet on your Claude subscription', missing: 'the AI proxy found no claude CLI' },
+  { m: 'haiku', label: 'Haiku', model: 'Haiku on your Claude subscription', missing: 'the AI proxy found no claude CLI' },
 ];
 const NOTE: Record<AiPick, string> = {
   off: 'Plain engine text only.',
   luna: 'gpt-6-luna writes quests, roads, recruits and gear; the plain text shows until it lands.',
   sonnet: 'Sonnet writes quests, roads, recruits and gear, through the claude CLI on your Claude subscription. Slower: about 6 s a call, 2 at a time.',
+  haiku: 'Haiku writes quests, roads, recruits and gear, through the claude CLI on your Claude subscription. Cheaper than Sonnet (about a tenth of its list price), 3 at a time.',
 };
 
-export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiPick; available: Record<'luna' | 'sonnet', boolean>; onPick: (m: AiPick) => void; busy?: number; compact?: boolean }) {
-  const any = available.luna || available.sonnet;
+export function AiSwitch({ mode, available, onPick, busy, compact }: { mode: AiPick; available: Record<Exclude<AiPick, 'off'>, boolean>; onPick: (m: AiPick) => void; busy?: number; compact?: boolean }) {
+  const any = available.luna || available.sonnet || available.haiku;
   const can = (m: AiPick): boolean => m === 'off' || available[m];
   if (compact) {
     if (!any) return null;

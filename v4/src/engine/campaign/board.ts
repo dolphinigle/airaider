@@ -18,9 +18,26 @@ const C = P.camp;
 // ------------------------------------------------------------ values (D-0133)
 
 export const Pv = (L: number): number => C.pUnit * (1 + C.pSlope * (L - 1));
-const curve = (s: number): number => C.starStep ** (2 * (s - 1));
-export const recruitValue = (s: number, L = 1): number => C.recruitValue * curve(s) * (1 + C.recruitLevelStep * (Math.max(1, L) - 1)); // D-0263
+const curve = (s: number, step: number = C.starStep): number => step ** (2 * (s - 1));
+/** R(s, L) = 4 × 1.59^(2(s−1)) × (1 + 0.1 (L − 1)) (D-0276 → its own steeper curve; D-0263 the level) */
+export const recruitValue = (s: number, L = 1): number => C.recruitValue * curve(s, C.recruitStep) * (1 + C.recruitLevelStep * (Math.max(1, L) - 1));
 export const materialValue = (s: number, L: number): number => C.materialValue * Pv(L) * curve(s);
+/** D-0274: the pull ladder: start at the ticket's star; at each half star stop with its chance, else climb ½★; returns the final star */
+export function rollPull(r: RngState, floor: number): number {
+  let s = Math.max(1, Math.min(5, Math.round(floor * 2) / 2));
+  while (s < 5 && !R.chance(r, (P.base.pullStop[s] ?? 100) / 100)) s += 0.5;
+  return s;
+}
+/** D-0274: the ladder's exact odds from a floor: [star, chance 0–1] for each star it can end on */
+export function pullOdds(floor: number): [number, number][] {
+  const out: [number, number][] = [];
+  let reach = 1;
+  for (let s = Math.max(1, Math.min(5, Math.round(floor * 2) / 2)); s <= 5; s += 0.5) {
+    const stop = s >= 5 ? 1 : (P.base.pullStop[s] ?? 100) / 100;
+    out.push([s, reach * stop]); reach *= 1 - stop;
+  }
+  return out;
+}
 export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number => (t.kind === 'recruit' ? recruitValue(t.star, t.level ?? 1) : materialValue(t.star, t.level ?? 1));
 // ------------------------------------------------------------ shape (D-0245: lines grow with quest level)
 
@@ -86,7 +103,7 @@ const pickKey = <K extends string>(r: RngState, odds: Record<string, number>, ke
 export function makeTicket(r: RngState, kind: Ticket['kind'], star: number, level: number, place: string | null): Ticket {
   const facts: Ticket['facts'] = kind === 'recruit'
     ? { race: R.weighted(r, Object.keys(RACE_WEIGHT) as Race[], x => RACE_WEIGHT[x]), gender: R.chance(r, 0.5) ? 'man' : 'woman', background: R.pick(r, traitsOf('background')).name, weapon: R.pick(r, WEAPONS) }
-    : { level, star, traits: R.weighted(r, P.base.traitCount, x => x[1])[0], bonus: R.weighted(r, P.base.pullSteps, x => x[1])[0] }; // D-0144: 1–3 traits; D-0160: the star (floor + bonus) rolled now
+    : { level, star, traits: R.weighted(r, P.base.traitCount, x => x[1])[0], bonus: rollPull(r, star) - star }; // D-0144: 1–3 traits; D-0160 → D-0274: the star (floor + bonus) rolled now on the ladder
   const t: Ticket = { kind, star, level, value: 0, facts, line: '' }; // D-0263: recruit tickets have a level too
   t.value = Math.round(ticketValue(t));
   t.line = T.ticketLine(t, place);
@@ -120,10 +137,11 @@ export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
     if (k.kind === 'check') {
       const skill = R.pick(r, place.skills.filter(k => CHECK_SKILLS[k] || SKILLS[k]?.checkable)); // D-0261: never a magic skill
       const laterHidden = kinds.slice(i + 1).some(x => x.hidden);
-      const pass = pickKey<CheckPass>(r, C.passOdds, laterHidden ? ['gold', 'buff', 'debuff', 'reveal'] : ['gold', 'buff', 'debuff']);
+      const pass = pickKey<CheckPass>(r, C.passOdds, laterHidden ? ['gold', 'buff', 'debuff', 'reveal', 'ticket'] : ['gold', 'buff', 'debuff', 'ticket']);
       const fail = pickKey<CheckFail>(r, C.failOdds, ['hurt', 'stress', 'harder']);
       const lines = T.checkLines(skill, fail);
       n.check = { skill, pass, fail, line: lines.line, passLine: lines.pass, failLine: lines.fail, ...(pass === 'buff' ? { token: R.pick(r, GOOD) } : pass === 'debuff' ? { token: R.pick(r, BAD) } : {}) };
+      if (pass === 'ticket') n.check.ticket = makeTicket(r, 'recruit', 1, L, place.name); // D-0276: a 1★ recruit ticket, its facts rolled now (D-0160)
       n.line = lines.line;
     }
     return n;
@@ -142,7 +160,11 @@ export function makeQuest(r: RngState, camp: Campaign, spec: QuestSpec): Quest {
     else if (tickets.length > 1) tickets.splice(tickets.findIndex(x => !x.boss), 1);
     else break;
   }
-  for (const x of tickets) { x.t.value = Math.round(ticketValue(x.t)); if (x.t.kind === 'material') x.t.facts.star = x.t.star; x.t.line = T.ticketLine(x.t, place.name); }
+  for (const x of tickets) {
+    x.t.value = Math.round(ticketValue(x.t));
+    if (x.t.kind === 'material' && x.t.facts.star !== x.t.star) { x.t.facts.star = x.t.star; x.t.facts.bonus = rollPull(r, x.t.star) - x.t.star; } // downgraded: the ladder from its new floor (D-0274)
+    x.t.line = T.ticketLine(x.t, place.name);
+  }
   const gold = Math.max(0, Math.round(V - total()));
   const per = Math.floor(gold / nodes.length);
   nodes.forEach((n, i) => { n.gold = i === nodes.length - 1 ? gold - per * (nodes.length - 1) : per; });

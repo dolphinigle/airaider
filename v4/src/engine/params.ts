@@ -205,7 +205,8 @@ export const P = {
     recruitShare: 0.45,       // a dropped ticket is a recruit ticket, else a material ticket (E-0013 C2)
     ticketStar: { Short: 0, Medium: 0.5, Marathon: 1 } as Record<string, number>, // ticket floor = quest star − 1 + this, 1★–5★ (E-0013 C2)
     ticketCap: 0.75,          // tickets ≤ 75% of V: downgrade, then drop the extra ticket (E-0013 C2)
-    recruitValue: 20, starStep: 1.3, materialValue: 0.15, // R(s) = 20 × 1.3^(2(s−1)); M(s, L) = 0.15 P(L) × 1.3^(2(s−1)) (D-0133)
+    recruitValue: 2.5, recruitStep: 1.686, // D-0276 working: R(s) = 2.5 × 1.686^(2(s−1)), steeper than materials' (1★ 2.5, 5★ ≈ 163; a 1★ ticket ≈ 15% of a week's income)
+    starStep: 1.3, materialValue: 0.15, // M(s, L) = 0.15 P(L) × 1.3^(2(s−1)) (D-0133)
     recruitLevelStep: 0.1,    // D-0263: a recruit ticket's value × (1 + 0.1 (L − 1)); the star stays the main driver (Lv 10 ≈ one star)
     freeTicketStar: 1,        // after the first quest: a free generic 1★ recruit ticket (D-0176)
     deedEvery: 2,             // a deed quest at least every 2 weeks while the deed is unmet (D-0134)
@@ -215,7 +216,7 @@ export const P = {
     checkTrained: 8,          // having the check's skill: +8 coins on top of its level (D-0262)
     checkHurt: 0.2,           // a fail: the picked merc loses 20% of max HP (D-0203 → D-0205)
     checkStress: 15,          // ... or +15 stress
-    passOdds: { gold: 1, buff: 1, debuff: 1, reveal: 1 } as Record<string, number>, // working: equal odds (reveal only with a later ???)
+    passOdds: { gold: 1, buff: 1, debuff: 1, reveal: 1, ticket: 2 } as Record<string, number>, // working: equal odds (reveal only with a later ???); D-0276: a 1★ recruit ticket 2
     failOdds: { hurt: 1, stress: 1, harder: 1 } as Record<string, number>,
     wipePay: 0.2,             // a wipe pays 20% of the gold found (quests.md)
     chaGold: 0.01,            // 1% increased quest gold per CHA point from 10, summed over the squad (mercs.md working)
@@ -239,12 +240,14 @@ export const P = {
     treat: 0.1,                         // Infirmary: treat one injury, 0.10 P(merc level)
     calm: 0.25, calmStress: 50,         // Tavern: −50 stress, 0.25 P(merc level)
     sinkScale: 1.6,                     // D-0264: level ups are free; the 39% of spending they took moves onto every other price (×1/(1 − 0.39))
-    pullSteps: [[0, 60], [0.5, 25], [1, 10], [1.5, 5]] as [number, number][], // a pull: the floor + ½★ steps (E-0013 C2 working)
+    // D-0274: the pull ladder: a pull starts at the ticket's star and at each star stops with this chance (%), else climbs ½★
+    pullStop: { 1: 50, 1.5: 60, 2: 70, 2.5: 52, 3: 70, 3.5: 75, 4: 80, 4.5: 85, 5: 100 } as Record<number, number>,
     merchantK: 2, stock: 4, stockPer: 2, // Merchant: 2 × value; 4 items, +2 per level
-    // D-0270 → D-0273 working: the Merchant's ticket stars by tier I..X+ (1★..4★ weights; never 5★, Tier I never 3★); each tier makes higher stars likelier
-    stockStarOdds: [[60, 40, 0, 0], [45, 40, 15, 0], [35, 40, 22, 3], [25, 40, 28, 7], [20, 35, 33, 12],
-      [15, 30, 37, 18], [10, 30, 38, 22], [5, 27, 40, 28], [0, 25, 42, 33], [0, 20, 42, 38]] as number[][],
-    stockLegendary5: 1,                 // D-0273: 5★ only from the Legendary tiers (past X), +1% a tier, taken from 2★
+    // D-0274: the Merchant's ticket stars by tier I..X (% for 1, 1½, 2, 2½, 3, 3½, 4★); never a 5★ ticket
+    stockStarOdds: [[90, 8, 2, 0, 0, 0, 0], [82, 12, 5, 1, 0, 0, 0], [74, 15, 7, 3, 1, 0, 0], [66, 17, 9, 5, 2, 1, 0],
+      [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5], [36, 23, 16, 11, 8, 4, 2],
+      [30, 23, 17, 13, 9, 5.5, 2.5], [25, 22, 18, 14, 11, 7, 3]] as number[][],
+    stockLegendary45: 0.5, stockFloor1: 15, // D-0274: each Legendary tier past X moves 0.5% from 1★ to 4½★; 1★ never below 15%
     stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
     honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
     stockMaterialLevelPerTier: 2, // D-0242 working: the Merchant sells material tickets up to Lv 2 per Prestige tier

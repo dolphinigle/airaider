@@ -156,8 +156,9 @@ const TOKEN_WORD: Partial<Record<TokenKind, string>> = {
   weak: '🥀 Weak', vulnerable: '🎯 Vulnerable', cursed: '🕯 Cursed', slow: '⏪ Slow',
 };
 /** the tag a check outcome prints (the engine prints every number) */
-export function passTag(pass: CheckPass, gold: number, token?: TokenKind): string {
+export function passTag(pass: CheckPass, gold: number, token?: TokenKind, ticket?: Pick<Ticket, 'star' | 'level'>): string {
   if (pass === 'gold') return `💰 +${gold}`;
+  if (pass === 'ticket') return `🎟 a ${starNum(ticket?.star ?? 1)} recruit ticket${(ticket?.level ?? 1) > 1 ? ` Lv ${ticket!.level}` : ''}`; // D-0276
   if (pass === 'buff') return `${TOKEN_WORD[token!] ?? token} on every goer next fight`;
   if (pass === 'debuff') return `${TOKEN_WORD[token!] ?? token} on every foe next fight`;
   return '❓ next ??? revealed';
@@ -206,6 +207,8 @@ export function materialName(traits: string[], star: number): string { return `$
 export function kitName(material: string): string { return `${material} kit`; }
 
 export function mineTicketLine(level: number): string { return `⛏ The Mine turns up a Lv ${level} material.`; }
+/** a star count as the decisions write it: 1★, 1½★ (D-0274: half-star tickets) */
+export const starNum = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
 export function shopTicketLine(kind: 'recruit' | 'material', star: number): string {
-  return kind === 'recruit' ? `🎟 A ${star}★ recruit ticket from the Merchant.` : `🎟 A ${star}★ material ticket from the Merchant.`;
+  return `🎟 A ${starNum(star)} ${kind} ticket from the Merchant.`;
 }

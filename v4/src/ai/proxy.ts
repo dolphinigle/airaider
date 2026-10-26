@@ -10,13 +10,13 @@ export const proxyTransport = (base = '/ai'): Transport => async (prompt, model,
   return { text: j.text, tokensIn: j.tokensIn ?? 0, tokensOut: j.tokensOut ?? 0, ...(j.model ? { model: j.model } : {}), ...(j.listUsd != null ? { listUsd: j.listUsd } : {}) };
 };
 
-/** which providers the proxy can serve (luna: it holds a key; sonnet: it found the claude CLI); all false when it is down */
+/** which providers the proxy can serve (luna: it holds a key; sonnet, haiku: it found the claude CLI); all false when it is down */
 export async function proxyAlive(base = '/ai'): Promise<Record<Provider, boolean>> {
   try {
     const r = await fetch(`${base}/ping`);
     const j = (await r.json()) as { ok?: boolean; providers?: Partial<Record<Provider, boolean>> };
-    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true };
-  } catch { return { luna: false, sonnet: false }; }
+    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true };
+  } catch { return { luna: false, sonnet: false, haiku: false }; }
 }
 
 export const proxyLog = (base = '/ai') => (rec: AiCallRecord): void => {

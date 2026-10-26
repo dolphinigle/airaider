@@ -118,10 +118,12 @@ function resolveCheck(s: GameState, camp: Campaign, c: Ctx, ev: GameEvent[]): vo
     if (ck.pass === 'gold') { gold = paid(run, n.gold); run.gold += gold; }
     else if (ck.pass === 'buff') run.boon = { side: 'merc', token: ck.token! };
     else if (ck.pass === 'debuff') run.boon = { side: 'foe', token: ck.token! };
+    else if (ck.pass === 'ticket') run.tickets.push(ck.ticket!); // D-0276: found like a node's ticket, so a retreat keeps it and a wipe loses it
     else { const j = q.nodes.findIndex((x, k) => k > i && x.hidden && !run.revealed[k]); if (j >= 0) run.revealed[j] = true; }
-    let tag = T.passTag(ck.pass, gold, ck.token);
+    let tag = T.passTag(ck.pass, gold, ck.token, ck.ticket);
     if (ck.pass === 'reveal') { const j = run.revealed.findIndex((r, k) => r && k > i); if (j >= 0) tag += `: a ${q.nodes[j]!.kind === 'check' ? 'CHECK' : 'FIGHT'}`; }
     say(run, ev, `   ✔ ${T.withMerc(ck.passLine, u.name)}   ${tag}`);
+    if (ck.pass === 'ticket') say(run, ev, `   ${ck.ticket!.line}`);
   } else {
     say(run, ev, `   ✘ ${T.withMerc(ck.failLine, u.name)}   ${T.failTag(ck.fail, u.name, C.checkHurt, C.checkStress)}`);
     if (ck.fail === 'hurt') {

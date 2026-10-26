@@ -36,6 +36,11 @@ export function questRequest(camp: Campaign, q: Quest): void {
 }
 
 const fightKinds = new Set(['fight', 'room', 'boss']);
+/** the run's tickets in the request's order: the quest's, then those its checks pay on a pass (D-0276) */
+const runTickets = (q: Quest): { t: Ticket; node: number }[] => [
+  ...q.tickets.map((t, k) => ({ t, node: q.nodes.findIndex(n => n.ticket === k) })),
+  ...q.nodes.flatMap((n, node) => (n.check?.ticket ? [{ t: n.check.ticket, node }] : [])),
+];
 /** a ticket's core facts in words (D-0160): the ticket line may not contradict them */
 function ticketFacts(t: Ticket): string {
   if (t.kind !== 'recruit') return 'a forging material';
@@ -60,7 +65,7 @@ export function runRequest(camp: Campaign, run: QuestRun): void {
     id: `run:${q.id}`, kind: 'run', quest: q.id, title: q.text.title, hook: q.text.hook, family: q.family, place: q.place, goal: q.goal, atoms: [...q.atoms],
     nodes: q.nodes.map((n, i) => (fightKinds.has(n.kind) ? { kind: n.kind, fight: `${run.packs[i]?.units.length ?? 0} ${PLURAL[q.family] ?? q.family}` }
       : { kind: n.kind, skill: n.check?.skill ?? '', ...(n.check ? { pass: n.check.pass, fail: n.check.fail } : {}) })),
-    tickets: q.tickets.map((t, k) => ({ node: q.nodes.findIndex(n => n.ticket === k), kind: t.kind, facts: ticketFacts(t) })),
+    tickets: runTickets(q).map(({ t, node }) => ({ node, kind: t.kind, facts: ticketFacts(t) })),
     foes: foeMenus(run),
   });
 }
@@ -261,7 +266,7 @@ function applyRun(s: GameState, camp: Campaign, req: Extract<AiRequest, { kind: 
     text.start = withEmoji(start, '🚩');
     if (run.at === 0 && run.lines.length && s.screen !== 'fight') { run.lines[0] = text.start; ev.push({ t: 'info', text: text.start }); }
   }
-  q.tickets.forEach((t, k) => {
+  runTickets(q).forEach(({ t }, k) => {
     const l = line(out[`t${k + 1}`], 170);
     if (l && !run.tickets.some(x => x.line === t.line)) t.line = `🎟 ${noEmoji(l)}`;
   });

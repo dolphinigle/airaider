@@ -1,6 +1,6 @@
 // The local AI proxy (step 4, ARCHITECTURE.md "AI text"): holds the OpenAI key so the browser never sees it, and runs the claude CLI for
-// Sonnet (D-0211; at most 2 processes at once, src/ai/claude.ts).
-//   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet: claude CLI found } }
+// Sonnet (D-0211) and Haiku (D-0275) (queued per provider and machine-wide, src/ai/claude.ts).
+//   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet, haiku: claude CLI found } }
 //   POST /ai/chat  { prompt, model, provider? } → { text, tokensIn, tokensOut, model?, listUsd? } (one OpenAI call, or one claude call)
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
@@ -14,7 +14,7 @@ import { P } from '../src/engine/params';
 import { callOpenai } from '../src/ai/openai';
 import { callClaude, claudeBin } from '../src/ai/claude';
 import { loadKey, logToFile } from '../src/ai/node';
-import { PROVIDERS, isProvider } from '../src/ai/providers';
+import { PROVIDERS, isClaudeProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3211);
@@ -30,12 +30,12 @@ const send = (res: ServerResponse, code: number, j: unknown): void => { res.writ
 
 createServer(async (req, res) => {
   try {
-    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude } });
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude } });
     if (req.method === 'POST' && req.url === '/ai/chat') {
       const { prompt, model, provider } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string; provider?: string };
-      if (provider === 'sonnet') {
+      if (isClaudeProvider(provider)) {
         if (!claude) return send(res, 503, { error: 'no claude CLI' });
-        return send(res, 200, await callClaude(prompt, model ?? PROVIDERS.sonnet.model));
+        return send(res, 200, await callClaude(prompt, provider, model ?? PROVIDERS[provider].model));
       }
       if (provider != null && !isProvider(provider)) return send(res, 400, { error: `unknown provider ${provider}` });
       if (!key) return send(res, 503, { error: 'no OPENAI_API_KEY' });
@@ -51,4 +51,4 @@ createServer(async (req, res) => {
     }
     send(res, 404, { error: 'not found' });
   } catch (e) { send(res, 500, { error: e instanceof Error ? e.message : String(e) }); }
-}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet: ${claude ? 'claude CLI found' : 'no claude CLI'}${key || claude ? '' : ': the game uses fallback text'})`));
+}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'}${key || claude ? '' : ': the game uses fallback text'})`));

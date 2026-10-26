@@ -126,6 +126,19 @@ describe('the board (quests.md, D-0122)', () => {
       if (n.check?.pass === 'reveal') expect(q.nodes.slice(i + 1).some(x => x.hidden)).toBe(true);
     });
   });
+  it('D-0276: a check can pay a 1★ recruit ticket at the quest\'s level, its facts rolled with the quest (D-0160)', () => {
+    let n = 0, all = 0;
+    for (const q of quests(4, [1, 4, 8], 40)) for (const x of q.nodes) if (x.check) {
+      all++;
+      if (x.check.pass !== 'ticket') { expect(x.check.ticket).toBeUndefined(); continue; }
+      n++;
+      const t = x.check.ticket!;
+      expect([t.kind, t.star, t.level]).toEqual(['recruit', 1, q.level]);
+      expect(t.facts.race).toBeTruthy();
+      expect(t.value).toBe(Math.round(ticketValue(t)));
+    }
+    expect(n / all).toBeGreaterThan(0.25); // weight 2 against 1 for each other outcome
+  });
   it('a deed quest shows up while the next deed is unmet, at least every 2 weeks (D-0134)', () => {
     const s = fresh(5), k = camp(s);
     k.tier = 3; k.week = 3; k.deedWeek = 0; // next: IV, win a 3★ quest (D-0260)
@@ -241,6 +254,19 @@ describe('the quest runner (quests.md The quest line)', () => {
     expect(Object.keys(k2.last!.xp)).toHaveLength(0);
     expect(k2.roster.every(u => u.career!.xp === 0)).toBe(true);
     expect(k2.tickets.some(t => t.generic)).toBe(true); // the free ticket after the first quest (D-0176)
+  });
+  it('D-0276: a passed ticket check adds its ticket to the tickets found, with its line', () => {
+    for (let seed = 1; seed < 200; seed++) {
+      const s = departed(seed), k = camp(s), q = k.run!.quest, i = q.nodes.findIndex(x => x.check?.pass === 'ticket');
+      if (i < 0) continue;
+      k.run!.at = i;
+      enterNode(s, k, []);
+      if (!k.run || !k.run.lines.some(l => l.includes('🎟 a 1★ recruit ticket'))) continue;
+      expect(k.run.tickets).toContain(q.nodes[i]!.check!.ticket);
+      expect(k.run.lines).toContain(`   ${q.nodes[i]!.check!.ticket!.line}`);
+      return;
+    }
+    throw new Error('no passed ticket check in 200 seeds');
   });
   it('a wipe pays 20% of the gold found', () => {
     const s = departed(13), k = camp(s);

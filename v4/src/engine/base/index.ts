@@ -18,7 +18,7 @@ import { kitRequest } from '../text/ai';
 import { skillWithAttr } from '../coins';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, honePrice, lvl, medianLevel, mineRate, mineStar,
-  prestigeInfo, prestigePrice, shopPrice, slots, stockOdds, stockSize, titleOf, treatPrice, upgradeBlock, upgradePrice,
+  prestigeInfo, prestigePrice, shopPrice, slots, stockOdds, stockSize, STOCK_STARS, titleOf, treatPrice, upgradeBlock, upgradePrice,
 } from './economy';
 import { hone, honeChance, kitModsText, makeKit, wear, wearNew } from './gear';
 import { accept, acceptBlock, dismiss, expirePending, livingCount, pull, shortHanded } from './recruit';
@@ -58,7 +58,7 @@ export function ensureBase(camp: Campaign): void {
   }
 }
 
-/** the Merchant's weekly stock: always one plain 1★ recruit ticket; the rest on the tier's star odds, up to 4★, rarer each tier (D-0270 → D-0273); rarely a hone */
+/** the Merchant's weekly stock: always one plain 1★ recruit ticket; the rest on the tier's half-star odds, up to 4★ (4½★ past X), never 5★ (D-0270 → D-0274); rarely a hone */
 export function restock(r: RngState, camp: Campaign): void {
   const L = medianLevel(camp), odds = stockOdds(camp.tier);
   const ML = Math.min(L, B.stockMaterialLevelPerTier * camp.tier); // D-0242: Prestige caps the level of material tickets sold
@@ -70,7 +70,7 @@ export function restock(r: RngState, camp: Campaign): void {
   const stock: ShopItem[] = [item('recruit', 1)]; // a wipe never locks the player out (base.md)
   for (let i = 1; i < stockSize(camp); i++) {
     const kind = R.chance(r, 0.5) ? 'recruit' : 'material';
-    stock.push(item(kind, 1 + R.weighted(r, odds.map((_, k) => k), k => odds[k]!)));
+    stock.push(item(kind, STOCK_STARS[R.weighted(r, odds.map((_, k) => k), k => odds[k]!)]!)); // half stars (D-0274)
   }
   if (stock.length > 1 && R.chance(r, B.stockHone)) stock[R.int(r, 1, stock.length - 1)] = { kind: 'hone', price: shopPrice(B.honeValue * Pv(L)) }; // D-0156
   camp.stock = stock;

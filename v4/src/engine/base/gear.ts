@@ -25,8 +25,8 @@ export function rollMaterial(r: RngState, camp: Campaign, t: Ticket, dealt?: str
 }
 /** a material ticket's trait count, 1: 45% · 2: 40% · 3: 15%, independent of star (D-0144) */
 export const rollTraitCount = (r: RngState): number => R.weighted(r, B.traitCount, x => x[1])[0];
-/** a pull lands on the floor or a few half stars above (E-0013 C2: 60 / 25 / 10 / 5) */
-export const rollPullStep = (r: RngState): number => R.weighted(r, B.pullSteps, x => x[1])[0];
+/** a pull: the ticket's star or above, up to 5★, on the fixed ladder (D-0274) */
+export { rollPull, pullOdds } from '../campaign/board';
 
 /** D-0141: mod count by material star (half stars have their own rows) */
 export function rollModCount(r: RngState, star: number): number {

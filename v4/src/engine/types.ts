@@ -442,10 +442,10 @@ export interface Ticket {
 }
 
 export type NodeKind = 'fight' | 'check' | 'room' | 'boss' | 'rest'; // rest: the Marathon's healing point (D-0249)
-export type CheckPass = 'gold' | 'buff' | 'debuff' | 'reveal';
+export type CheckPass = 'gold' | 'buff' | 'debuff' | 'reveal' | 'ticket'; // ticket: a 1★ recruit ticket (D-0276)
 export type CheckFail = 'hurt' | 'stress' | 'harder';
 /** a check node: one named skill fitting the place; one outcome each way, rolled when the quest is made (D-0126, D-0203 → D-0205) */
-export interface QuestCheck { skill: string; pass: CheckPass; fail: CheckFail; token?: TokenKind; line: string; passLine: string; failLine: string }
+export interface QuestCheck { skill: string; pass: CheckPass; fail: CheckFail; token?: TokenKind; ticket?: Ticket; line: string; passLine: string; failLine: string } // ticket: rolled with the quest (D-0160, D-0276)
 export interface QuestNode {
   kind: NodeKind;                    // what it is (a ??? node's roll, D-0059)
   hidden: boolean;                   // shown as ??? until arrival (or a reveal)

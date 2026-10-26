@@ -1,8 +1,10 @@
-// The Sonnet transport (D-0211, Node only): one headless `claude -p` process per call, on the designer's Claude subscription.
+// The claude transport for Sonnet (D-0211) and Haiku (D-0275), Node only: one headless `claude -p` process per call, on the designer's
+// Claude subscription.
 //   claude -p --model sonnet --effort medium --system-prompt <system> --json-schema <schema> --output-format json --tools ""
 //          --no-session-persistence   (+ isolation flags, below)   with the user message on stdin
 // The answer is the result JSON's `structured_output` (else JSON.parse(result)). is_error, a non-zero exit or 60 s = a failed call, which
-// falls back like any other. At most SONNET_PARALLEL processes run at once; the rest wait their turn (the 60 s starts at spawn).
+// falls back like any other. Haiku: `--model haiku` and no --effort (D-0275). Each provider has its own queue (PROVIDERS[p].parallel:
+// Sonnet 2, Haiku 3) inside one machine-wide cap (CLAUDE_PARALLEL 4); the rest wait their turn (the 60 s starts at spawn).
 //
 // Isolation: the CLI loads the repo's CLAUDE.md, the auto-memory and the user's settings and MCP servers from its working directory
 // (measured: ~8k tokens of this repo's notes reached the prompt). So it runs in the OS temp dir with no setting sources, no MCP servers
@@ -16,7 +18,7 @@ import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { delimiter, resolve } from 'node:path';
-import { PROVIDERS, SONNET_PARALLEL } from './providers';
+import { CLAUDE_PARALLEL, PROVIDERS, type ClaudeProvider } from './providers';
 import type { AiPrompt, AiReply, Transport } from './types';
 
 /** the claude CLI: $CLAUDE_BIN, ~/.local/bin/claude, else the first `claude` on PATH; null when there is none */
@@ -28,9 +30,10 @@ export function claudeBin(): string | null {
   return null;
 }
 
-export function claudeArgs(p: AiPrompt, model = PROVIDERS.sonnet.model, effort = PROVIDERS.sonnet.effort): string[] {
+export function claudeArgs(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model): string[] {
+  const effort = PROVIDERS[provider].effort;
   return [
-    '-p', '--model', model, '--effort', effort, '--system-prompt', p.system, '--json-schema', JSON.stringify(p.schema),
+    '-p', '--model', model, ...(effort ? ['--effort', effort] : []), '--system-prompt', p.system, '--json-schema', JSON.stringify(p.schema),
     '--output-format', 'json', '--tools', '', '--no-session-persistence',
     '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands',
   ];
@@ -68,13 +71,16 @@ export function limiter(n: number): <T>(task: () => Promise<T>) => Promise<T> {
     try { return await task(); } finally { running--; waiting.shift()?.(); }
   };
 }
-const queue = limiter(SONNET_PARALLEL);
+const machine = limiter(CLAUDE_PARALLEL);
+const queues: Record<ClaudeProvider, <T>(task: () => Promise<T>) => Promise<T>> = {
+  sonnet: limiter(PROVIDERS.sonnet.parallel ?? 1), haiku: limiter(PROVIDERS.haiku.parallel ?? 1),
+};
 
-function runClaude(bin: string, p: AiPrompt, model: string, timeoutMs: number): Promise<AiReply> {
+function runClaude(bin: string, p: AiPrompt, provider: ClaudeProvider, model: string, timeoutMs: number): Promise<AiReply> {
   return new Promise((ok, no) => {
     const env = { ...process.env };
     delete env.ANTHROPIC_API_KEY;
-    const child = spawn(bin, claudeArgs(p, model), { cwd: tmpdir(), env, stdio: ['pipe', 'pipe', 'pipe'] });
+    const child = spawn(bin, claudeArgs(p, provider, model), { cwd: tmpdir(), env, stdio: ['pipe', 'pipe', 'pipe'] });
     let out = '', err = '', done = false;
     const finish = (f: () => void): void => { if (!done) { done = true; clearTimeout(timer); f(); } };
     const timer = setTimeout(() => finish(() => { child.kill('SIGTERM'); no(new Error(`claude: timed out after ${timeoutMs / 1000} s`)); }), timeoutMs);
@@ -94,11 +100,11 @@ function runClaude(bin: string, p: AiPrompt, model: string, timeoutMs: number): 
   });
 }
 
-/** one Sonnet call through the claude CLI (queued: at most SONNET_PARALLEL at once) */
-export async function callClaude(p: AiPrompt, model = PROVIDERS.sonnet.model, timeoutMs = 60000): Promise<AiReply> {
+/** one Sonnet or Haiku call through the claude CLI (queued: the provider's own limit, then the machine's) */
+export async function callClaude(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model, timeoutMs = 60000): Promise<AiReply> {
   const bin = claudeBin();
   if (!bin) throw new Error('claude: CLI not found (install Claude Code and log in)');
-  return queue(() => runClaude(bin, p, model, timeoutMs));
+  return queues[provider](() => machine(() => runClaude(bin, p, provider, model, timeoutMs)));
 }
 
-export const claudeTransport: Transport = (p, model) => callClaude(p, model);
+export const claudeTransport = (provider: ClaudeProvider): Transport => (p, model) => callClaude(p, provider, model);
