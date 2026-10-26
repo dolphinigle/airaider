@@ -150,8 +150,9 @@ mod({ name: 'Knockback', family: 'debuff', limit: 1, rare: true, text: () => 'kn
 mod({ name: 'Stunning', family: 'debuff', limit: 1, text: b => `stuns the target (it skips its next turn); ${b.cost?.cd ? lessW(b, 0.5) : `${lessW(b, 0.4)}; ${cdW(b, 1)}`}`, fits: a => isDamaging(a) && single(a),
   apply: a => { add(a, { k: 'token', token: 'stun', copies: 1 }); if (a.cost?.cd) more(a, -0.5); else { more(a, -0.4); cd(a, 1); } } });
 // ---------- ally buff (1, heal or buff, single ally): a heal pays for the buff
-for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0], ['Empowering', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.3], ['Blessing', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.3]] as [string, Effect, string, number][]) {
-  mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) && pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || isBuff(a)),
+for (const [name, fx, gain, pay] of [['Hastening', { k: 'token', token: 'haste', copies: 2 }, '2 Haste', 0], ['Empowering', { k: 'token', token: 'strength', copies: 1 }, '1 Strength', 0.5], ['Blessing', { k: 'token', token: 'blessed', copies: 1 }, '1 Blessed', 0.5]] as [string, Effect, string, number][]) {
+  // a 60-point token pays 60 − 10 as less healing (D-0232), so it rides only on a heal; free Haste fits any ally buff (2026-10-26)
+  mod({ name, family: 'allyBuff', limit: 1, text: b => `the ally also gains ${gain}${healsTarget(b) && pay ? `; ${lessW(b, pay)}` : ''}`, fits: a => onAlly(a) && single(a) && (healsTarget(a) || (!pay && isBuff(a))),
     apply: a => { add(a, fx); if (healsTarget(a) && pay) more(a, -pay); } });
 }
 // ---------- self buff (1)

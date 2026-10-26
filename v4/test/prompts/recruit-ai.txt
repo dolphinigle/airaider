@@ -4,16 +4,16 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A recruit's hire card. Who: catfolk woman, ex-noble. Traits: Kind, Lustful, Reckless, Frail.
-Found: A catfolk noble with a single weapon skill offers to join in the crypt.
-Battle skills dealt: Single Weapon (weapon), Dark (magic), Frost (magic), Beast Blood (beast bloodline), Executioner (finishing blows), Performance (song and show), Holy (magic), Retaliation (striking back).
-Check skills dealt: Cooking, Lore, Smithing, Survival, Thievery, Persuasion, Engineering, Streetwise.
+A recruit's hire card. Who: catfolk man, ex-wizard. Traits: Cynical, Tough, Scarred.
+Found: A catfolk wizard with a dual wield skill offers to join in the crypt.
+Battle skills dealt: Dual Wield (weapon), Fire (magic), Lightning (magic), Alchemy (potions and poisons), Dark (magic), Survivor (toughing it out), Defender (guarding others), Warfare (battle tactics).
+Check skills dealt: Smithing, Persuasion, Engineering, Cooking, Athletics, Lore, Thievery, Perception.
 
-skills: pick what fits who they are. battle: the 2 battle skills they start with, at least one weapon or magic, and Single Weapon is one. lv3: 3 other battle skills they may learn later. Across battle and lv3, at most one weapon and one bloodline. checks: the 2 check skills they start with. lv5: 3 other check skills for later.
+skills: pick what fits who they are. battle: the 2 battle skills they start with, at least one weapon or magic, and Dual Wield is one. lv3: 3 other battle skills they may learn later. Across battle and lv3, at most one weapon. checks: the 2 check skills they start with. lv5: 3 other check skills for later.
 skins: for each of the 10 skills you picked, the name this merc's sheet shows beside it, 1 or 2 plain words: their weapon, their school of magic, or their word for the knack.
-name: a given name that fits them, 3 syllables, starting with Ze.
-description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed with the word "silk" in it that shows a trait, a habit today with the word "cards" in it that shows another; the traits stay unnamed.
-image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the letter they carry, wear and tear.
+name: a given name that fits them, 1 syllable, starting with Y.
+description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed with the word "flood" in it that shows a trait, a habit today with the word "pigeons" in it that shows another; the traits stay unnamed.
+image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the mask they carry, wear and tear.
 
 === response_format json_schema (strict)
 {
@@ -42,14 +42,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Single Weapon",
+              "Dual Wield",
+              "Fire",
+              "Lightning",
+              "Alchemy",
               "Dark",
-              "Frost",
-              "Beast Blood",
-              "Executioner",
-              "Performance",
-              "Holy",
-              "Retaliation"
+              "Survivor",
+              "Defender",
+              "Warfare"
             ]
           },
           "minItems": 2,
@@ -60,14 +60,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Single Weapon",
+              "Dual Wield",
+              "Fire",
+              "Lightning",
+              "Alchemy",
               "Dark",
-              "Frost",
-              "Beast Blood",
-              "Executioner",
-              "Performance",
-              "Holy",
-              "Retaliation"
+              "Survivor",
+              "Defender",
+              "Warfare"
             ]
           },
           "minItems": 3,
@@ -78,14 +78,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Cooking",
-              "Lore",
               "Smithing",
-              "Survival",
-              "Thievery",
               "Persuasion",
               "Engineering",
-              "Streetwise"
+              "Cooking",
+              "Athletics",
+              "Lore",
+              "Thievery",
+              "Perception"
             ]
           },
           "minItems": 2,
@@ -96,14 +96,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Cooking",
-              "Lore",
               "Smithing",
-              "Survival",
-              "Thievery",
               "Persuasion",
               "Engineering",
-              "Streetwise"
+              "Cooking",
+              "Athletics",
+              "Lore",
+              "Thievery",
+              "Perception"
             ]
           },
           "minItems": 3,
@@ -124,22 +124,22 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "skill": {
             "type": "string",
             "enum": [
-              "Single Weapon",
+              "Dual Wield",
+              "Fire",
+              "Lightning",
+              "Alchemy",
               "Dark",
-              "Frost",
-              "Beast Blood",
-              "Executioner",
-              "Performance",
-              "Holy",
-              "Retaliation",
-              "Cooking",
-              "Lore",
+              "Survivor",
+              "Defender",
+              "Warfare",
               "Smithing",
-              "Survival",
-              "Thievery",
               "Persuasion",
               "Engineering",
-              "Streetwise"
+              "Cooking",
+              "Athletics",
+              "Lore",
+              "Thievery",
+              "Perception"
             ]
           },
           "skin": {
