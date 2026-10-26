@@ -4,16 +4,16 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A recruit's hire card. Who: western human man (European-style names), ex-wizard. Traits: Brave, Quiet, Sharp-eyed.
-Found: A human wizard with a single weapon skill offers to join in the crypt.
-Battle skills dealt: Single Weapon (weapon), Frost (magic), Fire (magic), Dark (magic), Defender (guarding others), Leadership (rallying the squad), Animal Companion (a beast companion), Precision (aimed strikes).
-Check skills dealt: Perception, Intimidation, Lore, Engineering, Cooking, Smithing, Survival, Athletics.
+A recruit's hire card. Who: orc man, ex-merchant. Traits: Gregarious.
+Found: An orc merchant with a throwing skill offers to join in the crypt.
+Battle skills dealt: Throwing (weapon), Dark (magic), Holy (magic), Survivor (toughing it out), Berserk (rage), Performance (song and show), Leadership (rallying the squad), Stealth (sneaking).
+Check skills dealt: Thievery, Persuasion, Streetwise, Engineering, Athletics, Smithing, Perception, Cooking.
 
-skills: pick what fits who they are. battle: the 2 battle skills they start with, at least one weapon or magic, and Single Weapon is one. lv3: 3 other battle skills they may learn later. Across battle and lv3, at most one weapon. checks: the 2 check skills they start with. lv5: 3 other check skills for later.
+skills: pick what fits who they are. battle: the 2 battle skills they start with, at least one weapon or magic, and Throwing is one. lv3: 3 other battle skills they may learn later. Across battle and lv3, at most one weapon. checks: the 2 check skills they start with. lv5: 3 other check skills for later.
 skins: for each of the 10 skills you picked, the name this merc's sheet shows beside it, 1 or 2 plain words: their weapon, their school of magic, or their word for the knack.
-name: a given name that fits them, 2 syllables, starting with Re.
-description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed with the word "famine" in it that shows a trait, a habit today with the word "beetles" in it that shows another; the traits stay unnamed.
-image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the lucky stone they carry, wear and tear.
+name: a given name that fits them, 3 syllables, starting with Me.
+description: the hire card's text, clipped, concrete, a little wry: three fragments of 2 to 6 words, each ending in a period: their old job as a bare noun phrase, one deed with the word "drought" in it that shows a trait, a habit today with the word "beard" in it that shows another; the traits stay unnamed.
+image: a portrait prompt for an image model, one plain sentence under 40 words: race, gender, build, the clothes of their old trade, the weapon or focus of their skills, hair, the locket they carry, wear and tear.
 
 === response_format json_schema (strict)
 {
@@ -42,14 +42,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Single Weapon",
-              "Frost",
-              "Fire",
+              "Throwing",
               "Dark",
-              "Defender",
+              "Holy",
+              "Survivor",
+              "Berserk",
+              "Performance",
               "Leadership",
-              "Animal Companion",
-              "Precision"
+              "Stealth"
             ]
           },
           "minItems": 2,
@@ -60,14 +60,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Single Weapon",
-              "Frost",
-              "Fire",
+              "Throwing",
               "Dark",
-              "Defender",
+              "Holy",
+              "Survivor",
+              "Berserk",
+              "Performance",
               "Leadership",
-              "Animal Companion",
-              "Precision"
+              "Stealth"
             ]
           },
           "minItems": 3,
@@ -78,14 +78,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Perception",
-              "Intimidation",
-              "Lore",
+              "Thievery",
+              "Persuasion",
+              "Streetwise",
               "Engineering",
-              "Cooking",
+              "Athletics",
               "Smithing",
-              "Survival",
-              "Athletics"
+              "Perception",
+              "Cooking"
             ]
           },
           "minItems": 2,
@@ -96,14 +96,14 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "items": {
             "type": "string",
             "enum": [
-              "Perception",
-              "Intimidation",
-              "Lore",
+              "Thievery",
+              "Persuasion",
+              "Streetwise",
               "Engineering",
-              "Cooking",
+              "Athletics",
               "Smithing",
-              "Survival",
-              "Athletics"
+              "Perception",
+              "Cooking"
             ]
           },
           "minItems": 3,
@@ -124,22 +124,22 @@ image: a portrait prompt for an image model, one plain sentence under 40 words: 
           "skill": {
             "type": "string",
             "enum": [
-              "Single Weapon",
-              "Frost",
-              "Fire",
+              "Throwing",
               "Dark",
-              "Defender",
+              "Holy",
+              "Survivor",
+              "Berserk",
+              "Performance",
               "Leadership",
-              "Animal Companion",
-              "Precision",
-              "Perception",
-              "Intimidation",
-              "Lore",
+              "Stealth",
+              "Thievery",
+              "Persuasion",
+              "Streetwise",
               "Engineering",
-              "Cooking",
+              "Athletics",
               "Smithing",
-              "Survival",
-              "Athletics"
+              "Perception",
+              "Cooking"
             ]
           },
           "skin": {

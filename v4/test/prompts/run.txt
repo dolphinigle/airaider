@@ -1,4 +1,4 @@
-# quest_run prompt · request run:1 · seed 7 (this header is not sent)
+# quest_run prompt · request run:4 · seed 7 (this header is not sent)
 
 === system
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
@@ -8,24 +8,24 @@ Voice: arcade callouts: short present-tense lines, a little wry. Lines from anot
 "The chapel bells ring every night. Make them stop!" "Skeletons rise from the water!" "Brann swims across and ties off a rope."
 
 The lines of one quest run, in the order the game shows them.
-Quest: The Rotten Chapel. Something in the chapel spreads rot. Cultists guard it. Destroy it!
-Foes: cultists. Place: chapel. Weave candles and puppets into the start or a fight line, as an image or a twist.
+Quest: The Frozen Manor. Bandits in the manor are planning a raid on the village. Stop them!
+Foes: bandits. Place: manor. Weave flood and quarry into the start or a fight line, as an image or a twist.
 
 The foes first. sN: the element its skill deals (or the wound it leaves), to match the skill's name. name: what the squad calls it on the fight screen, 1 to 3 words naming what it is, fitting its skills.
-f1: undead, hits hard up front. s1 (Swarm Bite): Bleed, Burn, Poison (wound). s2 (Rattling Sweep): Physical, Fire, Frost, Lightning, Chaos.
-f2: cultist, weak, comes in numbers. s1 (Nibble): Physical, Fire, Frost, Lightning, Chaos. s2 (Swarm Bite): Bleed, Burn, Poison (wound). s3 (Skitter Strike): Physical, Fire, Frost, Lightning, Chaos.
-f3: bandit, darts in and out. s1 (Slowing Throw): Physical, Fire, Frost, Lightning, Chaos. s2 (Weakening Throw): Physical, Fire, Frost, Lightning, Chaos.
+f1: bandit, darts in and out. s1 (Throw): Physical, Fire, Frost, Lightning, Chaos. s2 (Twin Throw): Physical, Fire, Frost, Lightning, Chaos.
+f2: beast, weak, comes in numbers. s1 (Nibble): Physical, Fire, Frost, Lightning, Chaos. s2 (Skitter Strike): Physical, Fire, Frost, Lightning, Chaos.
+f3: bandit, mends its allies. s1 (Smite): Physical, Fire, Frost, Lightning, Chaos.
 
 start: the first sight on the way in.
 A challenge says plainly what is in the way and what someone has to do, so a player gets it in one read. A challenge from another quest, for the shape only:
 line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank and ties off a rope." fail "{m} steps on a rotten plank and drops through."
-n1: a fight with f1, f2. line: the moment they show up.
-n2: a Perception challenge. line: what is in the way, then "Someone has to" and the job, a Perception job. pass: {m} does the job, and t1 then brings in the recruit. fail: how {m}'s try goes wrong (the game then shows the cost: {m} gets hurt).
-n3: a fight with f2, f3. line: the moment they show up.
+n1: a fight with f1, f2, f3. line: the moment they show up.
+n2: a Stealth challenge. line: what is in the way, then "Someone has to" and the job, a Stealth job. pass: {m} does the job (the game then shows the reward: the foes start the next fight weakened). fail: how {m}'s try goes wrong (the game then shows the cost: {m} is shaken).
+n3: a fight with f1, f2. line: the moment they show up.
 win: the last line when the job is done: one image of how it ends.
 retreat: the last line if the squad runs for it, at any step.
 wipe: the last line if the whole squad falls, at any step: a grim image of the place after.
-t1: the recruit n2's pass turns up (wolfkin woman, mercenary, a polearm), the line right after that pass: what they are doing, and that they join.
+t1: a recruit found once n3 is done (orc man, entertainer, thrown weapons): where the squad finds them and what they are doing.
 A recruit is called by what they are, as "an orc soldier"; the game gives them their name when they join.
 
 Every field except names is one short sentence (a challenge line is two). start and each line of n1, n2… open with one emoji. Fight lines may call foes by their names.
@@ -61,9 +61,11 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
         "s1": {
           "type": "string",
           "enum": [
-            "Bleed",
-            "Burn",
-            "Poison"
+            "Physical",
+            "Fire",
+            "Frost",
+            "Lightning",
+            "Chaos"
           ]
         },
         "s2": {
@@ -87,7 +89,6 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
       "required": [
         "s1",
         "s2",
-        "s3",
         "name"
       ],
       "properties": {
@@ -102,14 +103,6 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
           ]
         },
         "s2": {
-          "type": "string",
-          "enum": [
-            "Bleed",
-            "Burn",
-            "Poison"
-          ]
-        },
-        "s3": {
           "type": "string",
           "enum": [
             "Physical",
@@ -129,21 +122,10 @@ pass and fail name the merc as {m}, written just so; the game puts in the name.
       "additionalProperties": false,
       "required": [
         "s1",
-        "s2",
         "name"
       ],
       "properties": {
         "s1": {
-          "type": "string",
-          "enum": [
-            "Physical",
-            "Fire",
-            "Frost",
-            "Lightning",
-            "Chaos"
-          ]
-        },
-        "s2": {
           "type": "string",
           "enum": [
             "Physical",

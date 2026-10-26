@@ -6,18 +6,18 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 === user
 Tendai, a mercenary: southern human woman. Their hire card: Ex-bandit. One of the first to sign on.
 Their Single Weapon moves to pick from:
-- Lunge and Riposte: hit on a front foe, you step forward, you gain Riposte. Mods: take 1 of Vampiric, Knockback, Shieldbreaker, Fire
-- Deep Lunge: melee hit on any foe.
+- Close Thrust: heavy melee hit on a front foe. Mods: take 1 of Steady, Vampiric, Executing, Knockback
+- Shielding Strike: light melee hit on a front foe, shields you.
 - Advancing Lunge: hit on a front foe, you step forward.
-- Slash: hit on a front foe. Mods: take 1 of Weakening, Harrowing, Vampiric, Stunning
-- Strike the Exposed: melee hit on a front foe, more against a foe with Vulnerable. Mods: take 1 of Lumbering, Stunning, Chaos, Vampiric
-- Precise Thrust: melee hit on a front foe, more likely to crit. Mods: take 1 of Chaos, Blood magic, Reckless, Shielding
-- Strike and Fall Back: melee hit on a front foe, you step back.
+- Slash: hit on a front foe.
+- Sweeping Slash: melee hit on two front foes. Mods: take 1 of Shielding, Lightning, Blood magic, Lumbering
 - Exposing Slash: light melee hit on a front foe, inflicts Vulnerable.
-- Shielding Strike: light melee hit on a front foe, shields you. Mods: take 1 of Lumbering, Reckless, Blood magic, Steady
-- Strike and Dodge: light melee hit on a front foe, you gain Dodge. Mods: take 1 of Lumbering, Marking, Chaos, Steady
-- Strike and Riposte: melee hit on a front foe, you gain Riposte.
+- Deep Lunge: melee hit on any foe.
+- Strike and Dodge: light melee hit on a front foe, you gain Dodge. Mods: take 1 of Stunning, Festering, Soothing, Reckless
+- Strike and Fall Back: melee hit on a front foe, you step back.
 - Strike and Sharpen: light melee hit on a front foe, you gain Keen.
+- Shield and Riposte: from the front, shields you, you gain Riposte.
+- Strike the Exposed: melee hit on a front foe, more against a foe with Vulnerable. Mods: take 1 of Vampiric, Stunning, Swift, Executing
 
 picks: 6 different moves, in the order Tendai learns them.
 mods: the number its line says to take, from its own line; none if its line has no Mods.
@@ -45,18 +45,18 @@ name: 1 to 3 words in Tendai's voice, from their weapon, school or old trade, hi
           "move": {
             "type": "string",
             "enum": [
-              "Lunge and Riposte",
-              "Deep Lunge",
+              "Close Thrust",
+              "Shielding Strike",
               "Advancing Lunge",
               "Slash",
-              "Strike the Exposed",
-              "Precise Thrust",
-              "Strike and Fall Back",
+              "Sweeping Slash",
               "Exposing Slash",
-              "Shielding Strike",
+              "Deep Lunge",
               "Strike and Dodge",
-              "Strike and Riposte",
-              "Strike and Sharpen"
+              "Strike and Fall Back",
+              "Strike and Sharpen",
+              "Shield and Riposte",
+              "Strike the Exposed"
             ]
           },
           "mods": {
@@ -64,20 +64,19 @@ name: 1 to 3 words in Tendai's voice, from their weapon, school or old trade, hi
             "items": {
               "type": "string",
               "enum": [
-                "Vampiric",
-                "Knockback",
-                "Shieldbreaker",
-                "Fire",
-                "Weakening",
-                "Harrowing",
-                "Stunning",
-                "Lumbering",
-                "Chaos",
-                "Blood magic",
-                "Reckless",
-                "Shielding",
                 "Steady",
-                "Marking"
+                "Vampiric",
+                "Executing",
+                "Knockback",
+                "Shielding",
+                "Lightning",
+                "Blood magic",
+                "Lumbering",
+                "Stunning",
+                "Festering",
+                "Soothing",
+                "Reckless",
+                "Swift"
               ]
             }
           },

@@ -9,6 +9,7 @@ import {
 } from '../src/engine/data/foes';
 import { ABILITY_LEVELS, generateMerc, generateSquad } from '../src/engine/data/mercgen';
 import { INJURIES } from '../src/engine/data/injuries';
+import { plainAbility } from '../src/engine/text/plain-ability';
 import { TRAITS } from '../src/engine/data/traits';
 import { unitHooks } from '../src/engine/data/hooks';
 
@@ -53,12 +54,23 @@ function unitErrors(u: Unit): string[] {
 }
 
 describe('abilities', () => {
-  it('ports every base ability of the 31 battle skills into the schema, exactly 15 a skill (D-0224 → D-0279)', () => {
+  it('ports every base ability of the 31 battle skills into the schema: 15 a skill, 17 for a kit that attacks (its two plain alternatives) (D-0224 → D-0279 → D-0280)', () => {
     expect(Object.keys(SKILLS)).toHaveLength(31);
     expect(Object.keys(ABILITIES)).toHaveLength(Object.values(SKILL_ABILITIES).flat().length);
-    for (const [skill, ids] of Object.entries(SKILL_ABILITIES)) expect(ids.length, skill).toBe(15);
+    // D-0280: the D-0279 kit is the first 15 rows; a kit that attacks at 0 cd there gets two more rows, both plain 0-cd hits; a pure support kit keeps 15
+    const plainHit = (a: Ability) => isZeroCdAttack(a) && !a.effects.length && !a.rider;
+    for (const [skill, ids] of Object.entries(SKILL_ABILITIES)) {
+      expect(ids.length, skill).toBe(ids.slice(0, 15).some(id => isZeroCdAttack(ABILITIES[id]!)) ? 17 : 15);
+      for (const id of ids.slice(15)) expect(plainHit(ABILITIES[id]!), id).toBe(true);
+    }
     const errs = Object.values(ABILITIES).flatMap(abilityErrors);
     expect(errs).toEqual([]);
+  });
+  it("tells a skill's plain attacks apart in the AI's plain line (D-0280)", () => {
+    for (const ids of Object.values(SKILL_ABILITIES)) {
+      const lines = ids.map(id => ABILITIES[id]!).filter(a => isZeroCdAttack(a) && !a.effects.length && !a.rider).map(a => plainAbility(a).replace(/^[^:]*: /, ''));
+      expect(new Set(lines).size, ids[0]!.split('|')[0]).toBe(lines.length);
+    }
   });
   it('gives every weapon and magic skill a 0-cd attack (the first ability rule, D-0104)', () => {
     for (const s of Object.values(SKILLS).filter(k => k.kind !== 'flex')) expect(SKILL_ABILITIES[s.name]!.some(id => isZeroCdAttack(ABILITIES[id]!)), s.name).toBe(true);

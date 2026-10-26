@@ -153,7 +153,7 @@ function deal(rng: RngState, pool: string[], n: number, w: (s: string) => number
   return out;
 }
 
-/** D-0279: a battle skill's deal for its AI call: 12 of its 15 bases (rarer ones less likely at lower skill stars), each with its mod count by
+/** D-0279: a battle skill's deal for its AI call: 12 of its 15 bases (17 for a kit that attacks at 0 cd, D-0280) (rarer ones less likely at lower skill stars), each with its mod count by
  *  the skill's star (capped at what the offer can fit together) and an offer of count + 3 fitting mod names. Fixed draw order: the bases, then per base its count and offer. */
 export const ABILITY_DEAL = 12;
 export function rollSkillDeal(rng: RngState, skill: string, skillStar: number): DealtAbility[] {

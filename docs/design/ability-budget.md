@@ -11,7 +11,7 @@ A point is 1% of a standard hit (D-0115). The full price list is the engine tabl
 - **Simple cards:** one idea a card: a hit plus at most one effect, or one support effect. A card over budget loses parts before numbers; one under budget grows its number (3 Strength), not its list. A third part only on a rarer card (3★ and up) when it matters to the skill or its lore (D-0224).
 - **A base card's name says plainly what it does**; the AI's names carry the flavor (D-0243). No card is limited to the ally next to you (D-0243).
 - **A card that can't carry 100 points on its own is cut** (D-0224).
-- **Every battle skill has 15 base cards** (D-0224 → D-0279).
+- **Every battle skill has 15 base cards, 17 when its kit attacks at 0 cooldown**: two plain 0-cooldown alternatives to it (a different reach, targets, hits or power; no status), whose plain lines for the AI read differently (D-0224 → D-0279 → D-0280).
 - **No free attack:** support cards spend their whole budget on support (replaces the rider of D-0121 → D-0173).
 - **Melee beats ranged:** the ranks a card is used from (attacks) and the ranks it hits (any card aimed at foes) each give rank 1 +10, rank 2 0, rank 3 −5, rank 4 −10; the lowest of the card's ranks counts. A card that picks its target anywhere counts as hitting rank 4.
 - **The theme sets the strength:** each skill has a role and a theme.

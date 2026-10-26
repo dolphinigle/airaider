@@ -64,6 +64,16 @@ describe('damage order (D-0203 → D-0205)', () => {
     useAbility(c, a, a.abilities[0]!, one('t'));
     expect(dmgEvents(ev).map(e => e.amount)).toEqual([8, 3]); // 5 × .5 + 5 = 7.5 → 8; 2.5 → 3
   });
+  it('multi-hit area (Twin Sweep): every hit lands on every foe in the area, hit by hit', () => {
+    const sweep = strikeAb(0.5, { target: { side: 'foe', ranks: [1, 2], area: 'all' }, hit: { power: 0.5, type: 'Physical', hits: 2 } });
+    const a = merc('a', { abilities: [sweep] }), t1 = foe('t1', { maxHp: 100, hp: 100 }), t2 = foe('t2', { maxHp: 100, hp: 100 });
+    keenPlus(a);
+    const { c, ev } = setup([a], [t1, t2]);
+    useAbility(c, a, sweep, { main: 't1', ids: ['t1', 't2'], shares: [1, 1] });
+    expect(dmgEvents(ev).map(e => e.unit)).toEqual(['t1', 't2', 't1', 't2']);
+    expect(t1.hp).toBe(t2.hp);
+    expect(t1.hp).toBeLessThan(100);
+  });
 });
 
 describe('tokens (D-0182 to D-0187)', () => {

@@ -1,4 +1,4 @@
-// Merc abilities: all 465 bases of the 31 battle skills (15 a skill, D-0279) (E-0007 baseline.mjs, D-0200), converted to the types.ts schema.
+// Merc abilities: all 511 bases of the 31 battle skills (15 a skill, D-0279; 17 with the two plain-attack alternatives of D-0280) (E-0007 baseline.mjs, D-0200), converted to the types.ts schema.
 // Structure after E-0012 sim/abilities.mjs (column parsers + a hand-written FX table); every status goes through E-0017
 // migration.md with its flag fixes as defaults (D-0204). Numbers are the E-0007 card numbers (no E-0012 reach/front tuning).
 // Card rules applied here, once, so the engine must not apply them again:
@@ -226,6 +226,7 @@ const FX: Record<string, FxFn> = {
   'Polearm|Lunge In and Pull': add(step(1), pull(1)),
   'Polearm|Piercing Thrust': d => { d.target = { ...d.target, ranks: [1, 2] }; },              // the thrust starts at foe 1–2 and runs down the line
   'Polearm|Advancing Two-Foe Sweep': add(step(1)),
+  'Polearm|Double Jab': d => { d.hit = { ...d.hit!, power: 0.5, hits: 2 }; },
   // Weapon and Shield
   'Weapon and Shield|Knockback Shield Bash': add(push(1)),
   'Weapon and Shield|Shield Bash and Step In': add(step(1)),
@@ -243,6 +244,7 @@ const FX: Record<string, FxFn> = {
   'Dual Wield|Grievous Twin Cuts': d => { d.hit = { ...d.hit!, power: 0.35, hits: 2 }; d.effects = [tok('grievous', 1)]; },
   'Dual Wield|Exposing Twin Cuts': d => { d.hit = { ...d.hit!, power: 0.3, hits: 2 }; d.effects = [tok('vulnerable', 1)]; },
   'Dual Wield|Spread Bleed': add({ k: 'spread', stack: 'bleed' }),
+  'Dual Wield|Twin Sweep': d => { d.hit = { ...d.hit!, power: 0.33, hits: 2 }; },                      // both blades across both foes
   // Single Weapon
   'Single Weapon|Advancing Lunge': add(step(1)),
   'Single Weapon|Shielding Strike': add(shieldFx(0.5, 'self')),
@@ -267,6 +269,7 @@ const FX: Record<string, FxFn> = {
   'Shooting|Shoot the Marked': markedPayoff,
   'Shooting|Shot and Fall Back': add(step(-1)),
   'Shooting|Pulling Shot': add(pull(1)),
+  'Shooting|Double Shot': d => { d.hit = { ...d.hit!, power: 0.45, hits: 2 }; },
   // Throwing
   'Throwing|Throw and Fall Back': add(step(-1)),
   'Throwing|Throw and Step In': add(step(1)),
@@ -337,6 +340,7 @@ const FX: Record<string, FxFn> = {
   'Berserk|Self-Wounding Strike': d => { d.effects = []; d.cost = { ...d.cost, hpShare: 0.1 }; },
   'Berserk|Exhausting Heavy Strike': add(selfTok('stun', 1)),                                   // the huge swing leaves you spent
   'Berserk|Enraging Kill': add({ k: 'onKill', then: [selfTok('strength', 1, { plus: true })] }), // F8: Raging → Strength+
+  'Berserk|Frenzied Blows': d => { d.hit = { ...d.hit!, power: 0.3, hits: 3 }; },
   // Executioner
   'Executioner|Finishing Blow': hitMod({ k: 'execute', upTo: 1.5 }),
   'Executioner|Reaching Execution': hitMod({ k: 'execute', upTo: 1.5 }),
@@ -406,6 +410,7 @@ const FX: Record<string, FxFn> = {
   'Dirty Fighting|Strike the Marked': markedPayoff,                                             // Dirty Fighting's Marked payoff
   'Dirty Fighting|Festering Cut': set(tok('festering', 2)),
   'Dirty Fighting|Yank Forward and Expose': set(pull(1), tok('vulnerable', 2)),
+  'Dirty Fighting|Elbow and Knee': d => { d.hit = { ...d.hit!, power: 0.45, hits: 2 }; },
   // Retaliation
   'Retaliation|Payback Strike': hitMod({ k: 'payback', upTo: 1.5 }),
   'Retaliation|Payback Sweep': hitMod({ k: 'payback', upTo: 1.5 }),

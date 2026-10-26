@@ -1,4 +1,4 @@
-// E-0007 baseline.mjs: the 31 battle skills' base abilities, verbatim (star | name | from ranks | target | power | effect | cost | flags).
+// E-0007 baseline.mjs (+ D-0279 / D-0280 rows flagged new): the 31 battle skills' base abilities, verbatim (star | name | from ranks | target | power | effect | cost | flags).
 // Read-only copy for the data port (D-0204). The conversion lives in abilities.ts.
 
 export const BASELINE: Record<string, string[]> = {
@@ -18,6 +18,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Emboldening Strike|1–2|foe 1–2|60%|Emboldened|0 cd|new",
     "2|Grievous Strike|1–2|foe 1–2|70%|Grievous|0 cd|new",
     "3|Stunning Cleave|1–2|foe 1 and 2|30% each|Stun|cd 3|new",
+    "1|Overhead Smash|1|foe 1|120%||0 cd|new",
+    "2|Wide Sweep|1–2|foe 1, 2 and 3|50% each||0 cd|new",
   ],
   "Polearm": [
     "1|Thrust|2–3|foe 1–3|100%||0 cd|kept",
@@ -35,6 +37,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Stunning Haft Strike|2–3|foe 1–2|60%|Stun|cd 2|new",
     "2|Thrust and Riposte|2–3|foe 1–2|80%|Riposte, 1 charge|0 cd|new",
     "3|Advancing Two-Foe Sweep|3|foe 1 and 2|85% each|you step forward 1 rank|0 cd|new",
+    "1|Long Thrust|3|foe 2–4|90%||0 cd|new",
+    "1|Double Jab|2–3|foe 1–2|100%|two hits of 50%|0 cd|new",
   ],
   "Weapon and Shield": [
     "1|Strike|1–2|foe 1–2|90%||0 cd|new",
@@ -52,6 +56,8 @@ export const BASELINE: Record<string, string[]> = {
     "3|Taunting Strike|1–2|foe 1–2|40%|Taunting 1 round|0 cd|new",
     "2|Brace Two Allies|1–2|two allies next to each other||Braced 2 rounds|cd 1|new",
     "3|Shield Self and Riposte|1–2|self|80% shield|Riposte, 2 charges|0 cd|new",
+    "1|Overhand Strike|1|foe 1|120%||0 cd|new",
+    "2|Sweeping Strike|1–2|foe 1 and 2|60% each||0 cd|new",
   ],
   "Dual Wield": [
     "1|Twin Strike|1–2|foe 1–2|100%|two hits of 50%|0 cd|new",
@@ -69,6 +75,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Grievous Twin Cuts|1–2|foe 1–2|70%|two hits of 35%; Grievous|0 cd|new",
     "2|Exposing Twin Cuts|1–2|foe 1–2|60%|two hits of 30%; Exposed 1 round|0 cd|new",
     "3|Spread Bleed|1–2|foe 1–2|70%|the foe's Bleed also lands on the foes next to it|0 cd|new",
+    "1|Cross Slash|1|foe 1|120%||0 cd|new",
+    "2|Twin Sweep|1–2|foe 1 and 2|66% each|two hits of 33% on each|0 cd|new",
   ],
   "Single Weapon": [
     "1|Slash|1–3|foe 1–2|90%||0 cd|new",
@@ -86,6 +94,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Blinding Strike|1–2|foe 1–2|60%|Blinded, 1 flip|0 cd|new",
     "2|Strike the Exposed|1–2|foe 1–2|80%|50% more against an Exposed foe|0 cd|new",
     "3|Lunge and Riposte|2–3|foe 1–2|85%|you step forward 1 rank; Riposte, 1 charge|0 cd|new",
+    "1|Close Thrust|1|foe 1|120%||0 cd|new",
+    "2|Sweeping Slash|1–2|foe 1 and 2|65% each||0 cd|new",
   ],
   "Unarmed": [
     "1|Punch|1|foe 1|120%||0 cd|new",
@@ -103,6 +113,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Punch and Dodge|1|foe 1|80%|Dodge|0 cd|new",
     "2|Healing Bite|1|foe 1|100%|you heal 20% of the damage dealt|0 cd|new",
     "3|Punch and Riposte|1|foe 1|105%|Riposte, 1 charge|0 cd|new",
+    "1|Flying Kick|2|foe 1–2|100%||0 cd|new",
+    "2|Spinning Kick|1|foe 1 and 2|75% each||0 cd|new",
   ],
   "Shooting": [
     "1|Aimed Shot|3–4|foe 2–4|80%||0 cd|new",
@@ -120,6 +132,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Exposing Shot|3–4|foe 2–4|45%|Exposed 1 round|0 cd|new",
     "2|Pulling Shot|3–4|foe 2–4|50%|pulls the foe forward 1 rank|0 cd|new",
     "3|Stunning Shot|3–4|foe 2–4|45%|Stun|cd 2|new",
+    "1|Double Shot|3–4|foe 3–4|90%|two hits of 45%|0 cd|new",
+    "2|Two-Foe Shot|3–4|two foes next to each other|50% each||0 cd|new",
   ],
   "Throwing": [
     "1|Throw|1–3|foe 1–3|90%||0 cd|new",
@@ -137,6 +151,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Two-Foe Bleeding Throw|1–3|two foes next to each other|40% each|Bleed|0 cd|new",
     "2|Stunning Throw|1–3|foe 1–2|55%|Stun|cd 2|new",
     "3|Bleeding Throw and Fall Back|1–2|foe 1–3|65%|Bleed; you step back 1 rank|0 cd|new",
+    "1|Point-Blank Throw|1–2|foe 1–2|100%||0 cd|new",
+    "1|Long Throw|2–3|foe 3–4|85%||0 cd|new",
   ],
   "Fire": [
     "1|Flame Jet|1–2|foe 1–2|65%|Burn|0 cd|new",
@@ -154,6 +170,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Festering Fire Bolt|3–4|foe 1–3|55%|Festering 1 round|0 cd|new",
     "2|Flame Lance|3–4|a foe, then the next 2 in a line|30% / 20% / 10%|Burn on the first foe; starts at foe 1–2|0 cd|new",
     "3|Spread Burn|3–4|any foe|55%|the foe's Burn also lands on the foes next to it|0 cd|new",
+    "1|Fire Dart|3–4|foe 1–3|85%||0 cd|new",
+    "2|Fire Wave|3–4|two foes next to each other|50% each||0 cd|new",
   ],
   "Frost": [
     "1|Ice Shard|2–4|foe 1–3|85%||0 cd|kept",
@@ -171,6 +189,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Frost-Vulnerability Bolt|2–4|foe 1–3|55%|Frost Vulnerability 1 round|0 cd|new",
     "2|Ice Shield Ally|2–4|another ally|100% shield||cd 2|new",
     "3|Stun the Chilled|2–4|foe 1–3|60%|against a Chilled foe: Stun|cd 1|new",
+    "1|Close Ice Blast|1–2|foe 1–2|100%||0 cd|new",
+    "2|Hailstorm|3–4|foe 2, 3 and 4|45% each||0 cd|new",
   ],
   "Lightning": [
     "1|Shocking Spark|3–4|any foe|75%|light Shocked|0 cd|kept",
@@ -188,6 +208,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Weakening Shock|3–4|foe 1–3|45%|Weakened 1 round|0 cd|new",
     "2|Stunning Bolt|3–4|foe 1–3|45%|Stun|cd 2|new",
     "3|Jumping Bolt on Kill|3–4|any foe|55%|on a kill, the bolt jumps to the next foe in reach|0 cd|new",
+    "1|Lightning Bolt|3–4|any foe|80%||0 cd|new",
+    "2|Forked Bolt|3–4|two foes next to each other|50% each||0 cd|new",
   ],
   "Holy": [
     "1|Smite|1–4|any foe|50%|weak but usable anywhere|0 cd|reviewed",
@@ -205,6 +227,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Cleanse and Ward Ally|1–4|any ally||removes every negative status; Ward, 2 charges|0 cd|new",
     "3|Bless and Deathward Ally|1–4|any ally||Blessed, 2 flips and Deathward|cd 1|new",
     "3|Smite All Foes|1–4|all foes|35% each||cd 2|new",
+    "1|Holy Strike|1–2|foe 1–2|70%||0 cd|new",
+    "2|Two-Foe Smite|1–4|two foes next to each other|35% each||0 cd|new",
   ],
   "Dark": [
     "1|Bolt the Marked|2–4|foe 1–3|65% Chaos||0 cd, minimal stress|kept",
@@ -222,6 +246,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Chaos-Vulnerability Bolt|2–4|foe 1–3|50%|Chaos Vulnerability 1 round|0 cd, minimal stress|new",
     "3|Poison All Foes|2–4|all foes||Poison|cd 1, low stress|new",
     "3|Strong Embolden Self|2–4|self||strong Emboldened, 2 attacks|0 cd, mid stress|new",
+    "1|Chaos Bolt|2–4|foe 1–3|80% Chaos||0 cd, minimal stress|new",
+    "2|Chaos Burst|2–4|two foes next to each other|45% each||0 cd, minimal stress|new",
   ],
   "Defender": [
     "1|Guard Ally|1–2|any ally||Guarded 3 rounds: you take the hits meant for it|0 cd|new",
@@ -239,6 +265,8 @@ export const BASELINE: Record<string, string[]> = {
     "3|Taunt and Shield Self|1–2|self|50% shield|Taunting 1 round|0 cd|new",
     "3|Taunt and Deathward Self|1–2|self||Taunting 2 rounds; Deathward|cd 3|new",
     "3|Strong Brace Self|1–2|self||strong Braced 2 rounds|cd 1|new",
+    "1|Shield Slam|1–2|foe 1–2|70%||0 cd|new",
+    "2|Shield Sweep|1|foe 1 and 2|50% each||0 cd|new",
   ],
   "Berserk": [
     "3|Self-Wounding Rage|1–4|self|you take 20% of your HP|Raging 3 rounds|0 cd|new",
@@ -256,6 +284,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Weakening War Cry|1–4|all foes||Weakened 1 round|0 cd|new",
     "2|Exhausting Heavy Strike|1|foe 1|150%|you are Stunned next round|0 cd|new",
     "3|Enraging Kill|1–2|foe 1–2|60%|on a kill, you are Raging|0 cd|new",
+    "1|Wild Swing|1|foe 1|110%||0 cd|new",
+    "2|Frenzied Blows|1–2|foe 1–2|90%|three hits of 30%|0 cd|new",
   ],
   "Executioner": [
     "1|Finishing Blow|1–2|foe 1–2|70%|up to 150% more the more HP the foe has lost|0 cd|new",
@@ -273,6 +303,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Stunning Blow on the Wounded|1–2|foe 1–2|70%|against a foe under half HP: Stun|0 cd|new",
     "2|Grievous Strike|1–2|foe 1–2|70%|Grievous|0 cd|new",
     "3|Finishing Blow That Carries On|1–2|foe 1–2|55%|up to 150% more the more HP the foe has lost; on a kill, the swing carries on to the next foe in reach|0 cd|new",
+    "1|Wide Chop|1–2|foe 1 and 2|65% each||0 cd|new",
+    "2|Long Chop|1–2|foe 1–3|90%||0 cd|new",
   ],
   "Survivor": [
     "1|Heal Self|1–4|self|120% heal||cd 2|new",
@@ -307,6 +339,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Bless Two Allies|1–4|two allies next to each other||Blessed, 2 flips|cd 1|new",
     "1|Precise Shot|3–4|foe 2–4|35%|40% more crit chance|0 cd|new",
     "2|Blind All Foes|1–4|all foes||Blinded, 2 flips|cd 5|new",
+    "1|Clean Strike|1–2|foe 1–2|70%||0 cd|new",
+    "1|Pinpoint Dart|1–4|any foe|50%||0 cd|new",
   ],
   "Warfare": [
     "1|Move Ally|1–3|any ally||the ally steps 1 rank: forward, it is Emboldened; back, it is Braced|0 cd|new",
@@ -375,6 +409,8 @@ export const BASELINE: Record<string, string[]> = {
     "1|Pet Marks Foe|1–4|foe 1–3|55%|Mark|0 cd|new",
     "2|Pet Exposing Attack|1–4|foe 1–2|40%|Exposed, 1 attack|0 cd|new",
     "2|Pet Hunts the Frailest|1–4|the foe with the lowest HP in foe 1–4|70%||0 cd|new",
+    "1|Pet Attack, Long Range|1–4|foe 3–4|70%||0 cd|new",
+    "2|Pet Two-Foe Attack|1–4|foe 1 and 2|50% each||0 cd|new",
   ],
   "Dirty Fighting": [
     "1|Blinding Dust|1–3|foe 1–2|45%|Blinded, 1 flip|0 cd|reviewed",
@@ -392,6 +428,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Two-Foe Slowing Sweep|1–2|foe 1 and 2|50% each|Slowed 1 round|0 cd|new",
     "2|Yank Forward and Expose|1–3|foe 2–4||pulls the foe forward 1 rank; Exposed|cd 1|new",
     "4|Weaken and Expose Three Foes|1–3|foe 1, 2 and 3||Weakened 1 round and Exposed 1 round|1 use per battle|new",
+    "1|Low Blow|1–2|foe 1|100%||0 cd|new",
+    "1|Elbow and Knee|1–2|foe 1–2|90%|two hits of 45%|0 cd|new",
   ],
   "Retaliation": [
     "1|Strike and Riposte|1–2|foe 1–2|80%|Riposte, 1 charge|0 cd|new",
@@ -409,6 +447,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Vengeful Strike|1–2|foe 1–2|60%|you are Vengeful 3 rounds: each attack you take gives you 1 Emboldened|0 cd|new",
     "2|Healing Strike Back|1–3|the last foe that hit you, at any rank|50%|you heal 50% of the damage dealt|0 cd|new",
     "3|Guard Ally and Riposte|1–3|another ally||Guarded 3 rounds: you take the hits meant for it; Riposte, 1 charge|cd 1|new",
+    "1|Firm Strike|1–2|foe 1–2|90%||0 cd|new",
+    "2|Broad Sweep|1–2|foe 1 and 2|60% each||0 cd|new",
   ],
   "Stealth": [
     "1|Hide|1–4|self||Hidden|0 cd|new",
@@ -426,6 +466,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Hide and Sharpen|1–4|self||Hidden 2 rounds; Keen, 1 attack|0 cd|new",
     "3|Stunning Ambush|1–2|foe 1–2|30%|Stun; 90% instead while Hidden|cd 2|new",
     "3|Blinding Ambush|1–2|foe 1–2|30%|Blinded, 1 flip; 80% instead while Hidden|0 cd|new",
+    "1|Dagger Stab|1–2|foe 1–2|90%||0 cd|new",
+    "2|Thrown Knife|1–4|any foe|70%||0 cd|new",
   ],
   "Doctor": [
     "1|Heal Ally|2–4|any ally|125% heal||cd 1|new",
@@ -511,6 +553,8 @@ export const BASELINE: Record<string, string[]> = {
     "2|Healing Bite|1|foe 1|90%|you heal 30% of the damage dealt|0 cd|new",
     "3|Stunning Pounce|2–3|foe 1–2|55%|you step forward 1 rank; Stun|cd 2|new",
     "2|Emboldening Howl|1–3|all allies||Emboldened, 1 attack|0 cd|new",
+    "1|Savage Bite|1|foe 1|120%||0 cd|new",
+    "2|Wide Swipe|1–2|foe 1 and 2|65% each||0 cd|new",
   ],
   "Ancient Blood": [
     "1|Close Breath|1–2|foe 1–2|65%, the bloodline's element|its status|0 cd|new",
@@ -528,5 +572,7 @@ export const BASELINE: Record<string, string[]> = {
     "2|Taunting Roar|1–3|self||Taunting 2 rounds|cd 1|new",
     "2|Cleanse and Mend Self|1–3|self|40% heal|removes every negative status|cd 2|new",
     "3|Stunning Roar|1–3|all foes||Stun|cd 5|new",
+    "1|Breath Bolt|1–3|foe 2–4|85%, the bloodline's element||0 cd|new",
+    "2|Breath Sweep|1–2|foe 1 and 2|65% each, the bloodline's element||0 cd|new",
   ],
 };
