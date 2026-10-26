@@ -17,7 +17,7 @@ A list for v4 (a grid is for the full game). Each building has a few levels, bou
 - **Recruiting Hall:** spend a recruit ticket, see the recruit, hire free or let them go (D-0126 → D-0270). A pulled recruit (or material, at the Forge) waits until the end of the next week; unpulled tickets keep (D-0163).
 - **Infirmary:** treat one injury for gold and the merc's week; levels add beds.
 - **Tavern:** a big stress drop for gold and the merc's week; levels add seats.
-- **Merchant:** restocks every week; **the gold sink**: its ticket stars are rolled on odds by Prestige tier, each tier making higher stars likelier, up to 5★ (D-0126 → D-0270). Levels add stock.
+- **Merchant:** restocks every week; **the gold sink**: its ticket stars are rolled on odds by Prestige tier, each tier making higher stars likelier: up to 4★ through Tier X, 5★ only from the Legendary tiers (D-0126 → D-0270 → D-0273). Levels add stock.
 - **Forge:** forge a material (pulled at the Mine, D-0216) into gear for gold; upgrade gear with a rare item that can fail. Levels raise the highest gear level.
 - **Mine:** where material tickets are pulled, as the Recruiting Hall pulls recruits: spend a ticket, see the random material, take it free or let it go (D-0216 → D-0270). It digs nothing and has no levels; material tickets come from quests and the Merchant (D-0236).
 - **Training Hall:** level-ups happen here, for gold (D-0102); a level-up takes no week.
@@ -35,7 +35,7 @@ Unit P(L) = 100 × (1 + 0.25(L−1)) gold.
 - **Training Hall:** a level-up 0.10 P(new level).
 - **Recruiting:** a recruit ticket's value is 20 gold × 1.3 per half star above 1★, × (1 + 0.1 per level above 1) (D-0263; tickets have a level like materials'); hiring costs 0.25 P(median roster level) on the same star curve.
 - **Materials:** a material ticket is 0.15 P(L) on the star curve; taking the pulled material is free (D-0270).
-- **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out). The rest roll their stars on the tier's odds (D-0270, working, 1★..5★): I 45/40/15/0/0 · II 35/40/20/5/0 · III 25/40/25/10/0 · IV 15/35/32/15/3 · V 10/30/33/20/7 · VI 5/25/35/25/10 · VII 0/20/35/30/15 · VIII 0/15/30/35/20 · IX 0/10/30/35/25 · X+ 0/5/25/40/30. Its material tickets are capped in level by the Prestige tier (working: 2 levels per tier), and a new tier restocks it (D-0242).
+- **Merchant:** sells at 2 × value; 4 items +2 per level; always one plain 1★ recruit ticket (a wipe never locks the player out). The rest roll their stars on the tier's odds (D-0270 → D-0273, working, 1★/2★/3★/4★): I 60/40/0/0 · II 45/40/15/0 · III 35/40/22/3 · IV 25/40/28/7 · V 20/35/33/12 · VI 15/30/37/18 · VII 10/30/38/22 · VIII 5/27/40/28 · IX 0/25/42/33 · X 0/20/42/38; each Legendary tier past X moves 1% from 2★ to 5★. Its material tickets are capped in level by the Prestige tier (working: 2 levels per tier), and a new tier restocks it (D-0242).
 - **Forge:** 0.3 × P(kit level) × 1.3^(star−1) gold plus the material (D-0155; design/equipment.md).
 - **Barracks:** 6 beds, +2 per level.
 - **Building levels:** 0.4 P(company level) × 1.8^(level−1), never above the Prestige tier.

@@ -64,8 +64,14 @@ export const stockSize = (camp: Campaign, at = lvl(camp, 'Merchant')): number =>
 export const gearMax = (camp: Campaign, at = lvl(camp, 'Forge')): number => B.gearMax + B.gearMaxPer * (at - 1);
 export const mineRate = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineRate + B.mineRatePer * (at - 1);
 export const mineStar = (camp: Campaign, at = lvl(camp, 'Mine')): number => B.mineStar + B.mineStarPer * (at - 1);
-/** D-0270: the Merchant's ticket star odds at a tier (1★..5★ weights; past the table, its last row) */
-export const stockOdds = (tier: number): number[] => B.stockStarOdds[Math.min(tier, B.stockStarOdds.length) - 1]!;
+/** D-0270 → D-0273: the Merchant's ticket star odds at a tier (1★..5★ weights, of 100): the tier's row up to X; each Legendary tier past X
+ *  moves 1% from 2★ to 5★ */
+export function stockOdds(tier: number): number[] {
+  const rows = B.stockStarOdds, row = [...rows[Math.min(tier, rows.length) - 1]!, 0];
+  const five = Math.min(row[1]!, B.stockLegendary5 * Math.max(0, tier - rows.length));
+  row[1] = row[1]! - five; row[4] = five;
+  return row;
+}
 
 // ------------------------------------------------------------ prices (D-0133, D-0155)
 
@@ -92,7 +98,7 @@ export function tierUnlocks(tier: number): string[] {
     const top = odds[i]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1), prevTop = odds[j]!.reduce((m, w, k) => (w > 0 ? k + 1 : m), 1);
     out.push(top > prevTop ? `${top}★ quests` : 'starred quests more often');
   }
-  if (tier > 1 && tier <= B.stockStarOdds.length) out.push('rarer Merchant stock'); // D-0270
+  if (tier > 1) out.push(tier <= B.stockStarOdds.length ? 'rarer Merchant stock' : `Merchant 5★ tickets ${stockOdds(tier)[4]}%`); // D-0270 → D-0273
   return out;
 }
 export interface PrestigeInfo { next: number; price: number; auto: boolean; deed: string; met: boolean; unlocks: string[]; title: string; block: string | null }

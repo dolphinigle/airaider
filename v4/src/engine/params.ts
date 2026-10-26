@@ -241,9 +241,10 @@ export const P = {
     sinkScale: 1.6,                     // D-0264: level ups are free; the 39% of spending they took moves onto every other price (×1/(1 − 0.39))
     pullSteps: [[0, 60], [0.5, 25], [1, 10], [1.5, 5]] as [number, number][], // a pull: the floor + ½★ steps (E-0013 C2 working)
     merchantK: 2, stock: 4, stockPer: 2, // Merchant: 2 × value; 4 items, +2 per level
-    // D-0270 working: the Merchant's ticket stars by tier I..X+ (1★..5★ weights); each tier makes higher stars likelier
-    stockStarOdds: [[45, 40, 15, 0, 0], [35, 40, 20, 5, 0], [25, 40, 25, 10, 0], [15, 35, 32, 15, 3], [10, 30, 33, 20, 7],
-      [5, 25, 35, 25, 10], [0, 20, 35, 30, 15], [0, 15, 30, 35, 20], [0, 10, 30, 35, 25], [0, 5, 25, 40, 30]] as number[][],
+    // D-0270 → D-0273 working: the Merchant's ticket stars by tier I..X+ (1★..4★ weights; never 5★, Tier I never 3★); each tier makes higher stars likelier
+    stockStarOdds: [[60, 40, 0, 0], [45, 40, 15, 0], [35, 40, 22, 3], [25, 40, 28, 7], [20, 35, 33, 12],
+      [15, 30, 37, 18], [10, 30, 38, 22], [5, 27, 40, 28], [0, 25, 42, 33], [0, 20, 42, 38]] as number[][],
+    stockLegendary5: 1,                 // D-0273: 5★ only from the Legendary tiers (past X), +1% a tier, taken from 2★
     stockHone: 0.08,                    // working: the chance a week's stock has a hone (D-0156: rarely)
     honeValue: 0.5,                     // working: a hone's value 0.5 P(median roster level) (the Merchant sells it at 2×)
     stockMaterialLevelPerTier: 2, // D-0242 working: the Merchant sells material tickets up to Lv 2 per Prestige tier

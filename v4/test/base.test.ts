@@ -5,7 +5,7 @@ import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
 import type { Campaign, Choice, Command, GameState, Material, Stat, Unit } from '../src/engine/types';
 import {
-  calmPrice, forgePrice, prestigePrice, restock, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
+  calmPrice, forgePrice, prestigePrice, restock, stockOdds, treatPrice, upgradeBlock, upgradePrice, itemPrice, applyWeekActions,
 } from '../src/engine/base';
 import { hone, makeKit, mercFit, rollKitMods, rollModCount, wearNew } from '../src/engine/base/gear';
 import { KIT_MODS } from '../src/engine/data/kitmods';
@@ -221,7 +221,7 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
     restock(s.rng, k);
     expect(k.stock).toHaveLength(8);
   });
-  it('the Merchant\'s ticket stars rise with the Prestige tier (D-0270): 1★–3★ at I, up to 5★ late, the average climbing every tier', () => {
+  it('the Merchant\'s ticket stars rise with the Prestige tier (D-0270 → D-0273): 1★–2★ at I, 4★ at most through X, 5★ +1% a Legendary tier', () => {
     const s = fresh(9), k = camp(s);
     k.buildings.Merchant = 4;
     const avg: number[] = [];
@@ -229,11 +229,14 @@ describe('recruiting (base.md, D-0126, D-0160, D-0163)', () => {
       k.tier = tier;
       const st: number[] = [];
       for (let i = 0; i < 300; i++) { restock(s.rng, k); for (const it of k.stock!.slice(1)) if (it.ticket) st.push(it.ticket.star); }
-      if (tier === 1) expect(Math.max(...st)).toBe(3);
-      if (tier === 10) { expect(Math.max(...st)).toBe(5); expect(Math.min(...st)).toBeGreaterThanOrEqual(2); }
+      expect(Math.max(...st)).toBeLessThanOrEqual(4);
+      if (tier === 1) expect(Math.max(...st)).toBe(2);
+      if (tier === 10) { expect(Math.max(...st)).toBe(4); expect(Math.min(...st)).toBeGreaterThanOrEqual(2); }
       avg.push(st.reduce((a, b) => a + b, 0) / st.length);
     }
     for (let i = 1; i < avg.length; i++) expect(avg[i]!).toBeGreaterThan(avg[i - 1]!);
+    expect([10, 11, 13, 30].map(t => stockOdds(t)[4])).toEqual([0, 1, 3, 20]);
+    expect(stockOdds(15).reduce((a, b) => a + b, 0)).toBe(100);
   });
   it('a wipe never locks the player out: short-handed and broke, the plain ticket and its hire are free (working)', () => {
     let s = shop(10, 10);

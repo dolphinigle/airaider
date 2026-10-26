@@ -58,7 +58,7 @@ export function ensureBase(camp: Campaign): void {
   }
 }
 
-/** the Merchant's weekly stock: always one plain 1★ recruit ticket; the rest on the tier's star odds, rarer each tier (D-0270); rarely a hone */
+/** the Merchant's weekly stock: always one plain 1★ recruit ticket; the rest on the tier's star odds, up to 4★, rarer each tier (D-0270 → D-0273); rarely a hone */
 export function restock(r: RngState, camp: Campaign): void {
   const L = medianLevel(camp), odds = stockOdds(camp.tier);
   const ML = Math.min(L, B.stockMaterialLevelPerTier * camp.tier); // D-0242: Prestige caps the level of material tickets sold

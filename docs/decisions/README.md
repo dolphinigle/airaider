@@ -276,7 +276,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0267](D-0267-level-curve-4-6-9-13-20-40-80-from-lv-3-for-grinding-before-.md) | "Level curve 4, 6, 9, 13, 20, 40, 80 from Lv 3, for grinding before stronger foes" | accepted | designer | 2026-10-26 |
 | [D-0268](D-0268-foes-don-t-follow-the-mercs-balance-math-they-may-cheat.md) | "Foes don't follow the mercs' balance math; they may cheat" | accepted → D-0269 | designer | 2026-10-26 |
 | [D-0269](D-0269-foe-spikes-are-fair-when-they-carry-a-counter.md) | "Foe spikes are fair when they carry a counter" | accepted | designer | 2026-10-26 |
-| [D-0270](D-0270-hiring-and-taking-a-material-are-free-the-merchant-sells-rar.md) | "Hiring and taking a material are free; the Merchant sells rarer tickets each Prestige tier" | accepted | designer | 2026-10-26 |
+| [D-0270](D-0270-hiring-and-taking-a-material-are-free-the-merchant-sells-rar.md) | "Hiring and taking a material are free; the Merchant sells rarer tickets each Prestige tier" | accepted → D-0273 | designer | 2026-10-26 |
 | [D-0271](D-0271-from-prestige-iv-medium-quests-are-the-norm-every-board-offe.md) | "From Prestige IV Medium quests are the norm; every board offers a ticket" | accepted | designer | 2026-10-26 |
 | [D-0272](D-0272-real-game-tickets-are-the-main-quest-reward-and-selling-them.md) | "Real game: tickets are the main quest reward and selling them makes gold" | accepted | designer | 2026-10-26 |
+| [D-0273](D-0273-merchant-stock-tops-out-at-4-stars-5-stars-only-from-legenda.md) | "Merchant stock tops out at 4★; 5★ only from the Legendary tiers" | accepted | designer | 2026-10-26 |
 <!-- index:end -->
