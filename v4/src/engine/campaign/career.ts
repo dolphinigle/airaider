@@ -11,7 +11,7 @@ import { CHECK_SKILLS, SKILLS } from '../data/abilities';
 import { STYLE_EMOJI, baseMaxHp, equipFour, generateMerc, levelPlan, mercKit, NAMES, seedOf, skillLevelAt, type MercGenOpts } from '../data/mercgen';
 import * as T from '../text';
 import { H } from '../fight/hooks';
-import { stat } from '../fight/core';
+import { attrValue, stat } from '../fight/core';
 
 const C = P.camp;
 
@@ -202,14 +202,14 @@ export function rebuild(u: Unit): void {
 
 // ------------------------------------------------------------ checks (D-0069, D-0126, D-0163)
 
-/** attribute (avg of two, rounded half up) + skill level and +8 if the merc has it (D-0262), Concussion −3; checks have no kit cap */
+/** attribute (two: 80% of the stronger + 20% of the weaker, D-0277) + skill level and +8 if the merc has it (D-0262), Concussion −3; checks have no kit cap */
 export function checkCoins(u: Unit, skill: string): number {
   return checkParts(u, skill).n;
 }
-/** the parts of checkCoins, for the coin breakdown (D-0218): attrs, their rounded average, skill level, the trained bonus (D-0262), kit +2, other hooks */
+/** the parts of checkCoins, for the coin breakdown (D-0218): attrs, their attribute part, skill level, the trained bonus (D-0262), kit +2, other hooks */
 export function checkParts(u: Unit, skill: string): { n: number; attrs: Stat[]; attr: number; level: number; trained: number; kit: number; other: number } {
   const attrs: Stat[] = SKILLS[skill]?.attrs ?? CHECK_SKILLS[skill] ?? ['STR'];
-  const attr = Math.floor(attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length + 0.5);
+  const attr = attrValue(u, attrs);
   const level = skillLevel(u, skill), kit = H(u).skillCoins?.[skill] ?? 0, other = H(u).checkCoins ?? 0;
   const trained = ownSkills(u).includes(skill) ? C.checkTrained : 0;
   return { n: Math.max(0, attr + level + trained + other + kit), attrs: [...attrs], attr, level, trained, kit, other };

@@ -41,7 +41,7 @@ export function AttrTag({ skill, ab, u, className = '' }: { skill?: string; ab?:
   const a = ab ? abilityAttrText(ab, u) : skill ? skillAttrText(skill, u) : '';
   if (!a) return null;
   const two = a.split('+');
-  const tip = two.length > 1 ? `Flips ${two.join(' and ')}: coins = their average (rounded half up) + the skill level` : `Flips ${a}: coins = ${a} + the skill level`;
+  const tip = two.length > 1 ? `Flips ${two.join(' and ')}: coins = 80% of the stronger + 20% of the weaker + the skill level` : `Flips ${a}: coins = ${a} + the skill level`;
   return <span className={`attr-tag ${className}`} title={tip}>{a}</span>;
 }
 

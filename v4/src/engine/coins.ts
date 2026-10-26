@@ -4,7 +4,8 @@
 import type { Ability, Stat, Unit } from './types';
 import { CHECK_SKILLS, SKILLS } from './data/abilities';
 import { coinParts } from './fight/damage';
-import { stat } from './fight/core';
+import { attrsByValue, stat } from './fight/core';
+import { P } from './params';
 import { checkParts } from './campaign/career';
 import { skillLabel } from './text';
 
@@ -31,13 +32,13 @@ export function abilitySkillText(ab: Pick<Ability, 'skill' | 'rider'>, u?: Unit 
 export interface CoinBreakdown {
   skill: string;
   attrs: { attr: Stat; value: number }[];
-  attrPart: number;              // the attribute, or the average of two rounded half up (D-0163)
+  attrPart: number;              // the attribute, or 80% of the stronger of two + 20% of the weaker, rounded half up (D-0277)
   skillLevel: number;
   extras: { what: string; n: number }[]; // kit +2 to a skill, an injury on checks
   kitCap: number | null;         // battle flips only
   raw: number;                   // before the cap
   total: number;                 // the coins flipped
-  parts: string;                 // "CHA 11 + Holy 2", "avg(DEX 12, STR 9) = 11 + Dual Wield 2"
+  parts: string;                 // "CHA 11 + Holy 2", "(80% DEX 12, 20% STR 9) = 11 + Dual Wield 2"
   text: string;                  // parts + "= 13 coins", with the kit cap when there is one
 }
 
@@ -56,8 +57,9 @@ export function coinBreakdown(u: Unit, x: Pick<Ability, 'skill'> | string): Coin
     attrs = cp.attrs; attrPart = cp.attr; level = cp.level; cap = null; raw = cp.n; total = cp.n;
     extras = [...(cp.trained ? [{ what: 'trained', n: cp.trained }] : []), ...(cp.kit ? [{ what: 'kit', n: cp.kit }] : []), ...(cp.other ? [{ what: cp.other < 0 ? 'injury' : 'bonus', n: cp.other }] : [])];
   }
-  const vals = attrs.map(a => ({ attr: a, value: stat(u, a) }));
-  const head = vals.length > 1 ? `avg(${vals.map(v => `${v.attr} ${v.value}`).join(', ')}) = ${attrPart}` : `${vals[0]?.attr ?? 'STR'} ${attrPart}`;
+  const vals = attrsByValue(u, attrs).map(a => ({ attr: a, value: stat(u, a) }));
+  const w = [P.dualStrong, 1 - P.dualStrong].map(x => `${Math.round(x * 100)}%`);
+  const head = vals.length > 1 ? `(${vals.map((v, i) => `${w[i]} ${v.attr} ${v.value}`).join(', ')}) = ${attrPart}` : `${vals[0]?.attr ?? 'STR'} ${attrPart}`;
   const parts = [head, `${skill} ${level}`, ...extras.map(e => `${e.what} ${e.n}`)].join(' + ').replace(/\+ (\w+) -(\d+)/g, '− $1 $2');
   const coins = (n: number): string => `${n} coin${n === 1 ? '' : 's'}`;
   const text = cap != null && raw > cap ? `${parts} = ${raw}, kit cap ${cap}: ${coins(total)}` : `${parts} = ${coins(total)}${cap != null ? `, kit cap ${cap}` : ''}`;

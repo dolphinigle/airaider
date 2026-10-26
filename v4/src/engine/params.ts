@@ -26,6 +26,7 @@ export const P = {
   mercExpectedConPerLevel: 0.45, // D-0217 (working): expected CON of a generated merc = 10 + this × (level − 1), the measured average
   // --- turn order (D-0041, D-0163, D-0203 → D-0205)
   secondActionGap: 3,         // a two-action foe acts again at speed − this
+  dualStrong: 0.8,            // D-0277: a two-attribute skill flips 80% of the stronger attribute + 20% of the weaker, rounded half up
   mercSpeedCoins: 0,          // working (mercs.md DEX row: speed coins = DEX placeholder, scale left to the balance pass): + coins on every merc's speed flip
   roundCap: 30,               // working: a fight stops here as a loss (E-0012 had 20; v4 boss fights run longer, findings)
   // --- landing (D-0178, D-0204 F1, D-0207)

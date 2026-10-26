@@ -283,4 +283,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0274](D-0274-tickets-guarantee-a-floor-on-one-fixed-star-ladder-merchant-.md) | "Tickets guarantee a floor on one fixed star ladder; Merchant stock in half stars" | accepted | designer | 2026-10-26 |
 | [D-0275](D-0275-haiku-as-a-third-ai-text-option-the-cheapest.md) | "Haiku as a third AI text option, the cheapest" | accepted | designer | 2026-10-26 |
 | [D-0276](D-0276-1-star-recruit-tickets-are-a-common-reward-and-cheap-so-a-no.md) | "1★ recruit tickets are a common reward and cheap, so a normal week pulls 1–2 recruits" | accepted | designer | 2026-10-26 |
+| [D-0277](D-0277-a-two-attribute-skill-flips-80-of-the-stronger-attribute-and.md) | A two-attribute skill flips 80% of the stronger attribute and 20% of the weaker | accepted | designer | 2026-10-26 |
 <!-- index:end -->

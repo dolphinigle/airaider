@@ -2,9 +2,9 @@
 
 import { P } from '../params';
 import * as R from '../rng';
-import type { Ability, Condition, DamageType, HitSpec, Unit } from '../types';
+import type { Ability, Condition, DamageType, HitSpec, Stat, Unit } from '../types';
 import {
-  alive, ceil, clamp, emit, hasState, hasTok, lineUnits, occupies, order, rankOf, setOrder, stackSum, stat, tokPot, type Ctx,
+  alive, attrValue, ceil, clamp, emit, hasState, hasTok, lineUnits, occupies, order, rankOf, setOrder, stackSum, stat, tokPot, type Ctx,
 } from './core';
 import { H } from './hooks';
 import { SKILLS } from '../data/abilities';
@@ -17,16 +17,16 @@ const norm = (s: string): string => s.toLowerCase().replace(/[^a-z]/g, '');
 export const isWeaponSkill = (skill: string): boolean => WEAPON_SKILLS.has(norm(skill));
 export const isMagicSkill = (skill: string): boolean => /magic$/.test(norm(skill));
 
-/** attribute (avg of two, rounded half up) + skill level, capped by the kit (equipment.md); not learned = its attrs at level 0; 'Generic' / unknown = STR at level 0 */
+/** attribute (two: 80% of the stronger + 20% of the weaker, D-0277) + skill level, capped by the kit (equipment.md); not learned = its attrs at level 0; 'Generic' / unknown = STR at level 0 */
 export function coinsFor(u: Unit, ab: Pick<Ability, 'skill'>): number {
   return coinParts(u, ab).n;
 }
-/** the parts of coinsFor, for ability details (D-0212): attrs and their rounded average, skill level, kit bonus, kit cap */
+/** the parts of coinsFor, for ability details (D-0212): attrs and their attribute part, skill level, kit bonus, kit cap */
 export function coinParts(u: Unit, ab: Pick<Ability, 'skill'>): { n: number; attrs: string[]; attr: number; level: number; bonus: number; cap: number | null; raw: number } {
   if (u.side !== 'merc') return { n: 0, attrs: [], attr: 0, level: 0, bonus: 0, cap: null, raw: 0 };
   const sk = u.skills?.[ab.skill];
   const attrs = sk?.attrs?.length ? sk.attrs : (SKILLS[ab.skill]?.attrs ?? (['STR'] as const)); // a skill not learned yet (a Lv 3 pick's card): its attrs at Lv 0
-  const attr = Math.floor(attrs.reduce((s, a) => s + stat(u, a), 0) / attrs.length + 0.5);
+  const attr = attrValue(u, attrs as Stat[]);
   const level = sk?.level ?? 0, bonus = H(u).skillCoins?.[ab.skill] ?? 0; // Masterwork +2 to a skill (kit)
   const raw = Math.max(0, attr + level + bonus);
   const cap = kitCoinCap(u);

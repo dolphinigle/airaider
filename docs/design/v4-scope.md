@@ -161,5 +161,6 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26, D-0274 (designer; numbers Claude's): one fixed pull ladder; a ticket guarantees its star and every ticket can climb to 5★; Merchant stock in half stars, 90% 1★ at Tier I, never a 5★ ticket, Legendary tiers add 4½★. Built.
 - 2026-10-26, D-0275 (designer): Haiku as a third AI text option. Built (`--provider haiku`, the GUI's ✍ choice; 3 at a time, about a tenth of Sonnet's list price).
 - 2026-10-26, D-0276 (designer; numbers Claude's): 1★ recruit tickets a common reward (a check can pay one) and cheap (R(1★) 20 → 2.5, one steeper recruit curve, 5★ unchanged; built, measured in E-0023), so a normal week pulls 1–2 recruits, as Darkest Dungeon offers 4–5 recruits a week.
+- 2026-10-26, D-0277 (designer): a two-attribute skill flips 80% of the stronger attribute + 20% of the weaker (was their average), battle and check skills alike. Built.
 - 2026-10-25, D-0117 working (Claude): boss HP 1.5 → 1 pack, boss escort 0.75 → 0.5 (bosses were over size after the budget retune, E-0021).
 - 2026-10-25, D-0115 working (Claude): heal and shield cap 15% → 25% of max HP (area heals half that); it was tuned when a between-fight heal existed; no slog at 25% (E-0021).

@@ -38,21 +38,23 @@ describe('coinBreakdown (D-0218)', () => {
     expect(cb.text).toBe('CHA 11 + Holy 2 = 13 coins');
     expect(cb.total).toBe(coinsFor(m, ab('Holy')));
   });
-  it('two attributes: the average rounded half up (DEX 12, STR 9 → 10.5 → 11)', () => {
+  it('two attributes: 80% of the stronger + 20% of the weaker, rounded half up (D-0277: DEX 12, STR 9 → 11.4 → 11)', () => {
     const m = merc('m', { stats: stats({ DEX: 12, STR: 9 }), skills: { 'Dual Wield': { level: 2, attrs: ['DEX', 'STR'] } } });
     const cb = coinBreakdown(m, ab('Dual Wield'))!;
     expect(cb.attrPart).toBe(11);
-    expect(cb.text).toBe('avg(DEX 12, STR 9) = 11 + Dual Wield 2 = 13 coins');
+    expect(cb.text).toBe('(80% DEX 12, 20% STR 9) = 11 + Dual Wield 2 = 13 coins');
     const low = merc('m', { stats: stats({ DEX: 12, STR: 8 }), skills: { 'Dual Wield': { level: 2, attrs: ['DEX', 'STR'] } } });
-    expect(coinBreakdown(low, ab('Dual Wield'))!.attrPart).toBe(10); // 10.0 stays 10
+    expect(coinBreakdown(low, ab('Dual Wield'))!.attrPart).toBe(11); // 9.6 + 1.6 = 11.2
+    const flip = merc('m', { stats: stats({ DEX: 8, STR: 13 }), skills: { 'Dual Wield': { level: 0, attrs: ['DEX', 'STR'] } } });
+    expect(coinBreakdown(flip, ab('Dual Wield'))!.text).toBe('(80% STR 13, 20% DEX 8) = 12 + Dual Wield 0 = 12 coins'); // 10.4 + 1.6 = 12, stronger first
   });
   it('the kit cap: shown under it, applied over it', () => {
     const m = merc('m', { stats: stats({ DEX: 12, STR: 9 }), skills: { 'Dual Wield': { level: 2, attrs: ['DEX', 'STR'] } }, kitLevel: 1 }); // cap floor(13 + 1.5) = 14
-    expect(coinBreakdown(m, ab('Dual Wield'))!.text).toBe('avg(DEX 12, STR 9) = 11 + Dual Wield 2 = 13 coins, kit cap 14');
+    expect(coinBreakdown(m, ab('Dual Wield'))!.text).toBe('(80% DEX 12, 20% STR 9) = 11 + Dual Wield 2 = 13 coins, kit cap 14');
     const big = merc('m', { stats: stats({ DEX: 14, STR: 14 }), skills: { 'Dual Wield': { level: 3, attrs: ['DEX', 'STR'] } }, kitLevel: 1 });
     const cb = coinBreakdown(big, ab('Dual Wield'))!;
     expect([cb.raw, cb.kitCap, cb.total]).toEqual([17, 14, 14]);
-    expect(cb.text).toBe('avg(DEX 14, STR 14) = 14 + Dual Wield 3 = 17, kit cap 14: 14 coins');
+    expect(cb.text).toBe('(80% DEX 14, 20% STR 14) = 14 + Dual Wield 3 = 17, kit cap 14: 14 coins');
     expect(cb.total).toBe(coinsFor(big, ab('Dual Wield')));
   });
   it('a skill not learned yet (a Lv 3 pick card) flips its own attribute at Lv 0', () => {
@@ -63,7 +65,7 @@ describe('coinBreakdown (D-0218)', () => {
     const m = withCareer(merc('m', { stats: stats({ CHA: 12, INT: 9 }), kitLevel: 0, injuries: ['Concussion'] }), { Streetwise: 3 });
     const cb = coinBreakdown(m, 'Streetwise')!;
     expect(cb.kitCap).toBeNull();
-    expect(cb.text).toBe('avg(CHA 12, INT 9) = 11 + Streetwise 3 + trained 8 − injury 3 = 19 coins');
+    expect(cb.text).toBe('(80% CHA 12, 20% INT 9) = 11 + Streetwise 3 + trained 8 − injury 3 = 19 coins');
     expect(cb.total).toBe(checkCoins(m, 'Streetwise'));
   });
   it('a foe has no breakdown', () => {

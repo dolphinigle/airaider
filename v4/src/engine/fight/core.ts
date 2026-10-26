@@ -91,6 +91,13 @@ export const stackSum = (u: Unit, k: StackKind): number => u.stacks.filter(s => 
 // ------------------------------------------------------------ merc stats (injuries lower them, quests.md)
 
 export const stat = (u: Unit, k: Stat): number => (u.stats?.[k] ?? 10) + (H(u).statDelta?.[k] ?? 0);
+/** the attributes a skill flips, stronger first (a tie keeps the skill's order) */
+export const attrsByValue = (u: Unit, attrs: readonly Stat[]): Stat[] => [...attrs].sort((a, b) => stat(u, b) - stat(u, a));
+/** a skill's attribute part: one attribute as is; two: 80% of the stronger + 20% of the weaker, rounded half up (D-0163 → D-0277) */
+export function attrValue(u: Unit, attrs: readonly Stat[]): number {
+  const [hi, lo] = attrsByValue(u, attrs).map(a => stat(u, a));
+  return lo == null ? hi ?? 0 : Math.floor(P.dualStrong * hi! + (1 - P.dualStrong) * lo + 0.5 + 1e-9);
+}
 
 export const nameOf = (c: Ctx, id: string): string => c.f.units[id]?.name ?? id;
 

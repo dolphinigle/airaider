@@ -640,7 +640,7 @@ function CoinsLine({ p }: { p: ChoicePreview }) {
   if (p.coins == null) return null;
   return (
     <div className="pv-coins"><span className="mini-coin" /> {p.coins} coin{p.coins === 1 ? '' : 's'} · {pct(p.headsPct ?? 0)} heads each
-      {p.coinsText && <div className="pv-coins-src" title="Where the coins come from: the attribute (the average of two, rounded half up) plus the skill level (D-0218)">{p.coinsText}</div>}
+      {p.coinsText && <div className="pv-coins-src" title="Where the coins come from: the attribute (of two: 80% of the stronger, 20% of the weaker) plus the skill level (D-0218, D-0277)">{p.coinsText}</div>}
     </div>
   );
 }

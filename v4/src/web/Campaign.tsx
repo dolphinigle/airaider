@@ -391,7 +391,7 @@ function CheckView({ mo, camp, m, speed, onDone }: { mo: CheckMoment; camp: Camp
           {u && <div className={`ck-merc ${verdict ? (mo.pass ? 'pass' : 'fail') : ''}`}><Figure u={u} m={m} pose={verdict ? (mo.pass ? 'attack' : 'hurt') : 'idle'} /><div className="ck-name">{u.name}</div></div>}
           <div className="ck-coins">
             <div className="ck-need" title="The merc flips one coin per point of skill and stat; the check passes with enough heads">{mo.coins} coins · needs <b>{mo.need}</b> heads · {Math.round(mo.pct * 100)}% to pass</div>
-            {(mo.coinsText ?? (u ? coinBreakdown(u, mo.skill)?.text : '')) && <div className="ck-sum" title="Where the coins come from: the attribute (the average of two, rounded half up) plus the skill level">{mo.coinsText ?? coinBreakdown(u!, mo.skill)?.text}</div>}
+            {(mo.coinsText ?? (u ? coinBreakdown(u, mo.skill)?.text : '')) && <div className="ck-sum" title="Where the coins come from: the attribute (of two: 80% of the stronger, 20% of the weaker) plus the skill level">{mo.coinsText ?? coinBreakdown(u!, mo.skill)?.text}</div>}
             <div className="ck-row">
               {order.map((h, i) => (
                 <span key={i} className={`ccoin ${i < shown ? (h ? 'heads' : 'tails') : 'pending'}`} style={{ ['--spd' as string]: String(Math.max(1, speed)) }}>
