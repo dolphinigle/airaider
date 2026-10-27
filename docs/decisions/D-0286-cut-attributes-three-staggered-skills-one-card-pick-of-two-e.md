@@ -99,6 +99,10 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 Claude's working answers for 10 and 11: an attribute trait is ±2 points (10% for STR, INT, CHA); the roll narrows from 5–15 to about **8–12**, so roll, race ±1, a trait ±2 and the skills' 4 points land in the designer's 7–19.
 
+**Designer (2026-10-27) on 11:** the roll "should still follow normal distribution. just the variance should be lowered significantly so +1 -1 are common, +2 -2 rare, +3 -3 are extremely rare, +4 -4 is like 1 / 1000000." Working (Claude): each attribute 10 + a normal roll with σ ≈ 0.7, rounded: 10 about 52%, ±1 about 44%, ±2 about 3%, ±3 about 1 in 2,800, ±4 about 1 in 1.7 million. These changes are general balance changes from the designer's playtesting.
+
+**STR and INT reopened** (designer: "i still dont like STR/INT thing ... it feels wrong to make them buff damage only for damage types").
+
 ## Open for the designer
 
 1. ~~Who picks the start cards~~: the AI (ruling 4).
