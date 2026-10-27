@@ -292,4 +292,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0283](D-0283-designer-questions-left-by-the-d-0281-card-pass.md) | Designer questions left by the D-0281 card pass | accepted | designer | 2026-10-26 |
 | [D-0284](D-0284-dread-is-foe-only-no-terrifying-mod-stress-does-nothing-to-f.md) | Dread is foe-only: no Terrifying mod, stress does nothing to foes | accepted | designer | 2026-10-27 |
 | [D-0285](D-0285-sell-tickets-and-materials-at-the-merchant.md) | Sell tickets and materials at the Merchant | accepted | designer | 2026-10-27 |
+| [D-0286](D-0286-cut-attributes-three-staggered-skills-one-card-pick-of-two-e.md) | Cut attributes: three staggered skills, one card pick of two each level, traits replace stats | proposed | designer | 2026-10-27 |
 <!-- index:end -->

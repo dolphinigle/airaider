@@ -1,0 +1,41 @@
+---
+id: D-0286
+title: Cut attributes: three staggered skills, one card pick of two each level, traits replace stats
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-10-27
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+---
+
+## Context
+
+The designer, playing (2026-10-27): "attributes that can increase as you level up doesnt really work. Just adds to balancing complexity." "two abilities at level up is too much." "leveling is exhausting, because you have to decide between two attrs, and its unclear how they relate to the skills. it also becomes HARD to balance / have unique skill combinations." Today a card flips attribute + skill level (D-0069), so a merc's power depends on whether its stats match its skills; the balance sims draw random squads and miss that (v4-scope owed item 2). Level ups give a stat pick (D-0252 → D-0253) and 2 cards on even levels (D-0244).
+
+## Decision
+
+The designer's proposal, verbatim: "a unit starts with THREE skills (so we no longer have the \"pick a skill at level 3\"). At level 1, the skills are leveled: one level 0, one level 1, one level 2. You get an ability at start for all three, so you start with three abilities. Then, whenever a skill becomes multiple of three, you learn one ability out of TWO choices. This way each skill gives ability at: level 0, level 3, level 6, level 9, 4 times. so AI picks 8 abilities per skill, then engine or ai pair them 2-2-2-2, offers ONE skill at each level up. the non battle skill remains, with one free selection at level 5. Instead of STATS, we use traits instead to reflect them. for example, instead of LUK stat, we have Lucky trait that gives more head chance and Unlucky trait that is the opposite."
+
+Read as rules:
+- **No attributes.** Stats, talents, the level-up stat coins and their pick, two-attribute skills and race's +1/−1 go.
+- **Three battle skills from the start**, at skill levels 0, 1 and 2 at merc Lv 1; skill levels still follow the merc's level (D-0244). No Lv 3 skill pick.
+- **Cards:** each battle skill gives a card at skill levels 0, 3, 6 and 9. The AI picks 8 cards per skill; the engine or the AI pairs them; each card step offers a pair, and the player keeps one. The stagger makes exactly one pick a level from Lv 2 to Lv 10 (Lv 2 the third skill, Lv 3 the second, Lv 4 the first, and so on).
+- **Check skills stay**, with the one free pick at Lv 5.
+- **Traits carry what stats did:** Lucky / Unlucky (heads), and in the same way HP, speed and quest gold.
+
+## Consequences
+
+- One shape of power for every merc: no stat-skill mismatch, so squads are comparable and the balance bench can stop drawing random teams for the wrong reason.
+- One small, clear decision per level instead of a stat pick plus two cards.
+- Supersedes, when accepted: D-0018 (talents), D-0069 in part (coins = attribute + skill), D-0113 (rolled stats), D-0244 in part (card skill levels), D-0252 → D-0253 (the stat pick), D-0277 (two-attribute skills), D-0104 / D-0114 / D-0279 in part (the Lv 3 offer, 6 of 12 becomes 8).
+- Touches mercs.md (stats, talents, skills, abilities, level up), equipment.md (kit mods that add stats), statuses.md and quests.md (checks), ability-budget.md (none of its prices change), the GUI's stat and attribute tags, the AI recruit and abilities calls.
+- Engine (Claude's): a card's coins become a base plus its skill level, scaled so a merc's damage still grows by level as now; the level-0 skill stays the weakest of the three, a main skill and two side skills.
+
+## Open for the designer
+
+1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
+2. Checks: base plus skill level, the base alone when untrained? (Fits the no-roll check idea, grand-plan item 10.)
+3. Which trait pairs replace the stats' jobs (working: Lucky / Unlucky heads, Tough / Frail HP, Quick / Sluggish speed, a gold pair), and whether HP and speed keep a base that grows by level.
+4. What race does once its +1 / −1 is gone: a race trait, or a lean on which traits roll.
