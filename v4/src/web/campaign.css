@@ -518,9 +518,13 @@
 
 /* rank fit (camp-ui RankFit): the ranks a merc attacks from, 4 → 1 left to right */
 .rankfit { display: inline-flex; gap: 2px; margin-left: 6px; vertical-align: middle; padding: 2px 3px; border-radius: 3px; background: rgba(0, 0, 0, 0.35); }
-.rankfit i { width: 7px; height: 7px; border-radius: 50%; background: #2a211a; border: 1px solid #000; }
-.rankfit i.on { background: var(--gold); }
-.rankfit i.at { box-shadow: 0 0 0 1px #fff4d0; }
+.rankfit i { width: 8px; height: 8px; border-radius: 50%; background: #2a211a; border: 1px solid #000; }
+/* cards usable from the rank, Darkest Dungeon style: 0 dark, 1 barely lit ... 4 blazing with a ring */
+.rankfit i.n1 { background: #6b5320; }
+.rankfit i.n2 { background: #a07a2c; }
+.rankfit i.n3 { background: #d9a83e; }
+.rankfit i.n4 { background: #ffe9a0; border-color: #fff; box-shadow: 0 0 5px 1px rgba(255, 220, 120, 0.9); }
+.rankfit i.at { outline: 1px solid #fff4d0; outline-offset: 1px; }
 .rankfit.bad { background: rgba(160, 30, 20, 0.55); }
 .rankfit.bad i.at { background: #e0574a; }
 .em-fit { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 12px; color: var(--ink-dim); }

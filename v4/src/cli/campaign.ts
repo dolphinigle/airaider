@@ -4,7 +4,7 @@
 import { FAMILIES } from '../engine/data/foes';
 import { TRAITS } from '../engine/data/traits';
 import { abilityEstimate, abilitySkillText, coinBreakdown, modLabel, skillAttrText, skillWithAttr, beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelOffer, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
-import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Unit } from '../engine/types';
+import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Rank, Unit } from '../engine/types';
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
 import {
   BUILDINGS, BUILDING_EMOJI, actionOf, bedsInfo, buildingText, calmPrice, forgePrice, gearMax, honeChance, kitModsText, lvl, medianLevel, mineInfo, mineRate,
@@ -73,6 +73,7 @@ function mercLine(camp: Campaign, u: Unit, extra = ''): string[] {
     `Lv ${u.level} ${stars(u.star ?? 1)}`,
     `XP ${c?.xp ?? 0}/${need === Infinity ? '—' : need}${ready ? ' ⬆ LEVEL UP' : ''}`,
     `⚔kit Lv ${u.kit?.level ?? 0}`,
+    `cards by rank 4·3·2·1: ${[4, 3, 2, 1].map(r => u.equipped.filter(id => u.abilities.find(a => a.id === id)?.from.includes(r as Rank)).length).join('·')}`, // the GUI's rank pips (Darkest Dungeon's)
     camp.phase === 'quest' || camp.phase === 'result' ? `❤ ${u.hp}/${u.maxHp}${u.deathsDoor ? " 💀DEATH'S DOOR" : ''}` : `❤ ${u.maxHp}`, // every quest starts at full HP (D-0163)
     `😰${u.stress}${u.stress >= 100 ? ' (refuses quests)' : ''}`,
     u.injuries.length ? `🩹${u.injuries.length}/3 ${u.injuries.join(', ')}` : '',

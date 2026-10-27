@@ -193,7 +193,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
         </aside>
         <section className="em-stage">
           <h2 className="em-title">Choose your squad</h2>
-          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder; ⓘ shows a merc's details. Gold dots show the ranks each merc attacks from (rank 4 left, rank 1 right).</div>
+          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder; ⓘ shows a merc's details. Gold dots show how many of a merc's 4 cards work from each rank: the brighter, the more; a ringed dot is all 4 (rank 4 left, rank 1 right).</div>
           <div className="em-ranks">
             {[...slots].reverse().map(i => {
               const id = plan.squad[i], u = id ? byId(camp, id) : undefined;

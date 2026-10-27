@@ -180,11 +180,17 @@ export function rankFit(u: Unit): Set<number> {
   for (const id of u.equipped) { const a = u.abilities.find(x => x.id === id); if (a?.hit || a?.rider) for (const r of a.rider?.atkFrom ?? a.from) out.add(r); }
   return out;
 }
+/** how many equipped cards each rank can use (index = rank), as Darkest Dungeon's position pips: brighter = more cards there */
+export function rankUses(u: Unit): number[] {
+  const n = [0, 0, 0, 0, 0];
+  for (const id of u.equipped) { const a = u.abilities.find(x => x.id === id); if (a) for (const r of a.from) n[r]!++; }
+  return n;
+}
 export function RankFit({ u, at }: { u: Unit; at?: number }) {
-  const fit = rankFit(u);
+  const fit = rankFit(u), uses = rankUses(u);
   return (
-    <span className={`rankfit ${at && !fit.has(at) ? 'bad' : ''}`} title={`Attacks from rank${fit.size === 1 ? '' : 's'} ${[...fit].sort().join(', ') || 'none'}${at && !fit.has(at) ? `\nNo attack works from rank ${at}: move this merc` : ''}`}>
-      {[4, 3, 2, 1].map(r => <i key={r} className={`${fit.has(r) ? 'on' : ''} ${at === r ? 'at' : ''}`} />)}
+    <span className={`rankfit ${at && !fit.has(at) ? 'bad' : ''}`} title={`${[4, 3, 2, 1].map(r => `Rank ${r}: ${uses[r]} of ${u.equipped.length} cards`).join('\n')}${at && !fit.has(at) ? `\nNo attack works from rank ${at}: move this merc` : ''}`}>
+      {[4, 3, 2, 1].map(r => <i key={r} className={`n${Math.min(4, uses[r]!)} ${at === r ? 'at' : ''}`} />)}
     </span>
   );
 }
