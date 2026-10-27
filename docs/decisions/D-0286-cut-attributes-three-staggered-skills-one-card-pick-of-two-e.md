@@ -33,6 +33,13 @@ Read as rules:
 - Touches mercs.md (stats, talents, skills, abilities, level up), equipment.md (kit mods that add stats), statuses.md and quests.md (checks), ability-budget.md (none of its prices change), the GUI's stat and attribute tags, the AI recruit and abilities calls.
 - Engine (Claude's): a card's coins become a base plus its skill level, scaled so a merc's damage still grows by level as now; the level-0 skill stays the weakest of the three, a main skill and two side skills.
 
+## Build identity (tank or not): two options (designer, 2026-10-27)
+
+"I think the way to do this is to assign some stat bonuses to the skills. for example, sword and shield skill naturally gives you some extra HP."
+- **A. Static attributes.** "we keep attributes, but they no longer increase via level ups. They remain STATIC since recruitment. Damage no longer SCALES from attributes. the attributes only effect is their passives, for example, LUK increasing coin head chance, STR increasing PHYSICAL and CHAOS damage, etc. SKILLS give bonus to the attributes, for example, two handed gives +4 STR, sword and board gives +1 str and +3 con, etc."
+- **B. Skill passives.** "make skills give PASSIVE bonuses. for example, sword and shield gives passive +30% HP."
+- Claude's lean: **B**. One step from skill to effect, read on the skill itself ("Weapon and Shield: +30% max HP"), priced on the budget so skills stay even; per-merc variety comes from traits (Strong, Lucky, Tough) and skill stars. A keeps rolled stats and race's +1 / −1 at the cost of a second layer (skill → stat → effect) and a stat-to-damage link, small and static but still a link to balance.
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
