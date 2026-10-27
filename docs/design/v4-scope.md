@@ -45,7 +45,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 ## Out of v4
 
 - Relics and captives (if they return, as tickets; D-0165 → D-0173). The tutorial (D-0161 → D-0173).
-- The second, auto-fought weekly quest; fights run on tactics (D-0052, D-0053).
+- The second, auto-fought weekly quest; fights run on tactics (D-0052, D-0053). Later: from a Prestige tier, a second notice board of auto jobs, where tactic books start dropping (designer, 2026-10-27; grand-plan item 14).
 - AI lines mid-fight (D-0023); per-merc portraits (placeholder sprites only, D-0199 → D-0210).
 - Skills that use corpses (D-0174); acquired traits and squad chemistry (D-0145).
 - A base grid (a list in v4, D-0129); character creation (a guaranteed 4★ stands in, D-0167); a crafting bench (D-0154).
