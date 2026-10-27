@@ -84,7 +84,7 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 |---|---|
 | ↩ Riposte | strikes back at every attack, for its potency (% damage, set by the skill) |
 | 🎭 Taunt | foes must target it; giving it ends Stealth |
-| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt; it ends when the holder deals damage (D-0204) |
+| 🌑 Stealth | foes can't target it unless they have no other choice (area attacks still hit); giving it ends Taunt; it ends only when a card says so (designer, 2026-10-28, D-0286 proposed: Stealth Shot keeps it, Assassinate ends it); built: it ends when the holder deals damage (D-0204) |
 | 🩸↩ Leech | its attacks heal 15% of the damage dealt (D-0204) |
 | 🧱 Steeled | gains no stress (D-0204) |
 | ❄🛡 Frostguard | each attacker gets Chilled (D-0204) |
