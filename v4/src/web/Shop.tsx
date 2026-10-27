@@ -1,7 +1,7 @@
 // The base's building screens (DD's hamlet interiors), the merc sheet, and the reveal moments (level up, gacha pull, forge, hone,
 // Prestige, a new week). Renders state, choices() and events only; a reveal diffs the state before and after the command.
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
-import { P, bestLevelStat, skillLabel, levelOffer, levelsReady, nextLevelGain, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
+import { P, renameProblem, bestLevelStat, skillLabel, levelOffer, levelsReady, nextLevelGain, pickOffer, roman, xpToNext, TITLES, deedMet, deedText } from '../engine/index';
 import type { Ability, Campaign as Camp, Choice, Command, GameEvent, GameState, Kit, Material, Pending, Stat, Ticket, Unit } from '../engine/types';
 import { TRAITS } from '../engine/data/traits';
 import { INJURIES } from '../engine/data/injuries';
@@ -110,6 +110,9 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
   const [pose, setPose] = useState<Pose>('idle');
   const [swap, setSwap] = useState<string | null>(null);
   useEffect(() => setSwap(null), [u.id, u.equipped.join()]);
+  const [naming, setNaming] = useState<string | null>(null); // the rename field, open
+  useEffect(() => setNaming(null), [u.id]);
+  const nameBad = naming === null ? null : naming.trim() === u.name ? 'Same name' : renameProblem(camp, u.id, naming);
   const [sure, setSure] = useState(false); // the dismiss confirm, built into the sheet
   useEffect(() => setSure(false), [u.id]);
   const fire = cs.find(c => c.cmd.t === 'dismissMerc');
@@ -141,7 +144,16 @@ export function MercDetail({ u, camp, m, cs, onPick, onCmds }: { u: Unit; camp: 
         <div className="ms-arch" />
         <Figure u={u} m={m} pose={fig} className={u.dead ? 'is-dead' : ''} />
         <div className="ms-plinth">
-          <div className="ms-name"><AiText id={aiId.recruit(u.id)} quill>{u.name}</AiText></div>
+          {naming !== null ? (
+            <form className="ms-rename" onClick={e => e.stopPropagation()} onSubmit={e => { e.preventDefault(); if (!nameBad) { onCmds([{ t: 'rename', merc: u.id, name: naming }]); setNaming(null); } }}>
+              <input autoFocus value={naming} maxLength={24} onChange={e => setNaming(e.target.value)} onKeyDown={e => { if (e.key === 'Escape') setNaming(null); }} aria-label="New name" />
+              <button type="submit" disabled={!!nameBad} title={nameBad ?? 'Rename'}>✓</button>
+              <button type="button" onClick={() => setNaming(null)} title="Cancel">✕</button>
+              {nameBad && naming.trim() !== u.name && <div className="ms-rename-bad">{nameBad}</div>}
+            </form>
+          ) : (
+            <div className="ms-name"><AiText id={aiId.recruit(u.id)} quill>{u.name}</AiText>{!u.dead && <button className="ms-pen" title="Rename" onClick={() => setNaming(u.name)}>✎</button>}</div>
+          )}
           <div className="ms-star stars" title={TERM.mercStar}>{stars(u.star ?? 1)}</div>
         </div>
       </div>

@@ -193,7 +193,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
         </aside>
         <section className="em-stage">
           <h2 className="em-title">Choose your squad</h2>
-          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder. Gold dots show the ranks each merc attacks from (rank 4 left, rank 1 right).</div>
+          <div className="em-sub">Rank 1 stands at the front, facing the foe. Click or drag mercs from the roster; drag to reorder; ⓘ shows a merc's details. Gold dots show the ranks each merc attacks from (rank 4 left, rank 1 right).</div>
           <div className="em-ranks">
             {[...slots].reverse().map(i => {
               const id = plan.squad[i], u = id ? byId(camp, id) : undefined;
@@ -206,7 +206,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
                     <>
                       <div className="em-fig"><Figure u={u} m={m} /></div>
                       <div className="em-plate">
-                        <div className="em-name">{u.name}</div>
+                        <div className="em-name">{u.name} <button className="em-info" title={`${u.name}'s details`} onClick={() => onSheet(u.id)}>ⓘ</button></div>
                         <div className="em-lv">Lv {u.level} {stars(u.star ?? 1)}</div>
                         <HpBar u={u} />
                         <Pips stress={u.stress} />
@@ -236,7 +236,7 @@ function Embark({ camp, cs, m, onPick, onCommands, onSheet }: { camp: Camp; cs: 
         badge={u => weekBadge(camp, u)}
         extra={u => {
           const mine = actions.filter(c => c.cmd.t === 'setAction' && c.cmd.merc === u.id);
-          return mine.length ? <div className="rc-actions" onClick={e => e.stopPropagation()}>{mine.map(c => <button key={c.id} onClick={() => onPick(c)} title={c.label}>{c.cmd.t !== 'setAction' ? c.label : c.cmd.action === 'infirmary' ? `⚕ ${c.cmd.injury ?? 'Infirmary'}` : c.cmd.action === 'tavern' ? '🍺 Tavern' : '💤 Rest'}</button>)}</div> : null;
+          return <div className="rc-actions" onClick={e => e.stopPropagation()}><button onClick={() => onSheet(u.id)} title={`${u.name}'s details`}>ⓘ Details</button>{mine.map(c => <button key={c.id} onClick={() => onPick(c)} title={c.label}>{c.cmd.t !== 'setAction' ? c.label : c.cmd.action === 'infirmary' ? `⚕ ${c.cmd.injury ?? 'Infirmary'}` : c.cmd.action === 'tavern' ? '🍺 Tavern' : '💤 Rest'}</button>)}</div>;
         }} />
     </div>
   );

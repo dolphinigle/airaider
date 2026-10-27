@@ -117,6 +117,12 @@
 .ms-alcove .cfigure.emoji { font-size: 120px; margin-bottom: 90px; }
 .ms-plinth { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 6px 10px; text-align: center; background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.85) 35%); }
 .ms-name { font-family: var(--banner); font-size: 34px; color: var(--gold); line-height: 1; text-shadow: 0 2px 0 #000; }
+.ms-pen { margin-left: 6px; font-size: 16px; padding: 0 5px; vertical-align: middle; background: rgba(0, 0, 0, 0.5); color: var(--gold); border: 1px solid rgba(255, 215, 120, 0.4); border-radius: 4px; cursor: pointer; opacity: 0.75; }
+.ms-pen:hover { opacity: 1; }
+.ms-rename { display: flex; gap: 4px; justify-content: center; flex-wrap: wrap; }
+.ms-rename input { width: 70%; font-family: var(--banner); font-size: 24px; color: var(--gold); background: rgba(0, 0, 0, 0.75); border: 1px solid var(--gold); border-radius: 4px; padding: 2px 6px; text-align: center; }
+.ms-rename button { font-size: 16px; padding: 0 8px; cursor: pointer; }
+.ms-rename-bad { flex-basis: 100%; font-size: 12px; color: #ffb4a0; }
 .ms-star { font-size: 20px; }
 .ms-core { min-width: 0; overflow-y: auto; padding-right: 4px; }
 .ms-gear { min-width: 0; overflow-y: auto; padding-right: 4px; }

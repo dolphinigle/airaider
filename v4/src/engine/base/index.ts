@@ -14,7 +14,7 @@ import { newFightState } from '../fight/setup';
 import type { Ctx } from '../fight/core';
 import { INJURIES } from '../data/injuries';
 import * as T from '../text';
-import { abilitiesRequest, kitRequest } from '../text/ai';
+import { NAME, abilitiesRequest, kitRequest } from '../text/ai';
 import { skillWithAttr } from '../coins';
 import {
   BUILDINGS, BUILDING_EMOJI, beds, buildingText, calmPrice, forgePrice, gearMax, honePrice, lvl, medianLevel, mineRate, mineStar,
@@ -170,6 +170,23 @@ function dismissMerc(camp: Campaign, u: Unit, ev: GameEvent[]): void {
   camp.open = camp.phase === 'shop' ? 'Barracks' : null;
   const kits = [u.kit, ...(u.career?.locker ?? [])].filter((k): k is NonNullable<typeof k> => !!k).map(k => k.name);
   ev.push({ t: 'info', text: `👋 ${u.name} leaves the company${kits.length ? `, taking ${kits.join(', ')}` : ''}. ${bedsInfo(camp)}.${refund ? ` The ${a === 'infirmary' ? 'Infirmary' : 'Tavern'} booking is refunded (${refund} gold).` : ''}` });
+}
+
+const cleanName = (s: string): string => s.replace(/\s+/g, ' ').trim();
+/** why a new name won't do, or null (the GUI asks before it sends the rename) */
+export function renameProblem(camp: Campaign, id: string, name0: string): string | null {
+  const name = cleanName(name0);
+  if (name.length < 2 || name.length > 24 || !NAME.test(name)) return 'A name is 2–24 letters, spaces, apostrophes or hyphens.';
+  if (camp.roster.some(x => x.id !== id && x.name === name)) return `${name} is already in the company.`;
+  return null;
+}
+/** the player renames a merc: free text, so checked here (2–24 Latin letters, spaces, apostrophes, hyphens; no name twice) */
+export function renameMerc(camp: Campaign, id: string, name0: string, ev: GameEvent[]): void {
+  const u = camp.roster.find(x => x.id === id), name = cleanName(name0), bad = renameProblem(camp, id, name0);
+  if (!u || bad) { ev.push({ t: 'error', text: bad ?? `No merc ${id}.` }); return; }
+  ev.push({ t: 'info', text: `✎ ${u.name} is now ${name}.` });
+  u.name = name;
+  if (u.career) u.career.renamed = true;
 }
 
 // ------------------------------------------------------------ currencies (mercs.md Currencies, equipment.md; D-0152, D-0155, D-0156)

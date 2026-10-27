@@ -11,12 +11,13 @@ import { order } from './fight/core';
 import type { Choice, Command, FightKind, GameEvent, GameState, NewGameOpts, Skirmish, StepResult, Unit } from './types';
 import { campaignChoices, campaignStep, newCampaign } from './campaign';
 import { starters } from './campaign/career';
-import { autoPrestige } from './base';
+import { autoPrestige, renameMerc } from './base';
 import { applyAiText, pruneAi } from './text/ai';
 
 export * from './types';
 export { P } from './params';
 export { able, findQuest } from './campaign';
+export { renameProblem } from './base';
 export { bestLevelStat, checkCoins, checkHeads, checkNeed, beneath, levelOffer, levelUpPicks, levelsReady, nextLevelGain, passChance, pickOffer, skillLevel, xpToNext } from './campaign/career';
 export { deedMet, deedText, roman, squadSize, TITLES } from './campaign/board';
 export { kitCoinCap } from './fight/damage';
@@ -72,6 +73,12 @@ export function step(input: GameState, cmd: Command): StepResult {
     const state = clone(input), events: GameEvent[] = [];
     applyAiText(state, cmd.id, cmd.out, events);
     return { state, events };
+  }
+  if (cmd.t === 'rename') { // free text: never a listed choice; any campaign screen but a fight
+    if (input.mode !== 'campaign' || input.screen === 'fight') return { state: input, events: [{ t: 'error', text: 'Rename a merc between fights.' }] };
+    const state = clone(input), events: GameEvent[] = [];
+    renameMerc(state.campaign!, cmd.merc, cmd.name, events);
+    return events.some(e => e.t === 'error') ? { state: input, events } : { state, events };
   }
   if (!choices(input).some(c => sameCmd(c.cmd, cmd))) return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   const state = clone(input), events: GameEvent[] = [];

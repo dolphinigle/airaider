@@ -361,7 +361,7 @@ function applyRecruit(camp: Campaign, req: Extract<AiRequest, { kind: 'recruit' 
   const all = new Set([...Object.keys(u.skills ?? {}), ...c.info.lv3Offer, ...Object.keys(c.checks), ...c.info.lv5Offer]);
   const nm = line(out.name, 24, { min: 2 });
   const taken = new Set([...camp.roster, ...(camp.pending ?? []).flatMap(p => (p.unit ? [p.unit] : []))].filter(x => x.id !== u.id).map(x => x.name));
-  if (nm && NAME.test(nm) && !taken.has(nm)) u.name = nm;
+  if (nm && NAME.test(nm) && !taken.has(nm) && !c.renamed) u.name = nm;
   const desc = descLine(out.description, req.traits), image = line(out.image, 320, { min: 10 });
   if (desc) c.line = desc;
   if (image) c.image = image;

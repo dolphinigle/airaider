@@ -419,6 +419,7 @@ export interface Career {
   line?: string;                     // the recruit's description (D-0149; fallback text, AI text from step 4)
   image?: string;                    // the recruit's stored image line (D-0149; AI only)
   skins?: Record<string, string>;    // core skill → the merc's exact skill name (D-0021: only the core counts; the exact name colors text)
+  renamed?: boolean;                 // the player named this merc: a late AI answer keeps the name
 }
 
 /** one kit mod: a key into KIT_MODS (data/kitmods.ts); `skill` for "+2 to one skill the merc has" */
@@ -618,6 +619,7 @@ export type Command =
   | { t: 'pull'; ticket: number }                 // spend a ticket (index into Campaign.tickets): recruit at the Recruiting Hall, material at the Mine (D-0216)
   | { t: 'accept'; pending: number }              // hire the pulled recruit / buy the pulled material
   | { t: 'dismiss'; pending: number }             // let it go
+  | { t: 'rename'; merc: string; name: string }  // the player renames a merc (free text, so never a listed choice; not mid-fight)
   | { t: 'dismissMerc'; merc: string }            // a merc leaves the company for good, with its kits; no refund (designer 2026-10-25, working)
   | { t: 'buy'; item: number }                    // a Merchant item (index into Campaign.stock)
   | { t: 'forge'; material: number; merc: string } // forge a bought material into a new kit for a merc (worn at once)
