@@ -26,6 +26,8 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
 | **Move** | the chance of a forced move (push, pull) | 10% (working); Immovable and Grappled 100% (D-0207) |
 
+**Debuff, Stun and Move resistance vary from foe to foe** (designer, 2026-10-27: "the resistance varies monster to monster. same as debuff res, stun res"), set in each foe's stat block for the bestiary rework; built today: a flat start for every unit (bosses 50% Stun). Mercs have all three too.
+
 ## Token rules (D-0182 to D-0187)
 
 Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
