@@ -69,6 +69,8 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 - CHA becomes the support stat (healers and Leadership); CON the tank stat with Weapon and Shield's bonus.
 - What a check skill's attribute is stays as today's table (each check skill names one).
 
+**Designer's starting suggestions (2026-10-27):** "STR: +10% chaos/physical damage. INT: +10% elemental damage. CHA: +10% heal/shield. CON: +10% HP. LUK: +x% coin flip chance. DEX: speed tiers". Same mapping as Claude's table. Open: whether +10% is per point from 10 (STR 5–19 then spans −50% to +90%, a roll alone nearly triples damage between two mercs) or a smaller step; DEX as speed tiers (bands of DEX, each a set speed, read at a glance); LUK's step (Claude: +1 heads point a point, 45–59%).
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
