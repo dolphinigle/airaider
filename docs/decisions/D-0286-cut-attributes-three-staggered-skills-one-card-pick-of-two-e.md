@@ -83,9 +83,25 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 **Designer (2026-10-27): 10 cards, and "lets keep simple and just have two battle skills and two non battle skills. no extra non battle skill at level 5."** So a merc has **2 battle skills and 2 check skills**, all from recruitment, with no Lv 3 or Lv 5 pick. **10 cards**, 5 a skill: one at the start, then at skill levels 2, 4, 6, 8; the main skill's picks on merc Lv 2, 4, 6, 8, the side skill's on Lv 3, 5, 7, 9; each pick one of two. The AI picks 9 per skill (the start card plus 4 pairs). Lv 10 and up give no card (past the soft cap; star-ups and gear carry the endgame). Replaces the 12-card layout above. Also supersedes, when accepted, D-0083 (3 check skills) and the Lv 5 check pick.
 
+## Designer rulings, 2026-10-27 (eleven points)
+
+1. **Each battle skill gives 4 attribute points**, split differently per skill.
+2. **Balance testing** stays on player-built squads, not completely random ones ("player has agency"); with no stat-skill mismatch it should be easier.
+3. **Checks:** attribute + skill level, the attribute alone untrained ("wasnt an issue before").
+4. **The AI picks the starting cards**; fewer AI calls with these cuts. **The AI also names each merc's class**, text only (two-handed + holy: "Paladin"), flavor.
+5. **Every attribute point is worth the same.** The per-point sizes (5%, CON 8%) are tuned on the bench until a point of each is worth the same; so a skill's 4 points are worth the same whatever the split.
+6. **Heals and shields scale like damage**, a bit by merc level, mimicking Darkest Dungeon. Claude checked DD (wiki.gg): over its five upgrade levels the Crusader's HP goes 33 → 61 (×1.85), his damage 6–12 → 10–19 (×1.6), the Vestal's Divine Grace heal 4–5 → 8–9 (×1.9). So a DD heal stays about the same share of a hero's HP all career (about 14% of the Crusader's). Working: heals and shields a set share of the level's standard merc HP (30 + 3 a level, ×1.9 from Lv 1 to Lv 10, as DD), not of the target's max HP; damage grows about ×1.6 over the same span.
+7. **Ailment cards get stronger:** a card that only inflicts an ailment can put 90–100% of a hit's worth into it, not "10% of the damage as bleed"; the ailment mods instead **convert** part of the hit (working 50%) into the ailment.
+8. **Chill needs a rework** with these changes.
+9. **The card redesign after this encourages synergy:** most kits lack something, so teammates fill it.
+10. **Traits get mathed out:** about **10% as the default size** of most trait effects; **more traits now that attributes are static**, such as Smart / Dumb (INT up / down) and the like for each attribute.
+11. **Less starting randomness** now that attributes are static.
+
+Claude's working answers for 10 and 11: an attribute trait is ±2 points (10% for STR, INT, CHA); the roll narrows from 5–15 to about **8–12**, so roll, race ±1, a trait ±2 and the skills' 4 points land in the designer's 7–19.
+
 ## Open for the designer
 
-1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
-2. Checks: attribute plus skill level (the attribute alone untrained)? (Fits the no-roll check idea, grand-plan item 10.)
-3. Which trait pairs replace the stats' jobs (working: Lucky / Unlucky heads, Tough / Frail HP, Quick / Sluggish speed, a gold pair), and whether HP and speed keep a base that grows by level.
+1. ~~Who picks the start cards~~: the AI (ruling 4).
+2. ~~Checks~~: attribute + skill level (ruling 3).
+3. ~~Trait pairs for the stats' jobs~~: attributes stay; traits get mathed out and grow (ruling 10).
 4. ~~What race does once its +1 / −1 is gone~~: **race keeps its +1 / −1** (designer, 2026-10-27: "race can keep the +1/-1 with this").
