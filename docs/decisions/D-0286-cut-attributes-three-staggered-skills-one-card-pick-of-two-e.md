@@ -102,6 +102,7 @@ Claude's working answers for 10 and 11: an attribute trait is ±2 points (10% fo
 **Designer (2026-10-27) on 11:** the roll "should still follow normal distribution. just the variance should be lowered significantly so +1 -1 are common, +2 -2 rare, +3 -3 are extremely rare, +4 -4 is like 1 / 1000000." Working (Claude): each attribute 10 + a normal roll with σ ≈ 0.7, rounded: 10 about 52%, ±1 about 44%, ±2 about 3%, ±3 about 1 in 2,800, ±4 about 1 in 1.7 million. These changes are general balance changes from the designer's playtesting.
 
 **STR and INT reopened** (designer: "i still dont like STR/INT thing ... it feels wrong to make them buff damage only for damage types").
+Claude offered a split by how a merc wins (STR how hard you hit, INT how well your effects work). **Designer's ruling (2026-10-27): "STR: +5% direct damage. INT: +5% ailment damage, +2% ailment/debuff land chance. 5% debuff land chance is too OP."** So, per point from 10: STR +5% direct damage (every hit, any type); INT +5% ailment damage (bleed, burn, poison ticks; Shocked's cash-in counts as ailment damage, working) and +2 percentage points of land chance (INT 7 → −6, INT 19 → +18). Ailments with potency always land (D-0255), so the land chance works on statuses without potency: Weak, Vulnerable, Stun, Marked and the rest. Replaces the damage-type split in the table above.
 
 ## Open for the designer
 
