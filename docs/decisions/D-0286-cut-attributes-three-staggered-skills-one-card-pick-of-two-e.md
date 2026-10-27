@@ -40,6 +40,35 @@ Read as rules:
 - **B. Skill passives.** "make skills give PASSIVE bonuses. for example, sword and shield gives passive +30% HP."
 - Claude's lean: **B**. One step from skill to effect, read on the skill itself ("Weapon and Shield: +30% max HP"), priced on the budget so skills stay even; per-merc variety comes from traits (Strong, Lucky, Tough) and skill stars. A keeps rolled stats and race's +1 / −1 at the cost of a second layer (skill → stat → effect) and a stat-to-damage link, small and static but still a link to balance.
 
+**Designer's pick (2026-10-27): A, static attributes, for now.** "Let's keep attributes for now. If it doesnt work ill switch to turning it off." So the "No attributes" rule above becomes: attributes stay, rolled at recruitment (5–15, race +1 / −1), **never grow**, and **no longer scale card coins**; each has a passive, and battle skills add to them. Talents and the level-up stat pick still go. The fallback is B.
+
+## Rework plan (recorded 2026-10-27, not started)
+
+1. **Attribute effects** (first; Claude's proposal below, the designer rules).
+2. **Skill attribute bonuses:** a table, every battle skill giving a set bonus from its theme (designer: "two handed gives +4 STR, sword and board gives +1 str and +3 con"); Claude drafts from the skill themes, the budget checks no skill gains more than another.
+3. **Skills and cards:** three staggered skills, the pairs of 8 per skill (the open questions below).
+4. **Engine (Claude's):** card coins from the skill level alone (sized so damage still grows by level); attribute passives; talents, the stat pick and two-attribute coins cut; HP and speed from the new rules; checks.
+5. **AI calls:** the recruit call deals 3 battle skills (no Lv 3 offer); the abilities call picks 8 and pairs them.
+6. **GUI and text UI:** the level-up pick of two cards; the merc sheet shows each attribute with its sources (roll, race, skills) and its effect.
+7. **Balance bench** on player-built squads (v4-scope owed item 2), then play. If attributes still don't work, switch to B.
+
+## Attribute effects: Claude's proposal (to rule)
+
+Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every passive counts from 10 and is sized so the usual range moves its number by about ±15–30%. Each attribute has **one fight effect**, and **checks flip attribute + skill level** (the attribute alone untrained), which is where the roleplay shows.
+
+| attr | fight effect (per point from 10, reduced below) | outside fights |
+|---|---|---|
+| STR | +3% Physical and Chaos damage (designer's example) | Athletics-type checks |
+| INT | +3% Fire, Frost and Lightning damage | +3% merc XP (kept) |
+| DEX | speed: +1 speed coin per 2 points | Thievery-type checks |
+| CON | +4% max HP (today 10%, sized for growth to 20) | Survival-type checks |
+| CHA | +3% healing, shields and stress relief given | quest gold, summed over the squad (kept) |
+| LUK | +1 heads point on every coin (50% at 10) | none |
+
+- STR and INT split damage by type, so a fire mage wants INT and an axe wants STR, without coins tied to stats.
+- CHA becomes the support stat (healers and Leadership); CON the tank stat with Weapon and Shield's bonus.
+- What a check skill's attribute is stays as today's table (each check skill names one).
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
