@@ -71,6 +71,10 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 **Designer's starting suggestions (2026-10-27):** "STR: +10% chaos/physical damage. INT: +10% elemental damage. CHA: +10% heal/shield. CON: +10% HP. LUK: +x% coin flip chance. DEX: speed tiers". Same mapping as Claude's table. Open: whether +10% is per point from 10 (STR 5–19 then spans −50% to +90%, a roll alone nearly triples damage between two mercs) or a smaller step; DEX as speed tiers (bands of DEX, each a set speed, read at a glance); LUK's step (Claude: +1 heads point a point, 45–59%).
 
+**Designer (2026-10-27): "ok how about 5%? attributes generally run from 7 to 19. we want tanks to be tankier than non tanks though."** Working: **5% a point from 10** (7 → −15%, 19 → +45%). Tanks: Darkest Dungeon's base HP runs about 31–35 for its front tanks (Crusader, Man-at-Arms, Leper) against about 17–24 for back-rank and support heroes (Antiquarian, Occultist, Jester, Plague Doctor, Vestal), so a tank has about **1.5× a typical non-tank's HP** (2× at the extremes), and tanks lean on Guard, Block and Taunt cards on top. At 5%, a tank skill's CON bonus has to be big (+4 to +5) to reach that: CON 17 (+35%) against a damage dealer's CON 8 (−10%) is 1.5×.
+
+**Designer: "i think we can also remove some skills that doesnt work."** A step before the skill bonus table: the designer cuts skills from the list. **Two or three battle skills** is open (the goal is 12 battle cards either way: three skills × 4 cards at skill levels 0, 3, 6, 9; or two skills × 6 cards, at levels 0, 2, 4, 6, 8, 10, staggered 0 and 1 so each level still gives one pick).
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
