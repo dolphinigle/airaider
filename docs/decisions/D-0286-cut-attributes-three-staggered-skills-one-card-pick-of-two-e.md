@@ -75,6 +75,8 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 **Designer: "i think we can also remove some skills that doesnt work."** A step before the skill bonus table: the designer cuts skills from the list. **Two or three battle skills** is open (the goal is 12 battle cards either way: three skills × 4 cards at skill levels 0, 3, 6, 9; or two skills × 6 cards, at levels 0, 2, 4, 6, 8, 10, staggered 0 and 1 so each level still gives one pick).
 
+**Skills cut (designer, 2026-10-27): "doesnt work: Executioner, retaliation, precision, concentration".** 31 battle skills become 27: 8 weapon styles, 5 magic, 3 fighting styles (Berserk, Stealth, Dirty Fighting), 2 defense (Defender, Survivor), 7 support, 2 exclusive. Their mechanics stay where other skills use them (Riposte on Single Weapon, low-HP payoffs, heads tokens); their cards leave the deals; the budget's Executioner reach rule goes with it.
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
