@@ -57,12 +57,12 @@ Damage order and how tokens enter it: D-0203 → D-0205 (quests.md, Fights).
 | 🔰 Ward | stops the next bad token or stack that would land | — | when it stops one | — |
 | 💫 Stun | skips the turn (cap 1) | — | ⏱ | — |
 | ⏩ Haste / ⏪ Slow | acts first / last | — | ⏱ | each other |
-| 🔥⬇ Fire Vulnerability (one per damage type) | −50% Defense for that type, can go below 0 | −75% (D-0228) | ⏱ | — |
+| 🔥⬇ Fire Vulnerability (one per damage type) | −30% Defense for that type, can go below 0: it lets hits of that type still get through a resistant foe, not a stronger Vulnerable (designer, 2026-10-28, D-0286 proposed; built: −50%) | −45% (built: −75%, D-0228) | ⏱ | — |
 | 🩸⬇ Festering | −50% DoT resistance, can go below 0 | −75% (D-0228) | ⏱ | — |
 | 🪦 Deathward | prevents the injury for reaching Death's Door; can't be gained on Death's Door (cap 1, no expiry) | — | reaching Death's Door | — |
 | 💔 Grievous | healing received −50% (shields unaffected); almost only foes give it (D-0207) | −75% | each heal received, Regen ticks included | — |
 
-**Every token that changes a number sits near 50% in value** (D-0228): +50% damage, −50% damage taken, a 50% dodge or miss, +50% crit chance; Blessed and Cursed a bit lower (±20 heads points), since they work on every flip (D-0229); heads bonuses add up (Blessed 20 + a Cursed target 20: 50 → 90%, cap 95%, D-0230); a plus tier is 1.5×, except Keen+ (a sure crit, D-0226). Haste and Slow change order, not a number, and stay as they are.
+**Every token that changes a number sits near 50% in value** (D-0228): +50% damage, −50% damage taken, a 50% dodge or miss, +50% crit chance; Blessed and Cursed a bit lower (±20 heads points), since they work on every flip (D-0229); a type Vulnerability −30%, since it is for breaking through a resistant foe (D-0286 proposed); heads bonuses add up (Blessed 20 + a Cursed target 20: 50 → 90%, cap 95%, D-0230); a plus tier is 1.5×, except Keen+ (a sure crit, D-0226). Haste and Slow change order, not a number, and stay as they are.
 
 A token's potency, if it has one, is fixed by the skill; only a stack's potency is coin-rolled (D-0178, D-0184 → D-0187).
 
