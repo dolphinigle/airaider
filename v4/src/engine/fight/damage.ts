@@ -4,7 +4,7 @@ import { P } from '../params';
 import * as R from '../rng';
 import type { Ability, Condition, DamageType, HitSpec, Stat, Unit } from '../types';
 import {
-  alive, attrValue, ceil, clamp, emit, hasState, hasTok, lineUnits, occupies, order, rankOf, setOrder, stackSum, stat, tokPot, type Ctx,
+  BAD_STACKS, BAD_STATES, BAD_TOKENS, alive, attrValue, ceil, clamp, emit, hasState, hasTok, lineUnits, occupies, order, rankOf, setOrder, stackSum, stat, tokPot, type Ctx,
 } from './core';
 import { H } from './hooks';
 import { SKILLS } from '../data/abilities';
@@ -222,7 +222,10 @@ export function die(c: Ctx, u: Unit, src: Unit | null, direct: boolean): void {
   for (const x of Object.values(c.f.units)) for (const s of [...x.states]) if (s.kind === 'guarded' && s.source === u.id) endState(c, x, 'guarded');
   if (u.side === 'foe' && direct) {
     // D-0171 → D-0174: the corpse holds the rank at 25% of max HP; a non-direct kill leaves none
+    // the corpse keeps its bad statuses, its ailments ticking once a round (designer 2026-10-27, as Darkest Dungeon); its buffs go
+    const keep = { tokens: u.tokens.filter(t => BAD_TOKENS.has(t.kind)), states: u.states.filter(s => BAD_STATES.has(s.kind)), stacks: u.stacks.filter(s => BAD_STACKS.has(s.kind)) };
     clearAll(u);
+    Object.assign(u, keep);
     u.corpse = true;
     u.hp = Math.max(1, ceil(P.corpseHpShare * u.maxHp));
     u.resist = { ...u.resist, defense: { Physical: 0, Fire: 0, Frost: 0, Lightning: 0, Chaos: 0 } };
@@ -235,6 +238,7 @@ export function die(c: Ctx, u: Unit, src: Unit | null, direct: boolean): void {
 }
 export function clearCorpse(c: Ctx, u: Unit): void {
   u.corpse = false; u.hp = 0;
+  clearAll(u);
   setOrder(c.f, u.side, order(c.f, u.side).filter(id => id !== u.id));
   emit(c, { t: 'corpse', unit: u.id, gone: true, text: `${u.name}'s corpse is cleared; the line closes up.` });
 }

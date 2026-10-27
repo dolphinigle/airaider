@@ -175,6 +175,7 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-26 (designer keeps the name Empowering; Claude's numbers): the Empowering and Blessing mods give a 60-point token, so they pay 50% less healing (D-0232: price − 10) and ride only on a heal; they rode free on buff cards and paid only 30% on heals.
 - 2026-10-27, D-0285 (designer): tickets and materials can be sold at the Merchant (owed item 5, not built yet).
 - 2026-10-27 (designer ask, built by Claude): rename a merc (✎ on the merc sheet; CLI `rename <merc #> <name>`; a late AI answer keeps the player's name); the squad pick shows each merc's details (ⓘ).
+- 2026-10-27 (designer): a foe's corpse keeps its bad statuses; its ailments tick once a round and can clear it.
 - 2026-10-27 (designer): the formation resets after each quest fight to the order the player set (embark, between-node swaps).
 - 2026-10-27 (designer ask, built by Claude): rank pips light by how many equipped cards work from each rank, a ring at 4 (Darkest Dungeon); a board check's tooltip names who in the roster has its skill, with pass odds (the text UI prints it under each quest).
 - 2026-10-27, D-0284 (designer): Dread is foe-only; the Terrifying mod is cut; stress does nothing to foes (a foe with Dread loses nothing).

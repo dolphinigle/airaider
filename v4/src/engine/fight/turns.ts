@@ -23,6 +23,8 @@ export function startRound(c: Ctx): void {
   if (f.round >= P.roundCap) { endFight(c, 'loss', 'The fight drags on too long; the squad falls back.'); return; }
   f.round++;
   emit(c, { t: 'round', round: f.round, text: `── Round ${f.round} ──` });
+  for (const u of order(f, 'foe').map(id => f.units[id]!)) if (u.corpse && u.stacks.some(s => AILMENTS.has(s.kind))) tickStacks(c, u); // a corpse's ailments: once a round, at its start (no turns)
+  if (f.result) return;
   const entries: { id: string; g: number; s: number; merc: boolean; dex: number; r: number }[] = [];
   for (const side of ['merc', 'foe'] as const) for (const u of alive(f, side)) {
     let s: number;
@@ -162,7 +164,7 @@ export function tickStacks(c: Ctx, u: Unit): void {
   const top = ail.reduce((a, s) => (s.potency > a.potency ? s : a));
   // one hit for all ailments: on Death's Door one injury (D-0196); a DoT kill leaves no corpse (D-0171 → D-0174)
   applyDamage(c, null, u, tot, { type: top.kind === 'bleed' ? 'Physical' : top.kind === 'poison' ? 'Chaos' : 'Fire', direct: false, dot: true, label: '(ailments)', onDoor });
-  if (!u.dead) for (const k of ['bleed', 'poison', 'burn'] as const) countDown(c, u, k);
+  if (!u.dead || u.corpse) for (const k of ['bleed', 'poison', 'burn'] as const) countDown(c, u, k);
 }
 /** D-0281 Dread, each of the holder's turns (stunned ones too): a merc gains its stress; a foe has no stress, so it loses nothing (D-0284) */
 export function tickDread(c: Ctx, u: Unit): void {
