@@ -7,6 +7,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 - **Tokens** change one event. They have a count of copies; each trigger spends one.
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1. Each application is its own instance; they never merge (D-0195).
 - **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth, Root, Dread (foe-only). No copies, no cap; giving one again keeps the longer duration.
+- **Lasting buffs** (designer, 2026-10-28, D-0286 proposed; not built): small buffs that last the whole fight and never expire (Leadership and Performance; Claude's draft: Valor +10% damage, Resolve −10% damage taken, Composure −25% stress gained; up to 5 copies each). Their own kind, not tokens: a card that gives one is usable once or twice a fight at most. Strong in boss fights, weak in skirmishes.
 - **Shields are not statuses:** a layer of HP above HP.
 - **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (built: the holder's damaging actions; the rework: the direct hits taken). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
 
