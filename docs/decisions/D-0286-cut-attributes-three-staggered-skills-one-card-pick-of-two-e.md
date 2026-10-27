@@ -107,6 +107,10 @@ Claude offered a split by how a merc wins (STR how hard you hit, INT how well yo
 
 **Core identities (designer, 2026-10-27):** "Direct damage is strong against low hp enemies in general, while ailments is stronger against either high hp enemies, or low hp enemies with blocks and other damage mitigations." "ailments is weak vs enemies with wards and stuffs -- some enemy mods should give wards / blocks at start, some enemy TYPES start with block/wards." So STR (direct) finishes low-HP foes and loses to Block, Dodge and shields; INT (ailments) grinds high-HP foes and gets past Block, and loses to Ward. Foes force the mix (enemies.md). Claude's draft of every skill's points, identity, gap and synergies: the page "Battle Skill Identities" (https://claude.ai/artifact/JzcML5WDJJKdi7LcsnwM9K), under review.
 
+**Skill rulings (designer, 2026-10-27), one skill at a time on the page:**
+- **Two-handed: STR 4.** "Heavy hits, cleaves, attacks with drawbacks, armor break, stun", plus knock-backs ("two handed should ALSO knock back enemies"), and "MINOR bleed like a small number of skills do bleed" on bladed cards. Every skill states its ranks (Two-handed is used from 1–2 and hits 1–2). Knock-backs roll against Move resistance, which mercs and foes already have (D-0207).
+- **The AI's card list marks each card blunt or bladed** (designer: "Stun and Armor break are more for blunt weapons, cleaves are more for bladed weapons"), so the AI's picks fit the weapon it names; Claude extends it to other skills' weapon kinds (spear vs halberd).
+
 **Next, after the compact:** redo every battle skill's 4 attribute points, the skills' identities and the attribute choices against these new rules.
 
 ## Open for the designer
