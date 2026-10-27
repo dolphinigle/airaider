@@ -8,7 +8,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1. Each application is its own instance; they never merge (D-0195).
 - **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth, Root, Dread (foe-only). No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
-- **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (the holder's damaging actions). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
+- **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (built: the holder's damaging actions; the rework: the direct hits taken). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
 
 ## Landing (D-0178)
 
@@ -106,7 +106,7 @@ Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked
 | ☠ Poison | Chaos | potency damage |
 | 🔥 Burn | Fire | potency damage |
 | ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then it ends; no count; every Shocked instance is cashed by that hit (D-0195; designer 2026-10-28, D-0286 proposed: still no count, the next hit only; its bonus is part of the hit, so the hitter's Strength multiplies it; delayed, so its potency runs higher than a hit's); the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0195) |
-| ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
+| ❄ Chilled, reworked as ❄ **Frostbite** | Frost | **the rework (designer, 2026-10-28, D-0286 proposed; not built):** a Shocked that lasts 3 hits: each direct hit the holder takes deals +potency, then count −1 (count 3). Its bonus is part of the hit (the hitter's Strength multiplies it; never a Death's Door injury of its own). Shocked bursts once, for fast fights against low-HP foes; Chilled pays over 3 hits, for high-HP foes, and pays most with many hitters and area attacks (one count from each foe hit). Slow comes from Frost's cards, not from Chilled. **Built:** when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
 **Ailments** are the damage stacks: Bleed, Poison, Burn. **On Death's Door a tick is a hit** (D-0196): all ailments tick once together, so one injury per action; Regen heals first.
