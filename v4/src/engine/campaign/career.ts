@@ -228,3 +228,11 @@ export function passChance(n: number, p: number, t: number): number {
   }
   return Math.min(1, sum);
 }
+/** who in the roster has a check's skill, with their pass odds on a quest (the board's check line, GUI tooltip and text UI) */
+export function checkWho(roster: Unit[], level: number, star: number, skill: string): string {
+  const need = checkNeed(level, star), pct = (u: Unit): number => Math.round(passChance(checkCoins(u, skill), checkHeads(u), need) * 100);
+  const alive = roster.filter(u => !u.dead), has = alive.filter(u => skillLevel(u, skill)).sort((a, b) => pct(b) - pct(a));
+  if (has.length) return `Has ${skill}: ${has.map(u => `${u.name} (Lv ${skillLevel(u, skill)}, ${pct(u)}%)`).join(', ')}`;
+  const best = [...alive].sort((a, b) => pct(b) - pct(a))[0];
+  return `No one in the roster has ${skill}${best ? `; untrained, ${best.name} has the best odds (${pct(best)}%)` : ''}`;
+}

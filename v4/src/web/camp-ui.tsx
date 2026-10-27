@@ -1,6 +1,6 @@
 // Shared campaign UI pieces: portraits and figures in three poses, bars, quest cards, the roster bar. Display only.
 import { useEffect, useState, type CSSProperties, type DragEvent, type ReactNode } from 'react';
-import { levelsReady, skillWithAttr, xpToNext } from '../engine/index';
+import { checkWho, levelsReady, skillWithAttr, xpToNext } from '../engine/index';
 import type { Campaign as Camp, Choice, Quest, QuestRun, Ticket, Unit } from '../engine/types';
 import { FAMILY_EMOJI } from '../engine/text';
 import { FAMILY_COLOR, loadManifest, spriteTint, type Manifest } from './look';
@@ -98,7 +98,7 @@ export function QuestCard({ q, camp, run, reserved, children, compact }: { q: Qu
         {nodes.map((n, i) => (
           <span key={i} className="qc-node-wrap">
             {i > 0 && <span className="qc-dash">─</span>}
-            <span className={`qc-node ${n.hidden ? 'hidden' : ''} ${n.done ? 'done' : ''} ${n.now ? 'now' : ''} ${q.nodes[i]!.kind === 'check' && !n.hidden ? 'check' : ''}`} title={nodeTip(q, i, n)}>
+            <span className={`qc-node ${n.hidden ? 'hidden' : ''} ${n.done ? 'done' : ''} ${n.now ? 'now' : ''} ${q.nodes[i]!.kind === 'check' && !n.hidden ? 'check' : ''}`} title={nodeTip(q, i, n, camp)}>
               <span className="emo">{n.icon}</span>{n.ticket && <i className="qc-tix emo">🎟</i>}
             </span>
           </span>
@@ -165,12 +165,13 @@ export function weekBadge(camp: Camp, u: Unit): { text: string; cls: string } | 
 }
 
 /** a node's tooltip: what waits there and what it holds */
-function nodeTip(q: Quest, i: number, n: ReturnType<typeof nodeViews>[number]): string {
+function nodeTip(q: Quest, i: number, n: ReturnType<typeof nodeViews>[number], camp: Camp): string {
   const node = q.nodes[i]!;
   const what = n.hidden ? '??? Unknown: a fight or a check, revealed when the squad gets there'
     : node.kind === 'check' ? `${skillWithAttr(node.check!.skill)} check: the merc with the best odds flips coins; pass for a reward, fail for a cost`
     : node.kind === 'rest' ? 'Healing point: the squad heals to full HP' : node.kind === 'boss' ? 'Boss fight: the quest\'s end' : node.kind === 'room' ? 'Room: a fight against a full pack (4 ranks)' : 'Fight: a hallway pack (3 foes)';
-  return `${what}${n.ticket ? '\n🎟 holds a ticket' : ''}`;
+  const who = !n.hidden && node.kind === 'check' ? `\n${checkWho(camp.roster, q.level, q.star, node.check!.skill)}` : '';
+  return `${what}${who}${n.ticket ? '\n🎟 holds a ticket' : ''}`;
 }
 
 /** which ranks a merc's equipped attacks work from (display only, read from the cards): rank 4 left, rank 1 right, as on the field.

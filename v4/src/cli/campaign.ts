@@ -3,7 +3,7 @@
 
 import { FAMILIES } from '../engine/data/foes';
 import { TRAITS } from '../engine/data/traits';
-import { abilityEstimate, abilitySkillText, coinBreakdown, modLabel, skillAttrText, skillWithAttr, beneath, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelOffer, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
+import { abilityEstimate, abilitySkillText, coinBreakdown, modLabel, skillAttrText, skillWithAttr, beneath, checkWho, checkCoins, checkHeads, checkNeed, deedText, kitCoinCap, passChance, levelsReady, levelOffer, levelUpPicks, pickOffer, roman, skillLevel, squadSize, xpToNext } from '../engine/index';
 import type { BuildingKey, Campaign, Choice, GameState, Kit, Quest, QuestRun, Rank, Unit } from '../engine/types';
 import { FAMILY_EMOJI, NODE_EMOJI, SKILL_EMOJI } from '../engine/text';
 import {
@@ -110,8 +110,9 @@ export function renderCampaign(state: GameState, cs: Choice[]): string {
       out.push(...roster(camp, u => actionTag(camp, u) || (u.dead ? '' : '  · rests')));
       out.push(`WEEK ACTIONS (non-goers): rest −${P.camp.rest} stress free · ⚕ Infirmary ${slots(camp, 'Infirmary')} beds · 🍺 Tavern ${slots(camp, 'Tavern')} seats`);
       out.push('THE BOARD');
-      camp.board.forEach((q, i) => out.push(...questCard(q, camp, `[${q.slot ?? i + 1}]`)));
-      if (camp.reserve) out.push(...questCard(camp.reserve, camp, '[R]').map((l, i) => (i === 0 ? l + ' · RESERVED' : l)));
+      const who = (q: Quest): string[] => q.nodes.filter(n => n.check && !n.hidden).map(n => `    ${SKILL_EMOJI[n.check!.skill] ?? '🎲'} ${checkWho(camp.roster, q.level, q.star, n.check!.skill)}`); // the GUI's check tooltip
+      camp.board.forEach((q, i) => out.push(...questCard(q, camp, `[${q.slot ?? i + 1}]`), ...who(q)));
+      if (camp.reserve) out.push(...questCard(camp.reserve, camp, '[R]').map((l, i) => (i === 0 ? l + ' · RESERVED' : l)), ...who(camp.reserve));
       else out.push('[R] (no reserved quest)');
       if (camp.tickets.length) out.push('TICKETS: ' + camp.tickets.map(t => `${t.kind} ≥${stars(t.star)}${t.level ? ' Lv ' + t.level : ''}`).join(', '));
       break;
