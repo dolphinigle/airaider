@@ -6,7 +6,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 
 - **Tokens** change one event. They have a count of copies; each trigger spends one.
 - **Stacks** repeat, written potency × count (🩸 3×3). Each trigger does the potency, then count −1. Each application is its own instance; they never merge (D-0195).
-- **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth, Dread (foe-only). No copies, no cap; giving one again keeps the longer duration.
+- **States** last a number of the holder's turns set by the skill and work every time their trigger comes up: Riposte, Marked, Taunt, Guarded, Stealth, Root, Dread (foe-only). No copies, no cap; giving one again keeps the longer duration.
 - **Shields are not statuses:** a layer of HP above HP.
 - **Stacks tick each time the holder acts**, before the action (a stunned turn counts; a boss with two actions ticks twice), except Shocked (the next direct hit taken) and Chilled (the holder's damaging actions). Tokens marked ⏱ go at the holder's turn start (D-0170 → D-0194). All clear at fight end.
 
@@ -24,7 +24,7 @@ Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeo
 | **DoT** | Bleed, Burn and Poison potency, added to the type's Defense | 0%; rare (designer) |
 | **Debuff** | the chance of every bad token except Stun | 10% |
 | **Stun** | the chance to stun; consecutive stuns get harder (working: +50% after each stun until the unit acts) | 10%; bosses 50% |
-| **Move** | the chance of a forced move (push, pull) | 10% (working); Immovable and Grappled 100% (D-0207) |
+| **Move** | the chance of a forced move (push, pull) | 10% (working); Immovable and Grappled 100% (D-0207); Root stops every move |
 
 **Debuff, Stun and Move resistance vary from foe to foe** (designer, 2026-10-27: "the resistance varies monster to monster. same as debuff res, stun res"), set in each foe's stat block for the bestiary rework; built today: a flat start for every unit (bosses 50% Stun). Mercs have all three too.
 
@@ -70,7 +70,7 @@ A token's potency, if it has one, is fixed by the skill; only a stack's potency 
 
 | token | skill | effect | spent |
 |---|---|---|---|
-| ✊ Grappled | Unarmed | can't be moved; grapple payoffs deal more or stun | ⏱ |
+| ✊ Grappled | Unarmed | can't be moved; grapple payoffs deal more or stun (built; the rework replaces it with the 🌳 Root state) | ⏱ |
 
 Added by the ability port (D-0204): 💥 **Empowered** (+50% power on the next action of any kind; + tier +75%; spent on use), 🔁 **Lingering** (the next action's stacks +1 count, tokens +1 copy, states +1 turn; spent on use), 🗣 **Echo** (the next action fires twice; spent on use).
 
@@ -91,6 +91,7 @@ Old names: Braced → Block; Emboldened, Empowered, Raging → Strength; Exposed
 | 😤 Vengeful | each attack it takes gives it 1 Strength (D-0204) |
 | 🤝 Guarded | the guard takes every attack meant for it; one guard at a time |
 | ⊕ Marked | mark payoffs deal more; a bad state (Debuff resistance, Ward); some payoffs end it |
+| 🌳 Root | can't move or be moved: no steps of its own, no push or pull, no swap; a bad state on a foe (Debuff resistance, Ward). Unarmed's Grapple roots the foe and the grappler (designer, 2026-10-28, D-0286 proposed; replaces ✊ Grappled, not built) |
 | 😱 Dread | **foes only give it, to mercs**: +4 stress at each of the holder's turns; a bad state (Debuff resistance, Ward). Stress does nothing to foes, so no merc card or mod gives it (D-0281 → D-0284) |
 
 ## Stack list (Claude's draft, E-0017; no extras on the damage stacks, D-0188 → D-0194)

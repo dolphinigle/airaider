@@ -34,8 +34,8 @@ export const VALUE = {
   plusOf: { keen: 1.8 } as Record<string, number>, // D-0226: Keen+ is a sure crit (about +90% damage at usual heads odds) against Keen's +50%
   // each turn; Riposte at 60% potency. D-0281 (d): Marked 35 like Guarded and Stealth ("a skill that marks 3 turns should just be that alone");
   // Taunt 20 → 10, so a card affords Taunt 3 rounds (+ its 1 Block, abilities.ts tauntRule) with a small hit or a self shield; Dread (stress each turn) as the rest
-  state: { guarded: 35, stealth: 35, marked: 35, taunt: 10, riposte: 20, leech: 15, steeled: 15, frostguard: 15, vengeful: 15, dread: 15 } as Record<string, number>,
-  stateNow: ['guarded', 'stealth', 'marked'] as string[], // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)"; D-0281 Marked) they work at once: no delay
+  state: { guarded: 35, stealth: 35, marked: 35, taunt: 10, riposte: 20, leech: 15, steeled: 15, frostguard: 15, vengeful: 15, dread: 15, root: 15 } as Record<string, number>,
+  stateNow: ['guarded', 'stealth', 'marked', 'root'] as string[], // Root (D-0286 proposed, Unarmed's Grapple) holds the foe from its next move at once; // (d: "guard should be 35 per turn, same for stealth (so by default 3 turns)"; D-0281 Marked) they work at once: no delay
   move: 30,                // (d) a push or pull on a foe; an ally moved or swapped
   moveRanks: { 1: 1, 2: 1.33, 3: 1.67 } as Record<number, number>, // D-0281 (d: "moving 2 ranks doesn't cost double, only slightly more"): a move of n ranks × this (pushes, pulls, ally steps, steps priced by a theme or out of position)
   // D-0281 (Claude, D-0282): your own fixed step that leaves the card's own ranks (from every rank it is used from) pays back: you can't use it again
