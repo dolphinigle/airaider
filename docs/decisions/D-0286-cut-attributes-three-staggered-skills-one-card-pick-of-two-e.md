@@ -109,7 +109,10 @@ Claude offered a split by how a merc wins (STR how hard you hit, INT how well yo
 
 **Skill rulings (designer, 2026-10-27), one skill at a time on the page:**
 - **Two-handed: STR 4.** "Heavy hits, cleaves, attacks with drawbacks, armor break, stun", plus knock-backs ("two handed should ALSO knock back enemies"), and "MINOR bleed like a small number of skills do bleed" on bladed cards. Every skill states its ranks (Two-handed is used from 1–2 and hits 1–2). Knock-backs roll against Move resistance, which mercs and foes already have (D-0207).
-  Its squad synergies: buffers (Strength on it), cards that pull foes forward, and cards that remove debuffs (its drawback attacks debuff itself).
+  Its squad synergies: buffers (Strength on it), cards that pull foes forward, cards that remove debuffs (its drawback attacks debuff itself), and defenders who protect it while it is Vulnerable.
+  Its key cards (designer): Cleave (from 1–2, hits foes 1 and 2), Uppercut Swing (from 1, hits 1, big damage, knocks the foe back 2, 2 Vulnerable on self), Wide Cleave (from 1, hits 1–3, steps self back 1), Sunder (from 1–2, hits 1–2, Physical vulnerability), Stun (from 1–2, hits 1–2, Stun).
+- **Single Weapon: STR 1 DEX 3 or STR 2 DEX 2** (designer); Claude's draft takes STR 1 DEX 3 (the fastest weapon), under review.
+- **The page shows ranks as Darkest Dungeon's circles**, and each skill lists its key cards.
 - **The AI's card list marks each card blunt or bladed** (designer: "Stun and Armor break are more for blunt weapons, cleaves are more for bladed weapons"), so the AI's picks fit the weapon it names; Claude extends it to other skills' weapon kinds (spear vs halberd).
 
 **Next, after the compact:** redo every battle skill's 4 attribute points, the skills' identities and the attribute choices against these new rules.
