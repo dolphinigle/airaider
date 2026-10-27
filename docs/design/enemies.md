@@ -83,6 +83,10 @@ How foes are built, scaled, starred, modded, made into bosses and put into fight
   - Fodder gets no stars or mods.
 - Reward follows the measured threat.
 
+## Direct damage vs ailments (designer, 2026-10-27, D-0286 proposed; not built)
+
+Foes make a squad carry both kinds of damage: direct hits (STR) finish low-HP foes and lose to Block, Dodge and shields; ailments (INT) grind high-HP foes and low-HP foes behind Block, and lose to Ward. **Some foe mods give Ward or Block at the fight's start, and some foe types start with them** ("some enemy mods should give wards / blocks at start, some enemy TYPES start with block/wards"). For the bestiary rework.
+
 ## Kits (D-0118)
 
 - 2-3 abilities, including **one main attack sized to the role**.
