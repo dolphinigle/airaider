@@ -105,7 +105,7 @@ Each one triggers every time the holder acts (D-0191 → D-0194), except Shocked
 | 🩸 Bleed | Physical | potency damage |
 | ☠ Poison | Chaos | potency damage |
 | 🔥 Burn | Fire | potency damage |
-| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then it ends; no count; every Shocked instance is cashed by that hit (D-0195; the rework, designer 2026-10-28, D-0286 proposed: Shocked has a count, 2 where other ailments have 3, each direct hit taken cashes one; its bonus is part of the hit, so the hitter's Strength multiplies it; delayed, so its potency runs higher than a hit's); the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0195) |
+| ⚡ Shocked | Lightning | the **next direct hit** it takes deals +potency, then it ends; no count; every Shocked instance is cashed by that hit (D-0195; designer 2026-10-28, D-0286 proposed: still no count, the next hit only; its bonus is part of the hit, so the hitter's Strength multiplies it; delayed, so its potency runs higher than a hit's); the bonus is part of that hit, never a second hit, so it can't add a Death's Door injury (designer) (D-0190 → D-0195) |
 | ❄ Chilled | Frost | when the holder deals damage, each hit of that action is cut by the potency (not below 0), then count −1; Shocked reversed (D-0194) |
 | 💚 Regen | — | heals potency |
 
