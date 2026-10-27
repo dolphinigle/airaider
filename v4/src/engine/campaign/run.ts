@@ -45,7 +45,7 @@ export function depart(s: GameState, camp: Campaign, q: Quest, squad: string[], 
     if (inc) u.questStressInc = inc; else delete u.questStressInc;
   }
   const run: QuestRun = {
-    quest: q, squad: [...squad], at: 0, revealed: q.nodes.map(() => false), gold: 0, tickets: [], fightsWon: 0, checked: [], packs: {},
+    quest: q, squad: [...squad], formation: [...squad], at: 0, revealed: q.nodes.map(() => false), gold: 0, tickets: [], fightsWon: 0, checked: [], packs: {},
     goldInc: squadGoldInc(squad.map(id => byId(camp, id))), lines: [],
   };
   q.nodes.forEach((n, i) => { const k = fightKind(n.kind); if (k) run.packs[i] = pack(s, camp, q, k, q.star); });
@@ -152,7 +152,7 @@ function nodeDone(s: GameState, camp: Campaign, ev: GameEvent[]): void {
   else if (run.at >= q.nodes.length) finishQuest(s, camp, 'win', ev);
 }
 
-/** a quest fight ended: the goers carry HP, stress, injuries, Death's Door and deaths (D-0173); the formation stays as it ended */
+/** a quest fight ended: the goers carry HP, stress, injuries, Death's Door and deaths (D-0173); the squad goes back to the player's formation (designer 2026-10-27) */
 export function afterQuestFight(s: GameState, camp: Campaign, ev: GameEvent[]): void {
   const run = camp.run!, f = s.fight!;
   const units = Object.values(f.units).filter(u => u.side === 'merc');
@@ -165,7 +165,7 @@ export function afterQuestFight(s: GameState, camp: Campaign, ev: GameEvent[]): 
     if (was.career && JSON.stringify(was.career) !== JSON.stringify(u.career)) { n.career = was.career; rebuild(n); }
     camp.roster[i] = n;
   }
-  run.squad = [...line.filter(id => run.squad.includes(id)), ...run.squad.filter(id => !line.includes(id))];
+  run.squad = run.formation ? [...run.formation] : [...line.filter(id => run.squad.includes(id)), ...run.squad.filter(id => !line.includes(id))]; // an older save without one: as the fight ended
   const result = f.result;
   camp.endedFight = f; // its last frame stays viewable (the GUI's after-fight screen)
   s.fight = null;

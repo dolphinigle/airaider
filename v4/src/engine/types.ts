@@ -484,6 +484,7 @@ export interface QuestPack { units: Unit[]; templates?: Record<string, Unit>; te
 export interface QuestRun {
   quest: Quest;
   squad: string[];                   // goer ids, formation order (rank 1 first)
+  formation?: string[];              // the player's set order (embark, then between-node swaps): every fight ends back in it (designer 2026-10-27)
   at: number;                        // index of the next node
   revealed: boolean[];               // ??? nodes revealed early (a check's reveal)
   gold: number;                      // found so far

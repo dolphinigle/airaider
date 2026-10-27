@@ -144,6 +144,7 @@ export function campaignStep(state: GameState, cmd: Command, ev: GameEvent[]): v
     case 'reorder': {
       const sq = camp.run!.squad, a = sq.indexOf(cmd.a), b = sq.indexOf(cmd.b);
       [sq[a], sq[b]] = [sq[b]!, sq[a]!];
+      camp.run!.formation = [...sq]; // the new set order: fights end back in it
       ev.push({ t: 'info', text: `${camp.roster.find(u => u.id === cmd.a)!.name} and ${camp.roster.find(u => u.id === cmd.b)!.name} swap places.` });
       return;
     }
