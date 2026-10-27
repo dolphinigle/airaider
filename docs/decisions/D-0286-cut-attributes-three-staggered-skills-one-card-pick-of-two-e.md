@@ -77,6 +77,10 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 **Skills cut (designer, 2026-10-27): "doesnt work: Executioner, retaliation, precision, concentration".** 31 battle skills become 27: 8 weapon styles, 5 magic, 3 fighting styles (Berserk, Stealth, Dirty Fighting), 2 defense (Defender, Survivor), 7 support, 2 exclusive. Their mechanics stay where other skills use them (Riposte on Single Weapon, low-HP payoffs, heads tokens); their cards leave the deals; the budget's Executioner reach rule goes with it.
 
+**Designer (2026-10-27): "we can let str/int be 5%. but CON should be higher, maybe 8%. CHA also 5% i think."** Working: STR, INT, CHA 5% a point from 10; CON 8% (7 → −24%, 19 → +72%). The tank target then needs a smaller CON bonus: CON 16 (+48%) against CON 9 (−8%) is 1.6×.
+
+**Designer leans two battle skills:** "benefit of TWO is: (1) need less skills overall, and (2) allow team synergy more instead of self synergy." So: two battle skills, 6 cards each at skill levels 0, 2, 4, 6, 8, 10, the second skill one level behind the first so every merc level gives one pick of two; the AI picks 12 cards per skill and pairs them (every kit has 15+ bases); one of the two is a weapon or magic skill (the front-attack rule).
+
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
