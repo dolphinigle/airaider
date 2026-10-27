@@ -56,6 +56,7 @@ What the v4 prototype builds, what it leaves out, what it must still test, and t
 
 1. **Recruit skills, AI-picked vs engine-picked** (designer, 2026-10-24): build both behind a switch and compare recruits side by side (coherence, variety, readability). Today the AI picks from dealt offers (D-0104, D-0114).
 2. **A balance pass from play**, starting from these known items:
+   - (designer, 2026-10-27: "balancing is kinda a mess", record only, not fixing yet) **Short quests three battles long** (today 2–3, D-0249). **The balance sims use random squads and random inputs; players don't**: "i dont use random teams, i try to pick STR heroes that have str skills". The bench needs squads built the way a player builds them (stat-matched mercs and skills, sensible picks), not random draws;
    - attrition with no HP between fights: fight count, healing, boss size (findings);
    - the status numbers: token sizes, DoT potency at 25% of the hit, Lv 1 DoT rounding up 25%;
    - the ×1.6 sink scale (D-0264) was set while hiring still cost gold; with hiring free (D-0270) the Merchant must carry the sink: check its share in real play;
