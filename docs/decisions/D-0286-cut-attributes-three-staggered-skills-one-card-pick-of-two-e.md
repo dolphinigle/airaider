@@ -79,11 +79,11 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 **Designer (2026-10-27): "we can let str/int be 5%. but CON should be higher, maybe 8%. CHA also 5% i think."** Working: STR, INT, CHA 5% a point from 10; CON 8% (7 → −24%, 19 → +72%). The tank target then needs a smaller CON bonus: CON 16 (+48%) against CON 9 (−8%) is 1.6×.
 
-**Designer leans two battle skills:** "benefit of TWO is: (1) need less skills overall, and (2) allow team synergy more instead of self synergy." So: two battle skills, 6 cards each at skill levels 0, 2, 4, 6, 8, 10, the second skill one level behind the first so every merc level gives one pick of two; the AI picks 12 cards per skill and pairs them (every kit has 15+ bases); one of the two is a weapon or magic skill (the front-attack rule).
+**Designer leans two battle skills:** "benefit of TWO is: (1) need less skills overall, and (2) allow team synergy more instead of self synergy." So: two battle skills, 6 cards each; the AI picks 12 cards per skill and pairs them (every kit has 15+ bases); one of the two is a weapon or magic skill (the front-attack rule). **The count (Claude):** Lv 2 to Lv 10 is 9 level ups, so one pick a level gives 9 cards; 12 needs 3 at the start, with three skills one each, with two the main skill starts with 2 and the side skill with 1. Working for two: the main skill starts with 2 cards and picks at even merc levels (2, 4, 6, 8, 10), the side skill starts with 1 and picks at odd ones (3, 5, 7, 9): 7 + 5 = 12, one pick every level.
 
 ## Open for the designer
 
 1. The level-0 pair of each skill: does the player pick at hire, or the AI? (A weapon or magic skill's first pair would be two 0-cooldown attacks, so the front-attack rule holds.)
 2. Checks: base plus skill level, the base alone when untrained? (Fits the no-roll check idea, grand-plan item 10.)
 3. Which trait pairs replace the stats' jobs (working: Lucky / Unlucky heads, Tough / Frail HP, Quick / Sluggish speed, a gold pair), and whether HP and speed keep a base that grows by level.
-4. What race does once its +1 / −1 is gone: a race trait, or a lean on which traits roll.
+4. ~~What race does once its +1 / −1 is gone~~: **race keeps its +1 / −1** (designer, 2026-10-27: "race can keep the +1/-1 with this").
