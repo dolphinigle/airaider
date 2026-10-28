@@ -295,4 +295,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0286](D-0286-cut-attributes-three-staggered-skills-one-card-pick-of-two-e.md) | Cut attributes: three staggered skills, one card pick of two each level, traits replace stats | proposed | designer | 2026-10-27 |
 | [D-0287](D-0287-sprite-poses-base-attacking-with-skill-1-attacking-with-skil.md) | "Sprite poses: base, attacking with skill 1, attacking with skill 2, damaged, buffing" | proposed | designer | 2026-10-28 |
 | [D-0288](D-0288-quest-reward-tickets-carry-a-teaser-line.md) | Quest reward tickets carry a teaser line | proposed | designer | 2026-10-28 |
+| [D-0289](D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md) | v5 prototype: Loop Hero-style autobattles for squad picking per quest | proposed | designer | 2026-10-28 |
 <!-- index:end -->

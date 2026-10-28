@@ -23,6 +23,8 @@ Claude's plan; each step ends playable as text and playtested by playing. How to
 - **Claude's test servers use port 5199**; never start, stop or kill anything on 5174 or 3211 while the designer may be playing.
 
 
+7. **After v4: the v5 prototype tries Loop Hero-style autobattles** (designer, 2026-10-28, D-0289 proposed): three skills a merc (one basic, two cooldown skills with conditions), autobattle stats, squads picked per quest (undead → holy damage) instead of one squad for everything.
+
 Rulings made during the build: a new decision, plus a line in v4-scope's "Changed during v4". Build playtests: E-0018.
 
 ## Waiting on the designer
