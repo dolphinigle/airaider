@@ -6,7 +6,7 @@ What a merc is made of (stats, skills, talents, level) and how they grow.
 
 **Percent effects use Path of Exile wording (D-0082):** *increased/reduced* add together into one multiplier; each *more/less* multiplies on its own. Final = base × (1 + Σ increased − Σ reduced) × Π(1 ± more/less).
 
-Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); a status with potency always lands and its potency comes from its own flip (D-0255); one without lands on a pure % (D-0115 → D-0178). Foes scale by HP.
+Six stats, each a number of **coins**, about **10 → 20** over a career. Checks and attacks flip **attribute + skill level** (D-0069); a status with potency always lands (D-0286 proposed: ailments on a shown % against Ailment resistance) and its potency comes from its own flip (D-0255); one without lands on a pure % (D-0115 → D-0178). Foes scale by HP.
 
 Each stat also has a small **passive**, counted from **10 = no effect**: above helps, below hurts (D-0081):
 
