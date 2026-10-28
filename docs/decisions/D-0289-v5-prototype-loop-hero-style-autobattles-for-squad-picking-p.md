@@ -29,6 +29,7 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 - **Skills run on timed cooldowns** (3s, 6s, 9s) and fire on their own as soon as they are ready.
 - **One quest a week.** The board offers a few (three); the squad goes on one.
 - **Mercs keep v4's traits and skills**, and skills also cover home work (Mining) (designer, 2026-10-28).
+- **v4's star system probably continues** (designer, 2026-10-28: "i like the star system from v4"): a merc's star, skill stars that set mod odds, and trait stars as rarity (design/mercs.md §Stars).
 - **Captives and relics are planned for v5** (designer, 2026-10-28). Captives take over home jobs as the game goes on. Early on, a few miners are enough, and mercs mine on their idle weeks. Later, mercs are worth more in the field, so the player brings back captives to work the mines instead. What relics do is open.
 - **A quest is a series of battles and skill checks** (designer, 2026-10-28), so the squad needs answers for both the fights and the checks.
 - **Mercs who stay home work jobs** at the homebase, which is probably a grid: a quarry worker mines Building Material that week. A merc benched for a bad match-up still earns.
