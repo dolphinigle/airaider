@@ -1,0 +1,402 @@
+<title>Battle Skill Identities</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a rules strip (attribute legend + totals), filters, then skill cards grouped by family; builds and open questions at the end. */
+:root {
+  --bg: #eef0f2; --panel: #ffffff; --ink: #1d2329; --muted: #5d6873; --line: #d5dae0; --accent: #7a2e2e;
+  --str: #b23a3a; --dex: #2f8a4c; --int: #2f62b5; --cha: #b88a12; --con: #8a5a2b; --luk: #7a45a8;
+  --chip: #e3e7eb;
+  --display: "Grenze", Georgia, serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191d; --panel: #1e242a; --ink: #e4e8ec; --muted: #9aa5b0; --line: #333c45; --accent: #e08a7a;
+  --str: #e26a5e; --dex: #5fc27f; --int: #6f9cf0; --cha: #e5bd4a; --con: #c9925a; --luk: #b585e6; --chip: #2a3138; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191d; --panel: #1e242a; --ink: #e4e8ec; --muted: #9aa5b0; --line: #333c45; --accent: #e08a7a;
+  --str: #e26a5e; --dex: #5fc27f; --int: #6f9cf0; --cha: #e5bd4a; --con: #c9925a; --luk: #b585e6; --chip: #2a3138; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 64px; }
+main { max-width: 1180px; margin: 0 auto; display: grid; gap: 28px; }
+h1 { font: 600 40px/1.05 var(--display); margin: 0; letter-spacing: .01em; }
+h2 { font: 600 26px/1.1 var(--display); margin: 0 0 10px; text-wrap: balance; }
+h3 { font: 600 20px/1.1 var(--display); margin: 0; }
+.lede { color: var(--muted); max-width: 72ch; margin: 6px 0 0; }
+.lede b { color: var(--ink); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
+.legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.leg { display: grid; gap: 2px; padding: 8px 10px; border-radius: 4px; background: var(--chip); border-left: 4px solid var(--c); min-width: 0; }
+.leg b { font: 500 13px var(--mono); color: var(--c); }
+.leg span { font-size: 13px; }
+.leg i { font-style: normal; color: var(--muted); font-size: 12px; }
+.totals { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.totals b { font: 500 13px var(--mono); }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.filters span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; margin-right: 4px; }
+.filters button { font: 500 13px var(--body); border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.filters button:focus-visible, .q:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.family { display: grid; gap: 12px; }
+.family > header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.family > header p { margin: 0; color: var(--muted); font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+.skill { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.skill.dim { opacity: .28; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.role { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 1px 6px; }
+.pts { display: flex; gap: 3px; align-items: center; }
+.pt { width: 30px; height: 20px; border-radius: 3px; background: var(--c); color: var(--panel); font: 500 11px/20px var(--mono); text-align: center; }
+.ruled { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--panel); background: var(--dex); border-radius: 3px; padding: 1px 6px; }
+.skill.isruled { border-color: var(--dex); }
+.rkrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.dots { display: inline-flex; align-items: center; gap: 0; flex: none; }
+.dots .own, .dots .foe { display: inline-flex; align-items: center; gap: 3px; }
+.dots .foe { gap: 0; }
+.dots .sep { width: 1px; height: 14px; background: var(--line); margin: 0 6px; }
+.d { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--line); box-sizing: border-box; display: inline-block; }
+.d.on { background: var(--cha); border-color: var(--cha); }
+.d.hit { background: var(--str); border-color: var(--str); }
+.d.minor { opacity: .4; }
+.gap { width: 3px; display: inline-block; }
+.ln { width: 3px; height: 3px; background: var(--str); display: inline-block; }
+.abs { display: grid; gap: 5px; padding: 8px 10px; background: var(--chip); border-radius: 4px; }
+.ab { display: grid; grid-template-columns: max-content 1fr; gap: 10px; align-items: center; font-size: 13px; }
+.ab span { color: var(--muted); }
+.tag { font: 500 10px var(--mono); font-style: normal; text-transform: uppercase; letter-spacing: .08em; color: var(--ink); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; margin-left: 4px; white-space: nowrap; }
+.split { font: 500 12px var(--mono); color: var(--muted); }
+.id { margin: 0; font-weight: 500; }
+dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 10px; font-size: 13px; }
+dt { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding-top: 2px; }
+dd { margin: 0; min-width: 0; }
+dd ul { margin: 0; padding-left: 16px; }
+.note { font-size: 12px; color: var(--accent); }
+.sk { font-weight: 600; }
+.core { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.core .panel { border-top: 4px solid var(--c); display: grid; gap: 6px; align-content: start; }
+.core p { margin: 0; font-size: 13px; }
+.core small { font: 500 12px var(--mono); color: var(--c); margin-left: 6px; }
+.lean { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--c); }
+.builds { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.build { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 6px; }
+.build .pair { color: var(--muted); font-size: 13px; }
+.stats { display: flex; flex-wrap: wrap; gap: 4px; }
+.stat { font: 500 12px var(--mono); padding: 1px 6px; border-radius: 3px; background: var(--chip); color: var(--c); }
+.build p { margin: 0; font-size: 13px; }
+ol.qs { margin: 0; padding-left: 20px; display: grid; gap: 10px; max-width: 80ch; }
+ol.qs b { font-weight: 600; }
+@media (max-width: 420px) { h1 { font-size: 32px; } .grid { grid-template-columns: 1fr; } }
+</style>
+
+<main>
+  <header>
+    <h1>Battle Skill Identities</h1>
+    <p class="lede">Rank circles read as in Darkest Dungeon: gold is where the merc stands to use it (ranks 4 to 1, left to right), red is the foe ranks it hits (1 to 4); a faded circle is a minor rank, where it still works but weaker; a line joins foes one card hits together. Claude's draft for D-0286, for the designer to rule on. Each of the <b>27 battle skills</b> gives <b>3 attribute points</b> and has a team role, a gap it leaves for teammates (ruling 9) and example synergies. A merc has <b>2 battle skills</b>, and one of them is a weapon or magic skill. "In the squad" names the teammates it works with. The card redesign comes after this, and the identities here steer it.</p>
+  </header>
+
+  <section class="panel" aria-label="Attribute rules">
+    <p class="note" style="margin:0 0 8px">Shields (HP absorbs) are out of the kits: they made fights too easy and healers useless (your ruling). CHA now scales heals only; Frost and Defender lost their CHA point.</p>
+    <h2>What a point does (from 10)</h2>
+    <div class="legend" id="legend"></div>
+    <div class="totals" id="totals"></div>
+  </section>
+
+  <section aria-label="Core identities">
+    <h2>Core identities: direct damage vs ailments</h2>
+    <div class="core">
+      <div class="panel" style="--c:var(--str)"><h3>Direct damage <small>STR</small></h3>
+        <p>Lands at once. <b>Strong against low-HP foes</b>: it finishes them before they act again.</p>
+        <p>Weak against foes with Block or Dodge, which eat the hit.</p></div>
+      <div class="panel" style="--c:var(--int)"><h3>Ailments <small>INT</small></h3>
+        <p>Bleed, burn, poison, Shocked's cash-in. <b>Strong against high-HP foes</b>, since the ticks keep paying, and against <b>low-HP foes behind Block</b> or other mitigation.</p>
+        <p><b>Weak against Ward</b> and anything else that stops stacks landing.</p></div>
+      <div class="panel" style="--c:var(--accent)"><h3>Foes force the mix</h3>
+        <p>Some foe mods give Ward or Block at the fight's start, and some foe types start with them. So a squad wants both kinds of damage, and a merc's two skills choose its lean.</p>
+        <p class="note">Recorded for the bestiary rework (your ruling).</p></div>
+    </div>
+  </section>
+
+  <div class="filters" role="group" aria-label="Show skills giving">
+    <span>Highlight</span>
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+  </div>
+
+  <div id="families" style="display:grid;gap:28px"></div>
+
+  <section>
+    <h2>Sample mercs</h2>
+    <p class="lede" style="margin:0 0 10px">The skill points alone, on a roll of 10 with no race or trait. The class name is flavor the AI writes (ruling 4).</p>
+    <div class="builds" id="builds"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Open questions</h2>
+    <ol class="qs">
+      <li><b>CHA on token buffers.</b> Leadership, Warfare and Performance mostly hand out tokens (Strength, Block, Haste), and no attribute scales a token. Claude's pick: these skills give DEX (acting first lands a buff before allies act) and give CHA only where their kits heal. The other option widens CHA to "+5% heals and stress relief given".</li>
+      <li><b>STR on mages.</b> STR is direct damage of every type, so a mage's direct bolts want STR. This draft gives the magic skills mostly INT, which only pays if their kits lean on ailments (the stronger-ailment rule, ruling 7). Lightning fits, since cashing in Shocked counts as ailment damage.</li>
+      <li><b>LUK has no check skill</b>, so a LUK point only works in fights. Few skills give it. Should a check skill (Thievery?) use LUK?</li>
+      <li><b>Frost waits on the Chill rework</b> (ruling 8). Its split may change once Chilled has new rules.</li>
+      <li><b>Tank HP.</b> The Knight below has CON 15, or +40% HP at 8% a point, against a back-rank merc at CON 10: near Darkest Dungeon's 1.5× gap before traits and race. A merc with Defender alone (CON 13) gets 1.24×.</li>
+    </ol>
+  </section>
+</main>
+
+<script>
+const A = {
+  STR: ['str', '+5% direct damage', 'Athletics, Intimidation'],
+  DEX: ['dex', '+1 speed coin', 'Survival, Perception, Thievery'],
+  INT: ['int', '+5% ailment damage, +2 pts debuff land chance (not Stun)', 'Streetwise, Lore, Smithing, Engineering'],
+  CHA: ['cha', '+5% heals and stress heals given', 'Streetwise, Persuasion, Intimidation'],
+  CON: ['con', '+8% max HP', 'Survival, Smithing, Cooking'],
+  LUK: ['luk', '+1 pt heads chance (working)', 'no check skill'],
+};
+const FAM = {
+  weapon: ['Weapon styles', 'One of a merc\'s two skills must be a weapon or magic skill.'],
+  magic: ['Magic', 'Also counts as a merc\'s weapon or magic skill.'],
+  fighting: ['Fighting styles', 'Mixed role: attacks and self-tricks.'],
+  defense: ['Defense', ''],
+  support: ['Support', 'Always paired with a weapon or magic skill.'],
+};
+const S = [
+  // weapon
+  { n: 'Two-handed', rk: { f: [1, 2], h: [1, 2], t: '' }, f: 'weapon', r: 'damage', a: { STR: 3 }, ruled: true,
+    ab: [['Cleave', [1, 2], [1, 2], true, 'Hits both.'], ['Uppercut Swing', [1], [1], false, 'Big damage; knocks the foe back 2; 2 Vulnerable on self.'], ['Wide Cleave', [1], [1, 2, 3], true, 'Steps self back 1.'], ['Sunder', [1, 2], [1, 2], false, 'Physical vulnerability.'], ['Stun', [1, 2], [1, 2], false, 'Stun.'], ['Bleeding Cleave', [1, 2], [1, 2], true, 'Minor Bleed on both.']],
+    id: 'Heavy hits, cleaves, attacks with drawbacks, armor break, stun, knock-backs.',
+    lacks: 'Defense, speed and ailments; only a few bladed cards bleed, and only a little.',
+    merc: ['<span class="sk">Berserk</span>: all STR; self-buffs feed the big swings', '<span class="sk">Holy</span>: the Paladin, who hits and heals and is middling at both'],
+    squad: ['<b>Buffers</b>: Strength from <span class="sk">Leadership</span>, <span class="sk">Performance</span> or <span class="sk">Carousing</span> on its biggest swing', '<b>Pulls</b>: <span class="sk">Polearm</span>, <span class="sk">Saboteur</span> and <span class="sk">Warfare</span> bring back foes into its 1–2 reach', '<b>Cleanses</b>: <span class="sk">Holy</span> and <span class="sk">Doctor</span> clear the debuffs its drawback attacks put on itself (Vulnerable, Slow)', '<b>Defenders</b>: Guard and Taunt from <span class="sk">Defender</span> or <span class="sk">Weapon and Shield</span> keep the hits off it while it is Vulnerable'],
+    note: 'A tag is the weapon kind a card needs, for the AI\'s card pick: Bladed (greatsword, greataxe), Blunt (maul, warhammer); an untagged card fits any two-handed weapon.' },
+  { n: 'Polearm', rk: { f: [2, 3], h: [1, 2, 3, 4], t: 'charges from 3–4' }, f: 'weapon', r: 'damage', a: { STR: 2, CON: 1 }, ruled: true,
+    id: 'The braced pike of the second line: Block, build-up, some Bleed, selective reach, and pulling and pushing foes. It braces, then spends its Block on one big impale; it picks which rank to hit, down to the back rank alone.',
+    lacks: 'A fast start (it braces first) and a front-rank place; it needs someone ahead of it.',
+    ab: [['Brace', [2, 3], [], false, '3 Block on self.'], ['Impale', [2, 3], [1, 2, 3], false, 'Spends all its Block: damage for each one spent.'], ['Hook', [2, 3], [2, 3, 4], false, 'Small damage; pulls the foe 1 rank forward.'], ['Thrust', [2, 3], [1, 2, 3], false, 'The plain attack.'], ['Long Thrust', [2, 3], [4], false, 'Hits the back rank only.'], ['Bleeding Thrust', [2, 3], [1, 2, 3], false, 'Bleed.'], ['Sweeping Charge', [3, 4], [1, 2, 3], true, 'Hits three foes, Bleed, advances 2.'], ['Target Strike', [2, 3], [1, 2, 3], false, 'More damage against a Marked foe.']],
+    squad: ['<b>Block givers</b>: Block from <span class="sk">Leadership</span> or <span class="sk">Defender</span> loads its Impale without spending its turn', '<b>Short-reach squads</b>: a team whose other skills can\'t hit foe ranks 3–4 gets its Long Thrust and Hook, which drag back foes into <span class="sk">Two-handed</span> and <span class="sk">Unarmed</span> range'],
+    note: 'Only Sweeping Charge needs a weapon kind (Bladed: glaive, halberd, bill); every other card fits a spear, a halberd or a quarterstaff, and the AI words it to the weapon.' },
+  { n: 'Weapon and Shield', rk: { f: [1, 2], fm: [3], h: [1, 2], t: '' }, f: 'weapon', r: 'mixed', a: { STR: 1, CON: 2 }, ruled: true,
+    id: 'The shield fighter: Block, Taunt, Riposte and Stun. It draws the hits onto its shield and answers them. Defender protects others; Weapon and Shield takes the hits itself.',
+    lacks: 'Damage, reach, and protection for others (that is Defender\'s).',
+    ab: [['Taunt', [1, 2, 3], [], false, 'Taunt 2 rounds and 2 Block on self.'], ['Shield Crush', [1, 2, 3], [1, 2], false, 'Damage, Stun and a knock-back.'], ['Shield Charge', [3, 4], [1, 2], false, 'Damage, advances 2, Block on self. Used from out of position, so it gets more budget.'], ['Shield Counter', [1, 2], [1, 2], false, 'Hit, then Riposte and Block on self.'], ['Taunt Strike', [1, 2], [1, 2], false, 'Damage, Taunt and Block on self.']],
+    squad: ['<b>Frail damage dealers</b>: its Taunt covers <span class="sk">Dual Wield</span>, <span class="sk">Shooting</span> and the mages', '<b>Healers</b>: <span class="sk">Holy</span> and <span class="sk">Doctor</span> keep it standing under the hits it draws'] },
+  { n: 'Dual Wield', rk: { f: [1, 2], h: [1, 2], hm: [3], t: '' }, f: 'weapon', r: 'damage', a: { STR: 1, DEX: 1, INT: 1 }, ruled: true,
+    id: 'The exploiter: Bleed whatever the weapons (no card needs a weapon kind), some debuffs, some area, and cards with big multipliers when a condition holds (a bleeding, slowed or Marked foe).',
+    lacks: 'Defense. It is frail.',
+    ab: [['Bleeding Cut', [1, 2], [1, 2], false, 'Medium Bleed.', [], [3]], ['Hamstring', [1, 2], [1, 2], false, 'Two cuts: Bleed and Slow.'], ['Open the Wounds', [1, 2], [1, 2], false, 'Deals the target\'s Bleed at once.', [], [3]], ['Bleed Exploit', [1, 2], [1, 2], false, 'More damage if the target bleeds.', [], [3]], ['Whirling Blades', [1, 2], [1, 2], true, 'Hits both foes.'], ['Target Strike', [1, 2], [1, 2, 3], false, 'More damage against a Marked foe.']],
+    squad: ['<b>Defenders</b>: it is frail, so Guard and Taunt keep it fighting', '<b>Festering</b> from <span class="sk">Saboteur</span> makes every tick hurt more', '<b>Bleed stackers</b>: <span class="sk">Throwing</span> and the minor bleeds of <span class="sk">Two-handed</span> and <span class="sk">Single Weapon</span> set up its exploits', '<b>Markers</b>: <span class="sk">Shooting</span>\'s Marking Shot switches on its Target Strike'] },
+  { n: 'Single Weapon', rk: { f: [1, 2], fm: [3], h: [1, 2], hm: [3], t: '' }, f: 'weapon', r: 'damage', a: { STR: 1, DEX: 2 }, ruled: true,
+    id: 'The duelist: Dodge, self-movement mostly forward, Riposte, accurate attacks that ignore Block and Dodge, and a little Bleed. High DEX, so it opens a fight by giving itself Dodge. It takes over Polearm\'s forward-moving role.',
+    lacks: 'Area, big ailments and raw damage; its only defense is Dodge.',
+    ab: [['Lunge', [2, 3, 4], [1, 2], false, 'Advances up to 3; more damage the further it moved.'], ['En Garde', [1, 2, 3], [1, 2], false, 'Small damage; Dodge and Riposte on self.'], ['Precise Strike', [1, 2], [1, 2], false, 'Ignores Block and Dodge.'], ['Blood Slash', [1, 2], [1, 2], false, 'Medium Bleed.'], ['Strike and Step Back', [1, 2], [1, 2], false, 'Minor damage; steps back 1 and gives self Dodge.']],
+    squad: ['<b>Dancers</b>: movement cards, or another ally that moves forward, so the two "dance" through the ranks together', '<b>Healing and Block</b> from allies make each Riposte trade better', '<b>Taunt</b>: <span class="sk">Warfare</span>\'s Hold the Line gives it Taunt, drawing the hits its Ripostes answer'],
+    note: 'Tags, for the AI\'s card pick: Thrusting (rapier, estoc), Bladed (sabre, arming sword). Its accurate strikes are the direct-damage answer to foes that start with Block or Dodge.' },
+  { n: 'Unarmed', rk: { f: [1], fm: [2, 3], h: [1], t: '' }, f: 'weapon', r: 'damage', a: { STR: 1, DEX: 1, CON: 1 }, ruled: true,
+    id: 'The brawler: close combat against the front foe, with Stuns, knock-backs, movement prevention (Root), some exploiting attacks and a little Dodge. DEX, so it gets its hands on the foe before the foe acts.',
+    lacks: 'Reach and area: it hits only foe rank 1, and a back-rank boss is out of its reach.',
+    ab: [['Punch', [1], [1], false, 'The plain hit, the strongest base in the game.'], ['Grapple', [1], [1], false, 'Root on the foe and on self: neither can move or be moved.'], ['Suplex', [1], [1], false, 'Big damage; against a Rooted foe: Stun.'], ['Kick Away', [1], [1], false, 'Knocks the foe back 2; the next foe steps into reach.'], ['Uppercut', [1], [1], false, 'Damage and Stun.'], ['Bob and Weave', [1], [], false, 'From rank 1 only: 3 Dodge on self.'], ['Step In', [2, 3], [], false, 'No attack: advances 1 and gives self Block.']],
+    squad: ['<b>Pullers</b>: <span class="sk">Polearm</span>\'s Hook, <span class="sk">Saboteur</span> and <span class="sk">Warfare</span> drag a back foe into rank 1 for it', '<b>Buffers</b>: Strength on its Punch is the biggest plain hit a squad can land', '<b>Healers</b>: it stands in rank 1 all fight', '<b>Back-rank reach</b>: allies who handle foe ranks 3–4 (<span class="sk">Shooting</span>, <span class="sk">Polearm</span>, the mages), since it never touches them', '<b>Advancers</b>: its Grapple roots it in rank 1, so allies who advance (<span class="sk">Single Weapon</span>\'s Lunge) can\'t pass it and end up at the back again, ready to lunge again'],
+    note: 'Root is new: a state; neither side can move or be moved (it replaces Grappled), so Grapple pays for the Root on self as a cost. No card needs a weapon kind.' },
+  { n: 'Shooting', rk: { f: [3, 4], h: [2, 3, 4], hm: [1], t: '' }, f: 'weapon', r: 'damage', a: { STR: 2, DEX: 1 }, ruled: true,
+    id: 'The marksman: an inflexible rank (3–4), far reach, Mark payoffs, and area that can\'t reach rank 1. Its biggest weakness is foe rank 1, which it hits only by blind fire.',
+    lacks: 'Foe rank 1, front presence and ailments; it is useless in ranks 1–2.',
+    ab: [['Aimed Shot', [3, 4], [2, 3, 4], false, 'The plain shot.'], ['Marking Shot', [3, 4], [2, 3, 4], false, 'Small damage; Marked 3 rounds.'], ['Volley', [4], [2, 3, 4], true, 'Light hits on three foes.'], ['Shoot the Marked', [1, 2], [2, 3, 4], false, 'More damage against a Marked foe.'], ['Blind Fire', [3, 4], [1, 2, 3, 4], false, 'Hits a random foe: its one way to reach foe rank 1.']],
+    squad: ['<b>Markers</b>: allies who Mark foes feed its Shoot the Marked', '<b>Buffers</b>: Strength makes its big shots bigger', '<b>Rank-1 handlers</b>: a team that deals with foe rank 1 (<span class="sk">Unarmed</span>, <span class="sk">Two-handed</span>), which it can barely touch'],
+    note: 'No card needs a weapon kind (bow, crossbow, sling). It sits in ranks 3–4, protected by default, so it needs no defender.' },
+  { n: 'Throwing', rk: { f: [2, 3], fm: [1], h: [1, 2, 3], hm: [4], t: '' }, f: 'weapon', r: 'damage', a: { DEX: 2, INT: 1 }, ruled: true,
+    id: 'The skirmisher of ranks 2–3: a little backward self-movement, ailments of every kind (Poison, Bleed, Burn, Shocked, Frostbite), Stun, knock-back, and some Mark payoffs. What it throws picks its cards: blades (knives, kunai) Bleed; blunt throws (bolas, stones) Stun and knock back.',
+    lacks: 'Big hits and foe rank 4.',
+    ab: [['Throw', [2, 3], [1, 2, 3], false, 'The plain throw; a little more damage against a Marked foe.', [1], [4]], ['Bleeding Throw', [2, 3], [1, 2, 3], false, 'High Bleed.', [1]], ['Poison Throw', [2, 3], [1, 2, 3], false, 'High Poison.'], ['Shock Throw', [2, 3], [1, 2, 3], false, 'High Shocked.'], ['Burn Throw', [2, 3], [1, 2, 3], false, 'High Burn.'], ['Frostbite Throw', [2, 3], [1, 2, 3], false, 'High Frostbite.'], ['Bola', [2, 3], [1, 2, 3], false, 'Damage; knocks the foe back.'], ['Stunning Throw', [2, 3], [1, 2, 3], false, 'Damage and Stun; limited uses a fight.'], ['Throw and Fall Back', [1, 2, 3], [1, 2, 3], false, 'Average damage, then steps back 1.']],
+    squad: ['<b>Movers</b>: it works from ranks 2–3 and steps back, so it fills whatever rank a <span class="sk">Polearm</span> charge, a knock-back or a <span class="sk">Single Weapon</span> lunge leaves', '<b>Exploiters</b>: its ailments switch on every card that hits harder against an ailing foe (<span class="sk">Dual Wield</span>\'s Bleed Exploit and Open the Wounds)', '<b>Markers</b>: <span class="sk">Shooting</span>\'s Marking Shot adds to its Throw'],
+    note: 'A knife thrower and a bola thrower share the untagged cards and split on the tagged ones: Bladed (knives, kunai, throwing axes) for Bleed, Blunt (bolas, stones) for Stun and knock-back.' },
+  { n: 'Beast Blood', rk: { f: [1, 2, 3], fm: [4], h: [1, 2, 3], t: 'a random foe' }, f: 'weapon', r: 'damage', a: { STR: 1, DEX: 1, CON: 1 }, ruled: true,
+    id: 'The rage weapon: the claws and fangs of the wolfkin. In its rage it can\'t choose a target: every attack hits a random foe in its reach, but its big hits go for a Marked foe, harder. Every card gives Rage (+10% damage a stack, stacking), so it grows deadlier the longer it keeps fighting. Offered almost only to wolfkin; rarely to catfolk and werewolf humans.',
+    lacks: 'Choosing its target: only an ally\'s Mark steers it, and only its big hits. Foe rank 4, and anything for its allies.',
+    ab: [['Savage Maul', [1, 2], [1, 2, 3], false, 'Big damage on a random foe in ranks 1–3; a Marked foe there is hit instead, +80%. 1 Rage.'], ['Rending Charge', [1, 2, 3], [1, 2], true, 'Advances 1: damage on the foes in ranks 1 and 2. 1 Rage.'], ['Thrash', [1, 2], [1, 2, 3], false, 'Three light hits, each on a random foe in ranks 1–3. 1 Rage.'], ['Unleash', [1, 2], [1, 2, 3], false, 'Removes all its Rage: damage on a random foe in ranks 1–3, +20% for each Rage removed; a Marked foe there is hit instead, +80%. Then 1 Rage.'], ['Howl', [1, 2, 3, 4], [], false, 'Cooldown 2: 3 Rage and 1 Strength on itself.']],
+    squad: ['<b>Markers</b>: <span class="sk">Shooting</span>, <span class="sk">Throwing</span>, <span class="sk">Saboteur</span> and <span class="sk">Warfare</span> Mark a foe, and Savage Maul and Unleash go for it', '<b>Area damage</b>: its hits scatter over random foes, so the area spells of <span class="sk">Fire Magic</span> and <span class="sk">Lightning Magic</span> finish what it starts', '<b>Protectors</b>: it walks forward and gives allies nothing; <span class="sk">Defender</span>\'s Taunt takes the hits while its Rage builds', '<b>Movers</b>: <span class="sk">Warfare</span> steps it back after Rending Charge'],
+    note: 'Rage: a stack on itself; each card gives 1 (Howl 3), +10% damage a stack, each stack runs out on its own after 3 turns, so steady cards hold it near +30% and Howl lifts it higher. Marked: Savage Maul and Unleash hit a Marked foe in their reach instead of a random one, +80% (the standard bonus against a condition); several Marked foes, a random one of them. Moved from the blood skills to the weapons. Cut: Gorge, Prowl, the hunter kit (Mark Prey, every Marked card, Pounce, the Bleed bites, Slowing Bite, Dragging Bite, Stunning Pounce, the Weak and Strength howls, Regen Self, Wide Swipe).' },
+  // magic
+  { n: 'Fire Magic', rk: { f: [], fm: [1, 2, 3, 4], h: [], hm: [1, 2, 3, 4], t: 'depends on the card' }, f: 'magic', r: 'damage', a: { INT: 2, STR: 1 }, ruled: true,
+    id: 'Burn, every Burn synergy, and Fire Vulnerability: the one magic that breaks a resistant foe open. Comfortable in the front line too, but it has to pick its cards well: each card is Melee or Ranged, so the AI picks a set for the rank the merc stands in. Burn is ailment damage: it melts high-HP and Blocking foes, and Ward stops it.',
+    lacks: 'Burst on one foe, and anything for allies. Burns take turns to pay.',
+    ab: [['Fire Spray', [1, 2], [1, 2], true, 'Hits both foes 1–2, medium Burn on each.'], ['Fire Bolt', [3, 4], [1, 2, 3], false, 'Damage and a medium Burn.'], ['Immolate', [2, 3, 4], [1, 2, 3], false, 'High Burn on one foe.'], ['Scorch', [1, 2, 3, 4], [1, 2, 3], false, 'No damage: a Burn and 3 Fire Vulnerability.'], ['Fireball', [3, 4], [1, 2, 3], true, 'Hits three foes, a Burn on each.'], ['Spread Flames', [1, 2, 3, 4], [1, 2, 3, 4], false, 'Copies a foe\'s Burn onto the foes next to it. Hard to use.'], ['Detonate', [1, 2, 3, 4], [1, 2, 3, 4], false, 'Ends a foe\'s Burn and deals it all at once; half splashes onto the foes next to it.'], ['Cauterize', [1, 2, 3, 4], [], false, 'No attack: removes every ailment on self, then 2 Strength on self.']],
+    squad: ['<b>Burners</b>: other Burn sources stack the fire its Spread Flames and Detonate cash in', '<b>Ailment boosters</b>: Festering from <span class="sk">Saboteur</span> makes every tick hurt more'],
+    note: 'Its ranks depend on the card, so every rank is dim. Fire Vulnerability is −30%: it gets Fire through a fire-resistant foe rather than adding damage.' },
+  { n: 'Frost Magic', rk: { f: [3, 4], h: [1, 2, 3], hm: [4], t: '' }, f: 'magic', r: 'damage', a: { INT: 3 }, ruled: true,
+    id: 'The slow freeze for long fights: area attacks, Slow, Frostbite (a Shocked that lasts 3 hits) and some direct damage. Frostbite wears down high-HP foes as the squad keeps hitting; Slow makes them act last.',
+    lacks: 'Burst: Frostbite pays only as allies hit. Weak against low-HP foes that die before the 3 hits land, and against Ward.',
+    ab: [['Frost Bolt', [3, 4], [1, 2, 3], false, 'Damage and a medium Frostbite.', [], [4]], ['Blizzard', [3, 4], [1, 2, 3, 4], true, 'Hits every foe: minor damage, medium Frostbite.'], ['Frost Wave', [3, 4], [1, 2], true, 'Hits both foes 1–2: little damage, medium Frostbite, Slow.'], ['Ice Lance', [3, 4], [1, 2], false, 'Little damage, high Frostbite, Slow.'], ['Hail', [3, 4], [3, 4], true, 'Hits both foes 3–4: little damage, medium Frostbite, Slow.']],
+    squad: ['<b>Area attackers</b>: <span class="sk">Two-handed</span>\'s Cleave, <span class="sk">Dual Wield</span>\'s Whirling Blades, <span class="sk">Fire Magic</span>\'s Fire Spray and <span class="sk">Shooting</span>\'s Volley cash a Frostbite count on every foe they hit'],
+    note: 'Frostbite is the reworked Chilled. Shocked bursts once for fast fights; Frostbite pays over 3 hits for long ones. No Frost Vulnerability: Fire is the magic with Vulnerability.' },
+  { n: 'Lightning Magic', rk: { f: [3, 4], h: [1, 2, 3, 4], t: '' }, f: 'magic', r: 'damage', a: { INT: 2, DEX: 1 }, ruled: true,
+    id: 'Shocks and area attacks from far range, with a little Haste. Shocked is delayed damage, so it is stronger than a normal hit: the next hit the foe takes deals more, so a teammate\'s direct hit has to trigger it, and the teammate\'s buffs (Strength) multiply it.',
+    lacks: 'Its own payoff: Shocked waits for an ally\'s hit. Little against Ward.',
+    ab: [['Spark', [3, 4], [1, 2, 3, 4], false, 'Minor damage; high Shocked.'], ['Chain Lightning', [3, 4], [1, 2, 3, 4], true, 'Hits every foe: minor damage, medium Shocked.'], ['Lightning Strike', [3, 4], [1, 2, 3, 4], false, 'Mostly damage; minor Shocked.'], ['Back-Rank Bolt', [3, 4], [3, 4], true, 'Hits both foes 3–4: medium damage, medium Shocked (stronger, since one of the two back foes is often dead).'], ['Galvanize', [3, 4], [1, 2, 3, 4], false, 'Minor damage and a small Shocked on one foe; 1 Haste on every other ally.']],
+    squad: ['<b>Buffers</b>: Strength on the ally who cashes its Shocked multiplies the shock', '<b>Area attackers</b>: <span class="sk">Two-handed</span>\'s Cleave, <span class="sk">Dual Wield</span>\'s Whirling Blades, <span class="sk">Fire Magic</span>\'s Fire Spray and <span class="sk">Shooting</span>\'s Volley cash Shocked on several foes at once'],
+    note: 'Shocked is the bridge between the two damage kinds: an ailment it lays, cashed by an ally\'s direct hit.' },
+  { n: 'Holy Magic', rk: { f: [1, 2, 3, 4], h: [1, 2, 3, 4], t: 'mostly allies' }, f: 'magic', r: 'support', a: { CHA: 3 }, ruled: true,
+    id: 'The priest: team-wide heals, debuff cures, some single-target heals, Blessed, Ward, Deathward and corpse removal. Flexible, from any rank to any rank, with small-damage attacks.',
+    lacks: 'Damage: its attacks are small.',
+    ab: [['Heal', [1, 2, 3, 4], [], false, 'An average heal on any one ally.'], ['Heal All', [1, 2, 3, 4], [], false, 'Heals every ally.'], ['Purify', [1, 2, 3, 4], [], false, 'Cures every ailment on one ally (Bleed, Poison, Burn, Shocked, Chilled) and heals a little.'], ['Cleanse', [1, 2, 3, 4], [], false, 'Removes every bad token from one ally, and gives 1 Blessed+ for each one removed.'], ['Bless', [1, 2, 3, 4], [], false, '3 Blessed on one ally.'], ['Ward', [1, 2, 3, 4], [], false, '1 Ward on every ally.'], ['Deathward', [1, 2, 3, 4], [], false, 'Once a fight: 3 Deathward on one ally.'], ['Smite', [1, 2, 3, 4], [1, 2, 3, 4], false, 'Small damage; clears every corpse.']],
+    squad: ['<b>Tanks and ripostes</b>: <span class="sk">Weapon and Shield</span>, <span class="sk">Unarmed</span> and <span class="sk">Single Weapon</span>\'s Riposte take the hits it heals', '<b>Coin flippers</b>: Blessed boosts every card that flips coins for its effect', '<b>Short-reach squads</b>: Smite clears the corpses that keep live foes out of melee reach'], },
+  { n: 'Dark Magic', rk: { f: [2, 3, 4], h: [1, 2, 3, 4], t: '' }, f: 'magic', r: 'mixed', a: { STR: 2, INT: 1 }, ruled: true,
+    id: 'Direct damage, curses and marks. Every card costs the caster stress; a few are utilities (a pull, a strong heal).',
+    lacks: 'Great area attacks, and nerve: its cards wear it down with stress.',
+    ab: [['Chaos Bolt', [2, 3, 4], [1, 2, 3], false, 'Damage, nothing else. Costs stress.'], ['Vulnerability', [2, 3, 4], [1, 2, 3, 4], false, '2 Vulnerable+. Costs stress.'], ['Curse', [2, 3, 4], [1, 2, 3, 4], false, '2 Cursed+: its flips go badly, and the squad\'s coins against it land more. Costs stress.'], ['Marking Curse', [2, 3, 4], [1, 2, 3, 4], false, 'Marked for 3 turns, on any rank. Costs stress.'], ['Consume Corpses', [2, 3, 4], [1, 2, 3, 4], false, 'Consumes every corpse on the field; more damage for each one. Costs stress.'], ['Dark Grasp', [3, 4], [3, 4], false, 'Little damage and pulls the foe 2 ranks forward. Costs stress.'], ['Dark Heal', [2, 3, 4], [], false, 'A big heal on one ally, more than Holy\'s Heal. Costs stress.']],
+    squad: ['<b>Stress healers</b>: <span class="sk">Leadership</span>, <span class="sk">Performance</span> and <span class="sk">Animal Companion</span> pay for its cards', '<b>Big hitters</b> cash Vulnerability: <span class="sk">Two-handed</span>, <span class="sk">Fire Magic</span>\'s Fireball', '<b>Mark payoffs</b>: <span class="sk">Shooting</span>, <span class="sk">Dual Wield</span>, <span class="sk">Polearm</span> and <span class="sk">Throwing</span>; Marking Curse reaches rank 1, where Shooting can\'t'],
+    note: 'Consume Corpses and Holy\'s Smite both clear corpses: Dark cashes them, Holy cleans them.' },
+  { n: 'Ancient Blood', rk: { f: [1, 2], h: [1, 2, 3], t: '' }, f: 'magic', r: 'damage', a: { CON: 1, STR: 1, INT: 1 }, ruled: true,
+    id: 'The dragon\'s magic, in the blood: front-line area breath, hard scales, and more mods than any other skill. Its breath is Physical, but every breath comes with an extra mod that converts its damage, and its ailment follows the new type. Most of its cards gain an extra mod slot, at the cost of about 10% of their power. Offered only to dragonkin and shapeshifters.',
+    lacks: 'Single-target damage; foe rank 4 (except Wing Buffet); healing; anything for its allies.',
+    ab: [['Breathe', [1, 2], [1, 2], true, 'Physical damage on the foes in ranks 1 and 2, and the ailment of its damage type. +1 mod: always a damage conversion.'], ['Great Breathe', [1], [1, 2, 3], true, 'Damage on the foes in ranks 1–3, and the ailment of its damage type. +1 mod: always a damage conversion.'], ['Scale', [1, 2], [], false, '2 Block and a small Regen on itself. +1 mod.'], ['Tail Sweep', [1, 2], [1, 2], true, 'Light damage on the foes in ranks 1 and 2, and 1 Block on itself. +1 mod.'], ['Wing Buffet', [1, 2], [1, 2, 3, 4], true, 'Cooldown 2: light damage on every foe. +1 mod.'], ['Dread Roar', [1, 2], [1, 2], true, 'Once a quest: Stun on the foes in ranks 1 and 2.']],
+    squad: ['<b>Element magic</b>: <span class="sk">Fire Magic</span>, <span class="sk">Frost Magic</span> and <span class="sk">Lightning Magic</span> lay a type\'s Vulnerability, and a breath of that type hits harder and stacks their ailment', '<b>Back-rank damage</b>: <span class="sk">Shooting</span> and <span class="sk">Dark Magic</span> reach the rank 4 its breath never does', '<b>Healers</b>: its Regen is small; <span class="sk">Holy Magic</span> keeps it standing at the front'],
+    note: 'Extra mods: a card marked +1 mod gets one more mod slot than its star rolls, filled by the regular AI mod pick; on the breaths that slot is always a damage conversion, the AI picking which (Fire, Ice, Lightning or Chaos), and the ailment follows the type (Burn, Frostbite, Shocked, Poison). Each card is rolled on its own, so one merc\'s breaths can differ. Those cards are about 10% weaker for it. Kept apart from the other magic: they reach the back and pick their targets; Ancient Blood breathes on the front and tanks. Moved from the blood skills to the magic. Cut: Draw Breath, Taunting Roar, Old Blood, the back-rank breaths (Back-Rank Breath, Breath Bolt, Strong Status Breath), Piercing Breath, Any-Element Breath, Self-Wounding Breath, Embolden Self, Exposing Roar.' },
+  // fighting
+  { n: 'Berserk', rk: { f: [1, 2], h: [1, 2], t: '' }, f: 'fighting', r: 'damage', a: { STR: 2, CON: 1 }, ruled: true,
+    id: 'The berserker: self-buffs paid in self-Burn and defense (Vulnerable on itself), cards that work best at low HP, and Deathward to live through it. Its own Burn drags it down a little each turn, so the low-HP cards come online over the fight.',
+    lacks: 'Survival and reach: it burns itself, stands in front, and can\'t touch ranks 3–4.',
+    ab: [['Rage', [1, 2], [], false, 'A medium Burn on itself; 3 Strength+ and 2 Vulnerable on itself.'], ['Berserk Strike', [1, 2], [1, 2], false, 'Damage that grows with the HP it has lost, and a small Burn on itself.'], ['Feast', [1, 2], [1, 2], false, 'Average damage; on a kill it heals and gains 1 Strength+.'], ['Last Stand', [1, 2], [1, 2], false, 'Only below half HP: very heavy damage. Once every 3 turns.'], ['Frenzy', [1, 2], [], false, 'Once a fight, only below half HP: heals a little, then 2 Deathward and 2 Strength+ on itself.'], ['Defiance', [1, 2], [], false, 'Only below half HP: removes every ailment on itself, heals itself, then turns each bad token on itself into its opposite (Vulnerable to Block, Weak to Strength, Cursed to Blessed, Slow to Haste); a bad token with no opposite is removed. Once every 3 turns.']],
+    squad: ['<b>Healers</b>: <span class="sk">Holy Magic</span> and <span class="sk">Dark Magic</span> mend what its Burn eats', '<b>Cleansers</b>: <span class="sk">Doctor</span>\'s Clean Slate and <span class="sk">Alchemy</span>\'s Remedy lift its Burn and keep the Strength+; its own Defiance does it too, and turns Rage\'s Vulnerable into Block', '<b>Taunters and guards</b>: <span class="sk">Weapon and Shield</span>\'s Taunt and <span class="sk">Defender</span>\'s Guard let it stay hurt safely', '<b>Back-rank killers</b>: <span class="sk">Shooting</span> and <span class="sk">Lightning Magic</span> handle the ranks 3–4 it can\'t reach', '<b>Pullers</b>: <span class="sk">Dark Magic</span>\'s Dark Grasp drags a back foe into reach, and a low-HP one into Feast'],
+    note: 'Frenzy heals before its Deathward lands, so it lifts a merc off Death\'s Door first (Deathward can\'t be gained on Death\'s Door). Its self-Burn always lands at full potency: Ward, DoT and Fire resistance don\'t touch it. On Death\'s Door each tick is a hit, so Frenzy\'s Deathward matters.' },
+  { n: 'Stealth', rk: { f: [1, 2, 3, 4], h: [1, 2, 3, 4], t: 'targets depend on the card' }, f: 'fighting', r: 'damage', a: { DEX: 3 }, ruled: true,
+    id: 'The ambusher: hides, moves backwards, and sets up large hits from Stealth. Hiding is a minor Taunt: with it hidden, the foes have only its teammates to hit, so it pairs best with Ripostes. Each card is Melee or Ranged, so the AI picks a set for the merc\'s rank.',
+    lacks: 'Area attacks and tempo: hiding costs a turn, and a foe\'s area attack still finds it.',
+    ab: [['Hide', [1, 2, 3, 4], [], false, 'Stealth for 3 turns and 1 Keen.'], ['Fade Back', [1, 2], [], false, 'Steps back 2; Stealth for 2 turns and 1 Keen.', [3]], ['Strike from the Shadows', [2, 3, 4], [1, 2, 3], false, 'Only from Stealth: ends its Stealth, advances 2 and deals damage.'], ['Assassinate', [1, 2], [1, 2, 3], false, 'Only from Stealth: heavy damage, then its Stealth ends.'], ['Stealth Shot', [3, 4], [2, 3, 4], false, 'Only from Stealth: damage, and it stays hidden.']],
+    squad: ['<b>Ripostes</b>: <span class="sk">Single Weapon</span>\'s En Garde and <span class="sk">Weapon and Shield</span>\'s Shield Counter get every foe attack while it hides', '<b>Shocked and Frostbite</b>: <span class="sk">Lightning</span> and <span class="sk">Frost Magic</span> set up bonuses its big hits cash'],
+    note: 'Stealth ends only when a card says so (Taunt still ends it): a hidden merc can keep attacking, as Stealth Shot does.' },
+  { n: 'Saboteur', rk: { f: [2, 3, 4], h: [1, 2, 3], hm: [4], t: 'Yank reaches 4' }, f: 'fighting', r: 'mixed', a: { INT: 2, DEX: 1 }, ruled: true,
+    id: 'The debuffer: Weak, Marked, Stun, pulls, Festering, Vulnerable, and Fire and Physical Vulnerability, from the back ranks.',
+    lacks: 'Damage of its own: it sets foes up for others.',
+    ab: [['Weakening Strike', [2, 3, 4], [1, 2, 3], false, 'Damage and 2 Weak.'], ['Festering Cut', [2, 3, 4], [1, 2, 3], false, 'Minor damage; 3 Festering.'], ['Yank', [2, 3, 4], [2, 3, 4], false, 'Little damage; pulls the foe 2 ranks forward.'], ['Flash Powder', [2, 3, 4], [1, 2], false, 'No damage: Stun.'], ['Expose', [2, 3, 4], [1, 2, 3], false, 'No damage: Marked for 3 turns and 1 Vulnerable.'], ['Pitch Flask', [2, 3, 4], [1, 2, 3], false, 'No damage: 2 Fire Vulnerability and 2 Physical Vulnerability.']],
+    squad: ['<b>Ailment dealers</b>: Festering makes <span class="sk">Fire Magic</span>\'s Burn, <span class="sk">Throwing</span>\'s ailments and <span class="sk">Dual Wield</span>\'s Bleed hurt more', '<b>Front-rank fighters</b>: Yank feeds <span class="sk">Unarmed</span>, <span class="sk">Two-handed</span> and <span class="sk">Berserk</span>', '<b>Mark payoffs and big hitters</b>: Expose sets up <span class="sk">Shooting</span>, <span class="sk">Dual Wield</span> and <span class="sk">Polearm</span>', '<b>Tanks</b>: Weak on the foes keeps <span class="sk">Weapon and Shield</span> and <span class="sk">Defender</span> standing'],
+    note: 'Was Dirty Fighting.' },
+  // defense
+  { n: 'Defender', rk: { f: [1, 2, 3, 4], h: [], t: 'self and allies' }, f: 'defense', r: 'support', a: { CON: 3 }, ruled: true,
+    id: 'The endurer: Taunt for any merc, whatever its weapon. It soaks hits with HP, Resolve and Deathward, Wards itself and its allies against debuffs, and Guards the one ally who must not fall. Block comes hard: one card. Weapon and Shield blocks and strikes back; Defender outlasts.',
+    lacks: 'Damage (no attacks at all), Riposte, easy Block (Weapon and Shield\'s), and cover against area attacks.',
+    ab: [['Taunt', [1, 2, 3, 4], [], false, 'Taunt for 3 turns, and 1 Ward on itself.'], ['Last Bastion', [1, 2, 3, 4], [], false, 'Once a fight: Taunt for 3 turns, and 1 Deathward on itself.'], ['Guard', [1, 2, 3, 4], [], false, 'Guards one ally for 3 turns, and 1 Ward on itself.'], ['Shoulder the Blow', [1, 2, 3, 4], [], false, 'Guards one ally for 3 turns, and 2 Block on itself.'], ['Stand Before Them', [1, 2, 3, 4], [], false, 'Once a fight: 1 Ward on every ally, and Taunt for 1 turn.'], ['Iron Hide', [1, 2, 3, 4], [], false, 'Once a fight: 3 Resolve on itself (−10% damage taken each, for the rest of the fight).']],
+    squad: ['<b>Any front-line weapon</b>: <span class="sk">Two-handed</span>, <span class="sk">Unarmed</span> or <span class="sk">Polearm</span> plus Defender is a tank that still hits hard', '<b>Frail backliners</b>: Taunt and Guard keep <span class="sk">Shooting</span> and the mages untouched', '<b>Block givers</b>: <span class="sk">Warfare</span> and <span class="sk">Leadership</span> add the Block it rarely has', '<b>Healers</b>: <span class="sk">Doctor</span> and <span class="sk">Holy Magic</span> keep it standing, since it has no heals of its own'],
+    note: 'Cut: every shield card (shields are cut), Cover, Intercept, Take the Blow, Second Wind, Vigilant Guard (Riposte), most Block (Weapon and Shield, Warfare, Leadership), the shield strikes, Weakening Strike (Saboteur\'s).' },
+  { n: 'Martyr', rk: { f: [1, 2, 3], h: [1, 2], t: 'other allies, never itself' }, f: 'defense', r: 'support', a: { CHA: 2, CON: 1 }, ruled: true,
+    id: 'The penitent: mostly Regen on the others, never on itself, paying for every card with its own HP. At half HP or lower its penance cards heal it back up (100% of its max HP) with a second effect, at the price of a random sin: a burden for the rest of the fight. Every self-heal is a risk.',
+    lacks: 'Safe self-healing: it mends itself only through its penance cards. Little damage, no protection for others.',
+    ab: [['Blood Offering', [1, 2, 3], [], false, 'Costs 15% of its HP: a big Regen on one other ally.'], ['Shared Blood', [1, 2, 3], [], false, 'Costs 15% of its HP: a small Regen on every other ally.'], ['Scourge', [1, 2, 3], [1, 2], false, 'Costs 15% of its HP: damage and a big Bleed.'], ['Atonement', [1, 2, 3], [], false, 'Penance, twice a fight, only at half HP or lower: heals itself for 100% of its max HP, a medium Regen on one other ally, and takes a random sin.'], ['Confession', [1, 2, 3], [], false, 'Penance, twice a fight, only at half HP or lower: heals itself for 100% of its max HP, 1 Deathward on itself, and takes a random sin.'], ['Judgment', [1, 2, 3], [1], false, 'Penance, twice a fight, only at half HP or lower: heals itself for 100% of its max HP, very heavy damage and a big Bleed on the foe in rank 1, and takes a random sin.'], ['Benediction', [1, 2, 3], [], false, 'Penance, twice a fight, only at half HP or lower: heals itself for 100% of its max HP, 1 Strength, 1 Dodge, 1 Block and 1 Keen on one other ally, and takes a random sin.']],
+    squad: ['<b>Burst healers</b>: its Regen is slow, so <span class="sk">Holy Magic</span> and <span class="sk">Doctor</span> cover the sudden hits and mend it without a sin', '<b>Protectors</b>: <span class="sk">Defender</span>\'s Guard keeps foes off it while it sits low', '<b>Low-HP partners</b>: a <span class="sk">Berserk</span> teammate also runs low, and the Martyr refills it'],
+    note: 'Sins (7, the deadly sins): Pride (+50% damage taken), Greed (its damage halved), Lust (+50% stress gained), Envy (−20 points heads chance on its flips), Gluttony (healing it takes halved, a penance card\'s heal too), Wrath (its debuffs and ailments land 50% less often), Sloth (−10 speed coins). The Martyr takes the squad\'s sins on itself. Each is a random draw (risk is the point); none repeats in a fight; they stack; once all seven are taken, a penance card gives none. A sin is not a debuff: nothing removes it, and it clears at fight end. Replaces Survivor (too weak, kept only itself alive). Cut: Vigil, Mortification, Final Offering, Contrition, Absolution, Lifeblood, Bear Their Pain.' },
+  // support
+  { n: 'Warfare', rk: { f: [1, 2, 3, 4], h: [1, 2, 3, 4], t: 'mostly allies' }, f: 'support', r: 'support', a: { DEX: 2, INT: 1 }, ruled: true,
+    id: 'The tactician: moves allies, gives them defensive buffs, and lays some debuffs and marks. DEX, so its orders land before the foes act.',
+    lacks: 'Damage and healing: it wins fights through the others.',
+    ab: [['Hold the Line', [1, 2, 3, 4], [], false, 'The allies in ranks 1–2: Taunt for 2 turns and 2 Block each.'], ['Advance Orders', [1, 2, 3, 4], [], false, 'One ally advances 2 and gains 2 Strength.'], ['Back Orders', [1, 2, 3, 4], [], false, 'One ally steps back 2 and gains 2 Dodge.'], ['Command', [1, 2, 3, 4], [], false, 'Once a fight: one ally acts again, and takes stress.'], ['Intimidate', [1, 2, 3, 4], [1, 2, 3, 4], true, 'Hits every foe: 2 Slow.'], ['Single Out', [1, 2, 3, 4], [1, 2, 3, 4], false, 'No damage: Marked for 3 turns and 2 Weak.'], ['Shield Wall', [1, 2, 3, 4], [], false, '2 Block on every ally.'], ['Scatter', [1, 2, 3, 4], [], false, '2 Block and 2 Dodge on every ally, then the squad\'s ranks are shuffled at random. Once every 3 turns.']],
+    squad: ['<b>Ripostes and tanks</b>: Hold the Line puts Taunt on <span class="sk">Single Weapon</span>\'s Riposte or <span class="sk">Weapon and Shield</span>', '<b>Movers</b>: Advance and Back Orders set up a <span class="sk">Single Weapon</span> lunge, a <span class="sk">Polearm</span> charge or a <span class="sk">Stealth</span> Fade Back, and fix the formation after a foe knock-back', '<b>Big hitters</b>: Command gives <span class="sk">Two-handed</span> or a <span class="sk">Stealth</span> Assassinate a second swing'],
+    note: 'Cut: the debuffs Saboteur owns (Weak, Vulnerable, Marked) and type Vulnerability, the shield cards, the swaps, Stun and Knock Back.' },
+  { n: 'Leadership', rk: { f: [1, 2, 3, 4], h: [], t: 'allies' }, f: 'support', r: 'support', a: { CHA: 3 }, ruled: true,
+    id: 'The captain: lasting buffs for long fights (Valor, Resolve, Composure: small, they last the whole fight, each card once a fight), stress healing, and other buffs. Strong against bosses, weak in skirmishes that end before the buffs pay.',
+    lacks: 'Burst: a short fight ends before its buffs add up. No damage.',
+    ab: [['Rally', [1, 2, 3, 4], [], false, 'Once a fight: 2 Valor on every ally (+10% damage each, for the rest of the fight).'], ['Stand Firm', [1, 2, 3, 4], [], false, 'Once a fight: 1 Resolve on every ally (−10% damage taken for the rest of the fight).'], ['Steady Nerves', [1, 2, 3, 4], [], false, 'Once a fight: 1 Composure on every ally (−12% stress gained for the rest of the fight).'], ['Embolden', [1, 2, 3, 4], [], false, '3 Strength on one ally.'], ['Brace', [1, 2, 3, 4], [], false, '2 Block on one ally.'], ['Encourage', [1, 2, 3, 4], [], false, 'Heals a little stress on every ally.'], ['Field Care', [1, 2, 3, 4], [], false, 'One ally: a small-to-medium heal and a small-to-medium stress heal.']],
+    squad: ['<b>Many hitters</b>: Valor counts on every hit, so area attackers (<span class="sk">Frost Magic</span>, <span class="sk">Lightning Magic</span>, <span class="sk">Two-handed</span>\'s Cleave) gain the most', '<b>Long-fight skills</b>: <span class="sk">Frost Magic</span>\'s Frostbite and the ailment dealers also pay over time', '<b>Stress spenders</b>: its stress heals pay for <span class="sk">Dark Magic</span>\'s cards and <span class="sk">Warfare</span>\'s Command', '<b>Healers</b>: its CHA also feeds a paired <span class="sk">Holy Magic</span>'],
+    note: 'Lasting buffs are their own status kind, shared with Performance: small, never expire, last the fight, up to 3 copies each like any token; a card that gives one is usable once or twice a fight at most. Cut: Keen and Haste orders, act again, the marks and debuffs.' },
+  { n: 'Performance', rk: { f: [2, 3, 4], h: [], t: 'allies' }, f: 'support', r: 'support', a: { CHA: 2, DEX: 1 }, ruled: true,
+    id: 'The bard: offensive buffs, lasting buffs (Cadence, Valor), Haste, Regen and stress healing. Unlike Leadership, most of its buffs are team-wide. DEX, so its songs land before the squad acts.',
+    lacks: 'Damage, and hard protection: no Block, no Taunt.',
+    ab: [['Battle Hymn', [2, 3, 4], [], false, 'Once a fight: 2 Cadence on every ally (+1 speed coin each, for the rest of the fight).'], ['War Song', [2, 3, 4], [], false, 'Once a fight: 1 Valor and 1 Cadence on every ally.'], ['Encore', [2, 3, 4], [], false, 'One ally acts again. Once every 5 turns.'], ['Regen Song', [2, 3, 4], [], false, 'Regen on every ally. Once every 2 turns.'], ['Soothing Melody', [2, 3, 4], [], false, 'One ally, any rank: a stress heal and a little Regen.'], ['Rousing Anthem', [2, 3, 4], [], false, '2 Strength and 1 Haste on every ally. Once every 4 turns.'], ['Sharp Refrain', [2, 3, 4], [], false, '2 Keen and 1 Haste on every ally. Once every 4 turns.']],
+    squad: ['<b>Slow allies</b>: its Haste and Cadence get low-DEX hitters (<span class="sk">Two-handed</span>, <span class="sk">Berserk</span>) to act before the foes', '<b>Even-damage teams</b>: Regen Song pays most when every ally takes about the same damage'],
+    note: 'Cadence is a lasting buff, like Leadership\'s Valor, Resolve and Composure.' },
+  { n: 'Animal Companion', rk: { f: [1, 2, 3, 4], h: [1, 2, 3, 4], t: 'the pet' }, f: 'support', r: 'mixed', a: { CHA: 1, STR: 1, CON: 1 },
+    id: 'Guided by lore: the merc\'s pet sets its kit. The skill has no theme of its own; its cards cover everything (short and long reach, area, pulls, Stuns, Marks, curses, shields, heals, comfort), and the AI picks the ones that fit the pet: a hawk strikes from afar, a bear knocks back, a hound hunts the Marked. Every card carries +1 mod, also picked to fit the pet (Bleeding for a hound, Poisoning for a snake). Used from any rank; the pet has no rank of its own.',
+    lacks: 'A theme of its own: each card is middling, about 10% weaker for its extra mod, and its strength is in fitting the squad. Burst.',
+    ab: [['Short-Range Attack', [1, 2, 3, 4], [1, 2], false, 'Damage on a foe in ranks 1–2. +1 mod.'], ['Long-Range Attack', [1, 2, 3, 4], [1, 2, 3, 4], false, 'Light damage on any foe. +1 mod.'], ['Two-Foe Attack', [1, 2, 3, 4], [1, 2], true, 'Damage on the foes in ranks 1 and 2. +1 mod.'], ['All-Foe Attack', [1, 2, 3, 4], [1, 2, 3, 4], true, 'Cooldown 2: light damage on every foe. +1 mod.'], ['Hunt the Marked', [1, 2, 3, 4], [1, 2, 3], false, 'Damage on a foe in ranks 1–3, +80% on a Marked one. +1 mod.'], ['Pulling Attack', [1, 2, 3, 4], [2, 3, 4], false, 'Light damage on a foe in ranks 2–4, and pulls it 1. +1 mod.'], ['Knock-Back Attack', [1, 2, 3, 4], [1, 2], false, 'Light damage on a foe in ranks 1–2, and pushes it 1. +1 mod.'], ['Stunning Attack', [1, 2, 3, 4], [1, 2], false, 'Cooldown 3: damage and Stun on a foe in ranks 1–2. +1 mod.'], ['Mark Foe', [1, 2, 3, 4], [1, 2, 3, 4], false, 'Marked on any foe for 3 turns. +1 mod.'], ['Weaken Foe', [1, 2, 3, 4], [1, 2, 3, 4], false, '3 Weak on any foe. +1 mod.'], ['Exposing Attack', [1, 2, 3, 4], [1, 2, 3], false, 'Light damage and 1 Vulnerable on a foe in ranks 1–3. +1 mod.'], ['Shield Ally', [1, 2, 3, 4], [], false, 'A shield on an ally. +1 mod.'], ['Heal Ally', [1, 2, 3, 4], [], false, 'Heals an ally. +1 mod.'], ['Brace Ally', [1, 2, 3, 4], [], false, '3 Block on an ally. +1 mod.'], ['Empower Ally', [1, 2, 3, 4], [], false, '2 Strength on an ally. +1 mod.'], ['Comfort Ally', [1, 2, 3, 4], [], false, 'Cooldown 2: relieves 10 stress of an ally. +1 mod.']],
+    squad: ['<b>Any squad</b>: its pet fills what the squad lacks; with no healer, a pet that heals and shields; with melee only, a pet that reaches rank 4', '<b>Mark payoffs</b>: Mark Foe feeds <span class="sk">Beast Blood</span>\'s big hits and Hunt the Marked', '<b>Movers</b>: Pulling Attack drags a foe into the reach of <span class="sk">Two-handed</span> and <span class="sk">Unarmed</span>'],
+    note: 'The pet: set at recruitment; the AI names it and, from the skill\'s deal, picks the cards that fit it and each card\'s +1 mod, the regular AI mod pick, as Ancient Blood\'s. The extra mod costs about 10% of a card\'s power, as Ancient Blood\'s. Status attacks are cut: the +1 mod brings the pet\'s status (Bleeding, Poisoning, Chilling). Cut: Pet Hunts the Frailest; Pet Slowing, Bleeding and Poison Attacks; Hunted, Go for the Throat and Drag Down from the last draft.' },
+  { n: 'Doctor', rk: { f: [1, 2, 3, 4], h: [1, 2, 3], t: 'heals from 1–4, attacks from 1–3' }, f: 'support', r: 'mixed', a: { CHA: 2, INT: 1 }, ruled: true,
+    id: 'The surgeon: single-target heals, Bleed and cures. Every heal works from any rank; its scalpels work from 1–3 onto 1–3. CHA for the heals, INT for the Bleed.',
+    lacks: 'Regen and team-wide healing: it mends one ally at a time, at once. Little direct damage.',
+    ab: [['Patch Up', [1, 2, 3, 4], [], false, 'A big heal on one ally.'], ['Bloodletting', [1, 2, 3, 4], [], false, 'A very big heal on one ally, who takes a small Bleed.'], ['Stitch Up', [1, 2, 3, 4], [], false, 'Cures Bleed, Poison and Burn on one ally, and heals a little.'], ['Clean Slate', [1, 2, 3, 4], [], false, 'Removes every token on one ally, good and bad; heals it for each one removed.'], ['Scalpel', [1, 2, 3], [1, 2, 3], false, 'Tiny damage; big Bleed.'], ['Deepen the Wound', [1, 2, 3], [1, 2, 3], false, 'Bleed; a bigger Bleed if the foe already bleeds.']],
+    squad: ['<b>Bleed exploiters</b>: <span class="sk">Dual Wield</span>\'s Open the Wounds and Bleed Exploit cash its Bleeds', '<b>Festering</b>: <span class="sk">Saboteur</span>\'s Festering makes its Bleeds hurt more', '<b>One big target</b>: a <span class="sk">Berserk</span> or a <span class="sk">Weapon and Shield</span> tank that takes most of the hits; Clean Slate also clears a Berserk\'s Vulnerable'],
+    note: 'Cut: the team-wide cards, Regen, Ward, Deathward (Holy and Berserk own it), Triage, Open Artery, Poison Needle, Stimulant Shot.' },
+  { n: 'Alchemy', rk: { f: [3, 4], h: [1, 2, 3], hm: [4], t: 'and allies' }, f: 'support', r: 'mixed', a: { INT: 2, CHA: 1 }, ruled: true,
+    id: 'The brewer: Poison, Burn, heals and cures, with very little direct damage. Every card runs out within the fight: the two flasks after 4 uses, the rest after 1–3. CHA for the potions, INT for the ailments.',
+    lacks: 'Direct damage, and stamina in long fights once its limited cards are spent.',
+    ab: [['Poison Flask', [3, 4], [1, 2, 3], false, '4 times a fight: very little damage; big Poison.', [], [4]], ['Fire Flask', [3, 4], [1, 2, 3], false, '4 times a fight: high Burn.', [], [4]], ['Fire Bomb', [3, 4], [1, 2], true, 'Twice a fight: hits both foes 1–2, a big Burn on each.'], ['Poison Gas', [3, 4], [1, 2, 3, 4], true, 'Once a fight: hits every foe, medium Poison.'], ['Flashbang', [3, 4], [3, 4], true, 'Once a fight: hits both foes 3–4, Stun and a little Burn.'], ['Healing Potion', [3, 4], [], false, 'Three times a fight: a big heal on one ally.'], ['Remedy', [3, 4], [], false, 'Twice a fight: cures every ailment on one ally, and a good heal on top.']],
+    squad: ['<b>Act again</b>: <span class="sk">Warfare</span>\'s Command and <span class="sk">Performance</span>\'s Encore throw a second limited flask in a boss round', '<b>Ailment boosters</b>: <span class="sk">Saboteur</span>\'s Festering on its Poison and Burn', '<b>Burn cashers</b>: <span class="sk">Fire Magic</span>\'s Spread Flames and Detonate cash its Fire Bomb'],
+    note: 'Cut: the shield potion, the Cursed and Weak powders, Stunning Flask, Burst Poison, Regen Tonic, Healing Mist.' },
+  { n: 'Carousing', rk: { f: [1, 2, 3, 4], h: [1, 2], t: 'mostly self' }, f: 'support', r: 'mixed', a: { CON: 2, CHA: 1 }, ruled: true,
+    id: 'The drunkard: limited uses a quest and once a fight. Big lasting buffs on itself (like Leadership, but selfish), other self-buffs, and smaller stress heals.',
+    lacks: 'Anything for allies, and repeat use: its drinks run out within the quest.',
+    ab: [['Liquid Courage', [1, 2, 3, 4], [], false, 'Twice a quest: 3 Valor and 3 Cadence on itself.'], ['Iron Gut', [1, 2, 3, 4], [], false, 'Twice a quest: 3 Resolve and 2 Composure on itself.'], ['Quick Drink', [1, 2, 3, 4], [], false, 'Twice a quest: 2 Valor on itself, and it acts again.'], ['Drink', [1, 2, 3, 4], [], false, 'Once a fight: heals itself, heals some of its stress, and 2 Strength on itself.'], ['Heavy Drink', [1, 2, 3, 4], [], false, 'Once a fight: 3 Strength and 2 Haste on itself.'], ['Painkiller Drink', [1, 2, 3, 4], [], false, 'Once a fight: 3 Block+ and Taunt for 2 turns on itself.'], ['Fire Breath', [1, 2], [1, 2], true, 'Once a fight: hits both foes 1–2, a big Burn on each.']],
+    squad: ['<b>Lasting buffers</b>: <span class="sk">Leadership</span> and <span class="sk">Performance</span> stack on its own lasting buffs, up to the cap of 3', '<b>Boss fights</b>: it saves its twice-a-quest drinks for them', '<b>Burn cashers</b>: <span class="sk">Fire Magic</span>\'s Detonate and Spread Flames cash Fire Breath'],
+    note: 'Cut: the hangovers, the drinks for allies, Bottle Smash, Stimulant, Taunting Drink, Hair of the Dog, Broken Bottle Slash, Poisoned Bottle.' },
+];
+const BUILDS = [
+  ['Paladin', 'Two-handed', 'Holy Magic', 'Hits hard and heals, middling at both. Your example class.'],
+  ['Knight', 'Weapon and Shield', 'Defender', 'The wall: the most CON a pair gets.'],
+  ['Assassin', 'Throwing', 'Stealth', 'Fast: DEX 15 acts first, hides, ambushes.'],
+  ['Pyromancer', 'Fire Magic', 'Alchemy', 'All ailments: INT 14.'],
+  ['Fencing bard', 'Single Weapon', 'Performance', 'Crits and Dodge, buffs on the side.'],
+  ['Plague doctor', 'Dark Magic', 'Doctor', 'Curses and patches; needs calming.'],
+  ['Ranger', 'Shooting', 'Animal Companion', 'Back rank; the pet works from anywhere.'],
+  ['Flagellant', 'Unarmed', 'Martyr', 'Whips itself raw to keep the squad standing.'],
+];
+
+// the weapon kind a card needs (designer: Bladed, Blunt, Thrusting); an untagged card fits every weapon
+const TAGS = {
+  'Two-handed': { Sunder: 'Blunt', Stun: 'Blunt', 'Bleeding Cleave': 'Bladed' },
+  Polearm: { 'Sweeping Charge': 'Bladed' },
+  Throwing: { 'Bleeding Throw': 'Bladed', Bola: 'Blunt', 'Stunning Throw': 'Blunt' },
+  'Fire Magic': { 'Fire Spray': 'Melee', 'Fire Bolt': 'Ranged', Immolate: 'Ranged', Fireball: 'Ranged' },
+  Stealth: { 'Strike from the Shadows': 'Melee', Assassinate: 'Melee', 'Stealth Shot': 'Ranged' },
+  'Single Weapon': { Lunge: 'Thrusting', 'Precise Strike': 'Thrusting', 'Blood Slash': 'Bladed' },
+};
+const tags = (sk, n) => (TAGS[sk]?.[n] ?? '').split(' ').filter(Boolean).map(t => `<i class="tag">${t}</i>`).join('');
+const by = Object.fromEntries(S.map(s => [s.n, s]));
+const legend = document.getElementById('legend');
+for (const [k, [c, eff, chk]] of Object.entries(A)) {
+  legend.insertAdjacentHTML('beforeend', `<div class="leg" style="--c:var(--${c})"><b>${k}</b><span>${eff}</span><i>Checks: ${chk}</i></div>`);
+}
+const tot = {}; for (const s of S) for (const [k, v] of Object.entries(s.a)) tot[k] = (tot[k] || 0) + v;
+document.getElementById('totals').innerHTML = 'Points across all 27 skills: ' + Object.keys(A).map(k => `<span><b style="color:var(--${A[k][0]})">${k}</b> ${tot[k] || 0}</span>`).join('') + ` <span>(total ${Object.values(tot).reduce((a, b) => a + b, 0)})</span>`;
+
+const filters = document.querySelector('.filters');
+for (const k of Object.keys(A)) filters.insertAdjacentHTML('beforeend', `<button type="button" data-f="${k}" aria-pressed="false">${k}</button>`);
+for (const [f, [t]] of Object.entries(FAM)) filters.insertAdjacentHTML('beforeend', `<button type="button" data-f="fam:${f}" aria-pressed="false">${t}</button>`);
+
+const pts = a => Object.entries(a).flatMap(([k, v]) => Array(v).fill(k)).map(k => `<span class="pt" style="--c:var(--${A[k][0]})">${k}</span>`).join('');
+const splitTxt = a => Object.entries(a).map(([k, v]) => `${k} ${v}`).join(' · ');
+const lean = a => (a.STR || 0) > (a.INT || 0) ? '<span class="lean" style="--c:var(--str)">direct</span>' : (a.INT || 0) > (a.STR || 0) ? '<span class="lean" style="--c:var(--int)">ailment</span>' : '';
+const dots = (f, h, area, fm = [], hm = []) => {
+  const own = [4, 3, 2, 1].map(r => `<i class="d${f.includes(r) ? ' on' : fm.includes(r) ? ' on minor' : ''}"></i>`).join('');
+  const foe = [1, 2, 3, 4].map((r, k) => (k && area && h.includes(r) && h.includes(r - 1) ? '<b class="ln"></b>' : k ? '<b class="gap"></b>' : '') + `<i class="d${h.includes(r) ? ' hit' : hm.includes(r) ? ' hit minor' : ''}"></i>`).join('');
+  const m = (a, b) => a.join(', ') + (b.length ? ` (minor ${b.join(', ')})` : '');
+  return `<span class="dots" aria-label="used from ${m(f, fm)}; hits ${h.length ? m(h, hm) : 'no foe'}${area ? ' (all)' : ''}"><span class="own">${own}</span><span class="sep"></span><span class="foe">${foe}</span></span>`;
+};
+const fams = document.getElementById('families');
+for (const [f, [title, sub]] of Object.entries(FAM)) {
+  const list = S.filter(s => s.f === f);
+  fams.insertAdjacentHTML('beforeend', `<section class="family"><header><h2>${title}</h2><p>${list.length} skills${sub ? ' · ' + sub : ''}</p></header><div class="grid">${list.map(s => `
+    <article class="skill${s.ruled ? ' isruled' : ''}" data-a="${Object.keys(s.a).join(' ')}" data-fam="${f}">
+      <div class="top"><h3>${s.n}</h3><span>${lean(s.a)} <span class="role">${s.r}</span>${s.ruled ? ' <span class="ruled">ruled</span>' : ''}</span></div>
+      <div class="top"><div class="pts" aria-label="${splitTxt(s.a)}">${pts(s.a)}</div><span class="split">${splitTxt(s.a)}</span></div>
+      <div class="rkrow">${dots(s.rk.f, s.rk.h, false, s.rk.fm, s.rk.hm)}${s.rk.t ? `<span class="split">${s.rk.t}</span>` : ''}</div>
+      <p class="id">${s.id}</p>
+      ${s.ab ? `<div class="abs">${s.ab.map(([n, f, h, ar, t, fm, hm]) => `<div class="ab">${dots(f, h, ar, fm, hm)}<div><b>${n}</b>${tags(s.n, n)} <span>${t}</span></div></div>`).join('')}</div>` : ''}
+      <dl>
+        <dt>Lacks</dt><dd>${s.lacks}</dd>
+        <dt>In the squad</dt><dd><ul>${s.squad.map(x => `<li>${x}</li>`).join('')}</ul></dd>
+      </dl>
+      ${s.note ? `<div class="note">${s.note}</div>` : ''}
+    </article>`).join('')}</div></section>`);
+}
+
+const builds = document.getElementById('builds');
+for (const [cls, a, b, txt] of BUILDS) {
+  const st = { STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10, LUK: 10 };
+  for (const s of [by[a], by[b]]) for (const [k, v] of Object.entries(s.a)) st[k] += v;
+  builds.insertAdjacentHTML('beforeend', `<div class="build"><h3>${cls}</h3><div class="pair">${a} + ${b}</div>
+    <div class="stats">${Object.entries(st).map(([k, v]) => `<span class="stat" style="--c:var(--${v > 10 ? A[k][0] : 'muted'})">${k} ${v}</span>`).join('')}</div><p>${txt}</p></div>`);
+}
+
+filters.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  filters.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('.skill').forEach(el => {
+    const on = f === 'all' || (f.startsWith('fam:') ? el.dataset.fam === f.slice(4) : el.dataset.a.split(' ').includes(f));
+    el.classList.toggle('dim', !on);
+  });
+});
+</script>
