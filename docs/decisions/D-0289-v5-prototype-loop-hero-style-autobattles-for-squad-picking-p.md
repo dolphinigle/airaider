@@ -37,6 +37,8 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 
 v4 is finished first; this is not built in v4.
 
+**The design order for v5** (designer, 2026-10-28): the core gameplay loop comes first, then the combat design. Combat gets checked early to see whether it works. v4's combat design was not what failed. Its core loop was: the combat did not force team building, so the player looked for 4 units that work for EVERYTHING. So v5's loop has to make each quest ask for its own squad, and the combat has to show whether it does.
+
 ## Consequences
 
 - The fun moves to the board and the barracks: reading a quest, picking its squad, building mercs who answer different threats.

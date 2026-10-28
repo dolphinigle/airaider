@@ -94,6 +94,7 @@ Rules:
 - **Long lines with no HP back between fights are unwinnable.** With D-0245's level-grown lines, every line with a boss after 3+ fights wins near 0% for the auto-player (Medium Lv 5+, every Long, Short Lv 8); quest length needs recovery inside the quest or smaller fights per node. (E-0020)
 - **Foe threat linear in damage under-prices walls.** Re-pricing D-0246's role threat by damage made the Brute a third the price, packs bought more HP, fights ran a round longer and Short wins fell 61% → 46%; threat × √(damage ratio) came out about neutral (Short 58%, Medium 23%). (E-0020)
 - **Bosses were over size after the ability-budget retune.** A fresh squad of 4 won bosses 78 / 63 / 43% at Lv 3 / 5 / 8 (rooms 100%); boss HP 1.5 → 1 pack and escort 0.75 → 0.5 gives 98 / 85 / 78%.** Even then, a boss after 3 fights with no recovery wins under 10%; a 25% heal cap barely helps (most squads lack a strong healer). (E-0021)
+- **A battle that one all-round squad of 4 can clear does not make squad building.** The designer's read of v4 (2026-10-28): the combat itself was fine, and the core loop failed. Nothing in the loop pushed the player to build a squad for a given quest. It only asked for 4 mercs who handle everything. A fix has to make each quest ask for different answers. (D-0289)
 
 ## Open
 
