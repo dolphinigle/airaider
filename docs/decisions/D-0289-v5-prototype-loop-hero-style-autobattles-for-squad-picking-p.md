@@ -28,6 +28,7 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 - **Stats are of the autobattle kind** (attack speed and the like).
 - **Skills run on timed cooldowns** (3s, 6s, 9s) and fire on their own as soon as they are ready.
 - **One quest a week.** The board offers a few (three); the squad goes on one.
+- **A quest is a series of battles and skill checks** (designer, 2026-10-28), so the squad needs answers for both the fights and the checks.
 - **Mercs who stay home work jobs** at the homebase, which is probably a grid: a quarry worker mines Building Material that week. A merc benched for a bad match-up still earns.
 - **The worked example:** of three quests, one is against undead, who resist physical damage. The two-hander works the quarry this week; a mage, a knight to protect and a healer take the quest.
 - **The goal is squads built for the quest, not for everything.** A quest shows what it holds (undead), and the player sends the mercs who answer it (holy damage). Foes are still answered through damage types and weaknesses, not foe-class cards (D-0231).
