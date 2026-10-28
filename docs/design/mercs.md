@@ -57,7 +57,7 @@ A skill is also a number of coins, shown like a stat: "Swords (Light Weapons) �
 | **Warfare** | back (D-0095): orders that **move allies between ranks** (D-0101), debuffs foes, some buffs | STR + INT |
 | **Leadership** | your side: party auras, Resolve, focus-fire orders; rare, weak stress healing (D-0062); doesn't move allies (D-0101) | CHA |
 | **Performance** | songs, Haste, distraction; rare, weak stress healing | DEX + CHA |
-| **Animal Companion** | a fighting pet, like the Houndmaster (no rank of its own) | CHA |
+| **Animal Companion** | a fighting pet, like the Houndmaster (no rank of its own); **guided by lore** (D-0286 proposed): its cards cover everything, used from any rank, each with +1 mod, and the AI picks cards and mods to fit the pet | CHA |
 | **Dirty Fighting** | their side (was Villainy, D-0074): debuffs (Cursed, Weak), Marked, yanking foes forward (D-0101) | STR + DEX (D-0098 → D-0200) |
 | **Retaliation** | (was Counter, D-0098 → D-0200) counters, ripostes, punishing foes that hit you or a neighbor; archers shoot back | DEX + CON |
 | **Stealth** | hiding, ambush strikes | DEX |
