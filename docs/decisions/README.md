@@ -293,4 +293,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0284](D-0284-dread-is-foe-only-no-terrifying-mod-stress-does-nothing-to-f.md) | Dread is foe-only: no Terrifying mod, stress does nothing to foes | accepted | designer | 2026-10-27 |
 | [D-0285](D-0285-sell-tickets-and-materials-at-the-merchant.md) | Sell tickets and materials at the Merchant | accepted | designer | 2026-10-27 |
 | [D-0286](D-0286-cut-attributes-three-staggered-skills-one-card-pick-of-two-e.md) | Cut attributes: three staggered skills, one card pick of two each level, traits replace stats | proposed | designer | 2026-10-27 |
+| [D-0287](D-0287-sprite-poses-base-attacking-with-skill-1-attacking-with-skil.md) | "Sprite poses: base, attacking with skill 1, attacking with skill 2, damaged, buffing" | proposed | designer | 2026-10-28 |
 <!-- index:end -->

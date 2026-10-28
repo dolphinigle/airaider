@@ -140,6 +140,7 @@ Each ruling or tuned working call after `v4-design-baseline`: date, record, one 
 - 2026-10-25, D-0246 working (Claude): role damage Fodder 1.2, Skirmisher 1.1, Striker 1.0, Payoff 0.8, Bruiser 0.65, Guard 0.6, Brute 0.5; a role's threat scales with its HP and with √ of its damage change (linear under-priced walls, E-0020).
 - 2026-10-25, D-0249: Short 2–3 fights, Medium 3–5, the Long becomes the Marathon (5–8) with a healing point midway that heals the squad to full (working).
 - 2026-10-25, D-0250: the real game's sprite sets need more poses (a buffing pose first); not in v4 for now.
+- 2026-10-28, D-0287 (designer, proposed, not built): a merc's sprite set is five poses: base, attacking with skill 1, attacking with skill 2, damaged, buffing; ideally buffing per skill too (seven), probably too much.
 - 2026-10-25, D-0251: merc names come from the engine's lists in the docs, not the AI (partial supersede of D-0149); the scheme starts from v3's, later.
 - 2026-10-25, D-0252: each level up the player picks the third stat coin from three offered stats (the two others still talent-led); every level fixed by the merc's seed; a higher-level recruit starts at Lv 1 with banked XP. To be playtested.
 - 2026-10-26, D-0253: the level-up stat offer is two stats, not three (a stat outside the talents offered on half the levels).
