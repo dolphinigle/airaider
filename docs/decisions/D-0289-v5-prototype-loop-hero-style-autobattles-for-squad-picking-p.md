@@ -18,6 +18,8 @@ The doubt first raised and then set aside: "loop hero is too simple. its core me
 
 Later the same day (2026-10-28), more v5 ideas, for the Friday design pass: "Key concepts: auto battles, one quest per week. \"idle\" heroes get assigned jobs in home. We have a \"homebase\" system. Probalby grid. Example: three quests offered. One is against undead, who is physical resistant. So my two handed guy i put to work in quarry this week mining for Building Material. I sent my mage, a knight to protec, and a healer for the quest. Autobattle: each unit has skills, each on cooldowns (eg 3s 6s 9s), they get fired once their cooldown is over (autobattle style)."
 
+The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\"": a colony of people with jobs at home, played a week at a time instead of in real time.
+
 ## Decision
 
 **The next prototype (v5) tries a Loop Hero-style battle**, to compare with v4's turn-based fights for fun:
