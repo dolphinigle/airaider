@@ -85,7 +85,7 @@ Attributes run about 5–19 (roll, race, skill bonuses) and never grow, so every
 
 ## Designer rulings, 2026-10-27 (eleven points)
 
-1. **Each battle skill gives 4 attribute points**, split differently per skill.
+1. **Each battle skill gives 4 attribute points**, split differently per skill. Then 3 (designer, 2026-10-28; see the 3-point bullet below).
 2. **Balance testing** stays on player-built squads, not completely random ones ("player has agency"); with no stat-skill mismatch it should be easier.
 3. **Checks:** attribute + skill level, the attribute alone untrained ("wasnt an issue before").
 4. **The AI picks the starting cards**; fewer AI calls with these cuts. **The AI also names each merc's class**, text only (two-handed + holy: "Paladin"), flavor.
@@ -146,6 +146,8 @@ Claude offered a split by how a merc wins (STR how hard you hit, INT how well yo
 - **A type Vulnerability is −30%, not −50% (designer, 2026-10-28):** "its main purpose should be to brute force hits to still attack resistant enemies, not to be better vulnerability". Plus tier −45%; Claude prices it 25 (statuses.md, ability-budget.md). Not built: the engine is still −50%.
 - **The page shows ranks as Darkest Dungeon's circles**, and each skill lists its key cards.
 - **The AI's card list marks each card blunt or bladed** (designer: "Stun and Armor break are more for blunt weapons, cleaves are more for bladed weapons"), so the AI's picks fit the weapon it names; Claude extends it to other skills' weapon kinds (spear vs halberd).
+
+- **Each battle skill gives 3 attribute points, not 4 (designer, 2026-10-28):** "3 stats is better than 4? ... 4 is maybe too strong and build restricting". A merc's 2 battle skills then add at most +6 to one attribute (10 + 6 + race + trait lands near 19), and the skills pull less on build choice. These splits replace every split in the bullets above (Claude's conversion, designer-amended): Two-handed STR 3; Polearm STR 2, CON 1; Weapon and Shield STR 1, CON 2; Dual Wield STR 1, DEX 1, INT 1 (designer); Single Weapon STR 1, DEX 2; Unarmed STR 1, DEX 1, CON 1; Shooting STR 2, DEX 1; Throwing DEX 2, INT 1; Fire Magic INT 2, STR 1; Frost Magic INT 3; Lightning Magic INT 2, DEX 1; Holy Magic CHA 3; Dark Magic STR 2, INT 1; Berserk STR 2, CON 1; Stealth DEX 3; Saboteur INT 2, DEX 1; Defender CON 3 (designer: all CON); Warfare DEX 2, INT 1; Leadership CHA 3 (designer); Performance CHA 2, DEX 1; Doctor CHA 2, INT 1; Alchemy INT 2, CHA 1; Carousing CON 2, CHA 1; Survivor CON 2, CHA 1; Beast Blood STR 1, DEX 1, CON 1 (designer); Ancient Blood CON 1, CHA 1, INT 1 (designer); Animal Companion CHA 1, STR 1, INT 1 (designer).
 
 **Next, after the compact:** redo every battle skill's 4 attribute points, the skills' identities and the attribute choices against these new rules.
 
