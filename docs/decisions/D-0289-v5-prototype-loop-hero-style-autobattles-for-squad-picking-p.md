@@ -24,14 +24,15 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 
 **The next prototype (v5) tries a Loop Hero-style battle**, to compare with v4's turn-based fights for fun:
 - **Fights are full autobattles**: the player does not act inside a fight.
-- **Each merc equips three skills**: one basic attack and two skills with cooldowns. A cooldown skill can carry a condition for when it fires.
+- **Each merc uses 2 skills, one picked from each of its skill lines** (designer, 2026-10-29; this replaces the earlier draft of three skills, one basic and two on cooldowns). **A skill line's base skills are simple.** Two-handed, for example: Cleave deals 80% of Power as damage to ALL foes, and Overhead Swing deals 110% to one foe.
+- **Every skill has at least one mod, and mods are impactful**: one deals half the damage and turns the other half into Bleed, another changes the damage type.
 - **Stats are of the autobattle kind** (attack speed and the like).
 - **Skills run on timed cooldowns** (3s, 6s, 9s) and fire on their own as soon as they are ready.
 - **One quest a week.** The board offers a few (three); the squad goes on one.
 - **Mercs keep v4's traits and skills**, and skills also cover home work (Mining) (designer, 2026-10-28).
 - **v4's star system probably continues** (designer, 2026-10-28: "i like the star system from v4"): a merc's star, skill stars that set mod odds, and trait stars as rarity (design/mercs.md §Stars).
 - **Captives and relics are planned for v5** (designer, 2026-10-28). Captives take over home jobs as the game goes on. Early on, a few miners are enough, and mercs mine on their idle weeks. Later, mercs are worth more in the field, so the player brings back captives to work the mines instead. What relics do is open.
-- **A quest is a series of battles and skill checks** (designer, 2026-10-28), so the squad needs answers for both the fights and the checks.
+- **A quest is a series of battles and skill checks** (designer, 2026-10-28), so the squad needs answers for both the fights and the checks. **Each quest is a mini roguelite**, a sequence of battles and decisions (2026-10-29). Example of a choice between two rooms: in one, every foe deals 20% more damage for the rest of the quest; in the other, they deal 50% more, but the quest pays one extra item when it is completed.
 - **Mercs who stay home work jobs** at the homebase, which is probably a grid: a quarry worker mines Building Material that week. A merc benched for a bad match-up still earns.
 - **The worked example:** of three quests, one is against undead, who resist physical damage. The two-hander works the quarry this week; a mage, a knight to protect and a healer take the quest.
 - **The goal is squads built for the quest, not for everything.** A quest shows what it holds (undead), and the player sends the mercs who answer it (holy damage). Foes are still answered through damage types and weaknesses, not foe-class cards (D-0231).
@@ -39,6 +40,14 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 v4 is finished first; this is not built in v4.
 
 **The core motivation is wealth** (designer, 2026-10-28: "like most of the capitalism sims etc"): the player plays to grow rich, and quests, home jobs, mercs and captives are means to that end.
+
+**The core of the game is big numbers** (designer, 2026-10-29): each merc has **Power**, a computed number for their overall combat strength, and most things funnel into it. Decorating a merc's bedroom, for example, raises their HP, damage and so on, and so their Power.
+
+**The core gameplay loop** (designer, 2026-10-29):
+1. Assign mercs to jobs and to the quest.
+2. Go on the quest and (hopefully) complete it, for gold.
+3. Come back and read the base report (the quarry mined so much material; the recruiter job brings tickets).
+4. Do things at the base, then repeat.
 
 **Home jobs and quests each supply what the other can't** (designer, 2026-10-28, taken from Song of Syx). Home jobs are needed to maintain things, and the quarry produces the Building Material that building needs. Quests are the MAIN way to get the things home jobs cannot produce. So the player eventually has to do both.
 
@@ -48,6 +57,6 @@ v4 is finished first; this is not built in v4.
 
 - The fun moves to the board and the barracks: reading a quest, picking its squad, building mercs who answer different threats.
 - Quests must say enough up front to pick for (D-0288's ticket lines point the same way).
-- The kits of D-0286 are much simpler under three skills; much of v4's card work is not carried over.
+- The kits of D-0286 are much simpler under 2 skills a merc; much of v4's card work is not carried over.
 - Every week is a split: the quest squad against the home jobs, so the bench is a choice too.
 - Open for v5: what the homebase grid holds and how jobs pay; what the player does during a fight, if anything; how many mercs a squad sends; how much a quest reveals.
