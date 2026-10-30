@@ -85,6 +85,8 @@ Claude's notes, for the designer's ruling:
 
 Claude's notes: Heavy's X is about +65% (+50% to make up for fewer hits, +10% as a mod, a little more for the risk of overkill). Charging suits short fights (Swarm) and Slow Start long ones (Single target, Boss), so they lean towards answers without being tied to one. Guarded is the first mod that isn't damage; it is worth more on a merc the foes hit most. Focused: Claude suggests it count only in fights that start with one foe, or it works at the end of every fight.
 
+**Battle skills start as archetypes** (designer, 2026-10-30, on Claude's draft of Two-handed, Dual Wield, Shooting and Holy Magic: "two-handed good. dual wield bck. holy magic bad. i think instead of creatig the skills, you should create the archetypse first. like two handed is good: always physical, then either area or slow hit."): before its abilities, a battle skill gets an archetype: its damage type and the few shapes its abilities take. **Two-handed: always Physical; area or a slow hit.** Its draft abilities (Cleave, Big Cleave, Overhead Smash) fit it.
+
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
