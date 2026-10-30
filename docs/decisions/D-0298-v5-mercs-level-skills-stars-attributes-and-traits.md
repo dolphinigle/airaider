@@ -193,6 +193,12 @@ Claude's notes: with Cooking specific, the Kitchen (the first Morale step after 
 
 Common skills have no minimum (every merc has them).
 
+**Merc traits** (designer, 2026-10-30, on Claude's answer to "do you think its also more fun if merc traits have tiers?": "sounds good. in that case we can design mercs first."):
+- **Merc traits are mostly binary, with 3–4 RimWorld spectrums** (Lazy → Hard Worker → Industrious; Pessimist → Optimist → Sanguine). A trait is personality, not a number chase; mercs already have graded stars and attributes.
+- **A trait's star is its rarity, not its strength** (v4, D-0148): rarer traits are weirder, not bigger.
+- **A trait can set a room taste** in the relic quality vocabulary (Magpie likes Shiny; Antiquarian likes Ancient, D-0299): traits decide what a merc wants, relic grades how well a room gives it.
+- **Merc traits are designed first**, then captives and relics.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
