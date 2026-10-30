@@ -30,15 +30,18 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
      - 20% of the damage to every other foe (swarms).
      - −20% dodge chance on the foes it hits.
      - 10% of the damage as Bleed, a damage over time for the next 5s, as in Path of Exile; some foes are weak to it. The Bleed mechanic is designed later.
-- **Heal 10% of the damage dealt** was also among the designer's examples. Its category is open.
+
+**The designer's rulings on the categories** (2026-10-30: "conversion should also have that change damage to dot damage, eg conversion to bleed, poison, etc. the answer should just be answer for each category that we'll make later. the leech 10% go to pure."):
+- **Conversion also turns damage into damage over time**: to Bleed, Poison and the like, as well as to another damage type.
+- **The answers are one answer for each enemy category**, made later with the enemy design.
+- **Leech (heal 10% of the damage dealt) is a pure mod.** Healing stays rare: 10% of the damage is far below any foe's damage.
 - **The ability and enemy designs are made together**, so that certain abilities beat certain enemy types: area attacks beat swarms.
 
 Claude's notes, for the designer's ruling:
 - **Which star sets the count?** Claude: the merc's star. The count is rolled once, and both core abilities get it; it is the merc's "rarity you can see".
 - **The AI picks the mods from a deal too**, as in v4: the engine deals count + 2 fitting mods, and the AI picks the count. Without the AI, the engine's pick stands.
 - **Price a conditional mod by its reach:** about 10% ÷ the share of fights it works in. One that works in a third of fights is worth about +30% there. This is v4's Hunter rule (+80%) made milder, since v5 mods stack up to 5.
-- **Answers are effects, not foe names:** "20% to every other foe" beats swarms, never "+30% against undead". This keeps D-0231 (a card never works only against a foe class) and lets one mod answer several kinds of foe.
-- **Life Leech** (heal 10% of the damage dealt) **as a fourth category, Survival**, priced like pure damage. Its value is across a quest, since HP carries over (D-0293). Healing stays rare: 10% of the damage is far below any foe's damage.
+- **Answers are effects, not foe names:** "20% to every other foe" beats swarms, never "+30% against undead". This keeps D-0231 (a card never works only against a foe class).
 - **At most one conversion mod per ability.** A second one would undo the first.
 - **Mod count odds**, a draft for the balancer (the share of each count):
 
@@ -57,4 +60,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
-- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the Bleed mechanic and the other ailments; Leech's category; the abilities of each battle skill.
+- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the damage-over-time kinds (Bleed, Poison, ...) and how they work; the answer for each enemy category; the abilities of each battle skill.
