@@ -170,7 +170,7 @@ Claude's notes, checked against v4's 11 check skills, D&D 5e's 18 and RimWorld's
 
 **Ruled** (designer, 2026-10-30: "yup add Athletics and Artistry. \"Intellectual\" is merged into Lore i think. minimum stars after this. show me the battle/common/special skills list first"): **Athletics is a common skill and Artistry a specific one; RimWorld's Intellectual is merged into Lore.** Minimum stars come next.
 
-The list now (21 skills; it grows with buildings):
+The list now (32 skills; it grows with buildings):
 - **Battle (14, D-0296):** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing, Fire Magic, Frost Magic, Lightning Magic, Holy Magic, Dark Magic, Animal Companion.
 - **Common (12):** Nature, Survival, Athletics, Construction, Mining, Cooking, Crafting, Performance, Negotiation, Leadership, Intimidation, Lore.
 - **Specific (6):** Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
