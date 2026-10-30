@@ -300,4 +300,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | proposed | designer | 2026-10-30 |
 | [D-0292](D-0292-v5-prestige-maintained-research-points-unlock-buildings-as-i.md) | v5 Prestige: maintained research points unlock buildings, as in Song of Syx | proposed | designer | 2026-10-30 |
 | [D-0293](D-0293-v5-combat-each-combat-skill-gives-one-ability-two-equipped-f.md) | v5 combat: each combat skill gives one ability, two equipped, fired on cooldown | proposed | designer | 2026-10-30 |
+| [D-0294](D-0294-v5-ability-mods-same-count-per-merc-by-star-about-10-each-in.md) | v5 ability mods: same count per merc by star, about +10% each, in categories | proposed | designer | 2026-10-30 |
 <!-- index:end -->
