@@ -297,4 +297,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0288](D-0288-quest-reward-tickets-carry-a-teaser-line.md) | Quest reward tickets carry a teaser line | proposed | designer | 2026-10-28 |
 | [D-0289](D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md) | v5 prototype: Loop Hero-style autobattles for squad picking per quest | proposed | designer | 2026-10-28 |
 | [D-0290](D-0290-v4-prototyping-is-done-v5-starts-as-a-turn-based-rimworld.md) | v4 prototyping is done; v5 starts as a turn-based RimWorld | accepted | designer | 2026-10-30 |
+| [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | proposed | designer | 2026-10-30 |
 <!-- index:end -->
