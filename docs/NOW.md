@@ -28,19 +28,19 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The core holds for long sessions** (designer, 2026-10-30): at ~15 minutes a week, 60 hours is ~240 weeks (D-0289).
 
-**Next: the smaller decisions, one at a time** (Claude's order, each a short proposed decision for the designer; numbers are balance and come last):
-1. **The Comfort ladder:** its steps and what each adds. Each step should bring new needs (Anno-style tiers) against the mid-game plateau. It sets the building list.
-2. **The v5 building list** and **each building's upgrade tree** (custom per building, worker slots), with day labor's home.
-3. **The research tree:** v5's options, their order and how they branch (Kitchen vs Gardens); the Prestige sources.
-4. **Work:** the list of universal and trained skills; what the talent star does beyond the cap.
-5. **Captives:** slots (as scarce as mercs), labor vs servant vs sell; whether a captive can be rerolled.
-6. **Relics:** the trait vocabulary (10–15) that room tastes draw on; where a relic can go.
-7. **Recruiting:** where tickets come from, the rarity increasers, dismissing, the training building.
-8. **Quests:** the event types, the checks, the branches, the retreat share, reward kinds and ticking; how much a quest shows.
-9. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
-10. **The Prestige spiral guard:** Prestige buildings don't lose Prestige to a shortfall.
-11. **Combat** (its own pass, with squad size), then **gear** (v4 kits with work mods).
-12. **Balance:** check odds, ticket supply, slot counts, costs; numbers stretched so Lv 20 is monumental over ~240+ weeks.
+**Next: the smaller decisions, one at a time**, most important first (Claude's order, 2026-10-30; each a short proposed decision for the designer):
+1. **Quests:** the event types, checks, branches, the retreat share, reward kinds and ticking; how much a quest shows. The weekly choice and the squad-picking hook.
+2. **Combat** (its own pass, with squad size): the biggest risk; it must prove that each quest asks for its own squad.
+3. **Recruiting:** where tickets come from, the rarity increasers, the training building. The core itch.
+4. **Work:** the universal and trained skills; what the talent star does beyond the cap. The other half of every week.
+5. **The v5 building list** and each building's upgrade tree (worker slots), with day labor's home.
+6. **The Comfort ladder:** its steps; each brings new needs (Anno-style) against the mid-game plateau.
+7. **The research tree** (Kitchen vs Gardens) and the Prestige sources.
+8. **Relics:** the trait vocabulary (10–15) for room tastes; where a relic can go.
+9. **Captives:** slots (as scarce as mercs), labor vs servant vs sell; rerolls.
+10. **Gear:** v4 kits with work mods.
+11. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
+12. **Balance:** check odds, ticket supply, slot counts, costs; Lv 20 monumental over ~240+ weeks. Tuned in the build.
 
 **After v5:** the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
 
