@@ -51,6 +51,32 @@ Claude's notes, for the designer's ruling:
 - **Debuffs** (Throwing) and **buffs** (Holy Magic) need their own short list, like the mod list.
 - **Not yet ruled:** Doctor and Defender (Claude proposed keeping them as support skills that add only Power); and Survivor, Precision, Warfare, Leadership, Performance, Dirty Fighting, Retaliation, Concentration and Carousing (Claude proposed cutting them into traits).
 
+**Claude's first draft: one ability for each skill**, to test the system (designer, 2026-10-30: "draft one ability each first then tell me. goal is to test if this system works well enough"). Baseline: 100% to one foe every 5s (20% a second); the numbers are balance.
+
+| Skill | Ability | Effect | Cooldown | %/s, 1 foe → 3 foes |
+|---|---|---|---|---|
+| Two-handed | Cleave | 80% to the target, 50% to every other foe | 6s | 13 → 30 |
+| Polearm | Sweep | 60% to every foe | 5s | 12 → 36 |
+| Weapon and Shield | Shield Bash | 70%; the foe's next hit deals 50% less | 5s | 14 |
+| Dual Wield | Flurry | 40% | 2s | 20 |
+| Single Weapon | Lunge | 90%, can't be dodged | 5s | 18 |
+| Unarmed | Jab | 35%; +20% dodge for 2s | 2s | 17.5 |
+| Shooting | Aimed Shot | 160%, can't be dodged | 9s | 18 |
+| Throwing | Crippling Knife | 45%; the foe deals 15% less for 3s | 2.5s | 18 |
+| Fire Magic | Fireball | 120% Fire to the target, 40% to every other foe | 8s | 15 → 25 |
+| Frost Magic | Ice Lance | 220% Frost | 10s | 22 |
+| Lightning Magic | Chain Lightning | 40% Lightning to up to 3 different foes | 5s | 8 → 24 |
+| Holy Magic | Blessed Strike | 80%; the squad deals +10% for 5s | 5s | 16 + the buff |
+| Dark Magic | Hex | 90% Chaos; the foe can't heal for 5s | 5s | 18 |
+| Animal Companion | (a wolf) Bite | 50% | 2.5s | 20 |
+
+What the draft shows (Claude):
+- **Fast hits don't answer Evasive.** Dodge is rolled per hit, so ten small hits lose the same share as one big hit; they only smooth the luck. Either Evasive is answered by sure hits alone (fast hits then answer Foresight), or Evasive changes, e.g. it dodges hits above a size, or it dodges one hit every few seconds.
+- **Single target and Swarm are one axis**: area loses against a lone foe and single-target abilities lose against five. Focus needs no shape of its own; every single-target ability has it.
+- **No shape answers Boss**; only the Slayer mod does. A slow hit or Focus could.
+- **Thorns and Foresight work as written**: Thorns hurts a 2s ability 2.5 times as often as a 5s one; Foresight eats 75% of a 220% Ice Lance but only of one 40% Flurry.
+- **Wound has one home so far** (Hex); Dual Wield's wound ability is its second.
+
 ## Consequences
 
 - Five damage types make 15 type battle mods (Weak, Resistant and Immune to each, D-0295), and 4 conversion targets for each ability (D-0294).
