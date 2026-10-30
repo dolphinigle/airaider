@@ -75,6 +75,7 @@ Claude's notes, for the designer's ruling:
 | Pure | Charging | +20% damage in the fight's first X seconds | |
 | Pure | Slow Start | the reverse of Charging: less damage early, more later | |
 | Pure | Guarded | −10% damage taken | |
+| Pure | Evasive | +10% dodge chance for the merc (designer, 2026-10-30: "also add +10% dodge chance") | |
 | Answer | Cleaving | 10% of the hit to every other foe | Swarm |
 | Answer | Focused | +30% against a lone foe | Single target |
 | Answer | Accurate | can't be dodged | Evasive |
