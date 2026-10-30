@@ -54,6 +54,16 @@ Claude's notes, for the designer's ruling: Terror's sources mirror Morale's (D-0
 - **Relic traits come in classes, as merc traits do (D-0298).** The first class is **Type**, the relic's "race": Furniture, Decor, Tool, Trophy, Book, Instrument, Baubles, and more to come.
 - **Relics have no mods. Qualities take their place**, so a relic is its level, its qualities and its traits.
 
+**Style, and the room rating** (designer, 2026-10-31, on Claude's draft classes Material, Origin, Size and Condition: "origin or style is good, probably style better. named after a race. the rest are not great. for effects, i think relic shouldnt have effects for now. matching a relic perfectly with what the relic slot wants increase the rooms rating, which in turn directly affects what the room does. for example farm rating increase farm production."):
+- **Relic trait classes: Type and Style.** Style is named after a race (Dwarven, Elven). Material, Size and Condition are dropped.
+- **Relics have no effects of their own for now.**
+- **A relic slot wants something. The better a relic matches it, the higher the room's rating**, and the rating drives what the room does: a Farm's rating raises its production.
+
+Claude's notes, for the designer's ruling:
+- **What a slot wants:** a Type, a Style, and one or two qualities at a grade ("a Dwarven Tool, Ancient 3"). The match scores the Type, then the Style, then the quality pips up to the asked grade; a perfect match is all three.
+- **The rating is one number per room**, built from its slots' matches and its upgrade level. One rule covers every room: a bedroom's rating is that merc's Morale from their room (D-0291), a cell's is Terror, and a Farm's or Smithy's is output.
+- **What a slot wants is dealt by the engine and named by the AI**, from the room's theme or the merc's character (the room tastes of D-0291). Without the AI, the engine's deal stands.
+
 ## Consequences
 
-- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and its other trait classes; traits for mercs and captives (D-0298).
+- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type and Style lists; what a slot wants and how a match scores; traits for mercs and captives (D-0298).
