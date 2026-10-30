@@ -181,6 +181,8 @@ The list now (32 skills; it grows with buildings):
 
 Claude's notes: with Cooking specific, the Kitchen (the first Morale step after food, D-0291) waits for a cook, so the starter roll should hold one; and a quest check that names a specific skill needs a common fallback (Athletics, Nature) or the right recruit becomes a gate.
 
+**Attributes and Construction** (designer, 2026-10-30: "ok attributes. Nature is INT. the rest are good. con being thin is fine."): **Nature is INT**; the rest as Claude listed (Athletics and Cooking CON; Construction, Mining, Intimidation, Smithing STR; Crafting, Survival, Roguery, Artistry DEX; Performance, Negotiation, Leadership, Animal Handling CHA; Lore, Doctor, Alchemy INT). CON stays thin. Construction stays apart from Athletics (the designer asked; Claude: merged, one skill would rule both the base and quests).
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
