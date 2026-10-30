@@ -32,6 +32,17 @@ Claude's notes, for the designer's ruling:
 - **A relic's graded properties work like a merc's skills**: how Shiny, how Ancient, rolled with a grade (pips, like stars), never grown by XP. Claude's notes: the relic's level caps the top grade it can roll (Path of Exile mod tiers); currencies reroll grades; a room sums the matching grades and a merc's taste turns the total into Morale, so slots trade against grade. Name: Claude suggests **qualities**, so "skill" stays a merc word.
 - **A relic's traits are binary**: what it is, Furniture or Weapon and the like. Claude's notes: the binary traits decide **where a relic can go** (a bedroom takes Furniture, a Smithy takes Tools), which answers NOW's "where a relic can go".
 
+**Captives level through work** (designer, 2026-10-31: "captives: they do jobs similar to mercs right? so thats how they level up. but training camp is replaced with something else. any other decisions with them?"):
+- **Captives do jobs like mercs and level from their work XP** (D-0298).
+- **Mercs' Training building has a captive counterpart**, to be named.
+
+Claude's notes, for the designer's ruling:
+- **The Overseer:** the captive counterpart of Training is a merc job in the captive quarters (Intimidation or Leadership) that adds XP to the captives. It gives mercs a skilled home job that captives can't take, which answers E-0028 (captives holding every labor slot left the mercs idle).
+- **No Morale for captives:** no wage, no room, no tastes. They eat food. The captive quarters' upgrade level caps their level, in place of Morale.
+- **Two slot kinds:** each building has merc slots and captive slots, so captives never push the mercs out. A captive can also serve in a merc's room (a servant), which counts towards that merc's Morale like a relic does.
+- **Selling is the reroll:** no captive reroll. Sell price goes by star and level.
+- **Conversion to a merc comes after v5.** Captives don't escape or revolt in v5 (unmet needs, item 10).
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); captive rerolls; what gates a captive's level-up; the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes) and the relic mod list; traits for mercs and captives (D-0298).
