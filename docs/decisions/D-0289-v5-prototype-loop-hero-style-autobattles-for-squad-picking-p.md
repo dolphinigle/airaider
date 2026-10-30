@@ -6,8 +6,8 @@ date: 2026-10-28
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: []              # experiments behind it, e.g. [E-0002]
-sources: [archive/v4/design/base.md (tickets), archive/v4/design/mercs.md (stars), archive/v4/design/equipment.md (gear)]               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+evidence: [E-0025]              # experiments behind it, e.g. [E-0002]
+sources: [archive/v4/design/base.md (tickets and the pull ladder), archive/v4/design/mercs.md (stars), archive/v4/design/equipment.md (gear)]               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 ## Context
@@ -55,6 +55,10 @@ v4 is finished first; this is not built in v4.
 2. Go on the quest and (hopefully) complete it, for gold.
 3. Come back and read the base report (the quarry mined so much material; the recruiter job brings tickets).
 4. Do things at the base, then repeat.
+
+**Path of Exile is an inspiration too** (designer, 2026-10-30: "path of exile should be an insperation too especially for relic/forging etc -- the \"gear\" progrsesion of path of exile is what we want"): relics, forging and gear progression follow Path of Exile.
+
+**Quests can be aimed, but RNG stays RNG** (designer, 2026-10-30, after E-0025): a building lets the player scout for quests that drop a kind of reward. It only raises the chance, never names the exact item ("we want rng to stay rng ala path of exile"). **Rarity increasers work as in v4** (designer, 2026-10-30): like the pull ladder, they set the floor and the odds, and the climb stays random (archive/v4/design/base.md, the pull ladder).
 
 **v4's ticket system probably stays** (designer, 2026-10-30; archive/v4/design/base.md, Recruiting Hall and the pull ladder), **with multi-pulls**: spend several tickets at once, then do other things while they process, instead of waiting on each pull ("waiting one by one for them was annoying").
 
