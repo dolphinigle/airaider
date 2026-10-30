@@ -222,6 +222,8 @@ Common skills have no minimum (every merc has them).
   |---|---|---|
   | Strength | Strong: STR +1 | Weak: STR −1 |
   | Health | Tough: CON +1 | Frail: CON −1 |
+  | Agility (C) | Nimble: DEX +1 | Clumsy: DEX −1 |
+  | Wits (C) | Clever: INT +1 | Dim: INT −1 |
   | Height | Tall: +5% damage, +5% cooldowns | Short: +5% dodge, −5% damage |
   | Build | Fat: CON +1, eats +25% food | Skinny: CON −1, eats −25% food |
   | Looks | Handsome: CHA +1; Very Handsome: CHA +2 (Beautiful, Very Beautiful by gender) | Ugly: CHA −1; Very Ugly: CHA −2 |
