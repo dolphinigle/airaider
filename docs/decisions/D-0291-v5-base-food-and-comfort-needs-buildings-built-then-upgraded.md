@@ -29,9 +29,12 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 - **Base building has two moves: build a new building, or upgrade one.** Opening a building shows it whole: upgrade it, and assign relics and captives to it. All of it raises its output (a Farm makes more food).
 - **Buildings sit on a grid.** The point is visual: seeing the base grow is the fun, and the grid shows at a glance who is doing what. Adjacency bonuses come later, if ever ("adjacency wasnt fun in loop hero").
 - **Traits make it RimWorld:** mercs and captives have talents, some for farming, some for combat, and so on. **Combat skills follow v4**: random skill lines (archive/v4/design/mercs.md). How work talents are dealt needs design.
+- **Work skills have levels, capped at the merc's level** (designer, 2026-10-30). A unit is built by the jobs it is given: a Lv 6 merc can reach Farming 6 only by farming. So the chain is Comfort (upkeep) → merc level → combat Power and every work skill's cap.
+- **Work gives merc XP too** (designer, 2026-10-30), so a unit that stays home still levels.
+- **Each work skill has a talent star (0–5★, as v4's five stars).** What the star does is open: growth speed, the skill's cap, or output (Claude recommends output: it matters at every stage, while growth speed fades once the skill reaches the merc's level).
 
 ## Consequences
 
 - Needs are the upkeep that home jobs exist to pay (D-0289's Song of Syx split); findings.md agrees that costs the player can't dodge are what set the surplus (E-0013).
 - A building is a slot board (workers, captives, relics), so captives and relics get a home early.
-- Open: what an unmet need does to a merc; the Comfort ladder's steps and what each costs; how work talents are dealt (RimWorld: every unit has every work skill, some talented; v4: a random skill set; or both).
+- Open: what an unmet need does to a merc; the Comfort ladder's steps and what each costs; what a talent star does; whether skills pick a perk at set levels (a build choice, at most 2 per unit); how fast work XP is against quest XP.
