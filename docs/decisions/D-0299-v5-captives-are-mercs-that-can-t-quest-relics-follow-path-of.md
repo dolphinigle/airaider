@@ -84,6 +84,8 @@ Claude's notes, for the designer's ruling: this applies to merc slots as much as
 
 Claude's notes, for the designer's ruling: mirror the merc star caps (D-0298), so one table serves both. A relic of level up to 5 rolls at most 1★, up to 7 1½★, 9 2★, 11 2½★, 13 3★, 15 3½★, 17 4★, 19 4½★, and 20+ 5★. A quest's relics drop at its level, so the top grades come only from the hardest quests.
 
+**The cap table stands, and an item rerolls the stars** (designer, 2026-10-31: "sounds good. we'll add an item to reroll star too like in path of exile etc"): the relic level cap table above is ruled. A currency item rerolls a relic's quality stars, as in Path of Exile (D-0289). Claude's note: this is like Path of Exile's Divine Orb, rerolling the stars within the level cap and keeping the qualities; a Chaos Orb-like item would reroll which qualities a relic has. Both are RNG, with no deterministic crafting (D-0289).
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
