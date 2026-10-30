@@ -8,7 +8,8 @@ const pick = a => a[Math.floor(rnd() * a.length)];
 // ---- tunables (all balance, not design) ----
 const DT = 0.05, TMAX = 90, GCD = 1, UNIT = 10, MERC_HP = 100;
 const BASE_DODGE = 0.05, FOE_DODGE = 0.05, CRIT = 0.05, CRIT_X = 2;
-const FIRST_FIRE = 0.5;            // abilities start at half cooldown
+const FIRST_FIRE = 0.5;
+let POW = 1;                       // squad Power multiplier (damage and HP), the 'levels' knob            // abilities start at half cooldown
 const THORNS = 2, REGEN = 0.015, SHIELD_BACK = 3, EVASIVE_CUT = 0.75;
 const TYPE_X = { weak: 1.5, res: 0.5, imm: 0 };
 const TYPES = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'];
@@ -41,7 +42,7 @@ const rollCount = star => { let r = rnd() * 100; const o = ODDS[star]; for (let 
 
 function makeMerc(skills, mods = [], name) {
   const abil = skills.map(k => ({ ...SKILLS[k], skill: k, type: SKILLS[k].type || 'Physical' }));
-  const m = { name: name || skills.join('/'), skills, mods, abil, hp: MERC_HP, maxHp: MERC_HP };
+  const m = { name: name || skills.join('/'), skills, mods, abil, hp: MERC_HP * POW, maxHp: MERC_HP * POW };
   if (mods.includes('conv')) { // one conversion, applied per ability to a type other than its own
     m.conv = abil.map(a => pick(TYPES.filter(t => t !== a.type)));
   }
@@ -140,7 +141,7 @@ function fire(m, i, foes, squad, spec, t, lone, stats, thorns) {
       if (f.hp <= 0) continue;
       if (thorns && !mods.includes('warded')) { m.hp -= THORNS; stats.thorns += THORNS; }
       if (!sure && rnd() < FOE_DODGE) continue;
-      let dmg = UNIT * p / 100 * mult * tx * (f.boss && mods.includes('slayer') ? 1.3 : 1) * (rnd() < crit ? CRIT_X : 1);
+      let dmg = UNIT * POW * p / 100 * mult * tx * (f.boss && mods.includes('slayer') ? 1.3 : 1) * (rnd() < crit ? CRIT_X : 1);
       if (f.shield && !sure) { dmg *= 1 - EVASIVE_CUT; f.shield = false; f.shieldAt = t + SHIELD_BACK; }
       const done = Math.min(dmg, f.hp); stats.dealt += done; stats.wasted += dmg - done;
       f.hp -= dmg;
@@ -151,7 +152,7 @@ function fire(m, i, foes, squad, spec, t, lone, stats, thorns) {
   }
   // Cleaving: 10% of the hit to every other foe (a separate splash, no extra thorns)
   if (mods.includes('cleaving') && main) for (const f of foes.filter(x => x.hp > 0 && x !== main)) {
-    const dmg = UNIT * a.pct / 100 * 0.10 * mult * tx; const done = Math.min(dmg, f.hp); stats.dealt += done; f.hp -= dmg;
+    const dmg = UNIT * POW * a.pct / 100 * 0.10 * mult * tx; const done = Math.min(dmg, f.hp); stats.dealt += done; f.hp -= dmg;
   }
   if (a.weak && main && main.hp > 0) main.weak = Math.max(main.weak, a.weak);
   if (a.strength) { const ally = squad.find(x => x !== m && x.hp > 0) || m; ally.strength = true; }
@@ -234,6 +235,19 @@ function squads(diff, rosters = +(process.env.R || 4), sims = +(process.env.S ||
 
 const fmt = rows => { const keys = Object.keys(rows[0]); return [keys.join('\t'), ...rows.map(r => keys.map(k => r[k]).join('\t'))].join('\n'); };
 if (MODE === 'matrix' || MODE === 'all') console.log('## A: effective DPS, % of baseline (100% every 5s)\n' + fmt(matrix()));
+// ---- C: Power. Per squad and quest, the Power multiplier needed to win 50% (bisection) ----
+if (MODE === 'power') {
+  const sims = +(process.env.S || 12), R = roster(8), teams = combos(R, 3);
+  const win = (tm, q, p) => { POW = p; let w = 0; for (let i = 0; i < sims; i++) w += quest(tm, q, 1); POW = 1; return w / sims; };
+  const need = (tm, q) => { let lo = 0.5, hi = 4; if (win(tm, q, hi) < 0.5) return 9; for (let k = 0; k < 7; k++) { const mid = (lo + hi) / 2; win(tm, q, mid) >= 0.5 ? hi = mid : lo = mid; } return hi; };
+  const N = teams.map(tm => QUESTS.map(q => need(tm, q)));
+  const neutralRank = N.map(r => r[0]);
+  console.log('quest\tbest\tmedian\tworst\tbest/neutral-best\tcorr with neutral need');
+  const corr = (a, b) => { const ma = a.reduce((x, y) => x + y) / a.length, mb = b.reduce((x, y) => x + y) / b.length; let c = 0, va = 0, vb = 0; a.forEach((x, i) => { c += (x - ma) * (b[i] - mb); va += (x - ma) ** 2; vb += (b[i] - mb) ** 2; }); return c / Math.sqrt(va * vb); };
+  const nb = Math.min(...neutralRank);
+  QUESTS.forEach((q, qi) => { const col = N.map(r => r[qi]), so = [...col].sort((a, b) => a - b);
+    console.log([q.label, ...[so[0], so[so.length >> 1], so[so.length - 1]].map(x => x.toFixed(2)), (so[0] / nb).toFixed(2), corr(neutralRank, col).toFixed(2)].join('\t')); });
+}
 if (MODE === 'squads' || MODE === 'all') {
   for (const diff of [+(process.argv[4] || 1)]) {
     const res = squads(diff);

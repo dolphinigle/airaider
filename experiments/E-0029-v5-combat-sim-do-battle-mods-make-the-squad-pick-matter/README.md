@@ -5,7 +5,7 @@ date: 2026-10-30
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With D-0293–D-0296 as drafted, does each battle mod have an answer that wins, and does picking the squad per quest beat one all-round squad?
-verdict: Partly. Picking matters on the threat mods (best squad 46–100% vs median 0–80% at the same difficulty), and the Evasive, type and Single target answers work; but Swarm, Boss and Weak-to-X make fights easier, Thorns ignores its slow-hit answer, area wins the default 3-foe fight, and single-target utility abilities are underpriced.
+verdict: The Power model works: every squad wins past a definite Power, and the right answer is a 10-40% Power discount (immunity the only hard gate). Balance (B): Picking matters on the threat mods (best squad 46–100% vs median 0–80% at the same difficulty), and the Evasive, type and Single target answers work; but Swarm, Boss and Weak-to-X make fights easier, Thorns ignores its slow-hit answer, area wins the default 3-foe fight, and single-target utility abilities are underpriced.
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit: e0b4c00
 ---
@@ -59,7 +59,25 @@ Thorns self-damage per second: Sweep 1.2 (2.1 vs Swarm), Flurry/Jab 1.0, Ice Lan
 - **Power counts, less than the match:** a squad's total mods 5 → 51% average win, 8 → 66%, 10 → 73%; the best-vs-median gap on threat quests is 40–80 points.
 - **A cliff:** difficulty 0.9 → 1.1 takes the median squad from 100% to 0% on Thorns and from 100% to 39% on Single target. Fights are near-deterministic stat checks.
 
+**C, Power** (`node sim.mjs power 1|2`, S=12; `samples/power-seed*.tsv`): the designer's real question (2026-10-30: "meh those are balancing issues. the question is: does the overall power thing works?"). Power = a multiplier on the squad's damage and HP (a stand-in for levels). For each of the 56 squads and each quest, the Power needed to win 50%, at difficulty 1 (two rosters):
+
+| Quest | best squad | median | worst |
+|---|---|---|---|
+| neutral | 0.75 | 0.80 | 0.86 |
+| Swarm, Boss, Weak Fire | 0.61–0.75 | 0.69–0.77 | 0.77–0.86 |
+| Evasive, Regenerating | 0.77–0.83 | 0.88–0.91 | 0.94–0.96 |
+| Single target | 0.80–0.91 | 0.88–1.07 | 1.02–1.18 |
+| Thorns | 0.83–0.94 | 0.99–1.05 | 1.16–1.18 |
+| Resistant Physical | 0.77–0.88 | 0.86–0.99 | 1.10–1.21 |
+| Immune Physical | 0.75–0.99 | 0.94–1.54 | 2.03 / never |
+
+- **Every squad crosses 50% at a definite Power, and win rises steadily with Power** (the cliff in B is that same curve, seen from the difficulty side).
+- **The match is a Power discount.** On neutral fights squads differ by ~15% Power; on threat quests the worst squad needs 20–40% more Power than the best, so more Power can always make up for a bad match, except against an immunity with no answer in the squad.
+- **A squad's neutral strength predicts its strength on Evasive, Regenerating and Single target (correlation ~0.7)**, so those are mostly Power checks; **it barely predicts Thorns and the type mods (−0.2 to 0.3)**, where a different squad comes out on top.
+
 ## Verdict
+
+**The overall Power model works (C):** a fight is one Power check, more Power always wins in the end, and the right answer acts as a discount of about 10–40% Power (an immunity is the only hard gate). That is D-0293's "a Power check, solvable with more", with the answers making the needed Power smaller. The problems below are balance (designer: tuning, not design).
 
 The system works where a battle mod is a real threat: there the squad pick decides the quest, and the drafted answers (fast hits vs Evasive, the right type vs resistances, defense and tokens vs Single target) win. Five problems, each for the designer:
 

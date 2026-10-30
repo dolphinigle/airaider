@@ -1,0 +1,16 @@
+quest	best	median	worst	best/neutral-best	corr with neutral need
+neutral	0.75	0.80	0.86	1.00	1.00
+swarm	0.61	0.69	0.77	0.82	0.66
+single	0.91	1.07	1.18	1.22	0.12
+evasive	0.80	0.91	0.96	1.07	0.77
+thorns	0.83	0.99	1.18	1.11	0.21
+regen	0.83	0.88	0.94	1.11	0.73
+boss	0.69	0.77	0.86	0.93	0.57
+res Physical	0.77	0.86	1.10	1.04	0.71
+imm Physical	0.75	0.94	2.03	1.00	0.58
+weak Fire	0.72	0.77	0.83	0.96	0.79
+imm Lightning	0.77	0.88	0.94	1.04	0.23
+swarm+thorns	0.69	0.94	1.16	0.93	0.11
+single+evasive	0.99	1.18	1.38	1.33	0.30
+boss+regen	0.80	0.88	0.96	1.07	0.48
+swarm+res Phys	0.61	0.75	1.02	0.82	0.69
