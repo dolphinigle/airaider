@@ -16,11 +16,15 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The spine:** level ← Comfort (weekly upkeep) ← new buildings ← gold and quest-only drops ← harder quests ← level.
 
-**Next step (designer, 2026-10-30): verify the core gameplay loop.** Still open in the core:
-1. Resources and the Comfort ladder, stretched so Lv 20 is monumental over 100+ hours.
-2. Recruiting: how star odds rise, the cost of merc capacity (10–15 mercs, 10–15 captives at the end), catch-up for new recruits.
-3. Captives: where they come from, how they differ from mercs.
-4. Unmet needs: how long before a merc leaves; what negative gold does.
+**Loop verified on paper twice** (E-0025, E-0026): the early game holds; Comfort's per-merc breakdown points the way without a "you need X"; room tastes make relic hunting personal. Rulings since are in D-0289 (Path of Exile for relics and forging, RNG-only crafting, reward ticking, v4 rarity increasers) and D-0291 (Comfort from several sources, rooms filled with relics and captives, AI room tastes, the player dismisses, gold only from quest goods, a decent relic sell rate, farmables trade for each other).
+
+**Still open in the core:**
+1. Buildings cost gold as well as materials? (E-0026: otherwise quest-only gold never bites.)
+2. Each tier's building costs its own material, so its first batch comes from a quest? Reward ticking early, or one material quest on every board until then?
+3. Late idle mercs (9 of 12 a week): a second quest slot, or mercs on skilled work while captives do labor.
+4. The Comfort sources list, stretched so Lv 20 is monumental over 100+ hours; a small relic-trait vocabulary for tastes.
+5. Recruiting: how star odds rise, catch-up for new recruits. Captive rerolls.
+6. Unmet needs: how long before a merc leaves; what negative gold blocks; shared upkeep failures that don't cascade.
 
 ## Waiting on the designer
 

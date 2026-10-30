@@ -59,6 +59,8 @@ Rules:
 - **Cheap common floor tickets, one steep value curve.** A check outcome that pays a 1★ recruit ticket, plus R(1★) 20 → 2.5 on one curve that keeps 5★ (×1.686 a half star), took free recruit tickets from 0.1–0.4 to 0.4–0.5 a week and a 1★ ticket to about 15% of a week's income, so 1–2 pulls a week. Cheaper tickets also raise quest gold 10–40%, since gold pays the rest of the value. The auto-player pulls only into free beds, so it understates pulls. (E-0023, D-0276)
 - **Squads from the ruled skill identities fit by rank, not theme** (paper pass, no reviewer): front holder, pike, back caster and healer work (Warfare's Block loads Polearm's Impale); markers feed many Marked payoffs; self-debuffers pair with cleansers. Failures are rank clashes: two rank-1 skills in one squad, pullers next to Shooting (which can't hit rank 1), Polearm in rank 1. Watch Shocked + Strength and Mark becoming every team's plan. (E-0024)
 - **The resource/quest week alternation emerges from roster size.** With 3–4 mercs and a squad of 3, a quest week leaves the base unworked, so the player alternates without a rule; it fades as the roster grows. Paper mock. (E-0025)
+- **A per-merc Comfort breakdown points the way without a "you need X".** Seeing "Room 0" beside "Food 1" made the next goal obvious and the shared options a real pick. Paper mock. (E-0026)
+- **Room tastes make relic hunting personal.** Each drop is read as whose taste it is, and the first room goes to a person, not a slot. Paper mock. (E-0026)
 
 ## Doesn't work
 
@@ -96,6 +98,7 @@ Rules:
 - **Foe threat linear in damage under-prices walls.** Re-pricing D-0246's role threat by damage made the Brute a third the price, packs bought more HP, fights ran a round longer and Short wins fell 61% → 46%; threat × √(damage ratio) came out about neutral (Short 58%, Medium 23%). (E-0020)
 - **Bosses were over size after the ability-budget retune.** A fresh squad of 4 won bosses 78 / 63 / 43% at Lv 3 / 5 / 8 (rooms 100%); boss HP 1.5 → 1 pack and escort 0.75 → 0.5 gives 98 / 85 / 78%.** Even then, a boss after 3 fights with no recovery wins under 10%; a 25% heal cap barely helps (most squads lack a strong healer). (E-0021)
 - **A battle that one all-round squad of 4 can clear does not make squad building.** The designer's read of v4 (2026-10-28): the combat itself was fine, and the core loop failed. Nothing in the loop pushed the player to build a squad for a given quest. It only asked for 4 mercs who handle everything. A fix has to make each quest ask for different answers. (D-0289)
+- **Quest-only gold with nothing to buy.** When buildings cost only materials, gold piled to 170 by week 13; gold bites only if buildings cost it too. Paper mock. (E-0026)
 
 ## Open
 
