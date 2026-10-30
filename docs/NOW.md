@@ -18,13 +18,14 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **Loop verified on paper twice** (E-0025, E-0026): the early game holds; Comfort's per-merc breakdown points the way without a "you need X"; room tastes make relic hunting personal. Rulings since are in D-0289 (Path of Exile for relics and forging, RNG-only crafting, reward ticking, v4 rarity increasers) and D-0291 (Comfort from several sources, rooms filled with relics and captives, AI room tastes, the player dismisses, gold only from quest goods, a decent relic sell rate, farmables trade for each other).
 
+**Ruled after E-0026** (D-0291): buildings cost gold and materials; merchants later; a shared upkeep failure may hit everyone; no idle mercs, the base has jobs for the whole roster. Todo after the core design: the relic trait vocabulary for room tastes.
+
 **Still open in the core:**
-1. Buildings cost gold as well as materials? (E-0026: otherwise quest-only gold never bites.)
-2. Each tier's building costs its own material, so its first batch comes from a quest? Reward ticking early, or one material quest on every board until then?
-3. Late idle mercs (9 of 12 a week): a second quest slot, or mercs on skilled work while captives do labor.
-4. The Comfort sources list, stretched so Lv 20 is monumental over 100+ hours; a small relic-trait vocabulary for tastes.
-5. Recruiting: how star odds rise, catch-up for new recruits. Captive rerolls.
-6. Unmet needs: how long before a merc leaves; what negative gold blocks; shared upkeep failures that don't cascade.
+1. Each tier's building costs its own material, so its first batch comes from a quest? Reward ticking early, or one material quest on every board until then?
+2. Enough base jobs for 10–15 mercs and 10–15 captives late, each worth doing.
+3. The Comfort sources list, stretched so Lv 20 is monumental over 100+ hours.
+4. Recruiting: how star odds rise, catch-up for new recruits. Captive rerolls.
+5. Unmet needs: how long before a merc leaves; what negative gold blocks.
 
 ## Waiting on the designer
 

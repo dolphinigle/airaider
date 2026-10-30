@@ -6,7 +6,7 @@ date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: [E-0025]              # experiments behind it, e.g. [E-0002]
+evidence: [E-0025, E-0026]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
@@ -39,6 +39,9 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 - **Losses come only from injuries that go too far (as in v4) and from dismissing.**
 - **No new threats are needed as the game goes on** (as in Song of Syx): the pressure is growth itself.
 - **Gold comes from quests** (designer, 2026-10-30: "only stuffs from quests can be sold for gold. the farmables arent sellable for gold but tradeable for each other once u unlock certain building. emergency gold can be obtained by selling relics"). Only quest goods sell for gold; **selling relics is the emergency gold**. **The sell rate is decent, not punishing** (designer, 2026-10-30): farming relic quests and selling the low-rarity ones while chasing a good one is a sound way to earn gold. Captives sell the same way. Farmed goods never sell for gold, but **once a certain building is unlocked they trade for each other**.
+- **Buildings cost gold and materials** (designer, 2026-10-30, after E-0026), so quest gold always has a use. **Merchants come later.**
+- **A shared upkeep failure may hit everyone at once** (designer, 2026-10-30: "shared upkeep is fine, its like that in rimworld too"): if the firewood runs out, every merc loses the Hearth's Comfort.
+- **No merc sits idle** (designer, 2026-10-30): mercs who don't quest work jobs in the base, so the base needs jobs enough for the whole roster, late game included.
 - **Unmet needs:** a merc whose needs stay unmet for too long leaves. Unpaid wages don't make anyone leave: gold just goes negative.
 - **Levels cap at 20, as in RimWorld** (designer, 2026-10-30), for mercs and work skills alike. **Reaching 20 should be monumental.**
 - **Each work skill has a talent star, 1–5★ in half steps** (designer, 2026-10-30; v4's five stars). **0★ means incapable** of that work, as in RimWorld: the skill stays at level 1. **The star caps the skill too, so both caps apply** (designer, 2026-10-30: "a 1* farmer can reach level 3 survival at most no matter their level, but level 1 still need level 3 for it"): a skill's level is at most the lower of the merc's level and its star's cap. **The star's cap is a soft cap** (designer, 2026-10-30): past it the skill still grows, but slowly. **5★ has no star cap** ("so 5 = no cap"): only the merc's level holds it.
@@ -47,4 +50,5 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 
 - Needs are the upkeep that home jobs exist to pay (D-0289's Song of Syx split); findings.md agrees that costs the player can't dodge are what set the surplus (E-0013).
 - A building is a slot board (workers, captives, relics), so captives and relics get a home early.
+- Todo after the core design, before v5 is built: the relic trait vocabulary that room tastes draw on (designer, 2026-10-30).
 - Open: whether each tier's building costs its own material (the Iron Mine costs iron, so the first iron comes from a quest; Claude's recommendation after E-0025); how long an unmet need lasts before a merc leaves, and what negative gold does; the Comfort ladder's steps and what each costs; the cap each star gives (the floor is 5: a 1★ skill still reaches level 5, designer 2026-10-30; Claude's draft: 4 levels a star plus 1, so 2★ → 9, 3★ → 13, 4.5★ → 19); how slow growth is past the soft cap (Claude: half the XP per level past it); whether the merc-level cap stays hard (Claude: yes, so Comfort keeps gating growth); whether the star does more (growth speed, output); whether skills pick a perk at set levels (a build choice, at most 2 per unit); how fast work XP is against quest XP.
