@@ -203,6 +203,11 @@ Common skills have no minimum (every merc has them).
 - **Personality and body stay separate kinds**, as in v4.
 - **Everything about a merc that isn't a skill or an attribute is a trait**: race and gender too.
 
+**Trait classes** (designer, 2026-10-30: "include: race, gender, personality, body, background. also injury from v4. incapable we'll defer until after v5. we can add renown after v5."), from Claude's survey of Fort of Chains, Crusader Kings 3, RimWorld, Battle Brothers and v4:
+- **In v5:** race, gender, personality, body, background, and injury (v4: an injury is a trait with one effect, kept until treated, archive/v4/design/quests.md).
+- **After v5:** incapable (RimWorld's "won't do X"), renown (deeds).
+- Not taken: taste, vice and coping (Claude offered them); congenital gifts (attributes cover them); relationships, faith, criminal records (later, the AI game master).
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
