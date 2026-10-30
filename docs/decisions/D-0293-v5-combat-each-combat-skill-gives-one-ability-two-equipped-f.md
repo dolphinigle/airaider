@@ -37,7 +37,7 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 
 **The shape of combat** (designer, 2026-10-30, on Claude's notes: "yup so combat is mostly just stat check, with a little of strategy now. exactly what we want i think, a lot easier to balance. we want damage types too. and accuracy/dodge too."):
 - **Combat is mostly a stat check, with a little strategy**, which is easier to balance. The strategy is in picking the squad.
-- **Mods live only in passives** (agreed with Claude's question): the two core abilities stay plain.
+- **The core abilities keep their mods** (designer, 2026-10-30: "core abilities keep mods [...] to make them more varied/exciting"), rolled with the ability and locked with it, so two mercs with the same Cleave still differ. Passives have mods too.
 - **Damage types stay**, with foe resistances and weaknesses. Claude's draft: v4's Physical, Fire, Frost, Lightning, plus Holy and Dark (the designer's examples) in place of Chaos.
 - **Accuracy and dodge**: a hit can miss. Claude's draft: hit chance = accuracy against dodge, clamped to 5–95%, rolled per hit, so multi-hit abilities answer evasive foes and a big single hit is a gamble against them.
 
