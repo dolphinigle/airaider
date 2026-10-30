@@ -154,6 +154,20 @@ Claude's proposal, the non-battle skills (for the designer's ruling):
 - **Warden** is the captives' skill (smaller decision 2, captives); **Teaching** gives the Training building (NOW item 4) its worker.
 - **Growth later:** Brewing, Jewelcrafting, Masonry and the like arrive with their buildings.
 
+**The designer's skill list** (2026-10-30: "common skills should be: Nature (farming, woodcutting), Survival (quest scouting), Construction (also for repairs), Mining, Cooking, Crafting (incl tailoring), Performance (morale, prestige), Negotiation (merchant jobs), Leadership (teaching in tactic room, etc), Intimidation (captive work), Lore. Specific skills: Smithing, Roguery, Animal handling, Doctor, Alchemy. also please check skills in v4 and in dnd and in rimworld if were mssing some keys tuffs"), replacing Claude's proposal above:
+- **Common (universal):** Nature (farming, woodcutting), Survival (quest scouting), Construction (repairs too), Mining, Cooking, Crafting (tailoring too), Performance (Morale, Prestige), Negotiation (merchant jobs), Leadership (teaching in the tactics room and the like), Intimidation (captive work), Lore.
+- **Specific (special):** Smithing, Roguery, Animal Handling, Doctor, Alchemy.
+
+Claude's notes, checked against v4's 11 check skills, D&D 5e's 18 and RimWorld's 12 (for the designer's ruling):
+- **Covered:** RimWorld's Plants (Nature), Construction, Mining, Cooking, Crafting, Animals, Medical (Doctor), Social (Negotiation); D&D's Nature, Survival, Performance, Intimidation, Animal Handling, Medicine (Doctor), Persuasion and Deception (Negotiation), Arcana, History and Religion (Lore), Stealth, Sleight of Hand and Acrobatics (Roguery); v4's Survival, Intimidation, Lore, Smithing, Cooking, Thievery (Roguery), Persuasion (Negotiation).
+- **Missing, worth adding:**
+  1. **Athletics** (v4, D&D): climbing, swimming, breaking doors, hauling loot. The commonest physical check in both; without it every physical obstacle falls to Survival. Common, CON or STR.
+  2. **Artistry** (RimWorld's Artistic): makes art and decor for rooms, so Morale and room tastes get a maker, not only relics. Specific; ties to the relics pass.
+- **Missing, folded in:** Perception (spotting ambushes) into Survival; Streetwise (rumors, city ways, v4) and Investigation into Roguery; Insight into Negotiation; Engineering (v4) into Construction until late buildings bring it back.
+- **Left out on purpose:** RimWorld's Intellectual (research is bought with Prestige, D-0292).
+- **Attributes (roleplay):** Nature CON, Survival DEX, Construction STR, Mining STR, Cooking CON, Crafting DEX, Performance CHA, Negotiation CHA, Leadership CHA, Intimidation STR, Lore INT; Smithing STR, Roguery DEX, Animal Handling CHA, Doctor INT, Alchemy INT; Athletics CON. That is STR 4, DEX 3, CON 3, CHA 4, INT 3.
+- **Minimum stars:** Doctor and Alchemy 2★ (as tested); none on the common skills.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
