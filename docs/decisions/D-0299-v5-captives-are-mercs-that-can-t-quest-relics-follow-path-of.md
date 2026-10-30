@@ -72,6 +72,12 @@ Claude's notes, for the designer's ruling:
 
 Claude's notes, for the designer's ruling: a relic rolls from two pools, the shared one (Styles, Look, Feel) and its Type's own. Samples of the Type pools: Tool: Sturdy, Precise. Furniture: Comfortable, Sturdy. Book: Learned, Illuminated. Instrument: Tuned, Loud. Trophy: Fearsome, Rare. Baubles: Glittering, Delicate. Weapon: Sharp, Balanced. A slot can only want a Type quality from a Type it requires, so a Smithy's Tool slot can ask for Precise.
 
+**Slots reward traits; slot design comes next** (designer, 2026-10-31: "ok slot design is a todo after this. for example, we want captive slots to also reward hvaing certain traits. for example (i forgot toa dd these traits, pls add to body traits), performance gain extra from having the \"handsome/beautiful\" trait and worse from the ugly trait"):
+- **A slot can reward or punish certain traits:** a Performance slot gives extra output to a Handsome or Beautiful worker and less to an Ugly one (Looks, D-0298).
+- **Slot design is the next todo**, after captives and relics: each building's worker slots (merc-only, captive-only, either), their skills and the traits they reward, and its relic slots.
+
+Claude's notes, for the designer's ruling: this applies to merc slots as much as captive ones (a Strong worker on the Bellows, a Cruel Overseer), so traits matter at home and not only on quests. Two or three rewarded traits per slot is enough.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific); how a quality's grade scores; traits for mercs and captives (D-0298).

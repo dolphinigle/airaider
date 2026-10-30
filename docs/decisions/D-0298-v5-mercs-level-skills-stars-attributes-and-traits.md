@@ -224,8 +224,10 @@ Common skills have no minimum (every merc has them).
   | Health | Tough: CON +1 | Frail: CON −1 |
   | Height | Tall: +5% damage, +5% cooldowns | Short: +5% dodge, −5% damage |
   | Build | Fat: CON +1, eats +25% food | Skinny: CON −1, eats −25% food |
+  | Looks | Handsome / Beautiful (by gender): more output in slots that reward looks, such as Performance | Ugly: less output there |
 
   Marks (40%, at most one): Sharp-eyed +5% crit chance; Scarred, looks only.
+  **Looks added** (designer, 2026-10-31: "ok slot design is a todo after this. for example, we want captive slots to also reward hvaing certain traits. for example (i forgot toa dd these traits, pls add to body traits), performance gain extra from having the \"handsome/beautiful\" trait and worse from the ugly trait"): the Looks axis acts through slots (D-0299), not through attributes.
 - **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends. **Ruled** (designer, 2026-10-31: "brave/craven shuld be STR/DEX. calm wrathful should be +CON/-STR or the opposite. humble/proud should be two stats, pls suggeste. Patient/reckless is CON/DEX. gregarious/quiet should be INT/CHA. i think most should just be two stats? since stat indirectly helps their corresponding labor. unless it makes no sense then you can pick special eff. Add Diligent/Lazy which is the morale vs work output."): **most pairs are +1 to one attribute and −1 to another** (attributes already reach labor and combat); a special effect only where stats make no sense; **Diligent / Lazy added: Morale against home output** (it replaces the work spectrum). Claude's picks are marked (C).
 
   | Pair | One end | Other end |
