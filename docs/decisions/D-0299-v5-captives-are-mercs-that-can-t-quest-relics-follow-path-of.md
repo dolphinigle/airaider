@@ -80,6 +80,10 @@ Claude's notes, for the designer's ruling: this applies to merc slots as much as
 
 **A slot's wants have no grade: more is better** (designer, 2026-10-31, on a sample slot wanting "Precise 3 · Dwarven 2 · Sturdy": "i think the wants, its weird it says \"wants 3\"? isnt just more = better?"): a slot names the qualities it wants, and **every pip of a wanted quality adds to the room's rating**. Nothing is capped at a grade. Claude's note: the relic's level already caps how high a grade can roll, so better relics come from higher quests.
 
+**A relic's level only caps its quality stars** (designer, 2026-10-31: "i think LEVEL should work similarly like in path of exile. its only effect is LIMITING the amount of max stars the qualities can roll."): like Path of Exile's item level, the level does nothing else.
+
+Claude's notes, for the designer's ruling: mirror the merc star caps (D-0298), so one table serves both. A relic of level up to 5 rolls at most 1★, up to 7 1½★, 9 2★, 11 2½★, 13 3★, 15 3½★, 17 4★, 19 4½★, and 20+ 5★. A quest's relics drop at its level, so the top grades come only from the hardest quests.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
