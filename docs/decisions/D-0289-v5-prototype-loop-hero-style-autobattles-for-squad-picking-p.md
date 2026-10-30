@@ -44,6 +44,7 @@ v4 is finished first; this is not built in v4.
 - **One game spans 100+ hours, as in Dwarf Fortress**; the goal is not many short replays. Theming switches things up within it.
 - **Gear probably uses v4's system** (archive/v4/design/equipment.md), with its mods widened to work, such as "+10% farming output".
 - **The AI also writes quests.** Merc-related quests come later, once the core game is done.
+- **An AI game master comes later** (designer, 2026-10-30): "we want the core game first. the core game should still be fun EVEN without ai."
 
 **The core motivation is wealth** (designer, 2026-10-28: "like most of the capitalism sims etc"): the player plays to grow rich, and quests, home jobs, mercs and captives are means to that end.
 
