@@ -6,22 +6,26 @@ date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: []              # experiments behind it, e.g. [E-0002]
+evidence: [E-0026]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 ## Context
 
-What forced the choice: the problem, and the facts or results that matter. A few sentences.
+The designer (2026-10-30), on what unlocks new buildings: "i think we want a PRESTIGE. its basically \"research points\" like in songs of styx. its the secondary aim of the game. You can use prestige to unlock more \"resarch options\" such as unlocking buildings to buy. the system is like Songs of Syx, where prestige is accumulative instead of like \"points\" you earn. for example, say a research option costs 10, 20, and 30 prestige. then you have to MAINTAIN 60 prestige to buy all three. penalty if your prestige drops below the amount you \"spent\"." And on relics: "yes game should NOT reward micro mgm."
+
+v4 also had a Prestige: a tier ladder bought with gold (archive/v4/design/base.md). This is a different system that keeps the name.
 
 ## Decision
 
-What we do, stated plainly enough to build from. Quote the designer's words when it is their ruling.
+- **Prestige is the game's secondary aim** (the first is unit levels, D-0289). It works like Song of Syx's knowledge: **a level the base holds, not points spent.**
+- **Research options unlock with Prestige**, such as new buildings to buy. Each option has a Prestige cost, and the costs add up: options of 10, 20 and 30 need 60 Prestige held to keep all three.
+- **Falling below what has been spent brings a penalty.**
+- **The game does not reward micromanagement** (designer, 2026-10-30). Relics move freely between rooms, as in RimWorld, and nothing pays the player for rotating them.
 
 ## Consequences
 
-What changes because of it: what becomes easier or harder, which design/ pages it touches, what it rules out.
-
-## Options considered
-
-Optional. The alternatives, and why they lost.
+- New buildings come from research, and their upgrade trees (D-0291) build them out.
+- Prestige is a level the base holds, so its sources should be things the base keeps, and keeping it is upkeep, like Comfort.
+- findings.md (E-0013): an exponential cost ladder against income that grows slowly leaves the top unreachable; research costs must grow no faster than the base's Prestige can.
+- Open: where Prestige comes from; what the penalty is.
