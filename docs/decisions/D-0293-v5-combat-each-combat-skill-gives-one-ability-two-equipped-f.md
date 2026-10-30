@@ -47,6 +47,8 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 - **A skill check tests one or two named skills; a fight is a Power check**, so more of anything solves it: more levels, more mercs, more damage.
 - **On harder quests, the squad has to answer the foes' traits, or it loses** (designer, 2026-10-30: "i think the \"enemy trait works as discount\" is the other way around. For harder quests, you want to match it otherwise youll lose. Harder = higher level / higher stars? its undecided its balancer's task."). Easy quests can be won with Power alone; on hard ones Power is not enough without the match. What makes a quest harder (level, stars) is balance. The ability's level is its combat skill's level, capped by merc level and star like work skills (Claude, from D-0291).
 
+**The goal is to reward a wide roster** (designer, 2026-10-30): no merc answers everything, so the company that keeps many different mercs wins more quests. Locked abilities, trait-gated hard quests and home jobs all serve it. Claude's notes: the limited merc slots (D-0291) make it a choice of which answers to keep; and a benched merc must not fall behind for good (work XP, D-0291; banked XP), or the player levels only one squad.
+
 **Stats** (designer, 2026-10-30: "mercs will have stats too (str etc) which are not improving every level, static from start, and just give small bonuses to things"): mercs have attributes (STR and the like), **fixed at recruitment**, never raised by levels, each giving **small bonuses**. The list and what each touches (combat, work, checks) belong to smaller decision 2, mercs.
 
 Claude's notes, for the designer's ruling:
