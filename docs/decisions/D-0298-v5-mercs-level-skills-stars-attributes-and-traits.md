@@ -239,8 +239,11 @@ Common skills have no minimum (every merc has them).
   | Stubborn / Fickle (C) | STR +1, INT −1 | INT +1, STR −1 |
   | Zealous / Cynical (C) | CON +1, INT −1 | INT +1, CON −1 |
   | Temperate / Greedy (C, special) | wage −20%, squad quest gold −5% | wage +20%, squad quest gold +5% |
-  | Chaste / Lustful (C, special) | +5% merc XP, −1 Morale | +1 Morale, −5% merc XP |
+  | Chaste / Lustful | INT +1, DEX −1 (C: which end) | DEX +1, INT −1 |
+  | Honest / Deceitful | CHA +1, DEX −1 | DEX +1 (Roguery), CHA −1 |
   | Diligent / Lazy (special) | +10% home output, −1 Morale | +1 Morale, −10% home output |
+
+  **All ten attribute pairs are used** (designer, 2026-10-31: "DEX/INT fits chaste/lustful. add honest/deceitful yea for DEX/CHA."): Chaste / Lustful moves to DEX/INT; Honest / Deceitful (Crusader Kings 3) takes DEX/CHA. Special pairs: Temperate / Greedy, Diligent / Lazy.
 
   | Spectrum | Steps |
   |---|---|
