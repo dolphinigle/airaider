@@ -42,6 +42,7 @@ v4 is finished first; this is not built in v4.
 **The pitch that guides the design** (designer, 2026-10-30): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." It is a design compass, not store copy: each part of it must be a real system. The designer's reading of it (2026-10-30):
 - **The core itch is squad building and hiring**, as in XCOM, Battle Brothers and RimWorld.
 - **One game spans 100+ hours, as in Dwarf Fortress**; the goal is not many short replays. Theming switches things up within it.
+- **Pacing figure** (designer, 2026-10-30): a week takes about 15 minutes of play, so 60 hours is about 240 weeks. On that scale the designer judged the core fine for long sessions. The paper tests (E-0027, E-0028) cover the first ~7 hours. Claude's flag, left open: the pressure is growth alone, so each Comfort step should bring new needs (Anno-style tiers), or the mid-game can plateau.
 - **Gear probably uses v4's system** (archive/v4/design/equipment.md), with its mods widened to work, such as "+10% farming output".
 - **The AI also writes quests.** Merc-related quests come later, once the core game is done.
 - **An AI game master comes later** (designer, 2026-10-30): "we want the core game first. the core game should still be fun EVEN without ai."
