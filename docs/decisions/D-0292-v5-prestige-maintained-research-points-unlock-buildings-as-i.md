@@ -20,6 +20,7 @@ v4 also had a Prestige: a tier ladder bought with gold (archive/v4/design/base.m
 
 - **Prestige is the game's secondary aim** (the first is unit levels, D-0289). It works like Song of Syx's knowledge: **a level the base holds, not points spent.**
 - **Research options unlock with Prestige**, such as new buildings to buy. Each option has a Prestige cost, and the costs add up: options of 10, 20 and 30 need 60 Prestige held to keep all three.
+- **Prestige comes from certain building types**, their upgrades, and the relics placed in them (designer, 2026-10-30: "it should comes from certain building types and its upgrades/relics inside it i think").
 - **Falling below what has been spent brings a penalty.**
 - **The game does not reward micromanagement** (designer, 2026-10-30). Relics move freely between rooms, as in RimWorld, and nothing pays the player for rotating them.
 
@@ -28,4 +29,5 @@ v4 also had a Prestige: a tier ladder bought with gold (archive/v4/design/base.m
 - New buildings come from research, and their upgrade trees (D-0291) build them out.
 - Prestige is a level the base holds, so its sources should be things the base keeps, and keeping it is upkeep, like Comfort.
 - findings.md (E-0013): an exponential cost ladder against income that grows slowly leaves the top unreachable; research costs must grow no faster than the base's Prestige can.
-- Open: where Prestige comes from; what the penalty is.
+- A relic has three uses: sold for gold, placed in a room for Comfort, or placed in a Prestige building.
+- Open: what the penalty is (Claude: research shuts off, newest first, until Prestige recovers).
