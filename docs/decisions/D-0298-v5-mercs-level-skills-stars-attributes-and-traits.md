@@ -118,6 +118,42 @@ Claude's notes:
 
 **Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. With the distribution, a 1★ merc holds a 3★+ skill 26% of the time. Claude's notes: **a minimum star is a floor**: a picked skill below its minimum is raised to it, so the AI's order stands (3 of 8 mercs, +½ to +1★). **The deal holds back minimum-star skills instead** (designer, 2026-10-30: "i think it should be like this. say, there is only one 2 star. then you should only give it one skill with minimum star to the selector. or something. anyways ok i think it works well enough, lets keep this."): the deal offers no more minimum-star skills than there are rolled stars that meet them. Claude's notes: the floor stays as the engine's fallback. **Merc generation is kept as tested** (designer).
 
+**Star caps and the skill list** (designer, 2026-10-30: "the star cap from earlier looks fine just use the table. ok skills list list next. pls note skill list can GROW as we add more stuffs in buildings. propose first. the battle skills are done right so only the non battle ones remain"):
+- **Star caps:** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ no cap. Past the cap, XP −80%, then −98% (above).
+- **The skill list can grow** as buildings are added. Battle skills are done (D-0296).
+
+Claude's proposal, the non-battle skills (for the designer's ruling):
+
+| Skill | Kind | Attr | Min | Used in |
+|---|---|---|---|---|
+| Farming | universal | CON | | Farm, Gardens; food |
+| Woodcutting | universal | CON | | Woodcutter; wood |
+| Survival | universal | CON | | quest checks: foraging, weather, the road |
+| Construction | universal | STR | | building and upgrading |
+| Mining | universal | STR | | Mine, Quarry |
+| Cooking | universal | DEX | | Kitchen; the Morale ladder's cooked food |
+| Crafting | universal | DEX | | Workshop: tools, furniture, bulk goods |
+| Smithing | special | STR | | Smithy: gear (v4 kits, Path of Exile forging) |
+| Tailoring | special | DEX | | clothes, room furnishings (Morale) |
+| Scouting | special | DEX | | quest checks: ambushes, what a quest shows |
+| Stealth | special | DEX | | quest checks: sneaking, locks, traps |
+| Negotiation | special | CHA | | trade prices, relic sales, talking checks |
+| Performance | special | CHA | | Tavern: Morale for others |
+| Animal Handling | special | CHA | | Pens and Stables; beast checks |
+| Warden | special | CHA | | captives: labor output, keeping them in line |
+| Leadership | special | CHA | 2★ | foreman: boosts a building's other workers; rally checks |
+| Doctor | special | INT | 2★ | Infirmary: injuries, operations |
+| Alchemy | special | INT | 2★ | Apothecary: potions, quest consumables |
+| Teaching | special | INT | 2★ | Training building: XP for the merc trained |
+| Lore | special | INT | 2★ | Library; ruins and magic checks |
+| Engineering | special | INT | 3★ | late buildings, machines, siege and trap checks |
+
+- **Universal skills are the labor every merc can do**; special skills are the reason to recruit someone. Seven and fourteen, with 4 STR, 5 DEX, 5 CHA, 5 INT and 3 CON skills (CON also gives HP).
+- **Every special skill has a job and a quest use**, or it is dead weight on a card; Scouting and Stealth are quest-only, which makes them the quest-week skills.
+- **Research is cut:** research is bought with Prestige (D-0292), so a Research skill would compete with it; Lore takes the Library.
+- **Warden** is the captives' skill (smaller decision 2, captives); **Teaching** gives the Training building (NOW item 4) its worker.
+- **Growth later:** Brewing, Jewelcrafting, Masonry and the like arrive with their buildings.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
