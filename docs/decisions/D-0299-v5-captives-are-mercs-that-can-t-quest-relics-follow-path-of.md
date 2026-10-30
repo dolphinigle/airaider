@@ -68,6 +68,10 @@ Claude's notes, for the designer's ruling:
 - **A slot has requirements and wanted qualities.** The requirements are on traits ("Decor OR Furniture"): a relic that doesn't meet them can't go in the slot. **Each wanted quality the relic has adds to the room's effectiveness.**
 - **A relic's only trait is its Type.** Style becomes a quality, graded like the rest ("Dwarven 3").
 
+**Some qualities belong to certain Types** (designer, 2026-10-31: "qualities also should some be only applicable for certain things. for example, if we decide to add a weapon relic, then sharpness is a quality for it but not for books."): a Type-specific quality only rolls on relics of that Type. A Weapon can be Sharp; a Book can't.
+
+Claude's notes, for the designer's ruling: a relic rolls from two pools, the shared one (Styles, Look, Feel) and its Type's own. Samples of the Type pools: Tool: Sturdy, Precise. Furniture: Comfortable, Sturdy. Book: Learned, Illuminated. Instrument: Tuned, Loud. Trophy: Fearsome, Rare. Baubles: Glittering, Delicate. Weapon: Sharp, Balanced. A slot can only want a Type quality from a Type it requires, so a Smithy's Tool slot can ask for Precise.
+
 ## Consequences
 
-- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included); how a quality's grade scores; traits for mercs and captives (D-0298).
+- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific); how a quality's grade scores; traits for mercs and captives (D-0298).
