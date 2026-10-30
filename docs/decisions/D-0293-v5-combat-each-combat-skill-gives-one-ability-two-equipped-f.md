@@ -54,4 +54,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's two locked abilities and its passives are its whole combat identity; squads are built from mercs, not loadouts.
-- Open: the damage type list, the passive mod list, how passives unlock and change, the enemy trait list, when squads grow to 2 and 3. Cooldowns and other numbers are balance.
+- Open: the enemy trait list, the ability mod list and the passive mod list, designed as one task (designer, 2026-10-30); the damage type list; how passives unlock and change; when squads grow to 2 and 3. Cooldowns and other numbers are balance.
