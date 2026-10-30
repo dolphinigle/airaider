@@ -195,9 +195,13 @@ Common skills have no minimum (every merc has them).
 
 **Merc traits** (designer, 2026-10-30, on Claude's answer to "do you think its also more fun if merc traits have tiers?": "sounds good. in that case we can design mercs first."):
 - **Merc traits are mostly binary, with 3–4 RimWorld spectrums** (Lazy → Hard Worker → Industrious; Pessimist → Optimist → Sanguine). A trait is personality, not a number chase; mercs already have graded stars and attributes.
-- **A trait's star is its rarity, not its strength** (v4, D-0148): rarer traits are weirder, not bigger.
+- **A trait's star is its rarity, not its strength** (v4, D-0148): rarer traits are weirder, not bigger. **Superseded the same day** (designer, 2026-10-30: "yea. no need explicit star for traits. implicit / rarity bias is fine."): **traits show no star**; rarity only weights the roll, hidden.
 - **A trait can set a room taste** in the relic quality vocabulary (Magpie likes Shiny; Antiquarian likes Ancient, D-0299): traits decide what a merc wants, relic grades how well a room gives it.
 - **Merc traits are designed first**, then captives and relics.
+
+**Trait kinds** (designer, 2026-10-30: "i think the separation between personality and body trait we had is good. everything should be a trait i think, for exaple Race, Gender, pls check what other \"classes\" we can get that is not already covered by skills. eg check with fort of chains, crusader kings, etc."):
+- **Personality and body stay separate kinds**, as in v4.
+- **Everything about a merc that isn't a skill or an attribute is a trait**: race and gender too.
 
 ## Consequences
 
