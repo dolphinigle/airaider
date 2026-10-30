@@ -26,16 +26,25 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 - **Combat skills are skinned as in v4** (the AI names them for the merc); the skins belong to smaller decision 2, mercs, captives and relics (designer).
 - **No per-quest loadout micro** (designer): the player picks the merc for the quest, never the merc's abilities. Either a merc has at most two abilities, or swapping one takes 2–3 weeks of training.
 
-Claude's recommendations, for the designer's ruling:
-- **Both:** one ability per combat skill and at most two combat skills, so most mercs have exactly their two and nothing to swap. A rare third combat skill (or a rerolled one) swaps in only through 2–3 weeks at a training building, as a build choice, never a quest-by-quest one.
-- **The gacha moves into mods:** with one ability per skill, skill levels reveal mods (working: at skill levels 5, 10 and 15, odds by the skill's star) instead of new abilities. This keeps v4's reveal ("the abilities gacha is very fun", findings.md) without a loadout.
-- **Bases in one skill differ in shape** (one target, splash, all foes), so the roll matters by quest: Big Cleave for swarms, Cleave for an elite. That is the squad-picking hook.
-- **The cooldown restarts when the ability fires**, so a queued ability loses only the global cooldown's wait.
-- **Every merc has at least one combat skill** (v4: a weapon or magic skill always), else a merc can't fight; captives have none.
-- **Between abilities, a merc auto-attacks** at its attack speed (open: or the abilities are the only actions and their cooldowns are short).
+**The designer's rulings on Claude's first answer** (2026-10-30): "no abilities gacha is irrelevant for this i think. you can make them give passive battle skills instead, the core skills shoudl stay. i think in this case lets stick with locking the two core skills. then they ALSO have a customizable \"passive battle skills\", maybe 1 at start then can unlock to 4 as game progresses (eg through loyalty quests or something). these should be ai-created from choice, think of a blank skill with mods from v4. [...] coodlwon restart when ability fires yea. not every merc has combat skill, now that our focus isnt purely combat. between abilities they just stand still. the \"auto attack\" is the abilities. the core conept: healing should be rare, with atuobattle we want damage to always outdamage heals. pls check loop hero for enemy design".
+- **Two core abilities, locked.** No ability gacha: a merc's core abilities never change.
+- **Passive battle skills** are the customizable layer: 1 at the start, up to 4 unlocked over the game (for example through loyalty quests). Each is made from a choice, like a blank v4 skill with mods, and the AI creates it.
+- **A cooldown restarts when its ability fires.**
+- **Not every merc has a combat skill**: the game is no longer only about combat.
+- **No auto-attack.** Between abilities a merc stands still; the abilities are the attacks.
+- **Healing is rare, and damage always outpaces healing** (core concept).
+- **Enemies follow Loop Hero's design** (to work out).
+
+Claude's notes, for the designer's ruling:
+- **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
+- **Passives shape the core abilities; they don't add flat power**: Cleave also Bleeds, +30% against undead, the first ability fires at the start of the fight. Flat +damage passives make every merc good everywhere, which is v4's failure (D-0289).
+- **"AI-created from choice":** the engine deals a blank passive's mods (budget-priced, as in v4) and the player picks; the AI only names it. Free AI mechanics failed (findings.md, E-0003). Without the AI, the engine's name stands, so the core works without AI.
+- **Passive unlocks need a core route too**, such as merc levels 5, 10 and 15; loyalty quests are AI content for later.
+- **A merc with no combat skill can still go on quests** for its checks (a Doctor, a Scout), at a cost: it stands in the fight doing nothing.
+- **HP carries over between a quest's fights.** With damage always ahead of healing, a quest is attrition, the rare healer is worth something across a whole quest, and Retreat is a real choice.
+- **Enemies as Loop Hero builds them:** each foe is a stat profile plus one trait, and each trait asks for an answer that a merc's two fixed abilities either give or don't. Swarm (many weak foes: area damage), heavy hitter (Skeleton: slow, huge hits; kill it fast), evasive (Harpy, Ghost: many small hits), sustain (Vampire, vampirism: burst damage), revive (undead: holy damage), counter (punishes many small hits), a buffer that shields the others (target it first), plus a quest modifier that turns healing into damage (Loop Hero's Swamp). A quest shows its foes' traits, and the player picks the mercs who answer them.
 
 ## Consequences
 
-- A merc's two abilities and their mods are its whole combat identity; squads are built from mercs, not loadouts.
-- Retraining is a slow, costly build choice that fills a training building's slots.
-- Open: cooldown values, the global cooldown's length, the mod list, the auto-attack, squad size.
+- A merc's two locked abilities and its passives are its whole combat identity; squads are built from mercs, not loadouts.
+- Open: cooldown values, the global cooldown's length, the passive mod list, how passives unlock and change, squad size, the enemy trait list.
