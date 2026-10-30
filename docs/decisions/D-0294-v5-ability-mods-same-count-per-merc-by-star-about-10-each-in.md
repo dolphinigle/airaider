@@ -29,11 +29,12 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
   3. **Extra effectiveness against certain content:** each one answers some foes. Examples:
      - 20% of the damage to every other foe (swarms).
      - −20% dodge chance on the foes it hits.
-     - 10% of the damage as Bleed, a damage over time for the next 5s, as in Path of Exile; some foes are weak to it. The Bleed mechanic is designed later.
+     - (10% of the damage as Bleed: dropped with damage over time, below.)
 
 **The designer's rulings on the categories** (2026-10-30: "conversion should also have that change damage to dot damage, eg conversion to bleed, poison, etc. the answer should just be answer for each category that we'll make later. the leech 10% go to pure."):
 - **Conversion also turns damage into damage over time**: to Bleed, Poison and the like, as well as to another damage type.
 - **The answers are one answer for each enemy category**, made later with the enemy design.
+- **No damage over time** (designer, 2026-10-30: "hmm actually dots cause unnecessary complexity i think. remove it."): no Bleed, Poison or the like, on conversions or anywhere else. Conversion turns damage into another damage type only.
 - **Leech (heal 10% of the damage dealt) is a pure mod.** Healing stays rare: 10% of the damage is far below any foe's damage.
 - **The ability and enemy designs are made together**, so that certain abilities beat certain enemy types: area attacks beat swarms.
 
@@ -60,4 +61,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
-- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the damage-over-time kinds (Bleed, Poison, ...) and how they work; the answer for each enemy category; the abilities of each battle skill.
+- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the answer for each quest enemy archetype, after the archetypes (designer, 2026-10-30: "we'll come back to this after enemy CATEGOREIS"); the abilities of each battle skill.
