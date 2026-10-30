@@ -1,0 +1,81 @@
+=== MERC 1 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 11, DEX 10, INT 14, CHA 10, CON 10
+Already has: Doctor
+Other skills: pick 4 from: Stealth, Scouting, Tailoring, Negotiation, Crafting, Leadership, Research, Animal Handling
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 2 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 14, DEX 9, INT 11, CHA 8, CON 9
+Already has: Performance
+Combat: pick 2 from: Dual Wield, Fire Magic, Unarmed, Dark Magic
+Other skills: pick 2 from: Crafting, Animal Handling, Alchemy, Tailoring
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 3 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 11, DEX 10, INT 10, CHA 8, CON 12
+Already has: Mining
+Other skills: pick 5 from: Lore, Scouting, Animal Handling, Tailoring, Negotiation, Leadership, Stealth, Farming, Research, Construction
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 4 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 12, DEX 6, INT 8, CHA 7, CON 13
+Already has: Lore
+Combat: pick 2 from: Holy Magic, Fire Magic, Unarmed, Single Weapon
+Other skills: pick 1 from: Crafting, Negotiation
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 5 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 10, DEX 10, INT 11, CHA 9, CON 9
+Already has: Stealth
+Other skills: pick 2 from: Research, Doctor, Construction, Animal Handling
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 6 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 11, DEX 9, INT 10, CHA 12, CON 8
+Already has: Mining
+Other skills: pick 4 from: Tailoring, Crafting, Scouting, Performance, Engineering, Woodcutting, Leadership, Smithing
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 7 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 7, DEX 8, INT 11, CHA 9, CON 8
+Already has: Negotiation
+Other skills: pick 2 from: Cooking, Woodcutting, Lore, Mining
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}
+
+=== MERC 8 ===
+You make a mercenary for a fantasy base-building game. Pick their skills from the offer.
+
+Attributes (10 is average): STR 10, DEX 10, INT 11, CHA 12, CON 10
+Already has: Construction
+Other skills: pick 3 from: Research, Leadership, Lore, Smithing, Crafting, Doctor
+
+List your picks most important first. Then write who they are in one plain sentence.
+Answer as JSON: {"combat": [...], "skills": [...], "who": "..."}

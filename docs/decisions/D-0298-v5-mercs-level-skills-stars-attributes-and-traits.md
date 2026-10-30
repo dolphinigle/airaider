@@ -6,7 +6,7 @@ date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: []              # experiments behind it, e.g. [E-0002]
+evidence: [E-0030]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
@@ -111,6 +111,8 @@ Claude's notes:
 - **The AI lists its picks most important first; the engine hands out the rolled stars in that order**, swapping where a minimum star isn't met. The AI never sees star math, and its first pick is the signature skill.
 - **The AI's pick is enough for the lean** (designer, 2026-10-30: "the \"more likely\" is it enough to be done by ai? also we still want a random one too"). Claude: yes. The deal is plain random (filtered by minimum star), and choosing the set that fits the character is the AI's whole job, as E-0011 found it does better than a stat lean. The background ×1.5 lean is dropped. Without the AI, the engine picks from the deal at random, and a random set still plays (RimWorld mercs are often odd).
 - **One skill is completely random** (designer, 2026-10-30: "like one should be completely random" and "otherwise ai will just keep picking safe choices"). **The wild slot stays outside the deal:** the engine adds one random skill, so the AI picks count − 1.
+
+**Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. Claude's notes: the slot-star spread needs a tail up (a 1★ merc holding a 3★+ skill about 18% of the time), or a low star is an auto-dismiss; a minimum-star skill is dealt only when a spare star meets it (engine).
 
 ## Consequences
 

@@ -68,6 +68,7 @@ Rules:
 - **Captives arriving early take base labor and free mercs to quest almost every week; levels doubled vs E-0027** (E-0028)
 - **Many small Prestige sources make Prestige tick up every 1-3 weeks; reaching the next research becomes a steady micro-goal** (E-0028)
 - **v5 Power model: a fight is one Power check and the right answer is a 10-40% Power discount; brute force is bounded (a stupid-optimized squad ~4-6 levels ahead of a typical one), mostly by stacking defense (dodge, Guarded, Leech), and flat across levels without a threat ramp** (E-0029)
+- **An AI pick from one deal plus one completely random skill makes coherent mercs: the AI builds the character around the random skill (Doctor → field medic, Mining → ex-miner) instead of ignoring it** (E-0030)
 
 ## Doesn't work
 
@@ -110,6 +111,7 @@ Rules:
 - **Skill checks at early skill levels are random tolls that hurt and trigger retreat, not squad answers** (E-0027)
 - **A retreat that forfeits the whole reward is never chosen** (E-0027)
 - **Checks with talent bonus 2x star against DC 6+2d pass 94%: too easy to ask anything of the squad** (E-0028)
+- **A narrow star spread around the merc's star (−1 to +1½): a 1★ merc never holds a 3★ skill, so a low star is an auto-dismiss again; a tail up to +3 gives 18%** (E-0030)
 
 ## Open
 
