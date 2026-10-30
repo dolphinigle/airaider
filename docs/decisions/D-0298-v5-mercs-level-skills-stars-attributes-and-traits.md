@@ -253,6 +253,10 @@ Common skills have no minimum (every merc has them).
 
 **Injuries** (designer, 2026-10-31: "injuries are fine, i think just make them each give -4 to a stat. the main effect will be on skills anyways, e.g., for farming nature is CON right so -4 there will be felt."): **each injury is −4 to one attribute**, felt mostly through the skills it drives. Claude's mapping: Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON. Claude's notes: Nature was ruled INT (above), so a farmer feels a Concussion, not Cracked Ribs; and at 1% a point, −4 is −4% output, so for injuries to be felt an attribute point may need to be worth more (the designer's "3–5%" could be per point).
 
+**The merc card is done** (designer, 2026-10-31: "eh those are balance issues. doesnt mater."): Nature's attribute for injuries and how much an attribute point is worth are balance.
+
 ## Consequences
 
-- Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
+- The merc card is designed: level and Morale with the level-up click, the merc star and skill stars (a tilted distribution), minimum stars, 0–2 battle skills, 4 common and 14 specific skills with attributes, star caps and XP falloff, attributes, and traits (race, gender, background, body, personality, injury).
+- Balance, later: XP curves, HP and wages per level, Morale numbers, attribute point size, the Skill Star-up's tiers and drop rate, Nature's attribute for injuries.
+- Next: captives and relics (D-0299).
