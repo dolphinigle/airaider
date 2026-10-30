@@ -65,6 +65,10 @@ Overtime should change or go.
 
 ## Next
 
+**The designer's reading (2026-10-30):** the check odds and the ticket supply are balancing, not design. Captive slots are to be as limited as merc slots, so slots stay scarce (recorded in D-0291). Overtime is dropped ("overtime is a bad idea [...] remove"). **The core design is solid**; details come next.
+
+Claude's proposals before that reading:
+
 For the designer:
 1. **Checks:** talent counts most; tune to about 75% talented and 35% untalented.
 2. **A steady ticket source:** the Recruiter's Office makes a ticket every few weeks, or every board carries one ticket quest.
