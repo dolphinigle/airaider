@@ -175,6 +175,12 @@ The list now (32 skills; it grows with buildings):
 - **Common (12):** Nature, Survival, Athletics, Construction, Mining, Cooking, Crafting, Performance, Negotiation, Leadership, Intimidation, Lore.
 - **Specific (6):** Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
 
+**Moved to specific** (designer, 2026-10-30: "ok move to specific: Crafting, Cooking, Survival, Performance, Negotiation, Leadership, Intimidation, Lore"), after Claude's review (the common skills cover the first buildings; minimum stars, not the split, make specific skills late; a quest check never requires a specific skill):
+- **Common (4):** Nature, Athletics, Construction, Mining.
+- **Specific (14):** Cooking, Crafting, Survival, Performance, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
+
+Claude's notes: with Cooking specific, the Kitchen (the first Morale step after food, D-0291) waits for a cook, so the starter roll should hold one; and a quest check that names a specific skill needs a common fallback (Athletics, Nature) or the right recruit becomes a gate.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
