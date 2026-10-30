@@ -1,0 +1,49 @@
+---
+id: D-0295
+title: v5 battle mods: the foes' archetypes a fight picks, each with its answer
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-10-30
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []
+---
+
+## Context
+
+D-0293 left the enemy traits to design with the mods; D-0294 put the ability mods' answers off until the foes are known ("we'll come back to this after enemy CATEGOREIS"). Claude proposed eight quest enemy archetypes after Loop Hero, each with one answer, in opposed pairs (Swarm vs Giant, Evasive vs Thorns). The designer's ruling, 2026-10-30:
+
+"giant: just write as single-target. completely lacks other foes. most quests have like 2-4 foes. swarm is 5. single target is 1. -- evasive good. btw these are actually \"battle mods\" i think. game will pick a few. so add the weak-to-xxx archetypes for each element. and resistant/immune-to-xxx for each element too. remove warded, its replaced byt he above. remove brute. remove commanded. add boss: has a dangerous boss. thorns good. regenerating good. good enough for now i think. pls note in the design doc this is allowed to be increased, and that we also need more of the \"generic\" monster mods later thatjust increase their threat budget (eg +20% damage)."
+
+## Decision
+
+**Battle mods** describe a fight's foes. The game picks a few for each fight, and each one asks for an answer that a merc's abilities either give or don't (D-0293: on hard quests the squad must answer them or lose).
+
+**Most fights have 2–4 foes.**
+
+| Battle mod | The foes | Answer |
+|---|---|---|
+| **Swarm** | 5 foes | Area: hits all or several foes |
+| **Single target** | 1 foe and no others | Single-target damage |
+| **Evasive** | high dodge | Many hits, or hits that can't be dodged |
+| **Thorns** | every hit that lands hurts the attacker | Few big hits |
+| **Regenerating** | heal fast | Wound: hits that stop their healing |
+| **Boss** | one dangerous boss among them | Open |
+| **Weak to X** | one for each damage type | Deal X |
+| **Resistant to X / Immune to X** | one of each for each damage type | Deal another type |
+
+- **The list may grow** (designer): these are enough for now.
+- **Generic battle mods are needed later**, ones that only raise the foes' threat budget (+20% damage and the like), with no answer of their own.
+- **Removed:** Warded (the weak, resistant and immune mods replace it), Brute and Commanded.
+
+Claude's notes, for the designer's ruling:
+- **Boss's answer:** Protection (taunt, shield, heal), so support mercs have a job now that Brute is gone; or burst damage on one foe.
+- **The damage types** are still Claude's draft (D-0293): Physical, Fire, Frost, Lightning, Holy, Dark. Six types make 18 type mods.
+- **Immune to X** can stop a squad dead when every merc deals X; it fits hard quests, where answers are required.
+- **Opposed pairs:** Swarm and Single target, Evasive and Thorns. No merc answers both sides of a pair, which rewards a wide roster.
+
+## Consequences
+
+- The ability mods' answer category is built from this table: one answer for each battle mod (D-0294).
+- Open: Boss's answer; the damage type list; how many battle mods a fight or quest picks and how a quest shows them; the generic mods; more battle mods.

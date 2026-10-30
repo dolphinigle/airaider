@@ -61,4 +61,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
-- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the answer for each quest enemy archetype, after the archetypes (designer, 2026-10-30: "we'll come back to this after enemy CATEGOREIS"); the abilities of each battle skill.
+- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the answer for each battle mod (D-0295), after the archetypes (designer, 2026-10-30: "we'll come back to this after enemy CATEGOREIS"); the abilities of each battle skill.
