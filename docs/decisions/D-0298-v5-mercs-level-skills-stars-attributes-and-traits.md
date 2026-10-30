@@ -208,6 +208,10 @@ Common skills have no minimum (every merc has them).
 - **After v5:** incapable (RimWorld's "won't do X"), renown (deeds).
 - Not taken: taste, vice and coping (Claude offered them); congenital gifts (attributes cover them); relationships, faith, criminal records (later, the AI game master).
 
+**Background** (designer, 2026-10-30, on Claude's sample cards: "ok the background trait should DEFINITELY be reskinnable by the ai. for example, laborer background reskinnable to quarryman. background trait should have no effects in gameplay since it \"drives\" the ai already, or its effect should be to skew what skills are given to ai (but only slightly). looks good"):
+- **A background is a generic category the AI reskins** for the merc: Laborer → Quarryman.
+- **No gameplay effect**: it drives the AI. At most it slightly skews which skills the AI is dealt. Claude's notes: so the Morale-need and wage differences in the sample cards move to personality traits (a Spoiled trait: Morale need +2), or drop.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
