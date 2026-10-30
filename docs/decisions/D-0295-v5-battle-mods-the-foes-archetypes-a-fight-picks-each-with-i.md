@@ -28,12 +28,14 @@ D-0293 left the enemy traits to design with the mods; D-0294 put the ability mod
 | **Single target** | 1 foe and no others | Single-target damage |
 | **Evasive** | high dodge | Many hits, or hits that can't be dodged |
 | **Thorns** | every hit that lands hurts the attacker | Few big hits |
+| **Foresight** | every few seconds, the next hit on them deals 75% less | Many hits, fast hits |
 | **Regenerating** | heal fast | Wound: hits that stop their healing |
 | **Boss** | one dangerous boss among them | Open |
 | **Weak to X** | one for each damage type | Deal X |
 | **Resistant to X / Immune to X** | one of each for each damage type | Deal another type |
 
 - **The list may grow** (designer): these are enough for now.
+- **Foresight counters slow hits** (designer, 2026-10-30: "so enemy mod that is strong against slow hits: periodic block or foresight (every xxx seconds reduce damage of next hit by 75%) for example. add it or just put \"something for that\"."), as Thorns counters many hits. A periodic block is the same idea. Claude: so every ability shape (D-0294) meets a battle mod that punishes it, and one that it answers.
 - **Generic battle mods are needed later**, ones that only raise the foes' threat budget (+20% damage and the like), with no answer of their own.
 - **Removed:** Warded (the weak, resistant and immune mods replace it), Brute and Commanded.
 
