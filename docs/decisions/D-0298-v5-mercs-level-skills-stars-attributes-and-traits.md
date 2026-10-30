@@ -23,37 +23,33 @@ The designer opened the pass, 2026-10-30: "key concepts we have now: level, skil
 - **Late-game skills have a minimum star**: Dark Magic exists only at 2★ or higher (designer).
 - **At most two battle skills per merc** (designer).
 
-Claude's notes, for the designer's ruling:
+**The designer's rulings on Claude's first draft** (2026-10-30: "no dont like star as budget. star should be probablity nudger. star as budget means if you see low star its auto delete. with one battle skill only gets one. so mercs can get 0, 1, or 2. skill star raising should be an item, pls check the item that rerolsl stars etc. it should be in that category. i think the comfort need is a REQUIREMENT to click level up on hero. remove the choice trait i think? that can be a future todo but defo not for v5. merc XP should be separate from skill XP. xp count halfing after star soft cap is \"too easy\"? it should be like decrease by 80%, then 98%, then etc? attributes: key design: ROLEPLAY. so we want STR DEX INT CHA CON i think? pls check v4 for the distribution, i like that version. eac should have minor efects so 3-5% sounds about right. each non battle skill has their associated attribute so no need to spell directly there. cobmat eff: STR: +damage. DEX: +attack speed (lower cd). CON: +hp%. CHA: no idea. INT: +exp"):
 
 **Stars**
-- **The merc's star is a budget**: it sets the mod count (D-0294) and the odds of its skill stars, rolled once at recruitment (findings: a star that sets the odds of every roll stays true, E-0004). The card shows the merc star; the skill stars are the detail.
-- **Minimum stars make late skills late for free**: higher-star recruits grow commoner over the game (D-0291), so a 2★-minimum skill shows up mid-game and a 3★ one late, with no unlock rule. Claude's tiers: common (any star), advanced (2★+: Dark, Lightning, Doctor), elite (3★+).
-- **Battle skills and abilities:** two battle skills give one ability each; one battle skill gives two abilities from its pool; none gives none (D-0293). Every merc then has 0 or 2 abilities.
-- **A skill star can rise, rarely** (half a star, from an event or a deed), so a veteran isn't simply replaced by a better recruit (findings open: attachment vs better recruits, E-0025).
+- **The merc's star nudges probabilities; it is not a budget.** It raises the odds of good skill stars and more mods, but a low-star merc can still roll a great skill. A budget would make every low star an auto-dismiss.
+- **A merc has 0, 1 or 2 battle skills, one ability each.** One battle skill gives one ability.
+- **A skill star rises only by an item**, in the merc-currency category (v4's tiered Star-up and the rerolls, archive/v4/design/mercs.md). Claude's notes: a **Skill Star-up**, tiered like v4's (an N★ one raises a skill +½★, to at most N★), a rare quest drop; the player picks the skill (it is for keeping a veteran) and the skill keeps its level, unlike v4's merc Star-up, which reset the level.
+- Claude's notes: **minimum stars make late skills late for free**: higher-star recruits grow commoner over the game (D-0291), so a 2★-minimum skill shows up mid-game. Tiers: common (any star), advanced (2★+), elite (3★+); the list per skill is open.
 
-**Level**
-- **Merc level does:** caps every skill (hard); sets HP (about +20% a level, D-0297); raises Comfort need and wages (the upkeep, D-0291); and **at Lv 5, 10 and 15 deals a trait choice** (pick 1 of 3), the level-up moment that the dropped passive unlocks had (D-0293).
-- **Skill level does:** scales its ability's damage (battle skills, about +20% a level, D-0297) or its work output and check odds (work skills).
+**Level and XP**
+- **Merc XP and skill XP are separate.** Claude's notes: merc XP from quests (findings: quests as the merc XP unit, E-0008) and home work (D-0291); skill XP from use (a farmer's Farming, both battle skills in a fight, a check's tested skill), as in RimWorld.
+- **Levelling up is a click, and Comfort is its requirement**: when a merc's XP is full, the player levels it up only if its Comfort meets the next level's need. Claude's notes: the XP waits meanwhile, so a merc short of Comfort never loses XP.
+- **Past a skill's star soft cap, XP falls off steeply**: about −80% for the first level past it, −98% for the next, and so on, so a skill gets one, rarely two, levels past its star.
+- Claude's notes: **merc level** caps every skill, sets HP (about +20% a level, D-0297) and raises Comfort need and wages (D-0291); **skill level** scales its ability's damage (D-0297) or its work output and check odds. A skill at the merc's level keeps its XP and levels when the merc does. No skill decay: it would punish the wide roster (D-0293).
+- Claude's notes: **the Training building** (NOW item 4) turns a merc's week into XP for one skill, slower than use.
 
-**XP**
-- **A skill grows by use**, as in RimWorld: a farmer's Farming, a fighter's two battle skills (both get the fight's XP), a check's tested skill.
-- **Merc XP is the total of its skill XP** (one rule), plus a quest-end bonus (findings: quests as the merc XP unit, E-0008). Home work levels a merc too (D-0291).
-- **Capped XP banks, never wastes:** a skill at the merc's level keeps its XP and levels the moment the merc does; a merc short of the Comfort its next level needs banks its XP until Comfort is met. A benched merc never falls behind for good (D-0293's note).
-- **Past the star's soft cap, half XP a level** (D-0291's open number).
-- **No skill decay**: decay punishes the wide roster the game rewards (D-0293).
-- **The Training building** (NOW item 4) turns a merc's week into XP for one chosen skill, slower than use: the route for a skill the base has no job for.
+**Attributes: the key design is roleplay**
+- **Five: STR, DEX, INT, CHA, CON**, rolled as in v4: each on its own, 5–15 on a bell curve, 10 the most common (archive/v4/design/mercs.md: 5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8%).
+- **Minor effects, about 3–5%.** Claude's notes: 1% per point from 10, so most mercs are within ±2% and the extremes ±5%.
+- **Every non-battle skill has its attribute**, which boosts it.
+- **Combat:** STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; INT +XP. Claude's notes: CHA +quest gold, summed over the squad (v4's rule); INT on merc XP (v4's rule).
 
-**Attributes** (fixed at recruitment, small bonuses)
-- **Four:** STR (Physical damage; Construction, Mining, Woodcutting), DEX (dodge; Smithing, Cooking, crafting), INT (magic damage; Doctor, Research), END (HP; Farming, hauling, the labor jobs). Social checks are a skill, not an attribute.
-- **Rated −2 to +2**, most mercs 0 or ±1, each step ±5% to what it touches. Small enough that the talent star decides the job, big enough to tell two 3★ farmers apart.
-- **Attributes don't steer the skill rolls**: the designer chose AI picks from engine deals over stat leans (findings, E-0009, E-0011).
-
-**Traits** (in place of passives, D-0293)
-- **1–2 at recruitment, up to 3 more from levels and events**; good and bad, as in RimWorld (Tough +HP; Glutton eats double; Greedy +wages; Night Owl; Brawler).
-- **Traits don't follow the star**: a 2★ can carry a great trait, so a low star still has reasons to stay (D-0293: reward a wide roster).
-- **Event traits make stories**: Scarred after a close call, Doctor's Debt after an operation (D-0291: close calls and skill rolls are the attachment).
-- **Traits shape, not flat power** (D-0293's notes on passives): a trait changes how a merc plays, eats or costs; flat +damage traits make every merc good everywhere.
+**Traits** (in place of passives, D-0293). **No trait choice at level-ups in v5** (a future todo). Claude's notes, still open:
+- 1–2 at recruitment, more from events; good and bad, as in RimWorld (Tough, Glutton, Greedy, Night Owl).
+- Traits don't follow the star, so a low star still has reasons to stay (D-0293: reward a wide roster).
+- Event traits make stories: Scarred after a close call (D-0291: close calls are the attachment).
+- Traits shape, not flat power: flat +damage traits make every merc good everywhere (D-0293).
 
 ## Consequences
 
-- Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; captives and relics (the rest of smaller decision 2).
+- Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
