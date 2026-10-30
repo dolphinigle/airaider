@@ -8,23 +8,24 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Next: v5 key concepts
+## Next: verify the v5 core loop
 
-The designer's order (D-0289): the core loop first, then combat, checked early. The main work is the non-combat part (D-0290). The concept areas, roughly in order:
-1. **The week:** assign → quest → base report → base actions → repeat.
-2. **The base:** the grid, jobs, buildings, upkeep (Song of Syx: home jobs maintain and build).
-3. **The economy:** wealth, what home makes vs what only quests bring.
-4. **Mercs:** Power, traits, combat and work skills, stars, needs (the bedroom).
-5. **Quests:** a board of three, a mini roguelite of battles, checks and choices, rewards.
-6. **Combat:** the autobattle, 2 skills, cooldowns, impactful mods, damage types.
-7. **Captives and relics.**
+The design order (D-0289): **core game → combat → build v5**. The AI game master comes later; the core must be fun without AI. The core so far lives in **D-0289** (the loop, quests, pitch, tickets, gear) and **D-0291** (the base, Comfort, levels, work skills, roster).
 
-Each area ends as decisions, then a page in [design/](design/README.md).
+**The pitch that guides the design:** "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." The itch is squad building by **finding better recruits** (stars), in one 100+ hour game.
+
+**The spine:** level ← Comfort (weekly upkeep) ← new buildings ← gold and quest-only drops ← harder quests ← level.
+
+**Next step (designer, 2026-10-30): verify the core gameplay loop.** Still open in the core:
+1. Resources and the Comfort ladder, stretched so Lv 20 is monumental over 100+ hours.
+2. Recruiting: how star odds rise, the cost of merc capacity (10–15 mercs, 10–15 captives at the end), catch-up for new recruits.
+3. Captives: where they come from, how they differ from mercs.
+4. Unmet needs: how long before a merc leaves; what negative gold does.
 
 ## Waiting on the designer
 
-- **D-0289** (proposed): the v5 ideas so far.
-- v4's still-proposed records (D-0286 kits, D-0287 sprite poses, D-0288 quest teasers) close with v4 unless v5 brings them back (D-0290).
+- **D-0289, D-0291** (proposed): the v5 core so far.
+- v4's still-proposed records (D-0286, D-0287, D-0288) close with v4 unless v5 brings them back (D-0290).
 
 ## Notes
 
