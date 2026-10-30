@@ -1,0 +1,33 @@
+---
+id: D-0299
+title: v5 captives are mercs that can't quest; relics follow Path of Exile with a static level
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-10-30
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+---
+
+## Context
+
+Smaller decision 2, the second half: captives and relics (traits with them, D-0298). The merc design is in D-0298; captives fill rooms and buildings (D-0291), their slots are as scarce as mercs', and a bad captive can be sold (D-0291). Relics follow Path of Exile (D-0289). Claude proposed captives as mercs without battle skills or levels, and relics as a star, traits and mods with an item level.
+
+## Decision
+
+The designer's rulings (2026-10-30: "captive should still have battle skills in case we want a captive -> merc conversion later on. captive should be able ato level up. captive basically mercs that cannot go to quests, can fill several captive-only slots, and be sold. > relics should heavily be based on path of exile, agree. relic should have level thats static then is what ur saying."):
+
+- **A captive is a merc that can't go on quests**: made by the same generator (D-0298), battle skills included, so a captive can later become a merc.
+- **Captives level up.**
+- **Captives can fill several captive-only slots, and can be sold.**
+- **Relics are heavily based on Path of Exile.** A relic has a **static level** (Path of Exile's item level): set when it drops, never raised.
+
+Claude's notes, for the designer's ruling:
+- **What gates a captive's level-up**, since Morale gates a merc's: Claude suggests the captive quarters' upgrade level, so captive growth is part of the base spine (D-0291).
+- **The relic:** a star (rarity, the tilted distribution, D-0298); 1–3 traits from the room-taste vocabulary (D-0291); mods rolled with a count nudged by the star, boosting a building or room (+10% Smithing output, +2 Morale in a bedroom); Chaos Orb-like currencies reroll them (D-0289). **The level is the quest level it dropped from and sets how strong its mods can roll**, so late relics are better with no relic grind.
+- **Relics have no skills**: a mod can name a skill (+10% Smithing); skills on an item would bring XP and caps to something meant to be found, slotted, sold or rerolled.
+
+## Consequences
+
+- Open: captive-only slots and what fills them (labor, servant); captive rerolls; what gates a captive's level-up; the relic trait vocabulary (10–15) and the relic mod list; traits for mercs and captives (D-0298).

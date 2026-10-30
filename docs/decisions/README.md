@@ -305,4 +305,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0296](D-0296-v5-battle-skills-v4-s-weapons-and-magic-as-archetypes-a-dama.md) | v5 battle skills: v4's weapons and magic as archetypes, a damage type and shapes | proposed | designer | 2026-10-30 |
 | [D-0297](D-0297-v5-threats-ramp-with-quest-level-wrong-answers-are-fine-earl.md) | v5 Power by level: skill level is the main lever, foes grow by a tuned table | proposed | designer | 2026-10-30 |
 | [D-0298](D-0298-v5-mercs-level-skills-stars-attributes-and-traits.md) | v5 mercs: level, skills, stars, attributes and traits | proposed | designer | 2026-10-30 |
+| [D-0299](D-0299-v5-captives-are-mercs-that-can-t-quest-relics-follow-path-of.md) | v5 captives are mercs that can't quest; relics follow Path of Exile with a static level | proposed | designer | 2026-10-30 |
 <!-- index:end -->
