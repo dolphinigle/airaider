@@ -50,6 +50,10 @@ The designer's rulings on those notes (2026-10-31: "replace morale on them with 
 
 Claude's notes, for the designer's ruling: Terror's sources mirror Morale's (D-0291): the cell's relics, through grim qualities like Menacing or Cold; the Overseer's level; food. Captives keep tastes like mercs, so the cell is personal too. A Diligent captive or a merc-only Smithy fits naturally into the three slot kinds.
 
+**Relic traits are trait classes, like a merc's; qualities replace mods** (designer, 2026-10-31, on Claude's draft of qualities, traits and mods: "traits here are similar with mercs. so for example, this \"type\" is like \"race\". i think we have: \"furniture\", \"decor\", \"tool\", \"trophy\", \"book\", \"instrument\", \"baubles\", what else? what other type of trait types fit relics? i think qualities replace mods so maybe drop mods."):
+- **Relic traits come in classes, as merc traits do (D-0298).** The first class is **Type**, the relic's "race": Furniture, Decor, Tool, Trophy, Book, Instrument, Baubles, and more to come.
+- **Relics have no mods. Qualities take their place**, so a relic is its level, its qualities and its traits.
+
 ## Consequences
 
-- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes) and the relic mod list; traits for mercs and captives (D-0298).
+- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and its other trait classes; traits for mercs and captives (D-0298).
