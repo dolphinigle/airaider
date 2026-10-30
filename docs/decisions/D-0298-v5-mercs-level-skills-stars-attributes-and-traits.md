@@ -116,7 +116,7 @@ Claude's notes:
 - **A skill's star is rolled from a distribution** (not the merc's star plus an offset), tilted by the merc's star. Claude's working one (E-0030 C): weight q^steps over 1½★–5★, q = 0.4 × 4^((merc★ − 1)/4); a 1★ merc holds a 3★+ skill 26% of the time, a 3★ 89%.
 - **A new game's 3 starter mercs include 2 who can fight**; recruits keep 50/10/40.
 
-**Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. With the distribution, a 1★ merc holds a 3★+ skill 26% of the time. Claude's notes: **a minimum star is a floor**: a picked skill below its minimum is raised to it, so the AI's order stands (3 of 8 mercs, +½ to +1★).
+**Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. With the distribution, a 1★ merc holds a 3★+ skill 26% of the time. Claude's notes: **a minimum star is a floor**: a picked skill below its minimum is raised to it, so the AI's order stands (3 of 8 mercs, +½ to +1★). **The deal holds back minimum-star skills instead** (designer, 2026-10-30: "i think it should be like this. say, there is only one 2 star. then you should only give it one skill with minimum star to the selector. or something. anyways ok i think it works well enough, lets keep this."): the deal offers no more minimum-star skills than there are rolled stars that meet them. Claude's notes: the floor stays as the engine's fallback. **Merc generation is kept as tested** (designer).
 
 ## Consequences
 
