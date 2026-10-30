@@ -61,6 +61,9 @@ Rules:
 - **The resource/quest week alternation emerges from roster size.** With 3–4 mercs and a squad of 3, a quest week leaves the base unworked, so the player alternates without a rule; it fades as the roster grows. Paper mock. (E-0025)
 - **A per-merc Comfort breakdown points the way without a "you need X".** Seeing "Room 0" beside "Food 1" made the next goal obvious and the shared options a real pick. Paper mock. (E-0026)
 - **Room tastes make relic hunting personal.** Each drop is read as whose taste it is, and the first room goes to a person, not a slot. Paper mock. (E-0026)
+- **Picking the squad by foe type (fire vs beasts, holy vs undead) is a real choice every quest week, even with toy combat** (E-0027)
+- **A relic's three uses (sell, Comfort, Prestige) sharpened by a taste match make the best decision in the game** (E-0027)
+- **Systems alone make stories: a wound one Prestige short of a cure, a recruit kept for a rare Doctor skill who later saves the star** (E-0027)
 
 ## Doesn't work
 
@@ -99,6 +102,9 @@ Rules:
 - **Bosses were over size after the ability-budget retune.** A fresh squad of 4 won bosses 78 / 63 / 43% at Lv 3 / 5 / 8 (rooms 100%); boss HP 1.5 → 1 pack and escort 0.75 → 0.5 gives 98 / 85 / 78%.** Even then, a boss after 3 fights with no recovery wins under 10%; a 25% heal cap barely helps (most squads lack a strong healer). (E-0021)
 - **A battle that one all-round squad of 4 can clear does not make squad building.** The designer's read of v4 (2026-10-28): the combat itself was fine, and the core loop failed. Nothing in the loop pushed the player to build a squad for a given quest. It only asked for 4 mercs who handle everything. A fix has to make each quest ask for different answers. (D-0289)
 - **Quest-only gold with nothing to buy.** When buildings cost only materials, gold piled to 170 by week 13; gold bites only if buildings cost it too. Paper mock. (E-0026)
+- **With quests-only gold, bulk materials gate building and gold piles with nothing to buy** (E-0027)
+- **Skill checks at early skill levels are random tolls that hurt and trigger retreat, not squad answers** (E-0027)
+- **A retreat that forfeits the whole reward is never chosen** (E-0027)
 
 ## Open
 
@@ -115,3 +121,4 @@ Rules:
 - **Sizing every card to one budget makes fights longer but squads weaker.** Retuning all 314 base cards to 100 points, without the support rider, made fights about a third longer (hallway 3.2 → 3.8 rounds, boss 4.2 → 5.8) and cut Medium quest wins on the bench from 63% to 48% (campaign 70% → 37%). The auto-player plays buffs poorly, so human play may lose less; whether to give squads power back (foe HP or damage) waits on the designer's play. (E-0019)
 - **v5 attachment vs better recruits.** If catch-up makes a veteran's level cheap to rebuy and losses are rare, veterans are replaceable; the mock suggests earned work skills, a service record and slow veteran star-ups. Untested. (E-0025)
 - **v5 late-game idle mercs.** With 12 mercs, 12 captives and one squad of 3 a week, 9 mercs idle and the weekly choice shrinks; proposed: captives do labor, mercs do skilled work, a second quest slot later. Untested. (E-0025)
+- **Proportional research shortfall on the last-bought option is free if that option is unused and a trap if in use; the player doesn't pick what breaks** (E-0027)
