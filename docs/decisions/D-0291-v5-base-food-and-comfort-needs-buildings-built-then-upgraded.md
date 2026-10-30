@@ -49,6 +49,8 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 - **Levels cap at 20, as in RimWorld** (designer, 2026-10-30), for mercs and work skills alike. **Reaching 20 should be monumental.**
 - **Each work skill has a talent star, 1–5★ in half steps** (designer, 2026-10-30; v4's five stars). **0★ means incapable** of that work, as in RimWorld: the skill stays at level 1. **The star caps the skill too, so both caps apply** (designer, 2026-10-30: "a 1* farmer can reach level 3 survival at most no matter their level, but level 1 still need level 3 for it"): a skill's level is at most the lower of the merc's level and its star's cap. **The star's cap is a soft cap** (designer, 2026-10-30): past it the skill still grows, but slowly. **5★ has no star cap** ("so 5 = no cap"): only the merc's level holds it.
 
+**Comfort is renamed Morale** (designer, 2026-10-30, D-0298: "hmm change comfort to Morale then").
+
 ## Consequences
 
 - Needs are the upkeep that home jobs exist to pay (D-0289's Song of Syx split); findings.md agrees that costs the player can't dodge are what set the surplus (E-0013).

@@ -54,8 +54,8 @@ The designer opened the pass, 2026-10-30: "key concepts we have now: level, skil
 
 ```
 ╔═ BRANN HOLT ══════════════════════ 3★ ══ Lv 7 ═══════════╗
-║ (1) XP ▓▓▓▓▓▓▓▓▓▓ FULL   [LEVEL UP] locked: Comfort 11/13
-║ (2) HP 172    Wage 6g/wk    Comfort 11 (Lv 8 needs 13)
+║ (1) XP ▓▓▓▓▓▓▓▓▓▓ FULL   [LEVEL UP] locked: Morale 11/13
+║ (2) HP 172    Wage 6g/wk    Morale 11 (Lv 8 needs 13)
 ╟─ ATTRIBUTES (3) ───────────────────────────────────────────
 ║ STR 12  +2% damage        DEX  9  −1% attack speed
 ║ CON 13  +3% HP            INT 10  ±0 XP
@@ -78,14 +78,27 @@ The designer opened the pass, 2026-10-30: "key concepts we have now: level, skil
 ╚════════════════════════════════════════════════════════════
 ```
 
-1. Merc XP (separate from skill XP) fills from quests and home work; full XP waits for the player's level-up click, which needs the next level's Comfort.
-2. HP from merc level × CON; wages and Comfort need rise with level (D-0291).
+1. Merc XP (separate from skill XP) fills from quests and home work; full XP waits for the player's level-up click, which needs the next level's Morale.
+2. HP from merc level × CON; wages and Morale need rise with level (D-0291).
 3. Five attributes, 5–15, 1% a point from 10 (roleplay; minor).
 4. 0–2 battle skills, one ability each, locked (D-0293); the ability's damage scales with its skill's level (D-0297). A skill's level ≤ the merc's level and soft-capped by its star (cap column, Claude's draft: 4 a star + 1).
 5. Mods: count nudged by the merc's star (D-0294); a conversion changes the damage type.
 6. Work skills: "all" = universal (every merc, 0★ incapable); "special" only with a star, some with a minimum star. Each has its attribute.
 7. Past the star's cap, XP falls −80%, then −98%.
 8. Traits: designed with captives and relics; whether relics have skills too is open for that pass.
+
+**The designer's rulings on the card** (2026-10-30: "hmm change comfort to Morale then. other than that looks good? what do you think? the star math should be like in v4 docs (not the impl): that its a distribution. having a higher tier on the unit icnrease its chance. for sskills, i think you want to like: either you set a number of skills (eg 3-6) then set all those to stars and leave all the remaining default oneas at 1 star, OR, you roll for each, a CHANCE for it to be \"chosen\" then star it? im leaning towards the second but the number of skills, with a minimum of 2 maybe and average 4/5, then use a distribution to pick randomly, then ask ai to pick which ones, with one picked at random regarldess? give ideas on how to select the starred skils"):
+- **Comfort is renamed Morale** (D-0291's Comfort: the weekly upkeep that gates level and stands in for loyalty).
+- **Stars are a distribution, as in v4's docs** (archive/v4/design/mercs.md §Stars): a higher merc star makes higher skill stars likelier.
+- **Starred skills, the designer's lean:** the number of starred skills is rolled from a distribution (at least 2, average 4–5); the AI picks which, with one picked at random regardless; the rest stay at the default 1★.
+
+Claude's notes on picking the starred skills, for the designer's ruling:
+- **The count ignores the merc's star** (2: 10%, 3: 20%, 4: 25%, 5: 25%, 6: 15%, 7: 5%; average 4.4), so a low-star merc isn't also a narrow one; the star only shifts how high each one is.
+- **Roll the stars first, then fill the slots:** each slot's star from the merc-star-shifted distribution; a slot can only take a skill whose minimum star it meets, so late skills stay rare with no extra rule. The highest slot is the merc's signature skill.
+- **Battle skills by the engine:** 0/1/2 (working 15/45/40%) rolled before the rest, since combat count is balance; the AI only picks which.
+- **Engine deals, AI picks, one wild slot:** for each slot but one the engine deals 3 fitting skills and the AI picks the one that fits the character (findings: AI picks from engine deals, E-0011; left free it collapses, E-0013). The wild slot is pure random: the soldier who is a great cook.
+- **A background lean for the core without AI:** the engine rolls a background (Farmer, Soldier, Scholar) that weights its deals ×1.5 (v4's lean), so the engine's own pick is coherent too.
+- **Unstarred universal skills stay at 1★** (cap 5); **0★ incapable comes from a trait** (RimWorld's "incapable of" from a backstory), designed with traits.
 
 ## Consequences
 
