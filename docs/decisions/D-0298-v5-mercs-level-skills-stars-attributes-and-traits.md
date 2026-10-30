@@ -183,6 +183,16 @@ Claude's notes: with Cooking specific, the Kitchen (the first Morale step after 
 
 **Attributes and Construction** (designer, 2026-10-30: "ok attributes. Nature is INT. the rest are good. con being thin is fine."): **Nature is INT**; the rest as Claude listed (Athletics and Cooking CON; Construction, Mining, Intimidation, Smithing STR; Crafting, Survival, Roguery, Artistry DEX; Performance, Negotiation, Leadership, Animal Handling CHA; Lore, Doctor, Alchemy INT). CON stays thin. Construction stays apart from Athletics (the designer asked; Claude: merged, one skill would rule both the base and quests).
 
+**Minimum stars** (designer, 2026-10-30: "fire and frost magic should be 2 star minimum. dark and holy 3 star. alchemy, artistry 3 stars."), on Claude's proposal:
+
+| Min | Specific skills | Battle skills |
+|---|---|---|
+| any (starred skills are 1½★+) | Cooking, Crafting, Survival, Negotiation, Intimidation | Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing |
+| 2★ | Performance, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor | Fire Magic, Frost Magic, Lightning Magic, Animal Companion |
+| 3★ | Alchemy, Artistry | Holy Magic, Dark Magic |
+
+Common skills have no minimum (every merc has them).
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
