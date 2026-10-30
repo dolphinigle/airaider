@@ -92,7 +92,7 @@ Thorns self-damage per second: Sweep 1.2 (2.1 vs Swarm), Flurry/Jab 1.0, Ice Lan
 
 ## Verdict
 
-**The overall Power model works (C):** a fight is one Power check, more Power always wins in the end, and the right answer acts as a discount of about 10–40% Power (an immunity is the only hard gate). That is D-0293's "a Power check, solvable with more", with the answers making the needed Power smaller. **Brute force (D) is bounded but flat:** optimizing is worth 4–6 levels at every level, mostly through defense stacking, and threats don't grow with level. The designer wants a ramp (proposed in D-0297). The problems below are balance (designer: tuning, not design).
+**The overall Power model works (C):** a fight is one Power check, more Power always wins in the end, and the right answer acts as a discount of about 10–40% Power (an immunity is the only hard gate). That is D-0293's "a Power check, solvable with more", with the answers making the needed Power smaller. **Brute force (D) is bounded but flat:** optimizing is worth 4–6 levels at every level, mostly through defense stacking, and threats don't grow with level. The designer wants a ramp through skill levels and a tuned foe table, with a narrower spread (D-0297). The problems below are balance (designer: tuning, not design).
 
 The system works where a battle mod is a real threat: there the squad pick decides the quest, and the drafted answers (fast hits vs Evasive, the right type vs resistances, defense and tokens vs Single target) win. Five problems, each for the designer:
 
