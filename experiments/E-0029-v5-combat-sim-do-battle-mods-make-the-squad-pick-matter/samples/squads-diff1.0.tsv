@@ -1,0 +1,19 @@
+
+## B: squads, diff 1
+quest	best	generalist	median	worst
+neutral	100	100	100	100
+swarm	100	100	100	100
+single	100	100	100	50
+evasive	100	99	100	73
+thorns	99	84	49	0
+regen	100	100	100	98
+boss	100	100	100	100
+res Physical	100	81	86	0
+imm Physical	70	50	1	0
+weak Fire	100	100	100	100
+imm Lightning	100	100	100	85
+swarm+thorns	99	90	50	0
+single+evasive	100	88	84	0
+boss+regen	100	100	100	60
+swarm+res Phys	100	99	100	3
+distinct best squads per roster (of 15 quests): 6 6 4 2

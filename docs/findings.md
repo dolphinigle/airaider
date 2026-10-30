@@ -127,3 +127,4 @@ Rules:
 - **v5 late-game idle mercs.** With 12 mercs, 12 captives and one squad of 3 a week, 9 mercs idle and the weekly choice shrinks; proposed: captives do labor, mercs do skilled work, a second quest slot later. Untested. (E-0025)
 - **Proportional research shortfall on the last-bought option is free if that option is unused and a trap if in use; the player doesn't pick what breaks** (E-0027)
 - **Captives holding every labor slot leave mercs idle on home weeks; needs merc-only skilled jobs** (E-0028)
+- **Do v5 battle mods make the squad pick matter? Sim: yes on real threats (best squad 46-100% vs median 0-80% at equal difficulty; Evasive/type/Single answers win), but Swarm, Boss and Weak-to-X make fights easier, area wins the default 3-foe fight, Thorns ignores slow hits, and fights cliff from 100% to 0% over +-10% difficulty** (E-0029)
