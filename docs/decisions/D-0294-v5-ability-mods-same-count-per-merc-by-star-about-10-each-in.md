@@ -59,6 +59,31 @@ Claude's notes, for the designer's ruling:
   | 4½★ | | | | 20 | 77 | 3 |
   | 5★ | | | | | 90 | 10 |
 
+**The mod list, first pass** (designer, 2026-10-30: "there should be an answer for each threat earlier. quick good. add heavy which is reversed of quick, +50% coolwodn but +x% damage. slayer is bad, just say +30% to bosses. cleaving to ostrong, make it 10%. add charging: +20% damage in the first xxx seconds. and the opposite slow start. btw these abilities are all \"themes\" and should be recorded as such. also add a -10% damage taken. later, we will design abilities that fits a theme directly. for example, two handed key niche is Physical and AoE, so it naturally strong as cleaving etc. the mods should all be much weker versions of those."):
+- **Every mod is a theme** (AoE, Physical, speed, crit...). Later, abilities are designed to fit a theme directly: Two-handed's niche is Physical and AoE, so its abilities are naturally strong at what Cleaving does. **A mod is a much weaker version of its theme's abilities.**
+- **Every battle mod (D-0295) has an answer mod.**
+- The list (numbers are balance):
+
+| Category | Mod | Effect | Answers |
+|---|---|---|---|
+| Conversion | to X | changes the damage type, +8%; never to its own type | Weak / Resistant / Immune to X |
+| Pure | Potent | +10% damage | |
+| Pure | Leech | heals 10% of the damage dealt | |
+| Pure | Keen | +10% crit chance | |
+| Pure | Quick | −10% cooldown | |
+| Pure | Heavy | +50% cooldown, +X% damage (the reverse of Quick) | |
+| Pure | Charging | +20% damage in the fight's first X seconds | |
+| Pure | Slow Start | the reverse of Charging: less damage early, more later | |
+| Pure | Guarded | −10% damage taken | |
+| Answer | Cleaving | 10% of the hit to every other foe | Swarm |
+| Answer | Focused | +30% against a lone foe | Single target |
+| Answer | Accurate | can't be dodged | Evasive |
+| Answer | Warded | this ability takes no Thorns damage | Thorns |
+| Answer | Wounding | the foes it hits can't heal for 3s | Regenerating |
+| Answer | Slayer | +30% to bosses | Boss |
+
+Claude's notes: Heavy's X is about +65% (+50% to make up for fewer hits, +10% as a mod, a little more for the risk of overkill). Charging suits short fights (Swarm) and Slow Start long ones (Single target, Boss), so they lean towards answers without being tied to one. Guarded is the first mod that isn't damage; it is worth more on a merc the foes hit most. Focused: Claude suggests it count only in fights that start with one foe, or it works at the end of every fight.
+
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
