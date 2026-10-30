@@ -59,6 +59,12 @@ Claude's notes, for the designer's ruling:
 - **By default an attack targets front to back**, foes' attacks too. **The player sets the squad's order, as in v4** (designer, 2026-10-30: "squad order for unit yes player set it like in v4"), so the front merc takes the foes' hits first.
 - **Evasive becomes an enemy-only cut of the next hit** (D-0295), which fast hits answer.
 
+**Shapes and targeting** (designer, 2026-10-30: "yes remove foresight just use evasive. boss doesnt necessarily sit at the back it depends on the boss. no random targeting is usually a BAD thing. drop focus as shape yes, replace with random targeting. its good if only 1 enemy since it just means they target the main one always."):
+- **Random targeting is usually a drawback**, so an ability that targets at random is priced stronger for it. Against a lone foe the drawback vanishes: it always hits that foe. **It replaces Focus as a shape** and is the answer to Single target. (This narrows "RANDOM TARGETING is a good idea, we should do more": more of it as a priced drawback.)
+- **Focus is dropped as a shape.** The answer shapes are now Area, Random targeting, Fast hits, Slow hit, Sure hit and Wound.
+- **Foresight is removed**; Evasive covers it (D-0295).
+- **A boss's place in the line depends on the boss.**
+
 **Claude's first draft: one ability for each skill**, to test the system (designer, 2026-10-30: "draft one ability each first then tell me. goal is to test if this system works well enough"). Baseline: 100% to one foe every 5s (20% a second); the numbers are balance.
 
 | Skill | Ability | Effect | Cooldown | %/s, 1 foe → 3 foes |
