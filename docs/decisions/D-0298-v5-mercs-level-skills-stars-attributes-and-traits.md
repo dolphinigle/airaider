@@ -212,6 +212,42 @@ Common skills have no minimum (every merc has them).
 - **A background is a generic category the AI reskins** for the merc: Laborer → Quarryman.
 - **No gameplay effect**: it drives the AI. At most it slightly skews which skills the AI is dealt. Claude's notes: so the Morale-need and wage differences in the sample cards move to personality traits (a Spoiled trait: Morale need +2), or drop.
 
+**The trait list: v4's, with v5 effects** (designer, 2026-10-30: "ok. i think you want to keep the effects manageable though, not extreme. anyways, those traits looks good. next show me your proposed list of traits, or rather, just use v4 list of traits, i think those were good enough. then make their effects. then propse"). Claude's proposal; sizes are balance. Rules: effects mild (5–20%); personality acts on what the player sees (Morale, wages, food, home output, the weekly report, fleeing), never flat combat power; body is physical, so it may touch combat a little; every merc has at least one upside.
+
+- **Race** (one; v4): human (none), wolfkin DEX +1 / INT −1, catfolk CHA +1 / CON −1, elf INT +1 / STR −1, dragonkin CON +1 / DEX −1, orc STR +1 / CHA −1. **Gender** (one): flavor.
+- **Background** (one; no effect, a slight skill skew; the AI reskins it): Soldier (Polearm, Weapon and Shield, Leadership), Farmer (Nature, Animal Handling, Cooking), Hunter (Shooting, Survival, Animal Handling), Thief (Dual Wield, Roguery), Sailor (Single Weapon, Athletics), Laborer (Two-handed, Construction, Mining), Thug (Unarmed, Intimidation), Bandit (Throwing, Intimidation, Survival), Merchant (Negotiation, Roguery), Entertainer (Performance, Throwing, Negotiation), Cook (Cooking, Crafting), Mercenary (Two-handed, Intimidation), Monk (Unarmed, Lore, Nature), Priest (Holy Magic, Doctor, Lore), Apprentice (Fire, Frost, Lightning Magic, Lore), Smith (Two-handed, Smithing, Mining), Physician (Doctor, Alchemy), Scholar (Lore, Alchemy), Artisan (Crafting, Artistry, Construction), Officer (Leadership, Single Weapon), Knight (Weapon and Shield, Leadership), Noble (Single Weapon, Leadership, Negotiation), Assassin (Roguery, Alchemy, Throwing), Witch (Dark Magic, Alchemy), Wizard (Fire, Frost, Lightning Magic, Lore).
+- **Body** (0–1, v4 odds 70 / 27 / 3% for two), four axes:
+
+  | Axis | One end | Other end |
+  |---|---|---|
+  | Strength | Strong: +5% damage, +10% Nature, Construction, Mining output | Weak: the reverse |
+  | Health | Tough: +10% HP | Frail: −10% HP |
+  | Height | Tall: +5% damage, +5% cooldowns | Short: +5% dodge, −5% damage |
+  | Build | Fat: +10% HP, eats +50% food | Skinny: −5% HP, eats −25% food |
+
+  Marks (40%, at most one): Sharp-eyed +5% crit chance; Scarred, looks only.
+- **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends, plus two spectrums:
+
+  | Pair | One end | Other end |
+  |---|---|---|
+  | Brave / Craven | +10% damage while an ally is down | flees a fight at 20% HP: out of it, takes no more damage |
+  | Calm / Wrathful | Morale losses −25% | −5% cooldowns; Morale losses +25% |
+  | Humble / Proud | Morale need −1 | Morale need +1; +10% merc XP |
+  | Patient / Reckless | +10% damage after the fight's first 10s | +10% damage in the first 10s |
+  | Gregarious / Quiet | +1 Morale sharing a building or squad with a merc | +1 Morale working alone |
+  | Kind / Cruel | +1 Morale to mercs in his building | captives he works with +10% output; −1 Morale to mercs in his building |
+  | Temperate / Greedy | wage −20% | wage +20%; squad quest gold +5% |
+  | Stubborn / Fickle | Morale moves at most 1 a week | skill XP +10%; Morale swings ×1.5 |
+  | Chaste / Lustful | +5% merc XP | +2 Morale once the base has a Tavern |
+  | Zealous / Cynical | +1 Morale after a won quest, −2 after a lost one | quest results never move his Morale |
+
+  | Spectrum | Steps |
+  |---|---|
+  | Work | Lazy −15% home output · Hard Worker +10% · Industrious +20% |
+  | Mood | Depressive −2 Morale · Pessimist −1 · Optimist +1 · Sanguine +2 |
+
+- **Injury** (earned on quests, kept until a Doctor treats it; v4's twelve): Broken Arm −20% ability damage; Cracked Ribs −15% HP; Twisted Ankle +20% cooldowns; Concussion −10% check odds; Deep Gash starts fights at 80% HP; Torn Muscle STR −3; Sprained Wrist DEX −3; Ringing Ears INT −3; Black Eye CHA −3 (v4's LUK is gone); Fever −1 Morale a week; Bad Back −20% home output (new: v5 has home work); Shaken −10% damage. Claude's notes: an injury records where and when it happened (attachment).
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
