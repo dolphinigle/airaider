@@ -72,4 +72,5 @@ v4 is finished first; this is not built in v4.
 - Quests must say enough up front to pick for (D-0288's ticket lines point the same way).
 - The kits of D-0286 are much simpler under 2 skills a merc; much of v4's card work is not carried over.
 - Every week is a split: the quest squad against the home jobs, so the bench is a choice too.
+- How many mercs a squad sends depends on the combat design (designer, 2026-10-30).
 - Open for v5: what the homebase grid holds and how jobs pay; what the player does during a fight, if anything; how many mercs a squad sends; how much a quest reveals.
