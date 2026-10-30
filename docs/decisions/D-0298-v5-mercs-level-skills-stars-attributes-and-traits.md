@@ -216,30 +216,30 @@ Common skills have no minimum (every merc has them).
 
 - **Race** (one; v4): human (none), wolfkin DEX +1 / INT −1, catfolk CHA +1 / CON −1, elf INT +1 / STR −1, dragonkin CON +1 / DEX −1, orc STR +1 / CHA −1. **Gender** (one): flavor.
 - **Background** (one; no effect, a slight skill skew; the AI reskins it): Soldier (Polearm, Weapon and Shield, Leadership), Farmer (Nature, Animal Handling, Cooking), Hunter (Shooting, Survival, Animal Handling), Thief (Dual Wield, Roguery), Sailor (Single Weapon, Athletics), Laborer (Two-handed, Construction, Mining), Thug (Unarmed, Intimidation), Bandit (Throwing, Intimidation, Survival), Merchant (Negotiation, Roguery), Entertainer (Performance, Throwing, Negotiation), Cook (Cooking, Crafting), Mercenary (Two-handed, Intimidation), Monk (Unarmed, Lore, Nature), Priest (Holy Magic, Doctor, Lore), Apprentice (Fire, Frost, Lightning Magic, Lore), Smith (Two-handed, Smithing, Mining), Physician (Doctor, Alchemy), Scholar (Lore, Alchemy), Artisan (Crafting, Artistry, Construction), Officer (Leadership, Single Weapon), Knight (Weapon and Shield, Leadership), Noble (Single Weapon, Leadership, Negotiation), Assassin (Roguery, Alchemy, Throwing), Witch (Dark Magic, Alchemy), Wizard (Fire, Frost, Lightning Magic, Lore).
-- **Body** (0–1, v4 odds 70 / 27 / 3% for two), four axes:
+- **Body** (0–1, v4 odds 70 / 27 / 3% for two), four axes. **Ruled** (designer, 2026-10-31: "strength to nature makes no sense. strength just say +1 STR. health same just +1 CON. Height good. Fat should just be +1 CON but eat more food, the other reverse. 50% more food too extreme maybe 25%. for the personality rmb combat is simple. so many of yours doesnt work fix"):
 
   | Axis | One end | Other end |
   |---|---|---|
-  | Strength | Strong: +5% damage, +10% Nature, Construction, Mining output | Weak: the reverse |
-  | Health | Tough: +10% HP | Frail: −10% HP |
+  | Strength | Strong: STR +1 | Weak: STR −1 |
+  | Health | Tough: CON +1 | Frail: CON −1 |
   | Height | Tall: +5% damage, +5% cooldowns | Short: +5% dodge, −5% damage |
-  | Build | Fat: +10% HP, eats +50% food | Skinny: −5% HP, eats −25% food |
+  | Build | Fat: CON +1, eats +25% food | Skinny: CON −1, eats −25% food |
 
   Marks (40%, at most one): Sharp-eyed +5% crit chance; Scarred, looks only.
-- **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends, plus two spectrums:
+- **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends, plus two spectrums. Claude's fix after the ruling above: every effect uses only levers that exist (damage, dodge, crit, cooldowns, HP, Morale, Morale need, wage, quest gold, merc XP, skill XP, home output, captive output), each end mirroring the other; no conditions inside fights.
 
   | Pair | One end | Other end |
   |---|---|---|
-  | Brave / Craven | +10% damage while an ally is down | flees a fight at 20% HP: out of it, takes no more damage |
-  | Calm / Wrathful | Morale losses −25% | −5% cooldowns; Morale losses +25% |
-  | Humble / Proud | Morale need −1 | Morale need +1; +10% merc XP |
-  | Patient / Reckless | +10% damage after the fight's first 10s | +10% damage in the first 10s |
-  | Gregarious / Quiet | +1 Morale sharing a building or squad with a merc | +1 Morale working alone |
-  | Kind / Cruel | +1 Morale to mercs in the same building | captives working with them +10% output; −1 Morale to mercs in the same building |
-  | Temperate / Greedy | wage −20% | wage +20%; squad quest gold +5% |
-  | Stubborn / Fickle | Morale moves at most 1 a week | skill XP +10%; Morale swings ×1.5 |
-  | Chaste / Lustful | +5% merc XP | +2 Morale once the base has a Tavern |
-  | Zealous / Cynical | +1 Morale after a won quest, −2 after a lost one | quest results never move their Morale |
+  | Brave / Craven | +5% damage, −5% dodge | +5% dodge, −5% damage |
+  | Calm / Wrathful | +1 Morale, −5% damage | +5% damage, −1 Morale |
+  | Humble / Proud | Morale need −1, −5% merc XP | Morale need +1, +10% merc XP |
+  | Patient / Reckless | +5% crit chance, +5% cooldowns | −5% cooldowns, −5% HP |
+  | Gregarious / Quiet | +1 Morale sharing a building with a merc | +1 Morale working alone |
+  | Kind / Cruel | +1 Morale to mercs in the same building, −10% captive output there | +10% captive output there, −1 Morale to mercs in the same building |
+  | Temperate / Greedy | wage −20%, squad quest gold −5% | wage +20%, squad quest gold +5% |
+  | Stubborn / Fickle | Morale need −1, skill XP −10% | skill XP +10%, Morale need +1 |
+  | Chaste / Lustful | +5% merc XP, −1 Morale | +1 Morale, −5% merc XP |
+  | Zealous / Cynical | +1 Morale, −5% home output | +5% home output, −1 Morale |
 
   | Spectrum | Steps |
   |---|---|
