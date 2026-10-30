@@ -41,11 +41,11 @@ D-0293 left the enemy traits to design with the mods; D-0294 put the ability mod
 
 Claude's notes, for the designer's ruling:
 - **Boss's answer:** Protection (taunt, shield, heal), so support mercs have a job now that Brute is gone; or burst damage on one foe.
-- **The damage types** are still Claude's draft (D-0293): Physical, Fire, Frost, Lightning, Holy, Dark. Six types make 18 type mods.
+- **The damage types** are Physical, Fire, Frost, Lightning and Chaos (designer, D-0296), so there are 15 type mods.
 - **Immune to X** can stop a squad dead when every merc deals X; it fits hard quests, where answers are required.
 - **Opposed pairs:** Swarm and Single target, Evasive and Thorns. No merc answers both sides of a pair, which rewards a wide roster.
 
 ## Consequences
 
 - The ability mods' answer category is built from this table: one answer for each battle mod (D-0294).
-- Open: Boss's answer; the damage type list; how many battle mods a fight or quest picks and how a quest shows them; the generic mods; more battle mods.
+- Open: Boss's answer; how many battle mods a fight or quest picks and how a quest shows them; the generic mods; more battle mods.
