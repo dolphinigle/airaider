@@ -60,7 +60,7 @@ v4 is finished first; this is not built in v4.
 
 **Home jobs and quests each supply what the other can't** (designer, 2026-10-28, taken from Song of Syx). Home jobs are needed to maintain things, and the quarry produces the Building Material that building needs. Quests are the MAIN way to get the things home jobs cannot produce. So the player eventually has to do both.
 
-**The design order for v5** (designer, 2026-10-28): the core gameplay loop comes first, then the combat design. Combat gets checked early to see whether it works. v4's combat design was not what failed. Its core loop was: the combat did not force team building, so the player looked for 4 units that work for EVERYTHING. So v5's loop has to make each quest ask for its own squad, and the combat has to show whether it does.
+**The design order for v5** (designer, 2026-10-28): the core gameplay loop comes first, then the combat design. Combat gets checked early to see whether it works. v4's combat design was not what failed. Its core loop was: the combat did not force team building, so the player looked for 4 units that work for EVERYTHING. So v5's loop has to make each quest ask for its own squad, and the combat has to show whether it does. Combat is designed after the core game but before v5 is built (designer, 2026-10-30).
 
 ## Consequences
 
