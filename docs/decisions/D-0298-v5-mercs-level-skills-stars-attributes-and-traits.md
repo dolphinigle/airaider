@@ -100,6 +100,17 @@ Claude's notes on picking the starred skills, for the designer's ruling:
 - **A background lean for the core without AI:** the engine rolls a background (Farmer, Soldier, Scholar) that weights its deals ×1.5 (v4's lean), so the engine's own pick is coherent too.
 - **Unstarred universal skills stay at 1★** (cap 5); **0★ incapable comes from a trait** (RimWorld's "incapable of" from a backstory), designed with traits.
 
+**The designer's rulings on the picking ideas** (2026-10-30: "engine roll for battle skill count should be more like 50/10/40 i think. to avoid feel bads. also i want battle skills to only count as one skill from the number picked at (1) regardless even if its one or two skills, since they are basically 'combat\" skill. isnt it better for ai to pick together? eg say you want 5 skills. offer like 10 random ones then it picks 5 instead of 3 offered 5 times?"):
+- **Battle skill count: 0 / 1 / 2 at about 50 / 10 / 40%**, so a lone ability is rare (it feels bad).
+- **Battle skills take one slot of the starred-skill count**, whether one or two: together they are the merc's "combat".
+- **The AI picks all the skills together from one deal**: for 5 skills, the engine deals about 10 and the AI picks 5.
+
+Claude's notes:
+- **One deal is better:** the AI sees the whole merc and picks a coherent set, in one call (cheap prompts, D-0278). Variety still comes from the engine's deal (findings: variety only from dealt inputs).
+- **The deal:** about 2 × the count, filtered to skills whose minimum star the best rolled star meets, leaning on the background (×1.5); battle skills dealt in the same call when the merc has the combat slot (about 4 offered for 2 picked).
+- **The AI lists its picks most important first; the engine hands out the rolled stars in that order**, swapping where a minimum star isn't met. The AI never sees star math, and its first pick is the signature skill.
+- **The wild slot stays outside the deal:** the engine adds one random skill, so the AI picks count − 1.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
