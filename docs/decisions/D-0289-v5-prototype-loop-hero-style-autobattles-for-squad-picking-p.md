@@ -48,12 +48,14 @@ v4 is finished first; this is not built in v4.
 
 **The core motivation is wealth** (designer, 2026-10-28: "like most of the capitalism sims etc"): the player plays to grow rich, and quests, home jobs, mercs and captives are means to that end.
 
-**The core of the game is big numbers** (designer, 2026-10-29): each merc has **Power**, a computed number for their overall combat strength, and most things funnel into it. Decorating a merc's bedroom, for example, raises their HP, damage and so on, and so their Power. **But the core is overall improvement, not combat alone** (designer, 2026-10-30: "the Power thing is not great because it only covers combat. the IDEA is overall improvement. for example, a week is a choice, do you want to increase food production, or combat prowess, etc, but hopefully there is always something to improve"). Power stays a merc's combat number; the big number the game is about covers the whole base. **The main goal is raising unit levels** (designer, 2026-10-30: "the main goal is increasing unit levels. so increasing comfort etc."): a higher level needs more Comfort (D-0291), so improving the base is how units grow.
+**The core of the game is big numbers** (designer, 2026-10-29): each merc has **Power**, a computed number for their overall combat strength, and most things funnel into it. Decorating a merc's bedroom, for example, raises their HP, damage and so on, and so their Power. **But the core is overall improvement, not combat alone** (designer, 2026-10-30: "the Power thing is not great because it only covers combat. the IDEA is overall improvement. for example, a week is a choice, do you want to increase food production, or combat prowess, etc, but hopefully there is always something to improve"). Power stays a merc's combat number; the big number the game is about covers the whole base. **The main goal early on is raising unit levels** (designer, 2026-10-30: "the main goal is increasing unit levels. so increasing comfort etc."): a higher level needs more Comfort (D-0291), so improving the base is how units grow. **Prestige then becomes the key driver** (D-0292), and the two feed each other.
 
 **The core gameplay loop** (designer, 2026-10-29):
 1. Assign mercs to jobs and to the quest.
 2. Go on the quest and (hopefully) complete it, for gold.
 3. Come back and read the base report (the quarry mined so much material; the recruiter job brings tickets).
+
+**The player watches the quest, visually** (designer, 2026-10-30): it is a visual thing, not a summary. Then comes a reward page, then the basecamp report ("Ilse farms 10 apples").
 4. Do things at the base, then repeat.
 
 **Path of Exile is an inspiration too** (designer, 2026-10-30: "path of exile should be an insperation too especially for relic/forging etc -- the \"gear\" progrsesion of path of exile is what we want"): relics, forging and gear progression follow Path of Exile. It reaches mercs and captives too, but mostly relics and forging (designer, 2026-10-30). **Later, Chaos Orb-like currencies reroll relics, and Path of Exile's core of RNG stays**: no crafting bench and no deterministic crafting.

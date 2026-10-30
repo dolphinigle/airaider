@@ -18,7 +18,9 @@ v4 also had a Prestige: a tier ladder bought with gold (archive/v4/design/base.m
 
 ## Decision
 
-- **Prestige is the game's secondary aim** (the first is unit levels, D-0289). It works like Song of Syx's knowledge: **a level the base holds, not points spent.**
+- **Prestige is the key driver of the game** (designer, 2026-10-30, replacing "secondary aim"); **early on, it is unit levels.** The two feed each other: Prestige unlocks more things, more things are needed to level, higher levels take on harder quests, and those can raise Prestige further.
+- **The research tree is where the player chooses how to grow**: the Kitchen first, or the Gardens.
+- **Seeing Prestige grow is part of the itch**, as in Song of Syx's balancing. It works like Song of Syx's knowledge: **a level the base holds, not points spent.**
 - **Research options unlock with Prestige**, such as new buildings to buy. Each option has a Prestige cost, and the costs add up: options of 10, 20 and 30 need 60 Prestige held to keep all three.
 - **Prestige comes from certain building types**, their upgrades, and the relics placed in them (designer, 2026-10-30: "it should comes from certain building types and its upgrades/relics inside it i think").
 - **Falling below what has been spent costs efficiency, as in Song of Syx** (designer, 2026-10-30: "loss of efficacy is great"). The game remembers the order research was bought; **the research bought last loses efficiency in proportion to the missing Prestige** (designer, 2026-10-30, replacing 20% a week), for everything it unlocked: 6 short on a 30-Prestige option leaves it at 80%. A shortfall bigger than that option's cost takes it to 0% and the rest falls on the one bought before it (Claude's reading).

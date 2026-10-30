@@ -18,6 +18,8 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **Loop verified on paper twice** (E-0025, E-0026): the early game holds; Comfort's per-merc breakdown points the way without a "you need X"; room tastes make relic hunting personal. Rulings since are in D-0289 (Path of Exile for relics and forging, RNG-only crafting, reward ticking, v4 rarity increasers) and D-0291 (Comfort from several sources, rooms filled with relics and captives, AI room tastes, the player dismisses, gold only from quest goods, a decent relic sell rate, farmables trade for each other).
 
+**The driver:** levels early, then Prestige, feeding each other; the research tree is where the player chooses how to grow, and watching Prestige grow is part of the itch (D-0292).
+
 **The core design is done (2026-10-30), pending the designer's acceptance:** D-0289 (loop, quests, pitch, tickets, Path of Exile, reward ticking), D-0291 (base, Comfort, levels, work skills, roster, gold, upgrade trees), D-0292 (Prestige). Paper-tested in E-0025, E-0026.
 
 **Next:** the designer accepts D-0289, D-0291, D-0292 → write the v5 pages in `docs/design/` → combat design → the details below → build v5.
