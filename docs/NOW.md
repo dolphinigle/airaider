@@ -28,20 +28,18 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The core holds for long sessions** (designer, 2026-10-30): at ~15 minutes a week, 60 hours is ~240 weeks (D-0289).
 
-**Next: the smaller decisions, one at a time**, most important first (Claude's order, 2026-10-30; each a short proposed decision for the designer):
-1. **Quests:** the event types, checks, branches, the retreat share, reward kinds and ticking; how much a quest shows. The weekly choice and the squad-picking hook.
-2. **Combat** (its own pass, with squad size): the biggest risk; it must prove that each quest asks for its own squad.
-3. **Recruiting:** where tickets come from, the rarity increasers, the training building. The core itch.
-4. **Work:** the universal and trained skills; what the talent star does beyond the cap. The other half of every week.
+**Next: the smaller decisions, one at a time**, most important first (designer's order for 1–2, 2026-10-30; each a short proposed decision for the designer):
+1. **Combat** (its own pass, with squad size): it must prove that each quest asks for its own squad.
+2. **Mercs, captives and relics** (combat touches all three): traits, skills (combat and work, universal vs trained), stars and the talent star; captive slots (as scarce as mercs), labor vs servant vs sell, rerolls; the relic trait vocabulary (10–15) for room tastes and where a relic can go.
+3. **Quests:** the event types, checks, branches, the retreat share, reward kinds and ticking; how much a quest shows.
+4. **Recruiting:** where tickets come from, the rarity increasers, the training building.
 5. **Prestige:** how it is earned and kept, what it buys (research points), how it drives the mid and late game (D-0292).
 6. **The research tree:** v5's options, their order and branches (Kitchen vs Gardens).
 7. **The v5 building list** and each building's upgrade tree (worker slots), with day labor's home.
 8. **The Comfort ladder:** its steps; each brings new needs (Anno-style) against the mid-game plateau.
-9. **Relics:** the trait vocabulary (10–15) for room tastes; where a relic can go.
-10. **Captives:** slots (as scarce as mercs), labor vs servant vs sell; rerolls.
-11. **Gear:** v4 kits with work mods.
-12. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
-13. **Balance:** check odds, ticket supply, slot counts, costs; Lv 20 monumental over ~240+ weeks. Tuned in the build.
+9. **Gear:** v4 kits with work mods.
+10. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
+11. **Balance:** check odds, ticket supply, slot counts, costs; Lv 20 monumental over ~240+ weeks. Tuned in the build.
 
 **After v5:** the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
 
