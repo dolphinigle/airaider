@@ -56,7 +56,8 @@ Claude's notes, for the designer's ruling:
 - **Shield Bash's cut is 30%, not 50%** ("too op"): Weak+.
 - **A skill can carry a passive**, as some mods are passives attached to an ability: Unarmed's dodge bonus is its passive, not part of an ability.
 - **Random targeting is good; use more of it.** Chain Lightning hits a random foe 3 times: strong against a lone foe, weak against many.
-- **By default an attack targets front to back**, foes' attacks too.
+- **By default an attack targets front to back**, foes' attacks too. **The player sets the squad's order, as in v4** (designer, 2026-10-30: "squad order for unit yes player set it like in v4"), so the front merc takes the foes' hits first.
+- **Evasive becomes an enemy-only cut of the next hit** (D-0295), which fast hits answer.
 
 **Claude's first draft: one ability for each skill**, to test the system (designer, 2026-10-30: "draft one ability each first then tell me. goal is to test if this system works well enough"). Baseline: 100% to one foe every 5s (20% a second); the numbers are balance.
 
