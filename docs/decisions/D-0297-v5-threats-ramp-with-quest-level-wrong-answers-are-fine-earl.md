@@ -30,4 +30,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - Gear, Comfort and rooms get a clear late-game job: closing the gap the foe table opens.
-- Open: the table itself (balance); a rerun of E-0029 at levels 1, 9 and 18 with a draft table.
+- The table itself is balance, made in the build; no rerun for now (designer, 2026-10-30: "nah just keep the table idea in the docs. i thik good enough then.").
