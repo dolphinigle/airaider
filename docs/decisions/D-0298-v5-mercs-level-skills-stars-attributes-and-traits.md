@@ -235,11 +235,11 @@ Common skills have no minimum (every merc has them).
   | Humble / Proud | Morale need −1 | Morale need +1; +10% merc XP |
   | Patient / Reckless | +10% damage after the fight's first 10s | +10% damage in the first 10s |
   | Gregarious / Quiet | +1 Morale sharing a building or squad with a merc | +1 Morale working alone |
-  | Kind / Cruel | +1 Morale to mercs in his building | captives he works with +10% output; −1 Morale to mercs in his building |
+  | Kind / Cruel | +1 Morale to mercs in the same building | captives working with them +10% output; −1 Morale to mercs in the same building |
   | Temperate / Greedy | wage −20% | wage +20%; squad quest gold +5% |
   | Stubborn / Fickle | Morale moves at most 1 a week | skill XP +10%; Morale swings ×1.5 |
   | Chaste / Lustful | +5% merc XP | +2 Morale once the base has a Tavern |
-  | Zealous / Cynical | +1 Morale after a won quest, −2 after a lost one | quest results never move his Morale |
+  | Zealous / Cynical | +1 Morale after a won quest, −2 after a lost one | quest results never move their Morale |
 
   | Spectrum | Steps |
   |---|---|
