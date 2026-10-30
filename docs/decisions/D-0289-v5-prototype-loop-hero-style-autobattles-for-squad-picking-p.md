@@ -56,7 +56,7 @@ v4 is finished first; this is not built in v4.
 3. Come back and read the base report (the quarry mined so much material; the recruiter job brings tickets).
 4. Do things at the base, then repeat.
 
-**Path of Exile is an inspiration too** (designer, 2026-10-30: "path of exile should be an insperation too especially for relic/forging etc -- the \"gear\" progrsesion of path of exile is what we want"): relics, forging and gear progression follow Path of Exile.
+**Path of Exile is an inspiration too** (designer, 2026-10-30: "path of exile should be an insperation too especially for relic/forging etc -- the \"gear\" progrsesion of path of exile is what we want"): relics, forging and gear progression follow Path of Exile. It reaches mercs and captives too, but mostly relics and forging (designer, 2026-10-30). **Later, Chaos Orb-like currencies reroll relics, and Path of Exile's core of RNG stays**: no crafting bench and no deterministic crafting.
 
 **Quests can be aimed, but RNG stays RNG** (designer, 2026-10-30, after E-0025): a building lets the player scout for quests that drop a kind of reward. It only raises the chance, never names the exact item ("we want rng to stay rng ala path of exile"). **Rarity increasers work as in v4** (designer, 2026-10-30): like the pull ladder, they set the floor and the odds, and the climb stays random (archive/v4/design/base.md, the pull ladder).
 
