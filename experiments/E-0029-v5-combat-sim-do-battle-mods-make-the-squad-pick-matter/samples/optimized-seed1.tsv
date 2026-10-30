@@ -1,0 +1,13 @@
+quest	optimized need	squad
+neutral	0.59	Unarmed/Throwing[guarded,heavy,leech,evasive] + Unarmed/Polearm[potent,leech,cleaving,heavy] + Fire/Unarmed[accurate,quick,leech,evasive]
+single	0.66	Weapon+Shield/Unarmed[focused,evasive,slowstart,leech] + Throwing/Lightning[potent,guarded,focused,charging] + Lightning/Shooting[guarded,focused,wounding,keen]
+evasive	0.63	Unarmed/Frost[leech,cleaving,potent,guarded] + Frost/Throwing[accurate,cleaving,charging,conv>Lightning/Frost] + Animal/Weapon+Shield[charging,potent,accurate,slayer]
+thorns	0.63	Polearm/Unarmed[warded,potent,quick,leech] + Unarmed/Dual Wield[evasive,charging,guarded,warded] + Throwing/Polearm[quick,cleaving,warded,potent]
+res Physical	0.62	Throwing/Frost[leech,keen,conv,charging>Frost/Chaos] + Two-handed/Unarmed[keen,leech,heavy,conv>Fire/Physical] + Fire/Frost[charging,leech,quick,evasive]
+imm Physical	0.60	Unarmed/Frost[evasive,leech,guarded,conv>Chaos/Lightning] + Frost/Fire[guarded,leech,evasive,charging] + Lightning/Frost[potent,quick,charging,conv>Fire/Chaos]
+swarm+thorns	0.53	Polearm/Two-handed[charging,warded,keen,potent] + Unarmed/Lightning[warded,evasive,guarded,leech] + Unarmed/Two-handed[evasive,charging,quick,warded]
+single+evasive	0.62	Lightning/Shooting[conv,focused,quick,slowstart>Physical/Physical] + Unarmed/Frost[focused,evasive,leech,guarded] + Throwing/Lightning[focused,conv,accurate,quick>Fire/Fire]
+
+real	0m37,472s
+user	0m36,361s
+sys	0m0,297s

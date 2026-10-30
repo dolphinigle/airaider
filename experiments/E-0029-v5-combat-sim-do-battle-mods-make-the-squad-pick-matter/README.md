@@ -75,9 +75,24 @@ Thorns self-damage per second: Sweep 1.2 (2.1 vs Swarm), Flurry/Jab 1.0, Ice Lan
 - **The match is a Power discount.** On neutral fights squads differ by ~15% Power; on threat quests the worst squad needs 20–40% more Power than the best, so more Power can always make up for a bad match, except against an immunity with no answer in the squad.
 - **A squad's neutral strength predicts its strength on Evasive, Regenerating and Single target (correlation ~0.7)**, so those are mostly Power checks; **it barely predicts Thorns and the type mods (−0.2 to 0.3)**, where a different squad comes out on top.
 
+**D, brute force** (`node sim.mjs optimize 1|2`, `samples/optimized-seed*.tsv`): the designer (2026-10-30: "do the power level and enemy design work together so that you also cannot brute force higher level fights with underleved squad unless its stupid optimizeD?"). A "stupid optimized" squad: three 5★ mercs (4 mods each), skills, mods and conversion types hill-climbed for the quest (300 steps). Its Power need, against C's roster squads (both seeds):
+
+| Quest | optimized | roster best | median | levels under, optimized vs median (at +10% damage and HP per level) |
+|---|---|---|---|---|
+| neutral | 0.55–0.59 | 0.75 | 0.80 | ~3.5 |
+| Single target | 0.62–0.66 | 0.80–0.91 | 0.88–1.07 | ~4–5 |
+| Thorns | 0.57–0.63 | 0.83–0.94 | 0.99–1.05 | ~5.5 |
+| Resistant Physical | 0.62–0.63 | 0.77–0.88 | 0.86–0.99 | ~4 |
+| Immune Physical | 0.60 | 0.75–0.99 | 0.94–1.54 | ~5+ |
+| Single + Evasive | 0.62–0.66 | 0.86–0.99 | 0.99–1.18 | ~5–6 |
+
+- **Brute force is bounded:** a good roster pick is 1–3 levels ahead of a typical squad; a stupid-optimized one 4–6 levels.
+- **The brute-force route is defense stacking**, not answers: Unarmed (dodge passive) with Evasive, Guarded and Leech shows up in almost every optimized squad, whatever the quest, and Frost (Ice Lance) as the damage. Damage × effective HP multiply, so stacking defense on top of damage is the cheapest Power.
+- **Nothing ramps with level:** the battle mods hit the same at every level, so a wrong-type squad is as far behind at level 1 as at level 18.
+
 ## Verdict
 
-**The overall Power model works (C):** a fight is one Power check, more Power always wins in the end, and the right answer acts as a discount of about 10–40% Power (an immunity is the only hard gate). That is D-0293's "a Power check, solvable with more", with the answers making the needed Power smaller. The problems below are balance (designer: tuning, not design).
+**The overall Power model works (C):** a fight is one Power check, more Power always wins in the end, and the right answer acts as a discount of about 10–40% Power (an immunity is the only hard gate). That is D-0293's "a Power check, solvable with more", with the answers making the needed Power smaller. **Brute force (D) is bounded but flat:** optimizing is worth 4–6 levels at every level, mostly through defense stacking, and threats don't grow with level. The designer wants a ramp (proposed in D-0297). The problems below are balance (designer: tuning, not design).
 
 The system works where a battle mod is a real threat: there the squad pick decides the quest, and the drafted answers (fast hits vs Evasive, the right type vs resistances, defense and tokens vs Single target) win. Five problems, each for the designer:
 

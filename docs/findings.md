@@ -67,6 +67,7 @@ Rules:
 - **Day labor (gold buys bulk) keeps quest gold useful; gold and materials pinch in turns** (E-0028)
 - **Captives arriving early take base labor and free mercs to quest almost every week; levels doubled vs E-0027** (E-0028)
 - **Many small Prestige sources make Prestige tick up every 1-3 weeks; reaching the next research becomes a steady micro-goal** (E-0028)
+- **v5 Power model: a fight is one Power check and the right answer is a 10-40% Power discount; brute force is bounded (a stupid-optimized squad ~4-6 levels ahead of a typical one), mostly by stacking defense (dodge, Guarded, Leech), and flat across levels without a threat ramp** (E-0029)
 
 ## Doesn't work
 

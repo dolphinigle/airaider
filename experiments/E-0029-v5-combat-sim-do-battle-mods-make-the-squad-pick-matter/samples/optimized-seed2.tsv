@@ -1,0 +1,9 @@
+quest	optimized need	squad
+neutral	0.55	Frost/Unarmed[leech,guarded,evasive,potent] + Frost/Throwing[cleaving,keen,charging,potent] + Frost/Unarmed[charging,potent,guarded,evasive]
+single	0.62	Unarmed/Dual Wield[evasive,keen,focused,leech] + Single Weapon/Throwing[focused,slowstart,cleaving,evasive] + Lightning/Frost[quick,focused,keen,heavy]
+evasive	0.59	Frost/Unarmed[leech,evasive,potent,accurate] + Frost/Unarmed[evasive,keen,accurate,charging] + Frost/Throwing[keen,accurate,potent,conv>Physical/Chaos]
+thorns	0.57	Frost/Unarmed[evasive,guarded,leech,warded] + Frost/Throwing[keen,conv,potent,warded>Fire/Chaos] + Unarmed/Frost[guarded,leech,warded,evasive]
+res Physical	0.63	Fire/Dark[guarded,charging,slowstart,cleaving] + Single Weapon/Throwing[conv,potent,leech,keen>Physical/Chaos] + Fire/Unarmed[guarded,evasive,conv,leech>Frost/Fire]
+imm Physical	0.60	Frost/Single Weapon[keen,cleaving,heavy,conv>Fire/Frost] + Unarmed/Animal[conv,evasive,leech,potent>Frost/Fire] + Frost/Unarmed[conv,charging,leech,guarded>Fire/Lightning]
+swarm+thorns	0.52	Polearm/Throwing[warded,keen,leech,conv>Fire/Chaos] + Fire/Polearm[keen,warded,cleaving,potent] + Polearm/Unarmed[leech,warded,quick,evasive]
+single+evasive	0.66	Unarmed/Shooting[guarded,leech,focused,potent] + Throwing/Weapon+Shield[accurate,focused,quick,conv>Physical/Chaos] + Lightning/Unarmed[leech,accurate,focused,evasive]

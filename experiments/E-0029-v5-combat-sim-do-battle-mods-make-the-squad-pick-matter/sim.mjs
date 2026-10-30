@@ -40,11 +40,11 @@ const ODDS = { 1: [50, 50], 1.5: [20, 65, 15], 2: [0, 60, 35, 5], 2.5: [0, 25, 5
   3.5: [0, 0, 20, 60, 20], 4: [0, 0, 0, 60, 39, 1], 4.5: [0, 0, 0, 20, 77, 3], 5: [0, 0, 0, 0, 90, 10] };
 const rollCount = star => { let r = rnd() * 100; const o = ODDS[star]; for (let i = 0; i < o.length; i++) { r -= o[i]; if (r < 0) return i; } return o.length - 1; };
 
-function makeMerc(skills, mods = [], name) {
+function makeMerc(skills, mods = [], name, conv) {
   const abil = skills.map(k => ({ ...SKILLS[k], skill: k, type: SKILLS[k].type || 'Physical' }));
   const m = { name: name || skills.join('/'), skills, mods, abil, hp: MERC_HP * POW, maxHp: MERC_HP * POW };
   if (mods.includes('conv')) { // one conversion, applied per ability to a type other than its own
-    m.conv = abil.map(a => pick(TYPES.filter(t => t !== a.type)));
+    m.conv = conv ? conv.map((t, i) => t === abil[i].type ? TYPES.find(x => x !== t) : t) : abil.map(a => pick(TYPES.filter(t => t !== a.type)));
   }
   return m;
 }
@@ -206,7 +206,7 @@ function roster(n) {
 }
 const orderKey = m => (m.mods.includes('guarded') ? 1 : 0) + (m.mods.includes('evasive') ? 1 : 0) + (m.skills.includes('Unarmed') ? 1 : 0) + (m.skills.includes('Weapon+Shield') ? 1 : 0);
 function quest(team, q, diff) {
-  const squad = team.map(r => makeMerc(r.skills, r.mods)).sort((a, b) => orderKey(b) - orderKey(a));
+  const squad = team.map(r => makeMerc(r.skills, r.mods, null, r.conv)).sort((a, b) => orderKey(b) - orderKey(a));
   const H = 80 * squad.length * diff, D = 1.2 * squad.length * diff;
   for (let f = 0; f < 3; f++) { if (!fight(squad, q, H, D).win) return 0; }
   return 1;
@@ -247,6 +247,24 @@ if (MODE === 'power') {
   const nb = Math.min(...neutralRank);
   QUESTS.forEach((q, qi) => { const col = N.map(r => r[qi]), so = [...col].sort((a, b) => a - b);
     console.log([q.label, ...[so[0], so[so.length >> 1], so[so.length - 1]].map(x => x.toFixed(2)), (so[0] / nb).toFixed(2), corr(neutralRank, col).toFixed(2)].join('\t')); });
+}
+// ---- D: stupid optimized. Hill-climb 3 5★ mercs (2 skills, 4 mods, conversion types) per quest ----
+if (MODE === 'optimize') {
+  const sims = +(process.env.S || 24), IT = +(process.env.IT || 300);
+  const labels = (process.env.Q || 'neutral,single,evasive,thorns,res Physical,imm Physical,swarm+thorns,single+evasive').split(',');
+  const score = (tm, q, p) => { POW = p; let f = 0; for (let i = 0; i < sims; i++) { const sq = tm.map(r => makeMerc(r.skills, r.mods, null, r.conv)).sort((a, b) => orderKey(b) - orderKey(a)); const H = 80 * 3, D = 1.2 * 3; for (let k = 0; k < 3; k++) { if (!fight(sq, q, H, D).win) break; f++; } } POW = 1; return f / sims; };
+  const rmerc = () => { const sk = [pick(SKILL_NAMES)]; let k2; do k2 = pick(SKILL_NAMES); while (k2 === sk[0]); sk.push(k2); const mods = []; while (mods.length < 4) { const m = pick(MODS); if (!mods.includes(m)) mods.push(m); } return { skills: sk, mods, conv: [pick(TYPES), pick(TYPES)] }; };
+  const mutate = tm => { const t = tm.map(r => ({ skills: [...r.skills], mods: [...r.mods], conv: [...r.conv] })); const r = pick(t), w = rnd();
+    if (w < 0.35) { const i = rnd() < 0.5 ? 0 : 1; let k; do k = pick(SKILL_NAMES); while (r.skills.includes(k)); r.skills[i] = k; }
+    else if (w < 0.85) { const i = Math.floor(rnd() * 4); let m; do m = pick(MODS); while (r.mods.includes(m)); r.mods[i] = m; }
+    else r.conv[rnd() < 0.5 ? 0 : 1] = pick(TYPES);
+    return t; };
+  const need = (tm, q) => { let lo = 0.3, hi = 4; for (let k = 0; k < 8; k++) { const mid = (lo + hi) / 2; POW = mid; let w = 0; for (let i = 0; i < 40; i++) w += quest(tm, q, 1); POW = 1; w / 40 >= 0.5 ? hi = mid : lo = mid; } return hi; };
+  console.log('quest\toptimized need\tsquad');
+  for (const lab of labels) { const q = QUESTS.find(x => x.label === lab);
+    let tm = [rmerc(), rmerc(), rmerc()], p = 0.8, cur = score(tm, q, p);
+    for (let it = 0; it < IT; it++) { if (cur > 2.85) { p *= 0.95; cur = score(tm, q, p); } const c = mutate(tm), sc = score(c, q, p); if (sc >= cur) { tm = c; cur = sc; } }
+    console.log([lab, need(tm, q).toFixed(2), tm.map(r => `${r.skills.join('/')}[${r.mods.join(',')}${r.mods.includes('conv') ? '>' + r.conv.join('/') : ''}]`).join(' + ')].join('\t')); }
 }
 if (MODE === 'squads' || MODE === 'all') {
   for (const diff of [+(process.argv[4] || 1)]) {
