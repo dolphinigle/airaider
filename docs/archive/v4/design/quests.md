@@ -1,5 +1,7 @@
 # Quests
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 The weekly board, a quest's line of fights and checks, how it pays and hurts, and how its text is written.
 
 ## The board (D-0122)

@@ -1,5 +1,7 @@
 # Equipment
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 Kits: one bound equipment set per merc, forged from materials, with a level that caps coins and engine-rolled mods.
 
 ## Kits (D-0135 → D-0197, D-0138 → D-0197)

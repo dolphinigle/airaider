@@ -12,7 +12,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | A test, sim, playtest, prompt lab, judge round or research sweep | [../experiments/](../experiments/README.md) `E-NNNN-slug/` | experiment record + its files | append-only once done |
 | What worked, what didn't, what's still open (lessons across tests) | [findings.md](findings.md) | one cited bullet per lesson | rewritten as evidence changes; every finished experiment must be cited |
 | Outside material: other games, research, sample texts we study | [reference/](reference/README.md) | notes + sources | add freely |
-| Anything from v1–v3 (marked ARCHIVED, not v4 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v4 decision with `sources:` |
+| Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
 
 ## The flow
 

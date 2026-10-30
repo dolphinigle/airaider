@@ -1,5 +1,7 @@
 # v4 scope
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 What the v4 prototype builds, what it leaves out, what it must still test, and the log of everything that changed once the build began.
 
 ## Goal (D-0198 → D-0202)

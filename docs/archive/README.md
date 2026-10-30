@@ -1,14 +1,18 @@
 # Archive: prototype v1–v3 docs
 
-🗄 **Frozen. Not v4 design. Not law.** v4 is designed from scratch ([D-0002](../decisions/D-0002-v4-restart-squad-first.md)). Every file in here carries an ARCHIVED banner. Words inside them like "locked 🔒", "canonical", "current" or even "v4" (the v3 storyteller rebuild was called "v4") belong to their own era.
+🗄 **Frozen. Not v5 design. Not law.** v4 was designed from scratch ([D-0002](../decisions/D-0002-v4-restart-squad-first.md)). Every file in here carries an ARCHIVED banner. Words inside them like "locked 🔒", "canonical", "current" or even "v4" (the v3 storyteller rebuild was called "v4") belong to their own era.
 
-## Grabbing something for v4
+## Grabbing something for v5
 
-Design v4 first. Then come here for parts:
+Design v5 first. Then come here for parts:
 
 1. Find the idea in the catalog below.
-2. Bring it in through a **new v4 decision** (`node tools/rec.mjs decision "…"`). Restate the idea in v4 terms and cite the file in `sources:`, e.g. `sources: [archive/v3/ECONOMY.md §3]`.
-3. Never edit an archived file, and never link to one from `docs/design/` as if it were the spec. The v4 decision is the spec.
+2. Bring it in through a **new v5 decision** (`node tools/rec.mjs decision "…"`). Restate the idea in v5 terms and cite the file in `sources:`, e.g. `sources: [archive/v3/ECONOMY.md §3]`.
+3. Never edit an archived file, and never link to one from `docs/design/` as if it were the spec. The v5 decision is the spec.
+
+## v4 (2026-10-19 → 2026-10-30, code at tag `v4-final`, still runnable in `v4/`)
+
+[v4/design/](v4/design/README.md): the v4 spec as frozen by D-0290: mercs (stats, traits, skills, stars), base, quests, enemies, equipment, statuses, the ability budget, AI calls, v4 scope and its change log. v4's decisions stay in `docs/decisions/` (history, not v5 law); its experiments in `experiments/`; its lessons in `findings.md`.
 
 ## v3 catalog (2026-06 → 2026-10, code at tag `v3-final`, playable at `../airaider-v3`)
 

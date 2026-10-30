@@ -3,7 +3,7 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project status
-- **Prototype v4 kickoff (2026-10-19).** A restart from scratch around the SQUAD: squad building on top of base building, frequent chance rolls, readable story (D-0002). v1–v3 are archived.
+- **Prototype v5 design (from 2026-10-30).** A turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). v4 is done (tag `v4-final`, code in `v4/`, spec in `docs/archive/v4/design/`); v1–v4 are archived.
 - Start every session with **`docs/NOW.md`** (where we are), then `docs/vision.md`.
 - **Accepted decisions are law** (`docs/decisions/`). `docs/design/` is the living spec built from them, and code follows design/. If a case isn't covered, write a *proposed* decision for the designer; rulings stay with the designer.
 
@@ -13,7 +13,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - decisions → `docs/decisions/D-NNNN-slug.md` (immutable once accepted; supersede, never edit)
 - lessons (works / doesn't / open) → `docs/findings.md`: **cross-check every new idea against it** before proposing or trying it
 - current spec → `docs/design/` · status → `docs/NOW.md` · outside material → `docs/reference/`
-- v1–v3 docs → `docs/archive/` (frozen, ARCHIVED-bannered, NOT v4 design): design v4 from scratch, then reuse an idea only through a v4 decision with `sources:`
+- v1–v4 docs → `docs/archive/` (frozen, ARCHIVED-bannered, NOT v5 design): reuse an idea only through a v5 decision with `sources:`. v4 process/tooling decisions stay in force (D-0290)
 - `node tools/rec.mjs decision|experiment "Title"` numbers new records; `node tools/rec.mjs check` before committing.
 
 ## Working style
@@ -27,13 +27,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Throwaway prototype: design-learning per hour beats robustness. Fun before balance.
 
 ## Git (D-0003)
-`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v4:` `tools:`. Checkpoints are annotated tags `v4-<milestone>`. Never commit secrets, `raw/`, saves or logs.
+`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs.
 
 ## Layout
 - `docs/`: vision, NOW, decisions, design, reference, archive
 - `experiments/`: one folder per test
 - `tools/rec.mjs`: records tool · `tools/githooks/`: pre-commit runs `rec.mjs check` (enable: `git config core.hooksPath tools/githooks`)
-- `v4/`: the prototype code (not started)
+- `v4/`: the v4 prototype code (done, frozen)
 - v3 code: tag `v3-final`, playable checkout at `../airaider-v3`
 
 ## Secrets

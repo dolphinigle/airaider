@@ -1,18 +1,18 @@
-# Vision (prototype v4)
+# Vision (prototype v5)
 
-> Sources: [D-0002](decisions/D-0002-v4-restart-squad-first.md), [D-0004](decisions/D-0004-mechanics-carry-the-fun-ai-writes-only-small-story.md), [D-0006](decisions/D-0006-dark-fantasy-world-light-and-fast-paced-tone.md). Rewrite this page only to match an accepted decision.
+> Sources: [D-0290](decisions/D-0290-v4-prototyping-is-done-v5-starts-as-a-turn-based-rimworld.md), [D-0289](decisions/D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md), [D-0002](decisions/D-0002-v4-restart-squad-first.md), [D-0004](decisions/D-0004-mechanics-carry-the-fun-ai-writes-only-small-story.md), [D-0006](decisions/D-0006-dark-fantasy-world-light-and-fast-paced-tone.md). Rewrite this page only to match an accepted decision.
 
-## In the designer's words (2026-10-19)
+## In the designer's words
 
-> This game is basically like RimWorld / Battle Brothers: it's a game about **squad building on top of base building**. So the keyword here is the **SQUAD** and how you get to use them. The actual story quality, while it's important to be readable, is less important; having things like "intertwining quests" isn't what makes it fun. What's fun instead is having the squad **"roll coins" often**.
+> **Turn based Rimworld** with bits of **Songs of Syx balancing principles** and **autobattler (like loop hero maybe) combat and skill checks.** (2026-10-30)
+
+> This game is basically like RimWorld / Battle Brothers: it's a game about **squad building on top of base building**. (2026-10-19)
 
 ## What that means
 
-- **The squad is the game.** Who you recruit, how you grow them, and how you send them out is where the player's choices live.
-- **Base building carries the squad.** The base exists to recruit, keep and strengthen the squad.
-- **Frequent chance moments.** Members of the squad face risky rolls often, and the player feels each one.
-- **Story serves play.** Text must be easy to read. Intricate plots and interlocking quests are not a goal.
-- **Mechanics carry the fun.** The game is mechanics-heavy; AI only adds small story on top of mechanical results (D-0004).
-- **Dark world, light voice.** A dark fantasy world told in a light, fast-paced tone: short punchy lines, one beat each (D-0006).
-
-Everything else is open. It gets settled through decisions, starting with a simulated play session ([NOW.md](NOW.md)).
+- **A colony played a week at a time.** Mercs live at the base, work its jobs, and one squad goes out on one quest a week (D-0289).
+- **The squad is picked for the quest.** Each quest asks for its own answers, never one squad for everything (D-0289).
+- **Home and quests feed each other.** Home jobs maintain and build; quests bring what home can't. The player needs both (D-0289, from Song of Syx).
+- **Wealth is the motive, Power is the number.** The player plays to grow rich; most things funnel into a merc's Power (D-0289).
+- **Fights play themselves.** The choice is who goes, not what they do in the fight (D-0289).
+- **Mechanics carry the fun**, AI adds small story on top (D-0004). **Dark world, light voice** (D-0006).

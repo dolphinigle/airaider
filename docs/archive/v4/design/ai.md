@@ -1,5 +1,7 @@
 # AI calls
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 Which model writes what, and the rules every AI call follows.
 
 ## Model (D-0124)

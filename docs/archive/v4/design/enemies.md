@@ -1,5 +1,7 @@
 # Enemies
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 How foes are built, scaled, starred, modded, made into bosses and put into fights, on the Darkest Dungeon model.
 
 ## Principles

@@ -1,6 +1,6 @@
 # Airaider
 
-> A game about **squad building on top of base building**: recruit a squad, grow it, send it out, and watch every risky roll. Think RimWorld or Battle Brothers. Prototype v4, restarted 2026-10-19.
+> A game about **squad building on top of base building**: recruit a squad, grow it, send it out, and watch every risky roll. Think RimWorld or Battle Brothers. Prototype v5 (a turn-based RimWorld), from 2026-10-30.
 
 ## Where things are
 
@@ -12,9 +12,9 @@
 | [docs/design/](docs/design/README.md) | the current spec, built from the decisions |
 | [experiments/](experiments/README.md) | every test, sim and playtest, numbered `E-NNNN`, with results |
 | [docs/README.md](docs/README.md) | the full map: what goes where |
-| `v4/` | the prototype (not started) |
+| `v4/` | the v4 prototype, done and frozen (tag `v4-final`) |
 | `tools/` | repo tooling: `rec.mjs` numbers records, regenerates indexes, checks the maps |
 
 ## History
 
-v1–v3 are archived: docs in [docs/archive/](docs/archive/README.md), code at tags `v2-final` and `v3-final`.
+v1–v4 are archived: docs in [docs/archive/](docs/archive/README.md), code at tags `v2-final`, `v3-final` and `v4-final` (v4 still runs from `v4/`).

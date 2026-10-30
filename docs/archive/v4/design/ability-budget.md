@@ -1,5 +1,7 @@
 # Ability budget
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 What every battle card may be worth: 100 points plus what its drawbacks pay, priced from one table (D-0221 → D-0222 → D-0223 → D-0281).
 
 A point is 1% of a standard hit (D-0115). The full price list is the engine table `VALUE` in `v4/src/engine/balance/value.ts`; `npx tsx test/balance/abilities.ts` scores every base card against it (`v4/test/balance/out/abilities.md`), and the page "Ability Budget" (a copy at `v4/test/balance/out/ability-budget.html`) lays it out with the skill themes and worked examples.

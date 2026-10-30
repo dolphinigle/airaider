@@ -1,5 +1,7 @@
 # Base
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 The week at home: a list of buildings, every one a gold sink, and one action per merc.
 
 ## The week (D-0122, D-0125, D-0129)

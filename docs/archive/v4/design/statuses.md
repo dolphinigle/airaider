@@ -1,5 +1,7 @@
 # Statuses
 
+> 🗄 **ARCHIVED (v4, frozen 2026-10-30, D-0290).** The v4 prototype's spec, not v5 design. Reuse an idea through a v5 decision with `sources:`.
+
 Buffs, debuffs and resistances, shared by mercs and foes: tokens (Darkest Dungeon 2) and stacks (Limbus Company).
 
 ## Three kinds (D-0177 → D-0186)
