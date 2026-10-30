@@ -226,24 +226,24 @@ Common skills have no minimum (every merc has them).
   | Build | Fat: CON +1, eats +25% food | Skinny: CON −1, eats −25% food |
 
   Marks (40%, at most one): Sharp-eyed +5% crit chance; Scarred, looks only.
-- **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends, plus two spectrums. Claude's fix after the ruling above: every effect uses only levers that exist (damage, dodge, crit, cooldowns, HP, Morale, Morale need, wage, quest gold, merc XP, skill XP, home output, captive output), each end mirroring the other; no conditions inside fights.
+- **Personality** (1–3 at 25 / 50 / 25%): v4's ten pairs, never both ends. **Ruled** (designer, 2026-10-31: "brave/craven shuld be STR/DEX. calm wrathful should be +CON/-STR or the opposite. humble/proud should be two stats, pls suggeste. Patient/reckless is CON/DEX. gregarious/quiet should be INT/CHA. i think most should just be two stats? since stat indirectly helps their corresponding labor. unless it makes no sense then you can pick special eff. Add Diligent/Lazy which is the morale vs work output."): **most pairs are +1 to one attribute and −1 to another** (attributes already reach labor and combat); a special effect only where stats make no sense; **Diligent / Lazy added: Morale against home output** (it replaces the work spectrum). Claude's picks are marked (C).
 
   | Pair | One end | Other end |
   |---|---|---|
-  | Brave / Craven | +5% damage, −5% dodge | +5% dodge, −5% damage |
-  | Calm / Wrathful | +1 Morale, −5% damage | +5% damage, −1 Morale |
-  | Humble / Proud | Morale need −1, −5% merc XP | Morale need +1, +10% merc XP |
-  | Patient / Reckless | +5% crit chance, +5% cooldowns | −5% cooldowns, −5% HP |
-  | Gregarious / Quiet | +1 Morale sharing a building with a merc | +1 Morale working alone |
-  | Kind / Cruel | +1 Morale to mercs in the same building, −10% captive output there | +10% captive output there, −1 Morale to mercs in the same building |
-  | Temperate / Greedy | wage −20%, squad quest gold −5% | wage +20%, squad quest gold +5% |
-  | Stubborn / Fickle | Morale need −1, skill XP −10% | skill XP +10%, Morale need +1 |
-  | Chaste / Lustful | +5% merc XP, −1 Morale | +1 Morale, −5% merc XP |
-  | Zealous / Cynical | +1 Morale, −5% home output | +5% home output, −1 Morale |
+  | Brave / Craven | STR +1, DEX −1 | DEX +1, STR −1 |
+  | Calm / Wrathful | CON +1, STR −1 | STR +1, CON −1 |
+  | Humble / Proud (C) | CON +1, CHA −1 | CHA +1, CON −1 |
+  | Patient / Reckless | CON +1, DEX −1 | DEX +1, CON −1 |
+  | Gregarious / Quiet | CHA +1, INT −1 | INT +1, CHA −1 |
+  | Kind / Cruel (C) | CHA +1, STR −1 | STR +1 (Intimidation: captive work), CHA −1 |
+  | Stubborn / Fickle (C) | STR +1, INT −1 | INT +1, STR −1 |
+  | Zealous / Cynical (C) | CON +1, INT −1 | INT +1, CON −1 |
+  | Temperate / Greedy (C, special) | wage −20%, squad quest gold −5% | wage +20%, squad quest gold +5% |
+  | Chaste / Lustful (C, special) | +5% merc XP, −1 Morale | +1 Morale, −5% merc XP |
+  | Diligent / Lazy (special) | +10% home output, −1 Morale | +1 Morale, −10% home output |
 
   | Spectrum | Steps |
   |---|---|
-  | Work | Lazy −15% home output · Hard Worker +10% · Industrious +20% |
   | Mood | Depressive −2 Morale · Pessimist −1 · Optimist +1 · Sanguine +2 |
 
 - **Injury** (earned on quests, kept until a Doctor treats it; v4's twelve): Broken Arm −20% ability damage; Cracked Ribs −15% HP; Twisted Ankle +20% cooldowns; Concussion −10% check odds; Deep Gash starts fights at 80% HP; Torn Muscle STR −3; Sprained Wrist DEX −3; Ringing Ears INT −3; Black Eye CHA −3 (v4's LUK is gone); Fever −1 Morale a week; Bad Back −20% home output (new: v5 has home work); Shaken −10% damage. Claude's notes: an injury records where and when it happened (attachment).
