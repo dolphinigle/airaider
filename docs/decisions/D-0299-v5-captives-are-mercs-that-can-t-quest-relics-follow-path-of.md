@@ -64,6 +64,10 @@ Claude's notes, for the designer's ruling:
 - **The rating is one number per room**, built from its slots' matches and its upgrade level. One rule covers every room: a bedroom's rating is that merc's Morale from their room (D-0291), a cell's is Terror, and a Farm's or Smithy's is output.
 - **What a slot wants is dealt by the engine and named by the AI**, from the room's theme or the merc's character (the room tastes of D-0291). Without the AI, the engine's deal stands.
 
+**Slots have requirements and wanted qualities; Style is a quality** (designer, 2026-10-31: "slot should in general have REQUIREMENTS and qualities that it wants. requirements are generally on the traits, e.g., \"decor OR furniture\". then the quality, if found a matching one, contributes to the room's effetiveness. i think in this sense, the \"style\" should be a quality then, remove it from trait. trait really is just the type. give sample qualities."):
+- **A slot has requirements and wanted qualities.** The requirements are on traits ("Decor OR Furniture"): a relic that doesn't meet them can't go in the slot. **Each wanted quality the relic has adds to the room's effectiveness.**
+- **A relic's only trait is its Type.** Style becomes a quality, graded like the rest ("Dwarven 3").
+
 ## Consequences
 
-- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type and Style lists; what a slot wants and how a match scores; traits for mercs and captives (D-0298).
+- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included); how a quality's grade scores; traits for mercs and captives (D-0298).
