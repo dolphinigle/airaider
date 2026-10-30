@@ -18,18 +18,17 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **Loop verified on paper twice** (E-0025, E-0026): the early game holds; Comfort's per-merc breakdown points the way without a "you need X"; room tastes make relic hunting personal. Rulings since are in D-0289 (Path of Exile for relics and forging, RNG-only crafting, reward ticking, v4 rarity increasers) and D-0291 (Comfort from several sources, rooms filled with relics and captives, AI room tastes, the player dismisses, gold only from quest goods, a decent relic sell rate, farmables trade for each other).
 
-**Ruled after E-0026** (D-0291): buildings cost gold and materials; merchants later; a shared upkeep failure may hit everyone; no idle mercs, the base has jobs for the whole roster. Todo after the core design: the relic trait vocabulary for room tastes.
+**The core design is done (2026-10-30), pending the designer's acceptance:** D-0289 (loop, quests, pitch, tickets, Path of Exile, reward ticking), D-0291 (base, Comfort, levels, work skills, roster, gold, upgrade trees), D-0292 (Prestige). Paper-tested in E-0025, E-0026.
 
-**Still open in the core:**
-1. Each tier's building costs its own material, so its first batch comes from a quest? Reward ticking early, or one material quest on every board until then?
-2. Enough base jobs for 10–15 mercs and 10–15 captives late, each worth doing.
-3. The Comfort sources list, stretched so Lv 20 is monumental over 100+ hours.
-4. Recruiting: how star odds rise, catch-up for new recruits. Captive rerolls.
-5. Unmet needs: how long before a merc leaves; what negative gold blocks.
+**Next:** the designer accepts D-0289, D-0291, D-0292 → write the v5 pages in `docs/design/` → combat design → the details below → build v5.
+
+**Details for after the core design, before v5:** the Comfort sources list; the relic trait vocabulary for room tastes; each building's upgrade tree; gear (v4 kits with work mods); recruiting odds and the training building; the unmet-needs timer and what negative gold blocks; the Prestige spiral; squad size (with combat); numbers stretched so Lv 20 is monumental over 100+ hours.
+
+**After v5:** the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
 
 ## Waiting on the designer
 
-- **D-0289, D-0291** (proposed): the v5 core so far.
+- **D-0289, D-0291, D-0292** (proposed): the v5 core design, ready to accept.
 - v4's still-proposed records (D-0286, D-0287, D-0288) close with v4 unless v5 brings them back (D-0290).
 
 ## Notes
