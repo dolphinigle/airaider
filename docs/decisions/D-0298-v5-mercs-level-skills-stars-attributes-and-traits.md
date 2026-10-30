@@ -168,6 +168,13 @@ Claude's notes, checked against v4's 11 check skills, D&D 5e's 18 and RimWorld's
 - **Attributes (roleplay):** Nature CON, Survival DEX, Construction STR, Mining STR, Cooking CON, Crafting DEX, Performance CHA, Negotiation CHA, Leadership CHA, Intimidation STR, Lore INT; Smithing STR, Roguery DEX, Animal Handling CHA, Doctor INT, Alchemy INT; Athletics CON. That is STR 4, DEX 3, CON 3, CHA 4, INT 3.
 - **Minimum stars:** Doctor and Alchemy 2★ (as tested); none on the common skills.
 
+**Ruled** (designer, 2026-10-30: "yup add Athletics and Artistry. \"Intellectual\" is merged into Lore i think. minimum stars after this. show me the battle/common/special skills list first"): **Athletics is a common skill and Artistry a specific one; RimWorld's Intellectual is merged into Lore.** Minimum stars come next.
+
+The list now (21 skills; it grows with buildings):
+- **Battle (14, D-0296):** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing, Fire Magic, Frost Magic, Lightning Magic, Holy Magic, Dark Magic, Animal Companion.
+- **Common (12):** Nature, Survival, Athletics, Construction, Mining, Cooking, Crafting, Performance, Negotiation, Leadership, Intimidation, Lore.
+- **Specific (6):** Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
