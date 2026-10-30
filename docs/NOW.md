@@ -22,7 +22,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The core design is done (2026-10-30), pending the designer's acceptance:** D-0289 (loop, quests, pitch, tickets, Path of Exile, reward ticking), D-0291 (base, Comfort, levels, work skills, roster, gold, upgrade trees), D-0292 (Prestige). Paper-tested in E-0025, E-0026.
 
-**Pen-and-paper test done (E-0027, 28 weeks with real dice):** quest weeks are fun (squad picked by foe type), the relic's three uses are the best decision, and the systems alone made stories (a wound one Prestige short of a cure; a hired doctor saving the star). Not working: gold piles with nothing to buy (wood gates), resource weeks have no decisions, skill checks fail quests at random, retreat forfeits everything, the recruit gacha gave nothing better than the starters in 28 weeks, and Prestige sat flat. **7 proposals in E-0027 §Next await the designer.**
+**Pen-and-paper test done (E-0027, 28 weeks with real dice):** quest weeks are fun (squad picked by foe type), the relic's three uses are the best decision, and the systems alone made stories (a wound one Prestige short of a cure; a hired doctor saving the star). Not working: gold piles with nothing to buy (wood gates), resource weeks have no decisions, skill checks fail quests at random, retreat forfeits everything, the recruit gacha gave nothing better than the starters in 28 weeks, and Prestige sat flat. **Replayed with the proposals (E-0028, 21 weeks):** day labor, a retreat share, small Prestige sources and monthly captives fix gold, retreat and Prestige pacing, and free the mercs to quest (levels doubled). New problems: checks are now too easy (94%), tickets gate the gacha (first in wk 19), and captives crowd mercs out of home jobs. **Proposals in E-0027 §Next and E-0028 §Next await the designer.**
 
 **Then:** the designer accepts D-0289, D-0291, D-0292 → write the v5 pages in `docs/design/` → combat design → the details below → build v5.
 
@@ -32,7 +32,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 ## Waiting on the designer
 
-- **D-0289, D-0291, D-0292** (proposed): the v5 core design. D-0289's combat is all draft (designer, 2026-10-30). Accept after ruling on E-0027's proposals (gold→bulk outlet, answerable checks, partial-reward retreat, early rarity increaser, many small Prestige sources with a shortfall preview, resource-week choices, monthly captives).
+- **D-0289, D-0291, D-0292** (proposed): the v5 core design. D-0289's combat is all draft (designer, 2026-10-30). Accept after ruling on the E-0027 and E-0028 proposals (gold→bulk outlet, answerable checks, partial-reward retreat, early rarity increaser, many small Prestige sources with a shortfall preview, resource-week choices, monthly captives).
 - v4's still-proposed records (D-0286, D-0287, D-0288) close with v4 unless v5 brings them back (D-0290).
 
 ## Notes

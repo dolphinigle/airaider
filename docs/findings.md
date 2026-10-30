@@ -64,6 +64,9 @@ Rules:
 - **Picking the squad by foe type (fire vs beasts, holy vs undead) is a real choice every quest week, even with toy combat** (E-0027)
 - **A relic's three uses (sell, Comfort, Prestige) sharpened by a taste match make the best decision in the game** (E-0027)
 - **Systems alone make stories: a wound one Prestige short of a cure, a recruit kept for a rare Doctor skill who later saves the star** (E-0027)
+- **Day labor (gold buys bulk) keeps quest gold useful; gold and materials pinch in turns** (E-0028)
+- **Captives arriving early take base labor and free mercs to quest almost every week; levels doubled vs E-0027** (E-0028)
+- **Many small Prestige sources make Prestige tick up every 1-3 weeks; reaching the next research becomes a steady micro-goal** (E-0028)
 
 ## Doesn't work
 
@@ -105,6 +108,7 @@ Rules:
 - **With quests-only gold, bulk materials gate building and gold piles with nothing to buy** (E-0027)
 - **Skill checks at early skill levels are random tolls that hurt and trigger retreat, not squad answers** (E-0027)
 - **A retreat that forfeits the whole reward is never chosen** (E-0027)
+- **Checks with talent bonus 2x star against DC 6+2d pass 94%: too easy to ask anything of the squad** (E-0028)
 
 ## Open
 
@@ -122,3 +126,4 @@ Rules:
 - **v5 attachment vs better recruits.** If catch-up makes a veteran's level cheap to rebuy and losses are rare, veterans are replaceable; the mock suggests earned work skills, a service record and slow veteran star-ups. Untested. (E-0025)
 - **v5 late-game idle mercs.** With 12 mercs, 12 captives and one squad of 3 a week, 9 mercs idle and the weekly choice shrinks; proposed: captives do labor, mercs do skilled work, a second quest slot later. Untested. (E-0025)
 - **Proportional research shortfall on the last-bought option is free if that option is unused and a trap if in use; the player doesn't pick what breaks** (E-0027)
+- **Captives holding every labor slot leave mercs idle on home weeks; needs merc-only skilled jobs** (E-0028)
