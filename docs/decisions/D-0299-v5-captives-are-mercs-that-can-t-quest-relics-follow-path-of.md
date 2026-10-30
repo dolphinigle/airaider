@@ -38,11 +38,18 @@ Claude's notes, for the designer's ruling:
 
 Claude's notes, for the designer's ruling:
 - **The Overseer:** the captive counterpart of Training is a merc job in the captive quarters (Intimidation or Leadership) that adds XP to the captives. It gives mercs a skilled home job that captives can't take, which answers E-0028 (captives holding every labor slot left the mercs idle).
-- **No Morale for captives:** no wage, no room, no tastes. They eat food. The captive quarters' upgrade level caps their level, in place of Morale.
-- **Two slot kinds:** each building has merc slots and captive slots, so captives never push the mercs out. A captive can also serve in a merc's room (a servant), which counts towards that merc's Morale like a relic does.
-- **Selling is the reroll:** no captive reroll. Sell price goes by star and level.
+- ~~**No Morale for captives:** no wage, no room, no tastes. They eat food. The captive quarters' upgrade level caps their level, in place of Morale.~~ Replaced by Terror, below.
+- ~~**Two slot kinds:** each building has merc slots and captive slots, so captives never push the mercs out. A captive can also serve in a merc's room (a servant), which counts towards that merc's Morale like a relic does.~~ Three kinds, below.
+- ~~**Selling is the reroll:** no captive reroll. Sell price goes by star and level.~~ Rerolls come eventually, below.
 - **Conversion to a merc comes after v5.** Captives don't escape or revolt in v5 (unmet needs, item 10).
+
+The designer's rulings on those notes (2026-10-31: "replace morale on them with like terror or something? should work the same just based on diff stuff like their cell decorations. i think three types, some are mrec only, some captive only, some either. the reroll thing just allow eventually."):
+- **Captives have Terror in place of Morale.** It works the same way, gating the level-up click, but comes from different sources, such as the decorations in their cell. The name is a working one.
+- **There are three kinds of slot:** merc-only, captive-only, and either.
+- **Captive rerolls come eventually**, not in the first pass.
+
+Claude's notes, for the designer's ruling: Terror's sources mirror Morale's (D-0291): the cell's relics, through grim qualities like Menacing or Cold; the Overseer's level; food. Captives keep tastes like mercs, so the cell is personal too. A Diligent captive or a merc-only Smithy fits naturally into the three slot kinds.
 
 ## Consequences
 
-- Open: captive-only slots and what fills them (labor, servant); captive rerolls; what gates a captive's level-up; the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes) and the relic mod list; traits for mercs and captives (D-0298).
+- Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes) and the relic mod list; traits for mercs and captives (D-0298).
