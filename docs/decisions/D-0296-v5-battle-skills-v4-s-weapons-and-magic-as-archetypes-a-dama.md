@@ -51,23 +51,30 @@ Claude's notes, for the designer's ruling:
 - **Debuffs** (Throwing) and **buffs** (Holy Magic) need their own short list, like the mod list.
 - **Not yet ruled:** Doctor and Defender (Claude proposed keeping them as support skills that add only Power); and Survivor, Precision, Warfare, Leadership, Performance, Dirty Fighting, Retaliation, Concentration and Carousing (Claude proposed cutting them into traits).
 
+**The designer's rulings on the draft** (2026-10-30: "weapon and shield shouldnt be 50% less, too op. maybe 30% less. the dodge bonus like from unarmed should just be passive skills attached to it, like how some mods are passive skills attached to the skills. the debuff should be tokens like in v4, but a lot weaker. like weak is 15% less damage, weak+ is 30% less damage. chain lightnig: deal 40% three times target randomly -- RANDOM TARGETING is a good idea, we should do more. its strong vs single target enemy but weak vs large amount of enemies. by defualt targeting is targeting from front-to-back. enemies too. holy should give token buffs like strength (+15% damage on next hit). same dark should also be tokens like (negate next heal)."):
+- **Buffs and debuffs are tokens, as in v4, but much weaker**: a token works on the next hit and is spent. Weak: the foe's next hit deals 15% less; Weak+: 30% less. Strength: the next hit deals +15%. Holy Magic gives buff tokens like Strength; Dark Magic gives debuff tokens, like one that cancels the foe's next heal.
+- **Shield Bash's cut is 30%, not 50%** ("too op"): Weak+.
+- **A skill can carry a passive**, as some mods are passives attached to an ability: Unarmed's dodge bonus is its passive, not part of an ability.
+- **Random targeting is good; use more of it.** Chain Lightning hits a random foe 3 times: strong against a lone foe, weak against many.
+- **By default an attack targets front to back**, foes' attacks too.
+
 **Claude's first draft: one ability for each skill**, to test the system (designer, 2026-10-30: "draft one ability each first then tell me. goal is to test if this system works well enough"). Baseline: 100% to one foe every 5s (20% a second); the numbers are balance.
 
 | Skill | Ability | Effect | Cooldown | %/s, 1 foe → 3 foes |
 |---|---|---|---|---|
 | Two-handed | Cleave | 80% to the target, 50% to every other foe | 6s | 13 → 30 |
 | Polearm | Sweep | 60% to every foe | 5s | 12 → 36 |
-| Weapon and Shield | Shield Bash | 70%; the foe's next hit deals 50% less | 5s | 14 |
+| Weapon and Shield | Shield Bash | 70%; Weak+ on the foe (its next hit deals 30% less) | 5s | 14 |
 | Dual Wield | Flurry | 40% | 2s | 20 |
 | Single Weapon | Lunge | 90%, can't be dodged | 5s | 18 |
-| Unarmed | Jab | 35%; +20% dodge for 2s | 2s | 17.5 |
+| Unarmed | Jab | 40%; Unarmed's passive: +X% dodge | 2s | 20 |
 | Shooting | Aimed Shot | 160%, can't be dodged | 9s | 18 |
-| Throwing | Crippling Knife | 45%; the foe deals 15% less for 3s | 2.5s | 18 |
+| Throwing | Crippling Knife | 45%; Weak on the foe (its next hit deals 15% less) | 2.5s | 18 |
 | Fire Magic | Fireball | 120% Fire to the target, 40% to every other foe | 8s | 15 → 25 |
 | Frost Magic | Ice Lance | 220% Frost | 10s | 22 |
-| Lightning Magic | Chain Lightning | 40% Lightning to up to 3 different foes | 5s | 8 → 24 |
-| Holy Magic | Blessed Strike | 80%; the squad deals +10% for 5s | 5s | 16 + the buff |
-| Dark Magic | Hex | 90% Chaos; the foe can't heal for 5s | 5s | 18 |
+| Lightning Magic | Chain Lightning | 40% Lightning 3 times, each at a random foe | 5s | 24, spread |
+| Holy Magic | Blessed Strike | 80%; Strength on an ally (its next hit deals +15%) | 5s | 16 + the token |
+| Dark Magic | Hex | 90% Chaos; a token on the foe that cancels its next heal | 5s | 18 |
 | Animal Companion | (a wolf) Bite | 50% | 2.5s | 20 |
 
 What the draft shows (Claude):
@@ -76,6 +83,7 @@ What the draft shows (Claude):
 - **No shape answers Boss**; only the Slayer mod does. A slow hit or Focus could.
 - **Thorns and Foresight work as written**: Thorns hurts a 2s ability 2.5 times as often as a 5s one; Foresight eats 75% of a 220% Ice Lance but only of one 40% Flurry.
 - **Wound has one home so far** (Hex); Dual Wield's wound ability is its second.
+- (The table above carries the designer's rulings.)
 
 ## Consequences
 
