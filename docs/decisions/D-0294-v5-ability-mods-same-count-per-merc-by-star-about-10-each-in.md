@@ -12,7 +12,7 @@ sources: [archive/v4/design/mercs.md (the AI picks from a deal), archive/v4/desi
 
 ## Context
 
-The combat pass (D-0293) left the ability mod list open, to be designed with the enemy traits and passive mods. The designer opened it with the core abilities' mods, 2026-10-30:
+The combat pass (D-0293) left the ability mod list open, to be designed with the enemy traits. The designer opened it with the core abilities' mods, 2026-10-30:
 
 "for the attacking abilities (like cleave), i think we want three or four per battle skill. AI is given like three then asked to pick one, same as v4. the skills should all have the same number of mods which is rolled at start, same rule as v4 (higher stars = more likely to have mods). each mod adds an avearge of 10% damage, and have at most five mods (roughly speaking, number of mods is \"equal\" to its star, but skewed a bit. FIVE mods should be extremely rare). zero mod only possible if the skill is one or one and half star. [...] damage conversion that also add 8% damage, cannot convert to own type of damage. a pure +10% damage. heal 10% of the damage dealt. deal 20% of damage to all other enemies. -20% dodge chance to enemies (the \"conditional\" ones should be stronger since they are \"useless\" against wrong targets). deal 10% as bleed (need to do this mech later, but probably follow path of exile. e.g., bleed is damage over time for the next 5s. its just flavor and even more \"enemeis weak to xxx\"), ok i realize this falls into categories, so lets do categories instead. first is damage type conversion. second is pure damage. third is extra effectiveness against certain content. we later need to do the enemy design, which we have to design the battle skills and enemy types so that certain skills are effective against certain enemy types (for example, aoe attacks effective against swarms)."
 
@@ -20,7 +20,7 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
 
 - **A battle skill has 3–4 attacking abilities.** The engine deals three; the AI picks one, as in v4. Without the AI, the engine's pick stands.
 - **The abilities have the same number of mods, rolled at the start**, by star as in v4: higher stars make mods likelier.
-- **At most 4 mods, as in v4** (designer, 2026-10-30, replacing the first draft of "roughly the star, at most five": "after lookinag at this, i think 5 mods max is too much. lets revert to the v4 design of 4 mods max with 4 actually extremely rare, 3 very rare, 2 ok, 1 common, 0 only when 1star or 1.5stars"): **1 mod is common, 2 is fine, 3 very rare, 4 extremely rare. Zero mods only on a 1★ or 1½★ skill.**
+- **The mod count is roughly the star, skewed:** at most 5, and 5 is extremely rare. Zero mods only on a 1★ or 1½★ skill. (The designer tried v4's cap of 4 and went back to 5 the same day: "actually lets keep 5 as before".)
 - **A mod is worth about +10% damage on average.**
 - **Conditional mods are stronger**, since they do nothing against the wrong foes.
 - **Mods come in categories:**
@@ -41,24 +41,24 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
 Claude's notes, for the designer's ruling:
 - **Which star sets the count?** Claude: the merc's star. The count is rolled once, and both core abilities get it; it is the merc's "rarity you can see".
 - **The AI picks the mods from a deal too**, as in v4: the engine deals count + 2 fitting mods, and the AI picks the count. Without the AI, the engine's pick stands.
-- **Price a conditional mod by its reach:** about 10% ÷ the share of fights it works in. One that works in a third of fights is worth about +30% there. This is v4's Hunter rule (+80%) made milder, since v5 mods stack up to 4.
+- **Price a conditional mod by its reach:** about 10% ÷ the share of fights it works in. One that works in a third of fights is worth about +30% there. This is v4's Hunter rule (+80%) made milder, since v5 mods stack up to 5.
 - **Answers are effects, not foe names:** "20% to every other foe" beats swarms, never "+30% against undead". This keeps D-0231 (a card never works only against a foe class).
 - **At most one conversion mod per ability.** A second one would undo the first.
-- **Mod count odds**, a draft for the balancer (% for each count; v4's table, E-0004, had 0 mods at every star):
+- **Mod count odds**, a draft for the balancer (% for each count):
 
-  | Star | 0 | 1 | 2 | 3 | 4 |
-  |---|---|---|---|---|---|
-  | 1★ | 50 | 50 | | | |
-  | 1½★ | 25 | 68 | 7 | | |
-  | 2★ | | 88 | 12 | | |
-  | 2½★ | | 80 | 19 | 1 | |
-  | 3★ | | 70 | 28 | 2 | |
-  | 3½★ | | 60 | 37 | 3 | |
-  | 4★ | | 50 | 45 | 4.9 | 0.1 |
-  | 4½★ | | 40 | 52 | 7.8 | 0.2 |
-  | 5★ | | 30 | 58 | 11.5 | 0.5 |
+  | Star | 0 | 1 | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|---|---|
+  | 1★ | 50 | 50 | | | | |
+  | 1½★ | 20 | 65 | 15 | | | |
+  | 2★ | | 60 | 35 | 5 | | |
+  | 2½★ | | 25 | 55 | 20 | | |
+  | 3★ | | | 55 | 40 | 5 | |
+  | 3½★ | | | 20 | 60 | 20 | |
+  | 4★ | | | | 60 | 39 | 1 |
+  | 4½★ | | | | 20 | 77 | 3 |
+  | 5★ | | | | | 90 | 10 |
 
 ## Consequences
 
 - A merc's mod count is a visible part of its worth, and mods are the main way two mercs with the same ability differ (D-0293).
-- Open: the full mod list per category, designed with the enemy traits and passive mods (D-0293); the answer for each battle mod (D-0295), after the archetypes (designer, 2026-10-30: "we'll come back to this after enemy CATEGOREIS"); the abilities of each battle skill.
+- Open: the full mod list per category, designed with the battle mods (D-0295); passives are dropped (D-0293); the answer for each battle mod (D-0295), after the archetypes (designer, 2026-10-30: "we'll come back to this after enemy CATEGOREIS"); the abilities of each battle skill.

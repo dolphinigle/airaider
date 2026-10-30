@@ -28,7 +28,7 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 
 **The designer's rulings on Claude's first answer** (2026-10-30): "no abilities gacha is irrelevant for this i think. you can make them give passive battle skills instead, the core skills shoudl stay. i think in this case lets stick with locking the two core skills. then they ALSO have a customizable \"passive battle skills\", maybe 1 at start then can unlock to 4 as game progresses (eg through loyalty quests or something). these should be ai-created from choice, think of a blank skill with mods from v4. [...] coodlwon restart when ability fires yea. not every merc has combat skill, now that our focus isnt purely combat. between abilities they just stand still. the \"auto attack\" is the abilities. the core conept: healing should be rare, with atuobattle we want damage to always outdamage heals. pls check loop hero for enemy design".
 - **Two core abilities, locked.** No ability gacha: a merc's core abilities never change.
-- **Passive battle skills** are the customizable layer: 1 at the start, up to 4 unlocked over the game (for example through loyalty quests). Each is made from a choice, like a blank v4 skill with mods, and the AI creates it.
+- ~~**Passive battle skills**~~ **dropped** (designer, 2026-10-30: "actually lets keep 5 as before, but DITCH PASSIVE SKILLS ideas. i think traits work better"): no passive battle skills; merc traits take that role (smaller decision 2). The dropped idea was the customizable layer: 1 at the start, up to 4 unlocked over the game (for example through loyalty quests). Each is made from a choice, like a blank v4 skill with mods, and the AI creates it.
 - **A cooldown restarts when its ability fires.**
 - **Not every merc has a combat skill**: the game is no longer only about combat.
 - **No auto-attack.** Between abilities a merc stands still; the abilities are the attacks.
@@ -52,7 +52,7 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 **Stats** (designer, 2026-10-30: "mercs will have stats too (str etc) which are not improving every level, static from start, and just give small bonuses to things"): mercs have attributes (STR and the like), **fixed at recruitment**, never raised by levels, each giving **small bonuses**. The list and what each touches (combat, work, checks) belong to smaller decision 2, mercs.
 
 Claude's notes, for the designer's ruling:
-- **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
+- (Passives dropped, above; these four notes are moot.) **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
 - **Passives shape the core abilities; they don't add flat power**: Cleave also Bleeds, +30% against undead, the first ability fires at the start of the fight. Flat +damage passives make every merc good everywhere, which is v4's failure (D-0289).
 - **"AI-created from choice":** the engine deals a blank passive's mods (budget-priced, as in v4) and the player picks; the AI only names it. Free AI mechanics failed (findings.md, E-0003). Without the AI, the engine's name stands, so the core works without AI.
 - **Passive unlocks need a core route too**, such as merc levels 5, 10 and 15; loyalty quests are AI content for later.
@@ -62,5 +62,5 @@ Claude's notes, for the designer's ruling:
 
 ## Consequences
 
-- A merc's two locked abilities and its passives are its whole combat identity; squads are built from mercs, not loadouts.
-- Open: the enemy trait list, the ability mod list and the passive mod list, designed as one task (designer, 2026-10-30); the damage type list; how passives unlock and change; when squads grow to 2 and 3. Cooldowns and other numbers are balance.
+- A merc's two locked abilities and its traits are its whole combat identity; squads are built from mercs, not loadouts.
+- Open: the enemy trait list, the ability mod list (D-0294) and the battle mods (D-0295), designed together (designer, 2026-10-30); the damage type list; when squads grow to 2 and 3. Cooldowns and other numbers are balance.
