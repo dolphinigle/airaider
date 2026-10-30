@@ -22,7 +22,9 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The core design is done (2026-10-30), pending the designer's acceptance:** D-0289 (loop, quests, pitch, tickets, Path of Exile, reward ticking), D-0291 (base, Comfort, levels, work skills, roster, gold, upgrade trees), D-0292 (Prestige). Paper-tested in E-0025, E-0026.
 
-**Next:** the designer accepts D-0289, D-0291, D-0292 → write the v5 pages in `docs/design/` → combat design → the details below → build v5.
+**Next step (designer, 2026-10-30): a proper pen-and-paper test of the whole core** (D-0289, D-0291, D-0292 as they stand): is it fun, does it work. Play it as a game, week by week, with Prestige and the research tree in; record it as an experiment.
+
+**Then:** the designer accepts D-0289, D-0291, D-0292 → write the v5 pages in `docs/design/` → combat design → the details below → build v5.
 
 **Details for after the core design, before v5:** the Comfort sources list; the relic trait vocabulary for room tastes; each building's upgrade tree; gear (v4 kits with work mods); recruiting odds and the training building; the unmet-needs timer and what negative gold blocks; the Prestige spiral; squad size (with combat); numbers stretched so Lv 20 is monumental over 100+ hours.
 
@@ -30,7 +32,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 ## Waiting on the designer
 
-- **D-0289, D-0291, D-0292** (proposed): the v5 core design, ready to accept.
+- **D-0289, D-0291, D-0292** (proposed): the v5 core design, ready to accept. Asked: mark D-0289's early combat drafts (2 skills a merc, 3/6/9s cooldowns) as drafts for the combat design, so accepting doesn't make them law?
 - v4's still-proposed records (D-0286, D-0287, D-0288) close with v4 unless v5 brings them back (D-0290).
 
 ## Notes
