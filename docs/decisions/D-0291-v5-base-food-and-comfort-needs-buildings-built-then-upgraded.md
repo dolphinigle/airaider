@@ -14,16 +14,22 @@ sources: []               # archived ideas it brings back, e.g. [archive/v3/ECON
 
 The designer (2026-10-30), distilling RimWorld into turns: "whats its core loop is? Generate food, then generate happiness stuffs. So one of the earliest buildings to unlock is a food production buidling, maybe a Farm. The game starts with a core need of every merc: Food and comfort. Comfort requirement will increase as time go, and can be fulfilled in many ways like in rimworld. The early core game loop is like: Alternate between \"resource gathering weeks\" (eg assign merc to farm, construction site, and woodcutters for example), and going on quests. Base building key concepts i think: You can either create a new building (eg farm), or \"upgrade\" existing. for example, say you build a farm. you can then lcick on the farm and it shows the Farm itself. you can upgrade it, you can assign relics / captives to it, etc, all enhances its effect of producing food."
 
+Then (2026-10-30), on the goal: "rimworld thing is key threats from outside. Ours is like Song of Syx, not specifically key threat from outside but trying to grow and trying to grow gets harder progressively. so for example, comfort needs early on can be satisfied by food, then need kitchen for cooked food, then need bedroom, then need the bedroom to be luxurious, etc. maybe scale level with comfort or something. every week runs for a week yea. initially we have a resource week. later in the game we'll likely not have them and always want to go quest each week. Lets use grid for now, i thought the purpose is so you can see on a glance who are doing what. also placing building in grid is fun (like loop hero). Traits make it rimworld of course. Specifically some mercs/captives wil be talented as farmers, some as combatans, etc."
+
 ## Decision
+
+- **The pressure is growth, not outside threats** (Song of Syx): growing gets harder as the base grows.
 
 - **Every merc has two core needs from the start: Food and Comfort.**
 - **Food comes from jobs**; a Farm is one of the first buildings.
-- **The Comfort a merc expects rises over time** and can be met in many ways, as in RimWorld (the bedroom of D-0289 is one).
-- **The early loop alternates** "resource weeks" (mercs on the farm, the construction site, the woodcutters) with quest weeks.
+- **Comfort is a ladder.** Early on food meets it; then cooked food (a Kitchen); then a bedroom; then a luxurious bedroom, and so on. It can be met in many ways, as in RimWorld. Maybe a merc's level scales with their Comfort.
+- **A turn is one week.** Early on, "resource weeks" (mercs on the farm, the construction site, the woodcutters) alternate with quest weeks; later the player wants a quest every week.
 - **Base building has two moves: build a new building, or upgrade one.** Opening a building shows it whole: upgrade it, and assign relics and captives to it. All of it raises its output (a Farm makes more food).
+- **Buildings sit on a grid**, for now: it shows at a glance who is doing what, and placing buildings is fun (Loop Hero).
+- **Traits make it RimWorld:** mercs and captives have talents, some for farming, some for combat, and so on.
 
 ## Consequences
 
 - Needs are the upkeep that home jobs exist to pay (D-0289's Song of Syx split); findings.md agrees that costs the player can't dodge are what set the surplus (E-0013).
 - A building is a slot board (workers, captives, relics), so captives and relics get a home early.
-- Open: what an unmet need does to a merc; what Comfort is made of; whether resource weeks are whole weeks or the share of mercs left home in a quest week; whether the grid stays once buildings are panels.
+- Open: what an unmet need does to a merc; the Comfort ladder's steps and what each costs; whether placement on the grid matters (adjacency).
