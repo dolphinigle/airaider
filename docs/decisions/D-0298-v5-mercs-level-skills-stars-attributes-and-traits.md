@@ -251,6 +251,8 @@ Common skills have no minimum (every merc has them).
 
 - **Injury** (earned on quests, kept until a Doctor treats it; v4's twelve): Broken Arm −20% ability damage; Cracked Ribs −15% HP; Twisted Ankle +20% cooldowns; Concussion −10% check odds; Deep Gash starts fights at 80% HP; Torn Muscle STR −3; Sprained Wrist DEX −3; Ringing Ears INT −3; Black Eye CHA −3 (v4's LUK is gone); Fever −1 Morale a week; Bad Back −20% home output (new: v5 has home work); Shaken −10% damage. Claude's notes: an injury records where and when it happened (attachment).
 
+**Injuries** (designer, 2026-10-31: "injuries are fine, i think just make them each give -4 to a stat. the main effect will be on skills anyways, e.g., for farming nature is CON right so -4 there will be felt."): **each injury is −4 to one attribute**, felt mostly through the skills it drives. Claude's mapping: Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON. Claude's notes: Nature was ruled INT (above), so a farmer feels a Concussion, not Cracked Ribs; and at 1% a point, −4 is −4% output, so for injuries to be felt an attribute point may need to be worth more (the designer's "3–5%" could be per point).
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
