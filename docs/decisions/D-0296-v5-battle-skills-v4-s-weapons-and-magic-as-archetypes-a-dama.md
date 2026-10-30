@@ -92,7 +92,63 @@ What the draft shows (Claude):
 - **Wound has one home so far** (Hex); Dual Wield's wound ability is its second.
 - (The table above carries the designer's rulings.)
 
+**Scope** (designer, 2026-10-30: "ok go and draft 3 skills for each. buff/debuff token list is good enough for now, combat isnt the main focus of v5 so we dont need to spend to much time on it yet. 3: yup skip. 4: skip, boss is meant for climax moments not a \"have to have answer\" thing."):
+- **Each battle skill has 3 abilities** (the low end of D-0294's 3–4).
+- **The token list is good enough for now:** Weak, Weak+, Strength, and Dark's cancel-the-next-heal. Combat is not v5's main focus.
+- **The support skills and the cut skills wait** (Doctor, Defender; the nine Claude proposed as traits).
+- **Boss is for climax moments, not a threat that needs an answer** (D-0295). Slayer stays a mod.
+- Skipped too: how many battle mods a fight picks, the generic threat mods, when squads grow.
+
+**Claude's draft: 3 abilities for each skill** (the first is the one above). Baseline 100% to one foe every 5s = 20%/s; E-0029 found area strong in 3-foe fights and the utility abilities under-priced, which is balance. Numbers are balance.
+
+| Skill | Ability | Effect | Cooldown | %/s, 1 foe |
+|---|---|---|---|---|
+| Two-handed | Cleave | 80%, 50% to every other foe | 6s | 13 (+8 per other foe) |
+| | Big Cleave | 70% to every foe | 7s | 10 per foe |
+| | Overhead Smash | 250% (slow hit) | 12s | 21 |
+| Polearm | Sweep | 60% to every foe | 5s | 12 per foe |
+| | Impale | 100% to the front foe and the one behind it | 6s | 17 (×2 with 2+ foes) |
+| | Whirl | 30% to every foe, twice | 6s | 10 per foe |
+| Weapon and Shield | Shield Bash | 70%, Weak+ on the foe | 5s | 14 + token |
+| | Shield Wall | 40%; the merc takes 30% less damage for 4s | 6s | 7 + defense |
+| | Bulwark | 50%, Weak on every foe | 6s | 8 + tokens |
+| Dual Wield | Flurry | 40% | 2s | 20 |
+| | Rend | 35%; the foe can't heal for 3s (wound) | 2s | 18 + wound |
+| | Twin Strike | 30%, twice | 3s | 20, 2 hits |
+| Single Weapon | Lunge | 90%, can't be dodged | 5s | 18 |
+| | Parry | 70%; +30% dodge for 3s | 5s | 14 + dodge |
+| | Precise Thrust | 140%, can't be dodged | 8s | 18 |
+| Unarmed (passive: +X% dodge) | Jab | 40% | 2s | 20 |
+| | Combo | 25%, three times | 4s | 19, 3 hits |
+| | Sidestep Kick | 60%; +30% dodge for 2s | 3s | 20 + dodge |
+| Shooting | Aimed Shot | 160%, can't be dodged | 9s | 18 |
+| | Volley | 50% four times, each at a random foe | 8s | 25, spread |
+| | Snipe | 120% to the last foe in line, can't be dodged | 7s | 17 |
+| Throwing | Crippling Knife | 45%, Weak on the foe | 2.5s | 18 + token |
+| | Knife Fan | 30% three times, each at a random foe | 3.5s | 26, spread |
+| | Bola | 40%, Weak+ on the foe | 3.5s | 11 + token |
+| Fire Magic | Fireball | 120% Fire, 40% to every other foe | 8s | 15 (+5 per other foe) |
+| | Firebolt | 45% Fire | 2s | 23 |
+| | Inferno | 90% Fire to every foe | 12s | 8 per foe |
+| Frost Magic | Ice Lance | 220% Frost | 10s | 22 |
+| | Frost Nova | 50% Frost to every foe, Weak on each | 8s | 6 per foe + tokens |
+| | Ice Shards | 30% Frost three times, each at a random foe | 4s | 23, spread |
+| Lightning Magic | Chain Lightning | 40% Lightning three times, each at a random foe | 5s | 24, spread |
+| | Spark | 30% Lightning | 1.5s | 20 |
+| | Thunderstrike | 200% Lightning to a random foe | 8s | 25, random |
+| Holy Magic | Blessed Strike | 80%, Strength on an ally | 5s | 16 + token |
+| | Rally | 50%, Strength on every ally | 7s | 7 + tokens |
+| | Consecrate | 40% to every foe, Strength on an ally | 7s | 6 per foe + token |
+| Dark Magic | Hex | 90% Chaos, cancels the foe's next heal | 5s | 18 + token |
+| | Curse | 60% Chaos, Weak+ on the foe | 5s | 12 + token |
+| | Drain Life | 80% Chaos; heals the merc 30% of it | 6s | 13 + heal |
+| Animal Companion | (wolf) Bite | 50% | 2.5s | 20 |
+| | (bear) Maul | 150% | 8s | 19 |
+| | (hawk) Swoop | 35%, can't be dodged | 2s | 18 |
+
+Claude's notes: every skill now has at least two shapes, so two mercs with the same skill can answer different things (a Fire mage with Firebolt answers Evasive, one with Inferno answers Swarm). Each magic has a fast, a slow or area, and a random or token ability, so magic varies in shape as ruled. Wound now has two homes (Rend, Hex's token). Animal Companion's three are the pets the AI assigns.
+
 ## Consequences
 
 - Five damage types make 15 type battle mods (Weak, Resistant and Immune to each, D-0295), and 4 conversion targets for each ability (D-0294).
-- Open: each skill's 3–4 abilities; the magic skills' shapes; the buff and debuff list; the support skills and the cut ones.
+- Open: the designer's review of the 3-ability draft. Later (designer: combat isn't v5's main focus): more tokens, the support skills and the cut ones.

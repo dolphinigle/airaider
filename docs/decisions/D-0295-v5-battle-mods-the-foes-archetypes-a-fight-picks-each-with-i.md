@@ -29,7 +29,7 @@ D-0293 left the enemy traits to design with the mods; D-0294 put the ability mod
 | **Evasive** | the next hit on them deals 75% less, renewed now and then (enemy only) | Fast hits, or hits that can't be dodged |
 | **Thorns** | every hit that lands hurts the attacker | Slow hits |
 | **Regenerating** | heal fast | Wound: hits that stop their healing |
-| **Boss** | one dangerous boss among them | Open |
+| **Boss** | one dangerous boss among them | none needed: a climax moment (designer, 2026-10-30: "boss is meant for climax moments not a \"have to have answer\" thing"); Slayer stays a mod |
 | **Weak to X** | one for each damage type | Deal X |
 | **Resistant to X / Immune to X** | one of each for each damage type | Deal another type |
 
@@ -51,4 +51,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - The ability mods' answer category is built from this table: one answer for each battle mod (D-0294).
-- Open: Boss's answer; how many battle mods a fight or quest picks and how a quest shows them; the generic mods; more battle mods.
+- Boss needs no answer (above). Skipped for now (designer, 2026-10-30): how many battle mods a fight or quest picks and how a quest shows them; the generic mods; more battle mods.
