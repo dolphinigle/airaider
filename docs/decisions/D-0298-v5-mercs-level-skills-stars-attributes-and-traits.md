@@ -112,7 +112,11 @@ Claude's notes:
 - **The AI's pick is enough for the lean** (designer, 2026-10-30: "the \"more likely\" is it enough to be done by ai? also we still want a random one too"). Claude: yes. The deal is plain random (filtered by minimum star), and choosing the set that fits the character is the AI's whole job, as E-0011 found it does better than a stat lean. The background ×1.5 lean is dropped. Without the AI, the engine picks from the deal at random, and a random set still plays (RimWorld mercs are often odd).
 - **One skill is completely random** (designer, 2026-10-30: "like one should be completely random" and "otherwise ai will just keep picking safe choices"). **The wild slot stays outside the deal:** the engine adds one random skill, so the AI picks count − 1.
 
-**Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. Claude's notes: the slot-star spread needs a tail up (a 1★ merc holding a 3★+ skill about 18% of the time), or a low star is an auto-dismiss; a minimum-star skill is dealt only when a spare star meets it (engine).
+**The designer's rulings on E-0030** (2026-10-30: "the rolls should be distribution. other than that yea thats fine test again. for the fight thing just make it so at new game two of the starter 3 mercs can fight."):
+- **A skill's star is rolled from a distribution** (not the merc's star plus an offset), tilted by the merc's star. Claude's working one (E-0030 C): weight q^steps over 1½★–5★, q = 0.4 × 4^((merc★ − 1)/4); a 1★ merc holds a 3★+ skill 26% of the time, a 3★ 89%.
+- **A new game's 3 starter mercs include 2 who can fight**; recruits keep 50/10/40.
+
+**Tested (E-0030):** the AI pick plus one random skill makes coherent mercs, built around the random skill. With the distribution, a 1★ merc holds a 3★+ skill 26% of the time. Claude's notes: **a minimum star is a floor**: a picked skill below its minimum is raised to it, so the AI's order stands (3 of 8 mercs, +½ to +1★).
 
 ## Consequences
 

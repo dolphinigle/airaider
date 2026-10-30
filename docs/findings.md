@@ -111,7 +111,7 @@ Rules:
 - **Skill checks at early skill levels are random tolls that hurt and trigger retreat, not squad answers** (E-0027)
 - **A retreat that forfeits the whole reward is never chosen** (E-0027)
 - **Checks with talent bonus 2x star against DC 6+2d pass 94%: too easy to ask anything of the squad** (E-0028)
-- **A narrow star spread around the merc's star (−1 to +1½): a 1★ merc never holds a 3★ skill, so a low star is an auto-dismiss again; a tail up to +3 gives 18%** (E-0030)
+- **Skill stars as the merc's star plus a narrow offset (−1 to +1½): a 1★ merc never holds a 3★ skill, so a low star is an auto-dismiss again; a distribution tilted by the merc's star gives 26%** (E-0030)
 
 ## Open
 

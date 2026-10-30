@@ -5,7 +5,7 @@ date: 2026-10-30
 status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With D-0298 as ruled (a rolled count of starred skills, stars by a merc-star-shifted distribution, 0/1/2 battle skills, one AI pick from one deal plus one random skill), are low-star mercs keepable and the AI-picked sets coherent but not samey?
-verdict: The AI-picked sets are coherent and the random skill becomes character, not noise; but a narrow star spread makes a 1★ merc never hold a 3★ skill (an auto-dismiss again), and minimum-star skills clash with the AI's order.
+verdict: The AI-picked sets are coherent and the random skill becomes character, not noise. Skill stars from a distribution tilted by the merc's star (C) give a 1★ merc a 3★+ skill 26% of the time; a minimum star works as a floor.
 decisions: [D-0298]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -39,6 +39,21 @@ The designer (2026-10-30: "test first." and "just do small experimetn or pen-and
 
 **Combat:** 2 of the 8 can fight (50% expected); half of all recruits have no battle skill.
 
+**Round C** (designer, 2026-10-30: "the rolls should be distribution. other than that yea thats fine test again"): each slot's star from one distribution over 1½★–5★, weight q^steps, q = 0.4 × 4^((merc★ − 1)/4) (`samples/stats-C.txt`). Best skill: 1★ merc 2.4★ (3★+ 26%, 4★+ 5%), 2★ 3.0 (58%), 3★ 3.9 (89%), 4★ 4.7, 5★ 4.9. Eight new mercs (`node gen.mjs deals 2 8`, `samples/*-C.*`), Sonnet again:
+
+```
+#1 merc 1★    A gentle, sociable animal-lover who patches up wounds and scouts ahead for the camp.
+   Starred: Doctor 2.5★, Scouting 2★, Crafting 1.5★, Performance 1.5★, Animal Handling 1.5★ (random)
+#6 merc 3.5★  A slight, careful alchemist who scouts the land for rare ingredients and avoids a fair fight.
+   Starred: Alchemy 5★ (random), Scouting 1.5★
+#8 merc 5★    A hardy miner turned smith who forges his own blades, wields two at once and keeps a fire spell in reserve.
+   Combat: Dual Wield 5★, Fire Magic 2★
+   Starred: Smithing 3.5★, Doctor 3.5★, Mining 1.5★ (random)
+```
+
+- The random skill again shapes the character (#6's random Alchemy 5★ made "an alchemist"; #7's Tailoring "tailors on the side"). One dud: a 1½★ with nothing above 1½★ (D-0291: some pulls are garbage).
+- **Minimum stars clashed in 3 of 8** (Doctor, Lore, Engineering ranked below picks that took the high stars). Tried: swapping the skill out (loses the AI's pick), trading stars with a lower pick (pulls the AI's first pick down: Alchemy 4★ → 2★ on "a healer who blends potions"). **Kept: the minimum is a floor**: a skill below its minimum is raised to it (+½ to +1★ on 3 of 8 mercs), and the AI's order stands (render.py).
+
 ## Verdict
 
-**The pick works:** one AI pick from one deal gives coherent people, and the designer's completely random skill is the best part: the AI builds the character around it. **The star spread needs a tail up** (B: a 1★ holds a 3★+ skill 18% of the time), or a low star is an auto-dismiss again. **Minimum stars need an engine rule** (Claude's to pick: deal a minimum-star skill only when a spare star meets it). Untested: the real model (gpt-6-luna), and whether a 1★ with one good skill is kept in play.
+**The pick works:** one AI pick from one deal gives coherent people, and the designer's completely random skill is the best part: the AI builds the character around it. **Skill stars come from a distribution tilted by the merc's star** (C): a 1★ merc holds a 3★+ skill 26% of the time, so a low star is not an auto-dismiss; offsets around the merc's star (A) never gave a 1★ one. **A minimum star is a floor** (C): the AI's order stands. Untested: the real model (gpt-6-luna), and whether a 1★ with one good skill is kept in play.

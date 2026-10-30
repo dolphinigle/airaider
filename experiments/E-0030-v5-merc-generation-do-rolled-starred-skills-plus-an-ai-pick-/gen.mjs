@@ -9,11 +9,18 @@ const BATTLE = [['Two-handed',0],['Polearm',0],['Weapon and Shield',0],['Dual Wi
 const STARS = [1,1.5,2,2.5,3,3.5,4,4.5,5];
 const COUNT = { 2:10, 3:20, 4:25, 5:25, 6:15, 7:5 };            // starred slots, merc star ignored (combat = one slot)
 const BATTLE_N = [50, 10, 40];                                   // 0 / 1 / 2 battle skills
-const OFFSET = process.env.TAIL ? [[-1,15],[-0.5,20],[0,30],[0.5,18],[1,9],[1.5,4],[2,2.5],[2.5,1],[3,0.5]] // B: a long tail up
+const OFFSET = process.env.TAIL ?  // A and B (OFFSET=1 / TAIL=1): merc star + an offset
+  [[-1,15],[-0.5,20],[0,30],[0.5,18],[1,9],[1.5,4],[2,2.5],[2.5,1],[3,0.5]] // B: a long tail up
   : [[-1,15],[-0.5,20],[0,30],[0.5,20],[1,10],[1.5,5]]; // A: a slot's star around the merc's star
 const BELL = { 5:.1, 6:1, 7:5, 8:14, 9:19, 10:21.8, 11:19, 12:14, 13:5, 14:1, 15:.1 }; // v4 attributes
 const MERC_PULL = [30,22,18,12,8,5,3,1.5,0.5];                  // v4 early pull, for 'stats'
-const slotStar = (r, ms) => Math.min(5, Math.max(1.5, ms + OFFSET[pick(r, OFFSET.map(o => o[1]))][0]));
+// C (default, designer: "the rolls should be distribution"): one distribution over 1½★–5★, tilted by the merc's star:
+// weight q^steps, q = Q0 × 4^((merc★ − 1) / 4): falls off at low merc stars, flat at 3★, rises at high ones
+const SLOT = [1.5,2,2.5,3,3.5,4,4.5,5], Q0 = +(process.env.Q0 || 0.4);
+const tilt = ms => SLOT.map((_, i) => (Q0 * 4 ** ((ms - 1) / 4)) ** i);
+const slotStar = process.env.OFFSET || process.env.TAIL
+  ? (r, ms) => Math.min(5, Math.max(1.5, ms + OFFSET[pick(r, OFFSET.map(o => o[1]))][0]))
+  : (r, ms) => SLOT[pick(r, tilt(ms))];
 export function roll(r, ms) {
   const n = +Object.keys(COUNT)[pick(r, Object.values(COUNT))];
   const nb = pick(r, BATTLE_N);

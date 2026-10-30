@@ -1,20 +1,16 @@
 # E-0030: render merc cards from deals + AI picks. python3 render.py
-import json
+import json, sys
 UNIV=['Farming','Construction','Woodcutting','Mining','Cooking','Crafting']
 MIN={'Doctor':2,'Alchemy':2,'Research':2,'Leadership':2,'Lore':3,'Engineering':3}
-deals=[json.loads(l) for l in open('samples/deals.jsonl')]
+deals=[json.loads(l) for l in open(sys.argv[1] if len(sys.argv)>1 else 'samples/deals.jsonl')]
 picks={}
-for l in open('samples/picks.txt'):
+for l in open(sys.argv[2] if len(sys.argv)>2 else 'samples/picks.txt'):
     if l.strip(): i,j=l.split(' ',1); picks[int(i)]=json.loads(j)
 st=lambda s: f'{s:g}★'
 for m in deals:
     p=picks[m['id']]; sk={}
-    stars=list(m['stars']); order=list(p['skills'])
-    for s in order:  # stars in pick order; a skill whose min isn't met takes the best star still free that meets it
-        ok=[x for x in stars if x>=MIN.get(s,0)]
-        if not ok:  # the AI's order wins; a pick whose minimum star can't be met is swapped for an unpicked dealt skill
-            s=next(d for d in m['deal'] if d not in order and d not in sk and MIN.get(d,0)<=stars[0]); ok=stars; print(f'   (swapped in {s})')
-        x=ok[0]; stars.remove(x); sk[s]=x
+    # stars in the AI's order; a minimum-star skill below its minimum is raised to it (the minimum is a floor)
+    order=list(p['skills']); sk={k:max(v,MIN.get(k,0)) for k,v in zip(order,sorted(m['stars'],reverse=True))}
     if m['wild']: sk[m['wild']['skill']]=m['wild']['star']
     print(f"== #{m['id']} merc {st(m['ms'])} == {p['who']}")
     print('   '+'  '.join(f'{k} {v}' for k,v in m['attrs'].items()))
