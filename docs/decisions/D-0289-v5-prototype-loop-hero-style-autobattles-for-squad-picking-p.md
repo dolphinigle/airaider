@@ -7,7 +7,7 @@ decided-by: designer      # designer (design: what the game does) | claude (impl
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
-sources: [archive/v4/design/base.md (tickets), archive/v4/design/mercs.md (stars)]               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+sources: [archive/v4/design/base.md (tickets), archive/v4/design/mercs.md (stars), archive/v4/design/equipment.md (gear)]               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 ## Context
@@ -39,7 +39,11 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 
 v4 is finished first; this is not built in v4.
 
-**The pitch that guides the design** (designer, 2026-10-30): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." It is a design compass, not store copy: each part of it must be a real system.
+**The pitch that guides the design** (designer, 2026-10-30): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." It is a design compass, not store copy: each part of it must be a real system. The designer's reading of it (2026-10-30):
+- **The core itch is squad building and hiring**, as in XCOM, Battle Brothers and RimWorld.
+- **One game spans 100+ hours, as in Dwarf Fortress**; the goal is not many short replays. Theming switches things up within it.
+- **Gear probably uses v4's system** (archive/v4/design/equipment.md), with its mods widened to work, such as "+10% farming output".
+- **The AI also writes quests.** Merc-related quests come later, once the core game is done.
 
 **The core motivation is wealth** (designer, 2026-10-28: "like most of the capitalism sims etc"): the player plays to grow rich, and quests, home jobs, mercs and captives are means to that end.
 

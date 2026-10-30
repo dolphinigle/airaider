@@ -24,7 +24,7 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 
 - **Every merc has two core needs from the start: Food and Comfort.**
 - **Food comes from jobs**; a Farm is one of the first buildings.
-- **Comfort is a ladder.** Early on food meets it; then cooked food (a Kitchen); then a bedroom; then a luxurious bedroom, and so on. It can be met in many ways, as in RimWorld. **A higher level requires more Comfort, and Comfort is upkeep**: it is paid every week, not built once.
+- **Comfort is a ladder.** Early on food meets it; then cooked food (a Kitchen); then a bedroom; then a luxurious bedroom, and so on. It can be met in many ways, as in RimWorld. **A higher level requires more Comfort, and Comfort is upkeep**: it is paid every week, not built once. **Mercs also take wages** (designer, 2026-10-30), and **Comfort stands in for loyalty**: there is no separate loyalty number.
 - **The progression spiral** (designer, 2026-10-30: "in order to increase levl you need to increase their comfort meaning you need new buildings [...] you need to do harder quests for hader buildings since they need either more gold or quest only drops"): a higher level needs more Comfort → more Comfort needs new buildings → better buildings need more gold or quest-only drops → those come from harder quests → harder quests need higher levels.
 - **A turn is one week.** Early on, "resource weeks" (mercs on the farm, the construction site, the woodcutters) alternate with quest weeks; later the player wants a quest every week.
 - **Base building has two moves: build a new building, or upgrade one.** Opening a building shows it whole: upgrade it, and assign relics and captives to it. All of it raises its output (a Farm makes more food).
