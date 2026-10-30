@@ -7,7 +7,7 @@ decided-by: designer      # designer (design: what the game does) | claude (impl
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
-sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+sources: [archive/v4/design/base.md (tickets), archive/v4/design/mercs.md (stars)]               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 ## Context
@@ -48,6 +48,8 @@ v4 is finished first; this is not built in v4.
 2. Go on the quest and (hopefully) complete it, for gold.
 3. Come back and read the base report (the quarry mined so much material; the recruiter job brings tickets).
 4. Do things at the base, then repeat.
+
+**v4's ticket system probably stays** (designer, 2026-10-30; archive/v4/design/base.md, Recruiting Hall and the pull ladder), **with multi-pulls**: spend several tickets at once, then do other things while they process, instead of waiting on each pull ("waiting one by one for them was annoying").
 
 **Home jobs and quests each supply what the other can't** (designer, 2026-10-28, taken from Song of Syx). Home jobs are needed to maintain things, and the quarry produces the Building Material that building needs. Quests are the MAIN way to get the things home jobs cannot produce. So the player eventually has to do both.
 
