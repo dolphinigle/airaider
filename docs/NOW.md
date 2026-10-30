@@ -29,7 +29,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 **The core holds for long sessions** (designer, 2026-10-30): at ~15 minutes a week, 60 hours is ~240 weeks (D-0289).
 
 **Next: the smaller decisions, one at a time**, most important first (designer's order for 1–2, 2026-10-30; each a short proposed decision for the designer):
-1. **Combat** (its own pass, with squad size): it must prove that each quest asks for its own squad.
+1. **Combat** (in progress, D-0293): basics recorded (two locked core abilities with mods, passives 1→4, cooldowns with a global queue, no auto-attack, rare healing, damage types, dodge only, squads 1→2→3). Next: the enemy trait list (Loop Hero style), the damage type list, passives; then a paper test of a few fights.
 2. **Mercs, captives and relics** (combat touches all three): traits, skills (combat and work, universal vs trained), stars and the talent star; captive slots (as scarce as mercs), labor vs servant vs sell, rerolls; the relic trait vocabulary (10–15) for room tastes and where a relic can go.
 3. **Quests:** the event types, checks, branches, the retreat share, reward kinds and ticking; how much a quest shows.
 4. **Recruiting:** where tickets come from, the rarity increasers, the training building.

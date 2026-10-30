@@ -39,7 +39,8 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 - **Combat is mostly a stat check, with a little strategy**, which is easier to balance. The strategy is in picking the squad.
 - **The core abilities keep their mods** (designer, 2026-10-30: "core abilities keep mods [...] to make them more varied/exciting"), rolled with the ability and locked with it, so two mercs with the same Cleave still differ. Passives have mods too.
 - **Damage types stay**, with foe resistances and weaknesses. Claude's draft: v4's Physical, Fire, Frost, Lightning, plus Holy and Dark (the designer's examples) in place of Chaos.
-- **Accuracy and dodge**: a hit can miss. Claude's draft: hit chance = accuracy against dodge, clamped to 5–95%, rolled per hit, so multi-hit abilities answer evasive foes and a big single hit is a gamble against them.
+- **Dodge only, no accuracy** (designer, 2026-10-30: "remove accuracy, we only have dodge. \"accurate\" attack just have mdos that make it always land or something"): a foe's or merc's dodge is its chance to avoid a hit, rolled per hit. An accurate attack is a mod (this hit can't be dodged). Multi-hit abilities answer evasive foes; one big hit is a gamble against them.
+- **Squad size grows 1 → 2 → 3** (designer, 2026-10-30: "lets start at 1-3 (early quests are like 1 unit, later grows to 2, then 3)"): early quests take one merc, later ones two, then three.
 
 Claude's notes, for the designer's ruling:
 - **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
@@ -53,4 +54,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's two locked abilities and its passives are its whole combat identity; squads are built from mercs, not loadouts.
-- Open: the damage type list, the hit chance formula, cooldown values, the global cooldown's length, the passive mod list, how passives unlock and change, squad size, the enemy trait list.
+- Open: the damage type list, the passive mod list, how passives unlock and change, the enemy trait list, when squads grow to 2 and 3. Cooldowns and other numbers are balance.

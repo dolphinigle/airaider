@@ -22,7 +22,7 @@ The designer's framing (2026-10-28): "in a sense, it is a \"turn based rimworld\
 
 ## Decision
 
-**The next prototype (v5) tries a Loop Hero-style battle**, to compare with v4's turn-based fights for fun. **Everything about combat below is a draft** (designer, 2026-10-30: "the combat is all draft"); combat is designed after the core game:
+**The next prototype (v5) tries a Loop Hero-style battle**, to compare with v4's turn-based fights for fun. **Everything about combat below is a draft** (designer, 2026-10-30: "the combat is all draft"); combat is designed after the core game. **The combat pass is D-0293**, which replaces the combat bullets below where they differ:
 - **Fights are full autobattles**: the player does not act inside a fight.
 - **Each merc uses 2 skills, one picked from each of its skill lines** (designer, 2026-10-29; this replaces the earlier draft of three skills, one basic and two on cooldowns). **A skill line's base skills are simple.** Two-handed, for example: Cleave deals 80% of Power as damage to ALL foes, and Overhead Swing deals 110% to one foe.
 - **Every skill has at least one mod, and mods are impactful**: one deals half the damage and turns the other half into Bleed, another changes the damage type.
