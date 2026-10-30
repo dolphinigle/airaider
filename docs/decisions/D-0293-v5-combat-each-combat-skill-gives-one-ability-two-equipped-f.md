@@ -35,6 +35,12 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 - **Healing is rare, and damage always outpaces healing** (core concept).
 - **Enemies follow Loop Hero's design** (to work out).
 
+**The shape of combat** (designer, 2026-10-30, on Claude's notes: "yup so combat is mostly just stat check, with a little of strategy now. exactly what we want i think, a lot easier to balance. we want damage types too. and accuracy/dodge too."):
+- **Combat is mostly a stat check, with a little strategy**, which is easier to balance. The strategy is in picking the squad.
+- **Mods live only in passives** (agreed with Claude's question): the two core abilities stay plain.
+- **Damage types stay**, with foe resistances and weaknesses. Claude's draft: v4's Physical, Fire, Frost, Lightning, plus Holy and Dark (the designer's examples) in place of Chaos.
+- **Accuracy and dodge**: a hit can miss. Claude's draft: hit chance = accuracy against dodge, clamped to 5–95%, rolled per hit, so multi-hit abilities answer evasive foes and a big single hit is a gamble against them.
+
 Claude's notes, for the designer's ruling:
 - **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
 - **Passives shape the core abilities; they don't add flat power**: Cleave also Bleeds, +30% against undead, the first ability fires at the start of the fight. Flat +damage passives make every merc good everywhere, which is v4's failure (D-0289).
@@ -47,4 +53,4 @@ Claude's notes, for the designer's ruling:
 ## Consequences
 
 - A merc's two locked abilities and its passives are its whole combat identity; squads are built from mercs, not loadouts.
-- Open: cooldown values, the global cooldown's length, the passive mod list, how passives unlock and change, squad size, the enemy trait list.
+- Open: the damage type list, the hit chance formula, cooldown values, the global cooldown's length, the passive mod list, how passives unlock and change, squad size, the enemy trait list.
