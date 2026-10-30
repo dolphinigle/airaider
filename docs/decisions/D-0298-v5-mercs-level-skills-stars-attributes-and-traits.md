@@ -50,6 +50,43 @@ The designer opened the pass, 2026-10-30: "key concepts we have now: level, skil
 - Event traits make stories: Scarred after a close call (D-0291: close calls are the attachment).
 - Traits shape, not flat power: flat +damage traits make every merc good everywhere (D-0293).
 
+**The merc card** (designer, 2026-10-30: "goal of this phase: you ascii art a character /merc card and all of the mechs there should be explainalbe now. and in particular we havent talked about traits -- we have to later but together with captives / reelics." and "also unsure if we want relics to have skills too"). Claude's draft; numbers are examples, not balance:
+
+```
+╔═ BRANN HOLT ══════════════════════ 3★ ══ Lv 7 ═══════════╗
+║ (1) XP ▓▓▓▓▓▓▓▓▓▓ FULL   [LEVEL UP] locked: Comfort 11/13
+║ (2) HP 172    Wage 6g/wk    Comfort 11 (Lv 8 needs 13)
+╟─ ATTRIBUTES (3) ───────────────────────────────────────────
+║ STR 12  +2% damage        DEX  9  −1% attack speed
+║ CON 13  +3% HP            INT 10  ±0 XP
+║ CHA  8  −2% quest gold
+╟─ BATTLE (4) ───────── star  level  cap ───────────────────
+║ Two-handed           3★    7      13
+║   Cleave: 80% + 50% to all others, 6s, Physical → Fire
+║ (5) mods: Potent +10%, to Fire +8%
+║ Holy Magic           2★    7      9
+║   Blessed Strike: 80%, Strength on an ally, 5s
+║     mods: Potent +10%, Keen +10% crit
+╟─ WORK (6) ────────── star  level  cap  attr ──────────────
+║ Farming        all   1★    6      5    CON  (7) XP −80%
+║ Construction   all   2½★   7      11   STR
+║ Woodcutting    all   2★    5      9    STR  ▓▓▓░░
+║ Cooking        all   0★    1      —    DEX  incapable
+║ Doctor     special   2★    4      9    INT  (min 2★)
+╟─ TRAITS (8) ───────────────────────────────────────────────
+║ (designed with captives and relics)
+╚════════════════════════════════════════════════════════════
+```
+
+1. Merc XP (separate from skill XP) fills from quests and home work; full XP waits for the player's level-up click, which needs the next level's Comfort.
+2. HP from merc level × CON; wages and Comfort need rise with level (D-0291).
+3. Five attributes, 5–15, 1% a point from 10 (roleplay; minor).
+4. 0–2 battle skills, one ability each, locked (D-0293); the ability's damage scales with its skill's level (D-0297). A skill's level ≤ the merc's level and soft-capped by its star (cap column, Claude's draft: 4 a star + 1).
+5. Mods: count nudged by the merc's star (D-0294); a conversion changes the damage type.
+6. Work skills: "all" = universal (every merc, 0★ incapable); "special" only with a star, some with a minimum star. Each has its attribute.
+7. Past the star's cap, XP falls −80%, then −98%.
+8. Traits: designed with captives and relics; whether relics have skills too is open for that pass.
+
 ## Consequences
 
 - Open: the skill list (universal, specialized, battle) and each skill's minimum star; the star-cap numbers (Claude's draft in D-0291: 4 levels a star plus 1); the trait list; the XP curves; the Skill Star-up's tiers and drop rate; captives and relics (the rest of smaller decision 2).
