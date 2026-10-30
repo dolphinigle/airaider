@@ -41,7 +41,7 @@ v4 is finished first; this is not built in v4.
 
 **The core motivation is wealth** (designer, 2026-10-28: "like most of the capitalism sims etc"): the player plays to grow rich, and quests, home jobs, mercs and captives are means to that end.
 
-**The core of the game is big numbers** (designer, 2026-10-29): each merc has **Power**, a computed number for their overall combat strength, and most things funnel into it. Decorating a merc's bedroom, for example, raises their HP, damage and so on, and so their Power.
+**The core of the game is big numbers** (designer, 2026-10-29): each merc has **Power**, a computed number for their overall combat strength, and most things funnel into it. Decorating a merc's bedroom, for example, raises their HP, damage and so on, and so their Power. **But the core is overall improvement, not combat alone** (designer, 2026-10-30: "the Power thing is not great because it only covers combat. the IDEA is overall improvement. for example, a week is a choice, do you want to increase food production, or combat prowess, etc, but hopefully there is always something to improve"). Power stays a merc's combat number; the big number the game is about covers the whole base. Its name and make-up are open (Claude suggests Wealth, the colony's total worth, as in RimWorld: buildings, stock, and each merc's worth from Power and work skills, so the motive and the number are one).
 
 **The core gameplay loop** (designer, 2026-10-29):
 1. Assign mercs to jobs and to the quest.
