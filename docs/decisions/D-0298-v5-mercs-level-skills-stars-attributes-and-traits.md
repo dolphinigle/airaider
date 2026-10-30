@@ -107,9 +107,10 @@ Claude's notes on picking the starred skills, for the designer's ruling:
 
 Claude's notes:
 - **One deal is better:** the AI sees the whole merc and picks a coherent set, in one call (cheap prompts, D-0278). Variety still comes from the engine's deal (findings: variety only from dealt inputs).
-- **The deal:** about 2 × the count, filtered to skills whose minimum star the best rolled star meets, leaning on the background (×1.5); battle skills dealt in the same call when the merc has the combat slot (about 4 offered for 2 picked).
+- **The deal:** about 2 × the count, filtered to skills whose minimum star the best rolled star meets; battle skills dealt in the same call when the merc has the combat slot (about 4 offered for 2 picked).
 - **The AI lists its picks most important first; the engine hands out the rolled stars in that order**, swapping where a minimum star isn't met. The AI never sees star math, and its first pick is the signature skill.
-- **The wild slot stays outside the deal:** the engine adds one random skill, so the AI picks count − 1.
+- **The AI's pick is enough for the lean** (designer, 2026-10-30: "the \"more likely\" is it enough to be done by ai? also we still want a random one too"). Claude: yes. The deal is plain random (filtered by minimum star), and choosing the set that fits the character is the AI's whole job, as E-0011 found it does better than a stat lean. The background ×1.5 lean is dropped. Without the AI, the engine picks from the deal at random, and a random set still plays (RimWorld mercs are often odd).
+- **One random skill stays** (designer). **The wild slot stays outside the deal:** the engine adds one random skill, so the AI picks count − 1.
 
 ## Consequences
 
