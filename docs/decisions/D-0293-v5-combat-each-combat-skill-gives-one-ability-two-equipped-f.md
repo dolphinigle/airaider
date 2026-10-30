@@ -42,6 +42,11 @@ The combat pass (NOW.md, smaller decision 1), opened 2026-10-30. D-0289 holds th
 - **Dodge only, no accuracy** (designer, 2026-10-30: "remove accuracy, we only have dodge. \"accurate\" attack just have mdos that make it always land or something"): a foe's or merc's dodge is its chance to avoid a hit, rolled per hit. An accurate attack is a mod (this hit can't be dodged). Multi-hit abilities answer evasive foes; one big hit is a gamble against them.
 - **Squad size grows 1 → 2 → 3** (designer, 2026-10-30: "lets start at 1-3 (early quests are like 1 unit, later grows to 2, then 3)"): early quests take one merc, later ones two, then three.
 
+**Levels and the Power check** (designer, 2026-10-30: "ability level affect its damage directly, so it should behave similar with skill checks, you wan tto \"match level\" to defeat enemies. key diff though, skill checks are usually testing one or two skills. combat is like \"power\" check so solvable with more."):
+- **An ability's level scales its damage directly.** As with skill checks, the squad has to match the quest's level to win.
+- **A skill check tests one or two named skills; a fight is a Power check**, so more of anything solves it: more levels, more mercs, more damage.
+- Claude's reading: **a trait answer is a discount on the Power check.** The right squad (holy damage against undead) wins at the quest's level; the wrong squad wins only overleveled. Picking for the quest saves levels, and checks stay the narrow test that only certain mercs pass. The ability's level is its combat skill's level, capped by merc level and star like work skills (D-0291).
+
 Claude's notes, for the designer's ruling:
 - **A passive is made once and stays**, like the core abilities; changing it costs weeks of training or a rare currency. A passive that swaps freely brings back the per-quest micro.
 - **Passives shape the core abilities; they don't add flat power**: Cleave also Bleeds, +30% against undead, the first ability fires at the start of the fight. Flat +damage passives make every merc good everywhere, which is v4's failure (D-0289).
