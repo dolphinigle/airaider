@@ -20,7 +20,7 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
 
 - **A battle skill has 3–4 attacking abilities.** The engine deals three; the AI picks one, as in v4. Without the AI, the engine's pick stands.
 - **The abilities have the same number of mods, rolled at the start**, by star as in v4: higher stars make mods likelier.
-- **The mod count is roughly the star, skewed:** at most 5, and 5 is extremely rare. Zero mods only on a 1★ or 1½★ skill.
+- **At most 4 mods, as in v4** (designer, 2026-10-30, replacing the first draft of "roughly the star, at most five": "after lookinag at this, i think 5 mods max is too much. lets revert to the v4 design of 4 mods max with 4 actually extremely rare, 3 very rare, 2 ok, 1 common, 0 only when 1star or 1.5stars"): **1 mod is common, 2 is fine, 3 very rare, 4 extremely rare. Zero mods only on a 1★ or 1½★ skill.**
 - **A mod is worth about +10% damage on average.**
 - **Conditional mods are stronger**, since they do nothing against the wrong foes.
 - **Mods come in categories:**
@@ -41,22 +41,22 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
 Claude's notes, for the designer's ruling:
 - **Which star sets the count?** Claude: the merc's star. The count is rolled once, and both core abilities get it; it is the merc's "rarity you can see".
 - **The AI picks the mods from a deal too**, as in v4: the engine deals count + 2 fitting mods, and the AI picks the count. Without the AI, the engine's pick stands.
-- **Price a conditional mod by its reach:** about 10% ÷ the share of fights it works in. One that works in a third of fights is worth about +30% there. This is v4's Hunter rule (+80%) made milder, since v5 mods stack up to 5.
+- **Price a conditional mod by its reach:** about 10% ÷ the share of fights it works in. One that works in a third of fights is worth about +30% there. This is v4's Hunter rule (+80%) made milder, since v5 mods stack up to 4.
 - **Answers are effects, not foe names:** "20% to every other foe" beats swarms, never "+30% against undead". This keeps D-0231 (a card never works only against a foe class).
 - **At most one conversion mod per ability.** A second one would undo the first.
-- **Mod count odds**, a draft for the balancer (the share of each count):
+- **Mod count odds**, a draft for the balancer (% for each count; v4's table, E-0004, had 0 mods at every star):
 
-  | Star | 0 | 1 | 2 | 3 | 4 | 5 |
-  |---|---|---|---|---|---|---|
-  | 1★ | 50 | 50 | | | | |
-  | 1½★ | 20 | 65 | 15 | | | |
-  | 2★ | | 60 | 35 | 5 | | |
-  | 2½★ | | 25 | 55 | 20 | | |
-  | 3★ | | | 55 | 40 | 5 | |
-  | 3½★ | | | 20 | 60 | 20 | |
-  | 4★ | | | | 60 | 39 | 1 |
-  | 4½★ | | | | 20 | 77 | 3 |
-  | 5★ | | | | | 90 | 10 |
+  | Star | 0 | 1 | 2 | 3 | 4 |
+  |---|---|---|---|---|---|
+  | 1★ | 50 | 50 | | | |
+  | 1½★ | 25 | 68 | 7 | | |
+  | 2★ | | 88 | 12 | | |
+  | 2½★ | | 80 | 19 | 1 | |
+  | 3★ | | 70 | 28 | 2 | |
+  | 3½★ | | 60 | 37 | 3 | |
+  | 4★ | | 50 | 45 | 4.9 | 0.1 |
+  | 4½★ | | 40 | 52 | 7.8 | 0.2 |
+  | 5★ | | 30 | 58 | 11.5 | 0.5 |
 
 ## Consequences
 
