@@ -35,6 +35,7 @@ The combat pass (D-0293) left the ability mod list open, to be designed with the
 - **Conversion also turns damage into damage over time**: to Bleed, Poison and the like, as well as to another damage type.
 - **The answers are one answer for each enemy category**, made later with the enemy design.
 - **No damage over time** (designer, 2026-10-30: "hmm actually dots cause unnecessary complexity i think. remove it."): no Bleed, Poison or the like, on conversions or anywhere else. Conversion turns damage into another damage type only.
+- **+10% crit chance is a mod** (designer, 2026-10-30: "i want to add: +10% crit chance"), so v5 fights have crits. Claude: at a ×2 crit it is +10% damage on average, a pure mod; the base crit chance and multiplier are balance.
 - **Leech (heal 10% of the damage dealt) is a pure mod.** Healing stays rare: 10% of the damage is far below any foe's damage.
 - **The ability and enemy designs are made together**, so that certain abilities beat certain enemy types: area attacks beat swarms.
 
