@@ -497,7 +497,9 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **Each tier names its upgrade; the Library settled** (designer, 2026-11-01: "so for each, you should ALSO specify what the upgrade name is eg \"map room\" or something", then on Claude's table: "ok its fine. next"):
 - **Every tier is a named upgrade that unlocks its slot and its toggle.**
-- **Library:** 1 Reading Room (Scribe, merc or captive); 2 Tome Shelves (relic: Literature, Book; toggle Lamplight: oil); 3 Map Room (relic: Map; toggle Copying: parchment); 4 Archive Vault (relic: Scroll or Tablet; toggle Annals: ink, the scribe writes the company's history). Relic slots are fixed to D-0299's Literature subtypes.
+- **Library:** 1 Reading Room (Scribe, merc or captive); 2 Tome Shelves (relic: Literature; toggle Lamplight: oil); 3 Map Room (relic: Literature; toggle Copying: parchment); 4 Archive Vault (relic: Literature; toggle Annals: ink, the scribe writes the company's history).
+
+**Slots never require a subtype** (designer, 2026-11-01, on the Library's slots fixed to Book, Map, Scroll or Tablet: "i dont like the literature specificying the subtype though. i think in the design we dont want subtyptes to be a requirement" Then: "ok go back to library and fix that"): the Library's relic slots require the Literature Type only, as D-0299 already rules (a slot never requires a subtype; wanting one is an optional bonus).
 
 ## Consequences
 
