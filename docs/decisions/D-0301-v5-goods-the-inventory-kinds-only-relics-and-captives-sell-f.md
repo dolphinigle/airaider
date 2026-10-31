@@ -24,8 +24,16 @@ Before the production chain document (NOW item 7), the designer asked whether go
 
 **Only relics and captives sell for gold** (designer, 2026-11-01: "i think for simplicity we just dont let u sell non (relic, captive) for gold"). Goods, currency, gear and mercs never sell. This narrows D-0291's "only stuffs from quests can be sold for gold": quest goods no longer sell.
 
+**Four of Claude's notes are ruled** (designer, 2026-11-01: "yup agree with those"):
+- **Durable goods** (towels, tableware, drinkware) use the same weekly consumption at a lower rate, standing in for wear.
+- **Each good has a tier:** the lowest need tier that unlocks its recipe. The toggle rule (a tier N toggle consumes goods of tier N or lower, D-0300) reads it.
+- **No storage cap and no spoilage in v5.**
+- **Workshops make goods only;** gear and relics come from drops and forging.
+
+**No quest jumpstart for production** (designer, 2026-11-01: "i think earlier we had this design where we want quests to be the \"first top drop stone\" and then you can start farming stones. this might no longer be needed, now that we have production chains in the game i think. production chain si enoguh complexity for i think?"). Claude agreed. Every good is made at home from the start of its chain; quests no longer give the first unit of a bulk good. This drops D-0291's "quests may give the rare or bulk goods needed to jumpstart a bulk good's production". Quests feed the base through relics, captives, gold and currency. Claude's notes, for the designer's ruling: the tier 5 (postgame) quest-only ingredients (D-0300) are a separate idea and stay open.
+
 ## Consequences
 
 - Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.
 - Farmed goods still trade for each other once a building unlocks it (D-0291); that building is open.
-- Open (Claude's notes, for the designer's ruling): whether currency is a tab of goods or its own list (with selling settled, this is only presentation); durable goods (towels, tableware) as the same weekly consumption at a lower rate; each good's tier as the lowest need tier that unlocks its recipe; no storage cap or spoilage in v5; workshops make goods only, while gear and relics come from drops and forging.
+- Open (Claude's notes, for the designer's ruling): whether currency is a tab of goods or its own list (with selling settled, this is only presentation).
