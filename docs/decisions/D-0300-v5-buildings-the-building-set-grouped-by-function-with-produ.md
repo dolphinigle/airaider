@@ -65,6 +65,11 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - A building can use two skills (the Brewery: Cooking or Alchemy; the Stage: Performance or Roguery).
 - **The Prestige count is open**: about 10 was a suggestion. The Prestige buildings should be the ones that make sense and are interesting for players.
 
+**Prestige buildings all work the same; their mix differs** (designer, 2026-10-31, on Claude's ten Prestige buildings (Trophy Hall, Hall of Heroes, Shrine, Garden, Stage, Colosseum, Zoo, Feast Hall, Library, Monument), each turning something different into Prestige: "keep: Library, Garden, Zoo, Stage, Colosseum, there are excellent. the \"turns this into prestige\" part unsure if necessary, i think for v5 can just keep it simple and all behave the same, has an upgrade tree, and can assign worker/relics to it. the TOTAL prestige from each building if its maxed out should be the same, but the way of achieveing it should vary somewhat. e.g some rooms are relic heavy, some are worker heavy, some are upgrade heavy. propose more."):
+- **Kept: Library, Garden, Zoo, Stage, Colosseum.** The Trophy Hall, Hall of Heroes, Shrine, Feast Hall and Monument were not kept.
+- **Every Prestige building works the same way in v5:** an upgrade tree, plus workers and relics assigned to it. No special conversion rule.
+- **Every Prestige building gives the same total Prestige when maxed.** They differ in how they get there: some are relic-heavy, some worker-heavy, some upgrade-heavy.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
