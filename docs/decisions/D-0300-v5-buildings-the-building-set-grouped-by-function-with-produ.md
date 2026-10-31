@@ -455,6 +455,8 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 
 **The Colosseum is captive slots only** (designer, 2026-11-01, on Claude's Colosseum (two fighters, two trophy relics): "colosseum should just be two/three captive slots"): two or three captive fighter slots, no mercs and no relics.
 
+**The Colosseum's tiers** (designer, 2026-11-01, on Claude's draft: "sounds good. next"): 1 Sand pit (a captive fighter), 2 Second gate (a captive fighter), 3 Grandstand (a captive fighter); fighters consume bandages. 4 Beast fights: an upgrade with no slot, with meat as its ongoing cost. 5 postgame, to be designed.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
