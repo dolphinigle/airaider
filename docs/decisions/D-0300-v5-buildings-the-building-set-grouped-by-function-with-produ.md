@@ -269,6 +269,16 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 - **The Mess Hall is a Food unlock at tier 3** (Claude's pick of the two options), beside Meal. It is a room that only raises Morale, and food is served without it.
 - Honey from a Garden apiary upgrade stays Claude's draft.
 
+Claude's draft, for the designer's ruling: **the Drink tiers.**
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Water | (none) | a Well |
+| 2 (→14) | Beer · Cider · Tea | grain · fruit · herbs | Kitchen (Brewery) · Garden orchard + Brewery · Herb Gatherer + Kitchen |
+| 3 (→18) | Wine · Mead · Cellar (a room; only raises Morale) | grapes · honey | Garden vineyard + Brewery · Garden apiary + Brewery |
+| 4 (→20) | Spirits · Liqueur · Glassware | beer or wine · spirits + fruit + honey · glass | Alchemy Lab (Still) · Alchemy Lab · Workshop (kiln upgrade; sand from the Quarry) |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
