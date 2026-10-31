@@ -331,6 +331,8 @@ Claude's draft, for the designer's ruling:
 - **Food is goods inside Keep**, not a separate score.
 - **Each dread consumes 2× one merc need, so a captive's upkeep is 2/3 of a merc's** (designer, 2026-10-31: "ok 2/3 works too. lets just keep that for now."). This replaces the 0.75 target. It fits, since each dread is "wider" (about 7 goods, like a need).
 
+**Rope, switch and stocks are removed from Discipline** (designer, 2026-11-01, on the production chain page: "remove switch, stocks, rope, i dont think they were designed yet?"). The Discipline list was Claude's first draft. Discipline is now whip, iron shackles, branding iron and cages; Keep is gruel, water, rags, scraps and laudanum (D-0300 has the removals). Both lists stay a first draft.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).

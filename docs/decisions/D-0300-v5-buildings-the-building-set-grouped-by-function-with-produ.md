@@ -578,6 +578,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Glassware and prosthetics move to the Smithy** (designer, 2026-11-01: "move glassware and prosthetics to smithy"). The Smithy's furnace melts sand into glassware; prosthetics are wood or steel, both made there.
 
+**Wooden tableware and wooden drinkware are one good** (designer, 2026-11-01: "combine wooden tableware and wooden drinkware"). Claude's notes, for the designer's ruling: it keeps the name wooden tableware and counts in both Food tier 2 and Drink tier 2, as fine clothes serve both Clothing and the Theatre.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
