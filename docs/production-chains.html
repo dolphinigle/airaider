@@ -205,7 +205,7 @@ const MAKE = [
     ["bandages", [["linen"]]]]],
   ["Smithy", "Smithing · metal", [
     ["iron", [["iron ore"]]], ["steel", [["iron", "coal"]]],
-    ["razors", [["steel"]]], ["steel tableware", [["steel"]]], ["jewelry", [["silver"], ["gems"]]],
+    ["steel tableware", [["steel"]]], ["jewelry", [["silver"], ["gems"]]],
     ["iron tools", [["iron"]]], ["steel tools", [["steel"]], "also the Infirmary's surgery"], ["glassware", [["sand"]], "furnace"], ["prosthetics", [["wood"], ["steel"]]], ["blunted arms", [["steel"]], "worn out weekly"],
     ["cages", [["iron"]]]]],
   ["Alchemy Lab", "Alchemy · oils, herbs", [
@@ -226,7 +226,7 @@ const MAKE = [
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
-    3: [["Barber", ["razors"]], ["Steam room", ["stones"]], ["Bath robes", ["bath robes"]]],
+    3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Steam room", ["stones"]], ["Bath robes", ["bath robes"]]],
     4: [["Massage", ["massage oil"]], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Wooden tableware", ["wooden tableware"]], ["Mess Hall", []]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Dairy products", ["dairy products"]]],

@@ -588,6 +588,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Steel is iron + coal** (designer, 2026-11-01: "steel should be iron + coal"), smelted at the Smithy.
 
+**Razors are removed; the Barber uses iron tools or steel tools** (designer, 2026-11-01: "remove razors. use either iron tool or steel tool"). Hygiene tier 3's Barber consumes either tool good (alternatives, as with every recipe).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
