@@ -275,6 +275,13 @@ Restraint · Cage
 - **Traits as requirements come later.**
 - Next: who decides each slot (its kind, requirement and wants).
 
+**The AI picks slot wants and requirements from the player's theme; the engine seeds the mandatory ones** (designer, 2026-10-31, on Claude's proposal that each building's design fix its slots and the AI only pick trait wants: "first start with this: i think we want AI to be the one picking what are the wants/requirements for the slots, with engine slotting some mandatory ones at start. this is based on the \"theme\" (text instruction) the player writes. for example i can theme my kitchen to be \"bakery\"."):
+- **The theme is free text the player writes** ("bakery" for a Kitchen).
+- **The engine places the mandatory parts first**: the building's core (a Kitchen always has a Cook slot that wants Skill: Cooking).
+- **The AI picks the rest of the wants and requirements from the theme.**
+
+Claude's notes, for the designer's ruling: the AI picks from engine deals, never freely (findings: AI picks from engine deals, E-0011; left free it collapses, E-0013), and the engine adds one random want (E-0030). Without the AI, the engine's deal stands.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
