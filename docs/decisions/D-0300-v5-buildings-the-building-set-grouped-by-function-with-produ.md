@@ -209,6 +209,12 @@ Lv 20 is the soft level cap from the XP design side (designer, 2026-10-31: "20 i
 
 - Tier 3 attendants are worker slots, likely for captives.
 
+**Three goods per tier; tier 1 has one, as the intro tier** (designer, 2026-10-31: "hmm we wkinda want 3 per tier though. pls suggest something for tier 3 and 4." Then: "tier one only one is fine because tier 1 is the intro tier btw").
+
+Claude's draft, for the designer's ruling, for the third good:
+- Tier 3: **Herbal bath** (dried herbs from the Herb Gatherer), or Laundry (soap, plus an attendant; ties to Clothing), or Cold plunge (ice).
+- Tier 4: **Perfume** (flower oil + spirits from the Alchemy Lab and Brewery), or Bath salts (salt from the Mine → scented), or Manicurist (an attendant).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
