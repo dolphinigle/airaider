@@ -439,6 +439,12 @@ Claude's notes, for the designer's ruling: jumping around stays balanced if (1) 
 
 Claude's notes, for the designer's ruling: scribes consume the parchment and ink; the Head Librarian tends the Library's relics. The same shape could be the template for every Prestige building: one merc head (the skilled, merc-only job that E-0028 asked for), then upgrades that each add a worker slot open to mercs or captives.
 
+**One slot per tier; endgame roster 10–15 mercs and 10–15 captives** (designer, 2026-11-01, on Claude's Library with a scribe slot and a relic slot per tier: "i think thats too much. at MOST one relic or captive slot at each tier i think, so total is 4 per building. otherwise its just too much i think esp captives because i think target is like 10-15 mercs and 5-10 captives at end or something" Then: "ok maybe 10-15 mercs and 10-15 captives"):
+- **Each Prestige building tier adds at most one slot, a worker or a relic:** four per building.
+- **The endgame roster target is 10–15 mercs and 10–15 captives.**
+
+Claude's notes, for the designer's ruling: eight Prestige buildings at four slots each is 32 slots, and eight heads would be merc-only. Add the Morale services, the workshops and the raw-material buildings, and the base has far more jobs than its 20–30 people, especially with a squad away on quests. That can be the intended choice (the player can't staff everything, as with the needs), but the balance pass needs a slot budget against the roster.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
