@@ -461,7 +461,9 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 - **Tier 1 of every Prestige building consumes nothing.** Consumption starts at tier 2, as an upgrade that makes the existing workers consume an input for more Prestige.
 - **Library:** 1 Scribe (merc or captive); 2 Tome shelf (relic) + Copying (the scribe consumes parchment and ink); 3 Map room (relic); 4 Archive vault (relic).
 - **Colosseum:** 1 Sand pit (a captive fighter, bare-fisted); 2 Second gate (a captive fighter) + Armed bouts (fighters consume bandages); 3 Grandstand (a captive fighter); 4 Beast fights (meat, ongoing).
-- **Salon:** 1 Parlor (a Host: merc, Performance or Negotiation); 2 Music corner (a Musician: merc or captive, Performance) + Wine service (consumes wine); 3 Card table (a Courtier: merc or captive, Roguery; consumes fine meals); 4 Portrait wall (a relic). The host is merc-only; wine and fine meals compete with the Morale needs.
+- **Salon:** 1 Parlor (a Host: merc, Performance or Negotiation); 2 Music corner (a Musician: merc or captive, Performance); 3 Card table (a Courtier: merc or captive, Roguery) + Wine service (wine); 4 Portrait wall (a relic) + Banquet (fine meals). The host is merc-only; wine and fine meals compete with the Morale needs.
+
+**A Prestige tier consumes goods of its own tier or lower** (designer, 2026-11-01, on the Salon's wine at tier 2: "esp. since wine/fine meals are tier 3 products"). Claude's reading: a Prestige building's tier N consumes only goods from the needs' tier N or below; wine (Drink tier 3) moves to the Salon's tier 3, fine meals (Food tier 4) to its tier 4. The Colosseum fits (bandages: Medicine tier 2; meat: Food tier 2). The Library's parchment and ink need a tier of 2 or lower when the Resource production pass sets the material tiers.
 
 ## Consequences
 
