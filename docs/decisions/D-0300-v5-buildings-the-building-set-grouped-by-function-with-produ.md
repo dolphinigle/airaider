@@ -598,6 +598,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Blunted arms become practice weapons, made from wood + iron** (designer, 2026-11-01: "change blunted arms: its made from wood and iron. change its name to practice weapons"). They serve the Colosseum's tier 3 Armed Bouts and Discipline tier 3 (D-0299). Claude's notes, for the designer's ruling: still made at the Smithy.
 
+**Prosthetics stop being a good; Medicine uses the tools** (designer, 2026-11-01: "remove prosthetics. change the medicine need to steel tools for prosthetics at t4 and iron tools for t3 instead"). Medicine tier 3's surgery consumes iron tools; tier 4's prosthetics (now a service) consume steel tools.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
