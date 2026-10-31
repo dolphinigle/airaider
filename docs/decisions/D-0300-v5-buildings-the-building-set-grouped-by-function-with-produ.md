@@ -135,7 +135,11 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 - **The player sets each merc's access:** a checkbox per merc per good (as Song of Syx's access menu).
 - **Access is a UI matter: a tab per need** (designer, 2026-10-31, on Claude's worry about ~700 checkboxes: "eh its fine thats just ui thing, probably just make it a TAB for each need."). Claude's defaults: everything on until restricted; a shortage order decides who gets goods first.
 
+**Terror next, before the goods** (designer, 2026-10-31: "ok recor dna dsave, then prepare for /compact. after this, we want to design terror first before we delve more into the food tiers etc."): Terror (the captives' Morale, D-0299) is designed next; each need's goods come after.
+
 ## Consequences
 
-- Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
+- Open, Morale: whether bedroom relics are an exception to consumption (a Rest score) or a multiplier; whether captives have needs (Claude: no, only Terror); chain length in v5 (Claude: 3 steps at most); each need's goods (after Terror).
+- Open, Prestige: which of Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza to keep.
+- Open, Resource production and Quest buildings; material tiers (Claude: wood → stone → iron → a quest-only rare material); sub-buildings (Claude: none but the Dormitory); each building's upgrade tree and Fixed/Asked slot table (D-0299).
 
