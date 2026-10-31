@@ -99,7 +99,7 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 |---|---|---|
 | Element | Fiery | fire |
 | Element | Icy | ice |
-| Element | Stormy (Claude, for Lightning) | lightning |
+| Element | Thunder | thunder |
 | Element | Holy | holy light |
 | Element | Dark | dark magic |
 | Race | Wolfkin | wolf-folk |
@@ -112,6 +112,12 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 | Race | Eastern | Japanese |
 | Race | Southern | African |
 | — | Ornate | ornate |
+
+**The global list is closed** (designer, 2026-10-31, on Claude's candidates Ancient, Gilded, Grim, Martial, Natural and an Ornate/Rustic pair: "pick at most one not pick one. change to thunder, lightning is ambiguous with \"emits light\". gilded is too close to ornate. martial is completely unclear. natural is probably \"elven\". ok i think these are enough."):
+- **A relic rolls at most one quality from each exclusive group**, and may roll none.
+- **Lightning becomes Thunder**, as both the display name and the AI name, since "lightning" can read as "gives off light".
+- **Dropped:** Gilded (too close to Ornate), Martial (unclear), Natural (Elven covers it).
+- **The global qualities are:** the element group, the race group, Ornate, and Claude's Ancient ("ancient"), Grim ("bones and death") and Rustic ("simple and handmade"). Claude reads "these are enough" as keeping those three. Claude suggests Rustic and Ornate form an exclusive pair.
 
 ## Consequences
 
