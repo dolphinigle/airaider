@@ -610,6 +610,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Massage oil is removed** (designer, 2026-11-01: "remove massage oil, then suggest what t4 hygiene can use instead"). Hygiene tier 4's Massage needs another input (open).
 
+**Bath robes are removed; Hygiene tier 3 consumes cloaks** (designer, 2026-11-01: "remove bath robes, change to cloak").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

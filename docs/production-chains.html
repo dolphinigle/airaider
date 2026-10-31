@@ -198,7 +198,7 @@ const MAKE = [
     ["games", [["wood"], ["parchment"]], "dice or cards"],
     ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"]]],
   ["Tailor", "Tailoring (specific) · cloth", [
-    ["linen", [["flax"]]], ["towels", [["linen"]]], ["bath robes", [["wool"]]],
+    ["linen", [["flax"]]], ["towels", [["linen"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather"]]],
     ["cloak", [["wool"]]], ["belts and clasps", [["leather", "iron"]], "Tailor + Smithy"],
     ["fine clothes", [["linen", "dye"], ["wool", "dye"]]], ["fine boots", [["leather", "steel"]], "Tailor + Smithy"],
@@ -211,7 +211,7 @@ const MAKE = [
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["soap", [["oil", "flowers"]], "maker: Claude's draft", true],
     ["dye", [["flowers", "salt"]], "maker: Claude's draft", true],
-    ["massage oil", [["flowers"]]], ["lotion", [["oil", "herbs"]]], ["salve", [["herbs", "oil"]]],
+    ["lotion", [["oil", "herbs"]]], ["salve", [["herbs", "oil"]]],
     ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["tinctures", [["herbs", "spirits"]]],
     ["medicines", [["herbs", "bandages", "spirits"]]], ["liqueur", [["spirits", "fruit", "honey"]]],
     ["ink", [], "what it is made from is open", true]]],
@@ -226,8 +226,8 @@ const MAKE = [
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
-    3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Steam room", ["stones"]], ["Bath robes", ["bath robes"]]],
-    4: [["Massage", ["massage oil"]], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
+    3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Steam room", ["stones"]], ["Cloaks", ["cloak"]]],
+    4: [["Massage (input open)", []], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Wooden tableware", ["wooden tableware"]], ["Mess Hall", []]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Dairy products", ["dairy products"]]],
     4: [["Sweets", ["sweets"]], ["Fine meal", ["fine meal"]], ["Steel tools (cutlery)", ["steel tools"]]]},
