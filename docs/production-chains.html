@@ -194,7 +194,7 @@ const GATHER = [
 // Workshops: [good, recipes (alternatives), note, flagged]
 const MAKE = [
   ["Workshop", "Crafting · wood", [
-    ["wooden tableware", [["wood"]], "plates and cups; serves Food and Drink"], ["splints", [["wood"]]],
+    ["wooden tableware", [["wood"]], "plates and cups; serves Food and Drink"], ["splints", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"],
     ["games", [["wood"], ["parchment"]], "dice or cards"],
     ["parchment", [], "what it is made from is open", true]]],
   ["Tailor", "Tailoring (specific) · cloth", [
@@ -204,24 +204,24 @@ const MAKE = [
     ["fine clothes", [["linen", "dye"], ["wool", "dye"]]], ["fine boots", [["leather", "steel"]], "Tailor + Smithy"],
     ["bandages", [["linen"]]]]],
   ["Smithy", "Smithing · metal", [
-    ["iron", [["iron ore"]], "one metal or two (iron and steel)? open", true], ["steel", [["iron"]]],
+    ["iron", [["iron ore"]]], ["steel", [["iron"]]],
     ["razors", [["steel"]]], ["steel tableware", [["steel"]]], ["jewelry", [["silver"], ["gems"]]],
-    ["surgical tools", [["steel"]]], ["glassware", [["sand"]], "furnace"], ["prosthetics", [["wood"], ["steel"]]], ["blunted arms", [["steel"]], "worn out weekly"],
-    ["iron shackles", [["iron"]], "Terror draft"], ["branding iron", [["iron"]], "Terror draft"], ["cages", [["iron"]], "Terror draft"]]],
+    ["iron tools", [["iron"]]], ["steel tools", [["steel"]], "also the Infirmary's surgery"], ["glassware", [["sand"]], "furnace"], ["prosthetics", [["wood"], ["steel"]]], ["blunted arms", [["steel"]], "worn out weekly"],
+    ["cages", [["iron"]]]]],
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["soap", [["oil"]], "maker unassigned (the table names only the oil's Farm)", true],
     ["dye", [["flowers"]], "maker unassigned (the table says Tailor, Garden dye)", true],
     ["massage oil", [["flowers"]]], ["lotion", [["oil", "herbs"]]], ["salve", [["herbs", "oil"]]],
     ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["tinctures", [["herbs", "spirits"]]],
     ["medicines", [["herbs", "bandages", "spirits"]]], ["liqueur", [["spirits", "fruit", "honey"]]],
-    ["ink", [], "what it is made from is open", true], ["laudanum", [["herbs", "spirits"]], "poppy removed; Claude's draft: herbs + spirits, or drop it", true]]],
+    ["ink", [], "what it is made from is open", true]]],
   ["Kitchen", "Cooking · food", [
     ["meal", [["vegetables", "meat", "fish"]]], ["fine meal", [["vegetables", "meat", "fish"]], "more of each"],
     ["bread", [["grain"]], "Bakery upgrade"], ["dairy products", [["milk"]]], ["sweets", [["honey", "bread", "dairy products"]]],
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs"]]], ["sweet drinks", [["honey", "milk"]]],
     ["beer", [["grain"]], "Brewery upgrade"], ["wine", [["fruit"]], "Brewery upgrade"],
-    ["gruel", [["grain"]], "Terror draft"], ["scraps", [], "Terror draft; a by-product of cooking?", true]]],
-  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"]]],
+    ["gruel", [["grain"]]]]],
+  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience scrolls", [["parchment"]], "a Dark magic slot"]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -238,14 +238,20 @@ const NEEDS = {
     3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Laundry soap", ["soap"]]],
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
   Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Infirmary", []], ["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["splints"]]],
-    3: [["Tinctures", ["tinctures"]], ["Surgery", ["surgical tools"]], ["Spirits", ["spirits"]]],
+    3: [["Tinctures", ["tinctures"]], ["Surgery", ["steel tools"]], ["Spirits", ["spirits"]]],
     4: [["Medicines", ["medicines"]], ["Healing scrolls", ["healing scrolls"]], ["Prosthetics", ["prosthetics"]]]},
   Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", ["bandages"]]],
     4: [["Theatre", ["fine clothes"]], ["Magicians", []]]},
 };
 const TERROR = {
-  Discipline: ["iron shackles", "branding iron", "cages"],
-  Keep: ["gruel", "water", "scraps", "laudanum"],
+  Keep: {1: [["Gruel", ["gruel"]], ["Water", ["water"]]],
+    2: [["Basic clothes", ["basic clothes"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]], ["Captives' Yard", []]],
+    3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Towels", ["towels"]], ["Wooden tableware", ["wooden tableware"]], ["Yard bath", ["wood"]]],
+    4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Tinctures", ["tinctures"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
+  Discipline: {1: [["Torture Chamber", []], ["Captive master", []], ["Rope", ["rope"]]],
+    2: [["Upgrade", []], ["Relic slot", []], ["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
+    3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Blunted arms", ["blunted arms"]], ["Cages", ["cages"]]],
+    4: [["Upgrade", []], ["Relic slot", []], ["Obedience scrolls", ["obedience scrolls"]], ["Steel tools", ["steel tools"]]]},
 };
 const PRESTIGE = {
   Library: {2: ["Lamplight", "oil"], 3: ["Copying", "parchment"], 4: ["Annals", "ink"]},
@@ -267,7 +273,7 @@ const missing = new Set();
 const use = (g, u) => { const x = goods.get(g); if (!x) { missing.add(g); return; } x.users.push(u); };
 for (const [need, tiers] of Object.entries(NEEDS)) for (const [t, items] of Object.entries(tiers))
   items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Morale", owner: need, tier: +t, label})));
-for (const [dread, gs] of Object.entries(TERROR)) gs.forEach(g => use(g, {kind: "Terror", owner: dread, tier: null, label: g}));
+for (const [dread, tiers] of Object.entries(TERROR)) for (const [t, items] of Object.entries(tiers)) items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Terror", owner: dread, tier: +t, label})));
 for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) use(g, {kind: "Prestige", owner: b, tier: +t, label});
 for (const x of goods.values()) x.recipes.flat().forEach(i => { const y = goods.get(i); if (!y) missing.add(i); else if (!y.feeds.includes(x.name)) y.feeds.push(x.name); });
 
@@ -275,7 +281,7 @@ const memo = {};
 function needTier(n, seen = new Set()) { // lowest Morale tier that uses it, directly or through what it feeds
   if (n in memo) return memo[n]; if (seen.has(n)) return null; seen.add(n);
   const x = goods.get(n); let t = null;
-  x.users.filter(u => u.kind === "Morale").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
+  x.users.filter(u => u.kind !== "Prestige").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
   x.feeds.forEach(f => { const ft = needTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
   return memo[n] = t;
 }
@@ -326,9 +332,10 @@ const ng = el("div", "need-grid");
 for (const [need, tiers] of Object.entries(NEEDS)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${need}</h3><small>T5 postgame</small>`));
   for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); ng.append(c); }
 cc.append(ng);
-cc.append(el("div", "sub", "Terror · two dreads (placeholder goods, not designed yet)"));
+cc.append(el("div", "sub", "Terror · two dreads, each tier twice as wide"));
 const tg = el("div", "pres-grid");
-for (const [d, gs] of Object.entries(TERROR)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${d}</h3><small>cheap → rare</small>`)); c.append(trow("", gs.map(g => [g, [g]]))); tg.append(c); }
+for (const [d, tiers] of Object.entries(TERROR)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${d}</h3><small>${d === "Keep" ? "the body" : "the Torture Chamber"}</small>`));
+  for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); tg.append(c); }
 cc.append(tg);
 cc.append(el("div", "sub", "Prestige · toggles"));
 const pg = el("div", "pres-grid");
@@ -338,7 +345,7 @@ cc.append(pg);
 
 // table
 const tbody = document.getElementById("tbody");
-const userText = u => u.kind === "Morale" ? `${u.owner} T${u.tier} · ${u.label}` : u.kind === "Terror" ? `Terror · ${u.owner}` : `${u.owner} T${u.tier} · ${u.label}`;
+const userText = u => u.kind === "Morale" ? `${u.owner} T${u.tier} · ${u.label}` : u.kind === "Terror" ? `${u.owner} T${u.tier} · ${u.label}` : `${u.owner} T${u.tier} · ${u.label}`;
 const recText = x => x.recipes.length ? x.recipes.map(r => r.join(" + ")).join(" <span class=muted>or</span> ") : (x.raw ? "<span class=muted>gathered</span>" : "<span class=note>open</span>");
 const order = [...GATHER.map(g => g[0]), ...MAKE.map(m => m[0])];
 let filter = "all", q = "";
@@ -402,10 +409,9 @@ pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join
 pts.push({text: "Fix Garden → Farm in the Morale tables (the Farm is the raw source; the Garden is Prestige only).", goods: ["fruit", "honey", "flowers"]});
 pts.push({text: "Makers not assigned yet.", goods: ["soap", "dye"]});
 pts.push({text: "Garden T4 Rich Soil consumed mineral mud, now salt; salt spoils soil. It needs another good.", goods: ["salt"]});
-pts.push({text: "Inputs not decided yet. Parchment must stay tier 3 or lower (it is T2 here, through games).", goods: ["parchment", "ink", "scraps"]});
+pts.push({text: "Inputs not decided yet. Parchment must stay tier 3 or lower (it is T2 here, through games).", goods: ["parchment", "ink"]});
 pts.push({text: "Prestige-only goods: no need uses them, so their tier comes from the toggle (shown as P).", goods: prestigeOnly});
-pts.push({text: "Metal: one good or two (iron and steel)? The Mine's ore is implied, never named.", goods: ["iron ore", "iron", "steel"]});
-pts.push({text: "Terror goods are not designed yet; these are placeholders (designer).", goods: [...TERROR.Discipline, ...TERROR.Keep.filter(g => g !== "water")]});
+pts.push({text: "The Mine's ore is implied by the Smithy, never named in the records.", goods: ["iron ore"]});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
 if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
 pts.push({text: "Tier 5 (postgame) luxury goods are to be designed for every need and building.", goods: []});

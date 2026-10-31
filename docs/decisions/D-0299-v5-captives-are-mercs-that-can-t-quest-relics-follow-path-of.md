@@ -370,6 +370,13 @@ Claude's draft, for the designer's ruling:
 - **Discipline follows the building shape (D-0300):** one room, an upgrade each tier, at most one slot per upgrade, plus the goods it consumes.
 - Claude's notes, for the designer's ruling: the captive master is the Overseer (above: a merc job that adds XP to captives); the relic slots take the Restraint Type; the room and upgrade names are open; "tools" reads as iron tools from the Smithy (tier 3, before steel tools at tier 4); obedience scrolls are parchment at the Magic Workshop, as healing scrolls are; Discipline holds 17 items against Keep's 20 and the six-per-tier target.
 
+**The Torture Chamber; iron tools and steel tools are goods** (designer, 2026-11-01, on Claude's names (Breaking Room, Strongroom, Deep Cellar, Black Vault; the Overseer), tools, scrolls and width notes: "uhh all bad name, just use Torture Chamber for now then. yes we want iron toolsa nd steel tools as goods. 3 yes. 4. its fine, to balance it youc an play with the room upgrades."):
+- **Discipline's room is the Torture Chamber** for now; Claude's upgrade names and the Overseer name are rejected, so the merc slot stays "captive master" as a working name.
+- **Iron tools and steel tools are goods,** made at the Smithy. The Infirmary's surgery consumes the same steel tools (D-0300).
+- **Obedience scrolls are parchment worked in the Magic Workshop's Dark magic slot,** as healing scrolls are in its Holy slot.
+- **Discipline's width stays as it is** (17 items against Keep's 20); the balance pass tunes it through the room's upgrades.
+- The placeholder goods (iron shackles, branding iron, scraps, laudanum) are gone; rope comes back as a Discipline tier 1 good. Claude's notes, for the designer's ruling: rope is made at the Workshop from flax.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
