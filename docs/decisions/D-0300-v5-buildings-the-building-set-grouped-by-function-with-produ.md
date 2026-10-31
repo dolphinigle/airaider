@@ -165,6 +165,18 @@ Claude's draft, for the designer's ruling: the Hygiene Prestige tree as the benc
 
 Claude's notes, for the designer's ruling: these are the balancing pass's anchor rows. Morale stays one total, so a player who specializes reaches the same level by going deeper in fewer needs (specialize or spread both work). Tier 4 is then the postgame tier, so no separate postgame good is needed.
 
+**Five tiers per need; tier 5 is the postgame** (designer, 2026-10-31, on Claude's Hygiene redraft of four tiers plus a postgame row: "ok 5 tier like what you have looks better, lets do that"). This replaces "four tiers per need". Hygiene, as drafted:
+
+| Tier | Goods (resources allowed) |
+|---|---|
+| 1 | Hot bath (wood → charcoal), Towels (rough → fine linen) |
+| 2 | Soap (plant → flower oil), Barber (iron → steel razors) |
+| 3 | Steam room (hot stones + the bath's fuel) |
+| 4 | Bath salts (rock → scented salts) |
+| 5 (postgame) | Hot spring (a quest-only resource, absurdly hard) |
+
+Claude's notes, for the designer's ruling: the level anchors become tier 1 → Lv 7, 2 → 13, 3 → 19, 4 → 25 (the same six-level step), and 5 → unlimited. Tooth powder is dropped.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
