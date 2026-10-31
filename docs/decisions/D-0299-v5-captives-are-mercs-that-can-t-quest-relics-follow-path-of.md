@@ -213,6 +213,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Light joins the Furniture subtypes** (designer, on Claude's sort of RimWorld's furniture: "add: light."): standing lamp, torch stand, brazier, candelabra.
 - **Furniture's subtypes are done:** Bed, Seat, Table, Storage, Workbench, Light. Claude also offered Game table, Altar and Coffin (from RimWorld) and Bath (from The Sims); the designer passed on them ("no. ok save it.").
 - **Tool has no subtype** (designer, 2026-10-31, on Claude's view: "sounds good. whats next."): a Tool's one skill already says what it is (Skill: Mining is a pick), so the AI names it from the skill and the seed list. Furniture needs subtypes because its skill is optional.
+- **Book becomes Readable** (designer, 2026-10-31, on Claude's Book draft (one skill, battle and magic skills allowed, subtypes Scroll, Codex, Map, Journal): "nah we dont want the extra ones. subtype: i think instead change book to \"readable\" then subtypes can be: book, scroll, map. any other?"): the Type is **Readable**, with subtypes **Book, Scroll, Map**. Claude reads "the extra ones" as the battle and magic skills: a Readable rolls the 18 non-battle skills, like Furniture and Tool.
 - **Toys and the like are Baubles** (designer: "toys etc fall into baubles right"; Claude agreed): small things held or kept, such as toys, dice, trinkets and keepsakes.
 
 ## Consequences
