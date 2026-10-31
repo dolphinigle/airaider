@@ -59,6 +59,13 @@ The designer (2026-10-31): "ok test what rooms want furniture, and what kind of 
 - **The race's Style wins 8 of 8 times** when it is dealt, so a bedroom's Style is just the race and the two other Styles are noise. Classical and Gothic, which have no race, never come up.
 - **Craftsmanship takes Sturdy's place as the safe pick** (5 of 8). A small deal also forces weak fits: Mara's Icy "hard nature" and Brann's Dark "intimidating side".
 
+**Round 3, skill qualities on Furniture** (`samples/skill-furniture-haiku.txt`). The designer (2026-10-31): "ok try see if it makes sense. especially some of them like intimidation, does an intimidation furniture make sense for example. check one by one with ai if u need." A Haiku agent (game-AI stand-in) was asked, for each of the 32 skills, to invent one piece of furniture useful for "Skill: X", or answer NONE.
+- **The first prompt said "name one Furniture relic"; Haiku answered NONE for all 32** ("no relic list was given"). A cheap model reads "name" as "look up". "Invent" fixed it.
+- **Haiku never answered NONE**, and to do it it stretched "furniture" to forges, firepits, pens, chalk circles, training dummies, archery butts and a lightning rod. Claude's reading of which answers are truly Furniture:
+  - **Real Furniture (12):** Construction (plans table), Crafting (workbench), Negotiation (ledger desk), Leadership (war table), Lore (bookshelf), Doctor (surgery table), Alchemy (reagent shelf), Artistry (easel), Cooking (butcher's block or stove, borderline), Performance (stage), Mining (ore sorting table, weak), Animal Companion (a pet's bed, weak).
+  - **Another Type:** Intimidation (a trophy wall: Trophy), Smithing (anvil and forge: Tool), Nature (planter: Plant or Tool), Roguery (lock board: Tool), Unarmed (mat: Decor or textile).
+  - **Not a relic:** Athletics, Survival, Animal Handling, and the 8 weapon skills (training gear and fixtures). The 5 magic skills got a focus (brazier, altar, circle), which "Enchanted: X" already covers.
+
 **Rooms that want Furniture** (pen and paper):
 
 | Room | What furniture | Wants (building's own) | Theme |
@@ -77,3 +84,5 @@ The designer (2026-10-31): "ok test what rooms want furniture, and what kind of 
 ## Verdict
 
 The qualities read clearly to the game model with no context, and the reasons come from the card, so a bedroom's wants can come from the merc. Two problems: **the AI takes the safe, generic quality** (Sturdy, then Craftsmanship) whatever the card, and **it always takes the race's Style** when it is offered. Claude's proposal, for the designer: the AI picks the Style and one quality; the engine adds **one random quality** (the E-0030 rule, which made the hook there); the race's Style is dealt about half the time, so Classical and Gothic tastes appear; and the work qualities (Sturdy, Craftsmanship) belong to work rooms, not bedrooms.
+
+**Round 3:** a model invents a sensible piece for any skill on any Type, so the AI can't be the filter: **the engine decides which skill qualities a Type can roll** (like Type-specific qualities). Furniture fits about 10 of the 32 skills.
