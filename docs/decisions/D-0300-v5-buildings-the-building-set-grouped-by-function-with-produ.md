@@ -122,6 +122,7 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 Claude's note on tier count (for the designer's ruling): 10 tiers a need works only if higher tiers are recipes from goods already made (Food: vegetables, meat, bread, stew, ... feast), not 60 new raw goods. Plan 10 on paper; build 1–5 in v5.
 
 **The player picks: specialize or spread, both viable** (designer, 2026-10-31: "the game design goal is that you have to pick, like in song of syx. you can overspecialize or spread out, both shoudl work."): the player cannot fill every need's every tier, so they choose. Going deep in a few needs and going shallow across many must both work.
+- **Prestige leans toward spreading without locking it in** (designer, same exchange: "but the game prestige value will naturally lean towards spreading, but it doesnt LOCk you into it."): spreading earns more Prestige, but a specialist is never shut out.
 
 ## Consequences
 
