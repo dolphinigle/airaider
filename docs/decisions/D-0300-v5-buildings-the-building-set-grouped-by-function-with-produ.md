@@ -110,6 +110,10 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 - **Race preferences** (each race weights goods differently) **are shelved until after v5.**
 - **Entertainment can burn gold** (a Gambling Den).
 
+**Faith after v5; no Luxury need** (designer, 2026-10-31, on Claude's candidates Warmth, Faith, Luxury and Burial: "faith is after v5 but good idea. its too coplex. luxury i think we dont need, the other needs naturally will go into luxury."):
+- **Faith is shelved until after v5** (too complex for now).
+- **There is no Luxury need:** each need's top tier is its luxury.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
