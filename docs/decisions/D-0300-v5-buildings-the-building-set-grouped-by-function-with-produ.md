@@ -556,6 +556,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 - **A Magic Workshop makes ice and healing scrolls,** through magic worker slots (Ice for ice, Holy for scrolls). It replaces the Icemaker and the unplaced Holy magic slot, so the Icemaker's placement is settled.
 - Claude's notes, for the designer's ruling: fish loses its maker. Either the Hunter's Lodge gets a fishing upgrade (Food tier 2 and the meal recipe keep fish), or fish is dropped (Food tier 2 becomes meat, wooden tableware and the Mess Hall; a meal is vegetables + meat). The Magic Workshop's name is open.
 
+**The Woodcutter and the Well merge** (designer, 2026-11-01: "merge woodcutter and well, both are athletics. what do you suggest to name it? unclear if sand and mineral mud should go there too."). One Athletics building yields wood, charcoal (kiln) and water. Claude's notes, for the designer's ruling: name it the **Work Yard** (plain labor: chopping, hauling, drawing water; Labor Camp is the grimmer option, fitting captive workers). Sand and mineral mud move there too: both are dug with a shovel, not mined, and mud sits by water. The Mine keeps ore, silver, gems and hot stones.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
