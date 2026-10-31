@@ -185,8 +185,8 @@ const GATHER = [
   ["Farm", "Nature", [
     ["vegetables"], ["grain"], ["flax"], ["oil", "seed press upgrade"],
     ["fruit", "orchard; the Morale tables still say Garden", true],
-    ["honey", "apiary; the Morale tables still say Garden", true], ["flowers", "the Morale tables still say Garden", true]]],
-  ["Pasture", "Animal Handling", [["milk"], ["wool"], ["meat"], ["hides"], ["fertilizer"], ["beasts", "live animals, moved from the Hunter's Lodge"]]],
+    ["flowers", "the Morale tables still say Garden", true]]],
+  ["Pasture", "Animal Handling", [["milk"], ["wool"], ["honey", "beehives"], ["meat"], ["hides"], ["fertilizer"], ["beasts", "live animals, moved from the Hunter's Lodge"]]],
   ["Hunter's Lodge", "Survival", [["meat"], ["hides"], ["herbs", "herb gathering upgrade (the Herb Gatherer folded in)"], ["fish", "fishing upgrade (the Fishery folded in)"]]],
   ["Work Yard", "Athletics · Woodcutter + Well", [["wood"], ["water"], ["sand"]]],
   ["Mine", "Mining · Quarry merged in", [["iron ore", "implied by the Smithy; not named in the records", true], ["silver"], ["gems"], ["coal", "replaces charcoal"], ["salt", "was mineral mud"], ["stones", "was hot stones"]]],
@@ -406,7 +406,7 @@ for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of
   const nt = needTier(g); if (nt != null && nt > +t) viol.push(`${b} T${t} ${label}: ${g} is T${nt}`); }
 const prestigeOnly = [...goods.values()].filter(x => needTier(x.name) == null && x.users.some(u => u.kind === "Prestige")).map(x => x.name);
 pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join("; ") : "Tier rule holds: every Prestige toggle consumes goods of its own tier or lower.", goods: []});
-pts.push({text: "Fix Garden → Farm in the Morale tables (the Farm is the raw source; the Garden is Prestige only).", goods: ["fruit", "honey", "flowers"]});
+pts.push({text: "Fix Garden → Farm in the Morale tables (the Farm is the raw source; the Garden is Prestige only).", goods: ["fruit", "flowers"]});
 pts.push({text: "Makers not assigned yet.", goods: ["soap", "dye"]});
 pts.push({text: "Garden T4 Rich Soil consumed mineral mud, now salt; salt spoils soil. It needs another good.", goods: ["salt"]});
 pts.push({text: "Inputs not decided yet. Parchment must stay tier 3 or lower (it is T2 here, through games).", goods: ["parchment", "ink"]});
