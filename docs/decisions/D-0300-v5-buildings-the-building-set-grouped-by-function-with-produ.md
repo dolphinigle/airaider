@@ -181,6 +181,16 @@ Claude's notes, for the designer's ruling: the level anchors become tier 1 → L
 
 Claude's draft, for the designer's ruling, with shrinking steps (+5, +4, +3): tier 1 → Lv 9, 2 → 14, 3 → 18, 4 → 21, 5 → unlimited. This replaces Claude's earlier six-level step.
 
+**Level anchors: 9, 14, 18, 20** (designer, 2026-10-31: "i propose 9, 14, 18, 20"). This replaces Claude's 21 for tier 4.
+
+| Every need filled through | Morale enough for |
+|---|---|
+| Tier 1 | Lv 9 |
+| Tier 2 | Lv 14 |
+| Tier 3 | Lv 18 |
+| Tier 4 | Lv 20 |
+| Tier 5 (postgame) | unlimited levels |
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
