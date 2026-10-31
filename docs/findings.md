@@ -112,6 +112,7 @@ Rules:
 - **A retreat that forfeits the whole reward is never chosen** (E-0027)
 - **Checks with talent bonus 2x star against DC 6+2d pass 94%: too easy to ask anything of the squad** (E-0028)
 - **Skill stars as the merc's star plus a narrow offset (−1 to +1½): a 1★ merc never holds a 3★ skill, so a low star is an auto-dismiss again; a distribution tilted by the merc's star gives 26%** (E-0030)
+- **The AI picking a merc's bedroom wants takes the safe, generic quality (Sturdy 6/8, then Craftsmanship 5/8) and always the race's Style when dealt (8/8); same safe-pick pattern as merc skills** (E-0031)
 
 ## Open
 
