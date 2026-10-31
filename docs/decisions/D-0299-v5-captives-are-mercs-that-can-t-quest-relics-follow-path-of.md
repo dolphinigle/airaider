@@ -211,6 +211,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Furniture subtypes:** Bed, Seat, Table, Storage, Workbench.
 - **Restraint is a separate Type, later** (stocks, cages, chains for cells).
 - **Light joins the Furniture subtypes** (designer, on Claude's sort of RimWorld's furniture: "add: light."): standing lamp, torch stand, brazier, candelabra.
+- **Furniture's subtypes are done:** Bed, Seat, Table, Storage, Workbench, Light. Claude also offered Game table, Altar and Coffin (from RimWorld) and Bath (from The Sims); the designer passed on them ("no. ok save it.").
 - **Toys and the like are Baubles** (designer: "toys etc fall into baubles right"; Claude agreed): small things held or kept, such as toys, dice, trinkets and keepsakes.
 
 ## Consequences
