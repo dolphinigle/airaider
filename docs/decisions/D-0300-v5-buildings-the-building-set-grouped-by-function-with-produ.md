@@ -96,6 +96,16 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 
 **Medicine, not Entertainment** (designer, 2026-10-31, on the draft ladder: "hmm i really dont like entertainment fitting there. maybe medicine needs instead?"): Entertainment is not a need; Medicine is a candidate in its place.
 
+**The designer wants Entertainment, with its consumption open** (designer, 2026-10-31: "but we WANT entertainment, just unclear what the consumption should be"). Claude's options: shows as perishable goods made by performers (Music, Games, Bouts, Plays); leisure goods (tobacco, dice, books); venues burning goods (Tavern beer).
+
+**Research: Song of Syx needs** (Claude, 2026-10-31, songsofsyx.wiki.gg plus Claude's knowledge of the game, at the designer's request "can you check song of syx for what kind of other things we can leverage here?"):
+- **Needs are goods and services.** Goods: food (variety of preferred kinds), drink, clothes, furnishings (furniture, pottery, jewelry). Services run by workers, some burning an input: Restaurant (eating; burns herbs), Tavern (drinking), Bath and Lavatory (hygiene), Temple and Shrine (religion), Arena (gladiators: slaves and prisoners fight and can die), Stage, Speaker (gossip), Market (shopping), Hospital, Graveyard (burial).
+- **Species preferences:** each race prefers certain foods, drinks and services, and dislikes living beside some other races (brawls).
+- **Access:** the player chooses which goods each class gets (nobles, citizens, slaves) and how many servings.
+- **A stocked larder counts:** "Food Days" fulfillment comes from food stored against servings, not only from what is eaten.
+- **Health is not the Hospital:** health comes from food variety, hygiene and research; the Hospital only treats the sick (and burns opiates).
+- **Unburied dead lower health**; burial is a need.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
