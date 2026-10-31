@@ -154,6 +154,17 @@ Claude's draft, for the designer's ruling: the Hygiene Prestige tree as the benc
 - **Kept:** Towels, Barber, Steam room, Bath salts. Tooth powder awaits the designer.
 - **Four tiers per need** (enough, since there are several needs), each tied to a band of merc levels, plus a preferred absurdly hard postgame tier.
 
+**Tiers anchor the level budget** (designer, 2026-10-31: "so for example, having ALL needs at tier 1 satisfied should be enough for level 7, then all at tier 2 for 13, then all at tier 3 for 19, and all at tier 4 for unlimited levels"):
+
+| Every need filled through | Morale enough for |
+|---|---|
+| Tier 1 | Lv 7 |
+| Tier 2 | Lv 13 |
+| Tier 3 | Lv 19 |
+| Tier 4 | unlimited levels |
+
+Claude's notes, for the designer's ruling: these are the balancing pass's anchor rows. Morale stays one total, so a player who specializes reaches the same level by going deeper in fewer needs (specialize or spread both work). Tier 4 is then the postgame tier, so no separate postgame good is needed.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
