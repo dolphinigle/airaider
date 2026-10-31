@@ -114,6 +114,11 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 - **Faith is shelved until after v5** (too complex for now).
 - **There is no Luxury need:** each need's top tier is its luxury.
 
+**Six needs; Warmth removed** (designer, 2026-10-31: "warmth bad, remove. ok lets save these 6 for now. next, lets work out what these can have for the tiers. ideally we want to have a lot of tiers, 10 is best but too much or no?"):
+- **The Morale needs are Food, Drink, Hygiene, Clothing, Medicine, Entertainment.** Warmth is out.
+- Claude's tier drafts so far: Food (vegetables; + meat via the Kitchen; + bread), Drink (water; + beer; + wine), Hygiene (hot water; + soap; + perfume), Clothing (hides; + linen; + fine clothes), Medicine (herbs; + salves; + tonics), Entertainment (Tavern burning beer; + Gambling Den burning gold).
+- **Next: each need's tiers.** The designer would like many, ideally 10.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
