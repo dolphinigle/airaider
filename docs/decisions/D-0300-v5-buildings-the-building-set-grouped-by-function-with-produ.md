@@ -626,6 +626,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Lightning magic has no home job yet** (designer, 2026-11-01, after Claude's glass, storm-forged steel, storm lanterns and a renamed "electronic games": "nah sounds weird. lets skip it for now then its fine."). Fire (fire stones, Magicians), Frost (ice), Holy (healing scrolls) and Dark (obedience collars) have one; Lightning waits.
 
+**Iced drinks consume ice only** (designer, 2026-11-01: "remove juice from T4 drink", then "its already in t2"). Juice stays in Drink tier 2 and Keep tier 3 (D-0299).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
