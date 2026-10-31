@@ -608,6 +608,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Dye is flowers + salt** (designer, 2026-11-01, on Claude's herbs + salt or flowers + salt: "nah i think flower + salt good, do it"). Salt is the mordant. Claude's notes, for the designer's ruling: made at the Alchemy Lab.
 
+**Massage oil is removed** (designer, 2026-11-01: "remove massage oil, then suggest what t4 hygiene can use instead"). Hygiene tier 4's Massage needs another input (open).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
