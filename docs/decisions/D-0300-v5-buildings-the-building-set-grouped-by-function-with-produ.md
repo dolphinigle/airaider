@@ -513,7 +513,7 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Garden** (designer, 2026-11-01, on Claude's Garden: "consumption should be water, then fertizlier (charcoal), ten mineral mud. replace glasshouse and terrace, suggest something else. maybe hedge maze or smtn", then "good. next"): no worker. 1 Garden Paths (relic: Decor); 2 Fountain (no slot; toggle Running Water: water); 3 Hedge Maze (relic: Decor; toggle Fertilizing: charcoal); 4 Pavilion (relic: Decor; toggle Rich Soil: mineral mud). Greenery is an optional want, never required.
 
-**The Zoo** (designer, 2026-11-01, on Claude's Zoo (vegetables, meat, sweets): "raw vegetables, then meat, then beasts"): 1 Keeper's Lodge (Keeper: merc or captive, Animal Handling); 2 Paddock (no slot; toggle Grazing: raw vegetables); 3 Predator Pit (no slot; toggle Feeding: meat); 4 Bear Garden (no slot; toggle: beasts).
+**The Zoo** (designer, 2026-11-01, on Claude's Zoo (vegetables, meat, sweets): "raw vegetables, then meat, then beasts"): 1 Keeper's Lodge (Keeper: merc or captive, Animal Handling); 2 Paddock (no slot; toggle Grazing: raw vegetables); 3 Predator Pit (no slot; toggle Feeding: meat); 4 Menagerie (no slot; toggle New Stock: beasts; renamed from Bear Garden, designer: "upgrad name pls fix then.").
 
 Claude's notes, for the designer's ruling: beasts is a new good, live animals caught by the Hunter's Lodge (a capture upgrade). The Colosseum's Beast Fights could consume beasts too, instead of meat.
 
