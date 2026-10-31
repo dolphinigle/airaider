@@ -345,6 +345,18 @@ Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain
 - **The Infirmary doubles as the building that heals mercs' injuries.**
 - **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's. Their parchment comes from the Workshop (designer: "just workshop will do").
 
+Claude's draft, for the designer's ruling: **the Entertainment tiers**, with a **Revel Hall** as Entertainment's room (replacing the Tavern's old Performance role).
+
+| Tier (Lv) | Unlocks | Consumes ("or" = alternative recipes) | Made at |
+|---|---|---|---|
+| 1 (→9) | Dice games | bones or wood | Hunter's Lodge or Woodcutter |
+| 2 (→14) | Revel Hall (a room) · Music · Cards · Tobacco | (none) · instruments · parchment · tobacco leaf | (Performance slot) · Workshop · Workshop · Garden |
+| 3 (→18) | Gambling · Books · Plays | gold · parchment + ink · costumes | a Den (Roguery slot) · Library (Lore) · Tailor + a Performance slot |
+| 4 (→20) | Fireworks · Fine instruments · Illusions | saltpeter + sulfur · steel or silver · (magic) | a slot requiring Fire magic (Mine minerals) · Smithy · a slot requiring Dark magic |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+Gambling is the ruled gold sink. Fireworks and Illusions give Fire and Dark magic home jobs, as the Icemaker and Healing scrolls do for Ice and Holy.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
