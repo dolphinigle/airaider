@@ -602,6 +602,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Beasts consume cages** (designer, 2026-11-01: "beasts should consume cages"): the Pasture's beasts are made from cages (Smithy), so live animals sit at the end of the iron chain.
 
+**Soap is oil + flowers** (designer, 2026-11-01: "soal should be oil + flowers"). Claude's notes, for the designer's ruling: made at the Alchemy Lab.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
