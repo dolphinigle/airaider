@@ -236,6 +236,29 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Instrument is removed as a Type** (designer, on Claude's Instrument draft: "nah remove instrument. next"). Claude's notes, for the designer's ruling: an instrument can drop as a Tool with Skill: Performance (a lute) or Leadership (a war drum).
 - **Toys and the like are Baubles** (designer: "toys etc fall into baubles right"; Claude agreed): small things held or kept, such as toys, dice, trinkets and keepsakes.
 
+**One relic shape for every Type; Ornate dropped** (designer, 2026-10-31: "also i think since they end up quite similar in shape, maybe we just use one shpae for all? pls rpopose", then on Claude's draft: "maybe just drop orante too then, cleaner?", then "yes save and record, i think it ends up quite clean and nice."). This supersedes the per-Type rules above:
+
+| Part | Rule, the same for every Type |
+|---|---|
+| **Type** | Required: Furniture, Decor, Tool, Literature, Baubles, Restraint, Equipment. It decides which slots the relic fits. |
+| **Subtype** | Optional, from the Type's own list (the only per-Type data; Tool has none) |
+| **Star, level** | The star tilts the quality stars; the level caps them |
+| **Craftsmanship** | Always there, star-rolled |
+| **Rolled qualities, 1–3** | One each at most from three groups, all written **Group: Value**: **Skill** (20: the 18 non-battle skills, Combat, Magic), **Element** (5: "Enchanted: Fire"), **Style** (11) |
+
+- **Skill is zero or one on every Type**: Tool and Literature lose "exactly one".
+- **Ornate is dropped**: Style stars already mean beauty and Craftsmanship how finely it's made. A show room wants its theme's Style.
+- The subtype lists: Furniture: Bed, Seat, Table, Storage, Workbench, Light. Decor: Painting, Statue, Tapestry, Trophy, Tabletop, Greenery. Literature: Book, Scroll, Map, Tablet. Baubles: Toy, Charm, Curio, Tableware, Treasure, Accessory. Restraint: Cage, Chains, Punishment, Bindings. Equipment: Weapon, Armor, Clothes.
+- One roll, one card layout and one AI prompt for every Type. Example card:
+
+```
+Iron Gibbet                          ★★★  Lv 12
+Restraint · Cage
+  Craftsmanship        ★★★   (always there)
+  Skill: Intimidation  ★★★
+  Gothic               ★★
+```
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
