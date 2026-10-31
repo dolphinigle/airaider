@@ -35,7 +35,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 4. **Recruiting:** where tickets come from, the rarity increasers, the training building.
 5. **Prestige:** how it is earned and kept, what it buys (research points), how it drives the mid and late game (D-0292).
 6. **The research tree:** v5's options, their order and branches (Kitchen vs Gardens).
-7. **The v5 building list** and each building's upgrade tree (worker slots), with day labor's home.
+7. **The v5 building list (in progress, D-0300)** and each building's upgrade tree, with day labor's home. Ruled: the Bunkhouse becomes the Dormitory (holds rooms with their own requirements, not themed; upgrades: amenities or relic slots); the Farm is raw food and requires Nature. Next: functional groups, material tiers, food progression, sub-buildings or not.
 8. **The Comfort ladder:** its steps; each brings new needs (Anno-style) against the mid-game plateau.
 9. **Gear:** v4 kits with work mods.
 10. **Unmet needs:** how long until a merc leaves; what negative gold blocks.

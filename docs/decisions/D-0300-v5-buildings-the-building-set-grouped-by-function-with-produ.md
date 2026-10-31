@@ -1,0 +1,31 @@
+---
+id: D-0300
+title: v5 buildings: the building set, grouped by function, with production tiers
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-10-31
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: [E-0025, E-0026, E-0027, E-0028]
+sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+---
+
+## Context
+
+NOW.md item 7: the v5 building list and each building's upgrade tree. Slot design is done (D-0299): the engine owns slot counts and kinds per room, unlocked by upgrades; each slot field is Fixed or Asked from the player's theme. Buildings serve the spine (level ← Morale ← buildings ← gold and quest-only drops ← harder quests, D-0291), Prestige as a held level from buildings, upgrades and relics (D-0292), and home and quests each supplying what the other can't (D-0289). The paper tests found that wood gated everything until day labor (E-0027) and that a shared upkeep failure (the Hearth) is felt (E-0027).
+
+Claude drafted 18 buildings by unlock tier (Bunkhouse, Farm, Woodcutter; Hearth, Kitchen, Quarry, Trophy Hall, Captive Quarters; Private Room, Infirmary, Training Ground, Market, Scout Post, Recruiting Hall, Mine; Smithy, Tavern, Library, Apothecary, Stables), each with a worker skill, relic Types and output.
+
+## Decision
+
+**The designer's first pass** (2026-10-31: "Bunkhouse is special: it has ROOMS inside it, and each room has its own \"requirements\" in it. for example. it cannot be themed for this reason. Probably rename it to dormitory or sleeping quarters or something. It has upgrades, e.g., the morale giving ones can be things like 'add a bathroom', while the other spectrum is 'add a relic slot to it'. for its relic slot requirement (eg furniture) it should be ai determined, depends on the ai. role is for Morale yes. -- Farm: should require nature, ists fine because natur is a global skill so everyone has it. same relic type should be ai generated. at this point i think we are NOT doing relic types etc, so just remove that column. we are also not yet doing \"how many unit/relic' inside. for farm i think we want it to support multiple worker eventually. farm is \"raw food production\". woodcutter: for this one you need to propose first the \"tiers\" of material types. e.g., wood -> stone -> ??? etc. probably same with farm? like farm -> kitchen -> herb farm, etc? the \"progression\". food is also indirectly serves morale so should be there? same with the prestige thing, i think you should group buildings by \"functions\" first. there are ofc unique ones like infirmary market etc. this way we can see if we should group the production buildings together inside one building and make them subbuildlings or not"):
+- **The Bunkhouse becomes the Dormitory** (name open: Dormitory or Sleeping Quarters). It is special: **it holds rooms, and each room has its own requirements**, so the Dormitory itself **cannot be themed**. Its role is Morale.
+- **Dormitory upgrades run on two spectrums:** Morale amenities ("add a bathroom") and relic slots ("add a relic slot"). **A room's relic slot requirement (such as Furniture) is AI-determined.**
+- **The Farm is raw food production. It requires Nature**, which is fine, since Nature is a common skill everyone has. Its relic requirements are AI-determined, and it supports more workers as it upgrades.
+- **Relic Types and slot counts are left out of the building pass for now.**
+- **Before the list:** group buildings by function, propose the material tiers (wood → stone → …) and the food progression (Farm → Kitchen → …), and decide whether production buildings are sub-buildings of one building. Food serves Morale indirectly.
+
+## Consequences
+
+- Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
+
