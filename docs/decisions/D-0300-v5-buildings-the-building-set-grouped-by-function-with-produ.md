@@ -243,6 +243,20 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 
 **The tiers run on surplus** (designer, 2026-10-31: "so the concept is: as you level up, your effectiveness ont he workplaces increase, therefore the production increase, therefore you have surplus to be refined into the higher tier items."): a higher level makes a merc better at their job, the extra output is refined into the next tier's goods, those goods raise Morale, and Morale allows the next levels. Higher-tier goods are mostly refined from lower-tier output. It is the same as Song of Syx (designer: "basically same as song of syx"). The balancing pass sizes production per level so that each tier's surplus feeds the next.
 
+**The Food tiers** (designer, 2026-10-31: "food: tier 1 good. tier 2: meat, fish, milk, wooden tableware. tier 3: meal (veggie + meat + fish), bread, dairy products. tier 4: sweets (honey + bread + dairy products), fine meal (meal but more resource hungry), steel tableware. tier 5: luxury versions?"). This replaces Claude's Food draft above; makers are Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Raw vegetables | vegetables | Farm |
+| 2 (→14) | Meat · Fish · Milk · Wooden tableware | game · fish · milk · wood | Hunter's Lodge · a Fishery (new) · Pasture · Workshop |
+| 3 (→18) | Meal · Bread · Dairy products | vegetables + meat + fish · grain · milk | Kitchen · Farm grain + Kitchen · Kitchen |
+| 4 (→20) | Sweets · Fine meal · Steel tableware | honey + bread + dairy · a meal's inputs, more of them · steel | Kitchen (Garden apiary honey) · Kitchen · Smithy |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+- Tableware is Food's durable good, as towels are Hygiene's.
+- Every tier above 1 refines lower-tier output (the surplus loop), and Spices are dropped.
+- Tier 2 has four goods.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
