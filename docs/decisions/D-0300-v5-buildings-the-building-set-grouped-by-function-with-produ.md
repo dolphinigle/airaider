@@ -592,6 +592,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Steel tableware is removed; Food tier 4 consumes steel tools** (designer, 2026-11-01: "remove steel tableware. replace with steel tools"). Steel tools now serve Food tier 4 (cutlery), the Barber, surgery and Discipline tier 4.
 
+**Silver is removed** (designer, 2026-11-01: "remove silver"). Jewelry is made from gems only.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
