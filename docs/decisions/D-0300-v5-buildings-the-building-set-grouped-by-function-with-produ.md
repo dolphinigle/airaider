@@ -315,7 +315,7 @@ Claude's draft, for the designer's ruling: **the Clothing tiers.** Leather comes
 | 4 (→20) | Fine clothes · Jewelry · Fine boots | linen or wool + dye · silver or gems · leather + steel | Tailor (Garden dye) · Smithy (Mine) · Tailor + Smithy |
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
-- **Goods can have several recipes, as in Song of Syx:** basic clothes from linen or from leather. This is the same idea as Hot bath burning wood or charcoal.
+- **Any good in any need can have several recipes, as in Song of Syx** (designer: "(the can have multiple recipes is for everything not just the clothings)"): basic clothes from linen or from leather. This is the same idea as Hot bath burning wood or charcoal.
 
 ## Consequences
 
