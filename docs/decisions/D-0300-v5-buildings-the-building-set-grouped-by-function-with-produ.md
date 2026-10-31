@@ -408,9 +408,11 @@ Claude's notes, for the designer's ruling:
 - **Merc-only skilled Prestige jobs** answer E-0028's open finding: captives held every labor slot and left mercs idle on home weeks.
 - **For the test to decide anything, both systems need the same yardsticks,** set before playtesting: is the upkeep felt, does it make a real weekly choice, does it spiral, how much micromanagement does it take.
 
+**The six proposed Prestige buildings are out** (designer, 2026-10-31: "i rule all of them bad for the ones waiting on your rulings."): Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza are not kept. The eight kept Prestige buildings are to be revisited for overlap with the Morale buildings.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
-- Open, Prestige: which of Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza to keep.
+- Open, Prestige: the eight kept buildings, revisited for overlap with the Morale buildings.
 - Open, Resource production and Quest buildings; material tiers (Claude: wood → stone → iron → a quest-only rare material); sub-buildings (Claude: none but the Dormitory); each building's upgrade tree and Fixed/Asked slot table (D-0299).
 
