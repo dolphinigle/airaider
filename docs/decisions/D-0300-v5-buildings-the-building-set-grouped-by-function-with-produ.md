@@ -432,6 +432,8 @@ Claude's notes, for the designer's ruling: jumping around stays balanced if (1) 
 
 **Spreading is the most effective path, but not by too much** (designer, 2026-11-01, on Claude's band around the reference path: "it should actually be the opposite i think? spreading out should be the \"most effective way but not by TOO much."): the reference path (each tier maxed in every aspect) is the best path; skewed paths land a little below it, never above.
 
+**The Library consumes parchment and ink only** (designer, 2026-11-01, on Claude's Library tiers draft: "ok for library i think we just want parchment and ink as consumption. also we havent decided how buidling upgrades work yea?"): Claude's gold leaf and fine ink are dropped. How building upgrades work is still open.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
