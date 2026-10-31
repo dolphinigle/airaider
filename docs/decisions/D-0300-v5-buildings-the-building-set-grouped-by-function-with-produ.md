@@ -560,6 +560,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Coal from the Mine replaces charcoal** (designer, 2026-11-01: "i think charcoal should be replaced with coal from mine."). The Woodcutter's kiln goes; Hygiene tier 2's second bath fuel (the very hot bath) burns coal. Claude's notes, for the designer's ruling: the Garden's tier 3 toggle Fertilizing consumed charcoal, and coal makes a poor fertilizer; ash from the bath fires, or compost, could take its place.
 
+**Sand to the Work Yard; salt and stones from the Mine** (designer, 2026-11-01: "move sand to wokr yard. rename mineral mud to salt and put in mines. delete hot stones and replace with stones in mine."). The designer uses Claude's name, the Work Yard; it yields wood, water and sand. The Mine yields ore, silver, gems, coal, salt and stones. Hygiene tier 4's Spa consumes salt, and the tier 3 Steam room consumes stones. Claude's notes, for the designer's ruling: the Garden's tier 4 toggle Rich Soil consumed mineral mud, and salt spoils soil; it needs another good.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
