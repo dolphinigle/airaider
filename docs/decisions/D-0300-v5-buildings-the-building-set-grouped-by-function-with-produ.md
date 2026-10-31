@@ -495,6 +495,10 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Museum: four relic slots, no worker** (designer, 2026-11-01, on Claude's draft: "alls ounds good. next"): tier 1 Display case, tier 2 Gallery, tier 3 Specimen room, tier 4 Grand hall, each a relic slot. Toggles: tier 2 linen (display cloths), tier 3 spirits (preserving specimens), tier 4 glassware (cases and jars). The toggles stand in for a worker as the relics' upkeep; with them off, the Museum earns only a small static amount.
 
+**Each tier names its upgrade; the Library settled** (designer, 2026-11-01: "so for each, you should ALSO specify what the upgrade name is eg \"map room\" or something", then on Claude's table: "ok its fine. next"):
+- **Every tier is a named upgrade that unlocks its slot and its toggle.**
+- **Library:** 1 Reading Room (Scribe, merc or captive); 2 Tome Shelves (relic: Literature, Book; toggle Lamplight: oil); 3 Map Room (relic: Map; toggle Copying: parchment); 4 Archive Vault (relic: Scroll or Tablet; toggle Annals: ink, the scribe writes the company's history). Relic slots are fixed to D-0299's Literature subtypes.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
