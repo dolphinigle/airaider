@@ -287,6 +287,11 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 - **Each building's upgrade tree unlocks more slots.** A building starts with about one worker slot.
 - So the engine owns the count and the kind; the AI fills in each slot's other requirements and its wants from the theme.
 
+**Renovation, and the building decides who sets each requirement** (designer, 2026-10-31, on Claude's questions about rewriting the theme and what is mandatory: "yes for a cost, its \"renovation\" basically. Its up to engine to determine the requirement. FOr example, for kitchen probably engine forces the cooking required on all worker slots. For bedroom, engine ASKS ai to pick one as required maybe. what do u think? whether it is asked to ai or picked is game-designed not random"):
+- **Renovation:** the player can rewrite a room's theme for a cost, and the AI re-picks its wants.
+- **The engine decides each requirement.** It either fixes the requirement itself (a Kitchen requires Cooking on every worker slot) or asks the AI to pick one (a bedroom).
+- **Which requirements are fixed and which are asked is game-designed per building, never random.**
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
