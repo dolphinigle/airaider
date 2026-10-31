@@ -640,6 +640,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **A meal has several recipes: any two of vegetables, meat and fish** (designer, 2026-11-01: "meal should have several recipes", then on Claude's any-two rule (stew, fish stew, grill): "same with fine meal"). The fine meal gets several recipes too (open).
 
+**A fine meal is a meal + bread, or a meal + dairy products** (designer, 2026-11-01, on Claude's meal + bread, dairy or honey: "not honey. so meal + dairy product or meal + bread is good"). It refines the meal (the surplus loop).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
