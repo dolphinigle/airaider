@@ -187,6 +187,8 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - Claude's split, accepted as a direction: Smithing, Mining, Nature, Roguery and Survival go to Tool; Intimidation goes to Trophy; the magic skills have no skill quality ("Enchanted: X" covers them); the weapon skills, Athletics and Animal Handling get none until a Type fits them.
 - **Seeding comes later:** each Type gets seeds for its items (Furniture: table, bed and the like) to feed the AI's naming.
 
+**Every non-battle skill is a Furniture skill quality** (designer, 2026-10-31, correcting the list of 10 above: "wait wait we want ALL of them not just the ones you welect. all NON battle skills. show again with it."): Furniture can roll any of the 18 non-battle skills (4 common, 14 specific). The battle skills (weapons, magic, Animal Companion) are not skill qualities on Furniture. This replaces the 10-skill list and Claude's split of skills between Types, for Furniture.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
