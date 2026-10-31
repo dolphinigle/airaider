@@ -137,6 +137,15 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 
 **Terror next, before the goods** (designer, 2026-10-31: "ok recor dna dsave, then prepare for /compact. after this, we want to design terror first before we delve more into the food tiers etc."): Terror (the captives' Morale, D-0299) is designed next; each need's goods come after.
 
+**Balancing comes later, as its own design pass before the v5 build** (designer, 2026-10-31, on Claude's Hygiene tree with Prestige costs: "the balancing is later . i think before v5, ill ask u to do a balancing design, including planning on how the overall balancing should be calculated so it can be refined from tests etc."). Numbers (costs, upkeep units, ramps) stay out of the needs design until then.
+
+Claude's draft, for the designer's ruling: the Hygiene Prestige tree as the benchmark for every need's goods. All goods are worth the same, and tier gates control only what is offered.
+- Root: the Hygiene need (Prestige unlock). **Hot bath** (Bathhouse, burns wood) is the fixed first good.
+- Tier 1, local: **Lye soap** (ash from the bath + fat from the Kitchen), **Linen towels** (flax from the Farm → linen at the Workshop), **Tooth powder** (chalk from the Quarry + mint from the Garden).
+- Tier 2, needs any 2 of tier 1; pulls in a second building: **Steam room** (hot stones from the Quarry + wood; a Bathhouse upgrade), **Barber** (razors from the Smithy; a Bathhouse worker slot), **Flower soap** (Garden flowers → Alchemy Lab oil → + lye soap).
+- Tier 3, needs Flower soap: **Bath salts** (salt from the Mine + oil from the Alchemy Lab).
+- Cost shape: each further good within the same need costs more, wherever it sits; the first good of a new need is cheap (Prestige leans to spreading).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
