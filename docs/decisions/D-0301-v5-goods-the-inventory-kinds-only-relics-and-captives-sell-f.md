@@ -32,6 +32,8 @@ Before the production chain document (NOW item 7), the designer asked whether go
 
 **No quest jumpstart for production** (designer, 2026-11-01: "i think earlier we had this design where we want quests to be the \"first top drop stone\" and then you can start farming stones. this might no longer be needed, now that we have production chains in the game i think. production chain si enoguh complexity for i think?"). Claude agreed. Every good is made at home from the start of its chain; quests no longer give the first unit of a bulk good. This drops D-0291's "quests may give the rare or bulk goods needed to jumpstart a bulk good's production". Quests feed the base through relics, captives, gold and currency. Claude's notes, for the designer's ruling: the tier 5 (postgame) quest-only ingredients (D-0300) are a separate idea and stay open.
 
+**Quests are each week's extra oomph** (designer, 2026-11-01: "quest should just serve as an extra \"oomph\" for each week."). The base's weekly economy stands on its own production chains; a quest adds a boost on top. Claude's notes, for the designer's ruling: this sits against the spine in D-0291 ("you need to do harder quests for hader buildings since they need either more gold or quest-only drops") and gold coming only from quests. Whether buildings cost gold (which ties their pace to quests) or goods and Prestige (which makes quests pure oomph) is open.
+
 ## Consequences
 
 - Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.
