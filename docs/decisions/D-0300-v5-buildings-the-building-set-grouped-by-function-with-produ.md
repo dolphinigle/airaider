@@ -343,7 +343,7 @@ Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain
 
 - **Tier 2 keeps Bandages, Salve and Splints** (designer: "keep splints in tier 2 too.").
 - **The Infirmary doubles as the building that heals mercs' injuries.**
-- **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's.
+- **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's. Their parchment comes from the Workshop (designer: "just workshop will do").
 
 ## Consequences
 
