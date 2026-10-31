@@ -397,6 +397,17 @@ Claude's notes, for the designer's ruling:
 
 Claude's note, for the designer's ruling: a relic still has costs: the quest that dropped it, and its sell value given up (E-0027's three uses). In the budget table its share can be priced as the upkeep it saves, discounted. This also covers the floor proposed above: the part that never lapses stays small.
 
+**Prestige leans on people and relics; consumption is heavy for Morale, light for Prestige** (designer, 2026-10-31: "im thinking making prestige leans more heavily to merc/captive/relic while still have some consumption, e.g., library can have JOBS that consume parchment, similarly colosseum jobs can consume bandages, and garden consumes water. what do you think?" Then: "ok consumption should be HEAVY on morale side but generally lighter for prestige. what about that design? this way we can in testing later check if it works. if one works one doesnt we can adopt the better version for v6 later."):
+- **Prestige comes mostly from mercs, captives and relics.** Its consumption comes through jobs: a Library job consumes parchment, a Colosseum job bandages, the Garden water.
+- **Morale is consumption-heavy; Prestige is consumption-light.**
+- **The two styles are a deliberate test.** v5 playtests check which works; v6 adopts the better one.
+
+Claude's notes, for the designer's ruling:
+- **A relic counts only while a worker tends it** (a Museum curator displays relics). The worker's week is the relic's upkeep, so relics multiply a job instead of giving free Prestige.
+- **Each Prestige building has job slots.** A slot takes a merc, a captive or either. A job may consume one input and may have relic slots its worker tends. Upgrades add jobs and relic slots.
+- **Merc-only skilled Prestige jobs** answer E-0028's open finding: captives held every labor slot and left mercs idle on home weeks.
+- **For the test to decide anything, both systems need the same yardsticks,** set before playtesting: is the upkeep felt, does it make a real weekly choice, does it spiral, how much micromanagement does it take.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
