@@ -286,10 +286,12 @@ Claude's draft, for the designer's ruling: **the Drink tiers.**
 | 1 (→9) | Water | (none) | a Well |
 | 2 (→14) | Milk · Juice · Wooden drinkware · Tavern (a room) | milk · fruit · wood | Pasture · Garden orchard + Kitchen · Workshop |
 | 3 (→18) | Beer · Wine · Herbal drinks · Sweet drinks | grain · grapes · herbs · honey + milk | Kitchen (Brewery) · Garden vineyard + Brewery · Herb Gatherer + Kitchen · Kitchen |
-| 4 (→20) | Liqueur · Glassware · Coffee | spirits + fruit + honey · glass · coffee beans | Alchemy Lab (Still makes the spirits) · Workshop (kiln; sand from the Quarry) · open |
+| 4 (→20) | Liqueur · Glassware · Iced drinks | spirits + fruit + honey · glass · ice + juice | Alchemy Lab (Still makes the spirits) · Workshop (kiln; sand from the Quarry) · an Icemaker |
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
 Claude's notes, for the designer's ruling: the Tavern was listed under Performance (Entertainment); as a Drink room it can serve both needs, gaining Performance staff from Entertainment's tiers. Coffee has no local source: a Market import paid in gold (a late gold sink) or a Garden greenhouse upgrade.
+
+**Iced drinks replace Coffee** (designer, 2026-10-31: "ok change coffee then. what do you suggest?" Then, on Claude's options: "iced drink sounds good. we can have a icemaker which consumes water and require ice magic."): an **Icemaker** turns water into ice, and its worker slot requires Ice magic. It is one of the first home jobs for a battle skill.
 
 ## Consequences
 
