@@ -385,6 +385,8 @@ Claude's draft, for the designer's ruling:
 
 **Discipline tier 4 also takes beasts** (designer, 2026-11-01: "discipline t4 should take beasts"). Tier 4 is the upgrade, a relic slot, obedience collars, steel tools and beasts.
 
+**Gruel needs a cook, and that is fine** (designer, 2026-11-01, on Claude's note that Keep tier 1's gruel waits for a Kitchen and a cook (Cooking is specific): "yes because captive is already \"late game\""). Captives arrive late, by when the Kitchen stands.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).

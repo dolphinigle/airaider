@@ -662,6 +662,12 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Both boots take rope** (designer, 2026-11-01: "boots should take ropes too (both boots)"): boots are leather + rope; fine boots are leather + steel + rope.
 
+**Claude's pass over the goods** (designer, 2026-11-01, on Claude's five proposals: "(2) agree. (3) aagree. (4) yes because captive is already \"late game\". (5) sure."):
+- **Wooden tableware is renamed woodenware** (plates, cups and the beer and wine barrels).
+- **Glassware is sand + coal,** the Smithy's furnace burning coal as it does for steel.
+- **The Mine's ore is iron ore.** The Garden-to-Farm fix is answered by "the Farm is the raw-material source" (above), so the Morale tables' Garden makers read as the Farm.
+- The Garden's tier 4 toggle is still open (the designer asks for a Lightning magic idea).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
