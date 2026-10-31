@@ -155,6 +155,8 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 
 - With Ancient and Rustic now Styles, they leave the global list. **The global qualities are:** Element (at most one), Style (at most one; stars are beauty), Ornate, Grim, Craftsmanship.
 
+**Grim is dropped; Gothic replaces it** (designer, 2026-10-31: "remove Grim, its replaced by Gothic. any other good ideas?"). The global qualities are Element, Style, Ornate and Craftsmanship; Furniture's own is Sturdy.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
