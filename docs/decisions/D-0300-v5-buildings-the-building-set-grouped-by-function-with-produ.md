@@ -381,6 +381,17 @@ Claude's draft, for the designer's ruling: worker slots per tier: the hall's sto
 - Fireworks are dropped ("un lore fitting"). Tiers 3 and 4 have one unlock each, since three per tier is a target and Entertainment is mostly service.
 - **Prestige will be revisited next,** possibly converted to work like the Morale design.
 
+**Prestige works like Morale: a combination, one unified system** (designer, 2026-10-31, on revisiting Prestige: "im thinking combination works best. morale is combination too after all." Then: "in that way the syste for both morale and prestige are unified, which is good"):
+- **Prestige buildings take the Morale design's shape:** built things (upgrades, rooms), services (worker slots), relics, and goods consumed from the production chains, combined. One system serves both Morale and Prestige.
+
+Claude's notes, for the designer's ruling:
+- **Each Prestige building gets tiers like a need,** each tier offering a few things of the four kinds. The U/W/R/M mix per building (same max, different mix) stays; consumption becomes its tiered M part.
+- **Consumption ties each Prestige building to a workshop,** which gives it flavor in v5 without custom mechanics: Library (parchment, ink), Armory (steel, oil), Stage (fine clothes), Colosseum (captives, bandages), Zoo (meat), Garden (water, compost), Museum (relics only).
+- **The production chains get a second sink,** so surplus is a real choice: feed the mercs (Morale) or feed the base's standing (Prestige).
+- **Risk: a downward spiral.** A supply gap lowers Prestige, the newest research loses efficiency, and if that research is a workshop, supply falls further (E-0027 found the shortfall rule already a trap when the research is in use). Proposed dampers: built things and relics give a floor that never lapses, and consumed goods count stocked weeks (as Song of Syx's Food Days), so one bad week dents Prestige slowly.
+- **Bootstrap:** tier 1 of each Prestige building consumes nothing, since the first Prestige must come before any need is unlocked.
+- **Tier gating:** need tiers are gated by level anchors; Prestige building tiers are gated by Prestige itself (room upgrades already cost Prestige).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
