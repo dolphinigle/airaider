@@ -381,6 +381,8 @@ Claude's draft, for the designer's ruling:
 
 **Keep tier 4 consumes potions in place of tinctures** (designer, 2026-11-01; the merge is in D-0300).
 
+**Gruel is grain + water** (designer, 2026-11-01: "gruel is grain + water"), made at the Kitchen.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
