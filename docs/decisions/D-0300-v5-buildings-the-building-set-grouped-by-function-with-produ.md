@@ -137,7 +137,7 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 
 **Terror next, before the goods** (designer, 2026-10-31: "ok recor dna dsave, then prepare for /compact. after this, we want to design terror first before we delve more into the food tiers etc."): Terror (the captives' Morale, D-0299) is designed next; each need's goods come after.
 
-**Balancing comes later, as its own design pass before the v5 build** (designer, 2026-10-31, on Claude's Hygiene tree with Prestige costs: "the balancing is later . i think before v5, ill ask u to do a balancing design, including planning on how the overall balancing should be calculated so it can be refined from tests etc."). Numbers (costs, upkeep units, ramps) stay out of the needs design until then.
+**Balancing comes later, as its own design pass before the v5 build** (designer, 2026-10-31, on Claude's Hygiene tree with Prestige costs: "the balancing is later . i think before v5, ill ask u to do a balancing design, including planning on how the overall balancing should be calculated so it can be refined from tests etc."). Numbers (costs, upkeep units, ramps) stay out of the needs design until then. The method is budgets and tables (designer: "but in general for balancing we want mathing/budget/table"): every number derives from a budget table, never set by feel one at a time.
 
 Claude's draft, for the designer's ruling: the Hygiene Prestige tree as the benchmark for every need's goods. All goods are worth the same, and tier gates control only what is offered.
 - Root: the Hygiene need (Prestige unlock). **Hot bath** (Bathhouse, burns wood) is the fixed first good.
