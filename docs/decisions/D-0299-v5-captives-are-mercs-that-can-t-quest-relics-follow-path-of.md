@@ -292,6 +292,13 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 - **The engine decides each requirement.** It either fixes the requirement itself (a Kitchen requires Cooking on every worker slot) or asks the AI to pick one (a bedroom).
 - **Which requirements are fixed and which are asked is game-designed per building, never random.**
 
+**Fixed and Asked fields** (designer, 2026-10-31, on Claude's Kitchen and Bedroom tables: "ok sounds decent. save record first."). Claude's draft, accepted as a direction:
+- **Each slot field in a building's design is Fixed or Asked.** A Fixed field is set by the engine. An Asked field is picked by the AI from an engine deal, reading the theme. The engine also adds one random want.
+- **A work building fixes its job and asks for the flavor.** A Kitchen fixes "either · requires Cooking" on every worker slot, Tool on its first relic slots, and the Cooking want. The trait, the Style and one quality are Asked.
+- **A personal room fixes only its frame and asks for everything else.** A bedroom's bed is Fixed Furniture. Its personal slot's Type is Asked (Literature for a scholar, Equipment for a veteran), and so are its servant's specific skill (or none), its Style and its qualities.
+- **Renovation re-asks only the Asked fields,** so it never breaks a building's job.
+- Each building's Fixed/Asked table comes with the building design.
+
 ## Consequences
 
-- Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
+- Open: item seeds per Type (subtypes now cover much of it); what feeds Terror; each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
