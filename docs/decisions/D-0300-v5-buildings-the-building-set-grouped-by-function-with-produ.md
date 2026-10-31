@@ -503,6 +503,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **Upgrade names don't imply a subtype** (designer, 2026-11-01: "the upgrade names should be changed then"): Tome Shelves and Map Room become Study Alcove and Long Hall.
 
+**The Colosseum's upgrades named** (designer, 2026-11-01, on Claude's table: "replace second gate with Holding Cells"): 1 Sand Pit (a captive fighter, bare-fisted); 2 Holding Cells (a captive fighter; toggle Cutmen: bandages); 3 Grandstand (a captive fighter; toggle Armed Bouts: blunted arms from the Smithy); 4 Beast Pens (no slot; toggle Beast Fights: meat).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
