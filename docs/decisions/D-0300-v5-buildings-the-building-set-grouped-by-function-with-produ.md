@@ -92,6 +92,10 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - **Each need climbs through goods.** Food starts with vegetables; the Kitchen adds meat. **A new good adds to the total, never splits it**: 10 vegetables become 10 vegetables plus 10 meat.
 - **Hygiene:** wood for the Bathhouse, then soap through a chain (flowers → oil; oil + flowers → soap). **Drink:** water from a Well, then beer, and so on.
 
+Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + meat via the Kitchen; + bread), Drink (water from a Well; + beer; + wine), Hygiene (hot water; + soap; + perfume), Clothing (hides; + linen; + fine clothes), Entertainment (Tavern; + Stage shows; + feasts).
+
+**Medicine, not Entertainment** (designer, 2026-10-31, on the draft ladder: "hmm i really dont like entertainment fitting there. maybe medicine needs instead?"): Entertainment is not a need; Medicine is a candidate in its place.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
