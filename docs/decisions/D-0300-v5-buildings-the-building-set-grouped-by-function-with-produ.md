@@ -483,7 +483,7 @@ Claude's draft, for the designer's ruling: Library tier 4 **Illumination** consu
 
 **Library toggles reordered: oil, parchment, ink** (designer, 2026-11-01: "or maybe tier 2 oil, tier 3 parchment, tier 4 ink"): tier 2 oil, tier 3 parchment, tier 4 ink. The order follows the chains: oil is pressed at the Farm; parchment is processed at the Workshop; ink comes from the Alchemy Lab. Parchment now needs to be tier 3 or lower.
 
-**Colosseum tier 3 is Arms** (designer, 2026-11-01, on the table with Claude's Arms draft: "sounds good. draft the next"): the toggle consumes blunted weapons from the Smithy, worn out weekly. Toggles so far: Library oil, parchment, ink; Colosseum bandages, arms, beasts (meat); Salon games, wine, fine meals.
+**Colosseum tier 3 is Arms** (designer, 2026-11-01, on the table with Claude's Arms draft: "sounds good. draft the next"): the toggle consumes blunted weapons from the Smithy, worn out weekly. Toggles so far: Library oil, parchment, ink; Colosseum bandages, arms, beasts; Salon games, wine, fine meals.
 
 **The Armory** (designer, 2026-11-01, on Claude's Armory draft: "instead of armorer it should be amerc/captive with smithing thats like maintainer. tier 2: oil. tier 3: belts (the same one from the clothing needs). tier 4: ??? pls suggest"):
 - **Tier 1: a Maintainer** (merc or captive, Smithing). Tiers 2–4: relic slots (Claude's draft: Weapon rack, Armor stand, Hall of arms).
@@ -503,7 +503,7 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **Upgrade names don't imply a subtype** (designer, 2026-11-01: "the upgrade names should be changed then"): Tome Shelves and Map Room become Study Alcove and Long Hall.
 
-**The Colosseum's upgrades named** (designer, 2026-11-01, on Claude's table: "replace second gate with Holding Cells"): 1 Sand Pit (a captive fighter, bare-fisted); 2 Holding Cells (a captive fighter; toggle Cutmen: bandages); 3 Grandstand (a captive fighter; toggle Armed Bouts: blunted arms from the Smithy); 4 Beast Pens (no slot; toggle Beast Fights: meat).
+**The Colosseum's upgrades named** (designer, 2026-11-01, on Claude's table: "replace second gate with Holding Cells"): 1 Sand Pit (a captive fighter, bare-fisted); 2 Holding Cells (a captive fighter; toggle Cutmen: bandages); 3 Grandstand (a captive fighter; toggle Armed Bouts: blunted arms from the Smithy); 4 Beast Pens (no slot; toggle Beast Fights: beasts).
 
 **The Salon settled** (designer, 2026-11-01, on Claude's swap and Banquet Hall: "music corner and card room probably swapped? portrait wall is very unclear, bad, plse suggest something else that makes sense with banquet", then "good next"): 1 Parlor (Host: merc, Performance or Negotiation); 2 Card Room (Courtier: merc or captive, Roguery; toggle Gaming Tables: games); 3 Music Room (Musician: merc or captive, Performance; toggle Wine Service: wine); 4 Banquet Hall (relic: Baubles; toggle Banquet: fine meals).
 
@@ -518,6 +518,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 Claude's notes, for the designer's ruling: beasts is a new good, live animals caught by the Hunter's Lodge (a capture upgrade). The Colosseum's Beast Fights could consume beasts too, instead of meat.
 
 **Zoo upgrade names** (designer, 2026-11-01: "Keeper's lodge bad, pls change. im thinking first one is pathway, then herbivoer area, etc"): 1 Pathway (Keeper); 2 Herbivore Area (Grazing: raw vegetables); 3 Predator Area (Feeding: meat); 4 Exotic Area (New Stock: beasts). These replace Keeper's Lodge, Paddock, Predator Pit and Menagerie.
+
+**The Colosseum's tier 4 consumes beasts** (designer, 2026-11-01: "colosseum consuem beasts already didnt it?"): the designer's tier 4 was beasts from the start; Claude's tables had turned it into meat. Fixed: Beast Fights consumes beasts, the same live animals as the Zoo's Exotic Area.
 
 ## Consequences
 
