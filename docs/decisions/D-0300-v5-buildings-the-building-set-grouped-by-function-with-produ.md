@@ -479,6 +479,8 @@ Claude's notes, for the designer's ruling: a toggle's Prestige counts toward the
 
 Claude's draft, for the designer's ruling: Library tier 4 **Illumination** consumes dye (already made for Clothing's fine clothes; no new chain); books would be a new Workshop good (parchment + ink + leather). Colosseum tier 3 **Arms**: blunted weapons from the Smithy, worn out weekly; or beer for the crowd.
 
+**Library toggles: parchment, oil, ink** (designer, 2026-11-01, on Claude's Illumination (dye) or books for tier 4: "ok library tier 4: ink. tier 3: oil then?"): tier 2 parchment, tier 3 oil (lamp oil for study by night; the Farm's seed press), tier 4 ink. Dye and books are not used.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
