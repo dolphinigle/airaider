@@ -636,6 +636,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Liqueur is spirits + juice + honey** (designer, 2026-11-01: "liquier should be spirits + fruit juice + honey"), in place of raw fruit.
 
+**Ink is coal + oil** (designer, 2026-11-01, on Claude's carbon ink: "sounds good coal + oil"), made at the Alchemy Lab.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

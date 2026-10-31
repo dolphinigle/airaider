@@ -214,7 +214,7 @@ const MAKE = [
     ["salve", [["herbs", "oil"]], "rubbed on"],
     ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits"]], "drunk"],
     ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
-    ["ink", [], "what it is made from is open", true]]],
+    ["ink", [["coal", "oil"]], "carbon ink"]]],
   ["Kitchen", "Cooking · food", [
     ["meal", [["vegetables", "meat", "fish"]]], ["fine meal", [["vegetables", "meat", "fish"]], "more of each"],
     ["bread", [["grain"]], "Bakery upgrade"], ["dairy products", [["milk"]]], ["sweets", [["honey", "bread", "dairy products"]]],
@@ -409,7 +409,6 @@ pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join
 pts.push({text: "Fix Garden → Farm in the Morale tables (the Farm is the raw source; the Garden is Prestige only).", goods: ["fruit", "flowers"]});
 pts.push({text: "Makers are Claude's draft (Alchemy Lab).", goods: ["soap", "dye"]});
 pts.push({text: "Garden T4 Rich Soil consumed mineral mud, now salt; salt spoils soil. It needs another good.", goods: ["salt"]});
-pts.push({text: "Inputs not decided yet.", goods: ["ink"]});
 pts.push({text: "Prestige-only goods: no need uses them, so their tier comes from the toggle (shown as P).", goods: prestigeOnly});
 pts.push({text: "The Mine's ore is implied by the Smithy, never named in the records.", goods: ["iron ore"]});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
