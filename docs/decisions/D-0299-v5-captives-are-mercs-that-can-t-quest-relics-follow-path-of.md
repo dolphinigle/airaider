@@ -181,6 +181,12 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Skill minimum stars (D-0298) don't apply to relics.**
 - Decor's qualities are skipped for now (designer: "skip this type, one of the hardest").
 
+**Furniture's skill qualities** (designer, 2026-10-31, on E-0031 round 3: "ok i think we can add seeding later, e.g., furniture seeds can be \"table\", \"bed\", etc. but other than that it looks decent. ok lets use it."):
+- **The engine decides which skill qualities each Type can roll**: a model invents a fit for any skill on any Type (E-0031), so the AI can't be the check.
+- **Furniture's skill qualities (10):** Construction, Crafting, Cooking, Negotiation, Leadership, Lore, Doctor, Alchemy, Artistry, Performance.
+- Claude's split, accepted as a direction: Smithing, Mining, Nature, Roguery and Survival go to Tool; Intimidation goes to Trophy; the magic skills have no skill quality ("Enchanted: X" covers them); the weapon skills, Athletics and Animal Handling get none until a Type fits them.
+- **Seeding comes later:** each Type gets seeds for its items (Furniture: table, bed and the like) to feed the AI's naming.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
