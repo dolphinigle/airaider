@@ -264,6 +264,8 @@ Common skills have no minimum (every merc has them).
 
 **Artistry is dropped** (designer, 2026-10-31: "im thinking to drop artistic actually. it overlaps with performance. yea actually drop it." Then: "drop in the ENTIRE docuemnt"): it overlaps Performance. It is removed from every list in D-0298, D-0299 and D-0300; only verbatim quotes still name it.
 
+**Tailoring is a common skill** (designer, 2026-11-01: "ok", on Claude's view that Tailoring should be added: "do you think Tailoring skill good to add?"). It replaces the "Crafting (incl tailoring)" of 2026-10-30. Tailoring runs the Tailor (cloth: the Clothing need, towels, bath robes, bandages, rags); Crafting keeps the Workshop. Its attribute is DEX, as Crafting's is (Claude's notes, for the designer's ruling). Every other workshop already has its own skill, so one skill no longer runs the two busiest workshops. D-0299's skill qualities gain Tailoring (a Tool with Skill: Tailoring, such as shears).
+
 ## Consequences
 
 - The merc card is designed: level and Morale with the level-up click, the merc star and skill stars (a tilted distribution), minimum stars, 0–2 battle skills, 4 common and 14 specific skills with attributes, star caps and XP falloff, attributes, and traits (race, gender, background, body, personality, injury).

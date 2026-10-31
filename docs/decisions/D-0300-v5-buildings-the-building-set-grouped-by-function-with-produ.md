@@ -573,6 +573,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Straw bedding and grapes are removed; wine is made from fruit** (designer, 2026-11-01: "remove straw bedding and grapes (wine just make from \"fruits\")"). The Farm's vineyard goes with grapes. Keep (D-0299) is now gruel, water, rags, scraps and laudanum.
 
+**The Tailor uses Tailoring** (designer, 2026-11-01; the skill is in D-0298). **Ash is renamed fertilizer** (designer, 2026-11-01: "ok rename ash to fertilizer"): the Pasture yields fertilizer, and the Garden's tier 3 toggle Fertilizing consumes it.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
