@@ -210,6 +210,8 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **The AI picks the subtype, or none, when it fits**; subtypes never weight skill rolls.
 - **Furniture subtypes:** Bed, Seat, Table, Storage, Workbench.
 - **Restraint is a separate Type, later** (stocks, cages, chains for cells).
+- **Light joins the Furniture subtypes** (designer, on Claude's sort of RimWorld's furniture: "add: light."): standing lamp, torch stand, brazier, candelabra.
+- **Toys and the like are Baubles** (designer: "toys etc fall into baubles right"; Claude agreed): small things held or kept, such as toys, dice, trinkets and keepsakes.
 
 ## Consequences
 
