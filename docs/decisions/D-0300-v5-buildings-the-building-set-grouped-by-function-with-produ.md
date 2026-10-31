@@ -650,7 +650,7 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **A potion takes glassware, as the bottle** (designer, 2026-11-01: "potion should take glasware"): herbs + spirits + glassware. Glassware is then needed from Medicine tier 3, so its tier drops from 4 to 3.
 
-**Food tier 1 is vegetables and fruit** (designer, 2026-11-01: "food tier 1 should be vegetables and fruit"). Food's intro tier has two goods; fruit is needed from tier 1.
+**Fruit joins Food at tier 2** (designer, 2026-11-01: "food tier 1 should be vegetables and fruit", then on Claude's note that every other tier 1 has one item: "ok maybe put fruit in t2 then"). Food tier 1 stays raw vegetables; tier 2 is meat, fish, fruit, wooden tableware and the Mess Hall.
 
 ## Consequences
 
