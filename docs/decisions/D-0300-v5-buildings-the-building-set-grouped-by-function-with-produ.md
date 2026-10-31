@@ -586,6 +586,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **A cloak is wool only** (designer, 2026-11-01: "cloak should be wool only"). The hides recipe (furs folded into hides, above) is dropped.
 
+**Steel is iron + coal** (designer, 2026-11-01: "steel should be iron + coal"), smelted at the Smithy.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
