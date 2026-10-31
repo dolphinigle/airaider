@@ -129,6 +129,12 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 - **A Style covers a whole look**: Elven means wooden, rustic and the like. The looks Claude kept proposing as separate qualities live inside the Styles.
 - **Dropped:** Grand, Cozy, Heavy and Antique.
 
+**A Style's stars are its beauty** (designer, 2026-10-31, after Claude suggested unstarred tags for Style and Element: "nah i think we'll keep this AND replace artistic. basically higher tier on style = more artistic/beautiful it is but only with respect to that style. sounds good?"):
+- **Styles keep their stars.** More stars means a more artistic, more beautiful piece within that Style: Elven 1★ is a plain wooden stool, Elven 5★ an elven masterpiece.
+- **Artistic is dropped**, because a Style's stars carry it.
+
+Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (how beautiful). One reading keeps them apart: Ornate is busy, and an Eastern 5★ piece is beautiful and plain.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
