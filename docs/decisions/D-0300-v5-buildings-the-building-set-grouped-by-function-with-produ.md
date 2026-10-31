@@ -569,6 +569,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 - **Fish comes from a Hunter's Lodge fishing upgrade,** so Food tier 2 and the meal keep fish. The Hunter's Lodge yields meat, hides, herbs and fish.
 - Claude's notes, for the designer's ruling: ash from a pasture reads oddly; manure fits both the Pasture and the Garden. The Garden's tier 4 toggle Rich Soil (salt) still needs another good.
 
+**Poppy and cotton are removed** (designer, 2026-11-01: "remove poppy and cotton."). Bath robes are made from wool. Claude's notes, for the designer's ruling: Keep loses poppy (D-0299's first draft), and laudanum needs a new recipe; herbs + spirits at the Alchemy Lab keeps it, or it goes too.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
