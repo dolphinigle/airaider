@@ -221,7 +221,7 @@ const MAKE = [
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs"]]], ["sweet drinks", [["honey", "milk"]]],
     ["beer", [["grain"]], "Brewery upgrade"], ["wine", [["fruit"]], "Brewery upgrade"],
     ["gruel", [["grain"]]]]],
-  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience scrolls", [["parchment"]], "a Dark magic slot"], ["fire stones", [["stones"]], "a Fire magic slot"]]],
+  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience collars", [["leather"]], "a Dark magic slot; leather is Claude's draft", true], ["fire stones", [["stones"]], "a Fire magic slot"]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -251,7 +251,7 @@ const TERROR = {
   Discipline: {1: [["Torture Chamber", []], ["Captive master", []], ["Rope", ["rope"]]],
     2: [["Upgrade", []], ["Relic slot", []], ["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
     3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
-    4: [["Upgrade", []], ["Relic slot", []], ["Obedience scrolls", ["obedience scrolls"]], ["Steel tools", ["steel tools"]]]},
+    4: [["Upgrade", []], ["Relic slot", []], ["Obedience collars", ["obedience collars"]], ["Steel tools", ["steel tools"]]]},
 };
 const PRESTIGE = {
   Library: {2: ["Lamplight", "oil"], 3: ["Copying", "parchment"], 4: ["Annals", "ink"]},

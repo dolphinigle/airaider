@@ -377,6 +377,8 @@ Claude's draft, for the designer's ruling:
 - **Discipline's width stays as it is** (17 items against Keep's 20); the balance pass tunes it through the room's upgrades.
 - The placeholder goods (iron shackles, branding iron, scraps, laudanum) are gone; rope comes back as a Discipline tier 1 good. Claude's notes, for the designer's ruling: rope is made at the Workshop from flax.
 
+**Obedience scrolls become obedience collars** (designer, 2026-11-01: "change obedience srolls to obedience collar"). Discipline tier 4 consumes obedience collars, made in the Magic Workshop's Dark magic slot. Claude's notes, for the designer's ruling: a collar is worked from leather, not parchment.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
