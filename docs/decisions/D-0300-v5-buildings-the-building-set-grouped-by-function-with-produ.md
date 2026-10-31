@@ -305,6 +305,18 @@ Claude's draft, for the designer's ruling: **the Clothing tiers.** Leather comes
 | 4 (→20) | Embroidered clothes · Jewelry · Fine boots | dyed thread · silver or gems · leather + steel | Tailor · Smithy (Mine silver and gems) · Tailor + Smithy |
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
+**The designer's Clothing tiers** (2026-10-31: "tier 1 should just be Linen. tier 2: basic clothes, boots, laundry (consumes water). tier 3: belts and clasps, cloak, soap (for laundry). tier 4: fine clothes, jewelry, fine boots  -- btw same as song of syx you should allow multiple recipes for some of the items, eg basic clothes can be made from linen or leather"). This replaces Claude's Clothing draft; recipes and makers are Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes (recipes, "or" = alternatives) | Made at |
+|---|---|---|---|
+| 1 (→9) | Linen | flax | Tailor (Farm flax) |
+| 2 (→14) | Basic clothes · Boots · Laundry (a room) | linen or leather · leather · water | Tailor · Tailor (Tannery upgrade) · (the Well) |
+| 3 (→18) | Belts and clasps · Cloak · Soap for the Laundry | leather + iron · wool or fur · oil | Tailor + Smithy · Tailor (Pasture wool or Hunter's Lodge fur) · Farm (seed press) |
+| 4 (→20) | Fine clothes · Jewelry · Fine boots | linen or wool + dye · silver or gems · leather + steel | Tailor (Garden dye) · Smithy (Mine) · Tailor + Smithy |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+- **Goods can have several recipes, as in Song of Syx:** basic clothes from linen or from leather. This is the same idea as Hot bath burning wood or charcoal.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
