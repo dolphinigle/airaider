@@ -84,6 +84,14 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 
 **The Bathhouse is a Morale building** (designer, 2026-10-31, on Claude's Bathhouse as a Prestige building: "bathhouse sounds like a morale building instead.").
 
+**Prestige pauses; Morale is consumption** (designer, 2026-10-31: "lets just save prestige progress for now. lets go to morale. so the key concept for morale is CONSUMPTION. i.e., all ways to increase morale is by consuming something, and its progressively more. for example, initially mercs have no needs. Then you can unlock a need using prestige, for eaxmple FOOD. then you can start filling th eneed (its a score, no food just means storywise they forage on their own and hence lowmorale), for example by supplying vegetables. Then kitchen allows you to supplier more types, e.g, vegetable and meat (doesnt mean its half each, the amount total should incrase, maybe even just originally 10 vegies now 10 vegies and 10 meats). same for say Hygiene need. initially Wood for bathhouse, then soap, which takes a production chain (flower -> oil, then oil + flower -> soap). same for Drink, initially just well for water, then beer, etc. what do you think?"):
+- **Prestige progress so far is saved and paused** (eight kept; Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza proposed).
+- **Every way to raise Morale is consuming something, progressively more.**
+- **Mercs start with no needs. A need is unlocked with Prestige** (Food, Hygiene, Drink).
+- **A need is a score.** An unfilled need is just low: with no food, the mercs forage for themselves (story) and Morale stays low.
+- **Each need climbs through goods.** Food starts with vegetables; the Kitchen adds meat. **A new good adds to the total, never splits it**: 10 vegetables become 10 vegetables plus 10 meat.
+- **Hygiene:** wood for the Bathhouse, then soap through a chain (flowers → oil; oil + flowers → soap). **Drink:** water from a Well, then beer, and so on.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
