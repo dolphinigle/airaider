@@ -606,6 +606,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Honey is made from flowers** (designer, 2026-11-01: "honey should be \"made\" from flowers"): the Pasture's beehives consume the Farm's flowers.
 
+**Dye is flowers + salt** (designer, 2026-11-01, on Claude's herbs + salt or flowers + salt: "nah i think flower + salt good, do it"). Salt is the mordant. Claude's notes, for the designer's ruling: made at the Alchemy Lab.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
