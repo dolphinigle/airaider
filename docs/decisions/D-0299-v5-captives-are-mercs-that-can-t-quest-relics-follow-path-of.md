@@ -333,6 +333,8 @@ Claude's draft, for the designer's ruling:
 
 **Rope, switch and stocks are removed from Discipline** (designer, 2026-11-01, on the production chain page: "remove switch, stocks, rope, i dont think they were designed yet?"). The Discipline list was Claude's first draft. Discipline is now whip, iron shackles, branding iron and cages; Keep is gruel, water, rags, scraps and laudanum (D-0300 has the removals). Both lists stay a first draft.
 
+**Whip and rags are removed; Terror's goods are not designed yet** (designer, 2026-11-01: "remove whip and rags. -- in general the terror needs thing werent designed properly yet."). What is left (Discipline: iron shackles, branding iron, cages; Keep: gruel, water, scraps, laudanum) is a placeholder. The two dreads stand; their goods get a proper design pass later.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
