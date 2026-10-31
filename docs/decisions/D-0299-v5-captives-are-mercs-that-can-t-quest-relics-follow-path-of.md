@@ -383,6 +383,8 @@ Claude's draft, for the designer's ruling:
 
 **Gruel is grain + water** (designer, 2026-11-01: "gruel is grain + water"), made at the Kitchen.
 
+**Discipline tier 4 also takes beasts** (designer, 2026-11-01: "discipline t4 should take beasts"). Tier 4 is the upgrade, a relic slot, obedience collars, steel tools and beasts.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
