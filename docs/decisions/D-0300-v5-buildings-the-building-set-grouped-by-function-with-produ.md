@@ -69,6 +69,7 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - **Kept: Library, Garden, Zoo, Stage, Colosseum.** The Trophy Hall, Hall of Heroes, Shrine, Feast Hall and Monument were not kept.
 - **Every Prestige building works the same way in v5:** an upgrade tree, plus workers and relics assigned to it. No special conversion rule.
 - **Every Prestige building gives the same total Prestige when maxed.** They differ in how they get there: some are relic-heavy, some worker-heavy, some upgrade-heavy.
+- **Some also consume materials to produce extra Prestige** (designer, 2026-10-31, in the same exchange: "some can consume materials to function too yea", then "to produce extra prestige*").
 
 ## Consequences
 
