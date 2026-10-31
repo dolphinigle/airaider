@@ -349,6 +349,15 @@ Claude's draft, for the designer's ruling:
 - **Every captive already has a pen,** so no Pen item.
 - Claude's notes, for the designer's ruling: tier 1 stays gruel and water; tier 4 lists cloak twice, so it has five items and wants a sixth; the common area needs a name.
 
+**The Captives' Yard; Keep is settled** (designer, 2026-11-01, on Claude's notes: "Captives Yard sounds good. tier 1 is correct. last one add games."). The common area is the **Captives' Yard**. Tier 1 is gruel and water. Claude's reading: games already sat in tier 3, so it moves to tier 4, which leaves six items in each:
+
+| Tier (Lv) | Keep |
+|---|---|
+| 1 (→9) | gruel · water |
+| 2 (→14) | basic clothes · herbs · linen · soap · bandages · Captives' Yard (a room) |
+| 3 (→18) | bread · juice · boots · towels · wooden tableware · wood (the Yard's bath upgrade) |
+| 4 (→20) | meal · cloak · dairy products · tinctures · beer · games |
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
