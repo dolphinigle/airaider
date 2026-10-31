@@ -505,6 +505,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Colosseum's upgrades named** (designer, 2026-11-01, on Claude's table: "replace second gate with Holding Cells"): 1 Sand Pit (a captive fighter, bare-fisted); 2 Holding Cells (a captive fighter; toggle Cutmen: bandages); 3 Grandstand (a captive fighter; toggle Armed Bouts: blunted arms from the Smithy); 4 Beast Pens (no slot; toggle Beast Fights: meat).
 
+**The Salon settled** (designer, 2026-11-01, on Claude's swap and Banquet Hall: "music corner and card room probably swapped? portrait wall is very unclear, bad, plse suggest something else that makes sense with banquet", then "good next"): 1 Parlor (Host: merc, Performance or Negotiation); 2 Card Room (Courtier: merc or captive, Roguery; toggle Gaming Tables: games); 3 Music Room (Musician: merc or captive, Performance; toggle Wine Service: wine); 4 Banquet Hall (relic: Baubles; toggle Banquet: fine meals).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
