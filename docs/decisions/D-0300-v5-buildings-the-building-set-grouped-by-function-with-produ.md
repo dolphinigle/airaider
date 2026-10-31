@@ -521,9 +521,37 @@ Claude's notes, for the designer's ruling: beasts is a new good, live animals ca
 
 **The Colosseum's tier 4 consumes beasts** (designer, 2026-11-01: "colosseum consuem beasts already didnt it?"): the designer's tier 4 was beasts from the start; Claude's tables had turned it into meat. Fixed: Beast Fights consumes beasts, the same live animals as the Zoo's Exotic Area.
 
+**The Guild Hall; all eight Prestige buildings settled; the building shape is the template** (designer, 2026-11-01, on Claude's Guild Hall: "guild hall shoudl definitely have relics like tapestries and the likes. upkeep should be: linen (for carpets/tapestries), some kind of drink for guests, and some kind of snack for guests", then on Claude's table: "ok all good. save and record, an in particular, save this \"shape\" for buildings. i think the same shape will be used in most places, e.g., for farm upgrades, etc."):
+- **Guild Hall:** no worker. 1 Entrance Hall (relic: Decor); 2 Meeting Room (relic: Decor; toggle Carpets: linen); 3 Guest Gallery (relic: Decor; toggle Guest Ale: beer); 4 Council Chamber (relic: Decor; toggle Sweetmeats: sweets). Tapestries are an optional want.
+
+**The building shape** (the template for most buildings, Prestige and beyond, e.g. the Farm's upgrades):
+- **Tiers 1–4, plus tier 5 for the postgame** (requirements to be designed). Prestige opens each tier.
+- **Each tier is one named upgrade.** Names are plain places or fittings (Display Cases, Herbivore Area) and never hint at a relic subtype.
+- **An upgrade unlocks at most one slot:** a worker (merc, captive, or either, with a skill) or a relic (a required Type, never a subtype; a subtype can only be an optional want). Some upgrades unlock no slot.
+- **An upgrade may unlock one toggle:** switched on, the building consumes one input each week for more output. **Tier 1 has no toggle.** A tier N toggle consumes goods of tier N or lower; higher tiers draw more processed goods.
+- **The mix varies by building:** relic-heavy, worker-heavy, or upgrade-heavy.
+- Every quantity is weekly.
+
+**The eight Prestige buildings:**
+
+| Building | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Library | Reading Room: Scribe (merc/captive) | Study Alcove: relic (Literature); Lamplight (oil) | Long Hall: relic (Literature); Copying (parchment) | Archive Vault: relic (Literature); Annals (ink) |
+| Colosseum | Sand Pit: captive fighter | Holding Cells: captive fighter; Cutmen (bandages) | Grandstand: captive fighter; Armed Bouts (blunted arms) | Beast Pens: no slot; Beast Fights (beasts) |
+| Salon | Parlor: Host (merc; Performance or Negotiation) | Card Room: Courtier (merc/captive, Roguery); Gaming Tables (games) | Music Room: Musician (merc/captive, Performance); Wine Service (wine) | Banquet Hall: relic (Baubles); Banquet (fine meals) |
+| Armory | Storeroom: Maintainer (merc/captive, Smithing) | Display Cases: relic (Equipment); Oiling (oil) | Wall Mounts: relic (Equipment); Scouring (soap) | Pedestals: relic (Equipment); Refitting (belts) |
+| Museum | Plinths: relic (any) | Glass Cases: relic (any); Draping (linen) | Preserving Room: relic (any); Preserving (spirits) | Grand Gallery: relic (any); Vitrines (glassware) |
+| Garden | Garden Paths: relic (Decor) | Fountain: no slot; Running Water (water) | Hedge Maze: relic (Decor); Fertilizing (charcoal) | Pavilion: relic (Decor); Rich Soil (mineral mud) |
+| Zoo | Pathway: Keeper (merc/captive, Animal Handling) | Herbivore Area: no slot; Grazing (raw vegetables) | Predator Area: no slot; Feeding (meat) | Exotic Area: no slot; New Stock (beasts) |
+| Guild Hall | Entrance Hall: relic (Decor) | Meeting Room: relic (Decor); Carpets (linen) | Guest Gallery: relic (Decor); Guest Ale (beer) | Council Chamber: relic (Decor); Sweetmeats (sweets) |
+
+New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge capture upgrade), blunted arms (Smithy), parchment (Workshop), ink (Alchemy Lab). Where a building has no worker, its toggles carry the relics' upkeep.
+
+**Next: a production chain document** (designer, same message: "after that i think we want to recap all the production chain thing and make a document / design on it and in paritcular to keep track what are all the chains/productiosn we have already"): one place listing every good, its recipe(s), its maker and its users.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
-- Open, Prestige: the eight kept buildings, revisited for overlap with the Morale buildings.
+- Open, Prestige: tier 5 (postgame) for each building; the toggles' Prestige amounts (Balance).
 - Open, Resource production and Quest buildings; material tiers (Claude: wood → stone → iron → a quest-only rare material); sub-buildings (Claude: none but the Dormitory); each building's upgrade tree and Fixed/Asked slot table (D-0299).
 
