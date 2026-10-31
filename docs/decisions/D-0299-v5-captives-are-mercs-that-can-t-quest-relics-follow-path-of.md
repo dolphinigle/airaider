@@ -358,6 +358,18 @@ Claude's draft, for the designer's ruling:
 | 3 (→18) | bread · juice · boots · towels · wooden tableware · wood (the Yard's bath upgrade) |
 | 4 (→20) | meal · cloak · dairy products · tinctures · beer · games |
 
+**Discipline's tiers: one room, upgraded each tier** (designer, 2026-11-01, on Claude's Discipline draft: "tier 1: some kind of either torture chamber os oemthing to discipline bad slaves, and a captive master or something (merc slot intimidation) in that room, and ropes. tier 2: upgrade of the above room, iron, a relic slot, meat, hides. tier 3: upgrade of the above, relic slot, tools, blunted arms, cages. tier 4: upgrade, relic slot, obedience scrolls (dark magic in workshop), steel tools."). This replaces Claude's draft:
+
+| Tier (Lv) | Discipline |
+|---|---|
+| 1 (→9) | a discipline room · its captive master (a merc slot, Intimidation) · rope |
+| 2 (→14) | the room's upgrade · a relic slot · iron · meat · hides |
+| 3 (→18) | the room's upgrade · a relic slot · tools · blunted arms · cages |
+| 4 (→20) | the room's upgrade · a relic slot · obedience scrolls (the Magic Workshop, a Dark magic slot) · steel tools |
+
+- **Discipline follows the building shape (D-0300):** one room, an upgrade each tier, at most one slot per upgrade, plus the goods it consumes.
+- Claude's notes, for the designer's ruling: the captive master is the Overseer (above: a merc job that adds XP to captives); the relic slots take the Restraint Type; the room and upgrade names are open; "tools" reads as iron tools from the Smithy (tier 3, before steel tools at tier 4); obedience scrolls are parchment at the Magic Workshop, as healing scrolls are; Discipline holds 17 items against Keep's 20 and the six-per-tier target.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
