@@ -430,6 +430,8 @@ Claude's notes, for the designer's ruling: the Salon shares Negotiation with the
 
 Claude's notes, for the designer's ruling: jumping around stays balanced if (1) value per cost never rises with tier, so rushing a high tier is never a shortcut, only a different shape; (2) Morale and Prestige count totals, not completion, so order changes the path but not the budget; (3) the balance tests also run skewed paths (rush one building, spread wide, specialize one need) and check each lands within a set band of the reference path.
 
+**Spreading is the most effective path, but not by too much** (designer, 2026-11-01, on Claude's band around the reference path: "it should actually be the opposite i think? spreading out should be the \"most effective way but not by TOO much."): the reference path (each tier maxed in every aspect) is the best path; skewed paths land a little below it, never above.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
