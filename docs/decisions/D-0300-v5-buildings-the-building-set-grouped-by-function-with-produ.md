@@ -119,7 +119,7 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 - Claude's tier drafts so far: Food (vegetables; + meat via the Kitchen; + bread), Drink (water; + beer; + wine), Hygiene (hot water; + soap; + perfume), Clothing (hides; + linen; + fine clothes), Medicine (herbs; + salves; + tonics), Entertainment (Tavern burning beer; + Gambling Den burning gold).
 - **Next: each need's tiers.** The designer would like many, ideally 10.
 
-Claude's note on tier count (for the designer's ruling): 10 tiers a need works only if higher tiers are recipes from goods already made (Food: vegetables, meat, bread, stew, ... feast), not 60 new raw goods. Plan 10 on paper; build 1–5 in v5.
+Claude's note on tier count (for the designer's ruling): 10 tiers a need works only if higher tiers are recipes from goods already made (Food: vegetables, meat, bread, stew, ... feast), not 60 new raw goods. 
 
 **The player picks: specialize or spread, both viable** (designer, 2026-10-31: "the game design goal is that you have to pick, like in song of syx. you can overspecialize or spread out, both shoudl work."): the player cannot fill every need's every tier, so they choose. Going deep in a few needs and going shallow across many must both work.
 - **Prestige leans toward spreading without locking it in** (designer, same exchange: "but the game prestige value will naturally lean towards spreading, but it doesnt LOCk you into it."): spreading earns more Prestige, but a specialist is never shut out.
@@ -139,7 +139,7 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 
 ## Consequences
 
-- Open, Morale: whether bedroom relics are an exception to consumption (a Rest score) or a multiplier; whether captives have needs (Claude: no, only Terror); chain length in v5 (Claude: 3 steps at most); each need's goods (after Terror).
+- Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
 - Open, Prestige: which of Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza to keep.
 - Open, Resource production and Quest buildings; material tiers (Claude: wood → stone → iron → a quest-only rare material); sub-buildings (Claude: none but the Dormitory); each building's upgrade tree and Fixed/Asked slot table (D-0299).
 
