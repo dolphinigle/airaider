@@ -420,6 +420,10 @@ Claude's notes, for the designer's ruling:
 
 **The Atelier is removed** (designer, 2026-10-31, on Claude's Crafting or Performance for the Atelier: "nah remove atelier and suggest"). The Prestige buildings: Library, Garden, Zoo, Colosseum, Museum, Armory, Guild Hall.
 
+**The Salon is the Performance Prestige building** (designer, 2026-10-31, on Claude's Bard's College, Salon and Circus: "ok lets do Salon instead, seems best"): hosts and courtiers entertain nobles. Claude's draft: Performance, with Negotiation and Roguery; light consumption of wine and fine meals. The Prestige buildings: Library, Garden, Zoo, Colosseum, Museum, Armory, Guild Hall, Salon.
+
+Claude's notes, for the designer's ruling: the Salon shares Negotiation with the Guild Hall; the Colosseum overlaps Entertainment's Brawling Cage (proposed split: the Cage is fights for the mercs, the Colosseum public games); the Library and the Museum both use Lore curators.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
