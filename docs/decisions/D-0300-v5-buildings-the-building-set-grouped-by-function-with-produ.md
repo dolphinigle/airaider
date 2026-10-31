@@ -128,6 +128,7 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 
 **Free order within a need** (designer, 2026-10-31, on whether uneven depth per need is OK: "best is even within each need, you also have freedom. for example for food, best is if we allow them to pick, do they want vegetables first? meat first? etc"):
 - **Goods within a need are even, not a fixed ladder.** The player picks the order: vegetables first or meat first.
+- **The first good may be fixed** (designer, same exchange: "its fine if the first one is fixed though eg baththouse"): Hygiene can always start with the Bathhouse.
 
 ## Consequences
 
