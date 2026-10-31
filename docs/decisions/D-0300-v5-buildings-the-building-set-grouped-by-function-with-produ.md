@@ -660,6 +660,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Cages are iron + rope** (designer, 2026-11-01: "cages is iron + ropes"), made at the Smithy.
 
+**Both boots take rope** (designer, 2026-11-01: "boots should take ropes too (both boots)"): boots are leather + rope; fine boots are leather + steel + rope.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
