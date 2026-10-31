@@ -472,6 +472,13 @@ Claude's notes, for the designer's ruling: a toggle's Prestige counts toward the
 
 **Every quantity is weekly** (designer, 2026-11-01: "while i rmb pls record prestige/work quantity: game is per week turn-based so everything is computed weekly."): Prestige, work, production, consumption and upkeep are all computed per week, the game's turn.
 
+**Toggles per tier for the first three** (designer, 2026-11-01: "library. tier 2 adds parchment consumption. tier 3 adds ink. tier 4 adds dye maybe? or book? pls think. colosseum: tier 2: bandage. tier 3: ??. tier 4: beasts. salon: tier 2: games (like the ones used in entertainemtn). tier 3 wine. tier 4 fine meals"):
+- **Library:** tier 2 parchment, tier 3 ink, tier 4 open (dye or books).
+- **Colosseum:** tier 2 bandages, tier 3 open, tier 4 beasts.
+- **Salon:** tier 2 games (dice or cards, as in Entertainment), tier 3 wine, tier 4 fine meals.
+
+Claude's draft, for the designer's ruling: Library tier 4 **Illumination** consumes dye (already made for Clothing's fine clothes; no new chain); books would be a new Workshop good (parchment + ink + leather). Colosseum tier 3 **Arms**: blunted weapons from the Smithy, worn out weekly; or beer for the crowd.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
