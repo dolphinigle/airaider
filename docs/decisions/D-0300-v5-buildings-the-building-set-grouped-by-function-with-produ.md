@@ -571,6 +571,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Poppy and cotton are removed** (designer, 2026-11-01: "remove poppy and cotton."). Bath robes are made from wool. Claude's notes, for the designer's ruling: Keep loses poppy (D-0299's first draft), and laudanum needs a new recipe; herbs + spirits at the Alchemy Lab keeps it, or it goes too.
 
+**Straw bedding and grapes are removed; wine is made from fruit** (designer, 2026-11-01: "remove straw bedding and grapes (wine just make from \"fruits\")"). The Farm's vineyard goes with grapes. Keep (D-0299) is now gruel, water, rags, scraps and laudanum.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
