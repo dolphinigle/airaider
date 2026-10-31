@@ -668,6 +668,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 - **The Mine's ore is iron ore.** The Garden-to-Farm fix is answered by "the Farm is the raw-material source" (above), so the Morale tables' Garden makers read as the Farm.
 - The Garden's tier 4 toggle is still open (the designer asks for a Lightning magic idea).
 
+**Strong fertilizer: Lightning magic's home job; the Garden's tier 4** (designer, 2026-11-01, on Claude's storm soil (lightning fixes nitrogen): "sounds good but instead rename it strong fertilizer or something, made with fertilizer + thunder magic"). **Strong fertilizer** is fertilizer worked in the Magic Workshop's Lightning slot. The Garden's tier 4 toggle Rich Soil consumes it, in place of salt. Every magic now has a home job: Fire (fire stones, Magicians), Frost (ice), Lightning (strong fertilizer), Holy (healing scrolls), Dark (obedience collars).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

@@ -221,7 +221,7 @@ const MAKE = [
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs", "water"]]], ["sweet drinks", [["milk", "juice"], ["honey", "juice"], ["herbal drinks", "honey"], ["herbal drinks", "milk"]]],
     ["beer", [["grain", "woodenware"]], "Brewery upgrade; tableware is the barrel"], ["wine", [["fruit", "woodenware"]], "Brewery upgrade; tableware is the barrel"],
     ["gruel", [["grain", "water"]]]]],
-  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience collars", [["leather"]], "a Dark magic slot; leather is Claude's draft", true], ["fire stones", [["stones"]], "a Fire magic slot"]]],
+  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience collars", [["leather"]], "a Dark magic slot; leather is Claude's draft", true], ["fire stones", [["stones"]], "a Fire magic slot"], ["strong fertilizer", [["fertilizer"]], "a Lightning magic slot"]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -259,7 +259,7 @@ const PRESTIGE = {
   Salon: {2: ["Gaming Tables", "games"], 3: ["Wine Service", "wine"], 4: ["Banquet", "fine meal"]},
   Armory: {2: ["Oiling", "oil"], 3: ["Scouring", "soap"], 4: ["Refitting", "belts and clasps"]},
   Museum: {2: ["Draping", "linen"], 3: ["Preserving", "spirits"], 4: ["Vitrines", "glassware"]},
-  Garden: {2: ["Running Water", "water"], 3: ["Fertilizing", "fertilizer"], 4: ["Rich Soil", "salt"]},
+  Garden: {2: ["Running Water", "water"], 3: ["Fertilizing", "fertilizer"], 4: ["Rich Soil", "strong fertilizer"]},
   Zoo: {2: ["Grazing", "vegetables"], 3: ["Feeding", "meat"], 4: ["New Stock", "beasts"]},
   "Guild Hall": {2: ["Carpets", "linen"], 3: ["Guest Ale", "beer"], 4: ["Sweetmeats", "sweets"]},
 };
@@ -407,7 +407,6 @@ for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of
 const prestigeOnly = [...goods.values()].filter(x => needTier(x.name) == null && x.users.some(u => u.kind === "Prestige")).map(x => x.name);
 pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join("; ") : "Tier rule holds: every Prestige toggle consumes goods of its own tier or lower.", goods: []});
 pts.push({text: "Makers are Claude's draft (Alchemy Lab).", goods: ["soap", "dye"]});
-pts.push({text: "Garden T4 Rich Soil consumed mineral mud, now salt; salt spoils soil. It needs another good.", goods: ["salt"]});
 pts.push({text: "Prestige-only goods: no need uses them, so their tier comes from the toggle (shown as P).", goods: prestigeOnly});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
 if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
