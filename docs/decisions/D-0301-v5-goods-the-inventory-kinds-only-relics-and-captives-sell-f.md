@@ -1,0 +1,31 @@
+---
+id: D-0301
+title: v5 goods: the inventory kinds; only relics and captives sell for gold
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-11-01
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []
+---
+
+## Context
+
+Before the production chain document (NOW item 7), the designer asked whether goods are items or something else (2026-11-01). D-0291 had ruled that only quest goods sell for gold, relics are the emergency gold, and farmed goods never sell but trade for each other once a building unlocks it. The finding that quest-only gold piles up with nothing to buy (E-0027) bears on any gold source.
+
+## Decision
+
+**Three kinds of things, plus the roster** (designer, 2026-11-01, on Claude's split of goods, currency and items: "ok yea there are three of those", then "ok so list of \"inventory\" is liek: mercs, captives, relics, goods, currency?"):
+- **Goods:** bulk counts with no quality or rolls, flowing weekly. Workshops make them (D-0300); quests may give rare ones.
+- **Currency:** stackable, quest-only, spent by the player's click (Star-up, the rerolls).
+- **Items:** one-of-a-kind rolled objects: relics and gear.
+- The inventory lists are mercs, captives, relics, goods and currency. Claude's notes, for the designer's ruling: gear (v4 kits, NOW item 9) is a list too, and gold is a counter of its own.
+
+**Only relics and captives sell for gold** (designer, 2026-11-01: "i think for simplicity we just dont let u sell non (relic, captive) for gold"). Goods, currency, gear and mercs never sell. This narrows D-0291's "only stuffs from quests can be sold for gold": quest goods no longer sell.
+
+## Consequences
+
+- Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.
+- Farmed goods still trade for each other once a building unlocks it (D-0291); that building is open.
+- Open (Claude's notes, for the designer's ruling): whether currency is a tab of goods or its own list (with selling settled, this is only presentation); durable goods (towels, tableware) as the same weekly consumption at a lower rate; each good's tier as the lowest need tier that unlocks its recipe; no storage cap or spoilage in v5; workshops make goods only, while gear and relics come from drops and forging.
