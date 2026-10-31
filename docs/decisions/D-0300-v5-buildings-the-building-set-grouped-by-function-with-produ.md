@@ -470,6 +470,8 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 
 Claude's notes, for the designer's ruling: a toggle's Prestige counts toward the held total, so running out of its input lowers Prestige like any other shortfall; the game could warn a week ahead when stock won't cover a toggle. Morale's production checklist is the same idea, so both systems switch consumption on per building.
 
+**Every quantity is weekly** (designer, 2026-11-01: "while i rmb pls record prestige/work quantity: game is per week turn-based so everything is computed weekly."): Prestige, work, production, consumption and upkeep are all computed per week, the game's turn.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
