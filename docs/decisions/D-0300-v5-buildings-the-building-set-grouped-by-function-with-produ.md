@@ -130,6 +130,10 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 - **Goods within a need are even, not a fixed ladder.** The player picks the order: vegetables first or meat first.
 - **The first good may be fixed** (designer, same exchange: "its fine if the first one is fixed though eg baththouse"): Hygiene can always start with the Bathhouse.
 
+**Needs are per merc, with access per merc** (designer, 2026-10-31, on Claude's rule that a need's score is the count of goods supplied, each equal, and whether a good counts only in full: "i think its per merc. i imagine the ui is like there will be a checkbox for each merc wher you can designate what items are avialble to each or something"):
+- **Each merc's need score counts the goods that merc gets.**
+- **The player sets each merc's access:** a checkbox per merc per good (as Song of Syx's access menu).
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
