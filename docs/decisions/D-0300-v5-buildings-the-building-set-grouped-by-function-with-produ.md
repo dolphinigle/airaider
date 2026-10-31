@@ -493,6 +493,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **Armory toggles: oil, soap, belts** (designer, 2026-11-01, on Claude's reorder after "im thinking you should pick something thats used in hygiene, basically something used to wash theme. you can move around 2-4": "sounds good. next"): tier 2 oil (rust-proofing), tier 3 soap (washing), tier 4 belts (new straps and clasps). Each tier draws a more processed good.
 
+**The Museum: four relic slots, no worker** (designer, 2026-11-01, on Claude's draft: "alls ounds good. next"): tier 1 Display case, tier 2 Gallery, tier 3 Specimen room, tier 4 Grand hall, each a relic slot. Toggles: tier 2 linen (display cloths), tier 3 spirits (preserving specimens), tier 4 glassware (cases and jars). The toggles stand in for a worker as the relics' upkeep; with them off, the Museum earns only a small static amount.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
