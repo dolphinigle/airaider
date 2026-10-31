@@ -82,6 +82,8 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - **Some buildings need a unit with a trait:** the Temple needs a slaver with fire magic.
 - **Scouting is per region** (a Scout Outpost each for the city, forest, desert, sea and vale), and **offices hold specialists** (Marketer, Insurer, Rescuer, Damage Control): ideas for the Quest category.
 
+**The Bathhouse is a Morale building** (designer, 2026-10-31, on Claude's Bathhouse as a Prestige building: "bathhouse sounds like a morale building instead.").
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
