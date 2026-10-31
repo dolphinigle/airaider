@@ -244,7 +244,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 | **Subtype** | Optional, from the Type's own list (the only per-Type data; Tool has none) |
 | **Star, level** | The star tilts the quality stars; the level caps them |
 | **Craftsmanship** | Always there, star-rolled |
-| **Rolled qualities, 1–3** | One each at most from three groups, all written **Group: Value**: **Skill** (20: the 18 non-battle skills, Combat, Magic), **Element** (6: "Enchanted: Fire", Ice, Thunder, Holy, Dark, Physical), **Style** (11) |
+| **Rolled qualities, 1–3** | One each at most from three groups, all written **Group: Value**: **Skill** (19: the 17 non-battle skills, Combat, Magic; 20 before Construction was removed), **Element** (6: "Enchanted: Fire", Ice, Thunder, Holy, Dark, Physical), **Style** (11) |
 
 - **Skill is zero or one on every Type**: Tool and Literature lose "exactly one".
 - **Ornate is dropped**: Style stars already mean beauty and Craftsmanship how finely it's made. A show room wants its theme's Style.
@@ -299,7 +299,7 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 - **Renovation re-asks only the Asked fields,** so it never breaks a building's job.
 - Each building's Fixed/Asked table comes with the building design.
 
-**Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic) and the Tool seed list drops the plumb line.
+**Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic) and the Tool seed list drops the plumb line. Earlier lists here that name Construction or "the 18 non-battle skills" predate this.
 
 ## Consequences
 

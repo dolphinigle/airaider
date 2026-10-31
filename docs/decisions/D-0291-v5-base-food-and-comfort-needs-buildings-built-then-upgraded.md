@@ -51,6 +51,8 @@ Then (2026-10-30): "yes higher level requires comfort, and comfort is \"upkeep\"
 
 **Comfort is renamed Morale** (designer, 2026-10-30, D-0298: "hmm change comfort to Morale then").
 
+**No construction job** (designer, 2026-10-31, D-0298, D-0300): the Construction skill is removed and building and upgrading happen instantly, so resource weeks have no construction site.
+
 ## Consequences
 
 - Needs are the upkeep that home jobs exist to pay (D-0289's Song of Syx split); findings.md agrees that costs the player can't dodge are what set the surplus (E-0013).
