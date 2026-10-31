@@ -517,6 +517,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 Claude's notes, for the designer's ruling: beasts is a new good, live animals caught by the Hunter's Lodge (a capture upgrade). The Colosseum's Beast Fights could consume beasts too, instead of meat.
 
+**Zoo upgrade names** (designer, 2026-11-01: "Keeper's lodge bad, pls change. im thinking first one is pathway, then herbivoer area, etc"): 1 Pathway (Keeper); 2 Herbivore Area (Grazing: raw vegetables); 3 Predator Area (Feeding: meat); 4 Exotic Area (New Stock: beasts). These replace Keeper's Lodge, Paddock, Predator Pit and Menagerie.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
