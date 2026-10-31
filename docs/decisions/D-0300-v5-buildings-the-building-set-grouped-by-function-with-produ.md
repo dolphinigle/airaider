@@ -231,6 +231,16 @@ Claude's draft, for the designer's ruling, for the third good:
 
 **The Bathhouse table is approved; tier 5's requirements stay open** (designer, 2026-10-31: "dont decide what the luxury ones require. just put it as to be thinked or something. other than that this loos good."). Claude's earlier note about a quest-only ingredient is withdrawn.
 
+Claude's draft, for the designer's ruling: **the Food need on the Bathhouse template**, served at a **Mess Hall** (Food's Morale building, as the Bathhouse is Hygiene's). The Kitchen cooks for it.
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Raw vegetables | vegetables | Farm |
+| 2 (→14) | Meat · Bread · Eggs | game · bread · eggs | Hunter's Lodge · Farm grain + Kitchen oven · Pasture |
+| 3 (→18) | Stew + cook · Cheese · Fruit | meat + vegetables · cheese · fruit | Kitchen (a Mess Hall cook slot) · Pasture milk + Kitchen · Garden orchard |
+| 4 (→20) | Roast · Pastries · Spices | meat + herbs · flour + honey · spices | Kitchen · Kitchen (Garden apiary honey) · Market (bought with gold) |
+| 5 (postgame) | luxury versions of the consumed goods | to be designed | to be designed |
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
