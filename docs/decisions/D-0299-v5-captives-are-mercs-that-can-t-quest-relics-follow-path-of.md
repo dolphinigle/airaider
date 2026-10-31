@@ -175,6 +175,12 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **A room's wants apply to every slot in it.** Each slot has its own requirement (bed: Furniture; corner: Decor OR Baubles), and its upgrade level decides how many slots it has. The rating is the sum over the slots, Craftsmanship always included. A mismatched relic still earns its Craftsmanship, so it is a stopgap, never worthless.
 - Example: Khaz's bedroom wants Ancient, Ornate and Holy (a random roll, so he keeps a shrine corner). The Japanese Tavern wants Japanese and Ornate.
 
+**Skill qualities, and enchantment names** (designer, 2026-10-31, on Tool's Sturdy and Precise: "ok looking at this, i think we can add a new set of qualities: qualtiies that CORRESPOND to mercenary skills. for example doctor quality. its how well theya re USEFUL for it. lets go back to furniture and see if this is good."; then: "for the magic ones, the ai text shouldnt be fiery, should be enchanted:fire i think. maybe even the names too. yea i think skill is good. so quality is like skill:nature, without the \"skill\" part i think ai can get confused eg nature. minimum star doesnt apply to relic i think. ok try see if it makes sense. especially some of them like intimidation, does an intimidation furniture make sense for example. check one by one with ai if u need."):
+- **Skill qualities:** one for each merc skill, measuring how useful the relic is for that skill. They are written **"Skill: Nature"**: the prefix keeps the AI from reading the word alone ("nature").
+- **The Element group is written "Enchanted: Fire"**, in the AI text and probably in the display name too.
+- **Skill minimum stars (D-0298) don't apply to relics.**
+- Decor's qualities are skipped for now (designer: "skip this type, one of the hardest").
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
