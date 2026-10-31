@@ -177,6 +177,10 @@ Claude's notes, for the designer's ruling: these are the balancing pass's anchor
 
 Claude's notes, for the designer's ruling: the level anchors become tier 1 → Lv 7, 2 → 13, 3 → 19, 4 → 25 (the same six-level step), and 5 → unlimited. Tooth powder is dropped.
 
+**Tier 1 is generous; levels slow down after it** (designer, 2026-10-31: "but tier 1 should just be more generous i think, e.g., tier is up to level 9, then it slows down considerably after that."): every need filled through tier 1 is enough for Lv 9.
+
+Claude's draft, for the designer's ruling, with shrinking steps (+5, +4, +3): tier 1 → Lv 9, 2 → 14, 3 → 18, 4 → 21, 5 → unlimited. This replaces Claude's earlier six-level step.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
