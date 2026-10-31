@@ -658,6 +658,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Practice weapons are wood + rope** (designer, 2026-11-01: "practice weapons should be wood + rope"). With no metal in them, Claude moves them to the Workshop (Claude's notes, for the designer's ruling).
 
+**Cages are iron + rope** (designer, 2026-11-01: "cages is iron + ropes"), made at the Smithy.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
