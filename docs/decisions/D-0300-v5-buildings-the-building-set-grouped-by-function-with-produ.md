@@ -582,6 +582,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Honey moves to the Pasture** (designer, 2026-11-01: "move honey to pasture i think?"). Beekeeping is animal work (Animal Handling); the Farm's apiary goes.
 
+**Parchment is made from hides or flax** (designer, 2026-11-01, asking "parchment: made from either flax, hides, or wood maybe? what do u suggest?", then on Claude's hides or flax: "agree"). Two recipes at the Workshop: hides (true parchment) or flax (linen paper). Wood is left out, being already the most-used input.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

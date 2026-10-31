@@ -196,7 +196,7 @@ const MAKE = [
   ["Workshop", "Crafting · wood", [
     ["wooden tableware", [["wood"]], "plates and cups; serves Food and Drink"], ["splints", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"],
     ["games", [["wood"], ["parchment"]], "dice or cards"],
-    ["parchment", [], "what it is made from is open", true]]],
+    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"]]],
   ["Tailor", "Tailoring (specific) · cloth", [
     ["linen", [["flax"]]], ["towels", [["linen"]]], ["bath robes", [["wool"]]],
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather"]]],
@@ -409,7 +409,7 @@ pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join
 pts.push({text: "Fix Garden → Farm in the Morale tables (the Farm is the raw source; the Garden is Prestige only).", goods: ["fruit", "flowers"]});
 pts.push({text: "Makers not assigned yet.", goods: ["soap", "dye"]});
 pts.push({text: "Garden T4 Rich Soil consumed mineral mud, now salt; salt spoils soil. It needs another good.", goods: ["salt"]});
-pts.push({text: "Inputs not decided yet. Parchment must stay tier 3 or lower (it is T2 here, through games).", goods: ["parchment", "ink"]});
+pts.push({text: "Inputs not decided yet.", goods: ["ink"]});
 pts.push({text: "Prestige-only goods: no need uses them, so their tier comes from the toggle (shown as P).", goods: prestigeOnly});
 pts.push({text: "The Mine's ore is implied by the Smithy, never named in the records.", goods: ["iron ore"]});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
