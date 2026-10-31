@@ -29,6 +29,13 @@ Claude drafted 18 buildings by unlock tier (Bunkhouse, Farm, Woodcutter; Hearth,
 - **Buildings fall into four categories: Prestige, Morale, Resource production, and Quest.**
 - **Each category is planned as a progression first** (what it is for, how it grows, which buildings), starting with Prestige. Claude's material tiers and food chain wait for the Resource production pass.
 
+**Many Prestige buildings, chosen by playstyle; each unlock costs more** (designer, 2026-10-31, on Claude's plan of three Prestige sources (built, displayed, hosted) plus Monuments: "hmm i was thinking we should allow more right? its prestige gated (room upgrades also should have prestige cost). so for example, we can have 10, then players can choose which one to build first depending on their way of playing. unlocking more the prestige cost ramps up?"):
+- **About 10 Prestige buildings**, all gated by Prestige. **The player picks which to unlock first**, by their way of playing.
+- **Each unlock costs more than the last**, whichever building it is.
+- **Room upgrades cost Prestige too.**
+
+Claude's notes, for the designer's ruling: the ramp is linear in the number already unlocked (E-0013: an exponential ladder leaves the top unreachable). Each Prestige building earns from a different activity, so the order a player picks reflects how they play.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
