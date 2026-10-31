@@ -317,6 +317,20 @@ Claude's draft, for the designer's ruling: **the Clothing tiers.** Leather comes
 
 - **Any good in any need can have several recipes, as in Song of Syx** (designer: "(the can have multiple recipes is for everything not just the clothings)"): basic clothes from linen or from leather. This is the same idea as Hot bath burning wood or charcoal.
 
+**Recipes pay no bonus Prestige; only additive goods do** (designer, 2026-10-31: "no it shouldnt give bonus prestige. charcoal gives bonus prestige because it has an additive thing, e.g., in the bathhouse it opens the \"very hot bath\" which needs charcoal or something. do medicine"). This refines "bonus Prestige per resource allowed": an alternative recipe only changes what a good is made from, while a resource that opens a new good (charcoal opens a very hot bath) adds that good, and with it Morale and Prestige.
+
+Claude's draft, for the designer's ruling: **the Medicine tiers.**
+
+| Tier (Lv) | Unlocks | Consumes ("or" = alternative recipes) | Made at |
+|---|---|---|---|
+| 1 (→9) | Medicinal herbs | herbs | Herb Gatherer |
+| 2 (→14) | Bandages · Salve · Splints | linen · herbs + oil · wood | Tailor · Alchemy Lab · Workshop |
+| 3 (→18) | Tinctures · Surgery + surgeon · Sickbay (a room) | herbs + spirits · steel tools | Alchemy Lab (Still) · Infirmary (a Doctor slot; Smithy tools) |
+| 4 (→20) | Painkillers · Elixirs · Blessed remedies | poppy · rare herbs + honey · holy water | Alchemy Lab (Garden poppy) · Alchemy Lab · a slot requiring Holy magic |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain. Blessed remedies give Holy magic a home job, as the Icemaker does for Ice.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
