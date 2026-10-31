@@ -465,6 +465,11 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 
 **A Prestige tier consumes goods of its own tier or lower** (designer, 2026-11-01, on the Salon's wine at tier 2: "esp. since wine/fine meals are tier 3 products"). Claude's reading: a Prestige building's tier N consumes only goods from the needs' tier N or below; wine (Drink tier 3) moves to the Salon's tier 3, fine meals (Food tier 4) to its tier 4. The Colosseum fits (bandages: Medicine tier 2; meat: Food tier 2). The Library's parchment and ink need a tier of 2 or lower when the Resource production pass sets the material tiers.
 
+**Consumption is a building toggle, not a job** (designer, 2026-11-01: "also consumption shouldnt be tied to jobs. it should be tied to the building as toggleable, as in \"you can toggle this on to increase prestige gain\""):
+- **A Prestige building's consumption is a toggle on the building,** unlocked by an upgrade: switch it on and the building consumes the input for more Prestige. Workers don't consume. This replaces the scribe, fighters and courtiers consuming (above): Copying, Armed bouts, Wine service, Banquet and Beast fights are toggles.
+
+Claude's notes, for the designer's ruling: a toggle's Prestige counts toward the held total, so running out of its input lowers Prestige like any other shortfall; the game could warn a week ahead when stock won't cover a toggle. Morale's production checklist is the same idea, so both systems switch consumption on per building.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
