@@ -335,6 +335,20 @@ Claude's draft, for the designer's ruling:
 
 **Whip and rags are removed; Terror's goods are not designed yet** (designer, 2026-11-01: "remove whip and rags. -- in general the terror needs thing werent designed properly yet."). What is left (Discipline: iron shackles, branding iron, cages; Keep: gruel, water, scraps, laudanum) is a placeholder. The two dreads stand; their goods get a proper design pass later.
 
+**Terror is designed on the Morale template, each dread tier twice as wide** (designer, 2026-11-01: "we need to design the terror part now i think. now that we've designed morale and prestige properly, open the terror one and propose the tiers / design. do look at the morale first. rmb the terror one each tier has to be 2x \"wider\" than it because captives only have two of them so they carry more"). A dread tier counts as two needs: tier 1 has two items and tiers 2–4 about six each, so two dreads (about 40 items) against Morale's 60 keep a captive's upkeep at 2/3. Items are goods consumed, rooms and services, as in Morale; a tier N item uses goods of tier N or lower; the level anchors are Morale's (9, 14, 18, 20). Keep reuses the mercs' goods, so captives and mercs draw from the same stock (D-0299's trade-off).
+
+**Keep's tiers** (designer, 2026-11-01, on Claude's Keep draft: "pen is already exists per captive, no need for it specifically. tier 2: basic clothes, herbs, linen, soap, bandages, captive living room (or somehting basically their common area where they can wash etc). tier 3: bread, juice, boots, games, towels, wooden tableware, wood (for common area upgrade to bathe). tier 4: meal, cloak, dairy products, cloak, tinctures, beer"):
+
+| Tier (Lv) | Keep |
+|---|---|
+| 1 (→9) | gruel (Kitchen: grain) · water |
+| 2 (→14) | basic clothes · herbs · linen · soap · bandages · the captives' common area (a room where they gather and wash) |
+| 3 (→18) | bread · juice · boots · games · towels · wooden tableware · wood (the common area upgrades to bathe) |
+| 4 (→20) | meal · cloak · dairy products · tinctures · beer |
+
+- **Every captive already has a pen,** so no Pen item.
+- Claude's notes, for the designer's ruling: tier 1 stays gruel and water; tier 4 lists cloak twice, so it has five items and wants a sixth; the common area needs a name.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
