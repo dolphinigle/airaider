@@ -652,6 +652,10 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Fruit joins Food at tier 2** (designer, 2026-11-01: "food tier 1 should be vegetables and fruit", then on Claude's note that every other tier 1 has one item: "ok maybe put fruit in t2 then"). Food tier 1 stays raw vegetables; tier 2 is meat, fish, fruit, wooden tableware and the Mess Hall.
 
+**The Pasture's animals eat vegetables or grain** (designer, 2026-11-01: "pasture: milk, wool, meat, hides should consume either vegetables or grain"). Milk, wool, meat and hides at the Pasture each consume vegetables or grain as feed. The Hunter's Lodge still hunts meat and hides with no input.
+
+**Beasts also consume meat** (designer, 2026-11-01: "beasts should consume meat"). Claude's reading: beasts are cages + meat (predators are fed meat; the cages ruling stands).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
