@@ -124,6 +124,11 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 - **Dropped:** Comfortable (it doesn't fit every piece: a table), Spacious, Luxurious (a duplicate of Ornate), Clean, Shackled, Shelved.
 - Claude's lesson: a Type quality has to fit **every** item of the Type, so it describes the object, not the room's job.
 
+**Styles carry the look** (designer, 2026-10-31, on Claude's Grand, Cozy, Heavy and Antique: "all are pretty bad. i think instead, we earlier had a per-race thing right? it should be called STYLE. show me the list. this should be covering these. for eaxmple, elf style should be something like wooden, rustic, or the like. pls suggest"):
+- **The race group is named Style.**
+- **A Style covers a whole look**: Elven means wooden, rustic and the like. The looks Claude kept proposing as separate qualities live inside the Styles.
+- **Dropped:** Grand, Cozy, Heavy and Antique.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
