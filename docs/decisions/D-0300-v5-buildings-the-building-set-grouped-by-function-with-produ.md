@@ -357,6 +357,15 @@ Claude's draft, for the designer's ruling: **the Entertainment tiers**, with a *
 
 Gambling is the ruled gold sink. Fireworks and Illusions give Fire and Dark magic home jobs, as the Icemaker and Healing scrolls do for Ice and Holy.
 
+**The designer's Entertainment tiers** (2026-10-31: "tier 1 Something replacing tavern. tier 2: Den? gambling den? betting den?, games (dice, card etc just fold to games), and gold (entertainment is heavy on assigned captive/merc to provide). tier 3: Arena (for brawling), consumes bandages. tier 4: Theatre? pls suggest one more. the emphasis on entertainment is most is provide by assigned merc/captive"). This replaces Claude's Entertainment draft:
+- **Entertainment is mostly a service:** assigned mercs and captives provide it, and goods matter less than in the other needs.
+- Tier 1: a hall replacing the Tavern's old role (name open).
+- Tier 2: a Den (gambling or betting), Games (dice, cards and the like, as one good), Gold (burned in the Den).
+- Tier 3: an Arena for brawling, consuming bandages.
+- Tier 4: a Theatre, plus one more (Claude to suggest).
+
+Claude's draft, for the designer's ruling: worker slots per tier: the hall's storyteller or musician (Performance), the Den's dealer (Roguery), the Arena's brawlers (Athletics; captives fit), the Theatre's actors (Performance). The Arena overlaps the Colosseum (a Prestige building with captive fights).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
