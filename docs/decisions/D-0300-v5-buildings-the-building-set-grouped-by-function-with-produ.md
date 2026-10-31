@@ -25,6 +25,10 @@ Claude drafted 18 buildings by unlock tier (Bunkhouse, Farm, Woodcutter; Hearth,
 - **Relic Types and slot counts are left out of the building pass for now.**
 - **Before the list:** group buildings by function, propose the material tiers (wood → stone → …) and the food progression (Farm → Kitchen → …), and decide whether production buildings are sub-buildings of one building. Food serves Morale indirectly.
 
+**Four categories, planned one at a time** (designer, 2026-10-31, on Claude's seven functional groups, material tiers and food chain: "ok so there are four big categories right? prestige, morale, resource-production, and quest stuffs? so i think we should start there instead, for example, plan for prestige what is the intended progression, what buidling(s), etc."):
+- **Buildings fall into four categories: Prestige, Morale, Resource production, and Quest.**
+- **Each category is planned as a progression first** (what it is for, how it grows, which buildings), starting with Prestige. Claude's material tiers and food chain wait for the Resource production pass.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
