@@ -457,6 +457,12 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 
 **The Colosseum's tiers** (designer, 2026-11-01, on Claude's draft: "sounds good. next"): 1 Sand pit (a captive fighter), 2 Second gate (a captive fighter), 3 Grandstand (a captive fighter); fighters consume bandages. 4 Beast fights: an upgrade with no slot, with meat as its ongoing cost. 5 postgame, to be designed.
 
+**The Salon's tiers; a Prestige building's tier 1 consumes nothing** (designer, 2026-11-01, on Claude's Salon draft: "sounds good. as a general rule, tier 1 shoudl NOT have consumption. pls fix the rest."):
+- **Tier 1 of every Prestige building consumes nothing.** Consumption starts at tier 2, as an upgrade that makes the existing workers consume an input for more Prestige.
+- **Library:** 1 Scribe (merc or captive); 2 Tome shelf (relic) + Copying (the scribe consumes parchment and ink); 3 Map room (relic); 4 Archive vault (relic).
+- **Colosseum:** 1 Sand pit (a captive fighter, bare-fisted); 2 Second gate (a captive fighter) + Armed bouts (fighters consume bandages); 3 Grandstand (a captive fighter); 4 Beast fights (meat, ongoing).
+- **Salon:** 1 Parlor (a Host: merc, Performance or Negotiation); 2 Music corner (a Musician: merc or captive, Performance) + Wine service (consumes wine); 3 Card table (a Courtier: merc or captive, Roguery; consumes fine meals); 4 Portrait wall (a relic). The host is merc-only; wine and fine meals compete with the Morale needs.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
