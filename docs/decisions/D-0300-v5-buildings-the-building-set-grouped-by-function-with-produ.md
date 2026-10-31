@@ -223,11 +223,13 @@ Claude's draft, for the designer's ruling, for the third good:
 | 2 (→14) | Soap · Towels · Charcoal | oil · linen · charcoal | Farm (seed press) · Farm flax + Tailor · Woodcutter (kiln) |
 | 3 (→18) | Barber + attendant · Steam room + attendant · Bath robes | razors · hot stones · cotton or wool | Smithy · Quarry · Tailor (Farm cotton or Pasture wool) |
 | 4 (→20) | Massage · Spa · Lotions | massage oil · mineral mud · lotion | Alchemy Lab (Garden flowers) · Mine · Alchemy Lab (oil + herbs) |
-| 5 (postgame) | luxury versions of the consumed goods | the normal good + a quest-only ingredient | the same makers |
+| 5 (postgame) | luxury versions of the consumed goods | to be designed | to be designed |
 
 "Bath robes" is Claude's name for the designer's bathing clothes.
 
 **A Tailor building** (designer, 2026-10-31: "i think you want to add the Tailor building, we have lots of clothes items to make i think to the earlier docs."): the Tailor makes cloth goods, such as the Bathhouse's towels and bath robes and the Clothing need's goods. Its skill is Claude's draft, for the designer's ruling: Crafting, beside the Workshop.
+
+**The Bathhouse table is approved; tier 5's requirements stay open** (designer, 2026-10-31: "dont decide what the luxury ones require. just put it as to be thinked or something. other than that this loos good."). Claude's earlier note about a quest-only ingredient is withdrawn.
 
 ## Consequences
 
