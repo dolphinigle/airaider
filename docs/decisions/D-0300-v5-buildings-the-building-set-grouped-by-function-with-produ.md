@@ -331,6 +331,19 @@ Claude's draft, for the designer's ruling: **the Medicine tiers.**
 
 Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain. Blessed remedies give Holy magic a home job, as the Icemaker does for Ice.
 
+**The designer's Medicine tiers** (2026-10-31: "tier 1 should just be herbs. tier 2: should unlock infirmary, which DOUBLES as mercenary injury healing building. tier 3: tinctures, surgery good, sickbay bad remove. add alcohol / spirits as consumed use by one of the buildings. tier 4: Medicines (herb + bandage + spirit or something complex), Healing scrolls (made by holy magic, like icemaker but holy), prosthetics maybe"). This replaces Claude's Medicine draft. Bandages and Salve at tier 2, and the makers, are Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes ("or" = alternative recipes) | Made at |
+|---|---|---|---|
+| 1 (→9) | Herbs | herbs | Herb Gatherer |
+| 2 (→14) | Infirmary · Bandages · Salve | (a room) · linen · herbs + oil | (Doctor) · Tailor · Alchemy Lab |
+| 3 (→18) | Tinctures · Surgery · Spirits (disinfectant) | herbs + spirits · steel tools · spirits | Alchemy Lab (Still) · Infirmary (a Doctor slot; Smithy tools) · Infirmary |
+| 4 (→20) | Medicines · Healing scrolls · Prosthetics | herbs + bandages + spirits · holy power + parchment · wood or steel | Alchemy Lab · a slot requiring Holy magic · Workshop or Smithy |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+- **The Infirmary doubles as the building that heals mercs' injuries.**
+- **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
