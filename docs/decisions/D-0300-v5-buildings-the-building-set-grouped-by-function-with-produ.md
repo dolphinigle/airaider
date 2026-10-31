@@ -632,6 +632,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 - **Salve** (herbs + oil, Alchemy Lab): Medicine tier 2, and Hygiene tier 4 in place of Lotions.
 - **Potion** (herbs + spirits, Alchemy Lab): Medicine tier 3 in place of tinctures, and Keep tier 4 (D-0299). The word carries to Alchemy's quest consumables (D-0298).
 
+**Medicines are bandages + salve + spirits** (designer, 2026-11-01: "meidcine should be: bandage + salve + spirits"), in place of herbs + bandages + spirits.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
