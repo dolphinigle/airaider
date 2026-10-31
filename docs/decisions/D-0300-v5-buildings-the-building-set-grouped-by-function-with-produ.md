@@ -453,6 +453,8 @@ Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at tw
 **Three kinds of Prestige building** (designer, 2026-11-01, on Claude's Colosseum draft: "some are heavy on relics, some heavy on captives/mecs, some have neither and just have upgrades that are expesnive or have an ongoing cost"):
 - **Relic-heavy, worker-heavy, or upgrade-only.** An upgrade-only building has no slots: its upgrades are expensive, or carry an ongoing cost.
 
+**The Colosseum is captive slots only** (designer, 2026-11-01, on Claude's Colosseum (two fighters, two trophy relics): "colosseum should just be two/three captive slots"): two or three captive fighter slots, no mercs and no relics.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
