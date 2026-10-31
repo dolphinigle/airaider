@@ -279,6 +279,18 @@ Claude's draft, for the designer's ruling: **the Drink tiers.**
 | 4 (→20) | Spirits · Liqueur · Glassware | beer or wine · spirits + fruit + honey · glass | Alchemy Lab (Still) · Alchemy Lab · Workshop (kiln upgrade; sand from the Quarry) |
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
+**The designer's Drink tiers** (2026-10-31: "tier 2 should be milk (remove from food), juice, wooden drinkware, tavern. tier 3: beer, wine, herbal drinks, sweet drinks (eg honey milk). tier 4: liqueur, glassware, coffee. what do you think?"). This replaces Claude's Drink draft; Milk leaves Food's tier 2, and Dairy products still consume milk. Makers are Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Water | (none) | a Well |
+| 2 (→14) | Milk · Juice · Wooden drinkware · Tavern (a room) | milk · fruit · wood | Pasture · Garden orchard + Kitchen · Workshop |
+| 3 (→18) | Beer · Wine · Herbal drinks · Sweet drinks | grain · grapes · herbs · honey + milk | Kitchen (Brewery) · Garden vineyard + Brewery · Herb Gatherer + Kitchen · Kitchen |
+| 4 (→20) | Liqueur · Glassware · Coffee | spirits + fruit + honey · glass · coffee beans | Alchemy Lab (Still makes the spirits) · Workshop (kiln; sand from the Quarry) · open |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
+Claude's notes, for the designer's ruling: the Tavern was listed under Performance (Entertainment); as a Drink room it can serve both needs, gaining Performance staff from Entertainment's tiers. Coffee has no local source: a Market import paid in gold (a late gold sink) or a Garden greenhouse upgrade.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
