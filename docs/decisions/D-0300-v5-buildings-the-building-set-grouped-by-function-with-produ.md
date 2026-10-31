@@ -549,6 +549,13 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Next: a production chain document** (designer, same message: "after that i think we want to recap all the production chain thing and make a document / design on it and in paritcular to keep track what are all the chains/productiosn we have already"): one place listing every good, its recipe(s), its maker and its users.
 
+**Gathering buildings merged; a Magic Workshop** (designer, 2026-11-01, on the production chain page: "ok fishery is bad i think, lets remove. too \"useless\". maybe put herb gatherer into hunter lodge (upgrade option?). should merge mine and quarry. there should be a magic workshop producing ice and healing scrolls."):
+- **The Fishery is removed** ("too useless": one building for one good).
+- **The Herb Gatherer folds into the Hunter's Lodge,** likely as an upgrade (the designer's lean). Both are Survival.
+- **The Mine and the Quarry merge** into one Mining building. Claude's notes, for the designer's ruling: it keeps the name Mine, and yields ore, silver, gems, mineral mud, hot stones and sand.
+- **A Magic Workshop makes ice and healing scrolls,** through magic worker slots (Ice for ice, Holy for scrolls). It replaces the Icemaker and the unplaced Holy magic slot, so the Icemaker's placement is settled.
+- Claude's notes, for the designer's ruling: fish loses its maker. Either the Hunter's Lodge gets a fishing upgrade (Food tier 2 and the meal recipe keep fish), or fish is dropped (Food tier 2 becomes meat, wooden tableware and the Mess Hall; a meal is vegetables + meat). The Magic Workshop's name is open.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
