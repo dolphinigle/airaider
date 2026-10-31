@@ -295,6 +295,16 @@ Claude's notes, for the designer's ruling: the Tavern was listed under Performan
 
 **The Tavern serves only Drink** (designer, 2026-10-31: "tavern only drink. we'll replace entertainment building with something else. icemaker up to u but probably later."): Entertainment (Performance) gets a different building, to be named with its tiers. Where the Icemaker sits is Claude's call, made later (Claude leans to a Well upgrade).
 
+Claude's draft, for the designer's ruling: **the Clothing tiers.** Leather comes from a **Tannery**, a Tailor upgrade (as the Bakery is a Kitchen upgrade).
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Hide wraps | hides | Hunter's Lodge |
+| 2 (→14) | Linen clothes · Leather boots · Wool cloaks · Laundry (a room) | linen · leather · wool · soap | Tailor (Farm flax) · Tailor (Tannery) · Tailor (Pasture wool) · (Hygiene's soap) |
+| 3 (→18) | Dyed clothes · Fur coats · Belts and clasps | cloth + dye · furs · leather + iron | Tailor (dye from Garden flowers) · Tailor (Hunter's Lodge furs) · Smithy |
+| 4 (→20) | Embroidered clothes · Jewelry · Fine boots | dyed thread · silver or gems · leather + steel | Tailor · Smithy (Mine silver and gems) · Tailor + Smithy |
+| 5 (postgame) | luxury versions | to be designed | to be designed |
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
