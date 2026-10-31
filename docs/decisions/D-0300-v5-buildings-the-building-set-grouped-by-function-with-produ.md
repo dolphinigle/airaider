@@ -648,6 +648,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Beer and wine also take wooden tableware, as the barrel** (designer, 2026-11-01: "beer and wine should beoth take wooden tableware (the \"barrel\")"): beer is grain + wooden tableware, wine is fruit + wooden tableware.
 
+**A potion takes glassware, as the bottle** (designer, 2026-11-01: "potion should take glasware"): herbs + spirits + glassware. Glassware is then needed from Medicine tier 3, so its tier drops from 4 to 3.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
