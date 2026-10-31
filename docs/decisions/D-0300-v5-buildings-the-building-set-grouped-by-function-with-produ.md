@@ -509,6 +509,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Armory settled** (designer, 2026-11-01, on Claude's names: "arms is renamed to equipment afaik so fix it. upgrade names are bad though pls fix.", "still bad. im leaning towarsd: display cases, etc", "repair bench bad", then "good. next"): 1 Storeroom (Maintainer: merc or captive, Smithing); 2 Display Cases (relic: Equipment; toggle Oiling: oil); 3 Wall Mounts (relic: Equipment; toggle Scouring: soap); 4 Pedestals (relic: Equipment; toggle Refitting: belts). Upgrade names are plain fittings.
 
+**The Museum's upgrades named** (designer, 2026-11-01: "good. next"): 1 Plinths (relic: any Type); 2 Glass Cases (relic; toggle Draping: linen); 3 Preserving Room (relic; toggle Preserving: spirits); 4 Grand Gallery (relic; toggle Vitrines: glassware).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
