@@ -193,6 +193,22 @@ Claude's draft, for the designer's ruling, with shrinking steps (+5, +4, +3): ti
 
 Lv 20 is the soft level cap from the XP design side (designer, 2026-10-31: "20 is the \"soft level cap\" anyways from exp design perspective"). Tier 5 is what lets mercs go past it.
 
+**The Bathhouse tiers** (designer, 2026-10-31: "tier 1 should be: wood. tier 2: soap, towel, charcoal. tier 3: barber, steam room, each with their own attendant (likely captives). tier 4: massage, spa. tier 5: luxury goods like luxury soap, luxury towel, basically luxury versions of the consumed items. redo the table?"). This replaces Claude's Hygiene drafts above. Inputs and makers are Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Hot bath | wood | Woodcutter |
+| 2 (→14) | Soap | oil | Farm (seed press) |
+| | Towels | linen | Farm flax + Workshop |
+| | Charcoal (a second bath fuel) | charcoal | Woodcutter (kiln) |
+| 3 (→18) | Barber + attendant | razors | Smithy |
+| | Steam room + attendant | hot stones (+ the bath's fuel) | Quarry |
+| 4 (→20) | Massage | massage oil | Garden flowers + Alchemy Lab |
+| | Spa | mineral mud or salts | Mine |
+| 5 (postgame) | Luxury versions of the consumed goods: luxury soap, luxury towels, luxury fuel, razors, stones, oils, salts | each luxury good needs a quest-only ingredient | the same makers |
+
+- Tier 3 attendants are worker slots, likely for captives.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
