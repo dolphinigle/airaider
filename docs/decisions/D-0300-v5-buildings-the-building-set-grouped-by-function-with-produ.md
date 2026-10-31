@@ -215,6 +215,18 @@ Claude's draft, for the designer's ruling, for the third good:
 - Tier 3: **Herbal bath** (dried herbs from the Herb Gatherer), or Laundry (soap, plus an attendant; ties to Clothing), or Cold plunge (ice).
 - Tier 4: **Perfume** (flower oil + spirits from the Alchemy Lab and Brewery), or Bath salts (salt from the Mine → scented), or Manicurist (an attendant).
 
+**The third goods** (designer, 2026-10-31: "tier 3: add bathing clothes (like the towel bath thing, not sure what to call it). tier 4: add lotions maybe?"). The Bathhouse table, with inputs and makers still Claude's draft:
+
+| Tier (Lv) | Unlocks | Consumes | Made at |
+|---|---|---|---|
+| 1 (→9) | Hot bath | wood | Woodcutter |
+| 2 (→14) | Soap · Towels · Charcoal | oil · linen · charcoal | Farm (seed press) · Farm flax + Workshop · Woodcutter (kiln) |
+| 3 (→18) | Barber + attendant · Steam room + attendant · Bath robes | razors · hot stones · cotton or wool | Smithy · Quarry · Workshop (Farm cotton or Pasture wool) |
+| 4 (→20) | Massage · Spa · Lotions | massage oil · mineral mud · lotion | Alchemy Lab (Garden flowers) · Mine · Alchemy Lab (oil + herbs) |
+| 5 (postgame) | luxury versions of the consumed goods | the normal good + a quest-only ingredient | the same makers |
+
+"Bath robes" is Claude's name for the designer's bathing clothes.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
