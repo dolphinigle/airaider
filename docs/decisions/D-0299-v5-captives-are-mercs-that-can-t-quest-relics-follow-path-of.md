@@ -301,6 +301,25 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 
 **Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic) and the Tool seed list drops the plumb line. Earlier lists here that name Construction or "the 18 non-battle skills" predate this.
 
+**Terror works like Morale, streamlined** (designer, 2026-10-31: "okay design for terror. ideally it should be the same concept as merc morale." Then: "but streamlined". Then: "for balancing later and mathing, there is a \"morale maintaincne cost\" or somethign right? so \"captive maintenance cost\" should be like 0.75 of that or smth"):
+- **Terror is consumption, as Morale is (D-0300):** a per-captive score, weekly upkeep, gating the level-up click.
+- **A captive's upkeep is about 0.75 of a merc's Morale upkeep**, for balancing.
+
+Claude's draft, for the designer's ruling:
+- **Three dreads in place of six needs:** Restraint, Pain, Dependence. Each is a score; an unfilled dread is just low. Prestige unlocks each. A new good adds to the total, as with needs.
+- **About 4 goods per dread (12 in all, against Morale's ~46):**
+
+  | Dread | Goods, cheap → rare | Made by |
+  |---|---|---|
+  | Restraint | rope, stocks, iron shackles, cages | Workshop, Smithy |
+  | Pain | switch, whip, branding iron (burns coal), thumbscrews | Workshop, Smithy |
+  | Dependence | gruel, scraps, poppy, laudanum | Kitchen, Garden, Alchemy Lab |
+
+- **Dependence is captive feeding**, so captives have no Food need of their own (answers D-0300's "whether captives have needs").
+- **The goods share Morale's production chains** (Kitchen, Smithy, Alchemy Lab), so stock splits between mercs and captives. That split is the trade-off.
+- **Cell relics (Restraint Type) feed Terror** as room relics feed Morale; the Overseer's level adds on top.
+- Same UI: a tab per dread, scored per captive.
+
 ## Consequences
 
-- Open: item seeds per Type (subtypes now cover much of it); what feeds Terror; each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
+- Open: item seeds per Type (subtypes now cover much of it); Terror's dreads and goods (Claude's draft above, awaiting the designer); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
