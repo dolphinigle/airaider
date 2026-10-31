@@ -146,6 +146,14 @@ Claude's draft, for the designer's ruling: the Hygiene Prestige tree as the benc
 - Tier 3, needs Flower soap: **Bath salts** (salt from the Mine + oil from the Alchemy Lab).
 - Cost shape: each further good within the same need costs more, wherever it sits; the first good of a new need is cheap (Prestige leans to spreading).
 
+**The designer's Hygiene rulings** (2026-10-31: "my proposal for hygiene: Hot bath: initially wood, then charcoal too. btw the concept of \"consumption\" should be \"bonus prestgie per extra resource allowed\", e.g., allowing only wood is say 1 prestige, charcoal only is 2, both is 3. amount consumed math should be in balancing, but ideally the amount each for \"fuel\" should decraese but the actual budget should incrase -- fine if you cant though (budget is like, e.g., say charcoal is made in charcoal burner, meaning 1 charcoal value is \"larger\" than 1 wood right? things like that). Why ash? fat from kitchen feels wrong, just oil maybe? Towel sounds good. what is tooth powder? Barber sounds good. Steam room sounds good. Bath salts sound good. Hmm i think 5 tiers is good enough? so tier 1 is for level 1-4, tier 2 for 5-8, tier 3 for 9-12, tier 4 for 13-16, tier 5 for 17-20. preferably we also have a tier 6 which are absurdly hard for the \"postgame\" goal." Then: "actually maybe 4 tiers is enoguh" / "since we have multiple \"needs\""):
+- **A good accepts several resources.** Hot bath burns wood at first, then charcoal too.
+- **Consumption pays bonus Prestige per resource allowed,** scaled by the resource's value: wood only 1, charcoal only 2, both 3.
+- **Budget value, not unit count:** a processed resource (charcoal from a charcoal burner) is worth more per unit than its input. Ideally a better fuel is consumed in smaller amounts while its budget value is higher. The amounts belong to the balancing pass.
+- **Soap uses oil,** not ash and fat.
+- **Kept:** Towels, Barber, Steam room, Bath salts. Tooth powder awaits the designer.
+- **Four tiers per need** (enough, since there are several needs), each tied to a band of merc levels, plus a preferred absurdly hard postgame tier.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
