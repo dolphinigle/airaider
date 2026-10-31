@@ -165,6 +165,10 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 
 **Always-there qualities are a relic's common skills** (designer, 2026-10-31: "its similar to how mercs also have an \"always there\" skills like global skills. diff: for relics these \"always exist\" are always star-rolled."): like a merc's common skills (D-0298), every relic has its always-there qualities. **Unlike a merc's common skills, which sit at 1★, they are always star-rolled**, within the level cap. Craftsmanship is the first one.
 
+**Qualities are picked like merc skills, and relics have a star** (designer, 2026-10-31, on Claude's comparison table and the relic-star option: "furniture \"quality selection\" is same logic as merc skill selection right?", then "ok sounds good ecept: the relic itself should have star right? the relic star determines how easy it is to roll the stars -- same as merc/captive star?"):
+- **A relic's qualities are chosen the way a merc's skills are (D-0298).** Craftsmanship is always there. The number of rolled qualities (1–3) is rolled. The AI picks from a deal plus one completely random quality. Each relic rolls at most one Element and at most one Style, and its Type decides which qualities it can have.
+- **A relic has a star, rolled at the drop.** Like a merc's or a captive's star, it tilts the distribution its qualities' stars roll from. The relic's level still caps those stars.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
