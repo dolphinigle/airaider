@@ -336,11 +336,12 @@ Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain
 | Tier (Lv) | Unlocks | Consumes ("or" = alternative recipes) | Made at |
 |---|---|---|---|
 | 1 (→9) | Herbs | herbs | Herb Gatherer |
-| 2 (→14) | Infirmary · Bandages · Salve | (a room) · linen · herbs + oil | (Doctor) · Tailor · Alchemy Lab |
+| 2 (→14) | Infirmary · Bandages · Salve · Splints | (a room) · linen · herbs + oil · wood | (Doctor) · Tailor · Alchemy Lab · Workshop |
 | 3 (→18) | Tinctures · Surgery · Spirits (disinfectant) | herbs + spirits · steel tools · spirits | Alchemy Lab (Still) · Infirmary (a Doctor slot; Smithy tools) · Infirmary |
 | 4 (→20) | Medicines · Healing scrolls · Prosthetics | herbs + bandages + spirits · holy power + parchment · wood or steel | Alchemy Lab · a slot requiring Holy magic · Workshop or Smithy |
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
+- **Tier 2 keeps Bandages, Salve and Splints** (designer: "keep splints in tier 2 too.").
 - **The Infirmary doubles as the building that heals mercs' injuries.**
 - **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's.
 
