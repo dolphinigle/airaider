@@ -366,6 +366,19 @@ Gambling is the ruled gold sink. Fireworks and Illusions give Fire and Dark magi
 
 Claude's draft, for the designer's ruling: worker slots per tier: the hall's storyteller or musician (Performance), the Den's dealer (Roguery), the Arena's brawlers (Athletics; captives fit), the Theatre's actors (Performance). The Arena overlaps the Colosseum (a Prestige building with captive fights).
 
+**Entertainment settled** (designer, 2026-10-31: "tier 1: common room is good. arena: rename to brawling cage or something then. tier 4: i dont like fireworks, very weird and un lore fitting. lets just do theatre then. we're going to revisit the prestige thing anyways after this, i like the morale design so im going to look at prestige design again and see if it better to convert it to something similar to morale design instead. propose the entertainment tier agn"). Slots and inputs are Claude's draft:
+
+| Tier (Lv) | Unlocks | Provided by (slot) | Consumes ("or" = alternative recipes) | Made at |
+|---|---|---|---|---|
+| 1 (→9) | Common Room | a storyteller or musician (Performance) | (none) | — |
+| 2 (→14) | Den · Games · Gold | a dealer (Roguery) | (a room) · dice or cards (wood, bones or parchment) · gold | — · Workshop · quests |
+| 3 (→18) | Brawling Cage | brawlers (Athletics; captives fit) | bandages | Tailor |
+| 4 (→20) | Theatre | actors (Performance) | costumes | Tailor |
+| 5 (postgame) | luxury versions | — | to be designed | to be designed |
+
+- Fireworks are dropped ("un lore fitting"). Tiers 3 and 4 have one unlock each, since three per tier is a target and Entertainment is mostly service.
+- **Prestige will be revisited next,** possibly converted to work like the Morale design.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
