@@ -293,6 +293,8 @@ Claude's notes, for the designer's ruling: the Tavern was listed under Performan
 
 **Iced drinks replace Coffee** (designer, 2026-10-31: "ok change coffee then. what do you suggest?" Then, on Claude's options: "iced drink sounds good. we can have a icemaker which consumes water and require ice magic."): an **Icemaker** turns water into ice, and its worker slot requires Ice magic. It is one of the first home jobs for a battle skill.
 
+**The Tavern serves only Drink** (designer, 2026-10-31: "tavern only drink. we'll replace entertainment building with something else. icemaker up to u but probably later."): Entertainment (Performance) gets a different building, to be named with its tiers. Where the Icemaker sits is Claude's call, made later (Claude leans to a Well upgrade).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
