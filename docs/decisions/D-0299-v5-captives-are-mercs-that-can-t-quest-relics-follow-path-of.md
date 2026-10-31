@@ -261,6 +261,8 @@ Restraint · Cage
 
 **Enchanted: Physical joins the Element group** (designer, 2026-10-31: "also enchanted i forgot, add enchanted:physical too"). The Element group is six: Fire, Ice, Thunder, Holy, Dark, Physical.
 
+**A worker slot can require a specific skill** (designer, 2026-10-31, on Claude's one slot shape for relics and workers, where a worker slot requires a kind and wants a skill and traits: "i think for worker slot, you also sometimes want to require the unit possess certain abilities (the special ones). for example for becoming a doctor."): a worker slot's requirement is its kind (merc, captive or either), plus sometimes one of the 14 specific skills, which the unit must have (D-0298). Common skills are never required, since anyone can do them. The Doctor slot requires Doctor.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
