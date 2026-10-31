@@ -39,7 +39,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 8. **The Comfort ladder:** its steps; each brings new needs (Anno-style) against the mid-game plateau.
 9. **Gear:** v4 kits with work mods.
 10. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
-11. **Balance:** a balancing design pass before the v5 build (designer, D-0300): plan how the overall balance is calculated (math, budgets, tables) so tests can refine it. Covers odds, ticket supply, slot counts, costs, upkeep (Morale, Terror at 2/3), Prestige ramps; Lv 20 monumental over ~240+ weeks. E-0029's combat issues go here.
+11. **Balance:** a balancing design pass before the v5 build (designer, D-0300): plan how the overall balance is calculated (math, budgets, tables) so tests can refine it. Covers odds, ticket supply, slot counts, costs, upkeep (Morale, Terror at 2/3), Prestige ramps; relic Morale and Prestige kept small next to upkeep sources (relics cost no upkeep); Lv 20 monumental over ~240+ weeks. E-0029's combat issues go here.
 
 **After v5:** the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
 

@@ -392,6 +392,11 @@ Claude's notes, for the designer's ruling:
 - **Bootstrap:** tier 1 of each Prestige building consumes nothing, since the first Prestige must come before any need is unlocked.
 - **Tier gating:** need tiers are gated by level anchors; Prestige building tiers are gated by Prestige itself (room upgrades already cost Prestige).
 
+**Relics are free upkeep; the balance pass keeps them small** (designer, 2026-10-31: "im just concerned relic might be too broken since prestige / morale from relic has \"no upkeep cost\". so probably have to keep that in mind for balancer (ie make them proportionally small compared to the upkeep ones or somethign)"):
+- **Morale and Prestige from relics cost no upkeep,** so the balancing pass makes them small next to the sources that consume goods.
+
+Claude's note, for the designer's ruling: a relic still has costs: the quest that dropped it, and its sell value given up (E-0027's three uses). In the budget table its share can be priced as the upkeep it saves, discounted. This also covers the floor proposed above: the part that never lapses stays small.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
