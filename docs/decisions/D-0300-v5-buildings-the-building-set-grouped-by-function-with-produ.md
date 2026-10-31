@@ -600,6 +600,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Prosthetics stop being a good; Medicine uses the tools** (designer, 2026-11-01: "remove prosthetics. change the medicine need to steel tools for prosthetics at t4 and iron tools for t3 instead"). Medicine tier 3's surgery consumes iron tools; tier 4's prosthetics (now a service) consume steel tools.
 
+**Beasts consume cages** (designer, 2026-11-01: "beasts should consume cages"): the Pasture's beasts are made from cages (Smithy), so live animals sit at the end of the iron chain.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
