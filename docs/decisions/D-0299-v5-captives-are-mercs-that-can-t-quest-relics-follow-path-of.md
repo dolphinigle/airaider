@@ -86,6 +86,33 @@ Claude's notes, for the designer's ruling: mirror the merc star caps (D-0298), s
 
 **The cap table stands, and an item rerolls the stars** (designer, 2026-10-31: "sounds good. we'll add an item to reroll star too like in path of exile etc"): the relic level cap table above is ruled. A currency item rerolls a relic's quality stars, as in Path of Exile (D-0289). Claude's note: this is like Path of Exile's Divine Orb, rerolling the stars within the level cap and keeping the qualities; a Chaos Orb-like item would reroll which qualities a relic has. Both are RNG, with no deterministic crafting (D-0289).
 
+**The global qualities come first** (designer, 2026-10-31: "lets do the generic ones first. First are the mutually exclusive elemental ones: Fiery, Icy, Lightning, Holy, Dark. Then the race mutually exclusive: Wolfkin, elf, draconic, and one for each of the human region (eg western etc, pls check docs) (the name should be easy for ai without context to understand, so instead of northern use scandinavian then translate back to northern maybe) (have an \"ai name\" that gets fed to prompts and the regular name i suggest). Then: Ornate. Any other useful \"global\" qualities that applicable to everything?"):
+- **Global qualities fit every Type.** Some come in **mutually exclusive groups**: a relic rolls at most one from each group.
+- **Element group:** Fiery, Icy, Lightning, Holy, Dark.
+- **Race group:** one per race, and one per human people.
+- **Ornate.**
+- **Every quality has two names:** a display name for the player, and an **AI name** for prompts, which a model with no context understands.
+
+Claude's draft names (the AI name is in the prompt; the display name is on screen). Catfolk and Orcish are added because they are v5 races (D-0298):
+
+| Group | Display | AI name |
+|---|---|---|
+| Element | Fiery | fire |
+| Element | Icy | ice |
+| Element | Stormy (Claude, for Lightning) | lightning |
+| Element | Holy | holy light |
+| Element | Dark | dark magic |
+| Race | Wolfkin | wolf-folk |
+| Race | Catfolk | cat-folk |
+| Race | Elven | elven |
+| Race | Draconic | dragon |
+| Race | Orcish | orc |
+| Race | Northern | Scandinavian |
+| Race | Western | medieval European |
+| Race | Eastern | Japanese |
+| Race | Southern | African |
+| — | Ornate | ornate |
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
