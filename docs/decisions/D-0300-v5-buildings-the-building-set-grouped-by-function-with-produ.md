@@ -119,6 +119,10 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 - Claude's tier drafts so far: Food (vegetables; + meat via the Kitchen; + bread), Drink (water; + beer; + wine), Hygiene (hot water; + soap; + perfume), Clothing (hides; + linen; + fine clothes), Medicine (herbs; + salves; + tonics), Entertainment (Tavern burning beer; + Gambling Den burning gold).
 - **Next: each need's tiers.** The designer would like many, ideally 10.
 
+Claude's note on tier count (for the designer's ruling): 10 tiers a need works only if higher tiers are recipes from goods already made (Food: vegetables, meat, bread, stew, ... feast), not 60 new raw goods. Plan 10 on paper; build 1–5 in v5.
+
+**The player picks: specialize or spread, both viable** (designer, 2026-10-31: "the game design goal is that you have to pick, like in song of syx. you can overspecialize or spread out, both shoudl work."): the player cannot fill every need's every tier, so they choose. Going deep in a few needs and going shallow across many must both work.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
