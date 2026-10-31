@@ -612,6 +612,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Bath robes are removed; Hygiene tier 3 consumes cloaks** (designer, 2026-11-01: "remove bath robes, change to cloak").
 
+**Hygiene tier 4 uses fine clothes in place of Massage** (designer, 2026-11-01: "t4 hygiene just use fine clothes then?"). Hygiene tier 4 is Spa (salt), Lotions (lotion) and fine clothes; no new good. Fine clothes now serve Clothing tier 4, the Theatre and Hygiene tier 4.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
