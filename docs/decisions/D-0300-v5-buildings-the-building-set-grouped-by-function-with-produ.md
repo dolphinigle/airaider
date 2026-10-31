@@ -590,6 +590,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Razors are removed; the Barber uses iron tools or steel tools** (designer, 2026-11-01: "remove razors. use either iron tool or steel tool"). Hygiene tier 3's Barber consumes either tool good (alternatives, as with every recipe).
 
+**Steel tableware is removed; Food tier 4 consumes steel tools** (designer, 2026-11-01: "remove steel tableware. replace with steel tools"). Steel tools now serve Food tier 4 (cutlery), the Barber, surgery and Discipline tier 4.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
