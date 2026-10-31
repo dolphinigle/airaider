@@ -604,6 +604,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Soap is oil + flowers** (designer, 2026-11-01: "soal should be oil + flowers"). Claude's notes, for the designer's ruling: made at the Alchemy Lab.
 
+**Honey is made from flowers** (designer, 2026-11-01: "honey should be \"made\" from flowers"): the Pasture's beehives consume the Farm's flowers.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
