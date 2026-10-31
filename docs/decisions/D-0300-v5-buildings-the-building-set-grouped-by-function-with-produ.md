@@ -40,6 +40,31 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 
 **No Construction: building and upgrading are instant** (designer, 2026-10-31, on the Builder's Yard: "Hmm im thinking construction is not a great fit for our game. maybe we remove the skill. it seems to be a chore to do if we have to assign construction guy to every upgrade etc instead of having it instantly happen."). Claude's Builder's Yard is dropped, and so is the skill (D-0298).
 
+**Buildings per skill** (designer, 2026-10-31, on Claude's one-building-per-skill table: "nature: farm, garden. athletics: woodcutter, colosseum (for captives). cooking: kitchen, brewery. performance: tavern, stage. survival: hunter lodge, herb gatherer? leadership: training ground, war room. alchemy: alchemy lab, brewery. roguery: stage, den. animal handling: pasture, zoo. intimidation: captive quarters, captive related buildings. -- ok looks pretty good actually. now lets go back, start with prestige, suggest buildings. no need to be exacty 10 thats just what i suggested. write things that make sense and interesting for players"):
+
+| Skill | Buildings |
+|---|---|
+| Nature | Farm, Garden |
+| Athletics | Woodcutter, Colosseum (captives) |
+| Mining | Quarry, Mine |
+| Cooking | Kitchen, Brewery |
+| Performance | Tavern, Stage |
+| Crafting | Workshop |
+| Negotiation | Market |
+| Survival | Hunter's Lodge, Herb Gatherer (tentative) |
+| Smithing | Smithy |
+| Doctor | Infirmary |
+| Leadership | Training Ground, War Room |
+| Alchemy | Alchemy Lab, Brewery |
+| Roguery | Stage, Den |
+| Animal Handling | Pasture, Zoo |
+| Intimidation | Captive Quarters and other captive buildings |
+| Lore | Library |
+| Artistry | Trophy Hall |
+
+- A building can use two skills (the Brewery: Cooking or Alchemy; the Stage: Performance or Roguery).
+- **The Prestige count is open**: about 10 was a suggestion. The Prestige buildings should be the ones that make sense and are interesting for players.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
