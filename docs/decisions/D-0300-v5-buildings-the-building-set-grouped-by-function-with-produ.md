@@ -594,6 +594,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Silver is removed** (designer, 2026-11-01: "remove silver"). Jewelry is made from gems only.
 
+**Prosthetics are steel only** (designer, 2026-11-01: "prosthetics is steel only"), made at the Smithy.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
