@@ -614,6 +614,16 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Hygiene tier 4 uses fine clothes in place of Massage** (designer, 2026-11-01: "t4 hygiene just use fine clothes then?"). Hygiene tier 4 is Spa (salt), Lotions (lotion) and fine clothes; no new good. Fine clothes now serve Clothing tier 4, the Theatre and Hygiene tier 4.
 
+**The Steam room moves to tier 4 and burns fire stones; a herbal bath at tier 3** (designer, 2026-11-01: "alternatively, remove stones from t3, move the \"steam room\" to t4 there, and add a new requirement \"fire stones\" there constructed in magic workshop from stone with fire magic guy?", then on Claude's reading (the Steam room replaces fine clothes; a herbal bath fills tier 3): "ok do that"):
+
+| Tier (Lv) | Hygiene |
+|---|---|
+| 3 (→18) | Barber (iron or steel tools) · cloaks · herbal bath (herbs) |
+| 4 (→20) | Spa (salt) · Lotions (lotion) · Steam room (fire stones) |
+
+- **Fire stones** are stones worked in the Magic Workshop's Fire magic slot, a second home job for Fire magic after the Magicians.
+- Fine clothes leave Hygiene; they serve Clothing tier 4 and the Theatre.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

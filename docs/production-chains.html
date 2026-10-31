@@ -221,13 +221,13 @@ const MAKE = [
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs"]]], ["sweet drinks", [["honey", "milk"]]],
     ["beer", [["grain"]], "Brewery upgrade"], ["wine", [["fruit"]], "Brewery upgrade"],
     ["gruel", [["grain"]]]]],
-  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience scrolls", [["parchment"]], "a Dark magic slot"]]],
+  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience scrolls", [["parchment"]], "a Dark magic slot"], ["fire stones", [["stones"]], "a Fire magic slot"]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
-    3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Steam room", ["stones"]], ["Cloaks", ["cloak"]]],
-    4: [["Fine clothes", ["fine clothes"]], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
+    3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Cloaks", ["cloak"]], ["Herbal bath", ["herbs"]]],
+    4: [["Steam room", ["fire stones"]], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Wooden tableware", ["wooden tableware"]], ["Mess Hall", []]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Dairy products", ["dairy products"]]],
     4: [["Sweets", ["sweets"]], ["Fine meal", ["fine meal"]], ["Steel tools (cutlery)", ["steel tools"]]]},
