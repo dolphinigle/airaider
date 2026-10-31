@@ -36,6 +36,10 @@ Claude drafted 18 buildings by unlock tier (Bunkhouse, Farm, Woodcutter; Hearth,
 
 Claude's notes, for the designer's ruling: the ramp is linear in the number already unlocked (E-0013: an exponential ladder leaves the top unreachable). Each Prestige building earns from a different activity, so the order a player picks reflects how they play.
 
+**One building per skill, as the starting point** (designer, 2026-10-31, after Claude's ten Prestige buildings: "hmm, actually how about you start by proposing a building (regardless of where it is in the classification, eg prestige, etc) for each skill?"). Claude's draft: Nature: Farm; Athletics: Woodcutter; Mining: Quarry then Mine; Cooking: Kitchen; Performance: Tavern; Crafting: Workshop; Negotiation: Market; Survival: Hunter's Lodge; Smithing: Smithy; Doctor: Infirmary; Leadership: Training Ground; Alchemy: Alchemy Lab; Roguery: Den; Animal Handling: Stables; Intimidation: Captive Quarters; Lore: Library; Artistry: Trophy Hall. No skill: Dormitory, Recruiting Hall, Monument.
+
+**No Construction: building and upgrading are instant** (designer, 2026-10-31, on the Builder's Yard: "Hmm im thinking construction is not a great fit for our game. maybe we remove the skill. it seems to be a chore to do if we have to assign construction guy to every upgrade etc instead of having it instantly happen."). Claude's Builder's Yard is dropped, and so is the skill (D-0298).
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).

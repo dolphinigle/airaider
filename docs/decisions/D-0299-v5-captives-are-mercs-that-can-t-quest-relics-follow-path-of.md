@@ -299,6 +299,8 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 - **Renovation re-asks only the Asked fields,** so it never breaks a building's job.
 - Each building's Fixed/Asked table comes with the building design.
 
+**Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic) and the Tool seed list drops the plumb line.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); what feeds Terror; each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).

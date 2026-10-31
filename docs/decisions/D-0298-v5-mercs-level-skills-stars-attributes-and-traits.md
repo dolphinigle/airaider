@@ -260,6 +260,8 @@ Common skills have no minimum (every merc has them).
 
 **The merc card is done** (designer, 2026-10-31: "eh those are balance issues. doesnt mater."): Nature's attribute for injuries and how much an attribute point is worth are balance.
 
+**Construction is removed as a skill** (designer, 2026-10-31, during the building pass, D-0300: "Hmm im thinking construction is not a great fit for our game. maybe we remove the skill. it seems to be a chore to do if we have to assign construction guy to every upgrade etc instead of having it instantly happen."): **building and upgrading happen instantly**, with no worker assigned. The common skills are now three (Nature, Athletics, Mining), and the non-battle skills 17.
+
 ## Consequences
 
 - The merc card is designed: level and Morale with the level-up click, the merc star and skill stars (a tilted distribution), minimum stars, 0–2 battle skills, 4 common and 14 specific skills with attributes, star caps and XP falloff, attributes, and traits (race, gender, background, body, personality, injury).
