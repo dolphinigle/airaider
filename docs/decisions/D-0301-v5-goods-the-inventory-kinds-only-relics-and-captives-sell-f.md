@@ -41,3 +41,4 @@ Before the production chain document (NOW item 7), the designer asked whether go
 - Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.
 - Farmed goods still trade for each other once a building unlocks it (D-0291); that building is open.
 - Open (Claude's notes, for the designer's ruling): whether currency is a tab of goods or its own list (with selling settled, this is only presentation).
+- **Goods behavior details wait** (designer, 2026-11-01: "all are details. later."): who goes without in a shortage, partial supply giving a partial score, a "make until N" target per good, and the trade building and rate.
