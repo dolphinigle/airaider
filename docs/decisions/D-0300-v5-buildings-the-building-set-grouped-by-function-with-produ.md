@@ -644,6 +644,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Herbal drinks are herbs + water** (designer, 2026-11-01: "herbal drink should be herb + water").
 
+**Sweet drinks have four recipes** (designer, 2026-11-01: "sweet drinks should have several recipes", then on Claude's honey + milk, water or juice: "milk + juice or honey + juice or herbl drink + honey or herbal drink + milk"): milk + juice, honey + juice, herbal drinks + honey, or herbal drinks + milk.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
