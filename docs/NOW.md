@@ -14,7 +14,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 **The pitch that guides the design:** "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." The itch is squad building by **finding better recruits** (stars), in one 100+ hour game.
 
-**The spine:** level ← Comfort (weekly upkeep) ← new buildings ← gold and quest-only drops ← harder quests ← level.
+**The spine:** level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level. Quests are each week's extra oomph: gold for recruits, relics and captives (D-0301, replacing D-0291's spiral).
 
 **Loop verified on paper twice** (E-0025, E-0026): the early game holds; Comfort's per-merc breakdown points the way without a "you need X"; room tastes make relic hunting personal. Rulings since are in D-0289 (Path of Exile for relics and forging, RNG-only crafting, reward ticking, v4 rarity increasers) and D-0291 (Comfort from several sources, rooms filled with relics and captives, AI room tastes, the player dismisses, gold only from quest goods, a decent relic sell rate, farmables trade for each other).
 

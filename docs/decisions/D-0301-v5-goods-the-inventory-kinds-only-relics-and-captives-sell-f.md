@@ -34,6 +34,8 @@ Before the production chain document (NOW item 7), the designer asked whether go
 
 **Quests are each week's extra oomph** (designer, 2026-11-01: "quest should just serve as an extra \"oomph\" for each week."). The base's weekly economy stands on its own production chains; a quest adds a boost on top. Claude's notes, for the designer's ruling: this sits against the spine in D-0291 ("you need to do harder quests for hader buildings since they need either more gold or quest-only drops") and gold coming only from quests. Whether buildings cost gold (which ties their pace to quests) or goods and Prestige (which makes quests pure oomph) is open.
 
+**Buildings cost goods; gold goes to recruits** (designer, 2026-11-01, on Claude's options: "yes d-0291 bad, im changing it"). Buildings cost goods, with Prestige to unlock them, so the base grows from its own chains. Gold goes to recruiting, the main gacha (D-0291), so quests feed the hunt for better recruits. This replaces D-0291's progression spiral ("harder quests for hader buildings") and "buildings cost gold and materials". The new spine: level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level, with quests adding gold, relics and captives on top each week. Claude's notes, for the designer's ruling: wages still draw gold (D-0291); day labor (gold buys bulk, D-0291) is now optional, since goods no longer gate on gold.
+
 ## Consequences
 
 - Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.
