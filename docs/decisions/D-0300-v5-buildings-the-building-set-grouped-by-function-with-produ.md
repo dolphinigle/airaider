@@ -450,6 +450,9 @@ Claude's notes, for the designer's ruling: eight Prestige buildings at four slot
 - **Relics multiply the worker:** each relic tended raises the worker's Prestige; with no worker, the relics give nothing. The worker's week is the relics' upkeep.
 Claude's draft, for the designer's ruling: the Colosseum, Salon and Garden at two workers and two relic slots.
 
+**Three kinds of Prestige building** (designer, 2026-11-01, on Claude's Colosseum draft: "some are heavy on relics, some heavy on captives/mecs, some have neither and just have upgrades that are expesnive or have an ongoing cost"):
+- **Relic-heavy, worker-heavy, or upgrade-only.** An upgrade-only building has no slots: its upgrades are expensive, or carry an ongoing cost.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
