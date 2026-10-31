@@ -266,7 +266,7 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 **Food's open points** (designer, 2026-10-31: "fishery under survival is ok. nah the three isnt a hard rule. serving via mess hall is w/e, either skip or add to the unlocks above -- the room just increase morale does nothing else."):
 - **A Fishery, under Survival,** makes fish.
 - **Three goods per tier is a target, not a rule.**
-- **The Mess Hall is a Food unlock at tier 3** (Claude's pick of the two options), beside Meal. It is a room that only raises Morale, and food is served without it.
+- **The Mess Hall is a Food unlock at tier 2** (designer: "(also move mess hall from food to tier 2)"; Claude had picked tier 3, beside Meal). It is a room that only raises Morale, and food is served without it.
 - Honey from a Garden apiary upgrade stays Claude's draft.
 
 Claude's draft, for the designer's ruling: **the Drink tiers.**
