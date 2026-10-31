@@ -511,6 +511,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Museum's upgrades named** (designer, 2026-11-01: "good. next"): 1 Plinths (relic: any Type); 2 Glass Cases (relic; toggle Draping: linen); 3 Preserving Room (relic; toggle Preserving: spirits); 4 Grand Gallery (relic; toggle Vitrines: glassware).
 
+**The Garden** (designer, 2026-11-01, on Claude's Garden: "consumption should be water, then fertizlier (charcoal), ten mineral mud. replace glasshouse and terrace, suggest something else. maybe hedge maze or smtn", then "good. next"): no worker. 1 Garden Paths (relic: Decor); 2 Fountain (no slot; toggle Running Water: water); 3 Hedge Maze (relic: Decor; toggle Fertilizing: charcoal); 4 Pavilion (relic: Decor; toggle Rich Soil: mineral mud). Greenery is an optional want, never required.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
