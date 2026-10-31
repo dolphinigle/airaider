@@ -119,6 +119,11 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 - **Dropped:** Gilded (too close to Ornate), Martial (unclear), Natural (Elven covers it).
 - **The global qualities are:** the element group, the race group, Ornate, and Claude's Ancient ("ancient"), Grim ("bones and death") and Rustic ("simple and handmade"). Claude reads "these are enough" as keeping those three. Claude suggests Rustic and Ornate form an exclusive pair.
 
+**Furniture's qualities, first pass** (designer, 2026-10-31, on Claude's Comfortable, Sturdy, Spacious, Luxurious, Clean, Shackled and Shelved, each placed in the rooms that would want it: "We want Artistic/Beauty (useful on many i think). Comfortable is weird because eg Table is not really relevant with it. I think craftmasnhip better? (aka \"quality\"). sturdy good. spacious terrible. luxurious is duped with ornate. clean bad. shackled terrible. shelved terrible. with these approved ones can you suggest more?"):
+- **Approved:** Artistic (beauty), Craftsmanship (how well it is made), Sturdy.
+- **Dropped:** Comfortable (it doesn't fit every piece: a table), Spacious, Luxurious (a duplicate of Ornate), Clean, Shackled, Shelved.
+- Claude's lesson: a Type quality has to fit **every** item of the Type, so it describes the object, not the room's job.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
