@@ -106,6 +106,10 @@ Claude's draft needs ladder (for the designer's ruling): Food (vegetables; + mea
 - **Health is not the Hospital:** health comes from food variety, hygiene and research; the Hospital only treats the sick (and burns opiates).
 - **Unburied dead lower health**; burial is a need.
 
+**Race preferences after v5; Entertainment burns gold** (designer, 2026-10-31, on Claude's Song of Syx ideas (captives as Entertainment input, race preferences, rank access, stock, burial, medicine as health): "race pref is a good idea but shelf if for after v5. entertainment burning gold is a good idea! what im asking is in song of syx there are food need, medicine need, what other needs there?"):
+- **Race preferences** (each race weights goods differently) **are shelved until after v5.**
+- **Entertainment can burn gold** (a Gambling Den).
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
