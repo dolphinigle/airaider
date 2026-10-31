@@ -200,7 +200,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - Open: whether Furniture keeps Sturdy now that skill qualities exist.
 
 **Subtypes; Trophy becomes a Decor subtype** (designer, 2026-10-31, asking "is trophy and decor too much ovlerap?" and "do you think subtype is a good idea? for example, for furniture, subtypes can be: sittables, etc?", then on Claude's proposal: "yea ok add subtype. it just bonus for wants. first for furniture propose the subtypes. its optional"):
-- **A relic has a subtype within its Type** (Furniture: Seat, Bed and the like). It is the seed layer: rolled at the drop, shown on the card ("Furniture · Seat") and handed to the AI as the noun to name from.
+- **A relic can have a subtype within its Type** (Furniture: Seat, Bed and the like). **Unlike Type, a subtype is optional** (designer: "i mean subtype isnt mandatory like type is"): some relics have none. A subtype is the seed layer: rolled at the drop, shown on the card ("Furniture · Seat") and handed to the AI as the noun to name from.
 - **A slot never requires a subtype; wanting one is an optional bonus**, scored like any want.
 - **Trophy is a Decor subtype, not a Type** (Claude's proposal, accepted with subtypes): Trophy and Decor overlapped, and a Trophy-only quality (Foe, what it was taken from) can give Decor something of its own. Decor's qualities stay to be worked out.
 - Claude's notes, for the designer's ruling: a subtype can unlock a quality of its own (Trophy → Foe) and weight which skill quality rolls (Workbench → Crafting), never lock it.
