@@ -410,6 +410,11 @@ Claude's notes, for the designer's ruling:
 
 **The six proposed Prestige buildings are out** (designer, 2026-10-31: "i rule all of them bad for the ones waiting on your rulings."): Great Hall, Temple, Tournament Grounds, Mint, Chronicle Hall and Plaza are not kept. The eight kept Prestige buildings are to be revisited for overlap with the Morale buildings.
 
+**Production and Prestige stay separate buildings** (designer, 2026-10-31, on Claude's overlap list: "raw material source should be Farm not garden so both are separate. same as zoo vs pasture. stage is problematic, pls suggest."):
+- **The Farm is the raw-material source** (orchard, vineyard and apiary included). **The Garden is Prestige only.**
+- **The Pasture is production; the Zoo is Prestige only.**
+- **The Stage overlaps Entertainment's Theatre** and needs a replacement or a new role.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
