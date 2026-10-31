@@ -263,6 +263,18 @@ Restraint · Cage
 
 **A worker slot can require a specific skill** (designer, 2026-10-31, on Claude's one slot shape for relics and workers, where a worker slot requires a kind and wants a skill and traits: "i think for worker slot, you also sometimes want to require the unit possess certain abilities (the special ones). for example for becoming a doctor."): a worker slot's requirement is its kind (merc, captive or either), plus sometimes one of the 14 specific skills, which the unit must have (D-0298). Common skills are never required, since anyone can do them. The Doctor slot requires Doctor.
 
+**The slot shape is settled; details are Claude's** (designer, 2026-10-31, on Claude's revised worker slot: "yup shape sounds about right. you can work out the details later. trait can be requirement later."). Every slot has a requirement and wants:
+
+| Part | Relic slot | Worker slot |
+|---|---|---|
+| **Requires** | Type(s): "Tool OR Furniture" | Kind (merc, captive or either), sometimes one specific skill the unit must have |
+| **Wants** | The room's wanted qualities | One job skill (its level scores), plus 0–2 traits, each a plus or a minus |
+| **Scores** | Craftsmanship + stars of wanted qualities | Skill level + trait bonuses |
+
+- Example: Infirmary: [merc · requires Doctor] Surgeon, wants Skill: Doctor; [either] Orderly, wants Skill: Athletics · Kind+.
+- **Traits as requirements come later.**
+- Next: who decides each slot (its kind, requirement and wants).
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
