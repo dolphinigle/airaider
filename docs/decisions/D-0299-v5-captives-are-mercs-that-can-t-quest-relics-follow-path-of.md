@@ -212,8 +212,9 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Restraint is a separate Type, later** (stocks, cages, chains for cells).
 - **Light joins the Furniture subtypes** (designer, on Claude's sort of RimWorld's furniture: "add: light."): standing lamp, torch stand, brazier, candelabra.
 - **Furniture's subtypes are done:** Bed, Seat, Table, Storage, Workbench, Light. Claude also offered Game table, Altar and Coffin (from RimWorld) and Bath (from The Sims); the designer passed on them ("no. ok save it.").
+- **Tool has no subtype** (designer, 2026-10-31, on Claude's view: "sounds good. whats next."): a Tool's one skill already says what it is (Skill: Mining is a pick), so the AI names it from the skill and the seed list. Furniture needs subtypes because its skill is optional.
 - **Toys and the like are Baubles** (designer: "toys etc fall into baubles right"; Claude agreed): small things held or kept, such as toys, dice, trinkets and keepsakes.
 
 ## Consequences
 
-- Open: each Type's qualities after Furniture and Tool (Furniture subtypes next, then Book, Instrument, Baubles; Trophy is now a Decor subtype; Decor skipped as the hardest); item seeds per Type; captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
+- Open: each Type's qualities after Furniture and Tool (Book next, then Instrument, Baubles; Trophy is now a Decor subtype; Decor skipped as the hardest); item seeds per Type; captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
