@@ -373,9 +373,10 @@ Claude's draft, for the designer's ruling: worker slots per tier: the hall's sto
 | 1 (→9) | Common Room | a storyteller or musician (Performance) | (none) | — |
 | 2 (→14) | Den · Games | a dealer (Roguery) | (a room) · dice or cards (wood, bones or parchment) | — · Workshop |
 | 3 (→18) | Brawling Cage | brawlers (Athletics; captives fit) | bandages | Tailor |
-| 4 (→20) | Theatre | actors (Performance) | costumes | Tailor |
+| 4 (→20) | Theatre · Magicians | actors (Performance) · a magician (requires Fire magic) | fine clothes (Clothing's tier 4 good) · (none) | Tailor · — |
 | 5 (postgame) | luxury versions | — | to be designed | to be designed |
 
+- **Tier 4 adds Magicians, and the Theatre consumes fine clothes, not costumes** (designer: "tier 4: also add magicians which requires fire:magic for the slot. instead of consuming costumes, it just consume fine clothes so we have less items"). Reusing one need's goods in another keeps the item count down.
 - **Entertainment burns no gold** (designer: "ok remove tier 2 consumign gold. it felts too weird."). This reverses the earlier ruling that it can burn gold in a Gambling Den.
 - Fireworks are dropped ("un lore fitting"). Tiers 3 and 4 have one unlock each, since three per tier is a target and Entertainment is mostly service.
 - **Prestige will be revisited next,** possibly converted to work like the Morale design.
