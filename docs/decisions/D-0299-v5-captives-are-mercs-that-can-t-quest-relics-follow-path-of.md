@@ -135,6 +135,26 @@ Claude's draft names (the AI name is in the prompt; the display name is on scree
 
 Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (how beautiful). One reading keeps them apart: Ornate is busy, and an Eastern 5★ piece is beautiful and plain.
 
+**Styles are named for the look, and races link to them** (designer, 2026-10-31: "so it should be the other way aorund i think. instead of naming it after race, name after a style, then it is associatd with certain races. For eaxmple, Rustic is for Northern. Medieval is for Western. Japanese is for Eastern. Tropical is for Southern. Elven keep though since i think ppl understand. Chagne wolfkin to Tribal? Catfolk is Desert -- whats the name for aladdin style? Draconic is Ancient? grand? Orcish is Martial? what do you think? any particular sytle missing"; then, on Claude's AI names, Arabesque, Brutal, Classical, Gothic, Nautical and Dwarven: "i think the expanded ai names doesnt help, just remove? martial is better though than brutal, brutal is even less clear. add: Classical and Gothic."):
+- **A Style is named for its look, and is linked to races.** A Style's name is also its AI name, with no expanded description.
+- **The Styles** (11):
+
+  | Style | Linked races |
+  |---|---|
+  | Elven | elf |
+  | Tribal | wolfkin |
+  | Arabesque (the Aladdin look; Claude) | catfolk |
+  | Ancient | dragonkin |
+  | Martial | orc |
+  | Rustic | human, northern |
+  | Medieval | human, western |
+  | Japanese | human, eastern |
+  | Tropical | human, southern |
+  | Classical | none |
+  | Gothic | none |
+
+- With Ancient and Rustic now Styles, they leave the global list. **The global qualities are:** Element (at most one), Style (at most one; stars are beauty), Ornate, Grim, Craftsmanship.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
