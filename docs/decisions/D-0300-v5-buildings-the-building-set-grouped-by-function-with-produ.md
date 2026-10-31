@@ -257,6 +257,12 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 - Every tier above 1 refines lower-tier output (the surplus loop), and Spices are dropped.
 - Tier 2 has four goods.
 
+**A few workshops, each with a production checklist** (designer, 2026-10-31: "yea one building per item is micro mgm hell. i think just a couple of workshop should do. then they can \"checklist\" what they want to produce. then the game should just make them product the item with the lowest count until the week is up (its turn based so each turn the effectiveness translates to amount of work done each week, which translates to how many goods produced)"):
+- **One building per material, not per item:** Workshop (wood), Tailor (cloth), Smithy (metal), Alchemy Lab (oils, herbs), Kitchen (food). This is Claude's split, accepted as "a couple of workshop".
+- **The player ticks the goods a building may make.** Recipes unlock as need tiers are bought.
+- **The game always makes the ticked good with the lowest stock** until the week's work is spent.
+- **Effectiveness becomes weekly work, and work becomes goods:** the workers' skill and level set the week's work points, and each good costs work.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
