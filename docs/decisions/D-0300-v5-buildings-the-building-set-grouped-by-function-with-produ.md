@@ -650,6 +650,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **A potion takes glassware, as the bottle** (designer, 2026-11-01: "potion should take glasware"): herbs + spirits + glassware. Glassware is then needed from Medicine tier 3, so its tier drops from 4 to 3.
 
+**Food tier 1 is vegetables and fruit** (designer, 2026-11-01: "food tier 1 should be vegetables and fruit"). Food's intro tier has two goods; fruit is needed from tier 1.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
