@@ -634,6 +634,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Medicines are bandages + salve + spirits** (designer, 2026-11-01: "meidcine should be: bandage + salve + spirits"), in place of herbs + bandages + spirits.
 
+**Liqueur is spirits + juice + honey** (designer, 2026-11-01: "liquier should be spirits + fruit juice + honey"), in place of raw fruit.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
