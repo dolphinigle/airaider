@@ -241,7 +241,7 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 | 4 (→20) | Roast · Pastries · Spices | meat + herbs · flour + honey · spices | Kitchen · Kitchen (Garden apiary honey) · Market (bought with gold) |
 | 5 (postgame) | luxury versions of the consumed goods | to be designed | to be designed |
 
-**The tiers run on surplus** (designer, 2026-10-31: "so the concept is: as you level up, your effectiveness ont he workplaces increase, therefore the production increase, therefore you have surplus to be refined into the higher tier items."): a higher level makes a merc better at their job, the extra output is refined into the next tier's goods, those goods raise Morale, and Morale allows the next levels. Higher-tier goods are mostly refined from lower-tier output. The balancing pass sizes production per level so that each tier's surplus feeds the next.
+**The tiers run on surplus** (designer, 2026-10-31: "so the concept is: as you level up, your effectiveness ont he workplaces increase, therefore the production increase, therefore you have surplus to be refined into the higher tier items."): a higher level makes a merc better at their job, the extra output is refined into the next tier's goods, those goods raise Morale, and Morale allows the next levels. Higher-tier goods are mostly refined from lower-tier output. It is the same as Song of Syx (designer: "basically same as song of syx"). The balancing pass sizes production per level so that each tier's surplus feeds the next.
 
 ## Consequences
 
