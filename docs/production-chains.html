@@ -206,7 +206,7 @@ const MAKE = [
   ["Smithy", "Smithing · metal", [
     ["iron", [["iron ore"]]], ["steel", [["iron", "coal"]]],
     ["jewelry", [["gems"]]],
-    ["iron tools", [["iron"]]], ["steel tools", [["steel"]], "also the Infirmary's surgery"], ["glassware", [["sand"]], "furnace"], ["prosthetics", [["steel"]]], ["blunted arms", [["steel"]], "worn out weekly"],
+    ["iron tools", [["iron"]]], ["steel tools", [["steel"]], "also the Infirmary's surgery"], ["glassware", [["sand"]], "furnace"], ["prosthetics", [["steel"]]], ["practice weapons", [["wood", "iron"]], "worn out weekly"],
     ["cages", [["iron"]]]]],
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["soap", [["oil"]], "maker unassigned (the table names only the oil's Farm)", true],
@@ -250,12 +250,12 @@ const TERROR = {
     4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Tinctures", ["tinctures"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
   Discipline: {1: [["Torture Chamber", []], ["Captive master", []], ["Rope", ["rope"]]],
     2: [["Upgrade", []], ["Relic slot", []], ["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
-    3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Blunted arms", ["blunted arms"]], ["Cages", ["cages"]]],
+    3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
     4: [["Upgrade", []], ["Relic slot", []], ["Obedience scrolls", ["obedience scrolls"]], ["Steel tools", ["steel tools"]]]},
 };
 const PRESTIGE = {
   Library: {2: ["Lamplight", "oil"], 3: ["Copying", "parchment"], 4: ["Annals", "ink"]},
-  Colosseum: {2: ["Cutmen", "bandages"], 3: ["Armed Bouts", "blunted arms"], 4: ["Beast Fights", "beasts"]},
+  Colosseum: {2: ["Cutmen", "bandages"], 3: ["Armed Bouts", "practice weapons"], 4: ["Beast Fights", "beasts"]},
   Salon: {2: ["Gaming Tables", "games"], 3: ["Wine Service", "wine"], 4: ["Banquet", "fine meal"]},
   Armory: {2: ["Oiling", "oil"], 3: ["Scouring", "soap"], 4: ["Refitting", "belts and clasps"]},
   Museum: {2: ["Draping", "linen"], 3: ["Preserving", "spirits"], 4: ["Vitrines", "glassware"]},

@@ -596,6 +596,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Prosthetics are steel only** (designer, 2026-11-01: "prosthetics is steel only"), made at the Smithy.
 
+**Blunted arms become practice weapons, made from wood + iron** (designer, 2026-11-01: "change blunted arms: its made from wood and iron. change its name to practice weapons"). They serve the Colosseum's tier 3 Armed Bouts and Discipline tier 3 (D-0299). Claude's notes, for the designer's ruling: still made at the Smithy.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
