@@ -424,6 +424,12 @@ Claude's notes, for the designer's ruling:
 
 Claude's notes, for the designer's ruling: the Salon shares Negotiation with the Guild Hall; the Colosseum overlaps Entertainment's Brawling Cage (proposed split: the Cage is fights for the mercs, the Colosseum public games); the Library and the Museum both use Lore curators.
 
+**Prestige buildings keep tiers; balance on a reference path** (designer, 2026-11-01, after Claude agreed tiers fit Morale's level anchors and not Prestige: "eh i think its fine actually. so you can balance them like this: the balancer should balance the game assuming the player plays by maxing a tier in all aspect before moving up. then in real when player jumps aorund it should still be alanced if we do this yea?"):
+- **Prestige buildings have tiers like the needs.**
+- **The balance pass balances one reference path:** the player maxes a tier in every aspect before moving up. Real players jump around, and the game should still be balanced.
+
+Claude's notes, for the designer's ruling: jumping around stays balanced if (1) value per cost never rises with tier, so rushing a high tier is never a shortcut, only a different shape; (2) Morale and Prestige count totals, not completion, so order changes the path but not the budget; (3) the balance tests also run skewed paths (rush one building, spread wide, specialize one need) and check each lands within a set band of the reference path.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
