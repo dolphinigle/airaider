@@ -624,6 +624,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 - **Fire stones** are stones worked in the Magic Workshop's Fire magic slot, a second home job for Fire magic after the Magicians.
 - Fine clothes leave Hygiene; they serve Clothing tier 4 and the Theatre.
 
+**Lightning magic has no home job yet** (designer, 2026-11-01, after Claude's glass, storm-forged steel, storm lanterns and a renamed "electronic games": "nah sounds weird. lets skip it for now then its fine."). Fire (fire stones, Magicians), Frost (ice), Holy (healing scrolls) and Dark (obedience collars) have one; Lightning waits.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
