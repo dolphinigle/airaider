@@ -445,6 +445,11 @@ Claude's notes, for the designer's ruling: scribes consume the parchment and ink
 
 Claude's notes, for the designer's ruling: eight Prestige buildings at four slots each is 32 slots, and eight heads would be merc-only. Add the Morale services, the workshops and the raw-material buildings, and the base has far more jobs than its 20–30 people, especially with a squad away on quests. That can be the intended choice (the player can't staff everything, as with the needs), but the balance pass needs a slot budget against the roster.
 
+**Prestige buildings: one worker and three relic slots by default** (designer, 2026-11-01, on Claude's labor concern: "ok in that case this should be like scribe (merc/captive) and then three relic slots?" Then, on Claude's two-workers-two-relics variant for the Colosseum, Salon and Garden: "ok design another"):
+- **Default shape:** tier 1 adds one worker (merc or captive), who consumes the building's input; tiers 2–4 each add a relic slot. The Library: Scribe (parchment, ink), then Tome shelf, Map room, Archive vault.
+- **Relics multiply the worker:** each relic tended raises the worker's Prestige; with no worker, the relics give nothing. The worker's week is the relics' upkeep.
+- **The Colosseum, Salon and Garden have two workers and two relic slots**, so the mix still differs between buildings.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
