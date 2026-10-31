@@ -628,6 +628,10 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Iced drinks consume ice only** (designer, 2026-11-01: "remove juice from T4 drink", then "its already in t2"). Juice stays in Drink tier 2 and Keep tier 3 (D-0299).
 
+**Lotion, salve and tinctures become salve and potion** (designer, 2026-11-01: "theres 3 items thats kinda similar to each other: lotion, salve, and tinctures. i think you should change to two: potions and salves or something? suggest", then on Claude's split, rubbed on or drunk: "agree with your salve + potion"):
+- **Salve** (herbs + oil, Alchemy Lab): Medicine tier 2, and Hygiene tier 4 in place of Lotions.
+- **Potion** (herbs + spirits, Alchemy Lab): Medicine tier 3 in place of tinctures, and Keep tier 4 (D-0299). The word carries to Alchemy's quest consumables (D-0298).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

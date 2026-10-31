@@ -211,8 +211,8 @@ const MAKE = [
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["soap", [["oil", "flowers"]], "maker: Claude's draft", true],
     ["dye", [["flowers", "salt"]], "maker: Claude's draft", true],
-    ["lotion", [["oil", "herbs"]]], ["salve", [["herbs", "oil"]]],
-    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["tinctures", [["herbs", "spirits"]]],
+    ["salve", [["herbs", "oil"]], "rubbed on"],
+    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits"]], "drunk"],
     ["medicines", [["herbs", "bandages", "spirits"]]], ["liqueur", [["spirits", "fruit", "honey"]]],
     ["ink", [], "what it is made from is open", true]]],
   ["Kitchen", "Cooking · food", [
@@ -227,7 +227,7 @@ const MAKE = [
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
     3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Cloaks", ["cloak"]], ["Herbal bath", ["herbs"]]],
-    4: [["Steam room", ["fire stones"]], ["Spa", ["salt"]], ["Lotions", ["lotion"]]]},
+    4: [["Steam room", ["fire stones"]], ["Spa", ["salt"]], ["Salve", ["salve"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Wooden tableware", ["wooden tableware"]], ["Mess Hall", []]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Dairy products", ["dairy products"]]],
     4: [["Sweets", ["sweets"]], ["Fine meal", ["fine meal"]], ["Steel tools (cutlery)", ["steel tools"]]]},
@@ -238,7 +238,7 @@ const NEEDS = {
     3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Laundry soap", ["soap"]]],
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
   Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Infirmary", []], ["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["splints"]]],
-    3: [["Tinctures", ["tinctures"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
+    3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
     4: [["Medicines", ["medicines"]], ["Healing scrolls", ["healing scrolls"]], ["Prosthetics", ["steel tools"]]]},
   Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", ["bandages"]]],
     4: [["Theatre", ["fine clothes"]], ["Magicians", []]]},
@@ -247,7 +247,7 @@ const TERROR = {
   Keep: {1: [["Gruel", ["gruel"]], ["Water", ["water"]]],
     2: [["Basic clothes", ["basic clothes"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]], ["Captives' Yard", []]],
     3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Towels", ["towels"]], ["Wooden tableware", ["wooden tableware"]], ["Yard bath", ["wood"]]],
-    4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Tinctures", ["tinctures"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
+    4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
   Discipline: {1: [["Torture Chamber", []], ["Captive master", []], ["Rope", ["rope"]]],
     2: [["Upgrade", []], ["Relic slot", []], ["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
     3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
