@@ -169,6 +169,12 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **A relic's qualities are chosen the way a merc's skills are (D-0298).** Craftsmanship is always there. The number of rolled qualities (1–3) is rolled. The AI picks from a deal plus one completely random quality. Each relic rolls at most one Element and at most one Style, and its Type decides which qualities it can have.
 - **A relic has a star, rolled at the drop.** Like a merc's or a captive's star, it tilts the distribution its qualities' stars roll from. The relic's level still caps those stars.
 
+**Which rooms take Furniture, and the room examples** (designer, 2026-10-31, on Claude's room table and the sample Bedroom and Tavern: "ok sounds decent. save record then propose the qualities for the next type"). Claude's drafts, accepted as a direction (slot design comes later):
+- **The room's kind sets each slot's requirement.** A room where people sit, sleep or work at a surface always has a Furniture slot: bedroom, cell, Tavern, Infirmary, Hall, captive quarters. A room that works through tools gets one only as an "OR" slot, through an upgrade ("Tool OR Furniture" in a Kitchen or Smithy, "Furniture OR Book" in a Library). Farm and Mine take none.
+- **The theme sets the Style want.** The player themes a Tavern or Hall (D-0291), and every slot in it wants that Style. **The room's job sets the other wants:** Sturdy for work rooms, an Element for faith or magic, Ornate for show rooms. **A bedroom follows its merc**, not a theme.
+- **A room's wants apply to every slot in it.** Each slot has its own requirement (bed: Furniture; corner: Decor OR Baubles), and its upgrade level decides how many slots it has. The rating is the sum over the slots, Craftsmanship always included. A mismatched relic still earns its Craftsmanship, so it is a stopgap, never worthless.
+- Example: Khaz's bedroom wants Ancient, Ornate and Holy (a random roll, so he keeps a shrine corner). The Japanese Tavern wants Japanese and Ornate.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
