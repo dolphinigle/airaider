@@ -418,6 +418,8 @@ Claude's notes, for the designer's ruling:
 
 **Artistry is dropped** (designer, 2026-10-31: "im thinking to drop artistic actually. it overlaps with performance. yea actually drop it." Then: "drop in the ENTIRE docuemnt"). The Atelier stays; its skill is open.
 
+**The Atelier is removed** (designer, 2026-10-31, on Claude's Crafting or Performance for the Atelier: "nah remove atelier and suggest"). The Prestige buildings: Library, Garden, Zoo, Colosseum, Museum, Armory, Guild Hall.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
