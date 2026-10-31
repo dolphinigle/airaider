@@ -133,6 +133,7 @@ Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, b
 **Needs are per merc, with access per merc** (designer, 2026-10-31, on Claude's rule that a need's score is the count of goods supplied, each equal, and whether a good counts only in full: "i think its per merc. i imagine the ui is like there will be a checkbox for each merc wher you can designate what items are avialble to each or something"):
 - **Each merc's need score counts the goods that merc gets.**
 - **The player sets each merc's access:** a checkbox per merc per good (as Song of Syx's access menu).
+- **Access is a UI matter: a tab per need** (designer, 2026-10-31, on Claude's worry about ~700 checkboxes: "eh its fine thats just ui thing, probably just make it a TAB for each need."). Claude's defaults: everything on until restricted; a shortage order decides who gets goods first.
 
 ## Consequences
 
