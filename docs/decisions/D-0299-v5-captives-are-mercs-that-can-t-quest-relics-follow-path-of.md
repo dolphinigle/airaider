@@ -163,6 +163,8 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Sturdy is a work-room want**, never a bedroom one.
 - **Craftsmanship always exists:** every relic has it, and it counts in every slot's score, as if every slot wanted it. It is never dealt as a want. A well-made relic helps in any slot, and the wants decide which relic fits best.
 
+**Always-there qualities are a relic's common skills** (designer, 2026-10-31: "its similar to how mercs also have an \"always there\" skills like global skills. diff: for relics these \"always exist\" are always star-rolled."): like a merc's common skills (D-0298), every relic has its always-there qualities. **Unlike a merc's common skills, which sit at 1★, they are always star-rolled**, within the level cap. Craftsmanship is the first one.
+
 ## Consequences
 
 - Open: captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
