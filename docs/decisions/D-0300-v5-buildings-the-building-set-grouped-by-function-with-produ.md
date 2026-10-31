@@ -485,6 +485,12 @@ Claude's draft, for the designer's ruling: Library tier 4 **Illumination** consu
 
 **Colosseum tier 3 is Arms** (designer, 2026-11-01, on the table with Claude's Arms draft: "sounds good. draft the next"): the toggle consumes blunted weapons from the Smithy, worn out weekly. Toggles so far: Library oil, parchment, ink; Colosseum bandages, arms, beasts (meat); Salon games, wine, fine meals.
 
+**The Armory** (designer, 2026-11-01, on Claude's Armory draft: "instead of armorer it should be amerc/captive with smithing thats like maintainer. tier 2: oil. tier 3: belts (the same one from the clothing needs). tier 4: ??? pls suggest"):
+- **Tier 1: a Maintainer** (merc or captive, Smithing). Tiers 2–4: relic slots (Claude's draft: Weapon rack, Armor stand, Hall of arms).
+- **Toggles:** tier 2 oil, tier 3 belts (Clothing's belts and clasps), tier 4 open.
+
+Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, Smithy) for ceremonial inlay on the display pieces; or fine clothes for dress uniforms on display.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
