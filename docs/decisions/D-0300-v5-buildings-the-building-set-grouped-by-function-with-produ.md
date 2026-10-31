@@ -558,6 +558,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **The Woodcutter and the Well merge** (designer, 2026-11-01: "merge woodcutter and well, both are athletics. what do you suggest to name it? unclear if sand and mineral mud should go there too."). One Athletics building yields wood, charcoal (kiln) and water. Claude's notes, for the designer's ruling: name it the **Work Yard** (plain labor: chopping, hauling, drawing water; Labor Camp is the grimmer option, fitting captive workers). Sand and mineral mud move there too: both are dug with a shovel, not mined, and mud sits by water. The Mine keeps ore, silver, gems and hot stones.
 
+**Coal from the Mine replaces charcoal** (designer, 2026-11-01: "i think charcoal should be replaced with coal from mine."). The Woodcutter's kiln goes; Hygiene tier 2's second bath fuel (the very hot bath) burns coal. Claude's notes, for the designer's ruling: the Garden's tier 3 toggle Fertilizing consumed charcoal, and coal makes a poor fertilizer; ash from the bath fires, or compost, could take its place.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
