@@ -507,6 +507,8 @@ Claude's draft, for the designer's ruling: tier 4 **jewelry** (Clothing tier 4, 
 
 **The Salon settled** (designer, 2026-11-01, on Claude's swap and Banquet Hall: "music corner and card room probably swapped? portrait wall is very unclear, bad, plse suggest something else that makes sense with banquet", then "good next"): 1 Parlor (Host: merc, Performance or Negotiation); 2 Card Room (Courtier: merc or captive, Roguery; toggle Gaming Tables: games); 3 Music Room (Musician: merc or captive, Performance; toggle Wine Service: wine); 4 Banquet Hall (relic: Baubles; toggle Banquet: fine meals).
 
+**The Armory settled** (designer, 2026-11-01, on Claude's names: "arms is renamed to equipment afaik so fix it. upgrade names are bad though pls fix.", "still bad. im leaning towarsd: display cases, etc", "repair bench bad", then "good. next"): 1 Storeroom (Maintainer: merc or captive, Smithing); 2 Display Cases (relic: Equipment; toggle Oiling: oil); 3 Wall Mounts (relic: Equipment; toggle Scouring: soap); 4 Pedestals (relic: Equipment; toggle Refitting: belts). Upgrade names are plain fittings.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
