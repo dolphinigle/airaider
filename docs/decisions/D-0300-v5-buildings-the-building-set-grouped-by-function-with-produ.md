@@ -36,7 +36,7 @@ Claude drafted 18 buildings by unlock tier (Bunkhouse, Farm, Woodcutter; Hearth,
 
 Claude's notes, for the designer's ruling: the ramp is linear in the number already unlocked (E-0013: an exponential ladder leaves the top unreachable). Each Prestige building earns from a different activity, so the order a player picks reflects how they play.
 
-**One building per skill, as the starting point** (designer, 2026-10-31, after Claude's ten Prestige buildings: "hmm, actually how about you start by proposing a building (regardless of where it is in the classification, eg prestige, etc) for each skill?"). Claude's draft: Nature: Farm; Athletics: Woodcutter; Mining: Quarry then Mine; Cooking: Kitchen; Performance: Tavern; Crafting: Workshop; Negotiation: Market; Survival: Hunter's Lodge; Smithing: Smithy; Doctor: Infirmary; Leadership: Training Ground; Alchemy: Alchemy Lab; Roguery: Den; Animal Handling: Stables; Intimidation: Captive Quarters; Lore: Library; Artistry: Trophy Hall. No skill: Dormitory, Recruiting Hall, Monument.
+**One building per skill, as the starting point** (designer, 2026-10-31, after Claude's ten Prestige buildings: "hmm, actually how about you start by proposing a building (regardless of where it is in the classification, eg prestige, etc) for each skill?"). Claude's draft: Nature: Farm; Athletics: Woodcutter; Mining: Quarry then Mine; Cooking: Kitchen; Performance: Tavern; Crafting: Workshop; Negotiation: Market; Survival: Hunter's Lodge; Smithing: Smithy; Doctor: Infirmary; Leadership: Training Ground; Alchemy: Alchemy Lab; Roguery: Den; Animal Handling: Stables; Intimidation: Captive Quarters; Lore: Library. No skill: Dormitory, Recruiting Hall, Monument.
 
 **No Construction: building and upgrading are instant** (designer, 2026-10-31, on the Builder's Yard: "Hmm im thinking construction is not a great fit for our game. maybe we remove the skill. it seems to be a chore to do if we have to assign construction guy to every upgrade etc instead of having it instantly happen."). Claude's Builder's Yard is dropped, and so is the skill (D-0298).
 
@@ -60,7 +60,6 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 | Animal Handling | Pasture, Zoo |
 | Intimidation | Captive Quarters and other captive buildings |
 | Lore | Library |
-| Artistry | Trophy Hall |
 
 - A building can use two skills (the Brewery: Cooking or Alchemy; the Stage: Performance or Roguery).
 - **The Prestige count is open**: about 10 was a suggestion. The Prestige buildings should be the ones that make sense and are interesting for players.
@@ -415,7 +414,9 @@ Claude's notes, for the designer's ruling:
 - **The Pasture is production; the Zoo is Prestige only.**
 - **The Stage overlaps Entertainment's Theatre** and needs a replacement or a new role.
 
-**The Atelier replaces the Stage** (designer, 2026-10-31, on Claude's options for the Stage (an Atelier, a Bardic College, or moving the Theatre): "atelier sounds good."): the Stage is dropped, and the Theatre stays in Entertainment. **The Atelier is the Artistry building:** artists paint portraits and carve statues of the company's mercs. Claude's draft: finished masterworks are displayed as relics tended by a worker, it lightly consumes stone (Quarry) and paint (dye), and captives can sit as models. The Prestige buildings: Library, Garden, Zoo, Atelier, Colosseum, Museum, Armory, Guild Hall.
+**The Atelier replaces the Stage** (designer, 2026-10-31, on Claude's options for the Stage (an Atelier, a Bardic College, or moving the Theatre): "atelier sounds good."): the Stage is dropped, and the Theatre stays in Entertainment. **The Atelier:** artists paint portraits and carve statues of the company's mercs. Claude's draft: finished masterworks are displayed as relics tended by a worker, it lightly consumes stone (Quarry) and paint (dye), and captives can sit as models. The Prestige buildings: Library, Garden, Zoo, Atelier, Colosseum, Museum, Armory, Guild Hall.
+
+**Artistry is dropped** (designer, 2026-10-31: "im thinking to drop artistic actually. it overlaps with performance. yea actually drop it." Then: "drop in the ENTIRE docuemnt"). The Atelier stays; its skill is open.
 
 ## Consequences
 

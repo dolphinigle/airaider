@@ -183,7 +183,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 
 **Furniture's skill qualities** (designer, 2026-10-31, on E-0031 round 3: "ok i think we can add seeding later, e.g., furniture seeds can be \"table\", \"bed\", etc. but other than that it looks decent. ok lets use it."):
 - **The engine decides which skill qualities each Type can roll**: a model invents a fit for any skill on any Type (E-0031), so the AI can't be the check.
-- **Furniture's skill qualities (10):** Construction, Crafting, Cooking, Negotiation, Leadership, Lore, Doctor, Alchemy, Artistry, Performance.
+- **Furniture's skill qualities (9):** Construction, Crafting, Cooking, Negotiation, Leadership, Lore, Doctor, Alchemy, Performance.
 - Claude's split, accepted as a direction: Smithing, Mining, Nature, Roguery and Survival go to Tool; Intimidation goes to Trophy; the magic skills have no skill quality ("Enchanted: X" covers them); the weapon skills, Athletics and Animal Handling get none until a Type fits them.
 - **Seeding comes later:** each Type gets seeds for its items (Furniture: table, bed and the like) to feed the AI's naming.
 
@@ -196,7 +196,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **A Tool relic:** a star, a level, Craftsmanship (always there), one skill quality from the 18 non-battle skills, and up to one each of Element and Style, plus Ornate and Enchanted. **Tool has no qualities of its own:** Sturdy and Precise are dropped, since skill and Craftsmanship cover them.
 - **Tools go in work rooms** (Farm, Mine, Smithy, Kitchen, Infirmary, workshop, lab); Farm and Mine take only Tools. A work room always wants its job's skill (a Mine wants Skill: Mining); its theme sets the Style want; the engine adds one random want.
 - Examples: Iron Pick ★, level 4: Craftsmanship 1★, Skill: Mining 1★. Dragonforge Tongs ★★★★★, level 20: Craftsmanship 5★, Skill: Smithing 5★, Ancient 4★, Enchanted: Fire 5★; in a Smithy wanting Smithing and Fire it scores 15.
-- Seeds, Claude's draft: pruning shears (Nature), climbing hooks (Athletics), plumb line (Construction), pick (Mining), cleaver (Cooking), chisel set (Crafting), snare (Survival), merchant's scales (Negotiation), branding iron (Intimidation), stage mask (Performance), officer's baton (Leadership), astrolabe (Lore), tongs (Smithing), lockpicks (Roguery), shepherd's crook (Animal Handling), bonesaw (Doctor), alembic (Alchemy), brush set (Artistry).
+- Seeds, Claude's draft: pruning shears (Nature), climbing hooks (Athletics), plumb line (Construction), pick (Mining), cleaver (Cooking), chisel set (Crafting), snare (Survival), merchant's scales (Negotiation), branding iron (Intimidation), stage mask (Performance), officer's baton (Leadership), astrolabe (Lore), tongs (Smithing), lockpicks (Roguery), shepherd's crook (Animal Handling), bonesaw (Doctor), alembic (Alchemy).
 - Open: whether Furniture keeps Sturdy now that skill qualities exist.
 
 **Subtypes; Trophy becomes a Decor subtype** (designer, 2026-10-31, asking "is trophy and decor too much ovlerap?" and "do you think subtype is a good idea? for example, for furniture, subtypes can be: sittables, etc?", then on Claude's proposal: "yea ok add subtype. it just bonus for wants. first for furniture propose the subtypes. its optional"):

@@ -162,26 +162,26 @@ Claude's notes, checked against v4's 11 check skills, D&D 5e's 18 and RimWorld's
 - **Covered:** RimWorld's Plants (Nature), Construction, Mining, Cooking, Crafting, Animals, Medical (Doctor), Social (Negotiation); D&D's Nature, Survival, Performance, Intimidation, Animal Handling, Medicine (Doctor), Persuasion and Deception (Negotiation), Arcana, History and Religion (Lore), Stealth, Sleight of Hand and Acrobatics (Roguery); v4's Survival, Intimidation, Lore, Smithing, Cooking, Thievery (Roguery), Persuasion (Negotiation).
 - **Missing, worth adding:**
   1. **Athletics** (v4, D&D): climbing, swimming, breaking doors, hauling loot. The commonest physical check in both; without it every physical obstacle falls to Survival. Common, CON or STR.
-  2. **Artistry** (RimWorld's Artistic): makes art and decor for rooms, so Morale and room tastes get a maker, not only relics. Specific; ties to the relics pass.
+  2. Artistry (RimWorld's Artistic): dropped later, below.
 - **Missing, folded in:** Perception (spotting ambushes) into Survival; Streetwise (rumors, city ways, v4) and Investigation into Roguery; Insight into Negotiation; Engineering (v4) into Construction until late buildings bring it back.
 - **Left out on purpose:** RimWorld's Intellectual (research is bought with Prestige, D-0292).
 - **Attributes (roleplay):** Nature CON, Survival DEX, Construction STR, Mining STR, Cooking CON, Crafting DEX, Performance CHA, Negotiation CHA, Leadership CHA, Intimidation STR, Lore INT; Smithing STR, Roguery DEX, Animal Handling CHA, Doctor INT, Alchemy INT; Athletics CON. That is STR 4, DEX 3, CON 3, CHA 4, INT 3.
 - **Minimum stars:** Doctor and Alchemy 2★ (as tested); none on the common skills.
 
-**Ruled** (designer, 2026-10-30: "yup add Athletics and Artistry. \"Intellectual\" is merged into Lore i think. minimum stars after this. show me the battle/common/special skills list first"): **Athletics is a common skill and Artistry a specific one; RimWorld's Intellectual is merged into Lore.** Minimum stars come next.
+**Ruled** (designer, 2026-10-30: "yup add Athletics and Artistry. \"Intellectual\" is merged into Lore i think. minimum stars after this. show me the battle/common/special skills list first"): **Athletics is a common skill; RimWorld's Intellectual is merged into Lore.** Minimum stars come next.
 
 The list now (32 skills; it grows with buildings):
 - **Battle (14, D-0296):** Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing, Fire Magic, Frost Magic, Lightning Magic, Holy Magic, Dark Magic, Animal Companion.
 - **Common (12):** Nature, Survival, Athletics, Construction, Mining, Cooking, Crafting, Performance, Negotiation, Leadership, Intimidation, Lore.
-- **Specific (6):** Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
+- **Specific (5):** Smithing, Roguery, Animal Handling, Doctor, Alchemy.
 
 **Moved to specific** (designer, 2026-10-30: "ok move to specific: Crafting, Cooking, Survival, Performance, Negotiation, Leadership, Intimidation, Lore"), after Claude's review (the common skills cover the first buildings; minimum stars, not the split, make specific skills late; a quest check never requires a specific skill):
 - **Common (4):** Nature, Athletics, Construction, Mining. (Construction was removed later, below: three common skills.)
-- **Specific (14):** Cooking, Crafting, Survival, Performance, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Artistry.
+- **Specific (13):** Cooking, Crafting, Survival, Performance, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy.
 
 Claude's notes: with Cooking specific, the Kitchen (the first Morale step after food, D-0291) waits for a cook, so the starter roll should hold one; and a quest check that names a specific skill needs a common fallback (Athletics, Nature) or the right recruit becomes a gate.
 
-**Attributes and Construction** (designer, 2026-10-30: "ok attributes. Nature is INT. the rest are good. con being thin is fine."): **Nature is INT**; the rest as Claude listed (Athletics and Cooking CON; Construction, Mining, Intimidation, Smithing STR; Crafting, Survival, Roguery, Artistry DEX; Performance, Negotiation, Leadership, Animal Handling CHA; Lore, Doctor, Alchemy INT). CON stays thin. Construction stays apart from Athletics (the designer asked; Claude: merged, one skill would rule both the base and quests).
+**Attributes and Construction** (designer, 2026-10-30: "ok attributes. Nature is INT. the rest are good. con being thin is fine."): **Nature is INT**; the rest as Claude listed (Athletics and Cooking CON; Construction, Mining, Intimidation, Smithing STR; Crafting, Survival, Roguery DEX; Performance, Negotiation, Leadership, Animal Handling CHA; Lore, Doctor, Alchemy INT). CON stays thin. Construction stays apart from Athletics (the designer asked; Claude: merged, one skill would rule both the base and quests).
 
 **Minimum stars** (designer, 2026-10-30: "fire and frost magic should be 2 star minimum. dark and holy 3 star. alchemy, artistry 3 stars."), on Claude's proposal:
 
@@ -189,7 +189,7 @@ Claude's notes: with Cooking specific, the Kitchen (the first Morale step after 
 |---|---|---|
 | any (starred skills are 1½★+) | Cooking, Crafting, Survival, Negotiation, Intimidation | Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing |
 | 2★ | Performance, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor | Fire Magic, Frost Magic, Lightning Magic, Animal Companion |
-| 3★ | Alchemy, Artistry | Holy Magic, Dark Magic |
+| 3★ | Alchemy | Holy Magic, Dark Magic |
 
 Common skills have no minimum (every merc has them).
 
@@ -215,7 +215,7 @@ Common skills have no minimum (every merc has them).
 **The trait list: v4's, with v5 effects** (designer, 2026-10-30: "ok. i think you want to keep the effects manageable though, not extreme. anyways, those traits looks good. next show me your proposed list of traits, or rather, just use v4 list of traits, i think those were good enough. then make their effects. then propse"). Claude's proposal; sizes are balance. Rules: effects mild (5–20%); personality acts on what the player sees (Morale, wages, food, home output, the weekly report, fleeing), never flat combat power; body is physical, so it may touch combat a little; every merc has at least one upside.
 
 - **Race** (one; v4): human (none), wolfkin DEX +1 / INT −1, catfolk CHA +1 / CON −1, elf INT +1 / STR −1, dragonkin CON +1 / DEX −1, orc STR +1 / CHA −1. **Gender** (one): flavor.
-- **Background** (one; no effect, a slight skill skew; the AI reskins it): Soldier (Polearm, Weapon and Shield, Leadership), Farmer (Nature, Animal Handling, Cooking), Hunter (Shooting, Survival, Animal Handling), Thief (Dual Wield, Roguery), Sailor (Single Weapon, Athletics), Laborer (Two-handed, Athletics, Mining), Thug (Unarmed, Intimidation), Bandit (Throwing, Intimidation, Survival), Merchant (Negotiation, Roguery), Entertainer (Performance, Throwing, Negotiation), Cook (Cooking, Crafting), Mercenary (Two-handed, Intimidation), Monk (Unarmed, Lore, Nature), Priest (Holy Magic, Doctor, Lore), Apprentice (Fire, Frost, Lightning Magic, Lore), Smith (Two-handed, Smithing, Mining), Physician (Doctor, Alchemy), Scholar (Lore, Alchemy), Artisan (Crafting, Artistry, Construction), Officer (Leadership, Single Weapon), Knight (Weapon and Shield, Leadership), Noble (Single Weapon, Leadership, Negotiation), Assassin (Roguery, Alchemy, Throwing), Witch (Dark Magic, Alchemy), Wizard (Fire, Frost, Lightning Magic, Lore).
+- **Background** (one; no effect, a slight skill skew; the AI reskins it): Soldier (Polearm, Weapon and Shield, Leadership), Farmer (Nature, Animal Handling, Cooking), Hunter (Shooting, Survival, Animal Handling), Thief (Dual Wield, Roguery), Sailor (Single Weapon, Athletics), Laborer (Two-handed, Athletics, Mining), Thug (Unarmed, Intimidation), Bandit (Throwing, Intimidation, Survival), Merchant (Negotiation, Roguery), Entertainer (Performance, Throwing, Negotiation), Cook (Cooking, Crafting), Mercenary (Two-handed, Intimidation), Monk (Unarmed, Lore, Nature), Priest (Holy Magic, Doctor, Lore), Apprentice (Fire, Frost, Lightning Magic, Lore), Smith (Two-handed, Smithing, Mining), Physician (Doctor, Alchemy), Scholar (Lore, Alchemy), Artisan (Crafting, Construction), Officer (Leadership, Single Weapon), Knight (Weapon and Shield, Leadership), Noble (Single Weapon, Leadership, Negotiation), Assassin (Roguery, Alchemy, Throwing), Witch (Dark Magic, Alchemy), Wizard (Fire, Frost, Lightning Magic, Lore).
 - **Body** (0–1, v4 odds 70 / 27 / 3% for two), four axes. **Ruled** (designer, 2026-10-31: "strength to nature makes no sense. strength just say +1 STR. health same just +1 CON. Height good. Fat should just be +1 CON but eat more food, the other reverse. 50% more food too extreme maybe 25%. for the personality rmb combat is simple. so many of yours doesnt work fix"):
 
   | Axis | One end | Other end |
@@ -261,6 +261,8 @@ Common skills have no minimum (every merc has them).
 **The merc card is done** (designer, 2026-10-31: "eh those are balance issues. doesnt mater."): Nature's attribute for injuries and how much an attribute point is worth are balance.
 
 **Construction is removed as a skill** (designer, 2026-10-31, during the building pass, D-0300: "Hmm im thinking construction is not a great fit for our game. maybe we remove the skill. it seems to be a chore to do if we have to assign construction guy to every upgrade etc instead of having it instantly happen."): **building and upgrading happen instantly**, with no worker assigned. The common skills are now three (Nature, Athletics, Mining), and the non-battle skills 17 (3 common, 14 specific). The Laborer background's skew is now Two-handed, Athletics, Mining. Earlier lists and sample cards that name Construction predate this.
+
+**Artistry is dropped** (designer, 2026-10-31: "im thinking to drop artistic actually. it overlaps with performance. yea actually drop it." Then: "drop in the ENTIRE docuemnt"): it overlaps Performance. It is removed from every list in D-0298, D-0299 and D-0300; only verbatim quotes still name it.
 
 ## Consequences
 
