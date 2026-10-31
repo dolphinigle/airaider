@@ -50,6 +50,7 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 | Cooking | Kitchen, Brewery |
 | Performance | Tavern, Stage |
 | Crafting | Workshop |
+| Tailoring | Tailor (added 2026-11-01, D-0298) |
 | Negotiation | Market |
 | Survival | Hunter's Lodge, Herb Gatherer (tentative) |
 | Smithing | Smithy |
@@ -226,7 +227,7 @@ Claude's draft, for the designer's ruling, for the third good:
 
 "Bath robes" is Claude's name for the designer's bathing clothes.
 
-**A Tailor building** (designer, 2026-10-31: "i think you want to add the Tailor building, we have lots of clothes items to make i think to the earlier docs."): the Tailor makes cloth goods, such as the Bathhouse's towels and bath robes and the Clothing need's goods. Its skill is Claude's draft, for the designer's ruling: Crafting, beside the Workshop.
+**A Tailor building** (designer, 2026-10-31: "i think you want to add the Tailor building, we have lots of clothes items to make i think to the earlier docs."): the Tailor makes cloth goods, such as the Bathhouse's towels and bath robes and the Clothing need's goods. Its skill is Claude's draft, for the designer's ruling: Crafting, beside the Workshop. (Now Tailoring, D-0298.)
 
 **The Bathhouse table is approved; tier 5's requirements stay open** (designer, 2026-10-31: "dont decide what the luxury ones require. just put it as to be thinked or something. other than that this loos good."). Claude's earlier note about a quest-only ingredient is withdrawn.
 
@@ -574,6 +575,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 **Straw bedding and grapes are removed; wine is made from fruit** (designer, 2026-11-01: "remove straw bedding and grapes (wine just make from \"fruits\")"). The Farm's vineyard goes with grapes. Keep (D-0299) is now gruel, water, rags, scraps and laudanum.
 
 **The Tailor uses Tailoring** (designer, 2026-11-01; the skill is in D-0298). **Ash is renamed fertilizer** (designer, 2026-11-01: "ok rename ash to fertilizer"): the Pasture yields fertilizer, and the Garden's tier 3 toggle Fertilizing consumes it.
+
+**Glassware and prosthetics move to the Smithy** (designer, 2026-11-01: "move glassware and prosthetics to smithy"). The Smithy's furnace melts sand into glassware; prosthetics are wood or steel, both made there.
 
 ## Consequences
 

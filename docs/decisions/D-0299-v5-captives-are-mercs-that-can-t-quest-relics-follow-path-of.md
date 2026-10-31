@@ -196,7 +196,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **A Tool relic:** a star, a level, Craftsmanship (always there), one skill quality from the 18 non-battle skills, and up to one each of Element and Style, plus Ornate and Enchanted. **Tool has no qualities of its own:** Sturdy and Precise are dropped, since skill and Craftsmanship cover them.
 - **Tools go in work rooms** (Farm, Mine, Smithy, Kitchen, Infirmary, workshop, lab); Farm and Mine take only Tools. A work room always wants its job's skill (a Mine wants Skill: Mining); its theme sets the Style want; the engine adds one random want.
 - Examples: Iron Pick ★, level 4: Craftsmanship 1★, Skill: Mining 1★. Dragonforge Tongs ★★★★★, level 20: Craftsmanship 5★, Skill: Smithing 5★, Ancient 4★, Enchanted: Fire 5★; in a Smithy wanting Smithing and Fire it scores 15.
-- Seeds, Claude's draft: pruning shears (Nature), climbing hooks (Athletics), plumb line (Construction), pick (Mining), cleaver (Cooking), chisel set (Crafting), snare (Survival), merchant's scales (Negotiation), branding iron (Intimidation), stage mask (Performance), officer's baton (Leadership), astrolabe (Lore), tongs (Smithing), lockpicks (Roguery), shepherd's crook (Animal Handling), bonesaw (Doctor), alembic (Alchemy).
+- Seeds, Claude's draft: pruning shears (Nature), climbing hooks (Athletics), plumb line (Construction), pick (Mining), cleaver (Cooking), chisel set (Crafting), sewing kit (Tailoring), snare (Survival), merchant's scales (Negotiation), branding iron (Intimidation), stage mask (Performance), officer's baton (Leadership), astrolabe (Lore), tongs (Smithing), lockpicks (Roguery), shepherd's crook (Animal Handling), bonesaw (Doctor), alembic (Alchemy).
 - Open: whether Furniture keeps Sturdy now that skill qualities exist.
 
 **Subtypes; Trophy becomes a Decor subtype** (designer, 2026-10-31, asking "is trophy and decor too much ovlerap?" and "do you think subtype is a good idea? for example, for furniture, subtypes can be: sittables, etc?", then on Claude's proposal: "yea ok add subtype. it just bonus for wants. first for furniture propose the subtypes. its optional"):
@@ -299,7 +299,7 @@ Claude's notes, for the designer's ruling: the AI picks from engine deals, never
 - **Renovation re-asks only the Asked fields,** so it never breaks a building's job.
 - Each building's Fixed/Asked table comes with the building design.
 
-**Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic) and the Tool seed list drops the plumb line. Earlier lists here that name Construction or "the 18 non-battle skills" predate this.
+**Construction is gone (D-0298)**, so the Skill group is 19 (the 17 non-battle skills, Combat, Magic; Artistry has since left and Tailoring joined, D-0298, so the count holds) and the Tool seed list drops the plumb line. Earlier lists here that name Construction or "the 18 non-battle skills" predate this.
 
 **Terror works like Morale, streamlined** (designer, 2026-10-31: "okay design for terror. ideally it should be the same concept as merc morale." Then: "but streamlined". Then: "for balancing later and mathing, there is a \"morale maintaincne cost\" or somethign right? so \"captive maintenance cost\" should be like 0.75 of that or smth"):
 - **Terror is consumption, as Morale is (D-0300):** a per-captive score, weekly upkeep, gating the level-up click.
