@@ -244,7 +244,7 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 | **Subtype** | Optional, from the Type's own list (the only per-Type data; Tool has none) |
 | **Star, level** | The star tilts the quality stars; the level caps them |
 | **Craftsmanship** | Always there, star-rolled |
-| **Rolled qualities, 1–3** | One each at most from three groups, all written **Group: Value**: **Skill** (20: the 18 non-battle skills, Combat, Magic), **Element** (5: "Enchanted: Fire"), **Style** (11) |
+| **Rolled qualities, 1–3** | One each at most from three groups, all written **Group: Value**: **Skill** (20: the 18 non-battle skills, Combat, Magic), **Element** (6: "Enchanted: Fire", Ice, Thunder, Holy, Dark, Physical), **Style** (11) |
 
 - **Skill is zero or one on every Type**: Tool and Literature lose "exactly one".
 - **Ornate is dropped**: Style stars already mean beauty and Craftsmanship how finely it's made. A show room wants its theme's Style.
@@ -258,6 +258,8 @@ Restraint · Cage
   Skill: Intimidation  ★★★
   Gothic               ★★
 ```
+
+**Enchanted: Physical joins the Element group** (designer, 2026-10-31: "also enchanted i forgot, add enchanted:physical too"). The Element group is six: Fire, Ice, Thunder, Holy, Dark, Physical.
 
 ## Consequences
 
