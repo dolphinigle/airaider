@@ -6,7 +6,7 @@ status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the relic qualities (D-0299) give each room and each merc's bedroom a sensible, varied set of Furniture wants, and can the game AI pick a merc's bedroom wants from the card?
 verdict: The qualities read clearly and the wants follow the card, but the AI picks the safe quality (Sturdy, Craftsmanship) and always the race's Style; one random quality and a less certain race Style are proposed.
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0299]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -18,7 +18,7 @@ The designer (2026-10-31): "ok test what rooms want furniture, and what kind of 
 
 - Round 2: `prompt2.md`, `node run2.mjs 1` (seed 1): the engine deals 3 Styles (the race's own + 2 random) and 4 of the other qualities; the AI picks 1 Style + 2 → `samples/wants2-seed1.txt`.
 - `cards.txt`: 8 merc cards made by hand to D-0298 (race, background, traits, skills), spread over the races and personalities.
-- `prompt.md`: the AI picks 3 bedroom-Furniture wants from the full list, with a reason. `node run.mjs 2` runs it on **gpt-6-luna** (the game model), 2 runs per card, 16 calls in all → `samples/wants.txt`.
+- `prompt.md`: the AI picks 3 bedroom-Furniture wants from the full list, with a reason. `node run.mjs 2` runs it on **gpt-6-luna** (the game model; a mistake: the designer ruled that tests use Haiku or Sonnet stand-ins, so rerun with those), 2 runs per card, 16 calls in all → `samples/wants.txt`.
 - Rooms other than bedrooms: pen and paper (Claude).
 
 ## Result

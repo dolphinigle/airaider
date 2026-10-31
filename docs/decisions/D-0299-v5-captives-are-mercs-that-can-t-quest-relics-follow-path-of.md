@@ -6,7 +6,7 @@ date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: []              # experiments behind it, e.g. [E-0002]
+evidence: [E-0031]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
@@ -156,6 +156,12 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - With Ancient and Rustic now Styles, they leave the global list. **The global qualities are:** Element (at most one), Style (at most one; stars are beauty), Ornate, Grim, Craftsmanship.
 
 **Grim is dropped; Gothic replaces it** (designer, 2026-10-31: "remove Grim, its replaced by Gothic. any other good ideas?"). The global qualities are Element, Style, Ornate and Craftsmanship; Furniture's own is Sturdy.
+
+**Bedroom wants, and Craftsmanship everywhere** (designer, 2026-10-31, on E-0031's proposal: "^ the above is fine. also should have an \"always exist\" quality of \"Craftsmanship\" i think -- its always included in every check."):
+- **A bedroom slot's wants:** the AI picks one Style and one quality from a deal; the engine adds **one random quality** (the E-0030 rule). Without the AI, the engine's deal stands.
+- **The race's Style is dealt about half the time**, so tastes beyond race (Classical, Gothic) come up.
+- **Sturdy is a work-room want**, never a bedroom one.
+- **Craftsmanship always exists:** every relic has it, and it counts in every slot's score, as if every slot wanted it. It is never dealt as a want. A well-made relic helps in any slot, and the wants decide which relic fits best.
 
 ## Consequences
 
