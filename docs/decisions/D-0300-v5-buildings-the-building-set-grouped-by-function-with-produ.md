@@ -75,6 +75,13 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - **Kept from Claude's list: Museum (the Gallery renamed), Armory, Guild Hall.** The Prestige buildings so far: Library, Garden, Zoo, Stage, Colosseum, Museum, Armory, Guild Hall.
 - **After v5:** some Prestige buildings get their own way of earning, like a Zoo where the player collects animals. In v5 they all work the same way.
 
+**Research: Fort of Chains buildings** (Claude, 2026-10-31, from the source at gitgud.io/obriere/fort-of-chains, `project/twee/building/templates/`, at the designer's request): building categories are accommodation, decoration, heal, hiring, misc, office, purification, recreation, scout, storage, structural and training. Ideas worth noting:
+- **Decorations trade one bonus for another:** a Statue gives one skill +X and another −X; each decoration building unlocks one small room (Vase, Sofa, Statue, Flowerbed, Fountain, Tree).
+- **Buildings unlock duties** (worker jobs), as our slots do.
+- **Milestone buildings require a set of earlier buildings:** the Great Hall needs the Dungeons, Hiring Square, Noticeboards and Lodgings; the Veteran Hall needs the Armory, Bedchamber Wing, Classroom and Duty Room.
+- **Some buildings need a unit with a trait:** the Temple needs a slaver with fire magic.
+- **Scouting is per region** (a Scout Outpost each for the city, forest, desert, sea and vale), and **offices hold specialists** (Marketer, Insurer, Rescuer, Damage Control): ideas for the Quest category.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
