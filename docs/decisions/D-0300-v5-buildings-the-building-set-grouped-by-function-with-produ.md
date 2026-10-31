@@ -656,6 +656,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Beasts also consume meat** (designer, 2026-11-01: "beasts should consume meat"). Claude's reading: beasts are cages + meat (predators are fed meat; the cages ruling stands).
 
+**Practice weapons are wood + rope** (designer, 2026-11-01: "practice weapons should be wood + rope"). With no metal in them, Claude moves them to the Workshop (Claude's notes, for the designer's ruling).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
