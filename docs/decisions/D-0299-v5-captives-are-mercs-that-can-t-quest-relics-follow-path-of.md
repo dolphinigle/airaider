@@ -282,6 +282,11 @@ Restraint · Cage
 
 Claude's notes, for the designer's ruling: the AI picks from engine deals, never freely (findings: AI picks from engine deals, E-0011; left free it collapses, E-0013), and the engine adds one random want (E-0030). Without the AI, the engine's deal stands.
 
+**Slot counts are the engine's, per room, and grow through the upgrade tree** (designer, 2026-10-31, on Claude's question whether upgrades or the theme decide how many slots: "i think number of relics/merc/captive should be fixed by engine (theme doesnt affect it), and per room. They are ofc part of the building upgrade tree. start with maybe just one merc/captive slot, then unlock as you upgrade them."):
+- **How many relic, merc and captive slots a room has is fixed by the engine, per room.** The theme never changes it.
+- **Each building's upgrade tree unlocks more slots.** A building starts with about one worker slot.
+- So the engine owns the count and the kind; the AI fills in each slot's other requirements and its wants from the theme.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); traits for mercs and captives (D-0298).
