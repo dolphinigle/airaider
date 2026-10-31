@@ -434,6 +434,11 @@ Claude's notes, for the designer's ruling: jumping around stays balanced if (1) 
 
 **The Library consumes parchment and ink only** (designer, 2026-11-01, on Claude's Library tiers draft: "ok for library i think we just want parchment and ink as consumption. also we havent decided how buidling upgrades work yea?"): Claude's gold leaf and fine ink are dropped. How building upgrades work is still open.
 
+**The Library: one Head Librarian, then scribe slots** (designer, 2026-11-01, on Claude's Library tiers and one-off vs repeatable upgrades (one-offs add something new, repeatables add slots, never a flat +%): "ok i think for library just have the head librarian, then each unlocks a scribe slot. the head is merc rest is merc/captive?"):
+- **The Library has one Head Librarian (a merc).** Each upgrade unlocks one more scribe slot (merc or captive).
+
+Claude's notes, for the designer's ruling: scribes consume the parchment and ink; the Head Librarian tends the Library's relics. The same shape could be the template for every Prestige building: one merc head (the skilled, merc-only job that E-0028 asked for), then upgrades that each add a worker slot open to mercs or captives.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
