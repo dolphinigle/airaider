@@ -329,7 +329,7 @@ Claude's draft, for the designer's ruling:
 
 - **Fear is not a dread.** Cell relics (Restraint, with qualities like Menacing) and the Overseer cover it. A late Prestige-unlocked Fear dread (skulls, hex totems, black candles) is possible later.
 - **Food is goods inside Keep**, not a separate score.
-- **Each dread consumes about 2.25× one merc need** (0.75 × 6 needs ÷ 2 dreads); the designer's "double" is the round figure. That fits, since each dread is "wider" (about 7 goods, like a need).
+- **Each dread consumes 2× one merc need, so a captive's upkeep is 2/3 of a merc's** (designer, 2026-10-31: "ok 2/3 works too. lets just keep that for now."). This replaces the 0.75 target. It fits, since each dread is "wider" (about 7 goods, like a need).
 
 ## Consequences
 
