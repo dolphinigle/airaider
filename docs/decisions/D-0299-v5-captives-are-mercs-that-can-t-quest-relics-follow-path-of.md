@@ -205,6 +205,12 @@ Claude's notes: Ornate (how much decoration) now sits close to a Style's stars (
 - **Trophy is a Decor subtype, not a Type** (Claude's proposal, accepted with subtypes): Trophy and Decor overlapped, and a Trophy-only quality (Foe, what it was taken from) can give Decor something of its own. Decor's qualities stay to be worked out.
 - Claude's notes, for the designer's ruling: a subtype can unlock a quality of its own (Trophy → Foe) and weight which skill quality rolls (Workbench → Crafting), never lock it.
 
+**Subtypes are a per-Type group; Furniture's first five** (designer, 2026-10-31: "so probably the \"group name\" is per type, eg furniture-subtype", then on Claude's draft of seven Furniture subtypes with skill weightings: "skill weighting bad, i thik. remove. the subtype ai will pick it hink if appropriate. i think restraint will be aseparate type later. subtypes good: bed, sea, table, storage, workbench are all good. check rimworld for more furniture ideas, if any?"):
+- **The subtype is an exclusive group per Type** ("Furniture subtype"): at most one, optional.
+- **The AI picks the subtype, or none, when it fits**; subtypes never weight skill rolls.
+- **Furniture subtypes:** Bed, Seat, Table, Storage, Workbench.
+- **Restraint is a separate Type, later** (stocks, cages, chains for cells).
+
 ## Consequences
 
 - Open: each Type's qualities after Furniture and Tool (Furniture subtypes next, then Book, Instrument, Baubles; Trophy is now a Decor subtype; Decor skipped as the hardest); item seeds per Type; captive-only slots and what fills them (labor, servant); what feeds Terror; which slots are which kind; captive rerolls (eventually); the relic quality vocabulary (10–15, for room tastes), the binary trait list (what a relic is, where it goes), the relic Type list and the quality list (Styles included; shared and Type-specific);  traits for mercs and captives (D-0298).
