@@ -124,6 +124,11 @@ Claude's note on tier count (for the designer's ruling): 10 tiers a need works o
 **The player picks: specialize or spread, both viable** (designer, 2026-10-31: "the game design goal is that you have to pick, like in song of syx. you can overspecialize or spread out, both shoudl work."): the player cannot fill every need's every tier, so they choose. Going deep in a few needs and going shallow across many must both work.
 - **Prestige leans toward spreading without locking it in** (designer, same exchange: "but the game prestige value will naturally lean towards spreading, but it doesnt LOCk you into it."): spreading earns more Prestige, but a specialist is never shut out.
 
+Claude's natural tier counts (forced tiers dropped): Food 9 (vegetables, meat, bread, cheese, stew, meat pie, roast, honey cakes, feast), Drink 7 (water, milk, beer, cider, mead, wine, spirits), Clothing 8 (furs, leather, wool, linen, boots, cloaks, dyed clothes, finery), Hygiene 7 (wash water, hot bath, soap, scented soap, steam bath, barber, perfume), Medicine 7 (herbs, bandages, salves, splints, tinctures, painkillers, tonics), Entertainment 8 (tavern music, dice, storytelling, pit fights, dancers, plays, races, festival). About 46.
+
+**Free order within a need** (designer, 2026-10-31, on whether uneven depth per need is OK: "best is even within each need, you also have freedom. for example for food, best is if we allow them to pick, do they want vegetables first? meat first? etc"):
+- **Goods within a need are even, not a fixed ladder.** The player picks the order: vegetables first or meat first.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
