@@ -320,6 +320,17 @@ Claude's draft, for the designer's ruling:
 - **Cell relics (Restraint Type) feed Terror** as room relics feed Morale; the Overseer's level adds on top.
 - Same UI: a tab per dread, scored per captive.
 
+**Two dreads: Discipline and Keep** (designer, 2026-10-31: "hmm, i think should be \"discipline\", a more general \"captive need\", and \"fear\" maybe? fear im unsure. or we split captive food from captive need? unsure". On Claude's two-dread proposal: "yea sounds good. so sicne we want it to be about 0.75 effective compared to merc, since merc has 6 needs and this has 2, that means captive needs to be double the consumpion of merc right? which is probably ok since these two are \"wider\"."). This replaces the three-dread draft above:
+
+| Dread | Goods, cheap → rare |
+|---|---|
+| **Discipline** | rope, switch, stocks, whip, iron shackles, branding iron, cages |
+| **Keep** (the general captive need) | gruel, water, straw bedding, rags, scraps, poppy, laudanum |
+
+- **Fear is not a dread.** Cell relics (Restraint, with qualities like Menacing) and the Overseer cover it. A late Prestige-unlocked Fear dread (skulls, hex totems, black candles) is possible later.
+- **Food is goods inside Keep**, not a separate score.
+- **Each dread consumes about 2.25× one merc need** (0.75 × 6 needs ÷ 2 dreads); the designer's "double" is the round figure. That fits, since each dread is "wider" (about 7 goods, like a need).
+
 ## Consequences
 
-- Open: item seeds per Type (subtypes now cover much of it); Terror's dreads and goods (Claude's draft above, awaiting the designer); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
+- Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
