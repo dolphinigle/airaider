@@ -642,6 +642,8 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **A fine meal is a meal + bread, or a meal + dairy products** (designer, 2026-11-01, on Claude's meal + bread, dairy or honey: "not honey. so meal + dairy product or meal + bread is good"). It refines the meal (the surplus loop).
 
+**Herbal drinks are herbs + water** (designer, 2026-11-01: "herbal drink should be herb + water").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
