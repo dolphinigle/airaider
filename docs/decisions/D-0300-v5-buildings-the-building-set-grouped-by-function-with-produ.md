@@ -263,6 +263,12 @@ Claude's draft, for the designer's ruling: **the Food need on the Bathhouse temp
 - **The game always makes the ticked good with the lowest stock** until the week's work is spent.
 - **Effectiveness becomes weekly work, and work becomes goods:** the workers' skill and level set the week's work points, and each good costs work.
 
+**Food's open points** (designer, 2026-10-31: "fishery under survival is ok. nah the three isnt a hard rule. serving via mess hall is w/e, either skip or add to the unlocks above -- the room just increase morale does nothing else."):
+- **A Fishery, under Survival,** makes fish.
+- **Three goods per tier is a target, not a rule.**
+- **The Mess Hall is a Food unlock at tier 3** (Claude's pick of the two options), beside Meal. It is a room that only raises Morale, and food is served without it.
+- Honey from a Garden apiary upgrade stays Claude's draft.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
