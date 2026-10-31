@@ -71,6 +71,10 @@ Claude's notes, for the designer's ruling: the ramp is linear in the number alre
 - **Every Prestige building gives the same total Prestige when maxed.** They differ in how they get there: some are relic-heavy, some worker-heavy, some upgrade-heavy.
 - **Some also consume materials to produce extra Prestige** (designer, 2026-10-31, in the same exchange: "some can consume materials to function too yea", then "to produce extra prestige*").
 
+**The Prestige mix; custom mechanics after v5** (designer, 2026-10-31, on Claude's U/W/R/M mix (upgrades, workers, relics, materials, summing to the same max) and seven new Prestige buildings (Gallery, Armory Hall, Observatory, Cathedral, Bell Tower, Guild Hall, Hippodrome): "after v5: for more fun there should be cusotm ways for some of the rooms to generate prestige. for example, zoo should allow u to \"collect animals\". but yea after v5. good ones from your list: Gallery (rename museum maybe), Armory, Guild Hall. any other suggestions? you can take alook at fort of chains / other games too"):
+- **Kept from Claude's list: Museum (the Gallery renamed), Armory, Guild Hall.** The Prestige buildings so far: Library, Garden, Zoo, Stage, Colosseum, Museum, Armory, Guild Hall.
+- **After v5:** some Prestige buildings get their own way of earning, like a Zoo where the player collects animals. In v5 they all work the same way.
+
 ## Consequences
 
 - Open: the functional groups, material tiers, food progression, sub-buildings or not; then each building's upgrade tree and Fixed/Asked slot table (D-0299).
