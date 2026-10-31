@@ -415,6 +415,8 @@ Claude's notes, for the designer's ruling:
 - **The Pasture is production; the Zoo is Prestige only.**
 - **The Stage overlaps Entertainment's Theatre** and needs a replacement or a new role.
 
+**The Atelier replaces the Stage** (designer, 2026-10-31, on Claude's options for the Stage (an Atelier, a Bardic College, or moving the Theatre): "atelier sounds good."): the Stage is dropped, and the Theatre stays in Entertainment. **The Atelier is the Artistry building:** artists paint portraits and carve statues of the company's mercs. Claude's draft: finished masterworks are displayed as relics tended by a worker, it lightly consumes stone (Quarry) and paint (dye), and captives can sit as models. The Prestige buildings: Library, Garden, Zoo, Atelier, Colosseum, Museum, Armory, Guild Hall.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
