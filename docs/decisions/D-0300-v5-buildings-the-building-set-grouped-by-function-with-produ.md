@@ -562,6 +562,13 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Sand to the Work Yard; salt and stones from the Mine** (designer, 2026-11-01: "move sand to wokr yard. rename mineral mud to salt and put in mines. delete hot stones and replace with stones in mine."). The designer uses Claude's name, the Work Yard; it yields wood, water and sand. The Mine yields ore, silver, gems, coal, salt and stones. Hygiene tier 4's Spa consumes salt, and the tier 3 Steam room consumes stones. Claude's notes, for the designer's ruling: the Garden's tier 4 toggle Rich Soil consumed mineral mud, and salt spoils soil; it needs another good.
 
+**Ash for the Garden; the Pasture widens; furs and bones go** (designer, 2026-11-01, on Claude's ash and compost for the Garden: "yea garden should use ash. pasture can create ash, meat, hides too. remove furs (just fold it to hides). remove bones. move beastrs to pasture. fish in hunter lodge is good."):
+- **The Garden's tier 3 toggle Fertilizing consumes ash.**
+- **The Pasture yields milk, wool, meat, hides, ash and beasts.** Meat and hides also come from the Hunter's Lodge. Beasts move from the Hunter's Lodge to the Pasture.
+- **Furs fold into hides** (a cloak is wool or hides) and **bones are removed** (games are wood or parchment).
+- **Fish comes from a Hunter's Lodge fishing upgrade,** so Food tier 2 and the meal keep fish. The Hunter's Lodge yields meat, hides, herbs and fish.
+- Claude's notes, for the designer's ruling: ash from a pasture reads oddly; manure fits both the Pasture and the Garden. The Garden's tier 4 toggle Rich Soil (salt) still needs another good.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
