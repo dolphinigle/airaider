@@ -191,6 +191,8 @@ Claude's draft, for the designer's ruling, with shrinking steps (+5, +4, +3): ti
 | Tier 4 | Lv 20 |
 | Tier 5 (postgame) | unlimited levels |
 
+Lv 20 is the soft level cap from the XP design side (designer, 2026-10-31: "20 is the \"soft level cap\" anyways from exp design perspective"). Tier 5 is what lets mercs go past it.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
