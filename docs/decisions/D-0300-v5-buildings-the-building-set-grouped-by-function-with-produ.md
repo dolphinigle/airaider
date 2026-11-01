@@ -891,7 +891,7 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Salt is made from stone at the Workshop** (designer, 2026-11-01: \"remove salt. add recipe stone -> salt (in workshop)\"). The Mine no longer yields salt; the Workshop makes salt from stone (a recipe upgrade).
 
-**Fine clothes need gems** (designer, 2026-11-01: \"fine clothes should also need gems\"). Fine clothes: linen or wool, + dye + gems. And (designer: \"fine boots also need dye\"): fine boots are leather + steel + rope + dye. And (designer: \"sweets also need dye\"): sweets are honey + bread + dairy products + dye.
+**Fine clothes need gems** (designer, 2026-11-01: \"fine clothes should also need gems\"). Fine clothes: linen or wool, + dye + gems; then (designer: \"fine clothes shouldb e either linen + dye + gems + leather OR woold + dye + gems\") linen + dye + gems + leather, or wool + dye + gems. And (designer: \"fine boots also need dye\"): fine boots are leather + steel + rope + dye. And (designer: \"sweets also need dye\"): sweets are honey + bread + dairy products + dye.
 
 **Fine meal renamed feast; one recipe** (designer, 2026-11-01: \"rename fine meal to feast. its requirement should be: meal + bread + dairy product instead of choice\"). Feast is meal + bread + dairy products (no alternatives); every use of fine meal (Food tier 4, the Salon's Banquet, the Inn's Fine Rooms) now takes feast.
 
