@@ -909,6 +909,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Dairy products renamed cheese** (designer, 2026-11-01: \"change dairy prouct to cheese\").
 
+**Hair dye and the magicians' light show** (designer, 2026-11-01, on Claude's review of consumed goods: \"salve -> dye in hygienie is good. lightning essence in entertainment good.\"). Hygiene tier 4 takes hair dye (dye) in place of salve; Entertainment tier 4's Magicians consume lightning essence. Claude's other two swaps (honey scrub for Hygiene's cloaks, steel for the Armory's Refitting) are not taken.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
