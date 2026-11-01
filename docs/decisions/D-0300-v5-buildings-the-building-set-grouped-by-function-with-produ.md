@@ -716,6 +716,12 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Forged gear is equipped on a merc or sold.** This widens D-0301's "only relics and captives sell": gear sells too.
 - Open: recruits from a weekly free offer (Darkest Dungeon) or from tickets got from sources and bought; the same question for captives.
 
+**One ticket system for recruits, captives, relics and materials** (designer, 2026-11-01, on Claude's tickets for recruits and direct captive drops: "eh ticket can have text though so both recruit/captive work i think. lets use ticket system for now. the reason: because recruit/etc are \"ai generated\" so ticket provides a clear entry point for the ai. should probably \"rename\" ticket though. relics also have tickets. material ticket is special because you forge it into merc gear. yea ofc only tier 1 is needed for library, not even tier 1. youc an unstaff it. HAVING it unlock prestige. you can \"skip\" it if u want (although till be slightly less effective). forge: just ticket. so the material ticket can be something like \"iron from deep beneath the ocean\" text-ed. the ticket should all share a system. have we designed gear system btw? or tickets? yard and captive quarters are two buildings. yard is like \"common room\". captive quarters is like their prison cells."):
+- **Recruits, captives, relics and materials all come as tickets,** one shared system. A ticket carries text, which is the AI's entry point for what it generates. "Ticket" is to be renamed.
+- **A material ticket is forged straight into merc gear** at the Forge, from the ticket alone (no goods); its text gives the material ("iron from deep beneath the ocean").
+- **The Library unlocks Prestige just by standing,** with no tier and no worker needed. Claude's reading: this is the one exception to the worker rule, since the Library's Prestige output still needs its Scribe. Open: what "skip it, slightly less effective" means.
+- **The Captives' Yard and the Captive Quarters are two buildings:** the Yard is the captives' common room; the Quarters are their prison cells.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
