@@ -5,7 +5,7 @@ date: 2026-11-01
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does v4's sprite method on gpt-image-1-mini at low give readable foe placeholders at about $0.001 a sprite?
-verdict: Yes. About $0.004 a sheet (three poses), readable Darkest Dungeon-style placeholders; ask for small figures or a sword crosses panels.
+verdict: Mini works. Sheets cost about $0.004 at low; appeal is mostly a prompt and format issue, and a single-figure splash at medium (about $0.013) gets close to the Live A Hero reference.
 decisions: [D-0310, D-0311]
 commit:
 ---
@@ -27,9 +27,13 @@ D-0310 gives each foe family one normal and one boss sprite sheet. The designer 
 
 **Run 2 (art style changed, D-0311):** the style line was rewritten to the designer's Live A Hero-like reference, in plain words. Sheets: `undead` and `humanoid` (a wolfkin raider), 2 calls, about 410 in and 400 out tokens each, about $0.008. Both read: bright, cel-shaded, and the wolfkin looks right. Low quality is rougher than the reference, which is fine for placeholders. Run 1's Darkest Dungeon sprites are in `samples/run1-darkest-dungeon/`; the whole experiment cost about $0.02.
 
+**Run 3 (designer: "not very hot though? is it because its low?"):** the same wolfkin with the current prompt and with a hot-focused prompt (an attractive body and outfit, splash-art style words), at low and medium; 3 new calls. Medium uses 1568 output tokens (about $0.013 a sheet), low 400 (about $0.004). In `samples/run3/grid-current-vs-hot-low-vs-medium.jpg` (top: current low, current medium; bottom: hot low, hot medium), **the prompt moves "hot" far more than quality does**: the current prompt draws a scruffy raider at both qualities. Medium cleans up faces and lines.
+
+**Run 4 (designer: "look at live a hero example image, like Ryekie"):** one full-body figure at 1024x1536 aimed at the reference in plain words (a bara build, a dynamic splash pose, vivid colors, rim light, sparks), low and medium (`splash.mjs`, about $0.017 for both). Both come much closer to Ryekie than any sheet (`samples/run4-splash-*.jpg`); medium is cleaner (anatomy, face). What still holds the sheets back is the format: three small side-view figures leave no room for a splash pose or detail.
+
 ## Verdict
 
-Mini at `low` is good enough for foe placeholders, at about $0.004 a sheet. Keep the small-figure line in the prompt. Generate the other families with the same script.
+Mini at `low` is good enough for foe placeholders, at about $0.004 a sheet. For attractive characters, the prompt and the format matter most: a single-figure splash at `medium` comes close to the reference (runs 3 and 4). Keep the small-figure line in the prompt. Generate the other families with the same script.
 
 ## Next
 
