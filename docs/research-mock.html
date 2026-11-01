@@ -114,9 +114,9 @@ details summary { cursor: pointer; font-weight: 600; }
 // ---------- data ----------
 // research node: [id, parent(s), subtitle, start?]
 const RESEARCH = {
-  Morale: { note: "Each need comes with its core building; that need's goods are inside the building's tree. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", nodes: [
-    ["Mess Hall", null, "Food · start", true], ["Tavern", "Mess Hall", "Drink · water"], ["Common Room", "Tavern", "Entertainment · workers"],
-    ["Bathhouse", "Mess Hall", "Hygiene · hot bath (wood)"], ["Laundry", "Bathhouse", "Clothing · linen"], ["Infirmary", "Bathhouse", "Medicine · herbs · Patients"],
+  Morale: { note: "All six needs are equal: each is open from the start, and researching it unlocks its core building (Food comes free). Its goods are inside the building's tree. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", nodes: [
+    ["Mess Hall", null, "Food · start", true], ["Tavern", null, "Drink · water"], ["Common Room", null, "Entertainment · workers"],
+    ["Bathhouse", null, "Hygiene · hot bath (wood)"], ["Laundry", null, "Clothing · linen"], ["Infirmary", null, "Medicine · herbs · Patients"],
     ["Dormitory", null, "Merc rooms · start", true],
     ["Captive Quarters", "Dormitory", "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captives' Yard", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
