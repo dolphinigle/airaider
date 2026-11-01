@@ -48,7 +48,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 
 ## Waiting on the designer
 
-- The gap check (step 2): Claude lists candidate key design still missing; the designer picks what matters.
+- The gap check (step 2, D-0309): open-ended goal; Claude designs the opening; **next: Claude proposes the foe design (Loop Hero-inspired), then the base grid (in v5)**; AI calls as in v4 (short backstories, building themes if possible).
 - Then: UI mock or Balance first.
 
 ## Notes

@@ -315,4 +315,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | accepted | designer | 2026-11-01 |
 | [D-0307](D-0307-v5-research-a-prestige-tree-of-buildings-each-building-with-.md) | v5 research: a Prestige tree of buildings, each building with its own upgrade tree; repeatable nodes; Prestige purchases can be undone | accepted | designer | 2026-11-01 |
 | [D-0308](D-0308-v5-acceptance-pass-the-digest-s-28-drafts-ruled-d-0289-to-d-.md) | v5 acceptance pass: the digest's 28 drafts ruled; D-0289 to D-0307 accepted | accepted | designer | 2026-11-01 |
+| [D-0309](D-0309-v5-gap-check-open-ended-goal-claude-s-opening-foes-designed-.md) | v5 gap check: open-ended goal, Claude's opening, foes designed next, base grid in v5, AI calls as in v4 | proposed | designer | 2026-11-01 |
 <!-- index:end -->
