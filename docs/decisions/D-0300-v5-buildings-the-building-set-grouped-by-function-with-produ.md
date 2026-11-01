@@ -907,6 +907,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Meal takes three of four** (designer, 2026-11-01: \"meal should require three of: veggie, meat, fish, fruit\"). Meal is any three of vegetables, meat, fish and fruit.
 
+**Dairy products renamed cheese** (designer, 2026-11-01: \"change dairy prouct to cheese\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
