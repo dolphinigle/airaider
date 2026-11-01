@@ -887,6 +887,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Fish oil** (designer, 2026-11-01: \"make it so fish can also be turned to oil\"). The Alchemy Lab makes oil from flax, flowers or fish.
 
+**Stones renamed stone** (designer, 2026-11-01: \"rename stones to stone\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

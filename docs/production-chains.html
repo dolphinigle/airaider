@@ -225,7 +225,7 @@ const GATHER = [
   ["Pasture", "Animal Handling", [["milk", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["wool", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["honey", "beehives", false, [["flowers"]]], ["meat", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["hides", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["fertilizer"], ["beasts", "live animals, kept in cages and fed meat", false, [["cages", "meat"]]]]],
   ["Hunter's Lodge", "Survival", [["meat"], ["hides"], ["herbs", "herb gathering upgrade (the Herb Gatherer folded in)"], ["fish", "fishing upgrade (the Fishery folded in)"]]],
   ["Work Yard", "Athletics · Woodcutter + Well", [["wood"], ["water"], ["sand"]]],
-  ["Mine", "Mining · Quarry merged in", [["iron ore"], ["gems"], ["coal", "replaces charcoal"], ["salt", "was mineral mud"], ["stones", "was hot stones"]]],
+  ["Mine", "Mining · Quarry merged in", [["iron ore"], ["gems"], ["coal", "replaces charcoal"], ["salt", "was mineral mud"], ["stone", "was hot stones"]]],
 ];
 // Workshops: [good, recipes (alternatives), note, flagged]
 const MAKE = [
@@ -261,7 +261,7 @@ const MAKE = [
   ["Icehouse", "Frost magic", [["frost essence", [["potion", "water"]]]]],
   ["Shrine", "Holy magic", [["holy essence", [["sweets", "oil"]]]]],
   ["Ritual Site", "Dark magic", [["dark essence", [["beasts", "ink"]]]]],
-  ["Incinerator", "Fire magic", [["fire essence", [["spirits", "stones"]]]]],
+  ["Incinerator", "Fire magic", [["fire essence", [["spirits", "stone"]]]]],
   ["Laboratory", "Lightning magic", [["lightning essence", [["iron", "glassware"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
@@ -343,7 +343,7 @@ const BUILDINGS = [
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
       [["y", "water", 1], ["y", "sand", 3], ["t", "Work Boots", 2, ["boots"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", ""],
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
-      [["y", "iron ore", 3], ["y", "stones", 4], ["y", "salt", 4], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+      [["y", "iron ore", 3], ["y", "stone", 4], ["y", "salt", 4], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
   ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
@@ -351,7 +351,7 @@ const BUILDINGS = [
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "towels", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
-      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stones"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
+      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
