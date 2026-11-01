@@ -1,8 +1,8 @@
 ---
 id: D-0309
 title: v5 gap check: open-ended goal, Claude's opening, foes designed next, base grid in v5, AI calls as in v4
-status: proposed          # proposed | accepted | rejected | superseded
-date: 2026-11-01
+status: accepted          # proposed | accepted | rejected | superseded
+date: 2026-11-02
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
