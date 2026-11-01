@@ -766,6 +766,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Prestige buildings keep several relic slots and custom worker slots,** because their maximum Prestige is capped; production has no cap on how much it is wanted, so it gets the uncapped worker branch.
 - Morale buildings probably follow Prestige (similarly capped); the other non-production buildings are open.
 
+**Exactly one relic slot in every building, Prestige included** (designer, 2026-11-01, on Claude's one slot everywhere but a four-slot Museum: "nah i think lets keep oine relic slot for everything. feels more correct."). This replaces "Prestige buildings keep several trinket slots" above. Consequences, Claude's notes: the relic tiers of the Library, Armory, Museum, Garden and Guild Hall need new content (worker slots, toggles or costly upgrades); the Museum needs a new identity; whether Prestige buildings get their slot from the same tier-2 global upgrade is open.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
