@@ -47,9 +47,8 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 What changes for v5 (from rulings already made, plus Claude's draft where marked):
 - **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal (above). A new kit is worn or sold (D-0301).
 - **Captives wear kits too** (the Colosseum's bonus, D-0300).
-- Claude's draft: **mods widen to work** (D-0289: "+10% Farming output"); a captive's kit rolls only work mods.
 - Claude's draft: **kit level** replaces v4's coin cap (v5 has no coins) with the D-0297 role: an on-level kit gives its full share of the extras, a kit behind the merc's level gives less. Sizes are the balancer's.
-- Claude's draft: **the mod pool is rebuilt** on v5 combat (D-0294's themes, D-0296's damage types Physical, Fire, Frost, Lightning, Chaos; tokens and dodge, no coins or stress), plus the work mods. v4's trait concepts stay (Heavy, Sharp, Fiery, Masterwork, Hardened, …).
+- **Mods are simpler than v4's: a mod is a skill bonus** (designer, 2026-11-01: "i think mods should be simpler in ours. maybe just things like +1 Doctor, etc"). "+1 Doctor", "+1 Swords". v4's mod pool is not carried over.
 - Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
 ## Consequences
