@@ -895,6 +895,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Fine meal renamed feast; one recipe** (designer, 2026-11-01: \"rename fine meal to feast. its requirement should be: meal + bread + dairy product instead of choice\"). Feast is meal + bread + dairy products (no alternatives); every use of fine meal (Food tier 4, the Salon's Banquet, the Inn's Fine Rooms) now takes feast.
 
+**Towels removed** (designer, 2026-11-01: \"remove towels. use basic clothes in its place for hygiene\"). Towels leave the goods list (and the Tailor); Hygiene tier 2 takes basic clothes in their place. Keep tier 3 drops towels (it already has basic clothes at tier 2).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

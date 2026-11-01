@@ -234,7 +234,7 @@ const MAKE = [
     ["games", [["wood"], ["parchment"]], "dice or cards"],
     ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt"]]],
   ["Tailor", "Tailoring · cloth", [
-    ["linen", [["flax"]]], ["towels", [["linen"]]], 
+    ["linen", [["flax"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
     ["cloak", [["wool"]]], ["belts and clasps", [["leather", "iron"]], "Tailor + Smithy"],
     ["fine clothes", [["linen", "dye", "gems"], ["wool", "dye", "gems"]]], ["fine boots", [["leather", "steel", "rope", "dye"]], "Tailor + Smithy"],
@@ -266,7 +266,7 @@ const MAKE = [
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
-  Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
+  Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Basic clothes", ["basic clothes"]], ["Very hot bath", ["coal"]]],
     3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Cloaks", ["cloak"]], ["Herbal bath", ["herbs"]]],
     4: [["Steam room", ["fire essence"]], ["Spa", ["salt"]], ["Salve", ["salve"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Woodenware", ["woodenware"]]],
@@ -287,7 +287,7 @@ const NEEDS = {
 const TERROR = {
   Keep: {1: [["Water", ["water"]]],
     2: [["Gruel", ["gruel"]], ["Basic clothes", ["basic clothes"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]]],
-    3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Towels", ["towels"]], ["Woodenware", ["woodenware"]], ["Yard bath", ["wood"]]],
+    3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Woodenware", ["woodenware"]], ["Yard bath", ["wood"]]],
     4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
   Discipline: {1: [],
     2: [["Rope", ["rope"]], ["Meat", ["meat"]], ["Leather", ["leather"]]],
@@ -349,7 +349,7 @@ const BUILDINGS = [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
-      [["y", "leather", 2], ["y", "towels", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
+      [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
