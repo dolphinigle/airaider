@@ -232,7 +232,7 @@ const MAKE = [
   ["Workshop", "Crafting · wood", [
     ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
     ["games", [["planks"], ["parchment"]], "dice or cards"],
-    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt"]]],
+    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt"], ["clay", [["stone"]], "maker: Claude's draft", true], ["pottery", [["clay"]], "fired jugs, jars and dishes; maker: Claude's draft", true]]],
   ["Tailor", "Tailoring · cloth", [
     ["linen", [["flax"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
@@ -256,7 +256,7 @@ const MAKE = [
     ["meal", [["vegetables", "meat", "fish"], ["vegetables", "meat", "fruit"], ["vegetables", "fish", "fruit"], ["meat", "fish", "fruit"]], "any three of vegetables, meat, fish and fruit"], ["feast", [["meal", "bread", "cheese"]]],
     ["bread", [["grain"]], "Bakery upgrade"], ["cheese", [["milk"]]], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
     ["juice", [["fruit"]]], ["tea", [["herbs", "juice"], ["herbs", "honey"], ["herbs", "water", "milk"]], "fruit, honey or milk tea"],
-    ["beer", [["grain", "woodenware"]], "Brewery upgrade; tableware is the barrel"], ["wine", [["fruit", "woodenware"]], "Brewery upgrade; tableware is the barrel"],
+    ["beer", [["grain", "pottery"]], "Brewery upgrade; pottery is the jar"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"]]]]],
   ["Icehouse", "Frost magic", [["frost essence", [["potion", "water"]]]]],
   ["Shrine", "Holy magic", [["holy essence", [["sweets", "oil"]]]]],
@@ -270,7 +270,7 @@ const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "steel":
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 2, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
-  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
+  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 4, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "holy essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
@@ -280,7 +280,7 @@ const NEEDS = {
     4: [["Steam room", ["fire essence"]], ["Spa", ["salt"]], ["Hair dye", ["dye"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Woodenware", ["woodenware"]]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
-    4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Steel tools (cutlery)", ["steel tools"]]]},
+    4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Pottery", ["pottery"]]]},
   Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
     3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Tea", ["tea"]]],
     4: [["Liqueur", ["liqueur"]], ["Glassware", ["glassware"]], ["Iced drinks", ["frost essence"]]]},
@@ -356,7 +356,7 @@ const BUILDINGS = [
   ]],
   ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
-      [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+      [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "clay", 3], ["y", "pottery", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
