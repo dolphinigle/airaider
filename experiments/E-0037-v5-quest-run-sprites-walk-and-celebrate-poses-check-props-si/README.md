@@ -5,7 +5,7 @@ date: 2026-11-01
 status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one gpt-image-2 low call add walk and celebrate poses to the D-0314 hero sheet, and do the quest run sprites read better walking or gliding?
-verdict: Yes. One gpt-image-2 low call at 1920x640 draws a splash plus idle, walk, attack, hurt and celebrate for $0.0037, one consistent character; props and a ground strip work too. Walk vs no-walk is up to the designer in the mock.
+verdict: "Run 1 (six in a row at 1920x640) was softer than the four-figure sheet: fewer output tokens per figure. A splash-left, 3x2 pose grid at 2048x1024 ($0.0060) matches or beats the four-figure sheet with six poses (idle, walk, attack, hurt, celebrate, down). Proposed to replace D-0314's sheet, pending the designer."
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -35,6 +35,36 @@ Total $0.029. All four heroes held one design across six figures; every pose rea
 ## Verdict
 
 The D-0314 sheet can grow to six figures at the same price (1920x640 is cheaper per call than 1536x640 here: 65 output tokens). If the designer keeps walk and celebrate, a proposed decision amends D-0314's sheet to splash + five poses at 1920x640. Walk sprite vs no walk sprite is the designer's call from the mock's toggle.
+
+## Run 2: the wolf, by canvas size (designer, 2026-11-02)
+
+The designer: "the images are worste then before though? the 4 ones are better right? pls compare? is it because of size? what if you make it larger? pls experiment until we have a good one. use the wolf for baseline."
+
+`gen2.mjs` (prompts verbatim; `four` is E-0035's prompt, `six` is run 1's, `extra` draws walk and celebrate from a four-figure sheet through images/edits). Results (low; cost from usage):
+
+| Sheet | Size | Out tokens | Cost | n |
+|---|---|---|---|---|
+| 4 in a row | 1536x640 | 84 | $0.0042 | 2 |
+| 6 in a row | 1920x640 | 65 | $0.0038 | 2 |
+| 6 in a row | 2400x800 | 79 | $0.0042 | 3 |
+| 6 in a row | 2880x960 | 96 | $0.0047 | 3 |
+| 6 in a row | 3072x1024 | 103 | $0.0049 | 2 |
+| 6 in a row | 2400x640 | refused (ratio above 3:1) | | |
+| 4 + extra call | 1536x640 + 1024x640 edit | 84 + 107 (+960 image input) | $0.0163 | 1 |
+
+At low, detail follows output tokens: six in a row at 1920x640 got fewer tokens than four at 1536x640, so each figure was softer (the drop the designer saw). From 2400 up, rows were as crisp as four figures; 3072 drew a see-through pink walking leg in both samples. Comparison page: claude.ai/artifact/7Wrf98x6yqNenyoUfuENAH (`wolf-test.html`).
+
+## Run 3: splash left, poses in a 3x2 grid
+
+The designer: "alternatively make the sprite 2d, eg one big splash art at left, then the sprites are in grid of 3x2". `node gen2.mjs grid <size> <tag>`; six poses: idle, walk, attack, hurt, celebrate, and down (kneeling, for a merc at 0 HP, D-0305). `cut.py grid` assigns each part to the splash third or its cell by centroid and pads the poses to one canvas height, feet on the bottom edge.
+
+| Size | Out tokens | Cost | n |
+|---|---|---|---|
+| 1536x1024 | 158 | $0.0068 | 1 |
+| 2048x1024 | 132 | $0.0060 | 2 |
+| 2560x1280 | 169 | $0.0071 | 1 |
+
+Poses come out about 400 px tall at 2048x1024 and the splash spans the full height. At equal figure scale the 2048x1024 grid matches the four-figure sheet or beats it (`samples/run3-closeup-idle-baseline-vs-row-vs-grid.jpg`). 1536 is narrow for wide poses; 2560 is pricier and its pink background tints the shading. Every grid sheet cut cleanly.
 
 ## Next
 

@@ -1,0 +1,101 @@
+<title>Wolf Sheet Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of sheets, grouped by size, each with its price; a close-up grid on top. Same look as the UI mock. */
+:root { --bg: #eeebe4; --panel: #fbfaf7; --ink: #23201b; --muted: #6c655a; --line: #d8d2c6; --brass: #8a6a1f; --brass-soft: #f1e6c8; --ok: #2f7a4f; --warn: #b4581c;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --warn: #ec9a5d; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --warn: #ec9a5d; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1280px; margin: 0 auto; padding-block: 22px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 16px; }
+h1, h2 { font-family: var(--display); margin: 0; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.2rem; }
+p { margin: 0; max-width: 90ch; }
+.note { color: var(--muted); font-size: .9rem; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 10px; min-width: 0; }
+.head { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; justify-content: space-between; }
+.chip { font: 500 .75rem var(--mono); padding: 2px 8px; border-radius: 3px; border: 1px solid var(--line); background: var(--bg); white-space: nowrap; }
+.chip.pick { border-color: var(--ok); color: var(--ok); }
+.scroll { overflow-x: auto; }
+.scroll img { display: block; max-width: none; height: 300px; width: auto; border-radius: 5px; }
+.close img { max-width: 100%; height: auto; display: block; border-radius: 5px; }
+.sheets { display: grid; gap: 8px; }
+table { border-collapse: collapse; font-size: .9rem; }
+td, th { padding: 5px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+th { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+td.num { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <h1>Wolf Sheet Test</h1>
+    <p class="note">E-0037 run 2. One wolf, gpt-image-2 at low, magenta keyed out. The question: does adding walk and celebrate cost quality, and does a bigger canvas or a grid layout win it back? Four figures is today's D-0314 sheet.</p>
+  </header>
+
+  <section class="card">
+    <h2>Sizes and prices</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Sheet</th><th>Size</th><th>Out tokens</th><th>Cost</th><th>Samples</th></tr></thead>
+      <tbody>
+        <tr><td>4 figures (D-0314 today)</td><td>1536x640</td><td class="num">84</td><td class="num">$0.0042</td><td class="num">2</td></tr>
+        <tr><td>6 figures</td><td>1920x640</td><td class="num">65</td><td class="num">$0.0038</td><td class="num">2</td></tr>
+        <tr><td>6 figures</td><td>2400x800</td><td class="num">79</td><td class="num">$0.0042</td><td class="num">3</td></tr>
+        <tr><td>6 figures</td><td>2880x960</td><td class="num">96</td><td class="num">$0.0047</td><td class="num">3</td></tr>
+        <tr><td>6 figures</td><td>3072x1024</td><td class="num">103</td><td class="num">$0.0049</td><td class="num">2</td></tr>
+        <tr><td><b>Grid: splash left, 6 poses in 3x2</b></td><td>1536x1024</td><td class="num">158</td><td class="num">$0.0068</td><td class="num">1</td></tr>
+        <tr><td><b>Grid: splash left, 6 poses in 3x2</b></td><td>2048x1024</td><td class="num">132</td><td class="num">$0.0060</td><td class="num">2</td></tr>
+        <tr><td><b>Grid: splash left, 6 poses in 3x2</b></td><td>2560x1280</td><td class="num">169</td><td class="num">$0.0071</td><td class="num">1</td></tr>
+        <tr><td>6 figures</td><td>2400x640</td><td colspan="3">refused: the API caps the ratio at 3:1</td></tr>
+        <tr><td>4 figures + a second call for walk and celebrate (reference image)</td><td>1536x640 + 1024x640</td><td class="num">84 + 107</td><td class="num">$0.0163</td><td class="num">1</td></tr>
+      </tbody></table></div>
+    <p class="note">At low, detail follows output tokens. Six figures at 1920x640 got fewer tokens than four at 1536x640, so each figure got less detail. That is the drop you saw.</p>
+  </section>
+
+  <section class="card close">
+    <h2>Run 3, the grid: close-up of the idle pose, same figure scale</h2>
+    <img src="img/closeup-grid.jpg" alt="Idle pose close-ups: four-figure baseline, six in a row at 2880, and the grid sheets">
+    <p class="note">The grid gives every pose a whole cell, about 400 px tall at 2048x1024 (a row at 1920x640 gives about 340), and the splash the full sheet height. The 2048x1024 grid matches the four-figure sheet or beats it.</p>
+  </section>
+  <section class="card">
+    <div class="head"><h2>Grid · 2048x1024</h2><span class="chip pick">$0.0060 · my pick</span></div>
+    <p class="note">Poses: idle, walk, attack, hurt, celebrate, and down (kneeling, for a merc at 0 HP, D-0305). Cut and keyed, one scale, feet on one baseline:</p>
+    <div class="sheets"><div class="scroll"><img src="img/strip-grid-2048.jpg" alt="Six poses from grid sheet a"></div><div class="scroll"><img src="img/strip-grid-2048b.jpg" alt="Six poses from grid sheet b"></div>
+    <div class="scroll"><img src="img/grid-2048.jpg" alt="Grid sheet a"></div><div class="scroll"><img src="img/grid-2048b.jpg" alt="Grid sheet b"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>Grid · 1536x1024 and 2560x1280</h2><span class="chip">$0.0068 · $0.0071</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/grid-1536.jpg" alt="Grid sheet 1536"></div><div class="scroll"><img src="img/grid-2560.jpg" alt="Grid sheet 2560"></div></div>
+    <p class="note">1536 is narrow for wide poses; 2560 costs more and its pink background tints the shading.</p>
+  </section>
+  <section class="card close">
+    <h2>Run 2, one row: close-up of the idle pose, same figure scale</h2>
+    <img src="img/closeup-idle.jpg" alt="Idle pose upper body, twelve samples side by side">
+    <p class="note">Labels: figures · width. 1920 is softer; 2880 and 3072 are as crisp as four figures. Roll-to-roll spread is as big as size differences from 2400 up.</p>
+  </section>
+
+  <section class="card">
+    <div class="head"><h2>4 figures · 1536x640</h2><span class="chip">$0.0042 · baseline</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/E-0035-F.jpg" alt="Four-figure sheet, E-0035"></div><div class="scroll"><img src="img/four-1536b.jpg" alt="Four-figure sheet, rerun"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>6 figures · 1920x640</h2><span class="chip">$0.0038 · used in mock v2</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/six-1920a.jpg" alt="Six-figure sheet at 1920, a"></div><div class="scroll"><img src="img/six-1920b.jpg" alt="Six-figure sheet at 1920, b"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>6 figures · 2400x800</h2><span class="chip">$0.0042</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/six-2400a.jpg" alt="2400 a"></div><div class="scroll"><img src="img/six-2400b.jpg" alt="2400 b"></div><div class="scroll"><img src="img/six-2400c.jpg" alt="2400 c"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>6 figures · 2880x960</h2><span class="chip">$0.0047 · best of the rows</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/six-2880a.jpg" alt="2880 a"></div><div class="scroll"><img src="img/six-2880b.jpg" alt="2880 b"></div><div class="scroll"><img src="img/six-2880c.jpg" alt="2880 c"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>6 figures · 3072x1024</h2><span class="chip">$0.0049 · walk leg drawn see-through in both</span></div>
+    <div class="sheets"><div class="scroll"><img src="img/six-3072a.jpg" alt="3072 a"></div><div class="scroll"><img src="img/six-3072b.jpg" alt="3072 b"></div></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>Second call: walk + celebrate from the E-0035 sheet</h2><span class="chip">+$0.0121 (the reference image is billed as input)</span></div>
+    <div class="scroll"><img src="img/extra-1024.jpg" alt="Walk and celebrate drawn from a reference sheet"></div>
+    <p class="note">Matches the four-figure sheet closely, at about four times the price of one six-figure call.</p>
+  </section>
+</div>

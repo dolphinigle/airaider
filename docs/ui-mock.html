@@ -154,6 +154,47 @@ select { font: 500 .86rem var(--body); padding: 4px 6px; border-radius: 5px; bor
 .prog span.done { border-color: var(--ok); color: var(--ok); }
 .splashimg { width: 100%; max-width: 100%; aspect-ratio: 3 / 4; object-fit: contain; border-radius: 7px; background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
 @media (prefers-reduced-motion: reduce) { .actor.bob img, .actor.glide img, .dmg { animation: none; } }
+/* v3: square faces, stars, skill chips, merc card, upgrade tree, report flavor, squad picker, victory row */
+.face, img.face { border-radius: 6px; }
+.empty { border-radius: 6px; }
+.face.away { opacity: .45; filter: grayscale(.6); }
+.stars { color: var(--brass); letter-spacing: -.05em; white-space: nowrap; }
+.skc { white-space: nowrap; font-size: .82rem; }
+.skc b { font-family: var(--mono); font-weight: 500; }
+.skrow { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.squadpick { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.pick { display: grid; grid-template-columns: auto 64px minmax(0, 1fr); gap: 8px; align-items: center; border: 1.5px solid var(--line); border-radius: 7px; padding: 8px; cursor: pointer; font-size: .84rem; }
+.pick.on { border-color: var(--brass); background: var(--brass-soft); }
+.pick img { height: 84px; width: auto; max-width: 64px; object-fit: contain; }
+.victory { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: end; border-radius: 8px; padding: 14px 10px 8px; background: url(img/ground.jpg) center 100% / cover; }
+.victory figure { margin: 0; display: grid; justify-items: center; gap: 6px; }
+.victory img { height: 190px; width: auto; max-width: none; }
+.victory figcaption { background: rgba(20,18,15,.78); color: #fff; font-size: .8rem; padding: 4px 10px; border-radius: 5px; text-align: center; }
+.report { display: grid; gap: 0; }
+.rline { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.flav { font-style: italic; color: var(--ink); margin: 3px 0 4px; }
+.chip.seed { color: var(--muted); }
+.mcard { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; align-items: start; }
+@media (max-width: 760px) { .mcard { grid-template-columns: minmax(0, 1fr); } }
+.mhead { display: flex; gap: 12px; align-items: center; }
+.attrs { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; }
+.attrs div { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; display: grid; gap: 1px; font-size: .78rem; color: var(--muted); }
+.attrs b { font-size: 1.1rem; color: var(--ink); }
+.bsk { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; display: grid; gap: 4px; font-size: .88rem; }
+.traits { display: flex; flex-wrap: wrap; gap: 6px; }
+.trait { border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; display: grid; font-size: .84rem; }
+.trait small { color: var(--muted); font-size: .72rem; }
+.utree { padding-bottom: 4px; }
+.ucols { display: grid; grid-template-columns: repeat(4, minmax(150px, 1fr)); gap: 10px; min-width: 640px; }
+.ucol { display: grid; gap: 8px; align-content: start; }
+.uh { font: 700 .7rem var(--body); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.unode { border: 1.5px solid var(--line); border-radius: 7px; padding: 6px 9px; display: grid; gap: 1px; font-size: .84rem; background: var(--panel); }
+.unode small { color: var(--muted); font-size: .74rem; }
+.unode i { font-style: normal; color: var(--muted); font-size: .7rem; }
+.unode.owned { border-color: var(--ok); background: var(--ok-soft); }
+.unode.avail { border-color: var(--brass); }
+.unode.locked { border-style: dashed; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .76rem; color: var(--muted); }
 </style>
 
 <div class="wrap">
@@ -170,15 +211,30 @@ select { font: 500 .86rem var(--body); padding: 4px 6px; border-radius: 5px; bor
 </div>
 
 <script>
-// People: mercs have art (E-0037 sheets); captives stay text tickets (D-0311).
+// People: mercs have art (E-0037 sheets); captives stay text tickets (D-0311). Cards follow D-0298: star, level, XP gated by Morale,
+// five attributes, 0-2 battle skills (one ability each), starred work skills with level and cap, traits by kind.
+const SKILL_ICON = { "Single Weapon": "🗡️", "Two-handed": "🪓", "Weapon and Shield": "🛡️", Shooting: "🏹", Throwing: "🎯", Unarmed: "👊", "Fire Magic": "🔥", "Frost Magic": "❄️", "Holy Magic": "✨",
+  Nature: "🌿", Athletics: "🏃", Mining: "⛏️", Cooking: "🍳", Crafting: "🔨", Tailoring: "🧵", Survival: "🧭", Performance: "🎻", Negotiation: "🤝", Leadership: "📯", Intimidation: "😠", Lore: "📜",
+  Smithing: "⚒️", Roguery: "🗝️", "Animal Handling": "🐾", Doctor: "⚕️", Alchemy: "⚗️" };
+const ATTR_ICON = { STR: "💪", DEX: "🤸", CON: "❤️", INT: "🧠", CHA: "💬" };
+const SK_ATTR = { Nature: "INT", Athletics: "CON", Mining: "STR", Cooking: "CON", Crafting: "DEX", Survival: "DEX", Intimidation: "STR", Lore: "INT", Smithing: "STR", Roguery: "DEX", Alchemy: "INT", Negotiation: "CHA" };
+const COMMON = ["Nature", "Athletics", "Mining"];
+const cap = s => s >= 5 ? "—" : Math.max(5, Math.round(s * 4 + 1));   // D-0298: 4 levels a star plus 1, floor 5
 const P = {
-  varg:   { n: "Varg",   star: 3, lv: 9, img: "wolf",   merc: 1, sk: { Sabre: 8, Smithing: 4, Athletics: 5 }, ab: ["Crescent Cut: 80% Physical, 50% to the others", "Red Lunge: 110% Physical to one · Bleed mod"], power: 188, inj: 0, bio: "A grinning sell-sword who left the northern fleets with a stolen sabre and no regrets.", traits: ["Bold", "Early Riser"], kit: "Gilded Sabre · +1 Smithing" },
-  aurel:  { n: "Aurel",  star: 2, lv: 8, img: "lion",   merc: 1, sk: { "Fire Magic": 7, Lore: 6, Alchemy: 3 }, ab: ["Ember Lash: 90% Fire", "Firebrand: 60% Fire to all"], power: 152, inj: 0, bio: "A temple scholar who found his fire more useful than his prayers.", traits: ["Calm"], kit: "Crystal Staff · +1 Lore" },
-  ilse:   { n: "Ilse",   star: 2, lv: 8, img: "archer", merc: 1, sk: { Archery: 7, Nature: 6, Roguery: 5, Cooking: 3 }, ab: ["Twin Shot: 2 × 55% Physical", "Pinning Shot: 100% Physical, can't be dodged"], power: 131, inj: 1, bio: "A poacher's daughter with a quick bow and quicker fingers.", traits: ["Light Sleeper", "Sharp-eyed"], kit: "Ashwood Longbow · +1 Nature" },
-  bram:   { n: "Bram",   star: 2, lv: 7, img: "boar",   merc: 1, sk: { "Shield & Mace": 6, Mining: 7, Cooking: 4 }, ab: ["Shield Bash: 70% Physical, stuns", "Mace Swing: 100% Physical"], power: 120, inj: 0, bio: "A quarryman knight in borrowed plate, gruff and kind.", traits: ["Stubborn"], kit: "Dented Mace · +1 Mining" },
-  gorr:   { n: "Gorr",   lv: 5, sk: { Athletics: 4, Mining: 3 } },
-  tamsin: { n: "Tamsin", lv: 4, sk: { Nature: 3, Cooking: 2 } },
+  varg: { n: "Varg", star: 3, lv: 9, img: "wolf", merc: 1, xp: 100, morale: [11, 13], hp: 172, wage: 6,
+    attr: { STR: 12, DEX: 11, CON: 13, INT: 9, CHA: 8 },
+    battle: [{ s: "Single Weapon", st: 3, lv: 9, ab: "Crescent Cut", what: "80% Physical to one foe, 50% to the others · 6s", mods: ["Potent +10%", "Bleed: 20% as Bleed"] },
+             { s: "Throwing", st: 1.5, lv: 7, ab: "Hooked Knife", what: "60% Physical, pulls the foe's next hit 1s later · 4s", mods: ["Keen +10% crit"] }],
+    sk: { Nature: [1, 5], Athletics: [2.5, 9], Mining: [1, 5], Smithing: [2, 8], Intimidation: [2, 9], Survival: [1.5, 7] },
+    traits: [["🐺", "Wolfkin", "race", "DEX +1, INT −1"], ["♂", "Male", "gender", ""], ["⚓", "Sailor → Deck Brawler", "background", "reskinned by the AI; skews skills"], ["🔥", "Brave", "personality", "STR +1, DEX +1 vs fear checks"], ["💪", "Strong", "body", "STR +1"], ["🩹", "Scarred", "mark", "looks only"]],
+    bio: "A grinning sell-sword who left the northern fleets with a stolen sabre and no regrets.", kit: "Gilded Sabre · +1 Smithing", room: "Room 1 · relic: Lucky Charm" },
+  aurel: { n: "Aurel", star: 2.5, lv: 8, img: "lion", merc: 1, power: 152, battle: [{ s: "Fire Magic", st: 2.5, lv: 8 }], sk: { Nature: [1, 5], Athletics: [1, 5], Mining: [1, 5], Lore: [3, 8], Alchemy: [3, 6] } },
+  ilse: { n: "Ilse", star: 2, lv: 8, img: "archer", merc: 1, power: 131, inj: 1, battle: [{ s: "Shooting", st: 2.5, lv: 8 }], sk: { Nature: [2.5, 8], Athletics: [1.5, 7], Mining: [1, 5], Roguery: [2, 5], Cooking: [1.5, 3] } },
+  bram: { n: "Bram", star: 2, lv: 7, img: "boar", merc: 1, power: 120, battle: [{ s: "Weapon and Shield", st: 2, lv: 7 }], sk: { Nature: [1, 5], Athletics: [2, 6], Mining: [3, 7], Cooking: [2, 4] } },
+  gorr: { n: "Gorr", lv: 5, sk: { Nature: [1, 3], Athletics: [2, 5], Mining: [1.5, 4] } },
+  tamsin: { n: "Tamsin", lv: 4, sk: { Nature: [1.5, 4], Athletics: [1, 3], Mining: [1, 2], Cooking: [1.5, 2] } },
 };
+P.varg.power = 188;
 const JOBS = [
   { b: "Farm", job: "Farmer", skill: "Nature", slots: 2, made: "apples, flax" },
   { b: "Mess Hall", job: "Cook", skill: "Cooking", slots: 1, made: "meals", need: "Food" },
@@ -187,13 +243,18 @@ const JOBS = [
   { b: "Work Yard", job: "Laborer", skill: "Athletics", slots: 2, made: "wood" },
   { b: "Library", job: "Scribe", skill: "Lore", slots: 1, made: "Prestige" },
 ];
-const STATE = { as: { varg: "quest", aurel: "quest", ilse: "quest", bram: "Mine", gorr: "Work Yard", tamsin: "Farm" }, mode: "walk" };
+// A job is the merc's standing job; a quest only takes them away for the week (designer, 2026-11-02).
+const STATE = { job: { varg: "Smithy", aurel: "Library", ilse: "Farm", bram: "Mine", gorr: "Work Yard", tamsin: "Farm" }, away: new Set(["varg", "aurel", "ilse"]), mode: "walk" };
 const ids = Object.keys(P);
-const stars = k => k ? `<span style="color:var(--brass)">${"★".repeat(k)}</span>` : "";
-const face = (id, extra = "") => { const p = P[id];
-  return p.img ? `<img class="face" src="img/${p.img}-face.webp" alt="${p.n}" title="${p.n}" ${extra}>` : `<span class="face cap" title="${p.n} (captive)" ${extra}>${p.n.slice(0, 2)}</span>`; };
-const at = b => ids.filter(i => STATE.as[i] === b);
-const squad = () => at("quest");
+const starTxt = s => s ? "★".repeat(Math.floor(s)) + (s % 1 ? "½" : "") : "";
+const stars = s => s ? `<span class="stars" title="${s}★">${starTxt(s)}</span>` : "";
+const face = (id, extra = "") => { const p = P[id], dim = STATE.away.has(id) ? " away" : "";
+  return p.img ? `<img class="face${dim}" src="img/${p.img}-face.webp" alt="${p.n}" title="${p.n}${dim ? " (away on the quest)" : ""}" ${extra}>` : `<span class="face cap" title="${p.n} (captive)" ${extra}>${p.n.slice(0, 2)}</span>`; };
+const at = b => ids.filter(i => STATE.job[i] === b);
+const squad = () => ids.filter(i => STATE.away.has(i));
+const skl = (id, s) => P[id].sk[s] || [0, 0];
+const skChip = (id, s) => { const [st, lv] = skl(id, s); return `<span class="skc" title="${s}">${SKILL_ICON[s] || ""} ${s} ${stars(st)} <b>${lv}</b></span>`; };
+const topSk = id => Object.entries(P[id].sk).sort((a, b) => b[1][0] - a[1][0] || b[1][1] - a[1][1]).slice(0, 2).map(([s]) => skChip(id, s)).join(" ");
 
 const BASE = [
   { n: "Mess Hall", t: 3, img: "messhall", href: "building" },
@@ -206,7 +267,7 @@ const BASE = [
   { n: "Library", t: 1, href: "research" },
   { n: "War Room", t: 1, href: "board", label: "the quest board" },
   { n: "Inn", t: 1, href: "unknowns", label: "Strangers arrive" },
-  { n: "Market", t: 1, href: "stock" },
+  { n: "Market", t: 1, href: "market" },
 ];
 
 const S = {};
@@ -216,67 +277,66 @@ S.map = {
   body: () => `
     <p class="note">One week, in order. The brass screens are the weekly path; the rest open from the base whenever you like.</p>
     <div class="flow">
-      <a href="#jobs">Job board<small>who works where</small></a><span class="arr">→</span>
       <a href="#board">Quest board<small>pick a quest and squad</small></a><span class="arr">→</span>
       <a href="#base">Base grid<small>look, build, End week</small></a><span class="arr">→</span>
       <a href="#run">Quest run<small>watch it resolve</small></a><span class="arr">→</span>
       <a href="#reward">Reward<small>what the squad brought</small></a><span class="arr">→</span>
       <a href="#report">Base report<small>what home made</small></a><span class="arr">→</span>
-      <a href="#jobs">Job board</a>
+      <a href="#board">Quest board</a>
     </div>
+    <p class="note">Jobs stay set from week to week, so the Job board is only visited when something changes.</p>
     <h2>Opened from the base</h2>
     <div class="side3">
-      <a href="#building">Building card<small>tiers, upgrades, jobs, toggles, relic slot</small></a>
+      <a href="#jobs">Job board<small>standing jobs for everyone</small></a>
+      <a href="#building">Building card<small>tiers, upgrade tree, jobs, toggles, relic slot</small></a>
       <a href="#dorm">Dormitory map<small>a grid of rooms</small></a>
       <a href="#cells">Captive Quarters<small>a grid of cells</small></a>
       <a href="#roster">Roster<small>every merc and captive</small></a>
-      <a href="#merc">Merc sheet<small>one merc in full</small></a>
+      <a href="#merc">Merc card<small>one merc in full</small></a>
       <a href="#unknowns">Unknowns<small>meet Strangers, identify, forge</small></a>
       <a href="#needs">Needs<small>Morale and Terror</small></a>
-      <a href="#stock">Stock<small>goods, relics, gear, production</small></a>
+      <a href="#stock">Stock<small>goods, relics, gear</small></a>
+      <a href="#market">Market<small>buy goods, sell relics and captives</small></a>
       <a href="#research">Research<small>the Prestige tree</small></a>
     </div>
-    <p class="note">14 screens. Relics have no screen of their own: they sit in Stock and go into slots on building cards, rooms and cells.</p>`,
+    <p class="note">15 screens. Relics have no screen of their own: they sit in Stock and go into slots on building cards, rooms and cells.</p>`,
   notes: {
     shows: ["Every v5 screen and the path of one week."],
-    open: ["Is anything missing? Candidates left out: a Relics screen, a Training screen (Training Ground and Pit), a Market screen apart from Stock."],
+    open: ["Is anything missing? Candidates left out: a Relics screen, a Training screen (Training Ground and Pit)."],
   },
 };
 
 S.jobs = {
-  title: "Job board", crumb: `<a href="#base">Base</a> › Jobs, week 14`,
+  title: "Job board", crumb: `<a href="#base">Base</a> › Jobs`,
   body: () => {
-    const opts = id => `<option value="quest"${STATE.as[id] === "quest" ? " selected" : ""}>Quest squad</option>` +
-      JOBS.map(j => `<option value="${j.b}"${STATE.as[id] === j.b ? " selected" : ""}>${j.job} @ ${j.b} (${j.skill} ${P[id].sk[j.skill] || 0})</option>`).join("") +
-      `<option value="idle"${STATE.as[id] === "idle" ? " selected" : ""}>Rest</option>`;
-    const rows = ids.map(id => { const p = P[id], a = STATE.as[id], j = JOBS.find(x => x.b === a);
-      const lvl = j ? (p.sk[j.skill] || 0) : null;
-      return `<tr><td>${face(id)}</td><td><b>${p.n}</b> ${stars(p.star)}${p.merc ? "" : ' <span class="chip warn">captive</span>'}<br><span class="note" style="font-size:.78rem">${Object.entries(p.sk).sort((x, y) => y[1] - x[1]).slice(0, 2).map(([k, v]) => k + " " + v).join(" · ")}</span></td>
+    const opts = id => JOBS.map(j => { const [st, lv] = skl(id, j.skill);
+      return `<option value="${j.b}"${STATE.job[id] === j.b ? " selected" : ""}>${j.job} @ ${j.b} · ${j.skill} ${starTxt(st) || "–"} ${lv}</option>`; }).join("") +
+      `<option value="idle"${STATE.job[id] === "idle" ? " selected" : ""}>Rest</option>`;
+    const rows = ids.map(id => { const p = P[id], j = JOBS.find(x => x.b === STATE.job[id]);
+      return `<tr><td>${face(id)}</td><td><b>${p.n}</b> ${stars(p.star)}${p.merc ? "" : ' <span class="chip warn">captive</span>'}<div class="skrow">${topSk(id)}</div></td>
         <td><select id="job-${id}" data-id="${id}" aria-label="Job for ${p.n}">${opts(id)}</select></td>
-        <td>${a === "quest" ? '<span class="chip gold">quest</span>' : j ? (lvl ? `<span class="chip ok">${j.skill} ${lvl}</span>` : '<span class="chip warn">untrained</span>') : '<span class="chip">rest</span>'}</td></tr>`; }).join("");
-    const slots = JOBS.map(j => { const w = at(j.b), short = !w.length && j.need;
+        <td>${STATE.away.has(id) ? '<span class="chip gold">away: quest</span>' : j ? (skl(id, j.skill)[1] ? '<span class="chip ok">working</span>' : '<span class="chip warn">untrained</span>') : '<span class="chip">rest</span>'}</td></tr>`; }).join("");
+    const slots = JOBS.map(j => { const w = at(j.b), home = w.filter(i => !STATE.away.has(i)), short = !home.length && j.need;
       return `<div class="slotrow"><span><b>${j.b}</b> · ${j.job} <span class="note" style="font-size:.78rem">(${j.made})</span></span>
-        <span class="row">${w.map(i => face(i)).join("")}${Array.from({ length: j.slots - w.length }, () => '<span class="empty"></span>').join("")}${short ? `<span class="chip warn">${j.need} short</span>` : ""}</span></div>`; }).join("");
-    return `<p class="note">Everyone's job for the week, in one place. Each option shows that person's level in the job's skill.</p>
-      <div class="jobsgrid"><div class="box scroll"><table class="tbl"><thead><tr><th></th><th>Who</th><th>Job</th><th>Fit</th></tr></thead><tbody>${rows}</tbody></table></div>
-      <div class="box"><h3>Slots</h3><div class="slots">${slots}</div>
-        <div class="kv"><span>Quest squad</span><span class="row">${squad().map(i => face(i)).join("") || "none"}</span></div></div></div>
-      <div class="row" style="justify-content:flex-end"><a class="btn" href="#board">Quest board</a><a class="btn go" href="#base">Done, to base</a></div>`;
+        <span class="row">${w.map(i => face(i)).join("")}${Array.from({ length: j.slots - w.length }, () => '<span class="empty"></span>').join("")}${short ? `<span class="chip warn">${j.need} short</span>` : ""}${w.length && !home.length ? '<span class="chip">idle this week</span>' : ""}</span></div>`; }).join("");
+    return `<p class="note">Standing jobs. A merc on the quest keeps their job and is only away for the week, so nobody needs reassigning when the squad returns. Dimmed faces are away.</p>
+      <div class="jobsgrid"><div class="box scroll"><table class="tbl"><thead><tr><th></th><th>Who</th><th>Standing job</th><th>This week</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="box"><h3>Slots</h3><div class="slots">${slots}</div></div></div>
+      <div class="row" style="justify-content:flex-end"><a class="btn go" href="#base">Done, to base</a></div>`;
   },
-  mount: () => { document.querySelectorAll("#screen select").forEach(s => s.onchange = () => { STATE.as[s.dataset.id] = s.value; show(); }); },
+  mount: () => { document.querySelectorAll("#screen select").forEach(s => s.onchange = () => { STATE.job[s.dataset.id] = s.value; show(); }); },
   notes: {
-    shows: ["Every merc and captive with their job this week, and how well they fit it (the job's skill level).", "Each building's slots, filled or empty, and the need an empty slot starves."],
-    do: ["Set jobs from one list, with no dragging.", "Put people on the quest squad or on rest."],
-    goes: ["Quest board", "Base grid"],
-    text: "`jobs` prints both lists; `job ilse farm`; `job bram quest`.",
-    open: ["Should the board carry over last week's jobs by default? (Drawn as yes.)"],
+    shows: ["Every merc and captive with their standing job, and their star and level in the skills that matter.", "Each building's slots; away workers dimmed; the need an empty slot starves."],
+    do: ["Change a standing job from one list, with no dragging. Jobs carry over every week.", "The quest never overwrites a job: the merc is just away for the week."],
+    goes: ["Base grid"],
+    text: "`jobs` prints both lists; `job ilse farm`.",
   },
 };
 
 S.base = {
   title: "Base grid", crumb: "Home",
   body: () => `
-    <div class="shead"><p class="note">Workers show at their building. Jobs are set on the Job board; dragging a face to another building also works, as an option.</p>
+    <div class="shead"><p class="note">Faces show at each worker's building, dimmed while away on the quest. Jobs are set on the Job board; dragging a face here also works, as an option.</p>
       <div class="row"><a class="btn" href="#jobs">Job board</a><a class="btn" href="#board">Quest board</a></div></div>
     <div class="grid">
       ${BASE.map(b => { const w = at(b.n);
@@ -286,54 +346,61 @@ S.base = {
           <div class="row">${w.map(i => face(i, `draggable="true" data-id="${i}"`)).join("")}${!w.length ? `<span class="note" style="font-size:.75rem">${b.label || "no worker"}</span>` : ""}</div></div></a>`; }).join("")}
       <a class="tile add" href="#research"><div class="pic">+ Build</div><div class="cap"><span class="note" style="font-size:.75rem">what research has unlocked</span></div></a>
     </div>
-    <div class="kv"><span>Away on the quest</span><span class="row">${squad().map(i => face(i)).join("")}</span></div>
     <div class="row" style="justify-content:flex-end"><a class="btn go" href="#run">End week</a></div>`,
   mount: () => {
     let drag;
-    document.querySelectorAll('#screen img.face[draggable="true"], #screen span.face[draggable="true"]').forEach(f => f.addEventListener("dragstart", e => { drag = f.dataset.id; e.dataTransfer.setData("text/plain", drag); }));
+    document.querySelectorAll('#screen [draggable="true"]').forEach(f => f.addEventListener("dragstart", e => { drag = f.dataset.id; e.dataTransfer.setData("text/plain", drag); }));
     document.querySelectorAll("#screen .tile[data-b]").forEach(t => {
       t.addEventListener("dragover", e => { if (drag && JOBS.some(j => j.b === t.dataset.b)) { e.preventDefault(); t.classList.add("drop"); } });
       t.addEventListener("dragleave", () => t.classList.remove("drop"));
-      t.addEventListener("drop", e => { e.preventDefault(); STATE.as[drag] = t.dataset.b; drag = null; show(); });
+      t.addEventListener("drop", e => { e.preventDefault(); STATE.job[drag] = t.dataset.b; drag = null; show(); });
     });
   },
   notes: {
-    shows: ["Every building as a tile: its tier image, name, and the faces of who works there (D-0317).", "The squad away on the quest."],
+    shows: ["Every building as a tile: its tier image, name, and the faces of who works there (D-0317); away mercs dimmed."],
     do: ["Look. Build (+ Build). End the week.", "Optional: drag a face to another building."],
     goes: ["Any building → its card", "Dormitory → room grid", "Job board", "End week → Quest run"],
-    text: "A list: Mess Hall T3, Cook: none · Mine T1, Miner: Bram · ...; `build tavern`, `end week`.",
+    text: "A list: Smithy T3, Smith: Varg (away) · Mine T1, Miner: Bram · ...; `build tavern`, `end week`.",
     open: ["Where does the Build list live: a + tile here (drawn), or inside Research?"],
   },
 };
 
+const UPG = [   // the Smithy's mini tree (D-0303, D-0307): one node per unlock, in tier columns; each needs its parent
+  { t: 1, id: "b", n: "Smithy", sub: "Smith job · tools", st: "owned" },
+  { t: 2, id: "s2", p: "b", n: "Second anvil", sub: "worker slot 2", st: "owned" },
+  { t: 2, id: "nails", p: "b", n: "Nails", sub: "yield", st: "owned" },
+  { t: 2, id: "relic", p: "b", n: "Relic slot", sub: "one relic", st: "owned" },
+  { t: 3, id: "steel", p: "nails", n: "Steel", sub: "yield · 12 iron, ◆6", st: "avail" },
+  { t: 3, id: "quench", p: "s2", n: "Quench in oil", sub: "toggle: +output, burns oil", st: "avail" },
+  { t: 3, id: "eff3", p: "s2", n: "Bellows", sub: "+15% effectiveness", st: "avail" },
+  { t: 4, id: "master", p: "steel", n: "Masterwork", sub: "forged gear rolls +1 mod", st: "locked" },
+  { t: 4, id: "eff4", p: "eff3", n: "Trip hammer", sub: "+15% effectiveness", st: "locked" },
+];
 S.building = {
   title: "Building card: Smithy", crumb: `<a href="#base">Base</a> › Smithy`,
   body: () => `
     <div class="tierstrip">${[1, 2, 3, 4].map(t => `<div class="${t === 3 ? "cur" : t > 3 ? "lock" : ""}"><img src="img/smithy-t${t}.jpg" alt="Smithy tier ${t}"><span>Tier ${t}${t === 3 ? " · now" : ""}</span></div>`).join("")}</div>
+    <div class="box"><div class="row" style="justify-content:space-between"><h3>Upgrade tree</h3><span class="note" style="font-size:.8rem">the same tree Research opens for this building (D-0307) · ◆ Prestige + materials</span></div>
+      <div class="utree scroll"><div class="ucols">${[1, 2, 3, 4].map(t => `<div class="ucol"><span class="uh">Tier ${t}</span>${UPG.filter(u => u.t === t).map(u =>
+        `<div class="unode ${u.st}" title="${u.p ? "needs " + UPG.find(x => x.id === u.p).n : ""}"><b>${u.n}</b><small>${u.sub}</small>${u.p ? `<i>↳ ${UPG.find(x => x.id === u.p).n}</i>` : ""}</div>`).join("")}</div>`).join("")}</div></div>
+      <div class="legend"><span>green: owned</span><span>gold: can buy</span><span>dashed: needs its parent</span></div></div>
     <div class="two">
-      <div class="box"><h3>Job: Smith (Smithing)</h3>
-        <div class="row"><span class="empty"></span><span class="note">slot 1: empty <a href="#jobs" style="color:var(--brass)">set on the Job board</a></span></div>
+      <div class="box"><h3>Job: Smith (⚒️ Smithing)</h3>
+        <div class="row">${face("varg")}<span>Varg · ${skChip("varg", "Smithing")} <span class="chip gold">away this week</span></span></div>
         <div class="row"><span class="empty"></span><span class="note">slot 2</span></div>
-        <div class="kv"><span>Best fit</span><span>${face("varg")} Varg, Smithing 4 (on the quest)</span></div>
         <h3>Production checklist</h3>
         <label class="toggle"><input type="checkbox" checked id="ck1"> Tools <span class="chip">stock 6</span></label>
         <label class="toggle"><input type="checkbox" checked id="ck2"> Nails <span class="chip">stock 14</span></label>
-        <label class="toggle"><input type="checkbox" id="ck3"> Steel <span class="chip">stock 0</span></label>
         <p class="note">Makes the lowest-stock ticked good until the week's work is spent.</p></div>
-      <div class="box"><h3>Upgrades</h3>
-        <div class="upg"><span class="chip ok">T2</span><span>Second anvil: worker slot 2</span><span class="chip ok">owned</span></div>
-        <div class="upg"><span class="chip ok">T2</span><span>Relic slot</span><span class="slotrelic full">R</span></div>
-        <div class="upg"><span class="chip">T3</span><span>Steel yield</span><span class="btn" style="padding:3px 9px">12 iron · 6 Prestige</span></div>
-        <div class="upg"><span class="chip">T3</span><span>Toggle: Quench in oil (+output, burns oil)</span><span class="toggle"><input type="checkbox" id="ck4"> off</span></div>
-        <div class="upg"><span class="chip">T4</span><span>Masterwork forge</span><span class="chip">locked</span></div>
+      <div class="box"><h3>Relic slot</h3><div class="row"><span class="slotrelic full">R</span><span>Iron Saint's Finger ★★ · +10% Smithing output</span></div>
         <h3>Forge</h3><p class="note">Forging a material Unknown here reveals it as gear (D-0304).</p><a class="btn" href="#unknowns">Forge an Unknown</a></div>
     </div>`,
   notes: {
-    shows: ["The four tier images, the current one marked.", "Job slots and who fills them, production checklist (D-0300), upgrades with costs, toggles, the relic slot."],
-    do: ["Tick goods to make.", "Buy an upgrade, flip a toggle, slot a relic.", "Disable a Prestige building (D-0307)."],
+    shows: ["The four tier images, the current one marked.", "The upgrade tree in tier columns: every yield, slot, toggle and effectiveness step is a node that needs its parent (D-0303).", "Job slots, production checklist, relic slot."],
+    do: ["Buy a node, flip a toggle, tick goods, slot a relic.", "Disable a Prestige building (D-0307)."],
     goes: ["Back to Base", "Job board", "Forge → Unknowns"],
-    text: "`smithy` prints the card; `smithy tick steel`, `smithy buy steel-yield`.",
-    open: ["All 39 buildings share this one card shape (D-0303); Prestige buildings just have no checklist."],
+    text: "`smithy` prints the card and its nodes by tier; `smithy buy steel`.",
+    open: ["Tree or list? Drawn as a tree, the same mini tree Research shows (D-0307), so there is one structure with two doors."],
   },
 };
 
@@ -357,7 +424,7 @@ S.cells = {
   body: () => `
     <p class="note">Same as the Dormitory: one tile per cell, its captive and its relic slot. Captives stay text tickets, so their faces are initials.</p>
     <div class="grid">${["gorr", "tamsin"].map((id, i) => `<div class="tile"><div class="pic">cell variant ${i + 1}</div>
-      <div class="cap"><b>Cell ${i + 1}</b><div class="row">${face(id)}<span class="slotrelic">+</span><span class="note" style="font-size:.75rem">${P[id].n} · ${STATE.as[id]}</span></div></div></div>`).join("")}
+      <div class="cap"><b>Cell ${i + 1}</b><div class="row">${face(id)}<span class="slotrelic">+</span><span class="note" style="font-size:.75rem">${P[id].n} · ${STATE.job[id]}</span></div></div></div>`).join("")}
       <div class="tile"><div class="pic">empty cell</div><div class="cap"><b>Cell 3</b><span class="note" style="font-size:.75rem">free</span></div></div>
       <div class="tile add"><div class="pic">+ Cell</div><div class="cap"><span class="note" style="font-size:.75rem">upgrade</span></div></div></div>`,
   notes: {
@@ -382,17 +449,20 @@ S.board = {
       <div class="kv"><span>Foes</span><span>${q.fam}</span></div>
       <div class="kv"><span>Weak / Resist</span><span><span class="chip ok">${q.weak}</span> <span class="chip warn">${q.res}</span></span></div>
       <div class="kv"><span>Battle mods</span><span>${q.mods.join(", ")}</span></div>
-      <div class="kv"><span>Checks</span><span>${q.checks.join(", ")}</span></div>
+      <div class="kv"><span>Checks</span><span>${q.checks.map(c => (SKILL_ICON[c] || "") + " " + c).join(", ")}</span></div>
       <div class="kv"><span>Drops</span><span style="text-align:right">${q.drops.join("<br>")}</span></div>
       <div class="kv"><span>Gold</span><span class="mono">${q.gold}</span></div></div>`).join("")}</div>
-    <div class="box"><h3>Squad for The Restless Road (3)</h3>
-      ${squad().map(id => { const p = P[id]; return `<div class="row">${face(id)}<span>${p.n} ${stars(p.star)} Lv ${p.lv} · Power ${p.power} · ${Object.keys(p.sk)[0]}${id === "aurel" ? ' <span class="chip ok">Fire: weak</span>' : ""}</span></div>`; }).join("")}
-      <p class="note">Checks: Roguery (Ilse 5), Athletics (Varg 5), Lore (Aurel 6).</p>
-      <div class="row"><a class="btn" href="#jobs">Change squad</a><a class="btn" href="#base">Skip this week</a><a class="btn go" href="#base">Confirm, back to base</a></div></div>`,
+    <div class="box"><h3>Squad for The Restless Road (pick 3)</h3>
+      <div class="squadpick">${ids.filter(i => P[i].merc).map(id => { const p = P[id], b = p.battle[0];
+        return `<label class="pick${STATE.away.has(id) ? " on" : ""}"><input type="checkbox" id="sq-${id}" data-id="${id}"${STATE.away.has(id) ? " checked" : ""}>
+          <img src="img/${p.img}-idle.webp" alt=""><span><b>${p.n}</b> ${stars(p.star)}<br><span class="skc">${SKILL_ICON[b.s]} ${b.s} ${stars(b.st)} <b>${b.lv}</b></span><br><span class="note">Power ${p.power}${id === "aurel" ? ' · <span class="chip ok">Fire: weak</span>' : ""}</span><br><span class="note">job: ${STATE.job[id]}</span></span></label>`; }).join("")}</div>
+      <p class="note">Checks: 🗝️ Roguery (Ilse ${starTxt(skl("ilse", "Roguery")[0])} ${skl("ilse", "Roguery")[1]}), 🏃 Athletics (Varg ${starTxt(skl("varg", "Athletics")[0])} ${skl("varg", "Athletics")[1]}), 📜 Lore (Aurel ${starTxt(skl("aurel", "Lore")[0])} ${skl("aurel", "Lore")[1]}). Their jobs pause this week.</p>
+      <div class="row"><a class="btn" href="#base">Skip this week</a><a class="btn go" href="#base">Confirm, back to base</a></div></div>`,
+  mount: () => { document.querySelectorAll(".squadpick input").forEach(c => c.onchange = () => { c.checked ? STATE.away.add(c.dataset.id) : STATE.away.delete(c.dataset.id); show(); }); },
   notes: {
-    shows: ["Three quest cards: difficulty, foe family and its Weak/Resist pair, battle mods, check skills, drops, gold, length (D-0305, D-0310).", "The picked squad with each check's best merc."],
-    do: ["Pick a quest and its squad, or skip.", "War Room targeting (tick reward kinds) sits here too."],
-    goes: ["Confirm → Base (End week)", "Change squad → Job board"],
+    shows: ["Three quest cards: difficulty, foe family and its Weak/Resist pair, battle mods, check skills, drops, gold, length (D-0305, D-0310).", "The squad picker: each merc's sprite, battle skill, Power and standing job."],
+    do: ["Pick a quest and tick its squad, or skip. Ticked mercs are away for the week; their jobs stay."],
+    goes: ["Confirm → Base (End week)"],
     text: "`board` prints the three cards; `quest 2 varg aurel ilse`; `skip`.",
   },
 };
@@ -425,8 +495,8 @@ S.run = {
     const T = ms => reduce ? Math.min(ms, 150) : ms;
     const sleep = (ms, tk) => new Promise((ok, no) => setTimeout(() => tk.dead ? no("stop") : ok(), T(ms)));
     const say = t => { log.insertAdjacentHTML("beforeend", `<div>${t}</div>`); log.scrollTop = log.scrollHeight; };
-    const mk = (cls, src, xpx, hp) => { const d = document.createElement("div"); d.className = "actor " + cls.replace("foe", "enemy"); d.style.left = xpx + "px";
-      d.innerHTML = `<img src="${src}" alt="">${hp ? '<div class="hpb"><i style="width:100%"></i></div>' : ""}`; qs.appendChild(d); return d; };
+    const mk = (cls, src, xpx, hp) => { const d = document.createElement("div"); d.className = "actor " + cls; d.style.left = xpx + "px";
+      d.innerHTML = `${hp ? '<div class="hpb"><i style="width:100%"></i></div>' : ""}<img src="${src}" alt="">`; qs.appendChild(d); return d; };
     const pop = (el, txt, cls = "") => { const s = document.createElement("span"); s.className = "dmg " + cls; s.textContent = txt; el.appendChild(s); setTimeout(() => s.remove(), 900); };
     const W = () => qs.clientWidth;
     let heroes;
@@ -437,7 +507,7 @@ S.run = {
       const walkTimer = STATE.mode === "walk" && !reduce ? setInterval(() => heroes.forEach(h => h.hp > 0 && pose(h, h.f = h.f === "walk" ? "idle" : "walk")), 240) : null;
       heroes.forEach(h => h.el.classList.add(STATE.mode === "walk" ? "bob" : "glide"));
       const v = W() * .32, start = W() + 10, dist = start - stopX;
-      incoming.forEach(el => { el.dataset.x0 = parseFloat(el.style.left) - stopX + start; el.style.left = el.dataset.x0 + "px"; });
+      incoming.forEach((el, i) => el.dataset.x0 = parseFloat(el.style.left) - stopX + start);
       const old = [...qs.querySelectorAll(".actor.gone")].map(el => [el, parseFloat(el.style.left)]);
       const t0 = performance.now(), dur = reduce ? 1 : dist / v * 1000;
       await new Promise(done => { const f = now => { if (tk.dead) return done();
@@ -519,82 +589,93 @@ S.run = {
 S.reward = {
   title: "Reward", crumb: "The Restless Road: complete",
   body: () => `
+    <div class="victory">${["varg", "aurel", "ilse"].map(id => `<figure><img src="img/${P[id].img}-celebrate.webp" alt="${P[id].n} celebrating"><figcaption><b>${P[id].n}</b><br>${id === "varg" ? "+1 level ready · Morale 11/13 to click" : id === "aurel" ? "+1 level → Lv 9" : "unhurt"}</figcaption></figure>`).join("")}</div>
     <div class="two">
       <div class="box"><h3>Brought home</h3>
         <div class="kv"><span>Gold</span><span class="mono">247 (260 −15% +10%)</span></div>
         <div class="kv"><span>Goods</span><span>30 hops</span></div>
         <div class="kv"><span>Unknown</span><span>Stranger ★★ (recruit): a scarred deserter from the salt marsh</span></div></div>
-      <div class="box"><h3>The squad</h3>
-        <div class="row">${face("varg")}<span>Varg: +1 level (Lv 10 needs Comfort tier 2, capped)</span></div>
-        <div class="row">${face("aurel")}<span>Aurel: +1 level, Lv 9</span></div>
-        <div class="row">${face("ilse")}<span>Ilse: unhurt</span></div></div>
+      <div class="box"><h3>Skill XP</h3><p>🗡️ Single Weapon, 🏃 Athletics (Varg) · 🔥 Fire Magic, 📜 Lore (Aurel) · 🏹 Shooting, 🗝️ Roguery (Ilse)</p></div>
     </div>
     <div class="row" style="justify-content:flex-end"><a class="btn" href="#unknowns">Meet the Stranger</a><a class="btn go" href="#report">Base report →</a></div>`,
   notes: {
-    shows: ["Gold, goods and Unknowns the squad brought; level-ups; injuries."],
+    shows: ["The squad in their celebrate poses, with level-ups and injuries under each.", "Gold, goods and Unknowns brought home; skill XP from use (D-0298)."],
     do: ["Read. Optionally meet the Stranger now."],
     goes: ["Base report"],
     text: "Same lines as a list.",
   },
 };
 
+const REPORT = [
+  { who: "bram", where: "Mine", made: "22 stone, 8 iron", seed: ["Stubborn", "a cracked pick handle"], line: "Bram, your cracked pick handle held up for 22 stone and 8 iron, stubbornly." },
+  { who: "tamsin", where: "Farm", made: "6 apples, 3 flax", seed: ["Sullen", "rain all week"], line: "Tamsin's sullen mood sat under rain all week, and six apples and three flax still got picked." },
+  { who: "gorr", where: "Work Yard", made: "30 wood", seed: ["Strong", "a wasp nest in a stump"], line: "Gorr hauled thirty wood past a wasp nest in a stump, strong as ever." },
+  { who: null, where: "Mess Hall", made: "no meals", seed: ["the pot went cold"], line: "Nobody cooked, and the pot went cold." },
+  { who: "varg", where: "Smithy, Library, Farm (Ilse's slot)", made: "paused: away", seed: ["their empty bunks"], line: "Varg, Aurel, and Ilse are off on a quest, and their empty bunks are still made." },
+];
 S.report = {
   title: "Base report, week 14",
   body: () => `
-    <div class="scroll"><table class="tbl"><thead><tr><th></th><th>Who</th><th>Where</th><th>Made</th></tr></thead><tbody>
-      <tr><td>${face("bram")}</td><td>Bram</td><td>Mine</td><td>22 stone, 8 iron</td></tr>
-      <tr><td>${face("tamsin")}</td><td>Tamsin <span class="chip warn">captive</span></td><td>Farm</td><td>6 apples, 3 flax</td></tr>
-      <tr><td>${face("gorr")}</td><td>Gorr <span class="chip warn">captive</span></td><td>Work Yard</td><td>30 wood</td></tr>
-      <tr><td></td><td>nobody</td><td>Mess Hall</td><td><span class="chip warn">no meals</span></td></tr>
-    </tbody></table></div>
+    <div class="report">${REPORT.map(r => `<div class="rline">${r.who ? face(r.who) : '<span class="empty"></span>'}
+      <div><div><b>${r.who ? P[r.who].n : "Nobody"}</b> · ${r.where} · ${r.made}</div><p class="flav">${r.line}</p>
+      <div class="row">${r.seed.map(s => `<span class="chip seed">${s}</span>`).join("")}</div></div></div>`).join("")}</div>
+    <p class="note">The grey chips are the engine's seeds (a trait, a dealt detail); one cheap AI call writes all lines from them. Without the AI, only the plain first line shows. These lines are from a Claude Haiku stand-in.</p>
     <div class="two">
       <div class="box"><h3>Consumed</h3><p>Food 6 of 20 <span class="chip warn">short</span> · Drink 0 of 10 <span class="chip warn">short</span> · Hygiene 6 of 6</p></div>
       <div class="box"><h3>So</h3><p>Morale 34 → 27. Level cap holds at Lv 9. Prestige +4.</p><a class="btn" href="#needs">See needs</a></div>
     </div>
-    <div class="row" style="justify-content:flex-end"><a class="btn go" href="#jobs">Plan week 15 →</a></div>`,
+    <div class="row" style="justify-content:flex-end"><a class="btn go" href="#board">Plan week 15 →</a></div>`,
   notes: {
-    shows: ["What each worker made, what the base consumed, and what that did to Morale, Terror, Prestige and the level cap."],
+    shows: ["What each worker made, with one AI flavor line seeded by the engine (D-0309: AI calls as in v4).", "What the base consumed and what that did to Morale, Prestige and the level cap."],
     do: ["Read, then plan the next week."],
-    goes: ["Job board (next week)", "Needs"],
-    text: "This table as lines: Bram mines 22 stone, 8 iron.",
+    goes: ["Quest board (next week)", "Needs"],
+    text: "The same lines: Bram, Mine: 22 stone, 8 iron. Then the flavor line.",
   },
 };
 
 S.roster = {
   title: "Roster", crumb: `<a href="#base">Base</a> › Roster`,
   body: () => `
-    <div class="scroll"><table class="tbl"><thead><tr><th></th><th>Who</th><th>Lv</th><th>Power</th><th>Skills</th><th>This week</th><th>Injuries</th></tr></thead><tbody>
-      ${ids.map(id => { const p = P[id]; return `<tr><td>${face(id)}</td><td>${p.merc ? `<a href="#merc" style="color:var(--ink);font-weight:600">${p.n}</a> ${stars(p.star)}` : `${p.n} <span class="chip warn">captive</span>`}</td><td class="num">${p.lv}</td><td class="num">${p.power || "–"}</td><td>${Object.entries(p.sk).map(([k, v]) => k + " " + v).join(" · ")}</td><td>${STATE.as[id]}</td><td>${p.inj ? `<span class="chip warn">${p.inj}/3</span>` : ""}</td></tr>`; }).join("")}
+    <div class="scroll"><table class="tbl"><thead><tr><th></th><th>Who</th><th>Lv</th><th>Power</th><th>Battle</th><th>Best skills</th><th>Job</th><th></th></tr></thead><tbody>
+      ${ids.map(id => { const p = P[id], b = p.battle?.[0]; return `<tr><td>${face(id)}</td><td>${p.merc ? `<a href="#merc" style="color:var(--ink);font-weight:600">${p.n}</a> ${stars(p.star)}` : `${p.n} <span class="chip warn">captive</span>`}</td><td class="num">${p.lv}</td><td class="num">${p.power || "–"}</td>
+        <td>${b ? `<span class="skc">${SKILL_ICON[b.s]} ${b.s} ${stars(b.st)} <b>${b.lv}</b></span>` : "–"}</td><td><div class="skrow">${topSk(id)}</div></td><td>${STATE.job[id]}${STATE.away.has(id) ? ' <span class="chip gold">away</span>' : ""}</td><td>${p.inj ? `<span class="chip warn">🩹 ${p.inj}/3</span>` : ""}</td></tr>`; }).join("")}
     </tbody></table></div>`,
   notes: {
-    shows: ["Every merc and captive: level, Power, skills, this week's job, injuries."],
+    shows: ["Every merc and captive: level, Power, battle skill, best work skills with stars and levels, standing job, injuries."],
     do: ["Compare and sort; open a merc."],
-    goes: ["Merc sheet"],
+    goes: ["Merc card"],
     text: "`roster` prints the table.",
   },
 };
 
 S.merc = {
-  title: "Merc sheet: Varg", crumb: `<a href="#roster">Roster</a> › Varg`,
-  body: () => { const p = P.varg; return `
-    <div class="two">
-      <div class="box"><img class="splashimg" src="img/wolf-splash.webp" alt="Varg, splash art"></div>
-      <div class="box"><div class="row">${face("varg")}<h2>Varg ${stars(p.star)}</h2></div>
-        <p class="note">${p.bio}</p>
-        <div class="kv"><span>Level</span><span class="mono">9 (cap 9)</span></div>
-        <div class="kv"><span>Power</span><span class="mono">${p.power}</span></div>
-        <div class="kv"><span>HP · Dodge</span><span class="mono">140 · 5%</span></div>
-        <h3>Abilities (locked)</h3>${p.ab.map(a => `<p>${a}</p>`).join("")}
-        <h3>Skills</h3><p>${Object.entries(p.sk).map(([k, v]) => k + " " + v).join(" · ")}</p>
-        <h3>Traits</h3><div class="row">${p.traits.map(t => `<span class="chip">${t}</span>`).join("")}</div>
-        <h3>Gear (kit)</h3><p>${p.kit} · locker 1 of 4</p>
-        <h3>Poses</h3><div class="row">${["idle", "walk", "attack", "hurt", "celebrate"].map(x => `<img src="img/wolf-${x}.webp" alt="${x}" style="height:70px;width:auto">`).join("")}</div></div>
+  title: "Merc card: Varg", crumb: `<a href="#roster">Roster</a> › Varg`,
+  body: () => { const p = P.varg, pct = v => { const d = v - 10; return (d > 0 ? "+" : d < 0 ? "−" : "±") + Math.abs(d) + "%"; };
+    const eff = { STR: "damage", DEX: "attack speed", CON: "HP", INT: "XP", CHA: "quest gold" };
+    const work = Object.entries(p.sk).sort((a, b) => b[1][0] - a[1][0]);
+    return `
+    <div class="mcard">
+      <div class="box"><img class="splashimg" src="img/wolf-splash.webp" alt="Varg, splash art">
+        <div class="row">${["idle", "walk", "attack", "hurt", "celebrate"].map(x => `<img src="img/wolf-${x}.webp" alt="${x}" title="${x}" style="height:64px;width:auto">`).join("")}</div></div>
+      <div class="box">
+        <div class="mhead"><img class="face big" src="img/wolf-face.webp" alt=""><div><h2>Varg ${stars(p.star)}</h2><p class="note">Lv ${p.lv} · ${p.bio}</p></div></div>
+        <div class="kv"><span>XP</span><span class="row"><span class="bar" style="width:120px"><i style="width:100%"></i></span> full <button class="btn" type="button" disabled>Level up</button> <span class="chip warn">needs Morale 13 (has 11)</span></span></div>
+        <div class="kv"><span>HP · Wage · Morale</span><span class="mono">${p.hp} · ${p.wage}g/wk · ${p.morale[0]}/${p.morale[1]}</span></div>
+        <h3>Attributes</h3><div class="attrs">${Object.entries(p.attr).map(([a, v]) => `<div><span>${ATTR_ICON[a]} ${a}</span><b class="mono">${v}</b><small>${pct(v)} ${eff[a]}</small></div>`).join("")}</div>
+        <h3>Battle</h3>${p.battle.map(b => `<div class="bsk"><div class="row" style="justify-content:space-between"><span><b>${SKILL_ICON[b.s]} ${b.s}</b> ${stars(b.st)}</span><span class="mono">Lv ${b.lv} / cap ${cap(b.st)}</span></div>
+          <div><b>${b.ab}</b> · ${b.what}</div><div class="row">${b.mods.map(m => `<span class="chip">${m}</span>`).join("")}</div></div>`).join("")}
+        <h3>Skills</h3><div class="scroll"><table class="tbl"><thead><tr><th>Skill</th><th></th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th></tr></thead><tbody>
+          ${work.map(([s, [st, lv]]) => `<tr><td>${SKILL_ICON[s]} ${s}</td><td><span class="chip">${COMMON.includes(s) ? "common" : "specific"}</span></td><td>${stars(st)}</td><td class="num">${lv}</td><td class="num">${cap(st)}</td><td>${ATTR_ICON[SK_ATTR[s]]} ${SK_ATTR[s]}</td></tr>`).join("")}
+        </tbody></table></div>
+        <h3>Traits</h3><div class="traits">${p.traits.map(([i, n, k, e]) => `<span class="trait" title="${k}"><b>${i} ${n}</b><small>${k}${e ? " · " + e : ""}</small></span>`).join("")}</div>
+        <h3>Gear · room</h3><p>${p.kit} · locker 1 of 4</p><p>${p.room}</p>
+      </div>
     </div>`; },
   notes: {
-    shows: ["Splash, short backstory, level, Power, two locked abilities with mods, skills, traits, gear kit and locker, injuries.", "Art from E-0037's sheet (one call: splash and five poses)."],
-    do: ["Swap gear from the locker. Read."],
-    goes: ["Back to Roster"],
-    text: "`merc varg` prints the sheet.",
+    shows: ["Splash and battle poses; name, star, level, backstory.", "XP and the Level up click, gated by Morale (D-0298).", "HP, wage, Morale; five attributes with their small effects.", "Battle skills: star, level, cap, the ability and its mods. Work skills: common or specific, star, level, cap (4 a star + 1), attribute.", "Traits by kind, each with an icon (v4's emoji); gear kit; room and relic."],
+    do: ["Level up when Morale allows. Swap gear from the locker."],
+    goes: ["Back to Roster", "Room → Dormitory"],
+    text: "`merc varg` prints the card.",
   },
 };
 
@@ -643,19 +724,45 @@ S.stock = {
   body: () => `
     <div class="row"><span class="chip gold">Goods</span><span class="chip">Relics</span><span class="chip">Gear</span></div>
     <div class="scroll"><table class="tbl"><thead><tr><th>Good</th><th>Stock</th><th>Made / wk</th><th>Used / wk</th><th>Made at</th></tr></thead><tbody>
-      <tr><td>Wood</td><td class="num">84</td><td class="num">30</td><td class="num">12</td><td>Work Yard</td></tr>
-      <tr><td>Stone</td><td class="num">61</td><td class="num">22</td><td class="num">0</td><td>Mine</td></tr>
-      <tr><td>Iron</td><td class="num">19</td><td class="num">8</td><td class="num">6</td><td>Mine</td></tr>
-      <tr><td>Apples</td><td class="num">0</td><td class="num">6</td><td class="num">6</td><td>Farm</td></tr>
-      <tr><td>Hops</td><td class="num">30</td><td class="num">0</td><td class="num">0</td><td>quest drop</td></tr>
+      <tr><td>🪵 Wood</td><td class="num">84</td><td class="num">30</td><td class="num">12</td><td>Work Yard</td></tr>
+      <tr><td>🪨 Stone</td><td class="num">61</td><td class="num">22</td><td class="num">0</td><td>Mine</td></tr>
+      <tr><td>⛓️ Iron</td><td class="num">19</td><td class="num">8</td><td class="num">6</td><td>Mine</td></tr>
+      <tr><td>🍎 Apples</td><td class="num">0</td><td class="num">6</td><td class="num">6</td><td>Farm</td></tr>
+      <tr><td>🌾 Hops</td><td class="num">30</td><td class="num">0</td><td class="num">0</td><td>quest drop</td></tr>
     </tbody></table></div>
-    <div class="box"><h3>Relics (tab)</h3><p>Lucky Charm ★ · in Room 1 · Iron Saint's Finger ★★ · in Smithy · Cracked Lantern ★ · free</p></div>
-    <div class="box"><h3>Market</h3><p class="note">Buy goods at a markup; sell relics and captives only (D-0301, D-0305).</p></div>`,
+    <div class="box"><h3>Relics (tab)</h3><p>🍀 Lucky Charm ★ · in Room 1 · 🦴 Iron Saint's Finger ★★ · in Smithy · 🏮 Cracked Lantern ★ · free</p></div>
+    <div class="row"><a class="btn" href="#market">Market</a></div>`,
   notes: {
     shows: ["Goods with stock, made and used per week, and where made; relics and where they sit; gear."],
-    do: ["Read flows; buy at the Market; sell relics."],
-    goes: ["A building's card", "Unknowns"],
-    text: "`stock`, `stock relics`, `buy hops 10`.",
+    do: ["Read flows."],
+    goes: ["A building's card", "Market", "Unknowns"],
+    text: "`stock`, `stock relics`.",
+  },
+};
+
+S.market = {
+  title: "Market", crumb: `<a href="#base">Base</a> › Market`,
+  body: () => `
+    <div class="two">
+      <div class="box"><div class="kv"><span>Trader</span><span class="row"><span class="empty"></span> none · <span class="chip warn">prices +40%</span></span></div>
+        <p class="note">A Trader (🤝 Negotiation) on the Market's job lowers the markup. Goods are dear here on purpose: quests drop them cheaper (D-0305).</p></div>
+      <div class="box"><div class="kv"><span>Gold</span><span class="mono">1,240</span></div><div class="kv"><span>This week's stall</span><span>6 goods, restocks weekly</span></div></div>
+    </div>
+    <div class="box scroll"><h3>Buy goods</h3><table class="tbl"><thead><tr><th>Good</th><th>On the stall</th><th>Price each</th><th>You have</th><th>Buy</th></tr></thead><tbody>
+      ${[["🍎 Apples", 40, 3, 0], ["🍞 Bread", 20, 6, 0], ["🍺 Ale", 15, 9, 0], ["⛓️ Iron", 30, 7, 19], ["🫒 Oil", 10, 12, 2], ["🌱 Flax", 25, 4, 3]].map(([g, n, p, h], i) =>
+        `<tr><td>${g}</td><td class="num">${n}</td><td class="num">${p}g</td><td class="num">${h}</td><td><span class="row"><input type="number" min="0" max="${n}" value="${i < 2 ? 10 : 0}" id="buy-${i}" style="width:64px" aria-label="Amount of ${g}"> <button class="btn" type="button">Buy</button></span></td></tr>`).join("")}
+    </tbody></table></div>
+    <div class="box scroll"><h3>Sell</h3><table class="tbl"><thead><tr><th>Item</th><th>Kind</th><th>Price</th><th></th></tr></thead><tbody>
+      <tr><td>🏮 Cracked Lantern ★</td><td>relic (free)</td><td class="num">45g</td><td><button class="btn" type="button">Sell</button></td></tr>
+      <tr><td>Unidentified relic ★: a rusted box from the drowned chapel</td><td>Unknown, sells at floor</td><td class="num">60g</td><td><button class="btn" type="button">Sell</button></td></tr>
+      <tr><td>${face("tamsin")} Tamsin</td><td>captive</td><td class="num">110g</td><td><button class="btn" type="button">Sell</button></td></tr>
+    </tbody></table><p class="note">Only relics and captives sell (D-0301); goods never sell.</p></div>`,
+  notes: {
+    shows: ["The week's stall of goods with prices, the Trader slot and its markup.", "What you can sell: relics, Unknowns at their floor, captives."],
+    do: ["Buy goods (a seed good for a new yield, or a shortfall). Sell relics and captives."],
+    goes: ["Stock", "Base"],
+    text: "`market`; `buy apples 10`; `sell lantern`.",
+    open: ["Does the stall show everything, or a weekly random few (drawn as 6 a week)?"],
   },
 };
 
@@ -673,7 +780,7 @@ S.research = {
   },
 };
 
-const ORDER = [["map", "Map"], ["jobs", "Job board", 1], ["board", "Quest board", 1], ["base", "Base grid", 1], ["run", "Quest run", 1], ["reward", "Reward", 1], ["report", "Base report", 1], "|", ["building", "Building card"], ["dorm", "Dormitory"], ["cells", "Captive Quarters"], ["roster", "Roster"], ["merc", "Merc sheet"], ["unknowns", "Unknowns"], ["needs", "Needs"], ["stock", "Stock"], ["research", "Research"]];
+const ORDER = [["map", "Map"], ["board", "Quest board", 1], ["base", "Base grid", 1], ["run", "Quest run", 1], ["reward", "Reward", 1], ["report", "Base report", 1], "|", ["jobs", "Job board"], ["building", "Building card"], ["dorm", "Dormitory"], ["cells", "Captive Quarters"], ["roster", "Roster"], ["merc", "Merc card"], ["unknowns", "Unknowns"], ["needs", "Needs"], ["stock", "Stock"], ["market", "Market"], ["research", "Research"]];
 const picker = document.getElementById("picker");
 picker.innerHTML = ORDER.map(o => o === "|" ? `<span class="sep"></span>` : `<a href="#${o[0]}" data-k="${o[0]}" class="${o[2] ? "flow" : ""}">${o[1]}</a>`).join("");
 document.getElementById("gamebar").innerHTML = [["Week", "14"], ["Gold", "1,240"], ["Prestige", "38"], ["Morale", "27"], ["Terror", "12"], ["Level cap", "Lv 9"]]
