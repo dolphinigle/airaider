@@ -773,6 +773,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **The Museum displays the company's history,** with a Curator (Lore) and costly toggles.
 - Claude's draft, on the ledger page: the Library, Armory, Garden, Guild Hall and Salon lose their relic tiers to workers or plain upgrades (Library: Scribes and an Archivist; Armory: a second Maintainer; Guild Hall: two Stewards, Leadership; Garden: upgrade-heavy, no worker; Salon tier 4: no slot). The workshop and gatherer tiers carry yields, recipes and toggles; workers come from the worker branch.
 
+**Each Prestige building gets a unique bonus** (designer, 2026-11-01: "since the prestige buildings are now kinda \"unified\", lets make each slightly unique. for example, library give extra prestige based on number of prestige spent. armory is based on the average quality of the merc's gears. guild hall is based on number of quests done by the company. what do you think? these bonuses should be noticable, soft-capped, but not the biggest one, eg maybe 20% of the total prestige of the building"):
+- **Each Prestige building adds bonus Prestige from one company stat:** noticeable and soft-capped, about 20% of the building's total Prestige, never its biggest source.
+- **Library:** Prestige spent. **Armory:** the average quality of the mercs' gear. **Guild Hall:** quests completed.
+- Claude's draft, for the designer's ruling: **Colosseum:** the total level of the company's captives; **Salon:** the mercs' average Morale; **Museum:** distinct relics ever found (a codex, kept after selling); **Garden:** distinct goods produced each week; **Zoo:** distinct foe types defeated (a bestiary). Soft cap: bonus = 20% of the building's maximum × x / (x + k), with k the stat's value at about week 120 (half the bonus by mid-game).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
