@@ -921,6 +921,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Building materials are a rough guide, not a fixed rule** (designer, 2026-11-01: \"add clay to T3. btw make sure the ai understand these arent DEAD SET. for example, for upgrading laboratory at higher tiers you probably want glassworks. this is just for rough idea what the tier reqs look like\"). The ladder: wood T1; planks and stone T2; iron and clay T3; steel and glassware T4. It shows roughly what each tier's building costs look like. It is not a rule: each building's upgrades take whatever goods suit it (a Laboratory's upper tiers want glassware), and whoever sets costs (the balancer, or Claude later) picks per building.
 
+**Last production drafts confirmed** (designer, 2026-11-01: \"(1) yes. (2) yes. (3) sure. -- wait u right lets do magic workshops now. room and cell count is balancer job.\"). The Alchemy Lab makes dye (flowers + salt); the Workshop makes rope from flax; the Training Pit keeps its name. Room and cell counts are the balancer's.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

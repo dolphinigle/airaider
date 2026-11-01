@@ -230,7 +230,7 @@ const GATHER = [
 // Workshops: [good, recipes (alternatives), note, flagged]
 const MAKE = [
   ["Workshop", "Crafting · wood", [
-    ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
+    ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]]], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
     ["games", [["planks"], ["parchment"]], "dice or cards"],
     ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt"], ["clay", [["stone"]]], ["pottery", [["clay"]], "fired jugs, jars and dishes"]]],
   ["Tailor", "Tailoring · cloth", [
@@ -247,7 +247,7 @@ const MAKE = [
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["oil", [["flowers"], ["fish"]], "pressed from flowers or rendered from fish"],
     ["soap", [["oil", "flowers"]]],
-    ["dye", [["flowers", "salt"]], "maker: Claude's draft", true],
+    ["dye", [["flowers", "salt"]]],
     ["salve", [["herbs", "oil"]], "rubbed on"],
     ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"],
     ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
@@ -390,7 +390,7 @@ const BUILDINGS = [
     ["War Room", "settled", null, [], "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption.", [["s", "Reward targeting (pick gold, relic, captive or material)", 2]], "", "Scouting by region is after v5."],
     ["Inn", "settled", job("Recruiter", "Leadership", 1), [], "Recruits each week. Output raises their quality, not their number.", [["t", "Hearth", 2, ["wood"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Fine Rooms", 4, ["feast"]]], "", ""],
     ["Training Ground", "settled", [job("Trainer", "Leadership", 1), job("Trainee", "any merc", 2)], [], "XP for the mercs in the Trainee Job; the trainers' output sets how much.", [["s", "Trainee slot 2", 2], ["t", "Manuals", 2, ["parchment"]], ["t", "Armed Drills", 3, ["practice weapons"]], ["t", "Steel Drills", 4, ["steel tools"]]], "", ""],
-    ["Training Pit", "settled", [job("Trainer", "Intimidation", 1), job("Trainee", "any captive", 2)], [], "The captives' training ground: XP for the captives in the Trainee Job.", [["s", "Trainee slot 2", 2], ["t", "Ropes", 2, ["rope"]], ["t", "Cage Fights", 3, ["cages"]], ["t", "Beast Bouts", 4, ["beasts"]]], "", "Name is Claude's draft."],
+    ["Training Pit", "settled", [job("Trainer", "Intimidation", 1), job("Trainee", "any captive", 2)], [], "The captives' training ground: XP for the captives in the Trainee Job.", [["s", "Trainee slot 2", 2], ["t", "Ropes", 2, ["rope"]], ["t", "Cage Fights", 3, ["cages"]], ["t", "Beast Bouts", 4, ["beasts"]]], "", ""],
     ["Market", "settled", job("Trader", "Negotiation", 1), [], "Buy recruit, material, captive and relic tickets. Output raises the quality of wares, never a discount. Selling relics, captives and gear always works.", [["t", "Awnings", 2, ["linen"]], ["t", "Scales", 3, ["iron tools"]], ["t", "Display Cases", 4, ["glassware"]]], "", ""],
   ]],
 ];
@@ -588,7 +588,6 @@ const untiered = [...goods.keys()].filter(g => !GOOD_TIER[g]);
 const lateIn = [...goods.values()].flatMap(x => x.recipes.flatMap(r => r.filter(i => GOOD_TIER[i] > GOOD_TIER[x.name]).map(i => `${x.name} needs ${i} (T${GOOD_TIER[i]})`)));
 pts.push({ok: !untiered.length && !lateIn.length, text: untiered.length ? "Goods without a tier: " + untiered.join(", ") : lateIn.length ? "An input comes later than its good: " + lateIn.join("; ") : "Every good has an approximate tier, and no recipe needs a later-tier input.", goods: untiered});
 pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join("; ") : "Tier rule holds: every Prestige toggle consumes goods of its own tier or lower.", goods: []});
-pts.push({text: "Maker is Claude's draft (Alchemy Lab).", goods: ["dye"]});
 pts.push({text: "Prestige-only goods: no need uses them.", goods: prestigeOnly});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
 if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
