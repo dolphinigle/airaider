@@ -35,6 +35,11 @@ Claude's high-level proposal, ruled point by point (designer, 2026-11-01):
 - **No "???" nodes for now** (designer: "no need the ??? for now."). The card shows the difficulty, the foes' battle mods, each check's skill, the drops and the length.
 - **A quest resolves on its own, one event after another** (designer, 2026-11-01: "unlike v4 we really dont want player to needing clicking anything on watching ques.t it should just resolve one by eon"). Nothing in a quest waits for a click. Claude's reading, to confirm: Retreat stays an optional button the player may press at any time (D-0289; "if u are stubborn and did not retreat after 3 injrueis thats on you"), never a prompt.
 
+**Retreat, drops and healing** (designer, 2026-11-01, on Claude's open points):
+- **Retreat is an optional button, pressable at any time** ("best is yes").
+- **Drops sit on nodes along the line, so a retreat keeps what was found** ("ideally yes").
+- **HP heals fully at the base; injuries stay until treated, as in v4** ("hp heal fully at base. injury stays, like in v4. needs to heal it through infirmary Patient job (i think we forgot to add this. add it to the infirmary building. the chance of healing depends on the doctor skill, or rather, the healing work points required. higher level requires higher work points. im thinking its best to have a separte building for this, eg surgery or something)", then "actually nvm no separate, just keep it same as infirmary for now its too niche use case", "just add patient job to it."). **The Infirmary gets a Patient Job:** an injured merc in it is treated; each injury needs work points, more for a higher-level merc, filled by the Doctor's output (D-0302's work points). No separate Surgery building. Claude's draft: Patient max 2, like the Training Ground's Trainees; one injury healed at a time, the worst first; the work-point curve is the balancer's.
+
 ## Consequences
 
 - D-0301's "no quest jumpstart for production" is reversed for raw gatherables' yield upgrades.

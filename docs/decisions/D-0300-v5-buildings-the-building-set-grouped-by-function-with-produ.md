@@ -342,7 +342,7 @@ Poppy also feeds captives' Keep (laudanum), so Medicine and Terror share a chain
 | 5 (postgame) | luxury versions | to be designed | to be designed |
 
 - **Tier 2 keeps Bandages, Salve and Splints** (designer: "keep splints in tier 2 too.").
-- **The Infirmary doubles as the building that heals mercs' injuries.**
+- **The Infirmary doubles as the building that heals mercs' injuries.** It does so through a **Patient Job** (D-0305, designer 2026-11-01): the Doctor's work points fill each injury's requirement, which grows with the merc's level.
 - **Healing scrolls are Holy magic's home job,** as the Icemaker is Ice's. Their parchment comes from the Workshop (designer: "just workshop will do").
 
 Claude's draft, for the designer's ruling: **the Entertainment tiers**, with a **Revel Hall** as Entertainment's room (replacing the Tavern's old Performance role).
