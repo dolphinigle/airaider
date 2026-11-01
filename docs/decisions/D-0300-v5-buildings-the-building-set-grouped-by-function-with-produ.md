@@ -875,6 +875,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Housing has only slot upgrades** (designer, 2026-11-01: \"for now dormitory and captive quarters should not have any other upgrades. just slot count.\"). The Dormitory and Captive Quarters have no Job, no consumption and no effectiveness upgrades (an exception to D-0303's default); their upgrades are rooms or cells (the fort's caps) and the room-relic upgrade. The counts are the balancer's.
 
+**Unlock order follows first use** (designer, 2026-11-01, on Claude's review that the Pasture, Mine, Workshop, Alchemy Lab, Kitchen and the Smithy's iron do nothing at tier 1 and the magic workshops' inputs are tier 3–4: \"(1) agree but thats basically just a prestige research \"tree\" unlock sequence or something. same for magic workshops.\"). A building comes in the research sequence around the tier its output is first used: the Pasture, Mine, Workshop, Alchemy Lab and Kitchen around tier 2, iron production around tier 3, the magic workshops around tier 4. This is the research tree's order, not a new rule.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
