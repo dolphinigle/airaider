@@ -78,6 +78,10 @@ The designer: "instead of downed pose, the last pose should be a WORKING pose i 
 
 The working pose drew cleanly at every quality (the anvil cuts with its cell). Low stays close: high has cleaner lines and finer detail (fur, chain), medium sits between. Samples: `samples/run4-closeup-low-medium-high.jpg`, `samples/run4-grid-working-pose-low.jpg`. D-0209 keeps game images at low; medium and high were the designer's look.
 
+## Run 5: the mock's four heroes on the D-0319 sheet
+
+`node gen3.mjs wolf|lion|archer|boar` (2048x1024, low, the working pose per hero's best work skill: Smithing at an anvil, Lore reading a tome, Nature cutting herbs into a basket, Mining with a pickaxe). $0.0060–0.0061 each, $0.024 in all; all four clean on the first try, cut with `cut.py grid <sheet> <prefix> work`. Icons: `face2.py` crops a tight square on the splash's face, ears may clip, a little shoulder, keyed onto a warm gradient, after Live A Hero's unit icons (designer: "for crops look at live a hero crop, those are good"; the search found no reference image, so the crop follows the game's look as remembered). Samples: `samples/run5-d319-four-heroes.jpg`, `samples/run5-icons-live-a-hero-crop.jpg`.
+
 ## Next
 
 Optional. The follow-up it suggests.
