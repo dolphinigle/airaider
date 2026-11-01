@@ -927,6 +927,12 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **The Comfort ladder is obsolete** (designer, 2026-11-01: \"comfort ladder is obsoolete i think? verify, then if so remove.\"). Claude verified it: Comfort is Morale (D-0298); the ladder's steps are the need tiers (each enough for Lv 9/14/18/20); new needs and goods unlock through Prestige, Anno-style. The item is removed from NOW.md, and D-0291's open \"Comfort ladder\" is answered here.
 
+**Small points closed by Claude** (designer, 2026-11-01: "all the small points are up to u. unique bnus for salon/zoo is deferred for during playtesting and we got hit by a good idea."):
+- **Magic workshop names:** Icehouse, Shrine, Ritual Site, Laboratory stand; the Incinerator is renamed the **Pyre** (fits the setting better).
+- **Rope** stays a Workshop good (from flax); **soap and dye** stay Alchemy Lab goods.
+- **Obedience collars** are dropped: no good uses them (Discipline runs on rope and the Torture Chamber).
+- **The Salon's and the Zoo's unique bonuses** wait for playtesting.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
