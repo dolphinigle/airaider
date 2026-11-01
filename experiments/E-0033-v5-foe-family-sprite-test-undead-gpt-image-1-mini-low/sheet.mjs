@@ -1,0 +1,41 @@
+// E-0033: v5 foe family sprites, one normal and one boss sheet per family (D-0310), on gpt-image-1-mini low (D-0209).
+// v4's sprite method (D-0210): one prompt, three dictated poses, magenta background, cut apart by v4/tools/sprites/split.py.
+//   node sheet.mjs <key[,key…]>   → raw/<key>-sheet.png, samples/<key>-idle|attack|hurt.png; prints the API's usage and cost
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
+const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
+const MODEL = 'gpt-image-1-mini', QUALITY = 'low', SIZE = '1536x1024';
+const fguard = 'braced against the impact from the right, knees bent, leaning slightly back';
+
+// drawn facing right like v4's sheets; the game mirrors foes
+const FOE = {
+  'undead': { who: 'a gaunt skeleton warrior in rusted chainmail scraps with a notched sword and a cracked round shield, faint cold glow in its eye sockets',
+    attack: 'lunging forward to the right, slashing the notched sword out ahead with motion streaks',
+    defend: `the cracked round shield raised in front of the skull, sword held low behind it, ${fguard}` },
+  'undead-boss': { who: 'a towering lich king in rotted royal robes with a rusted crown, a skeletal face with burning pale eyes, holding a tall bone staff topped with a glowing skull; drawn a little smaller than the panel so the staff fits',
+    attack: 'casting forward to the right: the bone staff thrust out ahead, a burst of pale cold magic pouring from the skull toward the right, robes blown back',
+    defend: `the bone staff held across the body in both skeletal hands like a ward, a faint pale shimmer before it, ${fguard}` },
+};
+
+async function one(key) {
+  const m = FOE[key];
+  const prompt = `A character pose sheet for a 2D side-view turn-based dungeon RPG, in the art style of Darkest Dungeon: heavy black ink outlines, gothic hand-painted look, muted desaturated colors, deep shadows, grim mood. The picture is split into three equal side-by-side panels by two thin straight vertical pure white lines running the full height; no other lines, no frames or borders around the panels or the picture. The SAME character is drawn once in each panel, identical design in all three (same face, armor, clothing, colors, weapon, proportions and scale), all facing right, whole body visible head to feet, feet on the same baseline. Each figure stays completely inside its own panel with a margin of magenta all around it; weapons, streaks and sparks stop short of the panel lines and never cross them; draw the character small, about two thirds of the panel's height, so the widest pose (the attack) fits its panel with room to spare, and use that same scale in all three panels. The character: ${m.who}.
+LEFT panel, IDLE: standing in a ready combat stance, weapon held ready.
+MIDDLE panel, ATTACK: ${m.attack}.
+RIGHT panel, DEFEND: ${m.defend}.
+Background: flat solid pure magenta (#FF00FF) everywhere, no ground line, no cast shadow under the feet, no text, no labels, no frames. Each figure fully solid and opaque. Motion streaks and impact sparks are white or pale yellow only, never pink or magenta.`;
+  const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
+    body: JSON.stringify({ model: MODEL, prompt, size: SIZE, quality: QUALITY, background: 'opaque', n: 1 }) });
+  const j = await r.json();
+  if (!j.data) { console.error('FAIL', key, r.status, JSON.stringify(j).slice(0, 300)); return; }
+  for (const d of ['raw', 'samples']) fs.mkdirSync(path.join(here, d), { recursive: true });
+  const sheet = path.join(here, 'raw', `${key}-sheet.png`);
+  fs.writeFileSync(sheet, Buffer.from(j.data[0].b64_json, 'base64'));
+  const px = execFileSync('python3', [path.resolve(here, '../../v4/tools/sprites/split.py'), sheet, path.join(here, 'samples', key)]).toString().trim();
+  console.log('ok', key, MODEL, QUALITY, SIZE, 'usage', JSON.stringify(j.usage), 'sizes', px);
+}
+for (const k of process.argv[2].split(',')) await one(k);
