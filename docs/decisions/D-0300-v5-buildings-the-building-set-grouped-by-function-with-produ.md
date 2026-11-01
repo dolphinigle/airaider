@@ -813,6 +813,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Fewer Prestige slots** (designer, 2026-11-01: "ok i think in general tehs lots for prestige buildings should be less. i propose: library 2, colosseum 3, salon 2, armory 1, museum 1, garden 1, zoo 1, guild hall 1."). Slots: Library 2, Colosseum 3, Salon 2, Armory 1, Museum 1, Garden 1, Zoo 1, Guild Hall 1 (12 in all, replacing the table above). Claude's placement: the first slot at tier 1, a second at tier 3, the Colosseum's third at tier 2.
 
+**The Magic Workshop splits into one workshop per magic** (designer, 2026-11-01: "btw with this \"one relic per building\" split, i think u need to split the magic workshop into individual workshops for each magic."). Claude's draft names, Jobs and toggles (each workshop makes one good, unlimited Job slots): **Icehouse** (Ice-binder, Frost: ice; Sawdust Packing (wood) T2, Salt Brine (salt) T4); **Chapel** (Priest, Holy: healing scrolls; Incense (herbs) T2, Holy Water (glassware) T3); **Dark Sanctum** (Warlock, Dark: obedience collars; Black Candles (oil) T2, Focus Gems (gems) T4); **Kiln** (Pyromancer, Fire: fire stones; Coal Bed (coal) T2, Bellows (iron tools) T3); **Storm Tower** (Stormcaller, Lightning: strong fertilizer; Lightning Rods (iron) T2, Copper Coils (steel tools) T3). The Magic Workshop's open name is settled by the split.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

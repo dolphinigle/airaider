@@ -258,7 +258,11 @@ const MAKE = [
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs", "water"]]], ["sweet drinks", [["milk", "juice"], ["honey", "juice"], ["herbal drinks", "honey"], ["herbal drinks", "milk"]]],
     ["beer", [["grain", "woodenware"]], "Brewery upgrade; tableware is the barrel"], ["wine", [["fruit", "woodenware"]], "Brewery upgrade; tableware is the barrel"],
     ["gruel", [["grain", "water"]]]]],
-  ["Magic Workshop", "magic slots · name open", [["ice", [["water"]], "an Ice magic slot"], ["healing scrolls", [["parchment"]], "a Holy magic slot"], ["obedience collars", [["leather"]], "a Dark magic slot; leather is Claude's draft", true], ["fire stones", [["stones"]], "a Fire magic slot"], ["strong fertilizer", [["fertilizer"]], "a Lightning magic slot"]]],
+  ["Icehouse", "Frost magic", [["ice", [["water"]]]]],
+  ["Chapel", "Holy magic", [["healing scrolls", [["parchment"]]]]],
+  ["Dark Sanctum", "Dark magic", [["obedience collars", [["leather"]], "leather is Claude's draft", true]]],
+  ["Kiln", "Fire magic", [["fire stones", [["stones"]]]]],
+  ["Storm Tower", "Lightning magic", [["strong fertilizer", [["fertilizer"]]]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -337,7 +341,7 @@ const BUILDINGS = [
     ["Mine", "draft", job("Miner", "Mining", 0), ["iron ore"], "",
       [["y", "coal", 2], ["y", "stones", 4], ["y", "salt", 4], ["y", "gems", 4], ["t", "Pit Props", 2, ["wood"]], ["t", "Lamps", 3, ["oil"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Uncapped output: unlimited Job slots. Claude's draft: each recipe and toggle is its own upgrade. Tools are the general productivity sink.", [
+  ["Workshops", "Uncapped output: unlimited Job slots. Claude's draft: each recipe and toggle is its own upgrade. Tools are the general productivity sink. The five magic workshops (one per magic, split from the Magic Workshop) each make one good.", [
     ["Workshop", "draft", job("Carpenter", "Crafting", 0), ["rope"], "",
       [["y", "woodenware", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["t", "Varnish", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "draft", job("Tailor", "Tailoring", 0), ["linen"], "",
@@ -348,8 +352,11 @@ const BUILDINGS = [
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "draft", job("Cook", "Cooking", 0), ["gruel"], "",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "dairy products", 3], ["y", "meal", 3], ["y", "herbal drinks", 3], ["y", "sweet drinks", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "fine meal", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["ice"]]], "", ""],
-    ["Magic Workshop", "draft", job("Mage", "any magic; the mage's magic sets the good", 0), ["ice"], "Frost makes ice; each other magic's good is an upgrade.",
-      [["y", "healing scrolls", 4], ["y", "obedience collars", 4], ["y", "fire stones", 4], ["y", "strong fertilizer", 4], ["t", "Formulae", 2, ["parchment"]], ["t", "Vials", 3, ["glassware"]], ["t", "Focus Gems", 4, ["gems"]]], "", "Holy: healing scrolls · Dark: obedience collars · Fire: fire stones · Lightning: strong fertilizer. Name open."],
+    ["Icehouse", "draft", job("Ice-binder", "Frost magic", 0), ["ice"], "", [["t", "Sawdust Packing", 2, ["wood"]], ["t", "Salt Brine", 4, ["salt"]]], "", "Split from the Magic Workshop (designer); names and toggles are Claude's draft."],
+    ["Chapel", "draft", job("Priest", "Holy magic", 0), ["healing scrolls"], "", [["t", "Incense", 2, ["herbs"]], ["t", "Holy Water", 3, ["glassware"]]], "", ""],
+    ["Dark Sanctum", "draft", job("Warlock", "Dark magic", 0), ["obedience collars"], "", [["t", "Black Candles", 2, ["oil"]], ["t", "Focus Gems", 4, ["gems"]]], "", ""],
+    ["Kiln", "draft", job("Pyromancer", "Fire magic", 0), ["fire stones"], "", [["t", "Coal Bed", 2, ["coal"]], ["t", "Bellows", 3, ["iron tools"]]], "", "Fire's other job: the Magicians (Entertainment T4)."],
+    ["Storm Tower", "draft", job("Stormcaller", "Lightning magic", 0), ["strong fertilizer"], "", [["t", "Lightning Rods", 2, ["iron"]], ["t", "Copper Coils", 3, ["steel tools"]]], "", ""],
   ]],
   ["Morale", "Capped. Each need's goods and rooms are ruled (Goods tab); the cards are to design. Rooms (Mess Hall, Tavern, Laundry, Common Room) have no Job; services have a set slot count.", [
     ["Bathhouse", "partial", job("Attendant", "Doctor (Claude's draft)", 2), [], "Hygiene's services: hot bath (wood) T1 · very hot bath (coal) T2 · Barber (iron or steel tools), herbal bath (herbs) T3 · Steam room (fire stones), Spa (salt) T4.", [], "", ""],
