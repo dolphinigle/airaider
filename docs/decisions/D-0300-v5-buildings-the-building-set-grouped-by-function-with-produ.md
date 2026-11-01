@@ -835,6 +835,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Unlocking a need unlocks its core building first** (designer, 2026-11-01: \"so basicall unlocking the need via the Prestige research menu first will unlock the building first. eg before u unlock farm, u unlock mess hall first.\"). Clarified (designer, 2026-11-01: \"(in fact, farm and mess hall research \"tree\" should be unrelated. production research tree is in its own section (production) while the morale tree is different)\"): the Prestige research menu (D-0301) has separate sections. Morale holds each need's core building, unlocked with the need; Production holds the gatherers and workshops. The two trees are unrelated: the Mess Hall is no prerequisite for the Farm, nor the Farm for the Mess Hall.
 
+**A need's goods are consumed only through its building** (designer, 2026-11-01: \"without the moral ebuilding, even if you have the goods the mercs just cant consume it\"). Without the need's core building, mercs cannot consume that need's goods, even when the goods are in stock.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
