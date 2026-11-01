@@ -37,6 +37,15 @@ Both are clean top-down roofless rooms, one building centered on magenta, door a
 
 The pair splits exactly down the middle into two 768x768 squares, each a full building, with no bleed between them (`samples/pair-low.jpg`). The brighter line made the rooms warm and lit, closer to the characters. Square sizes cost 171 output tokens; wide sizes cost about 100, so two squares on one wide canvas cost about a third of two separate calls.
 
+**Run 3** (designer: "nah just one building per call. this is once per game anyways i think, or maybe we just reuse the same set of images for v5, so once and done. ok its fine. actually try asking them to create FOUR versions, corresponding to the tiers (so the core upgrade) for each. as usual do google/research first how to write proper prompts for this."). Research: OpenAI's prompting guide for gpt-image-2 (developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide): put the use first, write short labeled segments, give one visual beat per panel, and restate what must not change. Sizes: edges multiples of 16, ratio at most 3:1, so four tiles in a row (4:1) is not allowed; a 2x2 grid in one square is. `tiers.mjs` + `messhall.json`/`smithy.json`: one call per building, 1024x1024, 2x2 (tier 1 top left to tier 4 bottom right), each tier's beat written from the ledger's material guide (wood, planks and stone, iron, steel and glass); the main pieces' positions are named as anchors.
+
+| Building | in | out | cost | per tier |
+|---|---|---|---|---|
+| Mess Hall, 4 tiers | 416 | 196 | $0.0080 | $0.0020 |
+| Smithy, 4 tiers | 450 | 196 | $0.0081 | $0.0020 |
+
+Both sheets hold four clean ~500x500 panels with the same footprint, door and layout; each tier keeps the last one's pieces and upgrades them (campfire → stone hearth → big hearth → ornate hearth; stump anvil → steel anvil on a block, a plain trough → a glowing blue one). The progression reads at a glance (`samples/*-tiers-1024-low.jpg`). The style drifted a little toward darker, detailed RPG tiles than run 2.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
