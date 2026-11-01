@@ -796,6 +796,21 @@ Claude's notes: the Colosseum's bonus implies captives wear gear (to design with
 
 **A building's theme shapes its Job, not each slot** (designer, 2026-11-01: "so themeing a building just affect the jobs, instead of needing ai to design for each \"slot\"."). The AI reads the player's theme once per building and shapes its Job; it no longer fills each slot's Asked fields. Claude's draft, for the designer's ruling: the theme sets the Job's title and flavor (a "candy" Kitchen's Cook becomes a Confectioner), its 0–2 wanted traits, and the Style its one relic slot wants; the skill and slot count stay fixed. This replaces D-0299's per-slot Fixed/Asked table.
 
+**Prestige Jobs** (designer, 2026-11-01, on Claude's one-Job table, the Salon question and the theme split: "your list looks ok. salon roguery sounds good. museum should be 2. garden should have slots for Nature, maybe just 1."). One Job per building, one skill; the theme sets the Job's title and flavor, 0–2 wanted traits and its relic's wanted Style, while skill, slot count and output stay fixed.
+
+| Building | Job (skill) | Slots (tiers) |
+|---|---|---|
+| Library | Scribe (Lore) | 4 (1–4) |
+| Colosseum | Fighter (Athletics; captives only) | 3 (1–3) |
+| Salon | Courtier (Roguery) | 3 (1–3) |
+| Armory | Maintainer (Smithing) | 2 (1, 3) |
+| Museum | Curator (Lore) | 2 (1, 3) |
+| Garden | Gardener (Nature) | 1 (1) |
+| Zoo | Keeper (Animal Handling) | 1 (1) |
+| Guild Hall | Steward (Leadership) | 2 (1, 3) |
+
+The Garden now needs its Gardener to work; the buildings that run with no worker are the War Room, the Dormitory, the Captive Quarters and the Library's Prestige unlock.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
