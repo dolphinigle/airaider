@@ -843,6 +843,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Terror's dreads follow the Morale rule** (designer, 2026-11-01: \"so i think its the same thing. we want to move the \"building\" to first. so T1 for keep is captive yard. t1 for discpline is torture chamber. then t1 consumption for keep is water. T1 consuptionf ro dsicpline is rope.\"). Each dread has one core building at tier 1: Keep's is the Captives' Yard, Discipline's the Torture Chamber; every good is a toggle bought as an upgrade at its tier. Keep's tier-1 good is water (gruel leaves Keep tier 1); Discipline's is rope. Discipline's placeholder Upgrade and Relic slot rows are dropped (the relic slot is the global tier-2 upgrade).
 
+**Gruel and leather in Terror** (designer, 2026-11-01: \"add gruel back to T2 in keep. change hides to leather for T2 discipline.\"). Gruel is a Keep tier-2 good; Discipline tier 2 takes leather instead of hides.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
