@@ -33,6 +33,7 @@ Claude's high-level proposal, ruled point by point (designer, 2026-11-01):
 - **Length is Claude's and the balancer's** (designer: "up to u and balancer. now that quests are \"autobattles\" etc i think this is more flexible to design."). Claude's call: the line grows with difficulty (easy short, hard long); the counts are the balancer's.
 - **No branches in the first v5** (designer: "remove branches for initial v5. we can add to v5 after if the system needs it after testing."). This narrows D-0289's branches; added back only if testing asks for them.
 - **No "???" nodes for now** (designer: "no need the ??? for now."). The card shows the difficulty, the foes' battle mods, each check's skill, the drops and the length.
+- **A quest resolves on its own, one event after another** (designer, 2026-11-01: "unlike v4 we really dont want player to needing clicking anything on watching ques.t it should just resolve one by eon"). Nothing in a quest waits for a click. Claude's reading, to confirm: Retreat stays an optional button the player may press at any time (D-0289; "if u are stubborn and did not retreat after 3 injrueis thats on you"), never a prompt.
 
 ## Consequences
 
