@@ -312,7 +312,7 @@ const PRESTIGE = {
 const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
 // A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
 const needCard = (name, need, j, text) => { const tiers = NEEDS[need] || TERROR[need];
-  return [name, "partial", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
+  return [name, "settled", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
     [2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t])), "", ""]; };
 const BUILDINGS = [
   ["Prestige", "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige.", [
@@ -345,7 +345,7 @@ const BUILDINGS = [
     ["Mine", "draft", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["t", "Pit Props", 2, ["wood"]], ["y", "iron ore", 3], ["t", "Lamps", 3, ["oil"]], ["y", "stones", 4], ["y", "salt", 4], ["y", "gems", 4], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic, split from the Magic Workshop) each make one endgame good, start at tier 2, and are thin on purpose; their toggles are not designed yet.", [
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
     ["Workshop", "draft", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["t", "Varnish", 2, ["oil"]], ["y", "practice weapons", 3], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "draft", job("Tailor", "Crafting", 0), ["linen"], "Unlocks around tier 1.",
@@ -356,11 +356,11 @@ const BUILDINGS = [
       [["y", "soap", 2], ["y", "salve", 2], ["t", "Clean Water", 2, ["water"]], ["y", "spirits", 3], ["y", "potion", 3], ["t", "Coal Burner", 3, ["coal"]], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "draft", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["t", "Firewood", 2, ["wood"]], ["y", "bread", 3], ["y", "dairy products", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["t", "Iron Pots", 3, ["iron tools"]], ["y", "fine meal", 4], ["y", "sweets", 4], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
-    ["Icehouse", "draft", job("Ice-binder", "Frost magic", 0), ["frost essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Shrine", "draft", job("Priest", "Holy magic", 0), ["holy essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Ritual Site", "draft", job("Warlock", "Dark magic", 0), ["dark essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Incinerator", "draft", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Laboratory", "draft", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
+    ["Icehouse", "partial", job("Ice-binder", "Frost magic", 0), ["frost essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
+    ["Shrine", "partial", job("Priest", "Holy magic", 0), ["holy essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
+    ["Ritual Site", "partial", job("Warlock", "Dark magic", 0), ["dark essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
+    ["Incinerator", "partial", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
+    ["Laboratory", "partial", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
     needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor (Claude's draft)", 1)),
@@ -369,19 +369,19 @@ const BUILDINGS = [
     needCard("Laundry", "Clothing", job("Launderer", "Crafting (Claude's draft)", 1)),
     needCard("Infirmary", "Medicine", job("Doctor", "Doctor", 1), "Heals injuries."),
     needCard("Common Room", "Entertainment", job("Entertainer", "Performance", 4), "Heavy on workers, light on goods."),
-    ["Dormitory", "draft", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs.", [["s", "Rooms up to 6", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 10", 2], ["s", "Rooms up to 14", 3], ["s", "Rooms up to 18", 4]], "", "Room counts are Claude's draft; the balancer sets them and the rising room price."],
+    ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs.", [["s", "Rooms up to 6", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 10", 2], ["s", "Rooms up to 14", 3], ["s", "Rooms up to 18", 4]], "", "Room counts are Claude's draft; the balancer sets them and the rising room price."],
   ]],
-  ["Captives", "The captives' dreads (D-0299) and housing. Capped.", [
-    ["Captive Quarters", "draft", null, [], "The captives' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max captives. Captives start around tier 2 (balancer).", [["s", "Cells up to 3", 2], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 6", 2], ["s", "Cells up to 9", 3], ["s", "Cells up to 12", 4]], "", "Cell counts are Claude's draft; the balancer sets them and the rising cell price."],
+  ["Captives", "The captives' dreads (D-0299) and housing. Each dread has one core building at tier 1 and is double a merc need; captives come around tier 2.", [
+    ["Captive Quarters", "settled", null, [], "The captives' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max captives. Captives start around tier 2 (balancer).", [["s", "Cells up to 3", 2], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 6", 2], ["s", "Cells up to 9", 3], ["s", "Cells up to 12", 4]], "", "Cell counts are Claude's draft; the balancer sets them and the rising cell price."],
     needCard("Captives' Yard", "Keep", null),
     needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods. The name is for now."),
   ]],
   ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9).", [
-    ["War Room", "draft", null, [], "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption.", [["s", "Reward targeting (pick gold, relic, captive or material)", 2]], "", "Scouting by region is after v5."],
-    ["Inn", "draft", job("Recruiter", "Leadership", 1), [], "Recruits each week. Output raises their quality, not their number.", [["t", "Hearth", 2, ["wood"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Fine Rooms", 4, ["fine meal"]]], "", ""],
-    ["Training Ground", "draft", [job("Trainer", "Leadership", 1), job("Trainee", "any merc", 2)], [], "XP for the mercs in the Trainee Job; the trainers' output sets how much.", [["s", "Trainee slot 2", 2], ["t", "Manuals", 2, ["parchment"]], ["t", "Armed Drills", 3, ["practice weapons"]], ["t", "Steel Drills", 4, ["steel tools"]]], "", ""],
-    ["Training Pit", "draft", [job("Trainer", "Intimidation", 1), job("Trainee", "any captive", 2)], [], "The captives' training ground: XP for the captives in the Trainee Job.", [["s", "Trainee slot 2", 2], ["t", "Ropes", 2, ["rope"]], ["t", "Cage Fights", 3, ["cages"]], ["t", "Beast Bouts", 4, ["beasts"]]], "", "Name is Claude's draft."],
-    ["Market", "draft", job("Trader", "Negotiation", 1), [], "Buy recruit, material, captive and relic tickets. Output raises the quality of wares, never a discount. Selling relics, captives and gear always works.", [["t", "Awnings", 2, ["linen"]], ["t", "Scales", 3, ["iron tools"]], ["t", "Display Cases", 4, ["glassware"]]], "", ""],
+    ["War Room", "settled", null, [], "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption.", [["s", "Reward targeting (pick gold, relic, captive or material)", 2]], "", "Scouting by region is after v5."],
+    ["Inn", "settled", job("Recruiter", "Leadership", 1), [], "Recruits each week. Output raises their quality, not their number.", [["t", "Hearth", 2, ["wood"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Fine Rooms", 4, ["fine meal"]]], "", ""],
+    ["Training Ground", "settled", [job("Trainer", "Leadership", 1), job("Trainee", "any merc", 2)], [], "XP for the mercs in the Trainee Job; the trainers' output sets how much.", [["s", "Trainee slot 2", 2], ["t", "Manuals", 2, ["parchment"]], ["t", "Armed Drills", 3, ["practice weapons"]], ["t", "Steel Drills", 4, ["steel tools"]]], "", ""],
+    ["Training Pit", "settled", [job("Trainer", "Intimidation", 1), job("Trainee", "any captive", 2)], [], "The captives' training ground: XP for the captives in the Trainee Job.", [["s", "Trainee slot 2", 2], ["t", "Ropes", 2, ["rope"]], ["t", "Cage Fights", 3, ["cages"]], ["t", "Beast Bouts", 4, ["beasts"]]], "", "Name is Claude's draft."],
+    ["Market", "settled", job("Trader", "Negotiation", 1), [], "Buy recruit, material, captive and relic tickets. Output raises the quality of wares, never a discount. Selling relics, captives and gear always works.", [["t", "Awnings", 2, ["linen"]], ["t", "Scales", 3, ["iron tools"]], ["t", "Display Cases", 4, ["glassware"]]], "", ""],
   ]],
 ];
 
@@ -557,6 +557,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
 [{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every toggle consumes goods of its own tier or lower."},
  {text: "To design as cards: " + allB.filter(b => b[1] === "partial" || b[1] === "todo").map(b => b[0]).join(", ") + "."},
+ {text: "Claude's drafts awaiting the designer's review: " + (allB.filter(b => b[1] === "draft").map(b => b[0]).join(", ") || "none") + "."},
  {ok: true, text: "Tier 5 (postgame) waits until after v5 for every building and need (designer)."}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 
 function showTab(id) {
