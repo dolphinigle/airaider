@@ -821,6 +821,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Essence inputs are hard goods** (designer, 2026-11-01, on Claude's draft inputs: \"holy should be sweets. frost is potion + water. dark is cage + ?. we want kinda harder items to make these\"). Holy essence from sweets; frost essence from potion + water; dark essence from cages + a second input. Claude's draft for the rest, for the designer's ruling: dark's second input is beasts (a caged beast); fire essence from spirits + stones; lightning essence from steel + gems.
 
+**Dark, fire and lightning essence inputs** (designer, 2026-11-01: \"beasts already have cages. so just beasts + ?. spirits + stones is good. lightning iron + glassware was already good.\"). Dark essence from beasts + a second input (Claude's draft: ink, ritual writing); fire essence from spirits + stones; lightning essence from iron + glassware.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
