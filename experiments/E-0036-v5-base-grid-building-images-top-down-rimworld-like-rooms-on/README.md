@@ -27,6 +27,16 @@ The designer ruled the base grid show-only, with images as its core idea (2026-1
 
 Both are clean top-down roofless rooms, one building centered on magenta, door at the bottom, furniture readable from above (`samples/`). The style reads as painted RPG tiles, darker and grittier than the anime character art. Cost is about $0.006, more than a 1536x640 character ($0.004): the output-token count does not track pixel area.
 
+**Run 2** (designer: "...its the same price as doing sprites? also i dont think you want the magenta thing, just make it full sized for this since its a square."): `tile.mjs`, full bleed (outer walls on the image edges, no magenta) and a brighter style line (bright warm lighting, cheerful like a modern anime mobile game).
+
+| Run | Size | in | out | cost | per building |
+|---|---|---|---|---|---|
+| Mess Hall full | 816x816 | 165 | 171 | $0.0060 | $0.0060 |
+| Smithy full | 816x816 | 170 | 171 | $0.0060 | $0.0060 |
+| both in one call | 1536x768 | 229 | 102 | $0.0042 | **$0.0021** |
+
+The pair splits exactly down the middle into two 768x768 squares, each a full building, with no bleed between them (`samples/pair-low.jpg`). The brighter line made the rooms warm and lit, closer to the characters. Square sizes cost 171 output tokens; wide sizes cost about 100, so two squares on one wide canvas cost about a third of two separate calls.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
