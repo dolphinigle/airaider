@@ -905,6 +905,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Soap stays oil + flowers** (designer, 2026-11-01: \"soap should be oil + flowers or oil + herbs\", then \"WAIT undo that, oil + herbs is salve\"). Soap is oil + flowers at the Alchemy Lab; oil + herbs is salve.
 
+**Meal takes three of four** (designer, 2026-11-01: \"meal should require three of: veggie, meat, fish, fruit\"). Meal is any three of vegetables, meat, fish and fruit.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
