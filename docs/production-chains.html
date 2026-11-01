@@ -350,7 +350,7 @@ const BUILDINGS = [
       [["y", "woodenware", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["t", "Varnish", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "draft", job("Tailor", "Tailoring", 0), ["linen"], "",
       [["y", "leather", 2], ["y", "towels", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Fulling", 2, ["soap"]], ["t", "Beeswax Thread", 3, ["honey"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
-    ["Smithy", "draft", job("Smith", "Smithing", 0), ["iron"], "",
+    ["Smithy", "draft", job("Smith", "Smithing", 0), ["iron"], "Forging: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith).",
       [["y", "steel", 3], ["y", "glassware", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 2, ["coal"]], ["t", "Quenching Oil", 3, ["oil"]], ["t", "Whetstones", 4, ["stones"]]], "", ""],
     ["Alchemy Lab", "draft", job("Alchemist", "Alchemy", 0), ["oil"], "",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
@@ -376,13 +376,12 @@ const BUILDINGS = [
     needCard("Captives' Yard", "Keep", null),
     needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods. The name is for now."),
   ]],
-  ["Quest and other", "The list is ruled; cards to design. Tickets and gear are designed later (NOW item 9).", [
-    ["War Room", "todo", null, [], "No Job. Quests are centralized here: upgrades target quest rewards and unlock harder quests.", [], "", "Scouting by region is after v5."],
-    ["Inn", "todo", job("Recruiter", "Leadership", 0), [], "Recruit tickets each staffed week.", [], "", "Slot count to design (1–3)."],
-    ["Training Ground", "todo", job("Trainee", "Leadership", 0), [], "Catch-up XP for new recruits.", [], "", "Leadership is thin: more slots."],
-    ["Training Pit", "todo", job("Trainee", "Intimidation", 0), [], "The captives' training ground.", [], "", "Name is Claude's draft."],
-    ["Market", "todo", job("Trader", "Negotiation", 1), [], "Buying needs the trader: recruit, material, captive and relic tickets. Selling relics, captives and gear always works.", [], "", ""],
-    ["Forge", "todo", job("Smith", "the material's skill (Claude's draft)", 0), [], "Forges merc gear from a material ticket alone; gear is equipped or sold.", [], "", ""],
+  ["Quest and other", "Effectiveness E is one number per building; output = E × workforce (Σ W of the staffed slots), or E alone without a Job. Here output raises quality, never counts or prices. Tickets and gear are designed later (NOW item 9).", [
+    ["War Room", "todo", null, [], "No Job. Quests are centralized here. Output raises the quality of quests offered, not their number; upgrades target quest rewards and unlock harder quests.", [], "", "Scouting by region is after v5."],
+    ["Inn", "todo", job("Recruiter", "Leadership", 0), [], "Output raises the quality of recruits offered, not their number.", [], "", "Slot count to design (1–3)."],
+    ["Training Ground", "todo", [job("Trainer", "Leadership", 0), job("Trainee", "any merc", 0)], [], "XP for the mercs in the Trainee Job; trainers' output sets how much.", [], "", "Leadership is thin: more slots."],
+    ["Training Pit", "todo", [job("Trainer", "Intimidation", 0), job("Trainee", "any captive", 0)], [], "The captives' training ground: XP for the captives in the Trainee Job.", [], "", "Name is Claude's draft."],
+    ["Market", "todo", job("Trader", "Negotiation", 1), [], "Buying needs the trader: recruit, material, captive and relic tickets. Output raises the quality of wares, never a discount. Selling relics, captives and gear always works.", [], "", ""],
   ]],
 ];
 
@@ -537,7 +536,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
   list.forEach(([name, st, j, base, baseText, ups, bonus, note]) => {
     const c = el("div", "bld bcard");
     c.append(el("div", "bld-h", `<h3>${esc(name)}</h3><span class="badge ${STATUS[st][1]}">${STATUS[st][0]}</span>`));
-    c.append(el("div", "jl", j ? `<span class="k">Job</span><b>${esc(j.name)}</b> <span class="muted">(${esc(j.skill)})</span> · ${j.max ? "max " + j.max : "unlimited"}${j.at ? ` <span class="muted">· ${esc(j.at)}</span>` : ""}` : `<span class="k">Job</span><span class="muted">none</span>`));
+    (Array.isArray(j) ? j : [j]).forEach(j => c.append(el("div", "jl", j ? `<span class="k">Job</span><b>${esc(j.name)}</b> <span class="muted">(${esc(j.skill)})</span> · ${j.max ? "max " + j.max : "unlimited"}${j.at ? ` <span class="muted">· ${esc(j.at)}</span>` : ""}` : `<span class="k">Job</span><span class="muted">none</span>`)));
     const b = el("div", "trow"); b.append(el("span", "tn", "Build")); const bc = el("div", "chips"); base.forEach(g => bc.append(goodChip(g))); if (baseText) bc.append(el("span", "lbl", esc(baseText))); b.append(bc); c.append(b);
     for (let t = 1; t <= 4; t++) {
       const here = ups.filter(u => u[2] === t); if (!here.length) continue;
