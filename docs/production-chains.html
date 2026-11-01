@@ -303,43 +303,50 @@ const PRESTIGE = {
 const T = (u, slot, tog, y) => ({u, slot, tog, y: y || []});
 const K = (...known) => ({known});
 const BUILDINGS = [
-  ["Prestige", "Settled 2026-11-01 (D-0300). Prestige opens each tier; tier 5 (postgame) is open for every building.", [
-    ["Library", "Lore · research", "settled", [T("Reading Room", "Scribe (merc/captive)"), T("Study Alcove", "relic: Literature", ["Lamplight", ["oil"]]),
-      T("Long Hall", "relic: Literature", ["Copying", ["parchment"]]), T("Archive Vault", "relic: Literature", ["Annals", ["ink"]])], "Relic-heavy. The research building: built first; Prestige unlocks stay off until it stands (no tier or worker needed)."],
+  ["Prestige", "Capped output, so custom worker slots (designer). Exactly one relic slot each, opened by the tier-2 global upgrade like every building (Claude's reading). The relic tiers were turned into workers or plain upgrades on 2026-11-01 (Claude's draft). Tier 5 is open.", [
+    ["Library", "Lore · research", "draft", [T("Reading Room", "Scribe (merc/captive)"), T("Study Alcove", "Scribe (Lore)", ["Lamplight", ["oil"]]),
+      T("Long Hall", "Scribe (Lore)", ["Copying", ["parchment"]]), T("Archive Vault", "Archivist (Lore)", ["Annals", ["ink"]])], "Worker-heavy (Lore is thin). The research building: built first; Prestige unlocks stay off until it stands (no tier or worker needed)."],
     ["Colosseum", "Athletics · captives", "settled", [T("Sand Pit", "captive fighter"), T("Holding Cells", "captive fighter", ["Cutmen", ["bandages"]]),
       T("Grandstand", "captive fighter", ["Armed Bouts", ["practice weapons"]]), T("Beast Pens", "", ["Beast Fights", ["beasts"]])], "Captive-heavy."],
-    ["Salon", "Performance", "settled", [T("Parlor", "Host (merc; Performance or Negotiation)"), T("Card Room", "Courtier (merc/captive, Roguery)", ["Gaming Tables", ["games"]]),
-      T("Music Room", "Musician (merc/captive, Performance)", ["Wine Service", ["wine"]]), T("Banquet Hall", "relic: Baubles", ["Banquet", ["fine meal"]])], "Worker-heavy."],
-    ["Armory", "Smithing", "settled", [T("Storeroom", "Maintainer (merc/captive, Smithing)"), T("Display Cases", "relic: Equipment", ["Oiling", ["oil"]]),
-      T("Wall Mounts", "relic: Equipment", ["Scouring", ["soap"]]), T("Pedestals", "relic: Equipment", ["Refitting", ["belts and clasps"]])], "Relic-heavy."],
-    ["Museum", "—", "settled", [T("Plinths", "relic: any"), T("Glass Cases", "relic: any", ["Draping", ["linen"]]),
-      T("Preserving Room", "relic: any", ["Preserving", ["spirits"]]), T("Grand Gallery", "relic: any", ["Vitrines", ["glassware"]])], "Relic-only."],
-    ["Garden", "Nature", "settled", [T("Garden Paths", "relic: Decor"), T("Fountain", "", ["Running Water", ["water"]]),
-      T("Hedge Maze", "relic: Decor", ["Fertilizing", ["fertilizer"]]), T("Pavilion", "relic: Decor", ["Rich Soil", ["strong fertilizer"]])], ""],
+    ["Salon", "Performance", "draft", [T("Parlor", "Host (merc; Performance or Negotiation)"), T("Card Room", "Courtier (merc/captive, Roguery)", ["Gaming Tables", ["games"]]),
+      T("Music Room", "Musician (merc/captive, Performance)", ["Wine Service", ["wine"]]), T("Banquet Hall", "", ["Banquet", ["fine meal"]])], "Worker-heavy. Tier 4's relic slot dropped."],
+    ["Armory", "Smithing", "draft", [T("Storeroom", "Maintainer (merc/captive, Smithing)"), T("Display Cases", "", ["Oiling", ["oil"]]),
+      T("Wall Mounts", "Maintainer (Smithing)", ["Scouring", ["soap"]]), T("Pedestals", "", ["Refitting", ["belts and clasps"]])], "Mixed: one centrepiece relic on display."],
+    ["Museum", "Lore", "draft", [T("Plinths", "Curator (Lore)"), T("Glass Cases", "", ["Draping", ["linen"]]),
+      T("Preserving Room", "", ["Preserving", ["spirits"]]), T("Grand Gallery", "", ["Vitrines", ["glassware"]])], "Displays the company's history (designer). Upgrade-heavy: costly toggles."],
+    ["Garden", "Nature · no worker", "draft", [T("Garden Paths", ""), T("Fountain", "", ["Running Water", ["water"]]),
+      T("Hedge Maze", "", ["Fertilizing", ["fertilizer"]]), T("Pavilion", "", ["Rich Soil", ["strong fertilizer"]])], "Upgrade-heavy; runs with no worker."],
     ["Zoo", "Animal Handling", "settled", [T("Pathway", "Keeper (merc/captive, Animal Handling)"), T("Herbivore Area", "", ["Grazing", ["vegetables"]]),
       T("Predator Area", "", ["Feeding", ["meat"]]), T("Exotic Area", "", ["New Stock", ["beasts"]])], "Upgrade-heavy: costly toggles."],
-    ["Guild Hall", "—", "settled", [T("Entrance Hall", "relic: Decor"), T("Meeting Room", "relic: Decor", ["Carpets", ["linen"]]),
-      T("Guest Gallery", "relic: Decor", ["Guest Ale", ["beer"]]), T("Council Chamber", "relic: Decor", ["Sweetmeats", ["sweets"]])], "Tapestries are an optional want."],
+    ["Guild Hall", "Leadership", "draft", [T("Entrance Hall", "Steward (Leadership)"), T("Meeting Room", "", ["Carpets", ["linen"]]),
+      T("Guest Gallery", "Steward (Leadership)", ["Guest Ale", ["beer"]]), T("Council Chamber", "", ["Sweetmeats", ["sweets"]])], "Gives Leadership a third building. Tapestries are a want for its relic."],
   ]],
-  ["Gatherers", "Claude's draft (2026-11-01), waiting on the designer: every tier opens one worker slot (merc or captive, the building's skill); a yield arrives no later than the tier that first needs it; how many slots is for Balance.", [
-    ["Farm", "Nature", "draft", [T("Fields", "Farmhand", null, ["vegetables", "grain", "flax"]), T("Orchard", "Farmhand", ["Watering", ["water"]], ["fruit", "flowers"]),
-      T("Irrigation Ditches", "Farmhand", ["Fertilizing", ["fertilizer"]]), T("Greenhouse", "Farmhand", ["Rich Soil", ["strong fertilizer"]])], "Same toggle inputs as the Garden, for output instead of Prestige."],
-    ["Pasture", "Animal Handling", "draft", [T("Pens", "Herder", null, ["milk", "meat", "hides", "fertilizer"]), T("Sheepfold", "Herder", ["Troughs", ["water"]], ["wool"]),
-      T("Beehives", "Herder", ["Fattening", ["grain"]], ["honey"]), T("Cage Row", "Herder", ["Salt Lick", ["salt"]], ["beasts"])], "Animals eat vegetables or grain; honey from flowers; beasts from cages + meat."],
-    ["Hunter's Lodge", "Survival", "draft", [T("Lodge", "Hunter", null, ["meat", "hides", "herbs"]), T("Fishing Dock", "Hunter", ["Nets", ["rope"]], ["fish"]),
-      T("Trapline", "Hunter", ["Iron Traps", ["iron"]]), T("Hunting Grounds", "Hunter", ["Provisions", ["meal"]])], "Herb gathering at tier 1: Medicine tier 1 needs herbs."],
-    ["Work Yard", "Athletics", "draft", [T("Yard", "Laborer", null, ["wood", "water"]), T("Sawpit", "Laborer", ["Hot Rations", ["gruel"]]),
-      T("Sand Pit", "Laborer", ["Iron Tools", ["iron tools"]], ["sand"]), T("Lumber Mill", "Laborer", ["Ale Rations", ["beer"]])], ""],
-    ["Mine", "Mining", "draft", [T("Shaft", "Miner", null, ["iron ore", "coal"]), T("Quarry", "Miner", ["Pit Props", ["wood"]], ["stones"]),
-      T("Salt Gallery", "Miner", ["Lamps", ["oil"]], ["salt"]), T("Deep Vein", "Miner", ["Steel Tools", ["steel tools"]], ["gems"])], ""],
+  ["Gatherers", "Uncapped output: a worker branch (the first slot comes with the building; each further upgrade adds one slot, no cap, each costlier). Tiers carry yields and toggles only (Claude's draft).", [
+    ["Farm", "Nature", "draft", [T("Fields", null, null, ["vegetables", "grain", "flax"]), T("Orchard", null, ["Watering", ["water"]], ["fruit", "flowers"]),
+      T("Irrigation Ditches", null, ["Fertilizing", ["fertilizer"]]), T("Greenhouse", null, ["Rich Soil", ["strong fertilizer"]])], "Same toggle inputs as the Garden, for output instead of Prestige."],
+    ["Pasture", "Animal Handling", "draft", [T("Pens", null, null, ["milk", "meat", "hides", "fertilizer"]), T("Sheepfold", null, ["Troughs", ["water"]], ["wool"]),
+      T("Beehives", null, ["Fattening", ["grain"]], ["honey"]), T("Cage Row", null, ["Salt Lick", ["salt"]], ["beasts"])], "Animals eat vegetables or grain; honey from flowers; beasts from cages + meat."],
+    ["Hunter's Lodge", "Survival", "draft", [T("Lodge", null, null, ["meat", "hides", "herbs"]), T("Fishing Dock", null, ["Nets", ["rope"]], ["fish"]),
+      T("Trapline", null, ["Iron Traps", ["iron"]]), T("Hunting Grounds", null, ["Provisions", ["meal"]])], "Herb gathering at tier 1: Medicine tier 1 needs herbs."],
+    ["Work Yard", "Athletics", "draft", [T("Yard", null, null, ["wood", "water"]), T("Sawpit", null, ["Hot Rations", ["gruel"]]),
+      T("Sand Pit", null, ["Iron Tools", ["iron tools"]], ["sand"]), T("Lumber Mill", null, ["Ale Rations", ["beer"]])], ""],
+    ["Mine", "Mining", "draft", [T("Shaft", null, null, ["iron ore", "coal"]), T("Quarry", null, ["Pit Props", ["wood"]], ["stones"]),
+      T("Salt Gallery", null, ["Lamps", ["oil"]], ["salt"]), T("Deep Vein", null, ["Steel Tools", ["steel tools"]], ["gems"])], ""],
   ]],
-  ["Workshops", "Recipes are ruled (Goods tab); the upgrades and tiers are not designed yet.", [
-    ["Workshop", "Crafting", "todo", [], "Makes woodenware, splints, rope, practice weapons, games, parchment."],
-    ["Tailor", "Tailoring", "todo", [], "A Tannery upgrade (leather) is named. Makes cloth, clothes, boots, towels, bandages."],
-    ["Smithy", "Smithing", "todo", [], "Makes iron, steel, tools, jewelry, glassware, cages."],
-    ["Alchemy Lab", "Alchemy", "todo", [], "A Still upgrade (spirits) is named. Makes oil (flax or flowers), soap, dye, salve, potion, medicines, liqueur, ink."],
-    ["Kitchen", "Cooking", "todo", [], "Bakery (bread) and Brewery (beer, wine) upgrades are named."],
-    ["Magic Workshop", "magic slots", "todo", [], "One slot per magic home job: Frost (ice), Holy (healing scrolls), Dark (obedience collars), Fire (fire stones), Lightning (strong fertilizer). Name open."],
+  ["Workshops", "Uncapped output: a worker branch, as the gatherers. Each tier is the facility that makes its goods, with a toggle from tier 2 (Claude's draft). Tools are the general productivity sink.", [
+    ["Workshop", "Crafting", "draft", [T("Woodshop", null, null, ["rope"]), T("Lathe", null, ["Varnish", ["oil"]], ["woodenware", "splints", "games", "parchment"]),
+      T("Joinery", null, ["Iron Tools", ["iron tools"]], ["practice weapons"]), T("Master Bench", null, ["Steel Tools", ["steel tools"]])], ""],
+    ["Tailor", "Tailoring", "draft", [T("Loom", null, null, ["linen"]), T("Tannery", null, ["Fulling", ["soap"]], ["leather", "towels", "basic clothes", "boots", "bandages"]),
+      T("Cutting Room", null, ["Beeswax Thread", ["honey"]], ["cloak", "belts and clasps"]), T("Dye House", null, ["Steel Needles", ["steel tools"]], ["fine clothes", "fine boots"])], ""],
+    ["Smithy", "Smithing", "draft", [T("Anvil", null, null, ["iron"]), T("Furnace", null, ["Coal Fire", ["coal"]], ["steel", "glassware"]),
+      T("Tool Bench", null, ["Quenching Oil", ["oil"]], ["iron tools", "steel tools", "cages"]), T("Jeweler's Bench", null, ["Whetstones", ["stones"]], ["jewelry"])], ""],
+    ["Alchemy Lab", "Alchemy", "draft", [T("Mortar", null, null, ["oil", "soap", "salve"]), T("Still", null, ["Clean Water", ["water"]], ["spirits", "potion"]),
+      T("Dye Vats", null, ["Coal Burner", ["coal"]], ["dye", "ink"]), T("Cellar", null, ["Glassware", ["glassware"]], ["medicines", "liqueur"])], ""],
+    ["Kitchen", "Cooking", "draft", [T("Hearth", null, null, ["gruel", "juice"]), T("Bakery", null, ["Firewood", ["wood"]], ["bread", "dairy products", "meal"]),
+      T("Brewery", null, ["Iron Pots", ["iron tools"]], ["beer", "wine", "herbal drinks", "sweet drinks"]), T("Pastry Kitchen", null, ["Ice Cellar", ["ice"]], ["fine meal", "sweets"])], ""],
+    ["Magic Workshop", "magic", "draft", [T("Circle", "mages of any magic; a mage's magic sets what they make"), T("Study", null, ["Formulae", ["parchment"]]),
+      T("Second Circle", null, ["Vials", ["glassware"]]), T("Altar", null, ["Focus Gems", ["gems"]])],
+      "Frost: ice · Holy: healing scrolls · Dark: obedience collars · Fire: fire stones · Lightning: strong fertilizer. Name open."],
   ]],
   ["Morale", "Each need's goods and rooms are ruled (Goods tab, D-0300); the buildings are not on the shape yet. Claude's draft, not ruled: a Morale building's tier N is its need's tier N, its room or service is the upgrade, and its goods are ticked in the need tab rather than run as toggles.", [
     ["Bathhouse", "Hygiene", "partial", [K(["Hot bath", ["wood"]]), K(["Very hot bath", ["coal"]]), K(["Barber + attendant", ["iron tools", "steel tools"]], ["Herbal bath", ["herbs"]]),
@@ -515,13 +522,13 @@ const count = s => allB.filter(b => b[2] === s).length;
 const bviol = [];
 bpane.append(el("div", "stats", `<span><b>${allB.length}</b> buildings</span>` + Object.entries(STATUS).map(([s, [l]]) => `<span><b>${count(s)}</b> ${l.toLowerCase()}</span>`).join("") +
   `<span><b>${allB.filter(b => b[3][4]).length}</b> with tier 5</span>`));
-bpane.append(el("p", "gnote", "The goal: every building on the D-0300 shape, with five tiers. Each tier is one named upgrade (a plain place or fitting); it opens at most one slot (a worker, or a relic of a required Type) and, from tier 2, at most one toggle that consumes one input weekly for more output, using goods of its own tier or lower. <b>Workers (designer, 2026-11-01):</b> a building with worker slots opens its first one at tier 1, and with no worker in it the building does not work; only a few run with no merc or captive: the Museum, Garden and Guild Hall, the War Room, and the Library's Prestige unlock (it works once built, with no tier and no worker). Click a good to trace it in the Goods tab."));
+bpane.append(el("p", "gnote", "The goal: every building on the D-0300 shape, with five tiers. Each tier is one named upgrade (a plain place or fitting) with, from tier 2, at most one toggle that consumes one input weekly for more output, using goods of its own tier or lower. <b>Relics:</b> exactly one trinket slot per building (any relic; Type and subtype are wants), opened for every building by one upgrade at tier 2; one per merc room and captive cell. <b>Workers:</b> production buildings (uncapped output) have an uncapped worker branch; capped buildings get custom worker slots in their tiers. <b>Output</b> = Σ workers [W × (1 + worker mods)] × (1 + building mods) (D-0302). <b>Workers (designer, 2026-11-01):</b> a building with worker slots opens its first one at tier 1, and with no worker in it the building does not work; only a few run with no merc or captive: the Garden, War Room, Dormitory and Captive Quarters, and the Library's Prestige unlock (it works once built, with no tier and no worker). Click a good to trace it in the Goods tab."));
 const tierCell = (t, i) => {
   const td = el("td"); if (!t) { td.append(el("span", "muted", i === 4 ? "postgame · to design" : "to design")); return td; }
   if (t.known) { td.append(el("span", "k", "ruled so far")); const cs = el("div", "chips");
     t.known.forEach(([l, gs]) => { if (!gs.length) cs.append(el("span", "tag", esc(l))); gs.forEach(g => { if (!goods.has(g)) missing.add(g); const c = chip(g); c.title = l; cs.append(c); }); });
     td.append(cs); return td; }
-  td.append(el("div", "upg", esc(t.u))); td.append(el("div", "slot" + (t.slot ? "" : " muted"), esc(t.slot || "no slot")));
+  td.append(el("div", "upg", esc(t.u))); if (t.slot !== null) td.append(el("div", "slot" + (t.slot ? "" : " muted"), esc(t.slot || "no slot")));
   const line = (label, gs) => { const cs = el("div", "chips"); cs.append(el("span", "lbl", esc(label))); gs.forEach(g => { if (!goods.has(g)) missing.add(g); cs.append(chip(g)); }); td.append(cs); };
   if (t.y.length) line("yields", t.y);
   if (t.tog) { line("toggle · " + t.tog[0], t.tog[1]);
@@ -543,7 +550,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
 });
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
 [{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every building toggle consumes goods of its own tier or lower."},
- {text: "Must have a worker at tier 1 (every building but the worker-free Prestige ones); not designed yet: " + allB.filter(b => !["Museum", "Garden", "Guild Hall", "War Room", "Dormitory", "Captive Quarters"].includes(b[0]) && !(b[3][0] && b[3][0].slot && !/^relic/.test(b[3][0].slot)) && !(b[3][0] && b[3][0].known && /master|attendant/i.test(JSON.stringify(b[3][0].known)))).map(b => b[0]).join(", ") + ". No worker by ruling: the Dormitory and Captive Quarters."},
+ {text: "Must have a worker at tier 1 (every building but the worker-free Prestige ones); not designed yet: " + allB.filter(b => !["Garden", "War Room", "Dormitory", "Captive Quarters"].includes(b[0]) && !(b[3][0] && (b[3][0].slot || /Workshop|Gatherer/.test(BUILDINGS.find(g => g[2].includes(b))[0]))) && !(b[3][0] && b[3][0].known && /master|attendant/i.test(JSON.stringify(b[3][0].known)))).map(b => b[0]).join(", ") + ". No worker by ruling: the Dormitory and Captive Quarters."},
  {text: `Tier 5 (postgame) is to be designed for all ${allB.length} buildings.`}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 
 function showTab(id) {

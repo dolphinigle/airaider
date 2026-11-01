@@ -768,6 +768,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Exactly one relic slot in every building, Prestige included** (designer, 2026-11-01, on Claude's one slot everywhere but a four-slot Museum: "nah i think lets keep oine relic slot for everything. feels more correct."). This replaces "Prestige buildings keep several trinket slots" above. Consequences, Claude's notes: the relic tiers of the Library, Armory, Museum, Garden and Guild Hall need new content (worker slots, toggles or costly upgrades); the Museum needs a new identity; whether Prestige buildings get their slot from the same tier-2 global upgrade is open.
 
+**Slots by capped output; the Museum shows the company's history** (designer, 2026-11-01: "ok." on Claude's split, then on Claude's redraft of the five former relic buildings: "the museum can just say it displays the company history or smth"):
+- **Only gatherers and workshops get the worker branch.** Capped buildings get custom slots in their tiers: the Mess Hall, Tavern, Laundry and Common Room are rooms with no worker; services get a fixed slot at their tier (the Bathhouse attendant, the Infirmary's doctor); the Inn has 1–3 recruiters; the Training Ground and Training Pit have trainee slots; the Market one trader; the Forge 1–2 smiths.
+- **The Museum displays the company's history,** with a Curator (Lore) and costly toggles.
+- Claude's draft, on the ledger page: the Library, Armory, Garden, Guild Hall and Salon lose their relic tiers to workers or plain upgrades (Library: Scribes and an Archivist; Armory: a second Maintainer; Guild Hall: two Stewards, Leadership; Garden: upgrade-heavy, no worker; Salon tier 4: no slot). The workshop and gatherer tiers carry yields, recipes and toggles; workers come from the worker branch.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
