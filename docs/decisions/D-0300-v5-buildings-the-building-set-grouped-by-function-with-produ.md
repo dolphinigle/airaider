@@ -670,6 +670,24 @@ New goods these need: beasts (live animals; Claude's draft: a Hunter's Lodge cap
 
 **Strong fertilizer: Lightning magic's home job; the Garden's tier 4** (designer, 2026-11-01, on Claude's storm soil (lightning fixes nitrogen): "sounds good but instead rename it strong fertilizer or something, made with fertilizer + thunder magic"). **Strong fertilizer** is fertilizer worked in the Magic Workshop's Lightning slot. The Garden's tier 4 toggle Rich Soil consumes it, in place of salt. Every magic now has a home job: Fire (fire stones, Magicians), Frost (ice), Lightning (strong fertilizer), Holy (healing scrolls), Dark (obedience collars).
 
+**Every building takes the building shape, with five tiers; a Buildings tab tracks it** (designer, 2026-11-01, on Claude's building list and gatherer tiers: "can you make that also contain building list and its prestiges etc as separate tab or something? and note which ones are finished and which ones arent. the goal is all buildings have 5 tiers like the designed ones."). The goods ledger page (docs/production-chains.html) gains a Buildings tab: every building, its tiers 1–5 on the shape, and its status (settled, Claude's draft, partly ruled, to design).
+
+Claude's draft, for the designer's ruling: the building list is the eight Prestige buildings; five gatherers (Farm, Pasture, Hunter's Lodge, Work Yard, Mine); six workshops (Workshop, Tailor, Smithy, Alchemy Lab, Kitchen, Magic Workshop); one Morale building per need (Bathhouse, Mess Hall, Tavern, Laundry, Infirmary, Common Room with the Den, Brawling Cage and Theatre as upgrades) plus the Dormitory, where a Morale building's tier N is its need's tier N and its goods are ticked in the need tab, not run as toggles; Terror's Captives' Yard and Torture Chamber; and Recruiting Hall, Training Ground and Market. The gatherer tiers (each tier opens one worker slot):
+
+| Building | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Farm | Fields: vegetables, grain, flax | Orchard: fruit, flowers, oil (olives); Watering (water) | Irrigation Ditches; Fertilizing (fertilizer) | Greenhouse; Rich Soil (strong fertilizer) |
+| Pasture | Pens: milk, meat, hides, fertilizer | Sheepfold: wool; Troughs (water) | Beehives: honey; Fattening (grain) | Cage Row: beasts; Salt Lick (salt) |
+| Hunter's Lodge | Lodge: meat, hides, herbs | Fishing Dock: fish; Nets (rope) | Trapline; Iron Traps (iron) | Hunting Grounds; Provisions (meal) |
+| Work Yard | Yard: wood, water | Sawpit; Hot Rations (gruel) | Sand Pit: sand; Iron Tools (iron tools) | Lumber Mill; Ale Rations (beer) |
+| Mine | Shaft: iron ore, coal | Quarry: stones; Pit Props (wood) | Salt Gallery: salt; Lamps (oil) | Deep Vein: gems; Steel Tools (steel tools) |
+
+**A building with worker slots needs a worker to work** (designer, 2026-11-01, a key design to try: "buildings WITH employee slots must: (1) unklock the employee slot at tier 1 / start, and (2) without any employee put it, it should just NOT work." Then: "i think the only buildings that sill work WITHOUT merc/captives are a subset of prestige buildings?"):
+- A building with worker slots opens its first worker slot at tier 1.
+- With no worker in it, the building does not work.
+- Only some Prestige buildings work with no merc or captive: the Museum, Garden and Guild Hall (no worker slot). The other five Prestige buildings already open a worker at tier 1.
+- Consequence, Claude's reading: every Morale, Terror, production and Quest building has a worker slot at tier 1, so the Bathhouse's attendant, the Mess Hall's cook and the Tavern's server move to tier 1. Open: whether the Dormitory needs a worker.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
