@@ -1,0 +1,36 @@
+---
+id: D-0305
+title: v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-11-01
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: [E-0013, E-0026, E-0027]
+sources: [archive/v4/design/quests.md]
+---
+
+## Context
+
+NOW item 3. The designer's brief (2026-11-01): "now with the production system etc, quest is the \"oomph\" of the game. it has unique reward, in particular GOLD and tickets, but also drop goods. for example, say you want to unlock Flax farming. then the material needed is also Flax (since u need the \"seed\"). you either need to buy the flax from merchant, or obtain it from quests. so need a way to \"target\" specific goods reward as well."
+
+Already ruled: the quest shape (a line of fights and checks, branches, a retreat share) and reward ticking with "RNG stays RNG" (D-0289); gold from quests and selling only (D-0291, D-0301); the War Room's reward targeting and effectiveness raising quest quality, the Market selling tickets (D-0300); Unknowns (D-0304). Lessons: rewards as a value split work (E-0013); "the first stone is a luck gate until reward ticking exists" (E-0026); quest gold with nothing to buy fails (E-0026, E-0027).
+
+## Decision
+
+Claude's high-level proposal, ruled point by point (designer, 2026-11-01):
+
+1. **Every reward has a value; a quest has a value budget** (from v4: set by level, star and length; the engine rolls the drops, then pays the rest as gold; drops show on the card). Designer: "quest budget definitely good thing. balancer should do the numbers."
+2. **Three reward kinds: gold, Unknowns (strangers, unidentified relics, materials, captives) and goods** (a bulk amount of one good). Designer: "sounds good."
+3. **A good's production unlock costs some of that good** (the Farm's Flax yield upgrade costs flax). Designer: "yes", then "seed goods doesnt exist. flax just need flax. we dont want too many goods." There is no separate seed good: the good itself is the seed. Claude's lean, put with the question and not objected to: this applies to raw gatherables (flax, hops, grapes and the like), not workshop goods, which already need their inputs; a building's first good needs none. **This reverses D-0301's "no quest jumpstart for production".** The good comes from a quest drop (free, by luck) or the Market (gold).
+4. **War Room targeting (extends D-0289, D-0300):** reward kinds are ticked, and for goods the player names a wanted good. Designer: "the targeting only takes effect on the quests rolled the next week. it should NOT guarantee, only give it a fixed (eg 50%) chance to appear, or guarnatee it only on the first quest, the other two remain random?" Open: a fixed chance or one guaranteed quest.
+5. **The Market sells goods** (the "goods stall" moves from after v5 into v5), at a markup; quests drop them free. Designer: "yes."
+6. **War Room effectiveness raises board quality** (level, star, richer budgets; no separate harder-quest unlock, KISS, D-0300). Designer: "yes."
+7. **The board is easy, medium and hard** (designer, 2026-11-01: "the quest difficulties should be picked by AI so that the three is essentially \"easy\" \"medium\" \"hard\". it should never feels like a pushover. player skipping quest should be a ligitimate decision esp. if the quests feels too scary."). Claude's reading: difficulty is set against the roster's Power (v4 used the top, median and bottom merc levels); the core stays playable without the game AI (D-0289), so the engine sets it when the AI is absent. Skipping a quest leaves the whole roster on home jobs.
+
+## Consequences
+
+- D-0301's "no quest jumpstart for production" is reversed for raw gatherables' yield upgrades.
+- The Market sells Unknowns and goods; the ledger's Market card changes with it.
+- The balancer's list gains: the value budget, the targeting chance, the Market's goods markup, the seed amount per yield upgrade.
+- Open: point 4's form; the quest's events, checks and branches; how much a card shows.
