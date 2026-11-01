@@ -857,6 +857,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Inn: one Recruiter** (designer, 2026-11-01: \"inn: one recruiter.\"). The Inn's Recruiter Job has max 1.
 
+**Quest building slot counts** (designer, 2026-11-01, on Claude's draft counts: \"the rest looks good.\"). Market Trader max 1. Then (designer, 2026-11-01: \"i think it should be 1 trainer and 2 trainees for both\"): the Training Ground and the Training Pit each have Trainer max 1 and Trainee max 2.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
