@@ -1,0 +1,160 @@
+// engine/quest: the board, value budget, War Room targeting, the plan (quest + squad), the run with checks and Retreat,
+// rewards, the Inn's Strangers and the Market's screen. Design: docs/design/quests.md; fights: combat.md (engine/fight).
+//
+// Hook contract (every hook): it receives the state step() already cloned and mutates it in place, pushing events in the
+// order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
+// (board, run, market, the War Room's building card, selling on unknowns), ids from its prefixes (ARCHITECTURE.md "Choice ids").
+//   board.ts  the three quests, budget, drops, board quality and targeting
+//   run.ts    the run node by node, checks, injuries, Retreat, banking
+
+import { P } from '../params';
+import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
+import { err, findMerc, tally } from '../util';
+import { power } from '../fight';
+import { buyWare, canBuyWare, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
+import { buildingOutput } from '../base';
+import { starText } from '../text';
+import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
+import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
+import type { Quest } from '../types';
+
+export { makeBoard, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS } from './board';
+export { advanceRun, bankRun, checkChance, checker, goldMult, retreatRun, startRun } from './run';
+
+/** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
+export function checkPreview(s: GameState, quest: Quest, squad: string[]): { skill: string; unit: string | null; name: string; chance: number; failsQuest: boolean }[] {
+  const ms = squad.map(id => findMerc(s, id)!).filter(Boolean);
+  return quest.nodes.flatMap(n => {
+    if (n.kind !== 'check') return [];
+    const m = checker(ms, n.skill);
+    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', chance: m ? checkChance(m, n.skill, quest.level) : 0, failsQuest: n.fail.kind === 'fail' }];
+  });
+}
+
+export function newQuestState(): QuestState {
+  return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [], good: null }, market: [], completed: 0 };
+}
+
+const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
+/** Mercs free to go (D-0299: captives never quest; D-0308: a merc with no battle skill may go, for checks). */
+const goers = (s: GameState) => s.roster.mercs;
+const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'Unidentified relics', material: 'Unidentified materials', goods: 'goods' };
+
+/** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */
+export function questChoices(s: GameState): Choice[] {
+  const out: Choice[] = [], q = s.quest, sc = s.screen.name;
+  if (s.phase === 'plan' && sc === 'board') {
+    const plan = q.plan, sel = q.board.find(x => x.id === plan.quest);
+    if (sel && plan.squad.length === sel.size) {
+      const mult = goldMult(plan.squad.map(id => findMerc(s, id)!).filter(Boolean));
+      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult) } });
+    }
+    if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
+    q.board.forEach((x, i) => {
+      if (x.id !== plan.quest && goers(s).length >= x.size) out.push({ id: `q${i + 1}`, label: `Pick ${x.difficulty}: ${x.title} (Lv ${x.level} ${starText(x.star)}, squad ${x.size}, ${questGold(x)} gold)`, group: 'quest', cmd: { t: 'selectQuest', quest: x.id }, preview: { budget: x.budget, gold: questGold(x), nodes: x.nodes.length } });
+    });
+    if (sel) {
+      for (const m of goers(s)) {
+        const n = mercNo(s, m.id), at = plan.squad.indexOf(m.id);
+        if (at >= 0) {
+          out.push({ id: `x${n}`, label: `Remove ${m.name}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'remove' } });
+          if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
+        } else if (plan.squad.length < sel.size) {
+          out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}, injuries ${m.injuries.length}/${P.roster.maxInjuries})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length } });
+        }
+      }
+    }
+    out.push({ id: 'skip', label: 'No quest this week: everyone works', cmd: { t: 'skipQuest' } });
+  }
+  if (s.phase === 'run' && sc === 'run' && q.run && !q.run.result) {
+    const run = q.run, n = run.quest.nodes[run.at]!;
+    out.push({ id: 'go', label: `On to node ${run.at + 1}/${run.quest.nodes.length}: ${n.kind === 'check' ? `${n.skill} check` : n.boss ? 'boss fight' : 'fight'}`, cmd: { t: 'go' } });
+    out.push({ id: 'goall', label: 'Play the rest of the quest', cmd: { t: 'goAll' } });
+    out.push({ id: 'retreat', label: `Retreat (keep ${run.banked.gold} gold and what was found)`, cmd: { t: 'retreat' } });
+  }
+  if (s.phase === 'plan' && sc === 'market') {
+    q.market.forEach((w, i) => {
+      if (canBuyWare(s, w)) out.push({ id: `w${i + 1}`, label: `Buy ${w.ticket ? w.ticket.text : `${w.qty} ${w.good}`} for ${w.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: w.price } });
+    });
+  }
+  if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns')) {
+    sellables(s).forEach((x, i) => out.push({ id: `sell${i + 1}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
+  }
+  // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
+  if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
+    const t = q.target;
+    let n = 0;
+    for (const k of TARGET_KINDS) {
+      const on = t.kinds.includes(k);
+      out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
+    }
+    if (t.kinds.includes('goods')) {
+      if (t.good) out.push({ id: `tg${++n}`, label: `Clear the wanted good (now ${t.good})`, group: 'target', cmd: { t: 'targetGood', good: null } });
+      for (const g of dropGoods(s)) if (g !== t.good) out.push({ id: `tg${++n}`, label: `Want ${g} next week`, group: 'target', cmd: { t: 'targetGood', good: g } });
+    }
+  }
+  return out;
+}
+
+/** Apply a QuestCommand (already checked against choices()). */
+export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent[]): void {
+  const q = s.quest, plan = q.plan;
+  switch (cmd.t) {
+    case 'selectQuest': {
+      const size = q.board.find(x => x.id === cmd.quest)?.size ?? 0;
+      q.plan = { quest: cmd.quest, squad: plan.squad.slice(0, size) }; // the squad picked so far carries over, cut to the new size
+      return;
+    }
+    case 'squad': {
+      const at = plan.squad.indexOf(cmd.unit);
+      if (cmd.op === 'add' && at < 0) plan.squad.push(cmd.unit);
+      if (cmd.op === 'remove' && at >= 0) plan.squad.splice(at, 1);
+      if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
+      return;
+    }
+    case 'fillSquad': {
+      const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
+      const free = goers(s).filter(m => !plan.squad.includes(m.id)).sort((a, b) => power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
+      while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id);
+      return;
+    }
+    case 'confirmPlan': s.screen = { name: 'base' }; return;
+    case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away
+    case 'go': advanceRun(s, ev); return;
+    case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
+    case 'retreat': retreatRun(s, ev); return;
+    case 'target': {
+      const ks = q.target.kinds.filter(k => k !== cmd.kind);
+      q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, good: cmd.kind === 'goods' && !cmd.on ? null : q.target.good };
+      ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
+      return;
+    }
+    case 'targetGood': q.target.good = cmd.good; ev.push({ t: 'info', text: cmd.good ? `War Room: next week's board carries ${cmd.good}.` : 'War Room: no wanted good.' }); return;
+    case 'buyWare': if (!buyWare(s, cmd.ware, ev)) err(ev, 'Cannot buy that ware.'); return;
+    case 'sell': if (!sellThing(s, cmd.kind, cmd.id, ev)) err(ev, 'That does not sell.'); return;
+    default: err(ev, `quest: unknown command`);
+  }
+}
+
+/**
+ * Step 8: next week's board (reading the War Room target as it stands), the Inn's recruit Strangers, the Market's restock
+ * (D-0303, D-0305, D-0320). Resets the plan; the last run's record goes with the old board.
+ */
+export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
+  s.quest.run = null;
+  s.quest.plan = { quest: null, squad: [] };
+  s.quest.board = makeBoard(s); // quests.md Open details: unpicked quests vanish; the board rerolls every week
+  ev.push({ t: 'board', text: `Week ${s.week}: three quests on the board.` });
+  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their floor star (roster's rows), not their count
+  if (buildingOutput(s, 'Inn') > 0) {
+    for (let i = 0; i < P.quest.innRecruits; i++) {
+      const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
+      s.roster.tickets.push(t);
+      tally(s, 'unknown');
+      ev.push({ t: 'info', text: `The Inn: ${t.text}.` });
+    }
+  }
+  // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
+  s.quest.market = s.base.buildings.Market ? restockMarket(s) : [];
+  if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
+}

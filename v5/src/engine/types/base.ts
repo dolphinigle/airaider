@@ -1,0 +1,101 @@
+// The base's state: buildings (tier, upgrade-tree nodes bought, Jobs and workers, toggles, production checklist, relic slot,
+// rooms/cells), research, Prestige entries, access, and last week's goods flows. Rules: docs/design/base.md, prestige.md.
+
+/** Goods on hand by good name (the ledger's lowercase name is the id). Decimals; shown to one decimal (base.md). */
+export type Stock = Record<string, number>;
+
+/** One Job's slots on a building, aligned by index with JOBS[building] (data/index.ts). Workers are unit ids (mercs or captives). */
+export interface JobState {
+  slots: number;           // bought so far; the first comes with Build (D-0303)
+  workers: string[];       // standing: kept week to week; a worker away on the quest idles its slot (D-0320)
+}
+
+/** A Dormitory room or a Captive Quarters cell (D-0318). */
+export interface RoomState {
+  variant: number;         // which of the four room/cell images (D-0318); kept for life
+  occupant: string | null; // merc (room) or captive (cell) id; one per room (loop.md roster cap)
+}
+// Relic placement has ONE source of truth: Relic.slot (types/roster.ts). A room's, cell's or building's relic is found with
+// base's relicIn(s, slot). Room and cell slots open with the room-relic / cell-relic upgrade (D-0300); a room's wants follow
+// its occupant (Merc.wants).
+
+/** The AI's theme of a building (D-0303): only these fields change; skill, slots and output never do. */
+export interface BuildingTheme { text: string; title: string; flavor: string; traits: string[]; style: string | null }
+
+/** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
+export interface Want { group: 'Type' | 'Subtype' | 'Skill' | 'Element' | 'Style'; value: string }
+
+export interface BuildingState {
+  name: string;            // the ledger name, also its id
+  tier: 1 | 2 | 3 | 4;     // the effectiveness tier (D-0303); Build is tier 1
+  nodes: Record<string, number>; // upgrade-tree nodes bought → copies (node ids: base agent's, from the card and research.json trees)
+  jobs: JobState[];
+  toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
+  ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
+  relicWants: Want[];      // its one relic slot's wants: Job skill, theme Style, one random (D-0299, D-0303); the relic: Relic.slot
+  rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
+  theme: BuildingTheme | null;
+  eff: number;             // 0..1: the lowest efficiency among its research entry and enabled upgrade entries (prestige.md)
+  pos: number;             // base grid order, show only (D-0317)
+}
+
+/** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
+export interface PrestigeEntry {
+  id: string;
+  kind: 'research' | 'upgrade';
+  building: string;        // the researched building, or the building whose tree the node is in ('' for the global relic-slot node)
+  node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
+  label: string;
+  cost: number;            // Prestige it holds while enabled
+  disabled: boolean;       // D-0307: dark, holds nothing, runs at 0%
+  eff: number;             // 0..1, set from the shortfall each week (D-0292, D-0308)
+  week: number;            // when bought / last enabled
+}
+
+export interface PrestigeState {
+  held: number;            // the level the base holds, recomputed at End week (D-0292, D-0300); buys check free = held − in use
+  entries: PrestigeEntry[];
+  sources: Record<string, number>; // last count by source ('buildings', 'upgrades', 'relics', 'Library' …), for the bar's tooltip
+}
+
+export interface BaseState {
+  buildings: Record<string, BuildingState>; // built buildings by name
+  research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
+  relicSlots: boolean;     // the one relic-slot upgrade (base.md Open details): opens every building's slot
+  prestige: PrestigeState;
+  noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
+  flows: Record<string, { made: number; used: number }>; // last week's production and use per good (Stock screen, D-0308)
+  /**
+   * Last week's output per building (E × workforce × efficiency, base.md "Work points"; a no-Job building: E alone), set by
+   * runHomeWork. Other systems read it through base's buildingOutput(): the Inn's Strangers and the War Room's board quality
+   * (quest, at startNextWeek), the Market's ware quality, the Training buildings' Trainee XP (roster).
+   */
+  output: Record<string, number>;
+}
+
+// ------------------------------------------------------------ commands (engine/base)
+
+export type BaseCommand =
+  | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
+  | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307)
+  | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
+  | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
+  | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
+  | { t: 'tick'; building: string; good: string; on: boolean }     // production checklist (D-0300)
+  | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
+  | { t: 'unassign'; unit: string }
+  | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
+  | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0300: any relic fits any slot
+  | { t: 'unplaceRelic'; relic: string }
+  | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
+
+/** Where a relic sits. Housing has its slots in its rooms (D-0300). */
+export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number };
+
+export type BaseEvent =
+  | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }
+  | { t: 'produced'; building: string; good: string; amount: number; text: string }
+  | { t: 'consumed'; good: string; amount: number; text: string }
+  | { t: 'shortage'; good: string; text: string }
+  | { t: 'prestige'; held: number; inUse: number; text: string }
+  | { t: 'morale'; unit: string; morale: number; level: number; text: string };

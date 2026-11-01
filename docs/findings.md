@@ -121,6 +121,7 @@ Rules:
 - **Skill stars as the merc's star plus a narrow offset (−1 to +1½): a 1★ merc never holds a 3★ skill, so a low star is an auto-dismiss again; a distribution tilted by the merc's star gives 26%** (E-0030)
 - **The AI picking a merc's bedroom wants takes the safe, generic quality (Sturdy 6/8, then Craftsmanship 5/8) and always the race's Style when dealt (8/8); same safe-pick pattern as merc skills** (E-0031)
 - **A cheap model asked whether an item can serve a skill always says yes (0/32 NONE) and stretches the Type to fit (forges and firepits as Furniture); the engine must own which skill qualities a Type rolls.** Also: 'name one X' reads as look-up to Haiku, 'invent one X' works (E-0031)
+- **Paper sketches that budget goods alone miss the real walls: one worker per need and Prestige building makes manpower the wall, and a held Prestige level makes every non-Prestige buy net negative.** The 240-week walk only held once baskets shrank to 0.15, tier-1 Prestige prices dropped to 1-3, a Prestige building was staffed by week 3, and materials paid one rung below the tier (E-0038)
 
 ## Open
 

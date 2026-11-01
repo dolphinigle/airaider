@@ -148,6 +148,14 @@ The card shows, before the pick (D-0305, D-0310):
 - **Market wares:** Unknowns at the roster's median level; one plain 1★ recruit Stranger always in stock. Claude's reading (v4).
 - **Forging with a full locker** asks the player to scrap one spare kit first. Claude's reading (v4).
 - **Healing work points:** an injury needs 10 × merc level WP (sketch). Every injury is −4 to one attribute, so "the worst first" means the oldest first. Claude's reading of D-0305.
+- **Market quality:** a ware Unknown's floor star uses the Inn's rows, one row up per point of Trader output above 1; a goods ware is 5 units of a good of tier ≤ the base's highest building tier + 1 (sketch). Claude's reading (build).
+- **Forge edges:** a −½★ never takes a mod below 1★; a ±½★ with no mod it can move forges as is. Claude's reading (build).
+- **Board star roll:** odds of 2★ = 15% per tier step (0.15) of War Room output above 1, and the same odds again for 3★; squad size never exceeds the roster. Claude's reading (build).
+- **Battle mods:** dealt from all but Boss (every quest's last fight holds the boss); Swarm and Single target never share a quest. Claude's reading (build).
+- **Drops that don't fit:** an Unknown that overdraws the budget left falls to 1★, else that slot pays gold; a plain goods drop is whole units of a good that fit its 20% share. The wanted drop counts as one of the quest's drops. Claude's reading (build).
+- **Targeting detail:** the wanted drop is the named good's bundle, else one Unknown of a ticked kind, on a random quest it fits in; ticked kinds weigh ×3 in the other drops' kind roll, and ticked gold only tilts toward gold; a board rolled while the War Room is below T2 ignores the setting. Claude's reading (build).
+- **Check odds below level:** the per-level term is signed (a skill below the quest level lowers the odds); a tie for the best merc goes to the higher attribute, then squad order. A shrink comes off the gold still on the line (later fights first), then the banked gold. A check's drop banks unless the check fails the quest. Claude's reading (build).
+- **Market stall:** wares appear once the Market is built; selling works from the Market and Unknowns screens with or without it. Claude's reading (build).
 
 ## Core gaps
 

@@ -1,0 +1,177 @@
+// engine/base/rules.ts: reading the base's state: which nodes are active, tiers, building mods, efficiency and the shortfall,
+// Prestige in use and free, costs against the stock, Job eligibility and worker output, relic slots and their score.
+// Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
+
+import { P, workW } from '../params';
+import { COMMON_SKILLS, JOBS, SKILL_ATTR, isWorkSkill, type JobDef, type WorkSkill } from '../data';
+import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
+import { attr, hasTrait, skillLevel } from '../roster';
+import { allUnits } from '../util';
+import { copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+
+// ------------------------------------------------------------ Prestige: in use, free, efficiency (D-0292, D-0307, D-0308)
+
+/** Prestige held by the in-use list's enabled entries (prestige.md). */
+export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
+export const prestigeFree = (s: GameState): number => s.base.prestige.held - prestigeInUse(s);
+
+/**
+ * Each entry's efficiency from the shortfall (held below in use), newest first: D-0292 "6 short on a 30 entry leaves 80%";
+ * a bigger shortfall takes it to 0% and carries the rest to the one before (D-0308). A disabled entry runs at 0% (D-0307).
+ */
+export function entryEffs(entries: GameState['base']['prestige']['entries'], held: number): number[] {
+  let short = entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0) - held;
+  const out = entries.map(() => 1);
+  for (let i = entries.length - 1; i >= 0; i--) {
+    const e = entries[i]!;
+    if (e.disabled) { out[i] = 0; continue; }
+    if (short > 0) { out[i] = Math.max(0, 1 - short / e.cost); short -= e.cost; }
+  }
+  return out;
+}
+
+/** Sets every entry's eff and every building's eff (prestige.md Open details: the lowest among its research and enabled upgrade entries). */
+export function applyEff(s: GameState): void {
+  const es = s.base.prestige.entries, effs = entryEffs(es, s.base.prestige.held);
+  es.forEach((e, i) => { e.eff = effs[i]!; });
+  for (const b of Object.values(s.base.buildings)) {
+    let eff = 1;
+    for (const e of es) if (e.building === b.name && (e.kind === 'research' || !e.disabled)) eff = Math.min(eff, e.eff);
+    b.eff = eff;
+  }
+}
+
+/** Entries that would lose efficiency if held became `held` (the warning before a relic move or End week, D-0292, D-0308). */
+export function dimsAt(s: GameState, held: number): { label: string; eff: number }[] {
+  const es = s.base.prestige.entries, effs = entryEffs(es, held);
+  return es.flatMap((e, i) => (effs[i]! < e.eff - 1e-9 ? [{ label: e.label, eff: Math.round(effs[i]! * 100) / 100 }] : []));
+}
+
+// ------------------------------------------------------------ the tree's active nodes (D-0307: Disable darkens the subtree)
+
+/** Active copies of each node: bought, its entry enabled, and its parent active (a disabled upgrade darkens everything after it). */
+export function activeNodes(s: GameState, b: BuildingState): Record<string, number> {
+  const off: Record<string, number> = {};
+  for (const e of s.base.prestige.entries) if (e.kind === 'upgrade' && e.building === b.name && e.disabled) { const id = e.node!.split('#')[0]!; off[id] = (off[id] ?? 0) + 1; }
+  const act: Record<string, number> = {};
+  for (const n of treeOf(b.name)) {
+    let on = (b.nodes[n.id] ?? 0) - (off[n.id] ?? 0);
+    // a repeatable node's copies that opened at a tier now dark go dark with it (tier nodes come first in the tree)
+    if (n.copyTiers && on > 0) { const t = activeTier(act); on = Math.min(on, Array.from({ length: on }, (_, k) => copyTier(n, k)).filter(x => x <= t).length); }
+    if (on > 0 && (n.parent === 'b' || (act[n.parent] ?? 0) > 0)) act[n.id] = on;
+  }
+  return act;
+}
+/** The tier the building runs at: its owned tier steps, as far as the chain is enabled. */
+export function activeTier(act: Record<string, number>): number {
+  return act.t4 ? 4 : act.t3 ? 3 : act.t2 ? 2 : 1;
+}
+/** Job slots usable this week: the first comes with Build, plus each enabled slot copy (D-0303). */
+export const activeSlots = (act: Record<string, number>, job: number): number => 1 + (act[`slot${job}`] ?? 0);
+
+// ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")
+
+/** The one relic-slot upgrade, bought and enabled, opens every building's slot (base.md Open details). */
+export const relicSlotsOpen = (s: GameState): boolean =>
+  s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
+/** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
+export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
+  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s);
+  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
+  return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
+}
+export const sameSlot = (a: RelicSlotRef, b: RelicSlotRef): boolean => JSON.stringify(a) === JSON.stringify(b);
+/** The relic in a slot, if any (Relic.slot is the one source of truth, types/base.ts). */
+export const relicIn = (s: GameState, slot: RelicSlotRef): Relic | undefined => s.roster.relics.find(r => r.slot && sameSlot(r.slot, slot));
+
+/** The wants of a slot: a building's own, a room's or cell's from its occupant (D-0299). */
+export function slotWants(s: GameState, slot: RelicSlotRef): Want[] {
+  if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicWants ?? [];
+  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
+  const occ = h?.rooms[slot.index]?.occupant;
+  return (occ && allUnits(s).find(u => u.id === occ)?.wants) || [];
+}
+/** mercs.md: score = Craftsmanship stars + every wanted quality's stars + the Type and subtype matches (P.roster.relicMatch each). */
+export function slotScore(r: Relic, wants: Want[]): number {
+  let score = r.craftsmanship;
+  for (const w of wants) {
+    if (w.group === 'Type' && w.value === r.type) score += P.roster.relicMatch;
+    else if (w.group === 'Subtype' && w.value === r.subtype) score += P.roster.relicMatch;
+    else score += r.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
+  }
+  return score;
+}
+/** Relics sitting in open slots (they count for Prestige, mods and Morale). */
+export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r => r.slot && slotOpen(s, r.slot));
+
+// ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
+
+/** Building mods (they add up, D-0302): the tier-1 effectiveness node, each tier step, running toggles, the relic (capped). */
+export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
+  if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
+  const relic = relicIn(s, { kind: 'building', building: b.name });
+  const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, b.relicWants)) : 0;
+  return (act.eff ? P.base.eff1Mod : 0) + P.base.tierStepMod * (activeTier(act) - 1) + P.base.toggleMod * togglesRun + rel;
+}
+
+/** D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill after the Morale cap, gear decimals unrounded (D-0298, D-0304). */
+export function workerW(m: Merc, j: JobDef): number {
+  return j.skill ? workW(Math.max(1, skillLevel(m, j.skill))) : 0;
+}
+/** Worker mods (they add up, D-0302): Diligent/Lazy (D-0298), a wanted theme trait (base.md Open details), +1% an attribute point from 10 (D-0320). */
+export function workerMods(m: Merc, j: JobDef, b: BuildingState): number {
+  let mod = (hasTrait(m, 'Diligent') ? P.base.diligentMod : 0) + (hasTrait(m, 'Lazy') ? P.base.lazyMod : 0);
+  if (b.theme?.traits.some(t => hasTrait(m, t))) mod += P.base.wantedTraitMod;
+  if (j.skill && isWorkSkill(j.skill)) mod += P.base.attrWorkMod * (attr(m, SKILL_ATTR[j.skill as WorkSkill]) - 10);
+  return mod;
+}
+
+/**
+ * D-0298, D-0299, D-0305: can this unit take this Job? merc-only / captive-only, a specific or battle skill held (a common
+ * skill: anyone), the Patient Job takes injured mercs, a Trainee Job its kind.
+ */
+export function canWork(m: Merc, j: JobDef): boolean {
+  if (j.who === 'merc' && m.captive) return false;
+  if (j.who === 'captive' && !m.captive) return false;
+  if (j.kind === 'patient') return !m.captive && m.injuries.length > 0;
+  if (j.kind === 'trainee') return true;
+  return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
+}
+export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
+
+// ------------------------------------------------------------ costs against the stock
+
+/** WP worth of a cost's materials in stock (base.md Open details "Material rung": tier N−1 materials, either listed good). */
+export const materialWp = (s: GameState, mats: string[]): number => mats.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValue(g), 0);
+
+/** What a cost is short of: Prestige, gold, goods (materials or the seed); [] if affordable. */
+export function shortOf(s: GameState, c: Cost): string[] {
+  const out: string[] = [];
+  if (c.prestige > prestigeFree(s) + 1e-9) out.push('Prestige');
+  if (c.gold > s.gold) out.push('gold');
+  if (c.wp > materialWp(s, c.materials) + 1e-9) out.push(c.materials.join('/'));
+  if (c.seed && (s.stock[c.seed.good] ?? 0) < c.seed.units - 1e-9) out.push(c.seed.good);
+  return out;
+}
+/** Pay gold and goods (never refunded, D-0307, D-0308): materials drawn in their listed order. The Prestige is held by the entry. */
+export function pay(s: GameState, c: Cost): void {
+  s.gold -= c.gold;
+  let left = c.wp;
+  for (const g of c.materials) {
+    if (left <= 1e-9) break;
+    const v = goodValue(g), take = Math.min(s.stock[g] ?? 0, left / v);
+    s.stock[g] = (s.stock[g] ?? 0) - take;
+    left -= take * v;
+  }
+  if (c.seed) s.stock[c.seed.good] = (s.stock[c.seed.good] ?? 0) - c.seed.units;
+  for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
+}
+/** A cost as one line: "◆3 · 2 WP wood · 25 g · seed 3 flax". */
+export function costText(c: Cost): string {
+  const parts: string[] = [];
+  if (c.prestige) parts.push(`◆${c.prestige}`);
+  if (c.wp) parts.push(`${Math.round(c.wp * 10) / 10} WP of ${c.materials.join('/')}`);
+  if (c.gold) parts.push(`${c.gold} g`);
+  if (c.seed) parts.push(`seed ${c.seed.units} ${c.seed.good}`);
+  return parts.join(' · ') || 'free';
+}

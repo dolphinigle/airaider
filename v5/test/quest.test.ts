@@ -1,0 +1,362 @@
+// The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, P, step } from '../src/engine';
+import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
+import { clone } from '../src/engine/util';
+import { goodValue } from '../src/engine/base';
+import { GOODS } from '../src/engine/data';
+import { autoPick } from '../src/cli/policy';
+import { advanceRun, bankRun, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
+
+const ids = (s: GameState): string[] => choices(s).map(c => c.id);
+const doId = (s: GameState, id: string): GameState => {
+  const c = choices(s).find(x => x.id === id);
+  expect(c, `choice ${id} in ${ids(s).join(' ')}`).toBeTruthy();
+  const r = step(s, c!.cmd);
+  expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+  return r.state;
+};
+const doCmd = (s: GameState, cmd: Command): GameState => step(s, cmd).state;
+/** Many boards from one state, each from its own rng (a clone with a reseeded stream). */
+function boards(s: GameState, n: number, setup: (x: GameState) => void = () => {}): Quest[][] {
+  return Array.from({ length: n }, (_, i) => {
+    const x = clone(s);
+    x.rng = newGame({ seed: 1000 + i }).rng;
+    setup(x);
+    return makeBoard(x);
+  });
+}
+/** A state with a run on `quest` (its board replaced by it) and the given squad. */
+function withRun(s: GameState, quest: Quest, squad: string[]): GameState {
+  const x = clone(s);
+  x.quest.board = [quest];
+  x.quest.plan = { quest: quest.id, squad };
+  startRun(x, []);
+  x.phase = 'run';
+  x.screen = { name: 'run' };
+  return x;
+}
+const levelUp = (s: GameState, level: number): void => { for (const m of s.roster.mercs) { m.level = level; for (const k of Object.values(m.skills)) if (k) k.level = level; m.moraleLevel = level; } };
+
+describe('the board (quests.md "The board")', () => {
+  it('1. offers exactly three quests, easy, medium and hard, rerolled every week', () => {
+    let s = newGame({ seed: 4 });
+    const first = s.quest.board.map(q => q.id);
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+    s = doId(doId(s, 'skip'), 'end');
+    s = doId(s, 'next');
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+    expect(s.quest.board.map(q => q.id).some(id => first.includes(id))).toBe(false);
+  });
+
+  it('2. skipping is legal and then no merc is away', () => {
+    let s = doId(newGame({ seed: 5 }), 'skip');
+    expect(s.screen.name).toBe('base');
+    expect(s.quest.plan).toEqual({ quest: null, squad: [] });
+    s = doId(s, 'end');
+    expect(s.phase).toBe('report');
+    expect(s.quest.run).toBeNull();
+    expect(s.report?.quest).toBeNull();
+  });
+
+  it('levels are set from the strongest squad (easy −1, medium 0, hard +2), never a pushover', () => {
+    const s = newGame({ seed: 6 });
+    levelUp(s, 8);
+    const [e, m, h] = makeBoard(s);
+    expect([e!.level, m!.level, h!.level]).toEqual([7, 8, 10]);
+  });
+});
+
+describe('the quest card (quests.md "The quest card")', () => {
+  it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      const s = newGame({ seed });
+      expect(s.ai.requests).toEqual([]);
+      for (const q of s.quest.board) {
+        expect(q.title && q.hook && q.bossName).toBeTruthy();
+        expect(q.foeNames.length).toBeGreaterThanOrEqual(2);
+        expect(q.foeNames.length).toBeLessThanOrEqual(3);
+        expect([1, 2, 3]).toContain(q.size);
+        expect(q.star).toBeGreaterThanOrEqual(1);
+        expect(q.mods.length).toBeGreaterThanOrEqual(1);
+        expect(q.mods).not.toContain('Boss');
+        expect(q.mods.includes('Swarm') && q.mods.includes('Single target')).toBe(false);
+        const len = P.quest.length[q.difficulty]!;
+        expect(q.nodes.filter(n => n.kind === 'fight')).toHaveLength(len.fights);
+        expect(q.nodes.filter(n => n.kind === 'check')).toHaveLength(len.checks);
+        expect(q.nodes.every(n => n.kind === 'fight' || n.kind === 'check')).toBe(true);
+        const last = q.nodes.at(-1)!;
+        expect(last.kind === 'fight' && last.boss).toBe(true);
+        expect(q.nodes.filter(n => n.kind === 'fight' && n.boss)).toHaveLength(1);
+        for (const n of q.nodes) if (n.kind === 'check') expect(n.skill).toBeTruthy();
+        if (q.family !== 'Unknown') expect(q.weak && q.resist).toBeTruthy();
+        if (q.nodes.some(n => n.drop)) expect(last.drop).not.toBeNull(); // the boss's node always holds one
+      }
+    }
+  });
+
+  it('battle mods set the foe count (Swarm 5, Single target 1, else 2–4)', () => {
+    for (const b of boards(newGame({ seed: 2 }), 40)) for (const q of b) for (const n of q.nodes) if (n.kind === 'fight') {
+      if (q.mods.includes('Swarm')) expect(n.foes).toBe(P.fight.swarmFoes);
+      else if (q.mods.includes('Single target')) expect(n.foes).toBe(1);
+      else { expect(n.foes).toBeGreaterThanOrEqual(2); expect(n.foes).toBeLessThanOrEqual(4); }
+    }
+  });
+});
+
+describe('the value budget (quests.md "The value budget")', () => {
+  it('4. drops plus gold add up to the budget; goods count at their discount, Unknowns at their value', () => {
+    let goods = 0;
+    for (const level of [1, 5, 10, 16]) {
+      const s = newGame({ seed: level });
+      levelUp(s, level);
+      for (const b of boards(s, 40)) for (const q of b) {
+        expect(questValue(q)).toBe(q.budget);
+        for (const n of q.nodes) {
+          if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
+          if (n.drop?.kind === 'goods') { goods++; expect(n.drop.value).toBe(Math.round(n.drop.qty * goodValue(n.drop.good) * P.base.wpToGold * P.quest.goodsDiscount)); }
+        }
+      }
+    }
+    expect(goods).toBeGreaterThan(0);
+  });
+
+  it('5. at equal star a harder quest has a larger budget and a longer line', () => {
+    for (const level of [1, 3, 9, 15, 20]) {
+      const s = newGame({ seed: 9 });
+      levelUp(s, level);
+      const [e, m, h] = makeBoard(s);
+      expect([e!.star, m!.star, h!.star]).toEqual([1, 1, 1]); // no War Room output above 1 yet
+      expect(e!.budget).toBeLessThan(m!.budget);
+      expect(m!.budget).toBeLessThan(h!.budget);
+      expect(e!.nodes.length).toBeLessThan(m!.nodes.length);
+      expect(m!.nodes.length).toBeLessThan(h!.nodes.length);
+    }
+  });
+});
+
+describe('the War Room (quests.md "The War Room")', () => {
+  const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
+
+  it('7. targeting set this week changes only next week\'s board, where one quest carries the wanted drop inside its budget', () => {
+    let s = t2(newGame({ seed: 11 }));
+    const board = JSON.stringify(s.quest.board);
+    s = doId(s, 'skip');
+    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
+    s = doCmd(s, { t: 'target', kind: 'goods', on: true });
+    s = doCmd(s, { t: 'targetGood', good: 'wood' });
+    expect(s.quest.target).toEqual({ kinds: ['goods'], good: 'wood' });
+    expect(JSON.stringify(s.quest.board)).toBe(board);
+    const x = clone(s);
+    nextWeekQuest(x, []);
+    const hit = x.quest.board.filter(q => q.targeted);
+    expect(hit).toHaveLength(1);
+    expect(hit[0]!.nodes.some(n => n.drop?.kind === 'goods' && n.drop.good === 'wood')).toBe(true);
+    expect(questValue(hit[0]!)).toBe(hit[0]!.budget);
+  });
+
+  it('7b. a wanted Unknown kind lands on one quest every board, inside its budget', () => {
+    for (const b of boards(t2(newGame({ seed: 12 })), 30, x => { x.quest.target = { kinds: ['relic'], good: null }; })) {
+      const hit = b.filter(q => q.targeted);
+      expect(hit).toHaveLength(1);
+      expect(hit[0]!.nodes.some(n => n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'relic')).toBe(true);
+      for (const q of b) expect(questValue(q)).toBe(q.budget);
+    }
+  });
+
+  it('targeting needs War Room T2: no target choices at T1, and a T1 board ignores the setting', () => {
+    let s = newGame({ seed: 13 });
+    s = doId(s, 'skip');
+    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
+    expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
+    s.quest.target = { kinds: ['relic'], good: 'wood' };
+    expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
+    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBeGreaterThan(5);
+  });
+
+  it('7c. any wanted good, however dear, lands inside one quest\'s budget and leaves no fight gold below 0', () => {
+    for (const level of [1, 6, 14]) {
+      const s = t2(newGame({ seed: 16 }));
+      levelUp(s, level);
+      for (const good of Object.keys(GOODS)) {
+        const [b] = boards(s, 1, x => { x.quest.target = { kinds: ['goods'], good }; });
+        const hit = b!.filter(q => q.targeted);
+        expect(hit, good).toHaveLength(1);
+        const d = hit[0]!.nodes.find(n => n.drop?.kind === 'goods' && n.drop.good === good)!.drop!;
+        expect(d.value).toBeLessThanOrEqual(Math.max(P.quest.targetGoodsMax * hit[0]!.budget, Math.ceil(P.quest.targetGoodsStep * goodValue(good) * P.base.wpToGold * P.quest.goodsDiscount)));
+        for (const q of b!) {
+          expect(questValue(q)).toBe(q.budget);
+          for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
+        }
+      }
+    }
+  });
+
+  it('8. ticked kinds tilt the kind of the other drops, never the exact item or its roll', () => {
+    const s = t2(newGame({ seed: 14 }));
+    levelUp(s, 10);
+    const relics = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'relic' ? [n.drop.ticket] : [])));
+    const plain = relics(boards(s, 60));
+    const tilted = relics(boards(s, 60, x => { x.quest.target = { kinds: ['relic'], good: null }; }));
+    expect(tilted.length).toBeGreaterThan(plain.length);
+    expect(new Set(tilted.map(t => t.star)).size).toBeGreaterThan(1); // the star is still rolled
+    expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
+  });
+
+  it('9. War Room output never changes the quest count; higher output gives a higher mean budget', () => {
+    const s = newGame({ seed: 15 });
+    levelUp(s, 6);
+    const mean = (out: number): number => {
+      const bs = boards(s, 150, x => { x.base.output['War Room'] = out; });
+      for (const b of bs) expect(b).toHaveLength(3);
+      return bs.flat().reduce((a, q) => a + q.budget, 0) / (bs.length * 3);
+    };
+    expect(mean(1.6)).toBeGreaterThan(mean(1) * 1.05);
+  });
+});
+
+describe('a run (quests.md "A run")', () => {
+  const setup = (seed: number) => {
+    const s = newGame({ seed });
+    const q = s.quest.board[2]!; // hard: the longest line
+    return { s, q, x: withRun(s, q, s.roster.mercs.slice(0, q.size).map(m => m.id)) };
+  };
+
+  it('10. plays every node in order with no input; Retreat is offered at every moment of the run and never asked', () => {
+    const { x } = setup(21);
+    let s = x;
+    const seen: number[] = [];
+    while (s.quest.run && !s.quest.run.result && s.phase === 'run') {
+      expect(ids(s)).toContain('retreat');
+      const r = step(s, { t: 'go' });
+      seen.push(...r.events.flatMap(e => (e.t === 'node' ? [e.index] : [])));
+      s = r.state;
+    }
+    expect(seen).toEqual(seen.map((_, i) => i));
+    const all = step(x, { t: 'goAll' });
+    expect(all.events.filter(e => e.t === 'node').map(e => (e as { index: number }).index)).toEqual(seen);
+    expect(all.state.phase).toBe('reward'); // the run resolves the week on its own
+  });
+
+  it('11. a check names one skill and the merc with the highest effective level in it takes it', () => {
+    const s = newGame({ seed: 22 });
+    const [a, b, c] = s.roster.mercs;
+    a!.skills.Lore = undefined; b!.skills.Lore = { star: 2, level: 1, xp: 0 }; c!.skills.Lore = undefined;
+    expect(checker([a!, b!, c!], 'Lore')?.id).toBe(b!.id);
+    const q = clone(s.quest.board[0]!);
+    q.size = 3;
+    q.nodes = [{ kind: 'check', skill: 'Lore', pass: { kind: 'grow', amount: 5 }, fail: { kind: 'shrink', amount: 5 }, drop: null }, ...q.nodes];
+    const x = withRun(s, q, [a!.id, b!.id, c!.id]);
+    const ev: GameEvent[] = [];
+    advanceRun(x, ev);
+    const chk = ev.find(e => e.t === 'check');
+    expect(chk && chk.t === 'check' && chk.unit).toBe(b!.id);
+    expect(x.quest.run!.skillUse[b!.id]).toContain('Lore');
+  });
+
+  it('12. a check\'s outcome is only grow, shrink or fail; it touches no HP or later fight', () => {
+    const s = newGame({ seed: 23 });
+    const m = s.roster.mercs[0]!;
+    for (const kind of ['grow', 'shrink', 'fail'] as const) {
+      const q = clone(s.quest.board[1]!);
+      const out = { kind, amount: kind === 'fail' ? 0 : 7 };
+      q.nodes = [{ kind: 'check', skill: 'Athletics', pass: out, fail: out, drop: null }, ...q.nodes];
+      const x = withRun(s, q, [m.id]);
+      const before = clone(x.quest.run!);
+      advanceRun(x, []);
+      const run = x.quest.run!;
+      expect(run.hp).toEqual(before.hp);
+      expect(run.injuries).toEqual({});
+      const goldOnLine = (r: typeof run) => r.banked.gold + r.quest.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
+      if (kind === 'grow') { expect(run.banked.gold).toBe(7); expect(run.result).toBeNull(); }
+      if (kind === 'shrink') { expect(goldOnLine(run)).toBe(goldOnLine(before) - 7); expect(run.result).toBeNull(); }
+      if (kind === 'fail') expect(run.result).toBe('failed');
+      // nothing else on the later nodes changed but their gold
+      expect(run.quest.nodes.map(n => ({ ...n, gold: 0 }))).toEqual(before.quest.nodes.map(n => ({ ...n, gold: 0 })));
+    }
+  });
+
+  it('13. Retreat keeps every drop on passed nodes plus the gold for each fight cleared', () => {
+    const s = newGame({ seed: 24 });
+    const q = clone(s.quest.board[2]!);
+    const m = s.roster.mercs[0]!;
+    const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop)!.drop!;
+    // two fights, the first holding a drop, then the rest
+    q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
+    const x = withRun(s, q, [m.id]);
+    advanceRun(x, []);
+    retreatRun(x, []);
+    const run = x.quest.run!;
+    expect(run.result).toBe('retreat');
+    expect(run.banked.gold).toBe(11);
+    expect(drop.kind === 'ticket' ? run.banked.tickets.map(t => t.id) : Object.keys(run.banked.goods)).toEqual(drop.kind === 'ticket' ? [drop.ticket.id] : [drop.good]);
+    const gold0 = x.gold;
+    bankRun(x, []);
+    expect(x.gold - gold0).toBe(run.paid);
+    expect(run.paid).toBe(Math.round(11 * goldMult([x.roster.mercs[0]!]))); // CHA and trait factor on top (D-0298)
+  });
+
+  it('squad CHA and Greedy/Temperate adjust the paid gold on top of the budget (D-0298)', () => {
+    const s = newGame({ seed: 25 });
+    const q = clone(s.quest.board[0]!);
+    const m = s.roster.mercs[0]!;
+    m.attrs.CHA = 15;
+    m.traits = m.traits.filter(t => t.name !== 'Temperate' && t.name !== 'Greedy').concat({ kind: 'personality', name: 'Greedy' });
+    const x = withRun(s, q, [m.id]);
+    x.quest.run!.banked.gold = 100;
+    retreatRun(x, []);
+    const g = x.gold;
+    bankRun(x, []);
+    expect(x.gold - g).toBe(Math.round(100 * (1 + 5 * P.quest.chaGold + (P.quest.traitGold.Greedy ?? 0))));
+  });
+});
+
+describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
+  it('22. a staffed Inn yields one recruit Stranger at week\'s end, an unstaffed one none, whatever the output', () => {
+    const s = newGame({ seed: 31 });
+    for (const [out, n] of [[0, 0], [1, 1], [2.5, 1]] as const) {
+      const x = clone(s);
+      x.base.output.Inn = out;
+      const before = x.roster.tickets.length;
+      nextWeekQuest(x, []);
+      expect(x.roster.tickets.length - before).toBe(n);
+      if (n) expect(x.roster.tickets.at(-1)!.kind).toBe('recruit');
+    }
+  });
+
+  it('23. no home Job makes captive, relic or material Unknowns: over played weeks they come only from quests (and the Market)', () => {
+    let s = newGame({ seed: 34 });
+    s.base.output.Inn = 1;
+    for (let guard = 0; s.week < 9 && guard < 3000; guard++) {
+      const c = autoPick(s, choices(s));
+      if (!c) break;
+      s = step(s, c.cmd).state;
+    }
+    expect(s.week).toBe(9);
+    for (const t of s.roster.tickets) if (t.kind !== 'recruit') expect(['quest', 'market']).toContain(t.from);
+    expect(s.roster.tickets.filter(t => t.from === 'inn').every(t => t.kind === 'recruit')).toBe(true);
+  });
+
+  it('28. buying needs a Trader at work; selling works without one', () => {
+    let s = newGame({ seed: 32 });
+    s.roster.tickets.push({ id: 'tz', kind: 'relic', star: 1, level: 1, text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
+    s.quest.market = [{ id: 'wz', kind: 'goods', ticket: null, good: 'wood', qty: 5, price: 10, sold: false }];
+    s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
+    expect(ids(s)).toContain('sell1');
+    expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market, no Trader
+    const g = s.gold;
+    s = doId(s, 'sell1');
+    expect(s.gold).toBeGreaterThan(g);
+    expect(s.roster.tickets.some(t => t.id === 'tz')).toBe(false);
+  });
+
+  it('a won quest banks its gold, goods and Unknowns at week\'s end (auto-play smoke)', () => {
+    let s = newGame({ seed: 33 });
+    s = doId(doId(doId(doId(s, 'q1'), 'fill'), 'ok'), 'end');
+    s = doId(s, 'goall');
+    expect(s.phase).toBe('reward');
+    const run = s.quest.run!;
+    expect(run.result).not.toBeNull();
+    expect(run.paid).not.toBeNull();
+  });
+});

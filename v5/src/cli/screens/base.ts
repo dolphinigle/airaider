@@ -1,0 +1,162 @@
+// Text views of the base module's screens: base grid, jobs, building card, dorm, cells, needs, stock, research (base agent's
+// file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
+
+import type { BuildingState, GameState, Merc } from '../../engine/types';
+import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
+import {
+  P, activeNodes, activeTier, buildCost, buildable, costText, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
+  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, skillLevel, slotName, slotOpen, slotWants, treeOf,
+  unlockedGoods, NEED_OF, RELIC_NODE,
+} from '../../engine/index';
+import { slotScore } from '../../engine/base';
+import { r1, unitName, type Render } from './common';
+
+const pct = (x: number): string => `${Math.round(x * 100)}%`;
+const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
+const away = (s: GameState): Set<string> => new Set(s.quest.plan.squad);
+const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === id);
+
+/** One building's Jobs: "Farmer 1/2 [Pell 1.4]" (level in the Job's skill, no stars, D-0320; away marked). */
+function jobsLine(s: GameState, b: BuildingState): string {
+  const gone = away(s);
+  return b.jobs.map((j, k) => {
+    const def = JOBS[b.name]![k]!;
+    const who = j.workers.map(w => { const m = unit(s, w); return `${m?.name ?? w}${def.skill && m ? ` ${r1(skillLevel(m, def.skill))}` : ''}${gone.has(w) ? ' (away)' : ''}`; });
+    return `${def.name} ${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${who.length ? ` [${who.join(', ')}]` : ''}`;
+  }).join(' · ');
+}
+
+const BASE: Render = s => {
+  const out = byPos(s).map((b, i) => {
+    const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
+    return `b${i + 1} ${b.name} T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${b.jobs.length && !b.jobs.some(j => j.workers.length) ? ' · IDLE (no worker: makes nothing)' : ''}`;
+  });
+  const idle = idleUnits(s);
+  if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
+  const bl = buildable(s);
+  if (bl.length) out.push(`+ Build: ${bl.map(n => `${n} (${costText(buildCost(n))})`).join(' · ')}`);
+  const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05).map(([g, n]) => `${g} ${r1(n)}`).join(', ');
+  out.push(`Stock: ${stock || 'empty'}`);
+  out.push(`Plan: ${s.quest.plan.quest ? `${s.quest.board.find(q => q.id === s.quest.plan.quest)?.title} with ${s.quest.plan.squad.map(id => unitName(s, id)).join(', ')}` : 'no quest'}`);
+  return out;
+};
+
+const JOBS_BOARD: Render = s => {
+  const out = byPos(s).filter(b => b.jobs.length).map(b => `${b.name} T${b.tier}: ${jobsLine(s, b)}`);
+  const idle = idleUnits(s);
+  out.push(idle.length ? `No Job: ${idle.map(id => unitName(s, id)).join(', ')}` : 'Everyone has a Job.');
+  const short = Object.entries(s.base.flows).filter(([g]) => (s.stock[g] ?? 0) < 0.05 && (s.base.flows[g]?.used ?? 0) > 0).map(([g]) => g);
+  if (short.length) out.push(`Alert: out of ${short.join(', ')} (used last week).`);
+  out.push('(Assign here lists idle units; a building card lists everyone who can take its Job.)');
+  return out;
+};
+
+const BUILDING: Render = s => {
+  const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
+  if (!b || !def) return [`${s.screen.id}: not built`];
+  const act = activeNodes(s, b), tier = activeTier(act);
+  const out = [
+    `${b.name} (${def.category}) · tier ${b.tier}${tier < b.tier ? ` (runs at T${tier})` : ''} · images [${[1, 2, 3, 4].map(t => (t === b.tier ? `*T${t}*` : `T${t}`)).join(' ')}] · efficiency ${pct(b.eff)} · output last week ${r1(s.base.output[b.name] ?? 0)}`,
+    `  ${def.base.text}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
+  ];
+  if (b.jobs.length) out.push(`  Jobs: ${jobsLine(s, b)}`);
+  else out.push('  No Job: it runs on its effectiveness alone.');
+  if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) out.push(`  Makes (ticked, lowest stock first): ${unlockedGoods(s, b).map(g => `${b.ticks.includes(g) ? '[x]' : '[ ]'} ${g} ${r1(s.stock[g] ?? 0)}`).join(' · ')}`);
+  const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
+  if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
+  const slot = { kind: 'building', building: b.name } as const;
+  if (slotOpen(s, slot)) { const r = relicIn(s, slot); out.push(`  Relic slot (wants ${b.relicWants.map(w => w.value).join(', ') || '-'}): ${r ? `${r.name} ${r.star}★, score ${r1(slotScore(r, b.relicWants))}` : 'empty'}`); }
+  else if (!b.rooms.length) out.push(`  Relic slot: closed (research ${RELIC_NODE})`);
+  if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
+  out.push('  Tree (T = opens at tier; ◆ Prestige):');
+  for (const n of treeOf(b.name)) {
+    const st = nodeState(s, b, n, act);
+    const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
+    const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
+    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${st.blocked === 'maxed' ? '' : ` · next ${costText(st.cost)}${st.blocked ? ` (${st.blocked})` : ''}`}`);
+  }
+  const es = s.base.prestige.entries.filter(e => e.building === b.name);
+  if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
+  return out;
+};
+
+const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
+  const h = s.base.buildings[name];
+  if (!h) return [`${name}: not built`];
+  const kind = name === 'Dormitory' ? 'room' : 'cell', cap = (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))]!;
+  const out = [`${name} T${h.tier}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
+  h.rooms.forEach((r, i) => {
+    const slot = { kind, index: i } as const, rel = relicIn(s, slot);
+    const relic = slotOpen(s, slot) ? (rel ? `${rel.name} ${rel.star}★ (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'relic slot empty') : 'no relic slot yet';
+    out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'} · ${relic}`);
+  });
+  return out;
+};
+
+const NEEDS_SCREEN: Render = s => {
+  const tab = s.screen.id, out: string[] = [];
+  const line = (need: string): string => {
+    const bname = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!, b = s.base.buildings[bname];
+    // this week: served at End week if it runs and its Job is staffed by someone home (the engine's needServing reads last week)
+    const staffed = !b?.jobs.length || b.jobs.some(j => j.workers.some(w => !away(s).has(w)));
+    const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : !staffed ? 'NOT SERVING (no worker home this week)' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
+    const items = b ? servedItems(s, need).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
+    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}`;
+  };
+  out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
+  if (s.roster.captives.length || s.base.buildings['Captive Quarters']) out.push('Dreads (captives):', ...DREADS.map(n => '  ' + line(n)));
+  // the shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock now
+  const demand: Record<string, number> = {};
+  for (const m of [...s.roster.mercs, ...s.roster.captives]) for (const need of m.captive ? DREADS : NEEDS) {
+    if (!needServing(s, need)) continue;
+    const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
+    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+  }
+  const short = Object.entries(demand).filter(([g, n]) => (s.stock[g] ?? 0) < n).map(([g, n]) => `${g} (need ${r1(n)}, have ${r1(s.stock[g] ?? 0)})`);
+  if (short.length) out.push(`Warning: short before this week's production: ${short.join(', ')}; a short good is served to nobody.`);
+  const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.captives : s.roster.mercs) : [...s.roster.mercs, ...s.roster.captives];
+  out.push(tab ? `${tab} tab (access per unit):` : 'Scores last week (next level needs):');
+  for (const m of units) {
+    const next = P.morale.forLevel[m.level + 1];
+    const scores = Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`).join(', ') || 'none';
+    const acc = tab ? servedItems(s, tab).flatMap(i => i.goods).map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : '[x]'} ${g}`).join(' ') : '';
+    out.push(`  ${m.name} Lv${m.level}: ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
+  }
+  return out;
+};
+
+const STOCK: Render = s => {
+  const goods = [...new Set([...Object.keys(s.stock), ...Object.keys(s.base.flows)])].filter(g => (s.stock[g] ?? 0) > 0.05 || s.base.flows[g]);
+  const out = goods.sort().map(g => `  ${g}: ${r1(s.stock[g] ?? 0)} · made ${r1(s.base.flows[g]?.made ?? 0)} · used ${r1(s.base.flows[g]?.used ?? 0)} · from ${goodSources(g)}`);
+  if (!out.length) out.push('  (no goods)');
+  out.unshift('Goods (stock · last week made · used · where made):');
+  out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
+  for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ ${r.type}: ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed'}`);
+  return out;
+};
+const goodSources = (g: string): string => Object.values(BUILDINGS).filter(b => b.base.goods.includes(g) && ['Gatherers', 'Workshops'].includes(b.category) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join('/') || 'drops, Market';
+
+const RESEARCH_SCREEN: Render = s => {
+  const inUse = prestigeInUse(s), held = s.base.prestige.held;
+  if (!libraryOpen(s)) return ['Research is closed: build the Library first (it opens Prestige and research, unstaffed).'];
+  const proj = projectDims(s, 0);
+  const out = [`Prestige held ${held} · in use ${inUse} · free ${held - inUse} · gold ${s.gold} · next week's projection ${proj.held}${proj.dims.length ? ` (would dim: ${proj.dims.map(d => `${d.label} ${pct(d.eff)}`).join(', ')})` : ''}`];
+  const sources = Object.entries(s.base.prestige.sources).map(([k, v]) => `${k} ${v}`).join(', ');
+  if (sources) out.push(`  Sources last count: ${sources}`);
+  const open = researchOpen(s);
+  for (const sec of RESEARCH.sections) {
+    const owned = sec.nodes.filter(n => s.base.research.includes(n.id)).map(n => `${n.id}${s.base.buildings[n.id] ? '' : ' (unbuilt)'}`);
+    const next = open.filter(r => r.section === sec.name).map(r => `${r.id} ◆${r.cost}${r.ready ? '' : ` (after ${RESEARCH.sections.flatMap(x => x.nodes).find(n => n.id === r.id)?.parents.join('/')})`}`);
+    out.push(`${sec.name}: owned ${owned.join(', ') || '-'}${next.length ? ` · open ${next.join(', ')}` : ''}`);
+  }
+  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? 'open' : 'opens once any building reaches tier 2'}`);
+  out.push('In use (oldest first):');
+  s.base.prestige.entries.forEach((e, i) => out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`));
+  out.push('(Open a building\'s own tree: rsb<n>; Buy, Disable and Enable work on its card too.)');
+  return out;
+};
+
+export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
+  base: BASE, jobs: JOBS_BOARD, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
+  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN,
+};

@@ -1,0 +1,178 @@
+// engine/week: the weekly path state machine and End week. Design: docs/design/loop.md ("The weekly path", "How the week
+// resolves"), ui-ai.md (screens). This module owns navigation (open / back / continue / End week) and calls each system's
+// hooks in loop.md's week order; it holds no system rules of its own.
+//
+// Path (D-0320): board → base (End week) → run → reward → report → board.
+//   phase 'plan'   screens board, base and every base screen; the quest module's confirm/skip moves board → base
+//   End week       with a full plan: startRun → phase 'run'; else resolveWeek → phase 'report'
+//   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
+//   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
+
+import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine } from '../types';
+import { consumeNeeds, libraryOpen, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale } from '../base';
+import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
+import { bankRun, nextWeekQuest, startRun } from '../quest';
+import { err } from '../util';
+
+/** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
+const BASE_SCREENS: ScreenName[] = ['jobs', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const LABEL: Partial<Record<ScreenName, string>> = {
+  jobs: 'Job board', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+};
+
+/** The phase's main screen, where `back` returns. */
+export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
+
+/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, c<n> captives). */
+export function weekChoices(s: GameState): Choice[] {
+  const out: Choice[] = [], sc = s.screen.name;
+  if (s.phase === 'plan') {
+    if (sc === 'base') {
+      out.push(endChoice(s));
+      out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
+      for (const name of BASE_SCREENS) if (name !== 'cells' || s.base.buildings['Captive Quarters']) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
+    }
+    if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    if (sc === 'roster') s.roster.captives.forEach((m, i) => out.push({ id: `c${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
+    if (sc !== 'base' && sc !== 'board') out.push({ id: 'back', label: `Back to the ${mainScreen(s) === 'board' ? 'quest board' : 'base'}`, cmd: { t: 'back' } });
+  }
+  if (s.phase === 'reward' && sc === 'reward') out.push({ id: 'next', label: 'On to the base report', cmd: { t: 'continue' } });
+  if (s.phase === 'report' && sc === 'report') out.push({ id: 'next', label: `On to week ${s.week + 1}'s quest board`, cmd: { t: 'continue' } });
+  return out;
+}
+
+/** Apply a WeekCommand (already checked against choices()). */
+export function applyWeekCommand(s: GameState, cmd: WeekCommand, ev: GameEvent[]): void {
+  switch (cmd.t) {
+    case 'open': {
+      const from = mainScreen(s);
+      s.screen = cmd.screen === 'board' || cmd.screen === 'base' ? { name: cmd.screen } : { name: cmd.screen, ...(cmd.id ? { id: cmd.id } : {}), from: s.screen.name === 'board' || s.screen.name === 'base' ? s.screen.name : from };
+      return;
+    }
+    case 'back': s.screen = { name: mainScreen(s) }; return;
+    case 'endWeek': endWeek(s, ev); return;
+    case 'continue':
+      if (s.phase === 'reward') { s.phase = 'report'; s.screen = { name: 'report' }; }
+      else if (s.phase === 'report') startNextWeek(s, ev);
+      return;
+    default: err(ev, `week: unknown command`);
+  }
+}
+
+/** D-0320: End week. A full plan departs (phase 'run'); otherwise the week resolves with nobody away (D-0305: skip). */
+export function endWeek(s: GameState, ev: GameEvent[]): void {
+  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
+  if (q && plan.squad.length === q.size) {
+    startRun(s, ev);
+    s.phase = 'run';
+    s.screen = { name: 'run' };
+    return;
+  }
+  if (q) ev.push({ t: 'info', text: `The squad for ${q.title} is not full: no quest this week.` });
+  s.quest.run = null;
+  resolveWeek(s, [], ev);
+  s.phase = 'report';
+  s.screen = { name: 'report' };
+}
+
+/** After any command: a run that just ended resolves the week, banking it first (phase 'run' → 'reward'). */
+export function settle(s: GameState, ev: GameEvent[]): void {
+  if (s.phase === 'run' && s.quest.run?.result) {
+    resolveWeek(s, s.quest.run.squad, ev);
+    s.phase = 'reward';
+    s.screen = { name: 'reward' };
+  }
+}
+
+/**
+ * loop.md "How the week resolves", steps 1–7. `away`: the squad's ids (their Job slots idled this week); with a squad away,
+ * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
+ */
+export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
+  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.captives].map(m => [m.id, m.morale]));
+  if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
+  homeComing(s, ev);                              // 2. HP full, injuries stay (D-0305)
+  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320)
+  recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
+  const used = consumeNeeds(s, ev);               // 4. need and dread baskets (D-0300, D-0302)
+  setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
+  const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
+  weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
+
+  const made: Record<string, number> = {};
+  for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
+  const run = away.length ? s.quest.run : null;
+  const report: WeekReport = {
+    week: s.week,
+    quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
+    bubbles: [], work, made, used,
+    morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
+    wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+  };
+  s.report = report;
+  s.history.push(weekLog(s, report));
+}
+
+/** Step 8, on leaving the Base report: the week advances; next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
+export function startNextWeek(s: GameState, ev: GameEvent[]): void {
+  s.week++;
+  s.tally = {};
+  newWeekRoster(s);
+  nextWeekQuest(s, ev);
+  s.phase = 'plan';
+  s.screen = { name: 'board' };
+  ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
+}
+
+/**
+ * The End week choice with what the player sees first (prestige.md Open details "When Prestige is counted"; loop.md Open
+ * details "Unassigned mercs"): idle units, and next week's projected Prestige held with the entries it would dim. The
+ * projection is last week's sources less the Prestige buildings whose workers go on this week's quest (their slots idle).
+ */
+function endChoice(s: GameState): Choice {
+  const squad = new Set(s.quest.plan.squad);
+  const away = Object.values(s.base.buildings).reduce((a, b) => {
+    const ws = b.jobs.flatMap(j => j.workers), gone = ws.filter(w => squad.has(w)).length;
+    return a + (gone && ws.length ? (s.base.prestige.sources[b.name] ?? 0) * (gone / ws.length) : 0);
+  }, 0);
+  const p = libraryOpen(s) ? projectDims(s, -away) : null, idle = idleUnits(s).length;
+  const notes = [
+    ...(idle ? [`${idle} with no Job`] : []),
+    ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
+  ];
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, quest: s.quest.plan.quest, prestige: p } };
+}
+
+/** Units with no Job and not away: flagged before End week (loop.md Open details). */
+export function idleUnits(s: GameState): string[] {
+  const working = new Set(Object.values(s.base.buildings).flatMap(b => b.jobs.flatMap(j => j.workers)));
+  const away = new Set(s.quest.plan.squad);
+  return [...s.roster.mercs, ...s.roster.captives].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
+}
+
+/** One history line: the bench's progress metrics (D-0321). */
+export function weekLog(s: GameState, r: WeekReport): WeekLog {
+  const ms = s.roster.mercs, all = [...ms, ...s.roster.captives];
+  const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+  const run = r.quest ? s.quest.run : null;
+  return {
+    week: s.week, gold: s.gold, prestigeHeld: s.base.prestige.held, prestigeInUse: prestigeInUse(s),
+    research: s.base.research.length, buildings: Object.keys(s.base.buildings).length,
+    upgrades: Object.values(s.base.buildings).reduce((a, b) => a + Object.values(b.nodes).reduce((x, y) => x + y, 0), 0),
+    mercs: ms.length, captives: s.roster.captives.length,
+    levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
+    skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
+    xpBlocked: ms.filter(m => m.xp >= xpToNext(m) && !canLevelUp(m)).length,
+    moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
+    moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(m => m.star)),
+    gearSum: ms.reduce((a, m) => a + (m.gear.locker.find(g => g.id === m.gear.worn)?.mods.reduce((x, y) => Math.max(x, y.star), 0) ?? 0), 0),
+    relicsPlaced: s.roster.relics.filter(x => x.slot).length,
+    goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
+    stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
+    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
+    tally: { ...s.tally },
+  };
+}

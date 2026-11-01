@@ -217,6 +217,9 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **Stalled fights:** a fight still running at 180s (sketch) ends as a Retreat. Claude's reading.
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
 - **Simulation:** a fixed time step (sketch 0.1s) and the save's seeded RNG, so a fight replays the same and runs headless in the bench. Claude's reading. A fight must sim cheaply: a 240-week bench seed runs thousands of fights (D-0323).
+- **Hit size and speed:** the hit uses the data cooldown; DEX, Tall, Quick and Heavy change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then Strength, crit (rolled once a use; per hit for Random Hits) and the type multiply. Claude's reading (build).
+- **Evasive and Thorns in play:** every foe starts the fight shielded, and the shields renew on a fight-wide 4s clock; a sure hit leaves the shield up. Thorns strikes once a use (per hit for Random Hits), sized by the struck foe's hit, never dodged, cut by guards. Cleaving's splash ignores both. A dodged foe hit still spends its Weak. Claude's reading (build).
+- **Estimate:** the board, run screen and auto-player show `estimateFight`: win chance from the Power ratio (time to wipe ÷ time to kill, fit to the sim), a fight past the stall limit counted lost; a quest's chance multiplies its fights' with HP carried. Claude's reading (build).
 
 ## Core gaps
 

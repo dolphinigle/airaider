@@ -1,0 +1,635 @@
+// The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, P, step, workW } from '../src/engine';
+import {
+  activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
+  prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
+} from '../src/engine/base';
+import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
+import { applyEff, entryEffs } from '../src/engine/base/rules';
+import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
+
+const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
+/** A new game with plenty of gold, building goods and Prestige (kept through weeks), the Library built. */
+function rich(seed = 1): GameState {
+  const s = newGame({ seed });
+  s.gold = 1e6;
+  s.phase = 'plan';
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  run(s, { t: 'build', building: 'Library' });
+  s.base.prestige.held = 1000;
+  RICH.add(s);
+  return s;
+}
+function run(s: GameState, cmd: BaseCommand): GameEvent[] {
+  const ev: GameEvent[] = [];
+  applyBaseCommand(s, cmd, ev);
+  expect(ev.filter(e => e.t === 'error')).toEqual([]);
+  return ev;
+}
+function refused(s: GameState, cmd: BaseCommand): boolean {
+  const ev: GameEvent[] = [], before = JSON.stringify(s);
+  applyBaseCommand(s, cmd, ev);
+  const bad = ev.some(e => e.t === 'error');
+  if (bad) Object.assign(s, JSON.parse(before)); // step() drops a refused command's changes
+  return bad;
+}
+/** Steps 3–5 of the week (no quest away unless given). */
+function week(s: GameState, away: string[] = []): GameEvent[] {
+  const ev: GameEvent[] = [];
+  runHomeWork(s, away, ev);
+  recountPrestige(s, ev);
+  if (RICH.has(s)) { s.base.prestige.held = Math.max(s.base.prestige.held, 1000); applyEff(s); }
+  consumeNeeds(s, ev);
+  setMorale(s, ev);
+  for (const m of [...s.roster.mercs, ...s.roster.captives]) if (PLAIN.has(m)) m.moraleLevel = 20; // keep skills uncapped in work tests
+  return ev;
+}
+/** A plain worker: no traits that change work or Morale, attributes 10, the given skills at a level. */
+function plain(m: Merc, skills: Record<string, number> = {}): Merc {
+  m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
+  m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
+  for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 10;
+  m.gear = { worn: null, locker: [] };
+  for (const [k, lv] of Object.entries(skills)) (m.skills as Record<string, unknown>)[k] = { star: 3, level: lv, xp: 0 };
+  m.level = Math.max(m.level, ...Object.values(skills));
+  m.moraleLevel = 20;
+  PLAIN.add(m);
+  return m;
+}
+const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
+const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
+const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
+  id, name: `Relic ${id}`, type: 'Decor', subtype: 'Statue', star, level: 1, craftsmanship: star, qualities: [], slot: null, text: '', ...extra,
+});
+
+describe('buildings and the card (base.md B1–B8, B33)', () => {
+  it('B1: all 38 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(38);
+    const job = (b: string, k = 0) => JOBS[b]![k]!;
+    expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
+    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'captive']);
+    expect(job('Torture Chamber').who).toBe('merc');
+    expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
+    expect(job('Infirmary', 1).kind).toBe('patient');
+    expect(job('Icehouse').skill).toBe('Frost Magic');
+    for (const b of ['War Room', 'Dormitory', 'Captive Quarters', "Captives' Yard"]) expect(JOBS[b]).toEqual([]);
+  });
+  it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
+    const s = rich();
+    research(s, 'Mess Hall');
+    const gold = s.gold, wood = s.stock.wood!, inUse = prestigeInUse(s);
+    run(s, { t: 'build', building: 'Mess Hall' });
+    expect(s.base.buildings['Mess Hall']).toBeDefined();
+    expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
+    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
+    expect(prestigeInUse(s)).toBe(inUse);
+    const g2 = s.gold;
+    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    expect(prestigeInUse(s)).toBe(inUse + P.prestige.otherNode[0]!);
+    expect(s.gold).toBeLessThan(g2);
+  });
+  it('B4: a building is built only after research has unlocked it', () => {
+    const s = rich();
+    expect(refused(s, { t: 'build', building: 'Mess Hall' })).toBe(true);
+    research(s, 'Mess Hall');
+    run(s, { t: 'build', building: 'Mess Hall' });
+  });
+  it('B5: Build gives the first Job slot and the one starting good (Smithy: none); other yields are tiered upgrades', () => {
+    const s = rich();
+    build(s, 'Smithy');
+    expect(s.base.buildings.Smithy!.jobs[0]!.slots).toBe(1);
+    expect(s.base.buildings.Smithy!.ticks).toEqual([]);
+    expect(s.base.buildings.Farm!.ticks).toEqual(['vegetables']);
+    const ys = treeOf('Farm').filter(n => n.kind === 'yield');
+    expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
+  });
+  it('B6: unlimited Jobs buy slots without cap, each costlier; capped Jobs stop at their max', () => {
+    const s = rich();
+    const slot = treeOf('Farm').find(n => n.kind === 'slot')!;
+    expect(slot.max).toBeNull();
+    let last = 0;
+    for (let i = 0; i < 6; i++) {
+      const c = nodeCost('Farm', slot, s.base.buildings.Farm!.nodes[slot.id] ?? 0);
+      expect(c.gold).toBeGreaterThan(last);
+      last = c.gold;
+      run(s, { t: 'buy', building: 'Farm', node: slot.id });
+    }
+    expect(s.base.buildings.Farm!.jobs[0]!.slots).toBe(7);
+    build(s, 'Common Room'); // Entertainer max 4: slots 2, 3, 4 at T1, T2, T3
+    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Common Room', node: t });
+    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
+    expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(4);
+    expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
+  });
+  it('B7, B8: a Job building without a worker makes nothing; the War Room, Dormitory and Yard run without one', () => {
+    const s = rich();
+    week(s);
+    expect(s.base.output.Farm).toBe(0);
+    expect(s.base.flows.vegetables).toBeUndefined();
+    expect(buildingOutput(s, 'War Room')).toBe(1);
+    expect(buildingOutput(s, 'Dormitory')).toBe(1);
+    build(s, 'Captive Quarters');
+    build(s, "Captives' Yard");
+    week(s);
+    expect(buildingOutput(s, "Captives' Yard")).toBe(1);
+  });
+  it('B8 / P2: the Library opens Prestige and research once built, unstaffed', () => {
+    const s = newGame({ seed: 1 });
+    s.base.prestige.held = 100;
+    expect(refused(s, { t: 'research', building: 'Mess Hall' })).toBe(true);
+    run(s, { t: 'build', building: 'Library' });
+    run(s, { t: 'research', building: 'Mess Hall' });
+  });
+  it('B33: a specific or battle skill Job takes only holders; a common-skill Job takes anyone', () => {
+    const s = rich(), [a, b] = s.roster.mercs;
+    plain(a!); plain(b!, { Cooking: 1 });
+    delete a!.skills.Cooking;
+    build(s, 'Mess Hall');
+    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mess Hall', job: 0 })).toBe(true);
+    run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
+    run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
+    build(s, 'Alchemy Lab'); build(s, 'Icehouse');
+    delete a!.skills['Frost Magic'];
+    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Icehouse', job: 0 })).toBe(true);
+    delete a!.skills.Athletics; // a common skill: anyone, even without the entry
+    run(s, { t: 'assign', unit: a!.id, building: 'Work Yard', job: 0 });
+  });
+});
+
+describe('work and production (B9–B14, B28)', () => {
+  it('B10: output = Σ[W × (1 + worker mods)] × (1 + building mods), W = 1 + 0.35(skill − 1)', () => {
+    const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 5 }));
+    a!.traits.push({ kind: 'personality', name: 'Diligent' });
+    a!.attrs.INT = 13; // Nature's attribute: +3%
+    run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
+    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
+    run(s, { t: 'assign', unit: b!.id, building: 'Farm', job: 0 });
+    week(s);
+    const W = workW(5);
+    expect(W).toBeCloseTo(2.4);
+    expect(s.base.output.Farm).toBeCloseTo((W * (1 + P.base.diligentMod + 3 * P.base.attrWorkMod) + W) * (1 + P.base.eff1Mod));
+  });
+  it('B9: a merc on the quest produces nothing that week and keeps its slot', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });
+    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
+    week(s, [m.id]);
+    expect(s.base.output.Farm).toBe(0);
+    expect(s.base.buildings.Farm!.jobs[0]!.workers).toEqual([m.id]);
+    week(s);
+    expect(s.base.output.Farm).toBeGreaterThan(0);
+  });
+  it('B11: only ticked goods, always the lowest stock first, until the WP is spent', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 });
+    s.stock.water = P.base.seedUnits; // a raw gatherable's yield takes a seed (B13)
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
+    s.stock.water = 0;
+    const wood0 = s.stock.wood!;
+    week(s); // wood is far higher: everything goes to water
+    expect(s.base.flows.water!.made).toBeCloseTo(s.base.output['Work Yard']! / unitWork('water'));
+    expect(s.stock.wood).toBe(wood0);
+    s.stock.wood = 0; s.stock.water = 0;
+    week(s); // equal stocks: they alternate, so both end near half
+    expect(Math.abs(s.base.flows.water!.made - s.base.flows.wood!.made)).toBeLessThanOrEqual(1.0001);
+    run(s, { t: 'tick', building: 'Work Yard', good: 'water', on: false });
+    week(s);
+    expect(s.base.flows.water?.made ?? 0).toBe(0);
+  });
+  it('B12: making a unit consumes its recipe; a good whose inputs are missing is not made', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Tailoring: 3 });
+    build(s, 'Tailor');
+    run(s, { t: 'assign', unit: m.id, building: 'Tailor', job: 0 });
+    s.stock.flax = 0;
+    week(s);
+    expect(s.base.flows.linen).toBeUndefined();
+    s.stock.flax = 10;
+    week(s);
+    const made = s.base.flows.linen!.made;
+    expect(made).toBeGreaterThan(0);
+    expect(s.base.flows.flax!.used).toBeCloseTo(made);
+  });
+  it('B13: a raw gatherable\'s yield upgrade costs some of that good; a workshop recipe does not', () => {
+    const flax = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0);
+    expect(flax.seed).toEqual({ good: 'flax', units: P.base.seedUnits });
+    expect(nodeCost('Tailor', treeOf('Tailor').find(n => n.id === 'yield:leather')!, 0).seed).toBeNull();
+    const s = rich();
+    expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:flax' })).toBe(true);
+    s.stock.flax = 3;
+    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
+    expect(s.stock.flax).toBe(0);
+  });
+  it('B14: toggles exist only from tier 2, take goods of their tier or lower, and do not run uncovered', () => {
+    for (const b of LEDGER.buildings) for (const u of b.upgrades) if (u.kind === 'toggle') {
+      expect(u.tier).toBeGreaterThanOrEqual(2);
+      for (const g of u.consumes) expect(GOODS[g]!.tier, `${b.name} ${u.name} ${g}`).toBeLessThanOrEqual(u.tier);
+    }
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
+    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
+    s.stock.water = 0;
+    const ev = week(s);
+    expect(ev.some(e => e.t === 'shortage' && /Watering did not run/.test(e.text))).toBe(true);
+    const off = s.base.output.Farm!;
+    s.stock.water = 10;
+    week(s);
+    expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + P.base.toggleMod) / (1 + P.base.tierStepMod));
+    expect(s.base.flows.water!.used).toBeCloseTo((P.base.toggleInputShare * workW(5) * P.base.toggleMod) / goodValue('water'));
+  });
+  it('B28: grid position never changes a number', () => {
+    const play = (flip: boolean): GameState => {
+      const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 3, Athletics: 3 }));
+      run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
+      run(s, { t: 'assign', unit: b!.id, building: 'Work Yard', job: 0 });
+      if (flip) Object.values(s.base.buildings).forEach(x => { x.pos = 100 - x.pos; });
+      week(s);
+      return s;
+    };
+    expect(play(true).stock).toEqual(play(false).stock);
+  });
+});
+
+describe('Morale and Terror (B21–B26)', () => {
+  function fed(): { s: GameState; ms: Merc[] } {
+    const s = rich(), ms = s.roster.mercs.map(m => plain(m, { Cooking: 1 }));
+    build(s, 'Mess Hall');
+    run(s, { t: 'assign', unit: ms[0]!.id, building: 'Mess Hall', job: 0 });
+    s.stock.vegetables = 100;
+    return { s, ms };
+  }
+  it('B21: mercs start with no needs; a need opens only through research of its core building', () => {
+    const s = newGame({ seed: 2 });
+    expect(s.base.research.filter(r => ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'].includes(r))).toEqual([]);
+    week(s);
+    for (const m of s.roster.mercs) expect(m.needs).toEqual({});
+  });
+  it('B22, B25: Morale from Food only while the Mess Hall is staffed; zero Food gives the penalty, other needs none', () => {
+    const { s, ms } = fed();
+    week(s);
+    const f = P.morale.itemPoints[0]! + s.base.output['Mess Hall']! * P.morale.servicePerWp;
+    for (const m of ms) expect(m.morale).toBeCloseTo(f);
+    run(s, { t: 'unassign', unit: ms[0]!.id });
+    week(s);
+    for (const m of ms) expect(m.morale).toBe(P.morale.foodPenalty);
+    expect(s.stock.vegetables).toBeCloseTo(100 - ms.length * P.morale.basketQ);
+  });
+  it('B23: the basket is a fixed Q split over the goods a merc gets; a new good raises Morale, not the volume', () => {
+    const { s, ms } = fed();
+    run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+    s.stock.meat = 100;
+    week(s);
+    expect((100 - s.stock.vegetables!) + (100 - s.stock.meat!)).toBeCloseTo(ms.length * P.morale.basketQ);
+    expect(s.stock.meat).toBeCloseTo(100 - (ms.length * P.morale.basketQ) / 2);
+    expect(ms[1]!.needs.Food).toBeCloseTo((P.morale.itemPoints[0]! + P.morale.itemPoints[1]!) + s.base.output['Mess Hall']! * P.morale.servicePerWp);
+  });
+  it('B24: unticking a good in a merc\'s access stops it consuming and scoring that good', () => {
+    const { s, ms } = fed();
+    run(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false });
+    week(s);
+    expect(ms[1]!.needs.Food).toBe(0);
+    expect(ms[1]!.morale).toBe(P.morale.foodPenalty);
+    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ);
+  });
+  it('shortage: a good the stock can\'t cover for everyone is served to nobody (base.md Open details)', () => {
+    const { s, ms } = fed();
+    s.stock.vegetables = 0.1;
+    const ev = week(s);
+    expect(ev.some(e => e.t === 'shortage' && e.good === 'vegetables')).toBe(true);
+    expect(s.stock.vegetables).toBeCloseTo(0.1);
+    for (const m of ms) expect(m.needs.Food ?? 0).toBe(0);
+  });
+  it('B26: captives have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
+    const s = rich(), c = plain(s.roster.mercs.pop()!);
+    c.captive = true;
+    s.roster.captives.push(c);
+    build(s, 'Captive Quarters'); build(s, "Captives' Yard"); build(s, 'Mess Hall');
+    s.stock.water = 100; s.stock.vegetables = 100;
+    week(s);
+    expect(Object.keys(c.needs)).toEqual(['Keep']);
+    expect(c.morale).toBeCloseTo(P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
+    expect(100 - s.stock.water!).toBeCloseTo(P.morale.basketQ * P.morale.dreadFactor);
+    expect(2 * P.morale.dreadFactor / 6).toBeCloseTo(2 / 3); // two dreads at 2Q against six needs at Q
+    expect(needItems('Discipline').filter(i => i.tier === 1)).toEqual([]);
+  });
+  it('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
+    expect(moraleLevelFor(0)).toBe(2);
+    expect(moraleLevelFor(-2)).toBe(1);
+    expect(moraleLevelFor(5)).toBe(9);
+    expect(moraleLevelFor(43.9)).toBe(13);
+    expect(moraleLevelFor(165)).toBe(20);
+  });
+});
+
+describe('housing, relics, theme (B15–B17, B27)', () => {
+  it('B27: each room adds 1 to max mercs; housing has no Job, consumption or effectiveness node', () => {
+    const s = rich(), free = freeRooms(s);
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
+    expect(freeRooms(s)).toBe(free + 1);
+    expect(treeOf('Dormitory').some(n => n.kind === 'eff')).toBe(false);
+    expect(JOBS.Dormitory).toEqual([]);
+    for (let i = 0; i < 1; i++) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // 6 at T1
+    expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
+    run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
+  });
+  it('B15, B16: one upgrade opens every building\'s slot (none on housing); rooms open with the room-relic node; any relic fits', () => {
+    const s = rich();
+    s.roster.relics.push(relic('r1', 2, { type: 'Restraint' }), relic('r2', 1));
+    expect(refused(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } })).toBe(true);
+    expect(refused(s, { t: 'research', building: 'Relic slots' })).toBe(true); // opens once a building is at tier 2
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'research', building: 'Relic slots' });
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
+    run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Inn' } });
+    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Dormitory' } })).toBe(true);
+    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } })).toBe(true);
+    run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
+    run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
+    run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } });
+    expect(s.roster.relics.find(r => r.id === 'r2')!.slot).toEqual({ kind: 'room', index: 0 });
+  });
+  it('relic mod: +1% a score point, capped; a room relic adds score ÷ 3 to its merc', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });
+    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'research', building: 'Relic slots' });
+    s.base.buildings.Farm!.relicWants = [];
+    s.roster.relics.push(relic('r1', 5, { craftsmanship: 40 }));
+    week(s);
+    const bare = s.base.output.Farm!;
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
+    week(s);
+    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + P.base.relicModCap) / (1 + P.base.tierStepMod));
+    run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
+    run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
+    const room = s.base.buildings.Dormitory!.rooms.findIndex(r => r.occupant === m.id);
+    m.wants = [];
+    const before = m.morale;
+    run(s, { t: 'unplaceRelic', relic: 'r1' });
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: room } });
+    week(s);
+    expect(m.morale - before).toBeCloseTo(40 * P.morale.roomRelicPerPoint);
+  });
+  it('B17: a theme changes only the theme fields; skill, slots and output stay; the Dormitory cannot be themed', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 4 });
+    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
+    week(s);
+    const out = s.base.output.Farm, jobs = JSON.stringify(s.base.buildings.Farm!.jobs);
+    run(s, { t: 'theme', building: 'Farm', text: 'a moonlit herb garden' });
+    week(s);
+    expect(s.base.output.Farm).toBe(out);
+    expect(JSON.stringify(s.base.buildings.Farm!.jobs)).toBe(jobs);
+    expect(s.base.buildings.Farm!.theme?.text).toBe('a moonlit herb garden');
+    expect(refused(s, { t: 'theme', building: 'Dormitory', text: 'x' })).toBe(true);
+  });
+});
+
+describe('the Infirmary (D-0305)', () => {
+  it('the Doctor\'s output fills each Patient\'s oldest injury; healed mercs leave the Patient Job', () => {
+    const s = rich(), [doc, pat] = s.roster.mercs;
+    plain(doc!, { Doctor: 9 }); plain(pat!);
+    pat!.level = 1;
+    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: 0, week: 1 }, { name: 'Black Eye', attr: 'CHA', wp: 0, week: 1 }];
+    build(s, 'Infirmary');
+    run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
+    run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
+    const ev = week(s); // 3.8 WP: the first (3 WP) heals, 0.8 goes into the second
+    expect(ev.filter(e => e.t === 'injury' && e.healed).length).toBe(1);
+    expect(pat!.injuries.map(i => i.name)).toEqual(['Black Eye']);
+    expect(pat!.injuries[0]!.wp).toBeCloseTo(workW(9) - (P.roster.healWpBase + P.roster.healWpPerLevel));
+    week(s);
+    expect(pat!.injuries).toEqual([]);
+    expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([]);
+  });
+});
+
+describe('Prestige and research (prestige.md P1–P26)', () => {
+  it('P1, P16: held is a level recomputed each week; the opening holds 2 per building', () => {
+    const s = newGame({ seed: 1 });
+    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
+    week(s); week(s);
+    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
+    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'War Room', 'Work Yard']);
+  });
+  it('P3, P4: research costs only Prestige and builds nothing; a node needs its parent', () => {
+    const s = rich(), gold = s.gold;
+    research(s, 'Captive Quarters');
+    expect(s.gold).toBe(gold);
+    expect(s.base.buildings['Captive Quarters']).toBeUndefined();
+    expect(refused(s, { t: 'research', building: 'Shrine' })).toBe(true); // needs the Kitchen
+    research(s, 'Kitchen');
+    research(s, 'Shrine');
+  });
+  it('P6: research and upgrades need free Prestige', () => {
+    const s = rich();
+    s.base.prestige.held = 2;
+    expect(prestigeFree(s)).toBe(2);
+    expect(refused(s, { t: 'research', building: 'Mess Hall' })).toBe(true);
+    expect(refused(s, { t: 'buy', building: 'Farm', node: 't2' })).toBe(true);
+    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+  });
+  it('P8, P9: the newest entry dims in proportion to the shortfall; past its cost the rest carries back', () => {
+    const s = rich();
+    research(s, 'Mess Hall'); research(s, 'Tavern'); // 4, 7
+    run(s, { t: 'build', building: 'Tavern' });
+    s.base.prestige.held = 2; // 9 short: Tavern (7) to 0%, Mess Hall 2 short of 4 → 50%
+    applyEff(s);
+    const [a, b] = s.base.prestige.entries;
+    expect(b!.eff).toBe(0);
+    expect(a!.eff).toBeCloseTo(0.5);
+    expect(s.base.buildings.Tavern!.eff).toBe(0);
+    s.base.prestige.held = 9; // 2 short on the 7: 5/7
+    applyEff(s);
+    expect(s.base.buildings.Tavern!.eff).toBeCloseTo(5 / 7);
+    expect(s.base.prestige.entries[0]!.eff).toBe(1);
+  });
+  it('P8: 6 short on a 30 entry leaves it at 80%', () => {
+    const e = (cost: number) => ({ id: '', kind: 'upgrade' as const, building: '', node: null, label: '', cost, disabled: false, eff: 1, week: 1 });
+    expect(entryEffs([e(10), e(30)], 34)).toEqual([1, 0.8]);
+    expect(entryEffs([e(10), e(30)], 5)).toEqual([0.5, 0]);
+  });
+  it('P10, P11, P12: Disable frees Prestige and darkens the subtree, no refund; Enable re-holds it as the newest', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 3 });
+    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
+    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    const t2 = s.base.prestige.entries.find(e => e.node === 't2')!, inUse = prestigeInUse(s), gold = s.gold;
+    run(s, { t: 'disable', entry: t2.id });
+    expect(prestigeInUse(s)).toBe(inUse - t2.cost);
+    expect(s.gold).toBe(gold);
+    const act = activeNodes(s, s.base.buildings.Farm!);
+    expect(act.t2).toBeUndefined();
+    expect(act['toggle:Watering']).toBeUndefined(); // after t2 in the tree: dark
+    expect(act.eff).toBe(1);
+    expect(s.base.buildings.Farm!.tier).toBe(2); // stays built
+    run(s, { t: 'enable', entry: t2.id });
+    expect(s.gold).toBe(gold);
+    expect(s.base.prestige.entries.at(-1)!.id).toBe(t2.id);
+    expect(activeNodes(s, s.base.buildings.Farm!)['toggle:Watering']).toBe(1);
+    research(s, 'Mess Hall'); run(s, { t: 'build', building: 'Mess Hall' });
+    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Mess Hall')!.id });
+    expect(s.base.buildings['Mess Hall']!.eff).toBe(0); // disabled research darkens its building
+  });
+  it('P11: disabling a tier darkens the slot copies that opened at it', () => {
+    const s = rich();
+    build(s, 'Common Room'); // Entertainer slots 2, 3, 4 at T1, T2, T3
+    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Common Room', node: t });
+    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
+    const cr = s.base.buildings['Common Room']!;
+    expect(activeNodes(s, cr).slot0).toBe(3);
+    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't3')!.id });
+    expect(activeNodes(s, cr).slot0).toBe(2);
+    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't2')!.id });
+    expect(activeNodes(s, cr).slot0).toBe(1);
+  });
+  it('P13: repeatable nodes buy up to max and cost only the next copy', () => {
+    const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;
+    expect(room.max).toBe(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
+    const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
+    expect(c1.prestige).toBe(c0.prestige + 1);
+    expect(c1.gold).toBeGreaterThan(c0.gold);
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
+    expect(s.base.buildings.Dormitory!.nodes.room).toBe(1);
+  });
+  it('P14: Morale and Prestige research ramp with each node bought there, whatever the order', () => {
+    const s = rich();
+    expect(researchCost(s, 'Tavern')).toBe(P.prestige.research.moraleBase);
+    research(s, 'Laundry');
+    expect(researchCost(s, 'Tavern')).toBe(P.prestige.research.moraleBase + P.prestige.research.moraleStep);
+    expect(researchCost(s, 'Mess Hall')).toBe(researchCost(s, 'Tavern'));
+    research(s, 'Zoo');
+    expect(researchCost(s, 'Garden')).toBe(P.prestige.research.prestigeBase + P.prestige.research.prestigeStep);
+  });
+  it('P15, P17: research edges match the section table', () => {
+    const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;
+    for (const n of ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room']) expect(parent(n)).toEqual(['Dormitory']);
+    expect(parent('Shrine')).toEqual(['Kitchen']);
+    expect(parent('Laboratory')).toEqual(['Smithy']);
+    expect(parent('Training Pit')).toEqual(['Captive Quarters']);
+    expect(parent('Training Ground')).toEqual(['Inn']);
+    expect(parent('Colosseum')).toEqual(['Library']);
+    expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']);
+  });
+  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, no Prestige; staffed, 8 × tier + 12 × output ÷ max', () => {
+    for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) {
+      expect(b.upgrades.filter(u => u.kind === 'toggle').map(u => u.tier)).toEqual([2, 3, 4]);
+      expect(BUILDINGS[b.name]!.jobs).toHaveLength(1);
+    }
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
+    build(s, 'Garden');
+    week(s);
+    expect(s.base.prestige.sources.Garden).toBeUndefined();
+    run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
+    week(s);
+    const out = s.base.output.Garden!;
+    expect(out).toBeCloseTo(workW(5));
+    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerTier + P.prestige.buildingPerW * out, 1);
+  });
+  it('P20: a Prestige toggle the stock can\'t cover does not run and adds nothing', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
+    build(s, 'Garden');
+    run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
+    run(s, { t: 'buy', building: 'Garden', node: 't2' });
+    run(s, { t: 'buy', building: 'Garden', node: 'toggle:Running Water' });
+    s.stock.water = 0;
+    week(s);
+    const dry = s.base.prestige.sources.Garden!;
+    s.stock.water = 50;
+    week(s);
+    expect(s.base.prestige.sources.Garden!).toBeGreaterThan(dry);
+  });
+  it('P21, P22: a unique bonus is soft-capped near 20% of the max and never the biggest source; none for the Salon and Zoo', () => {
+    expect(P.prestige.bonusK.Salon).toBeUndefined();
+    expect(P.prestige.bonusK.Zoo).toBeUndefined();
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 1 });
+    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
+    for (let i = 0; i < 40; i++) s.base.prestige.entries.push({ id: `x${i}`, kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 1000, disabled: false, eff: 1, week: 1 });
+    s.base.prestige.held = 1e6;
+    week(s);
+    const main = P.prestige.buildingPerTier + P.prestige.buildingPerW * s.base.output.Library! / 2;
+    expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
+    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
+  });
+  it('P23, P25: every upgrade and every placed relic adds Prestige; moving a relic adds none by itself', () => {
+    const s = rich(), raw = (x: GameState) => Object.values(x.base.prestige.sources).reduce((a, b) => a + b, 0);
+    week(s);
+    const h0 = raw(s);
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
+    week(s);
+    expect(raw(s)).toBe(h0 + 2 * P.prestige.perUpgrade);
+    run(s, { t: 'research', building: 'Relic slots' });
+    s.roster.relics.push(relic('r1', 3));
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
+    week(s);
+    const h1 = raw(s);
+    expect(h1).toBe(h0 + 3 * P.prestige.perUpgrade + 3 * P.prestige.perRelicStar);
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Inn' } });
+    expect(s.tally.place).toBe(1);
+    week(s);
+    expect(raw(s)).toBe(h1);
+  });
+  it('P24: before a relic move, the choice lists the entries it would dim', () => {
+    const s = rich();
+    research(s, 'Mess Hall');
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    run(s, { t: 'research', building: 'Relic slots' });
+    s.roster.relics.push(relic('r1', 5));
+    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
+    RICH.delete(s);
+    week(s);
+    const held = s.base.prestige.held; // pad the in-use list to exactly the held level
+    s.base.prestige.entries.push({ id: 'pad', kind: 'upgrade', building: '', node: 'pad', label: 'pad', cost: held - prestigeInUse(s), disabled: false, eff: 1, week: 1 });
+    applyEff(s);
+    expect(projectDims(s, -5).dims.length).toBeGreaterThan(0);
+    s.screen = { name: 'building', id: 'Farm', from: 'base' };
+    const c = baseChoices(s).find(x => x.cmd.t === 'unplaceRelic')!;
+    expect((c.preview as { dims: unknown[] }).dims.length).toBeGreaterThan(0);
+  });
+  it('P21: the Guild Hall bonus counts this week\'s won quest at the recount', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Leadership: 5 });
+    build(s, 'Guild Hall');
+    run(s, { t: 'assign', unit: m.id, building: 'Guild Hall', job: 0 });
+    week(s);
+    const before = s.base.prestige.sources['Guild Hall']!;
+    s.quest.run = { result: 'win' } as GameState['quest']['run'];
+    week(s);
+    expect(s.base.prestige.sources['Guild Hall']!).toBeGreaterThan(before);
+  });
+  it('P26: the Research screen opens each owned building\'s tree', () => {
+    let s = newGame({ seed: 4 });
+    s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
+    s = step(s, choices(s).find(c => c.id === 'bd1')!.cmd).state; // the Library
+    s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
+    const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Farm')!;
+    expect(open.id).toMatch(/^rsb\d+$/);
+    s = step(s, open.cmd).state;
+    expect(s.screen).toMatchObject({ name: 'building', id: 'Farm' });
+    expect(choices(s).some(c => c.cmd.t === 'buy')).toBe(true);
+  });
+  it('P26 / B32: the base screens play as text: every listed base choice steps without an error', () => {
+    let s = newGame({ seed: 4 });
+    s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
+    expect(s.screen.name).toBe('base');
+    s.gold = 5000; s.stock.wood = 500;
+    for (const screen of ['base', 'research', 'jobs', 'dorm', 'needs', 'stock'] as const) {
+      s.screen = { name: screen, from: 'base' };
+      for (const c of choices(s).filter(x => !['open', 'back', 'endWeek'].includes(x.cmd.t))) {
+        const r = step(s, c.cmd);
+        expect(r.events.filter(e => e.t === 'error'), `${screen} ${c.id}`).toEqual([]);
+      }
+    }
+  });
+});
+
+describe('goods (B19, B20, B31)', () => {
+  it('a good\'s value is computed from its recipe and roughly follows the tier frame', () => {
+    expect(goodValue('vegetables')).toBe(P.base.goodValueWp[0]);
+    expect(goodValue('linen')).toBeCloseTo(Math.max(P.base.goodValueWp[0]!, goodValue('flax') + P.base.minUnitWork));
+    expect(goodValue('feast')).toBeGreaterThanOrEqual(P.base.goodValueWp[3]!);
+  });
+});

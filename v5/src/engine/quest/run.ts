@@ -1,0 +1,170 @@
+// engine/quest/run: a quest in progress, node by node (D-0305): fights through engine/fight, checks, drops on nodes,
+// Retreat, injuries and banking. Design: docs/design/quests.md "A run", "Injuries and healing", Open details.
+
+import { P } from '../params';
+import { chance } from '../rng';
+import { SKILL_ATTR, isWorkSkill, type SkillName } from '../data';
+import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
+import { clamp, clone, findMerc, tally } from '../util';
+import { fightMerc, makeFoes, runFight } from '../fight';
+import { attr, hasTrait, injure, skillLevel } from '../roster';
+
+/** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
+export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
+
+/** D-0298: squad CHA (+1% a point from 10, summed) and Temperate/Greedy adjust the quest's gold, on top of the budget. */
+export function goldMult(mercs: Merc[]): number {
+  const q = P.quest;
+  const m = mercs.reduce((a, x) => a + q.chaGold * (attr(x, 'CHA') - 10) + Object.entries(q.traitGold).reduce((t, [k, v]) => t + (hasTrait(x, k) ? v : 0), 0), 1);
+  return Math.max(0, m);
+}
+
+/** quests.md Open details "Check odds": 50% + 10% a level of effective skill over the quest level (signed) + 1% a point of the skill's attribute over 10, clamped 5–95%. */
+export function checkChance(m: Merc, skill: SkillName, questLevel: number): number {
+  const q = P.quest, a = isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10;
+  return clamp(q.checkBase + q.checkPerLevel * (skillLevel(m, skill) - questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
+}
+
+/** D-0305, D-0308: the engine sends the squad's best merc for a check: highest effective level, then attribute, then squad order. */
+export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
+  const a = (m: Merc): number => (isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 0);
+  return mercs.reduce<Merc | undefined>((best, m) => (!best || skillLevel(m, skill) > skillLevel(best, skill) || (skillLevel(m, skill) === skillLevel(best, skill) && a(m) > a(best)) ? m : best), undefined);
+}
+
+export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
+
+/** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. */
+export function startRun(s: GameState, ev: GameEvent[]): void {
+  const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
+  const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
+  s.quest.run = {
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, findMerc(s, id)!.hp])),
+    banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null,
+  };
+  const text = `The squad sets out: ${quest.title}.`;
+  s.quest.run.log.push(text);
+  ev.push({ t: 'depart', quest: quest.id, text });
+}
+
+/** Passing a node banks its drop (D-0305). */
+function bankDrop(run: Run, d: Drop | null, ev: GameEvent[]): void {
+  if (!d) return;
+  if (d.kind === 'goods') run.banked.goods[d.good] = (run.banked.goods[d.good] ?? 0) + d.qty;
+  else run.banked.tickets.push(d.ticket);
+  const text = `Found: ${dropText(d)}.`;
+  run.log.push(text);
+  ev.push({ t: 'drop', drop: d, text });
+}
+
+/** A check's "reward shrinks" (D-0305): the cut comes off the gold still on the line (later fights, last first), then the banked gold. */
+function shrink(run: Run, amount: number): number {
+  let left = amount;
+  for (let i = run.quest.nodes.length - 1; i >= run.at && left > 0; i--) {
+    const n = run.quest.nodes[i]!;
+    if (n.kind !== 'fight') continue;
+    const cut = Math.min(n.gold, left);
+    n.gold -= cut; left -= cut;
+  }
+  const cut = Math.min(run.banked.gold, left);
+  run.banked.gold -= cut; left -= cut;
+  return amount - left;
+}
+
+/** A fight node: HP carries; 0 HP = out, 1 injury, back at 1 HP next fight; the 4th injury kills (D-0305; roster's injure). */
+function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
+  const node = run.quest.nodes[idx]!, q = run.quest;
+  if (node.kind !== 'fight') return;
+  const alive = living(s, run);
+  if (!alive.length) { run.result = 'wipe'; return; }
+  const res = runFight({
+    level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune,
+    mercs: alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes: makeFoes(q, idx, s.rng),
+  }, s.rng);
+  ev.push(...res.events);
+  for (const m of res.mercs) {
+    run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
+    if (!m.downed) continue;
+    const name = findMerc(s, m.id)?.name ?? m.id, from = ev.length, died = injure(s, m.id, ev);
+    const inj = ev.slice(from).find(e => e.t === 'injury');
+    if (inj && inj.t === 'injury') { (run.injuries[m.id] ??= []).push(inj.injury); run.log.push(`${name} goes down: ${inj.injury}.`); }
+    if (died) { run.deaths.push(m.id); run.log.push(`${name} dies of the 4th injury.`); }
+  }
+  // D-0298 (combat.md "Skill XP"): both battle skills gain XP in a fight, fired or not; each merc who fought it
+  for (const m of alive) run.skillUse[m.id] = [...(run.skillUse[m.id] ?? []), ...m.battle.map(b => b.skill)];
+  if (res.won) {
+    run.fightsWon++;
+    run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
+    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.`);
+    bankDrop(run, node.drop, ev);
+  } else if (res.outcome === 'wipe') {
+    run.result = 'wipe';
+  } else {
+    run.result = 'retreat'; // combat.md: a stalled fight ends as a Retreat
+    run.log.push(`Fight ${idx + 1} stalls: the squad pulls back.`);
+  }
+}
+
+/** A check node (D-0305, D-0308): the best merc in its skill tries; the outcome is immediate only (grow, shrink or fail). */
+function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
+  const node = run.quest.nodes[idx]!;
+  if (node.kind !== 'check') return;
+  const m = checker(living(s, run), node.skill);
+  if (!m) { run.result = 'wipe'; return; }
+  const p = checkChance(m, node.skill, run.quest.level), passed = chance(s.rng, p);
+  (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
+  const out = passed ? node.pass : node.fail;
+  let what: string;
+  if (out.kind === 'grow') { run.banked.gold += out.amount; what = `reward +${out.amount} gold`; }
+  else if (out.kind === 'shrink') what = `reward −${shrink(run, out.amount)} gold`;
+  else { run.result = 'failed'; what = 'the quest fails'; }
+  const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
+  run.log.push(text);
+  ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
+  if (!run.result) bankDrop(run, node.drop, ev);
+}
+
+/** Play the next node; the run resolves on its own (D-0305). Sets run.result when the line ends, the squad wipes or a check fails it. */
+export function advanceRun(s: GameState, ev: GameEvent[]): void {
+  const run = s.quest.run;
+  if (!run || run.result) return;
+  const node = run.quest.nodes[run.at]!, idx = run.at;
+  ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
+  if (node.kind === 'fight') playFight(s, run, idx, ev);
+  else playCheck(s, run, idx, ev);
+  run.at++;
+  if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
+  if ((run.result as Run['result']) === 'wipe') { // quests.md Open details (v4): a wipe keeps 20% of the banked gold; drops found are lost
+    run.banked = { gold: Math.floor(run.banked.gold * P.quest.wipeKeep), goods: {}, tickets: [] };
+    run.log.push('The squad is wiped out.');
+  }
+  if (run.result) endLine(run, ev);
+}
+
+function endLine(run: Run, ev: GameEvent[]): void {
+  const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
+  run.log.push(text);
+  ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });
+}
+
+/** D-0305: Retreat, any time, never asked: keeps the drops found and the gold banked for the fights cleared. */
+export function retreatRun(s: GameState, ev: GameEvent[]): void {
+  const run = s.quest.run;
+  if (!run || run.result) return;
+  run.result = 'retreat';
+  run.log.push('The squad retreats.');
+  endLine(run, ev);
+}
+
+/** Step 1: bank the ended run: gold × the squad's CHA and trait factor (D-0298), goods to stock, Unknowns to the roster. */
+export function bankRun(s: GameState, ev: GameEvent[]): void {
+  const run = s.quest.run;
+  if (!run || !run.result || run.paid != null) return;
+  const paid = Math.round(run.banked.gold * goldMult(living(s, run)));
+  run.paid = paid;
+  s.gold += paid;
+  for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
+  s.roster.tickets.push(...run.banked.tickets);
+  tally(s, 'unknown', run.banked.tickets.length);
+  if (run.result === 'win') s.quest.completed++;
+  ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
+}

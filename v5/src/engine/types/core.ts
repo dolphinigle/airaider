@@ -1,0 +1,139 @@
+// Core types: GameState, the weekly path (phase + screen), Choice, Command and GameEvent unions, the week report and the
+// per-week history the bench reads. Each system's own shapes live in its file (base.ts, roster.ts, quest.ts, fight.ts, text.ts).
+// Everything is plain JSON (ARCHITECTURE.md rule 2): no classes, Maps, Sets, functions or undefined-only fields.
+
+import type { RngState } from '../rng';
+import type { BaseCommand, BaseEvent, BaseState, Stock } from './base';
+import type { RosterCommand, RosterEvent, RosterState } from './roster';
+import type { QuestCommand, QuestEvent, QuestState } from './quest';
+import type { FightEvent } from './fight';
+import type { AiState, TextCommand } from './text';
+
+// ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
+
+/**
+ * The 15 screens of D-0320 (Dormitory and Captive Quarters counted apart here, so 16 names).
+ * Weekly path: board → base (End week) → run → reward → report → board. The rest open from the base.
+ */
+export type ScreenName =
+  | 'board' | 'base' | 'run' | 'reward' | 'report'
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research';
+/** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
+export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
+
+/**
+ * Where the week stands. 'plan': before End week (the board and every base screen; the player does everything here).
+ * 'run': the quest plays node by node. 'reward': the quest's result. 'report': the resolved week (Base report).
+ * Home work and the rest of the week resolve when the run ends (or at End week with no quest), before 'reward'/'report' show.
+ */
+export type WeekPhase = 'plan' | 'run' | 'reward' | 'report';
+
+// ------------------------------------------------------------ the state (the save)
+
+export interface GameState {
+  v: 5;
+  seed: number;
+  rng: RngState;           // the one seeded RNG (rng.ts); AI replies never draw from it (ui-ai.md)
+  week: number;            // 1-based; advances when a week resolves (loop.md step 8)
+  phase: WeekPhase;
+  screen: Screen;
+  gold: number;            // may go below 0: wages are paid into debt (D-0298)
+  stock: Stock;            // goods on hand (decimals; no cap, no spoilage, D-0301)
+  base: BaseState;         // buildings, research, Prestige, access (base.ts)
+  roster: RosterState;     // mercs, captives, Unknowns, relics, materials (roster.ts)
+  quest: QuestState;       // board, plan, run, War Room target, Market (quest.ts)
+  ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
+  report: WeekReport | null; // the last resolved week, shown on the Base report
+  history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
+  tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
+  nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, gear, quests, wares)
+}
+
+export interface NewGameOpts { seed: number }
+
+// ------------------------------------------------------------ commands, choices, events
+
+/** Navigation and the week's flow (engine/week). */
+export type WeekCommand =
+  | { t: 'open'; screen: ScreenName; id?: string } // open a screen (base screens from the base; roster and merc also from the board)
+  | { t: 'back' }                                  // back to the phase's main screen (board or base)
+  | { t: 'endWeek' }                               // D-0320: the base grid's End week
+  | { t: 'continue' };                             // reward → report → next week's board
+
+/** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand;
+export type CommandTag = Command['t'];
+
+/** One legal action: a complete command plus what the player must see before picking it (D-0323). */
+export interface Choice {
+  id: string;              // short, unique in this state; each module keeps its own id prefixes (ARCHITECTURE.md "Choice ids")
+  label: string;
+  cmd: Command;
+  group?: string;          // for grouping in a UI ("squad", "build", "jobs" …)
+  preview?: Record<string, unknown>; // numbers the player sees first (cost, odds, Prestige after, dims …); computed by the engine
+}
+
+export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week'; text: string; week?: number }
+/** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
+export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent;
+export interface StepResult { state: GameState; events: GameEvent[] }
+
+// ------------------------------------------------------------ the week report (Base report screen, D-0320)
+
+/** What one worker made this week (the report's middle part). */
+export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string }
+
+export interface WeekReport {
+  week: number;                          // the week this reports on
+  quest: { quest: string; title: string; outcome: string } | null;
+  bubbles: { unit: string; line: string }[]; // 2–3 speech bubbles; empty with the AI off (D-0320)
+  work: WorkLine[];
+  made: Record<string, number>;          // goods made, all buildings
+  used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)
+  morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
+  wages: number;
+  prestige: { held: number; inUse: number };
+  lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
+}
+
+// ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)
+
+/**
+ * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
+ * big:   hire, keep (roster) · levelUp (roster, mercs and captives) · build, upgrade, research (base)
+ * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
+ *        · forge (roster)
+ * other: dismiss, death (roster), sell, buy (quest)
+ * Prestige held up and Morale up are read from the history lines, not tallied.
+ */
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'dismiss' | 'death' | 'sell' | 'buy';
+export type Tally = Partial<Record<TallyKey, number>>;
+
+export interface WeekLog {
+  week: number;
+  gold: number;
+  prestigeHeld: number;
+  prestigeInUse: number;
+  research: number;        // research nodes owned
+  buildings: number;       // buildings standing
+  upgrades: number;        // upgrade-tree copies owned (rooms included)
+  mercs: number;
+  captives: number;
+  levelSum: number;        // sum of merc levels
+  levelMax: number;
+  skillSum: number;        // sum of trained skill levels, mercs and captives
+  xpBlocked: number;       // mercs with full XP whose Morale blocks the click
+  moraleAvg: number;
+  moraleLevelAvg: number;  // average level the mercs' Morale supports
+  moraleMax: number;       // highest merc Morale
+  moraleUp: number;        // units whose Morale (Terror) rose this week: balance.md §2's small event "any merc's Morale above last week's"
+  starAvg: number;         // mean merc star (the roster's quality over time)
+  gearSum: number;         // forged kits worn, summed quality (gear progress)
+  relicsPlaced: number;    // relics in open slots
+  goodsMade: number;       // total units made this week
+  goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)
+  stockUnits: number;      // total units in stock after the week
+  wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
+  quest: { difficulty: string; level: number; outcome: string } | null;
+  tally: Tally;            // the week's progress events (balance.md §2)
+}

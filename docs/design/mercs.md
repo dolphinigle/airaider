@@ -192,6 +192,9 @@ Every Type has the same shape (D-0299):
 - **Faces** (mercs and captives) show initials until the image lands, and always outside Luna mode, since images are made only in Luna mode. Claude's reading of D-0316, D-0320 and D-0323.
 - **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
 - **Trainee XP** is merc XP, scaled by the training building's output. Claude's reading of D-0300.
+- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; a Trainee's XP is the Trainee XP × its share of the training building's output; a skill at the merc's level banks at most one level's XP. Claude's reading (build).
+- **Relic Craftsmanship** is rolled from the relic's star and is not capped by its level (the level caps quality stars only). Claude's reading (build).
+- **Looks:** a Looks body trait is the Very step (±2 CHA) 25% of the time (sketch). Claude's reading (build).
 
 ## Core gaps
 None.

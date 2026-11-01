@@ -1,0 +1,389 @@
+// engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research, building
+// (its card and mini tree), jobs, dorm, cells, needs (one tab per need), stock (read only). Ids: bd rs up tog tick as un acc
+// rel unrel dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
+
+import { P } from '../params';
+import { BUILDINGS, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, isBattleSkill } from '../data';
+import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, RelicSlotRef, Want } from '../types';
+import { pick } from '../rng';
+import { skillLevel } from '../roster';
+import { allUnits, err, findUnit, hashPick, info, round1, tally } from '../util';
+import {
+  activeNodes, activeSlots, activeTier, applyEff, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  slotOpen,
+} from './rules';
+import { RELIC_NODE, buildCost, copyTier, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { needItems, prestigeSources, servedItems, unlockedGoods } from './week';
+
+// ------------------------------------------------------------ reads the screens share
+
+export const libraryOpen = (s: GameState): boolean => !!s.base.buildings.Library; // D-0300, D-0307: unstaffed, any tier
+
+/** Buildings research has unlocked and that are not built yet (+ Build lists these, D-0317, D-0320). */
+export const buildable = (s: GameState): string[] => s.base.research.filter(n => BUILDINGS[n] && !s.base.buildings[n]);
+
+/** D-0307 / balance.md: research costs Prestige only; Morale and Prestige ramp by nodes bought there, the rest by depth + bought. */
+export function researchCost(s: GameState, id: string): number {
+  const sec = RESEARCH_NODES[id]?.section, r = P.prestige.research;
+  const bought = s.base.prestige.entries.filter(e => e.kind === 'research' && RESEARCH_NODES[e.building]?.section === sec).length;
+  if (sec === 'Morale') return r.moraleBase + r.moraleStep * bought;
+  if (sec === 'Prestige') return r.prestigeBase + r.prestigeStep * bought;
+  return r.otherBase + r.otherPerDepth * researchDepth(id) + r.otherPerBought * bought;
+}
+/** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
+export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
+  return RESEARCH.sections.flatMap(sec => sec.nodes.filter(n => !s.base.research.includes(n.id)).map(n => ({
+    id: n.id, section: sec.name, ready: n.parents.every(p => s.base.research.includes(p)), cost: researchCost(s, n.id),
+  })));
+}
+/** The relic-slot node is open once any building reaches tier 2 (base.md Open details). */
+export const relicNodeReady = (s: GameState): boolean => !s.base.relicSlots && Object.values(s.base.buildings).some(b => b.tier >= 2);
+
+/** The tier a building must run at to buy a node's next copy: a tier step from the tier below, the rest at their own (D-0303). */
+export const needTier = (n: NodeDef, copies: number): number => (n.kind === 'tier' ? n.tier - 1 : copyTier(n, copies));
+/** A node's next copy as shown: "Farmer slot 2", "Room 5", "Tier 2". */
+export const nodeLabel = (b: BuildingState, n: NodeDef, copies: number): string =>
+  n.kind === 'slot' ? `${n.label} ${b.jobs[n.job!]!.slots + 1}` : n.kind === 'room' ? `${n.label} ${b.rooms.length + 1}` : n.kind === 'yield' ? `Yield: ${n.label}` : n.max === 1 ? n.label : `${n.label} #${copies + 1}`;
+
+/** One node's state on a building's tree: copies owned, the next copy's cost, and why it can't be bought now (or null). */
+export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = activeNodes(s, b)): { copies: number; cost: Cost; blocked: string | null } {
+  const copies = b.nodes[n.id] ?? 0, cost = nodeCost(b.name, n, copies);
+  let blocked: string | null = null;
+  if (n.max != null && copies >= n.max) blocked = 'maxed';
+  else if (n.parent !== 'b' && !act[n.parent]) blocked = `needs ${treeOf(b.name).find(x => x.id === n.parent)?.label ?? n.parent}`;
+  else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
+  else if (!libraryOpen(s)) blocked = 'build the Library first'; // D-0307: Prestige opens with the Library
+  else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
+  return { copies, cost, blocked };
+}
+
+/** Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308). */
+export function projectDims(s: GameState, delta: number): { held: number; dims: { label: string; eff: number }[] } {
+  const held = Math.floor(Object.values(prestigeSources(s)).reduce((a, b) => a + b, 0) + delta + 1e-9);
+  return { held, dims: dimsAt(s, held) };
+}
+
+/** Every relic slot that is open now: buildings (the global node), rooms and cells (their housing node). */
+export function openSlots(s: GameState): RelicSlotRef[] {
+  const out: RelicSlotRef[] = [];
+  for (const b of Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos)) {
+    const ref: RelicSlotRef = { kind: 'building', building: b.name };
+    if (slotOpen(s, ref)) out.push(ref);
+    b.rooms.forEach((_, i) => { const r: RelicSlotRef = { kind: b.name === 'Dormitory' ? 'room' : 'cell', index: i }; if (slotOpen(s, r)) out.push(r); });
+  }
+  return out;
+}
+export const slotName = (s: GameState, r: RelicSlotRef): string => (r.kind === 'building' ? r.building : `${r.kind} ${r.index + 1}`);
+
+// ------------------------------------------------------------ choices
+
+/** Choices on the base screens this module owns; phase 'plan' only (loop.md: everything at home happens before End week). */
+export function baseChoices(s: GameState): Choice[] {
+  if (s.phase !== 'plan') return [];
+  const sc = s.screen;
+  switch (sc.name) {
+    case 'base': return buildChoices(s);
+    case 'research': return [...researchChoices(s), ...buildChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
+    case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
+    case 'jobs': return jobsChoices(s);
+    case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Captive Quarters');
+    case 'needs': return needsChoices(s, sc.id);
+    default: return [];
+  }
+}
+
+function buildChoices(s: GameState): Choice[] {
+  return buildable(s).flatMap((name, i) => {
+    const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
+    if (shortOf(s, cost).length || res?.disabled) return [];
+    return [{ id: `bd${i + 1}`, label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
+  });
+}
+
+function researchChoices(s: GameState): Choice[] {
+  if (!libraryOpen(s)) return [];
+  const free = prestigeFree(s), out: Choice[] = [];
+  researchOpen(s).forEach((r, i) => {
+    if (r.ready && r.cost <= free) out.push({ id: `rs${i + 1}`, label: `Research ${r.id} (${r.section}, ◆${r.cost})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
+  });
+  const rc = relicNodeCost();
+  if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
+  return out;
+}
+
+/** prestige.md "The mock": an owned building's node opens its own tree (rsb<n>: the building card, by grid order). */
+function treeChoices(s: GameState): Choice[] {
+  if (!libraryOpen(s)) return [];
+  return Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).map((b, i) => ({
+    id: `rsb${i + 1}`, label: `Open ${b.name}'s tree`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } as const,
+  }));
+}
+
+/** Disable / Enable for the in-use entries that pass `keep` (dis<k>/en<k>, k = the entry's place in the list). */
+function entryChoices(s: GameState, keep: (e: PrestigeEntry) => boolean): Choice[] {
+  const free = prestigeFree(s), out: Choice[] = [];
+  s.base.prestige.entries.forEach((e, i) => {
+    if (!keep(e)) return;
+    if (!e.disabled) out.push({ id: `dis${i + 1}`, label: `Disable ${e.label} (frees ◆${e.cost}; no refund)`, group: 'prestige', cmd: { t: 'disable', entry: e.id } });
+    else if (e.cost <= free) out.push({ id: `en${i + 1}`, label: `Enable ${e.label} (◆${e.cost})`, group: 'prestige', cmd: { t: 'enable', entry: e.id } });
+  });
+  return out;
+}
+
+const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!; return j.skill ? skillLevel(m, j.skill) : 0; };
+const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
+  const j = JOBS[b]![k]!, away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
+  return `${m.name}${j.skill ? ` (${j.skill} ${round1(skillOf(m, b, k))})` : ''} → ${j.name} @ ${b}${away}`;
+};
+
+/** Assign choices for one building's free slots: every eligible unit not already there, best in the Job's skill first (D-0320). */
+function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNodes(s, b)): Choice[] {
+  const out: Choice[] = [];
+  jobsOf(b.name).forEach((j, k) => {
+    if (b.jobs[k]!.workers.length >= activeSlots(act, k)) return;
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id)).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
+      .forEach(m => out.push({ id: '', label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k } }));
+  });
+  return out;
+}
+const numbered = (cs: Choice[], prefix: string): Choice[] => cs.map((c, i) => ({ ...c, id: `${prefix}${i + 1}` }));
+function unassignFor(s: GameState, bs: BuildingState[]): Choice[] {
+  return bs.flatMap(b => b.jobs.flatMap((j, k) => j.workers.map(id => {
+    const m = findUnit(s, id);
+    return { id: '', label: `Unassign ${m?.name ?? id} from ${JOBS[b.name]![k]!.name} @ ${b.name}`, group: 'jobs', cmd: { t: 'unassign', unit: id } } as Choice;
+  })));
+}
+
+function buildingChoices(s: GameState, b: BuildingState): Choice[] {
+  const act = activeNodes(s, b), out: Choice[] = [];
+  // the mini tree (D-0307): every buyable node, numbered by its place in the tree
+  treeOf(b.name).forEach((n, i) => {
+    const st = nodeState(s, b, n, act);
+    if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${nodeLabel(b, n, st.copies)} (${costText(st.cost)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+  });
+  // toggles (D-0300): owned, active; a need or dread good is a toggle too
+  treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]).forEach((n, i) => {
+    const on = b.toggles[n.id] !== false;
+    out.push({ id: `tog${i + 1}`, label: `Switch ${n.label} ${on ? 'off' : 'on'}`, group: 'toggle', cmd: { t: 'toggle', building: b.name, toggle: n.id, on: !on } });
+  });
+  // the production checklist (D-0300)
+  if (isProduction(b.name)) unlockedGoods(s, b, act).forEach((g, i) => {
+    const on = b.ticks.includes(g);
+    out.push({ id: `tick${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${g}`, group: 'production', cmd: { t: 'tick', building: b.name, good: g, on: !on } });
+  });
+  out.push(...numbered(assignFor(s, b, allUnits(s), act), 'as'), ...numbered(unassignFor(s, [b]), 'un'));
+  // its relic slot (D-0300: any relic fits)
+  const slot: RelicSlotRef = { kind: 'building', building: b.name };
+  if (slotOpen(s, slot)) out.push(...relicChoices(s, [slot]));
+  out.push(...entryChoices(s, e => e.building === b.name));
+  return out;
+}
+
+function jobsChoices(s: GameState): Choice[] {
+  const bs = Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos);
+  const working = new Set(bs.flatMap(b => b.jobs.flatMap(j => j.workers)));
+  const idle = allUnits(s).filter(m => !working.has(m.id));
+  return [...numbered(bs.flatMap(b => assignFor(s, b, idle)), 'as'), ...numbered(unassignFor(s, bs), 'un')];
+}
+
+const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (next week dims: ${d.map(x => `${x.label} ${Math.round(x.eff * 100)}%`).join(', ')})` : '');
+/** Place (rel<n>: each unplaced relic into each given slot) and take out (unrel<n>), with the dims a move would cause (D-0292). */
+function relicChoices(s: GameState, slots: RelicSlotRef[]): Choice[] {
+  const loose = s.roster.relics.filter(r => !r.slot), place: Choice[] = [], take: Choice[] = [];
+  for (const slot of slots) {
+    const cur = relicIn(s, slot);
+    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: '', label: `Place ${r.name} (${r.star}★) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
+    if (cur) { const p = projectDims(s, -cur.star); take.push({ id: '', label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
+  }
+  return [...numbered(place, 'rel'), ...numbered(take, 'unrel')];
+}
+
+function housingChoices(s: GameState, name: string): Choice[] {
+  const h = s.base.buildings[name];
+  if (!h) return [];
+  const out: Choice[] = [], room = treeOf(name).find(n => n.kind === 'room')!;
+  const st = nodeState(s, h, room);
+  if (!st.blocked) out.push({ id: 'up1', label: `Buy ${nodeLabel(h, room, st.copies)} (${costText(st.cost)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: room.id }, preview: { ...st.cost } });
+  const slots = h.rooms.map((_, i): RelicSlotRef => ({ kind: name === 'Dormitory' ? 'room' : 'cell', index: i })).filter(r => slotOpen(s, r));
+  return [...out, ...relicChoices(s, slots)];
+}
+
+/** The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per served good (acc<n>, D-0300). */
+function needsChoices(s: GameState, tab: string | undefined): Choice[] {
+  const out: Choice[] = [...NEEDS, ...(s.base.buildings['Captive Quarters'] ? DREADS : [])].filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${n} tab`, group: 'open', cmd: { t: 'open', screen: 'needs', id: n } as const }));
+  if (!tab) return out;
+  const dread = (DREADS as readonly string[]).includes(tab);
+  const goods = [...new Set(servedItems(s, tab).flatMap(i => i.goods))];
+  const units = dread ? s.roster.captives : s.roster.mercs, acc: Choice[] = [];
+  for (const m of units) for (const g of goods) {
+    const on = !(s.base.noAccess[m.id] ?? []).includes(g);
+    acc.push({ id: '', label: `${on ? 'Untick' : 'Tick'} ${g} for ${m.name}`, group: 'access', cmd: { t: 'access', unit: m.id, good: g, on: !on } });
+  }
+  return [...out, ...numbered(acc, 'acc')];
+}
+
+// ------------------------------------------------------------ commands
+
+/** A building's relic wants: its Job's skill, then one random Type (D-0299, D-0303; the theme's Style comes with the AI theme). */
+export function rollWants(name: string, rnd: (xs: readonly string[]) => string): Want[] {
+  const j = JOBS[name]?.find(x => x.kind === 'worker'), out: Want[] = [];
+  if (j?.skill) out.push({ group: 'Skill', value: isBattleSkill(j.skill) ? 'Magic' : RELIC_SKILLS.includes(j.skill) ? j.skill : 'Combat' });
+  if (!isHousing(name)) out.push({ group: 'Type', value: rnd(RELIC_TYPES) });
+  return out;
+}
+export const hashWants = (name: string): Want[] => rollWants(name, xs => hashPick(name, xs));
+
+function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled' | 'week'>): PrestigeEntry {
+  const entry: PrestigeEntry = { ...e, id: `pe${s.nextId++}`, eff: 1, disabled: false, week: s.week };
+  s.base.prestige.entries.push(entry);
+  return entry;
+}
+
+/** A freshly built building at tier 1: its Jobs with their first slot (D-0303), a production building's base goods ticked, housing's starting rooms. */
+export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name)): BuildingState {
+  const def = BUILDINGS[name];
+  if (!def) throw new Error(`no building ${name}`);
+  const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
+  return {
+    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map(() => ({ slots: 1, workers: [] })), toggles: {},
+    ticks: isProduction(name) ? [...def.base.goods] : [], relicWants: wants,
+    rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
+  };
+}
+
+/** Apply a BaseCommand (already checked against choices(); 'theme' comes outside choices and is checked here). */
+export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]): void {
+  switch (cmd.t) {
+    case 'build': {
+      const name = cmd.building, cost = buildCost(name);
+      if (!buildable(s).includes(name)) return err(ev, `${name} is not researched or already built.`); // D-0301, D-0307
+      if (shortOf(s, cost).length) return err(ev, `${name}: short of ${shortOf(s, cost).join(', ')}.`);
+      pay(s, cost); // D-0307: goods and gold, no Prestige
+      const pos = Math.max(-1, ...Object.values(s.base.buildings).map(b => b.pos)) + 1;
+      s.base.buildings[name] = makeBuilding(name, pos, rollWants(name, xs => pick(s.rng, xs)));
+      applyEff(s);
+      tally(s, 'build');
+      ev.push({ t: 'built', building: name, text: `Built ${name} (${costText(cost)}).` });
+      return;
+    }
+    case 'research': {
+      if (!libraryOpen(s)) return err(ev, 'Research opens once the Library is built.'); // D-0300, D-0307
+      if (cmd.building === RELIC_NODE) {
+        const c = relicNodeCost();
+        if (!relicNodeReady(s) || shortOf(s, c).length) return err(ev, `${RELIC_NODE}: not available.`);
+        pay(s, c);
+        s.base.relicSlots = true;
+        newEntry(s, { kind: 'upgrade', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: c.prestige });
+        tally(s, 'upgrade'); // balance.md §2: the relic-slot node is an upgrade
+        ev.push({ t: 'researched', building: '', node: RELIC_NODE, text: `Researched ${RELIC_NODE}: every building has a relic slot.` });
+        applyEff(s);
+        return;
+      }
+      const r = researchOpen(s).find(x => x.id === cmd.building);
+      if (!r || !r.ready) return err(ev, `${cmd.building} can't be researched now (its parent first, D-0307).`);
+      if (r.cost > prestigeFree(s)) return err(ev, `${cmd.building}: needs ◆${r.cost} free.`); // D-0308
+      s.base.research.push(r.id);
+      newEntry(s, { kind: 'research', building: r.id, node: null, label: `Research: ${r.id}`, cost: r.cost });
+      tally(s, 'research');
+      ev.push({ t: 'researched', building: r.id, text: `Researched ${r.id} (◆${r.cost}); build it with goods and gold.` });
+      applyEff(s);
+      return;
+    }
+    case 'buy': {
+      const b = s.base.buildings[cmd.building], n = treeOf(cmd.building).find(x => x.id === cmd.node);
+      if (!b || !n) return err(ev, `No node ${cmd.node} on ${cmd.building}.`);
+      const st = nodeState(s, b, n);
+      if (st.blocked) return err(ev, `${n.label}: ${st.blocked}.`);
+      const lbl = nodeLabel(b, n, st.copies), copy = st.copies + 1;
+      pay(s, st.cost);
+      b.nodes[n.id] = copy;
+      newEntry(s, { kind: 'upgrade', building: b.name, node: n.max === 1 ? n.id : `${n.id}#${copy}`, label: `${b.name}: ${lbl}`, cost: st.cost.prestige });
+      if (n.kind === 'tier') b.tier = Math.max(b.tier, n.tier) as BuildingState['tier'];
+      if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
+      if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
+      if (n.kind === 'toggle') b.toggles[n.id] = true;
+      if (n.kind === 'yield' && !b.ticks.includes(n.good!)) b.ticks.push(n.good!);
+      tally(s, 'upgrade');
+      ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
+      applyEff(s);
+      return;
+    }
+    case 'disable': case 'enable': {
+      const i = s.base.prestige.entries.findIndex(e => e.id === cmd.entry), e = s.base.prestige.entries[i];
+      if (!e) return err(ev, 'No such entry.');
+      if (cmd.t === 'disable') {
+        if (e.disabled) return err(ev, `${e.label} is already disabled.`);
+        e.disabled = true; // D-0307: stays built, goes dark, frees its Prestige; nothing refunds goods or gold
+      } else {
+        if (!e.disabled) return err(ev, `${e.label} is already on.`);
+        if (e.cost > prestigeFree(s)) return err(ev, `${e.label}: needs ◆${e.cost} free.`); // D-0308
+        e.disabled = false;
+        e.week = s.week;
+        s.base.prestige.entries.splice(i, 1);
+        s.base.prestige.entries.push(e); // prestige.md Open details: re-enabled = the newest
+      }
+      applyEff(s);
+      ev.push({ t: cmd.t === 'disable' ? 'disabled' : 'enabled', building: e.building, ...(e.node ? { node: e.node } : {}), text: `${cmd.t === 'disable' ? 'Disabled' : 'Enabled'} ${e.label} (◆${e.cost}).` });
+      return;
+    }
+    case 'toggle': {
+      const b = s.base.buildings[cmd.building];
+      if (!b || !activeNodes(s, b)[cmd.toggle]) return err(ev, 'No such toggle.');
+      b.toggles[cmd.toggle] = cmd.on;
+      return info(ev, `${b.name}: ${treeOf(b.name).find(n => n.id === cmd.toggle)?.label} ${cmd.on ? 'on' : 'off'}.`);
+    }
+    case 'tick': {
+      const b = s.base.buildings[cmd.building];
+      if (!b || !unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${cmd.building} can't make ${cmd.good}.`);
+      b.ticks = cmd.on ? [...b.ticks.filter(g => g !== cmd.good), cmd.good] : b.ticks.filter(g => g !== cmd.good);
+      return info(ev, `${b.name}: ${cmd.good} ${cmd.on ? 'ticked' : 'unticked'}.`);
+    }
+    case 'assign': {
+      const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
+      if (!b || !j || !m) return err(ev, 'No such Job or unit.');
+      if (!canWork(m, j)) return err(ev, `${m.name} can't work as ${j.name}.`); // D-0298, D-0299
+      if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job)) return err(ev, `${j.name}: no free slot.`);
+      for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
+      b.jobs[cmd.job]!.workers.push(m.id);
+      return info(ev, `${m.name} works as ${j.name} at ${b.name}.`);
+    }
+    case 'unassign': {
+      const m = findUnit(s, cmd.unit);
+      for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== cmd.unit);
+      return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
+    }
+    case 'access': {
+      const off = s.base.noAccess[cmd.unit] ?? [];
+      s.base.noAccess[cmd.unit] = cmd.on ? off.filter(g => g !== cmd.good) : [...off.filter(g => g !== cmd.good), cmd.good];
+      if (!s.base.noAccess[cmd.unit]!.length) delete s.base.noAccess[cmd.unit];
+      return info(ev, `${findUnit(s, cmd.unit)?.name}: ${cmd.good} ${cmd.on ? 'ticked' : 'unticked'}.`);
+    }
+    case 'placeRelic': {
+      const r = s.roster.relics.find(x => x.id === cmd.relic);
+      if (!r || !slotOpen(s, cmd.slot)) return err(ev, 'That relic slot is not open.');
+      const cur = relicIn(s, cmd.slot);
+      if (cur && cur.id !== r.id) cur.slot = null;
+      if (!r.slot) tally(s, 'place'); // moving a placed relic is not progress (D-0292: no reward for rotating)
+      r.slot = cmd.slot;
+      return info(ev, `${r.name} placed in ${slotName(s, cmd.slot)}.`);
+    }
+    case 'unplaceRelic': {
+      const r = s.roster.relics.find(x => x.id === cmd.relic);
+      if (!r?.slot) return err(ev, 'That relic is not placed.');
+      const where = slotName(s, r.slot);
+      r.slot = null;
+      return info(ev, `${r.name} taken out of ${where}.`);
+    }
+    case 'theme': {
+      // D-0303, D-0308: only the Job's title, flavor, wanted traits and the relic Style change (the AI fills them, stage 6);
+      // skill, slots and output never do. The Dormitory cannot be themed (D-0300). Renovation cost: the balancer's (free for now).
+      const b = s.base.buildings[cmd.building], text = cmd.text.trim().slice(0, 200);
+      if (!b || b.name === 'Dormitory' || !text) return err(ev, `${cmd.building} can't be themed.`);
+      b.theme = { text, title: JOBS[b.name]?.find(j => j.kind === 'worker')?.name ?? b.name, flavor: '', traits: [], style: null };
+      b.relicWants = b.relicWants.filter(w => w.group !== 'Style');
+      return info(ev, `${b.name} themed: "${text}".`);
+    }
+  }
+}
+
+export { sameSlot, needItems };

@@ -1,0 +1,300 @@
+// Every tunable (ARCHITECTURE.md rule 4, D-0321 principle 12): one object, grouped by system, each entry citing its decision
+// or `sketch` (a placeholder for the balancer). Starting values are docs/design/balance.md's (E-0038's paper walk); where
+// balance.md is silent, the design page's sketch stands (cited). Never inline a tunable in code; content tables are data/*.json.
+// The bench may override entries by path (`--set quest.goodsDiscount=0.4`), so keep every value a plain number, array or object.
+// Several system agents edit this file: change only your own section, and re-read before each edit.
+
+export const P = {
+  // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
+  start: {
+    gold: 60,                // balance.md: the Library (25 g) in week 1 + about 4 weeks of wages (3 Lv 1 mercs at 2 g)
+    stock: { wood: 6 } as Record<string, number>, // balance.md: 6 WP of wood (the Library costs 2)
+    starters: 3,             // D-0298: 3 starter mercs
+    starterFighters: 2,      // D-0298: of whom 2 have a battle skill
+    starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
+    starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter)
+    buildings: ['Dormitory', 'Farm', 'Work Yard', 'War Room', 'Inn'], // D-0307: built at tier 1
+    marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
+  },
+
+  // ------------------------------------------------------------ the week (loop.md)
+  week: {
+    maxStepsPerWeek: 5000,   // sketch: auto-player guard against a stuck week
+  },
+
+  // ------------------------------------------------------------ base: work points, goods, building mods, costs (base.md; balance.md §3)
+  base: {
+    wpToGold: 10,            // balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321)
+    goodValueWp: [1, 2, 4, 8], // balance.md: T1–T4 goods ≈ 1 / 2 / 4 / 8 WP (D-0302: value is computed from recipes; this is the frame)
+    wpBase: 1,               // balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1)
+    wpPerLevel: 0.35,        //   1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20
+    // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum
+    eff1Mod: 0.05,           // balance.md: the tier-1 effectiveness upgrade
+    tierStepMod: 0.15,       // balance.md: each tier step T2–T4
+    toggleMod: 0.08,         // balance.md: each running toggle
+    relicModPerPoint: 0.01,  // balance.md: relic +1% a slot-score point
+    relicModCap: 0.15,       //   capped at +15%
+    // worker mods (D-0298, D-0302, D-0320): they add up
+    diligentMod: 0.1,        // D-0298: Diligent +10% home output
+    lazyMod: -0.1,           // D-0298: Lazy −10% home output
+    wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
+    attrWorkMod: 0.01,       // D-0298/D-0320: +1% a point from 10 in the skill's attribute
+    toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
+    minUnitWork: 0.5,        // sketch (base.md Open details "Unit work"): a unit's own work = tier value − its inputs' value, at least this
+    durableRate: 0.25,       // balance.md: durable goods drawn at 1/4 the basket rate
+    durableGoods: ['woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools'], // balance.md / base.md Open details
+    // build and upgrade costs (balance.md "Build and upgrade costs"): [WP of materials, gold] by the node's tier T1–T4
+    cost: {
+      build: [[2, 25], [5, 120], [20, 400], [60, 1200]],
+      tierStep: [[0, 0], [6, 150], [25, 500], [80, 1600]], // index 1–3: the step to T2 / T3 / T4
+      other: [[1, 15], [3, 60], [10, 200], [30, 600]],      // yield, toggle, special, effectiveness
+      slot: [[1, 10], [2, 40], [6, 120], [15, 300]],        // Job slot, room or cell
+    } as Record<string, [number, number][]>,
+    // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
+    costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
+    slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
+    roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
+    seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
+    // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
+    // quest buildings 1); these are the stated exceptions.
+    buildTier: {
+      Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
+      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, Market: 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2,
+    } as Record<string, number>,
+    dormRooms: [4, 6, 10, 14, 18], // D-0300 / balance.md: 4 at start, then max by tier 1–4
+    cells: [2, 3, 6, 9, 12], // D-0300 / balance.md: 2 at start, then max by tier 1–4
+  },
+
+  // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
+  morale: {
+    basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
+    itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
+    servicePerWp: 0.25,      // balance.md: service points = need building output ÷ 4, added to each served merc's need score
+    foodPenalty: -2,         // balance.md: Food at zero −2 (D-0307)
+    dreadFactor: 2,          // balance.md / D-0299: a dread gives 2 × its item tier and draws 2Q (4Q for two, 2/3 of a merc's 6Q)
+    roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its captive's Terror)
+    // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
+    forLevel: [0, 0, 0, 1, 1, 1.5, 2, 3, 4, 5, 12, 18, 25, 34, 44, 55, 67, 80, 95, 125, 165],
+    traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
+  },
+
+  // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
+  prestige: {
+    perBuilding: 2,          // balance.md: each building standing
+    perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell)
+    perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
+    buildingPerTier: 8,      // balance.md: a staffed Prestige building holds 8 × its tier
+    buildingPerW: 12,        //   + 12 × Σ worker W × (1 + building mods) ÷ the Job's max slots
+    buildingMax: 160,        // balance.md: a maxed, well-staffed Prestige building ≈ 160 (+ its bonus)
+    bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
+    bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, gear/relic star ~2)
+    research: {              // balance.md "Prestige cost"
+      moraleBase: 4, moraleStep: 3,      // Morale section: 4 + 3 × Morale nodes bought
+      prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
+      otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
+    },
+    tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
+    otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
+    slotBase: 1,             // balance.md: Job slot 1 + copies already bought; room or cell 1 + copies past the start
+    relicSlotNode: 3,        // balance.md: the relic-slot node
+  },
+
+  // ------------------------------------------------------------ mercs, captives, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
+  roster: {
+    maxLevel: 20,            // D-0291
+    // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
+    xpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848],
+    workXp: 10,              // balance.md: merc XP a week of home work
+    traineeXp: 20,           // balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
+    questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
+    questXpPerLevel: 0.1,
+    intXp: 0.01,             // balance.md / D-0298: INT ±1% merc XP a point from 10
+    wagePerW: 2,             // balance.md: wage = round(2 × W(level)) gold a week (a fifth of the merc's bare work at the peg)
+    traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
+    // skill XP (D-0298): not in balance.md; sketches for the roster agent
+    skillXpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848], // sketch: as merc XP
+    skillXpWork: 10,         // sketch: a worker's Job skill XP a week
+    skillXpFight: 4,         // sketch: per battle skill per fight
+    skillXpCheck: 5,         // sketch: per check taken
+    pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
+    starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
+    attrOdds: [[5, 0.1], [6, 1], [7, 5], [8, 14], [9, 19], [10, 21.8], [11, 19], [12, 14], [13, 5], [14, 1], [15, 0.1]] as [number, number][], // D-0298: v4's bell curve
+    attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10
+    battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
+    starredCount: [[2, 10], [3, 20], [4, 25], [5, 25], [6, 15], [7, 5]] as [number, number][], // D-0298 sketch
+    starTiltQ: { base: 0.4, per: 4 }, // D-0298 sketch: weight q^steps, q = 0.4 × 4^((merc★ − 1)/4)
+    dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
+    backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
+    bodyCount: [70, 27, 3],  // D-0298 sketch: 0 / 1 / 2 body traits
+    markChance: 0.4,         // D-0298
+    personalityCount: [25, 50, 25], // D-0298 sketch: 1 / 2 / 3
+    moodChance: 0.3,         // sketch: chance of one mood trait
+    injuryAttr: -4,          // D-0305
+    maxInjuries: 3,          // D-0305: the 4th kills
+    healWpBase: 2,           // balance.md: one injury needs 2 + the merc's level WP of Doctor output
+    healWpPerLevel: 1,
+    lockerSize: 4,           // D-0304
+    ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step
+    levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
+    relicQualityCount: [40, 40, 20], // mercs.md Open details sketch: 1 / 2 / 3
+    relicMatch: 1,           // mercs.md Open details: Type and subtype match each +1 score
+    veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
+    abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked
+    wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
+    wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
+    relicNoSubtype: 0.2,     // sketch: with the AI off, a relic of a Type with subtypes has none this often (the AI may pick none)
+    marketRowPerOutput: 1,   // sketch: the Market wares' floor-star row (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
+    marketGoodsQty: 5,       // sketch: units in one goods ware
+  },
+
+  // ------------------------------------------------------------ gear and forging (quests.md Gear, D-0304; balance.md "Tickets, gear, forge")
+  gear: {
+    modPerStar: 0.6,         // balance.md: +0.6 skill levels a star (+3 at 5★)
+    modCount: { 1: [[1, 100]], 2: [[1, 90], [2, 10]], 3: [[1, 50], [2, 45], [3, 5]], 4: [[2, 60], [3, 40]], 5: [[2, 30], [3, 60], [4, 10]] } as Record<number, [number, number][]>, // quests.md sketch (v4)
+    forgeOdds: { asIs: 70, addMod: 20, up: 5, down: 5 }, // balance.md
+    forgeCost: { base: 30, perLevel: 0.15, perStar: 1.3 }, // balance.md: 30 × (1 + 0.15(L − 1)) × 1.3^(★ − 1)
+  },
+
+  // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
+  quest: {
+    // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
+    budgetDifficulty: { easy: 2.5, medium: 3.5, hard: 5 } as Record<string, number>,
+    budgetLevelCap: 15,
+    budgetPerLevel: 0.04,
+    budgetPerStar: 0.15,
+    // balance.md: squad size 1 while the best fighter is below Lv 6, 2 at Lv 6–11, 3 from Lv 12 ([from level, size])
+    squadSize: [[1, 1], [6, 2], [12, 3]] as [number, number][],
+    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
+    levelOffset: { easy: -1, medium: 0, hard: 2 } as Record<string, number>, // quests.md Open details
+    drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
+    goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
+    goodsBudgetShare: 0.2,   //   each takes 20% of the budget
+    goodsDiscount: 0.5,      //   counted at 50% (the bundle is worth 40% of the budget at home: the 2× goods discount, D-0305)
+    unknownKinds: { recruit: 30, captive: 20, relic: 25, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns
+    dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
+    // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
+    unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
+    captiveSell: { mult: 1.5, perLevel: 0.15 }, // balance.md: a captive sells at 1.5 × R, × (1 + 0.15(level − 1)) once revealed
+    warRoomStarPerTier: 0.15, // balance.md: quest star 1★; each War Room tier step adds about +15% odds for a star (2★, 3★)
+    starFoeFactor: 1.1,      // balance.md: g(L) × 1.1^(quest star − 1)
+    foeCount: [2, 4],        // D-0295: most fights 2–4 foes
+    modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
+    immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
+    checkBase: 0.5,          // quests.md Open details: pass = 50% + 10%/level over quest level + 1%/attr point, 5–95%
+    checkPerLevel: 0.1,
+    checkPerAttr: 0.01,
+    checkClamp: [0.05, 0.95],
+    checkReward: 0.1,        // quests.md Open details: ±10% of budget as gold
+    checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
+    wipeKeep: 0.2,           // quests.md Open details (v4): a wipe keeps 20% of the banked gold
+    chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
+    traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
+    targetGoodsMax: 0.5,     // quests.md Open details: a targeted goods bundle takes at most 50% of the budget
+    targetTilt: 3,           // sketch (D-0305): a ticked reward kind's weight in the other drops' kind roll × this
+    targetGoldWeight: 0.25,  // sketch (D-0305): ticked gold joins the kind roll at this weight (the other kinds sum to 1; a slot that rolls it pays gold)
+    targetGoodsStep: 0.1,    // sketch: a wanted goods bundle past targetGoodsMax shrinks to a part unit in these steps (stock is decimal, D-0301)
+    modDeal: 4,              // D-0310: the battle mods come from an even-threat deal of about 4 (the boss is in every quest's last fight)
+    checkSkillDeal: 5,       // ui-ai.md: a check-skill deal of about 5 (non-battle skills); the checks take from it
+    unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
+    // balance.md: Inn floor-star rows (v4), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + Inn tier steps + running Inn toggles
+    innRows: [
+      [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
+    ] as number[][],
+    innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
+    marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
+  },
+
+  // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")
+  fight: {
+    dt: 0.1,                 // combat.md Open details sketch: fixed time step (s)
+    queueGap: 0.5,           // combat.md Open details sketch: a queued ability fires 0.5 s after the one before
+    stallSeconds: 180,       // combat.md Open details sketch: a fight still running at 180 s ends as a Retreat
+    critChance: 0.05,        // combat.md sketch
+    critMult: 2,
+    weak: 0.15, weakPlus: 0.3, strength: 0.15, // D-0296
+    noHealSeconds: 3,        // D-0296
+    evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
+    evasiveEvery: 4,
+    thornsShare: 0.1,        // combat.md Open details sketch: 10% of a foe hit per landed hit
+    regenPerSec: 0.03,       // combat.md Open details sketch: 3% max HP a second
+    typeWeak: 1.5, typeResist: 0.5, typeImmune: 0, // D-0295/D-0315 sketch
+    swarmFoes: 5,            // D-0295
+    foeTimer: 3,             // balance.md: each foe hits on a 3 s timer
+    bossTimer: 4,            //   the boss on 4 s
+    bossShares: 2,           // balance.md: a boss takes two shares of the fight's totals
+    attrDamage: 0.01, attrCooldown: 0.01, attrHp: 0.01, // D-0298 sketch: STR/DEX/CON 1% a point from 10
+    // D-0297: the hand-tuned table per level (balance.md "Foes by quest level"; generated from g(L) = 1.2^(L−1) × lead(L),
+    // lead = 1 + 0.02(L − 3) past Lv 3, then tuned by hand). Index L − 1.
+    //   foeHp, foeDps: a fight's foe HP and damage a second per squad member (× 1.1^(★ − 1)), shared by its foes
+    //   mercHp: a bare merc's HP at that merc level (CON 10); mercDps: base damage a second per 100%/s at that ability level
+    table: [
+      { lead: 1, foeHp: 500, foeDps: 0.6, mercHp: 100, mercDps: 10 }, // L1
+      { lead: 1, foeHp: 600, foeDps: 0.72, mercHp: 120, mercDps: 12 }, // L2
+      { lead: 1, foeHp: 720, foeDps: 0.86, mercHp: 144, mercDps: 14.4 }, // L3
+      { lead: 1.02, foeHp: 881, foeDps: 1.06, mercHp: 173, mercDps: 17.28 }, // L4
+      { lead: 1.04, foeHp: 1078, foeDps: 1.29, mercHp: 207, mercDps: 20.74 }, // L5
+      { lead: 1.06, foeHp: 1319, foeDps: 1.58, mercHp: 249, mercDps: 24.88 }, // L6
+      { lead: 1.08, foeHp: 1612, foeDps: 1.93, mercHp: 299, mercDps: 29.86 }, // L7
+      { lead: 1.1, foeHp: 1971, foeDps: 2.36, mercHp: 358, mercDps: 35.83 }, // L8
+      { lead: 1.12, foeHp: 2408, foeDps: 2.89, mercHp: 430, mercDps: 43 }, // L9
+      { lead: 1.14, foeHp: 2941, foeDps: 3.53, mercHp: 516, mercDps: 51.6 }, // L10
+      { lead: 1.16, foeHp: 3591, foeDps: 4.31, mercHp: 619, mercDps: 61.92 }, // L11
+      { lead: 1.18, foeHp: 4384, foeDps: 5.26, mercHp: 743, mercDps: 74.3 }, // L12
+      { lead: 1.2, foeHp: 5350, foeDps: 6.42, mercHp: 892, mercDps: 89.16 }, // L13
+      { lead: 1.22, foeHp: 6527, foeDps: 7.83, mercHp: 1070, mercDps: 106.99 }, // L14
+      { lead: 1.24, foeHp: 7960, foeDps: 9.55, mercHp: 1284, mercDps: 128.39 }, // L15
+      { lead: 1.26, foeHp: 9706, foeDps: 11.65, mercHp: 1541, mercDps: 154.07 }, // L16
+      { lead: 1.28, foeHp: 11833, foeDps: 14.2, mercHp: 1849, mercDps: 184.88 }, // L17
+      { lead: 1.3, foeHp: 14421, foeDps: 17.31, mercHp: 2219, mercDps: 221.86 }, // L18
+      { lead: 1.32, foeHp: 17571, foeDps: 21.09, mercHp: 2662, mercDps: 266.23 }, // L19
+      { lead: 1.34, foeHp: 21405, foeDps: 25.69, mercHp: 3195, mercDps: 319.48 }, // L20
+      { lead: 1.36, foeHp: 26070, foeDps: 31.28, mercHp: 3834, mercDps: 383.38 }, // L21 (hard quests at Lv 20 run to 22)
+      { lead: 1.38, foeHp: 31744, foeDps: 38.09, mercHp: 4601, mercDps: 460.05 }, // L22
+      { lead: 1.4, foeHp: 38644, foeDps: 46.37, mercHp: 5521, mercDps: 552.06 }, // L23
+      { lead: 1.42, foeHp: 47036, foeDps: 56.44, mercHp: 6625, mercDps: 662.47 }, // L24
+      { lead: 1.44, foeHp: 57238, foeDps: 68.69, mercHp: 7950, mercDps: 794.97 }, // L25
+    ],
+    // combat.md sketch (D-0294, D-0308): ability mod count odds by the battle skill's star (0..5 mods)
+    modOdds: {
+      1: [50, 50], 1.5: [20, 65, 15], 2: [0, 60, 35, 5], 2.5: [0, 25, 55, 20], 3: [0, 0, 55, 40, 5], 3.5: [0, 0, 20, 60, 20],
+      4: [0, 0, 0, 60, 39, 1], 4.5: [0, 0, 0, 20, 77, 3], 5: [0, 0, 0, 0, 90, 10],
+    } as Record<number, number[]>,
+    // combat.md sketch (D-0294): mod values
+    mods: {
+      convert: 0.08, potent: 0.1, leech: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 10,
+      slowStart: 0.2, guarded: 0.1, evasive: 0.1, cleaving: 0.1, focused: 0.3, slayer: 0.3,
+    },
+    traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298
+    // D-0306 price table (sketch prices, the balancer's): an ability's worth in %/s of base damage to one foe; on budget 85–115
+    price: {
+      every: 2, splash: 1, two: 1.5, random: 0.8, sure: 1.1, // area: each foe of "every foe" 2×, a splash 1×, two foes 1.5×; random ×0.8; can't be dodged ×1.1
+      weak: 15, weakPlus: 30, strength: 15, tokenCd: 5, onAll: 2, // tokens %/s at a cooldown ≤ 5 s (× 5 ÷ cooldown above); on every foe or ally ×2
+      noHeal: 25,            // can't heal 25%/s while it lasts
+      budget: [85, 115],     // on budget
+    },
+    modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
+    estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
+    estimateGuessSeconds: 35, // balance.md: a fight lasts about 35 s (the estimate's first guess for time-limited mods)
+    estimateSteep: 3.5, estimateMid: 1.4, // sketch, fit to the sim (600 fights): estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill
+  },
+
+  // ------------------------------------------------------------ AI (stage 6)
+  ai: {
+    revealWaitSeconds: 10,   // ui-ai.md Open details sketch
+  },
+};
+
+export type Params = typeof P;
+
+/** D-0302 / balance.md: worker output W at a skill level (decimal levels read unrounded, D-0298). */
+export const workW = (skill: number): number => P.base.wpBase + P.base.wpPerLevel * (skill - 1);
+
+/** The fight/HP table row for a whole level (clamped to the table; a decimal level rounds down to its row). */
+export const levelRow = (level: number) => P.fight.table[Math.min(P.fight.table.length, Math.max(1, Math.floor(level))) - 1]!;
+
+/** One column of the level table at a decimal level, linear between rows, so gear decimals count (D-0304; combat.md checklist 10). */
+export function levelValue(level: number, key: 'foeHp' | 'foeDps' | 'mercHp' | 'mercDps'): number {
+  const t = P.fight.table, x = Math.min(t.length, Math.max(1, level)), i = Math.floor(x), f = x - i;
+  const a = t[i - 1]![key], b = (t[i] ?? t[i - 1]!)[key];
+  return a + (b - a) * f;
+}

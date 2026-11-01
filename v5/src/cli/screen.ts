@@ -1,0 +1,50 @@
+// Text rendering of the open screen (ARCHITECTURE.md "Text UI"): a header line with the top bar, the open screen's renderer,
+// then the numbered choices. Reads state + choices only; no rules here. Each system's renderers live in screens/<system>.ts
+// (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
+
+import type { Choice, GameEvent, GameState } from '../engine/types';
+import { libraryOpen, prestigeInUse } from '../engine/index';
+import { avg, r1, unitName, type Render } from './screens/common';
+import { BASE_SCREENS } from './screens/base';
+import { ROSTER_SCREENS } from './screens/roster';
+import { QUEST_SCREENS } from './screens/quest';
+import { FIGHT_EXTRAS } from './screens/fight';
+
+export { mercLine } from './screens/common';
+
+/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap. */
+export function header(s: GameState): string {
+  const p = s.base.prestige, inUse = prestigeInUse(s);
+  const pres = libraryOpen(s) ? `Prestige ${p.held} (in use ${inUse}, free ${p.held - inUse})` : 'Prestige closed (build the Library)';
+  const ms = s.roster.mercs, cs = s.roster.captives;
+  const cap = ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0;
+  return `Week ${s.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${s.gold} · ${pres} · Morale ${r1(avg(ms.map(m => m.morale)))}${cs.length ? ` · Terror ${r1(avg(cs.map(m => m.morale)))}` : ''} · Level cap ${cap}`;
+}
+
+const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
+  report: s => {
+    const r = s.report;
+    if (!r) return ['(no report)'];
+    return [
+      `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
+      ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
+      ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`),
+      `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
+      `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${r1(m.before)}→${r1(m.after)} (Lv${m.level})`).join(', ')}`,
+      `  Wages ${r.wages} · Prestige ${r.prestige.held} (in use ${r.prestige.inUse})`,
+      ...r.lines.map(l => '  ' + l),
+    ];
+  },
+};
+
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS };
+
+/** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
+export function renderScreen(s: GameState, cs: Choice[]): string {
+  const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
+  const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
+  return [header(s), ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+}
+
+/** One event as a line (empty to skip). */
+export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.text);

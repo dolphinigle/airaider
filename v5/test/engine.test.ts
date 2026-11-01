@@ -1,0 +1,163 @@
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, P, questBudget, step, wage, workW } from '../src/engine';
+import { makeFoes } from '../src/engine/fight';
+import { sameCmd } from '../src/engine/util';
+import type { GameState } from '../src/engine/types';
+import { autoPick } from '../src/cli/policy';
+
+/** Play n picks with the auto-player; returns the state and every command sent. */
+function play(s: GameState, picks: number): GameState {
+  for (let i = 0; i < picks; i++) {
+    const c = autoPick(s, choices(s));
+    if (!c) break;
+    const r = step(s, c.cmd);
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    s = r.state;
+  }
+  return s;
+}
+
+/** Walk weeks with the auto-player, calling `visit` on every state passed through. */
+function walk(seed: number, weeks: number, visit: (s: GameState) => void): GameState {
+  let s = newGame({ seed }), guard = 0;
+  while (s.week <= weeks && guard++ < 2000) {
+    visit(s);
+    s = step(s, autoPick(s, choices(s))!.cmd).state;
+  }
+  return s;
+}
+
+describe('new game (loop.md "The opening")', () => {
+  it('starts on the board with 3 mercs, 2 fighters, the starting buildings and a 3-quest board', () => {
+    const s = newGame({ seed: 7 });
+    expect(s.phase).toBe('plan');
+    expect(s.screen.name).toBe('board');
+    expect(s.roster.mercs).toHaveLength(3);
+    expect(s.roster.mercs.filter(m => m.battle.length > 0)).toHaveLength(2);
+    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'War Room', 'Work Yard']);
+    expect(s.base.research).toContain('Library');
+    expect(s.base.buildings.Library).toBeUndefined();
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+  });
+  it('round-trips through JSON', () => {
+    const s = newGame({ seed: 3 });
+    expect(JSON.parse(JSON.stringify(s))).toEqual(s);
+    const mid = play(s, 25);
+    expect(JSON.parse(JSON.stringify(mid))).toEqual(mid);
+  });
+});
+
+describe('engine contract (ARCHITECTURE.md rules 2–3)', () => {
+  it('step never mutates its input and refuses an illegal command', () => {
+    const s = newGame({ seed: 3 }), before = JSON.stringify(s);
+    const r = step(s, { t: 'endWeek' }); // End week is on the base, not the board
+    expect(JSON.stringify(s)).toBe(before);
+    expect(r.events[0]?.t).toBe('error');
+    expect(r.state).toBe(s);
+    const ok = step(s, choices(s)[0]!.cmd);
+    expect(JSON.stringify(s)).toBe(before);
+    expect(ok.state).not.toBe(s);
+  });
+  it('is deterministic: same seed and commands, same state', () => {
+    const a = play(newGame({ seed: 11 }), 60), b = play(newGame({ seed: 11 }), 60);
+    expect(JSON.stringify(a)).toBe(JSON.stringify(b));
+    const c = play(JSON.parse(JSON.stringify(play(newGame({ seed: 11 }), 30))) as GameState, 30); // a save in the middle replays the same
+    expect(JSON.stringify(c)).toBe(JSON.stringify(a));
+  });
+  it('every listed choice is accepted without an error, never mutates its input, and ids are unique', () => {
+    walk(5, 4, s => {
+      const cs = choices(s), before = JSON.stringify(s);
+      expect(new Set(cs.map(c => c.id)).size).toBe(cs.length);
+      for (const c of cs) {
+        const r = step(s, c.cmd);
+        expect(r.events.filter(e => e.t === 'error'), `${c.id} on ${s.screen.name}`).toEqual([]);
+        expect(JSON.parse(JSON.stringify(r.state))).toEqual(r.state); // plain JSON after every step
+      }
+      expect(JSON.stringify(s)).toBe(before);
+    });
+  });
+  it('compares commands by value at every depth', () => {
+    expect(sameCmd({ t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } }, { slot: { building: 'Farm', kind: 'building' }, relic: 'r1', t: 'placeRelic' } as never)).toBe(true);
+    expect(sameCmd({ t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: 0 } }, { t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: 1 } })).toBe(false);
+  });
+});
+
+describe('the weekly path (D-0320)', () => {
+  const by = (s: GameState, id: string): GameState => {
+    const c = choices(s).find(x => x.id === id);
+    expect(c, `choice ${id} on ${s.phase}/${s.screen.name}`).toBeDefined();
+    const r = step(s, c!.cmd);
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    return r.state;
+  };
+  it('skip: board → base → End week → report → next week\'s board', () => {
+    let s = newGame({ seed: 2 });
+    s = by(s, 'skip'); expect(s.screen.name).toBe('base');
+    s = by(s, 'end'); expect(s.phase).toBe('report');
+    expect(s.week).toBe(1);
+    expect(s.history).toHaveLength(1);
+    s = by(s, 'next'); expect(s.screen.name).toBe('board');
+    expect(s.week).toBe(2);
+    expect(s.quest.board).toHaveLength(3);
+  });
+  it('quest: board → base → run → reward → report → board', () => {
+    let s = newGame({ seed: 2 });
+    for (const id of ['q1', 'fill', 'ok', 'end']) s = by(s, id);
+    expect(s.phase).toBe('run');
+    s = by(s, 'goall'); expect(s.phase).toBe('reward');
+    s = by(s, 'next'); expect(s.phase).toBe('report');
+    s = by(s, 'next'); expect(s.screen.name).toBe('board');
+    expect(s.week).toBe(2);
+    expect(s.history[0]!.quest).not.toBeNull();
+  });
+  it('opens a base screen and comes back', () => {
+    let s = by(newGame({ seed: 2 }), 'skip');
+    s = by(s, 'jobs'); expect(s.screen.name).toBe('jobs');
+    s = by(s, 'back'); expect(s.screen.name).toBe('base');
+  });
+  it('the auto-player runs 10 weeks', () => {
+    const s = walk(9, 10, () => {});
+    expect(s.week).toBe(11);
+    expect(s.history).toHaveLength(10);
+  });
+});
+
+describe('history and tally (balance.md §2)', () => {
+  it('logs one line a week with the tally, and resets the tally each week', () => {
+    let s = newGame({ seed: 4 });
+    s.tally.build = 1; // as a module would count it
+    s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
+    s = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    expect(s.history[0]!.tally).toEqual({ build: 1 });
+    s = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
+    expect(s.tally).toEqual({});
+  });
+});
+
+describe('params follow docs/design/balance.md', () => {
+  it('the opening: 60 gold, 6 wood, 10 Prestige from 5 buildings', () => {
+    const s = newGame({ seed: 1 });
+    expect(s.gold).toBe(60);
+    expect(s.stock).toEqual({ wood: 6 });
+    expect(s.base.prestige.held).toBe(10);
+  });
+  it('W, wages and XP', () => {
+    expect(workW(20)).toBeCloseTo(7.65);
+    const m = newGame({ seed: 1 }).roster.mercs.find(x => !x.traits.some(t => t.name === 'Temperate' || t.name === 'Greedy'))!;
+    expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 8, 11, 15]);
+    expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(6308);
+  });
+  it('quest budgets per goer at 1★ match the table', () => {
+    expect(questBudget(1, 'easy', 1, 1)).toBe(25);
+    expect(questBudget(1, 'medium', 9, 1)).toBe(176);
+    expect(questBudget(1, 'hard', 20, 1)).toBe(519);
+  });
+  it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
+    const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const };
+    q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
+    const foes = makeFoes(q, 0, s.rng);
+    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2, -1);
+    expect(foes.at(-1)!.hp).toBeCloseTo(2 * foes[0]!.hp, -1);
+    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2, 1);
+  });
+});

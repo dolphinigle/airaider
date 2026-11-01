@@ -133,6 +133,10 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 - **Tier and relic nodes:** a tier node is that tier's effectiveness upgrade (the mock's separate Effectiveness node merges into it), and the relic-slot upgrade is one Research node, a root in the Production tab, open once any building reaches tier 2 ([base.md](base.md); Claude's reading of D-0300, D-0303).
 - **Dormitory and Captive Quarters trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
 - **Section gates:** every section is open from the start once the Library stands; captives arrive with quests, not by a gate (Claude's reading of D-0307).
+- **Bonus cap** (build): a unique bonus never exceeds the building's own Prestige that week, so it is never the biggest source (Claude's reading of D-0300).
+- **Held is whole and lit** (build): held rounds down to a whole number; a disabled upgrade adds no small-source Prestige, and a relic counts only in an open slot (Claude's reading of D-0292, D-0307).
+- **Dark tiers and slot copies** (build): a repeatable node's copies that opened at a tier go dark while that tier step is disabled (Claude's reading of D-0307).
+- **Relic-slot node price** (build): ◆3 plus a tier-2 node's goods and gold (Claude's reading of D-0300; balance.md).
 
 ## Core gaps
 

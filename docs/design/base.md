@@ -201,6 +201,15 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Durable goods:** woodenware, pottery, glassware and the tools; a durable good's basket share is drawn at 1/4 the normal rate (sketch; Claude's reading of D-0301).
 - **Make-until targets** per good wait; lowest-stock-first is the only rule in v5 (Claude's reading of D-0301).
 - **Food penalty:** −2 Morale at zero Food (sketch; D-0307 leaves the size to the balancer).
+- **Material rung:** a tier-N build or upgrade is paid in the ladder's tier N−1 materials (T1 and T2 in wood, T3 in planks or stone, T4 in iron or clay), so no material needs itself to unlock; amounts in [balance.md](balance.md) (Claude's reading of D-0300, D-0302; E-0038).
+- **Unit work** (build): a unit's own work is its tier value minus its first recipe's inputs' value, at least 0.5 WP (sketch), so value = inputs + work stays near the tier frame (Claude's reading of D-0302).
+- **Node cost tier** (build): a slot, room or cell copy is priced at the higher of the tier it opens at and the building's Build tier; a tier step is bought from the tier below (Claude's reading of D-0303, D-0307).
+- **Need-item toggles** (build): a need or dread good bought as a toggle adds no output mod; switching it off stops serving it (Claude's reading of D-0300).
+- **Service needs an item** (build): a unit scores a need's service points only if it gets one of that need's items, or the need has none yet (Discipline at tier 1: service only) (Claude's reading of D-0300).
+- **Traits and Terror** (build): personality and mood Morale applies to mercs only; a captive's Terror is its dreads plus its cell relic (Claude's reading of D-0299).
+- **Work order** (build): gatherers, then workshops, then every other building, in ledger order, so this week's raw goods feed this week's workshops; never by grid position (Claude's reading of D-0300, D-0317).
+- **Patients and Trainees** (build): a healed Patient leaves the Patient Job; each Trainee's work line carries its training building's full output for the roster's XP (Claude's reading of D-0300, D-0305).
+- **Renovation** (build): re-theming is free in the prototype until the balancer prices it (Claude's reading of D-0299).
 
 ## Core gaps
 

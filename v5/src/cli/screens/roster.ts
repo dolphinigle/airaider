@@ -1,0 +1,53 @@
+// Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
+
+import type { GameState, Merc } from '../../engine/types';
+import { ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
+import { P, attr, forgeCost, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { mercLine, r1, type Render } from './common';
+
+const skillRow = (m: Merc, k: SkillName): string => {
+  const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
+  const capped = t < v.level ? ` (Morale cap ${t})` : '';
+  return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${isWorkSkill(k) ? ` ${SKILL_ATTR[k]}` : ''} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
+};
+
+/** The merc card (ui-ai.md screen table): everything on the card as text. */
+function mercCard(s: GameState, m: Merc): string[] {
+  const kit = m.gear.locker.find(g => g.id === m.gear.worn);
+  const work = (Object.keys(m.skills) as SkillName[]).filter(k => !m.battle.some(b => b.skill === k));
+  return [
+    mercLine(s, m),
+    `  ${m.captive ? 'Captive' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.captive ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.backstory}`,
+    `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
+    `  Battle: ${m.battle.map(b => `${skillRow(m, b.skill)} → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}`).join(' · ') || 'none'}`,
+    `  Work: ${work.map(k => skillRow(m, k)).join(' · ')}`,
+    `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
+    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${P.roster.injuryAttr}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
+    `  Gear: ${kit ? `${kit.name} ${starText(kit.star)} (${gearSummary(kit)})` : 'none worn'} · locker ${m.gear.locker.length}/${P.roster.lockerSize}${m.gear.locker.filter(g => g !== kit).map(g => ` · spare ${g.name} (${gearSummary(g)})`).join('')}`,
+    `  Room wants: ${m.wants.map(w => `${w.group}: ${w.value}`).join(', ')}`,
+    ...(s.roster.materials.length ? [`  Materials to forge (Smithy ${s.base.buildings.Smithy ? 'built' : 'not built'}): ${s.roster.materials.map(g => `${g.name} ${starText(g.star)} ${forgeCost(g)}g`).join(', ')}`] : []),
+  ];
+}
+
+export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
+  roster: s => [
+    ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
+    ...(s.roster.captives.length ? ['Captives:', ...s.roster.captives.map((m, i) => mercLine(s, m, i + 1))] : []),
+    ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
+  ],
+  merc: s => {
+    const m = [...s.roster.mercs, ...s.roster.captives].find(x => x.id === s.screen.id);
+    return m ? mercCard(s, m) : ['(gone)'];
+  },
+  unknowns: s => {
+    const ro = s.roster, out: string[] = [];
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}`));
+    if (ro.met.length) out.push('Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)} · ${m.backstory}`));
+    if (ro.materials.length) out.push('Materials (forge from a merc card, or sell at the Market):', ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${gearSummary(g)}) · forge ${forgeCost(g)} gold`));
+    if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
+    const sell = sellables(s);
+    if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
+    return out;
+  },
+};

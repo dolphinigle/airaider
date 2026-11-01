@@ -111,6 +111,7 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Unassigned mercs:** allowed; a merc with no Job and no quest makes nothing that week. The Base grid flags idle mercs before End week (Claude's reading of D-0291).
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
 - **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).
+- **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: the one without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
 - **Starting gold and stock:** sized in the balance pass to the "Library in week 1 plus about 4 weeks of wages" sketch (Claude).
 - **Shortage:** a need good the week's stock can't cover for every merc with access is not served that week; a per-merc shortage order is a later detail (Claude's reading of D-0291, D-0300, D-0301, D-0308).
 - **Roster cap:** one merc per Dormitory room; a recruit needs a free room (Claude's reading of D-0291, D-0318).

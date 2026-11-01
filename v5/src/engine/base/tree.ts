@@ -1,0 +1,192 @@
+// engine/base/tree.ts: everything derived from the ported data alone (no state): each building's upgrade tree (its mini tree,
+// prestige.md "Each building's own tree"), node costs (balance.md "Prestige cost", "Build and upgrade costs"), goods' values
+// and unit work (D-0302), need and dread items (base.md "Morale", "Terror"). Pure; reads P and data only.
+
+import { P } from '../params';
+import { BUILDINGS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, type JobDef } from '../data';
+
+// ------------------------------------------------------------ groups
+
+export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, 'Captive Quarters': P.base.cells }; // D-0300
+export const isHousing = (name: string): boolean => name === 'Dormitory' || name === 'Captive Quarters';
+export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '');
+export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
+/** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */
+export const WORK_ORDER: string[] = [
+  ...LEDGER.buildings.filter(b => b.category === 'Gatherers'), ...LEDGER.buildings.filter(b => b.category === 'Workshops'),
+  ...LEDGER.buildings.filter(b => b.category !== 'Gatherers' && b.category !== 'Workshops'),
+].map(b => b.name);
+
+/** The need (or dread) a core building serves (D-0300). */
+export const NEED_OF: Record<string, string> = Object.fromEntries(Object.entries(NEED_BUILDING).map(([n, b]) => [b, n]));
+export const isDread = (need: string): boolean => need === 'Keep' || need === 'Discipline';
+
+// ------------------------------------------------------------ goods: value and unit work (D-0302)
+
+/** The cheapest-listed (first) recipe at a good's first source; [] for a good gathered from nothing. */
+const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
+
+/**
+ * A unit's own work in WP (D-0302: "a unit costs its own work in WP"). Claude's reading (base.md Open details): the tier frame
+ * (P.base.goodValueWp) minus its first recipe's inputs, at least P.base.minUnitWork, so value = inputs + own work ≈ the frame.
+ */
+export function unitWork(good: string): number {
+  const g = GOODS[good];
+  if (!g) return 1;
+  const inputs = firstRecipe(good).reduce((a, x) => a + goodValue(x), 0);
+  return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
+}
+/** D-0302: a good's value is the WP to make it, inputs included (computed, never set). */
+export function goodValue(good: string): number {
+  return firstRecipe(good).reduce((a, x) => a + goodValue(x), 0) + unitWork(good);
+}
+
+// ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
+
+export interface NeedItem { need: string; tier: number; label: string; goods: string[]; node: string | null } // node null: comes with Build
+/** Every item of a need or dread; tier-1 items come with Build, later ones are the card's toggles (or the Den special). */
+export function needItems(need: string): NeedItem[] {
+  const rows = (isDread(need) ? LEDGER.dreads[need] : LEDGER.needs[need]) ?? [];
+  const card = BUILDINGS[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]!;
+  return rows.map(r => {
+    const u = card.upgrades.find(x => x.name === r.label && x.tier === r.tier);
+    return { need, tier: r.tier, label: r.label, goods: r.goods, node: r.tier === 1 || !u ? null : `${u.kind}:${u.name}` };
+  });
+}
+
+// ------------------------------------------------------------ building trees (prestige.md, base.md "The building card")
+
+export interface NodeDef {
+  id: string;
+  label: string;
+  kind: 'eff' | 'tier' | 'slot' | 'room' | 'yield' | 'toggle' | 'special' | 'relic';
+  tier: number;            // the building tier it opens at (D-0303)
+  parent: string;          // 'b' (Build) or a tier node (D-0307: tier nodes chain t2 → t3 → t4)
+  max: number | null;      // copies allowed (1 plain; null unlimited, D-0300)
+  job?: number;            // slot: index into JOBS[building]
+  copyTiers?: number[];    // slot/room: the tier copy k (0-based) opens at; past the list, the last entry
+  good?: string;           // yield
+  consumes?: string[];     // toggle (alternatives; every ledger toggle but the Barber lists one)
+  item?: string;           // a need or dread item: the need it serves
+}
+
+const slug = (kind: string, name: string): string => `${kind}:${name}`;
+
+/** Capped slot tiers: the card's note ("slot 2 at T3"), a "<Job> slot N" special, else T1, T2, T3 … in order (base.md Open details). */
+function slotTiers(building: string, j: JobDef, max: number): number[] {
+  const at: Record<number, number> = {};
+  for (const m of j.note.matchAll(/slot (\d+) at T(\d)/g)) at[Number(m[1])] = Number(m[2]);
+  for (const u of BUILDINGS[building]!.upgrades) {
+    const m = u.kind === 'special' && u.name.match(/^(\w+) slot (\d+)$/);
+    if (m && m[1] === j.name) at[Number(m[2])] = u.tier;
+  }
+  const out: number[] = [];
+  for (let n = 2, next = 1; n <= max; n++) { const t = at[n] ?? next; out.push(t); next = Math.min(4, t + 1); }
+  return out;
+}
+
+/**
+ * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
+ * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
+ * - others: the tier-1 effectiveness node, tier steps t2–t4 (each its tier's effectiveness upgrade, base.md Open details),
+ *   one repeatable slot node per Job, then each card yield/toggle/special at its tier.
+ */
+const TREES = new Map<string, NodeDef[]>();
+/** The tree, built once per building (data only; callers treat it as read-only). */
+export function treeOf(name: string): NodeDef[] {
+  let t = TREES.get(name);
+  if (!t) { t = buildTree(name); TREES.set(name, t); }
+  return t;
+}
+function buildTree(name: string): NodeDef[] {
+  const def = BUILDINGS[name];
+  if (!def) return [];
+  const out: NodeDef[] = [];
+  const tierParent = (t: number): string => (t <= 1 ? 'b' : `t${t}`);
+  if (isHousing(name)) {
+    const caps = HOUSING[name]!, start = caps[0]!;
+    for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
+    const copyTiers: number[] = [];
+    for (let n = start + 1; n <= caps[4]!; n++) copyTiers.push(caps.findIndex((c, i) => i >= 1 && c >= n));
+    out.push({ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: copyTiers.length, copyTiers });
+    const relic = def.upgrades.find(u => /relic/i.test(u.name));
+    out.push({ id: 'relic', label: relic?.name ?? 'Relic slots', kind: 'relic', tier: relic?.tier ?? 2, parent: tierParent(relic?.tier ?? 2), max: 1 });
+    return out;
+  }
+  out.push({ id: 'eff', label: 'Effectiveness', kind: 'eff', tier: 1, parent: 'b', max: 1 });
+  for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
+  (JOBS[name] ?? []).forEach((j, k) => {
+    if (j.max === 1) return;
+    const copyTiers = j.max == null ? [1] : slotTiers(name, j, j.max);
+    out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - 1, job: k, copyTiers });
+  });
+  const need = NEED_OF[name];
+  for (const u of def.upgrades) {
+    if (u.kind === 'special' && /^\w+ slot \d+$/.test(u.name)) continue; // a Job slot, above
+    const n: NodeDef = { id: slug(u.kind, u.name), label: u.name, kind: u.kind, tier: u.tier, parent: tierParent(u.tier), max: 1 };
+    if (u.kind === 'yield') n.good = u.good;
+    if (u.kind === 'toggle') n.consumes = u.consumes;
+    if (need && needItems(need).some(i => i.node === n.id)) n.item = need;
+    out.push(n);
+  }
+  return out;
+}
+export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
+
+/** The tier a copy (0-based) of a repeatable node opens at. */
+export const copyTier = (n: NodeDef, copy: number): number => (n.copyTiers ? n.copyTiers[Math.min(copy, n.copyTiers.length - 1)] ?? n.tier : n.tier);
+
+// ------------------------------------------------------------ costs (balance.md §3)
+
+export interface Cost { prestige: number; gold: number; wp: number; materials: string[]; seed: { good: string; units: number } | null; tier: number }
+
+/** balance.md: a building's Build node tier is its intro tier: its starting good's tier, or the stated exceptions; else 1. */
+export function buildTier(name: string): number {
+  const o = P.base.buildTier[name];
+  if (o) return o;
+  const def = BUILDINGS[name];
+  const g = isProduction(name) ? def?.base.goods[0] : undefined;
+  return g ? GOODS[g]?.tier ?? 1 : 1;
+}
+
+const priced = (row: [number, number], tier: number, mult = 1, prestige = 0): Cost => ({
+  prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, materials: P.base.costMaterials[tier - 1]!, seed: null, tier,
+});
+
+/** D-0301, D-0307: Build costs goods and gold, no Prestige. */
+export function buildCost(name: string): Cost {
+  const t = buildTier(name);
+  return priced(P.base.cost.build![t - 1]!, t);
+}
+
+/** D-0307: every node past Build costs Prestige plus goods and gold; a repeatable node's next copy only (balance.md). */
+export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
+  const pr = P.prestige, c = P.base.cost;
+  switch (n.kind) {
+    case 'tier': return priced(c.tierStep![n.tier - 1]!, n.tier, 1, pr.tierStep[n.tier - 1]!);
+    case 'slot': case 'room': {
+      const t = Math.max(copyTier(n, copies), buildTier(building));
+      const step = n.kind === 'slot' ? P.base.slotCopyStep : P.base.roomCopyStep;
+      return priced(c.slot![t - 1]!, t, 1 + step * copies, pr.slotBase + copies);
+    }
+    default: {
+      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
+      // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not
+      const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
+      if (src && src.gathered && src.recipes.length === 0) cost.seed = { good: n.good!, units: P.base.seedUnits };
+      return cost;
+    }
+  }
+}
+
+// ------------------------------------------------------------ research (prestige.md "The research tree")
+
+/** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
+export const RELIC_NODE = 'Relic slots';
+export const relicNodeCost = (): Cost => priced(P.base.cost.other![1]!, 2, 1, P.prestige.relicSlotNode);
+
+export const researchDepth = (id: string): number => {
+  let d = 0, n = RESEARCH_NODES[id];
+  while (n && n.parents.length) { d++; n = RESEARCH_NODES[n.parents[0]!]; }
+  return d;
+};

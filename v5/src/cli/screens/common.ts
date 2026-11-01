@@ -1,0 +1,20 @@
+// Shared text helpers for the per-system screen renderers. Reads state only; no rules here.
+
+import type { GameState, Merc } from '../../engine/types';
+import { JOBS } from '../../engine/data';
+import { canLevelUp, maxHp, power, starText, xpToNext } from '../../engine/index';
+
+/** A renderer: the screen's lines (header and choices are added by screen.ts). */
+export type Render = (s: GameState) => string[];
+
+export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
+export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id)?.name ?? id;
+
+/** One merc as two lines (board squad picker, Roster, Unknowns). */
+export function mercLine(s: GameState, m: Merc, n?: number): string {
+  const bs = m.battle.map(b => `${b.skill} ${starText(m.skills[b.skill]?.star ?? 1)} (${b.name})`).join(', ') || 'no battle skill';
+  const work = Object.entries(m.skills).filter(([k]) => !m.battle.some(b => b.skill === k)).map(([k, v]) => `${k} ${starText(v!.star)}${v!.level}`).join(' ');
+  const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${canLevelUp(m) ? ' LEVEL UP' : ''} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · Morale ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     ${bs} · ${work}`;
+}

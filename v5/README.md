@@ -1,6 +1,6 @@
 # airaider v5
 
-The prototype v5 build (D-0322): a turn-based RimWorld with Song of Syx balancing and autobattler combat. Design truth is `docs/design/`; v4 (`../v4`, frozen) is the model for the code. `ARCHITECTURE.md` (the build contract, after v4's) comes next.
+The prototype v5 build (D-0322): a turn-based RimWorld with Song of Syx balancing and autobattler combat. Design truth is `docs/design/`; v4 (`../v4`, frozen) is the model for the code. `ARCHITECTURE.md` is the build contract (after v4's).
 
 ## Scripts
 
@@ -20,8 +20,6 @@ npm run port-data      # docs/{production-chains,battle-abilities,research-mock}
 
 v5: GUI **5175**, AI proxy **3212**. v4 owns 5174 and 3211: never use them. Ad-hoc test servers use 5199.
 
-## Layout (so far)
+## Layout
 
-- `src/engine/`: pure game logic. `index.ts` (newGame / step / choices, placeholders), `rng.ts` (seeded sfc32, from v4), `data/` (ported JSON; see its README).
-- `src/cli/`, `src/web/`, `server/`: placeholders for the text UI, the GUI and the AI proxy.
-- `scripts/`: `gui.mjs`, `port-data.mjs`. `test/`: vitest. `saves/`: gitignored.
+See `ARCHITECTURE.md`: `src/engine/` (index, types/, params, rng, data/, week/, base/, roster/, quest/, fight/, text/), `src/cli/` (main, screen, screens/, policy), `src/web/`, `server/`, `scripts/`, `test/`, `saves/` (gitignored).

@@ -1,0 +1,103 @@
+// Stage 4 (D-0323): the whole week end to end with the auto-player, the bench's helpers, and the seams the integrator fixed.
+
+import { describe, expect, it } from 'vitest';
+import { P, choices, newGame, step } from '../src/engine/index';
+import type { GameState } from '../src/engine/types';
+import { autoPick, candidates, desiredJobs } from '../src/cli/policy';
+import { applySets, playSeed, sanity } from '../src/cli/bench';
+
+/** Play with the auto-player until `weeks` weeks have resolved; every pick must be accepted. */
+function play(seed: number, weeks: number): { s: GameState; errors: string[]; phases: Set<string> } {
+  let s = newGame({ seed });
+  const errors: string[] = [], phases = new Set<string>();
+  for (let guard = 0; s.history.length < weeks && guard < 40000; guard++) {
+    const c = autoPick(s, choices(s));
+    if (!c) { errors.push(`no choice at ${s.phase}/${s.screen.name}`); break; }
+    phases.add(`${s.phase}/${s.screen.name}`);
+    const r = step(s, c.cmd);
+    for (const e of r.events) if (e.t === 'error') errors.push(e.text);
+    s = r.state;
+  }
+  return { s, errors, phases };
+}
+
+describe('the week end to end (loop.md weekly path)', () => {
+  it('the auto-player plays 40 weeks on two seeds: every pick legal, no NaN, no negative stock', () => {
+    for (const seed of [1, 2]) {
+      const { s, errors, phases } = play(seed, 40);
+      expect(errors).toEqual([]);
+      expect(s.history).toHaveLength(40);
+      expect(sanity(s)).toEqual([]);
+      // the path: board → base screens → run → reward → report → board (D-0320)
+      for (const p of ['plan/board', 'plan/base', 'run/run', 'reward/reward', 'report/report']) expect(phases).toContain(p);
+      expect(JSON.parse(JSON.stringify(s))).toEqual(s); // the save round-trips
+    }
+  });
+
+  it('the auto-player grows the base: Library, research, hires and level-ups within 30 weeks', () => {
+    const { s } = play(3, 30);
+    expect(s.base.buildings.Library).toBeTruthy();
+    expect(s.base.research.length).toBeGreaterThan(8);
+    const t = s.history.reduce((a, h) => ({ hire: a.hire + (h.tally.hire ?? 0), levelUp: a.levelUp + (h.tally.levelUp ?? 0) }), { hire: 0, levelUp: 0 });
+    expect(t.hire).toBeGreaterThan(0);
+    expect(t.levelUp).toBeGreaterThan(0);
+  });
+
+  it('the wanted Jobs do not depend on the Jobs as they stand (no assign/unassign loops)', () => {
+    const { s } = play(1, 12);
+    const want = desiredJobs(s).want;
+    const shuffled: GameState = JSON.parse(JSON.stringify(s));
+    for (const b of Object.values(shuffled.base.buildings)) for (const j of b.jobs) j.workers = [];
+    expect([...desiredJobs(shuffled).want].sort()).toEqual([...want].sort());
+    expect(candidates(shuffled).map(c => c.label)).toEqual(candidates(s).map(c => c.label));
+  });
+});
+
+describe('seams', () => {
+  it('starters hold the opening Jobs’ skills: Cooking (Mess Hall) and Leadership (Inn) (loop.md Open details)', () => {
+    for (let seed = 1; seed <= 40; seed++) {
+      const ms = newGame({ seed }).roster.mercs;
+      for (const k of P.start.starterSkills) expect(ms.some(m => m.skills[k as never])).toBe(true);
+    }
+  });
+
+  it('End week shows next week’s Prestige projection once the Library stands (prestige.md Open details)', () => {
+    let s = newGame({ seed: 1 });
+    while (!s.base.buildings.Library) s = step(s, autoPick(s, choices(s))!.cmd).state;
+    const end = choices({ ...s, phase: 'plan', screen: { name: 'base' } }).find(c => c.id === 'end')!;
+    expect(end.label).toMatch(/Prestige next week about \d+/);
+    expect((end.preview as { prestige: { held: number } }).prestige.held).toBeGreaterThan(0);
+  });
+
+  it('both battle skills gain XP from a fight, fired or not (D-0298, combat.md "Skill XP")', () => {
+    let s = newGame({ seed: 5 });
+    while (!(s.phase === 'run' && s.quest.run && s.quest.run.at > 0 && s.quest.run.quest.nodes[0]!.kind === 'fight')) {
+      if (s.history.length > 20) throw new Error('no fight reached');
+      s = step(s, autoPick(s, choices(s))!.cmd).state;
+    }
+    const run = s.quest.run!;
+    for (const id of run.squad) {
+      const m = s.roster.mercs.find(x => x.id === id);
+      if (m?.battle.length) for (const b of m.battle) expect(run.skillUse[id]).toContain(b.skill);
+    }
+  });
+});
+
+describe('bench', () => {
+  it('--set overrides P by path and refuses an unknown path', () => {
+    const before = P.quest.goodsDiscount;
+    try {
+      expect(applySets('quest.goodsDiscount=0.4')).toEqual(['quest.goodsDiscount=0.4']);
+      expect(P.quest.goodsDiscount).toBe(0.4);
+      expect(() => applySets('quest.nope=1')).toThrow();
+    } finally { P.quest.goodsDiscount = before; }
+  });
+
+  it('plays a seed offline and logs a week line per week with the goal and walls', () => {
+    const r = playSeed(2, 15);
+    expect(r.stuck).toBeNull();
+    expect(r.errors).toEqual([]);
+    expect(r.weeks).toHaveLength(15);
+    expect(r.weeks.filter(w => w.goal).length).toBeGreaterThan(10);
+  });
+});

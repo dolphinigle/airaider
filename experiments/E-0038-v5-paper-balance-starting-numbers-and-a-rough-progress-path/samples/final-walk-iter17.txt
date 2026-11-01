@@ -1,0 +1,46 @@
+wk mercs/rooms caps top mean morale(next) mW terror pr/use gold stock sup/dem tier bld idle quest | blocked | events
+1 4/4 0 1 1 -2(0) 1 0 10/9 32 3 1/0 T0 7 0 m1x1 | room:Dormitory(gold) | recruit build:Library research:Mess Hall build:Mess Hall research:Garden
+2 4/6 0 3 2.3 1.3(1) 0 0 28/14 110 1.1 1/0.6 T1 7 0 m1x1 | relicslot:-(goods) | lvl lvl lvl lvl lvl room:Dormitory room:Dormitory research:Captive Quarters
+3 5/6 0 4 2.2 1.3(1.5) 0 0 32/14 119 4.1 0/0.6 T1 8 0 h5x1 | tier:Dormitory(goods) | recruit lvl build:Garden
+4 6/6 0 4 2 1.3(1.5) 0 0 54/14 153 3.4 0/0.8 T1 8 0 m4x1 | tier:Dormitory(goods) | recruit recruit
+5 6/6 0 4 2.3 1.3(1.5) 1 0 58/44 161 2.5 2/0.9 T1 9 0 m4x1 | build:Tavern(goods) | lvl lvl research:Infirmary build:Infirmary research:Tavern research:Bathhouse
+6 6/6 0 5 3.2 1.9(2) 0 0 60/44 212 2.9 1.4/0.9 T1 9 0 h4x1 | tier:Dormitory(goods) | lvl lvl lvl lvl lvl
+7 6/6 0 5 3 2(2) 0 0 62/44 226 3.4 1.4/0.9 T1 9 0 m4x1 | tier:Dormitory(goods) | recruit
+8 6/6 0 5 3.3 2(2) 0 0 62/44 270 3.5 1/0.9 T1 9 0 m4x1 | tier:Dormitory(goods) | lvl lvl
+9 6/6 0 5 3.3 2(2) 0 0 62/44 304 3.9 1.4/0.9 T1 9 0 h7x1 | tier:Dormitory(goods) | recruit lvl
+10 6/7 0 6 4 2(3) 0 0 66/50 132 2.8 1/0.9 T1 9 0 m5x1 | room:Dormitory(goods) | lvl lvl lvl lvl tier:Dormitory room:Dormitory
+11 7/7 0 6 3.7 2.1(3) 0 0 38/50 268 1.9 0/0.9 T1 9 0 m5x2 | room:Dormitory(prestige) | recruit lvl
+12 7/7 0 6 3.9 2.2(3) 1 0 64/50 378 1.9 1/1.1 T1 9 0 h7x2 | room:Dormitory(goods) | recruit lvl
+20 9/10 0 6 4.9 2.7(3) 2 0 91/90 422 5.4 3.4/2.7 T1 13 0 m6x2 | tier:Garden(prestige) | lvl lvl up:Work Yard room:Dormitory relicslot:- tier:Library up:Library
+30 10/10 2 9 5.9 7.3(12) 2 3 206/143 604 9.1 4.4/7 T2 15 0 h11x2 | tier:Work Yard(goods) | captive recruit tier:Captive Quarters cell:Captive Quarters
+40 10/10 3 10 7.1 14.2(18) 2 3 238/158 2202 10.8 7.9/6.8 T2 16 0 m10x2 | tier:Infirmary(goods) | lvl lvl cap lvl
+50 10/10 5 11 7.9 22.8(25) 2 3 323/259 1624 12.2 14.2/11.6 T2 20 0 e10x2 | up:Workshop(goods) | lvl cap lvl tier:Museum up:Museum up:Hunter's Lodge up:Workshop up:Laundry
+60 10/12 5 11 8.6 23.5(25) 2 19.1 372/298 1606 37.9 16.2/15.5 T2 20 0 h13x2 | tier:Library(goods) | tier:Dormitory room:Dormitory room:Dormitory
+70 13/13 6 13 8.1 32.7(44) 2 19.1 436/347 1938 39.3 18.1/20.7 T2 22 0 e11x3 | room:Dormitory(goods) | lvl lvl cap lvl tier:Pasture
+80 14/14 6 13 8.6 25.9(44) 2 19.1 567/402 543 28.1 21/22.1 T2 23 0 m7x3 | tier:Garden(goods) | lvl lvl lvl up:Armory tier:Armory up:Armory
+90 14/14 6 13 9.3 34.1(44) 2 19.1 652/422 860 26.3 22.2/22.1 T2 23 0 e9x3 | tier:Tailor(goods) | lvl
+100 14/14 6 13 9.9 34.1(44) 2 19.1 671/438 1688 28.5 24.4/22.1 T2 23 0 e12x3 | up:Pasture(goods) | lvl
+110 14/14 6 13 10.3 43.7(44) 2 19.1 692/470 1750 27.7 25.7/24.2 T3 23 0 e11x3 | tier:Common Room(goods) | cap lvl
+120 14/14 6 14 10.7 44.1(55) 2 19.1 699/486 2478 29.8 26.9/24.2 T3 23 0 e11x3 | cell:Captive Quarters(goods) | lvl lvl cap lvl cap lvl
+130 14/14 8 14 11.2 50.8(55) 2 37.3 725/531 653 37.3 28.2/24.8 T3 23 0 e12x3 | tier:Farm(goods) | lvl
+140 14/14 9 15 11.7 55.8(67) 2 41.3 751/631 545 26.8 35/26.8 T3 24 0 e13x3 | up:Kitchen(goods) | lvl lvl cap lvl up:Kitchen up:Mess Hall
+150 14/14 9 15 12 65.4(67) 2 53.3 768/689 443 29.7 37/29.7 T3 24 0 e14x3 | tier:Work Yard(goods) | tier:Hunter's Lodge
+160 14/14 9 16 12.4 67.3(80) 2 53.3 801/731 942 31.2 43.4/29.7 T3 26 0 e14x3 | up:Tavern(goods) | lvl lvl cap lvl up:Tavern
+170 14/14 9 16 12.8 75.5(80) 2 53.3 828/773 1269 283.8 50.8/31 T3 26 0 m15x3 | room:Dormitory(gold) | cap lvl cap lvl
+180 15/17 9 16 12.3 75.5(80) 2 53.3 850/825 1302 264.9 50.4/32.9 T3 26 0 h17x3 | tier:Armory(gold) | up:Library
+190 18/18 9 18 11.6 95.5(125) 2 57.3 979/910 1081 351 58.2/40.7 T3 28 0 m14x3 | tier:Salon(gold) | lvl lvl lvl
+200 18/18 9 18 12.1 95.8(125) 2 57.3 988/910 1683 747 58.7/40.7 T3 28 0 e17x3 | tier:Salon(gold) | 
+210 18/18 9 18 12.6 96.3(125) 2 57.3 1002/910 1748 965.4 59.6/40.7 T3 28 0 e17x3 | tier:Salon(gold) | lvl
+220 18/18 9 18 12.8 96.6(125) 3 57.3 1007/910 1827 1245.5 61.2/40.7 T3 28 0 e17x3 | tier:Salon(gold) | lvl cap lvl
+230 18/18 9 18 12.9 96.9(125) 3 57.3 1013/910 1760 1453.2 62.1/40.7 T3 28 0 e17x3 | tier:Salon(gold) | cap lvl
+240 18/18 9 18 13.3 97.1(125) 3 57.3 1029/910 1802 1706.5 63.3/40.7 T3 28 0 e17x3 | tier:Salon(gold) | cap lvl
+iter 17, 12 seeds: noProgress 0.8 maxStreak 0.5 maxBigGap 4.9 lvlUps 208.3 buys 222.7 deaths 0.0
+wall shares: morale-walled mercs 19.1% xp-short mercs 80.9%
+walls (weeks): xp 11.1, morale 228.9, prestige 68.7, gold 55.0, goods 111.9, mat 0.0
+w10: top 5.8 mean 3.9 mercs 5.9 caps 0.1 morale 1.9 pr 61.5 gold 215.9 stock 5.8 tier 1.0 bld 9.5
+w30: top 8.3 mean 6.0 mercs 9.5 caps 1.3 morale 5.7 pr 153.4 gold 1524.8 stock 24.6 tier 1.3 bld 14.1
+w60: top 10.8 mean 8.3 mercs 10.4 caps 4.1 morale 19.0 pr 317.5 gold 3493.0 stock 28.3 tier 2.0 bld 19.0
+w90: top 12.6 mean 9.3 mercs 12.5 caps 5.9 morale 29.9 pr 494.1 gold 5718.1 stock 39.7 tier 2.1 bld 21.1
+w120: top 13.5 mean 10.3 mercs 13.6 caps 7.0 morale 44.3 pr 668.6 gold 2703.8 stock 86.9 tier 2.9 bld 23.7
+w170: top 15.8 mean 12.1 mercs 14.3 caps 8.3 morale 60.8 pr 841.1 gold 1906.6 stock 363.7 tier 3.0 bld 26.9
+w240: top 17.4 mean 13.3 mercs 16.7 caps 8.8 morale 86.7 pr 1016.2 gold 1845.1 stock 1747.9 tier 3.0 bld 27.8

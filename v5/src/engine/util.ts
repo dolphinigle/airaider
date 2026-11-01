@@ -1,0 +1,52 @@
+// Small shared helpers for every module. Pure.
+
+import type { Choice, Command, GameEvent, GameState, Merc, TallyKey } from './types';
+
+export const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
+
+/** A fresh id for anything the game makes: prefix + the state's counter (deterministic, survives the save). */
+export function newId(s: GameState, prefix: string): string {
+  return `${prefix}${s.nextId++}`;
+}
+
+/** Commands compare as JSON with keys sorted at every depth and undefined fields dropped. */
+const norm = (x: unknown): unknown =>
+  Array.isArray(x) ? x.map(norm)
+  : x && typeof x === 'object' ? Object.entries(x).filter(([, v]) => v !== undefined).sort(([p], [q]) => (p < q ? -1 : p > q ? 1 : 0)).map(([k, v]) => [k, norm(v)])
+  : x;
+/** A command's canonical text (sameCmd's form): compare many choices against one command by computing this once. */
+export const cmdKey = (c: Command): string => JSON.stringify(norm(c));
+export function sameCmd(a: Command, b: Command): boolean {
+  return a.t === b.t && cmdKey(a) === cmdKey(b);
+}
+
+/** Count one of this week's progress events (balance.md §2; types/core.ts TallyKey). */
+export function tally(s: GameState, key: TallyKey, n = 1): void {
+  if (n) s.tally[key] = (s.tally[key] ?? 0) + n;
+}
+
+export const err = (ev: GameEvent[], text: string): void => { ev.push({ t: 'error', text }); };
+export const info = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text }); };
+
+/** Mercs then captives. */
+export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.captives];
+export const findUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id);
+export const findMerc = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(u => u.id === id);
+
+/** A choice list helper: drop duplicates by id (first wins) so one module's slip never breaks a UI. */
+export function uniqueChoices(cs: Choice[]): Choice[] {
+  const seen = new Set<string>();
+  return cs.filter(c => (seen.has(c.id) ? false : (seen.add(c.id), true)));
+}
+
+/** A string hash (FNV-1a) for picks that must not draw from the game's rng (fallback text, ui-ai.md). */
+export function hash(str: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h >>> 0;
+}
+export const hashPick = <T>(key: string, xs: readonly T[]): T => xs[hash(key) % xs.length]!;
+
+export const round1 = (x: number): number => Math.round(x * 10) / 10;
+export const sum = (xs: number[]): number => xs.reduce((a, b) => a + b, 0);
+export const clamp = (x: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, x));

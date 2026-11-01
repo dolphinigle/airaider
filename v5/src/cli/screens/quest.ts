@@ -1,0 +1,70 @@
+// Text views of the quest module's screens: board, run, reward, market (quest agent's file).
+
+import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
+import { P, checkPreview, goldMult, questGold, starText, targetingOpen } from '../../engine/index';
+import { mercLine, unitName, type Render } from './common';
+
+const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
+const pct = (x: number): string => `${Math.round(x * 100)}%`;
+
+function nodeText(n: QuestNode): string {
+  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes, ${n.gold}g)`;
+  const fail = n.fail.kind === 'fail' ? 'FAILS QUEST' : `−${n.fail.amount}g`;
+  return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
+}
+
+function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
+  const type = q.weak ? ` · weak ${q.weak}, ${q.immune ? 'IMMUNE' : 'resists'} ${q.resist}` : ' · no weak/resist';
+  const out = [
+    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} ${starText(q.star)} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
+    `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
+    `     mods: ${q.mods.join(', ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
+    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
+  ];
+  if (picked) {
+    const pv = checkPreview(s, q, s.quest.plan.squad);
+    if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.skill}: ${c.name} ${pct(c.chance)}${c.failsQuest ? ' (fail ends it)' : ''}`).join(' · ')}`);
+  }
+  return out;
+}
+
+export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
+  board: s => {
+    const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
+    const out = s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest));
+    const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
+    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map(m => m.name).join(', ') || '(empty)'} (${ms.length}/${sel.size}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
+    out.push('Squad picker:', ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)));
+    return out;
+  },
+  run: s => {
+    const run = s.quest.run;
+    if (!run) return ['(no run)'];
+    const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : `C:${n.skill}`}${n.drop ? '*' : ''}`).join(' ');
+    return [
+      `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} ${starText(run.quest.star)} · ${line}`,
+      `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
+      `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${t.text}`).join('')}`,
+      ...run.log.slice(-8).map(l => '  ' + l),
+    ];
+  },
+  reward: s => {
+    const run = s.quest.run;
+    if (!run) return ['(no quest)'];
+    const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
+    return [
+      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns`,
+      ...run.banked.tickets.map(t => `  Unknown: ${t.text}`),
+      ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${run.skillUse[id]?.length ? ` · used ${[...new Set(run.skillUse[id])].join(', ')}` : ''}`),
+      ...run.log.map(l => '  · ' + l),
+    ];
+  },
+  market: s => {
+    const m = s.quest.market, b = s.base.buildings.Market;
+    const trader = (b?.jobs[0]?.workers.length ?? 0) > 0;
+    const out = [b ? `Market stall (${trader ? 'Trader at work: buying open' : 'no Trader: selling only'}); prices ${P.quest.marketMarkup}× value` : 'No Market built: selling only.'];
+    out.push(...m.map((w, i) => `  ${i + 1}. ${w.ticket ? `${w.ticket.text} · Lv ${w.ticket.level}` : `${w.qty} ${w.good}`} · ${w.price} gold${w.sold ? ' · SOLD' : ''}`));
+    return out;
+  },
+};

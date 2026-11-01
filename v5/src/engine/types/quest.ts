@@ -1,0 +1,100 @@
+// The quest side: the board, the plan (quest + squad), the run node by node, the War Room target and the Market.
+// Rules: docs/design/quests.md; fights: combat.md.
+
+import type { BattleMod, DamageType, Family, SkillName } from '../data/content';
+import type { Star, Ticket, TicketKind } from './roster';
+
+export type Difficulty = 'easy' | 'medium' | 'hard';
+
+/** A drop on a node (D-0305): an Unknown or a goods bundle. `value` is in the one value unit (gold) for the budget. */
+export type Drop =
+  | { kind: 'ticket'; ticket: Ticket; value: number }
+  | { kind: 'goods'; good: string; qty: number; value: number }; // value counted at the goods discount (quests.md)
+
+/** D-0305: a check's outcome is only one of these; no effect reaches a later fight. amount: gold added or removed. */
+export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }
+
+export type QuestNode =
+  | { kind: 'fight'; foes: number; boss: boolean; gold: number; drop: Drop | null } // gold banked when the fight is won
+  | { kind: 'check'; skill: SkillName; pass: CheckOutcome; fail: CheckOutcome; drop: Drop | null };
+
+/** One quest card (quests.md "The quest card"). */
+export interface Quest {
+  id: string;
+  difficulty: Difficulty;
+  level: number;
+  star: Star;
+  size: 1 | 2 | 3;         // squad size, set on the card (D-0293)
+  family: Family;
+  weak: DamageType | null;
+  resist: DamageType | null;
+  immune: boolean;         // the Resist is Immune (rare, hard quests; D-0310)
+  mods: BattleMod[];       // the fights' battle mods (D-0295)
+  nodes: QuestNode[];      // the line, in order; the last fight holds the boss (D-0305)
+  budget: number;          // value budget (D-0305): drops + gold add up to it as generated
+  title: string;
+  hook: string;
+  foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)
+  bossName: string;
+  targeted: boolean;       // carries the War Room's wanted drop (D-0305)
+}
+
+/** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
+export interface Plan { quest: string | null; squad: string[] }
+
+export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed';
+
+/** A quest in progress (and, once ended, the Reward screen's record). */
+export interface Run {
+  quest: Quest;
+  squad: string[];         // ids in order; the front is the first living one (D-0296)
+  at: number;              // next node index
+  hp: Record<string, number>; // HP carries between fights (D-0293); a downed merc comes back at 1 (D-0305)
+  banked: { gold: number; goods: Record<string, number>; tickets: Ticket[] };
+  fightsWon: number;
+  injuries: Record<string, string[]>; // injuries taken this run, by merc
+  deaths: string[];
+  skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
+  log: string[];           // the run's lines (text UI log)
+  result: RunResult | null;
+  paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
+}
+
+/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. */
+export interface WarRoomTarget { kinds: ('gold' | TicketKind | 'goods')[]; good: string | null }
+
+/** A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. */
+export interface Ware { id: string; kind: 'ticket' | 'goods'; ticket: Ticket | null; good: string | null; qty: number; price: number; sold: boolean }
+
+export interface QuestState {
+  board: Quest[];          // exactly three: easy, medium, hard (D-0305)
+  plan: Plan;
+  run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
+  target: WarRoomTarget;
+  market: Ware[];          // the week's stall (~7 wares, D-0320)
+  completed: number;       // quests won (the Guild Hall's bonus stat)
+}
+
+// ------------------------------------------------------------ commands (engine/quest)
+
+export type QuestCommand =
+  | { t: 'selectQuest'; quest: string }                         // board: pick a card (then the squad)
+  | { t: 'squad'; unit: string; op: 'add' | 'remove' | 'up' }   // squad picker, in order
+  | { t: 'fillSquad' }
+  | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
+  | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
+  | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
+  | { t: 'retreat' }                                            // D-0305: any time in a run, never asked
+  | { t: 'target'; kind: 'gold' | TicketKind | 'goods'; on: boolean } // War Room T2 (D-0305)
+  | { t: 'targetGood'; good: string | null }
+  | { t: 'buyWare'; ware: string }                              // needs a Trader at work (D-0300)
+  | { t: 'sell'; kind: 'relic' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320)
+
+export type QuestEvent =
+  | { t: 'board'; text: string }
+  | { t: 'depart'; quest: string; text: string }
+  | { t: 'node'; index: number; kind: 'fight' | 'check'; text: string }
+  | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string }
+  | { t: 'drop'; drop: Drop; text: string }
+  | { t: 'questEnd'; result: RunResult; gold: number; text: string }
+  | { t: 'market'; text: string };

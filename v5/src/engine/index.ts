@@ -1,30 +1,84 @@
-// Public engine API (v4's shape): newGame, step, choices. Pure: no IO, no Math.random, no Date.
-// PLACEHOLDER: the v5 rules and state types come from docs/design/ and v5/ARCHITECTURE.md; replace these stubs, keep the signatures.
+// Public engine API (ARCHITECTURE.md): newGame, step, choices. Pure: no IO, no Math.random, no Date.
+// step routes each command tag to its module (ROUTE); choices gathers every module's choices for the open screen.
 
-import { seedRng, type RngState } from './rng';
+import { P } from './params';
+import { seedRng } from './rng';
+import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
+import { clone, cmdKey, err } from './util';
+import { applyWeekCommand, settle, weekChoices } from './week';
+import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
+import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
+import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
+import { applyAiText, pruneAi } from './text';
 
-/** Placeholder: the real GameState lives in types.ts once the design lands. Plain JSON only (the save). */
-export interface GameState { v: 5; seed: number; rng: RngState }
-/** Plain JSON with a `t` tag. */
-export interface Command { t: string; [k: string]: unknown }
-/** One legal action: a complete command plus what the player must see before picking it. */
-export interface Choice { id: string; label: string; cmd: Command; group?: string; preview?: unknown }
-/** Emitted in the order things happen; `text` is a ready-made line for the CLI and log. */
-export interface GameEvent { t: string; text: string; [k: string]: unknown }
-export interface StepResult { state: GameState; events: GameEvent[] }
-export interface NewGameOpts { seed: number }
+export * from './types';
+export { P, levelRow, levelValue, workW } from './params';
+export { clone } from './util';
+// read helpers for the UIs (they never compute rules themselves)
+export {
+  attr, canForge, canLevelUp, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillLevel, slotScore, starCap,
+  ticketValue, trainedLevel, unitSummary, unknownValue, wage, xpToNext,
+} from './roster';
+export { buildingOutput, freeCells, freeRooms, jobOf, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
+export {
+  activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nodeState, openSlots, projectDims,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
+} from './base';
+export { checkPreview, goldMult, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
+export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, worthOf } from './fight';
+export { idleUnits, mainScreen } from './week';
+export { aiRequests, starText } from './text';
 
+/** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
+const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> = {
+  open: 'week', back: 'week', endWeek: 'week', continue: 'week',
+  build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
+  access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base',
+  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forge: 'roster', wear: 'roster', scrap: 'roster',
+  selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
+  target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
+  aiText: 'text',
+};
+/** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme']);
+
+/** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
-  return { v: 5, seed: opts.seed, rng: seedRng(opts.seed) };
+  const s: GameState = {
+    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] },
+    report: null, history: [], tally: {}, nextId: 1,
+  };
+  s.roster.mercs = starters(s);
+  for (const m of s.roster.mercs) houseUnit(s, m.id, false);
+  recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
+  s.quest.board = makeBoard(s);
+  return s;
 }
 
 /** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged. */
-export function step(state: GameState, cmd: Command): StepResult {
-  const s: GameState = structuredClone(state);
-  return { state: s, events: [{ t: 'error', text: `unknown command: ${cmd.t}` }] };
+export function step(input: GameState, cmd: Command): StepResult {
+  const key = cmdKey(cmd);
+  if (!OUTSIDE_CHOICES.has(cmd.t) && !choices(input).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
+    return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
+  }
+  // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
+  const s: GameState = { ...clone({ ...input, history: [] }), history: input.history.slice() }, ev: GameEvent[] = [];
+  switch (ROUTE[cmd.t]) {
+    case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
+    case 'base': applyBaseCommand(s, cmd as Parameters<typeof applyBaseCommand>[1], ev); break;
+    case 'roster': applyRosterCommand(s, cmd as Parameters<typeof applyRosterCommand>[1], ev); break;
+    case 'quest': applyQuestCommand(s, cmd as Parameters<typeof applyQuestCommand>[1], ev); break;
+    case 'text': applyAiText(s, cmd as Extract<Command, { t: 'aiText' }>, ev); break;
+    default: err(ev, `unrouted command ${cmd.t}`);
+  }
+  if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
+  settle(s, ev);
+  pruneAi(s);
+  return { state: s, events: ev };
 }
 
-/** Every legal command right now. */
-export function choices(_state: GameState): Choice[] {
-  return [];
+/** Every legal command right now: the open screen's system choices first, navigation last. */
+export function choices(s: GameState): Choice[] {
+  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
 }
