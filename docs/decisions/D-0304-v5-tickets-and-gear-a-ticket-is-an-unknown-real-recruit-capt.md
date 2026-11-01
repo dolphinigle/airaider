@@ -58,7 +58,7 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **The mod pool is all skills,** battle and non-battle.
 - **No subtype: a kit is the whole outfit** ("Worn Mercenary Outfit").
 - **Item level works as a relic's:** it only caps the mods' stars (D-0299's cap table). The material ticket's level becomes the kit's.
-- Claude's draft: **a mod's stars are its bonus** (Doctor 2★ is +2 Doctor). **1–3 mods** rolled, as for relics; the kit's star tilts their stars. **Craftsmanship** is always there, star-rolled, and is the quality the Armory (mercs) and Colosseum (captives) average (D-0300). Seeds: the skills' seed lists and the ticket's text.
+- Claude's draft: **1–3 mods** rolled, as for relics; the kit's star tilts their stars. **Craftsmanship** is always there, star-rolled, and is the quality the Armory (mercs) and Colosseum (captives) average (D-0300). Seeds: the skills' seed lists and the ticket's text.
 - **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal. A new kit is worn or sold (D-0301). **Captives wear kits too** (D-0300).
 - Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
@@ -72,6 +72,10 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Forging rolls one outcome:** forged as is (most); +1 random mod (the wild pick, from all skills); one mod +½★, even past the level cap (rare); one mod −½★ (rare). It never destroys the piece. Chances are the balancer's.
 - **5★ stays the hard cap;** only the level cap can be passed.
 - **Forged equipment is bound to its merc and never sells;** the material sells before forging. This narrows D-0300/D-0301's "gear sells" to the unforged material.
+
+**A mod adds a fraction of a skill level** (designer, 2026-11-01, on Claude's (a) a mod's stars are whole skill levels or (b) it raises the skill's star: "1 (a) thats too OP though isnt it? (b) even more OP? i think the strat is they add a DECIMAL amt of doctor skill. so e.g. +0.8 doctor. so we can cap it, at five star it adds 3 DOCTOR or something."):
+- **A mod adds a decimal amount of skill level** ("+0.8 Doctor"), growing with its stars, **topping out around +3 at 5★.** The curve is the balancer's.
+- The skill's star (cap and XP) is untouched.
 
 ## Consequences
 
