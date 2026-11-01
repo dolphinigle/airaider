@@ -321,5 +321,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0312](D-0312-v5-character-images-gpt-image-1-mini-at-medium-for-merc-spla.md) | v5 character images: gpt-image-1-mini at medium for merc splash and battle sprites; E-0033 run 4's splash is the style target | superseded → D-0313 | designer | 2026-11-01 |
 | [D-0313](D-0313-v5-images-gpt-image-2-at-low-on-its-smallest-size-for-charac.md) | v5 images: gpt-image-2 at low on its smallest size for character splashes and sprite sheets, with the crisp anime prompt | superseded → D-0314 | designer | 2026-11-01 |
 | [D-0314](D-0314-v5-images-one-gpt-image-2-low-call-per-character-draws-its-s.md) | v5 images: one gpt-image-2 low call per character draws its splash and three battle poses at 1536x640 | accepted | designer | 2026-11-01 |
-| [D-0315](D-0315-v5-foe-attacks-one-timed-attack-on-the-front-merc-untyped-st.md) | v5 foe attacks: one timed attack on the front merc, untyped, staggered start | proposed | designer | 2026-11-01 |
+| [D-0315](D-0315-v5-foe-attacks-one-timed-attack-on-the-front-merc-untyped-st.md) | v5 foe attacks: one timed attack on the front merc, untyped, staggered start | accepted | designer | 2026-11-01 |
 <!-- index:end -->

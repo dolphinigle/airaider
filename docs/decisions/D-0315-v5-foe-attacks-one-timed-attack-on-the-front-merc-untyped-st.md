@@ -1,7 +1,7 @@
 ---
 id: D-0315
 title: v5 foe attacks: one timed attack on the front merc, untyped, staggered start
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
@@ -16,7 +16,7 @@ D-0310 made a foe a name and a look with stats from the level table, but did not
 
 ## Decision
 
-Claude's draft, for the designer:
+Claude's draft, accepted by the designer, 2026-11-01. The designer: "so what youre saying is ur confident u can create the enemy attack patterns etc right?" Claude: yes; foes have no patterns to build, and the fun rests on squad choices (a Loop Hero bet, tested in play; a boss with one telegraphed big hit is the cheap fix if fights feel flat). The designer: "ok sounds good. save record".
 
 - **A foe has one attack on a timer.** When the timer runs out it hits, and the timer restarts, like a merc's ability, but there is no queue. Each foe's first timer starts at a random offset, so five foes don't strike at once.
 - **It hits the front merc:** the first living merc in the player's order. When that merc drops to 0 HP and is out, the next one takes the hits.
