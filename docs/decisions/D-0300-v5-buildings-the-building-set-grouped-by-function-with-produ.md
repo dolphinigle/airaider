@@ -871,6 +871,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Housing: rooms set the fort's caps** (designer, 2026-11-01: \"alright lets do dormitory and captive quarters next. so these are special: the key upgrades for each is adding rooms, which in turn add max merc / max captive slot for the entire fort.\"). The Dormitory's key upgrade is a room, each adding 1 to the fort's max mercs; the Captive Quarters' is a cell, each adding 1 to the fort's max captives. Each room and cell has one relic slot. Claude's draft, for the designer's ruling: no Job and no consumption; the Dormitory starts with 4 rooms (up to 6/10/14/18 by tier), the Captive Quarters with 2 cells (up to 3/6/9/12); room and cell prices rise with each one (balancer).
 
+**Room relics are a housing upgrade; captives start around tier 2** (designer, 2026-11-01: \"each room should: allow relic (once a certain upgrade is unlocked in dorm/captive quarter, approximately Tier 2). (btw captives should only start from T2 i think? balancer decide later).\"). Rooms and cells get their relic slots from one upgrade in the Dormitory or Captive Quarters, around tier 2. Captives come into play around tier 2; the balancer decides.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
