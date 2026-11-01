@@ -903,6 +903,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Tools need wooden handles** (designer, 2026-11-01: \"iron tools should be iron + splints, steel tools should be steel + splints. suggest new name for splints?\"). Iron tools: iron + splints; steel tools: steel + splints. Splints are renamed **planks** (designer: \"ok rename to planks\"); Medicine tier 2 keeps the label Splints and consumes planks. Practice weapons and games use planks in place of wood (designer: \"practice weapons should use plank\", \"games too\"): practice weapons are planks + rope; games are planks or parchment.
 
+**Soap from oil + flowers or oil + herbs** (designer, 2026-11-01: \"soap should be oil + flowers or oil + herbs\"). The Alchemy Lab makes soap (its maker is settled).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
