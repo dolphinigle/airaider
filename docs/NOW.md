@@ -41,7 +41,7 @@ The design order (D-0289): **core game → combat → build v5**. The AI game ma
 10. **Unmet needs:** how long until a merc leaves; what negative gold blocks.
 11. **Balance:** every quantity (Prestige, work, production, consumption, upkeep) is per week (designer). A balancing design pass before the v5 build (designer, D-0300): plan how the overall balance is calculated (math, budgets, tables) so tests can refine it. Covers odds, ticket supply, slot counts, costs, upkeep (Morale, Terror at 2/3), Prestige ramps; balanced on a reference path (each tier maxed in every aspect before moving up), the best path; skewed paths land a little below it; endgame roster 10–15 mercs and 10–15 captives against a slot budget (Prestige buildings: one slot per tier); relic Morale and Prestige kept small next to upkeep sources (relics cost no upkeep); Lv 20 monumental over ~240+ weeks. E-0029's combat issues go here.
 
-**After v5:** the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
+**After v5:** tier 5 (postgame) for every building and need (D-0303); scouting by region; a memorial for dead mercs; the AI game master; AI-chosen materials (reskins); evolving stories; relationships between mercs.
 
 ## Waiting on the designer
 

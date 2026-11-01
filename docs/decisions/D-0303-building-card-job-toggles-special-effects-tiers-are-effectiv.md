@@ -43,8 +43,10 @@ The building pass of 2026-11-01 (D-0300) simplified relics, workers and theming 
 
 **The card lists every unlockable by tier** (designer, 2026-11-01, on the Farm: "so i think u have to indicate in the design at special or what unlockables exists too. do farm again and show me"). Each card has a tier table: what each tier unlocks (Job slots, yields or recipes, toggles, special effects), beside its effectiveness step.
 
+**Tier 5 is after v5** (designer, 2026-11-01: "tier 5 is after v5, just put all tier 5 work for after v5"). v5 builds tiers 1–4 for every building and need; all tier-5 (postgame) design, for buildings and needs alike, waits until after v5.
+
 ## Consequences
 
 - Designing a building is filling in its card; prices and effectiveness amounts are the balance pass's (D-0302).
 - The ledger page's Buildings tab moves to cards: Job, toggles, special effects, each with its tier.
-- Open: tier 5 (postgame) contents; every remaining building's card (Morale, captive, quest).
+- Open: every remaining building's card (Morale, captive, quest). Tier 5 is after v5.

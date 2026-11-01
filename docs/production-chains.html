@@ -524,7 +524,7 @@ bpane.append(el("div", "stats", `<span><b>${allB.length}</b> buildings</span>` +
   `<span><b>${allB.filter(b => b[3][4]).length}</b> with tier 5</span>`));
 bpane.append(el("p", "gnote", "The goal: every building on the D-0300 shape, with five tiers. Each tier is one named upgrade (a plain place or fitting) with, from tier 2, at most one toggle that consumes one input weekly for more output, using goods of its own tier or lower. <b>Relics:</b> exactly one trinket slot per building (any relic; Type and subtype are wants), opened for every building by one upgrade at tier 2; one per merc room and captive cell. <b>Workers:</b> production buildings (uncapped output) have an uncapped worker branch; capped buildings get custom worker slots in their tiers. <b>Output</b> = Σ workers [W × (1 + worker mods)] × (1 + building mods) (D-0302). <b>Workers (designer, 2026-11-01):</b> a building with worker slots opens its first one at tier 1, and with no worker in it the building does not work; only a few run with no merc or captive: the War Room, Dormitory and Captive Quarters, and the Library's Prestige unlock. <b>Jobs:</b> each building unlocks one Job (one skill) with a set number of slots, or unlimited unlockable slots for production; its theme sets the Job's title, flavor, wanted traits and relic Style (it works once built, with no tier and no worker). Click a good to trace it in the Goods tab."));
 const tierCell = (t, i) => {
-  const td = el("td"); if (!t) { td.append(el("span", "muted", i === 4 ? "postgame · to design" : "to design")); return td; }
+  const td = el("td"); if (!t) { td.append(el("span", "muted", i === 4 ? "after v5" : "to design")); return td; }
   if (t.known) { td.append(el("span", "k", "ruled so far")); const cs = el("div", "chips");
     t.known.forEach(([l, gs]) => { if (!gs.length) cs.append(el("span", "tag", esc(l))); gs.forEach(g => { if (!goods.has(g)) missing.add(g); const c = chip(g); c.title = l; cs.append(c); }); });
     td.append(cs); return td; }
@@ -537,7 +537,7 @@ const tierCell = (t, i) => {
 };
 BUILDINGS.forEach(([group, gnote, list]) => {
   const s = el("section"); s.style.cssText = "display:grid;gap:10px"; s.append(el("h2", "", esc(group)), el("p", "gnote", esc(gnote)));
-  const tb = el("table", "btable"); tb.innerHTML = `<thead><tr><th>Building</th><th>Tier 1</th><th>Tier 2</th><th>Tier 3</th><th>Tier 4</th><th>Tier 5 · postgame</th></tr></thead>`;
+  const tb = el("table", "btable"); tb.innerHTML = `<thead><tr><th>Building</th><th>Tier 1</th><th>Tier 2</th><th>Tier 3</th><th>Tier 4</th><th>Tier 5 · after v5</th></tr></thead>`;
   const body = el("tbody");
   list.forEach(([name, skill, st, tiers, note]) => {
     const tr = el("tr"); tr.style.cursor = "default";
@@ -551,7 +551,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
 [{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every building toggle consumes goods of its own tier or lower."},
  {text: "Must have a worker at tier 1 (every building but the worker-free Prestige ones); not designed yet: " + allB.filter(b => !["War Room", "Dormitory", "Captive Quarters"].includes(b[0]) && !(b[3][0] && (b[3][0].slot || /Workshop|Gatherer/.test(BUILDINGS.find(g => g[2].includes(b))[0]))) && !(b[3][0] && b[3][0].known && /master|attendant/i.test(JSON.stringify(b[3][0].known)))).map(b => b[0]).join(", ") + ". No worker by ruling: the Dormitory and Captive Quarters."},
- {text: `Tier 5 (postgame) is to be designed for all ${allB.length} buildings.`}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
+ {ok: true, text: `Tier 5 (postgame) waits until after v5 for all ${allB.length} buildings and every need (designer).`}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 
 function showTab(id) {
   document.querySelectorAll(".tabpane").forEach(p => p.hidden = p.id !== "tab-" + id);
