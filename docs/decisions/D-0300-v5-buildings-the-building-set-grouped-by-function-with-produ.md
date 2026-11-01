@@ -696,6 +696,18 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Captives need their own dormitory,** with captive rooms.
 - Open: the Recruiting Hall and a captive prison.
 
+**Research: rooms from other games for the Quest and other buildings** (Claude, 2026-11-01, at the designer's request: "check other games like fort of chains building list, rimworld, etc if any particular room will be useful"). Sources: Fort of Chains' building templates (gitgud.io/obriere/fort-of-chains), and RimWorld, Battle Brothers (retinue and towns), Darkest Dungeon (hamlet) and Song of Syx from Claude's knowledge. Useful for us:
+- **Scouting per region** (Fort of Chains' Scout Outposts; Battle Brothers' Agent): War Room upgrades that open quest regions, which is how harder quests unlock.
+- **Rescue and insurance** (Fort of Chains' Rescuer and Insurer offices; Battle Brothers' Surgeon): War Room upgrades that soften failed or retreated quests.
+- **Recruit pool size, quality and region** (Darkest Dungeon's Stagecoach; Battle Brothers' Recruiter; Fort of Chains' Hiring Square per region): the Recruiting Hall's upgrades.
+- **Trait treatment** (Darkest Dungeon's Sanitarium; Fort of Chains' treatment rooms): reroll or lock a merc's trait, by RNG. A late Infirmary upgrade, or later.
+- **Trader visits** (RimWorld's comms console; Fort of Chains' Bazaar): Market upgrades that bring traders.
+- **Gear made from materials** (Darkest Dungeon's Blacksmith; Fort of Chains' Forge).
+- **Captive training** (Fort of Chains' training rooms).
+- **A memorial for fallen mercs** (Darkest Dungeon, RimWorld, Song of Syx): later, if mercs die.
+- **Milestone buildings that require a set of earlier ones** (Fort of Chains' Great Hall): an idea for tier 5.
+- Not needed: storage (no cap in v5), temples (faith comes after v5), research benches (research comes from Prestige).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
