@@ -12,6 +12,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | A test, sim, playtest, prompt lab, judge round or research sweep | [../experiments/](../experiments/README.md) `E-NNNN-slug/` | experiment record + its files | append-only once done |
 | What worked, what didn't, what's still open (lessons across tests) | [findings.md](findings.md) | one cited bullet per lesson | rewritten as evidence changes; every finished experiment must be cited |
 | The goods ledger: every good, where it is made, its recipes and who consumes it (built from D-0299, D-0300, D-0301; until they are accepted it is a working view, not the spec) | [production-chains.html](production-chains.html), published at claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq | interactive page | rewritten with each goods ruling |
+| The battle abilities: three per battle skill, the battle mods each answers, and each one's score on the ability budget (built from D-0296, D-0306; a working view until they are accepted) | [battle-abilities.html](battle-abilities.html), published at claude.ai/artifact/J6h4ch9z6ekzZHaDgiyL1g | interactive page | rewritten with each ability ruling |
 | Outside material: other games, research, sample texts we study | [reference/](reference/README.md) | notes + sources | add freely |
 | Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
 

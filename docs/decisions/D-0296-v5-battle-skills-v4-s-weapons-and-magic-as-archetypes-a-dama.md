@@ -148,6 +148,8 @@ What the draft shows (Claude):
 
 Claude's notes: every skill now has at least two shapes, so two mercs with the same skill can answer different things (a Fire mage with Firebolt answers Evasive, one with Inferno answers Swarm). Each magic has a fast, a slow or area, and a random or token ability, so magic varies in shape as ruled. Wound now has two homes (Rend, Hex's token). Animal Companion's three are the pets the AI assigns.
 
+**No repeated hits** (designer, 2026-11-01, reviewing the 3-ability draft on its page: "whirl is terrible. we dont want \"twice\" stuffs"). An ability hits its target(s) once a use. Whirl (30% to every foe, twice), Twin Strike (30%, twice) and Combo (25%, three times) are out. Claude's replacements, one hit each, priced on D-0306's budget: Polearm **Long Thrust** (130%, can't be dodged, 7s; answers Evasive), Dual Wield **Frenzy** (35% to a random foe, 1.5s; answers Single target), Unarmed **Haymaker** (200%, 10s; answers Thorns). Open: whether the random multi-hits (Chain Lightning, Volley, Knife Fan, Ice Shards: each hit picks its own random foe) count as "twice".
+
 ## Consequences
 
 - Five damage types make 15 type battle mods (Weak, Resistant and Immune to each, D-0295), and 4 conversion targets for each ability (D-0294).

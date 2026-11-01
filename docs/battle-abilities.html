@@ -1,0 +1,246 @@
+<title>Battle Skill Abilities</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a field-manual ledger — filter bar, skill cards in a 2-col grid, then the coverage matrix and notes. */
+:root {
+  --bg: #f3f4f2; --panel: #ffffff; --ink: #1d2422; --muted: #5d6864; --line: #d9dedb;
+  --accent: #1f6f66; --accent-soft: #dcefeb; --hi: #fff3d6;
+  --phys: #6b6f73; --fire: #c4541d; --frost: #1f86a8; --light: #a88400; --chaos: #7b4bb0;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141917; --panel: #1c2321; --ink: #e5ebe8; --muted: #9aa6a1; --line: #2e3835;
+  --accent: #5cc2b4; --accent-soft: #1d3a36; --hi: #3a3220;
+  --phys: #a7adb2; --fire: #f08a55; --frost: #5cc0e2; --light: #e3c03c; --chaos: #b48ae6; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141917; --panel: #1c2321; --ink: #e5ebe8; --muted: #9aa6a1; --line: #2e3835;
+  --accent: #5cc2b4; --accent-soft: #1d3a36; --hi: #3a3220;
+  --phys: #a7adb2; --fire: #f08a55; --frost: #5cc0e2; --light: #e3c03c; --chaos: #b48ae6; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 14px; line-height: 1.5; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h1 { font-size: 2.4rem; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 1.5rem; font-weight: 600; }
+.eyebrow { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.lede { max-width: 68ch; color: var(--muted); margin: 6px 0 0; }
+.badge { display: inline-block; font-family: var(--mono); font-size: .72rem; padding: 2px 8px; border-radius: 3px; background: var(--hi); color: var(--ink); border: 1px solid var(--line); }
+header { display: grid; gap: 8px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .86rem; color: var(--muted); }
+.facts b { color: var(--ink); font-weight: 600; }
+.filter { display: grid; gap: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 .82rem var(--body); border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 5px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; }
+.chip small { font-family: var(--mono); color: var(--muted); font-size: .72rem; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.chip[aria-pressed="true"] small { color: var(--bg); }
+.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px 6px; min-width: 0; }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.card h3 { font-size: 1.3rem; font-weight: 600; }
+.dmg { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; }
+.passive { font-size: .82rem; color: var(--muted); margin: 2px 0 0; }
+.ab { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; padding: 10px 0; border-top: 1px solid var(--line); margin-top: 8px; transition: background .15s; }
+.ab + .ab { margin-top: 0; }
+.ab.dim { opacity: .35; }
+.ab.match { background: var(--hi); margin-inline: -16px; padding-inline: 16px; }
+.ab-name { font-weight: 600; }
+.ab-name .core { font-family: var(--mono); font-size: .68rem; color: var(--muted); font-weight: 400; margin-left: 6px; }
+.ab-eff { grid-column: 1; color: var(--ink); font-size: .9rem; }
+.ab-num { grid-row: 1 / span 2; grid-column: 2; text-align: right; font-family: var(--mono); font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ab-num b { display: block; color: var(--ink); font-weight: 500; }
+.tags { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.tag { font-family: var(--mono); font-size: .7rem; padding: 1px 7px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); }
+.tag.ans { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.score { display: block; margin-top: 3px; font-weight: 500; color: var(--ink); }
+.score.over { color: var(--fire); } .score.under { color: var(--frost); }
+.score.over::after { content: " over"; } .score.under::after { content: " under"; }
+.budget { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; display: grid; gap: 10px; }
+.budget ul { margin: 0; padding-left: 20px; display: grid; gap: 5px; max-width: 80ch; }
+.budget .eyebrow b { color: var(--ink); }
+.tablebox { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: center; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-family: var(--mono); font-weight: 500; font-size: .72rem; letter-spacing: .04em; color: var(--muted); }
+thead th span { display: block; font-family: var(--body); font-size: .78rem; color: var(--ink); letter-spacing: 0; }
+td.y { color: var(--accent); font-weight: 600; }
+td.n { color: var(--line); }
+.notes { display: grid; gap: 8px; max-width: 78ch; }
+.notes ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.section { display: grid; gap: 10px; }
+@media (prefers-reduced-motion: reduce) { .ab { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">airaider v5 · D-0296 · combat</div>
+    <h1>Battle Skill Abilities</h1>
+    <div><span class="badge">Claude's draft · for your review</span></div>
+    <p class="lede">Three abilities for each of the 14 battle skills. A merc gets one of a skill's three (the AI picks it, D-0294), so two mercs with the same skill can answer different battle mods. The first ability on each card is the one you already reviewed. Whirl, Twin Strike and Combo are replaced (no "twice"). Each ability shows its score on the budget below.</p>
+    <div class="facts">
+      <span><b>Baseline</b> 100% to one foe every 5s = 20%/s</span>
+      <span><b>Targeting</b> front to back unless stated</span>
+      <span><b>Tokens</b> Weak −15% · Weak+ −30% · Strength +15% (next hit) · No Heal</span>
+    </div>
+  </header>
+
+  <section class="budget" aria-label="Ability budget">
+    <div class="eyebrow"><b>Ability budget</b> · D-0306 · Claude's draft · prices are the balancer's</div>
+    <ul>
+      <li><b>Worth = what it does every 5 seconds.</b> 100% to one foe every 5s = 100 points. On budget is 85–115.</li>
+      <li><b>One hit per use.</b> Fast or slow costs nothing: Thorns punishes fast, Evasive punishes slow.</li>
+      <li><b>Area:</b> every foe counts 2× · a splash to every other foe 1× · two foes 1.5×.</li>
+      <li><b>Random target</b> ×0.8 · <b>can't be dodged</b> ×1.1.</li>
+      <li><b>Tokens:</b> Weak 15 · Weak+ 30 · Strength 15 · No Heal 20 · on everyone ×2 · faster than 5s, only part counts (they get wasted).</li>
+      <li><b>Timed states</b> a second: 30% less damage taken 6 · +30% dodge 6 · can't heal 5. <b>Heals:</b> their %.</li>
+      <li><b>A skill passive</b> is paid by its abilities. <b>Not priced:</b> damage type, level, stars, mods (+10 each).</li>
+    </ul>
+  </section>
+
+  <section class="filter" aria-label="Filter by battle mod">
+    <div class="eyebrow">Highlight the abilities that answer a battle mod (D-0295)</div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="section">
+    <h2>What each skill can answer</h2>
+    <p class="lede" style="margin:0">A tick means at least one of the skill's three abilities answers that battle mod. Damage-type mods (Weak, Resistant, Immune) are answered by the skill's damage type.</p>
+    <div class="tablebox"><table id="matrix"></table></div>
+  </section>
+
+  <section class="notes">
+    <h2>Claude's notes</h2>
+    <ul>
+      <li>Every skill has at least two shapes, so a Fire mage with Firebolt answers Evasive and one with Inferno answers Swarm.</li>
+      <li>Each magic has a fast ability, a slow or area one, and a random or token one, as ruled ("the magic ones should have varied skills").</li>
+      <li>Wound has two homes: Rend and Hex.</li>
+      <li>Animal Companion's three abilities are the pets the AI assigns (wolf, bear, hawk).</li>
+      <li>E-0029 found area strong in 3-foe fights and the utility abilities underpriced. That goes to the balance pass.</li>
+      <li>Weapon and Shield and Holy Magic answer almost nothing on purpose: they add Power (defense, buffs) to whichever squad needs it most.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const MODS = [
+  { key: "Area", mod: "Swarm" },
+  { key: "Random", mod: "Single target" },
+  { key: "Fast", mod: "Evasive" },
+  { key: "Sure hit", mod: "Evasive" },
+  { key: "Slow", mod: "Thorns" },
+  { key: "Wound", mod: "Regenerating" },
+];
+const DMG = { Physical: "--phys", Fire: "--fire", Frost: "--frost", Lightning: "--light", Chaos: "--chaos" };
+// [name, effect, cooldown, %/s, answer shapes, other tags]
+const SKILLS = [
+  ["Two-handed", "Physical", "", [
+    ["Cleave", "80% to the target, 50% to every other foe", "6s", "13 (+8 per other foe)", ["Area"], []],
+    ["Big Cleave", "70% to every foe", "7s", "10 per foe", ["Area"], []],
+    ["Overhead Smash", "250% to the target", "12s", "21", ["Slow"], []]]],
+  ["Polearm", "Physical", "", [
+    ["Sweep", "60% to every foe", "5s", "12 per foe", ["Area"], []],
+    ["Impale", "100% to the front foe and the one behind it", "6s", "17 (×2 with 2+ foes)", ["Area"], ["hits 2"]],
+    ["Long Thrust", "130%, can't be dodged", "7s", "21", ["Sure hit"], ["new"]]]],
+  ["Weapon and Shield", "Physical", "", [
+    ["Shield Bash", "70%, Weak+ on the foe", "5s", "14 + token", [], ["Weak+"]],
+    ["Shield Wall", "40%; the merc takes 30% less damage for 4s", "6s", "7 + defense", [], ["defense"]],
+    ["Bulwark", "50%, Weak on every foe", "6s", "8 + tokens", [], ["Weak ×all"]]]],
+  ["Dual Wield", "Physical", "", [
+    ["Flurry", "40% to the target", "2s", "20", ["Fast"], []],
+    ["Rend", "35%; the foe can't heal for 3s", "2s", "18 + wound", ["Fast", "Wound"], []],
+    ["Frenzy", "35% to a random foe", "1.5s", "23, random", ["Fast", "Random"], ["new"]]]],
+  ["Single Weapon", "Physical", "", [
+    ["Lunge", "90%, can't be dodged", "5s", "18", ["Sure hit"], []],
+    ["Parry", "70%; +30% dodge for 3s", "5s", "14 + dodge", [], ["defense"]],
+    ["Precise Thrust", "140%, can't be dodged", "8s", "18", ["Sure hit"], []]]],
+  ["Unarmed", "Physical", "Passive: +X% dodge", [
+    ["Jab", "40% to the target", "2s", "20", ["Fast"], []],
+    ["Haymaker", "200% to the target", "10s", "20", ["Slow"], ["new"]],
+    ["Sidestep Kick", "60%; +30% dodge for 2s", "3s", "20 + dodge", ["Fast"], ["defense"]]]],
+  ["Shooting", "Physical", "", [
+    ["Aimed Shot", "160%, can't be dodged", "9s", "18", ["Sure hit", "Slow"], []],
+    ["Volley", "50% four times, each at a random foe", "8s", "25, spread", ["Random"], []],
+    ["Snipe", "120% to the last foe in line, can't be dodged", "7s", "17", ["Sure hit"], ["back line"]]]],
+  ["Throwing", "Physical", "", [
+    ["Crippling Knife", "45%, Weak on the foe", "2.5s", "18 + token", ["Fast"], ["Weak"]],
+    ["Knife Fan", "30% three times, each at a random foe", "3.5s", "26, spread", ["Random"], []],
+    ["Bola", "40%, Weak+ on the foe", "3.5s", "11 + token", [], ["Weak+"]]]],
+  ["Fire Magic", "Fire", "", [
+    ["Fireball", "120% Fire to the target, 40% to every other foe", "8s", "15 (+5 per other foe)", ["Area"], []],
+    ["Firebolt", "45% Fire", "2s", "23", ["Fast"], []],
+    ["Inferno", "90% Fire to every foe", "12s", "8 per foe", ["Area"], []]]],
+  ["Frost Magic", "Frost", "", [
+    ["Ice Lance", "220% Frost", "10s", "22", ["Slow"], []],
+    ["Frost Nova", "50% Frost to every foe, Weak on each", "8s", "6 per foe + tokens", ["Area"], ["Weak ×all"]],
+    ["Ice Shards", "30% Frost three times, each at a random foe", "4s", "23, spread", ["Random"], []]]],
+  ["Lightning Magic", "Lightning", "", [
+    ["Chain Lightning", "40% Lightning three times, each at a random foe", "5s", "24, spread", ["Random"], []],
+    ["Spark", "30% Lightning", "1.5s", "20", ["Fast"], []],
+    ["Thunderstrike", "200% Lightning to a random foe", "8s", "25, random", ["Random", "Slow"], []]]],
+  ["Holy Magic", "Physical", "Damage is Physical; gives buffs", [
+    ["Blessed Strike", "80%, Strength on an ally", "5s", "16 + token", [], ["Strength"]],
+    ["Rally", "50%, Strength on every ally", "7s", "7 + tokens", [], ["Strength ×all"]],
+    ["Consecrate", "40% to every foe, Strength on an ally", "7s", "6 per foe + token", ["Area"], ["Strength"]]]],
+  ["Dark Magic", "Chaos", "", [
+    ["Hex", "90% Chaos; the foe's next heal is cancelled", "5s", "18 + token", ["Wound"], ["No Heal"]],
+    ["Curse", "60% Chaos, Weak+ on the foe", "5s", "12 + token", [], ["Weak+"]],
+    ["Drain Life", "80% Chaos; heals the merc for 30% of it", "6s", "13 + heal", [], ["heal"]]]],
+  ["Animal Companion", "Physical", "The pet the AI assigns decides the ability", [
+    ["Bite (wolf)", "50% to the target", "2.5s", "20", ["Fast"], []],
+    ["Maul (bear)", "150% to the target", "8s", "19", ["Slow"], []],
+    ["Swoop (hawk)", "35%, can't be dodged", "2s", "18", ["Fast", "Sure hit"], []]]],
+];
+const SCORE = {"Cleave": 108, "Big Cleave": 100, "Overhead Smash": 104, "Sweep": 120, "Impale": 125, "Shield Bash": 100, "Shield Wall": 53, "Bulwark": 67, "Flurry": 100, "Rend": 112, "Lunge": 99, "Parry": 88, "Precise Thrust": 96, "Jab": 100, "Sidestep Kick": 120, "Aimed Shot": 98, "Volley": 100, "Snipe": 94, "Crippling Knife": 105, "Knife Fan": 103, "Bola": 87, "Fireball": 100, "Firebolt": 112, "Inferno": 75, "Ice Lance": 110, "Frost Nova": 81, "Ice Shards": 90, "Chain Lightning": 96, "Spark": 100, "Thunderstrike": 100, "Blessed Strike": 95, "Rally": 57, "Consecrate": 68, "Hex": 110, "Curse": 90, "Drain Life": 87, "Bite (wolf)": 100, "Maul (bear)": 94, "Swoop (hawk)": 96, "Long Thrust": 102, "Frenzy": 93, "Haymaker": 100};
+const modsOf = shapes => [...new Set(shapes.map(s => MODS.find(m => m.key === s).mod))];
+const MODLIST = [...new Set(MODS.map(m => m.mod))];
+let active = null;
+
+const chips = document.getElementById("chips");
+MODLIST.forEach(mod => {
+  const ans = MODS.filter(m => m.mod === mod).map(m => m.key).join(" or ");
+  const b = document.createElement("button");
+  b.className = "chip"; b.id = "chip-" + mod.replace(/\W/g, ""); b.setAttribute("aria-pressed", "false");
+  b.innerHTML = `${mod} <small>← ${ans}</small>`;
+  b.onclick = () => { active = active === mod ? null : mod; render(); };
+  chips.appendChild(b);
+});
+
+const grid = document.getElementById("grid");
+SKILLS.forEach(([skill, dmg, passive, abs]) => {
+  const c = document.createElement("article");
+  c.className = "card";
+  c.innerHTML = `<div class="card-head"><h3>${skill}</h3><span class="dmg" style="color:var(${DMG[dmg]})">${dmg}</span></div>` +
+    (passive ? `<p class="passive">${passive}</p>` : "") +
+    abs.map(([n, e, cd, r, shapes, other], i) => `
+      <div class="ab" data-mods="${modsOf(shapes).join("|")}">
+        <div class="ab-name">${n}${i === 0 ? '<span class="core">reviewed</span>' : ""}</div>
+        <div class="ab-num"><b>${cd}</b>${r} %/s<span class="score ${SCORE[n] > 115 ? "over" : SCORE[n] < 85 ? "under" : ""}">${SCORE[n]} pts</span></div>
+        <div class="ab-eff">${e}</div>
+        <div class="tags">${shapes.map(s => `<span class="tag ans">${s} → ${MODS.find(m => m.key === s).mod}</span>`).join("")}${other.map(o => `<span class="tag">${o}</span>`).join("")}</div>
+      </div>`).join("");
+  grid.appendChild(c);
+});
+
+const m = document.getElementById("matrix");
+m.innerHTML = `<thead><tr><th>Skill</th>${MODLIST.map(x => `<th>${MODS.filter(k => k.mod === x).map(k => k.key).join(" / ")}<span>${x}</span></th>`).join("")}</tr></thead><tbody>` +
+  SKILLS.map(([skill, , , abs]) => {
+    const all = new Set(abs.flatMap(a => modsOf(a[4])));
+    return `<tr><td>${skill}</td>${MODLIST.map(x => all.has(x) ? '<td class="y">✓</td>' : '<td class="n">·</td>').join("")}</tr>`;
+  }).join("") + "</tbody>";
+
+function render() {
+  document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(b.textContent.startsWith(active + " "))));
+  document.querySelectorAll(".ab").forEach(el => {
+    const hit = active && el.dataset.mods.split("|").includes(active);
+    el.classList.toggle("match", !!hit);
+    el.classList.toggle("dim", !!active && !hit);
+  });
+}
+render();
+</script>
