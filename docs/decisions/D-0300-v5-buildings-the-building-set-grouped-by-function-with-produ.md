@@ -688,6 +688,14 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - Only some Prestige buildings work with no merc or captive: the Museum, Garden and Guild Hall (no worker slot). The other five Prestige buildings already open a worker at tier 1.
 - Consequence, Claude's reading: every Morale, Terror, production and Quest building has a worker slot at tier 1, so the Bathhouse's attendant, the Mess Hall's cook and the Tavern's server move to tier 1. Open: whether the Dormitory needs a worker.
 
+**Quest and other buildings, first pass** (designer, 2026-11-01, on Claude's Recruiting Hall, War Room, Training Ground and Market: "war room: quest stuffs are centralized here maybe? for example upgrades that allow you to target specific stuffs in quests? does not need to be staffed maybe. and \"how to unlock harder quests\" thing. training ground (and the captive version) needed. Market needed: for buying and selling stuffs and related upgrade. do we want this to be staffed or not? ie when not staffed no goods are being offered or soething? need a forge or something for creating gears for merc from materials, or reuse smithy? captive also need its \"dormitory\" with captive rooms. recruiting hall / captive prison unclear if we want."):
+- **The War Room centralizes quests:** its upgrades target rewards and unlock harder quests. Maybe unstaffed (the designer's lean).
+- **A Training Ground, and a captive version, are needed.**
+- **A Market is needed,** for buying and selling, with its own upgrades. Open: staffed or not.
+- **Gear needs a maker** (a Forge, or the Smithy reused): open.
+- **Captives need their own dormitory,** with captive rooms.
+- Open: the Recruiting Hall and a captive prison.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
