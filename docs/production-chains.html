@@ -370,10 +370,10 @@ const BUILDINGS = [
     ["Laboratory", "partial", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Comes around tier 4 in the research order.", [["y", "strong fertilizer", 4]], "", "Toggles and Job names later."],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
-    needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor (Claude's draft)", 1)),
-    needCard("Mess Hall", "Food", job("Server", "Cooking (Claude's draft)", 1)),
+    needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor", 1)),
+    needCard("Mess Hall", "Food", job("Server", "Cooking", 1)),
     needCard("Tavern", "Drink", job("Barkeep", "Lore", 1)),
-    needCard("Laundry", "Clothing", job("Launderer", "Tailoring (Claude's draft)", 1)),
+    needCard("Laundry", "Clothing", job("Launderer", "Tailoring", 1)),
     needCard("Infirmary", "Medicine", job("Doctor", "Doctor", 1), "Heals injuries."),
     needCard("Common Room", "Entertainment", job("Entertainer", "Performance", 4), "Heavy on workers, light on goods."),
     ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs.", [["s", "Rooms up to 6", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 10", 2], ["s", "Rooms up to 14", 3], ["s", "Rooms up to 18", 4]], "", "Room counts are Claude's draft; the balancer sets them and the rising room price."],
@@ -381,7 +381,7 @@ const BUILDINGS = [
   ["Captives", "The captives' dreads (D-0299) and housing. Each dread has one core building at tier 1 and is double a merc need; captives come around tier 2.", [
     ["Captive Quarters", "settled", null, [], "The captives' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max captives. Captives start around tier 2 (balancer).", [["s", "Cells up to 3", 2], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 6", 2], ["s", "Cells up to 9", 3], ["s", "Cells up to 12", 4]], "", "Cell counts are Claude's draft; the balancer sets them and the rising cell price."],
     needCard("Captives' Yard", "Keep", null),
-    needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods. The name is for now."),
+    needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods."),
   ]],
   ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9).", [
     ["War Room", "settled", null, [], "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption.", [["s", "Reward targeting (pick gold, relic, captive or material)", 2]], "", "Scouting by region is after v5."],
