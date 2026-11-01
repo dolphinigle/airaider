@@ -36,6 +36,8 @@ Before the production chain document (NOW item 7), the designer asked whether go
 
 **Buildings cost goods and gold; Prestige unlocks them** (designer, 2026-11-01, on Claude's options of goods-only buildings and gold for recruits: "yes d-0291 bad, im changing it", then "building should cost goods and gold to build. prestige is required to unlock them"). This replaces D-0291's progression spiral ("harder quests for hader buildings"); D-0291's "buildings cost gold and materials" stands. Gold also goes to recruiting, the main gacha (D-0291). The new spine: level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level, with quests adding gold, relics and captives on top each week. Claude's notes, for the designer's ruling: wages still draw gold (D-0291), and day labor (gold buys bulk, D-0291) stays.
 
+**Gear sells too** (designer, 2026-11-01, in D-0300: "the \"gear\" from the forge you choose either equip on the merc or sell."). Gold-selling covers relics, captives and forged gear.
+
 ## Consequences
 
 - Gold comes from quests: their gold rewards, and the relics and captives they bring home to sell.

@@ -708,6 +708,14 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Milestone buildings that require a set of earlier ones** (Fort of Chains' Great Hall): an idea for tier 5.
 - Not needed: storage (no cap in v5), temples (faith comes after v5), research benches (research comes from Prestige).
 
+**Quest buildings, second pass** (designer, 2026-11-01, on Claude's research and recommendations: "scouting by region is probably after v5. but yea its \"planned\". not for v5 though. for recruits we want to try two systems: darkest dungeon style where recruits are freely offered each week, or a system where recruit tickets are obtained from sources / buyable. unsure which one better pls think then propose. same for captives. memorial for dead mercs is after v5. milestone building is replaced with prestige building it hink. i actually think we want research building yea, its the FIRST thing you build. prestige unlocks are disabled until you build it. OR, make library that, so it doubles as prestige building. captive system is also ticket system though? i think the v4 system of material ticket getting converted to maaterial first then forged is not good. I think instead material ticket get directly into forge. the \"double rng\" part is kinda useless. the \"gear\" from the forge you choose either equip on the merc or sell."):
+- **After v5 (planned):** scouting by region; a memorial for dead mercs.
+- **Milestone buildings are the Prestige buildings.**
+- **A research building is the first thing built;** Prestige unlocks stay disabled until it stands. Or the Library does this, doubling as a Prestige building (open).
+- **Material tickets go straight into the Forge;** v4's step of pulling a material first is dropped (the "double RNG").
+- **Forged gear is equipped on a merc or sold.** This widens D-0301's "only relics and captives sell": gear sells too.
+- Open: recruits from a weekly free offer (Darkest Dungeon) or from tickets got from sources and bought; the same question for captives.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
