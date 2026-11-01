@@ -23,6 +23,13 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **A relic or material ticket is an unidentified item.** The pull identifies it.
 - The text on a ticket describes that real thing; the reveal never contradicts it.
 
+**Strangers and Unidentified, the star as a first impression, selling** (designer, 2026-11-01, on Claude's draft: "sounds good.", then on point 3: "wait (3) is not good."). Claude's draft, ruled:
+- **No token name; the inventory shows the thing itself, still unknown.** People are **Strangers** ("Stranger ★★ (recruit): a scarred deserter from the salt marsh"), and you **Meet** them. Items are **Unidentified** ("Unidentified relic ★: a rusted box from the drowned chapel"), and you **Identify** them. The tab is **Unknowns**.
+- **The star is a first impression:** the ticket's star is the floor; v4's pull ladder stays ("they turned out better than they looked"). A reveal can surprise upward, never downward.
+- **Selling:** an Unknown sells for its floor value; or reveal it first and sell what it turns out to be.
+
+**Revealing is instant** (designer, 2026-11-01: "revealing should be instant -- well instant as in waiting for AI to complete. but doesnt take an in game turn."). Meeting or identifying takes no in-game time; the only wait is the AI generating it. Several can run at once while the player does other things (D-0289's multi-pull). A material is identified by forging it at the Smithy, also instantly.
+
 ## Consequences
 
 - Tickets are named after this concept, not as a separate token ("Rumor" fits less: a rumor may be false).
