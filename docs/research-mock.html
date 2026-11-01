@@ -114,9 +114,10 @@ details summary { cursor: pointer; font-weight: 600; }
 // ---------- data ----------
 // research node: [id, parent(s), subtitle, start?]
 const RESEARCH = {
-  Morale: { note: "All six needs are equal: each is open from the start, and researching it unlocks its core building (Food comes free). Its goods are inside the building's tree. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", nodes: [
-    ["Mess Hall", null, "Food · start", true], ["Tavern", null, "Drink · water"], ["Common Room", null, "Entertainment · workers"],
-    ["Bathhouse", null, "Hygiene · hot bath (wood)"], ["Laundry", null, "Clothing · linen"], ["Infirmary", null, "Medicine · herbs · Patients"],
+  Morale: { note: "All six needs are equal, like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building; Food comes free. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", ramp: true, nodes: [
+    ["Mess Hall", null, "Food · start", true], ["Tavern", "Mess Hall", "Drink · water"], ["Bathhouse", "Mess Hall", "Hygiene · hot bath (wood)"],
+    ["Laundry", "Mess Hall", "Clothing · linen"], ["Infirmary", "Mess Hall", "Medicine · herbs · Patients"], ["Common Room", "Mess Hall", "Entertainment · workers"]] },
+  Captives: { note: "Housing and the captives' dreads; captives come around tier 2.", nodes: [
     ["Dormitory", null, "Merc rooms · start", true],
     ["Captive Quarters", "Dormitory", "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captives' Yard", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
@@ -197,7 +198,7 @@ const secOf = n => Object.keys(RESEARCH).find(k => RESEARCH[k].nodes.some(x => x
 const depth = (sec, id) => { const n = RESEARCH[sec].nodes.find(x => x[0] === id); return n[1] ? 1 + depth(sec, n[1]) : 0; };
 function rCost(id) {
   const sec = secOf(id), S = RESEARCH[sec], bought = S.nodes.filter(n => rOwned.has(n[0]) && !n[3]).length;
-  return S.ramp ? 15 + 5 * bought : 3 + 3 * depth(sec, id) + bought;
+  return S.ramp ? (sec === "Morale" ? 6 : 15) + 5 * bought : 3 + 3 * depth(sec, id) + bought;
 }
 function nextCost(t, n) { // the net cost of the next one
   const [, , , , , cost, x] = t;
