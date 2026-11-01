@@ -758,6 +758,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **No relic auto-placement for now** (designer, 2026-11-01, on Claude's auto-placement for about 70 relic slots: "thats overcoding for now. we'll add later when needed."). The player places relics by hand; auto-placement is added later if play shows the need.
 
+**Production buildings take any number of workers** (designer, 2026-11-01, on Claude's standard tiers with workers at tiers 1 and 3: "i think for most production buildings, you instead want to allow infinite number of workers. so in their upgrade tree, there is one branch, each unlocks a new worker slot."). Most production buildings (gatherers and workshops) have a worker branch in their upgrade tree: each upgrade on it adds one worker slot, with no cap. Their tiers then carry facilities, yields, recipes and toggles, not slots. Claude's reading: the first worker slot still comes with the building (the worker rule), and each further slot costs more (Balance).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
