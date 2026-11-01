@@ -45,6 +45,13 @@ Claude's draft, for the designer's ruling. All numbers are placeholders for the 
 5. **A tier-N good is refined from tier N−1 goods** and costs about double their value.
 6. **Thin skills get more slots** (Doctor, Lore, Roguery, Leadership; D-0300).
 
+**The balancing plan is enough for now** (designer, 2026-11-01: "so for balancing work, we need to figure out what is the right amount \"value\" for each goods, and what is the amount of \"work\" required to produce each recipe. but yea as long as you have a PLAN for balancing thats good enough for me."). Claude's plan for the balance pass:
+1. **Two free inputs per recipe:** work per unit for each raw good, and the refine work for each recipe. Value is computed, never set: a good's value is its inputs' value plus its own work.
+2. **One data source:** the ledger's data (docs/production-chains.html) holds every recipe and building tier, so a script reads it directly.
+3. **A weekly simulation over 240 weeks** of the reference path (roster growth, skill XP and star caps, the lowest-stock checklist, split baskets, Terror, Prestige toggles, upgrade costs) checks the ratio stays within 1.2–1.35 and flags the tier or good that breaks it.
+4. **Skewed paths** (rush one building, spread wide, specialize one need) must land within a set band of the reference path.
+5. Pacing and feel (does 240 weeks feel right) need playtests, not the sim.
+
 ## Consequences
 
 - Each need's weekly quantity is a per-merc basket, not a per-good unit: the access tab (D-0300) chooses which goods share the basket.
