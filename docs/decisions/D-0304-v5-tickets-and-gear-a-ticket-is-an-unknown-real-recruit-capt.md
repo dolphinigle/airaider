@@ -82,6 +82,8 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Mod count starts from v4's star odds** (1★ 60/40 for 0/1 mods … 5★ 30/60/10 for 2/3/4); the balancer may change it. Claude's note for the balancer: gear is only its mods now, so a 0-mod piece does nothing; v4's 0-mod odds likely need to go.
 - **No Hone or Kit Mod Reroll in v5.** Forging is the gamble; Path of Exile-style currencies come after v5.
 
+**Recruiting (NOW item 4) is covered and removed** (designer, 2026-11-01: "sure lets do 4 first."; Claude verified it): ticket sources (the Inn every week from tier 1, and quests, for recruits; quests and the Market for the rest, D-0300); rarity increasers as in v4, setting floor and odds with a random climb (D-0289), raised by the Inn's effectiveness (D-0300); the Training Ground and Training Pit (D-0300); the ticket itself (this record). This answers E-0027's and E-0028's call for an early rarity increaser and a steady ticket source. The odds tables are the balancer's.
+
 ## Consequences
 
 - "Rumor" is dropped. Design docs and code say "ticket"; player-facing text says what the unknown is.
