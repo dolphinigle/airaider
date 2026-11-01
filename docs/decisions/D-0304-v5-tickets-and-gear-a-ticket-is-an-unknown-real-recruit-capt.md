@@ -38,6 +38,20 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Forging a material ticket at the Smithy reveals it as finished gear,** in one step.
 - **Every reveal is the same operation:** meeting a recruit or captive, identifying a relic, forging gear. Each one rolls the hidden thing from the ticket's star and asks the AI to pick and name from the ticket's text, then shows the result. Instant in game time.
 
+**Gear follows v4's kits** (designer, 2026-11-01, on Claude's gear draft: "for gear see v4, similar to that is good"; archive/v4/design/equipment.md). Brought into v5:
+- **A kit is one merc's whole set:** one item, bound to that merc, no slots. It has a material, a level, a star and 0–4 mods. A locker holds 4 per merc (1 worn, 3 spare); swapping between quests is free.
+- **The material has 1–3 traits** (concepts). The engine rolls the mods, weighted by the traits, among mods that fit the merc, never the same mod twice. The AI only names and flavors the kit.
+- **Star → mod count** on v4's odds (1★ 60/40 for 0/1 mods … 5★ 30/60/10 for 2/3/4). **Material level → kit level.**
+- **The chase is v4's:** early on, chase material level and reforge to keep up; at endgame, chase rare materials and a good series of mods. No crafting bench: a maxed kit comes only from luck.
+
+What changes for v5 (from rulings already made, plus Claude's draft where marked):
+- **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal (above). A new kit is worn or sold (D-0301).
+- **Captives wear kits too** (the Colosseum's bonus, D-0300).
+- Claude's draft: **mods widen to work** (D-0289: "+10% Farming output"); a captive's kit rolls only work mods.
+- Claude's draft: **kit level** replaces v4's coin cap (v5 has no coins) with the D-0297 role: an on-level kit gives its full share of the extras, a kit behind the merc's level gives less. Sizes are the balancer's.
+- Claude's draft: **the mod pool is rebuilt** on v5 combat (D-0294's themes, D-0296's damage types Physical, Fire, Frost, Lightning, Chaos; tokens and dodge, no coins or stress), plus the work mods. v4's trait concepts stay (Heavy, Sharp, Fiery, Masterwork, Hardened, …).
+- Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
+
 ## Consequences
 
 - "Rumor" is dropped. Design docs and code say "ticket"; player-facing text says what the unknown is.
