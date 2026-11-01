@@ -56,6 +56,8 @@ The building pass of 2026-11-01 (D-0300) simplified relics, workers and theming 
 - **Every further worker slot is bought as an upgrade, in every building.** Where a slot upgrade opens late, the card notes its tier ("slot 2 at T3"); unlimited Jobs can buy slots from the start. Claude's reading: the first slot comes with the building (the worker rule).
 - **More Prestige upgrades** (beyond the toggles) wait for later, possibly after v5.
 
+**The first Job slot comes with the building** (designer, 2026-11-01: "looks good. yes first one comes with building."), confirming Claude's reading; the Prestige cards in this format stand.
+
 ## Consequences
 
 - Designing a building is filling in its card; prices and effectiveness amounts are the balance pass's (D-0302).
