@@ -285,14 +285,14 @@ const NEEDS = {
     4: [["Theatre", ["fine clothes"]], ["Magicians", []]]},
 };
 const TERROR = {
-  Keep: {1: [["Gruel", ["gruel"]], ["Water", ["water"]]],
-    2: [["Basic clothes", ["basic clothes"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]], ["Captives' Yard", []]],
+  Keep: {1: [["Water", ["water"]]],
+    2: [["Basic clothes", ["basic clothes"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]]],
     3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Towels", ["towels"]], ["Woodenware", ["woodenware"]], ["Yard bath", ["wood"]]],
     4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Dairy products", ["dairy products"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
-  Discipline: {1: [["Torture Chamber", []], ["Captive master", []], ["Rope", ["rope"]]],
-    2: [["Upgrade", []], ["Relic slot", []], ["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
-    3: [["Upgrade", []], ["Relic slot", []], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
-    4: [["Upgrade", []], ["Relic slot", []], ["Dark essence", ["dark essence"]], ["Steel tools", ["steel tools"]], ["Beasts", ["beasts"]]]},
+  Discipline: {1: [["Rope", ["rope"]]],
+    2: [["Iron", ["iron"]], ["Meat", ["meat"]], ["Hides", ["hides"]]],
+    3: [["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
+    4: [["Dark essence", ["dark essence"]], ["Steel tools", ["steel tools"]], ["Beasts", ["beasts"]]]},
 };
 const PRESTIGE = {
   Library: {2: ["Lamplight", "oil"], 3: ["Copying", "parchment"], 4: ["Annals", "ink"]},
@@ -311,7 +311,7 @@ const PRESTIGE = {
 // card: [name, status (settled | draft | partial | todo), job, base goods, base text, upgrades, bonus, note]
 const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
 // A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
-const needCard = (name, need, j, text) => { const tiers = NEEDS[need];
+const needCard = (name, need, j, text) => { const tiers = NEEDS[need] || TERROR[need];
   return [name, "partial", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
     [2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t])), "", ""]; };
 const BUILDINGS = [
@@ -373,8 +373,8 @@ const BUILDINGS = [
   ]],
   ["Captives", "The captives' dreads (D-0299) and housing. Capped.", [
     ["Captive Quarters", "todo", null, [], "The captives' prison cells. Housing, no Job; one relic slot per cell (an upgrade).", [], "", ""],
-    ["Captives' Yard", "partial", job("Guard", "Intimidation (Claude's draft)", 0), [], "The captives' common room: opens Keep tier 2; Yard bath (wood) T3.", [], "", "Slot count to design."],
-    ["Torture Chamber", "partial", job("Captive master", "Intimidation", 1), [], "Discipline: rope T1; iron, meat, hides T2; iron tools, practice weapons, cages T3; dark essence, steel tools, beasts T4.", [], "", "The name is \"for now\"."],
+    needCard("Captives' Yard", "Keep", job("Guard", "Intimidation (Claude's draft)", 2)),
+    needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 1), "The name is for now."),
   ]],
   ["Quest and other", "The list is ruled; cards to design. Tickets and gear are designed later (NOW item 9).", [
     ["War Room", "todo", null, [], "No Job. Quests are centralized here: upgrades target quest rewards and unlock harder quests.", [], "", "Scouting by region is after v5."],
