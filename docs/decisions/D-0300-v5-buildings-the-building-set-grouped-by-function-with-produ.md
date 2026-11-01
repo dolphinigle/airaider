@@ -815,6 +815,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **The Magic Workshop splits into one workshop per magic** (designer, 2026-11-01: "btw with this \"one relic per building\" split, i think u need to split the magic workshop into individual workshops for each magic."). Claude's draft names, Jobs and toggles (each workshop makes one good, unlimited Job slots): **Icehouse** (Ice-binder, Frost: ice; Sawdust Packing (wood) T2, Salt Brine (salt) T4); **Chapel** (Priest, Holy: healing scrolls; Incense (herbs) T2, Holy Water (glassware) T3); **Dark Sanctum** (Warlock, Dark: obedience collars; Black Candles (oil) T2, Focus Gems (gems) T4); **Kiln** (Pyromancer, Fire: fire stones; Coal Bed (coal) T2, Bellows (iron tools) T3); **Storm Tower** (Stormcaller, Lightning: strong fertilizer; Lightning Rods (iron) T2, Copper Coils (steel tools) T3). The Magic Workshop's open name is settled by the split.
 
+**The magic workshops are thin, endgame, and start at tier 2** (designer, 2026-11-01, on Claude's names and toggles: "dont design the toggles/tiers for this yet. anyways they probably start at tier 2, so no need tier 1s for this. its fine for this thin, they are really endgame products (tier 4 only)."). Their toggles and tiers wait; Claude's draft toggles are withdrawn. They open at tier 2 and make tier-4 goods only; being thin is fine.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
