@@ -51,6 +51,11 @@ The building pass of 2026-11-01 (D-0300) simplified relics, workers and theming 
 - **Each building has one effectiveness-only upgrade per tier by default,** not listed on the card; the balancer sets its amount and cost.
 - Claude's note: each unlock upgrade carries the tier it opens at (the tier rule for toggles; a yield arrives by the need tier that first uses it).
 
+**Job slots are always bought; the card shows the maximum** (designer, 2026-11-01, on Claude's Prestige cards and whether to give them more upgrades: "eh thats fine. can do that after v5 or during later. instead of upgrades: scribe slot 2(), should say scribe job (lore) (max 2) -- unlocking a worker slot requires upgrades for ALL buildings, as a rule. for these where you want it to upgrade at tier 3 for example, just indicate the upgrade is at T3. for the unlimited one no need, its unlockable from start"):
+- **The card's Job line shows the maximum:** "Scribe job (Lore) (max 2)".
+- **Every further worker slot is bought as an upgrade, in every building.** Where a slot upgrade opens late, the card notes its tier ("slot 2 at T3"); unlimited Jobs can buy slots from the start. Claude's reading: the first slot comes with the building (the worker rule).
+- **More Prestige upgrades** (beyond the toggles) wait for later, possibly after v5.
+
 ## Consequences
 
 - Designing a building is filling in its card; prices and effectiveness amounts are the balance pass's (D-0302).
