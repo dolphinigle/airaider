@@ -25,6 +25,8 @@ Rulings on the mock (claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep, source docs/rese
 - **Prestige purchases can be undone**, freeing the Prestige, as in Song of Syx ("i think the design is to allow to \"undo\" purchase right since prestige is limited, similar with song of syx, so dont forget."). This covers research (D-0292's unlearning) and room upgrades. Claude's reading: goods and gold are not refunded.
 - **The UI must be good** for both trees (the build's job; text view kept for parity).
 
+**Research unlocks; building costs both** (designer, 2026-11-01: "hmm actually, prestige research and upgrade are two different things right? the \"research one\" costs nothing but prestige, its only thing is UNLOCK stuffs. so building upgrades cost BOTH prestige and materials since they are BUILDING stuffs. so meaning after you unlock say farm in the prestige menu, you have to BUILD the farm. correct?"; Claude confirmed). A research node costs only Prestige and only unlocks. The building is then built (goods and gold, D-0301), and **every node in a building's tree costs Prestige and materials**, not only room upgrades. All of that Prestige sits in the in-use list, so a shortfall and undo cover upgrades too.
+
 Claude's draft, not yet ruled: the starting base (Library, Dormitory, Mess Hall, Farm, Work Yard, Inn, War Room free); the tree's edges; costs (the balancer's).
 
 ## Consequences
