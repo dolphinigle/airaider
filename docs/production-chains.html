@@ -233,7 +233,7 @@ const MAKE = [
     ["woodenware", [["wood"]], "plates, cups and barrels"], ["splints", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"], ["practice weapons", [["wood", "rope"]], "worn out weekly"],
     ["games", [["wood"], ["parchment"]], "dice or cards"],
     ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"]]],
-  ["Tailor", "Tailoring (specific) · cloth", [
+  ["Tailor", "Tailoring · cloth", [
     ["linen", [["flax"]]], ["towels", [["linen"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
     ["cloak", [["wool"]]], ["belts and clasps", [["leather", "iron"]], "Tailor + Smithy"],
@@ -348,7 +348,7 @@ const BUILDINGS = [
   ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
-    ["Tailor", "settled", job("Tailor", "Crafting (no Tailoring skill)", 0), ["linen"], "Unlocks around tier 1.",
+    ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "towels", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stones"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
@@ -366,7 +366,7 @@ const BUILDINGS = [
     needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor (Claude's draft)", 1)),
     needCard("Mess Hall", "Food", job("Server", "Cooking (Claude's draft)", 1)),
     needCard("Tavern", "Drink", job("Barkeep", "Lore", 1)),
-    needCard("Laundry", "Clothing", job("Launderer", "Crafting (Claude's draft)", 1)),
+    needCard("Laundry", "Clothing", job("Launderer", "Tailoring (Claude's draft)", 1)),
     needCard("Infirmary", "Medicine", job("Doctor", "Doctor", 1), "Heals injuries."),
     needCard("Common Room", "Entertainment", job("Entertainer", "Performance", 4), "Heavy on workers, light on goods."),
     ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs.", [["s", "Rooms up to 6", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 10", 2], ["s", "Rooms up to 14", 3], ["s", "Rooms up to 18", 4]], "", "Room counts are Claude's draft; the balancer sets them and the rising room price."],
