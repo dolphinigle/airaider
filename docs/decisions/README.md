@@ -309,4 +309,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0300](D-0300-v5-buildings-the-building-set-grouped-by-function-with-produ.md) | v5 buildings: the building set, grouped by function, with production tiers | proposed | designer | 2026-10-31 |
 | [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | proposed | designer | 2026-11-01 |
 | [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | proposed | designer | 2026-11-01 |
+| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | proposed | designer | 2026-11-01 |
 <!-- index:end -->
