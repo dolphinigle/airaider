@@ -97,7 +97,7 @@ td.n { color: var(--line); }
       <li><b>Area:</b> every foe counts 2× · a splash to every other foe 1× · two foes 1.5×.</li>
       <li><b>Random target</b> ×0.8 · <b>can't be dodged</b> ×1.1.</li>
       <li><b>Tokens</b> (next hit only): Weak 15%/s · Weak+ 30%/s · Strength 15%/s · on everyone ×2 · less on a cooldown over 5s (× 5 ÷ cooldown).</li>
-      <li><b>Permanent effects</b> (while the merc has the ability): X% less damage taken or +X% dodge is worth X%/s. <b>Can't heal</b> 25%/s while it lasts.</li>
+      <li><b>Permanent effects</b> are fixed: on from the fight's first second, never stacking or changing, whatever the ability does. X% less damage taken or +X% dodge is worth X%/s. <b>Can't heal</b> 25%/s while it lasts.</li>
       <li><b>A skill passive</b> is paid by its abilities. <b>Not priced:</b> damage type, level, stars, mods (+10% each).</li>
     </ul>
   </section>
@@ -230,7 +230,7 @@ const SKILLS = [
 ],
 [
 "Guarding Attack",
-"80%/s; the merc permanently takes 10% less damage",
+"80%/s. Permanent: the merc takes 10% less damage, all fight from the first second",
 5,
 90,
 [],
@@ -306,7 +306,7 @@ const SKILLS = [
 ],
 [
 "Evasive Attack",
-"90%/s; the merc permanently gets +10% dodge",
+"90%/s. Permanent: the merc has +10% dodge, all fight from the first second",
 5,
 100,
 [],
@@ -354,7 +354,7 @@ const SKILLS = [
 ],
 [
 "Evasive Quick Strike",
-"80%/s; the merc permanently gets +10% dodge (pays for the passive)",
+"80%/s. Permanent: the merc has +10% dodge, all fight from the first second (pays for the passive)",
 3,
 90,
 [
