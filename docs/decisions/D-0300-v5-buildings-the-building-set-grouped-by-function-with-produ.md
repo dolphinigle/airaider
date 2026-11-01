@@ -762,6 +762,10 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Throughput is not tier-locked** (designer, 2026-11-01: "so its not really \"tier locked\" -- if you are weak at farming you can just assign more farmers. if you have a strong farmer maybe 1 is enough"). A building's output is the sum of its workers' output, so several weak workers can stand in for one strong one; tiers lock only what a building can make (yields, recipes, toggles). Claude's note: every worker eats a full basket (D-0302), so three weak farmers cost three times the upkeep of one strong farmer, which keeps finding better recruits the itch.
 
+**Capped output means custom slots** (designer, 2026-11-01: "ok so rulings so far: (1) prestige buildings are special, they have multiple relic slots and the worker slots are customized. reason: because their \"max prestige\" is capped, unlike production buidlings on which we dont really have a cap on how much production they want. (2) morale building is unclear. PROBABLY the same with prestige because they are similarly capped. (3) non production budilng unclear too?"):
+- **Prestige buildings keep several relic slots and custom worker slots,** because their maximum Prestige is capped; production has no cap on how much it is wanted, so it gets the uncapped worker branch.
+- Morale buildings probably follow Prestige (similarly capped); the other non-production buildings are open.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
