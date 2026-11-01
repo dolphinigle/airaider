@@ -849,6 +849,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Jewelry from gems + dye** (designer, 2026-11-01: \"jewelery should be gems + dye btw\").
 
+**Captive Jobs** (designer, 2026-11-01, on Claude's draft to double Discipline's goods: \"nah instead, keep has zero workers. discipline have 4 merc slots.\"). The Captives' Yard has no Job. The Torture Chamber's Captive master Job has 4 slots, filled by mercs; Discipline keeps its 3 goods per tier and is heavy on workers instead. Claude's draft Discipline additions are rejected.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
