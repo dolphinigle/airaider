@@ -5,7 +5,7 @@ status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
-superseded-by: D-0313# set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0313   # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0033]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
