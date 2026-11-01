@@ -740,6 +740,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Oil is made at the Alchemy Lab, from flax or flowers** (designer, 2026-11-01, on Claude's options (keep oil a raw Farm good, or refine it at the Alchemy Lab): "nah move it to alch lab. oil is either flax or flowers"). The Farm's seed press goes, and so does Claude's olive oil from the Orchard. Oil gives Alchemy, a thin skill, more load.
 
+**One relic slot per non-Prestige building** (designer, 2026-11-01, on Claude's workshop tiers with a relic slot every other tier: "im starting to dislike the relic system. it feels micro managey", then on Claude's options (no relics in production, simpler matching, auto-placement): "i feel we should standardize it. For example, make every non prestige buildings have exactly one relic slot unlocked at certain tier."). Every building outside Prestige has exactly one relic slot, opened at a set tier. The Prestige buildings keep their relic-heavy designs.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
