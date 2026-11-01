@@ -831,6 +831,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **The Kiln is renamed the Incinerator** (designer, 2026-11-01: \"fire change to incinerator\").
 
+**Each Morale need has one core building, unlocked at tier 1, that behaves like a Prestige building** (designer, 2026-11-01: \"previously entertainment concept was that it has one building per tier right? i think that was bad design. for the rest too because i think most buildings were unlocked at T2. instead, make it so for each of the 6 needs, the core building is always unlocked at T1. so it behaves the same as prestiges.\"). Entertainment's per-tier rooms (Den, Brawling Cage, Theatre) and the tier-2 room openings (Mess Hall, Tavern, Laundry, Infirmary) give way to one building per need, built at tier 1 and tiered up like a Prestige building; the old rooms become its upgrades. Job renames wait (designer: \"we'll rename jobs later\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
