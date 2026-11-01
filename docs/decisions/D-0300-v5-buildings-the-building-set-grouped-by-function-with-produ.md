@@ -885,7 +885,7 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Strong fertilizer at the Laboratory** (designer, 2026-11-01: \"in laboratory add a recipe: ligthning essence + fertilizer = strong fertilizer. then change things that needs lightning essence into strong fertilizer.\"). The Laboratory also makes strong fertilizer from lightning essence + fertilizer; the Farm's and Garden's Rich Soil toggles consume strong fertilizer instead of lightning essence.
 
-**Fish oil** (designer, 2026-11-01: \"make it so fish can also be turned to oil\"). The Alchemy Lab makes oil from flax, flowers or fish.
+**Fish oil** (designer, 2026-11-01: \"make it so fish can also be turned to oil\", then \"oil should be flowers or fish only not flax\"). The Alchemy Lab makes oil from flowers or fish; flax no longer makes oil.
 
 **Stones renamed stone** (designer, 2026-11-01: \"rename stones to stone\").
 
