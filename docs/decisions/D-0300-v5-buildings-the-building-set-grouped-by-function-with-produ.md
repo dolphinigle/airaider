@@ -724,6 +724,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **The Library: (a)** (designer, 2026-11-01, on Claude's question whether "skip it" means leaving the Library bare or never building it: "(a)"). The Library unlocks Prestige once built, even with no tier and no worker; staffing and upgrading it only add its own Prestige. **All buildings get similar tiers** (designer, same message: "ok update the building list. all buildings should hve similar \"tiers\"").
 
+**Leadership and the Recruiting Hall** (designer, 2026-11-01, on Claude's skill-load table: "so thin ones are: leadership, roguery, lore imo. the rest are ok. doctor is important so its fine. so for things that are thin like \"doctor\" pls just rmb when we design the building tiers to put more slots there is all. so lore, roguery, and doctor are all ok. leadership is my concern. any suggestion?", then on Claude's Recruiting Hall (Leadership), squad captain, staffed War Room and more Training Ground slots: "yea recruiting hall should have workers then. if you assign worker there, itll generate recruit tickets at week end. i think this should nicely resolve the dilemma of whether we want darkest dsystme where recruits are offered for free or whether they all from quests. since you cant sell recruits it will not break economy either. the question is if we want the corresponding jobs for getting materials/captives/relic because you can sell them, and our principle is \"no passive gold\"."):
+- **Skill load:** Leadership is the concern. Doctor, Lore and Roguery are fine; the thin ones (Doctor among them) get more slots when their buildings' tiers are designed.
+- **The Recruiting Hall has workers (Leadership); each staffed week ends with recruit tickets.** This settles the Darkest Dungeon vs quest-only question: recruits come from both the Hall and quests. Recruits never sell, so the economy holds.
+- Open: whether materials, captives and relics get similar home jobs, given they sell and the principle is "no passive gold".
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
