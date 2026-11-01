@@ -389,6 +389,9 @@ Claude's draft, for the designer's ruling:
 
 **Relic slots take any relic; Type and subtype are wants** (designer, 2026-11-01, on Claude's one Type per building group: "i feel we shouldnt restrict by type. the \"type\" or \"subtype\" should be a want"). A relic slot has no required Type: any relic fits, and a matching Type or subtype only raises its bonus, like the other wants. Recorded in D-0300; it changes this record's "a slot requires Types and wants qualities" (Claude's reading: for every relic slot, Prestige buildings included; to be confirmed).
 
+(Recorded in D-0300.) **Goods are the main Morale lever; one relic per room** (designer, 2026-11-01: "so early on, the reason we have the relic system is because we envision it to be the amin way to boost merc morale (by plaicng good relics in their rooms). but now with the new system of goods, i think this is no longer true. the main way to boost merc morale is using the goods mechanic. so i think we can simplify by just having each merc have exactly one relic slots in their room after the merc quarter is upgraded. same for captives."):
+- Each merc room and captive cell has exactly one relic slot; Morale comes mainly from goods.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).

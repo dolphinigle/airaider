@@ -751,6 +751,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **One upgrade, bought at tier 2, gives every non-Prestige building its trinket slot.** Claude's reading: a single purchase once the base reaches tier 2, not a per-building upgrade; the trinket slot leaves the building tier lists.
 - **Prestige buildings keep several trinket slots,** opened by their own tiers.
 
+**Goods are the main Morale lever; one relic per room** (designer, 2026-11-01: "so early on, the reason we have the relic system is because we envision it to be the amin way to boost merc morale (by plaicng good relics in their rooms). but now with the new system of goods, i think this is no longer true. the main way to boost merc morale is using the goods mechanic. so i think we can simplify by just having each merc have exactly one relic slots in their room after the merc quarter is upgraded. same for captives."):
+- **Morale comes mainly from goods,** no longer from relics in rooms (D-0291's original intent).
+- **Each merc's room has exactly one relic slot,** opened by a Dormitory upgrade. **Each captive's cell has one too,** opened by a Captive Quarters upgrade.
+- Relic slots in all: several per Prestige building (by its tiers), one per other building (the tier-2 global upgrade), one per merc room and one per captive cell. Type is a want everywhere.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
