@@ -355,7 +355,7 @@ const BUILDINGS = [
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose: no toggles, no upgrades beyond the Laboratory's strong fertilizer.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "clay", 3], ["y", "pottery", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
@@ -366,11 +366,11 @@ const BUILDINGS = [
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
-    ["Icehouse", "partial", job("Ice-binder", "Frost magic", 0), ["frost essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
-    ["Shrine", "partial", job("Priest", "Holy magic", 0), ["holy essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
-    ["Ritual Site", "partial", job("Warlock", "Dark magic", 0), ["dark essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
-    ["Incinerator", "partial", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Comes around tier 4 in the research order.", [], "", "Toggles and Job names later."],
-    ["Laboratory", "partial", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Comes around tier 4 in the research order.", [["y", "strong fertilizer", 4]], "", "Toggles and Job names later."],
+    ["Icehouse", "settled", job("Frostbinder", "Frost magic", 0), ["frost essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Shrine", "settled", job("Priest", "Holy magic", 0), ["holy essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Ritual Site", "settled", job("Occultist", "Dark magic", 0), ["dark essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Incinerator", "settled", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Laboratory", "settled", job("Artificer", "Lightning magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [["y", "strong fertilizer", 4]], "", ""],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
     needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor", 1)),
@@ -566,7 +566,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
 });
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
 [{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every toggle consumes goods of its own tier or lower."},
- {text: "To design as cards: " + allB.filter(b => b[1] === "partial" || b[1] === "todo").map(b => b[0]).join(", ") + "."},
+ {ok: !allB.some(b => b[1] === "partial" || b[1] === "todo"), text: "To design as cards: " + (allB.filter(b => b[1] === "partial" || b[1] === "todo").map(b => b[0]).join(", ") || "none") + "."},
  {text: "Claude's drafts awaiting the designer's review: " + (allB.filter(b => b[1] === "draft").map(b => b[0]).join(", ") || "none") + "."},
  {ok: true, text: "Tier 5 (postgame) waits until after v5 for every building and need (designer)."}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 

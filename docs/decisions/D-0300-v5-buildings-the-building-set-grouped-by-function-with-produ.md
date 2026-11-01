@@ -923,6 +923,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Last production drafts confirmed** (designer, 2026-11-01: \"(1) yes. (2) yes. (3) sure. -- wait u right lets do magic workshops now. room and cell count is balancer job.\"). The Alchemy Lab makes dye (flowers + salt); the Workshop makes rope from flax; the Training Pit keeps its name. Room and cell counts are the balancer's.
 
+**Magic workshops have no toggles or upgrades** (designer, 2026-11-01, on Claude's draft toggles: \"i think just remove the consumes / upgrades for this. its a late game bulding that exclusively T4 goods only right?\"). The five magic workshops are late-game buildings that make tier-4 goods only: an unlimited Job on their magic skill, their essence, and nothing else (the Laboratory also keeps its strong fertilizer recipe, ruled earlier). Job names, Claude's (editable): Frostbinder (Icehouse), Priest (Shrine), Occultist (Ritual Site), Pyromancer (Incinerator), Artificer (Laboratory). Toggle names anywhere stay editable (designer: \"toggle name is whatever to edit\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
