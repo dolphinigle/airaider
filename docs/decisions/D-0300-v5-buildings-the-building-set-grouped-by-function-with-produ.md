@@ -811,6 +811,8 @@ Claude's notes: the Colosseum's bonus implies captives wear gear (to design with
 
 The Garden now needs its Gardener to work; the buildings that run with no worker are the War Room, the Dormitory, the Captive Quarters and the Library's Prestige unlock.
 
+**Fewer Prestige slots** (designer, 2026-11-01: "ok i think in general tehs lots for prestige buildings should be less. i propose: library 2, colosseum 3, salon 2, armory 1, museum 1, garden 1, zoo 1, guild hall 1."). Slots: Library 2, Colosseum 3, Salon 2, Armory 1, Museum 1, Garden 1, Zoo 1, Guild Hall 1 (12 in all, replacing the table above). Claude's placement: the first slot at tier 1, a second at tier 3, the Colosseum's third at tier 2.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
