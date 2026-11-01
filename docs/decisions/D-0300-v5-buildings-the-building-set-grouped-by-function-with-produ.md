@@ -722,6 +722,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **The Library unlocks Prestige just by standing,** with no tier and no worker needed. Claude's reading: this is the one exception to the worker rule, since the Library's Prestige output still needs its Scribe. Open: what "skip it, slightly less effective" means.
 - **The Captives' Yard and the Captive Quarters are two buildings:** the Yard is the captives' common room; the Quarters are their prison cells.
 
+**The Library: (a)** (designer, 2026-11-01, on Claude's question whether "skip it" means leaving the Library bare or never building it: "(a)"). The Library unlocks Prestige once built, even with no tier and no worker; staffing and upgrading it only add its own Prestige. **All buildings get similar tiers** (designer, same message: "ok update the building list. all buildings should hve similar \"tiers\"").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
