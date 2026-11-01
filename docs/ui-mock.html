@@ -1,0 +1,543 @@
+<title>v5 Screen Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a mock game window. A screen picker on top, the game's own resource bar, then the screen (left) beside a notes card (right): what it shows, what you do there, where it leads, its text-UI form. Same look as the research mock. */
+:root {
+  --bg: #eeebe4; --panel: #fbfaf7; --ink: #23201b; --muted: #6c655a; --line: #d8d2c6; --edge: #b9b1a2;
+  --brass: #8a6a1f; --brass-soft: #f1e6c8; --ok: #2f7a4f; --ok-soft: #e1f0e6; --warn: #b4581c; --warn-soft: #f6e3d6; --lock: #a9a294; --blood: #a3332b;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --edge: #5a5246;
+  --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --ok-soft: #1f3327; --warn: #ec9a5d; --warn-soft: #3a2619; --lock: #6a6357; --blood: #e0776d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --edge: #5a5246;
+  --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --ok-soft: #1f3327; --warn: #ec9a5d; --warn-soft: #3a2619; --lock: #6a6357; --blood: #e0776d; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1280px; margin: 0 auto; padding-block: 22px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 14px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.25rem; } h3 { font-size: 1rem; }
+p { margin: 0; }
+.note { font-size: .88rem; color: var(--muted); max-width: 90ch; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.picker { display: flex; flex-wrap: wrap; gap: 6px; }
+.picker a { font: 600 .82rem var(--body); padding: 5px 11px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; }
+.picker a.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.picker a.flow { border-color: var(--brass); }
+.picker .sep { width: 1px; background: var(--line); margin: 2px 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.gamebar { display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; }
+.stat { display: grid; }
+.stat span { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.stat b { font-family: var(--mono); font-size: 1.15rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.gamebar .end { margin-left: auto; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 14px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.screen { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 14px; min-width: 0; }
+.shead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.crumb { font-size: .85rem; color: var(--muted); }
+.crumb a { color: var(--brass); font-weight: 600; }
+.notes { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 10px; font-size: .9rem; }
+.notes h3 { font-family: var(--body); font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.notes ul { margin: 2px 0 0; padding-left: 18px; display: grid; gap: 3px; }
+.notes .open { background: var(--brass-soft); border-radius: 6px; padding: 8px 10px; }
+.notes a { color: var(--brass); font-weight: 600; }
+.btn { font: 600 .88rem var(--body); padding: 7px 14px; border-radius: 6px; border: 1px solid var(--edge); background: var(--bg); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.danger { border-color: var(--blood); color: var(--blood); }
+.chip { font: 500 .72rem var(--mono); padding: 1px 7px; border-radius: 3px; border: 1px solid var(--line); background: var(--bg); white-space: nowrap; }
+.chip.ok { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.chip.warn { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+.chip.gold { background: var(--brass-soft); border-color: var(--brass); color: var(--brass); }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.face { width: 30px; height: 30px; border-radius: 50%; background: var(--brass-soft); border: 1.5px solid var(--brass); display: inline-grid; place-items: center; font: 700 .72rem var(--body); color: var(--brass); flex: none; }
+.face.cap { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+.face.big { width: 64px; height: 64px; font-size: 1.3rem; }
+.empty { width: 30px; height: 30px; border-radius: 50%; border: 1.5px dashed var(--edge); display: inline-block; flex: none; }
+.slotrelic { width: 30px; height: 30px; border-radius: 5px; border: 1.5px dashed var(--edge); display: inline-grid; place-items: center; font-size: .7rem; color: var(--muted); flex: none; }
+.slotrelic.full { border-style: solid; border-color: var(--brass); background: var(--brass-soft); color: var(--brass); }
+/* base grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.tile { border: 1px solid var(--line); border-radius: 7px; background: var(--bg); overflow: hidden; display: grid; text-decoration: none; color: var(--ink); }
+.tile:hover { border-color: var(--brass); }
+.tile .pic { aspect-ratio: 1; max-width: 100%; background: repeating-linear-gradient(45deg, var(--line) 0 2px, transparent 2px 12px); display: grid; place-items: center; color: var(--muted); font-size: .78rem; text-align: center; padding: 8px; }
+.tile .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile .cap { padding: 6px 8px 8px; display: grid; gap: 4px; }
+.tile .cap b { font-size: .88rem; line-height: 1.2; }
+.tile.add .pic { background: none; border-bottom: 1px dashed var(--edge); font-weight: 600; color: var(--brass); }
+/* lists, tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.tbl th { text-align: left; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.tbl td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tbl td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.scroll { overflow-x: auto; }
+.cards3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.qcard { border: 1.5px solid var(--line); border-radius: 8px; padding: 12px; display: grid; gap: 8px; background: var(--bg); align-content: start; }
+.qcard.sel { border-color: var(--brass); box-shadow: 0 0 0 2px var(--brass-soft); }
+.qcard .kv, .kv { display: flex; justify-content: space-between; gap: 8px; font-size: .85rem; }
+.qcard .kv span:first-child, .kv span:first-child { color: var(--muted); }
+.diff { font: 700 .7rem var(--body); letter-spacing: .09em; text-transform: uppercase; }
+.diff.e { color: var(--ok); } .diff.m { color: var(--brass); } .diff.h { color: var(--blood); }
+.box { border: 1px solid var(--line); border-radius: 7px; padding: 12px; background: var(--bg); display: grid; gap: 8px; min-width: 0; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+/* quest run */
+.stage { position: relative; border: 1px solid var(--line); border-radius: 7px; background: linear-gradient(var(--panel), var(--bg)); height: 170px; overflow: hidden; }
+.track { position: absolute; left: 4%; right: 4%; bottom: 34px; height: 2px; background: var(--edge); }
+.node { position: absolute; bottom: 24px; transform: translateX(-50%); width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--edge); background: var(--panel); display: grid; place-items: center; font: 700 .62rem var(--mono); color: var(--muted); }
+.node.done { border-color: var(--ok); color: var(--ok); }
+.node.boss { width: 30px; height: 30px; border-color: var(--blood); color: var(--blood); bottom: 20px; }
+.nodelabel { position: absolute; bottom: 4px; transform: translateX(-50%); font-size: .66rem; color: var(--muted); white-space: nowrap; }
+.squad { position: absolute; bottom: 58px; display: flex; gap: 4px; transform: translateX(-50%); transition: left .8s ease; }
+.foes { position: absolute; bottom: 58px; display: flex; gap: 4px; transform: translateX(-50%); }
+.foe { width: 26px; height: 34px; border-radius: 4px 4px 2px 2px; background: var(--blood); opacity: .75; }
+.hp { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; width: 100%; }
+.hp i { display: block; height: 100%; background: var(--ok); }
+.log { font: .82rem var(--mono); display: grid; gap: 3px; max-height: 150px; overflow: auto; }
+.log div { color: var(--muted); } .log div:last-child { color: var(--ink); }
+/* flow map */
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.flow a { text-decoration: none; color: var(--ink); border: 1.5px solid var(--brass); background: var(--brass-soft); border-radius: 7px; padding: 8px 12px; font-weight: 600; font-size: .9rem; display: grid; }
+.flow a small { font-weight: 400; color: var(--muted); font-size: .75rem; }
+.flow .arr { color: var(--brass); font-weight: 700; }
+.side3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.side3 a { text-decoration: none; color: var(--ink); border: 1px solid var(--line); background: var(--bg); border-radius: 7px; padding: 8px 12px; display: grid; gap: 2px; font-weight: 600; font-size: .9rem; }
+.side3 a small { font-weight: 400; color: var(--muted); font-size: .78rem; }
+.side3 a:hover, .flow a:hover { border-color: var(--ink); }
+.bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; min-width: 60px; }
+.bar i { display: block; height: 100%; background: var(--brass); }
+.tierstrip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tierstrip div { display: grid; gap: 3px; font-size: .75rem; color: var(--muted); }
+.tierstrip img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 5px; border: 2px solid transparent; }
+.tierstrip .cur img { border-color: var(--brass); }
+.tierstrip .lock img { filter: grayscale(1); opacity: .45; }
+.upg { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; font-size: .86rem; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.splash { width: 100%; aspect-ratio: 3 / 4; max-width: 100%; border-radius: 7px; border: 1px dashed var(--edge); display: grid; place-items: center; color: var(--muted); font-size: .8rem; text-align: center; background: repeating-linear-gradient(135deg, var(--line) 0 2px, transparent 2px 14px); }
+.toggle { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; }
+@media (prefers-reduced-motion: reduce) { .squad { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <h1>v5 Screen Map</h1>
+    <p class="note">A draft UI mock, made to answer what screens v5 has and how a week moves through them. Fake data and placeholder art; layout and looks are not the point. Each screen carries a notes card: what it shows, what you do, where it leads, and its text-UI form. The two building tiles with pictures use the E-0036 images.</p>
+  </header>
+  <nav class="picker" id="picker" aria-label="Screens"></nav>
+  <div class="gamebar" id="gamebar"></div>
+  <div class="main">
+    <section class="screen" id="screen" aria-live="polite"></section>
+    <aside class="notes" id="notes"></aside>
+  </div>
+</div>
+
+<script>
+const MERCS = [
+  { id: "ilse", n: "Ilse", star: 2, lv: 8, job: "Farmer @ Farm", skills: "Nature 7 · Cooking 3", ab: ["Healing Blow (Holy)", "Mend"], power: 112, inj: 0, room: "Room 1" },
+  { id: "bram", n: "Bram", star: 3, lv: 9, job: "Quest", skills: "Two-handed 8 · Mining 5", ab: ["Cleave (Physical)", "Big Cleave (Physical)"], power: 188, inj: 1, room: "Room 2" },
+  { id: "hesk", n: "Hesk", star: 2, lv: 7, job: "Quest", skills: "Fire Magic 6 · Alchemy 4", ab: ["Ember Lash (Fire)", "Firebrand (Fire)"], power: 141, inj: 0, room: "Room 3" },
+  { id: "corvo", n: "Corvo", star: 1, lv: 6, job: "Smith @ Smithy", skills: "Smithing 6 · Roguery 2", ab: [], power: 0, inj: 0, room: "Room 4" },
+  { id: "mira", n: "Mira", star: 2, lv: 8, job: "Cook @ Mess Hall", skills: "Cooking 6 · Archery 5", ab: ["Twin Shot (Physical)", "Pinning Shot (Physical)"], power: 120, inj: 2, room: "Room 5" },
+];
+const CAPS = [ { n: "Gorr", job: "Miner @ Mine" }, { n: "Tamsin", job: "Laborer @ Work Yard" } ];
+const ini = n => n.slice(0, 2);
+const stars = k => "★".repeat(k);
+const face = (n, cap) => `<span class="face${cap ? " cap" : ""}" title="${n}">${ini(n)}</span>`;
+
+const BASE = [
+  { n: "Mess Hall", t: 3, img: "messhall", w: ["Mira"], c: [], href: "building" },
+  { n: "Smithy", t: 3, img: "smithy", w: ["Corvo"], c: [], href: "building" },
+  { n: "Dormitory", t: 2, w: [], c: [], href: "dorm", label: "5 rooms" },
+  { n: "Captive Quarters", t: 1, w: [], c: [], href: "cells", label: "2 cells" },
+  { n: "Farm", t: 2, w: ["Ilse"], c: [], href: "building" },
+  { n: "Mine", t: 1, w: [], c: ["Gorr"], href: "building" },
+  { n: "Work Yard", t: 1, w: [], c: ["Tamsin"], href: "building" },
+  { n: "Library", t: 1, w: [], c: [], href: "research", label: "unlocks research" },
+  { n: "War Room", t: 1, w: [], c: [], href: "board", label: "the quest board" },
+  { n: "Inn", t: 1, w: [], c: [], href: "unknowns", label: "Strangers arrive" },
+  { n: "Market", t: 1, w: [], c: [], href: "stock" },
+];
+
+const S = {};
+
+S.map = {
+  title: "Screen map", crumb: "",
+  body: () => `
+    <p class="note">One week, in order. The brass screens are the weekly path; the rest open from the base whenever you like.</p>
+    <div class="flow">
+      <a href="#base">Base grid<small>assign jobs</small></a><span class="arr">→</span>
+      <a href="#board">Quest board<small>pick a quest and squad</small></a><span class="arr">→</span>
+      <a href="#base">End week<small>button on the base</small></a><span class="arr">→</span>
+      <a href="#run">Quest run<small>watch it resolve</small></a><span class="arr">→</span>
+      <a href="#reward">Reward<small>what the squad brought</small></a><span class="arr">→</span>
+      <a href="#report">Base report<small>what home made</small></a><span class="arr">→</span>
+      <a href="#base">Base grid</a>
+    </div>
+    <h2>Opened from the base</h2>
+    <div class="side3">
+      <a href="#building">Building card<small>tiers, upgrades, jobs, toggles, relic slot</small></a>
+      <a href="#dorm">Dormitory map<small>a grid of rooms</small></a>
+      <a href="#cells">Captive Quarters<small>a grid of cells</small></a>
+      <a href="#roster">Roster<small>every merc and captive</small></a>
+      <a href="#merc">Merc sheet<small>one merc in full</small></a>
+      <a href="#unknowns">Unknowns<small>meet Strangers, identify, forge</small></a>
+      <a href="#needs">Needs<small>Morale and Terror</small></a>
+      <a href="#stock">Stock<small>goods, relics, gear, production</small></a>
+      <a href="#research">Research<small>the Prestige tree</small></a>
+    </div>
+    <p class="note">13 screens in all. Relics have no screen of their own: they sit in Stock and go into slots on building cards, rooms and cells.</p>`,
+  notes: {
+    shows: ["Every v5 screen and the path of one week."],
+    open: ["Is anything missing? Candidates I left out: a separate Relics screen, a Training screen (Training Ground and Pit), a Market screen apart from Stock."],
+  },
+};
+
+S.base = {
+  title: "Base grid", crumb: "Home",
+  body: () => `
+    <div class="shead"><p class="note">Week 14 plan. Click a building to open it; click a face to move that worker.</p>
+      <div class="row"><span class="chip">idle: none</span><a class="btn" href="#board">Quest board</a></div></div>
+    <div class="grid">
+      ${BASE.map(b => `<a class="tile" href="#${b.href}">
+        <div class="pic">${b.img ? `<img src="img/${b.img}-t${b.t}.jpg" alt="${b.n}, tier ${b.t}">` : `${b.n}<br>tier ${b.t} image`}</div>
+        <div class="cap"><div class="row" style="justify-content:space-between"><b>${b.n}</b><span class="chip">T${b.t}</span></div>
+          <div class="row">${b.w.map(n => face(n)).join("")}${b.c.map(n => face(n, 1)).join("")}${!b.w.length && !b.c.length ? `<span class="note" style="font-size:.75rem">${b.label || "no worker"}</span>` : ""}</div></div></a>`).join("")}
+      <a class="tile add" href="#research"><div class="pic">+ Build</div><div class="cap"><span class="note" style="font-size:.75rem">what research has unlocked</span></div></a>
+    </div>
+    <div class="row" style="justify-content:flex-end"><a class="btn go" href="#run">End week</a></div>`,
+  notes: {
+    shows: ["Every building as a tile: its tier image, name and workers' faces (D-0317).", "Mercs on the quest show on the quest board, not here."],
+    do: ["Move workers between jobs.", "Build a new building (+ Build).", "End the week."],
+    goes: ["Any building → its card", "Dormitory → room grid", "Captive Quarters → cell grid", "End week → Quest run"],
+    text: "A list: Mess Hall T3, Cook: Mira · Smithy T3, Smith: Corvo · ... then `assign mira farm`, `build tavern`, `end week`.",
+    open: ["Where does the Build list live: a + tile here (drawn), or inside Research?"],
+  },
+};
+
+S.building = {
+  title: "Building card: Smithy", crumb: `<a href="#base">Base</a> › Smithy`,
+  body: () => `
+    <div class="tierstrip">${[1,2,3,4].map(t => `<div class="${t === 3 ? "cur" : t > 3 ? "lock" : ""}"><img src="img/smithy-t${t}.jpg" alt="Smithy tier ${t}"><span>Tier ${t}${t === 3 ? " · now" : ""}</span></div>`).join("")}</div>
+    <div class="two">
+      <div class="box"><h3>Job: Smith (Smithing)</h3>
+        <div class="row">${face("Corvo")}<span>Corvo · Smithing 6</span></div>
+        <div class="row"><span class="empty"></span><span class="note">slot 2 (upgrade below)</span></div>
+        <div class="kv"><span>Work this week</span><span class="mono">42 pts</span></div>
+        <h3>Production checklist</h3>
+        <label class="toggle"><input type="checkbox" checked id="ck1"> Tools <span class="chip">stock 6</span></label>
+        <label class="toggle"><input type="checkbox" checked id="ck2"> Nails <span class="chip">stock 14</span></label>
+        <label class="toggle"><input type="checkbox" id="ck3"> Steel <span class="chip">stock 0</span></label>
+        <p class="note">Makes the lowest-stock ticked good until the week's work is spent.</p></div>
+      <div class="box"><h3>Upgrades</h3>
+        <div class="upg"><span class="chip ok">T2</span><span>Second anvil: worker slot 2</span><span class="chip ok">owned</span></div>
+        <div class="upg"><span class="chip ok">T2</span><span>Relic slot</span><span class="slotrelic full">R</span></div>
+        <div class="upg"><span class="chip">T3</span><span>Steel yield</span><span class="btn" style="padding:3px 9px">12 iron · 6 Prestige</span></div>
+        <div class="upg"><span class="chip">T3</span><span>Toggle: Quench in oil (+output, burns oil)</span><span class="toggle"><input type="checkbox" id="ck4"> off</span></div>
+        <div class="upg"><span class="chip">T4</span><span>Masterwork forge</span><span class="chip">locked</span></div>
+        <h3>Forge</h3><p class="note">Forging a material Unknown here reveals it as gear (D-0304).</p><a class="btn" href="#unknowns">Forge an Unknown</a></div>
+    </div>`,
+  notes: {
+    shows: ["The four tier images, the current one marked.", "Job slots with their workers, the work done this week.", "Production checklist (D-0300), upgrades with costs, toggles, the relic slot."],
+    do: ["Assign or remove workers.", "Tick goods to make.", "Buy an upgrade, flip a toggle, slot a relic.", "Disable a Prestige building (D-0307)."],
+    goes: ["Back to Base", "Forge → Unknowns"],
+    text: "`smithy` prints the card; `smithy tick steel`, `smithy buy steel-yield`, `smithy toggle quench`.",
+    open: ["All 39 buildings share this one card shape (D-0303); Prestige buildings just have no checklist."],
+  },
+};
+
+S.dorm = {
+  title: "Dormitory map", crumb: `<a href="#base">Base</a> › Dormitory`,
+  body: () => `
+    <p class="note">One tile per room (D-0318). A room upgrade adds a tile.</p>
+    <div class="grid">${MERCS.map((m, i) => `<div class="tile"><div class="pic">bedroom variant ${(i % 4) + 1}</div>
+      <div class="cap"><b>${m.room}</b><div class="row">${face(m.n)}<span class="slotrelic${i < 2 ? " full" : ""}">${i < 2 ? "R" : "+"}</span><span class="note" style="font-size:.75rem">${m.n}</span></div></div></div>`).join("")}
+      <div class="tile add"><div class="pic">+ Room</div><div class="cap"><span class="note" style="font-size:.75rem">upgrade: Prestige</span></div></div></div>`,
+  notes: {
+    shows: ["Each room: its image, its merc's face, its relic slot."],
+    do: ["Swap who sleeps where.", "Slot a relic into a room.", "Buy a room (upgrade)."],
+    goes: ["Back to Base", "A face → Merc sheet"],
+    text: "`dorm` lists Room 1: Ilse, relic Lucky Charm · ...; `dorm relic 3 <relic>`.",
+  },
+};
+
+S.cells = {
+  title: "Captive Quarters", crumb: `<a href="#base">Base</a> › Captive Quarters`,
+  body: () => `
+    <p class="note">Same as the Dormitory: one tile per cell, its captive and its relic slot.</p>
+    <div class="grid">${CAPS.map((c, i) => `<div class="tile"><div class="pic">cell variant ${i + 1}</div>
+      <div class="cap"><b>Cell ${i + 1}</b><div class="row">${face(c.n, 1)}<span class="slotrelic">+</span><span class="note" style="font-size:.75rem">${c.n} · ${c.job}</span></div></div></div>`).join("")}
+      <div class="tile"><div class="pic">empty cell</div><div class="cap"><b>Cell 3</b><span class="note" style="font-size:.75rem">free</span></div></div>
+      <div class="tile add"><div class="pic">+ Cell</div><div class="cap"><span class="note" style="font-size:.75rem">upgrade</span></div></div></div>`,
+  notes: {
+    shows: ["Each cell: image, captive, relic slot.", "Terror lives on the Needs screen."],
+    do: ["Slot a relic, buy a cell."],
+    goes: ["Back to Base", "A captive → their sheet"],
+    text: "`cells` lists Cell 1: Gorr (Miner) · ...",
+  },
+};
+
+const QUESTS = [
+  { d: "e", dn: "Easy", t: "The Flooded Crypt", fam: "Undead", weak: "Fire", res: "Frost", mods: ["Slow"], checks: ["Athletics"], len: 4, size: 2, drops: ["40 iron", "Unidentified relic ★"], gold: 120 },
+  { d: "m", dn: "Medium", t: "Brigands at Salt Ford", fam: "Humanoid", weak: "Chaos", res: "Fire", mods: ["Armored", "Evasive"], checks: ["Roguery", "Survival"], len: 6, size: 2, drops: ["Stranger ★★ (recruit)", "30 hops"], gold: 260 },
+  { d: "h", dn: "Hard", t: "The Clockwork Vault", fam: "Construct", weak: "Lightning", res: "Physical", mods: ["Armored", "Regenerating", "Swarm"], checks: ["Lore"], len: 8, size: 2, drops: ["Stranger ★★ (captive)", "Unidentified relic ★★"], gold: 520 },
+];
+S.board = {
+  title: "Quest board", crumb: `<a href="#base">Base</a> › War Room`,
+  body: () => `
+    <p class="note">Three quests, easy to hard (D-0305). Pick one and its squad, or skip and keep everyone home.</p>
+    <div class="cards3">${QUESTS.map((q, i) => `<div class="qcard${i === 1 ? " sel" : ""}">
+      <span class="diff ${q.d}">${q.dn} · ${q.len} events · squad ${q.size}</span><h3>${q.t}</h3>
+      <div class="kv"><span>Foes</span><span>${q.fam}</span></div>
+      <div class="kv"><span>Weak / Resist</span><span><span class="chip ok">${q.weak}</span> <span class="chip warn">${q.res}</span></span></div>
+      <div class="kv"><span>Battle mods</span><span>${q.mods.join(", ")}</span></div>
+      <div class="kv"><span>Checks</span><span>${q.checks.join(", ")}</span></div>
+      <div class="kv"><span>Drops</span><span style="text-align:right">${q.drops.join("<br>")}</span></div>
+      <div class="kv"><span>Gold</span><span class="mono">${q.gold}</span></div></div>`).join("")}</div>
+    <div class="box"><h3>Squad for Brigands at Salt Ford (2)</h3>
+      <div class="row">${face("Bram")}<span>Bram ★★★ Lv 9 · Power 188 · Physical</span></div>
+      <div class="row">${face("Hesk")}<span>Hesk ★★ Lv 7 · Power 141 · Fire <span class="chip warn">resisted</span></span></div>
+      <p class="note">Best Roguery on the squad: none. The Roguery check will lean on luck.</p>
+      <div class="row"><a class="btn" href="#roster">Change squad</a><a class="btn" href="#base">Skip this week</a><a class="btn go" href="#base">Confirm, back to base</a></div></div>`,
+  notes: {
+    shows: ["Three quest cards: difficulty, foe family and its Weak/Resist pair, battle mods, check skills, drops, gold, length (D-0305, D-0310)."],
+    do: ["Pick a quest and its squad, or skip.", "War Room targeting (tick reward kinds) sits here too."],
+    goes: ["Confirm → Base (finish jobs, then End week)"],
+    text: "`board` prints the three cards; `quest 2 bram hesk`; `skip`.",
+    open: ["Squad picking: on this screen (drawn), or by dragging faces on the base grid?"],
+  },
+};
+
+const EVENTS = [
+  { at: 12, k: "F", label: "fight", log: "3 brigands. Bram cleaves, Hesk burns. Won.", hp: [70, 85] },
+  { at: 28, k: "C", label: "Roguery", log: "Roguery check (best: Bram 2) failed. Reward −15%.", hp: [70, 85] },
+  { at: 44, k: "$", label: "loot", log: "Found 30 hops.", hp: [70, 85] },
+  { at: 60, k: "F", label: "fight", log: "4 brigands, Evasive. Hesk out of the fight: 1 injury.", hp: [40, 0] },
+  { at: 76, k: "C", label: "Survival", log: "Survival check (Bram 4) passed. Reward +10%.", hp: [40, 0] },
+  { at: 92, k: "B", label: "boss", log: "The Ford Captain. Bram alone... won at 6 HP.", hp: [6, 0] },
+];
+S.run = {
+  title: "Quest run", crumb: "Brigands at Salt Ford",
+  body: () => `
+    <div class="stage" id="stage">
+      <div class="track"></div>
+      ${EVENTS.map((e, i) => `<div class="node ${e.k === "B" ? "boss" : ""}" data-i="${i}" style="left:${e.at}%">${e.k}</div><div class="nodelabel" style="left:${e.at}%">${e.label}</div>`).join("")}
+      <div class="squad" id="squad" style="left:5%">${face("Bram")}${face("Hesk")}</div>
+      <div class="foes" id="foes" style="left:12%"><span class="foe"></span><span class="foe"></span><span class="foe"></span></div>
+    </div>
+    <div class="two">
+      <div class="box"><div class="kv"><span>Bram</span><span class="mono" id="hp0">100 HP</span></div><div class="hp"><i id="hb0" style="width:100%"></i></div>
+        <div class="kv"><span>Hesk</span><span class="mono" id="hp1">100 HP</span></div><div class="hp"><i id="hb1" style="width:100%"></i></div>
+        <div class="row"><a class="btn danger" href="#reward">Retreat</a><button class="btn" id="replay" type="button">Replay</button></div></div>
+      <div class="box"><h3>Log</h3><div class="log" id="log"></div></div>
+    </div>`,
+  mount: () => {
+    const log = document.getElementById("log"), squad = document.getElementById("squad"), foes = document.getElementById("foes");
+    let i = 0, timer;
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const step = () => {
+      if (i >= EVENTS.length) { clearInterval(timer); log.insertAdjacentHTML("beforeend", `<div>Quest complete. <a href="#reward">See reward →</a></div>`); return; }
+      const e = EVENTS[i];
+      squad.style.left = (e.at - 4) + "%";
+      foes.style.display = e.k === "F" || e.k === "B" ? "flex" : "none"; foes.style.left = (e.at + 3) + "%";
+      document.querySelector(`.node[data-i="${i}"]`).classList.add("done");
+      e.hp.forEach((h, j) => { document.getElementById("hp" + j).textContent = h + " HP"; document.getElementById("hb" + j).style.width = h + "%"; });
+      log.insertAdjacentHTML("beforeend", `<div>${e.log}</div>`); log.scrollTop = log.scrollHeight; i++;
+    };
+    const start = () => { clearInterval(timer); i = 0; log.innerHTML = "<div>Bram and Hesk set out.</div>"; document.querySelectorAll(".node").forEach(n => n.classList.remove("done"));
+      if (reduce) { while (i <= EVENTS.length) step(); } else { step(); timer = setInterval(step, 1300); } };
+    document.getElementById("replay").onclick = start; start();
+    return () => clearInterval(timer);
+  },
+  notes: {
+    shows: ["The squad walking left to right; each event resolves on its own: fights (live autobattle), checks, loot, the boss (D-0289, D-0305).", "HP bars and a log."],
+    do: ["Watch. Retreat at any time (keeps what was found). Nothing waits for a click."],
+    goes: ["End → Reward", "Retreat → Reward"],
+    text: "The log lines, printed one by one; `retreat` while it runs.",
+    open: ["The fight itself: zoom into a battle view per fight, or play it out on this strip?"],
+  },
+};
+
+S.reward = {
+  title: "Reward", crumb: "Brigands at Salt Ford: complete",
+  body: () => `
+    <div class="two">
+      <div class="box"><h3>Brought home</h3>
+        <div class="kv"><span>Gold</span><span class="mono">247 (260 −15% +10%)</span></div>
+        <div class="kv"><span>Goods</span><span>30 hops</span></div>
+        <div class="kv"><span>Unknown</span><span>Stranger ★★ (recruit): a scarred deserter from the salt marsh</span></div></div>
+      <div class="box"><h3>The squad</h3>
+        <div class="row">${face("Bram")}<span>Bram: +1 level (Lv 10 needs Comfort tier 2, capped)</span></div>
+        <div class="row">${face("Hesk")}<span>Hesk: 1 injury, Burned Hand (Fire Magic −2)</span><span class="chip warn">1/3</span></div></div>
+    </div>
+    <div class="row" style="justify-content:flex-end"><a class="btn" href="#unknowns">Meet the Stranger</a><a class="btn go" href="#report">Base report →</a></div>`,
+  notes: {
+    shows: ["Gold, goods and Unknowns the squad brought; level-ups; injuries."],
+    do: ["Read. Optionally meet the Stranger now."],
+    goes: ["Base report"],
+    text: "Same lines as a list.",
+  },
+};
+
+S.report = {
+  title: "Base report, week 14", crumb: "",
+  body: () => `
+    <div class="scroll"><table class="tbl"><thead><tr><th>Who</th><th>Where</th><th>Made</th></tr></thead><tbody>
+      <tr><td>Ilse</td><td>Farm</td><td>10 apples, 6 flax</td></tr>
+      <tr><td>Mira</td><td>Mess Hall</td><td>18 meals (stew, bread)</td></tr>
+      <tr><td>Corvo</td><td>Smithy</td><td>3 tools</td></tr>
+      <tr><td>Gorr <span class="chip warn">captive</span></td><td>Mine</td><td>22 stone, 8 iron</td></tr>
+      <tr><td>Tamsin <span class="chip warn">captive</span></td><td>Work Yard</td><td>30 wood</td></tr>
+    </tbody></table></div>
+    <div class="two">
+      <div class="box"><h3>Consumed</h3><p>Food 18 of 20 · Drink 0 of 10 <span class="chip warn">short</span> · Hygiene 6 of 6</p></div>
+      <div class="box"><h3>So</h3><p>Morale 34 → 31. Level cap holds at Lv 9. Prestige +4 (Library, consumption).</p><a class="btn" href="#needs">See needs</a></div>
+    </div>
+    <div class="row" style="justify-content:flex-end"><a class="btn go" href="#base">Plan week 15 →</a></div>`,
+  notes: {
+    shows: ["What each worker made, what the base consumed, and what that did to Morale, Terror, Prestige and the level cap."],
+    do: ["Read, then plan the next week."],
+    goes: ["Base grid (next week)", "Needs"],
+    text: "This table as lines: Ilse farms 10 apples, 6 flax.",
+  },
+};
+
+S.roster = {
+  title: "Roster", crumb: `<a href="#base">Base</a> › Roster`,
+  body: () => `
+    <div class="scroll"><table class="tbl"><thead><tr><th></th><th>Merc</th><th>Lv</th><th>Power</th><th>Skills</th><th>This week</th><th>Injuries</th></tr></thead><tbody>
+      ${MERCS.map(m => `<tr><td>${face(m.n)}</td><td><a href="#merc" style="color:var(--ink);font-weight:600">${m.n}</a> <span style="color:var(--brass)">${stars(m.star)}</span></td><td class="num">${m.lv}</td><td class="num">${m.power || "–"}</td><td>${m.skills}</td><td>${m.job}</td><td>${m.inj ? `<span class="chip warn">${m.inj}/3</span>` : ""}</td></tr>`).join("")}
+      ${CAPS.map(c => `<tr><td>${face(c.n, 1)}</td><td>${c.n} <span class="chip warn">captive</span></td><td class="num">5</td><td class="num">–</td><td>Mining 4</td><td>${c.job}</td><td></td></tr>`).join("")}
+    </tbody></table></div>`,
+  notes: {
+    shows: ["Every merc and captive in one sortable table: level, Power, skills, this week's job, injuries."],
+    do: ["Compare and sort; open a merc."],
+    goes: ["Merc sheet"],
+    text: "`roster` prints the table.",
+  },
+};
+
+S.merc = {
+  title: "Merc sheet: Bram", crumb: `<a href="#roster">Roster</a> › Bram`,
+  body: () => `
+    <div class="two">
+      <div class="box"><div class="splash">splash image<br>(made on hire, D-0316)</div></div>
+      <div class="box"><h2>Bram <span style="color:var(--brass)">★★★</span></h2>
+        <p class="note">Ex-quarryman who left the salt marsh with a borrowed axe.</p>
+        <div class="kv"><span>Level</span><span class="mono">9 (cap 9)</span></div>
+        <div class="kv"><span>Power</span><span class="mono">188</span></div>
+        <div class="kv"><span>HP · Dodge</span><span class="mono">140 · 5%</span></div>
+        <h3>Abilities (locked)</h3>
+        <div class="kv"><span>Cleave</span><span>80% Physical, 50% to others · Bleed mod</span></div>
+        <div class="kv"><span>Big Cleave</span><span>70% Physical to all</span></div>
+        <h3>Skills</h3><p>Two-handed 8 · Mining 5 · Athletics 3</p>
+        <h3>Traits</h3><div class="row"><span class="chip">Stubborn</span><span class="chip">Early Riser</span></div>
+        <h3>Gear (kit)</h3><p>Rusty Greataxe · +1 Mining · locker 1 of 4</p>
+        <h3>Injuries</h3><div class="row"><span class="chip warn">Cracked Rib (HP −10%)</span></div></div>
+    </div>`,
+  notes: {
+    shows: ["Splash, short backstory, level, Power, two locked abilities with mods, skills, traits, gear kit and locker, injuries."],
+    do: ["Swap gear from the locker. Read."],
+    goes: ["Back to Roster"],
+    text: "`merc bram` prints the sheet.",
+  },
+};
+
+S.unknowns = {
+  title: "Unknowns", crumb: `<a href="#base">Base</a> › Unknowns`,
+  body: () => `
+    <p class="note">Strangers to meet and things to identify (D-0304). Reveals are instant in game time; several can run at once.</p>
+    <div class="scroll"><table class="tbl"><thead><tr><th>Unknown</th><th>Kind</th><th>Floor</th><th></th></tr></thead><tbody>
+      <tr><td>Stranger ★★: a scarred deserter from the salt marsh</td><td>recruit</td><td class="num">80</td><td><label class="toggle"><input type="checkbox" checked id="u1"> pick</label></td></tr>
+      <tr><td>Stranger ★: a quiet herbalist who asks about the Garden</td><td>recruit</td><td class="num">40</td><td><label class="toggle"><input type="checkbox" checked id="u2"> pick</label></td></tr>
+      <tr><td>Stranger ★★: a chained brigand, still grinning</td><td>captive</td><td class="num">90</td><td><label class="toggle"><input type="checkbox" id="u3"> pick</label></td></tr>
+      <tr><td>Unidentified relic ★: a rusted box from the drowned chapel</td><td>relic</td><td class="num">60</td><td><label class="toggle"><input type="checkbox" id="u4"> pick</label></td></tr>
+      <tr><td>Unidentified iron ★★</td><td>material (forge at Smithy)</td><td class="num">50</td><td><label class="toggle"><input type="checkbox" id="u5"> pick</label></td></tr>
+    </tbody></table></div>
+    <div class="row"><button class="btn go" type="button">Meet / identify 2 picked</button><button class="btn" type="button">Sell picked at floor</button></div>
+    <div class="box"><h3>Just met</h3><div class="row"><span class="face big">Ve</span><div><b>Vessa ★★★</b> <span class="chip ok">better than she looked</span><p class="note">Crossbow 7 · Tailoring 4 · Keep, or let go.</p></div></div></div>`,
+  notes: {
+    shows: ["Every unknown recruit, captive, relic, material and gear piece, with its star (the floor) and one line of text."],
+    do: ["Meet or identify several at once; forge a material into gear; sell at floor; keep or let go after the reveal."],
+    goes: ["Merc sheet (kept recruit)", "Stock (identified relic)"],
+    text: "`unknowns`; `meet 1 2`; `sell 4`.",
+    open: ["Is this one screen for all reveals (drawn), or does recruiting live in the Inn's building card?"],
+  },
+};
+
+const NEEDS = [["Food", 18, 20, "Mess Hall"], ["Drink", 0, 10, "Tavern"], ["Hygiene", 6, 6, "Bathhouse"], ["Clothing", 0, 0, "Laundry (locked)"], ["Medicine", 0, 0, "Infirmary (locked)"], ["Entertainment", 0, 0, "Common Room (locked)"]];
+S.needs = {
+  title: "Needs", crumb: `<a href="#base">Base</a> › Needs`,
+  body: () => `
+    <div class="two"><div class="box"><div class="kv"><span>Morale</span><span class="mono">31 · cap Lv 9</span></div><div class="kv"><span>Next cap (Lv 14)</span><span>every need at tier 2</span></div></div>
+      <div class="box"><div class="kv"><span>Terror</span><span class="mono">12</span></div><div class="kv"><span>Dreads</span><span>Discipline · Keep</span></div></div></div>
+    <div class="scroll"><table class="tbl"><thead><tr><th>Need</th><th>Core building</th><th>Met this week</th><th></th><th>Tier</th></tr></thead><tbody>
+      ${NEEDS.map(([n, a, b, w]) => `<tr><td><b>${n}</b></td><td>${w}</td><td class="num">${b ? a + " / " + b : "–"}</td><td><div class="bar"><i style="width:${b ? Math.round(100 * a / b) : 0}%"></i></div></td><td class="num">${b ? (a >= b ? "1" : "0") : "–"}</td></tr>`).join("")}
+    </tbody></table></div>
+    <div class="box"><h3>Food, by good</h3><p>Stew 10 · Bread 8 · Apples 0 (allowed, none in stock)</p></div>`,
+  notes: {
+    shows: ["Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement (D-0291, D-0299).", "One tab or row per need, its goods."],
+    do: ["Read; follow a need to its building."],
+    goes: ["A building's card"],
+    text: "`needs` prints the table; `need food` the goods.",
+  },
+};
+
+S.stock = {
+  title: "Stock", crumb: `<a href="#base">Base</a> › Stock`,
+  body: () => `
+    <div class="row"><span class="chip gold">Goods</span><span class="chip">Relics</span><span class="chip">Gear</span></div>
+    <div class="scroll"><table class="tbl"><thead><tr><th>Good</th><th>Stock</th><th>Made / wk</th><th>Used / wk</th><th>Made at</th></tr></thead><tbody>
+      <tr><td>Wood</td><td class="num">84</td><td class="num">30</td><td class="num">12</td><td>Work Yard</td></tr>
+      <tr><td>Stone</td><td class="num">61</td><td class="num">22</td><td class="num">0</td><td>Mine</td></tr>
+      <tr><td>Iron</td><td class="num">19</td><td class="num">8</td><td class="num">6</td><td>Mine</td></tr>
+      <tr><td>Apples</td><td class="num">0</td><td class="num">10</td><td class="num">10</td><td>Farm</td></tr>
+      <tr><td>Stew</td><td class="num">2</td><td class="num">10</td><td class="num">10</td><td>Mess Hall</td></tr>
+      <tr><td>Hops</td><td class="num">30</td><td class="num">0</td><td class="num">0</td><td>quest drop</td></tr>
+    </tbody></table></div>
+    <div class="box"><h3>Relics (tab)</h3><p>Lucky Charm ★ · in Room 1 · Iron Saint's Finger ★★ · in Smithy · Cracked Lantern ★ · free</p></div>
+    <div class="box"><h3>Market</h3><p class="note">Buy goods at a markup; sell relics and captives only (D-0301, D-0305).</p></div>`,
+  notes: {
+    shows: ["Goods with stock, made and used per week, and where made; relics and where they sit; gear."],
+    do: ["Read flows; buy at the Market; sell relics."],
+    goes: ["A building's card", "Unknowns"],
+    text: "`stock`, `stock relics`, `buy hops 10`.",
+  },
+};
+
+S.research = {
+  title: "Research", crumb: `<a href="#base">Base</a> › Library`,
+  body: () => `
+    <p>The Prestige tree is already mocked on its own page:</p>
+    <p><a class="btn go" href="https://claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep" target="_blank" rel="noopener">Open the research mock</a></p>
+    <p class="note">A tree of buildings, each with its own mini tree of upgrades; Prestige is held and spent; Disable frees Prestige (D-0307).</p>`,
+  notes: {
+    shows: ["The building tree and each building's mini tree (D-0307)."],
+    do: ["Unlock buildings and upgrades with Prestige."],
+    goes: ["Base (+ Build)"],
+    text: "`research` lists nodes; `research unlock tavern`.",
+  },
+};
+
+const ORDER = [["map", "Map"], ["base", "Base grid", 1], ["board", "Quest board", 1], ["run", "Quest run", 1], ["reward", "Reward", 1], ["report", "Base report", 1], "|", ["building", "Building card"], ["dorm", "Dormitory"], ["cells", "Captive Quarters"], ["roster", "Roster"], ["merc", "Merc sheet"], ["unknowns", "Unknowns"], ["needs", "Needs"], ["stock", "Stock"], ["research", "Research"]];
+const picker = document.getElementById("picker");
+picker.innerHTML = ORDER.map(o => o === "|" ? `<span class="sep"></span>` : `<a href="#${o[0]}" data-k="${o[0]}" class="${o[2] ? "flow" : ""}">${o[1]}</a>`).join("");
+document.getElementById("gamebar").innerHTML = [["Week", "14"], ["Gold", "1,240"], ["Prestige", "38"], ["Morale", "31"], ["Terror", "12"], ["Level cap", "Lv 9"]]
+  .map(([a, b]) => `<div class="stat"><span>${a}</span><b>${b}</b></div>`).join("") + `<a class="btn end" href="#map">Screen map</a>`;
+
+let unmount;
+function show() {
+  const k = S[location.hash.slice(1)] ? location.hash.slice(1) : "map", s = S[k];
+  if (unmount) { unmount(); unmount = null; }
+  picker.querySelectorAll("a").forEach(a => a.classList.toggle("on", a.dataset.k === k));
+  document.getElementById("screen").innerHTML = `<div class="shead"><h2>${s.title}</h2>${s.crumb ? `<span class="crumb">${s.crumb}</span>` : ""}</div>${s.body()}`;
+  const n = s.notes, li = a => `<ul>${a.map(x => `<li>${x}</li>`).join("")}</ul>`;
+  document.getElementById("notes").innerHTML =
+    (n.shows ? `<div><h3>Shows</h3>${li(n.shows)}</div>` : "") +
+    (n.do ? `<div><h3>You do</h3>${li(n.do)}</div>` : "") +
+    (n.goes ? `<div><h3>Leads to</h3>${li(n.goes)}</div>` : "") +
+    (n.text ? `<div><h3>Text UI</h3><p>${n.text.replace(/`([^`]+)`/g, '<code class="mono">$1</code>')}</p></div>` : "") +
+    (n.open ? `<div class="open"><h3>Open question</h3>${li(n.open)}</div>` : "");
+  if (s.mount) unmount = s.mount();
+}
+addEventListener("hashchange", show);
+show();
+</script>
