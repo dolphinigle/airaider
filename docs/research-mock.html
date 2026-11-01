@@ -75,7 +75,7 @@ details summary { cursor: pointer; font-weight: 600; }
 <div class="wrap">
   <header>
     <h1>Research</h1>
-    <p class="note"><span class="badge">Claude's mock v3 · D-0292, D-0300, D-0303, D-0307 · numbers are placeholders</span> Two levels of tree. <b>Research</b> (paid in Prestige you hold) unlocks buildings; each node needs its parent. An owned building opens its own <b>building tree</b> (paid in goods and gold): its tiers, yields, toggles, slots and effectiveness. Stacked nodes can be clicked again (a Farmer slot each time); a node shows what the next one costs. Anything paid in Prestige can be undone, which frees the Prestige.</p>
+    <p class="note"><span class="badge">Claude's mock v4 · D-0292, D-0300, D-0303, D-0307 · numbers are placeholders</span> Two levels of tree. <b>Research</b> costs only Prestige and only unlocks; each node needs its parent. Then you <b>build</b> it (goods and gold, no Prestige). A built building opens its own <b>tree</b>: every upgrade costs Prestige and materials (tiers, yields, toggles, slots, effectiveness). Stacked nodes can be clicked again (a Farmer slot each time); a node shows what the next one costs. Anything paid in Prestige can be undone, which frees the Prestige.</p>
   </header>
 
   <section class="bar" aria-label="Prestige">
@@ -114,20 +114,24 @@ details summary { cursor: pointer; font-weight: 600; }
 // ---------- data ----------
 // research node: [id, parent(s), subtitle, start?]
 const RESEARCH = {
-  Morale: { note: "Each need comes with its core building; that need's goods are inside the building's tree.", nodes: [
-    ["Mess Hall", null, "Food need", true], ["Tavern", "Mess Hall", "Drink need"], ["Common Room", "Tavern", "Entertainment need"],
-    ["Bathhouse", "Mess Hall", "Hygiene need"], ["Laundry", "Bathhouse", "Clothing need"], ["Infirmary", "Bathhouse", "Medicine need · Patients"],
-    ["Dormitory", null, "Merc rooms", true],
-    ["Captive Quarters", "Dormitory", "Captive cells"], ["Captives' Yard", "Captive Quarters", "Keep dread"], ["Torture Chamber", "Captives' Yard", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
-  Production: { note: "Separate from Morale. A building follows the one whose goods it uses.", nodes: [
-    ["Farm", null, "Vegetables", true], ["Kitchen", "Farm", "Meals"], ["Pasture", "Farm", "Milk, wool"], ["Tailor", "Pasture", "Linen, clothes"],
-    ["Alchemy Lab", "Farm", "Salve, oil"], ["Icehouse", "Alchemy Lab", "Frost essence"], ["Shrine", "Alchemy Lab", "Holy essence"], ["Ritual Site", "Alchemy Lab", "Chaos essence"], ["Incinerator", "Alchemy Lab", "Fire essence"], ["Laboratory", "Alchemy Lab", "Lightning essence"],
-    ["Work Yard", null, "Wood", true], ["Workshop", "Work Yard", "Planks, parchment"], ["Mine", "Workshop", "Stone, ore"], ["Smithy", "Mine", "Iron goods, forging"], ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides"]] },
-  Prestige: { note: "Pick by playstyle. Each Prestige building costs more than the last, whichever it is.", ramp: true, nodes: [
-    ["Library", null, "Opens research", true], ["Garden", "Library", "Gardener"], ["Colosseum", "Library", "Captive gladiators"], ["Salon", "Library", "Courtiers"],
-    ["Armory", "Library", "Mercs' gear"], ["Museum", "Library", "Relics"], ["Zoo", "Library", "Beasts"], ["Guild Hall", "Library", "Company"]] },
+  Morale: { note: "Each need comes with its core building; that need's goods are inside the building's tree. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", nodes: [
+    ["Mess Hall", null, "Food · start", true], ["Tavern", "Mess Hall", "Drink · water"], ["Common Room", "Tavern", "Entertainment · workers"],
+    ["Bathhouse", "Mess Hall", "Hygiene · hot bath (wood)"], ["Laundry", "Bathhouse", "Clothing · linen"], ["Infirmary", "Bathhouse", "Medicine · herbs · Patients"],
+    ["Dormitory", null, "Merc rooms · start", true],
+    ["Captive Quarters", "Dormitory", "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captives' Yard", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
+  Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
+    ["Farm", null, "Vegetables · start", true],
+    ["Tailor", "Farm", "Linen from flax · T1"], ["Kitchen", "Farm", "Gruel from grain · T2"], ["Shrine", "Kitchen", "Holy essence · T4"],
+    ["Pasture", "Farm", "Milk · T2"], ["Ritual Site", "Pasture", "Dark essence (beasts) · T4"],
+    ["Alchemy Lab", "Farm", "Oil from flowers · T2"], ["Icehouse", "Alchemy Lab", "Frost essence (potion) · T4"], ["Incinerator", "Alchemy Lab", "Fire essence (spirits) · T4"],
+    ["Work Yard", null, "Wood, water · start", true],
+    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Forging · metal at T3"], ["Laboratory", "Smithy", "Lightning essence · T4"],
+    ["Workshop", "Work Yard", "Woodenware, planks · T2"], ["Mine", "Work Yard", "Coal, stone, ore · T2"]] },
+  Prestige: { note: "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.", ramp: true, nodes: [
+    ["Library", null, "Opens research · build first", true], ["Garden", "Library", "Gardener"], ["Guild Hall", "Library", "Quests completed"], ["Museum", "Library", "Relics in use"],
+    ["Armory", "Library", "Mercs' gear"], ["Salon", "Library", "Courtiers"], ["Zoo", "Library", "Keeper"], ["Colosseum", "Library", "Captive gladiators"]] },
   Quest: { note: "Quest buildings are KISS: effectiveness raises quality.", nodes: [
-    ["War Room", null, "Quest board", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits", true], ["Training Ground", "Inn", "Merc XP"]] },
+    ["War Room", null, "Quest board · start", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits · start", true], ["Training Ground", "Inn", "Merc XP"]] },
 };
 // building tree node: [id, parent, label, subtitle, kind, cost, extra]; kind: build | tier | yield | toggle | slot(repeat) | eff | relic
 const BTREE = {
@@ -160,6 +164,14 @@ const BTREE = {
     ["rslot", "b", "Room relic slot", "one per room", "relic", "◆ 5 Prestige", { prestige: true }],
     ["hearth", "bath", "Hearth", "Morale amenity", "eff", "◆ 6 Prestige", { prestige: true }]],
 };
+// every node past Build costs Prestige and materials (D-0307); Build costs materials only
+function withPrestige(tree) {
+  return tree.map(([id, par, label, sub, kind, cost, x]) => {
+    if (kind === "build" || x?.prestige) return [id, par, label, sub, kind, cost, x];
+    const p = kind === "tier" ? 6 : kind === "slot" ? 2 : 3;
+    return [id, par, label, sub, kind, cost, { ...(x || {}), prestige: true, pbase: p, mat: cost }];
+  });
+}
 function genericTree(name, sub) {
   return [["b", null, name, sub, "build", "", { owned: true }], ["slot", "b", "Worker slot", "+1 each click, up to the building's max", "slot", "20g", { count: 1, max: 3, step: 10 }],
     ["t2", "b", "Tier 2", "building tier", "tier", "goods + gold"], ["e2", "t2", "Effectiveness", "tier 2", "eff", "goods + gold"],
@@ -174,7 +186,7 @@ const rOwned = new Set([...Object.values(RESEARCH).flatMap(s => s.nodes.filter(n
 const bState = {}; // building -> {id: count}
 function bs(name) {
   if (!bState[name]) {
-    const t = BTREE[name] || genericTree(name, RESEARCH[secOf(name)].nodes.find(n => n[0] === name)[2]);
+    const t = withPrestige(BTREE[name] || genericTree(name, RESEARCH[secOf(name)].nodes.find(n => n[0] === name)[2]));
     bState[name] = { tree: t, have: Object.fromEntries(t.map(n => [n[0], n[6]?.owned ? 1 : (n[6]?.count || 0)])) };
     if (name === "Farm") Object.assign(bState[name].have, { flax: 1, t2: 1, water: 1 });
   }
@@ -188,10 +200,10 @@ function rCost(id) {
   return S.ramp ? 15 + 5 * bought : 3 + 3 * depth(sec, id) + bought;
 }
 function nextCost(t, n) { // the net cost of the next one
-  const [, , , , , cost, x] = t, base = parseInt(cost.replace(/^\D+/, "")) || 0;
-  if (!x?.step) return { num: base, text: cost };
-  const num = base + x.step * n;
-  return { num, text: x.prestige ? `◆ ${num} Prestige` : `${num}g` };
+  const [, , , , , cost, x] = t;
+  const base = x?.pbase ?? (parseInt(cost.replace(/^\D+/, "")) || 0), num = base + (x?.step ? (x.pbase ? 1 : x.step) * n : 0);
+  if (!x?.prestige) return { num, text: cost };
+  return { num, text: `◆ ${num}` + (x.mat ? ` + ${x.mat.replace(/, \+.*$/, "")}${x.step ? " (rising)" : ""}` : " Prestige") };
 }
 const used = () => order.reduce((a, o) => a + o[1], 0);
 function eff(list, h) {
@@ -231,7 +243,7 @@ function render() {
   $("held").textContent = held; $("used").textContent = u; $("free").textContent = f; $("free").className = f < 0 ? "warn" : ""; $("gold").textContent = gold + "g";
   $("tabs").innerHTML = Object.keys(RESEARCH).map(k => `<button class="tab" role="tab" id="tab-${k}" aria-selected="${k === tab && !inside}">${k}</button>`).join("");
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.id.slice(4); inside = null; sel = null; render(); });
-  $("crumb").innerHTML = inside ? `<button id="back">Research › ${tab}</button> › <b>${inside}</b> <span class="note" style="margin:0">building tree · paid in goods and gold${inside === "Dormitory" ? " (rooms: Prestige)" : ""}</span>` : `<span class="note" style="margin:0">${RESEARCH[tab].note}</span>`;
+  $("crumb").innerHTML = inside ? `<button id="back">Research › ${tab}</button> › <b>${inside}</b> <span class="note" style="margin:0">building tree · every upgrade costs ◆ Prestige + materials</span>` : `<span class="note" style="margin:0">${RESEARCH[tab].note}</span>`;
   if ($("back")) $("back").onclick = () => { inside = null; sel = null; render(); };
 
   if (!inside) {
@@ -262,7 +274,7 @@ function shortfallLines(name, c) {
   return hit.length ? hit.map(([n, v]) => `<div class="warnline">⚠ ${n} would run at ${v}% until Prestige grows by ${used() + c - held}.</div>`).join("") : `<div class="okline">Fits: nothing loses efficiency.</div>`;
 }
 function detailResearch() {
-  if (!sel) { $("detail").innerHTML = `<h2>Pick a node</h2><p class="note" style="margin:0">Research makes a building available; building it and its upgrades cost goods and gold. Open an owned building to see its own tree.</p>`; return; }
+  if (!sel) { $("detail").innerHTML = `<h2>Pick a node</h2><p class="note" style="margin:0">Research only unlocks (Prestige). Building costs goods and gold; every upgrade after that costs Prestige and materials. Open an owned building to see its own tree.</p>`; return; }
   const n = RESEARCH[tab].nodes.find(x => x[0] === sel); if (!n) { sel = null; return detailResearch(); }
   const [id, parent, sub, start] = n;
   if (rOwned.has(id)) {
