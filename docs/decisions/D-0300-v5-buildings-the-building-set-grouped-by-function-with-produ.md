@@ -823,6 +823,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Dark, fire and lightning essence inputs** (designer, 2026-11-01: \"beasts already have cages. so just beasts + ?. spirits + stones is good. lightning iron + glassware was already good.\"). Dark essence from beasts + a second input (Claude's draft: ink, ritual writing); fire essence from spirits + stones; lightning essence from iron + glassware.
 
+**Holy essence from sweets + oil** (designer, 2026-11-01: \"holy is sweets + oil\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
