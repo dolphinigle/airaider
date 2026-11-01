@@ -901,7 +901,7 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Iron from iron ore + wood or coal** (designer, 2026-11-01: \"iron should be iron ore + wood\", then \"iron ore + wood OR iron ore + coal\").
 
-**Tools need wooden handles** (designer, 2026-11-01: \"iron tools should be iron + splints, steel tools should be steel + splints. suggest new name for splints?\"). Iron tools: iron + splints; steel tools: steel + splints. Splints get a new name (Claude's suggestion pending).
+**Tools need wooden handles** (designer, 2026-11-01: \"iron tools should be iron + splints, steel tools should be steel + splints. suggest new name for splints?\"). Iron tools: iron + splints; steel tools: steel + splints. Splints are renamed **planks** (designer: \"ok rename to planks\"); Medicine tier 2 keeps the label Splints and consumes planks. Practice weapons and games use planks in place of wood (designer: \"practice weapons should use plank\", \"games too\"): practice weapons are planks + rope; games are planks or parchment.
 
 ## Consequences
 

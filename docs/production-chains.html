@@ -230,8 +230,8 @@ const GATHER = [
 // Workshops: [good, recipes (alternatives), note, flagged]
 const MAKE = [
   ["Workshop", "Crafting · wood", [
-    ["woodenware", [["wood"]], "plates, cups and barrels"], ["splints", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"], ["practice weapons", [["wood", "rope"]], "worn out weekly"],
-    ["games", [["wood"], ["parchment"]], "dice or cards"],
+    ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]], "Claude's draft: from flax"], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
+    ["games", [["planks"], ["parchment"]], "dice or cards"],
     ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt"]]],
   ["Tailor", "Tailoring · cloth", [
     ["linen", [["flax"]]], 
@@ -242,7 +242,7 @@ const MAKE = [
   ["Smithy", "Smithing · metal", [
     ["iron", [["iron ore", "wood"], ["iron ore", "coal"]], "smelted over wood or coal"], ["steel", [["iron", "coal"]]],
     ["jewelry", [["gems", "dye"]]],
-    ["iron tools", [["iron", "splints"]]], ["steel tools", [["steel", "splints"]]], ["glassware", [["sand", "coal"]], "furnace"],
+    ["iron tools", [["iron", "planks"]]], ["steel tools", [["steel", "planks"]]], ["glassware", [["sand", "coal"]], "furnace"],
     ["cages", [["iron", "rope"]]]]],
   ["Alchemy Lab", "Alchemy · oils, herbs", [
     ["oil", [["flax"], ["flowers"], ["fish"]], "pressed from flax seed or flowers, or rendered from fish"],
@@ -278,7 +278,7 @@ const NEEDS = {
   Clothing: {1: [["Linen", ["linen"]]], 2: [["Basic clothes", ["basic clothes"]], ["Boots", ["boots"]], ["Washing", ["water"]]],
     3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Laundry soap", ["soap"]]],
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
-  Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["splints"]]],
+  Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["planks"]]],
     3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
     4: [["Medicines", ["medicines"]], ["Holy essence", ["holy essence"]], ["Prosthetics", ["steel tools"]]]},
   Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", ["bandages"]]],
@@ -347,7 +347,7 @@ const BUILDINGS = [
   ]],
   ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose; their toggles and Job names come later.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
-      [["y", "rope", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+      [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
