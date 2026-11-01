@@ -794,6 +794,8 @@ Claude's notes: the Colosseum's bonus implies captives wear gear (to design with
 
 **Worker slots become Jobs** (designer, 2026-11-01: "so we also want to simplify merc/captive slots. lets call this JOBs. so library for example, unlocks the Scribe job. and then it tells how many slots it have. for example, farm unlcoks Farmer job and it has unlimited unlockable."). A building unlocks a **Job** (the Library's Scribe, the Farm's Farmer) and states how many slots it has: a set number for capped buildings (opened by its tiers), or unlimited unlockable for production buildings (the worker branch). Claude's reading: one Job per building, with one skill (to confirm).
 
+**A building's theme shapes its Job, not each slot** (designer, 2026-11-01: "so themeing a building just affect the jobs, instead of needing ai to design for each \"slot\"."). The AI reads the player's theme once per building and shapes its Job; it no longer fills each slot's Asked fields. Claude's draft, for the designer's ruling: the theme sets the Job's title and flavor (a "candy" Kitchen's Cook becomes a Confectioner), its 0–2 wanted traits, and the Style its one relic slot wants; the skill and slot count stay fixed. This replaces D-0299's per-slot Fixed/Asked table.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

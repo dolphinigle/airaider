@@ -392,6 +392,8 @@ Claude's draft, for the designer's ruling:
 (Recorded in D-0300.) **Goods are the main Morale lever; one relic per room** (designer, 2026-11-01: "so early on, the reason we have the relic system is because we envision it to be the amin way to boost merc morale (by plaicng good relics in their rooms). but now with the new system of goods, i think this is no longer true. the main way to boost merc morale is using the goods mechanic. so i think we can simplify by just having each merc have exactly one relic slots in their room after the merc quarter is upgraded. same for captives."):
 - Each merc room and captive cell has exactly one relic slot; Morale comes mainly from goods.
 
+**A building's theme shapes its Job, not each slot** (designer, 2026-11-01: "so themeing a building just affect the jobs, instead of needing ai to design for each \"slot\"."). The AI reads the player's theme once per building and shapes its Job; it no longer fills each slot's Asked fields. Claude's draft, for the designer's ruling: the theme sets the Job's title and flavor (a "candy" Kitchen's Cook becomes a Confectioner), its 0–2 wanted traits, and the Style its one relic slot wants; the skill and slot count stay fixed. Recorded in D-0300; it replaces this record's per-slot Fixed/Asked table.
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
