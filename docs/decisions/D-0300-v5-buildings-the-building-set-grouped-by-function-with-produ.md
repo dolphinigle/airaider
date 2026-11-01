@@ -897,6 +897,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Towels removed** (designer, 2026-11-01: \"remove towels. use basic clothes in its place for hygiene\"). Towels leave the goods list (and the Tailor); Hygiene tier 2 takes basic clothes in their place. Keep tier 3 drops towels (it already has basic clothes at tier 2).
 
+**Fine boots and belts and clasps recipes** (designer, 2026-11-01: \"fine boots should require: leather, belts and clasps, and dye instead. belt sand clasps should require leather, iron, and rope\"). Fine boots: leather + belts and clasps + dye. Belts and clasps: leather + iron + rope.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
