@@ -756,6 +756,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Each merc's room has exactly one relic slot,** opened by a Dormitory upgrade. **Each captive's cell has one too,** opened by a Captive Quarters upgrade.
 - Relic slots in all: several per Prestige building (by its tiers), one per other building (the tier-2 global upgrade), one per merc room and one per captive cell. Type is a want everywhere.
 
+**No relic auto-placement for now** (designer, 2026-11-01, on Claude's auto-placement for about 70 relic slots: "thats overcoding for now. we'll add later when needed."). The player places relics by hand; auto-placement is added later if play shows the need.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
