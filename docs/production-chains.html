@@ -258,11 +258,11 @@ const MAKE = [
     ["juice", [["fruit"]]], ["herbal drinks", [["herbs", "water"]]], ["sweet drinks", [["milk", "juice"], ["honey", "juice"], ["herbal drinks", "honey"], ["herbal drinks", "milk"]]],
     ["beer", [["grain", "woodenware"]], "Brewery upgrade; tableware is the barrel"], ["wine", [["fruit", "woodenware"]], "Brewery upgrade; tableware is the barrel"],
     ["gruel", [["grain", "water"]]]]],
-  ["Icehouse", "Frost magic", [["frost essence", [["water", "salt"]], "inputs: Claude's draft", true]]],
-  ["Chapel", "Holy magic", [["holy essence", [["oil", "honey"]], "inputs: Claude's draft", true]]],
-  ["Dark Sanctum", "Dark magic", [["dark essence", [["meat", "herbs"]], "inputs: Claude's draft", true]]],
-  ["Kiln", "Fire magic", [["fire essence", [["stones", "coal"]], "inputs: Claude's draft", true]]],
-  ["Storm Tower", "Lightning magic", [["lightning essence", [["iron", "glassware"]], "inputs: Claude's draft", true]]],
+  ["Icehouse", "Frost magic", [["frost essence", [["potion", "water"]]]]],
+  ["Chapel", "Holy magic", [["holy essence", [["sweets"]]]]],
+  ["Dark Sanctum", "Dark magic", [["dark essence", [["cages", "beasts"]], "beasts: Claude's draft", true]]],
+  ["Kiln", "Fire magic", [["fire essence", [["spirits", "stones"]], "inputs: Claude's draft", true]]],
+  ["Storm Tower", "Lightning magic", [["lightning essence", [["steel", "gems"]], "inputs: Claude's draft", true]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {

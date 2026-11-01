@@ -819,6 +819,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **The magic workshops make generic essences** (designer, 2026-11-01: \"change the items produced by the workshops above to be more gneric, specifically, ice -> ice essence, fire -> fire essence, etc. for each, pick materials that make sense for those then propose to me what materials are to produce each essence.\"). Ice becomes frost essence, healing scrolls holy essence, obedience collars dark essence, fire stones fire essence, strong fertilizer lightning essence; every consumer (Steam room, Iced drinks, Ice Cellar, Medicine T4, Discipline T4, Rich Soil) now takes the essence. Claude's draft inputs, for the designer's ruling: frost essence from water + salt (brine); fire essence from stones + coal (keeps stones in use); holy essence from oil + honey (anointing oil, beeswax candles); dark essence from meat + herbs (blood and nightshade); lightning essence from iron + glassware (a charged jar).
 
+**Essence inputs are hard goods** (designer, 2026-11-01, on Claude's draft inputs: \"holy should be sweets. frost is potion + water. dark is cage + ?. we want kinda harder items to make these\"). Holy essence from sweets; frost essence from potion + water; dark essence from cages + a second input. Claude's draft for the rest, for the designer's ruling: dark's second input is beasts (a caged beast); fire essence from spirits + stones; lightning essence from steel + gems.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
