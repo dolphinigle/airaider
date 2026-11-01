@@ -1,0 +1,141 @@
+<title>v5 Decisions Digest</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a review sheet — how to answer, the numbered questions, then one compact card per decision, then the balancer and cleanup lists. */
+:root {
+  --bg: #f1eee8; --panel: #fcfbf8; --ink: #23201b; --muted: #6b645a; --line: #dcd5c8;
+  --brass: #8a6a1f; --brass-soft: #f2e8cd; --ok: #2f7a4f; --warn: #b4581c;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1a1815; --panel: #23201b; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --brass: #d9b45a; --brass-soft: #3a311d; --ok: #6cc28f; --warn: #ec9a5d; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #1a1815; --panel: #23201b; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --brass: #d9b45a; --brass-soft: #3a311d; --ok: #6cc28f; --warn: #ec9a5d; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15.5px; line-height: 1.5; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 26px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 22px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 2rem; } h2 { font-size: 1.35rem; } h3 { font-size: 1.05rem; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.how { background: var(--brass-soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; display: grid; gap: 6px; }
+.how code { font-family: var(--mono); font-size: .85rem; background: var(--panel); padding: 1px 6px; border-radius: 3px; }
+.qs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.q { display: grid; grid-template-columns: 3.2em 1fr; gap: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; }
+.q .n { font-family: var(--mono); font-weight: 500; color: var(--brass); }
+.q .d { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+.q .rec { color: var(--ok); font-size: .88rem; }
+.cards { display: grid; gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; display: grid; gap: 6px; }
+.card .id { font-family: var(--mono); font-size: .8rem; color: var(--brass); margin-right: 8px; }
+.card ul { margin: 0; padding-left: 18px; display: grid; gap: 3px; }
+.card .refs { font-size: .85rem; color: var(--muted); }
+.section { display: grid; gap: 10px; }
+.lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 12px; }
+.lists ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <div class="muted" style="font-family:var(--mono);font-size:.75rem;letter-spacing:.08em">AIRAIDER V5 · ACCEPTANCE DIGEST · 2026-11-01</div>
+    <h1>v5 Decisions Digest</h1>
+    <p class="muted">The 18 proposed v5 decisions (D-0289 to D-0307; D-0290 is already accepted), each reduced to what it rules now. The questions below are my drafts that you haven't ruled on. I left out anything that is only a number: those go to the balancer.</p>
+  </header>
+
+  <div class="how">
+    <h3>How to answer</h3>
+    <p>Reply with something like <code>accept all, Q4 no, Q12 change: …</code>. Every question shows my recommendation, and "accept all" means you take the recommendations. After that I mark the records accepted and write the design pages from them.</p>
+  </div>
+
+  <section class="section">
+    <h2>Questions (my drafts to rule)</h2>
+    <ol class="qs" id="qs"></ol>
+  </section>
+
+  <section class="section">
+    <h2>What each decision rules now</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="lists">
+    <div class="card"><h3>Goes to the balancer (no ruling needed)</h3><ul>
+      <li>Quest value budget, goods discount, Unknown prices, Market markup, seed amounts, line lengths</li>
+      <li>Ability prices (D-0306), mod counts and odds, foe growth table, about +20% a level</li>
+      <li>Work points, building multipliers, good values, basket sizes, supply margin (D-0302)</li>
+      <li>Prestige costs and ramps, effectiveness amounts, Food penalty size, room and cell counts, slot prices</li>
+      <li>XP curves, HP and wages per level, Morale numbers, attribute point size, Star-up drop rate</li>
+      <li>Forge odds and gold cost, decimal mod curve, recruit ticket odds, injury work points</li>
+    </ul></div>
+    <div class="card"><h3>Later / after v5 (no ruling needed now)</h3><ul>
+      <li>Tier 5 everywhere; scouting by region; real-time quest skills; branches if testing asks</li>
+      <li>Salon and Zoo bonuses (playtesting); custom Prestige mechanics (Zoo collecting)</li>
+      <li>Incapable traits, renown, trait choice at level-up; captive rerolls; a Fear dread</li>
+      <li>More tokens, generic threat mods, more battle mods; when squads grow to 2 and 3 (balance)</li>
+      <li>Goods shortages: who goes without, partial supply, "make until N"</li>
+    </ul></div>
+    <div class="card"><h3>I'll clean up myself (stale text)</h3><ul>
+      <li>Stale Consequences sections (D-0291, D-0298 "4 common", D-0299, D-0300)</li>
+      <li>D-0291's open questions already answered later (negative gold, Morale ladder, relic vocabulary, star caps)</li>
+      <li>D-0304: an identified material lists Craftsmanship, but gear has none → no Craftsmanship</li>
+      <li>D-0296's support and cut skills, made moot by D-0298's skill list</li>
+      <li>D-0294's Focused vs D-0295's random targeting for Single target → random targeting</li>
+    </ul></div>
+  </section>
+</div>
+
+<script>
+// [n, decision, draft, my recommendation]
+const Q = [
+  ["D-0289", "A retreat keeps what was found plus a share of the reward for the fights already cleared (E-0027/28: retreat without a share was never used).", "Yes"],
+  ["D-0292", "Prestige comes from many small sources: every upgrade and every placed relic (rooms too) adds a little, so it rises every few weeks.", "Yes"],
+  ["D-0292", "A shortfall bigger than the newest item's cost takes it to 0% and the rest falls on the one bought before it.", "Yes"],
+  ["D-0293", "A merc with no battle skill can still go on a quest for its checks, but stands idle in fights.", "Yes"],
+  ["D-0293", "An ability's level is its battle skill's level (fractional with gear), capped like any skill.", "Yes"],
+  ["D-0294", "The merc's star sets how many mods its abilities get; the AI picks them from a deal of count + 2; at most one conversion per ability.", "Yes"],
+  ["D-0295", "Battle mods come in opposed pairs (Swarm/Single target, Evasive/Thorns), so no single ability answers both sides.", "Yes"],
+  ["D-0298", "XP: merc XP from quests and home work; skill XP from using the skill; XP keeps filling while Morale is short (only the level-up click waits); no skill decay.", "Yes"],
+  ["D-0298", "Skill Star-up: a rare quest-drop currency; an N★ item raises one skill by ½★ up to N★; you pick the skill; the skill keeps its level.", "Yes"],
+  ["D-0298", "The AI lists its skill picks in order and the best star goes to the first, so its first pick is the merc's signature skill.", "Yes"],
+  ["D-0298", "The trait detail lists as drafted: race modifiers, the 25 backgrounds, body odds and Marks, 1–3 personality traits, effects mild (5–20%), at least one upside per merc, which injury hits which attribute.", "Yes (all tunable)"],
+  ["D-0298", "The starting roster always includes a cook, and a quest check that names a specific skill falls back to a common skill for mercs without it.", "Yes"],
+  ["D-0299", "In v5, captives never become mercs and never escape or revolt.", "Yes"],
+  ["D-0299 / D-0303", "A building's theme (the AI) sets its Job's title and flavor, 0–2 wanted traits, and the Style its relic slot wants; skill, slots and output stay fixed.", "Yes"],
+  ["D-0299", "Instruments come as Tools with Skill: Performance or Leadership; the Aladdin-look Style is called Arabesque.", "Yes"],
+  ["D-0300", "Captives have no needs: only Terror (Keep and Discipline).", "Yes"],
+  ["D-0300", "Need access defaults: every merc gets every allowed good until you restrict it; in a shortage, higher-level mercs eat first.", "Yes"],
+  ["D-0300", "A week-ahead warning when stock won't cover a ticked toggle.", "Yes"],
+  ["D-0300", "Spiral dampers: consumed goods count stocked weeks, so one bad week doesn't crash Prestige and Morale at once.", "Yes"],
+  ["D-0301", "Day labor stays: gold buys a little wood, stone or food a week (E-0028 fix for idle gold).", "Yes, until playtests show the Market covers it"],
+  ["D-0301", "The \"farmed goods trade for each other\" building is dropped for v5; the Market (goods for gold) covers it.", "Yes"],
+  ["D-0301", "Inventory lists: mercs, captives, relics, goods, Unknowns, gear (locker), materials; gold and currency as counters.", "Yes"],
+  ["D-0304", "The reveal verbs are Meet (people) and Identify (items).", "Yes"],
+  ["D-0305", "The guaranteed targeted drop lands on a random one of the three difficulties; ticked kinds only tilt the other drops.", "Yes"],
+  ["D-0305", "A good costing itself to unlock (flax needs flax) applies to raw gatherables only, not workshop goods.", "Yes"],
+  ["D-0305", "Difficulty is set against the roster's Power; the engine sends the best merc to each check; the 4th injury kills.", "Yes"],
+  ["D-0305", "The Infirmary takes at most 2 Patients and heals the worst injury first.", "Yes"],
+  ["D-0307", "Nothing refunds goods or gold; Disable only frees Prestige.", "Yes"],
+];
+document.getElementById("qs").innerHTML = Q.map(([d, t, r], i) => `<li class="q"><span class="n">Q${i + 1}</span><div><span class="d">${d}</span><p>${t}</p><p class="rec">My rec: ${r}</p></div></li>`).join("");
+
+// [id, title, rules now, Q refs]
+const D = [
+  ["D-0289", "The loop", ["A turn is a week: assign jobs and one squad, the quest plays itself, then the reward page and the base report.", "Each quest asks for its own squad; the card shows what to answer.", "Wealth and growth are the aim: levels via Morale early, Prestige later.", "Path of Exile randomness for relics and gear; targeting picks a kind, never the item. The core is fun without the AI."], [1]],
+  ["D-0291", "The base", ["Growth is the pressure, not outside threats.", "Buildings on a grid, each with its own upgrade tree and slots; no merc sits idle.", "Skills capped by level and star; the roster grows by finding better recruits; slots are scarce.", "Gold from quests and selling relics, captives and materials; buildings cost goods and gold."], []],
+  ["D-0292", "Prestige", ["Prestige is a level the base holds; research and upgrades use it up.", "A shortfall dims the newest first, in proportion.", "No reward for micromanaging; moves preview what would dim."], [2, 3]],
+  ["D-0293", "Combat basics", ["Up to two abilities per merc (one per battle skill), locked with their mods.", "Live cooldowns with a global queue; no auto-attack; healing rare.", "A fight is a Power check; hard quests also need the foes' traits answered.", "Five damage types; dodge, no accuracy; a wide roster is rewarded."], [4, 5]],
+  ["D-0294", "Ability mods", ["The AI picks one of three dealt abilities per skill.", "Mods about +10% each, up to 5; conversion, pure and answer categories; no damage over time."], [6]],
+  ["D-0295", "Battle mods", ["Swarm, Single target, Evasive, Thorns, Regenerating, Boss (no answer needed), Weak/Resistant/Immune to each type.", "Each has its answer shape."], [7]],
+  ["D-0296", "Battle skills and abilities", ["14 battle skills as archetypes; 3 abilities each (Animal Companion 5), approved on the abilities page.", "One hit per use, one idea each, generic names (the AI names them); small permanent passives.", "Tokens: Weak, Weak+, Strength, no-heal."], []],
+  ["D-0297", "Power by level", ["Wrong types fine early, right types and gear needed by Lv 18.", "Battle mods don't ramp; skill level is the main lever; foes grow by a tuned table."], []],
+  ["D-0298", "Mercs", ["Level 1–20, merc star tilts skill stars, star caps, fractional skills with gear.", "0/1/2 battle skills, 3 common and 14 specific skills, five attributes, traits (race, gender, background, body, personality, injury).", "Level-up click needs Morale; Morale below the level caps every skill; nobody leaves.", "Gold can go negative and blocks most spending."], [8, 9, 10, 11, 12]],
+  ["D-0299", "Captives and relics", ["Captives are mercs that can't quest; they level by work; Terror (Keep, Discipline) instead of Morale.", "Relics: Type, subtype, star, level, Craftsmanship, 1–3 qualities (Skill, Element, Style); no effects of their own.", "One relic slot per building, room and cell; any relic fits, matches raise the rating."], [13, 14, 15]],
+  ["D-0300", "Buildings", ["Prestige (8), gatherers (5), workshops (5 + 5 magic), Morale (6 + Dormitory), captive (3), quest (5) buildings.", "One Effectiveness number per building; first slot comes with it; production makes the lowest-stock ticked good.", "Six needs through goods toggles; need tiers are a balance frame (Lv 9/14/18/20).", "Quest buildings kept simple: effectiveness raises quality."], [16, 17, 18, 19]],
+  ["D-0301", "Goods and selling", ["Goods are bulk counts; items are rolled one-offs; currency comes from quests.", "Only relics, captives and unforged materials sell; no storage cap or spoilage.", "Quests are each week's extra oomph on top of the production chains."], [20, 21, 22]],
+  ["D-0302", "Goods balance model", ["Output = workers' work × worker mods × building mods.", "A plan, not numbers: one ledger, a 240-week sim, the reference path."], []],
+  ["D-0303", "The building card", ["Job, toggles, special effects; every unlock its own upgrade.", "Tiers are effectiveness steps; v5 builds tiers 1–4; one relic slot per building."], []],
+  ["D-0304", "Unknowns and gear", ["Tickets are Unknowns: Strangers and Unidentified things; the star is a floor; one reveal picker.", "Materials: identify, then sell or forge for gold (a Vaal-style roll); forged gear is bound.", "v4 kits: mods add decimal skill levels; quality = best mod star."], [23]],
+  ["D-0305", "Quests", ["A value budget paid as drops then gold; goods discounted; Unknowns and goods drop.", "War Room targeting guarantees one quest with the wanted drop next week.", "Easy, medium and hard boards; skipping is fine; quests resolve with no clicks; Retreat button.", "Checks hit at once (fail, shrink, grow); 0 HP = out + injury; HP heals at base; Infirmary Patients."], [24, 25, 26, 27]],
+  ["D-0306", "Ability budget", ["Worth = value per second; default 100%/s, on budget 85–115%/s.", "Priced from one table (area, random, sure hit, tokens, passives); the balancer tunes prices."], []],
+  ["D-0307", "Research", ["Research is a tree that only unlocks (Prestige); building costs goods and gold; every upgrade costs Prestige and materials.", "Each building has its own tree; repeatable slot nodes; Disable switch on anything Prestige-paid.", "Dormitory opens all six needs; Food alone hurts at zero; edges from the ledger."], [28]],
+];
+document.getElementById("cards").innerHTML = D.map(([id, t, rules, refs]) => `<div class="card"><h3><span class="id">${id}</span>${t}</h3><ul>${rules.map(r => `<li>${r}</li>`).join("")}</ul>${refs.length ? `<p class="refs">Questions: ${refs.map(n => "Q" + n).join(", ")}</p>` : `<p class="refs">No open questions.</p>`}</div>`).join("");
+</script>
