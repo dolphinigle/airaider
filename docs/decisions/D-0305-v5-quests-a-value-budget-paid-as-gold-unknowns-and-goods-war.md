@@ -27,10 +27,13 @@ Claude's high-level proposal, ruled point by point (designer, 2026-11-01):
 5. **The Market sells goods** (the "goods stall" moves from after v5 into v5), at a markup; quests drop them free. Designer: "yes."
 6. **War Room effectiveness raises board quality** (level, star, richer budgets; no separate harder-quest unlock, KISS, D-0300). Designer: "yes."
 7. **The board is easy, medium and hard** (designer, 2026-11-01: "the quest difficulties should be picked by AI so that the three is essentially \"easy\" \"medium\" \"hard\". it should never feels like a pushover. player skipping quest should be a ligitimate decision esp. if the quests feels too scary."). Claude's reading: difficulty is set against the roster's Power (v4 used the top, median and bottom merc levels); the core stays playable without the game AI (D-0289), so the engine sets it when the AI is absent. Skipping a quest leaves the whole roster on home jobs.
+**Inside a quest** (Claude's high-level draft: the line's length grows with difficulty; fights are Power checks with the foes' battle mods on the card; checks name one skill and the engine sends the best merc; branches trade risk for extra budget; win, retreat and wipe; the card shows difficulty, battle mods, check skills, drops and length, with one or two "???" nodes). Rulings so far (designer, 2026-11-01):
+- **Checks have immediate impact:** "v4 system of skill checks are terrible btw, it usually just give effect like \"all enemies start with weak next\". instead i think theskill checks should either just fail the quest, reduce reward, gain reward, but generally give immediate impact." A check's outcome is one of: the quest fails, the reward shrinks, the reward grows. No buffs or debuffs carried to the next fight. Claude's note: a check that can fail the whole quest must be answerable, so the card shows each check's skill (E-0027: checks failing quests at random felt bad).
+- **Injuries, and too many kill, as in v4:** "v5 has injury system for sure. and should be same like in v4, too much injury =dead" (v4: injuries are one-effect traits kept until the Infirmary treats them; at most 3, and the next one kills; archive/v4/design/quests.md). How a v5 fight (a Power check, D-0297) hands out injuries is open.
 
 ## Consequences
 
 - D-0301's "no quest jumpstart for production" is reversed for raw gatherables' yield upgrades.
 - The Market sells Unknowns and goods; the ledger's Market card changes with it.
 - The balancer's list gains: the value budget, the targeting chance, the Market's goods markup, the seed amount per yield upgrade.
-- Open: the quest's events, checks and branches; how much a card shows.
+- Open: the line's length, branches, how a fight injures, how much a card shows.
