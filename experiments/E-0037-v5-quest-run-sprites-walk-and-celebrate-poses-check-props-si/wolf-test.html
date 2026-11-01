@@ -21,6 +21,9 @@ p { margin: 0; max-width: 90ch; }
 .scroll img { display: block; max-width: none; height: 300px; width: auto; border-radius: 5px; }
 .close img { max-width: 100%; height: auto; display: block; border-radius: 5px; }
 .sheets { display: grid; gap: 8px; }
+.splashes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.splashes figure { margin: 0; display: grid; gap: 4px; justify-items: center; font-size: .85rem; color: var(--muted); }
+.splashes img { max-width: 100%; height: auto; border-radius: 5px; }
 table { border-collapse: collapse; font-size: .9rem; }
 td, th { padding: 5px 10px; border-bottom: 1px solid var(--line); text-align: left; }
 th { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -31,6 +34,16 @@ td.num { font-family: var(--mono); text-align: right; font-variant-numeric: tabu
     <h1>Wolf Sheet Test</h1>
     <p class="note">E-0037 run 2. One wolf, gpt-image-2 at low, magenta keyed out. The question: does adding walk and celebrate cost quality, and does a bigger canvas or a grid layout win it back? Four figures is today's D-0314 sheet.</p>
   </header>
+
+  <section class="card">
+    <div class="head"><h2>Run 4: the grid at 2048x1024, low · medium · high</h2><span class="chip">$0.0061 · $0.0375 · $0.1437</span></div>
+    <p class="note">The sixth pose is now working at the merc's best non-battle skill (Varg: Smithing, hammering at an anvil). Close-ups at the same scale: splash head (top), idle (bottom).</p>
+    <div class="close"><img src="img/q-closeup.jpg" alt="Splash and idle close-ups at low, medium and high"></div>
+    <h2>Low · $0.0061</h2><div class="sheets"><div class="scroll"><img src="img/q-strip-low.jpg" alt="Six poses, low"></div></div>
+    <h2>Medium · $0.0375</h2><div class="sheets"><div class="scroll"><img src="img/q-strip-medium.jpg" alt="Six poses, medium"></div></div>
+    <h2>High · $0.1437</h2><div class="sheets"><div class="scroll"><img src="img/q-strip-high.jpg" alt="Six poses, high"></div></div>
+    <div class="splashes"><figure><img src="img/q-splash-low.jpg" alt="Splash, low"><figcaption>low</figcaption></figure><figure><img src="img/q-splash-medium.jpg" alt="Splash, medium"><figcaption>medium</figcaption></figure><figure><img src="img/q-splash-high.jpg" alt="Splash, high"><figcaption>high</figcaption></figure></div>
+  </section>
 
   <section class="card">
     <h2>Sizes and prices</h2>

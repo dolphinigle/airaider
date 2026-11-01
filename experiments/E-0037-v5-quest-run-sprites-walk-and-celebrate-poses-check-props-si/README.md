@@ -66,6 +66,18 @@ The designer: "alternatively make the sprite 2d, eg one big splash art at left, 
 
 Poses come out about 400 px tall at 2048x1024 and the splash spans the full height. At equal figure scale the 2048x1024 grid matches the four-figure sheet or beats it (`samples/run3-closeup-idle-baseline-vs-row-vs-grid.jpg`). 1536 is narrow for wide poses; 2560 is pricier and its pink background tints the shading. Every grid sheet cut cleanly.
 
+## Run 4: the working pose, and low vs medium vs high
+
+The designer: "instead of downed pose, the last pose should be a WORKING pose i think. eg pick their strongest non battle skill (eg doctoring) then picture them doing that. grid looks best yea, for the size pls pick which one seems the best. then try with medium and high once so we can see". Claude picked 2048x1024. `node gen2.mjs gridw 2048x1024 <tag> low|medium|high` (the sixth pose: smithing at an anvil, Varg's best work skill). `cut.py grid <sheet> <prefix> work`.
+
+| Quality | Cost |
+|---|---|
+| low | $0.0061 |
+| medium | $0.0375 |
+| high | $0.1437 |
+
+The working pose drew cleanly at every quality (the anvil cuts with its cell). Low stays close: high has cleaner lines and finer detail (fur, chain), medium sits between. Samples: `samples/run4-closeup-low-medium-high.jpg`, `samples/run4-grid-working-pose-low.jpg`. D-0209 keeps game images at low; medium and high were the designer's look.
+
 ## Next
 
 Optional. The follow-up it suggests.

@@ -24,7 +24,7 @@ kind, src, pre = sys.argv[1:4]
 a = np.asarray(Image.open(src).convert('RGB')).astype(np.int32)
 rgba = key(a); mask = rgba[..., 3] > 40
 if kind == 'grid':   # splash in the left third; six poses in a 3x2 grid on the right (run 3)
-    H, W = mask.shape; names = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'down']
+    H, W = mask.shape; names = ['idle', 'walk', 'attack', 'hurt', 'celebrate', sys.argv[4] if len(sys.argv) > 4 else 'down']
     l, k = ndimage.label(mask, np.ones((3, 3))); cells = {n: np.zeros_like(mask) for n in ['splash'] + names}
     for j, sl in enumerate(ndimage.find_objects(l), 1):
         cy, cx = ndimage.center_of_mass(l == j)

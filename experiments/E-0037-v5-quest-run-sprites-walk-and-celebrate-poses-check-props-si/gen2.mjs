@@ -48,6 +48,9 @@ Bottom row, left to right: 4 hurt, flinching back from a blow from the right; 5 
 All six sprites share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
 ${STYLE}
 Background: plain flat solid magenta (#FF00FF); the image holds only the seven figures and the splash's effects.`;
+// run 4 (designer, 2026-11-02: "instead of downed pose, the last pose should be a WORKING pose i think. eg pick their strongest non battle skill (eg doctoring) then picture them doing that"): the wolf's best work skill is Smithing
+const GRIDW = GRID.replace('5 celebrate, cheering in victory with the weapon raised high; 6 down, kneeling on one knee, beaten and exhausted.',
+  '5 celebrate, cheering in victory with the weapon raised high; 6 working at his trade, smithing: hammering a glowing blade on a small anvil, side view facing right.').replace('the seven figures', 'the seven figures, the anvil');
 const [kind, a1, a2, a3] = process.argv.slice(2);
 let r, tag, size;
 if (kind === 'extra') {
@@ -59,7 +62,7 @@ if (kind === 'extra') {
 } else {
   [size, tag] = [a1, a2];
   r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-    body: JSON.stringify({ model: 'gpt-image-2', prompt: kind === 'four' ? FOUR : kind === 'grid' ? GRID : SIX, size, quality: 'low', n: 1 }) });
+    body: JSON.stringify({ model: 'gpt-image-2', prompt: kind === 'four' ? FOUR : kind === 'grid' ? GRID : kind === 'gridw' ? GRIDW : SIX, size, quality: a3 || 'low', n: 1 }) });
 }
 const j = await r.json();
 if (!j.data) { console.error('FAIL', tag, r.status, JSON.stringify(j).slice(0, 400)); process.exit(1); }
