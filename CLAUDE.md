@@ -17,6 +17,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `node tools/rec.mjs decision|experiment "Title"` numbers new records; `node tools/rec.mjs check` before committing.
 
 ## Working style
+- **Compaction (no amnesia).** When the designer says "ready to compact", first write the live state to `docs/NOW.md` (task in flight, open questions, next step, files and decision IDs in play) and commit it; then reply "ready". After a compaction (a summary opens the context), before acting: re-read `docs/NOW.md` and every decision, design or experiment file the summary names, then state the current task and next step in one line. Facts missing from the summary are read from files, never guessed.
 - **Be terse. Save tokens.** Short answers, minimal preamble, no recap of what you just did.
 - **Principles, not instance-patches.** In prompts and code alike, fix the class, never bolt on the specific example that failed. Examples are sticky, and instance-patches are brittle.
 - **Positive instructions, no ban lists.** Say what to do; steer voice with samples.
