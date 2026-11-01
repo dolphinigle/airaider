@@ -742,6 +742,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **One relic slot per non-Prestige building** (designer, 2026-11-01, on Claude's workshop tiers with a relic slot every other tier: "im starting to dislike the relic system. it feels micro managey", then on Claude's options (no relics in production, simpler matching, auto-placement): "i feel we should standardize it. For example, make every non prestige buildings have exactly one relic slot unlocked at certain tier."). Every building outside Prestige has exactly one relic slot, opened at a set tier. The Prestige buildings keep their relic-heavy designs.
 
+**Relic slots take any relic; Type and subtype are wants** (designer, 2026-11-01, on Claude's one Type per building group: "i feel we shouldnt restrict by type. the \"type\" or \"subtype\" should be a want"). A relic slot has no required Type: any relic fits, and a matching Type or subtype only raises its bonus, like the other wants. This changes D-0299's "a slot requires Types and wants qualities" (Claude's reading: for every relic slot, Prestige buildings included; to be confirmed).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

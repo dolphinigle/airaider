@@ -387,6 +387,8 @@ Claude's draft, for the designer's ruling:
 
 **Gruel needs a cook, and that is fine** (designer, 2026-11-01, on Claude's note that Keep tier 1's gruel waits for a Kitchen and a cook (Cooking is specific): "yes because captive is already \"late game\""). Captives arrive late, by when the Kitchen stands.
 
+**Relic slots take any relic; Type and subtype are wants** (designer, 2026-11-01, on Claude's one Type per building group: "i feel we shouldnt restrict by type. the \"type\" or \"subtype\" should be a want"). A relic slot has no required Type: any relic fits, and a matching Type or subtype only raises its bonus, like the other wants. Recorded in D-0300; it changes this record's "a slot requires Types and wants qualities" (Claude's reading: for every relic slot, Prestige buildings included; to be confirmed).
+
 ## Consequences
 
 - Open: item seeds per Type (subtypes now cover much of it); Terror's goods per dread (the lists above are a first draft); each building's Fixed/Asked slot table (with the building design); captive rerolls (eventually); traits for mercs and captives (D-0298).
