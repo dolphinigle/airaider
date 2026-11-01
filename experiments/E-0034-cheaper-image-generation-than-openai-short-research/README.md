@@ -20,7 +20,7 @@ Two web searches plus Claude's prior knowledge (marked). Nothing generated.
 
 ## Result
 
-- **AI Roguelite** runs Stable Diffusion locally, on the player's own GPU (a Steam bug thread shows a local `stable_diffusion_server.py` making 512×512 images in 16–20 s). That is why its images are "infinite": the player pays in GPU time. It needs a capable GPU and a fallback for players without one.
+- **AI Roguelite** (corrected after the designer: "it no longer runs stable diffusion on player gpu"): its Steam page says images come "from either your GPU or the cloud", and its system requirements are a GPU for local models "OR basic internet connection". It works out of the box on a free cloud image service (Wombo, per an older Steam post). Other listed sources are Stable Horde (free, crowdsourced volunteer GPUs) and local Stable Diffusion. An optional monthly subscription buys pricier LLMs and image services. So "infinite images for $3" is free or cheap cloud services, mostly open-weight models; local generation is only an option. (Claude first said it ran locally, from an old bug thread; that was wrong.)
 - **Hosted open-weight models** (search, third-party numbers, conflicting):
   - FLUX.1 schnell: about $0.002–0.003 an image on fal.ai, Together and Replicate.
   - Runware: about $0.0006 an image for low-tier open models (unconfirmed on Runware's own page).
@@ -38,11 +38,13 @@ Two web searches plus Claude's prior knowledge (marked). Nothing generated.
 
 ## Verdict
 
-Cheaper options exist: hosted open-weight models at about $0.0006–0.003 an image, or free with local generation. Anime and furry checkpoints likely fit the style better than GPT. Not for v5. Later: a small blind test (one prompt, 3–4 services, style target E-0033 run 4) before choosing.
+Cheaper options exist: hosted open-weight models at about $0.0006–0.003 an image, or free through crowdsourced or free cloud services (Stable Horde, Wombo; AI Roguelite's route). Anime and furry checkpoints likely fit the style better than GPT. Not for v5. Later: a small blind test (one prompt, 3–4 services, style target E-0033 run 4) before choosing.
 
 ## Sources
 
-- https://steamcommunity.com/app/1889620/discussions/0/3383914261419531193
+- https://store.steampowered.com/app/1889620/AI_Roguelite/
+- https://steamcommunity.com/app/1889620/discussions/0/4140563711248674328/
+- https://en.everybodywiki.com/AI_Roguelite
 - https://dev.to/techsifted/flux-ai-pricing-2026-api-costs-hosted-platform-rates-and-free-options-1ol1
 - https://pricepertoken.com/image/model/black-forest-labs-flux-schnell
 - https://flowith.io/blog/flux-2-pro-pricing-2026-dev-vs-pro-vs-schnell-api
