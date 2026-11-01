@@ -877,6 +877,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Unlock order follows first use** (designer, 2026-11-01, on Claude's review that the Pasture, Mine, Workshop, Alchemy Lab, Kitchen and the Smithy's iron do nothing at tier 1 and the magic workshops' inputs are tier 3–4: \"(1) agree but thats basically just a prestige research \"tree\" unlock sequence or something. same for magic workshops.\"). A building comes in the research sequence around the tier its output is first used: the Pasture, Mine, Workshop, Alchemy Lab and Kitchen around tier 2, iron production around tier 3, the magic workshops around tier 4. This is the research tree's order, not a new rule.
 
+**Production cards: one starting good, the rest yield upgrades; no math in design** (designer, 2026-11-01, on Claude's production cards: \"the \"better workers\" thing dont do that. its balancer job not yours. remove. same as any math related thing. it should be balancer job later. each new resource is a \"yeld\" upgrade right? for example farm starts with vegetable then can buy upgrade to do flax, correct?. the \"upgrade unlocks new stuffs\" thing pls remove. my concern is the same structure as the other buildings, i.e., workers names, then things to consume, if any, and special efecgs\"). Each production building starts with one good; every other good is a yield (or recipe) upgrade. Cards show the same structure as the other buildings: the Job, the goods consumed (toggles), and special effects. Formulas and worker math belong to the balancer, not the design cards.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

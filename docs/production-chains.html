@@ -333,29 +333,29 @@ const BUILDINGS = [
     ["Guild Hall", "settled", job("Steward", "Leadership", 1), [], "",
       [["t", "Carpets", 2, ["linen"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Sweetmeats", 4, ["sweets"]]], "quests completed", ""],
   ]],
-  ["Gatherers", "Uncapped output: unlimited Job slots, bought from the start. Claude's draft: each yield and toggle is its own upgrade, at the tier its goods are first needed.", [
-    ["Farm", "draft", job("Farmer", "Nature", 0), ["vegetables", "flax"], "Unlocks around tier 1.",
-      [["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["lightning essence"]]], "", ""],
-    ["Pasture", "draft", job("Herder", "Animal Handling", 0), ["milk", "meat", "hides"], "Unlocks around tier 2. Animals eat vegetables or grain.",
-      [["t", "Troughs", 2, ["water"]], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["t", "Fattening", 3, ["grain"]], ["y", "beasts", 4], ["t", "Salt Lick", 4, ["salt"]]], "", "Honey from flowers; beasts from cages + meat."],
+  ["Gatherers", "Unlimited Job slots. Each starts with one good; every other good is a yield upgrade, at the tier it is first needed.", [
+    ["Farm", "draft", job("Farmer", "Nature", 0), ["vegetables"], "Unlocks around tier 1.",
+      [["y", "flax", 1], ["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["lightning essence"]]], "", ""],
+    ["Pasture", "draft", job("Herder", "Animal Handling", 0), ["milk"], "Unlocks around tier 2. Animals eat vegetables or grain.",
+      [["y", "meat", 2], ["y", "hides", 2], ["t", "Troughs", 2, ["water"]], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["t", "Fattening", 3, ["grain"]], ["y", "beasts", 4], ["t", "Salt Lick", 4, ["salt"]]], "", "Honey from flowers; beasts from cages + meat."],
     ["Hunter's Lodge", "draft", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
       [["y", "meat", 2], ["y", "hides", 2], ["y", "fish", 2], ["t", "Nets", 2, ["rope"]], ["t", "Iron Traps", 3, ["iron"]], ["t", "Provisions", 4, ["meal"]]], "", ""],
-    ["Work Yard", "draft", job("Laborer", "Athletics", 0), ["wood", "water"], "Unlocks around tier 1.",
-      [["t", "Hot Rations", 2, ["gruel"]], ["y", "sand", 3], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Ale Rations", 4, ["beer"]]], "", ""],
+    ["Work Yard", "draft", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
+      [["y", "water", 1], ["t", "Hot Rations", 2, ["gruel"]], ["y", "sand", 3], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Ale Rations", 4, ["beer"]]], "", ""],
     ["Mine", "draft", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["t", "Pit Props", 2, ["wood"]], ["y", "iron ore", 3], ["t", "Lamps", 3, ["oil"]], ["y", "stones", 4], ["y", "salt", 4], ["y", "gems", 4], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Uncapped output: unlimited Job slots. Claude's draft: each recipe and toggle is its own upgrade. Tools are the general productivity sink. The five magic workshops (one per magic, split from the Magic Workshop) each make one endgame good, start at tier 2, and are thin on purpose; their toggles are not designed yet.", [
-    ["Workshop", "draft", job("Carpenter", "Crafting", 0), ["rope", "woodenware", "splints", "games", "parchment"], "Unlocks around tier 2.",
-      [["t", "Varnish", 2, ["oil"]], ["y", "practice weapons", 3], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic, split from the Magic Workshop) each make one endgame good, start at tier 2, and are thin on purpose; their toggles are not designed yet.", [
+    ["Workshop", "draft", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
+      [["y", "rope", 2], ["y", "splints", 2], ["y", "games", 2], ["y", "parchment", 2], ["t", "Varnish", 2, ["oil"]], ["y", "practice weapons", 3], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "draft", job("Tailor", "Crafting", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "towels", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["t", "Fulling", 2, ["soap"]], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["t", "Beeswax Thread", 3, ["honey"]], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "draft", job("Smith", "Smithing", 0), [], "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["t", "Coal Fire", 3, ["coal"]], ["t", "Quenching Oil", 3, ["oil"]], ["y", "jewelry", 4], ["t", "Whetstones", 4, ["stones"]]], "", ""],
-    ["Alchemy Lab", "draft", job("Alchemist", "Alchemy", 0), ["oil", "soap", "salve"], "Unlocks around tier 2.",
-      [["t", "Clean Water", 2, ["water"]], ["y", "spirits", 3], ["y", "potion", 3], ["t", "Coal Burner", 3, ["coal"]], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Glassware", 4, ["glassware"]]], "", ""],
-    ["Kitchen", "draft", job("Cook", "Cooking", 0), ["gruel", "juice"], "Unlocks around tier 2.",
-      [["t", "Firewood", 2, ["wood"]], ["y", "bread", 3], ["y", "dairy products", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["t", "Iron Pots", 3, ["iron tools"]], ["y", "fine meal", 4], ["y", "sweets", 4], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
+    ["Alchemy Lab", "draft", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
+      [["y", "soap", 2], ["y", "salve", 2], ["t", "Clean Water", 2, ["water"]], ["y", "spirits", 3], ["y", "potion", 3], ["t", "Coal Burner", 3, ["coal"]], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Glassware", 4, ["glassware"]]], "", ""],
+    ["Kitchen", "draft", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
+      [["y", "juice", 2], ["t", "Firewood", 2, ["wood"]], ["y", "bread", 3], ["y", "dairy products", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["t", "Iron Pots", 3, ["iron tools"]], ["y", "fine meal", 4], ["y", "sweets", 4], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Icehouse", "draft", job("Ice-binder", "Frost magic", 0), ["frost essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
     ["Shrine", "draft", job("Priest", "Holy magic", 0), ["holy essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
     ["Ritual Site", "draft", job("Warlock", "Dark magic", 0), ["dark essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
@@ -376,7 +376,7 @@ const BUILDINGS = [
     needCard("Captives' Yard", "Keep", null),
     needCard("Torture Chamber", "Discipline", job("Captive master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods. The name is for now."),
   ]],
-  ["Quest and other", "Effectiveness E is one number per building; output = E × workforce (Σ W of the staffed slots), or E alone without a Job. Here output raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9).", [
+  ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9).", [
     ["War Room", "draft", null, [], "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption.", [["s", "Reward targeting (pick gold, relic, captive or material)", 2]], "", "Scouting by region is after v5."],
     ["Inn", "draft", job("Recruiter", "Leadership", 1), [], "Recruits each week. Output raises their quality, not their number.", [["t", "Hearth", 2, ["wood"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Fine Rooms", 4, ["fine meal"]]], "", ""],
     ["Training Ground", "draft", [job("Trainer", "Leadership", 1), job("Trainee", "any merc", 2)], [], "XP for the mercs in the Trainee Job; the trainers' output sets how much.", [["s", "Trainee slot 2", 2], ["t", "Manuals", 2, ["parchment"]], ["t", "Armed Drills", 3, ["practice weapons"]], ["t", "Steel Drills", 4, ["steel tools"]]], "", ""],
@@ -528,7 +528,7 @@ const bpane = document.getElementById("tab-buildings");
 const count = s => allB.filter(b => b[1] === s).length;
 const bviol = [];
 bpane.append(el("div", "stats", `<span><b>${allB.length}</b> buildings</span>` + Object.entries(STATUS).map(([s, [l]]) => `<span><b>${count(s)}</b> ${l.toLowerCase()}</span>`).join("")));
-bpane.append(el("p", "gnote", "Each building is a card (D-0303). <b>Build</b> unlocks its Job (the first slot comes with the building; every further slot is an upgrade, up to the max; unlimited Jobs can buy slots from the start) and its base output. <b>Every other unlock is its own upgrade</b>, at the tier it opens: yields and recipes, toggles (consume a good weekly for more output; none at tier 1; a tier-N toggle uses goods of tier N or lower) and special effects. Each building also has one effectiveness-only upgrade per tier, not listed (the balancer sets amounts and costs). <b>Relics:</b> one slot per building, opened for all by one upgrade at tier 2; one per merc room and captive cell; Type and qualities are wants. <b>Theme</b> sets the Job's title, flavor, wanted traits and relic Style. <b>Output</b> = Σ workers [W × (1 + worker mods)] × (1 + building mods) (D-0302). Tier 5 is after v5. Click a good to trace it in the Goods tab."));
+bpane.append(el("p", "gnote", "Each building is a card (D-0303). <b>Build</b> unlocks its Job (the first slot comes with the building; every further slot is an upgrade, up to the max; unlimited Jobs can buy slots from the start) and its base output. <b>Every other unlock is its own upgrade</b>, at the tier it opens: yields and recipes, toggles (consume a good weekly for more output; none at tier 1; a tier-N toggle uses goods of tier N or lower) and special effects. Each building also has one effectiveness-only upgrade per tier, not listed (the balancer sets amounts and costs). <b>Relics:</b> one slot per building, opened for all by one upgrade at tier 2; one per merc room and captive cell; Type and qualities are wants. <b>Theme</b> sets the Job's title, flavor, wanted traits and relic Style. Tier 5 is after v5. Click a good to trace it in the Goods tab."));
 const goodChip = g => { if (!goods.has(g)) missing.add(g); return chip(g); };
 BUILDINGS.forEach(([group, gnote, list]) => {
   const s = el("section"); s.style.cssText = "display:grid;gap:10px"; s.append(el("h2", "", esc(group)), el("p", "gnote", esc(gnote)));
