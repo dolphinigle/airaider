@@ -35,7 +35,7 @@ Claude's draft, for the designer's ruling. All prices are the balancer's to tune
 
 **The draft scored** (D-0296's 3 abilities, with the no-"twice" replacements): 33 of 42 on budget before the review (old 20%/s scale). Over: Sweep 24%/s, Impale 25, Sidestep Kick 24. Under: Shield Wall 10.6, Rally 11.4, Bulwark 13.4, Consecrate 13.6, Inferno 15, Frost Nova 16.2. The support and area-token abilities fall short most, as E-0029 found; a fix raises their numbers, not their parts (v4's rule).
 
-After the review (D-0296) all 44 abilities sit at 90–105%/s.
+After the review (D-0296) all 44 abilities sit at 90–105%/s. **Approved** (designer, 2026-11-01: "ok looks good. you can save and record."). The rules are approved; the prices stay the balancer's.
 
 ## Consequences
 

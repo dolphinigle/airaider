@@ -156,9 +156,9 @@ Claude's notes: every skill now has at least two shapes, so two mercs with the s
 - **Defensive effects are permanent and small:** Shield Wall becomes 80%/s plus permanently 10% less damage taken; Sidestep Kick a permanent +10% dodge. Claude applied the same to Parry (the class, not the instance). **Permanent means fixed** (designer, 2026-11-01: "guarding attack just be clear, the permanent is NOT per hit. its like 10% less hit, permanent, from the first second, and never change all the prmeannet stuffs are like that"): a permanent effect is on from the fight's first second and never stacks or changes; using the ability adds nothing to it. **It is a passive** (designer: "its basically a PASSIVE skill"): an ability can carry a passive, as a skill can (Unarmed's dodge), priced the same way.
 - **Hex:** the foe can't heal for 3s, nothing else. **Drain Life:** Strength on the merc or an ally instead of the heal.
 - **Animal Companion has five abilities**, generic, including a buffing one, a debuffing one and random hits ("a random enemy x times hit"). This answers the open question above: **random multi-hits stay**, since each hit picks its own foe; "twice" means repeated hits on the same target.
-- The full set, fixed to D-0306's budget (every ability 90–105%/s), is on the abilities page (docs/battle-abilities.html).
+- The full set, fixed to D-0306's budget (every ability 90–105%/s), is on the abilities page (docs/battle-abilities.html). **Approved** (designer, 2026-11-01: "ok looks good. you can save and record.").
 
 ## Consequences
 
 - Five damage types make 15 type battle mods (Weak, Resistant and Immune to each, D-0295), and 4 conversion targets for each ability (D-0294).
-- Open: the designer's review of the 3-ability draft. Later (designer: combat isn't v5's main focus): more tokens, the support skills and the cut ones.
+- The 3-ability draft is reviewed and approved (2026-11-01). Later (designer: combat isn't v5's main focus): more tokens, the support skills and the cut ones.
