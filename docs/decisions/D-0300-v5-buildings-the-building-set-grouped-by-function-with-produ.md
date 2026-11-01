@@ -925,6 +925,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Magic workshops have no toggles or upgrades** (designer, 2026-11-01, on Claude's draft toggles: \"i think just remove the consumes / upgrades for this. its a late game bulding that exclusively T4 goods only right?\"). The five magic workshops are late-game buildings that make tier-4 goods only: an unlimited Job on their magic skill, their essence, and nothing else (the Laboratory also keeps its strong fertilizer recipe, ruled earlier). Job names, Claude's (editable): Frostbinder (Icehouse), Priest (Shrine), Occultist (Ritual Site), Pyromancer (Incinerator), Artificer (Laboratory). Toggle names anywhere stay editable (designer: \"toggle name is whatever to edit\").
 
+**The Comfort ladder is obsolete** (designer, 2026-11-01: \"comfort ladder is obsoolete i think? verify, then if so remove.\"). Claude verified it: Comfort is Morale (D-0298); the ladder's steps are the need tiers (each enough for Lv 9/14/18/20); new needs and goods unlock through Prestige, Anno-style. The item is removed from NOW.md, and D-0291's open \"Comfort ladder\" is answered here.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
