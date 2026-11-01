@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does v4's sprite method on gpt-image-1-mini at low give readable foe placeholders at about $0.001 a sprite?
 verdict: Yes. About $0.004 a sheet (three poses), readable Darkest Dungeon-style placeholders; ask for small figures or a sword crosses panels.
-decisions: [D-0310]
+decisions: [D-0310, D-0311]
 commit:
 ---
 
@@ -24,6 +24,8 @@ D-0310 gives each foe family one normal and one boss sprite sheet. The designer 
 - **Quality:** readable placeholders in the art style. The skeleton and the lich king read at a glance (`samples/montage.png`).
 - **First skeleton sheet:** the attack's sword crossed into the next panel, and the split leaked it into the hurt pose. Asking for "small, about two thirds of the panel's height" fixed it (a class fix in the prompt, kept in `sheet.mjs`).
 - **Small drift:** the skeleton drops its shield in the attack pose, and the lich drops its staff. That's fine for placeholders.
+
+**Run 2 (art style changed, D-0311):** the style line was rewritten to the designer's Live A Hero-like reference, in plain words. Sheets: `undead` and `humanoid` (a wolfkin raider), 2 calls, about 410 in and 400 out tokens each, about $0.008. Both read: bright, cel-shaded, and the wolfkin looks right. Low quality is rougher than the reference, which is fine for placeholders. Run 1's Darkest Dungeon sprites are in `samples/run1-darkest-dungeon/`; the whole experiment cost about $0.02.
 
 ## Verdict
 

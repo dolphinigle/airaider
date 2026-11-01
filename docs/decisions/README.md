@@ -317,4 +317,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0308](D-0308-v5-acceptance-pass-the-digest-s-28-drafts-ruled-d-0289-to-d-.md) | v5 acceptance pass: the digest's 28 drafts ruled; D-0289 to D-0307 accepted | accepted | designer | 2026-11-01 |
 | [D-0309](D-0309-v5-gap-check-open-ended-goal-claude-s-opening-foes-designed-.md) | v5 gap check: open-ended goal, Claude's opening, foes designed next, base grid in v5, AI calls as in v4 | proposed | designer | 2026-11-01 |
 | [D-0310](D-0310-v5-foes-a-quest-s-family-sets-weak-and-resist-its-traits-are.md) | v5 foes: a quest's family sets Weak and Resist, its traits are dealt battle mods, the AI names foes and picks from deals | accepted | designer | 2026-11-01 |
+| [D-0311](D-0311-v5-art-style-is-live-a-hero-like-bright-cel-shaded-anime-wit.md) | v5 art style is Live A Hero-like: bright cel-shaded anime with attractive kemono-friendly characters; captives stay v4-style tickets | accepted | designer | 2026-11-01 |
 <!-- index:end -->

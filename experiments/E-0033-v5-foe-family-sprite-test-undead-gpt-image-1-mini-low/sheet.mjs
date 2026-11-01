@@ -1,4 +1,4 @@
-// E-0033: v5 foe family sprites, one normal and one boss sheet per family (D-0310), on gpt-image-1-mini low (D-0209).
+// E-0033 (run 2: art style changed to the designer's Live A Hero-like reference; run 1 was Darkest Dungeon): v5 foe family sprites, one normal and one boss sheet per family (D-0310), on gpt-image-1-mini low (D-0209).
 // v4's sprite method (D-0210): one prompt, three dictated poses, magenta background, cut apart by v4/tools/sprites/split.py.
 //   node sheet.mjs <key[,key…]>   → raw/<key>-sheet.png, samples/<key>-idle|attack|hurt.png; prints the API's usage and cost
 import fs from 'node:fs';
@@ -13,6 +13,9 @@ const fguard = 'braced against the impact from the right, knees bent, leaning sl
 
 // drawn facing right like v4's sheets; the game mirrors foes
 const FOE = {
+  'humanoid': { who: 'a handsome muscular wolfkin raider with grey fur, a wolf head, sharp confident grin, leather harness and fur-trimmed shoulder guard, wielding a curved sabre',
+    attack: 'lunging forward to the right, slashing the curved sabre out ahead with motion streaks, fangs bared',
+    defend: `the sabre held up horizontally in front of the face as a guard, ${fguard}` },
   'undead': { who: 'a gaunt skeleton warrior in rusted chainmail scraps with a notched sword and a cracked round shield, faint cold glow in its eye sockets',
     attack: 'lunging forward to the right, slashing the notched sword out ahead with motion streaks',
     defend: `the cracked round shield raised in front of the skull, sword held low behind it, ${fguard}` },
@@ -23,7 +26,7 @@ const FOE = {
 
 async function one(key) {
   const m = FOE[key];
-  const prompt = `A character pose sheet for a 2D side-view turn-based dungeon RPG, in the art style of Darkest Dungeon: heavy black ink outlines, gothic hand-painted look, muted desaturated colors, deep shadows, grim mood. The picture is split into three equal side-by-side panels by two thin straight vertical pure white lines running the full height; no other lines, no frames or borders around the panels or the picture. The SAME character is drawn once in each panel, identical design in all three (same face, armor, clothing, colors, weapon, proportions and scale), all facing right, whole body visible head to feet, feet on the same baseline. Each figure stays completely inside its own panel with a margin of magenta all around it; weapons, streaks and sparks stop short of the panel lines and never cross them; draw the character small, about two thirds of the panel's height, so the widest pose (the attack) fits its panel with room to spare, and use that same scale in all three panels. The character: ${m.who}.
+  const prompt = `A character pose sheet for a 2D side-view turn-based dungeon RPG, in the art style of a modern Japanese mobile gacha RPG with kemono characters: clean confident lineart, bright saturated colors, soft cel shading, attractive stylish characters with strong heroic anatomy and expressive faces, polished and vibrant. The picture is split into three equal side-by-side panels by two thin straight vertical pure white lines running the full height; no other lines, no frames or borders around the panels or the picture. The SAME character is drawn once in each panel, identical design in all three (same face, armor, clothing, colors, weapon, proportions and scale), all facing right, whole body visible head to feet, feet on the same baseline. Each figure stays completely inside its own panel with a margin of magenta all around it; weapons, streaks and sparks stop short of the panel lines and never cross them; draw the character small, about two thirds of the panel's height, so the widest pose (the attack) fits its panel with room to spare, and use that same scale in all three panels. The character: ${m.who}.
 LEFT panel, IDLE: standing in a ready combat stance, weapon held ready.
 MIDDLE panel, ATTACK: ${m.attack}.
 RIGHT panel, DEFEND: ${m.defend}.
