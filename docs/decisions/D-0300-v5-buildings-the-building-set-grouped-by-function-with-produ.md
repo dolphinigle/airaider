@@ -847,6 +847,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Each dread is double a merc need** (designer, 2026-11-01, on Claude's question whether Keep's 5–6 goods per tier should be trimmed: \"we want this to be \"double\" the size of merc stuffs because it should give double the terror, since captives only have two need as opposted to merc 6\"). A dread has about twice a merc need's goods per tier and gives twice the Terror, since captives have two dreads to the mercs' six needs.
 
+**Jewelry from gems + dye** (designer, 2026-11-01: \"jewelery should be gems + dye btw\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
