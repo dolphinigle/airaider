@@ -2,11 +2,11 @@
 id: E-0036
 title: v5 base grid building images: top-down RimWorld-like rooms on gpt-image-2 low
 date: 2026-11-01
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one cheap gpt-image-2 low call draw a usable top-down RimWorld-like building tile for the base grid, and what does it cost?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes. One gpt-image-2 low call at 1024x1024 draws a building at its four tiers as a 2x2 RimWorld-like sheet, about $0.008 a building.
+decisions: [D-0317]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -48,8 +48,5 @@ Both sheets hold four clean ~500x500 panels with the same footprint, door and la
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+A building's four tiers fit in one 2x2 call at 1024x1024 for about $0.008, with a stable footprint and a readable progression; the designer: "ok good enough". Square sizes cost more output tokens than wide ones (171–196 vs about 100), so the cost does not follow the pixel count. Accepted as D-0317.
 
-## Next
-
-Optional. The follow-up it suggests.

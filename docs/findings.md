@@ -74,6 +74,7 @@ Rules:
 - **Character appeal in gpt-image-1-mini comes from the prompt and the format, not the quality setting.** A single-figure splash (body type, outfit and pose spelled out) at medium, about $0.013, gets close to the Live A Hero reference; three small side-view poses can't (E-0033)
 - **gpt-image-2 at low on its smallest size (640x1024; mini allows only 1024+) draws polished cel-shaded anime splashes and three-pose sprite sheets for about $0.004, better than gpt-image-1-mini at high ($0.034).** Name the style precisely: crisp lineart, flat color blocks, hard-edged cel shadows (E-0035)
 - **One gpt-image-2 low call at 1536x640 draws a character's splash plus its three battle poses for about $0.004, more consistent than two calls; the splash comes out smaller (about 500x640)** (E-0035)
+- **One gpt-image-2 low call draws a building at four upgrade tiers.** A 2x2 sheet at 1024x1024 (about $0.008) keeps the footprint and layout when the prompt names the main pieces' positions and says each tier keeps and upgrades the last; square sizes cost more output tokens (171-196) than wide ones (about 100), so price each size (E-0036)
 
 ## Doesn't work
 
