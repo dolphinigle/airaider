@@ -731,6 +731,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Materials, captives and relics: quests and the Market only** (designer, 2026-11-01, on Claude's quest-only with no home jobs, since they sell: "yea the three maybe can just use the merchant as where to \"buy\" them."). No home job makes material, captive or relic tickets; the Market sells them for gold (a sink). Recruit tickets come from the Recruiting Hall and quests. Claude's note for Balance: a bought ticket costs more than its expected sale, or buying and selling loops gold.
 
+**The Market is staffed; housing has no worker; the Recruiting Hall becomes the Inn** (designer, 2026-11-01, on Claude's open points: "yes market should be staffed if u want the recruits/etc. yes dormitory/captive quarters run with no workers. maybe change recruiting hall to inn? recruiting hall feels weird."):
+- **The Market needs a worker** (Negotiation) to offer tickets for sale. Claude's reading: it sells recruit tickets too, beside material, captive and relic tickets. Open: whether selling relics, captives and gear needs the worker too.
+- **The Dormitory and the Captive Quarters run with no worker.**
+- **The Recruiting Hall is renamed the Inn** (Leadership): its workers end each week with recruit tickets.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

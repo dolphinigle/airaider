@@ -349,10 +349,10 @@ const BUILDINGS = [
     ["Infirmary", "Medicine · Doctor", "partial", [null, K(["Infirmary", []]), K(["Surgery", ["iron tools"]]), K(["Prosthetics", ["steel tools"]])], "Also heals injuries."],
     ["Common Room", "Entertainment · Performance", "partial", [K(["Common Room", []]), K(["Den", []]), K(["Brawling Cage", ["bandages"]]), K(["Theatre", ["fine clothes"]], ["Magicians", []])],
       "Claude's draft, not ruled: the Den, Brawling Cage and Theatre as its upgrades."],
-    ["Dormitory", "—", "partial", [], "Ruled: holds rooms, each with its own requirements; never themed; upgrades add amenities (a bathroom) or relic slots (AI-picked Type)."],
+    ["Dormitory", "no worker", "partial", [], "Ruled: no worker; holds rooms, each with its own requirements; never themed; upgrades add amenities (a bathroom) or relic slots (AI-picked Type)."],
   ]],
   ["Captives", "The captives' two dreads (D-0299), each dread tier twice as wide as a Morale tier, and their housing.", [
-    ["Captive Quarters", "housing", "todo", [], "The captives' prison cells (designer). Claude's draft: no worker, like the Dormitory."],
+    ["Captive Quarters", "housing · no worker", "todo", [], "The captives' prison cells. Runs with no worker, like the Dormitory."],
     ["Captives' Yard", "Keep · Intimidation", "partial", [null, K(["Captives' Yard", []]), K(["Yard bath", ["wood"]])], "The captives' common room, a building of its own (designer). Keep's goods are in the Goods tab."],
     ["Torture Chamber", "Discipline · Intimidation", "partial", [K(["Captive master (merc, Intimidation)", []], ["rope", ["rope"]]),
       K(["upgrade", []], ["relic slot", []], ["iron", ["iron"]], ["meat", ["meat"]], ["hides", ["hides"]]),
@@ -362,10 +362,10 @@ const BUILDINGS = [
   ]],
   ["Quest and other", "The list is ruled (D-0300, 2026-11-01); tiers to design. Tickets (one system for recruits, captives, relics and materials; to be renamed) and gear are designed later (NOW item 9).", [
     ["War Room", "no worker", "todo", [], "Quests are centralized here: upgrades target quest rewards and unlock harder quests. Unstaffed (the designer's lean). Scouting by region is after v5. Claude's idea: rescue and insurance upgrades."],
-    ["Recruiting Hall", "Leadership", "todo", [], "Each staffed week ends with recruit tickets; quests bring them too. Recruits never sell."],
+    ["Inn", "Leadership", "todo", [], "Renamed from the Recruiting Hall. Each staffed week ends with recruit tickets; quests and the Market bring them too. Recruits never sell."],
     ["Training Ground", "Leadership", "todo", [], "Catch-up for new recruits. Leadership is thin: give it more slots."],
     ["Training Pit", "Intimidation", "todo", [], "The captives' training ground (needed; the name is Claude's draft)."],
-    ["Market", "Negotiation", "todo", [], "Buying and selling, with its own upgrades. Sells material, captive and relic tickets (a gold sink; no home job makes them); buys relics, captives and gear. Open: staffed (Claude: a trader; closed without one)."],
+    ["Market", "Negotiation", "todo", [], "Buying and selling, with its own upgrades. Staffed: its trader offers tickets for gold (recruits, materials, captives, relics; a gold sink; no home job makes the last three); buys relics, captives and gear. Open: whether selling needs the trader too."],
     ["Forge", "Smithing · Tailoring · Crafting", "todo", [], "Forges merc gear from a material ticket alone; the gear is equipped or sold. Claude's draft: the worker's skill follows the material."],
   ]],
 ];
@@ -542,7 +542,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
 });
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
 [{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every building toggle consumes goods of its own tier or lower."},
- {text: "Must have a worker at tier 1 (every building but the worker-free Prestige ones); not designed yet: " + allB.filter(b => !["Museum", "Garden", "Guild Hall", "War Room", "Dormitory", "Captive Quarters"].includes(b[0]) && !(b[3][0] && b[3][0].slot && !/^relic/.test(b[3][0].slot)) && !(b[3][0] && b[3][0].known && /master|attendant/i.test(JSON.stringify(b[3][0].known)))).map(b => b[0]).join(", ") + ". Open (Claude: no worker): the Dormitory and Captive Quarters."},
+ {text: "Must have a worker at tier 1 (every building but the worker-free Prestige ones); not designed yet: " + allB.filter(b => !["Museum", "Garden", "Guild Hall", "War Room", "Dormitory", "Captive Quarters"].includes(b[0]) && !(b[3][0] && b[3][0].slot && !/^relic/.test(b[3][0].slot)) && !(b[3][0] && b[3][0].known && /master|attendant/i.test(JSON.stringify(b[3][0].known)))).map(b => b[0]).join(", ") + ". No worker by ruling: the Dormitory and Captive Quarters."},
  {text: `Tier 5 (postgame) is to be designed for all ${allB.length} buildings.`}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 
 function showTab(id) {
