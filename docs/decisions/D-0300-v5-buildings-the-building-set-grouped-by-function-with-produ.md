@@ -792,6 +792,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 Claude's notes: the Colosseum's bonus implies captives wear gear (to design with gear, NOW item 9); the Museum's makes every building's one relic slot count, so filling slots with good relics is a Museum playstyle.
 
+**Worker slots become Jobs** (designer, 2026-11-01: "so we also want to simplify merc/captive slots. lets call this JOBs. so library for example, unlocks the Scribe job. and then it tells how many slots it have. for example, farm unlcoks Farmer job and it has unlimited unlockable."). A building unlocks a **Job** (the Library's Scribe, the Farm's Farmer) and states how many slots it has: a set number for capped buildings (opened by its tiers), or unlimited unlockable for production buildings (the worker branch). Claude's reading: one Job per building, with one skill (to confirm).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
