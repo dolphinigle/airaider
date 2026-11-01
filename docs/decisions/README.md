@@ -329,4 +329,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0320](D-0320-v5-screens-the-ui-mock-s-15-screens-and-the-weekly-path.md) | v5 screens: the UI mock's 15 screens and the weekly path | accepted | designer | 2026-11-01 |
 | [D-0321](D-0321-v5-balance-principles-progress-every-turn-xp-morale-and-pres.md) | "v5 balance principles: progress every turn, XP Morale and Prestige grow together, one pegged value unit, choices over win rates, trust the RNG, iterate on paper then in code" | accepted | designer | 2026-11-02 |
 | [D-0322](D-0322-v5-build-claude-builds-v5-autonomously-in-ultracode-on-v4-s-.md) | "v5 build: Claude builds v5 autonomously in ultracode on v4's build rules, one engine with a GUI from the UI mock and a fast agent text UI, AI modes off Luna Sonnet Haiku, balanced until the designer can play" | accepted | designer | 2026-11-02 |
+| [D-0323](D-0323-v5-build-plan-stack-module-map-stages-balance-timing-and-the.md) | "v5 build plan: stack, module map, stages, balance timing and the v5-playable exit check" | accepted | claude | 2026-11-02 |
 <!-- index:end -->
