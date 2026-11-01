@@ -778,6 +778,20 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **Library:** Prestige spent. **Armory:** the average quality of the mercs' gear. **Guild Hall:** quests completed.
 - Claude's draft, for the designer's ruling: **Colosseum:** the total level of the company's captives; **Salon:** the mercs' average Morale; **Museum:** distinct relics ever found (a codex, kept after selling); **Garden:** distinct goods produced each week; **Zoo:** distinct foe types defeated (a bestiary). Soft cap: bonus = 20% of the building's maximum × x / (x + k), with k the stat's value at about week 120 (half the bonus by mid-game).
 
+**The unique Prestige bonuses, ruled** (designer, 2026-11-01, on Claude's five drafts: "colosseum bad. it should be average quality of captive gear. salon based on morale bad. museum: average quality of relics in use maybe -- empty relic slot counts as quality zero. garden: make it simple like total goods value produced or smth. salon and zoo just put nothing for now, when we do v5 and found something good we can put there."):
+
+| Building | Bonus Prestige grows with |
+|---|---|
+| Library | Prestige spent |
+| Armory | the average quality of the mercs' gear |
+| Guild Hall | quests completed |
+| Colosseum | the average quality of the captives' gear |
+| Museum | the average quality of relics in use (an empty relic slot counts as zero) |
+| Garden | the total value of goods produced |
+| Salon, Zoo | none for now (found in v5 play) |
+
+Claude's notes: the Colosseum's bonus implies captives wear gear (to design with gear, NOW item 9); the Museum's makes every building's one relic slot count, so filling slots with good relics is a Museum playstyle.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

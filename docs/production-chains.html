@@ -303,23 +303,23 @@ const PRESTIGE = {
 const T = (u, slot, tog, y) => ({u, slot, tog, y: y || []});
 const K = (...known) => ({known});
 const BUILDINGS = [
-  ["Prestige", "Capped output, so custom worker slots (designer). Exactly one relic slot each, opened by the tier-2 global upgrade like every building (Claude's reading). The relic tiers were turned into workers or plain upgrades on 2026-11-01 (Claude's draft). Tier 5 is open.", [
+  ["Prestige", "Capped output, so custom worker slots (designer). Exactly one relic slot each, opened by the tier-2 global upgrade like every building (Claude's reading). The relic tiers were turned into workers or plain upgrades on 2026-11-01 (Claude's draft). Each has a unique bonus from one company stat (designer): soft-capped, about 20% of the building's total Prestige. Tier 5 is open.", [
     ["Library", "Lore · research", "draft", [T("Reading Room", "Scribe (merc/captive)"), T("Study Alcove", "Scribe (Lore)", ["Lamplight", ["oil"]]),
-      T("Long Hall", "Scribe (Lore)", ["Copying", ["parchment"]]), T("Archive Vault", "Archivist (Lore)", ["Annals", ["ink"]])], "Worker-heavy (Lore is thin). The research building: built first; Prestige unlocks stay off until it stands (no tier or worker needed)."],
+      T("Long Hall", "Scribe (Lore)", ["Copying", ["parchment"]]), T("Archive Vault", "Archivist (Lore)", ["Annals", ["ink"]])], "Bonus: Prestige spent. Worker-heavy (Lore is thin). The research building: built first; Prestige unlocks stay off until it stands (no tier or worker needed)."],
     ["Colosseum", "Athletics · captives", "settled", [T("Sand Pit", "captive fighter"), T("Holding Cells", "captive fighter", ["Cutmen", ["bandages"]]),
-      T("Grandstand", "captive fighter", ["Armed Bouts", ["practice weapons"]]), T("Beast Pens", "", ["Beast Fights", ["beasts"]])], "Captive-heavy."],
+      T("Grandstand", "captive fighter", ["Armed Bouts", ["practice weapons"]]), T("Beast Pens", "", ["Beast Fights", ["beasts"]])], "Bonus: average quality of the captives' gear. Captive-heavy."],
     ["Salon", "Performance", "draft", [T("Parlor", "Host (merc; Performance or Negotiation)"), T("Card Room", "Courtier (merc/captive, Roguery)", ["Gaming Tables", ["games"]]),
-      T("Music Room", "Musician (merc/captive, Performance)", ["Wine Service", ["wine"]]), T("Banquet Hall", "", ["Banquet", ["fine meal"]])], "Worker-heavy. Tier 4's relic slot dropped."],
+      T("Music Room", "Musician (merc/captive, Performance)", ["Wine Service", ["wine"]]), T("Banquet Hall", "", ["Banquet", ["fine meal"]])], "Bonus: none yet. Worker-heavy. Tier 4's relic slot dropped."],
     ["Armory", "Smithing", "draft", [T("Storeroom", "Maintainer (merc/captive, Smithing)"), T("Display Cases", "", ["Oiling", ["oil"]]),
-      T("Wall Mounts", "Maintainer (Smithing)", ["Scouring", ["soap"]]), T("Pedestals", "", ["Refitting", ["belts and clasps"]])], "Mixed: one centrepiece relic on display."],
+      T("Wall Mounts", "Maintainer (Smithing)", ["Scouring", ["soap"]]), T("Pedestals", "", ["Refitting", ["belts and clasps"]])], "Bonus: average quality of the mercs' gear. Mixed: one centrepiece relic on display."],
     ["Museum", "Lore", "draft", [T("Plinths", "Curator (Lore)"), T("Glass Cases", "", ["Draping", ["linen"]]),
-      T("Preserving Room", "", ["Preserving", ["spirits"]]), T("Grand Gallery", "", ["Vitrines", ["glassware"]])], "Displays the company's history (designer). Upgrade-heavy: costly toggles."],
+      T("Preserving Room", "", ["Preserving", ["spirits"]]), T("Grand Gallery", "", ["Vitrines", ["glassware"]])], "Bonus: average quality of relics in use (an empty slot counts as zero). Displays the company's history. Upgrade-heavy: costly toggles."],
     ["Garden", "Nature · no worker", "draft", [T("Garden Paths", ""), T("Fountain", "", ["Running Water", ["water"]]),
-      T("Hedge Maze", "", ["Fertilizing", ["fertilizer"]]), T("Pavilion", "", ["Rich Soil", ["strong fertilizer"]])], "Upgrade-heavy; runs with no worker."],
+      T("Hedge Maze", "", ["Fertilizing", ["fertilizer"]]), T("Pavilion", "", ["Rich Soil", ["strong fertilizer"]])], "Bonus: total value of goods produced. Upgrade-heavy; runs with no worker."],
     ["Zoo", "Animal Handling", "settled", [T("Pathway", "Keeper (merc/captive, Animal Handling)"), T("Herbivore Area", "", ["Grazing", ["vegetables"]]),
-      T("Predator Area", "", ["Feeding", ["meat"]]), T("Exotic Area", "", ["New Stock", ["beasts"]])], "Upgrade-heavy: costly toggles."],
+      T("Predator Area", "", ["Feeding", ["meat"]]), T("Exotic Area", "", ["New Stock", ["beasts"]])], "Bonus: none yet. Upgrade-heavy: costly toggles."],
     ["Guild Hall", "Leadership", "draft", [T("Entrance Hall", "Steward (Leadership)"), T("Meeting Room", "", ["Carpets", ["linen"]]),
-      T("Guest Gallery", "Steward (Leadership)", ["Guest Ale", ["beer"]]), T("Council Chamber", "", ["Sweetmeats", ["sweets"]])], "Gives Leadership a third building. Tapestries are a want for its relic."],
+      T("Guest Gallery", "Steward (Leadership)", ["Guest Ale", ["beer"]]), T("Council Chamber", "", ["Sweetmeats", ["sweets"]])], "Bonus: quests completed. Gives Leadership a third building. Tapestries are a want for its relic."],
   ]],
   ["Gatherers", "Uncapped output: a worker branch (the first slot comes with the building; each further upgrade adds one slot, no cap, each costlier). Tiers carry yields and toggles only (Claude's draft).", [
     ["Farm", "Nature", "draft", [T("Fields", null, null, ["vegetables", "grain", "flax"]), T("Orchard", null, ["Watering", ["water"]], ["fruit", "flowers"]),
