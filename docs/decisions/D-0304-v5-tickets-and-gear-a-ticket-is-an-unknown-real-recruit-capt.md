@@ -77,7 +77,7 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **A mod adds a decimal amount of skill level** ("+0.8 Doctor"), growing with its stars, **topping out around +3 at 5★.** The curve is the balancer's.
 - The skill's star (cap and XP) is untouched.
 
-**Gear has no Craftsmanship** (designer, 2026-11-01: "craftsmanship is irrelevant for gaer", then "gear is purely for its passive effects"). Gear has nothing always there; it exists only for its passive effects, its mods. **Gear quality is its material's star** (designer, 2026-11-01, on Claude's lean of the sum of mod stars: "quality should just be the STAR of its material i think"): the Armory and Colosseum average the star of the material each piece was forged from (D-0300).
+**Gear has no Craftsmanship** (designer, 2026-11-01: "craftsmanship is irrelevant for gaer", then "gear is purely for its passive effects"). Gear has nothing always there; it exists only for its passive effects, its mods. **Gear quality is its material's star** (designer, 2026-11-01, on Claude's lean of the sum of mod stars: "quality should just be the STAR of its material i think"): ~~the Armory and Colosseum average the star of the material each piece was forged from~~. **Replaced at once: quality is the highest mod star on the piece** (designer: "wait no just make it the MAX star on the gear"). The Armory and Colosseum average each piece's top mod star (D-0300); forging's ±½★ can move it.
 
 ## Consequences
 
