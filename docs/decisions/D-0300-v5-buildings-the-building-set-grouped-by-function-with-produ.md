@@ -881,6 +881,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Production toggles** (designer, 2026-11-01: \"work yard inputs: boots, iron tools, fine boots. hunter lodge: rope, belt and clasps, cages. pasture: gruel (animal treats), salt, holy essence. Mine: oil, iron tools, steel tools. Workshop: parchment, iron tools, steel tools. Tailor: parchment, soap, steel tools. Smithy: stone, coal, fire essence. Alchemy: water, coal, glassware. Kitchen: wood, iron tools, frost essence\"; and \"the \"animals eat xxx\" is encoded in the recipes, e.g., it turns grain into meat\"). The goods each production building consumes: Farm water, fertilizer, lightning essence (unchanged); Work Yard boots, iron tools, fine boots; Hunter's Lodge rope, belts and clasps, cages; Pasture gruel (animal treats), salt, holy essence; Mine oil, iron tools, steel tools; Workshop parchment, iron tools, steel tools; Tailor parchment, soap, steel tools; Smithy stones, coal, fire essence; Alchemy Lab water, coal, glassware; Kitchen wood, iron tools, frost essence. The Pasture has no special: its feed is in its recipes (grain or vegetables into meat, milk and so on). Toggle names are Claude's.
 
+**Production cards reviewed** (designer, 2026-11-01, after the tables of Job, starting good, yield upgrades, consumption and specials: \"ok update the artifact first.\"). The ten production cards are taken as reviewed: one starting good each, the yields Claude listed, the toggles the designer set, and the Smithy's forging as the only special. Open: the Tailor's skill (Crafting, since the skill list has no Tailoring).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
