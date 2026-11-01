@@ -52,6 +52,14 @@ Claude's draft, for the designer's ruling. All numbers are placeholders for the 
 4. **Skewed paths** (rush one building, spread wide, specialize one need) must land within a set band of the reference path.
 5. Pacing and feel (does 240 weeks feel right) need playtests, not the sim.
 
+**Output: additive within a category, multiplicative between them** (designer, 2026-11-01, asking "for most building with workers, u need to design if the output is ADDITIVE with worker or MULTIPLICATIVE. for example, say a building has 200% effectivenss staffed by 200% effective woekre. is that 300% or 400%?", then on Claude's Path of Exile-style split: "yup sounds good."):
+- **Output = Σ over workers [W(skill) × (1 + the worker's % mods)] × (1 + the building's % mods).** The designer's example is 400%.
+- **Worker mods add up:** gear work mods, traits (Diligent +10%).
+- **Building mods add up:** tier upgrades, active toggles, the trinket.
+- **The two categories multiply,** so an upgrade is worth the same share however many workers are stacked, and neither side goes dead.
+- **Each category's sum stays moderate:** building mods up to about +75% at tier 4, worker mods up to about +30% (Balance).
+- **A toggle's input scales with the building's output** (about one unit per so many work points), so "a toggle pays about 2× its input" holds in a crowded building.
+
 ## Consequences
 
 - Each need's weekly quantity is a per-merc basket, not a per-good unit: the access tab (D-0300) chooses which goods share the basket.
