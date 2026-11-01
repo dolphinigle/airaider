@@ -899,6 +899,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Fine boots and belts and clasps recipes** (designer, 2026-11-01: \"fine boots should require: leather, belts and clasps, and dye instead. belt sand clasps should require leather, iron, and rope\"). Fine boots: leather + belts and clasps + dye. Belts and clasps: leather + iron + rope.
 
+**Iron from iron ore + wood or coal** (designer, 2026-11-01: \"iron should be iron ore + wood\", then \"iron ore + wood OR iron ore + coal\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
