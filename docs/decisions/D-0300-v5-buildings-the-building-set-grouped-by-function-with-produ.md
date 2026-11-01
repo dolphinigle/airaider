@@ -729,6 +729,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **The Recruiting Hall has workers (Leadership); each staffed week ends with recruit tickets.** This settles the Darkest Dungeon vs quest-only question: recruits come from both the Hall and quests. Recruits never sell, so the economy holds.
 - Open: whether materials, captives and relics get similar home jobs, given they sell and the principle is "no passive gold".
 
+**Materials, captives and relics: quests and the Market only** (designer, 2026-11-01, on Claude's quest-only with no home jobs, since they sell: "yea the three maybe can just use the merchant as where to \"buy\" them."). No home job makes material, captive or relic tickets; the Market sells them for gold (a sink). Recruit tickets come from the Recruiting Hall and quests. Claude's note for Balance: a bought ticket costs more than its expected sale, or buying and selling loops gold.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
