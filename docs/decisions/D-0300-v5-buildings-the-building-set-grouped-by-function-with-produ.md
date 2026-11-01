@@ -915,6 +915,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Morale Job skills and the Torture Chamber's name** (designer, 2026-11-01: \"torture chamber name is fine. attendant doctor is good idea. server cooking good. alunderer tailoring good. captive timinig yea just ask balancer.\"). The Torture Chamber keeps its name. Bathhouse Attendant uses Doctor, Mess Hall Server Cooking, Laundry Launderer Tailoring. When captive content comes in (Captives' Yard, the Colosseum's Gladiators, the Training Pit) is the balancer's, now that captives arrive around tier 2.
 
+**Building materials (Claude's draft, taken to show the tiers)** (designer, 2026-11-01: \"ok next: \"building materials\" -- things like stone, do we want to put earlier since they probably can be used as building cost for some?\", then \"first take the likely building materials then show me the tier distribution\"). Buildings cost goods and gold (D-0301); Claude's draft ladder of building materials: wood T1; planks and stone T2; iron T3; steel and glassware T4. Stone moves from tier 4 to tier 2 (the Mine yields it at tier 2, with coal). Whether every tier-N upgrade costs tier-N materials is open.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
