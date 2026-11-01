@@ -31,9 +31,19 @@ D-0310 gives each foe family one normal and one boss sprite sheet. The designer 
 
 **Run 4 (designer: "look at live a hero example image, like Ryekie"):** one full-body figure at 1024x1536 aimed at the reference in plain words (a bara build, a dynamic splash pose, vivid colors, rim light, sparks), low and medium (`splash.mjs`, about $0.017 for both). Both come much closer to Ryekie than any sheet (`samples/run4-splash-*.jpg`); medium is cleaner (anatomy, face). What still holds the sheets back is the format: three small side-view figures leave no room for a splash pose or detail.
 
+**Run 5 (designer: "a splash art (with transparent bg) on low, medium high, with the prices ... and teh sprite version, in live a hero sprite art"):** `run5.mjs`, `gpt-image-1-mini`, transparent background (it works: real alpha). Live A Hero's battle sprites (its official site's battle screenshot) are full-proportion three-quarter-view standing figures in the splash's art, simpler and flatter, not chibi; the sprite prompt asks for that. Costs from the API's usage at mini's rates from OpenAI's pricing page ($2/M text in, $8/M image out):
+
+| Image | low | medium | high |
+|---|---|---|---|
+| Splash, 1024x1536 | $0.0036 (408 tokens) | $0.0130 (1584) | $0.0502 (6240) |
+| Sprite sheet, 3 poses, 1536x1024 | $0.0037 | $0.0130 | not run |
+
+- Splash (`samples/run5-splash-low-medium-high.jpg`): low is muddy; medium is clean cel-shaded and close to the reference; high is more rendered and painterly, not clearly closer.
+- Sprites: the first sheets drew the figures too big and clipped them (`samples/run5-sprite-low-medium-big.jpg`); the small-figure line fixed it (`samples/run5-sprite-medium-small.jpg`), and medium then reads like Live A Hero's battle sprites.
+
 ## Verdict
 
-Mini at `low` is good enough for foe placeholders, at about $0.004 a sheet. For attractive characters, the prompt and the format matter most: a single-figure splash at `medium` comes close to the reference (runs 3 and 4). Keep the small-figure line in the prompt. Generate the other families with the same script.
+Mini at `low` is good enough for foe placeholders, at about $0.004 a sheet. For attractive characters, the prompt and the format matter most: a single-figure splash at `medium` comes close to the reference (runs 3 and 4). Medium is the sweet spot for both splash and sprites (about $0.013 each); high costs about 4x more without a clear gain (run 5). Keep the small-figure line in the prompt. Generate the other families with the same script.
 
 ## Next
 
