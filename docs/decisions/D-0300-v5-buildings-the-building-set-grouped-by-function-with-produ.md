@@ -873,6 +873,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Room relics are a housing upgrade; captives start around tier 2** (designer, 2026-11-01: \"each room should: allow relic (once a certain upgrade is unlocked in dorm/captive quarter, approximately Tier 2). (btw captives should only start from T2 i think? balancer decide later).\"). Rooms and cells get their relic slots from one upgrade in the Dormitory or Captive Quarters, around tier 2. Captives come into play around tier 2; the balancer decides.
 
+**Housing has only slot upgrades** (designer, 2026-11-01: \"for now dormitory and captive quarters should not have any other upgrades. just slot count.\"). The Dormitory and Captive Quarters have no Job, no consumption and no effectiveness upgrades (an exception to D-0303's default); their upgrades are rooms or cells (the fort's caps) and the room-relic upgrade. The counts are the balancer's.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
