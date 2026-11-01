@@ -313,4 +313,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | proposed | designer | 2026-11-01 |
 | [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | proposed | designer | 2026-11-01 |
 | [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | proposed | designer | 2026-11-01 |
+| [D-0307](D-0307-v5-research-a-prestige-tree-of-buildings-each-building-with-.md) | v5 research: a Prestige tree of buildings, each building with its own upgrade tree; repeatable nodes; Prestige purchases can be undone | proposed | designer | 2026-11-01 |
 <!-- index:end -->

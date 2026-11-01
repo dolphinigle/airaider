@@ -1,0 +1,327 @@
+<title>Prestige Research Mock</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a game screen — Prestige bar, section tabs, a left-to-right node tree on a scrolling canvas, a side column with the selected node and the "in use" order. Owned buildings open their own mini tree in the same canvas. */
+:root {
+  --bg: #eeebe4; --panel: #fbfaf7; --ink: #23201b; --muted: #6c655a; --line: #d8d2c6; --edge: #b9b1a2;
+  --brass: #8a6a1f; --brass-soft: #f1e6c8; --ok: #2f7a4f; --ok-soft: #e1f0e6; --warn: #b4581c; --lock: #a9a294;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --edge: #5a5246;
+  --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --ok-soft: #1f3327; --warn: #ec9a5d; --lock: #6a6357; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #1a1815; --panel: #24211c; --ink: #ece6da; --muted: #a59d8f; --line: #3a352d; --edge: #5a5246;
+  --brass: #d9b45a; --brass-soft: #3b321d; --ok: #6cc28f; --ok-soft: #1f3327; --warn: #ec9a5d; --lock: #6a6357; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1280px; margin: 0 auto; padding-block: 22px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 16px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 1.9rem; }
+.note { font-size: .85rem; color: var(--muted); max-width: 84ch; margin: 4px 0 0; }
+.badge { font-family: var(--mono); font-size: .7rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 3px; background: var(--brass-soft); }
+.bar { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 18px; }
+.stat { display: grid; }
+.stat span { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.stat b { font-family: var(--mono); font-size: 1.4rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.stat b.warn { color: var(--warn); }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tab { font: 600 .9rem var(--body); padding: 7px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.crumb { font-size: .95rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.crumb button { font: 600 .9rem var(--body); background: none; border: 0; color: var(--brass); cursor: pointer; padding: 0; text-decoration: underline; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.canvasbox { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: auto; min-width: 0; }
+.canvas { position: relative; }
+.canvas svg { position: absolute; inset: 0; pointer-events: none; }
+.canvas svg path { fill: none; stroke: var(--edge); stroke-width: 2; }
+.canvas svg path.on { stroke: var(--ok); }
+.node { position: absolute; width: 168px; min-height: 56px; text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 7px; padding: 6px 9px; cursor: pointer; display: grid; gap: 1px; }
+.node b { font-weight: 600; font-size: .9rem; line-height: 1.2; }
+.node small { font-size: .74rem; color: var(--muted); line-height: 1.25; }
+.node .st { font-family: var(--mono); font-size: .7rem; }
+.node.owned { border-color: var(--ok); background: var(--ok-soft); }
+.node.owned .st { color: var(--ok); }
+.node.avail { border-color: var(--brass); }
+.node.avail .st { color: var(--brass); }
+.node.locked { color: var(--lock); border-style: dashed; }
+.node.locked small, .node.locked .st { color: var(--lock); }
+.node.repeat { box-shadow: 4px 4px 0 -1px var(--panel), 4px 4px 0 0 var(--line); }
+.node.tiernode b::before { content: "▲ "; color: var(--brass); }
+.node.sel { outline: 2.5px solid var(--brass); outline-offset: 2px; }
+.node:focus-visible, .tab:focus-visible, .btn:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .78rem; color: var(--muted); padding: 10px 14px; border-top: 1px solid var(--line); }
+.side { display: grid; gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; }
+.card h2 { font-size: 1.2rem; }
+.kv { display: flex; justify-content: space-between; gap: 8px; font-size: .9rem; }
+.kv span:last-child { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.warnline { color: var(--warn); font-size: .88rem; }
+.okline { color: var(--ok); font-size: .88rem; }
+.btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { font: 700 .92rem var(--body); padding: 8px 13px; border-radius: 6px; border: 0; background: var(--brass); color: var(--panel); cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--brass); border: 1.5px solid var(--brass); }
+.order { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .86rem; }
+.order li { display: grid; grid-template-columns: 1.6em 1fr auto auto; gap: 8px; align-items: baseline; padding: 3px 0; border-bottom: 1px dashed var(--line); }
+.order .n { font-family: var(--mono); color: var(--muted); font-size: .75rem; }
+.order .c, .order .e { font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.order .e.low { color: var(--warn); font-weight: 600; }
+.order .up { color: var(--muted); font-size: .78rem; }
+pre.text { margin: 0; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; font: .8rem/1.5 var(--mono); }
+details summary { cursor: pointer; font-weight: 600; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Research</h1>
+    <p class="note"><span class="badge">Claude's mock v3 · D-0292, D-0300, D-0303, D-0307 · numbers are placeholders</span> Two levels of tree. <b>Research</b> (paid in Prestige you hold) unlocks buildings; each node needs its parent. An owned building opens its own <b>building tree</b> (paid in goods and gold): its tiers, yields, toggles, slots and effectiveness. Stacked nodes can be clicked again (a Farmer slot each time); a node shows what the next one costs. Anything paid in Prestige can be undone, which frees the Prestige.</p>
+  </header>
+
+  <section class="bar" aria-label="Prestige">
+    <div class="stat"><span>Prestige held</span><b id="held"></b></div>
+    <div class="stat"><span>In use</span><b id="used"></b></div>
+    <div class="stat"><span>Free</span><b id="free"></b></div>
+    <div class="stat"><span>Gold</span><b id="gold"></b></div>
+  </section>
+
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="crumb" id="crumb"></div>
+
+  <div class="main">
+    <div>
+      <div class="canvasbox"><div class="canvas" id="canvas"></div>
+        <div class="legend"><span>■ green: owned</span><span>■ gold border: can buy now</span><span>┄ dashed: needs its parent first</span><span>▲ tier upgrade</span><span>stacked: repeatable</span></div>
+      </div>
+    </div>
+    <aside class="side">
+      <div class="card" id="detail"></div>
+      <div class="card">
+        <h2>Prestige in use, oldest first</h2>
+        <p class="note" style="margin:0">Research and room upgrades. A shortfall hits the bottom first.</p>
+        <ol class="order" id="order"></ol>
+      </div>
+    </aside>
+  </div>
+
+  <details>
+    <summary>Text view (the same screen as text)</summary>
+    <pre class="text" id="textview"></pre>
+  </details>
+</div>
+
+<script>
+// ---------- data ----------
+// research node: [id, parent(s), subtitle, start?]
+const RESEARCH = {
+  Morale: { note: "Each need comes with its core building; that need's goods are inside the building's tree.", nodes: [
+    ["Mess Hall", null, "Food need", true], ["Tavern", "Mess Hall", "Drink need"], ["Common Room", "Tavern", "Entertainment need"],
+    ["Bathhouse", "Mess Hall", "Hygiene need"], ["Laundry", "Bathhouse", "Clothing need"], ["Infirmary", "Bathhouse", "Medicine need · Patients"],
+    ["Dormitory", null, "Merc rooms", true],
+    ["Captive Quarters", "Dormitory", "Captive cells"], ["Captives' Yard", "Captive Quarters", "Keep dread"], ["Torture Chamber", "Captives' Yard", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
+  Production: { note: "Separate from Morale. A building follows the one whose goods it uses.", nodes: [
+    ["Farm", null, "Vegetables", true], ["Kitchen", "Farm", "Meals"], ["Pasture", "Farm", "Milk, wool"], ["Tailor", "Pasture", "Linen, clothes"],
+    ["Alchemy Lab", "Farm", "Salve, oil"], ["Icehouse", "Alchemy Lab", "Frost essence"], ["Shrine", "Alchemy Lab", "Holy essence"], ["Ritual Site", "Alchemy Lab", "Chaos essence"], ["Incinerator", "Alchemy Lab", "Fire essence"], ["Laboratory", "Alchemy Lab", "Lightning essence"],
+    ["Work Yard", null, "Wood", true], ["Workshop", "Work Yard", "Planks, parchment"], ["Mine", "Workshop", "Stone, ore"], ["Smithy", "Mine", "Iron goods, forging"], ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides"]] },
+  Prestige: { note: "Pick by playstyle. Each Prestige building costs more than the last, whichever it is.", ramp: true, nodes: [
+    ["Library", null, "Opens research", true], ["Garden", "Library", "Gardener"], ["Colosseum", "Library", "Captive gladiators"], ["Salon", "Library", "Courtiers"],
+    ["Armory", "Library", "Mercs' gear"], ["Museum", "Library", "Relics"], ["Zoo", "Library", "Beasts"], ["Guild Hall", "Library", "Company"]] },
+  Quest: { note: "Quest buildings are KISS: effectiveness raises quality.", nodes: [
+    ["War Room", null, "Quest board", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits", true], ["Training Ground", "Inn", "Merc XP"]] },
+};
+// building tree node: [id, parent, label, subtitle, kind, cost, extra]; kind: build | tier | yield | toggle | slot(repeat) | eff | relic
+const BTREE = {
+  Farm: [
+    ["b", null, "Farm", "Farmer Job · vegetables", "build", "", { owned: true }],
+    ["slot", "b", "Farmer slot", "+1 Farmer each click · unlimited", "slot", "15g", { count: 2, max: Infinity, step: 5 }],
+    ["flax", "b", "Flax", "yield · tier 1", "yield", "10 flax + 20g", { note: "Flax needs flax: from a quest drop or the Market (D-0305)." }],
+    ["t2", "b", "Tier 2: Furrows", "building tier", "tier", "40g · 30 wood"],
+    ["grain", "t2", "Grain", "yield", "yield", "10 grain + 30g"], ["fruit", "t2", "Orchard", "yield · fruit", "yield", "10 fruit + 30g"],
+    ["flowers", "t2", "Flowers", "yield", "yield", "10 flowers + 30g"], ["water", "t2", "Watering", "toggle · burns water", "toggle", "30g"],
+    ["e2", "t2", "Effectiveness", "tier 2", "eff", "35g · 20 planks"],
+    ["t3", "t2", "Tier 3: Granary", "building tier", "tier", "80g · 30 stone"],
+    ["fert", "t3", "Fertilizing", "toggle · burns fertilizer", "toggle", "50g"], ["e3", "t3", "Effectiveness", "tier 3", "eff", "60g · 20 iron"],
+    ["t4", "t3", "Tier 4: Estate", "building tier", "tier", "150g · 20 steel"],
+    ["rich", "t4", "Rich Soil", "toggle · burns strong fertilizer", "toggle", "90g"], ["e4", "t4", "Effectiveness", "tier 4", "eff", "110g · 10 glassware"]],
+  "Mess Hall": [
+    ["b", null, "Mess Hall", "Server Job · raw vegetables", "build", "", { owned: true }],
+    ["t2", "b", "Tier 2: Long Tables", "building tier", "tier", "40g · 30 planks"],
+    ["meat", "t2", "Meat", "toggle · Food good", "toggle", "25g"], ["fish", "t2", "Fish", "toggle · Food good", "toggle", "25g"],
+    ["fruit", "t2", "Fruit", "toggle · Food good", "toggle", "25g"], ["wood", "t2", "Woodenware", "toggle · Food good", "toggle", "25g"],
+    ["relic", "t2", "Relic slot", "Furniture or Decor", "relic", "40g"],
+    ["t3", "t2", "Tier 3: Kitchen Pass", "building tier", "tier", "80g · 30 stone"],
+    ["meal", "t3", "Meal", "toggle", "toggle", "45g"], ["bread", "t3", "Bread", "toggle", "toggle", "45g"], ["cheese", "t3", "Cheese", "toggle", "toggle", "45g"],
+    ["t4", "t3", "Tier 4: Banquet Hall", "building tier", "tier", "150g · 20 glassware"],
+    ["sweets", "t4", "Sweets", "toggle", "toggle", "80g"], ["feast", "t4", "Feast", "toggle", "toggle", "80g"], ["pottery", "t4", "Pottery", "toggle", "toggle", "80g"]],
+  Dormitory: [
+    ["b", null, "Dormitory", "merc rooms · no worker", "build", "", { owned: true }],
+    ["room", "b", "Merc room", "+1 room each click", "slot", "◆ 3 Prestige", { count: 3, max: 15, prestige: true, step: 1 }],
+    ["bath", "b", "Bathroom", "Morale amenity", "eff", "◆ 4 Prestige", { prestige: true, owned: true }],
+    ["rslot", "b", "Room relic slot", "one per room", "relic", "◆ 5 Prestige", { prestige: true }],
+    ["hearth", "bath", "Hearth", "Morale amenity", "eff", "◆ 6 Prestige", { prestige: true }]],
+};
+function genericTree(name, sub) {
+  return [["b", null, name, sub, "build", "", { owned: true }], ["slot", "b", "Worker slot", "+1 each click, up to the building's max", "slot", "20g", { count: 1, max: 3, step: 10 }],
+    ["t2", "b", "Tier 2", "building tier", "tier", "goods + gold"], ["e2", "t2", "Effectiveness", "tier 2", "eff", "goods + gold"],
+    ["t3", "t2", "Tier 3", "building tier", "tier", "goods + gold"], ["e3", "t3", "Effectiveness", "tier 3", "eff", "goods + gold"],
+    ["t4", "t3", "Tier 4", "building tier", "tier", "goods + gold"], ["e4", "t4", "Effectiveness", "tier 4", "eff", "goods + gold"]];
+}
+
+// ---------- state ----------
+let held = 58, gold = 340;
+let order = [["Tavern", 5, "research"], ["Hunter's Lodge", 5, "research"], ["Training Ground", 5, "research"], ["Dormitory: Bathroom", 4, "upgrade"], ["Bathhouse", 8, "research"], ["Garden", 15, "research"], ["Kitchen", 9, "research"]];
+const rOwned = new Set([...Object.values(RESEARCH).flatMap(s => s.nodes.filter(n => n[3]).map(n => n[0])), ...order.filter(o => o[2] === "research").map(o => o[0])]);
+const bState = {}; // building -> {id: count}
+function bs(name) {
+  if (!bState[name]) {
+    const t = BTREE[name] || genericTree(name, RESEARCH[secOf(name)].nodes.find(n => n[0] === name)[2]);
+    bState[name] = { tree: t, have: Object.fromEntries(t.map(n => [n[0], n[6]?.owned ? 1 : (n[6]?.count || 0)])) };
+    if (name === "Farm") Object.assign(bState[name].have, { flax: 1, t2: 1, water: 1 });
+  }
+  return bState[name];
+}
+let tab = "Production", inside = null, sel = null;
+const secOf = n => Object.keys(RESEARCH).find(k => RESEARCH[k].nodes.some(x => x[0] === n));
+const depth = (sec, id) => { const n = RESEARCH[sec].nodes.find(x => x[0] === id); return n[1] ? 1 + depth(sec, n[1]) : 0; };
+function rCost(id) {
+  const sec = secOf(id), S = RESEARCH[sec], bought = S.nodes.filter(n => rOwned.has(n[0]) && !n[3]).length;
+  return S.ramp ? 15 + 5 * bought : 3 + 3 * depth(sec, id) + bought;
+}
+function nextCost(t, n) { // the net cost of the next one
+  const [, , , , , cost, x] = t, base = parseInt(cost.replace(/^\D+/, "")) || 0;
+  if (!x?.step) return { num: base, text: cost };
+  const num = base + x.step * n;
+  return { num, text: x.prestige ? `◆ ${num} Prestige` : `${num}g` };
+}
+const used = () => order.reduce((a, o) => a + o[1], 0);
+function eff(list, h) {
+  let short = list.reduce((a, o) => a + o[1], 0) - h; const e = list.map(() => 100);
+  for (let i = list.length - 1; i >= 0 && short > 0; i--) { const t = Math.min(short, list[i][1]); e[i] = Math.round(100 * (1 - t / list[i][1])); short -= t; }
+  return e;
+}
+// ---------- layout ----------
+function layout(nodes) { // nodes: [{id, parent}] -> {id:{x,y}}
+  const kids = {}; nodes.forEach(n => (kids[n.parent ?? "__root"] ||= []).push(n.id));
+  const pos = {}; let row = 0;
+  const walk = (id, d) => { const k = kids[id] || []; if (!k.length) { pos[id] = { x: d, y: row++ }; return; } k.forEach(c => walk(c, d + 1)); const ys = k.map(c => pos[c].y); pos[id] = { x: d, y: (Math.min(...ys) + Math.max(...ys)) / 2 }; };
+  (kids.__root || []).forEach(r => { walk(r, 0); row += 0.4; });
+  return pos;
+}
+const $ = id => document.getElementById(id);
+const W = 168, H = 58, GX = 214, GY = 70, PAD = 16;
+
+function drawCanvas(items) { // items: {id, parent, label, sub, st, cls}
+  const pos = layout(items);
+  const maxX = Math.max(...Object.values(pos).map(p => p.x)), maxY = Math.max(...Object.values(pos).map(p => p.y));
+  const w = PAD * 2 + maxX * GX + W, h = PAD * 2 + maxY * GY + H;
+  const px = id => PAD + pos[id].x * GX, py = id => PAD + pos[id].y * GY;
+  const edges = items.filter(i => i.parent).map(i => {
+    const x1 = px(i.parent) + W, y1 = py(i.parent) + H / 2, x2 = px(i.id), y2 = py(i.id) + H / 2, mx = (x1 + x2) / 2;
+    return `<path class="${i.edgeOn ? "on" : ""}" d="M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}"/>`;
+  }).join("");
+  $("canvas").style.width = w + "px"; $("canvas").style.height = h + "px";
+  $("canvas").innerHTML = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${edges}</svg>` + items.map(i =>
+    `<button class="node ${i.cls} ${sel === i.id ? "sel" : ""}" data-id="${i.id}" style="left:${px(i.id)}px;top:${py(i.id)}px"><b>${i.label}</b><small>${i.sub}</small><span class="st">${i.st}</span></button>`).join("");
+  document.querySelectorAll(".node").forEach(b => b.onclick = () => { sel = b.dataset.id; render(); });
+}
+
+// ---------- render ----------
+function render() {
+  const u = used(), f = held - u;
+  $("held").textContent = held; $("used").textContent = u; $("free").textContent = f; $("free").className = f < 0 ? "warn" : ""; $("gold").textContent = gold + "g";
+  $("tabs").innerHTML = Object.keys(RESEARCH).map(k => `<button class="tab" role="tab" id="tab-${k}" aria-selected="${k === tab && !inside}">${k}</button>`).join("");
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.id.slice(4); inside = null; sel = null; render(); });
+  $("crumb").innerHTML = inside ? `<button id="back">Research › ${tab}</button> › <b>${inside}</b> <span class="note" style="margin:0">building tree · paid in goods and gold${inside === "Dormitory" ? " (rooms: Prestige)" : ""}</span>` : `<span class="note" style="margin:0">${RESEARCH[tab].note}</span>`;
+  if ($("back")) $("back").onclick = () => { inside = null; sel = null; render(); };
+
+  if (!inside) {
+    const S = RESEARCH[tab];
+    drawCanvas(S.nodes.map(([id, parent, sub, start]) => {
+      const own = rOwned.has(id), open = !parent || rOwned.has(parent);
+      return { id, parent, label: id, sub, edgeOn: own, cls: own ? "owned" : open ? "avail" : "locked",
+        st: own ? (start ? "✓ start" : "✓ researched") + " · open ▸" : open ? `◆ ${rCost(id)} Prestige` : `needs ${parent}` };
+    }));
+    detailResearch();
+  } else {
+    const B = bs(inside), have = B.have;
+    drawCanvas(B.tree.map(([id, parent, label, sub, kind, cost, x]) => {
+      const n = have[id], open = !parent || have[parent] > 0, rep = kind === "slot";
+      const max = x?.max ?? 1, full = n >= max;
+      const nc = nextCost(B.tree.find(t => t[0] === id), n).text;
+      const st = rep ? `${n} / ${max === Infinity ? "∞" : max}${full ? "" : " · next " + nc}` : n ? "✓ owned" : open ? cost : `needs ${B.tree.find(t => t[0] === parent)[2]}`;
+      return { id, parent, label, sub, st, edgeOn: n > 0, cls: [(rep && n > 0) || (!rep && n) ? "owned" : open ? "avail" : "locked", rep ? "repeat" : "", kind === "tier" ? "tiernode" : ""].join(" ") };
+    }));
+    detailBuilding();
+  }
+  const e = eff(order, held);
+  $("order").innerHTML = order.map((o, i) => `<li><span class="n">${i + 1}</span><span>${o[0]}${o[2] === "upgrade" ? ' <span class="up">(upgrade)</span>' : ""}</span><span class="c">${o[1]}</span><span class="e ${e[i] < 100 ? "low" : ""}">${e[i]}%</span></li>`).join("");
+  textView();
+}
+function shortfallLines(name, c) {
+  const after = [...order, [name, c, "x"]], e = eff(after, held), hit = after.map((o, i) => [o[0], e[i]]).filter(([, v]) => v < 100);
+  return hit.length ? hit.map(([n, v]) => `<div class="warnline">⚠ ${n} would run at ${v}% until Prestige grows by ${used() + c - held}.</div>`).join("") : `<div class="okline">Fits: nothing loses efficiency.</div>`;
+}
+function detailResearch() {
+  if (!sel) { $("detail").innerHTML = `<h2>Pick a node</h2><p class="note" style="margin:0">Research makes a building available; building it and its upgrades cost goods and gold. Open an owned building to see its own tree.</p>`; return; }
+  const n = RESEARCH[tab].nodes.find(x => x[0] === sel); if (!n) { sel = null; return detailResearch(); }
+  const [id, parent, sub, start] = n;
+  if (rOwned.has(id)) {
+    const i = order.findIndex(o => o[0] === id), e = i >= 0 ? eff(order, held)[i] : 100;
+    $("detail").innerHTML = `<h2>${id}</h2><div class="kv"><span>${sub}</span><span>${start ? "starting base" : "researched"}</span></div><div class="kv"><span>Efficiency</span><span>${e}%</span></div><div class="btns"><button class="btn" id="open">Open building tree ▸</button>${i >= 0 ? '<button class="btn ghost" id="unlearn">Undo (frees its Prestige)</button>' : ""}</div>`;
+    $("open").onclick = () => { inside = id; sel = null; render(); };
+    if ($("unlearn")) $("unlearn").onclick = () => { order.splice(i, 1); rOwned.delete(id); sel = null; render(); };
+  } else if (!parent || rOwned.has(parent)) {
+    const c = rCost(id);
+    $("detail").innerHTML = `<h2>${id}</h2><div class="kv"><span>${sub}</span><span></span></div><div class="kv"><span>Prestige cost</span><span>${c}</span></div><div class="kv"><span>In use after</span><span>${used() + c} of ${held}</span></div>${shortfallLines(id, c)}<div class="btns"><button class="btn" id="buy">Research ${id}</button></div>`;
+    $("buy").onclick = () => { order.push([id, c, "research"]); rOwned.add(id); render(); };
+  } else {
+    $("detail").innerHTML = `<h2>${id}</h2><p class="note" style="margin:0">Needs ${parent} first.</p>`;
+  }
+}
+function detailBuilding() {
+  const B = bs(inside), have = B.have;
+  if (!sel) { $("detail").innerHTML = `<h2>${inside}</h2><p class="note" style="margin:0">Each tier upgrade (▲) opens the next row of upgrades. Stacked nodes can be bought again.</p>`; return; }
+  const T = B.tree.find(t => t[0] === sel), [id, parent, label, sub, kind, cost, x] = T, NC = nextCost(T, B.have[sel]);
+  const n = have[id], open = !parent || have[parent] > 0, rep = kind === "slot", max = x?.max ?? 1;
+  let h = `<h2>${label}</h2><div class="kv"><span>${sub}</span><span>${kind}</span></div>`;
+  if (rep) h += `<div class="kv"><span>Bought</span><span>${n} / ${max === Infinity ? "∞" : max}</span></div>`;
+  if (x?.note) h += `<p class="note" style="margin:0">${x.note}</p>`;
+  if (kind === "build") h += `<p class="note" style="margin:0">Built. Its Job and base output come with it.</p>`;
+  else if (n >= max) h += `<div class="okline">Owned.</div>`;
+  else if (!open) h += `<p class="note" style="margin:0">Needs its parent first.</p>`;
+  else {
+    const pc = x?.prestige ? NC.num : 0;
+    h += `<div class="kv"><span>${rep ? "Next one costs" : "Cost"}</span><span>${NC.text}</span></div>` + (pc ? shortfallLines(`${inside}: ${label}`, pc) : "") +
+      `<div class="btns"><button class="btn" id="buy">${rep ? "Buy one more" : "Buy"}</button></div>`;
+  }
+  const undoKey = order.map(o => o[0]).lastIndexOf(`${inside}: ${label}${rep ? " #" + n : ""}`);
+  if (x?.prestige && n > 0 && undoKey >= 0) h += `<div class="btns"><button class="btn ghost" id="undo">Undo${rep ? " one" : ""} (frees its Prestige)</button></div>`;
+  $("detail").innerHTML = h;
+  if ($("undo")) $("undo").onclick = () => { order.splice(undoKey, 1); have[id] = n - 1; render(); };
+  if ($("buy")) $("buy").onclick = () => {
+    if (x?.prestige) order.push([`${inside}: ${label}${rep ? " #" + (n + 1) : ""}`, NC.num, "upgrade"]);
+    else gold -= NC.num;
+    have[id] = n + 1; render();
+  };
+}
+function textView() {
+  const L = [`RESEARCH   Prestige held ${held} · in use ${used()} · free ${held - used()} · gold ${gold}g`, ""];
+  for (const [k, S] of Object.entries(RESEARCH)) {
+    L.push(`== ${k.toUpperCase()} ==`);
+    const pr = (id, ind) => { const n = S.nodes.find(x => x[0] === id), own = rOwned.has(id), open = !n[1] || rOwned.has(n[1]);
+      L.push(`${"  ".repeat(ind + 1)}${own ? "[x]" : open ? `[ ] ${rCost(id)}P` : "[ needs " + n[1] + " ]"} ${id} — ${n[2]}`);
+      S.nodes.filter(x => x[1] === id).forEach(c => pr(c[0], ind + 1)); };
+    S.nodes.filter(x => !x[1]).forEach(r => pr(r[0], 0));
+  }
+  if (inside) {
+    const B = bs(inside); L.push("", `== ${inside.toUpperCase()} (building tree) ==`);
+    const pr = (id, ind) => { const t = B.tree.find(x => x[0] === id), n = B.have[id], max = t[6]?.max ?? 1;
+      L.push(`${"  ".repeat(ind + 1)}${t[4] === "slot" ? `[${n}/${max === Infinity ? "∞" : max}]` : n ? "[x]" : "[ ]"} ${t[2]} — ${t[3]}${n >= max ? "" : " · " + t[5]}`);
+      B.tree.filter(x => x[1] === id).forEach(c => pr(c[0], ind + 1)); };
+    pr("b", 0);
+  }
+  L.push("", "> research <name> · open <building> · buy <upgrade> · tab <section>");
+  $("textview").textContent = L.join("\n");
+}
+render();
+</script>
