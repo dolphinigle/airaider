@@ -1,11 +1,11 @@
 ---
 id: D-0314
 title: v5 images: one gpt-image-2 low call per character draws its splash and three battle poses at 1536x640
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: [D-0313]            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0319    # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0035]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

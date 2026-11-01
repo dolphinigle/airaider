@@ -5,8 +5,8 @@ date: 2026-11-01
 status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one gpt-image-2 low call add walk and celebrate poses to the D-0314 hero sheet, and do the quest run sprites read better walking or gliding?
-verdict: "Run 1 (six in a row at 1920x640) was softer than the four-figure sheet: fewer output tokens per figure. A splash-left, 3x2 pose grid at 2048x1024 ($0.0060) matches or beats the four-figure sheet with six poses (idle, walk, attack, hurt, celebrate, down). Proposed to replace D-0314's sheet, pending the designer."
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "Run 1 (six in a row at 1920x640) was softer than the four-figure sheet: fewer output tokens per figure. A splash-left, 3x2 pose grid at 2048x1024 ($0.0060) matches or beats the four-figure sheet with six poses (idle, walk, attack, hurt, celebrate, down). Accepted as D-0319 at low."
+decisions: [D-0319]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
