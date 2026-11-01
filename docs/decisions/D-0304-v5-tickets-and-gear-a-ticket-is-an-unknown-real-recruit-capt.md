@@ -62,6 +62,12 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal. A new kit is worn or sold (D-0301). **Captives wear kits too** (D-0300).
 - Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
+**Identify the material first, then forge; forging is a gamble** (designer, 2026-11-01, on Claude's open gear drafts: "ok i think the material ticket is the way then. material ticket when identified becomes a material with the bonuses, but still a material not yet forged. then, player see the material, either decide to sell it, or pay gold to FORGE it into an equipment to a merc. the forging process should incur additional randomness (maybe more mods randomly), so in path of exile term its like vaal orbing it."). This replaces "forging is the reveal" above, and D-0300's "from the ticket alone (no goods)" gains a gold cost:
+- **Identifying a material ticket reveals a material** with its bonuses (the picker above: level, Craftsmanship, skill mods), still unforged.
+- **The player sees it, then sells it or pays gold to forge it** into equipment for one merc.
+- **Forging adds randomness,** like Path of Exile's Vaal Orb (for example, extra random mods). Its outcomes are open.
+- Claude's reading: the step v4 had is back, but now with a decision between the two rolls (sell or forge), which v4's "double RNG" lacked.
+
 ## Consequences
 
 - "Rumor" is dropped. Design docs and code say "ticket"; player-facing text says what the unknown is.
