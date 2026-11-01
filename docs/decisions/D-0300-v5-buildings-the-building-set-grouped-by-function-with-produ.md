@@ -827,6 +827,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Dark essence from beasts + ink** (designer, 2026-11-01: \"beasts + ink good\").
 
+**Magic workshop names** (designer, 2026-11-01: \"holy change to Shrine. dark change to Ritual site. Lightning change to laboratory.\"). The Chapel is renamed the Shrine, the Dark Sanctum the Ritual Site, and the Storm Tower the Laboratory; the Icehouse and Kiln keep Claude's names.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).

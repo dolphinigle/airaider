@@ -259,10 +259,10 @@ const MAKE = [
     ["beer", [["grain", "woodenware"]], "Brewery upgrade; tableware is the barrel"], ["wine", [["fruit", "woodenware"]], "Brewery upgrade; tableware is the barrel"],
     ["gruel", [["grain", "water"]]]]],
   ["Icehouse", "Frost magic", [["frost essence", [["potion", "water"]]]]],
-  ["Chapel", "Holy magic", [["holy essence", [["sweets", "oil"]]]]],
-  ["Dark Sanctum", "Dark magic", [["dark essence", [["beasts", "ink"]]]]],
+  ["Shrine", "Holy magic", [["holy essence", [["sweets", "oil"]]]]],
+  ["Ritual Site", "Dark magic", [["dark essence", [["beasts", "ink"]]]]],
   ["Kiln", "Fire magic", [["fire essence", [["spirits", "stones"]]]]],
-  ["Storm Tower", "Lightning magic", [["lightning essence", [["iron", "glassware"]]]]],
+  ["Laboratory", "Lightning magic", [["lightning essence", [["iron", "glassware"]]]]],
 ];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -353,10 +353,10 @@ const BUILDINGS = [
     ["Kitchen", "draft", job("Cook", "Cooking", 0), ["gruel"], "",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "dairy products", 3], ["y", "meal", 3], ["y", "herbal drinks", 3], ["y", "sweet drinks", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "fine meal", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Icehouse", "draft", job("Ice-binder", "Frost magic", 0), ["frost essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Chapel", "draft", job("Priest", "Holy magic", 0), ["holy essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Dark Sanctum", "draft", job("Warlock", "Dark magic", 0), ["dark essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
+    ["Shrine", "draft", job("Priest", "Holy magic", 0), ["holy essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
+    ["Ritual Site", "draft", job("Warlock", "Dark magic", 0), ["dark essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
     ["Kiln", "draft", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
-    ["Storm Tower", "draft", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
+    ["Laboratory", "draft", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
   ]],
   ["Morale", "Capped. Each need's goods and rooms are ruled (Goods tab); the cards are to design. Rooms (Mess Hall, Tavern, Laundry, Common Room) have no Job; services have a set slot count.", [
     ["Bathhouse", "partial", job("Attendant", "Doctor (Claude's draft)", 2), [], "Hygiene's services: hot bath (wood) T1 · very hot bath (coal) T2 · Barber (iron or steel tools), herbal bath (herbs) T3 · Steam room (fire essence), Spa (salt) T4.", [], "", ""],
