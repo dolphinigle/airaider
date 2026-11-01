@@ -883,6 +883,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Production cards reviewed** (designer, 2026-11-01, after the tables of Job, starting good, yield upgrades, consumption and specials: \"ok update the artifact first.\"). The ten production cards are taken as reviewed: one starting good each, the yields Claude listed, the toggles the designer set, and the Smithy's forging as the only special. The Tailor uses Tailoring (designer: \"skill list have tailoring, it was added.\"; D-0298 added it on 2026-11-01). Claude's draft: the Laundry's Launderer uses Tailoring too.
 
+**Strong fertilizer at the Laboratory** (designer, 2026-11-01: \"in laboratory add a recipe: ligthning essence + fertilizer = strong fertilizer. then change things that needs lightning essence into strong fertilizer.\"). The Laboratory also makes strong fertilizer from lightning essence + fertilizer; the Farm's and Garden's Rich Soil toggles consume strong fertilizer instead of lightning essence.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
