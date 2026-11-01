@@ -34,6 +34,10 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Recruits, captives, relics, materials and gear are all tickets,** one concept. Gear is a ticket too: a thing made but not yet seen.
 - **The player-facing name keeps "ticket"** ("Recruit ticket ★★: a scarred deserter from the salt marsh"). Stranger and Unidentified are the ticket's concept in the game's fiction (designer: \"the stranger / undientifeid are basicallyt he concept for the game\"): a ticket is a stranger you haven't met or a thing not yet identified. Meet and Identify stay as the reveal verbs (Claude's reading).
 
+**Forging is the reveal; every reveal is one concept** (designer, 2026-11-01, on Claude's (a) forge into a gear ticket then identify, or (b) forging is the reveal: "(b) -- basically all the \"reveals\" are the same concept, including asking ai to pick stuffs."):
+- **Forging a material ticket at the Smithy reveals it as finished gear,** in one step.
+- **Every reveal is the same operation:** meeting a recruit or captive, identifying a relic, forging gear. Each one rolls the hidden thing from the ticket's star and asks the AI to pick and name from the ticket's text, then shows the result. Instant in game time.
+
 ## Consequences
 
 - "Rumor" is dropped; the name stays "ticket".
