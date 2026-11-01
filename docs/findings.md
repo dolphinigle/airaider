@@ -69,6 +69,7 @@ Rules:
 - **Many small Prestige sources make Prestige tick up every 1-3 weeks; reaching the next research becomes a steady micro-goal** (E-0028)
 - **v5 Power model: a fight is one Power check and the right answer is a 10-40% Power discount; brute force is bounded (a stupid-optimized squad ~4-6 levels ahead of a typical one), mostly by stacking defense (dodge, Guarded, Leech), and flat across levels without a threat ramp** (E-0029)
 - **An AI pick from one deal plus one completely random skill makes coherent mercs: the AI builds the character around the random skill (Doctor → field medic, Mining → ex-miner) instead of ignoring it** (E-0030)
+- **Split baskets keep the goods economy solvent.** A fixed weekly quantity per need per merc, split across allowed goods (variety raises Morale, not volume), holds supply/demand at 1.2-1.35 through every tier; one unit per good per merc outgrows a smooth skill curve 4-6x. (E-0032)
 
 ## Doesn't work
 
