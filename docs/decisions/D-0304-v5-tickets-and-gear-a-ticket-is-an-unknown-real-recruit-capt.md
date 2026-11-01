@@ -1,7 +1,7 @@
 ---
 id: D-0304
 title: v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

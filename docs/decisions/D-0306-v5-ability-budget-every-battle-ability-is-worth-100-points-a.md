@@ -1,7 +1,7 @@
 ---
 id: D-0306
 title: v5 ability budget: every battle ability is worth 100%/s, priced from one table
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

@@ -295,23 +295,24 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0286](D-0286-cut-attributes-three-staggered-skills-one-card-pick-of-two-e.md) | Cut attributes: three staggered skills, one card pick of two each level, traits replace stats | proposed | designer | 2026-10-27 |
 | [D-0287](D-0287-sprite-poses-base-attacking-with-skill-1-attacking-with-skil.md) | "Sprite poses: base, attacking with skill 1, attacking with skill 2, damaged, buffing" | proposed | designer | 2026-10-28 |
 | [D-0288](D-0288-quest-reward-tickets-carry-a-teaser-line.md) | Quest reward tickets carry a teaser line | proposed | designer | 2026-10-28 |
-| [D-0289](D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md) | v5 prototype: Loop Hero-style autobattles for squad picking per quest | proposed | designer | 2026-10-28 |
+| [D-0289](D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md) | v5 prototype: Loop Hero-style autobattles for squad picking per quest | accepted | designer | 2026-10-28 |
 | [D-0290](D-0290-v4-prototyping-is-done-v5-starts-as-a-turn-based-rimworld.md) | v4 prototyping is done; v5 starts as a turn-based RimWorld | accepted | designer | 2026-10-30 |
-| [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | proposed | designer | 2026-10-30 |
-| [D-0292](D-0292-v5-prestige-maintained-research-points-unlock-buildings-as-i.md) | v5 Prestige: maintained research points unlock buildings, as in Song of Syx | proposed | designer | 2026-10-30 |
-| [D-0293](D-0293-v5-combat-each-combat-skill-gives-one-ability-two-equipped-f.md) | v5 combat: each combat skill gives one ability, two equipped, fired on cooldown | proposed | designer | 2026-10-30 |
-| [D-0294](D-0294-v5-ability-mods-same-count-per-merc-by-star-about-10-each-in.md) | v5 ability mods: same count per merc by star, about +10% each, in categories | proposed | designer | 2026-10-30 |
-| [D-0295](D-0295-v5-battle-mods-the-foes-archetypes-a-fight-picks-each-with-i.md) | v5 battle mods: the foes' archetypes a fight picks, each with its answer | proposed | designer | 2026-10-30 |
-| [D-0296](D-0296-v5-battle-skills-v4-s-weapons-and-magic-as-archetypes-a-dama.md) | v5 battle skills: v4's weapons and magic as archetypes, a damage type and shapes | proposed | designer | 2026-10-30 |
-| [D-0297](D-0297-v5-threats-ramp-with-quest-level-wrong-answers-are-fine-earl.md) | v5 Power by level: skill level is the main lever, foes grow by a tuned table | proposed | designer | 2026-10-30 |
-| [D-0298](D-0298-v5-mercs-level-skills-stars-attributes-and-traits.md) | v5 mercs: level, skills, stars, attributes and traits | proposed | designer | 2026-10-30 |
-| [D-0299](D-0299-v5-captives-are-mercs-that-can-t-quest-relics-follow-path-of.md) | v5 captives are mercs that can't quest; relics follow Path of Exile with a static level | proposed | designer | 2026-10-30 |
-| [D-0300](D-0300-v5-buildings-the-building-set-grouped-by-function-with-produ.md) | v5 buildings: the building set, grouped by function, with production tiers | proposed | designer | 2026-10-31 |
-| [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | proposed | designer | 2026-11-01 |
-| [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | proposed | designer | 2026-11-01 |
-| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | proposed | designer | 2026-11-01 |
-| [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | proposed | designer | 2026-11-01 |
-| [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | proposed | designer | 2026-11-01 |
-| [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | proposed | designer | 2026-11-01 |
-| [D-0307](D-0307-v5-research-a-prestige-tree-of-buildings-each-building-with-.md) | v5 research: a Prestige tree of buildings, each building with its own upgrade tree; repeatable nodes; Prestige purchases can be undone | proposed | designer | 2026-11-01 |
+| [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | accepted | designer | 2026-10-30 |
+| [D-0292](D-0292-v5-prestige-maintained-research-points-unlock-buildings-as-i.md) | v5 Prestige: maintained research points unlock buildings, as in Song of Syx | accepted | designer | 2026-10-30 |
+| [D-0293](D-0293-v5-combat-each-combat-skill-gives-one-ability-two-equipped-f.md) | v5 combat: each combat skill gives one ability, two equipped, fired on cooldown | accepted | designer | 2026-10-30 |
+| [D-0294](D-0294-v5-ability-mods-same-count-per-merc-by-star-about-10-each-in.md) | v5 ability mods: same count per merc by star, about +10% each, in categories | accepted | designer | 2026-10-30 |
+| [D-0295](D-0295-v5-battle-mods-the-foes-archetypes-a-fight-picks-each-with-i.md) | v5 battle mods: the foes' archetypes a fight picks, each with its answer | accepted | designer | 2026-10-30 |
+| [D-0296](D-0296-v5-battle-skills-v4-s-weapons-and-magic-as-archetypes-a-dama.md) | v5 battle skills: v4's weapons and magic as archetypes, a damage type and shapes | accepted | designer | 2026-10-30 |
+| [D-0297](D-0297-v5-threats-ramp-with-quest-level-wrong-answers-are-fine-earl.md) | v5 Power by level: skill level is the main lever, foes grow by a tuned table | accepted | designer | 2026-10-30 |
+| [D-0298](D-0298-v5-mercs-level-skills-stars-attributes-and-traits.md) | v5 mercs: level, skills, stars, attributes and traits | accepted | designer | 2026-10-30 |
+| [D-0299](D-0299-v5-captives-are-mercs-that-can-t-quest-relics-follow-path-of.md) | v5 captives are mercs that can't quest; relics follow Path of Exile with a static level | accepted | designer | 2026-10-30 |
+| [D-0300](D-0300-v5-buildings-the-building-set-grouped-by-function-with-produ.md) | v5 buildings: the building set, grouped by function, with production tiers | accepted | designer | 2026-10-31 |
+| [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | accepted | designer | 2026-11-01 |
+| [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | accepted | designer | 2026-11-01 |
+| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | accepted | designer | 2026-11-01 |
+| [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | accepted | designer | 2026-11-01 |
+| [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | accepted | designer | 2026-11-01 |
+| [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | accepted | designer | 2026-11-01 |
+| [D-0307](D-0307-v5-research-a-prestige-tree-of-buildings-each-building-with-.md) | v5 research: a Prestige tree of buildings, each building with its own upgrade tree; repeatable nodes; Prestige purchases can be undone | accepted | designer | 2026-11-01 |
+| [D-0308](D-0308-v5-acceptance-pass-the-digest-s-28-drafts-ruled-d-0289-to-d-.md) | v5 acceptance pass: the digest's 28 drafts ruled; D-0289 to D-0307 accepted | accepted | designer | 2026-11-01 |
 <!-- index:end -->

@@ -1,7 +1,7 @@
 ---
 id: D-0303
 title: "Building card: Job, toggles, special effects; tiers are effectiveness steps"
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

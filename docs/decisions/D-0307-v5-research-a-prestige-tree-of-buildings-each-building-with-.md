@@ -1,7 +1,7 @@
 ---
 id: D-0307
 title: v5 research: a Prestige tree of buildings, each building with its own upgrade tree; repeatable nodes; Prestige purchases can be undone
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

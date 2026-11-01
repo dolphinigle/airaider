@@ -1,7 +1,7 @@
 ---
 id: D-0293
 title: v5 combat: each combat skill gives one ability, two equipped, fired on cooldown
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

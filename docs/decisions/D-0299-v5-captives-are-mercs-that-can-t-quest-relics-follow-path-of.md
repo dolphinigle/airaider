@@ -1,7 +1,7 @@
 ---
 id: D-0299
 title: v5 captives are mercs that can't quest; relics follow Path of Exile with a static level
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

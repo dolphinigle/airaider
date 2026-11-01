@@ -1,7 +1,7 @@
 ---
 id: D-0292
 title: v5 Prestige: maintained research points unlock buildings, as in Song of Syx
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

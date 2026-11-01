@@ -1,7 +1,7 @@
 ---
 id: D-0297
 title: v5 Power by level: skill level is the main lever, foes grow by a tuned table
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-30
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

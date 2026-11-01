@@ -1,7 +1,7 @@
 ---
 id: D-0300
 title: v5 buildings: the building set, grouped by function, with production tiers
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-10-31
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

@@ -1,7 +1,7 @@
 ---
 id: D-0302
 title: "Goods balance model: work points, split baskets, and rules for building tiers"
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]

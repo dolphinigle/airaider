@@ -1,7 +1,7 @@
 ---
 id: D-0305
 title: v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
