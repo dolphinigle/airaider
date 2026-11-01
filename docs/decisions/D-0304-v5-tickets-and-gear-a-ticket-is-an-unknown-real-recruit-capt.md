@@ -30,9 +30,13 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 
 **Revealing is instant** (designer, 2026-11-01: "revealing should be instant -- well instant as in waiting for AI to complete. but doesnt take an in game turn."). Meeting or identifying takes no in-game time; the only wait is the AI generating it. Several can run at once while the player does other things (D-0289's multi-pull). A material is identified by forging it at the Smithy, also instantly.
 
+**Everything is a ticket** (designer, 2026-11-01: "concept wise though they should be \"tickets\"", then on Claude's question whether that means the system under the hood, gear, or the player-facing name: "all three, they \"share\" the same concept yea?"):
+- **Recruits, captives, relics, materials and gear are all tickets,** one concept. Gear is a ticket too: a thing made but not yet seen.
+- **The player-facing name keeps "ticket"** ("Recruit ticket ★★: a scarred deserter from the salt marsh"). Stranger and Unidentified are how a ticket reads before its reveal, not separate names; Meet and Identify stay as the reveal verbs (Claude's reading).
+
 ## Consequences
 
-- Tickets are named after this concept, not as a separate token ("Rumor" fits less: a rumor may be false).
+- "Rumor" is dropped; the name stays "ticket".
 - Gear is designed in this record next.
 
 ## Options considered
