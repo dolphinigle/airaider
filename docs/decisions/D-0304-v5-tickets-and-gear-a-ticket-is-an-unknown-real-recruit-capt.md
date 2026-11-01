@@ -68,6 +68,11 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Forging adds randomness,** like Path of Exile's Vaal Orb (for example, extra random mods). Its outcomes are open.
 - Claude's reading: the step v4 had is back, but now with a decision between the two rolls (sell or forge), which v4's "double RNG" lacked.
 
+**The forge roll** (designer, 2026-11-01, on Claude's draft (as is, +1 wild mod, one mod up, one mod down; bound to the merc; no sale once forged): "yea sounds good. star cap is at 5 star still though. also it should be plus HALF a star i think."):
+- **Forging rolls one outcome:** forged as is (most); +1 random mod (the wild pick, from all skills); one mod +½★, even past the level cap (rare); one mod −½★ (rare). It never destroys the piece. Chances are the balancer's.
+- **5★ stays the hard cap;** only the level cap can be passed.
+- **Forged equipment is bound to its merc and never sells;** the material sells before forging. This narrows D-0300/D-0301's "gear sells" to the unforged material.
+
 ## Consequences
 
 - "Rumor" is dropped. Design docs and code say "ticket"; player-facing text says what the unknown is.
