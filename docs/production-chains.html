@@ -264,8 +264,9 @@ const MAKE = [
   ["Incinerator", "Fire magic", [["fire essence", [["spirits", "stone"]]]]],
   ["Laboratory", "Lightning magic", [["lightning essence", [["iron", "glassware"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
-// Building materials (Claude's draft): wood T1 · planks, stone T2 · iron T3 · steel, glassware T4; a building material's tier is when building first needs it.
-const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "steel": 4, "glassware": 4};
+// Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
+// Not fixed: a building's upgrade can take any good that suits it (a Laboratory's upper tiers want glassware).
+const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 3, "steel": 4, "glassware": 4};
 // Each good's approximate tier: when it comes into play (its first use, directly or through what it makes). A balance frame only; tiers are not in the game (designer).
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,

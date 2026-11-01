@@ -919,6 +919,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Clay and pottery** (designer, 2026-11-01: \"ok i think i want u to add stone -> clay recipe, then clay -> pottery. then replace some of the needs with pottery -- in particular, beer and wine probably better with pottery than with woodenware. same as T4 food instead of stel tools maybe pottery\"). New goods: clay (from stone) and pottery (from clay), both about tier 3; The Workshop makes both (designer: \"its fine\"), under Crafting; no separate kiln. Beer is grain + pottery and wine is fruit + pottery (pottery replaces woodenware as the vessel); Food tier 4 takes pottery in place of steel tools (cutlery). Woodenware keeps Food tier 2, Drink tier 2 and Keep tier 3.
 
+**Building materials are a rough guide, not a fixed rule** (designer, 2026-11-01: \"add clay to T3. btw make sure the ai understand these arent DEAD SET. for example, for upgrading laboratory at higher tiers you probably want glassworks. this is just for rough idea what the tier reqs look like\"). The ladder: wood T1; planks and stone T2; iron and clay T3; steel and glassware T4. It shows roughly what each tier's building costs look like. It is not a rule: each building's upgrades take whatever goods suit it (a Laboratory's upper tiers want glassware), and whoever sets costs (the balancer, or Claude later) picks per building.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
