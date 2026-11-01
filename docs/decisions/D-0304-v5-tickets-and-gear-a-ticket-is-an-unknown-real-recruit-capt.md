@@ -52,13 +52,13 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 |---|---|---|---|
 | Merc / captive | race, gender, background, body, personality | skills | common skills (1★) |
 | Relic | Type, subtype | qualities (Skill, Element, Style) | Craftsmanship |
-| Gear | none | skill mods | Craftsmanship (Claude's draft) |
+| Gear | none | skill mods | none |
 
 **Gear on the picker** (designer, 2026-11-01: "gear pool should be ALL skills. gear doesnt need subtype i think its just the \"whole outfit\" eg \"worn mercenary outfit\" or something. definitely have gear item level works same as relic"):
 - **The mod pool is all skills,** battle and non-battle.
 - **No subtype: a kit is the whole outfit** ("Worn Mercenary Outfit").
 - **Item level works as a relic's:** it only caps the mods' stars (D-0299's cap table). The material ticket's level becomes the kit's.
-- Claude's draft: **1–3 mods** rolled, as for relics; the kit's star tilts their stars. **Craftsmanship** is always there, star-rolled, and is the quality the Armory (mercs) and Colosseum (captives) average (D-0300). Seeds: the skills' seed lists and the ticket's text.
+- Claude's draft: **1–3 mods** rolled, as for relics; the kit's star tilts their stars. Seeds: the skills' seed lists and the ticket's text.
 - **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal. A new kit is worn or sold (D-0301). **Captives wear kits too** (D-0300).
 - Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
@@ -76,6 +76,8 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 **A mod adds a fraction of a skill level** (designer, 2026-11-01, on Claude's (a) a mod's stars are whole skill levels or (b) it raises the skill's star: "1 (a) thats too OP though isnt it? (b) even more OP? i think the strat is they add a DECIMAL amt of doctor skill. so e.g. +0.8 doctor. so we can cap it, at five star it adds 3 DOCTOR or something."):
 - **A mod adds a decimal amount of skill level** ("+0.8 Doctor"), growing with its stars, **topping out around +3 at 5★.** The curve is the balancer's.
 - The skill's star (cap and XP) is untouched.
+
+**Gear has no Craftsmanship** (designer, 2026-11-01: "craftsmanship is irrelevant for gaer"). Gear has nothing always there; its mods are all it does. Open: what "the average quality of gear" means for the Armory and Colosseum bonuses (D-0300).
 
 ## Consequences
 
