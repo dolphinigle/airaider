@@ -736,6 +736,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 - **The Dormitory and the Captive Quarters run with no worker.**
 - **The Recruiting Hall is renamed the Inn** (Leadership): its workers end each week with recruit tickets.
 
+**Selling always works** (designer, 2026-11-01, on Claude's lean that selling relics, captives and gear needs no trader: "yes elling always work."). Only buying at the Market needs its worker.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
