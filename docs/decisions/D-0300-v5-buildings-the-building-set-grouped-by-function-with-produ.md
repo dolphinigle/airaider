@@ -865,6 +865,10 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Job names and every Morale building staffed** (designer, 2026-11-01: \"colosseum job should be gladiator. armory job should be quartermaster? pls pick a good name. ok morale for mess hall and tavern should add job each to make consistent.\"). The Colosseum's Job is Gladiator; the Armory's is Quartermaster (Claude keeps the designer's pick). The Mess Hall and Tavern get a Job each, so every Morale building has one (this replaces \"rest no\" and the earlier worker-free Morale rooms). Claude's draft: Mess Hall Cook (Cooking), Tavern Barkeep (Performance), max 1 each.
 
+**Mess Hall Job: Server; Barkeep uses Lore** (designer, 2026-11-01: \"mess hall job should be server\", \"barkeep should be lore\").
+
+**Tier progress needs a share of the Jobs filled, not everything** (designer, 2026-11-01: \"previously i rules something like \"to progrses to T2 u must have all T1 things done\" -- this should be re-ruled now that all of the need things have jobs. i think \"half\" is good enough. reason is becasue manpower will be the bottleneck now. so for example, T1 -> T2 for balancing purpose maybe 1/3 or half of the jobs filled. THen T2 -> T3 maybe 2/3. then 3 -> 4 is full or smth. its upt o balance r to decide these.\"). This replaces any earlier rule that a tier needs everything of the tier below done. Moving up a tier needs a share of the Jobs filled, rising by tier; manpower is the bottleneck now that every need building has a Job. The balancer sets the shares; the designer's starting guess: tier 1 → 2 about 1/3 to 1/2, 2 → 3 about 2/3, 3 → 4 about all.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
