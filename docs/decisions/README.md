@@ -326,4 +326,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0317](D-0317-v5-base-grid-is-show-only-each-building-gets-one-four-tier-i.md) | v5 base grid is show-only; each building gets one four-tier image sheet, made once and reused | accepted | designer | 2026-11-01 |
 | [D-0318](D-0318-v5-dormitory-and-captive-quarters-open-their-own-grid-of-roo.md) | v5 Dormitory and Captive Quarters open their own grid of rooms or cells | accepted | designer | 2026-11-01 |
 | [D-0319](D-0319-v5-images-one-gpt-image-2-low-call-per-character-at-2048x102.md) | v5 images: one gpt-image-2 low call per character at 2048x1024 draws the splash plus six poses in a 3x2 grid | accepted | designer | 2026-11-01 |
+| [D-0320](D-0320-v5-screens-the-ui-mock-s-15-screens-and-the-weekly-path.md) | v5 screens: the UI mock's 15 screens and the weekly path | accepted | designer | 2026-11-01 |
 <!-- index:end -->
