@@ -50,8 +50,9 @@ The designer, 2026-11-01: "LOWEr the resolution maybe to reduce cost? so that we
 | 1536x640 low | 84 | $0.0042 |
 | 1280x640 low | 91 | $0.0044 |
 | 1536x640 medium | 716 | $0.0232 |
+| 1536x640 high | 2864 | $0.0876 |
 
-All three work (`samples/F-combo-low-1536-medium-1536-low-1280.jpg`, top to bottom). The four figures share one design, closer than two separate calls give. Low is clean; medium is richer and its sprites are a bit larger. Trade-off: the splash is only about 500x640 pixels, against 640x1024 alone. `split.py` cuts three figures, so four need a small change (engine work).
+All work; high (`samples/F-combo-medium-vs-high.jpg`, bottom) is about like medium with more foreshortening, at 4x medium's price. The low ones (`samples/F-combo-low-1536-medium-1536-low-1280.jpg`, top to bottom). The four figures share one design, closer than two separate calls give. Low is clean; medium is richer and its sprites are a bit larger. Trade-off: the splash is only about 500x640 pixels, against 640x1024 alone. `split.py` cuts three figures, so four need a small change (engine work).
 
 ## Verdict
 
