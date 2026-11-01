@@ -851,6 +851,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Captive Jobs** (designer, 2026-11-01, on Claude's draft to double Discipline's goods: \"nah instead, keep has zero workers. discipline have 4 merc slots.\"). The Captives' Yard has no Job. The Torture Chamber's Captive master Job has 4 slots, filled by mercs; Discipline keeps its 3 goods per tier and is heavy on workers instead. Claude's draft Discipline additions are rejected.
 
+**Discipline has no tier-1 goods** (designer, 2026-11-01: \"move rope from T1 discipsline to T2, discpiline has no T1 needs. remove iron need from T2\"). Discipline tier 1 is the Torture Chamber alone; tier 2 is rope, meat and leather (iron is dropped).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
