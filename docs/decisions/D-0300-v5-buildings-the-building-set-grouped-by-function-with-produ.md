@@ -744,6 +744,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Relic slots take any relic; Type and subtype are wants** (designer, 2026-11-01, on Claude's one Type per building group: "i feel we shouldnt restrict by type. the \"type\" or \"subtype\" should be a want"). A relic slot has no required Type: any relic fits, and a matching Type or subtype only raises its bonus, like the other wants. This changes D-0299's "a slot requires Types and wants qualities" (Claude's reading: for every relic slot, Prestige buildings included; to be confirmed).
 
+**Relics are trinkets** (designer, 2026-11-01: "so basically they serve as \"trinkets\" in darkest dungeon word. an extra oomph for the buildings"). Outside the relic-heavy Prestige buildings, a relic is a building's trinket: a small extra boost, never what makes it run (D-0302 keeps relic bonuses small next to workers and toggles).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
