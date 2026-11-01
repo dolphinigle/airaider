@@ -863,6 +863,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **The Laundry gets a Job; the Mess Hall and Tavern do not** (designer, 2026-11-01: \"laundry should get one. rest no.\"). Claude's draft: Launderer (Crafting), max 1.
 
+**Job names and every Morale building staffed** (designer, 2026-11-01: \"colosseum job should be gladiator. armory job should be quartermaster? pls pick a good name. ok morale for mess hall and tavern should add job each to make consistent.\"). The Colosseum's Job is Gladiator; the Armory's is Quartermaster (Claude keeps the designer's pick). The Mess Hall and Tavern get a Job each, so every Morale building has one (this replaces \"rest no\" and the earlier worker-free Morale rooms). Claude's draft: Mess Hall Cook (Cooking), Tavern Barkeep (Performance), max 1 each.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
