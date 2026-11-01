@@ -269,16 +269,16 @@ const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Towels", ["towels"]], ["Very hot bath", ["coal"]]],
     3: [["Barber (iron or steel tools)", ["iron tools", "steel tools"]], ["Cloaks", ["cloak"]], ["Herbal bath", ["herbs"]]],
     4: [["Steam room", ["fire essence"]], ["Spa", ["salt"]], ["Salve", ["salve"]]]},
-  Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Woodenware", ["woodenware"]], ["Mess Hall", []]],
+  Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Woodenware", ["woodenware"]]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Dairy products", ["dairy products"]]],
     4: [["Sweets", ["sweets"]], ["Fine meal", ["fine meal"]], ["Steel tools (cutlery)", ["steel tools"]]]},
-  Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]], ["Tavern", []]],
+  Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
     3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Herbal drinks", ["herbal drinks"]], ["Sweet drinks", ["sweet drinks"]]],
     4: [["Liqueur", ["liqueur"]], ["Glassware", ["glassware"]], ["Iced drinks", ["frost essence"]]]},
-  Clothing: {1: [["Linen", ["linen"]]], 2: [["Basic clothes", ["basic clothes"]], ["Boots", ["boots"]], ["Laundry", ["water"]]],
+  Clothing: {1: [["Linen", ["linen"]]], 2: [["Basic clothes", ["basic clothes"]], ["Boots", ["boots"]], ["Washing", ["water"]]],
     3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Laundry soap", ["soap"]]],
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
-  Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Infirmary", []], ["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["splints"]]],
+  Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["splints"]]],
     3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
     4: [["Medicines", ["medicines"]], ["Holy essence", ["holy essence"]], ["Prosthetics", ["steel tools"]]]},
   Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", ["bandages"]]],
@@ -310,6 +310,10 @@ const PRESTIGE = {
 // Each building also has one effectiveness-only upgrade per tier (not listed; the balancer's). Tier 5 is after v5.
 // card: [name, status (settled | draft | partial | todo), job, base goods, base text, upgrades, bonus, note]
 const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
+// A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
+const needCard = (name, need, j, text) => { const tiers = NEEDS[need];
+  return [name, "partial", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
+    [2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t])), "", ""]; };
 const BUILDINGS = [
   ["Prestige", "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige.", [
     ["Library", "settled", job("Scribe", "Lore", 2, "slot 2 at T3"), [], "Unlocks Prestige and the research tree once built, even unstaffed.",
@@ -358,13 +362,13 @@ const BUILDINGS = [
     ["Incinerator", "draft", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
     ["Laboratory", "draft", job("Stormcaller", "Lightning magic", 0), ["lightning essence"], "Opens at tier 2; an endgame (tier 4) good.", [], "", "Toggles and tiers not designed yet."],
   ]],
-  ["Morale", "Capped. Each need's goods and rooms are ruled (Goods tab); the cards are to design. Rooms (Mess Hall, Tavern, Laundry, Common Room) have no Job; services have a set slot count.", [
-    ["Bathhouse", "partial", job("Attendant", "Doctor (Claude's draft)", 2), [], "Hygiene's services: hot bath (wood) T1 · very hot bath (coal) T2 · Barber (iron or steel tools), herbal bath (herbs) T3 · Steam room (fire essence), Spa (salt) T4.", [], "", ""],
-    ["Mess Hall", "partial", null, [], "A room: opens Food tier 2.", [], "", ""],
-    ["Tavern", "partial", null, [], "A room: opens Drink tier 2; iced drinks (frost essence) T4.", [], "", ""],
-    ["Laundry", "partial", null, [], "A room: opens Clothing tier 2 (water); laundry soap (soap) T3.", [], "", ""],
-    ["Infirmary", "partial", job("Doctor", "Doctor", 0), [], "Opens Medicine tier 2; Surgery (iron tools) T3; Prosthetics (steel tools) T4; heals injuries.", [], "", "Slot count to design (Doctor is thin: more slots)."],
-    ["Common Room", "partial", null, [], "A room: Entertainment T1; Den T2, Brawling Cage (bandages) T3, Theatre (fine clothes) and Magicians T4 (Claude's draft: as its upgrades).", [], "", ""],
+  ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Jobs: open.", [
+    needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor (Claude's draft)", 2)),
+    needCard("Mess Hall", "Food", null),
+    needCard("Tavern", "Drink", null),
+    needCard("Laundry", "Clothing", null),
+    needCard("Infirmary", "Medicine", job("Doctor", "Doctor", 0), "Heals injuries."),
+    needCard("Common Room", "Entertainment", null),
     ["Dormitory", "partial", null, [], "Housing, no Job. Holds the mercs' rooms; one relic slot per room (an upgrade); amenities as upgrades.", [], "", ""],
   ]],
   ["Captives", "The captives' dreads (D-0299) and housing. Capped.", [

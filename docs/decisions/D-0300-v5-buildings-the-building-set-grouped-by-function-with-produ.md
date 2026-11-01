@@ -837,6 +837,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **A need's goods are consumed only through its building** (designer, 2026-11-01: \"without the moral ebuilding, even if you have the goods the mercs just cant consume it\"). Without the need's core building, mercs cannot consume that need's goods, even when the goods are in stock.
 
+**Every need good is a toggle bought as an upgrade; no tier cap** (designer, 2026-11-01, on Claude's draft that a building's tier caps its need: \"no. the resource that it can consume (toggleable) rule is always the same: u buy upgrade on that room to unlock the toggle.\"). Each good in a need's table is a toggle on the need's core building, unlocked by buying its upgrade at the good's need tier; the tier-1 goods come with the building. Claude's draft split (eaten goods in a basket, room goods as toggles) is rejected. The rooms that were need entries (Mess Hall, Tavern, Infirmary) are now the buildings; the Laundry entry becomes its Washing (water) toggle.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
