@@ -43,6 +43,16 @@ The designer, 2026-11-01: "LOWEr the resolution maybe to reduce cost? so that we
 - **The sprite sheet on gpt-image-2 low** (E, `samples/E-gpt2-low-sprite-1024x640.jpg`) reads like Live A Hero's battle sprites: consistent across all three poses, split cleanly, $0.0046.
 - **The file size isn't the cost:** OpenAI bills output tokens (pixel count times quality), not kilobytes. Stored files can be downscaled or compressed afterwards at no API cost.
 
+**Run F (designer: "try asking for both at the same time, so a spritesheet of 4, where the first is the splash", "on both low and miedum for comparison"):** `combo.mjs`, one gpt-image-2 call: the splash on the left at full height, then idle, attack and hurt.
+
+| Size, quality | Out tokens | Cost |
+|---|---|---|
+| 1536x640 low | 84 | $0.0042 |
+| 1280x640 low | 91 | $0.0044 |
+| 1536x640 medium | 716 | $0.0232 |
+
+All three work (`samples/F-combo-low-1536-medium-1536-low-1280.jpg`, top to bottom). The four figures share one design, closer than two separate calls give. Low is clean; medium is richer and its sprites are a bit larger. Trade-off: the splash is only about 500x640 pixels, against 640x1024 alone. `split.py` cuts three figures, so four need a small change (engine work).
+
 ## Verdict
 
-Name the style precisely (crisp cel-shaded anime, flat color blocks, hard shadows). The best value is gpt-image-2 at low on its smallest size: about $0.004 a splash or a sprite sheet. It beats mini at high ($0.034–0.05). Switching models is the designer's call (D-0312 names mini medium).
+Name the style precisely (crisp cel-shaded anime, flat color blocks, hard shadows). The best value is gpt-image-2 at low on its smallest size: about $0.004 a splash or a sprite sheet. It beats mini at high ($0.034–0.05). Switching models is the designer's call (D-0312 names mini medium). One call can also draw the splash and the three sprites together at 1536x640 (run F): about $0.004 a merc, with a more consistent design, but a smaller splash.

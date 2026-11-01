@@ -73,6 +73,7 @@ Rules:
 - **gpt-image-1-mini at low draws readable three-pose foe sprite sheets for about $0.004 a sheet.** Ask for small figures (about two thirds of the panel height), or a weapon crosses panels and leaks into the split (E-0033)
 - **Character appeal in gpt-image-1-mini comes from the prompt and the format, not the quality setting.** A single-figure splash (body type, outfit and pose spelled out) at medium, about $0.013, gets close to the Live A Hero reference; three small side-view poses can't (E-0033)
 - **gpt-image-2 at low on its smallest size (640x1024; mini allows only 1024+) draws polished cel-shaded anime splashes and three-pose sprite sheets for about $0.004, better than gpt-image-1-mini at high ($0.034).** Name the style precisely: crisp lineart, flat color blocks, hard-edged cel shadows (E-0035)
+- **One gpt-image-2 low call at 1536x640 draws a character's splash plus its three battle poses for about $0.004, more consistent than two calls; the splash comes out smaller (about 500x640)** (E-0035)
 
 ## Doesn't work
 
