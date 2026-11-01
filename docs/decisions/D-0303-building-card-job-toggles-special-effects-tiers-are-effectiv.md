@@ -45,6 +45,12 @@ The building pass of 2026-11-01 (D-0300) simplified relics, workers and theming 
 
 **Tier 5 is after v5** (designer, 2026-11-01: "tier 5 is after v5, just put all tier 5 work for after v5"). v5 builds tiers 1–4 for every building and need; all tier-5 (postgame) design, for buildings and needs alike, waits until after v5.
 
+**The card format: one upgrade per unlock** (designer, 2026-11-01: "nah i think i want something like this. Farm. Unlocks farm job (unlimited). yields vegetable. Locked behind upgrade: grain, flax, ... (each one is separate upgrade. more upgrades = more fun). toggle: ... (each toggle also locked behind upgrade). the effectivness only upgrade(s) no need to list, by default all have one effectivness only upgrade per tier. the amount of effectivness it adds / how much it cost to build is balancer job."). This replaces the tier table above:
+- **Building it** unlocks its Job (with its slot count) and its base output (the Farm: vegetables).
+- **Every other unlock is its own upgrade:** each yield, recipe, toggle and special effect. More upgrades are more fun.
+- **Each building has one effectiveness-only upgrade per tier by default,** not listed on the card; the balancer sets its amount and cost.
+- Claude's note: each unlock upgrade carries the tier it opens at (the tier rule for toggles; a yield arrives by the need tier that first uses it).
+
 ## Consequences
 
 - Designing a building is filling in its card; prices and effectiveness amounts are the balance pass's (D-0302).
