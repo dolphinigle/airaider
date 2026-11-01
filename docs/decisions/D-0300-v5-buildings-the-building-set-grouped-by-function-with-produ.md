@@ -825,6 +825,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Holy essence from sweets + oil** (designer, 2026-11-01: \"holy is sweets + oil\").
 
+**Dark essence from beasts + ink** (designer, 2026-11-01: \"beasts + ink good\").
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
