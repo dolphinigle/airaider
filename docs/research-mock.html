@@ -68,6 +68,9 @@ h1 { font-size: 1.9rem; }
 .order .c, .order .e { font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums; }
 .order .e.low { color: var(--warn); font-weight: 600; }
 .order .up { color: var(--muted); font-size: .78rem; }
+.order li { grid-template-columns: 1.6em 1fr auto auto auto; }
+.tg { font: 600 .72rem var(--body); border: 1px solid var(--line); background: transparent; color: var(--brass); border-radius: 4px; padding: 1px 6px; cursor: pointer; }
+.node.off { opacity: .55; border-style: dashed; background: var(--bg); }
 pre.text { margin: 0; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; font: .8rem/1.5 var(--mono); }
 details summary { cursor: pointer; font-weight: 600; }
 </style>
@@ -75,7 +78,7 @@ details summary { cursor: pointer; font-weight: 600; }
 <div class="wrap">
   <header>
     <h1>Research</h1>
-    <p class="note"><span class="badge">Claude's mock v4 · D-0292, D-0300, D-0303, D-0307 · numbers are placeholders</span> Two levels of tree. <b>Research</b> costs only Prestige and only unlocks; each node needs its parent. Then you <b>build</b> it (goods and gold, no Prestige). A built building opens its own <b>tree</b>: every upgrade costs Prestige and materials (tiers, yields, toggles, slots, effectiveness). Stacked nodes can be clicked again (a Farmer slot each time); a node shows what the next one costs. Anything paid in Prestige can be undone, which frees the Prestige.</p>
+    <p class="note"><span class="badge">Claude's mock v5 · D-0292, D-0300, D-0303, D-0307 · numbers are placeholders</span> Two levels of tree. <b>Research</b> costs only Prestige and only unlocks; each node needs its parent. Then you <b>build</b> it (goods and gold, no Prestige). A built building opens its own <b>tree</b>: every upgrade costs Prestige and materials (tiers, yields, toggles, slots, effectiveness). Stacked nodes can be clicked again (a Farmer slot each time); a node shows what the next one costs. Anything paid in Prestige has a Disable switch: it stays built, goes dark and frees its Prestige; Enable uses the Prestige again.</p>
   </header>
 
   <section class="bar" aria-label="Prestige">
@@ -114,12 +117,12 @@ details summary { cursor: pointer; font-weight: 600; }
 // ---------- data ----------
 // research node: [id, parent(s), subtitle, start?]
 const RESEARCH = {
-  Morale: { note: "All six needs are equal, like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building; Food comes free. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", ramp: true, nodes: [
-    ["Mess Hall", null, "Food · start", true], ["Tavern", "Mess Hall", "Drink · water"], ["Bathhouse", "Mess Hall", "Hygiene · hot bath (wood)"],
-    ["Laundry", "Mess Hall", "Clothing · linen"], ["Infirmary", "Mess Hall", "Medicine · herbs · Patients"], ["Common Room", "Mess Hall", "Entertainment · workers"]] },
-  Captives: { note: "Housing and the captives' dreads; captives come around tier 2.", nodes: [
+  Morale: { note: "The Dormitory comes first; it opens all six needs, equal like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", ramp: true, nodes: [
     ["Dormitory", null, "Merc rooms · start", true],
-    ["Captive Quarters", "Dormitory", "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captive Quarters", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
+    ["Mess Hall", "Dormitory", "Food · vegetables"], ["Tavern", "Dormitory", "Drink · water"], ["Bathhouse", "Dormitory", "Hygiene · hot bath (wood)"],
+    ["Laundry", "Dormitory", "Clothing · linen"], ["Infirmary", "Dormitory", "Medicine · herbs · Patients"], ["Common Room", "Dormitory", "Entertainment · workers"]] },
+  Captives: { note: "Housing and the captives' dreads; captives come around tier 2. The two dreads are parallel.", nodes: [
+    ["Captive Quarters", null, "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captive Quarters", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
     ["Farm", null, "Vegetables · start", true],
     ["Tailor", "Farm", "Linen from flax · T1"], ["Kitchen", "Farm", "Gruel from grain · T2"], ["Shrine", "Kitchen", "Holy essence · T4"],
@@ -181,8 +184,8 @@ function genericTree(name, sub) {
 }
 
 // ---------- state ----------
-let held = 58, gold = 340;
-let order = [["Tavern", 5, "research"], ["Hunter's Lodge", 5, "research"], ["Training Ground", 5, "research"], ["Dormitory: Bathroom", 4, "upgrade"], ["Bathhouse", 8, "research"], ["Garden", 15, "research"], ["Kitchen", 9, "research"]];
+let held = 80, gold = 340;
+let order = [["Mess Hall", 6, "research"], ["Tavern", 11, "research"], ["Hunter's Lodge", 5, "research"], ["Training Ground", 5, "research"], ["Dormitory: Bathroom", 4, "upgrade"], ["Bathhouse", 16, "research"], ["Garden", 15, "research"], ["Kitchen", 9, "research"]];
 const rOwned = new Set([...Object.values(RESEARCH).flatMap(s => s.nodes.filter(n => n[3]).map(n => n[0])), ...order.filter(o => o[2] === "research").map(o => o[0])]);
 const bState = {}; // building -> {id: count}
 function bs(name) {
@@ -206,11 +209,22 @@ function nextCost(t, n) { // the net cost of the next one
   if (!x?.prestige) return { num, text: cost };
   return { num, text: `◆ ${num}` + (x.mat ? ` + ${x.mat.replace(/, \+.*$/, "")}${x.step ? " (rising)" : ""}` : " Prestige") };
 }
-const used = () => order.reduce((a, o) => a + o[1], 0);
+// Disable (D-0307): a disabled entry stays bought but goes dark and frees its Prestige; enabling costs the Prestige again
+const off = new Set();
+const used = () => order.reduce((a, o) => a + (off.has(o[0]) ? 0 : o[1]), 0);
 function eff(list, h) {
-  let short = list.reduce((a, o) => a + o[1], 0) - h; const e = list.map(() => 100);
-  for (let i = list.length - 1; i >= 0 && short > 0; i--) { const t = Math.min(short, list[i][1]); e[i] = Math.round(100 * (1 - t / list[i][1])); short -= t; }
+  let short = list.reduce((a, o) => a + (off.has(o[0]) ? 0 : o[1]), 0) - h; const e = list.map(o => off.has(o[0]) ? 0 : 100);
+  for (let i = list.length - 1; i >= 0 && short > 0; i--) { if (off.has(list[i][0])) continue; const t = Math.min(short, list[i][1]); e[i] = Math.round(100 * (1 - t / list[i][1])); short -= t; }
   return e;
+}
+const entriesOf = (b, label) => order.map(o => o[0]).filter(n => n === `${b}: ${label}` || n.startsWith(`${b}: ${label} #`));
+function descendants(tree, id) { const k = tree.filter(t => t[1] === id).map(t => t[0]); return k.concat(...k.map(c => descendants(tree, c))); }
+function setOff(names, val) { names.forEach(n => val ? off.add(n) : off.delete(n)); }
+function toggleEntry(name) { // from the in-use list
+  const turnOff = !off.has(name); setOff([name], turnOff);
+  if (turnOff && !name.includes(": ")) setOff(order.map(o => o[0]).filter(n => n.startsWith(name + ": ")), true); // research off: its building goes dark
+  if (turnOff && name.includes(": ")) { const [b, rest] = name.split(": "), B = bs(b), t = B.tree.find(t => t[2] === rest.replace(/ #\d+$/, "")); if (t) descendants(B.tree, t[0]).forEach(d => setOff(entriesOf(b, B.tree.find(x => x[0] === d)[2]), true)); }
+  render();
 }
 // ---------- layout ----------
 function layout(nodes) { // nodes: [{id, parent}] -> {id:{x,y}}
@@ -251,8 +265,9 @@ function render() {
     const S = RESEARCH[tab];
     drawCanvas(S.nodes.map(([id, parent, sub, start]) => {
       const own = rOwned.has(id), open = !parent || rOwned.has(parent);
-      return { id, parent, label: id, sub, edgeOn: own, cls: own ? "owned" : open ? "avail" : "locked",
-        st: own ? (start ? "✓ start" : "✓ researched") + " · open ▸" : open ? `◆ ${rCost(id)} Prestige` : `needs ${parent}` };
+      const dark = off.has(id);
+      return { id, parent, label: id, sub, edgeOn: own && !dark, cls: dark ? "owned off" : own ? "owned" : open ? "avail" : "locked",
+        st: dark ? "⏻ disabled" : own ? (start ? "✓ start" : "✓ researched") + " · open ▸" : open ? `◆ ${rCost(id)} Prestige` : `needs ${parent}` };
     }));
     detailResearch();
   } else {
@@ -262,12 +277,15 @@ function render() {
       const max = x?.max ?? 1, full = n >= max;
       const nc = nextCost(B.tree.find(t => t[0] === id), n).text;
       const st = rep ? `${n} / ${max === Infinity ? "∞" : max}${full ? "" : " · next " + nc}` : n ? "✓ owned" : open ? cost : `needs ${B.tree.find(t => t[0] === parent)[2]}`;
+      const ents = entriesOf(inside, label), dark = ents.length > 0 && ents.every(e => off.has(e));
+      if (dark) return { id, parent, label, sub, st: "⏻ disabled", edgeOn: false, cls: "owned off" + (rep ? " repeat" : "") };
       return { id, parent, label, sub, st, edgeOn: n > 0, cls: [(rep && n > 0) || (!rep && n) ? "owned" : open ? "avail" : "locked", rep ? "repeat" : "", kind === "tier" ? "tiernode" : ""].join(" ") };
     }));
     detailBuilding();
   }
   const e = eff(order, held);
-  $("order").innerHTML = order.map((o, i) => `<li><span class="n">${i + 1}</span><span>${o[0]}${o[2] === "upgrade" ? ' <span class="up">(upgrade)</span>' : ""}</span><span class="c">${o[1]}</span><span class="e ${e[i] < 100 ? "low" : ""}">${e[i]}%</span></li>`).join("");
+  $("order").innerHTML = order.map((o, i) => `<li><span class="n">${i + 1}</span><span>${o[0]}${o[2] === "upgrade" ? ' <span class="up">(upgrade)</span>' : ""}</span><span class="c">${o[1]}</span><span class="e ${off.has(o[0]) ? "" : e[i] < 100 ? "low" : ""}">${off.has(o[0]) ? "off" : e[i] + "%"}</span><button class="tg" data-k="${o[0]}">${off.has(o[0]) ? "Enable" : "Disable"}</button></li>`).join("");
+  document.querySelectorAll(".tg").forEach(b => b.onclick = () => toggleEntry(b.dataset.k));
   textView();
 }
 function shortfallLines(name, c) {
@@ -280,9 +298,9 @@ function detailResearch() {
   const [id, parent, sub, start] = n;
   if (rOwned.has(id)) {
     const i = order.findIndex(o => o[0] === id), e = i >= 0 ? eff(order, held)[i] : 100;
-    $("detail").innerHTML = `<h2>${id}</h2><div class="kv"><span>${sub}</span><span>${start ? "starting base" : "researched"}</span></div><div class="kv"><span>Efficiency</span><span>${e}%</span></div><div class="btns"><button class="btn" id="open">Open building tree ▸</button>${i >= 0 ? '<button class="btn ghost" id="unlearn">Undo (frees its Prestige)</button>' : ""}</div>`;
+    $("detail").innerHTML = `<h2>${id}</h2><div class="kv"><span>${sub}</span><span>${start ? "starting base" : "researched"}</span></div><div class="kv"><span>Efficiency</span><span>${e}%</span></div><div class="btns"><button class="btn" id="open">Open building tree ▸</button>${i >= 0 ? `<button class="btn ghost" id="unlearn">${off.has(id) ? "Enable (uses " + order[i][1] + " Prestige)" : "Disable (frees its Prestige; the building goes dark)"}</button>` : ""}</div>`;
     $("open").onclick = () => { inside = id; sel = null; render(); };
-    if ($("unlearn")) $("unlearn").onclick = () => { order.splice(i, 1); rOwned.delete(id); sel = null; render(); };
+    if ($("unlearn")) $("unlearn").onclick = () => toggleEntry(id);
   } else if (!parent || rOwned.has(parent)) {
     const c = rCost(id);
     $("detail").innerHTML = `<h2>${id}</h2><div class="kv"><span>${sub}</span><span></span></div><div class="kv"><span>Prestige cost</span><span>${c}</span></div><div class="kv"><span>In use after</span><span>${used() + c} of ${held}</span></div>${shortfallLines(id, c)}<div class="btns"><button class="btn" id="buy">Research ${id}</button></div>`;
@@ -307,10 +325,13 @@ function detailBuilding() {
     h += `<div class="kv"><span>${rep ? "Next one costs" : "Cost"}</span><span>${NC.text}</span></div>` + (pc ? shortfallLines(`${inside}: ${label}`, pc) : "") +
       `<div class="btns"><button class="btn" id="buy">${rep ? "Buy one more" : "Buy"}</button></div>`;
   }
-  const undoKey = order.map(o => o[0]).lastIndexOf(`${inside}: ${label}${rep ? " #" + n : ""}`);
-  if (x?.prestige && n > 0 && undoKey >= 0) h += `<div class="btns"><button class="btn ghost" id="undo">Undo${rep ? " one" : ""} (frees its Prestige)</button></div>`;
+  const ents = entriesOf(inside, label), onE = ents.filter(e => !off.has(e)), offE = ents.filter(e => off.has(e));
+  const kids = descendants(B.tree, id).filter(d => have[d] > 0).length;
+  if (onE.length) h += `<div class="btns"><button class="btn ghost" id="dis">Disable${rep ? " one" : ""}</button></div><p class="note" style="margin:0">Frees its Prestige; it stays built.${kids ? ` Everything after it (${kids}) goes dark too.` : ""}</p>`;
+  if (offE.length) h += `<div class="btns"><button class="btn" id="ena">Enable${rep ? " one" : ""} (uses its Prestige again)</button></div>`;
   $("detail").innerHTML = h;
-  if ($("undo")) $("undo").onclick = () => { order.splice(undoKey, 1); have[id] = n - 1; render(); };
+  if ($("dis")) $("dis").onclick = () => toggleEntry(onE[onE.length - 1]);
+  if ($("ena")) $("ena").onclick = () => toggleEntry(offE[0]);
   if ($("buy")) $("buy").onclick = () => {
     if (x?.prestige) order.push([`${inside}: ${label}${rep ? " #" + (n + 1) : ""}`, NC.num, "upgrade"]);
     else gold -= NC.num;
