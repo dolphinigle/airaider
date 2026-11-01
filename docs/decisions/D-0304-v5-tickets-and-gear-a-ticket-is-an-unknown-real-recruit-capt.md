@@ -58,9 +58,8 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **The mod pool is all skills,** battle and non-battle.
 - **No subtype: a kit is the whole outfit** ("Worn Mercenary Outfit").
 - **Item level works as a relic's:** it only caps the mods' stars (D-0299's cap table). The material ticket's level becomes the kit's.
-- Claude's draft: **1–3 mods** rolled, as for relics; the kit's star tilts their stars. Seeds: the skills' seed lists and the ticket's text.
+- Mods: the count is below (v4's odds); the kit's star tilts their stars. Seeds: the skills' seed lists and the ticket's text.
 - **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal. A new kit is worn or sold (D-0301). **Captives wear kits too** (D-0300).
-- Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
 **Identify the material first, then forge; forging is a gamble** (designer, 2026-11-01, on Claude's open gear drafts: "ok i think the material ticket is the way then. material ticket when identified becomes a material with the bonuses, but still a material not yet forged. then, player see the material, either decide to sell it, or pay gold to FORGE it into an equipment to a merc. the forging process should incur additional randomness (maybe more mods randomly), so in path of exile term its like vaal orbing it."). This replaces "forging is the reveal" above, and D-0300's "from the ticket alone (no goods)" gains a gold cost:
 - **Identifying a material ticket reveals a material** with its bonuses (the picker above: level, Craftsmanship, skill mods), still unforged.
@@ -78,6 +77,10 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - The skill's star (cap and XP) is untouched.
 
 **Gear has no Craftsmanship** (designer, 2026-11-01: "craftsmanship is irrelevant for gaer", then "gear is purely for its passive effects"). Gear has nothing always there; it exists only for its passive effects, its mods. **Gear quality is its material's star** (designer, 2026-11-01, on Claude's lean of the sum of mod stars: "quality should just be the STAR of its material i think"): ~~the Armory and Colosseum average the star of the material each piece was forged from~~. **Replaced at once: quality is the highest mod star on the piece** (designer: "wait no just make it the MAX star on the gear"). The Armory and Colosseum average each piece's top mod star (D-0300); forging's ±½★ can move it.
+
+**Mod count and currencies** (designer, 2026-11-01, on Claude's 1–3 mods with the star tilting their stars, and dropping Hone and Kit Mod Reroll for v5: "for 2: just use v4 or let balancer decide. im ok with either. 4: sure"):
+- **Mod count starts from v4's star odds** (1★ 60/40 for 0/1 mods … 5★ 30/60/10 for 2/3/4); the balancer may change it. Claude's note for the balancer: gear is only its mods now, so a 0-mod piece does nothing; v4's 0-mod odds likely need to go.
+- **No Hone or Kit Mod Reroll in v5.** Forging is the gamble; Path of Exile-style currencies come after v5.
 
 ## Consequences
 
