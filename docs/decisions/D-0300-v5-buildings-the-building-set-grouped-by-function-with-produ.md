@@ -760,6 +760,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Production buildings take any number of workers** (designer, 2026-11-01, on Claude's standard tiers with workers at tiers 1 and 3: "i think for most production buildings, you instead want to allow infinite number of workers. so in their upgrade tree, there is one branch, each unlocks a new worker slot."). Most production buildings (gatherers and workshops) have a worker branch in their upgrade tree: each upgrade on it adds one worker slot, with no cap. Their tiers then carry facilities, yields, recipes and toggles, not slots. Claude's reading: the first worker slot still comes with the building (the worker rule), and each further slot costs more (Balance).
 
+**Throughput is not tier-locked** (designer, 2026-11-01: "so its not really \"tier locked\" -- if you are weak at farming you can just assign more farmers. if you have a strong farmer maybe 1 is enough"). A building's output is the sum of its workers' output, so several weak workers can stand in for one strong one; tiers lock only what a building can make (yields, recipes, toggles). Claude's note: every worker eats a full basket (D-0302), so three weak farmers cost three times the upkeep of one strong farmer, which keeps finding better recruits the itch.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
