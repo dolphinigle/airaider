@@ -216,7 +216,7 @@ td .chips + .chips { margin-top: 4px; }
 // Gathering buildings and what they yield. note = open point (shown with a red dot).
 const GATHER = [
   ["Farm", "Nature", [
-    ["vegetables"], ["grain"], ["flax"], ["oil", "seed press upgrade"],
+    ["vegetables"], ["grain"], ["flax"],
     ["fruit", "orchard"],
     ["flowers"]]],
   ["Pasture", "Animal Handling", [["milk", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["wool", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["honey", "beehives", false, [["flowers"]]], ["meat", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["hides", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["fertilizer"], ["beasts", "live animals, kept in cages and fed meat", false, [["cages", "meat"]]]]],
@@ -242,6 +242,7 @@ const MAKE = [
     ["iron tools", [["iron"]]], ["steel tools", [["steel"]]], ["glassware", [["sand", "coal"]], "furnace"],
     ["cages", [["iron", "rope"]]]]],
   ["Alchemy Lab", "Alchemy · oils, herbs", [
+    ["oil", [["flax"], ["flowers"]], "pressed from flax seed or flowers"],
     ["soap", [["oil", "flowers"]], "maker: Claude's draft", true],
     ["dye", [["flowers", "salt"]], "maker: Claude's draft", true],
     ["salve", [["herbs", "oil"]], "rubbed on"],
@@ -321,8 +322,8 @@ const BUILDINGS = [
       T("Guest Gallery", "relic: Decor", ["Guest Ale", ["beer"]]), T("Council Chamber", "relic: Decor", ["Sweetmeats", ["sweets"]])], "Tapestries are an optional want."],
   ]],
   ["Gatherers", "Claude's draft (2026-11-01), waiting on the designer: every tier opens one worker slot (merc or captive, the building's skill); a yield arrives no later than the tier that first needs it; how many slots is for Balance.", [
-    ["Farm", "Nature", "draft", [T("Fields", "Farmhand", null, ["vegetables", "grain", "flax"]), T("Orchard", "Farmhand", ["Watering", ["water"]], ["fruit", "flowers", "oil"]),
-      T("Irrigation Ditches", "Farmhand", ["Fertilizing", ["fertilizer"]]), T("Greenhouse", "Farmhand", ["Rich Soil", ["strong fertilizer"]])], "Oil from olives, in place of the seed press. Same toggle inputs as the Garden, for output instead of Prestige."],
+    ["Farm", "Nature", "draft", [T("Fields", "Farmhand", null, ["vegetables", "grain", "flax"]), T("Orchard", "Farmhand", ["Watering", ["water"]], ["fruit", "flowers"]),
+      T("Irrigation Ditches", "Farmhand", ["Fertilizing", ["fertilizer"]]), T("Greenhouse", "Farmhand", ["Rich Soil", ["strong fertilizer"]])], "Same toggle inputs as the Garden, for output instead of Prestige."],
     ["Pasture", "Animal Handling", "draft", [T("Pens", "Herder", null, ["milk", "meat", "hides", "fertilizer"]), T("Sheepfold", "Herder", ["Troughs", ["water"]], ["wool"]),
       T("Beehives", "Herder", ["Fattening", ["grain"]], ["honey"]), T("Cage Row", "Herder", ["Salt Lick", ["salt"]], ["beasts"])], "Animals eat vegetables or grain; honey from flowers; beasts from cages + meat."],
     ["Hunter's Lodge", "Survival", "draft", [T("Lodge", "Hunter", null, ["meat", "hides", "herbs"]), T("Fishing Dock", "Hunter", ["Nets", ["rope"]], ["fish"]),
@@ -336,7 +337,7 @@ const BUILDINGS = [
     ["Workshop", "Crafting", "todo", [], "Makes woodenware, splints, rope, practice weapons, games, parchment."],
     ["Tailor", "Tailoring", "todo", [], "A Tannery upgrade (leather) is named. Makes cloth, clothes, boots, towels, bandages."],
     ["Smithy", "Smithing", "todo", [], "Makes iron, steel, tools, jewelry, glassware, cages."],
-    ["Alchemy Lab", "Alchemy", "todo", [], "A Still upgrade (spirits) is named. Makes soap, dye, salve, potion, medicines, liqueur, ink."],
+    ["Alchemy Lab", "Alchemy", "todo", [], "A Still upgrade (spirits) is named. Makes oil (flax or flowers), soap, dye, salve, potion, medicines, liqueur, ink."],
     ["Kitchen", "Cooking", "todo", [], "Bakery (bread) and Brewery (beer, wine) upgrades are named."],
     ["Magic Workshop", "magic slots", "todo", [], "One slot per magic home job: Frost (ice), Holy (healing scrolls), Dark (obedience collars), Fire (fire stones), Lightning (strong fertilizer). Name open."],
   ]],

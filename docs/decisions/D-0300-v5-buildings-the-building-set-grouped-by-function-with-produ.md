@@ -738,6 +738,8 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Selling always works** (designer, 2026-11-01, on Claude's lean that selling relics, captives and gear needs no trader: "yes elling always work."). Only buying at the Market needs its worker.
 
+**Oil is made at the Alchemy Lab, from flax or flowers** (designer, 2026-11-01, on Claude's options (keep oil a raw Farm good, or refine it at the Alchemy Lab): "nah move it to alch lab. oil is either flax or flowers"). The Farm's seed press goes, and so does Claude's olive oil from the Orchard. Oil gives Alchemy, a thin skill, more load.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
