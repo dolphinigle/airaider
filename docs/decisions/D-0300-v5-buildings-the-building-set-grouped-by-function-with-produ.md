@@ -889,6 +889,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Stones renamed stone** (designer, 2026-11-01: \"rename stones to stone\").
 
+**Salt is made from stone at the Workshop** (designer, 2026-11-01: \"remove salt. add recipe stone -> salt (in workshop)\"). The Mine no longer yields salt; the Workshop makes salt from stone (a recipe upgrade).
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
