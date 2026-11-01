@@ -264,6 +264,13 @@ const MAKE = [
   ["Incinerator", "Fire magic", [["fire essence", [["spirits", "stone"]]]]],
   ["Laboratory", "Lightning magic", [["lightning essence", [["iron", "glassware"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
+// Each good's approximate tier: when it comes into play (its first use, directly or through what it makes). A balance frame only; tiers are not in the game (designer).
+const GOOD_TIER = {
+  "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
+  "grain": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 2, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
+  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
+  "beasts": 4, "gems": 4, "stone": 4, "salt": 4, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "holy essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
+};
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Basic clothes", ["basic clothes"]], ["Very hot bath", ["coal"]]],
@@ -414,7 +421,7 @@ function anyTier(n, seen = new Set()) {
   x.feeds.forEach(f => { const ft = anyTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
   return pmemo[n] = t;
 }
-const tierLabel = n => { const t = needTier(n); if (t != null) return "T" + t; const p = anyTier(n); return p != null ? "T" + p + " P" : "—"; };
+const tierLabel = n => GOOD_TIER[n] ? "T" + GOOD_TIER[n] : "—";
 
 function upstream(n, acc = new Set()) { goods.get(n).recipes.flat().forEach(i => { if (!acc.has(i) && goods.has(i)) { acc.add(i); upstream(i, acc); } }); return acc; }
 function downstream(n, acc = new Set()) { goods.get(n).feeds.forEach(f => { if (!acc.has(f)) { acc.add(f); downstream(f, acc); } }); return acc; }
@@ -543,7 +550,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
       const r = el("div", "trow"); r.append(el("span", "tn", "T" + t)); const cs = el("div", "chips");
       here.forEach(u => {
         if (u[0] === "y") cs.append(goodChip(u[1]));
-        else if (u[0] === "t") { cs.append(el("span", "tag", "⟳ " + esc(u[1]))); u[3].forEach(g => { cs.append(goodChip(g)); if (goods.has(g)) { const gt = needTier(g) ?? anyTier(g); if (gt != null && gt > t) bviol.push(`${name} T${t} ${u[1]}: ${g} is T${gt}`); } }); }
+        else if (u[0] === "t") { cs.append(el("span", "tag", "⟳ " + esc(u[1]))); u[3].forEach(g => { cs.append(goodChip(g)); if (goods.has(g)) { const gt = GOOD_TIER[g]; if (gt != null && gt > t) bviol.push(`${name} T${t} ${u[1]}: ${g} is T${gt}`); } }); }
         else cs.append(el("span", "tag", esc(u[1])));
       });
       r.append(cs); c.append(r);
@@ -572,11 +579,14 @@ if (location.hash === "#buildings") showTab("buildings");
 const pts = [];
 const viol = [];
 for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) {
-  const nt = needTier(g); if (nt != null && nt > +t) viol.push(`${b} T${t} ${label}: ${g} is T${nt}`); }
+  const nt = GOOD_TIER[g]; if (nt != null && nt > +t) viol.push(`${b} T${t} ${label}: ${g} is T${nt}`); }
 const prestigeOnly = [...goods.values()].filter(x => needTier(x.name) == null && x.users.some(u => u.kind === "Prestige")).map(x => x.name);
+const untiered = [...goods.keys()].filter(g => !GOOD_TIER[g]);
+const lateIn = [...goods.values()].flatMap(x => x.recipes.flatMap(r => r.filter(i => GOOD_TIER[i] > GOOD_TIER[x.name]).map(i => `${x.name} needs ${i} (T${GOOD_TIER[i]})`)));
+pts.push({ok: !untiered.length && !lateIn.length, text: untiered.length ? "Goods without a tier: " + untiered.join(", ") : lateIn.length ? "An input comes later than its good: " + lateIn.join("; ") : "Every good has an approximate tier, and no recipe needs a later-tier input.", goods: untiered});
 pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join("; ") : "Tier rule holds: every Prestige toggle consumes goods of its own tier or lower.", goods: []});
-pts.push({text: "Makers are Claude's draft (Alchemy Lab).", goods: ["soap", "dye"]});
-pts.push({text: "Prestige-only goods: no need uses them, so their tier comes from the toggle (shown as P).", goods: prestigeOnly});
+pts.push({text: "Maker is Claude's draft (Alchemy Lab).", goods: ["dye"]});
+pts.push({text: "Prestige-only goods: no need uses them.", goods: prestigeOnly});
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
 if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
 pts.push({text: "Tier 5 (postgame) luxury goods are to be designed for every need and building.", goods: []});

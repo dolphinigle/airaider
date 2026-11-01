@@ -911,6 +911,8 @@ The Garden now needs its Gardener to work; the buildings that run with no worker
 
 **Hair dye and the magicians' light show** (designer, 2026-11-01, on Claude's review of consumed goods: \"salve -> dye in hygienie is good. lightning essence in entertainment good.\"). Hygiene tier 4 takes hair dye (dye) in place of salve; Entertainment tier 4's Magicians consume lightning essence. Claude's other two swaps (honey scrub for Hygiene's cloaks, steel for the Armory's Refitting) are not taken.
 
+**Each good has an approximate tier** (designer, 2026-11-01: \"ok all buildings now really done right? if so you can now tier the goods like before.\"). A good's tier is when it first comes into play: the lowest tier at which a need, dread, Prestige toggle or production toggle uses it, directly or through a good made from it (a balance frame; tiers are not in the game). T1 (6): vegetables, flax, herbs, wood, water, linen. T2 (22): grain, fruit, flowers, milk, meat, hides, fish, coal, woodenware, planks, rope, games, parchment, leather, basic clothes, boots, bandages, oil, soap, salve, juice, gruel. T3 (22): wool, honey, fertilizer, sand, iron ore, practice weapons, cloak, belts and clasps, iron, steel, iron tools, steel tools, glassware, cages, spirits, potion, meal, bread, cheese, tea, beer, wine. T4 (19): beasts, gems, stone, salt, fine clothes, fine boots, jewelry, dye, medicines, liqueur, ink, feast, sweets, the five essences, strong fertilizer. No recipe needs a later-tier input. The ledger holds these as GOOD_TIER, and its tier checks use them.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
