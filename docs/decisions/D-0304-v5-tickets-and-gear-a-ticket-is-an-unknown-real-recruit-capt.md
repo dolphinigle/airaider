@@ -38,17 +38,28 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 - **Forging a material ticket at the Smithy reveals it as finished gear,** in one step.
 - **Every reveal is the same operation:** meeting a recruit or captive, identifying a relic, forging gear. Each one rolls the hidden thing from the ticket's star and asks the AI to pick and name from the ticket's text, then shows the result. Instant in game time.
 
-**Gear follows v4's kits** (designer, 2026-11-01, on Claude's gear draft: "for gear see v4, similar to that is good"; archive/v4/design/equipment.md). Brought into v5:
-- **A kit is one merc's whole set:** one item, bound to that merc, no slots. It has a material, a level, a star and 0–4 mods. A locker holds 4 per merc (1 worn, 3 spare); swapping between quests is free.
-- **The material has 1–3 traits** (concepts). The engine rolls the mods, weighted by the traits, among mods that fit the merc, never the same mod twice. The AI only names and flavors the kit.
-- **Star → mod count** on v4's odds (1★ 60/40 for 0/1 mods … 5★ 30/60/10 for 2/3/4). **Material level → kit level.**
-- **The chase is v4's:** early on, chase material level and reforge to keep up; at endgame, chase rare materials and a good series of mods. No crafting bench: a maxed kit comes only from luck.
+**Gear follows v4's kits** (designer, 2026-11-01, on Claude's gear draft: "for gear see v4, similar to that is good"; archive/v4/design/equipment.md). Kept from v4: one kit per merc, no slots; a locker of 4 (1 worn, 3 spare), swapped freely between quests; the chase (early, item level; endgame, a good set of mods); no crafting bench, so a maxed kit comes only from luck.
 
-What changes for v5 (from rulings already made, plus Claude's draft where marked):
-- **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal (above). A new kit is worn or sold (D-0301).
-- **Captives wear kits too** (the Colosseum's bonus, D-0300).
-- Claude's draft: **kit level** replaces v4's coin cap (v5 has no coins) with the D-0297 role: an on-level kit gives its full share of the extras, a kit behind the merc's level gives less. Sizes are the balancer's.
-- **Mods are simpler than v4's: a mod is a skill bonus** (designer, 2026-11-01: "i think mods should be simpler in ours. maybe just things like +1 Doctor, etc"). "+1 Doctor", "+1 Swords". v4's mod pool is not carried over.
+**Mods are skill bonuses** (designer, 2026-11-01: "i think mods should be simpler in ours. maybe just things like +1 Doctor, etc"). v4's mod pool and material traits are not carried over.
+
+**One reveal picker for every ticket** (designer, 2026-11-01, on Claude's draft: "wait isnt traits also?", then "and its also with random seeding etc right to ensure its a littel varied or something?"). Claude's draft, taken as the direction; it restates D-0298's and D-0299's pickers as one:
+- **The engine rolls the numbers:** how many graded picks, each pick's stars (tilted by the ticket's star, capped by its level), the always-there parts, and **one wild pick, completely random**, outside the AI.
+- **The engine deals** about 2 × the remaining count from the kind's pool, plain random, filtered by its rules. **Traits are dealt too:** binary, no stars, a hidden rarity weight.
+- **One AI call** reads the ticket's text and the seeds, picks from the deals, and names it. Without the AI, the engine's deal stands.
+- **Variety comes from the dealt inputs:** the random deal, the wild pick, seed nouns from per-kind lists, the ticket's text, and the rare traits (findings: variety only from dealt inputs; left free, the AI collapses).
+
+| | Traits (binary) | Graded picks | Always there |
+|---|---|---|---|
+| Merc / captive | race, gender, background, body, personality | skills | common skills (1★) |
+| Relic | Type, subtype | qualities (Skill, Element, Style) | Craftsmanship |
+| Gear | none | skill mods | Craftsmanship (Claude's draft) |
+
+**Gear on the picker** (designer, 2026-11-01: "gear pool should be ALL skills. gear doesnt need subtype i think its just the \"whole outfit\" eg \"worn mercenary outfit\" or something. definitely have gear item level works same as relic"):
+- **The mod pool is all skills,** battle and non-battle.
+- **No subtype: a kit is the whole outfit** ("Worn Mercenary Outfit").
+- **Item level works as a relic's:** it only caps the mods' stars (D-0299's cap table). The material ticket's level becomes the kit's.
+- Claude's draft: **a mod's stars are its bonus** (Doctor 2★ is +2 Doctor). **1–3 mods** rolled, as for relics; the kit's star tilts their stars. **Craftsmanship** is always there, star-rolled, and is the quality the Armory (mercs) and Colosseum (captives) average (D-0300). Seeds: the skills' seed lists and the ticket's text.
+- **Forging takes the material ticket alone** (D-0300), at the Smithy, with no worker; it is the reveal. A new kit is worn or sold (D-0301). **Captives wear kits too** (D-0300).
 - Claude's draft: **Hone and Kit Mod Reroll stay** as v4's rare quest drops (the first Path of Exile-style currencies, D-0289).
 
 ## Consequences
