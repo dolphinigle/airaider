@@ -41,6 +41,8 @@ The building pass of 2026-11-01 (D-0300) simplified relics, workers and theming 
 | Bathhouse | Attendant (Doctor), 2 (T1, T3) | none (its goods are in the Hygiene basket) | Hygiene services: hot bath (T1), very hot bath (T2), Barber and herbal bath (T3), Steam room and Spa (T4) |
 | Inn | Recruiter (Leadership), 2 (T1, T3) | Guest Ale (beer) T3: more recruit tickets | recruit tickets each week |
 
+**The card lists every unlockable by tier** (designer, 2026-11-01, on the Farm: "so i think u have to indicate in the design at special or what unlockables exists too. do farm again and show me"). Each card has a tier table: what each tier unlocks (Job slots, yields or recipes, toggles, special effects), beside its effectiveness step.
+
 ## Consequences
 
 - Designing a building is filling in its card; prices and effectiveness amounts are the balance pass's (D-0302).
