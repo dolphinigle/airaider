@@ -270,6 +270,8 @@ Common skills have no minimum (every merc has them).
 
 **Morale below the level's requirement caps the skills** (designer, 2026-11-01, NOW item 7, on Claude's proposal to drop D-0291's leaving: "if merc morale drops under the level req just add a peantly to all its skills, ie skill level is capped by level right so just penalty them to be eg say enough morale only for level 3, then levle 3."). A merc whose Morale supports only a lower level works and fights with every skill capped at that level (a Lv 8 merc with Morale for Lv 3 has its skills capped at 3). It lifts as soon as Morale recovers. Claude's reading: the cap is on the trained part only, so gear's decimal levels still add on top (D-0304); HP and the merc's level itself stay. **No merc leaves over unmet needs:** this replaces D-0291's "a merc whose needs stay unmet for too long leaves".
 
+**Negative gold stays** (designer, 2026-11-01, on Claude's rule that wages are always paid and nothing gold-priced can be bought below 0: "negative gold is fine, keep it. disallows you from spending gold on most stuffs"). Wages are paid even into debt; below 0 the player can't spend gold on most things (buildings, forging, the Market). Which spends stay allowed is the build's detail (Claude: only the weekly wages).
+
 ## Consequences
 
 - The merc card is designed: level and Morale with the level-up click, the merc star and skill stars (a tilted distribution), minimum stars, 0–2 battle skills, 4 common and 14 specific skills with attributes, star caps and XP falloff, attributes, and traits (race, gender, background, body, personality, injury).
