@@ -1,0 +1,187 @@
+# Quests, tickets and gear
+The weekly board of three quests, the value budget and its rewards, the run with Retreat, injuries, tickets (Unknowns) and their one reveal, forged gear, and the Market.
+
+Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Fights, foes, HP and abilities: [combat.md](combat.md). The merc card, injuries as traits, the pickers for mercs and relics, the gear locker: [mercs.md](mercs.md). Buildings, Jobs, effectiveness and goods: [base.md](base.md). The AI calls for the card, the run and the reveals: [ui-ai.md](ui-ai.md). Research that unlocks the Market: [prestige.md](prestige.md).
+
+## The board
+
+- **Three quests a week: one easy, one medium, one hard** (D-0305). Each is set against the roster's Power, so none feels like a pushover (D-0305, D-0308).
+- **One quest a week, or none.** The player sends one squad on one quest; skipping is a legitimate choice, and the whole roster stays on home jobs (D-0289, D-0305).
+- **Difficulty rises with quest level** through the foes' level table; battle mods do not ramp (D-0297). Detail: [combat.md](combat.md).
+- **Squad size grows 1 → 2 → 3** over the game, set on the card (D-0293). A merc with no battle skill may go, for checks (D-0308).
+- **The engine works without the AI:** difficulty, level, length and rewards are the engine's; the AI only picks from the engine's deals and writes (D-0289, D-0310, D-0321).
+
+## The quest card
+
+The card shows, before the pick (D-0305, D-0310):
+- **Difficulty** (easy, medium, hard), **level**, **star** and **squad size**.
+- **Family** (Humanoid, Beast, Undead, Construct, Eldritch, Unknown) with its Weak and Resist (D-0310).
+- **Battle mods** of its fights (D-0295, D-0310).
+- **Each check's skill**, so a check that can fail the quest is answerable (D-0305).
+- **Drops** (each Unknown and goods bundle, with the node it sits on) and the **gold** (D-0305).
+- **Length:** the line of nodes, fights and checks in order (D-0305).
+- **No branches and no "???" nodes** in v5 (D-0305).
+
+## The value budget
+
+- **Every reward has a value; a quest has a value budget** set by its level, star and length (D-0305). Values are in the one value unit pegged to gold (D-0321).
+- **Starting sketch (v4's formula):** V = P(L) × star factor × 0.25 × fights (the boss counts 2), with P(L) = 100 × (1 + 0.25(L − 1)) and star factor 0.6 / 0.8 / 1 / 1.25 / 1.5 for 1★–5★; v4's risk factor is dropped, since length now comes with difficulty (D-0305; the balancer's).
+- **The engine rolls the drops first, takes their value out of the budget, and pays the rest as gold** (D-0305).
+- **Three reward kinds** (D-0305):
+  - **Gold**, at full value.
+  - **Unknowns:** Strangers (recruits, captives) and Unidentified items (relics, materials). Priced from v4's curve as a start: value R(1★) × 1.686 per half star above 1★, rising with level (D-0305; the balancer's).
+  - **Goods:** a bulk amount of one good. **Goods are discounted in the budget:** a quest pays more goods than the same value would make at home (sketch: goods count at 50% of their value, so a quest pays 2×) (D-0305).
+- **Harder quests pay more** (D-0321): a longer line and a higher level raise the budget.
+- **Squad CHA and Temperate/Greedy traits adjust the quest's gold,** on top of the budget (D-0298). Detail: [mercs.md](mercs.md).
+
+## The War Room
+
+- **The War Room has no Job; its effectiveness raises board quality, not the number of quests** (D-0300, D-0305). It needs no worker and consumes nothing (D-0300).
+- **Board quality** means a richer board: higher level, star and budgets. There is no separate harder-quest unlock (D-0300, D-0305). How it is rolled: Open details.
+- **Reward targeting (War Room T2)** (D-0300, D-0305):
+  - The player ticks reward kinds and, for goods, names one wanted good.
+  - **Targeting applies only to next week's board** (D-0305).
+  - **It is a guarantee:** one quest on next week's board carries the wanted drop, inside that quest's budget. The targeted drop is rolled first and its value comes out of the budget (shrunk to fit). The quest it lands on is one of the three at random (D-0305; NOW build notes).
+  - **Ticked kinds only tilt the other drops;** they pick the kind, never the exact item or its roll (D-0289, D-0305).
+
+## A run
+
+- **A quest is a line of fights and checks that resolves on its own, one event after another;** nothing waits for a click (D-0289, D-0305). The squad walks from the left; foes or obstacles come from the right (D-0320).
+- **Length grows with difficulty:** easy short, hard long. Sketch: easy 2 fights + 1 check, medium 3 fights + 2 checks, hard 4 fights + 2 checks; the last fight holds the boss (D-0305, D-0310).
+- **Fights** are autobattles; HP carries between fights. Detail: [combat.md](combat.md) (D-0293, D-0305, D-0315).
+- **Checks name one skill; the engine sends the squad's best merc** for it (D-0305, D-0308). The check's skill gains XP (D-0298).
+- **A check has immediate impact only:** its outcome is one of the quest fails, the reward shrinks, or the reward grows. No buff or debuff carries to a later fight (D-0305).
+- **Drops sit on nodes;** passing a node banks its drop (D-0305).
+- **Retreat is an optional button, pressable at any time,** never a prompt (D-0305). **A retreat keeps what was found plus a share for the fights cleared** (D-0289, D-0308).
+- **Win:** the full reward. **Wipe** (every goer at 0 HP): the quest ends (D-0305).
+
+## Injuries and healing
+
+- **A merc at 0 HP is out of the fight and takes 1 injury;** it comes back with 1 HP in the next fight. No Death's Door (D-0305).
+- **At most 3 injuries; the 4th kills** (D-0305). The injury count always shows. Injury traits: [mercs.md](mercs.md).
+- **HP heals fully at the base; injuries stay until treated** (D-0305).
+- **The Infirmary's Patient Job heals injuries:** an injured merc in a Patient slot (max 2) has one injury treated at a time, the worst first; each injury needs work points from the Doctor's output, more for a higher-level merc (D-0305). The curve is the balancer's. Detail: [base.md](base.md).
+
+## Tickets: Unknowns
+
+- **One ticket system for recruits, captives, relics and materials** (D-0300, D-0304). Gear is the forged end of a material (D-0304).
+- **A ticket is a real thing you haven't met yet** (D-0304):
+  - recruit and captive tickets are **Strangers**, people you **Meet**;
+  - relic and material tickets are **Unidentified** items you **Identify**.
+- **"Ticket" is the design name; the game says what the unknown is** ("Stranger ★★ (recruit): a scarred deserter from the salt marsh"). The inventory tab is **Unknowns** (D-0304).
+- **A ticket carries a kind, a star, a level and a text line.** The text is the AI's entry point, and the reveal never contradicts it (D-0300, D-0304).
+- **The star is a first impression: a floor.** The reveal climbs v4's pull ladder from it and can surprise upward, never downward (D-0289, D-0304). Stop chances at each step (sketch, v4): 1★ 50% · 1½★ 60% · 2★ 70% · 2½★ 52% · 3★ 70% · 3½★ 75% · 4★ 80% · 4½★ 85% · 5★ 100%.
+- **Sources** (D-0300, D-0304): recruit Strangers from the Inn, quests and the Market; captive, relic and material Unknowns from quests and the Market only. No home Job makes them.
+
+### The reveal
+
+- **Revealing is instant in game time;** the only wait is the AI. Several run at once while the player does other things (D-0289, D-0304).
+- **Every reveal is one operation with one picker** (D-0304):
+  1. The engine rolls the numbers: the star (the ladder), how many graded picks, each pick's stars (tilted by the star, capped by the level), the always-there parts, and **one wild pick, completely random**.
+  2. The engine deals about 2 × the remaining count from the kind's pool, plain random, filtered by its rules; binary traits are dealt with a hidden rarity weight.
+  3. **One AI call** reads the ticket's text and seed nouns, picks from the deals and names the thing. Without the AI, the engine's deal stands.
+- **What each kind rolls:** mercs and captives, relics: [mercs.md](mercs.md). Materials: below.
+- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free cell), sold or passed; a relic goes to stock; a material becomes an identified material.
+
+### The Inn
+
+- **The Inn's Recruiter (Leadership, max 1) ends each staffed week with recruit Strangers** (D-0300). Unstaffed, it makes none (D-0300).
+- **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' floor star upward (D-0300). Starting sketch: v4's Merchant floor-star odds table (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per effectiveness step; never a 5★ floor.
+- **Inn toggles:** wood T2, beer T3, feast T4, each raising effectiveness (D-0300).
+- **Recruits are never artificially enhanced;** the junk rate rises by itself as the roster improves (D-0321).
+
+## Gear
+
+- **A material ticket is identified into a material** (D-0304): a star, a level, and skill mods. No subtype and no Craftsmanship; gear exists only for its mods (D-0304).
+- **Mods are skill bonuses from all skills,** battle and non-battle (D-0304).
+- **A mod adds a decimal skill level** ("+0.8 Doctor"), growing with its stars to about +3 at 5★. Sketch: +0.6 per star (D-0304). The skill's star, cap and XP are untouched (D-0304, D-0298).
+- **Item level caps the mods' stars** (the relic cap table in [mercs.md](mercs.md)); the material's star tilts them (D-0299, D-0304).
+- **Mod count starts from v4's odds:** 2★ 90/10 for 1/2; 3★ 50/45/5 for 1/2/3; 4★ 60/40 for 2/3; 5★ 30/60/10 for 2/3/4. A 1★ material has 1 mod (v4's 0-mod chance dropped: a 0-mod piece does nothing) (D-0304, sketch).
+- **An identified material is sold or forged** (D-0304).
+
+### Forging at the Smithy
+
+- **Building the Smithy unlocks forging;** forging needs no worker (D-0300).
+- **Forging costs gold** and turns an identified material into equipment for one merc or captive (D-0300, D-0304). Sketch cost: 0.3 × P(level) × 1.3^(star − 1) (v4).
+- **Forging rolls one outcome, like a Vaal Orb** (D-0304): as is (most; sketch 70%); +1 random mod, the wild pick from all skills (sketch 20%); one mod +½★, even past the level cap (rare; sketch 5%); one mod −½★ (rare; sketch 5%). It never destroys the piece.
+- **5★ is the hard cap** on any mod; only the level cap can be passed (D-0304).
+- **Forged equipment is bound to its merc and never sells** (D-0304).
+- **Gear quality is the highest mod star on the piece;** the Armory and Colosseum read it (D-0300, D-0304).
+- **One kit per merc, no slots; a locker of 4 (1 worn, 3 spare),** swapped freely between quests (D-0304). Detail: [mercs.md](mercs.md).
+
+## The Market
+
+- **The Market's Trader (Negotiation, max 1) is needed to buy;** selling always works, Trader or not (D-0300).
+- **The stall sells every Unknown kind from the start, and goods,** at a markup (D-0300, D-0305). It restocks weekly with about seven wares (D-0320).
+- **The Trader's output raises the wares' quality, never lowers the price** (D-0300).
+- **A bought ticket costs more than its expected sale,** so buying and selling never loops gold. Sketch: buy at 2 × value (D-0300, D-0305).
+- **Market toggles:** linen T2, iron tools T3, glassware T4 (D-0300).
+- **What sells for gold** (D-0300, D-0301, D-0304; NOW build notes): relics, captives, identified (unforged) materials, and captive, relic and material Unknowns at their floor value. Goods, currency, forged gear, mercs and recruit Strangers never sell.
+- **Goods bought here also seed production:** a raw gatherable's yield upgrade costs some of that good, from a quest drop or the Market (D-0305). Detail: [base.md](base.md).
+
+## Not in v5
+
+- Branches and "???" nodes in quests (D-0305).
+- Player skills used during a quest, from buildings (D-0289).
+- Harder or elite quest unlocks, a second squad, scouting by region, the Inn's role focus (D-0300).
+- The AI game master; AI-written merc quests (D-0289).
+- Hone, Kit Mod Reroll, Chaos Orb-like relic rerolls, the relic star reroll and other currencies (D-0289, D-0299, D-0304).
+- Skill Star-up (D-0308).
+- Tier 5 for the War Room, Inn, Smithy and Market (D-0303).
+- A separate Surgery building (D-0305).
+
+## Open details
+
+- **Difficulty levels:** quest level is set from the strongest squad of the card's size (mean level): easy at that level − 1, medium at it, hard at + 2; then the foe table does the rest. The AI never sets the level. Claude's reading of D-0305, D-0308, D-0310.
+- **Board quality via the star:** the level stays set by the roster (above); War Room output raises the odds of a quest star of 2★ and up (1★ by default), a star raising foe strength about ×1.1 (v4) and the budget by its factor. Claude's reading of D-0305 rule 6.
+- **Targeting stays set** until the player changes it; each board reads the setting as it stood when the week before ended. Claude's reading.
+- **Drop count:** easy 1, medium 2, hard 3 drops (Unknowns or goods), the rest gold; the boss's node always holds one. Claude's reading.
+- **Drop levels:** quest Unknowns carry the quest's level; their floor star is 1★, with ½★ steps more likely on higher-star quests. Claude's reading of D-0299.
+- **Goods drops** are dealt from goods whose tier is at most the base's highest unlocked tier + 1. Claude's reading.
+- **The wanted drop** may also be one Unknown kind, not only a good. A targeted goods bundle takes at most 50% of the budget (sketch). Claude's reading of D-0305.
+- **Gold on the line:** the budget's gold is split evenly over the fights and banked as each fight is won; that is the retreat's "share for the fights cleared". Claude's reading of D-0289.
+- **Wipe:** keeps 20% of the gold banked; drops found are lost (v4). Claude's reading.
+- **Check odds:** pass = 50% + 10% per effective skill level above the quest level + 1% per point of the skill's attribute above 10, clamped 5–95% (sketch). Claude's reading.
+- **Check outcomes:** each check is dealt one pass outcome (reward +10% of budget as gold) and one fail outcome (reward −10%, or on medium and hard quests, rarely, the quest fails); the card shows both. A failed quest ends as a retreat. Claude's reading of D-0305.
+- **Unpicked quests** vanish at week's end; the board rerolls every week. Claude's reading.
+- **Inn count:** 1 recruit Stranger per staffed week, at 1★ floor odds raised by output. Claude's reading.
+- **Market wares:** Unknowns at the roster's median level; one plain 1★ recruit Stranger always in stock. Claude's reading (v4).
+- **Forging with a full locker** asks the player to scrap one spare kit first. Claude's reading (v4).
+- **Healing work points:** an injury needs 10 × merc level WP (sketch). Every injury is −4 to one attribute, so "the worst first" means the oldest first. Claude's reading of D-0305.
+
+## Core gaps
+
+None.
+
+## Build checklist
+
+1. Each week's board offers exactly three quests, one easy, one medium and one hard, rerolled every week (D-0305).
+2. The player can skip the quest, and then no merc is away (D-0305).
+3. A quest card shows difficulty, level, star, squad size, family, battle mods, each check's skill, each drop on its node, the gold and the node line, and has no branch or "???" node (D-0305, D-0310).
+4. As generated (before squad CHA, traits and check outcomes), a quest's drops plus its gold add up to its value budget, with goods counted at their discounted value and gold at full value (D-0305).
+5. At equal star, a harder quest on the same board has a larger budget and a longer line than an easier one (D-0305, D-0321).
+6. With the AI off, the board, cards and rewards still generate in full (D-0289, D-0321).
+7. Targeting set this week changes only next week's board, on which at least one quest carries the wanted drop inside its budget (D-0305).
+8. Ticking reward kinds never fixes an exact item or its roll (D-0289).
+9. War Room output never changes the number of quests offered; over many seeded boards, higher output gives a higher mean budget (D-0300, D-0305).
+10. A run plays every node in order with no input; Retreat is accepted at any moment and is never asked (D-0305).
+11. A check names one skill, and the squad's merc with the highest effective level in it takes it (D-0305, D-0308).
+12. A check's outcome is only: quest fails, reward shrinks, or reward grows; no effect reaches a later fight (D-0305).
+13. Retreat keeps every drop on passed nodes plus a share of the gold for each fight cleared (D-0289, D-0305, D-0308).
+14. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP (D-0305).
+15. A merc's 4th injury kills it (D-0305).
+16. After a quest every merc has full HP and keeps its injuries (D-0305).
+17. Only a merc in the Infirmary's Patient Job (max 2) loses injuries, one at a time, the worst first, at a WP cost rising with its level (D-0305).
+18. Recruits, captives, relics and materials are all tickets with a kind, star, level and text; the player-facing text never says "ticket" (D-0304).
+19. A reveal never yields a star below the ticket's star (D-0304).
+20. Revealing takes no in-game time, and several reveals can run at once (D-0304).
+21. Every reveal uses one picker: engine-rolled numbers, one wild random pick, a deal, one AI pick; with the AI off the engine's deal stands (D-0304, D-0321).
+22. A staffed Inn yields recruit Strangers at week's end; an unstaffed Inn yields none; higher Inn output raises their floor star, not their count (D-0300).
+23. No home Job produces captive, relic or material Unknowns (D-0300).
+24. Forging needs a built Smithy and gold, no worker, and an identified material (D-0300, D-0304).
+25. A forge rolls exactly one outcome (as is, +1 mod, one mod +½★, one mod −½★) and never destroys the piece; no mod exceeds 5★ (D-0304).
+26. A gear mod adds a decimal to its skill's effective level, read unrounded, and every identified material has at least 1 mod (D-0304).
+27. Forged gear cannot be sold; identified materials can (D-0304).
+28. Buying at the Market needs a Trader in its Job; selling works without one; higher Trader output raises the wares' mean star, never lowers a price (D-0300).
+29. The Market sells every Unknown kind and goods; a bought Unknown always costs more than its sale value (D-0300, D-0305).
+30. Goods, forged gear, mercs and recruit Strangers never sell for gold (D-0301, D-0304).

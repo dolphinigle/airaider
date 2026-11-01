@@ -1,0 +1,1186 @@
+{
+ "source": "docs/research-mock.html",
+ "sections": [
+  {
+   "name": "Morale",
+   "note": "The Dormitory comes first; it opens all six needs, equal like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building. Unrelated to Production: a need's goods may come from a building you haven't researched yet.",
+   "ramp": true,
+   "nodes": [
+    {
+     "id": "Dormitory",
+     "parents": [],
+     "subtitle": "Merc rooms · start",
+     "start": true
+    },
+    {
+     "id": "Mess Hall",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Food · vegetables",
+     "start": false
+    },
+    {
+     "id": "Tavern",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Drink · water",
+     "start": false
+    },
+    {
+     "id": "Bathhouse",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Hygiene · hot bath (wood)",
+     "start": false
+    },
+    {
+     "id": "Laundry",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Clothing · linen",
+     "start": false
+    },
+    {
+     "id": "Infirmary",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Medicine · herbs · Patients",
+     "start": false
+    },
+    {
+     "id": "Common Room",
+     "parents": [
+      "Dormitory"
+     ],
+     "subtitle": "Entertainment · workers",
+     "start": false
+    }
+   ]
+  },
+  {
+   "name": "Captives",
+   "note": "Housing and the captives' dreads; captives come around tier 2. The two dreads are parallel.",
+   "ramp": false,
+   "nodes": [
+    {
+     "id": "Captive Quarters",
+     "parents": [],
+     "subtitle": "Captive cells · T2",
+     "start": false
+    },
+    {
+     "id": "Captives' Yard",
+     "parents": [
+      "Captive Quarters"
+     ],
+     "subtitle": "Keep dread · water",
+     "start": false
+    },
+    {
+     "id": "Torture Chamber",
+     "parents": [
+      "Captive Quarters"
+     ],
+     "subtitle": "Discipline dread",
+     "start": false
+    },
+    {
+     "id": "Training Pit",
+     "parents": [
+      "Captive Quarters"
+     ],
+     "subtitle": "Captive XP",
+     "start": false
+    }
+   ]
+  },
+  {
+   "name": "Production",
+   "note": "A building follows the one that makes its first input. T = the tier its goods are first used.",
+   "ramp": false,
+   "nodes": [
+    {
+     "id": "Farm",
+     "parents": [],
+     "subtitle": "Vegetables · start",
+     "start": true
+    },
+    {
+     "id": "Tailor",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Linen from flax · T1",
+     "start": false
+    },
+    {
+     "id": "Kitchen",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Gruel from grain · T2",
+     "start": false
+    },
+    {
+     "id": "Shrine",
+     "parents": [
+      "Kitchen"
+     ],
+     "subtitle": "Holy essence · T4",
+     "start": false
+    },
+    {
+     "id": "Pasture",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Milk · T2",
+     "start": false
+    },
+    {
+     "id": "Ritual Site",
+     "parents": [
+      "Pasture"
+     ],
+     "subtitle": "Dark essence (beasts) · T4",
+     "start": false
+    },
+    {
+     "id": "Alchemy Lab",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Oil from flowers · T2",
+     "start": false
+    },
+    {
+     "id": "Icehouse",
+     "parents": [
+      "Alchemy Lab"
+     ],
+     "subtitle": "Frost essence (potion) · T4",
+     "start": false
+    },
+    {
+     "id": "Pyre",
+     "parents": [
+      "Alchemy Lab"
+     ],
+     "subtitle": "Fire essence (spirits) · T4",
+     "start": false
+    },
+    {
+     "id": "Work Yard",
+     "parents": [],
+     "subtitle": "Wood, water · start",
+     "start": true
+    },
+    {
+     "id": "Hunter's Lodge",
+     "parents": [
+      "Work Yard"
+     ],
+     "subtitle": "Herbs, meat, hides · T1",
+     "start": false
+    },
+    {
+     "id": "Smithy",
+     "parents": [
+      "Work Yard"
+     ],
+     "subtitle": "Forging · metal at T3",
+     "start": false
+    },
+    {
+     "id": "Laboratory",
+     "parents": [
+      "Smithy"
+     ],
+     "subtitle": "Lightning essence · T4",
+     "start": false
+    },
+    {
+     "id": "Workshop",
+     "parents": [
+      "Work Yard"
+     ],
+     "subtitle": "Woodenware, planks · T2",
+     "start": false
+    },
+    {
+     "id": "Mine",
+     "parents": [
+      "Work Yard"
+     ],
+     "subtitle": "Coal, stone, ore · T2",
+     "start": false
+    }
+   ]
+  },
+  {
+   "name": "Prestige",
+   "note": "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.",
+   "ramp": true,
+   "nodes": [
+    {
+     "id": "Library",
+     "parents": [],
+     "subtitle": "Opens research · build first",
+     "start": true
+    },
+    {
+     "id": "Garden",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Gardener",
+     "start": false
+    },
+    {
+     "id": "Guild Hall",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Quests completed",
+     "start": false
+    },
+    {
+     "id": "Museum",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Relics in use",
+     "start": false
+    },
+    {
+     "id": "Armory",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Mercs' gear",
+     "start": false
+    },
+    {
+     "id": "Salon",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Courtiers",
+     "start": false
+    },
+    {
+     "id": "Zoo",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Keeper",
+     "start": false
+    },
+    {
+     "id": "Colosseum",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Captive gladiators",
+     "start": false
+    }
+   ]
+  },
+  {
+   "name": "Quest",
+   "note": "Quest buildings are KISS: effectiveness raises quality.",
+   "ramp": false,
+   "nodes": [
+    {
+     "id": "War Room",
+     "parents": [],
+     "subtitle": "Quest board · start",
+     "start": true
+    },
+    {
+     "id": "Market",
+     "parents": [
+      "War Room"
+     ],
+     "subtitle": "Buy Unknowns, goods",
+     "start": false
+    },
+    {
+     "id": "Inn",
+     "parents": [],
+     "subtitle": "Recruits · start",
+     "start": true
+    },
+    {
+     "id": "Training Ground",
+     "parents": [
+      "Inn"
+     ],
+     "subtitle": "Merc XP",
+     "start": false
+    }
+   ]
+  }
+ ],
+ "trees": {
+  "Farm": [
+   {
+    "id": "b",
+    "parent": null,
+    "label": "Farm",
+    "subtitle": "Farmer Job · vegetables",
+    "kind": "build",
+    "costText": "",
+    "cost": null,
+    "prestigeBase": null,
+    "owned": true,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": false,
+    "note": ""
+   },
+   {
+    "id": "slot",
+    "parent": "b",
+    "label": "Farmer slot",
+    "subtitle": "+1 Farmer each click · unlimited",
+    "kind": "slot",
+    "costText": "15g",
+    "cost": {
+     "gold": 15,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 2,
+    "owned": false,
+    "count": 2,
+    "max": null,
+    "step": 5,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "flax",
+    "parent": "b",
+    "label": "Flax",
+    "subtitle": "yield · tier 1",
+    "kind": "yield",
+    "costText": "10 flax + 20g",
+    "cost": {
+     "gold": 20,
+     "prestige": 0,
+     "goods": {
+      "flax": 10
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": "Flax needs flax: from a quest drop or the Market (D-0305)."
+   },
+   {
+    "id": "t2",
+    "parent": "b",
+    "label": "Tier 2: Furrows",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "40g · 30 wood",
+    "cost": {
+     "gold": 40,
+     "prestige": 0,
+     "goods": {
+      "wood": 30
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "grain",
+    "parent": "t2",
+    "label": "Grain",
+    "subtitle": "yield",
+    "kind": "yield",
+    "costText": "10 grain + 30g",
+    "cost": {
+     "gold": 30,
+     "prestige": 0,
+     "goods": {
+      "grain": 10
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "fruit",
+    "parent": "t2",
+    "label": "Orchard",
+    "subtitle": "yield · fruit",
+    "kind": "yield",
+    "costText": "10 fruit + 30g",
+    "cost": {
+     "gold": 30,
+     "prestige": 0,
+     "goods": {
+      "fruit": 10
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "flowers",
+    "parent": "t2",
+    "label": "Flowers",
+    "subtitle": "yield",
+    "kind": "yield",
+    "costText": "10 flowers + 30g",
+    "cost": {
+     "gold": 30,
+     "prestige": 0,
+     "goods": {
+      "flowers": 10
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "water",
+    "parent": "t2",
+    "label": "Watering",
+    "subtitle": "toggle · burns water",
+    "kind": "toggle",
+    "costText": "30g",
+    "cost": {
+     "gold": 30,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "e2",
+    "parent": "t2",
+    "label": "Effectiveness",
+    "subtitle": "tier 2",
+    "kind": "eff",
+    "costText": "35g · 20 planks",
+    "cost": {
+     "gold": 35,
+     "prestige": 0,
+     "goods": {
+      "planks": 20
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "t3",
+    "parent": "t2",
+    "label": "Tier 3: Granary",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "80g · 30 stone",
+    "cost": {
+     "gold": 80,
+     "prestige": 0,
+     "goods": {
+      "stone": 30
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "fert",
+    "parent": "t3",
+    "label": "Fertilizing",
+    "subtitle": "toggle · burns fertilizer",
+    "kind": "toggle",
+    "costText": "50g",
+    "cost": {
+     "gold": 50,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "e3",
+    "parent": "t3",
+    "label": "Effectiveness",
+    "subtitle": "tier 3",
+    "kind": "eff",
+    "costText": "60g · 20 iron",
+    "cost": {
+     "gold": 60,
+     "prestige": 0,
+     "goods": {
+      "iron": 20
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "t4",
+    "parent": "t3",
+    "label": "Tier 4: Estate",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "150g · 20 steel",
+    "cost": {
+     "gold": 150,
+     "prestige": 0,
+     "goods": {
+      "steel": 20
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "rich",
+    "parent": "t4",
+    "label": "Rich Soil",
+    "subtitle": "toggle · burns strong fertilizer",
+    "kind": "toggle",
+    "costText": "90g",
+    "cost": {
+     "gold": 90,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "e4",
+    "parent": "t4",
+    "label": "Effectiveness",
+    "subtitle": "tier 4",
+    "kind": "eff",
+    "costText": "110g · 10 glassware",
+    "cost": {
+     "gold": 110,
+     "prestige": 0,
+     "goods": {
+      "glassware": 10
+     }
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   }
+  ],
+  "Mess Hall": [
+   {
+    "id": "b",
+    "parent": null,
+    "label": "Mess Hall",
+    "subtitle": "Server Job · raw vegetables",
+    "kind": "build",
+    "costText": "",
+    "cost": null,
+    "prestigeBase": null,
+    "owned": true,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": false,
+    "note": ""
+   },
+   {
+    "id": "t2",
+    "parent": "b",
+    "label": "Tier 2: Long Tables",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "40g · 30 planks",
+    "cost": {
+     "gold": 40,
+     "prestige": 0,
+     "goods": {
+      "planks": 30
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "meat",
+    "parent": "t2",
+    "label": "Meat",
+    "subtitle": "toggle · Food good",
+    "kind": "toggle",
+    "costText": "25g",
+    "cost": {
+     "gold": 25,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "fish",
+    "parent": "t2",
+    "label": "Fish",
+    "subtitle": "toggle · Food good",
+    "kind": "toggle",
+    "costText": "25g",
+    "cost": {
+     "gold": 25,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "fruit",
+    "parent": "t2",
+    "label": "Fruit",
+    "subtitle": "toggle · Food good",
+    "kind": "toggle",
+    "costText": "25g",
+    "cost": {
+     "gold": 25,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "wood",
+    "parent": "t2",
+    "label": "Woodenware",
+    "subtitle": "toggle · Food good",
+    "kind": "toggle",
+    "costText": "25g",
+    "cost": {
+     "gold": 25,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "relic",
+    "parent": "t2",
+    "label": "Relic slot",
+    "subtitle": "Furniture or Decor",
+    "kind": "relic",
+    "costText": "40g",
+    "cost": {
+     "gold": 40,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "t3",
+    "parent": "t2",
+    "label": "Tier 3: Kitchen Pass",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "80g · 30 stone",
+    "cost": {
+     "gold": 80,
+     "prestige": 0,
+     "goods": {
+      "stone": 30
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "meal",
+    "parent": "t3",
+    "label": "Meal",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "45g",
+    "cost": {
+     "gold": 45,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "bread",
+    "parent": "t3",
+    "label": "Bread",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "45g",
+    "cost": {
+     "gold": 45,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "cheese",
+    "parent": "t3",
+    "label": "Cheese",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "45g",
+    "cost": {
+     "gold": 45,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "t4",
+    "parent": "t3",
+    "label": "Tier 4: Banquet Hall",
+    "subtitle": "building tier",
+    "kind": "tier",
+    "costText": "150g · 20 glassware",
+    "cost": {
+     "gold": 150,
+     "prestige": 0,
+     "goods": {
+      "glassware": 20
+     }
+    },
+    "prestigeBase": 6,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "sweets",
+    "parent": "t4",
+    "label": "Sweets",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "80g",
+    "cost": {
+     "gold": 80,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "feast",
+    "parent": "t4",
+    "label": "Feast",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "80g",
+    "cost": {
+     "gold": 80,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "pottery",
+    "parent": "t4",
+    "label": "Pottery",
+    "subtitle": "toggle",
+    "kind": "toggle",
+    "costText": "80g",
+    "cost": {
+     "gold": 80,
+     "prestige": 0,
+     "goods": {}
+    },
+    "prestigeBase": 3,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   }
+  ],
+  "Dormitory": [
+   {
+    "id": "b",
+    "parent": null,
+    "label": "Dormitory",
+    "subtitle": "merc rooms · no worker",
+    "kind": "build",
+    "costText": "",
+    "cost": null,
+    "prestigeBase": null,
+    "owned": true,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": false,
+    "note": ""
+   },
+   {
+    "id": "room",
+    "parent": "b",
+    "label": "Merc room",
+    "subtitle": "+1 room each click",
+    "kind": "slot",
+    "costText": "◆ 3 Prestige",
+    "cost": {
+     "gold": 0,
+     "prestige": 3,
+     "goods": {}
+    },
+    "prestigeBase": null,
+    "owned": false,
+    "count": 3,
+    "max": 15,
+    "step": 1,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "bath",
+    "parent": "b",
+    "label": "Bathroom",
+    "subtitle": "Morale amenity",
+    "kind": "eff",
+    "costText": "◆ 4 Prestige",
+    "cost": {
+     "gold": 0,
+     "prestige": 4,
+     "goods": {}
+    },
+    "prestigeBase": null,
+    "owned": true,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "rslot",
+    "parent": "b",
+    "label": "Room relic slot",
+    "subtitle": "one per room",
+    "kind": "relic",
+    "costText": "◆ 5 Prestige",
+    "cost": {
+     "gold": 0,
+     "prestige": 5,
+     "goods": {}
+    },
+    "prestigeBase": null,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   },
+   {
+    "id": "hearth",
+    "parent": "bath",
+    "label": "Hearth",
+    "subtitle": "Morale amenity",
+    "kind": "eff",
+    "costText": "◆ 6 Prestige",
+    "cost": {
+     "gold": 0,
+     "prestige": 6,
+     "goods": {}
+    },
+    "prestigeBase": null,
+    "owned": false,
+    "count": null,
+    "max": 1,
+    "step": null,
+    "prestige": true,
+    "note": ""
+   }
+  ]
+ },
+ "genericTree": [
+  {
+   "id": "b",
+   "parent": null,
+   "label": "{building}",
+   "subtitle": "{subtitle}",
+   "kind": "build",
+   "costText": "",
+   "cost": null,
+   "prestigeBase": null,
+   "owned": true,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": false,
+   "note": ""
+  },
+  {
+   "id": "slot",
+   "parent": "b",
+   "label": "Worker slot",
+   "subtitle": "+1 each click, up to the building's max",
+   "kind": "slot",
+   "costText": "20g",
+   "cost": {
+    "gold": 20,
+    "prestige": 0,
+    "goods": {}
+   },
+   "prestigeBase": 2,
+   "owned": false,
+   "count": 1,
+   "max": 3,
+   "step": 10,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "t2",
+   "parent": "b",
+   "label": "Tier 2",
+   "subtitle": "building tier",
+   "kind": "tier",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 6,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "e2",
+   "parent": "t2",
+   "label": "Effectiveness",
+   "subtitle": "tier 2",
+   "kind": "eff",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 3,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "t3",
+   "parent": "t2",
+   "label": "Tier 3",
+   "subtitle": "building tier",
+   "kind": "tier",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 6,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "e3",
+   "parent": "t3",
+   "label": "Effectiveness",
+   "subtitle": "tier 3",
+   "kind": "eff",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 3,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "t4",
+   "parent": "t3",
+   "label": "Tier 4",
+   "subtitle": "building tier",
+   "kind": "tier",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 6,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  },
+  {
+   "id": "e4",
+   "parent": "t4",
+   "label": "Effectiveness",
+   "subtitle": "tier 4",
+   "kind": "eff",
+   "costText": "goods + gold",
+   "cost": null,
+   "prestigeBase": 3,
+   "owned": false,
+   "count": null,
+   "max": 1,
+   "step": null,
+   "prestige": true,
+   "note": ""
+  }
+ ]
+}

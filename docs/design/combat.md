@@ -1,0 +1,256 @@
+# Combat and foes
+The autobattle: a squad of 1 to 3 mercs fires up to two locked abilities each on cooldowns against a quest's foes, and wins by Power plus the right answers to the foes' battle mods.
+
+Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, gear, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
+
+## The shape of combat
+
+- **Fights are full autobattles.** The player acts before the fight, by picking the squad and its order; inside it the only input is the Retreat button (D-0289, D-0293, D-0305).
+- **A fight is mostly a Power check, with a little strategy:** more levels, more mercs or more damage solve it. On harder quests the squad must also answer the foes' battle mods, or lose (D-0293, D-0297).
+- **The squad is 1, 2 or 3 mercs,** growing over the game; the quest sets the size (D-0293). Detail: [quests.md](quests.md).
+- **No per-quest loadout:** the player picks mercs, never their abilities (D-0293).
+- **Combat stays simple in v5:** one idea per ability, no synergies (D-0296).
+- **Power is a merc's computed combat number;** most combat stats funnel into it (D-0289). It shows on the Roster and the squad picker and sets the board's difficulty ([quests.md](quests.md)). Formula: Open details.
+- **A wide roster wins:** no merc answers everything, and the battle mods come in opposed pairs (Swarm / Single target, Evasive / Thorns), so no merc covers every quest (D-0293, D-0295).
+
+## The fight, second by second
+
+- **The fight is live, timed in seconds** (D-0293).
+- **Order:** the player sets the squad's order, as in v4; the front merc is the first living one (D-0296, D-0315). Foes stand in a line too; a boss's place in it depends on the boss (D-0295).
+- **Targeting is front to back** unless the ability says otherwise, for mercs and foes alike (D-0296).
+- **Each equipped ability fires as soon as its cooldown is up;** the cooldown restarts when it fires (D-0293).
+- **A global queue:** abilities that come up together wait in a queue and fire one after another, so animations never stack (D-0293).
+- **No auto-attack.** Between abilities a merc stands still (D-0293). A merc with no battle skill stands idle the whole fight, but takes hits when it is in front (D-0293, D-0308, D-0315).
+- **A fight ends when one side is down** (D-0315). Then the quest moves on with no click (D-0305).
+
+## Abilities
+
+- **A battle skill gives one ability,** rolled from that skill's pool: the engine deals three, the AI picks one; with the AI off, the engine's pick stands (D-0293, D-0294).
+- **A merc has 0, 1 or 2 battle skills, so 0 to 2 abilities, locked for life** with their mods (D-0293, D-0298).
+- **An ability's level is its battle skill's effective level** (trained + gear decimals) and scales its damage directly (D-0293, D-0297, D-0304, D-0308). Detail: [mercs.md](mercs.md).
+- **One hit per use** on its target(s). The one exception is Random Hits: its %/s is split over several hits, each at its own random foe (D-0296, D-0306).
+- **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
+- **Abilities carry plain generic names** (Quick Strike, Attack All Foes); the AI renames them in game, and battle skills are skinned for the merc (D-0293, D-0296).
+- **Healing is rare; damage always outpaces healing** (D-0293).
+- **Attributes:** STR adds damage, DEX shortens cooldowns, CON adds HP (D-0298). Detail: [mercs.md](mercs.md).
+
+### Targets and shapes
+
+| Shape | Who it hits |
+|---|---|
+| Single (default) | the front foe |
+| Splash | the front foe, and a smaller share to every other foe |
+| All | every foe |
+| Two-foe | the front foe and the one behind it |
+| Back line | the last foe in line |
+| Random | a random living foe, rolled per hit |
+
+The answer shapes are **Area, Random, Fast, Slow, Sure hit and Wound** (D-0296). Defense, dodge and buffs are Power, not answers (D-0294).
+
+### The 44 abilities (data)
+
+The ability list lives in `docs/battle-abilities.html` (its `SKILLS` array) and the build ports it to the engine's data (D-0296, D-0323). Shape per skill: `[skill, damage type, note or skill passive, abilities]`; per ability: `[name, effect text, cooldown s, worth %/s, answer shapes, tags]`. The port turns the effect text into fields: shape, %/s, splash %/s, hit count, sure hit, token and who gets it, wound seconds, passive (damage taken, dodge).
+
+| Skill | Type | Abilities (cooldown s) |
+|---|---|---|
+| Two-handed | Physical | Splash Attack (6), Attack All Foes (7), Heavy Strike (12) |
+| Polearm | Physical | Attack All Foes (5), Two-Foe Attack (6), Sure Strike (7) |
+| Weapon and Shield | Physical | Crippling Attack: Weak+ (5), Guarding Attack: passive −10% damage taken (5), Weakening Attack: Weak on every foe (6) |
+| Dual Wield | Physical | Quick Strike (2), Wounding Quick Strike (2), Random Quick Strike (1.5) |
+| Single Weapon | Physical | Sure Strike (5), Evasive Attack: passive +10% dodge (5), Heavy Sure Strike (9) |
+| Unarmed (passive +10% dodge) | Physical | Quick Strike (2), Heavy Strike (10), Evasive Quick Strike: passive +10% dodge (3) |
+| Shooting | Physical | Heavy Sure Strike (9), Random Hits ×4 (8), Back-Line Strike, sure (7) |
+| Throwing | Physical | Weakening Quick Strike: Weak (2.5), Random Hits ×3 (3.5), Crippling Attack: Weak+ (3.5) |
+| Fire Magic | Fire | Splash Attack (8), Quick Strike (2), Attack All Foes (12) |
+| Frost Magic | Frost | Heavy Strike (10), Weakening Attack All: Weak on each (8), Random Hits ×3 (4) |
+| Lightning Magic | Lightning | Random Hits ×3 (5), Quick Strike (1.5), Random Heavy Strike (8) |
+| Holy Magic | Physical | Empowering Attack: Strength on an ally (5), Rallying Attack: Strength on every ally (7), Empowering Attack All (7) |
+| Dark Magic | Chaos | Wounding Attack: no heal 3s (5), Crippling Attack: Weak+ (5), Empowering Attack: Strength on self or an ally (5) |
+| Animal Companion | Physical | Quick Strike (2.5), Heavy Strike (8), Empowering Attack, Weakening Attack, Random Hits ×3 (all 5) |
+
+Animal Companion has five abilities; the AI picks the pet and names them (D-0296). Minimum stars for battle skills: [mercs.md](mercs.md) (D-0298).
+
+## The ability budget
+
+- **Every ability is worth 100%/s** of the merc's base damage to one foe; on budget is 85–115%/s (sketch). The 44 sit at 90–105%/s (D-0306).
+- **Prices** (sketch, the balancer tunes them, never the rules) (D-0306):
+  - Area: each foe hit by "every foe" counts 2×, a splash 1×, two foes 1.5×.
+  - Random target ×0.8; can't be dodged ×1.1. Fast or slow costs nothing.
+  - Tokens: Weak 15%/s, Weak+ 30%/s, Strength 15%/s at a cooldown of 5s or less (× 5 ÷ cooldown above it); on every foe or ally ×2.
+  - A passive of X% less damage taken or +X% dodge is worth X%/s; can't heal 25%/s while it lasts. A skill's passive is paid by its abilities.
+  - Not priced: damage type, level, stars, mods.
+- **New mechanics are priced before use:** no ability uses an effect the table doesn't price (D-0306).
+
+## Damage types, dodge, crits
+
+- **Five damage types: Physical, Fire, Frost, Lightning, Chaos** (D-0296). Mercs have no resistances (D-0315).
+- **Dodge, no accuracy:** a merc's dodge is rolled per hit taken (D-0293). A sure hit ("can't be dodged") ignores dodge and Evasive (D-0293, D-0295).
+- **Foes have no dodge;** Evasive is their version (D-0315).
+- **Crits exist:** the Keen mod adds crit chance (D-0294). Base chance and multiplier: sketch 5%, ×2.
+
+## Tokens and passives
+
+- **A token works on its holder's next hit, then is spent** (D-0296):
+  - **Weak** (on a foe): its next hit deals 15% less. **Weak+:** 30% less.
+  - **Strength** (on a merc): its next hit deals 15% more.
+- **No heal** is a timed state: the foe can't heal for 3s (D-0296).
+- **Passives are fixed:** on from the fight's first second, never stacking or changing; using the ability adds nothing (D-0296).
+
+## Ability mods
+
+- **A mod is worth about +10% damage;** conditional ones are stronger, since they do nothing against the wrong foes (D-0294).
+- **Mod count is rolled (RNG, as in v4):** higher stars make more mods likelier, at most 5 (5 extremely rare), zero only at 1★ or 1½★ (D-0294, D-0308). Odds by star (sketch):
+
+  | Star | 0 | 1 | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|---|---|
+  | 1★ | 50 | 50 | | | | |
+  | 1½★ | 20 | 65 | 15 | | | |
+  | 2★ | | 60 | 35 | 5 | | |
+  | 2½★ | | 25 | 55 | 20 | | |
+  | 3★ | | | 55 | 40 | 5 | |
+  | 3½★ | | | 20 | 60 | 20 | |
+  | 4★ | | | | 60 | 39 | 1 |
+  | 4½★ | | | | 20 | 77 | 3 |
+  | 5★ | | | | | 90 | 10 |
+
+- **The engine deals mods; the AI picks;** with the AI off, the engine picks at random (D-0294, D-0321). At most one conversion per ability (D-0294, D-0308).
+- **Mods are themes:** a mod is a much weaker version of a theme's abilities, or a conversion that trades one theme for another (D-0294). The list may grow (D-0294).
+
+| Category | Mod | Effect (sketch) | Answers |
+|---|---|---|---|
+| Conversion | to X | damage becomes type X, +8%; never its own type | Weak / Resistant / Immune |
+| Pure | Potent | +10% damage | |
+| Pure | Leech | heals 10% of the damage dealt | |
+| Pure | Keen | +10% crit chance | |
+| Pure | Quick | −10% cooldown | |
+| Pure | Heavy | +50% cooldown, +65% damage | |
+| Pure | Charging | +20% damage in the fight's first 10s | |
+| Pure | Slow Start | −20% damage in the first 10s, +20% after | |
+| Pure | Guarded | −10% damage taken | |
+| Pure | Evasive | +10% dodge for the merc | |
+| Answer | Cleaving | 10% of the hit to every other foe | Swarm |
+| Answer | Focused | +30% against a lone foe | Single target |
+| Answer | Accurate | can't be dodged | Evasive |
+| Answer | Warded | this ability takes no Thorns damage | Thorns |
+| Answer | Wounding | the foes it hits can't heal for 3s | Regenerating |
+| Answer | Slayer | +30% to bosses | Boss |
+
+## Battle mods
+
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). They don't ramp with level (D-0297).
+
+| Battle mod | The foes | Answer |
+|---|---|---|
+| Swarm | 5 foes, the fight's strength split five ways | Area |
+| Single target | 1 foe holding the whole strength | Random targeting |
+| Evasive | the next hit on each foe deals 75% less, renewed every 4s (sketch) | Fast hits, sure hits |
+| Thorns | each merc hit that lands hurts its attacker | Slow hits; Warded |
+| Regenerating | foes heal over time | Wound (no-heal) |
+| Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
+| Weak / Resistant / Immune to X | from the family (below) | deal X / deal another type |
+
+- **Most fights have 2–4 foes;** Swarm makes 5, Single target 1 (D-0295, D-0310).
+- **The boss is oomph only:** bigger numbers, AI-named, no rule of its own, no required answer (D-0295, D-0310, D-0315).
+- **Type multipliers** (sketch): Weak +50% damage taken, Resistant −50%, Immune none (D-0295, D-0315).
+
+## Foes
+
+- **A foe is a name and a look:** no roles, kits, abilities or AI. The AI names 2–3 foes and the boss per quest (D-0310).
+- **Families: Humanoid, Beast, Undead, Construct, Eldritch, Unknown.** A quest has one, shown on its card (D-0310). Each fixes a Weak and a Resist:
+
+| Family | Weak | Resist |
+|---|---|---|
+| Undead | Fire | Frost |
+| Eldritch | Physical | Chaos |
+| Construct | Lightning | Physical |
+| Beast | Frost | Lightning |
+| Humanoid | Chaos | Fire |
+| Unknown | the engine deals about 3 balanced pairs or none; the AI picks one | |
+
+- **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
+- **One attack on a timer** (D-0315): when it runs out, the foe hits and the timer restarts; there is no queue. Each foe's first timer starts at a random offset.
+- **It hits the front merc,** the first living one in the squad's order; when that merc is out, the next takes the hits (D-0315).
+- **The hit has no type.** The merc's dodge is rolled; a Weak token on the foe cuts it; the merc's defensive passives cut it (D-0315).
+- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315).
+- **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
+
+## The ramp with quest level
+
+- **Foes grow by a hand-tuned table per quest level, not a formula** (D-0297). Sketch: about +20% HP and damage a level, matching a level of merc skill (D-0297, D-0321).
+- **Early rows** keep foes level with a bare merc of that level, so wrong types still win at levels 1–3. **Later rows** run ahead of skill level alone, so by level 18 the squad needs the right types, good gear and decent mods (D-0297).
+- **Skill level is the main Power lever;** gear, Morale (D-0297's "Comfort", renamed by D-0298) and room effects are the extras that close the late gap (D-0297).
+- **The spread is narrow:** the best normal squad plays about 1 level up, a stupid-optimized one 2–3 (D-0297).
+
+## HP, injuries, death, Retreat
+
+- **Merc HP comes from merc level and CON** (sketch: +20% a level) (D-0297, D-0298).
+- **HP carries over between a quest's fights,** and heals fully at the base (D-0293, D-0305).
+- **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight. No Death's Door (D-0305).
+- **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
+- **A wipe ends the quest** (D-0305).
+- **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
+- **Skill XP:** both battle skills gain XP in a fight (D-0298). Detail: [mercs.md](mercs.md).
+- **Shown:** the attack pose when a unit hits, the hurt pose when it is hit; the text UI logs each hit as a line (D-0315, D-0319, D-0320).
+
+## Not in v5
+
+- Generic threat battle mods (+20% damage and the like), more battle mods, more tokens (D-0295, D-0296).
+- The support skills (Doctor, Defender as battle skills) and the cut skills: Berserk, Executioner, Stealth, Alchemy, Beast Blood, Ancient Blood (D-0296).
+- AI-generated foe families (D-0310).
+- Foe attack patterns or telegraphed boss hits; the cheap fix if fights feel flat (D-0315).
+- Skill Star-up (postgame, D-0308).
+- The real-time AI game master, quest branches and "???" nodes (D-0289, D-0305). Detail: [quests.md](quests.md).
+
+## Open details
+
+- **Power:** the merc's summed ability %/s × base damage, with mods counted at their sketch values, times its max HP relative to a bare merc of its level, as one relative number; a merc with no battle skill has 0 Power. Claude's reading of D-0289.
+- **Base damage:** the merc's base damage per second comes from the ability's level through the same table as the foes, × (1 + STR bonus). Claude's reading.
+- **Global queue:** per merc; a queued ability fires 0.5s (sketch) after the one before it, and its cooldown restarts when it fires. Claude's reading.
+- **Opening cooldowns:** a merc's abilities start on a full cooldown; foes start at a random offset (D-0315). Claude's reading.
+- **Mod count:** rolled per ability from the odds table at its battle skill's star; the merc's star skews it through the skill-star roll (D-0298, D-0308). Claude's reading.
+- **Focused vs random targeting:** Single target's shape answer is random targeting (D-0296); Focused stays as its answer mod and counts only in fights that started with one foe. Claude's reading.
+- **Token holders:** "an ally" is a random living squad mate (self if alone); "self or an ally" is any living merc. A unit holds one debuff (the stronger stays) and one Strength at a time. Random Hits spend a Strength on the first hit. Claude's reading.
+- **Thorns:** each landed hit deals its attacker a flat 10% of a foe hit (sketch), so fast hits hurt more. Claude's reading.
+- **Regenerating:** foes heal 3% max HP a second (sketch). Claude's reading.
+- **Merc base dodge** is 0%; dodge comes from passives, mods and traits. Claude's reading.
+- **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family. Boss puts the boss in the last fight in place of one foe, so the counts hold (with Single target the lone foe is the boss). Claude's reading.
+- **Stalled fights:** a fight still running at 180s (sketch) ends as a Retreat. Claude's reading.
+- **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
+- **Simulation:** a fixed time step (sketch 0.1s) and the save's seeded RNG, so a fight replays the same and runs headless in the bench. Claude's reading. A fight must sim cheaply: a 240-week bench seed runs thousands of fights (D-0323).
+
+## Core gaps
+
+None.
+
+## Build checklist
+
+1. A fight runs with no player input; only Retreat can interrupt it (D-0289, D-0305).
+2. A squad takes 1 to 3 mercs in the player's order; the quest sets the size (D-0293, D-0296).
+3. A merc fires only its 0–2 locked abilities; with none, it never deals damage (D-0293, D-0308).
+4. An ability fires when its cooldown is up, and its cooldown restarts when it fires (D-0293).
+5. Two abilities ready at once fire one after another through the queue, never on the same instant (D-0293).
+6. A single-target ability hits the first living foe, a back-line one the last; foe attacks always hit the first living merc (D-0296, D-0315).
+7. Each Random Hits hit picks its own random living foe; a non-random ability hits each target once a use (D-0296).
+8. Hit size equals %/s × cooldown × base damage, before mods, tokens and type multipliers (D-0306).
+9. Every ability in the ported data sits at 85–115%/s on D-0306's price table (D-0306).
+10. Damage scales with the ability's skill level, gear decimals included (D-0297, D-0304).
+11. A sure hit is never dodged and ignores Evasive's cut (D-0293, D-0295).
+12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
+13. Weak cuts the holder's next hit by 15%, Weak+ by 30%, Strength adds 15% to the next hit, and each is then spent (D-0296).
+14. Passives are on from the first second and never grow with use (D-0296).
+15. A mod count never exceeds 5, and zero mods appear only at 1★ or 1½★ (D-0294).
+16. No ability has two conversion mods, or a conversion to its own type (D-0294).
+17. Swarm fights have 5 foes, Single target fights 1, others 2–4 (D-0295, D-0310).
+18. Weak, Resistant and Immune come from the quest's family table; Unknown takes a pair from a deal (D-0310).
+19. Evasive cuts the next hit on a foe by 75% and renews on its timer (D-0295, D-0315).
+20. Thorns hurts the attacker on every landed hit, except a Warded ability (D-0294, D-0315).
+21. Regenerating foes heal over time, and none heals while under a no-heal effect (D-0294, D-0315).
+22. Every normal foe in a fight shares HP, hit size and timer from the quest level's table, and the boss has bigger ones; foe numbers live in data, not code (D-0297, D-0310, D-0315, D-0321).
+23. Each foe's first attack comes at a random offset, then on its timer (D-0315).
+24. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP (D-0305).
+25. HP carries between a quest's fights and is full again at the base (D-0293, D-0305).
+26. A merc's 4th injury kills it (D-0305, D-0308).
+27. When every merc is out, the quest ends as a wipe (D-0305).
+28. With the AI off, fights, foe names and ability picks still resolve from the engine's deals (D-0294, D-0321).
+29. The text UI logs every hit as a line (D-0315).
+30. A hit of type X does more to a foe Weak to X, less to one Resistant, and nothing to one Immune; mercs take untyped hits (D-0295, D-0315).

@@ -1,0 +1,149 @@
+# The loop and the week
+One turn is one week: pick a quest and its squad, run the base, watch the quest, read the report, and grow the base and its mercs as high as they can go.
+
+## What the game is
+
+- **A turn-based RimWorld:** a colony of mercs lives at a base, works its jobs, and sends one squad on one quest a week (D-0289, D-0290).
+- **Squads are built for the quest, not for everything.** A quest shows what it holds, and the player sends the mercs who answer it; the rest stay home and work (D-0289). Detail: [quests.md](quests.md), [combat.md](combat.md).
+- **The pressure is growth, not outside threats** (Song of Syx): growing gets harder as the base grows. No new threats are added as the game goes on (D-0291).
+- **The core is fun without AI.** Every rule runs with the AI off; the AI only adds text and picks from the engine's deals (D-0289, D-0321). Detail: [ui-ai.md](ui-ai.md).
+
+## The goal
+
+- **Open-ended:** level the mercs and the base as high as you can. There is no win screen and no designed loss (D-0309).
+- **Early on, the goal is merc levels;** Prestige then becomes the key driver, and the two feed each other (D-0289, D-0292).
+- **Losses come only from injuries and dismissing.** A merc's 4th injury kills; nobody leaves over unmet needs or unpaid wages (D-0291, D-0298, D-0305).
+
+## The weekly path
+
+The screens run in a fixed loop: **Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320). Every screen also plays as text (D-0320, D-0322).
+
+1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go, for checks (D-0308).
+2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
+3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). **Retreat** is an optional button, pressable at any time; a retreat keeps what was found plus a share for the fights cleared (D-0289, D-0305, D-0308).
+4. **Reward.** The squad's splash art and each merc's result (D-0320).
+5. **Base report.** Two or three mercs' speech bubbles (skipped with the AI off), then what each worker made, then consumption and its effect (D-0320).
+
+### What the player decides in a week
+
+- **Which quest, and who goes** (or no quest) (D-0289, D-0305).
+- **Jobs.** Jobs are standing: a merc keeps its Job week to week; on a quest it is away and its slot idles that week (D-0320). Mercs who don't quest work (D-0291).
+- **Build or upgrade.** Building and upgrading are instant; there is no construction job (D-0291). Build costs goods and gold; upgrades cost goods, gold and Prestige (D-0301, D-0307).
+- **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
+- **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
+- **Level-up clicks** for mercs whose XP is full and Morale allows (D-0298).
+- **Reveal Unknowns** (meet, identify, forge), several at once, instant in game time (D-0304, D-0320).
+- **Market:** buy Unknowns and goods (buying needs a Trader at work); sell relics, captives, unforged materials, and captive, relic and material Unknowns (at their floor value) (D-0301, D-0304, D-0320). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
+- **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
+
+### How the week resolves
+
+Claude's reading of the order (the decisions fix the screens, not the steps). After End week:
+1. **The quest runs** live (Retreat is the player's only input) and its rewards are banked: gold, goods, Unknowns (D-0305).
+2. **The squad comes home:** HP heals fully; injuries stay until treated (D-0305).
+3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308).
+4. **Consumption:** each merc's need baskets, and each captive's Terror basket, draw from stock (D-0300, D-0302, D-0299).
+5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
+6. **Wages** are paid, even into debt (D-0291, D-0298).
+7. **XP:** merc XP from the quest and from work; skill XP from use (D-0291, D-0298, D-0308).
+8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock (D-0303, D-0305, D-0320).
+
+### Early weeks and later weeks
+
+- **Early, resource weeks alternate with quest weeks;** later the player wants a quest every week (D-0291). Both come from the skip choice, not a rule.
+- **Home and quests each supply what the other can't** (D-0289). The base's weekly economy stands on its own production chains; **a quest is each week's extra oomph** on top: gold, Unknowns and goods (D-0301, D-0305).
+
+## The opening
+
+Claude designs the opening for the prototype (D-0309). Starting numbers are sketches (D-0321).
+- **Roster:** 3 starter mercs, of whom 2 can fight (have a battle skill) (D-0298); Lv 1 and rolled like recruits (Claude, D-0309).
+- **Buildings, at tier 1:** Dormitory, Farm, Work Yard, War Room, Inn. The Library is unlocked and is the first thing built; once built it opens Prestige and the research tree (D-0307).
+- **Needs:** mercs start with no needs; each need is unlocked by research (D-0300). **Food alone has a penalty at zero:** with no Food served the mercs forage and Food gives negative Morale, so the Mess Hall is the natural first research (D-0307).
+- **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude).
+- **The first weeks (Claude's sketch):** build the Library → research the Mess Hall → build it and serve the Farm's vegetables → first level-ups. Meanwhile the Inn's Recruiter brings Strangers, and one fighter takes the one-merc quests.
+
+## Levels and the Morale gate
+
+Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
+- **Mercs and work skills level 1 to 20;** reaching 20 should be monumental (D-0291).
+- **Merc XP and skill XP are separate** (D-0298). A skill's level is capped by the merc's level (hard) and its star (soft) (D-0291, D-0298), so the merc's level is the cap on everything.
+- **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
+- **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
+- **Captives** have Terror in place of Morale, gating their own level-up click (D-0299).
+
+## Unmet needs and negative gold
+
+- **Nobody leaves.** A merc whose Morale supports only a lower level works and fights with every skill capped at that level; HP and the merc's level stay. It lifts as soon as Morale recovers (D-0298).
+- **A need is a score:** an unfilled need is just low; only Food gives a penalty at zero (D-0300, D-0307).
+- **Shared shortfalls may hit everyone** (D-0291), and a use the week's stock can't cover does not run (D-0308), so a missing good costs every merc who used it that Morale.
+- **Gold can go negative.** Wages are paid into debt. Below 0 gold, nothing gold-priced can be bought (buildings, upgrades, forging, the Market); only the weekly wages draw gold (D-0298, Claude's reading).
+- **Selling always works,** so selling relics and captives is the way out of debt: the emergency gold (D-0291, D-0301, D-0320).
+
+## The progression spine
+
+- **The spine:** level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level (D-0301). Workers' skills, capped by level, set production; production feeds the need baskets; the baskets set Morale; Morale gates the next level (D-0291, D-0302).
+- **Quests are the oomph on top:** they pay more than home work, and harder quests pay more (D-0305, D-0321). Gold is paid at full value; goods come discounted, so a quest gives more goods than the same work at home (D-0305).
+- **Gold comes from quests and from selling relics, captives, unforged materials, and captive, relic and material Unknowns** (D-0301, D-0304). Goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304).
+- **Gold goes to** building and upgrading, wages, forging, and the Market (recruits and other Unknowns, goods) (D-0301, D-0304, D-0305).
+- **Prestige** is a level the base holds, from Prestige buildings, their upgrades, workers and relics (D-0292, D-0300). Research and every building upgrade hold it as a spent amount; Disable frees it; falling below what is spent dims the newest purchase first (D-0292, D-0307). Detail: [prestige.md](prestige.md).
+- **The loop of loops:** Prestige unlocks more things → more things raise Morale → higher levels take harder quests → harder quests bring richer rewards and relics that raise Prestige further (D-0292).
+- **The roster grows by finding better recruits, not by losing people:** recruits are the main gacha; some are junk and the player dismisses them (D-0291, D-0321). Higher-star recruits grow more common as the game goes on (D-0291), through the Inn's effectiveness and higher quest levels and stars, never by an artificial boost (D-0300, D-0321; Claude's reading). Detail: [mercs.md](mercs.md).
+- **Balance is measured by progress:** every week brings some progress, the next goal is always within reach, and XP, Morale and Prestige grow at roughly the same pace (D-0321). Detail: balance.md (later).
+
+## Not in v5
+
+- Tier 5 (postgame) for every building and need (D-0300, D-0303).
+- The AI game master (D-0289).
+- Branches and "???" nodes in quests (D-0305).
+- Player skills used during a quest, from buildings (D-0289).
+- Merc-related quests, evolving stories and relationships (D-0289, D-0291).
+- A win screen, a designed loss, and replayability features (D-0309).
+- Trait choice at level-ups; the Skill Star-up (D-0298, D-0308).
+- Day labor and a goods-for-goods trading building (D-0308).
+- Race preferences and Faith (D-0300).
+- Scouting by region; a memorial for dead mercs (D-0300).
+
+## Open details
+
+- **Week order:** as in "How the week resolves" (Claude's reading). Morale set at a week's end applies to the next week's work and fights.
+- **Excess XP:** XP past full is banked and carries into the next level after the click (Claude's reading of D-0298, D-0308).
+- **Squad size per quest:** set first on the quest card by the game's progress, 1 early, then 2, then 3; the quest's level then follows from the strongest squad of that size ([quests.md](quests.md)) (Claude's reading of D-0293); the counts are the balancer's.
+- **Unassigned mercs:** allowed; a merc with no Job and no quest makes nothing that week. The Base grid flags idle mercs before End week (Claude's reading of D-0291).
+- **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
+- **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).
+- **Starting gold and stock:** sized in the balance pass to the "Library in week 1 plus about 4 weeks of wages" sketch (Claude).
+- **Shortage:** a need good the week's stock can't cover for every merc with access is not served that week; a per-merc shortage order is a later detail (Claude's reading of D-0291, D-0300, D-0301, D-0308).
+- **Roster cap:** one merc per Dormitory room; a recruit needs a free room (Claude's reading of D-0291, D-0318).
+
+## Core gaps
+
+None.
+
+## Build checklist
+
+1. A turn is one week, and the screens run Quest board → Base grid → Quest run → Reward → Base report → Quest board (D-0291, D-0320).
+2. Each week's board offers exactly three quests, one easy, one medium and one hard (D-0305).
+3. The player may skip the quest; then no merc is away and every merc stays on its Job (D-0305).
+4. At most one quest runs a week (D-0289).
+5. A merc on the quest keeps its Job; its slot produces nothing that week, and the merc is back in it next week with no reassignment (D-0320).
+6. Nothing in a quest run waits for a click; Retreat is available at any time and keeps found drops plus a share for fights cleared (D-0305, D-0308).
+7. After the quest, every merc's HP is full and injuries stay (D-0305).
+8. Building and upgrading complete instantly, in the same week (D-0291).
+9. A toggle or use the stock or Prestige can't cover does not run that week (D-0308).
+10. Morale and Terror are recomputed every week from what was consumed that week (D-0291, D-0299, D-0300).
+11. With no Food served, Food lowers Morale; any other need at zero adds nothing (D-0307).
+12. A merc with full XP can level up only by the player's click, and only if its Morale meets the next level's need; otherwise XP keeps filling and none is lost (D-0298, D-0308).
+13. A merc whose Morale supports only Lv N has every trained skill capped at N; its level and HP do not drop, and the cap lifts as soon as Morale recovers (D-0298).
+14. No merc leaves over unmet needs or unpaid wages; mercs are lost only to a 4th injury or by dismissal (D-0291, D-0298, D-0305).
+15. Wages are paid every week even when gold goes below 0 (D-0298).
+16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
+17. Relics, captives, unforged materials, and captive, relic and material Unknowns can always be sold, including below 0 gold; goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320).
+18. Merc levels and work-skill levels never exceed 20 (D-0291).
+19. A new game starts with 3 Lv 1 mercs, of whom exactly 2 have a battle skill (D-0298, D-0309).
+20. A new game starts with the Dormitory, Farm, Work Yard, War Room and Inn built, the Library unlocked but unbuilt, and no needs unlocked (D-0300, D-0307).
+21. Research and the Prestige counter open only once the Library is built (D-0303, D-0307).
+22. Merc XP comes from quests and from work, so a merc who stays home still levels (D-0291, D-0298).
+23. War Room targeting set this week changes only the board rolled for next week (D-0305).
+24. The game has no win screen and no game-over; it plays on indefinitely (D-0309).
+25. Every screen in the weekly path is playable through the text UI on the same engine (D-0320, D-0322).
+26. Before End week, the player can see each good's production and use for the week (D-0308).

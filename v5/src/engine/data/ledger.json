@@ -1,0 +1,5414 @@
+{
+ "source": "docs/production-chains.html",
+ "goods": [
+  {
+   "name": "vegetables",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "grain",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "flax",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fruit",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "orchard",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "flowers",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "milk",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "fed vegetables or grain",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "wool",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "fed vegetables or grain",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "honey",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "flowers"
+      ]
+     ],
+     "note": "beehives",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "meat",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
+     "flagged": false
+    },
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "hides",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
+     "flagged": false
+    },
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fertilizer",
+   "tier": 3,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "beasts",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "cages",
+       "meat"
+      ]
+     ],
+     "note": "live animals, kept in cages and fed meat",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "herbs",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": "herb gathering upgrade (the Herb Gatherer folded in)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fish",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": "fishing upgrade (the Fishery folded in)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "wood",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "water",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "sand",
+   "tier": 3,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "iron ore",
+   "tier": 3,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Mine",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "gems",
+   "tier": 4,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Mine",
+     "gathered": true,
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "coal",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Mine",
+     "gathered": true,
+     "recipes": [],
+     "note": "replaces charcoal",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "stone",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Mine",
+     "gathered": true,
+     "recipes": [],
+     "note": "was hot stones",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "woodenware",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "wood"
+      ]
+     ],
+     "note": "plates, cups and barrels",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "planks",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "wood"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "rope",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "flax"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "practice weapons",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "planks",
+       "rope"
+      ]
+     ],
+     "note": "worn out weekly",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "games",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "planks"
+      ],
+      [
+       "parchment"
+      ]
+     ],
+     "note": "dice or cards",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "parchment",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "hides"
+      ],
+      [
+       "flax"
+      ]
+     ],
+     "note": "hides make parchment; flax makes linen paper",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "salt",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "stone"
+      ]
+     ],
+     "note": "ground from rock salt",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "clay",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "stone"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "pottery",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "clay"
+      ]
+     ],
+     "note": "fired jugs, jars and dishes",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "linen",
+   "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "flax"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "leather",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "hides"
+      ]
+     ],
+     "note": "Tannery upgrade",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "basic clothes",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "linen"
+      ],
+      [
+       "leather"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "boots",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "leather",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "cloak",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "wool"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "belts and clasps",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "leather",
+       "iron",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fine clothes",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "linen",
+       "dye",
+       "gems",
+       "leather"
+      ],
+      [
+       "wool",
+       "dye",
+       "gems"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fine boots",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "leather",
+       "belts and clasps",
+       "dye"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bandages",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "linen"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "iron",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron ore",
+       "wood"
+      ],
+      [
+       "iron ore",
+       "coal"
+      ]
+     ],
+     "note": "smelted over wood or coal",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "steel",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron",
+       "coal"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "jewelry",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "gems",
+       "dye"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "iron tools",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron",
+       "planks"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "steel tools",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "steel",
+       "planks"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "glassware",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "sand",
+       "coal"
+      ]
+     ],
+     "note": "furnace",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "cages",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "oil",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers"
+      ],
+      [
+       "fish"
+      ]
+     ],
+     "note": "pressed from flowers or rendered from fish",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "soap",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "oil",
+       "flowers"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "dye",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "salt"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "salve",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "oil"
+      ]
+     ],
+     "note": "rubbed on",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "spirits",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "beer"
+      ],
+      [
+       "wine"
+      ]
+     ],
+     "note": "Still upgrade",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "potion",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "drunk; glassware is the bottle",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "medicines",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "bandages",
+       "salve",
+       "spirits"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "liqueur",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "spirits",
+       "juice",
+       "honey"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "ink",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "coal",
+       "oil"
+      ]
+     ],
+     "note": "carbon ink",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "meal",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "vegetables",
+       "meat",
+       "fish"
+      ],
+      [
+       "vegetables",
+       "meat",
+       "fruit"
+      ],
+      [
+       "vegetables",
+       "fish",
+       "fruit"
+      ],
+      [
+       "meat",
+       "fish",
+       "fruit"
+      ]
+     ],
+     "note": "any three of vegetables, meat, fish and fruit",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "feast",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "meal",
+       "bread",
+       "cheese"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bread",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain"
+      ]
+     ],
+     "note": "Bakery upgrade",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "cheese",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "milk"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "sweets",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "honey",
+       "bread",
+       "cheese",
+       "dye"
+      ]
+     ],
+     "note": "dye colors the icing",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "juice",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "fruit"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "tea",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "juice"
+      ],
+      [
+       "herbs",
+       "honey"
+      ],
+      [
+       "herbs",
+       "water",
+       "milk"
+      ]
+     ],
+     "note": "fruit, honey or milk tea",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "beer",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain",
+       "pottery"
+      ]
+     ],
+     "note": "Brewery upgrade; pottery is the jar",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "wine",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "fruit",
+       "pottery"
+      ]
+     ],
+     "note": "Brewery upgrade; pottery is the jar",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "gruel",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain",
+       "water"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "frost essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Icehouse",
+     "gathered": false,
+     "recipes": [
+      [
+       "potion",
+       "water"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "holy essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "sweets",
+       "oil"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "dark essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Ritual Site",
+     "gathered": false,
+     "recipes": [
+      [
+       "beasts",
+       "ink"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fire essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pyre",
+     "gathered": false,
+     "recipes": [
+      [
+       "spirits",
+       "stone"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "lightning essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron",
+       "glassware"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "strong fertilizer",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "lightning essence",
+       "fertilizer"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  }
+ ],
+ "gather": [
+  {
+   "building": "Farm",
+   "skill": "Nature",
+   "goods": [
+    {
+     "name": "vegetables",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "grain",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "flax",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "fruit",
+     "recipes": [],
+     "note": "orchard",
+     "flagged": false
+    },
+    {
+     "name": "flowers",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Pasture",
+   "skill": "Animal Handling",
+   "goods": [
+    {
+     "name": "milk",
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "fed vegetables or grain",
+     "flagged": false
+    },
+    {
+     "name": "wool",
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "fed vegetables or grain",
+     "flagged": false
+    },
+    {
+     "name": "honey",
+     "recipes": [
+      [
+       "flowers"
+      ]
+     ],
+     "note": "beehives",
+     "flagged": false
+    },
+    {
+     "name": "meat",
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
+     "flagged": false
+    },
+    {
+     "name": "hides",
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
+     "flagged": false
+    },
+    {
+     "name": "fertilizer",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "beasts",
+     "recipes": [
+      [
+       "cages",
+       "meat"
+      ]
+     ],
+     "note": "live animals, kept in cages and fed meat",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Hunter's Lodge",
+   "skill": "Survival",
+   "goods": [
+    {
+     "name": "meat",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "hides",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "herbs",
+     "recipes": [],
+     "note": "herb gathering upgrade (the Herb Gatherer folded in)",
+     "flagged": false
+    },
+    {
+     "name": "fish",
+     "recipes": [],
+     "note": "fishing upgrade (the Fishery folded in)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Work Yard",
+   "skill": "Athletics · Woodcutter + Well",
+   "goods": [
+    {
+     "name": "wood",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "water",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "sand",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Mine",
+   "skill": "Mining · Quarry merged in",
+   "goods": [
+    {
+     "name": "iron ore",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "gems",
+     "recipes": [],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "coal",
+     "recipes": [],
+     "note": "replaces charcoal",
+     "flagged": false
+    },
+    {
+     "name": "stone",
+     "recipes": [],
+     "note": "was hot stones",
+     "flagged": false
+    }
+   ]
+  }
+ ],
+ "make": [
+  {
+   "building": "Workshop",
+   "skill": "Crafting · wood",
+   "goods": [
+    {
+     "name": "woodenware",
+     "recipes": [
+      [
+       "wood"
+      ]
+     ],
+     "note": "plates, cups and barrels",
+     "flagged": false
+    },
+    {
+     "name": "planks",
+     "recipes": [
+      [
+       "wood"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "rope",
+     "recipes": [
+      [
+       "flax"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "practice weapons",
+     "recipes": [
+      [
+       "planks",
+       "rope"
+      ]
+     ],
+     "note": "worn out weekly",
+     "flagged": false
+    },
+    {
+     "name": "games",
+     "recipes": [
+      [
+       "planks"
+      ],
+      [
+       "parchment"
+      ]
+     ],
+     "note": "dice or cards",
+     "flagged": false
+    },
+    {
+     "name": "parchment",
+     "recipes": [
+      [
+       "hides"
+      ],
+      [
+       "flax"
+      ]
+     ],
+     "note": "hides make parchment; flax makes linen paper",
+     "flagged": false
+    },
+    {
+     "name": "salt",
+     "recipes": [
+      [
+       "stone"
+      ]
+     ],
+     "note": "ground from rock salt",
+     "flagged": false
+    },
+    {
+     "name": "clay",
+     "recipes": [
+      [
+       "stone"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "pottery",
+     "recipes": [
+      [
+       "clay"
+      ]
+     ],
+     "note": "fired jugs, jars and dishes",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Tailor",
+   "skill": "Tailoring · cloth",
+   "goods": [
+    {
+     "name": "linen",
+     "recipes": [
+      [
+       "flax"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "leather",
+     "recipes": [
+      [
+       "hides"
+      ]
+     ],
+     "note": "Tannery upgrade",
+     "flagged": false
+    },
+    {
+     "name": "basic clothes",
+     "recipes": [
+      [
+       "linen"
+      ],
+      [
+       "leather"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "boots",
+     "recipes": [
+      [
+       "leather",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "cloak",
+     "recipes": [
+      [
+       "wool"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "belts and clasps",
+     "recipes": [
+      [
+       "leather",
+       "iron",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "fine clothes",
+     "recipes": [
+      [
+       "linen",
+       "dye",
+       "gems",
+       "leather"
+      ],
+      [
+       "wool",
+       "dye",
+       "gems"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "fine boots",
+     "recipes": [
+      [
+       "leather",
+       "belts and clasps",
+       "dye"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "bandages",
+     "recipes": [
+      [
+       "linen"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Smithy",
+   "skill": "Smithing · metal",
+   "goods": [
+    {
+     "name": "iron",
+     "recipes": [
+      [
+       "iron ore",
+       "wood"
+      ],
+      [
+       "iron ore",
+       "coal"
+      ]
+     ],
+     "note": "smelted over wood or coal",
+     "flagged": false
+    },
+    {
+     "name": "steel",
+     "recipes": [
+      [
+       "iron",
+       "coal"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "jewelry",
+     "recipes": [
+      [
+       "gems",
+       "dye"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "iron tools",
+     "recipes": [
+      [
+       "iron",
+       "planks"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "steel tools",
+     "recipes": [
+      [
+       "steel",
+       "planks"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "glassware",
+     "recipes": [
+      [
+       "sand",
+       "coal"
+      ]
+     ],
+     "note": "furnace",
+     "flagged": false
+    },
+    {
+     "name": "cages",
+     "recipes": [
+      [
+       "iron",
+       "rope"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Alchemy Lab",
+   "skill": "Alchemy · oils, herbs",
+   "goods": [
+    {
+     "name": "oil",
+     "recipes": [
+      [
+       "flowers"
+      ],
+      [
+       "fish"
+      ]
+     ],
+     "note": "pressed from flowers or rendered from fish",
+     "flagged": false
+    },
+    {
+     "name": "soap",
+     "recipes": [
+      [
+       "oil",
+       "flowers"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "dye",
+     "recipes": [
+      [
+       "flowers",
+       "salt"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "salve",
+     "recipes": [
+      [
+       "herbs",
+       "oil"
+      ]
+     ],
+     "note": "rubbed on",
+     "flagged": false
+    },
+    {
+     "name": "spirits",
+     "recipes": [
+      [
+       "beer"
+      ],
+      [
+       "wine"
+      ]
+     ],
+     "note": "Still upgrade",
+     "flagged": false
+    },
+    {
+     "name": "potion",
+     "recipes": [
+      [
+       "herbs",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "drunk; glassware is the bottle",
+     "flagged": false
+    },
+    {
+     "name": "medicines",
+     "recipes": [
+      [
+       "bandages",
+       "salve",
+       "spirits"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "liqueur",
+     "recipes": [
+      [
+       "spirits",
+       "juice",
+       "honey"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "ink",
+     "recipes": [
+      [
+       "coal",
+       "oil"
+      ]
+     ],
+     "note": "carbon ink",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Kitchen",
+   "skill": "Cooking · food",
+   "goods": [
+    {
+     "name": "meal",
+     "recipes": [
+      [
+       "vegetables",
+       "meat",
+       "fish"
+      ],
+      [
+       "vegetables",
+       "meat",
+       "fruit"
+      ],
+      [
+       "vegetables",
+       "fish",
+       "fruit"
+      ],
+      [
+       "meat",
+       "fish",
+       "fruit"
+      ]
+     ],
+     "note": "any three of vegetables, meat, fish and fruit",
+     "flagged": false
+    },
+    {
+     "name": "feast",
+     "recipes": [
+      [
+       "meal",
+       "bread",
+       "cheese"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "bread",
+     "recipes": [
+      [
+       "grain"
+      ]
+     ],
+     "note": "Bakery upgrade",
+     "flagged": false
+    },
+    {
+     "name": "cheese",
+     "recipes": [
+      [
+       "milk"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "sweets",
+     "recipes": [
+      [
+       "honey",
+       "bread",
+       "cheese",
+       "dye"
+      ]
+     ],
+     "note": "dye colors the icing",
+     "flagged": false
+    },
+    {
+     "name": "juice",
+     "recipes": [
+      [
+       "fruit"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "tea",
+     "recipes": [
+      [
+       "herbs",
+       "juice"
+      ],
+      [
+       "herbs",
+       "honey"
+      ],
+      [
+       "herbs",
+       "water",
+       "milk"
+      ]
+     ],
+     "note": "fruit, honey or milk tea",
+     "flagged": false
+    },
+    {
+     "name": "beer",
+     "recipes": [
+      [
+       "grain",
+       "pottery"
+      ]
+     ],
+     "note": "Brewery upgrade; pottery is the jar",
+     "flagged": false
+    },
+    {
+     "name": "wine",
+     "recipes": [
+      [
+       "fruit",
+       "pottery"
+      ]
+     ],
+     "note": "Brewery upgrade; pottery is the jar",
+     "flagged": false
+    },
+    {
+     "name": "gruel",
+     "recipes": [
+      [
+       "grain",
+       "water"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Icehouse",
+   "skill": "Frost magic",
+   "goods": [
+    {
+     "name": "frost essence",
+     "recipes": [
+      [
+       "potion",
+       "water"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Shrine",
+   "skill": "Holy magic",
+   "goods": [
+    {
+     "name": "holy essence",
+     "recipes": [
+      [
+       "sweets",
+       "oil"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Ritual Site",
+   "skill": "Dark magic",
+   "goods": [
+    {
+     "name": "dark essence",
+     "recipes": [
+      [
+       "beasts",
+       "ink"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Pyre",
+   "skill": "Fire magic",
+   "goods": [
+    {
+     "name": "fire essence",
+     "recipes": [
+      [
+       "spirits",
+       "stone"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Laboratory",
+   "skill": "Lightning magic",
+   "goods": [
+    {
+     "name": "lightning essence",
+     "recipes": [
+      [
+       "iron",
+       "glassware"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "strong fertilizer",
+     "recipes": [
+      [
+       "lightning essence",
+       "fertilizer"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  }
+ ],
+ "buildMaterials": {
+  "wood": 1,
+  "planks": 2,
+  "stone": 2,
+  "iron": 3,
+  "clay": 3,
+  "steel": 4,
+  "glassware": 4
+ },
+ "needs": {
+  "Hygiene": [
+   {
+    "tier": 1,
+    "label": "Hot bath",
+    "goods": [
+     "wood"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Soap",
+    "goods": [
+     "soap"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Basic clothes",
+    "goods": [
+     "basic clothes"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Very hot bath",
+    "goods": [
+     "coal"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Barber (iron or steel tools)",
+    "goods": [
+     "iron tools",
+     "steel tools"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cloaks",
+    "goods": [
+     "cloak"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Herbal bath",
+    "goods": [
+     "herbs"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Steam room",
+    "goods": [
+     "fire essence"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Spa",
+    "goods": [
+     "salt"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Hair dye",
+    "goods": [
+     "dye"
+    ]
+   }
+  ],
+  "Food": [
+   {
+    "tier": 1,
+    "label": "Raw vegetables",
+    "goods": [
+     "vegetables"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Meat",
+    "goods": [
+     "meat"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Fish",
+    "goods": [
+     "fish"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Fruit",
+    "goods": [
+     "fruit"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Woodenware",
+    "goods": [
+     "woodenware"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Meal",
+    "goods": [
+     "meal"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Bread",
+    "goods": [
+     "bread"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cheese",
+    "goods": [
+     "cheese"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Sweets",
+    "goods": [
+     "sweets"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Feast",
+    "goods": [
+     "feast"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Pottery",
+    "goods": [
+     "pottery"
+    ]
+   }
+  ],
+  "Drink": [
+   {
+    "tier": 1,
+    "label": "Water",
+    "goods": [
+     "water"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Milk",
+    "goods": [
+     "milk"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Juice",
+    "goods": [
+     "juice"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Woodenware",
+    "goods": [
+     "woodenware"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Beer",
+    "goods": [
+     "beer"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Wine",
+    "goods": [
+     "wine"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Tea",
+    "goods": [
+     "tea"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Liqueur",
+    "goods": [
+     "liqueur"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Glassware",
+    "goods": [
+     "glassware"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Iced drinks",
+    "goods": [
+     "frost essence"
+    ]
+   }
+  ],
+  "Clothing": [
+   {
+    "tier": 1,
+    "label": "Linen",
+    "goods": [
+     "linen"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Basic clothes",
+    "goods": [
+     "basic clothes"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Boots",
+    "goods": [
+     "boots"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Washing",
+    "goods": [
+     "water"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Belts and clasps",
+    "goods": [
+     "belts and clasps"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cloak",
+    "goods": [
+     "cloak"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Laundry soap",
+    "goods": [
+     "soap"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Fine clothes",
+    "goods": [
+     "fine clothes"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Jewelry",
+    "goods": [
+     "jewelry"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Fine boots",
+    "goods": [
+     "fine boots"
+    ]
+   }
+  ],
+  "Medicine": [
+   {
+    "tier": 1,
+    "label": "Herbs",
+    "goods": [
+     "herbs"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Bandages",
+    "goods": [
+     "bandages"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Salve",
+    "goods": [
+     "salve"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Splints",
+    "goods": [
+     "planks"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Potions",
+    "goods": [
+     "potion"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Surgery",
+    "goods": [
+     "iron tools"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Spirits",
+    "goods": [
+     "spirits"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Medicines",
+    "goods": [
+     "medicines"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Holy essence",
+    "goods": [
+     "holy essence"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Prosthetics",
+    "goods": [
+     "steel tools"
+    ]
+   }
+  ],
+  "Entertainment": [
+   {
+    "tier": 1,
+    "label": "Common Room",
+    "goods": []
+   },
+   {
+    "tier": 2,
+    "label": "Den",
+    "goods": []
+   },
+   {
+    "tier": 2,
+    "label": "Games",
+    "goods": [
+     "games"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Brawling Cage",
+    "goods": [
+     "bandages"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Theatre",
+    "goods": [
+     "fine clothes"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Magicians",
+    "goods": [
+     "lightning essence"
+    ]
+   }
+  ]
+ },
+ "dreads": {
+  "Keep": [
+   {
+    "tier": 1,
+    "label": "Water",
+    "goods": [
+     "water"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Gruel",
+    "goods": [
+     "gruel"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Basic clothes",
+    "goods": [
+     "basic clothes"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Herbs",
+    "goods": [
+     "herbs"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Linen",
+    "goods": [
+     "linen"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Soap",
+    "goods": [
+     "soap"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Bandages",
+    "goods": [
+     "bandages"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Bread",
+    "goods": [
+     "bread"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Juice",
+    "goods": [
+     "juice"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Boots",
+    "goods": [
+     "boots"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Woodenware",
+    "goods": [
+     "woodenware"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Yard bath",
+    "goods": [
+     "wood"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Meal",
+    "goods": [
+     "meal"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Cloak",
+    "goods": [
+     "cloak"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Cheese",
+    "goods": [
+     "cheese"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Potions",
+    "goods": [
+     "potion"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Beer",
+    "goods": [
+     "beer"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Games",
+    "goods": [
+     "games"
+    ]
+   }
+  ],
+  "Discipline": [
+   {
+    "tier": 2,
+    "label": "Rope",
+    "goods": [
+     "rope"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Meat",
+    "goods": [
+     "meat"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Leather",
+    "goods": [
+     "leather"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Iron tools",
+    "goods": [
+     "iron tools"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Practice weapons",
+    "goods": [
+     "practice weapons"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cages",
+    "goods": [
+     "cages"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Dark essence",
+    "goods": [
+     "dark essence"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Steel tools",
+    "goods": [
+     "steel tools"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Beasts",
+    "goods": [
+     "beasts"
+    ]
+   }
+  ]
+ },
+ "prestige": {
+  "Library": [
+   {
+    "tier": 2,
+    "label": "Lamplight",
+    "goods": [
+     "oil"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Copying",
+    "goods": [
+     "parchment"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Annals",
+    "goods": [
+     "ink"
+    ]
+   }
+  ],
+  "Colosseum": [
+   {
+    "tier": 2,
+    "label": "Cutmen",
+    "goods": [
+     "bandages"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Armed Bouts",
+    "goods": [
+     "practice weapons"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Beast Fights",
+    "goods": [
+     "beasts"
+    ]
+   }
+  ],
+  "Salon": [
+   {
+    "tier": 2,
+    "label": "Gaming Tables",
+    "goods": [
+     "games"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Wine Service",
+    "goods": [
+     "wine"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Banquet",
+    "goods": [
+     "feast"
+    ]
+   }
+  ],
+  "Armory": [
+   {
+    "tier": 2,
+    "label": "Oiling",
+    "goods": [
+     "oil"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Scouring",
+    "goods": [
+     "soap"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Refitting",
+    "goods": [
+     "belts and clasps"
+    ]
+   }
+  ],
+  "Museum": [
+   {
+    "tier": 2,
+    "label": "Draping",
+    "goods": [
+     "linen"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Preserving",
+    "goods": [
+     "spirits"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Vitrines",
+    "goods": [
+     "glassware"
+    ]
+   }
+  ],
+  "Garden": [
+   {
+    "tier": 2,
+    "label": "Running Water",
+    "goods": [
+     "water"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Fertilizing",
+    "goods": [
+     "fertilizer"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Rich Soil",
+    "goods": [
+     "strong fertilizer"
+    ]
+   }
+  ],
+  "Zoo": [
+   {
+    "tier": 2,
+    "label": "Grazing",
+    "goods": [
+     "vegetables"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Feeding",
+    "goods": [
+     "meat"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "New Stock",
+    "goods": [
+     "beasts"
+    ]
+   }
+  ],
+  "Guild Hall": [
+   {
+    "tier": 2,
+    "label": "Carpets",
+    "goods": [
+     "linen"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Guest Ale",
+    "goods": [
+     "beer"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Sweetmeats",
+    "goods": [
+     "sweets"
+    ]
+   }
+  ]
+ },
+ "categories": [
+  {
+   "name": "Prestige",
+   "note": "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige."
+  },
+  {
+   "name": "Gatherers",
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a yield upgrade, at the tier it is first needed."
+  },
+  {
+   "name": "Workshops",
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose: no toggles, no upgrades beyond the Laboratory's strong fertilizer."
+  },
+  {
+   "name": "Morale",
+   "note": "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited."
+  },
+  {
+   "name": "Captives",
+   "note": "The captives' dreads (D-0299) and housing. Each dread has one core building at tier 1 and is double a merc need; captives come around tier 2."
+  },
+  {
+   "name": "Quest and other",
+   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9)."
+  }
+ ],
+ "buildings": [
+  {
+   "category": "Prestige",
+   "name": "Library",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Scribe",
+     "skill": "Lore",
+     "slots": 2,
+     "note": "slot 2 at T3"
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Unlocks Prestige and the research tree once built, even unstaffed."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Lamplight",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Copying",
+     "tier": 3,
+     "consumes": [
+      "parchment"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Annals",
+     "tier": 4,
+     "consumes": [
+      "ink"
+     ]
+    }
+   ],
+   "prestigeBonus": "Prestige spent",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Colosseum",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Gladiator",
+     "skill": "Athletics; captives only",
+     "slots": 3,
+     "note": "slot 2 at T2, slot 3 at T3"
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Cutmen",
+     "tier": 2,
+     "consumes": [
+      "bandages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Armed Bouts",
+     "tier": 3,
+     "consumes": [
+      "practice weapons"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beast Fights",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
+    }
+   ],
+   "prestigeBonus": "average quality of the captives' gear",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Salon",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Courtier",
+     "skill": "Roguery",
+     "slots": 2,
+     "note": "slot 2 at T3"
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Gaming Tables",
+     "tier": 2,
+     "consumes": [
+      "games"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Wine Service",
+     "tier": 3,
+     "consumes": [
+      "wine"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Banquet",
+     "tier": 4,
+     "consumes": [
+      "feast"
+     ]
+    }
+   ],
+   "prestigeBonus": "none yet (found in v5 play)",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Armory",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Quartermaster",
+     "skill": "Smithing",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Oiling",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Scouring",
+     "tier": 3,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Refitting",
+     "tier": 4,
+     "consumes": [
+      "belts and clasps"
+     ]
+    }
+   ],
+   "prestigeBonus": "average quality of the mercs' gear",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Museum",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Curator",
+     "skill": "Lore",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Displays the company's history."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Draping",
+     "tier": 2,
+     "consumes": [
+      "linen"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Preserving",
+     "tier": 3,
+     "consumes": [
+      "spirits"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Vitrines",
+     "tier": 4,
+     "consumes": [
+      "glassware"
+     ]
+    }
+   ],
+   "prestigeBonus": "average quality of relics in use (an empty slot counts as zero)",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Garden",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Gardener",
+     "skill": "Nature",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Running Water",
+     "tier": 2,
+     "consumes": [
+      "water"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fertilizing",
+     "tier": 3,
+     "consumes": [
+      "fertilizer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Rich Soil",
+     "tier": 4,
+     "consumes": [
+      "strong fertilizer"
+     ]
+    }
+   ],
+   "prestigeBonus": "total value of goods produced",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Zoo",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Keeper",
+     "skill": "Animal Handling",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Grazing",
+     "tier": 2,
+     "consumes": [
+      "vegetables"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Feeding",
+     "tier": 3,
+     "consumes": [
+      "meat"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "New Stock",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
+    }
+   ],
+   "prestigeBonus": "none yet (found in v5 play)",
+   "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Guild Hall",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Steward",
+     "skill": "Leadership",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Carpets",
+     "tier": 2,
+     "consumes": [
+      "linen"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Guest Ale",
+     "tier": 3,
+     "consumes": [
+      "beer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Sweetmeats",
+     "tier": 4,
+     "consumes": [
+      "sweets"
+     ]
+    }
+   ],
+   "prestigeBonus": "quests completed",
+   "note": ""
+  },
+  {
+   "category": "Gatherers",
+   "name": "Farm",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Farmer",
+     "skill": "Nature",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "vegetables"
+    ],
+    "text": "Unlocks around tier 1."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "flax",
+     "tier": 1,
+     "good": "flax"
+    },
+    {
+     "kind": "yield",
+     "name": "grain",
+     "tier": 2,
+     "good": "grain"
+    },
+    {
+     "kind": "yield",
+     "name": "fruit",
+     "tier": 2,
+     "good": "fruit"
+    },
+    {
+     "kind": "yield",
+     "name": "flowers",
+     "tier": 2,
+     "good": "flowers"
+    },
+    {
+     "kind": "toggle",
+     "name": "Watering",
+     "tier": 2,
+     "consumes": [
+      "water"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fertilizing",
+     "tier": 3,
+     "consumes": [
+      "fertilizer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Rich Soil",
+     "tier": 4,
+     "consumes": [
+      "strong fertilizer"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Gatherers",
+   "name": "Pasture",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Herder",
+     "skill": "Animal Handling",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "milk"
+    ],
+    "text": "Unlocks around tier 2."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "meat",
+     "tier": 2,
+     "good": "meat"
+    },
+    {
+     "kind": "yield",
+     "name": "hides",
+     "tier": 2,
+     "good": "hides"
+    },
+    {
+     "kind": "yield",
+     "name": "wool",
+     "tier": 3,
+     "good": "wool"
+    },
+    {
+     "kind": "yield",
+     "name": "honey",
+     "tier": 3,
+     "good": "honey"
+    },
+    {
+     "kind": "yield",
+     "name": "fertilizer",
+     "tier": 3,
+     "good": "fertilizer"
+    },
+    {
+     "kind": "yield",
+     "name": "beasts",
+     "tier": 4,
+     "good": "beasts"
+    },
+    {
+     "kind": "toggle",
+     "name": "Animal Treats",
+     "tier": 2,
+     "consumes": [
+      "gruel"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Salt Lick",
+     "tier": 4,
+     "consumes": [
+      "salt"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Blessed Herd",
+     "tier": 4,
+     "consumes": [
+      "holy essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Honey from flowers; beasts from cages + meat."
+  },
+  {
+   "category": "Gatherers",
+   "name": "Hunter's Lodge",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Hunter",
+     "skill": "Survival",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "herbs"
+    ],
+    "text": "Unlocks around tier 1."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "meat",
+     "tier": 2,
+     "good": "meat"
+    },
+    {
+     "kind": "yield",
+     "name": "hides",
+     "tier": 2,
+     "good": "hides"
+    },
+    {
+     "kind": "yield",
+     "name": "fish",
+     "tier": 2,
+     "good": "fish"
+    },
+    {
+     "kind": "toggle",
+     "name": "Snares",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Gear Belts",
+     "tier": 3,
+     "consumes": [
+      "belts and clasps"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cage Traps",
+     "tier": 3,
+     "consumes": [
+      "cages"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Gatherers",
+   "name": "Work Yard",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Laborer",
+     "skill": "Athletics",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "wood"
+    ],
+    "text": "Unlocks around tier 1."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "water",
+     "tier": 1,
+     "good": "water"
+    },
+    {
+     "kind": "yield",
+     "name": "sand",
+     "tier": 3,
+     "good": "sand"
+    },
+    {
+     "kind": "toggle",
+     "name": "Work Boots",
+     "tier": 2,
+     "consumes": [
+      "boots"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iron Tools",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Hobnailed Boots",
+     "tier": 4,
+     "consumes": [
+      "fine boots"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Gatherers",
+   "name": "Mine",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Miner",
+     "skill": "Mining",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "coal"
+    ],
+    "text": "Unlocks around tier 2."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "stone",
+     "tier": 2,
+     "good": "stone"
+    },
+    {
+     "kind": "yield",
+     "name": "iron ore",
+     "tier": 3,
+     "good": "iron ore"
+    },
+    {
+     "kind": "yield",
+     "name": "gems",
+     "tier": 4,
+     "good": "gems"
+    },
+    {
+     "kind": "toggle",
+     "name": "Lamps",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iron Tools",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel Tools",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Workshop",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Carpenter",
+     "skill": "Crafting",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "woodenware"
+    ],
+    "text": "Unlocks around tier 2."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "rope",
+     "tier": 2,
+     "good": "rope"
+    },
+    {
+     "kind": "yield",
+     "name": "planks",
+     "tier": 2,
+     "good": "planks"
+    },
+    {
+     "kind": "yield",
+     "name": "games",
+     "tier": 2,
+     "good": "games"
+    },
+    {
+     "kind": "yield",
+     "name": "parchment",
+     "tier": 2,
+     "good": "parchment"
+    },
+    {
+     "kind": "yield",
+     "name": "practice weapons",
+     "tier": 3,
+     "good": "practice weapons"
+    },
+    {
+     "kind": "yield",
+     "name": "clay",
+     "tier": 3,
+     "good": "clay"
+    },
+    {
+     "kind": "yield",
+     "name": "pottery",
+     "tier": 3,
+     "good": "pottery"
+    },
+    {
+     "kind": "yield",
+     "name": "salt",
+     "tier": 4,
+     "good": "salt"
+    },
+    {
+     "kind": "toggle",
+     "name": "Blueprints",
+     "tier": 2,
+     "consumes": [
+      "parchment"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iron Tools",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel Tools",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Tailor",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Tailor",
+     "skill": "Tailoring",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "linen"
+    ],
+    "text": "Unlocks around tier 1."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "leather",
+     "tier": 2,
+     "good": "leather"
+    },
+    {
+     "kind": "yield",
+     "name": "basic clothes",
+     "tier": 2,
+     "good": "basic clothes"
+    },
+    {
+     "kind": "yield",
+     "name": "boots",
+     "tier": 2,
+     "good": "boots"
+    },
+    {
+     "kind": "yield",
+     "name": "bandages",
+     "tier": 2,
+     "good": "bandages"
+    },
+    {
+     "kind": "yield",
+     "name": "cloak",
+     "tier": 3,
+     "good": "cloak"
+    },
+    {
+     "kind": "yield",
+     "name": "belts and clasps",
+     "tier": 3,
+     "good": "belts and clasps"
+    },
+    {
+     "kind": "yield",
+     "name": "fine clothes",
+     "tier": 4,
+     "good": "fine clothes"
+    },
+    {
+     "kind": "yield",
+     "name": "fine boots",
+     "tier": 4,
+     "good": "fine boots"
+    },
+    {
+     "kind": "toggle",
+     "name": "Patterns",
+     "tier": 2,
+     "consumes": [
+      "parchment"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fulling",
+     "tier": 3,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel Needles",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Smithy",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Smith",
+     "skill": "Smithing",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "iron",
+     "tier": 3,
+     "good": "iron"
+    },
+    {
+     "kind": "yield",
+     "name": "steel",
+     "tier": 3,
+     "good": "steel"
+    },
+    {
+     "kind": "yield",
+     "name": "iron tools",
+     "tier": 3,
+     "good": "iron tools"
+    },
+    {
+     "kind": "yield",
+     "name": "steel tools",
+     "tier": 3,
+     "good": "steel tools"
+    },
+    {
+     "kind": "yield",
+     "name": "glassware",
+     "tier": 3,
+     "good": "glassware"
+    },
+    {
+     "kind": "yield",
+     "name": "cages",
+     "tier": 3,
+     "good": "cages"
+    },
+    {
+     "kind": "yield",
+     "name": "jewelry",
+     "tier": 4,
+     "good": "jewelry"
+    },
+    {
+     "kind": "toggle",
+     "name": "Coal Fire",
+     "tier": 3,
+     "consumes": [
+      "coal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Whetstones",
+     "tier": 4,
+     "consumes": [
+      "stone"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fire Forge",
+     "tier": 4,
+     "consumes": [
+      "fire essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Alchemy Lab",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Alchemist",
+     "skill": "Alchemy",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "oil"
+    ],
+    "text": "Unlocks around tier 2."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "soap",
+     "tier": 2,
+     "good": "soap"
+    },
+    {
+     "kind": "yield",
+     "name": "salve",
+     "tier": 2,
+     "good": "salve"
+    },
+    {
+     "kind": "yield",
+     "name": "spirits",
+     "tier": 3,
+     "good": "spirits"
+    },
+    {
+     "kind": "yield",
+     "name": "potion",
+     "tier": 3,
+     "good": "potion"
+    },
+    {
+     "kind": "yield",
+     "name": "dye",
+     "tier": 4,
+     "good": "dye"
+    },
+    {
+     "kind": "yield",
+     "name": "ink",
+     "tier": 4,
+     "good": "ink"
+    },
+    {
+     "kind": "yield",
+     "name": "medicines",
+     "tier": 4,
+     "good": "medicines"
+    },
+    {
+     "kind": "yield",
+     "name": "liqueur",
+     "tier": 4,
+     "good": "liqueur"
+    },
+    {
+     "kind": "toggle",
+     "name": "Clean Water",
+     "tier": 2,
+     "consumes": [
+      "water"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Coal Burner",
+     "tier": 3,
+     "consumes": [
+      "coal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Glassware",
+     "tier": 4,
+     "consumes": [
+      "glassware"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Kitchen",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Cook",
+     "skill": "Cooking",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "gruel"
+    ],
+    "text": "Unlocks around tier 2."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "juice",
+     "tier": 2,
+     "good": "juice"
+    },
+    {
+     "kind": "yield",
+     "name": "bread",
+     "tier": 3,
+     "good": "bread"
+    },
+    {
+     "kind": "yield",
+     "name": "cheese",
+     "tier": 3,
+     "good": "cheese"
+    },
+    {
+     "kind": "yield",
+     "name": "meal",
+     "tier": 3,
+     "good": "meal"
+    },
+    {
+     "kind": "yield",
+     "name": "tea",
+     "tier": 3,
+     "good": "tea"
+    },
+    {
+     "kind": "yield",
+     "name": "beer",
+     "tier": 3,
+     "good": "beer"
+    },
+    {
+     "kind": "yield",
+     "name": "wine",
+     "tier": 3,
+     "good": "wine"
+    },
+    {
+     "kind": "yield",
+     "name": "feast",
+     "tier": 4,
+     "good": "feast"
+    },
+    {
+     "kind": "yield",
+     "name": "sweets",
+     "tier": 4,
+     "good": "sweets"
+    },
+    {
+     "kind": "toggle",
+     "name": "Firewood",
+     "tier": 2,
+     "consumes": [
+      "wood"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iron Pots",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Ice Cellar",
+     "tier": 4,
+     "consumes": [
+      "frost essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Icehouse",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Frostbinder",
+     "skill": "Frost magic",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "frost essence"
+    ],
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+   },
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Shrine",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Priest",
+     "skill": "Holy magic",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "holy essence"
+    ],
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+   },
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Ritual Site",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Occultist",
+     "skill": "Dark magic",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "dark essence"
+    ],
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+   },
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Pyre",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Pyromancer",
+     "skill": "Fire magic",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "fire essence"
+    ],
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+   },
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Workshops",
+   "name": "Laboratory",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Artificer",
+     "skill": "Lightning magic",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "lightning essence"
+    ],
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "strong fertilizer",
+     "tier": 4,
+     "good": "strong fertilizer"
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Bathhouse",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Attendant",
+     "skill": "Doctor",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "wood"
+    ],
+    "text": "Hygiene from tier 1"
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Soap",
+     "tier": 2,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Basic clothes",
+     "tier": 2,
+     "consumes": [
+      "basic clothes"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Very hot bath",
+     "tier": 2,
+     "consumes": [
+      "coal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Barber (iron or steel tools)",
+     "tier": 3,
+     "consumes": [
+      "iron tools",
+      "steel tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cloaks",
+     "tier": 3,
+     "consumes": [
+      "cloak"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Herbal bath",
+     "tier": 3,
+     "consumes": [
+      "herbs"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steam room",
+     "tier": 4,
+     "consumes": [
+      "fire essence"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Spa",
+     "tier": 4,
+     "consumes": [
+      "salt"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Hair dye",
+     "tier": 4,
+     "consumes": [
+      "dye"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Mess Hall",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Server",
+     "skill": "Cooking",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "vegetables"
+    ],
+    "text": "Food from tier 1"
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Meat",
+     "tier": 2,
+     "consumes": [
+      "meat"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fish",
+     "tier": 2,
+     "consumes": [
+      "fish"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fruit",
+     "tier": 2,
+     "consumes": [
+      "fruit"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Woodenware",
+     "tier": 2,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meal",
+     "tier": 3,
+     "consumes": [
+      "meal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bread",
+     "tier": 3,
+     "consumes": [
+      "bread"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cheese",
+     "tier": 3,
+     "consumes": [
+      "cheese"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Sweets",
+     "tier": 4,
+     "consumes": [
+      "sweets"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Feast",
+     "tier": 4,
+     "consumes": [
+      "feast"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Pottery",
+     "tier": 4,
+     "consumes": [
+      "pottery"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Tavern",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Barkeep",
+     "skill": "Lore",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "water"
+    ],
+    "text": "Drink from tier 1"
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Milk",
+     "tier": 2,
+     "consumes": [
+      "milk"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Juice",
+     "tier": 2,
+     "consumes": [
+      "juice"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Woodenware",
+     "tier": 2,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beer",
+     "tier": 3,
+     "consumes": [
+      "beer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Wine",
+     "tier": 3,
+     "consumes": [
+      "wine"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Tea",
+     "tier": 3,
+     "consumes": [
+      "tea"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Liqueur",
+     "tier": 4,
+     "consumes": [
+      "liqueur"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Glassware",
+     "tier": 4,
+     "consumes": [
+      "glassware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iced drinks",
+     "tier": 4,
+     "consumes": [
+      "frost essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Laundry",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Launderer",
+     "skill": "Tailoring",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "linen"
+    ],
+    "text": "Clothing from tier 1"
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Basic clothes",
+     "tier": 2,
+     "consumes": [
+      "basic clothes"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Boots",
+     "tier": 2,
+     "consumes": [
+      "boots"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Washing",
+     "tier": 2,
+     "consumes": [
+      "water"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Belts and clasps",
+     "tier": 3,
+     "consumes": [
+      "belts and clasps"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cloak",
+     "tier": 3,
+     "consumes": [
+      "cloak"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Laundry soap",
+     "tier": 3,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fine clothes",
+     "tier": 4,
+     "consumes": [
+      "fine clothes"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Jewelry",
+     "tier": 4,
+     "consumes": [
+      "jewelry"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fine boots",
+     "tier": 4,
+     "consumes": [
+      "fine boots"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Infirmary",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Doctor",
+     "skill": "Doctor",
+     "slots": 1,
+     "note": ""
+    },
+    {
+     "name": "Patient",
+     "skill": "any injured merc",
+     "slots": 2,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "herbs"
+    ],
+    "text": "Medicine from tier 1 · Heals injuries: each injury needs work points (more for a higher-level merc), filled by the Doctor's output on the mercs in the Patient Job (D-0305)."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Bandages",
+     "tier": 2,
+     "consumes": [
+      "bandages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Salve",
+     "tier": 2,
+     "consumes": [
+      "salve"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Splints",
+     "tier": 2,
+     "consumes": [
+      "planks"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Potions",
+     "tier": 3,
+     "consumes": [
+      "potion"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Surgery",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Spirits",
+     "tier": 3,
+     "consumes": [
+      "spirits"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Medicines",
+     "tier": 4,
+     "consumes": [
+      "medicines"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Holy essence",
+     "tier": 4,
+     "consumes": [
+      "holy essence"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Prosthetics",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Common Room",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Entertainer",
+     "skill": "Performance",
+     "slots": 4,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Entertainment from tier 1 · Common Room · Heavy on workers, light on goods."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Den",
+     "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Games",
+     "tier": 2,
+     "consumes": [
+      "games"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Brawling Cage",
+     "tier": 3,
+     "consumes": [
+      "bandages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Theatre",
+     "tier": 4,
+     "consumes": [
+      "fine clothes"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Magicians",
+     "tier": 4,
+     "consumes": [
+      "lightning essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Dormitory",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Rooms up to 6",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Room relics (each room gets a relic slot)",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Rooms up to 10",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Rooms up to 14",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Rooms up to 18",
+     "tier": 4
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Room counts are Claude's draft; the balancer sets them and the rising room price."
+  },
+  {
+   "category": "Captives",
+   "name": "Captive Quarters",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "The captives' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max captives. Captives start around tier 2 (balancer)."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Cells up to 3",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Cell relics (each cell gets a relic slot)",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Cells up to 6",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Cells up to 9",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Cells up to 12",
+     "tier": 4
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Cell counts are Claude's draft; the balancer sets them and the rising cell price."
+  },
+  {
+   "category": "Captives",
+   "name": "Captives' Yard",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [
+     "water"
+    ],
+    "text": "Keep from tier 1"
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Gruel",
+     "tier": 2,
+     "consumes": [
+      "gruel"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Basic clothes",
+     "tier": 2,
+     "consumes": [
+      "basic clothes"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Herbs",
+     "tier": 2,
+     "consumes": [
+      "herbs"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Linen",
+     "tier": 2,
+     "consumes": [
+      "linen"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Soap",
+     "tier": 2,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bandages",
+     "tier": 2,
+     "consumes": [
+      "bandages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bread",
+     "tier": 3,
+     "consumes": [
+      "bread"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Juice",
+     "tier": 3,
+     "consumes": [
+      "juice"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Boots",
+     "tier": 3,
+     "consumes": [
+      "boots"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Woodenware",
+     "tier": 3,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Yard bath",
+     "tier": 3,
+     "consumes": [
+      "wood"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meal",
+     "tier": 4,
+     "consumes": [
+      "meal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cloak",
+     "tier": 4,
+     "consumes": [
+      "cloak"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cheese",
+     "tier": 4,
+     "consumes": [
+      "cheese"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Potions",
+     "tier": 4,
+     "consumes": [
+      "potion"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beer",
+     "tier": 4,
+     "consumes": [
+      "beer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Games",
+     "tier": 4,
+     "consumes": [
+      "games"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Captives",
+   "name": "Torture Chamber",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Captive master",
+     "skill": "Intimidation",
+     "slots": 4,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Discipline from tier 1 · Merc workers. Heavy on workers, light on goods."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Rope",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meat",
+     "tier": 2,
+     "consumes": [
+      "meat"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Leather",
+     "tier": 2,
+     "consumes": [
+      "leather"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Iron tools",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Practice weapons",
+     "tier": 3,
+     "consumes": [
+      "practice weapons"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cages",
+     "tier": 3,
+     "consumes": [
+      "cages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Dark essence",
+     "tier": 4,
+     "consumes": [
+      "dark essence"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel tools",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beasts",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Quest and other",
+   "name": "War Room",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Reward targeting (pick gold, relic, captive or material)",
+     "tier": 2
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Scouting by region is after v5."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Inn",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Recruiter",
+     "skill": "Leadership",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Recruits each week. Output raises their quality, not their number."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Hearth",
+     "tier": 2,
+     "consumes": [
+      "wood"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Guest Ale",
+     "tier": 3,
+     "consumes": [
+      "beer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fine Rooms",
+     "tier": 4,
+     "consumes": [
+      "feast"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Quest and other",
+   "name": "Training Ground",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Trainer",
+     "skill": "Leadership",
+     "slots": 1,
+     "note": ""
+    },
+    {
+     "name": "Trainee",
+     "skill": "any merc",
+     "slots": 2,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "XP for the mercs in the Trainee Job; the trainers' output sets how much."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Trainee slot 2",
+     "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Manuals",
+     "tier": 2,
+     "consumes": [
+      "parchment"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Armed Drills",
+     "tier": 3,
+     "consumes": [
+      "practice weapons"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel Drills",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Quest and other",
+   "name": "Training Pit",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Trainer",
+     "skill": "Intimidation",
+     "slots": 1,
+     "note": ""
+    },
+    {
+     "name": "Trainee",
+     "skill": "any captive",
+     "slots": 2,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "The captives' training ground: XP for the captives in the Trainee Job."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Trainee slot 2",
+     "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Ropes",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cage Fights",
+     "tier": 3,
+     "consumes": [
+      "cages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beast Bouts",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Quest and other",
+   "name": "Market",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Trader",
+     "skill": "Negotiation",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Buy recruit, material, captive and relic tickets, and goods at a markup (D-0305). Output raises the quality of wares, never a discount. Selling relics, captives and gear always works."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Awnings",
+     "tier": 2,
+     "consumes": [
+      "linen"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Scales",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Display Cases",
+     "tier": 4,
+     "consumes": [
+      "glassware"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  }
+ ]
+}

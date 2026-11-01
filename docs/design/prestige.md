@@ -1,0 +1,168 @@
+# Prestige and research
+Prestige is a level the base holds, earned from Prestige buildings and many small sources; research and upgrades hold part of it, and a shortfall dims the newest first.
+
+Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Building cards, Jobs, toggles, goods and the relic-slot upgrade: [base.md](base.md). Relics and their score: [mercs.md](mercs.md). The Research screen and its text view: [ui-ai.md](ui-ai.md).
+
+## Prestige is a held level
+
+- **Prestige is a level the base holds, not points spent,** as Song of Syx's knowledge (D-0292).
+- **Research and upgrades hold Prestige while they stay on.** Costs add up: options of 10, 20 and 30 need 60 held to keep all three (D-0292, D-0307).
+- **The bar shows three numbers:** held, in use, and free (held minus in use) (D-0307).
+- **Prestige is the key driver of the game; early on, merc levels are.** The two feed each other: Prestige unlocks more things, more things raise Morale and levels, levels take harder quests, and those bring more Prestige (D-0292). Spine: [loop.md](loop.md).
+- **Every quantity is weekly:** Prestige held is recomputed each week from what the base has and did that week (D-0300).
+- **Prestige opens with the Library.** Until the Library is built, the Prestige bar and the Research screen stay closed (D-0300, D-0307).
+
+## Where Prestige comes from
+
+- **One system with Morale:** a Prestige building earns from the same four kinds of source as a need building: built things (tiers and upgrades), services (Jobs), relics (its one relic slot), and goods consumed (toggles) (D-0300).
+- **Prestige leans on people and relics; consumption is light** (Morale is the consumption-heavy one) (D-0300).
+- **Many small sources, so Prestige rises every few weeks:** every upgrade owned (rooms included) and every relic placed adds a little, anywhere in the base (D-0292, D-0308).
+- **The bulk comes from the eight Prestige buildings.** Each runs on the building card: output = Σ workers [W(skill) × (1 + worker mods)] × (1 + building mods); tiers, active toggles and the relic are building mods (D-0302, D-0303). Its output counts as Prestige.
+- **A Prestige building with its Job unstaffed gives no Prestige** (D-0300, D-0303). A merc away on a quest leaves its slot idle that week (D-0320).
+- **Every Prestige building gives the same total when maxed;** they differ in how they get there (D-0300).
+- **Spreading is the best path, but not by much:** maxing each tier in every building before moving up earns the most Prestige for the cost; rushing one building lands a little below, never above (D-0300).
+- **A toggle the week's stock can't cover does not run,** and its Prestige is missing that week (D-0308).
+
+## The eight Prestige buildings
+
+All take the building shape: tiers 1–4, one Job, one relic slot, toggles at tiers 2–4 (one good each, none at tier 1), and a unique bonus (D-0300, D-0303). The ledger's cards are the source; the build ports them (D-0323).
+
+| Building | Job (skill, max slots) | T2 toggle | T3 toggle | T4 toggle | Bonus grows with |
+|---|---|---|---|---|---|
+| Library | Scribe (Lore, 2; slot 2 at T3) | Lamplight (oil) | Copying (parchment) | Annals (ink) | Prestige spent |
+| Colosseum | Gladiator (Athletics, captives only, 3; slots at T2, T3) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average quality of the captives' gear |
+| Salon | Courtier (Roguery, 2; slot 2 at T3) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
+| Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average quality of the mercs' gear |
+| Museum | Curator (Lore, 1) | Draping (linen) | Preserving (spirits) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
+| Garden | Gardener (Nature, 1) | Running Water (water) | Fertilizing (fertilizer) | Rich Soil (strong fertilizer) | total value of goods produced |
+| Zoo | Keeper (Animal Handling, 1) | Grazing (vegetables) | Feeding (meat) | New Stock (beasts) | none in v5 |
+| Guild Hall | Steward (Leadership, 1) | Carpets (linen) | Guest Ale (beer) | Sweetmeats (sweets) | quests completed |
+
+- **The unique bonus is noticeable and soft-capped, about 20% of the building's maximum, never its biggest source** (D-0300). Sketch (Claude's draft in D-0300): bonus = 20% × building max × x / (x + k), with k the stat's value around week 120.
+- **The Museum displays the company's history** (D-0300).
+- **The player picks which Prestige building to research first,** by playstyle (D-0300).
+
+## The Library
+
+- **The Library is unlocked at the start and is the first thing built** (D-0300, D-0307).
+- **Once built, it opens Prestige and the research tree,** with no tier and no worker needed. Staffing and upgrading it only add its own Prestige, like any Prestige building (D-0300).
+- **Its Scribes need a worker to earn;** the unlock does not (D-0300, D-0303).
+
+## The research tree
+
+- **Research costs only Prestige and only unlocks.** A researched building is then built with goods and gold, no Prestige (D-0307).
+- **A tree, not tiers:** each research node is a building and needs its parent (D-0307).
+- **Five sections:** Morale, Captives, Production, Prestige, Quest. The sections are unrelated: a need's goods may come from a building not yet researched (D-0300, D-0307).
+- **Section edges** (D-0307; ✓ = owned at the start):
+
+| Section | Tree |
+|---|---|
+| Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room (the six needs, in any order) |
+| Captives | Captive Quarters → Captives' Yard, Torture Chamber (in parallel), Training Pit |
+| Production | Farm ✓ → Tailor, Kitchen (→ Shrine), Pasture (→ Ritual Site), Alchemy Lab (→ Icehouse, Pyre) |
+| Production | Work Yard ✓ → Hunter's Lodge, Smithy (→ Laboratory), Workshop, Mine |
+| Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |
+| Quest | War Room ✓ → Market; Inn ✓ → Training Ground |
+
+- **Morale: the six needs are equal roots under the Dormitory.** Researching a need unlocks its core building; mercs have no needs until then (D-0300, D-0307). Food alone gives negative Morale at zero, so the Mess Hall is the natural first research: [base.md](base.md) (D-0307).
+- **Morale and Prestige sections ramp:** their nodes are peers, and each one costs more than the last one bought, whichever it is (D-0307).
+- **Production follows first use:** a building follows the one that makes its first input, and costs more the later the tier its goods are first used (D-0300, D-0307).
+- **Costs grow no faster than the base's Prestige can** (a linear ramp, never exponential) (D-0292, findings E-0013).
+- **Starting research costs** (sketch, from the mock): Morale 6 + 5 per Morale node bought; Prestige 15 + 5 per Prestige building researched; Captives, Production and Quest 3 + 3 × depth + 1 per node already bought in that section (D-0307).
+
+## Each building's own tree
+
+- **An owned building opens its own mini tree,** the same tree its building card shows (D-0307, D-0320).
+- **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307). Card contents and material costs: [base.md](base.md).
+- **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
+- **Repeatable nodes:** a Job-slot node (and a Dormitory room) is bought again and again up to its max, and shows its count (D-0307).
+- **A node shows the cost of the next copy only,** never a running total (D-0307).
+- **Starting Prestige per node** (sketch, from the mock): tier 6; job slot 2, +1 per copy already bought; any other node 3 (D-0307).
+
+## Spending, shortfall and Disable
+
+- **The in-use list:** every Prestige-paid thing (research and every building upgrade) sits in one list, oldest first, each line with its cost, its efficiency and a Disable switch (D-0307).
+- **Buying or enabling needs free Prestige:** research, an upgrade or an Enable whose Prestige the free amount can't cover is refused (D-0308).
+- **Shortfall:** when held falls below in use, the newest entry loses efficiency in proportion to the missing Prestige: 6 short on a 30-Prestige entry leaves it at 80%. A shortfall bigger than that entry's cost takes it to 0% and the rest falls on the one before it (D-0292, D-0308).
+- **Efficiency scales everything the entry unlocked** (D-0292).
+- **Disable, not refund:** a disabled entry stays built, goes dark and frees its Prestige; Enable uses the Prestige again, with no new materials (D-0307).
+- **Disabling research darkens its building; disabling an upgrade darkens everything after it in that building's tree** (D-0307).
+- **Nothing refunds goods or gold** (D-0307, D-0308).
+- **Disable is the unlearn:** a dark entry runs at 0% (D-0292, D-0307).
+- **No spiral dampers:** a bad week dims as the rule says (D-0308).
+
+## No reward for micromanagement
+
+- **Relics move freely between slots,** and nothing pays the player for rotating them (D-0292).
+- **Before a move, the game shows which entries would lose efficiency** (D-0292).
+- **The game shows ahead whether Prestige or stock will run out** (D-0308).
+
+## The starting base
+
+- **Built at the start, tier 1:** Dormitory, Farm, Work Yard, War Room, Inn (D-0307).
+- **Unlocked, not built:** the Library, the first thing built (D-0307).
+- **Not free:** the Mess Hall and every need building are researched (D-0307).
+- First weeks: [loop.md](loop.md).
+
+## The mock
+
+- **docs/research-mock.html is the screen's shape and the tree's data;** the build ports its data (research.json) and builds the screen from it (D-0307, D-0323).
+- **Shape:** a Prestige bar (held, in use, free, gold); section tabs; a left-to-right node tree on a scrolling canvas; a side column with the selected node (cost, "in use after", a shortfall warning per entry it would dim, Buy, Disable/Enable) and the in-use list. An owned node opens its building's tree in the same canvas, with a breadcrumb back (D-0307). The mock lets Buy run into a shortfall; the build refuses it (D-0308) and keeps the dim warning for relic moves and next week's projection.
+- **Its data:** each section's nodes (building, parent, subtitle, owned at start) and a ramp flag; hand-drawn trees for the Farm, Mess Hall and Dormitory; a generic tree (Build, repeatable Worker slot, tiers 2–4 each with Effectiveness) that other buildings replace with their ledger card (D-0307). Stale in the mock, not ported: the Dormitory's Bathroom and Hearth (housing has only room and room-relic upgrades, D-0300), the Mess Hall's own relic node (one global relic-slot upgrade, D-0303), and the demo state (80 held, a sample in-use list).
+- **Text view:** the same screen as text, with the commands research, open, buy, disable, enable and tab (CLAUDE.md, D-0320).
+- **The mock's numbers are placeholders;** the balancer sets them (D-0307).
+
+## Not in v5
+
+- Tier 5 (the postgame) for every building and need (D-0303).
+- Custom Prestige mechanics, such as a Zoo that collects animals (D-0300).
+- Unique bonuses for the Salon and the Zoo, until play finds one (D-0300).
+- More Prestige upgrades beyond the toggles (D-0303).
+- Faith and temples (D-0300).
+- Relic auto-placement (D-0300).
+
+## Open details
+
+- **When Prestige is counted:** at End week, after home work, held is recomputed from what ran that week (Jobs staffed, toggles run, relics placed); efficiencies are set from it for the next week. Buys during the week check free Prestige against the last held value. The Research screen and End week show next week's projected held and the entries it would dim (Claude's reading of D-0292, D-0300, D-0308).
+- **Small sources:** +1 Prestige per building standing, +1 per upgrade owned (each repeat copy and each room counts), +1 per relic placed (sketch). The starting base plus the Library come to about 6, which covers the Mess Hall research (Claude's reading of D-0292, D-0308).
+- **A Prestige building's size:** a maxed building with a good staff holds about 80 Prestige, plus up to about 20 from its bonus (sketch); the balancer sets the work-point rate. The bonus needs the Job staffed and scales with the building's efficiency (Claude's reading of D-0300, D-0302).
+- **Efficiency on a building:** a building runs at the lowest efficiency among its research entry and its enabled upgrade entries; all its output (goods, Prestige, service, quality) is multiplied by it (Claude's reading of D-0292).
+- **Enable order:** a re-enabled entry moves to the end of the in-use list as the newest, so enabling never dims older entries (Claude's reading of D-0307).
+- **Disabled parent research:** child research already bought stays on; a dark parent only darkens its own building (Claude's reading of D-0307).
+- **Library bonus stat:** "Prestige spent" is Prestige in use (Claude's reading of D-0300).
+- **Tier and relic nodes:** a tier node is that tier's effectiveness upgrade (the mock's separate Effectiveness node merges into it), and the relic-slot upgrade is one Research node, a root in the Production tab, open once any building reaches tier 2 ([base.md](base.md); Claude's reading of D-0300, D-0303).
+- **Dormitory and Captive Quarters trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
+- **Section gates:** every section is open from the start once the Library stands; captives arrive with quests, not by a gate (Claude's reading of D-0307).
+
+## Core gaps
+
+None.
+
+## Build checklist
+
+1. Prestige held is a level recomputed each week, never a currency that accumulates (D-0292, D-0300).
+2. The Prestige bar and Research are closed until the Library is built; once built they open with no worker and no tier (D-0300, D-0307).
+3. Research costs only Prestige and builds nothing; a researched building still needs Build (goods and gold, no Prestige) (D-0307).
+4. A research node can be bought only when its parent is owned (D-0307).
+5. Every node in a building's tree past Build costs Prestige plus goods and gold (D-0307).
+6. Research and upgrades can be bought only when free Prestige (held minus in use) covers the cost (D-0308).
+7. The in-use list holds every Prestige-paid entry, oldest first, each with its cost, efficiency and a Disable switch (D-0307).
+8. With held below in use, the newest entry's efficiency drops in proportion to the shortfall; 6 short on a 30 entry gives 80% (D-0292).
+9. A shortfall larger than the newest entry's cost sets it to 0% and carries the rest to the entry before it (D-0292, D-0308).
+10. Disable keeps the entry built, sets it dark and frees its Prestige; Enable needs free Prestige for its cost and takes no goods or gold (D-0307, D-0308).
+11. Disabling research darkens its building; disabling an upgrade darkens it and everything after it in that building's tree (D-0307).
+12. No action refunds goods or gold (D-0307, D-0308).
+13. Repeatable nodes can be bought up to their max, show their count, and show only the next copy's cost (D-0307).
+14. Morale and Prestige research ramp: each node bought in the section raises the price of the next, whatever the order (D-0307).
+15. The six need buildings are equal children of the Dormitory, and none is owned at the start (D-0307).
+16. The starting base owns the Dormitory, Farm, Work Yard, War Room and Inn; the Library is unlocked but not built (D-0307).
+17. The research edges match the section table on this page (D-0307).
+18. Each of the eight Prestige buildings has the Job, slot count and tier 2–4 toggles in its table row; tier 1 has no toggle (D-0300, D-0303).
+19. A Prestige building with no worker in its Job gives no Prestige from it (D-0300, D-0303).
+20. A toggle the week's stock can't cover does not run and adds no Prestige that week (D-0308).
+21. Each Prestige building's unique bonus is soft-capped near 20% of its maximum and is never its largest source (D-0300).
+22. The Salon and the Zoo have no unique bonus (D-0300).
+23. Every upgrade owned (rooms included) and every relic placed adds a little Prestige (D-0292, D-0308).
+24. Before a relic move, the game lists which entries would lose efficiency (D-0292).
+25. Moving a relic gives no Prestige by itself (D-0292).
+26. The Research screen plays fully as text: list sections, research, open a building tree, buy, disable, enable (D-0320).

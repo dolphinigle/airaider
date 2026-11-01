@@ -1,0 +1,168 @@
+# Screens, text UI, AI and images
+Two UIs on one engine: the GUI's 15 screens and the weekly path, the agent text UI, the AI modes and calls, and the images (art style, character sheets on hire, foe and building sheets made once).
+
+Every number on this page is a starting sketch that testing may change (D-0321). What each screen's rules mean: [loop.md](loop.md) (week order), [base.md](base.md) (buildings, Jobs, goods, grid), [mercs.md](mercs.md) (merc card, captives, relics), [quests.md](quests.md) (board, run, tickets, Market), [combat.md](combat.md) (fights, foes), [prestige.md](prestige.md) (research).
+
+## One engine, two UIs
+
+- **One engine holds every rule, number and AI request.** Both UIs only render the engine's state and choices and send commands back; a text-only or GUI-only rule is a bug (D-0201, D-0322).
+- **Every screen and every action plays as text,** so a text playtest proves the GUI's game (D-0320, D-0322).
+- **The core is fun with the AI off.** The AI only writes text and picks from the engine's deals (D-0289, D-0321).
+
+## The GUI
+
+**Gamey, from the UI mock** (`docs/ui-mock.html`): the mock fixes which screens exist and what they hold; the prototype restyles the layout (D-0320, D-0322). The look is Live A Hero-like: bright, cel-shaded, anime, attractive characters, kemono-friendly (D-0311).
+
+- **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322).
+- **Animation comes only from the engine's events** (D-0208), played one after another with a speed toggle and skip (v4's GUI).
+- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320); a character with no image yet shows initials (see Open details for captives).
+- **Icons** are v4's emoji for skills, traits and goods (D-0320).
+
+### The weekly path
+
+**Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320).
+
+| Screen | Shows | The player |
+|---|---|---|
+| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill, Power, standing Job. | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
+| Base grid | Every building as a tile: its current tier image, name, and its workers' faces; away mercs dimmed. A "+ Build" tile. | Looks, builds from what research unlocked, opens any base screen, presses **End week**. Dragging a face to another building is optional (D-0317, D-0320). |
+| Quest run | The squad's sprites always on the left. Travel: the walk pose. A fight: foes enter from the right, the autobattle plays attack and hurt poses. A check: a prop enters from the right (chest, trap, rune stone) and the best merc tries it. Wins and passed checks end in the celebrate pose. HP bars, an event strip, a log. | Watches; nothing waits for a click. **Retreat** is a button, pressable any time (D-0305, D-0319, D-0320). |
+| Reward | The squad's splash art on its own victory background, each merc's result underneath (level-up, injury); gold, goods and Unknowns brought home; skill XP. | Reads; may meet a new Stranger now (D-0320, D-0304). |
+| Base report | Two or three mercs' speech bubbles with their faces at the top (skipped with the AI off); what each worker made, with their working pose; what the base consumed and its effect on Morale, Prestige and the level cap. | Reads, then plans the next week (D-0320). |
+
+### Opened from the base
+
+| Screen | Shows | The player |
+|---|---|---|
+| Job board | One card per building Job: its slots, who fills them and their level in the Job's skill (no stars); away mercs marked; an alert when a need goes short; who has no Job. | Fills or empties a slot from a menu sorted by skill level. Jobs are standing and carry over every week (D-0320). |
+| Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320). |
+| Dormitory | A grid of rooms: each room's image, its merc's face, its relic slot. | Slots a relic; buys a room (adds a tile) (D-0318). |
+| Captive Quarters | A grid of cells: image, captive, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320). |
+| Roster | Every merc and captive: level, Power, battle skill, best work skills with stars and levels, standing Job, injuries. | Sorts, compares, opens a merc (D-0320). |
+| Merc card | Splash and poses (working pose included); name, star, level, short backstory; XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); work skills (star, level, cap, attribute); traits by kind with icons; gear kit; room and relic. | Levels up when Morale allows; swaps gear from the locker (D-0298, D-0319, D-0320). |
+| Unknowns | Every unknown recruit, captive, relic, material: its star and its text line. | Meets or identifies several at once; forges a material into gear; sells a captive, relic or material Unknown at floor (recruit Strangers never sell); keeps or lets go after a reveal (D-0291, D-0304, D-0320). |
+| Needs | Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement. | Reads; follows a need to its building (D-0291, D-0299, D-0320). |
+| Stock | Every good: stock, made and used per week, where made; relics and where they sit; gear. | Reads the flows (D-0308, D-0320). |
+| Market | The week's stall (about seven wares: Unknowns of each kind, goods at a markup); the Trader slot; what can be sold. | Buys (needs a Trader); sells relics, captives, unforged materials, and captive, relic and material Unknowns any time (D-0300, D-0304, D-0320). |
+| Research | The tree of buildings and each building's mini tree. | Unlocks buildings and upgrades with Prestige; disables to free Prestige (D-0307, D-0320). |
+
+No Relics or Training screen: relics live in Stock and in slots; training buildings use the Building card (D-0320). One Unknowns screen serves every reveal (D-0320).
+
+## The text UI
+
+**Built for an AI agent:** fast to play and repeat, on the same engine as the GUI (D-0322, D-0323).
+
+- **One command per call against a save file;** the save is the game state as JSON (D-0208, D-0322).
+- **`new --seed N`** starts a seeded game; with the AI off, the same seed and the same commands replay the same game (D-0208, D-0322).
+- **`show`** prints the open screen; **`do <id…>`** applies one or several choices by id or list number, prints the events, then the new screen (D-0322, D-0323).
+- **Screens are compact and complete:** a header line with the top bar's stats, the screen's content, then numbered choices with their previews. Everything the GUI shows is there (D-0201, D-0322).
+- **Each screen's text form follows the mock's notes:** the base grid as a list of buildings with tier and workers; the Dormitory as rooms with merc and relic; the run as log lines (D-0317, D-0318, D-0320).
+- **`auto --weeks N`:** an auto-player plays whole weeks, reading only the choices and the shown state (D-0322, D-0323).
+- **`bench --seeds N --weeks N [--set k=v]`** runs auto-played seeds offline and prints D-0321's progress metrics (D-0321, D-0323). It is a heavy command and runs alone (D-0323).
+- **`--ai off|luna|sonnet|haiku`** picks the AI mode (D-0323); `ailog` reads the AI call log and `prompts` renders one prompt of each call kind (v4's CLI, carried over by D-0322).
+
+## AI modes
+
+- **Four modes:** **off** (the engine's own deals and fallback text), **Luna** (`gpt-6-luna`, reasoning effort low), **Sonnet** (medium effort) and **Haiku**; the last two run on the designer's Claude subscription through the local `claude` CLI (D-0124, D-0211, D-0275, D-0322).
+- **The built game defaults to Luna** (D-0124, D-0275). The player switches in the GUI's AI menu or the CLI's `--ai` (D-0211, D-0275).
+- **Tests, labs and balance runs use off or the Claude stand-ins, never the OpenAI key** (D-0322).
+- **Parallel calls:** at most 2 Sonnet calls at once (D-0211, D-0323); at most 3 Haiku calls and 4 `claude` processes in all (v4's queues, carried over by D-0322).
+
+## The AI calls
+
+**The engine stays pure:** it builds each AI request with the inputs it dealt and a fallback, and uses the fallback meanwhile; the transport lives outside the engine: the CLI calls directly, the GUI through the AI proxy on port 3212 (D-0208, D-0322, D-0323).
+
+- **One call per artifact,** short prompts written for cheap models, in v4's tone (D-0278, D-0309).
+- **The engine deals, the AI picks and writes, the engine checks every field:** lines are short with no digits or markup; every pick must be on its deal; a bad field keeps its fallback and the rest lands (D-0304, D-0310; v4's checks).
+- **Variety comes from dealt inputs:** seed nouns, the ticket's text, the wild pick (D-0304).
+- **AI replies never draw from the game's rng,** so the rng stream is the same with the AI on or off; only the AI's own picks change play (v4's contract, carried over by D-0322).
+- **No call, no key, a timeout or an error:** the fallback stands and the game runs on (D-0208, D-0322).
+
+| Call | When | The engine deals | The AI picks and writes |
+|---|---|---|---|
+| Quest card | Each new board quest | Family, place, goal atoms; a battle-mod deal (about 4); a check-skill deal (about 5); for Unknown, the Weak/Resist pairs; the drops | Title, hook, the battle mods, the check skills, the Unknown pair, names for 2–3 foes and the boss, a text line per ticket drop (D-0304, D-0309, D-0310) |
+| Quest run | At departure | Title, hook, nodes, foes, drops | A start line, a line per node (pass and fail for checks), win, retreat and wipe lines (D-0309) |
+| Reveal | Meet or identify (one per ticket) | The ticket's text, the rolled numbers, the deals, seed nouns | Picks from the deals and a name. A recruit or captive adds a very short backstory, skill skins, its background reskin, its bedroom's Style and quality picks, and an image line (D-0298, D-0299, D-0304, D-0309) |
+| Forge | Each forge of an identified material | The material, its mods in words, the forge's outcome, who wears it | The kit's name and a flavor line (v4's kit call; D-0304, D-0309) |
+| Abilities | Per battle skill, after a recruit's reveal lands | The skill, three dealt abilities, the mod deals | One ability, its mods, its name (D-0293, D-0294, D-0309) |
+| Building theme | When the player themes a building | The player's theme, the building card, a trait deal, a Style deal | The Job's title and flavor, 0–2 wanted traits, the Style the relic slot wants (D-0303, D-0308, D-0309) |
+| Report bubbles | Each Base report | Two or three speakers and what each reacts to | One line each (D-0320) |
+
+## Images
+
+- **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).
+- **Cheap only:** game-made images use `gpt-image-2` at `low`; medium and high are not used (D-0209, D-0319). Price every batch first (D-0209).
+
+### Characters: on hire or keep
+
+- **One call per character:** `gpt-image-2`, `low`, 2048x1024, about $0.006 (D-0319).
+- **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on flat magenta. Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
+- **A merc's image is made when the player hires it, a captive's when the player keeps it;** a revealed one not taken never gets an image. Until then the card shows a placeholder silhouette; the image swaps in a few seconds after hire or keep (D-0316).
+- **Character images are made only in Luna mode, priced first** (D-0323); in the other modes the silhouette and initials stay.
+- **A cutter** keys the magenta, gives each part to the splash or its cell, and pads the poses to one height so the UI scales them together (D-0319).
+
+### Made once and reused
+
+- **Buildings:** one call per building, `gpt-image-2`, `low`, 1024x1024, a 2x2 sheet of its four tiers (tier 1 top left to tier 4 bottom right), RimWorld-like from straight above, roofless, full bleed; about $0.008 a building, $0.31 for all 39. A fixed set for every game; a tile shows its current tier's panel (D-0317).
+- **Rooms and cells:** one 1024x1024 low call draws four bedroom variants, one more four cells (about $0.016 for both); a room keeps its variant (D-0318).
+- **Foes:** per family, one normal and one boss sheet, on the character call's shape (low, 2048x1024, splash plus six poses), 12 sheets. AI-named foes wear their family's sheet; only the name changes (D-0310, D-0323).
+
+## Not in v5
+
+- The AI game master, evolving stories, relationships, AI-written merc quests (D-0289, D-0298).
+- AI-generated foe families and AI-chosen materials (D-0310, NOW).
+- A building theme redrawing its image; images for tier 5 (D-0317).
+- Images for reveals the player doesn't take (D-0316); medium or high image quality (D-0319).
+- Building images generated per game (D-0317).
+- A Relics screen or a Training screen (D-0320).
+
+## Open details
+
+- **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else off. Claude's reading of D-0275 and D-0322.
+- **Captive images:** D-0316 (designer) makes a captive's sheet when kept, while D-0320's mock shows captives as initials (it read D-0311's "captives stay tickets" as text only). Reading: D-0316 holds; a kept captive gets its sheet, and its face replaces the initials once it lands.
+- **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes and fight events; the GUI auto-advances. `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
+- **Face crop:** a fixed square from the top centre of the splash, adjusted per sheet only if it misses. Claude's reading of D-0320.
+- **Foe sheets' sixth pose** is defeated, in place of working. Claude's reading of D-0323.
+- **Check props:** one prop sheet made once (low, 2048x1024, six props by check kind); until then, the check skill's emoji. Claude's reading of D-0320.
+- **Ticket lines:** a quest's drops get theirs from the quest card call; the Inn's and the Market's new tickets from one call per week's batch; the fallback is a template from kind, star and a seed noun. Claude's reading of D-0304.
+- **Waiting on a reveal:** the reveal waits up to 10 s (sketch), then the engine's deal stands; a late reply lands its text fields but never its picks. Claude's reading of D-0304.
+- **Starters** get the same reveal and abilities calls at new game and count as hired for images. Claude's reading of D-0309 and D-0316.
+- **Themes with the AI off** are not offered; the building keeps its default Job title. Claude's reading of D-0308.
+- **Report speakers:** the engine picks the mercs with the week's most notable events (level up, injury, best output, a need gone short). Claude's reading of D-0320.
+- **Image files** live outside the save, keyed by character id; the save holds only the key; a missing file shows the placeholder. One call, no retry. Claude's reading of D-0316 and D-0319.
+
+## Core gaps
+
+None.
+
+## Build checklist
+
+1. Every rule and number lives in the engine; the GUI and the text UI render state and choices only (D-0201, D-0322).
+2. Every GUI action has a text-UI choice that does the same thing through the same engine command (D-0201, D-0320).
+3. The GUI has the 15 screens of D-0320, and the weekly path runs Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board (D-0320).
+4. The top bar shows Week, Gold, Prestige, Morale, Terror and Level cap on every screen (D-0320).
+5. The quest run shows the squad on the left, foes or check props entering from the right, the walk pose while travelling and the celebrate pose after a win or passed check (D-0319, D-0320).
+6. The quest run never waits for a click; Retreat is available at any time (D-0305, D-0320).
+7. The Job board lists each Job's slots with menus sorted by the Job's skill level and shows no stars (D-0320).
+8. The Building card shows all four tier images with the current one marked, and the upgrade tree in tier columns (D-0303, D-0317, D-0320).
+9. Clicking the Dormitory or Captive Quarters opens a grid with one tile per room or cell, each with its occupant and relic slot (D-0318).
+10. `new --seed N` with the AI off gives the same game for the same seed and commands (D-0208, D-0322).
+11. `show` and every `do` print a compact screen ending in numbered choices; `do` accepts several ids in a row (D-0322, D-0323).
+12. `auto --weeks N` plays whole weeks using only the choices and the shown state (D-0322, D-0323).
+13. `bench` runs offline and prints the progress metrics (D-0321, D-0323).
+14. The AI mode is one of off, Luna, Sonnet, Haiku, switchable in the GUI and the CLI; the built game defaults to Luna (D-0211, D-0275, D-0322).
+15. No test, lab or bench run uses the OpenAI key (D-0322).
+16. The engine never calls a model; it records requests with fallbacks, and `auto --weeks 40` with every AI call failing runs without an error (D-0208, D-0322).
+17. An AI reply with a pick off its deal, or a line with a digit or markup, keeps that field's fallback while valid fields land (D-0304, D-0310).
+18. Applying AI replies never draws from the game's rng (D-0208).
+19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320).
+20. A recruit's reveal writes a very short backstory shown on the reveal card and the Merc card (D-0309, D-0316).
+21. With the AI off, the Base report has no speech bubbles (D-0320).
+22. A character image is requested only on hire (merc) or keep (captive), never on reveal, and only in Luna mode (D-0316, D-0323).
+23. A character image call is `gpt-image-2`, `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).
+24. The working pose's prompt names the merc's strongest non-battle skill (D-0319).
+25. Building, room, cell and foe images ship as fixed assets; a game never generates them (D-0316, D-0317, D-0318).
+26. A building tile shows the panel of its current tier, and a theme never changes the image (D-0317).
+27. Foes use their family's sheet, normal or boss; the AI only names them (D-0310, D-0323).
+28. No image call uses `medium` or `high` (D-0209, D-0319).
+29. At most 2 Sonnet calls, 3 Haiku calls and 4 `claude` processes run at once (D-0211; v4's queues).
