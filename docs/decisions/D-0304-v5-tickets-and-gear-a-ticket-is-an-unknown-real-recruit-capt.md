@@ -80,7 +80,8 @@ Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a lev
 ## Consequences
 
 - "Rumor" is dropped. Design docs and code say "ticket"; player-facing text says what the unknown is.
-- Gear is designed in this record next.
+- **Skill levels become fractional** (designer, 2026-11-01: \"pls ensure the docs write that now skills can be fraction, esp. the balancer and implementor later.\"): effective skill level = trained level (whole, from XP) + gear mods (decimal). Every formula reading a skill level takes the decimal unrounded; the merc-level and star cap apply to the trained part only. Recorded in D-0298 too.
+- Forging costs gold (new for D-0300's Smithy); unforged materials sell, forged equipment does not (narrows D-0301).
 
 ## Options considered
 
