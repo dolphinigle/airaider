@@ -746,6 +746,11 @@ Claude's draft, for the designer's ruling: the building list is the eight Presti
 
 **Relics are trinkets** (designer, 2026-11-01: "so basically they serve as \"trinkets\" in darkest dungeon word. an extra oomph for the buildings"). Outside the relic-heavy Prestige buildings, a relic is a building's trinket: a small extra boost, never what makes it run (D-0302 keeps relic bonuses small next to workers and toggles).
 
+**Trinket slots: one global unlock; Prestige differs** (designer, 2026-11-01, on Claude's questions (Type as a want in Prestige buildings too; the relic slot at each building's tier 2): "(1) yes. (2) i think we want to standardize trinket first -- on Tier 2, you can BUY an upgrade to put a trinket on every building. Prestige is ecxeption since they can have multiple trinkets so unlock differently?"):
+- **Type is a want in every relic slot,** Prestige buildings included.
+- **One upgrade, bought at tier 2, gives every non-Prestige building its trinket slot.** Claude's reading: a single purchase once the base reaches tier 2, not a per-building upgrade; the trinket slot leaves the building tier lists.
+- **Prestige buildings keep several trinket slots,** opened by their own tiers.
+
 ## Consequences
 
 - Open, Morale: whether captives have needs (Claude: no, only Terror); each need's goods (after Terror).
