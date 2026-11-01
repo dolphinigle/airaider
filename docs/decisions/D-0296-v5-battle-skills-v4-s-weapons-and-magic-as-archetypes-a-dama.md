@@ -150,6 +150,14 @@ Claude's notes: every skill now has at least two shapes, so two mercs with the s
 
 **No repeated hits** (designer, 2026-11-01, reviewing the 3-ability draft on its page: "whirl is terrible. we dont want \"twice\" stuffs"). An ability hits its target(s) once a use. Whirl (30% to every foe, twice), Twin Strike (30%, twice) and Combo (25%, three times) are out. Claude's replacements, one hit each, priced on D-0306's budget: Polearm **Long Thrust** (130%, can't be dodged, 7s; answers Evasive), Dual Wield **Frenzy** (35% to a random foe, 1.5s; answers Single target), Unarmed **Haymaker** (200%, 10s; answers Thorns). Open: whether the random multi-hits (Chain Lightning, Volley, Knife Fan, Ice Shards: each hit picks its own random foe) count as "twice".
 
+**Review of the 3-ability draft** (designer, 2026-11-01: "so default is 100%/s. shield wall is bad change it to like 80% damage and a permanent -10% less damage taken. sidestep kick bad. just add a 10% permanent dodge cahcne. dark magic hex bad, just say enemy cannot heal for 3s. drain life bad, just give strength to self or ally. animal companion should have more, like five. and dont \"name\" it like that we want ai to pick the name. name it generically like fast attack etc. animal companion should have a buffing ability and a debuffing ability too. and a random enemy x times hit. again dont forget the principle, we want to keep combat simple-ish in this version", then "so no crazy synergies etc"):
+- **Combat stays simple in v5: one idea per ability, no synergies.**
+- **Abilities have plain generic names** (Quick Strike, Heavy Strike, Attack All Foes, Random Hits…) for what they do; the AI names them in game (as v4's D-0243). The same label on two skills is the same shape with that skill's numbers.
+- **Defensive effects are permanent and small:** Shield Wall becomes 80%/s plus permanently 10% less damage taken; Sidestep Kick a permanent +10% dodge. Claude applied the same to Parry (the class, not the instance).
+- **Hex:** the foe can't heal for 3s, nothing else. **Drain Life:** Strength on the merc or an ally instead of the heal.
+- **Animal Companion has five abilities**, generic, including a buffing one, a debuffing one and random hits ("a random enemy x times hit"). This answers the open question above: **random multi-hits stay**, since each hit picks its own foe; "twice" means repeated hits on the same target.
+- The full set, fixed to D-0306's budget (every ability 90–105%/s), is on the abilities page (docs/battle-abilities.html).
+
 ## Consequences
 
 - Five damage types make 15 type battle mods (Weak, Resistant and Immune to each, D-0295), and 4 conversion targets for each ability (D-0294).

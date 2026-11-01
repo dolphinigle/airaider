@@ -312,5 +312,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | proposed | designer | 2026-11-01 |
 | [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | proposed | designer | 2026-11-01 |
 | [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | proposed | designer | 2026-11-01 |
-| [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 20%/s, priced from one table | proposed | designer | 2026-11-01 |
+| [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | proposed | designer | 2026-11-01 |
 <!-- index:end -->
