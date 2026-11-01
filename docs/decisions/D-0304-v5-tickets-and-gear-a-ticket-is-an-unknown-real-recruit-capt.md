@@ -1,0 +1,33 @@
+---
+id: D-0304
+title: v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it
+status: proposed          # proposed | accepted | rejected | superseded
+date: 2026-11-01
+decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: [archive/v4/design/base.md (tickets and the pull ladder), archive/v4/design/equipment.md (kits)]
+---
+
+## Context
+
+NOW item 8 (designer, 2026-11-01): design and name the ticket, and design gear. Already ruled in D-0300: one ticket system for recruits, captives, relics and materials; a ticket carries text, the AI's entry point; recruit tickets come from the Inn and quests, the other three from quests and the Market; a material ticket is forged at the Smithy straight into gear, with no worker and no goods; forged gear is equipped or sold (D-0301). D-0289: v4's ticket system with multi-pulls.
+
+Claude's first draft named it Rumor (a kind, a star with v4's pull ladder, a level and a text line).
+
+## Decision
+
+**A ticket is a real thing you haven't met yet** (designer, 2026-11-01: "ok so concept first. the concept is recruit tickets are actual recruits, just you havent \"met\" them so you still dont know who they are. the \"pull\" is like introducing themself or something. same as for captive. relic and material is \"similar\" in that theyre like \"unidentified\"."):
+- **A recruit or captive ticket is an actual person** you haven't met. The pull is them introducing themselves.
+- **A relic or material ticket is an unidentified item.** The pull identifies it.
+- The text on a ticket describes that real thing; the reveal never contradicts it.
+
+## Consequences
+
+- Tickets are named after this concept, not as a separate token ("Rumor" fits less: a rumor may be false).
+- Gear is designed in this record next.
+
+## Options considered
+
+Optional. The alternatives, and why they lost.

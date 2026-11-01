@@ -310,4 +310,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | proposed | designer | 2026-11-01 |
 | [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | proposed | designer | 2026-11-01 |
 | [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | proposed | designer | 2026-11-01 |
+| [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | proposed | designer | 2026-11-01 |
 <!-- index:end -->
