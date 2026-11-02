@@ -331,4 +331,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0322](D-0322-v5-build-claude-builds-v5-autonomously-in-ultracode-on-v4-s-.md) | "v5 build: Claude builds v5 autonomously in ultracode on v4's build rules, one engine with a GUI from the UI mock and a fast agent text UI, AI modes off Luna Sonnet Haiku, balanced until the designer can play" | accepted | designer | 2026-11-02 |
 | [D-0323](D-0323-v5-build-plan-stack-module-map-stages-balance-timing-and-the.md) | "v5 build plan: stack, module map, stages, balance timing and the v5-playable exit check" | accepted | claude | 2026-11-02 |
 | [D-0324](D-0324-v5-checks-use-the-skill-s-attribute-not-its-stars-mercs-heal.md) | "v5 checks use the skill's attribute, not its stars; mercs heal a fixed share after each fight; production takes make-until targets" | accepted | designer | 2026-11-02 |
+| [D-0325](D-0325-v5-the-attribute-bonus-is-universal-every-skill-with-an-attr.md) | "v5 the attribute bonus is universal: every skill with an attribute gains 10 percent of its level per point above 10, at home and in checks" | accepted | designer | 2026-11-02 |
 <!-- index:end -->
