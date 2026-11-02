@@ -30,7 +30,7 @@
   "gear": "a huge double-bladed greataxe",
   "details": "a bronze ring in one ear, black war-paint stripes under her eyes",
   "poses": {
-   "splash": "lunging toward the viewer from a low angle, the greataxe swung back low behind her in both hands ready to rip upward, one heavy thigh driven forward, torso twisted, mane whipping, eyes narrowed on the viewer with a hungry fanged grin",
+   "splash": "lunging on a long diagonal across the panel, the greataxe swung back low behind her in both hands ready to rip upward, one heavy thigh driven forward, torso twisted, mane whipping, her face turned to the viewer with narrowed eyes and a hungry fanged grin",
    "idle": "the greataxe across both shoulders behind her neck, wrists draped over the haft, wide stance, chest out",
    "attack": "a huge horizontal greataxe sweep out to the right at waist height, her whole body twisted into the swing, the blades at full reach",
    "hurt": "shoved back a step with the axe haft raised across her body to block, snarling, a strap of the top snapped and held in place with one forearm, the war skirt ripped up one side",
@@ -38,9 +38,7 @@
    "work": "intimidating: cracking her knuckles with a wide grin, one boot up on a felled log beside her with the greataxe buried in it"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "splash"
   ]
  },
  {
@@ -74,17 +72,16 @@
   "gear": "a long spear with a gold winged blade",
   "details": "a gold cuff on one ear, a crimson tassel under the spearhead",
   "poses": {
-   "splash": "a deep lunging thrust seen from a low angle, the spear driven forward on a diagonal past the viewer with the winged blade out to one side clear of her face, the back leg stretched long, ponytail and tail streaming, a cold stare at the viewer",
+   "splash": "a deep lunging thrust on a long diagonal across the panel, the spear driven out ahead with the winged blade clear of her face, the back leg stretched long, ponytail and tail streaming, her face turned to the viewer with a cold stare",
    "idle": "the spear held upright beside her with its butt planted, other hand on her hip, tail curled",
    "attack": "a full-extension lunge to the right, front knee deep, the spear thrust straight out at arm's length, the back leg stretched long",
    "hurt": "skidding back on bent knees with the spear held across to parry, teeth gritted, the bodysuit split at the hip and the half-cape torn away",
    "cheer": "twirling the spear behind her back and planting it, chin up with a satisfied smirk",
-   "work": "doctoring: kneeling by a wounded hunter lying beside her, a wooden splint and a bandage roll in one hand, wagging a finger of the other as she scolds him"
+   "work": "doctoring: kneeling by a wounded hunter lying beside her, drawn as a plain dark silhouette, a wooden splint and a bandage roll in one hand, wagging a finger of the other as she scolds him"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "splash",
+   "work"
   ]
  },
  {
@@ -229,11 +226,11 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Unarmed",
-  "archetype": "Muscular alpha",
+  "archetype": "Toned athletic beauty",
   "persona": "Alpha predator",
-  "build": "muscular alpha",
+  "build": "toned athletic",
   "furry": false,
-  "body": "a muscular alpha build: thick and powerful, a firm toned belly, huge muscular biceps, heavy thighs, full chest, tawny wolf ears with dark brindle stripes, one split, and a brindled tawny wolf tail",
+  "body": "a toned athletic build: strong and curvy, defined arms, a firm toned belly, strong legs, full hips, full chest, tawny wolf ears with dark brindle stripes, one split, and a brindled tawny wolf tail",
   "face": "a human face with no fur, short spiky tawny hair, deep brown skin, amber eyes, a square jaw, a scar through one brow",
   "personality": "fierce, blunt, competitive, laughs hard",
   "expression": "a wide, fierce grin with teeth bared",
@@ -263,10 +260,9 @@
    "work": "roguery, cheating: elbow planted on a barrel beside her for an arm-wrestle with an unseen rival, grinning, sneaking a horseshoe into her wrist wraps with the other hand"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "clothes"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -436,7 +432,7 @@
   "gear": "an ice-crystal wand",
   "details": "a silver snowflake hair ornament",
   "poses": {
-   "splash": "skating forward on a trail of ice freezing beneath her, one long leg lifted behind, the wand pointed ahead, hair and tail streaming, looking calmly at the viewer",
+   "splash": "skating sideways across the panel on a trail of ice freezing beneath her, one long leg lifted behind, the wand pointed out ahead, hair and tail streaming, her calm face turned to the viewer",
    "idle": "standing very straight with the wand held across her waist, tail still",
    "attack": "the wand thrust out to the right at full reach, a long lance of ice shooting far ahead from its tip",
    "hurt": "knocked back behind a thin cracking wall of ice, her composure broken, eyes wide, the bodysuit split at the side and the capelet torn",
@@ -444,10 +440,7 @@
    "work": "survival: sitting on a stool beside a hole in the ice with a thick fur wrap around her shoulders, a fishing line held out over it, a small pile of caught fish next to her"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "clothes"
+   "splash"
   ]
  },
  {
@@ -707,7 +700,7 @@
   "gear": "a relay baton and a water skin",
   "details": "a race number pinned to her shorts, silver rings in one ear",
   "poses": {
-   "splash": "mid-leap over a hurdle, legs in a full split, the baton thrust forward, ponytail and tail streaming, glaring competitively at the viewer",
+   "splash": "mid-leap sideways over a hurdle, legs in a full split, the baton thrust out ahead, ponytail and tail streaming, her competitive glare turned to the viewer",
    "idle": "bouncing in place, stretching one arm over her head",
    "attack": "a flying side kick to the right, the leg shot out at full reach, the baton swinging back",
    "hurt": "knocked onto her side with one arm up, panting, a sports bra strap snapped and held with one arm, the shorts torn",
@@ -715,9 +708,7 @@
    "work": "sprinting full tilt in a long stride to the right, tongue out, bursting through a finish-line ribbon"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "splash"
   ]
  },
  {
@@ -725,11 +716,11 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Mining",
-  "archetype": "Muscular alpha",
+  "archetype": "Fit curvy beauty",
   "persona": "Alpha predator",
-  "build": "muscular alpha",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscular alpha build: broad shoulders, hefty muscular biceps, a firm toned belly, heavy thighs, full chest, dark grey wolf ears and a bushy dark grey wolf tail with a pale grey underside",
+  "body": "a fit curvy build: toned shoulders, defined arms, a firm toned belly, strong legs, full hips, full chest, dark grey wolf ears and a bushy dark grey wolf tail with a pale grey underside",
   "face": "a human face with no fur, a shaggy charcoal mane of hair pushed back by a headlamp strap, deep brown skin, copper eyes, a chipped fang",
   "personality": "fierce, possessive, crude jokes, grins in a fight",
   "expression": "a crude, wide grin",
@@ -759,9 +750,9 @@
    "work": "a big two-handed pickaxe swing into a rock face at her right, chips flying, a loaded ore cart behind her"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -795,7 +786,7 @@
   "gear": "a rolling pin and a cleaver",
   "details": "a smudge of flour on her nose, a red bandana in her hair",
   "poses": {
-   "splash": "leaning toward the viewer with one hip cocked, the cleaver resting on her shoulder, the rolling pin pointed at the viewer like a scolding finger, winking",
+   "splash": "leaning to one side with one hip cocked, the cleaver resting on her shoulder, the rolling pin pointed out to the side like a scolding finger, winking at the viewer",
    "idle": "tapping the rolling pin in her palm, the cleaver at her hip, swaying",
    "attack": "a big sideways cleaver swing to the right at full reach, the rolling pin raised behind",
    "hurt": "stumbling back with a pout, holding her apron up, an apron strap torn and the blouse ripped off one shoulder",
@@ -803,10 +794,7 @@
    "work": "rolling out a long sheet of dough on the table beside her, flour on her nose, humming"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "clothes"
+   "splash"
   ]
  },
  {
@@ -885,7 +873,7 @@
   "gear": "tailor's shears and a measuring tape",
   "details": "a pincushion on her wrist, a pink bow on one ear",
   "poses": {
-   "splash": "a runway strut toward the viewer, one leg crossed in front and a hip thrown out, the shears snapping open at her hip, the measuring tape flung in a ribbon arc around her, chin up, eyeing the viewer down her nose",
+   "splash": "a runway strut across the panel, one leg crossed in front and a hip thrown out, the shears snapping open at her hip, the measuring tape flung in a ribbon arc around her, chin up, eyeing the viewer down her nose over her shoulder",
    "idle": "the measuring tape draped around her neck, one hand on her hip in a model pose",
    "attack": "a long snipping lunge to the right, the shears open at full reach, the measuring tape trailing behind her",
    "hurt": "shrinking back clutching her bodice, horrified at the damage, the tulle skirt ripped and the corset laces snapped",
@@ -893,10 +881,6 @@
    "work": "pinning a long gown on a dress dummy beside her, pins held in her mouth, a bolt of fabric draped over her arm"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "clothes",
    "splash"
   ]
  },
@@ -1021,7 +1005,7 @@
   "gear": "a ledger and a brass abacus",
   "details": "a gold monocle on a chain, gold rings on her fingers",
   "poses": {
-   "splash": "a power stance seen from a low angle, weight thrown onto one hip and shoulders turned, the abacus slung over her shoulder and the ledger tucked under her arm, flicking a gold coin off her thumb toward the viewer with a sly smile",
+   "splash": "a power stance, weight thrown onto one hip and shoulders turned, the abacus slung over her shoulder and the ledger tucked under her arm, flicking a gold coin up off her thumb, a sly smile at the viewer",
    "idle": "flicking abacus beads with one fingernail, the ledger on her hip",
    "attack": "a big sideways swing of the heavy abacus to the right at full reach, beads rattling",
    "hurt": "staggered back with papers flying, scowling, the jacket ripped off one shoulder and the skirt slit torn higher",
@@ -1029,10 +1013,7 @@
    "work": "leaning across a desk at her right to shake on a deal, her hand held out at full reach, a signed contract in the other hand, a sly smile"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "idle"
+   "splash"
   ]
  },
  {
@@ -1066,7 +1047,7 @@
   "gear": "a royal-blue banner with a gold wolf and a command baton",
   "details": "an officer's cap tipped back, a gold earring",
   "poses": {
-   "splash": "planting the banner with a stomp as it unfurls behind her, the baton pointed at the viewer, the jacket flaring, a stern, irritated glare at the viewer",
+   "splash": "planting the banner with a stomp as it unfurls behind her, the baton pointed out to the side, the jacket flaring, a stern, irritated glare at the viewer",
    "idle": "tapping the baton in her palm, the banner leaning on her shoulder",
    "attack": "a long lunging baton strike to the right at full reach, the banner held back behind her",
    "hurt": "driven back and braced on the banner pole, swearing, the jacket torn open and an epaulette ripped off",
@@ -1074,9 +1055,7 @@
    "work": "pointing the baton at a big war map pinned to a board beside her"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "splash"
   ]
  },
  {
@@ -1084,11 +1063,11 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Intimidation",
-  "archetype": "Muscular alpha",
+  "archetype": "Fit curvy warrior",
   "persona": "Alpha predator",
-  "build": "big muscular alpha",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscular alpha build: big and broad, thick muscular biceps, heavy thighs, a firm toned belly, full chest, black wolf ears with rust insides and a black wolf tail with rust underneath",
+  "body": "a fit curvy build: tall, defined arms, a firm toned belly, strong thighs, full hips, full chest, black wolf ears with rust insides and a black wolf tail with rust underneath",
   "face": "a human face with no fur, long black hair shaved on one side, bronze skin, amber eyes, a scar across her nose and one cheek",
   "personality": "menacing, terse, fierce, possessive of her own",
   "expression": "a menacing glare, lip curled over her fangs",
@@ -1110,7 +1089,7 @@
   "gear": "a spiked club and iron chains",
   "details": "iron hoops in her ears, a spiked collar",
   "poses": {
-   "splash": "towering over the viewer from a low angle, leaning forward, chains wrapped around one fist and the spiked club over her shoulder, snarling down",
+   "splash": "a wide looming stance, leaning forward over the chains wrapped around one fist, the spiked club over her shoulder, snarling at the viewer",
    "idle": "the club on her shoulder and a chain dangling from her fist, staring",
    "attack": "a huge horizontal club swing out to the right at full reach, the chain whipping out behind",
    "hurt": "driven back a step, laughing through a snarl, the vest torn open and the pants ripped at one thigh",
@@ -1118,10 +1097,10 @@
    "work": "intimidating: one boot on a toppled stool beside her, leaning over it to glare down at someone out of view, a chain pulled taut between her fists"
   },
   "changed": [
-   "furry",
+   "archetype",
+   "build",
    "body",
-   "face",
-   "clothes"
+   "splash"
   ]
  },
  {
@@ -1175,11 +1154,11 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Smithing",
-  "archetype": "Muscular alpha",
+  "archetype": "Toned athletic beauty",
   "persona": "Alpha predator",
-  "build": "muscular alpha",
+  "build": "toned athletic",
   "furry": false,
-  "body": "a muscular alpha build: thick muscular arms, broad shoulders, strong back, a firm toned belly, heavy thighs, full chest, tawny wolf ears and a bushy tawny wolf tail with a cream tip",
+  "body": "a toned athletic build: toned shoulders, defined arms, a firm toned belly, strong legs, full curves, full chest, tawny wolf ears and a bushy tawny wolf tail with a cream tip",
   "face": "a human face with no fur, thick tawny hair tied up in a messy bun, brown skin, gold eyes, sweat on her brow",
   "personality": "proud, fierce, stubborn, possessive of her forge",
   "expression": "a proud, fierce grin",
@@ -1202,16 +1181,18 @@
   "details": "soot streaks on her arms, a copper hoop in one ear",
   "poses": {
    "splash": "one boot up on the anvil, hauling a glowing blade out of the fire with the tongs held high, the forge hammer on her shoulder, sparks swirling around her, grinning at the viewer",
-   "idle": "the hammer on her shoulder, the tongs hanging from her belt, flexing her free arm",
+   "idle": "the hammer on her shoulder, the tongs hanging from her belt, flexing a toned arm",
    "attack": "a big sideways swing of the forge hammer to the right at full reach, sparks bursting ahead",
    "hurt": "knocked to one knee with the hammer haft raised to block, teeth bared, the bandeau torn at the edge and an apron strap snapped",
-   "cheer": "the hammer raised in one arm while flexing the other",
+   "cheer": "the hammer raised in one arm while flexing a toned arm",
    "work": "hammering a glowing blade at the anvil beside her, sparks flying, the forge glowing behind her"
   },
   "changed": [
-   "furry",
+   "archetype",
+   "build",
    "body",
-   "face"
+   "idle",
+   "cheer"
   ]
  },
  {
@@ -1245,7 +1226,7 @@
   "gear": "lockpicks and a stiletto",
   "details": "a silver coin hanging from one ear, a crimson ribbon on her tail",
   "poses": {
-   "splash": "slinking forward low on her toes with hips swaying, a stolen purse dangling from one finger and the stiletto held behind her back, winking at the viewer",
+   "splash": "slinking sideways across the panel low on her toes with hips swaying, a stolen purse dangling from one finger and the stiletto held behind her back, winking at the viewer over her shoulder",
    "idle": "twirling the lockpicks around a finger, hip cocked",
    "attack": "a long low lunge to the right, the stiletto thrust out underhand at full reach",
    "hurt": "thrown back with coins spilling, hissing, holding her top shut where the zip tore open, the cape ripped",
@@ -1253,10 +1234,7 @@
    "work": "tiptoeing away to the right in long strides with a just-lifted purse held up between two fingers, winking back over her shoulder"
   },
   "changed": [
-   "furry",
-   "body",
-   "face",
-   "clothes"
+   "splash"
   ]
  },
  {
@@ -1334,17 +1312,16 @@
   "gear": "a satchel of bandages and herbs",
   "details": "a red cross pin on her collar, a sprig of herbs behind one ear",
   "poses": {
-   "splash": "striding briskly toward the viewer, snapping a roll of bandage taut between her hands, coat tails flaring, the satchel swinging at her hip, a cool stare",
+   "splash": "striding briskly across the panel, snapping a roll of bandage taut between her hands, coat tails flaring, the satchel swinging at her hip, a cool stare at the viewer",
    "idle": "arms folded, the satchel at her hip, one ear turned",
    "attack": "flinging a pouch of stinging herb powder far out to the right, the arm fully extended, a long cloud billowing ahead",
    "hurt": "knocked back, eyes narrowed, holding her coat closed, the coat ripped at the hem and the bodysuit torn at one shoulder",
    "cheer": "a small satisfied nod, tucking a bandage roll away",
-   "work": "doctoring: kneeling by a cot beside her, two fingers on the wrist of a patient stretched out under a blanket, watching a pocket watch, ears perked"
+   "work": "doctoring: kneeling by a cot beside her, two fingers on the wrist of a patient stretched out under a blanket, the patient a plain dark silhouette, watching a pocket watch, ears perked"
   },
   "changed": [
-   "furry",
-   "body",
-   "face"
+   "splash",
+   "work"
   ]
  },
  {

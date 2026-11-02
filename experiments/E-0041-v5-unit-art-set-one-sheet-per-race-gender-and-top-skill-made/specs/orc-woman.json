@@ -4,11 +4,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Two-handed",
-  "archetype": "Brawler strongwoman",
+  "archetype": "Fit curvy warrior",
   "persona": "Savage raider villain",
-  "build": "huge powerlifter",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a brawler strongwoman build: a huge powerlifter frame, massive arms and shoulders, a thick strong waist, enormous thighs, a full chest",
+  "body": "a fit curvy warrior build: toned strong arms and shoulders, a toned belly, strong legs, a full chest, wide hips",
   "face": "a long thick red braid, deep green skin, heavy tusks jutting from a wide mouth, fierce yellow eyes, heavy brows, high cheekbones, full dark lips",
   "personality": "brutal, greedy, brash, gleeful in battle",
   "expression": "a wide, greedy grin around her tusks, eyes gleaming",
@@ -26,11 +26,11 @@
     "#b0793a"
    ]
   ],
-  "clothes": "a black leather bandeau top crossed by a crimson strap, a bronze-studded spiked pauldron on one shoulder, a bare muscled midriff, a crimson loincloth over a short black leather skirt slit high on both thighs, bronze-studded bracers, heavy black fur-topped boots",
+  "clothes": "a black leather bandeau top crossed by a crimson strap, a bronze-studded spiked pauldron on one shoulder, a bare toned midriff, a crimson loincloth over a short black leather skirt slit high on both thighs, bronze-studded bracers, heavy black fur-topped boots",
   "gear": "a massive stone-headed warhammer strung with trophy teeth",
   "details": "a bronze ring through one tusk, red war-paint stripes across her cheeks",
   "poses": {
-   "splash": "planted in a wide stance and leaning toward the viewer, the warhammer hauled up on the backswing over one shoulder in both hands, the braid whipping, seen from a low angle",
+   "splash": "planted in a wide stance, half-turned, the warhammer hauled up on the backswing over one shoulder in both hands, the braid whipping, grinning at the viewer",
    "idle": "the warhammer head resting on the ground beside her, both hands on the end of the haft, shoulders rolled forward, grinning",
    "attack": "a huge horizontal two-handed hammer swing out to the right at waist height, her whole body twisted into it, the hammerhead at full reach, the braid flying",
    "hurt": "knocked back a step with the hammer haft raised crosswise to block, snarling through her tusks, the bandeau strap snapped and held in place with one forearm, the skirt ripped up one thigh",
@@ -38,8 +38,11 @@
    "work": "intimidation: one boot up on a smashed gate lying flat beside her, the hammer resting on her shoulder, grinning down at the splinters"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -47,11 +50,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Polearm",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Proud tsundere warrior",
-  "build": "tall muscle mommy",
+  "build": "tall toned athletic",
   "furry": false,
-  "body": "a muscle mommy build: tall and broad-shouldered, a defined six-pack, big toned arms, a full bust, wide hips, thick thighs",
+  "body": "a toned athletic build: tall and long-legged, defined arms, a toned belly with faint abs, strong legs, a full bust, wide hips",
   "face": "a high black ponytail, olive skin, small tusks, sharp dark-green eyes, straight stern brows, a strong jaw, full lips",
   "personality": "harsh, proud, strict, slowly softens",
   "expression": "a proud scowl with a faint blush on her cheeks",
@@ -69,11 +72,11 @@
     "#f2f2ee"
    ]
   ],
-  "clothes": "a white sleeveless crop top under a steel-grey breastplate cut short above her six-pack, a teal sash at the waist, fitted teal battle shorts with steel tassets, steel greaves over white leg wraps, a short teal half-cape",
+  "clothes": "a white sleeveless crop top under a steel-grey breastplate cut short above her toned belly, a teal sash at the waist, fitted teal battle shorts with steel tassets, steel greaves over white leg wraps, a short teal half-cape",
   "gear": "a broad-headed boar spear",
   "details": "a steel whistle on a cord at her neck, a teal ribbon tying the ponytail",
   "poses": {
-   "splash": "a deep lunge thrusting the boar spear forward past the viewer on a long diagonal, the free arm drawn back, the ponytail whipping, her face looking out above the shaft, seen from a slightly low angle",
+   "splash": "a deep lunge to the right on a long diagonal across the panel, the boar spear thrust out ahead, the free arm drawn back, the ponytail whipping, her face turned to the viewer above the shaft",
    "idle": "the spear held upright beside her with its butt on the ground, the other hand on her hip, chin raised",
    "attack": "a long low lunge to the right, front knee deep, the boar spear thrust out at full reach, the back leg straight",
    "hurt": "pushed back with the spear shaft held crosswise to block, teeth gritted, the crop top torn at the hem and one shoulder, the shorts ripped at the thigh",
@@ -81,8 +84,11 @@
    "work": "leadership: barking orders at a drill line of recruits off to her right, the spear pointing along them, mouth wide open"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -116,7 +122,7 @@
   "gear": "a heavy falchion and a steel heater shield painted royal blue",
   "details": "a silver circlet across her forehead, a boar's-head clasp pinning the tabard at one shoulder",
   "poses": {
-   "splash": "charging at the viewer, the shield on her near arm swung out low at her side so her body shows, the falchion swept back high behind her shoulder, the tabard panels streaming, seen from a low angle",
+   "splash": "charging to the right on a diagonal across the panel, the shield on her near arm swung out low at her side so her body shows, the falchion swept back high behind her shoulder, the tabard panels streaming, her face turned to the viewer",
    "idle": "the shield resting on the ground by her front leg, the falchion on her shoulder, weight on one hip",
    "attack": "a running shield bash to the right, her shoulder driven into the shield, the falchion swept far back behind her for the follow-up",
    "hurt": "crouched behind the shield as it takes a blow, one knee down, gritting her teeth, the tabard torn, a pauldron knocked askew, the leggings ripped at the knee",
@@ -124,8 +130,7 @@
    "work": "smithing, a break: sitting on an anvil beside the glowing forge, gulping from a waterskin, sweat shining on her shoulders and abs, the falchion leaning beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -221,11 +226,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Unarmed",
-  "archetype": "Brawler strongwoman",
+  "archetype": "Fit curvy warrior",
   "persona": "Big-hearted bruiser",
-  "build": "enormous powerlifter",
+  "build": "fit curvy brawler",
   "furry": false,
-  "body": "a brawler strongwoman build: an enormous powerlifter frame, massive shoulders and arms, a thick strong waist, huge thighs, a full chest",
+  "body": "a fit curvy build: strong toned shoulders and arms, a toned belly, strong thighs, a full chest, wide hips",
   "face": "a dark undercut with the long top swept to one side, olive-bronze skin, heavy tusks, warm brown eyes, round cheeks, a broad happy face",
   "personality": "cheerful, loud, hungry, affectionate",
   "expression": "a huge open-mouthed grin, eyes squeezed with joy",
@@ -243,11 +248,11 @@
     "#c8262c"
    ]
   ],
-  "clothes": "a white sports-wrap bandeau top, a bare thick muscled midriff, loose sky-blue fighter's pants rolled to the knee, a red waist sash, bare feet with red ankle wraps",
+  "clothes": "a white sports-wrap bandeau top, a bare toned midriff, loose sky-blue fighter's pants rolled to the knee, a red waist sash, bare feet with red ankle wraps",
   "gear": "bare fists in red hand wraps",
   "details": "a plaster across her nose, a sky-blue headband",
   "poses": {
-   "splash": "throwing a huge haymaker straight at the viewer, the fist large in the foreground below her face, the other fist cocked back, a wide planted stance, the sash flying",
+   "splash": "throwing a big haymaker across her body to the side, the other fist cocked back, a wide planted stance, the sash flying, grinning at the viewer",
    "idle": "a bouncing boxer's guard, fists up by her chin, rolling her shoulders",
    "attack": "a massive lunging straight punch to the right, front knee deep, the arm at full reach, the back foot pivoting",
    "hurt": "arms crossed in front of her face to block, sliding back on her heels, the bandeau torn at the side and the pants ripped at the knee",
@@ -255,8 +260,11 @@
    "work": "cooking: kneading a big lump of dough on a long board beside her with both fists, loaves lined up along it, flour on her cheeks, grinning"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -309,11 +317,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Throwing",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Cocky dominant warlord",
-  "build": "strong muscle mommy",
+  "build": "toned athletic",
   "furry": false,
-  "body": "a muscle mommy build: broad and strong, six-pack abs, a big muscled throwing arm, a full bust, wide hips, thick thighs",
+  "body": "a toned athletic build: a fit thrower's body, defined arms, a toned belly, strong legs, a full bust, wide hips",
   "face": "orange braided pigtails, khaki-green skin, small tusks, bright green eyes, freckles, a wide confident mouth",
   "personality": "cocky, loud, domineering, loves a challenge",
   "expression": "a loud, cocky grin, one eyebrow raised",
@@ -331,20 +339,24 @@
     "#f4f4f0"
    ]
   ],
-  "clothes": "a navy sports crop top with orange trim, a bare six-pack, short navy running shorts with orange side stripes, a white wrap up her throwing arm, navy shin guards, orange laced sandal boots",
+  "clothes": "a navy sports crop top with orange trim, a bare toned belly, short navy running shorts with orange side stripes, a white wrap up her throwing arm, navy shin guards, orange laced sandal boots",
   "gear": "a bundle of short javelins in a quiver on her back",
   "details": "a bronze laurel wreath in her hair, a champion's medal on a white ribbon",
   "poses": {
-   "splash": "the wind-up of a throw, leaning far back with a javelin drawn back behind her head, the front leg kicked high and the free arm pointing at the viewer, pigtails flying, seen from a low angle",
+   "splash": "the wind-up of a throw, leaning far back with a javelin drawn back behind her head, the front leg kicked high and the free arm pointing ahead across the panel, pigtails flying, grinning at the viewer",
    "idle": "spinning a javelin in one hand, the other hand on her hip, chest out",
    "attack": "the release of a throw to the right, front knee deep, the throwing arm fully extended forward, a javelin flying far ahead",
    "hurt": "staggered back with her arms raised to guard her head, the crop top torn at the hem and the shorts ripped at one side",
-   "cheer": "flexing her throwing arm and kissing the bicep, winking",
+   "cheer": "flexing her toned throwing arm and kissing it, winking",
    "work": "athletics, a break: lying stretched out on her back in the grass with her arms behind her head, panting with a satisfied grin, the javelin quiver beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes",
+   "cheer"
   ]
  },
  {
@@ -352,11 +364,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Fire Magic",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Cocky dominant warlord",
-  "build": "muscled hourglass",
+  "build": "toned hourglass",
   "furry": false,
-  "body": "a muscle mommy build: a tall hourglass over heavy muscle, defined abs, toned arms, a full bust, wide hips, thick thighs",
+  "body": "a toned hourglass build: tall and curvy, a toned belly, defined arms, a full bust, wide hips, strong thighs",
   "face": "wild flame-red hair, dark olive skin, small tusks, glowing orange eyes, smoky dark eyeshadow, full red lips",
   "personality": "fiery, arrogant, flirtatious, domineering",
   "expression": "a sultry, domineering smirk, eyes half-lidded",
@@ -374,7 +386,7 @@
     "#b8692f"
    ]
   ],
-  "clothes": "a scarlet halter top plunging to the sternum and edged in copper, a bare muscled midriff, a charcoal sash skirt slit to the hip on one side, copper arm cuffs, charcoal thigh-high boots with copper heels",
+  "clothes": "a scarlet halter top plunging to the sternum and edged in copper, a bare toned midriff, a charcoal sash skirt slit to the hip on one side, copper arm cuffs, charcoal thigh-high boots with copper heels",
   "gear": "a glowing ember orb",
   "details": "copper hoop earrings, an ember tattoo on one shoulder",
   "poses": {
@@ -386,8 +398,10 @@
    "work": "alchemy: at a bench of glassware beside her, heating a flask in her bare palm with the flame cupped in her other hand, watching it bubble with a smirk"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -395,11 +409,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Frost Magic",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Proud tsundere warrior",
-  "build": "tall muscle mommy",
+  "build": "tall toned",
   "furry": false,
-  "body": "a muscle mommy build: tall and broad-shouldered, defined abs, toned arms, a full bust, wide hips, strong thighs",
+  "body": "a toned athletic build: tall and slender-waisted, a toned belly, defined arms, a full bust, wide hips, strong legs",
   "face": "long chestnut-brown hair in a high, prim ponytail, pale blue-grey skin, frost-pale tusks, icy pale-blue eyes, long pale lashes, a fine nose, pale lavender lips",
   "personality": "prim, harsh, proud, quietly amused",
   "expression": "a prim, disapproving look down her nose, a faint hidden smile",
@@ -421,7 +435,7 @@
   "gear": "a ring of floating ice shards",
   "details": "a snowflake hairpin, frost crystals on her lashes",
   "poses": {
-   "splash": "gliding toward the viewer across a sheet of ice on one foot like a figure skater, the other leg stretched out behind her, arms spread, the ring of ice shards circling her, hair streaming",
+   "splash": "gliding sideways across a sheet of ice on one foot like a figure skater, the other leg stretched out behind her, arms spread, the ring of ice shards circling her, hair streaming, her face turned to the viewer",
    "idle": "standing straight with her arms folded under her chest, the ice shards slowly circling her",
    "attack": "one arm thrust out straight to the right, the ice shards flying far ahead in a long spray, the other hand held primly at her chest",
    "hurt": "pushed back behind a cracking wall of ice, the bodysuit torn at one shoulder and side, one arm across her chest, a flustered blush",
@@ -429,9 +443,10 @@
    "work": "tailoring: sitting upright at a long embroidery frame beside her, stitching a row of snowflakes onto white cloth"
   },
   "changed": [
-   "face",
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -439,11 +454,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Lightning Magic",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Cocky dominant warlord",
-  "build": "broad muscle mommy",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: broad-shouldered, a six-pack crackling with static, big biceps, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy build: a toned belly crackling with static, defined arms, a full bust, wide hips, strong thighs",
   "face": "long wavy dark-brown hair swept over one shoulder, teal skin, tusks, electric-yellow eyes, a lightning-bolt marking under one eye",
   "personality": "hyper, arrogant, domineering, mischievous",
   "expression": "a wild, toothy grin, eyes wide with mischief",
@@ -461,7 +476,7 @@
     "#141414"
    ]
   ],
-  "clothes": "a black sleeveless crop jacket with electric-yellow zigzag trim open over a black sports bra, a bare six-pack, black shorts with yellow side stripes, a teal belt slung low on her hips, black thigh-high stockings with yellow lightning patterns, black platform boots",
+  "clothes": "a black sleeveless crop jacket with electric-yellow zigzag trim open over a black sports bra, a bare toned belly, black shorts with yellow side stripes, a teal belt slung low on her hips, black thigh-high stockings with yellow lightning patterns, black platform boots",
   "gear": "a storm-glass orb crackling with lightning",
   "details": "yellow lightning-bolt earrings, little sparks jumping between her fingertips",
   "poses": {
@@ -473,9 +488,10 @@
    "work": "roguery: crouched at a big locked chest beside her, picking the lock with a tiny spark from one fingertip, tongue poking out"
   },
   "changed": [
-   "face",
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -483,11 +499,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Holy Magic",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Gruff protector mom",
-  "build": "tall muscle mommy",
+  "build": "tall fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: tall and strong, defined abs, toned arms, a full bust, wide hips, powerful thighs",
+  "body": "a fit curvy build: tall and strong, a toned belly, defined arms, a full bust, wide hips, strong thighs",
   "face": "thick dark-brown curls loosely pinned up, light jade skin, small tusks, warm amber eyes, soft brows, a motherly face with full rose lips",
   "personality": "devout, gruff when crossed, nurturing, fiercely protective",
   "expression": "a warm but stern look, a soft smile",
@@ -509,7 +525,7 @@
   "gear": "a gold-bound holy tome",
   "details": "a gold sun pendant, a rose-pink ribbon in her curls",
   "poses": {
-   "splash": "stepping forward with the holy tome flung open in one hand, its pages fluttering, a great sunburst of golden light behind her, the other hand raised palm-out in blessing toward the viewer, curls and side panels blowing back",
+   "splash": "stepping to the side with the holy tome flung open in one hand, its pages fluttering, a great sunburst of golden light behind her, the other hand raised palm-out in blessing, curls and side panels blowing back",
    "idle": "the tome tucked against her hip with one hand resting on it, the other hand on her waist",
    "attack": "thrusting the open tome out to the right at arm's length, a long beam of holy light blasting far ahead from its pages",
    "hurt": "stepping back behind a glowing barrier raised in one palm, the tome clutched to her chest, the dress torn at the hem and one shoulder, frowning sternly",
@@ -517,9 +533,10 @@
    "work": "animal handling: kneeling beside a newborn calf lying in the straw, one hand laid on its head in blessing, its mother standing behind it, smiling softly"
   },
   "changed": [
-   "face",
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -527,11 +544,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Dark Magic",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Savage raider villain",
-  "build": "tall muscle mommy",
+  "build": "tall toned",
   "furry": false,
-  "body": "a muscle mommy build: tall, hard abs, toned arms, a full bust, wide hips, long strong legs",
+  "body": "a toned athletic build: tall, a toned belly, defined arms, a full bust, wide hips, long strong legs",
   "face": "a choppy bleached-blonde undercut, ash-grey skin, sharp cheekbones, tusks, glowing magenta eyes, dark eyeliner, black lipstick",
   "personality": "sultry, mocking, cruel, gleeful in battle",
   "expression": "a sultry, mocking smile, eyes half-lidded",
@@ -561,10 +578,9 @@
    "work": "lore: lounging back in a chair with her feet up on a long table, reading a forbidden tome by a single candle, more tomes piled beside her feet"
   },
   "changed": [
-   "face",
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body"
   ],
   "posture": "sitting"
  },
@@ -573,11 +589,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Animal Companion",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy warrior",
   "persona": "Gruff protector mom",
-  "build": "sturdy muscle mommy",
+  "build": "sturdy fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: broad and sturdy, defined abs, big strong arms, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy build: sturdy and strong, a toned belly, defined arms, a full bust, wide hips, strong thighs",
   "face": "messy brown braids, moss-green skin, small tusks, hazel eyes, a scar through one eyebrow, wide cheekbones",
   "personality": "gruff, rowdy, loyal, fiercely protective",
   "expression": "a gruff half-scowl with one corner of her mouth lifted in a smirk",
@@ -599,7 +615,7 @@
   "gear": "nothing in her hands; a big brown bear companion stands beside her in every pose",
   "details": "a bear-claw necklace, a rust-orange feather in one braid",
   "poses": {
-   "splash": "standing braced beside her brown bear as it rears up on its hind legs, one hand on its flank, the other arm thrust out pointing at the viewer as if ordering a charge, braids flying",
+   "splash": "standing braced beside her brown bear as it rears up on its hind legs, one hand on its flank, the other arm thrust out pointing off to the side as if ordering a charge, braids flying, her face turned to the viewer",
    "idle": "standing with one hand resting on the head of her bear sitting beside her",
    "attack": "charging to the right with an overhand punch, her bear lunging far ahead of her with claws out",
    "hurt": "shielding her bear with her own body, braced and glaring, the vest torn at the shoulder and the shorts ripped at one side",
@@ -607,8 +623,10 @@
    "work": "doctor: kneeling to bandage the paw of her big bear lying stretched out beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -616,11 +634,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Nature",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Big-hearted bruiser",
-  "build": "strong muscle mommy",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: tall and strong, toned abs, big arms, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy build: tall, a toned belly, toned arms, a full bust, wide hips, full thighs",
   "face": "long wavy dark-green hair woven with flowers, sage-green skin, small tusks, bright golden-brown eyes, freckles, a big warm smile",
   "personality": "warm, loud, chatty, affectionate",
   "expression": "a big, beaming open-mouthed smile",
@@ -642,7 +660,7 @@
   "gear": "a trowel and a basket of flowers",
   "details": "a crown of pale-yellow flowers, a smudge of soil on one knee",
   "poses": {
-   "splash": "skipping forward on one bare foot with the other knee lifted, the basket swung out at arm's length flinging a wide arc of flowers and petals, the sarong flaring, laughing at the viewer",
+   "splash": "skipping sideways on one bare foot with the other knee lifted, the basket swung out at arm's length flinging a wide arc of flowers and petals, the sarong flaring, laughing at the viewer",
    "idle": "the basket on one hip, twirling the trowel in her other hand, chatting",
    "attack": "thrusting a hand out to the right as thick vines burst from the ground and lash far ahead",
    "hurt": "knocked back onto one knee, vines curling up to shield her, the wrap top torn at one side with one arm across her chest, the sarong ripped",
@@ -650,8 +668,10 @@
    "work": "nature: kneeling barefoot beside a row of seedlings, patting the soil around one with both hands, smiling"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -685,7 +705,7 @@
   "gear": "a jump rope and a water skin at her hip",
   "details": "a red sweatband on her brow, a plaster on her scraped knee",
   "poses": {
-   "splash": "sprinting straight at the viewer at full stride, one knee driven high, arms pumping, the ponytail streaming, seen from a low angle",
+   "splash": "sprinting to the right across the panel at full stride, one knee driven high, arms pumping, the ponytail streaming, her face turned to the viewer",
    "idle": "bouncing on the balls of her feet, stretching one arm across her chest",
    "attack": "a long flying knee strike to the right, the body stretched out behind it, arms swept back",
    "hurt": "skidding back on one foot with her arms up to guard, the crop top torn at one shoulder and the shorts ripped at one hip",
@@ -693,8 +713,7 @@
    "work": "athletics, a break: bent over catching her breath beside a toppled hurdle, hands on her knees, sweat dripping, the water skin in one hand"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -702,11 +721,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Mining",
-  "archetype": "Brawler strongwoman",
+  "archetype": "Fit curvy warrior",
   "persona": "Big-hearted bruiser",
-  "build": "huge and heavy",
+  "build": "sturdy fit curvy",
   "furry": false,
-  "body": "a brawler strongwoman build: huge and heavy, massive arms and shoulders, a thick strong waist, enormous thighs, a full chest",
+  "body": "a fit curvy build: sturdy and strong, toned arms and shoulders, a toned belly, strong thighs, a full chest, wide hips",
   "face": "dusty brown hair in a bun, slate-grey skin, heavy tusks, small calm grey eyes, dust smudged on her cheeks, a broad square jaw",
   "personality": "blunt, loud, tough, deadpan funny",
   "expression": "a deadpan stare with a slight smirk",
@@ -736,8 +755,9 @@
    "work": "mining, a break: sitting on a loaded ore cart beside a dark mine entrance, eating a sandwich, the pickaxe across her knees"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -745,11 +765,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Cooking",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Gruff protector mom",
-  "build": "broad muscle mommy",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: broad and strong, toned abs, big floury forearms, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy build: strong and full-figured, a toned belly, toned floury forearms, a full bust, wide hips, full thighs",
   "face": "black hair tucked under a tomato-red headscarf, olive skin, small tusks, sharp dark eyes, a stern motherly face, full lips",
   "personality": "bossy, gruff, loving, feeds everyone",
   "expression": "a stern scowl with a hidden softness",
@@ -771,7 +791,7 @@
   "gear": "a big wooden spoon and a cleaver",
   "details": "a smear of flour on one cheek, a dish towel over one shoulder",
   "poses": {
-   "splash": "turned three-quarters with one hip cocked, the cleaver flipped spinning in the air above her free hand, the wooden spoon jabbed toward the viewer as if scolding, the apron and dish towel swinging",
+   "splash": "turned three-quarters with one hip cocked, the cleaver flipped spinning in the air above her free hand, the wooden spoon jabbed out to the side as if scolding, the apron and dish towel swinging",
    "idle": "hands on her hips with the spoon in one fist, the cleaver tucked in her apron string",
    "attack": "a wide sideways cleaver slash to the right at full reach, the spoon raised in the other hand",
    "hurt": "warding off a blow with the spoon and cleaver crossed, the apron torn and the knot of her top slipping, held closed with one forearm",
@@ -779,8 +799,10 @@
    "work": "cooking: stirring a big cauldron beside her with the wooden spoon in both hands, sleeves rolled, steam rising"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -788,11 +810,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Crafting",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Big-hearted bruiser",
-  "build": "tall muscle mommy",
+  "build": "tall toned",
   "furry": false,
-  "body": "a muscle mommy build: tall, broad shoulders, defined abs, big toned arms, a full bust, wide hips, thick thighs",
+  "body": "a toned athletic build: tall, defined arms, a toned belly, a full bust, wide hips, strong thighs",
   "face": "short messy brown hair with brass goggles pushed up on the forehead, khaki skin, small tusks, bright teal eyes, a grease smudge on one cheek",
   "personality": "inventive, loud, warm, perfectionist",
   "expression": "an excited, wide grin",
@@ -822,8 +844,9 @@
    "work": "crafting: at a long cluttered bench beside her, assembling a little clockwork bird, goggles down, tongue out in concentration"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -831,11 +854,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Tailoring",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Cocky dominant warlord",
-  "build": "statuesque muscle mommy",
+  "build": "statuesque toned",
   "furry": false,
-  "body": "a muscle mommy build: tall and statuesque, hard abs, toned arms, a full bust, wide hips, thick thighs",
+  "body": "a toned statuesque build: tall, a toned belly, slim toned arms, a full bust, wide hips, full thighs",
   "face": "a sleek black bob with blunt bangs, pale jade skin, small tusks, sharp violet eyes with long lashes, dark rose lipstick",
   "personality": "elegant, arrogant, picky, domineering",
   "expression": "an arrogant, appraising look down her nose",
@@ -857,7 +880,7 @@
   "gear": "silver shears and a pincushion on her wrist",
   "details": "a tape measure draped around her neck, a black lace choker",
   "poses": {
-   "splash": "a runway turn, stepping forward with her hips swung wide, one hand on her hip, the open silver shears held up beside her face, glancing down at the viewer over her shoulder",
+   "splash": "a runway turn, stepping across the panel with her hips swung wide, one hand on her hip, the open silver shears held up beside her face, glancing at the viewer over her shoulder",
    "idle": "weight on one leg, idly snipping the shears, chin raised",
    "attack": "a long lunging stab to the right with the shears at full reach, the other hand flung back elegantly",
    "hurt": "turned from the blow with one arm raised, appalled, the corset lace torn and the skirt slit ripped higher, holding it closed",
@@ -865,8 +888,10 @@
    "work": "tailoring: draping dusty-rose fabric over a mannequin beside her, pins held between her lips"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -962,11 +987,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Negotiation",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Cocky dominant warlord",
-  "build": "tall muscle mommy",
+  "build": "tall toned curvy",
   "furry": false,
-  "body": "a muscle mommy build: tall, broad-shouldered, defined abs, toned arms, a full bust, wide hips, powerful thighs",
+  "body": "a toned curvy build: tall, a toned belly, toned arms, a full bust, wide hips, strong thighs",
   "face": "black hair in an elegant updo with gold pins, grey-green skin, small tusks, half-lidded green eyes, a beauty mark, dark lips",
   "personality": "shrewd, arrogant, domineering, charming",
   "expression": "a sly, charming smile, one brow raised",
@@ -996,8 +1021,9 @@
    "work": "negotiation: pouring wine from a carafe into a goblet held out across a table to her right, smiling sweetly"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -1005,11 +1031,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Leadership",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy warrior",
   "persona": "Cocky dominant warlord",
-  "build": "tall broad muscle mommy",
+  "build": "tall fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: tall and broad, six-pack abs, big biceps, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy warrior build: tall, defined arms and shoulders, a toned belly with faint abs, a full bust, wide hips, strong thighs",
   "face": "silver-streaked black war braids, dark jade skin, small tusks, fierce red-brown eyes, a commanding brow, a strong jaw",
   "personality": "commanding, cocky, domineering, unshakable",
   "expression": "a cocky, commanding grin, mid-shout",
@@ -1027,11 +1053,11 @@
     "#ecebe6"
    ]
   ],
-  "clothes": "an iron breastplate cut short above her six-pack, a white fur mantle across her shoulders, a war-red skirt split high on both thighs over iron thigh plates, iron vambraces, white fur-topped iron boots",
+  "clothes": "an iron breastplate cut short above her toned belly, a white fur mantle across her shoulders, a war-red skirt split high on both thighs over iron thigh plates, iron vambraces, white fur-topped iron boots",
   "gear": "a war horn and a red banner on a tall pole",
   "details": "red war paint across her chin, a white wolf-tooth necklace",
   "poses": {
-   "splash": "striding forward out of smoke, the banner held aloft and streaming behind her, the war horn in her other fist pointed at the viewer, shouting an order, seen from a low angle",
+   "splash": "striding to the right out of smoke, the banner held aloft and streaming behind her, the war horn raised in her other fist, shouting an order, her face turned to the viewer",
    "idle": "the banner pole planted beside her, one hand gripping it, the other on her hip, chin raised",
    "attack": "swinging the banner pole in a wide sideways sweep to the right at full reach, the flag snapping",
    "hurt": "driven back a step, the banner pole held crosswise to block, grinning through it, the mantle torn and the skirt ripped up one side",
@@ -1039,8 +1065,11 @@
    "work": "leadership: giving a rousing speech from a crate, one fist raised toward a crowd of raised weapons at her right, the war horn at her hip"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -1048,11 +1077,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Intimidation",
-  "archetype": "Brawler strongwoman",
+  "archetype": "Fit curvy warrior",
   "persona": "Savage raider villain",
-  "build": "huge powerlifter",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a brawler strongwoman build: a huge powerlifter frame, massive scarred arms and shoulders, a thick strong waist, enormous thighs, a full chest",
+  "body": "a fit curvy build: toned scarred arms and shoulders, a toned belly, strong thighs, a full chest, wide hips",
   "face": "a shaved head, ash-grey skin, heavy tusks, a steel nose ring, small blood-red eyes, heavy brows, black lips",
   "personality": "menacing, grinning, brutal, greedy",
   "expression": "a menacing, toothy grin",
@@ -1070,11 +1099,11 @@
     "#a9aeb3"
    ]
   ],
-  "clothes": "a black leather harness bra studded with steel spikes, a bare thick midriff, low-slung blood-red leather pants, a spiked black leather belt, a spiked steel shoulder plate, heavy black boots with steel toes",
+  "clothes": "a black leather harness bra studded with steel spikes, a bare toned midriff, low-slung blood-red leather pants, a spiked black leather belt, a spiked steel shoulder plate, heavy black boots with steel toes",
   "gear": "a spiked flail",
   "details": "a blood-red claw-mark tattoo down one arm, a spiked steel collar",
   "poses": {
-   "splash": "stomping one heavy step toward the viewer, the flail chain wrapped around her fist and the spiked ball swinging low, the other hand cracking its knuckles, leaning in, seen from a low angle",
+   "splash": "stomping one heavy step to the side in a wide stance, the flail chain wrapped around her fist and the spiked ball swinging low, the other hand cracking its knuckles, glaring at the viewer",
    "idle": "swinging the flail lazily in a slow circle at her side, glaring",
    "attack": "the spiked flail whipping out sideways to the right at full chain length, her body twisted into the swing",
    "hurt": "taking the blow on her shoulder plate with her arms up, shoved back and snarling, the harness strap snapped and held with one forearm, the pants ripped at the thigh",
@@ -1082,8 +1111,11 @@
    "work": "intimidation: one boot up on a toppled barrel, arms folded, glaring down at a cowering debtor beside it"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash",
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -1117,7 +1149,7 @@
   "gear": "an armful of scrolls and a quill",
   "details": "ink stains on two fingers, a brass bookmark chain hanging from her belt",
   "poses": {
-   "splash": "perched on a toppling tower of books with her legs crossed, leaning down toward the viewer and pointing the quill at them like a rapier, scrolls tumbling from under her other arm, the braid swinging",
+   "splash": "perched on a toppling tower of books with her legs crossed, pointing the quill out to the side like a rapier, scrolls tumbling from under her other arm, the braid swinging, smirking at the viewer",
    "idle": "pushing her glasses up her nose with one finger, the scrolls hugged to her chest",
    "attack": "flinging a long unrolled scroll out to the right at full reach, glowing runes streaming far off the page, the quill raised",
    "hurt": "knocked back with scrolls flying and the glasses askew, the coat torn at the shoulder and the blouse ripped at the hem, one arm hugging herself",
@@ -1125,9 +1157,7 @@
    "work": "lore: snapping a heavy book shut mid-argument at a long library table piled with books, smirking"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "splash"
   ],
   "posture": "sitting"
  },
@@ -1136,11 +1166,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Smithing",
-  "archetype": "Brawler strongwoman",
+  "archetype": "Fit curvy warrior",
   "persona": "Big-hearted bruiser",
-  "build": "massive brawler",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a brawler strongwoman build: massive arms and a broad back, a thick strong waist, huge thighs, a full chest, sweat-sheened skin",
+  "body": "a fit curvy build: toned strong arms and back, a toned belly, strong thighs, a full chest, wide hips, sweat-sheened skin",
   "face": "a singed black ponytail, deep olive skin, heavy tusks, warm amber eyes, soot smudged across one cheek, a broad cheerful face",
   "personality": "gruff, proud, warm, hums while working",
   "expression": "a proud, warm grin",
@@ -1158,7 +1188,7 @@
     "#6b4428"
    ]
   ],
-  "clothes": "a soot-black bandeau top, bare muscled shoulders and arms, a heavy brown leather smith's apron tied at the waist over loose soot-black trousers, thick leather gloves, heavy boots",
+  "clothes": "a soot-black bandeau top, bare toned shoulders and arms, a heavy brown leather smith's apron tied at the waist over loose soot-black trousers, thick leather gloves, heavy boots",
   "gear": "a forge hammer and tongs",
   "details": "a forge-orange bandana tied around her forehead, small burn marks on her forearms",
   "poses": {
@@ -1170,8 +1200,10 @@
    "work": "smithing: grinding an axe edge on a big spinning grindstone beside her, a long spray of sparks flying, humming"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -1224,11 +1256,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Animal Handling",
-  "archetype": "Muscle mommy",
+  "archetype": "Fit curvy beauty",
   "persona": "Big-hearted bruiser",
-  "build": "sturdy muscle mommy",
+  "build": "sturdy fit curvy",
   "furry": false,
-  "body": "a muscle mommy build: broad and strong, toned abs, big arms, a full bust, wide hips, thick thighs",
+  "body": "a fit curvy build: sturdy, a toned belly, toned arms, a full bust, wide hips, full thighs",
   "face": "auburn braids under a straw hat, moss-green skin, small tusks, warm brown eyes, freckles, rosy cheeks, a wide laughing mouth",
   "personality": "earthy, loud, warm, giggles easily",
   "expression": "a giggling, open-mouthed grin",
@@ -1258,8 +1290,9 @@
    "work": "animal handling: diving forward after an escaped pig running off to her right, laughing"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body"
   ]
  },
  {
@@ -1267,11 +1300,11 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Doctor",
-  "archetype": "Muscle mommy",
+  "archetype": "Toned athletic beauty",
   "persona": "Gruff protector mom",
-  "build": "tall muscle mommy",
+  "build": "tall toned",
   "furry": false,
-  "body": "a muscle mommy build: tall, strong shoulders, defined abs, toned arms, a full bust, wide hips, thick thighs",
+  "body": "a toned athletic build: tall, toned shoulders and arms, a toned belly, a full bust, wide hips, strong thighs",
   "face": "dark hair in a neat bun, sage-green skin, small tusks, steady dark eyes, a stern brow, a firm mouth",
   "personality": "brisk, gruff, nurturing, no-nonsense",
   "expression": "a brisk, no-nonsense frown",
@@ -1293,7 +1326,7 @@
   "gear": "a satchel of bandages and herb tinctures",
   "details": "a red cross armband, a pencil tucked in her bun",
   "poses": {
-   "splash": "sliding in toward the viewer on one knee, the satchel swinging out at her hip, a bandage roll snapped taut between her hands, the skirt slit parted over her bent thigh, frowning",
+   "splash": "sliding sideways across the panel on one knee, the satchel swinging out at her hip, a bandage roll snapped taut between her hands, the skirt slit parted over her bent thigh, frowning at the viewer",
    "idle": "arms folded, tapping one foot, the satchel on her hip",
    "attack": "flinging a glass tincture vial far to the right with her arm fully extended, the vial bursting into a cloud, the other hand on her satchel",
    "hurt": "shielding the satchel with her body, turned half away, the top torn at the shoulder and the skirt slit ripped higher",
@@ -1301,9 +1334,10 @@
    "work": "doctor: kneeling beside a patient lying on a cot, taking his pulse at the wrist, frowning"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "splash",
+   "archetype",
+   "build",
+   "body"
   ],
   "posture": "kneeling"
  },

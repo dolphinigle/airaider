@@ -116,7 +116,7 @@
   "gear": "a flanged mace and a tall kite shield painted with a cream leaf",
   "details": "a cream ribbon tied round the mace grip, a tiny leaf pendant at her throat",
   "poses": {
-   "splash": "charging forward in three-quarter view, body leaning hard into the step, the kite shield swung out wide on her near arm, the mace drawn high behind her, cape flapping back, her flushed, glaring face turned to the viewer",
+   "splash": "charging sideways across the panel in three-quarter view, body leaning hard into the step, the kite shield swung out wide on her near arm, the mace drawn high behind her, cape flapping back, her flushed, glaring face turned to the viewer",
    "idle": "the shield set forward toward the right, the mace resting on its rim, feet planted",
    "attack": "stepping forward behind her raised shield, the mace swung out wide to the right at full reach",
    "hurt": "crouched behind the shield as it takes a blow, the tabard torn and a breastplate strap snapped, one legging ripped at the knee, gritting her teeth",
@@ -124,8 +124,7 @@
    "work": "cooking: stirring a huge stew pot beside her with a long ladle, her other arm held out to block anyone from helping, pouting"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -202,7 +201,7 @@
   "gear": "a slender estoc with a silver basket hilt",
   "details": "a silver rose pinned to her lapel, a navy ribbon on the hilt",
   "poses": {
-   "splash": "a deep fencer's lunge toward the viewer, the estoc thrust out to one side at full extension, the free hand raised elegantly behind her head, coat tails flying, a mocking smile down the line of the blade",
+   "splash": "a deep fencer's lunge on a diagonal across the panel, the estoc thrust out to one side at full extension, the free hand raised elegantly behind her head, coat tails flying, her face turned to the viewer with a mocking smile",
    "idle": "side-on en garde, the estoc pointed forward to the right, the free hand raised behind her head",
    "attack": "a long lunging thrust to the right, front knee deep and back leg straight, the estoc at full reach",
    "hurt": "twisting away from the blow with the estoc parrying high, appalled, a coat sleeve slashed, the blouse torn open at the shoulder, the breeches cut across one thigh",
@@ -210,8 +209,7 @@
    "work": "negotiation: pressing her signet ring into hot wax on a long contract at a small desk beside her, a smug little smile"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -374,7 +372,7 @@
   "gear": "a flame-tipped wand",
   "details": "gold rings on her long ears, a small flame dancing in her free palm",
   "poses": {
-   "splash": "striding out of a wall of fire toward the viewer, the wand flicked out to one side spraying flame, the other hand trailing fire behind it, hair lifted by the heat",
+   "splash": "striding sideways across the panel out of a wall of fire, the wand flicked out to one side spraying flame, the other hand trailing fire behind it, hair lifted by the heat, her face turned to the viewer",
    "idle": "a hand on her cocked hip, the wand twirling lazily, flames licking her fingers",
    "attack": "flinging a roaring fireball far to the right from the wand at full reach, her free arm swept back",
    "hurt": "recoiling with one arm thrown up, her flames guttering, the dress scorched at the hem and one sleeve torn, furious",
@@ -382,16 +380,7 @@
    "work": "smithing: lazily fanning the forge beside her with one hand, flames leaping up and across"
   },
   "changed": [
-   "attack",
-   "work",
-   "clothes",
-   "splash",
-   "hurt",
-   "personality",
-   "face",
-   "expression",
-   "body",
-   "persona"
+   "splash"
   ]
  },
  {
@@ -513,7 +502,7 @@
   "gear": "a holy tome and a golden bell",
   "details": "a gold sun circlet, an emerald pendant",
   "poses": {
-   "splash": "stepping forward out of a pillar of light, one arm raised high ringing the golden bell, the open tome glowing on her other arm, robes and hair swept up by a holy wind, a warm smile down at the viewer",
+   "splash": "stepping sideways out of a pillar of light, one arm raised high ringing the golden bell, the open tome glowing on her other arm, robes and hair swept up by a holy wind, a warm smile at the viewer",
    "idle": "the tome held to her chest, the bell dangling from one hand, head tilted kindly",
    "attack": "ringing the bell toward the right with her arm fully extended, a long wave of golden light pouring far ahead, the tome open in her other hand",
    "hurt": "staggered, shielding herself with the tome, the robe torn at one shoulder and the skirt slashed, a stern look",
@@ -521,8 +510,7 @@
    "work": "athletics: morning yoga at sunrise, a wide warrior pose with her arms stretched out level to both sides, eyes closed"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -601,7 +589,7 @@
   "gear": "a white stag companion with great antlers that stays at her side in every pose",
   "details": "bone beads braided into her hair, a feather earring",
   "poses": {
-   "splash": "bounding forward beside the leaping white stag, one hand gripping its antler, her other arm flung out, hair and mantle streaming, smiling at the viewer",
+   "splash": "bounding sideways across the panel beside the leaping white stag, one hand gripping its antler, her other arm flung out, hair and mantle streaming, smiling at the viewer",
    "idle": "standing beside the white stag, one hand resting on its neck",
    "attack": "pointing to the right with her arm fully extended as the white stag charges ahead of her to the right, antlers lowered",
    "hurt": "shielding the stag with her body, the bodice laces torn and held closed with one arm, the skirt ripped, a fierce look",
@@ -609,8 +597,7 @@
    "work": "nature: picking berries from a bush into a basket on her hip, the stag beside her nibbling from it"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -644,7 +631,7 @@
   "gear": "a flowering vine staff",
   "details": "a little songbird perched in her hair, blossoms opening at her feet",
   "poses": {
-   "splash": "stepping lightly forward on tiptoe, arms spread wide as vines burst from the ground behind her, the staff blooming, hair flowing with petals, a dreamy smile at the viewer",
+   "splash": "stepping lightly sideways on tiptoe, arms spread wide as vines burst from the ground behind her, the staff blooming, hair flowing with petals, a dreamy smile at the viewer",
    "idle": "leaning on the vine staff, swaying gently, eyes half-closed",
    "attack": "sweeping the staff out to the right, a long row of thorny vines lashing up from the ground far ahead",
    "hurt": "stumbling back from a lash of thorns, leaves torn from the wrap dress at the hip and shoulder, one arm across her chest, a sad frown",
@@ -652,8 +639,7 @@
    "work": "nature: dozing stretched out on her side in a patch of meadow flowers, the staff beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -687,7 +673,7 @@
   "gear": "a training javelin and a water flask",
   "details": "a white sweatband, a sheen of sweat on her shoulders",
   "poses": {
-   "splash": "at the end of a running throw, leaning far back with the javelin cocked behind her head, the front leg planted high, the other arm pointing forward, a cocky grin at the viewer",
+   "splash": "at the end of a running throw across the panel, leaning far back with the javelin cocked behind her head, the front leg planted high, the other arm pointing off to the side, a cocky grin at the viewer",
    "idle": "bouncing on her toes, the javelin on her shoulder, stretching one arm across her chest",
    "attack": "hurling the javelin to the right at full release, her arm fully extended, her whole body stretched forward",
    "hurt": "skidding back on one foot with her arms raised, the top torn at one strap and the shorts ripped at one hip, a flustered pout",
@@ -695,8 +681,7 @@
    "work": "athletics: mid-sprint at full stride, legs stretched wide, arms pumping, hair blown back"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -773,7 +758,7 @@
   "gear": "a rolling pin and a basket of bread",
   "details": "a smudge of flour on her cheek and nose",
   "poses": {
-   "splash": "a happy little hop toward the viewer, the bread basket swinging on one arm, the rolling pin waved high in the other, skirt and apron flouncing, a big warm smile",
+   "splash": "a happy little hop to the side, the bread basket swinging on one arm, the rolling pin waved high in the other, skirt and apron flouncing, a big warm smile at the viewer",
    "idle": "the rolling pin tucked under one arm, the basket on her hip, a soft smile",
    "attack": "a big sideways rolling-pin swing out to the right at full reach, eyes squeezed shut",
    "hurt": "stumbling back clutching the basket with bread flying, the blouse torn at the shoulder and slipping, the skirt torn, flustered and teary",
@@ -781,8 +766,7 @@
    "work": "cooking: sneaking a bite of pie from a cooling rack beside her, cheeks puffed, glancing around guiltily"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -859,7 +843,7 @@
   "gear": "silver shears and a spool of thread",
   "details": "a gold measuring tape draped round her neck, a pincushion on her wrist",
   "poses": {
-   "splash": "leaning forward with one leg kicked up behind her, snapping the silver shears toward the viewer, a long ribbon of lavender silk unrolling from the spool in a swirling arc around her",
+   "splash": "leaning to one side with one leg kicked up behind her, snapping the silver shears out to the side, a long ribbon of lavender silk unrolling from the spool in a swirling arc around her, eyes on the viewer",
    "idle": "the measuring tape in one hand and the shears in the other, one hip out, sniffing",
    "attack": "a long lunge to the right, snapping the shears shut at full reach, a lash of thread whipping far ahead",
    "hurt": "turning away from the blow, the gown slashed at the side and one shoulder, holding it together, outraged",
@@ -867,8 +851,7 @@
    "work": "tailoring: holding a long length of fabric up to the light between both outstretched hands, squinting critically"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -990,7 +973,7 @@
   "gear": "a ledger and an abacus",
   "details": "a gold coin held between two fingers, gold cuffs up her long ears",
   "poses": {
-   "splash": "stepping down a spilling cascade of gold coins toward the viewer, one hip cocked, flicking a gold coin up off her thumb, the open ledger held against her hip, the gown slit parting over one leg, a smug smile",
+   "splash": "stepping sideways down a spilling cascade of gold coins, one hip cocked, flicking a gold coin up off her thumb, the open ledger held against her hip, the gown slit parting over one leg, a smug smile at the viewer",
    "idle": "a cocked hip, the ledger tucked under one arm, flipping a coin",
    "attack": "flinging a handful of gold coins far to the right like darts, her arm at full reach, the ledger snapped shut in her other hand",
    "hurt": "staggered, clutching the ledger to her chest, the gown torn at the thigh and one shoulder, a forced smile",
@@ -998,8 +981,7 @@
    "work": "negotiation: counting coins on the abacus at a long table piled with coin stacks beside her, smug"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1076,7 +1058,7 @@
   "gear": "a spiked flail",
   "details": "a stripe of blood-red war paint across her eyes",
   "poses": {
-   "splash": "the spiked flail whirling overhead in a blur, body twisted over a wide planted stance, the mohawk jutting, sneering down at the viewer from a low angle",
+   "splash": "the spiked flail whirling overhead in a blur, body twisted over a wide planted stance, the mohawk jutting, sneering at the viewer",
    "idle": "the flail chain wrapped round one fist, the spiked head dangling, hip out",
    "attack": "a huge sideways flail swing out to the right, the chain at full stretch, the spiked head far ahead",
    "hurt": "shoved back a step with the flail chain pulled taut between her fists to block, the bustier buckles snapped and held with one arm, the skirt torn, laughing",
@@ -1084,8 +1066,7 @@
    "work": "intimidation: leaning in close toward the right, one hand planted on a wall beside her, glaring down with a slow smile"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1293,7 +1274,7 @@
   "gear": "a doctor's bag and bandage rolls",
   "details": "silver spectacles on a chain, a red cross pin on her collar",
   "poses": {
-   "splash": "running toward the viewer with her coat flaring, the doctor's bag swung in one hand and a bandage roll unspooling in a long ribbon from the other, a determined smile",
+   "splash": "running sideways across the panel with her coat flaring, the doctor's bag swung in one hand and a bandage roll unspooling in a long ribbon from the other, her face turned to the viewer with a determined smile",
    "idle": "the doctor's bag held in both hands in front of her, a calm stance",
    "attack": "a firm, full-arm sideways swing of the heavy doctor's bag out to the right at full reach",
    "hurt": "turning to shield her bag, the coat torn at the shoulder and the dress slashed at the hip, a stern look",
@@ -1301,8 +1282,7 @@
    "work": "doctor: kneeling beside a wounded soldier lying on a cot, stitching a gash in his arm, needle and thread in hand, focused"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1336,7 +1316,7 @@
   "gear": "a belt of potion vials and a mortar",
   "details": "a gold teardrop earring, teal vapor curling from an open vial",
   "poses": {
-   "splash": "leaning toward the viewer on one leg with the other heel kicked up behind her, holding out an uncorked glowing teal potion as if offering a drink, the mortar held at her hip, teal vapor coiling around her legs, a scheming smile",
+   "splash": "leaning to one side on one leg with the other heel kicked up behind her, an uncorked glowing teal potion held up beside her face, the mortar held at her hip, teal vapor coiling around her legs, a scheming smile at the viewer",
    "idle": "swirling a vial in one hand, the other on her hip",
    "attack": "hurling a potion far to the right with her arm fully extended, the potion bursting into a long teal cloud",
    "hurt": "coughing in her own vapor, a corset clasp popped and held closed with one arm, the skirt torn, annoyed",
@@ -1344,8 +1324,7 @@
    "work": "alchemy: admiring a glowing potion held up to her eye, a long table of bubbling vials beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  }
 ]

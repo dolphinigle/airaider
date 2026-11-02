@@ -30,7 +30,7 @@
   "gear": "a huge cleaver-bladed great-falchion",
   "details": "a bone ring through his topknot, rust-red war paint streaked under his eyes",
   "poses": {
-   "splash": "a wide, planted power stance mid-swing, torso twisted as the great-falchion sweeps level across his body in both hands, the harness straining over his pecs, glaring down at the viewer, seen from a low angle",
+   "splash": "a wide, planted power stance mid-swing, torso twisted as the great-falchion sweeps level across his body in both hands, the harness straining over his pecs, glaring at the viewer",
    "idle": "a wide stance, the great-falchion resting flat across his shoulders behind his neck, both wrists hooked over it",
    "attack": "a brutal horizontal two-handed cleave of the great-falchion out to the right at chest height, his whole torso twisted into it, the blade at full reach",
    "hurt": "driven back a step, the falchion blade raised flat to catch the blow, teeth bared, the harness snapped off one shoulder and the pants torn at the thigh",
@@ -38,8 +38,7 @@
    "work": "intimidation: arms crossed over his chest, one boot planted on a toppled enemy banner stretched out beside him, the falchion planted point-down, glaring down"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -73,7 +72,7 @@
   "gear": "a long halberd",
   "details": "bronze bands around his biceps, a turquoise stud in one ear",
   "poses": {
-   "splash": "advancing toward the viewer in a long, unhurried stride, the halberd leveled low across his body in both hands, the coat flaring open behind him, seen from a low angle",
+   "splash": "striding to the right across the panel in a long, unhurried step, the halberd leveled low across his body in both hands, the coat flaring open behind him, his face turned to the viewer",
    "idle": "standing tall, the halberd planted upright beside him in one hand, the other thumb hooked in his belt",
    "attack": "a long horizontal halberd sweep out to the right at full reach, both arms extended along the shaft, the axe-blade cutting a wide arc",
    "hurt": "leaning back from the blow, the halberd shaft raised crosswise to block, jaw clenched, the coat torn off one shoulder and the pants ripped at the knee",
@@ -81,8 +80,7 @@
    "work": "leadership: planting the halberd beside him with one hand, the other arm thrust out at full length to the right ordering a charge, mouth open in a command"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -202,7 +200,7 @@
   "gear": "a sword-cane",
   "details": "a gold pocket-watch chain at his hip, a wine-red silk ribbon tying his braid",
   "poses": {
-   "splash": "a deep fencing lunge toward the viewer, the thin blade extended on a diagonal, the cane sheath held back in his other hand, the tailcoat flaring behind him",
+   "splash": "a deep fencing lunge to the right on a diagonal across the panel, the thin blade extended ahead, the cane sheath held back in his other hand, the tailcoat flaring behind him, his face turned to the viewer",
    "idle": "standing upright in a duelist's stance, the blade point-down at his side, the other hand behind his back",
    "attack": "a long fencing lunge to the right, front knee deep, the thin blade thrust out at full reach, the rear arm raised behind him for balance",
    "hurt": "leaning back from the blow with the blade raised to parry, the tailcoat torn at the sleeve and the trousers slit at the thigh, mildly annoyed",
@@ -210,8 +208,7 @@
    "work": "tailoring: sitting on a crate with the tailcoat spread across a trunk beside him, sewing a gold button back on, a needle held in his teeth"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -245,7 +242,7 @@
   "gear": "bare fists in taped wraps",
   "details": "a string of wooden prayer beads around his neck, a faded crimson tattoo on one shoulder",
   "poses": {
-   "splash": "a deep, wide horse stance, one taped fist punched straight toward the viewer in big foreshortening beside his face, the other drawn back at his hip, sash ends flying",
+   "splash": "a deep, wide horse stance, one taped fist punched out to the side, the other drawn back at his hip, sash ends flying, glaring at the viewer",
    "idle": "a relaxed fighting stance, fists loosely raised, weight on the back foot",
    "attack": "a huge sideways roundhouse kick out to the right, his leg at full extension at chest height, both arms swept back for balance",
    "hurt": "forearms raised together to block, knocked back a step, the sash torn and the trousers ripped at one knee",
@@ -253,8 +250,7 @@
    "work": "athletics, a break: sitting on a long log beside a stack of training stones, head tipped back, chugging from a water skin, sweat running down his chest"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -333,7 +329,7 @@
   "gear": "a bandolier of throwing axes",
   "details": "red tattooed knuckles, a yellow-painted axe tally on his jacket",
   "poses": {
-   "splash": "a pitcher's wind-up toward the viewer, one knee raised high, a throwing axe cocked back behind his head, the other arm pointing forward, grinning",
+   "splash": "a pitcher's wind-up to the right, one knee raised high, a throwing axe cocked back behind his head, the other arm pointing ahead across the panel, grinning at the viewer",
    "idle": "bouncing on his toes, flipping a throwing axe end over end in one hand",
    "attack": "a whipping sidearm throw to the right, his arm fully extended, the axe spinning far ahead, his body following through",
    "hurt": "knocked staggering back, arms raised, the jacket torn off one shoulder and the pants ripped at both knees, still grinning through a wince",
@@ -341,8 +337,7 @@
    "work": "doctor: one boot up on the chair of a groaning patient beside him, holding a freshly yanked tooth up in a pair of pliers at arm's length, smirking at it"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -508,7 +503,7 @@
   "gear": "a holy censer on a chain",
   "details": "a gold sun pendant on his chest, gold leaf on his tusks",
   "poses": {
-   "splash": "floating a hand above the ground, one leg bent, swinging the censer in a wide arc so incense smoke and golden light trail around him, his other hand stretched toward the viewer in blessing",
+   "splash": "floating a hand above the ground, one leg bent, swinging the censer in a wide arc so incense smoke and golden light trail around him, his other hand stretched out to the side in blessing",
    "idle": "standing serenely, the censer swaying from one hand, the other hand resting on his chest",
    "attack": "swinging the censer on its chain in a long sideways arc to the right at full reach, a trail of golden light bursting from it",
    "hurt": "rocked back behind a cracking golden barrier, one hand raised, the vestments torn off one shoulder and the trousers slit at the thigh, frowning in pain",
@@ -516,9 +511,7 @@
    "work": "leadership: standing on a low stone step, one hand raised in blessing over a row of kneeling followers to his right, chin lifted, the censer swaying"
   },
   "changed": [
-   "face",
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -552,7 +545,7 @@
   "gear": "a black grimoire chained to his belt, its pages fluttering with a faint violet glow",
   "details": "black-painted fingernails, violet sigils glowing on his palms",
   "poses": {
-   "splash": "walking slowly toward the viewer with his head tilted, one hand reaching out with violet shadow flames curling between his fingers, the grimoire floating open beside him on its chain, the coat sweeping behind",
+   "splash": "walking slowly to the right across the panel with his head tilted toward the viewer, one hand held out to the side with violet shadow flames curling between his fingers, the grimoire floating open beside him on its chain, the coat sweeping behind",
    "idle": "standing at ease, the grimoire hovering open beside him, idly turning a page with one finger",
    "attack": "one arm flung out straight to the right, a long torrent of black-violet shadow lashing far ahead, the grimoire pages flaring beside him",
    "hurt": "staggered back behind a shield of shadow from the grimoire, the coat torn from one shoulder and the pants ripped at the thigh, his smile gone cold",
@@ -560,9 +553,7 @@
    "work": "alchemy: at a long workbench of bubbling glassware beside him, holding a vial of something black and writhing up to the moonlight, studying it with a soft smile"
   },
   "changed": [
-   "face",
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -596,7 +587,7 @@
   "gear": "a braided rope lead tied to his giant tusked boar companion",
   "details": "small bone beads in his beard, a leaf tucked behind one ear",
   "poses": {
-   "splash": "riding the giant boar as it charges toward the viewer, one hand gripping its bristly mane, the other arm swung out wide, leaning forward with a sleepy grin",
+   "splash": "riding the giant boar as it charges to the right across the panel, one hand gripping its bristly mane, the other arm swung out wide, leaning forward with a sleepy grin at the viewer",
    "idle": "standing beside the boar, scratching behind its ear with one big hand, yawning",
    "attack": "one arm stretched out pointing to the right as the giant boar charges far ahead of him tusks-first, dust flying",
    "hurt": "shielding the boar with his own body, knocked to one knee, the shawl torn away and the breeches ripped at the thigh",
@@ -604,8 +595,7 @@
    "work": "nature: napping in a bed of moss, his head pillowed on the flank of the giant boar sleeping stretched out beside him, one arm behind his head"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -684,7 +674,7 @@
   "gear": "a leather training ball and a water skin",
   "details": "a white sweatband on his brow, a gold stud in one ear",
   "poses": {
-   "splash": "a flying mid-sprint leap toward the viewer, one long leg stretched forward, the ball tucked under his arm, smirking straight at the viewer",
+   "splash": "a flying mid-sprint leap to the right across the panel, one long leg stretched ahead, the ball tucked under his arm, smirking at the viewer",
    "idle": "bouncing on his toes, spinning the ball on one finger",
    "attack": "a long running kick with his leg at full extension, sending the leather ball rocketing far to the right",
    "hurt": "knocked off balance with his arms flung up, the cropped top torn and an ankle wrap snapped, scowling",
@@ -692,8 +682,7 @@
    "work": "athletics: mid-sprint in a long stride, glancing back over his shoulder at the panting losers behind him with a smirk"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -770,7 +759,7 @@
   "gear": "a cleaver and a big ladle",
   "details": "a butter-yellow towel over one shoulder, a burn scar on one forearm",
   "poses": {
-   "splash": "leaning forward toward the viewer with a scowl and one foot stamped forward, the ladle jabbed at them like a sword, the cleaver raised back in his other hand, apron flapping",
+   "splash": "one foot stamped forward to the right and a scowl at the viewer, the ladle jabbed out ahead like a sword, the cleaver raised back in his other hand, apron flapping",
    "idle": "arms crossed over his gut, the ladle in one fist, the cleaver tucked in his apron strings",
    "attack": "a wide sideways cleaver slash to the right at full reach, the ladle raised in his other hand",
    "hurt": "hunched back with the ladle raised to block, the apron strings snapped so it hangs loose, the trousers torn at the knee, grumbling",
@@ -778,8 +767,7 @@
    "work": "cooking: scowling as he shoves a heaped second bowl out to the right at arm's length, a big steaming pot on the fire behind him"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1073,7 +1061,7 @@
   "gear": "a spiked club and a chain",
   "details": "a tiny steel cat charm hanging from his chain, a row of tally scars on his scalp",
   "poses": {
-   "splash": "looming forward over the viewer from a low angle, hunched in a wide stance, the chain swinging from one fist and the spiked club resting on his shoulder, staring flatly",
+   "splash": "hunched in a wide, looming stance, half-turned, the chain swinging from one fist and the spiked club resting on his shoulder, staring flatly at the viewer",
    "idle": "standing still, the club resting on his shoulder, the chain wrapped around his fist",
    "attack": "a crushing sideways club swing out to the right at full reach, the chain trailing from his other fist",
    "hurt": "rocked back half a step with an arm raised, the vest ripped open and the pants torn at the knee, unfazed",
@@ -1081,8 +1069,7 @@
    "work": "intimidation: cracking his knuckles, leaning forward to loom over a trembling shopkeeper behind a market stall to his right"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1159,7 +1146,7 @@
   "gear": "a forge hammer and tongs",
   "details": "a knotted sweat rag around his neck, a forge-orange leather cord around one wrist",
   "poses": {
-   "splash": "a heavy wide stance, the forge hammer cocked back at his shoulder, holding a glowing bar out toward the viewer in the tongs so its light falls across his chest, glowering",
+   "splash": "a heavy wide stance, the forge hammer cocked back at his shoulder, holding a glowing bar out to one side in the tongs so its light falls across his chest, glowering at the viewer",
    "idle": "the hammer resting on his shoulder, the tongs hanging from his other hand",
    "attack": "a crushing sideways forge-hammer swing out to the right at full reach, sparks bursting",
    "hurt": "turned away with the tongs raised, the apron strap torn and the trousers ripped at the thigh, grunting",
@@ -1167,8 +1154,7 @@
    "work": "smithing: hammering a glowing steel bar on an anvil beside him, the forge glowing at his back, sparks flying"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1333,7 +1319,7 @@
   "gear": "a belt of glass vials and a mortar",
   "details": "copper goggles pushed up on his forehead, corked test tubes in his coat's breast pocket",
   "poses": {
-   "splash": "leaning back on one leg, laughing, as a flask in his raised hand fizzes over in a burst of acid-green foam, the other hand flinging a vial toward the viewer, coat flaring",
+   "splash": "leaning back on one leg, laughing, as a flask in his raised hand fizzes over in a burst of acid-green foam, the other hand flinging a vial off to the side, coat flaring",
    "idle": "shaking a fizzing vial next to his ear, grinning",
    "attack": "lobbing a glowing acid-green vial far to the right with his arm fully extended, a trail of green fizz arcing after it",
    "hurt": "blown back by his own explosion, soot-faced, the lab coat torn and the trousers ripped at the knee, still laughing",
@@ -1341,8 +1327,7 @@
    "work": "alchemy: at a long bench crowded with bubbling flasks, one flask fizzing over in his hands, eyes wide with delight"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  }
 ]

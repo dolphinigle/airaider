@@ -30,7 +30,7 @@
   "gear": "a huge dragon-bone greatsword",
   "details": "a gold crown band around her horns, a pale scar across her abs",
   "poses": {
-   "splash": "stepping forward over a broken shield, the dragon-bone greatsword dragged one-handed behind her, the free hand beckoning the viewer, braid swinging, seen from a low angle",
+   "splash": "striding sideways across the panel over a broken shield, the dragon-bone greatsword dragged one-handed behind her, the free hand beckoning the viewer, braid swinging",
    "idle": "the greatsword planted point-down in front of her, both hands on the pommel, chin raised",
    "attack": "a huge rising two-handed slash sweeping out to the right at full reach, her whole body twisted into it, braid flying",
    "hurt": "skidding back with the greatsword held flat across her body to block, snarling, a breastplate strap snapped and the loincloth torn",
@@ -38,8 +38,7 @@
    "work": "lounging sideways on a long throne of stacked shields, one leg over the armrest, chin on her fist, the greatsword leaning beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -73,7 +72,7 @@
   "gear": "a naginata with red tassels",
   "details": "a red tassel tied into her ponytail, a small jade scale under one eye",
   "poses": {
-   "splash": "a deep forward lunge, the naginata thrust past the viewer on a long diagonal, ponytail and tassels whipping behind, her eyes locked on the viewer beside the blade",
+   "splash": "a deep lunge on a long diagonal across the panel, the naginata thrust out to the side, ponytail and tassels whipping behind, her eyes locked on the viewer beside the blade",
    "idle": "standing with her back straight, the naginata held upright at her side with its butt on the ground",
    "attack": "a wide horizontal naginata sweep out to the right at full reach, her body twisted into it, tassels streaming",
    "hurt": "sliding back on one heel, the naginata shaft raised level to block, jaw clenched, the top torn at the side and the skirt slit ripped higher",
@@ -81,8 +80,7 @@
    "work": "correcting a stance: demonstrating a deep, perfect stance with the naginata held out level, frowning at a recruit beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -116,7 +114,7 @@
   "gear": "a short spear and a dragon-scale kite shield",
   "details": "a cream cord braided around one horn, a dent in the cuirass she refuses to fix",
   "poses": {
-   "splash": "charging toward the viewer with the kite shield held low and angled so her face shows above it, the spear cocked back overhead for a throw, cape flaring, one foot off the ground",
+   "splash": "charging on a diagonal across the panel with the kite shield held low and angled so her face shows above it, the spear cocked back overhead for a throw, cape flaring, one foot off the ground, eyes on the viewer",
    "idle": "a braced guard, the kite shield forward toward the right, the spear resting over its rim",
    "attack": "a long lunging spear thrust to the right past the edge of her shield, the spear at full reach, her shoulder driving in behind it",
    "hurt": "crouched behind the shield as it takes a heavy blow, one knee down, the cape ripped and the skirt torn at the side",
@@ -124,8 +122,7 @@
    "work": "drilling the squad: the shield raised high, barking an order at a row of training dummies beside her, the spear pointing ahead"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -159,7 +156,7 @@
   "gear": "twin sickle-blades",
   "details": "a silver locket at her throat, a violet ribbon tied around her tail",
   "poses": {
-   "splash": "stalking toward the viewer on a diagonal with her hips swaying, one sickle hooked over her shoulder and the other twirling low by her thigh, tail curling behind, head tilted, eyes locked on the viewer under her bangs",
+   "splash": "stalking sideways across the panel with her hips swaying, one sickle hooked over her shoulder and the other twirling low by her thigh, tail curling behind, head tilted, eyes locked on the viewer under her bangs",
    "idle": "standing loose, the sickles hanging from her fingers, head tilted, tail swaying",
    "attack": "a wide horizontal double sickle sweep out to the right, both arms flung far out after the cut",
    "hurt": "twisting away with both sickles crossed to block, eyes wide, the bodysuit torn at the hip and shoulder, the capelet ripped",
@@ -167,8 +164,7 @@
    "work": "sitting cross-legged beside a row of sickles laid out on a cloth, sharpening one on a whetstone, bored"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -202,7 +198,7 @@
   "gear": "a jeweled longsword",
   "details": "a fine gold chain linking her horns, a sapphire ring on her tail tip",
   "poses": {
-   "splash": "pivoting on one heel with the coat tails swirling, the longsword pointed at the viewer at arm's length beside her face, the free hand tucked behind her back, a haughty glance along the blade",
+   "splash": "pivoting on one heel with the coat tails swirling, the longsword pointed out to the side at arm's length, the free hand tucked behind her back, a haughty glance at the viewer over her shoulder",
    "idle": "a fencing guard, the longsword pointing right, the free hand on her hip",
    "attack": "a long, fully extended fencing lunge to the right, sword arm straight at full reach, back arm raised, coat tails flying",
    "hurt": "parrying at the last moment, leaning back, offended, the coat torn at the shoulder and the corset laces snapped",
@@ -210,8 +206,7 @@
    "work": "sitting primly at a small tea table beside her, sipping tea with her little finger raised, a contract under her other hand"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -219,11 +214,11 @@
   "race": "dragonkin",
   "gender": "woman",
   "skill": "Unarmed",
-  "archetype": "Muscular dragon amazon",
+  "archetype": "Fit curvy brawler",
   "persona": "Devoted obsessive",
-  "build": "towering muscled amazon",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscular dragon amazon build: towering and muscled, broad shoulders, big arms, defined abs, a full chest, thick bronze-gold armored scales on her shoulders, forearms and shins, massive horns and a heavy tail",
+  "body": "a fit curvy dragon build: tall, toned and athletic, defined arms and a toned belly, strong legs, a full chest and curvy hips, thick bronze-gold armored scales on her shoulders, forearms and shins, swept-back horns and a heavy tail",
   "face": "short spiky red hair, deep tan skin, bright gold eyes with slit pupils, sharp canines, a flushed face",
   "personality": "brash, clingy, jealous, punches first",
   "expression": "a brash, toothy grin, one eye narrowed",
@@ -245,7 +240,7 @@
   "gear": "spiked knuckle wraps",
   "details": "a crimson headband, a bandage on one cheek",
   "poses": {
-   "splash": "a flying knee toward the viewer, one fist cocked back, the other arm thrown wide, tail whipping for balance",
+   "splash": "a flying knee sideways across the panel, one fist cocked back, the other arm thrown wide, tail whipping for balance, grinning at the viewer",
    "idle": "a bouncing boxer's stance, fists up, tail swaying",
    "attack": "a long lunging straight punch to the right, the arm at full reach, shoulder rolled into it, a burst of force at the fist",
    "hurt": "rocked back with both arms up in a guard, gritting her teeth, the chest wrap frayed and torn at one edge but still bound tight, the shorts ripped at the thigh",
@@ -253,8 +248,10 @@
    "work": "sitting in the hay, laughing as a goat beside her headbutts her stomach, one hand pushing its head away"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "splash"
   ]
  },
  {
@@ -288,7 +285,7 @@
   "gear": "an ornate crossbow",
   "details": "a gold archer's ring, a little silver locket tied to the crossbow by a green ribbon",
   "poses": {
-   "splash": "half-turned with one hip cocked, the ornate crossbow braced on her raised forearm and aimed past the viewer, cheek near the stock so her face shows, the cloak swept back",
+   "splash": "half-turned with one hip cocked, the ornate crossbow braced on her raised forearm and aimed out across the panel, cheek near the stock so her face shows to the viewer, the cloak swept back",
    "idle": "the crossbow resting on her shoulder, weight on one hip",
    "attack": "firing to the right, standing side-on with the crossbow shouldered, a bolt streaking far ahead",
    "hurt": "stumbling back, the crossbow clutched to her chest, the vest laces torn and one leg of the shorts ripped",
@@ -296,8 +293,7 @@
    "work": "crouched at a river's edge cleaning a caught fish with a knife, a string of fish laid out on the bank beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -685,7 +681,7 @@
   "gear": "a leather water skin on a strap across her chest",
   "details": "an orange sweatband on her brow, a little charm tied to her tail",
   "poses": {
-   "splash": "a hurdler's leap toward the viewer, legs split wide in the air, arms pumping, ponytail streaming",
+   "splash": "a hurdler's leap sideways across the panel, legs split wide in the air, arms pumping, ponytail streaming, grinning at the viewer",
    "idle": "bouncing on her toes, stretching one arm across her chest",
    "attack": "a long flying side kick to the right, body stretched out level, tail swinging for balance",
    "hurt": "tumbling back into a roll, arms up, the chest band torn and the shorts ripped at the hip",
@@ -693,8 +689,7 @@
    "work": "mid-sprint in a long stride, grinning back over her shoulder"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -771,7 +766,7 @@
   "gear": "a wooden spoon and a steaming pot",
   "details": "a smudge of flour on one cheek, a red ribbon on her tail",
   "poses": {
-   "splash": "a teasing lean toward the viewer with the hips swung to one side, the wooden spoon held out as if to feed the viewer, the steaming pot balanced on her other hip",
+   "splash": "a teasing lean to one side with the hips swung out, the wooden spoon held up beside her face as if offering a taste, the steaming pot balanced on her other hip, smiling at the viewer",
    "idle": "stirring the pot balanced on her hip",
    "attack": "swinging the heavy pot out to the right in a wide horizontal arc, hot soup splashing far",
    "hurt": "ducking behind the pot lid, the apron torn and the blouse slipping off one shoulder",
@@ -779,8 +774,7 @@
    "work": "licking sauce off the spoon over a big steaming pot on the stove beside her, eyes half closed"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -859,7 +853,7 @@
   "gear": "a pincushion bracelet and shears",
   "details": "a measuring tape draped around her neck, a pink rose on one horn",
   "poses": {
-   "splash": "a catwalk stride toward the viewer, one hip thrown out, the shears snapped open beside her face, the measuring tape fluttering, the lace overskirt swirling behind her legs",
+   "splash": "a catwalk stride across the panel, one hip thrown out, the shears snapped open beside her face, the measuring tape fluttering, the lace overskirt swirling behind her legs, eyes on the viewer",
    "idle": "a hand on her hip, the shears held up",
    "attack": "a long snipping lunge to the right with the open shears at full reach, ribbons flying",
    "hurt": "flinching with the measuring tape tangled around her, the overskirt torn and a bow ripped off",
@@ -867,8 +861,7 @@
    "work": "holding a gown up to the light beside a dress form"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1033,7 +1026,7 @@
   "gear": "a commander's baton and a war banner",
   "details": "silver rank pins on her lapel, a silver ring on one horn",
   "poses": {
-   "splash": "planting the war banner beside her in a twist, the banner snapping in the wind, the baton pointed at the viewer, coat flaring",
+   "splash": "planting the war banner beside her in a twist, the banner snapping in the wind, the baton pointed out across the panel, coat flaring, her face turned to the viewer",
    "idle": "the banner planted beside her, the baton tucked under one arm",
    "attack": "a wide horizontal sweep of the banner pole out to the right at full reach, the banner streaming",
    "hurt": "braced on the banner pole, the coat torn and an epaulette ripped",
@@ -1041,8 +1034,7 @@
    "work": "arms crossed, inspecting a row of troops beside her"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
@@ -1136,11 +1128,11 @@
   "race": "dragonkin",
   "gender": "woman",
   "skill": "Smithing",
-  "archetype": "Muscular dragon amazon",
+  "archetype": "Toned athletic smith",
   "persona": "Stern commander",
-  "build": "towering muscled amazon",
+  "build": "fit curvy",
   "furry": false,
-  "body": "a muscular dragon amazon build: towering and muscled, broad shoulders, big arms, defined abs, a full chest, thick charcoal ember-edged armored scales on her shoulders, forearms and shins, massive horns and a heavy tail",
+  "body": "a fit curvy dragon build: tall, toned and athletic, defined arms and a toned belly, strong legs, a full chest and curvy hips, thick charcoal ember-edged armored scales on her shoulders, forearms and shins, swept-back horns and a heavy tail",
   "face": "ash-grey hair tied back, sooty tan skin, ember-orange eyes with slit pupils, a strong jaw, soot on one cheek",
   "personality": "strict, proud, hot-tempered, driven",
   "expression": "a proud, fierce grin",
@@ -1162,16 +1154,19 @@
   "gear": "a forging hammer and tongs",
   "details": "an ember glow between her scales, a burn scar on one arm",
   "poses": {
-   "splash": "a big overhead hammer blow down onto an anvil, sparks exploding, muscles flexed, glaring at the viewer",
+   "splash": "a big overhead hammer blow down onto an anvil, sparks exploding, a toned arm flexed, glaring at the viewer",
    "idle": "the hammer on her shoulder, the tongs in her other hand",
    "attack": "a crushing horizontal hammer swing out to the right at full reach, sparks flying",
    "hurt": "braced with the hammer haft across her body, the apron torn and the wrap top torn at one side",
-   "cheer": "flexing one arm with the hammer raised",
+   "cheer": "flexing one toned arm with the hammer raised",
    "work": "holding up a glowing horseshoe in the tongs beside her anvil, grinning"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "splash",
+   "cheer"
   ]
  },
  {
@@ -1291,7 +1286,7 @@
   "gear": "a satchel of bandages and a needle",
   "details": "a mint ribbon in her bun, a red cross pin on her coat",
   "poses": {
-   "splash": "rushing toward the viewer with the coat flaring, a long needle held up between two fingers, the satchel swinging, scolding",
+   "splash": "rushing sideways across the panel with the coat flaring, a long needle held up between two fingers, the satchel swinging, scolding the viewer over her shoulder",
    "idle": "arms crossed, tapping one foot, the needle in hand",
    "attack": "a long lunge to the right, jabbing the needle like a rapier at full reach",
    "hurt": "hugging the satchel to her chest, the coat torn",
@@ -1299,8 +1294,7 @@
    "work": "stitching a wound on a patient lying on a cot beside her, her tongue out in concentration"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {
