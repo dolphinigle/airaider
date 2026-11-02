@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compose } from './tables.mjs';
 import { UNITS, subject } from './units.mjs';
+import { sheet as sheetV2 } from './prompt.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
@@ -38,11 +39,11 @@ Background: plain flat solid magenta (#FF00FF); the image holds only the seven f
 const [id, gender, ...skillWords] = process.argv.slice(2);
 let ARGS;
 if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
-else if (UNITS[id]) { const u = UNITS[id]; ARGS = [[subject(u), u.work, u.splash], [u.idle, u.attack, u.hurt, u.cheer], !!u.furry]; } // run 6
+else if (UNITS[id]) { const u = UNITS[id]; ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(u), furry: !!u.furry, ...u.poses }); } // run 8+: prompt.mjs
 else ARGS = [HEROES[id], POSES[id], true];
 const tag = gender ? `${id}-${gender}` : id;
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-  body: JSON.stringify({ model: 'gpt-image-2', prompt: sheet(...ARGS), size: '2048x1024', quality: 'low', n: 1 }) });
+  body: JSON.stringify({ model: 'gpt-image-2', prompt: ARGS ? sheet(...ARGS) : globalThis.PROMPT, size: '2048x1024', quality: 'low', n: 1 }) });
 const j = await r.json();
 if (!j.data) { console.error('FAIL', id, r.status, JSON.stringify(j).slice(0, 300)); process.exit(1); }
 fs.writeFileSync(path.join(here, 'raw', `${tag}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
