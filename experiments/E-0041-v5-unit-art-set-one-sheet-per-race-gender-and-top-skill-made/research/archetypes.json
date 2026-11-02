@@ -1,0 +1,1191 @@
+[
+ {
+  "groups": [
+   {
+    "raceGender": "orc man",
+    "archetypes": [
+     {
+      "name": "Bara powerhouse",
+      "look": "huge heavily muscled orc, very broad shoulders, massive rounded pecs, thick neck and arms, wide back tapering to a solid waist, strong square jaw, lower tusks, heavy brow, confident stance",
+      "vibes": "raw strength, a body built for war, the core orc fantasy",
+      "share": 50,
+      "evidence": "Orcs are drawn as huge and muscular in canon (WoW orcs, the Ganondorf redesign) and in orc romance, whose cover heroes are massive. Monster-romance reader research of more than 2,200 respondents lists 'power' and 'exaggerated physical features' in the top 5 attractive attributes. The Lifewonders (Housamo, Live A Hero) fan surveys say respondents praise 'bara' and 'muscular hunk' designs. The 50% figure is my judgment: the evidence says this build dominates, so it takes the majority as the designer asks for wolfkin."
+     },
+     {
+      "name": "Muscle-chub bruiser",
+      "look": "thick powerlifter orc, big barrel chest and heavy pecs over a solid round gut, huge arms and thighs, thick neck, soft layer over clear muscle, tusks, broad grin",
+      "vibes": "cuddly but strong, a bear-hug tank, gachimuchi",
+      "share": 20,
+      "evidence": "The Housamo 2024 survey names 'bara, chubby, fat-positive and muscular designs' among what players praise. The Live A Hero 2025 survey lists 'muscular hunk bodies, chubby characters and older grandpa characters' as what players like. Gachimuchi (muscle with fat) is a core Japanese bara build, which is my judgment from genre knowledge."
+     },
+     {
+      "name": "Grizzled orc daddy",
+      "look": "mature muscular orc in his 40s-50s, broad and thick, grey-streaked braids or beard, battle scars across chest and face, chipped tusk, heavy forearms, weathered skin",
+      "vibes": "veteran chieftain, older-man authority, experience",
+      "share": 15,
+      "evidence": "In the Housamo and Live A Hero surveys, female respondents favor 'muscular male furries and mature-looking male humans', and 'more older men' is a top request. 'Orc daddy' is an established fan label. Thrall and Durotan-type chieftains are the iconic WoW orcs (Thrall is called 'one of the most iconic Warcraft characters'). The share is my judgment."
+     },
+     {
+      "name": "Athletic V-taper warrior",
+      "look": "tall lean-muscled orc, sharp V-taper, defined abs and pecs, long braided hair, tusks, handsome angular face, agile fighter's build, still clearly big",
+      "vibes": "younger heartthrob orc, handsome rather than brutish",
+      "share": 15,
+      "evidence": "This covers the modern 'handsome orc' (the Warcraft movie Thrall/Durotan style and many orc-romance covers) and broadens appeal to bishounen-leaning fans. It is my judgment, with no poll. The lanky or skinny orc gets 0: no evidence of demand."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Gentle giant",
+      "traits": "huge, soft-hearted, fiercely protective",
+      "pairsWith": "Muscle-chub bruiser, Bara powerhouse",
+      "share": 20,
+      "evidence": "Orc-romance blurbs and tags keep repeating 'gentle giant', 'cinnamon roll' and 'alpha orc who's secretly a softie'. A genre blog says the 'monstrous exterior hides a heart of gold' and that orcs have become 'swoon-worthy, protective heroes'."
+     },
+     {
+      "name": "Domineering warlord",
+      "traits": "commanding, possessive, takes what he wants",
+      "pairsWith": "Bara powerhouse, Grizzled orc daddy",
+      "share": 20,
+      "evidence": "In the Monstrous Desire study (more than 2,200 respondents), 'power' and 'domineering ways' are among the top 5 attractive monster attributes. 'Possessive hero' is a staple tag in orc romance. Garrosh stays popular with WoW fans despite being a warmonger."
+     },
+     {
+      "name": "Stoic honorable warrior",
+      "traits": "quiet, principled, duty-bound",
+      "pairsWith": "Athletic V-taper warrior, Grizzled orc daddy",
+      "share": 15,
+      "evidence": "Thrall is the most iconic orc. General Nazgrim is noted as 'one of the more popular characters due to his honorable personality'."
+     },
+     {
+      "name": "Brawling bad boy",
+      "traits": "cocky, rule-breaking, smirking troublemaker",
+      "pairsWith": "Athletic V-taper warrior, Bara powerhouse",
+      "share": 15,
+      "evidence": "The same reader research found a preference for 'morally grey' monsters. Astarion, the BG3 bad boy, was the second most-kissed companion (15M kisses). The share is my judgment, not specific orc data."
+     },
+     {
+      "name": "Cruel conqueror villain",
+      "traits": "ruthless, sadistic, menacingly charismatic",
+      "pairsWith": "Bara powerhouse, Grizzled orc daddy",
+      "share": 10,
+      "evidence": "Ganondorf's muscular TotK redesign started a widely covered thirst wave, and the director said the team wanted a 'sexy villain'. 'Garrosh did nothing wrong' fandom shows that villain orcs are loved."
+     },
+     {
+      "name": "Boisterous party bro",
+      "traits": "loud, hearty, laughing, shameless flirt",
+      "pairsWith": "Muscle-chub bruiser, Bara powerhouse",
+      "share": 10,
+      "evidence": "Iron Bull (Dragon Age), a horned, huge, jovial mercenary, appears in about 179k AO3 works and is 'one of the most popular characters' in that fandom. This is a close analogue to the orc fantasy."
+     },
+     {
+      "name": "Gruff caretaker daddy",
+      "traits": "grumpy, scarred, secretly doting",
+      "pairsWith": "Grizzled orc daddy, Muscle-chub bruiser",
+      "share": 10,
+      "evidence": "The Lifewonders surveys show demand for 'older men' and 'grandpa' characters. The gruff-mentor appeal of mature men is my judgment."
+     }
+    ],
+    "notes": "Hard numbers are thin: e621, Danbooru and Pixiv tag counts were unreachable from this sandbox (TLS or 403 errors), so the shares are judgment anchored on survey themes, not tag counts. Muscle dominates (100% of the shares are muscular or muscle-chub, lanky 0), and bara takes the majority, matching the designer's wolfkin rule. On morality, about 45% of the personality weight is domineering, bad-boy or outright villain, because reader research says power and dominance are top draws and 'morally grey' beats pure good. Keep it SFW by showing hotness as bare muscular torsos, harness or fur-mantle armor, and confident poses."
+   },
+   {
+    "raceGender": "dragonkin man",
+    "archetypes": [
+     {
+      "name": "Dragon hunk",
+      "look": "tall heavily muscled man, broad chest and thick arms, glossy scale plates over shoulders, forearms and hips, big swept-back horns, thick powerful tail, slit-pupil eyes, sharp jaw",
+      "vibes": "bara dragon, raw draconic power, the western and bara-fan favorite",
+      "share": 35,
+      "evidence": "The bara and kemono audience loves big dragons, and the Lifewonders surveys praise 'muscular hunk' and 'bara' designs. Dragon features (scales, wings, fangs) are among the top features in monster-romance reader research. The share is my judgment."
+     },
+     {
+      "name": "Elegant dragon lord",
+      "look": "tall broad-shouldered lean man, narrow waist, long flowing hair, regal posture, elegant horns, fine scales along cheekbones, neck and hands, long tail, glowing eyes, high-collared open coat",
+      "vibes": "noble, ancient, untouchable beauty, the gacha dragon template",
+      "share": 35,
+      "evidence": "Gacha dragon men top male polls. Dan Heng Imbibitor Lunae (horns, tail, dragon) won the 2025 Chinese HSR poll with 55,586 votes and won the male category. Zhongli (the dragon archon) is consistently #2 or #3 among Genshin males. Neuvillette (the hydro dragon) scored 37.9% in a 2023 Reddit favorites survey."
+     },
+     {
+      "name": "Athletic bishounen dragon",
+      "look": "young slender-athletic man, defined abs and shoulders, sharp pretty face, short horns, scale patches on collarbones and wrists, slim agile tail, cool gaze",
+      "vibes": "aloof pretty boy, fiery youth",
+      "share": 15,
+      "evidence": "The Dan Heng base form and the Imbibitor Lunae style show the leaner bishounen dragon is popular with the gacha and otome audience. The share is my judgment."
+     },
+     {
+      "name": "Muscle-chub hoard guardian",
+      "look": "huge thick dragon man, heavy pecs and round solid gut over muscle, massive thighs and tail, big horns, broad smile, gold jewelry from his hoard",
+      "vibes": "gachimuchi dragon, warm and immovable",
+      "share": 10,
+      "evidence": "The Lifewonders surveys praise chubby and muscular designs, which is the gachimuchi bara niche. The share is my judgment and smaller than for orcs, because the dragon fantasy leans regal or hunk."
+     },
+     {
+      "name": "Silver elder dragon",
+      "look": "mature broad muscular man, silver hair and short beard, large ridged horns, old scars across scaled shoulders, heavy tail, wise golden eyes",
+      "vibes": "ancient wyrm in his prime, older-man allure",
+      "share": 5,
+      "evidence": "There is demand for 'older men' and 'grandpa' characters (Lifewonders surveys), and Zhongli's 'old soul' appeal. The share is my judgment. A lanky dragonkin gets 0."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Arrogant dragon noble",
+      "traits": "proud, haughty, treasure-possessive",
+      "pairsWith": "Elegant dragon lord, Dragon hunk",
+      "share": 20,
+      "evidence": "The proud-dragon trope is core to the fantasy. 'Power' and 'domineering ways' are top-5 attractive monster attributes in the Monstrous Desire study (more than 2,200 respondents)."
+     },
+     {
+      "name": "Aloof kuudere",
+      "traits": "cool, reserved, quietly devoted",
+      "pairsWith": "Elegant dragon lord, Athletic bishounen dragon",
+      "share": 15,
+      "evidence": "Neuvillette and Dan Heng, both aloof and reserved dragons, rank at or near the top of Genshin and HSR male polls."
+     },
+     {
+      "name": "Possessive dark lord",
+      "traits": "domineering, scheming, claims you",
+      "pairsWith": "Elegant dragon lord, Dragon hunk",
+      "share": 15,
+      "evidence": "Reader research says 'morally grey' monsters are preferred and 'domineering ways' attract. The dragon-hoards-what-he-loves angle is my judgment."
+     },
+     {
+      "name": "Cocky hothead",
+      "traits": "fiery, boastful, flirt, picks fights",
+      "pairsWith": "Dragon hunk, Athletic bishounen dragon",
+      "share": 15,
+      "evidence": "Bad-boy appeal: Aventurine, the cocky gambler, is #2 in the 2025 HSR poll (45,784 votes), and Astarion was the second most-kissed BG3 companion. The fire-dragon fit is my judgment."
+     },
+     {
+      "name": "Cruel tyrant",
+      "traits": "merciless, sadistic, magnetic menace",
+      "pairsWith": "Dragon hunk, Elegant dragon lord",
+      "share": 10,
+      "evidence": "Hot-villain demand is shown by the Ganondorf TotK thirst wave and Nintendo's stated 'sexy villain' intent. Pure-evil dragons are a fantasy staple."
+     },
+     {
+      "name": "Wise mature gentleman",
+      "traits": "calm, cultured, patient, protective",
+      "pairsWith": "Elegant dragon lord, Silver elder dragon",
+      "share": 10,
+      "evidence": "Zhongli, the calm and erudite ancient dragon, ranks #2 among Genshin males in the 2024 player survey and is near the top in the 2023 Chinese poll (36,881 votes)."
+     },
+     {
+      "name": "Tsundere rival",
+      "traits": "prickly, competitive, secretly soft",
+      "pairsWith": "Athletic bishounen dragon, Dragon hunk",
+      "share": 10,
+      "evidence": "The tsundere rival is a staple gacha and otome archetype. Its fit with dragons is my judgment, not poll data."
+     },
+     {
+      "name": "Warm guardian",
+      "traits": "gentle, steady, shields his own",
+      "pairsWith": "Muscle-chub hoard guardian, Silver elder dragon",
+      "share": 5,
+      "evidence": "The Live A Hero survey notes 'most characters are kind to the main character', which shows kindness appeals. Kept small to leave room for the darker archetypes."
+     }
+    ],
+    "notes": "Two audiences overlap here. Gacha and otome fans crown regal, lean dragon men (Dan Heng IL, Zhongli and Neuvillette are top male poll winners), while bara and western fans want huge dragon hunks, so no single build dominates and hunk and lord split 35/35 (my judgment). If the designer wants one majority, lean toward the dragon hunk for the bara-leaning merc audience. On morality, about 40% of the personality weight is domineering, cocky or villainous. Scales should read as patches over attractive skin and muscle, never full-body armor, to keep faces and physiques hot. SFW: open coats, bare scaled chests, confident poses."
+   }
+  ],
+  "sources": [
+   "https://housamo-skill.netlify.app/blog/2024/community-survey-2024",
+   "https://housamo-skill.netlify.app/blog/2026/community-survey-2025/",
+   "https://liveahero-wiki.github.io/blog/2025/community-survey-2025",
+   "https://www.sportskeeda.com/esports/10-popular-characters-honkai-star-rail-2025",
+   "https://sportskeeda.com/esports/most-popular-genshin-impact-characters-2024",
+   "https://gurugamer.com/mobile-games/popular-genshin-character-in-early-2024-23467/amp",
+   "https://gamingonphone.com/news/genshin-impact-poll-reveals-the-most-popular-male-and-female-characters",
+   "https://www.pcgamesn.com/baldurs-gate-3/cheese-stats",
+   "https://www.wargamer.com/baldurs-gate-3/players-romance-bear-choice",
+   "https://www.gamesradar.com/shadowheart-nation-celebrates-landslide-victory-as-gods-favorite-princess-is-crowned-baldurs-gate-3s-most-romanced-character",
+   "https://mein-mmo.de/en/garrosh-did-nothing-wrong-why-wow-players-love-a-racist-orc,700101",
+   "https://www.wikipedia.org/wiki/Murloc",
+   "https://tvtropes.org/pmwiki/pmwiki.php/EnsembleDarkHorse/WorldOfWarcraft",
+   "https://kotaku.com/zelda-tears-of-the-kingdom-ganon-hot-design-switch-1850441588",
+   "https://games.mxdwn.com/news/tears-of-the-kingdom-developers-confirm-that-ganondorf-was-intentionally-that-hot/amp",
+   "https://www.nintendolife.com/news/2023/04/random-of-course-people-are-thirsty-for-ganondorf-in-zelda-tears-of-the-kingdom",
+   "https://themarysue.com/?p=702277",
+   "https://www.sexandpsychology.com/blog/2024/10/28/explore-your-monster-fantasies-this-halloween/",
+   "https://veronicascottauthor.com/2022/05/20/11-orc-romances/",
+   "https://www.underthecoversbookblog.com/orc-romance-books",
+   "https://www.goodreads.com/shelf/show/orc-romance",
+   "https://ao3wiki.pages.dev/characters/iron-bull-dragon-age/",
+   "https://fanlore.org/wiki/Iron_Bull"
+  ],
+  "summary": "Orc men: muscle dominates. Bara takes 50 and muscle-chub 20, and grizzled daddy and athletic V-taper take 15 each. Lanky gets 0. Personalities run the full moral range: gentle giant 20, domineering warlord 20, stoic honorable 15, brawling bad boy 15, cruel conqueror 10, party bro 10 and gruff daddy 10, so about 45% is dark or grey. That follows the Monstrous Desire study (more than 2,200 respondents), where power and domineering ways are top-5 attractive monster attributes and morally grey monsters are preferred, plus the Ganondorf and Garrosh villain fandoms. Dragonkin men: two audiences overlap. Gacha polls crown regal, lean dragon men (Dan Heng Imbibitor Lunae won the 2025 HSR poll with 55,586 votes, Zhongli is a top-3 Genshin male and Neuvillette is a top pick), while bara and western fans want dragon hunks. So hunk and elegant lord split 35/35, bishounen takes 15, muscle-chub 10 and silver elder 5. Personalities: arrogant noble 20, kuudere 15, possessive dark lord 15, cocky hothead 15, cruel tyrant 10, wise gentleman 10, tsundere rival 10 and warm guardian 5. Pixiv, e621 and Danbooru tag counts were blocked from this sandbox, so the shares are judgment anchored on fan surveys, polls and genre commentary, and are flagged as such in each evidence field."
+ },
+ {
+  "groups": [
+   {
+    "raceGender": "wolfkin man",
+    "archetypes": [
+     {
+      "name": "Bara",
+      "look": "Fully furred anthro wolf with a heavy powerlifter build: huge rounded pecs, thick neck and traps, boulder shoulders, thick arms and thighs, solid waist with a hint of abs, broad stance, thick fluffy chest ruff, strong muzzle and jaw",
+      "vibes": "powerful, masculine, protective, physically imposing",
+      "share": 60,
+      "evidence": "Kemono gacha surveys: the top male furries in Housamo (Horkeu Kamui wolf, Moritaka, Shino, Shennong) and Live A Hero (Pubraseer, Barrel, Monomasa, Obsidius) are described by the survey authors as 'muscular male furries dominated the popularity ranking' (LAH 2024, n=606; Housamo 2024 n=686, 2025 n=765). The bara audience survey (n=800) ranks Strongman/Bear/Musclechub top and thin builds disliked; MinoAnon's furry VN survey (n=1749) found 'moderately muscular and masculine builds preferred over feminine and thin'. e621 tag counts (dataset snapshot): muscular_male 209,800 vs athletic_male 12,020 and slim_male 602. The 60% figure is the designer's and fits the evidence; the exact number is my judgment."
+     },
+     {
+      "name": "Musclegut (chubby-muscular)",
+      "look": "Fully furred anthro wolf, strongman build: massive arms and shoulders, broad thick chest, a firm round belly over a heavy muscular frame, thick legs, soft dense fur on the belly and chest, still clearly strong rather than soft",
+      "vibes": "warm, burly, huggable but strong, daddy energy",
+      "share": 20,
+      "evidence": "Gay furry VN survey 2024 (n=556): the most popular body types are 'bear, musclechub, chubby, and strongman'. The LAH 2024 association analysis found three clusters: muscular male humans, muscular male furries and chubby male furries. Bara survey: Bear liked, but plain Chubby/Fat less so, and a fat but not muscular design (Owen, By Your Hands) drew complaints, so keep muscle under the gut. e621: musclegut 22,499, overweight_male 85,853. For wolves this build is less typical than for bears, oxen and tanuki, so it stays at 20 rather than higher (my judgment)."
+     },
+     {
+      "name": "Hunk (V-taper)",
+      "look": "Fully furred anthro wolf with a heroic athletic build: broad shoulders tapering to a narrow waist, defined pecs and six-pack under short sleek fur, long powerful legs, tall confident posture, sharp handsome muzzle",
+      "vibes": "dashing, athletic, cocky leading-man",
+      "share": 20,
+      "evidence": "The bara survey rates Athletic and Ripped 'very favorable' while Hypermuscular is disliked; e621 athletic_male 12,020 and athletic_anthro 14,963. This build suits the cocky, rival and bad-boy personalities. It is the slimmest build fans still find hot. Share is my judgment."
+     },
+     {
+      "name": "Lanky / slim",
+      "look": "Thin long-limbed anthro wolf, narrow chest, little muscle",
+      "vibes": "youthful, slight",
+      "share": 0,
+      "evidence": "Zero, as the designer asked. In both the bara survey and the 2024 furry VN survey, twink, femme and feral are the least liked builds, and MinoAnon's survey put thin below muscular. e621 slim_male has 602 posts against 209,800 for muscular_male, though slim is often left untagged. Western furry VNs do have some popular lean wolves (for example Adastra's Amicus); that is my own knowledge, not survey data."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Stoic loyal protector",
+      "traits": "loyal, serious, protective, duty-bound",
+      "pairsWith": "Bara, Hunk",
+      "share": 20,
+      "evidence": "Horkeu Kamui, a divine wolf warrior described as unyieldingly loyal, protective, stoic and serious, is #1 male furry in Housamo surveys both years (2024: 377 all-favourites and 207 top-15 votes; 2025: 380 and 194). It is the classic wolf archetype."
+     },
+     {
+      "name": "Papa wolf / daddy caretaker",
+      "traits": "mature, warm, dependable, fatherly",
+      "pairsWith": "Bara, Musclegut",
+      "share": 14,
+      "evidence": "Gay furry VN survey 2024: 'The most popular archetypes are masculine, daddy, himbo, and papa wolf'. The bara survey (n=800) also rates Daddy popular. Housamo fans also lean toward mature-looking men."
+     },
+     {
+      "name": "Cocky alpha",
+      "traits": "smug, dominant, flirtatious, confident",
+      "pairsWith": "Hunk, Bara",
+      "share": 13,
+      "evidence": "Gay furry VN survey 2024: dominant love interests are among the most popular. e621 smug tag has 10,146 posts. Mapping this to a personality share is my judgment."
+     },
+     {
+      "name": "Bad boy gang boss",
+      "traits": "rebellious, rough, street-tough, secretly reliable",
+      "pairsWith": "Bara, Hunk",
+      "share": 12,
+      "evidence": "Housamo's Seth leads the Roppongi Tycoons gang and starts as an antagonist; he is #6 in the 2025 Top-15 favourites (95 votes) and #9 in all favourites (225). Enemies-to-lovers is the most popular trope in the 2024 furry VN survey."
+     },
+     {
+      "name": "Conqueror villain / warlord",
+      "traits": "ruthless, imperious, zealous, menacing",
+      "pairsWith": "Bara, Musclegut",
+      "share": 10,
+      "evidence": "Housamo's Volkh Vseslav, a self-styled 'Werewolf Czar' from the Invaders guild and the arch-nemesis of Horkeu, is #6 in 2025 all favourites (233). Fans clearly love an outright villain wolf. Enemies-to-lovers is the top trope."
+     },
+     {
+      "name": "Shy earnest samurai",
+      "traits": "brave, earnest, easily flustered",
+      "pairsWith": "Bara, Musclegut",
+      "share": 10,
+      "evidence": "Housamo's Moritaka, a dog warrior from the Hakkenden who is brave but shy and easily flustered by romance, is #2 male furry in 2025 (330 all favourites, 170 top-15). The big strong body paired with a blushing heart is a staple of kemono gacha."
+     },
+     {
+      "name": "Hot-blooded himbo",
+      "traits": "loud, cheerful, big-hearted, simple",
+      "pairsWith": "Bara, Musclegut, Hunk",
+      "share": 10,
+      "evidence": "Himbo is one of the top four archetypes in the 2024 furry VN survey. In kemono gacha it fits the jock or fire-hero role (my judgment)."
+     },
+     {
+      "name": "Sadistic schemer",
+      "traits": "cruel, cunning, mocking, controlled",
+      "pairsWith": "Hunk, Bara",
+      "share": 6,
+      "evidence": "Mostly my judgment. The share of popular dark characters in Housamo (Seth, Volkh) and the enemies-to-lovers and power-gap tropes support some cruel, cerebral villains. Foxes usually fill the schemer role in furry media, so wolves get only a small share."
+     },
+     {
+      "name": "Gruff tsundere",
+      "traits": "prickly, proud, secretly soft",
+      "pairsWith": "Bara, Musclegut",
+      "share": 5,
+      "evidence": "Kept small. The bara survey found Tsundere 'generally rated unfavorably', but it is common in Japanese kemono gacha. Fans prefer the gruff exterior without the tsundere label."
+     },
+     {
+      "name": "Plain nice guy",
+      "traits": "bland, vanilla, agreeable",
+      "pairsWith": "none",
+      "share": 0,
+      "evidence": "The 2024 furry VN survey ranks 'vanilla protagonists' among the least popular archetypes."
+     }
+    ],
+    "notes": "Evidence base: fan surveys of the kemono gacha audience (Housamo and Live A Hero community surveys, 2023 to 2025), furry and bara VN audience surveys (MinoAnon 2020 n=1749, bara survey 2022 n=800, ChellayTiger 2024 n=556), and e621 tag counts from a Hugging Face tag list (snapshot, includes NSFW posts, all genders for some tags, and under-tags default lean builds). No official character polls from Lifewonders exist. All surveys are self-selected and mostly male gay or bi audiences. Conclusion: the designer's estimate holds. Muscular builds dominate and no thin build is popular. I put bara at 60, chubby-muscular at 20 and V-taper hunk at 20, so 100% are muscular and about 80% are clearly lean-muscled rather than chubby. In personality, Japanese kemono gacha favor the stoic loyal wolf, the shy earnest warrior and the fatherly protector, while the western VN audience favors daddy, himbo and papa wolf, plus dominant men and enemies-to-lovers. Popular wolf villains (Volkh) and gang bosses (Seth) justify about 41% edgy-to-evil personalities (cocky, bad boy, villain, sadist). Shares within the lists are my judgment, weighted by the poll ranks."
+   }
+  ],
+  "sources": [
+   "https://housamo-skill.netlify.app/blog/2024/community-survey-2024",
+   "https://housamo-skill.netlify.app/blog/2026/community-survey-2025/",
+   "https://liveahero-wiki.github.io/blog/2024/community-survey-2024",
+   "https://liveahero-wiki.github.io/charas/",
+   "https://minoh.itch.io/minotaur-hotel/devlog/167780/the-results-for-the-furry-vn-audience-survey-are-here",
+   "https://chellaytiger.itch.io/barachoda-bloom/devlog/412168/bara-audience-survey-results",
+   "https://chellaytiger.itch.io/by-your-hands/devlog/767074/gay-furry-visual-novel-audience-survey-2024-results",
+   "https://chellaytiger.itch.io/by-your-hands/devlog/492832/artistic-curiosity-survey-results-by-your-hands",
+   "https://huggingface.co/fsw/Z3D-E621-Convnext/raw/main/selected_tags.csv",
+   "https://housamo-skill.netlify.app/185101",
+   "https://shapes.inc/moritakainuzuka",
+   "https://shapes.inc/seth-2r95",
+   "https://iiab.live/kiwix/content/wikipedia_en_all_maxi_2023-05/A/Horkeu_Kamui",
+   "https://knowyourmeme.com/memes/subcultures/bara"
+  ],
+  "summary": "Wolfkin man: the evidence backs the designer. The top male furries in the Housamo and Live A Hero fan surveys are muscular. The furry and bara VN surveys (800 to 1749 respondents) favor strongman, bear and musclechub builds and dislike thin, twink and femme ones. On e621, muscular_male has 209,800 posts against 602 for slim_male. Body types: bara 60, musclegut (chubby but muscular) 20, V-taper hunk 20, lanky 0. Personalities: stoic loyal protector 20 (Horkeu Kamui, #1 both years), papa wolf or daddy 14, cocky alpha 13, bad-boy gang boss 12 (Seth), conqueror villain 10 (Volkh, the Werewolf Czar), shy earnest samurai 10 (Moritaka, #2), hot-blooded himbo 10, sadistic schemer 6, gruff tsundere 5 (bara fans rate tsundere low), plain nice guy 0. That puts about 41% at the edgy-to-evil end, backed by enemies-to-lovers being the top trope. The shares within each list are my judgment, weighted by poll ranks. No official polls exist, and all surveys are self-selected fan samples."
+ },
+ {
+  "groups": [
+   {
+    "raceGender": "human man",
+    "archetypes": [
+     {
+      "name": "Hunk",
+      "look": "tall broad-shouldered man, V-taper torso, big defined pecs and thick arms, square jaw, clean-cut handsome face, short styled hair, confident stance",
+      "vibes": "strong, dependable, physically commanding",
+      "share": 30,
+      "evidence": "Live A Hero-style art and western romance lean muscular: Halsin's romancers picked his human hunk form about 70% of the time (658k players); Wriothesley and Nanami are top hunk fanart picks. Safebooru SFW tags: muscular_male 2.4% and pectorals 2.6% of human-male solo images. Those tags are undercounted there because the site filters suggestive art. The 30% share is my judgment, set high for the 'hot' goal."
+     },
+     {
+      "name": "Rugged",
+      "look": "lean-muscular man, weathered tan skin, stubble or short beard, a facial scar, shaggy hair, hooded intense eyes, rolled sleeves over veined forearms",
+      "vibes": "dangerous, worldly, rough charm",
+      "share": 25,
+      "evidence": "Bishop (NWN2) is TV Tropes' 'All Girls Want Bad Boys' example, and fans modded a romance for him. Ghost/Soap (rugged soldiers) beat BG3's top ship in AO3 2024 stats. facial_hair appears on 5.2% of human-male solo images (beard 9k, stubble 5.7k posts), more than the bishounen tag gets."
+     },
+     {
+      "name": "Bishounen",
+      "look": "slender youthful-adult man, fine delicate features, long lashes, glossy hair often long or with side bangs, narrow waist, elegant hands, slight smile",
+      "vibes": "pretty, graceful, alluring",
+      "share": 25,
+      "evidence": "Anime and gacha fanart is dominated by slim pretty boys: Scaramouche plus Wanderer have 29.7k Safebooru posts, against 6.7k for Zhongli and 4.4k for Xiao. Dan Heng won HSR's 2025 CN male poll, and Oberon won the 2021 Japan FGO SSR poll. long_hair is on 17.9% of human-male solo images."
+     },
+     {
+      "name": "Mature silver fox",
+      "look": "tall broad man in his late 30s to 40s, refined face with laugh lines, grey temples or long dark hair tied back, tailored coat, strong but not bulky build",
+      "vibes": "sophisticated, magnetic, worldly",
+      "share": 15,
+      "evidence": "Zhongli is the top Genshin male in fanart after Scaramouche (6.7k) and placed 2nd in a CN poll. Gilgamesh was 3rd in the FGO poll. In the otome survey, 'mature and caring' was the most-liked type (73%). In a Japanese women's survey, 'calm adult sex appeal' got 13.7%."
+     },
+     {
+      "name": "Burly bear",
+      "look": "huge thick-set man, barrel chest with soft-over-hard muscle, full beard, big arms, warm crinkled eyes",
+      "vibes": "cozy, protective, raw strength",
+      "share": 5,
+      "evidence": "Halsin's popularity backs it, but it is a niche for human men in anime-style art: old_man/burly tags are small (old_man 1.9k). This slot is my judgment, kept small; lanky or skinny-plain builds get 0."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Stoic protector",
+      "traits": "quiet, steady, fiercely loyal",
+      "pairsWith": "Hunk, Rugged",
+      "share": 15,
+      "evidence": "Kuudere approval is about 63% in the otome survey. Dan Heng (cool and reserved) won HSR's 2025 CN male poll. Levi and Ghost are big fanart and ship draws."
+     },
+     {
+      "name": "Mature caretaker",
+      "traits": "calm, capable, quietly doting",
+      "pairsWith": "Mature silver fox, Burly bear, Hunk",
+      "share": 15,
+      "evidence": "'Mature and caring' was the most-liked otome type (73%) and 'sweet, kind' had 63% (Tailor Tales survey). Zhongli and Nanami are top picks."
+     },
+     {
+      "name": "Bad boy scoundrel",
+      "traits": "cocky, reckless, secretly soft",
+      "pairsWith": "Rugged, Hunk",
+      "share": 15,
+      "evidence": "Bishop is the trope example. Tartaglia (4.2k posts) is a cocky antagonist. In a Japanese women's survey, 7.5% of AB-type respondents picked 'dangerous outlaw' even for real men."
+     },
+     {
+      "name": "Cocky flirt",
+      "traits": "smug, teasing, shameless charmer",
+      "pairsWith": "Bishounen, Hunk",
+      "share": 13,
+      "evidence": "Aventurine (2.6k posts) and Gojo (3.6k) are smug charmer picks with huge followings. Kaeya is a standing Genshin favorite."
+     },
+     {
+      "name": "Sadistic villain",
+      "traits": "cruel, elegant, enjoys control",
+      "pairsWith": "Bishounen, Mature silver fox",
+      "share": 12,
+      "evidence": "Villains top the anime fanart counts: Dio has 4.8k posts and Sephiroth 3.7k, and Ashiya Douman (outright villain) was 2nd in the FGO poll. Sylus, the villain love interest, leads Love and Deepspace buzz. Yandere approval is about 30%, so this slot is capped below the kind types."
+     },
+     {
+      "name": "Arrogant noble",
+      "traits": "proud, imperious, demands worship",
+      "pairsWith": "Bishounen, Mature silver fox",
+      "share": 12,
+      "evidence": "Gilgamesh (arrogant king) was 3rd in the FGO poll. Dr. Ratio (arrogant genius) is ranked #1 on some 'hottest HSR' lists."
+     },
+     {
+      "name": "Tsundere",
+      "traits": "prickly, flustered, cares secretly",
+      "pairsWith": "Bishounen, Hunk",
+      "share": 8,
+      "evidence": "Tsundere approval is about 60% in the otome survey, but the tag is rare on human men (24 solo posts), so the share is my judgment."
+     },
+     {
+      "name": "Sunshine hero",
+      "traits": "earnest, brave, warm-hearted",
+      "pairsWith": "Hunk, Bishounen",
+      "share": 5,
+      "evidence": "Wyll and Himmel (1.5k posts) are liked, but in the BG3 kiss data the noble hero trails the edgier Astarion. Kept small."
+     },
+     {
+      "name": "Gentle giant",
+      "traits": "soft-spoken, huge, tender",
+      "pairsWith": "Burly bear, Hunk",
+      "share": 5,
+      "evidence": "Halsin appeal. This slot is mainly my judgment for the burly build."
+     }
+    ],
+    "notes": "Human men get the widest mix, as the designer asked. Anime and gacha fans weight bishounen and villains, while western RPG fans weight hunks and rugged men; Live A Hero-style art lets hunk lead. Villain-coded characters are overrepresented among the most-drawn men (Scaramouche, Dio, Sephiroth, Oberon, Douman), which is solid evidence for keeping about 40% of personalities morally grey or dark (bad boy, flirt, sadistic villain, arrogant noble). Lanky, plain-skinny or short builds are set to 0. The Safebooru numbers come from a SFW-only booru, so muscular tags are undercounted there. Exact shares are my judgment, built on the cited rankings."
+   },
+   {
+    "raceGender": "elf man",
+    "archetypes": [
+     {
+      "name": "Elegant bishounen",
+      "look": "slender tall elf man, long silky hair past the shoulders, long pointed ears with gold cuffs and earrings, delicate sharp features, narrow waist, flowing high-collared robes with jewelry",
+      "vibes": "ethereal, refined, untouchable beauty",
+      "share": 45,
+      "evidence": "Safebooru, elf-eared male solo images (16.7k) against plain humans: long_hair 34.7% vs 17.9%, jewelry 34.5% vs 17.1%, earrings 26.4% vs 10.1%, bishounen 4.2% vs 2.1%. Elves are drawn as the elegant pretty type about twice as often. Astarion (slender high elf) is BG3's most-kissed man (15M kisses) and top AO3 ship."
+     },
+     {
+      "name": "Graceful warrior",
+      "look": "lean-muscular elf man, long limbs with defined abs and arms, long hair tied high, sharp pointed ears, fitted leather armor, archer's or duelist's poise",
+      "vibes": "agile, deadly, poised",
+      "share": 30,
+      "evidence": "Legolas-style fighters, plus elf-male tags for sword (10%), armor (7.7%) and cape (8%). muscular_male is 2.0% and pectorals 2.8%, close to human rates, so toned elves are drawn regularly. The share is my judgment."
+     },
+     {
+      "name": "Regal mature",
+      "look": "very tall elf lord, broad shoulders under layered royal robes, long straight hair, crown or circlet, cold ageless face, piercing eyes",
+      "vibes": "imperial, ancient, commanding",
+      "share": 15,
+      "evidence": "Thranduil and Neuvillette-type aloof monarchs. Oberon (fairy king) won the 2021 Japan FGO SSR poll with 3,341 votes. crown appears on 1.5% of elf-male images vs 0.9% of humans."
+     },
+     {
+      "name": "Druid hunk",
+      "look": "big burly elf man, broad hairy chest, muscular arms, braided long hair and beard, leaf and antler ornaments, warm earthy look",
+      "vibes": "wild, sensual, nature-strong",
+      "share": 10,
+      "evidence": "Halsin is a wood elf, and 70% of his 658k romancers chose his human-shaped hunk form. Few elf images carry facial_hair (3.4% vs 5.2% for humans), so this stays small."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Wicked charmer",
+      "traits": "sweet-faced, cruel, seductive",
+      "pairsWith": "Elegant bishounen, Graceful warrior",
+      "share": 20,
+      "evidence": "Astarion (sadistic, manipulative vampire elf) is the top male romance by kisses (15M) and the top BG3 AO3 ship. Oberon, who is smiling but rotten underneath, topped the FGO poll."
+     },
+     {
+      "name": "Arrogant noble",
+      "traits": "proud, haughty, elitist",
+      "pairsWith": "Regal mature, Elegant bishounen",
+      "share": 20,
+      "evidence": "Haughty elf lords are a staple trope (Thranduil), and the arrogant-king appeal shows in FGO's Gilgamesh, 3rd in the poll. The share is my judgment."
+     },
+     {
+      "name": "Aloof kuudere",
+      "traits": "cool, distant, quietly devoted",
+      "pairsWith": "Elegant bishounen, Graceful warrior",
+      "share": 20,
+      "evidence": "Kuudere approval is about 63% in the otome survey. Elf-male images tag expressionless more often than human-male ones (4.7% vs 3.2%)."
+     },
+     {
+      "name": "Gentle mentor",
+      "traits": "wise, patient, warmly protective",
+      "pairsWith": "Druid hunk, Regal mature",
+      "share": 15,
+      "evidence": "'Mature and caring' was the most-liked otome type (73%). Halsin's appeal fits here."
+     },
+     {
+      "name": "Scheming manipulator",
+      "traits": "cunning, smiling, always plotting",
+      "pairsWith": "Elegant bishounen, Regal mature",
+      "share": 10,
+      "evidence": "Oberon and Solas-type schemers. Kaeya-style schemers also draw heavily in gacha fandom."
+     },
+     {
+      "name": "Tsundere",
+      "traits": "prideful, flustered, secretly fond",
+      "pairsWith": "Elegant bishounen, Graceful warrior",
+      "share": 10,
+      "evidence": "Tsundere approval is about 60% in the otome survey. A proud elf who gets flustered is my judgment."
+     },
+     {
+      "name": "Cold dark lord",
+      "traits": "ruthless, regal, coldly cruel",
+      "pairsWith": "Regal mature, Elegant bishounen",
+      "share": 5,
+      "evidence": "Villain appeal is strong across fanart (Sephiroth 3.7k posts, Dio 4.8k), but other slots already hold the wicked charmer and the schemer."
+     }
+    ],
+    "notes": "Elves lean elegant, as the designer expected, and the tag data backs it: elf-eared men are drawn with long hair, jewelry and earrings at about twice the rate of human men, and get the bishounen tag twice as often. Their single biggest romance hit (Astarion) is a bratty, cruel, seductive elf, so the dark-charmer slot is co-largest. Facial hair and bulk are rarer on elves, so the druid hunk is a 10% nod to Halsin. Shares are my judgment, built on the cited counts."
+   },
+   {
+    "raceGender": "catkin man",
+    "archetypes": [
+     {
+      "name": "Lithe catboy",
+      "look": "slim-toned adult man, narrow waist with light abs, flexible feline build, cat ears and long tail, sharp fang in a grin, messy short hair, choker or collar accent",
+      "vibes": "agile, playful, sly sex appeal",
+      "share": 45,
+      "evidence": "Safebooru cat_boy solo images (4.3k) against human men: short_hair 49.7% vs 39.5%, fang 8.6% vs 1.3%, blush 17.2% vs 7.2%, choker 4.1% vs 1.9%, collar 4.3% vs 1.3%. muscular_male is only 0.5% and facial_hair 1.3%. Nekomimi men are overwhelmingly drawn slim and youthful, so draw them clearly adult."
+     },
+     {
+      "name": "Pretty androgynous",
+      "look": "slender soft-featured adult man, big lash-framed eyes, glossy hair, delicate jaw, fluffy ears and tail, oversized hoodie or elegant fitted clothes",
+      "vibes": "cute, coy, disarming",
+      "share": 20,
+      "evidence": "Cat boys get crossdressing 5.8% (vs 1.0% for human men), otoko_no_ko 2.9% (vs 1.3%) and bishounen 4.6% (vs 2.1%). Fanlore notes catboys are 'almost always feminized', and the term surged on TikTok and Twitter with the e-boy aesthetic."
+     },
+     {
+      "name": "Big-cat hunk",
+      "look": "tall muscular man, broad chest and thick arms, tiger- or lion-like ears and tail, rugged jaw, confident predatory stance",
+      "vibes": "powerful, predatory, protective",
+      "share": 20,
+      "evidence": "Arknights' Mountain (muscular feline) has 281 Safebooru posts, and Live A Hero-style audiences favor muscle. The share is my judgment, set above the tag rate (0.5\u20131%) because the goal is hot and the booru is SFW-filtered."
+     },
+     {
+      "name": "Regal tall cat",
+      "look": "tall elegant man, long limbs, pale snow-leopard ears and long tail, sharp aristocratic face, long coat, cool gaze",
+      "vibes": "aristocratic, composed, dangerous",
+      "share": 15,
+      "evidence": "SilverAsh (feline noble, Arknights) is the top cat man there with 920 Safebooru posts, ahead of Phantom (495) and Mountain (281)."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Playful tease",
+      "traits": "mischievous, grinning, loves teasing",
+      "pairsWith": "Lithe catboy, Pretty androgynous",
+      "share": 25,
+      "evidence": "The fang tag on cat boys runs 6.6x the human-male rate, and open grins and smiles dominate (smile 24.9%). This is my judgment from tags and trope."
+     },
+     {
+      "name": "Tsundere",
+      "traits": "prickly, flustered, secretly clingy",
+      "pairsWith": "Lithe catboy, Pretty androgynous",
+      "share": 20,
+      "evidence": "Blush is 2.4x the human-male rate, and the cat archetype is commonly written tsundere. Tsundere approval is about 60% in the otome survey."
+     },
+     {
+      "name": "Bratty little devil",
+      "traits": "bratty, sharp-tongued, mean streak",
+      "pairsWith": "Lithe catboy, Pretty androgynous",
+      "share": 15,
+      "evidence": "Scaramouche/Wanderer, a slim bratty antagonist, is the single most-drawn Genshin man (29.7k posts combined), which shows the bratty-bad-boy pull for slim pretty men."
+     },
+     {
+      "name": "Lazy aloof",
+      "traits": "indifferent, sleepy, affection on terms",
+      "pairsWith": "Regal tall cat, Lithe catboy",
+      "share": 15,
+      "evidence": "Kuudere approval is about 63%. Aloofness is the stock cat-temperament trope (my judgment). expressionless is 3.7% on cat boys."
+     },
+     {
+      "name": "Arrogant noble",
+      "traits": "proud, calculating, coolly superior",
+      "pairsWith": "Regal tall cat",
+      "share": 10,
+      "evidence": "SilverAsh, a scheming noble, is the most-drawn Arknights feline man."
+     },
+     {
+      "name": "Affectionate sweetheart",
+      "traits": "cuddly, devoted, openly sweet",
+      "pairsWith": "Pretty androgynous, Big-cat hunk",
+      "share": 10,
+      "evidence": "'Sweet, kind' had 63% otome approval. Collar and choker tags are elevated (pet-coded devotion)."
+     },
+     {
+      "name": "Predatory hunter",
+      "traits": "possessive, feral, hunts prey",
+      "pairsWith": "Big-cat hunk, Regal tall cat",
+      "share": 5,
+      "evidence": "Yandere approval is about 30% and villain appeal is strong (Sylus). Kept small: it fits the big-cat builds."
+     }
+    ],
+    "notes": "The data is clearest for catkin men. Nekomimi men are drawn slim, young-looking, short-haired, fanged and blushing, rarely muscular or bearded. That supports a lithe or pretty majority (65%) and playful, tsundere and bratty personalities (60%). Draw every catkin man as a clear adult, with an adult face and proportions, to stay SFW. The hunk and regal slots (35%) come from Arknights favorites and the designer's hot goal, not from tag volume. The evidence for catboy personality is thin (tag proxies plus trope writing), so those personality shares are mostly my judgment."
+   }
+  ],
+  "sources": [
+   "Safebooru tag-count API queries run 2026-11-02 (1boy+solo with cat_boy / pointy_ears / plain; character tags), https://safebooru.org/index.php?page=dapi&s=post&q=index",
+   "https://otome.com/2025/09/19/otome-archetypes-popularity/ (Tailor Tales survey: mature-caring 73%, sweet 63%, kuudere ~63%, tsundere ~60%, yandere ~30%)",
+   "https://www.siliconera.com/fgo-popularity-poll-reveals-top-30-ssr-servants/ (2021 NetLab poll: Oberon 3341, Ashiya Douman 2694, Gilgamesh 2296)",
+   "https://www.sportskeeda.com/esports/10-popular-characters-honkai-star-rail-2025 (2025 CN poll: Dan Heng top male)",
+   "https://www.pcgamesn.com/baldurs-gate-3/cheese-stats (BG3 anniversary: Halsin 66% declined bear form)",
+   "https://www.videogamer.com/?p=1091655 (658k Halsin romances, 70% human form)",
+   "https://www.pcgamer.com/games/baldurs-gate/baldurs-gate-3-anniversary-statistics-cement-the-popularity-of-astarion-kissing-and-being-turned-into-a-cheese-wheel (Astarion 15M kisses, 2nd overall)",
+   "https://www.gamepressure.com/newsroom/baldurs-gate-3-becomes-one-of-the-biggest-hits-among-fanfics-this/zd714a (Astarion/Tav top BG3 AO3 ship 2024)",
+   "https://dotesports.com/call-of-duty/news/ghost-x-soap-cod-fan-fics-were-among-most-popular-on-ao3-last-year",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Characters/NeverwinterNights2 (Bishop: All Girls Want Bad Boys)",
+   "https://topuplist.com/blogs/detail/love-and-deepspace-tier-list-2026-best-characters-ranked-global-popularity-guide (Sylus/Xavier buzz; weak SEO source)",
+   "https://www.fanlore.org/wiki/Catboy (catboys usually feminized)",
+   "https://news.mynavi.jp/article/20211108-2180851/ (Japanese women's real-world type survey: assertive 15.8-24.2%, adult sex appeal 13.7%, outlaw 7.5%)",
+   "https://automaton-media.com/en/?p=12424 (Genshin pixiv post-count ranking, not fully read)"
+  ],
+  "summary": "I covered human, elf and catkin men. The hardest numbers are tag rates from Safebooru, a booru (anime fan-art archive) that only allows SFW images. On it, elf men are drawn with long hair, jewelry and earrings about twice as often as human men, and get the bishounen tag twice as often. Cat-eared men are drawn slim, fanged (6.6x the human rate) and blushing (2.4x), and almost never muscular. Popularity data backs the designer's 'bad boys too': villains and arrogant men lead the anime polls and fan-art counts. Oberon (schemer), Ashiya Douman (villain) and Gilgamesh (arrogant king) took the top three of a 2021 Japanese poll for Fate/Grand Order (FGO). Scaramouche, a bratty antagonist, is by far the most-drawn Genshin man. Astarion, a cruel and seductive elf, is the top male romance in Baldur's Gate 3. Western romance data favors hunks: 70% of Halsin's romancers chose his human form. Bishop is TV Tropes' 'All Girls Want Bad Boys' example, and rugged soldiers Ghost and Soap topped AO3 ship charts. I set human men to hunk 30, rugged 25, bishounen 25, mature 15 and burly 5, with about 40% dark or grey personalities. Elves are elegant bishounen 45, graceful warrior 30, regal 15 and druid hunk 10, with the wicked charmer (Astarion type) tied for top personality. Catkin men are lithe 45, pretty 20, big-cat hunk 20 and regal 15, with tease, tsundere and bratty personalities leading; draw them clearly adult. The evidence gives the direction; the exact shares are my judgment."
+ },
+ {
+  "summary": "I covered human, elf and catkin women. The evidence agrees on two things. First, busty, curvy adult bodies dominate fan art. In a Danbooru tag-count snapshot, large_breasts (1.58M) plus huge_breasts (0.21M) is about twice medium_breasts (0.89M) and almost 3x small_breasts plus flat_chest (0.67M). So curvy and busty builds get the majority in every list. Petite gets only a 10-20% tail, because a few top poll winners are petite (Furina, Hu Tao, Frieren, Kyaru). Muscle stays a supporting type (abs 95k, muscular 142k). Second, bad girls belong in the core of the female popularity polls, not a niche. FGO's top female SSRs in a 2021 Japanese poll were Jeanne Alter, Ereshkigal and Morgan: an avenger, an underworld tsundere and an evil queen. The demon villain Aura placed 2nd in Frieren's official total-vote poll. Makima was 2nd in Chainsaw Man's 3rd official poll and 2nd in a viral X poll of anime villains. Kafka placed 4th in a 2025 Chinese HSR poll (21,965 votes). Nikke's 2023 poll winner was Modernia, a former antagonist. Cool, stoic women also sell: Acheron is HSR's best-selling banner, and Raiden and Rapi are top favorites. So about half of each personality list is morally dark: femme fatale, arrogant queen, sadistic villainess, thief or delinquent. The rest are cool, teasing or caring types. One counterpoint: Minthara, the evil drow, was the least-romanced companion in BG3, while Shadowheart, a sarcastic cleric of a dark goddess, was romanced by 51%. Evil that is also sexy and fun to be around wins. Some weights are my judgment, not measured: the exact splits, the elf and catgirl personality lists, and everything I inferred from expression tags. Poll data on catgirls specifically was thin.",
+  "sources": [
+   "https://raw.githubusercontent.com/DominikDoom/a1111-sd-webui-tagcomplete/main/tags/danbooru.csv (Danbooru tag post-count snapshot: large_breasts 1,579,739; medium 889,395; small 493,478; huge 209,571; flat_chest 175,181; thick_thighs 101,960; abs 95,078; muscular 141,587; mature_female 33,853; elf 70,426; dark_elf 6,780; cat_ears 280,730; animal_ears 1,170,118; smug 22,135; evil_smile 15,121; tsundere 5,205; yandere 6,954; crossed_arms 84,820; hand_on_own_hip 153,755)",
+   "https://wotpack.ru/en/itogi-golosovaniya-za-igrovyh-zhenskih-personazhey-2024-2025-po-versii-taptap/ (TapTap 2024-25 female character vote: Furina 1st, Elysia 2nd, Firefly, Hu Tao, Miyabi, Raiden)",
+   "https://www.siliconera.com/fgo-popularity-poll-reveals-top-30-ssr-servants/ (FGO 2021 JP poll: top females Jeanne Alter 5th, Ereshkigal 8th, Morgan 9th)",
+   "https://www.siliconera.com/rapi-red-hood-won-goddess-of-victory-nikke-character-popularity-poll-3/ (Nikke poll 3: Rapi Red Hood 1st; 2023 poll: Modernia, Scarlet, Alice, Rapunzel, Anis)",
+   "https://dengekionline.com/article/202412/27720 (Blue Archive Dengeki poll midterm: Hoshino, Hina, Mika, Yuuka, Kayoko)",
+   "https://www.pockettactics.com/honkai-star-rail/acheron-sales-data (Acheron is HSR's top-selling banner)",
+   "https://www.pockettactics.com/honkai-star-rail/bilibili-popularity (2025 CN HSR poll: Kafka 4th, 21,965 votes)",
+   "https://www.sportskeeda.com/esports/genshin-impact-poll-reveals-least-popular-characters",
+   "https://opencritic.com/news/4008/genshin-impact-popularity-poll-shows-furina-as-most-beloved-character",
+   "https://animehunch.com/frieren-beyond-journeys-end-popularity-poll-results-aura-the-guillotine-outranks-frieren/ (Aura, demon villain, 2nd in official total-vote poll)",
+   "https://animecorner.me/frieren-beyond-journeys-end-reveals-new-character-ranking-poll-with-massive-12-6-million-votes/",
+   "https://usa.soapcentral.com/anime/reze-surpasses-makima-in-3rd-chainsaw-man-popularity-poll-top-10-rankings-explained",
+   "https://mywaifulist.moe/war/best-villain-waifu (small bracket: Esdeath 1st, Albedo 4th)",
+   "https://www.pcgamer.com/baldurs-gate-3-update-reveals-the-most-romanced-npc (BG3: Shadowheart most romanced ~51%, Karlach and Lae'zel next)",
+   "https://opencritic.com/news/3804/minthara-is-the-least-popular-baldurs-gate-3-romance",
+   "https://saimoe.fandom.com/wiki/Karyl (Kyaru/Karyl contest results)",
+   "https://dic.pixiv.net/en/a/Catgirl (catgirls typically playful/mischievous)",
+   "https://www.tvtropes.org/pmwiki/pmwiki.php/Analysis/CatGirl (cute, aloof, hidden claws)",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Main/OurDarkElvesAreDifferent (dark elf as the second most popular elf type, dark mirror)",
+   "https://mithrandirolorin.blogspot.com/2024/01/dark-elves-in-anime-are-nothing-like.html (anime dark elf template from Lodoss's Pirotess; light elf from Deedlit)",
+   "https://www.gamesradar.com/games/rpg/dev-of-waifu-sci-fi-rpg-shooter-says-doubling-down-on-fan-service-literally-paid-off-so-now-its-tripling-down-in-spite-of-criticism-from-people-who-are-not-players",
+   "https://wnhub.io/news/finance/item-41984 (Nikke mobile revenue over $500M)"
+  ],
+  "groups": [
+   {
+    "raceGender": "human woman",
+    "archetypes": [
+     {
+      "name": "Curvy onee-san",
+      "look": "mature woman in her late twenties, full bust, narrow waist, wide hips, soft hourglass figure, long legs, confident relaxed posture, knowing smile",
+      "vibes": "glamorous, warm-dangerous, grown-up",
+      "share": 40,
+      "evidence": "Danbooru: large plus huge breasts is 1.79M posts, about 2x medium (0.89M) and 2.7x small plus flat (0.67M); mature_female has 34k. Top gacha women use this build: Raiden, Yae Miko, Kafka, Elysia (#2 TapTap), Morgan, Ereshkigal, Modernia and Nikke's cast in general. Nikke cleared $500M on mobile alone with it as its signature look."
+     },
+     {
+      "name": "Tall elegant",
+      "look": "tall and long-legged, slim waist, full bust, graceful long lines, very long hair, high heels or long coat, poised regal stance",
+      "vibes": "aloof, commanding, femme fatale",
+      "share": 20,
+      "evidence": "The best-sellers among cool and villain women share this build: Acheron (HSR's top-selling banner), Kafka (4th in the 2025 CN poll), Raiden, Makima (2nd in Chainsaw Man's 3rd poll). Danbooru: long_legs 23k, very_long_hair 952k."
+     },
+     {
+      "name": "Athletic toned",
+      "look": "fit fighter's body, visible abs, toned arms and thighs, strong shoulders, full bust, sporty stance",
+      "vibes": "tough, sporty, battle-ready",
+      "share": 18,
+      "evidence": "Danbooru: muscular 142k, abs 95k, toned 38k. BG3's Karlach and Lae'zel were the 2nd and 3rd most-romanced companions, and Nikke's poll-3 winner Red Hood has a brawler build. The share is my judgment: below curvy, but a real draw for a merc game."
+     },
+     {
+      "name": "Thick",
+      "look": "average height, very wide hips, thick thighs, full bust, soft plush curves, slightly rounded belly",
+      "vibes": "soft, cozy, plush",
+      "share": 12,
+      "evidence": "Danbooru: thick_thighs 102k, wide_hips 39k, plump 31k, curvy 44k. Blue Archive's Yuuka (top 4) is a fandom meme for her thighs."
+     },
+     {
+      "name": "Petite slender",
+      "look": "small slim adult frame, modest bust, slender legs, delicate shoulders, mature adult face and proportions (draw clearly adult)",
+      "vibes": "cute, quick, delicate",
+      "share": 10,
+      "evidence": "Danbooru: small_breasts 493k. Furina (#1 TapTap and Reddit polls), Hu Tao and Firefly top polls. This stays a minority because breast-size tags skew 2:1 large and many petite favorites read as underage, which our art must avoid."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Femme fatale",
+      "traits": "smiling, manipulative, seductive, dangerous",
+      "pairsWith": "Tall elegant, Curvy onee-san",
+      "share": 20,
+      "evidence": "Kafka (4th in the 2025 CN HSR poll, 21,965 votes), Makima (2nd in an official poll and 1.4M votes in an X villain poll) and Yae Miko are all top-tier. Danbooru: seductive_smile 11k, naughty_face 29k."
+     },
+     {
+      "name": "Cool kuudere",
+      "traits": "stoic, distant, quietly devoted",
+      "pairsWith": "Tall elegant, Athletic toned",
+      "share": 18,
+      "evidence": "Acheron is HSR's best-selling banner. Raiden (#6 TapTap, #2 in a CN female poll), Rapi (Nikke) and Hina (BA #2) are all cool and stoic. Danbooru: expressionless 119k."
+     },
+     {
+      "name": "Arrogant queen",
+      "traits": "proud, imperious, condescending, secretly soft",
+      "pairsWith": "Curvy onee-san, Tall elegant",
+      "share": 15,
+      "evidence": "Jeanne Alter (top female in FGO's 2021 JP poll), Morgan, Furina's diva persona (#1 TapTap) and Lae'zel (BG3 top 3). Danbooru: hand_on_own_hip 154k, crossed_arms 85k."
+     },
+     {
+      "name": "Playful tease",
+      "traits": "mischievous, flirty, laughing, unpredictable",
+      "pairsWith": "Petite slender, Curvy onee-san, Thick",
+      "share": 12,
+      "evidence": "Hu Tao (#4 TapTap), Yae Miko, Anis (Nikke top SR) and Sparkle. Danbooru: one_eye_closed 432k, tongue_out 279k."
+     },
+     {
+      "name": "Delinquent bad girl",
+      "traits": "cocky, brash, rule-breaking, loyal",
+      "pairsWith": "Athletic toned, Thick",
+      "share": 10,
+      "evidence": "Red Hood won Nikke's 3rd global poll as Rapi: Red Hood. Kayoko is in BA's top 5, and Karlach is BG3's #2 romance. Danbooru: grin 233k, smug 22k."
+     },
+     {
+      "name": "Tsundere",
+      "traits": "prickly, flustered, denies caring",
+      "pairsWith": "Petite slender, Thick",
+      "share": 10,
+      "evidence": "Ereshkigal (FGO top-10 female) and Jeanne Alter both fit it. Danbooru: tsundere 5.2k, pout 26k, blush 2.9M."
+     },
+     {
+      "name": "Mature caretaker",
+      "traits": "gentle, doting, warm, ara-ara",
+      "pairsWith": "Curvy onee-san, Thick",
+      "share": 10,
+      "evidence": "The onee-san type is a staple (Moegirl), and an otome-community survey had mature and caring as the most-loved traits (73%). I kept the share modest: no gacha top-5 winner is purely nurturing."
+     },
+     {
+      "name": "Sadistic warlord",
+      "traits": "cruel, battle-hungry, possessive, gleeful",
+      "pairsWith": "Tall elegant, Athletic toned",
+      "share": 5,
+      "evidence": "Aura, a demon villain, placed 2nd in Frieren's official total-vote poll, and Esdeath won a fan best-villain bracket. Danbooru: evil_smile 15k. The share is small but real (my judgment)."
+     }
+    ],
+    "notes": "The body shares follow Danbooru breast-size ratios (about 54% large, 27% medium, 20% small), redistributed into silhouettes: all four non-petite types are full-busted. Morally dark personalities (femme fatale, arrogant queen, delinquent, sadist) total 50%. Two counterpoints: BG3's pure-evil Minthara was the least-romanced companion, while Shadowheart, who serves a dark goddess, had about 51%. Evil works best when it is charming or has a soft core, so give villains style and warmth toward the player rather than plain cruelty. Draw petite characters clearly adult."
+   },
+   {
+    "raceGender": "elf woman",
+    "archetypes": [
+     {
+      "name": "Busty elf onee-san",
+      "look": "tall graceful elf, long pointed ears, ample bust, narrow waist, hourglass hips, long flowing pale or golden hair, serene mature face",
+      "vibes": "ethereal, motherly-sensual, ancient",
+      "share": 35,
+      "evidence": "Fan art in general skews large-bust 2:1 (Danbooru), and pointy_ears has 388k posts. The busty elf is the standard JP fantasy elf (Tiffania type, elf-queen gacha units). The share is my judgment from that general skew applied to elves."
+     },
+     {
+      "name": "Dark elf",
+      "look": "warm brown or bronze skin, silver or white hair, long ears, curvy toned body, full bust, wide hips, gold jewelry and tattoo marks",
+      "vibes": "exotic, wicked, sultry",
+      "share": 25,
+      "evidence": "Danbooru: dark_elf 6.8k, about 10% of elf (70k), but many dark elves are tagged only dark-skinned_female (178k) plus pointy_ears. TV Tropes calls dark elves the second most popular elf type. The anime template comes from Pirotess in Lodoss War, and BG3's drow (Minthara) carries it in the West. Raised above the tag share because the designer wants hot; this is a judgment call."
+     },
+     {
+      "name": "Tall elegant high elf",
+      "look": "very tall and slender, long legs, slim waist, medium bust, long straight hair, regal upright posture, flowing robes or fitted armor",
+      "vibes": "noble, untouchable, refined",
+      "share": 20,
+      "evidence": "The classic Deedlit and Tolkien line. Draws on the tall-elegant pull seen in Acheron and Raiden."
+     },
+     {
+      "name": "Athletic ranger elf",
+      "look": "lean toned archer, defined abs and thighs, medium-full bust, long legs, light leather gear, sharp alert eyes",
+      "vibes": "wild, capable, outdoorsy",
+      "share": 10,
+      "evidence": "The ranger and archer elf is a staple (Deedlit). Danbooru: abs 95k and toned 38k across all races. Kept small; my judgment."
+     },
+     {
+      "name": "Petite slender elf",
+      "look": "small slim adult elf, modest bust, slender limbs, long ears, calm ageless adult face (clearly adult)",
+      "vibes": "deceptively ancient, deadpan",
+      "share": 10,
+      "evidence": "Frieren won the one-person-one-vote official poll and a 2024 fan poll (56%). The share is capped because petite reads young; draw her clearly adult."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Arrogant noble",
+      "traits": "proud, haughty, looks down on humans",
+      "pairsWith": "Tall elegant high elf, Busty elf onee-san",
+      "share": 25,
+      "evidence": "The proud-elf trope is the core of JP fantasy elves (TV Tropes, Our Elves Are Different). Arrogant queens score high in polls generally: Jeanne Alter, Morgan, Lae'zel."
+     },
+     {
+      "name": "Seductive dark temptress",
+      "traits": "sultry, scheming, amoral, alluring",
+      "pairsWith": "Dark elf, Busty elf onee-san",
+      "share": 20,
+      "evidence": "Pirotess and the drow stereotype (TV Tropes, Lodoss blog). The femme fatale pull is proven by Kafka and Makima. BG3 counterpoint: Minthara, the pure-evil drow, was the least-romanced companion, but her route requires an evil playthrough."
+     },
+     {
+      "name": "Cool kuudere",
+      "traits": "aloof, deadpan, secretly attached",
+      "pairsWith": "Petite slender elf, Tall elegant high elf",
+      "share": 20,
+      "evidence": "Frieren (a #1 poll winner) and Acheron (best-selling HSR banner) are both cool and quiet. Danbooru: expressionless 119k."
+     },
+     {
+      "name": "Mature caretaker",
+      "traits": "gentle, nurturing, patient, ancient",
+      "pairsWith": "Busty elf onee-san",
+      "share": 15,
+      "evidence": "Fits the elf onee-san look, and the otome survey had mature and caring at 73%. My judgment for elves."
+     },
+     {
+      "name": "Proud knight tsundere",
+      "traits": "honorable, stubborn, flustered, defiant",
+      "pairsWith": "Athletic ranger elf, Tall elegant high elf",
+      "share": 10,
+      "evidence": "The defiant 'elf knight' is a long-running JP meme archetype. Tsundere is popular in polls (Ereshkigal)."
+     },
+     {
+      "name": "Sadistic villainess",
+      "traits": "cruel, toying, contemptuous, elegant",
+      "pairsWith": "Dark elf, Tall elegant high elf",
+      "share": 5,
+      "evidence": "Aura (Frieren's demon villain, 2nd in the official poll) shows cruel, elegant villainesses top polls. Elf-specific data is my judgment."
+     },
+     {
+      "name": "Playful tease",
+      "traits": "mischievous, flirty, centuries-bored",
+      "pairsWith": "Petite slender elf, Busty elf onee-san",
+      "share": 5,
+      "evidence": "General playful-tease appeal (Hu Tao, Yae Miko) applied to ancient elves. My judgment."
+     }
+    ],
+    "notes": "Dark elf is a skin and coloring variant inside the elf race. If the game's elf skin palette allows brown and bronze, use it; it is the strongest 'bad girl' signal for elves. Morally dark personalities (arrogant, temptress, sadist) total 50%. I found no poll that ranks elf subtypes directly, so the elf weights mix general body-tag ratios with trope evidence; treat the splits as my judgment."
+   },
+   {
+    "raceGender": "catkin woman",
+    "archetypes": [
+     {
+      "name": "Lithe athletic",
+      "look": "slim agile build, long legs, toned belly, medium-full bust, flexible crouched or stretching pose, cat ears and long expressive tail",
+      "vibes": "quick, sly, graceful",
+      "share": 35,
+      "evidence": "Agility is the cat's signature (Felicia, catgirl thieves). Danbooru: cat_ears 281k, the largest single kemonomimi tag (24% of animal_ears at 1.17M), and cat_tail 157k. Split by my judgment."
+     },
+     {
+      "name": "Curvy busty neko",
+      "look": "hourglass figure, full bust, wide hips, sultry half-closed eyes, cat ears and tail, relaxed lounging pose",
+      "vibes": "sultry, lazy-luxurious, seductive",
+      "share": 35,
+      "evidence": "General fan-art skew to large busts (Danbooru 2:1), plus the femme fatale pull of curvy builds. Danbooru: half-closed_eyes 95k, :3 117k."
+     },
+     {
+      "name": "Petite cute neko",
+      "look": "small slim adult frame, modest bust, slender legs, big ears, fluffy tail, adult face (clearly adult)",
+      "vibes": "bratty, cute, energetic",
+      "share": 20,
+      "evidence": "Kyaru/Karyl, Princess Connect's tsundere catgirl, is reportedly the series' most popular character in contests (8th in Famitsu's Cygames poll, 3rd in a 2020 Korean contest). Nekopara-style petite catgirls are a big niche. Draw clearly adult."
+     },
+     {
+      "name": "Thick neko",
+      "look": "wide hips, thick thighs, full bust, soft plush curves, cat ears and a thick tail",
+      "vibes": "cozy, sleepy, soft",
+      "share": 10,
+      "evidence": "Danbooru: thick_thighs 102k and plump 31k across all fan art. My judgment for catkin."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Playful tease",
+      "traits": "mischievous, flirty, toying, curious",
+      "pairsWith": "Lithe athletic, Curvy busty neko",
+      "share": 25,
+      "evidence": "Pixiv's dictionary describes catgirls as typically playful or mischievous. Danbooru: paw_pose 27k, :3 117k, fang 322k."
+     },
+     {
+      "name": "Cunning thief",
+      "traits": "greedy, sly, scheming, charming",
+      "pairsWith": "Lithe athletic, Petite cute neko",
+      "share": 20,
+      "evidence": "TV Tropes catgirl analysis: aloof with hidden claws. The cat thief or rogue is a stock type (Felicia, Nekomata in ZZZ). This gives catkin their bad girl. My weighting."
+     },
+     {
+      "name": "Tsundere",
+      "traits": "aloof, prickly, secretly clingy",
+      "pairsWith": "Petite cute neko, Lithe athletic",
+      "share": 20,
+      "evidence": "Kyaru/Karyl, the best-known gacha catgirl, is a tsundere who starts as a spy for the villain, and cat aloofness maps onto the type. Danbooru: tsundere 5.2k, pout 26k."
+     },
+     {
+      "name": "Smug lazy cat",
+      "traits": "languid, smug, self-indulgent",
+      "pairsWith": "Curvy busty neko, Thick neko",
+      "share": 10,
+      "evidence": "Hoshino, BA's #1 student, is a lazy, sleepy type. Danbooru: smug 22k, doyagao 2.5k, sleepy 9k."
+     },
+     {
+      "name": "Feral berserker",
+      "traits": "wild, vicious, hungry, untamed",
+      "pairsWith": "Lithe athletic, Curvy busty neko",
+      "share": 10,
+      "evidence": "The 'hidden claws' half of the catgirl appeal (TV Tropes). Danbooru: slit_pupils 66k. My judgment."
+     },
+     {
+      "name": "Cool kuudere",
+      "traits": "quiet, unreadable, independent",
+      "pairsWith": "Lithe athletic",
+      "share": 10,
+      "evidence": "Lynette (Genshin) is a deadpan catgirl, and cool types sell (Acheron, Rapi). My weighting."
+     },
+     {
+      "name": "Sweet affectionate",
+      "traits": "cuddly, cheerful, devoted",
+      "pairsWith": "Petite cute neko, Thick neko",
+      "share": 5,
+      "evidence": "Nekopara's Chocola and Vanilla are the purely sweet niche. It is small because the designer wants edge and the catgirl hook is aloofness."
+     }
+    ],
+    "notes": "Catgirl popularity data is thin: no reliable poll ranks catgirls as a group, so these weights rest on trope descriptions (Pixiv, TV Tropes), Kyaru's contest results and general tag ratios. Morally dark or edgy types (thief, feral, smug, tsundere) total 60%. Catkin have no fur, so the ears, tail, slit pupils, fangs and paw poses carry the race identity in the art."
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "raceGender": "wolfkin woman (fully furred anthro wolf)",
+    "archetypes": [
+     {
+      "name": "Curvy hourglass",
+      "look": "tall, fully furred anthro wolf woman, voluptuous hourglass: full bust, narrow waist, wide hips, thick thighs, big fluffy tail, long legs, sleek glossy fur, sharp eyes and muzzle",
+      "vibes": "the default 'hot' female anthro; reads feminine and confident at a glance",
+      "share": 55,
+      "evidence": "e621 tag counts on female-relevant body tags: big_breasts 849k, thick_thighs 484k, wide_hips 315k, curvy_figure 123k, voluptuous 81k, far above muscular_female 50k, athletic_female 14k and slim_female 2.5k. The top female canine characters by e621 count are slim-waisted, wide-hipped hourglass figures: Loona (Helluva Boss) 22k, Krystal (Star Fox) 16k, Roxanne Wolf (FNAF) 6.4k."
+     },
+     {
+      "name": "Athletic huntress",
+      "look": "tall anthro wolf woman with a lean athletic build: toned abs and defined shoulders visible under short fur, long powerful legs, still curvy hips and full chest, lithe runner's frame, thick tail",
+      "vibes": "predator grace; sporty and dangerous",
+      "share": 20,
+      "evidence": "athletic_female (14k) and athletic_anthro (27k) are real e621 tags. Renamon (27k) and Krystal show that the lean-but-curvy fighter build is popular. Weighted as a strong second partly on judgment, since it is the natural wolf 'hunter' read."
+     },
+     {
+      "name": "Muscular alpha",
+      "look": "big anthro wolf woman, amazon build: broad shoulders, thick biceps, six-pack abs, heavy muscular thighs, full chest, shaggy mane, scarred muzzle, towering height",
+      "vibes": "werewolf brute; muscle-mommy appeal on a furry body",
+      "share": 15,
+      "evidence": "e621 muscular_female has 50k posts and dominant_female 43k, a solid niche at about 40% of curvy_figure. In the Yorna monster-girl polls, Werewolf won with a 'huge lead' of 47 points and Hellhound set the record at 45, both wild, aggressive canine girls. The amazon size here is my judgment."
+     },
+     {
+      "name": "Plush thick",
+      "look": "anthro wolf woman with a soft thick build: very wide hips, heavy thighs, soft belly over some muscle, full chest, extra-fluffy fur and tail, warm heavy-set frame",
+      "vibes": "cozy 'mommy' warmth; soft and big",
+      "share": 10,
+      "evidence": "e621 overweight_female 57k and slightly_chubby_female 23k, a niche about the size of muscular_female. Kept small because the gacha 'hot' brief favors firm curves (judgment)."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Sullen bad girl (punk tsundere)",
+      "traits": "sarcastic, rude, secretly loyal",
+      "pairsWith": "Curvy hourglass, Athletic huntress",
+      "share": 25,
+      "evidence": "Loona (Helluva Boss), a grumpy, rude goth hellhound, is the most-drawn female canine character on e621 (22k posts) and appears in fan writing as a 'fan favorite'. e621 also has the tags annoyed (18.5k) and goth (12.7k)."
+     },
+     {
+      "name": "Alpha predator",
+      "traits": "fierce, possessive, hunts what she wants",
+      "pairsWith": "Muscular alpha, Athletic huntress",
+      "share": 25,
+      "evidence": "The Werewolf and Hellhound wins in the Yorna monster-girl polls (MGE canine girls are written as aggressive and dominant). e621 dominant_female 43k and dominant 152k."
+     },
+     {
+      "name": "Smug femme fatale",
+      "traits": "seductive, teasing, dangerous charm",
+      "pairsWith": "Curvy hourglass, Plush thick",
+      "share": 20,
+      "evidence": "e621 seductive 152k, bedroom_eyes 102k, smug 20k. Juno (Beastars, 2.7k), an ambitious schemer, fits this type."
+     },
+     {
+      "name": "Cool kuudere",
+      "traits": "cold, composed, quietly devoted",
+      "pairsWith": "Athletic huntress, Curvy hourglass",
+      "share": 15,
+      "evidence": "Renamon (27k on e621, one of the most-drawn female anthros) is the stoic, aloof type. This is a long-running favorite (judgment)."
+     },
+     {
+      "name": "Arrogant diva",
+      "traits": "vain, competitive, hides insecurity",
+      "pairsWith": "Curvy hourglass",
+      "share": 10,
+      "evidence": "Roxanne Wolf (FNAF: Security Breach), an antagonist wolf rock star, has 6.4k posts on e621, which is high for a 2021 character."
+     },
+     {
+      "name": "Fierce pack mother",
+      "traits": "warm, protective, ferociously loyal",
+      "pairsWith": "Plush thick, Muscular alpha",
+      "share": 5,
+      "evidence": "Kind heroines like Krystal are popular, but the top canine favorites lean edgy. e621 mature_female 70k. The share is my judgment."
+     }
+    ],
+    "notes": "The designer was unsure whether wolfkin women work. The evidence says they do. Canine women are among the most-drawn female anthros (e621 canine 1.29M posts, wolf 329k), and canine monster girls won the Yorna polls by large margins. The body-type picture is the reverse of the men's: curvy hourglass dominates female anthro art, with muscular and plush as similar-sized niches, so curvy takes the majority here and muscular is a minority. Slim/lanky gets 0 (slim_female has only 2.5k posts). Fan favorites lean toward attitude: rude, smug, dominant and villainous canine women (Loona, Roxanne, MGE werewolves) outdraw kind ones. Caveat: the e621 counts come from a tag-autocomplete snapshot (DominikDoom tagcomplete e621.csv, date uncertain, roughly 2023-24). Counts are per tag, not co-occurrence (I could not query e621 directly), so the per-type shares are my judgment scaled from them."
+   },
+   {
+    "raceGender": "orc woman (humanoid, green/grey/colored skin, tusks)",
+    "archetypes": [
+     {
+      "name": "Muscle mommy",
+      "look": "tall broad-shouldered orc woman with green skin and small tusks: defined six-pack abs, big toned biceps, full bust, wide hips, thick powerful thighs, hourglass over heavy muscle, confident stance, war braids",
+      "vibes": "the internet 'muscle mommy': strong and sexy at once",
+      "share": 60,
+      "evidence": "The 'muscle mommy' trend: per Wikipedia, #musclemommy had over 44M TikTok views, and the term spread to fandoms attached to fictional characters. Karlach (BG3, tall muscular barbarian) was reported as the #2 most-romanced companion. Teresa Lynch's research found characters designed both attractive and strong are rated most sexualized. Danbooru muscular_female has 24.7k posts. WoW's female orc redesign aimed for 'battle-ready but feminine'."
+     },
+     {
+      "name": "Athletic warrior",
+      "look": "orc woman with a lean, athletic warrior build: toned abs, sculpted arms and shoulders, long strong legs, curvy hips and chest, grey-green skin, tusks, scars",
+      "vibes": "Lae'zel-style fighter; fit rather than huge",
+      "share": 20,
+      "evidence": "Lae'zel, a lean githyanki warrior, was BG3's #3 most-romanced companion. Danbooru toned has 38k posts. Weighting is my judgment."
+     },
+     {
+      "name": "Brawler strongwoman",
+      "look": "huge orc woman with a powerlifter build: thick waist, massive arms and shoulders, enormous thighs, soft layer over big muscle, full chest, heavy tusks, wide grin",
+      "vibes": "big, heavy, unstoppable; 'thick and strong'",
+      "share": 15,
+      "evidence": "Zarya (Overwatch) is the strongwoman icon. Danbooru plump 31k and e621 overweight_female 57k show appetite for heavy builds. The muscle-over-soft combination is my judgment for the hot version."
+     },
+     {
+      "name": "Curvy soft orc",
+      "look": "orc woman with a soft voluptuous hourglass: full bust, narrow waist, wide hips, little visible muscle, smooth green skin, small tusks, pretty face",
+      "vibes": "the 'monster girl but pretty' read",
+      "share": 5,
+      "evidence": "Exists in fan art, but orc appeal is tied to strength. Yorna's High Orc scored only 10 against Werewolf's 47, which suggests orcs draw fans mainly as the strong type (judgment)."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Big-hearted bruiser",
+      "traits": "loud, warm, battle-hungry, affectionate",
+      "pairsWith": "Muscle mommy, Brawler strongwoman",
+      "share": 25,
+      "evidence": "Karlach: cheerful, affectionate, rage-fueled barbarian, #2 BG3 romance, with a large fan following (480 Danbooru posts for a 2023 western character)."
+     },
+     {
+      "name": "Cocky dominant warlord",
+      "traits": "arrogant, domineering, loves a challenge",
+      "pairsWith": "Muscle mommy, Brawler strongwoman",
+      "share": 25,
+      "evidence": "Dominance is the core of 'muscle mommy' appeal (e621 dominant_female 43k). The orc conqueror is a meme trope (Know Your Meme 'Orc City'/orcposting). Weighting is my judgment."
+     },
+     {
+      "name": "Proud tsundere warrior",
+      "traits": "harsh, proud, slowly softens",
+      "pairsWith": "Athletic warrior, Muscle mommy",
+      "share": 20,
+      "evidence": "Lae'zel: arrogant and abrasive at first, warms in romance, #3 BG3 romance."
+     },
+     {
+      "name": "Savage raider villain",
+      "traits": "brutal, greedy, gleeful in battle",
+      "pairsWith": "Brawler strongwoman, Athletic warrior",
+      "share": 15,
+      "evidence": "The designer asked for 'even pure evil'. Evil and antagonist women win polls elsewhere (Edelgard won FEH CYL4, Morgan placed 4th in a 49,773-voter FGO poll). Caveat: Minthara, BG3's evil companion, is its least-romanced option, though she is also the hardest to reach. Share is my judgment."
+     },
+     {
+      "name": "Gruff protector mom",
+      "traits": "gruff, nurturing, fiercely protective",
+      "pairsWith": "Muscle mommy, Brawler strongwoman",
+      "share": 15,
+      "evidence": "'Mommy' is literally half the trend name: the caretaker side of muscle-mommy appeal (judgment, supported by danbooru mature_female 34k)."
+     }
+    ],
+    "notes": "Orc women are a small art niche (Danbooru orc 3.8k, e621 orc 8k, mostly male orcs), so the race leans entirely on the muscular-woman trend. The evidence supports making muscle mommy the clear majority (about 60%) and keeping soft/curvy orcs near zero. Personality skews strong-willed: dominant, cocky and brutal types together take 40%. The warm bruiser (Karlach) is the single best-attested hot muscular woman in recent western games. No direct poll ranks orc-woman personalities; the shares are my judgment built from BG3 romance stats, the muscle-mommy trend and tag counts."
+   },
+   {
+    "raceGender": "dragonkin woman (humanoid: horns, tail, scale patches over skin)",
+    "archetypes": [
+     {
+      "name": "Voluptuous dragon",
+      "look": "tall dragon woman, voluptuous hourglass: full bust, narrow waist, wide hips, thick thighs, long thick scaled tail, swept-back horns, scale patches on hips, shoulders and thighs, slit pupils, long hair",
+      "vibes": "Lucoa/Tohru-style: lush, regal and inhuman",
+      "share": 50,
+      "evidence": "Danbooru dragon_girl 39k and dragon_horns 44k make dragon girls one of the biggest monster-girl tags (monster_girl 61k, wolf_girl 30k, orc 3.8k). Danbooru large_breasts has 1.58M posts. The Dragon Maid women most drawn as adults (Tohru 1.8k, Lucoa 1.3k) are curvy. Camilla (a curvy wyvern rider) won FEH CYL3."
+     },
+     {
+      "name": "Athletic dragon knight",
+      "look": "tall dragon woman with an athletic swordswoman build: toned abs, strong shoulders, long legs, curvy hips and chest, scales along forearms and shins, sharp horns, lashing tail, stern gaze",
+      "vibes": "Ch'en/Saria-style commander; fit and imposing",
+      "share": 30,
+      "evidence": "Ch'en (Arknights) 3.6k and Saria 2.0k on Danbooru, and Corrin (F) won FEH CYL7. Gacha dragon heroines are mostly drawn lean-athletic with curves."
+     },
+     {
+      "name": "Muscular dragon amazon",
+      "look": "towering dragon woman with heavy muscle: broad shoulders, big arms, defined abs, powerful thighs, full chest, thick armored scales, massive horns and tail",
+      "vibes": "raw draconic power; muscle-mommy crossover",
+      "share": 10,
+      "evidence": "The muscle-mommy trend and Danbooru muscular_female (24.7k) carry over to monster girls. This is a smaller share for dragons than for orcs (judgment)."
+     },
+     {
+      "name": "Slender elegant",
+      "look": "tall graceful dragon woman with a slender, long-limbed adult build: modest curves, narrow waist, long neck, delicate horns like a crown, fine iridescent scales, long elegant tail",
+      "vibes": "ethereal noble; Melusine-style beauty",
+      "share": 10,
+      "evidence": "Melusine (FGO, 2.2k Danbooru) and the elegant fairy-dragon look. Kept small and explicitly adult and tall: the popular petite dragon girls (Kanna, child-form Tiki) are childlike and excluded."
+     }
+    ],
+    "personalities": [
+     {
+      "name": "Haughty dragon noble",
+      "traits": "proud, condescending, possessive hoarder",
+      "pairsWith": "Voluptuous dragon, Slender elegant",
+      "share": 25,
+      "evidence": "The core dragon-girl trope: Tohru starts out disdaining humans and Ilulu starts as a villain. Danbooru smug has 22k posts. The weighting is my judgment that this is the defining dragon note."
+     },
+     {
+      "name": "Devoted obsessive",
+      "traits": "clingy, jealous, burns for you",
+      "pairsWith": "Voluptuous dragon, Athletic dragon knight",
+      "share": 20,
+      "evidence": "Tohru (devoted, jealous) and Kiyohime (2.9k Danbooru, a famously yandere dragon). Danbooru yandere has 7k posts."
+     },
+     {
+      "name": "Ancient teasing temptress",
+      "traits": "lazy, flirty, ancient, amused",
+      "pairsWith": "Voluptuous dragon",
+      "share": 20,
+      "evidence": "Lucoa: laid-back, mature, a teasing goddess, and widely drawn. Camilla (doting, menacing big sister) won FEH CYL3."
+     },
+     {
+      "name": "Conqueror villainess",
+      "traits": "cruel, scheming, regal, ambitious",
+      "pairsWith": "Voluptuous dragon, Slender elegant, Muscular dragon amazon",
+      "share": 20,
+      "evidence": "Villain and antagonist women poll very high. Edelgard won FEH CYL4 (4.0k Danbooru), Morgan placed 4th of all SSRs in a 49,773-voter FGO poll, Gullveig won CYL7, and Kafka (5.7k) and Arlecchino (3.8k) are top-drawn gacha villainesses."
+     },
+     {
+      "name": "Stern commander",
+      "traits": "strict, honorable, cold, driven",
+      "pairsWith": "Athletic dragon knight, Muscular dragon amazon",
+      "share": 15,
+      "evidence": "Ch'en and Saria (Arknights): stern, proud dragon officers who are among its most-drawn women."
+     }
+    ],
+    "notes": "Dragonkin women have the strongest evidence of the three. Dragon girls are a major anime/gacha category with poll winners (Tiki won FEH CYL6 with 39,705 votes against 20,855 for second place, and Corrin F won CYL7). The anime-dragon default is curvy, so voluptuous takes half and athletic-commander most of the rest. Personality skews proud and dangerous: haughty plus villainess takes 45%, and the yandere and temptress types are classic. Keep every dragon woman adult and tall; the childlike dragon girls popular on Danbooru (Kanna) are out of scope. Danbooru counts come from a tag-autocomplete snapshot (date uncertain), and the shares are my judgment scaled from them and from polls."
+   }
+  ],
+  "sources": [
+   "https://github.com/DominikDoom/a1111-sd-webui-tagcomplete (tags/e621.csv and danbooru.csv: tag post-count snapshots, date uncertain ~2023-24)",
+   "https://en.wikipedia.org/wiki/Muscle_mommy",
+   "https://themarysue.com/baldurs-gate-3-player-stats-studio-releases-four-month-data/?amp=1",
+   "https://game8.co/articles/latest/baldurs-gate-3s-shadowheart-most-romanced-gale-most-played-and-more-interesting-stats",
+   "https://opencritic.com/news/3804/minthara-is-the-least-popular-baldurs-gate-3-romance",
+   "https://esports.gg/news/gaming/new-research-highlights-womens-complex-attraction-to-sexy-video-game-characters",
+   "https://yeehaw-games.itch.io/yorna/devlog/57545/monster-girl-poll-results-for-yorna-v04",
+   "https://yeehaw-games.itch.io/yorna/devlog/126165/monster-girl-poll-for-yorna-v105-results",
+   "https://nintendoeverything.com/fire-emblem-heroes-choose-your-legends-round-6-results/",
+   "https://nintendo.fandom.com/wiki/Choose_Your_Legends",
+   "https://game8.co/games/fire-emblem-heroes/archives/403810",
+   "https://www.siliconera.com/fgo-popularity-poll-reveals-top-30-ssr-servants/",
+   "https://tvtropes.org/pmwiki/pmwiki.php/YMMV/MissKobayashisDragonMaid",
+   "https://www.fandomspot.com/monster-musume-waifus/",
+   "https://knowyourmeme.com/memes/loona-helluva-boss",
+   "https://knowyourmeme.com/memes/roxanne-wolf",
+   "https://www.pcgamesn.com/wow/bringing-world-warcrafts-female-orc-modern-age",
+   "https://knowyourmeme.com/memes/orc-city",
+   "https://www.analyticsinsight.net/photo/top-fan-favorite-characters-in-honkai-star-rail-2025"
+  ],
+  "summary": "Tag counts (e621 and Danbooru snapshots from the tagcomplete repo; direct site APIs were blocked) plus polls give a clear split. Female anthros (wolfkin) are dominated by curvy hourglass bodies: thick_thighs 484k, wide_hips 315k and curvy_figure 123k against muscular_female 50k and slim_female 2.5k. So wolfkin women should be about 55% curvy hourglass, 20% athletic, 15% muscular and 10% plush, with lanky at 0. Wolfkin women are worth keeping: canine women are among the most-drawn female anthros (Loona 22k, Renamon 27k), and canine monster girls won the Yorna polls by large margins. Orc women are a small art niche, carried entirely by the muscle-mommy trend (44M TikTok views, Karlach the #2 BG3 romance), so muscle mommy should be about 60%. Dragon girls are a major anime/gacha category (Danbooru dragon_girl 39k; Tiki and Corrin won FEH CYL women's divisions) and default to voluptuous (50%) or athletic commander (30%), always tall and adult. On personality, fan favorites in all three segments lean edgy: rude or smug bad girls (Loona), dominant predators, arrogant dragon nobles, yandere devotion and conqueror villainesses (Edelgard, Morgan, Kafka, Gullveig all top polls). These sit beside a smaller warm share (Karlach's big-hearted bruiser, the protective mom). The poll and tag evidence is real; the exact shares are my judgment scaled from it, not counted co-occurrence."
+ }
+]
