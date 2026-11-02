@@ -15,7 +15,7 @@ export const UNITS = {
     gear: 'an oversized, heavy two-handed greatsword',
     details: 'a scar across his muzzle',
     poses: {
-      splash: 'a wide stance, the greatsword held out to the side in one hand, the other fist thumping his chest, shouting with a grin',
+      splash: 'leaping down from above toward the viewer, greatsword raised overhead for a crushing blow, seen from a low angle',
       idle: 'standing tall with the greatsword resting on his shoulder',
       attack: 'a huge two-handed overhead chop down to the right',
       hurt: 'defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn',
@@ -35,7 +35,7 @@ export const UNITS = {
     gear: 'a longsword and a steel heater shield painted with a gold lion',
     details: 'a thin scar across his chin',
     poses: {
-      splash: 'the longsword planted point-down before him, both hands resting on the pommel, cape flowing',
+      splash: 'standing tall with the longsword planted point-down before him, both hands resting on the pommel, cape flowing, seen from a low heroic angle',
       idle: 'standing at attention, shield raised on his arm, sword held at his side',
       attack: 'a heavy downward cut over the top of his raised shield',
       hurt: 'bracing behind his shield as it takes a blow, one knee bent, a pauldron dented and the tabard torn',
@@ -55,7 +55,7 @@ export const UNITS = {
     gear: 'a crystal staff glowing with frost',
     details: 'a thin silver circlet, a beauty mark under one eye',
     poses: {
-      splash: 'facing the viewer, head tilted with a drowsy half-lidded gaze, one hand raised trailing a swirl of frost, the staff held loosely in the other',
+      splash: 'floating a little above the ground facing the viewer, hair and gown drifting upward, head tilted with a drowsy half-lidded gaze, one hand trailing a swirl of frost, the staff held loosely in the other',
       idle: 'standing with one hand on her hip, staff held loosely at her side',
       attack: 'casting a spell: one hand raised with ice shards forming and flying to the right, the staff held at her side',
       hurt: 'the gown torn at the side and one shoulder, holding the torn fabric up to cover herself, flustered, looking away',
@@ -75,7 +75,7 @@ export const UNITS = {
     gear: 'twin curved daggers',
     details: 'freckles across her nose, a red ribbon choker with a little bell',
     poses: {
-      splash: 'up on her toes, daggers spread wide to each side, cape flaring, tail curling, leaning toward the viewer with a cheeky grin',
+      splash: 'mid-leap through the air toward the viewer, daggers spread wide, cape flaring, tail curling',
       idle: 'standing on her toes with her weight on one hip, one dagger spinning on a fingertip',
       attack: 'a spinning double slash, body twisted, both daggers trailing arcs',
       hurt: 'knocked back onto one hand, a top strap snapped and the leggings torn, one arm across her chest to cover herself',
