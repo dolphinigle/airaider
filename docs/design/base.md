@@ -98,7 +98,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
 - **Smithy:** forging turns a material ticket into gear from the start, with no worker (D-0300). Detail: [quests.md](quests.md).
 - **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Detail: [mercs.md](mercs.md).
-- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** buying needs the Trader; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320). **Training Ground / Pit:** only the Trainee Job gains XP; the Trainer's output sets how much (D-0300). Quest-side detail: [quests.md](quests.md).
+- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground / Pit:** only the Trainee Job gains XP; the Trainer's output sets how much (D-0300). Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 
 ## Goods
@@ -237,7 +237,7 @@ None.
 15. Every building outside housing has exactly one relic slot, opened for all buildings by one upgrade; every room and cell has one, opened by its housing upgrade (D-0300).
 16. Any relic fits any relic slot (D-0300).
 17. A building theme changes only the Job's title, flavor, wanted traits and the relic Style wanted; skill, slot count and output are unchanged (D-0303, D-0308).
-18. The Smithy forges a material ticket into gear with no worker; buying at the Market needs a staffed Trader, and selling works without one (D-0300).
+18. The Smithy forges a material ticket into gear with no worker; the Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329).
 19. Goods never sell for gold; the Market sells them at a markup (D-0301, D-0305).
 20. Stock has no cap and goods never spoil (D-0301).
 21. Mercs start with no needs; a need opens only through research of its core building (D-0300, D-0307).

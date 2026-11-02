@@ -335,4 +335,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0326](D-0326-a-retreat-pressed-mid-fight-cuts-the-fight-at-that-second.md) | A Retreat pressed mid-fight cuts the fight at that second | accepted | designer | 2026-11-02 |
 | [D-0327](D-0327-v5-unit-art-is-a-fixed-set-one-sheet-per-race-gender-and-top.md) | v5 unit art is a fixed set: one sheet per race, gender and top skill plus foe sheets, made once and shipped | accepted | designer | 2026-11-02 |
 | [D-0328](D-0328-battle-skills-keep-combat-s-d-0298-attribute-effects-d-0325-.md) | Battle skills keep combat's D-0298 attribute effects; D-0325's universal attribute scale stays off battle | accepted | designer | 2026-11-02 |
+| [D-0329](D-0329-the-market-sells-a-small-stock-without-a-trader-premium-tick.md) | The Market sells a small stock without a Trader; premium tickets at the Trader are the late gold sink | accepted | designer | 2026-11-03 |
 <!-- index:end -->

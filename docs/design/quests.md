@@ -112,7 +112,8 @@ The card shows, before the pick (D-0305, D-0310):
 
 ## The Market
 
-- **The Market's Trader (Negotiation, max 1) is needed to buy;** selling always works, Trader or not (D-0300).
+- **Without a Trader the stall sells a small stock; the Trader (Negotiation, max 1) opens the full stall** and its premium tickets; selling always works, Trader or not (D-0300, D-0329).
+- **Premium tickets are the late gold sink** (D-0329): with a Trader at work the stall also sells Unknowns better than the week's wares at a higher price, more of them as the Market's tier rises.
 - **The stall sells every Unknown kind from the start, and goods,** at a markup (D-0300, D-0305). It restocks weekly with about seven wares (D-0320).
 - **The Trader's output raises the wares' quality, never lowers the price** (D-0300).
 - **A bought ticket costs more than its expected sale,** so buying and selling never loops gold. Sketch: buy at 2 × value (D-0300, D-0305).
@@ -162,6 +163,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **Drops that don't fit:** an Unknown that overdraws the budget left falls to 1★, else that slot pays gold; a plain goods drop is whole units of a good that fit its share, 20% of the medium's budget at the quest's level whatever the difficulty (E-0039 round 5: at 20% of its own budget, hard's three bulk bundles ate its gold and twice paid less than the medium). The wanted drop counts as one of the quest's drops. Claude's reading (build).
 - **Targeting detail:** the wanted drop is the named good's bundle, else one Unknown of a ticked kind, on a random quest it fits in; ticked kinds weigh ×3 in the other drops' kind roll, and ticked gold only tilts toward gold; a board rolled while the War Room is below T2 ignores the setting. Claude's reading (build).
 - **Check odds below level:** the level term is signed (a skill below the quest level lowers the odds); a tie for the best merc goes to squad order. A shrink comes off the banked gold first, then the gold still on the line (later fights first), so a check just before a Retreat is not free (E-0039 round 4). A check's drop banks unless the check fails the quest. Claude's reading (build).
+- **Small stock and premium tickets (D-0329):** without a Trader, 2 of the week's wares, the plain 1★ recruit Stranger and the always-stocked goods at the smallest bundle (5); with one, everything plus premium tickets: 1 per Market tier, dropped at the roster's top level with the floor star a row or two up, at about 3–5× value (sketch). Claude's reading.
 - **Market stall:** wares appear once the Market is built; selling works from the Market and Unknowns screens with or without it. Claude's reading (build).
 
 ## Core gaps
@@ -199,6 +201,6 @@ None.
 25. A forge rolls exactly one outcome (as is, +1 mod, one mod +½★, one mod −½★) and never destroys the piece; no mod exceeds 5★ (D-0304).
 26. A gear mod adds a decimal to its skill's effective level, read unrounded, and every identified material has at least 1 mod (D-0304).
 27. Forged gear cannot be sold; identified materials can (D-0304).
-28. Buying at the Market needs a Trader in its Job; selling works without one; higher Trader output raises the wares' mean star, never lowers a price (D-0300).
+28. Without a Trader the Market sells a small stock; a Trader opens the full stall and premium tickets; selling works without one; higher Trader output raises the wares' mean star, never lowers a price (D-0300, D-0329).
 29. The Market sells every Unknown kind and goods; a bought Unknown always costs more than its sale value (D-0300, D-0305).
 30. Goods, forged gear, mercs and recruit Strangers never sell for gold (D-0301, D-0304).
