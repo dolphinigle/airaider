@@ -68,7 +68,7 @@ pre { white-space: pre-wrap; font: 400 12px/1.45 var(--mono); background: var(--
 <div class="wrap">
   <header>
     <h1>Unit art specs</h1>
-    <p>The full spec for every sheet in the set, at the level of the four reviewed samples: look, colors, clothes, expression and all seven poses, with the whole prompt each sheet will be generated from. ${data.filter(d => d.kind !== 'foe').length} units and ${data.filter(d => d.kind === 'foe').length} foes. No images yet.</p>
+    <p>The full spec for every sheet in the set, at the level of the four reviewed samples: look, colors, clothes, expression and all seven poses, with the whole prompt each sheet will be generated from. Every sheet has a body type (Bara, Hunk, Curvy hourglass…) and an archetype (hot-blooded himbo, cool kuudere…); the archetype goes into the prompt's personality line. ${data.filter(d => d.kind !== 'foe').length} units and ${data.filter(d => d.kind === 'foe').length} foes. No images yet.</p>
   </header>
   <div class="bar" role="region" aria-label="Filters">
     <div class="group"><b>Race</b>${['all', ...races].map(r => `<button class="f" data-k="race" data-v="${r}" aria-pressed="${r === 'all'}">${r}</button>`).join('')}</div>
@@ -87,8 +87,8 @@ const row = (k, v) => v ? '<dt>' + k + '</dt><dd>' + esc(cap(v)) + '</dd>' : '';
 function card(d) {
   const P = d.poses, sw = d.colors.map(c => '<span class="swatch"><i style="background:' + esc(c[1]) + '"></i>' + esc(c[0]) + '</span>').join('');
   return '<article class="k-' + d.kind + '"><h2>' + esc(d.name) + '</h2>'
-    + '<div class="chips"><span class="chip">' + esc(d.race) + '</span><span class="chip">' + esc(d.gender) + '</span><span class="chip sk">' + esc(d.skill) + '</span>' + (d.archetype ? '<span class="chip">' + esc(d.archetype) + '</span>' : '') + (d.persona ? '<span class="chip">' + esc(d.persona) + '</span>' : '') + '</div>'
-    + '<div><h3>Look</h3><dl>' + row('Build', d.body) + row('Face', d.face) + row('Personality', d.personality) + row('Expression', d.expression)
+    + '<div class="chips"><span class="chip">' + esc(d.race) + '</span><span class="chip">' + esc(d.gender) + '</span><span class="chip sk">' + esc(d.skill) + '</span>'  + '</div>'
+    + '<div><h3>Look</h3><dl>' + row('Body type', d.archetype) + row('Archetype', d.persona) + row('Build', d.body) + row('Face', d.face) + row('Personality', d.personality) + row('Expression', d.expression)
     + '<dt>Colors</dt><dd><span class="swatches">' + sw + '</span></dd>' + row('Clothes', d.clothes) + row('Carries', d.gear) + row('Details', d.details) + '</dl></div>'
     + '<div><h3>Poses</h3><dl>' + row('Splash', P.splash) + row('Idle', P.idle) + '<dt>Walk</dt><dd>Mid-stride to the right (same for everyone)</dd>' + row('Attack', P.attack) + row('Hurt', P.hurt) + row('Celebrate', P.cheer) + row(d.kind === 'foe' ? 'Sixth' : 'Work', P.work) + '</dl></div>'
     + '<details><summary>The whole prompt for this sheet</summary><pre>' + esc(d.prompt) + '</pre></details></article>';
