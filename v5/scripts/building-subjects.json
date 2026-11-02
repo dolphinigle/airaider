@@ -1,0 +1,307 @@
+{
+  "_": "Per-building subject for scripts/gen-building-sheets.mjs (D-0317; prompt structure from E-0036 run 3). subject: what the room is. anchors: the main pieces and where they sit, kept in all four panels. t1-t4: one beat per tier, by the ledger's material guide (wood; planks and stone; iron; steel and glass) and the card's upgrades.",
+  "Library": {
+    "subject": "the Library, where a mercenary company keeps its records and lore.",
+    "anchors": "the bookshelves along the top wall, the writing desk in the center, the reading table bottom left",
+    "t1": "a humble rough-timber hut on a packed dirt floor: one small shelf of scrolls, a plank writing desk with a candle, a crate of loose papers.",
+    "t2": "plank walls and a plank floor: two bookshelves, oil lamps on the walls, a writing desk with quills, a reading bench.",
+    "t3": "stone walls and a flagstone floor: tall bookshelves full of books, copying desks stacked with parchment, a reading table on a rug.",
+    "t4": "a grand library with carved stone walls and a polished tiled floor: towering shelves of bound tomes, a great lectern with a heavy ledger, inkwells and brass lamps, stained-glass light on the floor."
+  },
+  "Colosseum": {
+    "subject": "the Colosseum, an arena where the company's captives fight for show.",
+    "anchors": "the fighting ring in the center, the stands along the top wall, the weapon rack bottom left",
+    "t1": "a walled dirt yard: a fighting ring marked by stakes and rope, one log bench for watchers, a water bucket.",
+    "t2": "plank fences around a sand ring, wooden stands, a cutman's corner with a stool and a basket of bandages.",
+    "t3": "stone walls: tiered stone stands with banners, a raked sand arena, racks of wooden practice swords and shields, an iron gate.",
+    "t4": "a grand arena of carved stone: an honor box under silk awnings, a raked sand floor, a heavy steel beast gate, gleaming weapon racks, golden braziers."
+  },
+  "Salon": {
+    "subject": "the Salon, where a mercenary company's courtier entertains guests with games and wine.",
+    "anchors": "the gaming tables in the middle, the sideboard along the top wall, the sofas bottom left",
+    "t1": "a humble rough-timber room on a packed dirt floor: one plank table with dice, two stools, a candle.",
+    "t2": "plank walls and a plank floor with a woven rug: two gaming tables with cards and board games, padded chairs, a lamp.",
+    "t3": "stone walls and a flagstone floor with rugs: gaming tables, a sideboard of wine bottles and goblets, cushioned sofas, curtains.",
+    "t4": "an elegant salon with silk-hung walls and a polished floor: gilded gaming tables, a banquet table laid with a feast, velvet sofas, crystal glassware, warm candlelight."
+  },
+  "Armory": {
+    "subject": "the Armory, where a mercenary company's quartermaster keeps its weapons and armor.",
+    "anchors": "the weapon racks along the top wall, the armor stands along the right wall, the repair bench in the center",
+    "t1": "a humble timber shed on a dirt floor: a few spears on a rough rack, a crate of shields, a whetting bench.",
+    "t2": "plank walls and a plank floor: racks of swords and spears, two armor stands with leather armor, a bench with an oil jug and rags.",
+    "t3": "stone walls and a flagstone floor: full racks of iron swords, axes and halberds, armor stands in chainmail, shelves of helmets, a scrubbing tub.",
+    "t4": "a polished stone hall: gleaming steel weapons on ornate racks, suits of plate armor on stands, a fitting bench of belts, buckles and clasps, banners."
+  },
+  "Museum": {
+    "subject": "the Museum, where a mercenary company displays the trophies of its history.",
+    "anchors": "the display plinths in the middle, the wall trophies along the top wall, the curator's desk bottom right",
+    "t1": "a humble rough-timber room on a dirt floor: a few trophies on crates, a broken shield, an old banner, a monster skull.",
+    "t2": "plank walls and a plank floor: trophies on wooden plinths draped in white linen, a banner on the wall, a small desk.",
+    "t3": "stone walls and a flagstone floor: shelves of specimen jars, mounted monster skulls, maps on the walls, a giant monster skull on a plinth.",
+    "t4": "a grand marble museum: glass display cases of relics and crowns, a great monster skeleton in the center, velvet rope barriers, polished floor."
+  },
+  "Garden": {
+    "subject": "the Garden, a walled ornamental garden tended by the company's gardener.",
+    "anchors": "the flower beds along the walls, the water feature in the center, the bench bottom left",
+    "t1": "a walled plot of packed earth: a few scraggly flower beds, a wooden bucket, a log bench.",
+    "t2": "plank-edged flower beds, a gravel path, a wooden water channel running to a small stone well in the center.",
+    "t3": "stone walls and flagstone paths: lush beds of flowers and shrubs, trimmed hedges, a stone fountain in the center, a compost bin.",
+    "t4": "a grand ornamental garden: a marble fountain with sparkling water, topiaries, blooming exotic flowers, a small glass greenhouse, a carved stone bench under a vine pergola."
+  },
+  "Zoo": {
+    "subject": "the Zoo, a menagerie of enclosures kept by the company's keeper, shown empty.",
+    "anchors": "the enclosures along the top wall, the feed trough in the center, the keeper's shed bottom right",
+    "t1": "a walled dirt yard: one stick-fenced pen with a hay pile, a water trough.",
+    "t2": "plank fences: two grassy pens with hay, a cart of vegetables, a wooden trough, a keeper's shed.",
+    "t3": "stone walls: iron-barred enclosures with trees and rocks inside, a butcher's block with meat on hooks, a raised viewing walkway.",
+    "t4": "a grand menagerie: steel-and-glass cages, a pond enclosure, a stone viewing pavilion, ornate iron fences, flower beds."
+  },
+  "Guild Hall": {
+    "subject": "the Guild Hall, where a mercenary company's steward receives patrons and holds council.",
+    "anchors": "the long council table in the center, the steward's chair at the top of the table, the hearth top left",
+    "t1": "a humble rough-timber hut on a dirt floor: a plank table with stools, a company banner nailed to the wall, a lantern.",
+    "t2": "plank walls and a plank floor with a woven carpet: a long table with benches, a chest of records, banners.",
+    "t3": "stone walls and a flagstone floor: a long oak table with high-backed chairs, a stone hearth, a sideboard of ale barrels and tankards, shields on the walls.",
+    "t4": "a grand hall with carved stone walls and rich carpets: a carved council table with a throne-like chair, silver bowls of sweets, glass goblets, tapestries, stained-glass light."
+  },
+  "Farm": {
+    "subject": "the Farm, a walled field where a mercenary company grows its crops.",
+    "anchors": "the crop rows across the middle, the tool shed top left, the water trough bottom right",
+    "t1": "a stick-fenced plot of tilled soil: a few rows of cabbages and carrots, a patch of flax, a hoe, a basket, a bucket.",
+    "t2": "plank fences: rows of vegetables, golden wheat, flowers, a small fruit tree, a wooden tool shed, a rain barrel and an irrigation ditch.",
+    "t3": "stone walls: neat raised beds, an orchard row, a compost heap, a stone trough feeding water channels, a scarecrow.",
+    "t4": "a rich estate farm: lush crops, fruit trees heavy with fruit, stone-lined channels of clear water, a glass cold frame, sacks of fertilizer, an iron-wheeled cart."
+  },
+  "Pasture": {
+    "subject": "the Pasture, the walled pens where a mercenary company keeps its herds, shown empty.",
+    "anchors": "the pens in the middle, the barn top left, the troughs bottom right",
+    "t1": "a stick-fenced grassy paddock: a hay pile, a milk pail, a water trough.",
+    "t2": "plank fences and a plank barn: fenced pens, hides drying on a rack, a butcher's block, feed buckets.",
+    "t3": "stone walls and a stone barn: a shearing bench with wool bales, beehives, a manure pile, stone troughs.",
+    "t4": "a grand ranch: big iron-banded beast pens, a salt lick block, a glowing holy standing stone, milk churns and honey pots, steel-rimmed troughs."
+  },
+  "Hunter's Lodge": {
+    "subject": "the Hunter's Lodge, where a mercenary company's hunters bring back game, fish and herbs.",
+    "anchors": "the drying rack top left, the skinning table in the center, the gear wall along the top wall",
+    "t1": "a humble timber lean-to on a dirt floor: herb bundles drying, a bow and quiver on a peg, a skinning stump, a basket.",
+    "t2": "plank walls and a plank floor: racks of drying hides, hanging meat and fish, coils of rope snares, a skinning table, a fish barrel.",
+    "t3": "stone walls and a flagstone floor: a full gear wall of belts, knives and bows, a smoking rack, stacked furs, iron cage traps.",
+    "t4": "a grand hunting lodge: mounted antlers over a stone hearth, steel cage traps, fine bows on display, shelves of herbs in glass jars, a smokehouse corner."
+  },
+  "Work Yard": {
+    "subject": "the Work Yard, where a mercenary company's laborers chop wood, draw water and dig sand.",
+    "anchors": "the woodpile top left, the chopping block in the center, the well bottom right",
+    "t1": "a walled dirt yard: a chopping stump with an axe, a small pile of logs, a well with a bucket.",
+    "t2": "plank fences: stacked firewood, a sawhorse, a wooden well with a winch, a rack of work boots.",
+    "t3": "stone walls: big log stacks, a sand pit with sieves, iron axes and saws on a tool wall, a stone well.",
+    "t4": "a busy lumber yard: neatly stacked lumber, a steel sawing frame, a stone cistern with a pump, sand bins, hobnailed boots on a rack, a wooden crane."
+  },
+  "Mine": {
+    "subject": "the Mine, the pithead where a mercenary company digs coal, stone, ore and gems.",
+    "anchors": "the shaft entrance top middle, the ore carts in the center, the sorting table bottom left",
+    "t1": "a walled dirt pit with a timber frame: a hole with a rope ladder, a pickaxe, a pile of coal.",
+    "t2": "plank shoring and walls: oil lamps on posts, a wooden cart on rails, piles of coal and cut stone.",
+    "t3": "a stone-walled pithead: iron-banded ore carts on rails, a sorting table, iron picks on a rack, piles of rust-red ore.",
+    "t4": "a grand mine works: a steel winch tower over the shaft, bright lanterns, carts of sparkling gems, steel drills, stone ore bins."
+  },
+  "Workshop": {
+    "subject": "the Workshop, where a mercenary company's carpenter makes woodenware, rope, planks and pottery.",
+    "anchors": "the workbench in the center, the lumber rack along the top wall, the potter's corner bottom right",
+    "t1": "a humble timber shed on a dirt floor: a plank workbench with a hand saw and mallet, a few wooden bowls and spoons, wood shavings.",
+    "t2": "plank walls and a plank floor: a big workbench, stacked planks, coils of rope, game boards and dice, parchment drying, blueprints pinned up.",
+    "t3": "stone walls and a flagstone floor: a pottery wheel and a clay tub, shelves of pots, wooden practice swords on a rack, iron tools on a pegboard.",
+    "t4": "a master's workshop: a steel lathe, fine tools, a brick kiln, salt barrels, neat shelves of finished goods."
+  },
+  "Tailor": {
+    "subject": "the Tailor, where a mercenary company's tailor weaves cloth and sews clothes, boots and leather.",
+    "anchors": "the loom top left, the cutting table in the center, the mannequins along the right wall",
+    "t1": "a humble timber room on a dirt floor: a simple hand loom, a basket of flax, a bolt of plain linen, a stool.",
+    "t2": "plank walls and a plank floor: a loom, a cutting table with shears and paper patterns, tanned leather hides, plain tunics, boots and rolled bandages.",
+    "t3": "stone walls and a flagstone floor: a fulling tub, mannequins wearing cloaks, a rack of belts and buckles, shelves of colored cloth bolts.",
+    "t4": "an elegant atelier with a polished floor: mannequins in fine embroidered clothes, fine boots on display, a steel sewing frame, silk and velvet bolts, a tall mirror."
+  },
+  "Smithy": {
+    "subject": "the Smithy, where a mercenary company forges its gear.",
+    "anchors": "the forge top right, the anvil in the center, the workbench bottom left, the weapon racks along the top wall",
+    "t1": "a humble timber lean-to on a dirt floor: a stone fire pit for a forge, an anvil on a tree stump, a bucket of water, a few scraps of iron.",
+    "t2": "plank walls and a stone floor: a small brick forge, the anvil on a stump, a quenching trough, a wooden workbench with tongs and hammers, one weapon rack.",
+    "t3": "stone walls and a flagstone floor: a big coal forge with leather bellows, an iron anvil on a block, a stone trough, a full workbench, racks of swords, spears and shields, a coal bin.",
+    "t4": "a master's forge with polished stone walls and floor: a great forge blazing with magical orange fire runes, a huge steel anvil, a trough of glowing blue water, a workbench of fine steel tools and glassware, gleaming racks of ornate weapons and armor on stands."
+  },
+  "Alchemy Lab": {
+    "subject": "the Alchemy Lab, where a mercenary company's alchemist brews oils, soaps, salves and potions.",
+    "anchors": "the brewing cauldron in the center, the ingredient shelves along the top wall, the worktable bottom left",
+    "t1": "a humble timber shed on a dirt floor: a clay pot over a small fire, jugs of oil, a table with a mortar and pestle.",
+    "t2": "plank walls and a plank floor: a copper cauldron, soap bars drying, jars of salve, a water barrel, hanging herb bundles.",
+    "t3": "stone walls and a flagstone floor: a coal-fired still with copper coils, shelves of bottled spirits and bubbling potions, a stone worktable.",
+    "t4": "a grand alchemy lab: glass alembics and flasks glowing with colored liquids, vats of rich dyes and ink, crystal bottles of liqueur, brass instruments."
+  },
+  "Kitchen": {
+    "subject": "the Kitchen, where a mercenary company's cook makes its food and drink.",
+    "anchors": "the oven top right, the prep table in the center, the pantry shelves along the left wall",
+    "t1": "a humble timber hut on a dirt floor: a fire pit with a pot of gruel, a plank prep table, a fruit press, a few sacks.",
+    "t2": "plank walls and a plank floor: a stone hearth with stacked firewood, a juice press, a prep table of vegetables, barrels.",
+    "t3": "stone walls and a flagstone floor: a bread oven, iron pots on a range, cheese wheels on shelves, beer and wine casks, tea tins.",
+    "t4": "a grand kitchen: a great range of copper and iron pots, a frosted ice-cellar hatch glowing pale blue, a table laden with a roast feast, cakes and sweets."
+  },
+  "Icehouse": {
+    "subject": "the Icehouse, where a mercenary company's frostbinder distills frost essence.",
+    "anchors": "the frost altar in the center, the ice blocks along the top wall, the storage chests bottom right",
+    "t1": "a humble timber hut on a dirt floor: a block of ice on straw, a stone basin holding a small frost crystal, a cold blue glow.",
+    "t2": "plank walls and a plank floor: stacked ice blocks on straw, a rune-carved basin with a frost crystal, shelves of frosted jars.",
+    "t3": "frosted stone walls and a flagstone floor: a frost altar with a floating blue crystal, ice blocks, iron-bound chests of frost essence.",
+    "t4": "a crystalline frost sanctum: glassy ice pillars, a big glowing frost crystal hovering over a carved altar, snowflake runes on the floor, glass vials of frost essence."
+  },
+  "Shrine": {
+    "subject": "the Shrine, where a mercenary company's priest gathers holy essence.",
+    "anchors": "the altar top middle, the pews in the middle, the candles along the side walls",
+    "t1": "a humble timber hut on a dirt floor: a simple wooden altar with a candle and a carved holy symbol, a straw prayer mat.",
+    "t2": "plank walls and a plank floor: a stone altar, two wooden pews, candle stands, a bowl of holy water.",
+    "t3": "stone walls and a flagstone floor: a carved altar under a golden sunburst, rows of pews, candelabras, white banners.",
+    "t4": "a radiant chapel with a marble floor: a golden altar glowing with holy light, pools of stained-glass light, vials of shining holy essence."
+  },
+  "Ritual Site": {
+    "subject": "the Ritual Site, where a mercenary company's occultist draws out dark essence.",
+    "anchors": "the ritual circle in the center, the altar top middle, the shelves along the left wall",
+    "t1": "a walled dirt yard: a circle scratched into the dirt ringed with black candles, a crude stone altar.",
+    "t2": "plank walls: a painted ritual circle, a stone altar with a dark candle, shelves of skulls and jars.",
+    "t3": "stone walls and a flagstone floor: a carved circle glowing faint purple, an obsidian altar, iron braziers with green flames, chains on the walls.",
+    "t4": "a sinister sanctum: a glowing purple summoning circle of runes, an obsidian altar with a floating dark orb, glass vials of black essence, bone ornaments."
+  },
+  "Pyre": {
+    "subject": "the Pyre, where a mercenary company's pyromancer draws fire essence from the flames.",
+    "anchors": "the fire pit in the center, the fuel stacks along the top wall, the collection bench bottom left",
+    "t1": "a walled dirt yard: a ring of stones around a fire, a stack of logs, a clay jar.",
+    "t2": "plank walls: a stone fire pit with roaring flames, stacked firewood, a bench of clay jars, ash buckets.",
+    "t3": "stone walls and a flagstone floor: a brick furnace altar with iron grates, rune-carved floor, braziers, iron-bound jars of fire essence.",
+    "t4": "a blazing fire temple: a great obsidian pyre of swirling magical flames, glowing fire runes, glass vials of liquid fire, golden braziers."
+  },
+  "Laboratory": {
+    "subject": "the Laboratory, where a mercenary company's artificer captures lightning essence.",
+    "anchors": "the lightning coil in the center, the workbench bottom left, the jars along the top wall",
+    "t1": "a humble timber hut on a dirt floor: a copper rod on a post, a crate of jars, a plank bench with wires.",
+    "t2": "plank walls and a plank floor: a copper coil crackling with small sparks, a workbench of gears and wires, a rack of jars.",
+    "t3": "stone walls and a flagstone floor: a big iron coil crackling with lightning, jars of glowing lightning, iron machinery.",
+    "t4": "a grand arcane laboratory: a towering steel coil arcing blue lightning, glass tubes and brass dials, glowing vials of lightning essence, sacks of fertilizer."
+  },
+  "Bathhouse": {
+    "subject": "the Bathhouse, where a mercenary company washes and gets groomed.",
+    "anchors": "the bath in the center, the water heater top left, the barber corner bottom right",
+    "t1": "a humble timber hut on a dirt floor: a wooden tub, a fire with a pot of hot water, a bucket, a stack of firewood.",
+    "t2": "plank walls and a plank floor: two wooden tubs, a coal stove heating water, soap bars, folded clothes on a bench.",
+    "t3": "stone walls and a flagstone floor: a stone bath pool with floating herbs, a barber chair with iron razors and a mirror, cloaks on pegs.",
+    "t4": "a luxurious spa: a steaming marble pool, a steam room corner, bowls of bath salts, glass bottles of hair dye, a gilded barber chair, potted plants."
+  },
+  "Mess Hall": {
+    "subject": "the Mess Hall, where a mercenary company eats.",
+    "anchors": "the cooking hearth top left, the food counter along the top wall, the dining tables in the middle",
+    "t1": "a humble rough-timber hut on a packed dirt floor: a campfire ring with a hanging pot, one plank trestle table with log stools, a few sacks.",
+    "t2": "plank walls and a plank floor: a small stone hearth, a wooden food counter, two long tables with benches, barrels and grain sacks.",
+    "t3": "stone walls and a flagstone floor: a big stone hearth with iron pots, a stocked counter, three long tables with red runners, banners on the walls, shelves of crockery.",
+    "t4": "a grand hall with polished tiled floor and carved stone walls: a great hearth with copper cookware, a buffet counter laden with a feast, three long tables with white cloths, candelabras and silver platters, rugs and stained-glass light on the floor."
+  },
+  "Tavern": {
+    "subject": "the Tavern, where a mercenary company drinks.",
+    "anchors": "the bar counter along the top wall, the kegs top right, the tables in the middle",
+    "t1": "a humble rough-timber hut on a dirt floor: a plank laid on two barrels as a bar, a water barrel, wooden cups, two stools.",
+    "t2": "plank walls and a plank floor: a wooden bar with milk jugs and juice pitchers, wooden mugs, tables with benches.",
+    "t3": "stone walls and a flagstone floor: a long bar with beer kegs and wine racks, a tea kettle, round tables, lanterns.",
+    "t4": "a grand tavern: a polished bar with crystal glassware and liqueur bottles, an ice chest of frosty drinks, carved booths, warm golden light."
+  },
+  "Laundry": {
+    "subject": "the Laundry, where a mercenary company's clothes are washed, mended and kept.",
+    "anchors": "the wash tubs top left, the drying lines across the middle, the folding table bottom right",
+    "t1": "a humble timber hut on a dirt floor: a wooden wash tub with a washboard, a line of linen sheets, a basket.",
+    "t2": "plank walls and a plank floor: wash tubs by a water pump, drying lines of tunics, a row of boots, a folding table.",
+    "t3": "stone walls and a flagstone floor: a stone washing basin, barrels of soap, cloaks and belts on racks, shelves of folded clothes.",
+    "t4": "an elegant wardrobe room: racks of fine clothes, polished boots, a glass case of jewelry, a pressing iron, tall mirrors."
+  },
+  "Infirmary": {
+    "subject": "the Infirmary, where a mercenary company's doctor heals the wounded.",
+    "anchors": "the beds along the left wall, the medicine shelves along the top wall, the treatment table in the center",
+    "t1": "a humble timber hut on a dirt floor: two straw pallets, hanging herb bundles, a basin, a mortar and pestle.",
+    "t2": "plank walls and a plank floor: wooden cots, rolls of bandages, jars of salve, wooden splints.",
+    "t3": "stone walls and a flagstone floor: cots with linen, an iron surgery table with tools, shelves of potions and spirit bottles.",
+    "t4": "a gleaming hospital ward: steel beds with white sheets, glass medicine cabinets, a glowing font of holy water, steel prosthetic limbs on a stand."
+  },
+  "Common Room": {
+    "subject": "the Common Room, where a mercenary company relaxes and is entertained.",
+    "anchors": "the stage top middle, the tables in the middle, the lounge corner bottom left",
+    "t1": "a humble timber hut on a dirt floor: a log stage, stools around a fire, a lute leaning on the wall.",
+    "t2": "plank walls and a plank floor: a small stage, tables with dice and card games, a curtained den with cushions.",
+    "t3": "stone walls and a flagstone floor: a bigger stage, game tables, a roped brawling cage in a corner with a basket of bandages.",
+    "t4": "a grand theatre hall: a velvet-curtained stage with costumes, floating orbs of crackling magic lightning, plush seats, gold trim."
+  },
+  "Dormitory": {
+    "subject": "the Dormitory, where a mercenary company sleeps.",
+    "anchors": "the rows of beds along the side walls, the aisle down the middle, the chests at the bed ends",
+    "t1": "a humble timber bunkhouse on a dirt floor: four straw beds, a lantern, a few sacks.",
+    "t2": "plank walls and a plank floor: six wooden beds with blankets, footlockers, a small shelf with a keepsake by each bed.",
+    "t3": "stone walls and a flagstone floor: ten beds in curtained cubicles, chests, rugs.",
+    "t4": "a fine barracks with a polished floor: many curtained beds with good linen, carved chests, a lit keepsake niche at each bed, rugs and lamps."
+  },
+  "Captive Quarters": {
+    "subject": "the Captive Quarters, the cells where a mercenary company holds its captives, shown empty.",
+    "anchors": "the row of cells along the top wall, the corridor in the middle, the guard desk bottom right",
+    "t1": "a humble timber shed on a dirt floor: two wooden-barred pens with straw, a guard stool.",
+    "t2": "plank walls and a plank floor: a row of wooden-barred cells with straw, a small shelf in each cell, a key ring on a peg.",
+    "t3": "stone walls and a flagstone floor: a long row of iron-barred cells with straw pallets and buckets, a guard desk with a lamp.",
+    "t4": "a stone cell block: many steel-barred cells with cots and blankets, a lit shelf in each cell, a guard desk with a ledger."
+  },
+  "Captives' Yard": {
+    "subject": "the Captives' Yard, where a mercenary company's captives are fed, washed and kept.",
+    "anchors": "the water trough along the top wall, the eating table in the center, the washing corner bottom right",
+    "t1": "a walled dirt yard: a water trough, a bucket, a patch of straw.",
+    "t2": "plank fences: a pot of gruel on a fire, a bench of folded clothes, herb bundles, a washbasin with soap and bandages.",
+    "t3": "stone walls: a long table with bread, juice and wooden bowls, a yard bath tub, a pile of boots.",
+    "t4": "a paved yard with stone walls: tables of meals and cheese, beer mugs, a game board, cloaks on pegs, a shelf of potions."
+  },
+  "Torture Chamber": {
+    "subject": "the Torture Chamber, where a mercenary company breaks its captives' will, drawn in a cartoonish fantasy style.",
+    "anchors": "the restraint post in the center, the shackles along the top wall, the brazier top right",
+    "t1": "a humble timber room on a dirt floor: a wooden post with ropes, a stool, a whip on a peg.",
+    "t2": "plank walls and a plank floor: coils of rope, leather straps, a wooden stock, hooks on the walls.",
+    "t3": "stone walls and a flagstone floor: an iron cage, iron tools on a rack, chains and shackles on the wall, a glowing brazier.",
+    "t4": "a dark dungeon: a hanging steel cage, a glowing dark rune circle on the floor, steel instruments on a rack, a barred beast pit."
+  },
+  "War Room": {
+    "subject": "the War Room, where a mercenary company plans its quests.",
+    "anchors": "the map table in the center, the quest board along the top wall, the chest bottom right",
+    "t1": "a humble timber hut on a dirt floor: a plank table with a rough map, a board of pinned notices, a lantern.",
+    "t2": "plank walls and a plank floor: a big map table with markers, a full quest board, a chest of coins.",
+    "t3": "stone walls and a flagstone floor: a carved map table with miniature figures, a wall of maps and notices, banners, an iron chest.",
+    "t4": "a grand war room: a huge relief map table with golden figures, a wall of maps, captured banners, stands of relics, gilded chests of gold."
+  },
+  "Inn": {
+    "subject": "the Inn, where a mercenary company houses travelers and signs up recruits.",
+    "anchors": "the hearth top left, the recruiting table in the center, the guest beds along the right wall",
+    "t1": "a humble rough-timber hut on a dirt floor: a log fire, a plank table with two stools, a straw bed in the corner.",
+    "t2": "plank walls and a plank floor: a stone hearth with firewood, tables with benches, a sign-up table with a ledger and coin purse, two plain beds.",
+    "t3": "stone walls and a flagstone floor: kegs of ale and tankards on a counter, cozy booths, guest beds behind a partition.",
+    "t4": "a grand inn: a carved hearth, a table laid with a feast, canopy beds behind a carved screen, rugs and warm lamps."
+  },
+  "Training Ground": {
+    "subject": "the Training Ground, where a mercenary company drills its fighters.",
+    "anchors": "the training dummies along the top wall, the sparring ring in the center, the weapon rack along the left wall",
+    "t1": "a walled dirt yard: two straw dummies on posts, a balance log, a water barrel.",
+    "t2": "plank fences: dummies, a sparring circle, a rack of staves, a bench with training manuals.",
+    "t3": "stone walls: a sand sparring ring, racks of wooden practice swords and shields, archery targets, wooden pells.",
+    "t4": "a grand drill yard: steel practice dummies, a polished rack of steel blades, an obstacle course, banners."
+  },
+  "Training Pit": {
+    "subject": "the Training Pit, where a mercenary company trains its captives to fight.",
+    "anchors": "the fighting pit in the center, the cages along the top wall, the gear rack along the left wall",
+    "t1": "a walled dirt yard: a dug pit behind a rope barrier, a straw dummy.",
+    "t2": "plank walls: a pit with wooden sides, climbing ropes hanging from a frame, a dummy.",
+    "t3": "stone walls: an iron fighting cage over the pit, chains, a rack of crude weapons, torches.",
+    "t4": "a grim arena pit: a big steel cage, a heavy barred beast gate, steel posts, blazing torches."
+  },
+  "Market": {
+    "subject": "the Market, where a mercenary company's trader buys and sells.",
+    "anchors": "the stalls along the side walls, the trader's counter in the center, the crates along the top wall",
+    "t1": "a walled dirt yard: a plank stall with a few sacks and crates, a coin box.",
+    "t2": "plank walls: stalls under bright linen awnings, baskets of goods, barrels.",
+    "t3": "stone walls and a flagstone floor: a counter with iron scales and weights, stocked stalls, bolts of cloth, sacks of grain, crates of tools.",
+    "t4": "a rich bazaar: glass display cases of relics and jewels, gilded scales, silk awnings, chests of coin."
+  }
+}

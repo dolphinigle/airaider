@@ -6,9 +6,10 @@ import { useState } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { buildCost, buildable, costText, idleUnits, shortOf } from '../../engine/index';
-import { buildingImg, byId, findChoice, goodIcon, r1, unitById } from '../look';
+import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
+import { BuildingArt } from './kit';
 import type { ScreenProps } from './props';
 
 const DOORS: [string, string, string][] = [
@@ -19,14 +20,13 @@ const DOORS: [string, string, string][] = [
 function Tile({ s, b, cs, send }: { s: GameState; b: BuildingState } & Pick<ScreenProps, 'cs' | 'send'>) {
   const away = new Set(s.quest.plan.squad);
   const door = b.name === 'Dormitory' ? byId(cs, 'dorm') : b.name === 'Captive Quarters' ? byId(cs, 'cells') : findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
-  const img = buildingImg(b.name, b.tier);
   const workers = b.jobs.flatMap(j => j.workers), open = b.jobs.reduce((a, j) => a + Math.max(0, j.slots - j.workers.length), 0);
   const idle = b.jobs.length > 0 && !workers.some(w => !away.has(w));
   const rooms = b.rooms.length ? `${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
   const jobNames = (JOBS[b.name] ?? []).map(j => j.name).join(', ');
   return (
     <button type="button" className={`tile${idle ? ' idle' : ''}`} disabled={!door} onClick={() => door && send(door)} title={door?.label}>
-      <div className="pic">{img ? <img src={img} alt={`${b.name}, tier ${b.tier}`} /> : <span className="picname">{b.name}<small>tier {b.tier}</small></span>}
+      <div className="pic"><BuildingArt name={b.name} tier={b.tier} />
         <span className="tier">T{b.tier}</span>{b.eff < 1 && <span className="eff" title="Efficiency: Prestige short">{Math.round(b.eff * 100)}%</span>}</div>
       <div className="cap">
         <b>{b.name}</b>

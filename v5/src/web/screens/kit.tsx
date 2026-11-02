@@ -2,7 +2,7 @@
 // icons and small reads. Pure rendering: every button sends a listed choice (D-0201); numbers come from state, previews and
 // the engine's read helpers.
 
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { relicIn, relicSummary, slotOpen, slotScore, slotWants, starText } from '../../engine/index';
 import { buildingImg } from '../look';
@@ -38,10 +38,17 @@ export function ChoiceSelect({ list, send, placeholder, label, render }: { list:
   );
 }
 
-/** A building's picture at a tier: its sheet panel when one ships (D-0317), else the mock's patterned placeholder. */
+/** A building's tier panel when its sheet ships (D-0317), else (the file fails to load) the mock's patterned placeholder. */
+export function BuildingArt({ name, tier }: { name: string; tier: number }) {
+  const src = buildingImg(name, tier);
+  const [failed, setFailed] = useState<string | null>(null);
+  return failed === src ? <span className="picname">{name}<small>tier {tier}</small></span>
+    : <img src={src} alt={`${name}, tier ${tier}`} onError={() => setFailed(src)} />;
+}
+
+/** A building's picture at a tier. */
 export function BuildingPic({ name, tier, children }: { name: string; tier: number; children?: ReactNode }) {
-  const img = buildingImg(name, tier);
-  return <div className="bpic">{img ? <img src={img} alt={`${name}, tier ${tier}`} /> : <span className="picname">{name}<small>tier {tier}</small></span>}{children}</div>;
+  return <div className="bpic"><BuildingArt name={name} tier={tier} />{children}</div>;
 }
 
 export const wantText = (w: Want[]): string => w.map(x => x.value).join(', ') || 'nothing';

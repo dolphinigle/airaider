@@ -22,9 +22,11 @@ const GOOD_ICON: Record<string, string> = {
 export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
 export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };
 
-/** Building tier sheets that ship (D-0317: building sheets come later; the rest show the mock's patterned placeholder). */
-const BUILDING_ART: Record<string, string> = { 'Mess Hall': 'messhall', Smithy: 'smithy' };
-export const buildingImg = (name: string, tier: number): string | null => (BUILDING_ART[name] ? `img/${BUILDING_ART[name]}-t${tier}.jpg` : null);
+/** A building's file slug: its name, lowercased, letters and digits only ("Hunter's Lodge" → hunterslodge). scripts/gen-building-sheets.mjs uses the same rule. */
+export const buildingSlug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]/g, '');
+/** A building's tier panel (D-0317: one 2x2 sheet per building, split by scripts/gen-building-sheets.mjs). A building without
+ * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
+export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(name)}-t${tier}.jpg`;
 
 /** Foe sheets that ship: one per family (D-0310, D-0323); only the undead sheet exists yet, the rest are silhouettes. */
 const FOE_ART: Record<string, string> = { Undead: 'undead' };
