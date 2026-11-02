@@ -26,7 +26,7 @@ Subject: ${who}. The same character, identical design, drawn seven times.${furry
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
 Splash (left third): the whole body from head to feet inside the panel, large and filling it, the face fully visible and turned toward the viewer; ${splash}.
 Top row, left to right: 1 idle, full body in three-quarter view facing right, ${idle}; 2 walk, mid-stride walking to the right, one leg forward; 3 attack to the right, ${attack}.
-Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}, clothes torn and scuffed in this pose only (tasteful, safe for work); 5 celebrate, ${cheer}; 6 ${foe ? 'a signature move' : 'at their trade'}, ${work}.
+Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}, clothes torn and scuffed in this pose only (tasteful, safe for work: the tears are on sleeves, hems, legs and outer layers, and the chest and hips stay fully covered); 5 celebrate, ${cheer}; 6 ${foe ? 'a signature move' : 'at their trade'}, ${work}.
 All six sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
 In every pose except hurt, the clothes are whole and undamaged. Draw every sprite at the same quality, detail and finish as the splash: the same character art at a smaller size, never a simplified or downgraded version.
 ${STYLE}${variant === 'a' ? '\n' + RENDER_A : variant === 'c' ? '\n' + RENDER_C : ''}
