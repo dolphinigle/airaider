@@ -265,7 +265,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     id, name: fallbackName(s, id), captive: !!opts.captive, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, traits, injuries: [], gear: { worn: null, locker: [] },
     morale: 0, needs: {}, moraleLevel: 1, wants, backstory: backstoryLine(s, id, background, race, !!opts.captive),
-    image: null, joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
+    joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
     deal: {
       wild, work: workDeal, workN: work.length - 1, battle: battleDeal as BattleSkill[], battleN: battle.length, workStars, battleStars,
@@ -511,6 +511,23 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${t.text} → ${result}` });
 }
 
+// ------------------------------------------------------------ art (D-0327)
+
+/** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). */
+export function topSkill(m: Pick<Merc, 'skills'>): SkillName | null {
+  let best: SkillName | null = null;
+  for (const k of ALL_SKILLS) { const v = m.skills[k]; if (v && (!best || v.star > m.skills[best]!.star)) best = k; }
+  return best;
+}
+const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
+/** D-0327: the fixed-set sheet a merc or captive shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"); null while its
+ * race, gender or skills are not known (the GUI keeps the silhouette). The slug: lowercased, each run of non-alphanumerics a '-'. */
+export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
+  const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m);
+  if (!race || !gender || !top) return null;
+  return `${race}-${gender}/${top.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+}
+
 // ------------------------------------------------------------ short text summaries (labels and event lines)
 
 export const unitSummary = (m: Merc): string => {
@@ -679,7 +696,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       (captive ? ro.captives : ro.mercs).push(m);
       houseUnit(s, m.id, captive);
       tally(s, captive ? 'keep' : 'hire');
-      ev.push({ t: cmd.t, unit: m.id, text: `${captive ? 'Kept' : 'Hired'} ${m.name}.` }); // D-0316: the image request comes with stage 6 (Luna only)
+      ev.push({ t: cmd.t, unit: m.id, text: `${captive ? 'Kept' : 'Hired'} ${m.name}.` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
     case 'pass': {

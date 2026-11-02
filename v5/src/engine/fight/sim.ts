@@ -73,7 +73,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const tm = typeMult(a.damageType);
     const tags = quiet ? [] : [tm !== 1 ? `${a.damageType} ×${tm}` : a.damageType !== 'Physical' ? a.damageType : '', crit ? 'crit' : '', cut ? `evasive −${Math.round(F.evasiveCut * 100)}%` : '', note].filter(Boolean);
     quiet || events.push({
-      t: 'hit', at: r1(t), from: u.m.id, to: fo.f.id, ability: a.name, amount: r1(dmg), hp: Math.max(0, Math.round(fo.hp)), crit: crit || undefined,
+      t: 'hit', at: r1(t), from: u.m.id, to: fo.f.id, ability: a.name, skill: a.skill, type: a.damageType, amount: r1(dmg), hp: Math.max(0, Math.round(fo.hp)), crit: crit || undefined,
       text: `${ts(t)} ${u.m.name} · ${a.name} → ${fo.f.name} ${num(dmg)}${tags.length ? ` (${tags.join(', ')})` : ''} [${Math.max(0, Math.round(fo.hp))}/${fo.f.maxHp}]`,
     });
     if (fo.hp <= EPS) { fo.out = true; fo.hp = 0; quiet || events.push({ t: 'down', at: r1(t), unit: fo.f.id, side: 'foe', text: `${ts(t)} ${fo.f.name} falls.` }); }

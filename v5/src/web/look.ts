@@ -1,8 +1,10 @@
-// Display-only lookups for the GUI: emoji icons (v4's style, ui-ai.md "Icons"), image paths for the art that ships (docs/img → public/img),
+// Display-only lookups for the GUI: emoji icons (v4's style, ui-ai.md "Icons"), image paths for the art that ships (public/img),
 // and small formatting. No rule, number or game decision lives here (D-0201): anything a screen needs that the rules decide comes from the
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, GameState, Merc } from '../engine/types';
+import { artKey } from '../engine/index';
+import UNIT_ART from './unit-art.json';
 
 export const SKILL_ICON: Record<string, string> = {
   'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🗡️', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯',
@@ -28,17 +30,39 @@ export const buildingSlug = (name: string): string => name.toLowerCase().replace
  * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
 export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(name)}-t${tier}.jpg`;
 
-/** Foe sheets that ship: per family a normal and a boss sheet (D-0310, D-0323; keys `Family` and `Family boss`); only the undead
- * normal sheet exists yet. A boss with no boss sheet wears its family's normal one; a family with none shows a silhouette. */
-const FOE_ART: Record<string, string> = { Undead: 'undead' };
+// ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
+
 export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
-export const foeImg = (family: string, pose: Pose, boss = false): string | null => {
-  const k = (boss ? FOE_ART[`${family} boss`] : undefined) ?? FOE_ART[family];
-  if (!k) return null;
-  return `img/${k}-${pose === 'attack' || pose === 'hurt' ? pose : 'idle'}.webp`;
+/** A merc's or captive's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
+export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
+  const k = m ? artKey(m) : null;
+  return k ? `img/units/${k}-${pose}.webp` : null;
 };
-/** A character's sheet once it has one (D-0316: Luna mode, on hire or keep; the save keeps only the key). Until then: initials. */
-export const mercImg = (m: Pick<Merc, 'image'> | undefined, pose: Pose | 'face' | 'splash'): string | null => (m?.image ? `img/chars/${m.image}-${pose}.webp` : null);
+/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle. */
+export const foeImg = (family: string, pose: Pose, boss = false): string =>
+  `img/units/foes/${(family || 'Unknown').toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
+
+/** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
+const HEIGHTS: Record<string, [number, number]> = {
+  human: [178, 166], elf: [186, 176], wolfkin: [192, 178], catkin: [168, 156], dragonkin: [205, 188], orc: [200, 184],
+};
+export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
+export const SPLASH_CM = 205; // a splash panel's full height is the tallest unit (a dragonkin man)
+export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
+  const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
+  return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
+};
+/** A low splash (kneeling, crouching, sitting: unit-art.json, from E-0041's specs) stands this share of its full height. */
+const POSTURE: Record<string, number> = { kneeling: 2 / 3, crouching: 2 / 3, sitting: 1 / 2 };
+export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
+  const k = m ? artKey(m) : null;
+  return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
+};
+
+/** Skills whose attack flies to its target (the GUI draws a bolt from attacker to target); melee skills strike in place. Looks only. */
+export const RANGED_SKILLS = new Set(['Shooting', 'Throwing', 'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic']);
+/** The bolt's colour: its damage type (a conversion mod included), and Holy Magic's own gold for its Physical hits. */
+export const boltTone = (skill: string, type: string): string => (type === 'Physical' && skill === 'Holy Magic' ? 'holy' : type.toLowerCase());
 
 export const PROPS: Record<string, string> = { chest: 'img/prop-chest.webp', open: 'img/prop-chest-open.webp', trap: 'img/prop-trap.webp', stone: 'img/prop-stone.webp' };
 /** Which prop stands in for a check (ui-ai.md Open details "Check props": one prop sheet later; the mock's three now). Looks only. */

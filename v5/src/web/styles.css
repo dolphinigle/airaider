@@ -171,6 +171,10 @@ button { font: inherit; color: inherit; }
 .qground { position: absolute; inset: 0; background: url(/img/ground.jpg) repeat-x 0 100% / auto 100%; transition: background-position-x var(--dur, 1000ms) linear; }
 .actor { position: absolute; bottom: 5%; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; transition: left var(--dur, 1000ms) linear, opacity .4s, filter .4s; }
 .actor img { height: var(--sh); width: auto; max-width: none; display: block; transition: transform .12s; }
+/* a merc sprite (D-0327): a box one narrow cell (341×512) wide at the unit's height; the image stands on its bottom left, so a
+   double-wide pose (attack) reaches right and the body never moves */
+.actor .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
+.actor .spr img { position: absolute; left: 0; bottom: 0; height: 100%; }
 .actor .sil { height: calc(var(--sh) * .78); width: auto; transition: transform .12s; }
 .actor.foe img { height: calc(var(--sh) * .8); transform: scaleX(-1); }
 .actor.foe .sil { height: calc(var(--sh) * .66); }
@@ -199,6 +203,12 @@ button { font: inherit; color: inherit; }
 .sil.foe circle, .sil.foe path { fill: #a3332b; stroke: #5e1712; }
 .sil.boss circle, .sil.boss path { fill: #6b1d17; stroke: #2e0905; }
 .sil.cap circle, .sil.cap path { fill: #b4581c; stroke: #5d2a08; }
+/* a ranged or magic hit in flight, coloured by damage type */
+.bolt { position: absolute; bottom: calc(5% + var(--sh) * .5); left: var(--x0); width: 22px; height: 8px; margin-left: -11px; border-radius: 50%; pointer-events: none; z-index: 2;
+  --c: #fff4d0; background: radial-gradient(closest-side, #fff, var(--c) 55%, transparent); box-shadow: 0 0 10px 3px var(--c); animation: fly var(--fd, 240ms) linear forwards; }
+.bolt.physical { --c: #d9c7a4; height: 4px; border-radius: 2px; } .bolt.fire { --c: #ff8a2a; } .bolt.frost { --c: #8fdcff; }
+.bolt.lightning { --c: #fff35a; } .bolt.chaos { --c: #b25bff; } .bolt.holy { --c: #ffe08a; }
+@keyframes fly { to { left: var(--x1); } }
 .dmg { position: absolute; top: 42%; left: 50%; transform: translateX(-50%); font: 800 1.25rem var(--body); color: #fff; text-shadow: 0 2px 0 #000, 0 0 6px #000; pointer-events: none; animation: rise .9s ease-out forwards; white-space: nowrap; z-index: 3; }
 .dmg.bad { color: #ff8a80; } .dmg.heal { color: #8ff0b0; } .dmg.good { color: #ffd76a; } .dmg.miss { color: #d8e6f3; font-size: 1rem; }
 .dmg.crit { font-size: 1.6rem; color: #ffcf40; }
@@ -214,6 +224,9 @@ button { font: inherit; color: inherit; }
 .log div { color: var(--muted); }
 .log .good { color: var(--ok); } .log .bad { color: var(--blood); } .log .ai { color: var(--ink); font-style: italic; }
 @media (prefers-reduced-motion: reduce) { .actor, .qground { transition: none; } .actor .sil, .actor img, .dmg { animation: none !important; } }
+/* every sprite cell (merc poses, foes): the model often draws a limb or effect past its cell, so a soft fade at the sides and top hides the cut */
+img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); mask-composite: intersect; }
 
 /* ---------------------------------------------------------------- reward */
 .victory2 { border-radius: 12px; padding: 16px 12px 14px; background: radial-gradient(ellipse at 50% 0%, #fff3c4 0%, #e9b553 38%, #8a4d1c 100%); display: grid; gap: 10px; }
@@ -222,18 +235,23 @@ button { font: inherit; color: inherit; }
 .victory2.loss .vtitle { color: #1e1a15; }
 .vrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 220px)); gap: 12px; justify-content: center; }
 .vcard { margin: 0; display: grid; gap: 6px; background: rgba(255, 250, 235, .8); border-radius: 10px; padding: 10px; }
-.vcard img, .vsil { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; display: grid; place-items: end center; }
-.vsil .sil { height: 88%; }
+/* a splash panel (D-0327): the figure on the bottom line, centred, its height set per unit (ui.tsx Splash) */
+.splash { position: relative; overflow: hidden; }
+.splash img { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: auto; max-width: none; }
+.splash .sil { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); height: 86%; width: auto; }
+.vsplash, .metsplash { width: 100%; aspect-ratio: 3 / 4; }
+.metsplash { border-radius: 8px; background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
+.metcard .poses { justify-content: flex-start; margin-top: 4px; }
 .vcard.dead { filter: grayscale(1); }
 .vcard figcaption { display: grid; gap: 3px; justify-items: center; text-align: center; color: #2a1806; font-size: .86rem; }
-.metcard { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: start; border-top: 1px solid var(--line); padding-top: 8px; }
+.metcard { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; align-items: start; border-top: 1px solid var(--line); padding-top: 8px; }
 
 /* ---------------------------------------------------------------- report */
 .talk { display: grid; gap: 8px; }
 .bubble { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 10px; align-items: start; }
 .bubble > div { position: relative; background: var(--panel); border: 1px solid var(--edge); border-radius: 10px; padding: 8px 12px; }
 .made { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
-.mrow { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .88rem; background: var(--bg); }
+.mrow { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .88rem; background: var(--bg); }
 .mrow.dim { opacity: .7; }
-.mrow img.work { height: 64px; width: 56px; object-fit: contain; }
+.mrow img.work { height: 72px; width: 96px; object-fit: contain; object-position: left bottom; }
 .morale { display: flex; flex-wrap: wrap; gap: 2px; }

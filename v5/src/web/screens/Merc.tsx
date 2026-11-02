@@ -1,5 +1,5 @@
-// Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (initials and a
-// silhouette until the character has art, D-0316); name, star, level, backstory; XP and the Level up click gated by Morale;
+// Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (the fixed set's
+// sheet for its race, gender and top skill, D-0327); name, star, level, backstory; XP and the Level up click gated by Morale;
 // HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
 // sheet); work skills (common or specific, star, level, cap, attribute, gear); traits by kind; injuries; gear and locker
 // (wear, scrap, forge a material); room and relic; Dismiss. Captives use the same card (Terror for Morale).
@@ -10,24 +10,20 @@ import { ABILITIES, ATTRS, COMMON_SKILLS, SKILL_ATTR, TRAIT_ATTRS, isWorkSkill, 
 import {
   P, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
-import { SKILL_ICON, byId, findChoice, mercImg, pct, r1 } from '../look';
-import { ChoiceBtn, Face, Silhouette, Stars } from '../ui';
+import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
+import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
 import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './kit';
 import type { ScreenProps } from './props';
 
-const POSES = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'] as const;
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
 
 function Art({ m }: { m: Merc }) {
-  const splash = mercImg(m, 'splash');
   return (
     <div className="box art">
-      {splash ? <img className="splashimg" src={splash} alt={`${m.name}, splash art`} /> : <div className="splashimg sil-wrap"><Silhouette name={m.name} tone={m.captive ? 'cap' : 'merc'} /></div>}
-      {m.image
-        ? <div className="poses">{POSES.map(p => <img key={p} src={mercImg(m, p)!} alt={p} title={p} />)}</div>
-        : <p className="note small center">{m.captive ? 'A captive gets its art when kept, in Luna mode (D-0316).' : 'Art is drawn on hire, in Luna mode (D-0316); until then the silhouette stands in.'}</p>}
+      <Splash m={m} name={m.name} className="splashimg" />
+      <Poses m={m} />
     </div>
   );
 }

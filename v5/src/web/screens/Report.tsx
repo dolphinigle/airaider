@@ -36,7 +36,7 @@ export function Report({ s, cs, send }: ScreenProps) {
           const m = unitById(s, w.unit), img = mercImg(m, 'work'), made = goods(w.made);
           return (
             <div key={i} className={`mrow${!made.length && !w.note && !NEED_OF[w.building] ? ' dim' : ''}`}>
-              {img ? <img className="work" src={img} alt={`${name(w.unit)} at work`} /> : <Face m={m} name={name(w.unit)} big />}
+              {img ? <img className="work cell" src={img} alt={`${name(w.unit)} at work`} /> : <Face m={m} name={name(w.unit)} big />}
               <div><b>{name(w.unit)}</b> <span className="note">· {w.job} @ {w.building} · {r1(w.wp)} WP</span>
                 <div>{made.length ? made.map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {r1(n)} {g}</span>) : <span className="note">{effect(s, w)}</span>}</div></div>
             </div>

@@ -1,11 +1,11 @@
 // Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive, relic and material with its star
 // (the floor) and its line; Meet / Identify one or all (instant); sell a captive, relic or material Unknown at floor (recruit
-// Strangers never sell); the Strangers just met, to hire, keep or let go; identified materials (forged from a merc card) and relics.
+// Strangers never sell); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified materials (forged from a merc card) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
 import { freeCells, freeRooms, gearSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
-import { ChoiceBtn, Face, Stars } from '../ui';
+import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest, relicWhere } from './kit';
 import type { ScreenProps } from './props';
@@ -17,11 +17,12 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
   const sell = findChoice(cs, 'sell', c => c.id === m.id);
   return (
     <div className="metcard">
-      <Face m={m} big />
+      <Splash m={m} name={m.name} className="metsplash" />
       <div>
         <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
         {m.backstory && <p className="flav">{m.backstory}</p>}
+        <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
         <div className="row">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}

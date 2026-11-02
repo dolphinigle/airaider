@@ -3,8 +3,8 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { canLevelUp, maxHp, unitSummary, wage } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, mercImg } from '../look';
-import { ChoiceBtn, Face, Silhouette, Stars } from '../ui';
+import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
+import { ChoiceBtn, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest } from './kit';
 import type { ScreenProps } from './props';
@@ -14,11 +14,10 @@ const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squ
 function Victor({ s, id }: { s: GameState; id: string }) {
   const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
   const name = m?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id, dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
-  const splash = mercImg(m, 'splash');
   const [chip, cls] = dead ? ['Died', 'warn'] : inj.length ? [`Injured: ${inj.join(', ')}`, 'warn'] : m && canLevelUp(m) ? ['Level up ready', 'ok'] : ['Unhurt', ''];
   return (
     <figure className={`vcard${dead ? ' dead' : ''}`}>
-      {splash ? <img src={splash} alt={name} /> : <div className="vsil"><Silhouette name={name} tone="merc" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} /></div>}
+      <Splash m={m} name={name} className="vsplash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
       <figcaption>
         <b>{name}</b> {m && <Stars n={m.star} />}
         <span className={`chip ${cls}`}>{chip}</span>
@@ -32,11 +31,12 @@ function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   return (
     <div className="metcard">
-      <Face m={m} big />
+      <Splash m={m} name={m.name} className="metsplash" />
       <div>
         <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}`}</span>
         <p className="note">{unitSummary(m)}</p>
         {m.backstory && <p className="flav">{m.backstory}</p>}
+        <Poses m={m} />
         <div className="row">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why="No free cell">Keep</ChoiceBtn>}

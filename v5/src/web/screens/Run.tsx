@@ -1,15 +1,15 @@
 // Quest run (D-0305, D-0319, D-0320; ui-ai.md "The weekly path"): the autobattle played back from the engine's events. The squad
 // holds the left, foes or a check's prop enter from the right while the ground scrolls (walk pose), hits play attack and hurt poses
-// with damage numbers, HP bars, tokens and outs; wins and passed checks end in the celebrate pose. Nothing waits for a click: the
-// screen plays each node as the engine resolves it (`go`, kept once it has played) and Retreat is a button any time: pressed while
-// a fight plays, it sends `retreat` with the fight's current second instead, which cuts that fight there (D-0326; the text UI's
-// `retreat <second>`); between nodes it sends `retreat`. Animation comes only from the events' fields (D-0208).
+// with damage numbers, HP bars, tokens and outs (a ranged or magic hit flies a bolt coloured by its damage type); wins and passed
+// checks end in the celebrate pose. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`, kept
+// once it has played) and Retreat is a button any time: pressed while a fight plays, it sends `retreat` with the fight's current
+// second instead, which cuts that fight there (D-0326; the text UI's `retreat <second>`); between nodes it sends `retreat`. Animation comes only from the events' fields (D-0208).
 
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
 import { checkPreview, choices, maxHp, nextFight, restOfRun, starText, step } from '../../engine/index';
-import { PROPS, SKILL_ICON, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
-import { Face, HpBar, Silhouette, Sprite } from '../ui';
+import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { Face, HpBar, Sprite } from '../ui';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
 
@@ -18,10 +18,12 @@ interface Actor {
   boss?: boolean; merc?: Merc; family?: string; prop?: string; tokens: string[]; leaving?: boolean;
 }
 interface Pop { key: number; id: string; text: string; cls: string }
+interface Bolt { key: number; from: string; to: string; tone: string } // a ranged or magic hit in flight
 interface Line { key: number; text: string; cls?: string }
 
 const MS_PER_SIM_SECOND = 110; // playback pace at 1×: a minute-long fight plays in about 7 s
 const TRAVEL_MS = 1000;
+const BOLT_MS = 240;  // a bolt's flight at 1×, about the attack pose's flash
 const mercX = (i: number): number => 30 - i * 11;           // the front (first living) stands nearest the foes
 const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 34) / (n - 1));
 
@@ -55,6 +57,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [view, setView] = useState<GameState>(s);            // the state after the last node played out (track, banked)
   const [actors, setActors] = useState<Actor[]>(() => (run0 ? mercActors(first.current) : []));
   const [pops, setPops] = useState<Pop[]>([]);
+  const [bolts, setBolts] = useState<Bolt[]>([]);
   const [banner, setBanner] = useState('');
   const [log, setLog] = useState<Line[]>(() => (run0?.log ?? []).map((t, i) => ({ key: -i - 1, text: t })));
   const [nodeNow, setNodeNow] = useState(run0?.at ?? 0);
@@ -76,6 +79,12 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       const key = seq.current++;
       setPops(p => [...p, { key, id, text, cls }]);
       setTimeout(() => setPops(p => p.filter(x => x.key !== key)), 900);
+    };
+    /** a ranged or magic hit: a bolt flies from the attacker to its target, timed by the speed control */
+    const shoot = (from: string, to: string, tone: string): void => {
+      const key = seq.current++;
+      setBolts(b => [...b, { key, from, to, tone }]);
+      setTimeout(() => setBolts(b => b.filter(x => x.key !== key)), BOLT_MS / ctl.current.speed + 60);
     };
     const patch = (id: string, f: (a: Actor) => Partial<Actor>): void => setActors(as => as.map(a => (a.id === id ? { ...a, ...f(a) } : a)));
     const poseAll = (side: Actor['side'], pose: Pose): void => setActors(as => as.map(a => (a.side === side && !a.down ? { ...a, pose } : a)));
@@ -119,6 +128,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         switch (e.t) {
           case 'hit': {
             flash(e.from, 'attack', 260);
+            if (e.skill && e.type && RANGED_SKILLS.has(e.skill)) shoot(e.from, e.to, boltTone(e.skill, e.type)); // melee strikes in place
             if (e.dodged) { pop(e.to, 'dodge', 'miss'); break; }
             flash(e.to, 'hurt', 260);
             patch(e.to, () => ({ hp: e.hp }));
@@ -226,11 +236,15 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             {a.side !== 'prop' && <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />}
             {a.side !== 'prop' && <span className="aname">{a.name.split(' ')[0]}{a.tokens.length ? ` · ${a.tokens.map(tokenLabel).join(', ')}` : ''}</span>}
             {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-              : a.side === 'foe' ? (foeImg(a.family ?? '', a.pose, a.boss) ? <img src={foeImg(a.family ?? '', a.pose, a.boss)!} alt={a.name} /> : <Silhouette name={a.name} tone={a.boss ? 'boss' : 'foe'} pose={a.pose} />)
+              : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose, a.boss)} alt={a.name} />
                 : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
             {pops.filter(p => p.id === a.id).map(p => <span key={p.key} className={`dmg ${p.cls}`}>{p.text}</span>)}
           </div>
         ))}
+        {bolts.map(b => {
+          const a = actors.find(x => x.id === b.from), t = actors.find(x => x.id === b.to);
+          return a && t ? <i key={b.key} className={`bolt ${b.tone}`} style={{ ['--x0' as string]: `${a.x + 3}%`, ['--x1' as string]: `${t.x}%`, ['--fd' as string]: `${BOLT_MS / prefs.speed}ms` }} /> : null;
+        })}
         {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
       </div>
       <div className="row spread">

@@ -1,5 +1,5 @@
 # Screens, text UI, AI and images
-Two UIs on one engine: the GUI's 15 screens and the weekly path, the agent text UI, the AI modes and calls, and the images (art style, character sheets on hire, foe and building sheets made once).
+Two UIs on one engine: the GUI's 15 screens and the weekly path, the agent text UI, the AI modes and calls, and the images (art style; character, foe and building sheets, a fixed set made once).
 
 Every number on this page is a starting sketch that testing may change (D-0321). What each screen's rules mean: [loop.md](loop.md) (week order), [base.md](base.md) (buildings, Jobs, goods, grid), [mercs.md](mercs.md) (merc card, captives, relics), [quests.md](quests.md) (board, run, tickets, Market), [combat.md](combat.md) (fights, foes), [prestige.md](prestige.md) (research).
 
@@ -82,7 +82,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 |---|---|---|---|
 | Quest card | Each new board quest | Family, place, goal atoms; a battle-mod deal (about 4); a check-skill deal (about 5); for Unknown, the Weak/Resist pairs; the drops | Title, hook, the battle mods, the check skills, the Unknown pair, names for 2–3 foes and the boss, a text line per ticket drop (D-0304, D-0309, D-0310) |
 | Quest run | At departure | Title, hook, nodes, foes, drops | A start line, a line per node (pass and fail for checks), win, retreat and wipe lines (D-0309) |
-| Reveal | Meet or identify (one per ticket) | The ticket's text, the rolled numbers, the deals, seed nouns | Picks from the deals and a name. A recruit or captive adds a very short backstory, skill skins, its background reskin, its bedroom's Style and quality picks, and an image line (D-0298, D-0299, D-0304, D-0309) |
+| Reveal | Meet or identify (one per ticket) | The ticket's text, the rolled numbers, the deals, seed nouns | Picks from the deals and a name. A recruit or captive adds a very short backstory, skill skins, its background reskin, and its bedroom's Style and quality picks (D-0298, D-0299, D-0304, D-0309) |
 | Forge | Each forge of an identified material | The material, its mods in words, the forge's outcome, who wears it | The kit's name and a flavor line (v4's kit call; D-0304, D-0309) |
 | Abilities | Per battle skill, after a recruit's reveal lands | The skill, three dealt abilities, the mod deals | One ability, its mods, its name (D-0293, D-0294, D-0309) |
 | Building theme | When the player themes a building | The player's theme, the building card, a trait deal, a Style deal | The Job's title and flavor, 0–2 wanted traits, the Style the relic slot wants (D-0303, D-0308, D-0309) |
@@ -93,13 +93,12 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).
 - **Cheap only:** game-made images use `gpt-image-2` at `low`; medium and high are not used (D-0209, D-0319). Price every batch first (D-0209).
 
-### Characters: on hire or keep
+### Characters: the fixed set
 
 - **One call per character:** `gpt-image-2`, `low`, 2048x1024, about $0.006 (D-0319).
 - **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on flat magenta. Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
-- **Character images are made only in Luna mode, priced first** (D-0323); in the other modes the silhouette and initials stay.
-- **A cutter** keys the magenta, gives each part to the splash or its cell, and pads the poses to one height so the UI scales them together (D-0319).
+- **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
 ### Made once and reused
 

@@ -1,9 +1,10 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
+import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
-  attr, canLevelUp, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
-  skillLevel, slotScore, starCap, starters, weeklyXp, climbStar, payWages, wage, ticketValue,
+  artKey, attr, canLevelUp, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
+  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue,
 } from '../src/engine/roster';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
@@ -362,8 +363,8 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(s.roster.relics[0]!.level).toBe(9);
     expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
     expect(s.tally.identify).toBe(2);
-    // M27: no image on reveal
-    expect(s.roster.met.every(m => m.image === null)).toBe(true);
+    // M27 (D-0327): a met Stranger shows its fixed-set sheet at once, no image call
+    expect(s.roster.met.every(m => artKey(m) !== null)).toBe(true);
   });
   it('passing a met recruit leaves nothing', () => {
     let s = onScreen(game(), 'unknowns');
@@ -527,3 +528,30 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     for (const w of restockMarket(s)) if (w.ticket) expect(w.price).toBe(Math.round(P.quest.marketMarkup * ticketValue(w.ticket)));
   });
 });
+
+describe('mercs.md checklist: art (D-0327)', () => {
+  const unit = (race: string, gender: string, skills: Merc['skills']): Pick<Merc, 'skills' | 'traits'> =>
+    ({ traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }], skills });
+  const st = (star: number) => ({ star, level: 1, xp: 0 });
+  it('M27: the sheet of race, gender and highest-star skill, battle and work alike', () => {
+    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), 'Two-handed': st(3) }))).toBe('orc-woman/two-handed');
+    expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Shooting: st(2) }))).toBe('elf-man/animal-handling');
+    expect(artKey(unit('catfolk', 'woman', { 'Weapon and Shield': st(2) }))).toBe('catkin-woman/weapon-and-shield'); // the folder name
+  });
+  it('M27: ties go to the skill listed first in the game skill order', () => {
+    expect(topSkill({ skills: { Cooking: st(2), Polearm: st(2), 'Two-handed': st(2) } })).toBe('Two-handed');
+    expect(topSkill({ skills: { Nature: st(1), Athletics: st(1), Mining: st(1) } })).toBe('Nature');
+    expect(topSkill({ skills: { Alchemy: st(2.5), Cooking: st(2.5), Mining: st(1) } })).toBe('Cooking');
+  });
+  it('M27: a captive uses its own sheet; a unit with no skills known has none', () => {
+    const cap = many(20, 2, true);
+    for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
+    expect(artKey(unit('human', 'man', {}))).toBeNull();
+  });
+  it('M27: every rolled unit names a sheet that ships', () => {
+    for (const m of [...many(60), ...many(30, 1, true), ...starters(game(3))]) {
+      expect(existsSync(`public/img/units/${artKey(m)}-splash.webp`), artKey(m)!).toBe(true);
+    }
+  });
+});
+

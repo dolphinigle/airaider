@@ -70,7 +70,7 @@ export interface FightEstimate { power: number; foePower: number; ratio: number;
 export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string }
 
 export type FightEvent =
-  | { t: 'hit'; at: number; from: string; to: string; ability?: string; amount: number; hp: number; crit?: boolean; dodged?: boolean; thorns?: boolean; text: string }
+  | { t: 'hit'; at: number; from: string; to: string; ability?: string; skill?: string; type?: DamageType; amount: number; hp: number; crit?: boolean; dodged?: boolean; thorns?: boolean; text: string }
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
   | { t: 'token'; at: number; unit: string; token: 'weak' | 'weak+' | 'strength' | 'noHeal'; text: string }
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }

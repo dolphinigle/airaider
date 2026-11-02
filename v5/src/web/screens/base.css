@@ -89,8 +89,7 @@
 @media (max-width: 800px) { .mcard { grid-template-columns: minmax(0, 1fr); } }
 .art { position: sticky; top: 70px; }
 @media (max-width: 800px) { .art { position: static; } }
-.splashimg { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; border-radius: 8px; background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); display: grid; place-items: end center; }
-.sil-wrap .sil { height: 86%; width: auto; }
+.splashimg { width: 100%; aspect-ratio: 3 / 4; border-radius: 8px; background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
 .poses { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
 .poses img { height: 64px; width: auto; }
 .sheet h3 { margin-top: 6px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }

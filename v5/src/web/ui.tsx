@@ -1,10 +1,10 @@
-// Shared GUI pieces: faces (image or initials), stars, skill chips, the silhouette sprite, HP bars and choice buttons.
+// Shared GUI pieces: faces (image or initials), stars, skill chips, splash panels, battle sprites and the silhouette, HP bars and choice buttons.
 // Pure rendering: every button sends a listed choice (D-0201).
 
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
 import { starText } from '../engine/index';
-import { SKILL_ICON, initials, mercImg, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercImg, postureFactor, unitCm, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -12,12 +12,30 @@ export function Stars({ n }: { n: number }) {
   return n ? <span className="stars" title={`${n}★`}>{starText(n)}</span> : null;
 }
 
-/** A square face: the splash crop once the character has art (D-0320), initials until then; captives in the warn tone. */
+/** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; captives in the warn tone. */
 export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; away?: boolean; big?: boolean; title?: string }) {
-  const n = m?.name ?? name ?? '?', src = mercImg(m, 'face');
+  const n = m?.name ?? name ?? '?', src = mercImg(m, 'face'), [bad, setBad] = useState('');
   const cls = `face${m?.captive ? ' cap' : ''}${away ? ' away' : ''}${big ? ' big' : ''}`;
   const t = title ?? `${n}${away ? ' (away on the quest)' : ''}`;
-  return src ? <img className={cls} src={src} alt={n} title={t} /> : <span className={cls} title={t}>{initials(n)}</span>;
+  return src && bad !== src ? <img className={cls} src={src} alt={n} title={t} onError={() => setBad(src)} /> : <span className={cls} title={t}>{initials(n)}</span>;
+}
+
+/** A splash panel (Merc card, Reward): the trimmed figure stands on the panel's bottom line at the panel's height × its height in
+ * cm ÷ the tallest unit's × its posture (D-0327), centred, so races and genders read their size; the silhouette until it has art. */
+export function Splash({ m, name, className, pose }: { m?: Merc; name: string; className: string; pose?: Pose }) {
+  const src = mercImg(m, 'splash');
+  return (
+    <div className={`${className} splash`}>
+      {src ? <img src={src} alt={`${name}, splash art`} style={{ height: `${(100 * unitCm(m) * postureFactor(m)) / SPLASH_CM}%` }} />
+        : <Silhouette name={name} tone={m?.captive ? 'cap' : 'merc'} pose={pose} />}
+    </div>
+  );
+}
+
+/** The sheet's six poses in a row (Merc card, the reveal: D-0319, D-0327); nothing while the unit has no sheet. */
+const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
+export function Poses({ m }: { m?: Merc }) {
+  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} title={p} />)}</div> : null;
 }
 
 export function SkillChip({ skill, level, star }: { skill: string; level?: number; star?: number }) {
@@ -35,10 +53,12 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
   );
 }
 
-/** A character's sprite in a pose: its sheet when it has one, else the silhouette. */
+/** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM. The image
+ * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
 export function Sprite({ m, pose, name }: { m?: Merc; pose: Pose; name?: string }) {
   const src = mercImg(m, pose);
-  return src ? <img src={src} alt={m?.name ?? name ?? ''} /> : <Silhouette name={m?.name ?? name ?? '?'} tone={m?.captive ? 'cap' : 'merc'} pose={pose} />;
+  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.captive ? 'cap' : 'merc'} pose={pose} />;
+  return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}><img className="cell" src={src} alt={m?.name ?? name ?? ''} /></span>;
 }
 
 export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {
