@@ -1,0 +1,494 @@
+[
+ {
+  "principles": [
+   "Put the camera slightly low and turned three-quarters, so the hero looks tall and the face, chest and hips all read at once; avoid a flat front view.",
+   "Use contrapposto: weight on one leg, hips tilted against the shoulders, so the body draws an S-curve (women) or a strong twisted Z (men).",
+   "Keep one clear line of action running from the back foot through the spine to the weapon tip; the whole body follows that curve.",
+   "Let the weapon frame the body: it runs diagonally across or behind the figure, leads the eye to the face and never hides the face or chest.",
+   "Keep the silhouette clear: limbs, weapon, cape and hair stick out from the body with gaps of background between them, and the pose still reads as a solid black shape.",
+   "Push the action pose toward the viewer: the near hand, foot or weapon is drawn larger (foreshortening), and the body twists into the swing.",
+   "Show motion with wind: hair, cape, scarf, coat tails and loose cloth stream in one direction, the direction the body is moving.",
+   "Make the face readable: eyes on the viewer or on the target, a clear expression (smirk, battle shout, wince), and a short distance between face and weapon hand.",
+   "Get sex appeal from the line of the body and the costume rather than nudity: arched back, long stride showing the leg, bare shoulders or midriff that are part of the costume, an open collar, a glance back over the shoulder, a confident smile.",
+   "Change the pose by gender and body: women in a narrower stance with hip tilt and graceful wrists, men in a wide stance with squared shoulders and the open chest twisted toward the viewer; heavy builds sit low and grounded, light builds go up on their toes.",
+   "Each pose state needs a different energy: neutral is calm confidence, attack is a committed strike, hurt is defiant bracing, celebrate is an open, upward release. Never redraw the same stance with a different face.",
+   "Use asymmetric hands: each hand does a different job (one grips the weapon, the other casts, braces, gestures or holds the cape)."
+  ],
+  "bySkill": [
+   {
+    "skill": "Two-handed",
+    "splash": [
+     "Greatsword resting on one shoulder, wide stance with weight on the back leg, free hand on hip, chin up, cape blown sideways.",
+     "Mid overhead swing seen from slightly below: blade raised high behind the head in both hands, torso arched back, front knee bent, hair flying.",
+     "Planted pose: greataxe head on the ground in front, both hands stacked on the pommel, hips cocked, a smirk at the viewer."
+    ],
+    "sprite": [
+     "Idle: blade angled back over the right shoulder, knees bent low, leaning slightly toward the right.",
+     "Attack: a huge diagonal chop down toward the right, torso twisted fully, back heel lifted, blade blurred in an arc."
+    ]
+   },
+   {
+    "skill": "Polearm",
+    "splash": [
+     "Spear held long and diagonal across the whole figure, tip high, butt low; lunge stance with the back leg straight and the front knee bent.",
+     "Spinning the spear overhead with one hand, the other arm out for balance, up on the toes, coat tails swirling.",
+     "Thrust straight at the viewer, the spearhead foreshortened and large, the body behind it in a deep lunge, a fierce shout."
+    ],
+    "sprite": [
+     "Idle: spear level at hip height pointing right, front hand forward and back hand at the hip, a fencing-style stance.",
+     "Attack: a long straight thrust to the right with the body fully extended, back leg straight, cape trailing left."
+    ]
+   },
+   {
+    "skill": "Weapon and Shield",
+    "splash": [
+     "Shield raised on the near arm, sword drawn back on the far side ready to strike, peering over the shield rim, braced stance.",
+     "Victory-guard pose: shield resting on the ground at the side, sword pointed up, chest open, a calm confident look.",
+     "Shield-bash charge toward the viewer, shoulder leading, sword arm trailing, hair and cloak flung back."
+    ],
+    "sprite": [
+     "Idle: shield forward toward the right covering the torso, sword low behind, knees bent.",
+     "Attack: step in with the shield pushed out to the right, then a short sword stab past the shield's edge."
+    ]
+   },
+   {
+    "skill": "Dual Wield",
+    "splash": [
+     "Arms crossed in an X with a blade in each hand, crouched forward, eyes over the crossed blades.",
+     "Spinning slash: body turned mid-twirl, one blade high and one low, skirt or coat flaring, one foot off the ground.",
+     "Relaxed swagger: one blade over the shoulder, the other hanging loose, hip cocked, a head tilt and a grin."
+    ],
+    "sprite": [
+     "Idle: low crouch with blades held reverse-grip, one forward and one back, on the balls of the feet facing right.",
+     "Attack: a fast double slash to the right, arms sweeping in opposite arcs, body leaning hard into the strike."
+    ]
+   },
+   {
+    "skill": "Single Weapon",
+    "splash": [
+     "Duelist pose: sword held forward and slightly up, free hand back and raised behind for balance, side-on body, a long lean leg line.",
+     "Drawing from the scabbard at the hip, knees bent, gaze sharp at the viewer, coat flicked back.",
+     "Blade held vertically near the face, the reflection catching the eye, a calm smile, weight on one leg."
+    ],
+    "sprite": [
+     "Idle: fencing guard with the blade pointed right, front foot toward the right, rear arm curled up behind.",
+     "Attack: a lunge and thrust to the right, front knee deep, rear leg straight, the free arm swinging back."
+    ]
+   },
+   {
+    "skill": "Unarmed",
+    "splash": [
+     "Fighting stance with fists up, one foot forward, torso turned, wraps on the hands, muscles defined, a confident grin.",
+     "High kick frozen at full extension with the leg line leading the eye, arms out for balance, hair whipping.",
+     "Punch thrown at the viewer, the near fist large and foreshortened, shoulder rolled in, mouth open in a shout."
+    ],
+    "sprite": [
+     "Idle: bouncing boxer stance facing right with fists high and a light step.",
+     "Attack: a straight punch or roundhouse kick to the right with the body fully committed and a cloth sash flying."
+    ]
+   },
+   {
+    "skill": "Shooting",
+    "splash": [
+     "Bow drawn to the cheek in profile-three-quarter, back arched, string arm elbow high, one eye narrowed along the arrow.",
+     "Crossbow or rifle braced at the shoulder while kneeling on one knee, the other leg long and extended, a focused gaze.",
+     "Relaxed: bow held low at the side, an arrow twirled in the fingers, hip cocked, looking back over the shoulder."
+    ],
+    "sprite": [
+     "Idle: bow held at the side pointing down-right, an arrow nocked loosely, weight back.",
+     "Attack: full draw aimed right, rear elbow high, body side-on, the string snapping forward on release."
+    ]
+   },
+   {
+    "skill": "Throwing",
+    "splash": [
+     "Wind-up: arm cocked far back with the knife or javelin, the other arm pointing at the target, front leg lifted like a pitcher.",
+     "Fan of knives held between the fingers of both hands, arms spread wide, crouched forward with a sly smile.",
+     "Mid-follow-through: throwing arm across the body, a blade flying off-frame toward the viewer, hair swept forward."
+    ],
+    "sprite": [
+     "Idle: weight on the back foot with a blade spinning on a fingertip, the free hand forward.",
+     "Attack: a full overhand or sidearm throw to the right, body twisting through and the back leg kicking up."
+    ]
+   },
+   {
+    "skill": "Fire Magic",
+    "splash": [
+     "One palm thrust forward holding a roaring flame, the other hand clutching an open tome, hair and cloth lifted by the heat updraft.",
+     "Summoning pose: both arms raised, a fire spiral wrapping the body, chin up, eyes glowing.",
+     "Casual flame snapped on a fingertip near the face, a cocky smirk, hip cocked."
+    ],
+    "sprite": [
+     "Idle: an open tome in one hand, a small flame floating over the other palm, facing right.",
+     "Attack: arm swept forward to the right, launching a fireball, robe and hair blown back by the blast."
+    ]
+   },
+   {
+    "skill": "Frost Magic",
+    "splash": [
+     "Graceful, still pose: one hand raised with ice crystals forming, the other arm curved at the waist, a cool half-lidded gaze.",
+     "Kneeling with a palm on the ground, ice spikes bursting up in an arc around the figure, cloak spread.",
+     "Pointing a staff forward with a spear of ice forming at its tip, body side-on, breath visible."
+    ],
+    "sprite": [
+     "Idle: an upright, poised stance with a frost wisp circling the raised hand.",
+     "Attack: a sharp forward gesture to the right sending ice shards, weight shifted forward, robe snapping."
+    ]
+   },
+   {
+    "skill": "Lightning Magic",
+    "splash": [
+     "Arm thrust skyward catching a lightning bolt, the body arched back, hair standing up with static.",
+     "Mid-step lunge with crackling arcs running between the fingers of both hands spread wide, a fierce grin.",
+     "Tome open and floating in front, sparks branching across the body, an intense glare at the viewer."
+    ],
+    "sprite": [
+     "Idle: a low ready stance with small arcs jumping between the fingers.",
+     "Attack: a jab toward the right firing a jagged bolt, the body snapping forward, hair flaring with static."
+    ]
+   },
+   {
+    "skill": "Holy Magic",
+    "splash": [
+     "Serene upright pose: staff held vertically, the free hand open at chest height, light pouring down, robes and ribbons floating.",
+     "Arms opened wide with palms up in a halo of light, the head slightly tilted, a gentle smile, weight on one foot.",
+     "Kneeling in prayer with a glowing staff, eyes lifted toward the viewer, a cape pooled around."
+    ],
+    "sprite": [
+     "Idle: staff held upright in front, a soft glow at the tip, a calm stance facing right.",
+     "Attack: staff raised and swung forward to the right, releasing a beam of light, robe sleeves trailing."
+    ]
+   },
+   {
+    "skill": "Dark Magic",
+    "splash": [
+     "Leaning back with a sinister smile, one hand reaching forward as shadow tendrils curl from the fingers, the other hand at the lips.",
+     "Floating slightly with legs crossed at the ankles, dark tome orbiting, a cloak spreading like wings.",
+     "Hood drawn back over a three-quarter turn, eyes glowing, one arm wrapped in swirling shadow."
+    ],
+    "sprite": [
+     "Idle: a hunched, coiled pose with shadow wisps rising from the hands, facing right.",
+     "Attack: a clawing gesture to the right hurling a dark orb, the body lurching forward."
+    ]
+   },
+   {
+    "skill": "Animal Companion",
+    "splash": [
+     "The hero standing confidently with a hand resting on the head of a large beast (wolf, big cat, bear), both looking at the viewer.",
+     "A hawk landing on the raised forearm, wings spread wide, the hero's other hand on the hip, hair blown by the wingbeat.",
+     "A command pose: arm thrust forward pointing, the companion beast lunging past the hero toward the target."
+    ],
+    "sprite": [
+     "Idle: the hero facing right with the companion crouched in front at the hero's feet, both alert.",
+     "Attack: the hero gestures to the right as the companion leaps forward to strike, the hero stepping in behind."
+    ]
+   }
+  ],
+  "hurt": [
+   "Down on one knee with the weapon planted as a crutch, head bowed but eyes up and defiant, one hand clutching the arm.",
+   "Recoiling backward, one eye squeezed shut in a wince, the free hand raised to guard the face, hair loose and tangled.",
+   "Staggering half-turn with a hand pressed to the side, teeth gritted, the weapon held low but still pointed at the enemy.",
+   "Tears come from the costume and stay SFW: a ripped sleeve, a torn hem, a split stocking, a torn shoulder strap or a ripped shirt showing the chest or midriff, with small scuffs and no gore.",
+   "Keep it attractive and dignified: the torso arches or twists so the torn costume reads, cheeks flushed, breath ragged; avoid a limp or dead-looking pose.",
+   "Sprite: knocked back to the left (away from the attacker), knees buckled, arm across the body, the weapon dipping toward the ground, still facing right."
+  ],
+  "celebrate": [
+   "Weapon thrust high overhead with the other fist clenched, head thrown back laughing, cape flaring.",
+   "Hair flip or a wink with a peace sign or two-finger salute, hip popped, weapon resting on the shoulder.",
+   "Spinning the weapon and catching it, landing in a showy stance with a big grin.",
+   "Arms flung wide with the chest open toward the viewer, up on the toes, eyes closed in joy.",
+   "Match the personality: a calm type smirks while sheathing the blade; a wild type jumps with both feet off the ground.",
+   "Sprite: a small hop or fist pump facing right, the weapon raised, a clear upward silhouette."
+  ],
+  "work": [
+   "Smithing: a hammer raised high mid-strike over an anvil, sleeves rolled up, sweat sheen, a body twist like an attack swing.",
+   "Cooking: tossing food in a pan with a flick of the wrist, an apron over the costume, tasting from a spoon with a playful look.",
+   "Farming: hoe or scythe swung in a long arc, a sun hat pushed back, wiping the brow with a forearm.",
+   "Alchemy: a flask held up to the light at eye level, the other hand pouring into a bubbling pot, a curious head tilt.",
+   "Use the same pose energy as combat: a clear line of action, a three-quarter body and readable hands on the tool. Work should look competent and a little showy, never slumped.",
+   "Sprite: the tool at work in front, toward the right, the body side-on, the motion caught at its peak (hammer up, pan tossed)."
+  ],
+  "avoid": [
+   "A symmetric front-on stance with both feet planted parallel (it looks like a mannequin).",
+   "Arms hanging straight at the sides, or a T-pose spread.",
+   "A weapon held stiffly vertical beside the body, or lying flat across the body and hiding the face or chest.",
+   "The same contrapposto copy-pasted for every skill; each skill needs its own signature silhouette.",
+   "Tangents: the weapon tip touching the head, the frame edge or another limb; limbs merging into the torso so the silhouette blurs.",
+   "Hands hidden behind the back or cropped; the hands carry the action and must show.",
+   "Blank or neutral faces in action poses; attack and hurt need a strong expression.",
+   "Wind blowing two ways at once (hair one way, cape the other), which kills the sense of motion.",
+   "In sprites: a three-quarter or front-facing body that no longer reads as side-view, or a character facing left.",
+   "Hurt poses that look dead, limp or gory, and celebrate poses that all use the same fist pump."
+  ],
+  "framing": "From Fire Emblem Heroes (FEH): the neutral art is a full-body standing figure with a slightly low camera, three-quarter turn and wind in the cloth. The attack and special arts break the frame: limbs or weapons are cropped off and the body is foreshortened toward the viewer for impact. The damaged art goes back to a fuller view but in a defensive crouch or kneel. Our splash must show the full body, so take FEH's attack and special energy (twist, foreshortened near hand or weapon, streaming hair and cape) and keep everything inside the frame: head to feet visible, weapon tip and cape inside the cell, a margin all round. Standing or striding poses are safest. Leaping or floating poses are fine if the whole figure, feet included, stays in frame and the ground or shadow is shown so the scale reads. Prefer a mild camera angle (slightly low, three-quarter) over extreme foreshortening, because heavy perspective at full-body size tends to shrink the feet or crop limbs. For sprites, use a strict side view facing right with the face turned slightly toward the viewer so the expression reads. Scope: this covers Fire Emblem Heroes only; Live A Hero was not researched in this pass. Web sources on FEH posing are thin (wikis and articles confirm the four art states and that the damaged art appears at low HP, and the developers' fan-service comment). The pose analysis rests mostly on general knowledge of FEH's art conventions plus general advice on dynamic posing. Everything is written in our own words; no specific character's art is copied.",
+  "sources": [
+   "https://www.fireemblemwiki.org/wiki/Anna/Gallery",
+   "https://www.fireemblemwiki.org/wiki/Fire_Emblem_Heroes",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Trivia/FireEmblemHeroes",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Narm/FireEmblemHeroes",
+   "https://twinfinite.net/guides/fire-emblem-heroes-use-special-attacks-how/",
+   "https://navyzerimar.artstation.com/projects/NG2emg",
+   "https://gonintendo.com/stories/288946-fire-emblem-heroes-devs-talk-risque-character-art-sacred-coins-i",
+   "https://www.gamerevolution.com/?p=338299",
+   "https://soranews24.com/2017/07/14/slipshod-anime-style-sexiness-isnt-just-for-male-fans-anymore-bizarre-artwork-error-shows/amp/",
+   "https://creativeuncut.com/art_fire-emblem-heroes_a.html",
+   "https://tips.clip-studio.com/en-us/articles/7784",
+   "https://posemy.art/blog/how-to-draw-dynamic-poses-guide/",
+   "https://www.creativebloq.com/art/character-design/how-to-design-instantly-recognisable-characters-using-strong-silhouettes"
+  ],
+  "game": "fire-emblem-heroes"
+ },
+ {
+  "principles": [
+   "Weight on one leg: hips tilt one way and shoulders the other (contrapposto); one foot carries the body, the other is light, lifted or stepping.",
+   "Camera slightly below the waist, looking up: legs read long, chest and shoulders broad, the hero towers. Keep it mild so the full body still fits.",
+   "One clear line of action: a single C or S curve from the head down the spine to the planted foot. Every pose has a direction it is leaning or moving.",
+   "The weapon frames the body: it crosses behind the torso on a diagonal, rests on a shoulder or sweeps in an arc around the figure, never held upright in front of the chest or face.",
+   "Silhouette first: arms and legs held away from the torso with gaps of background between limbs, so the pose reads as a solid black shape.",
+   "Twist the torso: the chest turns three-quarters toward the viewer while the hips and feet point where the hero is going. This shows the face and physique even in a side-view sprite.",
+   "The arms do different jobs: one leads (weapon, fist, spell), one balances or gestures (flung back, on the hip, beckoning). Avoid mirrored arms.",
+   "Action poses show the extreme frame: the top of the wind-up or the full reach of the strike, never the vague middle. Idle shows readiness and personality, attack shows commitment.",
+   "In a splash, one element points at the camera: a fist, blade tip, palm or spear point drawn larger. That gives depth and punch.",
+   "Body type sets the pose: heavy and muscular builds plant wide and push the chest forward; lean builds twist, crouch, leap and stretch long.",
+   "Appeal comes from posture, not exposure: an arched back, a raised arm that opens the torso, a cocked hip, a confident look at the viewer. Fitted or open clothing shows the muscle and curves; the clothes stay on and the art stays safe for work.",
+   "The face matches the pose: eyes on the target in action, on the viewer in neutral and celebrate. A grin, a smirk or a gritted snarl, never a blank stare."
+  ],
+  "bySkill": [
+   {
+    "skill": "Two-handed",
+    "splash": [
+     "Greatsword laid back across both shoulders with the wrists hooked over it; chest open, wide planted stance, low camera, smirk at the viewer",
+     "Follow-through of a huge swing: blade sweeping low behind the body, torso twisted toward the viewer, rear heel lifted, cloak flaring",
+     "Greataxe head planted on the ground beside the feet, both hands stacked on the haft, leaning into it with one knee bent"
+    ],
+    "sprite": [
+     "Idle facing right: weapon held low on a diagonal across the body with the tip trailing behind, knees bent, shoulders hunched forward",
+     "Attack facing right: overhead chop at its peak, both arms up with the weapon behind the head, front knee bent, back leg straight",
+     "Walk facing right: weapon slung on the shoulder, long heavy stride, free arm swinging"
+    ]
+   },
+   {
+    "skill": "Polearm",
+    "splash": [
+     "Spear held across the back of the shoulders on a long diagonal, both wrists draped over it, one leg stepping forward",
+     "Deep lunge with the spear thrust toward the viewer and its point drawn large, rear arm stretched back for balance",
+     "Halberd whirled overhead in a wide circle, one foot lifted, coat and hair swept by the spin"
+    ],
+    "sprite": [
+     "Idle facing right: spear level at waist height pointing right, front foot forward, back knee bent",
+     "Attack facing right: full thrust in which the body forms one straight diagonal from the back heel to the spear tip",
+     "Alternate attack: polearm sweeping in a high arc over the head toward the right, hips turned into the swing"
+    ]
+   },
+   {
+    "skill": "Weapon and Shield",
+    "splash": [
+     "Shield braced forward at a slant, sword drawn back over the shoulder ready to strike, body half hidden behind the shield rim, eyes over the top",
+     "Shield lowered on the arm at the side, sword raised up and outward, chest open and chin up: the proud knight",
+     "One knee down behind a planted shield, sword hand cocked, about to spring up"
+    ],
+    "sprite": [
+     "Idle facing right: shield up at chest height in front, sword held low behind, weight on the back foot",
+     "Attack facing right: shield bash with the shoulder dropped behind the shield, sword cocked back for a follow-up",
+     "Alternate attack: a stepping slash swung over the shield rim, front leg lunging"
+    ]
+   },
+   {
+    "skill": "Dual Wield",
+    "splash": [
+     "Low crouch with both blades crossed in an X in front of the chest, eyes glaring through the gap",
+     "Mid-spin: one blade sweeping high and one low, hair and coat flaring, one foot off the ground",
+     "Reverse-grip blades with the arms spread wide like wings, weight pitched onto the front foot"
+    ],
+    "sprite": [
+     "Idle facing right: low crouch, one blade forward and high, the other back and low",
+     "Attack facing right: twisting double slash with both arms crossing the body, back foot pivoting",
+     "Alternate attack: a short leap with both blades raised to come down together"
+    ]
+   },
+   {
+    "skill": "Single Weapon",
+    "splash": [
+     "Duelist's side stance with the sword arm extended and the point toward the viewer, free hand raised behind the head or set on the hip",
+     "Quick-draw crouch: hand on the hilt at the hip, body coiled low, eyes locked forward",
+     "Blade resting on the shoulder, hip cocked, free hand beckoning: come on"
+    ],
+    "sprite": [
+     "Idle facing right: side-on fencing guard, blade forward, free arm curled up behind",
+     "Attack facing right: long fencing lunge with the blade arm fully extended and the free arm flung back",
+     "Alternate attack: rising diagonal slash with the body twisting up and through"
+    ]
+   },
+   {
+    "skill": "Unarmed",
+    "splash": [
+     "Fighting stance, lead fist drawn large toward the camera, torso twisted, shoulders and abs showing through the open top",
+     "High kick with the kicking leg above head height and the arms flung out for balance, supporting foot planted",
+     "Wide stance, chest out, cracking the knuckles, grinning down at the viewer"
+    ],
+    "sprite": [
+     "Idle facing right: guard up, bouncing on the balls of the feet, chin tucked",
+     "Attack facing right: straight punch with full shoulder rotation, rear fist pulled back to the ribs, back heel lifted",
+     "Alternate attack: roundhouse kick at head height, torso leaning away"
+    ]
+   },
+   {
+    "skill": "Shooting",
+    "splash": [
+     "Bow at full draw, string touching the cheek, drawing elbow high, back arched, body sideways and face turned to the viewer",
+     "Bow held low at the side with an arrow nocked, glancing back over the shoulder, weight on one hip",
+     "Kneeling shot, one knee down, aiming up and across the frame, hair blown back"
+    ],
+    "sprite": [
+     "Idle facing right: bow held low and diagonal, arrow nocked, relaxed side stance",
+     "Attack facing right: full draw with the bow arm straight to the right and the drawing elbow high behind the head",
+     "Release: string hand snapped back past the ear, small recoil step backward"
+    ]
+   },
+   {
+    "skill": "Throwing",
+    "splash": [
+     "Pitcher's wind-up: throwing arm cocked far back behind the head, front knee lifted, other hand pointing at the target",
+     "A fan of knives held up between the fingers beside the face, sly look over them",
+     "Javelin raised beside the head, body leaning back, about to launch"
+    ],
+    "sprite": [
+     "Idle facing right: a knife flipped in one hand, side stance",
+     "Attack facing right: overhand release with the arm whipped forward past the head and the back leg kicking up",
+     "Alternate attack: low sidearm fling with the body coiled and then unwinding"
+    ]
+   },
+   {
+    "skill": "Fire Magic",
+    "splash": [
+     "Palm thrust toward the viewer holding a fireball, other hand pulled back, wide stance, coat whipping upward in the heat",
+     "Fist raised overhead wrapped in flame, chest thrust out, roaring",
+     "Fire spiraling up around the body from the feet, arms spread wide"
+    ],
+    "sprite": [
+     "Idle facing right: flame cupped in one hand at the hip, other hand open",
+     "Attack facing right: two-handed push sending a fire blast right, front knee bent, leaning in",
+     "Wind-up: both hands pulled back to one side gathering fire"
+    ]
+   },
+   {
+    "skill": "Frost Magic",
+    "splash": [
+     "Calm and poised: one hand raised palm-up with an ice crystal floating above it, weight on one leg, cool half-lidded gaze",
+     "Staff driven into the ground with ice spikes bursting outward, cape lifted",
+     "Arm swept wide in an arc trailing frost, body turned in the motion"
+    ],
+    "sprite": [
+     "Idle facing right: upright, staff or hand held forward, frost mist at the feet",
+     "Attack facing right: arm swept flat to the right scattering ice shards",
+     "Alternate attack: staff slammed down in front, ice spike rising to the right"
+    ]
+   },
+   {
+    "skill": "Lightning Magic",
+    "splash": [
+     "Leaping with a fist or blade raised skyward to catch a bolt, hair standing on end; feet clear of the ground but inside the frame",
+     "Finger-gun pointed at the viewer crackling with electricity, cocky grin",
+     "Crouched low with one hand on the ground, sparks running up the arms, about to burst forward"
+    ],
+    "sprite": [
+     "Idle facing right: loose stance, small sparks along the arms",
+     "Attack facing right: arm thrown forward with a bolt from the fingertips, body leaning hard into the throw",
+     "Wind-up: crouched with both fists charged at the hips"
+    ]
+   },
+   {
+    "skill": "Holy Magic",
+    "splash": [
+     "Standing tall with one hand raised and light pouring down, face tilted up, the other hand over the heart",
+     "Mace or staff raised overhead in both hands, about to smite, glow behind",
+     "Kneeling with one knee down and a palm extended toward the viewer, offering healing light"
+    ],
+    "sprite": [
+     "Idle facing right: staff planted upright beside the body, serene",
+     "Attack facing right: mace brought down in an overhead smite",
+     "Cast: hand raised forward-right, palm open, light gathering"
+    ]
+   },
+   {
+    "skill": "Dark Magic",
+    "splash": [
+     "Leaning back with one hand spread over half the face, the other trailing shadow tendrils, smug smile",
+     "Floating slightly with the toes pointed and the cape spread like wings, shadows pooling below",
+     "Pulling a shadow orb in toward the chest with both hands, head tipped, eyes glowing"
+    ],
+    "sprite": [
+     "Idle facing right: slouched and confident, shadow curling from one hand",
+     "Attack facing right: clawed hand thrust forward casting a shadow bolt",
+     "Alternate attack: both arms swept outward releasing a dark wave"
+    ]
+   },
+   {
+    "skill": "Animal Companion",
+    "splash": [
+     "Hero and a large beast back to back, the hero's hand resting on its head, both looking at the viewer",
+     "Pointing forward in command while the beast lunges past at the hero's side",
+     "A hawk landing on the raised forearm, hero looking up at it, other hand on the hip"
+    ],
+    "sprite": [
+     "Idle facing right: the beast sits beside the hero's legs, smaller than the hero, inside the same cell",
+     "Attack facing right: hero points right and the beast leaps right ahead of them",
+     "Alternate attack: the hero strikes with a short weapon while the beast bites at the same target"
+    ]
+   }
+  ],
+  "hurt": [
+   "Recoil: knocked back with the torso bent away from the blow, one arm still up in guard, the weapon still gripped, teeth gritted. Defiant, never limp.",
+   "One knee down, leaning on the weapon (planted sword, spear or staff) like a crutch, glaring up and forward through messy hair.",
+   "Clutching a wounded arm or side with one hand while the weapon hand stays raised. The tears in the clothes sit at the sleeve, shoulder, thigh or midriff, so they show muscle while the art stays safe for work.",
+   "For side-view sprites the hurt pose faces right like the others: the body leans back to the left, the head stays up and the eyes stay on the enemy.",
+   "The hurt pose should differ from the attack pose in silhouette (lower, bent, braced). It must not be the attack pose with rips added."
+  ],
+  "celebrate": [
+   "Weapon thrust straight up overhead in one hand, the other fist pumping, mouth open in a shout, one foot up on an imaginary step.",
+   "Weapon slung back on the shoulder, free hand giving a peace sign or thumbs-up, wink and grin at the viewer. The pose is aware of the camera, as if performing for an audience.",
+   "Flexing for the crowd: one or both arms curled up to show the biceps, chest out, big confident laugh. Suits muscular builds.",
+   "Spinning the weapon in a showy flourish, hair and coat still swinging, ending in a cocky hip-out stance.",
+   "Casters celebrate with their element: a small burst of fire, frost or light tossed up and caught in an open hand, with a smug smile."
+  ],
+  "work": [
+   "The work pose has the same energy as the attack pose, with a tool in place of the weapon: show the top of the motion, sleeves rolled up, focused face, a little sweat.",
+   "Smithing: hammer raised high at the top of the swing over an anvil, other hand gripping tongs, apron over a bare or open-shirted torso, wide stance.",
+   "Cooking: tossing food in a pan with one hand while leaning back, the other hand on the hip, apron on, playful grin.",
+   "Farming: hoe raised overhead about to strike the soil, or a sheaf of grain hoisted on one shoulder with the free hand wiping the brow.",
+   "Alchemy: a flask held up to eye level and examined, other hand pouring from a second vial, leaning in with one hip cocked.",
+   "Crafting and building: a heavy beam or sack carried on the shoulder in mid-stride, showing off the arms and back.",
+   "Keep the tool and its station (anvil, pot, field, bench) small and inside the cell, so the hero's silhouette still dominates."
+  ],
+  "work_note_unused": "[]",
+  "avoid": [
+   "A symmetrical, front-facing stance: both feet flat and parallel, arms hanging at the sides, eye-level camera. This is the default stiff pose.",
+   "The weapon held upright in front of the body, so it splits or hides the face and torso.",
+   "The same pose for every class (for example, sword raised high for everyone). Each skill needs its own signature silhouette.",
+   "Idle and attack too alike, or hurt looking like attack with rips. Each of the six cells should read differently as a silhouette.",
+   "The mushy middle of a motion. Show the wind-up or the full extension, not the halfway point.",
+   "Limbs pressed against the torso or overlapping so the silhouette merges into a blob, especially at sprite size.",
+   "Extreme foreshortening in the sprites: it turns into unreadable anatomy at small size. Save foreshortening for the splash.",
+   "A sprite that faces left or straight at the viewer. Every sprite faces right; the torso may turn three-quarters toward the viewer.",
+   "Tiny or toy-like weapons. Oversized weapons frame the body and read as heroic.",
+   "A passive, demure posture for women (hands clasped, knees together). Women and men alike get grounded, assertive, athletic poses, with the women's curves shown through hip shift and arch.",
+   "Sex appeal through exposure or crotch- or chest-centred framing. Keep appeal in posture, fit and gaze; torn clothes appear in the hurt pose only.",
+   "Busy effects (light streaks, sparks, big auras) that bury the body. The designer ruled out streaks and sparks on the splash, and an effect should support the pose, not replace it.",
+   "Feet cut off by the frame, or a figure floating with no clear ground line."
+  ],
+  "framing": "Live A Hero's card art is a tall portrait crop (its fan-art contest asks for 3:2 portrait), and like most gacha card art it often cuts the figure at the thigh or knee to get closer and look more dynamic. In its Fire Emblem Heroes-style variants, the attack and special art push the figure toward the camera. We cannot crop, because our splash must show the whole body from head to feet. So we get the dynamism another way: a mild low camera; a body on a diagonal (lunge, crouch, twist), which also shortens the figure so it fits; the weapon sweeping across the frame; one foreshortened hand or weapon tip; and coat, hair or cape flaring outward to fill the space. Standing and lunging poses are safest. Leaping is allowed, but ask for both feet visible with a clear gap to the ground and a margin around the whole figure, or the image model will crop the feet. Prompt for 'full body, head to toe in frame, small margin around the figure'. Since the image model ignores asked heights (E-0041 finding), get size and presence from stance, not from stated height. The splash may turn three-quarters toward the viewer; the six sprites stay side-view facing right. Live A Hero heroes are live-streamed performers, so the neutral and celebrate art can play to the camera: eye contact, a wink, a flex. That justifies posing for the viewer without breaking the fiction. A caveat on sources: web material about Live A Hero's poses is thin (its English wiki covers mechanics, not art, and TV Tropes and pixiv blocked fetching). The Live A Hero specifics above come from what could be checked (two portraits per hero, with an upgraded illustration at 5 stars; themed signature weapons such as Kyoichi's giant triangle ruler and balls; fitted hero suits and combat suits; a cast of many builds) plus general knowledge of the style, written as principles in our own words.",
+  "sources": [
+   "https://liveahero-wiki.github.io/guide/hero",
+   "https://liveahero-wiki.github.io/guide/battle",
+   "https://liveahero-wiki.github.io/charas/kyoichi/",
+   "https://live-a-hero.jp/",
+   "https://koubo.jp/contest/380796",
+   "https://rpggamers.com/game/live-a-hero",
+   "https://m-apps.qoo-app.com/en-US/app/15378",
+   "https://zh.moegirl.org.cn/Template:LIVE_A_HERO",
+   "https://lr.us.psf.lt/r/FireEmblemHeroes/comments/1dzp8tx/our_next_resplendent_is_seth/lch62mb/?context=3",
+   "https://gonintendo.com/stories/288946-fire-emblem-heroes-devs-talk-risque-character-art-sacred-coins-i"
+  ],
+  "game": "live-a-hero"
+ }
+]

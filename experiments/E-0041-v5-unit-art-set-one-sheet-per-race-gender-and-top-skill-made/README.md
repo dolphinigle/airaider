@@ -49,6 +49,19 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 
 **Splash poses back to dynamic (designer: "the first one where you made wolfkin leap forward for the splash art is amazing, dont know why you changed that. my only concern before was the elf not being full body shown"):** run 10 made every splash upright at eye level so heights could be compared; since the game sets heights anyway, the template now asks only for the whole body inside the panel. The wolfkin leap, the knight's low heroic angle and the catkin's mid-leap are restored; the elf, whose full-body over-the-shoulder look was blocked by moderation, floats facing the viewer. Lesson: keep a constraint to what the designer asked for (full body), not to what a side goal (comparable heights) seemed to need.
 **The table (no images; designer: a fixed set, one sheet per race x gender x top skill):** a workflow of six Opus writers (one per race) and one for foes filled the key fields (body, color, personality, work, carries) in `table/<race>.json` and `table/foes.json`: 372 unit rows plus 12 foe rows, with the four reviewed units copied word for word. A variety reviewer then fixed sameness across races: the races, written separately, had locked each battle skill to one trade (Holy Magic was Doctor in 12 of 12), repeated about 40 work moments and 12 personalities, and shared weapons and outfit schemes. After the fix every work line and personality is unique and no skill-to-trade pairing is above 6 of 12. `table-page.mjs` builds the review page (filterable by race, gender and skill kind). Lesson: parallel writers drift into the same picks unless a cross-set reviewer runs after them.
+
+**Pose research (designer: "for poses inspiration you can take a look at fire emblem heroes or live a hero"):** two Opus web researchers, one per game, wrote pose principles, ideas per battle skill (splash and sprite), hurt, celebrate and work ideas, and what to avoid, in our own words (`research/poses.json`). They agree on these principles:
+- a mildly low camera;
+- contrapposto and one clear line of action;
+- the weapon on a diagonal, framing the body and never hiding the face;
+- a silhouette with gaps between the limbs;
+- arms doing different jobs;
+- the extreme frame of a motion, never the middle;
+- one foreshortened element toward the viewer, in the splash only;
+- appeal from posture (an arch, a cocked hip, an opened torso, the gaze);
+- the pose set by build: heavy builds plant wide, lean builds twist and leap.
+
+To show the full body without cropping, they suggest putting the body on a diagonal (lunge, crouch, twist), which also shortens the figure so it fits. These principles steer the per-row pose writing; the template stays short.
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
