@@ -12,12 +12,12 @@ export const HEIGHTS = { // cm, top of head (ears and horns not counted)
 // Run 11 (designer: "i like the wolfkin style better though, wish it can be put on everyone"): two variants, VARIANT=a|b|c.
 // a: describe the wolfkin's rendering in words, after D-0319's style line. b: name the art tradition (bara and kemono gacha) for every sheet, saying plainly when the hero has no fur.
 export const RENDER_A = `Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows, a rugged, gritty finish.`;
-// c: a without "rugged, gritty finish", which read as worn, ragged clothes in every pose (run 11a).
+// c is the default (designer, 2026-11-02: "yup third one is great"). c: a without "rugged, gritty finish", which read as worn, ragged clothes in every pose (run 11a).
 export const RENDER_C = `Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows.`;
 const useLine = (furry, v) => v === 'b'
   ? `Use: one character's art sheet for a Japanese mobile gacha game drawn in the bara and kemono art tradition, with a cast of humans, elves and beastfolk${furry ? '; this hero is a kemono (furry)' : '; this hero has human skin and no fur'}:`
   : `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}:`;
-export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work, variant = process.env.VARIANT }) => `${useLine(furry, variant)} a full-body splash plus six in-battle sprites for a side-view auto-battler.
+export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work, variant = process.env.VARIANT ?? 'c' }) => `${useLine(furry, variant)} a full-body splash plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
 Splash (left third): the full body from head to feet, standing upright, seen straight on at eye level, the head near the panel's top edge and both feet on its bottom edge; ${splash}, with bright light streaks and sparks.

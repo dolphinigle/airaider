@@ -12,7 +12,7 @@ const card = (id, u) => {
   const sw = u.colors.map(([n, c]) => `<span class="swatch"><i style="background:${c}"></i>${esc(n)}</span>`).join('');
   const P = u.poses;
   return `<article id="${id}">
-      <figure><img src="img/${id}-run10.jpg" alt="Run 10 sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>Run 10, made from these specs (full-body splash)</figcaption></figure>
+      <figure><img src="img/${id}-run11c.jpg" alt="Run 11 C sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>Run 11 C, made from these specs (full-body splash, inked rendering)</figcaption></figure>
       <div class="body">
         <h2>${esc(u.name)}</h2>
         <div class="chips"><span class="chip">${u.race}</span><span class="chip">${u.gender}</span><span class="chip">${esc(u.skill)}</span><span class="chip">${esc(u.build)}</span></div>
@@ -43,7 +43,7 @@ const body = `
 <div class="wrap">
   <header>
     <h1>Four hero specs</h1>
-    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 10, made from these specs: every splash is now full body, and the game will scale each one by a fixed height per race and gender (wolfkin man 192 cm, human man 178, elf woman 176, catkin woman 156; see the strip below). Fields marked <span class="tag new">changed</span> changed in run 10.</p>
+    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 11 C (the style you picked), made from these specs: every splash is now full body, and the game will scale each one by a fixed height per race and gender (wolfkin man 192 cm, human man 178, elf woman 176, catkin woman 156; see the strip below). Fields marked <span class="tag new">changed</span> changed in run 10.</p>
     <figure style="margin:12px 0 0"><img src="img/heights.jpg" alt="The four full-body splashes scaled in code to their heights on one baseline" style="max-width:100%;border-radius:8px"><figcaption>Splashes scaled in code by height, on one baseline</figcaption></figure>
     <section style="margin-top:20px"><h2 style="margin:0 0 6px">Style test (run 11): the wolfkin's inked look on everyone</h2>
       <p style="margin:0 0 8px">Why the wolfkin looked different: only his prompt named two art genres ("bara" in his build, "kemono (furry)" in the first line), and the model drew him the way those communities draw (bold inking, hatched muscles, painted shading). Run 11 tries to give everyone that look. Rows, top to bottom: <b>run 10</b> (current), <b>A</b> describes that rendering in words after the style line ("bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows, a rugged, gritty finish"), <b>B</b> names the genre for every sheet ("drawn in the bara and kemono art tradition", saying plainly when a hero has no fur), <b>C</b> is A without "rugged, gritty finish". A gives everyone the look but turns every outfit ragged; B barely moves the human and elf; <b>C gives everyone the look and keeps the clothes whole outside the hurt pose (Claude's pick)</b>.</p>
