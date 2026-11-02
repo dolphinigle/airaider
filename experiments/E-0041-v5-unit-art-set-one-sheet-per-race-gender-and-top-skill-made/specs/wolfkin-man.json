@@ -76,7 +76,7 @@
   "gear": "a long halberd hung with a torn enemy banner",
   "details": "a necklace of enemy fangs; a notch bitten out of one ear",
   "poses": {
-   "splash": "a slow, menacing half-turn, glancing back over his shoulder at the viewer, the halberd held low behind him in both hands ready to sweep, the torn banner trailing, cloak swirling, seen from a low angle",
+   "splash": "striding toward the viewer with the halberd swung low across his body in both hands, ready to sweep, the torn banner trailing behind him, cloak swirling, his menacing face turned to the viewer, seen from a low angle",
    "idle": "standing tall and still, the halberd planted upright with the banner hanging, free hand resting on his belt",
    "attack": "a huge horizontal sweep of the halberd to the right at full reach, his body twisted into it, the axe blade trailing an arc",
    "hurt": "pushed back a step, the halberd shaft raised crosswise to block, teeth bared, the cloak ripped and one pant leg torn open at the thigh",
@@ -84,7 +84,8 @@
    "work": "animal handling: brushing down the neck of a black warhorse standing beside him, his eyes on the horizon"
   },
   "changed": [
-   "face"
+   "face",
+   "splash"
   ]
  },
  {
@@ -209,7 +210,7 @@
   "gear": "a cavalry sabre",
   "details": "a silver medal pinned to the jacket; white gloves",
   "poses": {
-   "splash": "a fencer's lunge toward the viewer, the sabre extended in one hand, the other arm raised behind him for balance, the short cape snapping out, his body on a long diagonal",
+   "splash": "a fencer's lunge on a long diagonal across the panel, front knee bent and back leg straight, the sabre extended in one hand, the other arm raised behind him for balance, the short cape snapping out, his face turned to the viewer",
    "idle": "standing straight at parade rest, the sabre held point-down in front of him, free hand behind his back",
    "attack": "a wide horizontal slash to the right, the sabre swept out at full reach at shoulder height, back straight, the short cape flying out behind him",
    "hurt": "parrying a heavy blow with the sabre held high, one knee buckling, the jacket torn from one shoulder and the breeches split at the thigh",
@@ -220,7 +221,8 @@
    "attack",
    "work",
    "body",
-   "clothes"
+   "clothes",
+   "splash"
   ]
  },
  {
@@ -1367,7 +1369,7 @@
    "attack": "a long lunge to the right, the scalpel flicked out at full reach in a precise slash, the coat tails swinging back behind him",
    "hurt": "stumbling back with an arm raised, glasses askew, the coat torn and the vest ripped open",
    "cheer": "a shy little wave with an awkward smile",
-   "work": "doctor: stitching a wound with steady hands on a patient lying on a cot beside him, a lamp held close"
+   "work": "doctor: stitching a wound with steady hands on a patient lying on a cot beside him, the patient drawn as a plain dark silhouette, a lamp held close"
   },
   "changed": [
    "attack",
