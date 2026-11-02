@@ -33,12 +33,15 @@
   "poses": {
    "splash": "vaulting over a low barricade toward the viewer, one boot on top of it, cutlass slashing forward, the hand-axe cocked back to throw, shirt flaring open, seen from a slightly low angle",
    "idle": "slouched with his weight on one hip, the cutlass resting on his shoulder, tossing the hand-axe lazily in the other hand",
-   "attack": "a fast lunging cutlass slash to the right, the hand-axe raised behind for the follow-up",
+   "attack": "a long lunging cutlass slash out to the right at full reach, front knee bent deep, the hand-axe swung back behind him for the follow-up",
    "hurt": "staggered back, the cutlass held up to parry, teeth gritted, the shirt ripped half off one shoulder and a pants leg torn at the thigh",
    "cheer": "biting a stolen gold coin and laughing, the cutlass slung over his shoulder",
-   "work": "a taunt: crooking two fingers toward the enemy to come at him, chin up, the cutlass held low and loose"
+   "work": "a taunt: leaning sideways toward the enemy at his right, crooking two fingers to come at him, chin up, the cutlass held low and loose out behind him at arm's length"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -75,12 +78,15 @@
   "poses": {
    "splash": "standing one foot up on a pile of shattered shields, the greatsword planted point-down beside her with one hand on the hilt, the other hand on her hip, the skull banner and her crimson hair whipping in the wind, looking down at the viewer from a low angle",
    "idle": "a wide planted stance, the greatsword resting across both shoulders behind her neck, wrists hooked over it",
-   "attack": "a huge one-armed horizontal greatsword sweep to the right, her whole body twisted into it",
+   "attack": "a huge one-armed horizontal greatsword sweep out to the right at shoulder height, her whole body twisted into it, the blade at full reach",
    "hurt": "driven back a step, the greatsword raised flat to block, snarling, the breastplate strap cut and the war skirt torn, one arm across her chest to hold the breastplate in place",
    "cheer": "throwing her head back in a booming laugh, the greatsword raised high in one fist",
-   "work": "a taunt: the greatsword planted point-down beside her, drawing her thumb slowly across her throat toward the enemy with a slow smirk"
+   "work": "a taunt: leaning on the greatsword planted point-down at arm's length beside her, drawing her thumb slowly across her throat toward the enemy at her right with a slow smirk"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -117,12 +123,15 @@
   "poses": {
    "splash": "lunging toward the viewer in three-quarter view with jaws gaping, front paws spread and claws out, hind legs pushing off the ground, seen from a low angle",
    "idle": "prowling low, head down below the shoulders, hackles raised",
-   "attack": "a leaping bite to the right, body fully stretched mid-air, jaws open wide",
+   "attack": "a long leaping bite to the right, body stretched flat mid-air from tail to snout, front claws reaching, jaws open wide",
    "hurt": "knocked onto its side and scrambling back up, yelping, ears flat, the rope collar torn and the fur on one flank scuffed and matted",
    "cheer": "standing over its kill with its head thrown back, howling",
-   "work": "a pack call: crouched on its haunches, head low, calling the pack with a long snarling howl, eyes fixed right"
+   "work": "a pack call: crouched on its haunches, head low, a long snarling howl toward the right as two shadowy wolves of its pack lope in beside it"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -159,12 +168,15 @@
   "poses": {
    "splash": "reared up to full height, both scythe-clawed forearms raised wide above its head, roaring down at the viewer, embers swirling, seen from a very low angle",
    "idle": "on all fours, shoulders hunched high, head lowered with the horns forward, breath steaming",
-   "attack": "rearing and slamming both scythe claws down to the right, the ground cracking under them",
+   "attack": "rearing and raking both scythe claws down and across to the right at full reach, the ground cracking in a long line under them",
    "hurt": "recoiling back onto its haunches, one forearm raised to shield its face, a bone plate cracked off its shoulder and the fur on its side singed",
    "cheer": "beating its chest with both forearms and roaring, embers bursting off its back",
-   "work": "a second attack: head lowered, charging horns-first to the right, the ground breaking under its feet"
+   "work": "a second attack: head lowered, charging horns-first to the right in a long rush, broken ground and embers trailing far behind it"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -201,12 +213,15 @@
   "poses": {
    "splash": "stepping forward in a jerky lurch, the spear thrust out on a diagonal toward the viewer, the cracked shield held low, the tattered cloak trailing, seen from a low angle",
    "idle": "standing stiffly at attention, the shield up and the spear upright beside it",
-   "attack": "a straight-armed spear thrust to the right from behind the shield",
+   "attack": "a long straight-armed spear thrust to the right at full reach, one bony leg stretched back, the shield tucked close behind it",
    "hurt": "knocked back with bones rattling loose, the skull twisted round, the shield split in half and the mail shirt torn open",
    "cheer": "jaw hanging open in a silent clattering laugh, the spear raised stiffly overhead",
-   "work": "a second attack: braced behind the shield in a tight shield wall stance, spear leveled over the top toward the right"
+   "work": "a second attack: braced behind the shield in a low shield wall stance, the spear leveled far out over the top toward the right"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -243,12 +258,15 @@
   "poses": {
    "splash": "floating and leaning back on the air, one arm spread wide with souls swirling from her palm, the skull staff raised in the other, the mist of her lower body trailing in a long curve, looking down at the viewer with a mocking smile",
    "idle": "hovering upright, the staff held loosely in one hand, the other hand resting under her chin",
-   "attack": "sweeping the skull staff to the right to fling a stream of shrieking violet souls",
+   "attack": "sweeping the skull staff out to the right at full reach to fling a long stream of shrieking violet souls far ahead",
    "hurt": "recoiling in the air, one arm raised to shield her face, the gown torn at the side and the sheer overlay ripped, holding the torn fabric to her chest, glaring",
    "cheer": "a slow, mocking clap of her gloved hands, laughing coldly, the staff floating beside her",
-   "work": "a second spell: raising the staff overhead as skeletal hands claw up out of the ground before her"
+   "work": "a second spell: sweeping the staff low to the right as a long line of skeletal hands claws up out of the ground beside her"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -285,12 +303,15 @@
   "poses": {
    "splash": "stomping forward in a heavy wide stance, the hammer-fist cocked back, the shoulder launcher swiveled toward the viewer, steam blasting from its back vents, seen from a low angle",
    "idle": "standing square, arms hanging heavy, gears turning slowly",
-   "attack": "a piston-driven hammer-fist punch to the right, the arm extended to full length",
+   "attack": "a piston-driven hammer-fist punch to the right, the arm telescoping out to full length, the other arm braced back, steam blasting behind",
    "hurt": "rocked back on its heels, sparks bursting from its joints, a chest plate bent loose and gears spilling",
    "cheer": "both arms raised stiffly, steam whistling from every vent, the eye flashing",
-   "work": "a second attack: braced low with one knee down, firing the shoulder bolt-launcher to the right with recoil"
+   "work": "a second attack: braced low with one knee down, firing the shoulder bolt-launcher to the right with recoil, the bolt streaking far ahead trailing steam"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -327,12 +348,15 @@
   "poses": {
    "splash": "stepping forward with the monolith maul hoisted overhead in both arms, red runes flaring, rubble falling from its body, the whole towering body seen from a low angle",
    "idle": "standing tall, the monolith maul resting head-down on the ground, both hands stacked on the handle",
-   "attack": "bringing the monolith maul crashing down to the right, shockwave cracks spreading",
+   "attack": "a huge low sideways swing of the monolith maul out to the right at full reach, its stone body twisted into it, shockwave cracks spreading across the ground",
    "hurt": "staggering back on one knee, a huge slab sheared off its shoulder, cracks spidering across its chest, moss and vines torn away",
    "cheer": "raising one fist high, its runes blazing bright red",
-   "work": "a second attack: chest slabs opened wide, firing a beam of molten red light from its core to the right"
+   "work": "a second attack: chest slabs opened wide, firing a long beam of molten red light from its core far out to the right"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -369,13 +393,18 @@
   "poses": {
    "splash": "crouched low on her toes like she is about to spring, the dagger held up beside her grinning face, the open tome floating above her other hand with teal light spilling out, hair flying, leaning toward the viewer",
    "idle": "swaying on her heels, hugging the tome to her chest, the dagger dangling from two fingers",
-   "attack": "a wild leaping stab to the right, the dagger plunging down in both hands, hair whipping",
+   "attack": "a wild leaping stab to the right, body stretched out flat in the air, the dagger thrust ahead in both hands at full reach, hair whipping",
    "hurt": "flung backward with her arms flailing, the wrap top torn loose and the sash skirt ripped, one arm across her chest, still giggling",
    "cheer": "spinning in a giddy circle with the tome held overhead, laughing",
-   "work": "a second spell: chanting from the floating open tome as teal tendrils of light lash out to the right"
+   "work": "a second spell: chanting from the floating open tome as long teal tendrils of light lash far out to the right"
   },
-  "changed": [],
-  "foe": true
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "foe": true,
+  "posture": "crouching"
  },
  {
   "name": "Eldritch horror",
@@ -411,12 +440,15 @@
   "poses": {
    "splash": "rising up and spreading every tentacle and both wings wide in a huge fan around itself, the great eye glaring at the viewer, the crown of eyes blazing, seen from a low angle",
    "idle": "hunched on its coils, tentacles slowly writhing, wings half folded",
-   "attack": "lashing a bundle of tentacles out to the right like whips, the mouths shrieking",
+   "attack": "lashing a long bundle of tentacles far out to the right like whips at full reach, the mouths shrieking",
    "hurt": "recoiling and curling in on itself, the great eye squeezed shut, tentacles slashed and a wing torn ragged",
    "cheer": "all its eyes opening wide at once, tentacles rippling upward, the crown of eyes spinning",
-   "work": "a second attack: the great eye glowing gold and firing a hypnotic spiral beam to the right"
+   "work": "a second attack: the great eye glowing gold and firing a widening hypnotic spiral beam far out to the right"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -453,12 +485,15 @@
   "poses": {
    "splash": "stretched tall and leaning forward over the viewer, one long blade-fingered hand reaching toward them, the other trailing behind, the body twisted, smoke streaming off its edges, seen from a low angle",
    "idle": "standing unnaturally still, slightly hunched, long arms hanging past its knees",
-   "attack": "a flickering teleport slash to the right, the shadow-blade fingers raking out, a trail of black smoke and static behind it",
+   "attack": "a flickering teleport slash to the right, one long arm raking out at full reach with shadow-blade fingers, a long trail of black smoke and static behind it",
    "hurt": "glitching apart, the body splitting into static lines, the shroud torn, arms raised to cover the static face",
    "cheer": "tilting its head sideways at a wrong angle, static flaring bright, blade fingers flexing",
-   "work": "a second attack: melting into a puddle of shadow on the ground with only one blade-fingered hand rising out of it toward the right"
+   "work": "a second attack: melted into a puddle of shadow stretching far along the ground to the right, one blade-fingered hand rising out of its far end"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  },
  {
@@ -495,12 +530,15 @@
   "poses": {
    "splash": "stepping forward in a graceful half-turn, drawing the slim blade from the cane in one smooth motion, a bow-like tilt of the head toward the viewer, the ring of mirror shards circling him, coat tails flaring",
    "idle": "standing perfectly still, both gloved hands resting on the top of the cane before him",
-   "attack": "a precise fencing lunge to the right, the cane-sword extended, the mirror shards flying ahead of the blade",
+   "attack": "a long precise fencing lunge to the right, the cane-sword extended at full reach, the free hand raised elegantly behind, the mirror shards flying ahead of the blade",
    "hurt": "stepping back with a hand raised, the mask cracked at one edge, the coat sleeve slashed and the shirt torn open, still composed",
    "cheer": "a deep, theatrical bow with one hand to his chest, the mirror shards spinning around him",
-   "work": "a taunt: adjusting one white glove while looking away, the mirror shards hovering in a wall before him"
+   "work": "a taunt: adjusting one white glove while looking away, the mirror shards hovering in a long wall stretched out to the right before him"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "foe": true
  }
 ]

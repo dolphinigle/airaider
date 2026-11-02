@@ -32,13 +32,14 @@
   "poses": {
    "splash": "planted in a wide, low power stance, the maul swung back over one shoulder in both hands, torso twisting into a huge swing, a soft determined smile at the viewer, seen from a low angle",
    "idle": "standing tall and calm, the maul head resting on the ground in front of him, both hands folded on the end of its haft",
-   "attack": "a ground-shaking two-handed swing bringing the maul down to the right, rubble flying",
+   "attack": "a huge sideways two-handed swing of the maul out to the right at full reach, his whole body turning with it, rubble flying ahead",
    "hurt": "turned shoulder-first into the blow, the maul haft held across his chest to absorb it, wincing, the gambeson ripped open at the shoulder and the pants torn at one knee",
    "cheer": "lifting the maul high in one hand with a big bashful laugh, the other hand rubbing the back of his head",
-   "work": "intimidation: looming in a wooden doorframe, arms crossed over his barrel chest, filling the frame, trying hard to look stern"
+   "work": "intimidation: filling a wide wooden doorway with his arms stretched out to both posts, blocking it, trying hard to look stern"
   },
   "changed": [
-   "body"
+   "attack",
+   "work"
   ]
  },
  {
@@ -74,14 +75,14 @@
   "poses": {
    "splash": "vaulting on the naginata like a pole, the butt planted on the ground behind him and his long body arcing through the air over the shaft, long legs stretched out, vest flaring, glasses glinting, a determined look, as if surprised at his own nerve",
    "idle": "standing straight and a little awkward, the naginata upright beside him, pushing his glasses up with one finger",
-   "attack": "a long reaching thrust of the naginata to the right, his whole body stretched out along the shaft",
+   "attack": "a long low lunge to the right, his whole lanky body stretched out along the naginata, the blade at full reach",
    "hurt": "staggered back, the naginata shaft raised crosswise to block, glasses knocked askew, the vest torn off one shoulder and the trousers ripped at the thigh",
    "cheer": "a flustered little fist pump, the naginata clutched to his chest, smiling shyly",
-   "work": "animal handling: brushing down a horse's flank with long strokes, mumbling to it with a soft smile"
+   "work": "animal handling: brushing down the long flank of a horse standing beside him with long strokes, mumbling to it with a soft smile"
   },
   "changed": [
-   "face",
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -116,12 +117,15 @@
   "poses": {
    "splash": "striding forward in three-quarter view, shield raised on the near arm, longsword drawn back on the far side ready to strike, cape streaming behind, seen from a slightly low angle",
    "idle": "a ready guard with knees bent, shield forward toward the right, sword held low behind it",
-   "attack": "a heavy downward cut over the top of his raised shield",
+   "attack": "stepping forward behind his raised shield, the longsword slashing out wide to the right at full reach",
    "hurt": "bracing behind his shield as it takes a blow, one knee bent, a pauldron dented and the tabard torn",
    "cheer": "raising his sword in a knightly salute, the faintest proud smile",
-   "work": "smithing, between strikes: holding a freshly forged blade up to the light to inspect its edge, beside an anvil"
+   "work": "smithing, between strikes: holding a freshly forged blade out at arm's length to the light to inspect its edge, an anvil beside him"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "furry": false
  },
  {
@@ -157,13 +161,14 @@
   "poses": {
    "splash": "springing sideways off one foot, body twisted in mid-air, the hook swords swinging out wide on either side, shirt flaring open, looking back at the viewer with a wild grin",
    "idle": "a loose slouch with his weight on one hip, one hook sword spinning on its crook, the other resting on his shoulder",
-   "attack": "both hook swords slashing across to the right in a scissoring cross, leaning into it",
+   "attack": "both hook swords slashing out far to the right in a wide scissoring cross, his body stretched low into the reach",
    "hurt": "spun half round, swords crossed to catch the blow, gritting his teeth, the shirt ripped down the back and one pant leg torn",
    "cheer": "both swords raised in a whooping victory, a cocky wink",
-   "work": "roguery: lounging with one boot crossed over the other, flipping a stolen gold coin off his thumb and watching it spin"
+   "work": "roguery: lounging on a crate with his long legs stretched out and boots crossed, flipping a stolen gold coin off his thumb in a high arc"
   },
   "changed": [
-   "cheer"
+   "attack",
+   "work"
   ]
  },
  {
@@ -199,13 +204,14 @@
   "poses": {
    "splash": "a fencer's lunge toward the viewer, the rapier pointed just past the camera, free hand raised elegantly behind him, cape flaring, winking at the viewer",
    "idle": "en garde: rapier forward, free hand on his hip, chest pushed out",
-   "attack": "a long fencing lunge to the right, the rapier fully extended",
+   "attack": "a long fencing lunge to the right, front knee deep, the rapier at full reach and the free hand raised elegantly behind him",
    "hurt": "leaning back out of a parry, rapier raised, still smirking, the poet shirt slashed open across the chest, one sleeve ripped away and the breeches torn at the thigh",
    "cheer": "a flourishing salute with the rapier, blowing a kiss",
-   "work": "performance: a deep sweeping bow, one arm out wide, the rose between his teeth, basking in applause"
+   "work": "performance: a deep sweeping bow with one arm flung out wide and the cape swept out the other way, the rose between his teeth, basking in applause"
   },
   "changed": [
-   "face"
+   "attack",
+   "work"
   ]
  },
  {
@@ -241,13 +247,14 @@
   "poses": {
    "splash": "a flying knee toward the viewer, one fist cocked back, the other arm out for balance, sash trailing, grinning at the viewer",
    "idle": "a bouncing boxer's stance, fists up, weight on the balls of his feet, chin tucked",
-   "attack": "a powerful straight punch to the right, his whole body twisting behind it, the back leg driving",
+   "attack": "a long lunging straight punch to the right, his arm at full reach and the back leg stretched far behind, his whole body behind it",
    "hurt": "doubled over from a body blow, arms guarding, the pants ripped at the hip and thigh and the wraps unraveling",
    "cheer": "pounding his chest with both fists and shouting",
-   "work": "crafting, taking a break: sitting cross-legged weaving a straw sandal, tongue poking out in concentration"
+   "work": "crafting, taking a break: sitting cross-legged weaving a long straw rope that trails out across the ground beside him, tongue poking out in concentration"
   },
   "changed": [
-   "gear"
+   "attack",
+   "work"
   ]
  },
  {
@@ -283,12 +290,15 @@
   "poses": {
    "splash": "dropped onto one knee on a diagonal, the longbow drawn to full and aimed just past the viewer, jerkin tails blowing, eyes calm over the arrow",
    "idle": "standing loose, the bow lowered in one hand with an arrow nocked, eyes scanning ahead",
-   "attack": "the longbow drawn to full, loosing an arrow to the right, back muscles taut",
+   "attack": "the longbow drawn to full in a wide archer's stance, loosing an arrow far to the right, back muscles taut, the arrow streaking ahead",
    "hurt": "half-turned away behind a raised forearm, the bow held clear, the jerkin ripped at the side and the pants torn at one knee",
    "cheer": "the bow raised overhead in one hand, a rare small smile",
-   "work": "alchemy: kneeling at a flat rock, grinding herbs in a stone mortar, arrows laid out beside him"
+   "work": "alchemy: kneeling at a long flat rock beside him, grinding herbs in a stone mortar, arrows and herb bundles laid out along the rock"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "posture": "kneeling"
  },
  {
@@ -324,14 +334,14 @@
   "poses": {
    "splash": "a pitcher's wind-up: leaning far back on one leg with the other knee raised high, one arm drawn back with three knives fanned between his fingers, the other arm pointing at the viewer, grinning at the viewer",
    "idle": "weight on one hip, tossing a knife up and catching it by the blade",
-   "attack": "a sidearm throw to the right, the arm whipping through, knives flying in a spread",
+   "attack": "a sidearm throw to the right, his arm fully extended at the end of the whip-through, a spread of knives flying far ahead",
    "hurt": "ducking and skidding back on one heel, arm raised, the shirt ripped open, a vest strap snapped and one knee torn through",
    "cheer": "a showman's bow with a knife spinning on each fingertip, winking",
-   "work": "performance: juggling three red apples high, grinning, one foot lifted playfully"
+   "work": "performance: juggling three red apples in a wide high arc from hand to hand, grinning, one foot lifted playfully"
   },
   "changed": [
-   "splash",
-   "face"
+   "attack",
+   "work"
   ]
  },
  {
@@ -344,7 +354,7 @@
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: bare-chested V-taper, sculpted abs and big pecs, thick arms",
-  "face": "slicked-back red hair, tanned skin, smoldering amber eyes, a square jaw",
+  "face": "slicked-back glossy dark-brown hair with one loose curl falling over his brow, tanned skin, smoldering amber eyes, a square jaw",
   "personality": "smug, passionate, teasing, warm-hearted",
   "expression": "a smug, flirty grin, one eyebrow raised",
   "colors": [
@@ -367,12 +377,16 @@
   "poses": {
    "splash": "twisting forward with one bare arm thrust out toward the viewer, flames bursting from his palm, the staff held back high, coat flaring open, grinning over the fire",
    "idle": "the staff propped on his shoulder, a small flame dancing in his free palm, weight on one hip",
-   "attack": "hurling a roaring fireball to the right from one hand, the staff swept back in the other",
+   "attack": "one arm thrust out to the right at full reach, a long roaring stream of fire blasting far ahead from his palm, the staff swept back in the other hand",
    "hurt": "thrown back with one arm shielding his face, smoke curling off him, the coat scorched and torn and the pants ripped at the thigh",
    "cheer": "a finger-gun pointed skyward with a burst of fire from its tip, winking",
-   "work": "doctor: kneeling over a patient's outstretched arm, pressing a glowing fingertip to the wound to cauterize it, wincing in sympathy"
+   "work": "doctor: kneeling beside a patient lying stretched out on the ground, pressing a glowing fingertip to the wound on his arm to cauterize it, wincing in sympathy"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "face"
+  ]
  },
  {
   "name": "Human frost prince",
@@ -384,7 +398,7 @@
   "build": "slender bishounen",
   "furry": false,
   "body": "a bishounen build: slender and tall, a narrow waist, long legs, long elegant fingers",
-  "face": "long glossy white-blond hair over one shoulder, pale skin, ice-blue eyes with long lashes, fine porcelain features",
+  "face": "long glossy deep-burgundy hair over one shoulder, pale skin, ice-blue eyes with long lashes, fine porcelain features",
   "personality": "proud, imperious, precise, demands worship",
   "expression": "a cold, disdainful look down his nose",
   "colors": [
@@ -407,12 +421,16 @@
   "poses": {
    "splash": "poised on tiptoe atop a jagged block of ice, one hand held out toward the viewer as if expecting it to be kissed, the staff raised high, hair and coat drifting in a frost wind, looking down at the viewer",
    "idle": "standing straight with his chin raised, the staff in one hand, inspecting the nails of the other",
-   "attack": "a sweeping flick of the staff to the right, sending a volley of jagged ice spears",
+   "attack": "a sweeping sideways flick of the staff to the right at arm's length, a long volley of jagged ice spears flying far ahead",
    "hurt": "recoiling, flushed and appalled, clutching his torn collar, the coat ripped off one shoulder and the shirt torn open",
    "cheer": "flipping his hair over his shoulder with one hand, eyes closed in smug satisfaction",
-   "work": "lore: seated reading a book by a single candle, his breath misting in the cold, one leg crossed over the other"
+   "work": "lore: seated in an armchair by a single candle, one leg crossed over the other, a long scroll unrolled across his lap and down to the floor, his breath misting in the cold"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "face"
+  ]
  },
  {
   "name": "Human storm mage",
@@ -447,14 +465,14 @@
   "poses": {
    "splash": "lifted off the ground on a crackling column of lightning, one knee drawn up and the other leg trailing, the rod thrust overhead with lightning forking from the orb, hair standing up, glaring at the viewer with a flustered blush",
    "idle": "arms crossed with the rod tucked under one, tapping a foot, sparks dancing on his fingertips",
-   "attack": "jabbing the rod to the right, a forked lightning bolt bursting from the orb",
+   "attack": "the rod thrust out to the right at full reach, a long forked lightning bolt bursting far ahead from the orb",
    "hurt": "knocked back on his heels, arms up, hair frizzed by sparks, blushing furiously, the jacket torn off one shoulder and the pants ripped at the knee",
    "cheer": "a small fist pump at his hip, chin turned up with a huffy pout and eyes shut",
-   "work": "athletics: sprinting flat out, arms pumping, his hair standing on end with static"
+   "work": "athletics: a long flat-out sprinting stride, arms pumping, glaring back over his shoulder at a rival left far behind"
   },
   "changed": [
-   "splash",
-   "cheer"
+   "attack",
+   "work"
   ]
  },
  {
@@ -490,14 +508,14 @@
   "poses": {
    "splash": "stepping forward with one arm raised high and a burst of golden light blooming from his palm, the tome open in the other hand, stole and coat tails sweeping, smiling warmly down at the viewer, seen from a low angle",
    "idle": "standing calm with the tome tucked under one arm, the other hand resting over the pendant on his chest",
-   "attack": "holding the tome open to the right as a beam of golden light blasts from its pages",
+   "attack": "holding the tome open out to the right at arm's length, a long beam of golden light blasting far ahead from its pages",
    "hurt": "bracing behind a flickering golden ward, one hand raised, the cassock-coat torn open across the chest and the stole slipping off",
    "cheer": "a gentle laugh, both arms opened wide as if for a hug",
-   "work": "cooking: ladling soup from a big pot into a wooden bowl, smiling kindly"
+   "work": "cooking: ladling soup from a big pot beside him into a row of wooden bowls on a bench, smiling kindly"
   },
   "changed": [
-   "body",
-   "gear"
+   "attack",
+   "work"
   ]
  },
  {
@@ -510,7 +528,7 @@
   "build": "slender bishounen",
   "furry": false,
   "body": "a bishounen build: slender and tall, a narrow waist, ringed elegant hands",
-  "face": "long glossy black hair, pale grey skin, crimson eyes with long lashes, sharp delicate features, dark lips",
+  "face": "long loose honey-blond waves, pale grey skin, crimson eyes with long lashes, sharp delicate features, dark lips",
   "personality": "cruel, elegant, sardonic, enjoys control",
   "expression": "a cruel, amused thin smile, eyes half-lidded",
   "colors": [
@@ -533,12 +551,16 @@
   "poses": {
    "splash": "floating off the ground and leaning back, one hand reaching languidly toward the viewer with dark mist coiling from his fingers, the staff held back, the robe spreading like wings, smiling down at the viewer",
    "idle": "leaning on the staff with one hand, the other trailing dark mist, head tilted",
-   "attack": "a lazy flick of the hand to the right, a lash of black and crimson energy whipping out, the staff raised",
+   "attack": "a lazy sideways flick of the hand to the right, a long lash of black and crimson energy whipping far out, the staff raised",
    "hurt": "stumbling back, a hand on the torn robe, the robe ripped from one shoulder, glaring with cold fury",
    "cheer": "throwing his head back in quiet laughter, arms spread, dark mist rising",
-   "work": "survival: sitting alone by a small campfire, chin resting on his ringed hand, smiling into the flames"
+   "work": "survival: sitting beside a small campfire with a rabbit roasting on a long spit across it, chin resting on his ringed hand, smiling into the flames"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "face"
+  ]
  },
  {
   "name": "Human houndmaster",
@@ -573,14 +595,17 @@
   "poses": {
    "splash": "crouched on one knee beside the huge war-hound as it lunges forward, one arm flung out commanding it, his body twisted toward the viewer",
    "idle": "standing with one hand on the head of the war-hound sitting at his side, both facing right",
-   "attack": "thrusting an arm forward to send the war-hound leaping to the right, fangs bared",
+   "attack": "one arm thrust out to the right sending the huge war-hound leaping far ahead, fangs bared, its body stretched out in mid-air",
    "hurt": "knocked back onto one knee, shielding the hound with his own body, the shirt ripped open and the mantle torn away",
    "cheer": "ruffling the hound's ears with both hands as it jumps up at him, a rare grin",
-   "work": "nature: picking wild berries from a bush, holding one out to the hound"
+   "work": "nature: picking wild berries from a bush beside him and holding one out to the hound sitting at his other side"
   },
   "changed": [
-   "gear"
-  ]
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Human sunshine druid",
@@ -615,12 +640,15 @@
   "poses": {
    "splash": "mid-leap with knees tucked, the sickle raised in one hand, the other hand scattering seeds that sprout vines and flowers around him, braid flying, beaming at the viewer",
    "idle": "standing light on his feet, the sickle held loosely, a little sprout curling up from his open palm",
-   "attack": "sweeping the sickle to the right as vines lash out of the ground the same way",
+   "attack": "a wide sideways sweep of the sickle to the right, a long wave of flowering vines bursting out of the ground far ahead",
    "hurt": "knocked back behind a raised arm as thorny vines rise to shield him, the wrap top torn half off and the trousers ripped at the thigh",
    "cheer": "jumping with both arms up in a burst of flower petals",
-   "work": "nature: kneeling to tend a row of seedlings, patting the soil with gentle hands"
+   "work": "nature: kneeling to tend a long row of seedlings beside him, patting the soil with gentle hands"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Human champion sprinter",
@@ -655,15 +683,17 @@
   "poses": {
    "splash": "exploding out of a sprinter's crouch toward the viewer on a steep diagonal, the back leg driving off the ground, one arm pumping forward, the towel flying off his neck, flashing a grin and a wink at the viewer",
    "idle": "stretching one arm across his chest, weight on one leg, the towel round his neck",
-   "attack": "a running flying kick to the right, body fully stretched",
+   "attack": "a running flying kick to the right, his body stretched out flat in the air, the kicking foot at full reach",
    "hurt": "skidding back on one knee, arms crossed to block, sweat flying, the top ripped open and the shorts torn at one leg",
    "cheer": "tugging the hem of his top up to mop his brow, showing off his abs, grinning",
-   "work": "athletics: mid-leap over a hurdle, legs split, arms reaching forward"
+   "work": "athletics: mid-leap over a hurdle in a long split, legs stretched far front and back, arms reaching forward"
   },
   "changed": [
-   "splash",
-   "cheer"
-  ]
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Human mine foreman",
@@ -698,15 +728,14 @@
   "poses": {
    "splash": "stomping one heavy boot forward on a diagonal, the pickaxe hoisted high in both hands for a downward blow, belly forward, the lantern swinging at his belt, grinning at the viewer, seen from a low angle",
    "idle": "standing at ease, the pickaxe resting on his shoulder, his other thumb hooked under his overall strap",
-   "attack": "a heavy overhead pickaxe strike down to the right, sparks flying",
+   "attack": "a big sideways swing of the pickaxe to the right at full reach, his whole round body turned into it, sparks flying ahead",
    "hurt": "staggered back, the pickaxe haft raised to block, the lantern swinging, the undershirt torn and the other overall strap snapped",
    "cheer": "patting his round belly with a big laugh, the pickaxe raised in the other hand",
-   "work": "mining: swinging the pickaxe into a rock face, chips of stone flying"
+   "work": "mining: a big two-handed pickaxe swing into a rock face at his right, chips of stone flying, a loaded ore cart behind him"
   },
   "changed": [
-   "splash",
-   "face",
-   "idle"
+   "attack",
+   "work"
   ]
  },
  {
@@ -742,13 +771,14 @@
   "poses": {
    "splash": "charging toward the viewer, the cleaver raised high in one hand and the iron pan thrust forward like a shield in the other, apron flaring, a cocky grin",
    "idle": "tapping the cleaver against his shoulder, the iron pan hanging from the other hand, weight on one hip",
-   "attack": "a full-body swing of the iron pan to the right, the cleaver cocked back in the other hand",
+   "attack": "a big full-body sideways swing of the iron pan out to the right at full reach, the cleaver cocked back in the other hand",
    "hurt": "knocked back with the pan held up as a shield, cursing, the chef's jacket ripped open and the apron string snapped",
    "cheer": "banging the cleaver on the pan and hollering",
-   "work": "cooking: flipping food high from the iron pan over a fire, flames leaping"
+   "work": "cooking: flipping food in a high arc from the iron pan over a long fire grill beside him, flames leaping"
   },
   "changed": [
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -784,12 +814,17 @@
   "poses": {
    "splash": "lunging out of a low crouch, swinging the hammer up toward the viewer, chisels clinking in the belt, spectacles glinting over a smirk",
    "idle": "spinning the hammer in one hand, the other thumb hooked in the toolbelt",
-   "attack": "a wild one-handed hammer swing to the right, a thrown chisel flying ahead of it",
+   "attack": "a wild one-handed sideways hammer swing to the right, his arm at full reach, a thrown chisel flying far ahead of it",
    "hurt": "thrown back clutching his spectacles, tools spilling from the belt, the shirt torn open and the pants ripped at the knee",
    "cheer": "tossing the hammer up and catching it, smug",
-   "work": "crafting: squinting closely at a tiny gear held in tweezers, spectacles pulled down his nose"
+   "work": "crafting: leaning over a long workbench beside him, squinting at a tiny gear held in tweezers, spectacles pulled down his nose, tools strewn along the bench"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Human couturier",
@@ -824,12 +859,15 @@
   "poses": {
    "splash": "a dramatic twirl on one heel, the tailcoat flaring, the shears snapping open toward the viewer, the tape measure flying out like a ribbon, a disdainful look over his shoulder",
    "idle": "one hand on his hip, the shears held up beside his face, one eyebrow cocked",
-   "attack": "a lunging stab of the open shears to the right, the tape measure lashing out like a whip",
+   "attack": "a long lunging stab of the open shears to the right at full reach, the tape measure lashing out far ahead like a whip",
    "hurt": "recoiling in horror at his own torn clothes, one hand clutched to his chest, the tailcoat ripped at the shoulder and the shirt torn open",
    "cheer": "arms raised in a grand presenting pose, chin up and eyes closed, waiting for applause",
-   "work": "tailoring: measuring a customer's chest with the tape measure held taut between his hands, a pin between his lips"
+   "work": "tailoring: measuring the outstretched arm of a customer standing beside him, the tape measure pulled taut at full length, a pin between his lips"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Human woodsman",
@@ -864,12 +902,17 @@
   "poses": {
    "splash": "crouched low on a diagonal, about to spring, the hatchet held back in one hand and the other hand on the ground, fur mantle blowing, eyes locked on the viewer",
    "idle": "standing loose, the hatchet hanging in one hand, head turned slightly as if listening",
-   "attack": "a hard downward hatchet chop to the right, his body following through",
+   "attack": "a big sideways hatchet chop to the right, his arm at full reach and his body following through",
    "hurt": "driven back into a crouch behind a raised forearm, the shirt torn open and the mantle half ripped off",
    "cheer": "a brief nod, the hatchet raised in a quiet salute",
-   "work": "survival: kneeling to blow gently on a small kindling fire, coaxing it alight"
+   "work": "survival: kneeling to blow gently on a small kindling fire, a long stack of split logs beside him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Human bard",
@@ -904,12 +947,15 @@
   "poses": {
    "splash": "a dancer's spin with one leg kicked high, the lute swung out to one side, the sash flying, leaning back and winking at the viewer",
    "idle": "the lute slung low on his hip, strumming idly, hip cocked",
-   "attack": "a ringing strum of the lute, a burst of glowing music notes blasting to the right, one leg lifted dramatically",
+   "attack": "a ringing strum of the lute, a long wave of glowing music notes blasting far out to the right, one leg lifted dramatically",
    "hurt": "staggering back with the lute held protectively to his chest, pouting, the bolero torn off one shoulder and the trousers ripped at the thigh",
    "cheer": "blowing kisses with both hands, the lute on his back",
-   "work": "performance: playing the lute mid-song, winking"
+   "work": "performance: playing the lute mid-song with one boot up on a barrel beside him, leaning out toward the crowd, winking"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Human loan shark",
@@ -944,14 +990,14 @@
   "poses": {
    "splash": "a slow step toward the viewer, leaning in, the open ledger held up in one hand while the other slides a stiletto from his sleeve, coat sweeping, a cold smile down at the viewer",
    "idle": "leafing through the ledger in one hand, the other hand in his coat pocket, weight on one leg",
-   "attack": "a sudden darting stab of the stiletto to the right, the ledger tucked under his arm",
+   "attack": "a long darting lunge to the right, the stiletto at full reach, the ledger tucked under his arm",
    "hurt": "pulled back with the ledger raised to block, his smile gone cold, the coat torn at the shoulder and the shirt ripped open",
    "cheer": "snapping the ledger shut with a satisfied smirk, tugging his gloves tight",
-   "work": "negotiation: shaking hands on a deal, gripping too hard, smiling"
+   "work": "negotiation: leaning across a small table beside him, shaking hands with a nervous client on its far side, gripping too hard, smiling"
   },
   "changed": [
-   "body",
-   "gear"
+   "attack",
+   "work"
   ]
  },
  {
@@ -987,13 +1033,14 @@
   "poses": {
    "splash": "a power stance on a diagonal beside the planted war banner streaming in the wind, the rolled map pointed toward the viewer like a sword, coat tails flying, looking down at the viewer",
    "idle": "standing straight, the banner pole in the crook of one arm, the other hand behind his back",
-   "attack": "driving the steel-tipped banner pole to the right like a spear, the banner whipping",
+   "attack": "a long lunge to the right driving the steel-tipped banner pole like a spear at full reach, the banner whipping",
    "hurt": "knocked onto one knee clutching the banner pole, still glaring, the coat torn and one epaulette ripped away",
    "cheer": "raising the banner high and calling the charge",
-   "work": "leadership: bent over a map, pointing sharply at one spot"
+   "work": "leadership: bent over a map spread across a long table beside him, pointing sharply at one spot"
   },
   "changed": [
-   "body"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1029,12 +1076,15 @@
   "poses": {
    "splash": "planted wide and heavy, swinging the chain in a loop overhead, the other brass-knuckled fist raised toward the viewer, looking down calmly",
    "idle": "standing still, the chain draped over his shoulders, cracking his neck",
-   "attack": "lashing the iron chain out to the right in a whipping arc, stepping into it",
+   "attack": "lashing the iron chain out far to the right in a long horizontal arc, stepping into it",
    "hurt": "taking the blow on crossed tattooed arms and sliding back, the vest ripped and the pants torn at the knee",
    "cheer": "a small calm smile, holding up a tiny flower in his huge hand",
-   "work": "intimidation: cracking his knuckles slowly, leaning forward to loom"
+   "work": "intimidation: cracking his knuckles slowly, leaning forward to loom over a cowering man at his right"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Human archivist",
@@ -1069,14 +1119,14 @@
   "poses": {
    "splash": "a sidestep on a diagonal through a gust of glowing runes, weight on the back leg, one tome open on his raised palm with letters swirling out of it, the other hand adjusting his glasses, coat tails swept back, a condescending look at the viewer",
    "idle": "reading an open tome held in one hand, not bothering to look up",
-   "attack": "snapping a tome shut toward the right, a burst of glowing runes striking out",
+   "attack": "snapping a tome shut toward the right, a long stream of glowing runes striking far out ahead",
    "hurt": "knocked back with pages flying, glasses askew, affronted, the coat torn off one shoulder and the shirt ripped open",
    "cheer": "a smug finger snap, tomes under one arm, as if he predicted it all",
-   "work": "lore: studying an old map through a magnifying lens, frowning"
+   "work": "lore: studying an old map spread across a long table through a magnifying lens, frowning"
   },
   "changed": [
-   "body",
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1112,13 +1162,14 @@
   "poses": {
    "splash": "a twisting overhead hammer swing toward the viewer, sparks spraying off the hammer, tongs in the other hand, muscles straining, scowling at the viewer",
    "idle": "the forge hammer resting on his shoulder, tongs hanging from the other hand, glaring",
-   "attack": "a crushing overhead hammer blow down to the right, sparks flying",
+   "attack": "a crushing sideways hammer swing to the right at full reach, his body twisted into it, sparks bursting ahead",
    "hurt": "blocking with the tongs held across his body, the apron strap snapped and the apron hanging loose, the pants torn at one thigh",
    "cheer": "arms crossed with a huff, chin turned up and eyes shut, blushing, a tiny proud smile",
-   "work": "smithing: hammering a glowing blade on an anvil, sparks flying"
+   "work": "smithing: hammering a long glowing blade laid across an anvil beside him, sparks flying"
   },
   "changed": [
-   "cheer"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1154,12 +1205,17 @@
   "poses": {
    "splash": "dropping into a low crouch toward the viewer, the poison dagger held reverse-grip beside his smiling face, coat tails flaring",
    "idle": "a languid slouch, twirling the dagger between his fingers",
-   "attack": "a lightning-fast lunging stab to the right, low and reverse-grip",
+   "attack": "a lightning-fast lunging stab to the right, low and reverse-grip, his body stretched out long behind the blade",
    "hurt": "twisting away from the blow, hissing through bared teeth, the coat torn open and one sleeve ripped off",
    "cheer": "tossing the dagger and catching it, a soft cruel giggle behind his hand",
-   "work": "roguery: crouched picking a lock, head tilted to listen"
+   "work": "roguery: crouched picking the lock of a big iron-bound chest beside him, head tilted to listen"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Human horse wrangler",
@@ -1194,12 +1250,15 @@
   "poses": {
    "splash": "spinning the lasso in a wide loop overhead, body twisted mid-throw, one boot forward, shirt flapping open, smiling at the viewer",
    "idle": "the lasso coiled over one shoulder, thumbs hooked in his belt, weight on one hip",
-   "attack": "throwing the lasso to the right, the loop flying out, his arm fully extended",
+   "attack": "throwing the lasso far to the right, the loop flying out wide, his arm fully extended",
    "hurt": "yanked off balance onto one knee, the lasso tangled, the shirt ripped open and the vest torn",
    "cheer": "swinging the coiled lasso overhead with a whoop",
-   "work": "animal handling: holding out an apple on his flat palm to a horse"
+   "work": "animal handling: holding out an apple on his flat palm to a horse standing beside him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Human field surgeon",
@@ -1234,15 +1293,14 @@
   "poses": {
    "splash": "a quick sidestep with his weight low on the back leg, one arm flung out holding the open satchel, the other hand flicking a scalpel between two fingers toward the viewer, coat tails swinging out in an arc, a reassuring smile at the viewer",
    "idle": "rolling up one sleeve, the satchel on his hip",
-   "attack": "a precise flick of the scalpel to the right, a quick slash",
+   "attack": "a long sidestep lunge to the right, the scalpel flicked out at full reach in a quick precise slash",
    "hurt": "turned to guard the satchel, wincing but composed, the coat torn down the back and the shirt ripped open",
    "cheer": "a tired, gentle smile, wiping his hands on a cloth",
-   "work": "doctor: stitching a wound with careful hands, the needle raised"
+   "work": "doctor: stitching a wound on the arm of a patient lying on a cot beside him, the needle raised"
   },
   "changed": [
-   "body",
-   "splash",
-   "clothes"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1278,11 +1336,14 @@
   "poses": {
    "splash": "leaning back laughing and flinging an arc of bubbling vials toward the viewer, lab coat flaring, goggles glinting",
    "idle": "swirling a bubbling vial up to his eye, head tilted, giggling",
-   "attack": "lobbing a fizzing green vial to the right, bursting into a toxic cloud",
+   "attack": "lobbing a fizzing green vial far to the right in a high arc, his arm fully extended, a toxic cloud bursting where it lands",
    "hurt": "reeling back coughing in a puff of his own smoke, vials cracking, the lab coat torn and a pant leg ripped",
    "cheer": "a gleeful spin with a vial held high, cackling",
-   "work": "alchemy: leaning in delighted as a vial fizzes over in his hand"
+   "work": "alchemy: leaning in delighted over a long bench of bubbling flasks beside him as one vial fizzes over in his hand"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  }
 ]

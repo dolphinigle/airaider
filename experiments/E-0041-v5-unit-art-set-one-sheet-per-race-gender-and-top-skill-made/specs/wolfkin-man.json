@@ -96,8 +96,8 @@
   "persona": "Stoic loyal protector",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: thick neck and traps, massive chest under a dense tawny mane, broad shoulders, heavy forearms, solid waist with a hint of abs",
-  "face": "tawny fur with a thick cream mane around the neck and jaw, gold eyes, a broad strong muzzle, a calm, level brow",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a thick neck and traps under a dense tawny mane, heavy forearms, a firm furry belly",
+  "face": "tawny fur with a cream chest and belly and a thick cream mane around the neck and jaw, gold eyes, a broad strong muzzle, a calm, level brow",
   "personality": "loyal, serious, protective; few words; soft with kids",
   "expression": "a steady, serious gaze, jaw set",
   "colors": [
@@ -114,18 +114,26 @@
     "#b5893a"
    ]
   ],
-  "clothes": "a burgundy sleeveless gambeson laced open down to the abs, one blackened-steel pauldron with brass rivets, steel bracers, a brass-buckled belt, fitted dark leather pants with a visible bulge at the crotch, steel-capped boots",
+  "clothes": "a burgundy sleeveless gambeson laced open down to his furry belly, one blackened-steel pauldron with brass rivets, steel bracers, a brass-buckled belt, fitted dark leather pants with a visible bulge at the crotch, steel-capped boots",
   "gear": "a war axe and a round wolf-crest shield",
   "details": "a child's wooden charm tied on a cord around his wrist",
   "poses": {
    "splash": "dropped into a wide, low braced crouch, the round shield thrust forward at chest height, the war axe cocked back high over his shoulder, his face clear above the shield rim, mane blown back, seen from a low angle",
    "idle": "shield up toward the right at chest height, axe held low at his hip, feet planted wide",
-   "attack": "a shield bash: the shield rammed forward to the right with his full weight behind it, the axe raised behind for the follow-up",
+   "attack": "a charging shield bash to the right, the round shield rammed out at full reach with his whole weight behind it, the war axe swept back behind him for the follow-up",
    "hurt": "knocked back onto his back heel, the dented shield raised high, gritting his teeth, the gambeson torn open at the side",
    "cheer": "banging the axe against the shield with a short proud nod and a rare small smile",
-   "work": "smithing: hammering the dent out of a round shield laid on an anvil"
+   "work": "smithing: bent over an anvil at his right, hammering the dent out of a round shield, a row of mended shields leaning beside it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Wolfkin swashbuckler",
@@ -179,7 +187,7 @@
   "persona": "Stoic loyal protector",
   "build": "V-taper hunk",
   "furry": true,
-  "body": "a big muscular V-taper hunk furry build: tall and square-shouldered, big muscular pecs and abs under sleek silver fur, thick arms, a tapered waist, ramrod-straight posture",
+  "body": "a big muscular V-taper hunk furry build: tall and square-shouldered, big muscular pecs, thick arms, a fluffy tuft of white chest fur, short dense silver fur tapering to a trim waist, ramrod-straight posture",
   "face": "silver-grey fur with a white muzzle and chest, steel-blue eyes, a sharp handsome muzzle, neatly brushed head fur, ears upright",
   "personality": "loyal, gallant, duty-bound, quietly proud",
   "expression": "a composed, noble look, one corner of his mouth turned up",
@@ -197,19 +205,22 @@
     "#c4c8d0"
    ]
   ],
-  "clothes": "a short royal-blue cavalry jacket worn open over his bare chest, silver braid on the shoulders and cuffs, a white sash across the chest, tight white riding breeches with a visible bulge at the crotch, tall polished black riding boots, a short blue cape",
+  "clothes": "a short royal-blue cavalry jacket worn open over his furry chest, silver braid on the shoulders and cuffs, a white sash across the chest, tight white riding breeches with a visible bulge at the crotch, tall polished black riding boots, a short blue cape",
   "gear": "a cavalry sabre",
   "details": "a silver medal pinned to the jacket; white gloves",
   "poses": {
    "splash": "a fencer's lunge toward the viewer, the sabre extended in one hand, the other arm raised behind him for balance, the short cape snapping out, his body on a long diagonal",
    "idle": "standing straight at parade rest, the sabre held point-down in front of him, free hand behind his back",
-   "attack": "a fast rising slash up to the right, back straight, up on the toes of his front foot",
+   "attack": "a wide horizontal slash to the right, the sabre swept out at full reach at shoulder height, back straight, the short cape flying out behind him",
    "hurt": "parrying a heavy blow with the sabre held high, one knee buckling, the jacket torn from one shoulder and the breeches split at the thigh",
    "cheer": "a crisp sabre salute, blade upright before his face, chin raised",
-   "work": "leadership: pointing the way ahead with the sabre, cape flaring behind him"
+   "work": "leadership: leading a white cavalry horse by the reins at his right, pointing the way ahead with the sabre, cape flaring behind him"
   },
   "changed": [
-   "body"
+   "attack",
+   "work",
+   "body",
+   "clothes"
   ]
  },
  {
@@ -221,8 +232,8 @@
   "persona": "Bad boy gang boss",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: dense powerlifter bulk, huge pecs and traps, thick scarred arms, solid waist with a hint of abs",
-  "face": "brown-black brindle fur, yellow eyes, a scarred, broken-nosed muzzle, a short dark mohawk of head fur, one notched ear",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, dense powerlifter bulk, huge traps, old scars on his thick arms",
+  "face": "brown-black brindle fur with a tan chest and belly, yellow eyes, a scarred, broken-nosed muzzle, a short dark mohawk of head fur, one notched ear",
   "personality": "rebellious, hot-headed, street-tough; loyal to his crew",
   "expression": "a sneering, toothy grin, eyes narrowed",
   "colors": [
@@ -239,18 +250,24 @@
     "#eeeae2"
    ]
   ],
-  "clothes": "an open sleeveless black leather vest, an orange sash knotted at the hip, loose black fighter's trousers belted low with a visible bulge at the crotch, feet wrapped in white tape",
+  "clothes": "an open sleeveless black leather vest over his furry chest, an orange sash knotted at the hip, loose black fighter's trousers belted low with a visible bulge at the crotch, feet wrapped in white tape",
   "gear": "nothing but his fists, wrapped in white tape under spiked knuckle wraps",
   "details": "an orange crew bandana tied around one bicep; a heavy chain necklace",
   "poses": {
    "splash": "throwing a haymaker toward the viewer, the spiked fist huge in the foreground off to one side so his face shows, the other fist cocked back, his body twisted into the punch",
    "idle": "a boxer's crouch, fists up, bouncing on the balls of his feet",
-   "attack": "a straight punch fully extended to the right, shoulder rolled into it",
+   "attack": "a long lunging straight punch to the right, the spiked fist at full reach, his shoulder rolled into it and the back leg stretched long",
    "hurt": "reeling back with his forearms raised in a guard, spitting, the vest ripped half off and the trousers torn at the thigh",
    "cheer": "beating his chest with both fists and howling",
-   "work": "survival, shirtless: swinging an axe down to split a log on a stump, his vest hung on the stump"
+   "work": "survival: splitting a log on a stump at his right with a big sideways axe swing, splinters flying, his vest tossed over a woodpile behind him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin longbowman",
@@ -261,8 +278,8 @@
   "persona": "Stoic loyal protector",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: a broad back and huge shoulders from drawing heavy bows, a big rounded chest, thick arms, a steady wide stance",
-  "face": "warm dark chocolate-brown fur, hazel eyes, a scruffy cheek ruff, a calm, rugged muzzle",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a broad back and huge shoulders from drawing heavy bows, a steady wide stance",
+  "face": "warm dark chocolate-brown fur with a tan chest and belly, hazel eyes, a scruffy cheek ruff, a calm, rugged muzzle",
   "personality": "watchful, serious, protective, wry",
   "expression": "a focused squint with a dry half-smile",
   "colors": [
@@ -279,18 +296,26 @@
     "#6b4527"
    ]
   ],
-  "clothes": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his bare chest, a brown leather bracer and archer's glove, tight khaki pants with a visible bulge at the crotch, tall laced leather boots",
+  "clothes": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants with a visible bulge at the crotch, tall laced leather boots",
   "gear": "a recurve longbow and a quiver",
   "details": "a feather tucked behind one ear; a carved wooden bead on a cord",
   "poses": {
    "splash": "kneeling on one knee with the longbow at full draw angled up past the viewer, back and shoulders twisted toward us, his face beside the string",
    "idle": "the bow held low in one hand with an arrow loosely nocked, scanning ahead",
-   "attack": "at full draw facing right, the bow arm locked out, the string at his cheek",
+   "attack": "a wide braced stance facing right, the bow arm locked straight out and the string drawn far back past his ear, an arrow streaking away ahead",
    "hurt": "ducking behind his raised forearm with the bow held across his body, the cloak shredded and the pants torn at the knee",
    "cheer": "raising the bow overhead in one fist with a dry, satisfied smirk",
-   "work": "athletics, a break: stretching one arm across his chest after a morning run, breathing hard"
+   "work": "athletics, a break: leaning on a fence rail at his right, one leg stretched out long behind him in a calf stretch, breathing hard after a morning run"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Wolfkin axe slinger",
@@ -301,8 +326,8 @@
   "persona": "Bad boy gang boss",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: thick neck and boulder shoulders, heavy pecs, a solid waist, thick arms banded with leather straps",
-  "face": "tan fur with a black saddle down the back and a black muzzle, brown eyes, big upright shepherd ears, a stubbly, rough-cut muzzle",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a thick neck, arms banded with leather straps",
+  "face": "tan fur with a cream chest and belly, a black saddle down the back and a black muzzle, brown eyes, big upright shepherd ears, a stubbly, rough-cut muzzle",
   "personality": "rough, smug, rebellious; secretly reliable",
   "expression": "a cocky, lopsided grin",
   "colors": [
@@ -319,18 +344,24 @@
     "#1a1a1a"
    ]
   ],
-  "clothes": "a teal sleeveless vest hanging open, black leather straps crossing his bare chest and wrapped around his arms, a sand-colored sash, tight black pants with a visible bulge at the crotch, wrapped shins and sandals",
+  "clothes": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants with a visible bulge at the crotch, wrapped shins and sandals",
   "gear": "a belt of throwing axes",
   "details": "a toothpick in the corner of his mouth; a small hatchet earring",
   "poses": {
    "splash": "mid-throw, leaning far forward over a planted front leg, one arm flung out after a hatchet spinning toward the viewer, the other hand already pulling the next axe from his belt",
    "idle": "tossing a throwing axe up and catching it, weight on one hip",
-   "attack": "the end of an overhand throw, the arm whipped down to the right and a hatchet spinning away",
+   "attack": "a long sidearm throw to the right, the arm whipped out flat at full reach and a hatchet spinning away far ahead, the back leg kicked up",
    "hurt": "hunched behind his raised arms, axes spilling from the belt, the vest torn and one pant leg ripped at the thigh",
    "cheer": "twirling a hatchet on each finger and grinning at an unseen crowd",
-   "work": "performance: juggling three hatchets high, grinning at an unseen jeering crowd"
+   "work": "performance: juggling three hatchets in a long arc from one outstretched hand to the other, grinning at an unseen jeering crowd"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin pyromancer",
@@ -341,8 +372,8 @@
   "persona": "Cocky alpha",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: a huge rounded chest bared by an open robe, thick arms, heavy shoulders, a solid waist, a thick ginger ruff",
-  "face": "bright ginger fur with a white throat and muzzle, gold eyes, a strong jaw, swept-back ears",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a fluffy tuft of white chest fur, a thick ginger ruff",
+  "face": "bright ginger fur with a white throat, chest and belly and a white muzzle, gold eyes, a strong jaw, swept-back ears",
   "personality": "smug, flirtatious, hot-tempered, dominant",
   "expression": "a smug, heavy-lidded smirk",
   "colors": [
@@ -359,18 +390,24 @@
     "#d4a530"
    ]
   ],
-  "clothes": "a sleeveless scarlet robe with black and gold flame embroidery worn open to the waist, a wide gold-buckled black sash, gold arm cuffs, tight black pants with a visible bulge at the crotch, black boots",
+  "clothes": "a sleeveless scarlet robe with black and gold flame embroidery worn open to the waist over his furry chest, a wide gold-buckled black sash, gold arm cuffs, tight black pants with a visible bulge at the crotch, black boots",
   "gear": "a staff with a burning ember head",
   "details": "a thin gold chain across his chest; small embers drifting from his fingertips",
   "poses": {
    "splash": "stepping forward out of a burst of flame, the staff swung out to one side, one palm raised toward the viewer holding a fireball, the robe flaring open behind him",
    "idle": "leaning on the staff, a small flame dancing in his free palm",
-   "attack": "hurling a fireball to the right from an outstretched palm, the staff swept back",
+   "attack": "a long stream of fire roaring out to the right from his outstretched palm, the staff swept back behind him, his stance wide",
    "hurt": "shielding behind his raised forearm, the robe scorched and torn off one shoulder, the pants ripped at the knee",
    "cheer": "arms spread, flames flaring from both palms, laughing smugly",
-   "work": "roguery: lighting a stolen cigar with a flame on his fingertip, smirking"
+   "work": "roguery: leaning on a crate of stolen goods at his right, lighting a stolen cigar with a flame on his fingertip, smirking"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin frost mage",
@@ -381,8 +418,8 @@
   "persona": "Gruff tsundere",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: big and heavy-shouldered under a fur-trimmed mantle, a deep chest, thick arms, a thick white ruff",
-  "face": "pure white fur, pale blue eyes, a stern jaw, frost glinting on the tips of the ruff, a small crease between the brows",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a thick white ruff under a fur-trimmed mantle",
+  "face": "pure white fur with a soft cream chest and belly, pale blue eyes, a stern jaw, frost glinting on the tips of the ruff, a small crease between the brows",
   "personality": "prickly, proud, aloof; secretly lonely and soft",
   "expression": "an annoyed scowl, cheeks faintly flushed, eyes slid to one side",
   "colors": [
@@ -399,18 +436,24 @@
     "#bfc6cf"
    ]
   ],
-  "clothes": "an ice-blue fur-trimmed mantle over bare shoulders, a fitted white sleeveless tunic slit open down the chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots",
+  "clothes": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots",
   "gear": "a frost-rimed tome",
   "details": "a silver ear cuff; his breath fogging in the cold",
   "poses": {
    "splash": "stamping one foot down so spikes of ice burst up around him, the tome held open high in one hand, the other fist clenched, mantle whipping, glaring sideways at the viewer with flushed cheeks",
    "idle": "arms crossed with the tome tucked under one, looking away with a huff",
-   "attack": "thrusting the open tome to the right, a lance of ice bursting from its pages",
+   "attack": "thrusting the open tome out to the right at arm's length, a long lance of ice shooting far ahead from its pages, his mantle blown back",
    "hurt": "bracing with the tome raised like a shield, the mantle torn from one shoulder and the tunic ripped, embarrassed",
    "cheer": "a small grudging fist pump, looking away as if he didn't",
-   "work": "lore: seated reading by a cold lamp, frost forming on the page, tail curled around his feet"
+   "work": "lore: seated at a long frosted desk piled with books, reading by a cold lamp, frost creeping across the pages, tail curled around his feet"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin storm tyrant",
@@ -421,8 +464,8 @@
   "persona": "Conqueror villain / warlord",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: a huge powerlifter frame, massive chest and traps, thick arms, heavy thighs, merle fur standing on end with static",
-  "face": "blue-grey merle fur patched with grey and black, one blue eye and one brown eye, a heavy brow, a long fanged muzzle",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a huge powerlifter frame, massive traps, thick merle fur",
+  "face": "blue-grey merle fur patched with grey and black, a pale grey chest and belly, one blue eye and one brown eye, a heavy brow, a long fanged muzzle",
   "personality": "imperious, zealous, menacing; a thunderous temper",
   "expression": "a wide-eyed, menacing snarl",
   "colors": [
@@ -439,18 +482,24 @@
     "#545a63"
    ]
   ],
-  "clothes": "gunmetal spiked pauldrons joined by chains across his bare chest, a black high-collared half-cape lined in electric yellow, a gunmetal war belt, tight black leather pants with a visible bulge at the crotch, armored gunmetal boots",
+  "clothes": "gunmetal spiked pauldrons joined by chains across his furry chest, a black high-collared half-cape lined in electric yellow, a gunmetal war belt, tight black leather pants with a visible bulge at the crotch, armored gunmetal boots",
   "gear": "a spiked iron rod crackling with lightning",
   "details": "lightning-shaped scars branching across one shoulder",
   "poses": {
    "splash": "rising onto one leg with the rod thrust skyward as lightning forks down into it, the other hand reaching toward the viewer wrapped in arcs of electricity, cape blown upward, glaring down at the viewer from a low angle",
    "idle": "standing tall, the rod held across his body, small arcs of lightning crawling over his knuckles",
-   "attack": "a lightning bolt blasting to the right from the outstretched rod",
+   "attack": "a forked lightning bolt blasting far out to the right from the rod held at full reach, his other arm thrown back, cape whipping",
    "hurt": "staggered back, the rod raised in both hands to block, snarling, the cape torn and the pants ripped at the thigh",
    "cheer": "both arms raised as lightning rains down around him, roaring",
-   "work": "alchemy: scowling as a flask explodes in his fist, smoke and glass flying"
+   "work": "alchemy: scowling as a flask explodes in his fist over a cluttered workbench beside him, smoke and glass flying across it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin sun priest",
@@ -461,8 +510,8 @@
   "persona": "Papa wolf / daddy caretaker",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: a barrel chest and huge rounded pecs, heavy shoulders, thick arms made for bear hugs, a solid waist, a fluffy gold ruff",
-  "face": "pale golden-cream fur, warm brown eyes, a kind, broad muzzle, a short trimmed tuft of beard on the chin",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms made for bear hugs, a thick solid waist, heavy thighs, a barrel chest, a fluffy gold ruff",
+  "face": "pale golden-cream fur with a white chest and belly, warm brown eyes, a kind, broad muzzle, a short trimmed tuft of beard on the chin",
   "personality": "warm, devout, fatherly, dependable",
   "expression": "a warm, fatherly smile",
   "colors": [
@@ -479,18 +528,25 @@
     "#7ab8e6"
    ]
   ],
-  "clothes": "white priestly vestments cut in a deep V open to the belly, a sky-blue stole with gold sun embroidery, gold arm cuffs, a wide gold belt, fitted white pants with a visible bulge at the crotch, laced sandals",
+  "clothes": "white priestly vestments cut in a deep V open to his furry belly, a sky-blue stole with gold sun embroidery, gold arm cuffs, a wide gold belt, fitted white pants with a visible bulge at the crotch, laced sandals",
   "gear": "a golden sun scepter",
-  "details": "a gold sun pendant resting on his chest",
+  "details": "a gold sun pendant resting on his furry chest",
   "poses": {
    "splash": "a wide planted stance with the sun scepter thrust up overhead blazing with light, his free arm stretched out to the viewer as if offering a hug, the stole blowing back, seen from slightly low",
    "idle": "standing relaxed, the scepter in one hand, the other hand resting on his chest",
-   "attack": "thrusting the scepter to the right, a beam of golden light lancing from its sun head",
+   "attack": "thrusting the scepter out to the right at full reach, a wide beam of golden light lancing far ahead from its sun head",
    "hurt": "shielding with one arm behind a glowing golden barrier, wincing, the vestments torn off one shoulder and the pants ripped at the knee",
    "cheer": "a big open-armed laugh, the scepter glowing",
-   "work": "doctor: kneeling to wind a fresh bandage around a splinted wooden practice dummy's leg, smiling, a medicine satchel open beside him"
+   "work": "doctor: kneeling to wind a fresh bandage around the leg of a wooden practice dummy lying beside him, smiling, a medicine satchel open next to it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "details"
+  ]
  },
  {
   "name": "Wolfkin warlock",
@@ -501,8 +557,8 @@
   "persona": "Sadistic schemer",
   "build": "V-taper hunk",
   "furry": true,
-  "body": "a big muscular V-taper hunk furry build: tall, with broad, heavy shoulders and big muscular pecs, thick arms, defined abs under short dark fur tapering to a trim waist, long clawed fingers",
-  "face": "dark grey fur with a black mask around the eyes, red eyes, a long elegant muzzle, slicked-back head fur",
+  "body": "a big muscular V-taper hunk furry build: tall, with broad, heavy shoulders and big muscular pecs, thick arms, a fluffy tuft of pale grey chest fur, short dense dark fur tapering to a trim waist, long clawed fingers",
+  "face": "dark grey fur with a pale grey chest and belly, a black mask around the eyes, red eyes, a long elegant muzzle, slicked-back head fur",
   "personality": "cruel, cunning, mocking, theatrical; always in control",
   "expression": "a mocking, narrow-eyed smirk showing a fang",
   "colors": [
@@ -519,20 +575,26 @@
     "#e6dfcc"
    ]
   ],
-  "clothes": "a long black high-collared coat lined in deep purple worn open over his bare chest, bone-white buttons, tight black pants laced up the sides with a visible bulge at the crotch, black heeled boots",
+  "clothes": "a long black high-collared coat lined in deep purple worn open over his furry chest, bone-white buttons, tight black pants laced up the sides with a visible bulge at the crotch, black heeled boots",
   "gear": "an obsidian orb wreathed in violet smoke",
   "details": "black-lacquered claws; a small bone mask hanging from his belt",
   "poses": {
    "splash": "reclining in midair as if on an invisible throne, one leg crossed over the other, the smoking orb balanced on his fingertips, chin propped on the other hand, smirking down at the viewer",
    "idle": "standing hip-cocked, the orb hovering above one palm, the other hand behind his back",
-   "attack": "flinging a bolt of violet shadow to the right from the orb, coat flaring",
+   "attack": "flinging a long bolt of violet shadow far out to the right from the orb held at full reach, coat flaring behind him",
    "hurt": "recoiling with an arm flung up, the smirk turned to a snarl, the coat torn open down one side and the pants ripped at the thigh",
    "cheer": "a theatrical bow with a sweep of his arm, smirking up",
-   "work": "crafting: carving a bone mask with a fine knife, admiring his work"
+   "work": "crafting: carving a bone mask at a workbench beside him lined with finished masks, holding one up at arm's length to admire it"
   },
   "changed": [
-   "body"
-  ]
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Wolfkin beastmaster",
@@ -543,8 +605,8 @@
   "persona": "Papa wolf / daddy caretaker",
   "build": "musclegut",
   "furry": true,
-  "body": "a musclegut (chubby-muscular) furry build: massive arms, a broad thick chest, a firm round belly, a shaggy chest ruff, thick legs",
-  "face": "banded grey-brown wild agouti fur, amber eyes, a broad friendly muzzle, bushy brows",
+  "body": "a musclegut (chubby-muscular) furry build: massive furry arms, a broad thick chest, a firm round furry belly, a shaggy chest ruff, thick legs",
+  "face": "banded grey-brown wild agouti fur with a cream chest and belly, amber eyes, a broad friendly muzzle, bushy brows",
   "personality": "jolly, easygoing, fatherly; talks to animals",
   "expression": "a big, jolly grin",
   "colors": [
@@ -561,18 +623,24 @@
     "#a58a6a"
    ]
   ],
-  "clothes": "a fur-trimmed olive sleeveless vest that does not close over his belly, a rust-orange sash, tight olive breeches with a visible bulge at the crotch, fur-wrapped boots",
+  "clothes": "a fur-trimmed olive sleeveless vest that does not close over his furry belly, a rust-orange sash, tight olive breeches with a visible bulge at the crotch, fur-wrapped boots",
   "gear": "nothing in his hands; a huge brown bear companion stands beside him in every pose",
   "details": "a bear-claw necklace; a beaded braid by one ear",
   "poses": {
    "splash": "riding astride the huge brown bear as it rears up, one fist punched forward, the other hand gripping its scruff, laughing at the viewer",
    "idle": "standing with one hand resting on the head of the bear beside him",
-   "attack": "pointing ahead to the right as the bear lunges past him, claws swiping",
+   "attack": "the huge bear bounding out ahead of him to the right, one paw swiping at full reach, while he points the way with a roar",
    "hurt": "knocked back against the bear with an arm raised, the vest torn and the breeches ripped at the knee",
    "cheer": "hugging the bear's neck, both of them roaring with laughter",
-   "work": "nature: crouching to forage mushrooms into a wicker basket"
+   "work": "nature: crouching beside the bear to forage mushrooms into a wicker basket, the bear sniffing at the basket"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin druid",
@@ -627,8 +695,8 @@
   "persona": "Hot-blooded himbo",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: big bouncy pecs and boulder shoulders, thick thighs, a solid waist with a hint of abs",
-  "face": "Malamute grey-and-white fur with a bold grey cap and a white face, brown eyes, round fluffy cheeks",
+  "body": "a heavily muscled bara furry build: huge bouncy furry pecs, broad boulder shoulders, thick furry arms, a thick solid waist, heavy thighs, a firm furry belly",
+  "face": "Malamute grey-and-white fur with a bold grey cap, a white face and a white chest and belly, brown eyes, round fluffy cheeks",
   "personality": "loud, sunny, big-hearted, simple; tail always wagging",
   "expression": "a wide happy grin, tongue out",
   "colors": [
@@ -651,12 +719,17 @@
   "poses": {
    "splash": "mid-jump with his knees tucked, one arm swung up to spike the leather ball toward the viewer, tail wagging",
    "idle": "bouncing on his toes, tossing the ball in one hand",
-   "attack": "a full-power kick, the ball rocketing off his foot to the right",
+   "attack": "a full-power sideways kick to the right, the leg stretched out at full reach and the leather ball rocketing away far ahead",
    "hurt": "knocked back onto his rear with an arm up, the top torn and slipping down, the shorts ripped at the side",
    "cheer": "jumping with both fists up, tail wagging wildly",
-   "work": "athletics: stretching before a run, one leg bent back and held at the ankle"
+   "work": "athletics: a deep side lunge stretch before a run, one leg stretched long to the side, arms reaching out over it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face"
+  ]
  },
  {
   "name": "Wolfkin mine boss",
@@ -667,8 +740,8 @@
   "persona": "Bad boy gang boss",
   "build": "bear",
   "furry": true,
-  "body": "a stocky bear-type wolf furry build: stocky and broad, a big barrel chest with a shaggy ruff dusted in stone, a solid belly over hard muscle, a thick neck and heavy arms",
-  "face": "dark charcoal-grey fur dusted with stone powder, copper eyes, a broad scarred muzzle, a shaggy brow",
+  "body": "a stocky bear-type wolf furry build: stocky and broad, a big barrel chest with a shaggy ruff dusted in stone, a solid furry belly over hard muscle, a thick neck and heavy furry arms",
+  "face": "dark charcoal-grey fur dusted with stone powder, a pale grey chest and belly, copper eyes, a broad scarred muzzle, a shaggy brow",
   "personality": "rough, taciturn, rebellious; a burly rock under pressure",
   "expression": "a surly, sidelong glare",
   "colors": [
@@ -685,18 +758,24 @@
     "#4d6a8c"
    ]
   ],
-  "clothes": "denim-blue overalls snug at the hips with a visible bulge at the crotch, one strap undone over a bare chest, a rust-orange bandana knotted at the neck, soot-grey work gloves, heavy boots",
+  "clothes": "denim-blue overalls snug at the hips with a visible bulge at the crotch, one strap undone over his furry chest, a rust-orange bandana knotted at the neck, soot-grey work gloves, heavy boots",
   "gear": "a heavy pickaxe and a lantern",
   "details": "a toothpick between his teeth; one chipped ear",
   "poses": {
    "splash": "a boot planted up on a shattered boulder, leaning forward over his knee toward the viewer, the pickaxe propped on his shoulder, the lantern held out in his other hand lighting his scowl from below",
    "idle": "the pickaxe resting on his shoulder, the lantern hanging from his other hand",
-   "attack": "a pickaxe smash down to the right, both arms extended",
+   "attack": "a long sideways pickaxe swing to the right, both arms outstretched, the pick at full reach and stone chips flying ahead",
    "hurt": "braced behind the raised pickaxe haft, soot flying, the overalls torn at the hip and the other strap snapped",
    "cheer": "slamming the pickaxe head into the ground and leaning on it with a smug grin",
-   "work": "mining: hauling a loaded ore cart, leaning into the push"
+   "work": "mining: pushing a loaded ore cart along a rail out to the right, leaning hard into it, the lantern swinging from the cart"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin camp cook",
@@ -707,8 +786,8 @@
   "persona": "Papa wolf / daddy caretaker",
   "build": "musclegut",
   "furry": true,
-  "body": "a musclegut (chubby-muscular) furry build: big strong arms, a broad chest, a firm round belly under the apron, thick legs, soft cream throat fur",
-  "face": "sandy coyote-tan fur with a white throat, brown eyes, a broad friendly muzzle, big upright ears",
+  "body": "a musclegut (chubby-muscular) furry build: big strong furry arms, a broad furry chest, a firm round belly under the apron, thick legs, soft cream throat fur",
+  "face": "sandy coyote-tan fur with a white throat, chest and belly, brown eyes, a broad friendly muzzle, big upright ears",
   "personality": "nurturing, fussy, warm; a loud laugh",
   "expression": "a hearty, open-mouthed laugh",
   "colors": [
@@ -725,18 +804,24 @@
     "#c0302f"
    ]
   ],
-  "clothes": "a short white bib apron over his bare chest and belly, ending at the hips, a red check neckerchief, mustard-yellow trousers rolled to the shin and tight across the hips with a visible bulge at the crotch, wooden clogs",
+  "clothes": "a short white bib apron over his furry chest and belly, ending at the hips, a red check neckerchief, mustard-yellow trousers rolled to the shin and tight across the hips with a visible bulge at the crotch, wooden clogs",
   "gear": "a cleaver and a wooden spoon",
   "details": "a red check towel over one shoulder",
   "poses": {
    "splash": "stomping forward with a big laugh, the cleaver raised high in one hand, the wooden spoon jabbed at the viewer in the other like a scolding finger, the apron flapping",
    "idle": "a hand on his hip, tapping the spoon against his palm",
-   "attack": "a heavy cleaver chop down to the right",
+   "attack": "a big sideways cleaver swing to the right at full reach, the wooden spoon waved back behind him, apron flapping",
    "hurt": "shielding with the spoon and cleaver crossed, the apron torn half off and one trouser leg ripped",
    "cheer": "raising the spoon like a toast, belly laughing",
-   "work": "cooking: licking sauce off his thumb beside a steaming pot"
+   "work": "cooking: stirring a huge steaming pot over a campfire beside him with the wooden spoon, licking sauce off his other thumb"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin woodcarver",
@@ -747,8 +832,8 @@
   "persona": "Shy earnest samurai",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: broad and solid, a big rounded chest, thick forearms, heavy shoulders, sturdy legs",
-  "face": "fawn Akita fur with a white mask over the muzzle and cheeks, dark eyes, small rounded upright ears, a curled tail",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, thick forearms, sturdy legs",
+  "face": "fawn Akita fur with a white mask over the muzzle and cheeks and a white chest and belly, dark eyes, small rounded upright ears, a curled tail",
   "personality": "earnest, meticulous, shy, easily flustered; proud of his work",
   "expression": "an earnest, slightly flustered look, ears tipped back",
   "colors": [
@@ -765,18 +850,26 @@
     "#b5893a"
    ]
   ],
-  "clothes": "a short cobalt kimono jacket with the sleeves rolled to the shoulder, worn open over his chest, a brown leather tool belt slung low at the hips, fitted cobalt trousers with a visible bulge at the crotch, straw sandals",
+  "clothes": "a short cobalt kimono jacket with the sleeves rolled to the shoulder, worn open over his furry chest, a brown leather tool belt slung low at the hips, fitted cobalt trousers with a visible bulge at the crotch, straw sandals",
   "gear": "a carving knife and a mallet",
   "details": "a brass-ringed headband; wood shavings caught in his ruff",
   "poses": {
    "splash": "a crouched forward rush, the mallet raised behind him and the carving knife held low and forward like a short blade, jacket flaring, looking up at the viewer with earnest focus",
    "idle": "standing straight with the mallet held in both hands in front of him, tail curled",
-   "attack": "a mallet blow swung down to the right with his full weight",
+   "attack": "a long horizontal mallet swing out to the right at full reach, his whole weight thrown behind it, the carving knife held back low",
    "hurt": "flinching back with the mallet raised to block, flustered, the jacket torn off one shoulder and the tool belt snapped",
    "cheer": "a small bashful fist pump, cheeks flushed, tail wagging",
-   "work": "crafting: sitting cross-legged carving a little wooden figurine, tongue poking out in concentration"
+   "work": "crafting: sitting cross-legged beside a row of little wooden figurines, carving one more, tongue poking out in concentration"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Wolfkin couturier",
@@ -787,8 +880,8 @@
   "persona": "Cocky alpha",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: huge pecs straining a fitted silk vest, thick arms, a solid waist, a groomed fluffy white ruff",
-  "face": "fluffy white Samoyed fur, sky-blue eyes, a smiling muzzle, neatly brushed head fur",
+  "body": "a heavily muscled bara furry build: huge furry pecs straining a fitted silk vest, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a groomed fluffy white ruff",
+  "face": "fluffy white Samoyed fur with a soft cream chest and belly, sky-blue eyes, a smiling muzzle, neatly brushed head fur",
   "personality": "smug, flirtatious, sharp-tongued; vain about fashion",
   "expression": "a smug, flirtatious smirk with one brow raised",
   "colors": [
@@ -805,18 +898,24 @@
     "#e88aa8"
    ]
   ],
-  "clothes": "a fitted lavender silk vest buttoned low over his bare chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots",
+  "clothes": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots",
   "gear": "silver shears and a pincushion bracelet",
   "details": "a measuring tape draped around his neck; a rose-pink flower pinned to the vest",
   "poses": {
    "splash": "a twirling flourish, half-turned with the silver shears snapped open overhead, the measuring tape spiraling around him, one hip thrown out, smirking at the viewer",
    "idle": "posing with one hand on his hip, the shears twirling on a finger",
-   "attack": "snipping the shears closed in a quick lunge to the right",
+   "attack": "a long lunge to the right, the silver shears snapped open at full reach, the measuring tape whipping out behind him",
    "hurt": "pulling back in dismay with an arm raised, the silk vest split down the front and the trousers torn at the knee",
    "cheer": "blowing a kiss and striking a fashion pose",
-   "work": "tailoring: snapping a measuring tape taut between his hands at a dress form, smirking"
+   "work": "tailoring: draping a long bolt of silk across a dress form beside him, snapping a measuring tape taut along it, smirking"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin wilderness scout",
@@ -827,8 +926,8 @@
   "persona": "Stoic loyal protector",
   "build": "bear",
   "furry": true,
-  "body": "a stocky bear-type wolf furry build: stocky and burly, a deep barrel chest with a shaggy ruff, a solid belly over real muscle, thick heavy limbs, scarred forearms, a broad planted stance",
-  "face": "grizzled grey fur with a white muzzle and a torn ear, pale gold eyes, a weathered heavy brow",
+  "body": "a stocky bear-type wolf furry build: stocky and burly, a deep barrel chest with a shaggy ruff, a solid furry belly over real muscle, thick heavy furry limbs, scarred forearms, a broad planted stance",
+  "face": "grizzled grey fur with a white muzzle, a pale cream chest and belly and a torn ear, pale gold eyes, a weathered heavy brow",
   "personality": "laconic, grim, protective; rugged and dependable",
   "expression": "a grim, steady stare",
   "colors": [
@@ -845,18 +944,24 @@
     "#ddd3bd"
    ]
   ],
-  "clothes": "an olive-drab sleeveless jerkin hanging open over his chest, a dusty-brown hooded travel cloak, a belt of pouches with a bone buckle, snug brown trousers with a visible bulge at the crotch, wrapped boots",
+  "clothes": "an olive-drab sleeveless jerkin hanging open over his furry chest, a dusty-brown hooded travel cloak, a belt of pouches with a bone buckle, snug brown trousers with a visible bulge at the crotch, wrapped boots",
   "gear": "a hunting knife and a coil of rope",
   "details": "a bone-bead necklace",
   "poses": {
    "splash": "charging forward at a heavy run, the hunting knife held low in a reverse grip, the rope coil bouncing on his shoulder, cloak streaming behind, his grim stare fixed on the viewer",
    "idle": "the knife held low in a reverse grip, the rope coiled over his shoulder, feet planted",
-   "attack": "a heavy reverse-grip stab driven down to the right",
+   "attack": "a long lunging reverse-grip slash to the right, the hunting knife at full reach, the rope coil swinging out behind",
    "hurt": "shoved back with a forearm raised, teeth gritted, the jerkin torn and the cloak ripped",
    "cheer": "raising the knife and giving a short howl",
-   "work": "survival: sitting by a campfire, whittling a stick"
+   "work": "survival: sitting by a campfire at his right, whittling a stick, a rabbit roasting on a spit over the flames"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin bard",
@@ -867,8 +972,8 @@
   "persona": "Cocky alpha",
   "build": "V-taper hunk",
   "furry": true,
-  "body": "a big muscular V-taper hunk furry build: broad shoulders, big chiseled pecs and abs under sleek fur, thick arms, a tapered waist, powerful legs",
-  "face": "black-and-white border-collie fur with a white blaze down the muzzle, violet eyes, one ear flopped, a long swoop of black head fur",
+  "body": "a big muscular V-taper hunk furry build: broad shoulders, big muscular pecs, thick arms, a fluffy tuft of white chest fur, short dense fur tapering to a trim waist, powerful legs",
+  "face": "black-and-white border-collie fur with a white blaze down the muzzle and a white chest and belly, violet eyes, one ear flopped, a long swoop of black head fur",
   "personality": "flamboyant, smug, flirtatious, attention-hungry",
   "expression": "a flirtatious wink and a sly grin",
   "colors": [
@@ -885,20 +990,26 @@
     "#e2b53a"
    ]
   ],
-  "clothes": "a black bolero jacket covered in gold sequins worn open with no shirt, a hot-pink silk sash, skintight black pants with a visible bulge at the crotch, heeled black boots",
+  "clothes": "a black bolero jacket covered in gold sequins worn open over his furry chest, a hot-pink silk sash, skintight black pants with a visible bulge at the crotch, heeled black boots",
   "gear": "a lute",
   "details": "a hot-pink feather tucked in one ear; gold rings on his fingers",
   "poses": {
    "splash": "sliding forward on one knee, leaning far back with the lute raised mid-strum, jacket flaring, winking at the viewer",
    "idle": "a hip-cocked showman stance, the lute slung low, tapping his foot",
-   "attack": "a power chord strummed toward the right, a shockwave of glowing notes blasting out",
+   "attack": "a power chord strummed toward the right with the lute swung out wide, a long shockwave of glowing notes blasting far ahead",
    "hurt": "stumbling back clutching the lute to his chest, the jacket torn and slipping off, the pants ripped at the thigh",
    "cheer": "taking a deep bow and blowing kisses",
-   "work": "performance: mid-song, winking at an unseen crowd"
+   "work": "performance: mid-song with one boot up on a tavern table beside him, the lute held out wide, winking at an unseen crowd"
   },
   "changed": [
-   "body"
-  ]
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Wolfkin loan shark",
@@ -909,8 +1020,8 @@
   "persona": "Sadistic schemer",
   "build": "V-taper hunk",
   "furry": true,
-  "body": "a big muscular V-taper hunk furry build: broad, heavy shoulders and a big chest filling a tailored waistcoat, thick arms, a tapered waist, sleek groomed fur",
-  "face": "fawn Malinois fur with a black mask, sly gold eyes, a sharp handsome muzzle, tall pointed ears",
+  "body": "a big muscular V-taper hunk furry build: broad, heavy shoulders and a big chest filling a tailored waistcoat, a fluffy tuft of cream chest fur at the neckline, thick arms, a tapered waist, short dense groomed fur",
+  "face": "fawn Malinois fur with a black mask and a cream chest and belly, sly gold eyes, a sharp handsome muzzle, tall pointed ears",
   "personality": "smooth, cunning, mocking, coldly polite",
   "expression": "a cold, polite smile that doesn't reach his eyes",
   "colors": [
@@ -927,19 +1038,23 @@
     "#d4a530"
    ]
   ],
-  "clothes": "a tailored emerald waistcoat buttoned over a bare chest with a plunging neckline, a gold watch chain, a cream half-cape over one shoulder, tight cream trousers with a visible bulge at the crotch, polished brown boots",
+  "clothes": "a tailored emerald waistcoat buttoned over his furry chest with a plunging neckline, a gold watch chain, a cream half-cape over one shoulder, tight cream trousers with a visible bulge at the crotch, polished brown boots",
   "gear": "a ledger and a debtor's iron collar",
   "details": "a gold monocle; a gold ring on every finger",
   "poses": {
    "splash": "stalking toward the viewer mid-step, the iron collar dangling open on its chain from one clawed hand, held out toward the viewer, the ledger tucked under the other arm, head tilted with a cold smile",
    "idle": "flipping a gold coin, the ledger under one arm",
-   "attack": "whipping the iron collar out to the right on its chain",
+   "attack": "whipping the iron collar out to the right on its long chain at full reach, the ledger tucked under his other arm",
    "hurt": "recoiling with the ledger raised as a shield, irritated, the waistcoat buttons popped open and the trousers torn at the knee",
    "cheer": "a polite little bow, snapping the ledger shut with a smirk",
-   "work": "negotiation: counting gold coins into a stack, smirking"
+   "work": "negotiation: leaning over a long desk at his right, counting gold coins into tall stacks, smirking"
   },
   "changed": [
-   "body"
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
   ]
  },
  {
@@ -951,8 +1066,8 @@
   "persona": "Stoic loyal protector",
   "build": "silver fox",
   "furry": true,
-  "body": "a mature, distinguished wolf furry build: older and tall, lean wiry muscle, broad shoulders under a fur cape, a defined chest, a grizzled silver muzzle and cheek ruff",
-  "face": "silver-grey fur with a grizzled white muzzle and cheek ruff, amber eyes, a handsome weathered face with laugh lines",
+  "body": "a mature, distinguished wolf furry build: older and tall, lean wiry muscle, broad shoulders under a fur cape, a firm furry chest, a grizzled silver muzzle and cheek ruff",
+  "face": "silver-grey fur with a grizzled white muzzle and cheek ruff and a white chest and belly, amber eyes, a handsome weathered face with laugh lines",
   "personality": "seasoned, commanding, duty-bound, quietly charming",
   "expression": "a calm, confident half-smile",
   "colors": [
@@ -969,18 +1084,24 @@
     "#f0eee8"
    ]
   ],
-  "clothes": "a white fur cape over an ochre officer's coat worn open on his bare chest, black leather bracers, a black belt with a captain's buckle, tight black pants with a visible bulge at the crotch, tall black boots",
+  "clothes": "a white fur cape over an ochre officer's coat worn open on his furry chest, black leather bracers, a black belt with a captain's buckle, tight black pants with a visible bulge at the crotch, tall black boots",
   "gear": "a war banner and a captain's sword",
   "details": "campaign medals pinned to the coat; an old scar through one eyebrow",
   "poses": {
    "splash": "driving the war banner down into the ground with one hand so it unfurls above him, one knee bent forward, the sword raised high in the other hand, cape billowing, looking straight at the viewer",
    "idle": "standing at ease, the banner pole planted, the sword sheathed at his hip",
-   "attack": "a precise sword thrust to the right, the banner held back behind him",
+   "attack": "a long precise lunge to the right, the sword thrust out at full reach, the banner held back behind him",
    "hurt": "driven back a step, the sword raised to parry, the fur cape torn and the coat ripped at the shoulder",
    "cheer": "raising the banner high with a calm, proud smile",
-   "work": "leadership: calling an unseen squad to rally, the banner planted beside him, one fist raised high and mouth open in a shout"
+   "work": "leadership: calling an unseen squad to rally, the war banner planted beside him and snapping out wide in the wind, one fist raised high and mouth open in a shout"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin warlord",
@@ -991,8 +1112,8 @@
   "persona": "Conqueror villain / warlord",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: a towering wall of muscle, huge pecs and traps, thick scarred arms, heavy thighs, a wide looming stance",
-  "face": "jet-black fur crossed with old scars, burning red eyes, a long heavy muzzle with bared fangs",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs, a towering wall of muscle, huge traps, old scars on his thick arms, a wide looming stance",
+  "face": "jet-black fur crossed with old scars, a smoky grey chest and belly, burning red eyes, a long heavy muzzle with bared fangs",
   "personality": "ruthless, menacing, imperious; few words",
   "expression": "a menacing, unblinking glare, lip curled over a fang",
   "colors": [
@@ -1009,18 +1130,24 @@
     "#1c1a1a"
    ]
   ],
-  "clothes": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his bare chest, a blood-red cloak, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots",
+  "clothes": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, a blood-red cloak, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots",
   "gear": "a spiked iron club",
   "details": "iron rings through one ear; chains wrapped around one forearm",
   "poses": {
    "splash": "looming forward over the viewer, seen from a very low angle, the spiked club dragged behind him in one hand, the other hand reaching down as if to grab, cloak spread wide",
    "idle": "a wide looming stance, the club resting on his shoulder, glaring",
-   "attack": "a crushing club swing down to the right from high overhead",
+   "attack": "a huge horizontal club swing out to the right at full reach, his whole body twisted into it, the chains on his forearm flying",
    "hurt": "taking the hit on a raised forearm, barely moved, snarling, the cloak torn and the pants ripped at the thigh",
    "cheer": "slamming the club down and roaring, chest out",
-   "work": "intimidation: looming forward toward someone unseen below, cracking his knuckles with a slow menacing grin"
+   "work": "intimidation: looming over a toppled cart beside him toward someone unseen below, cracking his knuckles with a slow menacing grin"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin scholar",
@@ -1031,8 +1158,8 @@
   "persona": "Shy earnest samurai",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: big and broad-shouldered, a rounded chest straining his open scholar robes, thick arms, heavy thighs",
-  "face": "patchy piebald white and grey fur, green eyes behind round spectacles, a soft, broad muzzle, ears with floppy tips",
+  "body": "a heavily muscled bara furry build: huge furry pecs straining his open scholar robes, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
+  "face": "patchy piebald white and grey fur with a white chest and belly, green eyes behind round spectacles, a soft, broad muzzle, ears with floppy tips",
   "personality": "earnest, absent-minded, easily flustered, kind",
   "expression": "a startled, flustered blush",
   "colors": [
@@ -1049,18 +1176,24 @@
     "#18161a"
    ]
   ],
-  "clothes": "open plum scholar robes slipping off his shoulders over a bare chest, a parchment-colored sash, a satchel strap across his chest, fitted ink-black trousers with a visible bulge at the crotch, soft cloth boots",
+  "clothes": "open plum scholar robes slipping off his shoulders over his furry chest, a parchment-colored sash, a satchel strap across his chest, fitted ink-black trousers with a visible bulge at the crotch, soft cloth boots",
   "gear": "a stack of books and a quill",
   "details": "ink smudges on his fingers and nose",
   "poses": {
    "splash": "tripping forward mid-stride with books flying up around him, one book clutched to his chest, the other hand grabbing at the air, spectacles slipping, his flustered face toward the viewer",
    "idle": "reading the top book of the stack held in one arm, the quill behind his ear",
-   "attack": "swinging a heavy open book to the right, glowing runes flying from its pages",
+   "attack": "swinging a heavy open book out to the right at arm's length, a long stream of glowing runes flying far ahead from its pages",
    "hurt": "cowering behind the stack of books, spectacles askew, the robe torn off one shoulder and the trousers ripped at the knee",
    "cheer": "hugging a book to his chest, beaming bashfully",
-   "work": "lore: dozing over an open book, head propped on one hand"
+   "work": "lore: dozing at a long desk strewn with open books, head propped on one hand, the quill slipping from his fingers"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin blacksmith",
@@ -1115,8 +1248,8 @@
   "persona": "Bad boy gang boss",
   "build": "V-taper hunk",
   "furry": true,
-  "body": "a big muscular V-taper hunk furry build: broad shoulders, big muscular pecs, thick arms, a six-pack under smoky fur tapering to a trim waist, quick hands, a slouched cocky stance",
-  "face": "smoky slate blue-grey fur, sly yellow eyes, a sharp narrow muzzle, a shaggy forelock falling over one brow",
+  "body": "a big muscular V-taper hunk furry build: broad shoulders, big muscular pecs, thick arms, a fluffy tuft of pale grey chest fur, short dense smoky fur tapering to a trim waist, quick hands, a slouched cocky stance",
+  "face": "smoky slate blue-grey fur with a pale grey chest and belly, sly yellow eyes, a sharp narrow muzzle, a shaggy forelock falling over one brow",
   "personality": "rebellious, sly, street-tough, light-fingered; secretly reliable",
   "expression": "a sly, half-lidded grin",
   "colors": [
@@ -1133,19 +1266,23 @@
     "#1f8a5a"
    ]
   ],
-  "clothes": "a cropped midnight-grey hooded jacket worn open over a bare chest, the hood down, an emerald scarf around the neck, black belts crossing low on his hips, tight black pants with a visible bulge at the crotch, soft black boots",
+  "clothes": "a cropped midnight-grey hooded jacket worn open over his furry chest, the hood down, an emerald scarf around the neck, black belts crossing low on his hips, tight black pants with a visible bulge at the crotch, soft black boots",
   "gear": "lockpicks and a hidden dagger",
   "details": "an emerald stud earring",
   "poses": {
    "splash": "mid-air in a low sideways twist with his legs tucked, head upright, body turned toward the viewer, the dagger flicked out in one hand and a stolen gold coin in the other, scarf trailing, grinning",
    "idle": "slouched with his weight on one hip, hands in his jacket pockets",
-   "attack": "a low darting stab to the right, crouched almost to the ground",
+   "attack": "a long low darting stab to the right, crouched almost to the ground, the dagger at full reach and the scarf streaming back",
    "hurt": "rolling back onto one hand, the jacket torn off one shoulder and the pants ripped at the thigh",
    "cheer": "tossing a stolen coin pouch up and catching it, grinning",
-   "work": "roguery: crouched picking a lock, one ear twitching"
+   "work": "roguery: crouched at a locked door beside him picking the lock, one ear twitching, a bulging sack of loot at his feet"
   },
   "changed": [
-   "body"
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
   ]
  },
  {
@@ -1157,8 +1294,8 @@
   "persona": "Shy earnest samurai",
   "build": "bear",
   "furry": true,
-  "body": "a stocky bear-type wolf furry build: big and stocky, a barrel chest with a shaggy black mane, a solid belly over real muscle, thick heavy arms and legs, gentle hands",
-  "face": "fox-red maned-wolf fur with black legs and a black mane down the neck, brown eyes, tall wide ears, a long narrow muzzle",
+  "body": "a stocky bear-type wolf furry build: big and stocky, a barrel chest with a shaggy black mane, a solid furry belly over real muscle, thick heavy furry arms and legs, gentle hands",
+  "face": "fox-red maned-wolf fur with black legs, a black mane down the neck and a cream throat, chest and belly, brown eyes, tall wide ears, a long narrow muzzle",
   "personality": "gentle, bashful, earnest; a big soft-spoken bear of a man",
   "expression": "a bashful, gentle smile, eyes lowered",
   "colors": [
@@ -1175,18 +1312,24 @@
     "#6a4428"
    ]
   ],
-  "clothes": "a denim-blue sleeveless work shirt unbuttoned to the belly, a brown leather belt with a big buckle, snug denim-blue trousers with a visible bulge at the crotch, brown leather chaps, a straw hat hanging down his back",
+  "clothes": "a denim-blue sleeveless work shirt unbuttoned over his furry chest to the belly, a brown leather belt with a big buckle, snug denim-blue trousers with a visible bulge at the crotch, brown leather chaps, a straw hat hanging down his back",
   "gear": "a lasso and a feed bucket",
   "details": "a straw stalk between his teeth",
   "poses": {
    "splash": "swinging the lasso in a wide loop overhead, body twisted mid-throw, the feed bucket swinging from his other hand, the straw hat flying off behind him",
    "idle": "the lasso coiled on his shoulder, the bucket hanging from one hand, a shy smile",
-   "attack": "whipping the lasso out to the right in a fast throw",
+   "attack": "whipping the lasso far out to the right, the loop flying at full reach, his body leaning back into the throw",
    "hurt": "knocked back with the bucket raised, embarrassed, the shirt torn open and the trousers ripped at the knee",
    "cheer": "tossing his straw hat in the air, blushing",
-   "work": "animal handling: feeding a foal from his open hand"
+   "work": "animal handling: feeding a foal from his open hand as it nuzzles up beside him, the feed bucket at his feet"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin field doctor",
@@ -1197,8 +1340,8 @@
   "persona": "Plain nice guy",
   "build": "lanky",
   "furry": true,
-  "body": "a lanky furry build: tall and long-limbed, slim with lean wiry muscle, a narrow waist, long elegant hands, sleek fur",
-  "face": "soft pale-fawn fur, grey eyes behind thin glasses, a gentle narrow muzzle",
+  "body": "a lanky furry build: tall and long-limbed, slim with lean wiry muscle, a narrow waist, long elegant hands, soft fur",
+  "face": "soft pale-fawn fur with a cream chest and belly, grey eyes behind thin glasses, a gentle narrow muzzle",
   "personality": "earnest, polite, kind, a little awkward; steady-handed",
   "expression": "a polite, slightly awkward smile",
   "colors": [
@@ -1215,18 +1358,24 @@
     "#c0302f"
    ]
   ],
-  "clothes": "a white doctor's coat with the sleeves rolled to bare his slender forearms, a sage-green vest left unbuttoned over a bare chest, a red cross armband, slim sage-green trousers with a visible bulge at the crotch, brown boots",
+  "clothes": "a white doctor's coat with the sleeves rolled to show his slender furry forearms, a sage-green vest left unbuttoned over his furry chest, a red cross armband, slim sage-green trousers with a visible bulge at the crotch, brown boots",
   "gear": "a satchel of bandages and a scalpel",
   "details": "a pencil tucked behind one ear",
   "poses": {
    "splash": "a long-limbed leap, coat flaring, the scalpel flicked out in one hand and a roll of bandage unspooling from the other, glasses glinting, his face to the viewer",
    "idle": "adjusting his glasses with one finger, the satchel on his hip",
-   "attack": "a precise, long-reach scalpel slash to the right, arm fully extended",
+   "attack": "a long lunge to the right, the scalpel flicked out at full reach in a precise slash, the coat tails swinging back behind him",
    "hurt": "stumbling back with an arm raised, glasses askew, the coat torn and the vest ripped open",
    "cheer": "a shy little wave with an awkward smile",
-   "work": "doctor: stitching a wound with steady hands"
+   "work": "doctor: stitching a wound with steady hands on a patient lying on a cot beside him, a lamp held close"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin alchemist",
@@ -1237,8 +1386,8 @@
   "persona": "Hot-blooded himbo",
   "build": "musclegut",
   "furry": true,
-  "body": "a musclegut (chubby-muscular) furry build: thick arms, a broad chest, a firm round belly, singed fur patches, thick legs",
-  "face": "copper-red and white husky fur, one blue eye and one green eye, a big goofy muzzle, singed eyebrows",
+  "body": "a musclegut (chubby-muscular) furry build: thick furry arms, a broad furry chest, a firm round furry belly, singed fur patches, thick legs",
+  "face": "copper-red and white husky fur with a white chest and belly, one blue eye and one green eye, a big goofy muzzle, singed eyebrows",
   "personality": "cheerful, loud, chaotic, big-hearted",
   "expression": "a big, chaotic grin",
   "colors": [
@@ -1255,17 +1404,23 @@
     "#6a4428"
    ]
   ],
-  "clothes": "a brown leather vest open over his bare chest and belly, a lime-green sash, tight violet trousers with a visible bulge at the crotch, scuffed brown boots",
+  "clothes": "a brown leather vest open over his furry chest and belly, a lime-green sash, tight violet trousers with a visible bulge at the crotch, scuffed brown boots",
   "gear": "bubbling flasks on a bandolier",
   "details": "brass goggles pushed up on his head",
   "poses": {
    "splash": "skidding to a stop in a wide lunge, one bubbling flask held up and fizzing over, the other hand fanning away a cloud of lime-green smoke, laughing at the viewer",
    "idle": "shaking a bubbling flask next to his ear",
-   "attack": "lobbing a flask to the right, a violet explosion bursting ahead",
+   "attack": "lobbing a flask far out to the right in a long overhand arc, a violet explosion bursting at the end of it",
    "hurt": "blown back by his own blast with his arms flung up, the vest torn and the trousers ripped at the thigh",
    "cheer": "both arms up with a flask in each fist, laughing loud",
-   "work": "alchemy: sniffing a smoking vial, eyes watering"
+   "work": "alchemy: sniffing a smoking vial at a bubbling workbench beside him, eyes watering, a flask fizzing over"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "face",
+   "clothes"
+  ]
  }
 ]

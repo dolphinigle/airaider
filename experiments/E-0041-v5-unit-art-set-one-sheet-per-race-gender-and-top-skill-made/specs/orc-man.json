@@ -32,12 +32,15 @@
   "poses": {
    "splash": "a wide, planted power stance mid-swing, torso twisted as the great-falchion sweeps level across his body in both hands, the harness straining over his pecs, glaring down at the viewer, seen from a low angle",
    "idle": "a wide stance, the great-falchion resting flat across his shoulders behind his neck, both wrists hooked over it",
-   "attack": "a brutal two-handed overhead chop bringing the falchion down to the right, one foot stamped forward",
+   "attack": "a brutal horizontal two-handed cleave of the great-falchion out to the right at chest height, his whole torso twisted into it, the blade at full reach",
    "hurt": "driven back a step, the falchion blade raised flat to catch the blow, teeth bared, the harness snapped off one shoulder and the pants torn at the thigh",
    "cheer": "the falchion thrust skyward in one fist, the other arm flexed, bellowing in triumph",
-   "work": "intimidation: arms crossed over his chest, the falchion planted point-down beside him, glaring down over his folded arms"
+   "work": "intimidation: arms crossed over his chest, one boot planted on a toppled enemy banner stretched out beside him, the falchion planted point-down, glaring down"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc halberd marshal",
@@ -72,12 +75,15 @@
   "poses": {
    "splash": "advancing toward the viewer in a long, unhurried stride, the halberd leveled low across his body in both hands, the coat flaring open behind him, seen from a low angle",
    "idle": "standing tall, the halberd planted upright beside him in one hand, the other thumb hooked in his belt",
-   "attack": "a long sweeping halberd hook down and to the right, both arms extended along the shaft",
+   "attack": "a long horizontal halberd sweep out to the right at full reach, both arms extended along the shaft, the axe-blade cutting a wide arc",
    "hurt": "leaning back from the blow, the halberd shaft raised crosswise to block, jaw clenched, the coat torn off one shoulder and the pants ripped at the knee",
    "cheer": "the halberd raised high overhead in one hand, a slow, satisfied smirk",
-   "work": "leadership: planting the halberd hard into the ground with one hand, the other arm thrust forward to order a charge, mouth open in a command"
+   "work": "leadership: planting the halberd beside him with one hand, the other arm thrust out at full length to the right ordering a charge, mouth open in a command"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc shield guardian",
@@ -112,12 +118,15 @@
   "poses": {
    "splash": "braced in a deep wide stance, the round shield thrust out to one side, the morningstar cocked high over his other shoulder, chest open, looking hard at the viewer",
    "idle": "a planted guard, the shield held forward toward the right, the morningstar hanging low at his side",
-   "attack": "a crashing overhead morningstar swing down to the right past the edge of his shield",
+   "attack": "a wide sideways morningstar swing out to the right past the edge of his shield, his shoulder turned into it, the spiked head at full reach",
    "hurt": "dropped to one knee behind his shield as it takes the blow, grimacing, the vest straps broken and the pants torn at the thigh",
    "cheer": "the shield lowered and the morningstar raised, a short solemn nod with the faintest smile",
-   "work": "leadership: standing over a map spread on a crate, silently pointing out a route with one thick finger, the shield leaning against his leg"
+   "work": "leadership: standing over a long map spread across two crates beside him, silently tracing a route along it with one thick finger, the shield leaning against his leg"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc axe brawler",
@@ -152,12 +161,15 @@
   "poses": {
    "splash": "mid-spin in the air with one knee drawn up, both axes flung wide, the white mohawk braid whipping around, smirking at the viewer",
    "idle": "a loose slouch with his weight on one hip, one axe on his shoulder, the other spinning by its handle",
-   "attack": "a crossing double chop, both axes slashing down to the right in an X, body twisted",
+   "attack": "a wide spinning double slash out to the right, both axes swung out flat at full reach one after the other, body twisted",
    "hurt": "knocked back on his heels, both axes crossed in front of his chest to block, the vest ripped off one shoulder and the pants torn at the thigh",
    "cheer": "both axes tossed spinning up into the air, tongue out, a cocky wink",
-   "work": "roguery: sitting on an upturned crate dealing cards onto a barrel, a spare card sliding out of his bracer, smirking"
+   "work": "roguery: sitting on an upturned crate dealing cards along a row of barrels beside him, a spare card sliding out of his bracer, smirking"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc gentleman duelist",
@@ -192,12 +204,15 @@
   "poses": {
    "splash": "a deep fencing lunge toward the viewer, the thin blade extended on a diagonal, the cane sheath held back in his other hand, the tailcoat flaring behind him",
    "idle": "standing upright in a duelist's stance, the blade point-down at his side, the other hand behind his back",
-   "attack": "a long straight fencing thrust to the right, the rear arm raised for balance",
+   "attack": "a long fencing lunge to the right, front knee deep, the thin blade thrust out at full reach, the rear arm raised behind him for balance",
    "hurt": "leaning back from the blow with the blade raised to parry, the tailcoat torn at the sleeve and the trousers slit at the thigh, mildly annoyed",
    "cheer": "a crisp duelist's salute, blade raised before his face, a faint proud smile",
-   "work": "tailoring: sitting on a crate with the tailcoat off and across his knee, sewing a gold button back on, a needle held in his teeth"
+   "work": "tailoring: sitting on a crate with the tailcoat spread across a trunk beside him, sewing a gold button back on, a needle held in his teeth"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc fist monk",
@@ -232,12 +247,15 @@
   "poses": {
    "splash": "a deep, wide horse stance, one taped fist punched straight toward the viewer in big foreshortening beside his face, the other drawn back at his hip, sash ends flying",
    "idle": "a relaxed fighting stance, fists loosely raised, weight on the back foot",
-   "attack": "a huge straight punch to the right, shoulder and hip turned fully into it",
+   "attack": "a huge sideways roundhouse kick out to the right, his leg at full extension at chest height, both arms swept back for balance",
    "hurt": "forearms raised together to block, knocked back a step, the sash torn and the trousers ripped at one knee",
    "cheer": "pressing one fist into his open palm in a polite bow, smiling warmly",
-   "work": "athletics, a break: head tipped back, chugging from a water skin, sweat running down his chest"
+   "work": "athletics, a break: sitting on a long log beside a stack of training stones, head tipped back, chugging from a water skin, sweat running down his chest"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc longbow ranger",
@@ -272,12 +290,17 @@
   "poses": {
    "splash": "kneeling on one knee at full draw, the longbow canted on a diagonal, torso twisted, aiming just past the viewer with his face clear beside the string",
    "idle": "standing loosely, the longbow held low at his side, an arrow nocked but undrawn",
-   "attack": "full draw toward the right, the string pulled back to his jaw, back muscles tensed",
+   "attack": "a wide braced stance at full draw toward the right, the bow arm locked straight out, the string at his jaw, an arrow streaking far ahead",
    "hurt": "spun half around by the blow, the bow raised to shield his face, the jerkin torn open at the side and the leggings ripped at the thigh",
    "cheer": "the bow raised high in one hand, a deadpan wink",
-   "work": "survival: crouched by a small fire, skinning a rabbit with a knife, unbothered"
+   "work": "survival: crouched by a small fire with a rabbit roasting on a spit beside him, skinning another with a knife, unbothered"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Orc axe slinger",
@@ -312,12 +335,15 @@
   "poses": {
    "splash": "a pitcher's wind-up toward the viewer, one knee raised high, a throwing axe cocked back behind his head, the other arm pointing forward, grinning",
    "idle": "bouncing on his toes, flipping a throwing axe end over end in one hand",
-   "attack": "a whipping overhand throw to the right, the axe leaving his hand, body following through",
+   "attack": "a whipping sidearm throw to the right, his arm fully extended, the axe spinning far ahead, his body following through",
    "hurt": "knocked staggering back, arms raised, the jacket torn off one shoulder and the pants ripped at both knees, still grinning through a wince",
    "cheer": "pounding his chest with both fists, roaring with laughter",
-   "work": "doctor: holding up a freshly yanked tooth in a pair of pliers, one boot up on a stool, smirking at it"
+   "work": "doctor: one boot up on the chair of a groaning patient beside him, holding a freshly yanked tooth up in a pair of pliers at arm's length, smirking at it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc fire reveler",
@@ -329,7 +355,7 @@
   "build": "muscle-chub",
   "furry": false,
   "body": "a muscle-chub bruiser build: a barrel chest and heavy pecs over a round gut, huge arms, a thick neck",
-  "face": "a bushy ginger beard and ginger hair tied up in a knot, dark olive skin, twinkling orange eyes, tusks",
+  "face": "a bushy black beard and a curly black mullet, dark olive skin, twinkling orange eyes, tusks",
   "personality": "loud, hearty, laughing, shameless flirt",
   "expression": "a huge, hearty laugh, one eye winking",
   "colors": [
@@ -352,12 +378,16 @@
   "poses": {
    "splash": "a wide planted stance with his belly out, a fireball held up on one palm, the brazier staff swung out on the other side trailing a ring of flame around him, laughing at the viewer",
    "idle": "standing with his belly out, the brazier staff on his shoulder, a little flame dancing on one fingertip",
-   "attack": "thrusting the brazier staff forward to the right, a gout of flame roaring out of it",
+   "attack": "swinging the brazier staff in a wide sideways arc to the right, a long rolling wave of flame pouring out ahead of it, laughing",
    "hurt": "flinching back with one arm over his face, the robe torn off one shoulder and the pants ripped at the thigh",
    "cheer": "both arms up with a fireball in each fist, belly-laughing",
-   "work": "cooking: grilling a row of meat skewers over the flame on his fingertip, licking his lips"
+   "work": "cooking: lighting a long fire pit beside him from his fingertip, a row of meat skewers sizzling over it, licking his lips"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc frost tyrant",
@@ -369,7 +399,7 @@
   "build": "grizzled daddy",
   "furry": false,
   "body": "a grizzled orc daddy build: mature, broad and thick, a frost-scarred chest, heavy forearms",
-  "face": "long white braids and a long white beard, pale grey-green skin, icy pale-blue eyes, a frost scar across one cheek, a chipped tusk",
+  "face": "long dark-brown braids gone iron-grey at the temples and a long braided grey-brown beard, pale grey-green skin, icy pale-blue eyes, a frost scar across one cheek, a chipped tusk",
   "personality": "commanding, cold, possessive, precise",
   "expression": "a cold, superior stare, lip curled in contempt",
   "colors": [
@@ -392,12 +422,16 @@
   "poses": {
    "splash": "standing high on a jagged shard of ice he has raised, the staff driven down into it, frost spiraling up around him and the mantle blowing, looking down at the viewer with cold eyes",
    "idle": "standing upright, the staff planted, one hand resting on top, the mantle hanging heavy",
-   "attack": "sweeping the staff to the right, a wave of jagged ice spikes erupting along the ground",
+   "attack": "sweeping the staff out to the right, a long wave of jagged ice spikes erupting along the ground far ahead of him",
    "hurt": "braced behind a hastily raised ice wall as it cracks, scowling, the mantle torn off one shoulder and the pants ripped at the thigh",
    "cheer": "a slow, cold smile, one hand raised as snow swirls around him",
-   "work": "intimidation: seated at a table, staring hard at a goblet as frost creeps over it under his gaze"
+   "work": "intimidation: seated at the end of a long table, glaring down its length as frost creeps across it and over a goblet at the far end"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc storm warlord",
@@ -409,7 +443,7 @@
   "build": "bara",
   "furry": false,
   "body": "a bara powerhouse build: massive and broad, huge pecs and arms, a thick neck",
-  "face": "spiky bleached hair standing up with static, teal-grey skin, electric yellow eyes under a heavy brow, tusks",
+  "face": "slicked-back dark auburn hair in a short tight tail, teal-grey skin, electric yellow eyes under a heavy brow, tusks",
   "personality": "commanding, fiery, impatient, takes what he wants",
   "expression": "a fierce, impatient snarl, teeth bared",
   "colors": [
@@ -432,12 +466,16 @@
   "poses": {
    "splash": "leaping up off the ground, the copper rod raised to the sky as lightning arcs down into it, knees bent, cloak snapping, shouting down at the viewer",
    "idle": "a wide, impatient stance, the rod held across his shoulders, sparks crawling over his arms",
-   "attack": "thrusting the rod forward to the right, a jagged lightning bolt lancing out",
+   "attack": "thrusting the copper rod out to the right at full reach, a long jagged lightning bolt lancing far ahead",
    "hurt": "thrown back with sparks bursting off him, one arm raised to shield his face, the cloak torn and the pants ripped at the thigh",
    "cheer": "both fists clenched and raised, lightning crackling between them, a roaring laugh",
-   "work": "animal handling: hauling down on the reins of a rearing stallion, his hair frizzed out with static, teeth gritted"
+   "work": "animal handling: hauling hard on the reins of a rearing stallion beside him, leaning back with his whole weight, teeth gritted"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc high priest",
@@ -449,7 +487,7 @@
   "build": "bara",
   "furry": false,
   "body": "a bara powerhouse build: statuesque and huge, massive rounded pecs, broad shoulders, thick arms",
-  "face": "golden-blond hair swept back to his shoulders, light jade skin, warm gold eyes, a square jaw, gilded tusks",
+  "face": "a shaved head and a thick, square-cut black beard, light jade skin, warm gold eyes, a square jaw, gilded tusks",
   "personality": "commanding, devout, possessive, gently teasing",
   "expression": "a serene, gently teasing smile, eyes half-lidded",
   "colors": [
@@ -472,12 +510,16 @@
   "poses": {
    "splash": "floating a hand above the ground, one leg bent, swinging the censer in a wide arc so incense smoke and golden light trail around him, his other hand stretched toward the viewer in blessing",
    "idle": "standing serenely, the censer swaying from one hand, the other hand resting on his chest",
-   "attack": "swinging the censer to the right on its chain, a burst of golden light at its end",
+   "attack": "swinging the censer on its chain in a long sideways arc to the right at full reach, a trail of golden light bursting from it",
    "hurt": "rocked back behind a cracking golden barrier, one hand raised, the vestments torn off one shoulder and the trousers slit at the thigh, frowning in pain",
    "cheer": "arms open wide, head tipped back, golden light pouring down on him, smiling",
-   "work": "leadership: standing on a low stone step, one hand raised in blessing toward the right, chin lifted, the censer swaying"
+   "work": "leadership: standing on a low stone step, one hand raised in blessing over a row of kneeling followers to his right, chin lifted, the censer swaying"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc dark sorcerer",
@@ -489,7 +531,7 @@
   "build": "bara",
   "furry": false,
   "body": "a bara powerhouse build: hulking and heavily muscled, huge pecs, a thick neck and arms",
-  "face": "long straight black hair, charcoal-green skin, glowing violet eyes, a sharp heavy brow, black-lacquered tusks",
+  "face": "neatly combed honey-blond hair with a side part, charcoal-green skin, glowing violet eyes, a sharp heavy brow, black-lacquered tusks",
   "personality": "ruthless, sadistic, softly spoken, menacingly charismatic",
   "expression": "a soft, sadistic smile, eyes narrowed with menace",
   "colors": [
@@ -512,12 +554,16 @@
   "poses": {
    "splash": "walking slowly toward the viewer with his head tilted, one hand reaching out with violet shadow flames curling between his fingers, the grimoire floating open beside him on its chain, the coat sweeping behind",
    "idle": "standing at ease, the grimoire hovering open beside him, idly turning a page with one finger",
-   "attack": "one hand flung out to the right, a torrent of black-violet shadow lashing out, the grimoire pages flaring",
+   "attack": "one arm flung out straight to the right, a long torrent of black-violet shadow lashing far ahead, the grimoire pages flaring beside him",
    "hurt": "staggered back behind a shield of shadow from the grimoire, the coat torn from one shoulder and the pants ripped at the thigh, his smile gone cold",
    "cheer": "a slow, sinister laugh with his head tipped back, one hand pressed to his chest",
-   "work": "alchemy: holding a vial of something black and writhing up to the moonlight, studying it with a soft smile"
+   "work": "alchemy: at a long workbench of bubbling glassware beside him, holding a vial of something black and writhing up to the moonlight, studying it with a soft smile"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc boar rider",
@@ -552,12 +598,15 @@
   "poses": {
    "splash": "riding the giant boar as it charges toward the viewer, one hand gripping its bristly mane, the other arm swung out wide, leaning forward with a sleepy grin",
    "idle": "standing beside the boar, scratching behind its ear with one big hand, yawning",
-   "attack": "pointing ahead to the right as the boar charges past him tusks-first",
+   "attack": "one arm stretched out pointing to the right as the giant boar charges far ahead of him tusks-first, dust flying",
    "hurt": "shielding the boar with his own body, knocked to one knee, the shawl torn away and the breeches ripped at the thigh",
    "cheer": "hugging the boar's head in both arms, laughing softly",
-   "work": "nature: napping in a bed of moss, his head pillowed on the sleeping boar's flank, one arm behind his head"
+   "work": "nature: napping in a bed of moss, his head pillowed on the flank of the giant boar sleeping stretched out beside him, one arm behind his head"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc garden druid",
@@ -592,12 +641,17 @@
   "poses": {
    "splash": "dropped into a low crouch with one palm pressed to the ground, vines and yellow flowers bursting up around him, the hoe over his other shoulder, beaming at the viewer",
    "idle": "leaning on his hoe, the herb basket hooked on one arm",
-   "attack": "slamming the hoe blade into the ground to the right, thorny vines lashing out ahead",
+   "attack": "swinging the hoe in a wide sideways arc, thorny vines bursting from the ground and lashing far out to the right",
    "hurt": "knocked back onto his seat, the basket spilling, one arm raised, the shirt torn open and the trousers ripped at the knee, flustered",
    "cheer": "tossing a handful of petals into the air, laughing",
-   "work": "nature: grafting a branch onto an apple tree and binding it with twine, absorbed and murmuring to himself"
+   "work": "nature: grafting a branch onto a young apple tree beside him and binding it with twine, absorbed and murmuring to himself"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Orc track champion",
@@ -632,12 +686,15 @@
   "poses": {
    "splash": "a flying mid-sprint leap toward the viewer, one long leg stretched forward, the ball tucked under his arm, smirking straight at the viewer",
    "idle": "bouncing on his toes, spinning the ball on one finger",
-   "attack": "a powerful running kick, sending the leather ball rocketing to the right",
+   "attack": "a long running kick with his leg at full extension, sending the leather ball rocketing far to the right",
    "hurt": "knocked off balance with his arms flung up, the cropped top torn and an ankle wrap snapped, scowling",
    "cheer": "arms raised in a victory V, tongue out",
-   "work": "athletics: mid-sprint, glancing back over his shoulder at the losers with a smirk"
+   "work": "athletics: mid-sprint in a long stride, glancing back over his shoulder at the panting losers behind him with a smirk"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc miner",
@@ -672,12 +729,15 @@
   "poses": {
    "splash": "a half-turn mid-step, the pickaxe swung back over one shoulder, the lantern held up high in his other hand so it lights his grinning face toward the viewer",
    "idle": "the pickaxe slung over one shoulder, the lantern held up in his other hand, hip cocked",
-   "attack": "a mighty overhead pickaxe swing down to the right, rocks flying",
+   "attack": "a huge sideways two-handed pickaxe swing out to the right at full reach, his whole body turned into it, rocks flying",
    "hurt": "knocked back with the pickaxe haft raised crosswise, a suspender snapped and the trousers ripped at the thigh, grimacing",
    "cheer": "the pickaxe held up overhead in both hands, singing loudly",
-   "work": "mining: swinging the pickaxe into a rock seam, singing, dust flying"
+   "work": "mining: swinging the pickaxe into a glittering rock seam beside him, singing, a cart heaped with ore behind him, dust flying"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc camp cook",
@@ -712,12 +772,15 @@
   "poses": {
    "splash": "leaning forward toward the viewer with a scowl and one foot stamped forward, the ladle jabbed at them like a sword, the cleaver raised back in his other hand, apron flapping",
    "idle": "arms crossed over his gut, the ladle in one fist, the cleaver tucked in his apron strings",
-   "attack": "a heavy overhead cleaver chop to the right",
+   "attack": "a wide sideways cleaver slash to the right at full reach, the ladle raised in his other hand",
    "hurt": "hunched back with the ladle raised to block, the apron strings snapped so it hangs loose, the trousers torn at the knee, grumbling",
    "cheer": "banging the ladle on the cleaver like a gong, a reluctant grin",
-   "work": "cooking: scowling as he shoves a heaped second bowl out toward the right at arm's length"
+   "work": "cooking: scowling as he shoves a heaped second bowl out to the right at arm's length, a big steaming pot on the fire behind him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc woodworker",
@@ -752,12 +815,15 @@
   "poses": {
    "splash": "swinging the mallet up over his shoulder while twisting back to look at the viewer, the chisel ready in his other hand, one knee bent, the apron swinging",
    "idle": "tossing the mallet lightly in one hand, the chisel in the other",
-   "attack": "a heavy overhead mallet blow to the right",
+   "attack": "a long sideways mallet swing out to the right at full reach, his whole body turning into it, wood chips flying",
    "hurt": "turned shoulder-first against the blow, the shirt torn open and an apron strap snapped, the trousers ripped at the knee",
    "cheer": "holding up a tiny carved wooden figure proudly, smiling shyly",
-   "work": "crafting: hunched over a workbench carving a chair leg with the chisel, tongue poking out in concentration"
+   "work": "crafting: hunched over a long workbench beside him carving a chair leg with the chisel, half-built chairs lined up along it, tongue poking out in concentration"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc tailor",
@@ -792,12 +858,15 @@
   "poses": {
    "splash": "a graceful twirl on one foot, the tape measure unspooling in a long ribbon arc around him, the shears flashing open in his other hand, smiling shyly at the viewer over his shoulder",
    "idle": "standing neatly, snipping the shears idly, the tape measure around his neck",
-   "attack": "lashing the tape measure out to the right like a whip, snapping the shears in the other hand",
+   "attack": "lashing the tape measure out far to the right like a whip at full reach, snapping the shears in the other hand",
    "hurt": "flinching back with one arm raised, the vest torn open and a sleeve garter snapped, the trousers slit at the thigh, flustered, clutching the vest closed",
    "cheer": "a small polite bow, holding up a finished silk scarf, cheeks flushed",
-   "work": "tailoring: pins held in his mouth, checking a pattern book against cloth draped over his arm"
+   "work": "tailoring: pins held in his mouth, unrolling a long bolt of cloth across a cutting table beside him and checking it against a pattern book"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc wilderness tracker",
@@ -832,12 +901,17 @@
   "poses": {
    "splash": "crouched low on one heel, the hunting knife held in a reverse grip, the rope coiled over one shoulder, the cloak spread behind him, looking up at the viewer with sharp eyes",
    "idle": "standing loose, the knife sheathed, coiling the rope around his forearm",
-   "attack": "a fast low lunge with a reverse-grip knife slash to the right",
+   "attack": "a long low lunge to the right, front knee deep, the reverse-grip knife slashing out at full reach",
    "hurt": "rolled back onto one knee, forearm raised, the cloak torn and the leggings ripped at the thigh, teeth gritted",
    "cheer": "a quiet nod and a dry, crooked grin, thumb hooked in his belt",
-   "work": "survival, a break: crouched by a campfire warming his hands, eyes half closed"
+   "work": "survival, a break: crouched by a campfire warming his hands, eyes half closed, a lean-to shelter with drying furs beside him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Orc rogue bard",
@@ -872,12 +946,15 @@
   "poses": {
    "splash": "a high kick-step on one toe, back arched, the lute swung out wide, hair flying, winking at the viewer",
    "idle": "leaning back on one hip, the lute slung low across his hips, strumming lazily",
-   "attack": "swinging the lute forward to the right as a blast of sound bursts from its strings",
+   "attack": "swinging the lute out to the right at full reach as a wide blast of sound bursts from its strings, rings of noise rippling far ahead",
    "hurt": "knocked back, hugging the lute protectively, the jacket torn off one shoulder and the trousers split at the thigh, outraged",
    "cheer": "a dramatic sweeping bow, blowing a kiss",
-   "work": "performance: dancing on a tabletop with one boot raised, strumming, hair whipping"
+   "work": "performance: dancing along a long tavern tabletop with one boot raised, strumming, hair whipping, mugs bouncing beside him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc loan shark",
@@ -912,12 +989,15 @@
   "poses": {
    "splash": "leaning back with one boot up on a chest of spilling coins, flipping a gold coin off his thumb, brass knuckles on the other fist, looking down at the viewer with a smile",
    "idle": "weighing the coin purse in one hand, brass knuckles on the other, the ledger under his arm",
-   "attack": "a heavy brass-knuckle hook to the right",
+   "attack": "a long lunging brass-knuckle hook to the right, his arm at full reach, his whole shoulder behind it",
    "hurt": "rocked back with a forearm raised, the velvet coat torn at the shoulder, gold chains snapped and the trousers ripped at the knee, furious",
    "cheer": "fanning a handful of gold coins, a slow, satisfied smile",
-   "work": "negotiation: sitting on a chest of coins with the ledger open on his knee, counting coins from the purse into his palm, glancing down to the right with a cold smile"
+   "work": "negotiation: sitting on a chest of coins with the ledger open on his knee, counting coins into his palm, glancing down at a sweating debtor kneeling to his right with a cold smile"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc war chief",
@@ -952,12 +1032,15 @@
   "poses": {
    "splash": "turning back toward the viewer mid-stride, the war banner streaming out behind him, his free arm beckoning the viewer to follow, the cloak swirling",
    "idle": "standing firm, the banner pole planted, one hand on it, the cloak hanging heavy",
-   "attack": "driving the banner pole's iron spike forward to the right like a spear",
+   "attack": "a long lunge to the right, driving the banner pole's iron spike forward at full reach like a spear, the flag streaming behind",
    "hurt": "dropped to one knee, still holding the banner upright, the cloak torn and the pauldron knocked loose, the pants ripped at the thigh",
    "cheer": "waving the banner in great arcs overhead, a rare grin",
-   "work": "leadership, a break: sitting on a crate, the banner leaning beside him, raising a tankard in a toast, smiling tiredly"
+   "work": "leadership, a break: sitting on a crate beside a campfire, the banner leaning beside him, raising a tankard in a toast toward the right, smiling tiredly"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc enforcer",
@@ -992,12 +1075,15 @@
   "poses": {
    "splash": "looming forward over the viewer from a low angle, hunched in a wide stance, the chain swinging from one fist and the spiked club resting on his shoulder, staring flatly",
    "idle": "standing still, the club resting on his shoulder, the chain wrapped around his fist",
-   "attack": "a crushing overhead club smash to the right",
+   "attack": "a crushing sideways club swing out to the right at full reach, the chain trailing from his other fist",
    "hurt": "rocked back half a step with an arm raised, the vest ripped open and the pants torn at the knee, unfazed",
    "cheer": "a single slow nod, cracking his neck",
-   "work": "intimidation: cracking his knuckles, leaning forward to loom down toward the right"
+   "work": "intimidation: cracking his knuckles, leaning forward to loom over a trembling shopkeeper behind a market stall to his right"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc loremaster",
@@ -1032,12 +1118,15 @@
   "poses": {
    "splash": "turning mid-step with an armful of toppling tomes, catching a falling book with his other hand, glaring at the viewer over his spectacles",
    "idle": "reading an open tome held in one hand, stroking his beard with the other",
-   "attack": "holding a tome open toward the right, glowing runes lashing out from its pages",
+   "attack": "holding a tome open out to the right at arm's length, a long stream of glowing runes lashing far ahead from its pages",
    "hurt": "knocked back hugging the tomes protectively, spectacles askew, the robe torn off one shoulder and the trousers ripped at the knee",
    "cheer": "a finger raised as if correcting someone, a smug little smile",
-   "work": "lore: asleep slumped over a stack of books, spectacles pushed up his forehead, the quill still in his hand"
+   "work": "lore: asleep slumped over a long desk piled with books, spectacles pushed up his forehead, the quill still in his hand"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc blacksmith",
@@ -1072,12 +1161,15 @@
   "poses": {
    "splash": "a heavy wide stance, the forge hammer cocked back at his shoulder, holding a glowing bar out toward the viewer in the tongs so its light falls across his chest, glowering",
    "idle": "the hammer resting on his shoulder, the tongs hanging from his other hand",
-   "attack": "a crushing overhead hammer blow down to the right, sparks bursting",
+   "attack": "a crushing sideways forge-hammer swing out to the right at full reach, sparks bursting",
    "hurt": "turned away with the tongs raised, the apron strap torn and the trousers ripped at the thigh, grunting",
    "cheer": "the hammer held up with a grunt and a thumbs-up, a rare small smile",
-   "work": "smithing: hammering a glowing steel bar on an anvil, sparks flying"
+   "work": "smithing: hammering a glowing steel bar on an anvil beside him, the forge glowing at his back, sparks flying"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc cutpurse",
@@ -1112,12 +1204,17 @@
   "poses": {
    "splash": "a low sliding crouch on long legs, the hooked dagger flicked out to one side, a stolen coin flipping from his other hand, smirking at the viewer through his hair",
    "idle": "slouched lazily on one leg, twirling the hooked dagger on one long finger",
-   "attack": "a long reaching hooked-dagger slash to the right, his long arm at full stretch",
+   "attack": "a long low lunge to the right, his lanky body stretched out, the hooked dagger slashing at full reach",
    "hurt": "twisting away from the blow with his long arms flung up, the vest torn off one shoulder and the pants ripped at the knee",
    "cheer": "a lazy two-finger salute and a smirk, a stolen gold necklace dangling from his other hand",
-   "work": "roguery: sneaking on tiptoe, a coin purse he has just lifted pinched in two long fingers, winking over his shoulder"
+   "work": "roguery: sneaking on tiptoe behind a fat merchant to his right, a coin purse just lifted from the man's belt pinched in two long fingers, winking over his shoulder"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Orc shepherd",
@@ -1152,12 +1249,15 @@
   "poses": {
    "splash": "a big stride forward with the crook swung over one shoulder and the feed sack slung on the other, half-turned to look shyly at the viewer, chicks scattering around his boots",
    "idle": "standing with the crook in both hands, the feed sack at his feet",
-   "attack": "swinging the crook in a wide hooking sweep to the right",
+   "attack": "swinging the crook in a wide, low hooking sweep out to the right at full reach",
    "hurt": "curled forward to shield the feed sack, knocked to one knee, the shirt torn open and a suspender snapped, the trousers ripped at the knee",
    "cheer": "holding a duckling up in cupped hands, smiling shyly",
-   "work": "animal handling: standing very still with a duckling sitting on his head, looking up at it with a soft smile"
+   "work": "animal handling: standing very still with a duckling sitting on his head and a line of ducklings waddling beside him, looking up at it with a soft smile"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc field surgeon",
@@ -1192,12 +1292,15 @@
   "poses": {
    "splash": "three-quarter view mid-step, tugging a black glove tight at the wrist, the bone saw tucked under one arm, the coat flaring behind him, eyes on the viewer",
    "idle": "standing with the satchel over one shoulder, rolling a bandage in his hands",
-   "attack": "a hard swing of the bone saw to the right",
+   "attack": "a long sideways swing of the bone saw out to the right at full reach",
    "hurt": "knocked back a step, the satchel raised to block, the coat torn off one shoulder and the trousers ripped at the knee, sighing",
    "cheer": "a curt nod while wiping his gloves, the faintest tired smile",
-   "work": "doctor: kneeling by the open satchel, pulling a bandage tight around a wooden splint with a sharp tug, unimpressed"
+   "work": "doctor: kneeling beside a patient laid on a cot, pulling a bandage tight around a wooden splint with a sharp tug, unimpressed"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Orc mad alchemist",
@@ -1232,11 +1335,14 @@
   "poses": {
    "splash": "leaning back on one leg, laughing, as a flask in his raised hand fizzes over in a burst of acid-green foam, the other hand flinging a vial toward the viewer, coat flaring",
    "idle": "shaking a fizzing vial next to his ear, grinning",
-   "attack": "lobbing a glowing acid-green vial to the right in an overhand throw",
+   "attack": "lobbing a glowing acid-green vial far to the right with his arm fully extended, a trail of green fizz arcing after it",
    "hurt": "blown back by his own explosion, soot-faced, the lab coat torn and the trousers ripped at the knee, still laughing",
    "cheer": "raising two bubbling flasks in a toast, roaring with laughter",
-   "work": "alchemy: a flask fizzing over in his hands at a small bench, eyes wide with delight"
+   "work": "alchemy: at a long bench crowded with bubbling flasks, one flask fizzing over in his hands, eyes wide with delight"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  }
 ]

@@ -32,12 +32,15 @@
   "poses": {
    "splash": "a wide planted stance mid-swing, the greataxe whirled around her hips in a big flat arc, her body twisted with the hips cocked, hair flying, laughing lazily at the viewer",
    "idle": "hips cocked, the greataxe slung across both shoulders with her wrists draped over the haft, mid-yawn",
-   "attack": "a huge flat greataxe swing to the right, the hips twisted into it, laughing",
+   "attack": "a huge flat horizontal greataxe swing out to the right at full reach, the hips twisted into it, laughing",
    "hurt": "staggered back with the axe haft raised across her body to block, still smirking through gritted teeth, a breastplate strap snapped and the skirt torn higher up one thigh",
    "cheer": "stretching both arms over her head like a waking cat, the greataxe propped against her hip, a smug yawn",
-   "work": "lounging back on a crate, lazily winding a bandage around her own forearm, a half-eaten pear held in her teeth, unbothered"
+   "work": "lounging back on a crate with her legs stretched out, lazily winding a long bandage around her own forearm, a half-eaten pear held in her teeth, unbothered"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin glaive sentinel",
@@ -72,12 +75,15 @@
   "poses": {
    "splash": "a poised reaching lunge on a long diagonal, the front knee bent and the back leg stretched far behind through the slit, the glaive held out past her side at full reach, hair and tassel trailing, cold eyes on the viewer",
    "idle": "standing very straight, the glaive held upright beside her, tail still, eyes half-closed",
-   "attack": "a long reaching glaive thrust to the right at full extension, back leg straight, hair whipping",
+   "attack": "a long reaching glaive thrust to the right at full extension, front knee deep, back leg straight, hair whipping",
    "hurt": "pushed back on her heels with the glaive shaft held level to block, a flicker of surprise on her cold face, the dress torn at the hip and one glove ripped",
    "cheer": "the glaive twirled once and planted upright, a single slow flick of her tail, the faintest smile",
-   "work": "inspecting the troops: walking with one hand behind her back, the glaive propped on her shoulder, glancing coldly to the side down the line"
+   "work": "inspecting the troops: walking past a row of soldiers beside her with one hand behind her back, the glaive propped on her shoulder, glancing coldly down the line"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin tower guard",
@@ -112,12 +118,15 @@
   "poses": {
    "splash": "hopping forward off one foot, the tower shield swung out wide to the side, the mace raised high overhead, braids and capelet flying, glaring at the viewer with a blush",
    "idle": "peeking over the top rim of the tower shield planted in front of her, the mace held low behind it, ears forward",
-   "attack": "a stepping bash to the right: the shield slammed forward and the mace swung down over its rim",
+   "attack": "a charging bash to the right, the tower shield slammed forward and the mace swung out wide over its rim",
    "hurt": "knocked back onto her bottom behind the shield, ears flat, teary-eyed and pouting, the skirt torn and a breastplate strap snapped",
    "cheer": "arms crossed, nose in the air with her eyes shut, blushing, her tail wagging anyway",
-   "work": "sitting cross-legged with the tower shield in her lap, tugging a new leather strap tight with her teeth, frowning in focus"
+   "work": "sitting cross-legged with the tower shield laid on the ground beside her, tugging a new leather strap tight with her teeth, frowning in focus"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin blade dancer",
@@ -151,12 +160,15 @@
   "poses": {
    "splash": "mid-leap through the air toward the viewer, daggers spread wide, cape flaring, tail curling",
    "idle": "standing on her toes with her weight on one hip, one dagger spinning on a fingertip",
-   "attack": "a spinning double slash, body twisted, both daggers trailing arcs",
+   "attack": "a long spinning lunge to the right, body twisted, both daggers slashing out at full reach and trailing wide arcs",
    "hurt": "knocked back onto one hand, a top strap snapped and the leggings torn, one arm across her chest to cover herself",
    "cheer": "a cheeky victory pose: a peace sign by her winking eye, daggers in the other hand",
-   "work": "cooking, tasting: crouched by a campfire pot, sipping from a ladle with her eyes closed happily"
+   "work": "cooking, tasting: crouched beside a big campfire pot, sipping from a ladle with her eyes closed happily"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "furry": false
  },
  {
@@ -192,12 +204,15 @@
   "poses": {
    "splash": "a low, flexible draw stance twisted toward the viewer, one knee deep and the other leg stretched out to the side, the nodachi half drawn across her hips, jacket and tail sweeping, a sly smile",
    "idle": "a relaxed stance with the sheathed nodachi propped on her shoulder, flipping a coin with her free thumb",
-   "attack": "a fast draw cut to the right, the nodachi flashing out at full arm's length, her body low and stretched",
+   "attack": "a wide horizontal draw cut out to the right, the long nodachi flashing at full arm's length, her body low and stretched",
    "hurt": "sliding back on one knee with the blade raised to parry, teeth gritted, a jacket sleeve torn and the chest wrap loosened, one arm pressing it in place",
    "cheer": "catching a tossed coin bag and kissing it with a wink, the nodachi on her shoulder",
-   "work": "taking bets on her own duel: leaning on a barrel, a fan of betting slips in one hand and the other palm held out, grinning"
+   "work": "taking bets on her own duel: leaning on a barrel, a fan of betting slips in one hand and the other palm held out to a gambler beside her, grinning"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin pit fighter",
@@ -232,12 +247,15 @@
   "poses": {
    "splash": "a heavy power stance with feet planted wide, slamming one fist into her other palm, shoulders and abs flexed, leaning toward the viewer with a snarl, ponytail and tail lashing",
    "idle": "a bouncing boxer's stance, fists up, shoulders rolling, tail lashing",
-   "attack": "a spinning back kick to the right, the steel-capped boot at full extension",
+   "attack": "a spinning back kick to the right, the steel-capped boot at full extension, her body stretched in a long line behind it",
    "hurt": "hunched behind crossed forearms as she skids back from the blow, the chest band torn at the edge and the shorts ripped at one hip",
    "cheer": "pounding her chest with one fist and howling to the sky, the other arm flexed",
-   "work": "a roundhouse kick into a hanging sandbag, sweat flying"
+   "work": "a roundhouse kick into a hanging sandbag beside her, sweat flying"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin horse archer",
@@ -272,12 +290,17 @@
   "poses": {
    "splash": "a crouched archer's stance turned three-quarters, the bow drawn and aimed past the viewer, her face clear beside the string, one knee low and the tail held out for balance",
    "idle": "standing loose with the bow low in one hand, an arrow resting between two fingers, ears turning",
-   "attack": "the bow at full draw to the right, an arrow just loosed, the string snapping",
+   "attack": "a wide archer's stance, the bow at full draw to the right, an arrow streaking far ahead, the string snapping",
    "hurt": "ducking into a crouch with the bow raised to shield herself, a strap of the top torn and the shorts ripped along one thigh",
    "cheer": "a small nod and a two-finger salute off her brow, the bow resting on her shoulder",
-   "work": "squatting by a small fire, turning a fish on a stick, blowing on it calmly"
+   "work": "squatting by a small fire, turning a fish on a long stick held out over it, blowing on it calmly"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Catkin chakram trickster",
@@ -312,12 +335,15 @@
   "poses": {
    "splash": "a spinning hop on one toe, flinging a chakram past the viewer with one hand while fanning three more in the other, the free leg kicked up behind her, skirt and tail flaring, winking",
    "idle": "bouncing on her toes, a chakram twirling around one finger",
-   "attack": "a whipping sidearm throw to the right, a chakram spinning away and another ready in the other hand",
+   "attack": "a whipping sidearm throw to the right with her arm fully extended, a chakram spinning far away and another ready in the other hand",
    "hurt": "spun off balance and staggering on one foot, a hand on her head, dazed, the stockings laddered and the jacket torn off one shoulder",
    "cheer": "a little spin with both hands making peace signs, the chakrams on her wrists jingling",
-   "work": "juggling three chakrams high with one hand while her tail sneaks a coin pouch into her pocket"
+   "work": "juggling three chakrams in a wide arc while her tail sneaks a coin pouch off a table beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin wildfire witch",
@@ -329,7 +355,7 @@
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy busty neko build: an hourglass figure, a full bust, wide hips, red cat ears and a fire-tipped tail",
-  "face": "a human face with no fur, long wild flame-red hair, warm tan skin, sultry burning orange eyes, full red lips, small fangs",
+  "face": "a human face with no fur, long wild dark-brown curls, warm tan skin, sultry burning orange eyes, full red lips, small fangs",
   "personality": "wild, passionate, hungry, short-tempered",
   "expression": "a hungry, wild grin, eyes burning",
   "colors": [
@@ -350,14 +376,19 @@
   "gear": "a ruby-tipped staff wreathed in fire",
   "details": "gold hoops in her cat ears, embers drifting from her tail tip",
   "poses": {
-   "splash": "a wild twisting leap with flames bursting up around her, one leg kicked out through the slit, the staff swung back trailing fire, hair whipping like flame, grinning hungrily at the viewer",
+   "splash": "a wild twisting leap with flames bursting up around her, one leg kicked out through the slit, the staff swung back trailing fire, hair whipping wildly, grinning hungrily at the viewer",
    "idle": "hips swaying, the staff propped on one shoulder, flicking a flame between her fingers",
-   "attack": "lunging forward and blasting a roaring torrent of fire to the right from the staff tip",
+   "attack": "a long lunge to the right, the staff thrust out at full reach blasting a roaring torrent of fire far ahead",
    "hurt": "thrown back with one arm up against the blast, hissing, the robe scorched and torn off one shoulder, the sash coming loose",
    "cheer": "throwing her head back with a howl of laughter as a pillar of fire spirals up around her",
-   "work": "crouched by a pile of sticks, lighting it with one flaming fingertip, tail swaying"
+   "work": "crouched by a big pile of sticks beside her, lighting it with one flaming fingertip, tail swaying"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "splash",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin mirror witch",
@@ -392,12 +423,15 @@
   "poses": {
    "splash": "gliding forward on a sheet of ice with one leg stretched behind her, the frozen mirror held up beside her face pouring frost, the gown and stole sweeping, glancing sideways at the viewer with a blush",
    "idle": "one hand on her hip, checking her reflection in the hand mirror, tail flicking",
-   "attack": "the mirror held out to the right as a beam of frost and ice shards bursts from its face",
+   "attack": "the mirror held out at arm's length to the right as a long beam of frost and ice shards bursts far ahead from its face",
    "hurt": "stumbling back with the mirror clutched to her chest, flustered and indignant, the gown torn at the slit and a glove ripped, holding the slipping neckline up with one arm",
    "cheer": "flicking her hair back with one hand, chin raised in a huff, a small pleased smile she cannot hide",
-   "work": "sitting by a window knitting a long scarf, blushing and glancing sideways"
+   "work": "sitting by a window knitting a scarf so long it trails across the floor beside her, blushing and glancing sideways"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin spark witch",
@@ -409,7 +443,7 @@
   "build": "lithe sprinter",
   "furry": false,
   "body": "a lithe athletic build: a sprinter's long legs, a flat toned belly, a medium-full bust, blonde cat ears and a crackling tail",
-  "face": "a human face with no fur, spiky blonde hair with dark tips, fair skin, bright cobalt-blue eyes",
+  "face": "a human face with no fur, wavy chestnut hair in a high ponytail, fair skin, bright cobalt-blue eyes",
   "personality": "hyper, reckless, flirty, toying",
   "expression": "a wide toothy grin showing one fang, tongue poking out",
   "colors": [
@@ -430,14 +464,20 @@
   "gear": "a sparking storm orb floating above her palm",
   "details": "lightning-bolt hairclips, a cobalt choker",
   "poses": {
-   "splash": "a mid-air backward arch with one leg kicked high, the storm orb thrown up overhead sending forks of lightning out around her, hair and tail standing on end with static, her head turned to grin at the viewer",
+   "splash": "a mid-air backward arch with one leg kicked high, the storm orb thrown up overhead sending forks of lightning out around her, ponytail and tail flying, her head turned to grin at the viewer",
    "idle": "hopping lightly from foot to foot, tossing the storm orb from hand to hand",
-   "attack": "a pitcher's throw to the right, flinging the storm orb out as a forked bolt of lightning",
-   "hurt": "jolted back with her hair frizzed and smoking, arms up to shield herself, the jacket torn at one shoulder and the shorts singed at the hem",
+   "attack": "a pitcher's throw to the right, her arm fully extended, flinging the storm orb out as a long forked bolt of lightning",
+   "hurt": "jolted back with her ponytail flung loose and smoking, arms up to shield herself, the jacket torn at one shoulder and the shorts singed at the hem",
    "cheer": "double finger-guns pointed ahead with a wink, sparks crackling off her fingertips",
-   "work": "holding a sparking flask at arm's length, grinning at it as it fizzes over"
+   "work": "holding a sparking flask at arm's length, grinning at it as it fizzes over onto a bench beside her"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "splash",
+   "attack",
+   "work",
+   "hurt"
+  ]
  },
  {
   "name": "Catkin sun priestess",
@@ -449,7 +489,7 @@
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy busty neko build: an hourglass figure, a full bust, wide hips, golden cat ears and tail",
-  "face": "a human face with no fur, long wavy golden hair, rosy fair skin, sultry half-closed honey-gold eyes, glossy soft pink lips",
+  "face": "a human face with no fur, long wavy rose-pink hair, rosy fair skin, sultry half-closed honey-gold eyes, glossy soft pink lips",
   "personality": "kind, flirty, teasing, stubborn",
   "expression": "a warm, teasing smile, one eye half-closed",
   "colors": [
@@ -472,12 +512,16 @@
   "poses": {
    "splash": "a playful skipping step toward the viewer on her toes, one knee lifted high through the slit, the sun staff swung up overhead in a burst of golden light, blowing a kiss at the viewer with her free hand, veil and hair streaming",
    "idle": "leaning on the sun staff with her hips tilted, twirling a lock of hair",
-   "attack": "the sun staff thrust forward to the right, firing a lance of golden light",
+   "attack": "the sun staff thrust forward to the right at full reach, firing a long lance of golden light far ahead",
    "hurt": "kneeling behind a flickering golden barrier held up with one hand, the habit torn at the slit and the veil ripped, the other hand covering her neckline",
    "cheer": "one hand by her cheek blowing a kiss, winking, the staff in her other hand, a halo of light behind her",
-   "work": "laying a glowing hand on a sword across an anvil to bless it, golden light rising from the blade"
+   "work": "laying a glowing hand on a long sword across an anvil beside her to bless it, golden light rising along the blade"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin hex witch",
@@ -489,7 +533,7 @@
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy busty neko build: an hourglass figure, a full bust, wide hips, black cat ears and a long tail",
-  "face": "a human face with no fur, long straight black hair with blunt bangs, pale grey skin, sultry half-closed violet eyes, dark wine lipstick",
+  "face": "a human face with no fur, long straight honey-blonde hair with blunt bangs, pale grey skin, sultry half-closed violet eyes, dark wine lipstick",
   "personality": "mischievous, flirty, toying, gothic",
   "expression": "a toying smile, one finger at her lips",
   "colors": [
@@ -512,12 +556,16 @@
   "poses": {
    "splash": "turning in midair with the open grimoire swung out on one hand, purple shadow streaming from its pages in a spiral around her hips, one knee raised through the slit, a finger at her lips, eyes on the viewer",
    "idle": "hips cocked, the grimoire open on one hand, idly turning a page",
-   "attack": "one hand flung out to the right sending a wave of purple shadow, the grimoire open in the other",
+   "attack": "one hand flung out to the right sending a long wave of purple shadow rolling far ahead, the grimoire open in the other",
    "hurt": "stumbling back hugging the grimoire to her chest, pouting, the corset laces snapped and the lace skirt torn",
    "cheer": "a mocking curtsy with one side of the skirt lifted, sticking her tongue out",
-   "work": "sitting on a stool stitching a little voodoo doll, smiling sweetly"
+   "work": "sitting on a stool stitching a little voodoo doll, a row of finished dolls on a shelf beside her, smiling sweetly"
   },
-  "changed": []
+  "changed": [
+   "face",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin lynx huntress",
@@ -552,12 +600,17 @@
   "poses": {
    "splash": "crouched low beside the lynx with one hand on the ground, both about to pounce toward the viewer, her back arched and tail bristling, face lifted toward the viewer, shouting",
    "idle": "crouched with one hand on the back of the lynx standing beside her, both glaring right",
-   "attack": "pointing right with a shout as the lynx leaps forward claws first, her own free hand slashing with bared nails",
+   "attack": "a long lunge to the right with a shout, the lynx leaping far ahead of her claws first, her free hand slashing with bared nails",
    "hurt": "thrown back onto one hand with the lynx standing guard in front of her, hissing, the chest wraps torn loose and held with an arm, the leg wraps shredded",
    "cheer": "hugging the lynx around the neck, laughing out loud with her eyes squeezed shut",
-   "work": "rubbing a horse's nose, her forehead pressed to it, eyes closed"
+   "work": "rubbing the nose of a horse standing beside her, her forehead pressed to it, eyes closed"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Catkin herb witch",
@@ -592,12 +645,15 @@
   "poses": {
    "splash": "a long stretched leap through the air, legs trailing far behind, the watering can swung out in front of her so its spray arcs into a burst of blooming flowers, the basket on her arm, smiling at the viewer",
    "idle": "swaying on her toes with the basket on her arm, sniffing a flower",
-   "attack": "the watering can swung forward to the right, its spray bursting into lashing thorny vines",
+   "attack": "the watering can swung out wide to the right, its spray bursting into long lashing thorny vines reaching far ahead",
    "hurt": "tangled in vines and tumbling back with leaves scattering, a strap of the leaf top torn and the petal skirt torn ragged at the hem, one arm across her chest, pouting",
    "cheer": "spinning with her arms out as petals burst around her, tail curling",
-   "work": "dangling one-handed from a low tree branch, toes just off the ground, grinning, her tail swinging"
+   "work": "swinging one-handed from a long low tree branch, legs swept out to the side, toes just off the ground, grinning, her tail swinging"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin free runner",
@@ -632,12 +688,15 @@
   "poses": {
    "splash": "vaulting over a crate on one hand, her body and legs swung out sideways in a long horizontal line, the climbing rope trailing from her other hand, head turned to glare at the viewer with determination",
    "idle": "stretching one arm across her chest, bouncing on her heels",
-   "attack": "a flying kick to the right, the knotted rope whipping out behind her",
+   "attack": "a long flying kick to the right, her leg at full extension, the knotted rope whipping out behind her",
    "hurt": "tumbling back into a roll with one arm up, the wrap top torn and the bike shorts ripped at one thigh",
    "cheer": "a jumping fist pump, glancing aside with a blush as if she did not care",
-   "work": "lifting a heavy log over her head with both arms, legs braced"
+   "work": "carrying a long heavy log over her head with both arms, legs braced"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin gem miner",
@@ -672,12 +731,15 @@
   "poses": {
    "splash": "swinging the pickaxe down to the side in a big two-handed arc, her body twisted and hips planted wide, rock chips bursting, the lantern swinging from her belt, laughing at the viewer",
    "idle": "the pickaxe slung over her shoulder and the lantern held up in the other hand, swaying cheerfully",
-   "attack": "a huge two-handed pickaxe swing down to the right",
+   "attack": "a huge horizontal two-handed pickaxe swing out to the right at full reach, her hips twisted into it",
    "hurt": "skidding back on her heels with the pickaxe haft raised to block, wincing but smiling, the tank top torn at one side and a suspender snapped",
    "cheer": "hugging her pickaxe and hopping on one foot, tail high",
-   "work": "between swings: holding a gem up to the lantern light, eyes wide with delight"
+   "work": "between swings: holding a gem up to the lantern light beside a rock wall glittering with ore, eyes wide with delight"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin pastry cook",
@@ -712,12 +774,15 @@
   "poses": {
    "splash": "a lazy half-turn leaning back toward the viewer, one hip pushed out and one heel kicked up behind her, the rolling pin propped on her shoulder, licking cream off the wooden spoon, apron frills flaring",
    "idle": "hips cocked, the rolling pin resting on her shoulder, nibbling the end of the wooden spoon",
-   "attack": "a big swinging whack to the right with the rolling pin, the spoon held back for balance",
+   "attack": "a big sideways whack to the right with the rolling pin at full reach, the spoon flung back for balance",
    "hurt": "staggered back with flour bursting around her, an arm up, the blouse torn at one shoulder and an apron string snapped",
    "cheer": "one hand on her hip and the spoon held up, a smug wink, tail curling",
-   "work": "taste-testing cream from the wooden spoon over a mixing bowl, eyes closed in bliss"
+   "work": "taste-testing cream from the wooden spoon beside a long counter of mixing bowls and pastries, eyes closed in bliss"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin carpenter",
@@ -752,12 +817,17 @@
   "poses": {
    "splash": "skidding into a low crouch on one knee, the saw held out to the side and the mallet spinning up from her other hand, tail out for balance, frowning up at the viewer",
    "idle": "the mallet on her shoulder and the saw hanging from her belt, weight on one hip, scowling",
-   "attack": "a leaping overhead mallet strike down to the right",
+   "attack": "a leaping sideways mallet swing out to the right at full reach, the saw held back in the other hand",
    "hurt": "knocked back with the saw raised flat to block, an overalls strap snapped and the tank top torn at the hem",
    "cheer": "the mallet spun up and caught in one hand, looking aside with a blush",
-   "work": "crouched at a workbench planing a board, wood shavings caught in her hair and ears"
+   "work": "crouched at a long workbench planing a board, a long curl of shaving spilling off, wood shavings caught in her hair and ears"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Catkin dressmaker",
@@ -792,12 +862,17 @@
   "poses": {
    "splash": "lounging back across a floating bolt of plum silk as it unrolls in a long wave beneath her, one leg dangling through the slit, snipping the shears at the viewer with a sly smile",
    "idle": "one hand on her hip, the shears hanging from a finger, twirling a length of ribbon",
-   "attack": "the ribbon whipped out to the right in a long lash, the shears raised to snip",
+   "attack": "the ribbon whipped out far to the right in a long lash, the shears raised to snip",
    "hurt": "pushed back with ribbon tangled around her, the bodice laces snapped and the bodice held closed with one arm, the skirt torn at the slit, gasping",
    "cheer": "a deep flirty curtsy, ribbons fluttering around her",
-   "work": "kneeling to pin the hem of a dress on a dummy, pins held between her lips"
+   "work": "kneeling to pin the hem of a long trailing dress on a dummy beside her, pins held between her lips"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Catkin wasteland ranger",
@@ -832,12 +907,15 @@
   "poses": {
    "splash": "skidding sideways in a low lean with one heel digging in and kicking up dust, the rope flung out in a long lasso arc from one hand, the knife reversed in the other, scarf streaming, calm eyes on the viewer",
    "idle": "a loose stance, the knife twirling in her fingers, eyes half-closed",
-   "attack": "a low lunging slash to the right with the reversed knife",
+   "attack": "a long low lunging slash to the right with the reversed knife at full reach, the rope trailing behind",
    "hurt": "rolling back into a crouch with the knife raised, the chest wrap torn and held with an arm, the cape ripped",
    "cheer": "a small smirk and a slow nod, sliding the knife back into its sheath",
-   "work": "sitting cross-legged by a small fire, holding a fish on a stick over the flames"
+   "work": "sitting cross-legged by a small fire, holding a fish on a long stick out over the flames"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin fiddle diva",
@@ -872,12 +950,15 @@
   "poses": {
    "splash": "a dramatic backbend with the fiddle tucked under her chin and the bow flung out high, one leg stepping forward through the slit, hair cascading, her head turned to look at the viewer",
    "idle": "hips swaying, the fiddle resting on her shoulder, tapping the bow against her palm",
-   "attack": "a fierce bow stroke across the fiddle, sound waves blasting to the right",
+   "attack": "a fierce sweeping bow stroke across the fiddle, wide sound waves blasting far to the right",
    "hurt": "spinning back with the fiddle hugged protectively, the dress torn at the slit and a halter strap snapped, one hand holding the neckline",
    "cheer": "a deep diva bow with the fiddle raised high, blowing a kiss",
-   "work": "mid-song on a small wooden stage, eyes closed, playing the fiddle"
+   "work": "mid-song on a small wooden stage, eyes closed, the bow drawn out wide at full arm's length"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin silk broker",
@@ -912,12 +993,17 @@
   "poses": {
    "splash": "leaning back in a velvet armchair tipped up on two legs, one leg crossed high over the other, the contract scroll unrolling down past her knees toward the viewer, flicking the abacus beads with a sly smile",
    "idle": "one hip cocked, tapping the contract scroll against her palm, the abacus tucked under her arm",
-   "attack": "flinging the contract scroll open to the right, its glowing gold clauses lashing out like chains",
+   "attack": "flinging the contract scroll open to the right, its glowing gold clauses lashing far ahead like chains",
    "hurt": "knocked back clutching the abacus as beads scatter, the waistcoat buttons popped and the skirt slit torn higher",
    "cheer": "fanning herself with a fan of banknotes, eyes closed in delight",
-   "work": "leaning over a table with her chin on one hand, tapping the contract with one finger"
+   "work": "leaning over a long table with her chin on one hand, tapping a contract unrolled across it with one finger"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Catkin banner captain",
@@ -952,12 +1038,15 @@
   "poses": {
    "splash": "charging forward with the war banner thrust out on a long diagonal, its purple cloth whipping behind her, the other arm flung forward pointing, shouting, jacket tails flaring",
    "idle": "hands on her hips, the banner planted beside her, chin raised",
-   "attack": "a thrusting jab to the right with the steel tip of the banner pole, the cloth snapping",
+   "attack": "a long lunging jab to the right with the steel tip of the banner pole at full reach, the cloth snapping",
    "hurt": "driven back onto one knee, gripping the banner pole to stay up, the jacket torn open at one shoulder and the shirt ripped at the hem",
    "cheer": "waving the banner high overhead with a shout, a faint blush on her cheeks",
-   "work": "giving orders with her hands on her hips, chin up, shouting to the side"
+   "work": "giving orders with one hand on her hip and the other arm flung out pointing to the side, chin up, shouting"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin debt collector",
@@ -992,12 +1081,15 @@
   "poses": {
    "splash": "a slinking stride toward the viewer, the spiked chain swung out in a wide circle around her hips, tail lashing, one hand held out palm-up for payment",
    "idle": "leaning back with the chain looped behind her neck, both hands resting on it, head tilted",
-   "attack": "the spiked chain lashed out to the right in a long whipping line",
+   "attack": "the spiked chain lashed out to the right in a long whipping line at full reach",
    "hurt": "yanked off balance with the chain wrapped around her arm, the vest zipper torn open and held closed with a forearm, the fishnets laddered",
    "cheer": "counting a fat roll of coins with a sweet smile, the chain over her shoulder",
-   "work": "smiling sweetly with one boot up on a barrel, holding out an open ledger"
+   "work": "smiling sweetly with one boot up on a barrel, holding an open ledger out at arm's length"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin archivist",
@@ -1032,12 +1124,15 @@
   "poses": {
    "splash": "hopping backward through the air, hugging the heavy tome to her chest with one arm and holding the candle out with the other, skirt and cardigan fluttering, glancing at the viewer flustered over her glasses",
    "idle": "hugging the tome to her chest, ears drooping shyly, peeking over her glasses",
-   "attack": "the tome flung open to the right, glowing runes flying from its pages",
+   "attack": "the tome flung open to the right at arm's length, glowing runes streaming far ahead from its pages",
    "hurt": "knocked onto her bottom with books scattered around her, glasses askew, the cardigan torn off one shoulder and the skirt ripped at the hem",
    "cheer": "holding the tome up proudly beside her blushing face, eyes squeezed shut",
-   "work": "asleep slumped over a pile of open books, glasses askew, a candle burning low"
+   "work": "asleep slumped over a long table of open books, glasses askew, a candle burning low"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin forge mistress",
@@ -1072,12 +1167,15 @@
   "poses": {
    "splash": "one boot up on an anvil, leaning toward the viewer with the forge hammer raised high over her shoulder and the tongs thrust out holding a glowing horseshoe that throws sparks, the apron flaring, smirking at the viewer",
    "idle": "leaning back on the long handle of the hammer planted head-down beside her, the tongs dangling from her other hand, a lazy smirk",
-   "attack": "a heavy overhead hammer slam down to the right, sparks bursting",
+   "attack": "a big horizontal swing of the forge hammer out to the right at full reach, her hips twisted into it, sparks bursting",
    "hurt": "staggered back with the hammer raised to block, scowling, an apron strap snapped and the bandeau torn at the edge",
    "cheer": "flexing one arm with the hammer held high, a smug grin",
-   "work": "lounging back on one elbow by the forge, admiring a glowing horseshoe held up in the tongs"
+   "work": "lounging back on one elbow beside the forge, admiring a glowing horseshoe held up in the tongs at arm's length"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin pickpocket",
@@ -1112,12 +1210,17 @@
   "poses": {
    "splash": "landing from a jump in a low wide crouch on her toes, one hand touching the ground, the stiletto flicked out to the side in the other with a stolen pouch hooked on one finger, tail curling up high, winking at the viewer",
    "idle": "crouched low on her toes, twirling a lockpick between her fingers, tail swishing",
-   "attack": "a quick lunging stab to the right with the stiletto, body low",
+   "attack": "a quick long lunging stab to the right with the stiletto at full reach, body low",
    "hurt": "tumbling back onto one hand, stolen coins spilling, the bodysuit torn at the hip and shoulder, an arm across her chest",
    "cheer": "biting a gold coin with a grin, tail swishing",
-   "work": "tucking a coin purse into the top of her thigh-high boot, winking with a finger to her lips"
+   "work": "tucking a coin purse into the top of her thigh-high boot, winking with a finger to her lips, an oblivious mark walking off beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Catkin ranch girl",
@@ -1152,12 +1255,15 @@
   "poses": {
    "splash": "running toward the viewer with the crook swung out wide to one side, the straw hat flying off behind her on its string, pigtails bouncing, laughing",
    "idle": "leaning on the crook with both hands, swaying, tail wagging",
-   "attack": "a big two-handed swing of the crook to the right, hooking forward",
+   "attack": "a big two-handed sweep of the crook out to the right at full reach, hooking forward",
    "hurt": "knocked onto her bottom with the straw hat crumpled, teary-eyed, the gingham top torn at the knot and an overall strap snapped",
    "cheer": "hugging the crook and hopping, waving one hand",
-   "work": "kneeling to bottle-feed a lamb, beaming"
+   "work": "kneeling to bottle-feed a lamb beside her, beaming"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Catkin field doctor",
@@ -1192,12 +1298,17 @@
   "poses": {
    "splash": "leaning forward on a long diagonal from one knee, a soft green healing glow cupped in both hands held toward the viewer, the coat spilling out behind her, the medical bag tipped open beside her, tail curled around",
    "idle": "holding the medical bag in front of her with both hands, head tilted gently",
-   "attack": "flinging a vial to the right that bursts in a cloud of stinging blue powder, the coat flaring",
+   "attack": "flinging a vial far to the right with her arm fully extended, it bursting in a wide cloud of stinging blue powder, the coat flaring",
    "hurt": "shielding herself with the medical bag, bandages spilling, the coat torn off one shoulder and the dress torn at the hem",
    "cheer": "hands clasped by her cheek, a gentle beaming smile, tail swaying",
-   "work": "mixing a tincture in a small bowl, humming with eyes closed"
+   "work": "mixing a tincture in a small bowl at a long table of jars and herbs, humming with eyes closed"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Catkin potion swindler",
@@ -1232,11 +1343,14 @@
   "poses": {
    "splash": "perched on tiptoe atop a wobbling stack of crates and flasks, leaning far out toward the viewer with a fizzing vial held up beside her grin, the mortar under her other arm, tail curled out for balance",
    "idle": "swirling a glowing vial and peering into it, tail swishing",
-   "attack": "lobbing a glowing vial to the right that bursts into a teal fireball",
+   "attack": "lobbing a glowing vial far to the right in a long arc, it bursting into a teal fireball",
    "hurt": "blown back by a fizzing explosion with soot on her face, the vest torn open and held shut with one arm, the shorts singed",
    "cheer": "giggling with a vial raised high in each hand",
-   "work": "sneaking a rare glowing reagent into her vest pocket, glancing sideways"
+   "work": "sneaking a rare glowing reagent from a long shelf of vials beside her into her vest pocket, glancing sideways"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  }
 ]

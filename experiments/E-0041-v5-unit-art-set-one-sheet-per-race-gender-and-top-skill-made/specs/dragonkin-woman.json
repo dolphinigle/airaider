@@ -32,13 +32,14 @@
   "poses": {
    "splash": "stepping forward over a broken shield, the dragon-bone greatsword dragged one-handed behind her, the free hand beckoning the viewer, braid swinging, seen from a low angle",
    "idle": "the greatsword planted point-down in front of her, both hands on the pommel, chin raised",
-   "attack": "a huge rising two-handed slash up and to the right, her whole body twisted into it",
+   "attack": "a huge rising two-handed slash sweeping out to the right at full reach, her whole body twisted into it, braid flying",
    "hurt": "skidding back with the greatsword held flat across her body to block, snarling, a breastplate strap snapped and the loincloth torn",
    "cheer": "one foot on a fallen helmet, the greatsword raised overhead, laughing cruelly",
-   "work": "lounging sideways on a throne of stacked shields, one leg over the armrest, chin on her fist, the greatsword leaning beside her"
+   "work": "lounging sideways on a long throne of stacked shields, one leg over the armrest, chin on her fist, the greatsword leaning beside her"
   },
   "changed": [
-   "expression"
+   "attack",
+   "work"
   ]
  },
  {
@@ -74,14 +75,14 @@
   "poses": {
    "splash": "a deep forward lunge, the naginata thrust past the viewer on a long diagonal, ponytail and tassels whipping behind, her eyes locked on the viewer beside the blade",
    "idle": "standing with her back straight, the naginata held upright at her side with its butt on the ground",
-   "attack": "a long lunging thrust to the right, front knee bent deep, the naginata fully extended",
+   "attack": "a wide horizontal naginata sweep out to the right at full reach, her body twisted into it, tassels streaming",
    "hurt": "sliding back on one heel, the naginata shaft raised level to block, jaw clenched, the top torn at the side and the skirt slit ripped higher",
    "cheer": "a crisp salute, the naginata snapped upright beside her, the barest nod of approval",
-   "work": "correcting a stance: demonstrating a deep, perfect stance with the naginata, one hand raised in instruction, frowning at someone off to the side"
+   "work": "correcting a stance: demonstrating a deep, perfect stance with the naginata held out level, frowning at a recruit beside her"
   },
   "changed": [
-   "idle",
-   "face"
+   "attack",
+   "work"
   ]
  },
  {
@@ -117,13 +118,14 @@
   "poses": {
    "splash": "charging toward the viewer with the kite shield held low and angled so her face shows above it, the spear cocked back overhead for a throw, cape flaring, one foot off the ground",
    "idle": "a braced guard, the kite shield forward toward the right, the spear resting over its rim",
-   "attack": "a spear thrust to the right past the edge of her shield, her shoulder driving in behind it",
+   "attack": "a long lunging spear thrust to the right past the edge of her shield, the spear at full reach, her shoulder driving in behind it",
    "hurt": "crouched behind the shield as it takes a heavy blow, one knee down, the cape ripped and the skirt torn at the side",
    "cheer": "banging the spear shaft against her shield with a short shout",
-   "work": "drilling the squad: the shield raised high, barking an order over her shoulder, the spear pointing ahead"
+   "work": "drilling the squad: the shield raised high, barking an order at a row of training dummies beside her, the spear pointing ahead"
   },
   "changed": [
-   "face"
+   "attack",
+   "work"
   ]
  },
  {
@@ -159,13 +161,14 @@
   "poses": {
    "splash": "stalking toward the viewer on a diagonal with her hips swaying, one sickle hooked over her shoulder and the other twirling low by her thigh, tail curling behind, head tilted, eyes locked on the viewer under her bangs",
    "idle": "standing loose, the sickles hanging from her fingers, head tilted, tail swaying",
-   "attack": "a crossing double sickle slash to the right, both arms flung wide after the cut",
+   "attack": "a wide horizontal double sickle sweep out to the right, both arms flung far out after the cut",
    "hurt": "twisting away with both sickles crossed to block, eyes wide, the bodysuit torn at the hip and shoulder, the capelet ripped",
    "cheer": "hugging herself with a sickle in each hand, cheeks flushed, a dreamy obsessed smile",
-   "work": "sitting cross-legged, sharpening a sickle on a whetstone, chin propped on her other hand, bored"
+   "work": "sitting cross-legged beside a row of sickles laid out on a cloth, sharpening one on a whetstone, bored"
   },
   "changed": [
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -201,13 +204,14 @@
   "poses": {
    "splash": "pivoting on one heel with the coat tails swirling, the longsword pointed at the viewer at arm's length beside her face, the free hand tucked behind her back, a haughty glance along the blade",
    "idle": "a fencing guard, the longsword pointing right, the free hand on her hip",
-   "attack": "a fully extended fencing lunge to the right, sword arm straight, back arm raised",
+   "attack": "a long, fully extended fencing lunge to the right, sword arm straight at full reach, back arm raised, coat tails flying",
    "hurt": "parrying at the last moment, leaning back, offended, the coat torn at the shoulder and the corset laces snapped",
    "cheer": "flicking her sword clean with a haughty laugh, the back of one hand at her mouth",
-   "work": "sitting primly at a small table, sipping tea from a fine cup with her little finger raised, a contract under her other hand"
+   "work": "sitting primly at a small tea table beside her, sipping tea with her little finger raised, a contract under her other hand"
   },
   "changed": [
-   "idle"
+   "attack",
+   "work"
   ]
  },
  {
@@ -243,13 +247,14 @@
   "poses": {
    "splash": "a flying knee toward the viewer, one fist cocked back, the other arm thrown wide, tail whipping for balance",
    "idle": "a bouncing boxer's stance, fists up, tail swaying",
-   "attack": "a huge straight punch to the right, shoulder rolled into it, a burst of force at the fist",
+   "attack": "a long lunging straight punch to the right, the arm at full reach, shoulder rolled into it, a burst of force at the fist",
    "hurt": "rocked back with both arms up in a guard, gritting her teeth, the chest wrap frayed and torn at one edge but still bound tight, the shorts ripped at the thigh",
    "cheer": "pumping one fist in the air, the other fist on her hip, laughing",
-   "work": "sitting in the hay, laughing as a goat headbutts her stomach, one hand pushing its head away"
+   "work": "sitting in the hay, laughing as a goat beside her headbutts her stomach, one hand pushing its head away"
   },
   "changed": [
-   "hurt"
+   "attack",
+   "work"
   ]
  },
  {
@@ -285,13 +290,14 @@
   "poses": {
    "splash": "half-turned with one hip cocked, the ornate crossbow braced on her raised forearm and aimed past the viewer, cheek near the stock so her face shows, the cloak swept back",
    "idle": "the crossbow resting on her shoulder, weight on one hip",
-   "attack": "firing to the right, standing side-on with the crossbow shouldered, a bolt streaking out",
+   "attack": "firing to the right, standing side-on with the crossbow shouldered, a bolt streaking far ahead",
    "hurt": "stumbling back, the crossbow clutched to her chest, the vest laces torn and one leg of the shorts ripped",
    "cheer": "kissing the crossbow stock with her eyes closed",
-   "work": "crouched at a river's edge cleaning a caught fish with a knife"
+   "work": "crouched at a river's edge cleaning a caught fish with a knife, a string of fish laid out on the bank beside her"
   },
   "changed": [
-   "details"
+   "attack",
+   "work"
   ]
  },
  {
@@ -327,15 +333,14 @@
   "poses": {
    "splash": "a sideways leap with her body stretched out long in the air, a chakram flung from each hand, twin tails streaming, grinning at the viewer over her outstretched arm",
    "idle": "twirling a chakram on one finger, hip cocked",
-   "attack": "a sidearm throw to the right, body uncoiling, a chakram spinning out trailing green",
+   "attack": "a long sidearm throw to the right, the arm fully extended, a chakram spinning far out trailing green",
    "hurt": "knocked off balance, arms crossed before her face, the leotard torn at the hip and the stockings ripped",
    "cheer": "catching a returning chakram and blowing a kiss with a wink",
-   "work": "juggling knives in a high arc, grinning at an unseen crowd"
+   "work": "juggling knives in a long high arc from hand to hand, grinning at an unseen crowd"
   },
   "changed": [
-   "hurt",
-   "splash",
-   "face"
+   "attack",
+   "work"
   ]
  },
  {
@@ -348,7 +353,7 @@
   "build": "tall voluptuous",
   "furry": false,
   "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, scarlet scales on her hips and shoulders, swept-back horns, a long thick tail",
-  "face": "long flame-red waves, golden-tan skin, molten gold eyes with slit pupils, long lashes, full red lips",
+  "face": "long dark-brown waves with straight-cut bangs, golden-tan skin, molten gold eyes with slit pupils, long lashes, full red lips",
   "personality": "fiery, flirtatious, jealous, burns for you",
   "expression": "a flirtatious, smoldering smile, under heavy-lidded eyes",
   "colors": [
@@ -369,16 +374,18 @@
   "gear": "a ruby wand trailing flame",
   "details": "a heart-shaped ruby pendant, a wisp of smoke curling from her lips",
   "poses": {
-   "splash": "a low, wide-legged side lunge with the dress slit open over her front thigh, the wand thrust overhead drawing a heart of fire in the air, the other hand on her hip, hair whipping like flame, a smoldering look at the viewer",
+   "splash": "a low, wide-legged side lunge with the dress slit open over her front thigh, the wand thrust overhead drawing a heart of fire in the air, the other hand on her hip, hair whipping in the heat, a smoldering look at the viewer",
    "idle": "hip cocked, twirling the flaming wand, blowing a puff of smoke",
-   "attack": "flinging a roaring fireball to the right from the wand, hair whipping",
+   "attack": "thrusting the wand out to the right at full reach, a roaring fireball flying far ahead",
    "hurt": "shielding herself behind a sputtering wall of flame, singed, the dress torn at the hip and the lace shredded",
    "cheer": "blowing a kiss that bursts into a small heart of flame",
-   "work": "stirring a small bubbling cauldron of pink love potion with the wand, smirking, one hand on her hip"
+   "work": "stirring a big bubbling cauldron of pink love potion beside her with the wand, smirking, one hand on her hip"
   },
   "changed": [
-   "splash",
-   "expression"
+   "attack",
+   "work",
+   "face",
+   "splash"
   ]
  },
  {
@@ -391,7 +398,7 @@
   "build": "tall slender elegant",
   "furry": false,
   "body": "a slender elegant build: tall, graceful and long-limbed, a narrow waist, a long neck, delicate ice-crystal horns like a crown, fine iridescent ice-blue scales along her collarbones, forearms and hips, a long elegant tail",
-  "face": "a sleek white bob, pale skin, cool pale-blue eyes with slit pupils, fine aristocratic features, pale lips",
+  "face": "a sleek dark auburn bob, pale skin, cool pale-blue eyes with slit pupils, fine aristocratic features, pale lips",
   "personality": "proud, cold, condescending, secretly sweet",
   "expression": "a cool, condescending glance hiding a faint blush",
   "colors": [
@@ -414,14 +421,15 @@
   "poses": {
    "splash": "stepping down a frozen stair in a twist, looking back over her bare shoulder at the viewer, the frost orb raised high in one hand, the gown trailing in frost",
    "idle": "standing tall, the orb floating above one palm, the other hand at her chin",
-   "attack": "thrusting the orb forward, a lance of ice bursting out to the right",
+   "attack": "thrusting the orb forward at arm's length, a long lance of ice bursting far out to the right",
    "hurt": "a cracking ice shield raised, flinching, the gown torn at the hip and the stole slipping off",
    "cheer": "arms crossed with a small proud huff, a faint pleased blush",
-   "work": "curled in an armchair by a fire, knitting a scarf, a soft unguarded smile"
+   "work": "curled in an armchair beside a fireplace, knitting a long scarf that trails to the floor, a soft unguarded smile"
   },
   "changed": [
-   "body",
-   "details"
+   "attack",
+   "work",
+   "face"
   ]
  },
  {
@@ -434,7 +442,7 @@
   "build": "tall voluptuous",
   "furry": false,
   "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, violet scales on her hips and shoulders, swept-back horns, a long thick tail",
-  "face": "short spiky lilac hair, light skin, bright violet eyes with slit pupils, a wide mouth",
+  "face": "long chestnut hair pinned up in an elegant chignon, light skin, bright violet eyes with slit pupils, a wide mouth",
   "personality": "proud, loud, condescending, excitable",
   "expression": "a loud, arrogant laugh",
   "colors": [
@@ -453,17 +461,20 @@
   ],
   "clothes": "a violet high-cut bodysuit with yellow lightning-bolt piping, an open white short cape with a high collar, yellow gauntlets, white thigh-high boots",
   "gear": "a crackling storm-glass wand",
-  "details": "static lifting her hair, a yellow lightning-bolt earring",
+  "details": "a jeweled pin in her chignon, a yellow lightning-bolt earring",
   "poses": {
    "splash": "springing up off a crackling bolt, one leg kicked high, the wand thrust skyward with lightning arcing around her, laughing down at the viewer",
    "idle": "hands on hips, chest puffed out, the wand sparking",
-   "attack": "a lightning bolt blasting from the wand to the right, arm fully extended",
+   "attack": "a long jagged lightning bolt blasting from the wand far to the right, arm fully extended",
    "hurt": "blown back by sparks, hair frazzled, the bodysuit scorched and torn at one hip, the cape ripped",
    "cheer": "a haughty laugh with the back of one hand at her mouth, lightning crackling around her",
-   "work": "lecturing a little storm cloud floating in front of her, finger wagging, sparks flying"
+   "work": "lecturing a little storm cloud floating beside her, finger wagging, sparks flying"
   },
   "changed": [
-   "face"
+   "attack",
+   "work",
+   "face",
+   "details"
   ]
  },
  {
@@ -476,7 +487,7 @@
   "build": "tall voluptuous",
   "furry": false,
   "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, gold scales on her hips and shoulders, swept-back horns, a long thick tail",
-  "face": "long white-blonde hair, warm fair skin, serene gold eyes with slit pupils, soft full lips",
+  "face": "long glossy black hair in a low braid, warm fair skin, serene gold eyes with slit pupils, soft full lips",
   "personality": "serene, proud, condescending, steel-willed",
   "expression": "a serene, faintly condescending smile, eyes half closed",
   "colors": [
@@ -499,13 +510,15 @@
   "poses": {
    "splash": "rising in a column of light with one arm spread and the staff held out in the other, head tilted down at the viewer, skirts drifting up around her legs",
    "idle": "standing serenely, the staff upright, one hand raised in blessing",
-   "attack": "swinging the staff forward, a blast of holy light flying to the right",
+   "attack": "swinging the staff out to the right, a long beam of holy light flying far ahead",
    "hurt": "kneeling behind a shimmering barrier of light, the robe slipped off one shoulder and torn at the hem",
    "cheer": "hands clasped at her chest, a smug serene smile, light glowing around her",
-   "work": "kneeling, a wounded dove with a bandaged wing cupped in one hand, the other glowing palm held over it"
+   "work": "kneeling beside a little straw nest, a wounded dove with a bandaged wing cupped in one hand, the other glowing palm held over it"
   },
   "changed": [
-   "work"
+   "attack",
+   "work",
+   "face"
   ]
  },
  {
@@ -541,12 +554,17 @@
   "poses": {
    "splash": "lounging sideways in midair on a coil of shadow, legs crossed, the open tome floating beside her, beckoning the viewer with one clawed finger",
    "idle": "the tome open on one palm, the other hand on her hip",
-   "attack": "a bolt of dark magic flying from the tome to the right, shadows coiling around her arm",
+   "attack": "a long bolt of dark magic flying from the tome far to the right, shadows coiling along her outstretched arm",
    "hurt": "staggered, the cape wrapped around herself, the gown torn at the hip",
    "cheer": "head thrown back in an evil laugh, shadows swirling around her",
-   "work": "sitting at a table eating cherries from a bowl, licking her fingers"
+   "work": "sitting at a long table eating cherries from a bowl, licking her fingers"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Dragonkin beast mistress",
@@ -581,14 +599,17 @@
   "poses": {
    "splash": "lounging sideways on the back of the prowling black panther, propped on one elbow, one leg dangling, grinning at the viewer",
    "idle": "lazily scratching the head of the panther sitting beside her",
-   "attack": "pointing to the right as the panther pounces ahead of her, laughing wildly",
+   "attack": "pointing to the right as the panther pounces far ahead of her at full stretch, laughing wildly",
    "hurt": "crouched behind the panther as it shields her, one arm across her chest holding the torn wrap top in place, the skirt ripped at the slit",
    "cheer": "arms raised and roaring with laughter as the panther rears beside her",
-   "work": "asleep in tall grass, the panther curled beside her"
+   "work": "asleep in tall grass, the panther stretched out long beside her"
   },
   "changed": [
-   "hurt"
-  ]
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Dragonkin meadow witch",
@@ -623,12 +644,15 @@
   "poses": {
    "splash": "a twirling skip through blossoms, the basket swinging from one hand, the watering can held high pouring an arc of water, skirt flaring, looking back at the viewer",
    "idle": "the basket on her hip, chatting to a flower she holds",
-   "attack": "flinging a handful of seeds to the right that burst into lashing thorny vines",
+   "attack": "flinging a handful of seeds out to the right that burst into a long row of lashing thorny vines",
    "hurt": "snagged in thorny brambles, the blouse torn off one shoulder and the skirt ripped",
    "cheer": "tossing petals in the air, giggling",
-   "work": "sunbathing on her back in a meadow, a flower held in her teeth, one knee up"
+   "work": "sunbathing stretched out on her back in a meadow, a flower held in her teeth, one knee up"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Dragonkin sprinter",
@@ -663,13 +687,14 @@
   "poses": {
    "splash": "a hurdler's leap toward the viewer, legs split wide in the air, arms pumping, ponytail streaming",
    "idle": "bouncing on her toes, stretching one arm across her chest",
-   "attack": "a high flying kick to the right, tail swinging for balance",
+   "attack": "a long flying side kick to the right, body stretched out level, tail swinging for balance",
    "hurt": "tumbling back into a roll, arms up, the chest band torn and the shorts ripped at the hip",
    "cheer": "a victory jump with both fists up",
-   "work": "mid-sprint, grinning back over her shoulder"
+   "work": "mid-sprint in a long stride, grinning back over her shoulder"
   },
   "changed": [
-   "gear"
+   "attack",
+   "work"
   ]
  },
  {
@@ -705,14 +730,14 @@
   "poses": {
    "splash": "a big twisting backswing with the pickaxe hauled up over her shoulder, gems flying, smirking at the viewer",
    "idle": "the pickaxe on her shoulder, tossing a gem in her free hand",
-   "attack": "a downward pickaxe strike to the right",
+   "attack": "a big horizontal pickaxe swing out to the right at full reach, gems flying",
    "hurt": "bracing with the pickaxe handle up, the helmet knocked askew, the tank top torn",
    "cheer": "hugging a pile of gems to her chest with a greedy laugh",
-   "work": "holding a gem up to the light, smug"
+   "work": "holding a gem up to the light beside a glittering heap of ore, smug"
   },
   "changed": [
-   "gear",
-   "clothes"
+   "attack",
+   "work"
   ]
  },
  {
@@ -748,13 +773,14 @@
   "poses": {
    "splash": "a teasing lean toward the viewer with the hips swung to one side, the wooden spoon held out as if to feed the viewer, the steaming pot balanced on her other hip",
    "idle": "stirring the pot balanced on her hip",
-   "attack": "swinging the heavy pot to the right in a wide arc, hot soup splashing",
+   "attack": "swinging the heavy pot out to the right in a wide horizontal arc, hot soup splashing far",
    "hurt": "ducking behind the pot lid, the apron torn and the blouse slipping off one shoulder",
    "cheer": "a lazy laugh, waving the spoon",
-   "work": "licking sauce off the spoon, eyes half closed"
+   "work": "licking sauce off the spoon over a big steaming pot on the stove beside her, eyes half closed"
   },
   "changed": [
-   "hurt"
+   "attack",
+   "work"
   ]
  },
  {
@@ -790,14 +816,17 @@
   "poses": {
    "splash": "kneeling on one knee atop a clockwork machine, the mallet raised mid-strike, sparks flying, glaring at the viewer",
    "idle": "the mallet over her shoulder, inspecting a cog",
-   "attack": "a mallet swing to the right, a burst of sparks and cogs",
+   "attack": "a wide sideways mallet swing to the right at full reach, a burst of sparks and cogs",
    "hurt": "shielding herself with a gear plate, goggles cracked, the vest torn and the shirt ripped",
    "cheer": "holding up a tiny clockwork dragon and hugging it possessively",
-   "work": "goggles up, admiring a jeweled clockwork"
+   "work": "goggles up, admiring a jeweled clockwork on a workbench beside her"
   },
   "changed": [
-   "splash"
-  ]
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "kneeling"
  },
  {
   "name": "Dragonkin couturier",
@@ -832,14 +861,14 @@
   "poses": {
    "splash": "a catwalk stride toward the viewer, one hip thrown out, the shears snapped open beside her face, the measuring tape fluttering, the lace overskirt swirling behind her legs",
    "idle": "a hand on her hip, the shears held up",
-   "attack": "a snipping lunge to the right with the open shears, ribbons flying",
+   "attack": "a long snipping lunge to the right with the open shears at full reach, ribbons flying",
    "hurt": "flinching with the measuring tape tangled around her, the overskirt torn and a bow ripped off",
    "cheer": "a curtsey with a prim smile",
-   "work": "holding a gown up to the light"
+   "work": "holding a gown up to the light beside a dress form"
   },
   "changed": [
-   "body",
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -875,14 +904,17 @@
   "poses": {
    "splash": "crouched on a rocky ledge on the balls of her feet, the knife in a reverse grip, one hand on the rock, tail coiled, staring hard at the viewer",
    "idle": "standing loose, the knife reverse-gripped, the snare coiled on her hip",
-   "attack": "a lunging reverse-grip knife slash to the right",
+   "attack": "a long lunging reverse-grip knife slash to the right, the arm swept out at full reach",
    "hurt": "rolling back into a defensive crouch, the tunic torn and the fur mantle ripped",
    "cheer": "a small satisfied nod, flipping the knife",
-   "work": "crouched by a small fire, gnawing jerky"
+   "work": "crouched by a small fire, gnawing jerky, a snare laid out beside her"
   },
   "changed": [
-   "idle"
-  ]
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Dragonkin veil dancer",
@@ -917,13 +949,14 @@
   "poses": {
    "splash": "a high sweeping spin with veils streaming in arcs around her, one leg lifted, hips swung out, smiling at the viewer",
    "idle": "swaying her hips, the tambourine raised",
-   "attack": "a spinning veil lash to the right, hips twisted",
+   "attack": "a spinning veil lash to the right, the silk veil streaming far out, hips twisted",
    "hurt": "stumbling, veils pulled over herself, the skirt torn and coins scattering",
    "cheer": "a shimmy with the tambourine raised overhead",
-   "work": "mid-twirl with a veil"
+   "work": "mid-twirl with a long veil streaming out to the side"
   },
   "changed": [
-   "clothes"
+   "attack",
+   "work"
   ]
  },
  {
@@ -959,14 +992,14 @@
   "poses": {
    "splash": "standing on a heap of gold coins with one heel planted high on the pile, leaning over her raised knee with the ledger open on it, a coin flicked into the air from her thumb, eyes on the viewer",
    "idle": "the ledger under one arm, flipping a coin",
-   "attack": "flinging a handful of gold coins to the right like darts",
+   "attack": "flinging a handful of gold coins far to the right like darts, arm fully extended",
    "hurt": "shielding herself with the ledger, the jacket torn at the shoulder",
    "cheer": "fanning herself with a signed contract, a cold smug smile",
-   "work": "sliding a contract across a table, hiding a smirk"
+   "work": "sliding a contract across a long table, hiding a smirk"
   },
   "changed": [
-   "body",
-   "splash"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1002,12 +1035,15 @@
   "poses": {
    "splash": "planting the war banner beside her in a twist, the banner snapping in the wind, the baton pointed at the viewer, coat flaring",
    "idle": "the banner planted beside her, the baton tucked under one arm",
-   "attack": "a sweeping strike with the banner pole to the right",
+   "attack": "a wide horizontal sweep of the banner pole out to the right at full reach, the banner streaming",
    "hurt": "braced on the banner pole, the coat torn and an epaulette ripped",
    "cheer": "raising the banner high",
-   "work": "arms crossed, inspecting troops"
+   "work": "arms crossed, inspecting a row of troops beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Dragonkin enforcer",
@@ -1042,13 +1078,14 @@
   "poses": {
    "splash": "whirling the spiked chain overhead in a big circle, one foot planted on a broken barrel, staring down at the viewer",
    "idle": "the chain wrapped around one fist, slapping it into her palm",
-   "attack": "lashing the spiked chain out to the right",
+   "attack": "lashing the spiked chain out to the right in a long straight line at full reach",
    "hurt": "the chain pulled taut between her fists to block, a bustier strap snapped and the pants torn",
    "cheer": "cracking her knuckles, deadpan",
-   "work": "snapping a table in half with one hand"
+   "work": "snapping a long table in half with one hand"
   },
   "changed": [
-   "details"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1084,14 +1121,14 @@
   "poses": {
    "splash": "on tiptoe atop a floating stack of tomes, one leg kicked up behind her, reaching overhead to pull a glowing book out of the air, glancing down at the viewer over her glasses, pages fluttering around her",
    "idle": "a book open on one hand, the stack under her other arm",
-   "attack": "flinging a heavy tome to the right, glowing runes peeling off it",
+   "attack": "flinging a heavy tome far to the right, glowing runes peeling off it in a long trail",
    "hurt": "books tumbling around her, arms raised over her head, the sweater torn and the stockings ripped",
    "cheer": "hugging a book, giggling",
-   "work": "lounging on her front across a huge open book, reading glasses low"
+   "work": "lounging on her front across a huge open book beside a pile of tomes, reading glasses low"
   },
   "changed": [
-   "splash",
-   "hurt"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1127,13 +1164,14 @@
   "poses": {
    "splash": "a big overhead hammer blow down onto an anvil, sparks exploding, muscles flexed, glaring at the viewer",
    "idle": "the hammer on her shoulder, the tongs in her other hand",
-   "attack": "a crushing overhead hammer blow to the right",
+   "attack": "a crushing horizontal hammer swing out to the right at full reach, sparks flying",
    "hurt": "braced with the hammer haft across her body, the apron torn and the wrap top torn at one side",
    "cheer": "flexing one arm with the hammer raised",
-   "work": "holding up a glowing horseshoe in the tongs, grinning"
+   "work": "holding up a glowing horseshoe in the tongs beside her anvil, grinning"
   },
   "changed": [
-   "hurt"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1169,16 +1207,14 @@
   "poses": {
    "splash": "vaulting sideways over a low wall on one hand, legs swung high, a stolen pearl necklace streaming from the other hand, smirking at the viewer",
    "idle": "hood down, tossing a stolen coin",
-   "attack": "a quick low lunge to the right, stabbing with the stiletto, the capelet flaring behind",
+   "attack": "a quick long low lunge to the right, stabbing with the stiletto at full reach, the capelet flaring behind",
    "hurt": "tumbling back, the hood torn and the top torn at the shoulder",
    "cheer": "fanning out a handful of stolen jewels with a sly smirk",
-   "work": "tossing a stolen crown in the air"
+   "work": "tossing a stolen crown in the air beside a sack of loot"
   },
   "changed": [
-   "gear",
-   "clothes",
-   "face",
-   "attack"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1214,13 +1250,14 @@
   "poses": {
    "splash": "a sleepy stretch mid-yawn, leaning on the crook with her hips swung out, one arm stretched overhead, the bucket dangling from her elbow",
    "idle": "leaning on the crook, eyes half closed",
-   "attack": "a big sleepy swing of the crook to the right",
+   "attack": "a big sleepy horizontal swing of the crook out to the right at full reach",
    "hurt": "bumped down onto her bottom, blinking, the blouse torn at the shoulder and an overall strap snapped",
    "cheer": "hugging a lamb with a sleepy smile",
-   "work": "nodding off on a stool mid-milking a cow, humming"
+   "work": "nodding off on a stool beside a cow mid-milking, humming"
   },
   "changed": [
-   "clothes"
+   "attack",
+   "work"
   ]
  },
  {
@@ -1256,12 +1293,15 @@
   "poses": {
    "splash": "rushing toward the viewer with the coat flaring, a long needle held up between two fingers, the satchel swinging, scolding",
    "idle": "arms crossed, tapping one foot, the needle in hand",
-   "attack": "jabbing the needle like a rapier to the right",
+   "attack": "a long lunge to the right, jabbing the needle like a rapier at full reach",
    "hurt": "hugging the satchel to her chest, the coat torn",
    "cheer": "hands clasped, a flushed devoted smile",
-   "work": "stitching a wound with her tongue out in concentration"
+   "work": "stitching a wound on a patient lying on a cot beside her, her tongue out in concentration"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Dragonkin potion witch",
@@ -1296,11 +1336,14 @@
   "poses": {
    "splash": "hopping backward on one foot, one flask raised to her lips and another tossed in the air, bubbles all around, giggling at the viewer",
    "idle": "shaking a flask, giggling",
-   "attack": "lobbing a bubbling flask to the right, a green burst on impact",
+   "attack": "lobbing a bubbling flask far to the right, a green burst where it lands",
    "hurt": "caught in a potion blowback, coughing, the skirt torn and the stockings laddered",
    "cheer": "raising a heart-shaped flask, giggling",
-   "work": "brewing a pink love potion at a cauldron, smirking"
+   "work": "brewing a pink love potion at a big cauldron beside her, smirking"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  }
 ]

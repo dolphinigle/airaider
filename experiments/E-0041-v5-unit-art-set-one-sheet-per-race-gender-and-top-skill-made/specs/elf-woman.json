@@ -32,12 +32,15 @@
   "poses": {
    "splash": "a rising upswing: the warhammer whipped up from the ground on a long diagonal across her body, front knee bent and back leg braced, the braid flying, glaring at the viewer with a stubborn blush",
    "idle": "the warhammer head resting on the ground in front of her, both hands stacked on the haft, arms flexed, chin raised",
-   "attack": "a huge overhead slam down to the right, the hammer head striking the ground in a burst of rubble",
+   "attack": "a huge horizontal two-handed sweep of the warhammer out to the right at full reach, her whole body twisted into the swing, rubble flying",
    "hurt": "skidding back with the haft raised across her body to block, teeth gritted, the bustier torn at one side and held in place with a forearm, the tabard skirt ripped up one thigh",
    "cheer": "the warhammer propped on one shoulder, the other hand on her hip, turning her face away with a proud huff and a blush",
-   "work": "mining, on a break: sitting on a rock with the warhammer leaning beside her, tipping a waterskin back to drink, sweat shining on her shoulders and abs"
+   "work": "mining, on a break: sitting on a rock beside her ore cart, the warhammer leaning on it, tipping a waterskin back to drink, sweat shining on her shoulders and abs"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf naginata noble",
@@ -72,12 +75,15 @@
   "poses": {
    "splash": "a balletic spin on the toes of one foot, the other leg extended, the naginata swept in a wide arc around her with the tassel streaming, hair and cape swirling, glancing down at the viewer over her shoulder with a haughty smirk",
    "idle": "standing very upright, the naginata held vertical beside her, the free hand flicking her hair off her shoulder",
-   "attack": "a long, graceful thrust to the right at full extension, front leg lunging, back leg straight",
+   "attack": "a long, graceful lunge to the right, the naginata thrust out at full extension, front leg deep, back leg straight, the tassel streaming",
    "hurt": "pushed back onto her heels with the naginata shaft held level to block, outraged, the silk skirt slashed and a breastplate strap broken off one shoulder",
    "cheer": "a lofty laugh behind the back of one hand, the naginata propped against her shoulder",
-   "work": "animal handling: brushing a white horse's mane with long, elegant strokes, chin raised"
+   "work": "animal handling: brushing the mane of a white horse standing beside her with long, elegant strokes, chin raised"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf shield knight",
@@ -112,12 +118,15 @@
   "poses": {
    "splash": "charging forward in three-quarter view, body leaning hard into the step, the kite shield swung out wide on her near arm, the mace drawn high behind her, cape flapping back, her flushed, glaring face turned to the viewer",
    "idle": "the shield set forward toward the right, the mace resting on its rim, feet planted",
-   "attack": "a downward mace blow over the top of her raised shield, her arm at full extension",
+   "attack": "stepping forward behind her raised shield, the mace swung out wide to the right at full reach",
    "hurt": "crouched behind the shield as it takes a blow, the tabard torn and a breastplate strap snapped, one legging ripped at the knee, gritting her teeth",
    "cheer": "a curt mace salute with her nose in the air, blushing, glancing sideways to see if anyone noticed",
-   "work": "cooking: stirring a huge stew pot with a long ladle, her other arm held out to block anyone from helping, pouting"
+   "work": "cooking: stirring a huge stew pot beside her with a long ladle, her other arm held out to block anyone from helping, pouting"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf saber dancer",
@@ -152,12 +161,15 @@
   "poses": {
    "splash": "a deep dancer's backbend, one saber raised high and the other swept low behind her, hips thrust to one side, coin fringe and hair flying, head turned to the viewer with a sultry gaze",
    "idle": "swaying her hips in a slow dance step, the sabers crossed loosely low in front of her",
-   "attack": "a whirling double slash to the right, body spun into the cut, both sabers trailing scarlet arcs",
+   "attack": "a whirling double slash to the right, body spun into the cut, both sabers at full reach trailing long scarlet arcs",
    "hurt": "knocked into a stumble with both sabers crossed to block, hissing with irritation, the coin top's tie snapped and held in place with one arm, the skirt torn up to the hip",
    "cheer": "both sabers raised overhead in one hand, hips cocked, blowing a kiss with the other hand",
-   "work": "performance: dancing with two silk veils swirling around her, hips swaying, eyes closed"
+   "work": "performance: dancing with two long silk veils swirling out wide around her, hips swaying, eyes closed"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf duelist",
@@ -192,12 +204,15 @@
   "poses": {
    "splash": "a deep fencer's lunge toward the viewer, the estoc thrust out to one side at full extension, the free hand raised elegantly behind her head, coat tails flying, a mocking smile down the line of the blade",
    "idle": "side-on en garde, the estoc pointed forward to the right, the free hand raised behind her head",
-   "attack": "a long lunging thrust to the right, back leg straight, the blade at full extension",
+   "attack": "a long lunging thrust to the right, front knee deep and back leg straight, the estoc at full reach",
    "hurt": "twisting away from the blow with the estoc parrying high, appalled, a coat sleeve slashed, the blouse torn open at the shoulder, the breeches cut across one thigh",
    "cheer": "a mocking bow, the estoc swept low to one side, one hand on her chest",
-   "work": "negotiation: pressing her signet ring into hot wax on a contract at a small desk, a smug little smile"
+   "work": "negotiation: pressing her signet ring into hot wax on a long contract at a small desk beside her, a smug little smile"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf brawler",
@@ -232,12 +247,15 @@
   "poses": {
    "splash": "a spinning high kick, one leg swung up high out to the side, the other foot up on its toes, arms flung out for balance, a teasing grin at the viewer clear of the raised leg",
    "idle": "a bouncy fighting stance on her toes, fists up, hips swaying, beckoning with two fingers",
-   "attack": "a high roundhouse kick to the right, the greave at the end of her fully extended leg",
+   "attack": "a high roundhouse kick to the right, the greave at the end of her fully extended leg, her body leaned far back",
    "hurt": "driven back by a hit with her forearms crossed to guard, the wrapped top slipping and held in place with one arm, the shorts torn at the hip, a split lip and a wild grin",
    "cheer": "stretching both arms lazily over her head with a satisfied, sultry smile",
-   "work": "doctor: bracing a foot against a bench and yanking a patient's arm back into place with a sharp crack, a pleased grin"
+   "work": "doctor: bracing a foot against the bench beside her and yanking a patient's arm out straight back into place with a sharp crack, a pleased grin"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf crossbow ranger",
@@ -272,12 +290,15 @@
   "poses": {
    "splash": "skidding sideways in a long low slide, the front leg stretched far out and the back knee bent, the heavy crossbow raised and aimed off to one side, cloak swept back, head turned so her deadpan stare meets the viewer",
    "idle": "the crossbow held across her hips, pointed down to the right, weight on one leg",
-   "attack": "firing the heavy crossbow to the right from the shoulder, a bolt streaking off, her body rocked by the recoil",
+   "attack": "firing the heavy crossbow to the right from the shoulder in a wide braced stance, a bolt streaking far ahead, her body rocked by the recoil",
    "hurt": "knocked back a step with the crossbow raised as a shield, the jerkin's laces burst and held closed with one arm, the shorts torn at the hip, a flat annoyed look",
    "cheer": "a small, flat thumbs-up, the crossbow resting on her shoulder, the corner of her mouth barely lifting",
-   "work": "crafting: sitting cross-legged in the shade, fletching a bolt with careful fingers, a little pile of finished bolts beside her"
+   "work": "crafting: sitting cross-legged in the shade, fletching a bolt with careful fingers, a long row of finished bolts laid out beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf chakram trickster",
@@ -312,12 +333,15 @@
   "poses": {
    "splash": "springing high in a twisting backflip, body arched sideways, two chakrams flung out in glittering arcs, the side tail whipping, winking at the viewer",
    "idle": "bouncing on her toes, a chakram spinning on one finger",
-   "attack": "a low sidearm throw to the right, body twisted, a chakram whirling away",
+   "attack": "a low sidearm throw to the right, her arm fully extended, a chakram whirling far ahead",
    "hurt": "tumbled back onto her bottom with one arm up to shield her face, the tunic's tie snapped and held shut with one hand, the shorts torn at one thigh, pouting",
    "cheer": "pulling down one eyelid and sticking out her tongue, a chakram twirling on a finger",
-   "work": "roguery: juggling stolen trinkets, a purse, a ring and a pocket watch, with a sly grin"
+   "work": "roguery: juggling stolen trinkets in a wide arc between her hands, a purse, a ring and a pocket watch, with a sly grin"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf flame witch",
@@ -352,12 +376,15 @@
   "poses": {
    "splash": "striding out of a wall of fire toward the viewer, hips swaying, the wand flicked out to one side spraying flame, the other hand trailing fire along her hip, hair lifted by the heat",
    "idle": "a hand on her cocked hip, the wand twirling lazily, flames licking her fingers",
-   "attack": "flinging a roaring fireball to the right from the wand, her free arm swept back",
+   "attack": "flinging a roaring fireball far to the right from the wand at full reach, her free arm swept back",
    "hurt": "recoiling with one arm thrown up, her flames guttering, the halter dress scorched and torn at the side and hip, held up with one hand, furious",
    "cheer": "blowing out the flame on the wand's tip like smoke from a gun, a vain little smile",
-   "work": "smithing: lazily fanning a forge with one hand, flames leaping up, sweat on her collarbones"
+   "work": "smithing: lazily fanning the forge beside her with one hand, flames leaping up and across, sweat on her collarbones"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf cryomancer",
@@ -391,12 +418,15 @@
   "poses": {
    "splash": "floating a little above the ground, body turned three-quarters with the hips tilted, hair and gown drifting upward, head tilted toward the viewer with a drowsy half-lidded gaze, one hand trailing a swirl of frost, the staff held loosely on a diagonal in the other",
    "idle": "standing with one hand on her hip, staff held loosely at her side",
-   "attack": "casting a spell: one hand raised with ice shards forming and flying to the right, the staff held at her side",
+   "attack": "casting a spell: one hand flung out to the right, a long volley of ice shards flying far ahead, the staff held at her side",
    "hurt": "the gown torn at the side and one shoulder, holding the torn fabric up to cover herself, flustered, looking away",
    "cheer": "a whimsical little twirl, glancing off the other way with a small aloof smile",
-   "work": "facing forward with sleepy eyes, slowly pouring one glowing chemical into another flask at a small table"
+   "work": "facing forward with sleepy eyes, slowly pouring one glowing chemical into another flask at a long table of glassware beside her"
   },
-  "changed": [],
+  "changed": [
+   "attack",
+   "work"
+  ],
   "furry": false
  },
  {
@@ -432,12 +462,17 @@
   "poses": {
    "splash": "landing from a leap in a low crouch, one knee down and one hand slammed to the ground sending forks of lightning outward, the staff held up behind her, hair standing out in a static halo, a bored stare up at the viewer",
    "idle": "weight on one leg, the staff held loosely in the crook of one arm, hair crackling with static",
-   "attack": "thrusting the forked staff to the right, a bolt of lightning lancing out",
+   "attack": "thrusting the forked staff out to the right at full reach, a long bolt of lightning lancing far ahead",
    "hurt": "jolted backward with her hair frizzed, the robe torn open at one shoulder and the bodysuit ripped at the hip, holding the robe closed, an annoyed frown",
    "cheer": "a tiny, flat peace sign, sparks popping around her",
-   "work": "survival: crouched over a pile of kindling, snapping her fingers to light it with a burst of sparks"
+   "work": "survival: crouched beside a pile of kindling and stacked logs, snapping her fingers to light it with a burst of sparks"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Elf priestess",
@@ -472,12 +507,15 @@
   "poses": {
    "splash": "stepping forward out of a pillar of light, one arm raised high ringing the golden bell, the open tome glowing on her other arm, robes and hair swept up by a holy wind, a warm smile down at the viewer",
    "idle": "the tome held to her chest, the bell dangling from one hand, head tilted kindly",
-   "attack": "ringing the bell toward the right, a wave of golden light pouring from it, the tome open in her other hand",
+   "attack": "ringing the bell toward the right with her arm fully extended, a long wave of golden light pouring far ahead, the tome open in her other hand",
    "hurt": "staggered, shielding herself with the tome, the robe torn at one shoulder and the skirt slashed, a stern look",
    "cheer": "hands clasped in prayer, eyes closed, a peaceful smile, a soft glow around her",
-   "work": "athletics: morning yoga at sunrise, balanced on one leg in a tree pose with her palms pressed together overhead, eyes closed"
+   "work": "athletics: morning yoga at sunrise, a wide warrior pose with her arms stretched out level to both sides, eyes closed"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf dark sorceress",
@@ -512,12 +550,17 @@
   "poses": {
    "splash": "lounging on a throne of shadow tendrils in mid-air, legs crossed high, leaning back on one elbow, the skull staff held out loosely, green smoke curling around her, gazing down at the viewer with contempt",
    "idle": "leaning on the planted staff with one hip out, examining her nails",
-   "attack": "pointing the skull staff to the right, a stream of poison-green dark magic hissing out, her other hand clawed",
+   "attack": "pointing the skull staff out to the right at full reach, a long stream of poison-green dark magic hissing far ahead, her other hand clawed",
    "hurt": "recoiling in fury behind a cracking shadow barrier, the gown torn at the side and one sleeve ripped away, hissing",
    "cheer": "a slow, cruel laugh, one hand at her cheek, head thrown back",
-   "work": "lore: lounging on a chaise with a forbidden book glowing green in her lap, idly turning a page"
+   "work": "lore: lounging along a long chaise with a forbidden book glowing green in her lap, idly turning a page"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Elf stag warden",
@@ -552,12 +595,15 @@
   "poses": {
    "splash": "bounding forward beside the leaping white stag, one hand gripping its antler, her other arm flung out, hair and mantle streaming, smiling at the viewer",
    "idle": "standing beside the white stag, one hand resting on its neck",
-   "attack": "pointing to the right as the white stag charges past her to the right, antlers lowered",
+   "attack": "pointing to the right with her arm fully extended as the white stag charges ahead of her to the right, antlers lowered",
    "hurt": "shielding the stag with her body, the bodice laces torn and held closed with one arm, the skirt ripped, a fierce look",
    "cheer": "hugging the stag's neck with her cheek pressed to it, laughing",
-   "work": "nature: picking berries into a basket on her hip, the stag nibbling from it"
+   "work": "nature: picking berries from a bush into a basket on her hip, the stag beside her nibbling from it"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf druid",
@@ -592,12 +638,15 @@
   "poses": {
    "splash": "stepping lightly forward on tiptoe, arms spread wide as vines burst from the ground behind her, the staff blooming, hair flowing with petals, a dreamy smile at the viewer",
    "idle": "leaning on the vine staff, swaying gently, eyes half-closed",
-   "attack": "sweeping the staff to the right, thorny vines lashing out from the ground",
+   "attack": "sweeping the staff out to the right, a long row of thorny vines lashing up from the ground far ahead",
    "hurt": "stumbling back from a lash of thorns, leaves torn from the wrap dress at the hip and shoulder, one arm across her chest, a sad frown",
    "cheer": "spreading her arms as flowers burst into bloom all around her, laughing softly",
-   "work": "nature: dozing curled on her side in a patch of meadow flowers, the staff beside her"
+   "work": "nature: dozing stretched out on her side in a patch of meadow flowers, the staff beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf sprinter",
@@ -632,12 +681,15 @@
   "poses": {
    "splash": "at the end of a running throw, leaning far back with the javelin cocked behind her head, the front leg planted high, the other arm pointing forward, a cocky grin at the viewer",
    "idle": "bouncing on her toes, the javelin on her shoulder, stretching one arm across her chest",
-   "attack": "hurling the javelin to the right at full release, her whole body stretched forward",
+   "attack": "hurling the javelin to the right at full release, her arm fully extended, her whole body stretched forward",
    "hurt": "skidding back on one foot with her arms raised, the top torn at one strap and the shorts ripped at one hip, a flustered pout",
    "cheer": "a jumping fist pump, blushing as she tries to look cool",
-   "work": "athletics: mid-sprint at full stride, arms pumping, hair blown back"
+   "work": "athletics: mid-sprint at full stride, legs stretched wide, arms pumping, hair blown back"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf gem miner",
@@ -672,12 +724,15 @@
   "poses": {
    "splash": "one boot up on a split boulder, leaning forward over her knee, the pickaxe propped on her shoulder and the gem sack held up glittering in the other hand, a haughty grin at the viewer",
    "idle": "the pickaxe on her shoulder, a hand on her hip, chin up",
-   "attack": "a huge overhead pickaxe strike down to the right",
+   "attack": "a big sideways two-handed pickaxe swing out to the right at full reach, gem dust flying",
    "hurt": "knocked back to one knee with the pickaxe haft across her body, the vest laces torn and held closed with one arm, the trousers ripped at the thigh, offended",
    "cheer": "the pickaxe planted, one boot on a rock, flipping her braid back with a proud laugh",
-   "work": "mining: kneeling at a rock wall, prying a glittering gem free with the pickaxe point, focused"
+   "work": "mining: kneeling at a long rock wall, prying a glittering gem free with the pickaxe point, a full gem sack at her side, focused"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf cook",
@@ -712,12 +767,15 @@
   "poses": {
    "splash": "a happy little hop toward the viewer, the bread basket swinging on one arm, the rolling pin waved high in the other, skirt and apron flouncing, a big warm smile",
    "idle": "the rolling pin tucked under one arm, the basket on her hip, a soft smile",
-   "attack": "a big overhead rolling-pin bonk down to the right, eyes squeezed shut",
+   "attack": "a big sideways rolling-pin swing out to the right at full reach, eyes squeezed shut",
    "hurt": "stumbling back clutching the basket with bread flying, the blouse torn at the shoulder and slipping, the skirt torn, flustered and teary",
    "cheer": "holding up a fresh loaf in both hands, beaming",
-   "work": "cooking: sneaking a bite of pie, cheeks puffed, glancing around guiltily"
+   "work": "cooking: sneaking a bite of pie from a cooling rack beside her, cheeks puffed, glancing around guiltily"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf tinker",
@@ -752,12 +810,15 @@
   "poses": {
    "splash": "leaping off a crate with a handful of brass gears tossed into the air, the tiny hammer raised, the loose overall strap flapping, a blank stare at the viewer",
    "idle": "weight on one leg, turning a gear in her fingers, staring at it blankly",
-   "attack": "throwing a ticking clockwork gadget to the right, sparks and springs spraying",
+   "attack": "throwing a ticking clockwork gadget far to the right with her arm fully extended, sparks and springs spraying",
    "hurt": "knocked onto her bottom, goggles askew, the overall strap snapped and the tank top torn at the hem, a deadpan wince",
    "cheer": "a tiny, expressionless double thumbs-up, the clockwork bird flapping on her shoulder",
-   "work": "crafting: holding a finished clockwork toy up close to her face, inspecting it expressionlessly"
+   "work": "crafting: holding a finished clockwork toy up close to her face, inspecting it expressionlessly, a workbench of parts beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf couturier",
@@ -792,12 +853,15 @@
   "poses": {
    "splash": "leaning forward with one leg kicked up behind her, snapping the silver shears toward the viewer, a long ribbon of lavender silk unrolling from the spool in a swirling arc around her",
    "idle": "the measuring tape in one hand and the shears in the other, one hip out, sniffing",
-   "attack": "lunging to the right and snapping the shears shut at full reach, a lash of thread whipping ahead",
+   "attack": "a long lunge to the right, snapping the shears shut at full reach, a lash of thread whipping far ahead",
    "hurt": "turning away from the blow, the gown slashed at the side and one shoulder, holding it together, outraged",
    "cheer": "snipping the air with the shears, nose raised, a satisfied sniff",
-   "work": "tailoring: holding a length of fabric up to the light, squinting critically"
+   "work": "tailoring: holding a long length of fabric up to the light between both outstretched hands, squinting critically"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf wilderness scout",
@@ -832,12 +896,17 @@
   "poses": {
    "splash": "crouched low on a fallen log on the balls of her feet like a hunting cat, the knife held reverse-grip, one hand on the log, mantle flaring, eyes up at the viewer",
    "idle": "a loose stance, the knife twirling in one hand, the waterskin at her hip",
-   "attack": "a low lunging reverse-grip knife slash to the right",
+   "attack": "a long low lunge to the right, the reverse-grip knife slashing out at full reach",
    "hurt": "rolling back from the hit, the mantle torn and the top's side lacing cut and held with one arm, a flat glare",
    "cheer": "drinking from the waterskin, a tiny satisfied exhale",
-   "work": "survival: crouched by a campfire, turning a fish on a stick, deadpan"
+   "work": "survival: crouched by a campfire beside her, turning a fish on a long stick, deadpan"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "crouching"
  },
  {
   "name": "Elf diva bard",
@@ -872,12 +941,15 @@
   "poses": {
    "splash": "a diva pose mid-song: leaning back with one arm flung high, the other cradling the silver harp at her hip, one leg out through the slit, hair cascading, eyes on the viewer",
    "idle": "the harp cradled in one arm, flipping her hair with the other hand",
-   "attack": "strumming the harp hard toward the right, a blast of glittering musical notes flying out",
+   "attack": "strumming the harp hard toward the right, a long blast of glittering musical notes flying far out",
    "hurt": "shielding the harp with her body, the gown torn at the side and one sleeve, appalled",
    "cheer": "basking in applause with her arms spread wide and her eyes closed",
-   "work": "performance: singing with one hand on her chest, the other reaching out, mouth open on a high note"
+   "work": "performance: singing with one hand on her chest, the other arm flung out wide, mouth open on a high note"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf merchant queen",
@@ -912,12 +984,15 @@
   "poses": {
    "splash": "stepping down a spilling cascade of gold coins toward the viewer, one hip cocked, flicking a gold coin up off her thumb, the open ledger held against her hip, the gown slit parting over one leg, a smug smile",
    "idle": "a cocked hip, the ledger tucked under one arm, flipping a coin",
-   "attack": "flinging a handful of gold coins to the right like darts, the ledger snapped shut in her other hand",
+   "attack": "flinging a handful of gold coins far to the right like darts, her arm at full reach, the ledger snapped shut in her other hand",
    "hurt": "staggered, clutching the ledger to her chest, the gown torn at the thigh and one shoulder, a forced smile",
    "cheer": "fanning herself with a spread of signed contracts, laughing",
-   "work": "negotiation: counting coins on the abacus at a table, smug"
+   "work": "negotiation: counting coins on the abacus at a long table piled with coin stacks beside her, smug"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf war marshal",
@@ -952,12 +1027,15 @@
   "poses": {
    "splash": "striding onto a rise and planting the war banner with one hand, the banner cracking in the wind above her, the horn at her other hip, coat tails and hair streaming, her head turned back to the viewer as if calling them to follow",
    "idle": "the banner planted upright, one hand on its pole, the other on her hip",
-   "attack": "charging to the right with the banner pole thrust ahead like a lance",
+   "attack": "charging to the right with the banner pole thrust far ahead like a lance at full reach",
    "hurt": "pushed back, gripping the banner pole in both hands to keep it upright, the coat torn and the skirt slashed, unbowed",
    "cheer": "blowing the horn with her head tipped back, the banner waving",
-   "work": "leadership: standing on a crate addressing an unseen crowd to the right, one arm outstretched"
+   "work": "leadership: standing on a crate addressing an unseen crowd to the right, one arm swept out wide, the banner planted beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf enforcer",
@@ -992,12 +1070,15 @@
   "poses": {
    "splash": "the spiked flail whirling overhead in a blur, body twisted over a wide planted stance, the mohawk jutting, sneering down at the viewer from a low angle",
    "idle": "the flail chain wrapped round one fist, the spiked head dangling, hip out",
-   "attack": "a huge overhand flail strike to the right, the chain at full stretch",
+   "attack": "a huge sideways flail swing out to the right, the chain at full stretch, the spiked head far ahead",
    "hurt": "shoved back a step with the flail chain pulled taut between her fists to block, the bustier buckles snapped and held with one arm, the skirt torn, laughing",
    "cheer": "the flail slung over her shoulder, a slow, cold laugh, eyes narrowed",
-   "work": "intimidation: leaning in close toward the right, one hand on a wall, glaring down with a slow smile"
+   "work": "intimidation: leaning in close toward the right, one hand planted on a wall beside her, glaring down with a slow smile"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf archivist",
@@ -1032,12 +1113,17 @@
   "poses": {
    "splash": "perched sideways on a tall stack of books as it topples, one leg kicked out for balance, scrolls unrolling around her in long spirals, the quill writing glowing runes in the air, glancing at the viewer over her glasses",
    "idle": "reading a scroll held up close, the quill tucked behind her ear",
-   "attack": "flicking the quill to the right, glowing runes flying off it like darts",
+   "attack": "flicking the quill out to the right at full reach, a long volley of glowing runes flying off it like darts",
    "hurt": "knocked back with scrolls scattering and her glasses askew, the dress torn at the shoulder and hem, a flat frown",
    "cheer": "pushing up her glasses with one finger, the faintest smug smile",
-   "work": "lore: dozing on a pile of books, glasses slipping, a scroll on her chest"
+   "work": "lore: dozing stretched out across a pile of books, glasses slipping, a scroll on her chest"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "posture"
+  ],
+  "posture": "sitting"
  },
  {
   "name": "Elf smith",
@@ -1072,12 +1158,15 @@
   "poses": {
    "splash": "a mighty overhead hammer blow onto an anvil beside her, sparks exploding, muscles flexed and back arched, peeking shyly at the viewer",
    "idle": "the hammer held to her chest, shoulders hunched shyly, fidgeting",
-   "attack": "a huge two-handed hammer smash down to the right, sparks flying",
+   "attack": "a huge sideways two-handed hammer swing out to the right at full reach, sparks flying",
    "hurt": "flinching back with her arms crossed over her face, the wrap top loosened and held in place with one arm, the apron torn, eyes squeezed shut",
    "cheer": "raising the hammer bashfully in one hand, half hiding her blushing face behind the manual in the other",
-   "work": "smithing: checking a horseshoe held in the tongs, cheeks pink"
+   "work": "smithing: checking a horseshoe held out in the tongs at arm's length, the anvil beside her, cheeks pink"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf cat burglar",
@@ -1112,12 +1201,15 @@
   "poses": {
    "splash": "vaulting sideways over a rooftop ledge, body stretched out level, one hand planted on the ledge, the hidden dagger flicked out in the other, capelet billowing, winking at the viewer",
    "idle": "leaning back on one hip, twirling a lockpick, a sarcastic smile",
-   "attack": "a quick backhand dagger slash to the right from a low crouch",
+   "attack": "a long low lunge to the right, the dagger slashing out backhand at full reach",
    "hurt": "twisting away, the catsuit zipper torn and held closed with one hand, a slit along one thigh, a sharp hiss",
    "cheer": "jingling a stolen coin purse beside her ear, winking",
-   "work": "roguery: lifting a purse from an unseen passerby to the right with two fingers, looking innocently the other way"
+   "work": "roguery: lifting a purse from an unseen passerby to the right with her arm stretched out and two fingers, looking innocently the other way"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf shepherdess",
@@ -1152,12 +1244,15 @@
   "poses": {
    "splash": "vaulting a fence rail one-handed, legs swept together to one side, the crook swung out wide on a diagonal in the other hand, the braid flying, looking down at the viewer imperiously",
    "idle": "leaning on the crook, chin up",
-   "attack": "a wide hooking sweep of the crook to the right",
+   "attack": "a wide hooking sweep of the crook to the right at full reach, her body turned into it",
    "hurt": "pushed back with the crook held up crosswise, the jacket torn at the shoulder and the breeches ripped at the knee, indignant",
    "cheer": "patting a white goose on the head with a reluctant, soft smile",
-   "work": "animal handling: herding geese, the crook raised imperiously"
+   "work": "animal handling: herding a line of geese beside her, the crook raised imperiously"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf field surgeon",
@@ -1192,12 +1287,15 @@
   "poses": {
    "splash": "running toward the viewer with her coat flaring, the doctor's bag swung in one hand and a bandage roll unspooling in a long ribbon from the other, a determined smile",
    "idle": "the doctor's bag held in both hands in front of her, a calm stance",
-   "attack": "a firm, full-arm swing of the heavy doctor's bag to the right",
+   "attack": "a firm, full-arm sideways swing of the heavy doctor's bag out to the right at full reach",
    "hurt": "turning to shield her bag, the coat torn at the shoulder and the dress slashed at the hip, a stern look",
    "cheer": "a gentle, proud clap, eyes closed in a smile",
-   "work": "doctor: kneeling, stitching a gash in a wounded soldier's arm laid across her knee, needle and thread in hand, focused"
+   "work": "doctor: kneeling beside a wounded soldier lying on a cot, stitching a gash in his arm, needle and thread in hand, focused"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Elf poison alchemist",
@@ -1232,11 +1330,14 @@
   "poses": {
    "splash": "leaning toward the viewer on one leg with the other heel kicked up behind her, holding out an uncorked glowing teal potion as if offering a drink, the mortar held at her hip, teal vapor coiling around her legs, a scheming smile",
    "idle": "swirling a vial in one hand, the other on her hip",
-   "attack": "hurling a potion to the right, bursting into a teal cloud",
+   "attack": "hurling a potion far to the right with her arm fully extended, the potion bursting into a long teal cloud",
    "hurt": "coughing in her own vapor, a corset clasp popped and held closed with one arm, the skirt torn, annoyed",
    "cheer": "sipping from a raised potion vial as a toast, eyes half closed",
-   "work": "alchemy: admiring a glowing potion held up to her eye"
+   "work": "alchemy: admiring a glowing potion held up to her eye, a long table of bubbling vials beside her"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work"
+  ]
  }
 ]
