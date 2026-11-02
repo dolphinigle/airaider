@@ -107,4 +107,4 @@ export const UNITS = {
 };
 
 const colorText = cs => cs.map(c => c[0]).join(', ').replace(/, ([^,]*)$/, ' and $1');
-export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;
+export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.persona ? u.persona.toLowerCase() + ' archetype, ' : ''}${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;
