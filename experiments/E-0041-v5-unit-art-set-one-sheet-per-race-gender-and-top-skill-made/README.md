@@ -76,6 +76,7 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 - **Rewrite.** One writer per race gave every row an `archetype` and a `persona` to those quotas, rewrote `body` and `personality`, and changed color, work and carries only where needed (for example, dark elves now have dark skin). A checker matched every count against the quotas and confirmed the four reviewed rows are unchanged.
 - **Post-pass for the furry rules.** Every wolfkin body line names a "<archetype> furry build", wolfkin rows carry `furry: "fur"`, and dragonkin men (anthro dragons) carry `furry: "scales"`. Dragonkin women are dragon girls.
 - **Page.** It now shows archetype and persona columns.
+- **Rare types.** The designer: "the non popular one should still exist, eg for wolfkin put like silver fox 1, lanky 1", and "bear is popular too for furry". Every group gained two rare body types and one rare persona at 1 row each, taken from its biggest archetype and top persona, and wolfkin men gained Bear (4 rows; bara is now 15). Writers changed only the rows needed, putting each rare type on a skill it fits (a silver fox on Leadership, a lanky wolf on Doctor, a stocky cheerful elf cook), and a node check matches every count to `research/quotas.json`.
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
