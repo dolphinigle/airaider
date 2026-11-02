@@ -332,4 +332,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0323](D-0323-v5-build-plan-stack-module-map-stages-balance-timing-and-the.md) | "v5 build plan: stack, module map, stages, balance timing and the v5-playable exit check" | accepted | claude | 2026-11-02 |
 | [D-0324](D-0324-v5-checks-use-the-skill-s-attribute-not-its-stars-mercs-heal.md) | "v5 checks use the skill's attribute, not its stars; mercs heal a fixed share after each fight; production takes make-until targets" | accepted | designer | 2026-11-02 |
 | [D-0325](D-0325-v5-the-attribute-bonus-is-universal-every-skill-with-an-attr.md) | "v5 the attribute bonus is universal: every skill with an attribute gains 10 percent of its level per point above 10, at home and in checks" | accepted | designer | 2026-11-02 |
+| [D-0326](D-0326-a-retreat-pressed-mid-fight-cuts-the-fight-at-that-second.md) | A Retreat pressed mid-fight cuts the fight at that second | accepted | designer | 2026-11-02 |
 <!-- index:end -->

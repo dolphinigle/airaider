@@ -52,7 +52,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **Checks name one skill; the engine sends the squad's best merc** for it (D-0305, D-0308). The check's skill gains XP (D-0298).
 - **A check has immediate impact only:** its outcome is one of the quest fails, the reward shrinks, or the reward grows. No buff or debuff carries to a later fight (D-0305).
 - **Drops sit on nodes;** passing a node banks its drop (D-0305).
-- **Retreat is an optional button, pressable at any time,** never a prompt (D-0305). **A retreat keeps what was found plus a share for the fights cleared** (D-0289, D-0308).
+- **Retreat is an optional button, pressable at any time,** never a prompt (D-0305); pressed mid-fight it cuts that fight at that second (D-0326). **A retreat keeps what was found plus a share for the fights cleared** (D-0289, D-0308).
 - **Win:** the full reward. **Wipe** (every goer at 0 HP): the quest ends (D-0305).
 
 ## Injuries and healing
