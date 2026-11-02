@@ -5,7 +5,7 @@
     "name": "Bara powerhouse",
     "look": "huge heavily muscled orc, very broad shoulders, massive rounded pecs, thick neck and arms, wide back tapering to a solid waist, strong square jaw, lower tusks, heavy brow, confident stance",
     "vibes": "raw strength, a body built for war, the core orc fantasy",
-    "rows": 15
+    "rows": 13
    },
    {
     "name": "Muscle-chub bruiser",
@@ -24,6 +24,20 @@
     "look": "tall lean-muscled orc, sharp V-taper, defined abs and pecs, long braided hair, tusks, handsome angular face, agile fighter's build, still clearly big",
     "vibes": "younger heartthrob orc, handsome rather than brutish",
     "rows": 5
+   },
+   {
+    "name": "Lanky orc",
+    "look": "tall and thin, long arms",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Slim bishounen orc",
+    "look": "slender, pretty, delicate tusks",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -31,7 +45,7 @@
     "name": "Gentle giant",
     "traits": "huge, soft-hearted, fiercely protective",
     "pairsWith": "Muscle-chub bruiser, Bara powerhouse",
-    "rows": 6
+    "rows": 5
    },
    {
     "name": "Domineering warlord",
@@ -68,6 +82,13 @@
     "traits": "grumpy, scarred, secretly doting",
     "pairsWith": "Grizzled orc daddy, Muscle-chub bruiser",
     "rows": 3
+   },
+   {
+    "name": "Gentle scholar",
+    "traits": "soft-spoken, bookish, kind",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -77,13 +98,13 @@
     "name": "Dragon hunk",
     "look": "tall heavily muscled man, broad chest and thick arms, glossy scale plates over shoulders, forearms and hips, big swept-back horns, thick powerful tail, slit-pupil eyes, sharp jaw",
     "vibes": "bara dragon, raw draconic power, the western and bara-fan favorite",
-    "rows": 11
+    "rows": 10
    },
    {
     "name": "Elegant dragon lord",
     "look": "tall broad-shouldered lean man, narrow waist, long flowing hair, regal posture, elegant horns, fine scales along cheekbones, neck and hands, long tail, glowing eyes, high-collared open coat",
     "vibes": "noble, ancient, untouchable beauty, the gacha dragon template",
-    "rows": 11
+    "rows": 10
    },
    {
     "name": "Athletic bishounen dragon",
@@ -102,6 +123,20 @@
     "look": "mature broad muscular man, silver hair and short beard, large ridged horns, old scars across scaled shoulders, heavy tail, wise golden eyes",
     "vibes": "ancient wyrm in his prime, older-man allure",
     "rows": 1
+   },
+   {
+    "name": "Lanky dragon",
+    "look": "tall, thin, long-necked",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Soft chubby dragon",
+    "look": "round belly, soft bulk",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -109,7 +144,7 @@
     "name": "Arrogant dragon noble",
     "traits": "proud, haughty, treasure-possessive",
     "pairsWith": "Elegant dragon lord, Dragon hunk",
-    "rows": 6
+    "rows": 5
    },
    {
     "name": "Aloof kuudere",
@@ -152,6 +187,13 @@
     "traits": "gentle, steady, shields his own",
     "pairsWith": "Muscle-chub hoard guardian, Silver elder dragon",
     "rows": 1
+   },
+   {
+    "name": "Timid hatchling",
+    "traits": "nervous, polite, eager to please",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -161,7 +203,7 @@
     "name": "Bara",
     "look": "Fully furred anthro wolf with a heavy powerlifter build: huge rounded pecs, thick neck and traps, boulder shoulders, thick arms and thighs, solid waist with a hint of abs, broad stance, thick fluffy chest ruff, strong muzzle and jaw",
     "vibes": "powerful, masculine, protective, physically imposing",
-    "rows": 19
+    "rows": 17
    },
    {
     "name": "Musclegut (chubby-muscular)",
@@ -174,6 +216,20 @@
     "look": "Fully furred anthro wolf with a heroic athletic build: broad shoulders tapering to a narrow waist, defined pecs and six-pack under short sleek fur, long powerful legs, tall confident posture, sharp handsome muzzle",
     "vibes": "dashing, athletic, cocky leading-man",
     "rows": 6
+   },
+   {
+    "name": "Silver fox",
+    "look": "older, grizzled muzzle, lean wiry muscle",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Lanky",
+    "look": "tall, long-limbed, slim",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -181,7 +237,7 @@
     "name": "Stoic loyal protector",
     "traits": "loyal, serious, protective, duty-bound",
     "pairsWith": "Bara, Hunk",
-    "rows": 6
+    "rows": 5
    },
    {
     "name": "Papa wolf / daddy caretaker",
@@ -230,6 +286,13 @@
     "traits": "prickly, proud, secretly soft",
     "pairsWith": "Bara, Musclegut",
     "rows": 2
+   },
+   {
+    "name": "Plain nice guy",
+    "traits": "earnest, polite, a bit bland",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -239,7 +302,7 @@
     "name": "Hunk",
     "look": "tall broad-shouldered man, V-taper torso, big defined pecs and thick arms, square jaw, clean-cut handsome face, short styled hair, confident stance",
     "vibes": "strong, dependable, physically commanding",
-    "rows": 9
+    "rows": 7
    },
    {
     "name": "Rugged",
@@ -264,6 +327,20 @@
     "look": "huge thick-set man, barrel chest with soft-over-hard muscle, full beard, big arms, warm crinkled eyes",
     "vibes": "cozy, protective, raw strength",
     "rows": 1
+   },
+   {
+    "name": "Lanky scholar",
+    "look": "tall, thin, bony wrists",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Soft chubby",
+    "look": "round belly, soft arms, cheerful bulk",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -271,7 +348,7 @@
     "name": "Stoic protector",
     "traits": "quiet, steady, fiercely loyal",
     "pairsWith": "Hunk, Rugged",
-    "rows": 5
+    "rows": 4
    },
    {
     "name": "Mature caretaker",
@@ -320,6 +397,13 @@
     "traits": "soft-spoken, huge, tender",
     "pairsWith": "Burly bear, Hunk",
     "rows": 1
+   },
+   {
+    "name": "Shy nerd",
+    "traits": "awkward, bookish, earnest",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -329,7 +413,7 @@
     "name": "Elegant bishounen",
     "look": "slender tall elf man, long silky hair past the shoulders, long pointed ears with gold cuffs and earrings, delicate sharp features, narrow waist, flowing high-collared robes with jewelry",
     "vibes": "ethereal, refined, untouchable beauty",
-    "rows": 14
+    "rows": 12
    },
    {
     "name": "Graceful warrior",
@@ -348,6 +432,20 @@
     "look": "big burly elf man, broad hairy chest, muscular arms, braided long hair and beard, leaf and antler ornaments, warm earthy look",
     "vibes": "wild, sensual, nature-strong",
     "rows": 3
+   },
+   {
+    "name": "Lanky youth",
+    "look": "gangly teen-looking frame, long limbs",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Stocky",
+    "look": "short, broad, barrel-chested",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -355,7 +453,7 @@
     "name": "Wicked charmer",
     "traits": "sweet-faced, cruel, seductive",
     "pairsWith": "Elegant bishounen, Graceful warrior",
-    "rows": 6
+    "rows": 5
    },
    {
     "name": "Arrogant noble",
@@ -392,6 +490,13 @@
     "traits": "ruthless, regal, coldly cruel",
     "pairsWith": "Regal mature, Elegant bishounen",
     "rows": 2
+   },
+   {
+    "name": "Cheerful goof",
+    "traits": "carefree, silly, warm",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -401,7 +506,7 @@
     "name": "Lithe catboy",
     "look": "slim-toned adult man, narrow waist with light abs, flexible feline build, cat ears and long tail, sharp fang in a grin, messy short hair, choker or collar accent",
     "vibes": "agile, playful, sly sex appeal",
-    "rows": 14
+    "rows": 12
    },
    {
     "name": "Pretty androgynous",
@@ -420,6 +525,20 @@
     "look": "tall elegant man, long limbs, pale snow-leopard ears and long tail, sharp aristocratic face, long coat, cool gaze",
     "vibes": "aristocratic, composed, dangerous",
     "rows": 5
+   },
+   {
+    "name": "Bara cat",
+    "look": "heavily muscled, huge chest, thick arms",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Chubby cat",
+    "look": "round belly, soft, sleepy bulk",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -427,7 +546,7 @@
     "name": "Playful tease",
     "traits": "mischievous, grinning, loves teasing",
     "pairsWith": "Lithe catboy, Pretty androgynous",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Tsundere",
@@ -464,6 +583,13 @@
     "traits": "possessive, feral, hunts prey",
     "pairsWith": "Big-cat hunk, Regal tall cat",
     "rows": 1
+   },
+   {
+    "name": "Earnest good boy",
+    "traits": "loyal, eager, honest",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -473,7 +599,7 @@
     "name": "Curvy onee-san",
     "look": "mature woman in her late twenties, full bust, narrow waist, wide hips, soft hourglass figure, long legs, confident relaxed posture, knowing smile",
     "vibes": "glamorous, warm-dangerous, grown-up",
-    "rows": 12
+    "rows": 10
    },
    {
     "name": "Tall elegant",
@@ -498,6 +624,20 @@
     "look": "small slim adult frame, modest bust, slender legs, delicate shoulders, mature adult face and proportions (draw clearly adult)",
     "vibes": "cute, quick, delicate",
     "rows": 3
+   },
+   {
+    "name": "Muscular amazon",
+    "look": "huge shoulders, heavy muscle, eight-pack",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Plump soft",
+    "look": "round and soft all over",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -505,7 +645,7 @@
     "name": "Femme fatale",
     "traits": "smiling, manipulative, seductive, dangerous",
     "pairsWith": "Tall elegant, Curvy onee-san",
-    "rows": 6
+    "rows": 5
    },
    {
     "name": "Cool kuudere",
@@ -548,6 +688,13 @@
     "traits": "cruel, battle-hungry, possessive, gleeful",
     "pairsWith": "Tall elegant, Athletic toned",
     "rows": 1
+   },
+   {
+    "name": "Airheaded sweetheart",
+    "traits": "dreamy, cheerful, clumsy",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -557,7 +704,7 @@
     "name": "Busty elf onee-san",
     "look": "tall graceful elf, long pointed ears, ample bust, narrow waist, hourglass hips, long flowing pale or golden hair, serene mature face",
     "vibes": "ethereal, motherly-sensual, ancient",
-    "rows": 11
+    "rows": 9
    },
    {
     "name": "Dark elf",
@@ -582,6 +729,20 @@
     "look": "small slim adult elf, modest bust, slender limbs, long ears, calm ageless adult face (clearly adult)",
     "vibes": "deceptively ancient, deadpan",
     "rows": 3
+   },
+   {
+    "name": "Muscular amazon",
+    "look": "broad shoulders, heavy toned muscle",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Plump soft",
+    "look": "soft round figure, full cheeks",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -589,7 +750,7 @@
     "name": "Arrogant noble",
     "traits": "proud, haughty, looks down on humans",
     "pairsWith": "Tall elegant high elf, Busty elf onee-san",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Seductive dark temptress",
@@ -626,6 +787,13 @@
     "traits": "mischievous, flirty, centuries-bored",
     "pairsWith": "Petite slender elf, Busty elf onee-san",
     "rows": 1
+   },
+   {
+    "name": "Shy bookworm",
+    "traits": "quiet, nervous, earnest",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -635,13 +803,13 @@
     "name": "Lithe athletic",
     "look": "slim agile build, long legs, toned belly, medium-full bust, flexible crouched or stretching pose, cat ears and long expressive tail",
     "vibes": "quick, sly, graceful",
-    "rows": 11
+    "rows": 10
    },
    {
     "name": "Curvy busty neko",
     "look": "hourglass figure, full bust, wide hips, sultry half-closed eyes, cat ears and tail, relaxed lounging pose",
     "vibes": "sultry, lazy-luxurious, seductive",
-    "rows": 11
+    "rows": 10
    },
    {
     "name": "Petite cute neko",
@@ -654,6 +822,20 @@
     "look": "wide hips, thick thighs, full bust, soft plush curves, cat ears and a thick tail",
     "vibes": "cozy, sleepy, soft",
     "rows": 3
+   },
+   {
+    "name": "Muscular amazon",
+    "look": "tall, heavy muscle, broad back",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Tall willowy",
+    "look": "very tall, slender, long legs",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -661,7 +843,7 @@
     "name": "Playful tease",
     "traits": "mischievous, flirty, toying, curious",
     "pairsWith": "Lithe athletic, Curvy busty neko",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Cunning thief",
@@ -698,6 +880,13 @@
     "traits": "cuddly, cheerful, devoted",
     "pairsWith": "Petite cute neko, Thick neko",
     "rows": 2
+   },
+   {
+    "name": "Gentle caretaker",
+    "traits": "soft-spoken, nurturing, calm",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -707,7 +896,7 @@
     "name": "Curvy hourglass",
     "look": "tall, fully furred anthro wolf woman, voluptuous hourglass: full bust, narrow waist, wide hips, thick thighs, big fluffy tail, long legs, sleek glossy fur, sharp eyes and muzzle",
     "vibes": "the default 'hot' female anthro; reads feminine and confident at a glance",
-    "rows": 17
+    "rows": 15
    },
    {
     "name": "Athletic huntress",
@@ -726,6 +915,20 @@
     "look": "anthro wolf woman with a soft thick build: very wide hips, heavy thighs, soft belly over some muscle, full chest, extra-fluffy fur and tail, warm heavy-set frame",
     "vibes": "cozy 'mommy' warmth; soft and big",
     "rows": 3
+   },
+   {
+    "name": "Petite",
+    "look": "small, slight, quick",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Slim lanky",
+    "look": "tall, flat, long-limbed",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -733,7 +936,7 @@
     "name": "Sullen bad girl (punk tsundere)",
     "traits": "sarcastic, rude, secretly loyal",
     "pairsWith": "Curvy hourglass, Athletic huntress",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Alpha predator",
@@ -764,6 +967,13 @@
     "traits": "warm, protective, ferociously loyal",
     "pairsWith": "Plush thick, Muscular alpha",
     "rows": 1
+   },
+   {
+    "name": "Shy sweetheart",
+    "traits": "timid, gentle, blushes easily",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -773,7 +983,7 @@
     "name": "Muscle mommy",
     "look": "tall broad-shouldered orc woman with green skin and small tusks: defined six-pack abs, big toned biceps, full bust, wide hips, thick powerful thighs, hourglass over heavy muscle, confident stance, war braids",
     "vibes": "the internet 'muscle mommy': strong and sexy at once",
-    "rows": 19
+    "rows": 17
    },
    {
     "name": "Athletic warrior",
@@ -792,6 +1002,20 @@
     "look": "orc woman with a soft voluptuous hourglass: full bust, narrow waist, wide hips, little visible muscle, smooth green skin, small tusks, pretty face",
     "vibes": "the 'monster girl but pretty' read",
     "rows": 1
+   },
+   {
+    "name": "Petite orc",
+    "look": "short, slight, small tusks",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Slim orc",
+    "look": "lean, narrow, long-limbed",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -799,7 +1023,7 @@
     "name": "Big-hearted bruiser",
     "traits": "loud, warm, battle-hungry, affectionate",
     "pairsWith": "Muscle mommy, Brawler strongwoman",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Cocky dominant warlord",
@@ -824,6 +1048,13 @@
     "traits": "gruff, nurturing, fiercely protective",
     "pairsWith": "Muscle mommy, Brawler strongwoman",
     "rows": 4
+   },
+   {
+    "name": "Shy sweetheart",
+    "traits": "timid, blushing, sweet",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  },
@@ -833,7 +1064,7 @@
     "name": "Voluptuous dragon",
     "look": "tall dragon woman, voluptuous hourglass: full bust, narrow waist, wide hips, thick thighs, long thick scaled tail, swept-back horns, scale patches on hips, shoulders and thighs, slit pupils, long hair",
     "vibes": "Lucoa/Tohru-style: lush, regal and inhuman",
-    "rows": 16
+    "rows": 14
    },
    {
     "name": "Athletic dragon knight",
@@ -852,6 +1083,20 @@
     "look": "tall graceful dragon woman with a slender, long-limbed adult build: modest curves, narrow waist, long neck, delicate horns like a crown, fine iridescent scales, long elegant tail",
     "vibes": "ethereal noble; Melusine-style beauty",
     "rows": 3
+   },
+   {
+    "name": "Petite dragon girl",
+    "look": "small, slight, tiny horns",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
+   },
+   {
+    "name": "Plush thick dragon girl",
+    "look": "soft, round, heavy thighs",
+    "vibes": "rare",
+    "rows": 1,
+    "rare": true
    }
   ],
   "personality": [
@@ -859,7 +1104,7 @@
     "name": "Haughty dragon noble",
     "traits": "proud, condescending, possessive hoarder",
     "pairsWith": "Voluptuous dragon, Slender elegant",
-    "rows": 8
+    "rows": 7
    },
    {
     "name": "Devoted obsessive",
@@ -884,6 +1129,13 @@
     "traits": "strict, honorable, cold, driven",
     "pairsWith": "Athletic dragon knight, Muscular dragon amazon",
     "rows": 5
+   },
+   {
+    "name": "Sleepy airhead",
+    "traits": "drowsy, dreamy, sweet",
+    "pairsWith": "any",
+    "rows": 1,
+    "rare": true
    }
   ]
  }
