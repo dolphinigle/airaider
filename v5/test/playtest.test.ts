@@ -279,7 +279,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(s.quest.plan.squad[s.quest.plan.squad.length - 1]).toBe(top.id);
   });
 
-  it('End week counts what recipes draw first, and a short good that moves its share onto the need\'s other goods', () => {
+  it('End week counts what recipes draw first; a short good keeps its share (E-0043 r8b: no cascade onto the need\'s other goods)', () => {
     const s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
     const m = s.roster.mercs[0]!;
@@ -290,13 +290,13 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).not.toContain('SHORT');
     s.base.flows.vegetables = { made: 0, used: 4.9, drawn: 4.9 }; // a Pasture ate it last week
     expect(end().label).toMatch(/vegetables 0\.1 of [\d.]+ \(after recipes take 4\.9\)/);
-    // the cascade: with Fruit served and no fruit, the whole Food basket falls on vegetables
+    // no cascade: with Fruit served and no fruit, vegetables still draw only their half share (round 6 moved the whole basket)
     s.base.flows = {};
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }]);
     const need = s.roster.mercs.length * 0.15;
     s.stock.vegetables = need * 0.75; s.stock.fruit = 0; // enough for vegetables' half share, not for the whole basket
     const short = (end().preview as { short: { good: string }[] }).short.map(x => x.good);
-    expect(short).toEqual(['fruit', 'vegetables']);
+    expect(short).toEqual(['fruit']);
   });
 
   it('End week shows a second decimal when a short good and its need round to the same tenth', async () => {
@@ -342,5 +342,88 @@ describe('E-0042 playtest round 7 fixes', () => {
     expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
     expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
     expect(out).not.toMatch(/its effect/);
+  });
+});
+
+describe('E-0043 playtest round 8 fixes', () => {
+  it('the Needs screen states the shortage rule the engine plays: a short good is shared out, never "served to nobody"', async () => {
+    const { renderScreen } = await import('../src/cli/screen');
+    const { makeBuilding, SHORTAGE_RULE } = await import('../src/engine/base');
+    const s = newGame({ seed: 108 });
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 9);
+    s.base.output['Mess Hall'] = 1; // staffed: serving Food
+    s.stock.vegetables = 0.1; // far short of the mercs' baskets
+    s.screen = { name: 'needs' };
+    const out = renderScreen(s, []);
+    expect(out).toMatch(/Warning: short this week: vegetables/);
+    expect(out).toContain(SHORTAGE_RULE);
+    expect(SHORTAGE_RULE).toMatch(/shared out/);
+    expect(out).not.toMatch(/served to nobody/);
+  });
+});
+
+describe('E-0043 playtest round 9 fixes', () => {
+  it('the report says a Trainee is training, never the Trainer\'s "trains the Trainees" (the GUI already said "training")', async () => {
+    const { renderScreen } = await import('../src/cli/screen');
+    const s = newGame({ seed: 109 }), [a, b] = s.roster.mercs;
+    s.phase = 'report'; s.screen = { name: 'report' };
+    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+      work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Trainee', wp: 1, made: {}, note: 'trainee' }] };
+    const out = renderScreen(s, []);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
+    expect(out).toMatch(/Trainee @ Training Ground\): 1 WP → training/);
+    expect(out.match(/trains the Trainees/g)).toHaveLength(1);
+  });
+
+  it('Send names a need left unserved again without "Morale about −0" (its score was already 0 last week)', async () => {
+    const { awayCost } = await import('../src/engine/base');
+    const s = newGame({ seed: 109 }), cook = s.roster.mercs[0]!;
+    const ev: GameEvent[] = [];
+    s.gold = 1e4; s.stock.wood = 100;
+    applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
+    s.base.prestige.held = 100;
+    applyBaseCommand(s, { t: 'research', building: 'Mess Hall' }, ev);
+    applyBaseCommand(s, { t: 'build', building: 'Mess Hall' }, ev);
+    (cook.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
+    applyBaseCommand(s, { t: 'assign', unit: cook.id, building: 'Mess Hall', job: 0 }, ev);
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    for (const m of s.roster.mercs) m.needs = {}; // Food went unserved last week too
+    const [n] = awayCost(s, [cook.id]).needs;
+    expect(n).toMatchObject({ need: 'Food', building: 'Mess Hall', morale: 0 });
+    expect(n!.text).toMatch(/Food unserved again, nobody home at the Mess Hall/);
+    expect(n!.text).not.toMatch(/−0/);
+  });
+
+  it('a full Dormitory or Captive Quarters names the next step: buy one, or the tier that opens the next (never "buy a cell" with none to buy)', async () => {
+    const { housingFull, makeBuilding } = await import('../src/engine/base');
+    const s = newGame({ seed: 109 });
+    expect(housingFull(s, 'cell')).toMatch(/build the Captive Quarters/);
+    expect(housingFull(s, 'room')).toMatch(/buy a room at the Dormitory/);
+    const cq = makeBuilding('Captive Quarters', 9);
+    s.base.buildings['Captive Quarters'] = cq;
+    expect(housingFull(s, 'cell')).toMatch(/buy a cell at the Captive Quarters/);
+    cq.nodes.room = 2; // cells 3 and 4 bought: the tier-1 cells all stand
+    expect(housingFull(s, 'cell')).toMatch(/the next cell opens at Captive Quarters Tier 2/);
+    s.base.buildings.Dormitory!.nodes.room = 4; // rooms 5–8 bought at tier 1
+    expect(housingFull(s, 'room')).toMatch(/the next room opens at Dormitory Tier 2/);
+  });
+
+  it('the run screen shows the rest of the quest\'s odds before a check too (the boss behind it read only after the check)', async () => {
+    const { renderScreen } = await import('../src/cli/screen');
+    const { restOfRun } = await import('../src/engine/fight');
+    let s: GameState = newGame({ seed: 109 });
+    const go = (c: Parameters<typeof step>[1]): void => { const r = step(s, c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
+    const q = s.quest.board.find(x => x.nodes[0]?.kind === 'fight' && x.nodes[1]?.kind === 'check')!;
+    go({ t: 'selectQuest', quest: q.id });
+    go({ t: 'fillSquad' });
+    go({ t: 'confirmPlan' });
+    go({ t: 'endWeek' });
+    go(choices(s).find(c => c.id === 'go')!.cmd);
+    expect(s.quest.run?.quest.nodes[s.quest.run.at]?.kind).toBe('check');
+    const rest = restOfRun(s);
+    expect(rest).not.toBeNull();
+    const out = renderScreen(s, choices(s));
+    expect(out).toMatch(/Next check/);
+    expect(out).toContain(`the rest of the quest: ${rest!.note}`);
   });
 });

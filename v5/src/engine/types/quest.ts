@@ -102,7 +102,7 @@ export type QuestCommand =
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
-  | { t: 'retreat' }                                            // D-0305: any time in a run, never asked
+  | { t: 'retreat'; at?: number }                              // D-0305: any time in a run, never asked; at = the second the next fight is cut at (D-0326)
   | { t: 'target'; kind: 'gold' | TicketKind | 'goods'; on: boolean } // War Room T2 (D-0305)
   | { t: 'targetGood'; good: string | null }
   | { t: 'buyWare'; ware: string }                              // needs a Trader at work (D-0300)

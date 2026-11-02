@@ -4,7 +4,7 @@
 import type { BuildingState, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
-  P, activeNodes, activeTier, buildCost, buildable, costText, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
+  P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
@@ -102,8 +102,13 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
   const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
   if (st?.blocked) out.push(`  next ${kind}: ${costText(st.cost, s)} · ${st.blocked}`);
+  if (name === 'Captive Quarters') out.push(terrorLine(s));
   return out;
 };
+
+/** E-0043 r8b: where Terror comes from, and what is missing (base's dreadStatus). */
+export const terrorLine = (s: GameState): string =>
+  `  Terror (caps each captive's level as Morale does): ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}`;
 
 /**
  * The shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock plus last
@@ -121,7 +126,7 @@ function shortWarning(s: GameState): string | null {
     const f = s.base.flows[g], made = f?.made ?? 0, drawn = f?.drawn ?? 0, have = (s.stock[g] ?? 0) + made - drawn;
     return have < n ? [`${g} (need ${r1(n)}, about ${r1(have)} after making ${r1(made)}${drawn > 0.05 ? ` and recipes ${r1(drawn)}` : ''})`] : [];
   });
-  return short.length ? `Warning: short this week: ${short.join(', ')}; a short good is served to nobody (untick it for some in Needs).` : null;
+  return short.length ? `Warning: short this week: ${short.join(', ')}; ${SHORTAGE_RULE} (Needs).` : null;
 }
 
 const NEEDS_SCREEN: Render = s => {

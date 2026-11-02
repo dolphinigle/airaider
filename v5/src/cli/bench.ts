@@ -99,9 +99,10 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
     if (buyGap < madeGap) gaps.push(['stall', buyGap]); else gaps.push(['goods', madeGap]);
   }
   gaps.sort((a, b) => b[1] - a[1]);
-  // E-0039 r6: a goods shortfall the stall fills sooner is a gold wall, flagged so the report can split it out
+  // balance.md §2 (Claude's reading, E-0043 r8b; designer: "its up to u"): a goods shortfall the stall fills sooner is still a
+  // goods wall (the goal waits on goods; gold is how the player answers it), flagged so the report can split it out
   const top = gaps[0];
-  return { label: g.label, short: g.short, gap: top?.[1] ?? 0, wall: top ? (top[0] === 'stall' ? 'gold' : top[0]) : null, stall: top?.[0] === 'stall' };
+  return { label: g.label, short: g.short, gap: top?.[1] ?? 0, wall: top ? (top[0] === 'stall' ? 'goods' : top[0]) : null, stall: top?.[0] === 'stall' };
 }
 
 /** Problems in a state: non-finite numbers anywhere (path), negative stock. */
@@ -172,6 +173,10 @@ export function playSeed(seed: number, weeks: number): SeedRun {
 /** Longest run of weeks where `f` holds. */
 const longest = <T>(xs: T[], f: (x: T) => boolean): number => { let best = 0, cur = 0; for (const x of xs) { cur = f(x) ? cur + 1 : 0; best = Math.max(best, cur); } return best; };
 
+/** balance.md §2: stock above 20 weeks of use while the auto-player builds or upgrades nothing with it that week (E-0043 r8b:
+ *  the bench left out the clause, so goods held for the next build counted as a pile). */
+const stockPiled = (x: WeekSeen): boolean => x.stockWp > 20 * Math.max(0.5, x.usedWp) && !(x.log.tally.build || x.log.tally.upgrade);
+
 /** Per-seed checks against balance.md §2's pass lines. */
 function seedLine(r: SeedRun): string {
   const w = r.weeks, n = w.length;
@@ -186,7 +191,7 @@ function seedLine(r: SeedRun): string {
   const runs = new Map<string, number>(); let maxWall = 0;
   for (const x of w) { const ids = new Set(x.walledIds); for (const id of [...runs.keys()]) if (!ids.has(id)) runs.delete(id); for (const id of ids) { const v = (runs.get(id) ?? 0) + 1; runs.set(id, v); maxWall = Math.max(maxWall, v); } }
   const goldPile = longest(w, x => x.log.gold > 20 * Math.max(1, x.log.wages) && x.goldSpent === 0);
-  const stockPile = longest(w, x => x.stockWp > 20 * Math.max(0.5, x.usedWp));
+  const stockPile = longest(w, stockPiled);
   const big30: number[] = [];
   for (let i = 0; i < n; i += 30) big30.push(w.slice(i, i + 30).reduce((a, x) => a + x.big, 0));
   const goals = new Map<string, number>();
@@ -195,7 +200,7 @@ function seedLine(r: SeedRun): string {
   const last = w.at(-1)?.log;
   return [
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
-    `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} (stall goods ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))}) goods ${wallShare('goods')}`,
+    `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.captives} captives, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
@@ -256,5 +261,12 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   const early = all.filter(x => x.goal && x.week <= GAP_WEEKS);
   const fighterShare = (r: SeedRun): number => r.weeks.reduce((a, x) => a + x.fightersWalled, 0) / Math.max(1, r.weeks.length);
   console.log(`\nPass lines (balance.md §2): no 3 no-progress weeks in a row: ${runs.every(r => longest(r.weeks, x => !x.progress) < 3) ? 'yes' : 'NO'} · under 1 in 10 without progress: ${all.filter(x => !x.progress).length / Math.max(1, n) < 0.1 ? 'yes' : 'NO'} · no big drought over 8: ${runs.every(r => longest(r.weeks, x => x.big === 0) <= 8) ? 'yes' : 'NO'} · gap<4 in 80% of wk 1-${GAP_WEEKS}: ${early.filter(x => x.goal!.gap < 4).length / Math.max(1, early.length) >= 0.8 ? 'yes' : 'NO'} · fighters walled under half the game: ${runs.every(r => fighterShare(r) < FIGHTER_WALL) ? 'yes' : 'NO'}`);
+  // the rest of §2's lines (E-0043 r8b: printed, so the exit bench reports every one): no currency the wall in over 60% of a
+  // seed's blocked weeks (stall goods count as goods); the Morale-walled share of mercs averages 10–40%; no gold or stock pile
+  // over 10 weeks; growth to the end (big events in the last 30 weeks on every seed)
+  const wallTop = (r: SeedRun): number => { const b = r.weeks.filter(x => x.goal?.wall); return Math.max(...['Prestige', 'gold', 'goods'].map(k => b.filter(x => x.goal!.wall === k).length / Math.max(1, b.length))); };
+  const walledMean = all.reduce((a, x) => a + x.moraleWalled / Math.max(1, x.log.mercs), 0) / Math.max(1, all.length);
+  const pile = (r: SeedRun): number => Math.max(longest(r.weeks, x => x.log.gold > 20 * Math.max(1, x.log.wages) && x.goldSpent === 0), longest(r.weeks, stockPiled));
+  console.log(`  · no currency the wall over 60%: ${runs.every(r => wallTop(r) <= 0.6) ? 'yes' : 'NO'} (top share by seed ${runs.map(r => pct(wallTop(r))).join(' ')}) · Morale-walled 10–40%: ${walledMean >= 0.1 && walledMean <= 0.4 ? 'yes' : 'NO'} (${pct(walledMean)}) · no pile over 10 wk: ${runs.every(r => pile(r) <= 10) ? 'yes' : 'NO'} (${runs.map(pile).join(' ')}) · growth to the end: ${runs.every(r => r.weeks.slice(-30).some(x => x.big > 0)) ? 'yes' : 'NO'}`);
   console.log(`speed: ${r1((secs / Math.max(1, totalWeeks)) * 100)} s per 100 weeks (${runs.reduce((a, r) => a + r.steps, 0)} steps)`);
 }

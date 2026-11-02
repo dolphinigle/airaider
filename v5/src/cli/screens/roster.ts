@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
-import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -10,8 +10,8 @@ export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
   const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)} · ${m.backstory}`)];
-  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push('  No free Dormitory room: buy a room (dorm) or dismiss a merc (its card) to hire.');
-  if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  No free cell: ${s.base.buildings['Captive Quarters'] ? 'buy a cell (cells)' : 'build the Captive Quarters'} to keep a captive, or sell it (Unknowns).`);
+  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
+  if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
   return out;
 }
 

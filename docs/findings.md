@@ -81,6 +81,7 @@ Rules:
 - **A progress-metric bench plus one hand playtest each round tunes a progress game; neither alone does.** In E-0039 the bench passed every progress line from round 5 on, while each text-UI playtest still found a feel problem the metrics could not see (squad 3 making quests easy, wood as the chore wall while gold piled, the same two checks every quest), and the fix for each was then measured back on the bench and sim probes (E-0039)
 - **Furry chests come out as fur when the spec names a lighter chest color and puts fur on the muscle words.** gpt-image-2 low: 'a white muzzle and chest' or 'a cream chest and belly', plus 'huge furry pecs' or 'a fluffy tuft of chest fur', gave fur; 'bare chest', 'sleek fur' and definition words ('a six-pack', 'battle scars across the chest') gave skin (runs 19-21) (E-0041)
 - **A moderation-blocked sheet passes once its spec drops stacked seduction cues, not by retrying.** gpt-image-2 blocked one elf witch 8 times; cutting the double hip slit and open back, the words 'sultry' and 'seductive', and the 'temptress' persona let her through on the first try. Each cue alone passes elsewhere (E-0041)
+- **Fight odds the player can trust come from playing the real fight out (tens of seeded runs, HP carried between fights), not from a formula; a formula under-read HP cost 1.3-2.3x, and played-out odds land within 2-3 points of the runs.** A narrow sim makes every quest read 4% or 96%: a per-fight luck factor on the foes' hits brings the middle back. (E-0043)
 
 ## Doesn't work
 

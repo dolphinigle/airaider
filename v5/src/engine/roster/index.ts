@@ -759,7 +759,13 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     if (!m) continue;
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient') continue;
-    if (job?.kind === 'trainee') { add(m.id, p.traineeXp * w.wp); continue; }
+    if (job?.kind === 'trainee') {
+      add(m.id, p.traineeXp * w.wp);
+      // E-0043 r8b (Claude's reading of D-0291's catch-up building): a merc Trainee also drills its battle skills, which
+      // otherwise grow only by fighting (E-0042: a new third fighter came to squad 3 at Lv 6 with Power 31 and never caught up)
+      if (!m.captive) for (const b of m.battle) gainSkillXp(m, b.skill, p.traineeSkillXp * w.wp, ev);
+      continue;
+    }
     add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)
     if (job?.skill) gainSkillXp(m, job.skill, p.skillXpWork, ev);
   }

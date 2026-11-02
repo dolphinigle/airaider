@@ -154,6 +154,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Each dread is double a merc need:** it gives about twice the Terror and consumes 2× a merc need, so a captive's upkeep is 2/3 of a merc's. Keep is twice as wide in goods; Discipline keeps 3 goods a tier and is heavy on workers instead. The level anchors are Morale's (D-0299, D-0300, D-0302).
 - **Keep draws on the mercs' goods,** so mercs and captives share one stock (D-0299).
 - **Captives come into play around tier 2;** the balancer sets when (D-0300).
+- **The cells screen says where Terror comes from:** each dread, its building, and whether it is served, not serving or not built (E-0043 round 8b; E-0042: seven captives sat at Terror 0, capped at Lv 2, all game with nothing on screen naming the Captives' Yard).
 
 ## Housing: the Dormitory and the Captive Quarters
 
@@ -196,7 +197,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Morale building output:** a staffed need building serves its items; its output (E × workforce) adds service points to each served merc's need score, 0.4 points a WP (sketch; E-0039 round 1, was 1 per 4 WP). The Captives' Yard (no Job) adds E alone (Claude's reading of D-0300, D-0303).
 - **Item points:** each served item gives Morale equal to its tier (1 / 2 / 3 / 4, sketch); rooms count once bought and staffed. Terror uses the same points doubled (a dread is double a need), against Morale's level table (Claude's reading of D-0299, D-0300, D-0302).
 - **Access default:** every merc and captive has access to every served good, switched off per merc by the player (Claude's reading of D-0300).
-- **Shortage:** a need good whose stock can't cover every eligible merc's share this week is not served at all; the Needs screen warns before End week (Claude's reading of D-0308; matches D-0291's shared shortfall).
+- **Shortage:** a need good whose stock can't cover every eligible merc's share this week is shared out: each draws the part the stock covers, and the item counts for that part of its points. Each item keeps its share of the basket, so a short good never moves its share onto the need's other goods; End week warns before (Claude's reading of D-0308; matches D-0291's shared shortfall; E-0043 round 8b: "served to nobody" plus the share moving made one short good drop Food for everyone, Morale 11.7 → 4.1, E-0042). An item the player unticks for a merc (Needs access) leaves that merc's basket, so its share goes to the rest.
 - **A short seed is bought at the Market price** (E-0039 round 1): a yield upgrade's seed the stock lacks is paid in gold at 2 × its value, as balance.md's "Market price if not in stock"; without it Drink (water), Clothing (flax) and Medicine (herbs) waited on a Market goods ware that showed a given good about once in 30 weeks. Claude's reading of D-0305, D-0308.
 - **Production picks:** stock and output are decimals (shown to one decimal). A unit is made in one-unit steps, the last step fractional. A ticked good whose inputs are short is skipped; among alternative recipes, the first one with inputs in stock is used (Claude's reading of D-0300).
 - **Toggle input:** a running toggle consumes inputs worth half the extra output it adds, which keeps its 2× payback in a crowded building (Claude's reading of D-0302).
@@ -241,7 +242,7 @@ None.
 20. Stock has no cap and goods never spoil (D-0301).
 21. Mercs start with no needs; a need opens only through research of its core building (D-0300, D-0307).
 22. A merc gets Morale from a need's goods only while that need's core building stands and is staffed (D-0300).
-23. Each need's weekly basket per merc is a fixed quantity split evenly across the goods that merc gets; adding a good raises Morale and does not raise the basket's volume (D-0302).
+23. Each need's weekly basket per merc is a fixed quantity split evenly across the goods that merc gets; adding a good raises Morale and does not raise the basket's volume (D-0302). A short good is shared out by the part the stock covers and never moves its share onto other goods (Claude's reading, E-0043 round 8b).
 24. Unticking a good in a merc's access stops that merc consuming it and scoring it (D-0300).
 25. Zero Food gives negative Morale; zero of any other need gives none (D-0307).
 26. Captives have no needs; their Terror comes from Keep and Discipline, and their baskets total 2/3 of a merc's (D-0299, D-0302, D-0308).

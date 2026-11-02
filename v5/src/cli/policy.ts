@@ -14,7 +14,7 @@
 
 import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
@@ -46,6 +46,8 @@ export const HABITS = {
   stockWeeks: 8,          // a good with this many weeks of use in stock needs no more workers
   saveWeeks: 6,           // saves for the top goal (skips cheaper buys of the currency it lacks) if it is this close
   squadPool: 6,           // the squad is the best combination of this many top fighters (by Power) for the quest
+  squadFinalists: 2,      // ... the analytic estimate's best few, judged on the shown odds (E-0043 r8a)
+  finalistRuns: 24,       // ... played out this many times each (the shown odds play P.fight.oddsRuns; a pick needs less)
   soleJobCost: 0.03,      // win chance it gives up to keep home a unit that alone can work a Job
   fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
   roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
@@ -193,17 +195,27 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     if (m && !pool.includes(m)) pool.push(m);
   }
   const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
-  let best: { squad: string[]; win: number; downs: number; checks: number; v: number } | null = null;
+  type Pick = { squad: string[]; win: number; downs: number; checks: number; v: number };
   const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
+  // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
+  // shown odds judge the best few
+  const value = (squad: string[], e: { win: number; downs: number }): Pick => {
+    // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
+    const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
+    const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0);
+    return { squad, win: e.win, downs: e.downs, checks, v };
+  };
+  const quick: Pick[] = [];
   for (const c of tries) {
     const ids = [...c.map(m => m.id), ...fill].slice(0, q.size);
     if (ids.length < q.size) continue;
     const squad = ids.map(id => s.roster.mercs.find(m => m.id === id)!).sort((a, b) => b.hp - a.hp).map(m => m.id);
-    const e = estimateQuest(s, q, squad);
-    // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
-    const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward), 0);
-    const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0);
-    if (!best || v > best.v + 1e-9) best = { squad, win: e.win, downs: e.downs, checks, v };
+    quick.push(value(squad, quickQuest(s, q, squad)));
+  }
+  let best: Pick | null = null;
+  for (const p of quick.sort((a, b) => b.v - a.v).slice(0, HABITS.squadFinalists)) {
+    const e = value(p.squad, estimateQuest(s, q, p.squad, HABITS.finalistRuns));
+    if (!best || e.v > best.v + 1e-9) best = e;
   }
   return best;
 }
@@ -223,7 +235,7 @@ export function chooseQuest(s: GameState): { quest: string; squad: string[]; win
     for (const risky of [false, true]) {
       const e = bestSquad(s, q, risky);
       if (!e) continue;
-      if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs > 0)) continue;
+      if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs >= 0.5)) continue;
       const value = e.win * q.budget * (1 + e.checks) - e.downs * HABITS.injuryCost * easy;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win: e.win, value };
       break; // the safer squad, when it qualifies

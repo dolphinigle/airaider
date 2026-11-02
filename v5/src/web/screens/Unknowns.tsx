@@ -3,7 +3,7 @@
 // Strangers never sell); the Strangers just met, to hire, keep or let go; identified materials (forged from a merc card) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freeCells, freeRooms, gearSummary, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freeCells, freeRooms, gearSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -62,8 +62,8 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
       {ro.met.length > 0 && (
         <div className="box">
           <h3>Just met</h3>
-          {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">No free Dormitory room: buy a room (Dormitory) or dismiss a merc (its card) to hire.</p>}
-          {ro.met.some(m => m.captive) && freeCells(s) <= 0 && <p className="warnline">No free cell: {s.base.buildings['Captive Quarters'] ? 'buy a cell (Captive Quarters)' : 'build the Captive Quarters'} to keep a captive, or sell it.</p>}
+          {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
+          {ro.met.some(m => m.captive) && freeCells(s) <= 0 && <p className="warnline">{housingFull(s, 'cell')}</p>}
           {ro.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </div>
       )}

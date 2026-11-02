@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
 
 import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, power, resting, worthOf } from '../../engine/index';
+import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, power, restOfRun, resting, worthOf } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -37,11 +37,12 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
   }),
   run: s => {
     const f = nextFight(s);
-    if (!f) return [];
+    if (!f) { const r = restOfRun(s); return r ? [`  the rest of the quest: ${r.note}`] : []; } // a check is next (E-0043 playtest r9)
     const e = f.estimate;
     return [
       `Next fight (node ${f.node + 1}): ${f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}`,
-      `  odds ${pct(e.win)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP`,
+      `  odds ${pct(e.win)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}`,
+      `  (command \`retreat <second>\`: this fight plays up to that second, then the squad leaves, D-0326)`,
     ];
   },
   merc: s => {

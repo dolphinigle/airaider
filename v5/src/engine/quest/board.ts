@@ -58,7 +58,7 @@ export const boardSquad = (s: GameState, size: number): Merc[] =>
  * quests.md Open details "Check skills" (Claude's reading, E-0039 r5, r7): the check-skill deal leads with up to
  * P.quest.checkSquadDeal skills the board's squad answers (passes at least checkSquadMin), drawn at random from all it answers
  * (r7: the top two by odds made nearly every check Nature or Athletics, playtest 5); the rest are skills someone on the roster
- * answers (bring a specialist), then random ones. `best` is that squad's odds per skill.
+ * answers (bring a specialist), never a skill nobody holds (E-0043 r8b). `best` is that squad's odds per skill.
  */
 function checkDeal(s: GameState, squad: Merc[], level: number): { squadPart: SkillName[]; rest: SkillName[]; best: (k: SkillName) => number } {
   const q = P.quest;
@@ -66,9 +66,13 @@ function checkDeal(s: GameState, squad: Merc[], level: number): { squadPart: Ski
   const best = oddsOf(squad), anyone = oddsOf(s.roster.mercs);
   const ranked = shuffle(s.rng, WORK_SKILLS).sort((a, b) => best(b) - best(a)); // ties fall in random order
   const answered = ranked.filter(k => best(k) >= q.checkSquadMin);
-  const squadPart = shuffle(s.rng, answered.length >= 2 ? answered : ranked.slice(0, 2)).slice(0, q.checkSquadDeal);
-  const others = ranked.filter(k => !squadPart.includes(k)), roster = shuffle(s.rng, others.filter(k => anyone(k) >= q.checkSquadMin));
-  const rest = [...roster, ...shuffle(s.rng, others.filter(k => !roster.includes(k)))].slice(0, Math.max(0, q.checkSkillDeal - squadPart.length));
+  // a squad that answers fewer than two takes the roster's answers next (bring a specialist), then its own best odds
+  const fallback = [...answered, ...ranked.filter(k => !answered.includes(k) && anyone(k) >= q.checkSquadMin), ...ranked.filter(k => !answered.includes(k))];
+  const squadPart = shuffle(s.rng, answered.length >= 2 ? answered : [...new Set(fallback)].slice(0, 2)).slice(0, q.checkSquadDeal);
+  // E-0043 r8b: the rest are only skills someone on the roster answers, so every check is one the player can answer by bringing
+  // that merc (E-0042: the random fill named skills nobody held, 5% checks at 48–84 g each, a recurring tax); none: squad skills only
+  const others = ranked.filter(k => !squadPart.includes(k));
+  const rest = shuffle(s.rng, others.filter(k => anyone(k) >= q.checkSquadMin)).slice(0, Math.max(0, q.checkSkillDeal - squadPart.length));
   return { squadPart, rest, best };
 }
 
@@ -203,10 +207,12 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     nodes.push({ kind: 'fight', foes, boss: i === len.fights - 1, gold: 0, drop: null });
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) {
       const amount = Math.round(budget * q.checkReward), skill = nextSkill();
+      // E-0043 r8b: a failed check costs a fair stake, P.quest.checkStake of what a pass adds (E-0042: an even ±10% made every
+      // unanswered check a third of a medium's gold)
       // quests.md Open details: pass grows the reward, fail shrinks it, or on medium and hard, rarely, fails the quest; r5: only
       // a check the board's squad passes at least gateMinChance (D-0305: a check that can fail the quest is answerable)
       const gate = difficulty !== 'easy' && chance(r, q.checkFailChance) && cd.best(skill) >= q.gateMinChance;
-      const fail: CheckOutcome = gate ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount };
+      const fail: CheckOutcome = gate ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount: Math.round(amount * q.checkStake) };
       nodes.push({ kind: 'check', skill, pass: { kind: 'grow', amount }, fail, drop: null });
     }
   }

@@ -8,6 +8,7 @@ import { P, choices, newGame, step } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick } from './policy';
 import { applySets, bench } from './bench';
+import { calib, curve } from './calib';
 import { eventLine, renderScreen } from './screen';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
@@ -19,7 +20,10 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2)
+       cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
+       cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
+       cli retreat [second]                  retreat from the run; with a second, the next fight plays up to it and the squad leaves there (D-0326)
        cli target <building> <good> <n|off>  make a ticked good until n in stock (D-0324; quote a building name with spaces)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
@@ -84,7 +88,7 @@ async function main(): Promise<void> {
   FULL_FIGHTS = flags.fights === 'full';
   // a closed pipe (`| head`) ends the run quietly; the save is written before anything prints
   process.stdout.on('error', e => { if ((e as NodeJS.ErrnoException).code === 'EPIPE') process.exit(0); throw e; });
-  if (!['bench', 'ailog', 'prompts'].includes(cmd)) AI = aiOptions(flags.ai); // the bench always runs offline (D-0323)
+  if (!['bench', 'calib', 'curve', 'ailog', 'prompts'].includes(cmd)) AI = aiOptions(flags.ai); // the bench always runs offline (D-0323)
   const path = flags.save ? resolve(process.cwd(), flags.save) : DEFAULT_SAVE;
   let s: GameState;
   switch (cmd) {
@@ -128,10 +132,26 @@ async function main(): Promise<void> {
     case 'bench':
       bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1));
       return;
+    case 'curve':
+      curve(Number(flags.seeds ?? 3), Number(flags.weeks ?? 120), { every: Number(flags.every ?? 2), from: Number(flags.from ?? 1), set: flags.set });
+      return;
+    case 'calib':
+      calib(Number(flags.seeds ?? 3), Number(flags.weeks ?? 60), { every: Number(flags.every ?? 3), runs: Number(flags.runs ?? 40), nodeRuns: Number(flags['node-runs'] ?? 6), from: Number(flags.from ?? 1), set: flags.set });
+      return;
     case 'theme': { // D-0303: free text, outside choices (text parity with the GUI's theme box)
       s = load(path);
       const [building, ...words] = rest;
       const r = step(s, { t: 'theme', building: building ?? '', text: words.join(' ') });
+      for (const e of r.events) printEvent(e);
+      s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, choices(s)));
+      return;
+    }
+    case 'retreat': { // D-0326: a Retreat pressed mid-fight, at a chosen second (text parity with the GUI's Retreat button)
+      s = load(path);
+      const r = step(s, { t: 'retreat', ...(rest[0] != null ? { at: Number(rest[0]) } : {}) });
+      console.log(`> retreat${rest[0] != null ? ` at ${rest[0]}s` : ''}`);
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

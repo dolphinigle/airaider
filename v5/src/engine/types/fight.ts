@@ -41,7 +41,7 @@ export interface FightInput {
   weak: DamageType | null;
   resist: DamageType | null;
   immune: boolean;
-  retreatAt?: number;      // seconds: the GUI's Retreat press mid-fight (the text UI retreats between nodes)
+  retreatAt?: number;      // seconds: a Retreat pressed mid-fight cuts it here (D-0326; both UIs: the retreat command's `at`)
 }
 
 export type FightOutcome = 'win' | 'wipe' | 'stall' | 'retreat';
@@ -62,8 +62,12 @@ export interface FightResult {
  */
 export interface FightEstimate { power: number; foePower: number; ratio: number; win: number; seconds: number; hpLost: number; note: string }
 
-/** A quest's estimate: each fight in order with HP carried (downed mercs back at 1 HP), and the chance to clear them all. */
-export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; note: string }
+/**
+ * A quest's odds (E-0043 round 8a: the real fight played out, HP carried, downed mercs back at 1 HP, D-0324's heal, the 4th
+ * injury kills): win = the share of runs that clear every fight; fights = each fight's odds given the run reached it;
+ * downs = injuries a run on average; hurt = the share of runs where someone goes down; dies = the share where someone dies.
+ */
+export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string }
 
 export type FightEvent =
   | { t: 'hit'; at: number; from: string; to: string; ability?: string; amount: number; hp: number; crit?: boolean; dodged?: boolean; thorns?: boolean; text: string }

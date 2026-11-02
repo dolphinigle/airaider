@@ -352,13 +352,15 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(ms[1]!.morale).toBe(P.morale.foodPenalty);
     expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ);
   });
-  it('shortage: a good the stock can\'t cover for everyone is served to nobody (base.md Open details)', () => {
+  it('shortage: a good the stock can\'t cover for everyone is shared out, each item counting for its part (base.md Open details, E-0043 r8b)', () => {
     const { s, ms } = fed();
-    s.stock.vegetables = 0.1;
+    const full = ms.length * P.morale.basketQ;
+    s.stock.vegetables = full / 2;
     const ev = week(s);
-    expect(ev.some(e => e.t === 'shortage' && e.good === 'vegetables')).toBe(true);
-    expect(s.stock.vegetables).toBeCloseTo(0.1);
-    for (const m of ms) expect(m.needs.Food ?? 0).toBe(0);
+    expect(ev.some(e => e.t === 'shortage' && e.good === 'vegetables' && /50%/.test(e.text))).toBe(true);
+    expect(s.stock.vegetables).toBeCloseTo(0);
+    const service = buildingOutput(s, 'Mess Hall') * P.morale.servicePerWp;
+    for (const m of ms) expect(m.needs.Food).toBeCloseTo(P.morale.itemPoints[0]! * 0.5 + service, 1);
   });
   it('B26: captives have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);

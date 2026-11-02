@@ -14,7 +14,7 @@ import {
   slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
-import { needItems, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
+import { needItems, needServing, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -87,6 +87,53 @@ export function unstaffedNeeds(s: GameState): { need: string; building: string }
     if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
     return b.jobs.some(j => j.workers.some(w => !away.has(w))) ? [] : [{ need, building }];
   });
+}
+
+/**
+ * The line both UIs show when a met Stranger has no room or cell (E-0043 playtest r9: "buy a cell (cells)" showed when every
+ * cell of the tier stood, and the cells screen offered none; the next step is the tier that opens one).
+ */
+export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
+  const name = kind === 'room' ? 'Dormitory' : 'Captive Quarters', b = s.base.buildings[name];
+  const n = b ? treeOf(name).find(x => x.kind === 'room') : undefined;
+  const blocked = b && n ? nodeState(s, b, n).blocked : null;
+  const tier = blocked?.match(/^opens at T(\d)/)?.[1];
+  const step = !b ? `build the ${name}` : tier ? `the next ${kind} opens at ${name} Tier ${tier}` : blocked === 'maxed' ? `every ${kind} is built` : `buy a ${kind} at the ${name}`;
+  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell the captive (Unknowns).`;
+}
+
+/** Where Terror comes from (D-0299: a captive's Terror is its dread scores; at 0 it caps the captive at Lv 2): each dread, its
+ *  core building, and whether that stands and serves now. The cells screens say so (E-0042: 7 captives sat at Terror 0 all game
+ *  with nothing on screen naming the Captives' Yard). */
+export function dreadStatus(s: GameState): { dread: string; building: string; built: boolean; serving: boolean }[] {
+  return Object.entries(NEED_OF).filter(([, n]) => (DREADS as readonly string[]).includes(n)).map(([building, dread]) => ({
+    dread, building, built: !!s.base.buildings[building], serving: needServing(s, dread),
+  }));
+}
+
+/**
+ * What sending `squad` costs at home this week (E-0043 r8b; E-0042: fighters who also hold need Jobs swung Morale 4–9 points a
+ * week with no word on the board): the needs left with nobody home, each with the Morale every merc loses (its score last
+ * week, plus the Food penalty), and the Prestige held next week falls by (Prestige buildings left unstaffed, D-0300). Jobs
+ * are standing (D-0320): the squad's slots idle, so the player plans who goes and who serves.
+ */
+export function awayCost(s: GameState, squad: string[]): { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } {
+  const gone = new Set(squad), ms = s.roster.mercs;
+  const needs = Object.entries(NEED_OF).flatMap(([building, need]) => {
+    const b = s.base.buildings[building];
+    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
+    const workers = b.jobs.flatMap(j => j.workers);
+    if (!workers.some(w => gone.has(w)) || workers.some(w => !gone.has(w))) return [];
+    const loss = ms.length ? ms.reduce((a, m) => a + (m.needs[need] ?? 0) + (need === 'Food' && (m.needs.Food ?? 0) > 0 ? -P.morale.foodPenalty : 0), 0) / ms.length : 0;
+    const morale = Math.round(loss * 10) / 10;
+    // E-0043 playtest r9: a need left unserved last week too scored 0, so the note read "Morale about −0 each", as if leaving it
+    // cost nothing; it says the need stays out instead. One string for both UIs.
+    const text = morale > 0 ? `${need} unserved, nobody home at the ${building}: Morale about −${morale} each`
+      : `${need} unserved again, nobody home at the ${building}: Morale stays without it`;
+    return [{ need, building, morale, text }];
+  });
+  const held = (away: string[]): number => Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0);
+  return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 };
 }
 
 /**

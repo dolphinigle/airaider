@@ -2,7 +2,7 @@
 // choice: pick a card (selectQuest), tick a merc (squad add/remove/up), Fill, Skip, Confirm. Odds and check goers are the engine's
 // estimate (estimateQuest, checkPreview); the GUI only shows them.
 
-import type { Drop, GameState, Merc, Quest } from '../../engine/types';
+import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
@@ -44,6 +44,7 @@ function QuestCard({ s, q, picked, onPick }: { s: GameState; q: Quest; picked: b
       <div className="kv"><span>Drops</span><span className="drops">{drops.length ? drops.map((d, i) => <span key={i}>{dropLine(d)}</span>) : <span className="note">none</span>}</span></div>
       <div className="kv"><span>Gold</span><span className="mono">🪙 {questGold(q)} <span className="note">· budget {q.budget}</span></span></div>
       <div className="kv odds" title={`per fight ${est.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`}><span>Odds{who ? ` (${who})` : ''}</span><span className={`mono ${est.win >= 0.8 ? 'good' : est.win >= 0.5 ? 'mid' : 'bad'}`}>{pct(est.win)}</span></div>
+      {est.hurt >= 0.05 && <div className="kv" title={est.note}><span>Injuries</span><span className="mono bad">🩹 someone goes down in {pct(est.hurt)} of runs · about {est.downs} a run{est.dies >= 0.01 ? ` · ☠ ${pct(est.dies)}` : ''}</span></div>}
       {q.targeted && <span className="chip gold">War Room target</span>}
     </button>
   );
@@ -102,6 +103,7 @@ export function Board({ s, cs, send }: ScreenProps) {
             <div className="row">{checks.map((c, i) => <span key={i} className={`chip${c.chance < 0.5 ? ' warn' : ' ok'}`}>{SKILL_ICON[c.skill]} {c.skill}: {c.name} at {c.level} · {pct(c.chance)}{c.failsQuest ? ' · fail ends it' : ''}</span>)}</div>
           )}
           {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : ''}</p>}
+          {ok && <SendCost ok={ok} />}
           <div className="row end">
             <ChoiceBtn c={skip} send={send}>Skip this week</ChoiceBtn>
             <ChoiceBtn c={ok} send={send} kind="go" why={`Pick ${sel.size - plan.squad.length} more`}>{ok ? `Confirm · about 🪙 ${String(ok.preview?.gold ?? '')} → base` : undefined}</ChoiceBtn>
@@ -124,4 +126,15 @@ function LevelUps({ cs, send }: Pick<ScreenProps, 'cs' | 'send'>) {
   const lv = cs.filter(c => c.cmd.t === 'levelUp');
   if (!lv.length) return null;
   return <div className="box"><h3>Level-ups ready</h3><div className="row">{lv.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" />)}</div></div>;
+}
+
+/** What Send leaves behind (the engine's Send preview, E-0043 r8b): the brink, needs with nobody home, Prestige held lost. */
+function SendCost({ ok }: { ok: Choice }) {
+  const p = ok.preview as { brink?: string[]; away?: { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } } | undefined;
+  const chips = [
+    ...(p?.brink ?? []).map(n => `☠ the next injury kills ${n}`),
+    ...(p?.away?.needs ?? []).map(n => n.text),
+    ...(p?.away?.prestige ? [`Prestige held −${p.away.prestige} next week`] : []),
+  ];
+  return chips.length ? <div className="row">{chips.map((c, i) => <span key={i} className="chip warn">{c}</span>)}</div> : null;
 }

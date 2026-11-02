@@ -63,7 +63,9 @@ export const P = {
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
       Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
-      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, Market: 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2,
+      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2,
+      // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
+      // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
     dormRooms: [4, 8, 12, 16, 20], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (E-0039 r1: was 6/10/14/18; hands walled every need)
     cells: [2, 4, 8, 12, 16], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (E-0039 r1: was 3/6/9/12)
@@ -113,6 +115,7 @@ export const P = {
     workXp: 10,              // balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 20,           // balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
+    traineeSkillXp: 20,      // E-0043 r8b: a merc Trainee's skill XP a week in each battle skill, × the output (two fights' worth at output 1)
     questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     intXp: 0.01,             // balance.md / D-0298: INT ±1% merc XP a point from 10
@@ -192,7 +195,9 @@ export const P = {
     // E-0039 r7: the foes' HP and damage × this by difficulty, a part level (a level is 1.2 on each; board.ts, the auto-player's
     // board squad's estimate, weeks 20–120, 4 seeds: at + 1 medium read 98% and hard 92% at the median, at + 2 81% and 10%;
     // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
-    difficultyThreat: { easy: 1, medium: 1.18, hard: 1.08 } as Record<string, number>,
+    // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
+    // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
+    difficultyThreat: { easy: 1, medium: 1.1, hard: 1 } as Record<string, number>,
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
@@ -216,7 +221,9 @@ export const P = {
     checkAt: 0.7,
     checkSlope: 0.65,
     checkClamp: [0.05, 0.95],
-    checkReward: 0.1,        // quests.md Open details: ±10% of budget as gold
+    checkReward: 0.1,        // quests.md Open details: a pass adds 10% of the budget as gold
+    checkStake: 0.5,         // E-0043 r8b (Claude's reading): a failed check's cut is this × a pass's gain (5% of the budget), a fair
+                             //   stake for a check the squad can't answer (E-0042: ±10% made every 5% check cost 48–84 g, a third of a medium's gold)
     checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
@@ -253,6 +260,8 @@ export const P = {
     dt: 0.1,                 // combat.md Open details sketch: fixed time step (s)
     queueGap: 0.5,           // combat.md Open details sketch: a queued ability fires 0.5 s after the one before
     stallSeconds: 180,       // combat.md Open details sketch: a fight still running at 180 s ends as a Retreat
+    formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
+                             //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
     weak: 0.15, weakPlus: 0.3, strength: 0.15, // D-0296
@@ -327,6 +336,10 @@ export const P = {
     // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
     // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
     modThreat: { Swarm: 1.18, 'Single target': 0.95, Evasive: 1, Thorns: 1, Regenerating: 0.9 } as Record<string, number>,
+    // E-0043 r8a: the shown odds (board, run screen, auto-player) play the real fight out this many times with HP carried
+    // (fight/index.ts playOut; local seeds, never s.rng), stopping at the first count (or half the runs) when every run so far won or every
+    // one lost; the analytic estimate below under-read a fight's HP cost 1.3–2.3× (E-0042) and its bins sat up to 20 points off
+    oddsRuns: 64, oddsFirstRuns: 24,
     healAfterFight: 0.15,    // D-0324: after each fight in a run, each merc in the squad heals 15% of max HP (designer's sketch); injuries stay
     estimateCarry: 1.1,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59). r6: 1.3 → 1.1 with D-0324's heal (hard +1 est 0.67 / sim 0.68, medium 0.89 / 0.86)
     // E-0039 r4: measured (calib.ts, real squads from auto-player games, sim ÷ estimate): [fight length, foe damage a second],

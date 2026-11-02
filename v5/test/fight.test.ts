@@ -1,5 +1,5 @@
 // Fight checklist tests: docs/design/combat.md "Build checklist" (C1–C30), plus Power and the estimate.
-import { describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { estimateFight, estimateQuest, fightMerc, makeFoes, power, runFight, SPECS, worthOf } from '../src/engine/fight';
 import { maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
@@ -7,6 +7,11 @@ import { ABILITIES, ABILITY_DATA, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, 
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
 import type { FightEvent, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
+
+// the mechanics tests read exact foe hits: the foes' form roll (E-0043 r8b) is off here, and tested on its own below
+const FORM = P.fight.formSpread;
+beforeAll(() => { P.fight.formSpread = 0; });
+afterAll(() => { P.fight.formSpread = FORM; });
 
 // ------------------------------------------------------------ helpers: a bare merc (Lv 1 base damage 10, no crit) and foes
 
@@ -538,5 +543,24 @@ describe('Power and the estimate', () => {
     const t0 = performance.now();
     for (let k = 0; k < 1000; k++) run(i, k);
     expect(performance.now() - t0).toBeLessThan(5000);
+  });
+});
+
+describe('E-0043 r8b: the foes\' form', () => {
+  it('scales every foe hit of one fight by one factor within the spread, and varies from fight to fight', () => {
+    P.fight.formSpread = 0.3;
+    try {
+      const firsts = new Set<number>();
+      for (let seed = 1; seed <= 40; seed++) {
+        const r = run(fin([fm('a', [], { hp: 1e6, maxHp: 1e6 })], [foe('x', 1e6, 10), foe('y', 1e6, 10)], {}), seed);
+        const taken = r.events.filter((e): e is Hit => e.t === 'hit' && e.to === 'a').map(h => h.amount);
+        expect(taken.length).toBeGreaterThan(5);
+        for (const h of taken) expect(h).toBeCloseTo(taken[0]!, 1); // one factor a fight, every foe
+        const f = taken[0]! / 10, w = Math.exp(0.3 * Math.sqrt(3));
+        expect(f).toBeGreaterThanOrEqual(1 / w - 0.01); expect(f).toBeLessThanOrEqual(w + 0.01);
+        firsts.add(Math.round(f * 100));
+      }
+      expect(firsts.size).toBeGreaterThan(20);
+    } finally { P.fight.formSpread = 0; }
   });
 });

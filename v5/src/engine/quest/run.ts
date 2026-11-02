@@ -78,15 +78,18 @@ function shrink(run: Run, amount: number): number {
   return amount - left;
 }
 
-/** A fight node: HP carries; 0 HP = out, 1 injury, back at 1 HP next fight; the 4th injury kills (D-0305; roster's injure). */
-function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
+/**
+ * A fight node: HP carries; 0 HP = out, 1 injury, back at 1 HP next fight; the 4th injury kills (D-0305; roster's injure).
+ * retreatAt (D-0326): a Retreat pressed mid-fight cuts it at that second; what was taken before stands, the fight is not cleared.
+ */
+function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreatAt?: number): void {
   const node = run.quest.nodes[idx]!, q = run.quest;
   if (node.kind !== 'fight') return;
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
   const res = runFight({
     level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune,
-    mercs: alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes: makeFoes(q, idx, s.rng),
+    mercs: alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes: makeFoes(q, idx, s.rng), retreatAt,
   }, s.rng);
   ev.push(...res.events);
   for (const m of res.mercs) {
@@ -114,6 +117,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     bankDrop(run, node.drop, ev);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';
+  } else if (res.outcome === 'retreat') {
+    run.result = 'retreat'; // D-0326: the cut fight counts as not cleared
+    run.log.push(`Fight ${idx + 1} cut at ${res.seconds}s: the squad retreats.`);
   } else {
     run.result = 'retreat'; // combat.md: a stalled fight ends as a Retreat
     run.log.push(`Fight ${idx + 1} stalls: the squad pulls back.`);
@@ -140,14 +146,17 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (!run.result) bankDrop(run, node.drop, ev);
 }
 
-/** Play the next node; the run resolves on its own (D-0305). Sets run.result when the line ends, the squad wipes or a check fails it. */
-export function advanceRun(s: GameState, ev: GameEvent[]): void {
+/**
+ * Play the next node; the run resolves on its own (D-0305). Sets run.result when the line ends, the squad wipes or a check
+ * fails it. retreatAt (D-0326): a fight node is cut at that second if it still runs then.
+ */
+export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): void {
   const run = s.quest.run;
   if (!run || run.result) return;
   const node = run.quest.nodes[run.at]!, idx = run.at;
   ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
   aiLine(run, ev, 'line', idx);
-  if (node.kind === 'fight') playFight(s, run, idx, ev);
+  if (node.kind === 'fight') playFight(s, run, idx, ev, retreatAt);
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
@@ -164,10 +173,18 @@ function endLine(run: Run, ev: GameEvent[]): void {
   ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });
 }
 
-/** D-0305: Retreat, any time, never asked: keeps the drops found and the gold banked for the fights cleared. */
-export function retreatRun(s: GameState, ev: GameEvent[]): void {
+/**
+ * D-0305: Retreat, any time, never asked: keeps the drops found and the gold banked for the fights cleared. D-0326: with
+ * `at`, a Retreat pressed while the next fight plays: that fight plays up to the second and the squad leaves there (a fight
+ * over before it stands as fought, and the squad leaves after it; a boss won before it clears the quest).
+ */
+export function retreatRun(s: GameState, ev: GameEvent[], at?: number): void {
   const run = s.quest.run;
   if (!run || run.result) return;
+  if (at !== undefined && run.quest.nodes[run.at]?.kind === 'fight') {
+    advanceRun(s, ev, at);
+    if (run.result) return;
+  }
   run.result = 'retreat';
   run.log.push('The squad retreats.');
   endLine(run, ev);

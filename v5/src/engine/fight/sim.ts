@@ -37,10 +37,11 @@ const ts = (t: number): string => `${t.toFixed(1)}s`;
 
 /**
  * Run one fight to its end: one side down (D-0315), the stall limit (a Retreat, combat.md Open details), or input.retreatAt
- * (the GUI's Retreat press, D-0305). No other input reaches it (checklist 1).
+ * (a Retreat pressed mid-fight cuts it at that second, D-0326). No other input reaches it (checklist 1).
  */
-export function runFight(input: FightInput, rng: RngState): FightResult {
-  const F = P.fight, dt = F.dt, events: FightEvent[] = [];
+export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boolean } = {}): FightResult {
+  // quiet (E-0043 r8a): no hit, heal or token events, for the odds' sims; the fight itself plays the same
+  const F = P.fight, dt = F.dt, events: FightEvent[] = [], quiet = !!opts.quiet;
   const mods = new Set(input.mods);
   const mercs: MercRt[] = input.mercs.map(m => {
     const specs = m.abilities.map(a => specOf(a.id));
@@ -50,11 +51,16 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
       specs, flags: m.abilities.map((a, i) => modFlags(a, specs[i]!)), fired: m.abilities.map(() => false),
     };
   });
+  // combat.md Open details "Form" (Claude's reading, E-0043 r8b): the foes' form this fight, a factor on every foe hit drawn
+  // log-uniform with spread P.fight.formSpread, so a fight near the squad's strength is a real gamble rather than 4% or 96%
+  // (the round-8a odds sat at the two ends: medium and hard a coin per quest, never in between)
+  const form = Math.exp(F.formSpread * Math.sqrt(3) * (2 * float(rng) - 1));
   // D-0315: each foe's first timer starts at a random offset, so its first hit lands within one timer, then on its timer
-  const foes: FoeRt[] = input.foes.map(f => ({ f, hp: f.hp, out: f.hp <= 0, next: f.timer * (1 - float(rng)), debuff: 0, noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }));
+  const foes: FoeRt[] = input.foes.map(f => ({ f: form === 1 ? f : { ...f, hit: f.hit * form }, hp: f.hp, out: f.hp <= 0, next: f.timer * (1 - float(rng)), debuff: 0, noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }));
   const lone = foes.length === 1; // combat.md Open details: Focused counts only in fights that started with one foe
-  const livingFoes = (): FoeRt[] => foes.filter(f => !f.out);
-  const livingMercs = (): MercRt[] => mercs.filter(u => !u.out);
+  const up = (x: { out: boolean }): boolean => !x.out; // one predicate for every filter (the sim's hot path)
+  const livingFoes = (): FoeRt[] => foes.filter(up);
+  const livingMercs = (): MercRt[] => mercs.filter(up);
 
   const typeMult = (type: string): number =>
     type === input.weak ? F.typeWeak : type === input.resist ? (input.immune ? F.typeImmune : F.typeResist) : 1; // D-0295, D-0315
@@ -65,21 +71,21 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
     if (fo.shield && !sure && note !== 'cleave') { dmg *= 1 - F.evasiveCut; fo.shield = false; cut = true; } // D-0295: the next hit −75%
     fo.hp -= dmg;
     const tm = typeMult(a.damageType);
-    const tags = [tm !== 1 ? `${a.damageType} ×${tm}` : a.damageType !== 'Physical' ? a.damageType : '', crit ? 'crit' : '', cut ? `evasive −${Math.round(F.evasiveCut * 100)}%` : '', note].filter(Boolean);
-    events.push({
+    const tags = quiet ? [] : [tm !== 1 ? `${a.damageType} ×${tm}` : a.damageType !== 'Physical' ? a.damageType : '', crit ? 'crit' : '', cut ? `evasive −${Math.round(F.evasiveCut * 100)}%` : '', note].filter(Boolean);
+    quiet || events.push({
       t: 'hit', at: r1(t), from: u.m.id, to: fo.f.id, ability: a.name, amount: r1(dmg), hp: Math.max(0, Math.round(fo.hp)), crit: crit || undefined,
       text: `${ts(t)} ${u.m.name} · ${a.name} → ${fo.f.name} ${num(dmg)}${tags.length ? ` (${tags.join(', ')})` : ''} [${Math.max(0, Math.round(fo.hp))}/${fo.f.maxHp}]`,
     });
-    if (fo.hp <= EPS) { fo.out = true; fo.hp = 0; events.push({ t: 'down', at: r1(t), unit: fo.f.id, side: 'foe', text: `${ts(t)} ${fo.f.name} falls.` }); }
+    if (fo.hp <= EPS) { fo.out = true; fo.hp = 0; quiet || events.push({ t: 'down', at: r1(t), unit: fo.f.id, side: 'foe', text: `${ts(t)} ${fo.f.name} falls.` }); }
     return dmg;
   }
 
   function hurtMerc(t: number, u: MercRt, from: string, dmg: number, extra: Partial<Extract<FightEvent, { t: 'hit' }>>, label: string): void {
     u.hp -= dmg;
-    events.push({ t: 'hit', at: r1(t), from, to: u.m.id, amount: r1(dmg), hp: Math.max(0, Math.round(u.hp)), ...extra, text: `${ts(t)} ${label} ${num(dmg)} [${Math.max(0, Math.round(u.hp))}/${u.m.maxHp}]` });
+    quiet || events.push({ t: 'hit', at: r1(t), from, to: u.m.id, amount: r1(dmg), hp: Math.max(0, Math.round(u.hp)), ...extra, text: `${ts(t)} ${label} ${num(dmg)} [${Math.max(0, Math.round(u.hp))}/${u.m.maxHp}]` });
     if (u.hp <= EPS) { // D-0305: 0 HP is out of the fight (the quest adds the injury)
       u.hp = 0; u.out = true; u.downed = true;
-      events.push({ t: 'down', at: r1(t), unit: u.m.id, side: 'merc', text: `${ts(t)} ${u.m.name} is down.` });
+      quiet || events.push({ t: 'down', at: r1(t), unit: u.m.id, side: 'merc', text: `${ts(t)} ${u.m.name} is down.` });
     }
   }
 
@@ -91,16 +97,25 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
 
   function giveToken(t: number, kind: 'weak' | 'weak+' | 'noHeal', fo: FoeRt): void {
     if (fo.out) return;
-    if (kind === 'noHeal') { fo.noHealUntil = Math.max(fo.noHealUntil, t + F.noHealSeconds); events.push({ t: 'token', at: r1(t), unit: fo.f.id, token: 'noHeal', text: `${ts(t)} ${fo.f.name} can't heal for ${F.noHealSeconds}s.` }); return; }
+    if (kind === 'noHeal') { fo.noHealUntil = Math.max(fo.noHealUntil, t + F.noHealSeconds); quiet || events.push({ t: 'token', at: r1(t), unit: fo.f.id, token: 'noHeal', text: `${ts(t)} ${fo.f.name} can't heal for ${F.noHealSeconds}s.` }); return; }
     const lvl = kind === 'weak+' ? 2 : 1;
     if (lvl < fo.debuff) return; // combat.md Open details: one debuff a unit, the stronger stays
     fo.debuff = lvl as 1 | 2;
-    events.push({ t: 'token', at: r1(t), unit: fo.f.id, token: kind, text: `${ts(t)} ${fo.f.name} is ${kind === 'weak+' ? 'Weak+' : 'Weak'}.` });
+    quiet || events.push({ t: 'token', at: r1(t), unit: fo.f.id, token: kind, text: `${ts(t)} ${fo.f.name} is ${kind === 'weak+' ? 'Weak+' : 'Weak'}.` });
   }
   function giveStrength(t: number, u: MercRt): void {
     if (u.out) return;
     u.strength = true; // one Strength a unit at a time
-    events.push({ t: 'token', at: r1(t), unit: u.m.id, token: 'strength', text: `${ts(t)} ${u.m.name} gains Strength.` });
+    quiet || events.push({ t: 'token', at: r1(t), unit: u.m.id, token: 'strength', text: `${ts(t)} ${u.m.name} gains Strength.` });
+  }
+
+  // one use's hit foes and damage dealt (fire's scratch: no closure a use, the sim's hot path)
+  const hitFoes: FoeRt[] = [];
+  let dealt = 0;
+  function strike(t: number, u: MercRt, a: FightAbility, fl: ModFlags, mult: number, fo: FoeRt, raw: number, crit: boolean): void {
+    const boss = fl.slayer && fo.f.boss ? F.mods.slayer : 0;
+    dealt += hurtFoe(t, u, a, fo, raw * (mult + boss), fl.sure, crit);
+    hitFoes.push(fo);
   }
 
   /** One use of an ability (D-0293, D-0296, D-0306): one hit on its target(s), Random Hits several hits at random foes. */
@@ -115,36 +130,27 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
     let str = u.strength; // D-0296: Strength works on the holder's next hit, then is spent (Random Hits: the first hit)
     u.strength = false;
     const critP = u.m.crit + fl.keen;
-    const hitFoes: FoeRt[] = [];
-    let dealt = 0;
-    const strike = (fo: FoeRt, raw: number, crit: boolean, note = ''): void => {
-      const boss = fl.slayer && fo.f.boss ? M.slayer : 0;
-      dealt += hurtFoe(t, u, a, fo, raw * (mult + boss), fl.sure, crit, note);
-      hitFoes.push(fo);
-    };
-    const strengthNow = (): number => (str ? (str = false, 1 + F.strength) : 1);
+    hitFoes.length = 0; dealt = 0;
     if (spec.shape === 'random') {
       const n = spec.hits ?? 1;
       for (let h = 0; h < n && !u.out; h++) {
         const live = livingFoes();
         if (!live.length) break;
-        const fo = live[int(rng, 0, live.length - 1)]!, crit = chance(rng, critP), raw = (a.hit / n) * strengthNow() * (crit ? F.critMult : 1);
-        strike(fo, raw, crit);
+        const fo = live[int(rng, 0, live.length - 1)]!, crit = chance(rng, critP), raw = (a.hit / n) * (str ? (str = false, 1 + F.strength) : 1) * (crit ? F.critMult : 1);
+        strike(t, u, a, fl, mult, fo, raw, crit);
         if (fl.cleave) for (const o of livingFoes()) if (o !== fo) dealt += hurtFoe(t, u, a, o, raw * mult * fl.cleave, fl.sure, false, 'cleave'); // D-0294: 10% of the hit
         thorns(t, u, fl, fo);
       }
     } else {
       const live = livingFoes();
       if (!live.length) return;
-      const crit = chance(rng, critP), base = a.hit * strengthNow() * (crit ? F.critMult : 1);
+      const crit = chance(rng, critP), base = a.hit * (str ? 1 + F.strength : 1) * (crit ? F.critMult : 1);
       const main = spec.shape === 'back' ? live[live.length - 1]! : live[0]!;
-      const targets: [FoeRt, number][] =
-        spec.shape === 'all' ? live.map(fo => [fo, 1])
-        : spec.shape === 'two' ? live.slice(0, 2).map(fo => [fo, 1])
-        : spec.shape === 'splash' ? live.map((fo, k) => [fo, k === 0 ? 1 : (spec.splash ?? 0) / pct])
-        : [[main, 1]];
-      for (const [fo, share] of targets) strike(fo, base * share, crit);
-      if (fl.cleave) for (const o of livingFoes()) if (!targets.some(([fo]) => fo === o)) dealt += hurtFoe(t, u, a, o, base * mult * fl.cleave, fl.sure, false, 'cleave'); // D-0294: 10% of the hit to every other foe
+      // the targets: every foe (all), the front two, the front plus a splash share on the rest, else the one in reach
+      const many = spec.shape === 'all' || spec.shape === 'splash' ? live.length : spec.shape === 'two' ? Math.min(2, live.length) : 0;
+      if (many) for (let k = 0; k < many; k++) strike(t, u, a, fl, mult, live[k]!, base * (spec.shape === 'splash' && k > 0 ? (spec.splash ?? 0) / pct : 1), crit);
+      else strike(t, u, a, fl, mult, main, base, crit);
+      if (fl.cleave) for (const o of livingFoes()) if (hitFoes.indexOf(o) < 0) dealt += hurtFoe(t, u, a, o, base * mult * fl.cleave, fl.sure, false, 'cleave'); // D-0294: 10% of the hit to every other foe
       thorns(t, u, fl, main); // one hit per use: one thorn
     }
     // tokens and no-heal, after the hit (D-0296)
@@ -160,27 +166,40 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
     if (fl.wounding) for (const fo of hitFoes) giveToken(t, 'noHeal', fo);
     if (fl.leech && dealt > 0 && !u.out) { // D-0294: heals 10% of the damage dealt
       const heal = Math.min(u.m.maxHp - u.hp, dealt * fl.leech);
-      if (heal > 0) { u.hp += heal; events.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(heal), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} leeches ${Math.round(heal)}.` }); }
+      if (heal > 0) { u.hp += heal; quiet || events.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(heal), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} leeches ${Math.round(heal)}.` }); }
     }
   }
 
   /** D-0315: a foe's one timed attack on the front merc, untyped; dodge rolled; Weak cuts it; defensive passives cut it. */
   function attack(t: number, fo: FoeRt): void {
-    const u = mercs.find(x => !x.out);
+    let u: MercRt | undefined;
+    for (const x of mercs) if (!x.out) { u = x; break; }
     if (!u) return;
     let dmg = fo.f.hit;
     if (fo.debuff) { dmg *= 1 - (fo.debuff === 2 ? F.weakPlus : F.weak); fo.debuff = 0; }
     if (chance(rng, u.m.dodge)) {
-      events.push({ t: 'hit', at: r1(t), from: fo.f.id, to: u.m.id, amount: 0, hp: Math.round(u.hp), dodged: true, text: `${ts(t)} ${fo.f.name} → ${u.m.name}: dodged.` });
+      quiet || events.push({ t: 'hit', at: r1(t), from: fo.f.id, to: u.m.id, amount: 0, hp: Math.round(u.hp), dodged: true, text: `${ts(t)} ${fo.f.name} → ${u.m.name}: dodged.` });
       return;
     }
-    hurtMerc(t, u, fo.f.id, dmg * u.m.damageTaken, {}, `${fo.f.name} → ${u.m.name}`);
+    hurtMerc(t, u, fo.f.id, dmg * u.m.damageTaken, {}, quiet ? '' : `${fo.f.name} → ${u.m.name}`);
   }
 
   let outcome: FightOutcome | null = null, t = 0;
   const ticks = Math.ceil(F.stallSeconds / dt), perSec = Math.round(1 / dt), renew = Math.round(F.evasiveEvery / dt);
   if (!livingFoes().length) outcome = 'win';
   else if (!livingMercs().length) outcome = 'wipe';
+  // E-0043 r8a (speed only): with no foe regenerating, a tick where no merc can fire and no foe attacks changes nothing, so
+  // the loop jumps to a tick or two before the next one that can (Evasive's renewal and a Retreat second included)
+  const skip = !mods.has('Regenerating');
+  const quietUntil = (k: number): number => {
+    let x = Infinity;
+    for (const u of mercs) if (!u.out) { let r = Infinity; for (const v of u.ready) if (v < r) r = v; x = Math.min(x, Math.max(u.next, r)); }
+    for (const fo of foes) if (!fo.out) x = Math.min(x, fo.next);
+    let next = Math.max(k + 1, Math.floor((x - EPS) / dt) - 1);
+    if (mods.has('Evasive')) next = Math.min(next, (Math.floor(k / renew) + 1) * renew);
+    if (input.retreatAt !== undefined) next = Math.min(next, Math.max(k + 1, Math.floor(input.retreatAt / dt) - 1));
+    return Math.min(next, ticks + 1);
+  };
   for (let k = 1; k <= ticks && !outcome; k++) {
     t = k * dt;
     if (input.retreatAt !== undefined && t >= input.retreatAt - EPS) { outcome = 'retreat'; break; }
@@ -190,7 +209,7 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
       const heal = Math.min(fo.f.maxHp - fo.hp, F.regenPerSec * fo.f.maxHp * dt);
       fo.hp += heal; fo.healAcc += heal;
       if (k % perSec === 0 && fo.healAcc >= 0.5) {
-        events.push({ t: 'heal', at: r1(t), unit: fo.f.id, amount: Math.round(fo.healAcc), hp: Math.round(fo.hp), text: `${ts(t)} ${fo.f.name} regenerates ${Math.round(fo.healAcc)}.` });
+        quiet || events.push({ t: 'heal', at: r1(t), unit: fo.f.id, amount: Math.round(fo.healAcc), hp: Math.round(fo.hp), text: `${ts(t)} ${fo.f.name} regenerates ${Math.round(fo.healAcc)}.` });
         fo.healAcc = 0;
       }
     }
@@ -213,8 +232,9 @@ export function runFight(input: FightInput, rng: RngState): FightResult {
       fo.next += fo.f.timer; // no queue for foes (D-0315)
       if (!livingMercs().length) { outcome = 'wipe'; break; }
     }
+    if (!outcome && skip) k = quietUntil(k) - 1;
   }
-  if (!outcome) outcome = 'stall'; // combat.md Open details: still running at the limit, it ends as a Retreat
+  if (!outcome) { outcome = 'stall'; t = ticks * dt; } // combat.md Open details: still running at the limit, it ends as a Retreat
   const endText = outcome === 'win' ? 'The squad wins' : outcome === 'wipe' ? 'The squad is down' : outcome === 'stall' ? 'The fight stalls; the squad pulls back' : 'The squad retreats';
   events.push({ t: 'fightEnd', at: r1(t), outcome, text: `${ts(t)} ${endText}.` });
   return {

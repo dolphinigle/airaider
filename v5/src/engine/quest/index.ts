@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
 import { buyWare, canBuyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
-import { buildingOutput, resting } from '../base';
+import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
@@ -56,7 +56,15 @@ export function questChoices(s: GameState): Choice[] {
       const mult = goldMult(plan.squad.map(id => findMerc(s, id)!).filter(Boolean));
       // D-0305: the injury past the cap kills; say so where the squad is sent (playtest round 6: the odds line never did)
       const brink = plan.squad.map(id => findMerc(s, id)).filter(m => m && m.injuries.length >= P.roster.maxInjuries).map(m => m!.name);
-      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${brink.length ? ` (the next injury kills: ${brink.join(', ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), brink } });
+      // E-0043 r8b: and what the squad leaves unserved at home (their slots idle, D-0320), so Morale and Prestige move in steps
+      // the player chose (E-0042: fighters holding need Jobs swung Morale 4–9 points a week)
+      const away = awayCost(s, plan.squad);
+      const notes = [
+        ...(brink.length ? [`the next injury kills: ${brink.join(', ')}`] : []),
+        ...away.needs.map(n => n.text),
+        ...(away.prestige ? [`Prestige held −${away.prestige} next week`] : []),
+      ];
+      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), brink, away } });
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     q.board.forEach((x, i) => {
@@ -133,7 +141,10 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
-    case 'retreat': retreatRun(s, ev); return;
+    case 'retreat': // D-0326: with a second, the next fight plays up to it (a Retreat pressed mid-fight)
+      if (cmd.at !== undefined && !(Number.isFinite(cmd.at) && cmd.at >= 0)) { err(ev, 'Retreat: the second must be a number, 0 or more.'); return; }
+      retreatRun(s, ev, cmd.at);
+      return;
     case 'target': {
       const ks = q.target.kinds.filter(k => k !== cmd.kind);
       q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, good: cmd.kind === 'goods' && !cmd.on ? null : q.target.good };

@@ -2,7 +2,7 @@
 // image (the mock's placeholder until the room sheet ships, D-0318), its occupant's face and Morale or Terror, and its relic
 // slot (place, swap, take out). A "+ Room" / "+ Cell" tile buys one more (the engine's choice, or why not yet).
 
-import { P, activeNodes, activeTier, costText, nodeState, treeOf } from '../../engine/index';
+import { P, activeNodes, activeTier, costText, dreadStatus, nodeState, treeOf } from '../../engine/index';
 import { r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -22,7 +22,7 @@ export function Housing({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title={dorm ? 'Dormitory' : 'Captive Quarters'} crumb={`Base › ${name} · T${h.tier} · ${h.rooms.filter(r => r.occupant).length}/${h.rooms.length} ${kind}s${cap != null ? ` (up to ${cap} at this tier)` : ''}`} cs={cs} send={send} />
-      <p className="note">{dorm ? 'One tile per room: each holds one merc, so rooms cap the roster.' : 'One tile per cell: each holds one captive. Terror lives on the Needs screen.'} {relicOpen ? `A relic in a ${kind} adds to its occupant's ${dorm ? 'Morale' : 'Terror'}.` : `${Kind} relic slots open with an upgrade on the ${name} card.`}</p>
+      <p className="note">{dorm ? 'One tile per room: each holds one merc, so rooms cap the roster.' : `One tile per cell: each holds one captive. Terror caps each captive's level as Morale does: ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}.`} {relicOpen ? `A relic in a ${kind} adds to its occupant's ${dorm ? 'Morale' : 'Terror'}.` : `${Kind} relic slots open with an upgrade on the ${name} card.`}</p>
       <div className="grid rooms">
         {h.rooms.map((r, i) => {
           const m = r.occupant ? unitOf(s, r.occupant) : undefined;

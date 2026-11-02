@@ -4,7 +4,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, needServing, servedItems, needItems } from '../../engine/index';
+import { P, SHORTAGE_RULE, needServing, servedItems, needItems } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -50,7 +50,7 @@ function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<Scr
   return (
     <div className="box">
       <h3>{NEED_ICON[need]} {need}: who gets which good</h3>
-      <p className="note small">A good the stock can't cover for everyone ticked is served to nobody: untick it for some so the rest get it.</p>
+      <p className="note small">{SHORTAGE_RULE[0]!.toUpperCase() + SHORTAGE_RULE.slice(1)}.</p>
       <div className="scroll"><table className="tbl">
         <thead><tr><th>Who</th><th className="num">score</th>{goods.map(g => <th key={g}>{goodIcon(g)} {g} <span className="note">({r1(s.stock[g] ?? 0)})</span></th>)}</tr></thead>
         <tbody>{units.map(m => (

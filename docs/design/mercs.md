@@ -191,7 +191,7 @@ Every Type has the same shape (D-0299):
 - **Passing a revealed recruit** leaves nothing; a revealed captive not kept can still be sold. Claude's reading of D-0301 and D-0304.
 - **Faces** (mercs and captives) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
 - **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
-- **Trainee XP** is merc XP, scaled by the training building's output. Claude's reading of D-0300.
+- **Trainee XP** is merc XP, scaled by the training building's output; a merc Trainee also drills each battle skill (20 skill XP a week × the output, about two fights' worth), so a fighter who never quests can catch up (D-0291's catch-up building). Claude's reading of D-0300 (E-0043 round 8b; E-0042: battle skills grew only by fighting, so a new third fighter came to squad 3 at Lv 6 with Power 31).
 - **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); a skill at the merc's level banks at most one level's XP. Claude's reading (build).
 - **Relic Craftsmanship** is rolled from the relic's star and is not capped by its level (the level caps quality stars only). Claude's reading (build).
 - **Looks:** a Looks body trait is the Very step (±2 CHA) 25% of the time (sketch). Claude's reading (build).
@@ -203,7 +203,7 @@ None.
 1. A merc's level never exceeds 20, and no skill's trained level exceeds the merc's level (D-0291).
 2. With full XP, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, XP keeps accruing and is never lost (D-0298, D-0308).
 3. A merc whose Morale supports a lower level L has every skill's trained level capped at L; its merc level and HP are unchanged, and the cap lifts when Morale recovers (D-0298).
-4. Merc XP comes from quests, home work and the Trainee Job; skill XP only from using that skill (D-0298, D-0300, D-0308).
+4. Merc XP comes from quests, home work and the Trainee Job; skill XP only from using that skill, the Trainee Job's drill counting as use of the battle skills (D-0298, D-0300, D-0308; E-0043 round 8b).
 5. A skill's XP gain is cut to 20% for the first level past its star cap and to 2% for the next (D-0298).
 6. Star caps follow the table: 1★ 5, 2★ 9, 3★ 13, 4★ 17, 5★ none (D-0298).
 7. Effective skill level = trained level + gear mods, read unrounded by every formula; caps touch only the trained part (D-0298, D-0304).

@@ -21,11 +21,11 @@ export {
 } from './roster';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, activeNodes, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
 } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
-export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, worthOf } from './fight';
+export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, quickQuest, restOfRun, worthOf } from './fight';
 export { idleUnits, mainScreen, topBar } from './week';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
@@ -59,7 +59,8 @@ export function newGame(opts: NewGameOpts): GameState {
 
 /** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged. */
 export function step(input: GameState, cmd: Command): StepResult {
-  const key = cmdKey(cmd);
+  // D-0326: a Retreat's second is a free number on the listed `retreat` choice (its module checks it)
+  const key = cmdKey(cmd.t === 'retreat' ? { t: 'retreat' } : cmd);
   if (!OUTSIDE_CHOICES.has(cmd.t) && !choices(input).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
     return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   }

@@ -255,23 +255,26 @@ export function servedItems(s: GameState, need: string): ReturnType<typeof needI
   const act = activeNodes(s, b);
   return needItems(need).filter(i => !i.node || (act[i.node] && b.toggles[i.node] !== false));
 }
-/** The goods a unit draws from an item: the first of its goods the unit has access to and that is not short. */
-const itemGood = (s: GameState, u: Merc, goods: string[], short: Set<string>): string | null =>
-  goods.find(g => !short.has(g) && !(s.base.noAccess[u.id] ?? []).includes(g)) ?? null;
+/** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
+ *  access to (an empty one: the item stays in the basket and counts for nothing this week); null if it has access to none. */
+const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
+  const ok = goods.filter(g => !(s.base.noAccess[u.id] ?? []).includes(g));
+  return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
+};
 
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null }[]; q: number }
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number }[]; q: number }
 
-/** Each unit's baskets this week, given the goods already found short (base.md "Split baskets", D-0302). */
-function baskets(s: GameState, short: Set<string>, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
+/** Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short good out). */
+function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
     for (const need of u.captive ? DREADS : NEEDS) {
       if (!serving(s, need)) continue;
       const items: Basket['items'] = [];
       for (const i of servedItems(s, need)) {
-        if (!i.goods.length) { items.push({ tier: i.tier, good: null }); continue; } // a room or service (Common Room, Den)
-        const g = itemGood(s, u, i.goods, short);
-        if (g) items.push({ tier: i.tier, good: g });
+        if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1 }); continue; } // a room or service (Common Room, Den)
+        const g = itemGood(s, u, i.goods);
+        if (g) items.push({ tier: i.tier, good: g, cover: 1 });
       }
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
@@ -280,61 +283,61 @@ function baskets(s: GameState, short: Set<string>, serving: (s: GameState, need:
   }
   return out;
 }
-/** Units of each good a basket draws: Q split evenly across the goods the unit gets; durables at 1/4 (balance.md). */
+/** Units of each good a basket asks for: Q split evenly across the goods items the unit gets; durables at 1/4 (balance.md). */
 function draws(b: Basket): Record<string, number> {
   const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
   for (const i of goods) add(out, i.good!, (b.q / goods.length) * (P.base.durableGoods.includes(i.good!) ? P.base.durableRate : 1));
   return out;
 }
 
-/** Read helper (End week): goods whose stock now is below what this week's need baskets draw, so the player sees a need
- *  about to go unserved before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unserved unwarned). */
-export function needsShort(s: GameState): { good: string; have: number; need: number; recipes?: number }[] {
+/** The shortage rule in words for both UIs (shareOut below; E-0043 playtest r8: the screens still said "served to nobody"). */
+export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share)';
+
+/**
+ * base.md Open details "Shortage" (Claude's reading, E-0043 r8b): a good the stock can't cover for everyone is shared out:
+ * each unit draws the part the stock covers, and its item counts for that part. Each item keeps its share of the basket, so a
+ * short good never moves its share onto the need's other goods (E-0042: meat short pushed the whole Food basket onto 1.3
+ * vegetables, both went to nobody, and Morale fell 11.7 → 4.1). Returns each good's covered part (1 = enough) and the demand.
+ */
+function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { cover: Record<string, number>; demand: Record<string, number> } {
   const demand: Record<string, number> = {};
+  for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
+  const cover: Record<string, number> = {};
+  for (const [g, n] of Object.entries(demand)) cover[g] = n > EPS ? Math.min(1, Math.max(0, have(g)) / n) : 1;
+  for (const b of bs) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
+  return { cover, demand };
+}
+
+/** Read helper (End week): goods whose stock now is below what this week's need baskets draw, so the player sees a need
+ *  about to be shared out thin before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unwarned).
+ *  As consumeNeeds: recipes draw first (last week's draw); `need` is the whole draw, `have` what is left for it. */
+export function needsShort(s: GameState): { good: string; have: number; need: number; recipes?: number }[] {
   // this week's serving: the need building is up and staffed by someone home (last week's output is not known yet)
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
   const staffed = (st: GameState, need: string): boolean => {
     const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
     return !!b && b.eff > 0 && (!b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w))));
   };
-  // as consumeNeeds: recipes draw first (last week's draw), and a short good leaves its share to the need's other goods, which
-  // may then run short too (playtest round 6: meat short moved the whole Food basket onto 1.3 vegetables the Pasture had left,
-  // and Food went to nobody with no word of vegetables here)
   const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
-  const short = new Map<string, number>();
-  for (let guard = 0; guard < 50; guard++) {
-    for (const k of Object.keys(demand)) delete demand[k];
-    for (const b of baskets(s, new Set(short.keys()), staffed)) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
-    const fresh = Object.entries(demand).filter(([g, n]) => !short.has(g) && have(g) + EPS < n);
-    if (!fresh.length) break;
-    for (const [g, n] of fresh) short.set(g, n);
-  }
+  const { cover, demand } = shareOut(s, baskets(s, staffed), have);
   const r1 = (x: number): number => Math.round(x * 10) / 10, r2 = (x: number): number => Math.round(x * 100) / 100;
-  return [...short].map(([good, need]) => {
-    const h = have(good), d = r1(h) === r1(need) ? r2 : r1; // "0.9 of 0.9" read as enough (playtest round 6): a second decimal tells them apart
+  return Object.keys(cover).filter(g => cover[g]! < 1 - EPS).map(good => {
+    const h = have(good), need = demand[good]!, d = r1(h) === r1(need) ? r2 : r1; // "0.9 of 0.9" read as enough (playtest round 6): a second decimal tells them apart
     return { good, have: d(h), need: d(need), ...(s.base.flows[good]?.drawn ? { recipes: r1(s.base.flows[good]!.drawn!) } : {}) };
   });
 }
 
 /**
  * Step 4 (D-0300, D-0302): every unit's need (captive: dread) baskets draw from the one stock, only through each need's
- * staffed core building. A good the stock can't cover for every eligible unit is not served at all (base.md Open details
- * "Shortage"). Records each unit's per-need score in unit.needs; returns every good used this week (recipes, toggles, baskets).
+ * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs; returns
+ * every good used this week (recipes, toggles, baskets).
  */
 export function consumeNeeds(s: GameState, ev: GameEvent[]): Record<string, number> {
-  const short = new Set<string>();
-  let bs = baskets(s, short);
-  for (let guard = 0; guard < 50; guard++) {
-    const demand: Record<string, number> = {};
-    for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
-    const newShort = Object.keys(demand).filter(g => (s.stock[g] ?? 0) + EPS < demand[g]!);
-    if (!newShort.length) break;
-    for (const g of newShort) { short.add(g); ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: nobody gets it this week.` }); }
-    bs = baskets(s, short);
-  }
+  const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
+  for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) u.needs = {};
   for (const b of bs) {
-    for (const [g, n] of Object.entries(draws(b))) { s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - n); flow(s, g, 'used', n); }
+    for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
     b.unit.needs[b.need] = needScore(s, b);
   }
   const used: Record<string, number> = {};
@@ -349,9 +352,9 @@ export function consumeNeeds(s: GameState, ev: GameEvent[]): Record<string, numb
  */
 function needScore(s: GameState, b: Basket): number {
   const name = Object.keys(NEED_OF).find(x => NEED_OF[x] === b.need)!, bld = s.base.buildings[name]!;
-  if (!b.items.length && servedItems(s, b.need).length) return 0;
+  if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const f = isDread(b.need) ? P.morale.dreadFactor : 1;
-  const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f, 0) * bld.eff;
+  const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover, 0) * bld.eff; // a short good counts for its part (shareOut)
   const out = s.base.output[name] ?? 0;
   const service = jobsOf(name).length ? out * P.morale.servicePerWp : out;
   return Math.round((points + service) * 100) / 100;
