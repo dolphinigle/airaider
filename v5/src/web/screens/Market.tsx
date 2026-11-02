@@ -3,6 +3,7 @@
 // sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
+import { traderAtWork } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -11,7 +12,7 @@ import type { ScreenProps } from './props';
 
 export function Market({ s, cs, send }: ScreenProps) {
   const b = s.base.buildings.Market, job = JOBS.Market?.[0], traders = b?.jobs[0]?.workers ?? [];
-  const away = new Set(s.quest.plan.squad), trading = traders.length > 0;
+  const away = new Set(s.quest.plan.squad), trading = traderAtWork(s); // an away Trader's slot idles this week
   const sells = cs.filter(c => c.cmd.t === 'sell');
   return (
     <section className="screen">
@@ -19,7 +20,7 @@ export function Market({ s, cs, send }: ScreenProps) {
       <div className="two">
         <div className="box">
           <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
-            <span className="row end">{trading ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
+            <span className="row end">{traders.length ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
           <p className="note">{b ? 'Buying needs a Trader on the Market\'s Job (set it on the Job board or the Market\'s card). Their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
         </div>
         <div className="box">
@@ -29,7 +30,7 @@ export function Market({ s, cs, send }: ScreenProps) {
       </div>
       {b && (
         <div className="box">
-          <div className="row spread"><h3>The stall this week</h3>{!trading && <span className="chip warn">buying closed: no Trader</span>}</div>
+          <div className="row spread"><h3>The stall this week</h3>{!trading && <span className="chip warn">{traders.length ? 'buying closed: the Trader is away on the quest' : 'buying closed: no Trader'}</span>}</div>
           {s.quest.market.length ? <div className="scroll"><table className="tbl">
             <thead><tr><th>Ware</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
             <tbody>{s.quest.market.map(w => {

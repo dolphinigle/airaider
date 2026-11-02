@@ -19,7 +19,7 @@ export {
   attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   ticketValue, trainedLevel, unitSummary, unknownValue, wage, xpToNext,
 } from './roster';
-export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
+export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,

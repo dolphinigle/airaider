@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
 
 import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, gateChance, jobOf, maxHp, nextFight, power, worthOf } from '../../engine/index';
+import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, power, resting, worthOf } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -13,8 +13,7 @@ function squadFor(s: GameState, questId: string, size: number): string[] {
   const plan = s.quest.plan;
   if (plan.quest === questId && plan.squad.length) return plan.squad;
   // a merc resting as a Patient is not a default pick (E-0039 playtest r3/r4: the board's odds counted the bench)
-  const resting = (id: string): boolean => { const j = jobOf(s, id); return j?.building === 'Infirmary' && j.job > 0; };
-  return [...s.roster.mercs].filter(m => !resting(m.id)).sort((a, b) => power(s, b) - power(s, a)).slice(0, size).map(m => m.id);
+  return [...s.roster.mercs].filter(m => !resting(s, m.id)).sort((a, b) => power(s, b) - power(s, a)).slice(0, size).map(m => m.id);
 }
 
 /** One merc's combat sheet (combat.md: abilities, hit = %/s × cooldown × base damage, dodge, guard, crit). */

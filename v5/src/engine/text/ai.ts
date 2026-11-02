@@ -239,7 +239,8 @@ export function reportRequest(s: GameState): void {
 /** a clean line or null: a string within length, no digit (the engine prints every number), no markup; `m`: must hold {m} */
 export function line(x: unknown, max: number, o: { min?: number; m?: boolean } = {}): string | null {
   if (typeof x !== 'string') return null;
-  const s = x.replace(/\s+/g, ' ').trim().replace(/^["'“”]+|["'“”]+$/g, '');
+  // a one-item list literal written into a string field reads as its item (E-0042 r7: Sonnet answered boss "[\"Iron Fool\"][0]")
+  const t = x.trim(), s = (t.match(/^\[\s*"([^"]*)"\s*\](?:\[0\])?$/)?.[1] ?? t).replace(/\s+/g, ' ').trim().replace(/^["'“”]+|["'“”]+$/g, '');
   if (s.length < (o.min ?? 2) || s.length > max || /\d/.test(s)) return null;
   if (/[{}<>[\]*_#|`\\]/.test(o.m ? s.replace(/\{m\}/g, '') : s)) return null;
   if (o.m && !s.includes('{m}')) return null;

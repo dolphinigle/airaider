@@ -2,6 +2,7 @@
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
 import { P, checkPreview, goldMult, nextSquadStep, questGold, starText, targetingOpen } from '../../engine/index';
+import { traderAtWork } from '../../engine/roster';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
@@ -76,8 +77,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   },
   market: s => {
     const m = s.quest.market, b = s.base.buildings.Market;
-    const trader = (b?.jobs[0]?.workers.length ?? 0) > 0;
-    const out = [b ? `Market stall (${trader ? 'Trader at work: buying open' : 'no Trader: selling only'}); prices ${P.quest.marketMarkup}× value` : 'No Market built: selling only.'];
+    const trader = traderAtWork(s), away = !trader && (b?.jobs[0]?.workers.length ?? 0) > 0;
+    const out = [b ? `Market stall (${trader ? 'Trader at work: buying open' : away ? 'the Trader is away on the quest: selling only' : 'no Trader: selling only'}); prices ${P.quest.marketMarkup}× value` : 'No Market built: selling only.'];
     out.push(...m.map((w, i) => `  ${i + 1}. ${w.ticket ? `${w.ticket.text} · Lv ${w.ticket.level}` : `${w.qty} ${w.good}`} · ${w.price} gold${w.sold ? ' · SOLD' : ''}`));
     return out;
   },

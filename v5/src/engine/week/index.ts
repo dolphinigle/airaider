@@ -141,7 +141,7 @@ function endChoice(s: GameState): Choice {
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
-    ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)`] : []),
+    ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
   return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p } };

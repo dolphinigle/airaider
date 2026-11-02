@@ -42,6 +42,8 @@ export function jobOf(s: GameState, unit: string): { building: string; job: numb
   }
   return null;
 }
+/** A merc resting as a Patient: not a default squad pick (the board's odds and Fill skip it while others can go). */
+export const resting = (s: GameState, unit: string): boolean => { const j = jobOf(s, unit); return j?.building === 'Infirmary' && j.job > 0; };
 /** Free rooms (mercs) and cells (captives): the roster caps (D-0300: each room +1 max mercs, each cell +1 max captives). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
 export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.captives.length;

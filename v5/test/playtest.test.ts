@@ -5,6 +5,7 @@ import { estimateFight } from '../src/engine/fight';
 import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
 import { fallbackName } from '../src/engine/text';
+import { line } from '../src/engine/text/ai';
 import type { FightInput, FightMerc, Foe, GameEvent, GameState } from '../src/engine/types';
 
 describe('E-0039 playtest r2 fixes', () => {
@@ -219,5 +220,127 @@ describe('E-0039 playtest r5 fixes', () => {
     for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
     expect(s.quest.run!.fightsWon).toBeGreaterThan(0);
     for (const hp of Object.values(s.quest.run!.hp)) expect(Number.isInteger(hp)).toBe(true);
+  });
+});
+
+describe('E-0042 playtest round 6 fixes', () => {
+  const planBase = (seed: number): GameState => step(newGame({ seed }), { t: 'skipQuest' }).state;
+  const run = (s: GameState, cmds: object[]): void => {
+    for (const cmd of cmds) {
+      s.base.prestige.held = 1000;
+      const ev: GameEvent[] = []; applyBaseCommand(s, cmd as never, ev);
+      expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    }
+  };
+
+  it('the research screen shows the Relic slots cost and what it is short of (its choice is listed only once affordable)', async () => {
+    const { renderScreen } = await import('../src/cli/screen');
+    let s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
+    s.gold = 5;
+    s = step(s, { t: 'open', screen: 'research' }).state;
+    const line = renderScreen(s, choices(s)).split('\n').find(l => l.startsWith('Relic slots:'))!;
+    expect(line).toMatch(/open · ◆\d+ .* g \(short of gold\)/);
+    expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
+  });
+
+  it('a Trader away on the quest leaves the stall selling only, as every away worker idles their slot', async () => {
+    const { traderAtWork } = await import('../src/engine/roster');
+    const { renderScreen } = await import('../src/cli/screen');
+    let s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const m = s.roster.mercs[0]!;
+    (m.skills as Record<string, unknown>).Negotiation = { star: 1, level: 1, xp: 0 };
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Market' }, { t: 'build', building: 'Market' }, { t: 'assign', unit: m.id, building: 'Market', job: 0 }]);
+    expect(traderAtWork(s)).toBe(true);
+    s.quest.plan.squad = [m.id];
+    expect(traderAtWork(s)).toBe(false);
+    s = step(s, { t: 'open', screen: 'market' }).state;
+    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: selling only');
+    expect(choices(s).some(c => c.cmd.t === 'buyWare')).toBe(false);
+  });
+
+  it('Fill leaves a Patient on its Infirmary bed while others can go, as the board odds do', () => {
+    let s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const top = [...s.roster.mercs].sort((a, b) => b.hp - a.hp)[0]!;
+    top.injuries.push('Black Eye' as never);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Infirmary' }, { t: 'build', building: 'Infirmary' }, { t: 'assign', unit: top.id, building: 'Infirmary', job: 1 }]);
+    s.phase = 'plan'; s.screen = { name: 'board' }; s.quest.plan = { quest: null, squad: [] };
+    for (const q of s.quest.board) q.size = 1;
+    s = step(s, { t: 'selectQuest', quest: s.quest.board[0]!.id } as never).state;
+    s = step(s, { t: 'fillSquad' }).state;
+    expect(s.quest.plan.squad).toHaveLength(1);
+    expect(s.quest.plan.squad).not.toContain(top.id);
+    for (const q of s.quest.board) q.size = s.roster.mercs.length as 1 | 2 | 3; // nobody else left: the Patient fills the last place
+    s.quest.plan.squad = [];
+    s = step(s, { t: 'fillSquad' }).state;
+    expect(s.quest.plan.squad[s.quest.plan.squad.length - 1]).toBe(top.id);
+  });
+
+  it('End week counts what recipes draw first, and a short good that moves its share onto the need\'s other goods', () => {
+    const s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const m = s.roster.mercs[0]!;
+    (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
+    const end = () => choices(s).find(c => c.id === 'end')!;
+    s.stock.vegetables = 5;
+    expect(end().label).not.toContain('SHORT');
+    s.base.flows.vegetables = { made: 0, used: 4.9, drawn: 4.9 }; // a Pasture ate it last week
+    expect(end().label).toMatch(/vegetables 0\.1 of [\d.]+ \(after recipes take 4\.9\)/);
+    // the cascade: with Fruit served and no fruit, the whole Food basket falls on vegetables
+    s.base.flows = {};
+    run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }]);
+    const need = s.roster.mercs.length * 0.15;
+    s.stock.vegetables = need * 0.75; s.stock.fruit = 0; // enough for vegetables' half share, not for the whole basket
+    const short = (end().preview as { short: { good: string }[] }).short.map(x => x.good);
+    expect(short).toEqual(['fruit', 'vegetables']);
+  });
+
+  it('End week shows a second decimal when a short good and its need round to the same tenth', async () => {
+    const { needsShort } = await import('../src/engine/base');
+    const s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const m = s.roster.mercs[0]!;
+    (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
+    const need = s.roster.mercs.length * 0.15;
+    s.stock.vegetables = need - 0.02;
+    const v = needsShort(s).find(x => x.good === 'vegetables')!;
+    expect(v.have).toBeLessThan(v.need);
+  });
+
+  it('Send names a squad merc whose next injury kills (D-0305)', () => {
+    let s = newGame({ seed: 4 });
+    const m = s.roster.mercs[0]!;
+    s = step(s, { t: 'selectQuest', quest: s.quest.board[0]!.id } as never).state;
+    s = step(s, { t: 'squad', unit: m.id, op: 'add' }).state;
+    const ok = () => choices(s).find(c => c.id === 'ok')!;
+    expect(ok().label).not.toContain('next injury kills');
+    s.roster.mercs[0]!.injuries.push('Black Eye' as never, 'Fever' as never, 'Bad Back' as never); // step returns a new state
+    expect(ok().label).toContain(`(the next injury kills: ${m.name})`);
+  });
+});
+
+describe('E-0042 playtest round 7 fixes', () => {
+  it('a string field answered as a one-item list literal lands as its item (Sonnet wrote boss "[\\"Iron Fool\\"][0]")', () => {
+    expect(line('["Iron Fool"][0]', 28)).toBe('Iron Fool');
+    expect(line('[ "Cog Hag" ]', 28)).toBe('Cog Hag');
+    expect(line('Iron Fool', 28)).toBe('Iron Fool');
+    expect(line('["a", "b"]', 28)).toBeNull(); // a real list stays markup
+  });
+
+  it('the report says a gatherer or workshop worker made nothing, never "its effect" (a T1 Smithy\'s Smith)', async () => {
+    const { renderScreen } = await import('../src/cli/screen');
+    const s = newGame({ seed: 107 }), m = s.roster.mercs[0]!;
+    s.phase = 'report'; s.screen = { name: 'report' };
+    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+      work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
+    const out = renderScreen(s, []);
+    expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
+    expect(out).not.toMatch(/its effect/);
   });
 });

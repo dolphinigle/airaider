@@ -418,7 +418,11 @@ function rowStar(s: GameState, steps: number): number {
 export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
 
 /** D-0300: buying needs the Market's Trader in its Job; selling never does. */
-export const traderAtWork = (s: GameState): boolean => (s.base.buildings.Market?.jobs[0]?.workers.length ?? 0) > 0;
+/** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
+export const traderAtWork = (s: GameState): boolean => {
+  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
+  return (s.base.buildings.Market?.jobs[0]?.workers ?? []).some(id => !away.has(id));
+};
 
 /** A Market Unknown's floor star: the Inn's rows, one row up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
 const marketFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);

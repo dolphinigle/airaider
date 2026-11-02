@@ -289,7 +289,7 @@ function draws(b: Basket): Record<string, number> {
 
 /** Read helper (End week): goods whose stock now is below what this week's need baskets draw, so the player sees a need
  *  about to go unserved before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unserved unwarned). */
-export function needsShort(s: GameState): { good: string; have: number; need: number }[] {
+export function needsShort(s: GameState): { good: string; have: number; need: number; recipes?: number }[] {
   const demand: Record<string, number> = {};
   // this week's serving: the need building is up and staffed by someone home (last week's output is not known yet)
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
@@ -297,9 +297,23 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
     const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
     return !!b && b.eff > 0 && (!b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w))));
   };
-  for (const b of baskets(s, new Set(), staffed)) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
-  return Object.entries(demand).filter(([g, n]) => (s.stock[g] ?? 0) + EPS < n)
-    .map(([good, need]) => ({ good, have: Math.round((s.stock[good] ?? 0) * 10) / 10, need: Math.round(need * 10) / 10 }));
+  // as consumeNeeds: recipes draw first (last week's draw), and a short good leaves its share to the need's other goods, which
+  // may then run short too (playtest round 6: meat short moved the whole Food basket onto 1.3 vegetables the Pasture had left,
+  // and Food went to nobody with no word of vegetables here)
+  const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
+  const short = new Map<string, number>();
+  for (let guard = 0; guard < 50; guard++) {
+    for (const k of Object.keys(demand)) delete demand[k];
+    for (const b of baskets(s, new Set(short.keys()), staffed)) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
+    const fresh = Object.entries(demand).filter(([g, n]) => !short.has(g) && have(g) + EPS < n);
+    if (!fresh.length) break;
+    for (const [g, n] of fresh) short.set(g, n);
+  }
+  const r1 = (x: number): number => Math.round(x * 10) / 10, r2 = (x: number): number => Math.round(x * 100) / 100;
+  return [...short].map(([good, need]) => {
+    const h = have(good), d = r1(h) === r1(need) ? r2 : r1; // "0.9 of 0.9" read as enough (playtest round 6): a second decimal tells them apart
+    return { good, have: d(h), need: d(need), ...(s.base.flows[good]?.drawn ? { recipes: r1(s.base.flows[good]!.drawn!) } : {}) };
+  });
 }
 
 /**

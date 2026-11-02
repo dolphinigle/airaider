@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
 import { buyWare, canBuyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
-import { buildingOutput } from '../base';
+import { buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
@@ -54,7 +54,9 @@ export function questChoices(s: GameState): Choice[] {
     const plan = q.plan, sel = q.board.find(x => x.id === plan.quest);
     if (sel && plan.squad.length === sel.size) {
       const mult = goldMult(plan.squad.map(id => findMerc(s, id)!).filter(Boolean));
-      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult) } });
+      // D-0305: the injury past the cap kills; say so where the squad is sent (playtest round 6: the odds line never did)
+      const brink = plan.squad.map(id => findMerc(s, id)).filter(m => m && m.injuries.length >= P.roster.maxInjuries).map(m => m!.name);
+      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${brink.length ? ` (the next injury kills: ${brink.join(', ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), brink } });
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     q.board.forEach((x, i) => {
@@ -121,7 +123,9 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
-      const free = goers(s).filter(m => !plan.squad.includes(m.id)).sort((a, b) => power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
+      // as the board's odds pick: Patients last (playtest round 6: Fill sent a merc one injury from death off its Infirmary bed)
+      const rest = (id: string): number => (resting(s, id) ? 1 : 0);
+      const free = goers(s).filter(m => !plan.squad.includes(m.id)).sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
       while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id);
       return;
     }

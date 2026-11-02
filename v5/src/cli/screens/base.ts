@@ -9,6 +9,7 @@ import {
   unlockedGoods, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
+import { relicNodeCost } from '../../engine/base/tree';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -176,7 +177,8 @@ const RESEARCH_SCREEN: Render = s => {
     const next = open.filter(r => r.section === sec.name).map(r => `${r.id} ◆${r.cost}${r.ready ? '' : ` (after ${RESEARCH.sections.flatMap(x => x.nodes).find(n => n.id === r.id)?.parents.join('/')})`}`);
     out.push(`${sec.name}: owned ${owned.join(', ') || '-'}${next.length ? ` · open ${next.join(', ')}` : ''}`);
   }
-  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? 'open' : 'opens once any building reaches tier 2'}`);
+  const rc = relicNodeCost(), rsh = shortOf(s, rc); // the cost shows here too: its choice is listed only once affordable (playtest round 6)
+  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? `open · ${costText(rc, s)}${rsh.length ? ` (short of ${rsh.join(', ')})` : ''}` : 'opens once any building reaches tier 2'}`);
   out.push('In use (oldest first):');
   s.base.prestige.entries.forEach((e, i) => out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`));
   out.push('(Open a building\'s own tree: rsb<n>; Buy, Disable and Enable work on its card too.)');
