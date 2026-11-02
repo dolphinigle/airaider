@@ -667,7 +667,7 @@
   "body": "a heavily muscled bara furry build: huge bouncy furry pecs, broad boulder shoulders, thick furry arms, a thick solid waist, heavy thighs, a firm furry belly",
   "face": "Malamute grey-and-white fur with a bold grey cap, a white face and a white chest and belly, brown eyes, round fluffy cheeks",
   "personality": "loud, sunny, big-hearted, simple; tail always wagging",
-  "expression": "a wide happy grin, tongue out",
+  "expression": "a wide, sunny grin, fangs flashing",
   "colors": [
    [
     "rust orange",
@@ -686,11 +686,11 @@
   "gear": "a big woodcutter's axe and a coil of rope over one shoulder",
   "details": "a rust-orange cloth tied around his brow, a pencil stub tucked behind one ear",
   "poses": {
-   "splash": "hefting a whole log onto one shoulder in a big sideways heave, the other arm flung out for balance, tail wagging, his face turned to the viewer with a wide happy grin",
+   "splash": "hefting a whole log onto one shoulder in a big sideways heave, the other arm flung out for balance, tail wagging, his face turned to the viewer with a wide, sunny grin",
    "idle": "leaning on the axe handle, the rope coil on his shoulder",
    "attack": "a wide sideways axe swing to the right at full reach",
    "hurt": "knocked onto his rear with an arm up, the shirt torn at one shoulder, the trousers ripped at the knee",
-   "cheer": "flexing both arms with the axe propped beside him, tongue out",
+   "cheer": "flexing both arms with the axe propped beside him, beaming",
    "work": "laborer: splitting a log on a chopping block beside him with a big overhead axe swing, a woodpile stacked behind it"
   },
   "changed": [
@@ -704,7 +704,8 @@
    "attack",
    "hurt",
    "cheer",
-   "work"
+   "work",
+   "expression"
   ]
  },
  {
