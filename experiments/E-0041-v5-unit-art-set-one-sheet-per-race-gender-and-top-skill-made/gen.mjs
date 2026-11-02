@@ -43,8 +43,8 @@ else if (UNITS[id]) { const u = UNITS[id]; ARGS = null; globalThis.PROMPT = shee
 else ARGS = [HEROES[id], POSES[id], true];
 const tag = gender ? `${id}-${gender}` : id;
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-  body: JSON.stringify({ model: 'gpt-image-2', prompt: ARGS ? sheet(...ARGS) : globalThis.PROMPT, size: '2048x1024', quality: 'low', n: 1 }) });
+  body: JSON.stringify({ model: 'gpt-image-2', prompt: ARGS ? sheet(...ARGS) : globalThis.PROMPT, size: '2048x1024', quality: process.env.QUALITY || 'low', n: 1 }) });
 const j = await r.json();
 if (!j.data) { console.error('FAIL', id, r.status, JSON.stringify(j).slice(0, 300)); process.exit(1); }
 fs.writeFileSync(path.join(here, 'raw', `${tag}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
-const u = j.usage; console.log('ok', tag, 'out', u.output_tokens, 'cost $' + ((u.input_tokens * 5 + u.output_tokens * 30) / 1e6).toFixed(4));
+const u = j.usage; console.log('ok', tag, process.env.QUALITY || 'low', 'in', u.input_tokens, 'out', u.output_tokens, 'cost $' + ((u.input_tokens * 5 + u.output_tokens * 30) / 1e6).toFixed(4));

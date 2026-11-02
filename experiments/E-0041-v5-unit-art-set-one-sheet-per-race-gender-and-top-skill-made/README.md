@@ -39,6 +39,8 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 
 **Run 8 ($0.028; designer: "generate the images again"):** all four clean on the first try. The model drew the wolfkin's bulge (no refusal) and his torn pants and cape on the hurt sprite. The knight's plate, lion tabard and shield read well, with a stoic face, a salute, and the blade held up at the anvil. The elf's drowsy half-lidded look and casting attack land; tears show on her gown in several sprites, not just hurt. The catkin's new poses all read (leap, fingertip dagger, spin, knocked back, peace sign, ladle taste). The sprites are closer to the splash's finish than run 4's. `samples/run8-four-samples.jpg`.
 
+**Run 9 ($0.154; designer: "try medium too"):** run 8's prompts at `quality: medium` (`QUALITY=medium node gen.mjs <id>`): 1180 output tokens a sheet vs 132 at low, $0.0384–0.0387 each (about 5.5x low). Finer detail and cleaner faces and hands in the sprites; the elf's hurt (hugging herself to cover the torn gown) and her look-away twirl (back turned) read better than at low. The torn-clothes line bleeds further at medium: the wolfkin's pants are torn and the elf's gown frayed in every sprite, not only hurt, so the template needs "only in the hurt pose; whole in every other". `samples/run9-medium-four-samples.jpg`, `samples/run9-closeup-elf-sprites-low-vs-medium.jpg` (low left, medium right).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
