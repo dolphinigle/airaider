@@ -5,13 +5,13 @@
 
 export const UNITS = {
   wolfkin: {
-    name: 'Wolfkin berserker', race: 'wolfkin', gender: 'man', skill: 'Two-handed', build: 'bara', furry: true,
-    body: 'a heavily muscled bara build: huge chest, broad shoulders, thick arms and thighs, defined abs',
+    name: 'Wolfkin berserker', img: 'run14', race: 'wolfkin', gender: 'man', skill: 'Two-handed', build: 'bara', furry: true,
+    body: 'a fully furred, heavily muscled bara build: a huge furry chest, broad shoulders, thick furred arms and thighs, defined abs under the fur',
     face: 'husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes',
     personality: 'boisterous, cocky, big-hearted; shouts a lot',
     expression: 'a cocky grin, laughing loudly',
     colors: [['crimson red', '#b3202a'], ['husky grey and white', '#9aa3ad'], ['dark brown leather', '#4a2f1e']],
-    clothes: 'a battle harness of red leather straps across his bare chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots',
+    clothes: 'a battle harness of red leather straps across his furred chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots',
     gear: 'an oversized, heavy two-handed greatsword',
     details: 'a scar across his muzzle',
     poses: {
@@ -22,7 +22,7 @@ export const UNITS = {
       cheer: 'flexing both arms and roaring with joy',
       work: 'mining, taking a break: wiping the sweat from his brow with one forearm, a pickaxe resting on his shoulder, a pile of broken rock beside him',
     },
-    changed: ['splash', 'idle'],
+    changed: ['body', 'clothes'],
   },
   human: {
     name: 'Human knight', race: 'human', gender: 'man', skill: 'Weapon and Shield', build: 'tall, broad, armored',

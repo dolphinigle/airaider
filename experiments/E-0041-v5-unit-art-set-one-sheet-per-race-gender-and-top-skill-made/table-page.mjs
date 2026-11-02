@@ -10,7 +10,7 @@ const rows = [...RACES.flatMap(r => JSON.parse(fs.readFileSync(path.join(here, '
 const BATTLE = ['Two-handed', 'Polearm', 'Weapon and Shield', 'Dual Wield', 'Single Weapon', 'Unarmed', 'Shooting', 'Throwing', 'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic', 'Animal Companion'];
 const kind = r => r.foe ? 'foe' : BATTLE.includes(r.skill) ? 'battle' : 'work';
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const data = rows.map(r => ({ u: r.foe ? `${r.race} ${r.skill.toLowerCase()}` : `${r.race} ${r.gender}`, race: r.race, gender: r.gender, skill: r.skill, kind: kind(r), body: r.body, color: r.color, personality: r.personality, work: r.work, carries: r.carries }));
+const data = rows.map(r => ({ u: r.foe ? `${r.race} ${r.skill.toLowerCase()}` : `${r.race} ${r.gender}`, race: r.race, gender: r.gender, skill: r.skill, kind: kind(r), archetype: r.archetype || '', persona: r.persona || '', body: r.body, color: r.color, personality: r.personality, work: r.work, carries: r.carries }));
 const races = [...new Set(data.map(d => d.race))];
 
 const html = `<title>Unit Art Table</title>
@@ -54,22 +54,22 @@ td.unit .sk { display: inline-block; margin-top: 3px; font: 500 12px/1 var(--mon
 .k-battle .sk { background: var(--battle-soft); color: var(--battle); }
 .k-work .sk { background: var(--work-soft); color: var(--work); }
 .k-foe .sk { background: var(--foe-soft); color: var(--foe); }
-td.body { width: 17%; } td.color { width: 22%; } td.pers { width: 14%; } td.work { width: 18%; } td.carry { width: 17%; }
+td.arch { width: 11%; } td.arch .pa { color: var(--muted); } td.body { width: 16%; } td.color { width: 22%; } td.pers { width: 14%; } td.work { width: 18%; } td.carry { width: 17%; }
 .fixed { font: 500 10px/1 var(--mono); color: var(--accent); background: var(--accent-soft); padding: 2px 5px; border-radius: 4px; margin-left: 4px; vertical-align: 1px; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
 </style>
 <div class="wrap">
   <header>
     <h1>Unit art table</h1>
-    <p>Every sheet in the fixed art set, key fields only: body type, color (natural coloring, then the outfit's 2–3 colors), personality, work pose and what they carry. ${data.filter(d => d.kind !== 'foe').length} units (6 races × 2 genders × 31 top skills) and ${data.filter(d => d.kind === 'foe').length} foe sheets. Clothes, expressions and poses come later. Rows marked <span class="fixed">reviewed</span> are the four you already set.</p>
+    <p>Every sheet in the fixed art set, key fields only: the body archetype and persona (weighted by what fans find hottest, from research), body type, color (natural coloring, then the outfit's 2–3 colors), personality, work pose and what they carry. ${data.filter(d => d.kind !== 'foe').length} units (6 races × 2 genders × 31 top skills) and ${data.filter(d => d.kind === 'foe').length} foe sheets. Clothes, expressions and poses come later. Rows marked <span class="fixed">reviewed</span> are the four you already set.</p>
   </header>
   <div class="bar" role="region" aria-label="Filters">
     <div class="group"><b>Race</b>${['all', ...races].map(r => `<button class="f" data-k="race" data-v="${r}" aria-pressed="${r === 'all'}">${r}</button>`).join('')}</div>
     <div class="group"><b>Gender</b>${['all', 'man', 'woman'].map(g => `<button class="f" data-k="gender" data-v="${g}" aria-pressed="${g === 'all'}">${g}</button>`).join('')}<b style="width:auto;margin-left:12px">Skill</b>${['all', 'battle', 'work', 'foe'].map(k => `<button class="f" data-k="kind" data-v="${k}" aria-pressed="${k === 'all'}">${k === 'work' ? 'non-battle' : k}</button>`).join('')}</div>
-    <div class="group"><label class="sr" for="q" hidden>Search</label><input id="q" type="search" placeholder="Search any field: husky, bara, lute…" aria-label="Search any field"><span class="count" id="count"></span></div>
+    <div class="group"><label class="sr" for="q" hidden>Search</label><input id="q" type="search" placeholder="Search any field: bara, femme fatale, lute…" aria-label="Search any field"><span class="count" id="count"></span></div>
   </div>
   <div class="scroll"><table>
-    <thead><tr><th>Unit · top skill</th><th>Body type</th><th>Color</th><th>Personality</th><th>Work</th><th>Carries</th></tr></thead>
+    <thead><tr><th>Unit · top skill</th><th>Archetype · persona</th><th>Body type</th><th>Color</th><th>Personality</th><th>Work</th><th>Carries</th></tr></thead>
     <tbody id="rows"></tbody>
   </table></div>
 </div>
@@ -81,7 +81,7 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 function draw() {
   const q = st.q.toLowerCase();
   const rows = D.filter(d => (st.race === 'all' || d.race === st.race) && (st.gender === 'all' || d.gender === st.gender) && (st.kind === 'all' || d.kind === st.kind)
-    && (!q || [d.u, d.skill, d.body, d.color, d.personality, d.work, d.carries].join(' ').toLowerCase().includes(q)));
+    && (!q || [d.u, d.skill, d.archetype, d.persona, d.body, d.color, d.personality, d.work, d.carries].join(' ').toLowerCase().includes(q)));
   document.getElementById('rows').innerHTML = rows.map(d => '<tr class="k-' + d.kind + '"><td class="unit"><span class="name">' + esc(d.u) + '</span>' + (FIXED.has(d.race + '|' + d.gender + '|' + d.skill) ? '<span class="fixed">reviewed</span>' : '') + '<br><span class="sk">' + esc(d.skill) + '</span></td><td class="body">' + esc(d.body) + '</td><td class="color">' + esc(d.color) + '</td><td class="pers">' + esc(d.personality) + '</td><td class="work">' + esc(d.work) + '</td><td class="carry">' + esc(d.carries) + '</td></tr>').join('');
   document.getElementById('count').textContent = rows.length + ' of ' + D.length + ' sheets';
 }
