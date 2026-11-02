@@ -638,7 +638,7 @@
   ]
  },
  {
-  "name": "Human champion sprinter",
+  "name": "Human logger",
   "race": "human",
   "gender": "man",
   "skill": "Athletics",
@@ -652,31 +652,41 @@
   "expression": "a sweaty, confident grin",
   "colors": [
    [
-    "white",
-    "#f5f5f2"
+    "work olive",
+    "#5e6440"
    ],
    [
-    "sky blue",
-    "#6fb5e8"
+    "dark leather",
+    "#3a2a1e"
    ],
    [
     "orange",
     "#f07d22"
    ]
   ],
-  "clothes": "a cropped sleeveless white athletic top with sky-blue trim, riding up over his abs, very short sky-blue running shorts with orange side stripes and a visible bulge at the crotch, orange wristbands, light white running shoes with orange laces",
-  "gear": "a coiled climbing rope over one shoulder and a towel round his neck",
-  "details": "an orange headband, a silver medal on a blue ribbon",
+  "clothes": "a sleeveless olive work shirt open over his big pecs and abs, tight dark work trousers with a visible bulge at the crotch, a dark leather tool belt, orange cloth wrist wraps, heavy work boots",
+  "gear": "a heavy iron log chain wrapped round one fist and forearm",
+  "details": "an orange cloth headband, a sheen of sweat on his chest",
   "poses": {
-   "splash": "exploding sideways out of a sprinter's crouch on a diagonal across the panel, the back leg driving off the ground, one arm pumping forward, the towel flying off his neck, flashing a grin and a wink at the viewer",
-   "idle": "stretching one arm across his chest, weight on one leg, the towel round his neck",
-   "attack": "a running flying kick to the right, his body stretched out flat in the air, the kicking foot at full reach",
-   "hurt": "skidding back on one knee, arms crossed to block, sweat flying, the top ripped open and the shorts torn at one leg",
-   "cheer": "tugging the hem of his top up to mop his brow, showing off his abs, grinning",
-   "work": "athletics: mid-leap over a hurdle in a long split, legs stretched far front and back, arms reaching forward"
+   "splash": "hauling a big log sideways across the panel by the chain over his shoulder, leaning hard into the pull, the back leg driving off the ground, flashing a grin and a wink at the viewer",
+   "idle": "resting one boot on a log, the chain looped over his shoulder",
+   "attack": "a wide sideways lash of the chain to the right at full reach, his body twisted into it",
+   "hurt": "knocked back onto one knee, arms crossed to block, the shirt hem ripped and one trouser leg torn at the knee",
+   "cheer": "tugging the hem of his shirt up to mop his brow, showing off his abs, grinning",
+   "work": "laborer: dragging a big log by the chain over his shoulder toward a log pile beside him"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ],
   "posture": "crouching"
  },

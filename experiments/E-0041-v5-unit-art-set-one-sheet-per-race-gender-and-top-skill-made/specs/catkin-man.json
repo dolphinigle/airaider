@@ -647,7 +647,7 @@
   ]
  },
  {
-  "name": "Catkin gym showoff",
+  "name": "Catkin log splitter",
   "race": "catkin",
   "gender": "man",
   "skill": "Athletics",
@@ -661,31 +661,41 @@
   "expression": "a flirty wink and a smug grin",
   "colors": [
    [
-    "neon orange",
-    "#ff6a1a"
+    "dusty khaki",
+    "#a89a72"
    ],
    [
-    "black",
-    "#1a1a1c"
+    "charcoal",
+    "#2e2c2a"
    ],
    [
-    "white",
-    "#f2f2ee"
+    "tiger orange",
+    "#e8701e"
    ]
   ],
-  "clothes": "a white tank top cut off at the ribs baring his abs, black wrist sweatbands, a neon-orange waistband, tight black training shorts with a visible bulge at the crotch, orange high-top shoes",
-  "gear": "a heavy iron kettlebell",
-  "details": "a towel slung round his neck, a sweat sheen on his chest",
+  "clothes": "a sleeveless charcoal work vest hanging open over his shredded chest and abs, tight dusty-khaki work trousers with a visible bulge at the crotch, a tiger-orange cloth sash as a belt with a hammer loop, leather wrist wraps, dusty work boots",
+  "gear": "a heavy iron sledgehammer",
+  "details": "a sweat rag slung round his neck, wood dust on his forearms",
   "poses": {
-   "splash": "a one-armed kettlebell press overhead, the other hand on his hip, chest pushed out, winking at the viewer",
-   "idle": "the kettlebell dangling from one hand, the other flexing",
-   "attack": "a full-body horizontal kettlebell swing out to the right at full reach, his whole body twisted into it",
-   "hurt": "knocked off balance onto one knee, the kettlebell held up to block, the tank top ripped and the shorts torn at the hem",
-   "cheer": "a double-biceps flex, kissing one bicep",
-   "work": "athletics: flexing in a tall mirror beside him between sets"
+   "splash": "swinging the sledgehammer up onto one shoulder as he strides sideways across the panel past a freshly split log, his free hand on his hip, chest pushed out, winking at the viewer",
+   "idle": "leaning on the upright sledgehammer handle, one arm flexed on top of it",
+   "attack": "a full-body horizontal sledgehammer swing out to the right at full reach, his whole body twisted into it",
+   "hurt": "knocked back onto one knee, the hammer handle held up to block, the vest hem torn and one trouser leg ripped at the knee",
+   "cheer": "the sledgehammer propped beside him, a double-biceps flex, kissing one bicep",
+   "work": "laborer: driving an iron wedge into a big log on the ground beside him with an overhead sledgehammer blow, split timber stacked behind it"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

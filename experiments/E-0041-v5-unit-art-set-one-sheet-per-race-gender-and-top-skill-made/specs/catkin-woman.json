@@ -648,7 +648,7 @@
   ]
  },
  {
-  "name": "Catkin free runner",
+  "name": "Catkin rope rigger",
   "race": "catkin",
   "gender": "woman",
   "skill": "Athletics",
@@ -662,31 +662,40 @@
   "expression": "a competitive scowl with a faint blush",
   "colors": [
    [
+    "canvas brown",
+    "#8a6a48"
+   ],
+   [
+    "charcoal",
+    "#2a2826"
+   ],
+   [
     "teal",
     "#2aa59a"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "black",
-    "#1b1a1f"
    ]
   ],
-  "clothes": "a teal sports wrap top, a bare toned belly, black bike shorts with white side stripes, a white zip-up jacket tied around her waist, fingerless black gloves, white running shoes",
-  "gear": "a knotted climbing rope coiled over one shoulder",
-  "details": "a teal sweatband on her forehead, white tape on her knuckles",
+  "clothes": "a sleeveless teal work vest laced snug and cropped under her bust, a bare toned belly, tight brown canvas work trousers rolled to the knee, a leather tool belt with a pulley hanging from it, leather wrist wraps, work boots",
+  "gear": "a long coil of knotted hauling rope with an iron weight at the end",
+  "details": "a teal cloth tied round her brow, tape on her rope-burned palms",
   "poses": {
-   "splash": "vaulting over a crate on one hand, her body and legs swung out sideways in a long horizontal line, the climbing rope trailing from her other hand, head turned to glare at the viewer with determination",
-   "idle": "stretching one arm across her chest, bouncing on her heels",
-   "attack": "a long flying kick to the right, her leg at full extension, the knotted rope whipping out behind her",
-   "hurt": "tumbling back into a roll with one arm up, the wrap top torn and the bike shorts ripped at one thigh",
-   "cheer": "a jumping fist pump, glancing aside with a blush as if she did not care",
-   "work": "carrying a long heavy log over her head with both arms, legs braced"
+   "splash": "swinging sideways across the panel on a hanging rope, legs stretched out long, the rope coil over her shoulder, head turned to glare at the viewer with determination",
+   "idle": "leaning on a hip with the rope coil slung on her shoulder, one hand resting on the iron weight",
+   "attack": "whipping the weighted rope out in a wide sideways arc to the right at full reach",
+   "hurt": "knocked back into a roll with one arm up, the vest hem torn and one trouser leg ripped at the knee",
+   "cheer": "a proud fist pump, glancing aside with a blush as if she did not care",
+   "work": "laborer: hauling hand over hand on a rope that hoists a bundle of timber up beside her, boots braced"
   },
   "changed": [
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
    "attack",
+   "hurt",
+   "cheer",
    "work"
   ]
  },

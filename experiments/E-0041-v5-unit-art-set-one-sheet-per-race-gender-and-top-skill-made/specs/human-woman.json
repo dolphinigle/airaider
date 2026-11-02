@@ -651,7 +651,7 @@
   ]
  },
  {
-  "name": "Human free runner",
+  "name": "Human lumber porter",
   "race": "human",
   "gender": "woman",
   "skill": "Athletics",
@@ -665,31 +665,41 @@
   "expression": "a cocky open-mouthed grin, one eyebrow up",
   "colors": [
    [
+    "rust brown",
+    "#8a4a2a"
+   ],
+   [
+    "charcoal",
+    "#2c2a28"
+   ],
+   [
     "red",
     "#d0202a"
-   ],
-   [
-    "white",
-    "#f6f6f4"
-   ],
-   [
-    "gold",
-    "#d4a53a"
    ]
   ],
-  "clothes": "a red sleeveless crop top with a white stripe, tiny red running shorts with gold piping, white wraps up her forearms and calves, light white running boots",
-  "gear": "a coiled climbing rope over one shoulder and a waterskin on her hip",
-  "details": "a white sweatband, a thin gold chain at her neck",
+  "clothes": "a red sleeveless work shirt knotted up under her bust, snug rust-brown work trousers, a charcoal leather tool belt, white wrist wraps, scuffed work boots",
+  "gear": "a heavy wooden mallet",
+  "details": "a red cloth headband, a thin gold chain at her neck",
   "poses": {
-   "splash": "mid-vault sideways over a crate, one hand planted on it, body almost horizontal, legs swung high to the side, grinning at the viewer",
-   "idle": "bouncing on her toes, the rope on her shoulder, the waterskin swinging",
-   "attack": "a running flying knee to the right, her body stretched out long behind it, arms flung back",
-   "hurt": "tumbling backward into a roll, the crop top torn at the hem and the shorts ripped at one leg, one arm across her chest, laughing it off",
-   "cheer": "landing a backflip with both arms thrown up",
-   "work": "athletics: swinging hand over hand along a row of wooden beams, body stretched out, arms straining"
+   "splash": "leaping sideways across the panel from one lumber stack to the next with a bundle of planks on one shoulder, the mallet in her other hand, grinning at the viewer",
+   "idle": "leaning on the mallet's long handle, weight on one hip",
+   "attack": "a wide sideways swing of the mallet to the right at full reach, her whole body twisted into it",
+   "hurt": "tumbling backward into a roll, the shirt hem torn and one trouser leg ripped at the knee, laughing it off",
+   "cheer": "the mallet propped on her shoulder, the other fist thrown up, cocky and proud",
+   "work": "laborer: carrying a stack of planks on her shoulder toward a lumber pile beside her"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

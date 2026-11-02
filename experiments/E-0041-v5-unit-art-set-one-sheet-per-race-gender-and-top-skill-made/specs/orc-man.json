@@ -644,7 +644,7 @@
   "posture": "crouching"
  },
  {
-  "name": "Orc track champion",
+  "name": "Orc woodcutter",
   "race": "orc",
   "gender": "man",
   "skill": "Athletics",
@@ -658,31 +658,41 @@
   "expression": "a smug, trash-talking smirk",
   "colors": [
    [
+    "bark brown",
+    "#5e4430"
+   ],
+   [
+    "dusty grey",
+    "#7c7a74"
+   ],
+   [
     "orange",
     "#f07a1e"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "navy",
-    "#1f2a4f"
    ]
   ],
-  "clothes": "a cropped sleeveless orange top cut high above his abs, short navy athletic shorts with white side stripes and a visible bulge at the crotch, white wrist and ankle wraps, navy sandals laced up the calves",
-  "gear": "a leather training ball and a water skin",
-  "details": "a white sweatband on his brow, a gold stud in one ear",
+  "clothes": "a sleeveless orange work vest open over his cut abs and pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "gear": "a heavy double-bitted felling axe",
+  "details": "an orange cloth on his brow, a gold stud in one ear",
   "poses": {
-   "splash": "a flying mid-sprint leap to the right across the panel, one long leg stretched ahead, the ball tucked under his arm, smirking at the viewer",
-   "idle": "bouncing on his toes, spinning the ball on one finger",
-   "attack": "a long running kick with his leg at full extension, sending the leather ball rocketing far to the right",
-   "hurt": "knocked off balance with his arms flung up, the cropped top torn and an ankle wrap snapped, scowling",
-   "cheer": "arms raised in a victory V, tongue out",
-   "work": "athletics: mid-sprint in a long stride, glancing back over his shoulder at the panting losers behind him with a smirk"
+   "splash": "hurling a split log sideways across the panel onto a woodpile with one arm, the axe on his other shoulder, smirking at the viewer",
+   "idle": "leaning on the axe handle, smirking",
+   "attack": "a wide sideways axe swing to the right at full reach, his body twisted into it",
+   "hurt": "knocked off balance with his arms flung up, the vest hem torn and one trouser leg ripped at the knee, scowling",
+   "cheer": "the axe raised high over his head in one fist, a proud, cocky grin",
+   "work": "laborer: chopping into a big upright log beside him with a sideways axe swing, wood chips flying"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

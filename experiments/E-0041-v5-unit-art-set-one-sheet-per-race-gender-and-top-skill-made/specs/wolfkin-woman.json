@@ -670,7 +670,7 @@
   "posture": "kneeling"
  },
  {
-  "name": "Wolfkin track runner",
+  "name": "Wolfkin log roller",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Athletics",
@@ -684,31 +684,41 @@
   "expression": "a sullen, competitive glare",
   "colors": [
    [
+    "bark brown",
+    "#5a4030"
+   ],
+   [
+    "slate grey",
+    "#4e5056"
+   ],
+   [
     "hot pink",
     "#ff3c9a"
-   ],
-   [
-    "white",
-    "#f7f7f7"
-   ],
-   [
-    "black",
-    "#151417"
    ]
   ],
-  "clothes": "a hot-pink sports bra with black straps, very short black running shorts with pink side stripes, a white track jacket tied around her waist, pink wristbands and headband, black and pink running shoes",
-  "gear": "a relay baton and a water skin",
-  "details": "a race number pinned to her shorts, silver rings in one ear",
+  "clothes": "a sleeveless hot-pink work shirt knotted up under her chest, a bare toned belly, tight slate-grey work trousers, a bark-brown tool belt on her curvy hips, leather wrist wraps, black work boots",
+  "gear": "a logger's cant hook, a long wooden lever with an iron hook",
+  "details": "a hot-pink cloth headband, silver rings in one ear",
   "poses": {
-   "splash": "mid-leap sideways over a hurdle, legs in a full split, the baton thrust out ahead, ponytail and tail streaming, her competitive glare turned to the viewer",
-   "idle": "bouncing in place, stretching one arm over her head",
-   "attack": "a flying side kick to the right, the leg shot out at full reach, the baton swinging back",
-   "hurt": "knocked onto her side with one arm up, panting, a sports bra strap snapped and held with one arm, the shorts torn",
-   "cheer": "breaking an imaginary finish tape, both arms thrown up, tongue out",
-   "work": "sprinting full tilt in a long stride to the right, tongue out, bursting through a finish-line ribbon"
+   "splash": "running sideways across the panel along a rolling log, the cant hook held out for balance, ponytail and tail streaming, her sullen glare turned to the viewer",
+   "idle": "leaning on the upright cant hook, one hip cocked",
+   "attack": "a wide sideways swing of the cant hook to the right at full reach",
+   "hurt": "knocked onto her side with one arm up, panting, the shirt hem torn and one trouser leg ripped at the knee",
+   "cheer": "the cant hook propped on her shoulder, a small proud smirk, tail wagging",
+   "work": "laborer: levering a big log onto a stack beside her with the cant hook"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

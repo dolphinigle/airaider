@@ -644,7 +644,7 @@
   "posture": "sitting"
  },
  {
-  "name": "Elf cliff diver",
+  "name": "Elf tree trimmer",
   "race": "elf",
   "gender": "man",
   "skill": "Athletics",
@@ -658,31 +658,40 @@
   "expression": "a show-off grin, a little flushed",
   "colors": [
    [
+    "bark brown",
+    "#7a5a3c"
+   ],
+   [
+    "moss green",
+    "#5a6a44"
+   ],
+   [
     "aqua",
     "#3fd0d0"
-   ],
-   [
-    "white",
-    "#f6f8f8"
-   ],
-   [
-    "coral",
-    "#f2785e"
    ]
   ],
-  "clothes": "only fitted aqua leather shorts with a visible bulge at the crotch, a coral sash tied at the hip and white wrist wraps; bare-chested and barefoot",
-  "gear": "a coiled climbing rope",
-  "details": "water droplets on his skin, a coral bead necklace",
+  "clothes": "a sleeveless aqua work vest hanging open over his bare chest, fitted bark-brown work trousers rolled to the knee with a visible bulge at the crotch, a moss-green sash as a belt, white wrist wraps, soft leather work boots",
+  "gear": "a long-handled billhook",
+  "details": "a sheen of sweat on his skin, a coral bead necklace",
   "poses": {
-   "splash": "mid-backflip in the air, body arched, the rope coil over one shoulder, hair flinging water drops, his head turned to grin at the viewer",
-   "idle": "stretching one arm across his chest, weight on one hip",
-   "attack": "a flying knee to the right, body sprung forward and stretched long, arms swept back behind him",
-   "hurt": "tumbling back onto one hand, embarrassed, scraped, the sash ripped away, the wrist wraps unraveling and the shorts torn at the hem",
-   "cheer": "flexing one arm and pointing at it, glancing away and blushing",
-   "work": "athletics: a diving leap forward, arms stretched out ahead, body straight and level in the air"
+   "splash": "swinging sideways across the panel on a rope tied to a high branch, the billhook held out level, his body stretched long, his head turned to grin at the viewer",
+   "idle": "leaning on the upright billhook handle, weight on one hip",
+   "attack": "a wide sideways slash of the billhook to the right at full reach, his body stretched long behind it",
+   "hurt": "tumbling back onto one hand, embarrassed, the wrist wraps unraveling, the vest hem torn and one trouser leg ripped at the knee",
+   "cheer": "flexing one arm and pointing at it, the billhook propped beside him, glancing away and blushing",
+   "work": "laborer: trimming the branches off a felled log beside him with the billhook, a pile of branches behind it"
   },
   "changed": [
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
    "attack",
+   "hurt",
+   "cheer",
    "work"
   ]
  },

@@ -651,7 +651,7 @@
   ]
  },
  {
-  "name": "Dragonkin sprinter",
+  "name": "Dragonkin timber porter",
   "race": "dragonkin",
   "gender": "woman",
   "skill": "Athletics",
@@ -662,34 +662,45 @@
   "body": "an athletic dragon knight build: tall, toned abs, long legs, curvy hips and chest, teal scales along her forearms and shins, sharp horns, a lashing teal tail",
   "face": "a high teal ponytail, tanned skin, bright orange eyes with slit pupils, a light sheen of sweat",
   "personality": "sporty, clingy, jealous, burns for you",
-  "expression": "a bright, sporty grin with a hungry, adoring look",
+  "expression": "a bright, eager grin with a hungry, adoring look",
   "colors": [
    [
-    "teal",
-    "#1f8a8a"
+    "canvas tan",
+    "#b39a72"
    ],
    [
-    "white",
-    "#f4f6f6"
+    "bark brown",
+    "#4a3424"
    ],
    [
     "orange",
     "#f08a24"
    ]
   ],
-  "clothes": "a teal chest band with orange trim, a bare toned midriff, tight white short shorts laced up the sides in orange, teal leg wraps, light white boots",
-  "gear": "a leather water skin on a strap across her chest",
-  "details": "an orange sweatband on her brow, a little charm tied to her tail",
+  "clothes": "a sleeveless orange work shirt knotted up under her chest, a bare toned midriff, snug canvas-tan work trousers, a bark-brown leather tool belt slung low on her curvy hips, leather wrist wraps, sturdy work boots",
+  "gear": "a long timber pole carried across her shoulders",
+  "details": "an orange cloth tied round her brow, a little charm tied to her tail",
   "poses": {
-   "splash": "a hurdler's leap sideways across the panel, legs split wide in the air, arms pumping, ponytail streaming, grinning at the viewer",
-   "idle": "bouncing on her toes, stretching one arm across her chest",
-   "attack": "a long flying side kick to the right, body stretched out level, tail swinging for balance",
-   "hurt": "tumbling back into a roll, arms up, the chest band torn and the shorts ripped at the hip",
-   "cheer": "a victory jump with both fists up",
-   "work": "mid-sprint in a long stride, grinning back over her shoulder"
+   "splash": "striding sideways across the panel with the timber pole across her shoulders, a bundle of logs hanging from each end, ponytail streaming, grinning at the viewer",
+   "idle": "leaning on the timber pole planted upright beside her, tail curled",
+   "attack": "a wide sideways sweep of the timber pole to the right at full reach, tail swinging for balance",
+   "hurt": "knocked back onto her rear with one arm up, the shirt hem torn and one trouser leg ripped at the knee",
+   "cheer": "the pole propped on her shoulder, the other fist thrown up in a proud victory pump",
+   "work": "laborer: carrying a heavy log on her shoulder toward a woodpile beside her"
   },
   "changed": [
-   "splash"
+   "name",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

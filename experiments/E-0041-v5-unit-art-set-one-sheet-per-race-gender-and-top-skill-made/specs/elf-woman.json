@@ -643,7 +643,7 @@
   ]
  },
  {
-  "name": "Elf sprinter",
+  "name": "Elf stump digger",
   "race": "elf",
   "gender": "woman",
   "skill": "Athletics",
@@ -657,31 +657,41 @@
   "expression": "a competitive, cocky grin",
   "colors": [
    [
-    "white",
-    "#f4f4f2"
+    "earth brown",
+    "#6e5038"
+   ],
+   [
+    "stone grey",
+    "#8a8780"
    ],
    [
     "sky blue",
     "#6cbbe8"
-   ],
-   [
-    "orange",
-    "#f0821e"
    ]
   ],
-  "clothes": "a white cropped athletic top with sky-blue trim, a bare chiseled midriff, tight orange leather running shorts, a sky-blue sash, white wrapped sandals laced to the calf, white arm wraps",
-  "gear": "a training javelin and a water flask",
-  "details": "a white sweatband, a sheen of sweat on her shoulders",
+  "clothes": "a sleeveless sky-blue work shirt knotted up under her bust, a bare chiseled midriff, snug earth-brown work trousers, a leather tool belt, leather wrist wraps, laced work boots",
+  "gear": "an iron-shod spade",
+  "details": "a sky-blue cloth tied round her brow, soil smudged on her forearms",
   "poses": {
-   "splash": "at the end of a running throw across the panel, leaning far back with the javelin cocked behind her head, the front leg planted high, the other arm pointing off to the side, a cocky grin at the viewer",
-   "idle": "bouncing on her toes, the javelin on her shoulder, stretching one arm across her chest",
-   "attack": "hurling the javelin to the right at full release, her arm fully extended, her whole body stretched forward",
-   "hurt": "skidding back on one foot with her arms raised, the top torn at one strap and the shorts ripped at one hip, a flustered pout",
-   "cheer": "a jumping fist pump, blushing as she tries to look cool",
-   "work": "athletics: mid-sprint at full stride, legs stretched wide, arms pumping, hair blown back"
+   "splash": "hurling a big clod of earth off the spade sideways across the panel in one strong heave, the front leg planted wide, the other arm flung out, a cocky grin at the viewer",
+   "idle": "leaning on the spade planted upright beside her, one boot on the blade",
+   "attack": "a wide sideways swing of the spade to the right at full reach, her whole body stretched into it",
+   "hurt": "skidding back on one foot with her arms raised, the shirt hem torn and one trouser leg ripped at the knee, a flustered pout",
+   "cheer": "the spade propped on her shoulder, a proud fist pump, blushing as she tries to look cool",
+   "work": "laborer: digging out a big tree stump beside her with the spade, cut logs stacked behind it"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

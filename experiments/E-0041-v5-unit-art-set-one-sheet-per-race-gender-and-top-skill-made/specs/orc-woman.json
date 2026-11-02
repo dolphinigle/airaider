@@ -675,7 +675,7 @@
   ]
  },
  {
-  "name": "Orc sprinter",
+  "name": "Orc crate stacker",
   "race": "orc",
   "gender": "woman",
   "skill": "Athletics",
@@ -689,31 +689,41 @@
   "expression": "an impatient, determined glare, teeth showing",
   "colors": [
    [
-    "sport red",
-    "#d42a2a"
-   ],
-   [
-    "white",
-    "#f5f5f2"
+    "canvas brown",
+    "#7e6446"
    ],
    [
     "black",
     "#151515"
+   ],
+   [
+    "red",
+    "#d42a2a"
    ]
   ],
-  "clothes": "a sport-red racer crop top with white trim, a bare flat midriff, tight black high-cut running shorts, white knee socks with red stripes, black lace-up running sandals",
-  "gear": "a jump rope and a water skin at her hip",
-  "details": "a red sweatband on her brow, a plaster on her scraped knee",
+  "clothes": "a sleeveless red work shirt knotted up under her bust, a bare flat midriff, a short canvas-brown work skirt slit at one side over black leggings, a leather tool belt on her curvy hips, leather wrist wraps, black work boots",
+  "gear": "an iron crowbar",
+  "details": "a red cloth on her brow, a plaster on her scraped knee",
   "poses": {
-   "splash": "sprinting to the right across the panel at full stride, one knee driven high, arms pumping, the ponytail streaming, her face turned to the viewer",
-   "idle": "bouncing on the balls of her feet, stretching one arm across her chest",
-   "attack": "a long flying knee strike to the right, the body stretched out behind it, arms swept back",
-   "hurt": "skidding back on one foot with her arms up to guard, the crop top torn at one shoulder and the shorts ripped at one hip",
-   "cheer": "both arms flung up as if crossing a finish line, cheeks blushing, eyes glancing away",
-   "work": "athletics, a break: bent over catching her breath beside a toppled hurdle, hands on her knees, sweat dripping, the water skin in one hand"
+   "splash": "swinging a big crate sideways across the panel up onto a stack, her body twisted into the heave, ponytail flying, the crowbar on her belt, her face turned to the viewer",
+   "idle": "leaning on the crowbar planted upright beside her, one hand on her hip",
+   "attack": "a wide sideways swing of the crowbar to the right at full reach",
+   "hurt": "skidding back on one foot with her arms up to guard, the skirt hem torn and one legging ripped at the knee",
+   "cheer": "a proud fist pump, cheeks blushing, eyes glancing away",
+   "work": "laborer: stacking a heavy crate onto a tall stack of crates beside her"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {
