@@ -3,8 +3,11 @@
 export const UNITS = {
   wolfkin: {
     name: 'Wolfkin berserker (man, Two-handed)',
+    colors: 'crimson red, golden tan and dark brown leather',
+    personality: 'boisterous, cocky, big-hearted',
+    expression: 'a cocky fanged grin; laughs loud, mouth wide open',
     body: 'a heavily muscled bara build: huge chest, broad shoulders, thick arms and thighs, defined abs',
-    face: 'golden-tan fur with a cream chest and muzzle, bright blue eyes, a cocky fanged grin',
+    face: 'golden-tan fur with a cream chest and muzzle, bright blue eyes',
     clothes: 'a battle harness of red leather straps across his bare chest, a short fur-trimmed red cape, fitted brown leather pants, heavy fur-cuffed boots',
     gear: 'a huge two-handed greatsword',
     details: 'a scar across his muzzle, a gold ring in one ear',
@@ -17,8 +20,11 @@ export const UNITS = {
   },
   human: {
     name: 'Human shield knight (man, Weapon and Shield)',
+    colors: 'royal blue, polished steel and warm brown',
+    personality: 'steady, warm, protective',
+    expression: 'a warm easy grin and calm, confident eyes',
     body: 'a tall V-shaped build: broad shoulders, a narrow waist, long strong legs, lean defined muscle',
-    face: 'swept-back dark brown hair, warm brown eyes, a chiseled stubbled jaw, a warm easy grin',
+    face: 'swept-back dark brown hair, warm brown eyes, a chiseled stubbled jaw',
     clothes: 'a fitted sleeveless royal-blue gambeson open to the chest, one polished steel pauldron, leather bracers, fitted grey trousers, brown boots',
     gear: 'a longsword and a round steel shield with a blue star',
     details: 'a small scar through one eyebrow, a leather cord necklace',
@@ -31,8 +37,11 @@ export const UNITS = {
   },
   elf: {
     name: 'Elf cryomancer (woman, Frost Magic)',
+    colors: 'midnight blue, silver and ice blue glow',
+    personality: 'aloof, teasing, secretly playful',
+    expression: 'a sly half-smile and a cool half-lidded gaze',
     body: 'a tall, slender, willowy figure with long legs and a gentle curve at the hips',
-    face: 'long straight silver hair, long pointed ears, violet eyes, a sly half-smile',
+    face: 'long straight silver hair, long pointed ears, violet eyes',
     clothes: 'an elegant fitted midnight-blue gown with a high slit and bare shoulders, silver filigree, long detached sleeves, thigh-high silver-trimmed boots',
     gear: 'a crystal staff glowing with frost',
     details: 'a thin silver circlet, a beauty mark under one eye',
@@ -45,8 +54,11 @@ export const UNITS = {
   },
   catkin: {
     name: 'Catkin blade dancer (woman, Dual Wield)',
+    colors: 'black leather, bright orange and ribbon red',
+    personality: 'mischievous, restless, cheeky',
+    expression: 'a playful smirk showing one small fang, often winking',
     body: 'a petite, compact, toned athletic figure with visible abs, small and quick',
-    face: 'a human face with cat ears and no fur, short messy orange hair, green eyes, a playful smirk with one small fang',
+    face: 'a human face with cat ears and no fur, short messy orange hair, green eyes',
     clothes: 'a cropped black leather corset top, a short orange-lined black cape, fitted black leggings with knife belts, soft ankle boots',
     gear: 'twin curved daggers',
     details: 'freckles across her nose, a red ribbon choker with a little bell',
@@ -58,4 +70,4 @@ export const UNITS = {
     work: 'cooking: stirring a steaming pot over a small campfire',
   },
 };
-export const subject = u => `${u.body.startsWith('a ') ? '' : ''}an attractive ${u.name.split(' (')[0].toLowerCase()} with ${u.body}; ${u.face}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}`;
+export const subject = u => `an attractive ${u.name.split(' (')[0].toLowerCase()} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${u.colors}`;
