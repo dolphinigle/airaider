@@ -17,10 +17,11 @@ vi.mock('../src/engine/fight', async orig => ({
   },
 }));
 
-import { choices, maxHp, newGame, step } from '../src/engine';
+import { choices, maxHp, newGame, P, step } from '../src/engine';
 import type { GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
-import { advanceRun, startRun } from '../src/engine/quest';
+import { advanceRun, checkPreview, startRun } from '../src/engine/quest';
+import { SKILL_ATTR } from '../src/engine/data/content';
 
 /** A run on a 3-fight, 0-check quest with the first two mercs. */
 function run2(seed: number, nodes = 3): { s: GameState; a: string; b: string } {
@@ -49,8 +50,45 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     expect(s.quest.run!.injuries[a]).toHaveLength(1);
     advanceRun(s, []);
     const second = fight.inputs[1]!;
-    expect(second.mercs.find(m => m.id === a)!.hp).toBe(1);
-    expect(second.mercs.find(m => m.id === b)!.hp).toBe(fight.inputs[0]!.mercs.find(m => m.id === b)!.hp - 10);
+    const ma = s.roster.mercs.find(m => m.id === a)!, mb = s.roster.mercs.find(m => m.id === b)!; // + D-0324's heal after the fight
+    expect(second.mercs.find(m => m.id === a)!.hp).toBeCloseTo(1 + Math.round(P.fight.healAfterFight * maxHp(ma)));
+    expect(second.mercs.find(m => m.id === b)!.hp).toBeCloseTo(Math.min(maxHp(mb), fight.inputs[0]!.mercs.find(m => m.id === b)!.hp - 10 + Math.round(P.fight.healAfterFight * maxHp(mb))));
+  });
+
+  it('D-0324: after each won fight every merc in the squad heals a fixed share of max HP (the downed from 1 HP); injuries stay', () => {
+    const { s, a, b } = run2(43);
+    const ma = s.roster.mercs.find(m => m.id === a)!, mb = s.roster.mercs.find(m => m.id === b)!;
+    fight.script = [{ down: [a], won: true }, { down: [], won: true }];
+    advanceRun(s, []);
+    const heal = (m: typeof ma): number => Math.round(P.fight.healAfterFight * maxHp(m)); // whole HP (E-0039 playtest r5)
+    expect(s.quest.run!.hp[a]).toBeCloseTo(Math.min(maxHp(ma), 1 + heal(ma)));
+    expect(s.quest.run!.hp[b]).toBeCloseTo(Math.min(maxHp(mb), fight.inputs[0]!.mercs.find(m => m.id === b)!.hp - 10 + heal(mb)));
+    expect(ma.injuries).toHaveLength(1);
+    advanceRun(s, []);
+    expect(fight.inputs[1]!.mercs.find(m => m.id === a)!.hp).toBeCloseTo(Math.min(maxHp(ma), 1 + heal(ma)));
+  });
+
+  it('D-0324 smoke: the heal after a fight shows: a heal event per merc healed (GUI) and a run log line (both UIs)', () => {
+    const { s, a } = run2(44);
+    const ma = s.roster.mercs.find(m => m.id === a)!;
+    fight.script = [{ down: [a], won: true }];
+    const ev: import('../src/engine/types').GameEvent[] = [];
+    advanceRun(s, ev);
+    const heal = ev.find(e => e.t === 'heal' && e.unit === a);
+    expect(heal && heal.t === 'heal' && heal.hp).toBe(s.quest.run!.hp[a]);
+    expect(heal && heal.t === 'heal' && heal.amount).toBe(s.quest.run!.hp[a]! - 1);
+    expect(s.quest.run!.log.some(l => l.includes(`Patched up after it: ${ma.name} +`))).toBe(true);
+  });
+
+  it('D-0324/D-0325 smoke: a check preview names the goer\'s skill with its attribute counted (both UIs show it by the odds)', () => {
+    const s = newGame({ seed: 9 });
+    const q: Quest = clone(s.quest.board.find(x => x.nodes.some(n => n.kind === 'check'))!);
+    const m = s.roster.mercs[0]!, node = q.nodes.find(n => n.kind === 'check')!;
+    if (node.kind !== 'check') throw new Error('no check');
+    m.skills[node.skill] = { ...(m.skills[node.skill] ?? { star: 1, level: 1, xp: 0 }), level: 2 };
+    m.attrs[SKILL_ATTR[node.skill as keyof typeof SKILL_ATTR]!] = 14;
+    const c = checkPreview(s, q, [m.id]).find(x => x.skill === node.skill)!;
+    expect(c.level).toMatch(/^\d+(\.\d)? \([\d.]+ with [A-Z]{3} \d+\)$/);
   });
 
   it('15. a merc\'s 4th injury kills it, and it fights no more', () => {

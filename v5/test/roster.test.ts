@@ -5,7 +5,7 @@ import {
   attr, canLevelUp, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
   skillLevel, slotScore, starCap, starters, weeklyXp, climbStar, payWages, wage, ticketValue,
 } from '../src/engine/roster';
-import { makeBuilding } from '../src/engine/base';
+import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
   BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName,
 } from '../src/engine/data';
@@ -257,6 +257,23 @@ describe('mercs.md checklist: injuries, dismissal, captives', () => {
     expect(paid).toBeGreaterThan(0);
     expect(s.gold).toBe(-paid);
   });
+  it('D-0298 Build axis: a Fat merc eats +25% food and a Skinny one −25%; its Food score is unchanged', () => {
+    const s = game(4);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 1);
+    const [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
+    for (const m of [a, b, c]) m.traits = m.traits.filter(t => t.name !== 'Fat' && t.name !== 'Skinny');
+    b.traits.push({ kind: 'body', name: 'Fat' });
+    c.traits.push({ kind: 'body', name: 'Skinny' });
+    s.base.buildings['Mess Hall']!.jobs[0]!.workers.push(a.id);
+    s.stock = { vegetables: 100 };
+    const ev: GameEvent[] = [];
+    runHomeWork(s, [], ev);
+    consumeNeeds(s, ev);
+    const q = P.morale.basketQ;
+    expect(100 - s.stock.vegetables!).toBeCloseTo(q * (1 + 1.25 + 0.75));
+    expect(b.needs.Food).toBeCloseTo(a.needs.Food!);
+    expect(c.needs.Food).toBeCloseTo(a.needs.Food!);
+  });
 });
 
 describe('mercs.md checklist: relics', () => {
@@ -318,6 +335,11 @@ describe('quests.md checklist: tickets and the reveal', () => {
       expect(t).toMatchObject({ kind: k, star: 1.5, level: 4 });
       expect(t.text.toLowerCase()).not.toContain('ticket');
     }
+    // D-0304: the reveal never contradicts the line: a Stranger's fallback words never name a thing, an item's never a person
+    const words = (kinds: readonly ('recruit' | 'captive' | 'relic' | 'material')[]): Set<string> =>
+      new Set(Array.from({ length: 60 }, (_, i) => newTicket(s, kinds[i % kinds.length]!, 1, 1, 'quest').text.split(': ')[1]!));
+    const people = words(['recruit', 'captive']), things = words(['relic', 'material']);
+    expect([...people].filter(w => things.has(w))).toEqual([]);
   });
   it('Q19: a reveal never yields a star below the floor, and sometimes climbs', () => {
     const s = game(), out: number[] = [];
@@ -446,13 +468,12 @@ describe('the roster in a played game', () => {
 });
 
 describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', () => {
-  it('Q22: a higher Inn row raises the Strangers\' floor star, never to 5★', async () => {
+  it('Q22: higher Inn output (E × the Recruiter\'s W, D-0300) raises the Strangers\' floor star, never to 5★', async () => {
     const { innFloorStar } = await import('../src/engine/roster');
     const s = game();
     const mean = (): number => { let a = 0; for (let i = 0; i < 400; i++) a += innFloorStar(s); return a / 400; };
-    const lo = mean();
-    s.base.buildings.Inn!.tier = 4; s.base.buildings.Inn!.toggles = { wood: true, beer: true, feast: true };
-    const hi = mean();
+    s.base.output.Inn = 1; const lo = mean();
+    s.base.output.Inn = 7; const hi = mean();
     expect(hi).toBeGreaterThan(lo + 0.2);
     for (let i = 0; i < 400; i++) expect(innFloorStar(s)).toBeLessThan(5);
   });

@@ -3,9 +3,9 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, libraryOpen, prestigeInUse } from '../engine/index';
+import { NEED_OF, P, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
-import { avg, r1, unitName, type Render } from './screens/common';
+import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { ROSTER_SCREENS } from './screens/roster';
 import { QUEST_SCREENS } from './screens/quest';
@@ -15,11 +15,9 @@ export { mercLine } from './screens/common';
 
 /** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap. */
 export function header(s: GameState): string {
-  const p = s.base.prestige, inUse = prestigeInUse(s);
-  const pres = libraryOpen(s) ? `Prestige ${p.held} (in use ${inUse}, free ${p.held - inUse})` : 'Prestige closed (build the Library)';
-  const ms = s.roster.mercs, cs = s.roster.captives;
-  const cap = ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0;
-  return `Week ${s.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${s.gold} · ${pres} · Morale ${r1(avg(ms.map(m => m.morale)))}${cs.length ? ` · Terror ${r1(avg(cs.map(m => m.morale)))}` : ''} · Level cap ${cap}`;
+  const b = topBar(s), p = b.prestige;
+  const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no captives)' : r1(b.terror)} · Level cap ${b.levelCap}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */

@@ -20,6 +20,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
+       cli target <building> <good> <n|off>  make a ticked good until n in stock (D-0324; quote a building name with spaces)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku (default off: the AI answers after each step)
@@ -131,6 +132,16 @@ async function main(): Promise<void> {
       s = load(path);
       const [building, ...words] = rest;
       const r = step(s, { t: 'theme', building: building ?? '', text: words.join(' ') });
+      for (const e of r.events) printEvent(e);
+      s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, choices(s)));
+      return;
+    }
+    case 'target': { // D-0324: a make-until target, any number, outside choices (text parity with the Building card's box)
+      s = load(path);
+      const [building, good, n] = rest;
+      const r = step(s, { t: 'makeUntil', building: building ?? '', good: good ?? '', n: n == null || n === 'off' ? null : Number(n) });
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

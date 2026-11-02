@@ -41,7 +41,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 Claude's reading of the order (the decisions fix the screens, not the steps). After End week:
 1. **The quest runs** live (Retreat is the player's only input) and its rewards are banked: gold, goods, Unknowns (D-0305).
 2. **The squad comes home:** HP heals fully; injuries stay until treated (D-0305).
-3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308).
+3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
 4. **Consumption:** each merc's need baskets, and each captive's Terror basket, draw from stock (D-0300, D-0302, D-0299).
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
 6. **Wages** are paid, even into debt (D-0291, D-0298).
@@ -67,6 +67,7 @@ Claude designs the opening for the prototype (D-0309). Starting numbers are sket
 Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Mercs and work skills level 1 to 20;** reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). A skill's level is capped by the merc's level (hard) and its star (soft) (D-0291, D-0298), so the merc's level is the cap on everything.
+- **A skill's attribute scales the level it works at, everywhere it is used:** at home and in checks, × (1 + 10% a point above 10) (D-0325). Detail: [mercs.md](mercs.md).
 - **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
 - **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
 - **Captives** have Terror in place of Morale, gating their own level-up click (D-0299).
@@ -88,7 +89,7 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Prestige** is a level the base holds, from Prestige buildings, their upgrades, workers and relics (D-0292, D-0300). Research and every building upgrade hold it as a spent amount; Disable frees it; falling below what is spent dims the newest purchase first (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **The loop of loops:** Prestige unlocks more things → more things raise Morale → higher levels take harder quests → harder quests bring richer rewards and relics that raise Prestige further (D-0292).
 - **The roster grows by finding better recruits, not by losing people:** recruits are the main gacha; some are junk and the player dismisses them (D-0291, D-0321). Higher-star recruits grow more common as the game goes on (D-0291), through the Inn's effectiveness and higher quest levels and stars, never by an artificial boost (D-0300, D-0321; Claude's reading). Detail: [mercs.md](mercs.md).
-- **Balance is measured by progress:** every week brings some progress, the next goal is always within reach, and XP, Morale and Prestige grow at roughly the same pace (D-0321). Detail: balance.md (later).
+- **Balance is measured by progress:** every week brings some progress, the next goal is always within reach, and XP, Morale and Prestige grow at roughly the same pace (D-0321). Detail: [balance.md](balance.md).
 
 ## Not in v5
 
@@ -112,7 +113,9 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
 - **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).
 - **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: the one without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
-- **Starting gold and stock:** sized in the balance pass to the "Library in week 1 plus about 4 weeks of wages" sketch (Claude).
+- **Starting gold and stock:** sized to the "Library in week 1 plus about 4 weeks of wages" sketch; the numbers are in [balance.md](balance.md) (Claude).
+- **Caps and the attribute:** the Morale cap and the cap of 20 bound a skill's trained level; its attribute then scales the level it works at (D-0325), so a skill may work above its cap (Claude's reading of D-0298, D-0325).
+- **Production and use:** the Stock screen shows each good's stock beside last week's made and used; End week flags any need good whose stock is below this week's need baskets (Claude's reading of D-0308).
 - **Shortage:** a need good the week's stock can't cover for every merc with access is not served that week; a per-merc shortage order is a later detail (Claude's reading of D-0291, D-0300, D-0301, D-0308).
 - **Roster cap:** one merc per Dormitory room; a recruit needs a free room (Claude's reading of D-0291, D-0318).
 

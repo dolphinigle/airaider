@@ -3,7 +3,7 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'relic' | 'material' | 'forge' | 'theme';
+export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'relic' | 'material' | 'forge' | 'theme' | 'report';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
@@ -74,7 +74,13 @@ export interface ThemeReq extends ReqBase {
   traits: string[]; styles: string[];
 }
 
-export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | MaterialReq | ForgeReq | ThemeReq;
+/** The Base report's speech bubbles (D-0320): two or three speakers the engine picked, each with what they react to. */
+export interface ReportReq extends ReqBase {
+  kind: 'report';
+  speakers: { unit: string; who: string; about: string }[]; // who: name, race, gender, background; about: the week's event in words
+}
+
+export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | MaterialReq | ForgeReq | ThemeReq | ReportReq;
 
 export interface AiState { requests: AiRequest[] }
 

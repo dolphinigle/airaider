@@ -68,6 +68,26 @@ describe('combat.md checklist: the fight runs itself', () => {
     expect(r.outcome).toBe('wipe');
   });
 
+  it('C2: the quest sets the squad size (1 to 3); a full squad takes no more mercs, and the run keeps the player\'s order', () => {
+    for (let seed = 1; seed <= 4; seed++) {
+      let s = newGame({ seed });
+      const q = s.quest.board[0]!;
+      for (const size of [1, 2, 3] as const) {
+        q.size = size;
+        let t = step(s, choices(s).find(c => c.id === 'q1')!.cmd).state;
+        t = step(t, choices(t).find(c => c.id === 'fill')!.cmd).state;
+        expect(t.quest.plan!.squad).toHaveLength(size);
+        expect(choices(t).some(c => c.group === 'squad' && c.cmd.t === 'squad' && c.cmd.op === 'add')).toBe(false);
+        const order = [...t.quest.plan!.squad];
+        t = step(t, choices(t).find(c => c.id === 'ok')!.cmd).state;
+        t = step(t, choices(t).find(c => c.id === 'end')!.cmd).state;
+        expect(t.quest.run!.squad).toEqual(order);
+      }
+      s = newGame({ seed });
+      for (const b of s.quest.board) { expect(b.size).toBeGreaterThanOrEqual(1); expect(b.size).toBeLessThanOrEqual(3); }
+    }
+  });
+
   it('C3: a merc fires only its locked abilities; with none it never deals damage', () => {
     const r = run(fin([fm('idle', []), fm('b', ['dual-wield/quick-strike', 'polearm/sure-strike'])], [foe('x', 3000, 0.1)]));
     expect(hits(r.events, 'idle')).toEqual([]);
@@ -330,7 +350,7 @@ describe('combat.md checklist: foes and battle mods', () => {
 
   it('C22: normal foes share HP, hit and timer from the level table; the boss has bigger ones', () => {
     const q = newGame({ seed: 9 }).quest.board[2]!;
-    q.size = 2; q.star = 2; q.level = 8;
+    q.size = 2; q.star = 2; q.level = 8; q.difficulty = 'easy'; q.mods = []; // E-0039 r7: no difficulty or mod threat (balance-r7.test)
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor;
     const plain = makeFoes(q, 0);
@@ -342,6 +362,19 @@ describe('combat.md checklist: foes and battle mods', () => {
     expect(boss.hp).toBeGreaterThan(normal.hp);
     expect(boss.hit).toBeGreaterThan(normal.hit);
     expect(boss.name).toBe(q.bossName);
+  });
+
+  it('D-0295: the boss\'s place in the line depends on the boss, not always the back; the same quest gives the same line', () => {
+    const places = new Set<number>();
+    for (const q of boards()) q.nodes.forEach((n, i) => {
+      if (n.kind !== 'fight' || !n.boss) return;
+      const foes = makeFoes(q, i);
+      expect(foes.filter(f => f.boss)).toHaveLength(1);
+      expect(foes.map(f => f.name)).toEqual(makeFoes(q, i).map(f => f.name));
+      if (foes.length >= 3) places.add(foes.findIndex(f => f.boss) / (foes.length - 1));
+    });
+    expect(places.has(0)).toBe(true);
+    expect(places.has(1)).toBe(true);
   });
 
   it('C23: each foe\'s first attack comes at a random offset within its timer, then on its timer', () => {
@@ -407,7 +440,7 @@ describe('combat.md checklist: HP, injuries, wipes (with the quest run)', () => 
     expect(seen).toBeGreaterThan(0);
   });
 
-  it('C24: a merc at 0 HP gains 1 injury and starts the next fight at 1 HP', () => {
+  it('C24: a merc at 0 HP gains 1 injury and starts the next fight at 1 HP (+ D-0324\'s heal after a won fight)', () => {
     let seen = 0;
     for (let seed = 1; seed <= 30 && seen < 2; seed++) {
       let s = inRun(seed, 4, 2);
@@ -420,7 +453,7 @@ describe('combat.md checklist: HP, injuries, wipes (with the quest run)', () => 
           const m = s.roster.mercs.find(x => x.id === id);
           if (!m || m.injuries.length === before[id]) continue;
           expect(m.injuries.length).toBe(before[id]! + 1);
-          expect(s.quest.run!.hp[id]).toBe(1);
+          expect(s.quest.run!.hp[id]).toBeCloseTo(Math.min(maxHp(m), 1 + Math.round(P.fight.healAfterFight * maxHp(m))));
           expect(inj.length).toBeGreaterThan(0);
           seen++;
         }

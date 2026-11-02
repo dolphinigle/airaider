@@ -27,7 +27,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **Rolled each on its own, 5–15 on v4's bell curve:** 5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8% (D-0298). Traits then shift them (below).
 - **Minor effects, 1% a point from 10** (sketch) (D-0298, D-0320):
   - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; INT +merc XP; CHA +quest gold, summed over the squad (D-0298).
-  - **Every non-battle skill has an attribute,** which adds +1% worker output a point from 10, as one worker mod (D-0298, D-0320).
+- **Every non-battle skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output) and in checks (D-0325, D-0324). The level it works at = effective skill level × (1 + 10% × (attribute − 10)): Athletics 5 with CON 12 works at 6; a 15 is +50%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". The 14 battle skills have no attribute of their own and keep the combat effects above (D-0325, Claude's reading). The card shows both: "Cooking 5 (6 with CON 12)".
 
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
@@ -46,7 +46,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level is at most the merc's level and grows past its star cap only slowly (D-0291, D-0298).
 - **Past the star cap, skill XP falls steeply:** −80% for the first level past it, −98% for the next, and so on (sketch), so a skill gets one, rarely two, levels past its star (D-0298).
 - **A skill at the merc's level keeps its XP** and levels when the merc does (D-0298).
-- **Effective skill level = trained level (whole, from XP) + gear mods (decimal).** Every formula that reads a skill level (ability damage, work output, check odds) takes the decimal unrounded. The merc-level, star and Morale caps apply to the trained part only (D-0298, D-0304).
+- **Effective skill level = trained level (whole, from XP) + gear mods (decimal).** Every formula that reads a skill level (ability damage, work output, check odds) takes the decimal unrounded; work output and check odds take it × the attribute's factor above (D-0325). The merc-level, star and Morale caps apply to the trained part only (D-0298, D-0304).
 - **Battle skills:** 0, 1 or 2 per merc, one locked ability each; an ability's level is its skill's (D-0293, D-0298, D-0308). A merc with no battle skill can still quest for checks (D-0308). Abilities and mods: [combat.md](combat.md).
 
 ### Rolling a merc's skills
@@ -93,20 +93,20 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
   | Temperate / Greedy | wage −20%, squad quest gold −5% | wage +20%, squad quest gold +5% |
   | Diligent / Lazy | +10% home output, −1 Morale | +1 Morale, −10% home output |
 
-  Mood spectrum (at most one): Depressive −2 Morale, Pessimist −1, Optimist +1, Sanguine +2 (D-0298).
+  Mood spectrum (at most one, on 30% of mercs, sketch): Depressive −2 Morale, Pessimist −1, Optimist +1, Sanguine +2 (D-0298).
 - **Injury:** earned on quests (below).
 
 ### Injuries and death
-- **A merc at 0 HP is out of the fight and takes 1 injury;** it returns with 1 HP in the next fight (D-0305). Detail: [combat.md](combat.md), [quests.md](quests.md).
+- **A merc at 0 HP is out of the fight and takes 1 injury;** it returns in the next fight from 1 HP plus the fixed heal after each fight (D-0305, D-0324). Detail: [combat.md](combat.md), [quests.md](quests.md).
 - **Each injury is an injury trait at −4 to one attribute,** kept until treated (D-0298, D-0305): Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON.
 - **At most 3 injuries; the 4th kills** (D-0305). Death and dismissing are the only losses (D-0291).
-- **The Infirmary's Patient Job heals injuries:** each injury needs work points from the Doctor's output, more for a higher-level merc; one injury at a time, the worst first (D-0305). Detail: [base.md](base.md).
+- **The Infirmary's Patient Job heals injuries:** each injury needs work points from the Doctor's output, more for a higher-level merc; one injury at a time, the worst (oldest) first; with no Doctor a Patient heals slowly on its own (D-0305; Claude's reading, E-0039). Detail: [base.md](base.md), [quests.md](quests.md).
 
 ### Gear on the merc
 - **One kit worn, no slots; a locker of 4 (1 worn, 3 spare),** swapped freely between quests (D-0304).
 - **A kit is the whole outfit** ("Worn Mercenary Outfit"): a star, an item level and skill mods, no subtype, no Craftsmanship (D-0304).
-- **A mod adds a decimal skill level** to any skill, battle or not ("+0.8 Doctor"), growing with its stars to about +3 at 5★ (sketch) (D-0304).
-- **The item level caps the mods' stars** (the relic cap table below); the kit's star tilts them. Mod count starts from v4's odds (1★ 60/40 for 0/1 mods … 5★ 30/60/10 for 2/3/4), sketch (D-0304).
+- **A mod adds a decimal skill level** to any skill, battle or not ("+0.9 Doctor"), growing with its stars to about +3 at 5★ (sketch) (D-0304).
+- **The item level caps the mods' stars** (the relic cap table below); the kit's star tilts them. Mod count starts from v4's odds, with a 1★ piece always 1 mod (v4's 0-mod chance dropped: a 0-mod piece does nothing); the table is in [quests.md](quests.md) (D-0304, sketch).
 - **Forging:** an identified material is sold, or forged for gold at the Smithy (built, no worker) onto one merc. The forge rolls one outcome: as is (most); +1 random mod; one mod +½★, even past the level cap (rare); one mod −½★ (rare). It never destroys the piece; 5★ stays the hard cap (D-0300, D-0304).
 - **Forged gear is bound to its merc and never sells** (D-0304). **Gear quality** is its highest mod star (D-0304).
 - **Captives wear kits too** (D-0300, D-0304).
@@ -192,7 +192,7 @@ Every Type has the same shape (D-0299):
 - **Faces** (mercs and captives) show initials until the image lands, and always outside Luna mode, since images are made only in Luna mode. Claude's reading of D-0316, D-0320 and D-0323.
 - **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
 - **Trainee XP** is merc XP, scaled by the training building's output. Claude's reading of D-0300.
-- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; a Trainee's XP is the Trainee XP × its share of the training building's output; a skill at the merc's level banks at most one level's XP. Claude's reading (build).
+- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); a skill at the merc's level banks at most one level's XP. Claude's reading (build).
 - **Relic Craftsmanship** is rolled from the relic's star and is not capped by its level (the level caps quality stars only). Claude's reading (build).
 - **Looks:** a Looks body trait is the Very step (±2 CHA) 25% of the time (sketch). Claude's reading (build).
 
@@ -211,6 +211,7 @@ None.
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 battle skills; a new game's 3 starter mercs include exactly 2 with a battle skill (D-0298).
 11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).
+11a. A non-battle skill works, at home and in checks, at its effective level × (1 + 0.1 × (its attribute − 10)); a battle skill's level is untouched by it (D-0325).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
 13. A background has no gameplay effect beyond the skill deal (D-0298).
 14. A merc at 0 HP takes 1 injury; each injury is −4 to one attribute until the Infirmary heals it; the 4th injury kills (D-0298, D-0305).

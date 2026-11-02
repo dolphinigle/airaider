@@ -8,7 +8,7 @@ import type { BuildingState, GameEvent, GameState, Merc, WorkLine } from '../typ
 import { allUnits, round1 } from '../util';
 import { gearQuality } from '../roster';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotOpen, slotScore,
+  activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
@@ -85,17 +85,19 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
 }
 
 /**
- * D-0300, D-0302: lowest stock first among the ticked, unlocked goods, again and again until the week's WP is spent; a unit
- * costs its own work and consumes its recipe's inputs; the last step is fractional; a good whose inputs are short is skipped;
- * among recipes, the first with inputs in stock is used (base.md Open details "Production picks").
+ * D-0300, D-0302, D-0324: lowest stock first among the ticked, unlocked goods below their make-until target (a good with no
+ * target always counts), again and again until the week's WP is spent; a unit costs its own work and consumes its recipe's
+ * inputs; the last step is fractional and stops at the target; a good whose inputs are short is skipped; among recipes, the
+ * first with inputs in stock is used (base.md Open details "Production picks").
  */
 function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): Record<string, number> {
-  const unlocked = new Set(unlockedGoods(s, b, act));
+  const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
   const goods = b.ticks.filter(g => unlocked.has(g)), made: Record<string, number> = {}, skip = new Set<string>();
+  const room = (g: string): number => (targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0));
   for (let guard = 0; wp > EPS && guard < 10000; guard++) {
-    const g = goods.filter(x => !skip.has(x)).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
+    const g = goods.filter(x => !skip.has(x) && room(x) > EPS).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
     if (!g) break;
-    const work = unitWork(g), step = Math.min(1, wp / work);
+    const work = unitWork(g), step = Math.min(1, wp / work, room(g));
     const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
     const recipe = recipes.length ? recipes.find(r => r.every(x => (s.stock[x] ?? 0) + EPS >= step)) : [];
     if (!recipe) { skip.add(g); continue; }
@@ -189,7 +191,7 @@ export function prestigeSources(s: GameState, output: Record<string, number> = s
   const src: Record<string, number> = {
     buildings: bs.length * pr.perBuilding,
     upgrades: upgrades * pr.perUpgrade,
-    relics: relicsInUse(s).reduce((a, r) => a + r.star, 0) * pr.perRelicStar, // balance.md: a placed relic gives its star
+    relics: relicsInUse(s).reduce((a, r) => a + r.star * slotEff(s, r.slot!), 0) * pr.perRelicStar, // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292)
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
@@ -260,18 +262,20 @@ const itemGood = (s: GameState, u: Merc, goods: string[], short: Set<string>): s
 interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null }[]; q: number }
 
 /** Each unit's baskets this week, given the goods already found short (base.md "Split baskets", D-0302). */
-function baskets(s: GameState, short: Set<string>): Basket[] {
+function baskets(s: GameState, short: Set<string>, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
     for (const need of u.captive ? DREADS : NEEDS) {
-      if (!needServing(s, need)) continue;
+      if (!serving(s, need)) continue;
       const items: Basket['items'] = [];
       for (const i of servedItems(s, need)) {
         if (!i.goods.length) { items.push({ tier: i.tier, good: null }); continue; } // a room or service (Common Room, Den)
         const g = itemGood(s, u, i.goods, short);
         if (g) items.push({ tier: i.tier, good: g });
       }
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) });
+      // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
+      const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
+      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) * eats });
     }
   }
   return out;
@@ -281,6 +285,21 @@ function draws(b: Basket): Record<string, number> {
   const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
   for (const i of goods) add(out, i.good!, (b.q / goods.length) * (P.base.durableGoods.includes(i.good!) ? P.base.durableRate : 1));
   return out;
+}
+
+/** Read helper (End week): goods whose stock now is below what this week's need baskets draw, so the player sees a need
+ *  about to go unserved before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unserved unwarned). */
+export function needsShort(s: GameState): { good: string; have: number; need: number }[] {
+  const demand: Record<string, number> = {};
+  // this week's serving: the need building is up and staffed by someone home (last week's output is not known yet)
+  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
+  const staffed = (st: GameState, need: string): boolean => {
+    const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
+    return !!b && b.eff > 0 && (!b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w))));
+  };
+  for (const b of baskets(s, new Set(), staffed)) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
+  return Object.entries(demand).filter(([g, n]) => (s.stock[g] ?? 0) + EPS < n)
+    .map(([good, need]) => ({ good, have: Math.round((s.stock[good] ?? 0) * 10) / 10, need: Math.round(need * 10) / 10 }));
 }
 
 /**
@@ -340,7 +359,7 @@ function roomRelicMorale(s: GameState, u: Merc): number {
   if (i < 0) return 0;
   const slot = { kind: u.captive ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
-  return r ? slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint : 0;
+  return r ? slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint * slotEff(s, slot) : 0; // D-0292: × its node's efficiency
 }
 
 /**

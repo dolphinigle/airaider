@@ -70,6 +70,9 @@ export function sampleRequests(seed: number): AiRequest[] {
   // a run: the first quest with its squad, then End week
   for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
   take(s);
+  // the Base report's bubbles: the run played out, the week resolved
+  s = step(s, { t: 'goAll' }).state;
+  take(s);
   return [...out.values()];
 }
 

@@ -153,11 +153,11 @@ describe('params follow docs/design/balance.md', () => {
     expect(questBudget(1, 'hard', 20, 1)).toBe(690); // E-0039 r4: hard 6
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
-    const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const };
+    const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat
     q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const foes = makeFoes(q, 0, s.rng);
     expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2, -1);
-    expect(foes.at(-1)!.hp).toBeCloseTo(2 * foes[0]!.hp, -1);
+    expect(foes.find(f => f.boss)!.hp).toBeCloseTo(2 * foes.find(f => !f.boss)!.hp, -1);
     expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2, 1);
   });
 });

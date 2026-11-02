@@ -3,13 +3,12 @@
 
 import { useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameState } from '../engine/types';
-import { libraryOpen, prestigeInUse } from '../engine/index';
+import { topBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { SAVE, load, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { r1 } from './look';
 
-const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 
 // ------------------------------------------------------------ the AI mode menu (v4's, D-0211, D-0275, D-0322)
 
@@ -63,21 +62,20 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
 // ------------------------------------------------------------ the top bar
 
 export function TopBar({ s, ai, aiBusy, onTitle, onLoad }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void }) {
-  const p = s.base.prestige, inUse = prestigeInUse(s), ms = s.roster.mercs, cs = s.roster.captives;
-  const levelCap = ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0;
+  const b = topBar(s), p = b.prestige;
   const [menu, setMenu] = useState(false);
   const file = useRef<HTMLInputElement | null>(null);
   const stat = (k: string, v: string, title?: string, icon?: string) => <div className="stat" title={title}><span>{icon} {k}</span><b>{v}</b></div>;
   return (
     <header className="gamebar">
-      {stat('Week', String(s.week), `Week ${s.week} · ${s.phase}`, '📅')}
-      {stat('Gold', String(s.gold), s.gold < 0 ? 'In debt: wages were paid into debt' : undefined, '🪙')}
-      {libraryOpen(s)
-        ? stat('Prestige', `${p.held} · ${inUse} used`, `Held ${p.held}, in use ${inUse}, free ${p.held - inUse}`, '◆')
+      {stat('Week', String(b.week), `Week ${b.week} · ${s.phase}`, '📅')}
+      {stat('Gold', String(b.gold), b.gold < 0 ? 'In debt: wages were paid into debt' : undefined, '🪙')}
+      {p
+        ? stat('Prestige', `${p.held} · ${p.inUse} used`, `Held ${p.held}, in use ${p.inUse}, free ${p.held - p.inUse}`, '◆')
         : stat('Prestige', 'closed', 'Build the Library to open research and Prestige', '◆')}
-      {stat('Morale', r1(avg(ms.map(m => m.morale))), 'Average Morale of the mercs', '🙂')}
-      {cs.length ? stat('Terror', r1(avg(cs.map(m => m.morale))), 'Average Terror of the captives', '⛓️') : null}
-      {stat('Level cap', `Lv ${levelCap}`, 'The lowest level Morale supports', '⤒')}
+      {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
+      {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No captives' : 'Average Terror of the captives', '⛓️')}
+      {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}
       <div className="bar-end">
         <AiMenu ai={ai} busy={aiBusy} />
         <SoundControl />

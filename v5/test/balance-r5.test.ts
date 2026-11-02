@@ -29,7 +29,7 @@ describe('E-0039 r5: checks', () => {
 
   it('most checks ask a skill the board\'s squad passes better than a merc without it; every gate is one it passes at gateMinChance', () => {
     const checks = qs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
-    const none = (q: Quest): number => Math.max(P.quest.checkClamp[0]!, P.quest.checkBase - P.quest.checkPerLevel * P.quest.checkLevelShare * q.level);
+    const none = (q: Quest): number => Math.max(P.quest.checkClamp[0]!, P.quest.checkAt - P.quest.checkSlope); // D-0324: no skill, level 0
     const squadOnes = checks.filter(({ q, n }) => best(q, n.skill) > none(q) + 1e-9).length;
     expect(squadOnes / checks.length).toBeGreaterThan(0.6);
     for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);

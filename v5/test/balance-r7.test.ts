@@ -1,0 +1,72 @@
+// E-0039 round 7 (balance tuner): the board's level from the squad's mean strength, varied check skills and gates at 50%+,
+// even-threat battle mods (D-0310), and the estimate's stall on a Regenerating foe the squad can't outpace.
+// quests.md and combat.md Open details (Claude's readings).
+import { describe, expect, it } from 'vitest';
+import { choices, estimateFight, fightMerc, makeFoes, maxHp, newGame, P, step } from '../src/engine';
+import type { GameState, Merc, Quest } from '../src/engine/types';
+import { clone } from '../src/engine/util';
+import { autoPick } from '../src/cli/policy';
+import { checkChance, makeBoard } from '../src/engine/quest';
+import { boardSquad, squadLevel } from '../src/engine/quest/board';
+
+function played(seed: number, week: number): GameState {
+  let s = newGame({ seed });
+  for (let i = 0; i < 20000 && s.week < week; i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
+  return s;
+}
+/** A merc fighting at `lv`: merc level, Morale level and its battle skill all at lv. */
+function fightAt(m: Merc, lv: number, like: Merc): void {
+  if (!m.battle.length) m.battle = [clone(like.battle[0]!)];
+  m.level = lv; m.moraleLevel = lv;
+  m.skills[m.battle[0]!.skill] = { star: 1, level: lv, xp: 0 };
+}
+
+describe('E-0039 r7: the board level follows the squad\'s strength', () => {
+  it('a weak third fighter pulls the level less than the plain mean; an even squad reads its level', () => {
+    const s = newGame({ seed: 7 });
+    const [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
+    const like = s.roster.mercs.find(m => m.battle.length)!;
+    fightAt(a, 12, like); fightAt(b, 12, like); fightAt(c, 6, like);
+    expect(squadLevel(s, 3)).toBeGreaterThan(10); // the plain mean is 10
+    fightAt(c, 12, like);
+    expect(squadLevel(s, 3)).toBe(12);
+  });
+});
+
+describe('E-0039 r7: checks', () => {
+  const s = played(3, 30);
+  const qs: Quest[] = Array.from({ length: 30 }, (_, i) => { const x = clone(s); x.rng = newGame({ seed: 700 + i }).rng; return makeBoard(x); }).flat();
+  const checks = qs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
+
+  it('check skills vary: no one skill asks most checks', () => {
+    const count = new Map<string, number>();
+    for (const { n } of checks) count.set(n.skill, (count.get(n.skill) ?? 0) + 1);
+    expect(count.size).toBeGreaterThanOrEqual(4);
+    expect(Math.max(...count.values()) / checks.length).toBeLessThan(0.5);
+  });
+
+  it('every gate is a check the board\'s squad passes at least gateMinChance', () => {
+    const best = (q: Quest, k: string): number => Math.max(...boardSquad(s, q.size).map(m => checkChance(m, k as never, q.level)));
+    for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
+  });
+});
+
+describe('E-0039 r7: even-threat battle mods and the Regenerating stall', () => {
+  const s = played(2, 20);
+  const q0 = s.quest.board[1]!;
+
+  it('a mod scales the foes by its threat', () => {
+    const hp = (q: Quest): number => makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
+    const plain = hp({ ...q0, mods: [] }), swarm = { ...q0, mods: ['Swarm'] } as Quest;
+    swarm.nodes = swarm.nodes.map(n => (n.kind === 'fight' ? { ...n, foes: q0.nodes[0]!.kind === 'fight' ? q0.nodes[0]!.foes : 3 } : n));
+    expect(hp(swarm) / plain).toBeCloseTo(P.fight.modThreat.Swarm!, 1);
+  });
+
+  it('the estimate reads a stall when the squad cannot outpace a lone foe\'s regeneration', () => {
+    const squad = boardSquad(s, q0.size).map(m => fightMerc(s, m, maxHp(m)));
+    const foes = makeFoes({ ...q0, mods: ['Regenerating'] }, 0).map(f => ({ ...f, hp: f.hp * 100, maxHp: f.maxHp * 100 }));
+    const e = estimateFight({ level: q0.level, star: q0.star, mods: ['Regenerating'], weak: null, resist: null, immune: false, mercs: squad, foes });
+    expect(e.note).toBe('stalls');
+    expect(e.win).toBe(0);
+  });
+});

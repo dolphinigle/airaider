@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
-import { P, attr, forgeCost, freeCells, freeRooms, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -18,7 +18,9 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
-  return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${isWorkSkill(k) ? ` ${SKILL_ATTR[k]}` : ''} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
+  // D-0325: a work skill shows the level it works at with its attribute ("works at 6 with CON 12")
+  const eff = effLevel(m, k), at = isWorkSkill(k) ? ` ${SKILL_ATTR[k]}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${SKILL_ATTR[k]} ${attr(m, SKILL_ATTR[k])})` : ''}` : '';
+  return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
 };
 
 /** The merc card (ui-ai.md screen table): everything on the card as text. */

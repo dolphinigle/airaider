@@ -65,7 +65,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
   const end = byId(cs, 'end'), board = byId(cs, 'board');
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   const idle = idleUnits(s);
-  const pv = end?.preview as { idle?: number; prestige?: { held: number; dims: { label: string; eff: number }[] } | null } | undefined;
+  const pv = end?.preview as { idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null } | undefined;
   const builds = cs.filter(c => c.cmd.t === 'build').length;
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05);
   return (
@@ -97,6 +97,8 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
       <div className="endbar">
         <div className="note">
           {pv?.idle ? <span className="warnline">{pv.idle} with no Job. </span> : null}
+          {pv?.unserved?.length ? <span className="warnline">Not served: {pv.unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}. </span> : null}
+          {pv?.short?.length ? <span className="warnline">Short for the needs: {pv.short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it). </span> : null}
           {pv?.prestige ? <span>Prestige next week about <b>{pv.prestige.held}</b>{pv.prestige.dims.length ? <> · dims {pv.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}</> : null}</span> : null}
           {q ? <span> · the squad departs for {q.title}</span> : null}
         </div>

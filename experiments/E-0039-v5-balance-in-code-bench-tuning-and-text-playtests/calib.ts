@@ -3,7 +3,7 @@
 // Prints, per battle-mod group, the sim ÷ estimate ratio of fight seconds and HP lost (fights at full HP), the fight win
 // calibration (estimate bins → sim), and with --quests the quest win calibration by difficulty and squad size.
 import { readFileSync } from 'node:fs';
-import { estimateFight, estimateQuest, fightMerc, makeFoes, maxHp } from '../../v5/src/engine/index';
+import { P, estimateFight, estimateQuest, fightMerc, makeFoes, maxHp } from '../../v5/src/engine/index';
 import { runFight } from '../../v5/src/engine/fight';
 import { applySets } from '../../v5/src/cli/bench';
 import { seedRng } from '../../v5/src/engine/rng';
@@ -76,6 +76,7 @@ for (const snap of snaps) for (const { quest: q0, squad } of snap.quests) {
         const r = runFight(inp, rng);
         if (i > 0) { const e = estimateFight(inp); carried.push([e.ratio, r.won ? 1 : 0]); const cb = cbins[Math.min(9, Math.floor(e.win * 10))]!; cb.n++; cb.est += e.win; cb.sim += r.won ? 1 : 0; }
         for (const x of r.mercs) hp[x.id] = x.downed ? 1 : x.hp;
+        if (r.won) for (const m of squad) hp[m.id] = Math.min(full(m), hp[m.id]! + P.fight.healAfterFight * full(m)); // D-0324 (round 6)
         ok = r.won;
       }
       if (ok) wins++;

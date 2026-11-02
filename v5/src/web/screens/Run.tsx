@@ -7,7 +7,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
 import { checkPreview, choices, maxHp, nextFight, starText } from '../../engine/index';
-import { PROPS, SKILL_ICON, byId, cap, checkProp, foeImg, pct, type Pose } from '../look';
+import { PROPS, SKILL_ICON, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Silhouette, Sprite } from '../ui';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
@@ -44,7 +44,7 @@ function NextNode({ s }: { s: GameState }) {
   }
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-  return c ? <span> · next: {SKILL_ICON[c.skill] ?? ''} {c.skill} check by {c.name} <b>{pct(c.chance)}</b> (pass +{n.pass.amount}g / fail {n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`})</span> : null;
+  return c ? <span> · next: {SKILL_ICON[c.skill] ?? ''} {c.skill} check by {c.name} ({c.skill} {c.level}) <b>{pct(c.chance)}</b> (pass +{n.pass.amount}g / fail {n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`})</span> : null;
 }
 
 export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
@@ -117,7 +117,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             break;
           }
           case 'heal': patch(e.unit, () => ({ hp: e.hp })); pop(e.unit, `+${e.amount}`, 'heal'); break;
-          case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, e.token === 'noHeal' ? 'no heal' : cap(e.token), 'good'); break;
+          case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, cap(tokenLabel(e.token)), 'good'); break;
           case 'down': patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); say(e.text, e.side === 'merc' ? 'bad' : ''); if (e.side === 'merc') sfx('death'); break;
           case 'fightEnd': {
             const won = e.outcome === 'win';
@@ -198,9 +198,9 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         {actors.map(a => (
           <div key={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''} pose-${a.pose}`} style={{ left: `${a.x}%` }}>
             {a.side !== 'prop' && <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />}
-            {a.side !== 'prop' && <span className="aname">{a.name.split(' ')[0]}{a.tokens.length ? ` · ${a.tokens.join(' ')}` : ''}</span>}
+            {a.side !== 'prop' && <span className="aname">{a.name.split(' ')[0]}{a.tokens.length ? ` · ${a.tokens.map(tokenLabel).join(', ')}` : ''}</span>}
             {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-              : a.side === 'foe' ? (foeImg(a.family ?? '', a.pose) ? <img src={foeImg(a.family ?? '', a.pose)!} alt={a.name} /> : <Silhouette name={a.name} tone={a.boss ? 'boss' : 'foe'} pose={a.pose} />)
+              : a.side === 'foe' ? (foeImg(a.family ?? '', a.pose, a.boss) ? <img src={foeImg(a.family ?? '', a.pose, a.boss)!} alt={a.name} /> : <Silhouette name={a.name} tone={a.boss ? 'boss' : 'foe'} pose={a.pose} />)
                 : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
             {pops.filter(p => p.id === a.id).map(p => <span key={p.key} className={`dmg ${p.cls}`}>{p.text}</span>)}
           </div>

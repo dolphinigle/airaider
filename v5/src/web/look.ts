@@ -28,11 +28,12 @@ export const buildingSlug = (name: string): string => name.toLowerCase().replace
  * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
 export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(name)}-t${tier}.jpg`;
 
-/** Foe sheets that ship: one per family (D-0310, D-0323); only the undead sheet exists yet, the rest are silhouettes. */
+/** Foe sheets that ship: per family a normal and a boss sheet (D-0310, D-0323; keys `Family` and `Family boss`); only the undead
+ * normal sheet exists yet. A boss with no boss sheet wears its family's normal one; a family with none shows a silhouette. */
 const FOE_ART: Record<string, string> = { Undead: 'undead' };
 export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
-export const foeImg = (family: string, pose: Pose): string | null => {
-  const k = FOE_ART[family];
+export const foeImg = (family: string, pose: Pose, boss = false): string | null => {
+  const k = (boss ? FOE_ART[`${family} boss`] : undefined) ?? FOE_ART[family];
   if (!k) return null;
   return `img/${k}-${pose === 'attack' || pose === 'hurt' ? pose : 'idle'}.webp`;
 };
@@ -48,6 +49,7 @@ export const initials = (name: string): string => name.split(/\s+/).filter(Boole
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const pct = (x: number): string => `${Math.round(x * 100)}%`;
 export const cap = (s: string): string => s.charAt(0).toUpperCase() + s.slice(1);
+export const tokenLabel = (t: string): string => t === 'noHeal' ? 'no heal' : t; // fight tokens as words (sim.ts token kinds)
 
 // ------------------------------------------------------------ choices: the GUI's only way to act (D-0201)
 

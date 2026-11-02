@@ -11,23 +11,24 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, canBuyWare, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
+import { buyWare, canBuyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
 import { buildingOutput } from '../base';
 import { starText } from '../text';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
 import type { Quest } from '../types';
 
-export { makeBoard, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS } from './board';
+export { makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, retreatRun, startRun } from './run';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
-export function checkPreview(s: GameState, quest: Quest, squad: string[]): { skill: string; unit: string | null; name: string; chance: number; failsQuest: boolean }[] {
+/** `level` is the goer's skill with its attribute counted ("1 (1.1 with INT 11)", D-0324, D-0325): the line both UIs show by the odds. */
+export function checkPreview(s: GameState, quest: Quest, squad: string[]): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean }[] {
   const ms = squad.map(id => findMerc(s, id)!).filter(Boolean);
   return quest.nodes.flatMap(n => {
     if (n.kind !== 'check') return [];
     const m = checker(ms, n.skill);
-    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', chance: m ? checkChance(m, n.skill, quest.level) : 0, failsQuest: n.fail.kind === 'fail' }];
+    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level) : 0, failsQuest: n.fail.kind === 'fail' }];
   });
 }
 

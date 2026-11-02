@@ -68,6 +68,22 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: ScreenProp
   );
 }
 
+// D-0324: a make-until target takes any number, so it is outside choices() like the theme (index.ts OUTSIDE_CHOICES); the base
+// module checks it. Text parity: the CLI's `target <building> <good> <n|off>` and the listed mk<n> / mk<n>x choices.
+function TargetBox({ name, good, cur, cs, send }: { name: string; good: string; cur: number | undefined } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const [n, setN] = useState('');
+  const up = findChoice(cs, 'makeUntil', x => x.good === good && x.n != null);
+  const set = (v: number | null): void => send({ id: 'makeUntil', label: v == null ? `Clear the ${good} target` : `Make ${good} until ${v}`, cmd: { t: 'makeUntil', building: name, good, n: v } });
+  return (
+    <form className="row" onSubmit={e => { e.preventDefault(); const v = Number(n); if (n.trim() && Number.isFinite(v) && v >= 0) { set(v); setN(''); } }}>
+      <input className="txt num" style={{ width: '5em' }} inputMode="numeric" value={n} placeholder={cur != null ? String(cur) : 'until…'} aria-label={`Make ${good} until`} onChange={e => setN(e.target.value)} />
+      <button type="submit" className="btn small" disabled={!n.trim()}>Set</button>
+      {up && <ChoiceBtn c={up} send={send} kind="small" title={up.label}>{`→ ${(up.cmd as { n: number }).n}`}</ChoiceBtn>}
+      {cur != null && <button type="button" className="btn small" onClick={() => set(null)}>Clear</button>}
+    </form>
+  );
+}
+
 export function Building({ s, cs, send, aiOn }: ScreenProps) {
   const name = s.screen.id ?? '', b = s.base.buildings[name], def = BUILDINGS[name];
   if (!b || !def) return <section className="screen"><ScreenHead title={name || 'Building'} cs={cs} send={send} /><p className="note">Not built.</p></section>;
@@ -120,9 +136,14 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
               <h3>Production checklist</h3>
               <div className="checks">{goods.map(g => {
                 const c = findChoice(cs, 'tick', x => x.good === g), on = b.ticks.includes(g);
-                return <label key={g} className="toggle"><input type="checkbox" checked={on} disabled={!c} onChange={() => c && send(c)} /> {goodIcon(g)} {g} <span className="chip">stock {r1(s.stock[g] ?? 0)}</span></label>;
+                return (
+                  <div key={g} className="row">
+                    <label className="toggle"><input type="checkbox" checked={on} disabled={!c} onChange={() => c && send(c)} /> {goodIcon(g)} {g} <span className="chip">stock {r1(s.stock[g] ?? 0)}{b.targets?.[g] != null ? ` / ${b.targets[g]}` : ''}</span></label>
+                    {on && <TargetBox name={name} good={g} cur={b.targets?.[g]} cs={cs} send={send} />}
+                  </div>
+                );
               })}</div>
-              <p className="note small">Makes the lowest-stock ticked good until the week's work is spent.</p>
+              <p className="note small">Makes the lowest-stock ticked good below its target until the week's work is spent; a good with no target is made as stock allows (D-0324).</p>
             </div>
           )}
           {toggles.length > 0 && (
@@ -156,7 +177,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         </div>
       </div>
       <Tree s={s} name={name} cs={cs} send={send} />
-      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood']} />
+      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil']} />
     </section>
   );
 }

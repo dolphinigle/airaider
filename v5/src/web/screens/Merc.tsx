@@ -8,7 +8,7 @@ import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, SKILL_ATTR, TRAIT_ATTRS, isWorkSkill, type SkillName } from '../../engine/data';
 import {
-  P, attr, attrBonus, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+  P, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, mercImg, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Silhouette, Stars } from '../ui';
@@ -37,12 +37,12 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   const attrName = isWorkSkill(k) ? SKILL_ATTR[k] : null;
   return (
     <tr>
-      <td>{SKILL_ICON[k] ?? '•'} {k}</td>
+      <td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td>
       <td><span className="chip">{(COMMON_SKILLS as readonly string[]).includes(k) ? 'common' : 'specific'}</span></td>
       <td><Stars n={v.star} /></td>
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td>{attrName ? `${ATTR_ICON[attrName]} ${attrName}` : ''}</td>
+      <td className="nw">{attrName ? `${ATTR_ICON[attrName]} ${attrName}` : ''}{attrName && r1(effLevel(m, k)) !== r1(t + g) ? <span className="note small"> works at {r1(effLevel(m, k))}</span> : null}</td>
       <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
     </tr>
   );
@@ -88,8 +88,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
 
           <h3>Attributes</h3>
           <div className="attrs">{ATTRS.map(a => {
-            const v = attr(m, a), d = Math.round(attrBonus(m, a) * 100);
-            return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]}</small></div>;
+            const v = attr(m, a), d = Math.round(attrBonus(m, a) * 100), k = Math.round(P.roster.skillAttr * (v - 10) * 100); // D-0325: its skills' level
+            return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
           })}</div>
 
           {(!m.captive || m.battle.length > 0) && <>

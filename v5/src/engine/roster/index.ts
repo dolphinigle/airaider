@@ -14,7 +14,7 @@ import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
   PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_SUBTYPES, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  WORK_SKILLS, isBattleSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+  SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
 } from '../data';
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine,
@@ -67,6 +67,25 @@ export function trainedLevel(m: Merc, skill: SkillName): number {
  */
 export function skillLevel(m: Merc, skill: SkillName): number {
   return trainedLevel(m, skill) + gearBonus(m, skill);
+}
+
+/** The attribute a skill reads (D-0298's pairs), or null for the 14 battle skills (D-0325: they keep their combat effects). */
+export const skillAttr = (skill: SkillName): Attr | null => (isWorkSkill(skill) ? SKILL_ATTR[skill] : null);
+
+/**
+ * D-0325 (D-0324 for checks): the level a skill works at, everywhere it is used (home work, Job output, checks): effective
+ * skill level × (1 + 10% a point of its attribute from 10), points below 10 lowering it the same way. Battle skills: the
+ * effective level as it is (D-0298's STR/DEX/CON effects apply in the fight). Every use goes through here.
+ */
+export function effLevel(m: Merc, skill: SkillName): number {
+  const a = skillAttr(skill);
+  return a ? Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, a) - 10))) : skillLevel(m, skill);
+}
+
+/** D-0325, for the screens: "5" or "5 (6 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
+export function effLevelText(m: Merc, skill: SkillName): string {
+  const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill)), a = skillAttr(skill);
+  return a && eff !== lv ? `${lv} (${eff} with ${a} ${attr(m, a)})` : `${lv}`;
 }
 
 /** HP from level and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
@@ -385,24 +404,24 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   return true;
 }
 
-/** balance.md "Tickets": the Inn's floor-star row = 1 + Inn tier steps + running Inn toggles (v4's rows); never a 5★ floor. */
-export function innFloorStar(s: GameState): number {
-  const inn = s.base.buildings.Inn;
-  const rows = P.quest.innRows, row = rows[Math.min(rows.length - 1, (inn ? inn.tier - 1 + Object.values(inn.toggles).filter(Boolean).length : 0))]!;
+/** A floor star from v4's rows (P.quest.innRows, balance.md "Tickets") at `steps` output steps above 1, clamped to the table; never a 5★ floor. */
+function rowStar(s: GameState, steps: number): number {
+  const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
   return weighted(s.rng, row.map((_, i) => 1 + 0.5 * i), x => row[(x - 1) * 2]!);
 }
 
-// ------------------------------------------------------------ the Market's wares (quests.md "The Market"; the quest module owns its screen)
+/**
+ * D-0300: the Inn's output (last week's E × its Recruiter's W: tiers, toggles, effectiveness nodes, a relic and the Recruiter's
+ * Leadership, attribute counted by D-0325) raises the Strangers' floor star, one row a P.quest.innRowPerOutput above 1, as the
+ * Market's Trader does. Was its tier and toggles alone, which left the Recruiter's skill and the effectiveness nodes out.
+ */
+export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
 
 /** D-0300: buying needs the Market's Trader in its Job; selling never does. */
 export const traderAtWork = (s: GameState): boolean => (s.base.buildings.Market?.jobs[0]?.workers.length ?? 0) > 0;
 
 /** A Market Unknown's floor star: the Inn's rows, one row up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
-function marketFloorStar(s: GameState): number {
-  const rows = P.quest.innRows, out = buildingOutput(s, 'Market');
-  const row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor((out - 1) / P.roster.marketRowPerOutput)))]!;
-  return weighted(s.rng, row.map((_, i) => 1 + 0.5 * i), x => row[(x - 1) * 2]!);
-}
+const marketFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
 
 /**
  * The week's stall (D-0300, D-0305, D-0320; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
@@ -493,7 +512,9 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
 export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
   const bs = m.battle.map(b => `${b.name} (${b.skill})`).join(', ');
-  return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no battle skill'}; ${top.join(', ') || 'no starred skill'}`;
+  // D-0325: an attribute scales every skill it pairs with (±10% a point from 10), so the keep / hire choice shows them (E-0039 playtest r5)
+  const at = ATTRS.map(a => `${a} ${attr(m, a)}`).join(' ');
+  return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no battle skill'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };
 export const relicSummary = (x: Relic): string =>
   `${x.type}${x.subtype ? '/' + x.subtype : ''}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${q.group}: ${q.value} ${starText(q.star)}`).join('')}`;

@@ -6,14 +6,14 @@ import { P } from '../params';
 import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, isBattleSkill } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick } from '../rng';
-import { skillLevel } from '../roster';
+import { effLevel, effLevelText } from '../roster';
 import { allUnits, err, findUnit, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
-import { NEED_OF, RELIC_NODE, buildCost, copyTier, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { NEED_OF, RELIC_NODE, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { needItems, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
@@ -89,6 +89,17 @@ export function unstaffedNeeds(s: GameState): { need: string; building: string }
   });
 }
 
+/**
+ * The state as it would stand with one relic moved to `slot` (null: taken out; the slot's old relic comes out): a shallow
+ * view for projections only. A relic in a Prestige building also lifts its output (relic mod) and the Museum's bonus, so a
+ * move is projected whole, never as its star alone (D-0292: before a move, the game shows what would dim).
+ */
+function withRelicAt(s: GameState, relic: string, slot: RelicSlotRef | null): GameState {
+  const cur = slot ? relicIn(s, slot) : undefined;
+  const relics = s.roster.relics.map(r => (r.id === relic ? { ...r, slot } : cur && r.id === cur.id ? { ...r, slot: null } : r));
+  return { ...s, roster: { ...s.roster, relics } };
+}
+
 /** Every relic slot that is open now: buildings (the global node), rooms and cells (their housing node). */
 export function openSlots(s: GameState): RelicSlotRef[] {
   const out: RelicSlotRef[] = [];
@@ -158,10 +169,17 @@ function entryChoices(s: GameState, keep: (e: PrestigeEntry) => boolean): Choice
   return out;
 }
 
-const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!; return j.skill ? skillLevel(m, j.skill) : 0; };
+/** D-0324: the listed "make until" step: the current target (or stock, if higher) plus targetStepWp of the good, to a multiple of 5. */
+export function nextTarget(s: GameState, b: BuildingState, g: string): number {
+  const from = Math.max(b.targets?.[g] ?? 0, s.stock[g] ?? 0), step = P.base.targetStepWp / goodValue(g);
+  return Math.ceil((from + step) / 5) * 5;
+}
+
+// D-0325: the level the Job reads (the attribute counted)
+const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!; return j.skill ? effLevel(m, j.skill) : 0; };
 const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
   const j = JOBS[b]![k]!, away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
-  return `${m.name}${j.skill ? ` (${j.skill} ${round1(skillOf(m, b, k))})` : ''} → ${j.name} @ ${b}${away}`;
+  return `${m.name}${j.skill ? ` (${j.skill} ${effLevelText(m, j.skill)})` : ''} → ${j.name} @ ${b}${away}`;
 };
 
 /**
@@ -215,6 +233,10 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   if (isProduction(b.name)) unlockedGoods(s, b, act).forEach((g, i) => {
     const on = b.ticks.includes(g);
     out.push({ id: `tick${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${g}`, group: 'production', cmd: { t: 'tick', building: b.name, good: g, on: !on } });
+    // D-0324: make-until targets: raise a ticked good's by a step (mk<n>), clear any good's (mk<n>x); any number: the free `makeUntil` command
+    const cur = b.targets?.[g];
+    if (on) out.push({ id: `mk${i + 1}`, label: `Make ${g} until ${nextTarget(s, b, g)}${cur != null ? ` (target ${cur})` : ''}`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: nextTarget(s, b, g) } });
+    if (cur != null) out.push({ id: `mk${i + 1}x`, label: `Clear the ${g} target (${cur})`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: null } });
   });
   out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
   // its relic slot (D-0300: any relic fits)
@@ -247,8 +269,8 @@ function relicChoices(s: GameState, slots: RelicSlotRef[]): Choice[] {
   const loose = s.roster.relics.filter(r => !r.slot), place: Choice[] = [], take: Choice[] = [];
   for (const slot of slots) {
     const cur = relicIn(s, slot);
-    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
-    if (cur) { const p = projectDims(s, -cur.star); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
+    for (const r of loose) { const p = projectDims(withRelicAt(s, r.id, slot), 0); place.push({ id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
+    if (cur) { const p = projectDims(withRelicAt(s, cur.id, null), 0); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
   }
   return [...place, ...take];
 }
@@ -386,6 +408,16 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!b || !activeNodes(s, b)[cmd.toggle]) return err(ev, 'No such toggle.');
       b.toggles[cmd.toggle] = cmd.on;
       return info(ev, `${b.name}: ${treeOf(b.name).find(n => n.id === cmd.toggle)?.label} ${cmd.on ? 'on' : 'off'}.`);
+    }
+    case 'makeUntil': { // D-0324: any whole number ≥ 0 (outside choices, checked here); setting one ticks the good
+      const b = s.base.buildings[cmd.building];
+      if (!b || !isProduction(b.name) || (!unlockedGoods(s, b).includes(cmd.good) && !(cmd.n == null && b.targets?.[cmd.good] != null))) return err(ev, `${cmd.building} can't make ${cmd.good}.`);
+      if (cmd.n != null && !(Number.isFinite(cmd.n) && cmd.n >= 0)) return err(ev, 'A target is a number of units, 0 or more.');
+      const targets = { ...(b.targets ?? {}) };
+      if (cmd.n == null) delete targets[cmd.good];
+      else { targets[cmd.good] = Math.round(cmd.n); if (!b.ticks.includes(cmd.good)) b.ticks = [...b.ticks, cmd.good]; }
+      b.targets = targets;
+      return info(ev, cmd.n == null ? `${b.name}: no ${cmd.good} target.` : `${b.name}: makes ${cmd.good} until ${targets[cmd.good]} in stock.`);
     }
     case 'tick': {
       const b = s.base.buildings[cmd.building];

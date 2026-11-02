@@ -1,0 +1,28 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker says one short line about their week, in their own voice, as a speech bubble by their face.
+Voice: tired soldiers at the end of a shift, a little wry. Lines from another company, for the voice only:
+"Another week, another blister." "That chapel still smells of smoke." "Bread was burnt again. Ate it anyway."
+
+n1: Yara Stone, catfolk man, once a entertainer, who won the job: Hunt in the sunken chapel. One short sentence they say about it.
+n2: Ines Ashford, orc man, once a physician, who had a quiet week at the base. One short sentence they say about it.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "n1",
+  "n2"
+ ],
+ "properties": {
+  "n1": {
+   "type": "string"
+  },
+  "n2": {
+   "type": "string"
+  }
+ }
+}

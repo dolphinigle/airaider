@@ -82,7 +82,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ### Toggles
 
 - **A toggle is a building upgrade that consumes one input each week for more output,** switched on or off by the player. Tier 1 has none; a tier N toggle consumes goods of tier N or lower (D-0300, D-0303).
-- **A toggle adds about +20–25% of the building's output and pays about 2× its input's value,** so it only pays once there is surplus. Its input scales with the building's output (D-0302).
+- **A toggle adds about +20–25% of the building's output and pays about 2× its input's value,** so it only pays once there is surplus. Its input scales with the building's output (D-0302). The built numbers ([balance.md](balance.md)) give +8% a toggle, so a tier's share comes from its toggles together.
 - **Each building's toggles are on its ledger card;** the magic workshops have none (D-0300). Prestige toggles: [prestige.md](prestige.md).
 - **A need or dread good is a toggle too,** bought as an upgrade on its core building, but it feeds the mercs' or captives' baskets, not output (below; D-0300).
 - **A toggle the week's stock can't cover does not run** (D-0308).
@@ -97,7 +97,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
 - **Smithy:** forging turns a material ticket into gear from the start, with no worker (D-0300). Detail: [quests.md](quests.md).
-- **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305). Detail: [mercs.md](mercs.md).
+- **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Detail: [mercs.md](mercs.md).
 - **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** buying needs the Trader; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320). **Training Ground / Pit:** only the Trainee Job gains XP; the Trainer's output sets how much (D-0300). Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 
@@ -115,10 +115,10 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ## Work points and output
 
 - **The work point (WP)** is a week of work by a skill-1 worker; it is the one value unit, pegged to gold at a rate found by testing (D-0302, D-0321).
-- **Worker output W = 1 + 0.35 × (skill level − 1)** (sketch): 1 at skill 1, about 7.7 at 20 (D-0302). The skill is the Job's, after the Morale cap (D-0298).
+- **Worker output W = 1 + 0.35 × (skill level − 1)** (sketch): 1 at skill 1, about 7.7 at 20 (D-0302). The skill is the Job's, after the Morale cap (D-0298), at the level its attribute makes it: effective level × (1 + 10% × (attribute − 10)) (D-0325; [mercs.md](mercs.md)). A Cook at Cooking 5 with CON 12 works at 6. W never drops below 1. A magic workshop's battle skill has no attribute and works at its level (Claude's reading in D-0325).
 - **Output = Σ over workers [W × (1 + worker mods)] × (1 + building mods)** (D-0302, D-0303).
-  - **Worker mods add up:** gear work mods, traits (Diligent +10%), +1% per attribute point from 10 in the skill's attribute (D-0302, D-0298, D-0320). Up to about +30% (sketch).
-  - **Building mods add up:** tier steps and effectiveness upgrades, active toggles, the relic. Up to about +75% at tier 4, so the multiplier runs about ×1.0 / 1.25 / 1.5 / 1.75 by tier (sketch) (D-0302).
+  - **Worker mods add up:** traits (Diligent +10%), a wanted theme trait (D-0302, D-0298). Gear mods and the attribute act on the skill level inside W instead (D-0304, D-0325).
+  - **Building mods add up:** tier steps and effectiveness upgrades, active toggles, the relic. Up to about +75% at tier 4, so the multiplier runs about ×1.0 / 1.25 / 1.5 / 1.75 by tier (sketch) (D-0302). Built: +5% the tier-1 effectiveness upgrade, +15% a tier step, +8% a running toggle, the relic up to +15% ([balance.md](balance.md)).
   - **The two categories multiply** (D-0302).
 - **Effectiveness E = 1 + building mods.** A building without a Job outputs E alone; each card says what its output does (D-0300).
 - **A good's value is the WP to make it, inputs included:** inputs' value plus its own work. Each refine step about doubles value: about 1 / 2 / 4 / 8 WP for T1 / 2 / 3 / 4 goods (sketch). Value is computed, never set; prices, costs and Prestige read off it (D-0302).
@@ -126,7 +126,8 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ## Production
 
 - **Each production building has a checklist:** the player ticks the goods it may make among those its upgrades have unlocked (D-0300).
-- **Lowest stock first:** each week the building makes the ticked good with the lowest stock, again and again, until its week's WP is spent (D-0300).
+- **Make-until targets:** the player can set a target on a ticked good ("I want 100 wood"); the building works only on ticked goods below their target. A ticked good with no target is always in (D-0324).
+- **Lowest stock first:** each week the building makes, among those, the good with the lowest stock, again and again, until its week's WP is spent; a good stops at its target, and with every ticked good at its target the work idles (D-0300, D-0324).
 - **A unit costs its own work in WP and consumes its recipe's inputs from stock** (D-0302).
 - **Weekly:** every quantity (work, production, consumption, Prestige) is per week (D-0300).
 
@@ -140,7 +141,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Tiers 1–4 per need,** listed in `NEEDS`. Items are goods, rooms and services. Within a need the player picks the order; the first item may be fixed (D-0300).
 - **A need is a score per merc.** It counts the items that merc gets; a new good adds to the total, never splits it. More goods raise Morale by variety, and higher-tier goods are worth more (D-0300, D-0302).
 - **Access:** a checkbox per merc per good, shown as one tab per need (D-0300).
-- **Split baskets:** each need takes a fixed weekly quantity per merc (Q, about 0.5 units, sketch), split evenly across the goods that merc gets (D-0302).
+- **Split baskets:** each need takes a fixed weekly quantity per merc (Q; D-0302's sketch about 0.5 units, built at 0.15: [balance.md](balance.md)), split evenly across the goods that merc gets (D-0302).
 - **Food alone has a penalty at zero:** with no Food served, Food gives negative Morale; any other need at zero gives none (D-0307).
 - **Level anchors:** every need served through tier 1 / 2 / 3 / 4 is about enough for Lv 9 / 14 / 18 / 20 (sketch) (D-0300). The level gate and the skill cap: [mercs.md](mercs.md).
 - **Entertainment is mostly a service:** heavy on workers, light on goods (D-0300).
@@ -158,7 +159,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Rooms set the fort's caps:** each Dormitory room adds 1 to max mercs; each Captive Quarters cell adds 1 to max captives (D-0300).
 - **Housing has no Job, no consumption and no effectiveness upgrades;** its upgrades are rooms or cells (each pricier) and the room-relic or cell-relic upgrade, around tier 2 (D-0300).
-- **Counts (sketch):** Dormitory 4 rooms, up to 6 / 10 / 14 / 18 by tier; Captive Quarters 2 cells, up to 3 / 6 / 9 / 12 (D-0300).
+- **Counts (sketch):** Dormitory 4 rooms, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 cells, up to 4 / 8 / 12 / 16 (D-0300's 6 / 10 / 14 / 18 and 3 / 6 / 9 / 12, raised in E-0039 round 1: hands walled every need building; [balance.md](balance.md)).
 - **Clicking the Dormitory opens its own grid,** one tile per room: the room's image, its merc's face, its relic slot. Room upgrades add tiles. The Captive Quarters works the same with cells (D-0318).
 - **Room and cell images are made once and reused:** one image call draws four bedroom variants, one draws four cells; a room keeps its variant (D-0318). Image model: [ui-ai.md](ui-ai.md).
 
@@ -166,7 +167,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Only for show:** there are always enough tiles; where a building sits never changes play. No adjacency (D-0291, D-0317).
 - **One building per tile,** placed anywhere and moved for free; the grid grows as buildings are added. "+ Build" lists what research has unlocked (D-0317, D-0320).
-- **A tile shows the building's current tier image, its name and its workers' faces;** clicking a worker reassigns them. The Job board is the main place to assign (D-0317, D-0320).
+- **A tile shows the building's current tier image, its name and its workers' faces;** clicking a worker reassigns them. The Job board is the main place to assign (D-0317, D-0320). Built: clicking a tile, faces included, opens its card, whose Jobs assign and unassign (Claude's reading of D-0320: work on the grid is optional).
 - **Each building has one four-tier image sheet, made once and reused** for every game; an AI theme never redraws it (D-0317).
 - **Text UI:** the grid is a list of buildings with their tier and workers; the Dormitory lists rooms with each merc and relic (D-0317, D-0318).
 
@@ -192,7 +193,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Wanted traits:** a worker with one of the Job's wanted traits gets +10% as a worker mod (Claude's reading of D-0303).
 - **Slots:** a Job slot takes a merc or a captive unless the card says otherwise; each merc or captive holds one Job. Capped slots without a stated tier open at T1, then T2, T3, T4 in order (Claude's reading of D-0300).
 - **Starting buildings:** the starting base stands at tier 1, Dormitory included ([loop.md](loop.md); D-0307).
-- **Morale building output:** a staffed need building serves its items; its output (E × workforce) adds service points to each served merc's need score, about 1 point per 4 WP (sketch). The Captives' Yard (no Job) adds E alone (Claude's reading of D-0300, D-0303).
+- **Morale building output:** a staffed need building serves its items; its output (E × workforce) adds service points to each served merc's need score, 0.4 points a WP (sketch; E-0039 round 1, was 1 per 4 WP). The Captives' Yard (no Job) adds E alone (Claude's reading of D-0300, D-0303).
 - **Item points:** each served item gives Morale equal to its tier (1 / 2 / 3 / 4, sketch); rooms count once bought and staffed. Terror uses the same points doubled (a dread is double a need), against Morale's level table (Claude's reading of D-0299, D-0300, D-0302).
 - **Access default:** every merc and captive has access to every served good, switched off per merc by the player (Claude's reading of D-0300).
 - **Shortage:** a need good whose stock can't cover every eligible merc's share this week is not served at all; the Needs screen warns before End week (Claude's reading of D-0308; matches D-0291's shared shortfall).
@@ -200,7 +201,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Production picks:** stock and output are decimals (shown to one decimal). A unit is made in one-unit steps, the last step fractional. A ticked good whose inputs are short is skipped; among alternative recipes, the first one with inputs in stock is used (Claude's reading of D-0300).
 - **Toggle input:** a running toggle consumes inputs worth half the extra output it adds, which keeps its 2× payback in a crowded building (Claude's reading of D-0302).
 - **Durable goods:** woodenware, pottery, glassware and the tools; a durable good's basket share is drawn at 1/4 the normal rate (sketch; Claude's reading of D-0301).
-- **Make-until targets** per good wait; lowest-stock-first is the only rule in v5 (Claude's reading of D-0301).
+- **Target controls** (build): the Building card's checklist takes any whole number per ticked good (setting one ticks the good), a "make until" button that raises it by about 40 WP of the good (40 wood, 10 iron) and a clear; the text UI has the same through `mk<n>`, `mk<n>x` and `target <building> <good> <n|off>` (Claude's reading of D-0324).
 - **Food penalty:** −2 Morale at zero Food (sketch; D-0307 leaves the size to the balancer).
 - **Material rung:** a tier-N build or upgrade is paid in the ladder's tier N−1 materials (T1 and T2 in wood, T3 in planks or stone, T4 in iron or clay), so no material needs itself to unlock; amounts in [balance.md](balance.md) (Claude's reading of D-0300, D-0302; E-0038).
 - **Unit work** (build): a unit's own work is its tier value minus its first recipe's inputs' value, at least 0.5 WP (sketch), so value = inputs + work stays near the tier frame (Claude's reading of D-0302).
@@ -227,8 +228,8 @@ None.
 7. A building with a Job and no worker in it produces nothing (D-0300).
 8. The War Room, Dormitory, Captive Quarters and Captives' Yard work with no worker; the Library opens research once built, unstaffed (D-0300, D-0307).
 9. A merc on the quest produces nothing that week and is back in its slot next week (D-0320).
-10. Output equals Σ[W × (1 + worker mods)] × (1 + building mods), with W = 1 + 0.35 × (skill − 1) from the data file (D-0302).
-11. A production building makes only ticked goods, always the ticked good with the lowest stock, until its week's WP is spent (D-0300).
+10. Output equals Σ[W × (1 + worker mods)] × (1 + building mods), with W = 1 + 0.35 × (skill − 1) from the data file, the skill at its effective level × (1 + 0.1 × (attribute − 10)) (D-0302, D-0325).
+11. A production building makes only ticked goods below their make-until target (no target: always), always the lowest stock first, until its week's WP is spent (D-0300, D-0324).
 12. Making a unit consumes its recipe's inputs; a good whose inputs are missing is not made (D-0300, D-0302).
 13. A raw gatherable's yield upgrade costs some of that good; workshop recipes and starting goods do not (D-0305, D-0308).
 14. A toggle consumes only goods of its tier or lower, exists only from tier 2, and does not run in a week the stock can't cover it (D-0300, D-0308).

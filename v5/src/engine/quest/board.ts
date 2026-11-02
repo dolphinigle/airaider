@@ -2,7 +2,7 @@
 // targeting. Design: docs/design/quests.md ("The board", "The quest card", "The value budget", "The War Room", Open details);
 // numbers: balance.md "Quests".
 
-import { P, workW } from '../params';
+import { P, levelValue, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
 import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, TicketKind } from '../types';
@@ -30,6 +30,16 @@ export function squadSize(s: GameState): 1 | 2 | 3 {
   return Math.max(1, Math.min(3, size, s.roster.mercs.length)) as 1 | 2 | 3;
 }
 
+/** Read helper (board): the next squad-size step and how far the roster is from it, so the player sees the goal
+ *  (E-0039 playtest r5: squad 3 came at "the 3rd best fighter at Lv 6" with nothing on screen saying so). */
+export function nextSquadStep(s: GameState): { size: number; level: number; best: number } | null {
+  const step = P.quest.squadSize.find(([, n]) => n > squadSize(s));
+  if (!step) return null;
+  const [level, n] = step;
+  const lv = s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
+  return { size: n, level, best: lv[n - 1] ?? 0 };
+}
+
 /**
  * A quest's value budget in gold (D-0305; balance.md "Quests"): size × difficulty × W(min(L, 15)) × (1 + 0.04(L − 1)) ×
  * (1 + 0.15(★ − 1)) WP, at the peg. A quest pays 2.5–5 weeks of its squad's bare home work.
@@ -45,26 +55,41 @@ export const boardSquad = (s: GameState, size: number): Merc[] =>
   [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
 
 /**
- * quests.md Open details "Check skills" (Claude's reading, E-0039 r5): the check-skill deal leads with the P.quest.checkSquadDeal
- * work skills the board's squad passes best at the quest's level, then random ones; `best` is that squad's odds per skill.
+ * quests.md Open details "Check skills" (Claude's reading, E-0039 r5, r7): the check-skill deal leads with up to
+ * P.quest.checkSquadDeal skills the board's squad answers (passes at least checkSquadMin), drawn at random from all it answers
+ * (r7: the top two by odds made nearly every check Nature or Athletics, playtest 5); the rest are skills someone on the roster
+ * answers (bring a specialist), then random ones. `best` is that squad's odds per skill.
  */
 function checkDeal(s: GameState, squad: Merc[], level: number): { squadPart: SkillName[]; rest: SkillName[]; best: (k: SkillName) => number } {
-  const best = (k: SkillName): number => Math.max(0, ...squad.map(m => checkChance(m, k, level)));
+  const q = P.quest;
+  const oddsOf = (ms: Merc[]) => (k: SkillName): number => Math.max(0, ...ms.map(m => checkChance(m, k, level)));
+  const best = oddsOf(squad), anyone = oddsOf(s.roster.mercs);
   const ranked = shuffle(s.rng, WORK_SKILLS).sort((a, b) => best(b) - best(a)); // ties fall in random order
-  const squadPart = ranked.slice(0, P.quest.checkSquadDeal);
-  const rest = shuffle(s.rng, ranked.slice(P.quest.checkSquadDeal)).slice(0, Math.max(0, P.quest.checkSkillDeal - squadPart.length));
+  const answered = ranked.filter(k => best(k) >= q.checkSquadMin);
+  const squadPart = shuffle(s.rng, answered.length >= 2 ? answered : ranked.slice(0, 2)).slice(0, q.checkSquadDeal);
+  const others = ranked.filter(k => !squadPart.includes(k)), roster = shuffle(s.rng, others.filter(k => anyone(k) >= q.checkSquadMin));
+  const rest = [...roster, ...shuffle(s.rng, others.filter(k => !roster.includes(k)))].slice(0, Math.max(0, q.checkSkillDeal - squadPart.length));
   return { squadPart, rest, best };
 }
 
+/** A merc's fighting strength at a (decimal) level: HP × damage a second from the level table (D-0297), so strength means map back to a level. */
+const strengthAt = (level: number): number => levelValue(level, 'mercHp') * levelValue(level, 'mercDps');
+
 /**
- * quests.md Open details: the mean fighting level of the strongest squad of the card's size (by Power, then level). A merc's
- * fighting level is its best battle skill's effective level (trained, gear decimals in; D-0298, D-0304), else its level:
- * merc levels also grow from home work, battle skills only from fights, so the foes follow what the squad fights with.
+ * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level), as the level whose
+ * strength is the squad's mean strength (E-0039 r7: the plain mean of levels let a weak third fighter pull the board two
+ * levels below the top two, and squad 3 made the game easy, playtest 5; foes are sized per member, so the board matches
+ * the squad's total strength). A merc's fighting level is its best battle skill's effective level (trained, gear decimals
+ * in; D-0298, D-0304), else its level: merc levels also grow from home work, battle skills only from fights.
  */
 export function squadLevel(s: GameState, size: number): number {
   const top = boardSquad(s, size);
-  const fightLevel = (m: (typeof top)[number]): number => (m.battle.length ? Math.max(1, ...m.battle.map(b => skillLevel(m, b.skill))) : m.level);
-  return top.length ? Math.round(top.reduce((a, m) => a + fightLevel(m), 0) / top.length) : 1;
+  if (!top.length) return 1;
+  const fightLevel = (m: Merc): number => (m.battle.length ? Math.max(1, ...m.battle.map(b => skillLevel(m, b.skill))) : m.level);
+  const mean = top.reduce((a, m) => a + strengthAt(fightLevel(m)), 0) / top.length;
+  let lo = 1, hi = P.fight.table.length;
+  for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2; if (strengthAt(mid) < mean) lo = mid; else hi = mid; }
+  return Math.round(lo);
 }
 
 /**
@@ -166,7 +191,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   }
   // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights
   const len = q.length[difficulty]!, cd = checkDeal(s, squad, level), skills = [...cd.squadPart, ...cd.rest];
-  let si = 0, ri = 0; // each check: a squad skill (checkSquadSkill), else a random one from the deal (quests.md Open details)
+  let si = 0, ri = 0; // each check: a squad skill (checkSquadSkill), else one of the rest of the deal (quests.md Open details)
   const nextSkill = (): SkillName => (cd.rest.length && (si >= cd.squadPart.length || !chance(r, q.checkSquadSkill)) ? cd.rest[ri++ % cd.rest.length]! : cd.squadPart[si++ % cd.squadPart.length]!);
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
   shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < len.checks) after[g]!++; });

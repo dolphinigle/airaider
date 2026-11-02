@@ -21,6 +21,7 @@ import { relicPrompt } from './prompts/relic';
 import { materialPrompt } from './prompts/material';
 import { forgePrompt } from './prompts/forge';
 import { themePrompt } from './prompts/theme';
+import { reportPrompt } from './prompts/report';
 
 export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, Provider } from './types';
 export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
@@ -44,6 +45,7 @@ export function promptFor(req: AiRequest): AiPrompt {
     case 'material': return materialPrompt(req);
     case 'forge': return forgePrompt(req);
     case 'theme': return themePrompt(req);
+    case 'report': return reportPrompt(req);
   }
 }
 

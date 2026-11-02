@@ -5,7 +5,7 @@ import type { BuildingState, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, activeNodes, activeTier, buildCost, buildable, costText, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
-  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, skillLevel, slotName, slotOpen, slotWants, treeOf,
+  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -21,7 +21,7 @@ function jobsLine(s: GameState, b: BuildingState): string {
   const gone = away(s);
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!;
-    const who = j.workers.map(w => { const m = unit(s, w); return `${m?.name ?? w}${def.skill && m ? ` ${r1(skillLevel(m, def.skill))}` : ''}${gone.has(w) ? ' (away)' : ''}`; });
+    const who = j.workers.map(w => { const m = unit(s, w); return `${m?.name ?? w}${def.skill && m ? ` ${effLevelText(m, def.skill)}` : ''}${gone.has(w) ? ' (away)' : ''}`; });
     return `${def.name} ${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${who.length ? ` [${who.join(', ')}]` : ''}`;
   }).join(' · ');
 }
@@ -65,7 +65,11 @@ const BUILDING: Render = s => {
   ];
   if (b.jobs.length) out.push(`  Jobs: ${jobsLine(s, b)}`);
   else out.push('  No Job: it runs on its effectiveness alone.');
-  if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) out.push(`  Makes (ticked, lowest stock first): ${unlockedGoods(s, b).map(g => `${b.ticks.includes(g) ? '[x]' : '[ ]'} ${g} ${r1(s.stock[g] ?? 0)}`).join(' · ')}`);
+  if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) {
+    // D-0324: a ticked good with a target is made only below it ("wood 23/100")
+    out.push(`  Makes (ticked, below target, lowest stock first): ${unlockedGoods(s, b).map(g => `${b.ticks.includes(g) ? '[x]' : '[ ]'} ${g} ${r1(s.stock[g] ?? 0)}${b.targets?.[g] != null ? `/${b.targets[g]}` : ''}`).join(' · ')}`);
+    out.push(`  Set any target: target "${b.name}" <good> <n|off> (mk<n> raises one by a step)`);
+  }
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
   if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
   const slot = { kind: 'building', building: b.name } as const;

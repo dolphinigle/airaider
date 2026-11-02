@@ -3,9 +3,9 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, SKILL_ATTR, isWorkSkill, type JobDef, type WorkSkill } from '../data';
+import { COMMON_SKILLS, JOBS, type JobDef } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
-import { attr, hasTrait, skillLevel } from '../roster';
+import { effLevel, hasTrait } from '../roster';
 import { allUnits } from '../util';
 import { copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -113,6 +113,16 @@ export function slotScore(r: Relic, wants: Want[]): number {
   }
   return score;
 }
+/**
+ * D-0292: an entry's efficiency scales everything it unlocked, so a relic works at its slot's node: the global Relic slots
+ * node for a building's slot, the housing's relic node for a room or cell (prestige.md "Spending, shortfall and Disable"); 0 closed.
+ */
+export function slotEff(s: GameState, slot: RelicSlotRef): number {
+  if (!slotOpen(s, slot)) return 0;
+  const housing = slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters';
+  const e = s.base.prestige.entries.find(x => (slot.kind === 'building' ? x.node === RELIC_NODE : x.building === housing && x.node === 'relic'));
+  return e ? e.eff : 1;
+}
 /** Relics sitting in open slots (they count for Prestige, mods and Morale). */
 export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r => r.slot && slotOpen(s, r.slot));
 
@@ -122,19 +132,21 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
-  const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, b.relicWants)) : 0;
+  const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, b.relicWants)) * slotEff(s, relic.slot!) : 0;
   return (act.eff ? P.base.eff1Mod : 0) + P.base.tierStepMod * (activeTier(act) - 1) + P.base.toggleMod * togglesRun + rel;
 }
 
-/** D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill after the Morale cap, gear decimals unrounded (D-0298, D-0304). */
+/**
+ * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 10% a point,
+ * after the Morale cap, gear decimals unrounded: roster `effLevel`), floor 1.
+ */
 export function workerW(m: Merc, j: JobDef): number {
-  return j.skill ? workW(Math.max(1, skillLevel(m, j.skill))) : 0;
+  return j.skill ? workW(Math.max(1, effLevel(m, j.skill))) : 0;
 }
-/** Worker mods (they add up, D-0302): Diligent/Lazy (D-0298), a wanted theme trait (base.md Open details), +1% an attribute point from 10 (D-0320). */
-export function workerMods(m: Merc, j: JobDef, b: BuildingState): number {
+/** Worker mods (they add up, D-0302): Diligent/Lazy (D-0298), a wanted theme trait (base.md Open details). D-0325: the attribute is in W now. */
+export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
   let mod = (hasTrait(m, 'Diligent') ? P.base.diligentMod : 0) + (hasTrait(m, 'Lazy') ? P.base.lazyMod : 0);
   if (b.theme?.traits.some(t => hasTrait(m, t))) mod += P.base.wantedTraitMod;
-  if (j.skill && isWorkSkill(j.skill)) mod += P.base.attrWorkMod * (attr(m, SKILL_ATTR[j.skill as WorkSkill]) - 10);
   return mod;
 }
 

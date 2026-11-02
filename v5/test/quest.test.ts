@@ -1,10 +1,11 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
-import { goodValue } from '../src/engine/base';
-import { GOODS } from '../src/engine/data';
+import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
+import { GOODS, JOBS } from '../src/engine/data';
+import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
 
@@ -59,11 +60,11 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it('levels are set from the strongest squad (easy −1, medium and hard +0; E-0039 r4), never a pushover', () => {
+  it('levels are set from the strongest squad (easy −1, medium and hard +1; E-0039 r6), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
     const [e, m, h] = makeBoard(s);
-    expect([e!.level, m!.level, h!.level]).toEqual([7, 8, 8]);
+    expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 9]);
   });
 });
 
@@ -254,22 +255,27 @@ describe('a run (quests.md "A run")', () => {
     expect(x.quest.run!.skillUse[b!.id]).toContain('Lore');
   });
 
-  it('E-0039 r4 (ruling a): check odds count the stars: a 3★ specialist at the quest level passes half the time or better, a merc without the skill rarely', () => {
+  it('D-0324: check odds ignore the stars; the skill\'s attribute counts (D-0325 level); trained to the quest level with a good attribute passes often, no skill rarely', () => {
     const s = newGame({ seed: 26 });
-    const m = s.roster.mercs[0]!;
+    const m = s.roster.mercs[0]!, a = skillAttr('Lore')!;
     for (const L of [3, 8, 14]) {
       m.level = L; m.moraleLevel = 20;
-      for (const a of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[a] = 10;
+      for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
+      m.traits = []; m.injuries = [];
       m.gear = { worn: null, locker: [] };
       m.skills.Lore = { star: 3, level: L, xp: 0 };
-      const spec = checkChance(m, 'Lore', L);
+      const three = checkChance(m, 'Lore', L);
       m.skills.Lore = { star: 1, level: L, xp: 0 };
-      const one = checkChance(m, 'Lore', L);
+      expect(checkChance(m, 'Lore', L)).toBeCloseTo(three); // stars do not count
+      m.attrs[a] = 12; // "5 athletics with 12 str is 6 athletics"
+      expect(effLevel(m, 'Lore')).toBeCloseTo(L * 1.2);
+      const good = checkChance(m, 'Lore', L);
+      expect(good).toBeGreaterThan(three);
+      expect(good).toBeGreaterThanOrEqual(0.65);
+      m.attrs[a] = 8;
+      expect(checkChance(m, 'Lore', L)).toBeLessThan(three); // below 10 lowers it the same way
       m.skills.Lore = undefined;
-      const none = checkChance(m, 'Lore', L);
-      expect(spec).toBeGreaterThanOrEqual(0.5);
-      expect(one).toBeLessThan(spec);
-      expect(none).toBeLessThanOrEqual(0.1);
+      expect(checkChance(m, 'Lore', L)).toBeLessThanOrEqual(0.1);
     }
   });
 
@@ -367,6 +373,44 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     s = doId(s, 'sell999');
     expect(s.gold).toBeGreaterThan(g);
     expect(s.roster.tickets.some(t => t.id === 't999')).toBe(false);
+  });
+
+  it('27, 30. forged gear, goods, mercs and recruit Strangers never sell; an identified material does', () => {
+    const s = newGame({ seed: 35 }), m = s.roster.mercs[0]!;
+    const kit = { ...newMaterial(s, 2, 3, 'x'), forged: true, owner: m.id };
+    m.gear = { worn: kit.id, locker: [kit] };
+    const mat = newMaterial(s, 2, 3, 'y');
+    s.roster.materials.push(mat);
+    s.stock.wood = 50;
+    const ids = sellables(s).map(x => x.id);
+    expect(ids).toContain(mat.id);
+    expect(ids).not.toContain(kit.id);
+    for (const x of s.roster.mercs) expect(ids).not.toContain(x.id);
+    expect(ids).not.toContain('wood');
+    expect(sellables(s).every(x => ['relic', 'captive', 'material', 'ticket'].includes(x.kind))).toBe(true);
+  });
+
+  it('17. only a Patient (2 slots at most) loses injuries, the oldest first; an injured merc at another Job keeps them', () => {
+    const s = newGame({ seed: 36 });
+    s.base.buildings.Infirmary = makeBuilding('Infirmary', 9);
+    expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
+    expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
+    const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)
+    const inj = (name: string, week: number) => ({ name, attr: 'CON' as const, wp: 0, week });
+    pat!.injuries = [inj('Old Wound', 1), inj('New Wound', 2)];
+    other!.injuries = [inj('Limp', 1)];
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 }, ev);
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    let first: string | null = null;
+    for (let w = 0; w < 30 && pat!.injuries.length; w++) {
+      const before = pat!.injuries.map(i => i.name), out: GameEvent[] = [];
+      runHomeWork(s, [], out);
+      if (!first && pat!.injuries.length < before.length) first = before.find(n => !pat!.injuries.some(i => i.name === n))!;
+    }
+    expect(first).toBe('Old Wound');
+    expect(pat!.injuries).toEqual([]);
+    expect(other!.injuries.map(i => i.name)).toEqual(['Limp']);
   });
 
   it('a won quest banks its gold, goods and Unknowns at week\'s end (auto-play smoke)', () => {

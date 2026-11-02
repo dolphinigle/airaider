@@ -10,7 +10,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **The squad is 1, 2 or 3 mercs,** growing over the game; the quest sets the size (D-0293). Detail: [quests.md](quests.md).
 - **No per-quest loadout:** the player picks mercs, never their abilities (D-0293).
 - **Combat stays simple in v5:** one idea per ability, no synergies (D-0296).
-- **Power is a merc's computed combat number;** most combat stats funnel into it (D-0289). It shows on the Roster and the squad picker and sets the board's difficulty ([quests.md](quests.md)). Formula: Open details.
+- **Power is a merc's computed combat number;** most combat stats funnel into it (D-0289). It shows on the Roster and the squad picker, and picks the board's squad, whose fighting level sets the quest level ([quests.md](quests.md)). Formula: Open details.
 - **A wide roster wins:** no merc answers everything, and the battle mods come in opposed pairs (Swarm / Single target, Evasive / Thorns), so no merc covers every quest (D-0293, D-0295).
 
 ## The fight, second by second
@@ -32,7 +32,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
 - **Abilities carry plain generic names** (Quick Strike, Attack All Foes); the AI renames them in game, and battle skills are skinned for the merc (D-0293, D-0296).
 - **Healing is rare; damage always outpaces healing** (D-0293).
-- **Attributes:** STR adds damage, DEX shortens cooldowns, CON adds HP (D-0298). Detail: [mercs.md](mercs.md).
+- **Attributes:** STR adds damage, DEX shortens cooldowns, CON adds HP (D-0298). Battle skills pair with no attribute, so D-0325's universal skill-level bonus leaves them as they are; these three effects are the fight's version of it (Claude's reading of D-0325). Detail: [mercs.md](mercs.md).
 
 ### Targets and shapes
 
@@ -137,7 +137,7 @@ Animal Companion has five abilities; the AI picks the pet and names them (D-0296
 
 ## Battle mods
 
-Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). They don't ramp with level (D-0297).
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). They don't ramp with level (D-0297). **Even threat** (Claude's reading of D-0310, E-0039 round 7): each mod scales its quest's foe HP and damage by a measured factor (Swarm 1.18, Single target 0.95, Regenerating 0.9, the rest 1), so each mod's quests win about alike for the same squad (before: hard won 76% with Swarm and 37% with Single target on the sim).
 
 | Battle mod | The foes | Answer |
 |---|---|---|
@@ -184,8 +184,8 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## HP, injuries, death, Retreat
 
 - **Merc HP comes from merc level and CON** (sketch: +20% a level) (D-0297, D-0298).
-- **HP carries over between a quest's fights,** and heals fully at the base (D-0293, D-0305).
-- **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight. No Death's Door (D-0305).
+- **HP carries over between a quest's fights,** and heals fully at the base (D-0293, D-0305). **After each fight every merc in the squad heals a fixed share of max HP** (sketch 15%), so the front merc is not ground down fight after fight; the autobattler itself stays light on healing (D-0324).
+- **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
@@ -213,13 +213,14 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **Thorns:** each landed hit deals its attacker a flat 10% of a foe hit (sketch), so fast hits hurt more. Claude's reading.
 - **Regenerating:** foes heal 3% max HP a second (sketch). Claude's reading.
 - **Merc base dodge** is 0%; dodge comes from passives, mods and traits. Claude's reading.
-- **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family. Boss puts the boss in the last fight in place of one foe, so the counts hold (with Single target the lone foe is the boss). Claude's reading.
+- **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family. Every quest's last fight holds the boss ([quests.md](quests.md)), so Boss is never dealt; the boss stands in for one foe, so the counts hold (with Single target the lone foe is the boss). **Its place in the line** (D-0295: "it depends on the boss") comes from a stable hash of its quest, front, middle or back, the same for the estimate and the fight. Claude's reading (build).
 - **Stalled fights:** a fight still running at 180s (sketch) ends as a Retreat. Claude's reading.
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
+- **Retreat in a run:** the engine resolves a fight node whole; a Retreat pressed mid-fight in the GUI fast-forwards the fight on screen and takes effect before the next node, as the text UI's Retreat between nodes does. The sim can cut a fight at a given second (`retreatAt`), which the run does not use yet. Claude's reading (build).
 - **Simulation:** a fixed time step (sketch 0.1s) and the save's seeded RNG, so a fight replays the same and runs headless in the bench. Claude's reading. A fight must sim cheaply: a 240-week bench seed runs thousands of fights (D-0323).
 - **Hit size and speed:** the hit uses the data cooldown; DEX, Tall, Quick and Heavy change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then Strength, crit (rolled once a use; per hit for Random Hits) and the type multiply. Claude's reading (build).
 - **Evasive and Thorns in play:** every foe starts the fight shielded, and the shields renew on a fight-wide 4s clock; a sure hit leaves the shield up. Thorns strikes once a use (per hit for Random Hits), sized by the struck foe's hit, never dodged, cut by guards. Cleaving's splash ignores both. A dodged foe hit still spends its Weak. Claude's reading (build).
-- **Estimate:** the board, run screen and auto-player show `estimateFight`: win chance from the Power ratio (time to wipe ÷ time to kill), a fight past the stall limit counted lost; a quest's chance multiplies its fights' with HP carried. It is calibrated against the sim with a measured table (E-0039 round 4, `calib.ts`, about 22,000 sim fights of the auto-player's real squads): the fight's length and the foes' damage a second by squad size and battle mod; Regenerating counts every foe the squad's area, back-line and random hits keep hurt; HP carried to the next fight is 1.3 × a fight's mean loss (a bad fight leaves less than the mean). Claude's reading (build; round 3's estimate lost 1.4× less HP than the sim and read 68–98% on hard quests that wiped).
+- **Estimate:** the board, run screen and auto-player show `estimateFight`: win chance from the Power ratio (time to wipe ÷ time to kill), a fight past the stall limit counted lost; a quest's chance multiplies its fights' with HP carried. It is calibrated against the sim with a measured table (E-0039 round 4, `calib.ts`, about 22,000 sim fights of the auto-player's real squads): the fight's length and the foes' damage a second by squad size and battle mod; Regenerating counts every foe the squad's area, back-line and random hits keep hurt; HP carried to the next fight is 1.1 × a fight's mean loss (a bad fight leaves less than the mean), then D-0324's heal after the fight (round 6: 1.3 before the heal). A Regenerating fight stalls in the estimate when the squad's damage on one foe can't outpace the regeneration of the toughest foe left alone (round 7; playtest 5: a boss with Immune Physical + Regenerating read 93% and stalled), and round 7 set each mod's foe damage so the quest estimate meets the sim by mod (`modwin.ts`). Claude's reading (build; round 3's estimate lost 1.4× less HP than the sim and read 68–98% on hard quests that wiped).
 
 ## Core gaps
 
@@ -250,8 +251,8 @@ None.
 21. Regenerating foes heal over time, and none heals while under a no-heal effect (D-0294, D-0315).
 22. Every normal foe in a fight shares HP, hit size and timer from the quest level's table, and the boss has bigger ones; foe numbers live in data, not code (D-0297, D-0310, D-0315, D-0321).
 23. Each foe's first attack comes at a random offset, then on its timer (D-0315).
-24. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP (D-0305).
-25. HP carries between a quest's fights and is full again at the base (D-0293, D-0305).
+24. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP plus the heal after the fight (D-0305, D-0324).
+25. HP carries between a quest's fights, plus a fixed 15% of max HP (sketch) after each fight, and is full again at the base (D-0293, D-0305, D-0324).
 26. A merc's 4th injury kills it (D-0305, D-0308).
 27. When every merc is out, the quest ends as a wipe (D-0305).
 28. With the AI off, fights, foe names and ability picks still resolve from the engine's deals (D-0294, D-0321).

@@ -20,7 +20,7 @@ import type {
   AbilityMod, AiRequest, BattleSkillState, BuildingState, Command, GameEvent, GameState, Gear, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, hash, hashPick } from '../util';
-import { handStars, rollBattleSkill } from '../roster';
+import { canLevelUp, handStars, rollBattleSkill } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
 import { questPlace, ticketPrefix } from './index';
 
@@ -198,6 +198,42 @@ export function themeRequest(s: GameState, b: BuildingState): void {
   });
 }
 
+/**
+ * D-0320: the Base report's speech bubbles, one call a week. The engine picks the speakers with the week's most notable events
+ * (ui-ai.md Open details "Report speakers": an injury, the quest, a level-up ready, a need gone short, the best output) and deals
+ * what each reacts to, in words. No reply (the AI off): the bubbles stay empty and the report skips them.
+ */
+export function reportRequest(s: GameState): void {
+  const r = s.report;
+  if (!r) return;
+  const run = r.quest, [min, max] = P.ai.reportSpeakers as [number, number];
+  const outcome: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
+  const best = [...r.work].sort((a, b) => b.wp - a.wp);
+  /** what a merc reacts to and how notable it is (lower first) */
+  const about = (m: Merc): [number, string] => {
+    const hurt = m.injuries.find(i => i.week === s.week);
+    if (hurt) return [0, `came home hurt (${hurt.name.toLowerCase()})${run ? ` from ${run.title}` : ''}`];
+    if (run && s.quest.run?.squad.includes(m.id)) return [1, `${outcome[run.outcome] ?? 'came back from'} the job: ${run.title}`];
+    if (canLevelUp(m)) return [2, 'is ready to grow stronger'];
+    const short = Object.entries(m.needs).find(([, v]) => v <= 0)?.[0];
+    if (short) return [3, `went without ${short.toLowerCase()} this week`];
+    const w = best.find(x => x.unit === m.id);
+    if (w) {
+      const goods = Object.keys(w.made);
+      return [w === best[0] ? 4 : 5, `worked at the ${w.building}${goods.length ? `, making ${goods.slice(0, 2).join(' and ').toLowerCase()}` : ''}`];
+    }
+    return [6, 'had a quiet week at the base'];
+  };
+  const picked = s.roster.mercs.map(m => ({ m, a: about(m) })).sort((x, y) => x.a[0] - y.a[0])
+    .filter((x, i) => i < min || (i < max && x.a[0] <= 4)); // two or three: a third only when it has news
+  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => {
+    const bg = traitOf(m, 'background').toLowerCase();
+    return { unit: m.id, who: `${m.name}, ${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(bg) ? 'an' : 'a'} ${bg}`, about: a[1] };
+  });
+  if (!speakers.length) return;
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: [] } });
+}
+
 // ------------------------------------------------------------ checking a reply against its request (request-only, pure)
 
 /** a clean line or null: a string within length, no digit (the engine prints every number), no markup; `m`: must hold {m} */
@@ -279,6 +315,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'material': case 'forge': f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 })); break;
+    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, line(out[`n${i + 1}`], 100, { min: 4 }))); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -322,6 +359,7 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'relic': return applyRelic(s, req, ok, ev);
     case 'material': case 'forge': return applyGear(s, req, ok, ev);
     case 'theme': return applyTheme(s, req, ok, ev);
+    case 'report': return applyReport(s, req, ok);
   }
 }
 
@@ -457,6 +495,12 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
   say(ev, `${b.name} as "${t.text}": ${t.title}. ${t.flavor}${t.traits.length ? ` Wants ${t.traits.join(', ')} workers.` : ''}`);
 }
 
+/** D-0320: the bubbles land on the report they were asked for; a field that failed its check is skipped (no fallback line). */
+function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
+  if (s.report?.week !== Number(req.ref)) return;
+  s.report.bubbles = req.speakers.flatMap((x, i) => (typeof ok[`n${i + 1}`] === 'string' ? [{ unit: x.unit, line: ok[`n${i + 1}`] as string }] : []));
+}
+
 // ------------------------------------------------------------ housekeeping
 
 /** Drop requests whose artifact is gone or whose week ended, so a game with the AI off keeps a small queue (v4). */
@@ -474,5 +518,6 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
     case 'forge': return allUnits(s).some(u => u.gear.locker.some(g => g.id === r.ref));
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
+    case 'report': return s.report?.week === Number(r.ref);
   }
 }

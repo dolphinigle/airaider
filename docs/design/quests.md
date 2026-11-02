@@ -25,7 +25,7 @@ The card shows, before the pick (D-0305, D-0310):
 ## The value budget
 
 - **Every reward has a value; a quest has a value budget** set by its level, star and length (D-0305). Values are in the one value unit pegged to gold (D-0321).
-- **Starting sketch (v4's formula):** V = P(L) × star factor × 0.25 × fights (the boss counts 2), with P(L) = 100 × (1 + 0.25(L − 1)) and star factor 0.6 / 0.8 / 1 / 1.25 / 1.5 for 1★–5★; v4's risk factor is dropped, since length now comes with difficulty (D-0305; the balancer's).
+- **Starting sketch (v4's formula):** V = P(L) × star factor × 0.25 × fights (the boss counts 2), with P(L) = 100 × (1 + 0.25(L − 1)) and star factor 0.6 / 0.8 / 1 / 1.25 / 1.5 for 1★–5★; v4's risk factor is dropped, since length now comes with difficulty (D-0305; the balancer's). The budget in play, in weeks of the squad's home work, and the Unknown prices and forge cost are balance.md's.
 - **The engine rolls the drops first, takes their value out of the budget, and pays the rest as gold** (D-0305).
 - **Three reward kinds** (D-0305):
   - **Gold**, at full value.
@@ -59,6 +59,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 - **A merc at 0 HP is out of the fight and takes 1 injury;** it comes back with 1 HP in the next fight. No Death's Door (D-0305).
 - **At most 3 injuries; the 4th kills** (D-0305). The injury count always shows. Injury traits: [mercs.md](mercs.md).
+- **After each fight in a run, every merc in the squad heals a fixed share of max HP** (sketch 15%; the downed from their 1 HP); injuries stay (D-0324). The autobattler stays light on healing (D-0293).
 - **HP heals fully at the base; injuries stay until treated** (D-0305).
 - **The Infirmary's Patient Job heals injuries:** an injured merc in a Patient slot (max 2) has one injury treated at a time, the worst first; each injury needs work points from the Doctor's output, more for a higher-level merc (D-0305). The curve is the balancer's. Detail: [base.md](base.md).
 
@@ -86,7 +87,7 @@ The card shows, before the pick (D-0305, D-0310):
 ### The Inn
 
 - **The Inn's Recruiter (Leadership, max 1) ends each staffed week with recruit Strangers** (D-0300). Unstaffed, it makes none (D-0300).
-- **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' floor star upward (D-0300). Starting sketch: v4's Merchant floor-star odds table (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per effectiveness step; never a 5★ floor.
+- **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' floor star upward (D-0300). Starting sketch: v4's Merchant floor-star odds table (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per point of output above 1 (E × the Recruiter's W, so the Recruiter's Leadership counts too); never a 5★ floor.
 - **Inn toggles:** wood T2, beer T3, feast T4, each raising effectiveness (D-0300).
 - **Recruits are never artificially enhanced;** the junk rate rises by itself as the roster improves (D-0321).
 
@@ -132,9 +133,9 @@ The card shows, before the pick (D-0305, D-0310):
 
 ## Open details
 
-- **Difficulty levels:** quest level is set from the strongest squad of the card's size (mean level): easy at that level − 1, medium and hard at it; hard is the longer line (4 fights) with two battle mods and pays more (6 against medium's 4). Against the squad that would take them, in the sim: easy wins about 93%, medium 76%, hard 54%, so each is a real pick. The AI never sets the level. Claude's reading of D-0305, D-0308, D-0310 (E-0039 round 4: at + 1 / + 2 on the old estimate the medium read 59% and the hard 15%, and play came down to "the medium").
+- **Difficulty levels:** quest level is set from the strongest squad of the card's size (its fighting level, below): easy at that level − 1, medium and hard at it + 1, their foes a part level stronger still (below); hard is the longer line (4 fights) with two battle mods and pays more (6 against medium's 4). Against the squad that would take them, at the median over weeks 20–120: easy wins about 99%, medium 92%, hard 70%, so each is a real pick (E-0039 round 7; round 6: D-0324's heal after each fight took medium and hard at + 0 to 96% and 88%; round 4 had them at + 0 for 76% and 54%). The AI never sets the level. Claude's reading of D-0305, D-0308, D-0310 (E-0039 round 4: at + 1 / + 2 on the old estimate the medium read 59% and the hard 15%, and play came down to "the medium").
 - **Squad size** steps up when the extra fighter can fight: 2 once the second-best fighter (a merc with a battle skill) reaches Lv 2, 3 once the third-best reaches Lv 6. Claude's reading of D-0293 (E-0039 round 4: off the top merc's level, squad 3 came with a third fighter at Lv 2–5 while the foes tripled).
-- **The squad's level is its fighting level** (E-0039 round 1): each merc counts its best battle skill's effective level (trained, gear decimals in), a merc without one its merc level. Merc levels also rise from home work while battle skills rise only in fights, so a board set by merc level ran about 5 levels ahead of what the squad fights with and stalled the quests. Claude's reading of D-0297, D-0298.
+- **The squad's level is its fighting level** (E-0039 round 1): each merc counts its best battle skill's effective level (trained, gear decimals in), a merc without one its merc level. Merc levels also rise from home work while battle skills rise only in fights, so a board set by merc level ran about 5 levels ahead of what the squad fights with and stalled the quests. Claude's reading of D-0297, D-0298. The squad's level is the level whose strength (HP × damage at that level) is the squad's mean strength, not the plain mean of the levels: foes are sized per member, so a weak third fighter no longer pulls the board two levels below the top two (E-0039 round 7; playtest 5: squad 3 at week 29 dropped quests from Lv 9 to Lv 7 and made the rest of the game easy). Medium's and hard's foes also take a part level (× 1.18 and × 1.08 in HP and damage; balance.md), since one whole level moves a hard quest's odds from about 92% to 10%.
 - **Board quality via the star:** the level stays set by the roster (above); War Room output raises the odds of a quest star of 2★ and up (1★ by default), a star raising foe strength about ×1.1 (v4) and the budget by its factor. Claude's reading of D-0305 rule 6.
 - **Targeting stays set** until the player changes it; each board reads the setting as it stood when the week before ended. Claude's reading.
 - **Drop count:** easy 1, medium 2, hard 3 drops (Unknowns or goods), the rest gold; the boss's node always holds one. Claude's reading.
@@ -143,11 +144,11 @@ The card shows, before the pick (D-0305, D-0310):
 - **The wanted drop** may also be one Unknown kind, not only a good. A targeted goods bundle takes at most 50% of the budget (sketch). Claude's reading of D-0305.
 - **Gold on the line:** the budget's gold is split evenly over the fights and banked as each fight is won; that is the retreat's "share for the fights cleared". Claude's reading of D-0289.
 - **Wipe:** keeps what was banked, gold and drops, like a Retreat; the injuries are the price. Claude's reading (E-0039 round 4; was v4's 20% of the gold and no drops).
-- **Check odds count the skill's stars:** pass = 15% + 12% a star of the skill (0 if not held) + 3% per effective skill level above half the quest level + 1% per point of the skill's attribute above 10, clamped 5–95%. A specialist (3★, trained to the quest level) passes about 60–75%, a 1★ hand trained to the level about 40%, a fighter's 2★ skill it never trained about 20–35%, a merc without the skill 5–10%, so who goes is the answer (D-0305); the engine sends the squad's merc with the best odds. Claude's reading (E-0039 rounds 4–5; round 3's 50% + 10% a level read 9–47% whatever the stars; round 4's 5% a level over ¾ read a fighter's held skill 5% at quest Lv 10).
-- **Check skills lean on the squad:** the card's check-skill deal (about 5) leads with the 3 skills the board's own squad (the strongest of the card's size) passes best, then random ones; each check takes a squad skill 70% of the time, else a random one (bring a specialist). A check is a gate (its fail ends the quest) only if that squad passes it at least 30%, so a gate is always answerable (D-0305). Claude's reading (E-0039 round 5; playtest 4: about 3 in 4 checks asked a skill nobody in a 2–3 fighter squad held, and 5% gates ended quests the fights would clear).
+- **Check odds:** a check ignores the skill's stars; the skill's attribute counts instead, through the level the skill works at: effective level × (1 + 10% × (attribute − 10)) (D-0324, D-0325). pass = 70% + 65% × (that level ÷ the quest level − 1), clamped 5–95%: trained to the quest level 70%, with a 12–13 attribute 83–90%, at half the level 38%, a merc without the skill 5%, so who goes is the answer (D-0305); the engine sends the squad's merc with the highest such level. The curve is Claude's reading (E-0039 round 6; rounds 4–5 counted the stars, which D-0324 drops).
+- **Check skills lean on the squad:** the card's check-skill deal (about 5) leads with up to 3 skills the board's own squad (the strongest of the card's size) answers (passes at least 50%), drawn at random among all it answers; the rest are skills someone on the roster answers, then random ones. Each check takes a squad skill 70% of the time, else one of the rest (bring a specialist). A check is a gate (its fail ends the quest) only if that squad passes it at least 50%, so a gate is always answerable (D-0305). Claude's reading (E-0039 round 5; playtest 4: about 3 in 4 checks asked a skill nobody in a 2–3 fighter squad held, and 5% gates ended quests the fights would clear; round 7, playtest 5: the top two skills made nearly every check Nature or Athletics, off-squad checks asked skills nobody had, and 48% gates were the only hard losses).
 - **Check outcomes:** each check is dealt one pass outcome (reward +10% of budget as gold) and one fail outcome (reward −10%, or on medium and hard quests, rarely, the quest fails); the card shows both. A failed quest ends as a retreat. Claude's reading of D-0305.
 - **Unpicked quests** vanish at week's end; the board rerolls every week. Claude's reading.
-- **Inn count:** 1 recruit Stranger per staffed week, at 1★ floor odds raised by output. Claude's reading.
+- **Inn count:** 1 recruit Stranger per staffed week, at 1★ floor odds raised by output, one row a point of output above 1 like the Market's Trader (the audit: the row read tiers and toggles alone, leaving out the Recruiter's skill and the effectiveness nodes D-0300 counts). Claude's reading.
 - **Market wares:** Unknowns at the roster's median level; one plain 1★ recruit Stranger always in stock. Claude's reading (v4).
 - **Forging with a full locker** asks the player to scrap one spare kit first. Claude's reading (v4).
 - **Healing work points:** an injury needs 2 + merc level WP. A Patient heals 0.4 of an injury a week with no Doctor (E-0039 round 5, was 0.2: with no Doctor among ~30 Strangers the two best fighters sat 8–13 weeks); the Doctor adds 2.5 × the Infirmary's output, shared by the Patients; the Infirmary's tiers, effectiveness and toggles scale both. Every injury is −4 to one attribute, so "the worst first" means the oldest first. Claude's reading of D-0305 (E-0039 round 4: at the Doctor's bare output, 1.7–2.8 WP a week against 9–12 an injury, one fight benched a fighter about 5 weeks an injury).
@@ -159,7 +160,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **Battle mods:** dealt from all but Boss (every quest's last fight holds the boss); Swarm and Single target never share a quest, nor Regenerating with Single target or Evasive (those stall any squad without a Wounding answer). Claude's reading (build; E-0039 round 5: hard read 0% or about 100% by its two mods more than by its level).
 - **Drops that don't fit:** an Unknown that overdraws the budget left falls to 1★, else that slot pays gold; a plain goods drop is whole units of a good that fit its share, 20% of the medium's budget at the quest's level whatever the difficulty (E-0039 round 5: at 20% of its own budget, hard's three bulk bundles ate its gold and twice paid less than the medium). The wanted drop counts as one of the quest's drops. Claude's reading (build).
 - **Targeting detail:** the wanted drop is the named good's bundle, else one Unknown of a ticked kind, on a random quest it fits in; ticked kinds weigh ×3 in the other drops' kind roll, and ticked gold only tilts toward gold; a board rolled while the War Room is below T2 ignores the setting. Claude's reading (build).
-- **Check odds below level:** the per-level term is signed (a skill below the quest level lowers the odds); a tie for the best merc goes to the higher attribute, then squad order. A shrink comes off the banked gold first, then the gold still on the line (later fights first), so a check just before a Retreat is not free (E-0039 round 4). A check's drop banks unless the check fails the quest. Claude's reading (build).
+- **Check odds below level:** the level term is signed (a skill below the quest level lowers the odds); a tie for the best merc goes to squad order. A shrink comes off the banked gold first, then the gold still on the line (later fights first), so a check just before a Retreat is not free (E-0039 round 4). A check's drop banks unless the check fails the quest. Claude's reading (build).
 - **Market stall:** wares appear once the Market is built; selling works from the Market and Unknowns screens with or without it. Claude's reading (build).
 
 ## Core gaps
@@ -178,12 +179,13 @@ None.
 8. Ticking reward kinds never fixes an exact item or its roll (D-0289).
 9. War Room output never changes the number of quests offered; over many seeded boards, higher output gives a higher mean budget (D-0300, D-0305).
 10. A run plays every node in order with no input; Retreat is accepted at any moment and is never asked (D-0305).
-11. A check names one skill, and the squad's merc with the highest effective level in it takes it (D-0305, D-0308).
+11. A check names one skill, and the squad's merc with the highest level in it, attribute counted, takes it; its odds ignore the skill's stars (D-0305, D-0308, D-0324, D-0325).
 12. A check's outcome is only: quest fails, reward shrinks, or reward grows; no effect reaches a later fight (D-0305).
 13. Retreat keeps every drop on passed nodes plus a share of the gold for each fight cleared (D-0289, D-0305, D-0308).
 14. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP (D-0305).
 15. A merc's 4th injury kills it (D-0305).
 16. After a quest every merc has full HP and keeps its injuries (D-0305).
+16a. After each won fight in a run, every merc in the squad regains 15% of max HP (sketch), capped at max; injuries are unchanged (D-0324).
 17. Only a merc in the Infirmary's Patient Job (max 2) loses injuries, one at a time, the worst first, at a WP cost rising with its level (D-0305).
 18. Recruits, captives, relics and materials are all tickets with a kind, star, level and text; the player-facing text never says "ticket" (D-0304).
 19. A reveal never yields a star below the ticket's star (D-0304).

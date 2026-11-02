@@ -4,7 +4,7 @@
 
 import type { BuildingState, GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_OF, idleUnits, jobOf, jobOutput, skillLevel } from '../../engine/index';
+import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput } from '../../engine/index';
 import { SKILL_ICON, findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -44,7 +44,7 @@ export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState;
             <Face m={m} away={away.has(id)} />
             <div>
               <b>{m?.name ?? id}</b>
-              <span className="lvl">{j.skill && m ? `${j.skill} ${r1(skillLevel(m, j.skill))}` : j.name}{j.kind === 'worker' ? ` · ${jobOutput(s, id, b.name, k)} WP` : ''}</span>
+              <span className="lvl">{j.skill && m ? `${j.skill} ${effLevelText(m, j.skill)}` : j.name}{j.kind === 'worker' ? ` · ${jobOutput(s, id, b.name, k)} WP` : ''}</span>
               {away.has(id) && <span className="chip gold">away this week</span>}
             </div>
             <ChoiceBtn c={un} send={send} kind="small" title={un?.label}>Remove</ChoiceBtn>

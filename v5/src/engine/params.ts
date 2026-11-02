@@ -38,7 +38,6 @@ export const P = {
     diligentMod: 0.1,        // D-0298: Diligent +10% home output
     lazyMod: -0.1,           // D-0298: Lazy −10% home output
     wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
-    attrWorkMod: 0.01,       // D-0298/D-0320: +1% a point from 10 in the skill's attribute
     toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
     minUnitWork: 0.5,        // sketch (base.md Open details "Unit work"): a unit's own work = tier value − its inputs' value, at least this
     durableRate: 0.25,       // balance.md: durable goods drawn at 1/4 the basket rate
@@ -46,16 +45,19 @@ export const P = {
     // build and upgrade costs (balance.md "Build and upgrade costs"): [WP of materials, gold] by the node's tier T1–T4
     // E-0039 r2: from T2 up, about 0.6–0.75 × the goods (goods walled 50–80% of blocked weeks while gold piled to 7k–27k;
     // more gold as well made gold the wall in 50–85%)
+    // E-0039 r7: tier-2 wood 4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1 (playtest 5: wood the wall all game, one laborer making most of
+    // it; the bench bought 20–25 wood a decade at the stall in weeks 21–40); moving it to gold instead made gold the wall in 53–84%
     cost: {
-      build: [[2, 25], [4, 120], [12, 400], [36, 1200]],
-      tierStep: [[0, 0], [4, 150], [15, 500], [48, 1600]], // index 1–3: the step to T2 / T3 / T4
-      other: [[1, 15], [2, 60], [6, 200], [18, 600]],       // yield, toggle, special, effectiveness
-      slot: [[1, 10], [1.5, 40], [4, 120], [9, 300]],       // Job slot, room or cell
+      build: [[2, 25], [3, 120], [12, 400], [36, 1200]],
+      tierStep: [[0, 0], [3, 150], [15, 500], [48, 1600]], // index 1–3: the step to T2 / T3 / T4
+      other: [[1, 15], [1.5, 60], [6, 200], [18, 600]],     // yield, toggle, special, effectiveness
+      slot: [[1, 10], [1, 40], [4, 120], [9, 300]],         // Job slot, room or cell
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
     slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
+    targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
@@ -117,6 +119,7 @@ export const P = {
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
     wagePerLevel: 0.03,      // E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
+    traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
     skillXpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848], // sketch: as merc XP
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
@@ -125,7 +128,8 @@ export const P = {
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
     attrOdds: [[5, 0.1], [6, 1], [7, 5], [8, 14], [9, 19], [10, 21.8], [11, 19], [12, 14], [13, 5], [14, 1], [15, 0.1]] as [number, number][], // D-0298: v4's bell curve
-    attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10
+    attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (INT XP, CHA gold; the battle attributes in fight)
+    skillAttr: 0.1,          // D-0325 (D-0324): a skill's level × (1 + 0.1 × (its attribute − 10)), at home and in checks
     battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
     starredCount: [[2, 10], [3, 20], [4, 25], [5, 25], [6, 15], [7, 5]] as [number, number][], // D-0298 sketch
     starTiltQ: { base: 0.4, per: 4 }, // D-0298 sketch: weight q^steps, q = 0.4 × 4^((merc★ − 1)/4)
@@ -182,8 +186,13 @@ export const P = {
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
     // quests.md Open details: quest level = the strongest squad's fighting level + this. E-0039 r4 (calib.ts, the sim on the
     // auto-player's squads): easy −1 wins ~93%, medium +0 ~76%, hard +0 (4 fights, 2 mods) ~54%; at +1 / +2 (r2–r3) the
-    // medium read 59% and the hard 15%, so the board was "the medium" (r2 had moved medium 0 → +1 on the old estimate)
-    levelOffset: { easy: -1, medium: 0, hard: 0 } as Record<string, number>,
+    // medium read 59% and the hard 15%, so the board was "the medium" (r2 had moved medium 0 → +1 on the old estimate).
+    // r6: with D-0324's heal after each fight the same squads won medium +0 96%, hard +0 88% (sim, calib.ts); at +1 86% / 68%
+    levelOffset: { easy: -1, medium: 1, hard: 1 } as Record<string, number>,
+    // E-0039 r7: the foes' HP and damage × this by difficulty, a part level (a level is 1.2 on each; board.ts, the auto-player's
+    // board squad's estimate, weeks 20–120, 4 seeds: at + 1 medium read 98% and hard 92% at the median, at + 2 81% and 10%;
+    // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
+    difficultyThreat: { easy: 1, medium: 1.18, hard: 1.08 } as Record<string, number>,
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
@@ -200,16 +209,12 @@ export const P = {
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
-    // quests.md Open details "Check odds" (E-0039 r4, ruling a: stars count): pass = base + perStar × the skill's star (0 if not
-    // held) + perLevel × (effective level − levelShare × quest level) + 1%/attr point, 5–95%. 3★ at the quest level ≈ 55–65%;
-    // 1★ ≈ 35–40%; no skill ≈ 5% (r3: 50% + 10%/level read 9–47% whatever the stars)
-    // r5: 5%/level over ¾ → 3%/level over ½ (playtest 4: a fighter's held but untrained skill read 5% at quest Lv 10, so
-    // only a stay-at-home specialist could pass; now a 3★ specialist ~65%, a fighter's 2★ untrained ~25%, no skill 5%)
-    checkBase: 0.15,
-    checkPerStar: 0.12,
-    checkPerLevel: 0.03,
-    checkLevelShare: 0.5,
-    checkPerAttr: 0.01,
+    // D-0324: checks ignore the skill's stars; the skill's attribute counts through the D-0325 level (roster.skillAttr).
+    // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest
+    // level − 1), 5–95%: at the quest level 70%, with a good attribute (12–13) 83–90%; half the level 38%; no skill 5%
+    // (r6 bench at 60% + 60%: mean odds 39%, a quarter under 20%, once medium and hard moved to the squad's level + 1)
+    checkAt: 0.7,
+    checkSlope: 0.65,
     checkClamp: [0.05, 0.95],
     checkReward: 0.1,        // quests.md Open details: ±10% of budget as gold
     checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
@@ -227,15 +232,19 @@ export const P = {
     // quests.md Open details "Check skills" (E-0039 r5, Claude's reading): the deal leads with the skills the board's own squad
     // (the strongest of the card's size) passes best, so a check is usually the squad's to answer (playtest 4: ~3 in 4 checks asked
     // a skill nobody in a 2–3 fighter squad held, 5–15% losses); a "fails quest" gate only on a check that squad passes this often
-    checkSquadDeal: 3,       //   of the deal, this many are the squad's best skills; the rest are random
-    checkSquadSkill: 0.7,    //   each check takes a squad skill this often (else a random one: bring a specialist)
-    gateMinChance: 0.3,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
+    checkSquadDeal: 3,       //   of the deal, up to this many are skills the squad answers, drawn at random among them (r7: the top 3 by
+                             //   odds made nearly every check Nature or Athletics, playtest 5); the rest are skills the roster answers, then random
+    checkSquadMin: 0.5,      //   E-0039 r7: a skill the squad (or the roster) "answers" is one it passes at least this often (at 0.3 half the checks read 20–50%)
+    checkSquadSkill: 0.7,    //   each check takes a squad skill this often (else one of the rest: bring a specialist)
+    gateMinChance: 0.5,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
+                             //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
-    // balance.md: Inn floor-star rows (v4), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + Inn tier steps + running Inn toggles
+    // balance.md: Inn floor-star rows (v4), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
     innRows: [
       [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
+    innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's floor-star row rises one a point of its output above 1
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
   },
 
@@ -314,18 +323,25 @@ export const P = {
     // estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill. E-0039 r4: fit by calib.ts
     // to 22,000 sim fights (real squads, first fights and HP-carried later ones; was 3.5 / 1.4 from 600)
     estimateSteep: 3, estimateMid: 1.5,
-    estimateCarry: 1.3,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59)
+    // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod on a quest multiplies its foes' HP and damage by this,
+    // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
+    // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
+    modThreat: { Swarm: 1.18, 'Single target': 0.95, Evasive: 1, Thorns: 1, Regenerating: 0.9 } as Record<string, number>,
+    healAfterFight: 0.15,    // D-0324: after each fight in a run, each merc in the squad heals 15% of max HP (designer's sketch); injuries stay
+    estimateCarry: 1.1,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59). r6: 1.3 → 1.1 with D-0324's heal (hard +1 est 0.67 / sim 0.68, medium 0.89 / 0.86)
     // E-0039 r4: measured (calib.ts, real squads from auto-player games, sim ÷ estimate): [fight length, foe damage a second],
     // by the squad's size (the mercs who start the fight), then × each battle mod the quest has
     estimateCal: {
-      'squad 1': [1.18, 0.85], 'squad 2': [1.22, 0.8], 'squad 3': [1.16, 0.64],
-      Swarm: [1, 1.09], 'Single target': [0.93, 1.29], Evasive: [1.06, 1.17], Thorns: [0.97, 1.26], Regenerating: [1.09, 0.89],
+      // r7: refit with the mods' threat in (calib.ts, 2,785 fights on round 7's squads), then each mod's foe damage set so the
+      // quest estimate meets the sim by mod (modwin.ts: hard est 0.42–0.62 against sim 0.45–0.59; at the fight fit Swarm and
+      // Regenerating read 0.74–0.80 against 0.56–0.60, the class of playtest 5's "93% safe" boss that stalled)
+      'squad 1': [1.11, 0.99], 'squad 2': [1.15, 0.97], 'squad 3': [1.1, 0.59],
+      Swarm: [1.04, 1.09], 'Single target': [0.96, 1.06], Evasive: [1.08, 1.19], Thorns: [1.01, 1.12], Regenerating: [1.24, 1.15],
     } as Record<string, [number, number]>,
   },
 
   // ------------------------------------------------------------ AI (stage 6)
   ai: {
-    revealWaitSeconds: 10,   // ui-ai.md Open details sketch: a reveal waits this long for its AI picks (the GUI)
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124
     price: [0.1, 0.5],       // D-0124: USD per million input / output tokens (the call log's cost)
@@ -334,6 +350,7 @@ export const P = {
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
     relicDeal: 3,            // sketch: a relic's subtype deal and each picked quality's value deal (D-0299, D-0304)
+    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max)
   },
 };
 

@@ -76,20 +76,27 @@ export function power(s: GameState, m: Merc): number {
  * The foes of one fight node (D-0295, D-0297, D-0310, D-0315; balance.md "Foes by quest level"): the fight's totals are the
  * table row's foeHp and foeDps × squad size × 1.1^(★ − 1), shared by its foes, a boss taking two shares; each foe hits its
  * share of damage/s × its timer (3 s, boss 4 s). Count from the node (Swarm 5, Single target 1, else 2–4); the boss stands
- * in for the last foe, so counts hold (combat.md Open details). Draws no rng: first timers are the fight's (sim.ts).
+ * in for one foe, so counts hold, at a place in the line set by its quest (combat.md Open details). Draws no rng: first timers are the fight's (sim.ts).
  */
 export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const n = q.nodes[node], F = P.fight;
   const count = n?.kind === 'fight' ? n.foes : 2, boss = n?.kind === 'fight' && n.boss;
-  const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1);
+  // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod scales the foes' HP and damage by P.fight.modThreat, so
+  // no mod sets a quest's odds more than its level does (playtest 5: hard read 0–28% with Single target, 95–100% with Swarm)
+  // E-0039 r7: and by difficulty, a part level's step between whole quest levels (P.quest.difficultyThreat)
+  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1);
+  const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat;
   const shares = count + (boss ? F.bossShares - 1 : 0);
   const names = q.foeNames.length ? q.foeNames : ['Foe'];
   const plain = Array.from({ length: count - (boss ? 1 : 0) }, (_, i) => names[i % names.length]!);
+  // D-0295 ("boss doesnt necessarily sit at the back it depends on the boss"): the boss's place in the line comes from its
+  // quest, a stable hash of the quest id (combat.md Open details), so the estimate and the fight see the same line
+  const bossAt = boss ? [...q.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % count : -1;
   return Array.from({ length: count }, (_, i) => {
-    const isBoss = boss && i === count - 1, share = (isBoss ? F.bossShares : 1) / shares;
+    const isBoss = i === bossAt, share = (isBoss ? F.bossShares : 1) / shares, j = bossAt >= 0 && i > bossAt ? i - 1 : i;
     const hp = Math.round(row.foeHp * g * share), timer = isBoss ? F.bossTimer : F.foeTimer;
-    const base = plain[i] ?? '', same = plain.filter(x => x === base).length; // a name used twice is numbered: Ghoul 1, Ghoul 2
-    const name = isBoss ? q.bossName || 'Boss' : same > 1 ? `${base} ${plain.slice(0, i + 1).filter(x => x === base).length}` : base;
+    const base = plain[j] ?? '', same = plain.filter(x => x === base).length; // a name used twice is numbered: Ghoul 1, Ghoul 2
+    const name = isBoss ? q.bossName || 'Boss' : same > 1 ? `${base} ${plain.slice(0, j + 1).filter(x => x === base).length}` : base;
     return { id: `f${node}-${i}`, name, hp, maxHp: hp, hit: Math.round(row.foeDps * g * share * timer * 10) / 10, timer, boss: isBoss };
   });
 }
@@ -114,10 +121,10 @@ export function estimateFight(input: FightInput): FightEstimate {
   const unsure = all.filter(x => !x.spec.sure && !x.has('Accurate'));
   const hitsPerWindow = unsure.reduce((a, x) => a + (F.evasiveEvery / x.a.cooldown) * (x.spec.hits ?? 1), 0);
   const cutShare = mods.has('Evasive') && hitsPerWindow > 0 ? Math.min(1, 1 / hitsPerWindow) * F.evasiveCut : 0;
-  const dpsAt = (seconds: number, who?: Set<FightMerc>): number => all.reduce((sum, { m, a, spec, has }) => {
+  const dpsAt = (seconds: number, who?: Set<FightMerc>, alive = avgAlive): number => all.reduce((sum, { m, a, spec, has }) => {
     if (who && !who.has(m)) return sum;
     const pct = ABILITIES[a.id]?.pctPerSec ?? 100;
-    const reach = spec.shape === 'all' ? avgAlive : spec.shape === 'two' ? Math.min(2, avgAlive) : spec.shape === 'splash' ? 1 + ((spec.splash ?? 0) / pct) * (avgAlive - 1) : 1;
+    const reach = spec.shape === 'all' ? alive : spec.shape === 'two' ? Math.min(2, alive) : spec.shape === 'splash' ? 1 + ((spec.splash ?? 0) / pct) * (alive - 1) : 1;
     const early = Math.min(1, M.chargeSeconds / Math.max(1, seconds));
     let mult = 1 + (has('Potent') ? M.potent : 0) + (has('to') ? M.convert : 0) + (has('Heavy') ? M.heavyDmg : 0)
       + (has('Charging') ? M.charging * early : 0) + (has('Slow Start') ? M.slowStart * (1 - 2 * early) : 0)
@@ -138,6 +145,10 @@ export function estimateFight(input: FightInput): FightEstimate {
   const regen = mods.has('Regenerating') && n ? F.regenPerSec * (foeHp / n) * hurt * (1 - wound) : 0;
   let net = dpsAt(F.estimateGuessSeconds) - regen, seconds = net > 0 ? foeHp / net : Infinity;
   if (Number.isFinite(seconds)) { net = dpsAt(seconds) - regen; seconds = net > 0 ? foeHp / net : Infinity; }
+  // E-0039 r7: the last foe standing (in a boss fight, the boss) regenerates alone at 3% of its max HP a second; damage on one
+  // foe that can't outpace it stalls the fight (playtest 5: Immune Physical + Regenerating read 93% safe and stalled)
+  const lastRegen = mods.has('Regenerating') && n ? F.regenPerSec * Math.max(...foes.map(f => f.maxHp)) * (1 - wound) : 0;
+  if (lastRegen > 0 && dpsAt(F.estimateGuessSeconds, undefined, 1) <= lastRegen) seconds = Infinity;
   // E-0039 r4: the measured table (P.fight.estimateCal, sim ÷ estimate over real squads): the fight's length and the foes'
   // damage a second, by battle mod, the sim's start (abilities on a full cooldown), overkill and queue folded in
   const cal = P.fight.estimateCal, size = cal[`squad ${Math.min(3, input.mercs.length)}`];
@@ -175,7 +186,8 @@ export function estimateFight(input: FightInput): FightEstimate {
 }
 /**
  * A quest's estimate for `squad` (merc ids in order): each fight node in turn with HP carried, the expected loss taken
- * front first; a merc that would reach 0 comes back at 1 HP (D-0305). win = the product of the fights' win chances.
+ * front first; a merc that would reach 0 comes back at 1 HP (D-0305); each heals D-0324's share after the fight. win = the
+ * product of the fights' win chances.
  */
 export function estimateQuest(s: GameState, q: Quest, squad: string[]): QuestEstimate {
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
@@ -198,6 +210,7 @@ export function estimateQuest(s: GameState, q: Quest, squad: string[]): QuestEst
       loss -= take; hp[m.id]! -= take;
       if (hp[m.id]! <= 0) { hp[m.id] = 1; downs++; }
     }
+    for (const m of ms) hp[m.id] = Math.min(maxHp(m), hp[m.id]! + P.fight.healAfterFight * maxHp(m)); // D-0324: the heal after each fight
   });
   const w = Math.round(win * 100) / 100;
   return { win: w, fights, downs, note: `${Math.round(w * 100)}% to clear ${fights.length} fights${downs ? `, about ${downs} ${downs === 1 ? 'injury' : 'injuries'} on the way` : ''}` };

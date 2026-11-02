@@ -17,7 +17,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **One system with Morale:** a Prestige building earns from the same four kinds of source as a need building: built things (tiers and upgrades), services (Jobs), relics (its one relic slot), and goods consumed (toggles) (D-0300).
 - **Prestige leans on people and relics; consumption is light** (Morale is the consumption-heavy one) (D-0300).
 - **Many small sources, so Prestige rises every few weeks:** every upgrade owned (rooms included) and every relic placed adds a little, anywhere in the base (D-0292, D-0308).
-- **The bulk comes from the eight Prestige buildings.** Each runs on the building card: output = Σ workers [W(skill) × (1 + worker mods)] × (1 + building mods); tiers, active toggles and the relic are building mods (D-0302, D-0303). Its output counts as Prestige.
+- **The bulk comes from the eight Prestige buildings.** Each runs on the building card: output = Σ workers [W(skill) × (1 + worker mods)] × (1 + building mods), W read at the skill's effective level, its attribute counted; tiers, active toggles and the relic are building mods (D-0302, D-0303, D-0325). Its output counts as Prestige.
 - **A Prestige building with its Job unstaffed gives no Prestige** (D-0300, D-0303). A merc away on a quest leaves its slot idle that week (D-0320).
 - **Every Prestige building gives the same total when maxed;** they differ in how they get there (D-0300).
 - **Spreading is the best path, but not by much:** maxing each tier in every building before moving up earns the most Prestige for the cost; rushing one building lands a little below, never above (D-0300).
@@ -68,7 +68,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 - **Morale and Prestige sections ramp:** their nodes are peers, and each one costs more than the last one bought, whichever it is (D-0307).
 - **Production follows first use:** a building follows the one that makes its first input, and costs more the later the tier its goods are first used (D-0300, D-0307).
 - **Costs grow no faster than the base's Prestige can** (a linear ramp, never exponential) (D-0292, findings E-0013).
-- **Starting research costs** (sketch, from the mock): Morale 6 + 5 per Morale node bought; Prestige 15 + 5 per Prestige building researched; Captives, Production and Quest 3 + 3 × depth + 1 per node already bought in that section (D-0307).
+- **Research costs** keep the mock's shape: Morale and Prestige a base plus a step per node bought in that section; Captives, Production and Quest a base plus a step per depth plus 1 per node already bought there (D-0307). The numbers: [balance.md](balance.md) "Prestige cost".
 
 ## Each building's own tree
 
@@ -77,7 +77,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 - **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
 - **Repeatable nodes:** a Job-slot node (and a Dormitory room) is bought again and again up to its max, and shows its count (D-0307).
 - **A node shows the cost of the next copy only,** never a running total (D-0307).
-- **Starting Prestige per node** (sketch, from the mock): tier 6; job slot 2, +1 per copy already bought; any other node 3 (D-0307).
+- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). The numbers: [balance.md](balance.md) "Prestige cost".
 
 ## Spending, shortfall and Disable
 
@@ -124,8 +124,8 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 ## Open details
 
 - **When Prestige is counted:** at End week, after home work, held is recomputed from what ran that week (Jobs staffed, toggles run, relics placed); efficiencies are set from it for the next week. Buys during the week check free Prestige against the last held value. The Research screen and End week show next week's projected held and the entries it would dim (Claude's reading of D-0292, D-0300, D-0308). A shortfall dims the week it is counted: if the week's staffing (that projection) holds more, its dims lift before home work, so a worker back from one quest does not dim a second week; held itself is still the recount's (Claude's reading, E-0039 round 5).
-- **Small sources:** +1 Prestige per building standing, +1 per upgrade owned (each repeat copy and each room counts), +1 per relic placed (sketch). The starting base plus the Library come to about 6, which covers the Mess Hall research (Claude's reading of D-0292, D-0308).
-- **A Prestige building's size:** a maxed building with a good staff holds about 80 Prestige, plus up to about 20 from its bonus (sketch); the balancer sets the work-point rate. The bonus needs the Job staffed and scales with the building's efficiency (Claude's reading of D-0300, D-0302).
+- **Small sources:** a little Prestige per building standing, per upgrade owned (each repeat copy and each room counts) and per relic placed (its star); numbers in [balance.md](balance.md) "Prestige". The starting base alone covers the Mess Hall research and the first Prestige research (Claude's reading of D-0292, D-0308).
+- **A Prestige building's size:** a staffed building holds a part per tier plus a part per work point ÷ its Job's max slots, so every maxed building lands on the same total (about 220 plus its bonus: [balance.md](balance.md) "Prestige"). The bonus needs the Job staffed and scales with the building's efficiency (Claude's reading of D-0300, D-0302).
 - **Efficiency on a building:** a building runs at the lowest efficiency among its research entry and its enabled upgrade entries; all its output (goods, Prestige, service, quality) is multiplied by it (Claude's reading of D-0292).
 - **Enable order:** a re-enabled entry moves to the end of the in-use list as the newest, so enabling never dims older entries (Claude's reading of D-0307).
 - **Disabled parent research:** child research already bought stays on; a dark parent only darkens its own building (Claude's reading of D-0307).
@@ -137,6 +137,8 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 - **Held is whole and lit** (build): held rounds down to a whole number; a disabled upgrade adds no small-source Prestige, and a relic counts only in an open slot (Claude's reading of D-0292, D-0307).
 - **Dark tiers and slot copies** (build): a repeatable node's copies that opened at a tier go dark while that tier step is disabled (Claude's reading of D-0307).
 - **Relic-slot node price** (build): ◆3 plus a tier-2 node's goods and gold (Claude's reading of D-0300; balance.md).
+- **Relic efficiency** (build): a relic works at its slot node's efficiency: the Relic slots node for a building's slot, the housing's relic node for a room or cell; its Prestige, building mod and room Morale scale with it (Claude's reading of D-0292).
+- **Relic-move warning** (build): the warning projects the move whole: the relic's star plus what it adds to a Prestige building's output and the Museum's bonus (Claude's reading of D-0292).
 
 ## Core gaps
 

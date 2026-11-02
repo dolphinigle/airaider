@@ -2,12 +2,12 @@
 id: E-0039
 title: v5 balance in code: bench tuning and text playtests
 date: 2026-11-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Does v5 meet D-0321 in play: progress every week, next goal in reach, XP, Morale and Prestige in step, currencies used, and does it feel good and hard to play?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+verdict: "Yes on the bench, 7/10 by hand: progress every week, goals in reach, XP and Morale in step on 12 seeds x 240 weeks; gold as the main wall (68-90%) and late stock piles remain for the designer"
+decisions: [D-0324, D-0325] # decisions it led to or proposed, e.g. [D-0005]
+commit: 891fb231          # plus the uncommitted rounds 6-7 (the commit that lands this record)
 ---
 
 ## Question
@@ -16,7 +16,11 @@ D-0323 stage 5. The paper walk (E-0038) set starting numbers; the first bench (1
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+- **Code:** `v5/` on main at `891fb231` plus the uncommitted rounds 6–7 and playtest 5's fixes (the commit that lands this record carries them; check out that commit to rerun). Offline (no AI), the engine's own rng: every run is deterministic per seed.
+- **Bench** (from `v5/`): `npm run -s cli -- bench --seeds N --weeks W [--from S] [--set path=value,…]`; the exit check is `bench --seeds 6 --weeks 240` then `bench --seeds 6 --weeks 240 --from 7` (12 seeds, 1–12). Each round's tuning benches are named in its section (4–12 seeds × 120–240 weeks).
+- **Scripts in this folder** (run from `v5/` with `npx tsx ../experiments/E-0039-…/<script>`): `collect.ts` (board snapshots with the auto-player's squads, to `raw/`), `calib.ts` (the fight estimate against the sim), `modwin.ts` (quest win by battle mod), `board.ts` (the board's odds by squad size at checkpoint weeks), `gaps.ts` (where far goals sit), `wood.ts` (a good's flows).
+- **Hand playtests:** the text UI (`npm run -s cli -- new --seed 10N`, then `show` / `do`), seeds 101–105, 25–40 weeks each, played by a Claude agent as a player who wants to win; saves `v5/saves/play*.json` (gitignored).
+- **Sample:** 7 tuning rounds, 5 hand playtests; the final bench is 12 seeds × 240 weeks (2,880 weeks).
 
 ## Result
 
@@ -323,10 +327,115 @@ Tried: the round-5 changes reverted by `--set` (checks, mods, healing, Market ne
 
 **Still off:** (1) gold is the wall in over 60% of blocked weeks on 11 of 12 seeds (balance.md §2's in-step line): partly a relabel (stall goods now count as gold away), but late tier-4 steps at 1,200–1,600 g plus 36–48 WP of iron or clay are the far goals; gold no longer piles (0–9 weeks). (2) Stock piles past 10 weeks on 7 seeds (goods the base makes faster than it uses late; 1,044 WP median at week 240). (3) The Prestige cliff's size is unchanged (a staffed Prestige building is most of early held; D-0300). (4) Hard now wins 87% for the auto-player (stall pairs gone), picked 44% of weeks; whether it is hard enough is for play. (5) Checks: mean odds 55% now; the playtester judged them a tax at 26%; whether 55% feels earned is for play. (6) With the AI on, the quest card call may pick a deal skill or mods that undo the squad lean or the stall-pair rule (the engine's picks hold only with the AI off). Not re-played by hand this round.
 
+### Round 6 (balance tuner: D-0324 and D-0325 built and tuned)
+
+Bench: `npm run -s cli -- bench --seeds 8 --weeks 240` (offline, one process). "Before" is round 5's final bench (12 seeds × 240, above) and, on these 8 seeds, the same bench with the new rules in and round 5's tuning (run b1). Estimate: `collect.ts` (4 seeds × 200 weeks, every 4th week: 200 boards, 600 quests) and `calib.ts` (now with the heal in its quest sim) at quest level + 0, + 1, + 2.
+
+**Built:**
+- **D-0325, the attribute bonus is universal:** one engine helper, roster `effLevel(m, skill)` = effective skill level × (1 + 0.1 × (attribute − 10)) for the 17 work skills; battle skills unchanged (`P.roster.skillAttr`). Worker W (`base/rules.ts workerW`), the Job output preview, the assign order, the check odds and the check goer all go through it; D-0298's +1% worker mod (`P.base.attrWorkMod`) is gone. Screens: `effLevelText` ("Athletics 4 (4.4 with CON 11)") on the CLI Job lines, assign labels and merc card, and the GUI Job board and merc card (each attribute tile also says "±N% its skills").
+- **D-0324 checks:** stars out; pass = 70% + 65% × (level ÷ quest level − 1), 5–95% (`checkAt`, `checkSlope`): trained to the quest level 70%, with a 12–13 attribute 83–90%, half the level 38%, no skill 5%. Round 5's board logic (check skills from what the board's squad answers, gates only at 30%+) stays.
+- **D-0324 heal:** after each won fight every living squad merc regains 15% of max HP (`P.fight.healAfterFight`), the downed from 1 HP; the quest estimate applies the same after each fight.
+- **D-0324 make-until targets:** `BuildingState.targets`; production works only on ticked goods below target, lowest stock first, and stops a good at its target; no target works as before. Commands: the free `makeUntil` (any number, outside choices like `theme`), listed `mk<n>` (raise by 40 WP of the good) and `mk<n>x` (clear); CLI `target <building> <good> <n|off>` and the checklist line `wood 23/100`; the GUI checklist gets a number box, the `→ n` step and Clear.
+- **Auto-player:** `targetsAct` keeps a target on every ticked good, set to what is enough (`enoughOf`: the goal's need for its materials and their recipe inputs, else 8 weeks of use, 20 of a cost material, 5 of a next need good); a maker with every good at enough idles and its slot ranks below training. Two root bugs found on the way: (1) the Mine never ticked iron ore (no use of its own), so the Smithy smelted no iron in 200 weeks and every tier-4 step's iron came from the stall (seed 1: 0 made, 185 bought; after: 246 made, 17 bought); recipe inputs of the goal's materials now count as wanted, and a yield or tier step that unlocks one is a wall push. (2) A goal short of Prestige now always holds back other Prestige buys (but Prestige earners): spent a point at a time on Work Yard slots, seed 6 sat 61 weeks on a 4-point re-enable with 14k gold. The bench prints the gold walls that are a goods shortfall the stall fills ("stall goods").
+- Tests (212 pass): base.test (targets stop at the target and resume when cleared, refused bad targets, the listed step and clear; W at the D-0325 level, battle skills untouched), quest.test (check odds ignore stars, the attribute moves them, no skill ≤ 10%), quest-run.test (the heal after a won fight, downed from 1 HP, injuries kept), fight.test C24 and the board levels updated, balance-r6.test (the auto-player's targets, the estimate never lower with the heal, the check goer by attribute-counted level). Typecheck clean; GUI `week.mjs` and `screens.mjs` pass on port 5199 with no console errors.
+
+**What the measurements showed:**
+- **Rules in, round 5 tuning (b1):** pass lines all yes; gold the wall in 64–83% of blocked weeks on 8 of 8 seeds; stock piled past 10 weeks on 5 of 8 (coal and stone to 220 each on seed 6); hard won 95% and was picked 63% of weeks (round 5: 87%); checks passed 51% (mean odds 51%).
+- **The heal on the board (calib.ts, the auto-player's squads, fights only):** at + 0 medium 93% → 96%, hard 76% → 88% with the heal; at + 1 medium 86%, hard 68%; at + 2 61% and 33%. The estimate with carry 1.3 read hard 0.82 against the sim's 0.88; at 1.1: medium + 1 0.89 / 0.86, hard + 1 0.67 / 0.68, easy 0.98 / 0.97.
+- **The gold wall:** split, about half of round 5's "gold" was a goods shortfall the stall filled sooner than the base (stall goods 24–54% of blocked weeks, direct gold 22–38%, before the iron fix). T3–T4 gold costs × 0.8 left gold the wall in 64–79% (6 seeds) and gold piled late (median 4,261 at week 240); T3–T4 goods × 1.5 left it at 54–76% (stall goods 36–56%). Neither adopted.
+
+**Changed** (params, balance.md, quests.md, combat.md, base.md, mercs.md, ui-ai.md): quest level medium and hard at the squad's fighting level + 1 (was + 0); `estimateCarry` 1.3 → 1.1; checks 70% + 65% (60% + 60% read mean odds 39% once the levels rose); the auto-player habits above.
+
+**Result (final bench, 8 seeds × 240):** pass lines `no 3 no-progress weeks in a row: yes · under 1 in 10 without progress: yes · no big drought over 8: yes · gap<4 in 80% of wk 1-120: yes (80–92% a seed) · fighters walled under half the game: yes (16–32%)`. No-progress weeks 0 on every seed; big droughts 1–2; big events per 30 weeks 86–180 (wk 1–30) to 54–73 (wk 211–240), never 0. Walls of blocked weeks: gold 66–78% (stall goods 20–38%, so direct gold 33–56%), Prestige 3–19%, goods 10–22%. Morale-walled 10–19% of mercs, longest 64–110 weeks. Piles: gold 1–8 weeks; stock 3–67 weeks (over 10 on 5 seeds: 11, 11, 24, 34, 67). Deaths 1–3 a seed, 11 on seed 4. Quests: easy 323 taken, 97% won; medium 703, 90% (24 retreats, 18 wipes, 27 failed checks); hard 892, 88% (43 retreats, 45 wipes, 21 failed checks); picks 17 / 37 / 47%; 2 weeks of 1,920 with no quest. Checks 3,440: 47% passed, mean odds 47%; under 20% 18%, 20–50% 33%, 50%+ 49%. Speed 71 s per 100 weeks.
+```
+ wk mercs capt topLv meanLv star Morale MoLv walled xpShort PrHeld PrUse gold goldIn wages stockWP usedWP bldg upgr resch relics gear gap
+ 10     6    0     5      3  1.3    2.2  5.5      1       1     78    43  629    196    21    18.2    1.1    9    8    11      0    0   1
+ 30    11    3    10    5.5  1.5    8.2  9.6      1       7    229   231 1007    306    66   123.8    5.2   19   45    20      8    0 0.4
+ 60    16    7    12    7.7  1.5   25.4   12      3      10    586   503  671    451   124   333.8   19.3   28   90    28     19    5 1.5
+ 90    17   11    13    9.1  1.6   35.7   13      3      12    898   789 1143    660   169   328.2   38.4   30  151    31     27  5.5 0.7
+120    20   12    14   10.3  1.7   46.6   14      3      14   1110   948 1393    888   219   459.3   50.7   31  181    31     35  5.5 1.2
+180    20   16    15   12.9  1.8   55.2 14.5      4      13   1490  1325 1085    912   280   608.8   72.9   32  250    33     52  6.5 1.6
+240    20   16    16   14.8  1.8   72.2   16      4      10   1737  1700 1682   1112   328   742.8   85.9   34  300    35     68  6.5   1
+```
+Against round 5 (12 seeds): gap line 73–93% → 80–92%; stock WP at week 240 1,044 → 743 (b1 with the rules but no targets: 1,514); Morale at week 240 62.9 → 72.2; hard won 87% → 88% at a level higher; checks 54% → 47% passed.
+
+**Still off:** (1) **Gold is still the wall in 66–78% of blocked weeks on every seed** (the in-step line wants ≤ 60%). It is not gold piling (piles 1–8 weeks): every buy takes gold and the auto-player spends to its reserve, so the next goal is short of gold most weeks; cost shifts either way did not move it below 54%. Whether the line should count goods the stall fills (20–38%) as gold is for the designer. (2) Stock still piles past 10 weeks on 5 of 8 seeds, mostly late (quest goods drops and the last tier's goods; the base's own making now stops at enough). (3) With the heal, quests a sensible chooser takes win 88–97%; wipes rose to 3.3% of quests (64 of 1,918; round 5 2.2%) and seed 4 lost 11 mercs; whether + 1 is hard enough or too sharp is for play. (4) Attributes now swing work output by ±50% (a CON 7 laborer works at 70% of its level); wages are by merc level, so a low-attribute worker costs as much as a high one; not retuned (no wall pointed at it). (5) The GUI target box is wide in the checklist (works; layout only). Not re-played by hand this round.
+
+### Playtest round 5 (playtester, seed 105, 40 weeks by hand in the text UI, after round 6)
+
+Played after round 6 (D-0324, D-0325 in) as a player who wants to win: squads by Weak/Resist and check odds, node by node with retreats, keep / pass / dismiss by attributes, captives as hands, relics, forge, make-until targets, Market buys of wood and need goods. Save: `v5/saves/play5.json` (week 41 board). At week 40: 15 mercs (fighters Greaves and Vale Lv 13, Ash Lv 10; Greaves 1/3 injuries), 4 captives, 21 buildings, 21 research, 44 upgrades, gold 1,148, Prestige 432 held / 278 in use, Morale 34.1 (cap Lv 13). Quests: 0 easy, 17 medium (16 won, 1 retreat), 23 hard (19 won, 3 failed at a gate, 1 retreat before a stalled boss); no wipe, no death, 1 injury in 40 weeks; 0 weeks without progress. Checks I saw: about 49, 25 passed.
+
+**Notes as played.**
+- Wk 1: medium 11 g, two checks at 31% and 44% both failed: 0 gold paid. Wk 2: one level-up took hard from 48% to 88%; Mess Hall served: Morale 1.4–3.4. Wk 4: squad 2, pay ×3 (94 g a medium).
+- D-0325 at home reads well and matters: every Job line says "Nature 1 (1.4 with INT 14)", so a captive Scribe with INT 6 works at 0.6 and an INT 14 Farmer at 1.4. The Met / hire lines showed no attributes, so keep or pass was blind (fixed).
+- Wk 7–9: gold 485 → 665 with nothing to buy: every build waited on wood and hands. The Market (wk 9) made wood the gold sink: 20 g a wood, about 80 wood bought in 40 weeks. Lowest-stock-first made water, not wood, until I set a target; then planks, woodenware and games ate the wood. Wood was 0.1–2.7 in weeks 12, 13, 20, 21, 26, 33 and 34.
+- Wk 10–24: the Dormitory caps at 12 rooms until T3 (500 g + planks, week 23); rooms cost ◆5–11 each and Morale research ◆13–19, so Prestige walled weeks 13–26 (free 9–14). Five to seven Strangers waited in the Met list most weeks. Dismissed a weak laborer for a ★★★★ crafter.
+- Wk 14: a medium against Resist Physical at 39%: fight, check, fight, check, then retreated before a 66% boss with the front at 115 HP. The run line read "235.75 HP" (fixed).
+- Wk 23: no screen said when the squad grows (squad 3 is "the 3rd best fighter at Lv 6"); fixed with a board line. Wk 26: upgrades took the last wood and the hot bath went unserved, Morale −0.8 for everyone, End week silent (fixed: a SHORT line, CLI and GUI; the GUI end bar also lacked round 4's NOT SERVED). One Steward (Leadership, CHA 14) added 44 Prestige.
+- Wk 29: squad 3. The board's level follows the 3rd fighter, so quests fell from Lv 9 to Lv 7 while the top two were Lv 11–12; from here hard read 92–100% most weeks. Market T2 stocked every need good: fruit + juice (640 g) gave every merc +4 Morale, the best moment of the run; games, meat, milk and linen followed.
+- Wk 30: a hard boss shown at 93% "stalled" (Immune Physical + Regenerating): Greaves took the run's only injury, retreat with 560 g. Captives sat at Lv 2 (Terror 0) until the Captives' Yard.
+- Wk 33–40: Prestige free 134–164 once a Curator and a Steward worked; gold 800–1,500; Morale 21 → 34. Vale sat Morale-capped with 629/372 XP for two weeks. Three hards failed at a gate (48–66%), keeping 278–292 of 690–757 g. Week 40: bringing the crafter for a Crafting check (5% → 60%, fights 99% → 87%) was a real choice (both checks failed).
+
+**Best:** fruit and juice from the Market lifting everyone +4 Morale; a level-up turning a 48% hard into 88%; node-by-node runs with retreat points; attributes making each recruit a real keep-or-pass call; the Guild Hall Steward's +44 Prestige; hard at 99% against a weak-to-Physical family.
+**Worst:** squad 3 making the second half easy; wood as the wall all game while gold piled; checks that were nearly always the same two (Nature, Athletics) at 48–70%, plus about 8 off-squad checks at 5%; rebuying need goods by hand every 3–10 weeks (missed linen twice, games once).
+
+**Judged by D-0321.** Progress every week: yes. Next goal in reach: yes, though often a goal waited on wood for a week or two. XP, Morale, Prestige together: closer than round 4. Morale and XP moved together to week ~30, Prestige walled weeks 13–26, and Morale walled the top fighters in weeks 35–40. Real decisions: yes (squad by type and check, retreat points, who works where by attribute, who to dismiss, which need goods to buy). Hard in a good way: until week 28, yes; after squad 3, no, because the losses came only from gates. Piles: gold from week 7 (spent down by the Market), vegetables 30–48, woodenware 18–37 (quest drops), planks 30+ late.
+
+**Fixed (engine, CLI and GUI; tests 212 → 216, `test/playtest.test.ts` r5 block; heal expectations in quest-run.test and fight.test):** (1) `unitSummary` ends with the attributes, so every Met, hire and keep line (both UIs) shows them; (2) the heal after a fight is whole HP; (3) quest `nextSquadStep`: the board says "Next squad size: 3 once a 3rd fighter reaches Lv 6 (now Lv 5)" (CLI and GUI); (4) base `needsShort`: End week reads "SHORT for the needs: wood 0.4 of 1.4 (unless this week's work makes it)", and the GUI end bar now shows it and the NOT SERVED line. ARCHITECTURE.md lists both helpers. Typecheck clean; `npm test` 216/216; GUI `week.mjs` and `screens.mjs` pass on port 5199 with no console errors.
+
+**For the next tuner (ranked):** 1. **Squad 3 difficulty:** set the board's level from the top fighters (the top two, or the mean of the squad), not the 3rd, or lift medium and hard at size 3, so a third slot adds pay without dropping the quest two levels; aim for top-squad hard fights at roughly 60–80%, not 92–100%. 2. **Wood:** raise Work Yard output or cut T1–T2 wood costs and the planks/woodenware/games draw. Today one CON 13 laborer is most of the base's wood, and wood hit near 0 in 7 of 40 weeks. 3. **Check variety:** spread check skills over the squad's top 3–4 skills, not the same top two; keep gates where the squad passes 60%+ (48% gates failed 3 hards). 4. **Morale vs XP late:** the top fighters sit Morale-capped with spare XP from week ~35; one more Morale step in T3 items or the T3 stall would keep them in step. 5. **Fight estimate:** a 93% boss stalled (Immune Physical + Regenerating), so check that the estimate counts the stall pair. Also: easy was never worth taking (100% but half the pay); the Met list grows to 5–7 waiting with the dorm full.
+
+**Verdict (round 5):** the first 28 weeks are the best v5 has played: odds you can trust, attributes that make every recruit a choice, and gold that buys Morale. Squad 3 then makes it easy, and wood stays the chore wall all game.
+**Score, good for the designer to play: 7 / 10.**
+
+### Round 7 (balance tuner: the last round before D-0323's exit check)
+
+Bench: `npm run -s cli -- bench --seeds 4 --weeks 120` for each step (offline, one process); the exit check `bench --seeds 6 --weeks 240` and `--from 7`. New probes in this folder, run from `v5/`: `wood.ts` (one good's flows a decade: made, bought, dropped, built, drawn, stock, gold), `board.ts` (the board's medium and hard odds for the board squad at checkpoint weeks), `modwin.ts` (quest win by battle mod on the sim, fights only, from `collect.ts` snapshots: `raw/snap7.jsonl`, 4 seeds × 160 weeks, every 2nd week, 640 medium and hard quests). Fixes aim at playtest 5's top five at the root. The designer's note that the attribute bonus is universal, home included (D-0325): checked in the code, every home and check use of a work skill goes through roster `effLevel` (worker W, so every Job's output, Prestige buildings, the Doctor, the Inn and the Market; the assign order; check odds and goers); battle skills keep D-0298's combat effects. No change needed.
+
+**What the measurements showed:**
+- **Hard was easy, and not only from squad 3.** `board.ts` (4 seeds, weeks 20–120): with the auto-player's even squads the board read medium 97% and hard 91% at the median. Hard's odds were two-humped by battle mod: `modwin.ts` (sim) won hard 76% with Swarm and 37% with Single target (55% over all), medium 95% with Swarm and 57% with Regenerating. One whole quest level moved hard from 92% to 10% at the median (+ 1 → + 2): the fight cliff (E-0029).
+- **The estimate missed by mod:** it read Regenerating hards 72% against the sim's 54% and Single target 18% against 37% (the class of playtest 5's "93% safe" boss that stalled).
+- **Wood** (`wood.ts`, seeds 1–3, 60 weeks): the Work Yard made 14–60 wood a decade, builds took 25–73, quest drops 9–25; before the Market nothing turned gold into wood (bought 0 in weeks 1–20 while gold reached 573–1,366).
+- **Checks:** the deal's squad part was the squad's top 3 by odds and each check took them in order, so a quest's two checks were nearly always the same two skills (playtest 5: Nature and Athletics).
+
+**Changed** (params, quests.md, combat.md, balance.md):
+1. **The board's level is the squad's mean strength** (problem 1): the level whose HP × damage (the level table) is the squad's mean, not the mean of levels (quest `squadLevel`): a 12 / 12 / 6 squad reads 11, not 10.
+2. **A part level by difficulty** (problem 1): medium's foes × 1.18 and hard's × 1.08 in HP and damage (`P.quest.difficultyThreat`): the board read medium 92%, hard 70% at the median (playtest 5 asked for 60–80%; at 1.08 / 1.08: 95% / 65%, at 1.12 / 1.12: 96% / 50%).
+3. **Even-threat battle mods** (D-0310's even-threat deal, Claude's reading): each mod scales its quest's foes, Swarm 1.18, Single target 0.95, Regenerating 0.9, Evasive and Thorns 1 (`P.fight.modThreat`): on the sim, hard 47–60% by mod, medium 76–86%.
+4. **The estimate** (problem 5): refit with `calib.ts` (2,785 fights), then each mod's foe damage set so the quest estimate meets the sim by mod (`modwin.ts`: hard est 0.42–0.62 against sim 0.45–0.59); a Regenerating fight now stalls in the estimate when the squad's damage on one foe can't outpace the toughest foe regenerating alone.
+5. **Checks** (problem 3): the deal's squad part is up to 3 skills drawn at random from all the squad answers (passes 50%+); the rest are skills someone on the roster answers (bring a specialist), then random ones; a gate needs that squad at 50%+ (was 30%). At a 30% "answers" line half the checks read 20–50%.
+6. **Wood** (problem 2): tier-2 wood cut by a quarter (build and tier step 4 → 3, other 2 → 1.5, slot 1.5 → 1). Tried: moving T1–T2 wood into gold (wood × 0.6, gold up) made gold the wall in 53–84% of blocked weeks and starved the opening (gold 27 at week 5); not adopted.
+7. **Not changed:** need goods rebought by hand (problem 4): a standing "keep N from the Market" order is new design, for the designer. Prestige swings (problem 5): one high-CHA Steward is +44 (D-0325 lifts its W); the bench's Prestige wall is 2–18%, so no retune. Morale capping the top fighters late: fighters walled 19–33%, inside the line.
+- Tests (221 pass): `test/balance-r7.test.ts` (the strength-mean level; check skills vary and no skill asks half the checks; every gate at gateMinChance; a mod scales its foes by its threat; the Regenerating stall); engine.test and fight.test's foe-share checks use an easy quest with no mods; balance-r6's target check counts the yields owned (a target outlives a yield disabled for a Prestige dip). Typecheck clean.
+
+**Result (the exit check, 12 seeds × 240 weeks, two runs: seeds 1–6, 7–12):** pass lines on both runs `no 3 no-progress weeks in a row: yes · under 1 in 10 without progress: yes · no big drought over 8: yes · gap<4 in 80% of wk 1-120: yes (79–91% a seed) · fighters walled under half the game: yes (19–33%)`. balance.md §2's other lines: growth keeps going to week 240: yes (big events per 30 weeks 85–148 in weeks 1–30, 45–82 in weeks 211–240, never 0); Morale-walled share 10–40%: yes (12–24%); no single currency the wall in over 60% of blocked weeks: **no** (gold 68–90% on every seed, of it stall goods 1–30%; Prestige 2–18%, goods 6–23%); no pile over 10 weeks: **no** (stock on 6 of 12 seeds, 13–36 weeks; gold 17 weeks on seed 8). No-progress weeks 0 on 10 seeds, 1 on 2; big droughts 1–3. Deaths 0–6 a seed (30 in all). Quests: easy 1,299 taken, 99–100% won; medium 829, 90% (29 retreats, 35 wipes, 16 failed checks); hard 746, 95% (19 retreats, 15 wipes, 5 failed checks); picks 45 / 29 / 26%; 6 weeks of 2,880 with no quest. Checks 4,424: 48% passed, mean odds 48%; under 20% 13%, 20–50% 34%, 50%+ 53%. Speed 51–60 s per 100 weeks. Top fighter Lv 14–17 at week 240.
+```
+seeds 1–6
+ wk mercs capt topLv meanLv star Morale MoLv walled xpShort PrHeld PrUse gold goldIn wages stockWP usedWP bldg upgr resch relics gear gap
+ 10     6    0     5    2.8  1.2    1.5  4.2      2       3     73    41  392    117    26    21.9    1.1    9    7    11      0    0 1.2
+ 30    11    2     9    5.1  1.4    7.6  9.1      0       8    232   187  513    225    65    68.2    4.5   17   28    18      4    0 0.4
+ 60    15    8    12    7.5  1.5   21.6 11.9      1      11    582   462  683    297   126   201.5   19.1   26   77    26     14    4 1.3
+ 90    16   11    13    9.3  1.5     32   13      3      12    878   720  917    704   163   343.3   24.8   30  146    30     21  5.5 0.9
+120    19   12    13    9.5  1.7   38.8   13      3      12   1016   893  977    545   192     415   44.3   32  179    33     26    6   3
+180    20   14    15   11.8  1.8   55.2 14.5      4      13   1329  1247 1072    567   255   601.3   58.7   34  233    34     45    6 0.3
+240    20   16    16   14.2  1.8   63.8   15      5       8   1696  1524  800    581   313   698.5   83.7   35  280    35     53    7 1.4
+seeds 7–12
+ 10     7    0     5    2.8  1.3    1.4    4      2       2     84    33  198     60    21      19    1.1    8    7    10      0    0 0.9
+ 30    12    3     9    5.3  1.5      8  9.3      0       7    210   192  379    186    65    85.8    5.8   18   33    19      4    0 0.3
+ 60    13    6    12    7.6  1.7   23.7   12      0      10    480   438  968    426   110   167.9   14.7   26   66    26     13    2 0.2
+ 90    16   12    13    9.2  1.8   34.3   13      3      11    770   657  927    467   154   294.8   27.5   29  122    29     20    5   0
+120    19   12    13    9.9  1.9   41.5   13      3      14    959   896 1268    623   184   373.9   54.1   31  168    32     26    5 1.9
+180    20   14    15   12.3  1.8   53.5   14      4      11   1297  1148 1025    505   264   610.5   57.3   33  207    34     37    7 0.6
+240    20   16    16   14.1  1.9   55.9   15      7       9   1419  1294  569    503   306   710.7   84.9   35  232    36     44    7 1.7
+```
+Against round 6 (8 seeds): hard won 88% → 95% and picked 47% → 26% of weeks; easy picked 17% → 45%; gold at week 240 1,682 → 569–800; Morale 72 → 56–64; top Lv 16 either way; checks 47% → 48% passed with more skills asked.
+
+**Still off:** (1) **Gold is the wall in 68–90% of blocked weeks** (the in-step line wants ≤ 60%), as in rounds 5–6: every late goal is a tier-4 step of 1,200–1,600 g, and the auto-player spends to its reserve; whether the line should count stall goods as gold is for the designer. (2) **Stock piles past 10 weeks on 6 of 12 seeds** (quest drops and late goods). (3) **The auto-player now takes easy 45% of weeks:** medium and hard sit where playtest 5 asked (92% and 70% at the median for the board squad), and an expected-value chooser steps down a difficulty; whether that reads as "hard is good" or as too sharp is for play. (4) **Need goods** still need rebuying by hand (a standing Market order is the designer's call). (5) Not re-played by hand this round.
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+v5 meets D-0321 on the bench and plays well by hand: on the exit check (12 seeds × 240 weeks) every week brings progress (no-progress weeks 0–1 a seed, big droughts at most 3 weeks), the next goal is under 4 weeks off in 79–91% of weeks 1–120, XP and Morale stay in step (fighters Morale-walled 19–33%), growth slows and never stops, and the last hand playtest scored 7/10 ("the first 28 weeks are the best v5 has played"), with round 7 aimed at what made its second half easy (squad 3, two-humped mods), its wood chore and its repeated checks. Two in-step lines still fail and go to the designer: gold is the wall in 68–90% of blocked weeks (every late goal is a tier-4 gold step; partly goods the stall fills), and stock piles past 10 weeks on half the seeds late. The method that got here, a progress-metric bench plus a hand playtest each round, is the lesson: from round 5 on the bench passed its lines while each playtest still found a feel problem the metrics could not see. No decision proposed; open for the designer: whether stall goods count as gold in the in-step line, and a standing Market order for need goods (playtest 5).
 
 ## Next
 
-Optional. The follow-up it suggests.
+D-0323's exit check. A hand playtest of round 7's board (medium and hard at a part level, even-threat mods, varied checks) to judge whether hard now feels good or too sharp. For the designer: whether goods the stall fills count as gold in the in-step line, and a standing "keep N from the Market" order for need goods (playtest 5).

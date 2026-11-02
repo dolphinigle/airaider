@@ -3,11 +3,11 @@
 
 import { P } from '../params';
 import { chance } from '../rng';
-import { SKILL_ATTR, isWorkSkill, type SkillName } from '../data';
+import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight } from '../fight';
-import { attr, hasTrait, injure, skillLevel } from '../roster';
+import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
 import { aiLine, runRequest } from '../text';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
@@ -21,24 +21,18 @@ export function goldMult(mercs: Merc[]): number {
 }
 
 /**
- * quests.md Open details "Check odds" (Claude's reading, E-0039 r4, ruling a): the skill's stars count. pass = checkBase +
- * checkPerStar × the skill's star (0 if not held) + checkPerLevel × (effective level − checkLevelShare × quest level) + 1% a
- * point of the skill's attribute over 10, clamped 5–95%. A specialist (3★, trained to the quest level) passes about half the
- * time or better; a merc without the skill rarely (E-0039 r3: 9–47% whatever the stars, a flat tax).
+ * D-0324: a check ignores the skill's stars; the skill's attribute counts, through D-0325's level (roster `effLevel`).
+ * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
+ * clamped 5–95%.
  */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number): number {
-  const q = P.quest, a = isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10, star = m.skills[skill]?.star ?? 0;
-  return clamp(q.checkBase + q.checkPerStar * star + q.checkPerLevel * (skillLevel(m, skill) - q.checkLevelShare * questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
+  const q = P.quest;
+  return clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
-/**
- * D-0305, D-0308: the engine sends the squad's best merc for a check: the best odds (checkChance before the clamp, which ranks
- * the same at any quest level: stars, effective level, attribute), then squad order.
- */
+/** D-0305, D-0308, D-0324: the engine sends the squad's merc with the highest D-0325 level (the best odds at any quest level), then squad order. */
 export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
-  const q = P.quest, a = (m: Merc): number => (isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10);
-  const score = (m: Merc): number => q.checkPerStar * (m.skills[skill]?.star ?? 0) + q.checkPerLevel * skillLevel(m, skill) + q.checkPerAttr * a(m);
-  return mercs.reduce<Merc | undefined>((best, m) => (!best || score(m) > score(best) + 1e-9 ? m : best), undefined);
+  return mercs.reduce<Merc | undefined>((best, m) => (!best || effLevel(m, skill) > effLevel(best, skill) + 1e-9 ? m : best), undefined);
 }
 
 export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
@@ -106,9 +100,17 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   // D-0298 (combat.md "Skill XP"): both battle skills gain XP in a fight, fired or not; each merc who fought it
   for (const m of alive) run.skillUse[m.id] = [...(run.skillUse[m.id] ?? []), ...m.battle.map(b => b.skill)];
   if (res.won) {
+    // D-0324: a fixed heal after each fight, every merc still in the squad (the downed back at 1 HP too); injuries stay (D-0305)
+    // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
+    const end = res.events.at(-1)?.at ?? 0, healed: string[] = [];
+    for (const m of living(s, run)) {
+      const was = run.hp[m.id] ?? 1, hp = Math.min(maxHp(m), was + Math.round(P.fight.healAfterFight * maxHp(m)));
+      run.hp[m.id] = hp;
+      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${maxHp(m)}).` }); healed.push(`${m.name} +${hp - was} HP`); }
+    }
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
-    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.`);
+    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
     bankDrop(run, node.drop, ev);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';

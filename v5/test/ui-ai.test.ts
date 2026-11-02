@@ -1,0 +1,46 @@
+// ui-ai.md's Build checklist items that no system test covers: the top bar (4), the Job board's menus (7).
+import { describe, expect, it } from 'vitest';
+import { choices, effLevel, newGame, step, topBar } from '../src/engine/index';
+import type { Command, GameState } from '../src/engine/types';
+import { JOBS } from '../src/engine/data';
+import { header } from '../src/cli/screen';
+import { autoPick } from '../src/cli/policy';
+
+const play = (seed: number, weeks: number): GameState => {
+  let s = newGame({ seed });
+  for (let i = 0; i < 4000 && s.week <= weeks; i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
+  return s;
+};
+
+describe('ui-ai.md checklist 4: the top bar', () => {
+  it('one engine read gives Week, Gold, Prestige, Morale, Terror and Level cap; the text header prints all six on every screen', () => {
+    const s = play(3, 6), b = topBar(s);
+    expect(b.week).toBe(s.week);
+    expect(b.gold).toBe(s.gold);
+    expect(b.levelCap).toBe(Math.min(...s.roster.mercs.map(m => m.moraleLevel)));
+    expect(b.terror).toBe(s.roster.captives.length ? expect.any(Number) : null);
+    for (const name of ['base', 'jobs', 'roster', 'needs', 'stock'] as const) {
+      const h = header({ ...s, screen: { name } });
+      for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'Terror', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
+    }
+  });
+});
+
+describe('ui-ai.md checklist 7: the Job board', () => {
+  it('each Job\'s assign menu is sorted by the level the unit works at (D-0325: attribute counted), with no stars', () => {
+    let s = play(5, 4);
+    if (s.screen.name !== 'base') s = step(s, choices(s).find(c => c.id === 'skip' || c.id === 'base')!.cmd).state;
+    s = step(s, choices(s).find(c => c.id === 'jobs')!.cmd).state;
+    const assign = choices(s).filter(c => c.cmd.t === 'assign');
+    expect(assign.length).toBeGreaterThan(0);
+    const groups = new Map<string, number[]>();
+    for (const c of assign) {
+      if (c.cmd.t !== 'assign') continue;
+      const { unit, building, job } = c.cmd, m = s.roster.mercs.find(x => x.id === unit) ?? s.roster.captives.find(x => x.id === unit)!;
+      const sk = JOBS[building]![job]!.skill;
+      expect(c.label).not.toMatch(/★/);
+      if (sk) groups.set(`${building}:${job}`, [...(groups.get(`${building}:${job}`) ?? []), effLevel(m, sk)]);
+    }
+    for (const lv of groups.values()) expect(lv).toEqual([...lv].sort((a, b) => b - a));
+  });
+});

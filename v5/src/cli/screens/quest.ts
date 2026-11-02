@@ -1,7 +1,7 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, goldMult, questGold, starText, targetingOpen } from '../../engine/index';
+import { P, checkPreview, goldMult, nextSquadStep, questGold, starText, targetingOpen } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
@@ -24,7 +24,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   ];
   if (picked) {
     const pv = checkPreview(s, q, s.quest.plan.squad);
-    if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.skill}: ${c.name} ${pct(c.chance)}${c.failsQuest ? ' (fail ends it)' : ''}`).join(' · ')}`);
+    if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.skill}: ${c.name} at ${c.level} → ${pct(c.chance)}${c.failsQuest ? ' (fail ends it)' : ''}`).join(' · ')}`);
   }
   return out;
 }
@@ -35,7 +35,7 @@ function nextCheck(s: GameState): string[] {
   if (!run || run.result || n?.kind !== 'check') return [];
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
+  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
 }
 
 export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -44,6 +44,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const out = s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest));
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map(m => m.name).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    const step = nextSquadStep(s);
+    if (step) out.push(`Next squad size: ${step.size} once a ${step.size === 2 ? '2nd' : '3rd'} fighter reaches Lv ${step.level} (now Lv ${step.best})`);
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)));
     return out;

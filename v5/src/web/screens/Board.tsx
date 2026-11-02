@@ -4,7 +4,7 @@
 
 import type { Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -99,7 +99,7 @@ export function Board({ s, cs, send }: ScreenProps) {
           <div className="row spread"><h3>Squad for {sel.title} (pick {sel.size}) · {plan.squad.length}/{sel.size}</h3>{plan.squad.length > 0 && <span className="note" title="The squad's CHA and traits">gold ×{goldMult(plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean)).toFixed(2)}</span>}{fill && <ChoiceBtn c={fill} send={send} kind="small">Fill the squad</ChoiceBtn>}</div>
           <div className="squadpick">{s.roster.mercs.map(m => <Pick key={m.id} s={s} m={m} at={plan.squad.indexOf(m.id)} size={sel.size} cs={cs} send={send} />)}</div>
           {checks.length > 0 && (
-            <div className="row">{checks.map((c, i) => <span key={i} className={`chip${c.chance < 0.5 ? ' warn' : ' ok'}`}>{SKILL_ICON[c.skill]} {c.skill}: {c.name} {pct(c.chance)}{c.failsQuest ? ' · fail ends it' : ''}</span>)}</div>
+            <div className="row">{checks.map((c, i) => <span key={i} className={`chip${c.chance < 0.5 ? ' warn' : ' ok'}`}>{SKILL_ICON[c.skill]} {c.skill}: {c.name} at {c.level} · {pct(c.chance)}{c.failsQuest ? ' · fail ends it' : ''}</span>)}</div>
           )}
           {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : ''}</p>}
           <div className="row end">
@@ -113,6 +113,7 @@ export function Board({ s, cs, send }: ScreenProps) {
           <div className="box"><h3>Your mercs</h3><div className="squadpick">{s.roster.mercs.map(m => <Pick key={m.id} s={s} m={m} at={-1} size={0} cs={cs} send={send} />)}</div></div>
         </>
       )}
+      {(() => { const st = nextSquadStep(s); return st && <p className="note">Next squad size: {st.size} once a {st.size === 2 ? '2nd' : '3rd'} fighter reaches Lv {st.level} (now Lv {st.best})</p>; })()}
       {targetingOpen(s) && <p className="note">War Room target (next week): {s.quest.target.kinds.join(', ') || 'none'}{s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''} (set it on the War Room's card)</p>}
       <LevelUps cs={cs.filter(c => c.cmd.t === 'levelUp' && !s.roster.mercs.some(m => m.id === (c.cmd as { unit?: string }).unit))} send={send} />
     </section>

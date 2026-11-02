@@ -34,12 +34,12 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 | Screen | Shows | The player |
 |---|---|---|
-| Job board | One card per building Job: its slots, who fills them and their level in the Job's skill (no stars); away mercs marked; an alert when a need goes short; who has no Job. | Fills or empties a slot from a menu sorted by skill level. Jobs are standing and carry over every week (D-0320). |
-| Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320). |
+| Job board | One card per building Job: its slots, who fills them and their level in the Job's skill with the level it works at (no stars; D-0325); away mercs marked; an alert when a need goes short; who has no Job. | Fills or empties a slot from a menu sorted by the level each unit works at. Jobs are standing and carry over every week (D-0320, D-0325). |
+| Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods and sets their make-until targets, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320, D-0324). |
 | Dormitory | A grid of rooms: each room's image, its merc's face, its relic slot. | Slots a relic; buys a room (adds a tile) (D-0318). |
 | Captive Quarters | A grid of cells: image, captive, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320). |
 | Roster | Every merc and captive: level, Power, battle skill, best work skills with stars and levels, standing Job, injuries. | Sorts, compares, opens a merc (D-0320). |
-| Merc card | Splash and poses (working pose included); name, star, level, short backstory; XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); work skills (star, level, cap, attribute); traits by kind with icons; gear kit; room and relic. | Levels up when Morale allows; swaps gear from the locker (D-0298, D-0319, D-0320). |
+| Merc card | Splash and poses (working pose included); name, star, level, short backstory; XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); work skills (star, level, cap, attribute, and the level it works at with that attribute, D-0325); traits by kind with icons; gear kit; room and relic. | Levels up when Morale allows; swaps gear from the locker (D-0298, D-0319, D-0320). |
 | Unknowns | Every unknown recruit, captive, relic, material: its star and its text line. | Meets or identifies several at once; forges a material into gear; sells a captive, relic or material Unknown at floor (recruit Strangers never sell); keeps or lets go after a reveal (D-0291, D-0304, D-0320). |
 | Needs | Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement. | Reads; follows a need to its building (D-0291, D-0299, D-0320). |
 | Stock | Every good: stock, made and used per week, where made; relics and where they sit; gear. | Reads the flows (D-0308, D-0320). |
@@ -118,17 +118,17 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 
 ## Open details
 
-- **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else off. Claude's reading of D-0275 and D-0322.
+- **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else Sonnet when the proxy finds the `claude` CLI, else off; the player's pick is remembered per browser. Claude's reading of D-0275 and D-0322.
 - **Captive images:** D-0316 (designer) makes a captive's sheet when kept, while D-0320's mock shows captives as initials (it read D-0311's "captives stay tickets" as text only). Reading: D-0316 holds; a kept captive gets its sheet, and its face replaces the initials once it lands.
-- **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes and fight events; the GUI auto-advances. `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
+- **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes; the GUI auto-advances, and its Retreat button, pressable any time, takes effect before the next node (a fight already under way plays out). `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
 - **Face crop:** a fixed square from the top centre of the splash, adjusted per sheet only if it misses. Claude's reading of D-0320.
 - **Foe sheets' sixth pose** is defeated, in place of working. Claude's reading of D-0323.
-- **Check props:** one prop sheet made once (low, 2048x1024, six props by check kind); until then, the check skill's emoji. Claude's reading of D-0320.
-- **Ticket lines:** a quest's drops get theirs from the quest card call; the Inn's and the Market's new tickets from one call per week's batch; the fallback is a template from kind, star and a seed noun. Claude's reading of D-0304.
-- **Waiting on a reveal:** the reveal waits up to 10 s (sketch), then the engine's deal stands; a late reply lands its text fields but never its picks. Claude's reading of D-0304.
+- **Check props:** one prop sheet made once (low, 2048x1024, six props by check kind); until then, the mock's three props (chest, trap, rune stone) chosen by the check's skill. Claude's reading of D-0320.
+- **Ticket lines:** a quest's drops get theirs from the quest card call; the Inn's and the Market's tickets keep the template line (kind, star and a seed noun) in v5. Claude's reading of D-0304.
+- **Waiting on a reveal:** the reveal shows at once with the engine's deal; the AI's picks land while the Stranger is still met (a starter: before the first End week; a relic: before it is slotted); a reply after that lands its text fields but never its picks. Claude's reading of D-0304.
 - **Starters** get the same reveal and abilities calls at new game and count as hired for images. Claude's reading of D-0309 and D-0316.
 - **Themes with the AI off** are not offered; the building keeps its default Job title. Claude's reading of D-0308.
-- **Report speakers:** the engine picks the mercs with the week's most notable events (level up, injury, best output, a need gone short). Claude's reading of D-0320.
+- **Report speakers:** the engine picks two or three mercs with the week's most notable events, in this order: a new injury, the quest's squad, a level-up ready, a need gone short, the best output; a quiet week fills up with any worker. Claude's reading of D-0320.
 - **Image files** live outside the save, keyed by character id; the save holds only the key; a missing file shows the placeholder. One call, no retry. Claude's reading of D-0316 and D-0319.
 
 ## Core gaps

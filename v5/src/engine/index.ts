@@ -16,31 +16,31 @@ export { P, levelRow, levelValue, workW } from './params';
 export { clone } from './util';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  attr, attrBonus, canForge, canLevelUp, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillLevel, slotScore, starCap,
+  attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   ticketValue, trainedLevel, unitSummary, unknownValue, wage, xpToNext,
 } from './roster';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nodeState, openSlots, projectDims,
+  activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
 } from './base';
-export { checkChance, checkPreview, gateChance, goldMult, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
+export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, worthOf } from './fight';
-export { idleUnits, mainScreen } from './week';
+export { idleUnits, mainScreen, topBar } from './week';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
-  access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base',
+  access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forge: 'roster', wear: 'roster', scrap: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme']);
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); // free text; D-0324's make-until target takes any number
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

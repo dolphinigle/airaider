@@ -9,9 +9,10 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine } from '../types';
-import { consumeNeeds, liftDims, libraryOpen, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
+import { consumeNeeds, liftDims, libraryOpen, needsShort, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
+import { reportRequest } from '../text';
 import { err } from '../util';
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
@@ -114,6 +115,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     lines: [`Gold ${gold0} → ${s.gold}.`, ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
+  reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
   s.history.push(weekLog(s, report));
 }
 
@@ -135,13 +137,27 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
  * projectDims.
  */
 function endChoice(s: GameState): Choice {
-  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s);
+  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
+    ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, quest: s.quest.plan.quest, prestige: p } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p } };
+}
+
+/**
+ * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
+ * Terror (the captives' mean; null with no captive), Level cap (the lowest level the mercs' Morale supports).
+ */
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; morale: number; terror: number | null; levelCap: number } {
+  const ms = s.roster.mercs, cs = s.roster.captives, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
+  return {
+    week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
+    morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
+    levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
+  };
 }
 
 /** Units with no Job and not away: flagged before End week (loop.md Open details). */

@@ -53,6 +53,9 @@ export function BuildingPic({ name, tier, children }: { name: string; tier: numb
 
 export const wantText = (w: Want[]): string => w.map(x => x.value).join(', ') || 'nothing';
 
+/** The entries a relic move would dim next week (the engine's projection in the choice's preview, D-0292). */
+const dimsOf = (c: Choice | undefined): { label: string; eff: number }[] => (c?.preview as { dims?: { label: string; eff: number }[] } | undefined)?.dims ?? [];
+
 /** A relic slot (building, room or cell, D-0300): the relic and its score, take it out, or place one (the engine's choices and their projections). */
 export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
   if (!slotOpen(s, slot)) return compact ? <span className="slotrelic" title="No relic slot yet">–</span> : null;
@@ -67,6 +70,7 @@ export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Ch
           : <span className="note">empty</span>}
         {take && <ChoiceBtn c={take} send={send} kind="small">Take out</ChoiceBtn>}
       </div>
+      {dimsOf(take).length > 0 && <span className="warnline small">Taking it out dims next week: {dimsOf(take).map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}</span>}
       <span className="note small">wants {wantText(wants)}</span>
       <ChoiceSelect list={place} send={send} label="Place a relic" placeholder={r ? 'Swap in a relic…' : 'Place a relic…'} render={c => c.label.replace(/^Place /, '')} />
     </div>

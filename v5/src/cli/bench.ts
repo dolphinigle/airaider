@@ -44,7 +44,7 @@ interface WeekSeen {
   log: WeekLog;
   goldIn: number;          // gold gained (quest pay, sales)
   goldSpent: number;       // gold spent at home (buildings, upgrades, forging, the Market), wages apart
-  goal: { label: string; short: string[]; gap: number; wall: string | null } | null;
+  goal: { label: string; short: string[]; gap: number; wall: string | null; stall?: boolean } | null;
   moraleWalled: number;    // mercs with full XP whose Morale is short of the next level
   xpShort: number;         // mercs whose Morale allows the next level, XP not full
   walledIds: string[];
@@ -96,10 +96,12 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
     const gpw = stallGoldPerWp(s, g.materials);
     const buy = gpw == null ? Infinity : Math.max(0, g.gold + goodsShortWp(s, g) * gpw - (s.gold - goldReserve(s)));
     const buyGap = gpw == null ? Infinity : buy <= 0 ? 0 : inc > 0 ? buy / inc : Infinity;
-    if (buyGap < madeGap) gaps.push(['gold', buyGap]); else gaps.push(['goods', madeGap]);
+    if (buyGap < madeGap) gaps.push(['stall', buyGap]); else gaps.push(['goods', madeGap]);
   }
   gaps.sort((a, b) => b[1] - a[1]);
-  return { label: g.label, short: g.short, gap: gaps[0]?.[1] ?? 0, wall: gaps[0]?.[0] ?? null };
+  // E-0039 r6: a goods shortfall the stall fills sooner is a gold wall, flagged so the report can split it out
+  const top = gaps[0];
+  return { label: g.label, short: g.short, gap: top?.[1] ?? 0, wall: top ? (top[0] === 'stall' ? 'gold' : top[0]) : null, stall: top?.[0] === 'stall' };
 }
 
 /** Problems in a state: non-finite numbers anywhere (path), negative stock. */
@@ -193,7 +195,7 @@ function seedLine(r: SeedRun): string {
   const last = w.at(-1)?.log;
   return [
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
-    `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')}`,
+    `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} (stall goods ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))}) goods ${wallShare('goods')}`,
     `  waits on: ${topGoals || '-'}`,
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.captives} captives, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,

@@ -35,6 +35,7 @@ export interface BuildingState {
   jobs: JobState[];
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
   ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
+  targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   relicWants: Want[];      // its one relic slot's wants: Job skill, theme Style, one random (D-0299, D-0303); the relic: Relic.slot
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
   theme: BuildingTheme | null;
@@ -85,6 +86,7 @@ export type BaseCommand =
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'tick'; building: string; good: string; on: boolean }     // production checklist (D-0300)
+  | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)

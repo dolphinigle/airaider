@@ -38,7 +38,7 @@ function look(s: GameState, id: string, open: Map<string, { ready: boolean; cost
   if (s.base.research.includes(id)) {
     if (e?.disabled) return { cls: 'owned off', st: '⏻ disabled' };
     if (b) return { cls: 'owned', st: `✓ built · T${b.tier}${e && e.eff < 1 ? ` · ${Math.round(e.eff * 100)}%` : ''}` };
-    return { cls: 'owned unbuilt', st: `✓ researched · build ${costText(buildCost(id))}` };
+    return { cls: 'owned unbuilt', st: '✓ researched · not built' };
   }
   const o = open.get(id);
   if (o?.ready) return { cls: can ? 'avail' : 'avail short', st: `◆ ${o.cost} Prestige${can ? '' : ' (short)'}` };

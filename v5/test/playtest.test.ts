@@ -172,3 +172,52 @@ describe('E-0039 playtest r4 fixes', () => {
     expect(choices(s).some(c => c.id === firstSell.id || c.id === firstPass.id)).toBe(false);
   });
 });
+
+describe('E-0039 playtest r5 fixes', () => {
+  const planBase = (seed: number): GameState => step(newGame({ seed }), { t: 'skipQuest' }).state;
+
+  it('a Stranger summary shows the attributes (D-0325: they scale every skill), so keep / hire is an informed choice', async () => {
+    const { unitSummary } = await import('../src/engine');
+    const m = newGame({ seed: 5 }).roster.mercs[0]!;
+    expect(unitSummary(m)).toMatch(/STR \d+ DEX \d+ INT \d+ CHA \d+ CON \d+$/);
+  });
+
+  it('the board names the next squad size and how far the roster is from it; nothing once squad 3 is reached', async () => {
+    const { nextSquadStep, squadSize } = await import('../src/engine');
+    const { P } = await import('../src/engine/params');
+    const s = newGame({ seed: 5 });
+    const step1 = nextSquadStep(s)!;
+    expect(step1.size).toBe(squadSize(s) + 1);
+    expect(P.quest.squadSize.some(([lv, n]) => lv === step1.level && n === step1.size)).toBe(true);
+    for (const m of s.roster.mercs) if (m.battle.length) m.level = 20;
+    while (s.roster.mercs.filter(m => m.battle.length).length < 3) s.roster.mercs.push({ ...s.roster.mercs.find(m => m.battle.length)!, id: `m${900 + s.roster.mercs.length}` });
+    expect(squadSize(s)).toBe(3);
+    expect(nextSquadStep(s)).toBeNull();
+  });
+
+  it('End week warns when a need good in stock is below what the need baskets draw (the need goes unserved otherwise)', () => {
+    let s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const m = s.roster.mercs[0]!;
+    (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
+    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
+      s.base.prestige.held = 1000;
+      const ev: GameEvent[] = []; applyBaseCommand(s, cmd as never, ev);
+      expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    }
+    const end = (st: GameState) => choices(st).find(c => c.id === 'end')!;
+    s.stock.vegetables = 100;
+    expect(end(s).label).not.toContain('SHORT');
+    s.stock.vegetables = 0.1;
+    expect(end(s).label).toMatch(/SHORT for the needs: vegetables 0\.1 of [\d.]+/);
+    expect((end(s).preview as { short: { good: string }[] }).short.map(x => x.good)).toEqual(['vegetables']);
+  });
+
+  it('the heal after a won fight is whole HP (the run line read 235.75 HP)', () => {
+    const doId = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
+    let s = doId(doId(doId(doId(newGame({ seed: 7 }), 'q1'), 'fill'), 'ok'), 'end');
+    for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
+    expect(s.quest.run!.fightsWon).toBeGreaterThan(0);
+    for (const hp of Object.values(s.quest.run!.hp)) expect(Number.isInteger(hp)).toBe(true);
+  });
+});

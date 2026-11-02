@@ -56,7 +56,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(r => r.kind))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'relic', 'material', 'forge', 'theme']));
+      expect(new Set(reqs.map(r => r.kind))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'relic', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\bn\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node keys (n1, n2…) are labels, not game numbers
@@ -124,6 +124,34 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
   });
 });
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
+
+describe('the Base report\'s speech bubbles (ui-ai.md checklist 19, 21; D-0320)', () => {
+  const toReport = (seed: number): GameState => {
+    let s = newGame({ seed });
+    for (let i = 0; i < 400 && s.phase !== 'report'; i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
+    return s;
+  };
+  it('one request a week with two or three speakers; with the AI off the report has no bubbles', () => {
+    const s = toReport(4), reqs = aiRequests(s).filter(r => r.kind === 'report');
+    expect(s.report!.bubbles).toEqual([]);
+    expect(reqs.length).toBe(1);
+    const req = reqs[0]!;
+    if (req.kind !== 'report') throw new Error('no report request');
+    expect(req.speakers.length).toBeGreaterThanOrEqual(2);
+    expect(req.speakers.length).toBeLessThanOrEqual(3);
+    expect(new Set(req.speakers.map(x => x.unit)).size).toBe(req.speakers.length);
+  });
+  it('a reply lands as bubbles; a line with a digit is skipped; the request expires with the week', () => {
+    const s = toReport(4), req = aiRequests(s).find(r => r.kind === 'report')!;
+    if (req.kind !== 'report') throw new Error('no report request');
+    const out = Object.fromEntries(req.speakers.map((_, i) => [`n${i + 1}`, i === 0 ? 'Lost 3 teeth out there.' : 'Bread was burnt again.']));
+    const after = step(s, { t: 'aiText', id: req.id, out }).state;
+    expect(after.report!.bubbles).toEqual(req.speakers.slice(1).map(x => ({ unit: x.unit, line: 'Bread was burnt again.' })));
+    expect(after.rng).toEqual(s.rng);
+    const next = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
+    expect(aiRequests(next).some(r => r.kind === 'report')).toBe(false);
+  });
+});
 
 describe('the rng contract (ui-ai.md checklist 18)', () => {
   it('applying any AI reply never draws from the game\'s rng', async () => {

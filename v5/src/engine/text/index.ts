@@ -7,7 +7,7 @@ import { hash, hashPick } from '../util';
 
 export {
   abilitiesRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
-  questDeal, questRequest, recruitRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
+  questDeal, questRequest, recruitRequest, reportRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
 
@@ -56,11 +56,14 @@ export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family'>): { foeN
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', relic: 'Unidentified relic', material: 'Unidentified material' };
-const NOUNS = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter', 'a sullen brute', 'a worn trinket', 'a strange bundle', 'a dented crate', 'a tarnished heirloom'];
+// D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing
+const PEOPLE = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter', 'a sullen brute'];
+const THINGS = ['a worn trinket', 'a strange bundle', 'a dented crate', 'a tarnished heirloom'];
 
 /** A ticket's fallback line (D-0304: the game says what the unknown is; never "ticket"). */
 export function ticketLine(s: GameState, t: Pick<Ticket, 'id' | 'kind' | 'star'>): string {
-  return `${ticketPrefix(t)}: ${hashPick(`${s.seed}:${t.id}:n`, NOUNS)}`;
+  const nouns = t.kind === 'recruit' || t.kind === 'captive' ? PEOPLE : THINGS;
+  return `${ticketPrefix(t)}: ${hashPick(`${s.seed}:${t.id}:n`, nouns)}`;
 }
 /** A ticket line's fixed part (kind and star); the AI writes the words after it. */
 export const ticketPrefix = (t: Pick<Ticket, 'kind' | 'star'>): string => `${KIND_WORD[t.kind]} ${STAR(t.star)}`;

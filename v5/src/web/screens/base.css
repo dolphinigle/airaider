@@ -20,6 +20,7 @@
 .tbl th { text-align: left; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 700; padding: 6px 8px; border-bottom: 2px solid var(--line); white-space: nowrap; }
 .tbl td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 .tbl .num { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.tbl td.nw { white-space: nowrap; }
 .tbl tr.click { cursor: pointer; }
 .tbl tr.click:hover td { background: var(--brass-soft); }
 .tbl tr.sel td { background: var(--brass-soft); }
