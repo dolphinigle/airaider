@@ -69,6 +69,13 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 4. **Readable face.** In the splash the face is fully visible and turned toward the viewer, a template rule (designer, after run 12's wolfkin leap hid his face: "it should be a rule"); everywhere, a strong expression that fits the personality.
 5. **Appeal from posture and build.** Heavy builds plant wide, lean builds twist and leap.
 6. **Sprites read side-on.** They face right.
+
+**The table, rewritten for hotness (designer: "the goal is to make the characters hot, not diverse/varied"; "the research should figure out popular bodytypes AND personality"; "bad boys are popular too so dont make everyone kind, even pure evil characters are nice"):**
+- **Research.** Five Opus web researchers (furry men, monster men, humanoid men, humanoid women, monster and anthro women) weighted body types and personalities by popularity, with sources (`research/archetypes.json`). Evidence includes fan surveys of the Housamo and Live A Hero communities, furry VN audience surveys, e621 tag counts and gacha popularity polls. It confirmed the designer's estimate for wolfkin men: bara 60, chubby-muscular 20, V-taper hunk 20, lanky 0.
+- **Quotas.** The shares became row quotas out of 31 per race and gender (`research/quotas.json`).
+- **Rewrite.** One writer per race gave every row an `archetype` and a `persona` to those quotas, rewrote `body` and `personality`, and changed color, work and carries only where needed (for example, dark elves now have dark skin). A checker matched every count against the quotas and confirmed the four reviewed rows are unchanged.
+- **Post-pass for the furry rules.** Every wolfkin body line names a "<archetype> furry build", wolfkin rows carry `furry: "fur"`, and dragonkin men (anthro dragons) carry `furry: "scales"`. Dragonkin women are dragon girls.
+- **Page.** It now shows archetype and persona columns.
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
