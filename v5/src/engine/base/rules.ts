@@ -42,15 +42,41 @@ export function entryEffs(entries: GameState['base']['prestige']['entries'], hel
   return out;
 }
 
-/** Sets every entry's eff and every building's eff (prestige.md Open details: the lowest among its research and enabled upgrade entries). */
+/**
+ * Sets every entry's eff and every building's eff. D-0292: an entry's efficiency scales everything IT unlocked, so a building
+ * runs at its research entry's efficiency (the research unlocked the building); an upgrade entry scales only its own node and
+ * what hangs after it (nodeEffs, activeNodes), never its building's older unlocks (prestige.md Open details "Efficiency on a
+ * building"; a dimmed Tier 3 once switched the whole Mess Hall off, and Food with it).
+ */
 export function applyEff(s: GameState): void {
   const es = s.base.prestige.entries, effs = entryEffs(es, s.base.prestige.held);
   es.forEach((e, i) => { e.eff = effs[i]!; });
-  for (const b of Object.values(s.base.buildings)) {
-    let eff = 1;
-    for (const e of es) if (e.building === b.name && (e.kind === 'research' || !e.disabled)) eff = Math.min(eff, e.eff);
-    b.eff = eff;
+  for (const b of Object.values(s.base.buildings)) b.eff = es.find(e => e.kind === 'research' && e.building === b.name)?.eff ?? 1;
+}
+
+/** Is an upgrade entry dark: disabled (D-0307), or dimmed to 0% (D-0292: 0% is what Disable gives, so they act alike). */
+const darkEntry = (e: GameState['base']['prestige']['entries'][number]): boolean => e.disabled || e.eff <= 1e-9;
+
+/**
+ * Each active node's efficiency (D-0292: an upgrade's efficiency scales what it unlocked, and a node unlocked after a dimmed one
+ * runs no better than it): its own enabled, lit copies' mean entry efficiency, at most its parent's. Nodes with no entry run at 1.
+ * The building's research efficiency (b.eff) applies on top, to everything.
+ */
+export function nodeEffs(s: GameState, b: BuildingState): Record<string, number> {
+  const own: Record<string, number[]> = {};
+  for (const e of s.base.prestige.entries) if (e.kind === 'upgrade' && e.building === b.name && e.node && !darkEntry(e)) (own[e.node.split('#')[0]!] ??= []).push(e.eff);
+  const out: Record<string, number> = {};
+  for (const n of treeOf(b.name)) {
+    const xs = own[n.id], mine = xs?.length ? xs.reduce((a, x) => a + x, 0) / xs.length : 1;
+    out[n.id] = Math.min(mine, n.parent === 'b' ? 1 : (out[n.parent] ?? 1));
   }
+  return out;
+}
+/** The tier steps a building runs, each weighted by its node's efficiency: activeTier when nothing is dimmed (Tier 1 counts 1). */
+export function tierWeight(act: Record<string, number>, ne: Record<string, number>): number {
+  let w = 1;
+  for (let t = 2; t <= activeTier(act); t++) w += ne[`t${t}`] ?? 1;
+  return w;
 }
 
 /** Entries that would lose efficiency if held became `held` (the warning before a relic move or End week, D-0292, D-0308). */
@@ -61,10 +87,10 @@ export function dimsAt(s: GameState, held: number): { label: string; eff: number
 
 // ------------------------------------------------------------ the tree's active nodes (D-0307: Disable darkens the subtree)
 
-/** Active copies of each node: bought, its entry enabled, and its parent active (a disabled upgrade darkens everything after it). */
+/** Active copies of each node: bought, its entry enabled and lit (above 0%), and its parent active (a dark upgrade darkens everything after it, D-0307). */
 export function activeNodes(s: GameState, b: BuildingState): Record<string, number> {
   const off: Record<string, number> = {};
-  for (const e of s.base.prestige.entries) if (e.kind === 'upgrade' && e.building === b.name && e.disabled) { const id = e.node!.split('#')[0]!; off[id] = (off[id] ?? 0) + 1; }
+  for (const e of s.base.prestige.entries) if (e.kind === 'upgrade' && e.building === b.name && darkEntry(e)) { const id = e.node!.split('#')[0]!; off[id] = (off[id] ?? 0) + 1; }
   const act: Record<string, number> = {};
   for (const n of treeOf(b.name)) {
     let on = (b.nodes[n.id] ?? 0) - (off[n.id] ?? 0);
@@ -128,12 +154,13 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** Building mods (they add up, D-0302): the tier-1 effectiveness node, each tier step, running toggles, the relic (capped). */
+/** Building mods (they add up, D-0302): the tier-1 effectiveness node, each tier step, running toggles (`togglesRun`: their node efficiencies summed), the relic (capped). */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
   const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, b.relicWants)) * slotEff(s, relic.slot!) : 0;
-  return (act.eff ? P.base.eff1Mod : 0) + P.base.tierStepMod * (activeTier(act) - 1) + P.base.toggleMod * togglesRun + rel;
+  const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
+  return (act.eff ? P.base.eff1Mod * (ne.eff ?? 1) : 0) + P.base.tierStepMod * (tierWeight(act, ne) - 1) + P.base.toggleMod * togglesRun + rel;
 }
 
 /**

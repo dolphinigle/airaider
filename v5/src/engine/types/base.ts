@@ -39,7 +39,7 @@ export interface BuildingState {
   relicWants: Want[];      // its one relic slot's wants: Job skill, theme Style, one random (D-0299, D-0303); the relic: Relic.slot
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
   theme: BuildingTheme | null;
-  eff: number;             // 0..1: the lowest efficiency among its research entry and enabled upgrade entries (prestige.md)
+  eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
   pos: number;             // base grid order, show only (D-0317)
 }
 

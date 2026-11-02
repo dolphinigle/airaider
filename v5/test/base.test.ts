@@ -344,6 +344,41 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(s.stock.meat).toBeCloseTo(100 - (ms.length * P.morale.basketQ) / 2);
     expect(ms[1]!.needs.Food).toBeCloseTo((P.morale.itemPoints[0]! + P.morale.itemPoints[1]!) + s.base.output['Mess Hall']! * P.morale.servicePerWp);
   });
+  it('P8, D-0292: a dimmed upgrade scales only what it unlocked; at 0% it goes dark as Disable does, and its building keeps serving', () => {
+    // a squad away took the Library's Scribe, 42 short dimmed a Mess Hall: Tier 3 to 0%, and that switched the whole Mess Hall
+    // off: no Food, every merc's Morale to about 0 (seed 3, week 31). The research's own unlocks must keep running.
+    const at = (short: (e: Record<string, { cost: number; id: string }>) => number, disable?: string): { food: number; eff: number; act: Record<string, number>; morale: number } => {
+      const { s, ms } = fed();
+      run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+      run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+      s.stock.meat = 100;
+      const e = Object.fromEntries(s.base.prestige.entries.filter(x => x.building === 'Mess Hall').map(x => [x.node ?? 'research', x]));
+      if (disable) run(s, { t: 'disable', entry: e[disable]!.id });
+      s.base.prestige.held = prestigeInUse(s) - short(e);
+      applyEff(s);
+      const ev: GameEvent[] = [];
+      runHomeWork(s, [], ev); consumeNeeds(s, ev); setMorale(s, ev);
+      const mh = s.base.buildings['Mess Hall']!;
+      return { food: ms[1]!.needs.Food ?? 0, eff: mh.eff, act: activeNodes(s, mh), morale: ms[1]!.morale };
+    };
+    const [T1, T2] = P.morale.itemPoints as [number, number];
+    const full = at(() => 0), half = at(e => e['toggle:Meat']!.cost / 2), none = at(e => e['toggle:Meat']!.cost);
+    const offed = at(() => 0, 'toggle:Meat'), t2gone = at(e => e['toggle:Meat']!.cost + e.t2!.cost);
+    for (const r of [full, half, none, offed, t2gone]) {
+      expect(r.eff).toBe(1); // the research entry is whole: the building runs and serves
+      expect(r.morale).toBeGreaterThan(0); // Food served: no penalty
+    }
+    const service = (r: typeof full): number => r.food - (r === full ? T1 + T2 : r === half ? T1 + T2 / 2 : T1);
+    expect(service(full)).toBeGreaterThan(0);
+    expect(service(half)).toBeCloseTo(service(full)); // the Meat item counts for its half
+    expect(none.act['toggle:Meat']).toBeUndefined(); // dark at 0%
+    expect(none.food).toBeCloseTo(offed.food); // 0% is Disable
+    expect(t2gone.act.t2).toBeUndefined();
+    expect(service(t2gone)).toBeGreaterThan(0); // tier 1 serves on, without the tier step's mod
+    expect(t2gone.food).toBeLessThan(none.food);
+    expect(none.food).toBeLessThan(half.food);
+    expect(half.food).toBeLessThan(full.food);
+  });
   it('B24: unticking a good in a merc\'s access stops it consuming and scoring that good', () => {
     const { s, ms } = fed();
     run(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false });

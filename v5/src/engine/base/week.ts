@@ -9,7 +9,7 @@ import { allUnits, round1 } from '../util';
 import { gearQuality } from '../roster';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, workerMods, workerW,
+  slotWants, workerMods, workerW, nodeEffs, tierWeight,
 } from './rules';
 import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
 export { needItems };
@@ -54,6 +54,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     const raw = powers.reduce((a, x) => a + x, 0);
     // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
     let run = 0;
+    const ne = nodeEffs(s, b);
     if (raw > 0 && b.eff > 0) {
       for (const t of outputToggles(s, b, act)) {
         const extraWp = raw * P.base.toggleMod * b.eff;
@@ -62,7 +63,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
         const units = (P.base.toggleInputShare * extraWp) / goodValue(good);
         s.stock[good] = (s.stock[good] ?? 0) - units;
         flow(s, good, 'drawn', units);
-        run++;
+        run += ne[t.id] ?? 1; // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
     const E = 1 + buildingMods(s, b, act, run);
@@ -177,7 +178,8 @@ export function projectedPrestigeOutput(s: GameState, away: string[]): Record<st
     const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
     const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
     const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
-    const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).length : 0;
+    const ne = nodeEffs(s, b);
+    const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).reduce((a, t) => a + (ne[t.id] ?? 1), 0) : 0;
     out[b.name] = jobs.length ? raw * (1 + buildingMods(s, b, act, run)) * b.eff : (1 + buildingMods(s, b, act, 0)) * b.eff;
   }
   return out;
@@ -198,7 +200,7 @@ export function prestigeSources(s: GameState, output: Record<string, number> = s
     const out = output[b.name] ?? 0;
     if (out <= 0) continue; // D-0300: unstaffed, it holds nothing
     const max = jobsOf(b.name)[0]?.max ?? 1;
-    const main = pr.buildingPerTier * activeTier(activeNodes(s, b)) * b.eff + (pr.buildingPerW * out) / max;
+    const main = pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff + (pr.buildingPerW * out) / max; // each tier step at its node's efficiency (D-0292)
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
     const bonus = x != null && k ? Math.min(main, pr.bonusShare * pr.buildingMax * (x / (x + k)) * b.eff) : 0;
@@ -262,7 +264,7 @@ const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
 };
 
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number }[]; q: number }
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number } // eff: the item's node efficiency (D-0292)
 
 /** Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short good out). */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
@@ -271,10 +273,12 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
     for (const need of u.captive ? DREADS : NEEDS) {
       if (!serving(s, need)) continue;
       const items: Basket['items'] = [];
+      const ne = nodeEffs(s, s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!]!);
       for (const i of servedItems(s, need)) {
-        if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1 }); continue; } // a room or service (Common Room, Den)
+        const eff = i.node ? (ne[i.node] ?? 1) : 1;
+        if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
         const g = itemGood(s, u, i.goods);
-        if (g) items.push({ tier: i.tier, good: g, cover: 1 });
+        if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
       }
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
@@ -354,7 +358,7 @@ function needScore(s: GameState, b: Basket): number {
   const name = Object.keys(NEED_OF).find(x => NEED_OF[x] === b.need)!, bld = s.base.buildings[name]!;
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const f = isDread(b.need) ? P.morale.dreadFactor : 1;
-  const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover, 0) * bld.eff; // a short good counts for its part (shareOut)
+  const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
   const out = s.base.output[name] ?? 0;
   const service = jobsOf(name).length ? out * P.morale.servicePerWp : out;
   return Math.round((points + service) * 100) / 100;
