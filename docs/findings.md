@@ -80,6 +80,7 @@ Rules:
 - **To restyle a set, describe the rendering wanted in plain words (outlines, hatching, shading) instead of naming an art genre.** Genre words in one subject (bara, kemono) gave only that unit their community's look; naming the genre for all barely moved the others, and texture words like gritty leak into the clothes (E-0041)
 - **A progress-metric bench plus one hand playtest each round tunes a progress game; neither alone does.** In E-0039 the bench passed every progress line from round 5 on, while each text-UI playtest still found a feel problem the metrics could not see (squad 3 making quests easy, wood as the chore wall while gold piled, the same two checks every quest), and the fix for each was then measured back on the bench and sim probes (E-0039)
 - **Furry chests come out as fur when the spec names a lighter chest color and puts fur on the muscle words.** gpt-image-2 low: 'a white muzzle and chest' or 'a cream chest and belly', plus 'huge furry pecs' or 'a fluffy tuft of chest fur', gave fur; 'bare chest', 'sleek fur' and definition words ('a six-pack', 'battle scars across the chest') gave skin (runs 19-21) (E-0041)
+- **A moderation-blocked sheet passes once its spec drops stacked seduction cues, not by retrying.** gpt-image-2 blocked one elf witch 8 times; cutting the double hip slit and open back, the words 'sultry' and 'seductive', and the 'temptress' persona let her through on the first try. Each cue alone passes elsewhere (E-0041)
 
 ## Doesn't work
 

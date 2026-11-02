@@ -349,13 +349,13 @@
   "gender": "woman",
   "skill": "Fire Magic",
   "archetype": "Dark elf",
-  "persona": "Seductive dark temptress",
+  "persona": "Proud dark enchantress",
   "build": "curvy toned dark elf",
   "furry": false,
-  "body": "a dark elf's curvy toned body: full bust, wide hips, glowing ember tattoo marks, a heavy gold collar and armlets",
-  "face": "long white hair with crimson tips, dark bronze skin, long pointed ears, burning orange eyes, plum lipstick, a sharp, seductive face",
-  "personality": "sultry, scheming, vain, quick to anger",
-  "expression": "a vain, smoldering smirk, chin tilted up",
+  "body": "a dark elf's curvy, toned figure, glowing ember tattoo marks, a heavy gold necklace and armlets",
+  "face": "long white hair with crimson tips, dark bronze skin, long pointed ears, burning orange eyes, plum lipstick, a sharp, striking face",
+  "personality": "proud, scheming, vain, quick to anger",
+  "expression": "a vain smirk, chin tilted up",
   "colors": [
    [
     "orange",
@@ -370,20 +370,28 @@
     "#d4a83a"
    ]
   ],
-  "clothes": "a plum silk halter dress cut low at the chest and open at the back, slit to the hip on both sides, an orange sash at the waist, gold chain bracelets, plum heeled sandals laced up to the knee",
+  "clothes": "a plum silk halter dress with a high slit on one side, an orange sash at the waist, gold chain bracelets, plum heeled sandals laced up to the knee",
   "gear": "a flame-tipped wand",
   "details": "gold rings on her long ears, a small flame dancing in her free palm",
   "poses": {
-   "splash": "striding out of a wall of fire toward the viewer, hips swaying, the wand flicked out to one side spraying flame, the other hand trailing fire along her hip, hair lifted by the heat",
+   "splash": "striding out of a wall of fire toward the viewer, the wand flicked out to one side spraying flame, the other hand trailing fire behind it, hair lifted by the heat",
    "idle": "a hand on her cocked hip, the wand twirling lazily, flames licking her fingers",
    "attack": "flinging a roaring fireball far to the right from the wand at full reach, her free arm swept back",
-   "hurt": "recoiling with one arm thrown up, her flames guttering, the halter dress scorched and torn at the side and hip, held up with one hand, furious",
+   "hurt": "recoiling with one arm thrown up, her flames guttering, the dress scorched at the hem and one sleeve torn, furious",
    "cheer": "blowing out the flame on the wand's tip like smoke from a gun, a vain little smile",
-   "work": "smithing: lazily fanning the forge beside her with one hand, flames leaping up and across, sweat on her collarbones"
+   "work": "smithing: lazily fanning the forge beside her with one hand, flames leaping up and across"
   },
   "changed": [
    "attack",
-   "work"
+   "work",
+   "clothes",
+   "splash",
+   "hurt",
+   "personality",
+   "face",
+   "expression",
+   "body",
+   "persona"
   ]
  },
  {
