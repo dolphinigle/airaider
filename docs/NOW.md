@@ -41,16 +41,6 @@ Claude builds v5 autonomously in ultracode and balances it until it is good for 
   - low splashes (`posture` kneeling, crouching or sitting) are drawn at the scale where a tall character standing would fill the panel;
   - wide attack and work cells;
   - the whole body, with exactly two arms and two legs.
-- **Next: stage 8 wiring, after round 8 is committed.**
-  1. Copy the set into `v5/public/img/units/`.
-  2. Crop: the splash is the left third; the sprites are 3 per row at a 1:1:2 width split; foes are a 2x2 grid.
-  3. Key out the magenta with a tolerance (backgrounds drift to about 245,20,230).
-  4. Scale the splash by `HEIGHTS` and `posture` (kneeling or crouching about 2/3, sitting about 1/2).
-  5. A merc or captive shows its race, gender and top-skill sheet; foes go by family and kind, mirrored to face left.
-  6. The game draws projectiles and fades effects near cell edges.
-  7. Remove the D-0316 hire-image code.
-  8. Then the exit check (typecheck, tests, vite build, Playwright GUI, a text smoke), tag `v5-playable`, and a note to the designer on how to play. The designer then plays, and gives more balance work or direct feedback.
-
 **Build notes** (where the decisions leave a reading to Claude; the handoff check found these):
 - **Balance is measured by progress, not a schedule (D-0321).** It replaces D-0302's plan to check the 1.2–1.35 band over the reference path: the metrics are weeks with no progress, the gap to the next goal, and whether XP, Morale and Prestige stay in step. D-0302's band, D-0297's +20% a level and D-0306's 85–115%/s are starting sketches.
 - **The exit check for `v5-playable`** is set in B2 from D-0321's metrics: auto-played seeds over many weeks with no no-progress weeks and XP, Morale and Prestige in step, plus Claude's own full text playtest that feels good and hard.
