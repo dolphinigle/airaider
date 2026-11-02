@@ -16,13 +16,13 @@ export const UNITS = {
     details: 'a scar across his muzzle',
     poses: {
       splash: 'leaping down from above toward the viewer, greatsword raised overhead for a crushing blow, seen from a low angle',
-      idle: 'standing tall with the greatsword resting on his shoulder',
+      idle: 'a wide stance with his weight on the back leg, chest pushed out, the greatsword resting on his shoulder',
       attack: 'a huge two-handed overhead chop down to the right',
       hurt: 'defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn',
       cheer: 'flexing both arms and roaring with joy',
       work: 'mining, taking a break: wiping the sweat from his brow with one forearm, a pickaxe resting on his shoulder, a pile of broken rock beside him',
     },
-    changed: ['splash'],
+    changed: ['splash', 'idle'],
   },
   human: {
     name: 'Human knight', race: 'human', gender: 'man', skill: 'Weapon and Shield', build: 'tall, broad, armored',
@@ -35,14 +35,14 @@ export const UNITS = {
     gear: 'a longsword and a steel heater shield painted with a gold lion',
     details: 'a thin scar across his chin',
     poses: {
-      splash: 'standing tall with the longsword planted point-down before him, both hands resting on the pommel, cape flowing, seen from a low heroic angle',
-      idle: 'standing at attention, shield raised on his arm, sword held at his side',
+      splash: 'striding forward in three-quarter view, shield raised on the near arm, longsword drawn back on the far side ready to strike, cape streaming behind, seen from a slightly low angle',
+      idle: 'a ready guard with knees bent, shield forward toward the right, sword held low behind it',
       attack: 'a heavy downward cut over the top of his raised shield',
       hurt: 'bracing behind his shield as it takes a blow, one knee bent, a pauldron dented and the tabard torn',
       cheer: 'raising his sword in a knightly salute, the faintest proud smile',
       work: 'smithing, between strikes: holding a freshly forged blade up to the light to inspect its edge, beside an anvil',
     },
-    changed: ['splash'],
+    changed: ['splash', 'idle'],
   },
   elf: {
     name: 'Elf cryomancer', race: 'elf', gender: 'woman', skill: 'Frost Magic', build: 'tall willowy',
@@ -55,7 +55,7 @@ export const UNITS = {
     gear: 'a crystal staff glowing with frost',
     details: 'a thin silver circlet, a beauty mark under one eye',
     poses: {
-      splash: 'floating a little above the ground facing the viewer, hair and gown drifting upward, head tilted with a drowsy half-lidded gaze, one hand trailing a swirl of frost, the staff held loosely in the other',
+      splash: 'floating a little above the ground, body turned three-quarters with the hips tilted, hair and gown drifting upward, head tilted toward the viewer with a drowsy half-lidded gaze, one hand trailing a swirl of frost, the staff held loosely on a diagonal in the other',
       idle: 'standing with one hand on her hip, staff held loosely at her side',
       attack: 'casting a spell: one hand raised with ice shards forming and flying to the right, the staff held at her side',
       hurt: 'the gown torn at the side and one shoulder, holding the torn fabric up to cover herself, flustered, looking away',
