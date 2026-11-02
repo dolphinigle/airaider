@@ -15,14 +15,14 @@ export const UNITS = {
     gear: 'an oversized, heavy two-handed greatsword',
     details: 'a scar across his muzzle',
     poses: {
-      splash: 'leaping down from above toward the viewer, greatsword raised overhead for a crushing blow, seen from a low angle',
+      splash: 'a wide stance, the greatsword held out to the side in one hand, the other fist thumping his chest, shouting with a grin',
       idle: 'standing tall with the greatsword resting on his shoulder',
       attack: 'a huge two-handed overhead chop down to the right',
       hurt: 'defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn',
       cheer: 'flexing both arms and roaring with joy',
       work: 'mining, taking a break: wiping the sweat from his brow with one forearm, a pickaxe resting on his shoulder, a pile of broken rock beside him',
     },
-    changed: [],
+    changed: ['splash'],
   },
   human: {
     name: 'Human knight', race: 'human', gender: 'man', skill: 'Weapon and Shield', build: 'tall, broad, armored',
@@ -35,14 +35,14 @@ export const UNITS = {
     gear: 'a longsword and a steel heater shield painted with a gold lion',
     details: 'a thin scar across his chin',
     poses: {
-      splash: 'standing tall with the longsword planted point-down before him, both hands resting on the pommel, cape flowing, seen from a low heroic angle',
+      splash: 'the longsword planted point-down before him, both hands resting on the pommel, cape flowing',
       idle: 'standing at attention, shield raised on his arm, sword held at his side',
       attack: 'a heavy downward cut over the top of his raised shield',
       hurt: 'bracing behind his shield as it takes a blow, one knee bent, a pauldron dented and the tabard torn',
       cheer: 'raising his sword in a knightly salute, the faintest proud smile',
       work: 'smithing, between strikes: holding a freshly forged blade up to the light to inspect its edge, beside an anvil',
     },
-    changed: [],
+    changed: ['splash'],
   },
   elf: {
     name: 'Elf cryomancer', race: 'elf', gender: 'woman', skill: 'Frost Magic', build: 'tall willowy',
@@ -55,14 +55,14 @@ export const UNITS = {
     gear: 'a crystal staff glowing with frost',
     details: 'a thin silver circlet, a beauty mark under one eye',
     poses: {
-      splash: 'turned half away, glancing back over her shoulder at the viewer, one hand trailing a swirl of frost, staff held behind her',
+      splash: 'facing the viewer, head tilted with a drowsy half-lidded gaze, one hand raised trailing a swirl of frost, the staff held loosely in the other',
       idle: 'standing with one hand on her hip, staff held loosely at her side',
       attack: 'casting a spell: one hand raised with ice shards forming and flying to the right, the staff held at her side',
       hurt: 'the gown torn at the side and one shoulder, holding the torn fabric up to cover herself, flustered, looking away',
       cheer: 'a whimsical little twirl, glancing off the other way with a small aloof smile',
       work: 'facing forward with sleepy eyes, slowly pouring one glowing chemical into another flask at a small table',
     },
-    changed: [],
+    changed: ['splash'],
   },
   catkin: {
     name: 'Catkin blade dancer', race: 'catkin', gender: 'woman', skill: 'Dual Wield', build: 'short, toned, lithe',
@@ -75,14 +75,14 @@ export const UNITS = {
     gear: 'twin curved daggers',
     details: 'freckles across her nose, a red ribbon choker with a little bell',
     poses: {
-      splash: 'mid-leap through the air toward the viewer, daggers spread wide, cape flaring, tail curling',
+      splash: 'up on her toes, daggers spread wide to each side, cape flaring, tail curling, leaning toward the viewer with a cheeky grin',
       idle: 'standing on her toes with her weight on one hip, one dagger spinning on a fingertip',
       attack: 'a spinning double slash, body twisted, both daggers trailing arcs',
       hurt: 'knocked back onto one hand, a top strap snapped and the leggings torn, one arm across her chest to cover herself',
       cheer: 'a cheeky victory pose: a peace sign by her winking eye, daggers in the other hand',
       work: 'cooking, tasting: crouched by a campfire pot, sipping from a ladle with her eyes closed happily',
     },
-    changed: [],
+    changed: ['splash'],
   },
 };
 

@@ -12,7 +12,7 @@ const card = (id, u) => {
   const sw = u.colors.map(([n, c]) => `<span class="swatch"><i style="background:${c}"></i>${esc(n)}</span>`).join('');
   const P = u.poses;
   return `<article id="${id}">
-      <figure><img src="img/${id}-run8.jpg" alt="Run 8 sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>Run 8, made from these specs</figcaption></figure>
+      <figure><img src="img/${id}-run10.jpg" alt="Run 10 sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>Run 10, made from these specs (full-body splash)</figcaption></figure>
       <div class="body">
         <h2>${esc(u.name)}</h2>
         <div class="chips"><span class="chip">${u.race}</span><span class="chip">${u.gender}</span><span class="chip">${esc(u.skill)}</span><span class="chip">${esc(u.build)}</span></div>
@@ -43,7 +43,8 @@ const body = `
 <div class="wrap">
   <header>
     <h1>Four hero specs</h1>
-    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 8, made from these specs. Fields marked <span class="tag new">changed</span> changed after run 8 was made.</p>
+    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 10, made from these specs: every splash is now full body, and the game will scale each one by a fixed height per race and gender (wolfkin man 192 cm, human man 178, elf woman 176, catkin woman 156; see the strip below). Fields marked <span class="tag new">changed</span> changed in run 10.</p>
+    <figure style="margin:12px 0 0"><img src="img/heights.jpg" alt="The four full-body splashes scaled in code to their heights on one baseline" style="max-width:100%;border-radius:8px"><figcaption>Splashes scaled in code by height, on one baseline</figcaption></figure>
   </header>
   <section class="roster" aria-label="The four units">
     ${Object.entries(UNITS).map(([id, u]) => card(id, u)).join('\n    ')}

@@ -2,10 +2,17 @@
 // Designer, 2026-11-02: keep D-0319's style line ("the previous style instruction is better, revert to it"); the sprites match the splash's quality;
 // every hurt pose tears the clothes (SFW), and only that pose (designer: "the damaged clothes is only for the damaged art"); the work pose needn't be mid-action; sprites face right where they have a choice; "kemono (furry)" only for furry units.
 export const STYLE = `Style: modern anime cel-shaded illustration with smooth clean digital coloring. Crisp, sharp, clean lineart with controlled line weight. Flat color blocks with hard-edged cel shadows, glossy highlights and a strong rim light on the splash. Vivid saturated colors.`;
-export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work }) => `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}: a splash portrait plus six in-battle sprites for a side-view auto-battler.
+// Designer, 2026-11-02: every splash full body, with fixed heights per race and gender so units compare ("otherwise their heights will feel off").
+// Run 10: the model ignores asked pixel heights (every figure fills ~88-92% of the panel, the 156 cm catkin as tall as the 192 cm wolfkin), so the prompt asks
+// for a full body filling the panel and the game crops to the figure and scales it by HEIGHTS onto one baseline (samples/run10-splash-scaled-in-code.jpg).
+export const HEIGHTS = { // cm, top of head (ears and horns not counted)
+  human: { man: 178, woman: 166 }, elf: { man: 186, woman: 176 }, wolfkin: { man: 192, woman: 178 },
+  catkin: { man: 168, woman: 156 }, dragonkin: { man: 205, woman: 188 }, orc: { man: 200, woman: 184 },
+};
+export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work }) => `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}: a full-body splash plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
-Splash (left third, filling its full height): ${splash}, with bright light streaks and sparks.
+Splash (left third): the full body from head to feet, standing upright, seen straight on at eye level, the head near the panel's top edge and both feet on its bottom edge; ${splash}, with bright light streaks and sparks.
 Top row, left to right: 1 idle, full body in three-quarter view facing right, ${idle}; 2 walk, mid-stride walking to the right, one leg forward; 3 attack to the right, ${attack}.
 Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}, clothes torn and scuffed in this pose only (tasteful, safe for work); 5 celebrate, ${cheer}; 6 at their trade, ${work}.
 All six sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.

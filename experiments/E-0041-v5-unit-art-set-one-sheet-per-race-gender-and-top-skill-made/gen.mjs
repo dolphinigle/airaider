@@ -41,7 +41,7 @@ let ARGS;
 if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
 else if (UNITS[id]) { const u = UNITS[id]; ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(u), furry: !!u.furry, ...u.poses }); } // run 8+: prompt.mjs
 else ARGS = [HEROES[id], POSES[id], true];
-const tag = gender ? `${id}-${gender}` : id;
+const tag = (gender ? `${id}-${gender}` : id) + (process.env.RUN ? '-' + process.env.RUN : '');
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
   body: JSON.stringify({ model: 'gpt-image-2', prompt: ARGS ? sheet(...ARGS) : globalThis.PROMPT, size: '2048x1024', quality: process.env.QUALITY || 'low', n: 1 }) });
 const j = await r.json();
