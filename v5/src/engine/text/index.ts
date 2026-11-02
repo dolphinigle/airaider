@@ -1,16 +1,31 @@
-// engine/text: fallback text (names, titles, ticket lines) and the AI request list (stage 6, D-0208, D-0322).
+// engine/text: fallback text (names, titles, ticket lines) and the AI requests (ai.ts; stage 6, D-0208, D-0322).
 // Fallback text never draws from the game's rng: it hashes ids and the seed (ui-ai.md: the rng stream is the same with
-// the AI on or off). Stage 6 adds the requests, their checks and applyAiText; until then the list stays empty.
+// the AI on or off).
 
-import type { AiRequest, Command, GameEvent, GameState, Quest, Ticket } from '../types';
+import type { GameState, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
+
+export {
+  abilitiesRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
+  questDeal, questRequest, recruitRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
+} from './ai';
+export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
 
 const FIRST = ['Ash', 'Bryn', 'Cato', 'Dara', 'Edda', 'Fenn', 'Gale', 'Hale', 'Ines', 'Jory', 'Kael', 'Lark', 'Mira', 'Nox', 'Orla', 'Pell', 'Quin', 'Rook', 'Sela', 'Tamsin', 'Ulla', 'Vane', 'Wren', 'Yara', 'Zed'];
 const LAST = ['Ashford', 'Blackwell', 'Crane', 'Dunmore', 'Ember', 'Fallow', 'Greaves', 'Holt', 'Ironside', 'Marsh', 'Northway', 'Pike', 'Rook', 'Stone', 'Thorne', 'Vale'];
 
-/** A merc's or captive's fallback name, stable for its id and the game's seed. */
+/**
+ * A merc's or captive's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
+ * among the met Strangers is skipped (E-0039 playtest r2: 25 × 16 names gave two "Jory Northway" within 13 weeks).
+ */
 export function fallbackName(s: GameState, key: string): string {
-  return `${hashPick(`${s.seed}:${key}:f`, FIRST)} ${hashPick(`${s.seed}:${key}:l`, LAST)}`;
+  const taken = new Set([...s.roster.mercs, ...s.roster.captives, ...s.roster.met].map(m => m.name));
+  let name = '';
+  for (let i = 0; i < 50 && (!name || taken.has(name)); i++) {
+    const k = i ? `${key}:${i}` : key;
+    name = `${hashPick(`${s.seed}:${k}:f`, FIRST)} ${hashPick(`${s.seed}:${k}:l`, LAST)}`;
+  }
+  return name;
 }
 
 const PLACES = ['the salt marsh', 'the old mill', 'the north road', 'the sunken chapel', 'the quarry', 'the border fort', 'the ash woods', 'the river ford'];
@@ -18,9 +33,11 @@ const GOALS = ['Clear', 'Scout', 'Raid', 'Escort through', 'Hunt in', 'Secure'];
 
 /** A quest card's fallback title and hook (stage 6: the quest card call writes them). TODO(text): v4's tone (D-0309). */
 export function questText(s: GameState, q: Pick<Quest, 'id' | 'family' | 'difficulty'>): { title: string; hook: string } {
-  const place = hashPick(`${s.seed}:${q.id}:p`, PLACES);
+  const place = questPlace(s, q);
   return { title: `${hashPick(`${s.seed}:${q.id}:g`, GOALS)} ${place}`, hook: `${q.family} foes gather near ${place}.` };
 }
+/** The quest's place (the fallback title's, and the word the quest card call is dealt). */
+export const questPlace = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:p`, PLACES);
 
 const FOES: Record<string, { foes: string[]; boss: string[] }> = {
   Humanoid: { foes: ['Bandit', 'Cutthroat', 'Deserter', 'Raider', 'Slaver'], boss: ['Bandit Chief', 'Warlord', 'Renegade Captain'] },
@@ -43,25 +60,11 @@ const NOUNS = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter',
 
 /** A ticket's fallback line (D-0304: the game says what the unknown is; never "ticket"). */
 export function ticketLine(s: GameState, t: Pick<Ticket, 'id' | 'kind' | 'star'>): string {
-  return `${KIND_WORD[t.kind]} ${STAR(t.star)}: ${hashPick(`${s.seed}:${t.id}:n`, NOUNS)}`;
+  return `${ticketPrefix(t)}: ${hashPick(`${s.seed}:${t.id}:n`, NOUNS)}`;
 }
+/** A ticket line's fixed part (kind and star); the AI writes the words after it. */
+export const ticketPrefix = (t: Pick<Ticket, 'kind' | 'star'>): string => `${KIND_WORD[t.kind]} ${STAR(t.star)}`;
 export const starText = STAR;
-
-// ------------------------------------------------------------ AI requests (stage 6)
-
-/** What waits for AI text (the src/ai orchestrator reads this). Empty until stage 6. */
-export const aiRequests = (s: GameState): AiRequest[] => s.ai.requests;
-
-/** Drop requests whose artifact is gone (an expired quest, a passed Stranger …). TODO(stage 6). */
-export function pruneAi(_s: GameState): void {}
-
-/** Apply an AI reply field by field against its request; a bad field keeps its fallback (ui-ai.md). TODO(stage 6). */
-export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>, ev: GameEvent[]): void {
-  const req = s.ai.requests.find(r => r.id === cmd.id);
-  if (!req) return; // the artifact moved on: nothing to do, never an error (v4)
-  s.ai.requests = s.ai.requests.filter(r => r.id !== cmd.id);
-  ev.push({ t: 'info', text: `AI text for ${req.kind} ${req.ref} (not applied yet: stage 6).` });
-}
 
 // ------------------------------------------------------------ roster fallback text (plain, no AI; the reveal call replaces it in stage 6)
 

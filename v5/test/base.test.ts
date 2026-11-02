@@ -214,11 +214,20 @@ describe('work and production (B9–B14, B28)', () => {
     const flax = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0);
     expect(flax.seed).toEqual({ good: 'flax', units: P.base.seedUnits });
     expect(nodeCost('Tailor', treeOf('Tailor').find(n => n.id === 'yield:leather')!, 0).seed).toBeNull();
-    const s = rich();
+    const s = rich(), gold = s.gold;
+    s.gold = 0; // no flax and no gold for it
     expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:flax' })).toBe(true);
+    s.gold = gold;
     s.stock.flax = 3;
     run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
     expect(s.stock.flax).toBe(0);
+    expect(gold - s.gold).toBe(flax.gold);
+    // balance.md "Seed": the part the stock lacks is paid at the Market price
+    const t = rich(), before = t.gold;
+    t.stock.flax = 1;
+    run(t, { t: 'buy', building: 'Farm', node: 'yield:flax' });
+    expect(t.stock.flax).toBe(0);
+    expect(before - t.gold).toBe(flax.gold + Math.ceil(2 * P.quest.marketMarkup * P.base.goodValueWp[0]! * P.base.wpToGold));
   });
   it('B14: toggles exist only from tier 2, take goods of their tier or lower, and do not run uncovered', () => {
     for (const b of LEDGER.buildings) for (const u of b.upgrades) if (u.kind === 'toggle') {
@@ -330,7 +339,7 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     expect(freeRooms(s)).toBe(free + 1);
     expect(treeOf('Dormitory').some(n => n.kind === 'eff')).toBe(false);
     expect(JOBS.Dormitory).toEqual([]);
-    for (let i = 0; i < 1; i++) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // 6 at T1
+    while (s.base.buildings.Dormitory!.rooms.length < P.base.dormRooms[1]!) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
     expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
@@ -589,6 +598,19 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.screen = { name: 'building', id: 'Farm', from: 'base' };
     const c = baseChoices(s).find(x => x.cmd.t === 'unplaceRelic')!;
     expect((c.preview as { dims: unknown[] }).dims.length).toBeGreaterThan(0);
+  });
+  it('P24: next week\'s projection reads the Jobs as they stand now: moving the Scribe off drops it before End week (E-0039 playtest)', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 5 });
+    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
+    RICH.delete(s);
+    week(s);
+    const staffed = projectDims(s, 0).held;
+    expect(staffed).toBe(s.base.prestige.held); // same staff, same held
+    run(s, { t: 'unassign', unit: m.id });
+    expect(projectDims(s, 0).held).toBeLessThan(staffed); // last week's output said otherwise
+    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
+    s.quest.plan.squad = [m.id]; // the squad's slots idle (D-0320)
+    expect(projectDims(s, 0).held).toBeLessThan(staffed);
   });
   it('P21: the Guild Hall bonus counts this week\'s won quest at the recount', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Leadership: 5 });

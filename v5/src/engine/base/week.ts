@@ -16,9 +16,10 @@ export { needItems };
 
 const EPS = 1e-9;
 const add = (m: Record<string, number>, k: string, n: number): void => { m[k] = (m[k] ?? 0) + n; };
-const flow = (s: GameState, g: string, key: 'made' | 'used', n: number): void => {
+/** Last week's flows; `drawn` is the part of `used` that recipes and toggles took (not the needs), for the shortage warning. */
+const flow = (s: GameState, g: string, key: 'made' | 'used' | 'drawn', n: number): void => {
   const f = (s.base.flows[g] ??= { made: 0, used: 0 });
-  f[key] += n;
+  if (key === 'drawn') { f.drawn = (f.drawn ?? 0) + n; f.used += n; } else f[key] += n;
 };
 
 /** The goods a production building may make now: its starting goods plus its active yield upgrades (D-0303). */
@@ -60,7 +61,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
         if (!good) { ev.push({ t: 'shortage', good: t.consumes!.join('/'), text: `${name}: ${t.label} did not run (not enough ${t.consumes!.join(' or ')}).` }); continue; }
         const units = (P.base.toggleInputShare * extraWp) / goodValue(good);
         s.stock[good] = (s.stock[good] ?? 0) - units;
-        flow(s, good, 'used', units);
+        flow(s, good, 'drawn', units);
         run++;
       }
     }
@@ -98,7 +99,7 @@ function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp
     const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
     const recipe = recipes.length ? recipes.find(r => r.every(x => (s.stock[x] ?? 0) + EPS >= step)) : [];
     if (!recipe) { skip.add(g); continue; }
-    for (const x of recipe) { s.stock[x] = (s.stock[x] ?? 0) - step; flow(s, x, 'used', step); }
+    for (const x of recipe) { s.stock[x] = (s.stock[x] ?? 0) - step; flow(s, x, 'drawn', step); }
     s.stock[g] = (s.stock[g] ?? 0) + step;
     flow(s, g, 'made', step);
     add(made, g, step);
@@ -156,8 +157,27 @@ function openSlotCount(s: GameState): number {
   return n;
 }
 
-/** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. */
-export function prestigeSources(s: GameState): Record<string, number> {
+/**
+ * Next week's output of each Prestige building if the Jobs stand as they are now and `away` goes on the quest (prestige.md
+ * Open details "When Prestige is counted": the projection reads this week's staffing, so moving a worker shows before End
+ * week). runHomeWork's formula without its side effects: a toggle counts if the stock covers it now.
+ */
+export function projectedPrestigeOutput(s: GameState, away: string[]): Record<string, number> {
+  const gone = new Set(away), out: Record<string, number> = {};
+  for (const b of Object.values(s.base.buildings)) {
+    if (!isPrestigeBuilding(b.name)) continue;
+    const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
+    const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).length : 0;
+    out[b.name] = jobs.length ? raw * (1 + buildingMods(s, b, act, run)) * b.eff : (1 + buildingMods(s, b, act, 0)) * b.eff;
+  }
+  return out;
+}
+
+/** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. `output`: the
+ * Prestige buildings' output to count (last week's by default; projectedPrestigeOutput for next week). */
+export function prestigeSources(s: GameState, output: Record<string, number> = s.base.output): Record<string, number> {
   const pr = P.prestige, bs = Object.values(s.base.buildings);
   const upgrades = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled).length; // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
@@ -167,7 +187,7 @@ export function prestigeSources(s: GameState): Record<string, number> {
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
-    const out = s.base.output[b.name] ?? 0;
+    const out = output[b.name] ?? 0;
     if (out <= 0) continue; // D-0300: unstaffed, it holds nothing
     const max = jobsOf(b.name)[0]?.max ?? 1;
     const main = pr.buildingPerTier * activeTier(activeNodes(s, b)) * b.eff + (pr.buildingPerW * out) / max;

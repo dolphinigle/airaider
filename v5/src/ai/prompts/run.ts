@@ -1,0 +1,55 @@
+// The run call (D-0309; v4's run call without foe flavor menus, D-0310: v5 foes have no kits): one call at departure. Lines for
+// the start, every node (fights by their foes; checks as the problem plus what the merc does on a pass and on a fail; the engine
+// prints each outcome's numbers after the line), the win, the retreat and the wipe.
+
+import type { RunReq } from '../../engine/types';
+import type { AiPrompt } from '../types';
+import { CALLOUT, FAMILY, SKILL, SYSTEM, an, obj, str, type Schema } from './common';
+
+/** the challenge shape sample: the first whose skill this run doesn't check, so the model can't copy it (v4) */
+const CHALLENGE: [string, string][] = [
+  ['Athletics', 'line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank to the far side." fail "{m} steps on a rotten plank and drops through."'],
+  ['Roguery', 'line "The gate is chained shut with a rusted padlock. Someone has to pick it." pass "{m} works the lock open in a few breaths." fail "{m} snaps the pick in the lock."'],
+  ['Lore', 'line "Old runes cover the sealed door. Someone has to read them." pass "{m} reads the runes aloud and the door grinds open." fail "{m} reads them wrong and the runes flare."'],
+];
+
+export function runPrompt(r: RunReq): AiPrompt {
+  const props: Record<string, Schema> = {};
+  const lines: string[] = [
+    CALLOUT,
+    '',
+    'The lines of one quest run, in the order the game shows them.',
+    `Quest: ${r.title}. ${r.hook}`,
+    `Foes: ${r.foes.join(', ')} (${FAMILY[r.family] ?? r.family}). Boss: ${r.boss}. Place: ${r.place}.`,
+    `Weave ${r.atoms.join(' or ')} into the start or a fight line.`,
+    '',
+    'start: the first sight on the way in.',
+  ];
+  props.start = str;
+  const checked = new Set(r.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])));
+  if (checked.size) lines.push(
+    'A challenge reads plainly, so a player gets it in one read. One from another quest, for the shape only:',
+    (CHALLENGE.find(([k]) => !checked.has(k)) ?? CHALLENGE[0]!)[1],
+  );
+  r.nodes.forEach((n, i) => {
+    const k = `n${i + 1}`;
+    if (n.kind === 'check') {
+      const job = SKILL[n.skill] ? `${n.skill} (${SKILL[n.skill]})` : n.skill;
+      lines.push(`${k}: ${an(job)} challenge. line: what is in the way, then "Someone has to" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.`);
+      props[k] = obj({ line: str, pass: str, fail: str });
+    } else {
+      lines.push(`${k}: ${n.boss ? `the boss fight with ${r.boss}. line: the moment the boss shows up.` : 'a fight. line: the moment the foes show up.'}`);
+      props[k] = obj({ line: str });
+    }
+  });
+  lines.push(
+    'win: the last line when the job is done: one image of how it ends.',
+    'retreat: the last line if the squad pulls out, at any step.',
+    'wipe: the last line if the whole squad falls, at any step: a grim image of the place after.',
+    '',
+    'Every field is one short sentence (a challenge line is two). Fight lines may call foes by their names.',
+    'pass and fail name the merc as {m}, written just so; the game puts in the name.',
+  );
+  Object.assign(props, { win: str, retreat: str, wipe: str });
+  return { name: 'quest_run', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };
+}

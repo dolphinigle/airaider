@@ -1,0 +1,85 @@
+// The text UI's AI pieces (ui-ai.md "The text UI", v4's CLI carried over by D-0322): the --ai mode, settling after each step,
+// `ailog` and `prompts`. Node only. Tests, labs and the bench use off or the Claude stand-ins, never the OpenAI key (D-0322).
+
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { aiRequests, newGame, step } from '../engine/index';
+import type { AiRequest, GameEvent, GameState } from '../engine/types';
+import { newMaterial, newMerc, newRelic } from '../engine/roster';
+import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, relicRequest } from '../engine/text';
+import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
+import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
+import { logTotals, prettyJson } from '../ai/log';
+import { clone } from '../engine/util';
+
+/** --ai off|luna|sonnet|haiku → the options for settle, or null (off, or no transport: the fallbacks stand) */
+export function aiOptions(flag: string | undefined): AiOptions | null {
+  const mode = (flag ?? 'off') as AiMode; // ui-ai.md Open details: the CLI defaults to off
+  if (!AI_MODES.includes(mode)) throw new Error(`--ai must be one of ${AI_MODES.join(', ')}`);
+  if (mode === 'off') return null;
+  const t = nodeTransport(mode);
+  if ('missing' in t) { console.log(`! AI ${mode}: ${t.missing}; the game runs on its own text.`); return null; }
+  return { transport: t.transport, provider: mode, onCall: rec => logToFile(rec) };
+}
+
+/** answer every waiting request (one call per artifact) and print what landed; returns the state */
+export async function settleAi(s: GameState, opts: AiOptions | null, print: (e: GameEvent) => void): Promise<GameState> {
+  if (!opts || !aiRequests(s).length) return s;
+  const r = await settle(s, opts);
+  for (const e of r.events) print(e);
+  return r.state;
+}
+
+/** `ailog [--n 20] [--full] [--provider haiku]`: the call log (saves/ai-calls.jsonl), oldest first */
+export function printAiLog(flags: Record<string, string>): void {
+  let recs = tailLog(Number(flags.n ?? 20) * (flags.provider ? 10 : 1));
+  if (flags.provider) recs = recs.filter(r => r.provider === flags.provider).slice(-Number(flags.n ?? 20));
+  if (!recs.length) { console.log('No AI calls logged yet (saves/ai-calls.jsonl).'); return; }
+  for (const r of recs) {
+    console.log(`${r.at} ${r.kind} ${r.id} · ${r.provider} ${r.model} · ${(r.ms / 1000).toFixed(1)} s · ${r.tokensIn}/${r.tokensOut} tok · ${r.status}${r.rejected ? ` (kept fallback: ${r.rejected.join(', ')})` : ''}${r.error ? ` · ${r.error}` : ''}`);
+    if (flags.full === 'true') console.log(`--- system\n${r.prompt.system}\n--- user\n${r.prompt.user}\n--- answer\n${prettyJson(r.raw)}\n`);
+  }
+  const t = logTotals(recs);
+  console.log(`=== ${t.calls} calls: ${t.ok} ok, ${t.partial} partial, ${t.fallback} fallback · ${t.tokensIn}/${t.tokensOut} tokens · $${t.usd.toFixed(4)} Luna, ${t.subscription} on the subscription`);
+}
+
+/** One request of every kind from a seeded game (the engine's own hooks on a scratch copy), for `prompts` and the tests. */
+export function sampleRequests(seed: number): AiRequest[] {
+  let s = newGame({ seed });
+  const out = new Map<string, AiRequest>();
+  const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(r.kind) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(r.kind, r); };
+  take(s);
+  // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
+  const x = clone(s), m = newMerc(x, { star: 2, battle: 1, ticket: 'Stranger (recruit) ★★: a scarred deserter from the salt marsh' });
+  x.roster.met.push(m);
+  x.ai.requests = [];
+  recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
+  if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
+  const relic = newRelic(x, 2, 3, 'Unidentified relic ★★: a rusted box from the drowned chapel');
+  x.roster.relics.push(relic); relicRequest(x, relic);
+  const mat = newMaterial(x, 2, 3, 'Unidentified material ★★: a bundle of oily hides');
+  x.roster.materials.push(mat); materialRequest(x, mat);
+  const kit = newMaterial(x, 2, 3, 'Unidentified material ★★: a coil of blue wire');
+  const wearer = x.roster.mercs.find(u => u.battle.length) ?? x.roster.mercs[0]!;
+  kit.name = 'Wolfhide Leather'; kit.forged = true; kit.owner = wearer.id; wearer.gear.locker.push(kit);
+  forgeRequest(x, wearer, kit, `+1 mod: ${kit.mods[0]?.skill ?? 'Doctor'}`);
+  x.ai.requests.forEach(r => out.set(r.kind, r));
+  // a theme, through the engine's command
+  const th = step(s, { t: 'theme', building: 'Farm', text: 'a moonlit herb garden kept by monks' }).state;
+  take(th);
+  // a run: the first quest with its squad, then End week
+  for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
+  take(s);
+  return [...out.values()];
+}
+
+/** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */
+export function renderPrompts(seed: number): void {
+  const dir = resolve(V5_ROOT, 'test/prompts');
+  mkdirSync(dir, { recursive: true });
+  for (const r of sampleRequests(seed)) {
+    const p = promptFor(r);
+    writeFileSync(resolve(dir, `${r.kind}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
+    console.log(`${r.kind.padEnd(10)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${r.kind}.txt`);
+  }
+}

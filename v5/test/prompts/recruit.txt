@@ -1,0 +1,84 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A new mercenary's card: a wolfkin woman, once a hunter.
+Traits: Fickle, Greedy.
+First seen as: a scarred deserter from the salt marsh.
+They already know Alchemy (potions and poisons).
+battle: the fighting style that fits them best, from: Throwing (thrown weapons), Two-handed (a big two-handed weapon).
+skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their weapon.
+room: the style they want for their bedroom, from: Tropical, Tribal, Gothic.
+background: their exact old trade, one or two words, narrower than Hunter (as Quarryman for Laborer).
+name: a given name that fits them, starting with Dre.
+backstory: the line on their card, one short sentence under fourteen words told about her (she), concrete and a little wry: where they come from and why they signed on. It may mention ash. Leave the traits unnamed.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "battle",
+  "skins",
+  "room",
+  "background",
+  "name",
+  "backstory"
+ ],
+ "properties": {
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Throwing",
+     "Two-handed"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "skins": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "skill",
+     "skin"
+    ],
+    "properties": {
+     "skill": {
+      "type": "string",
+      "enum": [
+       "Throwing",
+       "Two-handed"
+      ]
+     },
+     "skin": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Tropical",
+    "Tribal",
+    "Gothic"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "backstory": {
+   "type": "string"
+  }
+ }
+}

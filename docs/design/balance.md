@@ -54,7 +54,7 @@ All sketches; the decision named is the one each number serves.
 | Building mods | +5% the tier-1 effectiveness upgrade; +15% each tier step (T2–T4); +8% each running toggle; relic +1% a score point, cap +15% |
 | Worker mods | Diligent +10%, a wanted trait +10%, +1% an attribute point over 10, gear decimals in the skill; about +30% at most |
 | Toggle input | goods worth half the extra output it adds |
-| Service points (need buildings) | building output ÷ 4, added to each served merc's need score |
+| Service points (need buildings) | building output × 0.4, added to each served merc's need score |
 
 ### Mercs: XP, Morale, wages (D-0291, D-0298, D-0300)
 
@@ -62,28 +62,30 @@ All sketches; the decision named is the one each number serves.
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
-| 3 | 1.70 | 3 | 48 | 1 |
+| 3 | 1.70 | 4 | 48 | 1 |
 | 4 | 2.05 | 4 | 68 | 1 |
 | 5 | 2.40 | 5 | 92 | 1.5 |
 | 6 | 2.75 | 6 | 120 | 2 |
-| 7 | 3.10 | 6 | 152 | 3 |
-| 8 | 3.45 | 7 | 188 | 4 |
-| **9** | 3.80 | 8 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 8 | 272 | 12 |
-| 11 | 4.50 | 9 | 320 | 18 |
-| 12 | 4.85 | 10 | 372 | 25 |
-| 13 | 5.20 | 10 | 428 | 34 |
-| **14** | 5.55 | 11 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 12 | 552 | 55 |
-| 16 | 6.25 | 13 | 620 | 67 |
-| 17 | 6.60 | 13 | 692 | 80 |
-| **18** | 6.95 | 14 | 768 | **95** (through T3 ≈ 90 + service) |
-| 19 | 7.30 | 15 | 848 | 125 |
-| **20** | 7.65 | 15 | – | **165** (through T4 ≈ 158 + service) |
+| 7 | 3.10 | 7 | 152 | 3 |
+| 8 | 3.45 | 8 | 188 | 4 |
+| **9** | 3.80 | 9 | 228 | **5** (every need through T1 ≈ 6 + service) |
+| 10 | 4.15 | 11 | 272 | 8 |
+| 11 | 4.50 | 12 | 320 | 14 |
+| 12 | 4.85 | 13 | 372 | 21 |
+| 13 | 5.20 | 14 | 428 | 31 |
+| **14** | 5.55 | 15 | 488 | **44** (through T2 ≈ 42 + service) |
+| 15 | 5.90 | 17 | 552 | 55 |
+| 16 | 6.25 | 18 | 620 | 67 |
+| 17 | 6.60 | 20 | 692 | 80 |
+| **18** | 6.95 | 21 | 768 | **95** (through T3 ≈ 90 + service) |
+| 19 | 7.30 | 22 | 848 | 125 |
+| **20** | 7.65 | 24 | – | **165** (through T4 ≈ 158 + service) |
 
-- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 10; Trainee 20; a quest goer 20 / 30 / 45 (easy / medium / hard) × (1 + 0.1 × (quest level − 1)); INT ±1% a point.
-- **Wage** = round(2 × W(level)) gold a week, a fifth of the merc's bare work at the peg; Temperate −20%, Greedy +20%. Captives draw none.
+- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 10 × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 20; a quest goer 20 / 30 / 45 (easy / medium / hard) × (1 + 0.1 × (quest level − 1)); INT ±1% a point.
+- **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
+- **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Captives draw none.
 - **Morale:** each served item gives its tier (1–4) in points; service points on top; Food at zero −2. Traits ±1–2, room relic +score ÷ 3.
+- **Morale between the anchors** (E-0039 round 3): Lv 10–13 take 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
 ### Baskets, Morale and Terror (D-0299, D-0300, D-0302)
 
@@ -99,13 +101,13 @@ All sketches; the decision named is the one each number serves.
 
 | Source | Prestige held |
 |---|---|
-| Each building standing | 2 |
+| Each building standing | 3 |
 | Each upgrade owned (each slot copy, room and cell) | 1 |
 | Each relic placed | its star (1–5) |
-| A **staffed** Prestige building | 8 × its tier + 12 × Σ worker W × (1 + building mods) ÷ the Job's max slots |
+| A **staffed** Prestige building | 10 × its tier + 20 × Σ worker W × (1 + building mods) ÷ the Job's max slots |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
 
-A maxed, well-staffed Prestige building holds about 160 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
+A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
 
 | Prestige cost | Value |
 |---|---|
@@ -123,9 +125,11 @@ A maxed, well-staffed Prestige building holds about 160 plus its bonus (replaces
 | Node tier | Build | Tier step | Other node | Slot, room or cell |
 |---|---|---|---|---|
 | T1 | 2 WP + 25 g | – | 1 WP + 15 g | 1 WP + 10 g |
-| T2 | 5 WP + 120 g | 6 WP + 150 g | 3 WP + 60 g | 2 WP + 40 g |
-| T3 | 20 WP + 400 g | 25 WP + 500 g | 10 WP + 200 g | 6 WP + 120 g |
-| T4 | 60 WP + 1,200 g | 80 WP + 1,600 g | 30 WP + 600 g | 15 WP + 300 g |
+| T2 | 4 WP + 120 g | 4 WP + 150 g | 2 WP + 60 g | 1.5 WP + 40 g |
+| T3 | 12 WP + 400 g | 15 WP + 500 g | 6 WP + 200 g | 4 WP + 120 g |
+| T4 | 36 WP + 1,200 g | 48 WP + 1,600 g | 18 WP + 600 g | 9 WP + 300 g |
+
+From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50–80% of blocked weeks while gold piled to 7k–27k; raising gold as well made gold the wall).
 
 - A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, magic workshops 4); need, Prestige and quest buildings 1, captive buildings, Market, Training Ground, Training Pit and Colosseum 2.
 - **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further slot copy +50%, room or cell copy +25%.
@@ -133,20 +137,22 @@ A maxed, well-staffed Prestige building holds about 160 plus its bonus (replaces
 
 ### Housing (D-0300, D-0318)
 
-Dormitory 4 rooms at start, up to 6 / 10 / 14 / 18 by tier; Captive Quarters 2 cells, up to 3 / 6 / 9 / 12. Captive buildings are wanted once a need reaches tier 2.
+Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 cells, up to 4 / 8 / 12 / 16 (E-0039: hands, not goods, walled every need building at 6 / 10). Captive buildings are wanted once a need reaches tier 2, or sooner when the rooms are full.
 
 ### Quests (D-0305, D-0321)
 
-**Budget (WP)** = squad size × difficulty (easy 2.5, medium 3.5, hard 5) × W(min(level, 15)) × (1 + 0.04 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–5 weeks of its squad's bare home work. Per goer at 1★, in gold:
+**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 5) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–5 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level). Per goer at 1★, in gold:
 
 | Quest level | 1 | 3 | 5 | 7 | 9 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Easy | 25 | 46 | 70 | 96 | 125 | 175 | 211 | 236 | 248 | 260 |
-| Medium | 35 | 64 | 97 | 135 | 176 | 244 | 295 | 330 | 347 | 363 |
-| Hard | 50 | 92 | 139 | 192 | 251 | 349 | 422 | 472 | 496 | 519 |
+| Easy | 25 | 47 | 72 | 101 | 133 | 188 | 229 | 258 | 273 | 288 |
+| Medium | 40 | 75 | 115 | 161 | 213 | 301 | 366 | 413 | 437 | 460 |
+| Hard | 50 | 94 | 144 | 202 | 266 | 376 | 458 | 516 | 546 | 575 |
 
 - **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the budget, counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). The rest are Unknowns: recruit 30%, captive 20%, relic 25%, material 25%. Floor 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
-- **Squad size:** 1 while the best fighter is below Lv 6; 2 at Lv 6–11; 3 from Lv 12.
+- **Squad size:** 1 while the best fighter is below Lv 4; 2 at Lv 4–9; 3 from Lv 10 (E-0039 round 3: at 6 / 12 one fighter carried every quest for about 8 weeks and took 5× the home mercs' XP).
+- **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, gear decimals in), not its merc level: easy at it − 1, medium + 1, hard + 2 (quests.md Open details; E-0039, round 2 raised medium from + 0: easy and medium were near-sure wins).
+- **Checks:** pass = 50% + 10% a skill level over half the quest level + 1% an attribute point over 10, clamped 5–95% (E-0039 round 2: against the full quest level a trained home skill passed 5–14%).
 - **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step about +15% for a star).
 
 **Unknown value** R(★, L) = 20 gold × 1.6 a half star above 1★ × (1 + 0.15 × (L − 1)):
@@ -157,8 +163,8 @@ Dormitory 4 rooms at start, up to 6 / 10 / 14 / 18 by tier; Captive Quarters 2 c
 | 10 | 47 | 75 | 120 | 193 | 308 | 493 | 789 | 1,262 | 2,019 |
 | 20 | 77 | 123 | 197 | 315 | 505 | 807 | 1,292 | 2,067 | 3,307 |
 
-- **Sell floor:** an Unknown sells at R of its floor star; a revealed relic or material at R of its star and level; a captive (Unknown or revealed) at 1.5 × R, × (1 + 0.15 × (captive level − 1)) once revealed.
-- **Market:** buys at 2 × value, Unknowns and goods alike (a T1 unit 20 gold, a T4 unit 160); about 7 wares a week plus one plain 1★ recruit Stranger.
+- **Sell floor:** an Unknown sells at R of its floor star; a revealed relic or material at R of its star and level; a captive (Unknown or revealed) at R, × (1 + 0.15 × (captive level − 1)) once revealed (E-0039 round 3: at 1.5 × R an early captive sold for about four quests' gold).
+- **Market:** buys at 2 × value, Unknowns and goods alike (a T1 unit 20 gold, a T4 unit 160); about 7 wares a week plus one plain 1★ recruit Stranger. About 30% of the wares are 5-unit goods bundles, three in four of them a good the base uses or builds with (its served goods and the build materials up to its next tier step); quest goods drops lean the same way (E-0039 round 2: gold piled while the base waited on wood, and the Market showed a given good about once in 30 weeks).
 
 ### Foes by quest level (D-0297, D-0315)
 
@@ -186,7 +192,7 @@ A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss t
 
 ### Starting state (D-0309)
 
-60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). The opening Prestige (the 5 starting buildings at 2 each) covers the Mess Hall research (4) and the first Prestige research (5).
+60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). The opening Prestige (the 5 starting buildings at 3 each, 15) covers the Mess Hall research (4) and the first Prestige research (5).
 
 ## 4. The rough path (a sketch, never a target; D-0321 principle 2)
 

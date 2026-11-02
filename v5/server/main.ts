@@ -1,12 +1,59 @@
-// The local AI proxy (placeholder): holds the OpenAI key so the browser never sees it (v4's server/main.ts is the model).
-//   GET /ai/ping → { ok, providers }
+// The local AI proxy (stage 6, D-0322; v4's, ARCHITECTURE.md "AI"): holds the OpenAI key so the browser never sees it, and runs the claude CLI for
+// Sonnet (D-0211) and Haiku (D-0275) (queued per provider and machine-wide, src/ai/claude.ts).
+//   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet, haiku: claude CLI found } }
+//   POST /ai/chat  { prompt, model, provider? } → { text, tokensIn, tokensOut, model?, listUsd? } (one OpenAI call, or one claude call)
+//   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
+//   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log)
+//   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
 // Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3212 (AI_PROXY_PORT to change); v4's 3211 is never touched.
-import { createServer } from 'node:http';
+
+import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
+import { appendFileSync, mkdirSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { P } from '../src/engine/params';
+import { callOpenai } from '../src/ai/openai';
+import { callClaude, claudeBin } from '../src/ai/claude';
+import { loadKey, logToFile, tailLog } from '../src/ai/node';
+import { PROVIDERS, isClaudeProvider, isProvider } from '../src/ai/providers';
+import type { AiCallRecord, AiPrompt } from '../src/ai/types';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3212);
+const key = loadKey(), claude = claudeBin();
 
-createServer((req, res) => {
-  const send = (code: number, j: unknown): void => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(j)); };
-  if (req.method === 'GET' && req.url === '/ai/ping') return send(200, { ok: false, providers: {} });
-  send(404, { error: 'not found' });
-}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy (placeholder) on http://127.0.0.1:${PORT}`));
+const CRASHES = resolve(dirname(fileURLToPath(import.meta.url)), '../saves/crashes.jsonl');
+const body = (req: IncomingMessage, max = 2e6): Promise<string> => new Promise((ok, no) => {
+  let s = '';
+  req.on('data', c => { s += c; if (s.length > max) { no(new Error('too big')); req.destroy(); } });
+  req.on('end', () => ok(s)); req.on('error', no);
+});
+const send = (res: ServerResponse, code: number, j: unknown): void => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(j)); };
+
+createServer(async (req, res) => {
+  try {
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude } });
+    if (req.method === 'POST' && req.url === '/ai/chat') {
+      const { prompt, model, provider } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string; provider?: string };
+      if (isClaudeProvider(provider)) {
+        if (!claude) return send(res, 503, { error: 'no claude CLI' });
+        return send(res, 200, await callClaude(prompt, provider, model ?? PROVIDERS[provider].model));
+      }
+      if (provider != null && !isProvider(provider)) return send(res, 400, { error: `unknown provider ${provider}` });
+      if (!key) return send(res, 503, { error: 'no OPENAI_API_KEY' });
+      return send(res, 200, await callOpenai(key, prompt, model ?? P.ai.model));
+    }
+    if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/log') { // designer 2026-10-26: AI query/response log, as v3's AI ledger
+      const q = new URL(req.url, 'http://x').searchParams.get('n'), n = q ? Number(q) : 200;
+      return send(res, 200, tailLog(Number.isFinite(n) ? Math.min(1000, Math.max(1, Math.floor(n))) : 200).reverse());
+    }
+    if (req.method === 'POST' && req.url === '/ai/log') { logToFile(JSON.parse(await body(req)) as AiCallRecord); return send(res, 200, { ok: true }); }
+    if (req.method === 'POST' && req.url === '/ai/crash') { // the GUI's crash reports, the saves included
+      const rec = JSON.parse(await body(req, 2e7)) as Record<string, unknown>;
+      mkdirSync(dirname(CRASHES), { recursive: true });
+      appendFileSync(CRASHES, JSON.stringify({ at: new Date().toISOString(), ...rec }) + '\n');
+      console.log(`crash logged: ${String(rec.message ?? '').slice(0, 120)}`);
+      return send(res, 200, { ok: true });
+    }
+    send(res, 404, { error: 'not found' });
+  } catch (e) { send(res, 500, { error: e instanceof Error ? e.message : String(e) }); }
+}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'}${key || claude ? '' : ': the game uses fallback text'})`));

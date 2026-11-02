@@ -1,0 +1,97 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Voice: arcade callouts: short present-tense lines, a little wry. Lines from another quest, for the voice only:
+"The chapel bells ring every night. Make them stop!" "Skeletons rise from the water!" "{m} swims across and ties off a rope."
+
+The lines of one quest run, in the order the game shows them.
+Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
+Foes: Thing, Stalker, Mimic (something nobody can name). Boss: The Hunger. Place: the sunken chapel.
+Weave cradle or reeds into the start or a fight line.
+
+start: the first sight on the way in.
+A challenge reads plainly, so a player gets it in one read. One from another quest, for the shape only:
+line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank to the far side." fail "{m} steps on a rotten plank and drops through."
+n1: a fight. line: the moment the foes show up.
+n2: a Roguery (locks, traps and sneaking) challenge. line: what is in the way, then "Someone has to" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.
+n3: the boss fight with The Hunger. line: the moment the boss shows up.
+win: the last line when the job is done: one image of how it ends.
+retreat: the last line if the squad pulls out, at any step.
+wipe: the last line if the whole squad falls, at any step: a grim image of the place after.
+
+Every field is one short sentence (a challenge line is two). Fight lines may call foes by their names.
+pass and fail name the merc as {m}, written just so; the game puts in the name.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "start",
+  "n1",
+  "n2",
+  "n3",
+  "win",
+  "retreat",
+  "wipe"
+ ],
+ "properties": {
+  "start": {
+   "type": "string"
+  },
+  "n1": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "line"
+   ],
+   "properties": {
+    "line": {
+     "type": "string"
+    }
+   }
+  },
+  "n2": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "line",
+    "pass",
+    "fail"
+   ],
+   "properties": {
+    "line": {
+     "type": "string"
+    },
+    "pass": {
+     "type": "string"
+    },
+    "fail": {
+     "type": "string"
+    }
+   }
+  },
+  "n3": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "line"
+   ],
+   "properties": {
+    "line": {
+     "type": "string"
+    }
+   }
+  },
+  "win": {
+   "type": "string"
+  },
+  "retreat": {
+   "type": "string"
+  },
+  "wipe": {
+   "type": "string"
+  }
+ }
+}

@@ -13,7 +13,17 @@ const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge'];
 /** `--set a.b=1,c.d=[1,2]`: overrides P by path (values as JSON, else strings). */
 export function applySets(spec: string | undefined): string[] {
   if (!spec) return [];
-  return spec.split(/,(?![^[]*\])/).filter(Boolean).map(kv => {
+  // split on commas outside brackets and braces, so nested values (`a=[[1,2],[3,4]]`, `b={"x":1,"y":2}`) stay whole
+  const parts: string[] = [];
+  let depth = 0, cur = '';
+  for (const ch of spec) {
+    if (ch === ',' && depth === 0) { parts.push(cur); cur = ''; continue; }
+    if (ch === '[' || ch === '{') depth++;
+    if (ch === ']' || ch === '}') depth--;
+    cur += ch;
+  }
+  parts.push(cur);
+  return parts.filter(Boolean).map(kv => {
     const [path, raw] = kv.split('=') as [string, string];
     const keys = path.split('.');
     let o = P as unknown as Record<string, unknown>;
@@ -38,6 +48,7 @@ interface WeekSeen {
   walledIds: string[];
   stockWp: number;         // stock worth in WP
   usedWp: number;          // goods used this week, in WP
+  made: Record<string, number>; // units made this week, by good (the goods gap's income)
   progress: boolean;
   big: number;
   errors: number;
@@ -71,7 +82,8 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
   }
   if (g.short.includes('goods')) {
     const have = g.materials.reduce((a, m) => a + (s.stock[m] ?? 0) * wpOf(m), 0), need = g.wp - have;
-    const made = g.materials.reduce((a, m) => a + (s.base.flows[m]?.made ?? 0) * wpOf(m), 0);
+    // balance.md §2: income averaged over the last 4 weeks (lowest-stock-first makes a given good only some weeks)
+    const made = last.reduce((a, w) => a + g.materials.reduce((b, m) => b + (w.made[m] ?? 0) * wpOf(m), 0), 0) / n;
     gaps.push(['goods', need <= 0 ? 0 : made > 0 ? need / made : Infinity]);
   }
   gaps.sort((a, b) => b[1] - a[1]);
@@ -125,7 +137,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp < xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity));
       const stockWp = Object.entries(s.stock).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
-      seen.push({ log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), stockWp, usedWp, progress: big + small > 0, big, errors: weekErrors });
+      seen.push({ log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), stockWp, usedWp, made: Object.fromEntries(Object.entries(s.base.flows).map(([g, f]) => [g, f.made])), progress: big + small > 0, big, errors: weekErrors });
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0;
     }
   }

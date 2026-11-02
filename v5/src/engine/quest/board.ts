@@ -7,10 +7,10 @@ import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family } from '../data';
 import type { CheckOutcome, Difficulty, Drop, GameState, Quest, QuestNode, TicketKind } from '../types';
 import { newId } from '../util';
-import { questFoes, questText } from '../text';
+import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { newTicket, ticketValue } from '../roster';
-import { buildingOutput, goodValue } from '../base';
+import { newTicket, skillLevel, ticketValue } from '../roster';
+import { buildingOutput, goodValue, ownGoods } from '../base';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
 export const TICKET_KINDS: TicketKind[] = ['recruit', 'captive', 'relic', 'material'];
@@ -35,10 +35,15 @@ export function questBudget(size: number, difficulty: Difficulty, level: number,
   return Math.round(wp * P.base.wpToGold);
 }
 
-/** quests.md Open details: the mean level of the strongest squad of the card's size (by Power, then level). */
+/**
+ * quests.md Open details: the mean fighting level of the strongest squad of the card's size (by Power, then level). A merc's
+ * fighting level is its best battle skill's effective level (trained, gear decimals in; D-0298, D-0304), else its level:
+ * merc levels also grow from home work, battle skills only from fights, so the foes follow what the squad fights with.
+ */
 export function squadLevel(s: GameState, size: number): number {
   const top = [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
-  return top.length ? Math.round(top.reduce((a, m) => a + m.level, 0) / top.length) : 1;
+  const fightLevel = (m: (typeof top)[number]): number => (m.battle.length ? Math.max(1, ...m.battle.map(b => skillLevel(m, b.skill))) : m.level);
+  return top.length ? Math.round(top.reduce((a, m) => a + fightLevel(m), 0) / top.length) : 1;
 }
 
 /**
@@ -85,7 +90,9 @@ function goodsDrop(s: GameState, q: Quest, left: number, goods: string[]): Drop 
   const share = Math.min(left, P.quest.goodsBudgetShare * q.budget);
   const fits = goods.filter(g => Math.floor(share / (unitGold(g) * P.quest.goodsDiscount)) >= 1);
   if (!fits.length) return null;
-  const good = pick(s.rng, fits), qty = Math.floor(share / (unitGold(good) * P.quest.goodsDiscount));
+  // E-0039 r2 (quests.md Open details "Goods drops"): most bundles are goods the base uses or builds with
+  const own = ownGoods(s), mine = fits.filter(g => own.has(g));
+  const good = pick(s.rng, mine.length && chance(s.rng, P.quest.ownGoodsDrop) ? mine : fits), qty = Math.floor(share / (unitGold(good) * P.quest.goodsDiscount));
   return { kind: 'goods', good, qty, value: goodsValue(good, qty) };
 }
 
@@ -117,8 +124,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   // D-0310: the family fixes Weak and Resist; Unknown takes a pair from a deal of about 3 or none (fallback: the engine's pick)
   const family = pick(r, FAMILIES) as Family;
   let weak: DamageType | null, resist: DamageType | null;
+  const pairs: ([DamageType, DamageType] | null)[] = [];
   if (family === 'Unknown') {
-    const pairs: ([DamageType, DamageType] | null)[] = [null];
+    pairs.push(null);
     for (let i = 0; i < q.unknownPairDeal; i++) { const [w, x] = shuffle(r, DAMAGE_TYPES); pairs.push([w!, x!]); }
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
@@ -156,6 +164,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
+  quest.deal = questDeal(s, quest, deal, skills, pairs); // ui-ai.md: the quest card call picks from these (engine/text/ai.ts)
   return quest;
 }
 
@@ -216,6 +225,7 @@ export function makeBoard(s: GameState): Quest[] {
   const wanted = wantedDrop(s, board);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
   for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
+  for (const q of board) questRequest(s, q); // ui-ai.md: one quest card call per board quest
   return board;
 }
 

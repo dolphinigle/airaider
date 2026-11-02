@@ -297,15 +297,15 @@ describe('mercs.md checklist: relics', () => {
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
-  it('balance.md sell floor: a revealed captive sells at 1.5 × R(its star, the Unknown\'s level), rising with its own level', async () => {
+  it('balance.md sell floor: a revealed captive sells at P.quest.captiveSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
     const { captivePrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
     s.roster.tickets.push(newTicket(s, 'captive', 1, 10, 'quest'));
     s = by(s, 'rv1').s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(1.5 * unknownValue(c.star, 10)));
-    expect(captivePrice({ ...c, level: 5 })).toBe(Math.round(1.5 * unknownValue(c.star, 10) * (1 + P.quest.captiveSell.perLevel * 4)));
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10)));
+    expect(captivePrice({ ...c, level: 5 })).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10) * (1 + P.quest.captiveSell.perLevel * 4)));
   });
 });
 

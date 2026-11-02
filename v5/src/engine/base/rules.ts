@@ -9,6 +9,18 @@ import { attr, hasTrait, skillLevel } from '../roster';
 import { allUnits } from '../util';
 import { copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
+// ------------------------------------------------------------ the base's own goods (E-0039 round 2)
+
+/**
+ * Goods the base uses or builds with: last week's used goods and the build materials up to its next tier step (base.md
+ * "Material rung"). Market goods wares and quest goods drops lean to these (quests.md Open details "Market quality",
+ * "Goods drops"), so gold and quests can feed what the base is short of.
+ */
+export function ownGoods(s: GameState): Set<string> {
+  const top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
+  return new Set([...Object.entries(s.base.flows).filter(([, f]) => f.used > 0).map(([g]) => g), ...P.base.costMaterials.slice(0, top + 1).flat()]);
+}
+
 // ------------------------------------------------------------ Prestige: in use, free, efficiency (D-0292, D-0307, D-0308)
 
 /** Prestige held by the in-use list's enabled entries (prestige.md). */
@@ -144,18 +156,26 @@ export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
 /** WP worth of a cost's materials in stock (base.md Open details "Material rung": tier N−1 materials, either listed good). */
 export const materialWp = (s: GameState, mats: string[]): number => mats.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValue(g), 0);
 
-/** What a cost is short of: Prestige, gold, goods (materials or the seed); [] if affordable. */
+/**
+ * Gold for the part of a seed the stock lacks, at the Market price (balance.md "Seed": 3 units of the good, Market price if
+ * not in stock; base.md: the seed comes from a quest drop or the Market).
+ */
+export function seedGold(s: GameState, c: Cost): number {
+  if (!c.seed) return 0;
+  const missing = Math.max(0, c.seed.units - (s.stock[c.seed.good] ?? 0));
+  return missing > 1e-9 ? Math.ceil(missing * P.quest.marketMarkup * goodValue(c.seed.good) * P.base.wpToGold) : 0;
+}
+/** What a cost is short of: Prestige, gold (the seed's Market price included), goods (materials); [] if affordable. */
 export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
   if (c.prestige > prestigeFree(s) + 1e-9) out.push('Prestige');
-  if (c.gold > s.gold) out.push('gold');
+  if (c.gold + seedGold(s, c) > s.gold) out.push('gold');
   if (c.wp > materialWp(s, c.materials) + 1e-9) out.push(c.materials.join('/'));
-  if (c.seed && (s.stock[c.seed.good] ?? 0) < c.seed.units - 1e-9) out.push(c.seed.good);
   return out;
 }
 /** Pay gold and goods (never refunded, D-0307, D-0308): materials drawn in their listed order. The Prestige is held by the entry. */
 export function pay(s: GameState, c: Cost): void {
-  s.gold -= c.gold;
+  s.gold -= c.gold + seedGold(s, c); // the seed's missing part at the Market price
   let left = c.wp;
   for (const g of c.materials) {
     if (left <= 1e-9) break;
@@ -163,15 +183,22 @@ export function pay(s: GameState, c: Cost): void {
     s.stock[g] = (s.stock[g] ?? 0) - take;
     left -= take * v;
   }
-  if (c.seed) s.stock[c.seed.good] = (s.stock[c.seed.good] ?? 0) - c.seed.units;
+  if (c.seed) s.stock[c.seed.good] = Math.max(0, (s.stock[c.seed.good] ?? 0) - c.seed.units);
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
 }
-/** A cost as one line: "◆3 · 2 WP wood · 25 g · seed 3 flax". */
-export function costText(c: Cost): string {
-  const parts: string[] = [];
+/**
+ * A cost as one line: "◆3 · 2 WP wood · 25 g · seed 3 flax". With the state, it adds the WP of those materials in stock when
+ * short, and the seed's gold at the Market price (E-0039 playtest r2: a 15 g yield upgrade took 75 g, its 60 g seed shown nowhere).
+ */
+export function costText(c: Cost, s?: GameState): string {
+  const parts: string[] = [], r1 = (x: number): number => Math.round(x * 10) / 10;
   if (c.prestige) parts.push(`◆${c.prestige}`);
-  if (c.wp) parts.push(`${Math.round(c.wp * 10) / 10} WP of ${c.materials.join('/')}`);
+  const have = s ? materialWp(s, c.materials) : Infinity;
+  if (c.wp) parts.push(`${r1(c.wp)} WP of ${c.materials.join('/')}${have < c.wp - 1e-9 ? ` (have ${r1(have)})` : ''}`);
   if (c.gold) parts.push(`${c.gold} g`);
-  if (c.seed) parts.push(`seed ${c.seed.units} ${c.seed.good}`);
+  if (c.seed) {
+    const sg = s ? seedGold(s, c) : 0;
+    parts.push(`seed ${c.seed.units} ${c.seed.good} ${!s ? '(any short at the Market price)' : sg ? `(short: +${sg} g at the Market price)` : '(in stock)'}`);
+  }
   return parts.join(' · ') || 'free';
 }

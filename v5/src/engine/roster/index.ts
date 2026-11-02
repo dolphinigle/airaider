@@ -20,8 +20,8 @@ import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine,
 } from '../types';
 import { allUnits, err, findUnit, newId, round1, tally } from '../util';
-import { backstoryLine, fallbackName, gearName, relicName, starText, ticketLine } from '../text';
-import { buildingOutput, evictUnit, freeCells, freeRooms, houseUnit } from '../base';
+import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, recruitRequest, relicDeal, relicName, relicRequest, starText, styleDeal, ticketLine } from '../text';
+import { buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, ownGoods } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], captives: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -78,7 +78,8 @@ export function maxHp(m: Merc): number {
 export function wage(m: Merc): number {
   if (m.captive) return 0;
   const t = m.traits.reduce((a, x) => a + (P.roster.traitWage[x.name] ?? 0), 0);
-  return Math.round(P.roster.wagePerW * workW(m.level) * (1 + t));
+  // balance.md: 2 × W(level), rising a little a level as quest pay does (P.roster.wagePerLevel), so wages keep up with quest gold
+  return Math.round(P.roster.wagePerW * workW(m.level) * (1 + P.roster.wagePerLevel * (m.level - 1)) * (1 + t));
 }
 
 export const xpToNext = (m: Merc): number => P.roster.xpToNext[m.level] ?? Infinity;
@@ -145,7 +146,7 @@ function dealSkills(r: RngState, pool: readonly SkillName[], n: number, stars: n
 }
 
 /** D-0298 step 6: the rolled stars go to the picks at random, swapped only where a minimum isn't met; one still short is raised to it. */
-function handStars(r: RngState, picks: SkillName[], stars: number[]): number[] {
+export function handStars(r: RngState, picks: SkillName[], stars: number[]): number[] {
   const st = shuffle(r, stars);
   for (let i = 0; i < picks.length; i++) {
     if (st[i]! >= minStar(picks[i]!)) continue;
@@ -162,18 +163,20 @@ function handStars(r: RngState, picks: SkillName[], stars: number[]): number[] {
  */
 export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number): BattleSkillState {
   const def = SKILL_ABILITIES[skill]!;
-  const ab = pick(r, pickSome(r, def.abilities, P.roster.abilityDeal));
+  const dealt = pickSome(r, def.abilities, P.roster.abilityDeal), ab = pick(r, dealt);
   const odds = P.fight.modOdds[star] ?? P.fight.modOdds[Math.floor(star)] ?? [100];
   const count = weighted(r, odds.map((_, i) => i), i => odds[i]!);
   const own = def.damageType as DamageType;
   const pool: AbilityMod[] = [...ABILITY_MODS.map(mod => ({ mod })), ...DAMAGE_TYPES.filter(t => t !== own).map(type => ({ mod: 'to' as const, type }))];
-  const mods: AbilityMod[] = [];
-  for (const m of shuffle(r, pool)) {
+  const mods: AbilityMod[] = [], mixed = shuffle(r, pool);
+  for (const m of mixed) {
     if (mods.length >= count) break;
     if (m.mod === 'to' && mods.some(x => x.mod === 'to')) continue;
     mods.push(m);
   }
-  return { skill, ability: ab.id, mods, name: ab.name, skin: null };
+  // D-0294: the AI picks from an offer of about 2 × the count (the engine's picks and the next of the same shuffle: no extra draw)
+  const offer = [...mods, ...mixed.filter(m => !mods.includes(m)).slice(0, mods.length)];
+  return { skill, ability: ab.id, mods, name: ab.name, skin: null, deal: { abilities: dealt.map(a => a.id), offer, take: mods.length } };
 }
 
 /** D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood. */
@@ -236,13 +239,19 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   handStars(r, work, workStars.slice(0, work.length)).forEach((st, i) => { skills[work[i]!] = { star: st, level: 1, xp: 0 }; });
   const bStars = handStars(r, battle, battleStars);
   battle.forEach((b, i) => { skills[b] = { star: bStars[i]!, level: 1, xp: 0 }; });
+  // the draws keep their order: abilities, then traits, then the room's wants
+  const battleStates = battle.map((b, i) => rollBattleSkill(r, b, bStars[i]!)), traits = rollTraits(r, race, gender, background), wants = rollWants(r, race);
 
   const m: Merc = {
     id, name: fallbackName(s, id), captive: !!opts.captive, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battle.map((b, i) => rollBattleSkill(r, b, bStars[i]!)),
-    traits: rollTraits(r, race, gender, background), injuries: [], gear: { worn: null, locker: [] },
-    morale: 0, needs: {}, moraleLevel: 1, wants: rollWants(r, race), backstory: backstoryLine(s, id, background, race, !!opts.captive),
+    battle: battleStates, traits, injuries: [], gear: { worn: null, locker: [] },
+    morale: 0, needs: {}, moraleLevel: 1, wants, backstory: backstoryLine(s, id, background, race, !!opts.captive),
     image: null, joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
+    // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
+    deal: {
+      wild, work: workDeal, workN: work.length - 1, battle: battleDeal as BattleSkill[], battleN: battle.length, workStars, battleStars,
+      styles: [wants[0]!.value, ...styleDeal(`${s.seed}:${id}`, race, wants[0]!.value)], picked: { work: work.slice(1), battle: [...battle] },
+    },
   };
   m.hp = maxHp(m);
   return m;
@@ -283,7 +292,7 @@ export function newRelic(s: GameState, star: number, level: number, text: string
   // mercs.md: the level only caps quality stars; Craftsmanship is always there and star-rolled (Claude's reading: uncapped)
   const craftsmanship = rollStar(r, star, 1);
   const style = qualities.find(q => q.group === 'Style')?.value ?? null;
-  return { id, name: relicName(s, id, type, subtype, style), type, subtype, star, level, craftsmanship, qualities, slot: null, text };
+  return { id, name: relicName(s, id, type, subtype, style), type, subtype, star, level, craftsmanship, qualities, slot: null, text, deal: relicDeal(s, id, subtype, subs, qualities) };
 }
 
 /** D-0304: an identified material: a star, a level, 1+ skill mods from all skills, stars tilted by the star, capped by the level. */
@@ -347,8 +356,11 @@ export interface Sellable { kind: SellKind; id: string; name: string; price: num
  */
 export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
-  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}`, price: unknownValue(x.star, x.level) });
-  for (const c of [...ro.captives, ...ro.met.filter(m => m.captive)]) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive)`, price: captivePrice(c) });
+  // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
+  const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind} ${r.slot.index + 1}`})`);
+  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: unknownValue(x.star, x.level) });
+  for (const c of ro.captives) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive, kept)`, price: captivePrice(c) });
+  for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive)`, price: captivePrice(c) });
   for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (material)`, price: unknownValue(g.star, g.level) });
   for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: t.text, price: ticketValue(t) });
   return out;
@@ -393,8 +405,8 @@ function marketFloorStar(s: GameState): number {
 }
 
 /**
- * The week's stall (D-0300, D-0305, D-0320; balance.md "Market"): P.start.marketWares wares, a quarter goods bundles (goods of
- * tier ≤ the base's highest tier + 1, Claude's reading as for quest drops), the rest Unknowns of every kind at the roster's
+ * The week's stall (D-0300, D-0305, D-0320; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
+ * bundles (goods of tier ≤ the base's highest tier + 1, most of them goods the base uses or builds with), the rest Unknowns of every kind at the roster's
  * median level, plus one plain 1★ recruit Stranger always (quests.md Open details). Every price is P.quest.marketMarkup ×
  * value, so a bought Unknown always costs more than it sells for (D-0300).
  */
@@ -403,11 +415,13 @@ export function restockMarket(s: GameState): Ware[] {
   const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
   const topTier = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
   const goods = Object.values(GOODS).filter(g => g.tier <= topTier + 1);
+  // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
+  const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ticketWare = (t: Ticket): Ware => ({ id: newId(s, 'w'), kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(q.marketMarkup * ticketValue(t)), sold: false });
   const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'))];
   for (let i = 0; i < P.start.marketWares; i++) {
-    if (goods.length && chance(r, q.goodsDropShare)) {
-      const g = pick(r, goods), qty = P.roster.marketGoodsQty;
+    if (goods.length && chance(r, P.roster.marketGoodsShare)) {
+      const g = pick(r, mine.length && chance(r, P.roster.marketOwnGoods) ? mine : goods), qty = P.roster.marketGoodsQty;
       const value = qty * (P.base.goodValueWp[g.tier - 1] ?? 1) * P.base.wpToGold;
       out.push({ id: newId(s, 'w'), kind: 'goods', ticket: null, good: g.name, qty, price: Math.round(q.marketMarkup * value), sold: false });
     } else {
@@ -444,15 +458,18 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
   if (t.kind === 'recruit' || t.kind === 'captive') {
     const m = newMerc(s, { captive: t.kind === 'captive', star, ticket: t.text, dropLevel: t.level });
     ro.met.push(m);
+    recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
     result = `${m.name} ${starText(star)}: ${unitSummary(m)}`;
   } else if (t.kind === 'relic') {
     const x = newRelic(s, star, t.level, t.text);
     ro.relics.push(x);
+    relicRequest(s, x);
     tally(s, 'identify');
     result = `${x.name} ${starText(star)} (${relicSummary(x)})`;
   } else {
     const g = newMaterial(s, star, t.level, t.text);
     ro.materials.push(g);
+    materialRequest(s, g);
     tally(s, 'identify');
     result = `${g.name} ${starText(star)} (${gearSummary(g)})`;
   }
@@ -504,6 +521,7 @@ function forge(s: GameState, g: Gear, m: Merc, ev: GameEvent[]): void {
   m.gear.locker.push(g);
   if (!m.gear.worn) m.gear.worn = g.id;
   tally(s, 'forge');
+  forgeRequest(s, m, g, note);
   ev.push({ t: 'forge', unit: m.id, gear: g.id, outcome, text: `Forged ${g.name} for ${m.name} (${cost} gold): ${note}. ${gearSummary(g)}.` });
 }
 
@@ -704,7 +722,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient') continue;
     if (job?.kind === 'trainee') { add(m.id, p.traineeXp * w.wp); continue; }
-    add(m.id, p.workXp);
+    add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)
     if (job?.skill) gainSkillXp(m, job.skill, p.skillXpWork, ev);
   }
   const run = s.quest.run;

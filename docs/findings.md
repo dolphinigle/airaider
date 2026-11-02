@@ -76,6 +76,7 @@ Rules:
 - **One gpt-image-2 low call at 1536x640 draws a character's splash plus its three battle poses for about $0.004, more consistent than two calls; the splash comes out smaller (about 500x640)** (E-0035)
 - **One gpt-image-2 low call draws a building at four upgrade tiers.** A 2x2 sheet at 1024x1024 (about $0.008) keeps the footprint and layout when the prompt names the main pieces' positions and says each tier keeps and upgrades the last; square sizes cost more output tokens (171-196) than wide ones (about 100), so price each size (E-0036)
 - **gpt-image-2 at low spends a few output tokens per image, so detail per figure falls as figures are added.** Six poses in one 1920x640 row came out softer than four at 1536x640 (65 vs 84 tokens). A splash-left, 3x2 pose grid at 2048x1024 (132 tokens, $0.0060) gives six poses as crisp as the four-figure sheet; the API refuses ratios above 3:1. (E-0037)
+- **Dealt goal and boss words end Haiku's quest-card collapse.** Each card is its own call, so left free Haiku wrote 'clear them out' on 10 of 21 hooks and named 8 of 21 bosses 'Mother'; a hashed goal phrase and boss word (no rng) gave 27 of 29 distinct bosses and no 'Mother', with no refusals (E-0040)
 
 ## Doesn't work
 

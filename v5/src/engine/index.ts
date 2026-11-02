@@ -9,7 +9,7 @@ import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
-import { applyAiText, pruneAi } from './text';
+import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
@@ -22,12 +22,12 @@ export {
 export { buildingOutput, freeCells, freeRooms, jobOf, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nodeState, openSlots, projectDims,
-  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
 } from './base';
 export { checkPreview, goldMult, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, worthOf } from './fight';
 export { idleUnits, mainScreen } from './week';
-export { aiRequests, starText } from './text';
+export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> = {
@@ -51,6 +51,7 @@ export function newGame(opts: NewGameOpts): GameState {
   };
   s.roster.mercs = starters(s);
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
+  for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
   return s;

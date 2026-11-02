@@ -5,7 +5,7 @@ import type { BuildingState, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, activeNodes, activeTier, buildCost, buildable, costText, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
-  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, skillLevel, slotName, slotOpen, slotWants, treeOf,
+  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, skillLevel, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -34,9 +34,12 @@ const BASE: Render = s => {
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
   const bl = buildable(s);
-  if (bl.length) out.push(`+ Build: ${bl.map(n => `${n} (${costText(buildCost(n))})`).join(' · ')}`);
+  // E-0039 playtest r2: an unaffordable build said nothing of what it lacked (its choice just stayed off the list)
+  if (bl.length) out.push(`+ Build: ${bl.map(n => { const c = buildCost(n), sh = shortOf(s, c); return `${n} (${costText(c, s)}${sh.length ? `; short of ${sh.join(', ')}` : ''})`; }).join(' · ')}`);
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05).map(([g, n]) => `${g} ${r1(n)}`).join(', ');
   out.push(`Stock: ${stock || 'empty'}`);
+  const warn = shortWarning(s);
+  if (warn) out.push(warn);
   out.push(`Plan: ${s.quest.plan.quest ? `${s.quest.board.find(q => q.id === s.quest.plan.quest)?.title} with ${s.quest.plan.squad.map(id => unitName(s, id)).join(', ')}` : 'no quest'}`);
   return out;
 };
@@ -57,7 +60,8 @@ const BUILDING: Render = s => {
   const act = activeNodes(s, b), tier = activeTier(act);
   const out = [
     `${b.name} (${def.category}) · tier ${b.tier}${tier < b.tier ? ` (runs at T${tier})` : ''} · images [${[1, 2, 3, 4].map(t => (t === b.tier ? `*T${t}*` : `T${t}`)).join(' ')}] · efficiency ${pct(b.eff)} · output last week ${r1(s.base.output[b.name] ?? 0)}`,
-    `  ${def.base.text}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
+    // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
+    `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
   if (b.jobs.length) out.push(`  Jobs: ${jobsLine(s, b)}`);
   else out.push('  No Job: it runs on its effectiveness alone.');
@@ -73,7 +77,7 @@ const BUILDING: Render = s => {
     const st = nodeState(s, b, n, act);
     const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
     const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
-    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${st.blocked === 'maxed' ? '' : ` · next ${costText(st.cost)}${st.blocked ? ` (${st.blocked})` : ''}`}`);
+    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${st.blocked === 'maxed' ? '' : ` · next ${costText(st.cost, s)}${st.blocked ? ` (${st.blocked})` : ''}`}`);
   }
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
@@ -90,8 +94,30 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
     const relic = slotOpen(s, slot) ? (rel ? `${rel.name} ${rel.star}★ (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'relic slot empty') : 'no relic slot yet';
     out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'} · ${relic}`);
   });
+  // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
+  const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
+  if (st?.blocked) out.push(`  next ${kind}: ${costText(st.cost, s)} · ${st.blocked}`);
   return out;
 };
+
+/**
+ * The shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock plus last
+ * week's making, less what recipes drew (E-0039 playtest r3: it counted neither, so it cried wolf on goods made each week and
+ * missed vegetables eaten by the Pasture, and Food went unserved for everyone). Shown on the base grid too.
+ */
+function shortWarning(s: GameState): string | null {
+  const demand: Record<string, number> = {};
+  for (const m of [...s.roster.mercs, ...s.roster.captives]) for (const need of m.captive ? DREADS : NEEDS) {
+    if (!needServing(s, need)) continue;
+    const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
+    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+  }
+  const short = Object.entries(demand).flatMap(([g, n]) => {
+    const f = s.base.flows[g], made = f?.made ?? 0, drawn = f?.drawn ?? 0, have = (s.stock[g] ?? 0) + made - drawn;
+    return have < n ? [`${g} (need ${r1(n)}, about ${r1(have)} after making ${r1(made)}${drawn > 0.05 ? ` and recipes ${r1(drawn)}` : ''})`] : [];
+  });
+  return short.length ? `Warning: short this week: ${short.join(', ')}; a short good is served to nobody (untick it for some in Needs).` : null;
+}
 
 const NEEDS_SCREEN: Render = s => {
   const tab = s.screen.id, out: string[] = [];
@@ -105,20 +131,17 @@ const NEEDS_SCREEN: Render = s => {
   };
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   if (s.roster.captives.length || s.base.buildings['Captive Quarters']) out.push('Dreads (captives):', ...DREADS.map(n => '  ' + line(n)));
-  // the shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock now
-  const demand: Record<string, number> = {};
-  for (const m of [...s.roster.mercs, ...s.roster.captives]) for (const need of m.captive ? DREADS : NEEDS) {
-    if (!needServing(s, need)) continue;
-    const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
-    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
-  }
-  const short = Object.entries(demand).filter(([g, n]) => (s.stock[g] ?? 0) < n).map(([g, n]) => `${g} (need ${r1(n)}, have ${r1(s.stock[g] ?? 0)})`);
-  if (short.length) out.push(`Warning: short before this week's production: ${short.join(', ')}; a short good is served to nobody.`);
+  const warn = shortWarning(s);
+  if (warn) out.push(warn);
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.captives : s.roster.mercs) : [...s.roster.mercs, ...s.roster.captives];
   out.push(tab ? `${tab} tab (access per unit):` : 'Scores last week (next level needs):');
   for (const m of units) {
     const next = P.morale.forLevel[m.level + 1];
-    const scores = Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`).join(', ') || 'none';
+    // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the Food penalty)
+    const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
+    const traits = m.captive ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
+    const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
+    const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
     const acc = tab ? servedItems(s, tab).flatMap(i => i.goods).map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : '[x]'} ${g}`).join(' ') : '';
     out.push(`  ${m.name} Lv${m.level}: ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
   }

@@ -3,19 +3,29 @@
 // rel unrel dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { BUILDINGS, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, isBattleSkill } from '../data';
-import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, RelicSlotRef, Want } from '../types';
+import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, isBattleSkill } from '../data';
+import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick } from '../rng';
 import { skillLevel } from '../roster';
 import { allUnits, err, findUnit, hashPick, info, round1, tally } from '../util';
+import { themeRequest } from '../text';
 import {
   activeNodes, activeSlots, activeTier, applyEff, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotOpen,
+  slotOpen, slotScore, slotWants,
 } from './rules';
-import { RELIC_NODE, buildCost, copyTier, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
-import { needItems, prestigeSources, servedItems, unlockedGoods } from './week';
+import { NEED_OF, RELIC_NODE, buildCost, copyTier, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { needItems, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
+
+/** E-0039 playtest r2: a research choice said nothing of the build it opens (Smithy: ◆4 spent, then 400 g and planks found). */
+const jobHint = (name: string): string => {
+  const j = JOBS[name]?.[0], need = NEED_OF[name];
+  // a need building names what it serves first (E-0039 playtest r3: the Tavern stood idle until a water yield was bought)
+  const t1 = need ? needItems(need).filter(i => i.tier === 1) : [];
+  const serves = t1.length ? `; serves ${need}: ${t1.map(i => (i.goods.length ? `${i.label} (${i.goods.join('/')})` : `${i.label} (no goods)`)).join(', ')}` : '';
+  return `${j ? `; Job ${j.name}${j.skill ? ` (${j.skill})` : ''}` : ''}${serves}`;
+};
 
 export const libraryOpen = (s: GameState): boolean => !!s.base.buildings.Library; // D-0300, D-0307: unstaffed, any tier
 
@@ -57,9 +67,14 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   return { copies, cost, blocked };
 }
 
-/** Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308). */
+/**
+ * Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308).
+ * Prestige buildings count from the Jobs as they stand now, less this week's squad (playtest E-0039: moving a Scribe or
+ * Keeper off its Job dimmed the base with no warning while the projection read last week's output).
+ */
 export function projectDims(s: GameState, delta: number): { held: number; dims: { label: string; eff: number }[] } {
-  const held = Math.floor(Object.values(prestigeSources(s)).reduce((a, b) => a + b, 0) + delta + 1e-9);
+  const src = prestigeSources(s, projectedPrestigeOutput(s, s.phase === 'plan' ? s.quest.plan.squad : []));
+  const held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + delta + 1e-9);
   return { held, dims: dimsAt(s, held) };
 }
 
@@ -93,18 +108,20 @@ export function baseChoices(s: GameState): Choice[] {
 }
 
 function buildChoices(s: GameState): Choice[] {
-  return buildable(s).flatMap((name, i) => {
+  return buildable(s).flatMap(name => {
     const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
     if (shortOf(s, cost).length || res?.disabled) return [];
-    return [{ id: `bd${i + 1}`, label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
+    // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
+    return [{ id: `bd${BUILDING_NAMES.indexOf(name) + 1}`, label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
   });
 }
 
+const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
 function researchChoices(s: GameState): Choice[] {
   if (!libraryOpen(s)) return [];
   const free = prestigeFree(s), out: Choice[] = [];
-  researchOpen(s).forEach((r, i) => {
-    if (r.ready && r.cost <= free) out.push({ id: `rs${i + 1}`, label: `Research ${r.id} (${r.section}, ◆${r.cost})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
+  researchOpen(s).forEach(r => { // ids stable across research: the node's place in the tree (E-0039 playtest r3)
+    if (r.ready && r.cost <= free) out.push({ id: `rs${RESEARCH_ORDER.indexOf(r.id) + 1}`, label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
   });
   const rc = relicNodeCost();
   if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
@@ -142,15 +159,22 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
   jobsOf(b.name).forEach((j, k) => {
     if (b.jobs[k]!.workers.length >= activeSlots(act, k)) return;
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id)).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
-      .forEach(m => out.push({ id: '', label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k } }));
+      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k } }));
   });
   return out;
 }
+/**
+ * Stable Job ids (E-0039 playtest r3): `as<unit>b<building>[j<job>]` and `un<unit>`, the unit's roster number (mercs 1.., captives
+ * c1..; as roster's `lv<n>`) and the building's number on the base grid (`b<n>`). Positional ids shifted after every assign, so a
+ * chained `as2 as3` moved the wrong unit (playtests 1-3).
+ */
 const numbered = (cs: Choice[], prefix: string): Choice[] => cs.map((c, i) => ({ ...c, id: `${prefix}${i + 1}` }));
+const unitNo = (s: GameState, m: Merc): string => (m.captive ? `c${s.roster.captives.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
+const buildingNo = (s: GameState, name: string): number => Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).findIndex(b => b.name === name) + 1;
 function unassignFor(s: GameState, bs: BuildingState[]): Choice[] {
   return bs.flatMap(b => b.jobs.flatMap((j, k) => j.workers.map(id => {
     const m = findUnit(s, id);
-    return { id: '', label: `Unassign ${m?.name ?? id} from ${JOBS[b.name]![k]!.name} @ ${b.name}`, group: 'jobs', cmd: { t: 'unassign', unit: id } } as Choice;
+    return { id: m ? `un${unitNo(s, m)}` : `un${id}`, label: `Unassign ${m?.name ?? id} from ${JOBS[b.name]![k]!.name} @ ${b.name}`, group: 'jobs', cmd: { t: 'unassign', unit: id } } as Choice;
   })));
 }
 
@@ -159,7 +183,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   // the mini tree (D-0307): every buyable node, numbered by its place in the tree
   treeOf(b.name).forEach((n, i) => {
     const st = nodeState(s, b, n, act);
-    if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${nodeLabel(b, n, st.copies)} (${costText(st.cost)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+    if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
   });
   // toggles (D-0300): owned, active; a need or dread good is a toggle too
   treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]).forEach((n, i) => {
@@ -171,7 +195,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     const on = b.ticks.includes(g);
     out.push({ id: `tick${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${g}`, group: 'production', cmd: { t: 'tick', building: b.name, good: g, on: !on } });
   });
-  out.push(...numbered(assignFor(s, b, allUnits(s), act), 'as'), ...numbered(unassignFor(s, [b]), 'un'));
+  out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
   // its relic slot (D-0300: any relic fits)
   const slot: RelicSlotRef = { kind: 'building', building: b.name };
   if (slotOpen(s, slot)) out.push(...relicChoices(s, [slot]));
@@ -183,16 +207,22 @@ function jobsChoices(s: GameState): Choice[] {
   const bs = Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos);
   const working = new Set(bs.flatMap(b => b.jobs.flatMap(j => j.workers)));
   const idle = allUnits(s).filter(m => !working.has(m.id));
-  return [...numbered(bs.flatMap(b => assignFor(s, b, idle)), 'as'), ...numbered(unassignFor(s, bs), 'un')];
+  return [...bs.flatMap(b => assignFor(s, b, idle)), ...unassignFor(s, bs)];
 }
 
 const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (next week dims: ${d.map(x => `${x.label} ${Math.round(x.eff * 100)}%`).join(', ')})` : '');
 /** Place (rel<n>: each unplaced relic into each given slot) and take out (unrel<n>), with the dims a move would cause (D-0292). */
+/** What a relic would do in a slot, from its score (E-0039 playtest r3: the choice named only the stars, so a +4% building slot and a +1.5 Morale room looked alike). */
+function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
+  const score = slotScore(r, slotWants(s, slot));
+  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(Math.min(P.base.relicModCap, P.base.relicModPerPoint * score) * 100)}% output`;
+  return `score ${round1(score)}: +${round1(score * P.morale.roomRelicPerPoint)} ${slot.kind === 'room' ? 'Morale' : 'Terror'}`;
+}
 function relicChoices(s: GameState, slots: RelicSlotRef[]): Choice[] {
   const loose = s.roster.relics.filter(r => !r.slot), place: Choice[] = [], take: Choice[] = [];
   for (const slot of slots) {
     const cur = relicIn(s, slot);
-    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: '', label: `Place ${r.name} (${r.star}★) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
+    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: '', label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
     if (cur) { const p = projectDims(s, -cur.star); take.push({ id: '', label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
   }
   return [...numbered(place, 'rel'), ...numbered(take, 'unrel')];
@@ -381,6 +411,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!b || b.name === 'Dormitory' || !text) return err(ev, `${cmd.building} can't be themed.`);
       b.theme = { text, title: JOBS[b.name]?.find(j => j.kind === 'worker')?.name ?? b.name, flavor: '', traits: [], style: null };
       b.relicWants = b.relicWants.filter(w => w.group !== 'Style');
+      themeRequest(s, b); // ui-ai.md: the theme call (D-0303); with the AI off the default title stands
       return info(ev, `${b.name} themed: "${text}".`);
     }
   }

@@ -29,6 +29,7 @@ export interface BattleSkillState {
   mods: AbilityMod[];
   name: string;            // the ability's shown name (plain generic; the AI renames, D-0293)
   skin: string | null;     // the skill as skinned for this merc (D-0293)
+  deal?: { abilities: string[]; offer: AbilityMod[]; take: number }; // D-0293, D-0294: the three abilities dealt, the mod offer and how many to take
 }
 
 /** A material (identified, unforged) or a forged kit (D-0304). Bonus per mod = star × P.gear.modPerStar. */
@@ -67,6 +68,17 @@ export interface Merc {
   joined: number;          // week hired or kept
   ticket: string | null;   // the ticket it was revealed from (its text line)
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a captive's sale floor (balance.md)
+  deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
+}
+
+/** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
+export interface MercDeal {
+  wild: SkillName;         // the wild skill (outside the deal)
+  work: SkillName[]; workN: number;     // non-battle deal, and how many the merc takes from it
+  battle: BattleSkill[]; battleN: number; // battle deal, and how many
+  workStars: number[]; battleStars: number[]; // the rolled stars (the wild's first), handed to the picks
+  styles: string[];        // the room's Style deal (the first is the engine's pick)
+  picked: { work: SkillName[]; battle: BattleSkill[] }; // the picks standing now (the engine's, or the AI's once its reply lands)
 }
 
 export type TicketKind = 'recruit' | 'captive' | 'relic' | 'material';
@@ -94,6 +106,7 @@ export interface Relic {
   qualities: { group: QualityGroup; value: string; star: Star }[]; // 1–3, at most one per group
   slot: RelicSlotRef | null; // where it sits: the ONE source of truth for relic placement (base's relicIn reads it)
   text: string;            // the Unknown's line it was identified from (D-0304: the reveal never contradicts it)
+  deal?: { subtypes: (string | null)[]; qualities: string[][] }; // D-0299: the subtype deal and each quality's value deal (index 0: the wild one, not dealt)
 }
 
 export interface RosterState {

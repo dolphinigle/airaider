@@ -8,6 +8,7 @@ import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight } from '../fight';
 import { attr, hasTrait, injure, skillLevel } from '../roster';
+import { aiLine, runRequest } from '../text';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
@@ -19,10 +20,14 @@ export function goldMult(mercs: Merc[]): number {
   return Math.max(0, m);
 }
 
-/** quests.md Open details "Check odds": 50% + 10% a level of effective skill over the quest level (signed) + 1% a point of the skill's attribute over 10, clamped 5–95%. */
+/**
+ * quests.md Open details "Check odds": 50% + 10% a level of effective skill over the check's level (signed) + 1% a point of
+ * the skill's attribute over 10, clamped 5–95%. The check's level is P.quest.checkLevelShare × the quest level (E-0039 r2:
+ * home skills grow slower than the fighting level the board follows, so checks at the full quest level nearly always failed).
+ */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number): number {
   const q = P.quest, a = isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10;
-  return clamp(q.checkBase + q.checkPerLevel * (skillLevel(m, skill) - questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
+  return clamp(q.checkBase + q.checkPerLevel * (skillLevel(m, skill) - q.checkLevelShare * questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
 /** D-0305, D-0308: the engine sends the squad's best merc for a check: highest effective level, then attribute, then squad order. */
@@ -44,6 +49,7 @@ export function startRun(s: GameState, ev: GameEvent[]): void {
   const text = `The squad sets out: ${quest.title}.`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
+  runRequest(s, s.quest.run); // ui-ai.md: the run call at departure
 }
 
 /** Passing a node banks its drop (D-0305). */
@@ -118,6 +124,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else if (out.kind === 'shrink') what = `reward −${shrink(run, out.amount)} gold`;
   else { run.result = 'failed'; what = 'the quest fails'; }
   const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
+  aiLine(run, ev, passed ? 'pass' : 'fail', idx, m.name); // D-0309: the AI's line for what the merc did, before the engine's numbers
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
   if (!run.result) bankDrop(run, node.drop, ev);
@@ -129,6 +136,7 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   if (!run || run.result) return;
   const node = run.quest.nodes[run.at]!, idx = run.at;
   ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
+  aiLine(run, ev, 'line', idx);
   if (node.kind === 'fight') playFight(s, run, idx, ev);
   else playCheck(s, run, idx, ev);
   run.at++;
@@ -141,6 +149,7 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
 }
 
 function endLine(run: Run, ev: GameEvent[]): void {
+  aiLine(run, ev, run.result === 'win' ? 'win' : run.result === 'wipe' ? 'wipe' : 'retreat');
   const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
   run.log.push(text);
   ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });

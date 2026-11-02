@@ -14,12 +14,12 @@
 
 import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, buildCost, buildable, canWork, choices, estimateQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
-  power, prestigeFree, relicIn, researchOpen, skillLevel, slotScore, slotWants, treeOf, wage, NEED_OF, RELIC_NODE,
+  P, activeNodes, activeTier, buildCost, buildable, canWork, checkPreview, choices, estimateQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  power, prestigeFree, relicIn, researchOpen, skillLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { needItems, openSlots, unlockedGoods } from '../engine/base';
+import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -32,7 +32,9 @@ export const HABITS = {
   retreatBelow: 0.25,     // retreats when the next fight's estimate falls below this
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
-  prestigeMargin: 0.08,   // keeps this share of Prestige held free (a squad away dips it)
+  urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
+  traderWeeks: 4,         // a goal short of goods puts a Trader to work once gold covers its gold plus this many weeks of wages
+  prestigeMargin: 0.03,   // keeps this share of Prestige held free (goers take no Prestige Job, so dips are small)
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
@@ -43,6 +45,18 @@ export const HABITS = {
   wallPush: 45,           // score added to buys that make the goods the top goal lacks
   stockWeeks: 8,          // a good with this many weeks of use in stock needs no more workers
   saveWeeks: 6,           // saves for the top goal (skips cheaper buys of the currency it lacks) if it is this close
+  squadPool: 6,           // the squad is the best combination of this many top fighters (by Power) for the quest
+  soleJobCost: 0.03,      // win chance it gives up to keep home a unit that alone can work a Job
+  fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
+  roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
+  itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
+  wantedSlot: 60,         // a Job slot at this priority or above that no hand is left for makes housing a top buy
+  materialStock: 20,      // spare gold buys a build material at the Market while the stock holds fewer units than this
+  reachCost: 2,           // a goal's score falls this much for each week it is off (a player prefers what it can reach)
+  reachCap: 20,           // ... counted up to this many weeks (nothing coming in counts as this far)
+  prestigeRiseFloor: 2,   // ... Prestige reckoned to rise at least this much a week (it comes in steps)
+  unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
+  questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
 };
 
 // ------------------------------------------------------------ small reads
@@ -71,6 +85,12 @@ const category = (b: string): string => BUILDINGS[b]?.category ?? '';
 export function mercScore(m: Merc): number {
   const work = Object.entries(m.skills).filter(([k]) => !isBattleSkill(k)).map(([, v]) => v!.star).sort((a, b) => b - a);
   return 1.5 * m.level + 3 * m.star + 1.5 * m.battle.length + (work[0] ?? 1) - 2 * m.injuries.length;
+}
+
+/** Fewer fighters fit to go (at most HABITS.maxInjuriesToGo injuries) than the squad needs, plus one to rotate. */
+function fighterShort(s: GameState): boolean {
+  const fit = s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length;
+  return fit < squadSize(s) + 1;
 }
 
 /** Built buildings' Jobs nobody on the roster can take that this Stranger could (a recruit who fills a gap). */
@@ -108,6 +128,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   const here = s.screen, at = act.at;
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '')) return find(cs, act.cmd);
   if (at.screen === 'merc' && here.name === 'roster') return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === at.id);
+  if (here.name === at.screen) { const tab = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === at.screen && c.cmd.id === at.id); if (tab) return tab; } // a tab (Needs)
   if (here.name === 'base') {
     const want = at.screen === 'merc' ? 'roster' : at.screen;
     return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === want && (want !== 'building' || c.cmd.id === at.id));
@@ -117,41 +138,98 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
 
 // ------------------------------------------------------------ the quest board
 
-/** The strongest squad of `size` for a quest: fighters by Power (lightly injured ones last), the fullest HP in front. */
+/** The fighters fit to go (a merc one injury from death never goes; badly hurt ones only on a risky pick), by Power. */
+function fitFighters(s: GameState, risky: boolean): Merc[] {
+  const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
+  return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length).sort((a, b) => power(s, b) - power(s, a));
+}
+
+/** The strongest squad of `size` by Power (lightly injured ones last), the fullest HP in front: the fallback squad. */
 export function pickSquad(s: GameState, size: number, risky = false): string[] {
-  const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo; // a merc one injury from death never goes
+  const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
   const ok = s.roster.mercs.filter(m => m.injuries.length <= cap);
-  const fighters = ok.filter(m => m.battle.length).sort((a, b) => power(s, b) - power(s, a));
   const rest = ok.filter(m => !m.battle.length).sort((a, b) => a.injuries.length - b.injuries.length || b.level - a.level);
-  return [...fighters, ...rest].slice(0, size).sort((a, b) => b.hp - a.hp).map(m => m.id);
+  return [...fitFighters(s, risky), ...rest].slice(0, size).sort((a, b) => b.hp - a.hp).map(m => m.id);
+}
+
+/** Built buildings' worker Jobs only this unit can take: sending it leaves that Job empty for the week. */
+function soleJobs(s: GameState, m: Merc): number {
+  let n = 0;
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) {
+    if (j.kind === 'worker' && j.skill && canWork(m, j) && !allUnits(s).some(u => u.id !== m.id && canWork(u, j))) n++;
+  }
+  return n;
+}
+
+/** Every way to pick k of xs (xs is short: the top few fighters). */
+function combos<T>(xs: T[], k: number): T[][] {
+  if (k === 0) return [[]];
+  if (xs.length < k) return [];
+  const [h, ...t] = xs as [T, ...T[]];
+  return [...combos(t, k - 1).map(c => [h, ...c]), ...combos(t, k)];
 }
 
 /**
+ * The squad a player would send on this quest: among the top few fighters, the combination the estimate likes best (it reads
+ * the quest's Weak/Resist and mods through each merc's abilities), less a little for each Job at home only a goer can work.
+ */
+export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number } | null {
+  const pool = fitFighters(s, risky).slice(0, HABITS.squadPool);
+  // the best hand for each of the quest's checks may go too (a check-taker trades fight odds for check odds)
+  const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
+  if (q.size > 1) for (const n of q.nodes) {
+    if (n.kind !== 'check') continue;
+    const m = s.roster.mercs.filter(x => x.injuries.length <= cap).sort((a, b) => skillLevel(b, n.skill) - skillLevel(a, n.skill))[0];
+    if (m && !pool.includes(m)) pool.push(m);
+  }
+  const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
+  let best: { squad: string[]; win: number; downs: number; checks: number; v: number } | null = null;
+  const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
+  for (const c of tries) {
+    const ids = [...c.map(m => m.id), ...fill].slice(0, q.size);
+    if (ids.length < q.size) continue;
+    const squad = ids.map(id => s.roster.mercs.find(m => m.id === id)!).sort((a, b) => b.hp - a.hp).map(m => m.id);
+    const e = estimateQuest(s, q, squad);
+    // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
+    const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward), 0);
+    const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0);
+    if (!best || v > best.v + 1e-9) best = { squad, win: e.win, downs: e.downs, checks, v };
+  }
+  return best;
+}
+
+const CHOSEN = new Map<string, { quest: string; squad: string[]; win: number } | null>();
+/**
  * The quest worth taking: the best expected value (win × budget, less downs) among those it likely wins; null = no quest.
  * A squad with a badly hurt merc (more injuries than HABITS.maxInjuriesToGo) is tried only where nobody should go down.
+ * Cached on what it reads (the board, the mercs' state), since the board asks it once per click.
  */
 export function chooseQuest(s: GameState): { quest: string; squad: string[]; win: number } | null {
+  const key = JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.gear.worn, m.moraleLevel])]);
+  if (CHOSEN.has(key)) return CHOSEN.get(key)!;
   const easy = s.quest.board.find(q => q.difficulty === 'easy')?.budget ?? 0;
   let best: { quest: string; squad: string[]; win: number; value: number } | null = null;
   for (const q of s.quest.board) {
     for (const risky of [false, true]) {
-      const squad = pickSquad(s, q.size, risky);
-      if (squad.length < q.size) continue;
-      const e = estimateQuest(s, q, squad);
+      const e = bestSquad(s, q, risky);
+      if (!e) continue;
       if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs > 0)) continue;
-      const value = e.win * q.budget - e.downs * HABITS.injuryCost * easy;
-      if (!best || value > best.value) best = { quest: q.id, squad, win: e.win, value };
+      const value = e.win * q.budget * (1 + e.checks) - e.downs * HABITS.injuryCost * easy;
+      if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win: e.win, value };
       break; // the safer squad, when it qualifies
     }
   }
-  return best;
+  if (CHOSEN.size > 200) CHOSEN.clear();
+  const out = best && { quest: best.quest, squad: best.squad, win: best.win };
+  CHOSEN.set(key, out);
+  return out;
 }
 
 function boardPick(s: GameState, cs: Choice[]): Choice | undefined {
@@ -227,8 +305,11 @@ function unknownsAct(s: GameState): Act | null {
     if (hire) return { at, cmd: hire.cmd };
     const room = roomAct(s);
     const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
-    const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) > keepScore(s, weakest) + HABITS.replaceMargin;
-    if (room && (better || ro.mercs.length < 6)) return room;
+    // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
+    const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
+    const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
+    // a room for a recruit while the base has Jobs waiting for hands (or the roster is small), or for a better one
+    if (room && (better || ro.mercs.length < 6 || spareHands(s) <= 0)) return room;
     if (better) { const a = listed(s, { screen: 'merc', id: weakest.id }, { t: 'dismiss', unit: weakest.id }); if (a) return a; }
     const pass = find(cs, { t: 'pass', unit: m.id });
     if (pass) return { at, cmd: pass.cmd };
@@ -260,7 +341,21 @@ function usedGoods(s: GameState): Set<string> {
 const needPrio = (need: string, injured: boolean, captives: number): number =>
   need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (captives ? 70 : 0) : 89;
 
-interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; prestigeWall: boolean }
+interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
+
+/**
+ * Needs whose building can serve an item this week: an item with no goods (a room or service), or one whose good is in stock
+ * or made at home. A server with nothing to serve scores nobody (base.md: served only with an item), so it is a wasted hand.
+ */
+function servableNeeds(s: GameState): Set<string> {
+  const out = new Set<string>();
+  // unlocked, ticked or not: the bot's own ticks (tickAct) read the goal, so nothing the goal reads may read the ticks
+  const made = new Set(Object.values(s.base.buildings).flatMap(b => (b.jobs.length ? unlockedGoods(s, b) : [])));
+  for (const need of Object.values(NEED_OF)) {
+    if (servedItems(s, need).some(i => !i.goods.length || i.goods.some(g => (s.stock[g] ?? 0) > 0.3 || made.has(g)))) out.add(need);
+  }
+  return out;
+}
 
 /** How much a Job slot matters this week (the k-th copy of a Job counts less). */
 function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
@@ -269,15 +364,15 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   if (j.kind === 'patient') return 0; // patients are placed apart
   if (x.makers.has(b)) return copy ? 70 : 90; // the top goal waits on its goods
   const need = NEED_OF[b];
-  if (need) return copy ? 30 : needPrio(need, x.injured, s.roster.captives.length);
+  // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
+  if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.captives.length);
   if (cat === 'Prestige') {
     if (copy) return 40;
-    // its Prestige holds up what was bought with it (losing it dims the newest buys); else it is a nice-to-have
-    const src = s.base.prestige.sources[b] ?? 0, inUse = s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
-    return inUse > s.base.prestige.held - src || src === 0 && x.prestigeWall ? 94 : 60;
+    // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
+    return neededPrestige(s).has(b) || x.prestigeWall ? 94 : 70;
   }
   if (cat === 'Gatherers' || cat === 'Workshops') {
-    const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs).filter(g => bs.ticks.includes(g));
+    const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs); // ticked or not (see servableNeeds)
     const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
     const feed = Math.max(0, ...goods.filter(low).map(g => x.feeds.get(g) ?? 0)); // a need good running low: just below its server
     if (feed && !copy) return feed - 0.5;
@@ -285,13 +380,35 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
     if (goods.some(g => x.used.has(g) && low(g))) return copy ? 55 : 80;
     return copy ? 10 : 35;
   }
-  if (b === 'Inn') return 88; // recruits are the main gacha (D-0291)
-  if (b === 'Market') return s.gold > HABITS.pileWeeks * wages ? 55 : 15;
+  // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
+  if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
+  // spare gold and a goal short of goods: the Trader turns the gold into the goods (D-0308: the Market replaces day labor)
+  // (E-0039 r3: at 15 weeks of wages the Trader stayed home while 1.3k gold sat and the goal waited on goods for months)
+  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === 'Training Ground' || b === 'Training Pit') return 20;
   return 20;
 }
 
-interface Staffing { want: Map<string, string>; spare: number }
+/**
+ * The Prestige buildings whose Prestige holds up what is in use, counted together: the rest of held first, then each
+ * building's Prestige (last week's, or its tier's part when unstaffed), biggest first, until in use plus the margin is
+ * covered. Testing each alone let all of them look spare at once: E-0039 r3 saw five go unstaffed together and held swing
+ * 600 ↔ 1,300 every other week. Staffed or not, the same buildings come out, so the pick holds still week to week.
+ */
+const NEEDED_PR = new WeakMap<GameState, Set<string>>();
+function neededPrestige(s: GameState): Set<string> {
+  return memo(NEEDED_PR, s, () => {
+    const pr = s.base.prestige, inUse = pr.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
+    const bs = Object.values(s.base.buildings).filter(b => category(b.name) === 'Prestige' && (JOBS[b.name] ?? []).length);
+    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerTier * activeTier(activeNodes(s, b));
+    let held = pr.held - bs.reduce((a, b) => a + (pr.sources[b.name] ?? 0), 0);
+    const out = new Set<string>(), want = inUse + HABITS.prestigeMargin * pr.held;
+    for (const b of bs.sort((x, y) => worth(y) - worth(x))) { if (held >= want) break; out.add(b.name); held += worth(b); }
+    return out;
+  });
+}
+
+interface Staffing { want: Map<string, string>; spare: number; waiting: number }
 const STAFF = new WeakMap<GameState, Staffing>();
 
 /**
@@ -301,7 +418,7 @@ const STAFF = new WeakMap<GameState, Staffing>();
 export function desiredJobs(s: GameState): Staffing {
   const hit = STAFF.get(s);
   if (hit) return hit;
-  const res = staffing(s, candidates(s)[0]);
+  const res = staffing(s, candidates(s).slice(0, 1));
   STAFF.set(s, res);
   return res;
 }
@@ -310,11 +427,17 @@ const BASELINE = new WeakMap<GameState, Staffing>();
  * Staffing before any goal push. The goal list reads it (spare hands, which buildings get a worker), so the goal never
  * depends on the Jobs as they stand now: otherwise each assignment could change the goal and the goal the assignment.
  */
-const baseline = (s: GameState): Staffing => { let r = BASELINE.get(s); if (!r) { r = staffing(s, undefined); BASELINE.set(s, r); } return r; };
+const baseline = (s: GameState): Staffing => { let r = BASELINE.get(s); if (!r) { r = staffing(s, []); BASELINE.set(s, r); } return r; };
 const spareHands = (s: GameState): number => baseline(s).spare;
-const staffedBuildings = (s: GameState): Set<string> => new Set([...baseline(s).want.values()].map(k => k.split('#')[0]!));
+const STAFFED = new WeakMap<GameState, Set<string>>();
+const staffedBuildings = (s: GameState): Set<string> => {
+  let r = STAFFED.get(s);
+  if (!r) { r = new Set([...baseline(s).want.values()].map(k => k.split('#')[0]!)); STAFFED.set(s, r); }
+  return r;
+};
 
-function staffing(s: GameState, top: Candidate | undefined): Staffing {
+function staffing(s: GameState, goals: Candidate[]): Staffing {
+  const top = goals[0];
   const units = allUnits(s), away = new Set(s.quest.plan.squad);
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
@@ -322,30 +445,33 @@ function staffing(s: GameState, top: Candidate | undefined): Staffing {
     const p = needPrio(need, false, s.roster.captives.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
-  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(top), feeds, prestigeWall: !!top?.short.includes('Prestige') };
+  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods'), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
+    jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))) };
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b); // dimmed slot copies don't count (prestige.md: a disabled upgrade goes dark)
     b.jobs.forEach((_, k) => { for (let c = 0; c < 1 + (act[`slot${k}`] ?? 0); c++) slots.push({ building: b.name, job: k, prio: slotPrio(s, b.name, k, c, x) }); });
   }
   slots.sort((a, b) => b.prio - a.prio);
-  const place = (patients: Merc[]): { out: Map<string, string>; prio: Map<string, number> } => {
+  const place = (patients: Merc[]): { out: Map<string, string>; prio: Map<string, number>; waiting: number } => {
     const out = new Map<string, string>(), prio = new Map<string, number>();
+    let waiting = 0; // wanted slots someone at home could work, left empty because every such hand is placed higher
     const pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
     for (const m of patients) out.set(m.id, `Infirmary#${pk}`);
     for (const sl of slots) {
       if (sl.prio <= 0) continue;
       const j = JOBS[sl.building]![sl.job]!, key = `${sl.building}#${sl.job}`;
-      const free = units.filter(u => !out.has(u.id) && canWork(u, j));
-      if (!free.length) continue;
+      // the squad's slots idle this week (D-0320): goers take no slot, so a slot only a goer could work stays open to others
+      const free = units.filter(u => !out.has(u.id) && !away.has(u.id) && canWork(u, j));
+      if (!free.length) { if (sl.prio >= HABITS.wantedSlot && units.some(u => !away.has(u.id) && canWork(u, j))) waiting++; continue; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
       const lvl = (u: Merc): number => (j.skill ? skillLevel(u, j.skill as never) : 0);
-      // the squad's slots idle this week (D-0320), so goers take the least-needed slots; captives take shared Jobs first, freeing mercs
-      free.sort((a, b) => Number(away.has(a.id)) - Number(away.has(b.id)) || lvl(b) - lvl(a) || (a.captive ? -1 : 1) - (b.captive ? -1 : 1));
+      // best skill first; captives take shared Jobs first, freeing mercs
+      free.sort((a, b) => lvl(b) - lvl(a) || (a.captive ? -1 : 1) - (b.captive ? -1 : 1));
       out.set(free[0]!.id, key);
       prio.set(free[0]!.id, sl.prio);
     }
-    return { out, prio };
+    return { out, prio, waiting };
   };
   // patients: 2+ injuries, or a fighter with one, not going this week, up to the Patient slots
   const inf = s.base.buildings.Infirmary, pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
@@ -355,8 +481,8 @@ function staffing(s: GameState, top: Candidate | undefined): Staffing {
     .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   let r = place(sick);
   if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place([]); // no Doctor: nobody rests
-  const spare = units.filter(u => !r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50).length;
-  return { want: r.out, spare };
+  const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
+  return { want: r.out, spare, waiting: r.waiting };
 }
 const jobKey = (s: GameState, unit: string): string | null => { const j = jobOf(s, unit); return j ? `${j.building}#${j.job}` : null; };
 
@@ -371,6 +497,78 @@ function jobsAct(s: GameState): Act | null {
     if (a) return a;
     const squatter = b.jobs[job]!.workers.find(w => want.get(w) !== key); // the slot is full: free it first
     if (squatter) { const u = listed(s, at, { t: 'unassign', unit: squatter }); if (u) return u; }
+  }
+  return null;
+}
+
+// ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most
+
+/**
+ * A good the week can't cover for everyone is served to nobody (base.md "Shortage"), so a player unticks it for some mercs
+ * (D-0300's access checkboxes): the ones it helps least keep none, so the rest get it. Supply is the stock plus last week's
+ * making; a merc's draw is the basket split across the need's served items with goods. Keepers: Morale-walled mercs first
+ * (their XP waits on it), then fighters, then the higher level. Enough supply ticks everyone back.
+ */
+function wantedAccess(s: GameState): Map<string, Set<string>> {
+  const off = new Map<string, Set<string>>();
+  const walled = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity);
+  const order = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
+  for (const need of Object.values(NEED_OF)) {
+    if (need === 'Keep' || need === 'Discipline') continue;
+    const items = servedItems(s, need).filter(i => i.goods.length);
+    if (!items.length) continue;
+    for (const g of new Set(items.flatMap(i => i.goods))) {
+      const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+      const supply = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
+      const keep = Math.floor(supply / draw + 1e-9);
+      if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
+      for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
+    }
+  }
+  return off;
+}
+function accessAct(s: GameState): Act | null {
+  const want = wantedAccess(s);
+  for (const need of Object.values(NEED_OF)) {
+    if (need === 'Keep' || need === 'Discipline') continue;
+    const goods = new Set(servedItems(s, need).flatMap(i => i.goods));
+    for (const m of s.roster.mercs) for (const g of goods) {
+      const isOff = (s.base.noAccess[m.id] ?? []).includes(g), wantOff = !!want.get(m.id)?.has(g);
+      if (isOff !== wantOff) return listed(s, { screen: 'needs', id: need }, { t: 'access', unit: m.id, good: g, on: isOff });
+    }
+  }
+  return null;
+}
+
+// ------------------------------------------------------------ production checklists: focus a building on what is short
+
+/**
+ * A building makes its ticked goods lowest stock first (base.md "Make-until targets": the only rule), so a player unticks
+ * what is in good supply to focus it: the goods the top goal lacks, a used good under HABITS.stockWeeks of use, a cost
+ * material under HABITS.materialStock units, and a next-tier need good under HABITS.itemStock stay ticked; with none of those, everything is ticked (E-0039 r3: the
+ * Workshop spread one worker over seven goods and made about 0.1 clay a week while every tier-4 step waited on clay).
+ */
+function wantedTicks(s: GameState, b: string): Set<string> | null {
+  const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs), top = wantedGoal(s);
+  const wall = new Set(top?.short.includes('goods') ? top.materials : []), now = nowGoods(s), next = wantedGoods(s);
+  const short = (g: string): boolean => {
+    const st = s.stock[g] ?? 0, used = s.base.flows[g]?.used ?? 0;
+    return wall.has(g) || (used > 0 && st < HABITS.stockWeeks * used) || (now.has(g) && st < HABITS.materialStock) || (next.has(g) && st < HABITS.itemStock);
+  };
+  // a maker of what the goal lacks makes that, plus only what runs out within a couple of weeks
+  if (goods.some(g => wall.has(g))) return new Set(goods.filter(g => wall.has(g) || ((s.base.flows[g]?.used ?? 0) > 0 && (s.stock[g] ?? 0) < HABITS.urgentWeeks * s.base.flows[g]!.used)));
+  const want = goods.filter(short);
+  return want.length ? new Set(want) : null;
+}
+function tickAct(s: GameState): Act | null {
+  for (const b of Object.values(s.base.buildings)) {
+    const goods = unlockedGoods(s, b);
+    if (goods.length < 2) continue;
+    const want = wantedTicks(s, b.name);
+    for (const g of goods) {
+      const on = !want || want.has(g);
+      if (b.ticks.includes(g) !== on) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tick', building: b.name, good: g, on }); if (a) return a; }
+    }
   }
   return null;
 }
@@ -453,8 +651,19 @@ function wantedGoods(s: GameState): Set<string> {
   for (const g of P.base.costMaterials[Math.min(3, top)] ?? []) out.add(g);
   return out;
 }
+/** Goods of the items the built need buildings serve now (their goods are Morale this week, once made). */
+/** A per-state cache: several tasks ask the same question of one state. */
+function memo<T>(m: WeakMap<GameState, T>, s: GameState, f: () => T): T { let r = m.get(s); if (r === undefined) { r = f(); m.set(s, r); } return r; }
+const SERVED = new WeakMap<GameState, Set<string>>(), UNLOCKED = new WeakMap<GameState, Set<string>>();
+const servedGoods = (s: GameState): Set<string> => memo(SERVED, s, () => new Set(Object.values(NEED_OF).flatMap(n => servedItems(s, n).flatMap(i => i.goods))));
+/** Goods wanted now: the items served now and the next cost rung's materials. */
+function nowGoods(s: GameState): Set<string> {
+  const out = servedGoods(s), top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
+  for (const g of P.base.costMaterials[Math.min(3, top)] ?? []) out.add(g);
+  return out;
+}
 /** Can the base make (or does it hold) this good? */
-const makes = (s: GameState, g: string): boolean => (s.stock[g] ?? 0) > 0.5 || Object.values(s.base.buildings).some(b => unlockedGoods(s, b).includes(g));
+const makes = (s: GameState, g: string): boolean => (s.stock[g] ?? 0) > 0.5 || memo(UNLOCKED, s, () => new Set(Object.values(s.base.buildings).flatMap(b => unlockedGoods(s, b)))).has(g);
 /** Does research of `b` lead to a wanted good (it makes one, or it is a building whose goods some wanted good comes from)? */
 const makesWanted = (b: string, wanted: Set<string>): boolean => [...wanted].some(g => GOODS[g]?.sources.some(x => x.building === b));
 
@@ -465,27 +674,55 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   let v = 10;
   if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
-  else if (NEED_OF[id] === 'Keep' || NEED_OF[id] === 'Discipline') v = s.base.buildings['Captive Quarters'] ? 55 : 0;
-  else if (sec === 'Morale' && NEED_OF[id]) v = 70;
+  else if (NEED_OF[id] === 'Keep' || NEED_OF[id] === 'Discipline') v = s.roster.captives.length >= 2 ? 45 : 0; // Terror, once there are captives to level
+  // a need whose tier-1 item the base can serve now (no goods, or goods it holds or makes) is Morale for everyone at once
+  else if (sec === 'Morale' && NEED_OF[id]) v = needItems(NEED_OF[id]!).some(i => i.tier === 1 && (!i.goods.length || i.goods.some(g => makes(s, g)))) ? 75 : 62;
   else if (sec === 'Prestige') v = prestigeBuilt <= 1 ? 85 : 55;
-  else if (id === 'Captive Quarters') v = Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
-  else if (id === 'Market') v = s.week > 6 ? 45 : 15;
-  else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, wanted) ? 50 : 12;
+  // captives: hands with no wage and no room (balance.md: wanted once a need reaches tier 2; sooner when the rooms are full)
+  else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
+  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20;
+  // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
+  else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
   return v - 45 * unbuilt; // finish what it started first
 }
 
-function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[] }, wanted: Set<string>, idle: number): number {
+/** Can the Dormitory still add a room at its tier (else only its next tier step makes room)? */
+function roomAtTier(s: GameState, b = 'Dormitory'): boolean {
+  const d = s.base.buildings[b];
+  return !!d && d.rooms.length < ((b === 'Dormitory' ? P.base.dormRooms : P.base.cells)[d.tier] ?? 0);
+}
+/** Wanted Job slots the baseline staffing leaves empty for want of hands, while no hand sits in a low slot (Jobs waiting for hands). */
+const idleBuildings = (s: GameState): number => (baseline(s).spare <= 0 ? baseline(s).waiting : 0);
+
+/**
+ * Are a Job's slots all taken in the wanted staffing? A slot copy is worth buying only then (E-0039 r3: the bot bought 13
+ * Workshop and 13 Mine slot copies for 2–3 workers, and 5 Smithy copies with no Smith placed, each copy dearer than the last).
+ */
+function slotFull(s: GameState, b: string, job: number): boolean {
+  const key = `${b}#${job}`, open = s.base.buildings[b]?.jobs[job]?.slots ?? 0;
+  return [...baseline(s).want.values()].filter(k => k === key).length >= open;
+}
+
+function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!, staffed = !bs.jobs.length || staffedBuildings(s).has(b);
+  // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
+  // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
+  const handsShort = (kind === 'room' || kind === 'tier') && idleBuildings(s) > 0 && (kind === 'tier' || gold <= HABITS.roomWageWeeks * Math.max(10, weeklyWages(s)));
   switch (kind) {
-    case 'room': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? 75 : 0) : freeCells(s) <= 0 ? 45 : 0; // more hands: the walk's main wall
-    case 'slot': return idle > 0 && staffed ? (need || cat === 'Prestige' ? 60 : 45) : 0;
-    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? 55 : 30) : need ? 50 : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
+    // more hands: the walk's main wall; above the need tiers while built Jobs wait for hands (E-0039 r2: 23 buildings, 13 hands)
+    case 'room': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
+    case 'slot': return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
+    // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
+    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
     case 'eff': return staffed ? 28 : 0;
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
-    case 'yield': return n.good && wanted.has(n.good) ? 48 : 15;
+    case 'yield': return n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
-      if (n.item) return (n.consumes ?? []).some(g => makes(s, g)) ? 62 : 22;
+      // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
+      // planks and water piled while their items waited behind tier steps and rooms)
+      if (n.item) return (n.consumes ?? []).some(g => (s.stock[g] ?? 0) >= HABITS.itemStock) ? 84 : (n.consumes ?? []).some(g => makes(s, g)) ? 62 : 22;
       return (n.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2) && staffed ? 22 : 0;
     }
     default: return 15;
@@ -498,23 +735,87 @@ const CANDS = new WeakMap<GameState, Candidate[]>();
 export function candidates(s: GameState): Candidate[] {
   const hit = CANDS.get(s);
   if (hit) return hit;
-  const raw = rawCandidates(s), top0 = raw.find(c => c.score >= HABITS.minScore), wall = top0?.short ?? [];
-  const makers = wallMakers(top0);
+  // a player weighs a goal by its worth and by how long it takes to reach (E-0039 r3: a top goal 20–30 weeks off while
+  // nearer buys waited behind it is not how a player who wants progress chooses)
+  const raw = rawCandidates(s), far = new Map<Candidate, number>();
+  for (const c of raw) { far.set(c, HABITS.reachCost * Math.min(HABITS.reachCap, reachWeeks(s, c))); c.score -= far.get(c)!; }
+  raw.sort((a, b) => b.score - a.score || a.gold - b.gold);
+  const top0 = raw.find(c => c.score + far.get(c)! >= HABITS.minScore), wall = top0?.short ?? [];
+  const ahead = top0?.short.includes('goods') ? [top0] : []; // the top goal's goods (pushing every goal's makers spread the hands thin: E-0039 r1)
+  const makers = wallMakers(s, ahead), wallGoods = new Set(ahead.flatMap(c => c.materials));
+  const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
   for (const c of raw) {
     const cat = category(c.building);
-    if (wall.includes('Prestige') && (cat === 'Prestige' || c.building === RELIC_NODE) && c.kind !== 'enable') c.score += c.kind === 'node' ? 20 : 30;
-    if (wall.includes('goods') && makers.has(c.building) && (c.kind !== 'node' || /^(slot|eff|yield)/.test(c.node ?? ''))) { c.score += HABITS.wallPush; c.serves = true; }
+    // a Prestige wall pushes what earns Prestige soon: upgrades of a staffed Prestige building, the relic slots, and a new
+    // Prestige building only while every built one has its hand (an unstaffed one earns nothing, D-0300)
+    // (these earn the Prestige the goal waits on, so saving for the goal never holds them back: `serves`)
+    if (wall.includes('Prestige') && c.kind !== 'enable') {
+      if (c.building === RELIC_NODE) { c.score += 30; c.serves = true; }
+      else if (cat === 'Prestige' && c.kind === 'node' && staffedBuildings(s).has(c.building) && c.score + far.get(c)! > 0) { c.score += 20; c.serves = true; }
+      else if (cat === 'Prestige' && c.kind !== 'node' && !idlePrestige) { c.score += 30; c.serves = true; }
+    }
+    if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
   }
-  const out = raw.filter(c => c.score >= HABITS.minScore).sort((a, b) => b.score - a.score || a.gold - b.gold);
+  const out = raw.filter(c => c.score + far.get(c)! >= HABITS.minScore).sort((a, b) => b.score - a.score || a.gold - b.gold);
   CANDS.set(s, out);
   return out;
 }
+
+/**
+ * A player's reckoning of how many weeks a purchase is off, from what it lacks: gold at the week's quest pay less wages,
+ * Prestige at its recent rise, goods at what the base makes of them (each capped by HABITS.reachCap when nothing comes in).
+ */
+function reachWeeks(s: GameState, c: Candidate): number {
+  if (!c.short.length) return 0;
+  const cap = HABITS.reachCap;
+  let w = 0;
+  if (c.short.includes('gold')) {
+    const q = s.quest.board.find(x => x.id === s.quest.plan.quest), budgets = s.quest.board.map(x => x.budget).sort((a, b) => a - b);
+    const pay = HABITS.questGoldShare * (q?.budget ?? budgets[Math.floor(budgets.length / 2)] ?? 0), net = pay - weeklyWages(s);
+    const need = c.gold - (s.gold - goldReserve(s));
+    w = Math.max(w, net > 0 ? need / net : cap);
+  }
+  if (c.short.includes('Prestige')) {
+    const h = s.history.slice(-8), rise = h.length > 1 ? (h.at(-1)!.prestigeHeld - h[0]!.prestigeHeld) / (h.length - 1) : 0;
+    const need = c.prestige - prestigeFree(s) + HABITS.prestigeMargin * s.base.prestige.held;
+    w = Math.max(w, need / Math.max(rise, HABITS.prestigeRiseFloor)); // Prestige comes in steps a player can take (staff, build, place)
+  }
+  if (c.short.includes('goods')) {
+    const have = c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0);
+    const made = c.materials.reduce((a, g) => a + (s.base.flows[g]?.made ?? 0) * goodValueOf(g), 0);
+    w = Math.max(w, made > 0 ? (c.wp - have) / made : HABITS.unmadeWeeks); // nothing made yet: a maker or the Market is a few weeks off
+  }
+  return Math.max(0, w);
+}
+/**
+ * Does this buy of a maker building bring the wall's goods closer? Research, Build, a slot or effectiveness; the yield of a
+ * wall good; a tier step that a still-locked yield of a wall good waits on (planks and stone open at a maker's tier 2).
+ */
+function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
+  if (c.kind !== 'node') return true;
+  const n = treeOf(c.building).find(x => x.id === c.node);
+  if (!n) return false;
+  if (n.kind === 'slot') return spareHands(s) > 0 && slotFull(s, c.building, n.job ?? 0);
+  if (n.kind === 'eff') return staffedBuildings(s).has(c.building);
+  if (n.kind === 'yield') return !!n.good && goods.has(n.good);
+  if (n.kind === 'tier') {
+    const b = s.base.buildings[c.building]!;
+    return treeOf(c.building).some(y => y.kind === 'yield' && y.good && goods.has(y.good) && !b.nodes[y.id] && y.tier >= n.tier);
+  }
+  return false;
+}
 /** The buildings that make what a goal lacks in goods (its cost materials or its seed). */
-function wallMakers(c: Candidate | undefined): Set<string> {
+function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
   const out = new Set<string>();
-  if (!c?.short.includes('goods')) return out;
-  for (const g of c.materials) for (const src of GOODS[g]?.sources ?? []) out.add(src.building);
+  for (const c of goals) {
+    if (!c.short.includes('goods')) continue;
+    // the makers of its materials, and the makers of their recipes' inputs while those run low (planks need wood)
+    for (const g of c.materials) for (const src of GOODS[g]?.sources ?? []) {
+      out.add(src.building);
+      for (const x of src.recipes[0] ?? []) if ((s.stock[x] ?? 0) < c.wp) for (const s2 of GOODS[x]?.sources ?? []) out.add(s2.building);
+    }
+  }
   return out;
 }
 
@@ -530,32 +831,33 @@ function rawCandidates(s: GameState): Candidate[] {
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
   const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && b !== 'Mess Hall' && !(b === 'Infirmary' && hurt) && spare <= 0 ? -HABITS.noHandsCut : 0);
-  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }): string[] => {
+  // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
+  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false): string[] => {
     const sh: string[] = [];
-    if (c.prestige && c.prestige > free - margin) sh.push('Prestige');
-    if (c.gold && c.gold > s.gold - reserve) sh.push('gold');
+    if (c.prestige && c.prestige > free - (earns ? 0 : margin)) sh.push('Prestige');
+    const gold = c.gold + (c.seed ? seedGold(s, c as Parameters<typeof seedGold>[1]) : 0); // a short seed is bought at the Market price
+    if (gold && gold > s.gold - reserve) sh.push('gold');
     if (c.wp > c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0) + 1e-9) sh.push('goods');
-    if (c.seed && (s.stock[c.seed.good] ?? 0) < c.seed.units) sh.push('goods');
     return sh;
   };
   if (libraryOpen(s)) {
     for (const r of researchOpen(s)) {
       if (!r.ready) continue;
       const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id);
-      out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }) });
+      out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
   for (const name of buildable(s)) {
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c) });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b);
     for (const n of treeOf(b.name)) {
       const st = nodeState(s, b, n, act);
       if (st.blocked && !st.blocked.startsWith('short of')) continue;
-      const score = nodeScore(s, b.name, n.kind, n, wanted, idle);
-      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold, wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost) });
+      const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold);
+      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + seedGold(s, st.cost), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier') });
     }
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
@@ -621,10 +923,16 @@ function marketAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'buyWare');
   if (!cs.length) return null;
   const spare = s.gold - HABITS.pileWeeks * weeklyWages(s), used = usedGoods(s);
+  // the goods the top goal lacks (E-0039 r2: gold buys the bulk the base builds with, D-0308), keeping the goal's own gold
+  const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
+  const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!;
+    if (w.good && lacks.has(w.good) && s.gold - w.price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
     if (w.good && used.has(w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - w.price >= goldReserve(s) * 2) return { at, cmd: c.cmd };
+    // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
+    if (w.good && w.price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
     if (w.ticket && w.price <= spare && (w.ticket.kind !== 'recruit' || freeRooms(s) > 0)) return { at, cmd: c.cmd };
   }
   return null;

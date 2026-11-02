@@ -1,0 +1,478 @@
+// AI text requests (stage 6, D-0208, D-0322; ui-ai.md "The AI calls"). The engine records what it made that wants AI text,
+// with the inputs it dealt (words only: the model never sees a number, D-0278), and keeps its own text and picks meanwhile.
+// The orchestrator (src/ai) answers { t: 'aiText', id, out }; checkReply checks `out` against the request alone (picks on their
+// deal, short lines, no digits, no markup) and applyAiText lands what passed where the artifact still is. A bad field keeps its
+// fallback; the rest lands. Nothing here draws from the game's rng: a pick that needs a roll (stars handed to new skills, a new
+// battle skill's ability) rolls from a local rng seeded by the game's seed and the artifact's id, so the rng stream is the same
+// with the AI on or off; only the AI's own picks change play, by design (v4's contract, D-0322).
+//
+// Picks land only while the artifact is unused (ui-ai.md Open details "a late reply lands its text fields but never its picks"):
+// a quest still on the plan's board, a Stranger still met, a starter before the first End week, a relic not yet placed.
+// Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
+
+import { P } from '../params';
+import { seedRng } from '../rng';
+import {
+  ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, ELEMENTS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, RELIC_SKILLS, STYLES,
+  type BattleMod, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+} from '../data';
+import type {
+  AbilityMod, AiRequest, BattleSkillState, BuildingState, Command, GameEvent, GameState, Gear, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+} from '../types';
+import { allUnits, hash, hashPick } from '../util';
+import { handStars, rollBattleSkill } from '../roster';
+import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
+import { questPlace, ticketPrefix } from './index';
+
+type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
+
+/** add or replace a request (one per artifact) */
+function put(s: GameState, r: AiRequest): void {
+  const q = s.ai.requests, i = q.findIndex(x => x.id === r.id);
+  if (i >= 0) q[i] = r; else q.push(r);
+}
+
+/** every request still waiting for AI text (the orchestrator's input) */
+export const aiRequests = (s: GameState): AiRequest[] => s.ai.requests;
+
+// ------------------------------------------------------------ words for the model (no numbers, no engine symbols)
+
+/** a ticket line's own words: "Stranger ★★ (recruit): a scarred deserter" → "a scarred deserter" */
+const foundWords = (text: string): string => {
+  const i = text.indexOf(': ');
+  return (i >= 0 ? text.slice(i + 2) : text).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').trim();
+};
+/** a star as a word (the model never sees a number) */
+export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
+/** an ability's effect in plain words, no numbers or status names (E-0040 context-free check):
+ *  "65%/s Fire to the target, 35%/s to every other foe" → "hits the target with fire, hits every other foe";
+ *  "70%/s Chaos; Weak+ on the foe" → "hits with chaos, badly weakens the foe" */
+export function plainEffect(effect: string): string {
+  return effect
+    .replace(/\s*\([^)]*\)/g, '').replace(/\+?\d+% (dodge)/g, 'more $1').replace(/\d+% less/g, 'less').replace(/split into \d+ hits/g, 'split into several hits')
+    .replace(/for \d+(\.\d+)?s\b/g, 'for a while').replace(/\d+(\.\d+)?%\/s/g, 'hits').replace(/\d+(\.\d+)?%?/g, '')
+    .replace(/hits (Fire|Frost|Lightning|Chaos) to ([^,;.]+)/g, (_, t: string, who: string) => `hits ${who} with ${t.toLowerCase()}`)
+    .replace(/hits (Fire|Frost|Lightning|Chaos)/g, (_, t: string) => `hits with ${t.toLowerCase()}`).replace(/hits to /g, 'hits ')
+    .replace(/Weak\+ on/g, 'badly weakens').replace(/Weak on/g, 'weakens').replace(/Strength on/g, 'strengthens')
+    .replace(/\.?\s*Passive: the merc/g, ', and the merc always').replace(/;/g, ',')
+    .replace(/\s+([.,;])/g, '$1').replace(/^[\s.,;]+/, '').replace(/\s+/g, ' ').trim();
+}
+/** a mod's label in a menu: "Potent", "to Fire" */
+export const modLabel = (m: AbilityMod): string => (m.mod === 'to' ? `to ${m.type}` : m.mod);
+/** an Unknown family's Weak/Resist pair in words */
+const pairWords = (p: [DamageType, DamageType] | null): string => (p ? `weak to ${p[0].toLowerCase()}, resists ${p[1].toLowerCase()}` : 'no weakness, no resistance');
+const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
+
+// ------------------------------------------------------------ deals the engine adds by hash (never the rng)
+
+/** D-0310: the quest card's deals: the engine's own (mods, skills, pairs) and its words (the fallback's place, two atoms). */
+export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[]): QuestDeal {
+  const place = questPlace(s, q);
+  return { mods: [...mods], skills: [...skills], pairs, place, atoms: hashDeal(`${s.seed}:${q.id}:atoms`, ATOMS, 2) };
+}
+/** D-0299: a room's Style deal beside the engine's pick: one of its race's Styles where it has another, the rest any Style. */
+export function styleDeal(key: string, race: Race, own: string): string[] {
+  const kin = RACE_STYLES[race].filter(x => x !== own), out = kin.length ? [hashPick(`${key}:kin`, kin)] : [];
+  return [...out, ...hashDeal(`${key}:style`, STYLES.filter(x => x !== own && !out.includes(x)), P.ai.styleDeal - 1 - out.length)];
+}
+const QUALITY_POOL: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES };
+/** D-0299, D-0304: a relic's subtype deal and each non-wild quality's value deal, the engine's pick first (quality 0 is the wild one). */
+export function relicDeal(s: GameState, id: string, subtype: string | null, subs: readonly string[], qualities: Relic['qualities']): NonNullable<Relic['deal']> {
+  const n = P.ai.relicDeal;
+  const subtypes = subs.length ? [subtype, ...hashDeal<string | null>(`${s.seed}:${id}:sub`, [...subs, null].filter(x => x !== subtype), n - 1)] : [];
+  return {
+    subtypes,
+    qualities: qualities.map((q, i) => (i === 0 ? [] : [q.value, ...hashDeal(`${s.seed}:${id}:q${i}`, QUALITY_POOL[q.group].filter(v => v !== q.value), n - 1)])),
+  };
+}
+
+// ------------------------------------------------------------ requests (the hook points call these where the artifact is made)
+
+/** D-0310: each new board quest (quest/board.ts makeBoard). */
+export function questRequest(s: GameState, q: Quest): void {
+  const d = q.deal;
+  if (!d) return;
+  const checks = q.nodes.filter(n => n.kind === 'check').length;
+  put(s, {
+    id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
+    family: q.family, difficulty: q.difficulty, place: d.place, atoms: d.atoms,
+    mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
+    pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
+    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star) })),
+    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
+    fallback: {
+      title: q.title, hook: q.hook, mods: q.mods, checks: q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])).slice(0, d.skills.length), foes: q.foeNames,
+      boss: q.bossName, ...(q.family === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
+    },
+  });
+}
+/** a quest's Unknown drops in node order (the card's drop lines) */
+const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
+
+/** D-0309: at departure (quest/run.ts startRun). */
+export function runRequest(s: GameState, run: Run): void {
+  const q = run.quest, d = q.deal;
+  put(s, {
+    id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
+    title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
+    nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill })),
+    fallback: {},
+  });
+}
+
+/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
+export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
+  const d = m.deal;
+  if (!d) return;
+  const key = `${s.seed}:${m.id}`;
+  put(s, {
+    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, captive: m.captive, fixed,
+    race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
+    traits: m.traits.filter(t => ['body', 'mark', 'personality', 'mood'].includes(t.kind)).map(t => t.name),
+    found: m.ticket ? foundWords(m.ticket) : '', wild: d.wild,
+    work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
+    battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
+    styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
+    fallback: { name: m.name, backstory: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+  });
+}
+
+/** D-0293, D-0294: one call per battle skill, after the reveal call landed its picks (applyRecruit). */
+export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
+  if (!b.deal) return;
+  const bg = m.traits.find(t => t.kind === 'background'), ex = (bg?.skin ?? bg?.name ?? '').toLowerCase(); // the reskinned trade
+  put(s, {
+    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, skin: b.skin ?? '',
+    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(ex) ? 'an' : 'a'} ${ex}. ${m.backstory}`,
+    deal: b.deal.abilities.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
+    offer: b.deal.offer.map(modLabel), take: b.deal.take,
+    fallback: { ability: ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
+  });
+}
+
+/** D-0299: an identified relic (roster's reveal). */
+export function relicRequest(s: GameState, x: Relic): void {
+  const d = x.deal;
+  if (!d) return;
+  put(s, {
+    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, type: x.type, found: foundWords(x.text),
+    subtypes: d.subtypes.map(v => v ?? 'none'),
+    qualities: x.qualities.flatMap((q, i) => (i === 0 ? [] : [{ group: q.group, deal: d.qualities[i] ?? [q.value] }])),
+    fixed: x.qualities[0] ? [x.qualities[0].value] : [],
+    fallback: { name: x.name, subtype: x.subtype ?? 'none', qualities: x.qualities.map(q => q.value) },
+  });
+}
+
+/** D-0304: an identified material (roster's reveal). */
+export function materialRequest(s: GameState, g: Gear): void {
+  put(s, {
+    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.flavor), mods: g.mods.map(x => x.skill),
+    stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF), fallback: { name: g.name, line: g.flavor },
+  });
+}
+
+/** D-0304 (v4's kit call): a forged kit (roster's forge); `note` is the forge's outcome line, turned into words here. */
+export function forgeRequest(s: GameState, m: Merc, g: Gear, note: string): void {
+  const skill = note.match(/^\+1 mod: (.+)$/)?.[1] ?? note.match(/^(.+) [+−]½★$/)?.[1];
+  const outcome = note.startsWith('+1 mod') ? `The forge woke a new knack in it: ${skill}` : note.includes('+½') ? `The forge sharpened its ${skill}`
+    : note.includes('−½') ? `The forge dulled its ${skill}` : 'It came out of the forge as it went in';
+  const b = m.battle[0];
+  put(s, {
+    id: `forge:${g.id}`, kind: 'forge', ref: g.id, week: s.week, material: g.name, mods: g.mods.map(x => x.skill), outcome,
+    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once a ${traitOf(m, 'background').toLowerCase()}`,
+    weapon: b ? (b.skin ?? b.skill) : 'Unarmed', fallback: { name: g.name, line: g.flavor },
+  });
+}
+
+/** D-0303, D-0308: the player themed a building (base's theme command). The deals sit on the theme. */
+export function themeRequest(s: GameState, b: BuildingState): void {
+  const t = b.theme;
+  if (!t) return;
+  const key = `${s.seed}:${b.name}:${t.text}`, job = JOBS[b.name]?.find(j => j.kind === 'worker');
+  const pool = [...PERSONALITY_PAIRS.flat(), ...BODY_AXES.flat(), ...MARKS, ...MOODS];
+  t.deal = { traits: hashDeal(`${key}:traits`, pool, P.ai.traitDeal), styles: hashDeal(`${key}:styles`, STYLES, P.ai.styleDeal) };
+  put(s, {
+    id: `theme:${b.name}`, kind: 'theme', ref: b.name, week: s.week, building: b.name, job: job?.name ?? b.name, skill: job?.skill ?? '',
+    text: (BUILDINGS[b.name]?.base.goods ?? []).join(', '), theme: t.text,
+    traits: t.deal.traits, styles: t.deal.styles, fallback: { title: t.title, flavor: t.flavor, traits: t.traits, style: t.style },
+  });
+}
+
+// ------------------------------------------------------------ checking a reply against its request (request-only, pure)
+
+/** a clean line or null: a string within length, no digit (the engine prints every number), no markup; `m`: must hold {m} */
+export function line(x: unknown, max: number, o: { min?: number; m?: boolean } = {}): string | null {
+  if (typeof x !== 'string') return null;
+  const s = x.replace(/\s+/g, ' ').trim().replace(/^["'“”]+|["'“”]+$/g, '');
+  if (s.length < (o.min ?? 2) || s.length > max || /\d/.test(s)) return null;
+  if (/[{}<>[\]*_#|`\\]/.test(o.m ? s.replace(/\{m\}/g, '') : s)) return null;
+  if (o.m && !s.includes('{m}')) return null;
+  return s;
+}
+/** names: Latin letters, spaces, hyphens and apostrophes (the game's names are romanized) */
+export const NAME = /^[\p{Script=Latin}\p{M}'’ -]+$/u;
+const nameOf = (x: unknown, max: number, min = 2): string | null => { const s = line(x, max, { min }); return s && NAME.test(s) ? s : null; };
+const pickOne = (x: unknown, deal: readonly string[]): string | null => (typeof x === 'string' && deal.includes(x) ? x : null);
+const pickN = (x: unknown, deal: readonly string[], n: number, min = n): string[] | null =>
+  Array.isArray(x) && x.length >= min && x.length <= n && x.every(v => typeof v === 'string' && deal.includes(v)) && new Set(x).size === x.length ? x as string[] : null;
+const obj = (x: unknown): Record<string, unknown> => (x && typeof x === 'object' && !Array.isArray(x) ? x as Record<string, unknown> : {});
+
+export interface Checked { ok: Record<string, unknown>; bad: string[] }
+
+/** Check every field of `out` against its request alone; `ok` holds the clean values, `bad` the fields that keep their fallback. */
+export function checkReply(req: AiRequest, out: Record<string, unknown>): Checked {
+  const ok: Record<string, unknown> = {}, bad: string[] = [];
+  const f = (k: string, v: unknown): void => { if (v == null) bad.push(k); else ok[k] = v; };
+  const each = (k: string, n: number, check: (x: unknown) => string | null): void => { // a list field, item by item
+    const xs = Array.isArray(out[k]) ? out[k] as unknown[] : [];
+    ok[k] = Array.from({ length: n }, (_, i) => { const v = check(xs[i]); if (v == null) bad.push(`${k}.${i + 1}`); return v; });
+  };
+  switch (req.kind) {
+    case 'quest': {
+      const mods = pickN(out.mods, req.mods.deal, req.mods.n);
+      f('mods', mods && !(mods.includes('Swarm') && mods.includes('Single target')) ? mods : null); // they set the foe count (D-0310)
+      if (req.checks.n) f('checks', pickN(out.checks, req.checks.deal, req.checks.n));
+      if (req.pairs) f('pair', pickOne(out.pair, req.pairs));
+      each('foes', req.foes, x => nameOf(x, 24, 3));
+      f('boss', nameOf(out.boss, 28, 3));
+      f('title', line(out.title, 40, { min: 3 }));
+      f('hook', line(out.hook, 160, { min: 10 }));
+      if (req.drops.length) each('drops', req.drops.length, x => line(x, 70, { min: 4 })?.replace(/\.$/, '').replace(/^A /, 'a ') ?? null); // E-0040: a phrase in a list
+      break;
+    }
+    case 'run': {
+      for (const k of ['start', 'win', 'retreat', 'wipe']) f(k, line(out[k], 150, { min: 4 }));
+      req.nodes.forEach((n, i) => {
+        const o = obj(out[`n${i + 1}`]), k = `n${i + 1}`;
+        f(`${k}.line`, line(o.line, 170, { min: 4 }));
+        if (n.kind === 'check') { f(`${k}.pass`, line(o.pass, 130, { min: 4, m: true })); f(`${k}.fail`, line(o.fail, 130, { min: 4, m: true })); }
+      });
+      break;
+    }
+    case 'recruit': {
+      if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
+      if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
+      f('room', pickOne(out.room, req.styles));
+      if (req.battle.deal.length) {
+        const xs = Array.isArray(out.skins) ? out.skins : [], skins: Record<string, string> = {};
+        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, req.battle.deal), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
+        ok.skins = skins;
+      }
+      f('background', nameOf(out.background, 24));
+      f('name', nameOf(out.name, 24));
+      f('backstory', line(out.backstory, 140, { min: 8 }));
+      break;
+    }
+    case 'abilities': {
+      f('ability', pickOne(out.ability, req.deal.map(d => d.name)));
+      if (req.take) {
+        const mods = pickN(out.mods, req.offer, req.take);
+        f('mods', mods && mods.filter(m => m.startsWith('to ')).length <= 1 ? mods : null); // D-0294: at most one conversion
+      }
+      f('name', nameOf(out.name, 28, 3));
+      break;
+    }
+    case 'relic': {
+      if (req.subtypes.length) f('subtype', pickOne(out.subtype, req.subtypes));
+      for (const q of req.qualities) f(q.group.toLowerCase(), pickOne(out[q.group.toLowerCase()], q.deal));
+      f('name', nameOf(out.name, 32, 3));
+      break;
+    }
+    case 'material': case 'forge': f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 })); break;
+    case 'theme': {
+      f('title', nameOf(out.title, 28, 3));
+      f('flavor', line(out.flavor, 150, { min: 8 }));
+      f('traits', pickN(out.traits, req.traits, 2, 0));
+      f('style', pickOne(out.style, req.styles));
+      break;
+    }
+  }
+  return { ok, bad };
+}
+/** the fields of `out` that keep their fallback (the call log; the apply runs the same checks) */
+export const auditAi = (req: AiRequest, out: Record<string, unknown>): string[] => checkReply(req, out).bad;
+
+// ------------------------------------------------------------ applying (never draws from s.rng)
+
+/** a unit anywhere: hired, kept or met */
+const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
+/** picks still land: a Stranger met and not yet taken, or a starter before the first End week */
+const picksOpen = (s: GameState, m: Merc): boolean =>
+  s.roster.met.some(x => x.id === m.id) || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
+/** a name no other unit wears */
+const freeName = (s: GameState, id: string, n: unknown): n is string =>
+  typeof n === 'string' && ![...allUnits(s), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
+const say = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text: `✍ ${text}` }); };
+/** a foe name as the fight screen shows it: each word capitalized */
+const titled = (n: string): string => n.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, c: string) => a + c.toUpperCase());
+const sameSet = (a: readonly string[], b: readonly string[]): boolean => a.length === b.length && a.every(x => b.includes(x));
+
+/** The aiText command: drop the request, check `out` against it, land what passed. Never throws, never draws from s.rng. */
+export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>, ev: GameEvent[]): void {
+  const req = s.ai.requests.find(r => r.id === cmd.id);
+  if (!req) return; // the artifact moved on: nothing to do, never an error (v4)
+  s.ai.requests = s.ai.requests.filter(r => r.id !== cmd.id);
+  if (!cmd.out || typeof cmd.out !== 'object') return;
+  const { ok } = checkReply(req, cmd.out);
+  switch (req.kind) {
+    case 'quest': return applyQuest(s, req, ok, ev);
+    case 'run': return applyRun(s, req, ok, ev);
+    case 'recruit': return applyRecruit(s, req, ok, ev);
+    case 'abilities': return applyAbilities(s, req, ok, ev);
+    case 'relic': return applyRelic(s, req, ok, ev);
+    case 'material': case 'forge': return applyGear(s, req, ok, ev);
+    case 'theme': return applyTheme(s, req, ok, ev);
+  }
+}
+
+function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const q = s.quest.board.find(x => x.id === req.ref);
+  if (!q?.deal || s.phase !== 'plan') return;
+  if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
+  if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; }
+  if (typeof ok.pair === 'string' && req.pairs) {
+    const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
+    [q.weak, q.resist] = p ?? [null, null];
+    if (!q.resist) q.immune = false;
+  }
+  const foes = ok.foes as (string | null)[], used = new Set<string>();
+  q.foeNames = q.foeNames.map((f, i) => { const n = foes[i] && titled(foes[i]!); if (n && !used.has(n.toLowerCase())) { used.add(n.toLowerCase()); return n; } return f; });
+  if (typeof ok.boss === 'string' && !used.has(ok.boss.toLowerCase())) q.bossName = ok.boss;
+  if (typeof ok.title === 'string' && !s.quest.board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
+  if (typeof ok.hook === 'string') q.hook = ok.hook;
+  const drops = (ok.drops as (string | null)[] | undefined) ?? [];
+  questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
+  say(ev, `Quest card: ${q.title}. ${q.hook}`);
+}
+
+/** D-0310: Swarm and Single target set every fight's foe count; leaving them, a fight takes a count in the usual range (hashed, no rng). */
+function fixFoeCounts(s: GameState, q: Quest, was: BattleMod[]): void {
+  const fixed = (ms: BattleMod[]): boolean => ms.includes('Swarm') || ms.includes('Single target');
+  const [lo, hi] = [P.quest.foeCount[0]!, P.quest.foeCount[1]!];
+  q.nodes.forEach((n, i) => {
+    if (n.kind !== 'fight') return;
+    if (q.mods.includes('Swarm')) n.foes = P.fight.swarmFoes;
+    else if (q.mods.includes('Single target')) n.foes = 1;
+    else if (fixed(was)) n.foes = lo + (hash(`${s.seed}:${q.id}:${i}:foes`) % (hi - lo + 1));
+  });
+}
+
+function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const run = s.quest.run;
+  if (!run || run.quest.id !== req.ref) return;
+  const t = (k: string): string => (typeof ok[k] === 'string' ? ok[k] as string : '');
+  run.text = {
+    start: t('start'), win: t('win'), retreat: t('retreat'), wipe: t('wipe'),
+    nodes: req.nodes.map((n, i) => ({ line: t(`n${i + 1}.line`), ...(n.kind === 'check' ? { pass: t(`n${i + 1}.pass`), fail: t(`n${i + 1}.fail`) } : {}) })),
+  };
+  if (run.at === 0 && run.text.start) { run.log.push(run.text.start); ev.push({ t: 'info', text: run.text.start }); }
+}
+
+/** A run line from the AI (D-0309), into the run's log and the events; nothing when the AI wrote none. `m`: the merc's name for {m}. */
+export function aiLine(run: Run, ev: GameEvent[], which: 'line' | 'pass' | 'fail' | keyof Omit<RunText, 'nodes'>, idx = -1, m = ''): void {
+  const t = run.text;
+  if (!t) return;
+  const raw = which === 'line' || which === 'pass' || which === 'fail' ? t.nodes[idx]?.[which] : which === 'start' ? '' : t[which];
+  if (!raw) return;
+  const text = raw.replace(/\{m\}/g, m);
+  run.log.push(text);
+  ev.push({ t: 'info', text });
+}
+
+function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const m = anyUnit(s, req.ref);
+  if (!m) return;
+  const open = picksOpen(s, m);
+  if (open && !req.fixed && m.deal) {
+    const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
+    if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
+  }
+  if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
+  if (freeName(s, m.id, ok.name)) m.name = ok.name;
+  if (typeof ok.backstory === 'string') m.backstory = ok.backstory;
+  const bg = m.traits.find(t => t.kind === 'background');
+  if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
+  const skins = (ok.skins as Record<string, string> | undefined) ?? {};
+  for (const b of m.battle) if (skins[b.skill]) b.skin = skins[b.skill]!;
+  say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);
+  if (open) for (const b of m.battle) abilitiesRequest(s, m, b); // D-0293: then one call per battle skill, now that its skill and name stand
+}
+
+/** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
+function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[]): void {
+  const d = m.deal!, r = seedRng(hash(`${s.seed}:${m.id}:picks`));
+  for (const k of d.picked.work) {
+    if ((COMMON_SKILLS as readonly string[]).includes(k)) m.skills[k] = { star: 1, level: 1, xp: 0 }; else delete m.skills[k];
+  }
+  for (const k of d.picked.battle) delete m.skills[k];
+  const ws = [d.wild, ...work];
+  handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
+  const bs = handStars(r, battle, d.battleStars);
+  battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
+  m.battle = battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!));
+  d.picked = { work: [...work], battle: [...battle] };
+}
+
+function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const m = anyUnit(s, req.ref), b = m?.battle.find(x => x.skill === req.skill);
+  if (!m || !b?.deal) return;
+  const open = picksOpen(s, m), deal = b.deal;
+  const chosen = deal.abilities.find(id => ABILITIES[id]?.name === ok.ability);
+  if (open && chosen) { b.ability = chosen; b.name = ABILITIES[chosen]!.name; }
+  if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
+  const others = m.battle.filter(x => x !== b).map(x => x.name.toLowerCase());
+  if (typeof ok.name === 'string' && chosen === b.ability && !others.includes(ok.name.toLowerCase())) b.name = ok.name; // the name fits the pick
+  say(ev, `${m.name}'s ${b.skin ?? b.skill}: ${b.name} (${ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}).`);
+}
+
+function applyRelic(s: GameState, req: Req<'relic'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const x = s.roster.relics.find(r => r.id === req.ref);
+  if (!x) return;
+  if (!x.slot) { // picks: only while the relic sits in no slot
+    if (typeof ok.subtype === 'string') x.subtype = ok.subtype === 'none' ? null : ok.subtype;
+    x.qualities.forEach((q, i) => { const v = ok[q.group.toLowerCase()]; if (i > 0 && typeof v === 'string') q.value = v; });
+  }
+  if (typeof ok.name === 'string') x.name = ok.name;
+  say(ev, `The relic is ${x.name}: ${[x.subtype ?? x.type, ...x.qualities.map(q => q.value)].join(', ')}.`);
+}
+
+function applyGear(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : allUnits(s).flatMap(u => u.gear.locker).find(x => x.id === req.ref);
+  if (!g) return;
+  if (typeof ok.name === 'string') g.name = ok.name;
+  if (typeof ok.line === 'string') g.flavor = ok.line;
+  say(ev, `${req.kind === 'forge' ? 'Forged' : 'The material is'} ${g.name}: ${g.flavor}`);
+}
+
+function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const b = s.base.buildings[req.building], t = b?.theme;
+  if (!b || !t || t.text !== req.theme) return; // a newer theme replaced it
+  if (typeof ok.title === 'string') t.title = ok.title;
+  if (typeof ok.flavor === 'string') t.flavor = ok.flavor;
+  if (ok.traits) t.traits = [...(ok.traits as string[])];
+  if (typeof ok.style === 'string') {
+    t.style = ok.style;
+    b.relicWants = [...b.relicWants.filter(w => w.group !== 'Style'), { group: 'Style', value: ok.style }]; // D-0303: the slot wants the theme's Style
+  }
+  say(ev, `${b.name} as "${t.text}": ${t.title}. ${t.flavor}${t.traits.length ? ` Wants ${t.traits.join(', ')} workers.` : ''}`);
+}
+
+// ------------------------------------------------------------ housekeeping
+
+/** Drop requests whose artifact is gone or whose week ended, so a game with the AI off keeps a small queue (v4). */
+export function pruneAi(s: GameState): void {
+  if (!s.ai.requests.length) return;
+  s.ai.requests = s.ai.requests.filter(r => r.week >= s.week && alive(s, r));
+}
+function alive(s: GameState, r: AiRequest): boolean {
+  switch (r.kind) {
+    case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
+    case 'run': return s.quest.run?.quest.id === r.ref;
+    case 'recruit': return !!anyUnit(s, r.ref);
+    case 'abilities': return !!anyUnit(s, r.ref)?.battle.some(b => b.skill === r.skill);
+    case 'relic': return s.roster.relics.some(x => x.id === r.ref);
+    case 'material': return s.roster.materials.some(x => x.id === r.ref);
+    case 'forge': return allUnits(s).some(u => u.gear.locker.some(g => g.id === r.ref));
+    case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
+  }
+}

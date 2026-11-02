@@ -114,7 +114,8 @@ export function estimateFight(input: FightInput): FightEstimate {
   const unsure = all.filter(x => !x.spec.sure && !x.has('Accurate'));
   const hitsPerWindow = unsure.reduce((a, x) => a + (F.evasiveEvery / x.a.cooldown) * (x.spec.hits ?? 1), 0);
   const cutShare = mods.has('Evasive') && hitsPerWindow > 0 ? Math.min(1, 1 / hitsPerWindow) * F.evasiveCut : 0;
-  const dpsAt = (seconds: number): number => all.reduce((sum, { m, a, spec, has }) => {
+  const dpsAt = (seconds: number, who?: Set<FightMerc>): number => all.reduce((sum, { m, a, spec, has }) => {
+    if (who && !who.has(m)) return sum;
     const pct = ABILITIES[a.id]?.pctPerSec ?? 100;
     const reach = spec.shape === 'all' ? avgAlive : spec.shape === 'two' ? Math.min(2, avgAlive) : spec.shape === 'splash' ? 1 + ((spec.splash ?? 0) / pct) * (avgAlive - 1) : 1;
     const early = Math.min(1, M.chargeSeconds / Math.max(1, seconds));
@@ -141,7 +142,16 @@ export function estimateFight(input: FightInput): FightEstimate {
   const avgFoeHit = n ? foes.reduce((a, f) => a + f.hit, 0) / n : 0;
   const thornDps = mods.has('Thorns') ? all.filter(x => !x.has('Warded')).reduce((a, x) => a + (x.spec.hits ?? 1) / x.a.cooldown, 0) * F.thornsShare * avgFoeHit * avgTaken : 0;
   const foeDps = foeDps0 * (1 - weakCut) * (1 - avgDodge) * avgTaken + thornDps;
-  const power = (net > 0 ? net : 0) * squadHp, foePower = foeDps * foeHp;
+  // The foes hit the front merc first (the sim's targeting), so the squad loses its damage one merc at a time: power sums
+  // each merc's HP × the net damage of those still standing while it holds the front (E-0039 playtest r3: pooling the HP
+  // read a two-merc fight that downs the front merc as 97% safe; a lone merc is unchanged).
+  const t = Number.isFinite(seconds) ? seconds : F.stallSeconds, dpsAll = dpsAt(t);
+  const frontFirst = mercs.reduce((a, m, i) => {
+    const left = new Set(mercs.slice(i)), share = dpsAll > 0 ? dpsAt(t, left) / dpsAll : 0;
+    return a + m.hp * Math.max(0, net * share - (share < 1 ? regen * (1 - share) : 0));
+  }, 0);
+  const pooled = (net > 0 ? net : 0) * squadHp;
+  const power = F.estimateFrontFirst * frontFirst + (1 - F.estimateFrontFirst) * pooled, foePower = foeDps * foeHp;
   const ratio = !mercs.length ? 0 : !n ? Infinity : foePower > 0 ? power / foePower : Infinity;
   const stalled = !(seconds <= F.stallSeconds);
   const win = !mercs.length ? 0 : !n ? 1 : stalled ? 0 : 1 / (1 + Math.pow(Math.max(EPS, ratio / F.estimateMid), -F.estimateSteep));

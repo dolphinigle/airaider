@@ -59,11 +59,11 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it('levels are set from the strongest squad (easy −1, medium 0, hard +2), never a pushover', () => {
+  it('levels are set from the strongest squad (easy −1, medium +1, hard +2), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
     const [e, m, h] = makeBoard(s);
-    expect([e!.level, m!.level, h!.level]).toEqual([7, 8, 10]);
+    expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 10]);
   });
 });
 
@@ -71,7 +71,7 @@ describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const s = newGame({ seed });
-      expect(s.ai.requests).toEqual([]);
+      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(3); // stage 6: each card asks for its AI text; with the AI off nobody answers
       for (const q of s.quest.board) {
         expect(q.title && q.hook && q.bossName).toBeTruthy();
         expect(q.foeNames.length).toBeGreaterThanOrEqual(2);

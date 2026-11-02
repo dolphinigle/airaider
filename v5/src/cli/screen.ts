@@ -3,7 +3,8 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { libraryOpen, prestigeInUse } from '../engine/index';
+import { NEED_OF, P, libraryOpen, prestigeInUse } from '../engine/index';
+import { BUILDINGS } from '../engine/data';
 import { avg, r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { ROSTER_SCREENS } from './screens/roster';
@@ -21,6 +22,18 @@ export function header(s: GameState): string {
   return `Week ${s.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${s.gold} · ${pres} · Morale ${r1(avg(ms.map(m => m.morale)))}${cs.length ? ` · Terror ${r1(avg(cs.map(m => m.morale)))}` : ''} · Level cap ${cap}`;
 }
 
+/** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
+function effectOf(s: GameState, building: string, w?: { unit: string; note?: string }): string {
+  if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
+    const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
+    if (!m || !inj) return 'healed';
+    return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left)`;
+  }
+  if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
+  if (BUILDINGS[building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[building] ?? 0)}`;
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens buying at the stall' } as Record<string, string>)[building] ?? 'its effect';
+}
+
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   report: s => {
     const r = s.report;
@@ -28,7 +41,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
     return [
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
-      ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`),
+      ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${r1(m.before)}→${r1(m.after)} (Lv${m.level})`).join(', ')}`,
       `  Wages ${r.wages} · Prestige ${r.prestige.held} (in use ${r.prestige.inUse})`,

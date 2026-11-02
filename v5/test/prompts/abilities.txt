@@ -1,0 +1,51 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Rook Ironside, a mercenary: wolfkin woman, once a hunter. A wolfkin hunter from a border village; was thrown out by kin.
+Their fighting style: Throwing (thrown weapons). The moves to pick from:
+- Weakening Quick Strike: hits, weakens the foe
+- Crippling Attack: hits, badly weakens the foe
+- Random Hits: hits, split into several hits, each at a random foe
+
+ability: the move that fits them best.
+mods: two touches that shape the move, from: Heavy (slow but huge), Quick (faster), to Lightning (turns it to lightning), Leech (heals on hit).
+name: the move's name on their card, one to three words in Rook Ironside's voice, from their weapon or old trade, hinting at the move and its touches.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "ability",
+  "mods",
+  "name"
+ ],
+ "properties": {
+  "ability": {
+   "type": "string",
+   "enum": [
+    "Weakening Quick Strike",
+    "Crippling Attack",
+    "Random Hits"
+   ]
+  },
+  "mods": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Heavy",
+     "Quick",
+     "to Lightning",
+     "Leech"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "name": {
+   "type": "string"
+  }
+ }
+}

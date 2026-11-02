@@ -132,23 +132,24 @@ The card shows, before the pick (D-0305, D-0310):
 
 ## Open details
 
-- **Difficulty levels:** quest level is set from the strongest squad of the card's size (mean level): easy at that level − 1, medium at it, hard at + 2; then the foe table does the rest. The AI never sets the level. Claude's reading of D-0305, D-0308, D-0310.
+- **Difficulty levels:** quest level is set from the strongest squad of the card's size (mean level): easy at that level − 1, medium at + 1, hard at + 2; then the foe table does the rest. The AI never sets the level. Claude's reading of D-0305, D-0308, D-0310 (E-0039 round 2: medium at + 0 was a near-sure win, so the board's choice was only which sure quest paid more).
+- **The squad's level is its fighting level** (E-0039 round 1): each merc counts its best battle skill's effective level (trained, gear decimals in), a merc without one its merc level. Merc levels also rise from home work while battle skills rise only in fights, so a board set by merc level ran about 5 levels ahead of what the squad fights with and stalled the quests. Claude's reading of D-0297, D-0298.
 - **Board quality via the star:** the level stays set by the roster (above); War Room output raises the odds of a quest star of 2★ and up (1★ by default), a star raising foe strength about ×1.1 (v4) and the budget by its factor. Claude's reading of D-0305 rule 6.
 - **Targeting stays set** until the player changes it; each board reads the setting as it stood when the week before ended. Claude's reading.
 - **Drop count:** easy 1, medium 2, hard 3 drops (Unknowns or goods), the rest gold; the boss's node always holds one. Claude's reading.
 - **Drop levels:** quest Unknowns carry the quest's level; their floor star is 1★, with ½★ steps more likely on higher-star quests. Claude's reading of D-0299.
-- **Goods drops** are dealt from goods whose tier is at most the base's highest unlocked tier + 1. Claude's reading.
+- **Goods drops** are dealt from goods whose tier is at most the base's highest unlocked tier + 1; three in four are a good the base uses or builds with (last week's used goods and the build materials up to its next tier step), the rest any such good. Claude's reading (E-0039 round 2: random goods piled unused).
 - **The wanted drop** may also be one Unknown kind, not only a good. A targeted goods bundle takes at most 50% of the budget (sketch). Claude's reading of D-0305.
 - **Gold on the line:** the budget's gold is split evenly over the fights and banked as each fight is won; that is the retreat's "share for the fights cleared". Claude's reading of D-0289.
 - **Wipe:** keeps 20% of the gold banked; drops found are lost (v4). Claude's reading.
-- **Check odds:** pass = 50% + 10% per effective skill level above the quest level + 1% per point of the skill's attribute above 10, clamped 5–95% (sketch). Claude's reading.
+- **Check odds:** pass = 50% + 10% per effective skill level above the check's level + 1% per point of the skill's attribute above 10, clamped 5–95%; the check's level is half the quest level (sketch). A merc trained in the skill passes about half the time or better, a fighter without it rarely, so who goes is the answer (D-0305). Claude's reading (E-0039 round 2: against the full quest level, which follows the fighters, trained home skills passed 5–14%).
 - **Check outcomes:** each check is dealt one pass outcome (reward +10% of budget as gold) and one fail outcome (reward −10%, or on medium and hard quests, rarely, the quest fails); the card shows both. A failed quest ends as a retreat. Claude's reading of D-0305.
 - **Unpicked quests** vanish at week's end; the board rerolls every week. Claude's reading.
 - **Inn count:** 1 recruit Stranger per staffed week, at 1★ floor odds raised by output. Claude's reading.
 - **Market wares:** Unknowns at the roster's median level; one plain 1★ recruit Stranger always in stock. Claude's reading (v4).
 - **Forging with a full locker** asks the player to scrap one spare kit first. Claude's reading (v4).
 - **Healing work points:** an injury needs 10 × merc level WP (sketch). Every injury is −4 to one attribute, so "the worst first" means the oldest first. Claude's reading of D-0305.
-- **Market quality:** a ware Unknown's floor star uses the Inn's rows, one row up per point of Trader output above 1; a goods ware is 5 units of a good of tier ≤ the base's highest building tier + 1 (sketch). Claude's reading (build).
+- **Market quality:** a ware Unknown's floor star uses the Inn's rows, one row up per point of Trader output above 1; a goods ware is 5 units of a good of tier ≤ the base's highest building tier + 1, three in four a good the base uses or builds with, and about 30% of the wares are goods (sketch). Claude's reading (build; E-0039 round 2: D-0308 makes the Market the way gold buys bulk, but it showed a given good about once in 30 weeks while gold piled and the base waited on wood).
 - **Forge edges:** a −½★ never takes a mod below 1★; a ±½★ with no mod it can move forges as is. Claude's reading (build).
 - **Board star roll:** odds of 2★ = 15% per tier step (0.15) of War Room output above 1, and the same odds again for 3★; squad size never exceeds the roster. Claude's reading (build).
 - **Battle mods:** dealt from all but Boss (every quest's last fight holds the boss); Swarm and Single target never share a quest. Claude's reading (build).

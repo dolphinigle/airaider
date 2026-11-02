@@ -135,22 +135,22 @@ describe('history and tally (balance.md §2)', () => {
 });
 
 describe('params follow docs/design/balance.md', () => {
-  it('the opening: 60 gold, 6 wood, 10 Prestige from 5 buildings', () => {
+  it('the opening: 60 gold, 6 wood, Prestige from 5 buildings', () => {
     const s = newGame({ seed: 1 });
     expect(s.gold).toBe(60);
     expect(s.stock).toEqual({ wood: 6 });
-    expect(s.base.prestige.held).toBe(10);
+    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
   });
   it('W, wages and XP', () => {
     expect(workW(20)).toBeCloseTo(7.65);
     const m = newGame({ seed: 1 }).roster.mercs.find(x => !x.traits.some(t => t.name === 'Temperate' || t.name === 'Greedy'))!;
-    expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 8, 11, 15]);
+    expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 9, 15, 24]); // balance.md: 2 × W × (1 + 0.03(L − 1))
     expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(6308);
   });
   it('quest budgets per goer at 1★ match the table', () => {
     expect(questBudget(1, 'easy', 1, 1)).toBe(25);
-    expect(questBudget(1, 'medium', 9, 1)).toBe(176);
-    expect(questBudget(1, 'hard', 20, 1)).toBe(519);
+    expect(questBudget(1, 'medium', 9, 1)).toBe(213);
+    expect(questBudget(1, 'hard', 20, 1)).toBe(575);
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const };

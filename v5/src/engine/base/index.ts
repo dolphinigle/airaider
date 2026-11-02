@@ -16,8 +16,8 @@ import { activeNodes, buildingMods } from './rules';
 import { makeBuilding } from './actions';
 
 export { applyBaseCommand, baseChoices, buildable, libraryOpen, makeBuilding, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName } from './actions';
-export { recountPrestige, runHomeWork, consumeNeeds, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources } from './week';
-export { activeNodes, activeTier, canWork, costText, prestigeFree, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW } from './rules';
+export { recountPrestige, runHomeWork, consumeNeeds, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
+export { activeNodes, activeTier, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW } from './rules';
 export { RELIC_NODE, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 
 // ------------------------------------------------------------ the opening

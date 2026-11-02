@@ -130,15 +130,11 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
 /**
  * The End week choice with what the player sees first (prestige.md Open details "When Prestige is counted"; loop.md Open
  * details "Unassigned mercs"): idle units, and next week's projected Prestige held with the entries it would dim. The
- * projection is last week's sources less the Prestige buildings whose workers go on this week's quest (their slots idle).
+ * projection counts the Prestige buildings from the Jobs as they stand, less this week's squad (their slots idle): base's
+ * projectDims.
  */
 function endChoice(s: GameState): Choice {
-  const squad = new Set(s.quest.plan.squad);
-  const away = Object.values(s.base.buildings).reduce((a, b) => {
-    const ws = b.jobs.flatMap(j => j.workers), gone = ws.filter(w => squad.has(w)).length;
-    return a + (gone && ws.length ? (s.base.prestige.sources[b.name] ?? 0) * (gone / ws.length) : 0);
-  }, 0);
-  const p = libraryOpen(s) ? projectDims(s, -away) : null, idle = idleUnits(s).length;
+  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length;
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),

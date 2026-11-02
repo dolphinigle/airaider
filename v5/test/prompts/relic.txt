@@ -1,0 +1,32 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic: a fine old thing that sits in a room or a building and helps the people near it. Kind: furniture.
+First seen as: a rusted box from the drowned chapel.
+Its look: Classical.
+subtype: what kind of furniture it is, from: none (just furniture), Storage, Bed.
+name: what the stock list calls it, two to four plain words naming it as the kind you picked, with its look.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "subtype",
+  "name"
+ ],
+ "properties": {
+  "subtype": {
+   "type": "string",
+   "enum": [
+    "none",
+    "Storage",
+    "Bed"
+   ]
+  },
+  "name": {
+   "type": "string"
+  }
+ }
+}

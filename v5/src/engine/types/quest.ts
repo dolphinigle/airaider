@@ -37,6 +37,23 @@ export interface Quest {
   foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
+  deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
+}
+
+/** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
+export interface QuestDeal {
+  mods: BattleMod[];       // battle mods dealt (about 4); the card holds mods.length of them
+  skills: SkillName[];     // check skills dealt (about 5); the checks take from them in order
+  pairs: ([DamageType, DamageType] | null)[]; // Unknown only: Weak/Resist pairs dealt, null = none
+  place: string;           // a place word
+  atoms: string[];         // two keyword atoms
+}
+
+/** The AI's lines for a run (D-0309), shown beside the engine's lines as the run plays. {m}: the merc who tries a check. */
+export interface RunText {
+  start: string;
+  nodes: { line: string; pass?: string; fail?: string }[];
+  win: string; retreat: string; wipe: string;
 }
 
 /** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
@@ -57,6 +74,7 @@ export interface Run {
   skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
   log: string[];           // the run's lines (text UI log)
   result: RunResult | null;
+  text?: RunText;          // the run call's lines (D-0309); absent = the engine's lines alone
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
 }
 

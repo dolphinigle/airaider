@@ -5,10 +5,12 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { P, choices, newGame, step } from '../engine/index';
-import type { Choice, GameState } from '../engine/types';
+import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick } from './policy';
 import { applySets, bench } from './bench';
 import { eventLine, renderScreen } from './screen';
+import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
+import type { AiOptions } from '../ai/index';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
@@ -17,7 +19,11 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
        cli bench --seeds N --weeks N [--set k=v,k2=v2]   the balance bench: seeds 1..N offline, progress metrics (balance.md §2)
-       any command: --save path (default saves/cli.json)`;
+       cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
+       cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
+       cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
+       any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku (default off: the AI answers after each step)
+                    · --fights full (print every hit; by default a fight prints who falls and its result)`;
 
 function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record<string, string> } {
   const flags: Record<string, string> = {}, rest: string[] = [];
@@ -38,15 +44,22 @@ const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { 
 /** a choice by id, or by its 1-based list number */
 const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.id === key) ?? (/^\d+$/.test(key) ? cs[Number(key) - 1] : undefined);
 
+/** E-0039 playtest: a fight's every hit runs to ~150 lines; by default print only who falls and the result (`--fights full`: every hit). */
+let FULL_FIGHTS = false;
+const BLOW = new Set(['hit', 'heal', 'token']);
+const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
 function apply(s: GameState, c: Choice, print = true): GameState {
   const r = step(s, c.cmd);
-  if (print) { console.log(`> [${c.id}] ${c.label}`); for (const e of r.events) { const l = eventLine(e); if (l) console.log(l); } }
+  if (print) { console.log(`> [${c.id}] ${c.label}`); for (const e of r.events) printEvent(e); }
   else for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
   return r.state;
 }
+/** --ai: the AI answers every waiting request after a step (ui-ai.md "The text UI") */
+let AI: AiOptions | null = null;
+const settled = (s: GameState, print = true): Promise<GameState> => settleAi(s, AI, print ? printEvent : () => undefined);
 
 /** The auto-player plays whole weeks; quiet prints one summary line per week. */
-function autoWeeks(s: GameState, weeks: number, quiet: boolean): GameState {
+async function autoWeeks(s: GameState, weeks: number, quiet: boolean): Promise<GameState> {
   const end = s.week + weeks;
   let picks = 0, guard = 0;
   while (s.week < end || s.phase !== 'plan' || s.screen.name !== 'board') {
@@ -54,7 +67,7 @@ function autoWeeks(s: GameState, weeks: number, quiet: boolean): GameState {
     if (!c) { console.log(`! STUCK: no choice at week ${s.week} ${s.phase}/${s.screen.name}`); break; }
     if (++guard > P.week.maxStepsPerWeek) { console.log(`! STUCK: week ${s.week} did not end after ${guard - 1} picks (${s.phase}/${s.screen.name})`); break; }
     const week = s.week;
-    s = apply(s, c, !quiet); picks++;
+    s = await settled(apply(s, c, !quiet), !quiet); picks++;
     if (s.week !== week) {
       guard = 0;
       const h = s.history.at(-1)!;
@@ -65,13 +78,17 @@ function autoWeeks(s: GameState, weeks: number, quiet: boolean): GameState {
   return s;
 }
 
-function main(): void {
+async function main(): Promise<void> {
   const { cmd, rest, flags } = parseArgs(process.argv.slice(2));
+  FULL_FIGHTS = flags.fights === 'full';
+  // a closed pipe (`| head`) ends the run quietly; the save is written before anything prints
+  process.stdout.on('error', e => { if ((e as NodeJS.ErrnoException).code === 'EPIPE') process.exit(0); throw e; });
+  if (!['bench', 'ailog', 'prompts'].includes(cmd)) AI = aiOptions(flags.ai); // the bench always runs offline (D-0323)
   const path = flags.save ? resolve(process.cwd(), flags.save) : DEFAULT_SAVE;
   let s: GameState;
   switch (cmd) {
     case 'new':
-      s = newGame({ seed: Number(flags.seed ?? 1) });
+      s = await settled(newGame({ seed: Number(flags.seed ?? 1) }));
       save(path, s);
       console.log(`seed ${s.seed}`);
       console.log(renderScreen(s, choices(s)));
@@ -84,7 +101,7 @@ function main(): void {
         const c = (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
           ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
         if (!c) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
-        s = apply(s, c, false);
+        s = await settled(apply(s, c, false));
         save(path, s);
       }
       console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, choices(s)));
@@ -96,23 +113,35 @@ function main(): void {
       for (const key of rest) {
         const c = find(choices(s), key);
         if (!c) { console.log(`! No choice "${key}" now.`); break; }
-        s = apply(s, c);
+        s = await settled(apply(s, c));
       }
       save(path, s);
       console.log(renderScreen(s, choices(s)));
       return;
     case 'auto':
       applySets(flags.set);
-      s = autoWeeks(load(path), Number(flags.weeks ?? 1), flags.quiet !== 'false');
+      s = await autoWeeks(load(path), Number(flags.weeks ?? 1), flags.quiet !== 'false');
       save(path, s);
       console.log(renderScreen(s, choices(s)));
       return;
     case 'bench':
       bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set);
       return;
+    case 'theme': { // D-0303: free text, outside choices (text parity with the GUI's theme box)
+      s = load(path);
+      const [building, ...words] = rest;
+      const r = step(s, { t: 'theme', building: building ?? '', text: words.join(' ') });
+      for (const e of r.events) printEvent(e);
+      s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, choices(s)));
+      return;
+    }
+    case 'ailog': printAiLog(flags); return;
+    case 'prompts': renderPrompts(Number(flags.seed ?? 7)); return;
     default:
       console.log(USAGE);
   }
 }
 
-try { main(); } catch (e) { console.error(String(e instanceof Error ? e.message : e)); process.exit(1); }
+main().catch(e => { console.error(String(e instanceof Error ? e.message : e)); process.exit(1); });

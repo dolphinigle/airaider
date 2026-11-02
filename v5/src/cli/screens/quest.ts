@@ -3,6 +3,7 @@
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
 import { P, checkPreview, goldMult, questGold, starText, targetingOpen } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
+import { metLines } from './roster';
 
 const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -28,12 +29,21 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   return out;
 }
 
+/** The run's next node when it is a check: who takes it and the odds (E-0039 playtest r3: the run showed fight odds only). */
+function nextCheck(s: GameState): string[] {
+  const run = s.quest.run, n = run?.quest.nodes[run.at];
+  if (!run || run.result || n?.kind !== 'check') return [];
+  const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
+  const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
+  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
+}
+
 export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   board: s => {
     const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
     const out = s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest));
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
-    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map(m => m.name).join(', ') || '(empty)'} (${ms.length}/${sel.size}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map(m => m.name).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)));
     return out;
@@ -47,6 +57,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
       `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${t.text}`).join('')}`,
       ...run.log.slice(-8).map(l => '  ' + l),
+      ...nextCheck(s),
     ];
   },
   reward: s => {
@@ -58,6 +69,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       ...run.banked.tickets.map(t => `  Unknown: ${t.text}`),
       ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${run.skillUse[id]?.length ? ` · used ${[...new Set(run.skillUse[id])].join(', ')}` : ''}`),
       ...run.log.map(l => '  · ' + l),
+      ...metLines(s),
     ];
   },
   market: s => {

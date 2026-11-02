@@ -44,11 +44,13 @@ export const P = {
     durableRate: 0.25,       // balance.md: durable goods drawn at 1/4 the basket rate
     durableGoods: ['woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools'], // balance.md / base.md Open details
     // build and upgrade costs (balance.md "Build and upgrade costs"): [WP of materials, gold] by the node's tier T1–T4
+    // E-0039 r2: from T2 up, about 0.6–0.75 × the goods (goods walled 50–80% of blocked weeks while gold piled to 7k–27k;
+    // more gold as well made gold the wall in 50–85%)
     cost: {
-      build: [[2, 25], [5, 120], [20, 400], [60, 1200]],
-      tierStep: [[0, 0], [6, 150], [25, 500], [80, 1600]], // index 1–3: the step to T2 / T3 / T4
-      other: [[1, 15], [3, 60], [10, 200], [30, 600]],      // yield, toggle, special, effectiveness
-      slot: [[1, 10], [2, 40], [6, 120], [15, 300]],        // Job slot, room or cell
+      build: [[2, 25], [4, 120], [12, 400], [36, 1200]],
+      tierStep: [[0, 0], [4, 150], [15, 500], [48, 1600]], // index 1–3: the step to T2 / T3 / T4
+      other: [[1, 15], [2, 60], [6, 200], [18, 600]],       // yield, toggle, special, effectiveness
+      slot: [[1, 10], [1.5, 40], [4, 120], [9, 300]],       // Job slot, room or cell
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
@@ -61,31 +63,33 @@ export const P = {
       Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, Market: 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2,
     } as Record<string, number>,
-    dormRooms: [4, 6, 10, 14, 18], // D-0300 / balance.md: 4 at start, then max by tier 1–4
-    cells: [2, 3, 6, 9, 12], // D-0300 / balance.md: 2 at start, then max by tier 1–4
+    dormRooms: [4, 8, 12, 16, 20], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (E-0039 r1: was 6/10/14/18; hands walled every need)
+    cells: [2, 4, 8, 12, 16], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (E-0039 r1: was 3/6/9/12)
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
   morale: {
     basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
     itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
-    servicePerWp: 0.25,      // balance.md: service points = need building output ÷ 4, added to each served merc's need score
+    servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     foodPenalty: -2,         // balance.md: Food at zero −2 (D-0307)
     dreadFactor: 2,          // balance.md / D-0299: a dread gives 2 × its item tier and draws 2Q (4Q for two, 2/3 of a merc's 6Q)
     roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its captive's Terror)
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
-    forLevel: [0, 0, 0, 1, 1, 1.5, 2, 3, 4, 5, 12, 18, 25, 34, 44, 55, 67, 80, 95, 125, 165],
+    // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
+    // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
+    forLevel: [0, 0, 0, 1, 1, 1.5, 2, 3, 4, 5, 8, 14, 21, 31, 44, 55, 67, 80, 95, 125, 165],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
   prestige: {
-    perBuilding: 2,          // balance.md: each building standing
+    perBuilding: 3,          // balance.md: each building standing (E-0039 r1: was 2)
     perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 8,      // balance.md: a staffed Prestige building holds 8 × its tier
-    buildingPerW: 12,        //   + 12 × Σ worker W × (1 + building mods) ÷ the Job's max slots
-    buildingMax: 160,        // balance.md: a maxed, well-staffed Prestige building ≈ 160 (+ its bonus)
+    buildingPerTier: 10,     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall)
+    buildingPerW: 20,        //   + 20 × Σ worker W × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
+    buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
     bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, gear/relic star ~2)
     research: {              // balance.md "Prestige cost"
@@ -104,18 +108,20 @@ export const P = {
     maxLevel: 20,            // D-0291
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
     xpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848],
-    workXp: 10,              // balance.md: merc XP a week of home work
+    workXp: 10,              // balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
+    workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 20,           // balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
     questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     intXp: 0.01,             // balance.md / D-0298: INT ±1% merc XP a point from 10
-    wagePerW: 2,             // balance.md: wage = round(2 × W(level)) gold a week (a fifth of the merc's bare work at the peg)
+    wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
+    wagePerLevel: 0.03,      // E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
     skillXpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848], // sketch: as merc XP
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
-    skillXpFight: 4,         // sketch: per battle skill per fight
-    skillXpCheck: 5,         // sketch: per check taken
+    skillXpFight: 10,        // sketch: per battle skill per fight (E-0039 r1: was 4; battle skills fell levels behind merc levels)
+    skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
     attrOdds: [[5, 0.1], [6, 1], [7, 5], [8, 14], [9, 19], [10, 21.8], [11, 19], [12, 14], [13, 5], [14, 1], [15, 0.1]] as [number, number][], // D-0298: v4's bell curve
@@ -145,6 +151,8 @@ export const P = {
     relicNoSubtype: 0.2,     // sketch: with the AI off, a relic of a Type with subtypes has none this often (the AI may pick none)
     marketRowPerOutput: 1,   // sketch: the Market wares' floor-star row (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
     marketGoodsQty: 5,       // sketch: units in one goods ware
+    marketGoodsShare: 0.3,   // E-0039 r2 sketch: share of the stall's wares that are goods (was the quest drops' 0.25)
+    marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
   // ------------------------------------------------------------ gear and forging (quests.md Gear, D-0304; balance.md "Tickets, gear, forge")
@@ -158,23 +166,25 @@ export const P = {
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    budgetDifficulty: { easy: 2.5, medium: 3.5, hard: 5 } as Record<string, number>,
+    budgetDifficulty: { easy: 2.5, medium: 4, hard: 5 } as Record<string, number>, // E-0039 r2: medium 3.5 → 4 with its level +1
     budgetLevelCap: 15,
-    budgetPerLevel: 0.04,
+    budgetPerLevel: 0.05,    // E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.15,
     // balance.md: squad size 1 while the best fighter is below Lv 6, 2 at Lv 6–11, 3 from Lv 12 ([from level, size])
-    squadSize: [[1, 1], [6, 2], [12, 3]] as [number, number][],
+    // E-0039 r3: 2 from Lv 4, 3 from Lv 10 (was 6 / 12: one fighter carried every quest and took 5× the home mercs' XP for 8 weeks)
+    squadSize: [[1, 1], [4, 2], [10, 3]] as [number, number][],
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
-    levelOffset: { easy: -1, medium: 0, hard: 2 } as Record<string, number>, // quests.md Open details
+    levelOffset: { easy: -1, medium: 1, hard: 2 } as Record<string, number>, // quests.md Open details (E-0039 r2: medium 0 → +1; easy and medium were near-sure wins)
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goodsBudgetShare: 0.2,   //   each takes 20% of the budget
+    ownGoodsDrop: 0.75,      // E-0039 r2 sketch: a goods bundle is one the base uses or builds with this often (quests.md Open details "Goods drops")
     goodsDiscount: 0.5,      //   counted at 50% (the bundle is worth 40% of the budget at home: the 2× goods discount, D-0305)
     unknownKinds: { recruit: 30, captive: 20, relic: 25, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns
     dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
-    captiveSell: { mult: 1.5, perLevel: 0.15 }, // balance.md: a captive sells at 1.5 × R, × (1 + 0.15(level − 1)) once revealed
+    captiveSell: { mult: 1, perLevel: 0.15 }, // balance.md: a captive sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early captive sold for 4 quests' gold)
     warRoomStarPerTier: 0.15, // balance.md: quest star 1★; each War Room tier step adds about +15% odds for a star (2★, 3★)
     starFoeFactor: 1.1,      // balance.md: g(L) × 1.1^(quest star − 1)
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
@@ -182,6 +192,7 @@ export const P = {
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
     checkBase: 0.5,          // quests.md Open details: pass = 50% + 10%/level over quest level + 1%/attr point, 5–95%
     checkPerLevel: 0.1,
+    checkLevelShare: 0.5,    // E-0039 r2 sketch: a check is set at this share of the quest level (a trained home skill passes about half the time or better)
     checkPerAttr: 0.01,
     checkClamp: [0.05, 0.95],
     checkReward: 0.1,        // quests.md Open details: ±10% of budget as gold
@@ -275,12 +286,21 @@ export const P = {
     modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
     estimateGuessSeconds: 35, // balance.md: a fight lasts about 35 s (the estimate's first guess for time-limited mods)
+    estimateFrontFirst: 0.5, // sketch (E-0039 playtest r3): the share of the estimate that loses the squad's damage front merc first (the sim's targeting) rather than pooling HP; 0.5 tracks the sim for two-merc squads
     estimateSteep: 3.5, estimateMid: 1.4, // sketch, fit to the sim (600 fights): estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill
   },
 
   // ------------------------------------------------------------ AI (stage 6)
   ai: {
-    revealWaitSeconds: 10,   // ui-ai.md Open details sketch
+    revealWaitSeconds: 10,   // ui-ai.md Open details sketch: a reveal waits this long for its AI picks (the GUI)
+    model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
+    effort: 'low',           // D-0124
+    price: [0.1, 0.5],       // D-0124: USD per million input / output tokens (the call log's cost)
+    parallel: 4,             // v4 (D-0322): calls in flight at once from settle; the claude queues cap Sonnet 2, Haiku 3, 4 processes
+    timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
+    styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
+    traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
+    relicDeal: 3,            // sketch: a relic's subtype deal and each picked quality's value deal (D-0299, D-0304)
   },
 };
 

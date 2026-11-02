@@ -20,7 +20,10 @@ export interface RoomState {
 // its occupant (Merc.wants).
 
 /** The AI's theme of a building (D-0303): only these fields change; skill, slots and output never do. */
-export interface BuildingTheme { text: string; title: string; flavor: string; traits: string[]; style: string | null }
+export interface BuildingTheme {
+  text: string; title: string; flavor: string; traits: string[]; style: string | null;
+  deal?: { traits: string[]; styles: string[] }; // D-0303: what the theme call picks from (hashed, never the rng)
+}
 
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
 export interface Want { group: 'Type' | 'Subtype' | 'Skill' | 'Element' | 'Style'; value: string }
@@ -64,7 +67,7 @@ export interface BaseState {
   relicSlots: boolean;     // the one relic-slot upgrade (base.md Open details): opens every building's slot
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
-  flows: Record<string, { made: number; used: number }>; // last week's production and use per good (Stock screen, D-0308)
+  flows: Record<string, { made: number; used: number; drawn?: number }>; // last week's production and use per good (Stock screen, D-0308); drawn: recipes and toggles
   /**
    * Last week's output per building (E × workforce × efficiency, base.md "Work points"; a no-Job building: E alone), set by
    * runHomeWork. Other systems read it through base's buildingOutput(): the Inn's Strangers and the War Room's board quality

@@ -2,8 +2,18 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
-import { P, attr, forgeCost, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { P, attr, forgeCost, freeCells, freeRooms, gearBonus, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
+
+/** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
+export function metLines(s: GameState): string[] {
+  const ro = s.roster;
+  if (!ro.met.length) return [];
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)} · ${m.backstory}`)];
+  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push('  No free Dormitory room: buy a room (dorm) or dismiss a merc (its card) to hire.');
+  if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  No free cell: ${s.base.buildings['Captive Quarters'] ? 'buy a cell (cells)' : 'build the Captive Quarters'} to keep a captive, or sell it (Unknowns).`);
+  return out;
+}
 
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
@@ -43,8 +53,8 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
     out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}`));
-    if (ro.met.length) out.push('Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)} · ${m.backstory}`));
-    if (ro.materials.length) out.push('Materials (forge from a merc card, or sell at the Market):', ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${gearSummary(g)}) · forge ${forgeCost(g)} gold`));
+    out.push(...metLines(s));
+    if (ro.materials.length) out.push(`Materials (forge from a merc card${s.base.buildings.Smithy ? '' : ' once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${gearSummary(g)}) · forge ${forgeCost(g)} gold`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);

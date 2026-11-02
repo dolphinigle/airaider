@@ -1,0 +1,54 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The player themes a building in their mercenary company's base. Building: Farm, making vegetables. Its job: Farmer, working with Nature (plants and weather).
+The player's theme: "a moonlit herb garden kept by monks".
+
+title: what a Farmer here is called under this theme, one to three words naming the worker, fitting the theme.
+flavor: the building card's text, one short sentence on how the place looks under this theme.
+traits: the worker traits that suit this place best, none, one or two, from: Dim, Reckless, Short, Weak, Skinny.
+style: the look a relic here should have, from: Medieval, Gothic, Ancient.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "title",
+  "flavor",
+  "traits",
+  "style"
+ ],
+ "properties": {
+  "title": {
+   "type": "string"
+  },
+  "flavor": {
+   "type": "string"
+  },
+  "traits": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Dim",
+     "Reckless",
+     "Short",
+     "Weak",
+     "Skinny"
+    ]
+   },
+   "minItems": 0,
+   "maxItems": 2
+  },
+  "style": {
+   "type": "string",
+   "enum": [
+    "Medieval",
+    "Gothic",
+    "Ancient"
+   ]
+  }
+ }
+}
