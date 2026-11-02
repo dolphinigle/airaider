@@ -2,6 +2,7 @@
 // Designer, 2026-11-02: keep D-0319's style line ("the previous style instruction is better, revert to it"); the sprites match the splash's quality;
 // every hurt pose tears the clothes (SFW), and only that pose (designer: "the damaged clothes is only for the damaged art"); the work pose needn't be mid-action; sprites face right where they have a choice; "kemono (furry)" only for furry units.
 // Designer, 2026-11-02: dynamic splash poses stay ("the first one where you made wolfkin leap forward for the splash art is amazing"); the splash only has to show the whole body ("my only concern before was the elf not being full body shown"). Heights are set by the game.
+// Designer, 2026-11-02: the splash face is always visible, a rule ("the wolfkin one angle is terrible. it should be a rule"; run 12's leap hid his face behind his raised arms).
 // Designer, 2026-11-02: the splash line no longer ends "with bright light streaks and sparks" (removed at the designer's word).
 export const STYLE = `Style: modern anime cel-shaded illustration with smooth clean digital coloring. Crisp, sharp, clean lineart with controlled line weight. Flat color blocks with hard-edged cel shadows, glossy highlights and a strong rim light on the splash. Vivid saturated colors.`;
 // Designer, 2026-11-02: every splash full body, with fixed heights per race and gender so units compare ("otherwise their heights will feel off").
@@ -22,7 +23,7 @@ const useLine = (furry, v) => v === 'b'
 export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work, variant = process.env.VARIANT ?? 'c' }) => `${useLine(furry, variant)} a full-body splash plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
-Splash (left third): the whole body from head to feet inside the panel, large and filling it; ${splash}.
+Splash (left third): the whole body from head to feet inside the panel, large and filling it, the face fully visible and turned toward the viewer; ${splash}.
 Top row, left to right: 1 idle, full body in three-quarter view facing right, ${idle}; 2 walk, mid-stride walking to the right, one leg forward; 3 attack to the right, ${attack}.
 Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}, clothes torn and scuffed in this pose only (tasteful, safe for work); 5 celebrate, ${cheer}; 6 at their trade, ${work}.
 All six sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.

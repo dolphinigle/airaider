@@ -56,7 +56,7 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 1. **Full body.** Head to feet inside the frame, never cropped.
 2. **Dynamic.** Weight off-center and the body on a diagonal or twisted; never a flat, symmetric front-on stance.
 3. **Clear silhouette.** Limbs and weapon held away from the body; the weapon never hides the face.
-4. **Readable face.** A strong expression that fits the personality.
+4. **Readable face.** In the splash the face is fully visible and turned toward the viewer, a template rule (designer, after run 12's wolfkin leap hid his face: "it should be a rule"); everywhere, a strong expression that fits the personality.
 5. **Appeal from posture and build.** Heavy builds plant wide, lean builds twist and leap.
 6. **Sprites read side-on.** They face right.
 ## Verdict
