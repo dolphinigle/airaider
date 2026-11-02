@@ -7,11 +7,11 @@ import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYP
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick } from '../rng';
 import { skillLevel } from '../roster';
-import { allUnits, err, findUnit, hashPick, info, round1, tally } from '../util';
+import { allUnits, err, findUnit, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotOpen, slotScore, slotWants,
+  activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, buildCost, copyTier, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { needItems, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
@@ -76,6 +76,17 @@ export function projectDims(s: GameState, delta: number): { held: number; dims: 
   const src = prestigeSources(s, projectedPrestigeOutput(s, s.phase === 'plan' ? s.quest.plan.squad : []));
   const held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + delta + 1e-9);
   return { held, dims: dimsAt(s, held) };
+}
+
+/** Needs whose building stands lit but has no worker home this week (the squad's slots idle, D-0320): flagged on End week,
+ *  since one unserved week drops every merc's Morale level at once (E-0039 playtest r4). */
+export function unstaffedNeeds(s: GameState): { need: string; building: string }[] {
+  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
+  return Object.entries(NEED_OF).flatMap(([building, need]) => {
+    const b = s.base.buildings[building];
+    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
+    return b.jobs.some(j => j.workers.some(w => !away.has(w))) ? [] : [{ need, building }];
+  });
 }
 
 /** Every relic slot that is open now: buildings (the global node), rooms and cells (their housing node). */
@@ -153,13 +164,23 @@ const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
   return `${m.name}${j.skill ? ` (${j.skill} ${round1(skillOf(m, b, k))})` : ''} → ${j.name} @ ${b}${away}`;
 };
 
+/**
+ * A unit's work in a Job, in WP a week, as runHomeWork would count it now (D-0302: W × (1 + worker mods) × (1 + building mods,
+ * toggles not counted) × efficiency): the Job board's and Building card's preview. 0 for the Patient and Trainee Jobs (no skill).
+ */
+export function jobOutput(s: GameState, unit: string, building: string, job: number): number {
+  const b = s.base.buildings[building], j = JOBS[building]?.[job], m = findUnit(s, unit);
+  if (!b || !j || !m || j.kind !== 'worker') return 0;
+  return round1(workerW(m, j) * (1 + workerMods(m, j, b)) * (1 + buildingMods(s, b, activeNodes(s, b), 0)) * b.eff);
+}
+
 /** Assign choices for one building's free slots: every eligible unit not already there, best in the Job's skill first (D-0320). */
 function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNodes(s, b)): Choice[] {
   const out: Choice[] = [];
   jobsOf(b.name).forEach((j, k) => {
     if (b.jobs[k]!.workers.length >= activeSlots(act, k)) return;
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id)).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
-      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k } }));
+      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k) } }));
   });
   return out;
 }
@@ -218,14 +239,18 @@ function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
   if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(Math.min(P.base.relicModCap, P.base.relicModPerPoint * score) * 100)}% output`;
   return `score ${round1(score)}: +${round1(score * P.morale.roomRelicPerPoint)} ${slot.kind === 'room' ? 'Morale' : 'Terror'}`;
 }
+/** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
+ *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
+const slotCode = (s: GameState, slot: RelicSlotRef): string =>
+  (slot.kind === 'building' ? `b${buildingNo(s, slot.building)}` : `${slot.kind === 'room' ? 'r' : 'c'}${slot.index + 1}`);
 function relicChoices(s: GameState, slots: RelicSlotRef[]): Choice[] {
   const loose = s.roster.relics.filter(r => !r.slot), place: Choice[] = [], take: Choice[] = [];
   for (const slot of slots) {
     const cur = relicIn(s, slot);
-    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: '', label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
-    if (cur) { const p = projectDims(s, -cur.star); take.push({ id: '', label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
+    for (const r of loose) { const p = projectDims(s, r.star - (cur?.star ?? 0)); place.push({ id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
+    if (cur) { const p = projectDims(s, -cur.star); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
   }
-  return [...numbered(place, 'rel'), ...numbered(take, 'unrel')];
+  return [...place, ...take];
 }
 
 function housingChoices(s: GameState, name: string): Choice[] {

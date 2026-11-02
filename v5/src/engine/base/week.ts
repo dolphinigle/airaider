@@ -76,7 +76,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k)).filter(id => !gone.has(id));
-      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, out / units.length, ev));
+      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp) / units.length, E * b.eff, ev));
       // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
       if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
     });
@@ -108,12 +108,18 @@ function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp
   return made;
 }
 
-/** D-0305: the Doctor's output fills a Patient's oldest injury in WP (2 + its level each, balance.md); a healed merc leaves the Job. */
-function heal(s: GameState, b: BuildingState, id: string, wp: number, ev: GameEvent[]): WorkLine {
+/**
+ * D-0305: healing fills a Patient's oldest injury in WP (2 + its level each, balance.md); a healed merc leaves the Job.
+ * quests.md Open details (Claude's reading, E-0039 r4): a Patient heals P.roster.healPatientShare of an injury a week with no
+ * Doctor, × the Infirmary's mods (tiers, effectiveness, toggles: `mult`); the Doctor adds output × P.roster.healPerDoctorWp
+ * (`wp`, shared by the Patients). At 1.7–2.8 WP a week against 9–12 WP an injury, one fight benched a fighter 5 weeks.
+ */
+function heal(s: GameState, b: BuildingState, id: string, wp: number, mult: number, ev: GameEvent[]): WorkLine {
   const m = s.roster.mercs.find(u => u.id === id);
-  const line: WorkLine = { unit: id, building: b.name, job: 'Patient', wp, made: {}, note: 'patient' };
+  const need0 = m ? P.roster.healWpBase + P.roster.healWpPerLevel * m.level : 0;
+  const line: WorkLine = { unit: id, building: b.name, job: 'Patient', wp: wp + P.roster.healPatientShare * need0 * mult, made: {}, note: 'patient' };
   if (!m) return line;
-  let left = wp;
+  let left = line.wp;
   while (left > EPS && m.injuries.length) {
     const inj = m.injuries[0]!, need = P.roster.healWpBase + P.roster.healWpPerLevel * m.level - inj.wp;
     if (left + EPS >= need) {
@@ -210,7 +216,24 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
   s.base.prestige.held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + EPS);
   applyEff(s);
   const inUse = prestigeInUse(s);
-  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: the newest entries dim` : ''}).` });
+  // name what dims, so a Morale or output drop has its cause on the report (E-0039 playtest r4)
+  const dim = s.base.prestige.entries.filter(e => e.eff < 1 - EPS).map(e => `${e.label} ${Math.round(e.eff * 100)}%`).join(', ');
+  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: dims ${dim}` : ''}).` });
+}
+
+/**
+ * Before home work (prestige.md Open details "When Prestige is counted", Claude's reading, E-0039 r5): a shortfall dims the
+ * week it is counted; if this week's staffing (the projection End week showed) holds more, the dims lift before the work, so
+ * a worker back home restores the base at once (playtest 4: one week away dimmed two weeks). Held itself is still the recount's.
+ */
+export function liftDims(s: GameState, away: string[]): void {
+  const held = s.base.prestige.held;
+  if (prestigeInUse(s) <= held) return;
+  const proj = Math.floor(Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0) + EPS);
+  if (proj <= held) return;
+  s.base.prestige.held = proj;
+  applyEff(s);
+  s.base.prestige.held = held;
 }
 
 // ------------------------------------------------------------ step 4: consumption (needs and dreads)

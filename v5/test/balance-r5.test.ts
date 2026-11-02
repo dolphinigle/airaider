@@ -1,0 +1,74 @@
+// E-0039 round 5 (balance tuner): checks lean on the board's squad and gates are answerable, the stall mod pairs never share a
+// quest, a goods bundle is sized off the medium's budget, the Market stocks the need items' goods from T2, a restaffed
+// Prestige shortfall lifts its dims before home work. quests.md and prestige.md Open details (Claude's readings).
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, P, step } from '../src/engine';
+import type { GameState, Quest } from '../src/engine/types';
+import { clone } from '../src/engine/util';
+import { GOODS } from '../src/engine/data';
+import { autoPick } from '../src/cli/policy';
+import { checkChance, makeBoard, questBudget } from '../src/engine/quest';
+import { boardSquad } from '../src/engine/quest/board';
+import { NEED_OF, liftDims, makeBuilding, needItems } from '../src/engine/base';
+import { applyEff } from '../src/engine/base/rules';
+
+/** Play the auto-player until `week` (plan phase of that week). */
+function played(seed: number, week: number): GameState {
+  let s = newGame({ seed });
+  for (let i = 0; i < 20000 && s.week < week; i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
+  return s;
+}
+function boards(s: GameState, n: number): Quest[][] {
+  return Array.from({ length: n }, (_, i) => { const x = clone(s); x.rng = newGame({ seed: 500 + i }).rng; return makeBoard(x); });
+}
+
+describe('E-0039 r5: checks', () => {
+  const s = played(3, 30);
+  const qs = boards(s, 30).flat();
+  const best = (q: Quest, skill: string): number => Math.max(...boardSquad(s, q.size).map(m => checkChance(m, skill as never, q.level)));
+
+  it('most checks ask a skill the board\'s squad passes better than a merc without it; every gate is one it passes at gateMinChance', () => {
+    const checks = qs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
+    const none = (q: Quest): number => Math.max(P.quest.checkClamp[0]!, P.quest.checkBase - P.quest.checkPerLevel * P.quest.checkLevelShare * q.level);
+    const squadOnes = checks.filter(({ q, n }) => best(q, n.skill) > none(q) + 1e-9).length;
+    expect(squadOnes / checks.length).toBeGreaterThan(0.6);
+    for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
+  });
+
+  it('the stall pairs and Swarm / Single target never share a quest', () => {
+    for (const q of qs) for (const [a, b] of P.quest.modApart) expect(q.mods.includes(a as never) && q.mods.includes(b as never)).toBe(false);
+  });
+
+  it('a goods bundle is at most the goods share of the medium\'s budget, whatever the difficulty', () => {
+    for (const q of qs) for (const n of q.nodes) if (n.drop?.kind === 'goods' && !q.targeted)
+      expect(n.drop.value).toBeLessThanOrEqual(P.quest.goodsBudgetShare * questBudget(q.size, 'medium', q.level, q.star) + 0.5); // the value is rounded
+  });
+});
+
+describe('E-0039 r5: the Market stocks the need items\' goods from its tier 2', () => {
+  it('a T2 Market stocks the tier-2 goods of the built need buildings\' items', async () => {
+    const { restockMarket } = await import('../src/engine/roster');
+    const s = newGame({ seed: 4 });
+    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 10);
+    const want = needItems(NEED_OF['Mess Hall']!).filter(i => i.tier === 2).flatMap(i => i.goods).filter(g => GOODS[g]?.tier === 2);
+    expect(want.length).toBeGreaterThan(0);
+    s.base.buildings.Market!.tier = 2;
+    const t2 = restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
+    for (const g of want) expect(t2).toContain(g);
+  });
+});
+
+describe('E-0039 r5: a restaffed Prestige shortfall lifts its dims before home work', () => {
+  it('with held forced to 0 and the base staffed, liftDims raises the efficiencies from the projection; held stays', () => {
+    const s = played(2, 12);
+    expect(Object.values(s.base.prestige.sources).some(v => v > 0)).toBe(true);
+    s.base.prestige.held = 0;
+    applyEff(s);
+    const dimmed = s.base.prestige.entries.map(e => e.eff);
+    expect(dimmed.some(e => e < 1)).toBe(true);
+    liftDims(s, []);
+    expect(s.base.prestige.held).toBe(0);
+    expect(s.base.prestige.entries.some((e, i) => e.eff > dimmed[i]! + 1e-9)).toBe(true);
+  });
+});

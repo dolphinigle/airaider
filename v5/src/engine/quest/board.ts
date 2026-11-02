@@ -4,24 +4,29 @@
 
 import { P, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family } from '../data';
-import type { CheckOutcome, Difficulty, Drop, GameState, Quest, QuestNode, TicketKind } from '../types';
+import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
+import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
 import { newTicket, skillLevel, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
+import { checkChance } from './run';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
 export const TICKET_KINDS: TicketKind[] = ['recruit', 'captive', 'relic', 'material'];
 export type TargetKind = 'gold' | TicketKind | 'goods';
 export const TARGET_KINDS: TargetKind[] = ['gold', ...TICKET_KINDS, 'goods'];
 
-/** Squad size by the game's progress, 1 → 2 → 3 (D-0293; balance.md: off the best fighter's level), never above the roster. */
+/**
+ * Squad size by the game's progress, 1 → 2 → 3 (D-0293), never above the roster. balance.md (E-0039 r4): size n once the
+ * n-th best fighter (merc level, battle skill held) reaches its row's level, so a step comes when the extra fighter can
+ * fight (r3: off the top merc's level, squad 3 came with a third fighter at Lv 2–5 and the board's foes tripled).
+ */
 export function squadSize(s: GameState): 1 | 2 | 3 {
-  const best = s.roster.mercs.filter(m => m.battle.length).reduce((a, m) => Math.max(a, m.level), 1);
+  const lv = s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
   let size = 1;
-  for (const [level, n] of P.quest.squadSize) if (best >= level) size = n;
+  for (const [level, n] of P.quest.squadSize) if ((lv[n - 1] ?? (n === 1 ? 1 : 0)) >= level) size = n;
   return Math.max(1, Math.min(3, size, s.roster.mercs.length)) as 1 | 2 | 3;
 }
 
@@ -35,13 +40,29 @@ export function questBudget(size: number, difficulty: Difficulty, level: number,
   return Math.round(wp * P.base.wpToGold);
 }
 
+/** The board's own squad of a card's size: the strongest by Power, then level (quests.md Open details). */
+export const boardSquad = (s: GameState, size: number): Merc[] =>
+  [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
+
+/**
+ * quests.md Open details "Check skills" (Claude's reading, E-0039 r5): the check-skill deal leads with the P.quest.checkSquadDeal
+ * work skills the board's squad passes best at the quest's level, then random ones; `best` is that squad's odds per skill.
+ */
+function checkDeal(s: GameState, squad: Merc[], level: number): { squadPart: SkillName[]; rest: SkillName[]; best: (k: SkillName) => number } {
+  const best = (k: SkillName): number => Math.max(0, ...squad.map(m => checkChance(m, k, level)));
+  const ranked = shuffle(s.rng, WORK_SKILLS).sort((a, b) => best(b) - best(a)); // ties fall in random order
+  const squadPart = ranked.slice(0, P.quest.checkSquadDeal);
+  const rest = shuffle(s.rng, ranked.slice(P.quest.checkSquadDeal)).slice(0, Math.max(0, P.quest.checkSkillDeal - squadPart.length));
+  return { squadPart, rest, best };
+}
+
 /**
  * quests.md Open details: the mean fighting level of the strongest squad of the card's size (by Power, then level). A merc's
  * fighting level is its best battle skill's effective level (trained, gear decimals in; D-0298, D-0304), else its level:
  * merc levels also grow from home work, battle skills only from fights, so the foes follow what the squad fights with.
  */
 export function squadLevel(s: GameState, size: number): number {
-  const top = [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
+  const top = boardSquad(s, size);
   const fightLevel = (m: (typeof top)[number]): number => (m.battle.length ? Math.max(1, ...m.battle.map(b => skillLevel(m, b.skill))) : m.level);
   return top.length ? Math.round(top.reduce((a, m) => a + fightLevel(m), 0) / top.length) : 1;
 }
@@ -87,7 +108,8 @@ function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Dro
 
 /** A plain goods drop (balance.md): P.quest.goodsBudgetShare of the budget, counted at the discount; whole units; null if none fit. */
 function goodsDrop(s: GameState, q: Quest, left: number, goods: string[]): Drop | null {
-  const share = Math.min(left, P.quest.goodsBudgetShare * q.budget);
+  // E-0039 r5: sized off the medium's budget at the quest's level, so a hard's extra drop is not three times the bulk goods
+  const share = Math.min(left, P.quest.goodsBudgetShare * questBudget(q.size, 'medium', q.level, q.star));
   const fits = goods.filter(g => Math.floor(share / (unitGold(g) * P.quest.goodsDiscount)) >= 1);
   if (!fits.length) return null;
   // E-0039 r2 (quests.md Open details "Goods drops"): most bundles are goods the base uses or builds with
@@ -117,7 +139,7 @@ function dropKind(s: GameState, tilt: TargetKind[]): TargetKind {
 }
 
 /** One quest's skeleton: level, star, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
-function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, starP: number): Quest {
+function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, starP: number, squad: Merc[]): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel + (q.levelOffset[difficulty] ?? 0));
   const star = 1 + (chance(r, starP) ? 1 + (chance(r, starP) ? 1 : 0) : 0);
@@ -133,30 +155,34 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   } else ({ weak, resist } = FAMILY_TYPES[family]);
   const immune = difficulty === 'hard' && resist !== null && chance(r, q.immuneChance); // D-0310: rare, hard quests
   // D-0295, D-0310: battle mods picked from a deal of about 4; the boss is in every last fight, so it is not dealt;
-  // Swarm and Single target never share a quest (they set the foe count).
+  // the pairs in P.quest.modApart never share a quest (Swarm / Single target set the foe count; r5: the stall pairs).
   const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss')).slice(0, q.modDeal);
   const mods: BattleMod[] = [];
+  const apart = (a: string, b: string): boolean => q.modApart.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
   for (const m of deal) {
     if (mods.length >= (q.modsPerQuest[difficulty] ?? 1)) break;
-    if ((m === 'Swarm' && mods.includes('Single target')) || (m === 'Single target' && mods.includes('Swarm'))) continue;
+    if (mods.some(x => apart(x, m))) continue;
     mods.push(m);
   }
   // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights
-  const len = q.length[difficulty]!, skills = shuffle(r, WORK_SKILLS).slice(0, q.checkSkillDeal);
+  const len = q.length[difficulty]!, cd = checkDeal(s, squad, level), skills = [...cd.squadPart, ...cd.rest];
+  let si = 0, ri = 0; // each check: a squad skill (checkSquadSkill), else a random one from the deal (quests.md Open details)
+  const nextSkill = (): SkillName => (cd.rest.length && (si >= cd.squadPart.length || !chance(r, q.checkSquadSkill)) ? cd.rest[ri++ % cd.rest.length]! : cd.squadPart[si++ % cd.squadPart.length]!);
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
   shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < len.checks) after[g]!++; });
   if (len.checks > gaps) after[gaps - 1]! += len.checks - gaps;
   const budget = questBudget(size, difficulty, level, star);
   const nodes: QuestNode[] = [];
-  let checks = 0;
   for (let i = 0; i < len.fights; i++) {
     const foes = mods.includes('Swarm') ? P.fight.swarmFoes : mods.includes('Single target') ? 1 : int(r, q.foeCount[0]!, q.foeCount[1]!);
     nodes.push({ kind: 'fight', foes, boss: i === len.fights - 1, gold: 0, drop: null });
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) {
-      const amount = Math.round(budget * q.checkReward);
-      // quests.md Open details: pass grows the reward, fail shrinks it, or on medium and hard, rarely, fails the quest
-      const fail: CheckOutcome = difficulty !== 'easy' && chance(r, q.checkFailChance) ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount };
-      nodes.push({ kind: 'check', skill: skills[checks++ % skills.length]!, pass: { kind: 'grow', amount }, fail, drop: null });
+      const amount = Math.round(budget * q.checkReward), skill = nextSkill();
+      // quests.md Open details: pass grows the reward, fail shrinks it, or on medium and hard, rarely, fails the quest; r5: only
+      // a check the board's squad passes at least gateMinChance (D-0305: a check that can fail the quest is answerable)
+      const gate = difficulty !== 'easy' && chance(r, q.checkFailChance) && cd.best(skill) >= q.gateMinChance;
+      const fail: CheckOutcome = gate ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount };
+      nodes.push({ kind: 'check', skill, pass: { kind: 'grow', amount }, fail, drop: null });
     }
   }
   const quest: Quest = {
@@ -220,8 +246,8 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
  * strongest squad of the card's size), War Room output (the star) and the target as it stands now.
  */
 export function makeBoard(s: GameState): Quest[] {
-  const size = squadSize(s), level = squadLevel(s, size), starP = starOdds(s);
-  const board = DIFFS.map(d => makeQuest(s, d, size, level, starP));
+  const size = squadSize(s), level = squadLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
+  const board = DIFFS.map(d => makeQuest(s, d, size, level, starP, squad));
   const wanted = wantedDrop(s, board);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
   for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);

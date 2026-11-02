@@ -21,19 +21,24 @@ export function goldMult(mercs: Merc[]): number {
 }
 
 /**
- * quests.md Open details "Check odds": 50% + 10% a level of effective skill over the check's level (signed) + 1% a point of
- * the skill's attribute over 10, clamped 5–95%. The check's level is P.quest.checkLevelShare × the quest level (E-0039 r2:
- * home skills grow slower than the fighting level the board follows, so checks at the full quest level nearly always failed).
+ * quests.md Open details "Check odds" (Claude's reading, E-0039 r4, ruling a): the skill's stars count. pass = checkBase +
+ * checkPerStar × the skill's star (0 if not held) + checkPerLevel × (effective level − checkLevelShare × quest level) + 1% a
+ * point of the skill's attribute over 10, clamped 5–95%. A specialist (3★, trained to the quest level) passes about half the
+ * time or better; a merc without the skill rarely (E-0039 r3: 9–47% whatever the stars, a flat tax).
  */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number): number {
-  const q = P.quest, a = isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10;
-  return clamp(q.checkBase + q.checkPerLevel * (skillLevel(m, skill) - q.checkLevelShare * questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
+  const q = P.quest, a = isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10, star = m.skills[skill]?.star ?? 0;
+  return clamp(q.checkBase + q.checkPerStar * star + q.checkPerLevel * (skillLevel(m, skill) - q.checkLevelShare * questLevel) + q.checkPerAttr * (a - 10), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
-/** D-0305, D-0308: the engine sends the squad's best merc for a check: highest effective level, then attribute, then squad order. */
+/**
+ * D-0305, D-0308: the engine sends the squad's best merc for a check: the best odds (checkChance before the clamp, which ranks
+ * the same at any quest level: stars, effective level, attribute), then squad order.
+ */
 export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
-  const a = (m: Merc): number => (isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 0);
-  return mercs.reduce<Merc | undefined>((best, m) => (!best || skillLevel(m, skill) > skillLevel(best, skill) || (skillLevel(m, skill) === skillLevel(best, skill) && a(m) > a(best)) ? m : best), undefined);
+  const q = P.quest, a = (m: Merc): number => (isWorkSkill(skill) ? attr(m, SKILL_ATTR[skill]) : 10);
+  const score = (m: Merc): number => q.checkPerStar * (m.skills[skill]?.star ?? 0) + q.checkPerLevel * skillLevel(m, skill) + q.checkPerAttr * a(m);
+  return mercs.reduce<Merc | undefined>((best, m) => (!best || score(m) > score(best) + 1e-9 ? m : best), undefined);
 }
 
 export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
@@ -62,17 +67,20 @@ function bankDrop(run: Run, d: Drop | null, ev: GameEvent[]): void {
   ev.push({ t: 'drop', drop: d, text });
 }
 
-/** A check's "reward shrinks" (D-0305): the cut comes off the gold still on the line (later fights, last first), then the banked gold. */
+/**
+ * A check's "reward shrinks" (D-0305): the cut comes off the banked gold first, then the gold still on the line (later fights,
+ * last first). E-0039 r4: line first made a check just before a Retreat free.
+ */
 function shrink(run: Run, amount: number): number {
   let left = amount;
+  const cut = Math.min(run.banked.gold, left);
+  run.banked.gold -= cut; left -= cut;
   for (let i = run.quest.nodes.length - 1; i >= run.at && left > 0; i--) {
     const n = run.quest.nodes[i]!;
     if (n.kind !== 'fight') continue;
-    const cut = Math.min(n.gold, left);
-    n.gold -= cut; left -= cut;
+    const c = Math.min(n.gold, left);
+    n.gold -= c; left -= c;
   }
-  const cut = Math.min(run.banked.gold, left);
-  run.banked.gold -= cut; left -= cut;
   return amount - left;
 }
 
@@ -141,10 +149,9 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
-  if ((run.result as Run['result']) === 'wipe') { // quests.md Open details (v4): a wipe keeps 20% of the banked gold; drops found are lost
-    run.banked = { gold: Math.floor(run.banked.gold * P.quest.wipeKeep), goods: {}, tickets: [] };
-    run.log.push('The squad is wiped out.');
-  }
+  // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops, like a Retreat; the
+  // injuries are the price (v4's 20% gold and lost drops made one bad fight cost the whole week)
+  if ((run.result as Run['result']) === 'wipe') run.log.push('The squad is wiped out.');
   if (run.result) endLine(run, ev);
 }
 

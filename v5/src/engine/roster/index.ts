@@ -12,16 +12,16 @@
 import { P, levelRow, workW } from '../params';
 import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, MARKS, MOODS,
+  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
   PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_SUBTYPES, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   WORK_SKILLS, isBattleSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
 } from '../data';
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine,
 } from '../types';
-import { allUnits, err, findUnit, newId, round1, tally } from '../util';
+import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
 import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, recruitRequest, relicDeal, relicName, relicRequest, starText, styleDeal, ticketLine } from '../text';
-import { buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, ownGoods } from '../base';
+import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], captives: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -419,6 +419,18 @@ export function restockMarket(s: GameState): Ware[] {
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ticketWare = (t: Ticket): Ware => ({ id: newId(s, 'w'), kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(q.marketMarkup * ticketValue(t)), sold: false });
   const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'))];
+  // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
+  // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
+  // (r3: gold piled to 1,290 while every build waited on wood the stall never offered)
+  const mt = s.base.buildings.Market?.tier ?? 1, qty = P.roster.marketStandingQty[Math.min(P.roster.marketStandingQty.length, mt) - 1]!;
+  // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
+  // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
+  const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= P.roster.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
+  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
+  for (const g of standing) {
+    const value = qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold;
+    out.push({ id: newId(s, 'w'), kind: 'goods', ticket: null, good: g, qty, price: Math.round(q.marketMarkup * value), sold: false });
+  }
   for (let i = 0; i < P.start.marketWares; i++) {
     if (goods.length && chance(r, P.roster.marketGoodsShare)) {
       const g = pick(r, mine.length && chance(r, P.roster.marketOwnGoods) ? mine : goods), qty = P.roster.marketGoodsQty;
@@ -588,26 +600,27 @@ export function rosterChoices(s: GameState): Choice[] {
     const m = findUnit(s, s.screen.id ?? '');
     if (m) {
       if (canLevelUp(m)) out.push({ id: 'lv', label: `Level up to ${m.level + 1}`, group: 'level', cmd: { t: 'levelUp', unit: m.id } });
-      m.gear.locker.forEach((g, i) => {
+      m.gear.locker.forEach(g => { // ids from the piece's own id: chains never slide (E-0039 playtest r4)
         if (g.id === m.gear.worn) return;
-        out.push({ id: `wear${i + 1}`, label: `Wear ${g.name} (${gearSummary(g)})`, group: 'gear', cmd: { t: 'wear', unit: m.id, gear: g.id } });
-        out.push({ id: `scrap${i + 1}`, label: `Scrap the spare ${g.name}`, group: 'gear', cmd: { t: 'scrap', unit: m.id, gear: g.id } });
+        out.push({ id: `wear${idNum(g.id)}`, label: `Wear ${g.name} (${gearSummary(g)})`, group: 'gear', cmd: { t: 'wear', unit: m.id, gear: g.id } });
+        out.push({ id: `scrap${idNum(g.id)}`, label: `Scrap the spare ${g.name}`, group: 'gear', cmd: { t: 'scrap', unit: m.id, gear: g.id } });
       });
-      ro.materials.forEach((g, i) => {
-        if (canForge(s, g, m)) out.push({ id: `forge${i + 1}`, label: `Forge ${g.name} ${starText(g.star)} onto ${m.name} (${forgeCost(g)} gold)`, group: 'gear', cmd: { t: 'forge', material: g.id, unit: m.id }, preview: { cost: forgeCost(g), odds: P.gear.forgeOdds } });
+      ro.materials.forEach(g => {
+        if (canForge(s, g, m)) out.push({ id: `forge${idNum(g.id)}`, label: `Forge ${g.name} ${starText(g.star)} (${gearSummary(g)}) onto ${m.name} (${forgeCost(g)} gold)`, group: 'gear', cmd: { t: 'forge', material: g.id, unit: m.id }, preview: { cost: forgeCost(g), odds: P.gear.forgeOdds } });
       });
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
   }
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
-    ro.tickets.forEach((t, i) => out.push({ id: `rv${i + 1}`, label: `${KIND_VERB[t.kind]}: ${t.text}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level } }));
+    // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
+    ro.tickets.forEach(t => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${t.text}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level } }));
     if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
-    ro.met.forEach((m, i) => {
-      const who = `${m.name} ${starText(m.star)} (${unitSummary(m)})`;
-      if (!m.captive && freeRooms(s) > 0) out.push({ id: `hire${i + 1}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
-      if (m.captive && freeCells(s) > 0) out.push({ id: `keep${i + 1}`, label: `Keep ${who}`, group: 'met', cmd: { t: 'keep', unit: m.id } });
-      out.push({ id: `pass${i + 1}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
+    ro.met.forEach(m => {
+      const who = `${m.name} ${starText(m.star)} (${unitSummary(m)})`, n = idNum(m.id);
+      if (!m.captive && freeRooms(s) > 0) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
+      if (m.captive && freeCells(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who}`, group: 'met', cmd: { t: 'keep', unit: m.id } });
+      out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
   }
   return out;

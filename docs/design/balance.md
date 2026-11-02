@@ -30,9 +30,9 @@ Every number here is a starting sketch for `v5/src/engine/params.ts`; tests move
 - **Walls:** a merc is **Morale-walled** if its XP is full and Morale is short of the next level; **XP-short** if Morale allows and XP isn't full. The wanted purchase is **Prestige-, gold- or goods-walled** by the currency that stops it (a missing material counts as goods).
 - **Piles:** gold above 20 weeks of wages, or stock above 20 weeks of use, while the auto-player buys nothing with it that week.
 
-**In step (principle 4)** over a rolling 20-week window: the Morale-walled share of mercs averages 10–40%; no single currency (Prestige, gold, goods) is the wall in more than 60% of the window's blocked weeks; no merc is Morale-walled more than 12 weeks running.
+**In step (principle 4)** over a rolling 20-week window: the Morale-walled share of mercs averages 10–40%; no single currency (Prestige, gold, goods) is the wall in more than 60% of the window's blocked weeks. Quest XP must not outrun Morale so far that the fighters sit walled most of the game: the fighters' (mercs with a battle skill) Morale-walled share stays under half on every seed. XP banks while Morale is short, by design (D-0308), so a single merc's walled run is not a line. Claude's reading (E-0039 round 4; replaces "no merc walled more than 12 weeks running").
 
-**Pass lines for the bench** (D-0323's exit check, plus these sketches): no 3 no-progress weeks in a row; under 1 week in 10 without progress; no big drought over 8 weeks; gap to the next goal under 4 weeks in 80% of weeks; growth keeps going to week 240 on every seed (the 30-week count of big events falls but stays above 0); no pile lasting over 10 weeks.
+**Pass lines for the bench** (D-0323's exit check, plus these sketches): no 3 no-progress weeks in a row; under 1 week in 10 without progress; no big drought over 8 weeks; gap to the next goal under 4 weeks in 80% of weeks **1–120** (after that principle 5, growth slows, rules, and only the no-progress lines apply); fighters Morale-walled under half the game on every seed; growth keeps going to week 240 on every seed (the 30-week count of big events falls but stays above 0); no pile lasting over 10 weeks. Claude's reading (E-0039 round 4: late goals are tier-4 steps that take weeks by design). The goods gap's income is what the base makes, buys and finds; goods the Market's stall stocks are also gold away (the goal's gold plus the shortfall at the stall's price, at the gold income), and the nearer of the two counts (E-0039 round 5: the auto-player now saves gold for such a goal and buys the goods).
 
 ## 3. Starting numbers
 
@@ -141,18 +141,19 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 
 ### Quests (D-0305, D-0321)
 
-**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 5) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–5 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level). Per goer at 1★, in gold:
+**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 6) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–6 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level; round 4: hard 5 → 6 as it moved to the medium's level, so its odds, about 54% against 76%, are worth taking). Per goer at 1★, in gold:
 
 | Quest level | 1 | 3 | 5 | 7 | 9 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Easy | 25 | 47 | 72 | 101 | 133 | 188 | 229 | 258 | 273 | 288 |
 | Medium | 40 | 75 | 115 | 161 | 213 | 301 | 366 | 413 | 437 | 460 |
-| Hard | 50 | 94 | 144 | 202 | 266 | 376 | 458 | 516 | 546 | 575 |
+| Hard | 60 | 113 | 173 | 242 | 319 | 451 | 550 | 619 | 655 | 690 |
 
-- **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the budget, counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). The rest are Unknowns: recruit 30%, captive 20%, relic 25%, material 25%. Floor 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
-- **Squad size:** 1 while the best fighter is below Lv 4; 2 at Lv 4–9; 3 from Lv 10 (E-0039 round 3: at 6 / 12 one fighter carried every quest for about 8 weeks and took 5× the home mercs' XP).
-- **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, gear decimals in), not its merc level: easy at it − 1, medium + 1, hard + 2 (quests.md Open details; E-0039, round 2 raised medium from + 0: easy and medium were near-sure wins).
-- **Checks:** pass = 50% + 10% a skill level over half the quest level + 1% an attribute point over 10, clamped 5–95% (E-0039 round 2: against the full quest level a trained home skill passed 5–14%).
+- **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the medium's budget at the quest's level (round 5: of its own budget, hard's bulk goods ate its gold), counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). The rest are Unknowns: recruit 30%, captive 20%, relic 25%, material 25%. Floor 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
+- **Squad size:** 2 once the second-best fighter reaches Lv 2, 3 once the third-best reaches Lv 6 (E-0039 round 4: off the top fighter's level, Lv 4 / 10 in round 3, squad 3 came with a third fighter at Lv 2–5).
+- **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, gear decimals in), not its merc level: easy at it − 1, medium and hard at it; hard is 4 fights with 2 battle mods, never Regenerating with Single target or Evasive (round 5: those stall pairs set hard at 0% or ~100% by its mods more than its level; quests.md Open details). Measured on the auto-player's squads (E-0039 round 4, `calib.ts`): easy wins about 93%, medium 76%, hard 54% (at round 3's + 1 / + 2: 59% and 15%).
+- **Checks:** pass = 15% + 12% a star of the skill (0 if not held) + 3% a skill level over half the quest level + 1% an attribute point over 10, clamped 5–95%: a 3★ specialist at the quest level about 60–75%, 1★ trained about 40%, a fighter's untrained 2★ skill 20–35%, no skill 5–10% (E-0039 round 4, ruling a; round 5: at 5% a level over ¾ a fighter's held skill read 5% at quest Lv 10). The check-skill deal leads with the 3 skills the board's squad passes best; each check takes one of them 70% of the time, else a random one; a check fails the quest only if that squad passes it 30% or more (round 5: about 3 in 4 checks asked a skill nobody in the squad held). A failed check's cut comes off the banked gold first.
+- **Wipe:** keeps what was banked, like a Retreat (E-0039 round 4, ruling c; was 20% of the gold).
 - **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step about +15% for a star).
 
 **Unknown value** R(★, L) = 20 gold × 1.6 a half star above 1★ × (1 + 0.15 × (L − 1)):
@@ -164,7 +165,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 | 20 | 77 | 123 | 197 | 315 | 505 | 807 | 1,292 | 2,067 | 3,307 |
 
 - **Sell floor:** an Unknown sells at R of its floor star; a revealed relic or material at R of its star and level; a captive (Unknown or revealed) at R, × (1 + 0.15 × (captive level − 1)) once revealed (E-0039 round 3: at 1.5 × R an early captive sold for about four quests' gold).
-- **Market:** buys at 2 × value, Unknowns and goods alike (a T1 unit 20 gold, a T4 unit 160); about 7 wares a week plus one plain 1★ recruit Stranger. About 30% of the wares are 5-unit goods bundles, three in four of them a good the base uses or builds with (its served goods and the build materials up to its next tier step); quest goods drops lean the same way (E-0039 round 2: gold piled while the base waited on wood, and the Market showed a given good about once in 30 weeks).
+- **Market:** buys at 2 × value, Unknowns and goods alike (a T1 unit 20 gold, a T4 unit 160); about 7 wares a week plus one plain 1★ recruit Stranger, and always every tier-1 good (wood first), the build materials up to its tier and, from Market T2, the goods of the built need buildings' items up to its tier, in bundles of 5 / 8 / 12 / 16 units by Market tier (E-0039 round 4, ruling e; round 5: gold buys Morale without a production chain). About 30% of the wares are 5-unit goods bundles, three in four of them a good the base uses or builds with (its served goods and the build materials up to its next tier step); quest goods drops lean the same way (E-0039 round 2: gold piled while the base waited on wood, and the Market showed a given good about once in 30 weeks).
 
 ### Foes by quest level (D-0297, D-0315)
 
@@ -178,6 +179,8 @@ Bare merc at level L (CON 10): HP 100 × 1.2^(L−1); base damage 10 × 1.2^(L�
 
 A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss takes two shares. Each foe hits on a 3-second timer (boss 4 s): hit = its share of damage/s × timer. Aim: a fight lasts about 35 s and a medium quest costs a typical squad about a third of its HP before answers. The bench tunes this table first.
 
+**The estimate** (the board's odds and the auto-player's) is calibrated against the sim (E-0039 round 4, `calib.ts` on real auto-player squads, about 22,000 fights), `P.fight.estimateCal` = [fight length, foe damage a second], sim ÷ the raw estimate: by squad size 1 / 2 / 3: [1.18, 0.85] / [1.22, 0.80] / [1.16, 0.64]; then × each battle mod: Swarm [1, 1.09], Single target [0.93, 1.29], Evasive [1.06, 1.17], Thorns [0.97, 1.26], Regenerating [1.09, 0.89]. Win chance = 1 / (1 + (ratio ÷ 1.5)^−3); a quest carries 1.3 × each fight's HP loss to the next. Refit with `calib.ts` whenever the foes, abilities or mods change.
+
 ### Tickets, gear, forge (D-0289, D-0300, D-0304)
 
 - **Inn:** 1 recruit Stranger per staffed week. Floor-star row = 1 + Inn tier step count + running Inn toggles (v4's rows, % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★): I 90/8/2 · II 82/12/5/1 · III 74/15/7/3/1 · IV 66/17/9/5/2/1 · V 58/19/11/6/4/1.5/0.5 · VI 50/21/13/8/5/2/1 · VII 43/22/14/10/6/3.5/1.5. Never a 5★ floor.
@@ -187,7 +190,7 @@ A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss t
 
 ### Injuries, healing, captives (D-0299, D-0305)
 
-- **Healing:** one injury needs 2 + the merc's level WP of Doctor output; Patients (max 2) split the Doctor's output.
+- **Healing:** one injury needs 2 + the merc's level WP. A Patient heals 0.4 of an injury a week with no Doctor (round 5, was 0.2); the Doctor adds 2.5 × the Infirmary's output, split by the Patients (max 2); the Infirmary's mods (tiers, effectiveness, toggles) scale both (E-0039 round 4, ruling d: at 1 × output, 1.7–2.8 WP a week against 9–12 an injury). A Lv 10 fighter's injury heals in about 1–2 weeks with a Lv 5–10 Doctor, about 2–3 with none.
 - **Captives:** no wage; their only upkeep is the dread baskets (4Q); Terror needs the Morale table. Captive Unknowns are 20% of Unknown drops.
 
 ### Starting state (D-0309)

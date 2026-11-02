@@ -5,8 +5,10 @@
 import { P, choices, newGame, step, xpToNext } from '../engine/index';
 import type { GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
-import { HABITS, autoPick, goldReserve, wantedGoal } from './policy';
+import { HABITS, autoPick, goldReserve, goodsShortWp, stallGoldPerWp, wantedGoal } from './policy';
 
+/** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
+const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
 const BIG: TallyKey[] = ['hire', 'keep', 'levelUp', 'build', 'upgrade', 'research'];
 const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge'];
 
@@ -46,11 +48,15 @@ interface WeekSeen {
   moraleWalled: number;    // mercs with full XP whose Morale is short of the next level
   xpShort: number;         // mercs whose Morale allows the next level, XP not full
   walledIds: string[];
+  fightersWalled: number;  // share of the fighters (mercs with a battle skill) Morale-walled
+  week: number;
   stockWp: number;         // stock worth in WP
   usedWp: number;          // goods used this week, in WP
-  made: Record<string, number>; // units made this week, by good (the goods gap's income)
+  made: Record<string, number>; // units made, bought or dropped this week, by good (the goods gap's income)
   progress: boolean;
   big: number;
+  checks: number[];        // each check taken this week: its odds (passed or not, below)
+  passed: number;          // checks passed
   errors: number;
 }
 
@@ -69,8 +75,9 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
   const last = seen.slice(-4), n = Math.max(1, last.length);
   const gaps: [string, number][] = [];
   const wages = s.roster.mercs.length ? last.reduce((a, w) => a + w.log.wages, 0) / n : 0;
+  const inc = last.reduce((a, w) => a + w.goldIn, 0) / n - wages;
   if (g.short.includes('gold')) {
-    const need = g.gold - (s.gold - goldReserve(s)), inc = last.reduce((a, w) => a + w.goldIn, 0) / n - wages;
+    const need = g.gold - (s.gold - goldReserve(s));
     gaps.push(['gold', need <= 0 ? 0 : inc > 0 ? need / inc : Infinity]);
   }
   if (g.short.includes('Prestige')) {
@@ -84,7 +91,12 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
     const have = g.materials.reduce((a, m) => a + (s.stock[m] ?? 0) * wpOf(m), 0), need = g.wp - have;
     // balance.md §2: income averaged over the last 4 weeks (lowest-stock-first makes a given good only some weeks)
     const made = last.reduce((a, w) => a + g.materials.reduce((b, m) => b + (w.made[m] ?? 0) * wpOf(m), 0), 0) / n;
-    gaps.push(['goods', need <= 0 ? 0 : made > 0 ? need / made : Infinity]);
+    const madeGap = need <= 0 ? 0 : made > 0 ? need / made : Infinity;
+    // E-0039 r5: goods the stall stocks are gold away: the goal's gold plus the shortfall at the stall's price, at the gold income
+    const gpw = stallGoldPerWp(s, g.materials);
+    const buy = gpw == null ? Infinity : Math.max(0, g.gold + goodsShortWp(s, g) * gpw - (s.gold - goldReserve(s)));
+    const buyGap = gpw == null ? Infinity : buy <= 0 ? 0 : inc > 0 ? buy / inc : Infinity;
+    if (buyGap < madeGap) gaps.push(['gold', buyGap]); else gaps.push(['goods', madeGap]);
   }
   gaps.sort((a, b) => b[1] - a[1]);
   return { label: g.label, short: g.short, gap: gaps[0]?.[1] ?? 0, wall: gaps[0]?.[0] ?? null };
@@ -109,15 +121,18 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const t0 = performance.now();
   let s = newGame({ seed });
   const seen: WeekSeen[] = [], errors: string[] = [];
+  let gained: Record<string, number> = {};
+  let checks: number[] = [], passed = 0;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0;
   while (s.history.length < weeks) {
     const cs = choices(s), c = autoPick(s, cs);
     if (!c) { stuck = `no choice at week ${s.week} ${s.phase}/${s.screen.name}`; break; }
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
     if (c.id === 'end') goal = goalGap(s, seen);
-    const before = s.gold, hist = s.history.length;
+    const before = s.gold, hist = s.history.length, stock0 = s.stock;
     const r = step(s, c.cmd);
     steps++;
+    for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
     for (const e of r.events) if (e.t === 'error') { weekErrors++; if (errors.length < 10) errors.push(`week ${s.week} [${c.id}]: ${e.text}`); }
     const after = r.state;
     if (after.history.length > hist) {
@@ -127,6 +142,10 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       if (d > 0) goldIn += d; else goldSpent -= d;
     } else if (after.gold > before) goldIn += after.gold - before;
     else if (after.gold < before) goldSpent += before - after.gold;
+    // goods bought (the Market) count as goods income, like what is made (balance.md §2: the currency's income)
+    if (after.history.length === hist) {
+      for (const [g, n] of Object.entries(after.stock)) if (n > (stock0[g] ?? 0)) gained[g] = (gained[g] ?? 0) + n - (stock0[g] ?? 0);
+    } else for (const [g, n] of Object.entries(after.quest.run?.banked.goods ?? {})) gained[g] = (gained[g] ?? 0) + n; // and quest drops
     s = after;
     if (s.history.length > hist) {
       for (const p of sanity(s)) if (errors.length < 10) errors.push(`week ${s.history.at(-1)!.week}: ${p}`);
@@ -137,8 +156,11 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp < xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity));
       const stockWp = Object.entries(s.stock).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
-      seen.push({ log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), stockWp, usedWp, made: Object.fromEntries(Object.entries(s.base.flows).map(([g, f]) => [g, f.made])), progress: big + small > 0, big, errors: weekErrors });
-      goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0;
+      const fighters = s.roster.mercs.filter(m => m.battle.length);
+      const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
+      seen.push({ log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0;
+      goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {};
     }
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
@@ -153,6 +175,8 @@ function seedLine(r: SeedRun): string {
   const w = r.weeks, n = w.length;
   const noProg = w.filter(x => !x.progress).length, stall = longest(w, x => !x.progress), drought = longest(w, x => x.big === 0);
   const gaps = w.filter(x => x.goal), near = gaps.filter(x => x.goal!.gap < 4).length;
+  const early = gaps.filter(x => x.week <= GAP_WEEKS), nearEarly = early.filter(x => x.goal!.gap < 4).length;
+  const fWalled = w.reduce((a, x) => a + x.fightersWalled, 0) / Math.max(1, n);
   const blocked = gaps.filter(x => x.goal!.wall);
   const wallShare = (k: string): string => pct(blocked.filter(x => x.goal!.wall === k).length / Math.max(1, blocked.length));
   const walledShare = w.reduce((a, x) => a + x.moraleWalled / Math.max(1, x.log.mercs), 0) / Math.max(1, n);
@@ -169,9 +193,9 @@ function seedLine(r: SeedRun): string {
   const last = w.at(-1)?.log;
   return [
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
-    `  gap<4wk ${pct(near / Math.max(1, gaps.length))} · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')}`,
+    `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')}`,
     `  waits on: ${topGoals || '-'}`,
-    `  Morale-walled ${pct(walledShare)} of mercs, longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
+    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.captives} captives, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     ...(r.stuck ? [`  ! STUCK: ${r.stuck}`] : []),
     ...r.errors.map(e => `  ! ERROR ${e}`),
@@ -206,14 +230,17 @@ function questTable(runs: SeedRun[]): string {
   }
   const all = runs.reduce((a, r) => a + r.weeks.length, 0), none = runs.reduce((a, r) => a + r.weeks.filter(w => !w.log.quest).length, 0);
   out.push(`no quest ${none} of ${all} weeks (${pct(none / Math.max(1, all))})`);
+  const cs = runs.flatMap(r => r.weeks.flatMap(w => w.checks)), ok = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.passed, 0), 0);
+  const band = (lo: number, hi: number): string => pct(cs.filter(c => c >= lo && c < hi).length / Math.max(1, cs.length));
+  out.push(`checks ${cs.length}: passed ${pct(ok / Math.max(1, cs.length))}, mean odds ${pct(cs.reduce((a, b) => a + b, 0) / Math.max(1, cs.length))} · odds <20% ${band(0, 0.2)}, 20-50% ${band(0.2, 0.5)}, 50%+ ${band(0.5, 2)}`);
   return out.join('\n');
 }
 
-export function bench(seeds: number, weeks: number, sets: string | undefined): void {
+export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1): void {
   const applied = applySets(sets);
-  console.log(`bench: ${seeds} seeds × ${weeks} weeks${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
+  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
   const runs: SeedRun[] = [];
-  for (let seed = 1; seed <= seeds; seed++) runs.push(playSeed(seed, weeks));
+  for (let seed = from; seed < from + seeds; seed++) runs.push(playSeed(seed, weeks));
   for (const r of runs) console.log(seedLine(r));
   console.log('\nMedians over seeds (gap: weeks to the auto-player\'s next wanted purchase):');
   console.log(trackTable(runs, weeks));
@@ -222,6 +249,10 @@ export function bench(seeds: number, weeks: number, sets: string | undefined): v
   const totalWeeks = runs.reduce((a, r) => a + r.weeks.length, 0), secs = runs.reduce((a, r) => a + r.seconds, 0);
   const n = runs.length * weeks;
   const all = runs.flatMap(r => r.weeks);
-  console.log(`\nPass lines (balance.md §2): no 3 no-progress weeks in a row: ${runs.every(r => longest(r.weeks, x => !x.progress) < 3) ? 'yes' : 'NO'} · under 1 in 10 without progress: ${all.filter(x => !x.progress).length / Math.max(1, n) < 0.1 ? 'yes' : 'NO'} · no big drought over 8: ${runs.every(r => longest(r.weeks, x => x.big === 0) <= 8) ? 'yes' : 'NO'} · gap<4 in 80%: ${all.filter(x => x.goal && x.goal.gap < 4).length / Math.max(1, all.filter(x => x.goal).length) >= 0.8 ? 'yes' : 'NO'}`);
+  // balance.md §2 (E-0039 r4, ruling b): the gap line covers weeks 1–GAP_WEEKS (after that principle 5, growth slows, rules);
+  // the fighters' line: quest XP must not outrun Morale so far that fighters sit walled most of the game (on every seed)
+  const early = all.filter(x => x.goal && x.week <= GAP_WEEKS);
+  const fighterShare = (r: SeedRun): number => r.weeks.reduce((a, x) => a + x.fightersWalled, 0) / Math.max(1, r.weeks.length);
+  console.log(`\nPass lines (balance.md §2): no 3 no-progress weeks in a row: ${runs.every(r => longest(r.weeks, x => !x.progress) < 3) ? 'yes' : 'NO'} · under 1 in 10 without progress: ${all.filter(x => !x.progress).length / Math.max(1, n) < 0.1 ? 'yes' : 'NO'} · no big drought over 8: ${runs.every(r => longest(r.weeks, x => x.big === 0) <= 8) ? 'yes' : 'NO'} · gap<4 in 80% of wk 1-${GAP_WEEKS}: ${early.filter(x => x.goal!.gap < 4).length / Math.max(1, early.length) >= 0.8 ? 'yes' : 'NO'} · fighters walled under half the game: ${runs.every(r => fighterShare(r) < FIGHTER_WALL) ? 'yes' : 'NO'}`);
   console.log(`speed: ${r1((secs / Math.max(1, totalWeeks)) * 100)} s per 100 weeks (${runs.reduce((a, r) => a + r.steps, 0)} steps)`);
 }

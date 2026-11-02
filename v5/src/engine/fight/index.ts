@@ -126,11 +126,24 @@ export function estimateFight(input: FightInput): FightEstimate {
     const sure = !!spec.sure || has('Accurate');
     return sum + (a.hit / a.cooldown) * reach * mult * typeMult(a.damageType) * (sure ? 1 : 1 - cutShare);
   }, 0);
-  // Regenerating: a hurt foe heals 3%/s of its max HP unless wounded; foes at full HP gain nothing, so about one foe's worth
+  // Regenerating: a hurt foe heals 3%/s of its max HP unless wounded; foes at full HP gain nothing. The foes hurt at once
+  // are the front one plus those the area, back-line and random hits reach (E-0039 r4: one foe's worth read Regenerating +
+  // Swarm 1.6× short of the sim's HP loss)
   const wound = Math.min(1, all.reduce((a, x) => a + ((x.spec.token?.kind === 'noHeal' || x.has('Wounding')) ? F.noHealSeconds / x.a.cooldown : 0), 0));
-  const regen = mods.has('Regenerating') && n ? F.regenPerSec * (foeHp / n) * (1 - wound) : 0;
+  const rawDps = all.reduce((a, x) => a + x.a.hit / x.a.cooldown, 0);
+  const hurt = 1 + (rawDps > 0 ? all.reduce((a, x) => {
+    const sh = x.spec.shape, extra = sh === 'all' || sh === 'splash' || sh === 'random' ? avgAlive - 1 : sh === 'two' || sh === 'back' ? Math.min(1, avgAlive - 1) : 0;
+    return a + (x.a.hit / x.a.cooldown / rawDps) * extra;
+  }, 0) : 0);
+  const regen = mods.has('Regenerating') && n ? F.regenPerSec * (foeHp / n) * hurt * (1 - wound) : 0;
   let net = dpsAt(F.estimateGuessSeconds) - regen, seconds = net > 0 ? foeHp / net : Infinity;
   if (Number.isFinite(seconds)) { net = dpsAt(seconds) - regen; seconds = net > 0 ? foeHp / net : Infinity; }
+  // E-0039 r4: the measured table (P.fight.estimateCal, sim ÷ estimate over real squads): the fight's length and the foes'
+  // damage a second, by battle mod, the sim's start (abilities on a full cooldown), overkill and queue folded in
+  const cal = P.fight.estimateCal, size = cal[`squad ${Math.min(3, input.mercs.length)}`];
+  const calS = (size?.[0] ?? 1) * input.mods.reduce((a, m) => a * (cal[m]?.[0] ?? 1), 1);
+  const calD = (size?.[1] ?? 1) * input.mods.reduce((a, m) => a * (cal[m]?.[1] ?? 1), 1);
+  seconds *= calS;
   // the foes: damage a second (falls as foes die: about (n+1)/2n on average), cut by Weak tokens, dodge and guards; Thorns
   const foeDps0 = foes.reduce((a, f) => a + f.hit / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
   const foeRate = foes.reduce((a, f) => a + 1 / f.timer, 0);
@@ -141,11 +154,12 @@ export function estimateFight(input: FightInput): FightEstimate {
   const front = mercs[0], avgDodge = front ? mercs.reduce((a, m) => a + m.dodge, 0) / mercs.length : 0, avgTaken = mercs.length ? mercs.reduce((a, m) => a + m.damageTaken, 0) / mercs.length : 1;
   const avgFoeHit = n ? foes.reduce((a, f) => a + f.hit, 0) / n : 0;
   const thornDps = mods.has('Thorns') ? all.filter(x => !x.has('Warded')).reduce((a, x) => a + (x.spec.hits ?? 1) / x.a.cooldown, 0) * F.thornsShare * avgFoeHit * avgTaken : 0;
-  const foeDps = foeDps0 * (1 - weakCut) * (1 - avgDodge) * avgTaken + thornDps;
+  const foeDps = (foeDps0 * (1 - weakCut) * (1 - avgDodge) * avgTaken + thornDps) * calD;
   // The foes hit the front merc first (the sim's targeting), so the squad loses its damage one merc at a time: power sums
   // each merc's HP × the net damage of those still standing while it holds the front (E-0039 playtest r3: pooling the HP
   // read a two-merc fight that downs the front merc as 97% safe; a lone merc is unchanged).
   const t = Number.isFinite(seconds) ? seconds : F.stallSeconds, dpsAll = dpsAt(t);
+  net /= calS; // the squad's net damage a second as the sim delivers it
   const frontFirst = mercs.reduce((a, m, i) => {
     const left = new Set(mercs.slice(i)), share = dpsAll > 0 ? dpsAt(t, left) / dpsAll : 0;
     return a + m.hp * Math.max(0, net * share - (share < 1 ? regen * (1 - share) : 0));
@@ -177,7 +191,7 @@ export function estimateQuest(s: GameState, q: Quest, squad: string[]): QuestEst
     });
     fights.push(e);
     win *= e.win;
-    let loss = e.hpLost;
+    let loss = e.hpLost * P.fight.estimateCarry; // E-0039 r4: a bad fight leaves less than the mean for the next
     for (const m of ms) { // the front takes the hits first
       if (loss <= 0) break;
       const take = Math.min(loss, hp[m.id]!);
@@ -186,7 +200,7 @@ export function estimateQuest(s: GameState, q: Quest, squad: string[]): QuestEst
     }
   });
   const w = Math.round(win * 100) / 100;
-  return { win: w, fights, downs, note: `${Math.round(w * 100)}% to clear ${fights.length} fights${downs ? `, about ${downs} downed` : ''}` };
+  return { win: w, fights, downs, note: `${Math.round(w * 100)}% to clear ${fights.length} fights${downs ? `, about ${downs} ${downs === 1 ? 'injury' : 'injuries'} on the way` : ''}` };
 }
 
 /** The run's next fight, for the run screen: its foes and an estimate with the squad's current HP (null if the next node is no fight). */

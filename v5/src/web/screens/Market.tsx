@@ -1,0 +1,71 @@
+// Market (D-0300, D-0304, D-0320; the mock's S.market): the Trader slot (buying needs one; their work raises the stall's
+// quality, never its price), the week's stall (Unknowns of each kind and goods at a markup) with Buy, and everything that
+// sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
+
+import { JOBS } from '../../engine/data';
+import { KIND_ICON, findChoice, goodIcon } from '../look';
+import { ChoiceBtn, Face } from '../ui';
+import { ScreenHead } from './common';
+import { Rest, unitOf } from './kit';
+import type { ScreenProps } from './props';
+
+export function Market({ s, cs, send }: ScreenProps) {
+  const b = s.base.buildings.Market, job = JOBS.Market?.[0], traders = b?.jobs[0]?.workers ?? [];
+  const away = new Set(s.quest.plan.squad), trading = traders.length > 0;
+  const sells = cs.filter(c => c.cmd.t === 'sell');
+  return (
+    <section className="screen">
+      <ScreenHead title="Market" crumb="Base › Market" cs={cs} send={send} />
+      <div className="two">
+        <div className="box">
+          <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
+            <span className="row end">{trading ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
+          <p className="note">{b ? 'Buying needs a Trader on the Market\'s Job (set it on the Job board or the Market\'s card). Their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
+        </div>
+        <div className="box">
+          <div className="kv"><span>Gold</span><span className="mono">🪙 {s.gold}</span></div>
+          <div className="kv"><span>The stall</span><span>{s.quest.market.length ? `${s.quest.market.filter(w => !w.sold).length} wares · restocks weekly` : 'empty'}</span></div>
+        </div>
+      </div>
+      {b && (
+        <div className="box">
+          <div className="row spread"><h3>The stall this week</h3>{!trading && <span className="chip warn">buying closed: no Trader</span>}</div>
+          {s.quest.market.length ? <div className="scroll"><table className="tbl">
+            <thead><tr><th>Ware</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
+            <tbody>{s.quest.market.map(w => {
+              const c = findChoice(cs, 'buyWare', x => x.ware === w.id);
+              const why = w.sold ? 'Sold' : !trading ? 'No Trader' : w.price > s.gold ? 'Not enough gold' : 'Not now';
+              return (
+                <tr key={w.id} className={w.sold ? 'dimrow' : ''}>
+                  <td>{w.ticket ? `${KIND_ICON[w.ticket.kind] ?? '❔'} ${w.ticket.text}` : `${goodIcon(w.good ?? '')} ${w.qty} ${w.good}`}</td>
+                  <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}</td>
+                  <td className="num">{w.price}g</td>
+                  <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={why}>Buy</ChoiceBtn>}</td>
+                </tr>
+              );
+            })}</tbody>
+          </table></div> : <p className="note">Nothing on the stall this week; it restocks when the week turns.</p>}
+        </div>
+      )}
+      <div className="box">
+        <h3>Sell</h3>
+        {sells.length ? <div className="scroll"><table className="tbl">
+          <thead><tr><th>Item</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
+          <tbody>{sells.map(c => {
+            const cmd = c.cmd as { kind: string; id: string }, m = cmd.kind === 'captive' ? [...s.roster.captives, ...s.roster.met].find(x => x.id === cmd.id) : undefined;
+            return (
+              <tr key={c.id}>
+                <td>{m ? <span className="row"><Face m={m} /> {c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</span> : c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</td>
+                <td className="note">{cmd.kind === 'ticket' ? 'Unknown, at its floor' : cmd.kind}</td>
+                <td className="num">{String(c.preview?.price ?? '')}g</td>
+                <td><ChoiceBtn c={c} send={send} kind="small">Sell</ChoiceBtn></td>
+              </tr>
+            );
+          })}</tbody>
+        </table></div> : <p className="note">Nothing to sell.</p>}
+        <p className="note small">Relics, captives and unforged materials sell, always; recruit Strangers, mercs, forged gear and goods never do (D-0300, D-0301, D-0304).</p>
+      </div>
+      <Rest cs={cs} send={send} handled={['buyWare', 'sell']} />
+    </section>
+  );
+}

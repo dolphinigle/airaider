@@ -300,8 +300,9 @@ describe('mercs.md checklist: relics', () => {
   it('balance.md sell floor: a revealed captive sells at P.quest.captiveSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
     const { captivePrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
-    s.roster.tickets.push(newTicket(s, 'captive', 1, 10, 'quest'));
-    s = by(s, 'rv1').s;
+    const tk = newTicket(s, 'captive', 1, 10, 'quest');
+    s.roster.tickets.push(tk);
+    s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
     expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10)));
@@ -344,9 +345,10 @@ describe('quests.md checklist: tickets and the reveal', () => {
   });
   it('passing a met recruit leaves nothing', () => {
     let s = onScreen(game(), 'unknowns');
-    s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'));
-    s = by(s, 'rv1').s;
-    s = by(s, 'pass1').s;
+    const tk = newTicket(s, 'recruit', 1, 1, 'inn');
+    s.roster.tickets.push(tk);
+    s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
+    s = by(s, `pass${s.roster.met[0]!.id.replace(/^\D+/, '')}`).s;
     expect(s.roster.met).toHaveLength(0);
     expect(s.roster.mercs).toHaveLength(3);
   });
@@ -372,7 +374,7 @@ describe('quests.md checklist: gear and forging', () => {
     s.gold = forgeCost(g) - 1;
     expect(listed(s, { t: 'forge' })).toBe(false); // short of gold
     s.gold = forgeCost(g) + 10;
-    s = by(s, 'forge1').s;
+    s = by(s, `forge${g.id.replace(/^\D+/, '')}`).s;
     const kit = s.roster.mercs[0]!.gear.locker[0]!;
     expect(kit).toMatchObject({ id: g.id, forged: true, owner: m.id });
     expect(s.roster.mercs[0]!.gear.worn).toBe(g.id);
@@ -391,7 +393,7 @@ describe('quests.md checklist: gear and forging', () => {
       s.base.buildings.Smithy = makeBuilding('Smithy', 9);
       s.gold = 1000;
       s = onMerc(s, m.id);
-      const r = by(s, 'forge1');
+      const r = by(s, `forge${g.id.replace(/^\D+/, '')}`);
       const forged = r.ev.filter(e => e.t === 'forge');
       expect(forged).toHaveLength(1);
       const o = (forged[0] as { outcome: string }).outcome;
@@ -412,12 +414,12 @@ describe('quests.md checklist: gear and forging', () => {
     s.gold = 10000;
     for (let i = 0; i < 5; i++) s.roster.materials.push(newMaterial(s, 1, 1, 'x'));
     s = onMerc(s, m.id);
-    for (let i = 0; i < 4; i++) s = by(s, 'forge1').s;
+    for (let i = 0; i < 4; i++) s = by(s, `forge${s.roster.materials[0]!.id.replace(/^\D+/, '')}`).s;
     expect(s.roster.mercs[0]!.gear.locker).toHaveLength(4);
     expect(listed(s, { t: 'forge' })).toBe(false);
-    s = by(s, 'wear2').s;
+    s = by(s, `wear${s.roster.mercs[0]!.gear.locker[1]!.id.replace(/^\D+/, '')}`).s;
     expect(s.roster.mercs[0]!.gear.worn).toBe(s.roster.mercs[0]!.gear.locker[1]!.id);
-    s = by(s, 'scrap1').s;
+    s = by(s, `scrap${s.roster.mercs[0]!.gear.locker[0]!.id.replace(/^\D+/, '')}`).s;
     expect(s.roster.mercs[0]!.gear.locker).toHaveLength(3);
     expect(listed(s, { t: 'forge' })).toBe(true);
   });
@@ -475,6 +477,23 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     else expect(sale!.price).toBeLessThan(w.price);
     s.gold = -1;
     expect(canBuyWare(s, s.quest.market.find(x => !x.sold)!)).toBe(false); // in debt: no buying
+  });
+  it('E-0039 r4 (ruling e): the stall always stocks wood first and every tier-1 good; its tier adds build materials and depth', async () => {
+    const { restockMarket } = await import('../src/engine/roster');
+    const { GOODS, LEDGER } = await import('../src/engine/data');
+    const s = game();
+    s.base.buildings.Market = makeBuilding('Market', 9);
+    const goods = (): string[] => restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
+    for (let i = 0; i < 5; i++) {
+      const g = goods();
+      expect(g[0]).toBe('wood');
+      for (const x of Object.values(GOODS).filter(x => x.tier === 1)) expect(g).toContain(x.name);
+    }
+    const qty1 = restockMarket(s).find(w => w.good === 'wood')!.qty;
+    s.base.buildings.Market!.tier = 3;
+    const g3 = goods();
+    for (const [m, t] of Object.entries(LEDGER.buildMaterials)) if (t <= 3) expect(g3).toContain(m);
+    expect(restockMarket(s).find(w => w.good === 'wood')!.qty).toBeGreaterThan(qty1);
   });
   it('Q28: more Trader output raises the wares\' mean floor star; prices stay 2 × value', async () => {
     const { restockMarket } = await import('../src/engine/roster');

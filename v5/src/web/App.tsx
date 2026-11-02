@@ -1,0 +1,108 @@
+// GUI shell (stage 7, D-0320, D-0322): start screen ⇄ the game. The state lives here, is saved to localStorage after every step,
+// and every action is a choice from choices() sent through step() (D-0201). The quest run plays its events out before the
+// screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
+
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { aiRequests, choices, newGame, step } from '../engine/index';
+import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
+import { createGuiAi } from '../ai/browser';
+import { TopBar, StartScreen, Toasts, type Toast } from './shell';
+import { Board } from './screens/Board';
+import { BaseGrid } from './screens/Base';
+import { Run } from './screens/Run';
+import { Reward } from './screens/Reward';
+import { Report } from './screens/Report';
+import { Stub } from './screens/Stub';
+import { Jobs } from './screens/Jobs';
+import { Building } from './screens/Building';
+import { Housing } from './screens/Housing';
+import { Roster } from './screens/Roster';
+import { MercCard } from './screens/Merc';
+import { Unknowns } from './screens/Unknowns';
+import { Needs } from './screens/Needs';
+import { Stock } from './screens/Stock';
+import { Market } from './screens/Market';
+import { Research } from './screens/Research';
+import type { ScreenProps } from './screens/props';
+
+export const SAVE = 'airaider.v5.save';
+const PREFS = 'airaider.v5.prefs';
+export interface Prefs { seed: number; speed: 1 | 2 | 4 }
+const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
+
+export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
+const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
+
+/** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
+const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
+  board: Board, base: BaseGrid, reward: Reward, report: Report,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research,
+};
+
+const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen']);
+
+export function App() {
+  const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
+  const [game, setGame] = useState<GameState | null>(null);
+  const gameRef = useRef<GameState | null>(null);
+  const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
+  const [toasts, setToasts] = useState<Toast[]>([]);
+  const toastId = useRef(1);
+  useEffect(() => store(PREFS, prefs), [prefs]);
+  useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
+
+  // the AI hook (src/ai/browser.ts, v4's): each waiting request goes to the proxy (3212, through Vite); the reply is applied to the state as it is then
+  const [, setAiTick] = useState(0);
+  const ai = useMemo(() => createGuiAi(cmd => setGame(g => (g ? step(g, cmd).state : g)), { onChange: () => setAiTick(x => x + 1) }), []);
+  useEffect(() => { if (game) ai.feed(game); }, [game, ai]);
+  const aiBusy = ai.enabled && game ? aiRequests(game).length : 0;
+
+  const toast = useCallback((events: GameEvent[]) => {
+    const lines = events.filter(e => !QUIET.has(e.t) && e.text).slice(-6);
+    if (!lines.length) return;
+    const add = lines.map(e => ({ id: toastId.current++, text: e.text, bad: e.t === 'error' }));
+    setToasts(t => [...t, ...add].slice(-6));
+    setTimeout(() => setToasts(t => t.filter(x => !add.some(a => a.id === x.id))), 5000);
+  }, []);
+
+  /** apply one command to the latest state; returns the step's result (the run screen animates from it) */
+  const act = useCallback((cmd: Command): StepResult | null => {
+    const g = gameRef.current;
+    if (!g) return null;
+    const r = step(g, cmd);
+    gameRef.current = r.state;
+    setGame(r.state);
+    return r;
+  }, []);
+  const send = useCallback((c: Choice) => { const r = act(c.cmd); if (r) toast(r.events); }, [act, toast]);
+
+  const begin = (seed: number): void => { setRunHold(false); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
+  const resume = (g: GameState): void => { setRunHold(false); setGame(g); };
+
+  // a new screen opens at its top (the page keeps its scroll otherwise: a row clicked low on the Roster opened the card mid-page)
+  const screenKey = game ? `${game.phase === 'run' || runHold ? 'run' : game.screen.name}:${game.screen.id ?? ''}` : '';
+  useEffect(() => { window.scrollTo(0, 0); }, [screenKey]);
+  // while the run plays back, the top bar shows the week as it stood at departure: the engine resolves the week with the last
+  // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
+  const runBar = useRef<GameState | null>(null);
+
+  if (!game) return <StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
+
+  const cs = choices(game);
+  const props: ScreenProps = { s: game, cs, send, act, prefs, setPrefs, aiOn: ai.mode !== 'off' };
+  const showRun = game.phase === 'run' || runHold;
+  const View = SCREENS[game.screen.name];
+  if (!showRun) runBar.current = null;
+  else if (!runBar.current) runBar.current = game;
+  return (
+    <div className="app">
+      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} />
+      <main className="stagewrap">
+        {showRun
+          ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
+          : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
+      </main>
+      <Toasts list={toasts} />
+    </div>
+  );
+}

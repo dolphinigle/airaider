@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
 
 import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, maxHp, nextFight, power, worthOf } from '../../engine/index';
+import { estimateQuest, fightMerc, gateChance, jobOf, maxHp, nextFight, power, worthOf } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -12,7 +12,9 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 function squadFor(s: GameState, questId: string, size: number): string[] {
   const plan = s.quest.plan;
   if (plan.quest === questId && plan.squad.length) return plan.squad;
-  return [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a)).slice(0, size).map(m => m.id);
+  // a merc resting as a Patient is not a default pick (E-0039 playtest r3/r4: the board's odds counted the bench)
+  const resting = (id: string): boolean => { const j = jobOf(s, id); return j?.building === 'Infirmary' && j.job > 0; };
+  return [...s.roster.mercs].filter(m => !resting(m.id)).sort((a, b) => power(s, b) - power(s, a)).slice(0, size).map(m => m.id);
 }
 
 /** One merc's combat sheet (combat.md: abilities, hit = %/s × cooldown × base damage, dodge, guard, crit). */
@@ -30,8 +32,9 @@ export function combatSheet(s: GameState, m: Merc): string[] {
 
 export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> = {
   board: s => s.quest.board.map((q, i) => {
-    const squad = squadFor(s, q.id, q.size), e = estimateQuest(s, q, squad);
-    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}; per fight ${e.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`;
+    const squad = squadFor(s, q.id, q.size), e = estimateQuest(s, q, squad), gate = gateChance(s, q, squad);
+    const ends = gate < 1 ? ` · passes the checks that end it ${pct(gate)}` : '';
+    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}${ends}; per fight ${e.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`;
   }),
   run: s => {
     const f = nextFight(s);

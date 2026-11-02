@@ -16,15 +16,15 @@ export { P, levelRow, levelValue, workW } from './params';
 export { clone } from './util';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  attr, canForge, canLevelUp, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillLevel, slotScore, starCap,
+  attr, attrBonus, canForge, canLevelUp, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillLevel, slotScore, starCap,
   ticketValue, trainedLevel, unitSummary, unknownValue, wage, xpToNext,
 } from './roster';
-export { buildingOutput, freeCells, freeRooms, jobOf, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
+export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   activeNodes, activeTier, buildCost, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
 } from './base';
-export { checkPreview, goldMult, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
+export { checkChance, checkPreview, gateChance, goldMult, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, worthOf } from './fight';
 export { idleUnits, mainScreen } from './week';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';

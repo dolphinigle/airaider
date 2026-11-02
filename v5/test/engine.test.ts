@@ -150,7 +150,7 @@ describe('params follow docs/design/balance.md', () => {
   it('quest budgets per goer at 1★ match the table', () => {
     expect(questBudget(1, 'easy', 1, 1)).toBe(25);
     expect(questBudget(1, 'medium', 9, 1)).toBe(213);
-    expect(questBudget(1, 'hard', 20, 1)).toBe(575);
+    expect(questBudget(1, 'hard', 20, 1)).toBe(690); // E-0039 r4: hard 6
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const };

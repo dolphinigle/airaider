@@ -1,0 +1,91 @@
+// GUI check (stage 7): drives a seeded game through one full week in a headless browser and saves screenshots to test/screens/.
+//   npx vite --port 5199 --strictPort &   (then)   node test/gui/week.mjs [--url http://localhost:5199] [--seed 7]
+// The AI stays off (the proxy is blocked): no model calls, no key. Prints console errors; exits 1 on any.
+import { chromium } from 'playwright';
+import { existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7');
+const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
+mkdirSync(OUT, { recursive: true });
+
+// Playwright's own browser when installed, else the newest headless shell already in the cache (no download needed)
+const cache = join(homedir(), '.cache', 'ms-playwright');
+const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()
+  .map(d => join(cache, d, 'chrome-headless-shell-linux64', 'chrome-headless-shell')).find(existsSync) : undefined;
+let browser;
+try { browser = await chromium.launch(); } catch { browser = await chromium.launch({ executablePath: process.env.PW_CHROME ?? shell }); }
+const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+const page = await ctx.newPage();
+const errors = [];
+page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+page.on('pageerror', e => errors.push(String(e)));
+let n = 0;
+const shot = async (name, full = true) => { const f = join(OUT, `${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
+const click = (sel, opts) => page.locator(sel).first().click(opts);
+
+await page.goto(URL);
+await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
+await page.reload();
+await shot('start');
+await page.fill('input.seed', SEED);
+await click('button:has-text("New game")');
+await page.waitForSelector('.qcard');
+await shot('board');
+await click('.qcard >> nth=0');
+await click('button:has-text("Fill the squad")');
+await shot('board-squad');
+await click('button:has-text("Confirm")');
+await page.waitForSelector('.tile');
+// staff two Jobs through the Job board's "+ Assign" menus
+await click('.door:has-text("Job board")');
+await page.waitForSelector('.jcard');
+for (let i = 0; i < 2; i++) {
+  const sel = page.locator('.jcard select.csel').first();
+  if (!(await sel.count())) break;
+  await sel.selectOption({ index: 1 });
+  await page.waitForTimeout(150);
+}
+await click('button:has-text("base")');
+await page.waitForSelector('.tile');
+await shot('base');
+await click('.tile.add');
+await shot('base-build');
+await click('button:has-text("End week")');
+await page.waitForSelector('.qstage');
+await page.waitForTimeout(2600);
+await shot('run-travel', false);
+await page.waitForTimeout(2500);
+await shot('run-fight', false);
+await click('.seg button:has-text("4×")');
+await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
+await shot('run-end', false);
+await click('button:has-text("See the reward")');
+await page.waitForSelector('.victory2');
+await shot('reward');
+const meet = page.locator('.victory2 ~ .box button:has-text("Meet"), .box button:has-text("Identify")').first();
+if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); await shot('reward-met'); }
+await click('button:has-text("Base report")');
+await page.waitForSelector('.made');
+await shot('report');
+await click('button:has-text("Plan week")');
+await page.waitForSelector('.qcard');
+await shot('board-week2');
+await click('button:has-text("Skip this week")');
+await page.waitForSelector('.tile');
+await click('.door:has-text("Job board")');
+await page.waitForSelector('.jcard');
+await shot('jobs');
+await click('button:has-text("base")');
+await page.setViewportSize({ width: 390, height: 844 });
+await page.waitForSelector('.tile');
+await shot('base-phone');
+
+await browser.close();
+if (errors.length) { console.error('console errors:\n' + errors.join('\n')); process.exit(1); }
+console.log('ok: one week played, no console errors');

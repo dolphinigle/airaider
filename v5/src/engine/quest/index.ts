@@ -9,7 +9,7 @@
 
 import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
-import { err, findMerc, tally } from '../util';
+import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
 import { buyWare, canBuyWare, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
 import { buildingOutput } from '../base';
@@ -29,6 +29,12 @@ export function checkPreview(s: GameState, quest: Quest, squad: string[]): { ski
     const m = checker(ms, n.skill);
     return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', chance: m ? checkChance(m, n.skill, quest.level) : 0, failsQuest: n.fail.kind === 'fail' }];
   });
+}
+
+/** Read helper (board odds): the chance the squad passes every check whose failure ends the quest. The fight odds
+ *  leave these out, so a "100% to clear" quest with a 5% gate read as sure (E-0039 playtest r4). */
+export function gateChance(s: GameState, quest: Quest, squad: string[]): number {
+  return checkPreview(s, quest, squad).filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
 }
 
 export function newQuestState(): QuestState {
@@ -78,7 +84,7 @@ export function questChoices(s: GameState): Choice[] {
     });
   }
   if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns')) {
-    sellables(s).forEach((x, i) => out.push({ id: `sell${i + 1}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
+    sellables(s).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {

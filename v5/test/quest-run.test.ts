@@ -17,7 +17,7 @@ vi.mock('../src/engine/fight', async orig => ({
   },
 }));
 
-import { choices, maxHp, newGame, P, step } from '../src/engine';
+import { choices, maxHp, newGame, step } from '../src/engine';
 import type { GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { advanceRun, startRun } from '../src/engine/quest';
@@ -76,7 +76,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     expect(r.state.roster.mercs.find(m => m.id === b)!.injuries).toHaveLength(1);
   });
 
-  it('a wipe ends the quest, keeps 20% of the banked gold and loses the drops found', () => {
+  it('a wipe ends the quest and keeps what was banked, like a Retreat', () => {
     const { s, a, b } = run2(44);
     fight.script = [{ down: [], won: true }, { down: [a, b], won: false }];
     advanceRun(s, []);
@@ -84,6 +84,6 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     advanceRun(s, []);
     const run = s.quest.run!;
     expect(run.result).toBe('wipe');
-    expect(run.banked).toEqual({ gold: Math.floor(10 * P.quest.wipeKeep), goods: {}, tickets: [] });
+    expect(run.banked.gold).toBe(10);
   });
 });

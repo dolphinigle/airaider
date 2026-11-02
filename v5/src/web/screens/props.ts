@@ -1,0 +1,14 @@
+// What every GUI screen gets: the state, its choices, and the two ways to act (both send a listed choice's command, D-0201).
+import type { Dispatch, SetStateAction } from 'react';
+import type { Choice, Command, GameState, StepResult } from '../../engine/types';
+import type { Prefs } from '../App';
+
+export interface ScreenProps {
+  s: GameState;
+  cs: Choice[];                                  // choices(s)
+  send: (c: Choice) => void;                     // apply a choice (events shown as toasts)
+  act: (cmd: Command) => StepResult | null;      // apply a listed choice's command and get its events (the run screen animates them)
+  prefs: Prefs;
+  setPrefs: Dispatch<SetStateAction<Prefs>>;
+  aiOn: boolean;                                 // an AI mode is on: free-text AI commands (a building theme) are offered (ui-ai.md Open details)
+}

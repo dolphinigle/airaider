@@ -9,7 +9,7 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine } from '../types';
-import { consumeNeeds, libraryOpen, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale } from '../base';
+import { consumeNeeds, liftDims, libraryOpen, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { err } from '../util';
@@ -94,6 +94,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.captives].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   homeComing(s, ev);                              // 2. HP full, injuries stay (D-0305)
+  liftDims(s, away);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320)
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
   const used = consumeNeeds(s, ev);               // 4. need and dread baskets (D-0300, D-0302)
@@ -134,12 +135,13 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
  * projectDims.
  */
 function endChoice(s: GameState): Choice {
-  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length;
+  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s);
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
+    ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, quest: s.quest.plan.quest, prestige: p } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, quest: s.quest.plan.quest, prestige: p } };
 }
 
 /** Units with no Job and not away: flagged before End week (loop.md Open details). */

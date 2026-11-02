@@ -8,6 +8,8 @@ export const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
 export function newId(s: GameState, prefix: string): string {
   return `${prefix}${s.nextId++}`;
 }
+/** An id's number (newId's counter, unique across prefixes): stable choice ids for lists that shrink as the player acts (E-0039 playtest r4). */
+export const idNum = (id: string): string => id.replace(/^\D+/, '');
 
 /** Commands compare as JSON with keys sorted at every depth and undefined fields dropped. */
 const norm = (x: unknown): unknown =>

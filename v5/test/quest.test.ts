@@ -6,7 +6,7 @@ import { clone } from '../src/engine/util';
 import { goodValue } from '../src/engine/base';
 import { GOODS } from '../src/engine/data';
 import { autoPick } from '../src/cli/policy';
-import { advanceRun, bankRun, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
+import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {
@@ -59,11 +59,11 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it('levels are set from the strongest squad (easy −1, medium +1, hard +2), never a pushover', () => {
+  it('levels are set from the strongest squad (easy −1, medium and hard +0; E-0039 r4), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
     const [e, m, h] = makeBoard(s);
-    expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 10]);
+    expect([e!.level, m!.level, h!.level]).toEqual([7, 8, 8]);
   });
 });
 
@@ -183,7 +183,7 @@ describe('the War Room (quests.md "The War Room")', () => {
         const hit = b!.filter(q => q.targeted);
         expect(hit, good).toHaveLength(1);
         const d = hit[0]!.nodes.find(n => n.drop?.kind === 'goods' && n.drop.good === good)!.drop!;
-        expect(d.value).toBeLessThanOrEqual(Math.max(P.quest.targetGoodsMax * hit[0]!.budget, Math.ceil(P.quest.targetGoodsStep * goodValue(good) * P.base.wpToGold * P.quest.goodsDiscount)));
+        expect(d.value).toBeLessThanOrEqual(Math.max(P.quest.targetGoodsMax * hit[0]!.budget + 0.5, Math.ceil(P.quest.targetGoodsStep * goodValue(good) * P.base.wpToGold * P.quest.goodsDiscount))); // + 0.5: the value is rounded
         for (const q of b!) {
           expect(questValue(q)).toBe(q.budget);
           for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
@@ -252,6 +252,25 @@ describe('a run (quests.md "A run")', () => {
     const chk = ev.find(e => e.t === 'check');
     expect(chk && chk.t === 'check' && chk.unit).toBe(b!.id);
     expect(x.quest.run!.skillUse[b!.id]).toContain('Lore');
+  });
+
+  it('E-0039 r4 (ruling a): check odds count the stars: a 3★ specialist at the quest level passes half the time or better, a merc without the skill rarely', () => {
+    const s = newGame({ seed: 26 });
+    const m = s.roster.mercs[0]!;
+    for (const L of [3, 8, 14]) {
+      m.level = L; m.moraleLevel = 20;
+      for (const a of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[a] = 10;
+      m.gear = { worn: null, locker: [] };
+      m.skills.Lore = { star: 3, level: L, xp: 0 };
+      const spec = checkChance(m, 'Lore', L);
+      m.skills.Lore = { star: 1, level: L, xp: 0 };
+      const one = checkChance(m, 'Lore', L);
+      m.skills.Lore = undefined;
+      const none = checkChance(m, 'Lore', L);
+      expect(spec).toBeGreaterThanOrEqual(0.5);
+      expect(one).toBeLessThan(spec);
+      expect(none).toBeLessThanOrEqual(0.1);
+    }
   });
 
   it('12. a check\'s outcome is only grow, shrink or fail; it touches no HP or later fight', () => {
@@ -339,15 +358,15 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
 
   it('28. buying needs a Trader at work; selling works without one', () => {
     let s = newGame({ seed: 32 });
-    s.roster.tickets.push({ id: 'tz', kind: 'relic', star: 1, level: 1, text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
+    s.roster.tickets.push({ id: 't999', kind: 'relic', star: 1, level: 1, text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
     s.quest.market = [{ id: 'wz', kind: 'goods', ticket: null, good: 'wood', qty: 5, price: 10, sold: false }];
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
-    expect(ids(s)).toContain('sell1');
+    expect(ids(s)).toContain('sell999');
     expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market, no Trader
     const g = s.gold;
-    s = doId(s, 'sell1');
+    s = doId(s, 'sell999');
     expect(s.gold).toBeGreaterThan(g);
-    expect(s.roster.tickets.some(t => t.id === 'tz')).toBe(false);
+    expect(s.roster.tickets.some(t => t.id === 't999')).toBe(false);
   });
 
   it('a won quest banks its gold, goods and Unknowns at week\'s end (auto-play smoke)', () => {

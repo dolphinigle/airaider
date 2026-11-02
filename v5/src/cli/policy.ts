@@ -14,10 +14,10 @@
 
 import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeTier, buildCost, buildable, canWork, checkPreview, choices, estimateQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, skillLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
 } from '../engine/index';
-import { BUILDINGS, GOODS, JOBS, isBattleSkill } from '../engine/data';
+import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
@@ -52,7 +52,7 @@ export const HABITS = {
   itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
   wantedSlot: 60,         // a Job slot at this priority or above that no hand is left for makes housing a top buy
   materialStock: 20,      // spare gold buys a build material at the Market while the stock holds fewer units than this
-  reachCost: 2,           // a goal's score falls this much for each week it is off (a player prefers what it can reach)
+  reachCost: 3,           // a goal's score falls this much for each week it is off (a player prefers what it can reach; E-0039 r4: 2 → 3)
   reachCap: 20,           // ... counted up to this many weeks (nothing coming in counts as this far)
   prestigeRiseFloor: 2,   // ... Prestige reckoned to rise at least this much a week (it comes in steps)
   unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
@@ -186,7 +186,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
   if (q.size > 1) for (const n of q.nodes) {
     if (n.kind !== 'check') continue;
-    const m = s.roster.mercs.filter(x => x.injuries.length <= cap).sort((a, b) => skillLevel(b, n.skill) - skillLevel(a, n.skill))[0];
+    const m = s.roster.mercs.filter(x => x.injuries.length <= cap).sort((a, b) => checkChance(b, n.skill, q.level) - checkChance(a, n.skill, q.level))[0];
     if (m && !pool.includes(m)) pool.push(m);
   }
   const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
@@ -480,7 +480,8 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
     .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   let r = place(sick);
-  if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place([]); // no Doctor: nobody rests
+  // no Doctor: only the badly hurt rest (a Patient still heals slowly, E-0039 r4)
+  if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place(sick.filter(m => m.injuries.length >= 2));
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
   return { want: r.out, spare, waiting: r.waiting };
 }
@@ -756,6 +757,8 @@ export function candidates(s: GameState): Candidate[] {
     }
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
+    // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
+    if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
   }
   const out = raw.filter(c => c.score + far.get(c)! >= HABITS.minScore).sort((a, b) => b.score - a.score || a.gold - b.gold);
   CANDS.set(s, out);
@@ -770,9 +773,9 @@ function reachWeeks(s: GameState, c: Candidate): number {
   if (!c.short.length) return 0;
   const cap = HABITS.reachCap;
   let w = 0;
+  const q = s.quest.board.find(x => x.id === s.quest.plan.quest), budgets = s.quest.board.map(x => x.budget).sort((a, b) => a - b);
+  const pay = HABITS.questGoldShare * (q?.budget ?? budgets[Math.floor(budgets.length / 2)] ?? 0), net = pay - weeklyWages(s);
   if (c.short.includes('gold')) {
-    const q = s.quest.board.find(x => x.id === s.quest.plan.quest), budgets = s.quest.board.map(x => x.budget).sort((a, b) => a - b);
-    const pay = HABITS.questGoldShare * (q?.budget ?? budgets[Math.floor(budgets.length / 2)] ?? 0), net = pay - weeklyWages(s);
     const need = c.gold - (s.gold - goldReserve(s));
     w = Math.max(w, net > 0 ? need / net : cap);
   }
@@ -784,7 +787,11 @@ function reachWeeks(s: GameState, c: Candidate): number {
   if (c.short.includes('goods')) {
     const have = c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0);
     const made = c.materials.reduce((a, g) => a + (s.base.flows[g]?.made ?? 0) * goodValueOf(g), 0);
-    w = Math.max(w, made > 0 ? (c.wp - have) / made : HABITS.unmadeWeeks); // nothing made yet: a maker or the Market is a few weeks off
+    let gw = made > 0 ? (c.wp - have) / made : HABITS.unmadeWeeks; // nothing made yet: a maker or the Market is a few weeks off
+    // E-0039 r5: goods the stall stocks are gold away (the goal's gold plus the shortfall at the stall's price)
+    const gpw = stallGoldPerWp(s, c.materials);
+    if (gpw != null) gw = Math.min(gw, net > 0 ? Math.max(0, c.gold + goodsShortWp(s, c) * gpw - (s.gold - goldReserve(s))) / net : cap);
+    w = Math.max(w, gw);
   }
   return Math.max(0, w);
 }
@@ -806,6 +813,11 @@ function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
   return false;
 }
 /** The buildings that make what a goal lacks in goods (its cost materials or its seed). */
+/** A Market tier step toward the tier whose standing stock holds a wall good (gold can then buy what the hands make slowly). */
+function marketTierServes(s: GameState, c: Candidate, goods: Set<string>): boolean {
+  const n = treeOf('Market').find(x => x.id === c.node), next = (s.base.buildings.Market?.tier ?? 0) + 1;
+  return n?.kind === 'tier' && Object.entries(LEDGER.buildMaterials).some(([g, t]) => t >= next && goods.has(g));
+}
 function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
   const out = new Set<string>();
   for (const c of goals) {
@@ -890,21 +902,34 @@ function candidateAct(c: Candidate): Act {
   return { at: { screen: 'building', id: c.building }, cmd: { t: 'buy', building: c.building, node: c.node! } };
 }
 
+/** Gold a WP of `materials` costs at this week's stall (its cheapest unsold ware), or null when the stall has none. */
+export function stallGoldPerWp(s: GameState, materials: string[]): number | null {
+  let best: number | null = null;
+  for (const w of s.quest.market) if (!w.sold && w.good && materials.includes(w.good)) { const v = w.price / (w.qty * goodValueOf(w.good)); if (best == null || v < best) best = v; }
+  return best;
+}
+/** WP of materials a candidate still lacks. */
+export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] }): number =>
+  Math.max(0, c.wp - c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0));
+
 /** The best affordable purchase; a close top goal holds back what it lacks (the player saves for it). */
 function buyAct(s: GameState): Act | null {
   const cs = candidates(s);
   const reserved = new Set<string>();
   const top = cs[0];
-  if (top && top.short.length && !top.short.includes('goods')) {
+  // E-0039 r5: a goal short of goods the stall stocks is saved for in gold like a gold goal (the player buys the goods);
+  // before, nothing was saved for it, so gold went elsewhere while the goal waited on what the base makes
+  const gpw = top?.short.includes('goods') ? stallGoldPerWp(s, top.materials) : null;
+  if (top && top.short.length && (!top.short.includes('goods') || gpw != null)) {
     // save only for a goal a few weeks off at the recent pace (gold: net change + wages; Prestige: held's rise)
     const h = s.history.slice(-4), weeks = Math.max(1, h.length), before = s.history.at(-1 - h.length);
     const goldIn = h.length ? (h.at(-1)!.gold - (before?.gold ?? P.start.gold)) / weeks + weeklyWages(s) : 0;
     const presIn = h.length ? (h.at(-1)!.prestigeHeld - (before?.prestigeHeld ?? 0)) / weeks : 0;
     const gaps = [
-      top.short.includes('gold') ? (top.gold - s.gold) / Math.max(1e-9, goldIn) : 0,
+      top.short.includes('gold') || gpw != null ? (top.gold + (gpw ?? 0) * goodsShortWp(s, top) - s.gold) / Math.max(1e-9, goldIn) : 0,
       top.short.includes('Prestige') ? (top.prestige - prestigeFree(s)) / Math.max(1e-9, presIn) : 0,
     ];
-    if (Math.max(...gaps) <= HABITS.saveWeeks) top.short.forEach(x => reserved.add(x));
+    if (Math.max(...gaps) <= HABITS.saveWeeks) { top.short.forEach(x => reserved.add(x)); if (gpw != null) reserved.add('gold'); }
   }
   for (const c of cs) {
     if (c.short.length) continue;

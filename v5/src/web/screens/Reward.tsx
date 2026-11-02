@@ -1,0 +1,88 @@
+// Reward (D-0320, D-0304; ui-ai.md "The weekly path"): the squad's splash on a victory banner with each merc's result, what came
+// home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
+
+import type { GameState, Merc } from '../../engine/types';
+import { canLevelUp, maxHp, unitSummary, wage } from '../../engine/index';
+import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, mercImg } from '../look';
+import { ChoiceBtn, Face, Silhouette, Stars } from '../ui';
+import { ScreenHead } from './common';
+import { Rest } from './kit';
+import type { ScreenProps } from './props';
+
+const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
+
+function Victor({ s, id }: { s: GameState; id: string }) {
+  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
+  const name = m?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id, dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
+  const splash = mercImg(m, 'splash');
+  const [chip, cls] = dead ? ['Died', 'warn'] : inj.length ? [`Injured: ${inj.join(', ')}`, 'warn'] : m && canLevelUp(m) ? ['Level up ready', 'ok'] : ['Unhurt', ''];
+  return (
+    <figure className={`vcard${dead ? ' dead' : ''}`}>
+      {splash ? <img src={splash} alt={name} /> : <div className="vsil"><Silhouette name={name} tone="merc" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} /></div>}
+      <figcaption>
+        <b>{name}</b> {m && <Stars n={m.star} />}
+        <span className={`chip ${cls}`}>{chip}</span>
+        {m && <small>Lv {m.level} · HP {m.hp}/{maxHp(m)} · XP {m.xp}</small>}
+      </figcaption>
+    </figure>
+  );
+}
+
+function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
+  return (
+    <div className="metcard">
+      <Face m={m} big />
+      <div>
+        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}`}</span>
+        <p className="note">{unitSummary(m)}</p>
+        {m.backstory && <p className="flav">{m.backstory}</p>}
+        <div className="row">
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why="No free cell">Keep</ChoiceBtn>}
+          <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function Reward({ s, cs, send }: ScreenProps) {
+  const run = s.quest.run, next = byId(cs, 'next');
+  if (!run) return <section className="screen"><ScreenHead title="Reward" cs={cs} send={send} /><p className="note">No quest this week.</p><ChoiceBtn c={next} send={send} kind="go" /></section>;
+  const goods = Object.entries(run.banked.goods);
+  const reveals = cs.filter(c => c.cmd.t === 'reveal');
+  const xp = run.squad.map(id => ({ id, skills: [...new Set(run.skillUse[id] ?? [])] })).filter(x => x.skills.length);
+  const name = (id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
+  return (
+    <section className="screen">
+      <ScreenHead title="Reward" crumb={`${run.quest.title}: ${run.result}`} cs={cs} send={send} />
+      <div className={`victory2 ${run.result === 'win' ? 'win' : 'loss'}`}>
+        <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
+        <div className="vrow">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
+      </div>
+      <div className="two">
+        <div className="box">
+          <h3>Brought home</h3>
+          <div className="kv"><span>Gold</span><span className="mono">🪙 {run.paid ?? run.banked.gold}{run.paid != null && run.paid !== run.banked.gold ? ` (${run.banked.gold} banked × the squad's CHA)` : ''}</span></div>
+          <div className="kv"><span>Goods</span><span>{goods.length ? goods.map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {n} {g}</span>) : <span className="note">none</span>}</span></div>
+          <div className="kv"><span>Unknowns</span><span className="drops">{run.banked.tickets.length ? run.banked.tickets.map(t => <span key={t.id}>{KIND_ICON[t.kind]} {t.text}</span>) : <span className="note">none</span>}</span></div>
+        </div>
+        <div className="box">
+          <h3>Skill XP</h3>
+          {xp.length ? xp.map(x => <p key={x.id}><b>{name(x.id)}</b> · {x.skills.map(k => `${SKILL_ICON[k] ?? ''} ${k}`).join(', ')}</p>) : <p className="note">none</p>}
+        </div>
+      </div>
+      {(reveals.length > 0 || s.roster.met.length > 0) && (
+        <div className="box">
+          <h3>Meet the Strangers now</h3>
+          {reveals.length > 0 && <div className="row">{reveals.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" />)}</div>}
+          {s.roster.met.map(m => <Met key={m.id} m={m} cs={cs} send={send} />)}
+        </div>
+      )}
+      <details className="box"><summary className="uh">The run, as it went ({run.log.length} lines)</summary><div className="log">{run.log.map((l, i) => <div key={i}>{l}</div>)}</div></details>
+      <Rest cs={cs} send={send} handled={['reveal', 'hire', 'keep', 'pass', 'continue']} />
+      <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Base report ▸</ChoiceBtn></div>
+    </section>
+  );
+}

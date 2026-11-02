@@ -139,6 +139,9 @@ export const P = {
     maxInjuries: 3,          // D-0305: the 4th kills
     healWpBase: 2,           // balance.md: one injury needs 2 + the merc's level WP of Doctor output
     healWpPerLevel: 1,
+    healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
+    healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
+                             // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
     lockerSize: 4,           // D-0304
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
@@ -151,6 +154,9 @@ export const P = {
     relicNoSubtype: 0.2,     // sketch: with the AI off, a relic of a Type with subtypes has none this often (the AI may pick none)
     marketRowPerOutput: 1,   // sketch: the Market wares' floor-star row (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
     marketGoodsQty: 5,       // sketch: units in one goods ware
+    marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
+                             // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
+    marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
     marketGoodsShare: 0.3,   // E-0039 r2 sketch: share of the stall's wares that are goods (was the quest drops' 0.25)
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
@@ -166,18 +172,22 @@ export const P = {
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    budgetDifficulty: { easy: 2.5, medium: 4, hard: 5 } as Record<string, number>, // E-0039 r2: medium 3.5 → 4 with its level +1
+    budgetDifficulty: { easy: 2.5, medium: 4, hard: 6 } as Record<string, number>, // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
     budgetPerLevel: 0.05,    // E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.15,
-    // balance.md: squad size 1 while the best fighter is below Lv 6, 2 at Lv 6–11, 3 from Lv 12 ([from level, size])
-    // E-0039 r3: 2 from Lv 4, 3 from Lv 10 (was 6 / 12: one fighter carried every quest and took 5× the home mercs' XP for 8 weeks)
-    squadSize: [[1, 1], [4, 2], [10, 3]] as [number, number][],
+    // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
+    // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
+    squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
-    levelOffset: { easy: -1, medium: 1, hard: 2 } as Record<string, number>, // quests.md Open details (E-0039 r2: medium 0 → +1; easy and medium were near-sure wins)
+    // quests.md Open details: quest level = the strongest squad's fighting level + this. E-0039 r4 (calib.ts, the sim on the
+    // auto-player's squads): easy −1 wins ~93%, medium +0 ~76%, hard +0 (4 fights, 2 mods) ~54%; at +1 / +2 (r2–r3) the
+    // medium read 59% and the hard 15%, so the board was "the medium" (r2 had moved medium 0 → +1 on the old estimate)
+    levelOffset: { easy: -1, medium: 0, hard: 0 } as Record<string, number>,
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
-    goodsBudgetShare: 0.2,   //   each takes 20% of the budget
+    goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
+                             //   bundles of 33 water or 16 coal ate its gold and twice paid less than the medium, playtest 4)
     ownGoodsDrop: 0.75,      // E-0039 r2 sketch: a goods bundle is one the base uses or builds with this often (quests.md Open details "Goods drops")
     goodsDiscount: 0.5,      //   counted at 50% (the bundle is worth 40% of the budget at home: the 2× goods discount, D-0305)
     unknownKinds: { recruit: 30, captive: 20, relic: 25, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns
@@ -190,14 +200,19 @@ export const P = {
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
-    checkBase: 0.5,          // quests.md Open details: pass = 50% + 10%/level over quest level + 1%/attr point, 5–95%
-    checkPerLevel: 0.1,
-    checkLevelShare: 0.5,    // E-0039 r2 sketch: a check is set at this share of the quest level (a trained home skill passes about half the time or better)
+    // quests.md Open details "Check odds" (E-0039 r4, ruling a: stars count): pass = base + perStar × the skill's star (0 if not
+    // held) + perLevel × (effective level − levelShare × quest level) + 1%/attr point, 5–95%. 3★ at the quest level ≈ 55–65%;
+    // 1★ ≈ 35–40%; no skill ≈ 5% (r3: 50% + 10%/level read 9–47% whatever the stars)
+    // r5: 5%/level over ¾ → 3%/level over ½ (playtest 4: a fighter's held but untrained skill read 5% at quest Lv 10, so
+    // only a stay-at-home specialist could pass; now a 3★ specialist ~65%, a fighter's 2★ untrained ~25%, no skill 5%)
+    checkBase: 0.15,
+    checkPerStar: 0.12,
+    checkPerLevel: 0.03,
+    checkLevelShare: 0.5,
     checkPerAttr: 0.01,
     checkClamp: [0.05, 0.95],
     checkReward: 0.1,        // quests.md Open details: ±10% of budget as gold
     checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
-    wipeKeep: 0.2,           // quests.md Open details (v4): a wipe keeps 20% of the banked gold
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
     targetGoodsMax: 0.5,     // quests.md Open details: a targeted goods bundle takes at most 50% of the budget
@@ -205,7 +220,16 @@ export const P = {
     targetGoldWeight: 0.25,  // sketch (D-0305): ticked gold joins the kind roll at this weight (the other kinds sum to 1; a slot that rolls it pays gold)
     targetGoodsStep: 0.1,    // sketch: a wanted goods bundle past targetGoodsMax shrinks to a part unit in these steps (stock is decimal, D-0301)
     modDeal: 4,              // D-0310: the battle mods come from an even-threat deal of about 4 (the boss is in every quest's last fight)
+    // mods that never share a quest: Swarm / Single target set the foe count (D-0295); E-0039 r5: Regenerating with Single target
+    // or Evasive stalls any squad without a Wounding answer (hard read 0% or ~100% by its mods more than its level, playtest 4)
+    modApart: [['Swarm', 'Single target'], ['Regenerating', 'Single target'], ['Regenerating', 'Evasive']] as [string, string][],
     checkSkillDeal: 5,       // ui-ai.md: a check-skill deal of about 5 (non-battle skills); the checks take from it
+    // quests.md Open details "Check skills" (E-0039 r5, Claude's reading): the deal leads with the skills the board's own squad
+    // (the strongest of the card's size) passes best, so a check is usually the squad's to answer (playtest 4: ~3 in 4 checks asked
+    // a skill nobody in a 2–3 fighter squad held, 5–15% losses); a "fails quest" gate only on a check that squad passes this often
+    checkSquadDeal: 3,       //   of the deal, this many are the squad's best skills; the rest are random
+    checkSquadSkill: 0.7,    //   each check takes a squad skill this often (else a random one: bring a specialist)
+    gateMinChance: 0.3,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
     // balance.md: Inn floor-star rows (v4), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + Inn tier steps + running Inn toggles
     innRows: [
@@ -287,7 +311,16 @@ export const P = {
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
     estimateGuessSeconds: 35, // balance.md: a fight lasts about 35 s (the estimate's first guess for time-limited mods)
     estimateFrontFirst: 0.5, // sketch (E-0039 playtest r3): the share of the estimate that loses the squad's damage front merc first (the sim's targeting) rather than pooling HP; 0.5 tracks the sim for two-merc squads
-    estimateSteep: 3.5, estimateMid: 1.4, // sketch, fit to the sim (600 fights): estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill
+    // estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill. E-0039 r4: fit by calib.ts
+    // to 22,000 sim fights (real squads, first fights and HP-carried later ones; was 3.5 / 1.4 from 600)
+    estimateSteep: 3, estimateMid: 1.5,
+    estimateCarry: 1.3,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59)
+    // E-0039 r4: measured (calib.ts, real squads from auto-player games, sim ÷ estimate): [fight length, foe damage a second],
+    // by the squad's size (the mercs who start the fight), then × each battle mod the quest has
+    estimateCal: {
+      'squad 1': [1.18, 0.85], 'squad 2': [1.22, 0.8], 'squad 3': [1.16, 0.64],
+      Swarm: [1, 1.09], 'Single target': [0.93, 1.29], Evasive: [1.06, 1.17], Thorns: [0.97, 1.26], Regenerating: [1.09, 0.89],
+    } as Record<string, [number, number]>,
   },
 
   // ------------------------------------------------------------ AI (stage 6)

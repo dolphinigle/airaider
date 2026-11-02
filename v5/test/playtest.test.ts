@@ -104,3 +104,71 @@ describe('E-0039 playtest r3 fixes', () => {
     expect(solo.ratio).toBeGreaterThan(0);
   });
 });
+
+describe('E-0039 playtest r4 fixes', () => {
+  const planBase = (seed: number): GameState => step(newGame({ seed }), { t: 'skipQuest' }).state;
+
+  it('End week names a need building with nobody home this week (its only worker away or unassigned)', () => {
+    let s = planBase(4);
+    s.gold = 1e4; s.stock.wood = 100;
+    const m = s.roster.mercs[0]!;
+    (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
+    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
+      s.base.prestige.held = 1000;
+      const ev: GameEvent[] = []; applyBaseCommand(s, cmd as never, ev);
+      expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    }
+    const end = (st: GameState) => choices(st).find(c => c.id === 'end')!;
+    expect(end(s).label).not.toContain('NOT SERVED');
+    s.quest.plan.squad = [m.id]; // the Server goes on the quest
+    expect(end(s).label).toContain('NOT SERVED: Food (Mess Hall: nobody home)');
+  });
+
+  it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
+    let s = planBase(4);
+    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone']) s.stock[g] = 1e4;
+    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }, { t: 'buy', building: 'Dormitory', node: 'relic' }] as const) {
+      s.base.prestige.held = 1000;
+      const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
+      expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    }
+    const mk = (id: string) => ({ id, name: `Relic ${id}`, type: 'Decor', subtype: 'Statue', star: 1, level: 1, craftsmanship: 1, qualities: [], slot: null, text: '' });
+    s.roster.relics.push(mk('r501') as never, mk('r502') as never);
+    s = step(s, { t: 'open', screen: 'dorm' }).state;
+    const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);
+    expect(ids).toContain('rel501r1'); expect(ids).toContain('rel502r2');
+    s = step(s, choices(s).find(c => c.id === 'rel501r1')!.cmd).state;
+    s = step(s, choices(s).find(c => c.id === 'rel502r2')!.cmd).state; // the same id after the first placement
+    expect(s.roster.relics.find(r => r.id === 'r502')!.slot).toEqual({ kind: 'room', index: 1 });
+    expect(choices(s).some(c => c.id === 'unrel501')).toBe(true);
+  });
+
+  it('the board odds count the checks that end a quest: gateChance is the product of their pass odds, 1 with none', async () => {
+    const { checkPreview, gateChance } = await import('../src/engine');
+    const s = newGame({ seed: 4 }), squad = [s.roster.mercs[0]!.id];
+    for (const q of s.quest.board) {
+      const gates = checkPreview(s, q, squad).filter(c => c.failsQuest);
+      expect(gateChance(s, q, squad)).toBeCloseTo(gates.reduce((p, c) => p * c.chance, 1), 9);
+      q.nodes.forEach(n => { if (n.kind === 'check') n.fail = { kind: 'fail' } as typeof n.fail; });
+      const all = checkPreview(s, q, squad);
+      if (all.length) expect(gateChance(s, q, squad)).toBeLessThan(1);
+    }
+  });
+
+  it('Unknowns ids (reveal, hire, keep, pass, sell) follow the thing, not its place: a chain never slides onto the next item', async () => {
+    const { newTicket } = await import('../src/engine/roster');
+    let s = planBase(4);
+    s = step(s, { t: 'open', screen: 'unknowns' }).state;
+    for (const k of ['relic', 'relic', 'recruit', 'recruit'] as const) s.roster.tickets.push(newTicket(s, k, 1, 1, 'quest'));
+    const before = new Map(choices(s).map(c => [c.id, JSON.stringify(c.cmd)]));
+    s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state; // the first goes: the rest keep their ids
+    for (const c of choices(s)) if (before.has(c.id) && c.cmd.t === 'reveal') expect(JSON.stringify(c.cmd)).toBe(before.get(c.id));
+    s = step(s, { t: 'reveal', ticket: 'all' }).state;
+    const sells = new Map(choices(s).filter(c => c.cmd.t === 'sell' || c.cmd.t === 'pass').map(c => [c.id, JSON.stringify(c.cmd)]));
+    const firstSell = choices(s).find(c => c.cmd.t === 'sell')!, firstPass = choices(s).find(c => c.cmd.t === 'pass')!;
+    s = step(s, firstSell.cmd).state;
+    s = step(s, firstPass.cmd).state;
+    for (const c of choices(s)) if (sells.has(c.id)) expect(JSON.stringify(c.cmd)).toBe(sells.get(c.id));
+    expect(choices(s).some(c => c.id === firstSell.id || c.id === firstPass.id)).toBe(false);
+  });
+});

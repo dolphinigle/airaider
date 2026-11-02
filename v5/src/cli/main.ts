@@ -18,7 +18,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
-       cli bench --seeds N --weeks N [--set k=v,k2=v2]   the balance bench: seeds 1..N offline, progress metrics (balance.md §2)
+       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
@@ -125,7 +125,7 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, choices(s)));
       return;
     case 'bench':
-      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set);
+      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1));
       return;
     case 'theme': { // D-0303: free text, outside choices (text parity with the GUI's theme box)
       s = load(path);

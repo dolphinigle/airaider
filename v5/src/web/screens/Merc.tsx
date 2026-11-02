@@ -1,0 +1,153 @@
+// Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (initials and a
+// silhouette until the character has art, D-0316); name, star, level, backstory; XP and the Level up click gated by Morale;
+// HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
+// sheet); work skills (common or specific, star, level, cap, attribute, gear); traits by kind; injuries; gear and locker
+// (wear, scrap, forge a material); room and relic; Dismiss. Captives use the same card (Terror for Morale).
+
+import { useState } from 'react';
+import type { Merc } from '../../engine/types';
+import { ABILITIES, ATTRS, COMMON_SKILLS, SKILL_ATTR, TRAIT_ATTRS, isWorkSkill, type SkillName } from '../../engine/data';
+import {
+  P, attr, attrBonus, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+} from '../../engine/index';
+import { SKILL_ICON, byId, findChoice, mercImg, pct, r1 } from '../look';
+import { ChoiceBtn, Face, Silhouette, Stars } from '../ui';
+import { ScreenHead } from './common';
+import { jobText } from './Board';
+import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './kit';
+import type { ScreenProps } from './props';
+
+const POSES = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'] as const;
+const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
+
+function Art({ m }: { m: Merc }) {
+  const splash = mercImg(m, 'splash');
+  return (
+    <div className="box art">
+      {splash ? <img className="splashimg" src={splash} alt={`${m.name}, splash art`} /> : <div className="splashimg sil-wrap"><Silhouette name={m.name} tone={m.captive ? 'cap' : 'merc'} /></div>}
+      {m.image
+        ? <div className="poses">{POSES.map(p => <img key={p} src={mercImg(m, p)!} alt={p} title={p} />)}</div>
+        : <p className="note small center">{m.captive ? 'A captive gets its art when kept, in Luna mode (D-0316).' : 'Art is drawn on hire, in Luna mode (D-0316); until then the silhouette stands in.'}</p>}
+    </div>
+  );
+}
+
+function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
+  const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
+  const attrName = isWorkSkill(k) ? SKILL_ATTR[k] : null;
+  return (
+    <tr>
+      <td>{SKILL_ICON[k] ?? '•'} {k}</td>
+      <td><span className="chip">{(COMMON_SKILLS as readonly string[]).includes(k) ? 'common' : 'specific'}</span></td>
+      <td><Stars n={v.star} /></td>
+      <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
+      <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
+      <td>{attrName ? `${ATTR_ICON[attrName]} ${attrName}` : ''}</td>
+      <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
+    </tr>
+  );
+}
+
+export function MercCard({ s, cs, send }: ScreenProps) {
+  const m = unitOf(s, s.screen.id ?? '');
+  const [sure, setSure] = useState(false);
+  if (!m) return <section className="screen"><ScreenHead title="Merc card" cs={cs} send={send} /><p className="note">Gone.</p></section>;
+  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), full = m.xp >= xpToNext(m);
+  const need = P.morale.forLevel[m.level + 1], mor = m.captive ? 'Terror' : 'Morale';
+  const fm = m.captive ? null : fightMerc(s, m, maxHp(m));
+  const kit = m.gear.locker.find(g => g.id === m.gear.worn);
+  const work = (Object.keys(m.skills) as SkillName[]).filter(k => !m.battle.some(b => b.skill === k)).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+  const forges = cs.filter(c => c.cmd.t === 'forge');
+  const housing = s.base.buildings[m.captive ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
+  return (
+    <section className="screen">
+      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb={`Roster › ${m.captive ? 'captive' : 'merc'} card`} cs={cs} send={send} />
+      <div className="mcard">
+        <Art m={m} />
+        <div className="box sheet">
+          <div className="mhead">
+            <Face m={m} big />
+            <div>
+              <h2>{m.name} <Stars n={m.star} /></h2>
+              <p className="note">Lv {m.level} {m.captive ? 'captive' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
+              {m.backstory && <p className="flav">{m.backstory}</p>}
+            </div>
+          </div>
+          <div className="kv">
+            <span>XP</span>
+            <span className="row end">
+              <span className="bar" title={`${m.xp} / ${xpToNext(m)}`}><i style={{ width: `${xpPct}%` }} /></span>
+              <span className="mono">{m.xp}/{xpToNext(m) === Infinity ? 'max' : xpToNext(m)}</span>
+              <ChoiceBtn c={lv} send={send} kind="small go" why={!full ? 'XP not full yet' : `Needs ${mor} ${need ?? '–'}`}>⤒ Level up{lv ? ` to ${m.level + 1}` : ''}</ChoiceBtn>
+              {full && !lv && need != null && <span className="chip warn">needs {mor} {need} (has {r1(m.morale)})</span>}
+            </span>
+          </div>
+          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)} · {m.captive ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
+          {fm && <div className="kv"><span>Power · dodge · damage taken · crit</span><span className="mono">{power(s, m)} · {pct(fm.dodge)} · {pct(fm.damageTaken)} · {pct(fm.crit)}</span></div>}
+
+          <h3>Attributes</h3>
+          <div className="attrs">{ATTRS.map(a => {
+            const v = attr(m, a), d = Math.round(attrBonus(m, a) * 100);
+            return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]}</small></div>;
+          })}</div>
+
+          {(!m.captive || m.battle.length > 0) && <>
+            <h3>Battle</h3>
+            {m.battle.length ? m.battle.map(b => {
+              const v = m.skills[b.skill], ab = fm?.abilities.find(x => x.id === b.ability), def = ABILITIES[b.ability];
+              return (
+                <div key={b.skill} className="bsk">
+                  <div className="row spread"><span><b>{SKILL_ICON[b.skill]} {b.skin ?? b.skill}</b> {v && <Stars n={v.star} />}</span><span className="mono">Lv {trainedLevel(m, b.skill)}{v ? ` / cap ${v.star >= 5 ? '—' : starCap(v.star)}` : ''}</span></div>
+                  <div><b>{b.name}</b>{def ? <span className="note"> · {def.effect}</span> : null}</div>
+                  {ab && <div className="note small">hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
+                  {b.mods.length > 0 && <div className="row">{b.mods.map((x, i) => <span key={i} className="chip gold">{modLabel(x)}</span>)}</div>}
+                </div>
+              );
+            }) : <p className="note">No battle skill: stands idle in a fight, goes for checks.</p>}
+          </>}
+
+          <h3>Skills</h3>
+          <div className="scroll"><table className="tbl">
+            <thead><tr><th>Skill</th><th /><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
+            <tbody>{(m.captive ? (Object.keys(m.skills) as SkillName[]) : work).map(k => <SkillRow key={k} m={m} k={k} />)}</tbody>
+          </table></div>
+
+          <h3>Traits</h3>
+          <div className="traits">{m.traits.map((t, i) => {
+            const shift = Object.entries(TRAIT_ATTRS[t.name] ?? {}).map(([a, n]) => `${a} ${sign(n as number)}`).join(', ');
+            const mo = P.morale.traitMorale[t.name];
+            return <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}{shift ? ` · ${shift}` : ''}{mo ? ` · Morale ${sign(mo)}` : ''}</small></span>;
+          })}</div>
+          {m.injuries.length > 0 && <div className="traits">{m.injuries.map((x, i) => <span key={i} className="trait inj"><b>✚ {x.name}</b><small>{x.attr} {P.roster.injuryAttr} until healed (Infirmary)</small></span>)}<span className="note">{m.injuries.length}/{P.roster.maxInjuries}: the next one kills</span></div>}
+
+          <h3>Gear</h3>
+          <p>{kit ? <><b>{kit.name}</b> <Stars n={kit.star} /> <span className="note">{gearSummary(kit)}</span></> : <span className="note">no kit worn</span>} <span className="note">· locker {m.gear.locker.length}/{P.roster.lockerSize}</span></p>
+          {m.gear.locker.filter(g => g.id !== m.gear.worn).map(g => {
+            const wear = findChoice(cs, 'wear', c => c.gear === g.id), scrap = findChoice(cs, 'scrap', c => c.gear === g.id);
+            return <div key={g.id} className="irow"><span>{g.name} <Stars n={g.star} /> <span className="note">{gearSummary(g)}</span></span><span className="row"><ChoiceBtn c={wear} send={send} kind="small">Wear</ChoiceBtn><ChoiceBtn c={scrap} send={send} kind="small">Scrap</ChoiceBtn></span></div>;
+          })}
+          {forges.length > 0 && <>
+            <span className="uh">Forge a material onto {m.name} (Smithy)</span>
+            {forges.map(c => <div key={c.id} className="irow"><span>{c.label.replace(/^Forge /, '').replace(/ onto .*$/, '')}</span><ChoiceBtn c={c} send={send} kind="small">Forge · {String(c.preview?.cost ?? '')}g</ChoiceBtn></div>)}
+          </>}
+          {!forges.length && s.roster.materials.length > 0 && <p className="note small">{s.roster.materials.length} material{s.roster.materials.length > 1 ? 's' : ''} to forge: {s.base.buildings.Smithy ? 'not one this merc can take now' : 'build a Smithy first'}.</p>}
+
+          <h3>Room · relic</h3>
+          {ri >= 0 ? <>
+            <p>{m.captive ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
+            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: m.captive ? 'cell' : 'room', index: ri }} />
+          </> : <p className="note">No room.</p>}
+
+          {dm && (
+            <div className="row end">
+              {!sure ? <button type="button" className="btn small danger" onClick={() => setSure(true)}>Dismiss…</button>
+                : <><span className="warnline">Dismiss {m.name} for good?</span><ChoiceBtn c={dm} send={send} kind="small danger">Yes, dismiss</ChoiceBtn><button type="button" className="btn small" onClick={() => setSure(false)}>Keep</button></>}
+            </div>
+          )}
+        </div>
+      </div>
+      <Rest cs={cs} send={send} handled={['levelUp', 'wear', 'scrap', 'forge', 'dismiss', 'placeRelic', 'unplaceRelic']} />
+    </section>
+  );
+}

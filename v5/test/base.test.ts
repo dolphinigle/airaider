@@ -6,7 +6,7 @@ import {
   prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
-import { applyEff, entryEffs } from '../src/engine/base/rules';
+import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
@@ -405,13 +405,29 @@ describe('the Infirmary (D-0305)', () => {
     build(s, 'Infirmary');
     run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
     run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
-    const ev = week(s); // 3.8 WP: the first (3 WP) heals, 0.8 goes into the second
-    expect(ev.filter(e => e.t === 'injury' && e.healed).length).toBe(1);
-    expect(pat!.injuries.map(i => i.name)).toEqual(['Black Eye']);
-    expect(pat!.injuries[0]!.wp).toBeCloseTo(workW(9) - (P.roster.healWpBase + P.roster.healWpPerLevel));
+    const need = P.roster.healWpBase + P.roster.healWpPerLevel, E = 1 + buildingMods(s, s.base.buildings.Infirmary!, activeNodes(s, s.base.buildings.Infirmary!), 0);
+    const wp = workW(9) * E * P.roster.healPerDoctorWp + P.roster.healPatientShare * need * E; // E-0039 r4: the Doctor × healPerDoctorWp, plus the base rate
+    const ev = week(s);
+    const healed = Math.min(2, Math.floor(wp / need));
+    expect(ev.filter(e => e.t === 'injury' && e.healed).length).toBe(healed);
+    if (healed < 2) expect(pat!.injuries[0]!.wp).toBeCloseTo(wp - need);
     week(s);
     expect(pat!.injuries).toEqual([]);
     expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([]);
+  });
+});
+
+describe('healing without a Doctor (E-0039 r4, ruling d)', () => {
+  it('a Patient heals slowly with nobody in the Doctor Job', () => {
+    const s = rich(), [, pat] = s.roster.mercs;
+    plain(pat!);
+    pat!.level = 5;
+    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: 0, week: 1 }];
+    build(s, 'Infirmary');
+    run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
+    week(s);
+    expect(pat!.injuries[0]!.wp).toBeGreaterThan(0);
+    expect(pat!.injuries[0]!.wp).toBeLessThan(P.roster.healWpBase + 5 * P.roster.healWpPerLevel);
   });
 });
 
