@@ -79,6 +79,7 @@ Rules:
 - **Dealt goal and boss words end Haiku's quest-card collapse.** Each card is its own call, so left free Haiku wrote 'clear them out' on 10 of 21 hooks and named 8 of 21 bosses 'Mother'; a hashed goal phrase and boss word (no rng) gave 27 of 29 distinct bosses and no 'Mother', with no refusals (E-0040)
 - **To restyle a set, describe the rendering wanted in plain words (outlines, hatching, shading) instead of naming an art genre.** Genre words in one subject (bara, kemono) gave only that unit their community's look; naming the genre for all barely moved the others, and texture words like gritty leak into the clothes (E-0041)
 - **A progress-metric bench plus one hand playtest each round tunes a progress game; neither alone does.** In E-0039 the bench passed every progress line from round 5 on, while each text-UI playtest still found a feel problem the metrics could not see (squad 3 making quests easy, wood as the chore wall while gold piled, the same two checks every quest), and the fix for each was then measured back on the bench and sim probes (E-0039)
+- **Furry chests come out as fur when the spec names a lighter chest color and puts fur on the muscle words.** gpt-image-2 low: 'a white muzzle and chest' or 'a cream chest and belly', plus 'huge furry pecs' or 'a fluffy tuft of chest fur', gave fur; 'bare chest', 'sleek fur' and definition words ('a six-pack', 'battle scars across the chest') gave skin (runs 19-21) (E-0041)
 
 ## Doesn't work
 
