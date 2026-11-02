@@ -27,6 +27,10 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 
 **Run 4 ($0.026; designer: "also their poses are kinda similar, especially the damaged poses"):** each sheet deals one variant for idle, attack, hurt and celebrate (`POSES` in `gen.mjs`); walk stays fixed and work varies by skill. All four clean. The sheets now differ: hurt reads as a buckling knee behind a forearm (wolfkin), doubled over a gut blow (human), an arm flung up against a blast (elf), spun half round (catkin); celebrate as a flex, a fist pump, a twirl, a jump. The elf's hurt is the weakest (close to a flinch). `samples/run4-four-samples.jpg`.
 
+**Run 5 ($0.026; designer: "make an artifact first then: with the proposed clothes, expressions, poses, any other details ... and body type too ... try for these four first"):** Claude built tables for the whole 372-sheet set (`tables.mjs`: races, six body types per gender, expressions, eyes, details, palettes, an outfit per skill, pose pools, picked by a hash of the combination) and rolled the four from them. The rolls gave distinct builds (a slim wolfkin, a bara human, an amazon elf, a full-figured catkin) but changed the characters the designer liked. The designer: "i asked u to make these four units first not the entire thing ... we want to get these four done first". `samples/run5-four-samples.jpg`; the tables are kept for later.
+
+**Specs for the four (no images):** `units.mjs` holds a hand-written spec per unit (build, face, clothes, gear, details, seven poses), keeping run 3-4's looks and giving each a distinct build (bara, tall V-taper, tall willowy, petite athletic). A run 6 was started and stopped at the designer's word ("dont generate"); nothing was saved, though the four calls may have been billed (about $0.025). The specs are on the page claude.ai/artifact/PWoCKXfyrvPj8LuTww1nWT for the designer to read.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

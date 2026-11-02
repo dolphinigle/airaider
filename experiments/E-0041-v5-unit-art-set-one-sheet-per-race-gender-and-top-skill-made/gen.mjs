@@ -3,6 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { compose } from './tables.mjs';
+import { UNITS, subject } from './units.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
@@ -28,10 +30,16 @@ Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}; 5 celebrate
 All six sprites share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
 ${STYLE}
 Background: plain flat solid magenta (#FF00FF); the image holds only the seven figures, their tools and the splash's effects.`;
-const id = process.argv[2];
+// run 5: node gen.mjs <race> <man|woman> <skill...> composes from tables.mjs; the old ids (run 1-4) still work.
+const [id, gender, ...skillWords] = process.argv.slice(2);
+let ARGS;
+if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer]]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
+else if (UNITS[id]) { const u = UNITS[id]; ARGS = [[subject(u), u.work, u.splash], [u.idle, u.attack, u.hurt, u.cheer]]; } // run 6
+else ARGS = [HEROES[id], POSES[id]];
+const tag = gender ? `${id}-${gender}` : id;
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-  body: JSON.stringify({ model: 'gpt-image-2', prompt: sheet(HEROES[id], POSES[id]), size: '2048x1024', quality: 'low', n: 1 }) });
+  body: JSON.stringify({ model: 'gpt-image-2', prompt: sheet(...ARGS), size: '2048x1024', quality: 'low', n: 1 }) });
 const j = await r.json();
 if (!j.data) { console.error('FAIL', id, r.status, JSON.stringify(j).slice(0, 300)); process.exit(1); }
-fs.writeFileSync(path.join(here, 'raw', `${id}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
-const u = j.usage; console.log('ok', id, 'out', u.output_tokens, 'cost $' + ((u.input_tokens * 5 + u.output_tokens * 30) / 1e6).toFixed(4));
+fs.writeFileSync(path.join(here, 'raw', `${tag}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
+const u = j.usage; console.log('ok', tag, 'out', u.output_tokens, 'cost $' + ((u.input_tokens * 5 + u.output_tokens * 30) / 1e6).toFixed(4));
