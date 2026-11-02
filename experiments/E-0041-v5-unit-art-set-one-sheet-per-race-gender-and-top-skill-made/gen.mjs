@@ -21,7 +21,8 @@ const POSES = { // run 4: each sheet deals one variant per slot, so sheets don't
   elf: ['standing with one hand on her hip, staff held loosely at her side', 'thrusting the staff forward, a burst of frost shooting from its tip', 'thrown backward by a blast, hair whipping, one arm flung up to her face', 'twirling in a happy spin, the staff held overhead'],
   catkin: ['standing in a loose, playful stance, one dagger flipped in her hand', 'a fast lunging double slash with both daggers', 'spun half around by the hit, head snapped aside, one eye shut in pain', 'jumping up with both daggers raised, tail swishing'],
 };
-const sheet = ([who, work, splash], [idle, attack, hurt, cheer]) => `Use: one character's art sheet for a Japanese anime mobile gacha game with kemono (furry) heroes: a splash portrait plus six in-battle sprites for a side-view auto-battler.
+// designer, 2026-11-02: "kemono (furry)" only for furry units
+const sheet = ([who, work, splash], [idle, attack, hurt, cheer], furry) => `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}: a splash portrait plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
 Splash (left third, filling its full height): ${splash}, with bright light streaks and sparks.
@@ -33,9 +34,9 @@ Background: plain flat solid magenta (#FF00FF); the image holds only the seven f
 // run 5: node gen.mjs <race> <man|woman> <skill...> composes from tables.mjs; the old ids (run 1-4) still work.
 const [id, gender, ...skillWords] = process.argv.slice(2);
 let ARGS;
-if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer]]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
-else if (UNITS[id]) { const u = UNITS[id]; ARGS = [[subject(u), u.work, u.splash], [u.idle, u.attack, u.hurt, u.cheer]]; } // run 6
-else ARGS = [HEROES[id], POSES[id]];
+if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
+else if (UNITS[id]) { const u = UNITS[id]; ARGS = [[subject(u), u.work, u.splash], [u.idle, u.attack, u.hurt, u.cheer], !!u.furry]; } // run 6
+else ARGS = [HEROES[id], POSES[id], true];
 const tag = gender ? `${id}-${gender}` : id;
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
   body: JSON.stringify({ model: 'gpt-image-2', prompt: sheet(...ARGS), size: '2048x1024', quality: 'low', n: 1 }) });

@@ -3,6 +3,7 @@
 export const UNITS = {
   wolfkin: {
     name: 'Wolfkin berserker (man, Two-handed)',
+    furry: true,
     colors: 'crimson red, golden tan and dark brown leather',
     personality: 'boisterous, cocky, big-hearted',
     expression: 'a cocky fanged grin; laughs loud, mouth wide open',

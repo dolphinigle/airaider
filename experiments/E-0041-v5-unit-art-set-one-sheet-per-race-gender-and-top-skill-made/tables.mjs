@@ -105,7 +105,7 @@ export function compose(race, gender, skill) {
   const palette = pick(PALETTES, key, 'palette');
   const look = R.fur ? `${pick(R.fur, key, 'fur')}` : `${pick(R.hair, key, 'hair')} hair, ${pick(R.skin, key, 'skin')} skin`;
   const parts = {
-    word, body, palette, look,
+    word, body, palette, look, fur: !!R.fur,
     eyes: pick(EYES, key, 'eyes'), expression: pick(EXPRESSIONS, key, 'expr'), detail: pick(DETAILS[gender], key, 'detail'),
     outfit: outfit.replace('{p}', palette), gear, work, role,
     splash: pick(SPLASH, key, 'splash'), idle: pick(IDLE, key, 'idle'), attack: pick(ATTACK, key, 'attack'), hurt: pick(HURT, key, 'hurt'), cheer: pick(CHEER, key, 'cheer'),
