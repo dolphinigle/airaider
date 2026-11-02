@@ -7,9 +7,9 @@
   "archetype": "Muscular alpha",
   "persona": "Alpha predator",
   "build": "muscular amazon",
-  "furry": true,
-  "body": "a muscular alpha furry build: towering amazon, broad shoulders, thick furry biceps, a firm furry belly, heavy thighs, full chest",
-  "face": "rust-red fur with a cream muzzle, throat and chest, a shaggy rust-red mane falling past her shoulders, gold eyes with dark lashes, strong cheekbones, a scar across her muzzle",
+  "furry": false,
+  "body": "a muscular alpha build: towering amazon, broad shoulders, thick muscular biceps, a firm toned belly, heavy thighs, full chest, rust-red wolf ears and a bushy rust-red wolf tail with a cream tip",
+  "face": "a human face with no fur, a shaggy rust-red mane of hair falling past her shoulders, bronze skin, gold eyes with dark lashes, strong cheekbones, a scar across the bridge of her nose",
   "personality": "fierce, brash, possessive, hunts what she wants",
   "expression": "a hungry, fanged grin, eyes narrowed on her prey",
   "colors": [
@@ -38,9 +38,9 @@
    "work": "intimidating: cracking her knuckles with a wide grin, one boot up on a felled log beside her with the greataxe buried in it"
   },
   "changed": [
-   "attack",
-   "work",
-   "body"
+   "furry",
+   "body",
+   "face"
   ]
  },
  {
@@ -51,9 +51,9 @@
   "archetype": "Athletic huntress",
   "persona": "Alpha predator",
   "build": "tall athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: tall and lean, a toned furry belly, defined shoulders, long powerful legs, curvy hips, full chest, thick white tail",
-  "face": "snow-white fur with a soft cream chest and belly and pale grey tips on her ears and muzzle, a narrow elegant muzzle, long straight white hair in a high ponytail, ice-green eyes with dark-rimmed lids",
+  "furry": false,
+  "body": "an athletic huntress build: tall and lean, a toned belly, defined shoulders, long powerful legs, curvy hips, full chest, snow-white wolf ears tipped pale grey and a thick white wolf tail",
+  "face": "a human face with no fur, long straight white hair in a high ponytail, pale skin, ice-green eyes with dark-rimmed lids, fine narrow features",
   "personality": "fierce, disciplined, proud, possessive of her prey",
   "expression": "a proud, cold stare with a hint of a predatory smile",
   "colors": [
@@ -82,8 +82,7 @@
    "work": "doctoring: kneeling by a wounded hunter lying beside her, a wooden splint and a bandage roll in one hand, wagging a finger of the other as she scolds him"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -96,9 +95,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: full bust, narrow waist, wide hips, thick thighs under an armored skirt, big fluffy tail",
-  "face": "grey fur with tan cheeks and legs and a tan throat, chest and belly, a notch in one ear, choppy grey hair with one side shaved short, heavy-lidded brown eyes, a full lower lip",
+  "furry": false,
+  "body": "a curvy hourglass build: full bust, narrow waist, wide hips, thick thighs under an armored skirt, grey wolf ears with tan insides, a notch in one, and a big fluffy grey wolf tail with a tan underside",
+  "face": "a human face with no fur, choppy grey hair with one side shaved short, olive skin, heavy-lidded brown eyes, a full lower lip",
   "personality": "sarcastic, rude, steady, secretly loyal",
   "expression": "a sullen scowl with one fang over her lip and faintly pink cheeks",
   "colors": [
@@ -115,7 +114,7 @@
     "#5a3a22"
    ]
   ],
-  "clothes": "a short steel cuirass ending above her furry midriff, forest-green straps, a short skirt of steel plates over her thick thighs, a forest-green hip cape, brown leather thigh-high boots",
+  "clothes": "a short steel cuirass ending above her bare midriff, forest-green straps, a short skirt of steel plates over her thick thighs, a forest-green hip cape, brown leather thigh-high boots",
   "gear": "a war hammer and a forest-green tower shield with a steel boss",
   "details": "a studded leather collar, a sticking plaster across her nose",
   "poses": {
@@ -127,8 +126,8 @@
    "work": "crafting: sitting on an upturned crate beside her propped-up shield, re-strapping its back, a buckle held in her teeth"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
    "clothes"
   ]
@@ -141,9 +140,9 @@
   "archetype": "Athletic huntress",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "lithe athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: lithe runner frame, a toned furry belly, long legs, curvy hips, full chest, short dense black fur",
-  "face": "soft black fur with a smoky grey chest and belly, a slim pointed muzzle, long black hair in a messy side ponytail with teal streaks, violet eyes",
+  "furry": false,
+  "body": "an athletic huntress build: lithe runner frame, a toned belly, long legs, curvy hips, full chest, black wolf ears and a sleek black wolf tail with a smoky grey underside",
+  "face": "a human face with no fur, long black hair in a messy side ponytail with teal streaks, fair skin, violet eyes, a sharp pointed chin",
   "personality": "sullen, sarcastic, teasing, secretly loyal",
   "expression": "a bored, half-lidded smirk",
   "colors": [
@@ -172,8 +171,7 @@
    "work": "athletics, a break: lounging on her back along a bench after laps, one knee up, a towel around her neck, smirking"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -186,11 +184,11 @@
   "archetype": "Curvy hourglass",
   "persona": "Arrogant diva",
   "build": "tall curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: tall, full bust, cinched waist, wide hips, long legs, soft fur, proud chin-up posture",
-  "face": "tan fur with a cream chest and belly, a black saddle down her back and a black-tipped muzzle, tall ears with gold rings, long glossy sable hair swept to one side, brown eyes with long lashes",
+  "furry": false,
+  "body": "a curvy hourglass build: tall, full bust, cinched waist, wide hips, long legs, proud chin-up posture, tall tan wolf ears with black tips and gold rings, and a tan wolf tail with a black stripe down the top",
+  "face": "a human face with no fur, long glossy sable hair swept to one side, light brown skin, brown eyes with long lashes, a proud straight nose",
   "personality": "vain, competitive, perfectionist, hides insecurity",
-  "expression": "chin up, looking down her muzzle with a superior smirk",
+  "expression": "chin up, looking down her nose with a superior smirk",
   "colors": [
    [
     "navy",
@@ -205,11 +203,11 @@
     "#c9a23a"
    ]
   ],
-  "clothes": "a navy military dress coat with gold buttons worn open over a white chest wrap and furry midriff, a navy skirt slit to the hip on one side, white thigh-high stockings, black heeled boots",
+  "clothes": "a navy military dress coat with gold buttons worn open over a white chest wrap and bare midriff, a navy skirt slit to the hip on one side, white thigh-high stockings, black heeled boots",
   "gear": "a katana in a navy sheath",
   "details": "a gold tassel on the katana hilt, a small hand mirror at her belt",
   "poses": {
-   "splash": "crouched low in a quick-draw stance, the katana half drawn from the sheath at her hip, coat tails flaring, the furry leg forward through the slit, face lifted to the viewer with a superior smirk",
+   "splash": "crouched low in a quick-draw stance, the katana half drawn from the sheath at her hip, coat tails flaring, the bare leg forward through the slit, face lifted to the viewer with a superior smirk",
    "idle": "one hand on the sheathed katana's hilt, the other flicking her hair, posing",
    "attack": "a flashing horizontal draw-cut to the right, the blade at full reach at the end of its arc, her body low and stretched long",
    "hurt": "staggered back clutching her coat closed, shocked and furious, the coat ripped off one shoulder and the skirt slit torn higher",
@@ -217,13 +215,12 @@
    "work": "tailoring: standing at a tall mirror beside her, fussing with her coat collar and frowning at a tiny crease, a rack of navy coats behind her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face",
+   "expression",
    "clothes",
-   "splash",
-   "posture"
+   "splash"
   ],
   "posture": "crouching"
  },
@@ -235,9 +232,9 @@
   "archetype": "Muscular alpha",
   "persona": "Alpha predator",
   "build": "muscular alpha",
-  "furry": true,
-  "body": "a muscular alpha furry build: thick and powerful, a firm furry belly, huge furry biceps, heavy thighs, full chest",
-  "face": "tawny fur with dark brindle stripes and a cream chest and belly, a split ear, a square jaw, short spiky tawny hair, amber eyes, a scar through one brow",
+  "furry": false,
+  "body": "a muscular alpha build: thick and powerful, a firm toned belly, huge muscular biceps, heavy thighs, full chest, tawny wolf ears with dark brindle stripes, one split, and a brindled tawny wolf tail",
+  "face": "a human face with no fur, short spiky tawny hair, deep brown skin, amber eyes, a square jaw, a scar through one brow",
   "personality": "fierce, blunt, competitive, laughs hard",
   "expression": "a wide, fierce grin with teeth bared",
   "colors": [
@@ -254,7 +251,7 @@
     "#ecebe4"
    ]
   ],
-  "clothes": "a red wrap sports top, black fighting shorts slit at the thighs with a red waistband, white wraps on her shins, furry clawed feet",
+  "clothes": "a red wrap sports top, black fighting shorts slit at the thighs with a red waistband, white wraps on her shins, bare feet",
   "gear": "white-taped fists and steel bracers",
   "details": "a red headband with long trailing ends",
   "poses": {
@@ -266,8 +263,7 @@
    "work": "roguery, cheating: elbow planted on a barrel beside her for an arm-wrestle with an unseen rival, grinning, sneaking a horseshoe into her wrist wraps with the other hand"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face",
    "clothes"
@@ -281,9 +277,9 @@
   "archetype": "Athletic huntress",
   "persona": "Cool kuudere",
   "build": "lean athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: lean and long-legged, defined shoulders, a toned furry belly, curvy hips, full chest, thick brown tail",
-  "face": "warm brown fur, darker along her back, with lighter cheeks and a cream chest and belly, a narrow muzzle, long brown hair in a neat braid over one shoulder, green eyes",
+  "furry": false,
+  "body": "an athletic huntress build: lean and long-legged, defined shoulders, a toned belly, curvy hips, full chest, warm brown wolf ears and a thick brown wolf tail, darker along the top",
+  "face": "a human face with no fur, long brown hair in a neat braid over one shoulder, olive skin, green eyes, fine narrow features",
   "personality": "cold, composed, sharp-eyed, deadpan, quietly devoted",
   "expression": "a cold, deadpan stare",
   "colors": [
@@ -300,7 +296,7 @@
     "#8a3f1f"
    ]
   ],
-  "clothes": "a sage-green ranger tunic laced up the front and open to a deep neckline over her furry chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
+  "clothes": "a sage-green ranger tunic laced up the front and open to a deep neckline over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
   "gear": "a shortbow and a quiver at her hip",
   "details": "a feather tied into her braid, a small mole under one eye",
   "poses": {
@@ -312,12 +308,10 @@
    "work": "lore: sitting cross-legged by a lamp, sketching on a long map unrolled across the ground beside her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face",
-   "clothes",
-   "posture"
+   "clothes"
   ],
   "posture": "kneeling"
  },
@@ -329,9 +323,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "compact curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: compact and springy, full bust, narrow waist, round hips, thick thighs, fluffy ginger tail",
-  "face": "ginger fur with a cream muzzle, cheeks, chest and belly, a small button nose, a short fluffy ginger bob with bangs, bright brown eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: compact and springy, full bust, narrow waist, round hips, thick thighs, ginger wolf ears with cream insides and a fluffy ginger wolf tail with a cream tip",
+  "face": "a human face with no fur, a short fluffy ginger bob with bangs, rosy fair skin, bright brown eyes, a small button nose",
   "personality": "bratty, sarcastic, show-off, secretly loyal",
   "expression": "a bratty grin with her tongue out",
   "colors": [
@@ -360,8 +354,8 @@
    "work": "performing: lounging on her side on top of a long crate, spinning a chakram on one outstretched finger, looking bored"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face"
   ]
  },
@@ -373,9 +367,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Smug femme fatale",
   "build": "curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: big bust, narrow waist, full hips, thick thighs, long legs, soft deep-red fur",
-  "face": "deep red fur with black-tipped ears and a cream chest and belly, a sleek narrow muzzle, long wavy jet-black hair pinned up with loose strands, amber eyes with long lashes",
+  "furry": false,
+  "body": "a curvy hourglass build: big bust, narrow waist, full hips, thick thighs, long legs, deep-red wolf ears with black tips and a fluffy deep-red wolf tail with a black tip",
+  "face": "a human face with no fur, long wavy jet-black hair pinned up with loose strands, warm bronze skin, amber eyes with long lashes, sleek fine features",
   "personality": "sultry, teasing, hot-tempered, dangerous charm",
   "expression": "a sultry, half-lidded smile",
   "colors": [
@@ -394,20 +388,21 @@
   ],
   "clothes": "a sleeveless open-backed black silk qipao embroidered with ember-orange flames, slit to the hip on both sides, gold arm cuffs, black heeled sandals",
   "gear": "a pair of war fans that burst into flame",
-  "details": "a gold hairpin, ember-orange painted claws",
+  "details": "a gold hairpin, ember-orange painted nails",
   "poses": {
    "splash": "turning in a dance with her hips swung out, one open fan sweeping a ring of fire around her and the other at her hip, the dress slits flaring, looking back at the viewer over her shoulder with a sultry smile",
    "idle": "fanning herself lazily with one open fan, the other closed at her hip, weight on one leg",
    "attack": "both fans swept out to the right at full reach in a wide arc, a long wave of fire rolling out ahead",
    "hurt": "thrown back a step with the fans crossed to block, eyes flashing with anger, the dress slit torn higher and the high collar ripped open",
    "cheer": "a twirl with both fans open, laughing behind one of them",
-   "work": "smithing: holding a blade at arm's length by its tang and heating it in her furry palm as flames curl along it, an anvil beside her, smirking"
+   "work": "smithing: holding a blade at arm's length by its tang and heating it in her bare palm as flames curl along it, an anvil beside her, smirking"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
-   "face"
+   "face",
+   "details",
+   "work"
   ]
  },
  {
@@ -418,9 +413,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Cool kuudere",
   "build": "tall curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: tall and long-limbed, full bust, narrow waist, wide hips, soft silver fur, graceful poise",
-  "face": "pale silver fur with a white muzzle, throat, chest and belly, a long, elegant wolf muzzle with a black nose, long straight chestnut-brown hair with blunt bangs, pale blue eyes with frost on the lashes",
+  "furry": false,
+  "body": "a curvy hourglass build: tall and long-limbed, full bust, narrow waist, wide hips, graceful poise, pale silver wolf ears with white insides and a long silver wolf tail with a white tip",
+  "face": "a human face with no fur, long straight chestnut-brown hair with blunt bangs, pale porcelain skin, pale blue eyes with frost on the lashes, long elegant features",
   "personality": "cold, composed, precise, quietly devoted",
   "expression": "an icy, unbothered stare",
   "colors": [
@@ -437,7 +432,7 @@
     "#c6ccd4"
    ]
   ],
-  "clothes": "a pale-blue bodysuit with a plunging silver-edged neckline over her furry chest, a sheer white skirt panel open at the front, a short white capelet, silver thigh-high boots",
+  "clothes": "a pale-blue bodysuit with a plunging silver-edged neckline over her chest, a sheer white skirt panel open at the front, a short white capelet, silver thigh-high boots",
   "gear": "an ice-crystal wand",
   "details": "a silver snowflake hair ornament",
   "poses": {
@@ -449,8 +444,7 @@
    "work": "survival: sitting on a stool beside a hole in the ice with a thick fur wrap around her shoulders, a fishing line held out over it, a small pile of caught fish next to her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face",
    "clothes"
@@ -464,9 +458,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: full chest, narrow waist, wide hips, long legs, fluffy merle fur, big tail",
-  "face": "blue-grey merle fur with dark patches and a pale grey chest and belly, shaggy blue-grey hair with a cherry-red streak, one blue eye and one brown eye, a fang showing",
+  "furry": false,
+  "body": "a curvy hourglass build: full chest, narrow waist, wide hips, long legs, blue-grey merle wolf ears with dark patches and a big fluffy merle wolf tail",
+  "face": "a human face with no fur, shaggy blue-grey hair with a cherry-red streak, light tan skin, one blue eye and one brown eye, a fang showing",
   "personality": "rude, impulsive, sarcastic, secretly loyal",
   "expression": "a rude sneer with one brow cocked",
   "colors": [
@@ -495,13 +489,9 @@
    "work": "cooking: holding a pan out at arm's length and zapping it with sparks from her other hand to heat it, annoyed, a cracked egg dripping off the edge"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
-   "face",
-   "splash",
-   "posture",
-   "hurt"
+   "face"
   ],
   "posture": "crouching"
  },
@@ -513,9 +503,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Cool kuudere",
   "build": "soft curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: soft full curves, narrow waist, wide hips, long legs, pale gold fur, serene upright posture",
-  "face": "pale gold fur with cream cheeks and a cream chest and belly, a gentle muzzle, long soft chestnut hair in a loose low braid under a sheer veil, warm brown eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: soft full curves, narrow waist, wide hips, long legs, serene upright posture, pale gold wolf ears and a soft pale gold wolf tail with a cream tip",
+  "face": "a human face with no fur, long soft chestnut hair in a loose low braid under a sheer veil, warm brown skin, warm brown eyes, gentle soft features",
   "personality": "composed, cool, devout, quietly devoted",
   "expression": "a calm, cool half-smile with half-closed eyes",
   "colors": [
@@ -532,7 +522,7 @@
     "#8fb4dc"
    ]
   ],
-  "clothes": "a white and gold priestess robe with a deep plunging neckline over her furry chest, open at both sides from the hip down, a gold corset belt, a sheer soft-blue veil, gold sandals laced up the calves",
+  "clothes": "a white and gold priestess robe with a deep plunging neckline over her chest, open at both sides from the hip down, a gold corset belt, a sheer soft-blue veil, gold sandals laced up the calves",
   "gear": "a golden staff topped with a halo ring",
   "details": "a gold circlet with a blue gem, a white ribbon tied on her tail",
   "poses": {
@@ -544,8 +534,8 @@
    "work": "leading a prayer for the troops: the staff held out wide over a long row of lit candles, eyes closed, one hand on her chest"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
    "clothes"
   ]
@@ -558,9 +548,9 @@
   "archetype": "Plush thick",
   "persona": "Smug femme fatale",
   "build": "plush thick",
-  "furry": true,
-  "body": "a plush thick furry build: very wide hips, heavy thighs, soft belly, full chest, extra-fluffy black fur and tail",
-  "face": "black fur with a white star on her chest, a sleek muzzle with dark purple lips, long glossy wine-red waves swept over one shoulder, glowing red eyes",
+  "furry": false,
+  "body": "a plush thick build: very wide hips, heavy thighs, soft belly, full chest, black wolf ears and an extra-fluffy black wolf tail with a white tip",
+  "face": "a human face with no fur, long glossy wine-red waves swept over one shoulder, pale skin, glowing red eyes, sleek features, dark purple lips",
   "personality": "seductive, mocking, cold, dangerous charm",
   "expression": "a mocking, heavy-lidded smirk",
   "colors": [
@@ -577,9 +567,9 @@
     "#8e0f1c"
    ]
   ],
-  "clothes": "a deep-purple corset gown with a sweetheart neckline over her furry chest and off-shoulder black lace sleeves, the skirt open at the front over black lace thigh-high stockings and garters, blood-red heels",
+  "clothes": "a deep-purple corset gown with a sweetheart neckline over her chest and off-shoulder black lace sleeves, the skirt open at the front over black lace thigh-high stockings and garters, blood-red heels",
   "gear": "a cursed black grimoire",
-  "details": "a blood-red gem choker, black painted claws",
+  "details": "a blood-red gem choker, black painted nails",
   "poses": {
    "splash": "reclining sideways on a coil of shadow smoke above the ground, hips tilted, legs crossed, the grimoire open in one hand, crooking a finger at the viewer",
    "idle": "the grimoire open on one forearm, the other hand on her wide hip",
@@ -589,11 +579,11 @@
    "work": "negotiating: signing a long glowing contract that unrolls across a table beside her, smiling sweetly"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
    "clothes",
-   "posture"
+   "details"
   ],
   "posture": "sitting"
  },
@@ -605,9 +595,9 @@
   "archetype": "Athletic huntress",
   "persona": "Alpha predator",
   "build": "athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: lean, a toned furry belly, defined shoulders, strong legs, curvy hips, full chest, wild banded fur",
-  "face": "wild banded grey agouti fur with lighter cheeks and a cream chest and belly, a sharp muzzle, wild shaggy grey-brown hair, amber eyes",
+  "furry": false,
+  "body": "an athletic huntress build: lean, a toned belly, defined shoulders, strong legs, curvy hips, full chest, banded grey agouti wolf ears and a wild banded grey wolf tail",
+  "face": "a human face with no fur, wild shaggy grey-brown hair, sun-browned tan skin, amber eyes, sharp features",
   "personality": "fierce, scrappy, possessive of her pack, hunts what she wants",
   "expression": "a fierce, toothy grin",
   "colors": [
@@ -636,8 +626,7 @@
    "work": "animal handling: grooming the feathers of her hawk on a perch beside her with a gentle smile"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -650,9 +639,9 @@
   "archetype": "Plush thick",
   "persona": "Fierce pack mother",
   "build": "plush thick",
-  "furry": true,
-  "body": "a plush thick furry build: soft and big, very wide hips, heavy thighs, soft belly over some muscle, full chest, extra-fluffy tail",
-  "face": "tawny grey fur with a cream muzzle, chest and belly, soft round cheeks, long wavy tawny-grey hair tied loosely with a vine, green eyes",
+  "furry": false,
+  "body": "a plush thick build: soft and big, very wide hips, heavy thighs, soft belly over some muscle, full chest, tawny-grey wolf ears and an extra-fluffy tawny-grey wolf tail with a cream tip",
+  "face": "a human face with no fur, long wavy tawny-grey hair tied loosely with a vine, rosy fair skin, green eyes, soft round cheeks",
   "personality": "warm, nurturing, protective, ferociously loyal",
   "expression": "a warm, motherly smile",
   "colors": [
@@ -681,10 +670,9 @@
    "work": "gardening: watering a long row of seedlings beside her, eyes closed, humming"
   },
   "changed": [
-   "attack",
-   "work",
-   "face",
-   "posture"
+   "furry",
+   "body",
+   "face"
   ],
   "posture": "kneeling"
  },
@@ -696,9 +684,9 @@
   "archetype": "Athletic huntress",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "long-legged athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: long runner legs, lean muscle, a toned furry belly, curvy hips, full chest, thick tail",
-  "face": "black and white husky fur with a dark mask over the eyes and a white chest and belly, a slim muzzle, a high black ponytail with a white streak, ice-blue eyes",
+  "furry": false,
+  "body": "an athletic huntress build: long runner legs, lean muscle, a toned belly, curvy hips, full chest, black husky wolf ears with white insides and a thick black-and-white husky tail",
+  "face": "a human face with no fur, a high black ponytail with a white streak, brown skin, ice-blue eyes with dark smoky liner, a slim face",
   "personality": "sullen, driven, sarcastic, secretly loyal",
   "expression": "a sullen, competitive glare",
   "colors": [
@@ -727,8 +715,7 @@
    "work": "sprinting full tilt in a long stride to the right, tongue out, bursting through a finish-line ribbon"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -741,9 +728,9 @@
   "archetype": "Muscular alpha",
   "persona": "Alpha predator",
   "build": "muscular alpha",
-  "furry": true,
-  "body": "a muscular alpha furry build: broad shoulders, hefty furry biceps, a firm furry belly, heavy thighs, full chest",
-  "face": "dark grey fur with a grey muzzle and a pale grey chest and belly, a shaggy charcoal mane pushed back by a headlamp strap, copper eyes, a chipped fang",
+  "furry": false,
+  "body": "a muscular alpha build: broad shoulders, hefty muscular biceps, a firm toned belly, heavy thighs, full chest, dark grey wolf ears and a bushy dark grey wolf tail with a pale grey underside",
+  "face": "a human face with no fur, a shaggy charcoal mane of hair pushed back by a headlamp strap, deep brown skin, copper eyes, a chipped fang",
   "personality": "fierce, possessive, crude jokes, grins in a fight",
   "expression": "a crude, wide grin",
   "colors": [
@@ -772,8 +759,7 @@
    "work": "a big two-handed pickaxe swing into a rock face at her right, chips flying, a loaded ore cart behind her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -786,9 +772,9 @@
   "archetype": "Plush thick",
   "persona": "Smug femme fatale",
   "build": "plush thick",
-  "furry": true,
-  "body": "a plush thick furry build: very wide hips, heavy thighs, soft belly, full chest, fluffy fawn fur and tail",
-  "face": "fawn fur with a white mask over the muzzle and cheeks and a white chest and belly, red lips, soft fawn hair in a loose bun with strands falling free, dark eyes",
+  "furry": false,
+  "body": "a plush thick build: very wide hips, heavy thighs, soft belly, full chest, fawn wolf ears with white insides and a fluffy fawn wolf tail with a white tip",
+  "face": "a human face with no fur, soft fawn hair in a loose bun with strands falling free, warm brown skin, dark eyes, red lips",
   "personality": "teasing, seductive, bossy, hums while cooking",
   "expression": "a teasing smirk with a wink",
   "colors": [
@@ -805,7 +791,7 @@
     "#e0525c"
    ]
   ],
-  "clothes": "a cherry-red off-shoulder blouse with a deep sweetheart neckline over her furry chest, a red gingham apron tied tight around her waist, a short white ruffled skirt, red heeled shoes",
+  "clothes": "a cherry-red off-shoulder blouse with a deep sweetheart neckline over her chest, a red gingham apron tied tight around her waist, a short white ruffled skirt, red heeled shoes",
   "gear": "a rolling pin and a cleaver",
   "details": "a smudge of flour on her nose, a red bandana in her hair",
   "poses": {
@@ -817,8 +803,8 @@
    "work": "rolling out a long sheet of dough on the table beside her, flour on her nose, humming"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
    "clothes"
   ]
@@ -831,9 +817,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: full bust, narrow waist, wide hips, thick thighs, strong hands, sawdust in her soft fur",
-  "face": "brown fur with a darker saddle and a tan muzzle, chest and belly, messy brown hair in a short ponytail, green eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: full bust, narrow waist, wide hips, thick thighs, strong hands, brown wolf ears and a brown wolf tail with a darker stripe down the top and sawdust in it",
+  "face": "a human face with no fur, messy brown hair in a short ponytail, tan skin, green eyes",
   "personality": "grumpy, rude, focused, secretly tender",
   "expression": "a grumpy pout with a furrowed brow",
   "colors": [
@@ -852,7 +838,7 @@
   ],
   "clothes": "a mustard tube top, brown leather work overalls with one strap hanging loose at her hip, a teal bandana around her neck, rolled cuffs, work boots, a carpenter's tool belt",
   "gear": "a mallet and a chisel",
-  "details": "a pencil behind one ear, sawdust on her muzzle",
+  "details": "a pencil behind one ear, sawdust on her cheek",
   "poses": {
    "splash": "striding over a half-carved log with the mallet swung back for a blow and the chisel in her other hand, hips twisted, wood chips flying, scowling irritably at the viewer",
    "idle": "the mallet on her shoulder, twirling the chisel in her other hand, slouching",
@@ -862,10 +848,10 @@
    "work": "sanding a long bow stave laid across two sawhorses beside her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
-   "face"
+   "face",
+   "details"
   ]
  },
  {
@@ -876,9 +862,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Arrogant diva",
   "build": "model hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: full bust, tiny waist, wide hips, long legs, fluffy white fur, model poise",
-  "face": "fluffy white fur with a soft pink nose and a cream chest and belly, voluminous fluffy white hair in big curls, blue eyes with long lashes, a beauty mark under one eye",
+  "furry": false,
+  "body": "a curvy hourglass build: full bust, tiny waist, wide hips, long legs, model poise, fluffy white wolf ears with pink insides and a big fluffy white wolf tail",
+  "face": "a human face with no fur, voluminous fluffy white hair in big curls, fair porcelain skin, blue eyes with long lashes, a soft pink nose, a beauty mark under one eye",
   "personality": "vain, fashionable, picky, competitive",
   "expression": "a vain, self-satisfied smile with her nose in the air",
   "colors": [
@@ -895,11 +881,11 @@
     "#faf8fb"
    ]
   ],
-  "clothes": "a lavender corset dress of her own design with a plunging neckline over her furry chest and a short sheer pink tulle skirt, white lace gloves to the elbow, white heeled boots",
+  "clothes": "a lavender corset dress of her own design with a plunging neckline over her chest and a short sheer pink tulle skirt, white lace gloves to the elbow, white heeled boots",
   "gear": "tailor's shears and a measuring tape",
   "details": "a pincushion on her wrist, a pink bow on one ear",
   "poses": {
-   "splash": "a runway strut toward the viewer, one leg crossed in front and a hip thrown out, the shears snapping open at her hip, the measuring tape flung in a ribbon arc around her, chin up, eyeing the viewer down her muzzle",
+   "splash": "a runway strut toward the viewer, one leg crossed in front and a hip thrown out, the shears snapping open at her hip, the measuring tape flung in a ribbon arc around her, chin up, eyeing the viewer down her nose",
    "idle": "the measuring tape draped around her neck, one hand on her hip in a model pose",
    "attack": "a long snipping lunge to the right, the shears open at full reach, the measuring tape trailing behind her",
    "hurt": "shrinking back clutching her bodice, horrified at the damage, the tulle skirt ripped and the corset laces snapped",
@@ -907,10 +893,11 @@
    "work": "pinning a long gown on a dress dummy beside her, pins held in her mouth, a bolt of fabric draped over her arm"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
-   "clothes"
+   "clothes",
+   "splash"
   ]
  },
  {
@@ -921,9 +908,9 @@
   "archetype": "Athletic huntress",
   "persona": "Alpha predator",
   "build": "lean athletic huntress",
-  "furry": true,
-  "body": "an athletic huntress furry build: lean and hard, a toned furry belly, scarred shoulders, long powerful legs, curvy hips, thick tail",
-  "face": "grizzled grey fur with a pale muzzle and a pale cream chest and belly, a torn ear, a scar along one cheek, rough short grey hair, yellow eyes",
+  "furry": false,
+  "body": "an athletic huntress build: lean and hard, a toned belly, scarred shoulders, long powerful legs, curvy hips, grizzled grey wolf ears, one torn, and a thick grizzled grey wolf tail",
+  "face": "a human face with no fur, rough short grey hair, weathered olive skin, yellow eyes, a scar along one cheek",
   "personality": "fierce, self-reliant, wary, hunts what she wants",
   "expression": "a wary, predatory stare",
   "colors": [
@@ -940,7 +927,7 @@
     "#e3dac4"
    ]
   ],
-  "clothes": "a khaki wrap top tied tight across her chest, an olive hooded cloak, khaki shorts cut high on the thighs, a bone-buckled belt with pouches and a knife sheath, wrapped calves, furry clawed feet",
+  "clothes": "a khaki wrap top tied tight across her chest, an olive hooded cloak, khaki shorts cut high on the thighs, a bone-buckled belt with pouches and a knife sheath, wrapped calves, bare feet",
   "gear": "a hunting knife and a rolled bedroll",
   "details": "a necklace of bone teeth",
   "poses": {
@@ -952,12 +939,10 @@
    "work": "kneeling beside a stone fire ring, striking flint over a pile of tinder, her bedroll unrolled next to it"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face",
-   "clothes",
-   "posture"
+   "clothes"
   ],
   "posture": "crouching"
  },
@@ -969,9 +954,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Arrogant diva",
   "build": "dancer hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: dancer curves, full bust, narrow waist, wide hips, long legs, soft fur",
-  "face": "black and white fur with a white blaze down the muzzle and a white chest and belly, long black hair with a white streak, violet eyes with gold eyeshadow",
+  "furry": false,
+  "body": "a curvy hourglass build: dancer curves, full bust, narrow waist, wide hips, long legs, black wolf ears with white tips and a black wolf tail with a white tip",
+  "face": "a human face with no fur, long black hair with a white streak, deep brown skin, violet eyes with gold eyeshadow",
   "personality": "dramatic, vain, flirty, hides insecurity",
   "expression": "a dramatic, flirty smile",
   "colors": [
@@ -1000,8 +985,7 @@
    "work": "mid-song with her eyes closed, strumming the lyre, one arm flung out wide, thrown roses scattered at her feet"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -1014,9 +998,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Smug femme fatale",
   "build": "tall poised hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: tall and poised, full bust, narrow waist, wide hips, long legs, soft sable fur",
-  "face": "fawn fur with dark tips, a dark muzzle and a cream chest and belly, long sleek sable hair in a low ponytail over one shoulder, sly gold eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: tall and poised, full bust, narrow waist, wide hips, long legs, fawn wolf ears with dark tips and a sleek sable wolf tail",
+  "face": "a human face with no fur, long sleek sable hair in a low ponytail over one shoulder, olive skin, sly gold eyes",
   "personality": "shrewd, seductive, teasing, ruthless",
   "expression": "a sly, knowing smile",
   "colors": [
@@ -1038,17 +1022,17 @@
   "details": "a gold monocle on a chain, gold rings on her fingers",
   "poses": {
    "splash": "a power stance seen from a low angle, weight thrown onto one hip and shoulders turned, the abacus slung over her shoulder and the ledger tucked under her arm, flicking a gold coin off her thumb toward the viewer with a sly smile",
-   "idle": "flicking abacus beads with one claw, the ledger on her hip",
+   "idle": "flicking abacus beads with one fingernail, the ledger on her hip",
    "attack": "a big sideways swing of the heavy abacus to the right at full reach, beads rattling",
    "hurt": "staggered back with papers flying, scowling, the jacket ripped off one shoulder and the skirt slit torn higher",
    "cheer": "fanning a handful of gold coins with a smug smile",
    "work": "leaning across a desk at her right to shake on a deal, her hand held out at full reach, a signed contract in the other hand, a sly smile"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
-   "face"
+   "face",
+   "idle"
   ]
  },
  {
@@ -1059,9 +1043,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
   "build": "tall curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: tall, full bust, narrow waist, wide hips, strong thighs, a battle scar on one arm",
-  "face": "grey and buff fur with a buff muzzle and a buff chest and belly, a strong jaw, short grey and buff hair swept back, amber eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: tall, full bust, narrow waist, wide hips, strong thighs, a battle scar on one arm, grey wolf ears with buff insides and a grey-and-buff wolf tail",
+  "face": "a human face with no fur, short grey and buff hair swept back, tan skin, amber eyes, a strong jaw",
   "personality": "sarcastic, stern, rude to rank, secretly loyal",
   "expression": "a stern, irritated glare with one brow cocked",
   "colors": [
@@ -1090,8 +1074,8 @@
    "work": "pointing the baton at a big war map pinned to a board beside her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face"
   ]
  },
@@ -1103,9 +1087,9 @@
   "archetype": "Muscular alpha",
   "persona": "Alpha predator",
   "build": "big muscular alpha",
-  "furry": true,
-  "body": "a muscular alpha furry build: big and broad, thick furry biceps, heavy thighs, a firm furry belly, full chest",
-  "face": "black fur with rust points on the muzzle, brows and chest, a scar across her muzzle, long black hair shaved on one side, amber eyes",
+  "furry": false,
+  "body": "a muscular alpha build: big and broad, thick muscular biceps, heavy thighs, a firm toned belly, full chest, black wolf ears with rust insides and a black wolf tail with rust underneath",
+  "face": "a human face with no fur, long black hair shaved on one side, bronze skin, amber eyes, a scar across her nose and one cheek",
   "personality": "menacing, terse, fierce, possessive of her own",
   "expression": "a menacing glare, lip curled over her fangs",
   "colors": [
@@ -1122,7 +1106,7 @@
     "#5a5e63"
    ]
   ],
-  "clothes": "an open black leather vest over a blood-red chest wrap, black leather pants laced up the sides to show fur, iron studs, heavy iron-toed boots",
+  "clothes": "an open black leather vest over a blood-red chest wrap, black leather pants laced up the sides to show skin, iron studs, heavy iron-toed boots",
   "gear": "a spiked club and iron chains",
   "details": "iron hoops in her ears, a spiked collar",
   "poses": {
@@ -1134,9 +1118,9 @@
    "work": "intimidating: one boot on a toppled stool beside her, leaning over it to glare down at someone out of view, a chain pulled taut between her fists"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
+   "face",
    "clothes"
   ]
  },
@@ -1148,9 +1132,9 @@
   "archetype": "Slim lanky",
   "persona": "Cool kuudere",
   "build": "slim lanky",
-  "furry": true,
-  "body": "a slim lanky furry build: tall and willowy, small chest, long slender legs and arms, narrow hips, elegant neck, neat patchy fur",
-  "face": "patchy grey and white piebald fur with a white chest and belly, a long slim muzzle, a neat dark-grey bob with long bangs, green eyes behind big round glasses",
+  "furry": false,
+  "body": "a slim lanky build: tall and willowy, small chest, long slender legs and arms, narrow hips, elegant neck, piebald grey-and-white wolf ears and a patchy grey-and-white wolf tail",
+  "face": "a human face with no fur, a neat dark-grey bob with long bangs, pale skin, green eyes behind big round glasses, a long slim face",
   "personality": "cool, bookish, composed, quietly devoted, all legs and poise",
   "expression": "a cool, composed look over the top of her glasses",
   "colors": [
@@ -1169,19 +1153,21 @@
   ],
   "clothes": "a parchment-cream blouse unbuttoned at the collar under a fitted plum waistcoat, a high-waisted plum pencil skirt with a long slit, black stockings, heeled ankle boots",
   "gear": "an armful of books and a quill",
-  "details": "ink smudged on her muzzle, the quill tucked behind one ear",
+  "details": "ink smudged on her cheek, the quill tucked behind one ear",
   "poses": {
    "splash": "twisting mid-step as a stack of books slides from her arms, one long leg kicked up behind, catching a falling book with one hand, glasses slipping, looking at the viewer unbothered",
    "idle": "books hugged to her chest, reading the top one",
    "attack": "a book flung open to the right at arm's length, a long stream of glowing runes flying far ahead from its pages",
    "hurt": "knocked back with books scattering and glasses askew, blushing, clutching her blouse closed, its buttons popped and the skirt slit torn higher",
    "cheer": "pushing her glasses up with one finger, a tiny satisfied smile",
-   "work": "scribbling notes with the quill at a long desk stacked with books beside her, ink on her muzzle"
+   "work": "scribbling notes with the quill at a long desk stacked with books beside her, ink on her cheek"
   },
   "changed": [
-   "attack",
-   "work",
-   "face"
+   "furry",
+   "body",
+   "face",
+   "details",
+   "work"
   ]
  },
  {
@@ -1192,9 +1178,9 @@
   "archetype": "Muscular alpha",
   "persona": "Alpha predator",
   "build": "muscular alpha",
-  "furry": true,
-  "body": "a muscular alpha furry build: thick furry arms, broad shoulders, strong back, a firm furry belly, heavy thighs, full chest",
-  "face": "tawny fur with a cream ruff at the throat and a cream chest and belly, thick tawny hair tied up in a messy bun, gold eyes, sweat on her brow",
+  "furry": false,
+  "body": "a muscular alpha build: thick muscular arms, broad shoulders, strong back, a firm toned belly, heavy thighs, full chest, tawny wolf ears and a bushy tawny wolf tail with a cream tip",
+  "face": "a human face with no fur, thick tawny hair tied up in a messy bun, brown skin, gold eyes, sweat on her brow",
   "personality": "proud, fierce, stubborn, possessive of her forge",
   "expression": "a proud, fierce grin",
   "colors": [
@@ -1223,8 +1209,7 @@
    "work": "hammering a glowing blade at the anvil beside her, sparks flying, the forge glowing behind her"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
    "body",
    "face"
   ]
@@ -1237,9 +1222,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Smug femme fatale",
   "build": "lithe hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: lithe, full bust, narrow waist, wide hips, long legs, smoky slate fur",
-  "face": "smoky slate fur with a darker mask around the eyes and a pale grey chest and belly, a sharp muzzle, silver-grey hair in a long side braid, sly yellow eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: lithe, full bust, narrow waist, wide hips, long legs, smoky slate wolf ears and a smoky slate wolf tail with a darker tip",
+  "face": "a human face with no fur, silver-grey hair in a long side braid, fair skin, sly yellow eyes with dark smoky liner, sharp features",
   "personality": "slippery, teasing, greedy, dangerous charm",
   "expression": "a slippery, teasing wink",
   "colors": [
@@ -1256,7 +1241,7 @@
     "#c3c8cf"
    ]
   ],
-  "clothes": "a fitted charcoal leather top with a deep zip neckline over her furry chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
+  "clothes": "a fitted charcoal leather top with a deep zip neckline over her chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
   "gear": "lockpicks and a stiletto",
   "details": "a silver coin hanging from one ear, a crimson ribbon on her tail",
   "poses": {
@@ -1268,8 +1253,8 @@
    "work": "tiptoeing away to the right in long strides with a just-lifted purse held up between two fingers, winking back over her shoulder"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face",
    "clothes"
   ]
@@ -1282,9 +1267,9 @@
   "archetype": "Petite",
   "persona": "Shy sweetheart",
   "build": "petite",
-  "furry": true,
-  "body": "a petite adult furry build: small and slight, cute curves, quick and light, big fluffy ears and tail, fox-red fur, black legs",
-  "face": "fox-red fur with a black muzzle tip and a cream chest and belly, big ears, messy fox-red hair with long bangs, big brown eyes",
+  "furry": false,
+  "body": "a petite adult build: small and slight, cute curves, quick and light, big fluffy fox-red wolf ears with black tips and a big fluffy fox-red wolf tail",
+  "face": "a human adult face with no fur, messy fox-red hair with long bangs, freckled light brown skin, big brown eyes",
   "personality": "timid, gentle, blushes easily, brave only with horses",
   "expression": "a shy, blushing smile with eyes downcast",
   "colors": [
@@ -1313,8 +1298,8 @@
    "work": "riding bareback on a small shaggy pony trotting to the right, laughing"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face"
   ]
  },
@@ -1326,9 +1311,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Cool kuudere",
   "build": "curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: full bust, narrow waist, wide hips, long legs, soft fawn fur, neat posture",
-  "face": "soft fawn fur with a cream muzzle, chest and belly, a neat refined muzzle, long soft fawn hair in a low ponytail, grey eyes",
+  "furry": false,
+  "body": "a curvy hourglass build: full bust, narrow waist, wide hips, long legs, neat posture, soft fawn wolf ears with cream insides and a fawn wolf tail with a cream tip",
+  "face": "a human face with no fur, long soft fawn hair in a low ponytail, tan skin, grey eyes, neat refined features",
   "personality": "calm, cold, precise, quietly caring",
   "expression": "a calm, cold, clinical look",
   "colors": [
@@ -1357,8 +1342,8 @@
    "work": "doctoring: kneeling by a cot beside her, two fingers on the wrist of a patient stretched out under a blanket, watching a pocket watch, ears perked"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face"
   ]
  },
@@ -1370,9 +1355,9 @@
   "archetype": "Curvy hourglass",
   "persona": "Smug femme fatale",
   "build": "tall curvy hourglass",
-  "furry": true,
-  "body": "a curvy hourglass furry build: tall, full bust, narrow waist, wide hips, long legs, red-and-white husky fur",
-  "face": "red and white husky fur with husky markings and a white chest and belly, a sharp muzzle, messy red and white hair, one blue eye and one amber eye",
+  "furry": false,
+  "body": "a curvy hourglass build: tall, full bust, narrow waist, wide hips, long legs, red husky wolf ears with white insides and a red-and-white husky wolf tail",
+  "face": "a human face with no fur, messy red and white hair, pale skin, one blue eye and one amber eye, sharp features",
   "personality": "eccentric, teasing, reckless, dangerous charm",
   "expression": "a reckless, teasing grin",
   "colors": [
@@ -1401,8 +1386,8 @@
    "work": "holding a smoking flask at arm's length over a bubbling workbench beside her, ears flat"
   },
   "changed": [
-   "attack",
-   "work",
+   "furry",
+   "body",
    "face"
   ]
  }
