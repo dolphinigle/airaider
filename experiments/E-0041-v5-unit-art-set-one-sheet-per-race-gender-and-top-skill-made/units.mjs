@@ -18,11 +18,11 @@ export const UNITS = {
       splash: 'leaping down from above toward the viewer, greatsword raised overhead for a crushing blow, seen from a low angle',
       idle: 'standing tall with the greatsword resting on his shoulder',
       attack: 'a huge two-handed overhead chop down to the right',
-      hurt: 'defending: the greatsword held flat across his body to block, braced and grimacing, a harness strap snapped and the cape torn',
+      hurt: 'defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn',
       cheer: 'flexing both arms and roaring with joy',
       work: 'mining, taking a break: wiping the sweat from his brow with one forearm, a pickaxe resting on his shoulder, a pile of broken rock beside him',
     },
-    changed: ['face', 'personality', 'expression', 'colors', 'clothes', 'gear', 'details', 'hurt', 'work'],
+    changed: [],
   },
   human: {
     name: 'Human knight', race: 'human', gender: 'man', skill: 'Weapon and Shield', build: 'tall, broad, armored',
@@ -42,7 +42,7 @@ export const UNITS = {
       cheer: 'raising his sword in a knightly salute, the faintest proud smile',
       work: 'smithing, between strikes: holding a freshly forged blade up to the light to inspect its edge, beside an anvil',
     },
-    changed: ['all'],
+    changed: [],
   },
   elf: {
     name: 'Elf cryomancer', race: 'elf', gender: 'woman', skill: 'Frost Magic', build: 'tall willowy',
@@ -62,7 +62,7 @@ export const UNITS = {
       cheer: 'a whimsical little twirl, glancing off the other way with a small aloof smile',
       work: 'facing forward with sleepy eyes, slowly pouring one glowing chemical into another flask at a small table',
     },
-    changed: ['personality', 'expression', 'attack', 'hurt', 'cheer', 'work'],
+    changed: [],
   },
   catkin: {
     name: 'Catkin blade dancer', race: 'catkin', gender: 'woman', skill: 'Dual Wield', build: 'short, toned, lithe',
@@ -82,7 +82,7 @@ export const UNITS = {
       cheer: 'a cheeky victory pose: a peace sign by her winking eye, daggers in the other hand',
       work: 'cooking, tasting: crouched by a campfire pot, sipping from a ladle with her eyes closed happily',
     },
-    changed: ['body', 'splash', 'idle', 'attack', 'hurt', 'cheer', 'work'],
+    changed: [],
   },
 };
 

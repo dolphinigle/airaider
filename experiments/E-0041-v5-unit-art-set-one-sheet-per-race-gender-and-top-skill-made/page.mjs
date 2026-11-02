@@ -12,7 +12,7 @@ const card = (id, u) => {
   const sw = u.colors.map(([n, c]) => `<span class="swatch"><i style="background:${c}"></i>${esc(n)}</span>`).join('');
   const P = u.poses;
   return `<article id="${id}">
-      <figure><img src="img/${id}-run7.jpg" alt="The last sheet made for the ${esc(u.name)} (run 7), before this round's changes" loading="lazy"><figcaption>Last sheet made: run 7, before this round's changes${u.changed.includes('all') ? ' (his concept is redone, so this picture is out of date)' : ''}</figcaption></figure>
+      <figure><img src="img/${id}-run8.jpg" alt="Run 8 sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>Run 8, made from these specs</figcaption></figure>
       <div class="body">
         <h2>${esc(u.name)}</h2>
         <div class="chips"><span class="chip">${u.race}</span><span class="chip">${u.gender}</span><span class="chip">${esc(u.skill)}</span><span class="chip">${esc(u.build)}</span></div>
@@ -43,7 +43,7 @@ const body = `
 <div class="wrap">
   <header>
     <h1>Four hero specs</h1>
-    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is the last sheet made (run 7) and doesn't show this round's changes yet. Fields marked <span class="tag new">changed</span> were changed this round.</p>
+    <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 8, made from these specs. Fields marked <span class="tag new">changed</span> changed after run 8 was made.</p>
   </header>
   <section class="roster" aria-label="The four units">
     ${Object.entries(UNITS).map(([id, u]) => card(id, u)).join('\n    ')}
