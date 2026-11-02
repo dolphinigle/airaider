@@ -656,7 +656,7 @@
   ]
  },
  {
-  "name": "Wolfkin athlete",
+  "name": "Wolfkin hauler",
   "race": "wolfkin",
   "gender": "man",
   "skill": "Athletics",
@@ -670,31 +670,41 @@
   "expression": "a wide happy grin, tongue out",
   "colors": [
    [
-    "sky blue",
-    "#6bb6e8"
+    "rust orange",
+    "#c4561e"
    ],
    [
-    "white",
-    "#f7f7f5"
+    "worn denim blue",
+    "#4a6a8c"
    ],
    [
-    "orange",
-    "#f08a24"
+    "tan leather",
+    "#b08354"
    ]
   ],
-  "clothes": "a cropped sky-blue sleeveless top with an orange stripe stretched tight over his pecs, tight white running shorts with a visible bulge at the crotch, orange wristbands, laced sandals",
-  "gear": "a leather ball and a water skin",
-  "details": "an orange sweatband on his forehead",
+  "clothes": "a sleeveless rust-orange work shirt open over his furry chest, worn blue work trousers tight at the hips with a visible bulge at the crotch, a wide tan leather tool belt, leather wrist wraps, scuffed work boots",
+  "gear": "a big woodcutter's axe and a coil of rope over one shoulder",
+  "details": "a rust-orange cloth tied around his brow, a pencil stub tucked behind one ear",
   "poses": {
-   "splash": "mid-jump sideways with his knees tucked, one arm swung up to spike the leather ball across the panel, tail wagging, his face turned to the viewer",
-   "idle": "bouncing on his toes, tossing the ball in one hand",
-   "attack": "a full-power sideways kick to the right, the leg stretched out at full reach and the leather ball rocketing away far ahead",
-   "hurt": "knocked back onto his rear with an arm up, the top torn and slipping down, the shorts ripped at the side",
-   "cheer": "jumping with both fists up, tail wagging wildly",
-   "work": "athletics: a deep side lunge stretch before a run, one leg stretched long to the side, arms reaching out over it"
+   "splash": "hefting a whole log onto one shoulder in a big sideways heave, the other arm flung out for balance, tail wagging, his face turned to the viewer with a wide happy grin",
+   "idle": "leaning on the axe handle, the rope coil on his shoulder",
+   "attack": "a wide sideways axe swing to the right at full reach",
+   "hurt": "knocked onto his rear with an arm up, the shirt torn at one shoulder, the trousers ripped at the knee",
+   "cheer": "flexing both arms with the axe propped beside him, tongue out",
+   "work": "laborer: splitting a log on a chopping block beside him with a big overhead axe swing, a woodpile stacked behind it"
   },
   "changed": [
-   "splash"
+   "name",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {
