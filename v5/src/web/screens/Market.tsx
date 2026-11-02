@@ -1,9 +1,10 @@
-// Market (D-0300, D-0304, D-0320; the mock's S.market): the Trader slot (buying needs one; their work raises the stall's
-// quality, never its price), the week's stall (Unknowns of each kind and goods at a markup) with Buy, and everything that
-// sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
+// Market (D-0300, D-0304, D-0320, D-0329; the mock's S.market): the Trader slot (without one only the small stock sells; the
+// Trader opens the full stall and its premium tickets, and their work raises the stall's quality, never its price), the week's
+// stall (Unknowns of each kind and goods at a markup; what needs the Trader greyed with the engine's reason) with Buy, and
+// everything that sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { traderAtWork } from '../../engine/roster';
+import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -21,7 +22,7 @@ export function Market({ s, cs, send }: ScreenProps) {
         <div className="box">
           <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
             <span className="row end">{traders.length ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
-          <p className="note">{b ? 'Buying needs a Trader on the Market\'s Job (set it on the Job board or the Market\'s card). Their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
+          <p className="note">{b ? 'Without a Trader only the small stock sells. A Trader on the Market\'s Job (the Job board or the Market\'s card) opens the full stall and its premium tickets; their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
         </div>
         <div className="box">
           <div className="kv"><span>Gold</span><span className="mono">🪙 {s.gold}</span></div>
@@ -30,18 +31,18 @@ export function Market({ s, cs, send }: ScreenProps) {
       </div>
       {b && (
         <div className="box">
-          <div className="row spread"><h3>The stall this week</h3>{!trading && <span className="chip warn">{traders.length ? 'buying closed: the Trader is away on the quest' : 'buying closed: no Trader'}</span>}</div>
+          <div className="row spread"><h3>The stall this week</h3>{!trading && <span className="chip warn">{traders.length ? 'small stock only: the Trader is away on the quest' : 'small stock only: no Trader'}</span>}</div>
           {s.quest.market.length ? <div className="scroll"><table className="tbl">
             <thead><tr><th>Ware</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
             <tbody>{s.quest.market.map(w => {
-              const c = findChoice(cs, 'buyWare', x => x.ware === w.id);
-              const why = w.sold ? 'Sold' : !trading ? 'No Trader' : w.price > s.gold ? 'Not enough gold' : 'Not now';
+              const c = findChoice(cs, 'buyWare', x => x.ware === w.id), o = wareOffer(s, w); // D-0329: the engine's offer and reason
+              const locked = w.needsTrader && !trading;
               return (
-                <tr key={w.id} className={w.sold ? 'dimrow' : ''}>
-                  <td>{w.ticket ? `${KIND_ICON[w.ticket.kind] ?? '❔'} ${w.ticket.text}` : `${goodIcon(w.good ?? '')} ${w.qty} ${w.good}`}</td>
-                  <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}</td>
-                  <td className="num">{w.price}g</td>
-                  <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={why}>Buy</ChoiceBtn>}</td>
+                <tr key={w.id} className={w.sold || locked ? 'dimrow' : ''}>
+                  <td>{w.premium && <span className="chip">premium</span>} {w.ticket ? `${KIND_ICON[w.ticket.kind] ?? '❔'} ${w.ticket.text}` : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
+                  <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}{locked && <> · {o.why}</>}</td>
+                  <td className="num">{o.price}g</td>
+                  <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={o.why ?? 'Not now'}>{c ? 'Buy' : o.why}</ChoiceBtn>}</td>
                 </tr>
               );
             })}</tbody>

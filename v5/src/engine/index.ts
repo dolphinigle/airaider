@@ -17,7 +17,7 @@ export { clone } from './util';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
-  ticketValue, topSkill, trainedLevel, unitSummary, unknownValue, wage, xpToNext,
+  ticketValue, topSkill, traderAtWork, trainedLevel, unitSummary, unknownValue, wage, wareOffer, xpToNext,
 } from './roster';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {

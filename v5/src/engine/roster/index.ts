@@ -417,69 +417,93 @@ function rowStar(s: GameState, steps: number): number {
  */
 export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
 
-/** D-0300: buying needs the Market's Trader in its Job; selling never does. */
+/** D-0300, D-0329: the full stall and its premium tickets need the Market's Trader in its Job; the small stock and selling never do. */
 /** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
 export const traderAtWork = (s: GameState): boolean => {
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
   return (s.base.buildings.Market?.jobs[0]?.workers ?? []).some(id => !away.has(id));
 };
 
-/** A Market Unknown's floor star: the Inn's rows, one row up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
-const marketFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
+/** The Market Unknowns' floor-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
+const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
 
 /**
- * The week's stall (D-0300, D-0305, D-0320; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
+ * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
  * bundles (goods of tier ≤ the base's highest tier + 1, most of them goods the base uses or builds with), the rest Unknowns of every kind at the roster's
- * median level, plus one plain 1★ recruit Stranger always (quests.md Open details). Every price is P.quest.marketMarkup ×
- * value, so a bought Unknown always costs more than it sells for (D-0300).
+ * median level, plus one plain 1★ recruit Stranger always (quests.md Open details), the standing goods, and P.roster.premiumPerTier
+ * premium tickets a Market tier. Every price is P.quest.marketMarkup × value (premium: P.quest.premiumMarkup), so a bought Unknown
+ * always costs more than it sells for (D-0300). The small stock (needsTrader false) is the 1★ recruit, the first
+ * P.roster.marketSmallWares wares and the standing goods up to P.roster.marketSmallGoodTier at the smallest bundle (D-0329).
  */
 export function restockMarket(s: GameState): Ware[] {
-  const r = s.rng, q = P.quest, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
-  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
+  const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
+  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1, top = levels.at(-1) ?? 1;
   const topTier = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
   const goods = Object.values(GOODS).filter(g => g.tier <= topTier + 1);
   // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
-  const ticketWare = (t: Ticket): Ware => ({ id: newId(s, 'w'), kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(q.marketMarkup * ticketValue(t)), sold: false });
-  const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'))];
+  const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: true, premium: false, small: null, ...w });
+  const ticketWare = (t: Ticket, needsTrader: boolean, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader });
+  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold);
+  const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'), false)];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
   // (r3: gold piled to 1,290 while every build waited on wood the stall never offered)
-  const mt = s.base.buildings.Market?.tier ?? 1, qty = P.roster.marketStandingQty[Math.min(P.roster.marketStandingQty.length, mt) - 1]!;
+  const mt = s.base.buildings.Market?.tier ?? 1, qty = ro.marketStandingQty[Math.min(ro.marketStandingQty.length, mt) - 1]!, smallQty = ro.marketStandingQty[0]!;
   // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
   // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
-  const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= P.roster.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
+  const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= ro.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
   const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
+  // D-0329 ("SMALL amount of items"): without a Trader only the low-tier standing goods sell, in the smallest bundle; the Trader
+  // opens the rest and the tier's bundle
   for (const g of standing) {
-    const value = qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold;
-    out.push({ id: newId(s, 'w'), kind: 'goods', ticket: null, good: g, qty, price: Math.round(q.marketMarkup * value), sold: false });
+    const small = (GOODS[g]?.tier ?? 1) <= ro.marketSmallGoodTier;
+    out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty), needsTrader: !small, small: small && qty > smallQty ? { qty: smallQty, price: goodsPrice(g, smallQty) } : null }));
   }
   for (let i = 0; i < P.start.marketWares; i++) {
-    if (goods.length && chance(r, P.roster.marketGoodsShare)) {
-      const g = pick(r, mine.length && chance(r, P.roster.marketOwnGoods) ? mine : goods), qty = P.roster.marketGoodsQty;
-      const value = qty * (P.base.goodValueWp[g.tier - 1] ?? 1) * P.base.wpToGold;
-      out.push({ id: newId(s, 'w'), kind: 'goods', ticket: null, good: g.name, qty, price: Math.round(q.marketMarkup * value), sold: false });
+    const needsTrader = i >= ro.marketSmallWares; // D-0329: the first few of the week's wares are the small stock
+    if (goods.length && chance(r, ro.marketGoodsShare)) {
+      const g = pick(r, mine.length && chance(r, ro.marketOwnGoods) ? mine : goods);
+      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader }));
     } else {
       const kind = weighted(r, Object.keys(q.unknownKinds) as TicketKind[], k => q.unknownKinds[k]!);
-      out.push(ticketWare(newTicket(s, kind, marketFloorStar(s), level, 'market')));
+      out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s)), level, 'market'), needsTrader));
     }
+  }
+  // D-0329: premium tickets, the late gold sink: at the roster's top level, the floor-star row P.roster.premiumRows above the wares'
+  // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
+  for (let i = 0; i < ro.premiumPerTier * mt; i++) {
+    const kind = weighted(r, Object.keys(q.unknownKinds) as TicketKind[], k => q.unknownKinds[k]!);
+    const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows) + ro.premiumStarUp);
+    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market'), true, q.premiumMarkup), premium: true });
   }
   return out;
 }
 
-/** Buy one ware (D-0300): a Trader at work, gold ≥ 0 and ≥ the price (loop.md checklist 16). An Unknown joins the Unknowns; goods the stock. */
-export function canBuyWare(s: GameState, w: Ware): boolean {
-  return !w.sold && traderAtWork(s) && s.gold >= 0 && s.gold >= w.price;
+/**
+ * What a ware sells for now (D-0300, D-0329), for both UIs and the buy: the full bundle with a Trader at work, a standing
+ * good's small bundle without one; `why` names what stops the buy (null: it can be bought). Loop.md checklist 16: gold ≥ 0 and ≥ the price.
+ */
+export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; why: string | null } {
+  const trader = traderAtWork(s), o = !trader && w.small ? w.small : { qty: w.qty, price: w.price };
+  const away = !trader && (s.base.buildings.Market?.jobs[0]?.workers.length ?? 0) > 0;
+  const why = w.sold ? 'sold' : w.needsTrader && !trader ? (away ? 'needs the Trader (away on the quest)' : 'needs the Trader')
+    : s.gold < 0 ? 'in debt' : s.gold < o.price ? 'not enough gold' : null;
+  return { ...o, why };
 }
+/** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */
+export const canBuyWare = (s: GameState, w: Ware): boolean => wareOffer(s, w).why === null;
 export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean {
   const w = s.quest.market.find(x => x.id === wareId);
-  if (!w || !canBuyWare(s, w)) return false;
-  s.gold -= w.price;
+  if (!w) return false;
+  const o = wareOffer(s, w);
+  if (o.why) return false;
+  s.gold -= o.price;
   w.sold = true;
   if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); }
-  if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + w.qty;
+  if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + o.qty;
   tally(s, 'buy');
-  ev.push({ t: 'market', text: `Bought ${w.ticket ? w.ticket.text : `${w.qty} ${w.good}`} for ${w.price} gold (gold ${s.gold}).` });
+  ev.push({ t: 'market', text: `Bought ${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
   return true;
 }
 

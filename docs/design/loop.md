@@ -33,7 +33,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
 - **Level-up clicks** for mercs whose XP is full and Morale allows (D-0298).
 - **Reveal Unknowns** (meet, identify, forge), several at once, instant in game time (D-0304, D-0320).
-- **Market:** buy Unknowns and goods (buying needs a Trader at work); sell relics, captives, unforged materials, and captive, relic and material Unknowns (at their floor value) (D-0301, D-0304, D-0320). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
+- **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, unforged materials, and captive, relic and material Unknowns (at their floor value) (D-0301, D-0304, D-0320). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
 
 ### How the week resolves

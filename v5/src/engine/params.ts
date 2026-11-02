@@ -165,6 +165,15 @@ export const P = {
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
     marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
     marketGoodsShare: 0.3,   // E-0039 r2 sketch: share of the stall's wares that are goods (was the quest drops' 0.25)
+    marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, this many sell without a Trader (with the plain 1★ recruit and the
+                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one
+    marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
+                             //   water, vegetables, flax, herbs, linen); exit check: all standing goods made 26 of 34 wares buyable without one
+    premiumPerTier: 1,       // D-0329 (sketch): premium tickets on the stall per Market tier (a Trader at work to buy)
+    premiumRows: 2,          // D-0329 (sketch +1 to +2): a premium ticket's floor-star row sits this many rows above the week's wares,
+                             //   at the roster's top level (the wares: its median)
+    premiumStarUp: 0.5,      // D-0329 "better than the week's wares": the premium floor star is its row's roll plus this (capped 4.5★, never
+                             //   a 5★ floor), so no premium is the plain 1★ (exit check: two rows up alone rolled 1★ 74% of the time)
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
@@ -253,6 +262,7 @@ export const P = {
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's floor-star row rises one a point of its output above 1
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
+    premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },
 
   // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")

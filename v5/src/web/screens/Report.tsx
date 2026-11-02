@@ -16,7 +16,7 @@ function effect(s: GameState, w: WorkLine): string {
   if (w.note === 'trainee') return 'training';
   if (NEED_OF[w.building]) return `serves ${NEED_OF[w.building]}`;
   if (BUILDINGS[w.building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[w.building] ?? 0)}`;
-  return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens buying at the stall' } as Record<string, string>)[w.building] ?? 'worked';
+  return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building] ?? 'worked';
 }
 
 export function Report({ s, cs, send }: ScreenProps) {

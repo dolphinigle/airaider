@@ -55,7 +55,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 | Quest | Inn | Recruiter (Leadership, 1) | recruit tickets each week |
 | Quest | Training Ground | Trainer (Leadership, 1) + Trainee (any merc, 2) | XP for trainees |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (any captive, 2) | XP for trainees |
-| Quest | Market | Trader (Negotiation, 1) | buying at the stall |
+| Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
 
 Sources: D-0300 (Jobs, slots, groups), D-0303 (card), D-0305 (Patient Job, Market goods), D-0307 (Library).
 

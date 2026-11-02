@@ -81,8 +81,14 @@ export interface Run {
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. */
 export interface WarRoomTarget { kinds: ('gold' | TicketKind | 'goods')[]; good: string | null }
 
-/** A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. */
-export interface Ware { id: string; kind: 'ticket' | 'goods'; ticket: Ticket | null; good: string | null; qty: number; price: number; sold: boolean }
+/**
+ * A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. D-0329: `needsTrader` wares sell only with a
+ * Trader at work (the full stall, premium tickets among them); a standing good's `small` is its bundle without one.
+ */
+export interface Ware {
+  id: string; kind: 'ticket' | 'goods'; ticket: Ticket | null; good: string | null; qty: number; price: number; sold: boolean;
+  needsTrader: boolean; premium: boolean; small: { qty: number; price: number } | null;
+}
 
 export interface QuestState {
   board: Quest[];          // exactly three: easy, medium, hard (D-0305)
@@ -105,7 +111,7 @@ export type QuestCommand =
   | { t: 'retreat'; at?: number }                              // D-0305: any time in a run, never asked; at = the second the next fight is cut at (D-0326)
   | { t: 'target'; kind: 'gold' | TicketKind | 'goods'; on: boolean } // War Room T2 (D-0305)
   | { t: 'targetGood'; good: string | null }
-  | { t: 'buyWare'; ware: string }                              // needs a Trader at work (D-0300)
+  | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
   | { t: 'sell'; kind: 'relic' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320)
 
 export type QuestEvent =

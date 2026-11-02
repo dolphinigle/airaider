@@ -20,7 +20,7 @@ export function jobMakes(b: BuildingState, k: number): string {
   if (NEED_OF[b.name]) return `serves ${NEED_OF[b.name]}`;
   if (def.category === 'Prestige') return 'adds Prestige';
   if (b.name === 'Inn') return 'recruits: Strangers at the Inn each week';
-  if (b.name === 'Market') return 'opens buying at the stall';
+  if (b.name === 'Market') return 'opens the full stall and its premium tickets';
   if (def.base.goods.length) return `makes ${def.base.goods.map(g => `${goodIcon(g)} ${g}`).join(', ')}`;
   return def.base.text || 'its effect';
 }

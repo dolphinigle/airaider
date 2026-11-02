@@ -399,8 +399,9 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   }
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
-  // spare gold and a goal short of goods: the Trader turns the gold into the goods (D-0308: the Market replaces day labor)
-  // (E-0039 r3: at 15 weeks of wages the Trader stayed home while 1.3k gold sat and the goal waited on goods for months)
+  // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
+  // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
+  // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
   if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === 'Training Ground' || b === 'Training Pit') return 20;
   return 20;
@@ -462,7 +463,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     const p = needPrio(need, false, s.roster.captives.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
-  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods'), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
+  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
     jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))) };
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
@@ -962,6 +963,12 @@ function candidateAct(c: Candidate): Act {
   return { at: { screen: 'building', id: c.building }, cmd: { t: 'buy', building: c.building, node: c.node! } };
 }
 
+/** D-0329: does this week's small stock (what sells without a Trader) hold the goods WP a goal lacks? Then no Trader is needed for it. */
+function smallStockCovers(s: GameState, c: Candidate): boolean {
+  const have = s.quest.market.filter(w => !w.sold && !w.needsTrader && w.good && c.materials.includes(w.good)).reduce((a, w) => a + (w.small?.qty ?? w.qty) * goodValueOf(w.good!), 0);
+  return have > 0 && have >= goodsShortWp(s, c);
+}
+
 /** Gold a WP of `materials` costs at this week's stall (its cheapest unsold ware), or null when the stall has none. */
 export function stallGoldPerWp(s: GameState, materials: string[]): number | null {
   let best: number | null = null;
@@ -1006,22 +1013,33 @@ function buyAct(s: GameState): Act | null {
 
 // ------------------------------------------------------------ the Market and the War Room
 
-/** With a Trader at work and spare gold: Unknowns (recruits while rooms are free), and any need good the base is out of. */
+/**
+ * Buys at the stall, the small stock with no Trader moved (D-0329): the goods the top goal lacks, a used good the base is out
+ * of; with spare gold, stock and Unknowns (recruits while rooms are free); premium tickets with the gold past the goal's,
+ * only for what the base can house (a recruit a free room, a captive a free cell, a relic an empty slot, a material a spare
+ * locker place).
+ */
 function marketAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'buyWare');
   if (!cs.length) return null;
   const spare = s.gold - HABITS.pileWeeks * weeklyWages(s), used = usedGoods(s);
   // the goods the top goal lacks (E-0039 r2: gold buys the bulk the base builds with, D-0308), keeping the goal's own gold
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
+  const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
+  const houses = (k: string): boolean => k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freeCells(s) > 0
+    : k === 'relic' ? openSlots(s).some(x => !relicIn(s, x)) : s.roster.materials.length < HABITS.keepMaterials;
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;
-    const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!;
-    if (w.good && lacks.has(w.good) && s.gold - w.price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
-    if (w.good && used.has(w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - w.price >= goldReserve(s) * 2) return { at, cmd: c.cmd };
+    const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
+    if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
+    // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
+    // this bought ~110 g of goods a week while Tier 4 steps waited on gold)
+    if (w.good && used.has(w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
-    if (w.good && w.price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
-    if (w.ticket && w.price <= spare && (w.ticket.kind !== 'recruit' || freeRooms(s) > 0)) return { at, cmd: c.cmd };
+    if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
+    if (w.ticket && !w.premium && price <= spare && (w.ticket.kind !== 'recruit' || freeRooms(s) > 0)) return { at, cmd: c.cmd };
+    if (w.ticket && w.premium && price <= spare - (goal?.gold ?? 0) && houses(w.ticket.kind)) return { at, cmd: c.cmd };
   }
   return null;
 }

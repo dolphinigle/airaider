@@ -41,7 +41,8 @@ describe('E-0039 r7: checks', () => {
   it('check skills vary: no one skill asks most checks', () => {
     const count = new Map<string, number>();
     for (const { n } of checks) count.set(n.skill, (count.get(n.skill) ?? 0) + 1);
-    expect(count.size).toBeGreaterThanOrEqual(4);
+    // 3+: since E-0043 r8b a check names only skills the roster answers, and a week-30 roster often answers just 3 (E-0044: seeds 2, 3, 5)
+    expect(count.size).toBeGreaterThanOrEqual(3);
     expect(Math.max(...count.values()) / checks.length).toBeLessThan(0.5);
   });
 

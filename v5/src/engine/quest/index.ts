@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, canBuyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing } from '../roster';
+import { buyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
@@ -91,7 +91,8 @@ export function questChoices(s: GameState): Choice[] {
   }
   if (s.phase === 'plan' && sc === 'market') {
     q.market.forEach((w, i) => {
-      if (canBuyWare(s, w)) out.push({ id: `w${i + 1}`, label: `Buy ${w.ticket ? w.ticket.text : `${w.qty} ${w.good}`} for ${w.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: w.price } });
+      const o = wareOffer(s, w); // D-0329: the small stock without a Trader, the full stall with one
+      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
     });
   }
   if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns')) {

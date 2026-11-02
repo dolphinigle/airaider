@@ -245,8 +245,8 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
   });
 
-  it('a Trader away on the quest leaves the stall selling only, as every away worker idles their slot', async () => {
-    const { traderAtWork } = await import('../src/engine/roster');
+  it('a Trader away on the quest leaves the stall to its small stock, as every away worker idles their slot (D-0329)', async () => {
+    const { traderAtWork, restockMarket } = await import('../src/engine/roster');
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
@@ -256,9 +256,12 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(traderAtWork(s)).toBe(true);
     s.quest.plan.squad = [m.id];
     expect(traderAtWork(s)).toBe(false);
+    s.quest.market = restockMarket(s);
     s = step(s, { t: 'open', screen: 'market' }).state;
-    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: selling only');
-    expect(choices(s).some(c => c.cmd.t === 'buyWare')).toBe(false);
+    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: the small stock only');
+    const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyWare' ? [c.cmd.ware] : [])));
+    expect(s.quest.market.filter(w => ids.has(w.id)).every(w => !w.needsTrader)).toBe(true);
+    expect(s.quest.market.filter(w => w.needsTrader).length).toBeGreaterThan(0);
   });
 
   it('Fill leaves a Patient on its Infirmary bed while others can go, as the board odds do', () => {
