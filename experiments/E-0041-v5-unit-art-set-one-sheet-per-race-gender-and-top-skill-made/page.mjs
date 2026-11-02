@@ -12,7 +12,7 @@ const card = (id, u) => {
   const sw = u.colors.map(([n, c]) => `<span class="swatch"><i style="background:${c}"></i>${esc(n)}</span>`).join('');
   const P = u.poses;
   return `<article id="${id}">
-      <figure><img src="img/${id}-${u.img || "run13"}.jpg" alt="${u.img || "run13"} sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>${u.img === "run14" ? "Run 14: furred all over" : "Run 13, made from these specs"}</figcaption></figure>
+      <figure><img src="img/${id}-${u.img || "run13"}.jpg" alt="${u.img || "run13"} sheet of the ${esc(u.name)}: splash on the left, six poses on magenta" loading="lazy"><figcaption>${({ run16: "Run 16: bara furry build", run15: "Run 15: new sample" })[u.img] || "Run 13, made from these specs"}</figcaption></figure>
       <div class="body">
         <h2>${esc(u.name)}</h2>
         <div class="chips"><span class="chip">${u.race}</span><span class="chip">${u.gender}</span><span class="chip">${esc(u.skill)}</span><span class="chip">${esc(u.build)}</span></div>
@@ -35,7 +35,7 @@ const card = (id, u) => {
           ${row('Celebrate', 'cheer', esc(cap(P.cheer)))}
           ${row('Work', 'work', esc(cap(P.work)))}
         </dl></div>
-        <details><summary>The whole prompt for this sheet</summary><pre>${esc(sheet({ who: subject(u), furry: !!u.furry, ...P }))}</pre></details>
+        <details><summary>The whole prompt for this sheet</summary><pre>${esc(sheet({ who: subject(u), furry: u.furry, ...P }))}</pre></details>
       </div>
     </article>`;
 };

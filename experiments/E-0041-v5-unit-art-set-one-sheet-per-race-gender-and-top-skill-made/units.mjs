@@ -5,13 +5,13 @@
 
 export const UNITS = {
   wolfkin: {
-    name: 'Wolfkin berserker', img: 'run14', race: 'wolfkin', gender: 'man', skill: 'Two-handed', build: 'bara', furry: true,
-    body: 'a fully furred, heavily muscled bara build: a huge furry chest, broad shoulders, thick furred arms and thighs, defined abs under the fur',
+    name: 'Wolfkin berserker', img: 'run16', race: 'wolfkin', gender: 'man', skill: 'Two-handed', build: 'bara', furry: true,
+    body: 'a heavily muscled bara furry build: huge chest, broad shoulders, thick arms and thighs, defined abs',
     face: 'husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes',
     personality: 'boisterous, cocky, big-hearted; shouts a lot',
     expression: 'a cocky grin, laughing loudly',
     colors: [['crimson red', '#b3202a'], ['husky grey and white', '#9aa3ad'], ['dark brown leather', '#4a2f1e']],
-    clothes: 'a battle harness of red leather straps across his furred chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots',
+    clothes: 'a battle harness of red leather straps across his chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots',
     gear: 'an oversized, heavy two-handed greatsword',
     details: 'a scar across his muzzle',
     poses: {
@@ -83,6 +83,26 @@ export const UNITS = {
       work: 'cooking, tasting: crouched by a campfire pot, sipping from a ladle with her eyes closed happily',
     },
     changed: ['splash'],
+  },
+  dragonkin: {
+    name: 'Dragonkin warlord', img: 'run15', race: 'dragonkin', gender: 'man', skill: 'Polearm', build: 'dragon hunk', furry: 'scales',
+    body: 'a fully scaled anthro dragon with a towering, heavily muscled build: a huge chest of smooth belly scales, broad shoulders, thick scaled arms and thighs, a powerful tail',
+    face: 'a dragon head with a strong horned snout and swept-back horns, deep crimson scales with a cream-gold belly and throat, glowing amber eyes, a short black mane',
+    personality: 'arrogant, regal, possessive; secretly protective',
+    expression: 'a haughty half-lidded smirk showing one fang',
+    colors: [['crimson scales', '#9e1b1b'], ['obsidian black', '#1a1416'], ['gold', '#c9a23a']],
+    clothes: 'an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots',
+    gear: 'a great halberd with a gold blade shaped like a dragon wing',
+    details: 'gold rings on his horns, a ruby earring',
+    poses: {
+      splash: 'a deep lunge toward the viewer, the halberd swept back in both hands ready to cleave, tail lashing behind, coat tails flaring, seen from a slightly low angle',
+      idle: 'weight on one leg, the halberd planted beside him, free hand on his hip, chin raised',
+      attack: 'a wide sweeping halberd cleave to the right, body twisted into the swing',
+      hurt: 'driven back onto one knee, bracing on the halberd shaft, snarling, the coat torn open and the pauldron knocked loose',
+      cheer: 'arms spread wide, roaring a laugh with smoke curling from his nostrils',
+      work: 'leading, between orders: one foot up on a crate, pointing ahead with the halberd, coat tails blowing',
+    },
+    changed: ['all'],
   },
 };
 
