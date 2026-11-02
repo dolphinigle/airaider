@@ -1,0 +1,36 @@
+# Playing v5
+
+## Start
+
+```
+cd v5
+npm install        # once
+npm run gui        # the AI proxy (3212) and the game (5175) together
+```
+
+Open **http://localhost:5175**. Pick a seed (or 🎲) and **New game**. The game saves after every step. **☰ Game** exports, imports or starts over.
+
+**AI text:** the dropdown in the header picks it.
+- **Luna** (gpt-6-luna, the game's model): it reads `OPENAI_API_KEY` from `.env`.
+- **Off**: plain text.
+- **Sonnet** and **Haiku**: they run through the `claude` CLI.
+
+The rules are the same in every mode.
+
+## A week
+
+1. **Quest board:** three quests, easy, medium and hard. The odds line is honest, because it plays the fight out tens of times: wins, the injuries a run costs and the chance someone dies. Pick one and its squad (**Fill the squad** or by hand; order matters, the front merc takes the hits), or skip it so everyone works.
+2. **Base:** set Jobs, build, research, and buy at the Market. Send's label says what the squad leaves unserved at home. Then **End week**.
+3. **The run:** fights and checks node by node. **Retreat** at any time, even mid-fight: the squad keeps what it banked so far.
+4. **Reward and report:** what came home, and each merc's work, Morale and Prestige. Then the next board.
+
+## What to watch
+
+- **Morale** caps how far a merc can level up. Needs served at home (Food, Drink and the rest) set it.
+- **Prestige** from the Prestige buildings pays for research and upgrades. A shortfall dims the newest upgrades first.
+- **Unknowns:** Strangers, captives, relics and materials, revealed on a click. Better recruits are the point.
+- **The Market** sells a small stock with no Trader. A Trader at work opens the full stall and the premium tickets, which are where late gold goes.
+
+## Feedback
+
+Anything is useful: what felt slow, too easy or too hard, a confusing screen, a number that felt wrong, art that looks off. The text UI (`npm run -s cli -- …`) plays the same game, if you'd rather report a seed and a week.
