@@ -41,7 +41,7 @@ const [id, gender, ...skillWords] = process.argv.slice(2);
 let ARGS, specTag;
 if (id === 'spec') { const want = skillWords.join(' ').toLowerCase(), sp = JSON.parse(fs.readFileSync(path.join(here, 'specs', `${gender}.json`), 'utf8')).find(s => s.name.toLowerCase() === want || s.skill.toLowerCase() === want);
   if (!sp) { console.error('no spec', gender, want); process.exit(1); }
-  ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(sp), furry: sp.furry, posture: sp.posture, foe: gender === 'foes', ...sp.poses }); specTag = sp.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
+  ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(sp), furry: sp.furry, posture: sp.posture, race: sp.race, gender: sp.gender, foe: gender === 'foes', ...sp.poses }); specTag = sp.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
 else if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
 else if (UNITS[id]) { const u = UNITS[id]; ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(u), furry: u.furry, ...u.poses }); } // run 8+: prompt.mjs
 else ARGS = [HEROES[id], POSES[id], true];
