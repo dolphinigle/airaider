@@ -77,6 +77,17 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 - **Post-pass for the furry rules.** Every wolfkin body line names a "<archetype> furry build", wolfkin rows carry `furry: "fur"`, and dragonkin men (anthro dragons) carry `furry: "scales"`. Dragonkin women are dragon girls.
 - **Page.** It now shows archetype and persona columns.
 - **Rare types.** The designer: "the non popular one should still exist, eg for wolfkin put like silver fox 1, lanky 1", and "bear is popular too for furry". Every group gained two rare body types and one rare persona at 1 row each, taken from its biggest archetype and top persona, and wolfkin men gained Bear (4 rows; bara is now 15). Writers changed only the rows needed, putting each rare type on a skill it fits (a silver fox on Leadership, a lanky wolf on Doctor, a stocky cheerful elf cook), and a node check matches every count to `research/quotas.json`.
+
+**Full specs for all 384 sheets (designer: "now do the pose etc until it reach the same level as the 4 sample artifact one. dont generate any images yet. do that for all"):**
+- **Writing.** A workflow ran one Opus writer per race and gender, plus one for the 12 foes. Each spec follows the `units.mjs` format and level: name, body, face, expression, three colors with hex codes, clothes, gear, details and seven poses. The bases are the table row (archetype, persona, color, work, carries), the template rules and the key pose principles. The four reviewed units are copied word for word.
+- **Review.** One Opus reviewer per group fixed in place:
+  - build words the model could draw as the wrong animal ("a bear furry build" became "a stocky bear-type wolf furry build");
+  - clothes that hid the archetype;
+  - splashes that were too alike, or that hid the face;
+  - work poses that added a second person;
+  - fur colors written without the word "fur".
+- **Last pass, by Claude.** It set the copied samples' `furry` field, made three wolfkin work poses solo, and gave foes "6 a signature move" in the template in place of "at their trade".
+- **Checks.** A node check passes on all 384 specs: field set, 31 skills per group, valid hex colors, the furry rules, the four samples unchanged, and every prompt renders. `specs/*.json`; the page is built by `specs-page.mjs`. No images were made.
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

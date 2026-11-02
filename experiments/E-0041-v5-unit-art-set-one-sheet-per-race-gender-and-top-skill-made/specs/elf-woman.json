@@ -1,0 +1,1242 @@
+[
+ {
+  "name": "Elf hammer knight",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Two-handed",
+  "archetype": "Dark elf",
+  "persona": "Proud knight tsundere",
+  "build": "tall curvy-toned dark elf",
+  "furry": false,
+  "body": "a dark elf's tall curvy-toned build: defined abs and strong arms, full bust, wide hips, gold arm rings and tattoo marks",
+  "face": "a long white braid over one shoulder, dark bronze skin, long pointed ears, fierce amber eyes, high cheekbones, full lips",
+  "personality": "honorable, stubborn, defiant, flustered when thanked",
+  "expression": "a defiant scowl with a faint blush, chin raised",
+  "colors": [
+   [
+    "rust red",
+    "#a8432a"
+   ],
+   [
+    "bronze",
+    "#b0793a"
+   ],
+   [
+    "brown leather",
+    "#5a3a22"
+   ]
+  ],
+  "clothes": "a rust-red armored bustier with riveted bronze plates, a bare toned midriff, a single bronze pauldron, a short rust-red tabard skirt over bronze tassets slit up both thighs, fitted brown leather thigh-high boots with bronze knee guards",
+  "gear": "a huge two-handed warhammer",
+  "details": "gold rings on her long ears, a bronze knight's crest pinned at her hip",
+  "poses": {
+   "splash": "a rising upswing: the warhammer whipped up from the ground on a long diagonal across her body, front knee bent and back leg braced, the braid flying, glaring at the viewer with a stubborn blush",
+   "idle": "the warhammer head resting on the ground in front of her, both hands stacked on the haft, arms flexed, chin raised",
+   "attack": "a huge overhead slam down to the right, the hammer head striking the ground in a burst of rubble",
+   "hurt": "skidding back with the haft raised across her body to block, teeth gritted, the bustier torn at one side and held in place with a forearm, the tabard skirt ripped up one thigh",
+   "cheer": "the warhammer propped on one shoulder, the other hand on her hip, turning her face away with a proud huff and a blush",
+   "work": "mining, on a break: sitting on a rock with the warhammer leaning beside her, tipping a waterskin back to drink, sweat shining on her shoulders and abs"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf naginata noble",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Polearm",
+  "archetype": "Tall elegant high elf",
+  "persona": "Arrogant noble",
+  "build": "very tall and slender",
+  "furry": false,
+  "body": "a tall elegant high elf build: very tall and slender, long legs, slim waist, medium bust, upright posture",
+  "face": "long straight silver-blonde hair held by a jeweled clip, fair skin, long pointed ears, cool sky-blue eyes, fine aristocratic features, glossy pink lips",
+  "personality": "proud, haughty, graceful, looks down on humans",
+  "expression": "a haughty smirk, looking down her nose through half-lidded eyes",
+  "colors": [
+   [
+    "sky blue",
+    "#7cc0ea"
+   ],
+   [
+    "white",
+    "#f4f4f2"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "fitted white-and-gold armor: a white breastplate with gold filigree shaped close to her body, a sky-blue silk skirt split high on both sides over white thigh-high stockings, gold-trimmed white gauntlets, white armored heeled boots, a short sky-blue half-cape",
+  "gear": "a tasseled naginata",
+  "details": "a long gold tassel on the naginata, a small gold crest earring",
+  "poses": {
+   "splash": "a balletic spin on the toes of one foot, the other leg extended, the naginata swept in a wide arc around her with the tassel streaming, hair and cape swirling, glancing down at the viewer over her shoulder with a haughty smirk",
+   "idle": "standing very upright, the naginata held vertical beside her, the free hand flicking her hair off her shoulder",
+   "attack": "a long, graceful thrust to the right at full extension, front leg lunging, back leg straight",
+   "hurt": "pushed back onto her heels with the naginata shaft held level to block, outraged, the silk skirt slashed and a breastplate strap broken off one shoulder",
+   "cheer": "a lofty laugh behind the back of one hand, the naginata propped against her shoulder",
+   "work": "animal handling: brushing a white horse's mane with long, elegant strokes, chin raised"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf shield knight",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Weapon and Shield",
+  "archetype": "Tall elegant high elf",
+  "persona": "Proud knight tsundere",
+  "build": "tall knightly high elf",
+  "furry": false,
+  "body": "a tall elegant high elf build: very tall, long legs, slim waist, medium bust, an upright knightly posture",
+  "face": "long straight chestnut hair tied with a green ribbon, rosy fair skin, long pointed ears, bright green eyes, a small firm chin, a flush across her cheeks",
+  "personality": "honorable, stubborn, defiant, secretly warm",
+  "expression": "a stern frown with puffed cheeks, eyes darting away",
+  "colors": [
+   [
+    "burnished bronze",
+    "#a0692f"
+   ],
+   [
+    "forest green",
+    "#2e5e3a"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ]
+  ],
+  "clothes": "fitted burnished-bronze plate: a sculpted breastplate shaped to her chest, slim pauldrons and gauntlets, a forest-green tabard split up the front over fitted cream leggings, bronze greaves on her long legs, a short forest-green cape",
+  "gear": "a flanged mace and a tall kite shield painted with a cream leaf",
+  "details": "a cream ribbon tied round the mace grip, a tiny leaf pendant at her throat",
+  "poses": {
+   "splash": "charging forward in three-quarter view, body leaning hard into the step, the kite shield swung out wide on her near arm, the mace drawn high behind her, cape flapping back, her flushed, glaring face turned to the viewer",
+   "idle": "the shield set forward toward the right, the mace resting on its rim, feet planted",
+   "attack": "a downward mace blow over the top of her raised shield, her arm at full extension",
+   "hurt": "crouched behind the shield as it takes a blow, the tabard torn and a breastplate strap snapped, one legging ripped at the knee, gritting her teeth",
+   "cheer": "a curt mace salute with her nose in the air, blushing, glancing sideways to see if anyone noticed",
+   "work": "cooking: stirring a huge stew pot with a long ladle, her other arm held out to block anyone from helping, pouting"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf saber dancer",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Dual Wield",
+  "archetype": "Dark elf",
+  "persona": "Seductive dark temptress",
+  "build": "curvy dancer's body",
+  "furry": false,
+  "body": "a dark elf's curvy toned dancer's body: full bust, wide hips, a bare midriff, gold coin jewelry and tattoo marks on the hips",
+  "face": "long white hair with red streaks falling to her hips, deep bronze skin, long pointed ears, smoldering red eyes with dark lashes, full red lips",
+  "personality": "sultry, scheming, amoral, alluring",
+  "expression": "a sultry half-lidded smile",
+  "colors": [
+   [
+    "black",
+    "#17151a"
+   ],
+   [
+    "scarlet",
+    "#c4162b"
+   ],
+   [
+    "gold coins",
+    "#d4a83a"
+   ]
+  ],
+  "clothes": "a black silk bra top fringed with gold coins, a low-slung scarlet hip scarf over a sheer scarlet harem skirt slit up both legs, gold coin belts across her hips, gold arm cuffs, bare feet with gold anklets",
+  "gear": "twin curved sabers",
+  "details": "a gold coin chain across her forehead, a small ruby navel jewel",
+  "poses": {
+   "splash": "a deep dancer's backbend, one saber raised high and the other swept low behind her, hips thrust to one side, coin fringe and hair flying, head turned to the viewer with a sultry gaze",
+   "idle": "swaying her hips in a slow dance step, the sabers crossed loosely low in front of her",
+   "attack": "a whirling double slash to the right, body spun into the cut, both sabers trailing scarlet arcs",
+   "hurt": "knocked into a stumble with both sabers crossed to block, hissing with irritation, the coin top's tie snapped and held in place with one arm, the skirt torn up to the hip",
+   "cheer": "both sabers raised overhead in one hand, hips cocked, blowing a kiss with the other hand",
+   "work": "performance: dancing with two silk veils swirling around her, hips swaying, eyes closed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf duelist",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Single Weapon",
+  "archetype": "Tall elegant high elf",
+  "persona": "Arrogant noble",
+  "build": "very tall fencer",
+  "furry": false,
+  "body": "a tall elegant high elf build: very tall and slender, long legs, slim waist, medium bust, an upright fencer's posture",
+  "face": "long sleek platinum hair in a low ponytail with loose side locks, porcelain skin, long pointed ears, pale silver-grey eyes, thin arched brows, a sharp, pretty face",
+  "personality": "proud, haughty, witty, sharp-tongued",
+  "expression": "a cool, mocking smile, one brow raised",
+  "colors": [
+   [
+    "ivory",
+    "#f2ecdc"
+   ],
+   [
+    "navy",
+    "#1f2d55"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "clothes": "a fitted navy fencing coat cut short at the front and long at the back, open over a low-necked ivory ruffled blouse, a tight silver-buttoned navy waistcoat, fitted ivory breeches, tall navy boots over the knee",
+  "gear": "a slender estoc with a silver basket hilt",
+  "details": "a silver rose pinned to her lapel, a navy ribbon on the hilt",
+  "poses": {
+   "splash": "a deep fencer's lunge toward the viewer, the estoc thrust out to one side at full extension, the free hand raised elegantly behind her head, coat tails flying, a mocking smile down the line of the blade",
+   "idle": "side-on en garde, the estoc pointed forward to the right, the free hand raised behind her head",
+   "attack": "a long lunging thrust to the right, back leg straight, the blade at full extension",
+   "hurt": "twisting away from the blow with the estoc parrying high, appalled, a coat sleeve slashed, the blouse torn open at the shoulder, the breeches cut across one thigh",
+   "cheer": "a mocking bow, the estoc swept low to one side, one hand on her chest",
+   "work": "negotiation: pressing her signet ring into hot wax on a contract at a small desk, a smug little smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf brawler",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "archetype": "Dark elf",
+  "persona": "Seductive dark temptress",
+  "build": "tall curvy-toned fighter",
+  "furry": false,
+  "body": "a dark elf's tall curvy-toned fighter build: hard abs, powerful thighs, full bust, wide hips, gold anklets and tattoo marks on the arms",
+  "face": "short spiky white hair, deep brown skin, long pointed ears, sharp orange eyes, full lips, a beauty mark by her mouth",
+  "personality": "sultry, amoral, hot-blooded, toys with opponents",
+  "expression": "a teasing, sultry grin, eyes half-lidded",
+  "colors": [
+   [
+    "white wraps",
+    "#f2efe8"
+   ],
+   [
+    "orange",
+    "#ef7a1a"
+   ],
+   [
+    "black",
+    "#19171b"
+   ]
+  ],
+  "clothes": "a black fighting top crossed with white wraps, a bare toned midriff, low-slung black fighting shorts with an orange sash belt",
+  "gear": "nothing but her fists in white wraps up the forearms and steel greaves over her bare feet",
+  "details": "an orange bandage across the bridge of her nose, a gold hoop in one ear",
+  "poses": {
+   "splash": "a spinning high kick, one leg swung up high out to the side, the other foot up on its toes, arms flung out for balance, a teasing grin at the viewer clear of the raised leg",
+   "idle": "a bouncy fighting stance on her toes, fists up, hips swaying, beckoning with two fingers",
+   "attack": "a high roundhouse kick to the right, the greave at the end of her fully extended leg",
+   "hurt": "driven back by a hit with her forearms crossed to guard, the wrapped top slipping and held in place with one arm, the shorts torn at the hip, a split lip and a wild grin",
+   "cheer": "stretching both arms lazily over her head with a satisfied, sultry smile",
+   "work": "doctor: bracing a foot against a bench and yanking a patient's arm back into place with a sharp crack, a pleased grin"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf crossbow ranger",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Shooting",
+  "archetype": "Athletic ranger elf",
+  "persona": "Cool kuudere",
+  "build": "lean toned archer",
+  "furry": false,
+  "body": "an athletic ranger elf build: a lean toned archer, defined abs and thighs, medium-full bust, long legs",
+  "face": "long golden hair in a high ponytail, fair skin, long pointed ears, sharp half-lidded green eyes, a small straight mouth",
+  "personality": "aloof, deadpan, observant, secretly attached",
+  "expression": "a deadpan, unblinking half-lidded stare",
+  "colors": [
+   [
+    "leaf green",
+    "#4f8a3a"
+   ],
+   [
+    "brown",
+    "#6b4a2e"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a cropped brown leather jerkin laced over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak, brown laced thigh-high boots",
+  "gear": "a heavy crossbow",
+  "details": "a gold leaf pin on her hood, a thin braid tucked behind one ear",
+  "poses": {
+   "splash": "skidding sideways in a long low slide, the front leg stretched far out and the back knee bent, the heavy crossbow raised and aimed off to one side, cloak swept back, head turned so her deadpan stare meets the viewer",
+   "idle": "the crossbow held across her hips, pointed down to the right, weight on one leg",
+   "attack": "firing the heavy crossbow to the right from the shoulder, a bolt streaking off, her body rocked by the recoil",
+   "hurt": "knocked back a step with the crossbow raised as a shield, the jerkin's laces burst and held closed with one arm, the shorts torn at the hip, a flat annoyed look",
+   "cheer": "a small, flat thumbs-up, the crossbow resting on her shoulder, the corner of her mouth barely lifting",
+   "work": "crafting: sitting cross-legged in the shade, fletching a bolt with careful fingers, a little pile of finished bolts beside her"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf chakram trickster",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Throwing",
+  "archetype": "Petite slender elf",
+  "persona": "Playful tease",
+  "build": "petite slender adult",
+  "furry": false,
+  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs",
+  "face": "long teal hair in a high side tail, light tan skin, long pointed ears, a calm ageless adult face, mischievous coral eyes",
+  "personality": "mischievous, flirty, centuries-bored, sneaky",
+  "expression": "a sly, teasing smirk, the tip of her tongue poking out",
+  "colors": [
+   [
+    "teal",
+    "#1f9e9a"
+   ],
+   [
+    "white",
+    "#f4f4f2"
+   ],
+   [
+    "coral",
+    "#f2735f"
+   ]
+  ],
+  "clothes": "a cropped teal tunic tied at the waist, bare shoulders and midriff, short white shorts with a coral sash, white fingerless gloves, coral-laced sandals wrapped up the calves",
+  "gear": "a set of steel chakrams on her belt",
+  "details": "a coral ribbon in her side tail, a tiny coral earring",
+  "poses": {
+   "splash": "springing high in a twisting backflip, body arched sideways, two chakrams flung out in glittering arcs, the side tail whipping, winking at the viewer",
+   "idle": "bouncing on her toes, a chakram spinning on one finger",
+   "attack": "a low sidearm throw to the right, body twisted, a chakram whirling away",
+   "hurt": "tumbled back onto her bottom with one arm up to shield her face, the tunic's tie snapped and held shut with one hand, the shorts torn at one thigh, pouting",
+   "cheer": "pulling down one eyelid and sticking out her tongue, a chakram twirling on a finger",
+   "work": "roguery: juggling stolen trinkets, a purse, a ring and a pocket watch, with a sly grin"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf flame witch",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Fire Magic",
+  "archetype": "Dark elf",
+  "persona": "Seductive dark temptress",
+  "build": "curvy toned dark elf",
+  "furry": false,
+  "body": "a dark elf's curvy toned body: full bust, wide hips, glowing ember tattoo marks, a heavy gold collar and armlets",
+  "face": "long white hair with crimson tips, dark bronze skin, long pointed ears, burning orange eyes, plum lipstick, a sharp, seductive face",
+  "personality": "sultry, scheming, vain, quick to anger",
+  "expression": "a vain, smoldering smirk, chin tilted up",
+  "colors": [
+   [
+    "orange",
+    "#f07a1c"
+   ],
+   [
+    "plum",
+    "#6b2a5c"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ]
+  ],
+  "clothes": "a plum silk halter dress cut low at the chest and open at the back, slit to the hip on both sides, an orange sash at the waist, gold chain bracelets, plum heeled sandals laced up to the knee",
+  "gear": "a flame-tipped wand",
+  "details": "gold rings on her long ears, a small flame dancing in her free palm",
+  "poses": {
+   "splash": "striding out of a wall of fire toward the viewer, hips swaying, the wand flicked out to one side spraying flame, the other hand trailing fire along her hip, hair lifted by the heat",
+   "idle": "a hand on her cocked hip, the wand twirling lazily, flames licking her fingers",
+   "attack": "flinging a roaring fireball to the right from the wand, her free arm swept back",
+   "hurt": "recoiling with one arm thrown up, her flames guttering, the halter dress scorched and torn at the side and hip, held up with one hand, furious",
+   "cheer": "blowing out the flame on the wand's tip like smoke from a gun, a vain little smile",
+   "work": "smithing: lazily fanning a forge with one hand, flames leaping up, sweat on her collarbones"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf cryomancer",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Frost Magic",
+  "archetype": "Tall elegant high elf",
+  "persona": "Cool kuudere",
+  "build": "tall willowy",
+  "body": "a tall, slender, willowy figure with long legs and a gentle curve at the hips",
+  "face": "long straight silver hair, long pointed ears, violet eyes",
+  "personality": "mysterious, tired",
+  "expression": "a half-lidded, drowsy stare, mouth slightly open",
+  "colors": [
+   [
+    "midnight blue",
+    "#1d2a5c"
+   ],
+   [
+    "silver",
+    "#c9ccd6"
+   ],
+   [
+    "ice blue glow",
+    "#8fd8f5"
+   ]
+  ],
+  "clothes": "an elegant fitted midnight-blue gown with a high slit and bare shoulders, silver filigree, long detached sleeves, thigh-high silver-trimmed boots",
+  "gear": "a crystal staff glowing with frost",
+  "details": "a thin silver circlet, a beauty mark under one eye",
+  "poses": {
+   "splash": "floating a little above the ground, body turned three-quarters with the hips tilted, hair and gown drifting upward, head tilted toward the viewer with a drowsy half-lidded gaze, one hand trailing a swirl of frost, the staff held loosely on a diagonal in the other",
+   "idle": "standing with one hand on her hip, staff held loosely at her side",
+   "attack": "casting a spell: one hand raised with ice shards forming and flying to the right, the staff held at her side",
+   "hurt": "the gown torn at the side and one shoulder, holding the torn fabric up to cover herself, flustered, looking away",
+   "cheer": "a whimsical little twirl, glancing off the other way with a small aloof smile",
+   "work": "facing forward with sleepy eyes, slowly pouring one glowing chemical into another flask at a small table"
+  },
+  "changed": [],
+  "furry": false
+ },
+ {
+  "name": "Elf storm caller",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Lightning Magic",
+  "archetype": "Tall elegant high elf",
+  "persona": "Cool kuudere",
+  "build": "very tall and slender",
+  "furry": false,
+  "body": "a tall elegant high elf build: very tall and slender, long legs, slim waist, medium bust",
+  "face": "long straight lilac hair lifting with static, fair skin, long pointed ears, electric yellow eyes, a cool, blank, pretty face",
+  "personality": "aloof, deadpan, impatient, secretly attached",
+  "expression": "a flat, bored stare, sparks in her eyes",
+  "colors": [
+   [
+    "electric violet",
+    "#7a3cff"
+   ],
+   [
+    "black",
+    "#141216"
+   ],
+   [
+    "yellow",
+    "#f5d22a"
+   ]
+  ],
+  "clothes": "a fitted violet robe with a high collar, open at the front over a black bodysuit with a keyhole at the chest and slit to the hips on both sides, black elbow gloves, black thigh-high boots with yellow zigzag trim",
+  "gear": "a lightning-forked staff",
+  "details": "a yellow lightning-bolt hairpin, tiny sparks crackling on her fingertips",
+  "poses": {
+   "splash": "landing from a leap in a low crouch, one knee down and one hand slammed to the ground sending forks of lightning outward, the staff held up behind her, hair standing out in a static halo, a bored stare up at the viewer",
+   "idle": "weight on one leg, the staff held loosely in the crook of one arm, hair crackling with static",
+   "attack": "thrusting the forked staff to the right, a bolt of lightning lancing out",
+   "hurt": "jolted backward with her hair frizzed, the robe torn open at one shoulder and the bodysuit ripped at the hip, holding the robe closed, an annoyed frown",
+   "cheer": "a tiny, flat peace sign, sparks popping around her",
+   "work": "survival: crouched over a pile of kindling, snapping her fingers to light it with a burst of sparks"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf priestess",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Holy Magic",
+  "archetype": "Busty elf onee-san",
+  "persona": "Mature caretaker",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust, narrow waist, hourglass hips",
+  "face": "long wavy honey-blond hair, rosy fair skin, long pointed ears, warm emerald eyes, a serene mature face, soft full lips",
+  "personality": "gentle, nurturing, patient, devout, a little stern",
+  "expression": "a serene, motherly smile",
+  "colors": [
+   [
+    "ivory",
+    "#f2ecdc"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "emerald",
+    "#1f8a5a"
+   ]
+  ],
+  "clothes": "low-cut ivory priestess robes with a deep neckline, a gold-embroidered corset belt, long flowing sleeves, the skirt slit to the thigh, an emerald stole, white thigh-high stockings, gold-trimmed heels",
+  "gear": "a holy tome and a golden bell",
+  "details": "a gold sun circlet, an emerald pendant",
+  "poses": {
+   "splash": "stepping forward out of a pillar of light, one arm raised high ringing the golden bell, the open tome glowing on her other arm, robes and hair swept up by a holy wind, a warm smile down at the viewer",
+   "idle": "the tome held to her chest, the bell dangling from one hand, head tilted kindly",
+   "attack": "ringing the bell toward the right, a wave of golden light pouring from it, the tome open in her other hand",
+   "hurt": "staggered, shielding herself with the tome, the robe torn at one shoulder and the skirt slashed, a stern look",
+   "cheer": "hands clasped in prayer, eyes closed, a peaceful smile, a soft glow around her",
+   "work": "athletics: morning yoga at sunrise, balanced on one leg in a tree pose with her palms pressed together overhead, eyes closed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf dark sorceress",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Dark Magic",
+  "archetype": "Dark elf",
+  "persona": "Sadistic villainess",
+  "build": "curvy, thick-thighed dark elf",
+  "furry": false,
+  "body": "a dark elf's curvy toned body: thick thighs, full bust, wide hips, violet tattoo marks, gold chains",
+  "face": "long silver-white hair, deep brown skin, long pointed ears, glowing violet eyes, black lipstick, sharp cruel cheekbones",
+  "personality": "cruel, toying, contemptuous, elegant",
+  "expression": "a cruel, contemptuous smile, looking down through her lashes",
+  "colors": [
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "deep violet",
+    "#4b1f6b"
+   ],
+   [
+    "poison green",
+    "#5ad13a"
+   ]
+  ],
+  "clothes": "a black corset gown with deep violet lace and a plunging neckline, sheer black sleeves, the skirt slit to the hip on both sides showing black thigh-high stockings, gold chains looped at her hips, black heeled boots",
+  "gear": "a skull-topped dark staff",
+  "details": "a black choker with a violet gem, poison-green smoke curling from the skull's eyes",
+  "poses": {
+   "splash": "lounging on a throne of shadow tendrils in mid-air, legs crossed high, leaning back on one elbow, the skull staff held out loosely, green smoke curling around her, gazing down at the viewer with contempt",
+   "idle": "leaning on the planted staff with one hip out, examining her nails",
+   "attack": "pointing the skull staff to the right, a stream of poison-green dark magic hissing out, her other hand clawed",
+   "hurt": "recoiling in fury behind a cracking shadow barrier, the gown torn at the side and one sleeve ripped away, hissing",
+   "cheer": "a slow, cruel laugh, one hand at her cheek, head thrown back",
+   "work": "lore: lounging on a chaise with a forbidden book glowing green in her lap, idly turning a page"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf stag warden",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Animal Companion",
+  "archetype": "Busty elf onee-san",
+  "persona": "Mature caretaker",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust, narrow waist, hourglass hips",
+  "face": "long wavy auburn hair, freckled tan skin, long pointed ears, warm hazel eyes, a serene mature face",
+  "personality": "gentle, nurturing, patient, fiercely loyal",
+  "expression": "a warm, protective smile",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "brown fur",
+    "#7a5236"
+   ],
+   [
+    "bone",
+    "#e6dcc4"
+   ]
+  ],
+  "clothes": "a fur-trimmed brown leather bodice laced low at the front, a moss-green skirt slit to the hip, a fur mantle over one shoulder, bone bead necklaces, laced fur-topped boots",
+  "gear": "a white stag companion with great antlers that stays at her side in every pose",
+  "details": "bone beads braided into her hair, a feather earring",
+  "poses": {
+   "splash": "bounding forward beside the leaping white stag, one hand gripping its antler, her other arm flung out, hair and mantle streaming, smiling at the viewer",
+   "idle": "standing beside the white stag, one hand resting on its neck",
+   "attack": "pointing to the right as the white stag charges past her to the right, antlers lowered",
+   "hurt": "shielding the stag with her body, the bodice laces torn and held closed with one arm, the skirt ripped, a fierce look",
+   "cheer": "hugging the stag's neck with her cheek pressed to it, laughing",
+   "work": "nature: picking berries into a basket on her hip, the stag nibbling from it"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf druid",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Nature",
+  "archetype": "Busty elf onee-san",
+  "persona": "Mature caretaker",
+  "build": "busty, soft hourglass",
+  "furry": false,
+  "body": "a busty elf onee-san build: ample bust, narrow waist, soft hourglass hips",
+  "face": "long flowing leaf-green hair woven with pink flowers, sun-kissed skin, long pointed ears, soft golden eyes, a serene mature face",
+  "personality": "gentle, nurturing, dreamy, ancient",
+  "expression": "a dreamy, gentle smile",
+  "colors": [
+   [
+    "leaf green",
+    "#4f9a3a"
+   ],
+   [
+    "blossom pink",
+    "#f2a0bf"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ]
+  ],
+  "clothes": "a leaf-and-vine wrap dress: green leaves wrapped around her bust and hips, vines crossing her bare midriff, a cream silk underskirt split high on one side, bare feet with vine anklets",
+  "gear": "a flowering vine staff",
+  "details": "a little songbird perched in her hair, blossoms opening at her feet",
+  "poses": {
+   "splash": "stepping lightly forward on tiptoe, arms spread wide as vines burst from the ground behind her, the staff blooming, hair flowing with petals, a dreamy smile at the viewer",
+   "idle": "leaning on the vine staff, swaying gently, eyes half-closed",
+   "attack": "sweeping the staff to the right, thorny vines lashing out from the ground",
+   "hurt": "stumbling back from a lash of thorns, leaves torn from the wrap dress at the hip and shoulder, one arm across her chest, a sad frown",
+   "cheer": "spreading her arms as flowers burst into bloom all around her, laughing softly",
+   "work": "nature: dozing curled on her side in a patch of meadow flowers, the staff beside her"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf sprinter",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Athletics",
+  "archetype": "Athletic ranger elf",
+  "persona": "Proud knight tsundere",
+  "build": "lean toned runner",
+  "furry": false,
+  "body": "an athletic ranger elf build: a lean toned runner, chiseled abs and thighs, medium-full bust, long legs",
+  "face": "short sky-blue hair, bronze skin, long pointed ears, bright orange eyes, a determined pretty face",
+  "personality": "honorable, stubborn, overconfident, flustered when beaten",
+  "expression": "a competitive, cocky grin",
+  "colors": [
+   [
+    "white",
+    "#f4f4f2"
+   ],
+   [
+    "sky blue",
+    "#6cbbe8"
+   ],
+   [
+    "orange",
+    "#f0821e"
+   ]
+  ],
+  "clothes": "a white cropped athletic top with sky-blue trim, a bare chiseled midriff, tight orange leather running shorts, a sky-blue sash, white wrapped sandals laced to the calf, white arm wraps",
+  "gear": "a training javelin and a water flask",
+  "details": "a white sweatband, a sheen of sweat on her shoulders",
+  "poses": {
+   "splash": "at the end of a running throw, leaning far back with the javelin cocked behind her head, the front leg planted high, the other arm pointing forward, a cocky grin at the viewer",
+   "idle": "bouncing on her toes, the javelin on her shoulder, stretching one arm across her chest",
+   "attack": "hurling the javelin to the right at full release, her whole body stretched forward",
+   "hurt": "skidding back on one foot with her arms raised, the top torn at one strap and the shorts ripped at one hip, a flustered pout",
+   "cheer": "a jumping fist pump, blushing as she tries to look cool",
+   "work": "athletics: mid-sprint at full stride, arms pumping, hair blown back"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf gem miner",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Mining",
+  "archetype": "Busty elf onee-san",
+  "persona": "Arrogant noble",
+  "build": "busty, tall and strong",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and strong, ample bust, narrow waist, broad hourglass hips, thick arms",
+  "face": "a long golden braid, dusty olive skin, long pointed ears, proud amber eyes, a serene mature face streaked with dust",
+  "personality": "proud, haughty, tough, sure no dwarf mines better",
+  "expression": "a haughty, self-satisfied smile",
+  "colors": [
+   [
+    "ochre",
+    "#c48a2a"
+   ],
+   [
+    "slate grey",
+    "#5f6670"
+   ],
+   [
+    "red scarf",
+    "#b3202a"
+   ]
+  ],
+  "clothes": "a cropped ochre leather work vest laced low over her bust, a bare toned midriff, slate-grey trousers rolled to the knee with braces hanging at her hips, a red scarf at her neck, heavy steel-toed boots",
+  "gear": "a pickaxe and a gem sack",
+  "details": "a brass mining lamp on her belt, a glittering gem tucked into her braid",
+  "poses": {
+   "splash": "one boot up on a split boulder, leaning forward over her knee, the pickaxe propped on her shoulder and the gem sack held up glittering in the other hand, a haughty grin at the viewer",
+   "idle": "the pickaxe on her shoulder, a hand on her hip, chin up",
+   "attack": "a huge overhead pickaxe strike down to the right",
+   "hurt": "knocked back to one knee with the pickaxe haft across her body, the vest laces torn and held closed with one arm, the trousers ripped at the thigh, offended",
+   "cheer": "the pickaxe planted, one boot on a rock, flipping her braid back with a proud laugh",
+   "work": "mining: kneeling at a rock wall, prying a glittering gem free with the pickaxe point, focused"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf cook",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Cooking",
+  "archetype": "Plump soft",
+  "persona": "Mature caretaker",
+  "build": "plump and soft",
+  "furry": false,
+  "body": "a plump soft build: a soft round figure, full cheeks, heavy bust, thick soft thighs and round hips",
+  "face": "long strawberry-blond hair in a loose bun with stray locks, freckled fair skin, long pointed ears, sweet blue eyes, full rosy cheeks",
+  "personality": "gentle, nurturing, sweet, a little clumsy",
+  "expression": "a sweet, sheepish smile",
+  "colors": [
+   [
+    "cream",
+    "#efe4c8"
+   ],
+   [
+    "cherry red",
+    "#c8243a"
+   ],
+   [
+    "white apron",
+    "#f6f4ef"
+   ]
+  ],
+  "clothes": "a low-cut cream peasant blouse slipping off one shoulder, a cherry-red corset bodice laced over it, a frilled white apron, a knee-length cherry-red skirt, cream stockings, red flats",
+  "gear": "a rolling pin and a basket of bread",
+  "details": "a smudge of flour on her cheek and nose",
+  "poses": {
+   "splash": "a happy little hop toward the viewer, the bread basket swinging on one arm, the rolling pin waved high in the other, skirt and apron flouncing, a big warm smile",
+   "idle": "the rolling pin tucked under one arm, the basket on her hip, a soft smile",
+   "attack": "a big overhead rolling-pin bonk down to the right, eyes squeezed shut",
+   "hurt": "stumbling back clutching the basket with bread flying, the blouse torn at the shoulder and slipping, the skirt torn, flustered and teary",
+   "cheer": "holding up a fresh loaf in both hands, beaming",
+   "work": "cooking: sneaking a bite of pie, cheeks puffed, glancing around guiltily"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf tinker",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Crafting",
+  "archetype": "Petite slender elf",
+  "persona": "Cool kuudere",
+  "build": "petite slender adult",
+  "furry": false,
+  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs, nimble hands",
+  "face": "a messy brown bob with brass goggles pushed up on her head, light tan skin, long pointed ears, a calm ageless adult face, dull teal eyes",
+  "personality": "aloof, deadpan, inventive, secretly attached",
+  "expression": "a blank, expressionless stare",
+  "colors": [
+   [
+    "tan",
+    "#c8a77a"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ],
+   [
+    "teal",
+    "#2a9a96"
+   ]
+  ],
+  "clothes": "a cropped teal tank top, tan work overalls unbuttoned and hanging at her hips by one strap, fingerless leather gloves, chunky brass-toed boots",
+  "gear": "a tiny brass hammer and a toolbelt full of little tools",
+  "details": "a little clockwork bird on her shoulder, a smear of oil on her cheek",
+  "poses": {
+   "splash": "leaping off a crate with a handful of brass gears tossed into the air, the tiny hammer raised, the loose overall strap flapping, a blank stare at the viewer",
+   "idle": "weight on one leg, turning a gear in her fingers, staring at it blankly",
+   "attack": "throwing a ticking clockwork gadget to the right, sparks and springs spraying",
+   "hurt": "knocked onto her bottom, goggles askew, the overall strap snapped and the tank top torn at the hem, a deadpan wince",
+   "cheer": "a tiny, expressionless double thumbs-up, the clockwork bird flapping on her shoulder",
+   "work": "crafting: holding a finished clockwork toy up close to her face, inspecting it expressionlessly"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf couturier",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "archetype": "Tall elegant high elf",
+  "persona": "Arrogant noble",
+  "build": "very tall and slender",
+  "furry": false,
+  "body": "a tall elegant high elf build: very tall and slender, long legs, slim waist, medium bust, upright posture",
+  "face": "long straight lavender hair with a lace headband, porcelain skin, long pointed ears, sharp violet-grey eyes, a delicate aristocratic face",
+  "personality": "proud, haughty, precise, perfectionist",
+  "expression": "a critical, superior look down her nose",
+  "colors": [
+   [
+    "lavender",
+    "#b39ddb"
+   ],
+   [
+    "white lace",
+    "#f6f2ec"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a lace-trimmed fitted lavender gown with a sweetheart neckline and bare shoulders, a gold-buttoned corset waist, the skirt slit high up one leg, white lace gloves, white lace stockings, gold heels",
+  "gear": "silver shears and a spool of thread",
+  "details": "a gold measuring tape draped round her neck, a pincushion on her wrist",
+  "poses": {
+   "splash": "leaning forward with one leg kicked up behind her, snapping the silver shears toward the viewer, a long ribbon of lavender silk unrolling from the spool in a swirling arc around her",
+   "idle": "the measuring tape in one hand and the shears in the other, one hip out, sniffing",
+   "attack": "lunging to the right and snapping the shears shut at full reach, a lash of thread whipping ahead",
+   "hurt": "turning away from the blow, the gown slashed at the side and one shoulder, holding it together, outraged",
+   "cheer": "snipping the air with the shears, nose raised, a satisfied sniff",
+   "work": "tailoring: holding a length of fabric up to the light, squinting critically"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf wilderness scout",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Survival",
+  "archetype": "Athletic ranger elf",
+  "persona": "Cool kuudere",
+  "build": "lean sinewy ranger",
+  "furry": false,
+  "body": "an athletic ranger elf build: lean and toned, sinewy abs and thighs, medium-full bust, long legs",
+  "face": "choppy ash-blonde hair, tanned skin, long pointed ears, sharp alert grey eyes, a lean, striking face",
+  "personality": "aloof, deadpan, independent, dry",
+  "expression": "a dry, deadpan stare",
+  "colors": [
+   [
+    "olive",
+    "#6b7a3a"
+   ],
+   [
+    "brown fur",
+    "#7a5236"
+   ],
+   [
+    "rust",
+    "#a8532a"
+   ]
+  ],
+  "clothes": "an olive leather crop top laced at the sides, a bare sinewy midriff, a brown fur mantle over her shoulders, rust leather shorts with a hip pouch, fur-wrapped boots to the knee",
+  "gear": "a hunting knife and a waterskin",
+  "details": "a bone fang necklace, a thin scar on one cheek",
+  "poses": {
+   "splash": "crouched low on a fallen log on the balls of her feet like a hunting cat, the knife held reverse-grip, one hand on the log, mantle flaring, eyes up at the viewer",
+   "idle": "a loose stance, the knife twirling in one hand, the waterskin at her hip",
+   "attack": "a low lunging reverse-grip knife slash to the right",
+   "hurt": "rolling back from the hit, the mantle torn and the top's side lacing cut and held with one arm, a flat glare",
+   "cheer": "drinking from the waterskin, a tiny satisfied exhale",
+   "work": "survival: crouched by a campfire, turning a fish on a stick, deadpan"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf diva bard",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Performance",
+  "archetype": "Busty elf onee-san",
+  "persona": "Arrogant noble",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust, narrow waist, hourglass hips",
+  "face": "long flowing rose-pink hair, fair skin, long pointed ears, sparkling pink eyes with long lashes, a serene mature face, glossy lips",
+  "personality": "proud, haughty, radiant, attention-loving",
+  "expression": "a radiant, self-adoring smile",
+  "colors": [
+   [
+    "rose pink",
+    "#e88aa8"
+   ],
+   [
+    "white",
+    "#f6f4f2"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "an off-shoulder rose-pink gown with a sweetheart bodice and gold trim, the skirt slit to the hip on one side, white opera gloves, a gold necklace, gold heels",
+  "gear": "a silver harp",
+  "details": "a gold rose in her hair, a little sparkle around her",
+  "poses": {
+   "splash": "a diva pose mid-song: leaning back with one arm flung high, the other cradling the silver harp at her hip, one leg out through the slit, hair cascading, eyes on the viewer",
+   "idle": "the harp cradled in one arm, flipping her hair with the other hand",
+   "attack": "strumming the harp hard toward the right, a blast of glittering musical notes flying out",
+   "hurt": "shielding the harp with her body, the gown torn at the side and one sleeve, appalled",
+   "cheer": "basking in applause with her arms spread wide and her eyes closed",
+   "work": "performance: singing with one hand on her chest, the other reaching out, mouth open on a high note"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf merchant queen",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "archetype": "Dark elf",
+  "persona": "Seductive dark temptress",
+  "build": "curvy toned dark elf",
+  "furry": false,
+  "body": "a dark elf's curvy toned body: full bust, wide hips, gold jewelry and tattoo marks on the shoulders",
+  "face": "long sleek silver hair over one shoulder, dark bronze skin, long pointed ears, sly emerald eyes, gold eyeshadow, full dark lips",
+  "personality": "sultry, scheming, amoral, two-faced",
+  "expression": "a smug, knowing smile",
+  "colors": [
+   [
+    "emerald",
+    "#1f8a5a"
+   ],
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a sleek black-and-gold gown with a plunging neckline and an emerald satin sash, slit to the hip, long black gloves, gold heels",
+  "gear": "a ledger and an abacus",
+  "details": "a gold coin held between two fingers, gold cuffs up her long ears",
+  "poses": {
+   "splash": "stepping down a spilling cascade of gold coins toward the viewer, one hip cocked, flicking a gold coin up off her thumb, the open ledger held against her hip, the gown slit parting over one leg, a smug smile",
+   "idle": "a cocked hip, the ledger tucked under one arm, flipping a coin",
+   "attack": "flinging a handful of gold coins to the right like darts, the ledger snapped shut in her other hand",
+   "hurt": "staggered, clutching the ledger to her chest, the gown torn at the thigh and one shoulder, a forced smile",
+   "cheer": "fanning herself with a spread of signed contracts, laughing",
+   "work": "negotiation: counting coins on the abacus at a table, smug"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf war marshal",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Leadership",
+  "archetype": "Busty elf onee-san",
+  "persona": "Arrogant noble",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust under a shaped breastplate, narrow waist, hourglass hips",
+  "face": "long golden hair, sun-kissed skin, long pointed ears, commanding blue eyes, a serene mature face, a confident mouth",
+  "personality": "proud, haughty, commanding, fair",
+  "expression": "a commanding, proud half-smile",
+  "colors": [
+   [
+    "crimson",
+    "#a51c2a"
+   ],
+   [
+    "white",
+    "#f4f4f2"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a white-and-gold breastplate shaped to her bust, a crimson military coat with gold epaulettes and long tails, a short white pleated battle skirt, white thigh-high boots with gold trim, crimson gloves",
+  "gear": "a war banner and a horn",
+  "details": "a gold laurel circlet, a white tree on the crimson banner",
+  "poses": {
+   "splash": "striding onto a rise and planting the war banner with one hand, the banner cracking in the wind above her, the horn at her other hip, coat tails and hair streaming, her head turned back to the viewer as if calling them to follow",
+   "idle": "the banner planted upright, one hand on its pole, the other on her hip",
+   "attack": "charging to the right with the banner pole thrust ahead like a lance",
+   "hurt": "pushed back, gripping the banner pole in both hands to keep it upright, the coat torn and the skirt slashed, unbowed",
+   "cheer": "blowing the horn with her head tipped back, the banner waving",
+   "work": "leadership: standing on a crate addressing an unseen crowd to the right, one arm outstretched"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf enforcer",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "archetype": "Dark elf",
+  "persona": "Sadistic villainess",
+  "build": "tall curvy-toned dark elf",
+  "furry": false,
+  "body": "a dark elf's tall curvy-toned body: strong arms, full bust, wide hips, scarred skin with gold tattoo marks",
+  "face": "a white mohawk with shaved sides, dark brown skin, long pointed ears with iron rings, blood-red eyes, black lips, a scar through one eyebrow",
+  "personality": "cruel, contemptuous, toying, savors fear",
+  "expression": "a cruel, savoring sneer",
+  "colors": [
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "iron grey",
+    "#6b6e72"
+   ],
+   [
+    "blood red",
+    "#8a1020"
+   ]
+  ],
+  "clothes": "a black studded leather bustier with iron buckles, a bare scarred midriff, a short black leather skirt over iron-studded straps, a spiked iron pauldron, fingerless black gloves, tall buckled black boots",
+  "gear": "a spiked flail",
+  "details": "a stripe of blood-red war paint across her eyes",
+  "poses": {
+   "splash": "the spiked flail whirling overhead in a blur, body twisted over a wide planted stance, the mohawk jutting, sneering down at the viewer from a low angle",
+   "idle": "the flail chain wrapped round one fist, the spiked head dangling, hip out",
+   "attack": "a huge overhand flail strike to the right, the chain at full stretch",
+   "hurt": "shoved back a step with the flail chain pulled taut between her fists to block, the bustier buckles snapped and held with one arm, the skirt torn, laughing",
+   "cheer": "the flail slung over her shoulder, a slow, cold laugh, eyes narrowed",
+   "work": "intimidation: leaning in close toward the right, one hand on a wall, glaring down with a slow smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf archivist",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Lore",
+  "archetype": "Petite slender elf",
+  "persona": "Cool kuudere",
+  "build": "petite slender adult",
+  "furry": false,
+  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs",
+  "face": "long braided silver hair, round glasses, pale skin, long pointed ears, a calm ageless adult face, sleepy deep-blue eyes",
+  "personality": "aloof, deadpan, curious, centuries-read",
+  "expression": "a deadpan, unimpressed look over her glasses",
+  "colors": [
+   [
+    "deep blue",
+    "#1f3a6b"
+   ],
+   [
+    "parchment",
+    "#e8dcb8"
+   ],
+   [
+    "bronze",
+    "#a0692f"
+   ]
+  ],
+  "clothes": "a fitted deep-blue scholar's dress with a high collar and an open back, short sleeves, a short skirt over parchment-colored thigh-high stockings, a bronze-buckled book belt, bronze-buttoned ankle boots",
+  "gear": "an armful of scrolls and a quill",
+  "details": "an ink smudge on her cheek, a thin bronze chain on her glasses",
+  "poses": {
+   "splash": "perched sideways on a tall stack of books as it topples, one leg kicked out for balance, scrolls unrolling around her in long spirals, the quill writing glowing runes in the air, glancing at the viewer over her glasses",
+   "idle": "reading a scroll held up close, the quill tucked behind her ear",
+   "attack": "flicking the quill to the right, glowing runes flying off it like darts",
+   "hurt": "knocked back with scrolls scattering and her glasses askew, the dress torn at the shoulder and hem, a flat frown",
+   "cheer": "pushing up her glasses with one finger, the faintest smug smile",
+   "work": "lore: dozing on a pile of books, glasses slipping, a scroll on her chest"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf smith",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Smithing",
+  "archetype": "Muscular amazon",
+  "persona": "Shy bookworm",
+  "build": "muscular amazon",
+  "furry": false,
+  "body": "a muscular amazon build: tall, broad shoulders, heavy toned muscle, hard abs and big arms, full bust",
+  "face": "long pale-blond hair tied back, freckled tan skin, long pointed ears, gentle grey eyes, a soft shy face flushed by the forge",
+  "personality": "quiet, nervous, earnest, reads smithing manuals between strikes",
+  "expression": "a shy, flustered smile, eyes cast down",
+  "colors": [
+   [
+    "leather brown",
+    "#6b4a2e"
+   ],
+   [
+    "ember orange",
+    "#f07a1c"
+   ],
+   [
+    "black",
+    "#19171b"
+   ]
+  ],
+  "clothes": "a black wrap top tied tight across her chest, a bare hard midriff, a leather-brown smith's apron hanging from her hips, fitted black work trousers, leather bracers, heavy leather boots",
+  "gear": "a smith's hammer and tongs",
+  "details": "a small smithing manual tucked in her apron pocket, soot on her shoulders",
+  "poses": {
+   "splash": "a mighty overhead hammer blow onto an anvil beside her, sparks exploding, muscles flexed and back arched, peeking shyly at the viewer",
+   "idle": "the hammer held to her chest, shoulders hunched shyly, fidgeting",
+   "attack": "a huge two-handed hammer smash down to the right, sparks flying",
+   "hurt": "flinching back with her arms crossed over her face, the wrap top loosened and held in place with one arm, the apron torn, eyes squeezed shut",
+   "cheer": "raising the hammer bashfully in one hand, half hiding her blushing face behind the manual in the other",
+   "work": "smithing: checking a horseshoe held in the tongs, cheeks pink"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf cat burglar",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Roguery",
+  "archetype": "Dark elf",
+  "persona": "Seductive dark temptress",
+  "build": "slim-waisted curvy dark elf",
+  "furry": false,
+  "body": "a dark elf's slim-waisted curvy body: full bust, wide hips, gold ear chains and tattoo marks",
+  "face": "short white hair swept over one eye, dark brown skin, long pointed ears hung with gold chains, glinting silver eyes, dark plum lips",
+  "personality": "sultry, scheming, sarcastic, alluring",
+  "expression": "a sly, sarcastic smirk with a wink",
+  "colors": [
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "deep plum",
+    "#5a1f4a"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "clothes": "fitted black leathers: a black leather catsuit unzipped low at the chest, a deep-plum sash at the waist, silver-buckled thigh straps holding lockpicks, a short plum hooded capelet, soft black thigh-high boots",
+  "gear": "lockpicks and a hidden dagger",
+  "details": "a stolen silver locket at her throat",
+  "poses": {
+   "splash": "vaulting sideways over a rooftop ledge, body stretched out level, one hand planted on the ledge, the hidden dagger flicked out in the other, capelet billowing, winking at the viewer",
+   "idle": "leaning back on one hip, twirling a lockpick, a sarcastic smile",
+   "attack": "a quick backhand dagger slash to the right from a low crouch",
+   "hurt": "twisting away, the catsuit zipper torn and held closed with one hand, a slit along one thigh, a sharp hiss",
+   "cheer": "jingling a stolen coin purse beside her ear, winking",
+   "work": "roguery: lifting a purse from an unseen passerby to the right with two fingers, looking innocently the other way"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf shepherdess",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "archetype": "Busty elf onee-san",
+  "persona": "Arrogant noble",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust, narrow waist, hourglass hips",
+  "face": "long sandy-gold hair in a single braid, sun-tanned skin, long pointed ears, cool blue eyes, a serene mature face",
+  "personality": "proud, haughty, patient with animals only",
+  "expression": "an imperious, lofty look",
+  "colors": [
+   [
+    "deep blue",
+    "#1f3a6b"
+   ],
+   [
+    "tan",
+    "#c8a77a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a fitted riding habit: a tailored deep-blue jacket cut low at the front over a tan laced corset, tight tan riding breeches, tall polished deep-blue riding boots, gold buttons, tan riding gloves",
+  "gear": "a shepherd's crook",
+  "details": "a little gold bell tied to the crook",
+  "poses": {
+   "splash": "vaulting a fence rail one-handed, legs swept together to one side, the crook swung out wide on a diagonal in the other hand, the braid flying, looking down at the viewer imperiously",
+   "idle": "leaning on the crook, chin up",
+   "attack": "a wide hooking sweep of the crook to the right",
+   "hurt": "pushed back with the crook held up crosswise, the jacket torn at the shoulder and the breeches ripped at the knee, indignant",
+   "cheer": "patting a white goose on the head with a reluctant, soft smile",
+   "work": "animal handling: herding geese, the crook raised imperiously"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf field surgeon",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Doctor",
+  "archetype": "Busty elf onee-san",
+  "persona": "Mature caretaker",
+  "build": "busty, tall and graceful",
+  "furry": false,
+  "body": "a busty elf onee-san build: tall and graceful, ample bust, narrow waist, soft hourglass hips",
+  "face": "long pale-blond hair in a low bun, rosy fair skin, long pointed ears, calm grey-green eyes, a serene mature face",
+  "personality": "gentle, nurturing, calm, firm",
+  "expression": "a calm, firm, reassuring smile",
+  "colors": [
+   [
+    "white",
+    "#f6f4f2"
+   ],
+   [
+    "sage green",
+    "#8aa688"
+   ],
+   [
+    "red cross",
+    "#c8243a"
+   ]
+  ],
+  "clothes": "a fitted white doctor's coat open over a sage-green dress with a deep neckline and a short skirt, a white belt cinching her waist, white stockings, sage heels, a red cross armband",
+  "gear": "a doctor's bag and bandage rolls",
+  "details": "silver spectacles on a chain, a red cross pin on her collar",
+  "poses": {
+   "splash": "running toward the viewer with her coat flaring, the doctor's bag swung in one hand and a bandage roll unspooling in a long ribbon from the other, a determined smile",
+   "idle": "the doctor's bag held in both hands in front of her, a calm stance",
+   "attack": "a firm, full-arm swing of the heavy doctor's bag to the right",
+   "hurt": "turning to shield her bag, the coat torn at the shoulder and the dress slashed at the hip, a stern look",
+   "cheer": "a gentle, proud clap, eyes closed in a smile",
+   "work": "doctor: kneeling, stitching a gash in a wounded soldier's arm laid across her knee, needle and thread in hand, focused"
+  },
+  "changed": []
+ },
+ {
+  "name": "Elf poison alchemist",
+  "race": "elf",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "archetype": "Busty elf onee-san",
+  "persona": "Seductive dark temptress",
+  "build": "busty, full hourglass",
+  "furry": false,
+  "body": "a busty elf onee-san build: ample bust, narrow waist, full hourglass hips",
+  "face": "long green-black hair, olive skin, long pointed ears, heavy-lidded gold eyes, a serene knowing face, dark teal lipstick",
+  "personality": "sultry, scheming, amoral, smug",
+  "expression": "a smug, scheming smile",
+  "colors": [
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a low-cut black alchemist's corset with gold clasps, a teal silk skirt slit to the hip on both sides, long black gloves, black heeled boots",
+  "gear": "a belt of potion vials and a mortar",
+  "details": "a gold teardrop earring, teal vapor curling from an open vial",
+  "poses": {
+   "splash": "leaning toward the viewer on one leg with the other heel kicked up behind her, holding out an uncorked glowing teal potion as if offering a drink, the mortar held at her hip, teal vapor coiling around her legs, a scheming smile",
+   "idle": "swirling a vial in one hand, the other on her hip",
+   "attack": "hurling a potion to the right, bursting into a teal cloud",
+   "hurt": "coughing in her own vapor, a corset clasp popped and held closed with one arm, the skirt torn, annoyed",
+   "cheer": "sipping from a raised potion vial as a toast, eyes half closed",
+   "work": "alchemy: admiring a glowing potion held up to her eye"
+  },
+  "changed": []
+ }
+]

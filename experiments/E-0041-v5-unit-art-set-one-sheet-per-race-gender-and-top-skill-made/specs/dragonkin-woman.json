@@ -1,0 +1,1306 @@
+[
+ {
+  "name": "Dragonkin warqueen",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Two-handed",
+  "archetype": "Muscular dragon amazon",
+  "persona": "Conqueror villainess",
+  "build": "towering muscled amazon",
+  "furry": false,
+  "body": "a muscular dragon amazon build: towering and muscled, broad shoulders, big arms, defined abs, powerful thighs, a full chest, thick crimson armored scales on her shoulders, forearms and shins, massive swept-back horns and a heavy crimson tail",
+  "face": "long black hair in a thick braid, bronze skin, burning gold eyes with slit pupils, high sharp cheekbones, dark red lips",
+  "personality": "cruel, ambitious, regal, battle-hungry",
+  "expression": "a cruel, hungry smile, chin raised, eyes narrowed with contempt",
+  "colors": [
+   [
+    "red",
+    "#b3202a"
+   ],
+   [
+    "black iron",
+    "#2b2a2e"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a black iron breastplate cut short and low with gold trim, a bare midriff showing her abs, a red loincloth skirt hanging over black iron hip plates, a red half-cape on one shoulder, black iron greaves",
+  "gear": "a huge dragon-bone greatsword",
+  "details": "a gold crown band around her horns, a pale scar across her abs",
+  "poses": {
+   "splash": "stepping forward over a broken shield, the dragon-bone greatsword dragged one-handed behind her, the free hand beckoning the viewer, braid swinging, seen from a low angle",
+   "idle": "the greatsword planted point-down in front of her, both hands on the pommel, chin raised",
+   "attack": "a huge rising two-handed slash up and to the right, her whole body twisted into it",
+   "hurt": "skidding back with the greatsword held flat across her body to block, snarling, a breastplate strap snapped and the loincloth torn",
+   "cheer": "one foot on a fallen helmet, the greatsword raised overhead, laughing cruelly",
+   "work": "lounging sideways on a throne of stacked shields, one leg over the armrest, chin on her fist, the greatsword leaning beside her"
+  },
+  "changed": [
+   "expression"
+  ]
+ },
+ {
+  "name": "Dragonkin naginata captain",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Polearm",
+  "archetype": "Athletic dragon knight",
+  "persona": "Stern commander",
+  "build": "tall athletic knight",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall, toned abs, long legs, curvy hips and chest, jade scales along her forearms and shins, sharp horns, a lashing jade tail",
+  "face": "a high black ponytail, fair skin, sharp jade eyes with slit pupils, a fine straight nose",
+  "personality": "strict, honorable, disciplined, cold",
+  "expression": "a stern, cold glare, mouth set",
+  "colors": [
+   [
+    "white",
+    "#f2efe8"
+   ],
+   [
+    "jade green",
+    "#2f9e6e"
+   ],
+   [
+    "red tassels",
+    "#c0282d"
+   ]
+  ],
+  "clothes": "a white sleeveless martial top cut high at the sides, a jade sash cinching her waist, a white hakama-style skirt slit to the hip on both sides, a jade lacquered guard on one shoulder, white thigh wraps, jade lacquered sandals",
+  "gear": "a naginata with red tassels",
+  "details": "a red tassel tied into her ponytail, a small jade scale under one eye",
+  "poses": {
+   "splash": "a deep forward lunge, the naginata thrust past the viewer on a long diagonal, ponytail and tassels whipping behind, her eyes locked on the viewer beside the blade",
+   "idle": "standing with her back straight, the naginata held upright at her side with its butt on the ground",
+   "attack": "a long lunging thrust to the right, front knee bent deep, the naginata fully extended",
+   "hurt": "sliding back on one heel, the naginata shaft raised level to block, jaw clenched, the top torn at the side and the skirt slit ripped higher",
+   "cheer": "a crisp salute, the naginata snapped upright beside her, the barest nod of approval",
+   "work": "correcting a stance: demonstrating a deep, perfect stance with the naginata, one hand raised in instruction, frowning at someone off to the side"
+  },
+  "changed": [
+   "idle",
+   "face"
+  ]
+ },
+ {
+  "name": "Dragonkin shield captain",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Weapon and Shield",
+  "archetype": "Athletic dragon knight",
+  "persona": "Stern commander",
+  "build": "tall fit knight",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall and fit, strong shoulders, toned abs, curvy hips, copper scales along her forearms and shins, sharp horns, a lashing copper tail",
+  "face": "a short auburn bob, tan skin, hazel-gold eyes with slit pupils, a strong jaw, full lips",
+  "personality": "strict, honorable, stubborn, driven",
+  "expression": "a stubborn, determined frown, brows drawn",
+  "colors": [
+   [
+    "burnished bronze",
+    "#a86b32"
+   ],
+   [
+    "forest green",
+    "#2d5a3a"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ]
+  ],
+  "clothes": "a burnished-bronze cuirass molded to her figure and cut short to bare a strip of toned midriff, a forest-green pleated battle skirt to mid-thigh over a cream underskirt, bronze vambraces and greaves, a short forest-green cape",
+  "gear": "a short spear and a dragon-scale kite shield",
+  "details": "a cream cord braided around one horn, a dent in the cuirass she refuses to fix",
+  "poses": {
+   "splash": "charging toward the viewer with the kite shield held low and angled so her face shows above it, the spear cocked back overhead for a throw, cape flaring, one foot off the ground",
+   "idle": "a braced guard, the kite shield forward toward the right, the spear resting over its rim",
+   "attack": "a spear thrust to the right past the edge of her shield, her shoulder driving in behind it",
+   "hurt": "crouched behind the shield as it takes a heavy blow, one knee down, the cape ripped and the skirt torn at the side",
+   "cheer": "banging the spear shaft against her shield with a short shout",
+   "work": "drilling the squad: the shield raised high, barking an order over her shoulder, the spear pointing ahead"
+  },
+  "changed": [
+   "face"
+  ]
+ },
+ {
+  "name": "Dragonkin sickle stalker",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Dual Wield",
+  "archetype": "Athletic dragon knight",
+  "persona": "Devoted obsessive",
+  "build": "tall athletic knight",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall, toned abs, long legs, curvy hips and chest, black scales with a violet sheen along her forearms and shins, sharp horns, a lashing black tail",
+  "face": "long straight black hair with blunt bangs, pale skin, intense violet eyes with slit pupils, long lashes, dark lips",
+  "personality": "clingy, jealous, cool, burns for you",
+  "expression": "a cool, fixed, adoring stare with a faint dangerous smile",
+  "colors": [
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "violet",
+    "#6b3fa0"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "clothes": "a black leather halter bodysuit cut out at the sides and back with silver buckles, a silver chain belt slung low on her hips, a short black hooded capelet lined in violet, violet-lined black thigh-high boots",
+  "gear": "twin sickle-blades",
+  "details": "a silver locket at her throat, a violet ribbon tied around her tail",
+  "poses": {
+   "splash": "stalking toward the viewer on a diagonal with her hips swaying, one sickle hooked over her shoulder and the other twirling low by her thigh, tail curling behind, head tilted, eyes locked on the viewer under her bangs",
+   "idle": "standing loose, the sickles hanging from her fingers, head tilted, tail swaying",
+   "attack": "a crossing double sickle slash to the right, both arms flung wide after the cut",
+   "hurt": "twisting away with both sickles crossed to block, eyes wide, the bodysuit torn at the hip and shoulder, the capelet ripped",
+   "cheer": "hugging herself with a sickle in each hand, cheeks flushed, a dreamy obsessed smile",
+   "work": "sitting cross-legged, sharpening a sickle on a whetstone, chin propped on her other hand, bored"
+  },
+  "changed": [
+   "splash"
+  ]
+ },
+ {
+  "name": "Dragonkin duelist princess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Single Weapon",
+  "archetype": "Athletic dragon knight",
+  "persona": "Haughty dragon noble",
+  "build": "tall athletic swordswoman",
+  "furry": false,
+  "body": "an athletic dragon knight build: a tall athletic swordswoman, toned abs, long legs, curvy hips and chest, pearl-white scales along her forearms and shins, sharp horns, a lashing pearl-white tail",
+  "face": "platinum hair in a long braid over one shoulder, fair skin, icy blue eyes with slit pupils, arched brows, a delicate pointed chin",
+  "personality": "proud, haughty, honorable, condescending",
+  "expression": "a condescending smirk, looking down her nose",
+  "colors": [
+   [
+    "white",
+    "#f4f3ef"
+   ],
+   [
+    "royal blue",
+    "#2a4fa8"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a fitted royal-blue duelist tailcoat with gold buttons and gold epaulettes, worn open over a white plunging corset, tight white breeches, tall polished white boots",
+  "gear": "a jeweled longsword",
+  "details": "a fine gold chain linking her horns, a sapphire ring on her tail tip",
+  "poses": {
+   "splash": "pivoting on one heel with the coat tails swirling, the longsword pointed at the viewer at arm's length beside her face, the free hand tucked behind her back, a haughty glance along the blade",
+   "idle": "a fencing guard, the longsword pointing right, the free hand on her hip",
+   "attack": "a fully extended fencing lunge to the right, sword arm straight, back arm raised",
+   "hurt": "parrying at the last moment, leaning back, offended, the coat torn at the shoulder and the corset laces snapped",
+   "cheer": "flicking her sword clean with a haughty laugh, the back of one hand at her mouth",
+   "work": "sitting primly at a small table, sipping tea from a fine cup with her little finger raised, a contract under her other hand"
+  },
+  "changed": [
+   "idle"
+  ]
+ },
+ {
+  "name": "Dragonkin brawler",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "archetype": "Muscular dragon amazon",
+  "persona": "Devoted obsessive",
+  "build": "towering muscled amazon",
+  "furry": false,
+  "body": "a muscular dragon amazon build: towering and muscled, broad shoulders, big arms, defined abs, a full chest, thick bronze-gold armored scales on her shoulders, forearms and shins, massive horns and a heavy tail",
+  "face": "short spiky red hair, deep tan skin, bright gold eyes with slit pupils, sharp canines, a flushed face",
+  "personality": "brash, clingy, jealous, punches first",
+  "expression": "a brash, toothy grin, one eye narrowed",
+  "colors": [
+   [
+    "crimson",
+    "#b3202a"
+   ],
+   [
+    "white",
+    "#f2f0ec"
+   ],
+   [
+    "black wraps",
+    "#1c1a1e"
+   ]
+  ],
+  "clothes": "a white chest wrap bound tight across her full chest, a bare toned midriff, crimson low-slung fighting shorts with a black belt, black wraps on her hands and feet up to the shins",
+  "gear": "spiked knuckle wraps",
+  "details": "a crimson headband, a bandage on one cheek",
+  "poses": {
+   "splash": "a flying knee toward the viewer, one fist cocked back, the other arm thrown wide, tail whipping for balance",
+   "idle": "a bouncing boxer's stance, fists up, tail swaying",
+   "attack": "a huge straight punch to the right, shoulder rolled into it, a burst of force at the fist",
+   "hurt": "rocked back with both arms up in a guard, gritting her teeth, the chest wrap frayed and torn at one edge but still bound tight, the shorts ripped at the thigh",
+   "cheer": "pumping one fist in the air, the other fist on her hip, laughing",
+   "work": "sitting in the hay, laughing as a goat headbutts her stomach, one hand pushing its head away"
+  },
+  "changed": [
+   "hurt"
+  ]
+ },
+ {
+  "name": "Dragonkin crossbow huntress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Shooting",
+  "archetype": "Athletic dragon knight",
+  "persona": "Devoted obsessive",
+  "build": "tall athletic archer",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall, archer shoulders, toned abs, curvy hips and chest, forest-green scales along her forearms and shins, sharp horns, a lashing green tail",
+  "face": "long auburn hair in a loose side braid, freckled fair skin, green eyes with slit pupils, soft full lips",
+  "personality": "focused, jealous, devoted, burns for you",
+  "expression": "a focused, adoring stare with a small private smile",
+  "colors": [
+   [
+    "forest green",
+    "#2d5a3a"
+   ],
+   [
+    "brown leather",
+    "#6b4428"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a cropped forest-green leather vest laced across her chest, a brown leather corset belt with bolt quivers, short brown leather shorts, a green hooded half-cloak, laced knee-high boots with gold buckles",
+  "gear": "an ornate crossbow",
+  "details": "a gold archer's ring, a little silver locket tied to the crossbow by a green ribbon",
+  "poses": {
+   "splash": "half-turned with one hip cocked, the ornate crossbow braced on her raised forearm and aimed past the viewer, cheek near the stock so her face shows, the cloak swept back",
+   "idle": "the crossbow resting on her shoulder, weight on one hip",
+   "attack": "firing to the right, standing side-on with the crossbow shouldered, a bolt streaking out",
+   "hurt": "stumbling back, the crossbow clutched to her chest, the vest laces torn and one leg of the shorts ripped",
+   "cheer": "kissing the crossbow stock with her eyes closed",
+   "work": "crouched at a river's edge cleaning a caught fish with a knife"
+  },
+  "changed": [
+   "details"
+  ]
+ },
+ {
+  "name": "Dragonkin chakram assassin",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Throwing",
+  "archetype": "Voluptuous dragon",
+  "persona": "Conqueror villainess",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, sky-blue scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long blue twin tails, light skin, sharp sky-blue eyes with slit pupils, one small fang",
+  "personality": "cruel, scheming, playful, ambitious",
+  "expression": "a cruel, playful grin, tongue touching one fang",
+  "colors": [
+   [
+    "navy",
+    "#1e2a55"
+   ],
+   [
+    "white",
+    "#f2f2f5"
+   ],
+   [
+    "poison green",
+    "#6fd13a"
+   ]
+  ],
+  "clothes": "a navy halter leotard cut high on the hips, a white sash at the waist, white detached sleeves, a short navy jacket lined in green, navy thigh-high stockings with white garters, white boots",
+  "gear": "a ring of poisoned chakrams dripping green",
+  "details": "a little green poison vial on a choker",
+  "poses": {
+   "splash": "a sideways leap with her body stretched out long in the air, a chakram flung from each hand, twin tails streaming, grinning at the viewer over her outstretched arm",
+   "idle": "twirling a chakram on one finger, hip cocked",
+   "attack": "a sidearm throw to the right, body uncoiling, a chakram spinning out trailing green",
+   "hurt": "knocked off balance, arms crossed before her face, the leotard torn at the hip and the stockings ripped",
+   "cheer": "catching a returning chakram and blowing a kiss with a wink",
+   "work": "juggling knives in a high arc, grinning at an unseen crowd"
+  },
+  "changed": [
+   "hurt",
+   "splash",
+   "face"
+  ]
+ },
+ {
+  "name": "Dragonkin flame witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Fire Magic",
+  "archetype": "Voluptuous dragon",
+  "persona": "Devoted obsessive",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, scarlet scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long flame-red waves, golden-tan skin, molten gold eyes with slit pupils, long lashes, full red lips",
+  "personality": "fiery, flirtatious, jealous, burns for you",
+  "expression": "a flirtatious, smoldering smile, under heavy-lidded eyes",
+  "colors": [
+   [
+    "crimson",
+    "#b3202a"
+   ],
+   [
+    "gold",
+    "#d4a63a"
+   ],
+   [
+    "black lace",
+    "#1a1416"
+   ]
+  ],
+  "clothes": "a crimson corset dress with a plunging neckline and a high slit, black lace trim, a gold filigree belt, black lace gloves, gold-heeled boots",
+  "gear": "a ruby wand trailing flame",
+  "details": "a heart-shaped ruby pendant, a wisp of smoke curling from her lips",
+  "poses": {
+   "splash": "a low, wide-legged side lunge with the dress slit open over her front thigh, the wand thrust overhead drawing a heart of fire in the air, the other hand on her hip, hair whipping like flame, a smoldering look at the viewer",
+   "idle": "hip cocked, twirling the flaming wand, blowing a puff of smoke",
+   "attack": "flinging a roaring fireball to the right from the wand, hair whipping",
+   "hurt": "shielding herself behind a sputtering wall of flame, singed, the dress torn at the hip and the lace shredded",
+   "cheer": "blowing a kiss that bursts into a small heart of flame",
+   "work": "stirring a small bubbling cauldron of pink love potion with the wand, smirking, one hand on her hip"
+  },
+  "changed": [
+   "splash",
+   "expression"
+  ]
+ },
+ {
+  "name": "Dragonkin ice duchess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Frost Magic",
+  "archetype": "Slender elegant",
+  "persona": "Haughty dragon noble",
+  "build": "tall slender elegant",
+  "furry": false,
+  "body": "a slender elegant build: tall, graceful and long-limbed, a narrow waist, a long neck, delicate ice-crystal horns like a crown, fine iridescent ice-blue scales along her collarbones, forearms and hips, a long elegant tail",
+  "face": "a sleek white bob, pale skin, cool pale-blue eyes with slit pupils, fine aristocratic features, pale lips",
+  "personality": "proud, cold, condescending, secretly sweet",
+  "expression": "a cool, condescending glance hiding a faint blush",
+  "colors": [
+   [
+    "teal",
+    "#1f7a7e"
+   ],
+   [
+    "white",
+    "#f2f6f8"
+   ],
+   [
+    "pale gold",
+    "#d9c48a"
+   ]
+  ],
+  "clothes": "a backless teal gown with a fitted bodice and a long flowing skirt slit to the hip, a white fur stole, pale gold cuffs and shoulder chains, white heeled boots",
+  "gear": "a frost-crystal orb",
+  "details": "a pale gold chain draped across her crystal horns, a little knitted heart charm on a cord around one wrist",
+  "poses": {
+   "splash": "stepping down a frozen stair in a twist, looking back over her bare shoulder at the viewer, the frost orb raised high in one hand, the gown trailing in frost",
+   "idle": "standing tall, the orb floating above one palm, the other hand at her chin",
+   "attack": "thrusting the orb forward, a lance of ice bursting out to the right",
+   "hurt": "a cracking ice shield raised, flinching, the gown torn at the hip and the stole slipping off",
+   "cheer": "arms crossed with a small proud huff, a faint pleased blush",
+   "work": "curled in an armchair by a fire, knitting a scarf, a soft unguarded smile"
+  },
+  "changed": [
+   "body",
+   "details"
+  ]
+ },
+ {
+  "name": "Dragonkin storm sorceress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Lightning Magic",
+  "archetype": "Voluptuous dragon",
+  "persona": "Haughty dragon noble",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, violet scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "short spiky lilac hair, light skin, bright violet eyes with slit pupils, a wide mouth",
+  "personality": "proud, loud, condescending, excitable",
+  "expression": "a loud, arrogant laugh",
+  "colors": [
+   [
+    "violet",
+    "#6b3fa0"
+   ],
+   [
+    "electric yellow",
+    "#f5e03a"
+   ],
+   [
+    "white",
+    "#f4f3f7"
+   ]
+  ],
+  "clothes": "a violet high-cut bodysuit with yellow lightning-bolt piping, an open white short cape with a high collar, yellow gauntlets, white thigh-high boots",
+  "gear": "a crackling storm-glass wand",
+  "details": "static lifting her hair, a yellow lightning-bolt earring",
+  "poses": {
+   "splash": "springing up off a crackling bolt, one leg kicked high, the wand thrust skyward with lightning arcing around her, laughing down at the viewer",
+   "idle": "hands on hips, chest puffed out, the wand sparking",
+   "attack": "a lightning bolt blasting from the wand to the right, arm fully extended",
+   "hurt": "blown back by sparks, hair frazzled, the bodysuit scorched and torn at one hip, the cape ripped",
+   "cheer": "a haughty laugh with the back of one hand at her mouth, lightning crackling around her",
+   "work": "lecturing a little storm cloud floating in front of her, finger wagging, sparks flying"
+  },
+  "changed": [
+   "face"
+  ]
+ },
+ {
+  "name": "Dragonkin high priestess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Holy Magic",
+  "archetype": "Voluptuous dragon",
+  "persona": "Haughty dragon noble",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, gold scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long white-blonde hair, warm fair skin, serene gold eyes with slit pupils, soft full lips",
+  "personality": "serene, proud, condescending, steel-willed",
+  "expression": "a serene, faintly condescending smile, eyes half closed",
+  "colors": [
+   [
+    "white",
+    "#f5f3ee"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ],
+   [
+    "pale rose",
+    "#e8b4b8"
+   ]
+  ],
+  "clothes": "white and gold priestess robes with a plunging neckline, a fitted gold-embroidered bodice, long white skirts slit high on both sides, sheer pale rose sleeves, gold sandals laced up the calves",
+  "gear": "a gold winged staff",
+  "details": "a gold halo circlet between her horns",
+  "poses": {
+   "splash": "rising in a column of light with one arm spread and the staff held out in the other, head tilted down at the viewer, skirts drifting up around her legs",
+   "idle": "standing serenely, the staff upright, one hand raised in blessing",
+   "attack": "swinging the staff forward, a blast of holy light flying to the right",
+   "hurt": "kneeling behind a shimmering barrier of light, the robe slipped off one shoulder and torn at the hem",
+   "cheer": "hands clasped at her chest, a smug serene smile, light glowing around her",
+   "work": "kneeling, a wounded dove with a bandaged wing cupped in one hand, the other glowing palm held over it"
+  },
+  "changed": [
+   "work"
+  ]
+ },
+ {
+  "name": "Dragonkin shadow sorceress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Dark Magic",
+  "archetype": "Voluptuous dragon",
+  "persona": "Conqueror villainess",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, deep purple scales on her hips and shoulders, curling horns, a long thick tail",
+  "face": "long black hair with a purple streak, pale skin, blood-red eyes with slit pupils, dark plum lips",
+  "personality": "cruel, sultry, scheming, possessive",
+  "expression": "a sultry, cruel smile, heavy-lidded",
+  "colors": [
+   [
+    "black",
+    "#141216"
+   ],
+   [
+    "plum",
+    "#5e2750"
+   ],
+   [
+    "blood red",
+    "#8a0f1a"
+   ]
+  ],
+  "clothes": "a strapless black satin gown with a blood-red corset bodice, slit high on both legs over a plum underskirt, a high-collared black cape lined in blood red, black thigh-high heeled boots",
+  "gear": "a skull-clasped tome",
+  "details": "a black choker with a blood-red gem, painted black claws",
+  "poses": {
+   "splash": "lounging sideways in midair on a coil of shadow, legs crossed, the open tome floating beside her, beckoning the viewer with one clawed finger",
+   "idle": "the tome open on one palm, the other hand on her hip",
+   "attack": "a bolt of dark magic flying from the tome to the right, shadows coiling around her arm",
+   "hurt": "staggered, the cape wrapped around herself, the gown torn at the hip",
+   "cheer": "head thrown back in an evil laugh, shadows swirling around her",
+   "work": "sitting at a table eating cherries from a bowl, licking her fingers"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin beast mistress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Animal Companion",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, moss-brown scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "a long chestnut braid, sun-browned freckled skin, amused amber eyes with slit pupils, a wide mouth",
+  "personality": "lazy, flirty, wild laugh, ancient and amused",
+  "expression": "a lazy, teasing smile that breaks into a wild laugh",
+  "colors": [
+   [
+    "moss green",
+    "#4f6b2e"
+   ],
+   [
+    "brown",
+    "#6b4a2b"
+   ],
+   [
+    "burnt orange",
+    "#c8561a"
+   ]
+  ],
+  "clothes": "a moss-green wrap top tied under her bust, a bare midriff, a burnt-orange hip sash, a brown leather wrap skirt slit to the hip, leather arm bands, bare feet with ankle cords",
+  "gear": "a black panther companion",
+  "details": "a panther fang on a cord, wildflowers stuck in her braid",
+  "poses": {
+   "splash": "lounging sideways on the back of the prowling black panther, propped on one elbow, one leg dangling, grinning at the viewer",
+   "idle": "lazily scratching the head of the panther sitting beside her",
+   "attack": "pointing to the right as the panther pounces ahead of her, laughing wildly",
+   "hurt": "crouched behind the panther as it shields her, one arm across her chest holding the torn wrap top in place, the skirt ripped at the slit",
+   "cheer": "arms raised and roaring with laughter as the panther rears beside her",
+   "work": "asleep in tall grass, the panther curled beside her"
+  },
+  "changed": [
+   "hurt"
+  ]
+ },
+ {
+  "name": "Dragonkin meadow witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Nature",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, leaf-green scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long brown hair in braids woven with flowers, olive skin, soft green eyes with slit pupils, rosy cheeks",
+  "personality": "lazy, flirty, ancient, amused, chats with plants",
+  "expression": "a lazy, amused smile, as if sharing a secret",
+  "colors": [
+   [
+    "sage",
+    "#8aa27a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ],
+   [
+    "blossom pink",
+    "#f2a6c0"
+   ]
+  ],
+  "clothes": "a sage-green off-shoulder blouse tied low, a cream corset bodice, a flowing cream skirt with a long slit, a blossom-pink sash, a vine winding up one bare leg",
+  "gear": "a watering can and a basket of herbs",
+  "details": "a flower crown around her horns, a ladybug on her tail",
+  "poses": {
+   "splash": "a twirling skip through blossoms, the basket swinging from one hand, the watering can held high pouring an arc of water, skirt flaring, looking back at the viewer",
+   "idle": "the basket on her hip, chatting to a flower she holds",
+   "attack": "flinging a handful of seeds to the right that burst into lashing thorny vines",
+   "hurt": "snagged in thorny brambles, the blouse torn off one shoulder and the skirt ripped",
+   "cheer": "tossing petals in the air, giggling",
+   "work": "sunbathing on her back in a meadow, a flower held in her teeth, one knee up"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin sprinter",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Athletics",
+  "archetype": "Athletic dragon knight",
+  "persona": "Devoted obsessive",
+  "build": "tall athletic",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall, toned abs, long legs, curvy hips and chest, teal scales along her forearms and shins, sharp horns, a lashing teal tail",
+  "face": "a high teal ponytail, tanned skin, bright orange eyes with slit pupils, a light sheen of sweat",
+  "personality": "sporty, clingy, jealous, burns for you",
+  "expression": "a bright, sporty grin with a hungry, adoring look",
+  "colors": [
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "white",
+    "#f4f6f6"
+   ],
+   [
+    "orange",
+    "#f08a24"
+   ]
+  ],
+  "clothes": "a teal chest band with orange trim, a bare toned midriff, tight white short shorts laced up the sides in orange, teal leg wraps, light white boots",
+  "gear": "a leather water skin on a strap across her chest",
+  "details": "an orange sweatband on her brow, a little charm tied to her tail",
+  "poses": {
+   "splash": "a hurdler's leap toward the viewer, legs split wide in the air, arms pumping, ponytail streaming",
+   "idle": "bouncing on her toes, stretching one arm across her chest",
+   "attack": "a high flying kick to the right, tail swinging for balance",
+   "hurt": "tumbling back into a roll, arms up, the chest band torn and the shorts ripped at the hip",
+   "cheer": "a victory jump with both fists up",
+   "work": "mid-sprint, grinning back over her shoulder"
+  },
+  "changed": [
+   "gear"
+  ]
+ },
+ {
+  "name": "Dragonkin gem miner",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Mining",
+  "archetype": "Athletic dragon knight",
+  "persona": "Haughty dragon noble",
+  "build": "tall fit",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall and fit, toned abs, strong shoulders, curvy hips and chest, dark grey scales along her forearms and shins, sharp horns, a lashing grey tail",
+  "face": "a black pixie cut, soot-smudged tan skin, gleaming gold eyes with slit pupils, sharp features",
+  "personality": "proud, condescending, gem-hoarding, hardworking",
+  "expression": "a smug, condescending smirk",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2e"
+   ],
+   [
+    "mustard",
+    "#d4a32a"
+   ],
+   [
+    "grey",
+    "#6e6e72"
+   ]
+  ],
+  "clothes": "a tight grey tank top under an open mustard leather crop vest, olive canvas work trousers slung low with suspenders hanging at the hips, leather gloves, heavy boots, a miner's candle helmet tipped back on her head with a lit candle on its brim",
+  "gear": "a pickaxe",
+  "details": "a pouch of glittering gems on her belt, a gem set in one horn",
+  "poses": {
+   "splash": "a big twisting backswing with the pickaxe hauled up over her shoulder, gems flying, smirking at the viewer",
+   "idle": "the pickaxe on her shoulder, tossing a gem in her free hand",
+   "attack": "a downward pickaxe strike to the right",
+   "hurt": "bracing with the pickaxe handle up, the helmet knocked askew, the tank top torn",
+   "cheer": "hugging a pile of gems to her chest with a greedy laugh",
+   "work": "holding a gem up to the light, smug"
+  },
+  "changed": [
+   "gear",
+   "clothes"
+  ]
+ },
+ {
+  "name": "Dragonkin tavern cook",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Cooking",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, amber scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "honey-blonde hair in a loose bun with strands falling, rosy skin, honey-gold eyes with slit pupils, plump lips",
+  "personality": "lazy, flirty, teasing, ancient and amused",
+  "expression": "a lazy, teasing smile, eyes half closed",
+  "colors": [
+   [
+    "white apron",
+    "#f4f2ee"
+   ],
+   [
+    "cherry red",
+    "#c41e3a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "clothes": "a cherry-red off-shoulder blouse with a deep neckline, a tight cream corset, a short flared cherry-red skirt, a white frilled apron, cream thigh-high stockings, red flats",
+  "gear": "a wooden spoon and a steaming pot",
+  "details": "a smudge of flour on one cheek, a red ribbon on her tail",
+  "poses": {
+   "splash": "a teasing lean toward the viewer with the hips swung to one side, the wooden spoon held out as if to feed the viewer, the steaming pot balanced on her other hip",
+   "idle": "stirring the pot balanced on her hip",
+   "attack": "swinging the heavy pot to the right in a wide arc, hot soup splashing",
+   "hurt": "ducking behind the pot lid, the apron torn and the blouse slipping off one shoulder",
+   "cheer": "a lazy laugh, waving the spoon",
+   "work": "licking sauce off the spoon, eyes half closed"
+  },
+  "changed": [
+   "hurt"
+  ]
+ },
+ {
+  "name": "Dragonkin clockwork artificer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Crafting",
+  "archetype": "Voluptuous dragon",
+  "persona": "Haughty dragon noble",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, bronze scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "brown hair under brass goggles pushed up on her forehead, tan skin, sharp teal eyes with slit pupils, a pouting mouth",
+  "personality": "proud, grumpy, condescending, hoards her work",
+  "expression": "a grumpy, condescending pout",
+  "colors": [
+   [
+    "brown leather",
+    "#6b4428"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ],
+   [
+    "teal",
+    "#2f8a8a"
+   ]
+  ],
+  "clothes": "a brown leather corset vest over a teal shirt with the sleeves rolled and the neckline unlaced, a brass-studded tool belt on her hips, tight brown leather pants, tall boots",
+  "gear": "a tool roll and a mallet",
+  "details": "a grease smudge on one cheek, a brass gear on a chain",
+  "poses": {
+   "splash": "kneeling on one knee atop a clockwork machine, the mallet raised mid-strike, sparks flying, glaring at the viewer",
+   "idle": "the mallet over her shoulder, inspecting a cog",
+   "attack": "a mallet swing to the right, a burst of sparks and cogs",
+   "hurt": "shielding herself with a gear plate, goggles cracked, the vest torn and the shirt ripped",
+   "cheer": "holding up a tiny clockwork dragon and hugging it possessively",
+   "work": "goggles up, admiring a jeweled clockwork"
+  },
+  "changed": [
+   "splash"
+  ]
+ },
+ {
+  "name": "Dragonkin couturier",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "archetype": "Slender elegant",
+  "persona": "Haughty dragon noble",
+  "build": "tall slender elegant",
+  "furry": false,
+  "body": "a slender elegant build: tall, graceful and long-limbed, a narrow waist, a long neck, delicate rose horns like a crown, fine iridescent rose scales along her collarbones, forearms and hips, a long elegant tail",
+  "face": "long sleek pink hair, fair skin, cool pink eyes with slit pupils, a prim little mouth",
+  "personality": "prim, haughty, perfectionist, sharp-tongued",
+  "expression": "a prim, critical look, one brow raised",
+  "colors": [
+   [
+    "pink",
+    "#e88aa8"
+   ],
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "lace white",
+    "#f6f2ee"
+   ]
+  ],
+  "clothes": "a black lace bodycon dress with a sweetheart neckline and pink satin bows, a sheer white lace overskirt open at the front, black stockings, pink heels",
+  "gear": "a pincushion bracelet and shears",
+  "details": "a measuring tape draped around her neck, a pink rose on one horn",
+  "poses": {
+   "splash": "a catwalk stride toward the viewer, one hip thrown out, the shears snapped open beside her face, the measuring tape fluttering, the lace overskirt swirling behind her legs",
+   "idle": "a hand on her hip, the shears held up",
+   "attack": "a snipping lunge to the right with the open shears, ribbons flying",
+   "hurt": "flinching with the measuring tape tangled around her, the overskirt torn and a bow ripped off",
+   "cheer": "a curtsey with a prim smile",
+   "work": "holding a gown up to the light"
+  },
+  "changed": [
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Dragonkin ranger",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Survival",
+  "archetype": "Athletic dragon knight",
+  "persona": "Stern commander",
+  "build": "tall lean-athletic",
+  "furry": false,
+  "body": "an athletic dragon knight build: tall and lean-athletic, toned abs, long legs, curvy hips and chest, dun-brown scales along her forearms and shins, sharp horns, a lashing brown tail",
+  "face": "wild tangled brown hair, weathered tan skin, narrow amber eyes with slit pupils, a small scar on her lip",
+  "personality": "terse, cold, honorable, driven",
+  "expression": "a terse, cold stare",
+  "colors": [
+   [
+    "brown",
+    "#6b4a2b"
+   ],
+   [
+    "slate grey",
+    "#5a6470"
+   ],
+   [
+    "fur white",
+    "#eae6df"
+   ]
+  ],
+  "clothes": "a slate-grey cropped tunic tied at the waist, a bare midriff, brown leather hip-hugging leggings with knife sheaths, a white fur mantle over her shoulders, wrapped fur boots",
+  "gear": "a hunting knife and a snare",
+  "details": "a necklace of beast claws, a feather in her hair",
+  "poses": {
+   "splash": "crouched on a rocky ledge on the balls of her feet, the knife in a reverse grip, one hand on the rock, tail coiled, staring hard at the viewer",
+   "idle": "standing loose, the knife reverse-gripped, the snare coiled on her hip",
+   "attack": "a lunging reverse-grip knife slash to the right",
+   "hurt": "rolling back into a defensive crouch, the tunic torn and the fur mantle ripped",
+   "cheer": "a small satisfied nod, flipping the knife",
+   "work": "crouched by a small fire, gnawing jerky"
+  },
+  "changed": [
+   "idle"
+  ]
+ },
+ {
+  "name": "Dragonkin veil dancer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Performance",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous dancer",
+  "furry": false,
+  "body": "a voluptuous dragon build: a tall voluptuous dancer, a full bust, a narrow waist, wide hips, thick thighs, gold-and-crimson scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long black curls, warm brown skin, kohl-lined gold eyes with slit pupils, full lips, a beauty mark",
+  "personality": "dazzling, flirty, ancient, amused",
+  "expression": "a dazzling, knowing smile",
+  "colors": [
+   [
+    "crimson",
+    "#b3202a"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ],
+   [
+    "sheer black",
+    "#2a2228"
+   ]
+  ],
+  "clothes": "a crimson bra top hung with gold coins, a low-slung belt of gold coins, a sheer black skirt slit up both legs over crimson dancer's briefs, gold armlets and anklets, bare feet",
+  "gear": "a tambourine and silk veils",
+  "details": "gold chains draped between her horns, a fine gold nose chain",
+  "poses": {
+   "splash": "a high sweeping spin with veils streaming in arcs around her, one leg lifted, hips swung out, smiling at the viewer",
+   "idle": "swaying her hips, the tambourine raised",
+   "attack": "a spinning veil lash to the right, hips twisted",
+   "hurt": "stumbling, veils pulled over herself, the skirt torn and coins scattering",
+   "cheer": "a shimmy with the tambourine raised overhead",
+   "work": "mid-twirl with a veil"
+  },
+  "changed": [
+   "clothes"
+  ]
+ },
+ {
+  "name": "Dragonkin gold broker",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "archetype": "Slender elegant",
+  "persona": "Conqueror villainess",
+  "build": "tall slender elegant",
+  "furry": false,
+  "body": "a slender elegant build: tall, graceful and long-limbed, a narrow waist, a long neck, delicate emerald horns like a crown, fine iridescent emerald scales along her collarbones, forearms and hips, a long elegant tail",
+  "face": "a sleek dark bob, olive skin, cold emerald eyes with slit pupils, sharp cheekbones, dark lips",
+  "personality": "cold, scheming, regal, never blinks first",
+  "expression": "an unblinking, cold smile",
+  "colors": [
+   [
+    "emerald",
+    "#1f8a5a"
+   ],
+   [
+    "ivory",
+    "#f3eedd"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a tailored emerald jacket with a deep plunging neckline cinched by a gold belt, ivory fitted trousers, emerald heels",
+  "gear": "a ledger and a coin purse",
+  "details": "a gold monocle on a chain, emerald-tipped claws",
+  "poses": {
+   "splash": "standing on a heap of gold coins with one heel planted high on the pile, leaning over her raised knee with the ledger open on it, a coin flicked into the air from her thumb, eyes on the viewer",
+   "idle": "the ledger under one arm, flipping a coin",
+   "attack": "flinging a handful of gold coins to the right like darts",
+   "hurt": "shielding herself with the ledger, the jacket torn at the shoulder",
+   "cheer": "fanning herself with a signed contract, a cold smug smile",
+   "work": "sliding a contract across a table, hiding a smirk"
+  },
+  "changed": [
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Dragonkin general",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Leadership",
+  "archetype": "Athletic dragon knight",
+  "persona": "Stern commander",
+  "build": "tall athletic commander",
+  "furry": false,
+  "body": "an athletic dragon knight build: a tall athletic commander, toned abs, strong shoulders, curvy hips and chest, dark red scales along her forearms and shins, sharp horns, a lashing dark red tail",
+  "face": "cropped black hair streaked with silver, bronze skin, steel-grey eyes with slit pupils, a strong jaw, a scar through one eyebrow",
+  "personality": "stern, fair, cold, few words",
+  "expression": "a stern, level stare",
+  "colors": [
+   [
+    "burgundy",
+    "#6e1a2b"
+   ],
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "clothes": "a fitted burgundy military greatcoat worn open over a cropped black breastplate, silver epaulettes, tight black riding breeches, tall polished black boots",
+  "gear": "a commander's baton and a war banner",
+  "details": "silver rank pins on her lapel, a silver ring on one horn",
+  "poses": {
+   "splash": "planting the war banner beside her in a twist, the banner snapping in the wind, the baton pointed at the viewer, coat flaring",
+   "idle": "the banner planted beside her, the baton tucked under one arm",
+   "attack": "a sweeping strike with the banner pole to the right",
+   "hurt": "braced on the banner pole, the coat torn and an epaulette ripped",
+   "cheer": "raising the banner high",
+   "work": "arms crossed, inspecting troops"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin enforcer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "archetype": "Voluptuous dragon",
+  "persona": "Conqueror villainess",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, black scales on her hips and shoulders, heavy horns, a long thick tail",
+  "face": "a red mohawk with shaved sides, dark brown skin, red eyes with slit pupils, a lip ring",
+  "personality": "cruel, deadpan, regal, menacing",
+  "expression": "a deadpan, menacing stare",
+  "colors": [
+   [
+    "black leather",
+    "#1a1818"
+   ],
+   [
+    "red",
+    "#c0282d"
+   ],
+   [
+    "iron",
+    "#5a5a60"
+   ]
+  ],
+  "clothes": "a black leather bustier with iron studs, red leather belts crisscrossing her hips, tight black leather pants, iron-toed boots, a spiked iron shoulder guard",
+  "gear": "a spiked chain",
+  "details": "iron rings on her horns, red war paint striped along her tail",
+  "poses": {
+   "splash": "whirling the spiked chain overhead in a big circle, one foot planted on a broken barrel, staring down at the viewer",
+   "idle": "the chain wrapped around one fist, slapping it into her palm",
+   "attack": "lashing the spiked chain out to the right",
+   "hurt": "the chain pulled taut between her fists to block, a bustier strap snapped and the pants torn",
+   "cheer": "cracking her knuckles, deadpan",
+   "work": "snapping a table in half with one hand"
+  },
+  "changed": [
+   "details"
+  ]
+ },
+ {
+  "name": "Dragonkin archive sage",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Lore",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, dusty-blue scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "long messy brown hair, pale skin, round glasses low on her nose, sleepy amused blue eyes with slit pupils",
+  "personality": "lazy, teasing, ancient, amused, rambles about the old days",
+  "expression": "a lazy, amused smile over her glasses",
+  "colors": [
+   [
+    "navy",
+    "#1e2a55"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ],
+   [
+    "brown",
+    "#6b4a2b"
+   ]
+  ],
+  "clothes": "an oversized cream sweater slipping off one shoulder, a navy pleated short skirt, navy thigh-high stockings, brown loafers, a navy scholar's shawl",
+  "gear": "a stack of tomes",
+  "details": "ink stains on her fingers, a pencil tucked behind one ear",
+  "poses": {
+   "splash": "on tiptoe atop a floating stack of tomes, one leg kicked up behind her, reaching overhead to pull a glowing book out of the air, glancing down at the viewer over her glasses, pages fluttering around her",
+   "idle": "a book open on one hand, the stack under her other arm",
+   "attack": "flinging a heavy tome to the right, glowing runes peeling off it",
+   "hurt": "books tumbling around her, arms raised over her head, the sweater torn and the stockings ripped",
+   "cheer": "hugging a book, giggling",
+   "work": "lounging on her front across a huge open book, reading glasses low"
+  },
+  "changed": [
+   "splash",
+   "hurt"
+  ]
+ },
+ {
+  "name": "Dragonkin forgemistress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Smithing",
+  "archetype": "Muscular dragon amazon",
+  "persona": "Stern commander",
+  "build": "towering muscled amazon",
+  "furry": false,
+  "body": "a muscular dragon amazon build: towering and muscled, broad shoulders, big arms, defined abs, a full chest, thick charcoal ember-edged armored scales on her shoulders, forearms and shins, massive horns and a heavy tail",
+  "face": "ash-grey hair tied back, sooty tan skin, ember-orange eyes with slit pupils, a strong jaw, soot on one cheek",
+  "personality": "strict, proud, hot-tempered, driven",
+  "expression": "a proud, fierce grin",
+  "colors": [
+   [
+    "leather brown",
+    "#6b4428"
+   ],
+   [
+    "ember orange",
+    "#e8632a"
+   ],
+   [
+    "black",
+    "#18161c"
+   ]
+  ],
+  "clothes": "a black wrap top, a heavy brown leather smith's apron hanging from her hips, low-slung black work pants, leather gauntlets, heavy boots",
+  "gear": "a forging hammer and tongs",
+  "details": "an ember glow between her scales, a burn scar on one arm",
+  "poses": {
+   "splash": "a big overhead hammer blow down onto an anvil, sparks exploding, muscles flexed, glaring at the viewer",
+   "idle": "the hammer on her shoulder, the tongs in her other hand",
+   "attack": "a crushing overhead hammer blow to the right",
+   "hurt": "braced with the hammer haft across her body, the apron torn and the wrap top torn at one side",
+   "cheer": "flexing one arm with the hammer raised",
+   "work": "holding up a glowing horseshoe in the tongs, grinning"
+  },
+  "changed": [
+   "hurt"
+  ]
+ },
+ {
+  "name": "Dragonkin thief",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Roguery",
+  "archetype": "Petite dragon girl",
+  "persona": "Conqueror villainess",
+  "build": "petite",
+  "furry": false,
+  "body": "a petite dragon girl build: a small, slight adult woman, a slim waist, perky curves, tiny horns, smoky grey scales on her hips and shoulders, a slim long tail",
+  "face": "short silver hair, pale skin, sly teal eyes with slit pupils, one small fang",
+  "personality": "sly, cruel, scheming, light-fingered",
+  "expression": "a sly, cruel smirk",
+  "colors": [
+   [
+    "charcoal",
+    "#33343a"
+   ],
+   [
+    "deep teal",
+    "#1f5a5e"
+   ],
+   [
+    "black",
+    "#121114"
+   ]
+  ],
+  "clothes": "a cropped charcoal top trimmed in deep teal, tight black shorts, black thigh-high stockings, soft black boots, belts of pouches on her hips, a dark teal hooded short capelet",
+  "gear": "a slim stiletto and a ring of lockpicks on her belt",
+  "details": "stolen gold rings on her fingers, a lockpick tucked behind one horn",
+  "poses": {
+   "splash": "vaulting sideways over a low wall on one hand, legs swung high, a stolen pearl necklace streaming from the other hand, smirking at the viewer",
+   "idle": "hood down, tossing a stolen coin",
+   "attack": "a quick low lunge to the right, stabbing with the stiletto, the capelet flaring behind",
+   "hurt": "tumbling back, the hood torn and the top torn at the shoulder",
+   "cheer": "fanning out a handful of stolen jewels with a sly smirk",
+   "work": "tossing a stolen crown in the air"
+  },
+  "changed": [
+   "gear",
+   "clothes",
+   "face",
+   "attack"
+  ]
+ },
+ {
+  "name": "Dragonkin shepherdess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "archetype": "Plush thick dragon girl",
+  "persona": "Sleepy airhead",
+  "build": "plush thick",
+  "furry": false,
+  "body": "a plush thick dragon girl build: soft and round, a full soft bust, a soft belly, wide hips, heavy thick thighs, sandy scales on her hips and thighs, small swept-back horns, a thick tail",
+  "face": "two straw-blond braids, sun-freckled skin, sleepy blue eyes with slit pupils, round rosy cheeks, soft lips",
+  "personality": "drowsy, dreamy, sweet, dotes on her herd",
+  "expression": "a drowsy, dreamy smile",
+  "colors": [
+   [
+    "denim blue",
+    "#3a5a8a"
+   ],
+   [
+    "white",
+    "#f4f3ef"
+   ],
+   [
+    "red gingham",
+    "#c0282d"
+   ]
+  ],
+  "clothes": "a white off-shoulder peasant blouse knotted under her bust, denim overall shorts with one strap down, a red gingham neckerchief, knee-high socks, sturdy brown boots",
+  "gear": "a shepherd's crook and a feed bucket",
+  "details": "a little bell on her tail, straw in her hair",
+  "poses": {
+   "splash": "a sleepy stretch mid-yawn, leaning on the crook with her hips swung out, one arm stretched overhead, the bucket dangling from her elbow",
+   "idle": "leaning on the crook, eyes half closed",
+   "attack": "a big sleepy swing of the crook to the right",
+   "hurt": "bumped down onto her bottom, blinking, the blouse torn at the shoulder and an overall strap snapped",
+   "cheer": "hugging a lamb with a sleepy smile",
+   "work": "nodding off on a stool mid-milking a cow, humming"
+  },
+  "changed": [
+   "clothes"
+  ]
+ },
+ {
+  "name": "Dragonkin field surgeon",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Doctor",
+  "archetype": "Voluptuous dragon",
+  "persona": "Devoted obsessive",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, teal-grey scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "dark teal hair in a messy bun, light skin, intense mint eyes with slit pupils, faint shadows under the eyes",
+  "personality": "clingy, jealous, scolding, burns for her patients",
+  "expression": "a scolding pout with a devoted, obsessive stare",
+  "colors": [
+   [
+    "white coat",
+    "#f4f4f2"
+   ],
+   [
+    "mint",
+    "#8fd8b8"
+   ],
+   [
+    "grey",
+    "#6e7278"
+   ]
+  ],
+  "clothes": "a short open white coat over a fitted mint dress with a deep neckline, a grey corset belt with bandage pouches, white stockings, grey heeled boots",
+  "gear": "a satchel of bandages and a needle",
+  "details": "a mint ribbon in her bun, a red cross pin on her coat",
+  "poses": {
+   "splash": "rushing toward the viewer with the coat flaring, a long needle held up between two fingers, the satchel swinging, scolding",
+   "idle": "arms crossed, tapping one foot, the needle in hand",
+   "attack": "jabbing the needle like a rapier to the right",
+   "hurt": "hugging the satchel to her chest, the coat torn",
+   "cheer": "hands clasped, a flushed devoted smile",
+   "work": "stitching a wound with her tongue out in concentration"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin potion witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "archetype": "Voluptuous dragon",
+  "persona": "Ancient teasing temptress",
+  "build": "tall voluptuous",
+  "furry": false,
+  "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, mint scales on her hips and shoulders, swept-back horns, a long thick tail",
+  "face": "wild lavender hair, pale skin, bright toxic-green eyes with slit pupils, a little fang",
+  "personality": "giggly, flirty, ancient, amused",
+  "expression": "a giggly, flirty grin",
+  "colors": [
+   [
+    "lavender",
+    "#b39ddb"
+   ],
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "toxic green",
+    "#7fff3a"
+   ]
+  ],
+  "clothes": "a black corset dress with lavender lace and a short flared skirt, a lavender capelet, lavender striped thigh-high stockings, black buckled boots",
+  "gear": "a belt of bubbling flasks",
+  "details": "green potion stains on her fingers, a vial pendant",
+  "poses": {
+   "splash": "hopping backward on one foot, one flask raised to her lips and another tossed in the air, bubbles all around, giggling at the viewer",
+   "idle": "shaking a flask, giggling",
+   "attack": "lobbing a bubbling flask to the right, a green burst on impact",
+   "hurt": "caught in a potion blowback, coughing, the skirt torn and the stockings laddered",
+   "cheer": "raising a heart-shaped flask, giggling",
+   "work": "brewing a pink love potion at a cauldron, smirking"
+  },
+  "changed": []
+ }
+]

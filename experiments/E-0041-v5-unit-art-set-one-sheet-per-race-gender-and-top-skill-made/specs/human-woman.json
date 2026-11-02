@@ -1,0 +1,1242 @@
+[
+ {
+  "name": "Human warlord",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Two-handed",
+  "archetype": "Athletic toned",
+  "persona": "Sadistic warlord",
+  "build": "tall athletic fighter",
+  "furry": false,
+  "body": "an athletic toned build: tall fighter's body, broad strong shoulders, visible abs, powerful thighs, full bust",
+  "face": "a long thick red braid over one shoulder, sharp amber eyes, tanned skin, high cheekbones, full lips, a strong jaw",
+  "personality": "battle-hungry, gleeful, possessive, cruel",
+  "expression": "a gleeful, cruel grin, eyes wide and hungry",
+  "colors": [
+   [
+    "iron grey",
+    "#6b6e72"
+   ],
+   [
+    "crimson",
+    "#a51c2a"
+   ],
+   [
+    "fur brown",
+    "#6b4a2e"
+   ]
+  ],
+  "clothes": "a crimson strapless bustier armored with riveted iron plates, a bare toned midriff, a heavy brown fur mantle across her shoulders, a short crimson battle skirt over iron tassets slit high on both thighs, iron gauntlets, fur-topped iron greaves",
+  "gear": "a huge zweihander",
+  "details": "a jagged iron torc at her throat, a smear of crimson war paint under one eye",
+  "poses": {
+   "splash": "stalking toward the viewer with a sway of the hips, dragging the zweihander one-handed behind her so the blade trails on a long diagonal, the other hand beckoning, the braid swinging, seen from a slightly low angle",
+   "idle": "the zweihander planted point-down in front of her, both hands stacked on the pommel, hip cocked, chin raised",
+   "attack": "a huge horizontal two-handed sweep to the right, her whole body twisted into the swing, the braid whipping",
+   "hurt": "staggered back with the zweihander raised flat to block, laughing through gritted teeth, a bustier strap snapped and held in place with one forearm, the skirt ripped up one thigh",
+   "cheer": "one boot up on a fallen shield, running a gauntleted finger along the blade and cackling",
+   "work": "smithing, sweaty: a cooling blade steaming across an anvil beside her, wiping the sweat from her neck with the back of her wrist, sweat shining on her shoulders and abs, a satisfied grin"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human glaive sentinel",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Polearm",
+  "archetype": "Tall elegant",
+  "persona": "Cool kuudere",
+  "build": "very tall and elegant",
+  "furry": false,
+  "body": "a tall elegant build: very tall and long-legged, slim waist, full bust, poised regal lines",
+  "face": "very long straight black hair falling to her thighs with blunt bangs, cool grey eyes, ivory skin, fine sharp features, small red-tinted lips",
+  "personality": "stoic, strict, distant, quietly devoted",
+  "expression": "a cool, level stare, lips pressed flat",
+  "colors": [
+   [
+    "vermilion",
+    "#e34234"
+   ],
+   [
+    "white",
+    "#f4f1ea"
+   ],
+   [
+    "black lacquer",
+    "#141214"
+   ]
+  ],
+  "clothes": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a vermilion hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a vermilion waist sash, black lacquered arm guards and greaves",
+  "gear": "a glaive with a long curved blade",
+  "details": "a red lacquer hairpin, a vermilion tassel under the glaive's blade",
+  "poses": {
+   "splash": "a long low sweep: her body stretched along the glaive's diagonal, one leg extended far behind, the curved blade sweeping past near the ground in front of her, hair fanning out in a long black arc, cool eyes up at the viewer",
+   "idle": "standing straight, the glaive held upright beside her with the blade high, the other hand at the small of her back",
+   "attack": "a long reaching sweep to the right, the glaive at full extension, one leg stepped far forward",
+   "hurt": "pushed back on bent knees with the glaive shaft held level to block, the hakama skirt slashed and the top torn open at one shoulder, a faint blush on her composed face",
+   "cheer": "one crisp twirl of the glaive ending with it planted at her side, a single nod, a barely-there smile",
+   "work": "drilling recruits: pointing the glaive's butt at an unseen line of trainees to the right, the other hand on her hip, mouth open on a sharp command"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human shield maiden",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Weapon and Shield",
+  "archetype": "Athletic toned",
+  "persona": "Cool kuudere",
+  "build": "sturdy athletic",
+  "furry": false,
+  "body": "an athletic toned build: sturdy fighter's body, strong core with visible abs, toned arms, full bust",
+  "face": "a high blond ponytail, clear blue eyes with long lashes, light skin, a straight nose, a firm jaw",
+  "personality": "stoic, protective, distant, quietly devoted",
+  "expression": "a calm, flat, deadpan stare",
+  "colors": [
+   [
+    "steel",
+    "#b8c0c8"
+   ],
+   [
+    "sky blue",
+    "#6fb3e0"
+   ],
+   [
+    "white",
+    "#f5f7fa"
+   ]
+  ],
+  "clothes": "a sculpted steel breastplate shaped to her chest and ending above her navel, a sky-blue sleeveless bodysuit cut high at the hips beneath it, a white tabard panel hanging front and back, one steel pauldron, steel gauntlets, steel thigh-high sabatons",
+  "gear": "a broadsword and a sky-blue kite shield with a white cross",
+  "details": "a sky-blue ribbon tying her ponytail, a small scar through one eyebrow",
+  "poses": {
+   "splash": "braced in a deep crouched guard turned three-quarters, the kite shield held low on the near arm so her face is clear above its rim, the broadsword raised high behind her ready to strike, ponytail swinging",
+   "idle": "the shield forward toward the right, its point resting on the ground, sword arm relaxed, weight on her back foot",
+   "attack": "a shield bash to the right with the broadsword drawn back for a thrust",
+   "hurt": "crouched behind the shield as it rings from a blow, one knee down, the pauldron knocked askew, the bodysuit torn at the hip and the tabard ripped",
+   "cheer": "a deadpan thumbs-up, the broadsword resting on her shoulder",
+   "work": "cooking, deadpan: holding up a ladle of black burnt stew over a smoking pot, staring at it with no expression"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human kukri mercenary",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Dual Wield",
+  "archetype": "Athletic toned",
+  "persona": "Cool kuudere",
+  "build": "lean quick",
+  "furry": false,
+  "body": "an athletic toned build: lean and quick, slim waist with visible abs, toned arms and thighs, full bust",
+  "face": "a short silver-dyed bob with dark roots, steel-grey eyes, tan skin, sharp cheekbones, a small mouth",
+  "personality": "cool, sarcastic, stoic, quietly devoted",
+  "expression": "a bored half-lidded look with a faint sarcastic smirk",
+  "colors": [
+   [
+    "black",
+    "#18181c"
+   ],
+   [
+    "cobalt",
+    "#1f4fbf"
+   ],
+   [
+    "silver",
+    "#c4c8d0"
+   ]
+  ],
+  "clothes": "a black cropped halter top with a high zip collar, cobalt straps crossing her bare midriff, a cropped cobalt jacket worn off the shoulders, low-slung black shorts with silver buckles, black thigh holsters, fingerless gloves, laced black boots",
+  "gear": "twin kukris",
+  "details": "a row of silver studs up one ear, a long cobalt scarf",
+  "poses": {
+   "splash": "coiled in a low crouch on one knee and the ball of the other foot about to spring at the viewer, one kukri reversed along her forearm and the other pointed forward, scarf tails flying, bored eyes looking up",
+   "idle": "a loose low ready crouch, both kukris in reverse grip, scarf trailing",
+   "attack": "a dashing cross slash to the right, both kukris crossing in an X",
+   "hurt": "skidding back on one hand and one knee, the jacket ripped off one shoulder and the halter strap torn, her free arm across her chest",
+   "cheer": "flipping one kukri into the air and catching it without looking, a sarcastic little shrug",
+   "work": "a break: dozing in a hammock strung between two posts, one arm behind her head, one leg dangling, the kukris on the ground below"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human sabre amazon",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Single Weapon",
+  "archetype": "Muscular amazon",
+  "persona": "Airheaded sweetheart",
+  "build": "towering muscular amazon",
+  "furry": false,
+  "body": "a muscular amazon build: towering and heavily muscled, huge shoulders and big arms, eight-pack abs, full bust, thick powerful thighs",
+  "face": "wavy dark brown hair to mid-back, warm brown eyes, olive skin, round soft cheeks, full lips, dimples",
+  "personality": "dreamy, cheerful, clumsy, sweet",
+  "expression": "a sunny, dopey grin, eyes crinkled happily",
+  "colors": [
+   [
+    "wine red",
+    "#7a1f35"
+   ],
+   [
+    "black",
+    "#17151a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a wine-red fencing jacket cropped above her abs and open at the collar, the sleeves tight over her big arms, a black bandeau beneath it, fitted black breeches hugging her thick thighs, a gold-buckled sword belt, tall black riding boots",
+  "gear": "a slim sabre, small in her big hand",
+  "details": "a gold hoop earring, a daisy tucked behind one ear",
+  "poses": {
+   "splash": "a bouncy fencer's lunge toward the viewer, the slim sabre pointed past her side, the free arm flung up behind her and flexing, hair bouncing, grinning happily",
+   "idle": "the sabre held point-up before her face in a fencer's salute, a dopey smile",
+   "attack": "a lightning-fast fencing lunge to the right, the sabre at full reach, back leg straight",
+   "hurt": "stumbling back on one heel with her free arm windmilling, the jacket ripped at the shoulder and the breeches torn at one thigh, a startled pout",
+   "cheer": "jumping with both arms raised and the sabre waving, eyes squeezed shut in a huge smile",
+   "work": "negotiating: beaming, her big hand thrust out to the right for a handshake, a signed contract held up proudly in the other hand with a single copper coin on top"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human brawler",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "archetype": "Athletic toned",
+  "persona": "Delinquent bad girl",
+  "build": "athletic fighter",
+  "furry": false,
+  "body": "an athletic toned build: defined abs, strong shoulders, toned arms and powerful legs, full bust",
+  "face": "a high black ponytail, sharp dark brown eyes, light brown skin, thick defiant brows, a sticking plaster on one cheek",
+  "personality": "hot-blooded, cocky, brash, always hungry, loyal",
+  "expression": "a cocky toothy grin, one eyebrow raised",
+  "colors": [
+   [
+    "white",
+    "#f4f2ee"
+   ],
+   [
+    "red",
+    "#c8202f"
+   ],
+   [
+    "black",
+    "#151418"
+   ]
+  ],
+  "clothes": "a sleeveless white martial-arts gi top worn open and tied off at the waist with a long red sash, a black sports bra under it showing her abs, loose black gi pants, barefoot",
+  "gear": "bandaged fists and leg wraps",
+  "details": "a red headband with long trailing tails, a small scar on her chin",
+  "poses": {
+   "splash": "a flying kick toward the viewer, one leg driven out past her side, the other tucked, fists up, sash ends and ponytail streaming, grinning over her knee",
+   "idle": "a bouncing fighting stance, fists raised, rolling her shoulders, chin up",
+   "attack": "a high roundhouse kick to the right at head height, up on the toes of her standing foot",
+   "hurt": "doubled back by a blow with her forearms crossed to guard, the gi top torn off one shoulder and the sports bra strap snapped, gritting her teeth",
+   "cheer": "pumping a bandaged fist overhead, the other hand on her hip, shouting with a huge grin",
+   "work": "athletics: sitting in a full side split on the ground, leaning forward over her front leg, chin propped on her fist"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human crossbow sniper",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Shooting",
+  "archetype": "Curvy onee-san",
+  "persona": "Cool kuudere",
+  "build": "curvy onee-san",
+  "furry": false,
+  "body": "a curvy onee-san build: late-twenties hourglass, full bust, narrow waist, wide hips, long legs",
+  "face": "a chestnut braid over one shoulder, calm hazel eyes under heavy lids, freckled fair skin, a soft mouth",
+  "personality": "quiet, sharp-eyed, distant, quietly devoted",
+  "expression": "a quiet, focused look with one eye narrowed",
+  "colors": [
+   [
+    "forest green",
+    "#2f5a35"
+   ],
+   [
+    "tan",
+    "#c8a77a"
+   ],
+   [
+    "brown",
+    "#5a3d24"
+   ]
+  ],
+  "clothes": "a tan blouse slipping off one shoulder under a laced brown leather corset, a forest-green hooded capelet, tight brown leather pants with a thigh quiver strap, tall green-laced boots",
+  "gear": "a crossbow",
+  "details": "a feather tucked in her braid, a leather bracer on her forearm",
+  "poses": {
+   "splash": "kneeling on one knee with her body on a diagonal, aiming the crossbow past the viewer, her face clear above the stock with one eye narrowed, capelet blowing back, hips turned",
+   "idle": "a relaxed lean on one hip, the crossbow resting on her shoulder",
+   "attack": "standing and aiming the crossbow to the right, a bolt just loosed, the string snapped forward",
+   "hurt": "knocked back onto her hip, the crossbow raised to shield her face, the blouse torn off one shoulder and the pants ripped at the knee, one arm across her chest",
+   "cheer": "lowering the crossbow and tucking a loose strand behind her ear with a small quiet smile",
+   "work": "a break: sitting cross-legged beside an open sack, counting a stolen pile of coins and jewels, expressionless"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human axe thrower",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Throwing",
+  "archetype": "Curvy onee-san",
+  "persona": "Playful tease",
+  "build": "curvy onee-san",
+  "furry": false,
+  "body": "a curvy onee-san build: soft hourglass, full bust, narrow waist, wide hips, strong arms, long legs",
+  "face": "big curly black hair, bright amber eyes, dark skin, full lips, a sly wide mouth",
+  "personality": "playful, mischievous, flirty, sharp-tongued",
+  "expression": "a playful smirk with one eyebrow raised and the tip of her tongue showing",
+  "colors": [
+   [
+    "orange",
+    "#e8761f"
+   ],
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "brown leather",
+    "#6b4527"
+   ]
+  ],
+  "clothes": "an orange off-shoulder crop top tied under her bust, a teal waist sash, a low-slung brown leather skirt slit high on one side, a bandolier of axes across her hips, brown leather knee boots",
+  "gear": "a belt of throwing axes",
+  "details": "gold hoop earrings, teal beads woven into her curls",
+  "poses": {
+   "splash": "spinning on one foot mid-throw, an axe just leaving her hand toward the viewer and another ready in the other hand, the skirt flaring, curls flying, winking",
+   "idle": "hip cocked, tossing a throwing axe up and catching it",
+   "attack": "an overhand axe throw to the right, leaning into the release with the back leg kicked up",
+   "hurt": "knocked back onto her rear, the crop top's tie torn and held shut with one hand, the skirt slit ripped higher, a sour pout",
+   "cheer": "blowing a kiss over a raised axe with a cheeky wink",
+   "work": "doctoring: needle and thread held up high, leaning over to stitch the arm of an unseen patient to the right, smirking as she teases him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human fire sorceress",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Fire Magic",
+  "archetype": "Curvy onee-san",
+  "persona": "Femme fatale",
+  "build": "curvy onee-san",
+  "furry": false,
+  "body": "a curvy onee-san build: full bust, narrow waist, wide hips, long legs",
+  "face": "long fiery red hair flowing like flame, golden eyes under heavy lids, sun-kissed skin, full red lips",
+  "personality": "fiery, seductive, manipulative, impatient",
+  "expression": "a slow, knowing, seductive smile",
+  "colors": [
+   [
+    "scarlet",
+    "#d0202a"
+   ],
+   [
+    "white",
+    "#f6f1ea"
+   ],
+   [
+    "gold",
+    "#d4a53a"
+   ]
+  ],
+  "clothes": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer white sleeves gathered by gold armlets, gold-strapped scarlet heels",
+  "gear": "an orb of living flame",
+  "details": "a gold flame-shaped earring, a beauty mark by her lips",
+  "poses": {
+   "splash": "rising on a spiral column of fire, hips turned, one leg bent out through the gown's slit, the flame orb held up beside her face, hair swirling like fire",
+   "idle": "one hand on her hip, the flame orb floating above her other palm",
+   "attack": "leaning in and hurling a stream of fire to the right from the orb",
+   "hurt": "turned away behind a flare of fire, the slit ripped up to the hip and a halter strap burned through, holding the gown up, a furious glare",
+   "cheer": "blowing a kiss that bursts into a little heart of flame",
+   "work": "distilling perfume: holding a glass flask over a flame burning on her fingertip, eyes closed, breathing in the vapor"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human ice witch",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Frost Magic",
+  "archetype": "Tall elegant",
+  "persona": "Cool kuudere",
+  "build": "tall elegant",
+  "furry": false,
+  "body": "a tall elegant build: tall and long-legged, slim waist, full bust, graceful poised lines",
+  "face": "very long straight blue-black hair with blunt bangs, pale grey-blue eyes with frost-pale lashes, porcelain skin, a small composed mouth",
+  "personality": "reserved, polite, distant, cold until warmed",
+  "expression": "a polite, cool stare with a faint courteous tilt of the head",
+  "colors": [
+   [
+    "icy white",
+    "#eef4f8"
+   ],
+   [
+    "pale blue",
+    "#a9cbe6"
+   ],
+   [
+    "silver",
+    "#c6ccd4"
+   ]
+  ],
+  "clothes": "a fitted icy-white high-collared coat dress with a keyhole cutout at the chest, open from the waist down over long legs in sheer pale blue stockings, silver buttons and trim, a pale blue fur-trimmed shawl, white heeled boots",
+  "gear": "a frost crystal wand",
+  "details": "silver snowflake hairpins, a fine silver chain from ear to collar",
+  "poses": {
+   "splash": "gliding toward the viewer across a sheet of ice like a skater, one long leg extended behind her, the wand flicked out in a long line, the coat dress flaring open, a spiral of snowflakes around her, her cool gaze on the viewer",
+   "idle": "standing poised, the wand held in both hands before her hips",
+   "attack": "a sharp flick of the wand to the right, a lance of ice launching from its tip",
+   "hurt": "turned half away behind a cracked wall of ice, the coat dress torn at the hem and one shoulder, holding it closed, a faint blush",
+   "cheer": "a polite small curtsy with the faintest warm smile",
+   "work": "tailoring: seated with legs crossed, knitting a long pale blue scarf that trails to the floor"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human storm queen",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Lightning Magic",
+  "archetype": "Curvy onee-san",
+  "persona": "Arrogant queen",
+  "build": "curvy onee-san",
+  "furry": false,
+  "body": "a curvy onee-san build: full bust, narrow waist, wide hips, long legs",
+  "face": "short spiky blond hair crackling with static, bright magenta eyes, light skin, thick lashes, a sharp smug mouth",
+  "personality": "proud, imperious, loud, secretly soft",
+  "expression": "a smug, superior grin, chin high",
+  "colors": [
+   [
+    "electric yellow",
+    "#f5e12a"
+   ],
+   [
+    "hot pink",
+    "#ff3d9a"
+   ],
+   [
+    "white",
+    "#f7f7fb"
+   ]
+  ],
+  "clothes": "a cropped white high-collared jacket with hot-pink lining worn open over a yellow bandeau, a short white pleated skirt edged in pink, a pink belt with a lightning-bolt buckle, white thigh-high boots with yellow heels",
+  "gear": "a crackling forked staff",
+  "details": "lightning-bolt earrings, hot-pink nails",
+  "poses": {
+   "splash": "a superhero landing: dropping onto one knee with the forked staff slammed into the ground beside her, lightning bursting out across the ground, the other arm flung back, hair crackling, smirking up at the viewer",
+   "idle": "hip cocked, the staff on her shoulder, inspecting her nails",
+   "attack": "pointing the forked staff to the right, a jagged bolt of lightning arcing out",
+   "hurt": "jolted back with her hair standing on end, the staff raised, the jacket singed and torn off one shoulder and the skirt ripped at the side, a shocked shriek",
+   "cheer": "a haughty laugh with the back of her hand by her mouth, sparks crackling around her",
+   "work": "crafting: holding up a fried, smoking gadget and blowing the smoke off it with puffed cheeks, soot on her nose"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human high priestess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Holy Magic",
+  "archetype": "Curvy onee-san",
+  "persona": "Arrogant queen",
+  "build": "curvy onee-san",
+  "furry": false,
+  "body": "a curvy onee-san build: soft hourglass, full bust, narrow waist, wide hips, long legs",
+  "face": "long golden curls, lavender eyes, fair skin, a pouty rosebud mouth, delicate arched brows",
+  "personality": "proud, devout, condescending, secretly soft",
+  "expression": "a condescending smile, eyes half-closed, nose lifted",
+  "colors": [
+   [
+    "white",
+    "#f8f6f2"
+   ],
+   [
+    "rose gold",
+    "#d7a08a"
+   ],
+   [
+    "lavender",
+    "#b9a3d9"
+   ]
+  ],
+  "clothes": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a lavender sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
+  "gear": "a golden sun staff",
+  "details": "a tiny mole on her collarbone, a lavender ribbon on the staff",
+  "poses": {
+   "splash": "descending from above inside a halo of light, gown and veil billowing, ankles crossed, one arm sweeping out in a blessing, the sun staff held high",
+   "idle": "upright with the staff planted, one hand at her chest, nose raised",
+   "attack": "thrusting the sun staff to the right, a beam of holy light blasting out",
+   "hurt": "shielding herself behind a cracking ring of light, the gown torn at the slit and one shoulder, holding the veil across her chest, scandalized",
+   "cheer": "both arms raised to the light with a haughty laugh, the staff glowing",
+   "work": "performing: seated on a stool singing a lullaby, eyes closed, one hand over her heart"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human dark witch",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Dark Magic",
+  "archetype": "Tall elegant",
+  "persona": "Femme fatale",
+  "build": "tall elegant",
+  "furry": false,
+  "body": "a tall elegant build: tall and long-legged, slim waist, full bust",
+  "face": "very long straight black hair with a violet streak, crimson eyes, pale skin, dark plum lips, sharp brows",
+  "personality": "sultry, smug, manipulative, possessive",
+  "expression": "a sultry, smug smile, looking up through her lashes",
+  "colors": [
+   [
+    "black",
+    "#121015"
+   ],
+   [
+    "deep purple",
+    "#4b1f6f"
+   ],
+   [
+    "crimson",
+    "#a01a2c"
+   ]
+  ],
+  "clothes": "a black backless gown with a deep V neckline and long slits up both legs, deep purple corset lacing at the waist, crimson lining, long black opera gloves, black heeled thigh-high boots",
+  "gear": "a grimoire wreathed in shadow",
+  "details": "a crimson choker with a black gem, purple nails",
+  "poses": {
+   "splash": "reclining in midair on a coil of shadow, legs crossed out through the slits, the open grimoire floating above one hand, the other hand trailing wisps of shadow, hair spilling down, gazing at the viewer",
+   "idle": "hip out, the grimoire open on one forearm, a finger turning a page",
+   "attack": "flinging a hand to the right, shadow tendrils lashing out of the open grimoire",
+   "hurt": "recoiling behind the raised grimoire, the gown torn across one leg and a shoulder strap gone, an arm across her chest, hissing in anger",
+   "cheer": "a slow mocking laugh as the grimoire snaps shut in a puff of shadow",
+   "work": "cooking: leaning forward to feed a spoonful of dark stew to an unseen someone to the right, her other hand cupped under the spoon, a sweet poisonous smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human wolf queen",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Animal Companion",
+  "archetype": "Curvy onee-san",
+  "persona": "Arrogant queen",
+  "build": "curvy huntress",
+  "furry": false,
+  "body": "a curvy onee-san build: huntress hourglass, full bust, narrow waist, wide hips, long strong legs",
+  "face": "long wild brown hair with small braids and bone beads, amber eyes, tan skin, strong brows, full lips",
+  "personality": "wild, proud, imperious, fiercely loyal",
+  "expression": "a proud, imperious smirk, chin raised",
+  "colors": [
+   [
+    "moss green",
+    "#4f6b3a"
+   ],
+   [
+    "fur grey",
+    "#8a8d90"
+   ],
+   [
+    "bone",
+    "#e3dac6"
+   ]
+  ],
+  "clothes": "a grey wolf-pelt mantle over her shoulders, a moss-green leather wrap top tied under her bust, a short layered moss-green and fur loincloth skirt, a bone-bead belt, fur leg wraps",
+  "gear": "a big grey wolf companion that stays at her side",
+  "details": "a claw necklace, a wolf-fang earring",
+  "poses": {
+   "splash": "riding astride the big grey wolf as it leaps toward the viewer, one hand in its ruff, the other arm flung forward commanding, hair streaming",
+   "idle": "one hand resting on the head of the grey wolf sitting at her side",
+   "attack": "pointing to the right as the grey wolf lunges ahead of her, snarling",
+   "hurt": "knocked back to one knee with the wolf snarling at her side, the wrap top torn and held at her chest, the skirt ripped",
+   "cheer": "an arm around the wolf's neck, both of them howling",
+   "work": "resting with her back against a small tree, the wolf curled across her lap, eyes closed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human flower druid",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Nature",
+  "archetype": "Plump soft",
+  "persona": "Mature caretaker",
+  "build": "plump soft",
+  "furry": false,
+  "body": "a plump soft build: round and soft all over, full heavy bust, soft round belly, plush arms and thick thighs, rosy round cheeks",
+  "face": "curly brown hair pinned up with flowers, warm green eyes, tan skin, rosy round cheeks, soft full lips",
+  "personality": "sunny, nurturing, doting, ara-ara",
+  "expression": "a warm, knowing ara-ara smile, eyes crinkled",
+  "colors": [
+   [
+    "sage green",
+    "#8aa27a"
+   ],
+   [
+    "cream",
+    "#f3ead6"
+   ],
+   [
+    "pink",
+    "#f2a2b8"
+   ]
+  ],
+  "clothes": "a cream peasant blouse with a low ruffled neckline worn off the shoulders, a sage-green corset bodice laced over it, a long sage skirt hitched up and tucked to bare her thick thighs, a pink floral apron, brown sandals",
+  "gear": "a watering can and pruning shears",
+  "details": "pink flowers pinned in her hair, a smudge of soil on one cheek",
+  "poses": {
+   "splash": "stepping toward the viewer out of a burst of blooming vines and petals, leaning forward with her weight on the front foot, the watering can tipped out in a sparkling arc of water, the shears in her other hand, the skirt swinging, beaming at the viewer",
+   "idle": "one hand on her hip, the watering can hanging from the other",
+   "attack": "flinging a handful of seeds to the right that burst into thorny vines",
+   "hurt": "stumbling back with her hands raised, the blouse torn and slipping off a shoulder and the apron ripped, a flustered gasp",
+   "cheer": "hands clasped by her cheek, a delighted ara-ara laugh",
+   "work": "bending at the hip to water a row of herbs in clay pots"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human free runner",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Athletics",
+  "archetype": "Athletic toned",
+  "persona": "Delinquent bad girl",
+  "build": "sprinter",
+  "furry": false,
+  "body": "an athletic toned build: sprinter's build, visible abs, toned arms and long powerful legs, full bust",
+  "face": "tight black curls in a short puff, bright brown eyes, dark skin, full lips, a gold nose stud",
+  "personality": "cocky, brash, driven, goofy, loyal",
+  "expression": "a cocky open-mouthed grin, one eyebrow up",
+  "colors": [
+   [
+    "red",
+    "#d0202a"
+   ],
+   [
+    "white",
+    "#f6f6f4"
+   ],
+   [
+    "gold",
+    "#d4a53a"
+   ]
+  ],
+  "clothes": "a red sleeveless crop top with a white stripe, tiny red running shorts with gold piping, white wraps up her forearms and calves, light white running boots",
+  "gear": "a coiled climbing rope over one shoulder and a waterskin on her hip",
+  "details": "a white sweatband, a thin gold chain at her neck",
+  "poses": {
+   "splash": "mid-vault over a crate toward the viewer, one hand planted on it, body almost horizontal, legs swung high to the side, grinning",
+   "idle": "bouncing on her toes, the rope on her shoulder, the waterskin swinging",
+   "attack": "a running flying knee to the right",
+   "hurt": "tumbling backward into a roll, the crop top torn at the hem and the shorts ripped at one leg, one arm across her chest, laughing it off",
+   "cheer": "landing a backflip with both arms thrown up",
+   "work": "athletics: doing a pull-up on a wooden beam, chin above it, arms straining"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human miner",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Mining",
+  "archetype": "Thick",
+  "persona": "Playful tease",
+  "build": "thick",
+  "furry": false,
+  "body": "a thick build: average height, very wide hips, thick strong thighs, full bust, soft plush curves over strong arms",
+  "face": "short messy brown hair, warm brown eyes, dusty tan skin, full lips, dimples",
+  "personality": "teasing, laughing, dry-humored, tough",
+  "expression": "a dry, teasing grin, one eye squinted",
+  "colors": [
+   [
+    "grimy grey",
+    "#6e6d69"
+   ],
+   [
+    "orange",
+    "#e07a1f"
+   ],
+   [
+    "brown",
+    "#5f4129"
+   ]
+  ],
+  "clothes": "a grimy grey tank top knotted up at the ribs, orange work overalls with the top half folded down and the sleeves tied around her wide hips, a brown leather tool belt, heavy brown boots",
+  "gear": "a heavy pickaxe and a lantern",
+  "details": "a coal smudge on one cheek, an orange bandana around her neck",
+  "poses": {
+   "splash": "swinging the pickaxe around in a big sideways arc so rock chips fly, her body twisted from the hips, boots planted wide, the lantern swinging from her belt, a teasing grin at the viewer",
+   "idle": "the pickaxe resting on her shoulder, the lantern raised in her other hand",
+   "attack": "a big overhead pickaxe smash down to the right",
+   "hurt": "knocked onto her rear with the pickaxe raised across her, a tank-top strap snapped and held at her chest, the overalls ripped at the thigh",
+   "cheer": "the pickaxe raised high, laughing with her head thrown back",
+   "work": "a break: sitting on a rock, tipping back a canteen, water running down her chin and neck"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human tavern cook",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Cooking",
+  "archetype": "Thick",
+  "persona": "Mature caretaker",
+  "build": "thick",
+  "furry": false,
+  "body": "a thick build: average height, very wide hips, thick thighs, full bust, soft plush arms, slightly rounded belly",
+  "face": "dark hair in a loose bun with strands falling free, dark brown eyes, warm brown skin, soft full lips, a beauty mark under one eye",
+  "personality": "warm, doting, scolding, ara-ara",
+  "expression": "a warm, doting smile with a mock-scolding raised brow",
+  "colors": [
+   [
+    "white",
+    "#f7f4ee"
+   ],
+   [
+    "mint",
+    "#9fdcc4"
+   ],
+   [
+    "cherry red",
+    "#c8203a"
+   ]
+  ],
+  "clothes": "a white off-shoulder blouse with a low gathered neckline, a cherry-red corset bodice, a mint frilled apron tied tight at her waist over a short red skirt, white thigh-high stockings, red flats",
+  "gear": "a rolling pin and a wooden spoon",
+  "details": "a dusting of flour on one cheek, a cherry hair clip",
+  "poses": {
+   "splash": "a swaying half-turn as she leans toward the viewer wagging the wooden spoon in mock scolding, the rolling pin propped on her hip, the skirt swirling",
+   "idle": "one hand on her hip, the rolling pin tapping her palm",
+   "attack": "a big swing of the rolling pin to the right",
+   "hurt": "knocked back a step, the apron ripped and the blouse torn and slipping off one shoulder, holding it up, a scandalized gasp",
+   "cheer": "a hand on her cheek, laughing, the spoon raised",
+   "work": "cooking: leaning over a floured table, rolling out dough"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human tinkerer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Crafting",
+  "archetype": "Petite slender",
+  "persona": "Tsundere",
+  "build": "petite slender",
+  "furry": false,
+  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
+  "face": "auburn hair in two buns, big green eyes, freckled fair skin, a small upturned nose",
+  "personality": "prickly, inventive, stubborn, denies caring",
+  "expression": "a pouting scowl with pink cheeks",
+  "colors": [
+   [
+    "denim blue",
+    "#2f5aa8"
+   ],
+   [
+    "yellow",
+    "#f2c230"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ]
+  ],
+  "clothes": "blue denim overall shorts with one strap undone, a yellow cropped tank beneath, yellow work gloves, short blue work boots",
+  "gear": "a hammer and a brass-buckled toolbelt low on her hips",
+  "details": "brass goggles on her head, a pencil behind one ear",
+  "poses": {
+   "splash": "jumping toward the viewer with the hammer swung up behind her head in both hands, buns bouncing, scowling",
+   "idle": "arms crossed with the hammer in one hand, looking away with a huff",
+   "attack": "a leaping hammer swing down to the right",
+   "hurt": "knocked onto her bottom, an overall strap snapped and the tank torn, arms crossed over her chest, red-faced",
+   "cheer": "a small fist pump, then catching herself and looking away",
+   "work": "crafting: asleep slumped over a workbench among gears and springs, cheek on her arms, drooling a little"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human couturier",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "archetype": "Tall elegant",
+  "persona": "Arrogant queen",
+  "build": "tall elegant",
+  "furry": false,
+  "body": "a tall elegant build: tall and long-legged, slim waist, full bust, long neck, graceful long lines",
+  "face": "a sleek black chin-length bob, sharp grey eyes, pale skin, dark lips, fine arched brows",
+  "personality": "precise, haughty, condescending, perfectionist",
+  "expression": "a haughty, appraising look down her nose",
+  "colors": [
+   [
+    "lilac",
+    "#b79fd6"
+   ],
+   [
+    "black",
+    "#141217"
+   ],
+   [
+    "silver",
+    "#c7cbd2"
+   ]
+  ],
+  "clothes": "a black corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
+  "gear": "tailor's shears, long ribbons and a pincushion on her wrist",
+  "details": "a row of silver pins along her lapel, silver drop earrings",
+  "poses": {
+   "splash": "a long striding step toward the viewer with one leg thrust out through the slit, long lilac ribbons cracking out in spirals from one raised hand, the shears snapped open in the other, looking down her nose at the viewer",
+   "idle": "one hand on her hip, the shears held up open beside her face",
+   "attack": "cracking the long ribbons to the right like whips",
+   "hurt": "stepping back, the dress slashed at the slit and the jacket fallen off one shoulder, holding the bodice up, appalled",
+   "cheer": "snapping the shears shut with a haughty laugh, a hand at her mouth",
+   "work": "tailoring: kneeling at a dress form with pins in her mouth, fitting a dress"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human ranger",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Survival",
+  "archetype": "Athletic toned",
+  "persona": "Cool kuudere",
+  "build": "lean scarred",
+  "furry": false,
+  "body": "an athletic toned build: lean scarred fighter's body, visible abs, toned arms and thighs, full bust",
+  "face": "short choppy blonde hair, pale green eyes, weathered tan skin, sharp cheekbones, a scar across her lip",
+  "personality": "laconic, self-reliant, distant, quietly devoted",
+  "expression": "a wary, unblinking stare",
+  "colors": [
+   [
+    "olive",
+    "#6b6b3a"
+   ],
+   [
+    "fur brown",
+    "#6a4a2e"
+   ],
+   [
+    "grey",
+    "#8a8c8e"
+   ]
+  ],
+  "clothes": "an olive sleeveless wrap top cut short over her scarred abs, a short brown fur cape, grey low-slung leggings with a knife sheath strapped to one thigh, fur-wrapped boots",
+  "gear": "a hunting knife and a coil of rope",
+  "details": "a wolf-tooth necklace, faint scars on her arms",
+  "poses": {
+   "splash": "hurling the coil of rope out toward the viewer in a wide lasso loop, body twisted with her weight on the back leg, the hunting knife reversed in her other hand, the fur cape swinging, eyes locked on the viewer",
+   "idle": "a wary half-crouch, knife reversed, the coil of rope on her shoulder",
+   "attack": "a lunging knife stab to the right",
+   "hurt": "rolled back onto her side with the knife up, the wrap top torn, one arm across her chest",
+   "cheer": "flipping the knife and sheathing it, one short nod",
+   "work": "survival: kneeling to set a rope snare on a bent sapling"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human siren dancer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Performance",
+  "archetype": "Curvy onee-san",
+  "persona": "Femme fatale",
+  "build": "curvy dancer",
+  "furry": false,
+  "body": "a curvy onee-san build: dancer's hourglass, full bust, narrow waist, wide hips, long legs",
+  "face": "long wavy pink-dyed hair, sparkling pink eyes with long lashes, light skin, glossy lips",
+  "personality": "dazzling, vain, seductive, dangerous",
+  "expression": "a dazzling stage smile with a dangerous glint",
+  "colors": [
+   [
+    "pink",
+    "#f27aa8"
+   ],
+   [
+    "gold",
+    "#d4a53a"
+   ],
+   [
+    "white",
+    "#faf6f6"
+   ]
+  ],
+  "clothes": "a white and gold dancer's bra top with gold coin fringe, a sheer pink skirt slit to the hip on both sides from a gold-belted waist, gold arm cuffs and anklets, pink heels",
+  "gear": "a silver flute",
+  "details": "a small gold star under one eye, coin fringe on her hips",
+  "poses": {
+   "splash": "a spinning high kick, one leg raised through the skirt's slit, the flute twirled out in one hand, hair and sheer skirt swirling, her eyes on the viewer",
+   "idle": "swaying her hips, the flute held near her lips, eyes half-closed",
+   "attack": "playing the flute toward the right, a shockwave of pink notes rolling out",
+   "hurt": "spun back, the sheer skirt torn and a top strap snapped, an arm across her chest, a furious pout",
+   "cheer": "a deep curtsy with the flute held out to the side",
+   "work": "performing: blowing a kiss to an unseen crowd, one hand raised high"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human merchant princess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "archetype": "Tall elegant",
+  "persona": "Femme fatale",
+  "build": "tall elegant",
+  "furry": false,
+  "body": "a tall elegant build: tall and long-legged, slim waist, full bust",
+  "face": "a sleek auburn updo, cool green eyes, fair skin, red lips, a beauty mark by her mouth",
+  "personality": "shrewd, smiling, manipulative, cold-eyed",
+  "expression": "a polite smile with cold, calculating eyes",
+  "colors": [
+   [
+    "emerald",
+    "#1f7a4f"
+   ],
+   [
+    "black",
+    "#121214"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a fitted black pencil dress with a deep neckline and a high slit, a long emerald coat draped over her shoulders, a gold chain belt, sheer black stockings, emerald high heels",
+  "gear": "a ledger and a coin purse",
+  "details": "gold-rimmed glasses on a chain, emerald drop earrings",
+  "poses": {
+   "splash": "a confident catwalk stride toward the viewer, the coat flaring off her shoulders, flicking a gold coin up with her thumb, the ledger held at her hip",
+   "idle": "the ledger tucked under one arm, weighing the coin purse in her palm",
+   "attack": "flinging a handful of gold coins to the right like darts",
+   "hurt": "stepping back, the coat slipping, the slit ripped higher and the neckline torn, clutching the ledger over her chest, cold fury",
+   "cheer": "fanning herself with banknotes, a closed-eye smile",
+   "work": "negotiating: seated at a table counting coins, sliding stacks with one finger, the ledger open"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human general",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Leadership",
+  "archetype": "Tall elegant",
+  "persona": "Arrogant queen",
+  "build": "tall commanding",
+  "furry": false,
+  "body": "a tall elegant build: tall and long-legged, strong shoulders, slim waist, full bust",
+  "face": "short-cropped grey hair, sharp gold-brown eyes, dark brown skin, high cheekbones, full lips",
+  "personality": "commanding, proud, imperious, dryly funny",
+  "expression": "a proud, commanding smirk, one brow arched",
+  "colors": [
+   [
+    "navy",
+    "#1f2d55"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "white",
+    "#f5f5f2"
+   ]
+  ],
+  "clothes": "a long navy officer's coat with gold epaulettes worn open, a white fitted waistcoat cut low at the chest with no shirt beneath, skin-tight white breeches, tall black riding boots, white gloves",
+  "gear": "a war horn on her hip and a navy and gold banner",
+  "details": "a gold medal on her chest, gold earrings",
+  "poses": {
+   "splash": "a power stance with one boot up on a rock, planting the banner pole beside her as its cloth whips overhead, the war horn raised in the other hand, the coat flaring",
+   "idle": "standing tall with the banner planted, the other hand behind her back",
+   "attack": "blowing the war horn to the right, a shockwave rolling out",
+   "hurt": "pushed back a step, the banner cloth ripped, the coat torn at one sleeve and the waistcoat torn open, glaring",
+   "cheer": "raising the banner high with a booming laugh",
+   "work": "rallying: a raised fist, shouting to the troops"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human enforcer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "archetype": "Thick",
+  "persona": "Delinquent bad girl",
+  "build": "thick and strong",
+  "furry": false,
+  "body": "a thick build: big solid frame, very wide hips, thick powerful thighs, full bust, soft plush curves over strong arms",
+  "face": "a black mohawk with shaved sides, red-ringed dark eyes with heavy eyeliner, pale skin with tattoos, a lip ring",
+  "personality": "cocky, brash, scary, a softie",
+  "expression": "a menacing sneer, eyes narrowed",
+  "colors": [
+   [
+    "black",
+    "#151418"
+   ],
+   [
+    "red",
+    "#c8202f"
+   ],
+   [
+    "steel",
+    "#9ea4aa"
+   ]
+  ],
+  "clothes": "a black leather bustier with steel studs, a cropped black leather jacket with steel studs and red patches, black leather hotpants, fishnet stockings, red-laced combat boots",
+  "gear": "a spiked chain",
+  "details": "red thorn tattoos down her arms, a spiked steel choker",
+  "poses": {
+   "splash": "a wide power stance leaning toward the viewer, whirling the spiked chain overhead in a big circle, sneering",
+   "idle": "the spiked chain draped over her shoulders, hands on its ends, chin up",
+   "attack": "lashing the spiked chain to the right in a long arc",
+   "hurt": "knocked back a step, the jacket torn and a bustier strap snapped, an arm across her chest, a feral snarl",
+   "cheer": "a rock-on hand sign with her tongue out, the chain swinging from the other hand",
+   "work": "intimidating: glaring with her arms crossed, the chain hanging from one fist"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human scholar",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Lore",
+  "archetype": "Petite slender",
+  "persona": "Tsundere",
+  "build": "petite slender",
+  "furry": false,
+  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
+  "face": "long messy brown hair, big hazel eyes behind round glasses, pale skin, a small pout",
+  "personality": "prickly, bookish, flustered, rambling",
+  "expression": "a flustered glare, cheeks red behind her glasses",
+  "colors": [
+   [
+    "maroon",
+    "#7a1f2e"
+   ],
+   [
+    "cream",
+    "#f2e8d2"
+   ],
+   [
+    "ink blue",
+    "#1f2f5a"
+   ]
+  ],
+  "clothes": "a long open maroon scholar's gown slipping off her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a short maroon skirt, ink-blue thigh-high stockings, brown heeled ankle boots",
+  "gear": "an armful of books and a quill",
+  "details": "an ink smudge on her cheek, an ink-blue ribbon tied in her hair",
+  "poses": {
+   "splash": "leaning toward the viewer in a lecturing pose with one knee bent, jabbing the quill at the viewer, a stack of books hugged in her other arm, one big book flapping open in midair beside her with pages swirling",
+   "idle": "hugging her books to her chest, looking away",
+   "attack": "hurling a heavy book to the right",
+   "hurt": "tripping backward with books falling, glasses askew, the blouse torn at one shoulder and the skirt ripped, arms over her chest",
+   "cheer": "pushing up her glasses with a smug little huff",
+   "work": "lore: sitting cross-legged behind a tall stack of books, nose buried in an open one"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human blacksmith",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Smithing",
+  "archetype": "Thick",
+  "persona": "Tsundere",
+  "build": "thick and strong",
+  "furry": false,
+  "body": "a thick build: average height, broad strong arms, very wide hips, thick thighs, full bust, plush curves",
+  "face": "short soot-streaked red hair, amber eyes, ruddy fair skin, freckles, a strong jaw",
+  "personality": "blunt, proud, prickly, denies caring",
+  "expression": "a scowl with flushed cheeks",
+  "colors": [
+   [
+    "leather brown",
+    "#6a4527"
+   ],
+   [
+    "ember orange",
+    "#ef6a1f"
+   ],
+   [
+    "black",
+    "#161416"
+   ]
+  ],
+  "clothes": "a black tube top under a heavy brown leather apron open at the sides, bare strong arms and shoulders, short black work shorts showing her thick thighs, an ember-orange wrap at her waist, heavy leather gloves and boots",
+  "gear": "a smithing hammer and tongs",
+  "details": "soot streaks on her cheek, a burn scar on one forearm",
+  "poses": {
+   "splash": "a wide planted stance, bringing the smithing hammer down in a huge overhead blow, tongs gripping a glowing blade in the other hand, sparks spraying",
+   "idle": "the hammer on her shoulder, the tongs hanging from her other hand",
+   "attack": "a big overhead hammer smash down to the right",
+   "hurt": "knocked back, an apron strap snapped and the tube top torn, an arm across her chest, flushed and angry",
+   "cheer": "raising the hammer while huffing and turning her face away",
+   "work": "smithing: quenching a glowing blade held in the tongs in a barrel, steam billowing"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human cat burglar",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Roguery",
+  "archetype": "Curvy onee-san",
+  "persona": "Femme fatale",
+  "build": "slinky hourglass",
+  "furry": false,
+  "body": "a curvy onee-san build: slinky hourglass, full bust, narrow waist, wide hips, long legs",
+  "face": "long black hair, gold eyes with sly feline eyeliner, olive skin, plum lips",
+  "personality": "sly, seductive, greedy, dangerous",
+  "expression": "a sly, knowing half-smile",
+  "colors": [
+   [
+    "black",
+    "#121115"
+   ],
+   [
+    "plum",
+    "#6a2a5a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a black skin-tight bodysuit with a plunging zip front, a plum sash on her hips, gold-buckled belts with lockpick pouches, a black hood down on her shoulders, black thigh-high boots",
+  "gear": "lockpicks and a curved dagger",
+  "details": "a gold coin earring, a thin gold anklet over one boot",
+  "poses": {
+   "splash": "a slinking crouch with one leg stretched out long to the side and her back arched, the curved dagger raised beside her cheek, looking up at the viewer, hair sweeping",
+   "idle": "leaning back on one hip, twirling a lockpick in her fingers",
+   "attack": "a quick backhand dagger slash to the right from a crouch",
+   "hurt": "rolling back, the zip of the bodysuit torn open and held shut with one hand, a thigh slashed open in the fabric, a sharp glare",
+   "cheer": "biting a stolen gold coin with a sly wink",
+   "work": "roguery: lounging on a sack of loot, tossing a stolen gem in the air"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human shepherdess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "archetype": "Curvy onee-san",
+  "persona": "Playful tease",
+  "build": "farm-girl hourglass",
+  "furry": false,
+  "body": "a curvy onee-san build: sun-tanned hourglass, full bust, narrow waist, wide hips, long legs",
+  "face": "twin straw-blonde braids, sky-blue eyes, freckled tan skin, a wide mischievous mouth",
+  "personality": "cheerful, mischievous, flirty, animal-crazy",
+  "expression": "a mischievous grin with a wink",
+  "colors": [
+   [
+    "denim",
+    "#3f5f8f"
+   ],
+   [
+    "red gingham",
+    "#c8303a"
+   ],
+   [
+    "brown",
+    "#6a4527"
+   ]
+  ],
+  "clothes": "a red gingham shirt tied under her bust with the top buttons open, denim short shorts, a brown leather belt, brown cowboy boots, a straw hat hanging behind her back",
+  "gear": "a shepherd's crook and a whistle",
+  "details": "the whistle on a cord around her neck, a daisy in her hat band",
+  "poses": {
+   "splash": "a playful hop with one boot kicked up behind her, the crook swung over her shoulder, blowing the whistle at the viewer with a wink, braids flying",
+   "idle": "leaning on the crook with one hip out, twirling a braid",
+   "attack": "a hooking sweep of the crook to the right",
+   "hurt": "knocked onto her bottom, the gingham shirt's knot torn loose and held shut, the shorts ripped at one leg, a sheepish laugh",
+   "cheer": "tossing her straw hat into the air",
+   "work": "animal handling: hugging a goat around the neck, cheek pressed to its head"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human field medic",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Doctor",
+  "archetype": "Curvy onee-san",
+  "persona": "Mature caretaker",
+  "build": "tall hourglass",
+  "furry": false,
+  "body": "a curvy onee-san build: tall calm hourglass, full bust, narrow waist, wide hips, long legs, strong gentle hands",
+  "face": "a neat dark braid, warm dark eyes, brown skin, soft full lips, calm brows",
+  "personality": "unflappable, gentle, doting, ara-ara",
+  "expression": "a calm, gentle smile",
+  "colors": [
+   [
+    "white",
+    "#f8f6f2"
+   ],
+   [
+    "sage",
+    "#9cae8c"
+   ],
+   [
+    "crimson",
+    "#b31b2b"
+   ]
+  ],
+  "clothes": "a short fitted white coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+  "gear": "a satchel of bandages and herbs",
+  "details": "a crimson cross hair clip, a small pocket watch on a chain",
+  "poses": {
+   "splash": "running toward the viewer with her torso twisted to one side, one hand reaching out, the satchel swinging out behind her, a long white bandage unrolling from her hand and ribboning around her",
+   "idle": "one hand on the satchel strap, the other at her chest, standing calmly",
+   "attack": "tossing a glass vial to the right that bursts into a cloud of stinging white powder",
+   "hurt": "standing her ground with one arm flung out to the side as if shielding someone behind her, the coat dress torn at the hem and one shoulder, calm but pained",
+   "cheer": "a soft wave and a gentle laugh with her eyes closed",
+   "work": "doctoring: kneeling with two fingers held out to the wrist of an unseen patient to the right, eyes on the pocket watch open in her other hand"
+  },
+  "changed": []
+ },
+ {
+  "name": "Human mad alchemist",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "archetype": "Petite slender",
+  "persona": "Playful tease",
+  "build": "petite slender",
+  "furry": false,
+  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
+  "face": "messy green-dyed hair, big purple eyes, pale skin, brass goggles pushed up on her forehead, a wide giggling mouth",
+  "personality": "giggly, mischievous, manic, curious",
+  "expression": "a manic giggle with wide sparkling eyes",
+  "colors": [
+   [
+    "purple",
+    "#6a2a9a"
+   ],
+   [
+    "brown",
+    "#6a4527"
+   ],
+   [
+    "toxic green",
+    "#7cf03a"
+   ]
+  ],
+  "clothes": "an oversized purple coat slipping off her shoulders over a brown leather bandeau, a short brown skirt with vial bandoliers, striped purple thigh-high stockings, clunky brown boots",
+  "gear": "bubbling flasks and a brass funnel",
+  "details": "green stains on her fingertips, a vial on a cord around her neck",
+  "poses": {
+   "splash": "a gleeful leap up into the air with knees tucked, a bubbling flask held up in each hand, green fumes swirling around her, the coat flying open, grinning at the viewer",
+   "idle": "shaking a bubbling flask next to her ear, grinning",
+   "attack": "lobbing a bubbling flask to the right, green smoke trailing",
+   "hurt": "blown back by her own green explosion, coughing, the coat torn and a bandeau strap snapped, an arm across her chest, goggles askew",
+   "cheer": "jumping with both flasks raised, cackling",
+   "work": "alchemy: a vial puffing green smoke straight into her face, coughing and grinning"
+  },
+  "changed": []
+ }
+]

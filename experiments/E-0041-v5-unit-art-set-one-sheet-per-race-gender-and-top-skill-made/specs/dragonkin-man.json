@@ -1,0 +1,1243 @@
+[
+ {
+  "name": "Dragonkin tyrant",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Two-handed",
+  "archetype": "Dragon hunk",
+  "persona": "Cruel tyrant",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a heavily muscled dragon hunk build: an anthro dragon giant with a huge scarred chest and arms, crimson scale plates over the shoulders and hips, a thick spiked tail",
+  "face": "a dragon head with a long heavy-jawed snout and jagged swept-back horns, crimson scales with a cream belly and throat, a shaggy dark red mane, burning ember-orange eyes with slit pupils",
+  "personality": "merciless, sadistic, magnetic; laughs at the dying",
+  "expression": "a wide, cruel grin full of fangs, eyes narrowed with amusement",
+  "colors": [
+   [
+    "charcoal iron",
+    "#3a3d42"
+   ],
+   [
+    "ember orange",
+    "#e8641c"
+   ],
+   [
+    "black leather",
+    "#1c1717"
+   ]
+  ],
+  "clothes": "a single black leather strap across his bare scaled chest, a spiked charcoal-iron pauldron on one shoulder, an ember-orange cloth sash hanging from his belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+  "gear": "a huge notched greataxe, blood on the edge",
+  "details": "iron rings pierced through one horn, smoke curling from his nostrils",
+  "poses": {
+   "splash": "swinging the greataxe in a huge two-handed horizontal arc toward the viewer, the axe blade sweeping past at hip height so his face shows, torso twisted into the swing, feet planted wide, tail lashing, laughing, seen from a low angle",
+   "idle": "a heavy wide stance, the greataxe head resting on the ground, both hands stacked on the end of the haft, head tilted with a smug grin",
+   "attack": "a brutal two-handed overhead axe chop crashing down to the right",
+   "hurt": "staggered back a step, the axe haft raised crosswise to block, snarling with fangs bared, the pauldron strap snapped and the pants ripped open along one thigh",
+   "cheer": "throwing his head back in a cruel laugh, the bloody axe raised high in one fist",
+   "work": "intimidation: one boot resting on a dented, dropped shield, leaning an elbow on his knee, the greataxe over his shoulder, smirking down"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin warlord",
+  "img": "run15",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Polearm",
+  "archetype": "Dragon hunk",
+  "persona": "Arrogant dragon noble",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a fully scaled anthro dragon with a towering, heavily muscled build: a huge chest of smooth belly scales, broad shoulders, thick scaled arms and thighs, a powerful tail",
+  "face": "a dragon head with a strong horned snout and swept-back horns, deep crimson scales with a cream-gold belly and throat, glowing amber eyes, a short black mane",
+  "personality": "arrogant, regal, possessive; secretly protective",
+  "expression": "a haughty half-lidded smirk showing one fang",
+  "colors": [
+   [
+    "crimson scales",
+    "#9e1b1b"
+   ],
+   [
+    "obsidian black",
+    "#1a1416"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
+  "gear": "a great halberd with a gold blade shaped like a dragon wing",
+  "details": "gold rings on his horns, a ruby earring",
+  "poses": {
+   "splash": "a deep lunge toward the viewer, the halberd swept back in both hands ready to cleave, tail lashing behind, coat tails flaring, seen from a slightly low angle",
+   "idle": "weight on one leg, the halberd planted beside him, free hand on his hip, chin raised",
+   "attack": "a wide sweeping halberd cleave to the right, body twisted into the swing",
+   "hurt": "driven back onto one knee, bracing on the halberd shaft, snarling, the coat torn open and the pauldron knocked loose",
+   "cheer": "arms spread wide, roaring a laugh with smoke curling from his nostrils",
+   "work": "leading, between orders: one foot up on a crate, pointing ahead with the halberd, coat tails blowing"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin dark knight",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Weapon and Shield",
+  "archetype": "Dragon hunk",
+  "persona": "Possessive dark lord",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a broad, heavily muscled dragon hunk build: anthro dragon, thick neck and arms, cobalt scale plates on the shoulders and thighs, a powerful tail",
+  "face": "a dragon head with a sharp angular jaw and curved horns sweeping back, cobalt-blue scales with an ivory belly and throat, short sandy hair, glowing gold eyes",
+  "personality": "domineering, protective, scheming; calls you his",
+  "expression": "a possessive, heavy-lidded smirk, one brow ridge raised",
+  "colors": [
+   [
+    "cobalt blue",
+    "#1f4fa8"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ]
+  ],
+  "clothes": "a sleeveless cobalt breastplate cut open down the center to show his ivory chest scales, brass-trimmed pauldrons, a cream half-cape, a brass-buckled war belt, tight dark blue leather pants with a visible bulge at the crotch, brass greaves",
+  "gear": "an arming sword and a round brass-rimmed shield bearing a dragon crest",
+  "details": "a brass ring on his tail, a scar through one brow ridge",
+  "poses": {
+   "splash": "a shield bash toward the viewer, the round shield held out low and to one side so his face shows, the sword raised high behind his head, one foot stepping forward, cape snapping, seen from a low angle",
+   "idle": "a guarded stance, shield forward toward the right, the sword resting on its rim, tail curled behind",
+   "attack": "a straight sword thrust past the edge of his shield, his weight thrown forward",
+   "hurt": "braced low behind the shield under a heavy blow, one knee bent, the cape torn and a breastplate strap snapped so the plate hangs loose",
+   "cheer": "striking the sword hilt against his shield, a possessive grin over his shoulder",
+   "work": "leadership, a break: crooking one claw to beckon someone closer, smirking down, the shield slung on his back, the sword resting on his shoulder"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin shadow duelist",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Dual Wield",
+  "archetype": "Athletic bishounen dragon",
+  "persona": "Aloof kuudere",
+  "build": "bishounen dragon",
+  "furry": "scales",
+  "body": "a slender-athletic bishounen dragon build: youthful adult anthro dragon, defined abs and shoulders, a slim whip tail",
+  "face": "a slender dragon head with a short tapered snout and short horns, sleek black red-edged scales with a tan belly and throat, shaggy black hair falling over one eye, half-lidded red eyes",
+  "personality": "cool, lazy, reserved, quietly devoted; deadly when awake",
+  "expression": "a bored, half-lidded stare, on the edge of a yawn",
+  "colors": [
+   [
+    "black",
+    "#151316"
+   ],
+   [
+    "blood red",
+    "#9b1622"
+   ],
+   [
+    "silver buckles",
+    "#b9bec6"
+   ]
+  ],
+  "clothes": "a black sleeveless high-collared vest left unbuttoned over his abs, a blood-red sash, silver-buckled belts crossing his hips, tight black trousers with a visible bulge at the crotch, black knee boots with silver buckles",
+  "gear": "a slim sword and a parrying dagger",
+  "details": "a silver ear cuff, a red ribbon tied near the tip of his tail",
+  "poses": {
+   "splash": "spinning through a low turn, the sword sweeping out wide at waist height toward the viewer and the parrying dagger held reverse-grip high behind him, his body on a long diagonal, vest flaring, gazing at the viewer with bored half-lidded eyes",
+   "idle": "slouched with his weight on one hip, the sword resting on his shoulder, the dagger dangling from two fingers",
+   "attack": "a fast crossing double slash to the right, sword and dagger trailing red arcs",
+   "hurt": "skidding back on one heel, the dagger crossed over the sword to catch a blow, eyes finally wide open, the vest ripped off one shoulder and the trousers torn at the knee",
+   "cheer": "flicking the blood off his sword with one lazy swing, mid-yawn, not even looking",
+   "work": "roguery: napping sprawled on a pile of stolen gold coins and goblets, one arm behind his head, tail flicking"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin blademaster",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Single Weapon",
+  "archetype": "Elegant dragon lord",
+  "persona": "Arrogant dragon noble",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, long legs, a long tail",
+  "face": "a refined dragon head with a fine narrow snout and elegant pearl horns, pearl-white scales with a cream belly and throat, long white hair tied back in a high tail, cool indigo eyes",
+  "personality": "proud, vain, precise; haughty to rivals",
+  "expression": "a haughty stare down his snout with his chin raised, a thin smile",
+  "colors": [
+   [
+    "white",
+    "#f2f0ea"
+   ],
+   [
+    "indigo",
+    "#2b2f6b"
+   ],
+   [
+    "silver",
+    "#c3c7cf"
+   ]
+  ],
+  "clothes": "a high-collared white coat with indigo lining, worn open to the waist over his bare scaled chest, a silver-clasped indigo sash, fitted white trousers with a visible bulge at the crotch, silver-trimmed boots",
+  "gear": "a slim curved katana in an indigo scabbard",
+  "details": "silver tassels hanging from his horns, a single silver earring",
+  "poses": {
+   "splash": "a quick-draw slash toward the viewer: crouched long and low on one bent knee, the katana just drawn in a flashing arc across his body, coat and hair flung back, his cool eyes on the viewer",
+   "idle": "standing straight, one hand resting on the hilt of the sheathed katana, chin raised",
+   "attack": "a long lunging draw-cut to the right, the katana fully extended at the end of its arc",
+   "hurt": "driven back with the katana raised flat to parry, teeth bared, the coat slashed open at the side and one sleeve torn away, the hair tie cut so his hair falls loose",
+   "cheer": "sliding the katana home into its scabbard, eyes closed, a smug little smile",
+   "work": "performance: a deep, graceful bow after a sword dance, one arm sweeping out, the katana held behind his back"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin pit fighter",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Unarmed",
+  "archetype": "Dragon hunk",
+  "persona": "Cocky hothead",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a massive bara dragon hunk build: anthro dragon, huge chest and bulging arms, thick thighs, orange scale plates over the shoulders and forearms, a heavy tail",
+  "face": "a broad dragon head with a blunt heavy snout and stubby thick horns, orange scales with a pale gold belly and throat, buzzed red hair, bright yellow eyes",
+  "personality": "fiery, loud, boastful; flirts mid-fight and picks fights",
+  "expression": "a cocky, fang-baring grin and a wink",
+  "colors": [
+   [
+    "orange",
+    "#e8701c"
+   ],
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "white tape wraps",
+    "#f3f1ec"
+   ]
+  ],
+  "clothes": "black fighting shorts cut high on his thick thighs with a visible bulge at the crotch, a wide orange championship belt, white tape wrapped round his ankles, his scaled chest bare",
+  "gear": "taped fists with brass knuckle guards",
+  "details": "a sticking plaster across his snout, one chipped horn",
+  "poses": {
+   "splash": "a rising uppercut thrown up toward the viewer, the taped fist off to one side so his face shows, the other fist cocked at his hip, his whole body twisted and lifting off the back foot, grinning",
+   "idle": "bouncing in a wide fighter's stance, fists up, beckoning with two fingers",
+   "attack": "a huge straight punch to the right, shoulder driven behind it, the back leg extended",
+   "hurt": "rocked back by a punch, forearms up, snorting smoke, one shorts leg torn at the hem and the championship belt hanging loose",
+   "cheer": "a double biceps flex, roaring with a puff of flame from his jaws",
+   "work": "athletics, a break: flexing one arm and kissing his biceps, grinning"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin ranger",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Shooting",
+  "archetype": "Athletic bishounen dragon",
+  "persona": "Aloof kuudere",
+  "build": "bishounen dragon",
+  "furry": "scales",
+  "body": "a slim-athletic bishounen dragon build: youthful adult anthro dragon, long arms, tight abs, a slim agile tail",
+  "face": "a sleek dragon head with a narrow snout and short horns, slate-grey scales with an ivory belly and throat, messy ash-blond hair, cool pale green eyes",
+  "personality": "quiet, cool, patient, watchful; secretly attached",
+  "expression": "a calm, focused stare with almost no expression",
+  "colors": [
+   [
+    "forest green",
+    "#2f5a34"
+   ],
+   [
+    "grey",
+    "#7c8189"
+   ],
+   [
+    "tan leather",
+    "#b08458"
+   ]
+  ],
+  "clothes": "a forest-green hooded half-cloak over a cropped grey sleeveless top, a tan leather chest strap holding the quiver, fitted grey trousers with a visible bulge at the crotch, wrapped tan leather boots",
+  "gear": "a tall recurve longbow and a quiver of arrows",
+  "details": "a single feather tied to one horn, a leather bracer on the bow arm",
+  "poses": {
+   "splash": "perched crouching on one foot atop a broken stone pillar, the longbow drawn and aimed down past the viewer, hood blown back, tail curled out for balance, his cool face beside the string",
+   "idle": "standing relaxed, the bow held low in one hand, an arrow between two fingers",
+   "attack": "at full draw to the right, the string at his cheek, the arrow just loosed",
+   "hurt": "knocked back onto one knee with the bow raised crosswise to fend off a blow, the cloak torn away from one shoulder and the top ripped at the side",
+   "cheer": "lowering the bow with a small quiet nod, glancing away with a faint blush",
+   "work": "survival: sitting cross-legged by a campfire whittling an arrow shaft, a pile of finished arrows beside him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin javelineer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Throwing",
+  "archetype": "Athletic bishounen dragon",
+  "persona": "Cocky hothead",
+  "build": "bishounen dragon",
+  "furry": "scales",
+  "body": "a compact athletic bishounen dragon build: youthful adult anthro dragon, defined abs and shoulders, a slim tail",
+  "face": "a dragon head with a short cheeky snout and short horns, copper scales with a tan belly and throat, curly auburn hair, bright teal eyes",
+  "personality": "cheeky, boastful, a flirt; picks fights for fun",
+  "expression": "a cocky grin with the tip of his tongue poking out",
+  "colors": [
+   [
+    "copper",
+    "#b8692e"
+   ],
+   [
+    "teal",
+    "#1f8a86"
+   ],
+   [
+    "brown",
+    "#5a3b24"
+   ]
+  ],
+  "clothes": "a sleeveless teal crop top tied at the ribs, a brown leather harness across his back, short brown leather shorts with a visible bulge at the crotch, copper-studded sandals laced up the calves",
+  "gear": "a quiver of javelins on his back",
+  "details": "a copper ring on his tail tip, a teal headband",
+  "poses": {
+   "splash": "leaning far back in a running javelin throw, the javelin cocked behind his head, the front leg kicked high, tail swinging, grinning at the viewer",
+   "idle": "bouncing a javelin on his shoulder, hip cocked, tail swaying",
+   "attack": "the release of a javelin throw: arm whipped forward to the right, body stretched long, back leg lifted",
+   "hurt": "knocked off balance and hopping back on one foot with an arm up, the crop top ripped and a harness strap snapped so the quiver dangles",
+   "cheer": "finger guns pointed ahead to the right, winking back over his shoulder",
+   "work": "cooking: flipping skewers over a small grill, licking sauce off one finger"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin pyromancer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Fire Magic",
+  "archetype": "Dragon hunk",
+  "persona": "Cocky hothead",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a bare-chested dragon hunk build: anthro dragon, broad chest and defined abs, scarlet scale plates over the shoulders and hips, a thick tail tipped with embers",
+  "face": "a dragon head with a strong snout and big swept-back horns, scarlet scales with a cream belly and throat, swept flame-red hair, gold eyes glowing like coals",
+  "personality": "hot-headed, boastful, dramatic; a shameless flirt",
+  "expression": "a cocky, flirtatious grin showing one fang",
+  "colors": [
+   [
+    "red",
+    "#c8221e"
+   ],
+   [
+    "gold",
+    "#d4a32c"
+   ],
+   [
+    "black",
+    "#161212"
+   ]
+  ],
+  "clothes": "a short open red bolero jacket with gold embroidery over his bare scaled chest, gold armlets, a black sash, low-slung black silk trousers with a visible bulge at the crotch, gold-capped boots",
+  "gear": "a brass-banded staff crowned with fire",
+  "details": "a gold chain across his chest, embers drifting off his tail tip",
+  "poses": {
+   "splash": "rising off the ground on a column of flame, knees bent, arms flung wide with the staff in one hand and a fireball in the other, jacket and hair whipping upward, grinning down at the viewer",
+   "idle": "the staff laid across his shoulders behind his neck, wrists draped over it, hip cocked",
+   "attack": "thrusting the staff forward to the right as a torrent of flame bursts from its crown",
+   "hurt": "recoiling from a blast with one arm thrown up and wincing, one jacket sleeve burned away and the trousers torn at the thigh",
+   "cheer": "blowing a kiss that bursts into a puff of flame, one hand on his hip",
+   "work": "performance: breathing a huge plume of fire into the air like a showman, arms spread wide"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin frost lord",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost Magic",
+  "archetype": "Elegant dragon lord",
+  "persona": "Aloof kuudere",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, slender, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, long legs, a long tail",
+  "face": "a refined dragon head with a fine snout and crystalline horns, pale ice-blue scales with a pale gold belly and throat, long straight silver-blue hair, glowing pale blue eyes",
+  "personality": "aloof, courteous, cool; quietly devoted and lonely",
+  "expression": "a cool, distant gaze with the barest hint of a lonely smile",
+  "colors": [
+   [
+    "frost white",
+    "#eef4f8"
+   ],
+   [
+    "pale blue",
+    "#a8d4ec"
+   ],
+   [
+    "navy",
+    "#1c2a4e"
+   ]
+  ],
+  "clothes": "a high-collared navy coat with frost-white fur trim, worn open over his bare scaled chest and narrow waist, a pale blue sash, fitted navy trousers with a visible bulge at the crotch, frost-white knee boots",
+  "gear": "a tome of frozen pages, trailing frost",
+  "details": "tiny ice crystals clinging to his horns, a thin silver chain from one horn to his ear",
+  "poses": {
+   "splash": "gliding over a sheet of forming ice, body turned three-quarters, the open tome held out to one side shedding snowflakes, the other hand raised with frost spiraling up from it, coat and hair streaming, gazing at the viewer",
+   "idle": "standing still and reading from the tome held open in one hand, tail curled around his feet",
+   "attack": "sweeping one arm out to the right as a spray of ice spikes bursts from the open tome",
+   "hurt": "staggering back as a thin ice barrier shatters on his right, one arm raised, the coat torn open at the shoulder and the trousers torn at the hip, hair in disarray",
+   "cheer": "closing the tome with a snap, eyes lowered, a faint pleased smile",
+   "work": "lore: bent over a small table studying snowflakes under a magnifying lens, quill in hand"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin storm caller",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Lightning Magic",
+  "archetype": "Athletic bishounen dragon",
+  "persona": "Cocky hothead",
+  "build": "bishounen dragon",
+  "furry": "scales",
+  "body": "a wiry athletic bishounen dragon build: youthful adult anthro dragon, defined abs, a slim tail crackling with sparks",
+  "face": "a sharp dragon head with a narrow snout and short jagged horns, yellow scales with an ivory belly and throat, spiky blond hair standing up with static, violet eyes",
+  "personality": "hyper, reckless, cocky; picks fights",
+  "expression": "a wild, reckless grin",
+  "colors": [
+   [
+    "electric yellow",
+    "#f2d21a"
+   ],
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "violet",
+    "#6b3fb8"
+   ]
+  ],
+  "clothes": "a cropped black jacket with violet lightning-bolt trim open over his bare scaled chest, black fingerless gloves, tight violet-striped black pants with a visible bulge at the crotch, chunky black boots",
+  "gear": "a forked copper rod crackling with lightning",
+  "details": "a branching lightning-scar pattern across one shoulder, copper earrings",
+  "poses": {
+   "splash": "skidding toward the viewer low and leaning hard to one side, the rod dragging sparks behind him, the free hand flashing a two-finger salute, lightning snaking around his legs",
+   "idle": "bouncing on his heels, spinning the rod in one hand, sparks crackling off his tail",
+   "attack": "jabbing the rod forward to the right as a jagged bolt of lightning blasts from its forks",
+   "hurt": "jolted back off his feet with his arms flung up, the jacket scorched and torn and the pants ripped at the knee",
+   "cheer": "jumping with one fist pumped high, lightning crackling off the rod",
+   "work": "athletics: crouched in a sprint start, fingertips on the ground, sparks at his heels"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin lantern saint",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Holy Magic",
+  "archetype": "Elegant dragon lord",
+  "persona": "Aloof kuudere",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, regal elegant dragon lord build: anthro dragon, narrow waist, long legs, a long tail",
+  "face": "a serene dragon head with a fine snout and gold horns curving like a halo, gold scales with a tan belly and throat, long white-blond hair, softly glowing teal eyes",
+  "personality": "serene, reserved, devout; quietly devoted",
+  "expression": "a serene, gentle gaze with half-closed eyes",
+  "colors": [
+   [
+    "ivory",
+    "#f4efe2"
+   ],
+   [
+    "gold",
+    "#d6a93a"
+   ],
+   [
+    "teal",
+    "#2a8c8a"
+   ]
+  ],
+  "clothes": "a high-collared white coat with gold embroidery, open to the waist over his gold-scaled chest, a teal stole round his neck, a gold-chained belt, fitted ivory trousers with a visible bulge at the crotch, white and gold boots",
+  "gear": "a radiant golden lantern on a long chain",
+  "details": "a small gold sun pendant, gold leaf on the tips of his horns",
+  "poses": {
+   "splash": "floating with one knee raised, the golden lantern swung out on its chain in a wide circle of light, the free hand open toward the viewer in blessing, stole and coat drifting upward",
+   "idle": "standing calmly with the lantern held before him in both hands, eyes closed",
+   "attack": "swinging the lantern out to the right on its chain, a beam of holy light lancing from it",
+   "hurt": "shielding himself with one arm under a cracking dome of light, the coat torn at the shoulder and the stole slipping off",
+   "cheer": "a quiet prayer, hands folded around the lantern, a soft smile",
+   "work": "doctor: kneeling with healing light glowing from one palm, winding a fresh bandage with the other hand, the lantern set on the ground beside him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin shadow sorcerer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Dark Magic",
+  "archetype": "Elegant dragon lord",
+  "persona": "Possessive dark lord",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a sharp, handsome dragon head with a long elegant snout and curling horns, violet-black scales with a cream belly and throat, long straight black hair, glowing violet eyes",
+  "personality": "domineering, scheming, sardonic, possessive",
+  "expression": "a sardonic, possessive smile, one eye narrowed",
+  "colors": [
+   [
+    "midnight blue",
+    "#1a2148"
+   ],
+   [
+    "black",
+    "#121015"
+   ],
+   [
+    "violet flame",
+    "#8a3ce0"
+   ]
+  ],
+  "clothes": "a long open high-collared midnight-blue coat with violet lining over his bare scaled chest, a black corset belt cinching his narrow waist, tight black leather trousers with a visible bulge at the crotch, pointed black boots",
+  "gear": "a black grimoire wreathed in purple flame",
+  "details": "black claw rings on one hand, a violet gem set in his brow",
+  "poses": {
+   "splash": "a slow, dramatic twist with one arm flung out toward the viewer as if to seize them, purple flame coiling around the hand, the grimoire floating open beside him, coat billowing, eyes locked on the viewer",
+   "idle": "leaning back slightly, the grimoire floating open before him, one claw tracing the page",
+   "attack": "thrusting his open hand forward to the right as a lance of violet flame bursts from the grimoire",
+   "hurt": "recoiling with the grimoire raised as a shield, snarling, the coat torn open and one sleeve ripped away",
+   "cheer": "a slow, mocking clap, smirking",
+   "work": "alchemy: holding a flask of black glowing liquid up to his eye over a bubbling still"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin wyvern tamer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Animal Companion",
+  "archetype": "Dragon hunk",
+  "persona": "Possessive dark lord",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a big, muscled dragon hunk build: anthro dragon, broad chest and thick arms, moss-green scale plates on the shoulders and thighs, a thick tail",
+  "face": "a broad dragon head with heavy horns, moss-green scales with a pale gold belly and throat, short dark brown hair, amber slit-pupil eyes",
+  "personality": "domineering, possessive, commanding; claims what he tames",
+  "expression": "a dominant, satisfied smirk",
+  "colors": [
+   [
+    "moss green",
+    "#4f6b2a"
+   ],
+   [
+    "black leather",
+    "#1b1714"
+   ],
+   [
+    "rust orange",
+    "#b8561e"
+   ]
+  ],
+  "clothes": "a black leather harness crossing his bare scaled chest, rust-orange leather gauntlets up to the elbows, a rust sash, tight black leather pants with a visible bulge at the crotch, heavy riding boots",
+  "gear": "a small rust-orange wyvern hatchling companion",
+  "details": "a falconer's chain hanging from one gauntlet, a bite scar on his forearm",
+  "poses": {
+   "splash": "a wide power stance, one arm thrust forward as the wyvern hatchling launches off his gauntlet toward the viewer with its wings spread, off to one side of his face, the other hand gripping the chain, tail swung out, seen from a low angle",
+   "idle": "standing with the hatchling perched on his shoulder, scratching under its chin",
+   "attack": "flinging his arm out to the right as the hatchling dives ahead breathing a jet of flame",
+   "hurt": "turning his shoulder to shield the hatchling, braced on one knee, the harness snapped and the pants torn at the thigh",
+   "cheer": "holding the screeching hatchling up high in one hand, laughing",
+   "work": "animal handling: holding a struggling dog-sized young wyvern pinned under one arm, a hand clamped on its snout, utterly calm"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin grove keeper",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Nature",
+  "archetype": "Elegant dragon lord",
+  "persona": "Aloof kuudere",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, slender, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a gentle dragon head with a soft snout and antler-like horns, leaf-green scales with an ivory belly and throat, long mossy-brown hair with small leaves tangled in it, dreamy soft green eyes",
+  "personality": "dreamy, reserved, soft-spoken; quietly devoted",
+  "expression": "a dreamy, faraway look with a faint soft smile",
+  "colors": [
+   [
+    "sage",
+    "#8faa7a"
+   ],
+   [
+    "earth brown",
+    "#5e4229"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "clothes": "a long open sage coat with leaf embroidery slipping off one shoulder over his bare scaled chest, a cream wrap knotted at the hip, fitted earth-brown trousers with a visible bulge at the crotch, bare clawed feet with vine anklets",
+  "gear": "a pruning knife and a seed pouch",
+  "details": "a tiny flower growing from one horn",
+  "poses": {
+   "splash": "a dreamy turning step with the seed pouch flung open, seeds scattering and sprouting into vines that spiral around him, the pruning knife held loosely low, hair and coat drifting, his eyes on the viewer",
+   "idle": "standing barefoot and swaying slightly, a small bird perched on one horn",
+   "attack": "flinging a hand out to the right as thorny vines lash forward out of the ground",
+   "hurt": "stumbling sideways from a blow as vines rise to shield him, the coat torn down one side and the wrap slipping",
+   "cheer": "flowers blooming around his feet as he smiles softly with his eyes closed",
+   "work": "nature: crouched beside a sapling, whispering to it, one hand cupped around its leaves"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin swim champion",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Athletics",
+  "archetype": "Dragon hunk",
+  "persona": "Tsundere rival",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a swimmer-hunk dragon build: anthro dragon, broad shoulders, long torso, heavy smooth muscle, teal scale plates over the shoulders and hips, a thick tail",
+  "face": "a dragon head with a sleek snout and swept-back horns, teal scales with a tan belly and throat, slicked-back black hair, sharp coral-orange eyes",
+  "personality": "competitive, prickly, shameless; secretly soft",
+  "expression": "a flustered scowl with blushing cheeks",
+  "colors": [
+   [
+    "teal",
+    "#1d8a8a"
+   ],
+   [
+    "white",
+    "#f5f5f2"
+   ],
+   [
+    "coral",
+    "#ef6f5c"
+   ]
+  ],
+  "clothes": "a short white track jacket with coral trim worn open and slipping off his shoulders, tight teal-and-white swim briefs with a visible bulge at the crotch, a white sweatband on one wrist, bare clawed feet",
+  "gear": "a towel over one shoulder and a water skin",
+  "details": "a coral whistle on a cord round his neck, water droplets on his scales",
+  "poses": {
+   "splash": "leaping clear of a splash of water below his feet in a powerful arched leap, arms swept back, one knee drawn up, water spraying around him, his flushed face scowling at the viewer",
+   "idle": "arms folded over his chest, the towel round his neck, looking off to the side with a pout",
+   "attack": "a flying kick to the right, one leg fully extended, the towel whipping off his shoulder",
+   "hurt": "skidding back with forearms crossed to block, the track jacket ripped half off and hanging from one arm",
+   "cheer": "a big fist pump, face turned aside and blushing as if caught",
+   "work": "athletics: stretching after a swim, one arm pulled across his chest, water dripping from his scales"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin mine lord",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Mining",
+  "archetype": "Muscle-chub hoard guardian",
+  "persona": "Arrogant dragon noble",
+  "build": "muscle-chub",
+  "furry": "scales",
+  "body": "a muscle-chub hoard guardian build: huge thick anthro dragon, heavy pecs and a round solid gut over muscle, massive thighs and tail",
+  "face": "a heavy dragon head with a broad snout and big ridged horns, basalt-grey scales with a cream belly and throat, sooty black hair, smug gold eyes",
+  "personality": "proud, possessive, treasure-hoarding, smug",
+  "expression": "a smug, self-satisfied grin",
+  "colors": [
+   [
+    "rust",
+    "#a3481e"
+   ],
+   [
+    "grey",
+    "#6e6f73"
+   ],
+   [
+    "gold jewelry",
+    "#d4a72c"
+   ]
+  ],
+  "clothes": "a sleeveless rust-red work vest hanging open over his heavy pecs and gut, gold chains from his hoard slung across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots",
+  "gear": "a heavy iron pickaxe and a lantern hung from his belt",
+  "details": "gold rings on every finger, a gold hoop through one horn",
+  "poses": {
+   "splash": "one foot planted up on a cracked boulder, the pickaxe slammed point-first into the rock, leaning on its handle with one arm and pointing down at the viewer with the other, belly forward, chains swinging, seen from a low angle",
+   "idle": "the pickaxe resting on his shoulder, a thumb hooked in his gold-buckled belt, belly out, the lantern glowing at his belt",
+   "attack": "a heavy downward pickaxe strike to the right with his whole weight behind it",
+   "hurt": "rocked back onto his heels with the pickaxe handle raised to block, the vest torn and one gold chain snapped",
+   "cheer": "patting his round belly and laughing smugly, gold chains jingling",
+   "work": "mining: holding a raw gem up to the lantern light, one eye squinted to inspect it"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin camp chef",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Cooking",
+  "archetype": "Muscle-chub hoard guardian",
+  "persona": "Warm guardian",
+  "build": "muscle-chub",
+  "furry": "scales",
+  "body": "a muscle-chub hoard guardian build: huge thick anthro dragon, heavy pecs and a round gut over muscle, thick arms",
+  "face": "a big friendly dragon head with a broad snout and big horns, amber scales with a pale gold belly and throat, short ginger hair, warm brown eyes",
+  "personality": "warm, steady, fussy; feeds and shields his own",
+  "expression": "a broad, warm smile",
+  "colors": [
+   [
+    "white apron",
+    "#f6f3ec"
+   ],
+   [
+    "mustard",
+    "#d2a227"
+   ],
+   [
+    "brick red",
+    "#a8402c"
+   ]
+  ],
+  "clothes": "a white apron tied over his bare scaled chest and gut, the sides open on his heavy pecs, a brick-red bandana knotted round his neck, rolled-up mustard trousers with a visible bulge at the crotch, sturdy brown clogs",
+  "gear": "a cleaver and a big iron pot",
+  "details": "gold hoop earrings and a gold chain",
+  "poses": {
+   "splash": "swinging the big iron pot up like a shield before his belly, the cleaver raised high in the other hand, feet planted wide, laughing warmly at the viewer",
+   "idle": "the iron pot on one hip, the cleaver resting on his shoulder, smiling",
+   "attack": "a swinging blow to the right with the heavy iron pot",
+   "hurt": "hunched with his broad back to the blow, the iron pot clutched to his chest, the apron torn and the trousers ripped at the thigh",
+   "cheer": "raising a steaming ladle like a toast, a hearty laugh",
+   "work": "cooking: licking sauce off his thumb over a bubbling pot, eyes closed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin tinker",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Crafting",
+  "archetype": "Soft chubby dragon",
+  "persona": "Tsundere rival",
+  "build": "soft chubby",
+  "furry": "scales",
+  "body": "a soft chubby dragon build: big soft anthro dragon, round belly and a soft thick chest, plush arms and thighs, chubby cheeks, bronze scale plates on the shoulders, a thick tail",
+  "face": "a round, chubby-cheeked dragon head with a short snout and swept-back horns, bronze scales with an ivory belly and throat, brown hair under an olive bandana, brass-gold eyes",
+  "personality": "prickly, competitive, inventive; secretly soft",
+  "expression": "a pouting scowl with flushed cheeks",
+  "colors": [
+   [
+    "olive",
+    "#6b6e2e"
+   ],
+   [
+    "tan",
+    "#c9a77a"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ]
+  ],
+  "clothes": "a tight olive tank top riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots",
+  "gear": "a tool belt and a hand drill",
+  "details": "brass goggles pushed up on his horns",
+  "poses": {
+   "splash": "stumbling forward mid-charge with the hand drill held out like a lance, belly bouncing, tools flying from his belt, goggles slipping, scowling and blushing at the viewer",
+   "idle": "arms crossed over his belly, the hand drill tucked in one elbow, looking away with a huff",
+   "attack": "jabbing the spinning hand drill forward to the right",
+   "hurt": "knocked onto his backside with his arms up, the tank top torn and the tool belt snapped open, tools spilling",
+   "cheer": "hiding a finished gadget behind his back with a proud, blushing grin",
+   "work": "crafting: hunched over a little music box fitting a tiny gear, glancing around so no one sees the gift"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin tailor",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Tailoring",
+  "archetype": "Lanky dragon",
+  "persona": "Timid hatchling",
+  "build": "lanky",
+  "furry": "scales",
+  "body": "a lanky dragon build: tall thin anthro dragon, long neck and long limbs, narrow waist, lean wiry chest, slender hands, a long whip tail",
+  "face": "a delicate dragon head with a slender snout and small elegant horns, rose-pink scales with a tan belly and throat, lilac hair in a low tail over one shoulder, big shy plum eyes",
+  "personality": "nervous, polite, eager to please; blushes when praised",
+  "expression": "a shy, flustered look, blushing",
+  "colors": [
+   [
+    "plum",
+    "#6b2e5a"
+   ],
+   [
+    "cream",
+    "#f1e7d2"
+   ],
+   [
+    "rose",
+    "#d97a90"
+   ]
+  ],
+  "clothes": "a high-collared cream shirt open at the throat and unbuttoned down the chest, a fitted plum waistcoat, slim plum trousers hugging his long legs with a visible bulge at the crotch, pointed cream shoes, a pincushion bracelet",
+  "gear": "a tape measure and silver shears",
+  "details": "small round glasses, a tape measure draped round his neck",
+  "poses": {
+   "splash": "stretching up on tiptoe, startled, the silver shears snipping open overhead, the tape measure unspooling in a long ribbon around him, the long tail curling, glancing shyly at the viewer",
+   "idle": "standing pigeon-toed, holding the shears to his chest with both hands",
+   "attack": "a long-armed lunge to the right, the silver shears snipping shut",
+   "hurt": "flinching back with his arms up and his tail curled round his legs, the waistcoat torn open and the shirt ripped off one shoulder",
+   "cheer": "a little bashful hop, hands clasped by his cheek",
+   "work": "tailoring: kneeling with pins in his mouth, hemming a coat on a dress form"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin hunter",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Survival",
+  "archetype": "Dragon hunk",
+  "persona": "Possessive dark lord",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a rangy, heavily muscled dragon hunk build: anthro dragon, broad chest and thick arms, scarred dun scale plates on the shoulders and hips, a powerful tail",
+  "face": "a lean, predatory dragon head with a long snout and long horns, dun-brown scales with a cream belly and throat, shaggy dark hair, piercing yellow eyes",
+  "personality": "laconic, domineering, predatory; claims his territory",
+  "expression": "a predatory, narrow-eyed half-smile",
+  "colors": [
+   [
+    "fur-trimmed brown",
+    "#6b4a2c"
+   ],
+   [
+    "slate",
+    "#4e5761"
+   ],
+   [
+    "bone",
+    "#e3d9c2"
+   ]
+  ],
+  "clothes": "a sleeveless fur-trimmed brown vest open over his scarred chest, a bone-bead necklace, a slate cloth wrap round the hips, tight brown leather leggings with a visible bulge at the crotch, fur-wrapped boots",
+  "gear": "a hunting knife and a coil of rope",
+  "details": "claw-mark scars across his chest plates, a bone charm tied to one horn",
+  "poses": {
+   "splash": "pouncing down off a rock toward the viewer, the knife raised in one hand, the other clawed hand reaching out low toward the viewer, the rope coil swinging, tail lashing, a predatory grin",
+   "idle": "weight on one leg, the rope coiled on his shoulder, flipping the knife in one hand",
+   "attack": "a low lunging slash to the right with the hunting knife",
+   "hurt": "thrown back into a crouch with one forearm raised, the vest torn half off and the leggings ripped at the knee",
+   "cheer": "a low, satisfied growl, wiping the knife clean on his thigh",
+   "work": "survival: sitting by a fire skinning a rabbit with the hunting knife"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin troubadour",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Performance",
+  "archetype": "Elegant dragon lord",
+  "persona": "Arrogant dragon noble",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a handsome dragon head with a fine snout and elegant horns, gold-and-crimson scales with a pale gold belly and throat, long wavy auburn hair, sultry gold eyes",
+  "personality": "vain, proud, charming; an incurable flirt",
+  "expression": "a charming, flirtatious smile with a wink",
+  "colors": [
+   [
+    "crimson",
+    "#a81e2c"
+   ],
+   [
+    "gold",
+    "#d2a531"
+   ],
+   [
+    "black",
+    "#151214"
+   ]
+  ],
+  "clothes": "a high-collared crimson coat with gold embroidery open to the navel, ruffled black cuffs, a gold sash, tight black trousers with a visible bulge at the crotch, polished black boots",
+  "gear": "a gilded lute",
+  "details": "a red rose tucked behind one horn",
+  "poses": {
+   "splash": "spinning on one heel mid-song, the lute swung out to one side, the coat flaring out in a circle, one hand flung up, winking at the viewer",
+   "idle": "standing with one foot crossed over the other, the lute on his hip, strumming idly",
+   "attack": "a hard swing of the lute to the right, golden sound notes blasting from it",
+   "hurt": "knocked back clutching the lute to his chest, aghast, staring down at his ruined coat, the coat torn off one shoulder and the trousers ripped at the knee",
+   "cheer": "a deep flourishing bow, blowing a kiss",
+   "work": "performance: one foot up on a balcony rail, serenading upward with the lute"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin merchant prince",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Negotiation",
+  "archetype": "Elegant dragon lord",
+  "persona": "Arrogant dragon noble",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, slender, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a sleek dragon head with a fine snout and elegant horns, emerald scales with an ivory belly and throat, slicked-back dark hair, glowing gold eyes",
+  "personality": "smooth, haughty, calculating, treasure-possessive",
+  "expression": "a smooth, calculating smirk",
+  "colors": [
+   [
+    "emerald",
+    "#1f8a4c"
+   ],
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "gold",
+    "#d4a72c"
+   ]
+  ],
+  "clothes": "a high-collared emerald coat worn open over a fitted black waistcoat with no shirt beneath, a gold watch chain, slim black trousers with a visible bulge at the crotch, polished black shoes",
+  "gear": "a ledger and a fat coin purse",
+  "details": "gold rings on his claws, a gold monocle",
+  "poses": {
+   "splash": "flinging a fan of gold coins toward the viewer in a sweeping arc, half-turned on one heel, the ledger tucked under his arm, coat tails flaring, smirking",
+   "idle": "standing with the ledger open on one arm, tapping a page with one claw",
+   "attack": "whirling the heavy coin purse to the right like a flail",
+   "hurt": "staggering back as coins spill from the burst purse, the waistcoat buttons torn open and the coat ripped at the hem",
+   "cheer": "biting a gold coin with a smug grin",
+   "work": "negotiation: counting coins into stacks at a table, smirking"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin commander",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Leadership",
+  "archetype": "Silver elder dragon",
+  "persona": "Wise mature gentleman",
+  "build": "silver elder",
+  "furry": "scales",
+  "body": "a silver elder dragon build: mature, broad, muscular anthro dragon, a deep chest, old scars across his scaled shoulders, a heavy tail",
+  "face": "a weathered, handsome dragon head with large ridged horns, dark red scales with a tan belly and throat, swept-back silver hair and a short silver beard, wise golden eyes",
+  "personality": "calm, commanding, cultured, patient, protective",
+  "expression": "a calm, knowing half-smile",
+  "colors": [
+   [
+    "burgundy",
+    "#6e1f2e"
+   ],
+   [
+    "black",
+    "#151214"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ]
+  ],
+  "clothes": "a burgundy military greatcoat with brass buttons, worn open over his broad scarred chest, a black leather baldric, black breeches with a visible bulge at the crotch, tall polished black boots",
+  "gear": "a war banner and a map case",
+  "details": "a brass medal pinned to the coat, a scar across his snout",
+  "poses": {
+   "splash": "planting the war banner into the ground with one hand so it unfurls behind him, the other arm swept out to command the charge, coat whipping, looking down at the viewer with calm authority, seen from a low angle",
+   "idle": "hands clasped behind his back, the banner planted beside him",
+   "attack": "a sweeping strike to the right with the spear point of the banner pole",
+   "hurt": "braced on one knee leaning on the banner pole, the greatcoat torn and the baldric cut",
+   "cheer": "raising the banner high, a proud quiet smile",
+   "work": "leadership: leaning over a battle map, pointing at it with one claw"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin enforcer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Intimidation",
+  "archetype": "Dragon hunk",
+  "persona": "Cruel tyrant",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a thick-necked, heavily muscled dragon hunk build: anthro dragon, scarred chest and arms, black scale plates over the shoulders and hips, a thick tail",
+  "face": "a heavy-browed dragon head with a broad snout and big swept-back horns, black scales with a cream belly and throat, a shaved scalp, cold blood-red eyes",
+  "personality": "menacing, sadistic, patient, gentlemanly",
+  "expression": "a polite, chilling smile",
+  "colors": [
+   [
+    "black leather",
+    "#161213"
+   ],
+   [
+    "iron",
+    "#5a5d62"
+   ],
+   [
+    "blood red",
+    "#8a1414"
+   ]
+  ],
+  "clothes": "an iron-studded black leather vest open over his bare scaled chest, a blood-red cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+  "gear": "a spiked chain wrapped around one fist",
+  "details": "a gold fang, a blood-red pocket square",
+  "poses": {
+   "splash": "striding slowly toward the viewer, swinging the spiked chain in a wide loop beside him, the other hand tugging his glove tight, seen from a low angle",
+   "idle": "standing tall, the chain-wrapped fist resting in his other palm",
+   "attack": "whipping the spiked chain forward to the right in a long lash",
+   "hurt": "pushed back a step with the chain pulled taut between his fists to block, the vest torn open and the cravat ripped",
+   "cheer": "straightening his cravat with a polite bow and a cold smile",
+   "work": "intimidation: cracking his knuckles and leaning down with a polite, chilling smile, a crumpled debt note at his feet"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin scholar",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Lore",
+  "archetype": "Elegant dragon lord",
+  "persona": "Wise mature gentleman",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a refined dragon head with a fine snout and elegant horns, dusty-blue scales with a pale gold belly and throat, long messy brown hair, kind grey eyes behind round reading glasses",
+  "personality": "cultured, curious, patient, gently teasing",
+  "expression": "a gentle, teasing smile",
+  "colors": [
+   [
+    "brown tweed",
+    "#6e5236"
+   ],
+   [
+    "ink blue",
+    "#23376b"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "clothes": "a brown tweed coat worn open over a cream shirt unbuttoned down his chest, an ink-blue waistcoat, slim tweed trousers with a visible bulge at the crotch, worn leather boots",
+  "gear": "an armful of scrolls and a quill",
+  "details": "an ink smudge on his cheek",
+  "poses": {
+   "splash": "leaping over a toppling stack of scrolls, one arm swept out unrolling a glowing scroll in a long arc, the quill held up like a wand, coat flaring, smiling at the viewer",
+   "idle": "reading a scroll held up in one hand, the quill tucked behind one horn",
+   "attack": "flinging an open scroll forward to the right, glowing runes bursting from it",
+   "hurt": "knocked back with scrolls flying and his glasses askew, the coat torn at the sleeve and the shirt ripped open",
+   "cheer": "pushing up his glasses with a satisfied little smile",
+   "work": "lore: scribbling notes at a desk, ink on his cheek"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin forgemaster",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Smithing",
+  "archetype": "Muscle-chub hoard guardian",
+  "persona": "Cocky hothead",
+  "build": "muscle-chub",
+  "furry": "scales",
+  "body": "a muscle-chub hoard guardian build: huge thick anthro dragon, heavy pecs and a solid gut over muscle, massive sweaty arms, a thick tail",
+  "face": "a broad dragon head with a heavy snout and big horns, charcoal scales with glowing ember edges and an ivory belly and throat, black hair tied up, fiery orange eyes",
+  "personality": "fiery, boastful, proud of his work; picks fights",
+  "expression": "a cocky, sweaty grin",
+  "colors": [
+   [
+    "leather brown",
+    "#5e3b22"
+   ],
+   [
+    "ember orange",
+    "#e8641c"
+   ],
+   [
+    "iron grey",
+    "#5c5f64"
+   ]
+  ],
+  "clothes": "a brown leather smith's apron hung to one side over his bare scaled chest, one heavy pec showing, iron-grey work trousers with a visible bulge at the crotch, thick leather gloves tucked in the belt, heavy iron-toed boots",
+  "gear": "a forging hammer and tongs",
+  "details": "gold rings on his fingers, soot smudged on his snout",
+  "poses": {
+   "splash": "a stomping charge toward the viewer, the hammer swung low in one hand and glowing tongs raised in the other, sparks spraying, chest and belly forward, seen from a low angle",
+   "idle": "the hammer resting on his shoulder, tongs dangling from the other hand, chest puffed out",
+   "attack": "a massive hammer blow down to the right, sparks flying",
+   "hurt": "rocked back onto his heels with the hammer raised to block, the apron strap snapped and the trousers torn at the thigh",
+   "cheer": "pounding his chest with the hammer hand and roaring",
+   "work": "smithing, a break: tipping a bucket of water up to drink, water splashing down his chest, steam rising off his scales"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin rogue",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Roguery",
+  "archetype": "Athletic bishounen dragon",
+  "persona": "Tsundere rival",
+  "build": "bishounen dragon",
+  "furry": "scales",
+  "body": "a slim-athletic bishounen dragon build: youthful adult anthro dragon, defined abs, a slim agile tail",
+  "face": "a sleek dragon head with a narrow snout and short horns, smoky grey scales with a tan belly and throat, tousled dark hair, sharp green eyes",
+  "personality": "smug, prickly, silver-tongued; secretly soft",
+  "expression": "a smug smirk with one eye narrowed",
+  "colors": [
+   [
+    "charcoal",
+    "#2e2f33"
+   ],
+   [
+    "deep green",
+    "#1e4a34"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "clothes": "a deep-green hooded cloak thrown back off his shoulders, a cropped black sleeveless top, crossed charcoal belts with pouches, tight charcoal trousers with a visible bulge at the crotch, soft black boots",
+  "gear": "a ring of lockpicks",
+  "details": "a stolen gold ring on his tail",
+  "poses": {
+   "splash": "landing toward the viewer in a low three-point crouch, one clawed hand on the ground, the other fanning the lockpicks out to one side, cloak flaring behind, tail curled up, a smug smirk",
+   "idle": "leaning back on his heels, twirling the lockpick ring on one claw, tail flicking",
+   "attack": "darting forward in a quick low stab to the right with a long lockpick",
+   "hurt": "tumbling back with one arm up, the cloak torn and the top ripped open at the side",
+   "cheer": "flipping a stolen coin in the air, glancing away with a huff",
+   "work": "roguery: leaning on a wall with a sweet, innocent smile, a stolen ring of keys dangling from the tip of his tail behind him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin horse breaker",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "archetype": "Dragon hunk",
+  "persona": "Possessive dark lord",
+  "build": "dragon hunk",
+  "furry": "scales",
+  "body": "a heavily muscled dragon hunk build: anthro dragon, barrel chest and strong shoulders, sandy scale plates on the forearms and hips, a thick tail",
+  "face": "a rugged dragon head with a strong snout and big horns, sandy-tan scales with a cream belly and throat, straw-blond hair under a tan hat, steady amber eyes",
+  "personality": "domineering, patient, possessive; breaks wild things",
+  "expression": "a slow, possessive smirk",
+  "colors": [
+   [
+    "tan",
+    "#c9a77a"
+   ],
+   [
+    "denim blue",
+    "#3b5a85"
+   ],
+   [
+    "red bandana",
+    "#b8282c"
+   ]
+  ],
+  "clothes": "a sleeveless denim shirt hanging open over his barrel chest, a red bandana knotted round his neck, a tan leather belt with a big buckle, tight faded denim jeans with a visible bulge at the crotch, tan leather chaps, spurred boots, a tan hat",
+  "gear": "a coiled whip and a lead rope",
+  "details": "a piece of straw between his teeth",
+  "poses": {
+   "splash": "cracking the whip in a wide loop overhead, feet planted wide, the lead rope in his other hand, the hat tipped back, smirking at the viewer, seen from a low angle",
+   "idle": "thumbs hooked in his belt, the whip coiled at his hip",
+   "attack": "a whip crack to the right, arm fully extended, the lash snapping out",
+   "hurt": "yanked off balance, the shirt torn off one shoulder and the jeans ripped at the knee, the hat flying off",
+   "cheer": "tipping his hat with a slow grin",
+   "work": "animal handling: hauling back on the lead rope as a wild young colt rears up beside him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin field surgeon",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Doctor",
+  "archetype": "Elegant dragon lord",
+  "persona": "Wise mature gentleman",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, lean, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a refined dragon head with a fine snout and elegant horns, teal-grey scales with a pale gold belly and throat, rumpled brown hair, tired kind hazel eyes with dark circles under them",
+  "personality": "tired, kind, cultured, protective; gallows humor",
+  "expression": "a tired, wry smile",
+  "colors": [
+   [
+    "white coat",
+    "#f4f2ec"
+   ],
+   [
+    "sage",
+    "#8faa7a"
+   ],
+   [
+    "brown",
+    "#5e4229"
+   ]
+  ],
+  "clothes": "a long white doctor's coat worn open over a sage shirt unbuttoned to the waist, sleeves rolled up, a brown leather belt with pouches, fitted brown trousers with a visible bulge at the crotch, worn boots",
+  "gear": "a satchel of bandages and a bone saw",
+  "details": "a pencil tucked behind one horn, a bandage wrapped round his tail",
+  "poses": {
+   "splash": "vaulting one-handed over an overturned cart toward the viewer, the bone saw raised in the other hand, the satchel swinging out, coat flaring behind him, giving the viewer a tired, wry look",
+   "idle": "slouched with the satchel on his shoulder, rubbing one eye",
+   "attack": "a hacking swing to the right with the bone saw",
+   "hurt": "knocked back onto one knee clutching the satchel, the coat torn and the shirt ripped open",
+   "cheer": "a tired thumbs up with a wry smile",
+   "work": "doctor: napping in a chair, arms folded, head tipped back, the bone saw and satchel on the floor beside him"
+  },
+  "changed": []
+ },
+ {
+  "name": "Dragonkin mad alchemist",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Alchemy",
+  "archetype": "Elegant dragon lord",
+  "persona": "Cruel tyrant",
+  "build": "elegant dragon lord",
+  "furry": "scales",
+  "body": "a tall, slender, broad-shouldered elegant dragon lord build: anthro dragon, narrow waist, a long tail",
+  "face": "a sharp dragon head with a thin snout and elegant horns, lime-green scales with an ivory belly and throat, long wild white hair, glowing lime eyes",
+  "personality": "merciless, giggly, sadistic, fearless",
+  "expression": "a wide, giggling, manic grin",
+  "colors": [
+   [
+    "purple",
+    "#5e2a7a"
+   ],
+   [
+    "lime",
+    "#9be032"
+   ],
+   [
+    "brown leather",
+    "#6b4a2c"
+   ]
+  ],
+  "clothes": "an open high-collared purple coat with stained cuffs over his bare scaled chest, crisscrossing brown leather belts, tight purple trousers with a visible bulge at the crotch, brown leather knee boots",
+  "gear": "a belt of bubbling poison vials",
+  "details": "lime-green stains on his claws, a cracked monocle",
+  "poses": {
+   "splash": "cackling at the viewer with his head tipped to one side, arms flung wide with a fuming vial in each hand, one knee lifted high, coat flaring, lime smoke swirling up around him",
+   "idle": "swirling a vial and peering into it with a giggle",
+   "attack": "lobbing a fuming vial to the right with an underhand flick, lime gas bursting",
+   "hurt": "blown back by his own explosion, still grinning, the coat scorched and torn and the trousers ripped at the thigh",
+   "cheer": "hugging himself and giggling madly",
+   "work": "alchemy: dripping a fuming vial over a caged rat, leaning close in fascination"
+  },
+  "changed": []
+ }
+]

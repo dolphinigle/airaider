@@ -13,7 +13,7 @@ const data = specs.map(s => ({
   name: s.name, race: s.race, gender: s.gender, skill: s.skill, archetype: s.archetype || '', persona: s.persona || '', build: s.build || '',
   kind: s.foe ? 'foe' : BATTLE.includes(s.skill) ? 'battle' : 'work',
   body: s.body, face: s.face, personality: s.personality, expression: s.expression, colors: s.colors || [], clothes: s.clothes, gear: s.gear, details: s.details, poses: s.poses || {},
-  prompt: sheet({ who: subject(s), furry: s.furry, ...s.poses }),
+  prompt: sheet({ who: subject(s), furry: s.furry, foe: s.foe, ...s.poses }),
 }));
 const races = [...new Set(data.map(d => d.race))];
 const html = `<title>Unit Art Specs</title>

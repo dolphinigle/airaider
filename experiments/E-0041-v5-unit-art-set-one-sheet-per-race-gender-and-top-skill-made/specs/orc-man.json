@@ -1,0 +1,1242 @@
+[
+ {
+  "name": "Orc warlord",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Two-handed",
+  "archetype": "Bara powerhouse",
+  "persona": "Domineering warlord",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: towering and massively built, huge rounded pecs, tree-trunk arms, a thick neck, a broad back tapering to a solid waist",
+  "face": "a black topknot with shaved sides, deep forest-green skin, a heavy brow over narrowed amber eyes, long lower tusks, a strong square jaw with dark stubble",
+  "personality": "commanding, possessive, loud-voiced, takes what he wants",
+  "expression": "a domineering sneer, chin raised, looking down his nose",
+  "colors": [
+   [
+    "rust red",
+    "#a8432a"
+   ],
+   [
+    "iron grey",
+    "#6b6f75"
+   ],
+   [
+    "bone white",
+    "#e8e0cc"
+   ]
+  ],
+  "clothes": "a rust-red leather harness across his bare chest holding a single spiked iron-grey pauldron, a rust-red waist wrap trimmed with bone-white fur over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+  "gear": "a huge cleaver-bladed great-falchion",
+  "details": "a bone ring through his topknot, rust-red war paint streaked under his eyes",
+  "poses": {
+   "splash": "a wide, planted power stance mid-swing, torso twisted as the great-falchion sweeps level across his body in both hands, the harness straining over his pecs, glaring down at the viewer, seen from a low angle",
+   "idle": "a wide stance, the great-falchion resting flat across his shoulders behind his neck, both wrists hooked over it",
+   "attack": "a brutal two-handed overhead chop bringing the falchion down to the right, one foot stamped forward",
+   "hurt": "driven back a step, the falchion blade raised flat to catch the blow, teeth bared, the harness snapped off one shoulder and the pants torn at the thigh",
+   "cheer": "the falchion thrust skyward in one fist, the other arm flexed, bellowing in triumph",
+   "work": "intimidation: arms crossed over his chest, the falchion planted point-down beside him, glaring down over his folded arms"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc halberd marshal",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Polearm",
+  "archetype": "Bara powerhouse",
+  "persona": "Domineering warlord",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: tall and hugely muscled, wide shoulders and thick pecs, corded forearms, a solid waist",
+  "face": "long black hair in a thick braid strung with turquoise beads, olive skin, calm heavy-lidded dark eyes, a square jaw, bronze-capped tusks",
+  "personality": "domineering, calm, patient, expects obedience",
+  "expression": "a calm, cool look of total command, the faint smirk of a man who expects obedience",
+  "colors": [
+   [
+    "ochre yellow",
+    "#c8962e"
+   ],
+   [
+    "dark brown",
+    "#4a3222"
+   ],
+   [
+    "turquoise beads",
+    "#2fb3a6"
+   ]
+  ],
+  "clothes": "an open sleeveless ochre-yellow longcoat with dark brown leather trim hanging off his bare chest, strings of turquoise beads across his pecs, a wide dark brown belt, tight dark brown leather pants with a visible bulge at the crotch, wrapped shin guards and boots",
+  "gear": "a long halberd",
+  "details": "bronze bands around his biceps, a turquoise stud in one ear",
+  "poses": {
+   "splash": "advancing toward the viewer in a long, unhurried stride, the halberd leveled low across his body in both hands, the coat flaring open behind him, seen from a low angle",
+   "idle": "standing tall, the halberd planted upright beside him in one hand, the other thumb hooked in his belt",
+   "attack": "a long sweeping halberd hook down and to the right, both arms extended along the shaft",
+   "hurt": "leaning back from the blow, the halberd shaft raised crosswise to block, jaw clenched, the coat torn off one shoulder and the pants ripped at the knee",
+   "cheer": "the halberd raised high overhead in one hand, a slow, satisfied smirk",
+   "work": "leadership: planting the halberd hard into the ground with one hand, the other arm thrust forward to order a charge, mouth open in a command"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc shield guardian",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Weapon and Shield",
+  "archetype": "Bara powerhouse",
+  "persona": "Stoic honorable warrior",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: a broad-chested wall of muscle, massive pecs and shoulders, thick arms, a solid waist",
+  "face": "short-cropped dark hair, jade-green skin, steady deep-brown eyes, a strong square jaw, short tusks",
+  "personality": "quiet, principled, duty-bound, overprotective",
+  "expression": "a steady, serious stare, lips pressed in a firm line",
+  "colors": [
+   [
+    "forest green",
+    "#2f5a3a"
+   ],
+   [
+    "bronze",
+    "#a8742f"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "clothes": "a sleeveless bronze scale-mail vest left open over his chest, a cream sash at the waist, bronze bracers and greaves, fitted forest-green leather pants with a visible bulge at the crotch, forest-green boots",
+  "gear": "a spiked morningstar and a bronze-bossed round shield",
+  "details": "an oath knot of cream cord tied round his wrist, a notch cut in one tusk",
+  "poses": {
+   "splash": "braced in a deep wide stance, the round shield thrust out to one side, the morningstar cocked high over his other shoulder, chest open, looking hard at the viewer",
+   "idle": "a planted guard, the shield held forward toward the right, the morningstar hanging low at his side",
+   "attack": "a crashing overhead morningstar swing down to the right past the edge of his shield",
+   "hurt": "dropped to one knee behind his shield as it takes the blow, grimacing, the vest straps broken and the pants torn at the thigh",
+   "cheer": "the shield lowered and the morningstar raised, a short solemn nod with the faintest smile",
+   "work": "leadership: standing over a map spread on a crate, silently pointing out a route with one thick finger, the shield leaning against his leg"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc axe brawler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Dual Wield",
+  "archetype": "Athletic V-taper warrior",
+  "persona": "Brawling bad boy",
+  "build": "V-taper",
+  "furry": false,
+  "body": "an athletic V-taper build: tall and lean-muscled, a sharp V-taper from broad shoulders to a narrow waist, cut abs",
+  "face": "a long white mohawk braided down his back, ash-grey skin, sharp gold eyes, a handsome angular face, tusks, a pierced eyebrow",
+  "personality": "cocky, flirty, smirking, rule-breaking",
+  "expression": "a cocky, flirty smirk, one eyebrow raised",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2f"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+  "gear": "twin hand axes",
+  "details": "brass rings in both ears, a tattoo of crossed axes on one forearm",
+  "poses": {
+   "splash": "mid-spin in the air with one knee drawn up, both axes flung wide, the white mohawk braid whipping around, smirking at the viewer",
+   "idle": "a loose slouch with his weight on one hip, one axe on his shoulder, the other spinning by its handle",
+   "attack": "a crossing double chop, both axes slashing down to the right in an X, body twisted",
+   "hurt": "knocked back on his heels, both axes crossed in front of his chest to block, the vest ripped off one shoulder and the pants torn at the thigh",
+   "cheer": "both axes tossed spinning up into the air, tongue out, a cocky wink",
+   "work": "roguery: sitting on an upturned crate dealing cards onto a barrel, a spare card sliding out of his bracer, smirking"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc gentleman duelist",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Single Weapon",
+  "archetype": "Athletic V-taper warrior",
+  "persona": "Stoic honorable warrior",
+  "build": "V-taper",
+  "furry": false,
+  "body": "an athletic V-taper build: tall and lean, defined pecs and abs, a narrow waist",
+  "face": "a long dark grey braid over one shoulder, sage-green skin, cool grey eyes, a handsome sharp-jawed face, small tusks",
+  "personality": "quiet, principled, proud, secretly fussy",
+  "expression": "a composed, serious look, one brow slightly raised in disapproval",
+  "colors": [
+   [
+    "charcoal",
+    "#36383d"
+   ],
+   [
+    "wine red",
+    "#7a1f2b"
+   ],
+   [
+    "gold buttons",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a tailored charcoal tailcoat with gold buttons worn open over a bare chest, a wine-red silk cravat at his throat, white gloves, slim charcoal trousers with a visible bulge at the crotch, polished black boots",
+  "gear": "a sword-cane",
+  "details": "a gold pocket-watch chain at his hip, a wine-red silk ribbon tying his braid",
+  "poses": {
+   "splash": "a deep fencing lunge toward the viewer, the thin blade extended on a diagonal, the cane sheath held back in his other hand, the tailcoat flaring behind him",
+   "idle": "standing upright in a duelist's stance, the blade point-down at his side, the other hand behind his back",
+   "attack": "a long straight fencing thrust to the right, the rear arm raised for balance",
+   "hurt": "leaning back from the blow with the blade raised to parry, the tailcoat torn at the sleeve and the trousers slit at the thigh, mildly annoyed",
+   "cheer": "a crisp duelist's salute, blade raised before his face, a faint proud smile",
+   "work": "tailoring: sitting on a crate with the tailcoat off and across his knee, sewing a gold button back on, a needle held in his teeth"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc fist monk",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unarmed",
+  "archetype": "Bara powerhouse",
+  "persona": "Gentle giant",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: enormous pecs and shoulders, huge arms, a thick neck, a solid waist",
+  "face": "a shaved head and a short dark beard, olive-brown skin, kind warm brown eyes, tusks, a crooked, once-broken nose",
+  "personality": "gentle, humble, disciplined, fiercely protective",
+  "expression": "a calm, kind look, a small reassuring smile",
+  "colors": [
+   [
+    "white wraps",
+    "#f2efe8"
+   ],
+   [
+    "crimson sash",
+    "#b0222f"
+   ],
+   [
+    "tan",
+    "#c9a77c"
+   ]
+  ],
+  "clothes": "shirtless, a long crimson sash tied at the waist with its ends hanging, snug tan fighting trousers with a visible bulge at the crotch, the shins bound in white wraps, barefoot",
+  "gear": "bare fists in taped wraps",
+  "details": "a string of wooden prayer beads around his neck, a faded crimson tattoo on one shoulder",
+  "poses": {
+   "splash": "a deep, wide horse stance, one taped fist punched straight toward the viewer in big foreshortening beside his face, the other drawn back at his hip, sash ends flying",
+   "idle": "a relaxed fighting stance, fists loosely raised, weight on the back foot",
+   "attack": "a huge straight punch to the right, shoulder and hip turned fully into it",
+   "hurt": "forearms raised together to block, knocked back a step, the sash torn and the trousers ripped at one knee",
+   "cheer": "pressing one fist into his open palm in a polite bow, smiling warmly",
+   "work": "athletics, a break: head tipped back, chugging from a water skin, sweat running down his chest"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc longbow ranger",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Shooting",
+  "archetype": "Athletic V-taper warrior",
+  "persona": "Stoic honorable warrior",
+  "build": "V-taper",
+  "furry": false,
+  "body": "an athletic V-taper build: tall and broad-backed with a sharp V-taper, defined abs",
+  "face": "long dark braids tied back, moss-green skin, sharp hazel eyes, a handsome angular face, tusks",
+  "personality": "quiet, broody, principled, unexpectedly funny",
+  "expression": "a broody, focused squint, a faint lopsided smirk",
+  "colors": [
+   [
+    "olive drab",
+    "#5b5e3a"
+   ],
+   [
+    "tan suede",
+    "#b89a72"
+   ],
+   [
+    "feather white",
+    "#f1efe9"
+   ]
+  ],
+  "clothes": "a sleeveless olive-drab hooded jerkin laced loosely open over his chest, a tan suede bracer and shoulder guard, a quiver strap across his chest, fitted tan suede leggings with a visible bulge at the crotch, soft knee-high boots",
+  "gear": "a tall horn longbow",
+  "details": "white feathers tied into his braids, a thin scar through one eyebrow",
+  "poses": {
+   "splash": "kneeling on one knee at full draw, the longbow canted on a diagonal, torso twisted, aiming just past the viewer with his face clear beside the string",
+   "idle": "standing loosely, the longbow held low at his side, an arrow nocked but undrawn",
+   "attack": "full draw toward the right, the string pulled back to his jaw, back muscles tensed",
+   "hurt": "spun half around by the blow, the bow raised to shield his face, the jerkin torn open at the side and the leggings ripped at the thigh",
+   "cheer": "the bow raised high in one hand, a deadpan wink",
+   "work": "survival: crouched by a small fire, skinning a rabbit with a knife, unbothered"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc axe slinger",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Throwing",
+  "archetype": "Bara powerhouse",
+  "persona": "Brawling bad boy",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: a dense slab of muscle, huge pecs and arms, a thick neck, a wide back",
+  "face": "a tall red mohawk, khaki-green skin, wild yellow eyes, tusks, a gold nose ring",
+  "personality": "cocky, show-off, restless, picks fights for fun",
+  "expression": "a wide, cocky, tusk-baring grin, eyes daring the viewer",
+  "colors": [
+   [
+    "bright yellow",
+    "#f2c419"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "red",
+    "#d12a2a"
+   ]
+  ],
+  "clothes": "a sleeveless black leather jacket with bright yellow stripes hanging open over his bare chest, a red bandana tied round one arm, tight black leather pants with a visible bulge at the crotch, heavy black boots with yellow laces",
+  "gear": "a bandolier of throwing axes",
+  "details": "red tattooed knuckles, a yellow-painted axe tally on his jacket",
+  "poses": {
+   "splash": "a pitcher's wind-up toward the viewer, one knee raised high, a throwing axe cocked back behind his head, the other arm pointing forward, grinning",
+   "idle": "bouncing on his toes, flipping a throwing axe end over end in one hand",
+   "attack": "a whipping overhand throw to the right, the axe leaving his hand, body following through",
+   "hurt": "knocked staggering back, arms raised, the jacket torn off one shoulder and the pants ripped at both knees, still grinning through a wince",
+   "cheer": "pounding his chest with both fists, roaring with laughter",
+   "work": "doctor: holding up a freshly yanked tooth in a pair of pliers, one boot up on a stool, smirking at it"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc fire reveler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Fire Magic",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Boisterous party bro",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a barrel chest and heavy pecs over a round gut, huge arms, a thick neck",
+  "face": "a bushy ginger beard and ginger hair tied up in a knot, dark olive skin, twinkling orange eyes, tusks",
+  "personality": "loud, hearty, laughing, shameless flirt",
+  "expression": "a huge, hearty laugh, one eye winking",
+  "colors": [
+   [
+    "ember orange",
+    "#e8641c"
+   ],
+   [
+    "soot black",
+    "#1d1b1a"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "clothes": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a visible bulge at the crotch, brass-capped boots",
+  "gear": "a brass brazier staff with live coals",
+  "details": "small brass rings braided into his beard, old scorch marks on his forearms",
+  "poses": {
+   "splash": "a wide planted stance with his belly out, a fireball held up on one palm, the brazier staff swung out on the other side trailing a ring of flame around him, laughing at the viewer",
+   "idle": "standing with his belly out, the brazier staff on his shoulder, a little flame dancing on one fingertip",
+   "attack": "thrusting the brazier staff forward to the right, a gout of flame roaring out of it",
+   "hurt": "flinching back with one arm over his face, the robe torn off one shoulder and the pants ripped at the thigh",
+   "cheer": "both arms up with a fireball in each fist, belly-laughing",
+   "work": "cooking: grilling a row of meat skewers over the flame on his fingertip, licking his lips"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc frost tyrant",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Frost Magic",
+  "archetype": "Grizzled orc daddy",
+  "persona": "Domineering warlord",
+  "build": "grizzled daddy",
+  "furry": false,
+  "body": "a grizzled orc daddy build: mature, broad and thick, a frost-scarred chest, heavy forearms",
+  "face": "long white braids and a long white beard, pale grey-green skin, icy pale-blue eyes, a frost scar across one cheek, a chipped tusk",
+  "personality": "commanding, cold, possessive, precise",
+  "expression": "a cold, superior stare, lip curled in contempt",
+  "colors": [
+   [
+    "glacier blue",
+    "#6fb8d9"
+   ],
+   [
+    "white",
+    "#f4f7fa"
+   ],
+   [
+    "slate grey",
+    "#59636e"
+   ]
+  ],
+  "clothes": "a heavy white fur mantle over his bare broad shoulders and chest, a glacier-blue sash, slate-grey ice-plated bracers, fitted slate-grey leather pants with a visible bulge at the crotch, frost-rimed boots",
+  "gear": "a rune-carved bone staff crusted with ice",
+  "details": "glacier-blue rune tattoos glowing faintly on his chest, frost crystals in his beard",
+  "poses": {
+   "splash": "standing high on a jagged shard of ice he has raised, the staff driven down into it, frost spiraling up around him and the mantle blowing, looking down at the viewer with cold eyes",
+   "idle": "standing upright, the staff planted, one hand resting on top, the mantle hanging heavy",
+   "attack": "sweeping the staff to the right, a wave of jagged ice spikes erupting along the ground",
+   "hurt": "braced behind a hastily raised ice wall as it cracks, scowling, the mantle torn off one shoulder and the pants ripped at the thigh",
+   "cheer": "a slow, cold smile, one hand raised as snow swirls around him",
+   "work": "intimidation: seated at a table, staring hard at a goblet as frost creeps over it under his gaze"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc storm warlord",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Lightning Magic",
+  "archetype": "Bara powerhouse",
+  "persona": "Domineering warlord",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: massive and broad, huge pecs and arms, a thick neck",
+  "face": "spiky bleached hair standing up with static, teal-grey skin, electric yellow eyes under a heavy brow, tusks",
+  "personality": "commanding, fiery, impatient, takes what he wants",
+  "expression": "a fierce, impatient snarl, teeth bared",
+  "colors": [
+   [
+    "electric yellow",
+    "#f4e12a"
+   ],
+   [
+    "steel blue",
+    "#3d5f88"
+   ],
+   [
+    "black",
+    "#121216"
+   ]
+  ],
+  "clothes": "a black leather harness with steel-blue fittings crossing his bare chest, a short black storm cloak lined in electric yellow, steel-blue arm guards, tight black leather pants with a visible bulge at the crotch, steel-capped boots",
+  "gear": "a copper-coil rod crackling with sparks",
+  "details": "branching lightning scars down one arm, copper rings in his ears",
+  "poses": {
+   "splash": "leaping up off the ground, the copper rod raised to the sky as lightning arcs down into it, knees bent, cloak snapping, shouting down at the viewer",
+   "idle": "a wide, impatient stance, the rod held across his shoulders, sparks crawling over his arms",
+   "attack": "thrusting the rod forward to the right, a jagged lightning bolt lancing out",
+   "hurt": "thrown back with sparks bursting off him, one arm raised to shield his face, the cloak torn and the pants ripped at the thigh",
+   "cheer": "both fists clenched and raised, lightning crackling between them, a roaring laugh",
+   "work": "animal handling: hauling down on the reins of a rearing stallion, his hair frizzed out with static, teeth gritted"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc high priest",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Holy Magic",
+  "archetype": "Bara powerhouse",
+  "persona": "Domineering warlord",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: statuesque and huge, massive rounded pecs, broad shoulders, thick arms",
+  "face": "golden-blond hair swept back to his shoulders, light jade skin, warm gold eyes, a square jaw, gilded tusks",
+  "personality": "commanding, devout, possessive, gently teasing",
+  "expression": "a serene, gently teasing smile, eyes half-lidded",
+  "colors": [
+   [
+    "white",
+    "#f6f4ee"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "royal purple",
+    "#5b2c83"
+   ]
+  ],
+  "clothes": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers with a visible bulge at the crotch, gold-laced sandals",
+  "gear": "a holy censer on a chain",
+  "details": "a gold sun pendant on his chest, gold leaf on his tusks",
+  "poses": {
+   "splash": "floating a hand above the ground, one leg bent, swinging the censer in a wide arc so incense smoke and golden light trail around him, his other hand stretched toward the viewer in blessing",
+   "idle": "standing serenely, the censer swaying from one hand, the other hand resting on his chest",
+   "attack": "swinging the censer to the right on its chain, a burst of golden light at its end",
+   "hurt": "rocked back behind a cracking golden barrier, one hand raised, the vestments torn off one shoulder and the trousers slit at the thigh, frowning in pain",
+   "cheer": "arms open wide, head tipped back, golden light pouring down on him, smiling",
+   "work": "leadership: standing on a low stone step, one hand raised in blessing toward the right, chin lifted, the censer swaying"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc dark sorcerer",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Dark Magic",
+  "archetype": "Bara powerhouse",
+  "persona": "Cruel conqueror villain",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: hulking and heavily muscled, huge pecs, a thick neck and arms",
+  "face": "long straight black hair, charcoal-green skin, glowing violet eyes, a sharp heavy brow, black-lacquered tusks",
+  "personality": "ruthless, sadistic, softly spoken, menacingly charismatic",
+  "expression": "a soft, sadistic smile, eyes narrowed with menace",
+  "colors": [
+   [
+    "charcoal",
+    "#2b2a2e"
+   ],
+   [
+    "blood red",
+    "#8a1520"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "clothes": "a long high-collared charcoal greatcoat worn open on his bare chest, bone-plated shoulder guards, a blood-red sash, tight charcoal leather pants with a visible bulge at the crotch, black boots",
+  "gear": "a black grimoire chained to his belt, its pages fluttering with a faint violet glow",
+  "details": "black-painted fingernails, violet sigils glowing on his palms",
+  "poses": {
+   "splash": "walking slowly toward the viewer with his head tilted, one hand reaching out with violet shadow flames curling between his fingers, the grimoire floating open beside him on its chain, the coat sweeping behind",
+   "idle": "standing at ease, the grimoire hovering open beside him, idly turning a page with one finger",
+   "attack": "one hand flung out to the right, a torrent of black-violet shadow lashing out, the grimoire pages flaring",
+   "hurt": "staggered back behind a shield of shadow from the grimoire, the coat torn from one shoulder and the pants ripped at the thigh, his smile gone cold",
+   "cheer": "a slow, sinister laugh with his head tipped back, one hand pressed to his chest",
+   "work": "alchemy: holding a vial of something black and writhing up to the moonlight, studying it with a soft smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc boar rider",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Animal Companion",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Gentle giant",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a huge hairy barrel chest over a solid round gut, massive arms and thighs",
+  "face": "a wild brown mane and a thick brown beard, mossy olive skin, sleepy half-closed green eyes, small tusks",
+  "personality": "easygoing, sleepy, warm, fiercely protective",
+  "expression": "a sleepy, warm, lopsided smile",
+  "colors": [
+   [
+    "leaf green",
+    "#5f9a3c"
+   ],
+   [
+    "brown fur",
+    "#7a5434"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "clothes": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a visible bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+  "gear": "a braided rope lead tied to his giant tusked boar companion",
+  "details": "small bone beads in his beard, a leaf tucked behind one ear",
+  "poses": {
+   "splash": "riding the giant boar as it charges toward the viewer, one hand gripping its bristly mane, the other arm swung out wide, leaning forward with a sleepy grin",
+   "idle": "standing beside the boar, scratching behind its ear with one big hand, yawning",
+   "attack": "pointing ahead to the right as the boar charges past him tusks-first",
+   "hurt": "shielding the boar with his own body, knocked to one knee, the shawl torn away and the breeches ripped at the thigh",
+   "cheer": "hugging the boar's head in both arms, laughing softly",
+   "work": "nature: napping in a bed of moss, his head pillowed on the sleeping boar's flank, one arm behind his head"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc garden druid",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Nature",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Gentle giant",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a thick soft layer over strong muscle, heavy pecs and a round belly, big forearms",
+  "face": "a grey-streaked brown ponytail and a short trimmed beard, sage skin, kind crinkling brown eyes, small tusks",
+  "personality": "kindly, chatty, absent-minded, soft-hearted",
+  "expression": "a friendly smile, caught mid-chatter",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "earth brown",
+    "#6b4a2c"
+   ],
+   [
+    "flower yellow",
+    "#f2c94c"
+   ]
+  ],
+  "clothes": "a sleeveless moss-green work shirt unbuttoned halfway over his chest and belly, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+  "gear": "a hoe and a basket of herbs",
+  "details": "yellow flowers tucked into his ponytail, dirt on his knees",
+  "poses": {
+   "splash": "dropped into a low crouch with one palm pressed to the ground, vines and yellow flowers bursting up around him, the hoe over his other shoulder, beaming at the viewer",
+   "idle": "leaning on his hoe, the herb basket hooked on one arm",
+   "attack": "slamming the hoe blade into the ground to the right, thorny vines lashing out ahead",
+   "hurt": "knocked back onto his seat, the basket spilling, one arm raised, the shirt torn open and the trousers ripped at the knee, flustered",
+   "cheer": "tossing a handful of petals into the air, laughing",
+   "work": "nature: grafting a branch onto an apple tree and binding it with twine, absorbed and murmuring to himself"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc track champion",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Athletics",
+  "archetype": "Athletic V-taper warrior",
+  "persona": "Brawling bad boy",
+  "build": "V-taper",
+  "furry": false,
+  "body": "an athletic V-taper build: tall and sharp-tapered, cut abs and pecs, long powerful legs",
+  "face": "a black buzzcut, bright jade skin, cocky amber eyes, a handsome cocky face, tusks",
+  "personality": "competitive, cocky, tireless, trash-talking",
+  "expression": "a smug, trash-talking smirk",
+  "colors": [
+   [
+    "orange",
+    "#f07a1e"
+   ],
+   [
+    "white",
+    "#f4f4f2"
+   ],
+   [
+    "navy",
+    "#1f2a4f"
+   ]
+  ],
+  "clothes": "a cropped sleeveless orange top cut high above his abs, short navy athletic shorts with white side stripes and a visible bulge at the crotch, white wrist and ankle wraps, navy sandals laced up the calves",
+  "gear": "a leather training ball and a water skin",
+  "details": "a white sweatband on his brow, a gold stud in one ear",
+  "poses": {
+   "splash": "a flying mid-sprint leap toward the viewer, one long leg stretched forward, the ball tucked under his arm, smirking straight at the viewer",
+   "idle": "bouncing on his toes, spinning the ball on one finger",
+   "attack": "a powerful running kick, sending the leather ball rocketing to the right",
+   "hurt": "knocked off balance with his arms flung up, the cropped top torn and an ankle wrap snapped, scowling",
+   "cheer": "arms raised in a victory V, tongue out",
+   "work": "athletics: mid-sprint, glancing back over his shoulder at the losers with a smirk"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc miner",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Mining",
+  "archetype": "Bara powerhouse",
+  "persona": "Boisterous party bro",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: a barrel chest, massive shoulders and pecs, thick thighs, dust-streaked muscle",
+  "face": "short black hair and thick black mutton chops, slate-grey skin, laughing brown eyes, tusks",
+  "personality": "loud, hearty, laughing, shameless flirt",
+  "expression": "a big, hearty, flirty grin",
+  "colors": [
+   [
+    "dusty brown",
+    "#8a6a4a"
+   ],
+   [
+    "lantern amber",
+    "#e8a23a"
+   ],
+   [
+    "rust",
+    "#a14a26"
+   ]
+  ],
+  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, steel-toed boots",
+  "gear": "a heavy iron pickaxe and a lantern",
+  "details": "a lantern hanging from his belt, a smear of soot across one cheek",
+  "poses": {
+   "splash": "a half-turn mid-step, the pickaxe swung back over one shoulder, the lantern held up high in his other hand so it lights his grinning face toward the viewer",
+   "idle": "the pickaxe slung over one shoulder, the lantern held up in his other hand, hip cocked",
+   "attack": "a mighty overhead pickaxe swing down to the right, rocks flying",
+   "hurt": "knocked back with the pickaxe haft raised crosswise, a suspender snapped and the trousers ripped at the thigh, grimacing",
+   "cheer": "the pickaxe held up overhead in both hands, singing loudly",
+   "work": "mining: swinging the pickaxe into a rock seam, singing, dust flying"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc camp cook",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Cooking",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Gruff caretaker daddy",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a big round gut under heavy pecs, beefy hairy arms, a thick neck",
+  "face": "short black hair and a curly black beard, olive skin, grumpy dark eyes under bushy brows, a chipped tusk",
+  "personality": "grumpy, nosy, scarred, secretly doting",
+  "expression": "a grumpy scowl, a hint of softness in the eyes",
+  "colors": [
+   [
+    "white apron",
+    "#f3f1ec"
+   ],
+   [
+    "tomato red",
+    "#d23a2a"
+   ],
+   [
+    "butter yellow",
+    "#f2d46a"
+   ]
+  ],
+  "clothes": "a white apron over his bare hairy chest and gut, its sides open to show his pecs and arms, a tomato-red bandana on his head, snug dark trousers with a visible bulge at the crotch, heavy boots",
+  "gear": "a cleaver and a big ladle",
+  "details": "a butter-yellow towel over one shoulder, a burn scar on one forearm",
+  "poses": {
+   "splash": "leaning forward toward the viewer with a scowl and one foot stamped forward, the ladle jabbed at them like a sword, the cleaver raised back in his other hand, apron flapping",
+   "idle": "arms crossed over his gut, the ladle in one fist, the cleaver tucked in his apron strings",
+   "attack": "a heavy overhead cleaver chop to the right",
+   "hurt": "hunched back with the ladle raised to block, the apron strings snapped so it hangs loose, the trousers torn at the knee, grumbling",
+   "cheer": "banging the ladle on the cleaver like a gong, a reluctant grin",
+   "work": "cooking: scowling as he shoves a heaped second bowl out toward the right at arm's length"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc woodworker",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Crafting",
+  "archetype": "Bara powerhouse",
+  "persona": "Gentle giant",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: huge shoulders and pecs, thick forearms, a solid waist",
+  "face": "shaved sides with a long brown braid on top, khaki skin, gentle amber eyes, a neat short beard, tusks",
+  "personality": "meticulous, soft-hearted, patient, protective",
+  "expression": "a soft, focused look and a gentle smile",
+  "colors": [
+   [
+    "canvas tan",
+    "#c8b28a"
+   ],
+   [
+    "leather brown",
+    "#6b4a2c"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "clothes": "a sleeveless canvas-tan work shirt open over his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "gear": "a mallet and chisel set",
+  "details": "a pencil tucked behind one ear, wood shavings caught in his braid",
+  "poses": {
+   "splash": "swinging the mallet up over his shoulder while twisting back to look at the viewer, the chisel ready in his other hand, one knee bent, the apron swinging",
+   "idle": "tossing the mallet lightly in one hand, the chisel in the other",
+   "attack": "a heavy overhead mallet blow to the right",
+   "hurt": "turned shoulder-first against the blow, the shirt torn open and an apron strap snapped, the trousers ripped at the knee",
+   "cheer": "holding up a tiny carved wooden figure proudly, smiling shyly",
+   "work": "crafting: hunched over a workbench carving a chair leg with the chisel, tongue poking out in concentration"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc tailor",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Tailoring",
+  "archetype": "Slim bishounen orc",
+  "persona": "Gentle scholar",
+  "build": "slim bishounen",
+  "furry": false,
+  "body": "a slim bishounen orc build: slender and pretty, a lean toned chest, a narrow waist, long elegant hands",
+  "face": "glossy black hair in a neat bun with a pin through it, pale mint-green skin, soft dark eyes with long lashes, a fine-boned handsome face, delicate small tusks",
+  "personality": "soft-spoken, fastidious, bookish, kind",
+  "expression": "a soft, shy, polite smile",
+  "colors": [
+   [
+    "mustard",
+    "#d1a23a"
+   ],
+   [
+    "plum",
+    "#6b2e5a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "clothes": "a plum vest embroidered in mustard thread, half-open over his bare lean chest, cream silk garters on his upper arms, fitted mustard trousers with a visible bulge at the crotch, soft plum slippers",
+  "gear": "shears and a tape measure",
+  "details": "a tape measure draped around his neck, a pincushion strapped to his wrist",
+  "poses": {
+   "splash": "a graceful twirl on one foot, the tape measure unspooling in a long ribbon arc around him, the shears flashing open in his other hand, smiling shyly at the viewer over his shoulder",
+   "idle": "standing neatly, snipping the shears idly, the tape measure around his neck",
+   "attack": "lashing the tape measure out to the right like a whip, snapping the shears in the other hand",
+   "hurt": "flinching back with one arm raised, the vest torn open and a sleeve garter snapped, the trousers slit at the thigh, flustered, clutching the vest closed",
+   "cheer": "a small polite bow, holding up a finished silk scarf, cheeks flushed",
+   "work": "tailoring: pins held in his mouth, checking a pattern book against cloth draped over his arm"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc wilderness tracker",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Survival",
+  "archetype": "Grizzled orc daddy",
+  "persona": "Stoic honorable warrior",
+  "build": "grizzled daddy",
+  "furry": false,
+  "body": "a grizzled orc daddy build: weathered and thick-muscled, a scarred chest, heavy forearms",
+  "face": "grey-streaked matted dark braids and a beard, dusky olive skin, sharp yellow eyes under a scarred brow, a chipped tusk",
+  "personality": "terse, principled, self-reliant, dark humor",
+  "expression": "a terse, watchful squint, a dry half-smile",
+  "colors": [
+   [
+    "wolf-fur grey",
+    "#8a8a86"
+   ],
+   [
+    "faded green",
+    "#6b7a5a"
+   ],
+   [
+    "rawhide",
+    "#c4a073"
+   ]
+  ],
+  "clothes": "a grey wolf-pelt cloak over his bare scarred chest, rawhide straps crossing his torso, a faded-green waist wrap, snug rawhide leggings with a visible bulge at the crotch, fur-wrapped boots",
+  "gear": "a hunting knife and a coil of rope",
+  "details": "a wolf fang on a cord at his neck, old claw-mark scars across his chest",
+  "poses": {
+   "splash": "crouched low on one heel, the hunting knife held in a reverse grip, the rope coiled over one shoulder, the cloak spread behind him, looking up at the viewer with sharp eyes",
+   "idle": "standing loose, the knife sheathed, coiling the rope around his forearm",
+   "attack": "a fast low lunge with a reverse-grip knife slash to the right",
+   "hurt": "rolled back onto one knee, forearm raised, the cloak torn and the leggings ripped at the thigh, teeth gritted",
+   "cheer": "a quiet nod and a dry, crooked grin, thumb hooked in his belt",
+   "work": "survival, a break: crouched by a campfire warming his hands, eyes half closed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc rogue bard",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Performance",
+  "archetype": "Athletic V-taper warrior",
+  "persona": "Brawling bad boy",
+  "build": "V-taper",
+  "furry": false,
+  "body": "an athletic V-taper build: tall with broad shoulders, cut abs",
+  "face": "long glossy black hair flowing past his shoulders, jade skin, smoky-lined gold eyes, a handsome sharp-jawed face, gold-capped tusks",
+  "personality": "flamboyant, vain, cocky, shameless",
+  "expression": "a vain, flirtatious smirk, one eye half-closed",
+  "colors": [
+   [
+    "scarlet",
+    "#c8202e"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "white",
+    "#f6f4ee"
+   ]
+  ],
+  "clothes": "a scarlet bolero jacket with gold embroidery open over his bare chest and abs, a white silk scarf at his throat, tight scarlet trousers with gold trim and a visible bulge at the crotch, white knee boots with gold buckles",
+  "gear": "a carved lute",
+  "details": "gold rings on every finger, a gold hoop earring",
+  "poses": {
+   "splash": "a high kick-step on one toe, back arched, the lute swung out wide, hair flying, winking at the viewer",
+   "idle": "leaning back on one hip, the lute slung low across his hips, strumming lazily",
+   "attack": "swinging the lute forward to the right as a blast of sound bursts from its strings",
+   "hurt": "knocked back, hugging the lute protectively, the jacket torn off one shoulder and the trousers split at the thigh, outraged",
+   "cheer": "a dramatic sweeping bow, blowing a kiss",
+   "work": "performance: dancing on a tabletop with one boot raised, strumming, hair whipping"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc loan shark",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Negotiation",
+  "archetype": "Bara powerhouse",
+  "persona": "Cruel conqueror villain",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: huge and heavy-shouldered, massive pecs, a thick neck",
+  "face": "slicked-back black hair and an oiled black beard, grey-green skin, cold gold eyes, gold-ringed tusks",
+  "personality": "smooth, calculating, ruthless, menacingly charming",
+  "expression": "a smooth, menacing smile that never reaches his eyes",
+  "colors": [
+   [
+    "burgundy",
+    "#6e1a2c"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "black",
+    "#141416"
+   ]
+  ],
+  "clothes": "an open burgundy velvet coat with gold brocade over his bare massive chest, heavy gold chains, a black silk sash, tight black trousers with a visible bulge at the crotch, polished black boots",
+  "gear": "a ledger, a heavy coin purse and brass knuckles",
+  "details": "a gold ring on every finger, a single gold tooth",
+  "poses": {
+   "splash": "leaning back with one boot up on a chest of spilling coins, flipping a gold coin off his thumb, brass knuckles on the other fist, looking down at the viewer with a smile",
+   "idle": "weighing the coin purse in one hand, brass knuckles on the other, the ledger under his arm",
+   "attack": "a heavy brass-knuckle hook to the right",
+   "hurt": "rocked back with a forearm raised, the velvet coat torn at the shoulder, gold chains snapped and the trousers ripped at the knee, furious",
+   "cheer": "fanning a handful of gold coins, a slow, satisfied smile",
+   "work": "negotiation: sitting on a chest of coins with the ledger open on his knee, counting coins from the purse into his palm, glancing down to the right with a cold smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc war chief",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Leadership",
+  "archetype": "Grizzled orc daddy",
+  "persona": "Domineering warlord",
+  "build": "grizzled daddy",
+  "furry": false,
+  "body": "a grizzled orc daddy build: mature and broad, battle scars across the chest, heavy forearms",
+  "face": "grey warrior braids and a braided grey beard, dark jade skin, weary but sharp dark eyes, a scar across the face, a chipped tusk",
+  "personality": "commanding, possessive, fair, quietly weary",
+  "expression": "a stern, commanding look with a weary warmth behind it",
+  "colors": [
+   [
+    "war red",
+    "#a51d22"
+   ],
+   [
+    "black",
+    "#151517"
+   ],
+   [
+    "iron",
+    "#6b6f75"
+   ]
+  ],
+  "clothes": "a black fur-collared war cloak over his bare scarred chest, a single iron pauldron, a war-red sash, iron bracers, tight black leather pants with a visible bulge at the crotch, iron-shod boots",
+  "gear": "a war banner on an iron pole",
+  "details": "war-red paint stripes across his chest, iron rings in his braids",
+  "poses": {
+   "splash": "turning back toward the viewer mid-stride, the war banner streaming out behind him, his free arm beckoning the viewer to follow, the cloak swirling",
+   "idle": "standing firm, the banner pole planted, one hand on it, the cloak hanging heavy",
+   "attack": "driving the banner pole's iron spike forward to the right like a spear",
+   "hurt": "dropped to one knee, still holding the banner upright, the cloak torn and the pauldron knocked loose, the pants ripped at the thigh",
+   "cheer": "waving the banner in great arcs overhead, a rare grin",
+   "work": "leadership, a break: sitting on a crate, the banner leaning beside him, raising a tankard in a toast, smiling tiredly"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc enforcer",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Intimidation",
+  "archetype": "Bara powerhouse",
+  "persona": "Cruel conqueror villain",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: enormous, bulging traps and arms, massive pecs, a thick neck",
+  "face": "a bald head, ash-grey skin crossed with face scars, flat dead grey eyes, long tusks",
+  "personality": "cruel, deadpan, menacing, oddly soft for cats",
+  "expression": "a deadpan, menacing stare",
+  "colors": [
+   [
+    "black",
+    "#121214"
+   ],
+   [
+    "blood red",
+    "#8a1520"
+   ],
+   [
+    "chain steel",
+    "#8a9096"
+   ]
+  ],
+  "clothes": "a sleeveless black leather vest straining open over his massive chest, chains crossed over his torso, blood-red wraps on his forearms, tight black leather pants with a visible bulge at the crotch, steel-capped boots",
+  "gear": "a spiked club and a chain",
+  "details": "a tiny steel cat charm hanging from his chain, a row of tally scars on his scalp",
+  "poses": {
+   "splash": "looming forward over the viewer from a low angle, hunched in a wide stance, the chain swinging from one fist and the spiked club resting on his shoulder, staring flatly",
+   "idle": "standing still, the club resting on his shoulder, the chain wrapped around his fist",
+   "attack": "a crushing overhead club smash to the right",
+   "hurt": "rocked back half a step with an arm raised, the vest ripped open and the pants torn at the knee, unfazed",
+   "cheer": "a single slow nod, cracking his neck",
+   "work": "intimidation: cracking his knuckles, leaning forward to loom down toward the right"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc loremaster",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Lore",
+  "archetype": "Grizzled orc daddy",
+  "persona": "Gruff caretaker daddy",
+  "build": "grizzled daddy",
+  "furry": false,
+  "body": "a grizzled orc daddy build: thick and broad-chested, old battle scars, heavy forearms",
+  "face": "white hair tied back and a grey-streaked beard, pale olive skin, sharp blue eyes behind round spectacles, a chipped tusk",
+  "personality": "grumpy, pedantic, shy, secretly doting",
+  "expression": "a grumpy, pedantic frown over the top of his spectacles",
+  "colors": [
+   [
+    "dusty blue",
+    "#5a7090"
+   ],
+   [
+    "parchment",
+    "#e6d8b4"
+   ],
+   [
+    "brown",
+    "#6b4a2c"
+   ]
+  ],
+  "clothes": "a dusty-blue scholar's robe worn open and loosely belted to show his broad scarred chest, the sleeves rolled up, a brown leather satchel strap across his chest, snug brown trousers with a visible bulge at the crotch, worn leather boots",
+  "gear": "a stack of tomes and a quill",
+  "details": "ink stains on his fingers, the quill tucked behind one ear",
+  "poses": {
+   "splash": "turning mid-step with an armful of toppling tomes, catching a falling book with his other hand, glaring at the viewer over his spectacles",
+   "idle": "reading an open tome held in one hand, stroking his beard with the other",
+   "attack": "holding a tome open toward the right, glowing runes lashing out from its pages",
+   "hurt": "knocked back hugging the tomes protectively, spectacles askew, the robe torn off one shoulder and the trousers ripped at the knee",
+   "cheer": "a finger raised as if correcting someone, a smug little smile",
+   "work": "lore: asleep slumped over a stack of books, spectacles pushed up his forehead, the quill still in his hand"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc blacksmith",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Smithing",
+  "archetype": "Bara powerhouse",
+  "persona": "Gruff caretaker daddy",
+  "build": "bara",
+  "furry": false,
+  "body": "a bara powerhouse build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist",
+  "face": "short black hair and a soot-streaked black beard, deep olive skin, gruff dark eyes, burn scars on one cheek and shoulder, tusks",
+  "personality": "grumpy, steady, scarred, secretly doting",
+  "expression": "a gruff, steady glower",
+  "colors": [
+   [
+    "forge orange",
+    "#e8641c"
+   ],
+   [
+    "leather brown",
+    "#6b4a2c"
+   ],
+   [
+    "black",
+    "#151517"
+   ]
+  ],
+  "clothes": "shirtless, a heavy leather-brown smith's apron hanging from his waist, black leather gauntlets, tight black work trousers with a visible bulge at the crotch, heavy boots",
+  "gear": "a forge hammer and tongs",
+  "details": "a knotted sweat rag around his neck, a forge-orange leather cord around one wrist",
+  "poses": {
+   "splash": "a heavy wide stance, the forge hammer cocked back at his shoulder, holding a glowing bar out toward the viewer in the tongs so its light falls across his chest, glowering",
+   "idle": "the hammer resting on his shoulder, the tongs hanging from his other hand",
+   "attack": "a crushing overhead hammer blow down to the right, sparks bursting",
+   "hurt": "turned away with the tongs raised, the apron strap torn and the trousers ripped at the thigh, grunting",
+   "cheer": "the hammer held up with a grunt and a thumbs-up, a rare small smile",
+   "work": "smithing: hammering a glowing steel bar on an anvil, sparks flying"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc cutpurse",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Roguery",
+  "archetype": "Lanky orc",
+  "persona": "Brawling bad boy",
+  "build": "lanky",
+  "furry": false,
+  "body": "a lanky orc build: very tall and thin, long arms and long quick fingers, wiry lean muscle, a flat stomach",
+  "face": "shaggy dark hair falling over one eye, grey-green skin, a yellow eye showing through the hair, tusks",
+  "personality": "sly, cocky, lazy, long-reached and quick-handed",
+  "expression": "a lazy, sly smirk",
+  "colors": [
+   [
+    "charcoal",
+    "#36383d"
+   ],
+   [
+    "dusty green",
+    "#6f8064"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "clothes": "an open charcoal vest with brass buttons over his bare flat stomach, a dusty-green scarf loosely wound around his neck, fingerless charcoal gloves, tight charcoal pants with a visible bulge at the crotch, soft dusty-green boots",
+  "gear": "lockpicks and a hooked dagger",
+  "details": "a ring of brass lockpicks clipped at his hip, a brass earring",
+  "poses": {
+   "splash": "a low sliding crouch on long legs, the hooked dagger flicked out to one side, a stolen coin flipping from his other hand, smirking at the viewer through his hair",
+   "idle": "slouched lazily on one leg, twirling the hooked dagger on one long finger",
+   "attack": "a long reaching hooked-dagger slash to the right, his long arm at full stretch",
+   "hurt": "twisting away from the blow with his long arms flung up, the vest torn off one shoulder and the pants ripped at the knee",
+   "cheer": "a lazy two-finger salute and a smirk, a stolen gold necklace dangling from his other hand",
+   "work": "roguery: sneaking on tiptoe, a coin purse he has just lifted pinched in two long fingers, winking over his shoulder"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc shepherd",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Gentle giant",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a thick soft layer over big muscle, heavy pecs and a round gut, huge arms",
+  "face": "shaggy auburn hair and a short auburn beard, moss-green skin, soft hazel eyes, small tusks",
+  "personality": "shy, gentle, protective, talks to animals",
+  "expression": "a shy, bashful smile, cheeks faintly flushed",
+  "colors": [
+   [
+    "straw yellow",
+    "#e6c768"
+   ],
+   [
+    "denim blue",
+    "#3e5f8a"
+   ],
+   [
+    "brown",
+    "#6b4a2c"
+   ]
+  ],
+  "clothes": "a sleeveless straw-yellow shirt left unbuttoned over his chest and gut, denim-blue suspenders, snug denim-blue work trousers with a visible bulge at the crotch, brown leather boots",
+  "gear": "a shepherd's crook and a feed sack",
+  "details": "a straw hat hanging on his back, a little feather tucked in his hair",
+  "poses": {
+   "splash": "a big stride forward with the crook swung over one shoulder and the feed sack slung on the other, half-turned to look shyly at the viewer, chicks scattering around his boots",
+   "idle": "standing with the crook in both hands, the feed sack at his feet",
+   "attack": "swinging the crook in a wide hooking sweep to the right",
+   "hurt": "curled forward to shield the feed sack, knocked to one knee, the shirt torn open and a suspender snapped, the trousers ripped at the knee",
+   "cheer": "holding a duckling up in cupped hands, smiling shyly",
+   "work": "animal handling: standing very still with a duckling sitting on his head, looking up at it with a soft smile"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc field surgeon",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Doctor",
+  "archetype": "Grizzled orc daddy",
+  "persona": "Stoic honorable warrior",
+  "build": "grizzled daddy",
+  "furry": false,
+  "body": "a grizzled orc daddy build: broad and thick, a scarred chest, steady scarred hands",
+  "face": "short grey-black hair and a trimmed grey-black beard, sage-green skin, tired, steady dark eyes, a chipped tusk",
+  "personality": "calm, blunt, principled, overworked",
+  "expression": "a calm, blunt, unimpressed look",
+  "colors": [
+   [
+    "clean white",
+    "#f4f5f3"
+   ],
+   [
+    "teal",
+    "#2a8a86"
+   ],
+   [
+    "black",
+    "#151517"
+   ]
+  ],
+  "clothes": "a clean white surgeon's coat with rolled sleeves worn open over his bare scarred chest, a teal sash at the waist, black leather gloves, fitted black trousers with a visible bulge at the crotch, black boots",
+  "gear": "a satchel of bandages and a bone saw",
+  "details": "a teal bandana tied round his neck, small scissors clipped to his coat",
+  "poses": {
+   "splash": "three-quarter view mid-step, tugging a black glove tight at the wrist, the bone saw tucked under one arm, the coat flaring behind him, eyes on the viewer",
+   "idle": "standing with the satchel over one shoulder, rolling a bandage in his hands",
+   "attack": "a hard swing of the bone saw to the right",
+   "hurt": "knocked back a step, the satchel raised to block, the coat torn off one shoulder and the trousers ripped at the knee, sighing",
+   "cheer": "a curt nod while wiping his gloves, the faintest tired smile",
+   "work": "doctor: kneeling by the open satchel, pulling a bandage tight around a wooden splint with a sharp tug, unimpressed"
+  },
+  "changed": []
+ },
+ {
+  "name": "Orc mad alchemist",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Alchemy",
+  "archetype": "Muscle-chub bruiser",
+  "persona": "Boisterous party bro",
+  "build": "muscle-chub",
+  "furry": false,
+  "body": "a muscle-chub bruiser build: a stocky barrel chest and a heavy round gut, thick arms",
+  "face": "wild black hair sticking out, singed eyebrows, olive skin, gleeful bright green eyes, tusks",
+  "personality": "loud, reckless, giggly, shameless flirt",
+  "expression": "a gleeful, reckless grin, giggling",
+  "colors": [
+   [
+    "lab white",
+    "#f2f2ee"
+   ],
+   [
+    "acid green",
+    "#8be02a"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "clothes": "a white lab coat with acid-green stains worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a visible bulge at the crotch, copper-buckled boots",
+  "gear": "a belt of glass vials and a mortar",
+  "details": "copper goggles pushed up on his forehead, corked test tubes in his coat's breast pocket",
+  "poses": {
+   "splash": "leaning back on one leg, laughing, as a flask in his raised hand fizzes over in a burst of acid-green foam, the other hand flinging a vial toward the viewer, coat flaring",
+   "idle": "shaking a fizzing vial next to his ear, grinning",
+   "attack": "lobbing a glowing acid-green vial to the right in an overhand throw",
+   "hurt": "blown back by his own explosion, soot-faced, the lab coat torn and the trousers ripped at the knee, still laughing",
+   "cheer": "raising two bubbling flasks in a toast, roaring with laughter",
+   "work": "alchemy: a flask fizzing over in his hands at a small bench, eyes wide with delight"
+  },
+  "changed": []
+ }
+]

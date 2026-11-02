@@ -1,0 +1,1358 @@
+[
+ {
+  "name": "Catkin hammer brute",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Two-handed",
+  "archetype": "Big-cat hunk",
+  "persona": "Affectionate sweetheart",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: towering and broad-chested, thick scarred arms, heavy thighs, a hairy chest, a long striped tiger tail",
+  "face": "a human face with round tiger ears and no fur, messy orange tabby hair with dark stripes, tanned skin, warm amber eyes, a rugged stubbled jaw, a broad nose",
+  "personality": "cuddly, devoted, loud, quick to laugh",
+  "expression": "a big open-mouthed laugh, eyes crinkling with affection",
+  "colors": [
+   [
+    "rust red",
+    "#a8432a"
+   ],
+   [
+    "iron grey",
+    "#6b6f75"
+   ],
+   [
+    "leather brown",
+    "#6a4528"
+   ]
+  ],
+  "clothes": "a sleeveless rust-red linen shirt hanging open to the belt over his hairy chest, iron-grey bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots",
+  "gear": "a massive iron warhammer",
+  "details": "an old claw scar across one bicep, a rust-red cloth tied around his tail",
+  "poses": {
+   "splash": "slamming the warhammer head into the ground in front of him with both hands, cracks and dust bursting up, body leaning over the haft, laughing at the viewer, seen from a low angle",
+   "idle": "a wide easy stance, the warhammer resting across both shoulders behind his neck, wrists hooked over the haft",
+   "attack": "a huge two-handed upward swing, the hammer head arcing high to the right, his body stretched long behind it",
+   "hurt": "staggered back with the hammer haft held across his chest to block, gritting his teeth, the shirt ripped off one shoulder and the pants torn at the thigh",
+   "cheer": "hoisting the warhammer high in one fist, tail lashing happily, laughing loudly",
+   "work": "smithing, a break: forearms plunged into a steaming quench bucket, sighing with relief, sweat on his chest"
+  },
+  "changed": [
+   "face",
+   "body",
+   "clothes"
+  ]
+ },
+ {
+  "name": "Catkin lazy lancer",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Polearm",
+  "archetype": "Regal tall cat",
+  "persona": "Lazy aloof",
+  "build": "tall long-limbed",
+  "furry": false,
+  "body": "a regal tall build: a very tall, long-limbed man with a bare lean chest, light abs and narrow hips, a long spotted snow-leopard tail",
+  "face": "a human face with pale snow-leopard ears and no fur, long sleek silver hair with faint dark rosettes, olive skin, half-lidded jade-green eyes, a sharp aristocratic face with high cheekbones",
+  "personality": "languid, indifferent, precise, a little vain",
+  "expression": "a bored, half-lidded look mid-yawn",
+  "colors": [
+   [
+    "jade green",
+    "#2f8a6a"
+   ],
+   [
+    "black lacquer",
+    "#16141a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a long jade-green silk coat worn open over his bare chest, gold-embroidered cuffs, a black lacquered sash, fitted black trousers with a visible bulge at the crotch, black lacquered greaves",
+  "gear": "a long silver trident",
+  "details": "a gold ring on his tail tip, a single gold earring",
+  "poses": {
+   "splash": "mid lazy pirouette with the trident spinning behind his back, one long leg lifted, coat and hair fanning out, glancing at the viewer through a yawn",
+   "idle": "leaning his weight on the planted trident, one ankle crossed over the other, eyes half closed",
+   "attack": "a long, languid one-handed thrust, the trident at full reach to the right, his body stretched out in a straight line",
+   "hurt": "swaying back with the trident shaft raised to parry, an annoyed frown, the coat slit down one side and the sash torn",
+   "cheer": "resting the trident across his shoulders and stretching like a cat, a small smug yawn",
+   "work": "performance: a lazy spear dance, mid-spin with the trident whirling around him, yawning"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin shield guard",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Weapon and Shield",
+  "archetype": "Lithe catboy",
+  "persona": "Tsundere",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim-toned, narrow-waisted young man with light abs, a long bristling tuxedo-cat tail",
+  "face": "a human face with black tuxedo cat ears tipped white and no fur, black hair with a white streak at the fringe, fair skin, sharp blue eyes, a pretty face with a small fang showing in a scowl",
+  "personality": "prickly, protective, easily flustered, bad at lying",
+  "expression": "a scowl with flushed cheeks",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4aa8"
+   ],
+   [
+    "white",
+    "#f2f2ee"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ]
+  ],
+  "clothes": "a brass half-cuirass that bares his waist and light abs, a royal-blue sleeveless tunic beneath, a brass collar-style gorget, white fitted breeches with a visible bulge at the crotch, knee-high blue boots with brass buckles",
+  "gear": "a broadsword and a royal-blue kite shield with a brass paw crest",
+  "details": "a sticking plaster on his cheek, a blue ribbon tied round his tail",
+  "poses": {
+   "splash": "springing forward off one foot in three-quarter view, the kite shield swung out wide on his far arm, the sword levelled at the viewer, tail bristling up, scowling at the viewer with a blush, seen from a low angle",
+   "idle": "shield held up close, sword lowered, ears flat, glaring ahead",
+   "attack": "a shield bash to the right with his shoulder behind it, the sword drawn back for the follow-up cut",
+   "hurt": "knocked back a step behind his shield, wincing, the tunic torn at the side and a breeches leg ripped at the knee",
+   "cheer": "arms crossed with the sword tucked under one arm, looking away and blushing, tail wagging anyway",
+   "work": "doctoring: kneeling to wrap a bandage round a child's arm, scowling and blushing"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin sai brat",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Dual Wield",
+  "archetype": "Lithe catboy",
+  "persona": "Bratty little devil",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a wiry, flexible young man with a narrow waist and light abs, a twitching grey cat tail",
+  "face": "a human face with grey cat ears and no fur, spiky grey hair, pale skin, narrow teal eyes, a sharp fang in a smirk, a pretty pointed chin",
+  "personality": "bratty, smug, sharp-tongued, flirty",
+  "expression": "a smug smirk with his tongue poking out",
+  "colors": [
+   [
+    "charcoal",
+    "#33363b"
+   ],
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "clothes": "a cropped charcoal top baring his abs, a spiked black leather choker, fingerless teal gloves, low-slung tight charcoal pants with a visible bulge at the crotch, silver-studded belts, soft wrapped shoes",
+  "gear": "a pair of silver sai",
+  "details": "a silver hoop in one ear, a teal stripe painted under one eye",
+  "poses": {
+   "splash": "sliding in low toward the viewer on one knee with the other leg stretched out long, the sai flared out wide to either side in reverse grip, tail curling, grinning up at the viewer with his tongue out",
+   "idle": "spinning one sai on a finger, hip cocked, tail flicking",
+   "attack": "a low spinning stab, body twisted, both sai driving forward to the right",
+   "hurt": "knocked onto his backside with the sai crossed overhead to block, pouting, the cropped top ripped and a pant leg torn",
+   "cheer": "blowing a raspberry with a sai twirling in each hand",
+   "work": "roguery, a break: sitting cross-legged on a rooftop ridge, holding a stolen jewel up to the light with a greedy grin"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash",
+   "work"
+  ]
+ },
+ {
+  "name": "Catkin rapier rogue",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Single Weapon",
+  "archetype": "Lithe catboy",
+  "persona": "Playful tease",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a lean young fencer with defined abs and long legs, a swishing cream tail with a brown tip",
+  "face": "a human face with siamese-tipped ears and no fur, cream hair with brown tips falling over one eye, fair skin, bright blue eyes, a dashing face with a fang in a grin",
+  "personality": "dashing, mischievous, theatrical, loves teasing",
+  "expression": "a teasing grin and a wink",
+  "colors": [
+   [
+    "burgundy",
+    "#7a1f2e"
+   ],
+   [
+    "cream",
+    "#efe4cc"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a cream shirt open to the belly with full sleeves, a burgundy velvet ribbon choker, a short burgundy cape over one shoulder, fitted cream breeches with a visible bulge at the crotch, tall burgundy cuffed boots",
+  "gear": "a gold basket-hilted rapier",
+  "details": "a beauty mark under one eye, a gold ring on his tail",
+  "poses": {
+   "splash": "a deep fencing lunge toward the viewer, the rapier point held past the camera, the free hand blowing a kiss, cape flaring",
+   "idle": "rapier held point-down, free hand on his hip, chin raised",
+   "attack": "a fully extended lunge to the right, rapier tip far out, back leg straight",
+   "hurt": "parrying high as he is pushed back, the shirt slashed open across the chest and the breeches torn at one thigh, an indignant pout",
+   "cheer": "a flourishing bow, rapier swept out to the side, winking",
+   "work": "negotiating: shaking a merchant's hand to seal a deal, winking at him"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin pit brawler",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Unarmed",
+  "archetype": "Big-cat hunk",
+  "persona": "Playful tease",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: a massive bare-chested brawler, huge pecs and thick arms, a broad back, a tufted lion tail",
+  "face": "a human face with short round lion ears and no fur, short tawny lion-gold hair, deep brown skin, gold eyes, a rugged grinning jaw with stubble",
+  "personality": "cocky, grinning, trash-talking, loves teasing",
+  "expression": "a cocky, toothy grin",
+  "colors": [
+   [
+    "white",
+    "#f2f2ee"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "crimson",
+    "#b01e2c"
+   ]
+  ],
+  "clothes": "bare-chested, white hand wraps up to the forearms, a wide crimson sash, loose-fitting black fighter's trousers tight at the hips with a visible bulge at the crotch, white ankle wraps, barefoot",
+  "gear": "iron-studded gauntlets",
+  "details": "a crimson ribbon tied in his tail tuft, a gold stud in one ear",
+  "poses": {
+   "splash": "a wide fighter's stance twisted toward the viewer, one gauntlet thrust out at the viewer, the other hand curling its fingers in a come-on gesture, pecs flexed, grinning",
+   "idle": "a bouncy boxer's stance, gauntlets up, shoulders rolling",
+   "attack": "a huge right hook thrown to the right, his whole body twisted behind it",
+   "hurt": "rocked back with gauntlets up to guard his face, wincing, the sash ripped and the trousers torn at one knee",
+   "cheer": "both fists pumped in the air, roaring with laughter",
+   "work": "performing: pounding a big festival drum with both fists, grinning"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin sleepy sniper",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Shooting",
+  "archetype": "Lithe catboy",
+  "persona": "Lazy aloof",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim-toned, compact, flexible young man, a long, lazy sandy tabby tail",
+  "face": "a human face with sandy cat ears and no fur, messy short sandy tabby hair, freckled tan skin, half-closed amber eyes, a soft pretty face",
+  "personality": "sleepy, indifferent, dry-humored, dead-eyed accurate",
+  "expression": "a dead-eyed, sleepy stare",
+  "colors": [
+   [
+    "olive",
+    "#5f6b2e"
+   ],
+   [
+    "khaki",
+    "#b8a878"
+   ],
+   [
+    "burnt orange",
+    "#c4581e"
+   ]
+  ],
+  "clothes": "a sleeveless olive hooded vest open over his bare chest, a brown leather choker, burnt-orange forearm guards, fitted khaki cargo pants with a visible bulge at the crotch, wrapped ankle boots",
+  "gear": "a repeating crossbow",
+  "details": "a bolt tucked behind one ear, a burnt-orange scarf",
+  "poses": {
+   "splash": "half-reclined on the ground, propped on one elbow, the crossbow resting on his raised knee and aimed past the viewer, one eye shut, tail curled lazily",
+   "idle": "crossbow slung across his shoulders, wrists draped over it, slouching",
+   "attack": "kneeling, the crossbow shouldered and firing to the right, a bolt flying",
+   "hurt": "thrown onto his back, the crossbow raised to block, grimacing, the vest torn open and the pants ripped at the knee",
+   "cheer": "a slow thumbs-up without opening his eyes",
+   "work": "survival: dozing against a log by a campfire, a fish roasting on a stick"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin knife juggler",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Throwing",
+  "archetype": "Lithe catboy",
+  "persona": "Playful tease",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a lanky, loose-limbed young man with long arms and a flat belly, a waving ginger tail",
+  "face": "a human face with ginger cat ears and no fur, messy ginger hair, pale freckled skin, bright green eyes, a fang in a cheeky grin",
+  "personality": "goofy, show-off, mischievous, lucky",
+  "expression": "a cheeky, goofy grin",
+  "colors": [
+   [
+    "mustard yellow",
+    "#d4a72c"
+   ],
+   [
+    "brown",
+    "#6a4528"
+   ],
+   [
+    "sky blue",
+    "#7ab8e0"
+   ]
+  ],
+  "clothes": "a mustard-yellow crop vest showing his flat belly, a little bell collar, sky-blue arm ribbons, fitted brown pants with a visible bulge at the crotch, soft brown boots",
+  "gear": "a bandolier of throwing knives",
+  "details": "freckles across his shoulders, a lucky coin on a cord",
+  "poses": {
+   "splash": "mid-jump twisting in the air, a fan of throwing knives spread between the fingers of one hand, the other arm flung back, grinning at the viewer",
+   "idle": "juggling three knives in an arc, tongue out",
+   "attack": "a sidearm throw to the right, three knives flying, his arm whipped across his body",
+   "hurt": "ducking with an arm over his head, yelping, the vest ripped and the bandolier strap snapped, a pant leg torn",
+   "cheer": "a showy heel-click jump, a knife spinning up from each hand",
+   "work": "athletics, a break: napping flat on a bench, one arm hanging off"
+  },
+  "changed": [
+   "face",
+   "body",
+   "cheer"
+  ]
+ },
+ {
+  "name": "Catkin fire mage",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Fire Magic",
+  "archetype": "Lithe catboy",
+  "persona": "Tsundere",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim, taut young man with a bare toned chest, a bristling red tail",
+  "face": "a human face with red cat ears and no fur, spiky flame-red hair, warm tan skin, fierce orange eyes, a fang bared in a scowl",
+  "personality": "hot-headed, prickly, competitive, secretly clingy",
+  "expression": "a fiery scowl, cheeks flushed",
+  "colors": [
+   [
+    "scarlet",
+    "#c4161c"
+   ],
+   [
+    "orange",
+    "#f07a1a"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ]
+  ],
+  "clothes": "an open scarlet cropped jacket with orange flame trim over his bare chest, a black choker, black fingerless gloves, low-slung tight black pants with a visible bulge at the crotch, scarlet-laced boots",
+  "gear": "a smoldering fire tome",
+  "details": "ember sparks drifting from his hair, a gold clasp on his tail",
+  "poses": {
+   "splash": "stomping forward out of a burst of flame, the tome open in one hand, a fist of fire raised in the other, jacket flaring, glaring at the viewer",
+   "idle": "arms crossed with the tome under one arm, tapping a foot",
+   "attack": "thrusting one palm out to the right to blast a stream of fire, the tome flapping open in the other hand",
+   "hurt": "knocked back, shielding his face with the tome, the jacket ripped off one shoulder and the pants scorched and torn at the knee",
+   "cheer": "a fist pump with flames shooting up, looking away with a pleased pout",
+   "work": "cooking: flambeing a pan in a whoosh of fire, pouting"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin frost aristocrat",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Frost Magic",
+  "archetype": "Regal tall cat",
+  "persona": "Arrogant noble",
+  "build": "regal tall",
+  "furry": false,
+  "body": "a regal tall build: a tall, willowy man with long limbs and a slim lean chest, a long spotted snow-leopard tail",
+  "face": "a human face with snow-leopard ears and no fur, snow-white hair swept to one side, cool pale skin, ice-blue eyes, a sharp aristocratic face with high cheekbones",
+  "personality": "proud, fastidious, coolly superior, calculating",
+  "expression": "a cold, disdainful look down his nose",
+  "colors": [
+   [
+    "black",
+    "#16141a"
+   ],
+   [
+    "ice blue",
+    "#8fd8f5"
+   ],
+   [
+    "silver",
+    "#c9ccd6"
+   ]
+  ],
+  "clothes": "a long white coat with black velvet trim and silver frogging, worn open over a sheer black shirt unbuttoned to the chest, fitted black trousers with a visible bulge at the crotch, polished black knee boots",
+  "gear": "a frost-rimed crystal wand",
+  "details": "a silver monocle chain, frost on his eyelashes",
+  "poses": {
+   "splash": "a haughty power stance with his weight on one hip and his body turned three-quarters, chin raised, the wand pointed down at the viewer, coat tails sweeping, ice crystals rising round his boots, seen from a low angle",
+   "idle": "one hand behind his back, the wand held up delicately between two fingers",
+   "attack": "a sharp flick of the wand to the right, a lance of ice shooting out",
+   "hurt": "stepping back affronted, an arm raised to shield himself, the coat torn at the hem and the shirt ripped open",
+   "cheer": "smoothing his hair back with a cool, satisfied smirk",
+   "work": "alchemy: measuring one drop with tweezers over a flask, eyes narrowed"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin storm brat",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Lightning Magic",
+  "archetype": "Lithe catboy",
+  "persona": "Bratty little devil",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a wiry, twitchy young man with a narrow waist and light abs, a crackling black tail with a yellow tip",
+  "face": "a human face with black cat ears with yellow tips and no fur, black hair with yellow streaks sticking up with static, fair skin, electric-blue eyes, a sharp fang grin",
+  "personality": "hyper, bratty, impatient, mean streak",
+  "expression": "a manic, bratty grin",
+  "colors": [
+   [
+    "electric blue",
+    "#1e7cf0"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "orange",
+    "#f07a1a"
+   ]
+  ],
+  "clothes": "a sleeveless black top cut short to bare his abs, a studded orange collar, electric-blue arm wraps, tight black shorts over blue leggings with a visible bulge at the crotch, chunky orange boots",
+  "gear": "brass gauntlets arcing with lightning",
+  "details": "a lightning-bolt sticker on his cheek, sparks jumping between his ears",
+  "poses": {
+   "splash": "kicking off into a jump with one knee up, both gauntlets crackling with lightning arcing between them, hair standing on end, grinning at the viewer",
+   "idle": "bouncing on his toes, sparks flicking between his fingers",
+   "attack": "both gauntlets thrust out to the right, a jagged bolt of lightning shooting out",
+   "hurt": "jolted back with arms crossed in front of him, hissing, the top ripped and the leggings torn at the thigh",
+   "cheer": "a double finger-point with sparks popping, tongue out",
+   "work": "crafting: hunched over a workbench tinkering with a gadget, sparks flying"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin sun priest",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Holy Magic",
+  "archetype": "Pretty androgynous",
+  "persona": "Affectionate sweetheart",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender, soft-featured young man with a flat chest and a slim waist, a fluffy golden tabby tail",
+  "face": "a human face with fluffy golden tabby cat ears and no fur, glossy wavy golden hair to the shoulders, rosy fair skin, big lash-framed honey eyes, a delicate jaw, soft lips",
+  "personality": "cuddly, devoted, openly sweet, gently stubborn",
+  "expression": "a warm, adoring smile",
+  "colors": [
+   [
+    "white",
+    "#f4f2ec"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "crimson",
+    "#b01e2c"
+   ]
+  ],
+  "clothes": "fitted white vestments with a deep open neckline and gold embroidery, a crimson sash, a short white capelet, fitted white trousers with a subtle bulge at the crotch, gold-trimmed white boots",
+  "gear": "a sun-headed golden mace",
+  "details": "a gold sun pendant, a crimson ribbon on his tail",
+  "poses": {
+   "splash": "stepping forward on tiptoe with one arm open toward the viewer as if for a hug, the mace raised high in the other hand, the capelet and tail swirling, soft golden light around him",
+   "idle": "hands folded on the mace head, tail curled round his ankle",
+   "attack": "a two-handed overhead swing of the mace to the right, a burst of golden light at impact",
+   "hurt": "knocked onto one knee with the mace raised to block, the vestments torn at the shoulder and the trousers ripped at the knee, biting his lip",
+   "cheer": "clasping his hands to his cheek, beaming, golden sparkles around him",
+   "work": "leadership, a break: hugging two new recruits at once"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin shadow warlock",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Dark Magic",
+  "archetype": "Regal tall cat",
+  "persona": "Lazy aloof",
+  "build": "regal tall",
+  "furry": false,
+  "body": "a regal tall build: a tall, gaunt, elegant man with long limbs and a lean bare chest, a long black whip tail",
+  "face": "a human face with black panther ears and no fur, jet-black hair falling over one eye, ashen skin, heavy-lidded gold eyes, a sharp aristocratic face",
+  "personality": "languid, indifferent, cruel when bored, affection on his terms",
+  "expression": "a cruel, bored half-smile",
+  "colors": [
+   [
+    "black",
+    "#16141a"
+   ],
+   [
+    "deep teal",
+    "#14524f"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a long black coat open to the waist over his bare chest, deep-teal lining, gold chains crossing his chest, tight black trousers with a visible bulge at the crotch, black heeled boots",
+  "gear": "a black tome bound in chains",
+  "details": "gold rings on his long fingers, a gold chain on his tail",
+  "poses": {
+   "splash": "lounging in midair on a swirl of shadow, legs crossed, the chained tome open on his knee, chains drifting around him, gazing at the viewer through his lashes",
+   "idle": "the tome floating at his shoulder, hands in his coat pockets",
+   "attack": "one hand flung out to the right sending a wave of black chains lashing out, the tome floating open",
+   "hurt": "pushed back with a hand raised to ward off the blow, an irritated sneer, the coat ripped and the trousers torn at the thigh",
+   "cheer": "a slow, mocking clap",
+   "work": "lore: lying on his front in a bed reading the forbidden book, legs kicked up"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin tiger tamer",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Animal Companion",
+  "archetype": "Lithe catboy",
+  "persona": "Lazy aloof",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a long, supple young man with light abs, a long fluffy grey tabby tail",
+  "face": "a human face with grey tabby ears and no fur, messy short grey hair, sun-browned skin, sleepy green eyes, a soft handsome face",
+  "personality": "easygoing, sleepy, aloof, affection on his terms",
+  "expression": "a sleepy, contented look",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "brown",
+    "#6a4528"
+   ],
+   [
+    "cream",
+    "#efe4cc"
+   ]
+  ],
+  "clothes": "a loose moss-green vest hanging open over his bare chest, a braided brown leather collar, cream wrap sash, fitted brown leather pants with a visible bulge at the crotch, soft cream boots",
+  "gear": "a braided leather lead, with his big orange striped tiger companion at his side in every battle pose",
+  "details": "a tiger-claw charm on a cord, a leaf tucked in his hair",
+  "poses": {
+   "splash": "lounging on the back of his big tiger as it pounces forward, propped on one elbow, legs dangling, giving the viewer a sleepy smile",
+   "idle": "leaning against the big tiger standing beside him, one hand scratching its ear",
+   "attack": "one arm flung out pointing to the right as the tiger, in front of him, leaps and swipes with its claws",
+   "hurt": "stumbling back with one arm raised, wincing, the tiger at his side snarling to the right, the vest torn and a pant leg ripped",
+   "cheer": "arms around the tiger's neck, cheek pressed to its fur, eyes closed happily",
+   "work": "animal handling: napping against a resting pack mule"
+  },
+  "changed": [
+   "face",
+   "body",
+   "gear",
+   "attack",
+   "hurt"
+  ]
+ },
+ {
+  "name": "Catkin hedge witch",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Nature",
+  "archetype": "Lithe catboy",
+  "persona": "Playful tease",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim-toned, outdoorsy young man with a bare midriff and light abs, a flicking sandy tail",
+  "face": "a human face with sandy cat ears and no fur, messy sandy-brown hair with a leaf in it, sun-tanned skin, bright green eyes, a fang in a sunny grin",
+  "personality": "sunny, mischievous, chatty, loves teasing",
+  "expression": "a sunny, teasing grin",
+  "colors": [
+   [
+    "leaf green",
+    "#4f9a3a"
+   ],
+   [
+    "earth brown",
+    "#6a4a2e"
+   ],
+   [
+    "wheat",
+    "#e0c98a"
+   ]
+  ],
+  "clothes": "a wheat-colored linen crop shirt with the sleeves rolled, a vine choker, a leaf-green scarf, fitted earth-brown shorts with a visible bulge at the crotch, wrapped calves and sandals",
+  "gear": "a sickle and a herb basket",
+  "details": "a flower behind one ear, green ink on his fingertips",
+  "poses": {
+   "splash": "a playful sideways hop with the sickle twirling, the basket swinging, leaves scattering around him, grinning at the viewer over his shoulder",
+   "idle": "the basket on his hip, the sickle tapping his shoulder",
+   "attack": "a sweeping sickle slash to the right, vines whipping out with it",
+   "hurt": "knocked back onto one hand, herbs spilling, the shirt torn and the shorts ripped at the hem",
+   "cheer": "tossing a handful of petals into the air, laughing",
+   "work": "nature: crouched to sniff a wildflower, eyes closed"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin gym showoff",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Athletics",
+  "archetype": "Big-cat hunk",
+  "persona": "Playful tease",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: a shredded bodybuilder, broad chest and thick arms, deep abs, a striped tiger tail",
+  "face": "a human face with round tiger ears and no fur, short bleached-blond hair, bronze skin, amber eyes, a confident square jaw",
+  "personality": "vain, flirty, show-off, loves teasing",
+  "expression": "a flirty wink and a smug grin",
+  "colors": [
+   [
+    "neon orange",
+    "#ff6a1a"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "white",
+    "#f2f2ee"
+   ]
+  ],
+  "clothes": "a white tank top cut off at the ribs baring his abs, black wrist sweatbands, a neon-orange waistband, tight black training shorts with a visible bulge at the crotch, orange high-top shoes",
+  "gear": "a heavy iron kettlebell",
+  "details": "a towel slung round his neck, a sweat sheen on his chest",
+  "poses": {
+   "splash": "a one-armed kettlebell press overhead, the other hand on his hip, chest pushed out, winking at the viewer, seen from a low angle",
+   "idle": "the kettlebell dangling from one hand, the other flexing",
+   "attack": "a full-body kettlebell swing smashing to the right",
+   "hurt": "knocked off balance onto one knee, the kettlebell held up to block, the tank top ripped and the shorts torn at the hem",
+   "cheer": "a double-biceps flex, kissing one bicep",
+   "work": "athletics: flexing in a mirror between sets"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin deep miner",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Mining",
+  "archetype": "Big-cat hunk",
+  "persona": "Affectionate sweetheart",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: hulking and broad, a thick chest, sooty thick arms, a short thick lynx tail",
+  "face": "a human face with lynx-tufted ears and no fur, dusty grey hair and stubble, ruddy skin, kind brown eyes, a stubbled rugged jaw",
+  "personality": "gruff, hardworking, devoted, soft for kittens",
+  "expression": "a gruff, warm half-smile",
+  "colors": [
+   [
+    "ochre",
+    "#c8902e"
+   ],
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "denim blue",
+    "#3a5a8a"
+   ]
+  ],
+  "clothes": "a sleeveless ochre work shirt unbuttoned to the belly, soot-streaked over his chest, a wide black leather belt, tight denim-blue work pants with a visible bulge at the crotch, heavy black boots",
+  "gear": "a pickaxe, with a brass miner's headlamp strapped round his forehead",
+  "details": "soot smudges on his cheek, a kitten peeking from his shirt pocket",
+  "poses": {
+   "splash": "braced wide in a huge wind-up, the pickaxe swung back over his shoulder, the headlamp glowing, smiling at the viewer, seen from a low angle",
+   "idle": "the pickaxe resting on one shoulder, the other thumb hooked in his belt",
+   "attack": "a heavy downward pickaxe strike to the right, chips of rock flying",
+   "hurt": "knocked back with the pickaxe haft raised to block, grunting, the shirt torn open and a pant leg ripped",
+   "cheer": "raising the pickaxe overhead with a happy roar",
+   "work": "mining, a break: eating lunch sitting on an ore cart"
+  },
+  "changed": [
+   "face",
+   "body",
+   "gear",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin grumpy cook",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Cooking",
+  "archetype": "Chubby cat",
+  "persona": "Tsundere",
+  "build": "chubby",
+  "furry": false,
+  "body": "a chubby, strong build: a soft, heavyset man with a round belly, a plush chest and thick strong forearms, a fluffy orange-and-white tail",
+  "face": "a human face with orange-and-white cat ears and no fur, orange-and-white hair, warm tan skin, full cheeks, sleepy-lidded brown eyes, a fang in a pout",
+  "personality": "fussy, prickly, flustered when thanked, feeds everyone anyway",
+  "expression": "a flustered pout",
+  "colors": [
+   [
+    "white",
+    "#f4f2ec"
+   ],
+   [
+    "tomato red",
+    "#d23a2a"
+   ],
+   [
+    "olive",
+    "#6a7a3a"
+   ]
+  ],
+  "clothes": "a white shirt with the sleeves rolled up and unbuttoned at the collar, a tomato-red apron knotted low under the belly, an olive neckerchief, fitted olive pants with a visible bulge at the crotch, sturdy clogs",
+  "gear": "a big ladle and a cast-iron pot",
+  "details": "a flour smudge on his cheek, a little chef's hat tilted between his ears",
+  "poses": {
+   "splash": "spinning round with the ladle pointed accusingly at the viewer, the cast-iron pot propped on his hip, apron swinging, pouting with a blush",
+   "idle": "the pot on his hip, tapping the ladle against it, frowning",
+   "attack": "a two-handed swing of the cast-iron pot to the right, stew sloshing",
+   "hurt": "stumbling back with the pot held up as a shield, the apron string snapped and the shirt torn at the shoulder",
+   "cheer": "thrusting a steaming bowl of stew forward to the right with both hands, face turned aside, blushing",
+   "work": "cooking: tasting the stew from the ladle, eyes closed"
+  },
+  "changed": [
+   "face",
+   "body",
+   "cheer"
+  ]
+ },
+ {
+  "name": "Catkin tinker bruiser",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Crafting",
+  "archetype": "Bara cat",
+  "persona": "Earnest good boy",
+  "build": "bara",
+  "furry": false,
+  "body": "a heavily muscled bara build: a hulk of a man with a huge chest and thick arms, a thick curling brown tabby tail",
+  "face": "a human face with brown tabby ears and no fur, messy brown tabby hair, freckled fair skin, bright hazel eyes, a broad honest grin with one fang, goggles pushed up on his head",
+  "personality": "loyal, eager, honest, beams when praised",
+  "expression": "a beaming, eager grin",
+  "colors": [
+   [
+    "canvas tan",
+    "#c8b088"
+   ],
+   [
+    "navy",
+    "#1f2d55"
+   ],
+   [
+    "copper",
+    "#b8693a"
+   ]
+  ],
+  "clothes": "a sweat-damp canvas-tan tank top straining over his chest, a copper-buckled tool harness across his pecs, navy work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+  "gear": "a tool belt and a hand drill",
+  "details": "a pencil behind one ear, copper rings on his fingers",
+  "poses": {
+   "splash": "striding forward with the hand drill braced on his shoulder like a weapon, the other fist pumped, grinning at the viewer, seen from a low angle",
+   "idle": "standing proud with the hand drill held up, the other hand on his hip",
+   "attack": "driving the hand drill forward to the right with both hands, sparks spraying",
+   "hurt": "knocked back with an arm up, the tank top ripped across the chest and the harness strap snapped",
+   "cheer": "both arms up in a big double thumbs-up",
+   "work": "crafting: squinting through a loupe at a tiny gear"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin couture brat",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Tailoring",
+  "archetype": "Pretty androgynous",
+  "persona": "Bratty little devil",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender, delicate young man with a flat chest and a small waist, a fluffy lilac-grey tail",
+  "face": "a human face with fluffy lilac-grey cat ears and no fur, glossy lilac-grey hair in a sleek bob, pale skin, big lash-framed rose eyes, a delicate jaw",
+  "personality": "catty, stylish, bratty, sharp-tongued",
+  "expression": "a catty, smug pout",
+  "colors": [
+   [
+    "lavender",
+    "#a68ad0"
+   ],
+   [
+    "cream",
+    "#efe4cc"
+   ],
+   [
+    "rose",
+    "#d77a8a"
+   ]
+  ],
+  "clothes": "an elegant lavender corset vest laced tight over a sheer cream blouse with puffed sleeves, a rose silk choker, fitted cream trousers with a subtle bulge at the crotch, rose heeled ankle boots",
+  "gear": "shears, a tape measure and a pincushion",
+  "details": "the pincushion worn on his wrist, a rose bow on his tail",
+  "poses": {
+   "splash": "mid twirl with the tape measure whipping out in a long ribbon around him, the shears snipping in one raised hand, looking back at the viewer with a smug pout",
+   "idle": "the tape measure draped round his neck, shears held up, hip cocked",
+   "attack": "a snipping lunge with the shears to the right, the tape measure lashing out like a whip",
+   "hurt": "shrieking as he is knocked back, an arm over his face, the blouse sleeve ripped and the corset laces snapped",
+   "cheer": "a pose with one hand on his hip and the shears held up like a trophy",
+   "work": "tailoring: sewing sequins onto a jacket, humming"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin stray ranger",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Survival",
+  "archetype": "Lithe catboy",
+  "persona": "Lazy aloof",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a lean, weathered young man with light scarred abs, a scruffy dark tabby tail",
+  "face": "a human face with dark tabby ears and no fur, one ear notched, shaggy dark tabby hair, weathered tan skin, half-lidded wary green eyes, a rugged pretty face",
+  "personality": "loner, sleepy, indifferent, soft with strays",
+  "expression": "a wary, sleepy stare",
+  "colors": [
+   [
+    "olive drab",
+    "#5a5e3a"
+   ],
+   [
+    "rust",
+    "#a0522a"
+   ],
+   [
+    "bone",
+    "#e4dccb"
+   ]
+  ],
+  "clothes": "a sleeveless olive-drab hunter's vest with a fringed leather hem hanging open over his scarred abs, a cord choker with a fang, rust arm wraps, fitted olive pants with a visible bulge at the crotch, bone-colored leg wraps and boots",
+  "gear": "a hatchet and a bedroll",
+  "details": "a bone bead in his hair, a scar across his nose",
+  "poses": {
+   "splash": "dropping down from a tree branch into a landing crouch, one hand on the ground, the hatchet in the other, bedroll on his back, looking up at the viewer",
+   "idle": "the hatchet hanging loose in one hand, slouching, ears swiveling",
+   "attack": "a leaping overhand hatchet chop to the right",
+   "hurt": "thrown back with the hatchet up to block, the vest torn off one shoulder and a pant leg ripped",
+   "cheer": "a small nod and a lazy two-finger salute",
+   "work": "survival: asleep stretched along a tree branch, tail dangling"
+  },
+  "changed": [
+   "face",
+   "body",
+   "clothes"
+  ]
+ },
+ {
+  "name": "Catkin stage idol",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Performance",
+  "archetype": "Pretty androgynous",
+  "persona": "Playful tease",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender young man with a dancer's body, a flat chest, a slim waist and long legs, a fluffy tuxedo tail",
+  "face": "a human face with fluffy tuxedo cat ears and no fur, glossy long black-and-white hair, fair skin, big lash-framed violet eyes with liner, a delicate jaw",
+  "personality": "flamboyant, flirty, mischievous, craves applause",
+  "expression": "a flirty wink with a sly smile",
+  "colors": [
+   [
+    "magenta",
+    "#c21e78"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "clothes": "a glittering magenta fitted stage jacket open over a black mesh top, a silver chain belt, tight black leather pants with a visible bulge at the crotch, silver-heeled boots",
+  "gear": "a lute",
+  "details": "a silver star earring, glitter on his cheekbones",
+  "poses": {
+   "splash": "a dramatic back-arched dance spin, the lute held high in one hand, hair whipping, winking at the viewer",
+   "idle": "the lute slung behind his back, posing with a hand on his hip",
+   "attack": "striking a power chord on the lute toward the right, a wave of sound rings bursting out",
+   "hurt": "knocked back clutching the lute to his chest, the jacket ripped and the mesh top torn",
+   "cheer": "blowing kisses with both hands",
+   "work": "performance: bowing deeply after a song, the lute held out to the side"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin silver broker",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Negotiation",
+  "archetype": "Regal tall cat",
+  "persona": "Arrogant noble",
+  "build": "regal tall",
+  "furry": false,
+  "body": "a regal tall build: a tall, sharp man with long limbs and a lean chest, a long spotted snow-leopard tail",
+  "face": "a human face with pale snow-leopard ears and no fur, slicked-back silver hair, olive skin, cool emerald eyes, a sharp aristocratic face",
+  "personality": "smug, calculating, coolly superior, ruthless with numbers",
+  "expression": "a smug, appraising smile",
+  "colors": [
+   [
+    "dove grey",
+    "#a8a8aa"
+   ],
+   [
+    "emerald",
+    "#1f8a5a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothes": "a long tailored dove-grey coat, an emerald waistcoat unbuttoned over a white shirt open at the throat, a gold watch chain, fitted grey trousers with a visible bulge at the crotch, polished black shoes",
+  "gear": "a ledger and a coin purse",
+  "details": "gold-rimmed spectacles on a chain, a gold signet ring",
+  "poses": {
+   "splash": "lounging back on a stack of coin chests, leaning on one elbow, one long leg crossed high over the other, flicking a gold coin up toward the viewer with his thumb",
+   "idle": "the ledger tucked under one arm, flipping a coin",
+   "attack": "flinging a handful of heavy gold coins to the right, coat flaring",
+   "hurt": "pushed back clutching the ledger, the coat torn at the hem and the waistcoat ripped open",
+   "cheer": "fanning himself with a handful of banknotes, smirking",
+   "work": "negotiation: counting coins from the purse with a smile"
+  },
+  "changed": [
+   "face",
+   "body",
+   "details",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin field marshal",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Leadership",
+  "archetype": "Regal tall cat",
+  "persona": "Arrogant noble",
+  "build": "regal tall",
+  "furry": false,
+  "body": "a regal tall build: a tall, commanding man with long limbs and a lean chest, a long russet tabby tail",
+  "face": "a human face with lynx-tufted ears and no fur, russet tabby hair swept back, tan skin, cool green eyes, a scar over one brow, a sharp aristocratic face",
+  "personality": "proud, commanding, calculating, coolly superior",
+  "expression": "a cool, superior stare",
+  "colors": [
+   [
+    "forest green",
+    "#2a4a2e"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "brown leather",
+    "#6a4528"
+   ]
+  ],
+  "clothes": "a long forest-green military greatcoat with gold epaulettes worn open over a shirt unbuttoned to the chest, a brown leather cross-belt, fitted brown leather breeches with a visible bulge at the crotch, tall polished boots",
+  "gear": "a signal horn and a rolled map",
+  "details": "gold medals on the coat, a gold ring on his tail",
+  "poses": {
+   "splash": "one boot up on a rock, the rolled map pointed forward past the viewer, the greatcoat flaring in the wind, chin raised",
+   "idle": "hands clasped behind his back, the horn at his hip",
+   "attack": "blowing the signal horn toward the right, the map raised in the other hand",
+   "hurt": "stepping back with an arm up, the greatcoat torn and a breeches leg ripped, a cold glare",
+   "cheer": "a crisp salute with the faintest smirk",
+   "work": "leadership: pointing at a map on a table without looking up"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin panther enforcer",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Intimidation",
+  "archetype": "Big-cat hunk",
+  "persona": "Predatory hunter",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: towering and scarred, a huge chest and arms, a lashing black panther tail",
+  "face": "a human face with black panther ears and no fur, a shaved head, dark brown skin, burning gold eyes, a rugged jaw, bared fangs",
+  "personality": "possessive, feral, menacing, hunts prey",
+  "expression": "a predatory snarl with fangs bared",
+  "colors": [
+   [
+    "blood red",
+    "#8a1414"
+   ],
+   [
+    "black",
+    "#16141a"
+   ],
+   [
+    "iron",
+    "#5a5e64"
+   ]
+  ],
+  "clothes": "a sleeveless black leather vest open over his scarred chest, iron-spiked shoulder guard, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-toed boots",
+  "gear": "a spiked club",
+  "details": "a scar slashed across one eye, an iron ring through one ear",
+  "poses": {
+   "splash": "stalking toward the viewer hunched forward, the spiked club dragging behind him, fangs bared, tail lashing, seen from a low angle",
+   "idle": "the club over one shoulder, leaning forward with a predatory glare",
+   "attack": "a brutal overhead club smash down to the right",
+   "hurt": "driven back with the club raised to block, snarling, the vest ripped and the pants torn at the thigh",
+   "cheer": "licking a fang and laughing low, the club raised",
+   "work": "intimidation: cracking his knuckles and glaring"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin bookish scholar",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Lore",
+  "archetype": "Pretty androgynous",
+  "persona": "Tsundere",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender, soft-featured young man with narrow shoulders and a flat chest, a fluffy cream tail",
+  "face": "a human face with fluffy cream cat ears and no fur, fluffy cream hair, pale skin, big lash-framed blue eyes behind round glasses, a delicate jaw",
+  "personality": "prickly, bookish, flustered, secretly clingy",
+  "expression": "a flustered glare, blushing",
+  "colors": [
+   [
+    "tweed brown",
+    "#7a5a3a"
+   ],
+   [
+    "mustard",
+    "#c8a02e"
+   ],
+   [
+    "cream",
+    "#efe4cc"
+   ]
+  ],
+  "clothes": "an oversized mustard cardigan slipping off one shoulder over a cream shirt, a tweed-brown vest, fitted tweed shorts with a subtle bulge at the crotch, cream knee socks and brown loafers",
+  "gear": "a stack of books and a quill",
+  "details": "ink stains on his fingers, a bookmark ribbon in his hair",
+  "poses": {
+   "splash": "stumbling forward mid-step with an armful of books starting to topple, one hand flung out to catch a falling book, turning to glare at the viewer with a blush",
+   "idle": "hugging the stack of books to his chest",
+   "attack": "hurling a heavy book to the right with all his might",
+   "hurt": "knocked back, books flying, glasses askew, the cardigan torn and the shirt ripped at the shoulder",
+   "cheer": "pushing up his glasses with a proud little smile",
+   "work": "lore: lecturing to an empty room with a raised quill"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin forge master",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Smithing",
+  "archetype": "Big-cat hunk",
+  "persona": "Tsundere",
+  "build": "big-cat hunk",
+  "furry": false,
+  "body": "a big muscular hunk build: broad and sweaty, huge arms and a thick chest, a striped tiger tail",
+  "face": "a human face with round tiger ears and no fur, short dark-grey hair, deep brown skin, amber eyes, a rugged jaw",
+  "personality": "proud, gruff, perfectionist, flustered by praise",
+  "expression": "a proud, gruff frown",
+  "colors": [
+   [
+    "leather brown",
+    "#6a4528"
+   ],
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "forge orange",
+    "#f07a1a"
+   ]
+  ],
+  "clothes": "a heavy brown leather apron over his bare sweaty chest, soot-black leather gloves, a forge-orange headband, tight soot-black pants with a visible bulge at the crotch, heavy boots",
+  "gear": "a smith's hammer and tongs",
+  "details": "burn scars on his forearms, a forge-orange bead in one ear",
+  "poses": {
+   "splash": "the hammer raised high overhead ready to strike, the tongs holding a glowing blade in the other hand, leaning in, sparks flying, glaring at the viewer",
+   "idle": "the hammer resting on his shoulder, the tongs hanging from the other hand",
+   "attack": "a heavy overhead hammer blow down to the right",
+   "hurt": "knocked back with the tongs raised to block, gritting his teeth, the apron strap snapped and the pants torn at the knee",
+   "cheer": "thumping his chest once with a fist, chin up, blushing and refusing to smile",
+   "work": "smithing: hammering a glowing blade on an anvil"
+  },
+  "changed": [
+   "face",
+   "body",
+   "details",
+   "cheer"
+  ]
+ },
+ {
+  "name": "Catkin cat burglar",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Roguery",
+  "archetype": "Lithe catboy",
+  "persona": "Bratty little devil",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim, quick young man with a narrow waist and light abs, a sly black tail",
+  "face": "a human face with black cat ears and no fur, black hair with a white streak, pale skin, sly wine-red eyes, a fang in a smirk",
+  "personality": "bratty, slippery, mean streak, loves shiny things",
+  "expression": "a sly smirk, tongue poking out",
+  "colors": [
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "wine red",
+    "#7a1f2e"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ]
+  ],
+  "clothes": "a cropped black top showing his abs, a bell choker, a wine-red scarf mask pulled down round his neck, tight black pants with a visible bulge at the crotch, brass-buckled belts, soft black boots",
+  "gear": "lockpicks and a dagger",
+  "details": "a stolen gold necklace dangling from his pocket, brass rings on his tail",
+  "poses": {
+   "splash": "a long, low leap through the air, body stretched out flat, the dagger in one hand and a stolen necklace dangling from the other, sticking his tongue out at the viewer",
+   "idle": "twirling the lockpicks on a ring, weight on one hip",
+   "attack": "a quick backhanded dagger slash to the right",
+   "hurt": "thrown back with the dagger up to block, hissing, the top ripped and a pant leg torn",
+   "cheer": "kissing a stolen gold coin",
+   "work": "roguery: picking a lock with his tongue out"
+  },
+  "changed": [
+   "face",
+   "body",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin barn keeper",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "archetype": "Pretty androgynous",
+  "persona": "Tsundere",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender, soft young man with a flat chest and a slim waist, a fluffy orange calico tail",
+  "face": "a human face with fluffy orange calico ears and no fur, glossy orange calico hair, sunburnt fair skin, big lash-framed brown eyes, a delicate jaw",
+  "personality": "prickly with people, sweet to animals, flustered, secretly clingy",
+  "expression": "a pouting blush",
+  "colors": [
+   [
+    "denim blue",
+    "#3a5a8a"
+   ],
+   [
+    "straw",
+    "#e0c070"
+   ],
+   [
+    "red check",
+    "#c22a2a"
+   ]
+  ],
+  "clothes": "an oversized cropped denim-blue hoodie with rolled sleeves slipping off one shoulder and baring his slim waist, a red-check bandana, fitted straw-colored short overalls with one strap undone and a subtle bulge at the crotch, red rubber boots",
+  "gear": "a lead rope and a feed bucket",
+  "details": "straw in his hair, a kitten riding on his shoulder",
+  "poses": {
+   "splash": "backpedalling with the feed bucket held high as three hungry cats leap up after it, glaring at the viewer with a blush",
+   "idle": "the feed bucket in one hand, the lead rope coiled in the other",
+   "attack": "cracking the lead rope like a whip to the right",
+   "hurt": "knocked back, the bucket spilling, the hoodie torn at the shoulder and the overalls ripped at the knee",
+   "cheer": "lifting a kitten to his cheek and smiling despite himself",
+   "work": "animal handling: covered in kittens, pretending to hate it"
+  },
+  "changed": [
+   "face",
+   "body",
+   "clothes",
+   "splash"
+  ]
+ },
+ {
+  "name": "Catkin flirty medic",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Doctor",
+  "archetype": "Lithe catboy",
+  "persona": "Playful tease",
+  "build": "lithe catboy",
+  "furry": false,
+  "body": "a lithe catboy build: a slim-toned, long-legged young man with a slim waist, a long brown tail",
+  "face": "a human face with brown cat ears and no fur, neat brown hair with one loose strand, warm beige skin, mint-green eyes, a fang in a knowing grin",
+  "personality": "calm, flirty, mischievous, overworked",
+  "expression": "a knowing grin and a wink",
+  "colors": [
+   [
+    "white",
+    "#f4f2ec"
+   ],
+   [
+    "mint green",
+    "#7ad0b0"
+   ],
+   [
+    "steel",
+    "#8a929a"
+   ]
+  ],
+  "clothes": "an open white doctor's coat over a fitted mint-green shirt unbuttoned to the chest, a stethoscope draped like a collar, fitted steel-grey trousers with a visible bulge at the crotch, white shoes",
+  "gear": "a doctor's satchel and a stethoscope",
+  "details": "a pen behind one ear, tired shadows under his eyes",
+  "poses": {
+   "splash": "leaning forward toward the viewer twirling the stethoscope, coat flaring, one knee bent, winking",
+   "idle": "the satchel over one shoulder, hands in his coat pockets",
+   "attack": "flinging a vial from the satchel to the right, it bursting into a cloud",
+   "hurt": "knocked back shielding the satchel, the coat ripped and the shirt torn open",
+   "cheer": "a cheeky peace sign with the stethoscope in his teeth",
+   "work": "doctoring: winking while taking a patient's pulse"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ },
+ {
+  "name": "Catkin mad alchemist",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Alchemy",
+  "archetype": "Pretty androgynous",
+  "persona": "Bratty little devil",
+  "build": "pretty androgynous",
+  "furry": false,
+  "body": "a pretty androgynous build: a slender young man with narrow shoulders and a flat chest, a fluffy grey-and-white tail with a singed tip",
+  "face": "a human face with fluffy grey-and-white cat ears and no fur, messy grey-and-white hair, pale skin, big lash-framed violet eyes, a delicate jaw, brass goggles pushed up on his forehead",
+  "personality": "manic, bratty, sharp-tongued, slightly singed",
+  "expression": "a manic, bratty cackle",
+  "colors": [
+   [
+    "bottle green",
+    "#1f5a3a"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ],
+   [
+    "violet",
+    "#7a3ab0"
+   ]
+  ],
+  "clothes": "a fitted bottle-green lab vest over a violet shirt with the sleeves rolled up, brass buckles, fitted green trousers with a subtle bulge at the crotch, buckled brass-toed boots",
+  "gear": "bubbling flasks and a brass mortar",
+  "details": "soot smudges on his nose, a flask clipped to his belt",
+  "poses": {
+   "splash": "hopping back on one foot from a puff of colored smoke, a bubbling flask raised high, cackling at the viewer",
+   "idle": "swirling a bubbling flask, eyes gleaming",
+   "attack": "lobbing a flask to the right, it bursting into violet flames",
+   "hurt": "thrown back by his own explosion, coughing, the vest torn and the shirt ripped and singed",
+   "cheer": "holding a glowing flask up triumphantly, laughing",
+   "work": "alchemy: an experiment just blew up in his face, hair puffed up with soot"
+  },
+  "changed": [
+   "face",
+   "body"
+  ]
+ }
+]
