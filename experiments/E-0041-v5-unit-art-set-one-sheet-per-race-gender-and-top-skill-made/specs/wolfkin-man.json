@@ -54,7 +54,7 @@
   "persona": "Conqueror villain / warlord",
   "build": "bara",
   "furry": true,
-  "body": "a bara furry build: towering and broad, huge rounded pecs under a thick grey ruff, boulder shoulders, heavy thighs, old battle scars across the chest",
+  "body": "a heavily muscled bara furry build: huge furry pecs under a thick grey ruff, boulder shoulders, thick furry arms, a thick solid waist, heavy thighs, old battle scars across the chest",
   "face": "timber-grey fur, grey-brown with a cream muzzle, throat and belly, cold amber eyes, a heavy brow over a long strong muzzle, a thick grey ruff framing the jaw",
   "personality": "ruthless, imperious, patient as a siege; speaks softly before a slaughter",
   "expression": "a cold, heavy-lidded stare with a thin, cruel smile",
@@ -72,18 +72,23 @@
     "#3a2a1e"
    ]
   ],
-  "clothes": "a blackened-bronze gorget and one bronze pauldron over a bare chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a visible bulge at the crotch, bronze-plated greaves",
+  "clothes": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a visible bulge at the crotch, bronze-plated greaves",
   "gear": "a long halberd hung with a torn enemy banner",
   "details": "a necklace of enemy fangs; a notch bitten out of one ear",
   "poses": {
    "splash": "a slow, menacing half-turn, glancing back over his shoulder at the viewer, the halberd held low behind him in both hands ready to sweep, the torn banner trailing, cloak swirling, seen from a low angle",
    "idle": "standing tall and still, the halberd planted upright with the banner hanging, free hand resting on his belt",
-   "attack": "a long thrusting lunge, the halberd point driven far out to the right",
+   "attack": "a huge horizontal sweep of the halberd to the right at full reach, his body twisted into it, the axe blade trailing an arc",
    "hurt": "pushed back a step, the halberd shaft raised crosswise to block, teeth bared, the cloak ripped and one pant leg torn open at the thigh",
    "cheer": "raising the halberd and its torn banner high in one fist, a slow, satisfied smile",
-   "work": "animal handling: brushing down the neck of a black warhorse with one hand, his eyes on the horizon"
+   "work": "animal handling: brushing down the neck of a black warhorse standing beside him, his eyes on the horizon"
   },
-  "changed": []
+  "changed": [
+   "body",
+   "clothes",
+   "attack",
+   "work"
+  ]
  },
  {
   "name": "Wolfkin guardian",
