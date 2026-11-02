@@ -45,6 +45,15 @@ const body = `
     <h1>Four hero specs</h1>
     <p>The proposed look for the four sample units, field by field: build, face, personality and expression, colors, clothes, details and every pose. No new images are made until you say so. The picture on each card is run 10, made from these specs: every splash is now full body, and the game will scale each one by a fixed height per race and gender (wolfkin man 192 cm, human man 178, elf woman 176, catkin woman 156; see the strip below). Fields marked <span class="tag new">changed</span> changed in run 10.</p>
     <figure style="margin:12px 0 0"><img src="img/heights.jpg" alt="The four full-body splashes scaled in code to their heights on one baseline" style="max-width:100%;border-radius:8px"><figcaption>Splashes scaled in code by height, on one baseline</figcaption></figure>
+    <section style="margin-top:20px"><h2 style="margin:0 0 6px">Style test (run 11): the wolfkin's inked look on everyone</h2>
+      <p style="margin:0 0 8px">Why the wolfkin looked different: only his prompt named two art genres ("bara" in his build, "kemono (furry)" in the first line), and the model drew him the way those communities draw (bold inking, hatched muscles, painted shading). Run 11 tries to give everyone that look. Rows, top to bottom: <b>run 10</b> (current), <b>A</b> describes that rendering in words after the style line ("bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows, a rugged, gritty finish"), <b>B</b> names the genre for every sheet ("drawn in the bara and kemono art tradition", saying plainly when a hero has no fur), <b>C</b> is A without "rugged, gritty finish". A gives everyone the look but turns every outfit ragged; B barely moves the human and elf; <b>C gives everyone the look and keeps the clothes whole outside the hurt pose (Claude's pick)</b>.</p>
+      <figure style="margin:0"><img src="img/run11-splash-compare.jpg" alt="Splashes of the four units in rows: run 10, variant A, variant B, variant C" style="max-width:100%;border-radius:8px"><figcaption>Splashes: run 10, A, B, C (top to bottom)</figcaption></figure>
+      <details style="margin-top:8px"><summary>Full sheets: C, A, B, run 10</summary>
+        <img src="img/run11c-four-samples.jpg" alt="Variant C full sheets" style="max-width:100%"><p>C</p>
+        <img src="img/run11a-four-samples.jpg" alt="Variant A full sheets" style="max-width:100%"><p>A</p>
+        <img src="img/run11b-four-samples.jpg" alt="Variant B full sheets" style="max-width:100%"><p>B</p>
+        <img src="img/run10-four-samples.jpg" alt="Run 10 full sheets" style="max-width:100%"><p>Run 10</p>
+      </details></section>
   </header>
   <section class="roster" aria-label="The four units">
     ${Object.entries(UNITS).map(([id, u]) => card(id, u)).join('\n    ')}

@@ -9,7 +9,15 @@ export const HEIGHTS = { // cm, top of head (ears and horns not counted)
   human: { man: 178, woman: 166 }, elf: { man: 186, woman: 176 }, wolfkin: { man: 192, woman: 178 },
   catkin: { man: 168, woman: 156 }, dragonkin: { man: 205, woman: 188 }, orc: { man: 200, woman: 184 },
 };
-export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work }) => `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}: a full-body splash plus six in-battle sprites for a side-view auto-battler.
+// Run 11 (designer: "i like the wolfkin style better though, wish it can be put on everyone"): two variants, VARIANT=a|b|c.
+// a: describe the wolfkin's rendering in words, after D-0319's style line. b: name the art tradition (bara and kemono gacha) for every sheet, saying plainly when the hero has no fur.
+export const RENDER_A = `Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows, a rugged, gritty finish.`;
+// c: a without "rugged, gritty finish", which read as worn, ragged clothes in every pose (run 11a).
+export const RENDER_C = `Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows.`;
+const useLine = (furry, v) => v === 'b'
+  ? `Use: one character's art sheet for a Japanese mobile gacha game drawn in the bara and kemono art tradition, with a cast of humans, elves and beastfolk${furry ? '; this hero is a kemono (furry)' : '; this hero has human skin and no fur'}:`
+  : `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}:`;
+export const sheet = ({ who, furry, splash, idle, attack, hurt, cheer, work, variant = process.env.VARIANT }) => `${useLine(furry, variant)} a full-body splash plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
 Splash (left third): the full body from head to feet, standing upright, seen straight on at eye level, the head near the panel's top edge and both feet on its bottom edge; ${splash}, with bright light streaks and sparks.
@@ -17,5 +25,5 @@ Top row, left to right: 1 idle, full body in three-quarter view facing right, ${
 Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}, clothes torn and scuffed in this pose only (tasteful, safe for work); 5 celebrate, ${cheer}; 6 at their trade, ${work}.
 All six sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
 In every pose except hurt, the clothes are whole and undamaged. Draw every sprite at the same quality, detail and finish as the splash: the same character art at a smaller size, never a simplified or downgraded version.
-${STYLE}
+${STYLE}${variant === 'a' ? '\n' + RENDER_A : variant === 'c' ? '\n' + RENDER_C : ''}
 Background: plain flat solid magenta (#FF00FF); the image holds only the seven figures, their tools and the splash's effects.`;
