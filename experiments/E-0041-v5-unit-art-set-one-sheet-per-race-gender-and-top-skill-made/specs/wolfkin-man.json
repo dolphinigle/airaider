@@ -9,7 +9,7 @@
   "persona": "Hot-blooded himbo",
   "build": "bara",
   "furry": true,
-  "body": "a heavily muscled bara furry build: huge chest, broad shoulders, thick arms and thighs, defined abs",
+  "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
   "face": "husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes",
   "personality": "boisterous, cocky, big-hearted; shouts a lot",
   "expression": "a cocky grin, laughing loudly",
@@ -27,18 +27,23 @@
     "#4a2f1e"
    ]
   ],
-  "clothes": "a battle harness of red leather straps across his chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+  "clothes": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
   "gear": "an oversized, heavy two-handed greatsword",
   "details": "a scar across his muzzle",
   "poses": {
    "splash": "leaping down from above toward the viewer, greatsword raised overhead for a crushing blow, seen from a low angle",
    "idle": "a wide stance with his weight on the back leg, chest pushed out, the greatsword resting on his shoulder",
-   "attack": "a huge two-handed overhead chop down to the right",
+   "attack": "a huge horizontal two-handed sweep of the greatsword out to the right at waist height, his whole body twisted into the swing, the blade at full reach",
    "hurt": "defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn",
    "cheer": "flexing both arms and roaring with joy",
-   "work": "mining, taking a break: wiping the sweat from his brow with one forearm, a pickaxe resting on his shoulder, a pile of broken rock beside him"
+   "work": "mining: a big two-handed pickaxe swing into a boulder at his right, rock chips flying, a pile of broken ore behind him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "body",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin conqueror",
@@ -147,19 +152,21 @@
     "#c0c4cc"
    ]
   ],
-  "clothes": "a cropped charcoal jacket with the sleeves pushed up worn open over a bare chest, a crimson sash, low-slung charcoal pants tight at the hips with a visible bulge at the crotch, silver-buckled thigh straps, knee-high black boots",
+  "clothes": "a cropped charcoal jacket with the sleeves pushed up worn open over his furry chest, a crimson sash, low-slung charcoal pants tight at the hips with a visible bulge at the crotch, silver-buckled thigh straps, knee-high black boots",
   "gear": "twin short sabers",
   "details": "a silver hoop in one ear; a crimson bandana tied around one bicep",
   "poses": {
    "splash": "twisting mid-spin with one leg kicked out, sabers flung wide in a whirl, jacket flaring, grinning at the viewer over his shoulder",
    "idle": "a hip-shot swagger, one saber twirling in his hand, the other resting on his shoulder",
-   "attack": "a lunging cross-slash, both sabers crossing in an X far out to the right",
+   "attack": "a long lunge to the right, front knee deep, one saber thrust out at full reach and the other swept back behind him",
    "hurt": "stumbling back with both sabers crossed to block, wincing, the jacket ripped off one shoulder and one pant leg torn at the knee",
    "cheer": "blowing a kiss with one hand, both sabers in the other, tail wagging",
-   "work": "cooking, showing off: flipping a pancake high out of a pan with one hand and winking"
+   "work": "cooking, showing off: tossing a pancake in a high arc from the pan in one hand to a plate held out at arm's length in the other, winking"
   },
   "changed": [
-   "body"
+   "attack",
+   "work",
+   "clothes"
   ]
  },
  {
@@ -593,18 +600,22 @@
     "#efe4c8"
    ]
   ],
-  "clothes": "a leaf-green sleeveless tunic laced loosely open over his chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots",
+  "clothes": "a leaf-green sleeveless tunic laced loosely open over his furry chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots",
   "gear": "a gardening sickle and an herb satchel",
   "details": "a sprig of leaves tucked behind one ear; a wooden bead bracelet",
   "poses": {
    "splash": "swinging the sickle out wide in a sweeping turn, heavy feet planted wide, vines curling up around his legs, leaves swirling, his face turned to the viewer",
    "idle": "leaning on one hip, the sickle hooked over his shoulder, the satchel at his side",
-   "attack": "sweeping the sickle to the right as thorny vines lash out ahead",
+   "attack": "a long sideways sweep of the sickle to the right as thorny vines lash out far ahead along the ground",
    "hurt": "braced behind his crossed arms, leaves scattering, the tunic torn at the side and the trousers ripped at the thigh",
    "cheer": "a slow, happy stretch with both arms up, a small bird landing on his hand",
-   "work": "nature: napping against a small tree, arms folded over his belly, head tipped back"
+   "work": "nature: lying back for a nap in the grass under a small tree, arms folded over his belly, a small bird perched on him"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin athlete",
@@ -1077,18 +1088,22 @@
     "#1d1b1a"
    ]
   ],
-  "clothes": "a short heavy brown leather bib apron over his bare chest and belly, ending at the hips, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied around his brow, thick leather gloves tucked in the apron, heavy boots",
+  "clothes": "a short heavy brown leather bib apron over his furry chest and belly, ending at the hips, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied around his brow, thick leather gloves tucked in the apron, heavy boots",
   "gear": "a forge hammer and tongs",
   "details": "soot smudges on one cheek; an old burn scar on one forearm",
   "poses": {
    "splash": "hauling the forge hammer back in a wide two-handed wind-up over one shoulder, twisted at the waist, the tongs hanging from his belt, feet planted wide, scowling at the viewer",
    "idle": "the hammer resting on his shoulder, the tongs in the other hand",
-   "attack": "a hammer smash down to the right with all his weight",
+   "attack": "a full sideways swing of the forge hammer to the right, arms outstretched, his weight thrown behind it, sparks bursting ahead",
    "hurt": "bracing behind his raised forearm, growling, the apron strap snapped and the trousers torn at the knee",
    "cheer": "a grudging thumbs-up while looking away, tail wagging despite himself",
-   "work": "smithing: quenching a red-hot blade in a barrel, steam billowing"
+   "work": "smithing: quenching a red-hot blade in a water barrel beside him, steam billowing up and across"
   },
-  "changed": []
+  "changed": [
+   "attack",
+   "work",
+   "clothes"
+  ]
  },
  {
   "name": "Wolfkin thief",

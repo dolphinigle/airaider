@@ -107,4 +107,6 @@ export const UNITS = {
 };
 
 const colorText = cs => cs.map(c => c[0]).join(', ').replace(/, ([^,]*)$/, ' and $1');
-export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.persona ? u.persona.toLowerCase() + ' archetype, ' : ''}${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;
+// Fur research (E-0041 run 20): name the animal ("anthro wolf") and say what covers the chest ("his furry chest", never "bare"); muscle words carry fur; mass words for bara.
+const ANTHRO = { wolfkin: 'anthro wolf' };
+export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()}${u.furry === true && ANTHRO[u.race] ? `, an ${ANTHRO[u.race]} ${u.gender},` : ''} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.persona ? u.persona.toLowerCase() + ' archetype, ' : ''}${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;
