@@ -22,14 +22,17 @@ const POSES = { // run 4: each sheet deals one variant per slot, so sheets don't
   catkin: ['standing in a loose, playful stance, one dagger flipped in her hand', 'a fast lunging double slash with both daggers', 'spun half around by the hit, head snapped aside, one eye shut in pain', 'jumping up with both daggers raised, tail swishing'],
 };
 // designer, 2026-11-02: "kemono (furry)" only for furry units
+// run 7 (designer: "ok try that style next"): one concrete era-and-medium reference plus a lighting mood, per OpenAI's guide and community advice, in place of the stack of technique words.
+const STYLE2 = `Style: polished 2D character art from a 2020s Japanese mobile gacha RPG: clean anime cel shading, crisp lineart, bright saturated colors, bright even lighting.`;
+const STYLE_NOW = process.env.STYLE === '2' ? STYLE2 : STYLE;
 const sheet = ([who, work, splash], [idle, attack, hurt, cheer], furry) => `Use: one character's art sheet for a Japanese anime mobile gacha game${furry ? ' with kemono (furry) heroes' : ''}: a splash portrait plus six in-battle sprites for a side-view auto-battler.
 Subject: ${who}. The same character, identical design, drawn seven times.
 Layout: the left third of the image holds the splash; the right two thirds hold the six sprites in a grid of 3 columns and 2 rows, one sprite centered in each cell, with wide empty gaps between cells.
 Splash (left third, filling its full height): ${splash}, with bright light streaks and sparks.
 Top row, left to right: 1 idle, full body in three-quarter view facing right, ${idle}; 2 walk, mid-stride walking to the right, one leg forward; 3 attack to the right, ${attack}.
 Bottom row, left to right: 4 hurt by a blow from the right, ${hurt}; 5 celebrate, ${cheer}; 6 working at their trade, ${work}, side view facing right.
-All six sprites share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
-${STYLE}
+All six sprites face right, toward the enemy side, and share one scale, each standing on its cell's bottom edge, the tallest about 85% of the cell height, every sprite whole inside its own cell.
+${STYLE_NOW}
 Background: plain flat solid magenta (#FF00FF); the image holds only the seven figures, their tools and the splash's effects.`;
 // run 5: node gen.mjs <race> <man|woman> <skill...> composes from tables.mjs; the old ids (run 1-4) still work.
 const [id, gender, ...skillWords] = process.argv.slice(2);
