@@ -1,5 +1,6 @@
 // E-0041: run 3 = D-0319's prompt verbatim (E-0037 gen3.mjs) with only the subject, the work line and a per-sheet splash pose changed. Four samples for a fixed unit art set (race x gender x top skill), made hot; the D-0319 sheet and prompt from E-0037 run 5.
 //   node gen.mjs <wolfkin|human|elf|catfolk>
+//   node gen.mjs spec <specs file, e.g. wolfkin-man|foes> <name or skill>   (sampling: one full spec, the same prompt as specs-page.mjs)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -37,11 +38,14 @@ ${STYLE_NOW}
 Background: plain flat solid magenta (#FF00FF); the image holds only the seven figures, their tools and the splash's effects.`;
 // run 5: node gen.mjs <race> <man|woman> <skill...> composes from tables.mjs; the old ids (run 1-4) still work.
 const [id, gender, ...skillWords] = process.argv.slice(2);
-let ARGS;
-if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
+let ARGS, specTag;
+if (id === 'spec') { const want = skillWords.join(' ').toLowerCase(), sp = JSON.parse(fs.readFileSync(path.join(here, 'specs', `${gender}.json`), 'utf8')).find(s => s.name.toLowerCase() === want || s.skill.toLowerCase() === want);
+  if (!sp) { console.error('no spec', gender, want); process.exit(1); }
+  ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(sp), furry: sp.furry, foe: gender === 'foes', ...sp.poses }); specTag = sp.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
+else if (gender) { const c = compose(id, gender, skillWords.join(' ')); ARGS = [[c.subject, c.work, c.splash], [c.idle, c.attack, c.hurt, c.cheer], !!c.fur]; fs.writeFileSync(path.join(here, 'raw', `${id}-${gender}.json`), JSON.stringify(c, null, 1)); }
 else if (UNITS[id]) { const u = UNITS[id]; ARGS = null; globalThis.PROMPT = sheetV2({ who: subject(u), furry: u.furry, ...u.poses }); } // run 8+: prompt.mjs
 else ARGS = [HEROES[id], POSES[id], true];
-const tag = (gender ? `${id}-${gender}` : id) + (process.env.RUN ? '-' + process.env.RUN : '');
+const tag = specTag ? specTag + (process.env.RUN ? '-' + process.env.RUN : '') : (gender ? `${id}-${gender}` : id) + (process.env.RUN ? '-' + process.env.RUN : '');
 const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
   body: JSON.stringify({ model: 'gpt-image-2', prompt: ARGS ? sheet(...ARGS) : globalThis.PROMPT, size: '2048x1024', quality: process.env.QUALITY || 'low', n: 1 }) });
 const j = await r.json();
