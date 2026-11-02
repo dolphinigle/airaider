@@ -312,18 +312,18 @@
   "posture": "kneeling"
  },
  {
-  "name": "Wolfkin chakram brat",
+  "name": "Wolfkin chakram showoff",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Throwing",
   "archetype": "Curvy hourglass",
   "persona": "Sullen bad girl (punk tsundere)",
-  "build": "compact curvy hourglass",
+  "build": "tall curvy hourglass",
   "furry": false,
-  "body": "a curvy hourglass build: compact and springy, full bust, narrow waist, round hips, thick thighs, ginger wolf ears with cream insides and a fluffy ginger wolf tail with a cream tip",
-  "face": "a human face with no fur, a short fluffy ginger bob with bangs, rosy fair skin, bright brown eyes, a small button nose",
-  "personality": "bratty, sarcastic, show-off, secretly loyal",
-  "expression": "a bratty grin with her tongue out",
+  "body": "a curvy hourglass build: tall and springy with long toned legs, full bust, narrow waist, round hips, thick thighs, ginger wolf ears with cream insides and a fluffy ginger wolf tail with a cream tip",
+  "face": "a human face with no fur, a mature face with high cheekbones and a sharp jaw, a choppy shoulder-length ginger shag swept to one side, rosy fair skin, bright brown eyes with winged eyeliner",
+  "personality": "cocky, sarcastic, show-off, secretly loyal",
+  "expression": "a cocky, teasing smirk",
   "colors": [
    [
     "sunny yellow",
@@ -338,21 +338,29 @@
     "#f6f6f2"
    ]
   ],
-  "clothes": "a cropped sunny-yellow zip jacket with teal sleeves over a white tube top, teal hot pants, white and teal striped thigh-high socks, chunky yellow boots",
+  "clothes": "a cropped sunny-yellow zip jacket with teal sleeves over a white tube top, teal hot pants, teal thigh-high stockings with white tops, chunky yellow boots",
   "gear": "a ring of steel chakrams",
-  "details": "a yellow star hair clip, a teal bandage on one cheek",
+  "details": "silver hoop earrings, a teal bandage on one cheek",
   "poses": {
-   "splash": "spinning on one foot mid-throw with the other leg kicked up behind, a chakram leaving her fingers and more orbiting her wrist, sticking her tongue out at the viewer",
+   "splash": "spinning on one foot mid-throw with the other leg kicked up behind, a chakram leaving her fingers and more orbiting her wrist, smirking at the viewer",
    "idle": "a hand on her hip, a chakram spinning on one raised finger",
    "attack": "a whipping sidearm throw to the right, the arm flung out at full reach, a chakram flying far ahead",
-   "hurt": "tumbling back onto her rear with her arms up, wailing, the jacket ripped off one shoulder and a sock torn",
-   "cheer": "catching a returning chakram and flashing a smug peace sign",
+   "hurt": "knocked back onto one hip with her arms up to guard, cursing, the jacket ripped off one shoulder and a stocking torn",
+   "cheer": "catching a returning chakram and flashing a smug two-finger salute",
    "work": "performing: lounging on her side on top of a long crate, spinning a chakram on one outstretched finger, looking bored"
   },
   "changed": [
-   "furry",
+   "name",
+   "build",
    "body",
-   "face"
+   "face",
+   "personality",
+   "expression",
+   "clothes",
+   "details",
+   "splash",
+   "hurt",
+   "cheer"
   ]
  },
  {
@@ -1248,18 +1256,18 @@
   ]
  },
  {
-  "name": "Wolfkin shy stable girl",
+  "name": "Wolfkin horse trainer",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Animal Handling",
-  "archetype": "Petite",
-  "persona": "Shy sweetheart",
-  "build": "petite",
+  "archetype": "Toned athletic beauty",
+  "persona": "Soft-spoken ranch woman",
+  "build": "tall toned athletic",
   "furry": false,
-  "body": "a petite adult build: small and slight, cute curves, quick and light, big fluffy fox-red wolf ears with black tips and a big fluffy fox-red wolf tail",
-  "face": "a human adult face with no fur, messy fox-red hair with long bangs, freckled light brown skin, big brown eyes",
-  "personality": "timid, gentle, blushes easily, brave only with horses",
-  "expression": "a shy, blushing smile with eyes downcast",
+  "body": "a toned athletic build: tall and long-legged, strong toned shoulders and arms from handling horses, a firm toned belly, full chest, curvy hips, strong thighs, big fluffy fox-red wolf ears with black tips and a big fluffy fox-red wolf tail",
+  "face": "a human face with no fur, a mature face with defined cheekbones and a strong jaw, long fox-red hair in a loose low braid over one shoulder, freckles across tanned light brown skin, warm brown eyes",
+  "personality": "reserved, gentle, soft-spoken with people; calm and fearless with horses",
+  "expression": "a quiet, warm half-smile",
   "colors": [
    [
     "denim blue",
@@ -1274,21 +1282,34 @@
     "#c49a6c"
    ]
   ],
-  "clothes": "a cropped tan shirt tied at the front, short denim-blue overalls, brown riding boots",
+  "clothes": "a tan work shirt with rolled sleeves, unbuttoned at the collar and knotted above the navel, high-waisted denim-blue riding jeans, a brown leather belt, tall brown riding boots",
   "gear": "a rope halter and a riding crop",
-  "details": "a straw hat hanging on her back by its cord, a plaster on one knee",
+  "details": "a straw hat hanging on her back by its cord, leather work gloves tucked in her belt",
   "poses": {
-   "splash": "hopping down from a fence rail with both arms out for balance, one leg kicked back, the rope halter swinging, a surprised shy smile at the viewer",
-   "idle": "the rope halter hugged to her chest, fidgeting",
-   "attack": "a snapping crop swipe out to the right at full reach with her eyes squeezed shut, the rope halter flying behind",
-   "hurt": "tumbling back onto her rear with her arms over her head, teary, an overall strap snapped and the shirt torn at the hem",
-   "cheer": "a happy little jump with both fists up, blushing",
-   "work": "riding bareback on a small shaggy pony trotting to the right, laughing"
+   "splash": "vaulting down from a fence rail, one hand pushing off the rail and the other arm out for balance, one leg kicked back, the rope halter swinging, a calm half-smile at the viewer",
+   "idle": "the rope halter coiled in one hand at her hip, the other hand rubbing the back of her neck shyly",
+   "attack": "a snapping crop swipe out to the right at full reach, eyes narrowed in focus, the rope halter flying behind",
+   "hurt": "knocked back onto one knee with an arm raised to guard, wincing, a shirt sleeve torn and the jeans ripped at one thigh",
+   "cheer": "tipping the straw hat back with a warm, proud smile, tail wagging",
+   "work": "riding bareback on a big shaggy horse trotting to the right, laughing"
   },
   "changed": [
-   "furry",
+   "name",
+   "archetype",
+   "persona",
+   "build",
    "body",
-   "face"
+   "face",
+   "personality",
+   "expression",
+   "clothes",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {

@@ -135,8 +135,8 @@
   "persona": "Aloof kuudere",
   "build": "bishounen dragon",
   "furry": "scales",
-  "body": "a slender-athletic bishounen dragon build: youthful adult anthro dragon, defined abs and shoulders, a slim whip tail",
-  "face": "a slender dragon head with a short tapered snout and short horns, sleek black red-edged scales with a tan belly and throat, shaggy black hair falling over one eye, half-lidded red eyes",
+  "body": "a slender-athletic bishounen dragon build: a grown adult anthro dragon man, tall, defined abs and shoulders, a slim whip tail",
+  "face": "a slender dragon head with a long tapered snout, a defined jaw and short horns, sleek black red-edged scales with a tan belly and throat, shaggy black hair falling over one eye, half-lidded red eyes",
   "personality": "cool, lazy, reserved, quietly devoted; deadly when awake",
   "expression": "a bored, half-lidded stare, on the edge of a yawn",
   "colors": [
@@ -165,7 +165,8 @@
    "work": "roguery: napping sprawled along a long pile of stolen gold coins and goblets, one arm behind his head, tail flicking"
   },
   "changed": [
-   "splash"
+   "body",
+   "face"
   ]
  },
  {
@@ -262,7 +263,7 @@
   "persona": "Aloof kuudere",
   "build": "bishounen dragon",
   "furry": "scales",
-  "body": "a slim-athletic bishounen dragon build: youthful adult anthro dragon, long arms, tight abs, a slim agile tail",
+  "body": "a slim-athletic bishounen dragon build: a grown adult anthro dragon man, tall, long arms, tight abs, a slim agile tail",
   "face": "a sleek dragon head with a narrow snout and short horns, slate-grey scales with an ivory belly and throat, messy ash-blond hair, cool pale green eyes",
   "personality": "quiet, cool, patient, watchful; secretly attached",
   "expression": "a calm, focused stare with almost no expression",
@@ -292,7 +293,7 @@
    "work": "survival: sitting cross-legged by a campfire whittling an arrow shaft, a long row of finished arrows laid out beside him"
   },
   "changed": [
-   "splash"
+   "body"
   ],
   "posture": "crouching"
  },
@@ -305,10 +306,10 @@
   "persona": "Cocky hothead",
   "build": "bishounen dragon",
   "furry": "scales",
-  "body": "a compact athletic bishounen dragon build: youthful adult anthro dragon, defined abs and shoulders, a slim tail",
-  "face": "a dragon head with a short cheeky snout and short horns, copper scales with a tan belly and throat, curly auburn hair, bright teal eyes",
+  "body": "a lean athletic bishounen dragon build: a grown adult anthro dragon man, tall and long-limbed, defined abs and broad shoulders, a slim tail",
+  "face": "a dragon head with a strong angular snout, a defined jaw and short horns, copper scales with a tan belly and throat, curly auburn hair, bright teal eyes",
   "personality": "cheeky, boastful, a flirt; picks fights for fun",
-  "expression": "a cocky grin with the tip of his tongue poking out",
+  "expression": "a cocky, lopsided grin showing one fang",
   "colors": [
    [
     "copper",
@@ -335,8 +336,9 @@
    "work": "cooking: flipping a long row of skewers over a grill beside him, licking sauce off one finger"
   },
   "changed": [
-   "attack",
-   "work"
+   "body",
+   "face",
+   "expression"
   ]
  },
  {
@@ -436,7 +438,7 @@
   "persona": "Cocky hothead",
   "build": "bishounen dragon",
   "furry": "scales",
-  "body": "a wiry athletic bishounen dragon build: youthful adult anthro dragon, defined abs, a slim tail crackling with sparks",
+  "body": "a wiry athletic bishounen dragon build: a grown adult anthro dragon man, tall, defined abs, a slim tail crackling with sparks",
   "face": "a sharp dragon head with a narrow snout and short jagged horns, yellow scales with an ivory belly and throat, a messy dark brown mullet, violet eyes",
   "personality": "hyper, reckless, cocky; picks fights",
   "expression": "a wild, reckless grin",
@@ -466,7 +468,7 @@
    "work": "athletics: a long low sprinting stride to the right, fingertips just off the ground, sparks trailing at his heels"
   },
   "changed": [
-   "splash"
+   "body"
   ]
  },
  {
@@ -784,10 +786,10 @@
   "persona": "Tsundere rival",
   "build": "soft chubby",
   "furry": "scales",
-  "body": "a soft chubby dragon build: big soft anthro dragon, round belly and a soft thick chest, plush arms and thighs, chubby cheeks, bronze scale plates on the shoulders, a thick tail",
-  "face": "a round, chubby-cheeked dragon head with a short snout and swept-back horns, bronze scales with an ivory belly and throat, brown hair under an olive bandana, brass-gold eyes",
+  "body": "a soft chubby dragon build: a big, broad grown adult anthro dragon man, round belly and a soft thick chest, plush arms and thighs, bronze scale plates on the shoulders, a thick tail",
+  "face": "a broad, heavy-jawed dragon head with a short blunt snout and swept-back horns, bronze scales with an ivory belly and throat, brown hair under an olive bandana, brass-gold eyes under a heavy brow ridge",
   "personality": "prickly, competitive, inventive; secretly soft",
-  "expression": "a pouting scowl with flushed cheeks",
+  "expression": "a grumpy scowl with flushed cheeks",
   "colors": [
    [
     "olive",
@@ -814,7 +816,9 @@
    "work": "crafting: hunched over a workbench beside him fitting a tiny gear into a little music box, glancing around so no one sees the gift"
   },
   "changed": [
-   "splash"
+   "body",
+   "face",
+   "expression"
   ]
  },
  {
@@ -823,13 +827,13 @@
   "gender": "man",
   "skill": "Tailoring",
   "archetype": "Lanky dragon",
-  "persona": "Timid hatchling",
+  "persona": "Shy bookish artisan",
   "build": "lanky",
   "furry": "scales",
   "body": "a lanky dragon build: tall thin anthro dragon, long neck and long limbs, narrow waist, lean wiry chest, slender hands, a long whip tail",
-  "face": "a delicate dragon head with a slender snout and small elegant horns, rose-pink scales with a tan belly and throat, lilac hair in a low tail over one shoulder, big shy plum eyes",
+  "face": "a refined dragon head with a long slender snout, a defined jaw and elegant swept-back horns, rose-pink scales with a tan belly and throat, lilac hair in a low tail over one shoulder, shy plum eyes under long lashes",
   "personality": "nervous, polite, eager to please; blushes when praised",
-  "expression": "a shy, flustered look, blushing",
+  "expression": "a shy, flustered look, a faint flush along his snout",
   "colors": [
    [
     "plum",
@@ -849,15 +853,18 @@
   "details": "small round glasses, a tape measure draped round his neck",
   "poses": {
    "splash": "stretching up on tiptoe, startled, the silver shears snipping open overhead, the tape measure unspooling in a long ribbon around him, the long tail curling, glancing shyly at the viewer",
-   "idle": "standing pigeon-toed, holding the shears to his chest with both hands",
+   "idle": "standing tall with his long legs crossed at the ankle, holding the shears to his chest with both hands",
    "attack": "a long-armed lunge to the right, the silver shears snipping shut at full reach, the tape measure streaming behind",
    "hurt": "flinching back with his arms up and his tail curled round his legs, the waistcoat torn open and the shirt ripped off one shoulder",
-   "cheer": "a little bashful hop, hands clasped by his cheek",
+   "cheer": "a bashful courtly bow, one hand pressed to his chest",
    "work": "tailoring: kneeling with pins in his mouth beside a dress form, hemming the long coat on it"
   },
   "changed": [
-   "attack",
-   "work"
+   "persona",
+   "face",
+   "expression",
+   "idle",
+   "cheer"
   ]
  },
  {
@@ -1165,7 +1172,7 @@
   "persona": "Tsundere rival",
   "build": "bishounen dragon",
   "furry": "scales",
-  "body": "a slim-athletic bishounen dragon build: youthful adult anthro dragon, defined abs, a slim agile tail",
+  "body": "a slim-athletic bishounen dragon build: a grown adult anthro dragon man, tall, defined abs, a slim agile tail",
   "face": "a sleek dragon head with a narrow snout and short horns, smoky grey scales with a tan belly and throat, tousled dark hair, sharp green eyes",
   "personality": "smug, prickly, silver-tongued; secretly soft",
   "expression": "a smug smirk with one eye narrowed",
@@ -1195,7 +1202,7 @@
    "work": "roguery: leaning on a wall with a sweet, innocent smile, a stolen ring of keys dangling from his long tail stretched out behind him"
   },
   "changed": [
-   "splash"
+   "body"
   ],
   "posture": "crouching"
  },

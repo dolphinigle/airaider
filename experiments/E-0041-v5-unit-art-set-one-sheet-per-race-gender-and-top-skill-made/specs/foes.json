@@ -359,11 +359,11 @@
   "skill": "Normal",
   "archetype": "Lithe cultist",
   "persona": "Unhinged zealot",
-  "build": "slim, lithe",
+  "build": "tall, slim, lithe",
   "tone": "attractive",
   "furry": false,
-  "body": "a slim, lithe figure with a bare midriff, a narrow waist and curving hips, glowing sigil tattoos on her stomach and arms",
-  "face": "long black hair with a single violet streak, pale skin, wide teal-glowing eyes, small glowing eye-shaped tattoos under each eye, dark lipstick",
+  "body": "a tall, slim, lithe adult woman with a bare toned midriff, a narrow waist, curving hips and a full bust, glowing sigil tattoos on her stomach and arms",
+  "face": "long black hair with a single violet streak, pale skin, wide teal-glowing eyes, sharp cheekbones, a mature adult face, small glowing eye-shaped tattoos under each eye, dark lipstick",
   "personality": "ecstatic, unhinged, giggling",
   "expression": "a wide, giddy grin, eyes wide and glowing, head tilted",
   "colors": [
@@ -392,7 +392,9 @@
    "work": "a second spell: chanting from the floating open tome as long teal tendrils of light lash far out to the right"
   },
   "changed": [
-   "splash"
+   "build",
+   "body",
+   "face"
   ],
   "foe": true,
   "posture": "crouching"

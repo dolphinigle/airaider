@@ -95,9 +95,9 @@
   "build": "tall knightly high elf",
   "furry": false,
   "body": "a tall elegant high elf build: very tall, long legs, slim waist, medium bust, an upright knightly posture",
-  "face": "long straight chestnut hair tied with a green ribbon, rosy fair skin, long pointed ears, bright green eyes, a small firm chin, a flush across her cheeks",
+  "face": "long straight chestnut hair tied with a green ribbon, rosy fair skin, long pointed ears, bright green eyes, high cheekbones and a firm, defined jaw, a faint flush across her cheeks",
   "personality": "honorable, stubborn, defiant, secretly warm",
-  "expression": "a stern frown with puffed cheeks, eyes darting away",
+  "expression": "a stern frown, lips pressed tight, eyes darting away",
   "colors": [
    [
     "burnished bronze",
@@ -121,10 +121,12 @@
    "attack": "stepping forward behind her raised shield, the mace swung out wide to the right at full reach",
    "hurt": "crouched behind the shield as it takes a blow, the tabard torn and a breastplate strap snapped, one legging ripped at the knee, gritting her teeth",
    "cheer": "a curt mace salute with her nose in the air, blushing, glancing sideways to see if anyone noticed",
-   "work": "cooking: stirring a huge stew pot beside her with a long ladle, her other arm held out to block anyone from helping, pouting"
+   "work": "cooking: stirring a huge stew pot beside her with a long ladle, her other arm held out to block anyone from helping, lips pressed in a stubborn line"
   },
   "changed": [
-   "splash"
+   "face",
+   "expression",
+   "work"
   ]
  },
  {
@@ -303,14 +305,14 @@
   "race": "elf",
   "gender": "woman",
   "skill": "Throwing",
-  "archetype": "Petite slender elf",
+  "archetype": "Lithe elf acrobat",
   "persona": "Playful tease",
-  "build": "petite slender adult",
+  "build": "tall lithe acrobat",
   "furry": false,
-  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs",
-  "face": "long teal hair in a high side tail, light tan skin, long pointed ears, a calm ageless adult face, mischievous coral eyes",
+  "body": "a lithe elf acrobat build: tall and slim, long toned legs, a toned midriff, a medium bust, a grown woman's figure",
+  "face": "long teal hair in a high side tail, light tan skin, long pointed ears, a sly adult face with high cheekbones, mischievous coral eyes",
   "personality": "mischievous, flirty, centuries-bored, sneaky",
-  "expression": "a sly, teasing smirk, the tip of her tongue poking out",
+  "expression": "a sly, teasing smirk, one brow raised",
   "colors": [
    [
     "teal",
@@ -332,13 +334,18 @@
    "splash": "springing high in a twisting backflip, body arched sideways, two chakrams flung out in glittering arcs, the side tail whipping, winking at the viewer",
    "idle": "bouncing on her toes, a chakram spinning on one finger",
    "attack": "a low sidearm throw to the right, her arm fully extended, a chakram whirling far ahead",
-   "hurt": "tumbled back onto her bottom with one arm up to shield her face, the tunic's tie snapped and held shut with one hand, the shorts torn at one thigh, pouting",
-   "cheer": "pulling down one eyelid and sticking out her tongue, a chakram twirling on a finger",
+   "hurt": "tumbled back onto one hip with one arm up to shield her face, the tunic's tie snapped and held shut with one hand, the shorts torn at one thigh, a sharp wince",
+   "cheer": "blowing a kiss at the viewer with a wink, a chakram twirling on a finger",
    "work": "roguery: juggling stolen trinkets in a wide arc between her hands, a purse, a ring and a pocket watch, with a sly grin"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "hurt",
+   "cheer"
   ]
  },
  {
@@ -784,12 +791,12 @@
   "race": "elf",
   "gender": "woman",
   "skill": "Crafting",
-  "archetype": "Petite slender elf",
+  "archetype": "Slender elf engineer",
   "persona": "Cool kuudere",
-  "build": "petite slender adult",
+  "build": "tall slender adult",
   "furry": false,
-  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs, nimble hands",
-  "face": "a messy brown bob with brass goggles pushed up on her head, light tan skin, long pointed ears, a calm ageless adult face, dull teal eyes",
+  "body": "a slender elf engineer build: tall and slim, long legs, toned arms, a medium bust, a grown woman's figure, nimble hands",
+  "face": "a sleek asymmetric brown bob with brass goggles pushed up on her head, light tan skin, long pointed ears, a calm angular adult face with defined cheekbones, cool half-lidded teal eyes",
   "personality": "aloof, deadpan, inventive, secretly attached",
   "expression": "a blank, expressionless stare",
   "colors": [
@@ -806,19 +813,28 @@
     "#2a9a96"
    ]
   ],
-  "clothes": "a cropped teal tank top, tan work overalls unbuttoned and hanging at her hips by one strap, fingerless leather gloves, chunky brass-toed boots",
-  "gear": "a tiny brass hammer and a toolbelt full of little tools",
-  "details": "a little clockwork bird on her shoulder, a smear of oil on her cheek",
+  "clothes": "a cropped teal tank top, tan work coveralls unzipped to the waist with the sleeves tied around her hips, fingerless leather gloves, heavy brass-toed work boots",
+  "gear": "a brass hammer and a toolbelt of fine tools",
+  "details": "a clockwork bird on her shoulder, a smear of oil on her cheek",
   "poses": {
-   "splash": "leaping off a crate with a handful of brass gears tossed into the air, the tiny hammer raised, the loose overall strap flapping, a blank stare at the viewer",
+   "splash": "leaping off a crate with a handful of brass gears tossed into the air, the hammer raised, the tied sleeves flapping, a blank stare at the viewer",
    "idle": "weight on one leg, turning a gear in her fingers, staring at it blankly",
    "attack": "throwing a ticking clockwork gadget far to the right with her arm fully extended, sparks and springs spraying",
-   "hurt": "knocked onto her bottom, goggles askew, the overall strap snapped and the tank top torn at the hem, a deadpan wince",
-   "cheer": "a tiny, expressionless double thumbs-up, the clockwork bird flapping on her shoulder",
-   "work": "crafting: holding a finished clockwork toy up close to her face, inspecting it expressionlessly, a workbench of parts beside her"
+   "hurt": "knocked down onto one hip, goggles askew, the coveralls torn at the hip and the tank top torn at the hem, a deadpan wince",
+   "cheer": "an expressionless double thumbs-up, the clockwork bird flapping on her shoulder",
+   "work": "crafting: holding a finished clockwork device up close to her face, inspecting it expressionlessly, a workbench of parts beside her"
   },
   "changed": [
-   "attack",
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "hurt",
+   "cheer",
    "work"
   ]
  },
@@ -1084,12 +1100,12 @@
   "race": "elf",
   "gender": "woman",
   "skill": "Lore",
-  "archetype": "Petite slender elf",
+  "archetype": "Willowy elf scholar",
   "persona": "Cool kuudere",
-  "build": "petite slender adult",
+  "build": "tall willowy adult",
   "furry": false,
-  "body": "a petite slender elf build: a small slim adult, modest bust, slender limbs",
-  "face": "long braided silver hair, round glasses, pale skin, long pointed ears, a calm ageless adult face, sleepy deep-blue eyes",
+  "body": "a willowy elf scholar build: tall and slim, long legs, a medium bust, a grown woman's figure",
+  "face": "long braided silver hair, narrow rectangular glasses, pale skin, long pointed ears, a calm angular adult face with high cheekbones, sleepy deep-blue eyes",
   "personality": "aloof, deadpan, curious, centuries-read",
   "expression": "a deadpan, unimpressed look over her glasses",
   "colors": [
@@ -1106,7 +1122,7 @@
     "#a0692f"
    ]
   ],
-  "clothes": "a fitted deep-blue scholar's dress with a high collar and an open back, short sleeves, a short skirt over parchment-colored thigh-high stockings, a bronze-buckled book belt, bronze-buttoned ankle boots",
+  "clothes": "a fitted deep-blue scholar's dress with a high collar and an open back, short sleeves, a long skirt slit up one thigh over parchment-colored stockings, a bronze-buckled book belt, bronze-buttoned heeled ankle boots",
   "gear": "an armful of scrolls and a quill",
   "details": "an ink smudge on her cheek, a thin bronze chain on her glasses",
   "poses": {
@@ -1118,9 +1134,11 @@
    "work": "lore: dozing stretched out across a pile of books, glasses slipping, a scroll on her chest"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "clothes"
   ],
   "posture": "sitting"
  },
@@ -1198,7 +1216,7 @@
   "gear": "lockpicks and a hidden dagger",
   "details": "a stolen silver locket at her throat",
   "poses": {
-   "splash": "vaulting sideways over a rooftop ledge, body stretched out level, one hand planted on the ledge, the hidden dagger flicked out in the other, capelet billowing, winking at the viewer",
+   "splash": "leaping sideways through the air, body stretched out level, the hidden dagger flicked out in one hand, capelet billowing, winking at the viewer",
    "idle": "leaning back on one hip, twirling a lockpick, a sarcastic smile",
    "attack": "a long low lunge to the right, the dagger slashing out backhand at full reach",
    "hurt": "twisting away, the catsuit zipper torn and held closed with one hand, a slit along one thigh, a sharp hiss",
@@ -1206,8 +1224,7 @@
    "work": "roguery: lifting a purse from an unseen passerby to the right with her arm stretched out and two fingers, looking innocently the other way"
   },
   "changed": [
-   "attack",
-   "work"
+   "splash"
   ]
  },
  {

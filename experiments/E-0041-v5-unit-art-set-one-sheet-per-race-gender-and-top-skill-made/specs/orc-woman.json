@@ -222,49 +222,62 @@
   "posture": "crouching"
  },
  {
-  "name": "Orc pit brawler",
+  "name": "Orc arena queen",
   "race": "orc",
   "gender": "woman",
   "skill": "Unarmed",
-  "archetype": "Fit curvy warrior",
-  "persona": "Big-hearted bruiser",
-  "build": "fit curvy brawler",
+  "archetype": "Fit curvy champion",
+  "persona": "Cocky arena champion",
+  "build": "fit curvy and strong",
   "furry": false,
-  "body": "a fit curvy build: strong toned shoulders and arms, a toned belly, strong thighs, a full chest, wide hips",
-  "face": "a dark undercut with the long top swept to one side, olive-bronze skin, heavy tusks, warm brown eyes, round cheeks, a broad happy face",
-  "personality": "cheerful, loud, hungry, affectionate",
-  "expression": "a huge open-mouthed grin, eyes squeezed with joy",
+  "body": "a fit curvy and strong build: toned arms and shoulders, a toned belly, full curves, strong thighs",
+  "face": "long dark braids with bronze rings, shaved on one side, olive-green skin, small tusks, sharp cheekbones, kohl-lined amber eyes, a thin scar through one brow, a mature adult face",
+  "personality": "proud, playful, loves a crowd, never backs down",
+  "expression": "a confident smirk",
   "colors": [
    [
-    "white",
-    "#f3f1ec"
+    "crimson",
+    "#b0182a"
    ],
    [
-    "sky blue",
-    "#6cb6e8"
+    "black leather",
+    "#1f1a1a"
    ],
    [
-    "red hand wraps",
-    "#c8262c"
+    "bronze",
+    "#b07a3a"
    ]
   ],
-  "clothes": "a white sports-wrap bandeau top, a bare toned midriff, loose sky-blue fighter's pants rolled to the knee, a red waist sash, bare feet with red ankle wraps",
-  "gear": "bare fists in red hand wraps",
-  "details": "a plaster across her nose, a sky-blue headband",
+  "clothes": "a black leather fighting top with crossed straps, a short crimson war-skirt over black fighting shorts, a bronze champion's belt, leather wraps from knuckles to elbows, laced sandals",
+  "gear": "her bare fists in leather wraps",
+  "details": "bronze rings in her braids, a thin scar through one brow",
   "poses": {
-   "splash": "throwing a big haymaker across her body to the side, the other fist cocked back, a wide planted stance, the sash flying, grinning at the viewer",
-   "idle": "a bouncing boxer's guard, fists up by her chin, rolling her shoulders",
-   "attack": "a massive lunging straight punch to the right, front knee deep, the arm at full reach, the back foot pivoting",
-   "hurt": "arms crossed in front of her face to block, sliding back on her heels, the bandeau torn at the side and the pants ripped at the knee",
-   "cheer": "both fists pumped high, laughing with her mouth wide open",
-   "work": "cooking: kneading a big lump of dough on a long board beside her with both fists, loaves lined up along it, flour on her cheeks, grinning"
+   "splash": "a spinning back-fist across the panel, braids whipping, smirking at the viewer",
+   "idle": "a loose fighter's stance, one fist up, rolling her shoulders",
+   "attack": "a sweeping roundhouse kick to the right at full reach",
+   "hurt": "arms crossed to block, sliding back on her heels, the war-skirt torn at the hem and the shorts ripped at one thigh",
+   "cheer": "one fist raised high to a cheering crowd, the champion's belt flashing",
+   "work": "intimidation: arm-wrestling a silhouette challenger across a barrel, winning easily"
   },
   "changed": [
-   "splash",
+   "face",
+   "name",
    "archetype",
+   "persona",
    "build",
    "body",
-   "clothes"
+   "personality",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "attack",
+   "hurt",
+   "cheer",
+   "work"
   ]
  },
  {
@@ -322,7 +335,7 @@
   "build": "toned athletic",
   "furry": false,
   "body": "a toned athletic build: a fit thrower's body, defined arms, a toned belly, strong legs, a full bust, wide hips",
-  "face": "orange braided pigtails, khaki-green skin, small tusks, bright green eyes, freckles, a wide confident mouth",
+  "face": "orange hair in a high braided ponytail, khaki-green skin, small tusks, bright green eyes, freckles across high cheekbones, a strong jaw, a wide confident mouth",
   "personality": "cocky, loud, domineering, loves a challenge",
   "expression": "a loud, cocky grin, one eyebrow raised",
   "colors": [
@@ -343,7 +356,7 @@
   "gear": "a bundle of short javelins in a quiver on her back",
   "details": "a bronze laurel wreath in her hair, a champion's medal on a white ribbon",
   "poses": {
-   "splash": "the wind-up of a throw, leaning far back with a javelin drawn back behind her head, the front leg kicked high and the free arm pointing ahead across the panel, pigtails flying, grinning at the viewer",
+   "splash": "the wind-up of a throw, leaning far back with a javelin drawn back behind her head, the front leg kicked high and the free arm pointing ahead across the panel, the ponytail flying, grinning at the viewer",
    "idle": "spinning a javelin in one hand, the other hand on her hip, chest out",
    "attack": "the release of a throw to the right, front knee deep, the throwing arm fully extended forward, a javelin flying far ahead",
    "hurt": "staggered back with her arms raised to guard her head, the crop top torn at the hem and the shorts ripped at one side",
@@ -351,12 +364,8 @@
    "work": "athletics, a break: lying stretched out on her back in the grass with her arms behind her head, panting with a satisfied grin, the javelin quiver beside her"
   },
   "changed": [
-   "splash",
-   "archetype",
-   "build",
-   "body",
-   "clothes",
-   "cheer"
+   "face",
+   "splash"
   ]
  },
  {
@@ -1133,12 +1142,12 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Lore",
-  "archetype": "Slim orc",
+  "archetype": "Tall slender orc scholar",
   "persona": "Cocky dominant warlord",
   "build": "tall slim",
   "furry": false,
   "body": "a slim orc build: tall, lean and narrow, long slender limbs, a small bust, a slim waist, long legs",
-  "face": "a long dark braid, pale olive skin, small tusks, round brass glasses over sharp hazel eyes, a sharp pretty face, thin smug lips",
+  "face": "a long dark braid, pale olive skin, small tusks, round brass glasses over sharp hazel eyes, a mature sharp-featured face with high cheekbones, thin smug lips",
   "personality": "bookish, arrogant, domineering, loves a challenge",
   "expression": "a smug, superior smirk",
   "colors": [
@@ -1155,7 +1164,7 @@
     "#b5913f"
    ]
   ],
-  "clothes": "a fitted navy academic coat with brass buttons, cut short at the waist, over a parchment-colored blouse unbuttoned at the collar and tied above the navel, a short navy pleated skirt, navy thigh-high stockings, brass-buckled heeled boots",
+  "clothes": "a fitted long navy scholar's coat with brass buttons, open at the waist, over a parchment-colored blouse unbuttoned at the collar and tied above the navel, a high-waisted navy pencil skirt slit to the thigh, navy thigh-high stockings, brass-buckled heeled boots",
   "gear": "an armful of scrolls and a quill",
   "details": "ink stains on two fingers, a brass bookmark chain hanging from her belt",
   "poses": {
@@ -1167,7 +1176,9 @@
    "work": "lore: snapping a heavy book shut mid-argument at a long library table piled with books, smirking"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "face",
+   "clothes"
   ],
   "posture": "sitting"
  },
@@ -1271,9 +1282,9 @@
   "build": "sturdy fit curvy",
   "furry": false,
   "body": "a fit curvy build: sturdy, a toned belly, toned arms, a full bust, wide hips, full thighs",
-  "face": "auburn braids under a straw hat, moss-green skin, small tusks, warm brown eyes, freckles, rosy cheeks, a wide laughing mouth",
-  "personality": "earthy, loud, warm, giggles easily",
-  "expression": "a giggling, open-mouthed grin",
+  "face": "auburn braids under a straw hat, moss-green skin, small tusks, warm brown eyes, freckles across sun-browned cheekbones, a strong jaw, a wide laughing mouth",
+  "personality": "earthy, loud, warm, laughs easily",
+  "expression": "a hearty, open-mouthed laugh",
   "colors": [
    [
     "straw yellow",
@@ -1300,9 +1311,9 @@
    "work": "animal handling: diving forward after an escaped pig running off to her right, laughing"
   },
   "changed": [
-   "archetype",
-   "build",
-   "body"
+   "face",
+   "personality",
+   "expression"
   ]
  },
  {
@@ -1356,14 +1367,14 @@
   "race": "orc",
   "gender": "woman",
   "skill": "Alchemy",
-  "archetype": "Petite orc",
-  "persona": "Shy sweetheart",
-  "build": "petite",
+  "archetype": "Slender orc beauty",
+  "persona": "Shy bookish scholar",
+  "build": "tall slender",
   "furry": false,
-  "body": "a petite orc build: a short, slight adult woman with grown-up proportions, a small curvy frame, a modest bust, a slim waist, soft hips",
-  "face": "messy lilac hair with goggles pushed up on her forehead, pale green skin, little tusks, big violet eyes, a blushing adult face, soft pink lips",
-  "personality": "timid, blushing, sweet, quietly brilliant",
-  "expression": "a shy, blushing look, glancing to the side",
+  "body": "a slender adult orc build: tall and willowy, long legs, a slim waist, a full bust, curvy hips",
+  "face": "long messy lilac hair with goggles pushed up on her forehead, pale green skin, small tusks, narrow violet eyes under long lashes, a mature face with defined cheekbones and a fine jaw, soft pink lips",
+  "personality": "shy, bookish, absent-minded, quietly brilliant",
+  "expression": "a reserved sidelong glance, a faint flush on her cheekbones",
   "colors": [
    [
     "lab white",
@@ -1378,19 +1389,31 @@
     "#7a4bc2"
    ]
   ],
-  "clothes": "an oversized white lab coat slipping off both shoulders, open over a violet tube top and a short pleated violet skirt, acid-green thigh-high socks, chunky white boots",
+  "clothes": "a fitted white lab coat worn open and slipping off one shoulder, a violet corset top, a high-waisted violet pencil skirt slit to the thigh, acid-green thigh-high stockings, white heeled boots",
   "gear": "a bandolier of bubbling vials",
   "details": "an acid-green hair clip, a bandage on one finger",
   "poses": {
-   "splash": "a startled hop back on one foot, clutching a fizzing vial to her chest as another bubbles over in her raised hand, the coat flaring, blushing at the viewer",
-   "idle": "standing with her knees together, holding a vial close in both hands and peeking over it",
-   "attack": "eyes squeezed shut, lobbing a bubbling vial far to the right with her arm fully extended, the vial bursting into acid-green smoke",
-   "hurt": "flinching back with one arm raised over her head, teary-eyed, the lab coat torn and slipping, the tube top torn at the edge and held up with her other hand",
-   "cheer": "a small triumphant fist pump, a vial held up in the other hand, a shy happy smile",
-   "work": "alchemy: peeking nervously around a glowing flask held out at arm's length over a bubbling cauldron beside her"
+   "splash": "a startled step back, holding a fizzing vial against her chest as another bubbles over in her raised hand, the coat flaring, glancing at the viewer with a flush on her cheekbones",
+   "idle": "standing with one hip cocked, holding a vial up in both hands and studying the label over it",
+   "attack": "eyes narrowed, lobbing a bubbling vial far to the right with her arm fully extended, the vial bursting into acid-green smoke",
+   "hurt": "flinching back with one arm raised over her head, wincing, the lab coat torn and slipping, the corset top torn at the edge and held up with her other hand",
+   "cheer": "a triumphant fist pump, a vial held up in the other hand, a quiet pleased smile",
+   "work": "alchemy: squinting warily around a glowing flask held out at arm's length over a bubbling cauldron beside her"
   },
   "changed": [
+   "archetype",
+   "persona",
+   "build",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "clothes",
+   "splash",
+   "idle",
    "attack",
+   "hurt",
+   "cheer",
    "work"
   ]
  }

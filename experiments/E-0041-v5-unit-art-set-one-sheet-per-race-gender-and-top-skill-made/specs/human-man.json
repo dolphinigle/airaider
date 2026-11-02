@@ -429,12 +429,12 @@
   "skill": "Lightning Magic",
   "archetype": "Bishounen",
   "persona": "Tsundere",
-  "build": "slim bishounen",
+  "build": "tall slim bishounen",
   "furry": false,
-  "body": "a bishounen build: slim and elegant, a narrow waist, restless hands",
-  "face": "glossy blond hair with side bangs and a few static-spiked strands, light skin, violet eyes with long lashes, sharp delicate features",
-  "personality": "prickly, hyper, easily flustered, cares secretly",
-  "expression": "a flustered pout, cheeks red, glaring",
+  "body": "a bishounen build: a tall slim adult man, lean toned muscle, a defined stomach, a narrow waist, long legs, restless hands",
+  "face": "glossy blond hair with side bangs and a few static-spiked strands, light skin, violet eyes with long lashes, sharp defined cheekbones, a mature adult jaw",
+  "personality": "prickly, restless, easily flustered, cares secretly",
+  "expression": "a flustered glare, a faint flush along his cheekbones",
   "colors": [
    [
     "electric yellow",
@@ -457,12 +457,16 @@
    "idle": "arms crossed with the rod tucked under one, tapping a foot, sparks dancing on his fingertips",
    "attack": "the rod thrust out to the right at full reach, a long forked lightning bolt bursting far ahead from the orb",
    "hurt": "knocked back on his heels, arms up, hair frizzed by sparks, blushing furiously, the jacket torn off one shoulder and the pants ripped at the knee",
-   "cheer": "a small fist pump at his hip, chin turned up with a huffy pout and eyes shut",
+   "cheer": "a small fist pump at his hip, chin turned up with a huffy scowl and eyes shut",
    "work": "athletics: a long flat-out sprinting stride, arms pumping, glaring back over his shoulder at a rival left far behind"
   },
   "changed": [
-   "attack",
-   "work"
+   "build",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "cheer"
   ]
  },
  {
@@ -601,10 +605,10 @@
   "skill": "Nature",
   "archetype": "Bishounen",
   "persona": "Sunshine hero",
-  "build": "slender bishounen",
+  "build": "tall slender bishounen",
   "furry": false,
-  "body": "a bishounen build: slender and graceful, a narrow waist, soil-dusted gentle hands",
-  "face": "long glossy brown hair in a loose braid over one shoulder, olive skin, bright green eyes with long lashes, fine sun-kissed features, a light dusting of freckles",
+  "body": "a bishounen build: a tall slender adult man, lean and graceful, a lean toned chest, a narrow waist, soil-dusted gentle hands",
+  "face": "long glossy brown hair in a loose braid over one shoulder, olive skin, bright green eyes with long lashes, defined cheekbones, a mature adult jaw with a faint shadow of stubble, a light dusting of freckles",
   "personality": "earnest, warm-hearted, brave, soft-spoken",
   "expression": "a bright, earnest smile",
   "colors": [
@@ -633,8 +637,9 @@
    "work": "nature: kneeling to tend a long row of seedlings beside him, patting the soil with gentle hands"
   },
   "changed": [
-   "attack",
-   "work"
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -1295,10 +1300,10 @@
   "persona": "Sadistic villain",
   "build": "slender bishounen",
   "furry": false,
-  "body": "a bishounen build: a slender youthful-adult man, a narrow waist, elegant stained fingers",
-  "face": "long glossy white hair, goggles pushed up on his forehead, pale skin, bright toxic-green eyes with long lashes, fine pale features",
-  "personality": "eccentric, giggly, cruel, brilliant",
-  "expression": "a giggly, manic grin",
+  "body": "a bishounen build: a tall slender adult man, a lean toned chest, a narrow waist, elegant stained fingers",
+  "face": "long glossy white hair, goggles pushed up on his forehead, pale skin, bright toxic-green eyes with long lashes, sharp cheekbones, a defined adult jaw",
+  "personality": "eccentric, cackling, cruel, brilliant",
+  "expression": "a manic, cackling grin",
   "colors": [
    [
     "mustard",
@@ -1313,19 +1318,24 @@
     "#6af03a"
    ]
   ],
-  "clothes": "a mustard lab coat slipping off his shoulders over a bare slim chest crossed by brown leather straps lined with vials, tight brown leather pants, tall buckled brown boots, long brown gloves",
+  "clothes": "a mustard lab coat slipping off his shoulders over a bare lean chest crossed by brown leather straps lined with vials, tight brown leather pants, tall buckled brown boots, long brown gloves",
   "gear": "bubbling poison vials and a mortar and pestle",
   "details": "green stains on his fingertips, a glowing green vial pendant",
   "poses": {
    "splash": "leaning back laughing and flinging an arc of bubbling vials out across the panel, lab coat flaring, goggles glinting",
-   "idle": "swirling a bubbling vial up to his eye, head tilted, giggling",
+   "idle": "swirling a bubbling vial up to his eye, head tilted, cackling softly",
    "attack": "lobbing a fizzing green vial far to the right in a high arc, his arm fully extended, a toxic cloud bursting where it lands",
    "hurt": "reeling back coughing in a puff of his own smoke, vials cracking, the lab coat torn and a pant leg ripped",
    "cheer": "a gleeful spin with a vial held high, cackling",
    "work": "alchemy: leaning in delighted over a long bench of bubbling flasks beside him as one vial fizzes over in his hand"
   },
   "changed": [
-   "splash"
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "clothes",
+   "idle"
   ]
  }
 ]

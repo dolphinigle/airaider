@@ -828,14 +828,14 @@
   "race": "orc",
   "gender": "man",
   "skill": "Tailoring",
-  "archetype": "Slim bishounen orc",
+  "archetype": "Slender orc gentleman",
   "persona": "Gentle scholar",
-  "build": "slim bishounen",
+  "build": "tall slender",
   "furry": false,
-  "body": "a slim bishounen orc build: slender and pretty, a lean toned chest, a narrow waist, long elegant hands",
-  "face": "glossy black hair in a neat bun with a pin through it, pale mint-green skin, soft dark eyes with long lashes, a fine-boned handsome face, delicate small tusks",
+  "body": "a tall slender adult orc build: lean and long-limbed, a lean toned chest, broad bony shoulders, a narrow waist, long elegant hands",
+  "face": "glossy black hair in a neat bun with a pin through it, pale mint-green skin, soft dark eyes with long lashes, a handsome mature face with defined cheekbones, a sharp jaw and a trace of stubble, small tusks",
   "personality": "soft-spoken, fastidious, bookish, kind",
-  "expression": "a soft, shy, polite smile",
+  "expression": "a soft, reserved, polite smile",
   "colors": [
    [
     "mustard",
@@ -862,8 +862,11 @@
    "work": "tailoring: pins held in his mouth, unrolling a long bolt of cloth across a cutting table beside him and checking it against a pattern book"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression"
   ]
  },
  {

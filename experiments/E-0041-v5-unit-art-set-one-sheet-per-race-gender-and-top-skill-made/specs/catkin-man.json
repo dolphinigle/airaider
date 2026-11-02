@@ -89,12 +89,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Weapon and Shield",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Tsundere",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim-toned, narrow-waisted young man with light abs, a long bristling tuxedo-cat tail",
-  "face": "a human face with black tuxedo cat ears tipped white and no fur, black hair with a white streak at the fringe, fair skin, sharp blue eyes, a pretty face with a small fang showing in a scowl",
+  "body": "a lean, toned adult build: a slim-toned, narrow-waisted grown man with squared shoulders and light abs, a long bristling tuxedo-cat tail",
+  "face": "a human face with black tuxedo cat ears tipped white and no fur, black hair with a white streak at the fringe, fair skin, sharp blue eyes, a handsome adult face with a defined jaw and cheekbones, a small fang showing in a scowl",
   "personality": "prickly, protective, easily flustered, bad at lying",
   "expression": "a scowl with flushed cheeks",
   "colors": [
@@ -113,32 +113,37 @@
   ],
   "clothes": "a brass half-cuirass that bares his waist and light abs, a royal-blue sleeveless tunic beneath, a brass collar-style gorget, white fitted breeches with a visible bulge at the crotch, knee-high blue boots with brass buckles",
   "gear": "a broadsword and a royal-blue kite shield with a brass paw crest",
-  "details": "a sticking plaster on his cheek, a blue ribbon tied round his tail",
+  "details": "a small scar on his cheek, a blue ribbon tied round his tail",
   "poses": {
    "splash": "springing sideways off one foot across the panel, the kite shield swung out wide on his far arm, the sword slashing out to the side, tail bristling up, scowling at the viewer with a blush",
    "idle": "shield held up close, sword lowered, ears flat, glaring ahead",
    "attack": "a running shield bash to the right with his shoulder behind it, the sword swept far back behind him for the follow-up cut",
    "hurt": "knocked back a step behind his shield, wincing, the tunic torn at the side and a breeches leg ripped at the knee",
    "cheer": "arms crossed with the sword tucked under one arm, looking away and blushing, tail wagging anyway",
-   "work": "doctoring: kneeling beside a child seated on a bench, wrapping a bandage round the child's arm, scowling and blushing"
+   "work": "doctoring: kneeling beside a wounded soldier seated on a bench, wrapping a bandage round the soldier's arm, scowling and blushing"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "details",
+   "work"
   ]
  },
  {
-  "name": "Catkin sai brat",
+  "name": "Catkin sai rogue",
   "race": "catkin",
   "gender": "man",
   "skill": "Dual Wield",
-  "archetype": "Lithe catboy",
-  "persona": "Bratty little devil",
-  "build": "lithe catboy",
+  "archetype": "Lean neko man",
+  "persona": "Cocky troublemaker",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a wiry, flexible young man with a narrow waist and light abs, a twitching grey cat tail",
-  "face": "a human face with grey cat ears and no fur, spiky grey hair, pale skin, narrow teal eyes, a sharp fang in a smirk, a pretty pointed chin",
-  "personality": "bratty, smug, sharp-tongued, flirty",
-  "expression": "a smug smirk with his tongue poking out",
+  "body": "a lean adult build: a wiry, flexible grown man with squared shoulders, a narrow waist and light abs, a twitching grey cat tail",
+  "face": "a human face with grey cat ears and no fur, spiky grey hair, pale skin, narrow teal eyes, a handsome adult face with sharp cheekbones and a defined jaw, a sharp fang in a smirk",
+  "personality": "cocky, smug, sharp-tongued, flirty",
+  "expression": "a smug, cocky smirk",
   "colors": [
    [
     "charcoal",
@@ -157,15 +162,25 @@
   "gear": "a pair of silver sai",
   "details": "a silver hoop in one ear, a teal stripe painted under one eye",
   "poses": {
-   "splash": "sliding sideways across the panel on one knee with the other leg stretched out long, the sai flared out wide to either side in reverse grip, tail curling, grinning up at the viewer with his tongue out",
+   "splash": "sliding sideways across the panel on one knee with the other leg stretched out long, the sai flared out wide to either side in reverse grip, tail curling, smirking up at the viewer",
    "idle": "spinning one sai on a finger, hip cocked, tail flicking",
    "attack": "a long low spinning lunge to the right, body twisted, one sai driving out at full reach and the other swept back behind him",
-   "hurt": "knocked onto his backside with the sai crossed overhead to block, pouting, the cropped top ripped and a pant leg torn",
-   "cheer": "blowing a raspberry with a sai twirling in each hand",
+   "hurt": "knocked onto his backside with the sai crossed overhead to block, snarling, the cropped top ripped and a pant leg torn",
+   "cheer": "a cocky smirk with a sai twirling in each hand",
    "work": "roguery, a break: lounging along a rooftop ridge with his legs stretched out, holding a stolen jewel up to the light at arm's length with a greedy grin"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "build",
+   "persona",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "splash",
+   "hurt",
+   "cheer"
   ],
   "posture": "kneeling"
  },
@@ -174,12 +189,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Single Weapon",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Playful tease",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a lean young fencer with defined abs and long legs, a swishing cream tail with a brown tip",
-  "face": "a human face with siamese-tipped ears and no fur, cream hair with brown tips falling over one eye, fair skin, bright blue eyes, a dashing face with a fang in a grin",
+  "body": "a lithe catboy build: a lean grown-man fencer with defined abs and long legs, a swishing cream tail with a brown tip",
+  "face": "a human face with siamese-tipped ears and no fur, cream hair with brown tips falling over one eye, fair skin, bright blue eyes, a dashing adult face with a defined jaw with a fang in a grin",
   "personality": "dashing, mischievous, theatrical, loves teasing",
   "expression": "a teasing grin and a wink",
   "colors": [
@@ -208,7 +223,10 @@
    "work": "negotiating: leaning across a small table to shake hands with a merchant seated beside it, sealing a deal, winking at him"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -258,12 +276,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Shooting",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Lazy aloof",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim-toned, compact, flexible young man, a long, lazy sandy tabby tail",
-  "face": "a human face with sandy cat ears and no fur, messy short sandy tabby hair, freckled tan skin, half-closed amber eyes, a soft pretty face",
+  "body": "a lean adult build: a slim-toned, flexible grown man with defined shoulders and light abs, a long, lazy sandy tabby tail",
+  "face": "a human face with sandy cat ears and no fur, messy short sandy tabby hair, freckled tan skin, half-closed amber eyes, a handsome adult face with a defined jaw and light stubble",
   "personality": "sleepy, indifferent, dry-humored, dead-eyed accurate",
   "expression": "a dead-eyed, sleepy stare",
   "colors": [
@@ -292,9 +310,10 @@
    "work": "survival: dozing stretched out against a log beside a campfire, a fish roasting on a stick"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ],
   "posture": "sitting"
  },
@@ -303,12 +322,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Throwing",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Playful tease",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a lanky, loose-limbed young man with long arms and a flat belly, a waving ginger tail",
-  "face": "a human face with ginger cat ears and no fur, messy ginger hair, pale freckled skin, bright green eyes, a fang in a cheeky grin",
+  "body": "a lean adult build: a lanky, loose-limbed grown man with long arms, squared shoulders and a flat belly, a waving ginger tail",
+  "face": "a human face with ginger cat ears and no fur, messy ginger hair, pale freckled skin, bright green eyes, a handsome adult face with a defined jaw, a fang in a cheeky grin",
   "personality": "goofy, show-off, mischievous, lucky",
   "expression": "a cheeky, goofy grin",
   "colors": [
@@ -325,7 +344,7 @@
     "#7ab8e0"
    ]
   ],
-  "clothes": "a mustard-yellow crop vest showing his flat belly, a little bell collar, sky-blue arm ribbons, fitted brown pants with a visible bulge at the crotch, soft brown boots",
+  "clothes": "a mustard-yellow crop vest showing his flat belly, a brass bell collar, sky-blue arm ribbons, fitted brown pants with a visible bulge at the crotch, soft brown boots",
   "gear": "a bandolier of throwing knives",
   "details": "freckles across his shoulders, a lucky coin on a cord",
   "poses": {
@@ -337,8 +356,11 @@
    "work": "athletics, a break: napping flat on a long bench, one arm and one leg hanging off"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "clothes"
   ]
  },
  {
@@ -346,12 +368,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Fire Magic",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Tsundere",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim, taut young man with a bare toned chest, a bristling red tail",
-  "face": "a human face with red cat ears and no fur, soft ash-brown hair with one stubborn cowlick, warm tan skin, fierce orange eyes, a fang bared in a scowl",
+  "body": "a lean adult build: a slim, taut grown man with a bare toned chest and defined arms, a bristling red tail",
+  "face": "a human face with red cat ears and no fur, soft ash-brown hair with one stubborn cowlick, warm tan skin, fierce orange eyes, a handsome adult face with a sharp jaw, a fang bared in a scowl",
   "personality": "hot-headed, prickly, competitive, secretly clingy",
   "expression": "a fiery scowl, cheeks flushed",
   "colors": [
@@ -380,7 +402,10 @@
    "work": "cooking: flambeing a pan held at arm's length over a stove beside him in a wide whoosh of fire, pouting"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -426,18 +451,18 @@
   ]
  },
  {
-  "name": "Catkin storm brat",
+  "name": "Catkin storm caller",
   "race": "catkin",
   "gender": "man",
   "skill": "Lightning Magic",
-  "archetype": "Lithe catboy",
-  "persona": "Bratty little devil",
-  "build": "lithe catboy",
+  "archetype": "Lean neko man",
+  "persona": "Cocky troublemaker",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a wiry, twitchy young man with a narrow waist and light abs, a crackling black tail with a yellow tip",
-  "face": "a human face with black cat ears with yellow tips and no fur, messy black hair with a hot-pink streak, fair skin, electric-blue eyes, a sharp fang grin",
-  "personality": "hyper, bratty, impatient, mean streak",
-  "expression": "a manic, bratty grin",
+  "body": "a lean adult build: a wiry, twitchy grown man with squared shoulders, a narrow waist and light abs, a crackling black tail with a yellow tip",
+  "face": "a human face with black cat ears with yellow tips and no fur, messy black hair with a hot-pink streak, fair skin, electric-blue eyes, a handsome adult face with sharp cheekbones, a sharp fang grin",
+  "personality": "hyper, cocky, impatient, mean streak",
+  "expression": "a manic, cocky grin",
   "colors": [
    [
     "electric blue",
@@ -454,20 +479,26 @@
   ],
   "clothes": "a sleeveless black top cut short to bare his abs, a studded orange collar, electric-blue arm wraps, tight black shorts over blue leggings with a visible bulge at the crotch, chunky orange boots",
   "gear": "brass gauntlets arcing with lightning",
-  "details": "a lightning-bolt sticker on his cheek, sparks jumping between his ears",
+  "details": "a lightning-bolt tattoo on his cheek, sparks jumping between his ears",
   "poses": {
    "splash": "kicking off into a jump with one knee up, both gauntlets crackling with lightning arcing between them, hair flying, grinning at the viewer",
    "idle": "bouncing on his toes, sparks flicking between his fingers",
    "attack": "a long lunge to the right with both gauntlets thrust out at full reach, a jagged bolt of lightning shooting far ahead",
    "hurt": "jolted back with arms crossed in front of him, hissing, the top ripped and the leggings torn at the thigh",
-   "cheer": "a double finger-point with sparks popping, tongue out",
+   "cheer": "a double finger-point with sparks popping, smirking",
    "work": "crafting: hunched over a long workbench beside him tinkering with a gadget, sparks flying"
   },
   "changed": [
+   "name",
+   "archetype",
+   "build",
+   "persona",
+   "body",
    "face",
-   "splash",
-   "attack",
-   "work"
+   "personality",
+   "expression",
+   "details",
+   "cheer"
   ]
  },
  {
@@ -475,12 +506,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Holy Magic",
-  "archetype": "Pretty androgynous",
+  "archetype": "Elegant pretty man",
   "persona": "Affectionate sweetheart",
-  "build": "pretty androgynous",
+  "build": "slender and elegant",
   "furry": false,
-  "body": "a pretty androgynous build: a slender, soft-featured young man with a flat chest and a slim waist, a fluffy golden tabby tail",
-  "face": "a human face with fluffy golden tabby cat ears and no fur, glossy wavy chocolate-brown hair to the shoulders, rosy fair skin, big lash-framed honey eyes, a delicate jaw, soft lips",
+  "body": "an elegant adult build: a slender, graceful grown man with a flat toned chest, defined collarbones and a slim waist, a fluffy golden tabby tail",
+  "face": "a human face with fluffy golden tabby cat ears and no fur, glossy wavy chocolate-brown hair to the shoulders, rosy fair skin, long-lashed honey eyes, high cheekbones, a defined adult jaw, soft lips",
   "personality": "cuddly, devoted, openly sweet, gently stubborn",
   "expression": "a warm, adoring smile",
   "colors": [
@@ -509,7 +540,10 @@
    "work": "leadership, a break: arms flung wide to hug two new recruits at once, one on each side"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -563,12 +597,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Animal Companion",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Lazy aloof",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a long, supple young man with light abs, a long fluffy grey tabby tail",
-  "face": "a human face with grey tabby ears and no fur, messy short grey hair, sun-browned skin, sleepy green eyes, a soft handsome face",
+  "body": "a lean adult build: a long, supple grown man with light abs and lean strong arms, a long fluffy grey tabby tail",
+  "face": "a human face with grey tabby ears and no fur, messy short grey hair, sun-browned skin, sleepy green eyes, a handsome adult face with a defined jaw and light stubble",
   "personality": "easygoing, sleepy, aloof, affection on his terms",
   "expression": "a sleepy, contented look",
   "colors": [
@@ -597,9 +631,10 @@
    "work": "animal handling: napping against the side of a resting pack mule lying beside him"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ],
   "posture": "sitting"
  },
@@ -608,12 +643,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Nature",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Playful tease",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim-toned, outdoorsy young man with a bare midriff and light abs, a flicking sandy tail",
-  "face": "a human face with sandy cat ears and no fur, messy sandy-brown hair with a leaf in it, sun-tanned skin, bright green eyes, a fang in a sunny grin",
+  "body": "a lithe catboy build: a slim-toned, outdoorsy grown man with a bare midriff and light abs, a flicking sandy tail",
+  "face": "a human face with sandy cat ears and no fur, messy sandy-brown hair with a leaf in it, sun-tanned skin, bright green eyes, a handsome adult face with a defined jaw, a fang in a sunny grin",
   "personality": "sunny, mischievous, chatty, loves teasing",
   "expression": "a sunny, teasing grin",
   "colors": [
@@ -642,8 +677,10 @@
    "work": "nature: crouched at the edge of a wide patch of wildflowers beside him, sniffing one with his eyes closed"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -825,18 +862,18 @@
   ]
  },
  {
-  "name": "Catkin couture brat",
+  "name": "Catkin couturier",
   "race": "catkin",
   "gender": "man",
   "skill": "Tailoring",
-  "archetype": "Pretty androgynous",
-  "persona": "Bratty little devil",
-  "build": "pretty androgynous",
+  "archetype": "Elegant pretty man",
+  "persona": "Catty diva",
+  "build": "slender and elegant",
   "furry": false,
-  "body": "a pretty androgynous build: a slender, delicate young man with a flat chest and a small waist, a fluffy lilac-grey tail",
-  "face": "a human face with fluffy lilac-grey cat ears and no fur, glossy lilac-grey hair in a sleek bob, pale skin, big lash-framed rose eyes, a delicate jaw",
-  "personality": "catty, stylish, bratty, sharp-tongued",
-  "expression": "a catty, smug pout",
+  "body": "an elegant adult build: a slender, poised grown man with a flat chest, defined collarbones and a small waist, a fluffy lilac-grey tail",
+  "face": "a human face with fluffy lilac-grey cat ears and no fur, glossy lilac-grey hair in a sleek bob, pale skin, long-lashed rose eyes with liner, high cheekbones, a sharp adult jaw",
+  "personality": "catty, stylish, vain, sharp-tongued",
+  "expression": "a catty, smug smirk",
   "colors": [
    [
     "lavender",
@@ -855,7 +892,7 @@
   "gear": "shears, a tape measure and a pincushion",
   "details": "the pincushion worn on his wrist, a rose bow on his tail",
   "poses": {
-   "splash": "mid twirl with the tape measure whipping out in a long ribbon around him, the shears snipping in one raised hand, looking back at the viewer with a smug pout",
+   "splash": "mid twirl with the tape measure whipping out in a long ribbon around him, the shears snipping in one raised hand, looking back at the viewer with a smug smirk",
    "idle": "the tape measure draped round his neck, shears held up, hip cocked",
    "attack": "a snipping lunge with the shears to the right, the tape measure lashing out far ahead like a whip",
    "hurt": "shrieking as he is knocked back, an arm over his face, the blouse sleeve ripped and the corset laces snapped",
@@ -863,8 +900,15 @@
    "work": "tailoring: sewing sequins onto a jacket draped on a dress form beside him, humming"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "build",
+   "persona",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "splash"
   ]
  },
  {
@@ -872,12 +916,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Survival",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Lazy aloof",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a lean, weathered young man with light scarred abs, a scruffy dark tabby tail",
-  "face": "a human face with dark tabby ears and no fur, one ear notched, shaggy dark tabby hair, weathered tan skin, half-lidded wary green eyes, a rugged pretty face",
+  "body": "a lithe catboy build: a lean, weathered grown man with light scarred abs, a scruffy dark tabby tail",
+  "face": "a human face with dark tabby ears and no fur, one ear notched, shaggy dark tabby hair, weathered tan skin, half-lidded wary green eyes, a rugged handsome face with a stubbled jaw",
   "personality": "loner, sleepy, indifferent, soft with strays",
   "expression": "a wary, sleepy stare",
   "colors": [
@@ -906,9 +950,10 @@
    "work": "survival: asleep stretched out full length along a low tree branch, arms and tail dangling"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ],
   "posture": "crouching"
  },
@@ -917,12 +962,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Performance",
-  "archetype": "Pretty androgynous",
+  "archetype": "Elegant pretty man",
   "persona": "Playful tease",
-  "build": "pretty androgynous",
+  "build": "slender and elegant",
   "furry": false,
-  "body": "a pretty androgynous build: a slender young man with a dancer's body, a flat chest, a slim waist and long legs, a fluffy tuxedo tail",
-  "face": "a human face with fluffy tuxedo cat ears and no fur, glossy long black-and-white hair, fair skin, big lash-framed violet eyes with liner, a delicate jaw",
+  "body": "an elegant adult build: a slender grown man with a dancer's body, a flat toned chest, a slim waist and long legs, a fluffy tuxedo tail",
+  "face": "a human face with fluffy tuxedo cat ears and no fur, glossy long black-and-white hair, fair skin, long-lashed violet eyes with liner, high cheekbones, a defined adult jaw",
   "personality": "flamboyant, flirty, mischievous, craves applause",
   "expression": "a flirty wink with a sly smile",
   "colors": [
@@ -951,8 +996,10 @@
    "work": "performance: a deep sweeping bow after a song, the lute held out wide to one side and the other arm flung out"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -1089,12 +1136,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Lore",
-  "archetype": "Pretty androgynous",
+  "archetype": "Lean bookish professor",
   "persona": "Tsundere",
-  "build": "pretty androgynous",
+  "build": "lean and slender",
   "furry": false,
-  "body": "a pretty androgynous build: a slender, soft-featured young man with narrow shoulders and a flat chest, a fluffy cream tail",
-  "face": "a human face with fluffy cream cat ears and no fur, fluffy cream hair, pale skin, big lash-framed blue eyes behind round glasses, a delicate jaw",
+  "body": "a lean adult build: a slender grown man with lean squared shoulders and a flat chest, a fluffy cream tail",
+  "face": "a human face with fluffy cream cat ears and no fur, tousled cream hair, pale skin, sharp blue eyes behind thin rectangular glasses, high cheekbones, a defined jaw with light stubble",
   "personality": "prickly, bookish, flustered, secretly clingy",
   "expression": "a flustered glare, blushing",
   "colors": [
@@ -1111,19 +1158,25 @@
     "#efe4cc"
    ]
   ],
-  "clothes": "an oversized mustard cardigan slipping off one shoulder over a cream shirt, a tweed-brown vest, fitted tweed shorts with a subtle bulge at the crotch, cream knee socks and brown loafers",
+  "clothes": "a fitted mustard cardigan worn open over a cream shirt with the collar undone, a tweed-brown vest, fitted tweed trousers with a subtle bulge at the crotch, brown leather brogues",
   "gear": "a stack of books and a quill",
-  "details": "ink stains on his fingers, a bookmark ribbon in his hair",
+  "details": "ink stains on his fingers, a bookmark ribbon tucked behind one ear",
   "poses": {
    "splash": "stumbling sideways mid-step with an armful of books starting to topple, one hand flung out to catch a falling book, turning to glare at the viewer with a blush",
    "idle": "hugging the stack of books to his chest",
    "attack": "hurling a heavy book far to the right with all his might, his throwing arm fully extended",
    "hurt": "knocked back, books flying, glasses askew, the cardigan torn and the shirt ripped at the shoulder",
-   "cheer": "pushing up his glasses with a proud little smile",
+   "cheer": "pushing up his glasses with a proud smirk",
    "work": "lore: lecturing to a row of empty desks with a raised quill"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "clothes",
+   "details",
+   "cheer"
   ]
  },
  {
@@ -1173,14 +1226,14 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Roguery",
-  "archetype": "Lithe catboy",
-  "persona": "Bratty little devil",
-  "build": "lithe catboy",
+  "archetype": "Lean neko man",
+  "persona": "Cocky troublemaker",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim, quick young man with a narrow waist and light abs, a sly black tail",
-  "face": "a human face with black cat ears and no fur, black hair with a white streak, pale skin, sly wine-red eyes, a fang in a smirk",
-  "personality": "bratty, slippery, mean streak, loves shiny things",
-  "expression": "a sly smirk, tongue poking out",
+  "body": "a lean adult build: a slim, quick grown man with squared shoulders, a narrow waist and light abs, a sly black tail",
+  "face": "a human face with black cat ears and no fur, black hair with a white streak, pale skin, sly wine-red eyes, a handsome adult face with sharp cheekbones, a fang in a smirk",
+  "personality": "cocky, slippery, mean streak, loves shiny things",
+  "expression": "a sly smirk",
   "colors": [
    [
     "black",
@@ -1199,15 +1252,23 @@
   "gear": "lockpicks and a dagger",
   "details": "a stolen gold necklace dangling from his pocket, brass rings on his tail",
   "poses": {
-   "splash": "a long, low leap sideways across the panel, body stretched out flat, the dagger in one hand and a stolen necklace dangling from the other, sticking his tongue out at the viewer",
+   "splash": "a long, low leap sideways across the panel, body stretched out flat, the dagger in one hand and a stolen necklace dangling from the other, smirking at the viewer",
    "idle": "twirling the lockpicks on a ring, weight on one hip",
    "attack": "a long low lunge to the right, the dagger slashing out backhanded at full reach",
    "hurt": "thrown back with the dagger up to block, hissing, the top ripped and a pant leg torn",
    "cheer": "kissing a stolen gold coin",
-   "work": "roguery: kneeling at a door beside him, picking its lock with his tongue out"
+   "work": "roguery: kneeling at a door beside him, picking its lock biting his lip in focus"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "persona",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "splash",
+   "work"
   ]
  },
  {
@@ -1215,14 +1276,14 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Animal Handling",
-  "archetype": "Pretty androgynous",
+  "archetype": "Lean farmhand",
   "persona": "Tsundere",
-  "build": "pretty androgynous",
+  "build": "lean and wiry",
   "furry": false,
-  "body": "a pretty androgynous build: a slender, soft young man with a flat chest and a slim waist, a fluffy orange calico tail",
-  "face": "a human face with fluffy orange calico ears and no fur, glossy orange calico hair, sunburnt fair skin, big lash-framed brown eyes, a delicate jaw",
+  "body": "a lean farmhand's build: a wiry grown man with strong forearms, a flat toned chest and a slim waist, a fluffy orange calico tail",
+  "face": "a human face with fluffy orange calico ears and no fur, tousled orange calico hair, sunburnt fair skin, warm brown eyes, a defined adult jaw with light stubble",
   "personality": "prickly with people, sweet to animals, flustered, secretly clingy",
-  "expression": "a pouting blush",
+  "expression": "a gruff scowl with a faint blush",
   "colors": [
    [
     "denim blue",
@@ -1237,20 +1298,25 @@
     "#c22a2a"
    ]
   ],
-  "clothes": "an oversized cropped denim-blue hoodie with rolled sleeves slipping off one shoulder and baring his slim waist, a red-check bandana, fitted straw-colored short overalls with one strap undone and a subtle bulge at the crotch, red rubber boots",
+  "clothes": "a cropped denim-blue work shirt with rolled sleeves worn open over his toned belly, a red-check bandana at his neck, fitted straw-colored work trousers with a subtle bulge at the crotch, red rubber boots",
   "gear": "a lead rope and a feed bucket",
   "details": "straw in his hair, a kitten riding on his shoulder",
   "poses": {
    "splash": "backpedalling with the feed bucket held high as three hungry cats leap up after it, glaring at the viewer with a blush",
    "idle": "the feed bucket in one hand, the lead rope coiled in the other",
    "attack": "cracking the lead rope like a whip far out to the right, his arm at full reach",
-   "hurt": "knocked back, the bucket spilling, the hoodie torn at the shoulder and the overalls ripped at the knee",
+   "hurt": "knocked back, the bucket spilling, the shirt torn at the shoulder and the trousers ripped at the knee",
    "cheer": "lifting a kitten to his cheek and smiling despite himself",
    "work": "animal handling: sitting covered in kittens, more tumbling around him on the straw, pretending to hate it"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "hurt"
   ]
  },
  {
@@ -1258,12 +1324,12 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Doctor",
-  "archetype": "Lithe catboy",
+  "archetype": "Lean neko man",
   "persona": "Playful tease",
-  "build": "lithe catboy",
+  "build": "lean and toned",
   "furry": false,
-  "body": "a lithe catboy build: a slim-toned, long-legged young man with a slim waist, a long brown tail",
-  "face": "a human face with brown cat ears and no fur, neat brown hair with one loose strand, warm beige skin, mint-green eyes, a fang in a knowing grin",
+  "body": "a lithe catboy build: a slim-toned, long-legged grown man with a slim waist, a long brown tail",
+  "face": "a human face with brown cat ears and no fur, neat brown hair with one loose strand, warm beige skin, mint-green eyes, a handsome adult face with a defined jaw, a fang in a knowing grin",
   "personality": "calm, flirty, mischievous, overworked",
   "expression": "a knowing grin and a wink",
   "colors": [
@@ -1292,7 +1358,10 @@
    "work": "doctoring: winking while taking the pulse of a patient lying on a cot beside him"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -1300,14 +1369,14 @@
   "race": "catkin",
   "gender": "man",
   "skill": "Alchemy",
-  "archetype": "Pretty androgynous",
-  "persona": "Bratty little devil",
-  "build": "pretty androgynous",
+  "archetype": "Elegant pretty man",
+  "persona": "Mad genius",
+  "build": "slender and elegant",
   "furry": false,
-  "body": "a pretty androgynous build: a slender young man with narrow shoulders and a flat chest, a fluffy grey-and-white tail with a singed tip",
-  "face": "a human face with fluffy grey-and-white cat ears and no fur, messy grey-and-white hair, pale skin, big lash-framed violet eyes, a delicate jaw, brass goggles pushed up on his forehead",
-  "personality": "manic, bratty, sharp-tongued, slightly singed",
-  "expression": "a manic, bratty cackle",
+  "body": "a lean adult build: a slender grown man with lean squared shoulders and a flat chest, a fluffy grey-and-white tail with a singed tip",
+  "face": "a human face with fluffy grey-and-white cat ears and no fur, messy grey-and-white hair, pale skin, wild violet eyes, sharp cheekbones, a defined jaw with light stubble, brass goggles pushed up on his forehead",
+  "personality": "manic, arrogant, sharp-tongued, slightly singed",
+  "expression": "a manic cackle",
   "colors": [
    [
     "bottle green",
@@ -1334,8 +1403,13 @@
    "work": "alchemy: an experiment on the bench beside him just blew up in his face, smoke billowing across, hair puffed up with soot"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "persona",
+   "body",
+   "face",
+   "personality",
+   "expression"
   ]
  }
 ]

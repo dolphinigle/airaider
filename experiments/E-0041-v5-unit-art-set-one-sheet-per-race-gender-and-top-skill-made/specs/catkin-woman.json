@@ -90,14 +90,14 @@
   "race": "catkin",
   "gender": "woman",
   "skill": "Weapon and Shield",
-  "archetype": "Petite cute neko",
+  "archetype": "Toned neko knight",
   "persona": "Tsundere",
-  "build": "petite",
+  "build": "toned and athletic",
   "furry": false,
-  "body": "a petite cute neko build: a small slim adult frame, a modest bust, slender legs, big grey tabby cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, grey tabby hair in two long braids, rosy fair skin, big blue eyes, a small stubborn pout",
+  "body": "a toned neko knight's build: a fit grown woman with strong shoulders, toned arms, a defined waist, a medium-full bust, long strong legs, grey tabby cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, grey tabby hair in one long thick braid over her shoulder, rosy fair skin, sharp blue eyes, defined cheekbones, a firm jaw",
   "personality": "prickly, brave, a bit clumsy, secretly clingy",
-  "expression": "a stubborn pout with puffed cheeks and a blush",
+  "expression": "a stubborn scowl, lips pressed tight, a faint flush on her cheekbones",
   "colors": [
    [
     "sky blue",
@@ -112,19 +112,29 @@
     "#c0c6cf"
    ]
   ],
-  "clothes": "a snug silver breastplate with sky-blue enamel trim, a short white pleated skirt over silver tassets, white thigh-high stockings, silver knee-high sabatons, a short sky-blue capelet",
-  "gear": "a flanged mace and a tower shield nearly as tall as she is",
-  "details": "a sky-blue ribbon tied at the base of her tail, a sticking plaster on one cheek",
+  "clothes": "a snug silver breastplate with sky-blue enamel trim, a short white battle skirt split at the sides over silver tassets, white thigh-high stockings, silver knee-high sabatons, a short sky-blue capelet",
+  "gear": "a flanged mace and a tall tower shield",
+  "details": "a sky-blue ribbon tied at the base of her tail, a small healed scar on one cheek",
   "poses": {
-   "splash": "hopping sideways off one foot, the tower shield swung out wide to the side, the mace raised high overhead, braids and capelet flying, glaring at the viewer with a blush",
-   "idle": "peeking over the top rim of the tower shield planted in front of her, the mace held low behind it, ears forward",
+   "splash": "hopping sideways off one foot, the tower shield swung out wide to the side, the mace raised high overhead, braid and capelet flying, glaring at the viewer with a blush",
+   "idle": "glaring over the top rim of the tower shield planted in front of her, the mace held low behind it, ears forward",
    "attack": "a charging bash to the right, the tower shield slammed forward and the mace swung out wide over its rim",
-   "hurt": "knocked back onto her bottom behind the shield, ears flat, teary-eyed and pouting, the skirt torn and a breastplate strap snapped",
+   "hurt": "knocked down onto one knee behind the shield, ears flat, gritting her teeth, furious, the skirt torn and a breastplate strap snapped",
    "cheer": "arms crossed, nose in the air with her eyes shut, blushing, her tail wagging anyway",
    "work": "sitting cross-legged with the tower shield laid on the ground beside her, tugging a new leather strap tight with her teeth, frowning in focus"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "gear",
+   "details",
+   "splash",
+   "idle",
+   "hurt"
   ]
  },
  {
@@ -134,9 +144,9 @@
   "skill": "Dual Wield",
   "archetype": "Lithe athletic",
   "persona": "Playful tease",
-  "build": "short, toned, lithe",
-  "body": "a short, toned, athletic and lithe figure",
-  "face": "a human face with cat ears and no fur, short messy orange hair, green eyes",
+  "build": "lean, toned, lithe",
+  "body": "a lithe athletic adult build: lean and toned, defined arms, a toned belly, a medium-full bust, long strong legs",
+  "face": "a mature adult human face with cat ears and no fur, short messy orange hair, defined cheekbones, sharp green eyes",
   "personality": "mischievous, restless, cheeky",
   "expression": "a playful smirk showing one small fang, often winking",
   "colors": [
@@ -165,7 +175,9 @@
    "work": "cooking, tasting: crouched beside a big campfire pot, sipping from a ladle with her eyes closed happily"
   },
   "changed": [
-   "splash"
+   "build",
+   "body",
+   "face"
   ],
   "furry": false
  },
@@ -304,14 +316,14 @@
   "race": "catkin",
   "gender": "woman",
   "skill": "Throwing",
-  "archetype": "Petite cute neko",
+  "archetype": "Slender neko showgirl",
   "persona": "Cunning thief",
-  "build": "petite and springy",
+  "build": "slim, leggy and springy",
   "furry": false,
-  "body": "a petite cute neko build: a small springy adult frame, a modest bust, slender legs, big white cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, pink-tinted white hair in twin buns, fair skin, big teal eyes",
+  "body": "a slender showgirl build: slim and leggy, a narrow waist, a medium-full bust, toned legs, white cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, long pink-tinted white hair in a high sleek ponytail, fair skin, sharp teal eyes with winged liner, defined cheekbones, glossy pink lips",
   "personality": "greedy, sly, bubbly, show-off",
-  "expression": "a sly winking grin, tongue poking out",
+  "expression": "a sly, knowing wink and a sharp grin",
   "colors": [
    [
     "pink",
@@ -326,19 +338,26 @@
     "#f4f4f2"
    ]
   ],
-  "clothes": "a cropped pink jacket with teal trim over a white tube top, a bare belly, a short frilly teal skirt, pink-and-white striped thigh-high stockings, white platform boots",
+  "clothes": "a cropped pink jacket with teal trim over a white tube top, a bare belly, a short teal wrap skirt slit at one thigh, sheer pink thigh-high stockings, white heeled boots",
   "gear": "a set of chakrams, two on her wrists and more on her belt",
-  "details": "a stolen gold coin necklace, a star sticker under one eye",
+  "details": "a stolen gold coin necklace, a small teal star painted under one eye",
   "poses": {
    "splash": "a spinning hop on one toe, flinging a chakram out to the side with one hand while fanning three more in the other, the free leg kicked up behind her, skirt and tail flaring, winking at the viewer",
    "idle": "bouncing on her toes, a chakram twirling around one finger",
    "attack": "a whipping sidearm throw to the right with her arm fully extended, a chakram spinning far away and another ready in the other hand",
    "hurt": "spun off balance and staggering on one foot, a hand on her head, dazed, the stockings laddered and the jacket torn off one shoulder",
-   "cheer": "a little spin with both hands making peace signs, the chakrams on her wrists jingling",
+   "cheer": "a showy spin ending with a peace sign by her winking eye, the chakrams on her wrists jingling",
    "work": "juggling three chakrams in a wide arc while her tail sneaks a coin pouch off a table beside her"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "details",
+   "cheer"
   ]
  },
  {
@@ -1095,14 +1114,14 @@
   "race": "catkin",
   "gender": "woman",
   "skill": "Lore",
-  "archetype": "Petite cute neko",
+  "archetype": "Slender neko librarian",
   "persona": "Tsundere",
-  "build": "petite",
+  "build": "slim and willowy",
   "furry": false,
-  "body": "a petite cute neko build: a small slim adult frame, a modest bust, slender legs, big grey cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, fluffy grey hair, pale skin, big green eyes behind big round glasses",
+  "body": "a slender adult build: slim and long-limbed, a narrow waist, a medium-full bust, gentle hips, grey cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, long fluffy grey hair pinned up loosely with a pencil, pale skin, sharp green eyes behind slim oval glasses, defined cheekbones",
   "personality": "shy, bookish, prickly, secretly clingy",
-  "expression": "a flustered blush, pushing up her glasses",
+  "expression": "a cool look cracking into a flustered flush, pushing up her glasses",
   "colors": [
    [
     "brown",
@@ -1117,7 +1136,7 @@
     "#2f5a3a"
    ]
   ],
-  "clothes": "a cream buttoned cardigan slipping off one shoulder over a white blouse, a short forest-green plaid pleated skirt, brown knee-high socks, brown loafers",
+  "clothes": "a fitted cream cardigan slipping off one shoulder over a white silk blouse, a fitted forest-green high-waisted pencil skirt slit at the back, sheer dark stockings, brown heeled ankle boots",
   "gear": "a heavy tome and a candle in a brass holder",
   "details": "a forest-green ribbon bookmark tied on her tail, ink smudges on her fingers",
   "poses": {
@@ -1129,8 +1148,12 @@
    "work": "asleep slumped over a long table of open books, glasses askew, a candle burning low"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes"
   ]
  },
  {
@@ -1180,12 +1203,12 @@
   "race": "catkin",
   "gender": "woman",
   "skill": "Roguery",
-  "archetype": "Petite cute neko",
+  "archetype": "Slinky neko thief",
   "persona": "Cunning thief",
-  "build": "petite and flexible",
+  "build": "slim, toned and flexible",
   "furry": false,
-  "body": "a petite cute neko build: a small flexible adult frame, a modest bust, slender legs, big black cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, black hair with white bangs, pale skin, big violet eyes",
+  "body": "a slinky thief's build: slim and toned, very flexible, a narrow waist, a medium-full bust, long toned legs, black cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, a sleek black bob with white bangs, pale skin, narrow violet eyes with dark liner, defined cheekbones, dark plum lips",
   "personality": "greedy, sly, playful, lies easily",
   "expression": "a sly, playful smile, one eye winking",
   "colors": [
@@ -1214,25 +1237,26 @@
    "work": "tucking a coin purse into the top of her thigh-high boot, winking with a finger to her lips, an oblivious mark walking off beside her"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ],
   "posture": "crouching"
  },
  {
-  "name": "Catkin ranch girl",
+  "name": "Catkin ranch hand",
   "race": "catkin",
   "gender": "woman",
   "skill": "Animal Handling",
-  "archetype": "Petite cute neko",
+  "archetype": "Sturdy farm beauty",
   "persona": "Sweet affectionate",
-  "build": "petite",
+  "build": "fit and sturdy",
   "furry": false,
-  "body": "a petite cute neko build: a small slim adult frame, a modest bust, slender legs, big honey-brown cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, honey-brown hair in pigtails, sun-kissed skin, big brown eyes, rosy cheeks",
+  "body": "a fit farmhand's build: strong toned arms, a toned belly, a full bust, wide hips, strong legs, honey-brown cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, long honey-brown hair in a loose low braid, freckled sun-kissed skin, warm brown eyes, defined cheekbones",
   "personality": "sweet, cheerful, cuddly, scolds animals",
-  "expression": "a bright happy smile, cheeks rosy",
+  "expression": "a warm, easy smile",
   "colors": [
    [
     "straw yellow",
@@ -1247,19 +1271,29 @@
     "#3a5a8a"
    ]
   ],
-  "clothes": "a red-checked gingham top tied in a knot under her bust, a bare belly, short denim-blue overall shorts, a straw hat, tan cowboy boots",
+  "clothes": "a red-checked gingham top tied in a knot under her bust, a bare belly, denim-blue cutoff shorts with a tooled leather belt, a straw hat, tan cowboy boots",
   "gear": "a shepherd's crook",
-  "details": "a straw-yellow ribbon on each pigtail, a little cowbell on a cord",
+  "details": "a straw-yellow ribbon tying off her braid, a brass cowbell on a cord at her belt",
   "poses": {
-   "splash": "running sideways across the panel with the crook swung out wide to one side, the straw hat flying off behind her on its string, pigtails bouncing, laughing at the viewer",
+   "splash": "running sideways across the panel with the crook swung out wide to one side, the straw hat flying off behind her on its string, braid swinging, laughing at the viewer",
    "idle": "leaning on the crook with both hands, swaying, tail wagging",
    "attack": "a big two-handed sweep of the crook out to the right at full reach, hooking forward",
-   "hurt": "knocked onto her bottom with the straw hat crumpled, teary-eyed, the gingham top torn at the knot and an overall strap snapped",
-   "cheer": "hugging the crook and hopping, waving one hand",
+   "hurt": "knocked down onto one knee with the straw hat crumpled, wincing, a gingham sleeve torn and the shorts frayed at one hem",
+   "cheer": "propping the crook on her shoulder and waving one hand high, laughing",
    "work": "kneeling to bottle-feed a lamb beside her, beaming"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "details",
+   "splash",
+   "hurt",
+   "cheer"
   ]
  },
  {
@@ -1312,14 +1346,14 @@
   "race": "catkin",
   "gender": "woman",
   "skill": "Alchemy",
-  "archetype": "Petite cute neko",
+  "archetype": "Slender neko alchemist",
   "persona": "Cunning thief",
-  "build": "petite",
+  "build": "slim and leggy",
   "furry": false,
-  "body": "a petite cute neko build: a small slim adult frame, a modest bust, slender legs, big calico cat ears, a fluffy tail",
-  "face": "a human adult face with no fur, messy calico hair in a bun, fair skin, big violet eyes",
-  "personality": "giggly, scheming, greedy, brilliant",
-  "expression": "a scheming giggle, eyes narrowed",
+  "body": "a slender adult build: slim and leggy, a narrow waist, a medium-full bust, toned legs, calico cat ears and a fluffy tail",
+  "face": "a mature adult face with no fur, messy calico hair pinned up in a loose bun with a pencil through it, fair skin, sharp violet eyes, defined cheekbones",
+  "personality": "sly, scheming, greedy, brilliant",
+  "expression": "a scheming smirk, eyes narrowed",
   "colors": [
    [
     "teal",
@@ -1334,7 +1368,7 @@
     "#7a3ab8"
    ]
   ],
-  "clothes": "a stained teal lab vest buttoned over a violet bandeau, a bare belly, short violet shorts with brass buttons, a belt of vial loops, striped teal-and-violet knee socks, brass-buckled boots",
+  "clothes": "a stained teal lab vest buttoned over a violet bandeau, a bare belly, high-waisted violet shorts with brass buttons, a belt of vial loops, teal thigh-high stockings, brass-buckled heeled boots",
   "gear": "glowing vials and a mortar and pestle",
   "details": "brass goggles pushed up on her head, a stolen gem glinting in her vest pocket",
   "poses": {
@@ -1342,11 +1376,18 @@
    "idle": "swirling a glowing vial and peering into it, tail swishing",
    "attack": "lobbing a glowing vial far to the right in a long arc, it bursting into a teal fireball",
    "hurt": "blown back by a fizzing explosion with soot on her face, the vest torn open and held shut with one arm, the shorts singed",
-   "cheer": "giggling with a vial raised high in each hand",
+   "cheer": "laughing with a vial raised high in each hand",
    "work": "sneaking a rare glowing reagent from a long shelf of vials beside her into her vest pocket, glancing sideways"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "clothes",
+   "cheer"
   ]
  }
 ]

@@ -302,12 +302,12 @@
   "skill": "Throwing",
   "archetype": "Graceful warrior",
   "persona": "Tsundere",
-  "build": "lean springy",
+  "build": "tall lean springy",
   "furry": false,
-  "body": "a graceful warrior build: lean and springy, defined abs, quick wrists, long legs",
-  "face": "auburn hair tied high, sharp pointed ears, freckled fair skin, bright teal eyes, a boyish handsome face",
+  "body": "a graceful warrior build: tall, lean and springy, broad shoulders, defined abs, quick wrists, long legs",
+  "face": "auburn hair tied high, sharp pointed ears, freckled fair skin, bright teal eyes, a sharp handsome adult face with defined cheekbones and a firm jaw",
   "personality": "prideful, cocky, competitive, flustered when praised",
-  "expression": "a cocky grin, cheeks faintly pink",
+  "expression": "a cocky, confident grin",
   "colors": [
    [
     "teal",
@@ -322,19 +322,24 @@
     "#b5913a"
    ]
   ],
-  "clothes": "a cropped black leather jerkin baring his abs, teal arm wraps, a brass-studded bandolier across his chest, tight black shorts over teal leggings, black ankle boots",
+  "clothes": "a cropped black leather jerkin baring his abs, teal arm wraps, a brass-studded bandolier across his chest, tight black leather pants with teal wraps at the calves and a visible bulge at the crotch, black ankle boots",
   "gear": "a belt of throwing stars",
-  "details": "a brass star pendant, a sticking plaster on his cheek",
+  "details": "a brass star pendant, a thin old scar across one cheek",
   "poses": {
    "splash": "spinning on one foot, his throwing arm whipped across his body after a throw, three stars fanned between the fingers of his other hand, grinning at the viewer over his shoulder",
    "idle": "bouncing on his toes, flipping a throwing star in the air and catching it",
    "attack": "a sidearm throw to the right, his arm fully extended, a long stream of stars flying far ahead",
    "hurt": "flinching back with an arm up, flustered and angry, the jerkin ripped open and the leggings torn at the knee",
    "cheer": "a smug thumb at his own chest, blushing hard, looking away",
-   "work": "crafting: whittling a new knife handle cross-legged at a low bench beside him, a row of finished handles on it, tongue poking out in focus"
+   "work": "crafting: whittling a new knife handle cross-legged at a low bench beside him, a row of finished handles on it, brow furrowed in focus"
   },
   "changed": [
-   "attack",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "details",
    "work"
   ]
  },
@@ -429,12 +434,12 @@
   "skill": "Lightning Magic",
   "archetype": "Elegant bishounen",
   "persona": "Tsundere",
-  "build": "slim bishounen",
+  "build": "tall slim bishounen",
   "furry": false,
-  "body": "an elegant bishounen build: slim and slender, a narrow waist, a lean chest",
-  "face": "short, neat chestnut-brown hair with one stubborn cowlick, sharp pointed ears with gold earrings, light tan skin, bright cyan eyes, fine features",
+  "body": "an elegant bishounen build: tall and slim, square shoulders, a lean defined chest, a narrow waist, long legs",
+  "face": "short, tousled chestnut-brown hair, sharp pointed ears with gold earrings, light tan skin, bright cyan eyes, a sharp adult face with high cheekbones and a defined jaw",
   "personality": "prideful, sparky, flustered, blames everyone else",
-  "expression": "a flustered scowl, cheeks red",
+  "expression": "an irritated scowl, a faint flush",
   "colors": [
    [
     "cyan",
@@ -449,22 +454,24 @@
     "#141618"
    ]
   ],
-  "clothes": "a loose high-collared white robe slipping off both shoulders, cyan lightning trim, a black waist cincher, short black shorts, black thigh-high socks with cyan bands, black boots",
+  "clothes": "a high-collared white robe open down the chest over his lean torso, cyan lightning trim, a black waist cincher, fitted black pants with a visible bulge at the crotch, tall black boots with cyan bands",
   "gear": "a crackling copper wand",
   "details": "a cyan lightning-bolt hairpin, tiny sparks jumping at his fingertips",
   "poses": {
    "splash": "leaping upward with a lightning bolt crackling from the wand overhead, legs tucked, hair tousled by the blast, scowling at the viewer, robe whipping",
    "idle": "arms crossed, the wand tapping impatiently against his arm, static in his hair",
    "attack": "jabbing the wand out to the right at full reach, a long forked bolt of lightning bursting far ahead",
-   "hurt": "hair frazzled, stumbling back with one arm up, yelping, the robe singed and torn and the socks ripped",
+   "hurt": "hair frazzled, stumbling back with one arm up, yelping, the robe singed and torn and the pants ripped at the thigh",
    "cheer": "a flustered fist pump, cheeks red, eyes squeezed shut",
    "work": "alchemy: a flask on the long table beside him just blew up in his face, soot on his cheeks, smoke drifting across, coughing and glaring"
   },
   "changed": [
-   "attack",
-   "work",
+   "build",
+   "body",
    "face",
-   "splash"
+   "expression",
+   "clothes",
+   "hurt"
   ]
  },
  {
@@ -605,10 +612,10 @@
   "skill": "Nature",
   "archetype": "Elegant bishounen",
   "persona": "Aloof kuudere",
-  "build": "slender bishounen",
+  "build": "tall slender bishounen",
   "furry": false,
-  "body": "an elegant bishounen build: slender, narrow shoulders, a slim waist, long legs",
-  "face": "long silky mint-green hair, sharp pointed ears with flower-and-gold cuffs, fair skin, dreamy pale-green eyes, delicate features",
+  "body": "an elegant bishounen build: tall and slender, lean square shoulders, a slim waist, long legs",
+  "face": "long silky mint-green hair, sharp pointed ears with flower-and-gold cuffs, fair skin, dreamy pale-green eyes, a refined adult face with high cheekbones and a defined jaw",
   "personality": "cool, dreamy, distant, quietly devoted to his garden",
   "expression": "a dreamy, faraway look",
   "colors": [
@@ -637,9 +644,9 @@
    "work": "nature: watering a long flowerbed beside him from a small can, humming"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "build",
+   "body",
+   "face"
   ],
   "posture": "sitting"
  },
@@ -1306,12 +1313,12 @@
   "race": "elf",
   "gender": "man",
   "skill": "Alchemy",
-  "archetype": "Lanky youth",
+  "archetype": "Gaunt mad genius",
   "persona": "Scheming manipulator",
-  "build": "lanky",
+  "build": "tall lanky",
   "furry": false,
-  "body": "a lanky youth build: a gangly young adult, long thin limbs and long fingers, a narrow lean chest",
-  "face": "messy long violet hair, sharp pointed ears with emerald cuffs, porcelain skin, bright green eyes, a sly boyish smile",
+  "body": "a gaunt mad genius build: a tall, lanky grown man, long lean limbs and long fingers, a lean wiry chest, sharp collarbones",
+  "face": "messy long violet hair, sharp pointed ears with emerald cuffs, porcelain skin, bright green eyes with faint shadows under them, an angular adult face with hollow cheeks and a sharp jaw, a sly smile",
   "personality": "cunning, smiling, always plotting, tests potions on others",
   "expression": "a sly, scheming smile",
   "colors": [
@@ -1328,7 +1335,7 @@
     "#b8643a"
    ]
   ],
-  "clothes": "a half-open black robe slipping off his shoulders over his lean chest, emerald trim, a copper-buckled vial belt, tight black pants, copper-toed boots",
+  "clothes": "a long black robe hanging open over his bare lean chest, emerald trim, a copper-buckled vial belt, tight black pants, copper-toed boots",
   "gear": "a belt of glowing vials",
   "details": "an emerald-green stain on his fingertips, copper goggles pushed up on his head",
   "poses": {
@@ -1340,9 +1347,11 @@
    "work": "alchemy: sniffing a bubbling flask at a long table of tubes and burners beside him"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "clothes"
   ],
   "posture": "crouching"
  }

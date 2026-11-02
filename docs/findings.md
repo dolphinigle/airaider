@@ -129,6 +129,7 @@ Rules:
 - **Paper sketches that budget goods alone miss the real walls: one worker per need and Prestige building makes manpower the wall, and a held Prestige level makes every non-Prestige buy net negative.** The 240-week walk only held once baskets shrank to 0.15, tier-1 Prestige prices dropped to 1-3, a Prestige building was staffed by week 3, and materials paid one rung below the tier (E-0038)
 - **gpt-image-2 ignores asked figure heights (px or % of panel).** Every full-body splash fills ~90% of its panel whatever the height; scale by a cm table in the game instead (E-0041)
 - **Fight odds that ignore the HP a fight costs mislead the player.** v5 round 7's estimate under-read HP loss 1.3-2.3x; with HP carried between fights, runs shown at 83-96% wiped and bosses shown at 36-85% won 0 of 400 sims (E-0042)
+- **A spec that says 'adult' does not stop a childlike drawing when its other cues read young.** gpt-image-2 drew a child from a petite, shy, blushing, big-eyed orc in an oversized coat although her build said 'adult woman with grown-up proportions'. The fix is the class: drop youthful builds and personas, and state adulthood in the template for every sheet (E-0041)
 
 ## Open
 

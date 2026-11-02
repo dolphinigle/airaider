@@ -1101,7 +1101,7 @@
   "build": "tall voluptuous",
   "furry": false,
   "body": "a voluptuous dragon build: tall, a full bust, a narrow waist, wide hips, thick thighs, dusty-blue scales on her hips and shoulders, swept-back horns, a long thick tail",
-  "face": "long messy brown hair, pale skin, round glasses low on her nose, sleepy amused blue eyes with slit pupils",
+  "face": "long messy brown hair, pale skin, round glasses low on her nose, sleepy amused blue eyes with slit pupils, defined cheekbones, a mature face",
   "personality": "lazy, teasing, ancient, amused, rambles about the old days",
   "expression": "a lazy, amused smile over her glasses",
   "colors": [
@@ -1118,20 +1118,21 @@
     "#6b4a2b"
    ]
   ],
-  "clothes": "an oversized cream sweater slipping off one shoulder, a navy pleated short skirt, navy thigh-high stockings, brown loafers, a navy scholar's shawl",
+  "clothes": "a cream cable-knit sweater dress slipping off one shoulder, belted at the waist, a navy scholar's shawl, navy thigh-high stockings, brown heeled ankle boots",
   "gear": "a stack of tomes",
   "details": "ink stains on her fingers, a pencil tucked behind one ear",
   "poses": {
    "splash": "on tiptoe atop a floating stack of tomes, one leg kicked up behind her, reaching overhead to pull a glowing book out of the air, glancing down at the viewer over her glasses, pages fluttering around her",
    "idle": "a book open on one hand, the stack under her other arm",
    "attack": "flinging a heavy tome far to the right, glowing runes peeling off it in a long trail",
-   "hurt": "books tumbling around her, arms raised over her head, the sweater torn and the stockings ripped",
+   "hurt": "books tumbling around her, arms raised over her head, the sweater dress torn at the hem and the stockings ripped",
    "cheer": "hugging a book, giggling",
    "work": "lounging on her front across a huge open book beside a pile of tomes, reading glasses low"
   },
   "changed": [
-   "attack",
-   "work"
+   "face",
+   "clothes",
+   "hurt"
   ]
  },
  {
@@ -1185,12 +1186,12 @@
   "race": "dragonkin",
   "gender": "woman",
   "skill": "Roguery",
-  "archetype": "Petite dragon girl",
+  "archetype": "Slender dragon rogue",
   "persona": "Conqueror villainess",
-  "build": "petite",
+  "build": "tall slender",
   "furry": false,
-  "body": "a petite dragon girl build: a small, slight adult woman, a slim waist, perky curves, tiny horns, smoky grey scales on her hips and shoulders, a slim long tail",
-  "face": "short silver hair, pale skin, sly teal eyes with slit pupils, one small fang",
+  "body": "a slender dragon rogue build: a tall, slender grown woman, long legs, a slim waist, a toned figure with adult curves, sharp swept-back horns, smoky grey scales on her hips and shoulders, a slim long tail",
+  "face": "short silver hair, pale skin, sly narrow teal eyes with slit pupils, defined cheekbones, a sharp mature jaw, one small fang",
   "personality": "sly, cruel, scheming, light-fingered",
   "expression": "a sly, cruel smirk",
   "colors": [
@@ -1219,8 +1220,10 @@
    "work": "tossing a stolen crown in the air beside a sack of loot"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face"
   ]
  },
  {
@@ -1228,12 +1231,12 @@
   "race": "dragonkin",
   "gender": "woman",
   "skill": "Animal Handling",
-  "archetype": "Plush thick dragon girl",
-  "persona": "Sleepy airhead",
-  "build": "plush thick",
+  "archetype": "Plush curvy dragon woman",
+  "persona": "Drowsy farm beauty",
+  "build": "tall plush curvy",
   "furry": false,
-  "body": "a plush thick dragon girl build: soft and round, a full soft bust, a soft belly, wide hips, heavy thick thighs, sandy scales on her hips and thighs, small swept-back horns, a thick tail",
-  "face": "two straw-blond braids, sun-freckled skin, sleepy blue eyes with slit pupils, round rosy cheeks, soft lips",
+  "body": "a plush curvy dragon build: a tall, soft, curvy grown woman, a full soft bust, a soft belly, wide hips, heavy thick thighs, sandy scales on her hips and thighs, swept-back horns, a thick tail",
+  "face": "straw-blond hair in a long loose side braid, sun-freckled skin, sleepy heavy-lidded blue eyes with slit pupils, defined cheekbones, full lips",
   "personality": "drowsy, dreamy, sweet, dotes on her herd",
   "expression": "a drowsy, dreamy smile",
   "colors": [
@@ -1250,20 +1253,25 @@
     "#c0282d"
    ]
   ],
-  "clothes": "a white off-shoulder peasant blouse knotted under her bust, denim overall shorts with one strap down, a red gingham neckerchief, knee-high socks, sturdy brown boots",
+  "clothes": "a white off-shoulder peasant blouse knotted under her bust, high-waisted denim work shorts with suspenders, one strap down, a red gingham neckerchief, tall sturdy brown boots",
   "gear": "a shepherd's crook and a feed bucket",
   "details": "a little bell on her tail, straw in her hair",
   "poses": {
    "splash": "a sleepy stretch mid-yawn, leaning on the crook with her hips swung out, one arm stretched overhead, the bucket dangling from her elbow",
    "idle": "leaning on the crook, eyes half closed",
    "attack": "a big sleepy horizontal swing of the crook out to the right at full reach",
-   "hurt": "bumped down onto her bottom, blinking, the blouse torn at the shoulder and an overall strap snapped",
+   "hurt": "bumped down onto her bottom, blinking, the blouse torn at the shoulder and a suspender snapped",
    "cheer": "hugging a lamb with a sleepy smile",
    "work": "nodding off on a stool beside a cow mid-milking, humming"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "persona",
+   "build",
+   "body",
+   "face",
+   "clothes",
+   "hurt"
   ]
  },
  {

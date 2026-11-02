@@ -165,10 +165,11 @@
    "attack": "a long dashing cross slash to the right, both kukris crossing in an X at full reach, her body low and stretched out",
    "hurt": "skidding back on one hand and one knee, the jacket ripped off one shoulder and the halter strap torn, her free arm across her chest",
    "cheer": "flipping one kukri into the air and catching it without looking, a sarcastic little shrug",
-   "work": "a break: dozing in a long hammock strung between two posts, one arm behind her head, one leg dangling, the kukris on the ground below"
+   "work": "a break: sitting on a crate sharpening one kukri on a whetstone, the other kukri across her knees"
   },
   "changed": [
-   "splash"
+   "splash",
+   "work"
   ],
   "posture": "crouching"
  },
@@ -377,7 +378,7 @@
    "attack": "leaning in with the orb thrust out to the right at full reach, a long stream of fire blasting far ahead",
    "hurt": "turned away behind a flare of fire, the slit ripped up to the hip and a halter strap burned through, holding the gown up, a furious glare",
    "cheer": "blowing a kiss that bursts into a little heart of flame",
-   "work": "distilling perfume: holding a glass flask over a flame burning on her fingertip, a row of perfume bottles on a table beside her, eyes closed, breathing in the vapor"
+   "work": "distilling perfume, standing: holding a glass flask over a flame burning on her fingertip, a small table of perfume bottles at her side, eyes closed, breathing in the vapor"
   },
   "changed": [
    "attack",
@@ -455,7 +456,7 @@
     "#f7f7fb"
    ]
   ],
-  "clothes": "a cropped white high-collared jacket with hot-pink lining worn open over a yellow bandeau, a short white pleated skirt edged in pink, a pink belt with a lightning-bolt buckle, white thigh-high boots with yellow heels",
+  "clothes": "a cropped white high-collared jacket with hot-pink lining worn open over a yellow bandeau, a short white wrap skirt edged in pink, a pink belt with a lightning-bolt buckle, white thigh-high boots with yellow heels",
   "gear": "a crackling forked staff",
   "details": "lightning-bolt earrings, hot-pink nails",
   "poses": {
@@ -467,12 +468,7 @@
    "work": "crafting: holding a fried, smoking gadget out at arm's length and blowing the smoke off it with puffed cheeks, soot on her nose, a workbench of broken gadgets beside her"
   },
   "changed": [
-   "attack",
-   "work",
-   "posture",
-   "face",
-   "splash",
-   "hurt"
+   "clothes"
   ],
   "posture": "kneeling"
  },
@@ -556,7 +552,7 @@
    "attack": "flinging a hand out to the right, long shadow tendrils lashing far out of the open grimoire",
    "hurt": "recoiling behind the raised grimoire, the gown torn across one leg and a shoulder strap gone, an arm across her chest, hissing in anger",
    "cheer": "a slow mocking laugh as the grimoire snaps shut in a puff of shadow",
-   "work": "cooking: leaning forward to feed a spoonful of dark stew to a nervous young man seated at her right, her other hand cupped under the spoon, a sweet poisonous smile"
+   "work": "cooking: leaning forward to feed a spoonful of dark stew to a nervous man seated at her right, drawn as a plain dark silhouette, her other hand cupped under the spoon, a sweet poisonous smile"
   },
   "changed": [
    "attack",
@@ -792,14 +788,14 @@
   "race": "human",
   "gender": "woman",
   "skill": "Crafting",
-  "archetype": "Petite slender",
+  "archetype": "Slim athletic tomboy",
   "persona": "Tsundere",
-  "build": "petite slender",
+  "build": "slim and athletic",
   "furry": false,
-  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
-  "face": "auburn hair in two buns, big green eyes, freckled fair skin, a small upturned nose",
+  "body": "a slim athletic adult build: average height, lean toned arms, a toned stomach, a medium bust, long legs, strong capable hands",
+  "face": "auburn hair in a messy low bun with loose strands, sharp green eyes, freckled fair skin, defined cheekbones, a straight nose, a mature adult face",
   "personality": "prickly, inventive, stubborn, denies caring",
-  "expression": "a pouting scowl with pink cheeks",
+  "expression": "an annoyed scowl, one brow cocked, a faint flush on her cheekbones",
   "colors": [
    [
     "denim blue",
@@ -814,19 +810,27 @@
     "#b5913a"
    ]
   ],
-  "clothes": "blue denim overall shorts with one strap undone, a yellow cropped tank beneath, yellow work gloves, short blue work boots",
+  "clothes": "blue denim work overalls with the bib unbuckled and hanging at her hips, a fitted yellow cropped tank top, yellow work gloves, blue work boots",
   "gear": "a hammer and a brass-buckled toolbelt low on her hips",
   "details": "brass goggles on her head, a pencil behind one ear",
   "poses": {
-   "splash": "jumping sideways with the hammer swung up behind her head in both hands, buns bouncing, scowling at the viewer",
+   "splash": "jumping sideways with the hammer swung up behind her head in both hands, loose strands flying, scowling at the viewer",
    "idle": "arms crossed with the hammer in one hand, looking away with a huff",
-   "attack": "a leaping sideways hammer swing to the right, her whole small body stretched out behind the hammer at full reach",
-   "hurt": "knocked onto her bottom, an overall strap snapped and the tank torn, arms crossed over her chest, red-faced",
+   "attack": "a leaping sideways hammer swing to the right, her whole body stretched out behind the hammer at full reach",
+   "hurt": "knocked onto her bottom, an overall strap snapped and the tank torn, arms crossed over her chest, red-faced and furious",
    "cheer": "a small fist pump, then catching herself and looking away",
    "work": "crafting: asleep slumped over a long workbench among gears and springs, cheek on her arms, drooling a little"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes",
+   "splash",
+   "attack",
+   "hurt"
   ]
  },
  {
@@ -1088,14 +1092,14 @@
   "race": "human",
   "gender": "woman",
   "skill": "Lore",
-  "archetype": "Petite slender",
+  "archetype": "Tall slender scholar",
   "persona": "Tsundere",
-  "build": "petite slender",
+  "build": "tall slender",
   "furry": false,
-  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
-  "face": "long messy brown hair, big hazel eyes behind round glasses, pale skin, a small pout",
+  "body": "a tall slender adult build: long legs, a slim waist, a medium bust, a long neck, graceful long-fingered hands",
+  "face": "long messy brown hair loosely pinned up with a pencil, sharp hazel eyes behind round glasses, pale skin, defined cheekbones, full lips, a mature adult face",
   "personality": "prickly, bookish, flustered, rambling",
-  "expression": "a flustered glare, cheeks red behind her glasses",
+  "expression": "a flustered glare over the rims of her glasses, a faint flush on her cheekbones",
   "colors": [
    [
     "maroon",
@@ -1110,7 +1114,7 @@
     "#1f2f5a"
    ]
   ],
-  "clothes": "a long open maroon scholar's gown slipping off her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a short maroon skirt, ink-blue thigh-high stockings, brown heeled ankle boots",
+  "clothes": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a high-waisted maroon pencil skirt slit at the thigh, ink-blue stockings, brown heeled ankle boots",
   "gear": "an armful of books and a quill",
   "details": "an ink smudge on her cheek, an ink-blue ribbon tied in her hair",
   "poses": {
@@ -1122,7 +1126,12 @@
    "work": "lore: sitting cross-legged behind a long row of tall book stacks, nose buried in an open one"
   },
   "changed": [
-   "splash"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "clothes"
   ]
  },
  {
@@ -1303,14 +1312,14 @@
   "race": "human",
   "gender": "woman",
   "skill": "Alchemy",
-  "archetype": "Petite slender",
+  "archetype": "Tall slender",
   "persona": "Playful tease",
-  "build": "petite slender",
+  "build": "tall slender",
   "furry": false,
-  "body": "a petite slender build: small slim adult frame, modest bust, slender legs, delicate shoulders, a clearly adult face",
-  "face": "messy green-dyed hair, big purple eyes, pale skin, brass goggles pushed up on her forehead, a wide giggling mouth",
-  "personality": "giggly, mischievous, manic, curious",
-  "expression": "a manic giggle with wide sparkling eyes",
+  "body": "a tall slender adult build: long legs, a slim waist, a full bust, curving hips",
+  "face": "messy shoulder-length green-dyed hair, heavy-lidded purple eyes, pale skin, defined cheekbones, a sharp jaw, a mature adult face, brass goggles pushed up on her forehead, a wide wicked mouth",
+  "personality": "cackling, mischievous, manic, curious",
+  "expression": "a manic, wicked grin, eyes glinting",
   "colors": [
    [
     "purple",
@@ -1325,7 +1334,7 @@
     "#7cf03a"
    ]
   ],
-  "clothes": "an oversized purple coat slipping off her shoulders over a brown leather bandeau, a short brown skirt with vial bandoliers, striped purple thigh-high stockings, clunky brown boots",
+  "clothes": "a fitted long purple lab coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
   "gear": "bubbling flasks and a brass funnel",
   "details": "green stains on her fingertips, a vial on a cord around her neck",
   "poses": {
@@ -1337,8 +1346,13 @@
    "work": "alchemy: leaning over a long bench of bubbling flasks beside her, one vial puffing green smoke straight into her face, coughing and grinning"
   },
   "changed": [
-   "attack",
-   "work"
+   "archetype",
+   "build",
+   "body",
+   "face",
+   "personality",
+   "expression",
+   "clothes"
   ]
  }
 ]
