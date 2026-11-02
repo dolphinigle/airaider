@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { subject } from './units.mjs';
-import { sheet } from './prompt.mjs';
+import { sheet, foeSheet } from './prompt.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
@@ -16,7 +16,7 @@ const jobs = fs.readdirSync(path.join(here, 'specs')).filter(f => f.endsWith('.j
   const group = f.replace('.json', ''), foe = group === 'foes';
   return JSON.parse(fs.readFileSync(path.join(here, 'specs', f), 'utf8')).map(sp => ({
     group, sp, file: path.join(OUT, group, (foe ? slug(sp.name) : slug(sp.skill)) + '.png'),
-    prompt: sheet({ who: subject(sp), furry: sp.furry, posture: sp.posture, race: sp.race, gender: sp.gender, foe, ...sp.poses }),
+    prompt: foe ? foeSheet({ who: subject(sp), ...sp.poses }) : sheet({ who: subject(sp), furry: sp.furry, posture: sp.posture, race: sp.race, gender: sp.gender, foe, ...sp.poses }),
   }));
 });
 const manPath = path.join(OUT, 'manifest.json');

@@ -120,7 +120,7 @@
    "attack": "a running shield bash to the right with his shoulder behind it, the sword swept far back behind him for the follow-up cut",
    "hurt": "knocked back a step behind his shield, wincing, the tunic torn at the side and a breeches leg ripped at the knee",
    "cheer": "arms crossed with the sword tucked under one arm, looking away and blushing, tail wagging anyway",
-   "work": "doctoring: kneeling beside a wounded soldier seated on a bench, wrapping a bandage round the soldier's arm, scowling and blushing"
+   "work": "doctoring: kneeling beside a wounded soldier seated on a bench, wrapping a bandage round the soldier's arm, scowling and blushing, every other person in it a plain dark silhouette"
   },
   "changed": [
    "archetype",
@@ -220,13 +220,14 @@
    "attack": "a fully extended lunge to the right, front knee deep, the rapier tip far out at full reach, the back leg straight and the free hand flung back",
    "hurt": "parrying high as he is pushed back, the shirt slashed open across the chest and the breeches torn at one thigh, an indignant pout",
    "cheer": "a flourishing bow, rapier swept out to the side, winking",
-   "work": "negotiating: leaning across a small table to shake hands with a merchant seated beside it, sealing a deal, winking at him"
+   "work": "negotiating: leaning across a small table to shake hands with a merchant seated beside it, sealing a deal, winking at him, every other person in it a plain dark silhouette"
   },
   "changed": [
    "archetype",
    "build",
    "body",
-   "face"
+   "face",
+   "work"
   ]
  },
  {
@@ -537,13 +538,14 @@
    "attack": "a wide sideways swing of the mace out to the right at full reach, a burst of golden light at impact",
    "hurt": "knocked onto one knee with the mace raised to block, the vestments torn at the shoulder and the trousers ripped at the knee, biting his lip",
    "cheer": "clasping his hands to his cheek, beaming, golden sparkles around him",
-   "work": "leadership, a break: arms flung wide to hug two new recruits at once, one on each side"
+   "work": "leadership, a break: arms flung wide to hug two new recruits at once, one on each side, every other person in it a plain dark silhouette"
   },
   "changed": [
    "archetype",
    "build",
    "body",
-   "face"
+   "face",
+   "work"
   ]
  },
  {
@@ -1125,10 +1127,11 @@
    "attack": "a brutal wide sideways club swing out to the right at full reach, his whole body twisted into it",
    "hurt": "driven back with the club raised to block, snarling, the vest ripped and the pants torn at the thigh",
    "cheer": "licking a fang and laughing low, the club raised",
-   "work": "intimidation: leaning over a cowering debtor beside him, cracking his knuckles and glaring"
+   "work": "intimidation: leaning over a cowering debtor beside him, cracking his knuckles and glaring, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "splash"
+   "splash",
+   "work"
   ]
  },
  {
@@ -1355,13 +1358,14 @@
    "attack": "flinging a vial from the satchel far to the right, his arm fully extended, it bursting into a wide cloud",
    "hurt": "knocked back shielding the satchel, the coat ripped and the shirt torn open",
    "cheer": "a cheeky peace sign with the stethoscope in his teeth",
-   "work": "doctoring: winking while taking the pulse of a patient lying on a cot beside him"
+   "work": "doctoring: winking while taking the pulse of a patient lying on a cot beside him, every other person in it a plain dark silhouette"
   },
   "changed": [
    "archetype",
    "build",
    "body",
-   "face"
+   "face",
+   "work"
   ]
  },
  {
