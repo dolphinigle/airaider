@@ -322,7 +322,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0313](D-0313-v5-images-gpt-image-2-at-low-on-its-smallest-size-for-charac.md) | v5 images: gpt-image-2 at low on its smallest size for character splashes and sprite sheets, with the crisp anime prompt | superseded → D-0314 | designer | 2026-11-01 |
 | [D-0314](D-0314-v5-images-one-gpt-image-2-low-call-per-character-draws-its-s.md) | v5 images: one gpt-image-2 low call per character draws its splash and three battle poses at 1536x640 | superseded → D-0319 | designer | 2026-11-01 |
 | [D-0315](D-0315-v5-foe-attacks-one-timed-attack-on-the-front-merc-untyped-st.md) | v5 foe attacks: one timed attack on the front merc, untyped, staggered start | accepted | designer | 2026-11-01 |
-| [D-0316](D-0316-v5-merc-and-captive-images-are-generated-only-when-the-playe.md) | v5 merc and captive images are generated only when the player hires or keeps them | accepted | designer | 2026-11-01 |
+| [D-0316](D-0316-v5-merc-and-captive-images-are-generated-only-when-the-playe.md) | v5 merc and captive images are generated only when the player hires or keeps them | superseded → D-0327 | designer | 2026-11-01 |
 | [D-0317](D-0317-v5-base-grid-is-show-only-each-building-gets-one-four-tier-i.md) | v5 base grid is show-only; each building gets one four-tier image sheet, made once and reused | accepted | designer | 2026-11-01 |
 | [D-0318](D-0318-v5-dormitory-and-captive-quarters-open-their-own-grid-of-roo.md) | v5 Dormitory and Captive Quarters open their own grid of rooms or cells | accepted | designer | 2026-11-01 |
 | [D-0319](D-0319-v5-images-one-gpt-image-2-low-call-per-character-at-2048x102.md) | v5 images: one gpt-image-2 low call per character at 2048x1024 draws the splash plus six poses in a 3x2 grid | accepted | designer | 2026-11-01 |
@@ -333,4 +333,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0324](D-0324-v5-checks-use-the-skill-s-attribute-not-its-stars-mercs-heal.md) | "v5 checks use the skill's attribute, not its stars; mercs heal a fixed share after each fight; production takes make-until targets" | accepted | designer | 2026-11-02 |
 | [D-0325](D-0325-v5-the-attribute-bonus-is-universal-every-skill-with-an-attr.md) | "v5 the attribute bonus is universal: every skill with an attribute gains 10 percent of its level per point above 10, at home and in checks" | accepted | designer | 2026-11-02 |
 | [D-0326](D-0326-a-retreat-pressed-mid-fight-cuts-the-fight-at-that-second.md) | A Retreat pressed mid-fight cuts the fight at that second | accepted | designer | 2026-11-02 |
+| [D-0327](D-0327-v5-unit-art-is-a-fixed-set-one-sheet-per-race-gender-and-top.md) | v5 unit art is a fixed set: one sheet per race, gender and top skill plus foe sheets, made once and shipped | accepted | designer | 2026-11-02 |
 <!-- index:end -->

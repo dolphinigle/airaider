@@ -97,7 +97,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 
 - **One call per character:** `gpt-image-2`, `low`, 2048x1024, about $0.006 (D-0319).
 - **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on flat magenta. Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
-- **A merc's image is made when the player hires it, a captive's when the player keeps it;** a revealed one not taken never gets an image. Until then the card shows a placeholder silhouette; the image swaps in a few seconds after hire or keep (D-0316).
+- **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **Character images are made only in Luna mode, priced first** (D-0323); in the other modes the silhouette and initials stay.
 - **A cutter** keys the magenta, gives each part to the splash or its cell, and pads the poses to one height so the UI scales them together (D-0319).
 
@@ -112,24 +112,24 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - The AI game master, evolving stories, relationships, AI-written merc quests (D-0289, D-0298).
 - AI-generated foe families and AI-chosen materials (D-0310, NOW).
 - A building theme redrawing its image; images for tier 5 (D-0317).
-- Images for reveals the player doesn't take (D-0316); medium or high image quality (D-0319).
+- Generated unit images in a game (D-0327); medium or high image quality (D-0319).
 - Building images generated per game (D-0317).
 - A Relics screen or a Training screen (D-0320).
 
 ## Open details
 
 - **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else Sonnet when the proxy finds the `claude` CLI, else off; the player's pick is remembered per browser. Claude's reading of D-0275 and D-0322.
-- **Captive images:** D-0316 (designer) makes a captive's sheet when kept, while D-0320's mock shows captives as initials (it read D-0311's "captives stay tickets" as text only). Reading: D-0316 holds; a kept captive gets its sheet, and its face replaces the initials once it lands.
+- **Captive images:** a captive shows its fixed-set sheet like a merc (D-0327); initials only for a missing file.
 - **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes or `retreat <second>` inside the current fight; the GUI auto-advances, and its Retreat button, pressable any time, cuts a fight under way at its current second (D-0326). `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
 - **Face crop:** a fixed square from the top centre of the splash, adjusted per sheet only if it misses. Claude's reading of D-0320.
 - **Foe sheets' sixth pose** is defeated, in place of working. Claude's reading of D-0323.
 - **Check props:** one prop sheet made once (low, 2048x1024, six props by check kind); until then, the mock's three props (chest, trap, rune stone) chosen by the check's skill. Claude's reading of D-0320.
 - **Ticket lines:** a quest's drops get theirs from the quest card call; the Inn's and the Market's tickets keep the template line (kind, star and a seed noun) in v5. Claude's reading of D-0304.
 - **Waiting on a reveal:** the reveal shows at once with the engine's deal; the AI's picks land while the Stranger is still met (a starter: before the first End week; a relic: before it is slotted); a reply after that lands its text fields but never its picks. Claude's reading of D-0304.
-- **Starters** get the same reveal and abilities calls at new game and count as hired for images. Claude's reading of D-0309 and D-0316.
+- **Starters** get the same reveal and abilities calls at new game and show their fixed-set sheets. Claude's reading of D-0309 and D-0327.
 - **Themes with the AI off** are not offered; the building keeps its default Job title. Claude's reading of D-0308.
 - **Report speakers:** the engine picks two or three mercs with the week's most notable events, in this order: a new injury, the quest's squad, a level-up ready, a need gone short, the best output; a quiet week fills up with any worker. Claude's reading of D-0320.
-- **Image files** live outside the save, keyed by character id; the save holds only the key; a missing file shows the placeholder. One call, no retry. Claude's reading of D-0316 and D-0319.
+- **Image files** ship with the game, keyed by race, gender and skill (foes by family and kind); the save holds nothing for them; a missing file shows the initials. The game crops the splash and six poses from each sheet, keys out the magenta, and scales the splash by the race and gender height (a low-posture factor where the spec sets one). Claude's reading of D-0319 and D-0327.
 
 ## Core gaps
 
@@ -158,10 +158,10 @@ None.
 19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320).
 20. A recruit's reveal writes a very short backstory shown on the reveal card and the Merc card (D-0309, D-0316).
 21. With the AI off, the Base report has no speech bubbles (D-0320).
-22. A character image is requested only on hire (merc) or keep (captive), never on reveal, and only in Luna mode (D-0316, D-0323).
+22. A merc or captive shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
 23. A character image call is `gpt-image-2`, `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).
 24. The working pose's prompt names the merc's strongest non-battle skill (D-0319).
-25. Building, room, cell and foe images ship as fixed assets; a game never generates them (D-0316, D-0317, D-0318).
+25. Building, room, cell, unit and foe images ship as fixed assets; a game never generates them (D-0317, D-0318, D-0327).
 26. A building tile shows the panel of its current tier, and a theme never changes the image (D-0317).
 27. Foes use their family's sheet, normal or boss; the AI only names them (D-0310, D-0323).
 28. No image call uses `medium` or `high` (D-0209, D-0319).

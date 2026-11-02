@@ -164,8 +164,8 @@ Every Type has the same shape (D-0299):
 - **Relics sell for gold,** the emergency gold (D-0291, D-0301).
 
 ## Images
-- **A merc's image is generated when the player hires it, a captive's when the player keeps it;** a revealed one that isn't taken never gets an image (D-0316, D-0323).
-- **The reveal shows the text card only;** a placeholder stands until the image lands (D-0316). One call per character, the splash plus six poses (D-0319), made in Luna mode only (D-0323). Detail: [ui-ai.md](ui-ai.md).
+- **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316). A game never generates unit images.
+- **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
 
 ## Not in v5
 - Skill Star-up, the item that raises a skill's star (D-0308).
@@ -189,7 +189,7 @@ Every Type has the same shape (D-0299):
 - **Captives draw no wage.** Claude's reading of D-0299 and D-0308.
 - **Sell prices** for captives and relics go by star and level, priced by the balancer. Claude's reading.
 - **Passing a revealed recruit** leaves nothing; a revealed captive not kept can still be sold. Claude's reading of D-0301 and D-0304.
-- **Faces** (mercs and captives) show initials until the image lands, and always outside Luna mode, since images are made only in Luna mode. Claude's reading of D-0316, D-0320 and D-0323.
+- **Faces** (mercs and captives) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
 - **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
 - **Trainee XP** is merc XP, scaled by the training building's output. Claude's reading of D-0300.
 - **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); a skill at the merc's level banks at most one level's XP. Claude's reading (build).
@@ -227,5 +227,5 @@ None.
 24. No relic rolls a battle skill as a Skill quality; Combat and Magic stand in (D-0299).
 25. Any relic can be placed in any relic slot; matches only change its score (D-0300).
 26. A slot's score counts Craftsmanship stars plus every wanted quality's stars (D-0299).
-27. A merc's or captive's image is requested only on hire or keep, never on reveal, and only in Luna mode (D-0316, D-0323).
+27. A merc or captive shows the fixed-set sheet for its race, gender and top skill, in every mode; a game never requests a unit image (D-0327).
 28. With the AI off, the engine alone builds a valid merc, captive, relic and kit from its own deal (D-0298, D-0299, D-0304).
