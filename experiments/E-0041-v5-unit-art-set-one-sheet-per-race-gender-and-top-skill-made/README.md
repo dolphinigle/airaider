@@ -20,7 +20,10 @@ D-0316 generates a merc's sheet on hire or keep (Luna only), so offline and Clau
 
 ## Result
 
-**Run 1 (four samples, $0.024):** wolfkin bara greatsword (mining), human hunk sword and shield (smithing), elf frost sorceress (alchemy), catfolk rogue twin daggers (cooking). $0.0060–0.0062 each, all clean on the first try: one character across seven drawings, the work pose reads. `samples/four-samples.jpg`. Waiting on the designer.
+**Run 1 (four samples, $0.024):** wolfkin bara greatsword (mining), human hunk sword and shield (smithing), elf frost sorceress (alchemy), catfolk rogue twin daggers (cooking). $0.0060–0.0062 each, all clean on the first try: one character across seven drawings, the work pose reads. `samples/four-samples.jpg`. 
+**Run 2 ($0.025; designer: "pls ensure the splash arts are not all same pose-y ... For catkin, pls make catkins basically just humans but with cat ears, not furries"):** a splash pose per sheet (leap from above, kneel with shield, over-the-shoulder glance, low pounce crouch), catkin as a human woman with cat ears, and a style line Claude rewrote in its own words. The splash poses varied as asked, but the style drifted from the accepted one: the designer: "make sure you use the corerct one. we did MANY experiments". `samples/run2-four-samples.jpg`, discarded.
+
+**Run 3 ($0.025):** D-0319's prompt verbatim (E-0037 `gen2.mjs` GRIDW, generalized in `gen3.mjs`); only the subject, the work line and the per-sheet splash pose change. All four clean on the first try, poses varied, catkin human with cat ears. `samples/run3-four-samples.jpg`. Lesson: the style line is a fixed asset; copy it from the decision's named prompt, never rewrite it.
 
 ## Verdict
 
