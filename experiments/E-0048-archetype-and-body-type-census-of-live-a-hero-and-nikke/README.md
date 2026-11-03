@@ -23,7 +23,7 @@ Workflow `wf_60e2d63f-c70` (Opus agents with web search over fan wikis):
 - classifier agents in batches of 30;
 - a completeness checker per game, then a second classification pass for anything missed.
 
-The script is saved in the session's workflows/scripts. Each character gets gender, species, one body category (fixed lists for men and women), archetype and chest coverage (bare, open, tight, clothed, armored). Raw output goes to `raw/census.json`.
+The script is saved in the session's workflows/scripts. Each character gets gender, species, one body category (fixed lists for men and women), archetype, clothing (skimpy, skintight, revealing, non-revealing, armored), focus (what the art draws the eye to: bust, butt, thighs, pecs, abs, bulge and so on) and notable design details. The designer (2026-11-03) replaced the first draft's chest-coverage field: "focus on tight/boobs/ass, bulge for men, skimpy/skintight/non-revealing clothes, and other things they notice in particular". Raw output goes to `raw/census.json`.
 
 ## Result
 
