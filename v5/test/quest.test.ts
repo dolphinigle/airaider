@@ -269,7 +269,7 @@ describe('a run (quests.md "A run")', () => {
       m.skills.Lore = { star: 1, level: L, xp: 0 };
       expect(checkChance(m, 'Lore', L)).toBeCloseTo(three); // stars do not count
       m.attrs[a] = 12; // "5 athletics with 12 str is 6 athletics"
-      expect(effLevel(m, 'Lore')).toBeCloseTo(L * 1.2);
+      expect(effLevel(m, 'Lore')).toBeCloseTo(L * 1.2 * (1 + 2 * P.roster.intSkill)); // Lore is INT's: D-0334's 1% a point on top
       const good = checkChance(m, 'Lore', L);
       expect(good).toBeGreaterThan(three);
       expect(good).toBeGreaterThanOrEqual(0.65);

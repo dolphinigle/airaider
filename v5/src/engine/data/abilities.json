@@ -847,6 +847,65 @@
      "tags": []
     }
    ]
+  },
+  {
+   "id": "berserk",
+   "skill": "Berserk",
+   "damageType": "Physical",
+   "passive": "",
+   "abilities": [
+    {
+     "id": "berserk/mighty-attack",
+     "name": "Mighty Attack",
+     "effect": "70%/s to the target; Strength+ on the merc",
+     "cooldown": 3,
+     "worth": 100,
+     "pctPerSec": 70,
+     "pctPerUse": 210,
+     "shapes": [
+      "Fast"
+     ],
+     "answeredBy": [
+      "Evasive"
+     ],
+     "tags": [
+      "Strength+"
+     ]
+    },
+    {
+     "id": "berserk/desperate-attack",
+     "name": "Desperate Attack",
+     "effect": "40%/s to the target. Passive: below half HP, all the merc's cooldowns run twice as fast",
+     "cooldown": 5,
+     "worth": 100,
+     "pctPerSec": 40,
+     "pctPerUse": 200,
+     "shapes": [],
+     "answeredBy": [],
+     "tags": [
+      "passive"
+     ]
+    },
+    {
+     "id": "berserk/mighty-bracing-attack",
+     "name": "Mighty Bracing Attack",
+     "effect": "62.5%/s to the target; Strength+ and Block+ on the merc",
+     "cooldown": 8,
+     "worth": 100,
+     "pctPerSec": 62.5,
+     "pctPerUse": 500,
+     "shapes": [
+      "Slow"
+     ],
+     "answeredBy": [
+      "Thorns"
+     ],
+     "tags": [
+      "Strength+",
+      "Block+"
+     ]
+    }
+   ]
   }
  ]
 }

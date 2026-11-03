@@ -1,6 +1,6 @@
 // Fight checklist tests: docs/design/combat.md "Build checklist" (C1–C30), plus Power and the estimate.
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { choices, newGame, P, plainEffect, step } from '../src/engine';
 import { estimateFight, estimateQuest, fightMerc, makeFoes, power, runFight, SPECS, worthOf } from '../src/engine/fight';
 import { attr, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { ABILITIES, ABILITY_DATA, ATTRS, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, SKILL_ATTR, WEAK_IDS, type BattleMod, type DamageType } from '../src/engine/data';
@@ -154,7 +154,7 @@ describe('combat.md checklist: hits, levels and the budget', () => {
 
   it('C9: every ported ability has a spec that matches its effect text, and sits at 85–115%/s on D-0306\'s table', () => {
     const ids = ABILITY_DATA.skills.flatMap(sk => sk.abilities.map(a => a.id));
-    expect(ids.length).toBe(44);
+    expect(ids.length).toBe(47); // the 44 and D-0333's Berserk three
     expect(new Set(Object.keys(SPECS))).toEqual(new Set(Object.keys(ABILITIES)));
     const [lo, hi] = P.fight.price.budget as [number, number];
     for (const id of ids) {
@@ -173,7 +173,9 @@ describe('combat.md checklist: hits, levels and the budget', () => {
       const tk = spec.token?.kind;
       expect(tk === 'weak+', id).toBe(/Weak\+/.test(text));
       expect(tk === 'weak', id).toBe(/Weak on/.test(text));
-      expect(tk === 'strength', id).toBe(/Strength/.test(text));
+      expect(tk === 'strength', id).toBe(/Strength on/.test(text));
+      expect(!!spec.self?.includes('strength+'), id).toBe(/Strength\+/.test(text)); // D-0333: tokens on the merc itself
+      expect(!!spec.self?.includes('block+'), id).toBe(/Block\+/.test(text));
       expect(tk === 'noHeal', id).toBe(/can't heal/.test(text));
       expect(!!spec.passive, id).toBe(/Passive/.test(text));
     }
@@ -230,9 +232,9 @@ describe('combat.md checklist: hits, levels and the budget', () => {
   it('D-0332: every battle skill has an attribute; its ability fights at the factored level; STR still adds damage fight-wide', () => {
     for (const k of BATTLE_SKILLS) expect(ATTRS, k).toContain(SKILL_ATTR[k]);
     const table = Object.fromEntries(ATTRS.map(a => [a, BATTLE_SKILLS.filter(k => SKILL_ATTR[k] === a).sort()]));
-    expect(table).toEqual({ // D-0332's table; D-0333's Berserk will make CON three
+    expect(table).toEqual({ // D-0332's table; D-0333's Berserk makes CON three
       STR: ['Polearm', 'Throwing', 'Two-handed'], DEX: ['Dual Wield', 'Shooting', 'Single Weapon'], INT: ['Fire Magic', 'Frost Magic', 'Lightning Magic'],
-      CHA: ['Animal Companion', 'Dark Magic', 'Holy Magic'], CON: ['Unarmed', 'Weapon and Shield'],
+      CHA: ['Animal Companion', 'Dark Magic', 'Holy Magic'], CON: ['Berserk', 'Unarmed', 'Weapon and Shield'],
     });
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['two-handed/heavy-strike'], 5);
     m.skills['Two-handed']!.level = 4;
@@ -312,6 +314,98 @@ describe('combat.md checklist: tokens and passives', () => {
     const taken = hits(r.events, 'x');
     expect(taken[0]!.at).toBeLessThan(5);
     for (const h of taken) expect(h.amount).toBeCloseTo(9, 1);
+  });
+});
+
+describe('D-0333: Berserk (CON, self-buffs)', () => {
+  it('is a CON battle skill with no minimum star; the deal hands it out and its merc fights', () => {
+    expect(SKILL_ATTR.Berserk).toBe('CON');
+    expect(SKILL_ABILITIES.Berserk!.abilities.map(a => a.name)).toEqual(['Mighty Attack', 'Desperate Attack', 'Mighty Bracing Attack']);
+    expect(SKILL_ABILITIES.Berserk!.damageType).toBe('Physical');
+    let found: Merc | undefined, s!: GameState;
+    for (let seed = 1; seed <= 80 && !found; seed++) {
+      s = newGame({ seed });
+      for (let k = 0; k < 6 && !found; k++) { const m = newMerc(s, { battle: 2, level: 4 }); if (m.battle.some(b => b.skill === 'Berserk')) found = m; }
+    }
+    expect(found).toBeDefined();
+    const m = found!, b = m.battle.find(x => x.skill === 'Berserk')!;
+    expect(b.ability).toMatch(/^berserk\//);
+    expect(m.skills.Berserk!.star).toBeGreaterThanOrEqual(1);
+    const r = runFight(fin([fightMerc(s, m, maxHp(m))], [foe('x', 30, 0.1)]), seedRng(1));
+    expect(r.won).toBe(true);
+    expect(r.skillUse[m.id]).toContain('Berserk');
+  });
+
+  it('Mighty Attack: Strength+ lands on the merc after its hit and adds 30% to its next hit, then is spent', () => {
+    const r = run(fin([fm('a', ['berserk/mighty-attack'])], [foe('x', 1e6, 0.1)], { retreatAt: 31 }));
+    const base = fm('a', ['berserk/mighty-attack']).abilities[0]!.hit;
+    let held = false, boosted = 0, plain = 0;
+    for (const e of r.events) {
+      if (e.t === 'token' && e.unit === 'a' && e.token === 'strength+') held = true;
+      if (e.t === 'hit' && e.from === 'a') {
+        expect(e.amount).toBeCloseTo(held ? base * (1 + P.fight.strengthPlus) : base, 1);
+        held ? boosted++ : plain++;
+        held = false;
+      }
+    }
+    expect(plain).toBe(1); // only the first: each hit leaves the next one boosted
+    expect(boosted).toBeGreaterThan(5);
+    // Strength (Holy Magic's) stays at 15%; a held Strength+ is not overwritten by the weaker one
+    expect(P.fight.strength).toBe(0.15);
+  });
+
+  it('Mighty Bracing Attack: Block+ cuts the next foe hit the merc takes by 30%, then is spent', () => {
+    const r = run(fin([fm('a', ['berserk/mighty-bracing-attack'], { hp: 1e6, maxHp: 1e6 })], [foe('x', 1e6, 10, 1)], { retreatAt: 60 }));
+    let held = false, cut = 0, full = 0;
+    for (const e of r.events) {
+      if (e.t === 'token' && e.unit === 'a' && e.token === 'block+') held = true;
+      if (e.t === 'hit' && e.to === 'a' && !e.dodged) {
+        expect(e.amount).toBeCloseTo(held ? 10 * (1 - P.fight.blockPlus) : 10, 1);
+        held ? cut++ : full++;
+        held = false;
+      }
+    }
+    expect(cut).toBe(r.events.filter(e => e.t === 'token' && e.token === 'block+').length);
+    expect(cut).toBeGreaterThan(3);
+    expect(full).toBeGreaterThan(cut);
+    // its own hits after the first carry Strength+ too
+    const own = hits(r.events, 'a'), base = fm('a', ['berserk/mighty-bracing-attack']).abilities[0]!.hit;
+    expect(own[0]!.amount).toBeCloseTo(base, 1);
+    expect(own[1]!.amount).toBeCloseTo(base * (1 + P.fight.strengthPlus), 1);
+  });
+
+  it('Desperate Attack: only below half max HP, every cooldown of its merc runs twice as fast', () => {
+    const gaps = (hp: number, abs: string[], name: string, hit = 0, timer = 3): number[] => {
+      const r = run(fin([fm('a', abs, { hp, maxHp: 100 })], [foe('x', 1e6, hit, timer)], { retreatAt: 60 }));
+      const at = hits(r.events, 'a').filter(h => h.ability === name).map(h => h.at);
+      return at.slice(1).map((x, i) => Math.round((x - at[i]!) * 10) / 10);
+    };
+    // alone: 5 s at full HP, 2.5 s from the start below half
+    expect(new Set(gaps(100, ['berserk/desperate-attack'], 'Desperate Attack'))).toEqual(new Set([5]));
+    expect(new Set(gaps(40, ['berserk/desperate-attack'], 'Desperate Attack'))).toEqual(new Set([2.5]));
+    expect(new Set(gaps(50, ['berserk/desperate-attack'], 'Desperate Attack'))).toEqual(new Set([5])); // half is not below half
+    // all its cooldowns: the merc's other ability speeds up too; without the passive nothing changes
+    const mean = (xs: number[]): number => xs.reduce((a, b) => a + b, 0) / xs.length;
+    expect(mean(gaps(40, ['berserk/desperate-attack', 'dual-wield/quick-strike'], 'Quick Strike'))).toBeLessThan(1.3);
+    expect(mean(gaps(100, ['berserk/desperate-attack', 'dual-wield/quick-strike'], 'Quick Strike'))).toBeGreaterThan(1.9);
+    expect(new Set(gaps(40, ['dual-wield/quick-strike'], 'Quick Strike'))).toEqual(new Set([2]));
+    // crossing mid-fight: 1 HP a second from 60 crosses below 50 near 10 s; slow before, fast after
+    const r = run(fin([fm('a', ['berserk/desperate-attack'], { hp: 60, maxHp: 100 })], [foe('x', 1e6, 1, 1)], { retreatAt: 40 }));
+    const on = r.events.find(e => e.t === 'token' && e.token === 'haste')!;
+    expect(on.at).toBeGreaterThan(9);
+    expect(on.at).toBeLessThan(12.5);
+    const at = hits(r.events, 'a').map(h => h.at);
+    expect(at[0]).toBeCloseTo(5, 1);
+    expect(at[1]).toBeCloseTo(10, 1);
+    for (let i = 3; i < at.length; i++) expect(at[i]! - at[i - 1]!).toBeCloseTo(2.5, 1);
+  });
+
+  it('prices: each sits at 100%/s on the table; the effect text the AI sees has no numbers or token names', () => {
+    for (const a of SKILL_ABILITIES.Berserk!.abilities) {
+      expect(worthOf(a.id), a.id).toBeCloseTo(100, 6);
+      expect(plainEffect(a.effect), a.id).not.toMatch(/\d|Strength|Block|Passive|HP/);
+    }
+    expect(plainEffect(ABILITIES['berserk/mighty-attack']!.effect)).toBe('hits the target, makes its own next hit much stronger');
   });
 });
 

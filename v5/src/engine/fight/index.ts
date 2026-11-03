@@ -3,7 +3,7 @@
 // Contract: the fight is a pure function of its input and the rng it is handed (combat.md "Simulation": fixed time step,
 // the save's seeded RNG, cheap enough for thousands of bench fights). It never reads or writes GameState: the quest module
 // builds the input (fightMerc, makeFoes), calls runFight, and applies HP, injuries and skill use from the result.
-// Files: abilities.ts (the 44 abilities as specs, D-0306's price table), sim.ts (runFight), this file (inputs, Power, estimates).
+// Files: abilities.ts (the 47 abilities as specs, D-0306's price table), sim.ts (runFight), this file (inputs, Power, estimates).
 
 import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
@@ -165,7 +165,7 @@ export function estimateFight(input: FightInput): FightEstimate {
   const foeRate = foes.reduce((a, f) => a + 1 / f.timer, 0);
   const weakCut = Math.min(F.weakPlus, all.reduce((a, x) => {
     const k = x.spec.token?.kind, many = x.spec.token?.who === 'foes' || x.spec.shape === 'all' ? avgAlive : 1;
-    return a + (k === 'weak' ? F.weak : k === 'weak+' ? F.weakPlus : 0) * many / x.a.cooldown;
+    return a + ((k === 'weak' ? F.weak : k === 'weak+' ? F.weakPlus : 0) * many + (x.spec.self?.includes('block+') ? F.blockPlus : 0)) / x.a.cooldown; // D-0333: Block+ cuts one foe hit like Weak+
   }, 0) / Math.max(EPS, foeRate));
   const front = mercs[0], avgDodge = front ? mercs.reduce((a, m) => a + m.dodge, 0) / mercs.length : 0, avgTaken = mercs.length ? mercs.reduce((a, m) => a + m.damageTaken, 0) / mercs.length : 1;
   const avgFoeHit = n ? foes.reduce((a, f) => a + f.hit, 0) / n : 0;

@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step, upgradeSave } from '../src/engine';
 import {
-  artKey, attr, canLevelUp, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
+  artKey, attr, canLevelUp, effLevel, effLevelText, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
   skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
@@ -610,6 +610,11 @@ describe('mercs.md checklist: art (D-0327)', () => {
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
   });
+  it('M27 (D-0333): Berserk has no art row yet: a Berserk-topped unit shows its next-highest skill\'s sheet', () => {
+    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Berserk: st(3) }))).toBe('wolfkin-man/cooking');
+    expect(artKey(unit('orc', 'woman', { Nature: st(1), Athletics: st(1), Berserk: st(2) }))).toBe('orc-woman/nature');
+    expect(topSkill({ skills: { Nature: st(1), Berserk: st(3) } })).toBe('Berserk');
+  });
   it('M27: every rolled unit names a sheet that ships', () => {
     for (const m of [...many(60), ...many(30, 1, true), ...starters(game(3))]) {
       expect(existsSync(`public/img/units/${artKey(m)}-splash.webp`), artKey(m)!).toBe(true);
@@ -682,5 +687,35 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     }
     expect(upgradeSave(old).roster.mercs.map(m => m.weak)).toEqual(up.roster.mercs.map(m => m.weak)); // the same fill every load
     expect(choices(up).length).toBeGreaterThan(0);
+  });
+});
+
+describe('D-0334: INT raises non-battle skills 1% a point, not merc XP', () => {
+  it('a non-battle skill works at × (1 + 1% a point of INT from 10) on top of its own attribute; a battle skill is untouched', () => {
+    const s = game(), m = s.roster.mercs[0]!;
+    m.traits = m.traits.filter(t => t.kind !== 'race' && !TRAIT_ATTRS[t.name]); m.injuries = [];
+    for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
+    m.level = 8; m.moraleLevel = 20; m.gear = { worn: null, locker: [] };
+    m.skills.Mining = { star: 1, level: 5, xp: 0 };
+    m.skills.Polearm = { star: 2, level: 5, xp: 0 };
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5, 6);
+    m.attrs.INT = 14;
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * (1 + 4 * P.roster.intSkill), 6);
+    expect(effLevel(m, 'Polearm')).toBeCloseTo(5, 6);
+    m.attrs.STR = 12; // Mining's own attribute (D-0325) and INT's 1% multiply
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.2 * (1 + 4 * P.roster.intSkill), 6);
+    expect(effLevelText(m, 'Mining')).toBe('5 (6.2 with STR 12, INT 14)');
+    m.attrs.INT = 7;
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.2 * (1 - 3 * P.roster.intSkill), 6);
+  });
+  it('merc XP does not read INT', () => {
+    const s = game(), [a, b] = s.roster.mercs as [Merc, Merc];
+    a.attrs.INT = 4; b.attrs.INT = 17;
+    weeklyXp(s, [
+      { unit: a.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
+      { unit: b.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
+    ], false, []);
+    expect(a.xp).toBe(P.roster.workXp);
+    expect(b.xp).toBe(P.roster.workXp);
   });
 });

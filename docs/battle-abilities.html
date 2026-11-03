@@ -80,12 +80,12 @@ td.n { color: var(--line); }
   <header>
     <div class="eyebrow">airaider v5 · D-0296 · combat</div>
     <h1>Battle Skill Abilities</h1>
-    <div><span class="badge">Approved by the designer · 2026-11-01 · numbers are the balancer's</span></div>
+    <div><span class="badge">Approved by the designer · 2026-11-01 · Berserk 2026-11-03 (D-0333) · numbers are the balancer's</span></div>
     <p class="lede">Three abilities for each battle skill, five for Animal Companion. A merc gets one of a skill's abilities (the AI picks it, D-0294), so two mercs with the same skill can answer different battle mods. Names are plain labels of what the ability does; the AI names them in game. Combat stays simple in v5: one idea per ability, no synergies.</p>
     <div class="facts">
       <span><b>Default</b> 100%/s to one foe</span>
       <span><b>Targeting</b> front to back unless stated</span>
-      <span><b>Tokens</b> Weak −15% · Weak+ −30% · Strength +15% (next hit only)</span>
+      <span><b>Tokens</b> Weak −15% · Weak+ −30% · Strength +15% · Strength+ +30% · Block+ −30% taken (next hit only)</span>
     </div>
   </header>
 
@@ -96,8 +96,8 @@ td.n { color: var(--line); }
       <li><b>One hit per use</b>, except random hits, which split their %/s over several hits, each at a random foe. Fast or slow costs nothing: Thorns punishes fast, Evasive punishes slow.</li>
       <li><b>Area:</b> every foe counts 2× · a splash to every other foe 1× · two foes 1.5×.</li>
       <li><b>Random target</b> ×0.8 · <b>can't be dodged</b> ×1.1.</li>
-      <li><b>Tokens</b> (next hit only): Weak 15%/s · Weak+ 30%/s · Strength 15%/s · on everyone ×2 · less on a cooldown over 5s (× 5 ÷ cooldown).</li>
-      <li><b>Passives</b> (an ability's or a skill's) are fixed: on from the fight's first second, never stacking or changing. X% less damage taken or +X% dodge is worth X%/s; a skill's passive is paid by its abilities. <b>Can't heal</b> 25%/s while it lasts.</li>
+      <li><b>Tokens</b> (next hit only): Weak 15%/s · Weak+ 30%/s · Strength 15%/s · Strength+ 30%/s · Block+ 30%/s · on everyone ×2 · less on a cooldown over 5s (× 5 ÷ cooldown).</li>
+      <li><b>Passives</b> (an ability's or a skill's) are fixed: on from the fight's first second, never stacking or changing. X% less damage taken or +X% dodge is worth X%/s; a skill's passive is paid by its abilities. <b>Below half HP, all cooldowns twice as fast</b> 60%/s (D-0333). <b>Can't heal</b> 25%/s while it lasts.</li>
       <li><b>Not priced:</b> damage type, level, stars, mods (+10% each).</li>
     </ul>
   </section>
@@ -121,6 +121,7 @@ td.n { color: var(--line); }
       <li>Every ability is on budget (90–105%/s).</li>
       <li>Every skill offers at least two different answers, so a Fire mage with Quick Strike answers Evasive and one with Attack All Foes answers Swarm.</li>
       <li>Defense comes as small passives (Guarding Attack, Evasive Attack, Evasive Quick Strike), so nothing needs timing.</li>
+      <li>Berserk (D-0333) buffs itself: Strength+ and Block+ land on the merc after its own hit, and Desperate Attack's haste runs only below half HP.</li>
       <li>Weapon and Shield and Holy Magic answer little on purpose: they add Power (defense, buffs) to any squad.</li>
       <li>The shared names are labels only. The same label on two skills is the same shape with that skill's numbers.</li>
     </ul>
@@ -689,6 +690,48 @@ const SKILLS = [
 "Random"
 ],
 []
+]
+]
+],
+[
+"Berserk",
+"Physical",
+"",
+[
+[
+"Mighty Attack",
+"70%/s to the target; Strength+ on the merc",
+3,
+100,
+[
+"Fast"
+],
+[
+"Strength+"
+]
+],
+[
+"Desperate Attack",
+"40%/s to the target. Passive: below half HP, all the merc's cooldowns run twice as fast",
+5,
+100,
+[],
+[
+"passive"
+]
+],
+[
+"Mighty Bracing Attack",
+"62.5%/s to the target; Strength+ and Block+ on the merc",
+8,
+100,
+[
+"Slow"
+],
+[
+"Strength+",
+"Block+"
+]
 ]
 ]
 ]

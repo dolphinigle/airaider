@@ -48,7 +48,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 The answer shapes are **Area, Random, Fast, Slow, Sure hit and Wound** (D-0296). Defense, dodge and buffs are Power, not answers (D-0294).
 
-### The 44 abilities (data)
+### The 47 abilities (data)
 
 The ability list lives in `docs/battle-abilities.html` (its `SKILLS` array) and the build ports it to the engine's data (D-0296, D-0323). Shape per skill: `[skill, damage type, note or skill passive, abilities]`; per ability: `[name, effect text, cooldown s, worth %/s, answer shapes, tags]`. The port turns the effect text into fields: shape, %/s, splash %/s, hit count, sure hit, token and who gets it, wound seconds, passive (damage taken, dodge).
 
@@ -68,13 +68,14 @@ The ability list lives in `docs/battle-abilities.html` (its `SKILLS` array) and 
 | Holy Magic | Physical | Empowering Attack: Strength on an ally (5), Rallying Attack: Strength on every ally (7), Empowering Attack All (7) |
 | Dark Magic | Chaos | Wounding Attack: no heal 3s (5), Crippling Attack: Weak+ (5), Empowering Attack: Strength on self or an ally (5) |
 | Animal Companion | Physical | Quick Strike (2.5), Heavy Strike (8), Empowering Attack, Weakening Attack, Random Hits ×3 (all 5) |
+| Berserk (D-0333) | Physical | Mighty Attack: Strength+ on self (3), Desperate Attack: passive, below half HP all its cooldowns twice as fast (5), Mighty Bracing Attack: Strength+ and Block+ on self (8) |
 
 Animal Companion has five abilities; the AI picks the pet and names them (D-0296). Minimum stars for battle skills: [mercs.md](mercs.md) (D-0298).
 
 ### Weak abilities (D-0331)
 
 A merc with fewer than two battle-skill abilities fills each gap with a weak ability: a one-skill fighter gets 1, a merc with no battle skill gets 2.
-- **Half budget, 50%/s; Physical; no mods.** Five generic ones, in the engine's data beside the 44:
+- **Half budget, 50%/s; Physical; no mods.** Five generic ones, in the engine's data beside the 47:
 
 | Ability (generic) | Cooldown | Effect | Worth |
 |---|---|---|---|
@@ -90,11 +91,12 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 
 ## The ability budget
 
-- **Every ability is worth 100%/s** of the merc's base damage to one foe; on budget is 85–115%/s (sketch). The 44 sit at 90–105%/s (D-0306).
+- **Every ability is worth 100%/s** of the merc's base damage to one foe; on budget is 85–115%/s (sketch). The 47 sit at 90–105%/s on the table (D-0306, D-0333).
 - **Prices** (sketch, the balancer tunes them, never the rules) (D-0306):
   - Area: each foe hit by "every foe" counts 2×, a splash 1×, two foes 1.5×.
   - Random target ×0.8; can't be dodged ×1.1. Fast or slow costs nothing.
-  - Tokens: Weak 15%/s, Weak+ 30%/s, Strength 15%/s at a cooldown of 5s or less (× 5 ÷ cooldown above it); on every foe or ally ×2.
+  - Tokens: Weak 15%/s, Weak+ 30%/s, Strength 15%/s, Strength+ and Block+ (on self) 30%/s at a cooldown of 5s or less (× 5 ÷ cooldown above it); on every foe or ally ×2 (D-0333 for Strength+ and Block+).
+  - Below half HP, all the merc's cooldowns twice as fast: 60%/s (D-0333 sketch). Measured (E-0047, a bare two-ability merc): Desperate Attack is worth about 110%/s alone or in front against even foes (the merc spends about half the fight below half HP, so the haste is worth about 70), about 120 in front of a squad, about 75 in the back and about 50 in fights the merc wins easily. In budget on the main case, so the numbers stand.
   - A passive of X% less damage taken or +X% dodge is worth X%/s; can't heal 25%/s while it lasts. A skill's passive is paid by its abilities.
   - Not priced: damage type, level, stars, mods.
 - **New mechanics are priced before use:** no ability uses an effect the table doesn't price (D-0306).
@@ -111,8 +113,11 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 - **A token works on its holder's next hit, then is spent** (D-0296):
   - **Weak** (on a foe): its next hit deals 15% less. **Weak+:** 30% less.
   - **Strength** (on a merc): its next hit deals 15% more.
+  - **Strength+** (on a merc): its next hit deals 30% more (D-0333). Strength stays at 15%.
+  - **Block+** (on a merc): the next foe hit it takes deals 30% less (D-0333).
 - **No heal** is a timed state: the foe can't heal for 3s (D-0296).
 - **Passives are fixed:** on from the fight's first second, never stacking or changing; using the ability adds nothing (D-0296).
+- **Below half HP, twice as fast** (Desperate Attack's passive, D-0333): while the merc is below half its max HP, every cooldown it has runs twice as fast. It is the one passive gated on HP.
 
 ## Ability mods
 
@@ -213,7 +218,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## Not in v5
 
 - Generic threat battle mods (+20% damage and the like), more battle mods, more tokens (D-0295, D-0296).
-- The support skills (Doctor, Defender as battle skills) and the cut skills: Berserk, Executioner, Stealth, Alchemy, Beast Blood, Ancient Blood (D-0296).
+- The support skills (Doctor, Defender as battle skills) and the cut skills: Executioner, Stealth, Alchemy, Beast Blood, Ancient Blood (D-0296; Berserk is back, D-0333).
 - AI-generated foe families (D-0310).
 - Foe attack patterns or telegraphed boss hits; the cheap fix if fights feel flat (D-0315).
 - Skill Star-up (postgame, D-0308).
@@ -227,7 +232,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **Opening cooldowns:** a merc's abilities start on a full cooldown; foes start at a random offset (D-0315). Claude's reading.
 - **Mod count:** rolled per ability from the odds table at its battle skill's star; the merc's star skews it through the skill-star roll (D-0298, D-0308). Claude's reading.
 - **Focused vs random targeting:** Single target's shape answer is random targeting (D-0296); Focused stays as its answer mod and counts only in fights that started with one foe. Claude's reading.
-- **Token holders:** "an ally" is a random living squad mate (self if alone); "self or an ally" is any living merc. A unit holds one debuff (the stronger stays) and one Strength at a time. Random Hits spend a Strength on the first hit. Claude's reading.
+- **Token holders:** "an ally" is a random living squad mate (self if alone); "self or an ally" is any living merc. A unit holds one debuff (the stronger stays) and one Strength at a time, Strength+ counting as the stronger Strength; Block+ is a separate token, one at a time. Random Hits spend a Strength on the first hit. Self tokens land after the ability's own hit, so they work on the next use. Block+ cuts only a foe's timed hit (not Thorns), and a dodged hit leaves it up. The low-HP haste rescales the time left on each running cooldown when the merc crosses half HP, either way. Claude's reading (build).
 - **Thorns:** each landed hit deals its attacker a flat 10% of a foe hit (sketch), so fast hits hurt more. Claude's reading.
 - **Regenerating:** foes heal 3% max HP a second (sketch). Claude's reading.
 - **Merc base dodge** is 0%; dodge comes from passives, mods and traits. Claude's reading.
@@ -262,8 +267,8 @@ None.
 10a. Every battle skill has an attribute; STR still adds damage fight-wide on top of the factor (D-0332).
 11. A sure hit is never dodged and ignores Evasive's cut (D-0293, D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
-13. Weak cuts the holder's next hit by 15%, Weak+ by 30%, Strength adds 15% to the next hit, and each is then spent (D-0296).
-14. Passives are on from the first second and never grow with use (D-0296).
+13. Weak cuts the holder's next hit by 15%, Weak+ by 30%, Strength adds 15% to the next hit, Strength+ 30%, Block+ cuts the next hit its merc takes by 30%, and each is then spent (D-0296, D-0333).
+14. Passives are on from the first second and never grow with use (D-0296); Desperate Attack's haste runs only while its merc is below half max HP (D-0333).
 15. A mod count never exceeds 5, and zero mods appear only at 1★ or 1½★ (D-0294).
 16. No ability has two conversion mods, or a conversion to its own type (D-0294).
 17. Swarm fights have 5 foes, Single target fights 1, others 2–4 (D-0295, D-0310).

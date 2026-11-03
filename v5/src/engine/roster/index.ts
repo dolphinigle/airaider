@@ -77,19 +77,32 @@ export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
  * D-0325 (D-0324 for checks, D-0332 for battle skills): the level a skill works or fights at, everywhere it is used (home
  * work, Job output, checks, an ability's level, Power, the board's fight level): effective skill level × (1 + 10% a point
  * of its attribute from 10), points below 10 lowering it the same way. Every use goes through here. (STR/DEX/CON keep
- * their small fight-wide effects on top, D-0298, D-0332.)
+ * their small fight-wide effects on top, D-0298, D-0332; INT's is a non-battle skill × (1 + 1% a point from 10), D-0334.)
  */
 export function effLevel(m: Merc, skill: SkillName): number {
-  return Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, skillAttr(skill)) - 10)));
+  return attrLevel(m, skill) * intFactor(m, skill);
 }
+/** D-0325's part alone: the effective skill level × its attribute factor (what an ability fights at, D-0332). */
+const attrLevel = (m: Merc, skill: SkillName): number => Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, skillAttr(skill)) - 10)));
+/** D-0334: INT's small effect: a non-battle skill works at × (1 + 1% a point of INT from 10); battle skills 1. */
+const intFactor = (m: Merc, skill: SkillName): number => (isBattleSkill(skill) ? 1 : 1 + P.roster.intSkill * (attr(m, 'INT') - 10));
 
-/** D-0332 (D-0331 for weak abilities): the level an ability fights at: its skill's effLevel, floor 1. */
-export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, effLevel(m, skill));
+/**
+ * D-0332 (D-0331 for weak abilities): the level an ability fights at: its skill's level × its attribute factor, floor 1.
+ * D-0334's INT effect is for home work and checks, so a weak ability's base skill fights without it (Claude's reading).
+ */
+export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, attrLevel(m, skill));
+
+/** The attributes that move a skill's working level, for the screens: "CON 12"; a non-battle skill adds INT's 1% (D-0334): "STR 12, INT 11". */
+export function levelWhy(m: Merc, skill: SkillName): string {
+  const a = skillAttr(skill), int = a !== 'INT' && intFactor(m, skill) !== 1 ? `, INT ${attr(m, 'INT')}` : '';
+  return `${a} ${attr(m, a)}${int}`;
+}
 
 /** D-0325, for the screens: "5" or "5 (6 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
 export function effLevelText(m: Merc, skill: SkillName): string {
-  const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill)), a = skillAttr(skill);
-  return eff !== lv ? `${lv} (${eff} with ${a} ${attr(m, a)})` : `${lv}`;
+  const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill));
+  return eff !== lv ? `${lv} (${eff} with ${levelWhy(m, skill)})` : `${lv}`;
 }
 
 /** HP from level and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
@@ -575,17 +588,20 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
 
 // ------------------------------------------------------------ art (D-0327)
 
-/** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). */
-export function topSkill(m: Pick<Merc, 'skills'>): SkillName | null {
+/** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). `skip`: skills left out. */
+export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>): SkillName | null {
   let best: SkillName | null = null;
-  for (const k of ALL_SKILLS) { const v = m.skills[k]; if (v && (!best || v.star > m.skills[best]!.star)) best = k; }
+  for (const k of ALL_SKILLS) { const v = m.skills[k]; if (v && !skip?.has(k) && (!best || v.star > m.skills[best]!.star)) best = k; }
   return best;
 }
+/** Skills whose art row is not made yet (D-0333: Berserk's 12 sheets come after review): the sheet falls back to the unit's next-highest skill. */
+export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>(['Berserk']);
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
-/** D-0327: the fixed-set sheet a merc or captive shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"); null while its
+/** D-0327: the fixed-set sheet a merc or captive shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
+ * that has art (ART_PENDING left out); null while its
  * race, gender or skills are not known (the GUI keeps the silhouette). The slug: lowercased, each run of non-alphanumerics a '-'. */
 export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
-  const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m);
+  const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
   if (!race || !gender || !top) return null;
   return `${race}-${gender}/${top.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 }
@@ -827,8 +843,8 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
  * Work: P.roster.workXp merc XP and P.roster.skillXpWork in the Job's skill. Trainee: P.roster.traineeXp × the line's wp (its
  * share of the training building's output; mercs.md Open details). Patients rest: no XP (Claude's reading).
  * Quest: each surviving goer P.roster.questXp[difficulty] × (1 + 0.1(L − 1)), the full amount on a win, else by the share of
- * nodes passed (Claude's reading); battle skills that fired and check skills taken gain skill XP. Merc XP × INT (±1% a
- * point from 10). XP past full banks (loop.md Open details). Captives: work and Trainee XP only (they never quest).
+ * nodes passed (Claude's reading); battle skills that fired and check skills taken gain skill XP. Merc XP does not read
+ * INT (D-0334; INT raises non-battle skills instead). XP past full banks (loop.md Open details). Captives: work and Trainee XP only (they never quest).
  */
 export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: GameEvent[]): void {
   const p = P.roster, gain = new Map<string, number>();
@@ -864,7 +880,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
   for (const [id, base] of gain) {
     const m = findUnit(s, id)!;
     if (m.level >= p.maxLevel) continue;
-    const amount = Math.round(base * (1 + p.intXp * (attr(m, 'INT') - 10)));
+    const amount = Math.round(base); // D-0334: merc XP no longer reads INT
     if (amount <= 0) continue;
     m.xp += amount;
     ev.push({ t: 'xp', unit: id, amount, text: `${m.name} +${amount} XP (${m.xp}/${xpToNext(m)})${canLevelUp(m) ? ': can level up' : m.xp >= xpToNext(m) ? ': XP full, Morale too low to level' : ''}.` });

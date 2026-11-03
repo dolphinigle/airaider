@@ -119,7 +119,6 @@ export const P = {
     traineeSkillXp: 20,      // E-0043 r8b: a merc Trainee's skill XP a week in each battle skill, × the output (two fights' worth at output 1)
     questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
-    intXp: 0.01,             // balance.md / D-0298: INT ±1% merc XP a point from 10
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
     wagePerLevel: 0.03,      // E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
@@ -134,6 +133,7 @@ export const P = {
     attrOdds: [[5, 0.1], [6, 1], [7, 5], [8, 14], [9, 19], [10, 21.8], [11, 19], [12, 14], [13, 5], [14, 1], [15, 0.1]] as [number, number][], // D-0298: v4's bell curve
     attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (INT XP, CHA gold; the battle attributes in fight)
     skillAttr: 0.1,          // D-0325 (D-0324): a skill's level × (1 + 0.1 × (its attribute − 10)), at home and in checks
+    intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
     battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
     starredCount: [[2, 10], [3, 20], [4, 25], [5, 25], [6, 15], [7, 5]] as [number, number][], // D-0298 sketch
     starTiltQ: { base: 0.4, per: 4 }, // D-0298 sketch: weight q^steps, q = 0.4 × 4^((merc★ − 1)/4)
@@ -276,7 +276,8 @@ export const P = {
                              //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
-    weak: 0.15, weakPlus: 0.3, strength: 0.15, // D-0296
+    weak: 0.15, weakPlus: 0.3, strength: 0.15, strengthPlus: 0.3, blockPlus: 0.3, // D-0296; D-0333: Strength+ the next hit +30%, Block+ the next hit taken −30%
+    hasteBelow: 0.5, hasteRate: 2, // D-0333: Desperate Attack's passive: below half max HP, every cooldown of the merc runs twice as fast
     noHealSeconds: 3,        // D-0296
     evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
     evasiveEvery: 4,
@@ -334,6 +335,8 @@ export const P = {
     price: {
       every: 2, splash: 1, two: 1.5, random: 0.8, sure: 1.1, // area: each foe of "every foe" 2×, a splash 1×, two foes 1.5×; random ×0.8; can't be dodged ×1.1
       weak: 15, weakPlus: 30, strength: 15, tokenCd: 5, onAll: 2, // tokens %/s at a cooldown ≤ 5 s (× 5 ÷ cooldown above); on every foe or ally ×2
+      strengthPlus: 30, blockPlus: 30, // D-0333: Strength+ and Block+ on self, priced like Weak+
+      haste: 60,             // D-0333 sketch: below half HP all the merc's cooldowns run twice as fast (E-0047 measures it)
       noHeal: 25,            // can't heal 25%/s while it lasts
       budget: [85, 115],     // on budget
     },

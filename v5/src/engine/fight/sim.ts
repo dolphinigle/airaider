@@ -17,7 +17,8 @@ interface ModFlags {
   focused: boolean; slayer: boolean; sure: boolean; warded: boolean; wounding: boolean; charging: boolean; slowStart: boolean;
 }
 
-interface MercRt { m: FightMerc; hp: number; out: boolean; downed: boolean; strength: boolean; next: number; ready: number[]; specs: AbilitySpec[]; flags: ModFlags[]; fired: boolean[] }
+// buff: 0 none, 1 Strength, 2 Strength+ (one a unit, the stronger stays); block: Block+ held (D-0333); haste: holds the low-HP haste passive, hasted: running it now
+interface MercRt { m: FightMerc; hp: number; out: boolean; downed: boolean; buff: 0 | 1 | 2; block: boolean; haste: boolean; hasted: boolean; next: number; ready: number[]; specs: AbilitySpec[]; flags: ModFlags[]; fired: boolean[] }
 interface FoeRt { f: Foe; hp: number; out: boolean; next: number; debuff: 0 | 1 | 2; noHealUntil: number; shield: boolean; healAcc: number }
 
 function modFlags(a: FightAbility, spec: AbilitySpec): ModFlags {
@@ -46,7 +47,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const mercs: MercRt[] = input.mercs.map(m => {
     const specs = m.abilities.map(a => specOf(a.id));
     return {
-      m, hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false, strength: false, next: 0,
+      m, hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false, buff: 0, block: false, haste: specs.some(x => !!x.passive?.haste), hasted: false, next: 0,
       ready: m.abilities.map(a => a.cooldown), // combat.md Open details: abilities start on a full cooldown
       specs, flags: m.abilities.map((a, i) => modFlags(a, specs[i]!)), fired: m.abilities.map(() => false),
     };
@@ -80,6 +81,20 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     return dmg;
   }
 
+  /**
+   * D-0333: Desperate Attack's passive: below half max HP every cooldown of its merc runs twice as fast. Called after each
+   * change to the merc's HP: crossing the line rescales the time left on each running cooldown, so the ready times stay exact.
+   */
+  function haste(t: number, u: MercRt): void {
+    if (!u.haste || u.out) return;
+    const on = u.hp < F.hasteBelow * u.m.maxHp - EPS;
+    if (on === u.hasted) return;
+    u.hasted = on;
+    const f = on ? 1 / F.hasteRate : F.hasteRate;
+    for (let i = 0; i < u.ready.length; i++) if (u.ready[i]! > t) u.ready[i] = t + (u.ready[i]! - t) * f;
+    quiet || events.push({ t: 'token', at: r1(t), unit: u.m.id, token: 'haste', text: on ? `${ts(t)} ${u.m.name} is desperate: cooldowns twice as fast.` : `${ts(t)} ${u.m.name} steadies: cooldowns back to normal.` });
+  }
+
   function hurtMerc(t: number, u: MercRt, from: string, dmg: number, extra: Partial<Extract<FightEvent, { t: 'hit' }>>, label: string): void {
     u.hp -= dmg;
     quiet || events.push({ t: 'hit', at: r1(t), from, to: u.m.id, amount: r1(dmg), hp: Math.max(0, Math.round(u.hp)), ...extra, text: `${ts(t)} ${label} ${num(dmg)} [${Math.max(0, Math.round(u.hp))}/${u.m.maxHp}]` });
@@ -87,6 +102,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       u.hp = 0; u.out = true; u.downed = true;
       quiet || events.push({ t: 'down', at: r1(t), unit: u.m.id, side: 'merc', text: `${ts(t)} ${u.m.name} is down.` });
     }
+    haste(t, u);
   }
 
   /** Thorns (D-0295, D-0315): each landed hit hurts its attacker, a flat share of the struck foe's hit; Warded takes none. */
@@ -103,10 +119,17 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     fo.debuff = lvl as 1 | 2;
     quiet || events.push({ t: 'token', at: r1(t), unit: fo.f.id, token: kind, text: `${ts(t)} ${fo.f.name} is ${kind === 'weak+' ? 'Weak+' : 'Weak'}.` });
   }
-  function giveStrength(t: number, u: MercRt): void {
+  /** Strength (lvl 1) or Strength+ (lvl 2, D-0333): one a unit at a time, the stronger stays (as debuffs do). */
+  function giveStrength(t: number, u: MercRt, lvl: 1 | 2 = 1): void {
+    if (u.out || lvl < u.buff) return;
+    u.buff = lvl;
+    quiet || events.push({ t: 'token', at: r1(t), unit: u.m.id, token: lvl === 2 ? 'strength+' : 'strength', text: `${ts(t)} ${u.m.name} gains Strength${lvl === 2 ? '+' : ''}.` });
+  }
+  /** D-0333: Block+ on a merc: the next foe hit it takes deals 30% less. One at a time. */
+  function giveBlock(t: number, u: MercRt): void {
     if (u.out) return;
-    u.strength = true; // one Strength a unit at a time
-    quiet || events.push({ t: 'token', at: r1(t), unit: u.m.id, token: 'strength', text: `${ts(t)} ${u.m.name} gains Strength.` });
+    u.block = true;
+    quiet || events.push({ t: 'token', at: r1(t), unit: u.m.id, token: 'block+', text: `${ts(t)} ${u.m.name} gains Block+.` });
   }
 
   // one use's hit foes and damage dealt (fire's scratch: no closure a use, the sim's hot path)
@@ -127,8 +150,9 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     if (fl.charging && t < M.chargeSeconds) mult += M.charging;
     if (fl.slowStart) mult += t < M.chargeSeconds ? -M.slowStart : M.slowStart;
     if (fl.focused && lone) mult += M.focused;
-    let str = u.strength; // D-0296: Strength works on the holder's next hit, then is spent (Random Hits: the first hit)
-    u.strength = false;
+    // D-0296: Strength works on the holder's next hit, then is spent (Random Hits: the first hit); Strength+ the same at 30% (D-0333)
+    const str = u.buff === 2 ? F.strengthPlus : u.buff === 1 ? F.strength : 0;
+    u.buff = 0;
     const critP = u.m.crit + fl.keen;
     hitFoes.length = 0; dealt = 0;
     if (spec.shape === 'random') {
@@ -136,7 +160,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       for (let h = 0; h < n && !u.out; h++) {
         const live = livingFoes();
         if (!live.length) break;
-        const fo = live[int(rng, 0, live.length - 1)]!, crit = chance(rng, critP), raw = (a.hit / n) * (str ? (str = false, 1 + F.strength) : 1) * (crit ? F.critMult : 1);
+        const fo = live[int(rng, 0, live.length - 1)]!, crit = chance(rng, critP), raw = (a.hit / n) * (h === 0 ? 1 + str : 1) * (crit ? F.critMult : 1);
         strike(t, u, a, fl, mult, fo, raw, crit);
         if (fl.cleave) for (const o of livingFoes()) if (o !== fo) dealt += hurtFoe(t, u, a, o, raw * mult * fl.cleave, fl.sure, false, 'cleave'); // D-0294: 10% of the hit
         thorns(t, u, fl, fo);
@@ -144,7 +168,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     } else {
       const live = livingFoes();
       if (!live.length) return;
-      const crit = chance(rng, critP), base = a.hit * (str ? 1 + F.strength : 1) * (crit ? F.critMult : 1);
+      const crit = chance(rng, critP), base = a.hit * (1 + str) * (crit ? F.critMult : 1);
       const main = spec.shape === 'back' ? live[live.length - 1]! : live[0]!;
       // the targets: every foe (all), the front two, the front plus a splash share on the rest, else the one in reach
       const many = spec.shape === 'all' || spec.shape === 'splash' ? live.length : spec.shape === 'two' ? Math.min(2, live.length) : 0;
@@ -163,10 +187,11 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
         else giveStrength(t, others.length ? others[int(rng, 0, others.length - 1)]! : u); // an ally: a random squad mate, self if alone
       } else for (const fo of who === 'foes' ? livingFoes() : hitFoes) giveToken(t, kind, fo);
     }
+    for (const k of spec.self ?? []) if (k === 'strength+') giveStrength(t, u, 2); else giveBlock(t, u); // D-0333: on the merc itself
     if (fl.wounding) for (const fo of hitFoes) giveToken(t, 'noHeal', fo);
     if (fl.leech && dealt > 0 && !u.out) { // D-0294: heals 10% of the damage dealt
       const heal = Math.min(u.m.maxHp - u.hp, dealt * fl.leech);
-      if (heal > 0) { u.hp += heal; quiet || events.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(heal), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} leeches ${Math.round(heal)}.` }); }
+      if (heal > 0) { u.hp += heal; quiet || events.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(heal), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} leeches ${Math.round(heal)}.` }); haste(t, u); }
     }
   }
 
@@ -181,9 +206,12 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       quiet || events.push({ t: 'hit', at: r1(t), from: fo.f.id, to: u.m.id, amount: 0, hp: Math.round(u.hp), dodged: true, text: `${ts(t)} ${fo.f.name} → ${u.m.name}: dodged.` });
       return;
     }
-    hurtMerc(t, u, fo.f.id, dmg * u.m.damageTaken, {}, quiet ? '' : `${fo.f.name} → ${u.m.name}`);
+    const block = u.block; // D-0333: Block+ cuts the next hit the merc takes (a dodged hit leaves it up), then is spent
+    if (block) { dmg *= 1 - F.blockPlus; u.block = false; }
+    hurtMerc(t, u, fo.f.id, dmg * u.m.damageTaken, {}, quiet ? '' : `${fo.f.name} → ${u.m.name}${block ? ` (block+ −${Math.round(F.blockPlus * 100)}%)` : ''}`);
   }
 
+  for (const u of mercs) haste(0, u); // a merc that starts the fight below half HP starts it hasted (D-0333)
   let outcome: FightOutcome | null = null, t = 0;
   const ticks = Math.ceil(F.stallSeconds / dt), perSec = Math.round(1 / dt), renew = Math.round(F.evasiveEvery / dt);
   if (!livingFoes().length) outcome = 'win';
@@ -220,7 +248,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       for (let i = 0; i < u.ready.length; i++) if (u.ready[i]! <= t + EPS && (pick < 0 || u.ready[i]! < u.ready[pick]! - EPS)) pick = i;
       if (pick < 0) continue;
       fire(t, u, pick);
-      u.ready[pick] = t + u.m.abilities[pick]!.cooldown; // the cooldown restarts when it fires
+      u.ready[pick] = t + u.m.abilities[pick]!.cooldown / (u.hasted ? F.hasteRate : 1); // the cooldown restarts when it fires (twice as fast while hasted, D-0333)
       u.next = t + F.queueGap;
       if (!livingFoes().length) { outcome = 'win'; break; }
       if (!livingMercs().length) { outcome = 'wipe'; break; }

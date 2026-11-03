@@ -26,18 +26,19 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **Five: STR, DEX, INT, CHA, CON,** fixed at recruitment, never raised by levels (D-0293, D-0298).
 - **Rolled each on its own, 5–15 on v4's bell curve:** 5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8% (D-0298). Traits then shift them (below).
 - **Minor effects, 1% a point from 10** (sketch) (D-0298, D-0320):
-  - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; INT +merc XP; CHA +quest gold, summed over the squad (D-0298).
-- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 10% × (attribute − 10)): Athletics 5 with CON 12 works at 6; a 15 is +50%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (6 with CON 12)".
+  - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; CHA +quest gold, summed over the squad (D-0298).
+  - INT +1% a point to every non-battle skill's working level, on top of the skill's own attribute factor below, at home and in checks; merc XP no longer reads INT (D-0334, replacing D-0298's +merc XP). A weak ability fights at its base skill's level without it (Claude's reading).
+- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 10% × (attribute − 10)): Athletics 5 with CON 12 works at 6; a 15 is +50%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (6 with CON 12)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (6.2 with CON 12, INT 14)" (D-0334).
 
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
-  - **Battle (14), each with an attribute** (D-0332; Berserk joins CON by D-0333):
+  - **Battle (15), each with an attribute, three per attribute** (D-0332, D-0333):
 
     | Attribute | Battle skills |
     |---|---|
     | STR | Two-handed, Polearm, Throwing |
     | DEX | Dual Wield, Single Weapon, Shooting |
-    | CON | Weapon and Shield, Unarmed |
+    | CON | Weapon and Shield, Unarmed, Berserk (D-0333) |
     | INT | Fire Magic, Frost Magic, Lightning Magic |
     | CHA | Holy Magic, Dark Magic, Animal Companion |
 
@@ -47,7 +48,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 
   | Min | Specific | Battle |
   |---|---|---|
-  | none | Cooking, Crafting, Tailoring, Survival, Negotiation, Intimidation | Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing |
+  | none | Cooking, Crafting, Tailoring, Survival, Negotiation, Intimidation | Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing, Berserk (D-0333) |
   | 2★ | Performance, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor | Fire, Frost and Lightning Magic, Animal Companion |
   | 3★ | Alchemy | Holy Magic, Dark Magic |
 
@@ -180,6 +181,7 @@ Every Type has the same shape (D-0299):
 
 ## Images
 - **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316). A game never generates unit images.
+- **Berserk's art row is not made yet** (D-0333: 12 sheets, after the designer reviews the rows): until it ships, a unit whose top skill is Berserk shows the sheet of its next-highest skill. Claude's reading (build).
 - **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
 
 ## Not in v5

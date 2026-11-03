@@ -1,4 +1,4 @@
-// engine/fight/abilities: the 44 battle abilities and D-0331's five weak ones as structured specs, hand-mapped from each ability's effect text in
+// engine/fight/abilities: the 47 battle abilities (D-0333's Berserk three included) and D-0331's five weak ones as structured specs, hand-mapped from each ability's effect text in
 // docs/battle-abilities.html (ported to data/abilities.json; D-0296, D-0306). The %/s and the cooldown are read from the data;
 // this table adds what the free text says: the shape, the splash share, the hit count, sure hits, tokens and passives.
 // test/fight.test.ts checks every data ability has a spec here, that the spec agrees with its effect text, and the price.
@@ -11,6 +11,8 @@ export type Shape = 'single' | 'splash' | 'all' | 'two' | 'back' | 'random';
 export type TokenKind = 'weak' | 'weak+' | 'strength' | 'noHeal';
 /** Who gets the token (combat.md Open details "Token holders"): the foe(s) hit, every foe, a random squad mate, every merc, any merc. */
 export type TokenWho = 'hit' | 'foes' | 'ally' | 'allies' | 'selfOrAlly';
+/** D-0333: tokens an ability puts on its own merc after the hit: Strength+ (its next hit +30%), Block+ (the next hit it takes −30%). */
+export type SelfToken = 'strength+' | 'block+';
 
 export interface AbilitySpec {
   shape: Shape;
@@ -18,7 +20,8 @@ export interface AbilitySpec {
   hits?: number;           // Random Hits: the %/s split into this many hits, each at its own random foe (D-0296, D-0306)
   sure?: boolean;          // can't be dodged: ignores Evasive's cut (D-0293, D-0295)
   token?: { kind: TokenKind; who: TokenWho };
-  passive?: { dodge?: number; guard?: number }; // fixed from the first second, never stacking with use (D-0296)
+  self?: SelfToken[];      // D-0333: tokens on the merc itself, after the hit
+  passive?: { dodge?: number; guard?: number; haste?: boolean }; // fixed from the first second, never stacking with use (D-0296); haste: below half HP every cooldown of the merc runs twice as fast (D-0333)
 }
 
 /** D-0296: a battle skill's own passive (Unarmed's +10% dodge), paid by each of its abilities (D-0306). */
@@ -33,7 +36,7 @@ const splash35: AbilitySpec = { shape: 'splash', splash: 35 };
 const randomHits = (n: number): AbilitySpec => ({ shape: 'random', hits: n });
 const tok = (kind: TokenKind, who: TokenWho, base: AbilitySpec = single): AbilitySpec => ({ ...base, token: { kind, who } });
 
-/** The 44, keyed by abilities.json id. Effect text in the comment (battle-abilities.html, D-0296, D-0306). */
+/** The 47, keyed by abilities.json id. Effect text in the comment (battle-abilities.html, D-0296, D-0306). */
 export const SPECS: Record<string, AbilitySpec> = {
   // Two-handed (Physical)
   'two-handed/splash-attack': splash35,                             // 65%/s to the target, 35%/s to every other foe
@@ -93,6 +96,10 @@ export const SPECS: Record<string, AbilitySpec> = {
   'animal-companion/empowering-attack': tok('strength', 'ally'),    // 85%/s; Strength on an ally
   'animal-companion/weakening-attack': tok('weak', 'hit'),          // 85%/s; Weak on the foe
   'animal-companion/random-hits': randomHits(3),                    // 125%/s, split into 3 hits
+  // Berserk (Physical; D-0333: self-buffs)
+  'berserk/mighty-attack': { shape: 'single', self: ['strength+'] },            // 70%/s; Strength+ on the merc
+  'berserk/desperate-attack': { shape: 'single', passive: { haste: true } },    // 40%/s. Passive: below half HP, all its cooldowns twice as fast
+  'berserk/mighty-bracing-attack': { shape: 'single', self: ['strength+', 'block+'] }, // 62.5%/s; Strength+ and Block+ on the merc
   // D-0331: the five weak abilities (Physical, no mods, 50%/s on this table)
   'weak/quick-strike': single,                                      // 50%/s (2 s: a 100% hit)
   'weak/heavy-strike': single,                                      // 50%/s (8 s: a 400% hit)
@@ -108,6 +115,7 @@ export const skillOfAbility = (id: string): string => Object.values(SKILL_ABILIT
  * D-0306's price table: an ability's worth in %/s of the merc's base damage to one foe. Area: each foe of "every foe" 2×,
  * a splash 1×, two foes 1.5×; random ×0.8; sure ×1.1; tokens their %/s at a cooldown ≤ 5 s (× 5 ÷ cooldown above), on
  * every foe or ally ×2; can't heal 25%/s while it lasts; a passive of X% is X%/s; a skill's passive is paid by each ability.
+ * D-0333: Strength+ and Block+ on self like Weak+ (30%/s, × 5 ÷ cooldown above 5 s); the low-HP haste 60%/s (sketch, E-0047).
  */
 export function abilityWorth(def: AbilityDef): number {
   const pr = P.fight.price, spec = specOf(def.id), pct = def.pctPerSec;
@@ -121,6 +129,8 @@ export function abilityWorth(def: AbilityDef): number {
     if (k === 'noHeal') extra += pr.noHeal * Math.min(1, P.fight.noHealSeconds / def.cooldown);
     else extra += (k === 'weak' ? pr.weak : k === 'weak+' ? pr.weakPlus : pr.strength) * cdShare * many;
   }
+  for (const k of spec.self ?? []) extra += (k === 'strength+' ? pr.strengthPlus : pr.blockPlus) * Math.min(1, pr.tokenCd / def.cooldown);
+  if (spec.passive?.haste) extra += pr.haste;
   const pas = spec.passive, sp = SKILL_PASSIVE[skillOfAbility(def.id)];
   extra += 100 * ((pas?.dodge ?? 0) + (pas?.guard ?? 0) + (sp?.dodge ?? 0) + (sp?.guard ?? 0));
   return dmg + extra;

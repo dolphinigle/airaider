@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
-import { P, abilityLevel, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { P, abilityLevel, attr, effLevel, levelWhy, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -18,8 +18,8 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
-  // D-0325, D-0332: every skill shows its attribute and the level it works at ("works at 6 with CON 12"); a battle skill's is the level its ability fights at (floored at 1)
-  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${a} ${attr(m, a)})` : ''}`;
+  // D-0325, D-0332, D-0334: every skill shows its attribute and the level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
+  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
   return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
 };
 

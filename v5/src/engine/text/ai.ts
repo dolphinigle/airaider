@@ -46,13 +46,17 @@ const foundWords = (text: string): string => {
 export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
 /** an ability's effect in plain words, no numbers or status names (E-0040 context-free check):
  *  "65%/s Fire to the target, 35%/s to every other foe" → "hits the target with fire, hits every other foe";
- *  "70%/s Chaos; Weak+ on the foe" → "hits with chaos, badly weakens the foe" */
+ *  "70%/s Chaos; Weak+ on the foe" → "hits with chaos, badly weakens the foe";
+ *  "62.5%/s to the target; Strength+ and Block+ on the merc" → "hits the target, makes its own next hit much stronger and the next hit it takes much softer" */
 export function plainEffect(effect: string): string {
   return effect
     .replace(/\s*\([^)]*\)/g, '').replace(/\+?\d+% (dodge)/g, 'more $1').replace(/\d+% less/g, 'less').replace(/split into \d+ hits/g, 'split into several hits')
     .replace(/for \d+(\.\d+)?s\b/g, 'for a while').replace(/\d+(\.\d+)?%\/s/g, 'hits').replace(/\d+(\.\d+)?%?/g, '')
     .replace(/hits (Fire|Frost|Lightning|Chaos) to ([^,;.]+)/g, (_, t: string, who: string) => `hits ${who} with ${t.toLowerCase()}`)
     .replace(/hits (Fire|Frost|Lightning|Chaos)/g, (_, t: string) => `hits with ${t.toLowerCase()}`).replace(/hits to /g, 'hits ')
+    .replace(/Strength\+ and Block\+ on the merc/g, 'makes its own next hit much stronger and the next hit it takes much softer') // D-0333: tokens on self
+    .replace(/Strength\+ on the merc/g, 'makes its own next hit much stronger').replace(/Block\+ on the merc/g, 'makes the next hit it takes much softer')
+    .replace(/\.?\s*Passive: below half HP, all the merc's cooldowns run twice as fast/g, ', and the merc fights twice as fast once badly hurt')
     .replace(/Weak\+ on/g, 'badly weakens').replace(/Weak on/g, 'weakens').replace(/Strength on/g, 'strengthens')
     .replace(/\.?\s*Passive: the merc/g, ', and the merc always').replace(/;/g, ',')
     .replace(/\s+([.,;])/g, '$1').replace(/^[\s.,;]+/, '').replace(/\s+/g, ' ').trim();

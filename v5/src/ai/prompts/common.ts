@@ -32,7 +32,7 @@ export const SKILL: Record<string, string> = {
   'Two-handed': 'a big two-handed weapon', Polearm: 'a spear or halberd', 'Weapon and Shield': 'a weapon and a shield', 'Dual Wield': 'two blades',
   'Single Weapon': 'one blade', Unarmed: 'bare fists', Shooting: 'a bow', Throwing: 'thrown weapons', 'Fire Magic': 'fire spells',
   'Frost Magic': 'frost spells', 'Lightning Magic': 'lightning spells', 'Holy Magic': 'holy prayers', 'Dark Magic': 'dark spells',
-  'Animal Companion': 'a beast at their side',
+  'Animal Companion': 'a beast at their side', Berserk: 'battle rage, with a big weapon or bare hands', // D-0333
 };
 /** D-0294: ability mods as feel words (combat.md's table, numbers left out) */
 export const MOD: Record<string, string> = {

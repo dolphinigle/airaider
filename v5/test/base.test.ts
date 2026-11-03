@@ -162,7 +162,7 @@ describe('work and production (B9–B14, B28)', () => {
   it('B10: output = Σ[W × (1 + worker mods)] × (1 + building mods), W = 1 + 0.35(skill − 1)', () => {
     const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 5 }));
     a!.traits.push({ kind: 'personality', name: 'Diligent' });
-    a!.attrs.INT = 13; // Nature's attribute: D-0325, level 5 works at 5 × 1.3 = 6.5
+    a!.attrs.INT = 13; // Nature's attribute: D-0325, level 5 works at 5 × 1.3 = 6.5, × 1.03 for INT's own 1% a point (D-0334)
     run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
     run(s, { t: 'buy', building: 'Farm', node: 'eff' });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
@@ -170,7 +170,7 @@ describe('work and production (B9–B14, B28)', () => {
     week(s);
     const W = workW(5);
     expect(W).toBeCloseTo(2.4);
-    expect(s.base.output.Farm).toBeCloseTo((workW(5 * (1 + 3 * P.roster.skillAttr)) * (1 + P.base.diligentMod) + W) * (1 + P.base.eff1Mod));
+    expect(s.base.output.Farm).toBeCloseTo((workW(5 * (1 + 3 * P.roster.skillAttr) * (1 + 3 * P.roster.intSkill)) * (1 + P.base.diligentMod) + W) * (1 + P.base.eff1Mod));
   });
   it('B9: a merc on the quest produces nothing that week and keeps its slot', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });

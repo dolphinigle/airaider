@@ -8,7 +8,7 @@ import UNIT_ART from './unit-art.json';
 
 export const SKILL_ICON: Record<string, string> = {
   'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🗡️', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯',
-  'Fire Magic': '🔥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Holy Magic': '✨', 'Dark Magic': '🌑', 'Animal Companion': '🐺',
+  'Fire Magic': '🔥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Holy Magic': '✨', 'Dark Magic': '🌑', 'Animal Companion': '🐺', Berserk: '💢',
   Nature: '🌿', Athletics: '🏃', Mining: '⛏️', Cooking: '🍳', Crafting: '🔨', Tailoring: '🧵', Survival: '🧭', Performance: '🎻', Negotiation: '🤝',
   Leadership: '📯', Intimidation: '😠', Lore: '📜', Smithing: '⚒️', Roguery: '🗝️', 'Animal Handling': '🐾', Doctor: '⚕️', Alchemy: '⚗️',
 };

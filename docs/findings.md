@@ -83,6 +83,7 @@ Rules:
 - **A moderation-blocked sheet passes once its spec drops stacked seduction cues, not by retrying.** gpt-image-2 blocked one elf witch 8 times; cutting the double hip slit and open back, the words 'sultry' and 'seductive', and the 'temptress' persona let her through on the first try. Each cue alone passes elsewhere (E-0041)
 - **Fight odds the player can trust come from playing the real fight out (tens of seeded runs, HP carried between fights), not from a formula; a formula under-read HP cost 1.3-2.3x, and played-out odds land within 2-3 points of the runs.** A narrow sim makes every quest read 4% or 96%: a per-fight luck factor on the foes' hits brings the middle back. (E-0043)
 - **D-0329's small stock ended the Trader chore without making gold pile, but a Market open every week turns gold into the one currency that buys everything; the bench's gold-wall share then rises (needs a goal-saving buyer) and premium tickets go unbought by a bot whose gold never piles** (E-0044)
+- **A low-HP haste is worth about 70%/s on a merc that fights to the end.** A merc that fights until it falls or barely wins spends about half the fight below half HP, so the 30% share D-0333 sketched under-reads it; it is worth ~50 in easy fights and ~75 on a back merc the foes rarely reach. (E-0047, D-0333)
 
 ## Doesn't work
 

@@ -7,10 +7,10 @@
 export const ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'] as const;
 export type Attr = (typeof ATTRS)[number];
 
-/** D-0296: the 14 battle skills (names as in abilities.json). */
+/** D-0296: the battle skills (names as in abilities.json); D-0333 brings Berserk back, 15 in all. */
 export const BATTLE_SKILLS = [
   'Two-handed', 'Polearm', 'Weapon and Shield', 'Dual Wield', 'Single Weapon', 'Unarmed', 'Shooting', 'Throwing',
-  'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic', 'Animal Companion',
+  'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic', 'Animal Companion', 'Berserk',
 ] as const;
 export type BattleSkill = (typeof BATTLE_SKILLS)[number];
 
@@ -31,10 +31,10 @@ export const ALL_SKILLS: readonly SkillName[] = [...BATTLE_SKILLS, ...WORK_SKILL
  * scales the skill's level through D-0325's rule (roster `effLevel`). A new skill must be added here (the Record type checks it).
  */
 export const SKILL_ATTR: Record<SkillName, Attr> = {
-  // D-0332: the battle skills (D-0333's Berserk will join CON)
+  // D-0332: the battle skills (D-0333: Berserk is CON's third)
   'Two-handed': 'STR', Polearm: 'STR', Throwing: 'STR',
   'Dual Wield': 'DEX', 'Single Weapon': 'DEX', Shooting: 'DEX',
-  'Weapon and Shield': 'CON', Unarmed: 'CON',
+  'Weapon and Shield': 'CON', Unarmed: 'CON', Berserk: 'CON',
   'Fire Magic': 'INT', 'Frost Magic': 'INT', 'Lightning Magic': 'INT',
   'Holy Magic': 'CHA', 'Dark Magic': 'CHA', 'Animal Companion': 'CHA',
   // D-0298: the work skills
