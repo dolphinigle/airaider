@@ -102,6 +102,7 @@ The files are in `samples/`:
 - **The earlier approvals are folded in as twists:** ice king and queen under kuudere, sadistic prince and princess under sadist, and the "no thoughts" bimbo under airhead.
 - **Dropped as non-persons:** faceless grunts and machines.
 - **Women are never full furry;** beast-race women are eared, as now.
+- **Archetypes are a pool, not quotas** (designer, 2026-11-03): "for archetype, dont FORCE them into the table when we re-create. some may not make sense in our game settings (theirs is scifi superhero, we are mercenary/medieval)." When the table is rebuilt, a family or twist that doesn't fit a medieval mercenary world is adapted or dropped, not forced in. Examples are hero otaku, pro gamer, idol, salaryman and otaku/NEET. The per-race numbers guide the mix; they are not row counts to fill.
 
 ## Verdict
 
