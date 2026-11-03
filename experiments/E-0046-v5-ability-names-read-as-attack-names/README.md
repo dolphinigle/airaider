@@ -69,6 +69,10 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - Its habit is "<Trade>'s <move>", which repeats on one merc (Bonesetter's ×4).
 - Misses: Reap What Is Owed, Rearmost Contract Arrow.
 
+**I (H + a style line; `lab-i-haiku.mts`, `lab-i-sonnet.mts`).** The designer on H: "all them sounds uhh, uncanny? feels wrong? "kampungan" in indo? i think you want to write something to prevent them". Added after H's line: "Make it sound cool, like a signature move in a polished fantasy RPG: grand and stylish. Take the bio's flavor (homeland, beast, element, temper) and leave its chores and household things out."
+- **Haiku:** Tidebreaker's Cleave, Harpoon of the Drowned Moon, Brinewake Hammerfall, Crescent of the Hungry Wolf, Starfall of the Open Road, Wrath of the Broken Lance. No homely names are left. Many take the "X of the Y" shape, some are long (Rimefang Maul of the Sunken Fen), and a few no longer tell the move (Reckoning of the Blue Flax).
+- **Sonnet:** Leviathan's Fall Strike, Sweep of the Frozen Ford, Brinebreaker Blow, Saltvein Crushing Blow, Hillwolf's Warding Thrust, Pyre Tide Great Sweep, Winterwolf Bonebreaker Strike, Cutpurse's Sapping Throw. About 22 of 24 are grand and tell the move. "Unerring" (from the Accurate mod) repeats.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

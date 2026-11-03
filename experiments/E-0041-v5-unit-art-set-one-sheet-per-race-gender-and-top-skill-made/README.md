@@ -158,3 +158,14 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 ## Next
 
 Optional. The follow-up it suggests.
+
+**Berserk and the women's rows (2026-11-03, no images yet; designer: "dont generate the images until i give you ok for their themes"):**
+- **D-0333 adds Berserk, a new top-skill row of 12 sheets.**
+  - **Men:** battle-crazed hunks. The designer: "for berserker they should either wield two handed or bare-handed. in particular for dragonkin and wolfkin males can just use claw or bites. wolfkin berserker in particular should be as skimpy as possible -- its a berserker after all".
+  - **Women:** wild variants of each race's girl.
+- **Two-handed women are redone as graceful blade users.** The designer: "lots of the two hander are drawn as hyper muscular girl, change them so that two handers are more graceful eg katana wielders".
+- **Muscle check (designer: "make sure there are no hyper muscular or too many musuclar girls"):**
+  - Four hyper-muscular rows are swapped: catkin Unarmed, elf Smithing, human Single Weapon and orc Weapon and Shield.
+  - Six orc women become soft or slim (25 of 31 were fit or toned).
+  - The designer approved these swaps.
+- **Missing archetypes:** "swap some of the toned ones with another popular the "bimbo" archetype eg "no thoughts" archetype? youre missing some popular women archetypes". A proposal is with the designer.
