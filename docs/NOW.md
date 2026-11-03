@@ -8,21 +8,95 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Where we are (2026-11-03, before a compact)
+## Where we are (2026-11-03)
 
 **`v5-playable` is tagged** (commit `66fbc558`, then NOW.md fixes). How to play: [v5/PLAY.md](../v5/PLAY.md) (`cd v5 && npm run gui` → http://localhost:5175). The designer's plan (2026-11-02): "for balancing u can get it to a decent state after this then ill start playing. after i play i can let you either balance more or ill have some direct feedbacks." So the designer now plays, and then brings more balance work or direct feedback.
 
-## Latest (2026-11-03): D-0331 built; LAN dropped
+## Latest (2026-11-03, before a compact): combat and naming built; art table redo in research
 
-- **LAN:** the designer dropped it ("ah ok nvm then").
-- **D-0331 is built:**
-  - a 4★ founder with two real battle skills, standing first; the other two starters roll like recruits;
-  - every merc has exactly 2 abilities, and weak half-power ones fill the gaps;
-  - each weak ability is based on one of the merc's top non-battle skills and is trained by fights; the AI picks and names it.
-- **E-0045 (round 10 bench):** wins hold at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
-- **Next balancer step:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench (D-0332's attribute factor is in too).
-- **After that re-bench:** restore `balance-r7.test.ts` "check skills vary" to its 3-skills / top-under-50% bar (relaxed to 2 / 60% for D-0332, commit `907298af`).
-- The designer plays and brings feedback.
+### Built today (all accepted, committed, 296 tests green)
+- **D-0331: one 4★ founder, and weak abilities fill every merc to two.**
+  - The founder has 2 real battle skills and stands first. The other 2 starters roll like any recruit, so they can have 0 battle skills.
+  - Every merc has exactly 2 abilities. Missing ones are weak, half power (50%/s) and Physical: Quick Strike, Heavy Strike, Random Hits ×2, Two-Foe Attack, Weakening Strike.
+  - A weak ability is based on the merc's top (then second) non-battle skill, scales with it and is trained by fights.
+- **D-0332: battle skills have attributes.**
+
+  | Attribute | Battle skills |
+  |---|---|
+  | STR | Two-handed, Polearm, Throwing |
+  | DEX | Dual Wield, Single Weapon, Shooting |
+  | CON | Weapon and Shield, Unarmed, Berserk |
+  | INT | Fire Magic, Frost Magic, Lightning Magic |
+  | CHA | Holy Magic, Dark Magic, Animal Companion |
+
+  - The attribute scales the skill's level (+10% a point from 10).
+  - STR, DEX and CON keep their tiny 1% fight-wide effects.
+  - The merc card lists battle skills in the skills table with a red edge. Specific and common skills are told apart by row colour.
+- **D-0333: Berserk** (CON, Physical, no minimum star).
+  - Its abilities:
+    - Mighty Attack: Strength+ on self;
+    - Desperate Attack: below half HP, all its cooldowns run twice as fast;
+    - Mighty Bracing Attack: Strength+ and Block+ on self.
+  - New tokens: Strength+ (+30% on the next hit) and Block+ (−30% on the next hit taken).
+  - E-0047 measured the haste at about 110%/s, in budget.
+  - Berserk has no art yet; its mercs fall back to their next skill's sheet.
+- **D-0334:** INT gives non-battle skills +1% a point, instead of merc XP.
+- **D-0335: ability names come from the move's effect and mods, chosen by the merc's personality.** The abilities call gets name, race, gender and personality, with no trade or backstory. E-0046 is done.
+- **GUI:**
+  - the AI log, from v4 (🧾 AI log beside the AI menu; `test/gui/ailog.mjs`);
+  - bundled Noto Color Emoji (`v5/public/fonts`), because older OS emoji fonts lacked 🪵🪨;
+  - Vite's proxy port can be set with `AI_PROXY_PORT`.
+- **E-0045 (round 10 bench, D-0331 only):** wins at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
+
+### In flight: E-0048 census of Live A Hero (men) and NIKKE (women)
+- **Workflow:** run `wf_60e2d63f-c70`, task `wcuio3ojq`.
+  - Script: `~/.claude/projects/-home-irvan-airaider/6c93706d-dca2-4574-8e43-c779fa62031f/workflows/scripts/archetype-research-lah-nikke-wf_60e2d63f-c70.js`.
+  - Resume with Workflow `{scriptPath, resumeFromRunId}`.
+- **What it does:** one roster agent per game, classifiers in batches of 30, then a completeness check.
+- **Fields:** gender, species, body, archetype, clothing (open labels; the designer: "skimpy has so many variants"), focus (bust, butt, bulge… open tags) and notable details.
+- **Next step, the designer's "first task":** publish an artifact with the research. It shows:
+  - body-type ratios for men and for women;
+  - the archetypes listed, with counts;
+  - clothing and focus families.
+
+  Quickstart says to use the Dashboard type (`type_url` https://claude.ai/artifact/GZLZthZ2sQjn7T16skfdeF). Save the raw output to E-0048 `raw/census.json` and fill the E-0048 record.
+
+### Then: redo the unit-art table (E-0041), proposal first, NO images until the designer OKs
+The designer's targets (2026-11-03):
+- **Women, per race on average** (32 rows with Berserk): about 11 curvy, 3 voluptuous, 2 thick, 2 soft, 10 slender and 4–5 athletic. Some races may differ, but the average leans this way.
+- **Men:** bara and hunk are the majority. Bara is very popular, so every race has a good amount; humans about 10, elves a few.
+- **Personas:** no persona appears more than 4 times per race and gender (both genders).
+- **Clothes:** too many men are bare-chested. Some should be clothed, including tight clothes.
+- **Keep regeneration low,** especially the sheets already made at medium:
+  - human blacksmith; elf dancer; both frost elves; elf tree trimmer;
+  - dragon girls (miner, meadow witch, thief); dragon tyrant;
+  - catgirls (scholar/archivist, glaive sentinel, nodachi duelist);
+  - wolfkin-man conqueror (polearm), cavalier (single weapon), blacksmith;
+  - wolf cook, wolf doctor, wolf-girl brawler, orc-girl performer;
+  - wolf-girl field medic (doctor) and broker.
+
+  See E-0041 README lines 94–120 and `raw/*-med.png`.
+- **Approved content to fold in** (E-0041 README, "Berserk and the women's rows"):
+  - Berserk, 12 new rows:
+    - men are battle-crazed hunks with a two-handed weapon or bare hands;
+    - dragonkin and wolfkin men fight with claws and fangs;
+    - the wolfkin berserker is as skimpy as possible while SFW;
+    - women are wild variants.
+  - Graceful women two-handers (katana/nodachi), slender.
+  - Hyper-muscle swaps.
+  - New women archetypes: bimbo airhead, genki, gyaru, dandere, dojikko, chuunibyou.
+  - "I can fix him/her" types:
+    - ice king/queen;
+    - Bishop-type bitter cynic, very popular: one per race for men;
+    - sadistic prince/princess (affection through cruelty);
+    - heartless sellsword: one per race for men.
+- **Reminders:** "Merciless assassin" is not an archetype (the designer). The designer wants it done properly "so we DONT HAVE TO KEEP REVISITING THIS".
+- **Process:** Claude's last per-race count script is in the scratchpad (`mix.py`), and the specs live in `experiments/E-0041-*/specs/*.json`. After approval: write the specs, publish a review page (`specs-page.mjs`), price the batch and generate only on the designer's word.
+
+### Still open
+- **Balancer:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench with D-0331 to D-0334 in.
+- **After that re-bench:** restore `balance-r7.test.ts` "check skills vary" to 3 skills with the top under 50%.
+- **The designer plays** and brings feedback. Seeds with a 4★ wolfkin man (Strong, Two-handed as his top skill): 47769, 180727, 367595, 398944, 450345, 561108, 135373, 449456, 346135, 189140 (on the code of that time; later skill changes reshuffle them).
 
 ## How far the balancer has gone (D-0321 metrics, balance.md §2)
 
