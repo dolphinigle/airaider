@@ -4,7 +4,7 @@
 
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, skillLevel, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -64,7 +64,7 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
         <Face m={m} big />
         <span className="pickinfo">
           <span><b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level}</span></span>
-          <span>{m.battle.length ? m.battle.map(b => <span key={b.skill} title={b.name}><SkillChip skill={b.skill} star={m.skills[b.skill]?.star} level={m.skills[b.skill]?.level} /> <span className="note small">{b.name}</span> </span>) : <span className="note">no battle skill (checks only)</span>}</span>
+          <span>{m.battle.length ? m.battle.map(b => <span key={b.skill} title={b.name}><SkillChip skill={b.skill} star={m.skills[b.skill]?.star} level={m.skills[b.skill]?.level} /> <span className="note small">{b.name}</span> </span>) : null}{m.weak.map(w => <span key={`weak:${w.base}`} title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}><span className="skc">{SKILL_ICON[w.base] ?? '•'} {w.base} <b>{Math.floor(skillLevel(m, w.base))}</b></span> <span className="note small">{w.name} (weak)</span> </span>)}</span>
           <span className="note">Power <b className="mono">{power(s, m)}</b> · HP {m.hp}/{maxHp(m)}{m.injuries.length ? ` · 🩹 ${m.injuries.length}/3` : ''} · XP {m.xp}/{xpToNext(m)}{canLevelUp(m) ? ' · level up ready' : ''} · Morale {r1(m.morale)} (cap Lv {m.moraleLevel})</span>
           <span className="note small">{work.map(([k, v]) => `${SKILL_ICON[k] ?? ''} ${k} ${starText(v?.star ?? 0)} ${Math.floor(v?.level ?? 0)}`).join(' · ')}</span>
           <span className="note">job: {jobText(s, m.id)}</span>

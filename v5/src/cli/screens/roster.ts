@@ -1,8 +1,8 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc } from '../../engine/types';
-import { ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
-import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { ABILITIES, ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
+import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillLevel, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -33,6 +33,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  ${m.backstory}`,
     `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
     `  Battle: ${m.battle.map(b => `${skillRow(m, b.skill)} → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}`).join(' · ') || 'none'}`,
+    ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(skillLevel(m, w.base))}`).join(' · ')}`] : []),
     `  Work: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${P.roster.injuryAttr}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,

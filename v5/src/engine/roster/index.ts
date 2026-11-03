@@ -14,10 +14,11 @@ import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
   PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_SUBTYPES, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+  type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine,
 } from '../types';
 import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
 import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, recruitRequest, relicDeal, relicName, relicRequest, starText, styleDeal, ticketLine } from '../text';
@@ -198,6 +199,35 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number): 
   return { skill, ability: ab.id, mods, name: ab.name, skin: null, deal: { abilities: dealt.map(a => a.id), offer, take: mods.length } };
 }
 
+/**
+ * D-0331: the bases of a merc's n weak abilities: its highest-star non-battle skills, ties to the higher trained level, then
+ * ALL_SKILLS order (the sort is stable). Every merc holds the three common skills, so two bases always exist.
+ */
+export function weakBases(m: Pick<Merc, 'skills'>, n: number): WorkSkill[] {
+  const held = ALL_SKILLS.filter((k): k is WorkSkill => isWorkSkill(k) && !!m.skills[k]);
+  return held.sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, n);
+}
+
+/**
+ * D-0331: a merc's weak abilities, one per ability its battle skills leave short of P.roster.abilities (two): for each slot
+ * the engine deals three of the five weak abilities (never one an earlier slot took) and picks one (the AI's pick once its
+ * reply lands); the first slot on the top non-battle skill, the second on the next.
+ */
+export function rollWeak(r: RngState, m: Pick<Merc, 'skills' | 'battle'>): WeakAbilityState[] {
+  const out: WeakAbilityState[] = [];
+  for (const base of weakBases(m, Math.max(0, P.roster.abilities - m.battle.length))) {
+    const dealt = pickSome(r, WEAK_IDS.filter(id => !out.some(w => w.ability === id)), P.roster.abilityDeal), ab = pick(r, dealt);
+    out.push({ base, ability: ab, name: ABILITIES[ab]!.name, deal: dealt });
+  }
+  return out;
+}
+
+/** D-0331: seat the weak abilities on the merc's top non-battle skills as they stand now (a starter's opening skill, the AI's picks). */
+export function rebaseWeak(m: Merc): void {
+  const bases = weakBases(m, m.weak.length);
+  m.weak.forEach((w, i) => { w.base = bases[i]!; });
+}
+
 /** D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood. */
 function rollTraits(r: RngState, race: Race, gender: string, background: string): Trait[] {
   const p = P.roster, traits: Trait[] = [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, { kind: 'background', name: background }];
@@ -260,10 +290,11 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   battle.forEach((b, i) => { skills[b] = { star: bStars[i]!, level: 1, xp: 0 }; });
   // the draws keep their order: abilities, then traits, then the room's wants
   const battleStates = battle.map((b, i) => rollBattleSkill(r, b, bStars[i]!)), traits = rollTraits(r, race, gender, background), wants = rollWants(r, race);
+  const weak = rollWeak(r, { skills, battle: battleStates });                                               // D-0331: two abilities
 
   const m: Merc = {
     id, name: fallbackName(s, id), captive: !!opts.captive, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battleStates, traits, injuries: [], gear: { worn: null, locker: [] },
+    battle: battleStates, weak, traits, injuries: [], gear: { worn: null, locker: [] },
     morale: 0, needs: {}, moraleLevel: 1, wants, backstory: backstoryLine(s, id, background, race, !!opts.captive),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
@@ -276,13 +307,17 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   return m;
 }
 
-/** D-0298, D-0309: the 3 starter mercs, rolled like recruits, exactly P.start.starterFighters with a battle skill (1 or 2 of them). */
+/**
+ * D-0298, D-0309, D-0331: the 3 starter mercs, rolled like recruits. The first is the founder (the player's character): rolled
+ * at P.start.founderStar (4★), first in the roster, and the only one sure to fight (1 or 2 battle skills at the roll's odds);
+ * the others roll their battle count like any recruit (D-0331 replaces D-0298's "2 of the 3 starters can fight").
+ */
 export function starters(s: GameState): Merc[] {
   const out: Merc[] = [];
   for (let i = 0; i < P.start.starters; i++) {
-    const fighter = i < P.start.starterFighters;
-    const battle = fighter ? weighted(s.rng, [1, 2] as const, n => P.roster.battleCount[n]!) : 0;
-    const m = newMerc(s, { star: P.start.starterStar, battle });
+    const founder = i === 0;
+    const battle = founder ? weighted(s.rng, [1, 2] as const, n => P.roster.battleCount[n]!) : undefined;
+    const m = newMerc(s, { star: founder ? P.start.founderStar : P.start.starterStar, battle });
     m.joined = 1;
     out.push(m);
   }
@@ -294,6 +329,7 @@ export function starters(s: GameState): Merc[] {
     if (out.some(m => m.skills[k])) return;
     order[i % order.length]!.skills[k] = { star: minStar(k), level: 1, xp: 0 };
   });
+  for (const m of out) rebaseWeak(m); // D-0331: an opening skill may now be a starter's top skill
   return out;
 }
 
@@ -556,10 +592,10 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
 
 export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
-  const bs = m.battle.map(b => `${b.name} (${b.skill})`).join(', ');
+  const bs = [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ');
   // D-0325: an attribute scales every skill it pairs with (±10% a point from 10), so the keep / hire choice shows them (E-0039 playtest r5)
   const at = ATTRS.map(a => `${a} ${attr(m, a)}`).join(' ');
-  return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no battle skill'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
+  return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };
 export const relicSummary = (x: Relic): string =>
   `${x.type}${x.subtype ? '/' + x.subtype : ''}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${q.group}: ${q.value} ${starText(q.star)}`).join('')}`;

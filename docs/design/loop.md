@@ -18,7 +18,7 @@ One turn is one week: pick a quest and its squad, run the base, watch the quest,
 
 The screens run in a fixed loop: **Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320). Every screen also plays as text (D-0320, D-0322).
 
-1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go, for checks (D-0308).
+1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go: it does the checks and fights with its two weak abilities (D-0308, D-0331).
 2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
 3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). **Retreat** is an optional button, pressable at any time; a retreat keeps what was found plus a share for the fights cleared (D-0289, D-0305, D-0308).
 4. **Reward.** The squad's splash art and each merc's result (D-0320).
@@ -56,7 +56,7 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 ## The opening
 
 Claude designs the opening for the prototype (D-0309). Starting numbers are sketches (D-0321).
-- **Roster:** 3 starter mercs, of whom 2 can fight (have a battle skill) (D-0298); Lv 1 and rolled like recruits (Claude, D-0309).
+- **Roster:** 3 starter mercs, Lv 1 and rolled like recruits (Claude, D-0309). The first is 4★, the player's character, and the one sure to have a battle skill (1 or 2); the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 who can fight). Every starter has two abilities, weak ones filling what its battle skills leave (D-0331).
 - **Buildings, at tier 1:** Dormitory, Farm, Work Yard, War Room, Inn. The Library is unlocked and is the first thing built; once built it opens Prestige and the research tree (D-0307).
 - **Needs:** mercs start with no needs; each need is unlocked by research (D-0300). **Food alone has a penalty at zero:** with no Food served the mercs forage and Food gives negative Morale, so the Mess Hall is the natural first research (D-0307).
 - **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude).
@@ -112,7 +112,7 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Unassigned mercs:** allowed; a merc with no Job and no quest makes nothing that week. The Base grid flags idle mercs before End week (Claude's reading of D-0291).
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
 - **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).
-- **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: the one without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
+- **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: those without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
 - **Starting gold and stock:** sized to the "Library in week 1 plus about 4 weeks of wages" sketch; the numbers are in [balance.md](balance.md) (Claude).
 - **Caps and the attribute:** the Morale cap and the cap of 20 bound a skill's trained level; its attribute then scales the level it works at (D-0325), so a skill may work above its cap (Claude's reading of D-0298, D-0325).
 - **Production and use:** the Stock screen shows each good's stock beside last week's made and used; End week flags any need good whose stock is below this week's need baskets (Claude's reading of D-0308).
@@ -143,7 +143,7 @@ None.
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
 17. Relics, captives, unforged materials, and captive, relic and material Unknowns can always be sold, including below 0 gold; goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
-19. A new game starts with 3 Lv 1 mercs, of whom exactly 2 have a battle skill (D-0298, D-0309).
+19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with 1 or 2 battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).
 20. A new game starts with the Dormitory, Farm, Work Yard, War Room and Inn built, the Library unlocked but unbuilt, and no needs unlocked (D-0300, D-0307).
 21. Research and the Prestige counter open only once the Library is built (D-0303, D-0307).
 22. Merc XP comes from quests and from work, so a merc who stays home still levels (D-0291, D-0298).

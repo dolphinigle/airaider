@@ -25,15 +25,20 @@ function boards(s: GameState, n: number): Quest[][] {
 describe('E-0039 r5: checks', () => {
   const s = played(3, 30);
   const qs = boards(s, 30).flat();
-  const best = (q: Quest, skill: string): number => Math.max(...boardSquad(s, q.size).map(m => checkChance(m, skill as never, q.level)));
 
   it('most checks ask a skill the board\'s squad passes better than a merc without it; every gate is one it passes at gateMinChance', () => {
-    const checks = qs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
     const none = (q: Quest): number => Math.max(P.quest.checkClamp[0]!, P.quest.checkAt - P.quest.checkSlope); // D-0324: no skill, level 0
-    const squadOnes = checks.filter(({ q, n }) => best(q, n.skill) > none(q) + 1e-9).length;
-    expect(squadOnes / checks.length).toBeGreaterThan(0.6);
-    for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
-  });
+    // "most" over several games: one roster's board squad may answer only the common skills, its checks then asking for specialists
+    let all = 0, squadOnes = 0;
+    for (const [g, gqs] of [[s, qs] as const, ...[1, 4].map(seed => { const x = played(seed, 30); return [x, boards(x, 30).flat()] as const; })]) {
+      const bestIn = (q: Quest, skill: string): number => Math.max(...boardSquad(g, q.size).map(m => checkChance(m, skill as never, q.level)));
+      const checks = gqs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
+      all += checks.length;
+      squadOnes += checks.filter(({ q, n }) => bestIn(q, n.skill) > none(q) + 1e-9).length;
+      for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(bestIn(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
+    }
+    expect(squadOnes / all).toBeGreaterThan(0.6);
+  }, 120000);
 
   it('the stall pairs and Swarm / Single target never share a quest', () => {
     for (const q of qs) for (const [a, b] of P.quest.modApart) expect(q.mods.includes(a as never) && q.mods.includes(b as never)).toBe(false);

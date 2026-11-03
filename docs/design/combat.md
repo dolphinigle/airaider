@@ -1,5 +1,5 @@
 # Combat and foes
-The autobattle: a squad of 1 to 3 mercs fires up to two locked abilities each on cooldowns against a quest's foes, and wins by Power plus the right answers to the foes' battle mods.
+The autobattle: a squad of 1 to 3 mercs fires two locked abilities each on cooldowns against a quest's foes, and wins by Power plus the right answers to the foes' battle mods.
 
 Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, gear, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
 
@@ -20,13 +20,14 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Targeting is front to back** unless the ability says otherwise, for mercs and foes alike (D-0296).
 - **Each equipped ability fires as soon as its cooldown is up;** the cooldown restarts when it fires (D-0293).
 - **A global queue:** abilities that come up together wait in a queue and fire one after another, so animations never stack (D-0293).
-- **No auto-attack.** Between abilities a merc stands still (D-0293). A merc with no battle skill stands idle the whole fight, but takes hits when it is in front (D-0293, D-0308, D-0315).
+- **No auto-attack.** Between abilities a merc stands still (D-0293). Every merc has two abilities, weak ones filling what its battle skills leave, so no merc stands idle (D-0331).
 - **A fight ends when one side is down** (D-0315). Then the quest moves on with no click (D-0305).
 
 ## Abilities
 
 - **A battle skill gives one ability,** rolled from that skill's pool: the engine deals three, the AI picks one; with the AI off, the engine's pick stands (D-0293, D-0294).
-- **A merc has 0, 1 or 2 battle skills, so 0 to 2 abilities, locked for life** with their mods (D-0293, D-0298).
+- **A merc has 0, 1 or 2 battle skills, one ability each, locked for life** with their mods (D-0293, D-0298).
+- **Every merc has exactly 2 abilities:** each one its battle skills leave missing is a weak ability (D-0331; below).
 - **An ability's level is its battle skill's effective level** (trained + gear decimals) and scales its damage directly (D-0293, D-0297, D-0304, D-0308). Detail: [mercs.md](mercs.md).
 - **One hit per use** on its target(s). The one exception is Random Hits: its %/s is split over several hits, each at its own random foe (D-0296, D-0306).
 - **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
@@ -69,6 +70,23 @@ The ability list lives in `docs/battle-abilities.html` (its `SKILLS` array) and 
 | Animal Companion | Physical | Quick Strike (2.5), Heavy Strike (8), Empowering Attack, Weakening Attack, Random Hits ×3 (all 5) |
 
 Animal Companion has five abilities; the AI picks the pet and names them (D-0296). Minimum stars for battle skills: [mercs.md](mercs.md) (D-0298).
+
+### Weak abilities (D-0331)
+
+A merc with fewer than two battle-skill abilities fills each gap with a weak ability: a one-skill fighter gets 1, a merc with no battle skill gets 2.
+- **Half budget, 50%/s; Physical; no mods.** Five generic ones, in the engine's data beside the 44:
+
+| Ability (generic) | Cooldown | Effect | Worth |
+|---|---|---|---|
+| Quick Strike | 2s | 100% hit | 50%/s |
+| Heavy Strike | 8s | 400% hit | 50%/s |
+| Random Hits ×2 | 4s | 2 × 125% at random foes (×0.8) | 50%/s |
+| Two-Foe Attack | 6s | 200% to each of the front two foes (1.5×) | 50%/s |
+| Weakening Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
+
+- **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals), without the skill's attribute factor, since STR, DEX and CON already act in the fight.
+- **Picks and names:** the engine deals three of the five for each weak slot, never one the merc's other weak slot holds; the AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). With the AI off, the engine's pick and the generic name stand.
+- **Training:** fights train real battle skills only; a weak ability's base skill trains through its own use (work and checks).
 
 ## The ability budget
 
@@ -189,7 +207,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
-- **Skill XP:** both battle skills gain XP in a fight (D-0298). Detail: [mercs.md](mercs.md).
+- **Skill XP:** both battle skills gain XP in a fight (D-0298); a weak ability's base skill gains none there (D-0331). Detail: [mercs.md](mercs.md).
 - **Shown:** the attack pose when a unit hits, the hurt pose when it is hit; the text UI logs each hit as a line (D-0315, D-0319, D-0320).
 
 ## Not in v5
@@ -203,7 +221,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 
 ## Open details
 
-- **Power:** the merc's summed ability %/s × base damage, with mods counted at their sketch values, times its max HP relative to a bare merc of its level, as one relative number; a merc with no battle skill has 0 Power. Claude's reading of D-0289.
+- **Power:** the merc's summed ability %/s × base damage, with mods counted at their sketch values, times its max HP relative to a bare merc of its level, as one relative number; weak abilities count at their 50%/s worth, so every merc has Power (D-0331). Claude's reading of D-0289.
 - **Base damage:** the merc's base damage per second comes from the ability's level through the same table as the foes, × (1 + STR bonus). Claude's reading.
 - **Global queue:** per merc; a queued ability fires 0.5s (sketch) after the one before it, and its cooldown restarts when it fires. Claude's reading.
 - **Opening cooldowns:** a merc's abilities start on a full cooldown; foes start at a random offset (D-0315). Claude's reading.
@@ -232,13 +250,14 @@ None.
 
 1. A fight runs with no player input; only Retreat can interrupt it (D-0289, D-0305).
 2. A squad takes 1 to 3 mercs in the player's order; the quest sets the size (D-0293, D-0296).
-3. A merc fires only its 0–2 locked abilities; with none, it never deals damage (D-0293, D-0308).
+3. A merc fires only its two locked abilities: its battle skills' and weak ones filling the gaps (D-0293, D-0331).
 4. An ability fires when its cooldown is up, and its cooldown restarts when it fires (D-0293).
 5. Two abilities ready at once fire one after another through the queue, never on the same instant (D-0293).
 6. A single-target ability hits the first living foe, a back-line one the last; foe attacks always hit the first living merc (D-0296, D-0315).
 7. Each Random Hits hit picks its own random living foe; a non-random ability hits each target once a use (D-0296).
 8. Hit size equals %/s × cooldown × base damage, before mods, tokens and type multipliers (D-0306).
-9. Every ability in the ported data sits at 85–115%/s on D-0306's price table (D-0306).
+9. Every ability in the ported data sits at 85–115%/s on D-0306's price table (D-0306); each of the five weak abilities sits at 50%/s, Physical, with no mods (D-0331).
+9a. A weak ability's damage scales with its base skill's effective level, without the attribute factor; fights give that skill no XP (D-0331).
 10. Damage scales with the ability's skill level, gear decimals included (D-0297, D-0304).
 11. A sure hit is never dodged and ignores Evasive's cut (D-0293, D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).

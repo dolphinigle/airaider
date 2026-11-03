@@ -4,10 +4,10 @@
 import { P } from './params';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
-import { clone, cmdKey, err } from './util';
+import { clone, cmdKey, err, hash } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
-import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
+import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 
@@ -54,6 +54,19 @@ export function newGame(opts: NewGameOpts): GameState {
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
+  return s;
+}
+
+/**
+ * A loaded save brought up to the rules now (the CLI's and the GUI's load paths). D-0331: a unit saved before weak abilities
+ * gets them filled (the engine's pick, generic names) from a local rng seeded by the seed and its id, never s.rng. Returns
+ * the save itself when nothing is missing, else a filled copy.
+ */
+export function upgradeSave(input: GameState): GameState {
+  const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
+  if (units(input).every(m => Array.isArray(m.weak))) return input;
+  const s = clone(input);
+  for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
   return s;
 }
 

@@ -10,6 +10,7 @@ import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { checkReply } from '../src/engine/text';
+import { ABILITIES } from '../src/engine/data';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
@@ -115,12 +116,37 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(m.name).not.toBe(m0.name);
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18
-    expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(m.battle.length);
+    expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(2); // D-0331: one per ability, battle skills' and weak ones
     // a late reply (the Stranger already hired) lands its text, never its picks
     const hired = clone(s); const u = hired.roster.met.shift()!; hired.roster.mercs.push(u);
     const late = step(hired, { t: 'aiText', id: req.id, out }).state.roster.mercs.find(x => x.id === u.id)!;
     expect(late.skills).toEqual(u.skills);
     expect(late.backstory).toBe('A cold wind moves through the reeds.');
+  });
+
+  it('D-0331: a weak ability gets the abilities call on its base skill, no mods; the reply picks from its deal and names it', () => {
+    const s = newGame({ seed: 5 }), idle = s.roster.mercs.find(m => !m.battle.length)!;
+    expect(idle.weak).toHaveLength(2);
+    const rec = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === idle.id)!;
+    const s2 = step(s, { t: 'aiText', id: rec.id, out: sameAnswer(rec) }).state;
+    const m = s2.roster.mercs.find(x => x.id === idle.id)!;
+    const reqs = aiRequests(s2).filter(r => r.kind === 'abilities' && r.ref === m.id);
+    expect(reqs.map(r => r.kind === 'abilities' && r.weak && r.skill)).toEqual(m.weak.map(w => w.base));
+    const wr = reqs[0]!;
+    if (wr.kind !== 'abilities') throw new Error('no weak-ability request');
+    const w = m.weak[0]!, other = m.weak[1]!;
+    expect(wr.take).toBe(0);
+    const p = promptFor(wr);
+    expect(p.user).toContain(`their ${w.base} skill`);
+    expect(Object.keys((p.schema as Sc).properties!)).toEqual(['ability', 'name']);
+    // a pick the other weak slot holds is refused (the two differ); another from the deal lands with its name
+    const free = w.deal!.find(id => id !== w.ability && id !== other.ability)!;
+    const clash = w.deal!.find(id => id === other.ability);
+    if (clash) expect(step(s2, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[clash]!.name, name: 'Pick Jab' } }).state.roster.mercs.find(x => x.id === m.id)!.weak[0]!.ability).toBe(w.ability);
+    const s3 = step(s2, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[free]!.name, name: 'Pick Jab' } }).state;
+    const w3 = s3.roster.mercs.find(x => x.id === m.id)!.weak[0]!;
+    expect(w3).toMatchObject({ ability: free, name: 'Pick Jab', base: w.base });
+    expect(s3.rng).toEqual(s.rng);
   });
 });
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;

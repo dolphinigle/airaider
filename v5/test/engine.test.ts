@@ -28,12 +28,12 @@ function walk(seed: number, weeks: number, visit: (s: GameState) => void): GameS
 }
 
 describe('new game (loop.md "The opening")', () => {
-  it('starts on the board with 3 mercs, 2 fighters, the starting buildings and a 3-quest board', () => {
+  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a 3-quest board', () => {
     const s = newGame({ seed: 7 });
     expect(s.phase).toBe('plan');
     expect(s.screen.name).toBe('board');
     expect(s.roster.mercs).toHaveLength(3);
-    expect(s.roster.mercs.filter(m => m.battle.length > 0)).toHaveLength(2);
+    expect(s.roster.mercs[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter is the one sure to fight
     expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'War Room', 'Work Yard']);
     expect(s.base.research).toContain('Library');
     expect(s.base.buildings.Library).toBeUndefined();

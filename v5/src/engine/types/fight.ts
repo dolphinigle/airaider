@@ -8,7 +8,8 @@ import type { AbilityMod } from './roster';
 export interface FightAbility {
   id: string;              // AbilityDef id
   name: string;
-  skill: string;           // its battle skill (for skill XP)
+  skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331, never trained by fights)
+  weak?: boolean;          // D-0331: a weak ability (half budget, no mods)
   level: number;           // the skill's effective level (trained + gear decimals, after the Morale cap) (D-0304)
   baseDps: number;         // base damage a second per 100%/s at that level (balance.md mercDps; combat.md Open details "Base damage"),
                            // × the merc's damage multiplier (STR, Tall/Short); the hit = %/s × cooldown × baseDps (D-0306)
@@ -27,7 +28,7 @@ export interface FightMerc {
   dodge: number;           // 0..1 from passives, mods, traits (base 0)
   damageTaken: number;     // multiplier from passives and mods (1 = none)
   crit: number;            // crit chance
-  abilities: FightAbility[]; // 0–2; none = stands idle (D-0293)
+  abilities: FightAbility[]; // exactly 2 in play (D-0331: weak abilities fill the battle skills' gaps); none = stands idle
 }
 
 export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean }

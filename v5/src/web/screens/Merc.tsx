@@ -1,14 +1,14 @@
 // Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (the fixed set's
 // sheet for its race, gender and top skill, D-0327); name, star, level, backstory; XP and the Level up click gated by Morale;
 // HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
-// sheet); work skills (common or specific, star, level, cap, attribute, gear); traits by kind; injuries; gear and locker
+// sheet) and weak abilities (D-0331: base skill, its level, half power); work skills (common or specific, star, level, cap, attribute, gear); traits by kind; injuries; gear and locker
 // (wear, scrap, forge a material); room and relic; Dismiss. Captives use the same card (Terror for Morale).
 
 import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, SKILL_ATTR, TRAIT_ATTRS, isWorkSkill, type SkillName } from '../../engine/data';
 import {
-  P, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+  P, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, skillLevel, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
@@ -88,9 +88,9 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
           })}</div>
 
-          {(!m.captive || m.battle.length > 0) && <>
+          {(!m.captive || m.battle.length + m.weak.length > 0) && <>
             <h3>Battle</h3>
-            {m.battle.length ? m.battle.map(b => {
+            {m.battle.map(b => {
               const v = m.skills[b.skill], ab = fm?.abilities.find(x => x.id === b.ability), def = ABILITIES[b.ability];
               return (
                 <div key={b.skill} className="bsk">
@@ -100,7 +100,18 @@ export function MercCard({ s, cs, send }: ScreenProps) {
                   {b.mods.length > 0 && <div className="row">{b.mods.map((x, i) => <span key={i} className="chip gold">{modLabel(x)}</span>)}</div>}
                 </div>
               );
-            }) : <p className="note">No battle skill: stands idle in a fight, goes for checks.</p>}
+            })}
+            {m.weak.map(w => { // D-0331: a weak ability, half power, on a non-battle skill (its level, no mods)
+              const v = m.skills[w.base], ab = fm?.abilities.find(x => x.weak && x.skill === w.base), def = ABILITIES[w.ability];
+              return (
+                <div key={`weak:${w.base}`} className="bsk">
+                  <div className="row spread"><span><b>{SKILL_ICON[w.base] ?? '•'} {w.base}</b> {v && <Stars n={v.star} />} <span className="chip" title="A weak ability (D-0331): half the power of a battle skill's, based on this skill and its level">weak · half power</span></span><span className="mono">Lv {r1(skillLevel(m, w.base))}</span></div>
+                  <div><b>{w.name}</b>{def ? <span className="note"> · {def.name !== w.name ? `${def.name}: ` : ''}{def.effect}</span> : null}</div>
+                  {ab && <div className="note small">hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
+                </div>
+              );
+            })}
+            {!m.battle.length && !m.weak.length && <p className="note">No ability: stands idle in a fight, goes for checks.</p>}
           </>}
 
           <h3>Skills</h3>

@@ -1,14 +1,15 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { choices, newGame, P, step, upgradeSave } from '../src/engine';
 import {
   artKey, attr, canLevelUp, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
-  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue,
+  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
 } from '../src/engine/roster';
+import { fightMerc } from '../src/engine/fight';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName,
+  ABILITIES, BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Run } from '../src/engine/types';
 
@@ -144,7 +145,7 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect((v!.star * 2) % 1).toBe(0);
     }
   });
-  it('M10: 0, 1 or 2 battle skills, each with a locked ability from its pool; starters include exactly 2 fighters', () => {
+  it('M10: 0, 1 or 2 battle skills, each with a locked ability from its pool; the first starter always fights', () => {
     const counts = [0, 0, 0];
     for (const m of ms) {
       counts[m.battle.length]!++;
@@ -153,7 +154,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     }
     expect(counts[0]).toBeGreaterThan(counts[1]!); // 50 / 10 / 40
     expect(counts[2]).toBeGreaterThan(counts[1]!);
-    for (let seed = 1; seed <= 20; seed++) expect(starters(game(seed)).filter(m => m.battle.length > 0)).toHaveLength(2);
+    for (let seed = 1; seed <= 20; seed++) expect(starters(game(seed))[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter
   });
   it('ability mods: at most 5, at most one conversion, never to the ability\'s own type', () => {
     for (const m of ms) for (const b of m.battle) {
@@ -613,3 +614,66 @@ describe('mercs.md checklist: art (D-0327)', () => {
   });
 });
 
+
+describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () => {
+  it('every merc, captive and starter has exactly 2 abilities; its weak ones differ, come from their deal of three, and sit on its top non-battle skills', () => {
+    for (const m of [...many(200), ...many(60, 1, true), ...starters(game(3)), ...game(4).roster.mercs]) {
+      expect(m.battle.length + m.weak.length, m.id).toBe(P.roster.abilities);
+      expect(new Set(m.weak.map(w => w.ability)).size).toBe(m.weak.length);
+      const bases = weakBases(m, m.weak.length);
+      for (const [i, w] of m.weak.entries()) {
+        expect(isWorkSkill(w.base)).toBe(true);
+        expect(w.base).toBe(bases[i]);
+        expect(w.deal).toHaveLength(3);
+        expect(w.deal).toContain(w.ability);
+        expect(w.name).toBe(ABILITIES[w.ability]!.name); // AI off: the generic name stands
+      }
+      // no non-battle skill outranks a base by star
+      const top = Math.max(...Object.entries(m.skills).filter(([k]) => isWorkSkill(k)).map(([, v]) => v!.star));
+      if (m.weak[0]) expect(m.skills[m.weak[0].base]!.star).toBe(top);
+    }
+  });
+  it('bases: highest star first, then the higher trained level, then the skill list\'s order', () => {
+    const m = many(1)[0]!;
+    m.skills = { Nature: { star: 1, level: 1, xp: 0 }, Athletics: { star: 1, level: 3, xp: 0 }, Mining: { star: 1, level: 1, xp: 0 }, Lore: { star: 2.5, level: 1, xp: 0 }, Polearm: { star: 5, level: 9, xp: 0 } };
+    expect(weakBases(m, 2)).toEqual(['Lore', 'Athletics']);
+    m.skills.Athletics!.level = 1;
+    expect(weakBases(m, 2)).toEqual(['Lore', 'Nature']);
+  });
+  it('a weak ability fights at its base skill\'s effective level (gear decimals in), and a fight trains only the battle skills', () => {
+    const s = game(6), m = s.roster.mercs.find(x => x.weak.length)!, w = m.weak[0]!;
+    m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;
+    const at = (): number => fightMerc(s, m, maxHp(m)).abilities.find(a => a.weak && a.skill === w.base)!.level;
+    expect(at()).toBe(skillLevel(m, w.base));
+    expect(at()).toBe(4);
+    const kit = { id: 'gk', name: 'kit', star: 2, level: 10, mods: [{ skill: w.base, star: 2 }], forged: true, owner: m.id, flavor: '' };
+    m.gear = { worn: 'gk', locker: [kit] };
+    expect(at()).toBeCloseTo(4 + 2 * P.gear.modPerStar, 6);
+  });
+  it('a new game\'s first merc is a 4★ fighter; the other two are 1★ and roll their battle count like any recruit', () => {
+    const others: number[] = [];
+    for (let seed = 1; seed <= 40; seed++) {
+      const [a, b, c] = game(seed).roster.mercs;
+      expect(a!.star).toBe(P.start.founderStar);
+      expect(a!.battle.length).toBeGreaterThan(0);
+      expect([b!.star, c!.star]).toEqual([P.start.starterStar, P.start.starterStar]);
+      others.push(b!.battle.length, c!.battle.length);
+    }
+    expect(others).toContain(0);
+    expect(others).toContain(2);
+  });
+  it('an older save gets its weak abilities on load (the engine\'s pick, no draw from the game\'s rng); a current save is left as it is', () => {
+    const s = game(8);
+    expect(upgradeSave(s)).toBe(s);
+    const old = JSON.parse(JSON.stringify(s)) as GameState;
+    for (const m of old.roster.mercs) delete (m as Partial<Merc>).weak;
+    const up = upgradeSave(old);
+    expect(up.rng).toEqual(s.rng);
+    for (const m of up.roster.mercs) {
+      expect(m.battle.length + m.weak.length).toBe(2);
+      expect(m.weak.map(w => w.base)).toEqual(weakBases(m, m.weak.length));
+    }
+    expect(upgradeSave(old).roster.mercs.map(m => m.weak)).toEqual(up.roster.mercs.map(m => m.weak)); // the same fill every load
+    expect(choices(up).length).toBeGreaterThan(0);
+  });
+});

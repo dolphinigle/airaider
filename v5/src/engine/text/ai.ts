@@ -17,10 +17,10 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BattleSkillState, BuildingState, Command, GameEvent, GameState, Gear, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Gear, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, hash, hashPick } from '../util';
-import { canLevelUp, handStars, rollBattleSkill } from '../roster';
+import { canLevelUp, handStars, rebaseWeak, rollBattleSkill } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
 import { questPlace, ticketPrefix } from './index';
 
@@ -147,6 +147,21 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): vo
     deal: b.deal.abilities.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
     offer: b.deal.offer.map(modLabel), take: b.deal.take,
     fallback: { ability: ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
+  });
+}
+
+/**
+ * D-0331: one call per weak ability, beside the battle skills' (the same call, no mods): `skill` is its base skill, and the
+ * model picks one of the three dealt and names it from that skill.
+ */
+export function weakRequest(s: GameState, m: Merc, w: WeakAbilityState): void {
+  if (!w.deal) return;
+  const bg = m.traits.find(t => t.kind === 'background'), ex = (bg?.skin ?? bg?.name ?? '').toLowerCase();
+  put(s, {
+    id: `abilities:${m.id}:${w.base}`, kind: 'abilities', ref: m.id, week: s.week, skill: w.base, weak: true, name: m.name, skin: '',
+    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(ex) ? 'an' : 'a'} ${ex}. ${m.backstory}`,
+    deal: w.deal.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
+    offer: [], take: 0, fallback: { ability: ABILITIES[w.ability]?.name ?? w.ability, mods: [], name: w.name },
   });
 }
 
@@ -435,6 +450,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   for (const b of m.battle) if (skins[b.skill]) b.skin = skins[b.skill]!;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);
   if (open) for (const b of m.battle) abilitiesRequest(s, m, b); // D-0293: then one call per battle skill, now that its skill and name stand
+  if (open) for (const w of m.weak) weakRequest(s, m, w);        // D-0331: and one per weak ability, on its base skill as it now stands
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
@@ -450,18 +466,32 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
   m.battle = battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!));
   d.picked = { work: [...work], battle: [...battle] };
+  rebaseWeak(m); // D-0331: the weak abilities sit on the top non-battle skills the picks leave
 }
 
 function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  if (req.weak) return applyWeak(s, req, ok, ev);
   const m = anyUnit(s, req.ref), b = m?.battle.find(x => x.skill === req.skill);
   if (!m || !b?.deal) return;
   const open = picksOpen(s, m), deal = b.deal;
   const chosen = deal.abilities.find(id => ABILITIES[id]?.name === ok.ability);
   if (open && chosen) { b.ability = chosen; b.name = ABILITIES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
-  const others = m.battle.filter(x => x !== b).map(x => x.name.toLowerCase());
+  const others = [...m.battle.filter(x => x !== b), ...m.weak].map(x => x.name.toLowerCase());
   if (typeof ok.name === 'string' && chosen === b.ability && !others.includes(ok.name.toLowerCase())) b.name = ok.name; // the name fits the pick
   say(ev, `${m.name}'s ${b.skin ?? b.skill}: ${b.name} (${ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}).`);
+}
+
+/** D-0331: a weak ability's pick (never one the merc's other weak ability holds) and its name from the base skill. */
+function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const m = anyUnit(s, req.ref), w = m?.weak.find(x => x.base === req.skill);
+  if (!m || !w?.deal) return;
+  const others = [...m.battle, ...m.weak.filter(x => x !== w)];
+  const chosen = w.deal.find(id => ABILITIES[id]?.name === ok.ability);
+  if (picksOpen(s, m) && chosen && !m.weak.some(x => x !== w && x.ability === chosen)) { w.ability = chosen; w.name = ABILITIES[chosen]!.name; }
+  const nm = typeof ok.name === 'string' ? ok.name : null;
+  if (nm && chosen === w.ability && !others.some(x => x.name.toLowerCase() === nm.toLowerCase())) w.name = nm;
+  say(ev, `${m.name}'s ${w.base}: ${w.name} (${ABILITIES[w.ability]?.name ?? w.ability}, weak).`);
 }
 
 function applyRelic(s: GameState, req: Req<'relic'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
@@ -514,7 +544,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
     case 'run': return s.quest.run?.quest.id === r.ref;
     case 'recruit': return !!anyUnit(s, r.ref);
-    case 'abilities': return !!anyUnit(s, r.ref)?.battle.some(b => b.skill === r.skill);
+    case 'abilities': { const u = anyUnit(s, r.ref); return r.weak ? !!u?.weak.some(w => w.base === r.skill) : !!u?.battle.some(b => b.skill === r.skill); }
     case 'relic': return s.roster.relics.some(x => x.id === r.ref);
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
     case 'forge': return allUnits(s).some(u => u.gear.locker.some(g => g.id === r.ref));

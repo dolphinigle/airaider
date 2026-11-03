@@ -5,8 +5,8 @@
 import { useState } from 'react';
 import type { GameState, Merc } from '../../engine/types';
 import { isWorkSkill } from '../../engine/data';
-import { maxHp, power, trainedLevel, xpToNext } from '../../engine/index';
-import { findChoice, r1 } from '../look';
+import { maxHp, power, skillLevel, trainedLevel, xpToNext } from '../../engine/index';
+import { SKILL_ICON, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
@@ -31,7 +31,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <td className="num">{m.captive ? '–' : power(s, m)}</td>
       <td className="num">{m.hp}/{maxHp(m)}</td>
       <td className="num">{r1(m.morale)} <span className="note small">Lv {m.moraleLevel}</span></td>
-      <td>{m.battle.length ? m.battle.map(b => <SkillChip key={b.skill} skill={b.skill} star={m.skills[b.skill]?.star} level={trainedLevel(m, b.skill)} />) : <span className="note">–</span>}</td>
+      <td>{m.battle.map(b => <SkillChip key={b.skill} skill={b.skill} star={m.skills[b.skill]?.star} level={trainedLevel(m, b.skill)} />)}{m.weak.map(w => <span key={`weak:${w.base}`} className="skc" title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}>{SKILL_ICON[w.base] ?? '•'} {w.name} <span className="note small">weak · {w.base} {Math.floor(skillLevel(m, w.base))}</span></span>)}</td>
       <td><div className="skrow">{bestWork(m).map(k => <SkillChip key={k} skill={k} star={m.skills[k as keyof typeof m.skills]?.star} level={trainedLevel(m, k as Parameters<typeof trainedLevel>[1])} />)}</div></td>
       <td className="note">{jobText(s, m.id)}</td>
       <td>{m.injuries.length ? <span className="chip warn" title={m.injuries.map(i => i.name).join(', ')}>✚ {m.injuries.length}/3</span> : null}</td>

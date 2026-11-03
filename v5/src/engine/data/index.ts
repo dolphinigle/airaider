@@ -4,7 +4,7 @@
 import ledgerJson from './ledger.json';
 import abilitiesJson from './abilities.json';
 import researchJson from './research.json';
-import { isWorkSkill, isBattleSkill, type SkillName } from './content';
+import { WEAK_ABILITY_TABLE, isWorkSkill, isBattleSkill, type SkillName } from './content';
 
 export * from './content';
 
@@ -59,7 +59,15 @@ export interface AbilityDef {
 }
 export interface SkillAbilities { id: string; skill: string; damageType: string; passive: string; abilities: AbilityDef[] }
 export const ABILITY_DATA = abilitiesJson as unknown as { damageTypes: string[]; shapeMods: { shape: string; mod: string }[]; skills: SkillAbilities[] };
-export const ABILITIES: Record<string, AbilityDef> = Object.fromEntries(ABILITY_DATA.skills.flatMap(s => s.abilities.map(a => [a.id, a])));
+/** D-0331: the five weak abilities as AbilityDefs (content.ts WEAK_ABILITY_TABLE), ids `weak/<slug>`, worth 50%/s. */
+export const WEAK_ABILITIES: AbilityDef[] = WEAK_ABILITY_TABLE.map(w => ({
+  id: `weak/${w.slug}`, name: w.name, effect: w.effect, cooldown: w.cooldown, worth: 50, pctPerSec: w.pctPerSec, pctPerUse: Math.round(w.pctPerSec * w.cooldown),
+  shapes: [...w.shapes], answeredBy: [...new Set(ABILITY_DATA.shapeMods.filter(x => (w.shapes as readonly string[]).includes(x.shape)).map(x => x.mod))], tags: [...w.tags],
+}));
+export const WEAK_IDS: string[] = WEAK_ABILITIES.map(a => a.id);
+export const isWeakAbility = (id: string): boolean => id.startsWith('weak/');
+/** Every ability by id: the 44 ported battle-skill abilities and the five weak ones (D-0331). */
+export const ABILITIES: Record<string, AbilityDef> = Object.fromEntries([...ABILITY_DATA.skills.flatMap(s => s.abilities), ...WEAK_ABILITIES].map(a => [a.id, a]));
 export const SKILL_ABILITIES: Record<string, SkillAbilities> = Object.fromEntries(ABILITY_DATA.skills.map(s => [s.skill, s]));
 
 // ------------------------------------------------------------ research.json (docs/research-mock.html)

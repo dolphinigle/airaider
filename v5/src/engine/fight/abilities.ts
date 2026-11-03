@@ -1,4 +1,4 @@
-// engine/fight/abilities: the 44 battle abilities as structured specs, hand-mapped from each ability's effect text in
+// engine/fight/abilities: the 44 battle abilities and D-0331's five weak ones as structured specs, hand-mapped from each ability's effect text in
 // docs/battle-abilities.html (ported to data/abilities.json; D-0296, D-0306). The %/s and the cooldown are read from the data;
 // this table adds what the free text says: the shape, the splash share, the hit count, sure hits, tokens and passives.
 // test/fight.test.ts checks every data ability has a spec here, that the spec agrees with its effect text, and the price.
@@ -93,6 +93,12 @@ export const SPECS: Record<string, AbilitySpec> = {
   'animal-companion/empowering-attack': tok('strength', 'ally'),    // 85%/s; Strength on an ally
   'animal-companion/weakening-attack': tok('weak', 'hit'),          // 85%/s; Weak on the foe
   'animal-companion/random-hits': randomHits(3),                    // 125%/s, split into 3 hits
+  // D-0331: the five weak abilities (Physical, no mods, 50%/s on this table)
+  'weak/quick-strike': single,                                      // 50%/s (2 s: a 100% hit)
+  'weak/heavy-strike': single,                                      // 50%/s (8 s: a 400% hit)
+  'weak/random-hits': randomHits(2),                                // 62.5%/s, split into 2 hits (×0.8 random)
+  'weak/two-foe-attack': { shape: 'two' },                          // 33.3%/s to the front two foes (×1.5)
+  'weak/weakening-strike': tok('weak', 'hit'),                      // 35%/s; Weak on the foe (+15)
 };
 
 export const specOf = (id: string): AbilitySpec => SPECS[id] ?? single;

@@ -118,6 +118,20 @@ export type BattleMod = (typeof BATTLE_MODS)[number];
 export const ABILITY_MODS = ['Potent', 'Leech', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;
 export type AbilityModName = (typeof ABILITY_MODS)[number];
 
+/**
+ * D-0331: the five weak abilities (generic names; the AI skins them), each at half budget (50%/s on D-0306's table), all
+ * Physical, no mods. A merc with fewer than two battle-skill abilities takes one per missing slot, based on a non-battle
+ * skill. Effect text in abilities.json's wording (the AI reads it in plain words; fight/abilities.ts holds each one's shape).
+ * Ids: `weak/<slug>` in data/index.ts's ABILITIES.
+ */
+export const WEAK_ABILITY_TABLE = [
+  { slug: 'quick-strike', name: 'Quick Strike', cooldown: 2, pctPerSec: 50, effect: '50%/s to the target', shapes: ['Fast'], tags: [] },
+  { slug: 'heavy-strike', name: 'Heavy Strike', cooldown: 8, pctPerSec: 50, effect: '50%/s to the target', shapes: ['Slow'], tags: [] },
+  { slug: 'random-hits', name: 'Random Hits', cooldown: 4, pctPerSec: 62.5, effect: '62.5%/s, split into 2 hits, each at a random foe', shapes: ['Random'], tags: [] },
+  { slug: 'two-foe-attack', name: 'Two-Foe Attack', cooldown: 6, pctPerSec: 100 / 3, effect: '33.3%/s to the front foe and the one behind it', shapes: ['Area'], tags: [] },
+  { slug: 'weakening-strike', name: 'Weakening Strike', cooldown: 4, pctPerSec: 35, effect: '35%/s; Weak on the foe', shapes: [], tags: ['Weak'] },
+] as const;
+
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
 export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment'] as const;

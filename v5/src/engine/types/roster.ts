@@ -1,7 +1,7 @@
 // The roster's state: mercs and captives (one shape), Unknowns (tickets), revealed Strangers waiting, relics and identified
 // materials. Rules: docs/design/mercs.md; tickets and gear: quests.md.
 
-import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicType, SkillName, TraitKind } from '../data/content';
+import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
 
 /** 1–5 in half steps (D-0298). */
@@ -32,6 +32,18 @@ export interface BattleSkillState {
   deal?: { abilities: string[]; offer: AbilityMod[]; take: number }; // D-0293, D-0294: the three abilities dealt, the mod offer and how many to take
 }
 
+/**
+ * D-0331: a weak ability, filling a merc's missing battle-skill ability (every merc has exactly two abilities). A generic one
+ * of five (data WEAK_ABILITIES), half budget, Physical, no mods, based on a non-battle skill: it fights at that skill's level
+ * (trained + gear decimals, no attribute factor). The base skill trains only through its own use, never in fights.
+ */
+export interface WeakAbilityState {
+  base: WorkSkill;         // the non-battle skill it is based on and scales with (slot 1: the highest star, slot 2: the next)
+  ability: string;         // AbilityDef id ('weak/quick-strike')
+  name: string;            // the shown name (generic; the AI renames it from the base skill)
+  deal?: string[];         // the three weak abilities dealt for this slot (the AI picks one)
+}
+
 /** A material (identified, unforged) or a forged kit (D-0304). Bonus per mod = star × P.gear.modPerStar. */
 export interface Gear {
   id: string;
@@ -56,6 +68,7 @@ export interface Merc {
   attrs: Record<Attr, number>; // as rolled, 5–15 (D-0298); traits and injuries shift them when read
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
   battle: BattleSkillState[]; // 0–2 (D-0293)
+  weak: WeakAbilityState[];  // D-0331: 2 − battle.length weak abilities, so every merc has exactly two abilities
   traits: Trait[];         // race, gender, background, body, mark, personality, mood (injuries live in `injuries`)
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
   gear: { worn: string | null; locker: Gear[] }; // one kit worn, a locker of 4 (D-0304)

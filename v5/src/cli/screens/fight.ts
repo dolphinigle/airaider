@@ -21,10 +21,10 @@ export function combatSheet(s: GameState, m: Merc): string[] {
   if (m.captive) return [];
   const fm = fightMerc(s, m, maxHp(m));
   const out = [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · dodge ${pct(fm.dodge)} · damage taken ${pct(fm.damageTaken)} · crit ${pct(fm.crit)}`];
-  if (!fm.abilities.length) out.push('  no battle skill: stands idle in a fight (takes hits in front)');
+  if (!fm.abilities.length) out.push('  no ability: stands idle in a fight (takes hits in front)');
   for (const a of fm.abilities) {
     const mods = a.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ');
-    out.push(`  ${a.name} (${a.skill} Lv ${r1(a.level)}, ${a.damageType}): hit ${Math.round(a.hit)} every ${r1(a.cooldown)}s · worth ${r1(worthOf(a.id))}%/s${mods ? ` · mods: ${mods}` : ''}`);
+    out.push(`  ${a.name} (${a.weak ? 'weak, half power, on ' : ''}${a.skill} Lv ${r1(a.level)}, ${a.damageType}): hit ${Math.round(a.hit)} every ${r1(a.cooldown)}s · worth ${r1(worthOf(a.id))}%/s${mods ? ` · mods: ${mods}` : ''}`);
   }
   return out;
 }

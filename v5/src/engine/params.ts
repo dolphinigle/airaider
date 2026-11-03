@@ -10,8 +10,8 @@ export const P = {
     gold: 60,                // balance.md: the Library (25 g) in week 1 + about 4 weeks of wages (3 Lv 1 mercs at 2 g)
     stock: { wood: 6 } as Record<string, number>, // balance.md: 6 WP of wood (the Library costs 2)
     starters: 3,             // D-0298: 3 starter mercs
-    starterFighters: 2,      // D-0298: of whom 2 have a battle skill
     starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
+    founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill (1 or 2)
     starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter)
     buildings: ['Dormitory', 'Farm', 'Work Yard', 'War Room', 'Inn'], // D-0307: built at tier 1
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
@@ -155,7 +155,8 @@ export const P = {
     relicQualityCount: [40, 40, 20], // mercs.md Open details sketch: 1 / 2 / 3
     relicMatch: 1,           // mercs.md Open details: Type and subtype match each +1 score
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
-    abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked
+    abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked (D-0331: three weak ones per weak slot)
+    abilities: 2,            // D-0331: every merc has exactly two abilities; weak abilities fill what its battle skills leave
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     relicNoSubtype: 0.2,     // sketch: with the AI off, a relic of a Type with subtypes has none this often (the AI may pick none)

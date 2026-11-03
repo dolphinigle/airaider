@@ -28,9 +28,13 @@ describe('ui-ai.md checklist 4: the top bar', () => {
 
 describe('ui-ai.md checklist 7: the Job board', () => {
   it('each Job\'s assign menu is sorted by the level the unit works at (D-0325: attribute counted), with no stars', () => {
-    let s = play(5, 4);
-    if (s.screen.name !== 'base') s = step(s, choices(s).find(c => c.id === 'skip' || c.id === 'base')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'jobs')!.cmd).state;
+    // the first early week whose Job board has a free slot to fill (a seed's roster may fill every slot some weeks)
+    const jobsAt = (weeks: number): GameState => {
+      let x = play(5, weeks);
+      if (x.screen.name !== 'base') x = step(x, choices(x).find(c => c.id === 'skip' || c.id === 'base')!.cmd).state;
+      return step(x, choices(x).find(c => c.id === 'jobs')!.cmd).state;
+    };
+    const s = [4, 3, 5, 2].map(jobsAt).find(x => choices(x).some(c => c.cmd.t === 'assign')) ?? jobsAt(4);
     const assign = choices(s).filter(c => c.cmd.t === 'assign');
     expect(assign.length).toBeGreaterThan(0);
     const groups = new Map<string, number[]>();

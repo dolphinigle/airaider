@@ -1,7 +1,7 @@
 ---
 id: D-0331
 title: One 4★ starter; every merc has exactly two battle skills, weak generic ones filling the gaps
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0298 (starter stars; 0/1/2 battle skills) and D-0293/D-0308 (a merc with no battle skill stands idle)
@@ -21,30 +21,34 @@ findings.md: v3/v4 fixed dead turns "by squads of 3 … not by a fallback attack
 ### 1. One 4★ starter (the player's character)
 - One of the 3 starters is a 4★ merc; the other two stay 1★. It is rolled like a recruit at 4★, so its skill stars and mod counts tilt up.
 - It is one of the two fighters and stands first in the roster.
-- Everything else about the starters stays as it is (Lv 1, exactly 2 with a real battle skill).
+- **Only the 4★ is sure to have a real battle skill.** The other two roll their battle count like any recruit. The designer (2026-11-03): "with this combat change you can drop the requirement that two has battle skills at start. only guarnatee one." … "or rather the 4* is guaratneed". The 4★ rolls 1 or 2 real battle skills, as a fighter starter does now. This replaces D-0298's "2 of the 3 starters can fight".
+- Everything else about the starters stays as it is (Lv 1).
 
-### 2. Weak battle skills fill every merc to two
-- **Every merc has exactly 2 battle skills.** The real roll (0/1/2 at 50/10/40%) stays. Each empty slot gets a **weak battle skill**.
-- **Budget: half, 50%/s** (Claude's pick over 2/3). The order stays clear:
-  - a non-fighter does 2 × 50 = 100%/s, the same as one real ability;
-  - a one-skill fighter does 150%/s;
-  - a full fighter does 200%/s.
+### 2. Weak abilities fill every merc to two
+The designer's rulings on the first draft (2026-11-03): "one skill fighter should GET an ability too, one of the weak abilities. (2) the weak abilities should be named by ai so their names above should be generic. (3) half is good. they are "based" on the strongest star skill (and second setrongest). for example, miner is based on the miner skill and scales based on that. small fast hit, one big hit, two hits on random foes are all good. the other twos hould be: one cleave, and one debuff with weaker."
 
-  At 2/3, a non-fighter (133) would outdo what a one-skill fighter does today (100).
-- **Weak skills are unstarred (1★) and roll no mods.** A 1★ skill's soft cap is level 5, so they fall further behind as the merc levels. They gain XP in fights like any battle skill, and they never become a merc's top skill.
-- **Proposed to the AI as before:**
-  - the reveal deal holds 2 more weak skills than the empty slots need (4 of the 5 for a non-fighter, 3 for a one-skill fighter);
-  - the AI picks, and it skins and renames them like any ability;
+- **Every merc has exactly 2 abilities.** The real battle-skill roll (0/1/2 at 50/10/40%) stays, and each missing ability is a **weak ability**:
+  - a one-skill fighter gets 1 weak ability;
+  - a merc with no battle skill gets 2.
+- **Budget: half, 50%/s** (designer: "half is good").
+- **Each weak ability is based on a non-battle skill and scales with it:**
+  - the first weak ability takes the merc's highest-star non-battle skill, and the second takes the next highest (designer: "miner is based on the miner skill and scales based on that");
+  - ties go to the higher trained level, then to ALL_SKILLS order (Claude).
+  - **Its level** is that skill's effective level, trained plus gear decimals, like a battle skill's. The skill's attribute factor is left out, because STR, DEX and CON already act in the fight (Claude).
+  - **Training:** the base skill keeps training only through its own use (work and checks). Fights train real battle skills only (Claude).
+- **Generic names; the AI skins them, as before:**
+  - the engine deals three of the five for each weak slot, and the AI picks and names it for the merc and the base skill (a miner's Quick Strike might read "Pick Jab");
+  - a merc's two weak abilities are different;
   - with the AI off, the engine picks at random.
-- **Each weak skill has one ability.** Prices follow combat.md's budget table. All are Physical.
+- **No mods. All five are Physical** (Claude).
 
-| Weak skill | Ability | Cooldown | Effect | Worth |
-|---|---|---|---|---|
-| Brawling | Quick Strike | 2s | 100% hit | 50%/s |
-| Cudgel | Heavy Strike | 8s | 400% hit | 50%/s |
-| Rock Throwing | Random Hits ×2 | 4s | 2 × 125% at random foes (×0.8) | 50%/s |
-| Dirty Fighting | Weakening Quick Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
-| Bracing | Guarding Strike | 5s | 200% hit; passive −10% damage taken | 40 + 10 = 50%/s |
+| Ability (generic) | Cooldown | Effect | Worth |
+|---|---|---|---|
+| Quick Strike | 2s | 100% hit | 50%/s |
+| Heavy Strike | 8s | 400% hit | 50%/s |
+| Random Hits ×2 | 4s | 2 × 125% at random foes (×0.8) | 50%/s |
+| Two-Foe Attack (cleave) | 6s | 200% to each of the first two foes (1.5×) | 50%/s |
+| Weakening Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
 
 ## Consequences
 
@@ -54,6 +58,6 @@ findings.md: v3/v4 fixed dead turns "by squads of 3 … not by a fallback attack
   - the starter rule adds the 4★.
 - **Squads:**
   - every merc in a squad adds damage, so check-only picks cost less;
-  - Bracing gives a non-fighter a reason to stand in front.
+  - work skills gain a fight payoff: a 5★ Miner hits harder than a 1★ one.
 - **Old saves:** fill the empty slots on load (engine pick).
 - **Balance:** a bench re-run is needed. The 4★ starter and the extra damage both make the opening easier, and the quest odds shift.

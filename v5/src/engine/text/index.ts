@@ -6,7 +6,7 @@ import type { GameState, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
 
 export {
-  abilitiesRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
+  abilitiesRequest, weakRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
   questDeal, questRequest, recruitRequest, reportRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';

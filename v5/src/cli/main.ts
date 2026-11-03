@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, newGame, step } from '../engine/index';
+import { P, choices, newGame, step, upgradeSave } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick } from './policy';
 import { applySets, bench } from './bench';
@@ -42,7 +42,7 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
 
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
-  return JSON.parse(readFileSync(path, 'utf8')) as GameState;
+  return upgradeSave(JSON.parse(readFileSync(path, 'utf8')) as GameState); // D-0331: an older save gets its weak abilities
 };
 const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
 

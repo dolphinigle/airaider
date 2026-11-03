@@ -3,7 +3,7 @@
 
 import { useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameState } from '../engine/types';
-import { topBar } from '../engine/index';
+import { topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { SAVE, load, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -54,7 +54,7 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
     try {
       const g = JSON.parse(t) as GameState;
       if (g?.v !== 5 || !g.roster || !g.quest) throw new Error('not a save');
-      ok(g);
+      ok(upgradeSave(g)); // D-0331: an older save gets its weak abilities
     } catch { bad('That file is not an airaider v5 save.'); }
   });
 }
@@ -108,7 +108,7 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         <h1 className="title">airaider</h1>
         <div className="subtitle">prototype v5 · a mercenary company, week by week</div>
         {saved?.v === 5 && (
-          <button type="button" className="btn go huge" onClick={() => onResume(saved)}>
+          <button type="button" className="btn go huge" onClick={() => onResume(upgradeSave(saved))}>
             Continue
             <small>Week {saved.week} · {saved.roster.mercs.length} mercs · {saved.gold} gold · seed {saved.seed}</small>
           </button>

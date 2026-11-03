@@ -44,10 +44,13 @@ export interface RecruitReq extends ReqBase {
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
 }
 
-/** One battle skill's ability (D-0293, D-0294): pick one of three, its mods from the offer, and name it. */
+/**
+ * One battle skill's ability (D-0293, D-0294): pick one of three, its mods from the offer, and name it. A weak ability
+ * (D-0331, `weak` true): `skill` is its base (non-battle) skill, no mods; the model picks and names it from that skill.
+ */
 export interface AbilitiesReq extends ReqBase {
   kind: 'abilities';
-  skill: string; who: string; name: string;
+  skill: string; who: string; name: string; weak?: boolean;
   deal: { name: string; text: string }[];       // the three abilities, effects in words
   offer: string[]; take: number;                 // mods: take `take` of the offer (at most one "to X")
   skin: string;                                  // the weapon, school or beast as the card shows it (E-0040: names came from nowhere)

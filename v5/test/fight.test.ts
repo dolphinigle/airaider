@@ -3,7 +3,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { estimateFight, estimateQuest, fightMerc, makeFoes, power, runFight, SPECS, worthOf } from '../src/engine/fight';
 import { maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
-import { ABILITIES, ABILITY_DATA, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, type BattleMod, type DamageType } from '../src/engine/data';
+import { ABILITIES, ABILITY_DATA, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, WEAK_IDS, type BattleMod, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
 import type { FightEvent, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
@@ -34,6 +34,7 @@ const near = (a: number, b: number, eps = 0.06): boolean => Math.abs(a - b) <= e
 /** A game merc with given abilities at a level (skills trained to it, Morale allowing it). */
 function gameMerc(s: GameState, abilities: string[], level = 1): Merc {
   const m = newMerc(s, { battle: 0, level });
+  m.weak = []; // D-0331: only the abilities asked for
   m.battle = abilities.map(a => {
     const skill = ABILITY_DATA.skills.find(sk => sk.abilities.some(x => x.id === a))!.skill as Merc['battle'][number]['skill'];
     m.skills[skill] = { star: 2, level, xp: 0 };
@@ -152,9 +153,9 @@ describe('combat.md checklist: hits, levels and the budget', () => {
   });
 
   it('C9: every ported ability has a spec that matches its effect text, and sits at 85–115%/s on D-0306\'s table', () => {
-    const ids = Object.keys(ABILITIES);
+    const ids = ABILITY_DATA.skills.flatMap(sk => sk.abilities.map(a => a.id));
     expect(ids.length).toBe(44);
-    expect(new Set(Object.keys(SPECS))).toEqual(new Set(ids));
+    expect(new Set(Object.keys(SPECS))).toEqual(new Set(Object.keys(ABILITIES)));
     const [lo, hi] = P.fight.price.budget as [number, number];
     for (const id of ids) {
       const def = ABILITIES[id]!, spec = SPECS[id]!, text = def.effect;
@@ -176,6 +177,38 @@ describe('combat.md checklist: hits, levels and the budget', () => {
       expect(tk === 'noHeal', id).toBe(/can't heal/.test(text));
       expect(!!spec.passive, id).toBe(/Passive/.test(text));
     }
+  });
+
+  it('C9 (D-0331): the five weak abilities sit at 50%/s, match their effect text, and fight Physical with no mods at the base skill\'s level', () => {
+    expect(WEAK_IDS).toHaveLength(5);
+    for (const id of WEAK_IDS) {
+      const def = ABILITIES[id]!, spec = SPECS[id]!, text = def.effect;
+      expect(worthOf(id), id).toBeCloseTo(50, 6);
+      expect(spec.shape === 'random', id).toBe(/random foe/.test(text));
+      expect(spec.shape === 'two', id).toBe(/one behind it/.test(text));
+      if (spec.hits) expect(text, id).toMatch(new RegExp(`split into ${spec.hits} hits`));
+      expect(spec.token?.kind === 'weak', id).toBe(/Weak on/.test(text));
+      expect(!!spec.sure || !!spec.passive, id).toBe(false);
+    }
+    // the decision's table, per use: Quick 100% every 2 s, Heavy 400% every 8 s, Random 2 × 125% every 4 s, Two-Foe 200% each every 6 s, Weakening 140% every 4 s
+    const perUse = (id: string): number => (ABILITIES[id]!.pctPerSec * ABILITIES[id]!.cooldown) / (SPECS[id]!.hits ?? 1);
+    expect([perUse('weak/quick-strike'), perUse('weak/heavy-strike'), perUse('weak/random-hits'), perUse('weak/two-foe-attack'), perUse('weak/weakening-strike')].map(Math.round)).toEqual([100, 400, 125, 200, 140]);
+    const s = newGame({ seed: 4 }), m = newMerc(s, { battle: 0, level: 6 });
+    m.moraleLevel = 6;
+    const [w0, w1] = m.weak;
+    m.skills[w0!.base]!.level = 5;
+    const fa = fightMerc(s, m, 100).abilities;
+    expect(fa).toHaveLength(2);
+    expect(fa.every(a => a.weak && a.damageType === 'Physical' && a.mods.length === 0)).toBe(true);
+    expect(fa[0]!.level).toBe(5); // trained level, no attribute factor
+    expect(fa[0]!.skill).toBe(w0!.base);
+    expect(fa[1]!.skill).toBe(w1!.base);
+    expect(fa[0]!.hit).toBeCloseTo((ABILITIES[w0!.ability]!.pctPerSec / 100) * ABILITIES[w0!.ability]!.cooldown * fa[0]!.baseDps, 6);
+    expect(fa[0]!.hit).toBeGreaterThan(fightMerc(s, { ...m, skills: { ...m.skills, [w0!.base]: { star: 1, level: 1, xp: 0 } } }, 100).abilities[0]!.hit);
+    // fights never train the base skill
+    const r = runFight(fin([fightMerc(s, m, 500)], [foe('x', 300, 1)]), seedRng(3));
+    expect(r.won).toBe(true);
+    expect(r.skillUse[m.id]).toEqual([]);
   });
 
   it('C10: damage scales with the ability\'s skill level, gear decimals included', () => {
@@ -500,10 +533,13 @@ describe('combat.md checklist: AI off, the log', () => {
 });
 
 describe('Power and the estimate', () => {
-  it('Power: 0 with no battle skill; about 20 for a bare Lv 1 merc with two abilities; grows with level and mods', () => {
+  it('Power: 0 with no ability; about 20 for a bare Lv 1 merc with two abilities, 10 with two weak ones (D-0331); grows with level and mods', () => {
     const s = newGame({ seed: 5 });
     const idle = newMerc(s, { battle: 0 });
-    expect(power(s, idle)).toBe(0);
+    idle.attrs = { STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10 }; idle.traits = [];
+    expect(idle.weak).toHaveLength(2);
+    expect(power(s, idle)).toBe(10);
+    expect(power(s, { ...idle, weak: [] })).toBe(0);
     const m = gameMerc(s, ['dual-wield/quick-strike', 'two-handed/heavy-strike']);
     m.attrs = { STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10 }; m.traits = [];
     expect(power(s, m)).toBe(20);

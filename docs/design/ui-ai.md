@@ -24,7 +24,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 | Screen | Shows | The player |
 |---|---|---|
-| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill, Power, standing Job. | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
+| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill and weak abilities, Power, standing Job. | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
 | Base grid | Every building as a tile: its current tier image, name, and its workers' faces; away mercs dimmed. A "+ Build" tile. | Looks, builds from what research unlocked, opens any base screen, presses **End week**. Dragging a face to another building is optional (D-0317, D-0320). |
 | Quest run | The squad's sprites always on the left. Travel: the walk pose. A fight: foes enter from the right, the autobattle plays attack and hurt poses. A check: a prop enters from the right (chest, trap, rune stone) and the best merc tries it. Wins and passed checks end in the celebrate pose. HP bars, an event strip, a log. | Watches; nothing waits for a click. **Retreat** is a button, pressable any time (D-0305, D-0319, D-0320). |
 | Reward | The squad's splash art on its own victory background, each merc's result underneath (level-up, injury); gold, goods and Unknowns brought home; skill XP. | Reads; may meet a new Stranger now (D-0320, D-0304). |
@@ -38,8 +38,8 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 | Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods and sets their make-until targets, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320, D-0324). |
 | Dormitory | A grid of rooms: each room's image, its merc's face, its relic slot. | Slots a relic; buys a room (adds a tile) (D-0318). |
 | Captive Quarters | A grid of cells: image, captive, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320). |
-| Roster | Every merc and captive: level, Power, battle skill, best work skills with stars and levels, standing Job, injuries. | Sorts, compares, opens a merc (D-0320). |
-| Merc card | Splash and poses (working pose included); name, star, level, short backstory; XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); work skills (star, level, cap, attribute, and the level it works at with that attribute, D-0325); traits by kind with icons; gear kit; room and relic. | Levels up when Morale allows; swaps gear from the locker (D-0298, D-0319, D-0320). |
+| Roster | Every merc and captive: level, Power, battle skill and weak abilities, best work skills with stars and levels, standing Job, injuries. | Sorts, compares, opens a merc (D-0320). |
+| Merc card | Splash and poses (working pose included); name, star, level, short backstory; XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); weak abilities (base skill, its level, marked half power, D-0331); work skills (star, level, cap, attribute, and the level it works at with that attribute, D-0325); traits by kind with icons; gear kit; room and relic. | Levels up when Morale allows; swaps gear from the locker (D-0298, D-0319, D-0320). |
 | Unknowns | Every unknown recruit, captive, relic, material: its star and its text line. | Meets or identifies several at once; forges a material into gear; sells a captive, relic or material Unknown at floor (recruit Strangers never sell); keeps or lets go after a reveal (D-0291, D-0304, D-0320). |
 | Needs | Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement. | Reads; follows a need to its building (D-0291, D-0299, D-0320). |
 | Stock | Every good: stock, made and used per week, where made; relics and where they sit; gear. | Reads the flows (D-0308, D-0320). |
@@ -84,7 +84,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 | Quest run | At departure | Title, hook, nodes, foes, drops | A start line, a line per node (pass and fail for checks), win, retreat and wipe lines (D-0309) |
 | Reveal | Meet or identify (one per ticket) | The ticket's text, the rolled numbers, the deals, seed nouns | Picks from the deals and a name. A recruit or captive adds a very short backstory, skill skins, its background reskin, and its bedroom's Style and quality picks (D-0298, D-0299, D-0304, D-0309) |
 | Forge | Each forge of an identified material | The material, its mods in words, the forge's outcome, who wears it | The kit's name and a flavor line (v4's kit call; D-0304, D-0309) |
-| Abilities | Per battle skill, after a recruit's reveal lands | The skill, three dealt abilities, the mod deals | One ability, its mods, its name (D-0293, D-0294, D-0309) |
+| Abilities | Per battle skill and per weak ability, after a recruit's reveal lands | The skill (a weak ability: its base skill, turned to a fight), three dealt abilities, the mod deals (none for a weak one) | One ability, its mods, its name (D-0293, D-0294, D-0309, D-0331) |
 | Building theme | When the player themes a building | The player's theme, the building card, a trait deal, a Style deal | The Job's title and flavor, 0–2 wanted traits, the Style the relic slot wants (D-0303, D-0308, D-0309) |
 | Report bubbles | Each Base report | Two or three speakers and what each reacts to | One line each (D-0320) |
 
@@ -154,7 +154,7 @@ None.
 16. The engine never calls a model; it records requests with fallbacks, and `auto --weeks 40` with every AI call failing runs without an error (D-0208, D-0322).
 17. An AI reply with a pick off its deal, or a line with a digit or markup, keeps that field's fallback while valid fields land (D-0304, D-0310).
 18. Applying AI replies never draws from the game's rng (D-0208).
-19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320).
+19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's or weak ability's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320, D-0331).
 20. A recruit's reveal writes a very short backstory shown on the reveal card and the Merc card (D-0309, D-0316).
 21. With the AI off, the Base report has no speech bubbles (D-0320).
 22. A merc or captive shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
