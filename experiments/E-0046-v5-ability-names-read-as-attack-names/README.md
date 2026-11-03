@@ -2,11 +2,11 @@
 id: E-0046
 title: v5 ability names read as attack names
 date: 2026-11-03
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which name line makes the abilities call name moves the way a fantasy game names attacks (Great Cleave), not trade metaphors (Whaler's Due)?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Variant M ships as D-0335: names come from the move's effect and mods, the merc's personality picks among candidates, and the trade and backstory stay out of the call; Sonnet gets ~18-21 of 24 right.
+decisions: [D-0335]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -95,7 +95,9 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+- **The lever is the input, not the wording.** Every line that kept the merc's trade and backstory produced trade names (Whaler's Due, Collect the Debt).
+- **The fix:** leaving them out and giving the personality instead turned the names toward the move and the merc's temper.
+- **Shipped as D-0335:** variant M plus "It is a name, not a saying", for the idiom misses.
 
 ## Next
 
