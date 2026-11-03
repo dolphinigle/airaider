@@ -85,6 +85,7 @@ Rules:
 - **D-0329's small stock ended the Trader chore without making gold pile, but a Market open every week turns gold into the one currency that buys everything; the bench's gold-wall share then rises (needs a goal-saving buyer) and premium tickets go unbought by a bot whose gold never piles** (E-0044)
 - **A low-HP haste is worth about 70%/s on a merc that fights to the end.** A merc that fights until it falls or barely wins spends about half the fight below half HP, so the 30% share D-0333 sketched under-reads it; it is worth ~50 in easy fights and ~75 on a back merc the foes rarely reach. (E-0047, D-0333)
 - **Ability names follow the input, not the wording.** Every name line that kept the merc's trade and backstory gave trade names (Whaler's Due); leaving them out and giving personality traits gave names that tell the move (Wide Swing, Mercy Denied) (E-0046)
+- **Popular gacha art mixes (E-0048 census): Live A Hero men are 70% hunk/bara/musclegut (84% with bear), mostly in skintight or covered clothes (23% skimpy or open-chested); NIKKE women are curvy 38%, slender 29%, voluptuous 23%, athletic 8% with petite left out; genki is the top archetype in both.** Use these as the standard mix for unit-art tables (E-0048)
 
 ## Doesn't work
 

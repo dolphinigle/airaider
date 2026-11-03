@@ -48,18 +48,11 @@
   - Vite's proxy port can be set with `AI_PROXY_PORT`.
 - **E-0045 (round 10 bench, D-0331 only):** wins at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
 
-### In flight: E-0048 census of Live A Hero (men) and NIKKE (women)
-- **Workflow:** run `wf_60e2d63f-c70`, task `wcuio3ojq`.
-  - Script: `~/.claude/projects/-home-irvan-airaider/6c93706d-dca2-4574-8e43-c779fa62031f/workflows/scripts/archetype-research-lah-nikke-wf_60e2d63f-c70.js`.
-  - Resume with Workflow `{scriptPath, resumeFromRunId}`.
-- **What it does:** one roster agent per game, classifiers in batches of 30, then a completeness check.
-- **Fields:** gender, species, body, archetype, clothing (open labels; the designer: "skimpy has so many variants"), focus (bust, butt, bulge… open tags) and notable details.
-- **Next step, the designer's "first task":** publish an artifact with the research. It shows:
-  - body-type ratios for men and for women;
-  - the archetypes listed, with counts;
-  - clothing and focus families.
-
-  Quickstart says to use the Dashboard type (`type_url` https://claude.ai/artifact/GZLZthZ2sQjn7T16skfdeF). Save the raw output to E-0048 `raw/census.json` and fill the E-0048 record.
+### Done: E-0048 census of Live A Hero (men) and NIKKE (women)
+- The dashboard is at claude.ai/artifact/1r9gU6fbNoUwZYDunaCTaD. The data is in E-0048 `samples/census.csv` and `samples/families.csv`.
+- **Men:** 70% hunk/bara/musclegut, 84% with bear. 23% are skimpy or open-chested; skintight suits are the top outfit.
+- **Women (petite left out):** curvy 38%, slender 29%, voluptuous 23%, athletic 8%, thick 1%.
+- **Archetypes:** genki is the top family in both games. For women, kuudere and onee-san come next; for men, stoic warrior and gentle giant.
 
 ### Then: redo the unit-art table (E-0041), proposal first, NO images until the designer OKs
 The designer's targets (2026-11-03):
