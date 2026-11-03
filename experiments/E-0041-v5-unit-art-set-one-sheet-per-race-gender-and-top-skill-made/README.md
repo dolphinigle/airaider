@@ -169,3 +169,4 @@ Optional. The follow-up it suggests.
   - Six orc women become soft or slim (25 of 31 were fit or toned).
   - The designer approved these swaps.
 - **Missing archetypes:** "swap some of the toned ones with another popular the "bimbo" archetype eg "no thoughts" archetype? youre missing some popular women archetypes". A proposal is with the designer.
+- **Catkin and wolfkin men, furry or ears-only (designer, 2026-11-03, for the table redo):** "for catkin males we defo want some to be a furry then just note this for later. and FEW of the catkin/wolfkin should be a (ears only) variant for males too (like 1-2 max). for men side". Claude's reading: catkin and wolfkin men are furry (anthro cats, anthro wolves), each race with at most 1–2 ears-only rows (a human man with the animal's ears and tail). Catkin and wolfkin women don't change (cat girls and wolf girls).

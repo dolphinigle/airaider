@@ -90,6 +90,7 @@ The designer's targets (2026-11-03):
     - Bishop-type bitter cynic, very popular: one per race for men;
     - sadistic prince/princess (affection through cruelty);
     - heartless sellsword: one per race for men.
+- **Catkin and wolfkin men (designer):** catkin men become furry like wolfkin men; each race keeps at most 1–2 ears-only rows (E-0041 README, last bullet).
 - **Reminders:** "Merciless assassin" is not an archetype (the designer). The designer wants it done properly "so we DONT HAVE TO KEEP REVISITING THIS".
 - **Process:** Claude's last per-race count script is in the scratchpad (`mix.py`), and the specs live in `experiments/E-0041-*/specs/*.json`. After approval: write the specs, publish a review page (`specs-page.mjs`), price the batch and generate only on the designer's word.
 
