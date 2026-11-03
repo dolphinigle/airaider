@@ -73,6 +73,15 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - **Haiku:** Tidebreaker's Cleave, Harpoon of the Drowned Moon, Brinewake Hammerfall, Crescent of the Hungry Wolf, Starfall of the Open Road, Wrath of the Broken Lance. No homely names are left. Many take the "X of the Y" shape, some are long (Rimefang Maul of the Sunken Fen), and a few no longer tell the move (Reckoning of the Blue Flax).
 - **Sonnet:** Leviathan's Fall Strike, Sweep of the Frozen Ford, Brinebreaker Blow, Saltvein Crushing Blow, Hillwolf's Warding Thrust, Pyre Tide Great Sweep, Winterwolf Bonebreaker Strike, Cutpurse's Sapping Throw. About 22 of 24 are grand and tell the move. "Unerring" (from the Accurate mod) repeats.
 
+**J (designer 2026-11-03: "It should be named AFTER what the skill effect is, not necessarily the merc background, but among the name candidates think what the merc in his personality will name it"; `lab-j-*.mts`).**
+- The line reads: "a fantasy-skill name for the move, named after what the move does, so someone who reads only the name gets a rough idea of it ("Great Cleave", "Cleave of the Sea"). The mercenary names their own skills: think of a few names, then pick the one this merc, with their personality, would choose. Make it sound cool, like a signature move in a polished fantasy RPG."
+- The lab adds a "Personality: X, Y." input line, dealt by hash from the 12 pairs, because logged prompts carry none. The real abilities call has none today.
+- **Results:** names say what the move does (Pierce Through the Line, Swift Hamstring Throw, Bedrock Breaker, Skewer Through, Burning Line Skewer). But without I's flavor sentence, homely names return: Debt Collected from the Last Rank, Swift Final Payment, Snuff the Wick, Sickbed Blow.
+
+**K (J plus "grand and stylish, taking the merc's flavor (homeland, beast, element, temper) and leaving chores and household things out"; `lab-k-*.mts`).**
+- **Sonnet:** Leviathan's Felling, Marshwolf Bonebreaker, Saltbone Breaker, Rimewolf's Fracture, Unmending Frost Harpoon, Pyre-Hook Impalement, Reckless Thunderbolt, Reckless Dartstorm, Ruinous Hamstring Throw, Toll of the Frozen Tide. Personality shows in the names (Reckless, Pitiless, Merciless). About 21 of 24 work.
+- **Haiku:** runs long (Creditor's Unhealing Arrow of the Rear Rank, Salt-Shadow Reaper's Last Shot).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
