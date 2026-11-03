@@ -12,13 +12,16 @@
 
 **`v5-playable` is tagged** (commit `66fbc558`, then NOW.md fixes). How to play: [v5/PLAY.md](../v5/PLAY.md) (`cd v5 && npm run gui` → http://localhost:5175). The designer's plan (2026-11-02): "for balancing u can get it to a decent state after this then ill start playing. after i play i can let you either balance more or ill have some direct feedbacks." So the designer now plays, and then brings more balance work or direct feedback.
 
-## Next task: make the game playable over LAN (designer, 2026-11-03)
+## Latest (2026-11-03): D-0331 built; LAN dropped
 
-The designer: "then i want u to make the game playble over lan". Start here after the compact.
-- **What exists:** `npm run gui:lan` (`scripts/gui.mjs --host`) runs Vite with `--host`. The AI proxy (server/main.ts, port 3212) stays local and is reached through Vite's proxy (check `v5/vite.config.ts`).
-- **To check:** it binds 0.0.0.0, and the LAN URL is printed. The GUI reaches the AI only through relative URLs (no `localhost:3212` hard-coded in src/web). The proxy rejects nothing from LAN origins. Each browser keeps its own save in localStorage, so export/import is the way to move a save. The firewall needs port 5175 open.
-- **What "playable over LAN" may also need:** a production mode (`vite build` + a small static server with the AI proxy on one port) so another machine plays without the dev server. Each browser keeps its own save; there is no shared game.
-- **Test it** on port 5199 only: `--host --port 5199`, reached from the machine's LAN IP with curl/Playwright. Never touch 5175/3212 (the designer's own server), 5174/3211 (v4), and never pkill -f. Then update PLAY.md with the LAN steps, and add a decision if a production server is added (`decided-by: claude`).
+- **LAN:** the designer dropped it ("ah ok nvm then").
+- **D-0331 is built:**
+  - a 4★ founder with two real battle skills, standing first; the other two starters roll like recruits;
+  - every merc has exactly 2 abilities, and weak half-power ones fill the gaps;
+  - each weak ability is based on one of the merc's top non-battle skills and is trained by fights; the AI picks and names it.
+- **E-0045 (round 10 bench):** wins hold at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
+- **Next balancer step:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench.
+- The designer plays and brings feedback.
 
 ## How far the balancer has gone (D-0321 metrics, balance.md §2)
 
