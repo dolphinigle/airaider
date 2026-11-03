@@ -1,10 +1,14 @@
+/* Emoji icons ship with the game (Noto Color Emoji, SIL OFL 1.1), so every OS draws them alike: an older system emoji font lacks the
+   newer ones (🪵 wood, 🪨 stone and materials, 🪢 rope, 🫒 oil). Emoji ranges only, so letters and digits stay in the text fonts. */
+@font-face { font-family: "Game Emoji"; src: url("/fonts/NotoColorEmoji.ttf") format("truetype"); font-display: swap;
+  unicode-range: U+00A9, U+00AE, U+200D, U+203C-3299, U+FE0F, U+1F000-1FAFF; }
 /* airaider v5 GUI. From docs/ui-mock.html (palette, components), made gamier: a dark top bar, chunky buttons, cards that lift.
    Readability rules (designer): no rotated text; contrast per surface; readability over atmosphere. */
 :root {
   --bg: #efe9dc; --panel: #fbfaf7; --ink: #23201b; --muted: #645d52; --line: #d8d2c6; --edge: #b9b1a2;
   --brass: #8a6a1f; --brass-soft: #f1e6c8; --gold: #e8c25a; --ok: #2f7a4f; --ok-soft: #e1f0e6; --warn: #a64f15; --warn-soft: #f6e3d6; --blood: #a3332b;
   --bar: #2a221a; --bar-ink: #f6eedc; --bar-muted: #cdbb92;
-  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+  --display: "Spectral SC", Georgia, "Game Emoji", serif; --body: "Source Sans 3", system-ui, "Game Emoji", sans-serif; --mono: "JetBrains Mono", ui-monospace, "Game Emoji", monospace;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
