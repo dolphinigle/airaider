@@ -1,0 +1,78 @@
+gender,family,variant,census,ideal,definition,examples
+man,armored,tech armor,7,7,"Sci-fi, tokusatsu, mech or tactical armor.",armored tokusatsu suit · armored gamer suit · armored spacesuit · armored tech gear with scarf
+man,armored,plate,4,4,Knight-style plate armor.,armored · armored suit with cape
+man,armored,barbarian fur,2,2,Fur and chain barbarian armor.,barbarian armor with fur cape · chain-wrapped fur armor
+man,armored,samurai,1,1,Samurai armor.,samurai armor
+man,costume,themed costume,4,4,"Role costume: pirate, phantom thief, magician, ringmaster.",magician tailcoat and shorts · ringmaster coat with shorts · open-collar pirate suit · phantom-thief tailcoat and cape
+man,costume,holiday,2,2,Santa or other holiday costume.,Santa coat · Santa costume (likely)
+man,non-revealing,casual,6,6,"Streetwear, hoodie, parka, jacket and shorts.",tech jacket and shorts · gold bling jacket and shorts · oversized techwear parka · zip-up environmental suit jacket
+man,non-revealing,suit,5,5,"Business, formal or conductor's suit.",business suit · white suit with vest harness · conductor's formal coat · three-piece pinstripe suit
+man,non-revealing,long coat,5,5,Long coat or greatcoat covering the body.,long coat with cape · fur-collared greatcoat · detective trench coat · gothic long coat
+man,non-revealing,robes,5,5,"Full robes, wizard coat or hooded robe.",hooded robe · robes · open techwear wizard coat · ornate armored robes
+man,non-revealing,traditional japanese,2,2,Kimono or hakama.,kimono and hakama · hakama with shoulder cape
+man,non-revealing,lab coat,2,2,Closed lab coat.,"lab coat · lab coat, non-revealing"
+man,non-revealing,covered (unspecified),1,1,"Known to be covered, details unknown.",non-revealing
+man,revealing,open chest,12,12,"Jacket, robe, shirt or armor left open over a bare chest.",open shirt and tight pants · open jacket over bare chest · open-front work outfit · open mech armor over bare chest
+man,revealing,belly window,3,3,Armor or suit with an exposed belly opening.,power armor with bare belly · mech armor exposing belly · partial armor with fishnet belly window
+man,revealing,mesh,2,2,See-through mesh panels over skin.,mesh top with cyber armor · mesh-chest harness suit with board shorts
+man,revealing,sleeveless,2,2,Sleeveless or tank-top outfit baring arms and shoulders.,"craftsman garb, sleeveless · tank top under open lab coat"
+man,revealing,toga drape,1,1,One-shoulder toga or drape.,one-shoulder toga
+man,revealing,cutouts,1,1,"Outfit with cutout windows (hips, sides).",sleeveless bodysuit with hip cutouts
+man,revealing,crop top,1,1,Crop top showing the belly.,crop top with captain coat
+man,skimpy,harness,7,7,"Straps or harness over a bare torso, minimal bottoms.","harness armor, bare chest · harness armor with loincloth briefs · viking harness over bare chest · tactical harness over bare chest"
+man,skimpy,loincloth,6,6,"Loincloth as the main garment, chest bare.",tribal loincloth · loincloth · loincloth with feather cloak · leaf harness and loincloth
+man,skimpy,fundoshi,2,2,"Japanese fundoshi wrap, often with a short happi or skirt.",fundoshi with fringe skirt · short happi robe over fundoshi
+man,skimpy,wrestling trunks,1,1,"Wrestling trunks, bare torso.",wrestling trunks with open robe
+man,skimpy,shirtless with bottoms,1,1,Bare chest with only a skirt or pants.,shirtless with tribal skirt
+man,skimpy,swimwear,1,1,Swim briefs or bikini-level swimwear.,crop top with swim briefs
+man,skintight,plain bodysuit,10,3.3,"Full-body tight suit, no notable extras.",skintight bodysuit · skintight office-wear bodysuit · slime armor bodysuit · skintight ninja suit
+man,skintight,bodysuit under open coat,8,2.7,"Tight suit or tights under an open coat, jacket or vest.",open coat over skintight suit · long coat over skintight suit · lab coat over skintight bodysuit · long coat over bodysuit
+man,skintight,armored bodysuit,6,2.0,Tight suit with armor plates.,armored skintight suit · skintight armored bodysuit · skintight astronaut bodysuit with armor · skintight armored suit
+man,skintight,bodysuit with cape,4,1.3,Tight suit plus a cape.,skintight suit with cape · skintight superhero suit with cape · skintight bodysuit with cape
+man,skintight,hero suit,3,1.0,Tight sentai or superhero suit.,skintight hero bodysuit · skintight sentai suit · skintight hero suit
+man,skintight,jumpsuit,2,0.7,Tight one-piece work or racing jumpsuit.,skintight firefighter suit · skintight racing jumpsuit
+man,skintight,latex,2,0.7,Glossy latex-look tight suit.,glossy skintight suit · latex bodysuit
+man,skintight,bodysuit with harness,2,0.7,Tight suit with harness straps.,skintight bodysuit with harness · skintight suit with harness
+man,skintight,wetsuit,2,0.7,Diving or wetsuit.,skintight wetsuit · diving suit
+man,uniform,military,2,2,Military or naval uniform.,naval uniform · military uniform
+man,uniform,service,2,2,"Chef, baker, chocolatier or maid uniform.","chef coat armor · chocolatier uniform (cap, apron)"
+man,uniform,butler,2,2,Butler tailcoat or formal servant suit.,butler tailcoat · tailcoat suit
+man,uniform,workwear,1,1,Work jumpsuit or overalls.,work jumpsuit
+woman,armored,armor over clothes,5,5,"Plate, samurai or knight armor or armored coat worn over clothing.","white knight-helmet hood with crest, white armored jacket over cream sweater, black bike shorts, glossy yellow thigh-high stockings, spiked white armor greaves, mismatched heeled boots · armored · mechanized samurai armor: white haori-coat with kanji, red lamellar shoulder guard, oni-mask chest plate, thick red rope belt, armored hakama plates, geta · armored hooded coat"
+woman,armored,mech plating,3,3,The body is mech armor; no clothing visible.,none visible (mech armor plating) · armored mech plating
+woman,armored,armor over skimpy wear,1,1,Mech or plate armor over a crop top and briefs.,mech armor over crop top and briefs
+woman,costume,idol stage,7,7,Idol or performer stage outfit.,revealing idol stage costume · idol outfit · idol stage outfit with chest cutout · idol dress
+woman,costume,themed costume,4,4,"Character costume: witch, magical girl, fortune-teller, detective.","oversized white fur-trimmed zip hoodie-dress covered in blue butterfly bows, short frilly hem, choker, white high-top sneakers, bandaged thigh · fortune-teller outfit · vampire-style high-collar black cape with orange lining and tattered red hem, black cleavage-window minidress, belt, chunky black platform boots, bandaged thigh · detective coat and cape"
+woman,costume,cheerleader,2,2,"Cheerleader top, pleated skirt, pom-poms.","cheerleader uniform · cheerleader outfit: cropped red CHEER top with underboob, black sports bra, red pleated miniskirt, white socks, sneakers, whistle"
+woman,non-revealing,casual wear,7,7,"Streetwear, jackets, jeans, hoodies and track jackets.","biker jacket and jeans · oversized teal-and-white track jacket over white hoodie, short dark skirt, white knee socks, yellow sneakers, tech backpack · quirky casual hoodie and shorts · punk streetwear"
+woman,non-revealing,gown,5,5,"Long formal, wedding or performance gown.",performance gown · wedding dress · elegant gown · flowing abyss-flower dress
+woman,non-revealing,gothic dress,4,4,"Dark gothic-lolita style dress, often with cape or cloak.",gothic dress with cape · gothic dress · gothic dress with cloak
+woman,non-revealing,winter wear,3,3,"Coats, fur and cozy winter layers.","cozy winter casual · winter coat over gothic outfit · winter coat, cozy"
+woman,non-revealing,dress,3,3,"Everyday, frilly or slip dress, modestly cut.","frilly princess dress · non-revealing dress · black camisole maxi slip dress with purple ink stains, off-shoulder black knit cardigan, fuzzy bunny slippers, belt with strapped books"
+woman,non-revealing,oversized top,3,3,Oversized hoodie or jacket as the main garment.,oversized hoodie · oversized hoodie over shorts · oversized casual clothes
+woman,non-revealing,sleepwear,1,1,Pajamas or sleepwear.,pajama-like sleepwear
+woman,revealing,cleavage or cutout outfit,11,11,"Dress, robe, qipao or kimono with cleavage window, slits, backless or side cutouts.","gothic mini dress with thigh-high boots · gardener dress with cleavage · black sleeveless high-neck dress with lace-up side cutouts, long side-slit skirt with orange lining, glossy black elbow gloves, combat boots, thigh holster · fur coat over revealing dress"
+woman,revealing,short-bottom outfit,9,9,"Covered top with a miniskirt, shorts or bare legs.","sleeveless red-and-black tactical top, harness straps, belts, black pleated miniskirt, black thigh-highs, fingerless gloves, detached sleeve · safari outfit, cleavage and shorts · open jacket over short dress · winter jacket with shorts"
+woman,revealing,revealing uniform,7,7,"A uniform (school, maid, military, conductor) made revealing: cleavage, sideless, undersized.",undersized school uniform · sideless conductor uniform · military uniform with cleavage · uniform with plunging neckline
+woman,revealing,midriff top,6,6,"Crop top or off-shoulder jacket showing the midriff, with full-length bottoms.","black-and-orange crop top, grey jacket off the shoulders, low-rise grey work pants with tool belt and harness straps, sneakers · punk leather jacket over crop top · open jacket over crop top · long coat over sailor crop top and miniskirt"
+woman,revealing,open-front top,3,3,"Open shirt, robe, coat or coveralls worn open over bare skin.","winter fur outfit, open front · mechanic coveralls, tied open · open hanbok-style robe"
+woman,revealing,sheer dress,2,2,Sheer or see-through gown.,sheer ball gown · sheer bridal-like holy gown
+woman,revealing,sportswear,1,1,Gym wear: sports top and tight bottoms.,gym sportswear
+woman,skimpy,crop top and micro bottoms,9,9,"Tube or crop top with hot pants, micro shorts or a micro skirt.","torn crop top and micro shorts · open cropped jacket over tube top, short shorts · tube top and miniskirt · open blue work jumpsuit-romper over white crop tank, short shorts, fingerless gloves, thigh strap pouch, combat boots"
+woman,skimpy,bunny suit,8,8,"Bunny-girl leotard with ears, tights, cuffs (incl. latex or exo variants).",bunny suit · bunny suit with exoskeleton · see-through latex bunny bodysuit
+woman,skimpy,bikini,6,6,Two-piece swimwear.,"bikini · white frilly bikini under sheer white babydoll cover-up, lace ribbon, frilly sandals · yellow sling bikini with sheer heart-cutout top, armband, gamer-print slides · bikini with sailor accents"
+woman,skimpy,swimsuit,4,4,One-piece or novelty swimsuit (incl. high-cut lifeguard suit).,"bubble-shell swimsuit · red high-cut plunging lifeguard one-piece with white cross, oversized blue 'Penguin Rescue Unit / Life Guard' track jacket off the shoulders and baggy track pants, pink visor, yellow clogs · swimsuit"
+woman,skimpy,bra top under open jacket,2,2,Bra or bikini top with an open jacket or coat over it.,open pirate coat over bikini top · open jacket over bra top
+woman,skimpy,harness or bondage straps,2,2,"Straps, chains, bandages or restraints as the main covering.",bandages and restraint wear · chain harness outfit
+woman,skintight,bodysuit,27,27,"Full-body combat, hero or tactical bodysuit, often with jacket or cape over it.",skintight sentai hero suit · regal coat and cape over bodysuit · skintight combat suit with jacket · skintight bodysuit with jacket
+woman,skintight,plugsuit,5,5,Evangelion-style pilot plugsuit.,plugsuit · plugsuit (skintight) · black plugsuit (skintight)
+woman,skintight,latex suit,3,3,"Glossy latex or catsuit, racing or biker style.",latex bodysuit · skintight biker catsuit · latex racing bodysuit
+woman,skintight,leotard,3,3,"High-cut leotard, often with stockings or boots.","black plunging high-cut leotard, black elbow gloves, armored black thigh-high leggings with knee guards, boots, flowing black ribbons · white leotard-bodysuit with sheer frilly trailing sleeves and white mechanical stiletto boots · open coat over leotard"
+woman,skintight,tight leathers,2,2,"Fitted leather or tight top and pants, fully covered.","red high-collar top, harness, tight pants · biker leathers"
+woman,uniform,military,12,12,"Military, naval or officer uniform, cap or beret, coat.","black and red officer coat with armband, red ribbon tie, black peaked officer cap with eye insignia, black latex thigh-high heeled boots · naval officer uniform · military-academy uniform, miniskirt · military uniform with skirt"
+woman,uniform,service uniform,11,11,"Job uniform: police, conductor, train crew, flight attendant, baker, zookeeper, workwear.",zookeeper outfit · baker outfit with apron · winter coat uniform · train-crew uniform
+woman,uniform,school,10,10,"School, sailor or Lycoris-style student uniform.","school uniform: grey sweater vest, yellow bow, pleated grey skirt, white zip-up jacket with MISSILIS sleeve print, white knee socks, tech sneakers, orange backpack · sailor-style outfit · school-uniform-like (red Lycoris dress) · school uniform"
+woman,uniform,maid,8,8,Maid dress with apron and headpiece (incl. chef-maid).,"maid outfit · pink-and-white frilly pastry-chef maid dress with apron, puff sleeves, red bow tie, tall chef hat, frilly white socks, red Mary Janes"
+woman,uniform,office suit,6,6,"Business suit, shirt and tie, lab coat over office wear.","business suit · office suit · office suit, shirt and tie · lab coat over office wear"
+woman,uniform,tactical gear,2,2,"Plate carrier, cargo pants, full tactical kit.","tan plate carrier over black tee, tan cargo shorts, tactical belt, fingerless gloves, one knee pad, desert boots · full tactical gear"
+woman,uniform,nurse,2,2,Nurse uniform.,tight nurse uniform · nurse outfit

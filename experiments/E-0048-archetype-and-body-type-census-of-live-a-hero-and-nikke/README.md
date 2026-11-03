@@ -65,6 +65,44 @@ Men count as `body: athletic` → lean. The data is in `samples/census.csv` (one
 - Labels are the agents' judgment from art and wiki text. Body boundaries (hunk/bara, curvy/voluptuous) are soft.
 - One Live A Hero entry (Balance) has no art at all.
 
+## Ideal distribution (proposed, 2026-11-03)
+
+The designer's changes to the census, for our unit-art table:
+
+> "bodytype men: halve everything except hunk and bara. spread slender over human and kemono. no mature kemono is good. archetypes: for the MAJOR archetypes we want 4-5 at most. and look at live a hero it has a "twist" on each, e.g., for genius scientist we have deadpan, reckless, etc. its good. Its also noticably missing the "bishop" archetype (bad boy) so do add. also missing the "himbo on the outside but actually really good" like ryekie. men clothing in lah is ofc skewed towards skintight since its a Superhero themed game. So it should be cut to a third (from 1.0 to 0.333). otherwise its pretty good. the subtype is excellent too. the "draws to" keep: pecs, arms, bulge, abs/belly. Face is by deafult must be visible. For women: the distribution is good. we also dont want any full furry, the "wolfkin" etc should just be xxx eared like now. For clothing: the distribution is good. for what draws: thighs is too high on nikke because its main core is shooting from kneeling position. So halve both thighs and legs."
+
+The files are in `samples/`:
+- `ideal-mix.csv`: body, clothing family and focus, with the census count, the multiplier and the ideal share;
+- `ideal-archetypes.csv`: archetype families with rows per race (out of 32, capped at 5) and across all six races (out of 192). Each family carries its **twists**, the census's own labels (a genius scientist is deadpan, reckless, cocky, lazy or mad);
+- `ideal-clothing.csv`: the clothing **subtypes**, variants per family with definitions and example outfits.
+
+| Men's body | Ideal share | Per race (32) |
+|---|---|---|
+| Hunk | 33% | 10.5 |
+| Bara | 32% | 10.2 |
+| Musclegut | 15% | 4.7 |
+| Bear | 9% | 3.0 |
+| Lean | 4% | 1.2 (human and kemono) |
+| Mature | 4% | 1.2 (human only) |
+| Slender | 3% | 1.1 (spread over human and kemono) |
+
+**Women's bodies:** NIKKE's own mix. Curvy 38% (12.2 per race), slender 29% (9.3), voluptuous 23% (7.5), athletic 8% (2.7), thick 1% (0.4). This replaces the earlier 11/3/2/2/10/4–5 target; that reading is Claude's and waits for the designer's check.
+
+**Clothing:**
+- **Men:** non-revealing 25%, revealing 21%, skimpy 17%, armored 13%, skintight 12% (cut to a third), uniform 7%, costume 6%.
+- **Women:** uniform 24%, skintight 19%, revealing 19%, skimpy 15%, non-revealing 12%, costume 6%, armored 4%.
+
+**Focus:**
+- **Men:** pecs 47%, arms 44%, bulge 33%, abs 32%, belly 18%. The face is always visible and isn't a focus.
+- **Women:** bust 47%, thighs 26% and legs 23% (both halved), hips 23%, butt 13%, abs 8%.
+
+**Archetypes:**
+- **Men.** No family reaches the cap. The largest are stoic warrior 2.9 per race, gentle giant 2.4 and Bishop cynic 2.0 (added). Golden himbo is added too: the himbo family plus Ryekie. Heartless sellsword is 1.0, from the earlier ruling.
+- **Women.** Genki 4.6 per race, kuudere 3.2, onee-san 2.1, then 28 smaller families.
+- **The earlier approvals are folded in as twists:** ice king and queen under kuudere, sadistic prince and princess under sadist, and the "no thoughts" bimbo under airhead.
+- **Dropped as non-persons:** faceless grunts and machines.
+- **Women are never full furry;** beast-race women are eared, as now.
+
 ## Verdict
 
 The standard men's mix is muscular: hunk, bara and musclegut are about even, and with bear they make three quarters. That backs the designer's "bara/hunk should be majority". Clothes are mostly skintight or covered: 23% skimpy or open-chested. Our table had too many bare chests.
