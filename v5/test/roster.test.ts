@@ -91,10 +91,13 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     for (const k of Object.keys(a.skills)) expect(a.skills[k as SkillName]!.xp > 0).toBe(k === 'Nature'); // the Farmer's skill only
     expect(before.Nature!.xp).toBe(0);
     const q = s.quest.board[1]!;
-    s.quest.run = { quest: q, squad: [c.id], at: q.nodes.length, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: { [c.id]: ['Athletics'] }, log: [], result: 'win' } as Run;
+    s.quest.run = { quest: q, squad: [c.id], at: q.nodes.length, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: { [c.id]: ['Athletics', 'fight:Cooking'] }, log: [], result: 'win' } as Run;
+    c.skills.Cooking ??= { star: 1, level: 1, xp: 0 };
+    const cook = c.skills.Cooking.xp;
     weeklyXp(s, [], true, []);
     expect(c.xp).toBe(Math.round(P.roster.questXp.medium! * (1 + P.roster.questXpPerLevel * (q.level - 1))));
     expect(c.skills.Athletics!.xp).toBe(P.roster.skillXpCheck);
+    expect(c.skills.Cooking.xp - cook).toBe(P.roster.skillXpFight); // D-0331: a weak ability's base skill, trained at the fight's rate
   });
 
   it('M5: skill XP is cut to 20% for the first level past the star cap and 2% for the next', () => {
@@ -640,7 +643,7 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     m.skills.Athletics!.level = 1;
     expect(weakBases(m, 2)).toEqual(['Lore', 'Nature']);
   });
-  it('a weak ability fights at its base skill\'s effective level (gear decimals in), and a fight trains only the battle skills', () => {
+  it('a weak ability fights at its base skill\'s effective level (gear decimals in), and a fight trains the base skill', () => {
     const s = game(6), m = newMerc(s, { battle: 1 }), w = m.weak[0]!;
     s.roster.mercs.push(m);
     m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;

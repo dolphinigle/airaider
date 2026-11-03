@@ -20,8 +20,8 @@ findings.md: v3/v4 fixed dead turns "by squads of 3 … not by a fallback attack
 
 ### 1. One 4★ starter (the player's character)
 - One of the 3 starters is a 4★ merc; the other two stay 1★. It is rolled like a recruit at 4★, so its skill stars and mod counts tilt up.
-- It is one of the two fighters and stands first in the roster.
-- **Only the 4★ is sure to have a real battle skill.** The other two roll their battle count like any recruit. The designer (2026-11-03): "with this combat change you can drop the requirement that two has battle skills at start. only guarnatee one." … "or rather the 4* is guaratneed". The 4★ rolls 1 or 2 real battle skills, as a fighter starter does now. This replaces D-0298's "2 of the 3 starters can fight".
+- It stands first in the roster.
+- **Only the 4★ is sure to have a real battle skill.** The other two roll their battle count like any recruit. The designer (2026-11-03): "with this combat change you can drop the requirement that two has battle skills at start. only guarnatee one." … "or rather the 4* is guaratneed". The 4★ has two real battle skills (designer: "the 4* rolls TWO battle skills"). This replaces D-0298's "2 of the 3 starters can fight".
 - Everything else about the starters stays as it is (Lv 1).
 
 ### 2. Weak abilities fill every merc to two
@@ -35,7 +35,7 @@ The designer's rulings on the first draft (2026-11-03): "one skill fighter shoul
   - the first weak ability takes the merc's highest-star non-battle skill, and the second takes the next highest (designer: "miner is based on the miner skill and scales based on that");
   - ties go to the higher trained level, then to ALL_SKILLS order (Claude).
   - **Its level** is that skill's effective level, trained plus gear decimals, like a battle skill's. The skill's attribute factor is left out, because STR, DEX and CON already act in the fight (Claude).
-  - **Training:** the base skill keeps training only through its own use (work and checks). Fights train real battle skills only (Claude).
+  - **Training:** a fight trains the base skill at the fight's rate, as it does a battle skill. Work and checks train it as before. Without this, a one-skill fighter's weak ability would stay at Lv 1, because fighters quest rather than work (Claude, after review).
 - **Generic names; the AI skins them, as before:**
   - the engine deals three of the five for each weak slot, and the AI picks and names it for the merc and the base skill (a miner's Quick Strike might read "Pick Jab");
   - a merc's two weak abilities are different;

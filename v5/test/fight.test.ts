@@ -205,7 +205,7 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     expect(fa[1]!.skill).toBe(w1!.base);
     expect(fa[0]!.hit).toBeCloseTo((ABILITIES[w0!.ability]!.pctPerSec / 100) * ABILITIES[w0!.ability]!.cooldown * fa[0]!.baseDps, 6);
     expect(fa[0]!.hit).toBeGreaterThan(fightMerc(s, { ...m, skills: { ...m.skills, [w0!.base]: { star: 1, level: 1, xp: 0 } } }, 100).abilities[0]!.hit);
-    // fights never train the base skill
+    // the sim reports battle skills only; the run trains the weak bases (roster.test)
     const r = runFight(fin([fightMerc(s, m, 500)], [foe('x', 300, 1)]), seedRng(3));
     expect(r.won).toBe(true);
     expect(r.skillUse[m.id]).toEqual([]);

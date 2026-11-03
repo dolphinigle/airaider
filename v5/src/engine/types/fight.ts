@@ -8,7 +8,7 @@ import type { AbilityMod } from './roster';
 export interface FightAbility {
   id: string;              // AbilityDef id
   name: string;
-  skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331, never trained by fights)
+  skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331)
   weak?: boolean;          // D-0331: a weak ability (half budget, no mods)
   level: number;           // the skill's effective level (trained + gear decimals, after the Morale cap) (D-0304)
   baseDps: number;         // base damage a second per 100%/s at that level (balance.md mercDps; combat.md Open details "Base damage"),

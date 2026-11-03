@@ -240,6 +240,6 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   return {
     outcome, won: outcome === 'win', seconds: r1(t), events,
     mercs: mercs.map(u => ({ id: u.m.id, hp: u.downed ? 0 : Math.max(u.out ? 0 : 1, Math.round(u.hp)), downed: u.downed })),
-    skillUse: Object.fromEntries(mercs.map(u => [u.m.id, [...new Set(u.m.abilities.filter((a, i) => u.fired[i] && !a.weak).map(a => a.skill))]])), // D-0331: a weak ability's base skill never trains in a fight
+    skillUse: Object.fromEntries(mercs.map(u => [u.m.id, [...new Set(u.m.abilities.filter((a, i) => u.fired[i] && !a.weak).map(a => a.skill))]])), // battle skills only; the run adds the weak bases (D-0331, quest/run.ts)
   };
 }

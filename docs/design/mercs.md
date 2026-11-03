@@ -52,7 +52,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
   - is one of five generic abilities at half budget (50%/s), Physical, with no mods ([combat.md](combat.md));
   - is based on a non-battle skill: the first on the merc's highest-star non-battle skill, the second on the next; ties go to the higher trained level, then to the skill list's order;
   - fights at that skill's effective level (trained + gear decimals), without the skill's attribute factor, so a 5★ Miner hits harder than a 1★ one;
-  - never trains its base skill: fights train real battle skills only; the base skill trains through its own use (work and checks).
+  - trains its base skill in fights at the fight's rate, as a battle skill does; work and checks train it as before.
 
 ### Rolling a merc's skills
 One reveal call builds the merc (D-0298, D-0304):
@@ -218,7 +218,7 @@ None.
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with two battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
 10a. Every merc and captive has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
-10b. A weak ability's level is its base skill's effective level (trained + gear decimals, no attribute factor); fights never give its base skill XP (D-0331).
+10b. A weak ability's level is its base skill's effective level (trained + gear decimals, no attribute factor); a fight gives its base skill the fight's skill XP (D-0331).
 11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).
 11a. A non-battle skill works, at home and in checks, at its effective level × (1 + 0.1 × (its attribute − 10)); a battle skill's level is untouched by it (D-0325).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).

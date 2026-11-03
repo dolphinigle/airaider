@@ -35,7 +35,7 @@ export interface BattleSkillState {
 /**
  * D-0331: a weak ability, filling a merc's missing battle-skill ability (every merc has exactly two abilities). A generic one
  * of five (data WEAK_ABILITIES), half budget, Physical, no mods, based on a non-battle skill: it fights at that skill's level
- * (trained + gear decimals, no attribute factor). The base skill trains only through its own use, never in fights.
+ * (trained + gear decimals, no attribute factor). A fight trains the base skill at the fight's rate (quest/run.ts).
  */
 export interface WeakAbilityState {
   base: WorkSkill;         // the non-battle skill it is based on and scales with (slot 1: the highest star, slot 2: the next)

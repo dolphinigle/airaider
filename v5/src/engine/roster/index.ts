@@ -852,7 +852,10 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     for (const id of run.squad) if (s.roster.mercs.some(m => m.id === id)) add(id, xp);
     for (const [id, used] of Object.entries(run.skillUse)) {
       const m = s.roster.mercs.find(x => x.id === id);
-      if (m) for (const k of used) gainSkillXp(m, k as SkillName, isBattleSkill(k) ? p.skillXpFight : p.skillXpCheck, ev);
+      if (m) for (const u of used) {
+        const k = u.replace(/^fight:/, '');
+        gainSkillXp(m, k as SkillName, isBattleSkill(k) || k !== u ? p.skillXpFight : p.skillXpCheck, ev);
+      }
     }
   }
   for (const [id, base] of gain) {
