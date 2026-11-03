@@ -82,6 +82,17 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - **Sonnet:** Leviathan's Felling, Marshwolf Bonebreaker, Saltbone Breaker, Rimewolf's Fracture, Unmending Frost Harpoon, Pyre-Hook Impalement, Reckless Thunderbolt, Reckless Dartstorm, Ruinous Hamstring Throw, Toll of the Frozen Tide. Personality shows in the names (Reckless, Pitiless, Merciless). About 21 of 24 work.
 - **Haiku:** runs long (Creditor's Unhealing Arrow of the Rear Rank, Salt-Shadow Reaper's Last Shot).
 
+**L (designer 2026-11-03: no Cleave examples, no "make it sound cool", personality examples instead; `lab-l-*.mts`; full bio and a lab personality line):**
+- The line reads: "a fantasy-skill name for the move. Based on the move's effect (and mods), think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones."
+- **Results:** the trade leaks back in, on both models: Whaler's Blow, Collect the Debt, Snuff the Wick, Bonesetter's Cut, Kettle Boil-Over. Plain names do appear (Dart Volley, Frost Sweep, Nowhere to Run).
+
+**M (L, with the trade and backstory left out; `lab-m-*.mts`):**
+- **Results:** the names tell the move and follow the personality.
+  - Plain for the humble: Wide Swing, Heavy Swing, Greatsword Sweep, Scattered Darts, Hamstring Throw.
+  - Menacing for the cruel: Skewer Them Both, Mercy Denied, Open Vein, Gut and Pin, Festering Cull.
+  - Grand for the proud: Shieldmother's Wrath, Gravefrost Fury, Toll of Steel.
+- **New miss: idiom quips** (Off You Go, Whatever Sticks, Pay Dirt, Cold Comfort, Take the Edge Off). About 18 of 24 work on Sonnet.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
