@@ -24,7 +24,7 @@ export function AiMenu({ ai, busy, wide }: { ai: GuiAi; busy?: number; wide?: bo
   const [log, setLog] = useState(false); // the AI log, as v4's (🧾 beside the ✍ choice)
   const closeLog = useCallback(() => setLog(false), []);
   const logBtn = <>
-    <button type="button" className={`btn small ai-log-btn ${wide ? '' : 'bar'}`} title="AI log: every AI call's prompt and answer" onClick={() => setLog(true)}>🧾{wide ? ' AI log' : ''}</button>
+    <button type="button" className={`btn small ai-log-btn ${wide ? '' : 'bar'}`} title="AI log: every AI call's prompt and answer" onClick={() => setLog(true)}>🧾 AI log</button>
     {log && <AiLog ai={ai} onClose={closeLog} />}
   </>;
   if (wide) return (

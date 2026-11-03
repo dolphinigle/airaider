@@ -5,6 +5,6 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   root: '.',
   plugins: [react()],
-  server: { port: 5175, strictPort: true, proxy: { '/ai/': 'http://127.0.0.1:3212' } }, // '/ai/', not '/ai', or page modules named ai-* go to the proxy
+  server: { port: 5175, strictPort: true, proxy: { '/ai/': `http://127.0.0.1:${process.env.AI_PROXY_PORT ?? 3212}` } }, // '/ai/', not '/ai', or page modules named ai-* go to the proxy
   build: { outDir: 'dist', emptyOutDir: true },
 });

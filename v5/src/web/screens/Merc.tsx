@@ -32,9 +32,8 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
   const attrName = isWorkSkill(k) ? SKILL_ATTR[k] : null;
   return (
-    <tr>
+    <tr className={(COMMON_SKILLS as readonly string[]).includes(k) ? 'sk-common' : 'sk-specific'} title={(COMMON_SKILLS as readonly string[]).includes(k) ? 'Common skill: everyone has it' : 'Specific skill: this merc\'s own'}>
       <td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td>
-      <td><span className="chip">{(COMMON_SKILLS as readonly string[]).includes(k) ? 'common' : 'specific'}</span></td>
       <td><Stars n={v.star} /></td>
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
@@ -116,9 +115,10 @@ export function MercCard({ s, cs, send }: ScreenProps) {
 
           <h3>Skills</h3>
           <div className="scroll"><table className="tbl">
-            <thead><tr><th>Skill</th><th /><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
+            <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
             <tbody>{(m.captive ? (Object.keys(m.skills) as SkillName[]) : work).map(k => <SkillRow key={k} m={m} k={k} />)}</tbody>
           </table></div>
+          <p className="note small sk-legend"><span className="sk-key sk-specific">specific</span> this merc's own · <span className="sk-key sk-common">common</span> everyone has it</p>
 
           <h3>Traits</h3>
           <div className="traits">{m.traits.map((t, i) => {

@@ -293,3 +293,11 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
   background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; }
 .al-hint { margin-top: 8px; font-size: 11.5px; color: var(--muted); text-align: right; }
 .al-hint code { font-size: 11.5px; }
+
+/* merc card skills (designer 2026-11-03): specific vs common by row colour, not a label chip */
+.tbl tr.sk-specific td { background: var(--brass-soft); }
+.tbl tr.sk-specific td:first-child { box-shadow: inset 4px 0 0 var(--brass); font-weight: 600; }
+.tbl tr.sk-common td { color: var(--muted); }
+.sk-key { display: inline-block; padding: 0 6px; border-radius: 4px; }
+.sk-key.sk-specific { background: var(--brass-soft); box-shadow: inset 4px 0 0 var(--brass); font-weight: 600; color: var(--ink); }
+.sk-key.sk-common { border: 1px solid var(--line); color: var(--muted); }
