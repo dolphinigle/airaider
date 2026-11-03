@@ -36,6 +36,17 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - More varied, and about 19 of 24 read as attacks.
 - Misses: Fuller Set, Deep Wick Pare, Forked Storm Drain, Due Bowshot, and Whaler's Lone Edge (the trade still leaks in).
 
+**C (designer's line, verbatim; `lab-c.mts`):** "name: the move's name in a fantasy game that fits the unit, for example, something that the unit can be reasonably imagine shout as they launch the attack. If there are mods, you can use that as part of this name". The designer turned down A's dealt blow words ("i dont like you suggesting blow words").
+- Some names are shout-like: Break Their Nerve!, Pine Rot Rain!, Pier-Stone Crush.
+- The trade and backstory drive most of them: Interest Due!, Settle the Ledger, Owed Wages Sweep, Harvest What's Owed!, Dockside Rot, Whaler's Tidesplitter. About 10 of 24 read as attacks.
+
+**D (C, with "fits the unit's fighting style and the move"; `lab-d.mts`):** much the same. Settle the Ledger!, Pay the Ferry Sweep, Salt in the Wound!, Whaler's Lone Drop; some good ones (Marrow Splitter, Quarry Crusher, Copper Rain!).
+
+**E (C verbatim, with the trade and backstory left out of this call's input, so the first line reads "Name, a mercenary: wolfkin man."; `lab-e.mts`):** Howling Moonfall, Bedrock Break!, Fang Through the Pack, Vial Rain!, Taste the Rot!, Gut the Beast!, Needle Rain, Blade Rain, Tusk Sweep, Kite Wall Sweep, Boar Spear Skewer, Frostfang Sweep.
+- About 22 of 24 read as attack names.
+- The race now flavors many of them (moon, fang and maw on the wolfkin).
+- The model adds "!" to about 8 of 24.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

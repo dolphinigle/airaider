@@ -339,4 +339,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0330](D-0330-a-dimmed-upgrade-scales-only-what-it-unlocked-not-its-whole-.md) | A dimmed upgrade scales only what it unlocked, not its whole building | accepted | claude | 2026-11-03 |
 | [D-0331](D-0331-one-4-star-starter-every-merc-has-exactly-two-battle-skills-.md) | One 4★ starter; every merc has exactly two battle skills, weak generic ones filling the gaps | accepted | designer | 2026-11-03 |
 | [D-0332](D-0332-battle-skills-have-an-attribute-and-sit-in-the-skills-list-t.md) | Battle skills have an attribute and sit in the skills list; the attribute scales the ability like any skill | accepted | designer | 2026-11-03 |
+| [D-0333](D-0333-berserk-returns-as-a-con-battle-skill-of-self-buffs.md) | Berserk returns as a CON battle skill of self-buffs | proposed | designer | 2026-11-03 |
+| [D-0334](D-0334-int-s-small-effect-raises-non-battle-skills-1-a-point-instea.md) | INT's small effect raises non-battle skills 1% a point instead of merc XP | accepted | designer | 2026-11-03 |
 <!-- index:end -->
