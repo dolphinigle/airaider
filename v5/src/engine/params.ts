@@ -11,7 +11,8 @@ export const P = {
     stock: { wood: 6 } as Record<string, number>, // balance.md: 6 WP of wood (the Library costs 2)
     starters: 3,             // D-0298: 3 starter mercs
     starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
-    founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill (1 or 2)
+    founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill
+    founderBattle: 2 as const, // D-0331 (designer: "the 4* rolls TWO battle skills"): the founder's real battle skills
     starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter)
     buildings: ['Dormitory', 'Farm', 'Work Yard', 'War Room', 'Inn'], // D-0307: built at tier 1
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger

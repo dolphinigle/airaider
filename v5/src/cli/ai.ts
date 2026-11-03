@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState } from '../engine/types';
 import { newMaterial, newMerc, newRelic } from '../engine/roster';
-import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, relicRequest } from '../engine/text';
+import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, relicRequest, weakRequest } from '../engine/text';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
@@ -43,11 +43,14 @@ export function printAiLog(flags: Record<string, string>): void {
   console.log(`=== ${t.calls} calls: ${t.ok} ok, ${t.partial} partial, ${t.fallback} fallback · ${t.tokensIn}/${t.tokensOut} tokens · $${t.usd.toFixed(4)} Luna, ${t.subscription} on the subscription`);
 }
 
+/** A sample's key: its kind, with a weak ability's call (D-0331) kept apart from a battle skill's. */
+export const sampleKey = (r: AiRequest): string => (r.kind === 'abilities' && r.weak ? 'abilities-weak' : r.kind);
+
 /** One request of every kind from a seeded game (the engine's own hooks on a scratch copy), for `prompts` and the tests. */
 export function sampleRequests(seed: number): AiRequest[] {
   let s = newGame({ seed });
   const out = new Map<string, AiRequest>();
-  const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(r.kind) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(r.kind, r); };
+  const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r)) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(sampleKey(r), r); };
   take(s);
   // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
   const x = clone(s), m = newMerc(x, { star: 2, battle: 1, ticket: 'Stranger (recruit) ★★: a scarred deserter from the salt marsh' });
@@ -55,6 +58,7 @@ export function sampleRequests(seed: number): AiRequest[] {
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
+  if (m.weak[0]) weakRequest(x, m, m.weak[0]); // D-0331: a one-skill fighter's weak ability
   const relic = newRelic(x, 2, 3, 'Unidentified relic ★★: a rusted box from the drowned chapel');
   x.roster.relics.push(relic); relicRequest(x, relic);
   const mat = newMaterial(x, 2, 3, 'Unidentified material ★★: a bundle of oily hides');
@@ -63,7 +67,7 @@ export function sampleRequests(seed: number): AiRequest[] {
   const wearer = x.roster.mercs.find(u => u.battle.length) ?? x.roster.mercs[0]!;
   kit.name = 'Wolfhide Leather'; kit.forged = true; kit.owner = wearer.id; wearer.gear.locker.push(kit);
   forgeRequest(x, wearer, kit, `+1 mod: ${kit.mods[0]?.skill ?? 'Doctor'}`);
-  x.ai.requests.forEach(r => out.set(r.kind, r));
+  x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // a theme, through the engine's command
   const th = step(s, { t: 'theme', building: 'Farm', text: 'a moonlit herb garden kept by monks' }).state;
   take(th);
@@ -82,7 +86,8 @@ export function renderPrompts(seed: number): void {
   mkdirSync(dir, { recursive: true });
   for (const r of sampleRequests(seed)) {
     const p = promptFor(r);
-    writeFileSync(resolve(dir, `${r.kind}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
-    console.log(`${r.kind.padEnd(10)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${r.kind}.txt`);
+    const k = sampleKey(r);
+    writeFileSync(resolve(dir, `${k}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
+    console.log(`${k.padEnd(14)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${k}.txt`);
   }
 }

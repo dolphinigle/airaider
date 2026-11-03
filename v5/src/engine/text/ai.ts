@@ -152,15 +152,17 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): vo
 
 /**
  * D-0331: one call per weak ability, beside the battle skills' (the same call, no mods): `skill` is its base skill, and the
- * model picks one of the three dealt and names it from that skill.
+ * model picks one of the three dealt and names it from that skill. The deal shown leaves out a move the merc's other weak
+ * slot holds (rollWeak already deals none; an old save's or a landed pick's may).
  */
 export function weakRequest(s: GameState, m: Merc, w: WeakAbilityState): void {
   if (!w.deal) return;
+  const held = m.weak.filter(x => x !== w).map(x => x.ability);
   const bg = m.traits.find(t => t.kind === 'background'), ex = (bg?.skin ?? bg?.name ?? '').toLowerCase();
   put(s, {
     id: `abilities:${m.id}:${w.base}`, kind: 'abilities', ref: m.id, week: s.week, skill: w.base, weak: true, name: m.name, skin: '',
     who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(ex) ? 'an' : 'a'} ${ex}. ${m.backstory}`,
-    deal: w.deal.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
+    deal: w.deal.filter(id => !held.includes(id)).map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
     offer: [], take: 0, fallback: { ability: ABILITIES[w.ability]?.name ?? w.ability, mods: [], name: w.name },
   });
 }
@@ -482,7 +484,11 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   say(ev, `${m.name}'s ${b.skin ?? b.skill}: ${b.name} (${ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}).`);
 }
 
-/** D-0331: a weak ability's pick (never one the merc's other weak ability holds) and its name from the base skill. */
+/**
+ * D-0331: a weak ability's pick (never one the merc's other weak ability holds) and its name from the base skill. The
+ * designer wants every weak ability named by the AI, so a refused pick (the other slot's reply took that move first, or
+ * picks are closed) keeps its move and still takes the name, which reads off the base skill.
+ */
 function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const m = anyUnit(s, req.ref), w = m?.weak.find(x => x.base === req.skill);
   if (!m || !w?.deal) return;
@@ -490,7 +496,7 @@ function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unkno
   const chosen = w.deal.find(id => ABILITIES[id]?.name === ok.ability);
   if (picksOpen(s, m) && chosen && !m.weak.some(x => x !== w && x.ability === chosen)) { w.ability = chosen; w.name = ABILITIES[chosen]!.name; }
   const nm = typeof ok.name === 'string' ? ok.name : null;
-  if (nm && chosen === w.ability && !others.some(x => x.name.toLowerCase() === nm.toLowerCase())) w.name = nm;
+  if (nm && chosen && !others.some(x => x.name.toLowerCase() === nm.toLowerCase())) w.name = nm;
   say(ev, `${m.name}'s ${w.base}: ${w.name} (${ABILITIES[w.ability]?.name ?? w.ability}, weak).`);
 }
 

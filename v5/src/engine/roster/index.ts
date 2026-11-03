@@ -209,17 +209,17 @@ export function weakBases(m: Pick<Merc, 'skills'>, n: number): WorkSkill[] {
 }
 
 /**
- * D-0331: a merc's weak abilities, one per ability its battle skills leave short of P.roster.abilities (two): for each slot
- * the engine deals three of the five weak abilities (never one an earlier slot took) and picks one (the AI's pick once its
- * reply lands); the first slot on the top non-battle skill, the second on the next.
+ * D-0331: a merc's weak abilities, one per ability its battle skills leave short of P.roster.abilities (two): the engine
+ * picks a different one of the five for each slot (the AI's pick once its reply lands), then deals each slot three: its own
+ * pick and two more, never one another slot holds, so the AI is never shown a move it can't take. The first slot sits on
+ * the top non-battle skill, the second on the next.
  */
 export function rollWeak(r: RngState, m: Pick<Merc, 'skills' | 'battle'>): WeakAbilityState[] {
-  const out: WeakAbilityState[] = [];
-  for (const base of weakBases(m, Math.max(0, P.roster.abilities - m.battle.length))) {
-    const dealt = pickSome(r, WEAK_IDS.filter(id => !out.some(w => w.ability === id)), P.roster.abilityDeal), ab = pick(r, dealt);
-    out.push({ base, ability: ab, name: ABILITIES[ab]!.name, deal: dealt });
-  }
-  return out;
+  const bases = weakBases(m, Math.max(0, P.roster.abilities - m.battle.length)), picks = pickSome(r, WEAK_IDS, bases.length);
+  return bases.map((base, i) => {
+    const ab = picks[i]!, deal = shuffle(r, [ab, ...pickSome(r, WEAK_IDS.filter(id => !picks.includes(id)), P.roster.abilityDeal - 1)]);
+    return { base, ability: ab, name: ABILITIES[ab]!.name, deal };
+  });
 }
 
 /** D-0331: seat the weak abilities on the merc's top non-battle skills as they stand now (a starter's opening skill, the AI's picks). */
@@ -309,15 +309,14 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
 
 /**
  * D-0298, D-0309, D-0331: the 3 starter mercs, rolled like recruits. The first is the founder (the player's character): rolled
- * at P.start.founderStar (4★), first in the roster, and the only one sure to fight (1 or 2 battle skills at the roll's odds);
+ * at P.start.founderStar (4★), first in the roster, and the only one sure to fight (two real battle skills);
  * the others roll their battle count like any recruit (D-0331 replaces D-0298's "2 of the 3 starters can fight").
  */
 export function starters(s: GameState): Merc[] {
   const out: Merc[] = [];
   for (let i = 0; i < P.start.starters; i++) {
     const founder = i === 0;
-    const battle = founder ? weighted(s.rng, [1, 2] as const, n => P.roster.battleCount[n]!) : undefined;
-    const m = newMerc(s, { star: founder ? P.start.founderStar : P.start.starterStar, battle });
+    const m = newMerc(s, { star: founder ? P.start.founderStar : P.start.starterStar, battle: founder ? P.start.founderBattle : undefined });
     m.joined = 1;
     out.push(m);
   }

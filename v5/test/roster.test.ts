@@ -154,7 +154,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     }
     expect(counts[0]).toBeGreaterThan(counts[1]!); // 50 / 10 / 40
     expect(counts[2]).toBeGreaterThan(counts[1]!);
-    for (let seed = 1; seed <= 20; seed++) expect(starters(game(seed))[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter
+    for (let seed = 1; seed <= 20; seed++) expect(starters(game(seed))[0]!.battle.length).toBe(2); // D-0331: the 4★ starter has two
   });
   it('ability mods: at most 5, at most one conversion, never to the ability\'s own type', () => {
     for (const m of ms) for (const b of m.battle) {
@@ -641,7 +641,8 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     expect(weakBases(m, 2)).toEqual(['Lore', 'Nature']);
   });
   it('a weak ability fights at its base skill\'s effective level (gear decimals in), and a fight trains only the battle skills', () => {
-    const s = game(6), m = s.roster.mercs.find(x => x.weak.length)!, w = m.weak[0]!;
+    const s = game(6), m = newMerc(s, { battle: 1 }), w = m.weak[0]!;
+    s.roster.mercs.push(m);
     m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;
     const at = (): number => fightMerc(s, m, maxHp(m)).abilities.find(a => a.weak && a.skill === w.base)!.level;
     expect(at()).toBe(skillLevel(m, w.base));
@@ -650,12 +651,13 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     m.gear = { worn: 'gk', locker: [kit] };
     expect(at()).toBeCloseTo(4 + 2 * P.gear.modPerStar, 6);
   });
-  it('a new game\'s first merc is a 4★ fighter; the other two are 1★ and roll their battle count like any recruit', () => {
+  it('a new game\'s first merc is a 4★ with two battle skills; the other two are 1★ and roll their battle count like any recruit', () => {
     const others: number[] = [];
     for (let seed = 1; seed <= 40; seed++) {
       const [a, b, c] = game(seed).roster.mercs;
       expect(a!.star).toBe(P.start.founderStar);
-      expect(a!.battle.length).toBeGreaterThan(0);
+      expect(a!.battle.length).toBe(P.start.founderBattle);
+      expect(a!.weak).toEqual([]);
       expect([b!.star, c!.star]).toEqual([P.start.starterStar, P.start.starterStar]);
       others.push(b!.battle.length, c!.battle.length);
     }

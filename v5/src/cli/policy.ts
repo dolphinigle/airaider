@@ -150,7 +150,12 @@ const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null 
 
 // ------------------------------------------------------------ the quest board
 
-/** The fighters fit to go (a merc one injury from death never goes; badly hurt ones only on a risky pick), by Power. */
+/**
+ * The fighters fit to go (a merc one injury from death never goes; badly hurt ones only on a risky pick), by Power. Fighters
+ * are mercs with a real battle skill: a merc with only D-0331's weak abilities fights at half power on a work skill, so the
+ * auto-player (and the bench's fighter stats) keep it out of this pool, and pickSquad seats it only when fighters run short,
+ * as the board's own squad does (quest/board.ts boardSquad).
+ */
 function fitFighters(s: GameState, risky: boolean): Merc[] {
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
   return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length).sort((a, b) => power(s, b) - power(s, a));

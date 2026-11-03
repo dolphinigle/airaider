@@ -2,15 +2,15 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Rook Ironside, a mercenary: wolfkin woman, once a hunter. A wolfkin hunter from a border village; was thrown out by kin.
-Their fighting style: Throwing (thrown weapons). The moves to pick from:
-- Weakening Quick Strike: hits, weakens the foe
-- Crippling Attack: hits, badly weakens the foe
-- Random Hits: hits, split into several hits, each at a random foe
+Kael Pike, a mercenary: dragonkin man, once a sailor. A dragonkin sailor from the old capital; wants a roof and a meal.
+Their fighting style: Two-handed (a big two-handed weapon). The moves to pick from:
+- Attack All Foes: hits every foe
+- Splash Attack: hits the target, hits every other foe
+- Heavy Strike: hits the target
 
 ability: the move that fits them best.
-mods: two touches that shape the move, from: Heavy (slow but huge), Quick (faster), to Lightning (turns it to lightning), Leech (heals on hit).
-name: the move's name on their card, one to three words in Rook Ironside's voice, from their weapon or old trade, hinting at the move and its touches.
+mods: the touch that shapes the move, from: Slow Start (weak at first, strong later), to Fire (turns it to fire).
+name: the move's name on their card, one to three words in Kael Pike's voice, from their weapon or old trade, hinting at the move and its touch.
 
 === schema
 {
@@ -25,9 +25,9 @@ name: the move's name on their card, one to three words in Rook Ironside's voice
   "ability": {
    "type": "string",
    "enum": [
-    "Weakening Quick Strike",
-    "Crippling Attack",
-    "Random Hits"
+    "Attack All Foes",
+    "Splash Attack",
+    "Heavy Strike"
    ]
   },
   "mods": {
@@ -35,14 +35,12 @@ name: the move's name on their card, one to three words in Rook Ironside's voice
    "items": {
     "type": "string",
     "enum": [
-     "Heavy",
-     "Quick",
-     "to Lightning",
-     "Leech"
+     "Slow Start",
+     "to Fire"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "name": {
    "type": "string"

@@ -1,0 +1,35 @@
+=== system
+You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Kael Pike, a mercenary: dragonkin man, once a sailor. A dragonkin sailor from the old capital; wants a roof and a meal.
+In a fight they turn their Alchemy skill (potions and poisons) into a weapon. The moves to pick from:
+- Two-Foe Attack: hits the front foe and the one behind it
+- Heavy Strike: hits the target in one slow, heavy blow
+- Weakening Strike: hits, weakens the foe
+
+ability: the move that fits them best.
+name: the move's name on their card, one to three words in Kael Pike's voice, from their Alchemy skill, hinting at the move.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "ability",
+  "name"
+ ],
+ "properties": {
+  "ability": {
+   "type": "string",
+   "enum": [
+    "Two-Foe Attack",
+    "Heavy Strike",
+    "Weakening Strike"
+   ]
+  },
+  "name": {
+   "type": "string"
+  }
+ }
+}

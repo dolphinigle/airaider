@@ -56,13 +56,13 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 
 ### Rolling a merc's skills
 One reveal call builds the merc (D-0298, D-0304):
-1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character is rolled at 4★, stands first in the roster and is the one sure to fight (1 or 2 battle skills); the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
+1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character is rolled at 4★, stands first in the roster and is the one sure to fight, with two real battle skills; the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
 2. **Starred-skill count:** 2: 10%, 3: 20%, 4: 25%, 5: 25%, 6: 15%, 7: 5% (sketch); it ignores the merc's star. Battle skills, one or two, take one slot of it together (D-0298).
 3. **Each slot's star** is rolled from a distribution over 1½★–5★ tilted by the merc's star; working weight q^steps with q = 0.4 × 4^((merc★ − 1)/4), sketch (D-0298).
 4. **One wild skill, completely random,** sits outside the deal (D-0298, D-0304).
 5. **The deal:** about 2 × the remaining count, plain random, slightly skewed by the background; it holds no more minimum-star skills than there are rolled stars that meet them. Battle skills are dealt in the same call when the merc has the combat slot (about 4 for 2) (D-0298).
 6. **The AI picks** count − 1 from the deal, in no order, and names the merc. The engine hands the rolled stars to the picks at random (stars are rolled per skill, as in v4; no AI ordering, D-0308), swapping only where a minimum isn't met; a pick still below its minimum is raised to it. Without the AI, the engine picks from the deal at random (D-0298, D-0304, D-0308).
-7. **Weak abilities** (D-0331): for each weak slot the engine deals three of the five weak abilities, never one the merc's other weak slot holds, and the AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). Without the AI, the engine picks at random and the generic name stands.
+7. **Weak abilities** (D-0331): the engine picks a different one of the five weak abilities for each weak slot and deals that slot three: its pick and two the merc's other slot doesn't hold. The AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"); if the other slot's reply took that move first, the move stays and the AI's name still lands. Without the AI, the engine picks at random and the generic name stands.
 
 ### Traits
 Everything about a merc that isn't a skill or an attribute is a trait. Traits are binary, show no star, and roll with a hidden rarity weight; the AI picks them from a deal (D-0298, D-0304). Effects stay mild.
@@ -216,7 +216,7 @@ None.
 7. Effective skill level = trained level + gear mods, read unrounded by every formula; caps touch only the trained part (D-0298, D-0304).
 8. Every merc has Nature, Athletics and Mining at 1★ or more; a specific skill appears only with a star of 1½★ or more (D-0298).
 9. No merc holds a skill below that skill's minimum star (D-0298).
-10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with 1 or 2 battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
+10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with two battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
 10a. Every merc and captive has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
 10b. A weak ability's level is its base skill's effective level (trained + gear decimals, no attribute factor); fights never give its base skill XP (D-0331).
 11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).

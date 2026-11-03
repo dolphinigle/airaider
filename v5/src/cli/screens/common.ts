@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, maxHp, power, starText, xpToNext } from '../../engine/index';
+import { canLevelUp, maxHp, power, skillLevel, starText, xpToNext } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts). */
 export type Render = (s: GameState) => string[];
@@ -14,7 +14,7 @@ export const unitName = (s: GameState, id: string): string => [...s.roster.mercs
 /** One merc as two lines (board squad picker, Roster, Unknowns). */
 export function mercLine(s: GameState, m: Merc, n?: number): string {
   // D-0331: weak abilities beside the battle skills (half power, on a non-battle skill)
-  const bs = [...m.battle.map(b => `${b.skill} ${starText(m.skills[b.skill]?.star ?? 1)} (${b.name})`), ...m.weak.map(w => `weak ${w.base} (${w.name})`)].join(', ') || 'no ability';
+  const bs = [...m.battle.map(b => `${b.skill} ${starText(m.skills[b.skill]?.star ?? 1)} (${b.name})`), ...m.weak.map(w => `weak ${w.base} ${starText(m.skills[w.base]?.star ?? 1)}${Math.floor(skillLevel(m, w.base))} (${w.name})`)].join(', ') || 'no ability';
   const work = Object.entries(m.skills).filter(([k]) => !m.battle.some(b => b.skill === k)).map(([k, v]) => `${k} ${starText(v!.star)}${v!.level}`).join(' ');
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
   return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${canLevelUp(m) ? ' LEVEL UP' : ''} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     ${bs} · ${work}`;

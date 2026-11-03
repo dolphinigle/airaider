@@ -5,17 +5,16 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:
 "Bandits infest a deep cave rumoured full of riches!" "Hunt the wolf that drags off the miller's goats!"
 
-A quest card on the company's board. Foes: something nobody can name. Place: the sunken chapel. An easy job.
-The card may mention cradle or reeds, as plain things in the place.
+A quest card on the company's board. Foes: the undead. Place: the old mill. A hard job.
+The card may mention scarecrow or masks, as plain things in the place.
 
-mods: the fight twist that fits these foes best, from: Evasive (foes that are hard to hit), Thorns (foes that hurt whoever hits them), Swarm (many weak foes), Single target (one big foe).
-checks: the skill the squad must use on the way, fitting the place, from: Roguery (locks, traps and sneaking), Lore (old writing and riddles), Alchemy (potions and poisons), Doctor (wounds and sickness), Cooking (food).
-pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to chaos, resists lightning", "weak to frost, resists chaos", "weak to chaos, resists fire".
+mods: the two fight twists that fit these foes best, from: Thorns (foes that hurt whoever hits them), Single target (one big foe), Swarm (many weak foes), Regenerating (foes that heal). Pick Swarm or Single target, not both.
+checks: the two skills the squad must use on the way, fitting the place, from: Nature (plants and weather), Leadership (leading people).
 foes: three names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
-boss: the name of the boss in the last fight, one to three words, built on the word Captain.
+boss: the name of the boss in the last fight, one to three words, built on the word Glutton.
 title: the card's headline, two to four plain words naming the foes, the place or the prize.
-hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: escort someone through.
-drops: a line for each find the squad can bring home (a common recruit (a person)): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
+hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: take back something stolen.
+drops: a line for each find the squad can bring home (a common captive (a person), a common relic (an old thing), a common captive (a person), in this order): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
 
 === schema
 {
@@ -24,7 +23,6 @@ drops: a line for each find the squad can bring home (a common recruit (a person
  "required": [
   "mods",
   "checks",
-  "pair",
   "foes",
   "boss",
   "title",
@@ -37,38 +35,26 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string",
     "enum": [
-     "Evasive",
      "Thorns",
+     "Single target",
      "Swarm",
-     "Single target"
+     "Regenerating"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 2,
+   "maxItems": 2
   },
   "checks": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Roguery",
-     "Lore",
-     "Alchemy",
-     "Doctor",
-     "Cooking"
+     "Nature",
+     "Leadership"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
-  },
-  "pair": {
-   "type": "string",
-   "enum": [
-    "no weakness, no resistance",
-    "weak to chaos, resists lightning",
-    "weak to frost, resists chaos",
-    "weak to chaos, resists fire"
-   ]
+   "minItems": 2,
+   "maxItems": 2
   },
   "foes": {
    "type": "array",
@@ -92,8 +78,8 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string"
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 3,
+   "maxItems": 3
   }
  }
 }

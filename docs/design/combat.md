@@ -85,7 +85,7 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 | Weakening Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
 
 - **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals), without the skill's attribute factor, since STR, DEX and CON already act in the fight.
-- **Picks and names:** the engine deals three of the five for each weak slot, never one the merc's other weak slot holds; the AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). With the AI off, the engine's pick and the generic name stand.
+- **Picks and names:** the engine picks a different one of the five for each weak slot and deals that slot three: its pick and two the merc's other slot doesn't hold. The AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). If the other slot's reply took that move first, the move stays and the AI's name still lands, so every weak ability carries an AI name. With the AI off, the engine's pick and the generic name stand.
 - **Training:** fights train real battle skills only; a weak ability's base skill trains through its own use (work and checks).
 
 ## The ability budget

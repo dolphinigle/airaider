@@ -2,22 +2,24 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A new mercenary's card: a wolfkin woman, once a hunter.
-Traits: Fickle, Greedy.
+A new mercenary's card: a dragonkin man, once a sailor.
+Traits: Strong, Stubborn, Lustful.
 First seen as: a scarred deserter from the salt marsh.
-They already know Alchemy (potions and poisons).
+They already know Lore (old writing and riddles).
+work: the three other skills that fit them best, from: Leadership (leading people), Nature (plants and weather), Negotiation (talk and bargains), Alchemy (potions and poisons), Survival (tracking and the wild), Roguery (locks, traps and sneaking).
 battle: the fighting style that fits them best, from: Throwing (thrown weapons), Two-handed (a big two-handed weapon).
 skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their weapon.
-room: the style they want for their bedroom, from: Tropical, Tribal, Gothic.
-background: their exact old trade, one or two words, narrower than Hunter (as Quarryman for Laborer).
-name: a given name that fits them, starting with Dre.
-backstory: the line on their card, one short sentence under fourteen words told about her (she), concrete and a little wry: where they come from and why they signed on. It may mention ash. Leave the traits unnamed.
+room: the style they want for their bedroom, from: Ancient, Classical, Elven.
+background: their exact old trade, one or two words, narrower than Sailor (as Quarryman for Laborer).
+name: a given name that fits them, starting with Se.
+backstory: the line on their card, one short sentence under fourteen words told about him (he), concrete and a little wry: where they come from and why they signed on. It may mention bells. Leave the traits unnamed.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "work",
   "battle",
   "skins",
   "room",
@@ -26,6 +28,22 @@ backstory: the line on their card, one short sentence under fourteen words told 
   "backstory"
  ],
  "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Leadership",
+     "Nature",
+     "Negotiation",
+     "Alchemy",
+     "Survival",
+     "Roguery"
+    ]
+   },
+   "minItems": 3,
+   "maxItems": 3
+  },
   "battle": {
    "type": "array",
    "items": {
@@ -66,9 +84,9 @@ backstory: the line on their card, one short sentence under fourteen words told 
   "room": {
    "type": "string",
    "enum": [
-    "Tropical",
-    "Tribal",
-    "Gothic"
+    "Ancient",
+    "Classical",
+    "Elven"
    ]
   },
   "background": {

@@ -125,8 +125,8 @@ export type AbilityModName = (typeof ABILITY_MODS)[number];
  * Ids: `weak/<slug>` in data/index.ts's ABILITIES.
  */
 export const WEAK_ABILITY_TABLE = [
-  { slug: 'quick-strike', name: 'Quick Strike', cooldown: 2, pctPerSec: 50, effect: '50%/s to the target', shapes: ['Fast'], tags: [] },
-  { slug: 'heavy-strike', name: 'Heavy Strike', cooldown: 8, pctPerSec: 50, effect: '50%/s to the target', shapes: ['Slow'], tags: [] },
+  { slug: 'quick-strike', name: 'Quick Strike', cooldown: 2, pctPerSec: 50, effect: '50%/s to the target in quick, light blows', shapes: ['Fast'], tags: [] },
+  { slug: 'heavy-strike', name: 'Heavy Strike', cooldown: 8, pctPerSec: 50, effect: '50%/s to the target in one slow, heavy blow', shapes: ['Slow'], tags: [] },
   { slug: 'random-hits', name: 'Random Hits', cooldown: 4, pctPerSec: 62.5, effect: '62.5%/s, split into 2 hits, each at a random foe', shapes: ['Random'], tags: [] },
   { slug: 'two-foe-attack', name: 'Two-Foe Attack', cooldown: 6, pctPerSec: 100 / 3, effect: '33.3%/s to the front foe and the one behind it', shapes: ['Area'], tags: [] },
   { slug: 'weakening-strike', name: 'Weakening Strike', cooldown: 4, pctPerSec: 35, effect: '35%/s; Weak on the foe', shapes: [], tags: ['Weak'] },

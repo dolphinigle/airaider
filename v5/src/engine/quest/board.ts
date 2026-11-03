@@ -50,9 +50,13 @@ export function questBudget(size: number, difficulty: Difficulty, level: number,
   return Math.round(wp * P.base.wpToGold);
 }
 
-/** The board's own squad of a card's size: the strongest by Power, then level (quests.md Open details). */
+/**
+ * The board's own squad of a card's size (quests.md Open details): mercs with a real battle skill first, then by Power, then
+ * level. D-0331 gives every merc Power, but one with only weak abilities fights at half power on a work skill's level, so it
+ * fills a seat only when fighters run short (as the auto-player's pickSquad sends it), and the board never rates it as a fighter.
+ */
 export const boardSquad = (s: GameState, size: number): Merc[] =>
-  [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
+  [...s.roster.mercs].sort((a, b) => Number(b.battle.length > 0) - Number(a.battle.length > 0) || power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
 
 /**
  * quests.md Open details "Check skills" (Claude's reading, E-0039 r5, r7): the check-skill deal leads with up to

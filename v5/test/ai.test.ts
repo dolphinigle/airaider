@@ -7,9 +7,9 @@ import { aiCommand, aiLog, promptFor, settle } from '../src/ai/index';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
 import { PROVIDERS, isProvider } from '../src/ai/providers';
 import type { AiPrompt, Transport } from '../src/ai/types';
-import { sampleRequests } from '../src/cli/ai';
+import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
-import { checkReply } from '../src/engine/text';
+import { checkReply, weakRequest } from '../src/engine/text';
 import { ABILITIES } from '../src/engine/data';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
@@ -57,7 +57,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(r => r.kind))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'relic', 'material', 'forge', 'theme', 'report']));
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-weak', 'relic', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\bn\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node keys (n1, n2…) are labels, not game numbers
@@ -139,14 +139,33 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const p = promptFor(wr);
     expect(p.user).toContain(`their ${w.base} skill`);
     expect(Object.keys((p.schema as Sc).properties!)).toEqual(['ability', 'name']);
-    // a pick the other weak slot holds is refused (the two differ); another from the deal lands with its name
-    const free = w.deal!.find(id => id !== w.ability && id !== other.ability)!;
-    const clash = w.deal!.find(id => id === other.ability);
-    if (clash) expect(step(s2, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[clash]!.name, name: 'Pick Jab' } }).state.roster.mercs.find(x => x.id === m.id)!.weak[0]!.ability).toBe(w.ability);
+    // the deal never holds the other slot's move, and the prompt tells the moves apart
+    expect(w.deal).toHaveLength(3);
+    expect(w.deal).not.toContain(other.ability);
+    expect(new Set(wr.deal.map(d => d.text)).size).toBe(wr.deal.length);
+    // another move from the deal lands with its name
+    const free = w.deal!.find(id => id !== w.ability)!;
     const s3 = step(s2, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[free]!.name, name: 'Pick Jab' } }).state;
     const w3 = s3.roster.mercs.find(x => x.id === m.id)!.weak[0]!;
     expect(w3).toMatchObject({ ability: free, name: 'Pick Jab', base: w.base });
     expect(s3.rng).toEqual(s.rng);
+    // a pick the other slot took first (its reply landed before this one) is refused: the move stays, the AI's name still lands
+    const s4 = clone(s2), m4 = s4.roster.mercs.find(x => x.id === m.id)!;
+    m4.weak[1]!.ability = free;
+    const w4 = step(s4, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[free]!.name, name: 'Pick Jab' } }).state.roster.mercs.find(x => x.id === m.id)!.weak[0]!;
+    expect(w4).toMatchObject({ ability: w.ability, name: 'Pick Jab' });
+    // and a fresh call on that slot is shown its deal without the move the other slot now holds
+    s4.ai.requests = []; weakRequest(s4, m4, m4.weak[0]!);
+    const re = aiRequests(s4)[0]!;
+    if (re.kind !== 'abilities') throw new Error('no weak-ability request');
+    expect(re.deal.map(d => d.name)).not.toContain(ABILITIES[free]!.name);
+  });
+  it('D-0331: every weak slot\'s deal holds its own move and never the other slot\'s', () => {
+    for (let seed = 1; seed <= 60; seed++) for (const m of newGame({ seed }).roster.mercs) for (const w of m.weak) {
+      expect(w.deal).toContain(w.ability);
+      expect(new Set(w.deal).size).toBe(3);
+      for (const o of m.weak) if (o !== w) expect(w.deal).not.toContain(o.ability);
+    }
   });
 });
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
