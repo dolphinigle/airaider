@@ -89,11 +89,15 @@ The files are in `samples/`:
 **Women's bodies:** NIKKE's own mix. Curvy 38% (12.2 per race), slender 29% (9.3), voluptuous 23% (7.5), athletic 8% (2.7), thick 1% (0.4). This replaces the earlier 11/3/2/2/10/4–5 target; that reading is Claude's and waits for the designer's check.
 
 **Clothing:**
-- **Men:** revealing 22%, skimpy 17%, non-revealing body-hugging 13%, armored 13%, skintight 12% (cut to a third), non-revealing plain 10%, uniform 7%, costume 6%.
-- **Women:** uniform 24%, revealing 21%, skintight 20%, skimpy 15%, costume 6%, non-revealing body-hugging 6%, armored 4%, non-revealing plain 3%.
+- **Men:** revealing 23%, skimpy 18%, non-revealing body-hugging 14%, armored 14%, skintight 13% (cut to a third), non-revealing plain 11%, uniform plain 4%, uniform body-hugging 3%, costume 1% (cut to a fifth).
+- **Women:** revealing 26%, skintight 23%, skimpy 17%, uniform plain 11%, uniform body-hugging 8%, non-revealing body-hugging 6%, armored 5%, non-revealing plain 4%, costume 1% (cut to a fifth).
 - **Non-revealing split** (designer: "pls separate the non revealing and sexy and non revealing and just average"). Opus agents viewed each non-revealing character's official art (workflows `wf_f4d3ab91-192` and `wf_b34fe2c8-715`; `samples/nonrevealing-split.json`).
   - Men: 14 body-hugging (armor molded to the pecs, tight leggings, shirts straining over the arms or belly, tight trousers) and 11 plain (suits, kimono, greatcoats, robes). Galvo, whose robe is open to the chest, moved to revealing.
   - Women: 12 body-hugging and 7 plain. Five were really revealing (crop tops, bikini tops) and two were skintight bodysuits, so the census had misfiled them; they moved to those families. `samples/census.csv` carries the split.
+- **Uniform split, and costume very low** (designer: "uniform too, split it. costume pls make very low"). Workflow `wf_be9280c3-dcc` (`samples/uniform-split.json`) checked all 58 uniforms against the art.
+  - Men: 3 body-hugging (fitted officer jacket, tailcoats tight over muscle) and 4 plain.
+  - Women: 16 body-hugging and 22 plain. 13 were misfiled: 8 revealing (sheer sailor top, underboob chef jacket, cleavage maid dresses), 3 skintight (plugsuits, bodysuits) and 2 skimpy (a bikini "maid").
+  - Costume is cut to a fifth.
 
 **Focus:**
 - **Men:** pecs 47%, arms 44%, bulge 33%, abs 32%, belly 18%. The face is always visible and isn't a focus.
