@@ -58,6 +58,17 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - Misses: Wolfsbane Cleaving Carve, True Flurry and Slayer Trim. Mod names are used word for word.
 - Wolf words stay common on wolfkin.
 
+**H (designer 2026-11-03, verbatim, no e.g. words, full bio in the input; `lab-h.mts`, Haiku):** "Name it as a fantasy-skill name. It should allow someone who only read the ability name to get a rough idea of what the skill does, so things like "Flag the Gate!" is terrible, but "Cleave of the Sea" or even just "Great Cleave" is better. Lore-wise, the mercenary names their own skills, so take their bio into account."
+- Results: Whale-Cut Blow, Marrow Splitter, Barrens Vial Rain, Rimeset Blow, Joint Skewer, Copper Knife Rain, Hedge Scatter, Lamp-Oil Skewer.
+- Misses: Paid Before the Bodies, Ward of the Hill Stacks, Landlord's Due Shot, Sickle's Due, Slip of the Wick, Salt in the Wound.
+- About 15 of 24 tell the move.
+
+**H with Sonnet (`lab-h-sonnet.mts`, an upper bound; Luna sits between Haiku and Sonnet on prose, per memory):**
+- Results: Whale-Felling Blow, Barrens Flask Scatter, Saltdock Rockbreaker, Lantern-Oil Skewer, Ferrypole Sweep, Hedgewizard's Dart Flurry, Bonesetter's Heavy Blow, Ferryman's Guarding Sweep, Grave Nick, Frozen Wick Trim.
+- About 21 of 24 tell the move.
+- Its habit is "<Trade>'s <move>", which repeats on one merc (Bonesetter's ×4).
+- Misses: Reap What Is Owed, Rearmost Contract Arrow.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
