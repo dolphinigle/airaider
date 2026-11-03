@@ -2,15 +2,16 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Kael Pike, a mercenary: dragonkin man, once a sailor. A dragonkin sailor from the old capital; wants a roof and a meal.
-Their fighting style: Two-handed (a big two-handed weapon). The moves to pick from:
-- Attack All Foes: hits every foe
-- Splash Attack: hits the target, hits every other foe
-- Heavy Strike: hits the target
+Nox Ember, a mercenary: catfolk woman.
+Personality: Calm, Zealous.
+Their fighting style: Throwing (thrown weapons). The moves to pick from:
+- Weakening Quick Strike: hits, weakens the foe
+- Random Hits: hits, split into several hits, each at a random foe
+- Crippling Attack: hits, badly weakens the foe
 
 ability: the move that fits them best.
-mods: the touch that shapes the move, from: Slow Start (weak at first, strong later), to Fire (turns it to fire).
-name: the move's name on their card, one to three words in Kael Pike's voice, from their weapon or old trade, hinting at the move and its touch.
+mods: the touch that shapes the move, from: Focused (strong against a lone foe), Evasive (dodges more).
+name: a fantasy-skill name for the move. Based on the move's effect and mods, think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
 
 === schema
 {
@@ -25,9 +26,9 @@ name: the move's name on their card, one to three words in Kael Pike's voice, fr
   "ability": {
    "type": "string",
    "enum": [
-    "Attack All Foes",
-    "Splash Attack",
-    "Heavy Strike"
+    "Weakening Quick Strike",
+    "Random Hits",
+    "Crippling Attack"
    ]
   },
   "mods": {
@@ -35,8 +36,8 @@ name: the move's name on their card, one to three words in Kael Pike's voice, fr
    "items": {
     "type": "string",
     "enum": [
-     "Slow Start",
-     "to Fire"
+     "Focused",
+     "Evasive"
     ]
    },
    "minItems": 1,

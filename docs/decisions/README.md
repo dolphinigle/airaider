@@ -341,4 +341,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0332](D-0332-battle-skills-have-an-attribute-and-sit-in-the-skills-list-t.md) | Battle skills have an attribute and sit in the skills list; the attribute scales the ability like any skill | accepted | designer | 2026-11-03 |
 | [D-0333](D-0333-berserk-returns-as-a-con-battle-skill-of-self-buffs.md) | Berserk returns as a CON battle skill of self-buffs | accepted | designer | 2026-11-03 |
 | [D-0334](D-0334-int-s-small-effect-raises-non-battle-skills-1-a-point-instea.md) | INT's small effect raises non-battle skills 1% a point instead of merc XP | accepted | designer | 2026-11-03 |
+| [D-0335](D-0335-ability-names-come-from-the-move-s-effect-and-the-merc-s-per.md) | Ability names come from the move's effect and the merc's personality | accepted | designer | 2026-11-03 |
 <!-- index:end -->

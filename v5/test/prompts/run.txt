@@ -14,7 +14,7 @@ start: the first sight on the way in.
 A challenge reads plainly, so a player gets it in one read. One from another quest, for the shape only:
 line "A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first." pass "{m} crosses plank by plank to the far side." fail "{m} steps on a rotten plank and drops through."
 n1: a fight. line: the moment the foes show up.
-n2: a Crafting (making and mending) challenge. line: what is in the way, then "Someone has to" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.
+n2: a Cooking (food) challenge. line: what is in the way, then "Someone has to" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.
 n3: the boss fight with Forge Golem. line: the moment the boss shows up.
 win: the last line when the job is done: one image of how it ends.
 retreat: the last line if the squad pulls out, at any step.

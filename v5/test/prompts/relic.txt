@@ -2,10 +2,11 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A relic: a fine old thing that sits in a room or a building and helps the people near it. Kind: decor.
+A relic: a fine old thing that sits in a room or a building and helps the people near it. Kind: restraint.
 First seen as: a rusted box from the drowned chapel.
-It helps with Athletics (climbing and running).
-subtype: what kind of decor it is, from: Painting, none (just decor), Greenery.
+It carries holy.
+subtype: what kind of restraint it is, from: Punishment, Bindings, none (just restraint).
+style: its look, from: Medieval, Japanese, Tropical.
 name: what the stock list calls it, two to four plain words naming it as the kind you picked, with its look.
 
 === schema
@@ -14,15 +15,24 @@ name: what the stock list calls it, two to four plain words naming it as the kin
  "additionalProperties": false,
  "required": [
   "subtype",
+  "style",
   "name"
  ],
  "properties": {
   "subtype": {
    "type": "string",
    "enum": [
-    "Painting",
-    "none",
-    "Greenery"
+    "Punishment",
+    "Bindings",
+    "none"
+   ]
+  },
+  "style": {
+   "type": "string",
+   "enum": [
+    "Medieval",
+    "Japanese",
+    "Tropical"
    ]
   },
   "name": {

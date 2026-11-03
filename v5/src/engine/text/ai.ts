@@ -141,13 +141,18 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   });
 }
 
+/** D-0335: the abilities call's merc: race, gender and personality traits (no trade or backstory; other calls keep theirs). */
+function abilitiesWho(m: Merc): string {
+  const p = m.traits.filter(t => t.kind === 'personality').map(t => t.name);
+  return `${traitOf(m, 'race')} ${traitOf(m, 'gender')}.${p.length ? `\nPersonality: ${p.join(', ')}.` : ''}`;
+}
+
 /** D-0293, D-0294: one call per battle skill, after the reveal call landed its picks (applyRecruit). */
 export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
   if (!b.deal) return;
-  const bg = m.traits.find(t => t.kind === 'background'), ex = (bg?.skin ?? bg?.name ?? '').toLowerCase(); // the reskinned trade
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, skin: b.skin ?? '',
-    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(ex) ? 'an' : 'a'} ${ex}. ${m.backstory}`,
+    who: abilitiesWho(m),
     deal: b.deal.abilities.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
     offer: b.deal.offer.map(modLabel), take: b.deal.take,
     fallback: { ability: ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
@@ -162,10 +167,9 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): vo
 export function weakRequest(s: GameState, m: Merc, w: WeakAbilityState): void {
   if (!w.deal) return;
   const held = m.weak.filter(x => x !== w).map(x => x.ability);
-  const bg = m.traits.find(t => t.kind === 'background'), ex = (bg?.skin ?? bg?.name ?? '').toLowerCase();
   put(s, {
     id: `abilities:${m.id}:${w.base}`, kind: 'abilities', ref: m.id, week: s.week, skill: w.base, weak: true, name: m.name, skin: '',
-    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(ex) ? 'an' : 'a'} ${ex}. ${m.backstory}`,
+    who: abilitiesWho(m),
     deal: w.deal.filter(id => !held.includes(id)).map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
     offer: [], take: 0, fallback: { ability: ABILITIES[w.ability]?.name ?? w.ability, mods: [], name: w.name },
   });

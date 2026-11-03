@@ -2,17 +2,17 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A new mercenary's card: a dragonkin man, once a sailor.
-Traits: Strong, Stubborn, Lustful.
+A new mercenary's card: a catfolk woman, once a physician.
+Traits: Sharp-eyed, Calm, Zealous.
 First seen as: a scarred deserter from the salt marsh.
-They already know Lore (old writing and riddles).
-work: the three other skills that fit them best, from: Leadership (leading people), Nature (plants and weather), Negotiation (talk and bargains), Alchemy (potions and poisons), Survival (tracking and the wild), Roguery (locks, traps and sneaking).
+They already know Roguery (locks, traps and sneaking).
+work: the two other skills that fit them best, from: Athletics (climbing and running), Crafting (making and mending), Negotiation (talk and bargains), Intimidation (threats).
 battle: the fighting style that fits them best, from: Throwing (thrown weapons), Two-handed (a big two-handed weapon).
 skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their weapon.
-room: the style they want for their bedroom, from: Ancient, Classical, Elven.
-background: their exact old trade, one or two words, narrower than Sailor (as Quarryman for Laborer).
-name: a given name that fits them, starting with Se.
-backstory: the line on their card, one short sentence under fourteen words told about him (he), concrete and a little wry: where they come from and why they signed on. It may mention bells. Leave the traits unnamed.
+room: the style they want for their bedroom, from: Arabesque, Gothic, Rustic.
+background: their exact old trade, one or two words, narrower than Physician (as Quarryman for Laborer).
+name: a given name that fits them, starting with Ma.
+backstory: the line on their card, one short sentence under fourteen words told about her (she), concrete and a little wry: where they come from and why they signed on. It may mention nets. Leave the traits unnamed.
 
 === schema
 {
@@ -33,16 +33,14 @@ backstory: the line on their card, one short sentence under fourteen words told 
    "items": {
     "type": "string",
     "enum": [
-     "Leadership",
-     "Nature",
+     "Athletics",
+     "Crafting",
      "Negotiation",
-     "Alchemy",
-     "Survival",
-     "Roguery"
+     "Intimidation"
     ]
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "battle": {
    "type": "array",
@@ -84,9 +82,9 @@ backstory: the line on their card, one short sentence under fourteen words told 
   "room": {
    "type": "string",
    "enum": [
-    "Ancient",
-    "Classical",
-    "Elven"
+    "Arabesque",
+    "Gothic",
+    "Rustic"
    ]
   },
   "background": {
