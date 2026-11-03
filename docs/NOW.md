@@ -12,7 +12,7 @@
 
 **`v5-playable` is tagged** (commit `66fbc558`, then NOW.md fixes). How to play: [v5/PLAY.md](../v5/PLAY.md) (`cd v5 && npm run gui` → http://localhost:5175). The designer's plan (2026-11-02): "for balancing u can get it to a decent state after this then ill start playing. after i play i can let you either balance more or ill have some direct feedbacks." So the designer now plays, and then brings more balance work or direct feedback.
 
-## Latest (2026-11-03, before a compact): combat and naming built; art table redo in research
+## Latest (2026-11-04, before a compact): combat and naming built; census done; art table redo running
 
 ### Built today (all accepted, committed, 296 tests green)
 - **D-0331: one 4★ founder, and weak abilities fill every merc to two.**
@@ -48,45 +48,74 @@
   - Vite's proxy port can be set with `AI_PROXY_PORT`.
 - **E-0045 (round 10 bench, D-0331 only):** wins at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
 
-### Done: E-0048 census of Live A Hero (men) and NIKKE (women)
-- The dashboard is at claude.ai/artifact/1r9gU6fbNoUwZYDunaCTaD. The data is in E-0048 `samples/census.csv` and `samples/families.csv`.
-- **Men:** 70% hunk/bara/musclegut, 84% with bear. 23% are skimpy or open-chested; skintight suits are the top outfit.
-- **Women (petite left out):** curvy 38%, slender 29%, voluptuous 23%, athletic 8%, thick 1%.
-- **Archetypes:** genki is the top family in both games. For women, kuudere and onee-san come next; for men, stoic warrior and gentle giant.
+### Done: E-0048 census and the ideal mix (approved: "looks good")
+- **The dashboard** is at claude.ai/artifact/1r9gU6fbNoUwZYDunaCTaD. Its first tab is the ideal mix.
+- **The data** is in E-0048 `samples/`:
+  - `census.csv`: 369 characters;
+  - `ideal-mix.csv`: body, clothing and focus with the designer's multipliers;
+  - `ideal-archetypes.csv`: families with per-race weights and **twists**;
+  - `ideal-clothing.csv`: clothing **subtypes**;
+  - the non-revealing and uniform split JSONs.
+- **The designer's changes to the census:**
+  - Men's bodies: everything except hunk and bara halved; slender spread over human and kemono; no mature kemono.
+  - Men's skintight cut to a third, and costume cut to a fifth for both genders.
+  - Non-revealing and uniform outfits split into body-hugging and plain, checked against the art.
+  - Men's focus: pecs, arms, bulge, abs and belly. The face is always visible.
+  - Women: NIKKE's mix, petite removed. This replaces the older 11/3/2/2/10/4–5 target.
+  - Women's thighs and legs halved.
+  - Bishop cynic and golden himbo (Ryekie-type) added.
+- **Archetypes are a pool, not quotas.** Adapt them to the medieval mercenary setting or drop them (designer: "dont FORCE them"; "goal is to know whats popular and to get ideas on archetypes").
+- **The ideal clothing mix:**
+  - Men: revealing 23%, skimpy 18%, non-revealing body-hugging 14%, armored 14%, skintight 13%, non-revealing plain 11%, uniform 7% (plain 4, hugging 3), costume 1%.
+  - Women: revealing 26%, skintight 23%, skimpy 17%, uniform 19% (plain 11, hugging 8), non-revealing 10% (hugging 6, plain 4), armored 5%, costume 1%.
 
-### Then: redo the unit-art table (E-0041), proposal first, NO images until the designer OKs
-The designer's targets (2026-11-03):
-- **Women, per race on average** (32 rows with Berserk): about 11 curvy, 3 voluptuous, 2 thick, 2 soft, 10 slender and 4–5 athletic. Some races may differ, but the average leans this way.
-- **Men:** bara and hunk are the majority. Bara is very popular, so every race has a good amount; humans about 10, elves a few.
-- **Personas:** no persona appears more than 4 times per race and gender (both genders).
-- **Clothes:** too many men are bare-chested. Some should be clothed, including tight clothes.
-- **Keep regeneration low,** especially the sheets already made at medium:
-  - human blacksmith; elf dancer; both frost elves; elf tree trimmer;
-  - dragon girls (miner, meadow witch, thief); dragon tyrant;
-  - catgirls (scholar/archivist, glaive sentinel, nodachi duelist);
-  - wolfkin-man conqueror (polearm), cavalier (single weapon), blacksmith;
-  - wolf cook, wolf doctor, wolf-girl brawler, orc-girl performer;
-  - wolf-girl field medic (doctor) and broker.
-
-  See E-0041 README lines 94–120 and `raw/*-med.png`.
-- **Approved content to fold in** (E-0041 README, "Berserk and the women's rows"):
-  - Berserk, 12 new rows:
+### In flight: the E-0041 table redo (workflow `wf_d3f2aa68-e4e`, task `wmqzn6q0f`)
+- **The designer's brief:** "start with four rows per entry: body type, archetype (with sub), cltohing (with sub), and whether this needs to be regenned or resue.d iterate over it, dont just "once and done"".
+- **The script:** `~/.claude/projects/-home-irvan-airaider/6c93706d-dca2-4574-8e43-c779fa62031f/workflows/scripts/unit-art-table-redo-wf_d3f2aa68-e4e.js`. Resume with `{scriptPath, resumeFromRunId}`.
+- **The tables:** 12 (race × gender) × 32 entries: the 31 existing skills plus a new Berserk entry. The quotas are in E-0041 `research/quotas-v2.json`, hit within ±1. The rules are in the script's RULES string and in the E-0041 README's last bullet.
+- **Each table goes through:**
+  1. an Opus draft, which records each sheet's current look;
+  2. a code check;
+  3. an Opus critic, which checks keeps against the images;
+  4. a reviser, looping to a fixpoint (5 rounds max).
+  - Then a cross-table critic, and up to 3 more rounds on the tables it flags.
+- **Its output** is `{quotas, tables: {key: {rows, history, converged, remaining, regen, medRegen}}, cross}`.
+- **Next:**
+  1. Read the result.
+  2. Save it to E-0041 (`table/redo-v2.json`, plus `raw/` for the history).
+  3. Publish a review page with each entry's four fields (body, archetype + twist, clothing + variant, keep or regen) and the regen count. Flag any unconverged tables and any protected medium sheets marked for regen.
+  4. Record the result and commit.
+  5. NO images until the designer OKs the tables. After approval, rewrite the specs for the regen rows, price the batch and generate only on the designer's word.
+- **Known:** catkin men become furry, so most of the 31 catkin-man sheets regenerate. Wolfkin and catkin men keep at most 2 ears-only entries each.
+- **Standing art rules for the table** (all designer; the script's RULES carries them):
+  - **Men:** bara and hunk are the majority. Humans have about 10 bara and elves a few. Fewer bare chests, some men clothed, including tight clothes.
+  - **Personas:** at most 4 per race and gender.
+  - **No petite or childlike characters,** ever. At most 1 hyper-muscular woman per race.
+  - **Two-handed women** are graceful katana or nodachi users.
+  - **Berserk:**
     - men are battle-crazed hunks with a two-handed weapon or bare hands;
     - dragonkin and wolfkin men fight with claws and fangs;
-    - the wolfkin berserker is as skimpy as possible while SFW;
+    - the wolfkin berserker is as skimpy as SFW allows;
     - women are wild variants.
-  - Graceful women two-handers (katana/nodachi), slender.
-  - Hyper-muscle swaps.
-  - New women archetypes: bimbo airhead, genki, gyaru, dandere, dojikko, chuunibyou.
-  - "I can fix him/her" types:
-    - ice king/queen;
-    - Bishop-type bitter cynic, very popular: one per race for men;
-    - sadistic prince/princess (affection through cruelty);
-    - heartless sellsword: one per race for men.
-- **Catkin and wolfkin men (designer):** catkin men become furry like wolfkin men; each race keeps at most 1–2 ears-only rows (E-0041 README, last bullet).
-- **Archetypes from E-0048 are a pool, not quotas:** adapt or drop the sci-fi/superhero ones for the medieval mercenary setting (designer: "dont FORCE them into the table").
-- **Reminders:** "Merciless assassin" is not an archetype (the designer). The designer wants it done properly "so we DONT HAVE TO KEEP REVISITING THIS".
-- **Process:** Claude's last per-race count script is in the scratchpad (`mix.py`), and the specs live in `experiments/E-0041-*/specs/*.json`. After approval: write the specs, publish a review page (`specs-page.mjs`), price the batch and generate only on the designer's word.
+  - **Archetypes to include:**
+    - bimbo airhead, genki, gyaru, dandere, dojikko and chuunibyou;
+    - ice king and queen;
+    - Bishop cynic and heartless sellsword, one per race for men at least;
+    - sadistic prince and princess.
+  - **Merciless assassin** is not an archetype.
+  - **No furry women:** catkin and wolfkin women are cat and wolf girls, dragonkin women are dragon girls.
+  - The designer wants it right "so we DONT HAVE TO KEEP REVISITING THIS".
+- **Protected medium sheets (21; keep unless a rule forces a change):**
+  - human-man Smithing;
+  - elf-woman Dual Wield and Frost Magic; elf-man Frost Magic and Athletics;
+  - dragonkin-woman Mining, Nature and Roguery; dragonkin-man Two-handed;
+  - catkin-woman Lore, Polearm and Single Weapon;
+  - wolfkin-man Polearm, Single Weapon, Smithing, Cooking and Doctor;
+  - wolfkin-woman Unarmed, Doctor and Negotiation;
+  - orc-woman Performance.
+
+  Note: catkin men all regenerate, since they become furry; no catkin man is a protected medium sheet.
+- **Files:** the specs are in `experiments/E-0041-*/specs/*.json` and the sheets in `raw/set/<race>-<gender>/<skill>.png`. The review-page builder is `specs-page.mjs`.
 
 ### Still open
 - **Balancer:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench with D-0331 to D-0334 in.
