@@ -171,3 +171,18 @@ Optional. The follow-up it suggests.
 - **Missing archetypes:** "swap some of the toned ones with another popular the "bimbo" archetype eg "no thoughts" archetype? youre missing some popular women archetypes". A proposal is with the designer.
 - **Catkin and wolfkin men, furry or ears-only (designer, 2026-11-03, for the table redo):** "for catkin males we defo want some to be a furry then just note this for later. and FEW of the catkin/wolfkin should be a (ears only) variant for males too (like 1-2 max). for men side". Claude's reading: catkin and wolfkin men are furry (anthro cats, anthro wolves), each race with at most 1–2 ears-only rows (a human man with the animal's ears and tail). Catkin and wolfkin women don't change (cat girls and wolf girls).
 - **No petite types at all (designer, 2026-11-03, on the E-0048 body counts): "yea, remove any petite/underage."** The redone table has no petite body type for any race or gender, including the "petite cute neko", "petite slender elf", "petite dragon girl" and "petite orc" entries in `research/quotas.json`. Their rows move to slender or curvy. E-0048's ratios are read with petite left out.
+
+**Table redo against the E-0048 ideal mix (2026-11-03; designer: "looks good. For the table, start with four rows per entry: body type, archetype (with sub), cltohing (with sub), and whether this needs to be regenned or resue.d iterate over it, dont just "once and done"."):**
+- **Quotas:** `research/quotas-v2.json` gives body and clothing-family counts per race and gender, 32 entries with Berserk. They were allocated from the ideal mix with race leanings by Claude:
+  - human men about 10 bara;
+  - elf men a few bara and more slender, lean and mature;
+  - no mature catkin, wolfkin or dragonkin men;
+  - orc and wolfkin men heavier;
+  - dragon girls more voluptuous, orc and wolf girls a little thicker;
+  - costume 1 entry in the human men and 1 in the elf women.
+- **Workflow:** `wf_d3f2aa68-e4e`. Each table is drafted by an Opus agent, which records each sheet's current state from its spec and image. Then it is iterated:
+  - a code check (quotas ±1, keep rows unchanged in body, clothing and fur, the fur rules, no mature kemono, at most 4 per archetype family, distinct twists);
+  - an Opus critic that verifies keeps against the images and checks setting fit;
+  - a reviser, looping until both pass (5 rounds max).
+  - After that, a cross-table critic and one more loop on the tables it flags.
+- **Protected:** the 21 medium sheets are kept unless a rule forces a change.

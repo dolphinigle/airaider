@@ -1,0 +1,266 @@
+{
+ "human": {
+  "man": {
+   "body": {
+    "hunk": 10,
+    "bara": 10,
+    "musclegut": 4,
+    "bear": 3,
+    "lean": 2,
+    "mature": 2,
+    "slender": 1
+   },
+   "clothing": {
+    "revealing": 6,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 1
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 12,
+    "slender": 9,
+    "voluptuous": 7,
+    "athletic": 3,
+    "thick": 1
+   },
+   "clothing": {
+    "revealing": 8,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ },
+ "elf": {
+  "man": {
+   "body": {
+    "hunk": 15,
+    "bara": 4,
+    "musclegut": 2,
+    "bear": 1,
+    "lean": 3,
+    "mature": 3,
+    "slender": 4
+   },
+   "clothing": {
+    "revealing": 7,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 11,
+    "slender": 12,
+    "voluptuous": 6,
+    "athletic": 3,
+    "thick": 0
+   },
+   "clothing": {
+    "revealing": 7,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 1
+   }
+  }
+ },
+ "catkin": {
+  "man": {
+   "body": {
+    "hunk": 12,
+    "bara": 9,
+    "musclegut": 5,
+    "bear": 3,
+    "lean": 2,
+    "mature": 0,
+    "slender": 1
+   },
+   "clothing": {
+    "revealing": 7,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 11,
+    "slender": 10,
+    "voluptuous": 7,
+    "athletic": 3,
+    "thick": 1
+   },
+   "clothing": {
+    "revealing": 8,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ },
+ "wolfkin": {
+  "man": {
+   "body": {
+    "hunk": 10,
+    "bara": 13,
+    "musclegut": 5,
+    "bear": 3,
+    "lean": 0,
+    "mature": 0,
+    "slender": 1
+   },
+   "clothing": {
+    "revealing": 7,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 12,
+    "slender": 9,
+    "voluptuous": 7,
+    "athletic": 3,
+    "thick": 1
+   },
+   "clothing": {
+    "revealing": 8,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ },
+ "orc": {
+  "man": {
+   "body": {
+    "hunk": 10,
+    "bara": 11,
+    "musclegut": 6,
+    "bear": 3,
+    "lean": 0,
+    "mature": 2,
+    "slender": 0
+   },
+   "clothing": {
+    "revealing": 7,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 12,
+    "slender": 7,
+    "voluptuous": 7,
+    "athletic": 4,
+    "thick": 2
+   },
+   "clothing": {
+    "revealing": 8,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ },
+ "dragonkin": {
+  "man": {
+   "body": {
+    "hunk": 12,
+    "bara": 11,
+    "musclegut": 5,
+    "bear": 3,
+    "lean": 1,
+    "mature": 0,
+    "slender": 0
+   },
+   "clothing": {
+    "revealing": 7,
+    "skimpy": 6,
+    "non-revealing, body-hugging": 5,
+    "armored": 4,
+    "skintight": 4,
+    "non-revealing, plain": 4,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "woman": {
+   "body": {
+    "curvy": 12,
+    "slender": 7,
+    "voluptuous": 10,
+    "athletic": 3,
+    "thick": 0
+   },
+   "clothing": {
+    "revealing": 8,
+    "skintight": 7,
+    "skimpy": 5,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 2,
+    "armored": 2,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ }
+}
