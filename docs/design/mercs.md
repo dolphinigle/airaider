@@ -182,6 +182,7 @@ Every Type has the same shape (D-0299):
 ## Images
 - **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316). A game never generates unit images.
 - **Berserk's art row is not made yet** (D-0333: 12 sheets, after the designer reviews the rows): until it ships, a unit whose top skill is Berserk shows the sheet of its next-highest skill. Claude's reading (build).
+- **Berserk's look** (designer, 2026-11-03, for the 12 sheets' prompts): "for berserker they should either wield two handed or bare-handed. in particular for dragonkin and wolfkin males can just use claw or bites. wolfkin berserker in particular should be as skimpy as possible -- its a berserker after all." So: a two-handed weapon or bare hands; dragonkin and wolfkin men may fight with claws or bites; the wolfkin Berserk sheets are as skimpy as possible (within the SFW art rules).
 - **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
 
 ## Not in v5

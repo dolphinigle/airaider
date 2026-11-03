@@ -84,7 +84,7 @@ const KIND_TRAIT_ICON: Record<string, string> = { race: '🧬', gender: '⚥', b
 export const traitIcon = (kind: string, name: string): string =>
   kind === 'race' ? RACE_ICON[name.toLowerCase()] ?? '🧬' : kind === 'gender' ? (/woman/i.test(name) ? '♀' : '♂') : KIND_TRAIT_ICON[kind] ?? '•';
 export const ATTR_ICON: Record<string, string> = { STR: '💪', DEX: '🤸', CON: '❤️', INT: '🧠', CHA: '💬' };
-export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'XP', CHA: 'quest gold' };
+export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'non-battle skills', CHA: 'quest gold' };
 
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === id);
 export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);

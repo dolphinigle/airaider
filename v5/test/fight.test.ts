@@ -405,7 +405,7 @@ describe('D-0333: Berserk (CON, self-buffs)', () => {
       expect(worthOf(a.id), a.id).toBeCloseTo(100, 6);
       expect(plainEffect(a.effect), a.id).not.toMatch(/\d|Strength|Block|Passive|HP/);
     }
-    expect(plainEffect(ABILITIES['berserk/mighty-attack']!.effect)).toBe('hits the target, makes its own next hit much stronger');
+    expect(plainEffect(ABILITIES['berserk/mighty-attack']!.effect)).toBe("hits the target, makes the merc's own next hit much stronger");
   });
 });
 

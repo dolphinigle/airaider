@@ -9,7 +9,7 @@ import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
@@ -40,7 +40,7 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
       <td><Stars n={v.star} /></td>
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t + g) ? <span className="note small"> works at {r1(eff)}</span> : null}</td>
+      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t + g) ? <span className="note small"> works at {r1(eff)} with {levelWhy(m, k)}</span> : null}</td>
       <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
     </tr>
   );
