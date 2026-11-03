@@ -186,3 +186,11 @@ Optional. The follow-up it suggests.
   - a reviser, looping until both pass (5 rounds max).
   - After that, a cross-table critic and one more loop on the tables it flags.
 - **Protected:** the 21 medium sheets are kept unless a rule forces a change.
+- **Result (2026-11-04):** all 12 tables converged with nothing left open: 9 rounds each, including the cross-table pass. 215 Opus agents ran in 4.2 h. The table is in `table/redo-v2.json`; the full history is in `raw/redo-v2-full.json`.
+  - **197 kept, 175 regenerated, 12 new (Berserk).** That's 187 sheets, about $1.70 at low quality.
+  - **Regens by table:** human men 14, human women 11, elf men 18, elf women 9, catkin men 29 (all now furry except 2 ears-only), catkin women 12, wolfkin men 15, wolfkin women 9, orc men 16, orc women 15, dragonkin men 18, dragonkin women 9.
+  - **None of the 21 protected medium sheets regenerates.**
+  - **Archetypes:**
+    - Men: 35 families. The top ones are gentle giant 17, stoic warrior 17, Bishop cynic 12, genius scientist 11 and showman 10, with golden himbo at 8.
+    - Women: 33 families. The top ones are genki 19, kuudere 18 and onee-san 15.
+  - **Review page:** `redo-page.mjs` (thumbnails from `thumbs.py`), published at https://claude.ai/artifact/NE6GzYBvVtMKZh3fQBWNW6. It is waiting on the designer.

@@ -69,7 +69,10 @@
   - Men: revealing 23%, skimpy 18%, non-revealing body-hugging 14%, armored 14%, skintight 13%, non-revealing plain 11%, uniform 7% (plain 4, hugging 3), costume 1%.
   - Women: revealing 26%, skintight 23%, skimpy 17%, uniform 19% (plain 11, hugging 8), non-revealing 10% (hugging 6, plain 4), armored 5%, costume 1%.
 
-### In flight: the E-0041 table redo (workflow `wf_d3f2aa68-e4e`, task `wmqzn6q0f`)
+### In flight: the E-0041 table redo, done; waiting on the designer's review
+- **Result (2026-11-04):** all 12 tables converged. 197 kept, 175 regenerated and 12 new (187 sheets, about $1.70 at low), and no protected medium sheet regenerates. The table is in E-0041 `table/redo-v2.json`. The review page is https://claude.ai/artifact/NE6GzYBvVtMKZh3fQBWNW6 (`redo-page.mjs`). Next: iterate on the designer's feedback; images only on their OK.
+
+#### How it was run (workflow `wf_d3f2aa68-e4e`)
 - **The designer's brief:** "start with four rows per entry: body type, archetype (with sub), cltohing (with sub), and whether this needs to be regenned or resue.d iterate over it, dont just "once and done"".
 - **The script:** `~/.claude/projects/-home-irvan-airaider/6c93706d-dca2-4574-8e43-c779fa62031f/workflows/scripts/unit-art-table-redo-wf_d3f2aa68-e4e.js`. Resume with `{scriptPath, resumeFromRunId}`.
 - **The tables:** 12 (race × gender) × 32 entries: the 31 existing skills plus a new Berserk entry. The quotas are in E-0041 `research/quotas-v2.json`, hit within ±1. The rules are in the script's RULES string and in the E-0041 README's last bullet.
