@@ -8,39 +8,51 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Next: build v5 (D-0322)
+## Where we are (2026-11-03, before a compact)
 
-Claude builds v5 autonomously in ultracode and balances it until it is good for the designer to play (designer: "code v5, balance proper, until u think its good for me to play"). v4's build rules carry over: a prototype; one engine, two UIs (D-0201); the GUI gamey and from the UI mock (D-0320); a text UI made for an agent; AI modes off, Luna, Sonnet, Haiku. Bring the designer only core design gaps, as proposed decisions; details are Claude's.
+**`v5-playable` is tagged** (commit `66fbc558`, then NOW.md fixes). How to play: [v5/PLAY.md](../v5/PLAY.md) (`cd v5 && npm run gui` → http://localhost:5175). The designer's plan (2026-11-02): "for balancing u can get it to a decent state after this then ill start playing. after i play i can let you either balance more or ill have some direct feedbacks." So the designer now plays, and then brings more balance work or direct feedback.
 
-- **B0/B1 done (2026-11-02):** handoff check fixed; design pages in [design/](design/README.md) (loop, base, mercs, combat, quests, prestige, ui-ai), each verified against its decisions; no core gaps. The scaffold and data port are in `v5/`.
-- **B2 done:** the build plan is **D-0323** (stages 1–8, balance before and after, the `v5-playable` exit check). The machine has 4 cores: about 2 agents at once, heavy commands serial.
-- **Stages 1–6 done** (commits `01599d1a`, `c13db71f`): paper balance (E-0038), engine and agent text UI, auto-player and bench, balance rounds 1–3 (E-0039), AI layer (E-0040: Haiku 146/148 ok).
-- **Stage 7 done** (commit `66426d1a`): the GUI from the mock (15 screens, Playwright verify, text parity); balance rounds 4–5. **Building sheets done** (commit `271e264f`): all 38 buildings, gpt-image-2 low 2x2 tiers, $0.28 (D-0317), in `v5/public/img/buildings/`.
-- **Designer rulings since:** **D-0324** (checks use the skill's attribute, not stars: effective level = skill × (1 + 0.10 × (attr − 10)); a fixed heal after each fight; make-until production targets) and **D-0325** (the attribute bonus is universal, home work too). Both committed.
-- **Rounds 6–7, exit bench, audits, smoke done** (commit `4e59422f`, E-0039 done): D-0324/D-0325 built; the board level follows the squad's fighting strength (the designer's "third best fighter" note); even-threat battle mods; check skills vary; tier-2 wood −25%. 248 tests, vite build, Playwright GUI and a text smoke all pass. **Exit bench (12 seeds × 240 weeks):** every pass line holds except two: gold is the wall in 68–90% of blocked weeks (line: ≤60%; 1–30% of it is goods bought at the Market) and stock piles past 10 weeks on 6 of 12 seeds late. Playtest 5 (round 6) scored **7/10**; round 7 is not yet played by hand.
-- **Core gaps from the audits, all answered:** (1) gold wall: Claude's reading (Market-bought goods count as a goods wall; built in round 8). (2) need goods stay manual (designer). (3) battle attributes: **D-0328** (designer: "i agree with your pick on battle attributes"), so D-0298's combat effects stay. (4) mid-fight Retreat: **D-0326**, built in round 8. (5) fixed art set: **D-0327**.
-- **E-0042 done (commit `83b7081e`): the exit playtests fail the 7/10 line.** Both 40-week round-7 playtests scored 6/10; the Sonnet run passed (304 calls, no errors). Top problem: the fight estimate under-reads a fight's HP cost 1.3–2.3×, so runs shown at 83–96% wipe (likely `P.fight.estimateCal`). Also: fighter-curve cliffs, Morale swings from fighters holding need Jobs, checks that fall back to absent skills. 6 bugs fixed with tests (256 pass).
-- **Round 8 done (E-0043, commit `651cb8ce`):** both 40-week playtests score **7/10** (seed 108 offline; seed 109 Sonnet, 285/290 calls ok). The shown odds play the real fight out and match the runs within 2–3 points; D-0326 mid-fight Retreat is built. The exit bench holds every line except gold as the wall on 2 of 12 seeds (late tier-4 costs). Open for later: the board flips on Weak/Resist, squad order outweighs squad choice, healing is slow, rooms and planks are the real limit, gold piles up late, the Trader's stall is a chore.
-- **Art cut (commit `78ff5ae7`):** `v5/scripts/cut-unit-sheets.py` keys, crops and writes the whole set at full resolution (the game ships on Steam) to `v5/public/img/units/` (3,024 webp, 149 MB) and `v5/src/web/unit-art.json` (postures, foe keys). The Leadership faces are placed by hand (`FACE_TOP`).
-- **Stage 8 done** (commits `9989bf49` art cut, `d33162f7` GUI wiring): the fixed set shows on every screen (D-0327), D-0316 code gone, `test/gui/art.mjs`. A bug the art check exposed is fixed as **D-0330** (`fa9c3cba`: a dimmed upgrade scales only what it unlocked; a shortfall used to switch whole need buildings off, Morale 8 → 0).
-- **D-0329 built (E-0044, commit `cecbf3e6`):** without a Trader the stall sells the 1★ recruit, 2 of the week's wares and the tier-1 goods at 5; a Trader opens the full stall and premium tickets (the late gold sink). Bench seeds 1–6: every line but gold as the wall on seed 2 (67%). The auto-player rarely buys premiums, so their price waits on the designer's play.
-- **`v5-playable` tagged (2026-11-03).** How to play: `v5/PLAY.md` (`npm run gui` → http://localhost:5175). **Now: the designer plays**, then gives more balance work or direct feedback.
-- **The designer's plan (2026-11-02):** "finish generating set. for balancing u can get it to a decent state after this then ill start playing. after i play i can let you either balance more or ill have some direct feedbacks." So: (1) finish the set and check it (failed or bad sheets get re-rolled; show a contact sheet); (2) stage 8: wire the art (crop the splash and six sprites, key out the magenta, scale by `HEIGHTS` and `posture`, attack and work cells about double-wide; mercs and captives by race, gender and top skill, foes by family; remove the D-0316 hire-image code) into `v5/public/img/units/`; (3) balance to a decent state (round 8's playtests ≥ 7/10, else another round); (4) the exit check (typecheck, tests, vite build, Playwright GUI, a text smoke), tag `v5-playable`, and a note to the designer on how to play; (5) the designer plays, then gives more balance work or direct feedback.
-- **Small leftovers** (from E-0042): the header's level cap shows the roster's lowest; the run line's paid-vs-banked gap is unexplained; met recruits pile up on Unknowns; AI text repeats catchphrases, every leveling merc asks for "a sharper blade", and drop lines describe objects as people.
+## Next task: make the game playable over LAN (designer, 2026-11-03)
 
-**Unit art (E-0041, D-0327): the set is DONE and reviewed** (designer, 2026-11-03: "rest looks good"). All 384 sheets are in `experiments/E-0041-…/raw/set/<race>-<gender>/<skill>.png` (372 units, 2048x1024, a splash on the left third plus six sprites: top row idle, walk, wide attack; bottom row hurt, celebrate, wide work, so each row splits 1:1:2) and `raw/set/foes/<name>.png` (12 foes: **four sprites, no splash**, a 2x2 grid of idle, walk, attack and hurt, each cell half the image wide; designer: "foes dont need splash art"). Magenta background; game crops, keys and scales. `raw/` is gitignored, so the sheets exist only on this machine until copied into `v5/public/`. `manifest.json` holds the costs: about $7.10 in all, a few dozen at medium at the designer's word. `set.mjs` regenerates any missing sheet; `gen.mjs spec <file> <skill>` makes one, with `QUALITY=medium` as an option. Old versions are in `raw/set/_old*`. Contact page: claude.ai/artifact/1m2DNJFZBhkfGsoZKg634z. Samples page: claude.ai/artifact/MnuGi3n9sGMUhMVKRtQhwg. Specs page: claude.ai/artifact/L5gyUgVarYFUm7NAMU3kMn.
-- **Rules the designer set while reviewing** (all in `prompt.mjs`, the specs and memory `character-art-appeal.md`):
-  - adults only, never childlike;
-  - no furry girls (wolfkin women are wolf girls; dragonkin women are dragon girls);
-  - at most one hyper-muscular woman per race;
-  - no tongue-out;
-  - Athletics sheets are sleeveless day-laborer mercs;
-  - any other person in a pose is a dark silhouette;
-  - every cell is self-contained, with a short effect burst "for example";
-  - the splash shows only the character, from a full-body camera distance;
-  - low splashes (`posture` kneeling, crouching or sitting) are drawn at the scale where a tall character standing would fill the panel;
-  - wide attack and work cells;
-  - the whole body, with exactly two arms and two legs.
+The designer: "then i want u to make the game playble over lan". Start here after the compact.
+- **What exists:** `npm run gui:lan` (`scripts/gui.mjs --host`) runs Vite with `--host`. The AI proxy (server/main.ts, port 3212) stays local and is reached through Vite's proxy (check `v5/vite.config.ts`).
+- **To check:** it binds 0.0.0.0, and the LAN URL is printed. The GUI reaches the AI only through relative URLs (no `localhost:3212` hard-coded in src/web). The proxy rejects nothing from LAN origins. Each browser keeps its own save in localStorage, so export/import is the way to move a save. The firewall needs port 5175 open.
+- **What "playable over LAN" may also need:** a production mode (`vite build` + a small static server with the AI proxy on one port) so another machine plays without the dev server. Each browser keeps its own save; there is no shared game.
+- **Test it** on port 5199 only: `--host --port 5199`, reached from the machine's LAN IP with curl/Playwright. Never touch 5175/3212 (the designer's own server), 5174/3211 (v4), and never pkill -f. Then update PLAY.md with the LAN steps, and add a decision if a production server is added (`decided-by: claude`).
+
+## How far the balancer has gone (D-0321 metrics, balance.md §2)
+
+The bench is 12 seeds × 240 weeks, offline, played by the auto-player (`npm run -s cli -- bench`). Playtests are 40 weeks by hand in the text UI, by a fresh Opus agent, scored for "good for the designer to play" (D-0323's line: 7/10).
+
+| Round | Record | Main changes | Playtests | Bench lines failing |
+|---|---|---|---|---|
+| 1–3 | E-0039 | first numbers, goods at the Market, Inn and Market odds | — | several |
+| 4–5 | E-0039 | standing Market stock, need goods at the Market | 7/10 (round 6) | gold wall, piles |
+| 6–7 | E-0039, E-0042 | D-0324/D-0325 built, the board follows squad strength, even battle mods | 6/10, 6/10 | gold wall 68–90%, stock piles on 6/12 seeds |
+| 8 | E-0043 | odds played out (64 runs, HP carried), D-0326 mid-fight Retreat, foe form luck, medium/hard threat 1.1/1.0, Trainees drill battle skills, short goods shared out, Send names what's left at home, fair checks | **7/10, 7/10** | gold wall on 2/12 seeds |
+| 9 | E-0044 | D-0329 Market (small stock without a Trader, premium tickets); D-0330 (dimmed upgrades scale only what they unlocked) | — (bench only) | gold wall on 1 of seeds 1–6 (seed 2, 67%) |
+
+- **Quest results now:** easy 100% won, medium 93%, hard 93%; checks pass 49% at mean odds 48%. No seed ever has 3 weeks without progress; Morale-walled 15%; the longest pile is 9 weeks.
+- **Open balance problems, ranked (E-0043 playtests, E-0044):**
+  1. The board flips between sure and hopeless, mostly on the foes' Weak/Resist.
+  2. Squad order outweighs which mercs go, and nothing hints at it.
+  3. Injuries pile up faster than one Doctor heals (one injury per 2–3 weeks, 2 Patient slots, Patients re-placed by hand after questing).
+  4. Rooms past 12 (Dormitory T3) and planks (Workshop T2 + upgrade) are the real mid-game limit; gold and Prestige pile up from week ~20–32.
+  5. Late tier-4 gold costs are the remaining gold wall.
+  6. Premium tickets are unmeasured (the auto-player rarely buys them); a premium recruit's level raises its price, not its strength (recruits start at Lv 1).
+  7. Chores: Strangers pile up on Unknowns; the header's level cap can show 1 in a hire week.
+- **AI text (Sonnet stand-in, 285/290 ok):** catchphrase repeats ("teach me something harder", "a sharper blade"), non-fighters' backstories about swords, drop lines that describe objects as people, a Stranger renamed after the reveal line.
+- **Levers already built:** `cli calib` (shown vs real odds), `cli curve` (the fighter curve by week, squad size and difficulty), `cli bench --set k=v`.
+
+## The build (D-0322, D-0323): done
+
+- **B0–B2, stages 1–7** (commits `01599d1a`, `c13db71f`, `66426d1a`, `271e264f`, `4e59422f`): engine, text UI, auto-player, bench, AI layer (E-0040), GUI from the mock (15 screens), 38 building sheets (D-0317).
+- **Stage 8, the unit art** (E-0041, D-0327): 384 sheets made once (about $7.10). `v5/scripts/cut-unit-sheets.py` keys, grounds and cuts them at full resolution (the game ships on Steam, not the web) into `v5/public/img/units/` (139 MB). The Leadership faces are placed by hand (`FACE_TOP`). The GUI wiring is in commit `d33162f7`; `test/gui/art.mjs` checks every screen. Art flaws the cutter can't fix: work poses show the top skill's work, not the Job; `catkin-man/roguery`'s splash is clipped; some work cells have walls or a background person.
+- **Designer rulings in the build:** D-0324, D-0325 (checks and home work use the attribute bonus), D-0326 (mid-fight Retreat), D-0327 (fixed art set), D-0328 (battle attributes stay), D-0329 (Market small stock, premium tickets). Claude: D-0330.
+- **Checks at the tag:** typecheck clean, 279 tests, vite build, GUI scripts (week, retreat, screens, art), a 12-week text smoke.
+
+**Unit art (E-0041, D-0327), for reference.** The sheets are in `experiments/E-0041-…/raw/set/` (gitignored: this machine only). Unit sheets are 2048x1024: the splash fills the left third, and the sprites sit in two rows split 1:1:2 (idle, walk, wide attack; hurt, celebrate, wide work). Foe sheets are a 2x2 grid (idle, walk, attack, hurt). `set.mjs` and `gen.mjs` remake sheets. The contact, samples and specs pages are claude.ai/artifact/1m2DNJFZBhkfGsoZKg634z, claude.ai/artifact/MnuGi3n9sGMUhMVKRtQhwg and claude.ai/artifact/L5gyUgVarYFUm7NAMU3kMn. The designer's art rules are in `prompt.mjs` and memory `character-art-appeal.md`.
+
 **Build notes** (where the decisions leave a reading to Claude; the handoff check found these):
 - **Balance is measured by progress, not a schedule (D-0321).** It replaces D-0302's plan to check the 1.2–1.35 band over the reference path: the metrics are weeks with no progress, the gap to the next goal, and whether XP, Morale and Prestige stay in step. D-0302's band, D-0297's +20% a level and D-0306's 85–115%/s are starting sketches.
 - **The exit check for `v5-playable`** is set in B2 from D-0321's metrics: auto-played seeds over many weeks with no no-progress weeks and XP, Morale and Prestige in step, plus Claude's own full text playtest that feels good and hard.
