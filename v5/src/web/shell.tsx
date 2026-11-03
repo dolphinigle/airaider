@@ -1,13 +1,14 @@
 // The app frame: the top bar on every screen (D-0320: Week, Gold, Prestige, Morale, Terror, Level cap; the AI mode menu, D-0322),
 // the save menu (export, import, back to the title), the start screen (new game with a seed, continue, import) and the toasts.
 
-import { useRef, useState, type Dispatch, type SetStateAction } from 'react';
+import { useCallback, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameState } from '../engine/types';
 import { topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { SAVE, load, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { r1 } from './look';
+import { AiLog } from './ai-log';
 
 
 // ------------------------------------------------------------ the AI mode menu (v4's, D-0211, D-0275, D-0322)
@@ -20,6 +21,12 @@ const PICKS: { m: AiMode; label: string; missing: string }[] = [
 ];
 export function AiMenu({ ai, busy, wide }: { ai: GuiAi; busy?: number; wide?: boolean }) {
   const can = (m: AiMode): boolean => m === 'off' || ai.available[m as Exclude<AiMode, 'off'>];
+  const [log, setLog] = useState(false); // the AI log, as v4's (🧾 beside the ✍ choice)
+  const closeLog = useCallback(() => setLog(false), []);
+  const logBtn = <>
+    <button type="button" className={`btn small ai-log-btn ${wide ? '' : 'bar'}`} title="AI log: every AI call's prompt and answer" onClick={() => setLog(true)}>🧾{wide ? ' AI log' : ''}</button>
+    {log && <AiLog ai={ai} onClose={closeLog} />}
+  </>;
   if (wide) return (
     <div className="ai-row">
       <span className="uh">✍ AI text</span>
@@ -27,10 +34,11 @@ export function AiMenu({ ai, busy, wide }: { ai: GuiAi; busy?: number; wide?: bo
         {PICKS.map(p => <button key={p.m} type="button" role="radio" aria-checked={ai.mode === p.m} aria-pressed={ai.mode === p.m} disabled={!can(p.m)}
           title={can(p.m) ? p.label : `Unavailable: ${p.missing}`} onClick={() => ai.setMode(p.m)}>{p.label}</button>)}
       </span>
+      {logBtn}
       <small className="note">{ai.any ? (ai.mode === 'off' ? 'Plain engine text only.' : 'The AI writes quests, runs and recruits; the plain text shows until it lands.') : 'No AI proxy (npm run gui starts it): plain engine text only.'}</small>
     </div>
   );
-  return (
+  return (<>
     <label className={`ai-menu ${ai.mode !== 'off' ? 'on' : ''}`} title={`AI text: ${ai.mode}${busy ? ` · writing ${busy}` : ''}`}>
       <span aria-hidden>✍</span>
       <select value={ai.mode} onChange={e => ai.setMode(e.target.value as AiMode)} aria-label="AI text">
@@ -38,7 +46,8 @@ export function AiMenu({ ai, busy, wide }: { ai: GuiAi; busy?: number; wide?: bo
       </select>
       {busy ? <span className="ai-dots" /> : null}
     </label>
-  );
+    {logBtn}
+  </>);
 }
 
 // ------------------------------------------------------------ saves (localStorage, export / import)

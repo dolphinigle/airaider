@@ -59,7 +59,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **Each screen's text form follows the mock's notes:** the base grid as a list of buildings with tier and workers; the Dormitory as rooms with merc and relic; the run as log lines (D-0317, D-0318, D-0320).
 - **`auto --weeks N`:** an auto-player plays whole weeks, reading only the choices and the shown state (D-0322, D-0323).
 - **`bench --seeds N --weeks N [--set k=v]`** runs auto-played seeds offline and prints D-0321's progress metrics (D-0321, D-0323). It is a heavy command and runs alone (D-0323).
-- **`--ai off|luna|sonnet|haiku`** picks the AI mode (D-0323); `ailog` reads the AI call log and `prompts` renders one prompt of each call kind (v4's CLI, carried over by D-0322).
+- **`--ai off|luna|sonnet|haiku`** picks the AI mode (D-0323); `ailog` reads the AI call log and `prompts` renders one prompt of each call kind (v4's CLI, carried over by D-0322). The GUI's 🧾 beside the ✍ AI menu opens the same log: every call, newest first, with totals, and each row's prompt and raw answer (v4's AI log, designer 2026-11-03: "add ai log like in v4").
 
 ## AI modes
 

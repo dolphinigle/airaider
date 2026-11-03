@@ -15,7 +15,7 @@ Open **http://localhost:5175**. Pick a seed (or 🎲) and **New game**. The game
 - **Off**: plain text.
 - **Sonnet** and **Haiku**: they run through the `claude` CLI.
 
-The rules are the same in every mode.
+The rules are the same in every mode. **🧾** beside the dropdown opens the AI log: every call's prompt and answer, with token and cost totals.
 
 ## A week
 
