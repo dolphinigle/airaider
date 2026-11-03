@@ -20,7 +20,8 @@
   - every merc has exactly 2 abilities, and weak half-power ones fill the gaps;
   - each weak ability is based on one of the merc's top non-battle skills and is trained by fights; the AI picks and names it.
 - **E-0045 (round 10 bench):** wins hold at 99/95/92%. Seed 4 opens slowly with one fighter, giving a 19-week pile.
-- **Next balancer step:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench.
+- **Next balancer step:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench (D-0332's attribute factor is in too).
+- **After that re-bench:** restore `balance-r7.test.ts` "check skills vary" to its 3-skills / top-under-50% bar (relaxed to 2 / 60% for D-0332, commit `907298af`).
 - The designer plays and brings feedback.
 
 ## How far the balancer has gone (D-0321 metrics, balance.md §2)

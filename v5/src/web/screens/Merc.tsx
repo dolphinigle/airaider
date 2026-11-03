@@ -31,7 +31,7 @@ function Art({ m }: { m: Merc }) {
 
 function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
-  const attrName = skillAttr(k), common = (COMMON_SKILLS as readonly string[]).includes(k);
+  const attrName = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), common = (COMMON_SKILLS as readonly string[]).includes(k);
   // D-0332: battle, specific or common by row colour (the legend under the table)
   const [cls, why] = isBattleSkill(k) ? ['sk-battle', 'Battle skill: its ability fights at this level'] : common ? ['sk-common', 'Common skill: everyone has it'] : ['sk-specific', 'Specific skill: this merc\'s own'];
   return (
@@ -40,7 +40,7 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
       <td><Stars n={v.star} /></td>
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(effLevel(m, k)) !== r1(t + g) ? <span className="note small"> works at {r1(effLevel(m, k))}</span> : null}</td>
+      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t + g) ? <span className="note small"> works at {r1(eff)}</span> : null}</td>
       <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
     </tr>
   );

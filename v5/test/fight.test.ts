@@ -229,9 +229,11 @@ describe('combat.md checklist: hits, levels and the budget', () => {
 
   it('D-0332: every battle skill has an attribute; its ability fights at the factored level; STR still adds damage fight-wide', () => {
     for (const k of BATTLE_SKILLS) expect(ATTRS, k).toContain(SKILL_ATTR[k]);
-    for (const a of ATTRS) expect(BATTLE_SKILLS.filter(k => SKILL_ATTR[k] === a).length, a).toBeLessThanOrEqual(3); // three each once Berserk joins CON (D-0333)
-    expect(['Two-handed', 'Polearm', 'Throwing'].map(k => SKILL_ATTR[k as never])).toEqual(['STR', 'STR', 'STR']);
-    expect([SKILL_ATTR.Unarmed, SKILL_ATTR['Dark Magic']]).toEqual(['CON', 'CHA']);
+    const table = Object.fromEntries(ATTRS.map(a => [a, BATTLE_SKILLS.filter(k => SKILL_ATTR[k] === a).sort()]));
+    expect(table).toEqual({ // D-0332's table; D-0333's Berserk will make CON three
+      STR: ['Polearm', 'Throwing', 'Two-handed'], DEX: ['Dual Wield', 'Shooting', 'Single Weapon'], INT: ['Fire Magic', 'Frost Magic', 'Lightning Magic'],
+      CHA: ['Animal Companion', 'Dark Magic', 'Holy Magic'], CON: ['Unarmed', 'Weapon and Shield'],
+    });
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['two-handed/heavy-strike'], 5);
     m.skills['Two-handed']!.level = 4;
     m.attrs.STR += 10 - attr(m, 'STR');

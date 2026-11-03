@@ -18,8 +18,8 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
-  // D-0325, D-0332: every skill shows its attribute and the level it works at ("works at 6 with CON 12")
-  const a = skillAttr(k), eff = effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${a} ${attr(m, a)})` : ''}`;
+  // D-0325, D-0332: every skill shows its attribute and the level it works at ("works at 6 with CON 12"); a battle skill's is the level its ability fights at (floored at 1)
+  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${a} ${attr(m, a)})` : ''}`;
   return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
 };
 
