@@ -9,7 +9,7 @@ import {
 import { fightMerc } from '../src/engine/fight';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  ABILITIES, BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
+  ABILITIES, BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Run } from '../src/engine/types';
 
@@ -647,6 +647,8 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     const s = game(6), m = newMerc(s, { battle: 1 }), w = m.weak[0]!;
     s.roster.mercs.push(m);
     m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;
+    const a = SKILL_ATTR[w.base];
+    m.attrs[a] += 10 - attr(m, a); // the base skill's attribute at 10 (D-0332's factor, tested in fight.test.ts)
     const at = (): number => fightMerc(s, m, maxHp(m)).abilities.find(a => a.weak && a.skill === w.base)!.level;
     expect(at()).toBe(skillLevel(m, w.base));
     expect(at()).toBe(4);

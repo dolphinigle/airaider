@@ -26,8 +26,18 @@ export type SkillName = BattleSkill | WorkSkill;
 export const WORK_SKILLS: readonly WorkSkill[] = [...COMMON_SKILLS, ...SPECIFIC_SKILLS];
 export const ALL_SKILLS: readonly SkillName[] = [...BATTLE_SKILLS, ...WORK_SKILLS];
 
-/** D-0298: each non-battle skill's attribute (+1% worker output a point from 10). */
-export const SKILL_ATTR: Record<WorkSkill, Attr> = {
+/**
+ * Every skill's attribute (D-0298 for the work skills, D-0332 for the battle skills, three per attribute): the attribute
+ * scales the skill's level through D-0325's rule (roster `effLevel`). A new skill must be added here (the Record type checks it).
+ */
+export const SKILL_ATTR: Record<SkillName, Attr> = {
+  // D-0332: the battle skills (D-0333's Berserk will join CON)
+  'Two-handed': 'STR', Polearm: 'STR', Throwing: 'STR',
+  'Dual Wield': 'DEX', 'Single Weapon': 'DEX', Shooting: 'DEX',
+  'Weapon and Shield': 'CON', Unarmed: 'CON',
+  'Fire Magic': 'INT', 'Frost Magic': 'INT', 'Lightning Magic': 'INT',
+  'Holy Magic': 'CHA', 'Dark Magic': 'CHA', 'Animal Companion': 'CHA',
+  // D-0298: the work skills
   Nature: 'INT', Athletics: 'CON', Mining: 'STR',
   Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Performance: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
   Intimidation: 'STR', Lore: 'INT', Smithing: 'STR', Roguery: 'DEX', 'Animal Handling': 'CHA', Doctor: 'INT', Alchemy: 'INT',

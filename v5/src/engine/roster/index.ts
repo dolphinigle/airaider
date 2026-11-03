@@ -70,23 +70,26 @@ export function skillLevel(m: Merc, skill: SkillName): number {
   return trainedLevel(m, skill) + gearBonus(m, skill);
 }
 
-/** The attribute a skill reads (D-0298's pairs), or null for the 14 battle skills (D-0325: they keep their combat effects). */
-export const skillAttr = (skill: SkillName): Attr | null => (isWorkSkill(skill) ? SKILL_ATTR[skill] : null);
+/** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
+export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
 
 /**
- * D-0325 (D-0324 for checks): the level a skill works at, everywhere it is used (home work, Job output, checks): effective
- * skill level × (1 + 10% a point of its attribute from 10), points below 10 lowering it the same way. Battle skills: the
- * effective level as it is (D-0298's STR/DEX/CON effects apply in the fight). Every use goes through here.
+ * D-0325 (D-0324 for checks, D-0332 for battle skills): the level a skill works or fights at, everywhere it is used (home
+ * work, Job output, checks, an ability's level, Power, the board's fight level): effective skill level × (1 + 10% a point
+ * of its attribute from 10), points below 10 lowering it the same way. Every use goes through here. (STR/DEX/CON keep
+ * their small fight-wide effects on top, D-0298, D-0332.)
  */
 export function effLevel(m: Merc, skill: SkillName): number {
-  const a = skillAttr(skill);
-  return a ? Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, a) - 10))) : skillLevel(m, skill);
+  return Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, skillAttr(skill)) - 10)));
 }
+
+/** D-0332 (D-0331 for weak abilities): the level an ability fights at: its skill's effLevel, floor 1. */
+export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, effLevel(m, skill));
 
 /** D-0325, for the screens: "5" or "5 (6 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
 export function effLevelText(m: Merc, skill: SkillName): string {
   const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill)), a = skillAttr(skill);
-  return a && eff !== lv ? `${lv} (${eff} with ${a} ${attr(m, a)})` : `${lv}`;
+  return eff !== lv ? `${lv} (${eff} with ${a} ${attr(m, a)})` : `${lv}`;
 }
 
 /** HP from level and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */

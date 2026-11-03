@@ -2,8 +2,8 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { estimateFight, estimateQuest, fightMerc, makeFoes, power, runFight, SPECS, worthOf } from '../src/engine/fight';
-import { maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
-import { ABILITIES, ABILITY_DATA, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, WEAK_IDS, type BattleMod, type DamageType } from '../src/engine/data';
+import { attr, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
+import { ABILITIES, ABILITY_DATA, ATTRS, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, SKILL_ATTR, WEAK_IDS, type BattleMod, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
 import type { FightEvent, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
@@ -200,7 +200,8 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     const fa = fightMerc(s, m, 100).abilities;
     expect(fa).toHaveLength(2);
     expect(fa.every(a => a.weak && a.damageType === 'Physical' && a.mods.length === 0)).toBe(true);
-    expect(fa[0]!.level).toBe(5); // trained level, no attribute factor
+    // D-0332 (replacing D-0331's "no attribute factor"): the base skill's level × its attribute factor
+    expect(fa[0]!.level).toBeCloseTo(5 * (1 + P.roster.skillAttr * (attr(m, SKILL_ATTR[w0!.base]) - 10)), 6);
     expect(fa[0]!.skill).toBe(w0!.base);
     expect(fa[1]!.skill).toBe(w1!.base);
     expect(fa[0]!.hit).toBeCloseTo((ABILITIES[w0!.ability]!.pctPerSec / 100) * ABILITIES[w0!.ability]!.cooldown * fa[0]!.baseDps, 6);
@@ -213,6 +214,7 @@ describe('combat.md checklist: hits, levels and the budget', () => {
 
   it('C10: damage scales with the ability\'s skill level, gear decimals included', () => {
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['dual-wield/quick-strike'], 5);
+    m.attrs.DEX += 10 - attr(m, 'DEX'); // Dual Wield's attribute at 10: the factor is 1 (D-0332, tested below)
     const at = (lv: number): number => { m.skills['Dual Wield']!.level = lv; return fightMerc(s, m, 100).abilities[0]!.hit; };
     expect(at(4)).toBeGreaterThan(at(3));
     const h3 = at(3), h4 = at(4);
@@ -223,6 +225,23 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     expect(fa.level).toBeCloseTo(3 + P.gear.modPerStar, 6);
     expect(fa.hit).toBeGreaterThan(h3);
     expect(fa.hit).toBeLessThan(h4);
+  });
+
+  it('D-0332: every battle skill has an attribute; its ability fights at the factored level; STR still adds damage fight-wide', () => {
+    for (const k of BATTLE_SKILLS) expect(ATTRS, k).toContain(SKILL_ATTR[k]);
+    for (const a of ATTRS) expect(BATTLE_SKILLS.filter(k => SKILL_ATTR[k] === a).length, a).toBeLessThanOrEqual(3); // three each once Berserk joins CON (D-0333)
+    expect(['Two-handed', 'Polearm', 'Throwing'].map(k => SKILL_ATTR[k as never])).toEqual(['STR', 'STR', 'STR']);
+    expect([SKILL_ATTR.Unarmed, SKILL_ATTR['Dark Magic']]).toEqual(['CON', 'CHA']);
+    const s = newGame({ seed: 2 }), m = gameMerc(s, ['two-handed/heavy-strike'], 5);
+    m.skills['Two-handed']!.level = 4;
+    m.attrs.STR += 10 - attr(m, 'STR');
+    const at10 = fightMerc(s, m, 100).abilities[0]!;
+    expect(at10.level).toBeCloseTo(4, 6);
+    m.attrs.STR += 3; // STR 13: the level × 1.3, and the fight-wide +1% a point on top
+    const at13 = fightMerc(s, m, 100), ab = at13.abilities[0]!;
+    expect(ab.level).toBeCloseTo(4 * (1 + 3 * P.roster.skillAttr), 6);
+    expect(at13.damageMult).toBeCloseTo(fightMerc(s, { ...m, attrs: { ...m.attrs, STR: m.attrs.STR - 3 } }, 100).damageMult + 3 * P.fight.attrDamage, 6);
+    expect(ab.hit).toBeGreaterThan(at10.hit * (1 + 3 * P.fight.attrDamage)); // more than STR's fight-wide share alone
   });
 
   it('C11: a sure hit ignores Evasive\'s cut; a plain hit takes it', () => {

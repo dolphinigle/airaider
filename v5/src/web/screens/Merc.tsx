@@ -1,14 +1,15 @@
 // Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (the fixed set's
 // sheet for its race, gender and top skill, D-0327); name, star, level, backstory; XP and the Level up click gated by Morale;
 // HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
-// sheet) and weak abilities (D-0331: base skill, its level, half power); work skills (common or specific, star, level, cap, attribute, gear); traits by kind; injuries; gear and locker
+// sheet) and weak abilities (D-0331: base skill, its level, half power); skills, battle and work (D-0332: battle, common or specific by row
+// colour; star, level, cap, attribute and the level it works at, gear); traits by kind; injuries; gear and locker
 // (wear, scrap, forge a material); room and relic; Dismiss. Captives use the same card (Terror for Morale).
 
 import { useState } from 'react';
 import type { Merc } from '../../engine/types';
-import { ABILITIES, ATTRS, COMMON_SKILLS, SKILL_ATTR, TRAIT_ATTRS, isWorkSkill, type SkillName } from '../../engine/data';
+import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, skillLevel, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
@@ -30,14 +31,16 @@ function Art({ m }: { m: Merc }) {
 
 function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
-  const attrName = isWorkSkill(k) ? SKILL_ATTR[k] : null;
+  const attrName = skillAttr(k), common = (COMMON_SKILLS as readonly string[]).includes(k);
+  // D-0332: battle, specific or common by row colour (the legend under the table)
+  const [cls, why] = isBattleSkill(k) ? ['sk-battle', 'Battle skill: its ability fights at this level'] : common ? ['sk-common', 'Common skill: everyone has it'] : ['sk-specific', 'Specific skill: this merc\'s own'];
   return (
-    <tr className={(COMMON_SKILLS as readonly string[]).includes(k) ? 'sk-common' : 'sk-specific'} title={(COMMON_SKILLS as readonly string[]).includes(k) ? 'Common skill: everyone has it' : 'Specific skill: this merc\'s own'}>
+    <tr className={cls} title={why}>
       <td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td>
       <td><Stars n={v.star} /></td>
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td className="nw">{attrName ? `${ATTR_ICON[attrName]} ${attrName}` : ''}{attrName && r1(effLevel(m, k)) !== r1(t + g) ? <span className="note small"> works at {r1(effLevel(m, k))}</span> : null}</td>
+      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(effLevel(m, k)) !== r1(t + g) ? <span className="note small"> works at {r1(effLevel(m, k))}</span> : null}</td>
       <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
     </tr>
   );
@@ -51,7 +54,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const need = P.morale.forLevel[m.level + 1], mor = m.captive ? 'Terror' : 'Morale';
   const fm = m.captive ? null : fightMerc(s, m, maxHp(m));
   const kit = m.gear.locker.find(g => g.id === m.gear.worn);
-  const work = (Object.keys(m.skills) as SkillName[]).filter(k => !m.battle.some(b => b.skill === k)).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+  // D-0332: the skills table lists every skill, battle skills first, then by star and level
+  const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
   const forges = cs.filter(c => c.cmd.t === 'forge');
   const housing = s.base.buildings[m.captive ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
@@ -95,7 +99,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
                 <div key={b.skill} className="bsk">
                   <div className="row spread"><span><b>{SKILL_ICON[b.skill]} {b.skin ?? b.skill}</b> {v && <Stars n={v.star} />}</span><span className="mono">Lv {trainedLevel(m, b.skill)}{v ? ` / cap ${v.star >= 5 ? '—' : starCap(v.star)}` : ''}</span></div>
                   <div><b>{b.name}</b>{def ? <span className="note"> · {def.effect}</span> : null}</div>
-                  {ab && <div className="note small">hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
+                  {ab && <div className="note small">fights at Lv {r1(ab.level)} · hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
                   {b.mods.length > 0 && <div className="row">{b.mods.map((x, i) => <span key={i} className="chip gold">{modLabel(x)}</span>)}</div>}
                 </div>
               );
@@ -104,7 +108,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
               const v = m.skills[w.base], ab = fm?.abilities.find(x => x.weak && x.skill === w.base), def = ABILITIES[w.ability];
               return (
                 <div key={`weak:${w.base}`} className="bsk">
-                  <div className="row spread"><span><b>{SKILL_ICON[w.base] ?? '•'} {w.base}</b> {v && <Stars n={v.star} />} <span className="chip" title="A weak ability (D-0331): half the power of a battle skill's, based on this skill and its level">weak · half power</span></span><span className="mono">Lv {r1(skillLevel(m, w.base))}</span></div>
+                  <div className="row spread"><span><b>{SKILL_ICON[w.base] ?? '•'} {w.base}</b> {v && <Stars n={v.star} />} <span className="chip" title="A weak ability (D-0331): half the power of a battle skill's, based on this skill and its level">weak · half power</span></span><span className="mono">Lv {r1(abilityLevel(m, w.base))}</span></div>
                   <div><b>{w.name}</b>{def ? <span className="note"> · {def.name !== w.name ? `${def.name}: ` : ''}{def.effect}</span> : null}</div>
                   {ab && <div className="note small">hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
                 </div>
@@ -116,9 +120,9 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           <h3>Skills</h3>
           <div className="scroll"><table className="tbl">
             <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
-            <tbody>{(m.captive ? (Object.keys(m.skills) as SkillName[]) : work).map(k => <SkillRow key={k} m={m} k={k} />)}</tbody>
+            <tbody>{skills.map(k => <SkillRow key={k} m={m} k={k} />)}</tbody>
           </table></div>
-          <p className="note small sk-legend"><span className="sk-key sk-specific">specific</span> this merc's own · <span className="sk-key sk-common">common</span> everyone has it</p>
+          <p className="note small sk-legend"><span className="sk-key sk-battle">battle</span> its ability fights at this level · <span className="sk-key sk-specific">specific</span> this merc's own · <span className="sk-key sk-common">common</span> everyone has it</p>
 
           <h3>Traits</h3>
           <div className="traits">{m.traits.map((t, i) => {

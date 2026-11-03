@@ -242,10 +242,10 @@ describe('work and production (B9–B14, B28)', () => {
     expect(s.base.output['Work Yard']).toBeCloseTo(workW(6) * (1 + buildingMods(s, s.base.buildings['Work Yard']!, activeNodes(s, s.base.buildings['Work Yard']!), 0)));
     m.attrs.CON = 8; // below 10 lowers it the same way
     expect(effLevel(m, 'Athletics')).toBeCloseTo(4);
-    // a battle skill has no attribute of its own: its level is untouched (D-0298's STR/DEX/CON act in the fight)
+    // D-0332: a battle skill reads its attribute the same way (Two-handed: STR)
     m.skills['Two-handed'] = { star: 2, level: 5, xp: 0 };
     m.attrs.STR = 15;
-    expect(effLevel(m, 'Two-handed')).toBe(5);
+    expect(effLevel(m, 'Two-handed')).toBeCloseTo(5 * (1 + 5 * P.roster.skillAttr));
   });
   it('B12: making a unit consumes its recipe; a good whose inputs are missing is not made', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Tailoring: 3 });

@@ -9,7 +9,7 @@ import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITIES, SKILL_ABILITIES, type DamageType } from '../data';
 import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate } from '../types';
-import { attr, hasTrait, maxHp, skillLevel } from '../roster';
+import { abilityLevel, attr, hasTrait, maxHp } from '../roster';
 import { SKILL_PASSIVE, specOf, worthOf } from './abilities';
 
 import { runFight } from './sim';
@@ -36,8 +36,8 @@ function mercStats(m: Merc): { damageMult: number; cdMult: number; dodge: number
 }
 
 /**
- * The fight's view of a merc at `hp` (D-0293, D-0298, D-0304, D-0306, D-0331): each locked ability, then each weak ability with its effective level
- * (trained after the Morale cap + gear decimals), base damage from the level table × STR and traits (combat.md Open details
+ * The fight's view of a merc at `hp` (D-0293, D-0298, D-0304, D-0306, D-0331, D-0332): each locked ability, then each weak ability at its
+ * skill's level (trained after the Morale cap + gear decimals, × its attribute factor: roster `abilityLevel`), base damage from the level table × STR and traits (combat.md Open details
  * "Base damage"), its type after a conversion, its cooldown after DEX, Tall, Quick and Heavy, and its hit before mods.
  */
 export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
@@ -45,7 +45,7 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m), damageMult: st.damageMult, dodge: st.dodge, damageTaken: Math.max(0, 1 - st.guard), crit: st.crit,
     abilities: m.battle.map((b): FightAbility => {
-      const def = ABILITIES[b.ability], level = Math.max(1, skillLevel(m, b.skill));
+      const def = ABILITIES[b.ability], level = abilityLevel(m, b.skill); // D-0332: the skill's attribute factor in
       const baseDps = levelValue(level, 'mercDps') * st.damageMult; // D-0297: the ability's level scales damage directly
       const conv = b.mods.find(x => x.mod === 'to')?.type;
       const has = (n: string): boolean => b.mods.some(x => x.mod === n);
@@ -57,8 +57,8 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
         hit: ((def?.pctPerSec ?? 100) / 100) * cd0 * baseDps, // D-0306: hit = %/s × cooldown, in units of base damage
         mods: b.mods,
       };
-    }).concat((m.weak ?? []).map((w): FightAbility => { // D-0331: weak abilities: the base skill's level (no attribute factor), Physical, no mods
-      const def = ABILITIES[w.ability], level = Math.max(1, skillLevel(m, w.base)), baseDps = levelValue(level, 'mercDps') * st.damageMult, cd0 = def?.cooldown ?? 5;
+    }).concat((m.weak ?? []).map((w): FightAbility => { // D-0331: weak abilities: the base skill's level (its attribute factor in, D-0332), Physical, no mods
+      const def = ABILITIES[w.ability], level = abilityLevel(m, w.base), baseDps = levelValue(level, 'mercDps') * st.damageMult, cd0 = def?.cooldown ?? 5;
       return { id: w.ability, name: w.name, skill: w.base, weak: true, level, baseDps, damageType: 'Physical' as DamageType, cooldown: cd0 * st.cdMult, hit: ((def?.pctPerSec ?? 50) / 100) * cd0 * baseDps, mods: [] };
     })),
   };

@@ -1,8 +1,8 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc } from '../../engine/types';
-import { ABILITIES, ATTRS, SKILL_ATTR, isWorkSkill, type SkillName } from '../../engine/data';
-import { P, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillLevel, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { P, abilityLevel, attr, effLevel, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -18,23 +18,23 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
-  // D-0325: a work skill shows the level it works at with its attribute ("works at 6 with CON 12")
-  const eff = effLevel(m, k), at = isWorkSkill(k) ? ` ${SKILL_ATTR[k]}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${SKILL_ATTR[k]} ${attr(m, SKILL_ATTR[k])})` : ''}` : '';
+  // D-0325, D-0332: every skill shows its attribute and the level it works at ("works at 6 with CON 12")
+  const a = skillAttr(k), eff = effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${a} ${attr(m, a)})` : ''}`;
   return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
 };
 
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
   const kit = m.gear.locker.find(g => g.id === m.gear.worn);
-  const work = (Object.keys(m.skills) as SkillName[]).filter(k => !m.battle.some(b => b.skill === k));
+  const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
     `  ${m.captive ? 'Captive' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.captive ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
     `  ${m.backstory}`,
     `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
-    `  Battle: ${m.battle.map(b => `${skillRow(m, b.skill)} → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}`).join(' · ') || 'none'}`,
-    ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(skillLevel(m, w.base))}`).join(' · ')}`] : []),
-    `  Work: ${work.map(k => skillRow(m, k)).join(' · ')}`,
+    `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
+    ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),
+    `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${P.roster.injuryAttr}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
     `  Gear: ${kit ? `${kit.name} ${starText(kit.star)} (${gearSummary(kit)})` : 'none worn'} · locker ${m.gear.locker.length}/${P.roster.lockerSize}${m.gear.locker.filter(g => g !== kit).map(g => ` · spare ${g.name} (${gearSummary(g)})`).join('')}`,

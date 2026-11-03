@@ -9,7 +9,7 @@ import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode,
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { newTicket, skillLevel, ticketValue } from '../roster';
+import { abilityLevel, newTicket, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
 import { checkChance } from './run';
 
@@ -87,13 +87,13 @@ const strengthAt = (level: number): number => levelValue(level, 'mercHp') * leve
  * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level), as the level whose
  * strength is the squad's mean strength (E-0039 r7: the plain mean of levels let a weak third fighter pull the board two
  * levels below the top two, and squad 3 made the game easy, playtest 5; foes are sized per member, so the board matches
- * the squad's total strength). A merc's fighting level is its best battle skill's effective level (trained, gear decimals
- * in; D-0298, D-0304), else its level: merc levels also grow from home work, battle skills only from fights.
+ * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, gear decimals
+ * and attribute factor in; D-0298, D-0304, D-0332), else its level: merc levels also grow from home work, battle skills only from fights.
  */
 export function squadLevel(s: GameState, size: number): number {
   const top = boardSquad(s, size);
   if (!top.length) return 1;
-  const fightLevel = (m: Merc): number => (m.battle.length ? Math.max(1, ...m.battle.map(b => skillLevel(m, b.skill))) : m.level);
+  const fightLevel = (m: Merc): number => (m.battle.length ? Math.max(...m.battle.map(b => abilityLevel(m, b.skill))) : m.level);
   const mean = top.reduce((a, m) => a + strengthAt(fightLevel(m)), 0) / top.length;
   let lo = 1, hi = P.fight.table.length;
   for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2; if (strengthAt(mid) < mean) lo = mid; else hi = mid; }

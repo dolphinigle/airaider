@@ -338,4 +338,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0329](D-0329-the-market-sells-a-small-stock-without-a-trader-premium-tick.md) | The Market sells a small stock without a Trader; premium tickets at the Trader are the late gold sink | accepted | designer | 2026-11-03 |
 | [D-0330](D-0330-a-dimmed-upgrade-scales-only-what-it-unlocked-not-its-whole-.md) | A dimmed upgrade scales only what it unlocked, not its whole building | accepted | claude | 2026-11-03 |
 | [D-0331](D-0331-one-4-star-starter-every-merc-has-exactly-two-battle-skills-.md) | One 4★ starter; every merc has exactly two battle skills, weak generic ones filling the gaps | accepted | designer | 2026-11-03 |
+| [D-0332](D-0332-battle-skills-have-an-attribute-and-sit-in-the-skills-list-t.md) | Battle skills have an attribute and sit in the skills list; the attribute scales the ability like any skill | accepted | designer | 2026-11-03 |
 <!-- index:end -->

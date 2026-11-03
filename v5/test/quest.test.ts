@@ -1,10 +1,10 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
+import { attr, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { GOODS, JOBS } from '../src/engine/data';
+import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
@@ -63,6 +63,7 @@ describe('the board (quests.md "The board")', () => {
   it('levels are set from the strongest squad (easy −1, medium and hard +1; E-0039 r6), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
+    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 10 - attr(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
     const [e, m, h] = makeBoard(s);
     expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 9]);
   });
@@ -257,7 +258,7 @@ describe('a run (quests.md "A run")', () => {
 
   it('D-0324: check odds ignore the stars; the skill\'s attribute counts (D-0325 level); trained to the quest level with a good attribute passes often, no skill rarely', () => {
     const s = newGame({ seed: 26 });
-    const m = s.roster.mercs[0]!, a = skillAttr('Lore')!;
+    const m = s.roster.mercs[0]!, a = skillAttr('Lore');
     for (const L of [3, 8, 14]) {
       m.level = L; m.moraleLevel = 20;
       for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;

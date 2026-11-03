@@ -28,12 +28,12 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **A battle skill gives one ability,** rolled from that skill's pool: the engine deals three, the AI picks one; with the AI off, the engine's pick stands (D-0293, D-0294).
 - **A merc has 0, 1 or 2 battle skills, one ability each, locked for life** with their mods (D-0293, D-0298).
 - **Every merc has exactly 2 abilities:** each one its battle skills leave missing is a weak ability (D-0331; below).
-- **An ability's level is its battle skill's effective level** (trained + gear decimals) and scales its damage directly (D-0293, D-0297, D-0304, D-0308). Detail: [mercs.md](mercs.md).
+- **An ability's level is its battle skill's effective level** (trained + gear decimals) × the skill's attribute factor, and scales its damage directly (D-0293, D-0297, D-0304, D-0308, D-0332). Detail: [mercs.md](mercs.md).
 - **One hit per use** on its target(s). The one exception is Random Hits: its %/s is split over several hits, each at its own random foe (D-0296, D-0306).
 - **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
 - **Abilities carry plain generic names** (Quick Strike, Attack All Foes); the AI renames them in game, and battle skills are skinned for the merc (D-0293, D-0296).
 - **Healing is rare; damage always outpaces healing** (D-0293).
-- **Attributes:** STR adds damage, DEX shortens cooldowns, CON adds HP (D-0298). Battle skills pair with no attribute, so D-0325's universal skill-level bonus leaves them as they are; these three effects are the fight's version of it (Claude's reading of D-0325). Detail: [mercs.md](mercs.md).
+- **Attributes:** every battle skill has an attribute, three per attribute, and D-0325's rule scales it like any skill: the ability fights at effective level × (1 + 10% × (attribute − 10)) (D-0332). On top, STR adds damage, DEX shortens cooldowns and CON adds HP, each a small 1% a point from 10 (D-0298, D-0332). Detail: [mercs.md](mercs.md).
 
 ### Targets and shapes
 
@@ -84,7 +84,7 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 | Two-Foe Attack | 6s | 200% to each of the front two foes (1.5×) | 50%/s |
 | Weakening Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
 
-- **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals), without the skill's attribute factor, since STR, DEX and CON already act in the fight.
+- **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals) × the skill's attribute factor, as for any ability (D-0332, replacing D-0331's "without the factor").
 - **Picks and names:** the engine picks a different one of the five for each weak slot and deals that slot three: its pick and two the merc's other slot doesn't hold. The AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). If the other slot's reply took that move first, the move stays and the AI's name still lands, so every weak ability carries an AI name. With the AI off, the engine's pick and the generic name stand.
 - **Training:** fights train real battle skills only; a weak ability's base skill trains through its own use (work and checks).
 
@@ -257,8 +257,9 @@ None.
 7. Each Random Hits hit picks its own random living foe; a non-random ability hits each target once a use (D-0296).
 8. Hit size equals %/s × cooldown × base damage, before mods, tokens and type multipliers (D-0306).
 9. Every ability in the ported data sits at 85–115%/s on D-0306's price table (D-0306); each of the five weak abilities sits at 50%/s, Physical, with no mods (D-0331).
-9a. A weak ability's damage scales with its base skill's effective level, without the attribute factor; fights give that skill no XP (D-0331).
-10. Damage scales with the ability's skill level, gear decimals included (D-0297, D-0304).
+9a. A weak ability's damage scales with its base skill's effective level × that skill's attribute factor (D-0331, D-0332); fights give that skill no XP (D-0331).
+10. Damage scales with the ability's skill level, gear decimals included (D-0297, D-0304), × the skill's attribute factor (D-0332).
+10a. Every battle skill has an attribute; STR still adds damage fight-wide on top of the factor (D-0332).
 11. A sure hit is never dodged and ignores Evasive's cut (D-0293, D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
 13. Weak cuts the holder's next hit by 15%, Weak+ by 30%, Strength adds 15% to the next hit, and each is then spent (D-0296).
