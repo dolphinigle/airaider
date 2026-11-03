@@ -1,7 +1,7 @@
 ---
 id: D-0333
 title: Berserk returns as a CON battle skill of self-buffs
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0296 ("Removed for now: Berserk …"); D-0296 stands otherwise
@@ -20,12 +20,14 @@ D-0296 removed Berserk "for now, we can add them later if we need". With D-0332 
 
 | Ability (generic) | Cooldown | Effect | Worth |
 |---|---|---|---|
-| Frenzied Strike | 3s | 210% hit (70%/s), then the **Strength+** token on self | 70 + 30 |
-| Blood Frenzy | 5s | 200% hit (40%/s); passive: **below half HP, all its cooldowns run twice as fast** | 40 + 60 |
-| War Cry | 8s | 500% hit (62.5%/s), then the **Strength+** and **Block+** tokens on self | 62.5 + 18.75 + 18.75 |
+| Mighty Attack | 3s | 210% hit (70%/s), then the **Strength+** token on self | 70 + 30 |
+| Desperate Attack | 5s | 200% hit (40%/s); passive: **below half HP, all its cooldowns run twice as fast** | 40 + 60 |
+| Mighty Bracing Attack | 8s | 500% hit (62.5%/s), then the **Strength+** and **Block+** tokens on self | 62.5 + 18.75 + 18.75 |
 
-The designer's review (2026-11-03): "frenzied strieks hould give the buff token instead of unnamed buff. same with warcry which gives both offensive and defensive buff (eg give self block+ -- reduce damage of next hit by 30%)". War Cry's timed Enraged state from the first draft is gone; both buffs are tokens.
+The designer's review (2026-11-03): "frenzied strieks hould give the buff token instead of unnamed buff. same with warcry which gives both offensive and defensive buff (eg give self block+ -- reduce damage of next hit by 30%)". The third ability's timed Enraged state from the first draft is gone; both buffs are tokens.
 
+- **Generic names** (designer: "berserk abilities good but the names are bad, should be generic names"). The first draft called them Frenzied Strike, Blood Frenzy and War Cry. The new names follow the adjective pattern of the 44, where Weakening gives Weak and Crippling gives Weak+. **Mighty** gives Strength+, **Bracing** gives Block+, and **Desperate** is the low-HP haste. The AI renames each ability in game (D-0293).
+- **Accepted** by the designer (2026-11-03): "berserk abilityes ok".
 - **New tokens** (D-0296's token rule: it works on its holder's next hit, then is spent):
   - **Strength+** (on a merc): its next hit deals 30% more. Strength stays at 15%.
   - **Block+** (on a merc): the next hit it takes deals 30% less.

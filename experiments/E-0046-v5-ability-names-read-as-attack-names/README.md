@@ -47,6 +47,17 @@ The designer (2026-11-03): "battle abilities name now doesnt feel like attack na
 - The race now flavors many of them (moon, fang and maw on the wolfkin).
 - The model adds "!" to about 8 of 24.
 
+**F (designer 2026-11-03: deal three words per move as an "e.g.", never forced, in the input so the rule text stays fixed; `lab-f.mts`):**
+- Each deal line gains "(e.g. Crush, Slam, Maul)", dealt by a hash from a pool per move shape, plus spell words for magic.
+- The name line reads: "name it as a fantasy-skill name: something the character could reasonably shout, and intuitive. You can include a word like the e.g. ones by the move. If it has mods, you can use them in the name too."
+- Results: Quarry Maul, Knife Rain!, Purse Nick, Burning Oil Cleave, Hexed Dart Scatter, Warded Sweep. The trade still leaks: Pay What You Owe!, Reap What's Owed, Ward the Ledger!, Bonesetter's Heavy Crush.
+
+**G (F, with the trade and backstory left out of this call's input; `lab-g.mts`):**
+- Results: Stonebreaker Maul, Venom Rain, Knife Rain, Greatfang Carve, Bloodhowl Hew, Tusk Pierce, Lone Stalker's Snipe, Festering Hex, Bulwark Cleave, Break Their Nerve.
+- About 20 of 24 work.
+- Misses: Wolfsbane Cleaving Carve, True Flurry and Slayer Trim. Mod names are used word for word.
+- Wolf words stay common on wolfkin.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
