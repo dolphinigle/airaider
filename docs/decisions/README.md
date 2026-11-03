@@ -337,4 +337,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0328](D-0328-battle-skills-keep-combat-s-d-0298-attribute-effects-d-0325-.md) | Battle skills keep combat's D-0298 attribute effects; D-0325's universal attribute scale stays off battle | accepted | designer | 2026-11-02 |
 | [D-0329](D-0329-the-market-sells-a-small-stock-without-a-trader-premium-tick.md) | The Market sells a small stock without a Trader; premium tickets at the Trader are the late gold sink | accepted | designer | 2026-11-03 |
 | [D-0330](D-0330-a-dimmed-upgrade-scales-only-what-it-unlocked-not-its-whole-.md) | A dimmed upgrade scales only what it unlocked, not its whole building | accepted | claude | 2026-11-03 |
+| [D-0331](D-0331-one-4-star-starter-every-merc-has-exactly-two-battle-skills-.md) | One 4★ starter; every merc has exactly two battle skills, weak generic ones filling the gaps | proposed | designer | 2026-11-03 |
 <!-- index:end -->
