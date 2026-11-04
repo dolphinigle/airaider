@@ -27,3 +27,9 @@ Show actual generated profiles and brief quest exchanges first. Runtime data, pr
 ## E-0074 samples — awaiting designer review
 
 Three example-free profile calls and one speaker-attributed dialogue call are in E-0074 samples/preview.md. Isolde has no distinctive speech pattern; Lior has metaphor tendencies; Umber’s fixed “for now” tag feels forced in the dialogue. All events are intelligible, but some lines remain too expository. No runtime changes. The dialogue uses an authored causal quest brief, richer than the current run-call context; do not assume a prompt-only swap will preserve it.
+
+## Designer review — examples rejected; checkpoint before research
+
+> those are cheesy though? pls look at live the hero or nikke for inspirations. but ready for /compact first.
+
+E-0074’s speech/dialogue examples are rejected as cheesy. Keep the requested feature direction (optional speech pattern/example alongside Persona/Bio, short participating-merc dialogue, bubbles above speakers), but do not implement the rejected writing. After compaction, study actual Live A Hero and NIKKE dialogue for inspiration, using the earlier E-0048 archetype work as context rather than treating its census as dialogue evidence. Then return with a small set of new examples for review. No research or new model calls before this compaction checkpoint.

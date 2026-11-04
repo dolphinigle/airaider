@@ -45,3 +45,7 @@ Authored brief: reopen a river ford so grain wagons can reach town; skeletons bl
 ## Read before implementation
 
 Events are clear, but the lines often sound like explanatory narration spoken aloud. Lior’s metaphor tendency does not materially shape these lines; Umber’s “for now” sounds tacked on. Isolde has no distinctive pattern and still speaks naturally. The new field shape and bubble direction are samples, not an approved runtime pass.
+
+## Designer review
+
+Rejected as cheesy. Study actual Live A Hero and NIKKE dialogue before drafting another small set. These samples are historical evidence, not a runtime writing target.

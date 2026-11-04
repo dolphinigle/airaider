@@ -35,3 +35,9 @@ From root: `./v5/node_modules/.bin/tsx --tsconfig v5/tsconfig.json experiments/E
 ## Verdict
 
 The shape can carry events as merc speech with speaker IDs and optional voice guidance, but dialogue tone/quirks need review. D-0358 remains proposed; game data/prompts/UI unchanged. D-0357’s quest/discovery linkage remains unresolved.
+
+## Designer review (2026-11-05) — cheesy; rejected
+
+> those are cheesy though? pls look at live the hero or nikke for inspirations. but ready for /compact first.
+
+The examples are not accepted. Next direction is reference-led study of actual Live A Hero/NIKKE dialogue before another small sample pass. This review supersedes any implication that E-0074’s voices or exchanges are suitable to implement. Runtime remains unchanged. Research waits until after the explicitly requested compaction checkpoint.
