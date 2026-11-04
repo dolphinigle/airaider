@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "fight",
+    "phase": "before",
+    "speaker": "m1",
+    "words": 8,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "fight",
+    "phase": "win",
+    "speaker": "m3",
+    "words": 9,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "fight",
+    "phase": "win",
+    "speaker": "m2",
+    "words": 10,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "check",
+    "phase": "before",
+    "speaker": "m2",
+    "words": 11,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "check",
+    "phase": "pass",
+    "speaker": "m2",
+    "words": 9,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "check",
+    "phase": "pass",
+    "speaker": "m1",
+    "words": 10,
+    "sentences": 1,
+    "issues": []
+  },
+  {
+    "kind": "check",
+    "phase": "fail",
+    "speaker": "m2",
+    "words": 9,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  },
+  {
+    "kind": "check",
+    "phase": "fail",
+    "speaker": "m3",
+    "words": 7,
+    "sentences": 2,
+    "issues": [
+      "utterance count"
+    ]
+  }
+]

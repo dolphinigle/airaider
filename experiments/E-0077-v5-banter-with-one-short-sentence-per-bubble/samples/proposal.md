@@ -91,3 +91,9 @@ One bubble each. This is a solo format illustration, not a third style example t
 ## Scope
 
 Shape/cadence and exact authored lines need the designer's read before prompt/model work. Keep exactly two style examples in the eventual dialogue prompt, revised to the approved before/after shape. Optional speech patterns/examples, GUI/CLI speaker bubbles and quest/discovery continuity remain pending. D-0357 ticket text still has no approved replacement; the dialogue proposal does not solve its context gap.
+
+## Designer review — accepted
+
+> sound good. do allow things like Ouch! etc too.
+
+Shape, cadence recommendation and authored targets accepted. Short interjections are valid bubbles. E-0078 trials this level; no need to treat the older E-0076 model outputs as accepted.

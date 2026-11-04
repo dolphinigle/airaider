@@ -1,12 +1,12 @@
 ---
 id: D-0358
 title: Mercs deliver quest narration in speech bubbles using individual speech patterns
-status: proposed
+status: accepted
 date: 2026-11-05
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: [E-0074, E-0075, E-0076, E-0077]
+evidence: [E-0074, E-0075, E-0076, E-0077, E-0078]
 sources: []
 ---
 
@@ -65,3 +65,22 @@ Initial interpretation was one sentence per bubble with 2–3 pre-encounter bubb
 > and dont make them appear on every single one, let engine choose but always include last one maybe? pls experiment and see which one best. dont use luna first, first you get the shape/dialgoue right first yourself
 
 Combat: one short sentence before, one/two after. Skill checks: setup before and outcome-aware dialogue after. A bubble stays at most one short sentence; party can distribute the after-lines between speakers. Solo remains one sentence per moment. Engine chooses a sparse set of encounters, with the final encounter guaranteed in the proposed cadence. E-0077 compares selection policies and authored samples only; no Luna calls. Cadence details and authored before/after targets await review. This supersedes multi-bubble pre-fight banter. Runtime unchanged.
+
+## Acceptance and brief reactions
+
+> sound good. do allow things like Ouch! etc too.
+
+The E-0077 authored before/after shape, cadence recommendation and samples are accepted. Short interjections and reactions are valid bubbles; a grammatical full sentence is not required. E-0078 can now trial the agreed target with Luna. Earlier trial outputs remain evidence only.
+
+## Decision — current rules
+
+- Merc speech is shown above its actual speaker in GUI and attributed in CLI. Add optional speech-pattern guidance and an example remark alongside Persona/Bio; ordinary speech is valid.
+- Each bubble is one short sentence or interjection. Combat: one before, one/two after; checks: one setup line, then one/two result reactions. Solo: one before and one after.
+- Select `ceil(nodeCount / 2)` encounters (2/3/3 at current easy/medium/hard lengths), always including the final encounter when reached. Engine chooses the other slots. A selected encounter keeps setup and result paired. Selection is presentation-only and must not change gameplay RNG/results.
+- Outcome and check performer remain engine-owned; show only the actual result branch.
+- Use two approved before/after style examples in a short prompt. One call per artifact; independent field fallbacks, no runtime rewrite/re-roll passes.
+- D-0357 discovery/reveal continuity remains separate unresolved work.
+
+## Consequences
+
+These are accepted design/writing rules, not a claim that runtime implementation is finished. Prompt conformance, profile fields and GUI/CLI delivery still need implementation/verification; E-0078 is the first model trial of this exact shape. Existing saves retain their current text until the compatible implementation lands.

@@ -96,6 +96,14 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 | Building theme | When the player themes a building | The player's theme, the building card, a trait deal, a Style deal | The Job's title and flavor, 0–2 wanted traits, the Style the relic slot wants (D-0303, D-0308, D-0309) |
 | Report bubbles | Each Base report | Two or three speakers and what each reacts to | One line each (D-0320) |
 
+### Quest dialogue (D-0358; accepted, implementation pending)
+
+Use participating-merc speech above the actual speaker in GUI and attributed lines in CLI. Engine selects half the encounters rounded up, always including the final encounter when reached (currently 2/3/3 for easy/medium/hard); remaining selections vary without affecting gameplay RNG. Each selected encounter gets both setup and result speech. Other encounters keep normal gameplay/results without bubbles.
+
+Combat has one short sentence before and one/two afterward. Checks have one setup line and one/two reactions to the actual result, using the actual performer. Solo has one line before and one after. Each bubble is at most one short sentence or interjection; brief reactions such as the designer's “Ouch!” are valid. Two approved before/after examples steer the prompt. Optional speech-pattern guidance and an example remark join Persona/Bio in the existing recruit artifact. One call per artifact, no runtime rewrite/re-roll gate.
+
+E-0077 is the accepted authored target; E-0078 trials the prompt. Runtime still has the older narrative run call above until this feature is implemented. D-0357 ticket/discovery continuity remains unresolved.
+
 ## Images
 
 - **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).

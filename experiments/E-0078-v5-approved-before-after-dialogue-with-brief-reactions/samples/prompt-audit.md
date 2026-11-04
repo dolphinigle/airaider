@@ -1,0 +1,9 @@
+# Zero-context field audit before generation
+
+An independent reader inspected only complete party.json and solo.json prompts. No blockers. All fields were explained: shared writing rules, quest, merc ID/name/Persona/optional speech, combat before/win facts, check performer/skill/before/pass/fail facts, and fixed output arrays. Exactly two style examples, one combat and one check with alternative result branches. before is one bubble; results are 1–2 party bubbles or exactly one solo bubble. Each is one short sentence or interjection, <=12 words. Check performer speaks first after pass/fail. Both failed-check fixtures continue the quest; those are alternatives, not consecutive events.
+
+Schema enforces fields, allowed speakers and array bounds. Word/sentence limits and performer-first require the prose instructions and are checked offline in lab.mts. Word counting uses whitespace, sentence counting uses terminal punctuation; manual reading remains necessary for voice/meaning. Two party bubbles may share a speaker under this schema; no rule requires a reply merely to fill space. No output samples were shown to the reader.
+
+## Strict schema candidate, re-audited before its calls
+
+Reader inspected only party-strict.json / solo-strict.json. The sole contract change is text pattern `^[^.!?]+[.!?]*$`. It permits a short word, fragment, interjection, or terminal punctuation run; rejects a second punctuated utterance. No blocker. It is a punctuation-shape constraint, not semantic sentence detection or a word counter: semicolon clauses, Unicode punctuation/newlines/whitespace can pass, while internal periods/closing quotation marks after final punctuation fail. Offline word/count checks and manual review still apply. No runtime implementation or universal-language guarantee is claimed. Direct pattern probes confirm Ouch!, an ordinary sentence and terminal ellipsis pass, while a two-sentence bubble fails.

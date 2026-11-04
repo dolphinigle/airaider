@@ -1,0 +1,40 @@
+{
+  "out": {
+    "fight": {
+      "before": [
+        {
+          "speaker": "m2",
+          "text": "Boars charge; they don’t get to choose the direction."
+        }
+      ],
+      "win": [
+        {
+          "speaker": "m2",
+          "text": "There...."
+        }
+      ]
+    },
+    "check": {
+      "before": [
+        {
+          "speaker": "m2",
+          "text": "That hinge is jammed, not mysterious."
+        }
+      ],
+      "pass": [
+        {
+          "speaker": "m2",
+          "text": "There, the gate opens."
+        }
+      ],
+      "fail": [
+        {
+          "speaker": "m2",
+          "text": "The hinge won’t budge...."
+        }
+      ]
+    }
+  },
+  "tokensIn": 8339,
+  "tokensOut": 116
+}

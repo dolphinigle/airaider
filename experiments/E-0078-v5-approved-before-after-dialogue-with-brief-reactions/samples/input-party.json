@@ -1,0 +1,32 @@
+{
+  "id": "party",
+  "cast": [
+    {
+      "id": "m1",
+      "name": "Lior",
+      "persona": "Plays the good-natured lout and lets people underestimate how much he notices.",
+      "speech": "Loud and familiar; turns brief and precise when danger is close."
+    },
+    {
+      "id": "m2",
+      "name": "Isolde",
+      "persona": "Takes charge by correcting people, then gets flustered when they thank her.",
+      "speech": ""
+    },
+    {
+      "id": "m3",
+      "name": "Umber",
+      "persona": "Openly looks after his own interests and assumes everyone else is doing the same.",
+      "speech": "Says plainly what he stands to gain or lose."
+    }
+  ],
+  "quest": "Clear a flooded quarry so the town can collect its stone.",
+  "fight": "Before: skeletons in old quarry armor climb from the flooded pit, blocking the squad. Win: the squad defeats them and the path is clear.",
+  "check": {
+    "performer": "m2",
+    "skill": "Crafting",
+    "before": "A jammed drainage sluice prevents the squad reaching the lower quarry.",
+    "pass": "Isolde repairs the mechanism and the water begins draining.",
+    "fail": "Isolde cannot get the mechanism working; the quest continues with a reduced reward."
+  }
+}

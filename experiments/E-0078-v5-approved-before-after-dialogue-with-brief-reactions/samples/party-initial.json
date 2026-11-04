@@ -1,0 +1,52 @@
+{
+  "out": {
+    "fight": {
+      "before": [
+        {
+          "speaker": "m1",
+          "text": "Armor’s old, bones are older. Keep your footing."
+        }
+      ],
+      "win": [
+        {
+          "speaker": "m3",
+          "text": "Good. Clear path means more stone for my cut."
+        },
+        {
+          "speaker": "m2",
+          "text": "And less danger for the town. Try to keep up."
+        }
+      ]
+    },
+    "check": {
+      "before": [
+        {
+          "speaker": "m2",
+          "text": "That sluice is jammed. Don’t touch anything until I inspect it."
+        }
+      ],
+      "pass": [
+        {
+          "speaker": "m2",
+          "text": "There. The water’s draining; now follow the marked path."
+        },
+        {
+          "speaker": "m1",
+          "text": "Look at that—she fixed it before I could get wet."
+        }
+      ],
+      "fail": [
+        {
+          "speaker": "m2",
+          "text": "It won’t budge. We’ll have to work around it."
+        },
+        {
+          "speaker": "m3",
+          "text": "Reduced reward, then. I’ll adjust my expectations."
+        }
+      ]
+    }
+  },
+  "tokensIn": 7611,
+  "tokensOut": 202
+}

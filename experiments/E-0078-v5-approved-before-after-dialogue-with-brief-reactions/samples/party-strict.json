@@ -1,0 +1,48 @@
+{
+  "out": {
+    "fight": {
+      "before": [
+        {
+          "speaker": "m1",
+          "text": "Armor's old; bones still break."
+        }
+      ],
+      "win": [
+        {
+          "speaker": "m3",
+          "text": "Good.."
+        }
+      ]
+    },
+    "check": {
+      "before": [
+        {
+          "speaker": "m2",
+          "text": "The sluice is jammed, not broken."
+        }
+      ],
+      "pass": [
+        {
+          "speaker": "m2",
+          "text": "There.."
+        },
+        {
+          "speaker": "m1",
+          "text": "Look at that, we're draining the place."
+        }
+      ],
+      "fail": [
+        {
+          "speaker": "m2",
+          "text": "The mechanism won't budge."
+        },
+        {
+          "speaker": "m3",
+          "text": "Less stone means less pay."
+        }
+      ]
+    }
+  },
+  "tokensIn": 7615,
+  "tokensOut": 138
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "fight",
+    "phase": "before",
+    "speaker": "m2",
+    "words": 9,
+    "sentences": 1,
+    "issues": []
+  },
+  {
+    "kind": "fight",
+    "phase": "win",
+    "speaker": "m2",
+    "words": 1,
+    "sentences": 1,
+    "issues": []
+  },
+  {
+    "kind": "check",
+    "phase": "before",
+    "speaker": "m2",
+    "words": 6,
+    "sentences": 1,
+    "issues": []
+  },
+  {
+    "kind": "check",
+    "phase": "pass",
+    "speaker": "m2",
+    "words": 4,
+    "sentences": 1,
+    "issues": []
+  },
+  {
+    "kind": "check",
+    "phase": "fail",
+    "speaker": "m2",
+    "words": 4,
+    "sentences": 1,
+    "issues": []
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "name": "encounter_dialogue_trial",
+  "system": "Write short mercenary speech bubbles before an encounter and after its result.\n\nEach bubble is one short sentence or interjection, at most twelve words. Let personas shape ordinary reactions and replies.\n\nbefore: one bubble. After combat or a check: one or two bubbles for a party; one for a solo merc.\n\nWrite the supplied result alternatives separately; the engine shows only the actual outcome. After a check, its performer speaks first.\n\nTwo examples from another quest, for the writing level:\n\nCombat: bandit captain. Before: Lior: I'll get his attention.\nAfter a win: Isolde: You actually thought that through? / Lior: You sound surprised.\n\nCrafting check: jammed winch, performed by Isolde. Before: Isolde: Give me a moment with this winch.\nAfter success: Isolde: There, try it now. / Umber: You make that look easy.\nAfter nonterminal failure: Isolde: The teeth are stripped. / Lior: We'll find another way in.",
+  "user": "Quest: Clear a flooded quarry so the town can collect its stone.\nParticipating mercs: [{\"id\":\"m1\",\"name\":\"Lior\",\"persona\":\"Plays the good-natured lout and lets people underestimate how much he notices.\",\"speech\":\"Loud and familiar; turns brief and precise when danger is close.\"},{\"id\":\"m2\",\"name\":\"Isolde\",\"persona\":\"Takes charge by correcting people, then gets flustered when they thank her.\",\"speech\":\"\"},{\"id\":\"m3\",\"name\":\"Umber\",\"persona\":\"Openly looks after his own interests and assumes everyone else is doing the same.\",\"speech\":\"Says plainly what he stands to gain or lose.\"}]\nCombat: Before: skeletons in old quarry armor climb from the flooded pit, blocking the squad. Win: the squad defeats them and the path is clear.\nSkill check: {\"performer\":\"m2\",\"skill\":\"Crafting\",\"before\":\"A jammed drainage sluice prevents the squad reaching the lower quarry.\",\"pass\":\"Isolde repairs the mechanism and the water begins draining.\",\"fail\":\"Isolde cannot get the mechanism working; the quest continues with a reduced reward.\"}\nThis is a party. Use the supplied speaker IDs. before happens before the attempt; result lines react to the stated outcome.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "fight",
+      "check"
+    ],
+    "properties": {
+      "fight": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "before",
+          "win"
+        ],
+        "properties": {
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "win": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          }
+        }
+      },
+      "check": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "before",
+          "pass",
+          "fail"
+        ],
+        "properties": {
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "pass": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          },
+          "fail": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          }
+        }
+      }
+    }
+  }
+}

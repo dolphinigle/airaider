@@ -47,3 +47,9 @@ A bounded selection is a better paper fit for this request than independent per-
 ## Next
 
 Designer reviews authored shape, cadence recommendation and short samples before any further Luna trial or runtime work.
+
+## Designer review — accepted
+
+> sound good. do allow things like Ouch! etc too.
+
+The authored shape/cadence is accepted. Interjections are valid short bubbles; E-0078 can now trial the agreed target with Luna. Runtime implementation remains pending.
