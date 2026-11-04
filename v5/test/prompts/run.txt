@@ -3,7 +3,7 @@ Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one shor
 
 before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.
 
-speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Speak about the situation rather than game rules or payment totals.
+speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Use their persona, traits, speech guide and sample for fresh in-world replies.
 
 Two examples from another quest, for the writing level:
 
@@ -13,8 +13,8 @@ Crafting, jammed winch: before actor: Give me a moment with this winch. / pass a
 
 === user
 Quest: Clear the border fort. Humanoid foes gather near the border fort.
-Place: the border fort. Foes: humanoid foes: bandits, raiders, cultists. Details: ash, silk.
-Participating mercs: [{"id":"m1","name":"Lark Northway","persona":"","speech":"","traits":["Brave"]}]
+Place: the border fort. Foes: humanoid foes: bandits, raiders, cultists.
+Participating mercs: [{"id":"m1","name":"Lark Northway","persona":"","speech":"","speechExample":"","traits":["Brave"]}]
 n2: Athletics obstacle; failure costs reward and the quest continues.
 n3: final fight with Warlord.
 

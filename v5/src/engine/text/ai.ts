@@ -122,7 +122,7 @@ export function runRequest(s: GameState, run: Run): void {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
-    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
+    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExample: m.speechExample ?? '', traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
   });

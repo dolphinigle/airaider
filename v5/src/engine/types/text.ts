@@ -30,7 +30,7 @@ export interface RunReq extends ReqBase {
   title: string; hook: string; family: string; place: string; atoms: string[];
   foes: string[]; boss: string;
   nodes: ({ kind: 'fight'; boss: boolean } | { kind: 'check'; skill: string; endsQuest?: boolean })[];
-  party?: { id: string; name: string; persona: string; speech: string; traits: string[] }[]; // absent on old queued requests
+  party?: { id: string; name: string; persona: string; speech: string; speechExample?: string; traits: string[] }[]; // absent on old queued requests
   speaking?: number[]; // engine-selected node indices, without gameplay RNG
 
 }
