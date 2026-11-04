@@ -1,0 +1,63 @@
+{
+  "name": "quest_dialogue_sample",
+  "system": "You write character dialogue for a gritty fantasy mercenary game. Plain, concrete words.",
+  "user": "Short quest dialogue shown in speech bubbles above the participating mercs.\nQuest: Reopen the river ford. Undead are stopping grain wagons from reaching town.\nParticipating mercs: [{\"id\":\"m2\",\"name\":\"Isolde\",\"persona\":\"She gives frank advice gently, then looks for the safest way to help.\",\"speech\":\"\",\"skills\":[\"Nature\",\"Athletics\",\"Mining\",\"Doctor\",\"Tailoring\",\"Cooking\"]},{\"id\":\"m1\",\"name\":\"Lior\",\"persona\":\"Offers help before anyone asks, then quietly watches to see if it was accepted.\",\"speech\":\"Uses weather and fieldwork as metaphors.\",\"skills\":[\"Nature\",\"Athletics\",\"Mining\",\"Performance\",\"Survival\",\"Frost Magic\",\"Two-handed\"]},{\"id\":\"m3\",\"name\":\"Umber\",\"persona\":\"He offers help readily, then changes his mind when someone starts to depend on him.\",\"speech\":\"He pauses before answering, then adds a quiet “for now.”\",\"skills\":[\"Nature\",\"Athletics\",\"Mining\",\"Crafting\",\"Survival\",\"Doctor\",\"Leadership\"]}]\nEvents in order: [{\"id\":\"arrival\",\"scene\":\"The company must reopen a river ford so nearby farms can get grain to town. Skeletons rise from the shallows and block the crossing.\"},{\"id\":\"crossing\",\"scene\":\"After the first fight, a rotten footbridge gives way over a fast channel. The squad has to get across to reach the source of the undead.\"},{\"id\":\"boss\",\"scene\":\"At the ruined toll shrine, an armored skeleton drags a chain of bones from the water. This is the undead leader holding the ford.\"}]\nFor each event, write a brief exchange from one or two participating mercs that makes the event clear. Let their voices come through naturally; each bubble is one short sentence.\nspeech may be empty: ordinary natural speech is fine. Use the supplied speaker IDs.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "events"
+    ],
+    "properties": {
+      "events": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "event",
+            "lines"
+          ],
+          "properties": {
+            "event": {
+              "type": "string",
+              "enum": [
+                "arrival",
+                "crossing",
+                "boss"
+              ]
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speaker",
+                  "text"
+                ],
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "enum": [
+                      "m2",
+                      "m1",
+                      "m3"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              },
+              "minItems": 1,
+              "maxItems": 2
+            }
+          }
+        },
+        "minItems": 3,
+        "maxItems": 3
+      }
+    }
+  }
+}

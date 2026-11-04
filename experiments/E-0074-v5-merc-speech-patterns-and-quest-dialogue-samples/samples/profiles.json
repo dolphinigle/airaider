@@ -1,0 +1,406 @@
+[
+  {
+    "id": "m2",
+    "req": {
+      "id": "recruit:m2",
+      "kind": "recruit",
+      "ref": "m2",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Smith",
+      "traits": [
+        "Honest",
+        "Calm",
+        "Craven",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Tailoring",
+          "Cooking",
+          "Nature"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Arabesque",
+        "Ancient",
+        "Japanese"
+      ],
+      "initial": "Is",
+      "atom": "drums",
+      "fallback": {
+        "name": "Fenn Dunmore",
+        "persona": "",
+        "bio": "A catfolk smith from the old capital; is running from something.",
+        "work": [
+          "Tailoring",
+          "Cooking",
+          "Nature"
+        ],
+        "battle": [],
+        "room": "Arabesque"
+      }
+    },
+    "race": "catfolk",
+    "gender": "woman",
+    "originalName": "Fenn Dunmore",
+    "skills": [
+      "Nature",
+      "Athletics",
+      "Mining",
+      "Doctor",
+      "Tailoring",
+      "Cooking"
+    ],
+    "prompt": {
+      "name": "recruit",
+      "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+      "user": "A character's card: a catfolk woman, once a smith.\nTraits: Honest, Calm, Craven, Sanguine.\nThey already know Doctor (wounds and sickness).\nThey also know Tailoring (cloth and sewing), Cooking (food), Nature (plants and weather).\nroom: the style they prefer for their room, from: Arabesque, Ancient, Japanese.\nbackground: their exact former trade in one or two words, a specific kind of smith.\nname: a given name that fits them, starting with Is.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona and Bio each fit within a hundred forty characters.\nspeech: a distinctive habit in their phrasing or rhythm, if any; otherwise empty.\nspeechExample: one short remark in their voice.",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "room",
+          "background",
+          "name",
+          "persona",
+          "bio",
+          "speech",
+          "speechExample"
+        ],
+        "properties": {
+          "room": {
+            "type": "string",
+            "enum": [
+              "Arabesque",
+              "Ancient",
+              "Japanese"
+            ]
+          },
+          "background": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "persona": {
+            "type": "string"
+          },
+          "bio": {
+            "type": "string"
+          },
+          "speech": {
+            "type": "string"
+          },
+          "speechExample": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "out": {
+      "room": "Japanese",
+      "background": "Silversmith",
+      "name": "Isolde",
+      "persona": "She gives frank advice gently, then looks for the safest way to help.",
+      "bio": "A silversmith turned camp healer, mending cloth and cooking while watching the weather.",
+      "speech": "",
+      "speechExample": "“That wound needs washing. Sit by the fire; I’ll fetch clean water.”"
+    },
+    "bad": [],
+    "tokensIn": 8060,
+    "tokensOut": 86
+  },
+  {
+    "id": "m1",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Farmer",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Brave",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Nature",
+      "work": {
+        "deal": [
+          "Performance",
+          "Survival"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Frost Magic",
+          "Two-handed"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Gothic",
+        "Tribal",
+        "Classical"
+      ],
+      "initial": "Li",
+      "atom": "crows",
+      "fallback": {
+        "name": "Lark Northway",
+        "persona": "",
+        "bio": "A wolfkin farmer from the salt marsh; owes money to the wrong people.",
+        "work": [
+          "Performance",
+          "Survival"
+        ],
+        "battle": [
+          "Frost Magic",
+          "Two-handed"
+        ],
+        "room": "Gothic"
+      }
+    },
+    "race": "wolfkin",
+    "gender": "man",
+    "originalName": "Lark Northway",
+    "skills": [
+      "Nature",
+      "Athletics",
+      "Mining",
+      "Performance",
+      "Survival",
+      "Frost Magic",
+      "Two-handed"
+    ],
+    "prompt": {
+      "name": "recruit",
+      "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+      "user": "A character's card: a wolfkin man, once a farmer.\nTraits: Strong, Sharp-eyed, Brave, Sanguine.\nThey already know Nature (plants and weather).\nThey also know Performance (song and show), Survival (tracking and the wild).\nThey fight with Frost Magic (frost spells), Two-handed (a big two-handed weapon).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their school of magic or their weapon.\nroom: the style they prefer for their room, from: Gothic, Tribal, Classical.\nbackground: their exact former trade in one or two words, a specific kind of farmer.\nname: a given name that fits them, starting with Li.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona and Bio each fit within a hundred forty characters.\nspeech: a distinctive habit in their phrasing or rhythm, if any; otherwise empty.\nspeechExample: one short remark in their voice.",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "skins",
+          "room",
+          "background",
+          "name",
+          "persona",
+          "bio",
+          "speech",
+          "speechExample"
+        ],
+        "properties": {
+          "skins": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "skill",
+                "skin"
+              ],
+              "properties": {
+                "skill": {
+                  "type": "string",
+                  "enum": [
+                    "Frost Magic",
+                    "Two-handed"
+                  ]
+                },
+                "skin": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "room": {
+            "type": "string",
+            "enum": [
+              "Gothic",
+              "Tribal",
+              "Classical"
+            ]
+          },
+          "background": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "persona": {
+            "type": "string"
+          },
+          "bio": {
+            "type": "string"
+          },
+          "speech": {
+            "type": "string"
+          },
+          "speechExample": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        },
+        {
+          "skill": "Two-handed",
+          "skin": "Greatsword"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Hill farmer",
+      "name": "Lior",
+      "persona": "Offers help before anyone asks, then quietly watches to see if it was accepted.",
+      "bio": "A hill farmer turned wolfkin mercenary, carrying fieldwise patience into a life of hard roads and colder fights.",
+      "speech": "Uses weather and fieldwork as metaphors.",
+      "speechExample": "The frost is turning; best get moving before the road does."
+    },
+    "bad": [],
+    "tokensIn": 7292,
+    "tokensOut": 125
+  },
+  {
+    "id": "m3",
+    "req": {
+      "id": "recruit:m3",
+      "kind": "recruit",
+      "ref": "m3",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "human",
+      "gender": "man",
+      "background": "Sailor",
+      "traits": [
+        "Fickle",
+        "Patient"
+      ],
+      "found": "",
+      "wild": "Crafting",
+      "work": {
+        "deal": [
+          "Survival",
+          "Doctor"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Martial",
+        "Japanese",
+        "Classical"
+      ],
+      "initial": "Um",
+      "atom": "nets",
+      "fallback": {
+        "name": "Dara Rook",
+        "persona": "",
+        "bio": "A human sailor from a fishing port; was thrown out by kin.",
+        "work": [
+          "Survival",
+          "Doctor"
+        ],
+        "battle": [],
+        "room": "Martial"
+      }
+    },
+    "race": "human",
+    "gender": "man",
+    "originalName": "Dara Rook",
+    "skills": [
+      "Nature",
+      "Athletics",
+      "Mining",
+      "Crafting",
+      "Survival",
+      "Doctor",
+      "Leadership"
+    ],
+    "prompt": {
+      "name": "recruit",
+      "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+      "user": "A character's card: a human man, once a sailor.\nTraits: Fickle, Patient.\nThey already know Crafting (making and mending).\nThey also know Survival (tracking and the wild), Doctor (wounds and sickness).\nroom: the style they prefer for their room, from: Martial, Japanese, Classical.\nbackground: their exact former trade in one or two words, a specific kind of sailor.\nname: a given name that fits them, starting with Um.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona and Bio each fit within a hundred forty characters.\nspeech: a distinctive habit in their phrasing or rhythm, if any; otherwise empty.\nspeechExample: one short remark in their voice.",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "room",
+          "background",
+          "name",
+          "persona",
+          "bio",
+          "speech",
+          "speechExample"
+        ],
+        "properties": {
+          "room": {
+            "type": "string",
+            "enum": [
+              "Martial",
+              "Japanese",
+              "Classical"
+            ]
+          },
+          "background": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "persona": {
+            "type": "string"
+          },
+          "bio": {
+            "type": "string"
+          },
+          "speech": {
+            "type": "string"
+          },
+          "speechExample": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "out": {
+      "room": "Japanese",
+      "background": "Whaler",
+      "name": "Umber",
+      "persona": "He offers help readily, then changes his mind when someone starts to depend on him.",
+      "bio": "A whaler turned shorehand, carrying old sea charts, steady hands, and few ties.",
+      "speech": "He pauses before answering, then adds a quiet “for now.”",
+      "speechExample": "I can mend that. For now."
+    },
+    "bad": [],
+    "tokensIn": 8048,
+    "tokensOut": 93
+  }
+]

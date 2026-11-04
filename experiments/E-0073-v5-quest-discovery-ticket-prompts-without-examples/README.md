@@ -37,3 +37,9 @@ Manual criteria: quest-specific encounter/discovery, find identity left open, ki
 ## Verdict
 
 Giving the field its actual display purpose works better here than abstractly asking for a discovery line: the text follows a ticket’s existing kind label, while the find itself is revealed later. Keep the instruction short and example-free. D-0357 remains proposed; show the tested wording and outputs to the designer before implementation.
+
+## Designer review (2026-11-05) — E rejected
+
+> thats terrible? its like irrelevant tot he quest? tell me whats the quest ai generation sequence is like.
+
+The selected wording is not approved. The initial manual read over-weighted identity withholding and accepted shared scenery as quest relevance. Locations such as “Under the fort steps” do not explain how the find relates to the job/events. Do not use this experiment’s initial selection as a runtime recommendation. The field-validation and identity-withholding observations remain true, but the intended writing target was not achieved. D-0357 remains unresolved; next work must preserve a meaningful connection to the quest rather than merely a matching location.

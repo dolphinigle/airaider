@@ -1,0 +1,47 @@
+{
+  "out": {
+    "events": [
+      {
+        "event": "arrival",
+        "lines": [
+          {
+            "speaker": "m2",
+            "text": "The skeletons are in the shallows, right where the wagons need to cross."
+          },
+          {
+            "speaker": "m1",
+            "text": "I’ll clear a path; grain won’t reach town if we leave the ford to the dead."
+          }
+        ]
+      },
+      {
+        "event": "crossing",
+        "lines": [
+          {
+            "speaker": "m2",
+            "text": "The bridge is rotten, and that channel will sweep us downstream."
+          },
+          {
+            "speaker": "m3",
+            "text": "I can get us across—though don’t count on me to lead, for now."
+          }
+        ]
+      },
+      {
+        "event": "boss",
+        "lines": [
+          {
+            "speaker": "m3",
+            "text": "That armored one is dragging bones from the water; it’s holding the ford."
+          },
+          {
+            "speaker": "m1",
+            "text": "I’ll take its chain; cut down the leader and the crossing should open."
+          }
+        ]
+      }
+    ]
+  },
+  "tokensIn": 8238,
+  "tokensOut": 189
+}

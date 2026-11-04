@@ -1,0 +1,46 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a human man, once a sailor.\nTraits: Fickle, Patient.\nThey already know Crafting (making and mending).\nThey also know Survival (tracking and the wild), Doctor (wounds and sickness).\nroom: the style they prefer for their room, from: Martial, Japanese, Classical.\nbackground: their exact former trade in one or two words, a specific kind of sailor.\nname: a given name that fits them, starting with Um.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona and Bio each fit within a hundred forty characters.\nspeech: a distinctive habit in their phrasing or rhythm, if any; otherwise empty.\nspeechExample: one short remark in their voice.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio",
+      "speech",
+      "speechExample"
+    ],
+    "properties": {
+      "room": {
+        "type": "string",
+        "enum": [
+          "Martial",
+          "Japanese",
+          "Classical"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      },
+      "speech": {
+        "type": "string"
+      },
+      "speechExample": {
+        "type": "string"
+      }
+    }
+  }
+}

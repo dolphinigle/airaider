@@ -34,16 +34,18 @@ Latest designer request, verbatim:
 
 > examples are kinda bad for ai because they tend to copy it. can you try to find a prmopt that generates those things without examples
 
-## Tested proposal — awaiting designer review
+## Designer review — selected lab wording rejected
 
-E-0073 tested five example-free versions through the full quest-card call, four quest contexts each. Selected E’s field instruction:
+Latest feedback, verbatim:
 
-> drops: the text after each unopened ticket's kind label: how or where the squad encounters the find in this quest, under ten words each. The find itself is revealed later. Labels in order: recruit, captive, material, relic.
+> thats terrible? its like irrelevant tot he quest? tell me whats the quest ai generation sequence is like.
 
-The final list is actual input kinds/count/order, supplied by the engine. It is not an output sample. The prompt supplies no discovery-line examples, fixed starting verbs, noun bans or sentence template.
+E-0073’s selected E is **not approved**. It withheld identities but largely named scenery instead of explaining how the discovery follows from the quest. The lab’s initial “fits quest” criterion was too weak: shared setting alone is not meaningful quest relevance. Keep the experiment as evidence of that failure, not a runtime recommendation.
 
-E produced 16 discovery lines with the find’s identity unspecified. Actual outputs include “In a raider cage”, “Under the fort steps”, and “Caged beneath the burned roots”. These are lab results for review, not examples to insert into the prompt. Some results are thin/odd; the full comparison and all failures remain in E-0073.
+## Current status
 
-The preceding abstract/longer instructions often still named professions and item types. Clarifying the field’s display purpose was more promising in this small test. Its whole-quest lab also removes the existing voice and foe output examples; adding those back would be a different prompt requiring verification.
+No replacement prompt approved or implemented. Retain the intent: natural, example-free ticket notes for people and materials that explain their encounter/discovery in the actual quest, with identities revealed later.
 
-**Runtime remains unchanged.** Await the designer’s review before applying this proposal. Replace/merge the old drop-field wording rather than piling on more rules, then render/audit all exact runtime variants.
+Current sequence, traced in code: engine skeleton/rewards → one quest-card AI call (picks, foe/boss names, title, one-line hook, ticket lines) → validation/application → separate departure/run call (title/hook, foe names, node kinds/check skills) → engine reveal roll and another reveal AI call. The run call does not receive ticket text or its node linkage, and the recruit prompt does not consume `found` despite its request carrying it. There is no established discovery scene carried across these calls.
+
+Designer also requested a dialogue/speech-pattern sample pass before runtime changes (D-0358). Address these connections while designing that direction; do not assume that merely removing identity words solves the ticket requirement.

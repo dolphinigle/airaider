@@ -108,7 +108,6 @@ Rules:
 - **Prestige itemization needs the same snapshot as its aggregate.** Named buildings, upgrades and relics plus tier/work/bonus portions reconcile with source totals; a new Library shows 0 current and 3 expected standing Prestige until recount, while old ambiguous details remain unavailable rather than guessed. (E-0070)
 - **Desktop Steam art needs room in its layout.** Shared 56px faces, 128px portraits, 200–300px quest sprite scale and 256×192 work poses read at 1366px and 1920px with matching grids, existing assets and no crop regeneration. (E-0071)
 - **Upgrade costs stay inspectable when owned nodes retain their price.** A contrasting cost line on every node, including locked/maxed states, matches the CLI and uses existing next/final-copy cost helpers without changing prices. (E-0072)
-- **Example-free ticket discovery text improves when the field describes its actual display purpose.** In E-0073, text after an unopened ticket’s kind label left find identities open in all 16 lines of the selected small test; abstract or longer instructions still named trades/items. Some locations remain thin, and runtime adoption awaits designer review. (E-0073)
 
 ## Doesn't work
 
@@ -160,6 +159,7 @@ Rules:
 - **Fight odds that ignore the HP a fight costs mislead the player.** v5 round 7's estimate under-read HP loss 1.3-2.3x; with HP carried between fights, runs shown at 83-96% wiped and bosses shown at 36-85% won 0 of 400 sims (E-0042)
 - **A spec that says 'adult' does not stop a childlike drawing when its other cues read young.** gpt-image-2 drew a child from a petite, shy, blushing, big-eyed orc in an oversized coat although her build said 'adult woman with grown-up proportions'. The fix is the class: drop youthful builds and personas, and state adulthood in the template for every sheet (E-0041)
 - **Low-quality gpt-image-2 re-rolls ignore a change toward covered or bulkier, and misdraw counts.** Of 162 redo sheets checked, a 'closed' doublet or coat came out open over a bare chest and lean-to-hunk stayed slender (9 flags), splashes grew a third hand or a second weapon (11), and orcs lost their green skin and tusks (5). For the medium/high redo, name the closure and the bulk more than once and state the orc cues in the face line (E-0041)
+- **Withholding identity and matching scenery do not make ticket text meaningfully related to the quest.** The designer rejected E-0073’s location-only lines; future evaluation must explain the find’s connection to the actual job/events, not merely place it in the same setting. (E-0073)
 
 ## Open
 
@@ -181,3 +181,4 @@ Rules:
 - **Do v5 battle mods make the squad pick matter? Sim: yes on real threats (best squad 46-100% vs median 0-80% at equal difficulty; Evasive/type/Single answers win), but Swarm, Boss and Weak-to-X make fights easier, area wins the default 3-foe fight, Thorns ignores slow hits, and fights cliff from 100% to 0% over +-10% difficulty** (E-0029)
 - **A cheaper image service than OpenAI: hosted open-weight models cost about $0.0006–0.003 an image, anime/furry checkpoints likely fit the kemono style better, and AI Roguelite runs on free or cheap cloud services (Wombo, Stable Horde) with local generation only an option.** Untested; after v5 (E-0034)
 - **Weak abilities (D-0331) leave win rates unchanged on the bench, but openings with one real fighter grow slower (seed 4: 19-week pile, 46 big events in weeks 1-30 vs 87).** Unknown until the auto-player fields weak-only mercs (E-0045)
+- **Merc dialogue can convey quest events given a shared causal brief, but the voice sample needs designer review.** E-0074’s six bubbles are intelligible; some read as exposition, and a fixed verbal tag feels tacked on even without feeding in the sample sentence. One profile has no quirk, as requested. Runtime remains unchanged. (E-0074)

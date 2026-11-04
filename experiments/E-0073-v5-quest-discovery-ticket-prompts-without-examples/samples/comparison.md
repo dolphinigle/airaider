@@ -26,3 +26,7 @@ Some locations are thin or odd (“Under a mushroom bed” for a captive). This 
 All 20 replies pass current engine field validation (80 drop strings). A/B each have a ten-word line despite “under ten”; C/D/E stay below ten, E max seven. No semantic filters were added. Transport usage: 160,664 reported input tokens and 2,390 output tokens across 20 subscription calls; Codex CLI overhead is included. No API-key calls.
 
 Runtime remains unchanged pending designer review. If applying E, replace the old drop field definition rather than stacking rules. This lab also removes unrelated quest voice/foe output examples to satisfy the example-free condition; any retained/restored examples in runtime would be a different prompt and need its own verification.
+
+## Designer review supersedes initial selection
+
+The designer rejected E as irrelevant to the quest. The table’s initial “selected direction” judgment only established identity withholding and setting compatibility, not a meaningful narrative connection to the quest. E is not approved for runtime.

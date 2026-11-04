@@ -1,0 +1,29 @@
+---
+id: D-0358
+title: Mercs deliver quest narration in speech bubbles using individual speech patterns
+status: proposed
+date: 2026-11-05
+decided-by: designer
+supersedes: []
+superseded-by:
+evidence: [E-0074]
+sources: []
+---
+
+## Context
+
+Designer requests, verbatim:
+
+> ALSO i think for quest texts and stuffs, instead of in log saying things like "sekeleotns appear!", have one of the participating mercs say something in their dialogues. SO in addition to the previous PERSONA and BIO, andd onemore thing, their "speech quirk / pattern, if any" and example sentence they might say. show me the example results first. THEN change those things with these small dialogues instead, since nobody reads logs
+
+> the dilaogues can be speech bubbles above them
+
+## Sample direction — review before implementation
+
+Generate examples of optional distinctive speech patterns plus a sample sentence alongside Persona/Bio. Use participating mercs’ voices to carry quest events through short dialogue, presented as speech bubbles above the actual speakers. Character speech is an individual phrasing pattern, rather than another trait list or a mandatory catchphrase/gimmick.
+
+Show actual generated profiles and brief quest exchanges first. Runtime data, prompts and GUI remain unchanged until the designer reviews the examples. Later implementation should carry meaningful quest/discovery context, respecting the unresolved ticket feedback in D-0357.
+
+## E-0074 samples — awaiting designer review
+
+Three example-free profile calls and one speaker-attributed dialogue call are in E-0074 samples/preview.md. Isolde has no distinctive speech pattern; Lior has metaphor tendencies; Umber’s fixed “for now” tag feels forced in the dialogue. All events are intelligible, but some lines remain too expository. No runtime changes. The dialogue uses an authored causal quest brief, richer than the current run-call context; do not assume a prompt-only swap will preserve it.

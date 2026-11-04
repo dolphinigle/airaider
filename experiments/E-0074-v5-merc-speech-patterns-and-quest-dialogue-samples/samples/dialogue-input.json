@@ -1,0 +1,62 @@
+{
+  "cast": [
+    {
+      "id": "m2",
+      "name": "Isolde",
+      "persona": "She gives frank advice gently, then looks for the safest way to help.",
+      "speech": "",
+      "skills": [
+        "Nature",
+        "Athletics",
+        "Mining",
+        "Doctor",
+        "Tailoring",
+        "Cooking"
+      ]
+    },
+    {
+      "id": "m1",
+      "name": "Lior",
+      "persona": "Offers help before anyone asks, then quietly watches to see if it was accepted.",
+      "speech": "Uses weather and fieldwork as metaphors.",
+      "skills": [
+        "Nature",
+        "Athletics",
+        "Mining",
+        "Performance",
+        "Survival",
+        "Frost Magic",
+        "Two-handed"
+      ]
+    },
+    {
+      "id": "m3",
+      "name": "Umber",
+      "persona": "He offers help readily, then changes his mind when someone starts to depend on him.",
+      "speech": "He pauses before answering, then adds a quiet “for now.”",
+      "skills": [
+        "Nature",
+        "Athletics",
+        "Mining",
+        "Crafting",
+        "Survival",
+        "Doctor",
+        "Leadership"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "arrival",
+      "scene": "The company must reopen a river ford so nearby farms can get grain to town. Skeletons rise from the shallows and block the crossing."
+    },
+    {
+      "id": "crossing",
+      "scene": "After the first fight, a rotten footbridge gives way over a fast channel. The squad has to get across to reach the source of the undead."
+    },
+    {
+      "id": "boss",
+      "scene": "At the ruined toll shrine, an armored skeleton drags a chain of bones from the water. This is the undead leader holding the ford."
+    }
+  ]
+}
