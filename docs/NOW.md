@@ -8,7 +8,15 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): Prestige sources menu shipped; designer playtesting
+## Current task (2026-11-04): itemized Prestige contributions shipped; designer playtesting
+
+**D-0354 / E-0070 complete:** Prestige groups now expand into named contributions. Buildings standing starts expanded: Dormitory, Work Yard, War Room and each later building with its own amount. Enabled upgrades list their labels; relics list names and placement; Prestige buildings split into tier/effectiveness, Job work and unique bonus. CLI prints the same itemization. Current and Expected columns remain distinct.
+
+**Snapshot accuracy:** optional `PrestigeState.sourceDetails` records details at the same recount as source totals. A newly built Library has current standing contribution 0 and expected 3, rather than being attributed to the earlier held total. Older saves without details recover standing-building detail only when the stored aggregate covers all buildings present; otherwise current item amounts show a dash until the next recount. Expected detail is available immediately. Economic formulas unchanged.
+
+**Verification:** 83 base/engine/preview tests passed, along with typecheck/build before the power outage. The code survived intact; resumed the interrupted final checks afterward. Actual offline CLI verifies named buildings/upgrades, a placed-relic fixture and Library work/tier/bonus, expected held matching the resolved week, then a new recount recording Library’s standing contribution. Browser verifies default expansion, all named children/amounts, collapse, 1366px/390px fit and no runtime errors; mobile inspected. Agent 5199 stopped, designer ports untouched, no AI spend. Production build retains the known nonblocking 500 kB bundle warning.
+
+**Next:** designer continues playtesting. No unfinished implementation or pending approval; full balance round 11 stays backlog until requested.
 
 **D-0353 / E-0069 complete:** click Prestige in the top bar during planning or Base’s Prestige button for a dedicated source menu. It shows held, in use and free, then current/expected contributions from standing buildings, enabled upgrades, placed relics and contributing Prestige buildings. Current sources match the stored last-recount snapshot; expected sources use the shared home-week forecast. Timing and rounding are explained. CLI: `show prestige` / `[prestige]`; Back returns to board or base. No economic rules changed.
 

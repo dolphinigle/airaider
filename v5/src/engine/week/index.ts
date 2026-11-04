@@ -8,7 +8,7 @@
 //   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine } from '../types';
+import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
@@ -18,7 +18,7 @@ import { clone, err } from '../util';
 export interface WeekPreview {
   wages: number;
   gold: { before: number; after: number; change: number };
-  prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; dims: { label: string; eff: number }[] };
+  prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
 }
 
@@ -37,7 +37,7 @@ export function previewWeek(s: GameState): WeekPreview {
   const wages = payWages(projected, ev);
   return {
     wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
-    prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
+    prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
     })),
@@ -51,7 +51,21 @@ export function prestigeBreakdown(s: GameState) {
   const keys = [...new Set([...Object.keys(s.base.prestige.sources), ...Object.keys(expected.sources)])];
   return {
     held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, expected: expected.held,
-    sources: keys.map(key => ({ name: names[key] ?? key, now: s.base.prestige.sources[key] ?? 0, expected: expected.sources[key] ?? 0 })),
+    sources: keys.map(key => {
+      const now = s.base.prestige.sources[key] ?? 0;
+      // Existing buildings can recover an old standing snapshot only when its total covers every building now present.
+      const saved = s.base.prestige.sourceDetails?.[key]
+        ?? (key === 'buildings' && Math.abs(now - expected.sources.buildings!) < 1e-9 ? expected.details.buildings : undefined);
+      const future = expected.details[key] ?? [], missing = !saved && now > 0;
+      const ids = [...new Set([...(saved ?? []).map(x => x.id), ...future.map(x => x.id)])];
+      return {
+        name: names[key] ?? key, now, expected: expected.sources[key] ?? 0,
+        details: ids.map(id => {
+          const current = saved?.find(x => x.id === id), next = future.find(x => x.id === id);
+          return { id, name: (next ?? current)!.name, now: missing ? null : current?.amount ?? 0, expected: next?.amount ?? 0 };
+        }).filter(x => x.now !== 0 || x.expected !== 0),
+      };
+    }),
   };
 }
 

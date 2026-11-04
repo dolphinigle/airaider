@@ -4,7 +4,7 @@
 
 import { P } from '../params';
 import { BUILDINGS, DREADS, GOODS, NEEDS } from '../data';
-import type { BuildingState, GameEvent, GameState, Merc, WorkLine } from '../types';
+import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine } from '../types';
 import { allUnits, round1 } from '../util';
 import { gearQuality } from '../roster';
 import {
@@ -187,26 +187,45 @@ export function projectedPrestigeOutput(s: GameState, away: string[]): Record<st
 
 /** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. `output`: the
  * Prestige buildings' output to count (last week's by default; projectedPrestigeOutput for next week). */
-export function prestigeSources(s: GameState, output: Record<string, number> = s.base.output): Record<string, number> {
+export function prestigeContributions(s: GameState, output: Record<string, number> = s.base.output): { sources: Record<string, number>; details: Record<string, PrestigeDetail[]> } {
   const pr = P.prestige, bs = Object.values(s.base.buildings);
-  const upgrades = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled).length; // D-0292, D-0308: each upgrade owned
+  const upgradeEntries = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled); // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
     buildings: bs.length * pr.perBuilding,
-    upgrades: upgrades * pr.perUpgrade,
+    upgrades: upgradeEntries.length * pr.perUpgrade,
     relics: relicsInUse(s).reduce((a, r) => a + r.star * slotEff(s, r.slot!), 0) * pr.perRelicStar, // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292)
+  };
+  const details: Record<string, PrestigeDetail[]> = {
+    buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })),
+    upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
+    relics: relicsInUse(s).map(r => {
+      const slot = r.slot!;
+      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive cell'} ${slot.index + 1}`;
+      return { id: r.id, name: `${r.name} · ${where}`, amount: r.star * slotEff(s, slot) * pr.perRelicStar };
+    }),
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
     const out = output[b.name] ?? 0;
     if (out <= 0) continue; // D-0300: unstaffed, it holds nothing
     const max = jobsOf(b.name)[0]?.max ?? 1;
-    const main = pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff + (pr.buildingPerW * out) / max; // each tier step at its node's efficiency (D-0292)
+    const tier = pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff, work = (pr.buildingPerW * out) / max;
+    const main = tier + work; // each tier step at its node's efficiency (D-0292)
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
     const bonus = x != null && k ? Math.min(main, pr.bonusShare * pr.buildingMax * (x / (x + k)) * b.eff) : 0;
     src[b.name] = main + bonus;
+    details[b.name] = [
+      { id: 'tier', name: 'Building tier and effectiveness', amount: tier },
+      { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },
+      { id: 'bonus', name: 'Unique bonus', amount: bonus },
+    ];
   }
-  return src;
+  return { sources: src, details };
+}
+
+export function prestigeSources(s: GameState, output: Record<string, number> = s.base.output): Record<string, number> {
+  return prestigeContributions(s, output).sources;
 }
 
 /**
@@ -214,7 +233,8 @@ export function prestigeSources(s: GameState, output: Record<string, number> = s
  * (D-0292); then each entry's efficiency from the shortfall, newest first, and each building's.
  */
 export function recountPrestige(s: GameState, ev: GameEvent[]): void {
-  const src = prestigeSources(s);
+  const { sources: src, details } = prestigeContributions(s);
+  s.base.prestige.sourceDetails = details;
   s.base.prestige.sources = Object.fromEntries(Object.entries(src).map(([k, v]) => [k, round1(v)]));
   const before = s.base.prestige.held;
   s.base.prestige.held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + EPS);

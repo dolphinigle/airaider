@@ -56,9 +56,12 @@ export interface PrestigeEntry {
   week: number;            // when bought / last enabled
 }
 
+export interface PrestigeDetail { id: string; name: string; amount: number }
+
 export interface PrestigeState {
   held: number;            // the level the base holds, recomputed at End week (D-0292, D-0300); buys check free = held − in use
   entries: PrestigeEntry[];
+  sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
   sources: Record<string, number>; // last count by source ('buildings', 'upgrades', 'relics', 'Library' …), for the bar's tooltip
 }
 

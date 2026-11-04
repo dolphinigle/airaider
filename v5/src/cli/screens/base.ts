@@ -186,8 +186,8 @@ const PRESTIGE: Render = s => {
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
     ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',
-    ...p.sources.map(x => `  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`),
-    'Current sources are from the last recount; expected sources use this week’s Jobs. Figures are rounded; held rounds down after summing.',
+    ...p.sources.flatMap(x => [`  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`, ...x.details.map(d => `    ${d.name}: ${d.now == null ? '–' : r1(d.now)} → ${r1(d.expected)}`)]),
+    'Current sources are from the last recount; expected sources use this week’s Jobs. Figures are rounded; held rounds down after summing. A dash means old-save detail becomes available at the next recount.',
   ];
 };
 

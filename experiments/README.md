@@ -91,4 +91,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0067](E-0067-v5-weekly-forecast-moved-into-stock/) | v5 weekly forecast moved into Stock | playtest | done | Yes; existing Made / wk and Used / wk columns forecast current work, with net/after, while Base stays uncluttered. | 2026-11-04 |
 | [E-0068](E-0068-v5-farm-and-inn-research-gates/) | v5 Farm and Inn research gates | playtest | done | Yes; Library research precedes construction in both UIs, with compatible saves and normal recruitment afterward. | 2026-11-04 |
 | [E-0069](E-0069-v5-prestige-sources-menu/) | v5 Prestige sources menu | playtest | done | Yes; accessible source rows match the held snapshot and shared forecast, with working navigation and mobile layout. | 2026-11-04 |
+| [E-0070](E-0070-v5-individual-prestige-building-contributions/) | v5 individual Prestige building contributions | playtest | done | Yes; itemized buildings/upgrades/relics and Prestige-building portions match the shared source calculation and correct recount snapshots. | 2026-11-04 |
 <!-- index:end -->

@@ -326,3 +326,7 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .prestige-stat { border: 0; padding: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
 .prestige-stat:disabled { cursor: default; }
 .prestige-stat:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+
+.source-expand { border: 0; padding: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; font-weight: 600; }
+.source-expand:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.tbl .source-detail td:first-child { padding-left: 24px; color: var(--muted); }

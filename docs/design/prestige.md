@@ -44,7 +44,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 
 ## Seeing the sources (D-0353)
 
-Click Prestige in the top bar during planning, or open Prestige from Base. The menu shows held, in use and free, plus a source table for standing buildings, enabled upgrades, placed relics and contributing Prestige buildings. Current sources are the last recount’s snapshot; the Expected column uses this week’s staffing, upkeep and quest absences from the shared home forecast. Source display rounds to one decimal; held rounds down after the sum. The text UI has the same `prestige` menu.
+Click Prestige in the top bar during planning, or open Prestige from Base. The menu shows held, in use and free, plus a source table for standing buildings, enabled upgrades, placed relics and contributing Prestige buildings. Current sources are the last recount’s snapshot; the Expected column uses this week’s staffing, upkeep and quest absences from the shared home forecast. Source display rounds to one decimal; held rounds down after the sum. Source groups expand to named buildings, enabled upgrades and placed relics; Prestige-building rows expand to tier/effectiveness, Job work and unique bonus portions (D-0354). Buildings standing starts expanded. Details are saved at the same recount as held totals. Older snapshots without sufficient detail show a dash in the current column until recount; expected details are immediately available. The text UI has the same fully itemized `prestige` menu.
 
 ## The Library
 

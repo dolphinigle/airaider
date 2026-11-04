@@ -156,3 +156,5 @@ React + Vite, the engine imported directly (D-0320, D-0322). `App.tsx` holds the
 `npm run cli` · `npm test` (vitest, one fork) · `npm run typecheck` · `npm run build` · `npm run port-data` · `npm run gui` (proxy 3212 + Vite 5175; never 5174/3211). Heavy commands (typecheck, test, bench) run one at a time (4-core box).
 
 D-0353 adds the read-only `prestige` screen, accessible during planning from the top-bar Prestige total or Base. Both UIs read `prestigeBreakdown`; its expected source column uses `previewWeek`’s shared home simulation.
+
+D-0354 records optional `PrestigeState.sourceDetails` at recount. `prestigeContributions` produces totals and itemization together; `prestigeSources` preserves the existing totals API. Old saves without details remain valid.
