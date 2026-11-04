@@ -6,6 +6,7 @@ import { useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
 import { NEED_OF, activeNodes, activeTier, costText, nodeState, treeOf, unlockedGoods } from '../../engine/index';
+import { nodeCost } from '../../engine/base/tree';
 import { findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
@@ -28,6 +29,7 @@ function Tree({ s, name, cs, send }: { s: GameState; name: string } & Pick<Scree
             {t === 1 && <div className="unode owned"><b>{name}</b><small>built</small></div>}
             {tree.filter(n => n.tier === t).map(n => {
               const st = nodeState(s, b, n, act), buy = findChoice(cs, 'buy', c => c.building === name && c.node === n.id);
+              const shownCost = st.blocked === 'maxed' ? nodeCost(name, n, Math.max(0, st.copies - 1)) : st.cost;
               const on = act[n.id] ?? 0, dark = on < st.copies;
               const owned = st.copies > 0 && (n.max === 1 || st.blocked === 'maxed');
               const cls = dark ? 'owned off' : owned ? 'owned' : buy ? 'avail' : st.copies ? 'owned part' : 'locked';
@@ -38,7 +40,7 @@ function Tree({ s, name, cs, send }: { s: GameState; name: string } & Pick<Scree
                   title={buy ? buy.label : st.blocked ?? ''} onClick={() => buy && send(buy)}>
                   <b>{n.label}</b>
                   <small>{what}{count ? ` · ${count}` : ''}</small>
-                  {st.blocked !== 'maxed' && <small className="cost">{buy ? 'Buy: ' : 'next: '}{costText(st.cost, s)}</small>}
+                  <span className="cost">{st.blocked === 'maxed' ? 'Cost: ' : buy ? 'Buy: ' : 'Next: '}{costText(shownCost, s)}</span>
                   {st.blocked && st.blocked !== 'maxed' && <i>{st.blocked}</i>}
                   {n.parent !== 'b' && <i>↳ {label(n.parent)}</i>}
                 </button>

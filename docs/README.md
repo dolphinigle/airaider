@@ -5,6 +5,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | You have… | It goes in | Format | Mutable? |
 |---|---|---|---|
 | What the game is for: pillars, the feel, the fun | [vision.md](vision.md) | prose | rewritten, but only to match a decision |
+| Designer playtest balance feedback waiting for a later pass | [balancer-todo.md](balancer-todo.md) | curated TODO with verbatim feedback | updated as feedback arrives; no implicit approval to change balance |
 | Where we are right now: phase, next steps, what waits on the designer | [NOW.md](NOW.md) | short list | rewritten every session |
 | The road to Steam Early Access: phases, gates, the ordered decision backlog | [grand-plan.md](grand-plan.md) | plan | updated when a gate passes or a cluster closes |
 | A choice that was made, and why (design ruling, process rule, architecture) | [decisions/](decisions/README.md) `D-NNNN-slug.md` | decision record | **immutable** once accepted; replaced by a new record that supersedes it |

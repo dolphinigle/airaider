@@ -92,4 +92,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0068](E-0068-v5-farm-and-inn-research-gates/) | v5 Farm and Inn research gates | playtest | done | Yes; Library research precedes construction in both UIs, with compatible saves and normal recruitment afterward. | 2026-11-04 |
 | [E-0069](E-0069-v5-prestige-sources-menu/) | v5 Prestige sources menu | playtest | done | Yes; accessible source rows match the held snapshot and shared forecast, with working navigation and mobile layout. | 2026-11-04 |
 | [E-0070](E-0070-v5-individual-prestige-building-contributions/) | v5 individual Prestige building contributions | playtest | done | Yes; itemized buildings/upgrades/relics and Prestige-building portions match the shared source calculation and correct recount snapshots. | 2026-11-04 |
+| [E-0071](E-0071-v5-desktop-character-image-sizing/) | v5 desktop character image sizing | playtest | done | Yes; desktop faces, sprites, report poses and reward art are larger with matching layouts and narrow fallbacks. | 2026-11-04 |
+| [E-0072](E-0072-v5-visible-building-upgrade-costs/) | v5 visible building upgrade costs | playtest | done | Yes; every upgrade retains a readable cost line, with correct next/final-copy pricing in both UIs. | 2026-11-04 |
 <!-- index:end -->

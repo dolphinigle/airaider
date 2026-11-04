@@ -361,4 +361,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0352](D-0352-farm-and-inn-require-research-before-construction.md) | Farm and Inn require research before construction | accepted | designer | 2026-11-04 |
 | [D-0353](D-0353-show-a-dedicated-prestige-sources-menu.md) | Show a dedicated Prestige sources menu | accepted | designer | 2026-11-04 |
 | [D-0354](D-0354-show-individual-standing-buildings-in-the-prestige-sources-m.md) | Show individual standing buildings in the Prestige sources menu | accepted | designer | 2026-11-04 |
+| [D-0355](D-0355-use-larger-character-art-and-portraits-for-the-desktop-steam.md) | Use larger character art and portraits for the desktop Steam interface | accepted | designer | 2026-11-04 |
+| [D-0356](D-0356-keep-building-upgrade-costs-visible-and-readable.md) | Keep building upgrade costs visible and readable | accepted | designer | 2026-11-04 |
+| [D-0357](D-0357-recruit-ticket-lines-describe-encounters-and-leave-identity-.md) | Recruit ticket lines describe encounters and leave identity for the reveal | proposed | designer | 2026-11-04 |
 <!-- index:end -->

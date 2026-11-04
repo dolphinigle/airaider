@@ -253,3 +253,5 @@ None.
 31. Every number above lives in the data file, none in code (D-0321).
 32. The base grid, building cards, Dormitory, Captive Quarters, Needs and Stock all play in the text UI (D-0317, D-0318, D-0320).
 33. A Job on a specific or battle skill accepts only a worker who holds that skill; a common-skill Job accepts anyone (D-0298, D-0299).
+
+**Upgrade-price visibility (D-0356):** every upgrade card shows a readable price, including locked and owned/maxed nodes. Repeatable nodes show the next copy; fully owned nodes show their final-copy price under current rules. Lock/shortfall reasons stay separate. CLI uses the same cost helpers.

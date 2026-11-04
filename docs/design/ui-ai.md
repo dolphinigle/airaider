@@ -21,7 +21,8 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 - **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322). A compact second row shows summed goods categories (D-0348): Food, then non-food goods by first producer (Work Yard, Mine, Workshop, etc.), with essences together. Each good counts once; GUI hover shows its category breakdown. Food is always visible; producer groups appear when built or stocked. Totals are item units, rounded only for display.
 - **Animation comes only from the engine's events** (D-0208), played one after another with a speed toggle and skip (v4's GUI).
-- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); large card portraits are 88px and dense job/housing icons stay small; a character with no image yet shows initials (see Open details for captives).
+- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); desktop card portraits are 128px and shared job/housing/roster faces are 56px (D-0355); a character with no image yet shows initials (see Open details for captives).
+- **Desktop Steam sizing (D-0355):** the content area uses up to 1600px. Quest sprites scale about 200–300px on a 420–560px stage; report work poses occupy 256×192px, pose previews are 96px tall, and reveal/victory art gets larger panels. Narrow screens use fitting fallbacks. Original assets and splash crops stay intact.
 - **Icons** are v4's emoji for skills, traits and goods (D-0320).
 
 ### The weekly path

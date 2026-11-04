@@ -8,7 +8,21 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): itemized Prestige contributions shipped; designer playtesting
+## Current task (2026-11-04): desktop image/cost improvements shipped; ticket wording proposal awaits designer
+
+**Draft first — D-0357 proposed, not implemented:** designer wants less detailed recruit ticket text, e.g. miner wording promises Laborer. Engine rolls background independently, so this is a prose consistency concern, not a mechanical force. Proposed encounter-only samples: “A stranger asks about joining your company.” / “Someone follows you out, hoping for work.” / “A traveler hails you as you leave.” Await the designer’s read. Runtime prompts/tickets unchanged; do not treat the proposal as accepted. If approved, agree on sample wording before tuning, render every touched prompt variant and do the zero-context audit. Current recruit prompt does not consume `found`; the request still carries it.
+
+**D-0355 / E-0071 complete:** desktop Steam is the sizing reference. Shared faces 56px (from 30/36), card portraits 128px (from 88), quest sprite scale 200–300px on a 420–560px stage, work report poses 256×192px (from 96×72), pose previews 96px tall, larger reveal/victory panels; content uses up to 1600px. Surrounding grids follow image sizes, with narrow fallbacks. Existing assets/crops and relative unit heights retained. Actual CLI produced a full quest/reward/report; GUI checks at 1920×1080 and 1366×900 verify sizes and readable layouts, with 390px overflow checks. Quest/report/board desktop screenshots inspected. No image calls or art regeneration.
+
+**D-0356 / E-0072 complete:** upgrade costs were tiny and hidden on fully owned nodes. Every upgrade now has a clear cost line, including locked/owned/maxed. Repeatable nodes show next price; fully owned nodes show their final-copy price under current rules (not a historical receipt). CLI matches. Actual CLI and browser cover owned, available, locked and maxed slot cases; screenshot inspected. Prices/gates unchanged.
+
+**Balancer TODO:** [balancer-todo.md](balancer-todo.md) is the curated home for incoming designer playtest balance feedback. BT-001: early game has far too much Prestige; reconsider the blanket 3 per standing building, especially non-Prestige rooms. Designer explicitly requested record-only: no balance change approved or made. Keep adding feedback there; round-11 work remains deferred.
+
+**Other question answered:** Meet Stranger uses the engine’s numerical rolls and deals; AI chooses allowed work/battle skills and room Style, then writes identity/flavor. Counts/stars/traits/attributes stay engine-owned, starter skills fixed; AI off keeps engine fallback picks.
+
+**Verification:** typecheck and production build pass; known nonblocking bundle-size warning remains. Actual offline CLI and desktop GUI checks pass with AI off and `/ai/` aborted. Agent 5199 stopped; designer ports untouched. No extra unit tests for presentation-only changes.
+
+**Next:** designer keeps playtesting; D-0357 samples await review. No other implementation pending. Full balance round 11 remains backlog until requested.
 
 **D-0354 / E-0070 complete:** Prestige groups now expand into named contributions. Buildings standing starts expanded: Dormitory, Work Yard, War Room and each later building with its own amount. Enabled upgrades list their labels; relics list names and placement; Prestige buildings split into tier/effectiveness, Job work and unique bonus. CLI prints the same itemization. Current and Expected columns remain distinct.
 

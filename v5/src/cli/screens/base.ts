@@ -9,7 +9,7 @@ import {
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
-import { relicNodeCost } from '../../engine/base/tree';
+import { nodeCost, relicNodeCost } from '../../engine/base/tree';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -82,7 +82,8 @@ const BUILDING: Render = s => {
     const st = nodeState(s, b, n, act);
     const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
     const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
-    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${st.blocked === 'maxed' ? '' : ` · next ${costText(st.cost, s)}${st.blocked ? ` (${st.blocked})` : ''}`}`);
+    const shownCost = st.blocked === 'maxed' ? nodeCost(b.name, n, Math.max(0, st.copies - 1)) : st.cost;
+    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own} · ${st.blocked === 'maxed' ? 'cost' : 'next'} ${costText(shownCost, s)}${st.blocked && st.blocked !== 'maxed' ? ` (${st.blocked})` : ''}`);
   }
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
