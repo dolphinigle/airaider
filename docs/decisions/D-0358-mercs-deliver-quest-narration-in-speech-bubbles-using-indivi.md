@@ -6,7 +6,7 @@ date: 2026-11-05
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: [E-0074, E-0075, E-0076]
+evidence: [E-0074, E-0075, E-0076, E-0077]
 sources: []
 ---
 
@@ -49,3 +49,19 @@ Designer review, verbatim:
 > yea thats excellent. little banter before the encounters. if solo then just one sentence from the person. put two examples, try agn? very close tho
 
 E-0075's authored samples are the accepted writing target. Use a little banter before encounters for parties; a solo merc says exactly one sentence. Put two approved exchanges in the prompt and test again (E-0076) before runtime implementation. This explicit example request applies to the dialogue prompt; D-0357 ticket instructions are still unresolved. The broader implementation remains pending the generated-sample read.
+
+## Sentence-length refinement
+
+> one sentence max per dialogue it hink, two is way too long
+
+Initial interpretation was one sentence per bubble with 2–3 pre-encounter bubbles. The following steering replaces the combat timing before any new model call or implementation.
+
+## Latest timing/cadence steering — authored shape first
+
+> for combat fights, two setnences max, should be short ones since theyrebasically on it. For skill checks, best is like a pre-skillcheck soomeone says something, then a dialogue after the skill check
+
+> for combat: one sentence before fight, then one/two after fight
+
+> and dont make them appear on every single one, let engine choose but always include last one maybe? pls experiment and see which one best. dont use luna first, first you get the shape/dialgoue right first yourself
+
+Combat: one short sentence before, one/two after. Skill checks: setup before and outcome-aware dialogue after. A bubble stays at most one short sentence; party can distribute the after-lines between speakers. Solo remains one sentence per moment. Engine chooses a sparse set of encounters, with the final encounter guaranteed in the proposed cadence. E-0077 compares selection policies and authored samples only; no Luna calls. Cadence details and authored before/after targets await review. This supersedes multi-bubble pre-fight banter. Runtime unchanged.

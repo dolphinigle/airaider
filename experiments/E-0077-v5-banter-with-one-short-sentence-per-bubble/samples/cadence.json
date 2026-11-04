@@ -1,0 +1,110 @@
+[
+  {
+    "difficulty": "easy",
+    "nodes": 3,
+    "policy": "every encounter",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 3,
+    "allSpeakPercent": 100,
+    "maxSentences": 9
+  },
+  {
+    "difficulty": "easy",
+    "nodes": 3,
+    "policy": "50% earlier plus final",
+    "possibleSelections": 4,
+    "meanSpeakingEncounters": 2,
+    "allSpeakPercent": 25,
+    "maxSentences": 9
+  },
+  {
+    "difficulty": "easy",
+    "nodes": 3,
+    "policy": "final only",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 1,
+    "allSpeakPercent": 0,
+    "maxSentences": 3
+  },
+  {
+    "difficulty": "easy",
+    "nodes": 3,
+    "policy": "half rounded up, final included",
+    "possibleSelections": 2,
+    "meanSpeakingEncounters": 2,
+    "allSpeakPercent": 0,
+    "maxSentences": 6
+  },
+  {
+    "difficulty": "medium",
+    "nodes": 5,
+    "policy": "every encounter",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 5,
+    "allSpeakPercent": 100,
+    "maxSentences": 15
+  },
+  {
+    "difficulty": "medium",
+    "nodes": 5,
+    "policy": "50% earlier plus final",
+    "possibleSelections": 16,
+    "meanSpeakingEncounters": 3,
+    "allSpeakPercent": 6.25,
+    "maxSentences": 15
+  },
+  {
+    "difficulty": "medium",
+    "nodes": 5,
+    "policy": "final only",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 1,
+    "allSpeakPercent": 0,
+    "maxSentences": 3
+  },
+  {
+    "difficulty": "medium",
+    "nodes": 5,
+    "policy": "half rounded up, final included",
+    "possibleSelections": 6,
+    "meanSpeakingEncounters": 3,
+    "allSpeakPercent": 0,
+    "maxSentences": 9
+  },
+  {
+    "difficulty": "hard",
+    "nodes": 6,
+    "policy": "every encounter",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 6,
+    "allSpeakPercent": 100,
+    "maxSentences": 18
+  },
+  {
+    "difficulty": "hard",
+    "nodes": 6,
+    "policy": "50% earlier plus final",
+    "possibleSelections": 32,
+    "meanSpeakingEncounters": 3.5,
+    "allSpeakPercent": 3.125,
+    "maxSentences": 18
+  },
+  {
+    "difficulty": "hard",
+    "nodes": 6,
+    "policy": "final only",
+    "possibleSelections": 1,
+    "meanSpeakingEncounters": 1,
+    "allSpeakPercent": 0,
+    "maxSentences": 3
+  },
+  {
+    "difficulty": "hard",
+    "nodes": 6,
+    "policy": "half rounded up, final included",
+    "possibleSelections": 10,
+    "meanSpeakingEncounters": 3,
+    "allSpeakPercent": 0,
+    "maxSentences": 9
+  }
+]
