@@ -94,4 +94,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0070](E-0070-v5-individual-prestige-building-contributions/) | v5 individual Prestige building contributions | playtest | done | Yes; itemized buildings/upgrades/relics and Prestige-building portions match the shared source calculation and correct recount snapshots. | 2026-11-04 |
 | [E-0071](E-0071-v5-desktop-character-image-sizing/) | v5 desktop character image sizing | playtest | done | Yes; desktop faces, sprites, report poses and reward art are larger with matching layouts and narrow fallbacks. | 2026-11-04 |
 | [E-0072](E-0072-v5-visible-building-upgrade-costs/) | v5 visible building upgrade costs | playtest | done | Yes; every upgrade retains a readable cost line, with correct next/final-copy pricing in both UIs. | 2026-11-04 |
+| [E-0073](E-0073-v5-quest-discovery-ticket-prompts-without-examples/) | v5 quest discovery ticket prompts without examples | lab | done | Yes in the small E test; defining the text after an unopened ticket’s kind label produced 16 discovery lines with identities left open. | 2026-11-05 |
 <!-- index:end -->

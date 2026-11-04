@@ -1,0 +1,71 @@
+{
+  "name": "quest_card",
+  "system": "You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.",
+  "user": "Voice: a plain notice a town crier shouts, one breath.\n\nA quest card on the company's board. Foes: the undead. Place: the river ford. A hard job.\nThe card may mention statues or honey, as plain things in the place.\n\nmods: the two fight twists that fit these foes best, from: Single target (one big foe), Evasive (foes that are hard to hit), Swarm (many weak foes), Thorns (foes that hurt whoever hits them). Pick Swarm or Single target, not both.\nchecks: the two skills the squad must use on the way, fitting the place, from: Mining (digging and rock), Athletics (climbing and running).\nfoes: three names, one per kind of foe the squad fights: singular, one to three words, fitting the place and the twists.\nboss: the name of the boss in the last fight, one to three words, built on the word Bishop.\ntitle: the card's headline, two to four plain words naming the foes, the place or the prize.\nhook: the card's text, one plain clause under fourteen words ending in \"!\": the foes, the place, and the job: clear them out.\ndrops: a line for each find the squad can bring home (a common recruit (a person), a common captive (a person), a common crafting material (raw stuff), a common relic (an old thing), in this order): under ten words describing the circumstances of finding, meeting or capturing each in this quest. Each is still unidentified.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "mods",
+      "checks",
+      "foes",
+      "boss",
+      "title",
+      "hook",
+      "drops"
+    ],
+    "properties": {
+      "mods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Single target",
+            "Evasive",
+            "Swarm",
+            "Thorns"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "checks": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Mining",
+            "Athletics"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "foes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 3,
+        "maxItems": 3
+      },
+      "boss": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "hook": {
+        "type": "string"
+      },
+      "drops": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 4,
+        "maxItems": 4
+      }
+    }
+  }
+}

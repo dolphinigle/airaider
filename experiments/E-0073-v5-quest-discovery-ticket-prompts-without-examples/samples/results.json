@@ -1,0 +1,2002 @@
+[
+  {
+    "name": "Humanoid",
+    "variant": "B",
+    "req": {
+      "id": "quest:q4",
+      "kind": "quest",
+      "ref": "q4",
+      "week": 1,
+      "family": "Humanoid",
+      "difficulty": "easy",
+      "place": "the border fort",
+      "atoms": [
+        "ash",
+        "silk"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Regenerating",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Athletics",
+          "Performance",
+          "Mining",
+          "Tailoring",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "scare them off for good",
+      "bossWord": "Hag",
+      "fallback": {
+        "title": "Clear the border fort",
+        "hook": "Humanoid foes gather near the border fort.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Athletics"
+        ],
+        "foes": [
+          "Bandit",
+          "Cutthroat",
+          "Deserter"
+        ],
+        "boss": "Warlord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Athletics"
+      ],
+      "foes": [
+        "Border Bandit",
+        "Fort Raider",
+        "Ash Cultist"
+      ],
+      "boss": "Border Hag",
+      "title": "Fort Foe Patrol",
+      "hook": "Bandits, raiders, and cultists hold the border fort; scare them off for good!",
+      "drops": [
+        "Found huddled by the gatehouse",
+        "Captured in a locked cell",
+        "Found in a torn silk pack",
+        "Found beneath the fort shrine"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8258,
+    "tokensOut": 104
+  },
+  {
+    "name": "Humanoid",
+    "variant": "A",
+    "req": {
+      "id": "quest:q4",
+      "kind": "quest",
+      "ref": "q4",
+      "week": 1,
+      "family": "Humanoid",
+      "difficulty": "easy",
+      "place": "the border fort",
+      "atoms": [
+        "ash",
+        "silk"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Regenerating",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Athletics",
+          "Performance",
+          "Mining",
+          "Tailoring",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "scare them off for good",
+      "bossWord": "Hag",
+      "fallback": {
+        "title": "Clear the border fort",
+        "hook": "Humanoid foes gather near the border fort.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Athletics"
+        ],
+        "foes": [
+          "Bandit",
+          "Cutthroat",
+          "Deserter"
+        ],
+        "boss": "Warlord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Single target"
+      ],
+      "checks": [
+        "Athletics"
+      ],
+      "foes": [
+        "Fort Bandit",
+        "Border Raider",
+        "Ash Cultist"
+      ],
+      "boss": "Bandit Hag",
+      "title": "Fort Bandits",
+      "hook": "Bandits, raiders, and cultists hold the border fort; scare them off for good!",
+      "drops": [
+        "A scout steps from the fort gate, hands raised.",
+        "A raider captive crawls from the supply trench.",
+        "A coil of ash-stained silk lies in the storehouse.",
+        "An old iron charm hangs above the fort well."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8256,
+    "tokensOut": 122
+  },
+  {
+    "name": "Undead",
+    "variant": "A",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Undead",
+      "difficulty": "hard",
+      "place": "the river ford",
+      "atoms": [
+        "statues",
+        "honey"
+      ],
+      "mods": {
+        "deal": [
+          "Single target",
+          "Evasive",
+          "Swarm",
+          "Thorns"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "clear them out",
+      "bossWord": "Bishop",
+      "fallback": {
+        "title": "Hunt in the river ford",
+        "hook": "Undead foes gather near the river ford.",
+        "mods": [
+          "Single target",
+          "Evasive"
+        ],
+        "checks": [
+          "Mining",
+          "Athletics"
+        ],
+        "foes": [
+          "Wight",
+          "Restless Dead",
+          "Bone Hound"
+        ],
+        "boss": "Grave Lord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Evasive"
+      ],
+      "checks": [
+        "Mining",
+        "Athletics"
+      ],
+      "foes": [
+        "Ford Wight",
+        "Drowned Walker",
+        "Mud Ghoul"
+      ],
+      "boss": "Bishop of the Ford",
+      "title": "Undead at the Ford",
+      "hook": "Clear the undead from the river ford!",
+      "drops": [
+        "A scout steps from the reeds.",
+        "A ferryman emerges from a flooded shrine.",
+        "River iron lies beneath the ford stones.",
+        "A cracked saint's mask rests in the mud."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8228,
+    "tokensOut": 109
+  },
+  {
+    "name": "Undead",
+    "variant": "B",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Undead",
+      "difficulty": "hard",
+      "place": "the river ford",
+      "atoms": [
+        "statues",
+        "honey"
+      ],
+      "mods": {
+        "deal": [
+          "Single target",
+          "Evasive",
+          "Swarm",
+          "Thorns"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "clear them out",
+      "bossWord": "Bishop",
+      "fallback": {
+        "title": "Hunt in the river ford",
+        "hook": "Undead foes gather near the river ford.",
+        "mods": [
+          "Single target",
+          "Evasive"
+        ],
+        "checks": [
+          "Mining",
+          "Athletics"
+        ],
+        "foes": [
+          "Wight",
+          "Restless Dead",
+          "Bone Hound"
+        ],
+        "boss": "Grave Lord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Evasive"
+      ],
+      "checks": [
+        "Mining",
+        "Athletics"
+      ],
+      "foes": [
+        "Ford Wight",
+        "Silt Ghoul",
+        "Reed Husk"
+      ],
+      "boss": "Bishop of the Ford",
+      "title": "Undead at the Ford",
+      "hook": "Clear the undead from the river ford!",
+      "drops": [
+        "Found a lost ferryman hiding by the ford.",
+        "Captured a bone-picker fleeing the bank.",
+        "Unearthed a knot of river iron beneath a statue.",
+        "Found a cracked stone figure in the shallows."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8226,
+    "tokensOut": 116
+  },
+  {
+    "name": "Beast",
+    "variant": "A",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Beast",
+      "difficulty": "hard",
+      "place": "the ash woods",
+      "atoms": [
+        "eels",
+        "mushrooms"
+      ],
+      "mods": {
+        "deal": [
+          "Swarm",
+          "Thorns",
+          "Evasive",
+          "Single target"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Negotiation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "find what went missing",
+      "bossWord": "Saint",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Beast foes gather near the ash woods.",
+        "mods": [
+          "Swarm",
+          "Thorns"
+        ],
+        "checks": [
+          "Negotiation",
+          "Nature"
+        ],
+        "foes": [
+          "Carrion Bird",
+          "Cave Bear"
+        ],
+        "boss": "Alpha Wolf"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Nature",
+        "Negotiation"
+      ],
+      "foes": [
+        "Ash Eel",
+        "Briar Ape"
+      ],
+      "boss": "Saint of Cinders",
+      "title": "Beasts in Ash Woods",
+      "hook": "Beasts haunt the ash woods; find what went missing!",
+      "drops": [
+        "A scout steps from a hollow stump.",
+        "A poacher lies bound beneath the roots.",
+        "A coil of tough eel hide lies in the mud.",
+        "An old bronze charm rests in a mushroom ring."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8224,
+    "tokensOut": 112
+  },
+  {
+    "name": "Beast",
+    "variant": "B",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Beast",
+      "difficulty": "hard",
+      "place": "the ash woods",
+      "atoms": [
+        "eels",
+        "mushrooms"
+      ],
+      "mods": {
+        "deal": [
+          "Swarm",
+          "Thorns",
+          "Evasive",
+          "Single target"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Negotiation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "find what went missing",
+      "bossWord": "Saint",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Beast foes gather near the ash woods.",
+        "mods": [
+          "Swarm",
+          "Thorns"
+        ],
+        "checks": [
+          "Negotiation",
+          "Nature"
+        ],
+        "foes": [
+          "Carrion Bird",
+          "Cave Bear"
+        ],
+        "boss": "Alpha Wolf"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Negotiation",
+        "Nature"
+      ],
+      "foes": [
+        "Ash Eels",
+        "Bristle Hogs"
+      ],
+      "boss": "Saint Cinder",
+      "title": "Beasts of Ash",
+      "hook": "Find what went missing in the ash woods, where beasts prowl!",
+      "drops": [
+        "A scout found hiding beneath a fallen tree.",
+        "A poacher taken alive beside the ash stream.",
+        "A bundle of thorny stems cut from a beast's den.",
+        "An old charm dug from the cinder soil."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 7376,
+    "tokensOut": 118
+  },
+  {
+    "name": "Unknown",
+    "variant": "A",
+    "req": {
+      "id": "quest:q5",
+      "kind": "quest",
+      "ref": "q5",
+      "week": 1,
+      "family": "Unknown",
+      "difficulty": "medium",
+      "place": "the ash woods",
+      "atoms": [
+        "lantern",
+        "eels"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Swarm",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": [
+        "no weakness, no resistance",
+        "weak to lightning, resists fire",
+        "weak to physical, resists fire",
+        "weak to physical, resists frost"
+      ],
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "burn their nest",
+      "bossWord": "Fool",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Unknown foes gather near the ash woods.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Lore",
+          "Nature"
+        ],
+        "foes": [
+          "Stalker",
+          "Mimic"
+        ],
+        "boss": "The Hunger",
+        "pair": "weak to physical, resists frost"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Nature",
+        "Lore"
+      ],
+      "pair": "weak to lightning, resists fire",
+      "foes": [
+        "Ash Midge",
+        "Cinder Eel"
+      ],
+      "boss": "Ash Fool",
+      "title": "Ash Wood Strangers",
+      "hook": "Nameless foes infest the ash woods; burn their nest!",
+      "drops": [
+        "A scarred scout steps from the ash.",
+        "A bound poacher lies beneath the nest.",
+        "A sack of black resin clings to the roots.",
+        "An old brass lantern rests in the ashes."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8300,
+    "tokensOut": 116
+  },
+  {
+    "name": "Unknown",
+    "variant": "B",
+    "req": {
+      "id": "quest:q5",
+      "kind": "quest",
+      "ref": "q5",
+      "week": 1,
+      "family": "Unknown",
+      "difficulty": "medium",
+      "place": "the ash woods",
+      "atoms": [
+        "lantern",
+        "eels"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Swarm",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": [
+        "no weakness, no resistance",
+        "weak to lightning, resists fire",
+        "weak to physical, resists fire",
+        "weak to physical, resists frost"
+      ],
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "burn their nest",
+      "bossWord": "Fool",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Unknown foes gather near the ash woods.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Lore",
+          "Nature"
+        ],
+        "foes": [
+          "Stalker",
+          "Mimic"
+        ],
+        "boss": "The Hunger",
+        "pair": "weak to physical, resists frost"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm"
+      ],
+      "checks": [
+        "Lore",
+        "Nature"
+      ],
+      "pair": "weak to lightning, resists fire",
+      "foes": [
+        "Ash Wisp",
+        "Cinder Eel"
+      ],
+      "boss": "Fool King",
+      "title": "Ash Nest Eels",
+      "hook": "Nameless foes haunt the ash woods; burn their nest!",
+      "drops": [
+        "Found hiding under a fallen ash tree.",
+        "Captured while fleeing the nest.",
+        "Gathered from the nest's charred rim.",
+        "Found beneath the ash at the nest's heart."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 7456,
+    "tokensOut": 113
+  },
+  {
+    "name": "Undead",
+    "variant": "C",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Undead",
+      "difficulty": "hard",
+      "place": "the river ford",
+      "atoms": [
+        "statues",
+        "honey"
+      ],
+      "mods": {
+        "deal": [
+          "Single target",
+          "Evasive",
+          "Swarm",
+          "Thorns"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "clear them out",
+      "bossWord": "Bishop",
+      "fallback": {
+        "title": "Hunt in the river ford",
+        "hook": "Undead foes gather near the river ford.",
+        "mods": [
+          "Single target",
+          "Evasive"
+        ],
+        "checks": [
+          "Mining",
+          "Athletics"
+        ],
+        "foes": [
+          "Wight",
+          "Restless Dead",
+          "Bone Hound"
+        ],
+        "boss": "Grave Lord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Mining",
+        "Athletics"
+      ],
+      "foes": [
+        "Ford Wight",
+        "Drowned Walker",
+        "Grave Leech"
+      ],
+      "boss": "Bishop of the Ford",
+      "title": "Undead at the Ford",
+      "hook": "Drive the undead from the river ford and clear them out!",
+      "drops": [
+        "A stranded scout on the near bank",
+        "A captured ferryman beneath the bridge",
+        "Rusty chain dredged from the ford",
+        "A cracked statue sunk in the shallows"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 7380,
+    "tokensOut": 113
+  },
+  {
+    "name": "Humanoid",
+    "variant": "C",
+    "req": {
+      "id": "quest:q4",
+      "kind": "quest",
+      "ref": "q4",
+      "week": 1,
+      "family": "Humanoid",
+      "difficulty": "easy",
+      "place": "the border fort",
+      "atoms": [
+        "ash",
+        "silk"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Regenerating",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Athletics",
+          "Performance",
+          "Mining",
+          "Tailoring",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "scare them off for good",
+      "bossWord": "Hag",
+      "fallback": {
+        "title": "Clear the border fort",
+        "hook": "Humanoid foes gather near the border fort.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Athletics"
+        ],
+        "foes": [
+          "Bandit",
+          "Cutthroat",
+          "Deserter"
+        ],
+        "boss": "Warlord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Athletics"
+      ],
+      "foes": [
+        "Fort Bandit",
+        "Wall Raider",
+        "Ash Cultist"
+      ],
+      "boss": "Fort Hag",
+      "title": "Border Fort Bandits",
+      "hook": "Scare the bandits, raiders, and cultists off the border fort for good!",
+      "drops": [
+        "A sentry by the gate",
+        "A prisoner in the old store room",
+        "Ash in the burnt barracks",
+        "A cracked idol beneath the stair"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8260,
+    "tokensOut": 104
+  },
+  {
+    "name": "Beast",
+    "variant": "C",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Beast",
+      "difficulty": "hard",
+      "place": "the ash woods",
+      "atoms": [
+        "eels",
+        "mushrooms"
+      ],
+      "mods": {
+        "deal": [
+          "Swarm",
+          "Thorns",
+          "Evasive",
+          "Single target"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Negotiation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "find what went missing",
+      "bossWord": "Saint",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Beast foes gather near the ash woods.",
+        "mods": [
+          "Swarm",
+          "Thorns"
+        ],
+        "checks": [
+          "Negotiation",
+          "Nature"
+        ],
+        "foes": [
+          "Carrion Bird",
+          "Cave Bear"
+        ],
+        "boss": "Alpha Wolf"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Nature",
+        "Negotiation"
+      ],
+      "foes": [
+        "Ashback Boar",
+        "Briar Viper"
+      ],
+      "boss": "Saint of Cinders",
+      "title": "Beasts in Ash",
+      "hook": "Beasts haunt the ash woods; find what went missing!",
+      "drops": [
+        "A scout found in an ash hollow",
+        "A poacher bound beneath the roots",
+        "Black mushrooms among the burned trunks",
+        "A cracked saint's icon in the soot"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 7382,
+    "tokensOut": 106
+  },
+  {
+    "name": "Unknown",
+    "variant": "C",
+    "req": {
+      "id": "quest:q5",
+      "kind": "quest",
+      "ref": "q5",
+      "week": 1,
+      "family": "Unknown",
+      "difficulty": "medium",
+      "place": "the ash woods",
+      "atoms": [
+        "lantern",
+        "eels"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Swarm",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": [
+        "no weakness, no resistance",
+        "weak to lightning, resists fire",
+        "weak to physical, resists fire",
+        "weak to physical, resists frost"
+      ],
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "burn their nest",
+      "bossWord": "Fool",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Unknown foes gather near the ash woods.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Lore",
+          "Nature"
+        ],
+        "foes": [
+          "Stalker",
+          "Mimic"
+        ],
+        "boss": "The Hunger",
+        "pair": "weak to physical, resists frost"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Nature",
+        "Lore"
+      ],
+      "pair": "weak to physical, resists fire",
+      "foes": [
+        "Ash Wisp",
+        "Cinder Moth"
+      ],
+      "boss": "Fool in the Ash",
+      "title": "Ash Woods Fools",
+      "hook": "Nameless foes haunt the ash woods; burn their nest!",
+      "drops": [
+        "Recruit found tending a lantern at the wood’s edge",
+        "Captive found bound beneath the nest",
+        "Charred root pulled from the burned nest",
+        "Old brass lantern buried in the ash"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8306,
+    "tokensOut": 116
+  },
+  {
+    "name": "Humanoid",
+    "variant": "D",
+    "req": {
+      "id": "quest:q4",
+      "kind": "quest",
+      "ref": "q4",
+      "week": 1,
+      "family": "Humanoid",
+      "difficulty": "easy",
+      "place": "the border fort",
+      "atoms": [
+        "ash",
+        "silk"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Regenerating",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Athletics",
+          "Performance",
+          "Mining",
+          "Tailoring",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "scare them off for good",
+      "bossWord": "Hag",
+      "fallback": {
+        "title": "Clear the border fort",
+        "hook": "Humanoid foes gather near the border fort.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Athletics"
+        ],
+        "foes": [
+          "Bandit",
+          "Cutthroat",
+          "Deserter"
+        ],
+        "boss": "Warlord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Athletics"
+      ],
+      "foes": [
+        "Bandit Lookout",
+        "Raider Scout",
+        "Cultist Sentry"
+      ],
+      "boss": "Fort Hag",
+      "title": "Bandits at the Border Fort",
+      "hook": "Bandits, raiders, and cultists crowd the border fort; scare them off for good!",
+      "drops": [
+        "A lone figure waits beyond the outer wall",
+        "A locked cell lies beneath the gatehouse",
+        "Ash drifts through a broken storehouse",
+        "Silk hangs from a shrine in the keep"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8240,
+    "tokensOut": 118
+  },
+  {
+    "name": "Undead",
+    "variant": "D",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Undead",
+      "difficulty": "hard",
+      "place": "the river ford",
+      "atoms": [
+        "statues",
+        "honey"
+      ],
+      "mods": {
+        "deal": [
+          "Single target",
+          "Evasive",
+          "Swarm",
+          "Thorns"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "clear them out",
+      "bossWord": "Bishop",
+      "fallback": {
+        "title": "Hunt in the river ford",
+        "hook": "Undead foes gather near the river ford.",
+        "mods": [
+          "Single target",
+          "Evasive"
+        ],
+        "checks": [
+          "Mining",
+          "Athletics"
+        ],
+        "foes": [
+          "Wight",
+          "Restless Dead",
+          "Bone Hound"
+        ],
+        "boss": "Grave Lord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Evasive"
+      ],
+      "checks": [
+        "Athletics",
+        "Mining"
+      ],
+      "foes": [
+        "Ford Wight",
+        "Drowned Guard",
+        "Reed Walker"
+      ],
+      "boss": "Bishop of the Ford",
+      "title": "Undead at the Ford",
+      "hook": "Clear the undead from the river ford!",
+      "drops": [
+        "A lone scout waits beneath the ford's willow.",
+        "A locked skiff drifts against the ford stones.",
+        "A cracked sluice blocks the ford channel.",
+        "A stone plinth stands in the ford reeds."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8206,
+    "tokensOut": 115
+  },
+  {
+    "name": "Beast",
+    "variant": "D",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Beast",
+      "difficulty": "hard",
+      "place": "the ash woods",
+      "atoms": [
+        "eels",
+        "mushrooms"
+      ],
+      "mods": {
+        "deal": [
+          "Swarm",
+          "Thorns",
+          "Evasive",
+          "Single target"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Negotiation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "find what went missing",
+      "bossWord": "Saint",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Beast foes gather near the ash woods.",
+        "mods": [
+          "Swarm",
+          "Thorns"
+        ],
+        "checks": [
+          "Negotiation",
+          "Nature"
+        ],
+        "foes": [
+          "Carrion Bird",
+          "Cave Bear"
+        ],
+        "boss": "Alpha Wolf"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Negotiation",
+        "Nature"
+      ],
+      "foes": [
+        "Ash Hounds",
+        "Briar Eels"
+      ],
+      "boss": "Saint Cinder",
+      "title": "Beasts of Ash",
+      "hook": "Find what went missing in the ash woods, where beasts swarm and strike back!",
+      "drops": [
+        "A lone scout waits by the burnt trail",
+        "A cage hangs above a dry well",
+        "Under a bed of ash mushrooms",
+        "In the hollow of a fallen tree"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8208,
+    "tokensOut": 108
+  },
+  {
+    "name": "Unknown",
+    "variant": "D",
+    "req": {
+      "id": "quest:q5",
+      "kind": "quest",
+      "ref": "q5",
+      "week": 1,
+      "family": "Unknown",
+      "difficulty": "medium",
+      "place": "the ash woods",
+      "atoms": [
+        "lantern",
+        "eels"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Swarm",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": [
+        "no weakness, no resistance",
+        "weak to lightning, resists fire",
+        "weak to physical, resists fire",
+        "weak to physical, resists frost"
+      ],
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "burn their nest",
+      "bossWord": "Fool",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Unknown foes gather near the ash woods.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Lore",
+          "Nature"
+        ],
+        "foes": [
+          "Stalker",
+          "Mimic"
+        ],
+        "boss": "The Hunger",
+        "pair": "weak to physical, resists frost"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm"
+      ],
+      "checks": [
+        "Lore",
+        "Nature"
+      ],
+      "pair": "weak to lightning, resists fire",
+      "foes": [
+        "Ash Wisp",
+        "Soot Grub"
+      ],
+      "boss": "Fool in Cinders",
+      "title": "Ash Wisp Nest",
+      "hook": "Ash things swarm the ash woods; burn their nest!",
+      "drops": [
+        "A lone figure waits beyond the burned nest.",
+        "A cage lies under the roots.",
+        "A lump of glass rests in the ashes.",
+        "A sealed box sits in a hollow tree."
+      ]
+    },
+    "bad": [],
+    "tokensIn": 7434,
+    "tokensOut": 280
+  },
+  {
+    "name": "Undead",
+    "variant": "E",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Undead",
+      "difficulty": "hard",
+      "place": "the river ford",
+      "atoms": [
+        "statues",
+        "honey"
+      ],
+      "mods": {
+        "deal": [
+          "Single target",
+          "Evasive",
+          "Swarm",
+          "Thorns"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "clear them out",
+      "bossWord": "Bishop",
+      "fallback": {
+        "title": "Hunt in the river ford",
+        "hook": "Undead foes gather near the river ford.",
+        "mods": [
+          "Single target",
+          "Evasive"
+        ],
+        "checks": [
+          "Mining",
+          "Athletics"
+        ],
+        "foes": [
+          "Wight",
+          "Restless Dead",
+          "Bone Hound"
+        ],
+        "boss": "Grave Lord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Evasive"
+      ],
+      "checks": [
+        "Mining",
+        "Athletics"
+      ],
+      "foes": [
+        "Ford Wight",
+        "Mud Ghoul",
+        "Reed Skeleton"
+      ],
+      "boss": "Bishop of the Ford",
+      "title": "Undead at the Ford",
+      "hook": "Clear the undead from the river ford!",
+      "drops": [
+        "Under a drowned ferryman’s cloak",
+        "Tied to a stake in the reeds",
+        "Buried beneath the ford stones",
+        "Clutched in the bishop’s dead hand"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8203,
+    "tokensOut": 108
+  },
+  {
+    "name": "Humanoid",
+    "variant": "E",
+    "req": {
+      "id": "quest:q4",
+      "kind": "quest",
+      "ref": "q4",
+      "week": 1,
+      "family": "Humanoid",
+      "difficulty": "easy",
+      "place": "the border fort",
+      "atoms": [
+        "ash",
+        "silk"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Regenerating",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Athletics",
+          "Performance",
+          "Mining",
+          "Tailoring",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "pairs": null,
+      "foes": 3,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "scare them off for good",
+      "bossWord": "Hag",
+      "fallback": {
+        "title": "Clear the border fort",
+        "hook": "Humanoid foes gather near the border fort.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Athletics"
+        ],
+        "foes": [
+          "Bandit",
+          "Cutthroat",
+          "Deserter"
+        ],
+        "boss": "Warlord"
+      }
+    },
+    "out": {
+      "mods": [
+        "Evasive"
+      ],
+      "checks": [
+        "Athletics"
+      ],
+      "foes": [
+        "Fort Bandit",
+        "Border Raider",
+        "Ash Cultist"
+      ],
+      "boss": "Fort Hag",
+      "title": "Bandits at Border Fort",
+      "hook": "Scare off the bandits, raiders, and cultists at the border fort for good!",
+      "drops": [
+        "In a bandit tent",
+        "In a raider cage",
+        "Under the fort steps",
+        "In the Hag's silk chest"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8235,
+    "tokensOut": 101
+  },
+  {
+    "name": "Unknown",
+    "variant": "E",
+    "req": {
+      "id": "quest:q5",
+      "kind": "quest",
+      "ref": "q5",
+      "week": 1,
+      "family": "Unknown",
+      "difficulty": "medium",
+      "place": "the ash woods",
+      "atoms": [
+        "lantern",
+        "eels"
+      ],
+      "mods": {
+        "deal": [
+          "Evasive",
+          "Swarm",
+          "Thorns",
+          "Single target"
+        ],
+        "n": 1
+      },
+      "checks": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": [
+        "no weakness, no resistance",
+        "weak to lightning, resists fire",
+        "weak to physical, resists fire",
+        "weak to physical, resists frost"
+      ],
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "burn their nest",
+      "bossWord": "Fool",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Unknown foes gather near the ash woods.",
+        "mods": [
+          "Evasive"
+        ],
+        "checks": [
+          "Lore",
+          "Nature"
+        ],
+        "foes": [
+          "Stalker",
+          "Mimic"
+        ],
+        "boss": "The Hunger",
+        "pair": "weak to physical, resists frost"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm"
+      ],
+      "checks": [
+        "Nature",
+        "Lore"
+      ],
+      "pair": "weak to lightning, resists fire",
+      "foes": [
+        "Ash Eel",
+        "Cinder Wisp"
+      ],
+      "boss": "Ash Fool",
+      "title": "Fools of the Ash Woods",
+      "hook": "Ash Eels and Cinder Wisps fill the ash woods; burn their nest!",
+      "drops": [
+        "Beside a lantern in the nest",
+        "Caged beneath the burned roots",
+        "Tangled in the nest ash",
+        "Buried under the oldest stump"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8283,
+    "tokensOut": 113
+  },
+  {
+    "name": "Beast",
+    "variant": "E",
+    "req": {
+      "id": "quest:q6",
+      "kind": "quest",
+      "ref": "q6",
+      "week": 1,
+      "family": "Beast",
+      "difficulty": "hard",
+      "place": "the ash woods",
+      "atoms": [
+        "eels",
+        "mushrooms"
+      ],
+      "mods": {
+        "deal": [
+          "Swarm",
+          "Thorns",
+          "Evasive",
+          "Single target"
+        ],
+        "n": 2
+      },
+      "checks": {
+        "deal": [
+          "Negotiation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "pairs": null,
+      "foes": 2,
+      "drops": [
+        {
+          "kind": "recruit",
+          "star": "plain"
+        },
+        {
+          "kind": "captive",
+          "star": "plain"
+        },
+        {
+          "kind": "material",
+          "star": "plain"
+        },
+        {
+          "kind": "relic",
+          "star": "plain"
+        }
+      ],
+      "goal": "find what went missing",
+      "bossWord": "Saint",
+      "fallback": {
+        "title": "Scout the ash woods",
+        "hook": "Beast foes gather near the ash woods.",
+        "mods": [
+          "Swarm",
+          "Thorns"
+        ],
+        "checks": [
+          "Negotiation",
+          "Nature"
+        ],
+        "foes": [
+          "Carrion Bird",
+          "Cave Bear"
+        ],
+        "boss": "Alpha Wolf"
+      }
+    },
+    "out": {
+      "mods": [
+        "Swarm",
+        "Thorns"
+      ],
+      "checks": [
+        "Negotiation",
+        "Nature"
+      ],
+      "foes": [
+        "Ash Boars",
+        "Briar Eels"
+      ],
+      "boss": "Saint of Cinders",
+      "title": "Beasts in Ash",
+      "hook": "Find what went missing in the ash woods, where beasts strike!",
+      "drops": [
+        "At a beast den",
+        "Under a mushroom bed",
+        "In the ash-choked stream",
+        "Beneath Saint’s altar"
+      ]
+    },
+    "bad": [],
+    "tokensIn": 8203,
+    "tokensOut": 98
+  }
+]

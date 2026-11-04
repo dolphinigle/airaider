@@ -6,7 +6,7 @@ date: 2026-11-04
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: []
+evidence: [E-0073]
 sources: []
 ---
 
@@ -30,22 +30,20 @@ Further designer clarification, verbatim:
 
 > dont force it though? the prompt should be natural
 
-## Revised proposal — awaiting designer review
+Latest designer request, verbatim:
 
-Use a short instruction that guides the content while leaving the wording flexible:
+> examples are kinda bad for ai because they tend to copy it. can you try to find a prmopt that generates those things without examples
 
-> Write a brief, natural line about how each person or item turns up during this quest. Their identity comes with the reveal.
+## Tested proposal — awaiting designer review
 
-Quest context and discovery are the intended meaning. Earlier found/met/captured fragments illustrate that meaning; they are not required opening words, a grammar template or a noun-removal rule. The ticket prefix already supplies the kind, so repeating a subject is often unnecessary, but natural phrasing takes precedence.
+E-0073 tested five example-free versions through the full quest-card call, four quest contexts each. Selected E’s field instruction:
 
-Illustrations discussed:
+> drops: the text after each unopened ticket's kind label: how or where the squad encounters the find in this quest, under ten words each. The find itself is revealed later. Labels in order: recruit, captive, material, relic.
 
-- Recruit: “Found locked in one of the fort’s cells.”
-- Recruit: “Met sheltering among the ruins.”
-- Captive: “Captured while defending the fort.”
-- Material: “Found in a chest beneath the watchtower.”
-- Material: “Recovered from the raiders’ supply wagon.”
+The final list is actual input kinds/count/order, supplied by the engine. It is not an output sample. The prompt supplies no discovery-line examples, fixed starting verbs, noun bans or sentence template.
 
-The generic joining/work/traveler samples were rejected for lacking quest context. Avoid turning the later preferred samples into a mandatory sentence pattern; this is a direction for short, cheap-model prompts, not another list of restrictions.
+E produced 16 discovery lines with the find’s identity unspecified. Actual outputs include “In a raider cage”, “Under the fort steps”, and “Caged beneath the burned roots”. These are lab results for review, not examples to insert into the prompt. Some results are thin/odd; the full comparison and all failures remain in E-0073.
 
-No runtime prompt or ticket code changed. If the designer accepts this direction for implementation, merge it into the relevant existing instruction, render/audit every touched prompt variant, and show a few actual examples before judging the result.
+The preceding abstract/longer instructions often still named professions and item types. Clarifying the field’s display purpose was more promising in this small test. Its whole-quest lab also removes the existing voice and foe output examples; adding those back would be a different prompt requiring verification.
+
+**Runtime remains unchanged.** Await the designer’s review before applying this proposal. Replace/merge the old drop-field wording rather than piling on more rules, then render/audit all exact runtime variants.

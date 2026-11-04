@@ -1,0 +1,81 @@
+{
+  "name": "quest_card",
+  "system": "You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.",
+  "user": "Voice: a plain notice a town crier shouts, one breath.\n\nA quest card on the company's board. Foes: something nobody can name. Place: the ash woods. A fair job.\nThe card may mention lantern or eels, as plain things in the place.\n\nmods: the fight twist that fits these foes best, from: Evasive (foes that are hard to hit), Swarm (many weak foes), Thorns (foes that hurt whoever hits them), Single target (one big foe).\nchecks: the two skills the squad must use on the way, fitting the place, from: Lore (old writing and riddles), Nature (plants and weather).\npair: what these strange foes are weak to and resist, from: \"no weakness, no resistance\", \"weak to lightning, resists fire\", \"weak to physical, resists fire\", \"weak to physical, resists frost\".\nfoes: two names, one per kind of foe the squad fights: singular, one to three words, fitting the place and the twists.\nboss: the name of the boss in the last fight, one to three words, built on the word Fool.\ntitle: the card's headline, two to four plain words naming the foes, the place or the prize.\nhook: the card's text, one plain clause under fourteen words ending in \"!\": the foes, the place, and the job: burn their nest.\ndrops: a line for each find the squad can bring home (a common recruit (a person), a common captive (a person), a common crafting material (raw stuff), a common relic (an old thing), in this order): under ten words about how each person or item turns up during this quest. Their identity comes with the reveal.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "mods",
+      "checks",
+      "pair",
+      "foes",
+      "boss",
+      "title",
+      "hook",
+      "drops"
+    ],
+    "properties": {
+      "mods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Evasive",
+            "Swarm",
+            "Thorns",
+            "Single target"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "checks": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Lore",
+            "Nature"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "pair": {
+        "type": "string",
+        "enum": [
+          "no weakness, no resistance",
+          "weak to lightning, resists fire",
+          "weak to physical, resists fire",
+          "weak to physical, resists frost"
+        ]
+      },
+      "foes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "boss": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "hook": {
+        "type": "string"
+      },
+      "drops": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 4,
+        "maxItems": 4
+      }
+    }
+  }
+}

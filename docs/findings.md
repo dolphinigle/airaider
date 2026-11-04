@@ -108,6 +108,7 @@ Rules:
 - **Prestige itemization needs the same snapshot as its aggregate.** Named buildings, upgrades and relics plus tier/work/bonus portions reconcile with source totals; a new Library shows 0 current and 3 expected standing Prestige until recount, while old ambiguous details remain unavailable rather than guessed. (E-0070)
 - **Desktop Steam art needs room in its layout.** Shared 56px faces, 128px portraits, 200–300px quest sprite scale and 256×192 work poses read at 1366px and 1920px with matching grids, existing assets and no crop regeneration. (E-0071)
 - **Upgrade costs stay inspectable when owned nodes retain their price.** A contrasting cost line on every node, including locked/maxed states, matches the CLI and uses existing next/final-copy cost helpers without changing prices. (E-0072)
+- **Example-free ticket discovery text improves when the field describes its actual display purpose.** In E-0073, text after an unopened ticket’s kind label left find identities open in all 16 lines of the selected small test; abstract or longer instructions still named trades/items. Some locations remain thin, and runtime adoption awaits designer review. (E-0073)
 
 ## Doesn't work
 
