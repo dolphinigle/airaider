@@ -215,3 +215,13 @@ Optional. The follow-up it suggests.
     - a loosened keep check in `spec-check.mjs`;
     - look changes on two kept sheets (the catkin-woman Single Weapon nodachi relabeled as a katana, and the dragonkin-man Unarmed hurt pose). Kept sheets keep their v1 spec.
   - **Generation:** the 174 old regen sheets were moved to `raw/set-v1/`, and `set.mjs` is making the 186 at low quality (log: `raw/set-run-v2.log`).
+- **Generated (2026-11-04):** all 186 sheets came out, $1.75, with 1 moderation retry. The set has cost $8.85 in all.
+- **Image check** (workflow `wf_c179dc31-00a`, Claude agents only, no OpenAI): paused at 48 of 186 sheets inspected. The first account hit its weekly limit; Claude then stopped the resumed run because the designer said the account's tokens were low. It resumes from cache with `{scriptPath, resumeFromRunId: wf_c179dc31-00a}`.
+  - Flagged so far, not yet confirmed:
+    - human-man Dark Magic (reads slender, not bara; spec fix);
+    - human-woman Single Weapon (three arms in hurt; plain re-roll);
+    - human-woman Animal Companion (skimpy instead of skintight; spec fix);
+    - human-woman Smithing (hurt tears at the crotch; spec fix);
+    - human-woman Berserk (extra weapon in idle; plain re-roll);
+    - elf-man Performance (open, not a closed doublet; spec fix).
+  - Claude's own spot-check: the wolfkin-man Berserk reads as a wolf head on human skin; a spec fix with the fur lessons is needed.
