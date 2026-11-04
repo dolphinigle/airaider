@@ -137,7 +137,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
-    fallback: { name: m.name, backstory: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+    fallback: { name: m.name, persona: m.persona ?? '', bio: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
 
@@ -322,7 +322,8 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
-      f('backstory', line(out.backstory, 140, { min: 8 }));
+      f('persona', line(out.persona, 140, { min: 8 }));
+      f('bio', line(out.bio, 140, { min: 8 }));
       break;
     }
     case 'abilities': {
@@ -453,7 +454,8 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   }
   if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
-  if (typeof ok.backstory === 'string') m.backstory = ok.backstory;
+  if (typeof ok.persona === 'string') m.persona = ok.persona;
+  if (typeof ok.bio === 'string') m.backstory = ok.bio;
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   const skins = (ok.skins as Record<string, string> | undefined) ?? {};

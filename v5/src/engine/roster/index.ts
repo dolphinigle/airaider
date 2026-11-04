@@ -311,7 +311,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const m: Merc = {
     id, name: fallbackName(s, id), captive: !!opts.captive, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, weak, traits, injuries: [], gear: { worn: null, locker: [] },
-    morale: 0, needs: {}, moraleLevel: 1, wants, backstory: backstoryLine(s, id, background, race, !!opts.captive),
+    morale: 0, needs: {}, moraleLevel: 1, wants, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.captive),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
     deal: {

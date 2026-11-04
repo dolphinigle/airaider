@@ -4,7 +4,7 @@
 import type { GameState, Merc } from '../../engine/types';
 import { canLevelUp, maxHp, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
-import { ChoiceBtn, Poses, Splash, Stars } from '../ui';
+import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest } from './kit';
 import type { ScreenProps } from './props';
@@ -35,7 +35,7 @@ function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
       <div>
         <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}`}</span>
         <p className="note">{unitSummary(m)}</p>
-        {m.backstory && <p className="flav">{m.backstory}</p>}
+        <Profile m={m} />
         <Poses m={m} />
         <div className="row">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}

@@ -9,7 +9,7 @@ import { mercLine, r1, type Render } from './common';
 export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
-  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)} · ${m.backstory}`)];
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)}${m.persona ? `\n     Persona: ${m.persona}` : ''}\n     Bio: ${m.backstory}`)];
   if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
   if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
   return out;
@@ -30,7 +30,8 @@ function mercCard(s: GameState, m: Merc): string[] {
   return [
     mercLine(s, m),
     `  ${m.captive ? 'Captive' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.captive ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
-    `  ${m.backstory}`,
+    ...(m.persona ? [`  Persona: ${m.persona}`] : []),
+    `  Bio: ${m.backstory}`,
     `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
     `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
     ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),

@@ -76,7 +76,8 @@ export interface Merc {
   needs: Record<string, number>; // last week's score per need (per dread for a captive): the Needs screen
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
-  backstory: string;       // very short, from the reveal (D-0309)
+  persona?: string;        // D-0339: temperament and individual twist; optional for older saves
+  backstory: string;       // D-0339: short role/reputation bio (older saves keep their original text)
   joined: number;          // week hired or kept
   ticket: string | null;   // the ticket it was revealed from (its text line)
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a captive's sale floor (balance.md)

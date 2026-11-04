@@ -1,18 +1,21 @@
 === system
-You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
 A new mercenary's card: a catfolk woman, once a physician.
 Traits: Sharp-eyed, Calm, Zealous.
-First seen as: a scarred deserter from the salt marsh.
 They already know Roguery (locks, traps and sneaking).
 work: the two other skills that fit them best, from: Athletics (climbing and running), Crafting (making and mending), Negotiation (talk and bargains), Intimidation (threats).
 battle: the fighting style that fits them best, from: Throwing (thrown weapons), Two-handed (a big two-handed weapon).
 skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their weapon.
 room: the style they want for their bedroom, from: Arabesque, Gothic, Rustic.
-background: their exact old trade, one or two words, narrower than Physician (as Quarryman for Laborer).
+background: their exact former trade in one or two words, a specific kind of physician.
 name: a given name that fits them, starting with Ma.
-backstory: the line on their card, one short sentence under fourteen words told about her (she), concrete and a little wry: where they come from and why they signed on. It may mention nets. Leave the traits unnamed.
+persona: a short sentence about her: a familiar character archetype with an individual twist, fitting the traits.
+bio: a short profile of their role, standing or reputation in the world.
+Each fits within a hundred forty characters. Style examples from other characters:
+Persona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.
+Persona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.
 
 === schema
 {
@@ -25,7 +28,8 @@ backstory: the line on their card, one short sentence under fourteen words told 
   "room",
   "background",
   "name",
-  "backstory"
+  "persona",
+  "bio"
  ],
  "properties": {
   "work": {
@@ -93,7 +97,10 @@ backstory: the line on their card, one short sentence under fourteen words told 
   "name": {
    "type": "string"
   },
-  "backstory": {
+  "persona": {
+   "type": "string"
+  },
+  "bio": {
    "type": "string"
   }
  }

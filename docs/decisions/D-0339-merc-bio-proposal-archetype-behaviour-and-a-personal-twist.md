@@ -1,12 +1,12 @@
 ---
 id: D-0339
 title: Merc bio proposal: archetype, behaviour and a personal twist
-status: proposed
+status: accepted
 date: 2026-11-04
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: [E-0052, E-0046, E-0048]
+evidence: [E-0052, E-0053, E-0046, E-0048]
 sources: []
 ---
 
@@ -18,7 +18,7 @@ The existing recruit call asks for origin and enlistment in fewer than fourteen 
 
 The source pattern is a recognizable outward impression and a specific individual side: see [E-0052's source notes](../../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/samples/source-notes.md). The old census's Ryekie label alone loses the designer's smart-underneath distinction. Some approved art-table himbos even have explicitly innumerate or forgetful twists, so the bio needs the intended seed rather than an expectation that instruction wording will recover it.
 
-## Proposed decision
+## Decision
 
 Designer follow-up: "i think we want both then. a persona, then a bio after. propose what the ideal ones first to me."
 
@@ -26,7 +26,9 @@ Designer correction: "Bio should be things like: A senior hero famous throughout
 
 Show **Persona first, Bio underneath**. Persona explains their temperament and particular twist. Bio introduces their role, standing and reputation in the world: a compact character profile. The two fields complement each other.
 
-These paired samples are current drafts for the designer, not outputs from E-0052. That lab supports the personality direction; it did not test the new paired format. Review the ideal examples before writing or testing another runtime prompt.
+Designer acceptance: "eh anyways its fine"; "for now"; "please rewrite them to that level, its acceptable for v5."; "rewrite the prompt so they generate these level of texts."
+
+The paired examples below set the accepted v5 quality bar. E-0052 supports the personality direction; E-0053 verifies the paired implementation. Persona and Bio are generated in the existing recruit call, with short style samples steering the archetype and profile tone from the merc's traits and known skills.
 
 ### Ryekie-type
 
@@ -53,8 +55,8 @@ These paired samples are current drafts for the designer, not outputs from E-005
 - Both appear on the character card and are written in the existing recruit call. The bio gives their public identity; the persona gives the personal read.
 - Keep the existing skill deals, room, trade and naming tasks. Leave ability naming alone (D-0335). Use archetypes as inspiration, not quotas.
 
-The precise prompt and output limits follow the designer's read of these ideals. The earlier 140-character single-bio recommendation is replaced by this paired proposal; it is not a constraint on the draft examples.
+Each generated field is limited to 140 characters, enough for these approved samples. The single-field origin/enlistment instruction is replaced by the two profile fields; the unrelated found-line and optional word atom leave the prompt. Keep a single call per character.
 
 ## Consequences
 
-Await review of the paired examples first. Runtime prompts, schemas, character generation and the approved art table remain unchanged. If the designer likes this direction, test a concise prompt that writes both fields in the existing single recruit call, then implement the accepted format in GUI and CLI. Existing bios would stay until separately requested.
+The recruit prompt writes `persona` then `bio`, each checked independently. Store Bio in the existing backstory field and Persona separately; render both in GUI and CLI, in that order. Old saves and old completed bios remain usable; this change does not regenerate them. The art table, ability naming, mechanics and RNG are unchanged.

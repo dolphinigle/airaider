@@ -1,0 +1,225 @@
+[
+  {
+    "name": "starter",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Calm",
+        "Cruel",
+        "Greedy",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Sa",
+      "atom": "bells",
+      "fallback": {
+        "name": "Wren Vale",
+        "persona": "",
+        "bio": "A wolfkin monk from the north road; is running from something.",
+        "work": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "battle": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "room": "Tribal"
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Maul"
+        },
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Quarryman",
+      "name": "Sarn",
+      "persona": "A serene wolfkin monk turned bloodthirsty pragmatist, sharp-eyed and always counting his cut.",
+      "bio": "A former quarryman turned mercenary, known for tracking prey through wild country and tending wounds without a word."
+    },
+    "bad": [],
+    "tokensIn": 8182,
+    "tokensOut": 100
+  },
+  {
+    "name": "recruit",
+    "req": {
+      "id": "recruit:m10",
+      "kind": "recruit",
+      "ref": "m10",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Physician",
+      "traits": [
+        "Sharp-eyed",
+        "Lazy",
+        "Chaste"
+      ],
+      "found": "",
+      "wild": "Athletics",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Roguery",
+          "Leadership",
+          "Doctor",
+          "Intimidation",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Arabesque",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Ma",
+      "atom": "nets",
+      "fallback": {
+        "name": "Nox Ember",
+        "persona": "",
+        "bio": "A catfolk physician from a fishing port; left after a bad season.",
+        "work": [
+          "Doctor",
+          "Crafting",
+          "Intimidation"
+        ],
+        "battle": [],
+        "room": "Arabesque"
+      }
+    },
+    "out": {
+      "work": [
+        "Roguery",
+        "Leadership",
+        "Negotiation"
+      ],
+      "room": "Rustic",
+      "background": "Field Surgeon",
+      "name": "Mara",
+      "persona": "A watchful, idle former healer who keeps her virtue and lets others do the running.",
+      "bio": "A former field surgeon turned mercenary, respected for spotting trouble before it spills blood."
+    },
+    "bad": [],
+    "tokensIn": 8147,
+    "tokensOut": 78
+  },
+  {
+    "name": "captive",
+    "req": {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    },
+    "out": {
+      "work": [
+        "Leadership",
+        "Negotiation",
+        "Lore"
+      ],
+      "room": "Medieval",
+      "background": "Touring knight",
+      "name": "Viggo",
+      "persona": "A sharp-eyed, cheerful knight who wins people over before he notices the danger.",
+      "bio": "A fallen knight once trusted to lead the vanguard, now held captive by the company."
+    },
+    "bad": [],
+    "tokensIn": 8141,
+    "tokensOut": 77
+  }
+]

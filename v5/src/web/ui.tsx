@@ -20,6 +20,14 @@ export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; a
   return src && bad !== src ? <img className={cls} src={src} alt={n} title={t} onError={() => setBad(src)} /> : <span className={cls} title={t}>{initials(n)}</span>;
 }
 
+/** D-0339: the personal read first, then the public profile. Older saves can have only Bio. */
+export function Profile({ m }: { m: Merc }) {
+  return <div className="profile">
+    {m.persona && <p className="flav"><b>Persona</b> {m.persona}</p>}
+    {m.backstory && <p className="flav"><b>Bio</b> {m.backstory}</p>}
+  </div>;
+}
+
 /** A splash panel (Merc card, Reward): the trimmed figure stands on the panel's bottom line at the panel's height × its height in
  * cm ÷ the tallest unit's × its posture (D-0327), centred, so races and genders read their size; the silhouette until it has art. */
 export function Splash({ m, name, className, pose }: { m?: Merc; name: string; className: string; pose?: Pose }) {

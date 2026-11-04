@@ -77,6 +77,22 @@ describe('requests and prompts (ui-ai.md)', () => {
 });
 
 describe('the field checks (ui-ai.md checklist 17)', () => {
+  it('D-0339: Persona and Bio land independently, preserve old saves and never change RNG', () => {
+    const s = newGame({ seed: 135496 }), m = s.roster.mercs[0]!;
+    delete m.persona; // Older saves have only the original backstory field.
+    const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
+    const persona = 'A loud, affectionate show-off with a sharp mind nobody expects.';
+    const bio = 'A veteran mercenary famous throughout the town for his bravado and skill.';
+    const result = step(s, { t: 'aiText', id: req.id, out: { persona, bio } }).state;
+    expect(result.roster.mercs[0]).toMatchObject({ persona, backstory: bio });
+    expect(result.rng).toEqual(s.rng);
+    const badBio = step(s, { t: 'aiText', id: req.id, out: { persona, bio: 'A 4 star veteran.' } }).state;
+    expect(badBio.roster.mercs[0]).toMatchObject({ persona, backstory: m.backstory });
+    const badPersona = step(s, { t: 'aiText', id: req.id, out: { persona: '<b>Smart</b>', bio } }).state;
+    expect(badPersona.roster.mercs[0]!.persona).toBeUndefined();
+    expect(badPersona.roster.mercs[0]!.backstory).toBe(bio);
+  });
+
   it('a good answer passes every field, for every kind', () => {
     for (const r of sampleRequests(5)) expect(checkReply(r, fakeOut(promptFor(r).schema as Sc) as Record<string, unknown>).bad, r.kind).toEqual([]);
   });

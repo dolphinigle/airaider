@@ -1,0 +1,64 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A new mercenary's card: a wolfkin man, once an apprentice.\nTraits: Ugly, Brave, Chaste, Pessimist.\nThey already know Alchemy (potions and poisons).\nThey also know Mining (digging and rock), Intimidation (threats), Animal Handling (calming beasts).\nThey fight with Two-handed (a big two-handed weapon), Berserk (battle rage, with a big weapon or bare hands).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their weapon.\nroom: the style they want for their bedroom, from: Elven, Tribal, Rustic.\nbackground: their exact former trade in one or two words, a specific kind of apprentice.\nname: a given name that fits them, starting with Fi.\npersona: a short sentence about him: a familiar character archetype with an individual twist, fitting the traits.\nbio: a short profile of their role, standing or reputation in the world.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.\nPersona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Two-handed",
+                "Berserk"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Elven",
+          "Tribal",
+          "Rustic"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

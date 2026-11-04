@@ -5,7 +5,7 @@
 import type { GameState, Merc } from '../../engine/types';
 import { freeCells, freeRooms, gearSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
-import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
+import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest, relicWhere } from './kit';
 import type { ScreenProps } from './props';
@@ -21,7 +21,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <div>
         <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
-        {m.backstory && <p className="flav">{m.backstory}</p>}
+        <Profile m={m} />
         <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
         <div className="row">

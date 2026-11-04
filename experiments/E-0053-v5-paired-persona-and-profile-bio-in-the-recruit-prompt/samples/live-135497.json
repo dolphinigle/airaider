@@ -1,0 +1,81 @@
+[
+  {
+    "name": "starter",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Apprentice",
+      "traits": [
+        "Ugly",
+        "Brave",
+        "Chaste",
+        "Pessimist"
+      ],
+      "found": "",
+      "wild": "Alchemy",
+      "work": {
+        "deal": [
+          "Mining",
+          "Intimidation",
+          "Animal Handling"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Berserk"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Elven",
+        "Tribal",
+        "Rustic"
+      ],
+      "initial": "Fi",
+      "atom": "crows",
+      "fallback": {
+        "name": "Jory Thorne",
+        "persona": "",
+        "bio": "A wolfkin apprentice from the hill farms; left after a bad season.",
+        "work": [
+          "Mining",
+          "Intimidation",
+          "Animal Handling"
+        ],
+        "battle": [
+          "Two-handed",
+          "Berserk"
+        ],
+        "room": "Elven"
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "War maul"
+        },
+        {
+          "skill": "Berserk",
+          "skin": "War maul"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Apothecary apprentice",
+      "name": "Fintan",
+      "persona": "A grim, ugly bruiser who faces danger head-on, yet expects every good thing to sour.",
+      "bio": "A former apothecary apprentice, known for brewing poisons, digging for ore, and keeping wild beasts calm."
+    },
+    "bad": [],
+    "tokensIn": 7322,
+    "tokensOut": 106
+  }
+]

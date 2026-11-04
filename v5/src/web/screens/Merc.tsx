@@ -12,7 +12,7 @@ import {
   P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
-import { ChoiceBtn, Face, Poses, Splash, Stars } from '../ui';
+import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
 import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './kit';
@@ -70,7 +70,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <div>
               <h2>{m.name} <Stars n={m.star} /></h2>
               <p className="note">Lv {m.level} {m.captive ? 'captive' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
-              {m.backstory && <p className="flav">{m.backstory}</p>}
+              <Profile m={m} />
             </div>
           </div>
           <div className="kv">
