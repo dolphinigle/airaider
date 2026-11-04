@@ -3,7 +3,8 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project status
-- **Prototype v5 design (from 2026-10-30).** A turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). v4 is done (tag `v4-final`, code in `v4/`, spec in `docs/archive/v4/design/`); v1–v4 are archived.
+- **Prototype v5, post-build: balance and playtest (built and tagged `v5-playable` 2026-11-03).** A turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). v4 is done (tag `v4-final`, code in `v4/`, spec in `docs/archive/v4/design/`); v1–v4 are archived.
+- **Handover (2026-11-04):** the work goes to Codex; its rules are `AGENTS.md`, its briefing `docs/handover-codex.md`. Keep AGENTS.md and this file in step.
 - Start every session with **`docs/NOW.md`** (where we are), then `docs/vision.md`.
 - **Accepted decisions are law** (`docs/decisions/`). `docs/design/` is the living spec built from them, and code follows design/. If a case isn't covered, write a *proposed* decision for the designer; rulings stay with the designer.
 
@@ -38,4 +39,4 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - v3 code: tag `v3-final`, playable checkout at `../airaider-v3`
 
 ## Secrets
-**Game AI model: `gpt-6-luna` for every call (D-0124, design/ai.md).** **Images MUST be cheap (D-0209): game-generated images ALWAYS use `gpt-image-2` at `low`, one call per character at 2048x1024 (splash plus six poses in a 3x2 grid, about $0.006; D-0319), never its medium or high; ONLY images made once and reused (final UI art; NEVER placeholders) may use `high` or a pricier model. Price every batch first.** `OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit. **Tests, labs and pen-and-paper checks use Claude stand-ins (Haiku or Sonnet subagents) for the game AI, never the OpenAI key** (designer, 2026-10-31); gpt-6-luna runs only in the built game, or when the designer asks for it.
+**Game AI model: `gpt-6-luna` for every call (D-0124, design/ui-ai.md).** **Images MUST be cheap (D-0209): game-generated images ALWAYS use `gpt-image-2` at `low`, one call per character at 2048x1024 (splash plus six poses in a 3x2 grid, about $0.006; D-0319), never its medium or high; ONLY images made once and reused (final UI art; NEVER placeholders) may use `high` or a pricier model. Price every batch first.** `OPENAI_API_KEY` lives in `/home/irvan/airaider/.env` + `~/.airaider/openai.env` (gitignored). Read for dogfooding only; never print or commit. **Tests, labs and pen-and-paper checks use Claude stand-ins (Haiku or Sonnet subagents) for the game AI, never the OpenAI key** (designer, 2026-10-31); gpt-6-luna runs only in the built game, or when the designer asks for it.

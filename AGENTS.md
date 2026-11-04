@@ -1,0 +1,66 @@
+# AGENTS.md
+
+Working rules for coding agents (Codex) in this repo. `CLAUDE.md` holds the same rules for Claude Code; keep the two in step when a rule changes. **New here? Read [docs/handover-codex.md](docs/handover-codex.md) first, then `docs/NOW.md`.**
+
+## Project status
+- **airaider prototype v5:** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. The designer plays it and brings feedback; the agent balances and implements what the playtests ask for.
+- Start every session with `node tools/rec.mjs session` (prints `docs/NOW.md` and the findings ledger), then read `docs/vision.md` if the area is new to you.
+- **Accepted decisions are law** (`docs/decisions/`). `docs/design/` is the living spec built from them, and code follows design/. If a case isn't covered, write a *proposed* decision for the designer; design rulings stay with the designer.
+
+## Records: where everything goes
+**Record as you go, unprompted. The designer should never have to ask.** The full how-to is `.claude/skills/records/SKILL.md` (read it once; it applies to you too, reading "Claude" as yourself and "the hook" as running `rec.mjs session` / `check` by hand). The map is `docs/README.md`:
+- experiments (any test, sim, bench round, playtest, lab) → `experiments/E-NNNN-slug/` (README.md is the record, with scripts and samples; `raw/` is gitignored)
+- decisions → `docs/decisions/D-NNNN-slug.md` (immutable once accepted; supersede, never edit)
+- lessons (works / doesn't / open) → `docs/findings.md`: **cross-check every new idea against it** before proposing or trying it
+- current spec → `docs/design/` · status → `docs/NOW.md` · outside material → `docs/reference/`
+- v1–v4 docs → `docs/archive/` (frozen, NOT v5 design): reuse an idea only through a v5 decision with `sources:`.
+- `node tools/rec.mjs decision|experiment "Title"` numbers new records; `node tools/rec.mjs finding works|fails|open "Claim. Detail" E-NNNN` adds a lesson; `node tools/rec.mjs index && node tools/rec.mjs check` before every commit (the pre-commit hook runs `check`; on a fresh clone: `git config core.hooksPath tools/githooks`).
+- **"Save" or "record" from the designer** means curate the thing in its home (rewrite the current version in place, move what failed to an archive section), never blind-append a log.
+- **Designer rulings are quoted verbatim** in the decision or record, typos included.
+- **design/ can lag the decisions.** When a design page and an accepted decision disagree, the decision wins; fix the page in the same commit.
+- **Decision authority:** design (what the game does) is `decided-by: designer` and stays `proposed` until the designer says yes. Engine and tooling choices are yours: `decided-by: codex`, accepted at once.
+- **End of session:** rewrite `docs/NOW.md` (what's done, what's in flight, the next step, what waits on the designer), run `rec.mjs check`, commit.
+
+## Working with the designer
+- **Be terse.** Short answers, no preamble, no recap.
+- **Ask only core design questions.** Details (edge rules, fallbacks, UI warnings, number tweaks) are yours: decide, record, and fix in play. Default to the simplest version (KISS), and to v4's way when v4 solved it (`v4/`, `docs/archive/v4/`). Never add rules nobody asked for. Unanswered points in the designer's reply mean they agree with your recommendation.
+- **Small loops.** Show concrete samples (a seed and week, a screen, a fight log, numbers) and ask for a read often, instead of long solo rounds. When asked to "propose", write the proposal and stop.
+- **Small changes fast** ("bam bam bam"): a change touching a handful of files is edit, test, commit. Save heavy multi-agent passes for big work.
+- **The designer judges design, not code.** Keep engine constraints out of design talk; the engine is yours to solve.
+- **Drafts are not done.** Never call a pass done while items in it are your unreviewed drafts; list those first.
+- **Improvise in drafts:** put your own ideas in design drafts, unlabeled; the designer reviews them.
+- **Writing tone is the designer's.** For AI text and quest voice, show 2–3 short contrasting samples and build on their pick.
+- **Principles, not instance-patches.** In prompts and code, fix the class, never bolt on the example that failed.
+- **Positive instructions, no ban lists.** In prompts, say what to do; steer voice with samples.
+- **Prompts are for cheap models (D-0278):** short and simple. Adding a rule or input means merging or cutting another first.
+- **Prompt work:** before judging any AI output, render every touched prompt in full (`npm run -s cli -- prompts`, every variant a call has) and have a zero-context reader explain each input and output field; what it can't explain is a bug. One AI call per artifact: re-rolls, rewrite passes and AI-verifies-AI gates were measured net-negative in the runtime path (judges belong in offline labs). Blind judge rounds only confirm a direction the designer already likes.
+- **Art specs:** reread the earlier runs' prompt lessons (E-0041 README, findings.md) before writing any.
+- **Compaction or handover:** when the designer says "ready to compact" (or a session must end mid-task), write the live state to `docs/NOW.md` (task in flight, open questions, next step, files and IDs in play), commit, then reply "ready". On resuming, re-read NOW.md and the files it names before acting.
+- Throwaway prototype: design-learning per hour beats robustness. Fun before balance.
+
+## Playtesting and the text UI
+- **Every player-facing feature ships in the text UI** (`v5/src/cli/`) in the same change as the GUI. Playtest by playing the text UI (`npm run -s cli -- …`), never by simulating a UI you can't drive. If the text UI can't show something, fix the text UI.
+- **Browser scripts** (Playwright, port 5199) copy the header of `v5/test/gui/week.mjs`: route-abort or fulfill `/ai/` and set `localStorage['airaider.v5.ai'] = 'off'`. Vite forwards `/ai/` to the designer's live proxy on 3212, whose default is the paid model.
+- **UI readability:** never rotate or skew text; check text contrast on every surface. Readability beats atmosphere.
+
+## Machine and ports
+- The machine has 4 cores and 31 GB: never run two typechecks, vitest runs, Vite builds or bench sweeps at once. `npm test` already uses one worker.
+- **Never touch ports 5174/3211 (v4) or 5175/3212 (the designer's v5 game and AI proxy).** Your test servers use 5199, a scratch proxy 5198. Kill them by port (`fuser -k 5199/tcp`), never `pkill -f`.
+
+## Git (D-0003)
+`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked; don't push unless asked.
+
+## Secrets and AI spend
+- **Game AI model: `gpt-6-luna` for every call (D-0124, design/ui-ai.md)**, in the built game only. `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
+- **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it, see handover §8); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
+- **Images MUST be cheap (D-0209):** game-generated images always use `gpt-image-2` at `low`, one call per character at 2048x1024 (D-0319). Only art made once and reused (final UI or unit art, never placeholders) may use medium/high, and only on the designer's word. **Price every image batch first, and propose re-rolls instead of running them.**
+
+## Art rules (designer)
+Unit art is hot but SFW: adults only, never childlike or petite; a bulge is fine; torn clothes only in the hurt pose, and hurt poses are sexy-SFW (men's tops burst open, women's rips stay off the bust and hips). No furry women (cat, wolf and dragon girls are human-skinned with ears, tails or horns); catkin and wolfkin men are furry, dragonkin men scaled. Hotness over variety. The game ships on Steam: keep art at full resolution. Detail: `experiments/E-0041-…/prompt.mjs`, `units.mjs` and README.
+
+## Layout
+- `docs/`: vision, NOW, decisions, design, findings, reference, archive
+- `experiments/`: one folder per test
+- `v5/`: the game (TypeScript; engine in `src/engine`, text UI in `src/cli`, GUI in `src/web`, AI proxy in `server/`). How to play: `v5/PLAY.md`.
+- `tools/rec.mjs`: the records tool · `tools/githooks/`: pre-commit
+- `v4/`: the v4 prototype (done, frozen; reference for "how v4 did it")

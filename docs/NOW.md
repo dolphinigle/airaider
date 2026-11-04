@@ -2,7 +2,7 @@
 
 > The status board. Rewrite it at the end of every working session. History lives in git, decisions and experiments, not here.
 
-**Phase:** prototype v5, **build** (from 2026-11-02; design 2026-10-30 to 2026-11-02). The design decisions are complete (D-0289 to D-0322, all accepted; D-0312 to D-0314 superseded). v4 is done: code frozen at tag `v4-final`, playable in `v4/`; its spec is in [archive/v4/design/](archive/v4/design/README.md) (D-0290).
+**Phase:** prototype v5, **balance and playtest** (built 2026-11-02/03, tagged `v5-playable`; design 2026-10-30 to 2026-11-02). **Handover (2026-11-04):** the work goes to Codex: [handover-codex.md](handover-codex.md), rules in `AGENTS.md`. The design decisions are complete (D-0289 to D-0322, all accepted; D-0312 to D-0314 superseded). v4 is done: code frozen at tag `v4-final`, playable in `v4/`; its spec is in [archive/v4/design/](archive/v4/design/README.md) (D-0290).
 
 **Vision:** a turn-based RimWorld, with Song of Syx balancing principles, autobattler combat (Loop Hero-like) and skill checks ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." The itch is squad building by finding better recruits, in one 100+ hour game (~15 minutes a week, ~240 weeks).
 
@@ -93,6 +93,9 @@ The bench is 12 seeds × 240 weeks, offline, played by the auto-player (`npm run
 | 6–7 | E-0039, E-0042 | D-0324/D-0325 built, the board follows squad strength, even battle mods | 6/10, 6/10 | gold wall 68–90%, stock piles on 6/12 seeds |
 | 8 | E-0043 | odds played out (64 runs, HP carried), D-0326 mid-fight Retreat, foe form luck, medium/hard threat 1.1/1.0, Trainees drill battle skills, short goods shared out, Send names what's left at home, fair checks | **7/10, 7/10** | gold wall on 2/12 seeds |
 | 9 | E-0044 | D-0329 Market (small stock without a Trader, premium tickets); D-0330 (dimmed upgrades scale only what they unlocked) | — (bench only) | gold wall on 1 of seeds 1–6 (seed 2, 67%) |
+| 10 | E-0045 | D-0331 founder 4★ and weak abilities | — (bench only) | gold wall on seed 2; a 19-week pile on seed 4 (one-fighter opening) |
+
+The next round is 11: the auto-player and weak-only mercs, then D-0331 to D-0334 together ([handover-codex.md](handover-codex.md) §5).
 
 - **Quest results now:** easy 100% won, medium 93%, hard 93%; checks pass 49% at mean odds 48%. No seed ever has 3 weeks without progress; Morale-walled 15%; the longest pile is 9 weeks.
 - **Open balance problems, ranked (E-0043 playtests, E-0044):**
@@ -113,7 +116,7 @@ The bench is 12 seeds × 240 weeks, offline, played by the auto-player (`npm run
 - **Designer rulings in the build:** D-0324, D-0325 (checks and home work use the attribute bonus), D-0326 (mid-fight Retreat), D-0327 (fixed art set), D-0328 (battle attributes stay), D-0329 (Market small stock, premium tickets). Claude: D-0330.
 - **Checks at the tag:** typecheck clean, 279 tests, vite build, GUI scripts (week, retreat, screens, art), a 12-week text smoke.
 
-**Unit art (E-0041, D-0327), for reference.** The sheets are in `experiments/E-0041-…/raw/set/` (gitignored: this machine only). Unit sheets are 2048x1024: the splash fills the left third, and the sprites sit in two rows split 1:1:2 (idle, walk, wide attack; hurt, celebrate, wide work). Foe sheets are a 2x2 grid (idle, walk, attack, hurt). `set.mjs` and `gen.mjs` remake sheets. The contact, samples and specs pages are claude.ai/artifact/1m2DNJFZBhkfGsoZKg634z, claude.ai/artifact/MnuGi3n9sGMUhMVKRtQhwg and claude.ai/artifact/L5gyUgVarYFUm7NAMU3kMn. The designer's art rules are in `prompt.mjs` and memory `character-art-appeal.md`.
+**Unit art (E-0041, D-0327), for reference.** The sheets are in `experiments/E-0041-…/raw/set/` (gitignored: this machine only). Unit sheets are 2048x1024: the splash fills the left third, and the sprites sit in two rows split 1:1:2 (idle, walk, wide attack; hurt, celebrate, wide work). Foe sheets are a 2x2 grid (idle, walk, attack, hurt). `set.mjs` and `gen.mjs` remake sheets. The contact, samples and specs pages are claude.ai/artifact/1m2DNJFZBhkfGsoZKg634z, claude.ai/artifact/MnuGi3n9sGMUhMVKRtQhwg and claude.ai/artifact/L5gyUgVarYFUm7NAMU3kMn. The designer's art rules are in `prompt.mjs` and `AGENTS.md` "Art rules".
 
 **Build notes** (where the decisions leave a reading to Claude; the handoff check found these):
 - **Balance is measured by progress, not a schedule (D-0321).** It replaces D-0302's plan to check the 1.2–1.35 band over the reference path: the metrics are weeks with no progress, the gap to the next goal, and whether XP, Morale and Prestige stay in step. D-0302's band, D-0297's +20% a level and D-0306's 85–115%/s are starting sketches.
@@ -144,4 +147,4 @@ The bench is 12 seeds × 240 weeks, offline, played by the auto-player (`npm run
 - **Pages:** digest claude.ai/artifact/PsMSRta6oMkZbay5sbBHrA ([v5-digest.html](v5-digest.html)); research mock claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep; abilities claude.ai/artifact/J6h4ch9z6ekzZHaDgiyL1g; ledger claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq; UI mock claude.ai/artifact/Go5S8KKqys9GzEgaSt8gAv. The repo copy in `docs/` is the source.
 - **Lessons ledger** [findings.md](findings.md) (D-0005): cross-check every v5 idea against it; v4's lessons are there.
 - **Records system:** `tools/rec.mjs`, the `records` skill, hooks, and a pre-commit hook. On a fresh clone run `git config core.hooksPath tools/githooks`.
-- **v4** stays playable (`cd v4 && npm run gui`, http://localhost:5174). Claude's test servers use port 5199. **v3** is at `../airaider-v3` (tag `v3-final`).
+- **v4** stays playable (`cd v4 && npm run gui`, http://localhost:5174). Agents' test servers use port 5199. **v3** is at `../airaider-v3` (tag `v3-final`).

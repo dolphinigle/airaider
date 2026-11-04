@@ -224,7 +224,7 @@ function check() {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(fm.date || '')) problems.push(`${file}: bad date`);
       if (!fm.title) problems.push(`${file}: no title`);
       if (kind === 'D') {
-        if (!['designer', 'claude'].includes(fm['decided-by'])) problems.push(`${file}: decided-by must be designer or claude`);
+        if (!['designer', 'claude', 'codex'].includes(fm['decided-by'])) problems.push(`${file}: decided-by must be designer, claude or codex`);
         if (fm.status === 'superseded' && !fm['superseded-by']) problems.push(`${file}: superseded but no superseded-by`);
       } else {
         if (!TYPES.includes(fm.type)) problems.push(`${file}: type "${fm.type}" not in ${TYPES.join('/')}`);

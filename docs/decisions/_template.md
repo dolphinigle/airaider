@@ -3,7 +3,7 @@ id: D-NNNN
 title: The decision, as a short statement
 status: proposed          # proposed | accepted | rejected | superseded
 date: YYYY-MM-DD          # the day it got its current status
-decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
+decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]

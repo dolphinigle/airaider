@@ -87,7 +87,7 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 
 - **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals) × the skill's attribute factor, as for any ability (D-0332, replacing D-0331's "without the factor").
 - **Picks and names:** the engine picks a different one of the five for each weak slot and deals that slot three: its pick and two the merc's other slot doesn't hold. The AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). If the other slot's reply took that move first, the move stays and the AI's name still lands, so every weak ability carries an AI name. With the AI off, the engine's pick and the generic name stand.
-- **Training:** fights train real battle skills only; a weak ability's base skill trains through its own use (work and checks).
+- **Training:** a fight trains a weak ability's base skill at the fight's rate, as it does a battle skill; work and checks train it as before (D-0331).
 
 ## The ability budget
 
@@ -212,7 +212,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
-- **Skill XP:** both battle skills gain XP in a fight (D-0298); a weak ability's base skill gains none there (D-0331). Detail: [mercs.md](mercs.md).
+- **Skill XP:** both battle skills gain XP in a fight (D-0298); a weak ability's base skill gains XP there too, at the fight's rate (D-0331). Detail: [mercs.md](mercs.md).
 - **Shown:** the attack pose when a unit hits, the hurt pose when it is hit; the text UI logs each hit as a line (D-0315, D-0319, D-0320).
 
 ## Not in v5
