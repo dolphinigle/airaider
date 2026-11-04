@@ -1,0 +1,72 @@
+[
+  {
+    "name": "captive",
+    "req": {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    },
+    "out": {
+      "work": [
+        "Animal Handling",
+        "Leadership",
+        "Negotiation"
+      ],
+      "room": "Medieval",
+      "background": "Hospitaller knight",
+      "name": "Viggo",
+      "persona": "A sharp-eyed, cheerful ex-knight who turns every grim march into a story and every stranger into a friend.",
+      "bio": "A retired knight now sought across the realm as a trusted tailor of fine clothes and mender of battered gear."
+    },
+    "bad": [],
+    "tokensIn": 8134,
+    "tokensOut": 90
+  }
+]

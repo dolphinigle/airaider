@@ -161,7 +161,7 @@ None.
 17. An AI reply with a pick off its deal, or a line with a digit or markup, keeps that field's fallback while valid fields land (D-0304, D-0310).
 18. Applying AI replies never draws from the game's rng (D-0208).
 19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's or weak ability's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320, D-0331).
-20. A recruit's reveal writes Persona (temperament and individual twist) then Bio (role, standing or reputation), each one short sentence up to 140 characters. Both appear on the reveal and Merc cards in GUI and CLI, in that order (D-0339). Existing saved bios remain usable; the new Bio uses the stored backstory field.
+20. A recruit's reveal writes Persona (temperament and individual twist) then Bio (established occupation, standing or reputation in the wider world), each one short sentence up to 140 characters. Current captive/company status is already displayed by the UI; the writing input uses a neutral character introduction and room preference (D-0340). Both appear on the reveal and Merc cards in GUI and CLI, in that order (D-0339). Existing saved bios remain usable; the new Bio uses the stored backstory field.
 21. With the AI off, the Base report has no speech bubbles (D-0320).
 22. A merc or captive shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
 23. A character image call is `gpt-image-2`, `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).

@@ -346,4 +346,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0337](D-0337-quest-board-merc-cards-group-skills-in-two-readable-columns.md) | Quest-board merc cards group skills in two readable columns | accepted | designer | 2026-11-04 |
 | [D-0338](D-0338-merc-portraits-use-splash-art-with-larger-card-photos.md) | Merc portraits use splash art with larger card photos | accepted | designer | 2026-11-04 |
 | [D-0339](D-0339-merc-bio-proposal-archetype-behaviour-and-a-personal-twist.md) | Merc bio proposal: archetype, behaviour and a personal twist | accepted | designer | 2026-11-04 |
+| [D-0340](D-0340-bios-describe-identity-in-the-wider-world-beyond-company-sta.md) | Bios describe identity in the wider world beyond company status | accepted | designer | 2026-11-04 |
 <!-- index:end -->

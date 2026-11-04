@@ -1,0 +1,55 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a catfolk woman, once a physician.\nTraits: Sharp-eyed, Lazy, Chaste.\nThey already know Athletics (climbing and running).\nwork: the three other skills that fit them best, from: Crafting (making and mending), Roguery (locks, traps and sneaking), Leadership (leading people), Doctor (wounds and sickness), Intimidation (threats), Negotiation (talk and bargains).\nroom: the style they prefer for their room, from: Arabesque, Gothic, Rustic.\nbackground: their exact former trade in one or two words, a specific kind of physician.\nname: a given name that fits them, starting with Ma.\npersona: a short sentence about her: a familiar character archetype with an individual twist, fitting the traits.\nbio: a short profile of their established occupation, standing or reputation in the wider world.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.\nPersona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "work",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "work": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Crafting",
+            "Roguery",
+            "Leadership",
+            "Doctor",
+            "Intimidation",
+            "Negotiation"
+          ]
+        },
+        "minItems": 3,
+        "maxItems": 3
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Arabesque",
+          "Gothic",
+          "Rustic"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

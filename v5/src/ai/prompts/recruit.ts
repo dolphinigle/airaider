@@ -10,7 +10,7 @@ import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './com
 export function recruitPrompt(r: RecruitReq): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`;
   const lines = [
-    r.captive ? `A captive's card: ${an(who)} the company holds prisoner, once ${an(r.background.toLowerCase())}.` : `A new mercenary's card: ${an(who)}, once ${an(r.background.toLowerCase())}.`,
+    `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.`,
     `Traits: ${list(r.traits) || 'none'}.`,
     `They already know ${gloss(r.wild)}.`,
   ];
@@ -30,11 +30,11 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
   }
   const pronoun = r.gender === 'woman' ? 'her' : r.gender === 'man' ? 'him' : 'them';
   lines.push(
-    `room: the style they want for their ${r.captive ? 'cell' : 'bedroom'}, from: ${list(r.styles)}.`,
+    `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
     `persona: a short sentence about ${pronoun}: a familiar character archetype with an individual twist, fitting the traits.`,
-    `bio: a short profile of their role, standing or reputation in the world.`,
+    `bio: a short profile of their established occupation, standing or reputation in the wider world.`,
     'Each fits within a hundred forty characters. Style examples from other characters:',
     'Persona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.',
     "Persona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.",

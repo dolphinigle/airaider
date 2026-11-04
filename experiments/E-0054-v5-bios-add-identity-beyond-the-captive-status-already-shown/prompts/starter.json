@@ -1,0 +1,64 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a wolfkin man, once a monk.\nTraits: Strong, Sharp-eyed, Calm, Cruel, Greedy, Sanguine.\nThey already know Doctor (wounds and sickness).\nThey also know Crafting (making and mending), Survival (tracking and the wild), Animal Handling (calming beasts), Roguery (locks, traps and sneaking).\nThey fight with Two-handed (a big two-handed weapon), Shooting (a bow).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their weapon.\nroom: the style they prefer for their room, from: Tribal, Classical, Gothic.\nbackground: their exact former trade in one or two words, a specific kind of monk.\nname: a given name that fits them, starting with Sa.\npersona: a short sentence about him: a familiar character archetype with an individual twist, fitting the traits.\nbio: a short profile of their established occupation, standing or reputation in the wider world.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.\nPersona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Two-handed",
+                "Shooting"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Tribal",
+          "Classical",
+          "Gothic"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}
