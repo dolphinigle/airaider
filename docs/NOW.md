@@ -2,11 +2,18 @@
 
 > The status board. Rewrite it at the end of every working session. History lives in git, decisions and experiments, not here.
 
-**Phase:** prototype v5, **balance and playtest** (built 2026-11-02/03, tagged `v5-playable`; design 2026-10-30 to 2026-11-02). **Handover (2026-11-04):** the work goes to Codex: [handover-codex.md](handover-codex.md), rules in `AGENTS.md`. The design decisions are complete (D-0289 to D-0322, all accepted; D-0312 to D-0314 superseded). v4 is done: code frozen at tag `v4-final`, playable in `v4/`; its spec is in [archive/v4/design/](archive/v4/design/README.md) (D-0290).
+**Phase:** prototype v5, **balance and playtest** (built 2026-11-02/03, tagged `v5-playable`; design 2026-10-30 to 2026-11-02). **Agent:** Codex now handles playtest feedback and balancing; shared rules are in `AGENTS.md`. The one-time handover was read and removed on 2026-11-04; lasting context stays here and in the repo rules. The design decisions are complete (D-0289 to D-0322, all accepted; D-0312 to D-0314 superseded). v4 is done: code frozen at tag `v4-final`, playable in `v4/`; its spec is in [archive/v4/design/](archive/v4/design/README.md) (D-0290).
 
 **Vision:** a turn-based RimWorld, with Song of Syx balancing principles, autobattler combat (Loop Hero-like) and skill checks ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." The itch is squad building by finding better recruits, in one 100+ hour game (~15 minutes a week, ~240 weeks).
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
+
+## Current task (2026-11-04)
+
+- Handover received: read the shared rules, records skill, status, findings, vision, docs map, architecture and play guide. `CLAUDE.md` now points to `AGENTS.md` for one shared set of rules; no separate Codex notes needed.
+- Designer request: "your first task after is to find a new game seed that has a wolfkin male with TWO HANDED as its highest star skill, and the STRONG trait at four star so i can use the seeds to play (find 10 seeds for me to hoose)".
+- In flight: find and verify 10 seeds against the current starter generator, offline. Then wait for the designer's playtest feedback. Balance round 11 remains backlog, not a task to start unasked.
+- AI for agent tests/labs stays off. Claude stand-ins or OpenAI spending require the designer's explicit authorization.
 
 ## Where we are (2026-11-03)
 
@@ -95,7 +102,10 @@ The bench is 12 seeds × 240 weeks, offline, played by the auto-player (`npm run
 | 9 | E-0044 | D-0329 Market (small stock without a Trader, premium tickets); D-0330 (dimmed upgrades scale only what they unlocked) | — (bench only) | gold wall on 1 of seeds 1–6 (seed 2, 67%) |
 | 10 | E-0045 | D-0331 founder 4★ and weak abilities | — (bench only) | gold wall on seed 2; a 19-week pile on seed 4 (one-fighter opening) |
 
-The next round is 11: the auto-player and weak-only mercs, then D-0331 to D-0334 together ([handover-codex.md](handover-codex.md) §5).
+The next balance round is 11: weak-only mercs, then D-0331 to D-0334 together. Before trusting that bench:
+- Keep the engine's `boardSquad` (`v5/src/engine/quest/board.ts`), the auto-player's `fitFighters` and other `m.battle.length` filters (`v5/src/cli/policy.ts`), and fighter statistics (`v5/src/cli/bench.ts`) in step. They currently favor real battle skills; `power()` already counts weak abilities at half power. Rank by Power so weak-only mercs can fill seats; review any visible change to "Fill the squad" with the designer first.
+- Re-bench offline: `cd v5 && npm run -s cli -- bench --seeds 12 --weeks 240`. Record the round, compare the progress metrics in `docs/design/balance.md` §2, and only then restore the "check skills vary" test in `balance-r7.test.ts` to 3 skills with the top under 50%.
+- A balance round combines before/after bench evidence with a fresh 40-week text-UI playtest (E-0042/E-0043 templates; current bar 7/10). Check that the auto-player plays changed rules sensibly. `cli calib`, `cli curve` and `cli bench --set k=v` are the existing probes.
 
 - **Quest results now:** easy 100% won, medium 93%, hard 93%; checks pass 49% at mean odds 48%. No seed ever has 3 weeks without progress; Morale-walled 15%; the longest pile is 9 weeks.
 - **Open balance problems, ranked (E-0043 playtests, E-0044):**

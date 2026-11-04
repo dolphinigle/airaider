@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Working rules for coding agents (Codex) in this repo. `CLAUDE.md` holds the same rules for Claude Code; keep the two in step when a rule changes. **New here? Read [docs/handover-codex.md](docs/handover-codex.md) first, then `docs/NOW.md`.**
+Shared working rules for coding agents in this repo. `CLAUDE.md` points here so Claude Code follows the same rules. **New here? Read `docs/NOW.md`, `docs/vision.md`, and `docs/README.md`.**
 
 ## Project status
 - **airaider prototype v5:** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. The designer plays it and brings feedback; the agent balances and implements what the playtests ask for.
@@ -52,7 +52,7 @@ Working rules for coding agents (Codex) in this repo. `CLAUDE.md` holds the same
 
 ## Secrets and AI spend
 - **Game AI model: `gpt-6-luna` for every call (D-0124, design/ui-ai.md)**, in the built game only. `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
-- **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it, see handover §8); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
+- **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
 - **Images MUST be cheap (D-0209):** game-generated images always use `gpt-image-2` at `low`, one call per character at 2048x1024 (D-0319). Only art made once and reused (final UI or unit art, never placeholders) may use medium/high, and only on the designer's word. **Price every image batch first, and propose re-rolls instead of running them.**
 
 ## Art rules (designer)
@@ -62,5 +62,6 @@ Unit art is hot but SFW: adults only, never childlike or petite; a bulge is fine
 - `docs/`: vision, NOW, decisions, design, findings, reference, archive
 - `experiments/`: one folder per test
 - `v5/`: the game (TypeScript; engine in `src/engine`, text UI in `src/cli`, GUI in `src/web`, AI proxy in `server/`). How to play: `v5/PLAY.md`.
+- Read `v5/ARCHITECTURE.md` before changing structure. The engine is pure; all tunables live in `v5/src/engine/params.ts`, citing decisions. Generated content tables in `src/engine/data/*.json` come from the docs via `npm run port-data`; hand-written lists live in `data/content.ts`.
 - `tools/rec.mjs`: the records tool · `tools/githooks/`: pre-commit
 - `v4/`: the v4 prototype (done, frozen; reference for "how v4 did it")
