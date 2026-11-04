@@ -1,0 +1,238 @@
+[
+  [
+    "starter",
+    {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Calm",
+        "Cruel",
+        "Greedy",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Sa",
+      "atom": "bells",
+      "fallback": {
+        "name": "Wren Vale",
+        "persona": "",
+        "bio": "A wolfkin monk from the north road; is running from something.",
+        "work": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "battle": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "room": "Tribal"
+      }
+    }
+  ],
+  [
+    "recruit",
+    {
+      "id": "recruit:m10",
+      "kind": "recruit",
+      "ref": "m10",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Physician",
+      "traits": [
+        "Sharp-eyed",
+        "Lazy",
+        "Chaste"
+      ],
+      "found": "",
+      "wild": "Athletics",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Roguery",
+          "Leadership",
+          "Doctor",
+          "Intimidation",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Arabesque",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Ma",
+      "atom": "nets",
+      "fallback": {
+        "name": "Nox Ember",
+        "persona": "",
+        "bio": "A catfolk physician from a fishing port; left after a bad season.",
+        "work": [
+          "Doctor",
+          "Crafting",
+          "Intimidation"
+        ],
+        "battle": [],
+        "room": "Arabesque"
+      }
+    }
+  ],
+  [
+    "captive",
+    {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    }
+  ],
+  [
+    "fighter",
+    {
+      "id": "recruit:m12",
+      "kind": "recruit",
+      "ref": "m12",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "elf",
+      "gender": "man",
+      "background": "Priest",
+      "traits": [
+        "Weak",
+        "Gregarious",
+        "Lazy"
+      ],
+      "found": "",
+      "wild": "Animal Handling",
+      "work": {
+        "deal": [
+          "Roguery",
+          "Crafting",
+          "Tailoring",
+          "Cooking",
+          "Intimidation",
+          "Athletics"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [
+          "Dark Magic",
+          "Throwing",
+          "Single Weapon",
+          "Berserk"
+        ],
+        "n": 2
+      },
+      "styles": [
+        "Elven",
+        "Tropical",
+        "Japanese"
+      ],
+      "initial": "Li",
+      "atom": "feathers",
+      "fallback": {
+        "name": "Yara Crane",
+        "persona": "",
+        "bio": "An elf priest from the salt marsh; left after a bad season.",
+        "work": [
+          "Cooking",
+          "Roguery",
+          "Intimidation"
+        ],
+        "battle": [
+          "Throwing",
+          "Dark Magic"
+        ],
+        "room": "Elven"
+      }
+    }
+  ]
+]

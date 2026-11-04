@@ -1,0 +1,55 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a catfolk woman, once a physician.\nTraits: Sharp-eyed, Lazy, Chaste.\nThey already know Athletics (climbing and running).\nwork: the three other skills that fit them best, from: Crafting (making and mending), Roguery (locks, traps and sneaking), Leadership (leading people), Doctor (wounds and sickness), Intimidation (threats), Negotiation (talk and bargains).\nroom: the style they prefer for their room, from: Arabesque, Gothic, Rustic.\nbackground: their exact former trade in one or two words, a specific kind of physician.\nname: a given name that fits them, starting with Ma.\npersona: a brief, distinctive character hook that adds something beyond the listed traits, fitting the character.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: Acts like a himbo, but is actually very smart underneath.\nPersona: Treats every conversation like a business negotiation, even when flirting.\nPersona: Appoints himself everyone's older brother and sulks when nobody needs him.\nBio: A veteran mercenary who spent his career defending the town and training younger fighters.\nBio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "work",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "work": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Crafting",
+            "Roguery",
+            "Leadership",
+            "Doctor",
+            "Intimidation",
+            "Negotiation"
+          ]
+        },
+        "minItems": 3,
+        "maxItems": 3
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Arabesque",
+          "Gothic",
+          "Rustic"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,640 @@
+[
+  {
+    "name": "starter",
+    "variant": "A",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Calm",
+        "Cruel",
+        "Greedy",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Sa",
+      "atom": "bells",
+      "fallback": {
+        "name": "Wren Vale",
+        "persona": "",
+        "bio": "A wolfkin monk from the north road; is running from something.",
+        "work": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "battle": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "room": "Tribal"
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "War maul"
+        },
+        {
+          "skill": "Shooting",
+          "skin": "Hunting bow"
+        }
+      ],
+      "room": "Tribal",
+      "background": "War monk",
+      "name": "Sava",
+      "persona": "Keeps a tally of every favor owed, then collects at the worst possible moment.",
+      "bio": "A former war monk turned mercenary, tracking prey and mending wounds for coin."
+    },
+    "bad": [],
+    "tokensIn": 8212,
+    "tokensOut": 91
+  },
+  {
+    "name": "starter",
+    "variant": "B",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Calm",
+        "Cruel",
+        "Greedy",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Sa",
+      "atom": "bells",
+      "fallback": {
+        "name": "Wren Vale",
+        "persona": "",
+        "bio": "A wolfkin monk from the north road; is running from something.",
+        "work": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "battle": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "room": "Tribal"
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Maul"
+        },
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        }
+      ],
+      "room": "Tribal",
+      "background": "War monk",
+      "name": "Sarn",
+      "persona": "Treats every act of mercy as a debt he can collect later.",
+      "bio": "A former war monk turned mercenary, tracking prey through the wild and tending wounds for whoever pays."
+    },
+    "bad": [],
+    "tokensIn": 8211,
+    "tokensOut": 89
+  },
+  {
+    "name": "recruit",
+    "variant": "B",
+    "req": {
+      "id": "recruit:m10",
+      "kind": "recruit",
+      "ref": "m10",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Physician",
+      "traits": [
+        "Sharp-eyed",
+        "Lazy",
+        "Chaste"
+      ],
+      "found": "",
+      "wild": "Athletics",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Roguery",
+          "Leadership",
+          "Doctor",
+          "Intimidation",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Arabesque",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Ma",
+      "atom": "nets",
+      "fallback": {
+        "name": "Nox Ember",
+        "persona": "",
+        "bio": "A catfolk physician from a fishing port; left after a bad season.",
+        "work": [
+          "Doctor",
+          "Crafting",
+          "Intimidation"
+        ],
+        "battle": [],
+        "room": "Arabesque"
+      }
+    },
+    "out": {
+      "work": [
+        "Crafting",
+        "Leadership",
+        "Negotiation"
+      ],
+      "room": "Rustic",
+      "background": "field surgeon",
+      "name": "Mara",
+      "persona": "Keeps a cool, clinical distance, even with people she cares for.",
+      "bio": "A former field surgeon turned mercenary, patching up comrades with the same sharp eye she once used on the wounded."
+    },
+    "bad": [],
+    "tokensIn": 8182,
+    "tokensOut": 81
+  },
+  {
+    "name": "recruit",
+    "variant": "A",
+    "req": {
+      "id": "recruit:m10",
+      "kind": "recruit",
+      "ref": "m10",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Physician",
+      "traits": [
+        "Sharp-eyed",
+        "Lazy",
+        "Chaste"
+      ],
+      "found": "",
+      "wild": "Athletics",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Roguery",
+          "Leadership",
+          "Doctor",
+          "Intimidation",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Arabesque",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Ma",
+      "atom": "nets",
+      "fallback": {
+        "name": "Nox Ember",
+        "persona": "",
+        "bio": "A catfolk physician from a fishing port; left after a bad season.",
+        "work": [
+          "Doctor",
+          "Crafting",
+          "Intimidation"
+        ],
+        "battle": [],
+        "room": "Arabesque"
+      }
+    },
+    "out": {
+      "work": [
+        "Roguery",
+        "Doctor",
+        "Negotiation"
+      ],
+      "room": "Rustic",
+      "background": "field surgeon",
+      "name": "Mara",
+      "persona": "Keeps a neat kit of stolen tools and mends wounds only after the danger has passed.",
+      "bio": "A field surgeon who left city practice for rough roads, trusting her sharp eyes more than any hired guard."
+    },
+    "bad": [],
+    "tokensIn": 8181,
+    "tokensOut": 83
+  },
+  {
+    "name": "captive",
+    "variant": "A",
+    "req": {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    },
+    "out": {
+      "work": [
+        "Leadership",
+        "Animal Handling",
+        "Survival"
+      ],
+      "room": "Medieval",
+      "background": "Banner knight",
+      "name": "Viggo",
+      "persona": "Makes friends with every stable hand and scout, then bets them he can spot trouble first.",
+      "bio": "A former banner knight who rallied troops, guarded roads, and kept his company’s gear mended with needle and thread."
+    },
+    "bad": [],
+    "tokensIn": 8167,
+    "tokensOut": 85
+  },
+  {
+    "name": "captive",
+    "variant": "B",
+    "req": {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    },
+    "out": {
+      "work": [
+        "Animal Handling",
+        "Leadership",
+        "Negotiation"
+      ],
+      "room": "Medieval",
+      "background": "Templar knight",
+      "name": "Viggo",
+      "persona": "Makes friends with strangers quickly, then cheers them on as if they can’t fail.",
+      "bio": "A former templar knight who left the order and now mends gear while seeking new causes to champion."
+    },
+    "bad": [],
+    "tokensIn": 8168,
+    "tokensOut": 83
+  },
+  {
+    "name": "fighter",
+    "variant": "A",
+    "req": {
+      "id": "recruit:m12",
+      "kind": "recruit",
+      "ref": "m12",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "elf",
+      "gender": "man",
+      "background": "Priest",
+      "traits": [
+        "Weak",
+        "Gregarious",
+        "Lazy"
+      ],
+      "found": "",
+      "wild": "Animal Handling",
+      "work": {
+        "deal": [
+          "Roguery",
+          "Crafting",
+          "Tailoring",
+          "Cooking",
+          "Intimidation",
+          "Athletics"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [
+          "Dark Magic",
+          "Throwing",
+          "Single Weapon",
+          "Berserk"
+        ],
+        "n": 2
+      },
+      "styles": [
+        "Elven",
+        "Tropical",
+        "Japanese"
+      ],
+      "initial": "Li",
+      "atom": "feathers",
+      "fallback": {
+        "name": "Yara Crane",
+        "persona": "",
+        "bio": "An elf priest from the salt marsh; left after a bad season.",
+        "work": [
+          "Cooking",
+          "Roguery",
+          "Intimidation"
+        ],
+        "battle": [
+          "Throwing",
+          "Dark Magic"
+        ],
+        "room": "Elven"
+      }
+    },
+    "out": {
+      "work": [
+        "Cooking",
+        "Tailoring",
+        "Roguery"
+      ],
+      "battle": [
+        "Dark Magic",
+        "Throwing"
+      ],
+      "skins": [
+        {
+          "skill": "Dark Magic",
+          "skin": "Shadow rites"
+        },
+        {
+          "skill": "Throwing",
+          "skin": "Knives"
+        }
+      ],
+      "room": "Elven",
+      "background": "Harvest priest",
+      "name": "Lioren",
+      "persona": "Turns every meal into a sermon, then naps through the blessing.",
+      "bio": "A former harvest priest who blessed poor crops, soothed frightened beasts, and left the temple to hire out his easy company."
+    },
+    "bad": [],
+    "tokensIn": 7481,
+    "tokensOut": 115
+  },
+  {
+    "name": "fighter",
+    "variant": "B",
+    "req": {
+      "id": "recruit:m12",
+      "kind": "recruit",
+      "ref": "m12",
+      "week": 1,
+      "captive": false,
+      "fixed": false,
+      "race": "elf",
+      "gender": "man",
+      "background": "Priest",
+      "traits": [
+        "Weak",
+        "Gregarious",
+        "Lazy"
+      ],
+      "found": "",
+      "wild": "Animal Handling",
+      "work": {
+        "deal": [
+          "Roguery",
+          "Crafting",
+          "Tailoring",
+          "Cooking",
+          "Intimidation",
+          "Athletics"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [
+          "Dark Magic",
+          "Throwing",
+          "Single Weapon",
+          "Berserk"
+        ],
+        "n": 2
+      },
+      "styles": [
+        "Elven",
+        "Tropical",
+        "Japanese"
+      ],
+      "initial": "Li",
+      "atom": "feathers",
+      "fallback": {
+        "name": "Yara Crane",
+        "persona": "",
+        "bio": "An elf priest from the salt marsh; left after a bad season.",
+        "work": [
+          "Cooking",
+          "Roguery",
+          "Intimidation"
+        ],
+        "battle": [
+          "Throwing",
+          "Dark Magic"
+        ],
+        "room": "Elven"
+      }
+    },
+    "out": {
+      "work": [
+        "Cooking",
+        "Tailoring",
+        "Intimidation"
+      ],
+      "battle": [
+        "Dark Magic",
+        "Throwing"
+      ],
+      "skins": [
+        {
+          "skill": "Dark Magic",
+          "skin": "Shadow"
+        },
+        {
+          "skill": "Throwing",
+          "skin": "Knives"
+        }
+      ],
+      "room": "Elven",
+      "background": "Sun priest",
+      "name": "Lioren",
+      "persona": "Treats every stranger like a new friend, then dodges any request that sounds like work.",
+      "bio": "A former sun priest who left temple duties behind to share stories, soothe beasts, and find an easier road."
+    },
+    "bad": [],
+    "tokensIn": 8326,
+    "tokensOut": 117
+  }
+]

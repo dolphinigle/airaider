@@ -1,11 +1,11 @@
 ---
 id: D-0342
 title: Persona is a compact personality phrase; history keeps its noun introduction
-status: accepted
+status: superseded
 date: 2026-11-04
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0343
 evidence: [E-0056]
 sources: []
 ---

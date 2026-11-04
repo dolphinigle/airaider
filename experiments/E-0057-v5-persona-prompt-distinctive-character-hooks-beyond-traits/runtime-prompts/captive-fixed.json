@@ -1,0 +1,38 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a human man, once a knight.\nTraits: Sharp-eyed, Gregarious, Optimist.\nThey already know Tailoring (cloth and sewing).\nThey also know Smithing (metal and forges), Animal Handling (calming beasts).\nroom: the style they prefer for their room, from: Medieval, Japanese, Tribal.\nbackground: their exact former trade in one or two words, a specific kind of knight.\nname: a given name that fits them, starting with Vi.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: Acts like a himbo, but is actually very smart underneath.\nPersona: Treats every conversation like a business negotiation, even when flirting.\nPersona: Appoints himself everyone's older brother and sulks when nobody needs him.\nBio: A veteran mercenary who spent his career defending the town and training younger fighters.\nBio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "room": {
+        "type": "string",
+        "enum": [
+          "Medieval",
+          "Japanese",
+          "Tribal"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

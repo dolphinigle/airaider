@@ -32,11 +32,14 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    'persona: a brief comma-separated list of personality descriptors, fitting the traits and conveying an individual twist.',
+    'persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.',
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Each fits within a hundred forty characters. Style examples from other characters:',
-    'Persona: loud, affectionate, deceptively shrewd. Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
-    "Persona: charming, selfish, loyal only to coin. Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+    'Persona: Acts like a himbo, but is actually very smart underneath.',
+    'Persona: Treats every conversation like a business negotiation, even when flirting.',
+    "Persona: Appoints himself everyone's older brother and sulks when nobody needs him.",
+    'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
+    'Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.',
   );
   Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, bio: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
