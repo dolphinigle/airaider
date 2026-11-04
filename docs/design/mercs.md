@@ -5,7 +5,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## The merc card
 
-A merc has a name, a star, a level with XP, Morale, five attributes, skills (each with a star and a level), traits, injuries and gear (D-0298, D-0304). The card shows all of it, with v4's emoji icons (D-0320). Persona describes temperament and an individual twist; Bio introduces their established occupation, standing or reputation in the wider world (D-0340); current captive/company status stays in the UI. Both are short sentences, Persona first, on the card and reveal in GUI and CLI (D-0339). They come from the same recruit AI call and each keeps its own fallback if validation fails. Older saves may have only Bio, stored under the original backstory field.
+A merc has a name, a star, a level with XP, Morale, five attributes, skills (each with a star and a level), traits, injuries and gear (D-0298, D-0304). The card shows all of it, with v4's emoji icons (D-0320). Persona describes temperament and an individual twist; Bio summarizes their life up to now, rooted in their former trade. Both use noun-phrase introductions beginning with A/An (D-0341); current captive/company status stays in the UI (D-0340). Both are short sentences, Persona first, on the card and reveal in GUI and CLI (D-0339). They come from the same recruit AI call and each keeps its own fallback if validation fails. Older saves may have only Bio, stored under the original backstory field.
 
 ### Star
 - **The merc's star (1★–5★, half steps) nudges probabilities; it is not a budget.** It tilts the skill-star roll upward and skews the ability mod count upward; a low-star merc can still roll a great skill (D-0298, D-0308).

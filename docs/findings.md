@@ -92,6 +92,7 @@ Rules:
 - **An explicit outward persona plus an individual twist carries archetype-led bios better than a general personality-writing instruction.** In six controlled fixtures, instruction alone invented unrelated history; supplying the persona preserved the intended contrast, and naming the output bio with present-day everyday behavior removed the invented past episode. Small directional lab, awaiting the designer's prose judgment. (E-0052, D-0339)
 - **Persona and role/reputation Bio can be generated together in the existing recruit call and validated independently.** E-0053's four live profiles passed engine field checks, and CLI/GUI ordering, old-save compatibility and single-field fallbacks passed. Small models still sometimes drift from the specified former trade; this is not a semantic-consistency guarantee. (E-0053, D-0339)
 - **Keep current game status out of writing inputs when the UI already communicates it.** Replacing the captive/company introduction and cell wording with neutral character/room inputs, and targeting established wider-world identity, produced a fresh captive Bio about reputation rather than repeating custody; one small directional check. (E-0054, D-0340)
+- **Explicit A/An noun-phrase instructions, paired with history examples in the same form, produced the requested introductions for both Persona and Bio in two fresh live profiles.** History is grounded in former trade and life up to now; this small form check is not a prose-quality guarantee. (E-0055, D-0341)
 
 ## Doesn't work
 

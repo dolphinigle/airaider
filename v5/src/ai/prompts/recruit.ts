@@ -1,7 +1,7 @@
 // The reveal call for a recruit or a captive (D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
 // starter at new game, its skills fixed). The model picks the skills from the engine's deals and the room's Style, then names
 // the fighting styles, the old trade and the person, then writes Persona and Bio (D-0339).
-// Schema order: picks, skins, name, personality, then public role/reputation.
+// Schema order: picks, skins, name, personality, then life history (D-0341).
 
 import type { RecruitReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
@@ -28,16 +28,15 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     lines.push(`skins: for ${n === 1 ? 'the fighting style' : `each of the ${num(n)} fighting styles`} ${r.battle.n ? 'you picked' : 'above'}, the name their card shows beside it, one or two plain words: ${kinds.join(' or ')}.`);
     props.skins = arr(obj({ skill: strEnum(r.battle.deal), skin: str }), n);
   }
-  const pronoun = r.gender === 'woman' ? 'her' : r.gender === 'man' ? 'him' : 'them';
   lines.push(
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    `persona: a short sentence about ${pronoun}: a familiar character archetype with an individual twist, fitting the traits.`,
-    `bio: a short profile of their established occupation, standing or reputation in the wider world.`,
+    'persona: a short noun-phrase introduction beginning "A" or "An", describing their archetype and individual twist, fitting the traits.',
+    'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Each fits within a hundred forty characters. Style examples from other characters:',
-    'Persona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary famous throughout the town for his bravado and skill.',
-    "Persona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A seasoned border guide who charges dearly for safe passage.",
+    'Persona: A loud, affectionate show-off with a sharp mind nobody expects. Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
+    "Persona: A charming, selfish opportunist who treats every cause as somebody else's business. Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
   );
   Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, bio: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };

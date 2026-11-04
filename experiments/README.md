@@ -76,4 +76,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0052](E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/) | v5 archetype-led merc bios: prompt proposal lab | lab | done | Propose an explicit persona seed plus present-day bio instruction; await designer review before runtime changes. | 2026-11-04 |
 | [E-0053](E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/) | v5 paired persona and profile bio in the recruit prompt | lab | done | Persona then profile Bio is implemented in the existing recruit call and both UIs; checks pass. | 2026-11-04 |
 | [E-0054](E-0054-v5-bios-add-identity-beyond-the-captive-status-already-shown/) | v5 bios add identity beyond the captive status already shown | lab | done | Neutral writing input produced an established-identity Bio without repeating captive status; checks pass. | 2026-11-04 |
+| [E-0055](E-0055-v5-noun-phrase-introductions-for-persona-and-history/) | v5 noun-phrase introductions for persona and history | lab | done | Both live profiles use A/An noun-phrase introductions for Persona and History; checks pass. | 2026-11-04 |
 <!-- index:end -->
