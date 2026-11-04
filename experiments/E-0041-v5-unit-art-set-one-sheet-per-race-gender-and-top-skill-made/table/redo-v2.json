@@ -4129,14 +4129,14 @@
     {
      "skill": "Frost Magic",
      "name": "Wolfkin frost mage",
-     "body": "hunk",
-     "archetype_family": "aloof prince",
-     "twist": "aloof pack-prince who expects bows, yet sleeps among the sentries",
-     "clothing_family": "non-revealing, body-hugging",
-     "clothing_variant": "fitted high-collared white doublet under a fur mantle",
+     "body": "bara",
+     "archetype_family": "tsundere",
+     "twist": "prickly frost mage who scowls at thanks and leaves warm cocoa by your tent",
+     "clothing_family": "revealing",
+     "clothing_variant": "fur-trimmed mantle over a tunic slit open down the chest",
      "furry": "furry",
-     "action": "regen",
-     "change": "open tunic on bara becomes fitted closed doublet on a hunk aloof prince (clothing and body quotas)",
+     "action": "keep",
+     "change": "kept at the designer's word (\"keep frost magic wolf\"): bara, open tunic and mantle, as the sheet shows",
      "current": {
       "archetype": "Gruff tsundere",
       "body": "bara",
@@ -4566,7 +4566,7 @@
    ],
    "converged": true,
    "remaining": [],
-   "regen": 15,
+   "regen": 14,
    "medRegen": []
   },
   "wolfkin-woman": {

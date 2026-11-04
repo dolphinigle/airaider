@@ -194,3 +194,7 @@ Optional. The follow-up it suggests.
     - Men: 35 families. The top ones are gentle giant 17, stoic warrior 17, Bishop cynic 12, genius scientist 11 and showman 10, with golden himbo at 8.
     - Women: 33 families. The top ones are genki 19, kuudere 18 and onee-san 15.
   - **Review page:** `redo-page.mjs` (thumbnails from `thumbs.py`), published at https://claude.ai/artifact/NE6GzYBvVtMKZh3fQBWNW6. It is waiting on the designer.
+- **Approved (designer, 2026-11-04): "keep frost magic wolf. the rest are ok, you may begin."** The wolfkin man's Frost Magic is kept as the sheet shows (bara, open tunic, archetype tsundere). That leaves 174 regens plus 12 new, 186 sheets, about $1.67 at low.
+  - **Specs:** rewritten by workflow `wf_3e95f951-e36`. One Opus writer per table, then a loop of `spec-check.mjs` (keeps unchanged, fur matches the table, every prompt renders), an Opus critic and a reviser (4 rounds max), then a cross-table critic. The v1 specs are in `raw/specs-v1/`.
+  - **Catkin men are furry:** `units.mjs` ANTHRO gains "anthro cat".
+  - **Next:** move the old regen sheets to `raw/set-v1/`, run `set.mjs` (low quality), check the new sheets against their specs, and re-roll the failures.
