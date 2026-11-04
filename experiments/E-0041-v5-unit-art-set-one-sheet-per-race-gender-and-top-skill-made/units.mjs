@@ -109,4 +109,7 @@ export const UNITS = {
 const colorText = cs => cs.map(c => c[0]).join(', ').replace(/, ([^,]*)$/, ' and $1');
 // Fur research (E-0041 run 20): name the animal ("anthro wolf") and say what covers the chest ("his furry chest", never "bare"); muscle words carry fur; mass words for bara.
 const ANTHRO = { wolfkin: 'anthro wolf', catkin: 'anthro cat' }; // catkin men are furry (designer, 2026-11-03)
-export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()}${u.furry === true && ANTHRO[u.race] ? `, an ${ANTHRO[u.race]} ${u.gender},` : ''} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.persona ? u.persona.toLowerCase() + ' archetype, ' : ''}${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;
+// Persona families render as plain words; a family named after a costume word (bishop -> mitre and robes) gets its look-neutral sense here.
+const PERSONA_TEXT = { 'bishop cynic': 'bad-boy cynic', 'lecher': 'charming flirt' };
+const personaText = p => PERSONA_TEXT[p.toLowerCase()] ?? p.toLowerCase();
+export const subject = u => `${u.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${u.name.toLowerCase()}${u.furry === true && ANTHRO[u.race] ? `, an ${ANTHRO[u.race]} ${u.gender},` : ''} with ${u.body}; ${u.face}; ${u.expression}; personality: ${u.persona ? personaText(u.persona) + ' archetype, ' : ''}${u.personality}; ${u.details}; wearing ${u.clothes}; carrying ${u.gear}; color scheme: ${colorText(u.colors)}`;

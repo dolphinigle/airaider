@@ -1,44 +1,56 @@
 [
  {
-  "name": "Wolfkin axe amazon",
+  "name": "Wolfkin dojo challenger",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Two-handed",
-  "archetype": "Muscular alpha",
-  "persona": "Alpha predator",
-  "build": "muscular amazon",
+  "archetype": "Slender",
+  "persona": "Genki",
+  "build": "slender wandering swordswoman",
   "furry": false,
-  "body": "a muscular alpha build: towering amazon, broad shoulders, thick muscular biceps, a firm toned belly, heavy thighs, full chest, rust-red wolf ears and a bushy rust-red wolf tail with a cream tip",
-  "face": "a human face with no fur, a shaggy rust-red mane of hair falling past her shoulders, bronze skin, gold eyes with dark lashes, strong cheekbones, a scar across the bridge of her nose",
-  "personality": "fierce, brash, possessive, hunts what she wants",
-  "expression": "a hungry, fanged grin, eyes narrowed on her prey",
+  "body": "a slender build: tall and lithe, long legs, a slim waist, a full bust and round hips, sleek toned arms, sandy-gold wolf ears and a fluffy sandy-gold wolf tail with a white tip",
+  "face": "a human face with no fur, a mature face with high cheekbones, spiky sandy-blonde hair in a high ponytail, light tan skin, bright amber eyes, one fang showing",
+  "personality": "cheerful, loud, hungry, fearless; a wandering blade who challenges every dojo for a free meal",
+  "expression": "a big, bright grin",
   "colors": [
    [
     "black",
-    "#1c1a1d"
+    "#1b1a1e"
    ],
    [
-    "blood orange",
-    "#d4461f"
+    "crimson",
+    "#c21f2e"
    ],
    [
-    "bronze",
-    "#a8742f"
+    "sand gold",
+    "#d8b46a"
    ]
   ],
-  "clothes": "a black leather armored bra top with bronze studs, a wide bronze-buckled belt over a short blood-orange war skirt slit high on both thighs, bronze bracers, black wrapped boots",
-  "gear": "a huge double-bladed greataxe",
-  "details": "a bronze ring in one ear, black war-paint stripes under her eyes",
+  "clothes": "a fitted black wrap top crossed snug over her bust, skin-tight black leggings bound with crimson cord from ankle to thigh, a short open sand-gold haori-style coat, a wide crimson sash at her waist, straw sandals",
+  "gear": "a nodachi with a very long curved blade, its black lacquered sheath slung across her back",
+  "details": "a rice-ball bundle tied to her sash, a crimson cord around one wrist",
   "poses": {
-   "splash": "lunging on a long diagonal across the panel, the greataxe swung back low behind her in both hands ready to rip upward, one heavy thigh driven forward, torso twisted, mane whipping, her face turned to the viewer with narrowed eyes and a hungry fanged grin",
-   "idle": "the greataxe across both shoulders behind her neck, wrists draped over the haft, wide stance, chest out",
-   "attack": "a huge horizontal greataxe sweep out to the right at waist height, her whole body twisted into the swing, the blades at full reach",
-   "hurt": "shoved back a step with the axe haft raised across her body to block, snarling, a strap of the top snapped and held in place with one forearm, the war skirt ripped up one side",
-   "cheer": "the greataxe held overhead in one hand, howling with her head thrown back",
-   "work": "intimidating: cracking her knuckles with a wide grin, one boot up on a felled log beside her with the greataxe buried in it"
+   "splash": "leaping sideways across the panel, the nodachi swung high back over her shoulder in both hands, knees tucked, ponytail, haori and tail streaming behind, beaming at the viewer",
+   "idle": "bouncing on her toes, the nodachi resting on one shoulder, munching a rice ball",
+   "attack": "one long graceful horizontal nodachi cut to the right from a deep low lunge, the blade at full reach, a thin silver arc just leaving the edge",
+   "hurt": "skidding back on her heels with the nodachi raised flat to block, yelping, the haori torn off one shoulder, a haori sleeve ripped open and the leggings torn up one thigh, a sash end snapped loose",
+   "cheer": "pumping a fist with the nodachi held high, tail wagging hard",
+   "work": "at a market fruit stall beside her: slicing a tossed apple apart in mid-air with one clean nodachi stroke, catching one half in her mouth"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -46,13 +58,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Polearm",
-  "archetype": "Athletic huntress",
-  "persona": "Alpha predator",
+  "archetype": "Athletic",
+  "persona": "Strict disciplinarian",
   "build": "tall athletic huntress",
   "furry": false,
   "body": "an athletic huntress build: tall and lean, a toned belly, defined shoulders, long powerful legs, curvy hips, full chest, snow-white wolf ears tipped pale grey and a thick white wolf tail",
   "face": "a human face with no fur, long straight white hair in a high ponytail, pale skin, ice-green eyes with dark-rimmed lids, fine narrow features",
-  "personality": "fierce, disciplined, proud, possessive of her prey",
+  "personality": "stern, disciplined, proud, exacting; a drill-mistress of the spear line who scolds the wounded",
   "expression": "a proud, cold stare with a hint of a predatory smile",
   "colors": [
    [
@@ -89,13 +101,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Weapon and Shield",
-  "archetype": "Curvy hourglass",
-  "persona": "Sullen bad girl (punk tsundere)",
+  "archetype": "Voluptuous",
+  "persona": "Tsundere",
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: full bust, narrow waist, wide hips, thick thighs under an armored skirt, grey wolf ears with tan insides, a notch in one, and a big fluffy grey wolf tail with a tan underside",
   "face": "a human face with no fur, choppy grey hair with one side shaved short, olive skin, heavy-lidded brown eyes, a full lower lip",
-  "personality": "sarcastic, rude, steady, secretly loyal",
+  "personality": "prickly, rude, steady, secretly loyal; blocks every blow for you, then calls you an idiot",
   "expression": "a sullen scowl with one fang over her lip and faintly pink cheeks",
   "colors": [
    [
@@ -134,13 +146,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Dual Wield",
-  "archetype": "Athletic huntress",
-  "persona": "Sullen bad girl (punk tsundere)",
+  "archetype": "Slender",
+  "persona": "Delinquent",
   "build": "lithe athletic huntress",
   "furry": false,
   "body": "an athletic huntress build: lithe runner frame, a toned belly, long legs, curvy hips, full chest, black wolf ears and a sleek black wolf tail with a smoky grey underside",
   "face": "a human face with no fur, long black hair in a messy side ponytail with teal streaks, fair skin, violet eyes, a sharp pointed chin",
-  "personality": "sullen, sarcastic, teasing, secretly loyal",
+  "personality": "sullen, lazy, sarcastic, secretly loyal; a back-alley gang boss who fights half-asleep and still wins",
   "expression": "a bored, half-lidded smirk",
   "colors": [
    [
@@ -178,13 +190,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Single Weapon",
-  "archetype": "Curvy hourglass",
-  "persona": "Arrogant diva",
+  "archetype": "Curvy",
+  "persona": "Ojou-sama",
   "build": "tall curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: tall, full bust, cinched waist, wide hips, long legs, proud chin-up posture, tall tan wolf ears with black tips and gold rings, and a tan wolf tail with a black stripe down the top",
   "face": "a human face with no fur, long glossy sable hair swept to one side, light brown skin, brown eyes with long lashes, a proud straight nose",
-  "personality": "vain, competitive, perfectionist, hides insecurity",
+  "personality": "vain, haughty, perfectionist, hides insecurity; a noble duelist who checks her mirror mid-duel",
   "expression": "chin up, looking down her nose with a superior smirk",
   "colors": [
    [
@@ -226,13 +238,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Unarmed",
-  "archetype": "Toned athletic beauty",
-  "persona": "Alpha predator",
+  "archetype": "Athletic",
+  "persona": "Hot-blooded",
   "build": "toned athletic",
   "furry": false,
   "body": "a toned athletic build: strong and curvy, defined arms, a firm toned belly, strong legs, full hips, full chest, tawny wolf ears with dark brindle stripes, one split, and a brindled tawny wolf tail",
   "face": "a human face with no fur, short spiky tawny hair, deep brown skin, amber eyes, a square jaw, a scar through one brow",
-  "personality": "fierce, blunt, competitive, laughs hard",
+  "personality": "fierce, blunt, competitive, laughs hard; a cocky pit fighter who laughs harder the more she is hit",
   "expression": "a wide, fierce grin with teeth bared",
   "colors": [
    [
@@ -270,13 +282,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Shooting",
-  "archetype": "Athletic huntress",
-  "persona": "Cool kuudere",
+  "archetype": "Curvy",
+  "persona": "Kuudere",
   "build": "lean athletic huntress",
   "furry": false,
   "body": "an athletic huntress build: lean and long-legged, defined shoulders, a toned belly, curvy hips, full chest, warm brown wolf ears and a thick brown wolf tail, darker along the top",
   "face": "a human face with no fur, long brown hair in a neat braid over one shoulder, olive skin, green eyes, fine narrow features",
-  "personality": "cold, composed, sharp-eyed, deadpan, quietly devoted",
+  "personality": "cold, composed, deadpan, quietly devoted; a ranger who secretly sketches every comrade she covers",
   "expression": "a cold, deadpan stare",
   "colors": [
    [
@@ -316,13 +328,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Throwing",
-  "archetype": "Curvy hourglass",
-  "persona": "Sullen bad girl (punk tsundere)",
+  "archetype": "Curvy",
+  "persona": "Gyaru",
   "build": "tall curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: tall and springy with long toned legs, full bust, narrow waist, round hips, thick thighs, ginger wolf ears with cream insides and a fluffy ginger wolf tail with a cream tip",
   "face": "a human face with no fur, a mature face with high cheekbones and a sharp jaw, a choppy shoulder-length ginger shag swept to one side, rosy fair skin, bright brown eyes with winged eyeliner",
-  "personality": "cocky, sarcastic, show-off, secretly loyal",
+  "personality": "flashy, cocky, teasing, generous; a fairground show-off who blows every coin on trinkets, then quietly pays the whole squad's tab",
   "expression": "a cocky, teasing smirk",
   "colors": [
    [
@@ -368,13 +380,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Fire Magic",
-  "archetype": "Curvy hourglass",
-  "persona": "Smug femme fatale",
+  "archetype": "Voluptuous",
+  "persona": "Femme fatale",
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: big bust, narrow waist, full hips, thick thighs, long legs, deep-red wolf ears with black tips and a fluffy deep-red wolf tail with a black tip",
   "face": "a human face with no fur, long wavy jet-black hair pinned up with loose strands, warm bronze skin, amber eyes with long lashes, sleek fine features",
-  "personality": "sultry, teasing, hot-tempered, dangerous charm",
+  "personality": "teasing, hot-tempered, charming; a fan dancer who charms rival captains out of their battle plans, then can't read a word of them",
   "expression": "a sultry, half-lidded smile",
   "colors": [
    [
@@ -414,13 +426,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Frost Magic",
-  "archetype": "Curvy hourglass",
-  "persona": "Cool kuudere",
+  "archetype": "Curvy",
+  "persona": "Kuudere",
   "build": "tall curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: tall and long-limbed, full bust, narrow waist, wide hips, graceful poise, pale silver wolf ears with white insides and a long silver wolf tail with a white tip",
   "face": "a human face with no fur, long straight chestnut-brown hair with blunt bangs, pale porcelain skin, pale blue eyes with frost on the lashes, long elegant features",
-  "personality": "cold, composed, precise, quietly devoted",
+  "personality": "cold, composed, precise, quietly devoted; an ice queen who keeps every love letter she ever froze solid",
   "expression": "an icy, unbothered stare",
   "colors": [
    [
@@ -456,13 +468,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Lightning Magic",
-  "archetype": "Curvy hourglass",
-  "persona": "Sullen bad girl (punk tsundere)",
+  "archetype": "Curvy",
+  "persona": "Brat",
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: full chest, narrow waist, wide hips, long legs, blue-grey merle wolf ears with dark patches and a big fluffy merle wolf tail",
   "face": "a human face with no fur, shaggy blue-grey hair with a cherry-red streak, light tan skin, one blue eye and one brown eye, a fang showing",
-  "personality": "rude, impulsive, sarcastic, secretly loyal",
+  "personality": "rude, impulsive, bratty, easily bored; chews sugar sticks and zaps anyone who bores her",
   "expression": "a rude sneer with one brow cocked",
   "colors": [
    [
@@ -497,17 +509,17 @@
   "posture": "crouching"
  },
  {
-  "name": "Wolfkin temple priestess",
+  "name": "Wolfkin temple saint",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Holy Magic",
-  "archetype": "Curvy hourglass",
-  "persona": "Cool kuudere",
+  "archetype": "Curvy",
+  "persona": "Onee-san",
   "build": "soft curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: soft full curves, narrow waist, wide hips, long legs, serene upright posture, pale gold wolf ears and a soft pale gold wolf tail with a cream tip",
   "face": "a human face with no fur, long soft chestnut hair in a loose low braid under a sheer veil, warm brown skin, warm brown eyes, gentle soft features",
-  "personality": "composed, cool, devout, quietly devoted",
+  "personality": "gentle, calm, devout, warmly teasing; a nun who confesses the same gambling habit every dawn",
   "expression": "a calm, cool half-smile with half-closed eyes",
   "colors": [
    [
@@ -546,13 +558,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Dark Magic",
-  "archetype": "Plush thick",
-  "persona": "Smug femme fatale",
+  "archetype": "Thick",
+  "persona": "Onee-san",
   "build": "plush thick",
   "furry": false,
   "body": "a plush thick build: very wide hips, heavy thighs, soft belly, full chest, black wolf ears and an extra-fluffy black wolf tail with a white tip",
   "face": "a human face with no fur, long glossy wine-red waves swept over one shoulder, pale skin, glowing red eyes, sleek features, dark purple lips",
-  "personality": "seductive, mocking, cold, dangerous charm",
+  "personality": "sweet, mocking, doting, vain; a hexer who curses rivals sweetly but cannot curse anyone who flatters her",
   "expression": "a mocking, heavy-lidded smirk",
   "colors": [
    [
@@ -593,13 +605,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Animal Companion",
-  "archetype": "Athletic huntress",
-  "persona": "Alpha predator",
+  "archetype": "Athletic",
+  "persona": "Genki",
   "build": "athletic huntress",
   "furry": false,
   "body": "an athletic huntress build: lean, a toned belly, defined shoulders, strong legs, curvy hips, full chest, banded grey agouti wolf ears and a wild banded grey wolf tail",
   "face": "a human face with no fur, wild shaggy grey-brown hair, sun-browned tan skin, amber eyes, sharp features",
-  "personality": "fierce, scrappy, possessive of her pack, hunts what she wants",
+  "personality": "chatty, scrappy, boastful, loyal; brags to her hawk all day but fears barnyard geese",
   "expression": "a fierce, toothy grin",
   "colors": [
    [
@@ -637,13 +649,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Nature",
-  "archetype": "Plush thick",
-  "persona": "Fierce pack mother",
+  "archetype": "Thick",
+  "persona": "Onee-san",
   "build": "plush thick",
   "furry": false,
   "body": "a plush thick build: soft and big, very wide hips, heavy thighs, soft belly over some muscle, full chest, tawny-grey wolf ears and an extra-fluffy tawny-grey wolf tail with a cream tip",
   "face": "a human face with no fur, long wavy tawny-grey hair tied loosely with a vine, rosy fair skin, green eyes, soft round cheeks",
-  "personality": "warm, nurturing, protective, ferociously loyal",
+  "personality": "warm, nurturing, gentle, ferociously protective; mauls anyone who hurts her seedlings or her warband",
   "expression": "a warm, motherly smile",
   "colors": [
    [
@@ -678,99 +690,111 @@
   "posture": "kneeling"
  },
  {
-  "name": "Wolfkin log roller",
+  "name": "Wolfkin courier runner",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Athletics",
-  "archetype": "Athletic huntress",
-  "persona": "Sullen bad girl (punk tsundere)",
-  "build": "long-legged athletic huntress",
+  "archetype": "Slender",
+  "persona": "Genki",
+  "build": "slender long-legged runner",
   "furry": false,
-  "body": "an athletic huntress build: long runner legs, lean muscle, a toned belly, curvy hips, full chest, black husky wolf ears with white insides and a thick black-and-white husky tail",
-  "face": "a human face with no fur, a high black ponytail with a white streak, brown skin, ice-blue eyes with dark smoky liner, a slim face",
-  "personality": "sullen, driven, sarcastic, secretly loyal",
-  "expression": "a sullen, competitive glare",
+  "body": "a slender build: tall and long-legged, lean runner's legs, a slim waist, a full bust and round hips, dark-brown wolf ears and a fluffy dark-brown wolf tail with a sun-bleached tip",
+  "face": "a human face with no fur, a mature face with high cheekbones, short choppy dark-brown hair with sun-bleached tips in a bob, freckled sun-browned skin, green eyes",
+  "personality": "bright, tireless, scatterbrained, cheerful; a courier who can outrun a horse but gets lost on every road",
+  "expression": "a breathless, sunny grin",
   "colors": [
    [
-    "bark brown",
-    "#5a4030"
+    "sky blue",
+    "#5fa8d8"
    ],
    [
     "slate grey",
-    "#4e5056"
+    "#4a5058"
    ],
    [
-    "hot pink",
-    "#ff3c9a"
+    "dark brown",
+    "#4e3424"
    ]
   ],
-  "clothes": "a sleeveless hot-pink work shirt knotted up under her chest, a bare toned belly, tight slate-grey work trousers, a bark-brown tool belt on her curvy hips, leather wrist wraps, black work boots",
-  "gear": "a logger's cant hook, a long wooden lever with an iron hook",
-  "details": "a hot-pink cloth headband, silver rings in one ear",
+  "clothes": "a snug sleeveless sky-blue runner's vest laced up the front and fitted close to her bust, fitted dark slate-grey knit hose skin-tight from waist to ankle on her long legs and round hips, a leather belt with a message pouch, soft running boots",
+  "gear": "a bolas and the courier's map",
+  "details": "a sky-blue headband, a brass courier's badge pinned to the vest",
   "poses": {
-   "splash": "running sideways across the panel along a rolling log, the cant hook held out for balance, ponytail and tail streaming, her sullen glare turned to the viewer",
-   "idle": "leaning on the upright cant hook, one hip cocked",
-   "attack": "a wide sideways swing of the cant hook to the right at full reach",
-   "hurt": "knocked onto her side with one arm up, panting, the shirt hem torn and one trouser leg ripped at the knee",
-   "cheer": "the cant hook propped on her shoulder, a small proud smirk, tail wagging",
-   "work": "laborer: levering a big log onto a stack beside her with the cant hook"
+   "splash": "a long sprinting stride sideways across the panel, one leg far forward and the other kicked back, the bolas spun overhead in one hand, hair and tail streaming, grinning at the viewer",
+   "idle": "jogging on the spot, the bolas dangling from one hand, turning the map around in the other with a puzzled frown",
+   "attack": "the bolas flung out to the right at full reach from a sprinting lunge, its weighted cords spinning just leaving her hand, her body stretched low",
+   "hurt": "knocked back on one heel with one arm flung up, a vest lace snapped and the vest held closed with one hand, the knit hose torn at one knee and up the outer thigh",
+   "cheer": "leaping high with both arms up and the bolas waving, tail wagging",
+   "work": "hauling a heavy sack of letters on her back at a full run to the right, squinting at the map held upside down"
   },
   "changed": [
    "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
    "colors",
    "clothes",
    "gear",
    "details",
-   "splash",
-   "idle",
-   "attack",
-   "hurt",
-   "cheer",
-   "work"
+   "poses"
   ]
  },
  {
-  "name": "Wolfkin mine boss",
+  "name": "Wolfkin klutz miner",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Mining",
-  "archetype": "Fit curvy beauty",
-  "persona": "Alpha predator",
-  "build": "fit curvy",
+  "archetype": "Slender",
+  "persona": "Dojikko",
+  "build": "tall slender miner",
   "furry": false,
-  "body": "a fit curvy build: toned shoulders, defined arms, a firm toned belly, strong legs, full hips, full chest, dark grey wolf ears and a bushy dark grey wolf tail with a pale grey underside",
-  "face": "a human face with no fur, a shaggy charcoal mane of hair pushed back by a headlamp strap, deep brown skin, copper eyes, a chipped fang",
-  "personality": "fierce, possessive, crude jokes, grins in a fight",
-  "expression": "a crude, wide grin",
+  "body": "a slender build: tall and willowy, long legs, a slim waist, a full bust and round hips, mouse-brown wolf ears and a bushy mouse-brown wolf tail",
+  "face": "a human face with no fur, a mature face with a soft jaw, a long messy mouse-brown ponytail, pale skin, warm hazel eyes",
+  "personality": "clumsy, earnest, sweet, lucky; a tunnel miner whose dropped pick keeps striking rich veins",
+  "expression": "a flustered, sheepish smile",
   "colors": [
    [
-    "orange",
-    "#e8721c"
+    "rust red",
+    "#8a3b26"
    ],
    [
-    "slate grey",
-    "#5f6670"
+    "iron grey",
+    "#5a5e63"
    ],
    [
-    "brown",
-    "#5b3a22"
+    "soot grey",
+    "#3d3d42"
    ]
   ],
-  "clothes": "an orange cropped work tank, slate-grey overalls pulled down and tied at the hips by the sleeves, a heavy brown tool belt, brown work gloves, steel-toed boots",
-  "gear": "a pickaxe and a headlamp",
-  "details": "soot smeared on her cheek and collarbone",
+  "clothes": "a hooded rust-red canvas miners'-guild coverall with the hood down behind her neck, cinched by a wide leather belt at her slim waist, the canvas filling out over her full bust and round hips, padded iron-grey leather knee pads, sturdy soot-grey work boots, an old dented iron helmet with a tallow candle in a little iron cup on its brim, set between her wolf ears",
+  "gear": "a pickaxe",
+  "details": "a smudge of soot across her nose, a miners' guild token on a cord at her collar, a glittering gem chunk poking out of her belt pouch",
   "poses": {
-   "splash": "the pickaxe swung back over her shoulder at the top of a swing, torso twisted, feet planted wide on broken rock, the headlamp beam cutting across, grinning at the viewer",
-   "idle": "the pickaxe on one shoulder, a thumb hooked in her tool belt",
-   "attack": "a long sideways pickaxe swing to the right, both arms outstretched, the pick at full reach and stone chips flying",
-   "hurt": "knocked to one knee with the pickaxe haft up to block, spitting dust, the tank ripped up one side and the overalls torn at a knee",
-   "cheer": "the pickaxe held overhead in one hand, laughing",
-   "work": "a big two-handed pickaxe swing into a rock face at her right, chips flying, a loaded ore cart behind her"
+   "splash": "tripping sideways across the panel, one foot kicked up behind her, the pickaxe flying up out of one hand and the other arm flung out for balance, a sheepish smile at the viewer",
+   "idle": "the pickaxe on one shoulder, pushing the slipping candle-cup iron helmet back up between her ears",
+   "attack": "a long sideways pickaxe swing to the right at full reach, eyes squeezed shut, stone chips flying",
+   "hurt": "knocked down to sit on the ground with her legs out, rubbing her head, a coverall sleeve ripped off at the shoulder, a knee pad strap snapped and the coverall torn up one thigh",
+   "cheer": "holding a big glittering gem up in both hands, beaming in surprise, tail wagging",
+   "work": "stumbling forward as the pickaxe slips from her hands into a rock face at her right, a seam of glittering gold bursting open where it strikes, a loaded ore cart behind her"
   },
   "changed": [
+   "name",
    "archetype",
+   "persona",
+   "personality",
    "build",
-   "body"
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -778,86 +802,107 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Cooking",
-  "archetype": "Plush thick",
-  "persona": "Smug femme fatale",
-  "build": "plush thick",
+  "archetype": "Voluptuous",
+  "persona": "Sweetheart",
+  "build": "voluptuous tavern cook",
   "furry": false,
-  "body": "a plush thick build: very wide hips, heavy thighs, soft belly, full chest, fawn wolf ears with white insides and a fluffy fawn wolf tail with a white tip",
-  "face": "a human face with no fur, soft fawn hair in a loose bun with strands falling free, warm brown skin, dark eyes, red lips",
-  "personality": "teasing, seductive, bossy, hums while cooking",
-  "expression": "a teasing smirk with a wink",
+  "body": "a voluptuous build: a big full bust, a tiny waist, very wide hips, a round full butt, soft thick thighs, rose-pink wolf ears and a fluffy rose-pink wolf tail with a cream tip",
+  "face": "a human face with no fur, a mature face with a dimpled smile, long rose-pink hair in a loose side braid under a kerchief, deep brown skin, warm dark eyes",
+  "personality": "sweet, warm, doting, quietly sad; remembers every merc's favourite dish and cooks it for their wake",
+  "expression": "a soft, warm smile",
   "colors": [
    [
-    "cherry red",
-    "#c1121f"
+    "brick red",
+    "#a8392c"
    ],
    [
-    "white",
-    "#f7f5f0"
+    "apron white",
+    "#f6f3ec"
    ],
    [
-    "red gingham",
-    "#e0525c"
+    "rose pink",
+    "#d9849a"
    ]
   ],
-  "clothes": "a cherry-red off-shoulder blouse with a deep sweetheart neckline over her chest, a red gingham apron tied tight around her waist, a short white ruffled skirt, red heeled shoes",
-  "gear": "a rolling pin and a cleaver",
-  "details": "a smudge of flour on her nose, a red bandana in her hair",
+  "clothes": "a snug brick-red tavern-cook dress with a laced fitted bodice hugging her big full bust and tiny waist, the long full skirt flaring over her wide hips, sleeves rolled to the elbow, a crisp white apron tied tight, a white kerchief over her hair",
+  "gear": "a heavy cleaver and a long wooden ladle",
+  "details": "a sprig of rosemary tucked in the kerchief, a smudge of flour on one cheek",
   "poses": {
-   "splash": "leaning to one side with one hip cocked, the cleaver resting on her shoulder, the rolling pin pointed out to the side like a scolding finger, winking at the viewer",
-   "idle": "tapping the rolling pin in her palm, the cleaver at her hip, swaying",
-   "attack": "a big sideways cleaver swing to the right at full reach, the rolling pin raised behind",
-   "hurt": "stumbling back with a pout, holding her apron up, an apron strap torn and the blouse ripped off one shoulder",
-   "cheer": "the cleaver resting on her shoulder, blowing a kiss with a wink",
-   "work": "rolling out a long sheet of dough on the table beside her, flour on her nose, humming"
+   "splash": "a swaying step to one side with one hip swung out, the cleaver raised by her shoulder and the ladle held out to the side as if offering a taste, skirt and tail swinging, smiling warmly at the viewer",
+   "idle": "humming, the ladle tapping her palm, the cleaver at her hip",
+   "attack": "a big sideways cleaver chop to the right at full reach, the skirt swinging, the ladle raised behind her",
+   "hurt": "stumbling back with the cleaver up and a startled gasp, one sleeve ripped open at the shoulder, an apron string snapped and the skirt torn up to the knee at one side",
+   "cheer": "hugging the ladle to her chest, eyes closed in a happy smile, tail wagging",
+   "work": "stirring a big iron stew pot hung over a cooking fire beside her with the long ladle, tasting from it with her eyes closed"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
-  "name": "Wolfkin punk carpenter",
+  "name": "Wolfkin tomboy carpenter",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Crafting",
-  "archetype": "Curvy hourglass",
-  "persona": "Sullen bad girl (punk tsundere)",
-  "build": "curvy hourglass",
+  "archetype": "Slender",
+  "persona": "Tomboy",
+  "build": "tall lanky carpenter",
   "furry": false,
-  "body": "a curvy hourglass build: full bust, narrow waist, wide hips, thick thighs, strong hands, brown wolf ears and a brown wolf tail with a darker stripe down the top and sawdust in it",
-  "face": "a human face with no fur, messy brown hair in a short ponytail, tan skin, green eyes",
-  "personality": "grumpy, rude, focused, secretly tender",
-  "expression": "a grumpy pout with a furrowed brow",
+  "body": "a slender build: tall and lanky, long legs, a slim waist, narrow hips, a full bust, wiry toned forearms, dark auburn wolf ears and a dark auburn wolf tail",
+  "face": "a human face with no fur, a mature face with a strong jaw, short shaggy dark-auburn hair under her cap, olive skin, sharp grey eyes",
+  "personality": "blunt, cocky, hands-on, hopeless with frills; a lanky carpenter who can raise a siege tower in a day but cannot tie her own dress ribbon",
+  "expression": "a lopsided, cocky grin",
   "colors": [
    [
-    "brown leather",
-    "#5e3b22"
+    "russet red",
+    "#8c4a2f"
    ],
    [
-    "mustard",
-    "#d0a12a"
+    "tan",
+    "#c7a77a"
    ],
    [
-    "teal",
-    "#237f7c"
+    "brass",
+    "#b8913a"
    ]
   ],
-  "clothes": "a mustard tube top, brown leather work overalls with one strap hanging loose at her hip, a teal bandana around her neck, rolled cuffs, work boots, a carpenter's tool belt",
-  "gear": "a mallet and a chisel",
-  "details": "a pencil behind one ear, sawdust on her cheek",
+  "clothes": "a buttoned russet-red guild artisan's work jacket with brass buttons and rolled sleeves over a white linen shirt, a flat russet-red cap pushed back behind her wolf ears, a heavy leather tool belt slung on her hips, tan breeches tucked into work boots",
+  "gear": "a claw hammer and a long carpenter's saw",
+  "details": "a pencil behind one ear, a clumsy pink ribbon bow knotted on her tail",
   "poses": {
-   "splash": "striding over a half-carved log with the mallet swung back for a blow and the chisel in her other hand, hips twisted, wood chips flying, scowling irritably at the viewer",
-   "idle": "the mallet on her shoulder, twirling the chisel in her other hand, slouching",
-   "attack": "a long horizontal mallet swing out to the right at full reach, her hips twisted into it, wood chips flying",
-   "hurt": "thrown back with the mallet raised, yelling, the loose overall strap snapped off and the tube top torn at the hem",
-   "cheer": "tossing the mallet up and catching it, a proud little smirk she tries to hide, tail wagging",
-   "work": "sanding a long bow stave laid across two sawhorses beside her"
+   "splash": "a long stride sideways across the panel, the saw slung back over one shoulder and the hammer twirled out to the side in the other hand, the jacket flaring, grinning at the viewer",
+   "idle": "leaning back on one hip, the hammer tapping her shoulder, frowning at the lopsided ribbon on her tail",
+   "attack": "a long horizontal hammer swing out to the right at full reach, her lanky body twisted into it",
+   "hurt": "thrown back a step with the hammer raised, yelling, the jacket burst open at its buttons over the shirt, a shirt sleeve ripped and one breeches leg torn at the knee",
+   "cheer": "tossing the hammer up and catching it, a proud lopsided grin, tail wagging",
+   "work": "driving a peg into a chest-high timber frame of a siege-tower section beside her with the hammer, one boot braced on a beam on the ground"
   },
   "changed": [
-   "furry",
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
    "body",
    "face",
-   "details"
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -865,13 +910,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Tailoring",
-  "archetype": "Curvy hourglass",
-  "persona": "Arrogant diva",
+  "archetype": "Curvy",
+  "persona": "Airhead",
   "build": "model hourglass",
   "furry": false,
   "body": "a curvy hourglass build: full bust, tiny waist, wide hips, long legs, model poise, fluffy white wolf ears with pink insides and a big fluffy white wolf tail",
   "face": "a human face with no fur, voluminous fluffy white hair in big curls, fair porcelain skin, blue eyes with long lashes, a soft pink nose, a beauty mark under one eye",
-  "personality": "vain, fashionable, picky, competitive",
+  "personality": "dreamy, vain, picky, sweet; a \"no thoughts\" seamstress who only thinks in frills",
   "expression": "a vain, self-satisfied smile with her nose in the air",
   "colors": [
    [
@@ -907,13 +952,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Survival",
-  "archetype": "Athletic huntress",
-  "persona": "Alpha predator",
+  "archetype": "Athletic",
+  "persona": "Tough survivor",
   "build": "lean athletic huntress",
   "furry": false,
   "body": "an athletic huntress build: lean and hard, a toned belly, scarred shoulders, long powerful legs, curvy hips, grizzled grey wolf ears, one torn, and a thick grizzled grey wolf tail",
   "face": "a human face with no fur, rough short grey hair, weathered olive skin, yellow eyes, a scar along one cheek",
-  "personality": "fierce, self-reliant, wary, hunts what she wants",
+  "personality": "wary, self-reliant, terse, hard as nails; a paranoid tracker who sleeps with a knife in hand",
   "expression": "a wary, predatory stare",
   "colors": [
    [
@@ -953,13 +998,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Performance",
-  "archetype": "Curvy hourglass",
-  "persona": "Arrogant diva",
+  "archetype": "Curvy",
+  "persona": "Idol / diva",
   "build": "dancer hourglass",
   "furry": false,
   "body": "a curvy hourglass build: dancer curves, full bust, narrow waist, wide hips, long legs, black wolf ears with white tips and a black wolf tail with a white tip",
   "face": "a human face with no fur, long black hair with a white streak, deep brown skin, violet eyes with gold eyeshadow",
-  "personality": "dramatic, vain, flirty, hides insecurity",
+  "personality": "dramatic, vain, flirty, secretly shy; a tavern diva who flirts with the whole crowd but flees her one sincere admirer",
   "expression": "a dramatic, flirty smile",
   "colors": [
    [
@@ -997,13 +1042,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Negotiation",
-  "archetype": "Curvy hourglass",
-  "persona": "Smug femme fatale",
+  "archetype": "Voluptuous",
+  "persona": "Schemer",
   "build": "tall poised hourglass",
   "furry": false,
   "body": "a curvy hourglass build: tall and poised, full bust, narrow waist, wide hips, long legs, fawn wolf ears with dark tips and a sleek sable wolf tail",
   "face": "a human face with no fur, long sleek sable hair in a low ponytail over one shoulder, olive skin, sly gold eyes",
-  "personality": "shrewd, seductive, teasing, ruthless",
+  "personality": "shrewd, smiling, ruthless, secretly kind; swindles lords but slips her cut to the company's widows",
   "expression": "a sly, knowing smile",
   "colors": [
    [
@@ -1035,18 +1080,18 @@
   ]
  },
  {
-  "name": "Wolfkin warband captain",
+  "name": "Wolfkin banner captain",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Leadership",
-  "archetype": "Curvy hourglass",
-  "persona": "Sullen bad girl (punk tsundere)",
-  "build": "tall curvy hourglass",
+  "archetype": "Slender",
+  "persona": "Earnest hard worker",
+  "build": "slender officer",
   "furry": false,
-  "body": "a curvy hourglass build: tall, full bust, narrow waist, wide hips, strong thighs, a battle scar on one arm, grey wolf ears with buff insides and a grey-and-buff wolf tail",
-  "face": "a human face with no fur, short grey and buff hair swept back, tan skin, amber eyes, a strong jaw",
-  "personality": "sarcastic, stern, rude to rank, secretly loyal",
-  "expression": "a stern, irritated glare with one brow cocked",
+  "body": "a slender build: tall and slim, long legs, a slim waist, a full bust and round hips, platinum-blonde wolf ears and a platinum-blonde wolf tail",
+  "face": "a human face with no fur, a mature face with fine features, platinum-blonde hair in a neat low bun, pale skin, earnest blue eyes",
+  "personality": "earnest, dutiful, anxious, brave; a newly promoted captain who over-prepares every battle plan",
+  "expression": "a determined, slightly nervous frown",
   "colors": [
    [
     "royal blue",
@@ -1057,68 +1102,89 @@
     "#cfa53a"
    ],
    [
-    "white",
-    "#f5f5f2"
+    "dove grey",
+    "#9a9ea6"
    ]
   ],
-  "clothes": "a cropped royal-blue officer's jacket with gold epaulettes, open over a white bandeau, white breeches hugging her thighs, a gold sash, tall black boots",
-  "gear": "a royal-blue banner with a gold wolf and a command baton",
-  "details": "an officer's cap tipped back, a gold earring",
+  "clothes": "a fitted royal-blue officer coat buttoned to the throat with gold buttons, cut snug to her bust and slim waist, a gold sash across her chest, tight dove-grey breeches hugging her long legs, tall black boots",
+  "gear": "a company banner on a long pole with a gold wolf, a slim officer's sabre, a leather case stuffed with rolled battle maps",
+  "details": "a quill tucked behind one ear, a gold captain's pin at her collar",
   "poses": {
-   "splash": "planting the banner with a stomp as it unfurls behind her, the baton pointed out to the side, the jacket flaring, a stern, irritated glare at the viewer",
-   "idle": "tapping the baton in her palm, the banner leaning on her shoulder",
-   "attack": "a long lunging baton strike to the right at full reach, the banner held back behind her",
-   "hurt": "driven back and braced on the banner pole, swearing, the jacket torn open and an epaulette ripped off",
-   "cheer": "waving the banner high with a grudging grin",
-   "work": "pointing the baton at a big war map pinned to a board beside her"
+   "splash": "striding to the side with the banner pole held upright in one hand and the banner streaming behind her, the sabre pointed out across the panel in the other, coat tails flaring, a determined look at the viewer",
+   "idle": "the banner leaning on her shoulder, reading a rolled map and mouthing her notes",
+   "attack": "a long lunging sabre thrust to the right at full reach, the banner held back behind her",
+   "hurt": "driven back and braced on the banner pole, gritting her teeth, the coat tails ripped and a gold button torn loose at the cuff, a sleeve ripped, the sash snapped and the breeches torn at one thigh, maps spilling from the case",
+   "cheer": "waving the banner high with a relieved, beaming smile, tail wagging",
+   "work": "pointing the sabre at a big war map pinned to a board beside her, the map crammed with notes, more rolled maps under her arm"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
-  "name": "Wolfkin enforcer",
+  "name": "Wolfkin tavern enforcer",
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Intimidation",
-  "archetype": "Fit curvy warrior",
-  "persona": "Alpha predator",
-  "build": "fit curvy",
+  "archetype": "Curvy",
+  "persona": "Stoic warrior",
+  "build": "tall curvy enforcer",
   "furry": false,
-  "body": "a fit curvy build: tall, defined arms, a firm toned belly, strong thighs, full hips, full chest, black wolf ears with rust insides and a black wolf tail with rust underneath",
-  "face": "a human face with no fur, long black hair shaved on one side, bronze skin, amber eyes, a scar across her nose and one cheek",
-  "personality": "menacing, terse, fierce, possessive of her own",
-  "expression": "a menacing glare, lip curled over her fangs",
+  "body": "a curvy build: tall, a full bust, a narrow waist, wide hips, strong thick thighs, blue-black wolf ears and a bushy blue-black wolf tail",
+  "face": "a human face with no fur, a mature face with a strong jaw, short slicked-back blue-black hair with one long lock over one eye, bronze skin, steel-grey eyes",
+  "personality": "silent, stern, steady, shy with praise; an enforcer who goes red and stammers when anyone thanks her",
+  "expression": "a cold, stone-faced stare",
   "colors": [
    [
-    "black",
+    "black leather",
     "#141316"
-   ],
-   [
-    "blood red",
-    "#8c0e1a"
    ],
    [
     "iron grey",
     "#5a5e63"
+   ],
+   [
+    "oxblood",
+    "#6e1420"
    ]
   ],
-  "clothes": "an open black leather vest over a blood-red chest wrap, black leather pants laced up the sides to show skin, iron studs, heavy iron-toed boots",
-  "gear": "a spiked club and iron chains",
-  "details": "iron hoops in her ears, a spiked collar",
+  "clothes": "a tight black leather jerkin laced up the front and fitted close over her full bust and narrow waist, painted-on black leather trousers hugging her wide hips and thighs, a studded oxblood collar, iron chains wound around her waist, iron-studded knuckle wraps on both fists, heavy iron-toed boots",
+  "gear": "iron-studded knuckle wraps and a long iron chain",
+  "details": "an iron ring through one ear, a scar across her chin",
   "poses": {
-   "splash": "a wide looming stance, leaning forward over the chains wrapped around one fist, the spiked club over her shoulder, snarling at the viewer",
-   "idle": "the club on her shoulder and a chain dangling from her fist, staring",
-   "attack": "a huge horizontal club swing out to the right at full reach, the chain whipping out behind",
-   "hurt": "driven back a step, laughing through a snarl, the vest torn open and the pants ripped at one thigh",
-   "cheer": "rattling a chain overhead and roaring",
-   "work": "intimidating: one boot on a toppled stool beside her, leaning over it to glare down at someone out of view, a chain pulled taut between her fists"
+   "splash": "a heavy step to the side with the chain swung out in a wide loop from one wrapped fist, the other fist raised, weight sunk on the back leg, her stone-faced stare on the viewer",
+   "idle": "arms crossed, the chain hanging from one wrapped fist, unmoving",
+   "attack": "a huge lunging punch with an iron-studded fist out to the right at full reach, the chain whipping out behind from the other fist",
+   "hurt": "driven back a step with her jaw set, the jerkin laces snapped and the jerkin held closed by her forearm, a sleeve seam split at the shoulder and a trouser leg ripped up the outer thigh",
+   "cheer": "standing stiffly, face bright red, looking away and rubbing the back of her neck, tail wagging despite herself",
+   "work": "blocking a tavern doorway with her arms crossed, one boot planted across the threshold, glaring back a rowdy drunk, the drunk a plain dark silhouette"
   },
   "changed": [
+   "name",
    "archetype",
+   "persona",
+   "personality",
    "build",
    "body",
-   "splash"
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -1126,13 +1192,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Lore",
-  "archetype": "Slim lanky",
-  "persona": "Cool kuudere",
+  "archetype": "Slender",
+  "persona": "Mysterious",
   "build": "slim lanky",
   "furry": false,
   "body": "a slim lanky build: tall and willowy, small chest, long slender legs and arms, narrow hips, elegant neck, piebald grey-and-white wolf ears and a patchy grey-and-white wolf tail",
   "face": "a human face with no fur, a neat dark-grey bob with long bangs, pale skin, green eyes behind big round glasses, a long slim face",
-  "personality": "cool, bookish, composed, quietly devoted, all legs and poise",
+  "personality": "cool, bookish, composed, unreadable; knows every comrade's secret from the archives and never says which",
   "expression": "a cool, composed look over the top of her glasses",
   "colors": [
    [
@@ -1172,45 +1238,53 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Smithing",
-  "archetype": "Toned athletic beauty",
-  "persona": "Alpha predator",
-  "build": "toned athletic",
+  "archetype": "Curvy",
+  "persona": "Gruff grump",
+  "build": "curvy smith",
   "furry": false,
-  "body": "a toned athletic build: toned shoulders, defined arms, a firm toned belly, strong legs, full curves, full chest, tawny wolf ears and a bushy tawny wolf tail with a cream tip",
-  "face": "a human face with no fur, thick tawny hair tied up in a messy bun, brown skin, gold eyes, sweat on her brow",
-  "personality": "proud, fierce, stubborn, possessive of her forge",
-  "expression": "a proud, fierce grin",
+  "body": "a curvy build: a full bust, a narrow waist, wide hips, strong thighs, toned forearms, honey-brown wolf ears and a bushy honey-brown wolf tail with a cream tip",
+  "face": "a human face with no fur, a mature face with a strong brow, a thick honey-brown braid coiled up and pinned at the back of her head, ruddy fair skin flushed from the forge, gold eyes",
+  "personality": "gruff, grunting, stubborn, secretly sentimental; a forge mistress who names and sweet-talks every blade she makes",
+  "expression": "a gruff scowl",
   "colors": [
    [
-    "leather brown",
-    "#5a3a22"
+    "indigo",
+    "#3a4670"
    ],
    [
-    "ember orange",
-    "#e8641a"
+    "charcoal leather",
+    "#2e2a28"
    ],
    [
-    "soot",
-    "#2b2826"
+    "copper",
+    "#b8733a"
    ]
   ],
-  "clothes": "a short brown leather smith's apron tied low at the hips over a soot-black bandeau and black work shorts, ember-orange wraps on her forearms, heavy boots",
-  "gear": "a forge hammer and tongs",
-  "details": "soot streaks on her arms, a copper hoop in one ear",
+  "clothes": "a heavy charcoal leather smith's apron tied tight around her narrow waist over an indigo linen shirt laced at the collar with sleeves rolled past the elbow, sturdy charcoal work breeches, heavy boots, thick leather gloves",
+  "gear": "a heavy cross-peen sledge and a freshly forged sword she cradles",
+  "details": "a smear of soot on one cheek, a burn scar on one forearm, a copper ring in one ear",
   "poses": {
-   "splash": "one boot up on the anvil, hauling a glowing blade out of the fire with the tongs held high, the forge hammer on her shoulder, sparks swirling around her, grinning at the viewer",
-   "idle": "the hammer on her shoulder, the tongs hanging from her belt, flexing a toned arm",
-   "attack": "a big sideways swing of the forge hammer to the right at full reach, sparks bursting ahead",
-   "hurt": "knocked to one knee with the hammer haft raised to block, teeth bared, the bandeau torn at the edge and an apron strap snapped",
-   "cheer": "the hammer raised in one arm while flexing a toned arm",
-   "work": "hammering a glowing blade at the anvil beside her, sparks flying, the forge glowing behind her"
+   "splash": "a twisting stride to the side with the cross-peen sledge raised high in one hand and the freshly forged sword cradled in the crook of the other arm, sparks flying, glaring gruffly at the viewer",
+   "idle": "the sledge on her shoulder, the sword cradled against her chest, a grumpy sniff",
+   "attack": "a big sideways swing of the cross-peen sledge to the right at full reach, sparks bursting ahead",
+   "hurt": "knocked to one knee with the sledge haft raised to block, teeth bared, a shirt sleeve ripped off at the shoulder, an apron strap snapped and the breeches torn at one knee",
+   "cheer": "holding a finished sword up and kissing its blade, eyes closed, tail wagging",
+   "work": "hammering a glowing blade on the anvil beside her with the sledge, sparks flying, murmuring sweetly to it"
   },
   "changed": [
+   "name",
    "archetype",
+   "persona",
+   "personality",
    "build",
    "body",
-   "idle",
-   "cheer"
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -1218,13 +1292,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Roguery",
-  "archetype": "Curvy hourglass",
-  "persona": "Smug femme fatale",
+  "archetype": "Voluptuous",
+  "persona": "Trickster",
   "build": "lithe hourglass",
   "furry": false,
   "body": "a curvy hourglass build: lithe, full bust, narrow waist, wide hips, long legs, smoky slate wolf ears and a smoky slate wolf tail with a darker tip",
   "face": "a human face with no fur, silver-grey hair in a long side braid, fair skin, sly yellow eyes with dark smoky liner, sharp features",
-  "personality": "slippery, teasing, greedy, dangerous charm",
+  "personality": "slippery, teasing, playful, light-fingered; lifts her comrades' purses just to watch them panic, then hands them back",
   "expression": "a slippery, teasing wink",
   "colors": [
    [
@@ -1260,56 +1334,53 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Animal Handling",
-  "archetype": "Toned athletic beauty",
-  "persona": "Soft-spoken ranch woman",
-  "build": "tall toned athletic",
+  "archetype": "Slender",
+  "persona": "Dandere",
+  "build": "slender stable mistress",
   "furry": false,
-  "body": "a toned athletic build: tall and long-legged, strong toned shoulders and arms from handling horses, a firm toned belly, full chest, curvy hips, strong thighs, big fluffy fox-red wolf ears with black tips and a big fluffy fox-red wolf tail",
-  "face": "a human face with no fur, a mature face with defined cheekbones and a strong jaw, long fox-red hair in a loose low braid over one shoulder, freckles across tanned light brown skin, warm brown eyes",
-  "personality": "reserved, gentle, soft-spoken with people; calm and fearless with horses",
-  "expression": "a quiet, warm half-smile",
+  "body": "a slender build: tall and slim, long legs, a slim waist, a full bust and round hips, cream-blonde wolf ears and a fluffy cream-blonde wolf tail",
+  "face": "a human face with no fur, a mature face with a long jaw, long soft cream-blonde hair worn loose with a side fringe over one eye, fair skin, soft grey-green eyes",
+  "personality": "shy, quiet, gentle, tongue-tied with people; sings to wild colts until they follow her",
+  "expression": "a soft half-smile, eyes downcast",
   "colors": [
    [
-    "denim blue",
-    "#3f5f8f"
+    "hunter green",
+    "#2e5a46"
    ],
    [
-    "straw",
-    "#e1c66b"
+    "silver",
+    "#b9bcc4"
    ],
    [
     "tan",
     "#c49a6c"
    ]
   ],
-  "clothes": "a tan work shirt with rolled sleeves, unbuttoned at the collar and knotted above the navel, high-waisted denim-blue riding jeans, a brown leather belt, tall brown riding boots",
-  "gear": "a rope halter and a riding crop",
-  "details": "a straw hat hanging on her back by its cord, leather work gloves tucked in her belt",
+  "clothes": "a lord's stable livery: a snug hunter-green tabard with silver trim laced tight at the sides over a long-sleeved cream shirt, fitted to her full bust and slim waist, fitted tan riding breeches hugging her hips and long legs, tall brown riding boots",
+  "gear": "a coiled lead rope and a curry brush",
+  "details": "a silver house badge on the tabard, a sprig of clover tucked behind one wolf ear",
   "poses": {
-   "splash": "vaulting down from a fence rail, one hand pushing off the rail and the other arm out for balance, one leg kicked back, the rope halter swinging, a calm half-smile at the viewer",
-   "idle": "the rope halter coiled in one hand at her hip, the other hand rubbing the back of her neck shyly",
-   "attack": "a snapping crop swipe out to the right at full reach, eyes narrowed in focus, the rope halter flying behind",
-   "hurt": "knocked back onto one knee with an arm raised to guard, wincing, a shirt sleeve torn and the jeans ripped at one thigh",
-   "cheer": "tipping the straw hat back with a warm, proud smile, tail wagging",
-   "work": "riding bareback on a big shaggy horse trotting to the right, laughing"
+   "splash": "a light leap sideways across the panel, the lead rope swinging out in a loop from one hand and the other arm out for balance, hair and tail flowing, a soft half-smile at the viewer",
+   "idle": "the coiled lead rope held to her chest, shifting from foot to foot, glancing aside",
+   "attack": "a long snapping lead-rope lash out to the right at full reach, the curry brush in her other hand",
+   "hurt": "knocked back onto one knee with an arm raised to guard, wincing, a shirt sleeve ripped open, a tabard lace snapped and the breeches torn at one thigh",
+   "cheer": "a little hop with the curry brush raised, tail wagging, a soft smile",
+   "work": "walking slowly to the right, singing softly with her eyes closed, a wild colt following close behind her with its nose at her shoulder, the lead rope slack in her hand"
   },
   "changed": [
    "name",
    "archetype",
    "persona",
+   "personality",
    "build",
    "body",
    "face",
-   "personality",
    "expression",
+   "colors",
    "clothes",
+   "gear",
    "details",
-   "splash",
-   "idle",
-   "attack",
-   "hurt",
-   "cheer",
-   "work"
+   "poses"
   ]
  },
  {
@@ -1317,13 +1388,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Doctor",
-  "archetype": "Curvy hourglass",
-  "persona": "Cool kuudere",
+  "archetype": "Curvy",
+  "persona": "Kuudere",
   "build": "curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: full bust, narrow waist, wide hips, long legs, neat posture, soft fawn wolf ears with cream insides and a fawn wolf tail with a cream tip",
   "face": "a human face with no fur, long soft fawn hair in a low ponytail, tan skin, grey eyes, neat refined features",
-  "personality": "calm, cold, precise, quietly caring",
+  "personality": "calm, cold, precise, quietly caring; times every patient's pulse on a dead lover's pocket watch and has never once been late",
   "expression": "a calm, cold, clinical look",
   "colors": [
    [
@@ -1360,13 +1431,13 @@
   "race": "wolfkin",
   "gender": "woman",
   "skill": "Alchemy",
-  "archetype": "Curvy hourglass",
-  "persona": "Smug femme fatale",
+  "archetype": "Voluptuous",
+  "persona": "Chuunibyou",
   "build": "tall curvy hourglass",
   "furry": false,
   "body": "a curvy hourglass build: tall, full bust, narrow waist, wide hips, long legs, red husky wolf ears with white insides and a red-and-white husky wolf tail",
   "face": "a human face with no fur, messy red and white hair, pale skin, one blue eye and one amber eye, sharp features",
-  "personality": "eccentric, teasing, reckless, dangerous charm",
+  "personality": "eccentric, grandiose, reckless, gleeful; a self-proclaimed mad genius who calls every explosion part of the plan",
   "expression": "a reckless, teasing grin",
   "colors": [
    [
@@ -1397,6 +1468,60 @@
    "furry",
    "body",
    "face"
+  ]
+ },
+ {
+  "name": "Wolfkin blood-moon berserker",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Berserk",
+  "archetype": "Curvy",
+  "persona": "Hot-blooded",
+  "build": "curvy wild berserker",
+  "furry": false,
+  "body": "a curvy build: a full bust, a narrow waist, wide hips, strong toned thighs, long clawed nails on her human hands, big shaggy blood-red wolf ears and a huge bushy blood-red wolf tail",
+  "face": "a human face with no fur, a mature face with wild eyes, a huge wild mane of blood-red hair, sun-browned skin, glowing gold eyes, long sharp fangs",
+  "personality": "wild, loud, hot-blooded, affectionate; howls and bites like a wild wolf in battle, then begs for head scratches once it is over",
+  "expression": "a wild, fanged snarl",
+  "colors": [
+   [
+    "iron",
+    "#5a5e64"
+   ],
+   [
+    "hide brown",
+    "#6b4a2e"
+   ],
+   [
+    "blood red",
+    "#a3161f"
+   ]
+  ],
+  "clothes": "a riveted hide-and-iron brigandine cuirass shaped to her full bust and narrow waist, a shaggy grey fur mantle over her shoulders, iron-banded leather forearm guards, snug hide breeches, iron-banded greaves over hide boots",
+  "gear": "no weapon: her long claws and fangs",
+  "details": "red war paint slashed across her cheeks, a wolf-fang necklace",
+  "poses": {
+   "splash": "a low feral bound on a diagonal, landing on one foot, one clawed hand slashing back behind her and the other reaching ahead, mane, mantle and tail streaming, howling at the viewer with fangs bared",
+   "idle": "crouched forward on wide-planted feet, clawed hands flexing low, growling",
+   "attack": "a leaping downward claw strike to the right, both clawed hands driving down at full reach, jaws open, short red claw streaks just leaving her nails",
+   "hurt": "knocked back on her heels, snarling, a shoulder strap of the brigandine snapped and the cuirass held in place by her forearm, the fur mantle half torn away and the breeches ripped up one thigh",
+   "cheer": "bouncing on her toes with her head bowed for a scratch, eyes shut, tail wagging hard",
+   "work": "hauling a felled stag across her shoulders at a stomping walk to the right, grinning with her fangs out"
+  },
+  "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  }
 ]

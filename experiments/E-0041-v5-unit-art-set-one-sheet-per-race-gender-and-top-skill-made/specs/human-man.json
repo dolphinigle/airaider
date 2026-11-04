@@ -4,13 +4,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Two-handed",
-  "archetype": "Burly bear",
+  "archetype": "Bear",
   "persona": "Gentle giant",
   "build": "burly bear",
   "furry": false,
   "body": "a big burly build: a huge thick-set frame, a barrel chest with soft-over-hard muscle, a thick belly, tree-trunk arms and thighs",
   "face": "a shaved head and a full black beard, deep brown skin, warm dark-brown eyes that crinkle at the corners, a broad nose and full lips",
-  "personality": "soft-spoken, tender, slow to anger, fiercely loyal",
+  "personality": "soft-spoken, tender, slow to anger, apologises to everyone he knocks down",
   "expression": "a gentle, shy smile, eyes crinkling warmly",
   "colors": [
    [
@@ -42,46 +42,57 @@
   ]
  },
  {
-  "name": "Human naginata scholar",
+  "name": "Human landsknecht halberdier",
   "race": "human",
   "gender": "man",
   "skill": "Polearm",
-  "archetype": "Lanky scholar",
-  "persona": "Shy nerd",
-  "build": "lanky",
+  "archetype": "Bara",
+  "persona": "Heartless sellsword",
+  "build": "bara veteran",
   "furry": false,
-  "body": "a lanky scholar build: very tall and lean, long limbs and bony wrists, a wiry flat torso, long graceful hands",
-  "face": "long black hair in a topknot with long bangs falling to his glasses, round thin-rimmed glasses over dark grey eyes, light olive skin, a handsome fine-boned face with high cheekbones",
-  "personality": "awkward, bookish, earnest, quietly brave",
-  "expression": "a shy, earnest look, cheeks faintly flushed, glancing up through his bangs",
+  "body": "a heavily muscled bara build: a massive thick chest, broad shoulders, huge arms, a thick solid waist, heavy powerful thighs",
+  "face": "iron-grey hair cropped short under an open-face steel helm, a grey stubble beard, scarred, weathered fair skin, flat cold blue eyes, a broken nose, a man in his forties",
+  "personality": "cold, hard, mercenary, never learns the recruits' names",
+  "expression": "a flat, cold, bored stare",
   "colors": [
    [
-    "deep teal",
-    "#1f6e6b"
+    "burnished steel",
+    "#a9b0b8"
    ],
    [
-    "white",
-    "#f2f0ea"
+    "scarlet",
+    "#c41e2a"
    ],
    [
-    "lacquer red",
-    "#b3262c"
+    "saffron yellow",
+    "#f2b31c"
    ]
   ],
-  "clothes": "an open deep-teal lacquered vest with red trim over a bare wiry chest, a white sash at the waist, loose white hakama trousers tied at the calves, red lacquered forearm guards, straw sandals",
-  "gear": "a long naginata with a red lacquered shaft",
-  "details": "ink stains on his fingers, a writing brush tucked into his topknot",
+  "clothes": "an open-face steel helm with a scarlet plume, a steel breastplate fitted over his massive chest, a slashed scarlet-and-saffron-yellow landsknecht doublet with puffed short sleeves that bare his huge arms, steel tassets, tight striped scarlet-and-saffron hose with a visible bulge at the crotch, broad-toed black boots",
+  "gear": "a long steel halberd and a short broad sword at his hip",
+  "details": "a row of tally notches carved down the halberd shaft, a dent in the helm",
   "poses": {
-   "splash": "vaulting on the naginata like a pole, the butt planted on the ground behind him and his long body arcing through the air over the shaft, long legs stretched out, vest flaring, glasses glinting, a determined look, as if surprised at his own nerve",
-   "idle": "standing straight and a little awkward, the naginata upright beside him, pushing his glasses up with one finger",
-   "attack": "a long low lunge to the right, his whole lanky body stretched out along the naginata, the blade at full reach",
-   "hurt": "staggered back, the naginata shaft raised crosswise to block, glasses knocked askew, the vest torn off one shoulder and the trousers ripped at the thigh",
-   "cheer": "a flustered little fist pump, the naginata clutched to his chest, smiling shyly",
-   "work": "animal handling: brushing down the long flank of a horse standing beside him with long strokes, mumbling to it with a soft smile"
+   "splash": "a deep sideways lunge on a diagonal across the panel, the halberd angled up on a diagonal in both hands, the blade high behind his head, the back leg stretched long, the plume streaming, a cold flat stare at the viewer",
+   "idle": "standing square, the halberd butt planted beside his boot, the other thumb hooked in his sword belt, bored",
+   "attack": "a huge horizontal halberd sweep to the right at full reach, his heavy body turning into it, the axe blade leading",
+   "hurt": "knocked back a step, the halberd haft raised crosswise to block, teeth bared, the breastplate straps snapped and the plate knocked away, the doublet burst open across his huge bare chest, the hose torn at one thigh",
+   "cheer": "a curt nod, the halberd raised one-handed in a brief salute, no smile",
+   "work": "drilling recruits: pointing the halberd out along a line of three recruits standing beside him, barking an order without looking at their faces, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -90,11 +101,11 @@
   "gender": "man",
   "skill": "Weapon and Shield",
   "archetype": "Hunk",
-  "persona": "Stoic protector",
+  "persona": "Stoic warrior",
   "build": "tall, broad, armored",
   "body": "a tall, broad-chested, solidly muscled build with a thick neck",
   "face": "short-cropped black hair, steel-grey eyes, a strong clean-shaven square jaw, no helmet so the face shows",
-  "personality": "stoic, dutiful, quietly kind",
+  "personality": "stoic, dutiful, quietly kind, still loyal to the king who exiled him",
   "expression": "a calm, unreadable stare; at most the faintest smile",
   "colors": [
    [
@@ -127,46 +138,57 @@
   "furry": false
  },
  {
-  "name": "Human hook-sword scoundrel",
+  "name": "Human twin-axe turncoat",
   "race": "human",
   "gender": "man",
   "skill": "Dual Wield",
-  "archetype": "Rugged",
-  "persona": "Bad boy scoundrel",
-  "build": "rugged lean",
+  "archetype": "Bara",
+  "persona": "Bishop cynic",
+  "build": "bara",
   "furry": false,
-  "body": "a rugged build: lean ropy muscle, broad bony shoulders, veined forearms",
-  "face": "shaggy spiky red hair and red stubble, pale freckled skin, hooded green eyes, a scar through one eyebrow, a sharp jaw",
-  "personality": "cocky, reckless, grinning, secretly soft",
-  "expression": "a crooked, reckless grin, one eyebrow cocked",
+  "body": "a heavily muscled bara build: huge bare pecs, broad shoulders, thick arms, a thick solid waist with a hard belly, heavy thighs",
+  "face": "a black mohawk with shaved sides, its long tail braided down his back, a short black beard, olive skin, sly half-lidded green eyes, a scar through his upper lip",
+  "personality": "cynical, aloof, a loner who sells out the party, then comes back",
+  "expression": "a sly, sidelong smirk",
   "colors": [
    [
-    "charcoal",
-    "#36383d"
+    "oxblood leather",
+    "#5e1e22"
    ],
    [
-    "scarlet",
-    "#c4222e"
+    "pewter",
+    "#8c9097"
    ],
    [
-    "brass",
-    "#b5913f"
+    "moss green",
+    "#4f6a2e"
    ]
   ],
-  "clothes": "a charcoal shirt with the sleeves rolled to the elbow, unbuttoned to the belly over his lean chest, a scarlet sash, a brass-buckled belt slung low, tight charcoal pants with a visible bulge at the crotch, scuffed brass-toed boots",
-  "gear": "twin hook swords",
-  "details": "a brass hoop earring, a scarlet bandana tied round one arm",
+  "clothes": "bare-chested, a single studded oxblood leather pauldron strapped over one shoulder, studded leather bracers, a moss-green sash knotted at the hip, low-slung oxblood leather breeches with a visible bulge at the crotch, scuffed knee-high boots",
+  "gear": "twin bearded hand axes",
+  "details": "a fat purse of coins on his belt, a pewter ring on a cord round his neck",
   "poses": {
-   "splash": "springing sideways off one foot, body twisted in mid-air, the hook swords swinging out wide on either side, shirt flaring open, looking back at the viewer with a wild grin",
-   "idle": "a loose slouch with his weight on one hip, one hook sword spinning on its crook, the other resting on his shoulder",
-   "attack": "both hook swords slashing out far to the right in a wide scissoring cross, his body stretched low into the reach",
-   "hurt": "spun half round, swords crossed to catch the blow, gritting his teeth, the shirt ripped down the back and one pant leg torn",
-   "cheer": "both swords raised in a whooping victory, a cocky wink",
-   "work": "roguery: lounging on a crate with his long legs stretched out and boots crossed, flipping a stolen gold coin off his thumb in a high arc"
+   "splash": "a wide low twisting stance on a diagonal across the panel, both axes swung out wide on either side, the sash swinging, a sly smirk at the viewer",
+   "idle": "a loose slouch on one hip, one axe resting on his shoulder, the other twirling by its haft in his hand",
+   "attack": "both axes hacking out far to the right in a wide double sweep, his heavy body lunging low into the reach",
+   "hurt": "spun half round, the axes crossed to catch the blow, gritting his teeth, the pauldron strap snapped and the pauldron hanging loose, the sash torn away and one breeches leg ripped at the thigh",
+   "cheer": "tossing the coin purse up and catching it, one axe on his shoulder, smirking",
+   "work": "woodcutting: splitting a log on a chopping block beside him with one of his hand axes swung hard in one arm, a pile of split wood behind him"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -175,12 +197,12 @@
   "gender": "man",
   "skill": "Single Weapon",
   "archetype": "Hunk",
-  "persona": "Cocky flirt",
+  "persona": "Showman",
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: tall V-taper, broad shoulders, a narrow waist, big defined pecs, long legs",
   "face": "wavy chestnut hair falling over his brow, warm brown eyes, tanned skin, a square jaw",
-  "personality": "smug, teasing, gallant, shameless charmer",
+  "personality": "smug, gallant, theatrical, milks every duel for applause",
   "expression": "a dazzling, flirty smile and a bedroom gaze",
   "colors": [
    [
@@ -212,17 +234,17 @@
   ]
  },
  {
-  "name": "Human street brawler",
+  "name": "Human pit monk",
   "race": "human",
   "gender": "man",
   "skill": "Unarmed",
   "archetype": "Hunk",
-  "persona": "Bad boy scoundrel",
+  "persona": "Bad boy",
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: bare-chested V-taper, big defined pecs and an eight-pack, thick arms",
   "face": "buzzed black hair with a shaved line over one temple, dark brown skin, narrowed dark eyes, a square jaw, a small split in his lip",
-  "personality": "cocky, brawling, reckless, secretly soft",
+  "personality": "cocky, brawling, reckless, temple-trained, quit the monastery for the fighting pits",
   "expression": "a cocky, taunting grin",
   "colors": [
    [
@@ -258,13 +280,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Shooting",
-  "archetype": "Rugged",
-  "persona": "Stoic protector",
+  "archetype": "Hunk",
+  "persona": "Stoic warrior",
   "build": "rugged lean",
   "furry": false,
   "body": "a rugged build: lean-muscular, a broad archer's back, sinewy veined forearms",
   "face": "sandy blond hair, a short sandy beard, sun-weathered skin, intense hooded hazel eyes, a scar across one cheek",
-  "personality": "quiet, patient, watchful, fiercely loyal",
+  "personality": "quiet, patient, watchful, an ex-poacher who now guards the forest he robbed",
   "expression": "a quiet, focused stare",
   "colors": [
    [
@@ -301,13 +323,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Throwing",
-  "archetype": "Rugged",
-  "persona": "Bad boy scoundrel",
+  "archetype": "Lean",
+  "persona": "Bad boy",
   "build": "compact rugged",
   "furry": false,
   "body": "a rugged build: a compact lean-muscular frame, sinewy forearms",
   "face": "curly dark hair, warm brown skin, dark stubble, hooded dark eyes, a knife-nick scar on the chin",
-  "personality": "showy, cocky, reckless, soft on kids",
+  "personality": "showy, cocky, a card-sharp who settles debts with knives",
   "expression": "a showy smirk, one eye narrowed as if aiming",
   "colors": [
    [
@@ -344,12 +366,12 @@
   "gender": "man",
   "skill": "Fire Magic",
   "archetype": "Hunk",
-  "persona": "Cocky flirt",
+  "persona": "Narcissist",
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: bare-chested V-taper, sculpted abs and big pecs, thick arms",
   "face": "slicked-back glossy dark-brown hair with one loose curl falling over his brow, tanned skin, smoldering amber eyes, a square jaw",
-  "personality": "smug, passionate, teasing, warm-hearted",
+  "personality": "vain, lazy, smug, won't light a spark unless someone is watching",
   "expression": "a smug, flirty grin, one eyebrow raised",
   "colors": [
    [
@@ -382,176 +404,219 @@
   ]
  },
  {
-  "name": "Human frost prince",
+  "name": "Human ice jarl",
   "race": "human",
   "gender": "man",
   "skill": "Frost Magic",
-  "archetype": "Bishounen",
-  "persona": "Arrogant noble",
-  "build": "slender bishounen",
+  "archetype": "Bara",
+  "persona": "Kuudere",
+  "build": "bara",
   "furry": false,
-  "body": "a bishounen build: slender and tall, a narrow waist, long legs, long elegant fingers",
-  "face": "long glossy deep-burgundy hair over one shoulder, pale skin, ice-blue eyes with long lashes, fine porcelain features",
-  "personality": "proud, imperious, precise, demands worship",
-  "expression": "a cold, disdainful look down his nose",
+  "body": "a heavily muscled bara build: a huge broad chest, massive shoulders, huge arms, a thick solid waist, tree-trunk thighs",
+  "face": "long copper-red hair in thick braids, a full copper-red beard braided at the chin, fair skin with ruddy cheeks, pale ice-blue eyes, a strong broad face",
+  "personality": "cool, stoic, aloof, few words, frozen-hearted, keeps a stray kitten warm",
+  "expression": "a cool, unreadable stare",
   "colors": [
    [
-    "navy",
-    "#1c2a50"
+    "glacier blue",
+    "#8fc4e0"
    ],
    [
-    "white",
-    "#f3f5f8"
+    "frosted steel",
+    "#c3ccd4"
    ],
    [
-    "silver",
-    "#c0c6d0"
+    "snow white",
+    "#f1f2f0"
    ]
   ],
-  "clothes": "a high-collared navy and white coat with silver frogging worn open over a sheer white shirt unlaced to the sternum, silver chains at the waist, fitted white trousers with a visible bulge at the crotch, tall navy boots with silver heels",
-  "gear": "an icicle-bladed staff",
-  "details": "a thin silver circlet, snowflake-shaped silver cufflinks",
+  "clothes": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a glacier-blue tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "details": "a small grey stray kitten peeking out of the fur mantle at his collar, a silver torc at his neck",
   "poses": {
-   "splash": "poised on tiptoe atop a jagged block of ice, one hand held out to the side as if expecting it to be kissed, the staff raised high, hair and coat drifting in a frost wind, a haughty look at the viewer",
-   "idle": "standing straight with his chin raised, the staff in one hand, inspecting the nails of the other",
-   "attack": "a sweeping sideways flick of the staff to the right at arm's length, a long volley of jagged ice spears flying far ahead",
-   "hurt": "recoiling, flushed and appalled, clutching his torn collar, the coat ripped off one shoulder and the shirt torn open",
-   "cheer": "flipping his hair over his shoulder with one hand, eyes closed in smug satisfaction",
-   "work": "lore: seated in an armchair by a single candle, one leg crossed over the other, a long scroll unrolled across his lap and down to the floor, his breath misting in the cold"
+   "splash": "a wide planted stance on a diagonal, one gauntleted hand thrust out to the side unleashing a burst of frost, the staff held back high in the other, the fur mantle sweeping, a cool stare at the viewer, the kitten peeking from his collar",
+   "idle": "standing tall and still, the staff planted beside him, one gauntleted finger scratching the kitten under its chin",
+   "attack": "a wide sideways sweep of the staff to the right at full reach, a short burst of jagged ice shards just leaving the crystal",
+   "hurt": "driven back a step behind a raised gauntlet, the breastplate cracked and torn away, baring his huge chest, the tabard skirt ripped at the hem, the mantle half torn off, one hand cupped over the kitten",
+   "cheer": "lifting the kitten up in one huge palm with the faintest smile",
+   "work": "ice fishing: crouched beside a small fishing hole in a round patch of ice, hauling up a big fish on a line with one hand, the staff planted in the ice beside him, his whole body in view"
   },
   "changed": [
-   "splash"
-  ]
- },
- {
-  "name": "Human storm mage",
-  "race": "human",
-  "gender": "man",
-  "skill": "Lightning Magic",
-  "archetype": "Bishounen",
-  "persona": "Tsundere",
-  "build": "tall slim bishounen",
-  "furry": false,
-  "body": "a bishounen build: a tall slim adult man, lean toned muscle, a defined stomach, a narrow waist, long legs, restless hands",
-  "face": "glossy blond hair with side bangs and a few static-spiked strands, light skin, violet eyes with long lashes, sharp defined cheekbones, a mature adult jaw",
-  "personality": "prickly, restless, easily flustered, cares secretly",
-  "expression": "a flustered glare, a faint flush along his cheekbones",
-  "colors": [
-   [
-    "electric yellow",
-    "#f5e02a"
-   ],
-   [
-    "violet",
-    "#6a3fb5"
-   ],
-   [
-    "black",
-    "#141218"
-   ]
-  ],
-  "clothes": "a cropped black jacket with violet lining and yellow lightning-bolt piping, worn open over a bare slim chest and stomach, black fingerless gloves, fitted black pants with yellow lightning stripes down the sides, black boots with yellow laces",
-  "gear": "a crackling copper rod topped with a storm orb",
-  "details": "a lightning-bolt hairpin, a copper ear cuff",
-  "poses": {
-   "splash": "lifted off the ground on a crackling column of lightning, one knee drawn up and the other leg trailing, the rod thrust overhead with lightning forking from the orb, hair standing up, glaring at the viewer with a flustered blush",
-   "idle": "arms crossed with the rod tucked under one, tapping a foot, sparks dancing on his fingertips",
-   "attack": "the rod thrust out to the right at full reach, a long forked lightning bolt bursting far ahead from the orb",
-   "hurt": "knocked back on his heels, arms up, hair frizzed by sparks, blushing furiously, the jacket torn off one shoulder and the pants ripped at the knee",
-   "cheer": "a small fist pump at his hip, chin turned up with a huffy scowl and eyes shut",
-   "work": "athletics: a long flat-out sprinting stride, arms pumping, glaring back over his shoulder at a rival left far behind"
-  },
-  "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
    "build",
    "body",
    "face",
-   "personality",
    "expression",
-   "cheer"
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
-  "name": "Human sun priest",
+  "name": "Human storm-caller",
+  "race": "human",
+  "gender": "man",
+  "skill": "Lightning Magic",
+  "archetype": "Bara",
+  "persona": "Genki",
+  "build": "bara",
+  "furry": false,
+  "body": "a heavily muscled bara build: huge round pecs, broad shoulders, huge arms, a thick solid waist with a hint of a beer belly, heavy thighs",
+  "face": "long wavy honey-blond hair tied in a half-up knot, a short honey-blond beard, ruddy tan skin, bright laughing blue eyes, rosy cheeks",
+  "personality": "cheerful, loud, energetic, festive, calls storms to chill the company's ale",
+  "expression": "a huge beaming grin, cheeks flushed",
+  "colors": [
+   [
+    "storm blue",
+    "#2f4d8a"
+   ],
+   [
+    "copper",
+    "#b8692f"
+   ],
+   [
+    "ale amber",
+    "#e0a43a"
+   ]
+  ],
+  "clothes": "a skintight storm-blue sleeveless wrap top crossed over his huge pecs and traced with copper rune lines, copper arm rings on both huge biceps, a wide copper-buckled belt, skintight storm-blue leggings traced with copper runes, with a visible bulge at the crotch, soft grey boots",
+  "gear": "a copper-banded oak staff and a foaming ale tankard",
+  "details": "a copper rune charm hanging from the tankard handle, frost beading on the tankard",
+  "poses": {
+   "splash": "a wide planted stance on a diagonal, the staff flung out to the side loosing a crackling burst of lightning, the tankard raised high in the other hand, ale sloshing, beaming at the viewer",
+   "idle": "bouncing on his heels, taking a swig from the tankard, the staff tucked under one arm",
+   "attack": "the staff thrust out to the right at full reach in a wide lunge, a short forked bolt of lightning just leaving its tip, the tankard held back",
+   "hurt": "knocked back on one heel, ale splashing, the wrap top burst open and torn away from his huge bare chest, an arm ring knocked loose, one legging ripped at the knee",
+   "cheer": "both arms flung up, staff and tankard high, roaring a toast",
+   "work": "brewing: standing beside a long trestle table with his whole body in view, waving the staff so a little rain cloud chills a row of ale tankards along it, grinning"
+  },
+  "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
+  ]
+ },
+ {
+  "name": "Human temple healer",
   "race": "human",
   "gender": "man",
   "skill": "Holy Magic",
-  "archetype": "Mature silver fox",
-  "persona": "Mature caretaker",
-  "build": "mature broad",
+  "archetype": "Bara",
+  "persona": "Nice guy",
+  "build": "bara",
   "furry": false,
-  "body": "a distinguished mature build: a tall broad man in his forties, a broad chest, strong but not bulky",
-  "face": "short brown hair greying at the temples, a trimmed beard, ruddy skin, warm green eyes with laugh lines, a refined face",
-  "personality": "calm, fatherly, quietly doting, stubborn",
-  "expression": "a warm, fatherly smile",
+  "body": "a heavily muscled bara build: a huge broad chest, massive arms, a thick solid waist, thick powerful thighs",
+  "face": "soft dark-brown curls to the jaw, clean-shaven, deep brown skin, gentle hazel eyes, dimples, a broad kind face",
+  "personality": "gentle, soft-spoken, humble, kind, wins every arm-wrestling bout in camp",
+  "expression": "a soft, kind smile",
   "colors": [
    [
-    "cream",
-    "#ece2c8"
+    "white",
+    "#f4f2ec"
    ],
    [
     "gold",
     "#c9a23a"
    ],
    [
-    "forest green",
-    "#2d5236"
+    "sky blue",
+    "#6aa6d8"
    ]
   ],
-  "clothes": "a tailored cream cassock-coat with gold embroidery, unbuttoned to mid-chest, a forest-green stole draped round his neck, a gold-buckled belt cinching the waist, fitted cream trousers, polished brown boots",
-  "gear": "a gilded holy tome, a gold sun pendant on his chest",
-  "details": "reading glasses tucked in his breast pocket, a gold sun ring",
+  "clothes": "a white-and-gold knee-length cassock buttoned tight from throat to waist and split open from the waist down over tight white trousers with a visible bulge at the crotch, the cloth straining across his huge chest and arms, the sleeves pushed up over thick forearms, gold embroidery down the front, a sky-blue stole, a gold rope belt, white leather boots",
+  "gear": "a gold sun-headed mace and a white kite shield painted with a gold sun",
+  "details": "a gold sun pendant, a white bandage wrapped round one wrist",
   "poses": {
-   "splash": "stepping forward on a diagonal across the panel with one arm raised high and a burst of golden light blooming from his palm, the tome open in the other hand, stole and coat tails sweeping, smiling warmly at the viewer",
-   "idle": "standing calm with the tome tucked under one arm, the other hand resting over the pendant on his chest",
-   "attack": "holding the tome open out to the right at arm's length, a long beam of golden light blasting far ahead from its pages",
-   "hurt": "bracing behind a flickering golden ward, one hand raised, the cassock-coat torn open across the chest and the stole slipping off",
-   "cheer": "a gentle laugh, both arms opened wide as if for a hug",
-   "work": "cooking: ladling soup from a big pot beside him into a row of wooden bowls on a bench, smiling kindly"
+   "splash": "a wide step on a diagonal across the panel, one huge hand raised out to the side releasing a burst of golden holy light, the mace held low in the other, the stole flying, a kind smile at the viewer",
+   "idle": "standing calm, the mace resting on his shoulder, the other hand raised in a gentle blessing",
+   "attack": "one palm thrust out to the right at full reach, a short beam of golden light just leaving his hand, the mace raised behind him",
+   "hurt": "knocked back a step, a forearm raised to shield himself, the cassock buttons burst and the cloth torn open across his huge bare chest, one sleeve ripped away",
+   "cheer": "flexing one huge arm with a bashful laugh",
+   "work": "doctor: helping a limping soldier along with one huge arm round his shoulders, the other hand glowing gold over the soldier's wound, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
-  "name": "Human necromancer",
+  "name": "Human blood prince",
   "race": "human",
   "gender": "man",
   "skill": "Dark Magic",
-  "archetype": "Bishounen",
+  "archetype": "Bara",
   "persona": "Sadistic villain",
-  "build": "slender bishounen",
+  "build": "hulking bara",
   "furry": false,
-  "body": "a bishounen build: slender and tall, a narrow waist, ringed elegant hands",
-  "face": "long loose honey-blond waves, pale grey skin, crimson eyes with long lashes, sharp delicate features, dark lips",
-  "personality": "cruel, elegant, sardonic, enjoys control",
-  "expression": "a cruel, amused thin smile, eyes half-lidded",
+  "body": "a hulking bara build: a massive chest, broad shoulders, huge arms, a thick solid waist, heavy thighs",
+  "face": "long straight raven-black hair to the shoulders, pale skin, cold crimson eyes, a sharp jaw, a thin trimmed goatee",
+  "personality": "cruel, imperious, possessive, shows his affection as cruelty",
+  "expression": "a cruel, amused smirk, eyes half-lidded",
   "colors": [
    [
-    "black",
-    "#121014"
+    "black velvet",
+    "#17121a"
    ],
    [
-    "crimson",
-    "#8e1020"
+    "blood crimson",
+    "#8e0f22"
    ],
    [
-    "tarnished gold",
-    "#9c7f3a"
+    "ermine white",
+    "#f2efe8"
    ]
   ],
-  "clothes": "a long black robe-coat with a crimson lining and tarnished-gold clasps, open from the collar to the navel over a pale lean chest, a crimson sash, tight black trousers, pointed black boots",
-  "gear": "a skull-topped obsidian staff",
-  "details": "tarnished-gold rings on every finger, a crimson-jeweled choker",
+  "clothes": "a skintight black-and-crimson velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open crimson royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
+  "gear": "a silver-bladed ritual dagger",
+  "details": "a silver circlet, a blood-red signet ring",
   "poses": {
-   "splash": "floating off the ground and leaning back, one hand reaching languidly out to the side with dark mist coiling from his fingers, the staff held back, the robe spreading like wings, smiling at the viewer",
-   "idle": "leaning on the staff with one hand, the other trailing dark mist, head tilted",
-   "attack": "a lazy sideways flick of the hand to the right, a long lash of black and crimson energy whipping far out, the staff raised",
-   "hurt": "stumbling back, a hand on the torn robe, the robe ripped from one shoulder, glaring with cold fury",
-   "cheer": "throwing his head back in quiet laughter, arms spread, dark mist rising",
-   "work": "survival: sitting beside a small campfire with a rabbit roasting on a long spit across it, chin resting on his ringed hand, smiling into the flames"
+   "splash": "a slow sweeping step on a diagonal across the panel, one hand flung out to the side conjuring a coiling ribbon of crimson blood magic, the dagger held low in the other, the mantle billowing behind, a cruel smirk at the viewer",
+   "idle": "standing tall with his chin raised, twirling the dagger idly in one hand, the other hand on his hip",
+   "attack": "one arm swept out to the right at full reach, a short lash of crimson blood magic just leaving his fingers like a whip",
+   "hurt": "recoiling a step, eyes flashing with fury, the doublet laces snapped and the velvet torn open across his huge bare chest, the mantle ripped and sliding off one shoulder",
+   "cheer": "a slow mocking clap, laughing with his head tilted back",
+   "work": "negotiation: lounging back in a high-backed chair with one leg crossed over the other and his whole body in view, holding out a sealed contract to a bowing envoy beside him, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -559,13 +624,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Animal Companion",
-  "archetype": "Rugged",
-  "persona": "Stoic protector",
+  "archetype": "Lean",
+  "persona": "Loyal retainer",
   "build": "rugged lean",
   "furry": false,
   "body": "a rugged build: lean-muscular, broad shoulders, sinewy forearms, a claw scar down one forearm",
   "face": "shaggy auburn hair and a shaggy auburn beard, fair weathered skin, intense hooded brown eyes",
-  "personality": "quiet, steady, slow to anger, fiercely loyal",
+  "personality": "quiet, steady, fiercely loyal, still keeps his dead lord's hound",
   "expression": "a steady, watchful look",
   "colors": [
    [
@@ -600,47 +665,57 @@
   "posture": "kneeling"
  },
  {
-  "name": "Human sunshine druid",
+  "name": "Human grove hermit",
   "race": "human",
   "gender": "man",
   "skill": "Nature",
-  "archetype": "Bishounen",
-  "persona": "Sunshine hero",
-  "build": "tall slender bishounen",
+  "archetype": "Bear",
+  "persona": "Innocent sweetheart",
+  "build": "burly bear",
   "furry": false,
-  "body": "a bishounen build: a tall slender adult man, lean and graceful, a lean toned chest, a narrow waist, soil-dusted gentle hands",
-  "face": "long glossy brown hair in a loose braid over one shoulder, olive skin, bright green eyes with long lashes, defined cheekbones, a mature adult jaw with a faint shadow of stubble, a light dusting of freckles",
-  "personality": "earnest, warm-hearted, brave, soft-spoken",
-  "expression": "a bright, earnest smile",
+  "body": "a big bear build: a broad hairy chest, a thick soft-over-hard belly, thick arms and heavy thighs",
+  "face": "long tangled sun-bleached brown hair with leaves in it, a big bushy brown beard, sun-browned skin, bright green eyes, a broad sunny face, a man in his thirties",
+  "personality": "carefree, sweet, trusting, befriends every beast and names the bees",
+  "expression": "a big carefree, sunny smile",
   "colors": [
    [
-    "leaf green",
-    "#4f9a3a"
-   ],
-   [
     "bark brown",
-    "#5c3e26"
+    "#6b4a2b"
    ],
    [
-    "wildflower yellow",
-    "#f2c832"
+    "leaf green",
+    "#5c9a3a"
+   ],
+   [
+    "honey gold",
+    "#e3b53c"
    ]
   ],
-  "clothes": "a leaf-green sleeveless wrap top tied at the waist and open at the chest, a bark-brown belt, fitted brown trousers rolled to the calf, sandals laced up the shins",
-  "gear": "a curved gardening sickle and a seed pouch",
-  "details": "yellow wildflowers woven into his braid, a green vine bracelet",
+  "clothes": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a green vine belt, green vines wrapped round his forearms and calves, barefoot",
+  "gear": "a gnarled oak staff sprouting green leaves",
+  "details": "a few fat bumblebees buzzing round him, a crown of wildflowers",
   "poses": {
-   "splash": "mid-leap with knees tucked, the sickle raised in one hand, the other hand scattering seeds that sprout vines and flowers around him, braid flying, beaming at the viewer",
-   "idle": "standing light on his feet, the sickle held loosely, a little sprout curling up from his open palm",
-   "attack": "a wide sideways sweep of the sickle to the right, a long wave of flowering vines bursting out of the ground far ahead",
-   "hurt": "knocked back behind a raised arm as thorny vines rise to shield him, the wrap top torn half off and the trousers ripped at the thigh",
-   "cheer": "jumping with both arms up in a burst of flower petals",
-   "work": "nature: kneeling to tend a long row of seedlings beside him, patting the soil with gentle hands"
+   "splash": "a big barefoot stride on a diagonal across the panel, the oak staff swept out to the side in a swirl of leaves and bees, the other arm flung wide, a sunny smile at the viewer",
+   "idle": "standing relaxed, the staff in one hand, a bee perched on a fingertip of the other, smiling at it",
+   "attack": "the staff thrust out to the right at full reach in a wide lunge, a short burst of thorny vines just leaving its tip",
+   "hurt": "knocked back a step, the staff raised to block, the flower crown knocked askew, the forearm and calf vines ripped loose and trailing, a few leaves torn from the kilt",
+   "cheer": "laughing with both arms raised, bees and butterflies swirling round him",
+   "work": "nature: kneeling beside a row of straw beehives, gently lifting out a honeycomb with his bare hands, bees crawling over his arms, smiling"
   },
   "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
    "build",
    "body",
-   "face"
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -649,12 +724,12 @@
   "gender": "man",
   "skill": "Athletics",
   "archetype": "Hunk",
-  "persona": "Cocky flirt",
+  "persona": "Golden himbo",
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: tall V-taper, big defined pecs, a tight waist, powerful sprinter's legs",
   "face": "short-cropped black hair, dark skin with a sheen of sweat, bright brown eyes, a square jaw",
-  "personality": "smug, competitive, teasing, show-off",
+  "personality": "sunny, simple, cheerful, kind to all, hauls logs for fun",
   "expression": "a sweaty, confident grin",
   "colors": [
    [
@@ -701,13 +776,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Mining",
-  "archetype": "Soft chubby",
-  "persona": "Mature caretaker",
+  "archetype": "Musclegut",
+  "persona": "Daddy",
   "build": "soft chubby",
   "furry": false,
   "body": "a soft chubby build: big and broad, a round soft belly and a thick soft chest straining a sweat-darkened undershirt, heavy soft arms",
   "face": "a round handsome face smudged with coal, short dark hair, dark stubble, tan skin, kind brown eyes",
-  "personality": "calm, capable, taciturn, quietly doting, soft spot for cats",
+  "personality": "laid-back, easygoing, naps on shift, never loses a man, soft spot for cats",
   "expression": "an easy, warm grin",
   "colors": [
    [
@@ -739,102 +814,125 @@
   ]
  },
  {
-  "name": "Human cleaver chef",
+  "name": "Human army cook",
   "race": "human",
   "gender": "man",
   "skill": "Cooking",
-  "archetype": "Rugged",
-  "persona": "Bad boy scoundrel",
-  "build": "rugged lean",
+  "archetype": "Musclegut",
+  "persona": "Jaded cynic",
+  "build": "musclegut",
   "furry": false,
-  "body": "a rugged build: lean-muscular, veined forearms, a burn scar on one forearm",
-  "face": "shaggy black hair tied back, stubble, tanned skin, hooded dark eyes, a sharp jaw",
-  "personality": "cocky, hot-tempered, loud, secretly soft",
-  "expression": "a hot-tempered scowl cracking into a cocky grin",
+  "body": "a musclegut build: big and broad, a broad hard chest, thick muscled arms, a big round hard belly",
+  "face": "close-cropped grey-flecked black hair, thick black mutton-chop sideburns, pale skin, heavy-lidded deadpan grey eyes, a heavy jaw",
+  "personality": "deadpan, grumpy, jaded, saves the youngest recruit the best cut",
+  "expression": "a flat, deadpan scowl",
   "colors": [
    [
-    "white",
-    "#f4f2ec"
+    "off-white",
+    "#ece6d8"
    ],
    [
-    "red check",
-    "#c22a2a"
+    "slate grey",
+    "#50565e"
    ],
    [
-    "brown",
-    "#6a4528"
+    "brick red",
+    "#a5402d"
    ]
   ],
-  "clothes": "a white chef's jacket unbuttoned to the belly with the sleeves rolled to the elbow, a red-checked neckerchief, a brown leather apron slung low on the hips, fitted dark brown pants with a visible bulge at the crotch, scuffed boots",
-  "gear": "a big cleaver and a heavy iron pan",
-  "details": "a red-checked dish towel over one shoulder, a toothpick in his teeth",
+  "clothes": "a tight off-white double-breasted army cook's coat buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, a brick-red neckerchief, a slate-grey apron tied low, tight slate-grey trousers with a visible bulge at the crotch, heavy black boots",
+  "gear": "a heavy meat cleaver and a long iron ladle",
+  "details": "a company badge sewn on one sleeve, a kitchen towel over his shoulder",
   "poses": {
-   "splash": "charging on a diagonal across the panel, the cleaver raised high in one hand and the iron pan held out like a shield in the other, apron flaring, a cocky grin at the viewer",
-   "idle": "tapping the cleaver against his shoulder, the iron pan hanging from the other hand, weight on one hip",
-   "attack": "a big full-body sideways swing of the iron pan out to the right at full reach, the cleaver cocked back in the other hand",
-   "hurt": "knocked back with the pan held up as a shield, cursing, the chef's jacket ripped open and the apron string snapped",
-   "cheer": "banging the cleaver on the pan and hollering",
-   "work": "cooking: flipping food in a high arc from the iron pan over a long fire grill beside him, flames leaping"
+   "splash": "a heavy stomp on a diagonal across the panel, the cleaver swung back high in one hand, the ladle pointed out to the side in the other, the apron flapping, a deadpan stare at the viewer",
+   "idle": "standing with his belly forward and arms crossed, the cleaver in one hand, unimpressed",
+   "attack": "a big sideways cleaver chop to the right at full reach, his heavy body turned into it",
+   "hurt": "staggered back, the ladle raised to block, the coat's buttons burst and the coat torn open over his broad bare chest and belly, the apron string snapped",
+   "cheer": "a tiny grudging nod, raising the ladle a few inches",
+   "work": "cooking: ladling the best cut of meat from a huge cauldron over a fire beside him into a bowl held out by a recruit, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "splash"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
-  "name": "Human tinkerer",
+  "name": "Human artificer",
   "race": "human",
   "gender": "man",
   "skill": "Crafting",
-  "archetype": "Rugged",
-  "persona": "Bad boy scoundrel",
-  "build": "wiry rugged",
+  "archetype": "Musclegut",
+  "persona": "Genius scientist",
+  "build": "musclegut",
   "furry": false,
-  "body": "a rugged build: wiry-muscular, veined forearms, grease smudges on his arms and chest",
-  "face": "curly brown hair, light skin, short stubble, a scarred lip, hooded hazel eyes behind round brass spectacles",
-  "personality": "cocky, sharp-tongued, reckless, puzzle-loving",
-  "expression": "a sharp-tongued, lopsided smirk",
+  "body": "a musclegut build: broad and stocky, a thick chest, big muscled arms, a solid round belly",
+  "face": "short spiky bright-red hair, red stubble, freckled pale skin, sharp blue eyes, a strong jaw",
+  "personality": "cocky, brilliant, restless, builds siege toys for fun",
+  "expression": "a cocky, lopsided grin",
   "colors": [
    [
-    "tan leather",
-    "#b08458"
-   ],
-   [
-    "olive",
-    "#6b6e34"
+    "canvas tan",
+    "#b89b6e"
    ],
    [
     "brass",
     "#b5913f"
+   ],
+   [
+    "teal",
+    "#2c7a7b"
    ]
   ],
-  "clothes": "a sleeveless olive work shirt unbuttoned over a grease-smudged chest, fingerless tan leather gloves, tight tan leather work pants with a visible bulge at the crotch, brass-buckled knee boots",
-  "gear": "a toolbelt with a hammer and chisels",
-  "details": "a pencil behind one ear, a brass gear on a chain round his neck",
+  "clothes": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots",
+  "gear": "a hand-cranked brass repeating crossbow of his own invention, a heavy brass-headed engineer's hammer on his belt",
+  "details": "a little wooden model catapult hooked on his belt, a stick of charcoal behind one ear",
   "poses": {
-   "splash": "lunging sideways out of a low crouch, swinging the hammer up across his body, chisels clinking in the belt, spectacles glinting over a smirk at the viewer",
-   "idle": "spinning the hammer in one hand, the other thumb hooked in the toolbelt",
-   "attack": "a wild one-handed sideways hammer swing to the right, his arm at full reach, a thrown chisel flying far ahead of it",
-   "hurt": "thrown back clutching his spectacles, tools spilling from the belt, the shirt torn open and the pants ripped at the knee",
-   "cheer": "tossing the hammer up and catching it, smug",
-   "work": "crafting: leaning over a long workbench beside him, squinting at a tiny gear held in tweezers, spectacles pulled down his nose, tools strewn along the bench"
+   "splash": "a wide step on a diagonal across the panel, the brass repeating crossbow aimed out to the side in both hands, one hand on its crank, tools swinging at his belt, a cocky grin at the viewer",
+   "idle": "tossing a brass gear up and catching it, the brass repeating crossbow resting on his shoulder",
+   "attack": "firing the brass repeating crossbow to the right at full reach, cranking it with the other hand, a short bolt just leaving it, his stocky body braced behind it",
+   "hurt": "knocked back a step, the crossbow raised to block, the tunic torn open down the front over his thick bare chest and belly, a harness strap snapped, tools spilling",
+   "cheer": "a fist pumped high, the brass crossbow raised in the other hand, crowing in triumph",
+   "work": "crafting: hammering a peg into a small wooden catapult on a workbench beside him with his brass hammer, his whole body in view, legs included"
   },
   "changed": [
-   "splash"
-  ],
-  "posture": "crouching"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
+  ]
  },
  {
   "name": "Human couturier",
   "race": "human",
   "gender": "man",
   "skill": "Tailoring",
-  "archetype": "Bishounen",
-  "persona": "Arrogant noble",
+  "archetype": "Slender",
+  "persona": "Strict perfectionist",
   "build": "slender bishounen",
   "furry": false,
   "body": "a bishounen build: slender with long legs, a narrow waist, elegant long-fingered hands",
   "face": "glossy dark hair with a silver streak and side bangs, light brown skin, grey eyes with long lashes, fine features",
-  "personality": "fastidious, proud, catty, demands worship",
+  "personality": "fastidious, abrasive, exacting, insults your seams, then mends every cloak overnight",
   "expression": "a catty, appraising look down his nose",
   "colors": [
    [
@@ -871,13 +969,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Survival",
-  "archetype": "Rugged",
-  "persona": "Stoic protector",
+  "archetype": "Hunk",
+  "persona": "Bishop cynic",
   "build": "rugged lean",
   "furry": false,
   "body": "a rugged build: lean-muscular and scarred, broad shoulders, veined forearms",
   "face": "shaggy dark blond hair, a dark blond beard, weathered tan skin, wary hooded grey eyes, a scarred brow",
-  "personality": "terse, wary, steady, fiercely loyal",
+  "personality": "terse, wary, bitter, trusts no one after a hard childhood",
   "expression": "a terse, wary squint",
   "colors": [
    [
@@ -912,22 +1010,22 @@
   "posture": "crouching"
  },
  {
-  "name": "Human bard",
+  "name": "Human troupe master",
   "race": "human",
   "gender": "man",
   "skill": "Performance",
-  "archetype": "Bishounen",
-  "persona": "Cocky flirt",
-  "build": "slender dancer",
+  "archetype": "Bear",
+  "persona": "Showman",
+  "build": "burly bear",
   "furry": false,
-  "body": "a bishounen build: a slender dancer's frame, a narrow waist, graceful hands",
-  "face": "glossy wavy black hair, bronze skin, honey-brown eyes with long lashes, fine features",
-  "personality": "smug, flirty, dramatic, shameless charmer",
-  "expression": "a flirty wink and a smug smile",
+  "body": "a big bear build: a broad barrel chest, a thick round belly, thick hairy arms, heavy thighs",
+  "face": "a big waxed handlebar moustache and a thick salt-and-pepper beard, ruddy olive skin, twinkling dark eyes, a broad jolly face",
+  "personality": "boisterous, booming, larger than life, sells tickets to the company's battles",
+  "expression": "a huge booming grin, eyes twinkling",
   "colors": [
    [
-    "magenta",
-    "#c4237a"
+    "scarlet",
+    "#c0202f"
    ],
    [
     "gold",
@@ -935,23 +1033,34 @@
    ],
    [
     "black",
-    "#151317"
+    "#18161a"
    ]
   ],
-  "clothes": "a cropped black bolero jacket with gold embroidery and nothing beneath it, a magenta silk sash at the hips, tight black trousers with a visible bulge at the crotch, gold-heeled ankle boots",
-  "gear": "a gold-inlaid lute",
-  "details": "gold hoop earrings, a magenta feather in his hair",
+  "clothes": "a wide-brimmed scarlet cavalier hat with a big gold plume, a scarlet ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots",
+  "gear": "a long ringmaster's whip",
+  "details": "a roll of paper tickets on his belt, a gold hoop earring",
   "poses": {
-   "splash": "a dancer's spin with one leg kicked high, the lute swung out to one side, the sash flying, leaning back and winking at the viewer",
-   "idle": "the lute slung low on his hip, strumming idly, hip cocked",
-   "attack": "a ringing strum of the lute, a long wave of glowing music notes blasting far out to the right, one leg lifted dramatically",
-   "hurt": "staggering back with the lute held protectively to his chest, pouting, the bolero torn off one shoulder and the trousers ripped at the thigh",
-   "cheer": "blowing kisses with both hands, the lute on his back",
-   "work": "performance: playing the lute mid-song with one boot up on a barrel beside him, leaning out toward the crowd, winking"
+   "splash": "a grand showman's lunge on a diagonal across the panel, the whip cracking out to the side in a long curl, the plumed hat swept off in the other hand, tails flaring, a booming grin at the viewer",
+   "idle": "rocking on his heels, thumbs hooked in his waistcoat, the whip coiled at his hip",
+   "attack": "a long whip crack to the right at full reach, his heavy body twisting into it",
+   "hurt": "knocked back a step, the hat flying, the tailcoat split at the seams and torn off one shoulder, the waistcoat ripped open across his hairy bare chest",
+   "cheer": "arms flung wide, the hat raised high, bellowing to an unseen crowd",
+   "work": "performance: hawking tickets, one arm flung wide in a showman's gesture, holding out a fan of tickets to a passer-by beside him, every other person in it a plain dark silhouette"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -959,13 +1068,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Negotiation",
-  "archetype": "Mature silver fox",
-  "persona": "Sadistic villain",
+  "archetype": "Mature",
+  "persona": "Smiling schemer",
   "build": "mature broad",
   "furry": false,
   "body": "a distinguished mature build: a tall broad man in his forties, strong under a tailored long coat",
   "face": "oiled black hair silver at the temples, a neat beard, brown skin, cold dark eyes with laugh lines, a refined face",
-  "personality": "smooth, cruel, calculating, enjoys control",
+  "personality": "smooth, smiling, calculating, breaks fingers but forgives every widow's debt",
   "expression": "a smooth, predatory smile that never reaches his eyes",
   "colors": [
    [
@@ -1002,13 +1111,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Leadership",
-  "archetype": "Mature silver fox",
-  "persona": "Arrogant noble",
+  "archetype": "Mature",
+  "persona": "Daddy",
   "build": "mature broad",
   "furry": false,
   "body": "a distinguished mature build: a tall broad man in his late forties, strong but not bulky in a tailored officer's coat",
   "face": "grey-streaked short brown hair, tanned skin, piercing steel-grey eyes, a battle-scarred refined face, a strong jaw",
-  "personality": "commanding, proud, imperious, weary",
+  "personality": "jovial, commanding, roars the charge, pays the wounded's wages",
   "expression": "a commanding, imperious look",
   "colors": [
    [
@@ -1040,17 +1149,17 @@
   ]
  },
  {
-  "name": "Human chain enforcer",
+  "name": "Human chain bruiser",
   "race": "human",
   "gender": "man",
   "skill": "Intimidation",
   "archetype": "Hunk",
-  "persona": "Mature caretaker",
+  "persona": "Gentle giant",
   "build": "towering hunk",
   "furry": false,
   "body": "a hunk build: a towering V-taper, big tattooed pecs and arms, veined forearms",
   "face": "a shaved head, pale skin, tattoos up his neck, calm grey eyes, a square jaw",
-  "personality": "calm, quiet, capable, quietly doting, loves flowers",
+  "personality": "calm, quiet, gentle, tends a rose garden between beatings",
   "expression": "a calm, quiet stare",
   "colors": [
    [
@@ -1083,46 +1192,57 @@
   ]
  },
  {
-  "name": "Human archivist",
+  "name": "Human giant archivist",
   "race": "human",
   "gender": "man",
   "skill": "Lore",
-  "archetype": "Mature silver fox",
-  "persona": "Arrogant noble",
-  "build": "mature slim",
+  "archetype": "Bara",
+  "persona": "Gentle giant",
+  "build": "towering bara",
   "furry": false,
-  "body": "a distinguished mature build: a tall man around forty, strong but slim under a tailored scholar's coat",
-  "face": "long dark brown hair tied back, grey at the temples, pale skin, round glasses over sharp dark eyes, a refined face with laugh lines",
-  "personality": "proud, imperious, brilliant, condescending",
-  "expression": "a condescending raised eyebrow and a thin smile",
+  "body": "a towering bara build: huge pecs, massive arms, a thick solid waist, thick powerful thighs",
+  "face": "a shaggy mop of light-brown hair falling over round wire spectacles, a short light-brown beard, fair skin, soft grey eyes, a broad gentle face",
+  "personality": "shy, gentle, bookish, blushes when asked to read aloud",
+  "expression": "a bashful look with a faint blush",
   "colors": [
    [
-    "navy",
-    "#1f2d55"
+    "ink navy",
+    "#1f2a44"
    ],
    [
     "parchment",
-    "#e8dcbc"
+    "#e8dcc0"
    ],
    [
-    "ink black",
-    "#121216"
+    "walnut brown",
+    "#5a3d28"
    ]
   ],
-  "clothes": "a tailored navy scholar's coat with parchment lining, open over a parchment-colored shirt unbuttoned halfway down his chest, a loose black silk cravat, fitted ink-black trousers with a visible bulge at the crotch, polished black boots",
-  "gear": "a stack of tomes and a quill",
-  "details": "ink stains on his fingers, a quill tucked behind one ear",
+  "clothes": "a fitted ink-stained navy waistcoat buttoned tight over his huge chest, a parchment-cream shirt laced to the throat with the sleeves straining over his huge arms, tight walnut-brown breeches with a visible bulge at the crotch, soft brown boots",
+  "gear": "a huge iron-bound tome on a chain",
+  "details": "a quill tucked behind one ear, ink stains on his fingers",
   "poses": {
-   "splash": "a sidestep on a diagonal through a gust of glowing runes, weight on the back leg, one tome open on his raised palm with letters swirling out of it, the other hand adjusting his glasses, coat tails swept back, a condescending look at the viewer",
-   "idle": "reading an open tome held in one hand, not bothering to look up",
-   "attack": "snapping a tome shut toward the right, a long stream of glowing runes striking far out ahead",
-   "hurt": "knocked back with pages flying, glasses askew, affronted, the coat torn off one shoulder and the shirt ripped open",
-   "cheer": "a smug finger snap, tomes under one arm, as if he predicted it all",
-   "work": "lore: studying an old map spread across a long table through a magnifying lens, frowning"
+   "splash": "a big sideways stride across the panel, swinging the chained tome out wide at his side, the other hand flung out to the side, a quill between his fingers, the waistcoat straining, a bashful look at the viewer",
+   "idle": "standing a little hunched, reading the open tome held close in both huge hands",
+   "attack": "a huge sideways swing of the chained tome to the right at full reach, his heavy body turning into it",
+   "hurt": "knocked back a step, the tome clutched in one hand, spectacles askew, the waistcoat buttons burst and the shirt torn open across his huge bare chest, one sleeve split along the arm",
+   "cheer": "holding the tome up over his head with a bashful, beaming smile",
+   "work": "lore: sitting on a low stool with his whole body in view, reading aloud with a deep blush, a long scroll unrolled across the ground beside him"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -1131,12 +1251,12 @@
   "gender": "man",
   "skill": "Smithing",
   "archetype": "Hunk",
-  "persona": "Tsundere",
+  "persona": "Craftsman",
   "build": "V-taper hunk",
   "furry": false,
   "body": "a hunk build: tall V-taper, sweat-sheened big pecs, thick arms",
   "face": "short-cropped black hair, soot-dark brown skin, fiery brown eyes, a square jaw, a soot smudge on one cheek",
-  "personality": "prickly, hot-tempered, honest, cares secretly",
+  "personality": "proud, prickly, exacting, scowls at any praise",
   "expression": "a grumpy scowl with a faint blush",
   "colors": [
    [
@@ -1168,89 +1288,111 @@
   ]
  },
  {
-  "name": "Human assassin",
+  "name": "Human gentleman thief",
   "race": "human",
   "gender": "man",
   "skill": "Roguery",
-  "archetype": "Bishounen",
-  "persona": "Sadistic villain",
-  "build": "lithe bishounen",
+  "archetype": "Hunk",
+  "persona": "Gentleman",
+  "build": "V-taper hunk",
   "furry": false,
-  "body": "a bishounen build: lithe and slender, a narrow waist, nimble elegant hands",
-  "face": "glossy tousled dark hair with side bangs, light olive skin, narrow green eyes with long lashes, fine features",
-  "personality": "sly, cruel, elegant, enjoys control",
-  "expression": "a sly, cruel smile, eyes narrowed",
+  "body": "a hunk build: tall V-taper, broad shoulders, big defined pecs, a narrow waist, long legs",
+  "face": "neatly swept silver-grey hair, a thin dark moustache, light olive skin, mischievous amber eyes, a handsome angular face",
+  "personality": "suave, courteous, playful, steals purses but returns the love letters",
+  "expression": "a suave, knowing half-smile",
   "colors": [
    [
     "black",
-    "#121014"
+    "#141416"
    ],
    [
-    "smoke grey",
-    "#6c6b70"
+    "deep violet",
+    "#3c2a5c"
    ],
    [
-    "deep green",
-    "#1f4a36"
+    "silver",
+    "#c0c6d0"
    ]
   ],
-  "clothes": "a fitted black hooded shortcoat with deep-green lining, the hood down, worn open over a bare lean chest crossed with black straps, smoke-grey fitted trousers with a visible bulge at the crotch, soft black boots, black fingerless gloves",
-  "gear": "lockpicks and a poison-dark dagger dripping green",
-  "details": "a green-jeweled earring, a black choker",
+  "clothes": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short deep-violet cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
+  "gear": "a silver-hilted dagger and a roll of lockpicks",
+  "details": "a black silk mask pushed up on his forehead, a ribbon-tied bundle of love letters at his belt",
   "poses": {
-   "splash": "dropping into a low crouch on a diagonal, the poison dagger held reverse-grip beside his smiling face, coat tails flaring",
-   "idle": "a languid slouch, twirling the dagger between his fingers",
-   "attack": "a lightning-fast lunging stab to the right, low and reverse-grip, his body stretched out long behind the blade",
-   "hurt": "twisting away from the blow, hissing through bared teeth, the coat torn open and one sleeve ripped off",
-   "cheer": "tossing the dagger and catching it, a soft cruel giggle behind his hand",
-   "work": "roguery: crouched picking the lock of a big iron-bound chest beside him, head tilted to listen"
+   "splash": "a light sideways leap across the panel, the cape flaring, the dagger flicked out to one side, the other hand tipping two fingers to his brow in a salute, a knowing smile at the viewer",
+   "idle": "leaning on one hip, twirling a lockpick between his fingers, the dagger loose in the other hand",
+   "attack": "a long low darting lunge to the right, the dagger at full reach, the cape streaming behind",
+   "hurt": "twisting away from the blow, one arm raised, the leathers slashed open across his bare chest, the cape ripped and one pant leg torn at the thigh",
+   "cheer": "a gallant bow, holding up a ribbon-tied letter between two fingers with a wink",
+   "work": "roguery: kneeling at a big iron-bound chest beside him, picking its lock with his ear pressed close to it, smiling"
   },
   "changed": [
-   "splash"
-  ],
-  "posture": "crouching"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
+  ]
  },
  {
-  "name": "Human horse wrangler",
+  "name": "Human stable hand",
   "race": "human",
   "gender": "man",
   "skill": "Animal Handling",
-  "archetype": "Rugged",
-  "persona": "Mature caretaker",
-  "build": "rugged lean",
+  "archetype": "Bara",
+  "persona": "Earnest rookie",
+  "build": "bara",
   "furry": false,
-  "body": "a rugged build: lean-muscular, sinewy veined forearms, a rope-burn scar on one hand",
-  "face": "straw-blond hair, straw-blond stubble, freckled tan skin, warm blue eyes, a strong jaw",
-  "personality": "calm, capable, soft-hearted, quietly doting",
-  "expression": "a calm, soft smile",
+  "body": "a big bara build: huge pecs, broad shoulders, thick arms, a thick solid waist, huge thighs",
+  "face": "short tousled straw-blond hair, light stubble, sun-tanned skin, bright blue eyes, a broad open face, a man in his mid-twenties",
+  "personality": "eager, earnest, hardworking, dreams of knighthood",
+  "expression": "a big eager grin",
   "colors": [
    [
-    "denim blue",
-    "#3a5a8a"
+    "buckskin tan",
+    "#c49a6c"
    ],
    [
-    "brown",
-    "#6a4528"
+    "saddle brown",
+    "#6e4426"
    ],
    [
     "barn red",
-    "#a8322a"
+    "#9a2f24"
    ]
   ],
-  "clothes": "a barn-red shirt with the sleeves rolled up, unbuttoned to the belly, a brown leather vest, tight faded denim-blue pants with a visible bulge at the crotch, a brown leather belt with a big buckle, worn brown boots",
-  "gear": "a coiled lasso and a feed bucket",
-  "details": "a stalk of straw in his teeth, a red bandana in his back pocket",
+  "clothes": "a skintight buckskin riding suit laced at the chest and hugging his huge pecs and thighs, boiled-leather plates at the shoulders and thighs, a barn-red sash, the suit skintight down the legs with a visible bulge at the crotch, tall saddle-brown riding boots",
+  "gear": "a coiled rope halter and a battered wooden practice sword",
+  "details": "a bit of straw in his hair, an old dented knight's spur tied to his sash",
   "poses": {
-   "splash": "spinning the lasso in a wide loop overhead, body twisted mid-throw, one boot forward, shirt flapping open, smiling at the viewer",
-   "idle": "the lasso coiled over one shoulder, thumbs hooked in his belt, weight on one hip",
-   "attack": "throwing the lasso far to the right, the loop flying out wide, his arm fully extended",
-   "hurt": "yanked off balance onto one knee, the lasso tangled, the shirt ripped open and the vest torn",
-   "cheer": "swinging the coiled lasso overhead with a whoop",
-   "work": "animal handling: holding out an apple on his flat palm to a horse standing beside him"
+   "splash": "a big lunging stride on a diagonal across the panel, the wooden practice sword thrust out to the side like a knight's blade, a coiled rope halter swinging from the other hand, the sash flying, an eager grin at the viewer",
+   "idle": "standing in a stiff knightly pose, the practice sword held up before him, trying to look noble",
+   "attack": "a long eager lunge to the right, the wooden practice sword thrust out at full reach in both hands like a knight's blade, his big body driving into it",
+   "hurt": "knocked back onto one heel, arms raised, the chest laces burst and the buckskin torn open across his huge bare chest, a shoulder plate knocked loose",
+   "cheer": "whooping and punching the air with the practice sword",
+   "work": "animal handling: holding a big horse by the bridle beside him, brushing down its neck with long strokes, talking to it"
   },
   "changed": [
-   "attack",
-   "work"
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  },
  {
@@ -1258,13 +1400,13 @@
   "race": "human",
   "gender": "man",
   "skill": "Doctor",
-  "archetype": "Mature silver fox",
-  "persona": "Mature caretaker",
+  "archetype": "Mature",
+  "persona": "Daddy",
   "build": "mature tall",
   "furry": false,
   "body": "a distinguished mature build: a tall man in his forties, strong under a tailored coat, strong gentle hands",
   "face": "neat dark hair greying at the temples, warm brown skin, kind dark eyes with laugh lines, a refined face, light stubble",
-  "personality": "calm, caring, capable, quietly doting",
+  "personality": "calm, caring, a worrywart who fusses over every scratch",
   "expression": "a calm, reassuring smile",
   "colors": [
    [
@@ -1297,50 +1439,111 @@
   ]
  },
  {
-  "name": "Human mad alchemist",
+  "name": "Human reckless alchemist",
   "race": "human",
   "gender": "man",
   "skill": "Alchemy",
-  "archetype": "Bishounen",
-  "persona": "Sadistic villain",
-  "build": "slender bishounen",
+  "archetype": "Musclegut",
+  "persona": "Genius scientist",
+  "build": "musclegut",
   "furry": false,
-  "body": "a bishounen build: a tall slender adult man, a lean toned chest, a narrow waist, elegant stained fingers",
-  "face": "long glossy white hair, goggles pushed up on his forehead, pale skin, bright toxic-green eyes with long lashes, sharp cheekbones, a defined adult jaw",
-  "personality": "eccentric, cackling, cruel, brilliant",
-  "expression": "a manic, cackling grin",
+  "body": "a musclegut build: a broad thick chest, big muscled arms, a big round hard belly",
+  "face": "wild frizzy black hair with a singed white streak, a scruffy black beard, warm brown skin, wide bright amber eyes, brass goggles pushed up on his forehead",
+  "personality": "reckless, brilliant, cheerful, tests every brew on himself first",
+  "expression": "a wild, gleeful grin",
   "colors": [
    [
-    "mustard",
-    "#c9a22a"
+    "potion green",
+    "#4fd16a"
    ],
    [
-    "brown",
-    "#6a4528"
+    "vial purple",
+    "#8a3fbf"
    ],
    [
-    "toxic green",
-    "#6af03a"
+    "leather brown",
+    "#6b4428"
    ]
   ],
-  "clothes": "a mustard lab coat slipping off his shoulders over a bare lean chest crossed by brown leather straps lined with vials, tight brown leather pants, tall buckled brown boots, long brown gloves",
-  "gear": "bubbling poison vials and a mortar and pestle",
-  "details": "green stains on his fingertips, a glowing green vial pendant",
+  "clothes": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots",
+  "gear": "glowing potion flasks and a smoking brass flask",
+  "details": "soot smudges on his face and chest, faintly glowing green fingertips",
   "poses": {
-   "splash": "leaning back laughing and flinging an arc of bubbling vials out across the panel, lab coat flaring, goggles glinting",
-   "idle": "swirling a bubbling vial up to his eye, head tilted, cackling softly",
-   "attack": "lobbing a fizzing green vial far to the right in a high arc, his arm fully extended, a toxic cloud bursting where it lands",
-   "hurt": "reeling back coughing in a puff of his own smoke, vials cracking, the lab coat torn and a pant leg ripped",
-   "cheer": "a gleeful spin with a vial held high, cackling",
-   "work": "alchemy: leaning in delighted over a long bench of bubbling flasks beside him as one vial fizzes over in his hand"
+   "splash": "a big sideways wind-up across the panel, one arm drawn back to hurl a glowing green flask, the other hand out ahead, vials swinging on his harness, a gleeful grin at the viewer",
+   "idle": "swirling a smoking flask in one hand and sniffing it, the other hand on his belly",
+   "attack": "a sidearm throw to the right at full reach, a short puff of green smoke just leaving his hand with the flask",
+   "hurt": "blown back a step in a puff of smoke, coughing, a harness strap snapped and the vials swinging loose, one breeches leg ripped at the thigh, a glove torn",
+   "cheer": "gulping down a bubbling flask in one go, one fist raised",
+   "work": "alchemy: standing at a long workbench beside him, his whole body in view, legs included, pouring a smoking flask into a bubbling glass alembic"
   },
   "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
    "body",
    "face",
-   "personality",
    "expression",
+   "colors",
    "clothes",
-   "idle"
+   "gear",
+   "details",
+   "poses"
+  ]
+ },
+ {
+  "name": "Human berserker",
+  "race": "human",
+  "gender": "man",
+  "skill": "Berserk",
+  "archetype": "Bara",
+  "persona": "Wild barbarian",
+  "build": "massive bara",
+  "furry": false,
+  "body": "a massive bara build: huge bare pecs, broad shoulders, huge arms, a thick solid waist, tree-trunk thighs",
+  "face": "a long wild dark-brown mane, a braided dark-brown beard with iron rings, tanned skin, white war-paint stripes across his face, wild grey eyes",
+  "personality": "wild, battle-crazed, laughs as he bleeds, then carries the wounded",
+  "expression": "a wild, laughing battle grin, eyes blazing",
+  "colors": [
+   [
+    "wolf grey fur",
+    "#7d7872"
+   ],
+   [
+    "war-paint white",
+    "#f0ede6"
+   ],
+   [
+    "dark leather",
+    "#3b2a1e"
+   ]
+  ],
+  "clothes": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
+  "gear": "a huge double-bladed greataxe",
+  "details": "a necklace of wolf teeth, a leather band round one huge bicep",
+  "poses": {
+   "splash": "planted wide on a diagonal mid-swing, the greataxe raised high on a diagonal over one shoulder in both hands for an overhead chop, torso twisted, mane flying, a wild laugh at the viewer",
+   "idle": "standing wide, the greataxe head grounded before him and both hands stacked on the haft, chest heaving, grinning",
+   "attack": "a huge overhead two-handed greataxe chop down and out to the right, his weight dropping into a wide stance",
+   "hurt": "rocked back but still planted wide, howling with laughter, the greataxe haft gripped low across his thighs, the leather bicep band snapped, the shorts ripped up one thigh under the loincloth, the wolf-tooth necklace burst apart",
+   "cheer": "both arms thrown up, the greataxe held overhead crosswise in both hands, roaring",
+   "work": "hauling, after the battle: striding to the right with a wounded comrade slung over one shoulder and the greataxe in the other hand, every other person in it a plain dark silhouette"
+  },
+  "changed": [
+   "name",
+   "archetype",
+   "persona",
+   "personality",
+   "build",
+   "body",
+   "face",
+   "expression",
+   "colors",
+   "clothes",
+   "gear",
+   "details",
+   "poses"
   ]
  }
 ]

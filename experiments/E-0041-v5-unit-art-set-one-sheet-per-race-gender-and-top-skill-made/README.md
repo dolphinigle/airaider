@@ -205,3 +205,13 @@ Optional. The follow-up it suggests.
   - The spec writers name the burst or rip for each outfit.
   - The spec rewrite restarted again from the v1 specs with this rule.
   - Kept sheets keep their old hurt sprites.
+- **Spec rewrite result (`wf_6871cc45-ef9`, 165 Opus agents, 2.3 h):**
+  - All 12 tables pass `spec-check.mjs`.
+  - Critics kept finding 2–7 small issues a round (modern props such as a pencil or a flat-top haircut, contradictory clothing lines, repeated poses), and revisers fixed them. Only orc women and wolfkin women reached a clean critic pass. The last round's fixes were code-checked only. The image check is the final judge. The full history is in `raw/spec-rewrite-v2.json`.
+  - Agent edits Claude kept:
+    - `units.mjs` renders the persona "bishop cynic" as "bad-boy cynic", and "lecher" as "charming flirt", so the model doesn't draw a churchman;
+    - the men's hurt line tears straps, wraps and belts on men who are already bare-chested.
+  - Agent edits Claude reverted:
+    - a loosened keep check in `spec-check.mjs`;
+    - look changes on two kept sheets (the catkin-woman Single Weapon nodachi relabeled as a katana, and the dragonkin-man Unarmed hurt pose). Kept sheets keep their v1 spec.
+  - **Generation:** the 174 old regen sheets were moved to `raw/set-v1/`, and `set.mjs` is making the 186 at low quality (log: `raw/set-run-v2.log`).
