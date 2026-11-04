@@ -321,3 +321,8 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .tbl tr.sk-battle td { background: var(--warn-soft); }
 .tbl tr.sk-battle td:first-child { box-shadow: inset 4px 0 0 var(--blood); font-weight: 600; }
 .sk-key.sk-battle { background: var(--warn-soft); box-shadow: inset 4px 0 0 var(--blood); font-weight: 600; color: var(--ink); }
+
+/* D-0353: the Prestige total opens its sources without changing top-bar contrast. */
+.prestige-stat { border: 0; padding: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.prestige-stat:disabled { cursor: default; }
+.prestige-stat:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }

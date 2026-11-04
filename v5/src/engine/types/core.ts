@@ -12,12 +12,12 @@ import type { AiState, TextCommand } from './text';
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
 /**
- * The 15 screens of D-0320 (Dormitory and Captive Quarters counted apart here, so 16 names).
+ * The D-0320 screens plus the Prestige sources menu (D-0353).
  * Weekly path: board → base (End week) → run → reward → report → board. The rest open from the base.
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige';
 /** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 

@@ -359,4 +359,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0350](D-0350-show-expected-home-results-before-ending-the-week.md) | Show expected home results before ending the week | superseded → D-0351 | designer | 2026-11-04 |
 | [D-0351](D-0351-show-the-weekly-forecast-in-stock-instead-of-base.md) | Show the weekly forecast in Stock instead of Base | accepted | designer | 2026-11-04 |
 | [D-0352](D-0352-farm-and-inn-require-research-before-construction.md) | Farm and Inn require research before construction | accepted | designer | 2026-11-04 |
+| [D-0353](D-0353-show-a-dedicated-prestige-sources-menu.md) | Show a dedicated Prestige sources menu | accepted | designer | 2026-11-04 |
 <!-- index:end -->

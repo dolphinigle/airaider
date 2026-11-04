@@ -23,6 +23,7 @@ import { Needs } from './screens/Needs';
 import { Stock } from './screens/Stock';
 import { Market } from './screens/Market';
 import { Research } from './screens/Research';
+import { Prestige } from './screens/Prestige';
 import type { ScreenProps } from './screens/props';
 
 export const SAVE = 'airaider.v5.save';
@@ -36,7 +37,7 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: BaseGrid, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige,
 };
 
 const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen']);
@@ -89,6 +90,7 @@ export function App() {
   if (!game) return <StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
 
   const cs = choices(game);
+  const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
   const props: ScreenProps = { s: game, cs, send, act, prefs, setPrefs, aiOn: ai.mode !== 'off' };
   const showRun = game.phase === 'run' || runHold;
   const View = SCREENS[game.screen.name];
@@ -96,7 +98,7 @@ export function App() {
   else if (!runBar.current) runBar.current = game;
   return (
     <div className="app">
-      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} />
+      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
       <main className="stagewrap">
         {showRun
           ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />

@@ -8,7 +8,13 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): Farm/Inn research gates shipped; designer playtesting
+## Current task (2026-11-04): Prestige sources menu shipped; designer playtesting
+
+**D-0353 / E-0069 complete:** click Prestige in the top bar during planning or Base’s Prestige button for a dedicated source menu. It shows held, in use and free, then current/expected contributions from standing buildings, enabled upgrades, placed relics and contributing Prestige buildings. Current sources match the stored last-recount snapshot; expected sources use the shared home-week forecast. Timing and rounding are explained. CLI: `show prestige` / `[prestige]`; Back returns to board or base. No economic rules changed.
+
+**Verification:** 21 engine/preview tests pass, including navigation from board/base and a pure source breakdown matching resolved held Prestige. Actual offline CLI works before Library and after assigning a Scribe, with expected 32 matching resolution (buildings 12 + Library 20; current held still 9). GUI verifies top-bar and Base entry, exact source rows/totals, Back and 390px fit; mobile inspected; no runtime errors. Typecheck/build pass. Build notes the existing monolithic bundle has crossed Vite’s 500 kB warning threshold (successful build); no unrelated bundling refactor. AI off, designer ports untouched, agent 5199 stopped.
+
+**Next:** designer keeps playtesting and brings feedback. No implementation or approval pending; full balance round 11 stays backlog.
 
 **D-0352 / E-0068 complete:** Farm and Inn no longer start researched. Build Library → research either at its ordinary Prestige cost → build it. Starting built rooms remain Dormitory, Work Yard and War Room. Library stays unlocked/recommended, building Inn still includes its T1 Recruiter slot, and ticket recruitment remains Inn-independent. The cancelled zero-wood/one-wood-Library idea was never implemented: starting wood remains 6 and Library price is unchanged.
 

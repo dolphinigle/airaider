@@ -104,6 +104,7 @@ Rules:
 - **Weekly home previews stay accurate by using the resolution hooks on a copy.** Production, recipe/toggle/need usage, wages and held Prestige match the actual CLI week; worker removal updates both UIs without mutating the save or RNG. (E-0066)
 - **Stock forecasts belong in its existing per-week columns.** Replacing historical Made / wk and Used / wk with current projections, alongside net/after, avoids a duplicate Base panel; actual CLI and browser verify the distinction with stale-flow sentinels. (E-0067)
 - **New research gates need the auto-player to value their former free services.** Farm/Inn require Library research in both UIs; prioritizing Inn research restores hires in the 30-week growth check, and save migration preserves built or paid progress. (E-0068)
+- **Prestige source menus must separate the held snapshot from this week’s forecast.** Current buildings 9 versus expected buildings 12 plus Library 20 explain why held stays 9 until recount; actual CLI resolution matches expected 32, with shared GUI/CLI rows. (E-0069)
 
 ## Doesn't work
 

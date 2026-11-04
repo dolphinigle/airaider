@@ -18,7 +18,7 @@ import { clone, err } from '../util';
 export interface WeekPreview {
   wages: number;
   gold: { before: number; after: number; change: number };
-  prestige: { before: number; held: number; change: number; inUse: number; dims: { label: string; eff: number }[] };
+  prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
 }
 
@@ -37,10 +37,21 @@ export function previewWeek(s: GameState): WeekPreview {
   const wages = payWages(projected, ev);
   return {
     wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
-    prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
+    prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
     })),
+  };
+}
+
+/** D-0353: the held snapshot and expected sources from the same simulation as Stock. */
+export function prestigeBreakdown(s: GameState) {
+  const expected = previewWeek(s).prestige, inUse = prestigeInUse(s);
+  const names: Record<string, string> = { buildings: 'Buildings standing', upgrades: 'Enabled upgrades', relics: 'Placed relics' };
+  const keys = [...new Set([...Object.keys(s.base.prestige.sources), ...Object.keys(expected.sources)])];
+  return {
+    held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, expected: expected.held,
+    sources: keys.map(key => ({ name: names[key] ?? key, now: s.base.prestige.sources[key] ?? 0, expected: expected.sources[key] ?? 0 })),
   };
 }
 
@@ -57,6 +68,7 @@ export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phas
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
+    if (sc !== 'prestige') out.push({ id: 'prestige', label: 'Prestige sources', group: 'open', cmd: { t: 'open', screen: 'prestige' } });
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });

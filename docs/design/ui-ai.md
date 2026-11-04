@@ -50,6 +50,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 | Needs | Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement. | Reads; follows a need to its building (D-0291, D-0299, D-0320). |
 | Stock | Every good: stock, forecast made and used this week, net and stock afterward, where made; expected Prestige and wages; relics and where they sit; gear. | Reads the current home-work forecast (D-0351); relics/gear unchanged (D-0320). |
 | Market | The week's stall (about seven wares: Unknowns of each kind, goods at a markup); the Trader slot; what can be sold. | Buys (the small stock without a Trader, the full stall and premium tickets with one, D-0329); sells relics, captives, unforged materials, and captive, relic and material Unknowns any time (D-0300, D-0304, D-0320). |
+| Prestige sources | Held, in use and free; current source contributions and expected sources after this week. | Opens from top-bar Prestige or Base during planning (D-0353). |
 | Research | The tree of buildings and each building's mini tree. | Unlocks buildings and upgrades with Prestige; disables to free Prestige (D-0307, D-0320). |
 
 No Relics or Training screen: relics live in Stock and in slots; training buildings use the Building card (D-0320). One Unknowns screen serves every reveal (D-0320).

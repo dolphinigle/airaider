@@ -6,7 +6,7 @@ import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
-  unlockedGoods, previewWeek, NEED_OF, RELIC_NODE,
+  unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { relicNodeCost } from '../../engine/base/tree';
@@ -179,6 +179,18 @@ const STOCK: Render = s => {
 };
 const goodSources = (g: string): string => Object.values(BUILDINGS).filter(b => b.base.goods.includes(g) && ['Gatherers', 'Workshops'].includes(b.category) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join('/') || 'drops, Market';
 
+const PRESTIGE: Render = s => {
+  const p = prestigeBreakdown(s);
+  return [
+    'Prestige sources',
+    `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
+    ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
+    'Source: held now → expected after this week',
+    ...p.sources.map(x => `  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`),
+    'Current sources are from the last recount; expected sources use this week’s Jobs. Figures are rounded; held rounds down after summing.',
+  ];
+};
+
 const RESEARCH_SCREEN: Render = s => {
   const inUse = prestigeInUse(s), held = s.base.prestige.held;
   if (!libraryOpen(s)) return ['Research is closed: build the Library first (it opens Prestige and research, unstaffed).'];
@@ -202,5 +214,5 @@ const RESEARCH_SCREEN: Render = s => {
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
-  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN,
+  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE,
 };

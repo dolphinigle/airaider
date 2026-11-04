@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, previewWeek, step, type GameState } from '../src/engine';
+import { choices, newGame, prestigeBreakdown, previewWeek, step, type GameState } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { JOBS } from '../src/engine/data';
 
@@ -20,6 +20,27 @@ function fixture(buildings = ['Work Yard', 'Workshop', 'Library']): GameState {
 }
 
 describe('expected weekly home results (D-0350)', () => {
+  it('D-0353: sources match the held snapshot and next resolution without changing the save', () => {
+    const s = fixture(), before = JSON.stringify(s), p = prestigeBreakdown(s);
+    expect(p.held).toBe(9);
+    expect(p.sources.find(x => x.name === 'Buildings standing')!.now).toBe(9);
+    expect(p.sources.find(x => x.name === 'Library')!.now).toBe(0);
+    expect(p.sources.find(x => x.name === 'Library')!.expected).toBeGreaterThan(0);
+    const actual = step(s, { t: 'endWeek' }).state;
+    expect(p.expected).toBe(actual.base.prestige.held);
+    expect(p.free).toBe(p.held - p.inUse);
+    expect(JSON.stringify(s)).toBe(before);
+  });
+  it('D-0353: Prestige opens from the board and base with a working Back choice', () => {
+    for (const name of ['board', 'base'] as const) {
+      const s = newGame({ seed: 1 }); s.screen = { name };
+      const open = choices(s).find(c => c.id === 'prestige')!;
+      const menu = step(s, open.cmd).state;
+      expect(menu.screen.name).toBe('prestige');
+      expect(choices(menu).some(c => c.id === 'prestige')).toBe(false);
+      expect(step(menu, choices(menu).find(c => c.id === 'back')!.cmd).state.screen.name).toBe(name);
+    }
+  });
   it('matches actual resolution, including wood produced and consumed by recipes, and preserves the save', () => {
     const s = fixture(), before = JSON.stringify(s), e = previewWeek(s);
     expect(JSON.stringify(s)).toBe(before);

@@ -72,7 +72,7 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
 
 // ------------------------------------------------------------ the top bar
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void }) {
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void }) {
   const b = topBar(s), p = b.prestige;
   const [menu, setMenu] = useState(false);
   const file = useRef<HTMLInputElement | null>(null);
@@ -81,9 +81,9 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad }: { s: GameState; ai: G
     <header className="gamebar">
       {stat('Week', String(b.week), `Week ${b.week} · ${s.phase}`, '📅')}
       {stat('Gold', String(b.gold), b.gold < 0 ? 'In debt: wages were paid into debt' : undefined, '🪙')}
-      {p
-        ? stat('Prestige', `${p.held} · ${p.inUse} used`, `Held ${p.held}, in use ${p.inUse}, free ${p.held - p.inUse}`, '◆')
-        : stat('Prestige', 'closed', 'Build the Library to open research and Prestige', '◆')}
+      <button type="button" className="prestige-stat" onClick={onPrestige} disabled={!onPrestige} aria-label="Prestige sources" title="See where Prestige comes from">
+        {p ? stat('Prestige', `${p.held} · ${p.inUse} used`, undefined, '◆') : stat('Prestige', 'closed', 'Build the Library to open research and Prestige', '◆')}
+      </button>
       {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
       {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No captives' : 'Average Terror of the captives', '⛓️')}
       {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}

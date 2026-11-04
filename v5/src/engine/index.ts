@@ -29,7 +29,7 @@ export {
 } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, quickQuest, restOfRun, worthOf } from './fight';
-export { idleUnits, mainScreen, previewWeek, topBar } from './week';
+export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar } from './week';
 export type { WeekPreview } from './week';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 

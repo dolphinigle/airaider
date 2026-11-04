@@ -42,6 +42,10 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 - **The Museum displays the company's history** (D-0300).
 - **The player picks which Prestige building to research first,** by playstyle (D-0300).
 
+## Seeing the sources (D-0353)
+
+Click Prestige in the top bar during planning, or open Prestige from Base. The menu shows held, in use and free, plus a source table for standing buildings, enabled upgrades, placed relics and contributing Prestige buildings. Current sources are the last recount’s snapshot; the Expected column uses this week’s staffing, upkeep and quest absences from the shared home forecast. Source display rounds to one decimal; held rounds down after the sum. The text UI has the same `prestige` menu.
+
 ## The Library
 
 - **The Library is unlocked at the start and is the first thing built** (D-0300, D-0307).
