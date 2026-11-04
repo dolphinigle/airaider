@@ -352,4 +352,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0343](D-0343-persona-adds-a-distinctive-character-hook-beyond-the-trait-l.md) | Persona adds a distinctive character hook beyond the trait list | accepted | designer | 2026-11-04 |
 | [D-0344](D-0344-character-cards-show-unlabelled-bio-then-persona.md) | Character cards show unlabelled Bio then Persona | accepted | designer | 2026-11-04 |
 | [D-0345](D-0345-rolled-skill-slots-concentrate-on-three-and-four.md) | Rolled skill slots concentrate on three and four | accepted | designer | 2026-11-04 |
+| [D-0346](D-0346-skill-attributes-scale-effective-level-by-five-percent-per-p.md) | Skill attributes scale effective level by five percent per point | accepted | designer | 2026-11-04 |
 <!-- index:end -->

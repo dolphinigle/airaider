@@ -702,10 +702,10 @@ describe('D-0334: INT raises non-battle skills 1% a point, not merc XP', () => {
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * (1 + 4 * P.roster.intSkill), 6);
     expect(effLevel(m, 'Polearm')).toBeCloseTo(5, 6);
     m.attrs.STR = 12; // Mining's own attribute (D-0325) and INT's 1% multiply
-    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.2 * (1 + 4 * P.roster.intSkill), 6);
-    expect(effLevelText(m, 'Mining')).toBe('5 (6.2 with STR 12, INT 14)');
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 + 4 * P.roster.intSkill), 6);
+    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12, INT 14)');
     m.attrs.INT = 7;
-    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.2 * (1 - 3 * P.roster.intSkill), 6);
+    expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 - 3 * P.roster.intSkill), 6);
   });
   it('merc XP does not read INT', () => {
     const s = game(), [a, b] = s.roster.mercs as [Merc, Merc];

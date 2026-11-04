@@ -74,8 +74,8 @@ export function skillLevel(m: Merc, skill: SkillName): number {
 export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
 
 /**
- * D-0325 (D-0324 for checks, D-0332 for battle skills): the level a skill works or fights at, everywhere it is used (home
- * work, Job output, checks, an ability's level, Power, the board's fight level): effective skill level × (1 + 10% a point
+ * D-0346 (D-0325, D-0324 for checks, D-0332 for battle skills): the level a skill works or fights at, everywhere it is used (home
+ * work, Job output, checks, an ability's level, Power, the board's fight level): effective skill level × (1 + 5% a point
  * of its attribute from 10), points below 10 lowering it the same way. Every use goes through here. (STR/DEX/CON keep
  * their small fight-wide effects on top, D-0298, D-0332; INT's is a non-battle skill × (1 + 1% a point from 10), D-0334.)
  */
@@ -99,7 +99,7 @@ export function levelWhy(m: Merc, skill: SkillName): string {
   return `${a} ${attr(m, a)}${int}`;
 }
 
-/** D-0325, for the screens: "5" or "5 (6 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
+/** D-0325, for the screens: "5" or "5 (5.5 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
 export function effLevelText(m: Merc, skill: SkillName): string {
   const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill));
   return eff !== lv ? `${lv} (${eff} with ${levelWhy(m, skill)})` : `${lv}`;
@@ -611,7 +611,7 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
 export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
   const bs = [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ');
-  // D-0325: an attribute scales every skill it pairs with (±10% a point from 10), so the keep / hire choice shows them (E-0039 playtest r5)
+  // D-0325: an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep / hire choice shows them (E-0039 playtest r5)
   const at = ATTRS.map(a => `${a} ${attr(m, a)}`).join(' ');
   return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };

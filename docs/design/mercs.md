@@ -28,7 +28,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **Minor effects, 1% a point from 10** (sketch) (D-0298, D-0320):
   - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; CHA +quest gold, summed over the squad (D-0298).
   - INT +1% a point to every non-battle skill's working level, on top of the skill's own attribute factor below, at home and in checks; merc XP no longer reads INT (D-0334, replacing D-0298's +merc XP). A weak ability fights at its base skill's level without it (Claude's reading).
-- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 10% × (attribute − 10)): Athletics 5 with CON 12 works at 6; a 15 is +50%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (6 with CON 12)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (6.2 with CON 12, INT 14)" (D-0334).
+- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0346, D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 5% × (attribute − 10)): Athletics 5 with CON 12 works at 5.5; a 15 is +25%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (5.5 with CON 12)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (5.7 with CON 12, INT 14)" (D-0334).
 
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
@@ -232,7 +232,7 @@ None.
 10a. Every merc and captive has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
 10b. A weak ability's level is its base skill's effective level (trained + gear decimals) × its attribute factor (D-0331, D-0332); a fight gives its base skill the fight's skill XP (D-0331).
 11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).
-11a. Every skill works, at home, in checks and as its ability's level in the fight, at its effective level × (1 + 0.1 × (its attribute − 10)) (D-0325, D-0332).
+11a. Every skill works, at home, in checks and as its ability's level in the fight, at its effective level × (1 + 0.05 × (its attribute − 10)) (D-0346, D-0325, D-0332).
 11b. Every battle skill has an attribute, and the card's skills table lists battle skills with it (D-0332).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
 13. A background has no gameplay effect beyond the skill deal (D-0298).

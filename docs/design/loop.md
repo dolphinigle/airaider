@@ -67,7 +67,7 @@ Claude designs the opening for the prototype (D-0309). Starting numbers are sket
 Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Mercs and work skills level 1 to 20;** reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). A skill's level is capped by the merc's level (hard) and its star (soft) (D-0291, D-0298), so the merc's level is the cap on everything.
-- **A skill's attribute scales the level it works at, everywhere it is used:** at home and in checks, × (1 + 10% a point above 10) (D-0325). Detail: [mercs.md](mercs.md).
+- **A skill's attribute scales the level it works at, everywhere it is used:** at home and in checks, × (1 + 5% a point above 10) (D-0346, D-0325). Detail: [mercs.md](mercs.md).
 - **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
 - **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
 - **Captives** have Terror in place of Morale, gating their own level-up click (D-0299).

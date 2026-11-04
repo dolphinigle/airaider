@@ -33,7 +33,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
 - **Abilities carry plain generic names** (Quick Strike, Attack All Foes); the AI renames them in game, and battle skills are skinned for the merc (D-0293, D-0296).
 - **Healing is rare; damage always outpaces healing** (D-0293).
-- **Attributes:** every battle skill has an attribute, three per attribute, and D-0325's rule scales it like any skill: the ability fights at effective level × (1 + 10% × (attribute − 10)) (D-0332). On top, STR adds damage, DEX shortens cooldowns and CON adds HP, each a small 1% a point from 10 (D-0298, D-0332). Detail: [mercs.md](mercs.md).
+- **Attributes:** every battle skill has an attribute, three per attribute, and D-0346, D-0325's rule scales it like any skill: the ability fights at effective level × (1 + 5% × (attribute − 10)) (D-0332). On top, STR adds damage, DEX shortens cooldowns and CON adds HP, each a small 1% a point from 10 (D-0298, D-0332). Detail: [mercs.md](mercs.md).
 
 ### Targets and shapes
 

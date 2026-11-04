@@ -115,7 +115,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ## Work points and output
 
 - **The work point (WP)** is a week of work by a skill-1 worker; it is the one value unit, pegged to gold at a rate found by testing (D-0302, D-0321).
-- **Worker output W = 1 + 0.35 × (skill level − 1)** (sketch): 1 at skill 1, about 7.7 at 20 (D-0302). The skill is the Job's, after the Morale cap (D-0298), at the level its attribute makes it: effective level × (1 + 10% × (attribute − 10)) (D-0325; [mercs.md](mercs.md)). A Cook at Cooking 5 with CON 12 works at 6. W never drops below 1. A magic workshop's battle skill reads its own attribute the same way (D-0332).
+- **Worker output W = 1 + 0.35 × (skill level − 1)** (sketch): 1 at skill 1, about 7.7 at 20 (D-0302). The skill is the Job's, after the Morale cap (D-0298), at the level its attribute makes it: effective level × (1 + 5% × (attribute − 10)) (D-0346, D-0325; [mercs.md](mercs.md)). A Cook at Cooking 5 with CON 12 works at 5.5. W never drops below 1. A magic workshop's battle skill reads its own attribute the same way (D-0332).
 - **Output = Σ over workers [W × (1 + worker mods)] × (1 + building mods)** (D-0302, D-0303).
   - **Worker mods add up:** traits (Diligent +10%), a wanted theme trait (D-0302, D-0298). Gear mods and the attribute act on the skill level inside W instead (D-0304, D-0325).
   - **Building mods add up:** tier steps and effectiveness upgrades, active toggles, the relic. Up to about +75% at tier 4, so the multiplier runs about ×1.0 / 1.25 / 1.5 / 1.75 by tier (sketch) (D-0302). Built: +5% the tier-1 effectiveness upgrade, +15% a tier step, +8% a running toggle, the relic up to +15% ([balance.md](balance.md)).
@@ -229,7 +229,7 @@ None.
 7. A building with a Job and no worker in it produces nothing (D-0300).
 8. The War Room, Dormitory, Captive Quarters and Captives' Yard work with no worker; the Library opens research once built, unstaffed (D-0300, D-0307).
 9. A merc on the quest produces nothing that week and is back in its slot next week (D-0320).
-10. Output equals Σ[W × (1 + worker mods)] × (1 + building mods), with W = 1 + 0.35 × (skill − 1) from the data file, the skill at its effective level × (1 + 0.1 × (attribute − 10)) (D-0302, D-0325).
+10. Output equals Σ[W × (1 + worker mods)] × (1 + building mods), with W = 1 + 0.35 × (skill − 1) from the data file, the skill at its effective level × (1 + 0.05 × (attribute − 10)) (D-0302, D-0346, D-0325).
 11. A production building makes only ticked goods below their make-until target (no target: always), always the lowest stock first, until its week's WP is spent (D-0300, D-0324).
 12. Making a unit consumes its recipe's inputs; a good whose inputs are missing is not made (D-0300, D-0302).
 13. A raw gatherable's yield upgrade costs some of that good; workshop recipes and starting goods do not (D-0305, D-0308).

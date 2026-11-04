@@ -331,7 +331,8 @@ describe('D-0333: Berserk (CON, self-buffs)', () => {
     const m = found!, b = m.battle.find(x => x.skill === 'Berserk')!;
     expect(b.ability).toMatch(/^berserk\//);
     expect(m.skills.Berserk!.star).toBeGreaterThanOrEqual(1);
-    const r = runFight(fin([fightMerc(s, m, maxHp(m))], [foe('x', 30, 0.1)]), seedRng(1));
+    // Give both generated abilities time to fire before the target falls.
+    const r = runFight(fin([fightMerc(s, m, maxHp(m))], [foe('x', 300, 0.1)]), seedRng(1));
     expect(r.won).toBe(true);
     expect(r.skillUse[m.id]).toContain('Berserk');
   });

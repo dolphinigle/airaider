@@ -164,7 +164,7 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
 }
 
 /**
- * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 10% a point,
+ * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),
  * after the Morale cap, gear decimals unrounded: roster `effLevel`), floor 1.
  */
 export function workerW(m: Merc, j: JobDef): number {
