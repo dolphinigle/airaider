@@ -6,7 +6,7 @@ date: 2026-11-05
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: [E-0074, E-0075]
+evidence: [E-0074, E-0075, E-0076]
 sources: []
 ---
 
@@ -41,3 +41,11 @@ Designer resumed with:
 > compacted. continue.
 
 Focused Live A Hero/NIKKE study is saved in docs/reference/lah-nikke-dialogue.md with source provenance. Two short example-free Luna candidates still produced forced imagery and pay/boots jokes; neither is recommended. E-0075 samples/proposal.md contains separately labelled **authored**, unapproved profile fixtures and three target exchanges. This is a writing proposal, not generated recruit results or shipped dialogue. Review these before further prompt tuning. Optional voice fields, speaker bubbles in GUI/CLI, and D-0357 discovery continuity remain unimplemented.
+
+## Accepted writing target; next prompt trial
+
+Designer review, verbatim:
+
+> yea thats excellent. little banter before the encounters. if solo then just one sentence from the person. put two examples, try agn? very close tho
+
+E-0075's authored samples are the accepted writing target. Use a little banter before encounters for parties; a solo merc says exactly one sentence. Put two approved exchanges in the prompt and test again (E-0076) before runtime implementation. This explicit example request applies to the dialogue prompt; D-0357 ticket instructions are still unresolved. The broader implementation remains pending the generated-sample read.

@@ -1,0 +1,26 @@
+{
+  "out": {
+    "events": [
+      {
+        "event": "orchard",
+        "lines": [
+          {
+            "speaker": "m3",
+            "text": "That boar’s between me and the harvest; I’m not leaving without my share."
+          }
+        ]
+      },
+      {
+        "event": "brambles",
+        "lines": [
+          {
+            "speaker": "m3",
+            "text": "Those brambles can tear me up, and that wall looks ready to fall."
+          }
+        ]
+      }
+    ]
+  },
+  "tokensIn": 8191,
+  "tokensOut": 83
+}

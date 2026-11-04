@@ -1,0 +1,34 @@
+{
+  "id": "party",
+  "cast": [
+    {
+      "id": "m1",
+      "name": "Lior",
+      "persona": "Plays the good-natured lout and lets people underestimate how much he notices.",
+      "speech": "Loud and familiar; turns brief and precise when danger is close."
+    },
+    {
+      "id": "m2",
+      "name": "Isolde",
+      "persona": "Takes charge by correcting people, then gets flustered when they thank her.",
+      "speech": ""
+    },
+    {
+      "id": "m3",
+      "name": "Umber",
+      "persona": "Openly looks after his own interests and assumes everyone else is doing the same.",
+      "speech": "Says plainly what he stands to gain or lose."
+    }
+  ],
+  "quest": "Recover grain wagons seized by bandits at an abandoned toll fort.",
+  "moments": [
+    {
+      "id": "gate",
+      "scene": "Before the first fight. Bandits have overturned a grain wagon across the fort gate as a barricade. The mercs are outside on the road."
+    },
+    {
+      "id": "captain",
+      "scene": "Before the final fight. The bandit captain waits in the toll hall behind two guards, crossbow loaded. The mercs have reached the doorway."
+    }
+  ]
+}

@@ -108,6 +108,7 @@ Rules:
 - **Prestige itemization needs the same snapshot as its aggregate.** Named buildings, upgrades and relics plus tier/work/bonus portions reconcile with source totals; a new Library shows 0 current and 3 expected standing Prestige until recount, while old ambiguous details remain unavailable rather than guessed. (E-0070)
 - **Desktop Steam art needs room in its layout.** Shared 56px faces, 128px portraits, 200–300px quest sprite scale and 256×192 work poses read at 1366px and 1920px with matching grids, existing assets and no crop regeneration. (E-0071)
 - **Upgrade costs stay inspectable when owned nodes retain their price.** A contrasting cost line on every node, including locked/maxed states, matches the CLI and uses existing next/final-copy cost helpers without changing prices. (E-0072)
+- **Short authored pre-encounter exchanges set an accepted dialogue target.** The designer called E-0075 examples excellent, approved little party banter and one sentence when solo, and requested two examples in the next prompt trial. This accepts the writing target, not E-0075 generated candidates or runtime implementation. (E-0075)
 
 ## Doesn't work
 
@@ -183,3 +184,4 @@ Rules:
 - **Do v5 battle mods make the squad pick matter? Sim: yes on real threats (best squad 46-100% vs median 0-80% at equal difficulty; Evasive/type/Single answers win), but Swarm, Boss and Weak-to-X make fights easier, area wins the default 3-foe fight, Thorns ignores slow hits, and fights cliff from 100% to 0% over +-10% difficulty** (E-0029)
 - **A cheaper image service than OpenAI: hosted open-weight models cost about $0.0006–0.003 an image, anime/furry checkpoints likely fit the kemono style better, and AI Roguelite runs on free or cheap cloud services (Wombo, Stable Horde) with local generation only an option.** Untested; after v5 (E-0034)
 - **Weak abilities (D-0331) leave win rates unchanged on the bench, but openings with one real fighter grow slower (seed 4: 19-week pile, 46 big events in weeks 1-30 vs 87).** Unknown until the auto-player fields weak-only mercs (E-0045)
+- **Two approved examples give the requested party/solo dialogue shape in a small trial, while voice remains under review.** E-0076 has two party exchanges with 2–3 bubbles and two solo moments with one sentence each; party speech still seems flatter than the accepted authored target. No runtime changes. (E-0076)

@@ -1,0 +1,22 @@
+{
+  "id": "solo",
+  "cast": [
+    {
+      "id": "m3",
+      "name": "Umber",
+      "persona": "Openly looks after his own interests and assumes everyone else is doing the same.",
+      "speech": "Says plainly what he stands to gain or lose."
+    }
+  ],
+  "quest": "Drive wild boars out of an orchard so the harvest can resume.",
+  "moments": [
+    {
+      "id": "orchard",
+      "scene": "Before a fight. Umber is alone at the orchard gate. A large boar is rooting among fallen apples; it turns toward him."
+    },
+    {
+      "id": "brambles",
+      "scene": "Before a traversal challenge. Umber is alone. Thick brambles block the narrow path to the rest of the orchard. The low stone wall beside the path is crumbling."
+    }
+  ]
+}

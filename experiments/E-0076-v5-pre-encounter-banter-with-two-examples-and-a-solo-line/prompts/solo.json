@@ -1,0 +1,60 @@
+{
+  "name": "pre_encounter_dialogue",
+  "system": "Write brief mercenary dialogue in speech bubbles just before an encounter.\n\nA party has a little banter: two or three short bubbles, with one merc responding to another. A solo merc says one sentence.\n\nLet their personas and the immediate situation shape what they say. Use plain spoken words; a speech guide may be empty.\n\nKeep each bubble within twenty-four words. Speak from what they see now, with the encounter still ahead of them.\n\nTwo examples from another quest, for the writing level:\n\nSkeletons rising at a ford:\nLior: Hold up. See those shapes under the water?\nIsolde: More of them?\nLior: Stay back from the edge.\n\nBefore crossing a rotten bridge:\nUmber: Go on, then. I'll watch from here.\nIsolde: Until we're across, or until something goes wrong?\nUmber: Depends what goes wrong.",
+  "user": "Quest: Drive wild boars out of an orchard so the harvest can resume.\nParticipating mercs: [{\"id\":\"m3\",\"name\":\"Umber\",\"persona\":\"Openly looks after his own interests and assumes everyone else is doing the same.\",\"speech\":\"Says plainly what he stands to gain or lose.\"}]\nEncounters in order: [{\"id\":\"orchard\",\"scene\":\"Before a fight. Umber is alone at the orchard gate. A large boar is rooting among fallen apples; it turns toward him.\"},{\"id\":\"brambles\",\"scene\":\"Before a traversal challenge. Umber is alone. Thick brambles block the narrow path to the rest of the orchard. The low stone wall beside the path is crumbling.\"}]\nFor each encounter return its ID and the preceding dialogue, using only these speaker IDs. This merc is alone: one bubble containing one sentence per encounter.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "events"
+    ],
+    "properties": {
+      "events": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "event",
+            "lines"
+          ],
+          "properties": {
+            "event": {
+              "type": "string",
+              "enum": [
+                "orchard",
+                "brambles"
+              ]
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speaker",
+                  "text"
+                ],
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "enum": [
+                      "m3"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              },
+              "minItems": 1,
+              "maxItems": 1
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    }
+  }
+}

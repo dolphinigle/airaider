@@ -1,0 +1,62 @@
+{
+  "name": "pre_encounter_dialogue",
+  "system": "Write brief mercenary dialogue in speech bubbles just before an encounter.\n\nA party has a little banter: two or three short bubbles, with one merc responding to another. A solo merc says one sentence.\n\nLet their personas and the immediate situation shape what they say. Use plain spoken words; a speech guide may be empty.\n\nKeep each bubble within twenty-four words. Speak from what they see now, with the encounter still ahead of them.\n\nTwo examples from another quest, for the writing level:\n\nSkeletons rising at a ford:\nLior: Hold up. See those shapes under the water?\nIsolde: More of them?\nLior: Stay back from the edge.\n\nBefore crossing a rotten bridge:\nUmber: Go on, then. I'll watch from here.\nIsolde: Until we're across, or until something goes wrong?\nUmber: Depends what goes wrong.",
+  "user": "Quest: Recover grain wagons seized by bandits at an abandoned toll fort.\nParticipating mercs: [{\"id\":\"m1\",\"name\":\"Lior\",\"persona\":\"Plays the good-natured lout and lets people underestimate how much he notices.\",\"speech\":\"Loud and familiar; turns brief and precise when danger is close.\"},{\"id\":\"m2\",\"name\":\"Isolde\",\"persona\":\"Takes charge by correcting people, then gets flustered when they thank her.\",\"speech\":\"\"},{\"id\":\"m3\",\"name\":\"Umber\",\"persona\":\"Openly looks after his own interests and assumes everyone else is doing the same.\",\"speech\":\"Says plainly what he stands to gain or lose.\"}]\nEncounters in order: [{\"id\":\"gate\",\"scene\":\"Before the first fight. Bandits have overturned a grain wagon across the fort gate as a barricade. The mercs are outside on the road.\"},{\"id\":\"captain\",\"scene\":\"Before the final fight. The bandit captain waits in the toll hall behind two guards, crossbow loaded. The mercs have reached the doorway.\"}]\nFor each encounter return its ID and the preceding dialogue, using only these speaker IDs. This is a party: two or three bubbles per encounter, with a reply from a different merc.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "events"
+    ],
+    "properties": {
+      "events": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "event",
+            "lines"
+          ],
+          "properties": {
+            "event": {
+              "type": "string",
+              "enum": [
+                "gate",
+                "captain"
+              ]
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speaker",
+                  "text"
+                ],
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "enum": [
+                      "m1",
+                      "m2",
+                      "m3"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              },
+              "minItems": 2,
+              "maxItems": 3
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    }
+  }
+}

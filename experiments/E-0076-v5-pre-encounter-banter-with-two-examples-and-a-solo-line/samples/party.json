@@ -1,0 +1,38 @@
+{
+  "out": {
+    "events": [
+      {
+        "event": "gate",
+        "lines": [
+          {
+            "speaker": "m1",
+            "text": "Well, that's one way to stop a wagon. Grain's spilling under the gate."
+          },
+          {
+            "speaker": "m2",
+            "text": "Don't step on it. Look—those sacks are covering the gap beneath the barricade."
+          },
+          {
+            "speaker": "m3",
+            "text": "Then we clear it quickly. I want my pay before the grain draws every rat in the fort."
+          }
+        ]
+      },
+      {
+        "event": "captain",
+        "lines": [
+          {
+            "speaker": "m2",
+            "text": "Two guards, and the captain's crossbow is loaded. Stay below the doorframe."
+          },
+          {
+            "speaker": "m1",
+            "text": "Got it. I'll take the left guard; watch that crossbow."
+          }
+        ]
+      }
+    ]
+  },
+  "tokensIn": 7431,
+  "tokensOut": 159
+}

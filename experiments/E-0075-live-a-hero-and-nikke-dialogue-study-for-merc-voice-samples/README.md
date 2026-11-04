@@ -39,3 +39,9 @@ The reference study gives a plausible direction: let individual priorities drive
 ## Next
 
 Designer reviews the authored targets. Then tune prompts toward the accepted level, with full renders/field audits; only after review implement optional voice fields and speaker bubbles in GUI and CLI. No large sweep, ban list or runtime rewrite gate.
+
+## Designer review — target accepted
+
+> yea thats excellent. little banter before the encounters. if solo then just one sentence from the person. put two examples, try agn? very close tho
+
+The authored writing target is accepted. Its generated A/B candidates remain failed evidence. E-0076 tests two approved prompt examples and the solo-one-sentence rule; this does not approve or ship those new generated results in advance.
