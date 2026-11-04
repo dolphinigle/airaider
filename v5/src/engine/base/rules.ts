@@ -104,7 +104,7 @@ export function activeNodes(s: GameState, b: BuildingState): Record<string, numb
 export function activeTier(act: Record<string, number>): number {
   return act.t4 ? 4 : act.t3 ? 3 : act.t2 ? 2 : 1;
 }
-/** Job slots usable this week: Build's slots plus enabled purchased copies (D-0303, D-0347). */
+/** Job slots usable this week: Build's slots plus enabled purchased copies (D-0303, D-0349). */
 export const activeSlots = (act: Record<string, number>, job: number, building: string): number => baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 
 // ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")

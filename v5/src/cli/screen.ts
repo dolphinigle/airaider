@@ -59,7 +59,9 @@ const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_S
 export function renderScreen(s: GameState, cs: Choice[]): string {
   const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
   const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
-  return [header(s), ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+  const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
+    ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
+  return [header(s), ...guide, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
 }
 
 /** One event as a line (empty to skip). */

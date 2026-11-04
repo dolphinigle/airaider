@@ -2,11 +2,12 @@
 // step routes each command tag to its module (ROUTE); choices gathers every module's choices for the open screen.
 
 import { P } from './params';
+import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, baseSlots, houseUnit, newBase, recountPrestige } from './base';
+import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { applyAiText, pruneAi, recruitRequest } from './text';
@@ -65,16 +66,19 @@ export function newGame(opts: NewGameOpts): GameState {
  */
 export function upgradeSave(input: GameState): GameState {
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
-  const staleSlots = Object.values(input.base.buildings).some(b => b.jobs.some((j, k) => baseSlots(b.name, k) === 0 && j.slots !== (b.nodes[`slot${k}`] ?? 0)));
+  const inn = input.base.buildings.Inn;
+  const staleSlots = !!inn && (inn.jobs[0]?.slots !== 1 || 'slot0' in inn.nodes || input.base.prestige.entries.some(e => e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
   if (!staleSlots && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
-  // D-0347: the old free Recruiter slot becomes a purchased T2 upgrade; preserve bought copies.
-  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => {
-    if (baseSlots(b.name, k) !== 0) return;
-    j.slots = b.nodes[`slot${k}`] ?? 0;
-    j.workers = j.workers.slice(0, j.slots);
-  });
+  // D-0349 supersedes the paid first slot: preserve the building and staffing, release its obsolete Prestige claim.
+  if (staleSlots) {
+    const b = s.base.buildings.Inn!;
+    b.jobs[0]!.slots = 1;
+    delete b.nodes.slot0;
+    s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
+    applyEff(s);
+  }
   return s;
 }
 

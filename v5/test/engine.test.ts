@@ -34,7 +34,7 @@ describe('new game (loop.md "The opening")', () => {
     expect(s.screen.name).toBe('board');
     expect(s.roster.mercs).toHaveLength(3);
     expect(s.roster.mercs[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter is the one sure to fight
-    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'War Room', 'Work Yard']);
+    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
     expect(s.base.research).toContain('Library');
     expect(s.base.buildings.Library).toBeUndefined();
     expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
@@ -135,11 +135,11 @@ describe('history and tally (balance.md §2)', () => {
 });
 
 describe('params follow docs/design/balance.md', () => {
-  it('the opening: 60 gold, 6 wood, Prestige from 5 buildings', () => {
+  it('the opening: 60 gold, 6 wood, Prestige from 3 buildings', () => {
     const s = newGame({ seed: 1 });
     expect(s.gold).toBe(60);
     expect(s.stock).toEqual({ wood: 6 });
-    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
+    expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
   });
   it('W, wages and XP', () => {
     expect(workW(20)).toBeCloseTo(7.65);

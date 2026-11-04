@@ -363,7 +363,7 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
   return entry;
 }
 
-/** A freshly built building at tier 1: its Jobs with their initial slots (D-0303, D-0347), a production building's base goods ticked, housing's starting rooms. */
+/** A freshly built building at tier 1: its Jobs with their included first slots (D-0303, D-0349), a production building's base goods ticked, housing's starting rooms. */
 export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name)): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);

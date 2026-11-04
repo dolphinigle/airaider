@@ -72,7 +72,7 @@ export interface NodeDef {
 
 const slug = (kind: string, name: string): string => `${kind}:${name}`;
 
-/** D-0347: a later first-slot tier makes the first slot a purchased upgrade too. */
+/** A later first-slot tier in a card makes that slot a purchased upgrade too. */
 export const baseSlots = (building: string, job: number): number => /slot 1 at T[2-4]/.test(JOBS[building]?.[job]?.note ?? '') ? 0 : 1;
 
 /** Capped slot tiers: the card's note ("slot 2 at T3"), a "<Job> slot N" special, else T1, T2, T3 … in order (base.md Open details). */

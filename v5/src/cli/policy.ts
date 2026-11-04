@@ -771,8 +771,6 @@ function slotFull(s: GameState, b: string, job: number): boolean {
 
 function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!, staffed = !bs.jobs.length || staffedBuildings(s).has(b);
-  // D-0347: earn the first Recruiter before staffing it.
-  if (b === 'Inn' && !bs.jobs[0]?.slots && (kind === 'slot' || (kind === 'tier' && bs.tier === 1))) return freeRooms(s) > 0 ? 65 : 35;
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
   const handsShort = (kind === 'room' || kind === 'tier') && idleBuildings(s) > 0 && (kind === 'tier' || gold <= HABITS.roomWageWeeks * Math.max(10, weeklyWages(s)));

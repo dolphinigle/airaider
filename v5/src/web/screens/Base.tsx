@@ -8,7 +8,7 @@ import { JOBS } from '../../engine/data';
 import { buildCost, buildable, costText, idleUnits, shortOf } from '../../engine/index';
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
-import { ScreenHead } from './common';
+import { LibraryGuide, ScreenHead } from './common';
 import { BuildingArt } from './kit';
 import type { ScreenProps } from './props';
 
@@ -72,6 +72,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Base" crumb={`Week ${s.week} · home`} cs={cs} send={send} right={board && <ChoiceBtn c={board} send={send} kind="small">Quest board</ChoiceBtn>} />
+      <LibraryGuide s={s} cs={cs} send={send} />
       <div className="doors">
         {DOORS.map(([id, label, icon]) => { const c = byId(cs, id); return c ? <button key={id} type="button" className="door" onClick={() => send(c)}>{icon} {label}{id === 'unknowns' && s.roster.tickets.length ? <span className="badge">{s.roster.tickets.length}</span> : null}</button> : null; })}
       </div>

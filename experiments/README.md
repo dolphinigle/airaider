@@ -86,4 +86,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0062](E-0062-v5-tier-two-recruiter-slot/) | v5 tier-two Recruiter slot | sim | done | T1 recruiting blocked; a paid T2 slot enables it; migration, disable and GUI/CLI checks pass. | 2026-11-04 |
 | [E-0063](E-0063-v5-top-bar-goods-category-totals/) | v5 top bar goods category totals | sim | done | Correct category sums in both top bars; desktop/mobile readability and overflow checks pass. | 2026-11-04 |
 | [E-0064](E-0064-v5-locked-worker-slots-do-not-show-idle-warnings/) | v5 locked worker slots do not show idle warnings | sim | done | Locked slots avoid idle flags; purchased empty slots still warn in GUI/CLI. Subsequent D-0349 replaces the Inn tier gate. | 2026-11-04 |
+| [E-0065](E-0065-v5-three-building-opening-and-ticket-recruitment-without-inn/) | v5 three-building opening and ticket recruitment without Inn | playtest | done | Yes; both UIs guide the Library, ticket hiring works without Inn, and building the Inn supplies its T1 worker slot. | 2026-11-04 |
 <!-- index:end -->

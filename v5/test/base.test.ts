@@ -17,7 +17,7 @@ function rich(seed = 1): GameState {
   s.gold = 1e6;
   s.phase = 'plan';
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
-  run(s, { t: 'build', building: 'Library' });
+  for (const building of ['Farm', 'Inn', 'Library']) run(s, { t: 'build', building });
   s.base.prestige.held = 1000;
   RICH.add(s);
   return s;
@@ -105,38 +105,33 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
     expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
   });
-  it('D-0347: buy the first Recruiter slot at T2; T1 and a disabled parent cannot recruit', () => {
+  it('D-0349: building the Inn includes its only Recruiter slot at T1', () => {
     const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;
-    const recruiter = treeOf('Inn').find(n => n.kind === 'slot')!;
     expect(inn.tier).toBe(1);
-    expect(inn.jobs[0]!.slots).toBe(0);
-    expect([recruiter.id, recruiter.tier, recruiter.max, recruiter.parent]).toEqual(['slot0', 2, 1, 't2']);
-    expect(refused(s, { t: 'buy', building: 'Inn', node: recruiter.id })).toBe(true);
-    expect(refused(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id })).toBe(true);
-    run(s, { t: 'buy', building: 'Inn', node: 't2' });
-    expect(inn.jobs[0]!.slots).toBe(0);
-    run(s, { t: 'buy', building: 'Inn', node: recruiter.id });
+    expect(inn.jobs[0]!.slots).toBe(1);
+    expect(treeOf('Inn').some(n => n.kind === 'slot')).toBe(false);
     run(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id });
     week(s);
     expect(s.base.output.Inn).toBeGreaterThan(0);
-    const tier = s.base.prestige.entries.find(e => e.building === 'Inn' && e.node === 't2')!;
-    run(s, { t: 'disable', entry: tier.id });
-    week(s);
-    expect(s.base.output.Inn).toBe(0);
-    run(s, { t: 'enable', entry: tier.id });
-    week(s);
-    expect(s.base.output.Inn).toBeGreaterThan(0);
   });
-  it('D-0347: loading an old free Recruiter slot removes it and its staffing, preserving bought slots', () => {
-    const s = newGame({ seed: 1 }), j = s.base.buildings.Inn!.jobs[0]!;
-    j.slots = 1; j.workers = [s.roster.mercs[0]!.id];
-    const fixed = upgradeSave(s);
-    expect(fixed.base.buildings.Inn!.jobs[0]).toEqual({ slots: 0, workers: [] });
-    expect(j.slots).toBe(1); // load migration never mutates its input
-    expect(fixed.rng).toEqual(s.rng);
-    fixed.base.buildings.Inn!.nodes.slot0 = 1;
-    fixed.base.buildings.Inn!.jobs[0]!.slots = 1;
-    expect(upgradeSave(fixed)).toBe(fixed);
+  it('D-0349: restore the included slot in locked and purchased-slot saves, preserving staffing and buildings', () => {
+    for (const purchased of [false, true]) {
+      const s = rich(), inn = s.base.buildings.Inn!, j = inn.jobs[0]!;
+      j.slots = purchased ? 1 : 0;
+      if (purchased) {
+        inn.nodes.slot0 = 1;
+        j.workers = [s.roster.mercs[0]!.id];
+        s.base.prestige.entries.push({ id: 'old-slot', kind: 'upgrade', building: 'Inn', node: 'slot0', label: 'Recruiter slot', cost: 2, disabled: false, eff: 1, week: 1 });
+      }
+      const before = JSON.stringify(s), fixed = upgradeSave(s);
+      expect(fixed.base.buildings.Inn!.jobs[0]).toEqual({ slots: 1, workers: j.workers });
+      expect(fixed.base.buildings.Inn!.nodes.slot0).toBeUndefined();
+      expect(fixed.base.prestige.entries.some(e => e.id === 'old-slot')).toBe(false);
+      expect(Object.keys(fixed.base.buildings)).toEqual(Object.keys(s.base.buildings));
+      expect(JSON.stringify(s)).toBe(before);
+      expect(fixed.rng).toEqual(s.rng);
+      expect(upgradeSave(fixed)).toBe(fixed);
+    }
   });
   it('B6: unlimited Jobs buy slots without cap, each costlier; capped Jobs stop at their max', () => {
     const s = rich();
@@ -554,10 +549,10 @@ describe('healing without a Doctor (E-0039 r4, ruling d)', () => {
 describe('Prestige and research (prestige.md P1–P26)', () => {
   it('P1, P16: held is a level recomputed each week; the opening holds P.prestige.perBuilding per building', () => {
     const s = newGame({ seed: 1 });
-    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
+    expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
     week(s); week(s);
-    expect(s.base.prestige.held).toBe(5 * P.prestige.perBuilding);
-    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'War Room', 'Work Yard']);
+    expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
+    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
   });
   it('P3, P4: research costs only Prestige and builds nothing; a node needs its parent', () => {
     const s = rich(), gold = s.gold;
@@ -822,12 +817,12 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it('P26: the Research screen opens each owned building\'s tree', () => {
     let s = newGame({ seed: 4 });
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'bd1')!.cmd).state; // the Library
+    s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
-    const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Farm')!;
+    const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Library')!;
     expect(open.id).toMatch(/^rsb\d+$/);
     s = step(s, open.cmd).state;
-    expect(s.screen).toMatchObject({ name: 'building', id: 'Farm' });
+    expect(s.screen).toMatchObject({ name: 'building', id: 'Library' });
     expect(choices(s).some(c => c.cmd.t === 'buy')).toBe(true);
   });
   it('P26 / B32: the base screens play as text: every listed base choice steps without an error', () => {

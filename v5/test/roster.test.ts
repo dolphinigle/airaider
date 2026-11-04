@@ -476,6 +476,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('Q22: higher Inn output (E × the Recruiter\'s W, D-0300) raises the Strangers\' floor star, never to 5★', async () => {
     const { innFloorStar } = await import('../src/engine/roster');
     const s = game();
+    s.base.buildings.Inn = makeBuilding('Inn', 3);
     const mean = (): number => { let a = 0; for (let i = 0; i < 400; i++) a += innFloorStar(s); return a / 400; };
     s.base.output.Inn = 1; const lo = mean();
     s.base.output.Inn = 7; const hi = mean();

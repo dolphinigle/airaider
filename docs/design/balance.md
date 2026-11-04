@@ -199,7 +199,7 @@ A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss t
 
 ### Starting state (D-0309)
 
-60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). The opening Prestige (the 5 starting buildings at 3 each, 15) covers the Mess Hall research (4) and the first Prestige research (5).
+60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). The opening Prestige (the 3 starting buildings at 3 each, 9; D-0349) covers the Mess Hall research (4) and the first Prestige research (5).
 
 ## 4. The rough path (a sketch, never a target; D-0321 principle 2)
 

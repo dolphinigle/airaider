@@ -14,7 +14,7 @@ export const P = {
     founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill
     founderBattle: 2 as const, // D-0331 (designer: "the 4* rolls TWO battle skills"): the founder's real battle skills
     starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter)
-    buildings: ['Dormitory', 'Farm', 'Work Yard', 'War Room', 'Inn'], // D-0307: built at tier 1
+    buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
   },
 
