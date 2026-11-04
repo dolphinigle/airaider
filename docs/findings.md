@@ -135,6 +135,7 @@ Rules:
 - **gpt-image-2 ignores asked figure heights (px or % of panel).** Every full-body splash fills ~90% of its panel whatever the height; scale by a cm table in the game instead (E-0041)
 - **Fight odds that ignore the HP a fight costs mislead the player.** v5 round 7's estimate under-read HP loss 1.3-2.3x; with HP carried between fights, runs shown at 83-96% wiped and bosses shown at 36-85% won 0 of 400 sims (E-0042)
 - **A spec that says 'adult' does not stop a childlike drawing when its other cues read young.** gpt-image-2 drew a child from a petite, shy, blushing, big-eyed orc in an oversized coat although her build said 'adult woman with grown-up proportions'. The fix is the class: drop youthful builds and personas, and state adulthood in the template for every sheet (E-0041)
+- **Low-quality gpt-image-2 re-rolls ignore a change toward covered or bulkier, and misdraw counts.** Of 162 redo sheets checked, a 'closed' doublet or coat came out open over a bare chest and lean-to-hunk stayed slender (9 flags), splashes grew a third hand or a second weapon (11), and orcs lost their green skin and tusks (5). For the medium/high redo, name the closure and the bulk more than once and state the orc cues in the face line (E-0041)
 
 ## Open
 

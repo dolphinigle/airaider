@@ -594,8 +594,8 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
   for (const k of ALL_SKILLS) { const v = m.skills[k]; if (v && !skip?.has(k) && (!best || v.star > m.skills[best]!.star)) best = k; }
   return best;
 }
-/** Skills whose art row is not made yet (D-0333: Berserk's 12 sheets come after review): the sheet falls back to the unit's next-highest skill. */
-export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>(['Berserk']);
+/** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
+export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /** D-0327: the fixed-set sheet a merc or captive shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); null while its

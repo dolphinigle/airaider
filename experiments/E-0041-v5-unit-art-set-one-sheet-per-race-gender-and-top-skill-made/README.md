@@ -2,10 +2,10 @@
 id: E-0041
 title: v5 unit art set: one sheet per race, gender and top skill, made hot
 date: 2026-11-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can a fixed set of hot unit sheets, one per race, gender and top skill (372 at about $0.006), replace per-hire generation for the v5 prototype?
-verdict:                  # one line, filled in when done: the answer
+verdict: A fixed set of 384 low-quality sheets ($8.85) replaces per-hire art for the prototype; they are placeholders until a medium/high redo from the same table and specs
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -225,3 +225,15 @@ Optional. The follow-up it suggests.
     - human-woman Berserk (extra weapon in idle; plain re-roll);
     - elf-man Performance (open, not a closed doublet; spec fix).
   - Claude's own spot-check: the wolfkin-man Berserk reads as a wolf head on human skin; a spec fix with the fur lessons is needed.
+- **Closed (designer, 2026-11-04): "the one that has to be thorough (and i believe is done and you did a good jbo) is the TABLE. the image themself is fine,t herey placeholders. later we get 200$ worth of api credits from openai and we'll redo them all in medium/high".**
+  - The image check was stopped at 162 of 186 sheets inspected (partial output: `raw/image-check-v2.json`). Unconfirmed tally: 29 flagged for a re-roll, 90 minor, 43 ok. Nothing was re-rolled.
+  - All 186 sheets were cut into the game (`v5/scripts/cut-unit-sheets.py`). Berserk now has its art row, so `ART_PENDING` is empty and test M27 checks that Berserk shows its own sheet.
+  - **What the check found, for the medium/high redo** (the classes recur across tables, at low quality):
+    - extra limbs or items, mostly in the splash: a third hand, a second staff or shield, a floating weapon (11 of 29 flags);
+    - a regen that moves a look toward covered or bulkier does not take: a "closed" doublet or coat is drawn open over a bare chest, and a lean-to-hunk change stays slender (9);
+    - orc cues get lost: skin drawn tan, brown or grey, no tusks (5);
+    - a splash weapon that runs past the left-third line gets cut by the game's crop (2).
+  - The table (`table/redo-v2.json`) and the specs are the lasting result. The medium/high redo starts from them.
+
+## Verdict
+Yes, for the prototype. A fixed set of 384 sheets (12 race-gender tables × 32 skills) at gpt-image-2 low cost $8.85 in all and replaces per-hire generation. The sheets are placeholders; the final art is a medium/high redo from the same table and specs, once the OpenAI credits arrive (designer).

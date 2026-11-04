@@ -610,10 +610,9 @@ describe('mercs.md checklist: art (D-0327)', () => {
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
   });
-  it('M27 (D-0333): Berserk has no art row yet: a Berserk-topped unit shows its next-highest skill\'s sheet', () => {
-    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Berserk: st(3) }))).toBe('wolfkin-man/cooking');
-    expect(artKey(unit('orc', 'woman', { Nature: st(1), Athletics: st(1), Berserk: st(2) }))).toBe('orc-woman/nature');
-    expect(topSkill({ skills: { Nature: st(1), Berserk: st(3) } })).toBe('Berserk');
+  it('M27 (D-0333): Berserk has its art row: a Berserk-topped unit shows its Berserk sheet', () => {
+    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Berserk: st(3) }))).toBe('wolfkin-man/berserk');
+    expect(artKey(unit('orc', 'woman', { Nature: st(1), Athletics: st(1), Berserk: st(2) }))).toBe('orc-woman/berserk');
   });
   it('M27: every rolled unit names a sheet that ships', () => {
     for (const m of [...many(60), ...many(30, 1, true), ...starters(game(3))]) {
