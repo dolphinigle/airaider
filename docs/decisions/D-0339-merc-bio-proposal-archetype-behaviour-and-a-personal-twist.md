@@ -22,7 +22,9 @@ The source pattern is a recognizable outward impression and a specific individua
 
 Designer follow-up: "i think we want both then. a persona, then a bio after. propose what the ideal ones first to me."
 
-Show **Persona first, Bio underneath**. Persona explains what the person is like now: recognizable outward manner, plus their particular second side. Bio gives a little personal history and a concrete reason they joined. The two fields complement each other rather than repeating the same description.
+Designer correction: "Bio should be things like: A senior hero famous throughout the town for his bravado and skill ? re-propse".
+
+Show **Persona first, Bio underneath**. Persona explains their temperament and particular twist. Bio introduces their role, standing and reputation in the world: a compact character profile. The two fields complement each other.
 
 These paired samples are current drafts for the designer, not outputs from E-0052. That lab supports the personality direction; it did not test the new paired format. Review the ideal examples before writing or testing another runtime prompt.
 
@@ -30,25 +32,25 @@ These paired samples are current drafts for the designer, not outputs from E-005
 
 **Persona:** A loud, affectionate show-off with a sharp mind nobody expects.
 
-**Bio:** He spent years guarding caravans and quietly negotiating their contracts. He joined after his captain claimed the credit for his last deal.
+**Bio:** A veteran mercenary famous throughout the town for his bravado and skill.
 
 ### Stern protector
 
 **Persona:** A stern perfectionist who struggles to say anything kind, but always notices who needs looking after.
 
-**Bio:** She left the city watch after refusing to arrest striking dockworkers. Mercenary pay keeps her fed while the case against her stays open.
+**Bio:** A former royal guard widely respected for her discipline and flawless swordsmanship.
 
 ### Selfish cynic
 
 **Persona:** A charming, selfish opportunist who treats every cause as somebody else's business.
 
-**Bio:** He guided soldiers through the border marshes until peace emptied his purse. A mercenary company offers steadier work and better customers to cheat.
+**Bio:** A seasoned border guide with a reputation for finding safe roads and charging dearly for them.
 
 ### Intended shape
 
 - Persona: a short sentence, around a dozen to twenty words.
-- Bio: a couple of short sentences, around twenty-five to thirty-five words.
-- Both appear on the character card and are written in the existing recruit call. The bio's history can support the persona while adding something new.
+- Bio: a short profile sentence introducing their role, standing or reputation.
+- Both appear on the character card and are written in the existing recruit call. The bio gives their public identity; the persona gives the personal read.
 - Keep the existing skill deals, room, trade and naming tasks. Leave ability naming alone (D-0335). Use archetypes as inspiration, not quotas.
 
 The precise prompt and output limits follow the designer's read of these ideals. The earlier 140-character single-bio recommendation is replaced by this paired proposal; it is not a constraint on the draft examples.
