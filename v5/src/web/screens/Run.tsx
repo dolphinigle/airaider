@@ -51,6 +51,17 @@ function NextNode({ s }: { s: GameState }) {
   return c ? <span> · next: {SKILL_ICON[c.skill] ?? ''} {c.skill} check by {c.name} ({c.skill} {c.level}) <b>{pct(c.chance)}</b> (pass +{n.pass.amount}g / fail {n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`}){rest ? ` · the rest: ${rest.note}` : ''}</span> : null;
 }
 
+/** Keep an edge merc's bubble inside the stage while its tail still points back to them. */
+function fitSpeech(el: HTMLDivElement | null): void {
+  const stage = el?.closest('.qstage');
+  if (!el || !stage) return;
+  el.style.marginLeft = '0px';
+  const b = el.getBoundingClientRect(), area = stage.getBoundingClientRect();
+  const shift = Math.max(area.left + 8 - b.left, Math.min(0, area.right - 8 - b.right));
+  el.style.marginLeft = `${shift}px`;
+  el.style.setProperty('--tail', `calc(50% - ${shift}px)`);
+}
+
 export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
   const first = useRef(s);
   const run0 = first.current.quest.run;
@@ -59,6 +70,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [pops, setPops] = useState<Pop[]>([]);
   const [bolts, setBolts] = useState<Bolt[]>([]);
   const [banner, setBanner] = useState('');
+  const [speech, setSpeech] = useState<{ unit: string; text: string } | null>(null);
   const [log, setLog] = useState<Line[]>(() => (run0?.log ?? []).map((t, i) => ({ key: -i - 1, text: t })));
   const [nodeNow, setNodeNow] = useState(run0?.at ?? 0);
   const [ground, setGround] = useState(0);
@@ -126,6 +138,15 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         if ('at' in e && typeof e.at === 'number' && ctl.current.fight) { ctl.current.at = e.at; ctl.current.wall = performance.now(); }
         if (e.t === 'fightEnd') ctl.current.fight = false;
         switch (e.t) {
+          case 'speech': {
+            ctl.current.wall = 0; // reading time is not simulated fight time for Retreat
+            setSpeech({ unit: e.unit, text: e.line });
+            say(e.text, 'ai');
+            await new Promise(r => setTimeout(r, ctl.current.skip ? 0 : Math.max(1000, 1800 / ctl.current.speed)));
+            setSpeech(null);
+            ctl.current.wall = performance.now();
+            break;
+          }
           case 'hit': {
             flash(e.from, 'attack', 260);
             if (e.skill && e.type && RANGED_SKILLS.has(e.skill)) shoot(e.from, e.to, boltTone(e.skill, e.type)); // melee strikes in place
@@ -136,7 +157,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             sfx(e.crit ? 'crit' : 'hit', { k: 0.3, foe: !e.from.startsWith('f') });
             break;
           }
-          case 'heal': patch(e.unit, () => ({ hp: e.hp })); pop(e.unit, `+${e.amount}`, 'heal'); break;
+          case 'heal': patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); pop(e.unit, `+${e.amount}`, 'heal'); break;
           case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, cap(tokenLabel(e.token)), 'good'); break;
           case 'down': patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); say(e.text, e.side === 'merc' ? 'bad' : ''); if (e.side === 'merc') sfx('death'); break;
           case 'fightEnd': {
@@ -230,9 +251,10 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       </div>
       <div className={`qstage${walking ? ' walking' : ''}`} style={{ ['--dur' as string]: `${(ctl.current.skip ? 0 : TRAVEL_MS) / prefs.speed}ms` }}>
         <div className="qground" style={{ backgroundPositionX: `${ground}px` }} />
-        <div className="banner">{banner}</div>
+        <div className="banner">{speech ? '' : banner}</div>
         {actors.map(a => (
           <div key={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''} pose-${a.pose}`} style={{ left: `${a.x}%` }}>
+            {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><span>{speech.text}</span></div>}
             {a.side !== 'prop' && <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />}
             {a.side !== 'prop' && <span className="aname">{a.name.split(' ')[0]}{a.tokens.length ? ` · ${a.tokens.map(tokenLabel).join(', ')}` : ''}</span>}
             {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />

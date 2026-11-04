@@ -33,14 +33,16 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
     'persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.',
+    'speech: their phrasing or delivery habit, if distinctive; otherwise empty.',
+    'speechExample: one short sentence or interjection in their voice, at most twelve words.',
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
-    'Each fits within a hundred forty characters. Style examples from other characters:',
+    'Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:',
     'Persona: Acts like a himbo, but is actually very smart underneath.',
     'Persona: Treats every conversation like a business negotiation, even when flirting.',
     "Persona: Appoints himself everyone's older brother and sulks when nobody needs him.",
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
     'Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.',
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, bio: str });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExample: str, bio: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

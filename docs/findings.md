@@ -111,6 +111,7 @@ Rules:
 - **Short authored pre-encounter exchanges set an accepted dialogue target.** The designer called E-0075 examples excellent, approved little party banter and one sentence when solo, and requested two examples in the next prompt trial. This accepts the writing target, not E-0075 generated candidates or runtime implementation. (E-0075)
 
 - **The designer accepted sparse before/after dialogue and short reactions as the writing shape.** E-0077 compares exact cadence bounds and supplies authored combat/check outcome examples: 2/3/3 selected encounters including the final, one pre-line and one/two post-lines, solo one each. The designer accepted these and allowed interjections; this is design approval, not an empirical playtest or a claim of model reliability. (E-0077, E-0078)
+- **Sparse short merc speech ships through one engine in both UIs without changing rolls.** E-0079 verifies hashed cadence, actual check performer/result, interjections, dead-speaker/late-reply fallbacks and old-save compatibility; 55 focused tests, real CLI, party/solo desktop/narrow GUI and mid-fight Retreat pass. Model voice still varies and invalid phases retain engine fallbacks, with no rewrite calls. (E-0079)
 
 ## Doesn't work
 

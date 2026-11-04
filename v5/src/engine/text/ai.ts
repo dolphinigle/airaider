@@ -11,6 +11,7 @@
 // Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
 
 import { P } from '../params';
+import { ensureDialogue, shortUtterance } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
   ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, ELEMENTS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, RELIC_SKILLS, STYLES,
@@ -116,11 +117,14 @@ const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind 
 /** D-0309: at departure (quest/run.ts startRun). */
 export function runRequest(s: GameState, run: Run): void {
   const q = run.quest, d = q.deal;
+  ensureDialogue(s, run);
   put(s, {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
-    nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill })),
-    fallback: {},
+    nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
+    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
+    speaking: Object.keys(run.dialogue ?? {}).map(Number),
+    fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
   });
 }
 
@@ -137,7 +141,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
-    fallback: { name: m.name, persona: m.persona ?? '', bio: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+    fallback: { name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExample: m.speechExample ?? '', bio: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
 
@@ -303,6 +307,27 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'run': {
+      if (req.party && req.speaking) {
+        const allowed = [...req.party.map(m => m.id), 'actor'];
+        for (const idx of req.speaking) {
+          const n = req.nodes[idx], k = `n${idx + 1}`, o = obj(out[k]);
+          if (!n) continue;
+          const phases = n.kind === 'fight' ? ['before', 'win'] : ['before', 'pass', 'fail'];
+          for (const phase of phases) {
+            const max = phase === 'before' || req.party.length === 1 ? 1 : P.ai.dialogueReplies;
+            const xs = Array.isArray(o[phase]) ? o[phase] as unknown[] : [];
+            const valid = xs.slice(0, max).flatMap((x, j) => {
+              const b = obj(x), text = shortUtterance(b.text), speaker = pickOne(b.speaker, allowed);
+              const actorFirst = n.kind === 'check' && phase !== 'before' && j === 0;
+              if (!text || !speaker || (n.kind === 'fight' && speaker === 'actor') || (actorFirst && speaker !== 'actor')) { bad.push(`${k}.${phase}.${j}`); return []; }
+              return [{ speaker, text }];
+            });
+            // Keep the whole phase fallback when its required performer line failed.
+            f(`${k}.${phase}`, valid.length && !(n.kind === 'check' && phase !== 'before' && valid[0]?.speaker !== 'actor') ? valid : null);
+          }
+        }
+        break;
+      }
       for (const k of ['start', 'win', 'retreat', 'wipe']) f(k, line(out[k], 150, { min: 4 }));
       req.nodes.forEach((n, i) => {
         const o = obj(out[`n${i + 1}`]), k = `n${i + 1}`;
@@ -324,6 +349,8 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 24));
       f('persona', line(out.persona, 140, { min: 8 }));
       f('bio', line(out.bio, 140, { min: 8 }));
+      if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
+      if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
       break;
     }
     case 'abilities': {
@@ -425,6 +452,19 @@ function fixFoeCounts(s: GameState, q: Quest, was: BattleMod[]): void {
 function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || run.quest.id !== req.ref) return;
+  if (req.party && req.speaking) {
+    ensureDialogue(s, run);
+    for (const idx of req.speaking) {
+      if (idx < run.at || run.result) continue; // a late reply never changes a played scene
+      const d = run.dialogue?.[idx];
+      if (!d) continue;
+      for (const phase of ['before', 'win', 'pass', 'fail'] as const) {
+        const value = ok[`n${idx + 1}.${phase}`];
+        if (Array.isArray(value)) d[phase] = value as { speaker: string; text: string }[];
+      }
+    }
+    return;
+  }
   const t = (k: string): string => (typeof ok[k] === 'string' ? ok[k] as string : '');
   run.text = {
     start: t('start'), win: t('win'), retreat: t('retreat'), wipe: t('wipe'),
@@ -455,6 +495,8 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
+  if (typeof ok.speech === 'string') m.speech = ok.speech;
+  if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;

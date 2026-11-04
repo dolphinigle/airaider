@@ -29,7 +29,10 @@ export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; family: string; place: string; atoms: string[];
   foes: string[]; boss: string;
-  nodes: ({ kind: 'fight'; boss: boolean } | { kind: 'check'; skill: string })[];
+  nodes: ({ kind: 'fight'; boss: boolean } | { kind: 'check'; skill: string; endsQuest?: boolean })[];
+  party?: { id: string; name: string; persona: string; speech: string; traits: string[] }[]; // absent on old queued requests
+  speaking?: number[]; // engine-selected node indices, without gameplay RNG
+
 }
 
 /** A met recruit or captive, or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */

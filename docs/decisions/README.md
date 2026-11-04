@@ -365,4 +365,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0356](D-0356-keep-building-upgrade-costs-visible-and-readable.md) | Keep building upgrade costs visible and readable | accepted | designer | 2026-11-04 |
 | [D-0357](D-0357-recruit-ticket-lines-describe-encounters-and-leave-identity-.md) | Ticket lines naturally describe how Unknowns turn up in the quest | proposed | designer | 2026-11-04 |
 | [D-0358](D-0358-mercs-deliver-quest-narration-in-speech-bubbles-using-indivi.md) | Mercs deliver quest narration in speech bubbles using individual speech patterns | accepted | designer | 2026-11-05 |
+| [D-0359](D-0359-quest-dialogue-uses-hashed-selection-and-validated-phase-fal.md) | Quest dialogue uses hashed selection and validated phase fallbacks | accepted | codex | 2026-11-05 |
 <!-- index:end -->

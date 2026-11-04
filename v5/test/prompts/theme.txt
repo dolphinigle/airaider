@@ -2,13 +2,13 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-The player themes a building in their mercenary company's base. Building: Farm, making vegetables. Its job: Farmer, working with Nature (plants and weather).
-The player's theme: "a moonlit herb garden kept by monks".
+The player themes a building in their mercenary company's base. Building: Work Yard, making wood. Its job: Laborer, working with Athletics (climbing and running).
+The player's theme: "a moonlit grove tended by woodcutters".
 
-title: what a Farmer here is called under this theme, one to three words naming the worker, fitting the theme.
+title: what a Laborer here is called under this theme, one to three words naming the worker, fitting the theme.
 flavor: the building card's text, one short sentence on how the place looks under this theme.
-traits: the worker traits that suit this place best, none, one or two, from: Dim, Reckless, Short, Weak, Skinny.
-style: the look a relic here should have, from: Medieval, Gothic, Ancient.
+traits: the worker traits that suit this place best, none, one or two, from: Stubborn, Lustful, Diligent, Fat, Depressive.
+style: the look a relic here should have, from: Medieval, Japanese, Rustic.
 
 === schema
 {
@@ -32,11 +32,11 @@ style: the look a relic here should have, from: Medieval, Gothic, Ancient.
    "items": {
     "type": "string",
     "enum": [
-     "Dim",
-     "Reckless",
-     "Short",
-     "Weak",
-     "Skinny"
+     "Stubborn",
+     "Lustful",
+     "Diligent",
+     "Fat",
+     "Depressive"
     ]
    },
    "minItems": 0,
@@ -46,8 +46,8 @@ style: the look a relic here should have, from: Medieval, Gothic, Ancient.
    "type": "string",
    "enum": [
     "Medieval",
-    "Gothic",
-    "Ancient"
+    "Japanese",
+    "Rustic"
    ]
   }
  }

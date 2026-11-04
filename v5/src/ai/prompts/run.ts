@@ -4,7 +4,7 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { CALLOUT, FAMILY, SKILL, SYSTEM, an, obj, str, type Schema } from './common';
+import { CALLOUT, FAMILY, SKILL, SYSTEM, an, arr, obj, str, strEnum, type Schema } from './common';
 
 /** the challenge shape sample: the first whose skill this run doesn't check, so the model can't copy it (v4) */
 const CHALLENGE: [string, string][] = [
@@ -14,6 +14,7 @@ const CHALLENGE: [string, string][] = [
 ];
 
 export function runPrompt(r: RunReq): AiPrompt {
+  if (r.party && r.speaking) return dialoguePrompt(r);
   const props: Record<string, Schema> = {};
   const lines: string[] = [
     CALLOUT,
@@ -52,4 +53,29 @@ export function runPrompt(r: RunReq): AiPrompt {
   );
   Object.assign(props, { win: str, retreat: str, wipe: str });
   return { name: 'quest_run', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };
+}
+
+/** D-0358: one departure artifact for the selected encounters and all check-result alternatives. */
+function dialoguePrompt(r: RunReq): AiPrompt {
+  const party = r.party!, solo = party.length === 1, props: Record<string, Schema> = {};
+  const bubble = (actor: boolean, n: number) => arr(obj({ speaker: strEnum([...(actor ? ['actor'] : []), ...party.map(m => m.id)]), text: str }), n, 1);
+  const situations = r.speaking!.map(i => {
+    const node = r.nodes[i]!, key = `n${i + 1}`;
+    props[key] = node.kind === 'fight' ? obj({ before: bubble(false, 1), win: bubble(false, solo ? 1 : 2) })
+      : obj({ before: bubble(true, 1), pass: bubble(true, solo ? 1 : 2), fail: bubble(true, solo ? 1 : 2) });
+    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight with ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} obstacle; failure ${node.endsQuest ? 'ends the quest' : 'costs reward and the quest continues'}`}.`;
+  });
+  return { name: 'quest_run', system: [
+    'Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one short sentence or interjection per bubble, at most twelve words.',
+    'before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.',
+    'speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Speak about the situation rather than game rules or payment totals.',
+    'Two examples from another quest, for the writing level:',
+    "Combat, bandit captain: before Lior: I'll get his attention. / win Isolde: You actually thought that through? / Lior: You sound surprised.",
+    "Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.",
+  ].join('\n\n'), user: [
+    `Quest: ${r.title}. ${r.hook}`,
+    `Place: ${r.place}. Foes: ${FAMILY[r.family] ?? r.family}. Details: ${r.atoms.join(', ')}.`,
+    `Participating mercs: ${JSON.stringify(party)}`,
+    ...situations,
+  ].join('\n'), schema: obj(props) };
 }

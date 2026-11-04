@@ -56,6 +56,15 @@ export interface RunText {
   win: string; retreat: string; wipe: string;
 }
 
+/** D-0358: speaker IDs are mercs, or "actor" for the actual check performer. */
+export interface SpeechLine { speaker: string; text: string }
+export interface EncounterDialogue {
+  before: SpeechLine[];
+  win?: SpeechLine[];
+  pass?: SpeechLine[];
+  fail?: SpeechLine[];
+}
+
 /** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
 export interface Plan { quest: string | null; squad: string[] }
 
@@ -74,6 +83,7 @@ export interface Run {
   skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
   log: string[];           // the run's lines (text UI log)
   result: RunResult | null;
+  dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes; optional for older saves
   text?: RunText;          // the run call's lines (D-0309); absent = the engine's lines alone
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
 }
@@ -115,6 +125,7 @@ export type QuestCommand =
   | { t: 'sell'; kind: 'relic' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320)
 
 export type QuestEvent =
+  | { t: 'speech'; unit: string; line: string; index: number; moment: 'before' | 'after'; text: string }
   | { t: 'board'; text: string }
   | { t: 'depart'; quest: string; text: string }
   | { t: 'node'; index: number; kind: 'fight' | 'check'; text: string }

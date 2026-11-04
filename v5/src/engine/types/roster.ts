@@ -76,6 +76,8 @@ export interface Merc {
   needs: Record<string, number>; // last week's score per need (per dread for a captive): the Needs screen
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
+  speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
+  speechExample?: string;  // D-0358: one short remark in that voice
   persona?: string;        // D-0339: temperament and individual twist; optional for older saves
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept

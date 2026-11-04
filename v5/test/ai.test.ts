@@ -64,7 +64,7 @@ describe('requests and prompts (ui-ai.md)', () => {
       expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-weak', 'relic', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
-        expect(p.user.replace(/\bn\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node keys (n1, n2…) are labels, not game numbers
+        expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
         expect(p.system.length + p.user.length).toBeLessThan(2200); // D-0278: short
         const walk = (sc: Sc & { required?: string[]; additionalProperties?: boolean }): void => {
           if (sc.type === 'object') { expect(sc.required).toEqual(Object.keys(sc.properties!)); expect(sc.additionalProperties).toBe(false); Object.values(sc.properties!).forEach(walk); }

@@ -1,0 +1,46 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a human man, once a sailor.\nTraits: Fickle, Patient.\nThey already know Crafting (making and mending).\nThey also know Survival (tracking and the wild), Doctor (wounds and sickness).\nroom: the style they prefer for their room, from: Martial, Japanese, Classical.\nbackground: their exact former trade in one or two words, a specific kind of sailor.\nname: a given name that fits them, starting with Um.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nspeech: their phrasing or delivery habit, if distinctive; otherwise empty.\nspeechExample: one short sentence or interjection in their voice, at most twelve words.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:\nPersona: Acts like a himbo, but is actually very smart underneath.\nPersona: Treats every conversation like a business negotiation, even when flirting.\nPersona: Appoints himself everyone's older brother and sulks when nobody needs him.\nBio: A veteran mercenary who spent his career defending the town and training younger fighters.\nBio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "room",
+      "background",
+      "name",
+      "persona",
+      "speech",
+      "speechExample",
+      "bio"
+    ],
+    "properties": {
+      "room": {
+        "type": "string",
+        "enum": [
+          "Martial",
+          "Japanese",
+          "Classical"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "speech": {
+        "type": "string"
+      },
+      "speechExample": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

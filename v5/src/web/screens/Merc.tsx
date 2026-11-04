@@ -70,7 +70,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <div>
               <h2>{m.name} <Stars n={m.star} /></h2>
               <p className="note">Lv {m.level} {m.captive ? 'captive' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
-              <Profile m={m} />
+              <Profile m={m} voice />
             </div>
           </div>
           <div className="kv">

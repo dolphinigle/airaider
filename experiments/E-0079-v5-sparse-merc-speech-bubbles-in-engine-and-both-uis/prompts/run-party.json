@@ -1,0 +1,232 @@
+{
+  "name": "quest_run",
+  "system": "Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one short sentence or interjection per bubble, at most twelve words.\n\nbefore: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.\n\nspeaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Speak about the situation rather than game rules or payment totals.\n\nTwo examples from another quest, for the writing level:\n\nCombat, bandit captain: before Lior: I'll get his attention. / win Isolde: You actually thought that through? / Lior: You sound surprised.\n\nCrafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.",
+  "user": "Quest: Clear the river ford. Construct foes gather near the river ford.\nPlace: the river ford. Foes: constructs: golems and clockwork. Details: copper, pigs.\nParticipating mercs: [{\"id\":\"m1\",\"name\":\"Lark Northway\",\"persona\":\"\",\"speech\":\"\",\"traits\":[\"Brave\"]},{\"id\":\"m2\",\"name\":\"Fenn Dunmore\",\"persona\":\"\",\"speech\":\"\",\"traits\":[\"Honest\",\"Calm\",\"Craven\"]},{\"id\":\"m3\",\"name\":\"Dara Rook\",\"persona\":\"\",\"speech\":\"\",\"traits\":[\"Fickle\",\"Patient\"]}]\nn4: Performance obstacle; failure costs reward and the quest continues.\nn5: fight with Clockwork Guard, Stone Sentinel, Iron Hound.\nn6: final fight with Forge Golem.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "n4",
+      "n5",
+      "n6"
+    ],
+    "properties": {
+      "n4": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "before",
+          "pass",
+          "fail"
+        ],
+        "properties": {
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "actor",
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "pass": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "actor",
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          },
+          "fail": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "actor",
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          }
+        }
+      },
+      "n5": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "before",
+          "win"
+        ],
+        "properties": {
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "win": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          }
+        }
+      },
+      "n6": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "before",
+          "win"
+        ],
+        "properties": {
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "win": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "enum": [
+                    "m1",
+                    "m2",
+                    "m3"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          }
+        }
+      }
+    }
+  }
+}

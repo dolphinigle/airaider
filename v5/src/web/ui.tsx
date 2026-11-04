@@ -21,10 +21,12 @@ export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; a
 }
 
 /** D-0344: unlabelled Bio, then Persona. Older saves can have only Bio. */
-export function Profile({ m }: { m: Merc }) {
+export function Profile({ m, voice = false }: { m: Merc; voice?: boolean }) {
   return <div className="profile">
     {m.backstory && <p className="flav">{m.backstory}</p>}
     {m.persona && <p className="flav">{m.persona}</p>}
+    {voice && m.speech && <p className="flav">Voice: {m.speech}</p>}
+    {voice && m.speechExample && <p className="flav">“{m.speechExample}”</p>}
   </div>;
 }
 

@@ -1,0 +1,100 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: an elf woman, once a thug.\nTraits: Nimble, Scarred, Honest, Brave.\nThey already know Performance (song and show).\nwork: the two other skills that fit them best, from: Roguery (locks, traps and sneaking), Cooking (food), Athletics (climbing and running), Survival (tracking and the wild).\nbattle: the fighting style that fits them best, from: Animal Companion (a beast at their side), Polearm (a spear or halberd).\nskins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their beast or their weapon.\nroom: the style they prefer for their room, from: Japanese, Elven, Medieval.\nbackground: their exact former trade in one or two words, a specific kind of thug.\nname: a given name that fits them, starting with Um.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nspeech: their phrasing or delivery habit, if distinctive; otherwise empty.\nspeechExample: one short sentence or interjection in their voice, at most twelve words.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:\nPersona: Acts like a himbo, but is actually very smart underneath.\nPersona: Treats every conversation like a business negotiation, even when flirting.\nPersona: Appoints himself everyone's older brother and sulks when nobody needs him.\nBio: A veteran mercenary who spent his career defending the town and training younger fighters.\nBio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "work",
+      "battle",
+      "skins",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "speech",
+      "speechExample",
+      "bio"
+    ],
+    "properties": {
+      "work": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Roguery",
+            "Cooking",
+            "Athletics",
+            "Survival"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "battle": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Animal Companion",
+            "Polearm"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Animal Companion",
+                "Polearm"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Japanese",
+          "Elven",
+          "Medieval"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "speech": {
+        "type": "string"
+      },
+      "speechExample": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

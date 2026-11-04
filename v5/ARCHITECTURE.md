@@ -130,7 +130,7 @@ On v4's shape (D-0208, D-0322, D-0323): the engine never calls a model. Where it
 | kind | made at (hook) | dealt | the AI picks / writes |
 |---|---|---|---|
 | `quest` | each board quest (quest/board.ts `makeBoard`) | family, difficulty, place, two atoms, a goal and a boss word (hashed, E-0040), battle-mod deal, check-skill deal, Unknown's Weak/Resist pairs, drops | mods, checks, pair; foe names, boss, title, hook, a line per Unknown dropped |
-| `run` | departure (quest/run.ts `startRun`) | title, hook, foes, boss, place, atoms, the nodes | start, a line per node (check: + pass / fail with `{m}`), win, retreat, wipe (shown by `aiLine` as the run plays) |
+| `run` | departure (quest/run.ts `startRun`) | title, hook, foes, boss, place, atoms, nodes/terminal failure, party profiles and hashed speaking selection | Short before/result speech for selected encounters. `actor` resolves to the check performer. Old queued calls retain their `{m}` narrative path (D-0358, D-0359) |
 | `recruit` | a met Stranger (roster `reveal`); starters at new game (`fixed`: skills not asked) | race, gender, background, traits, the ticket's words, the wild skill, work and battle deals, the room's Style deal, a name opening, an atom | work and battle picks, battle-skill skins, room Style, background reskin, name, very short backstory |
 | `abilities` | per battle skill once the recruit reply lands (picks still open) | the three abilities in words, the mod offer and count, the weapon skin | ability, mods (at most one "to X"), name |
 | `relic` | an identified relic | Type, the wild quality, subtype deal, a value deal per other quality | subtype, qualities, name |
@@ -158,3 +158,5 @@ React + Vite, the engine imported directly (D-0320, D-0322). `App.tsx` holds the
 D-0353 adds the read-only `prestige` screen, accessible during planning from the top-bar Prestige total or Base. Both UIs read `prestigeBreakdown`; its expected source column uses `previewWeek`’s shared home simulation.
 
 D-0354 records optional `PrestigeState.sourceDetails` at recount. `prestigeContributions` produces totals and itemization together; `prestigeSources` preserves the existing totals API. Old saves without details remain valid.
+
+D-0358/D-0359 add quest/dialogue.ts: hashed selection stored in optional Run.dialogue, short fallback phases and typed speech events. AI replies validate phases independently and cannot rewrite completed nodes. The actual check performer/outcome determines delivery. New optional Merc.speech/speechExample fields come from the existing recruit call. GUI plays bubbles above actors, keeping reading time out of the Retreat combat clock; CLI prints attributed events. Old saves gain fallbacks lazily, with no gameplay RNG consumed.

@@ -65,4 +65,4 @@ export function renderScreen(s: GameState, cs: Choice[]): string {
 }
 
 /** One event as a line (empty to skip). */
-export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.text);
+export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);

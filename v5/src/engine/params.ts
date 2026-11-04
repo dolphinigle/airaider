@@ -197,6 +197,7 @@ export const P = {
     // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
     squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
+    dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
     // quests.md Open details: quest level = the strongest squad's fighting level + this. E-0039 r4 (calib.ts, the sim on the
     // auto-player's squads): easy −1 wins ~93%, medium +0 ~76%, hard +0 (4 fights, 2 mods) ~54%; at +1 / +2 (r2–r3) the
@@ -370,6 +371,9 @@ export const P = {
 
   // ------------------------------------------------------------ AI (stage 6)
   ai: {
+    dialogueWords: 12,       // D-0358: short utterances, including interjections
+    dialogueChars: 100,
+    dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124
     price: [0.1, 0.5],       // D-0124: USD per million input / output tokens (the call log's cost)

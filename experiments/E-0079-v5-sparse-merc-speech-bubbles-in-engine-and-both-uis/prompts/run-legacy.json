@@ -1,0 +1,123 @@
+{
+  "name": "quest_run",
+  "system": "You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.",
+  "user": "Voice: arcade callouts: short present-tense lines, a little wry. Lines from another quest, for the voice only:\n\"The chapel bells ring every night. Make them stop!\" \"Skeletons rise from the water!\" \"{m} swims across and ties off a rope.\"\n\nThe lines of one quest run, in the order the game shows them.\nQuest: Clear the river ford. Construct foes gather near the river ford.\nFoes: Clockwork Guard, Stone Sentinel, Iron Hound (constructs: golems and clockwork). Boss: Forge Golem. Place: the river ford.\nWeave copper or pigs into the start or a fight line.\n\nstart: the first sight on the way in.\nA challenge reads plainly, so a player gets it in one read. One from another quest, for the shape only:\nline \"A rope bridge hangs over the gorge, half its planks gone. Someone has to cross first.\" pass \"{m} crosses plank by plank to the far side.\" fail \"{m} steps on a rotten plank and drops through.\"\nn1: a fight. line: the moment the foes show up.\nn2: a Mining (digging and rock) challenge. line: what is in the way, then \"Someone has to\" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.\nn3: a fight. line: the moment the foes show up.\nn4: a Performance (song and show) challenge. line: what is in the way, then \"Someone has to\" and the job. pass: how {m} does it. fail: how {m}'s try goes wrong.\nn5: a fight. line: the moment the foes show up.\nn6: the boss fight with Forge Golem. line: the moment the boss shows up.\nwin: the last line when the job is done: one image of how it ends.\nretreat: the last line if the squad pulls out, at any step.\nwipe: the last line if the whole squad falls, at any step: a grim image of the place after.\n\nEvery field is one short sentence (a challenge line is two). Fight lines may call foes by their names.\npass and fail name the merc as {m}, written just so; the game puts in the name.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "start",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "win",
+      "retreat",
+      "wipe"
+    ],
+    "properties": {
+      "start": {
+        "type": "string"
+      },
+      "n1": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          }
+        }
+      },
+      "n2": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line",
+          "pass",
+          "fail"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          },
+          "pass": {
+            "type": "string"
+          },
+          "fail": {
+            "type": "string"
+          }
+        }
+      },
+      "n3": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          }
+        }
+      },
+      "n4": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line",
+          "pass",
+          "fail"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          },
+          "pass": {
+            "type": "string"
+          },
+          "fail": {
+            "type": "string"
+          }
+        }
+      },
+      "n5": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          }
+        }
+      },
+      "n6": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line"
+        ],
+        "properties": {
+          "line": {
+            "type": "string"
+          }
+        }
+      },
+      "win": {
+        "type": "string"
+      },
+      "retreat": {
+        "type": "string"
+      },
+      "wipe": {
+        "type": "string"
+      }
+    }
+  }
+}

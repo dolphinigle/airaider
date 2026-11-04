@@ -69,7 +69,7 @@ export function sampleRequests(seed: number): AiRequest[] {
   forgeRequest(x, wearer, kit, `+1 mod: ${kit.mods[0]?.skill ?? 'Doctor'}`);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // a theme, through the engine's command
-  const th = step(s, { t: 'theme', building: 'Farm', text: 'a moonlit herb garden kept by monks' }).state;
+  const th = step(s, { t: 'theme', building: 'Work Yard', text: 'a moonlit grove tended by woodcutters' }).state;
   take(th);
   // a run: the first quest with its squad, then End week
   for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;

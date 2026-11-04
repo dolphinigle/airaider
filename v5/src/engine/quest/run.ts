@@ -9,6 +9,7 @@ import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight } from '../fight';
 import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
 import { aiLine, runRequest } from '../text';
+import { ensureDialogue, speakNode } from './dialogue';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
@@ -144,6 +145,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   aiLine(run, ev, passed ? 'pass' : 'fail', idx, m.name); // D-0309: the AI's line for what the merc did, before the engine's numbers
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
+  speakNode(s, run, idx, passed ? 'pass' : 'fail', ev, m.id);
   if (!run.result) bankDrop(run, node.drop, ev);
 }
 
@@ -156,8 +158,11 @@ export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): v
   if (!run || run.result) return;
   const node = run.quest.nodes[run.at]!, idx = run.at;
   ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
+  ensureDialogue(s, run);
   aiLine(run, ev, 'line', idx);
-  if (node.kind === 'fight') playFight(s, run, idx, ev, retreatAt);
+  const actor = node.kind === 'check' ? checker(living(s, run), node.skill)?.id ?? '' : '';
+  speakNode(s, run, idx, 'before', ev, actor);
+  if (node.kind === 'fight') { playFight(s, run, idx, ev, retreatAt); speakNode(s, run, idx, 'win', ev); }
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';

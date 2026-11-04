@@ -339,3 +339,10 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
   .mrow img.work { width: 128px; height: 96px; }
   .metcard { grid-template-columns: 128px minmax(0, 1fr); }
 }
+
+/* D-0358: short speech above the actual merc, with opaque high-contrast text. */
+.qspeech { position: absolute; bottom: calc(100% + 9px); left: 50%; transform: translateX(-50%); width: clamp(150px, 17vw, 250px); padding: 10px 13px; border: 2px solid #493a29; border-radius: 12px; background: #fff9eb; color: #241c14; font: 600 1rem/1.35 var(--body); text-align: center; z-index: 8; box-shadow: 0 3px 9px #0003; }
+.qspeech::after { content: ''; position: absolute; top: 100%; left: clamp(12px, var(--tail, 50%), calc(100% - 12px)); width: 10px; height: 10px; background: #fff9eb; border-right: 2px solid #493a29; border-bottom: 2px solid #493a29; transform: translate(-50%, -5px) rotate(45deg); }
+@media (max-width: 600px) { .qspeech { width: 150px; padding: 7px 9px; font-size: .85rem; } }
+
+.actor.down:has(.qspeech) { opacity: 1; filter: none; } /* The speaking survivor remains readable. */
