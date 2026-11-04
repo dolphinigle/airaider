@@ -20,34 +20,39 @@ The source pattern is a recognizable outward impression and a specific individua
 
 ## Proposed decision
 
-### Input
+Designer follow-up: "i think we want both then. a persona, then a bio after. propose what the ideal ones first to me."
 
-Add one short, plain **Persona** seed: the outward archetype plus its particular twist, consistent with the merc's personality. Use the survey and art personas as inspiration, not quotas or mandatory labels. For the requested Ryekie-type:
+Show **Persona first, Bio underneath**. Persona explains what the person is like now: recognizable outward manner, plus their particular second side. Bio gives a little personal history and a concrete reason they joined. The two fields complement each other rather than repeating the same description.
 
-> Persona: loud, sunny musclehead; acts dense, but is actually sharp and reads people well.
+These paired samples are current drafts for the designer, not outputs from E-0052. That lab supports the personality direction; it did not test the new paired format. Review the ideal examples before writing or testing another runtime prompt.
 
-Replace the recruit's `First seen as` flavor line with this input; use the same call and keep its skill deals, room, trade and naming fields. Do not change the ability-naming prompt (D-0335). A different golden himbo may still be honestly dim; the supplied individual twist makes that distinction.
+### Ryekie-type
 
-### System wording
+**Persona:** A loud, affectionate show-off with a sharp mind nobody expects.
 
-> You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+**Bio:** He spent years guarding caravans and quietly negotiating their contracts. He joined after his captain claimed the credit for his last deal.
 
-This also resolves the zero-context reader's existing conflict between a blanket number-word ban and literal menu labels such as Two-handed.
+### Stern protector
 
-### Bio instruction
+**Persona:** A stern perfectionist who struggles to say anything kind, but always notices who needs looking after.
 
-> bio: introduce who he is now in a sentence under one hundred forty characters. Make the supplied persona and its twist clear through everyday behaviour.
+**Bio:** She left the city watch after refusing to arrest striking dockworkers. Mercenary pay keeps her fed while the case against her stays open.
 
-Use the appropriate pronouns. This replaces the origin/enlistment instruction rather than adding another rule. The output is called `bio`; the engine can keep its existing stored backstory field and 140-character validation. No extra AI call.
+### Selfish cynic
 
-### Samples from the tested D prompt
+**Persona:** A charming, selfish opportunist who treats every cause as somebody else's business.
 
-- **Ryekie-type:** "Rurik laughs loud, shares his stew, and plays the fool; then he spots the lie in your smile and knows exactly who needs watching."
-- **Aloof soldier:** "Cold to strangers, Runa checks every strap and quietly saves the best meal for the few she trusts."
-- **Selfish cynic:** "Corvin mocks every noble cause, pockets the coin first, and stays loyal only while the pay keeps coming."
+**Bio:** He guided soldiers through the border marshes until peace emptied his purse. A mercenary company offers steadier work and better customers to cheat.
 
-Full rendered prompts, schemas, reader audit and [all compared samples](../../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/samples/comparison.md) are in E-0052.
+### Intended shape
+
+- Persona: a short sentence, around a dozen to twenty words.
+- Bio: a couple of short sentences, around twenty-five to thirty-five words.
+- Both appear on the character card and are written in the existing recruit call. The bio's history can support the persona while adding something new.
+- Keep the existing skill deals, room, trade and naming tasks. Leave ability naming alone (D-0335). Use archetypes as inspiration, not quotas.
+
+The precise prompt and output limits follow the designer's read of these ideals. The earlier 140-character single-bio recommendation is replaced by this paired proposal; it is not a constraint on the draft examples.
 
 ## Consequences
 
-Await the designer's read. Runtime prompts, schemas, character generation and the approved art table remain unchanged in this proposal pass. If accepted, wire the persona seed and bio field into the existing recruit call, keep GUI/CLI parity, and validate the field against the same fallback rules. Existing bios would stay until separately requested.
+Await review of the paired examples first. Runtime prompts, schemas, character generation and the approved art table remain unchanged. If the designer likes this direction, test a concise prompt that writes both fields in the existing single recruit call, then implement the accepted format in GUI and CLI. Existing bios would stay until separately requested.
