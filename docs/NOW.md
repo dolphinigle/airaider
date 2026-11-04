@@ -8,7 +8,9 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): fewer rolled skill slots shipped
+## Current task (2026-11-04): ten more starter seeds verified
+
+**E-0060 complete:** designer requested "find 10 more" after reviewing the refreshed wolfkin table. Ten additional distinct Strong 4★ wolfkin male Two-handed-art founders pass full newGame and the actual offline CLI; highest-star ties allowed. Both D-0345 seed batches are current (twenty choices below). No code changes or AI spend. No task or approval in flight; next is designer playtest feedback.
 
 **D-0345 accepted and implemented:** rolled skill slots now use 2/3/4/5/6/7 at 5/55/37/2.7/0.29/0.01%. Designer approved the table ("sounds good"). Mean 3.3831 slots, down from 4.3; one or two battle skills still share one slot, giving 3.7831 actual rolled skills on average and a 2–8 actual range. Default common skills, weak abilities and starter coverage grants are outside the roll budget. Existing mercs retain their skills. E-0059's 100,000 real rolls match; 75 roster/AI tests and typecheck pass. Ten refreshed Strong 4★ wolfkin male Two-handed-art seeds passed full engine and actual CLI checks (see below). No implementation or design approval in flight. Next: designer plays and brings feedback; full balance round 11 remains backlog.
 
@@ -49,6 +51,8 @@
 - [E-0052](../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/): earlier single-field comparisons; these are evidence, not the final paired prompt. [E-0048](../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/) and E-0041's approved table are the archetype/art sources.
 
 ### Playtest seeds
+
+Additional [E-0060](../experiments/E-0060-v5-ten-more-strong-wolfkin-two-handed-starter-seeds/) batch: **123162, 176482, 179772, 183937, 184886, 189140, 201501, 209066, 237955, 248620**. Same requirements, no repeats from any earlier offered list; comparison table in the experiment.
 
 [E-0059](../experiments/E-0059-v5-fewer-rolled-skill-slots-with-rare-extremes/) refreshed and verified **31757, 32388, 52487, 53000, 56458, 57533, 91673, 96699, 101370, 113943** after D-0345: 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Skills/stats comparison is in the experiment. The E-0049 list is historical and was replaced after the count change reshuffled rolls. Handover was read and deleted as requested; no replacement handover file was created.
 
