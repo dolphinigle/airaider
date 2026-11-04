@@ -1,0 +1,1753 @@
+{
+  "seedsChecked": 180565,
+  "results": [
+    {
+      "seed": 22628,
+      "name": "Tamsin Holt",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 12,
+        "DEX": 9,
+        "INT": 9,
+        "CHA": 11,
+        "CON": 8
+      },
+      "hp": 98,
+      "power": 25,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Animal Handling": 5,
+        "Leadership": 3.5,
+        "Intimidation": 5,
+        "Tailoring": 4.5,
+        "Two-handed": 5,
+        "Unarmed": 2
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/splash-attack",
+          "mods": [
+            {
+              "mod": "Quick"
+            },
+            {
+              "mod": "Evasive"
+            },
+            {
+              "mod": "to",
+              "type": "Chaos"
+            },
+            {
+              "mod": "Charging"
+            }
+          ],
+          "name": "Splash Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/splash-attack",
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes"
+            ],
+            "offer": [
+              {
+                "mod": "Quick"
+              },
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Charging"
+              },
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Unarmed",
+          "ability": "unarmed/quick-strike",
+          "mods": [
+            {
+              "mod": "Slayer"
+            }
+          ],
+          "name": "Quick Strike",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "unarmed/heavy-strike",
+              "unarmed/quick-strike",
+              "unarmed/evasive-quick-strike"
+            ],
+            "offer": [
+              {
+                "mod": "Slayer"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              }
+            ],
+            "take": 1
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Knight"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "mark",
+          "name": "Scarred"
+        },
+        {
+          "kind": "personality",
+          "name": "Greedy"
+        },
+        {
+          "kind": "mood",
+          "name": "Sanguine"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Dara Thorne",
+          "art": "dragonkin-woman/doctor",
+          "battle": []
+        },
+        {
+          "name": "Dara Stone",
+          "art": "catkin-man/mining",
+          "battle": []
+        }
+      ]
+    },
+    {
+      "seed": 31757,
+      "name": "Hale Ironside",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 8,
+        "DEX": 7,
+        "INT": 12,
+        "CHA": 13,
+        "CON": 12
+      },
+      "hp": 102,
+      "power": 23,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Tailoring": 2.5,
+        "Survival": 4.5,
+        "Two-handed": 4.5,
+        "Polearm": 1.5
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/attack-all-foes",
+          "mods": [
+            {
+              "mod": "Evasive"
+            },
+            {
+              "mod": "Warded"
+            },
+            {
+              "mod": "Leech"
+            },
+            {
+              "mod": "to",
+              "type": "Chaos"
+            }
+          ],
+          "name": "Attack All Foes",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Slow Start"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Polearm",
+          "ability": "polearm/two-foe-attack",
+          "mods": [],
+          "name": "Two-Foe Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "polearm/attack-all-foes",
+              "polearm/sure-strike",
+              "polearm/two-foe-attack"
+            ],
+            "offer": [],
+            "take": 0
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Witch"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "mark",
+          "name": "Scarred"
+        },
+        {
+          "kind": "personality",
+          "name": "Brave"
+        },
+        {
+          "kind": "personality",
+          "name": "Honest"
+        },
+        {
+          "kind": "personality",
+          "name": "Fickle"
+        },
+        {
+          "kind": "mood",
+          "name": "Pessimist"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Wren Fallow",
+          "art": "wolfkin-man/tailoring",
+          "battle": [
+            "Weapon and Shield",
+            "Dual Wield"
+          ]
+        },
+        {
+          "name": "Zed Greaves",
+          "art": "catkin-man/doctor",
+          "battle": []
+        }
+      ]
+    },
+    {
+      "seed": 39738,
+      "name": "Ulla Marsh",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 12,
+        "DEX": 11,
+        "INT": 9,
+        "CHA": 10,
+        "CON": 6
+      },
+      "hp": 96,
+      "power": 25,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 2.5,
+        "Negotiation": 3.5,
+        "Crafting": 4,
+        "Lore": 2,
+        "Weapon and Shield": 3.5,
+        "Two-handed": 4.5
+      },
+      "battle": [
+        {
+          "skill": "Weapon and Shield",
+          "ability": "weapon-and-shield/guarding-attack",
+          "mods": [
+            {
+              "mod": "Charging"
+            },
+            {
+              "mod": "Wounding"
+            },
+            {
+              "mod": "Heavy"
+            }
+          ],
+          "name": "Guarding Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "weapon-and-shield/crippling-attack",
+              "weapon-and-shield/weakening-attack",
+              "weapon-and-shield/guarding-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Charging"
+              },
+              {
+                "mod": "Wounding"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "to",
+                "type": "Fire"
+              }
+            ],
+            "take": 3
+          }
+        },
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/attack-all-foes",
+          "mods": [
+            {
+              "mod": "to",
+              "type": "Fire"
+            },
+            {
+              "mod": "Cleaving"
+            },
+            {
+              "mod": "Quick"
+            }
+          ],
+          "name": "Attack All Foes",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "to",
+                "type": "Fire"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Quick"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              },
+              {
+                "mod": "Leech"
+              }
+            ],
+            "take": 3
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Farmer"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "personality",
+          "name": "Deceitful"
+        },
+        {
+          "kind": "personality",
+          "name": "Wrathful"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Sela Rook",
+          "art": "human-woman/alchemy",
+          "battle": []
+        },
+        {
+          "name": "Nox Dunmore",
+          "art": "human-woman/leadership",
+          "battle": []
+        }
+      ]
+    },
+    {
+      "seed": 77295,
+      "name": "Cato Marsh",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 9,
+        "DEX": 9,
+        "INT": 9,
+        "CHA": 9,
+        "CON": 9
+      },
+      "hp": 99,
+      "power": 25,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1.5,
+        "Tailoring": 2.5,
+        "Crafting": 4,
+        "Two-handed": 4.5,
+        "Berserk": 3.5
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/heavy-strike",
+          "mods": [
+            {
+              "mod": "Slayer"
+            },
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "Quick"
+            },
+            {
+              "mod": "to",
+              "type": "Lightning"
+            }
+          ],
+          "name": "Heavy Strike",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Slayer"
+              },
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "Quick"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "Evasive"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Berserk",
+          "ability": "berserk/desperate-attack",
+          "mods": [
+            {
+              "mod": "Heavy"
+            },
+            {
+              "mod": "Cleaving"
+            }
+          ],
+          "name": "Desperate Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "berserk/desperate-attack",
+              "berserk/mighty-attack",
+              "berserk/mighty-bracing-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Slow Start"
+              },
+              {
+                "mod": "Potent"
+              }
+            ],
+            "take": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Laborer"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "mark",
+          "name": "Sharp-eyed"
+        },
+        {
+          "kind": "personality",
+          "name": "Craven"
+        },
+        {
+          "kind": "personality",
+          "name": "Patient"
+        },
+        {
+          "kind": "mood",
+          "name": "Depressive"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Ash Rook",
+          "art": "human-woman/animal-companion",
+          "battle": [
+            "Animal Companion",
+            "Polearm"
+          ]
+        },
+        {
+          "name": "Wren Dunmore",
+          "art": "wolfkin-man/performance",
+          "battle": [
+            "Polearm",
+            "Unarmed"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 96699,
+      "name": "Cato Ashford",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 8,
+        "DEX": 11,
+        "INT": 9,
+        "CHA": 7,
+        "CON": 11
+      },
+      "hp": 101,
+      "power": 28,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Negotiation": 5,
+        "Unarmed": 3.5,
+        "Two-handed": 5
+      },
+      "battle": [
+        {
+          "skill": "Unarmed",
+          "ability": "unarmed/quick-strike",
+          "mods": [
+            {
+              "mod": "to",
+              "type": "Fire"
+            },
+            {
+              "mod": "Accurate"
+            },
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "Guarded"
+            }
+          ],
+          "name": "Quick Strike",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "unarmed/heavy-strike",
+              "unarmed/evasive-quick-strike",
+              "unarmed/quick-strike"
+            ],
+            "offer": [
+              {
+                "mod": "to",
+                "type": "Fire"
+              },
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Slow Start"
+              },
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Leech"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/attack-all-foes",
+          "mods": [
+            {
+              "mod": "Accurate"
+            },
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "Slayer"
+            },
+            {
+              "mod": "Heavy"
+            }
+          ],
+          "name": "Attack All Foes",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack",
+              "two-handed/heavy-strike"
+            ],
+            "offer": [
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "Slayer"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Wounding"
+              },
+              {
+                "mod": "Quick"
+              }
+            ],
+            "take": 4
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Apprentice"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "personality",
+          "name": "Cynical"
+        },
+        {
+          "kind": "personality",
+          "name": "Deceitful"
+        },
+        {
+          "kind": "mood",
+          "name": "Sanguine"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Tamsin Stone",
+          "art": "wolfkin-man/performance",
+          "battle": [
+            "Shooting",
+            "Weapon and Shield"
+          ]
+        },
+        {
+          "name": "Kael Thorne",
+          "art": "orc-woman/smithing",
+          "battle": []
+        }
+      ]
+    },
+    {
+      "seed": 111979,
+      "name": "Ulla Marsh",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 13,
+        "DEX": 13,
+        "INT": 9,
+        "CHA": 10,
+        "CON": 9
+      },
+      "hp": 99,
+      "power": 30,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Tailoring": 3.5,
+        "Alchemy": 3.5,
+        "Cooking": 3.5,
+        "Two-handed": 4.5,
+        "Berserk": 4.5
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/attack-all-foes",
+          "mods": [
+            {
+              "mod": "Cleaving"
+            },
+            {
+              "mod": "Guarded"
+            },
+            {
+              "mod": "to",
+              "type": "Lightning"
+            },
+            {
+              "mod": "Evasive"
+            }
+          ],
+          "name": "Attack All Foes",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Keen"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Berserk",
+          "ability": "berserk/desperate-attack",
+          "mods": [
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "Evasive"
+            },
+            {
+              "mod": "Cleaving"
+            },
+            {
+              "mod": "to",
+              "type": "Frost"
+            }
+          ],
+          "name": "Desperate Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "berserk/mighty-attack",
+              "berserk/mighty-bracing-attack",
+              "berserk/desperate-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              },
+              {
+                "mod": "to",
+                "type": "Fire"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "Wounding"
+              }
+            ],
+            "take": 4
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Laborer"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "personality",
+          "name": "Calm"
+        },
+        {
+          "kind": "personality",
+          "name": "Greedy"
+        },
+        {
+          "kind": "personality",
+          "name": "Diligent"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Ash Rook",
+          "art": "orc-man/cooking",
+          "battle": [
+            "Shooting",
+            "Dual Wield"
+          ]
+        },
+        {
+          "name": "Sela Dunmore",
+          "art": "dragonkin-woman/athletics",
+          "battle": []
+        }
+      ]
+    },
+    {
+      "seed": 122194,
+      "name": "Vane Ashford",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 8,
+        "DEX": 10,
+        "INT": 5,
+        "CHA": 10,
+        "CON": 9
+      },
+      "hp": 99,
+      "power": 28,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Performance": 2.5,
+        "Intimidation": 2.5,
+        "Frost Magic": 5,
+        "Two-handed": 5
+      },
+      "battle": [
+        {
+          "skill": "Frost Magic",
+          "ability": "frost-magic/random-hits",
+          "mods": [
+            {
+              "mod": "Quick"
+            },
+            {
+              "mod": "Warded"
+            },
+            {
+              "mod": "Heavy"
+            },
+            {
+              "mod": "Keen"
+            }
+          ],
+          "name": "Random Hits",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "frost-magic/weakening-attack-all",
+              "frost-magic/heavy-strike",
+              "frost-magic/random-hits"
+            ],
+            "offer": [
+              {
+                "mod": "Quick"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "Charging"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "Accurate"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/attack-all-foes",
+          "mods": [
+            {
+              "mod": "Evasive"
+            },
+            {
+              "mod": "Heavy"
+            },
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "to",
+              "type": "Chaos"
+            },
+            {
+              "mod": "Focused"
+            }
+          ],
+          "name": "Attack All Foes",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/attack-all-foes",
+              "two-handed/heavy-strike",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              },
+              {
+                "mod": "Slayer"
+              }
+            ],
+            "take": 5
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Mercenary"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "personality",
+          "name": "Fickle"
+        },
+        {
+          "kind": "personality",
+          "name": "Kind"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Jory Stone",
+          "art": "catkin-woman/performance",
+          "battle": []
+        },
+        {
+          "name": "Edda Thorne",
+          "art": "catkin-woman/single-weapon",
+          "battle": [
+            "Single Weapon",
+            "Shooting"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 135373,
+      "name": "Hale Vale",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 9,
+        "DEX": 14,
+        "INT": 14,
+        "CHA": 7,
+        "CON": 11
+      },
+      "hp": 101,
+      "power": 30,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Roguery": 4,
+        "Tailoring": 2.5,
+        "Cooking": 3.5,
+        "Crafting": 3.5,
+        "Shooting": 4.5,
+        "Two-handed": 5
+      },
+      "battle": [
+        {
+          "skill": "Shooting",
+          "ability": "shooting/random-hits",
+          "mods": [
+            {
+              "mod": "Keen"
+            },
+            {
+              "mod": "to",
+              "type": "Chaos"
+            },
+            {
+              "mod": "Heavy"
+            },
+            {
+              "mod": "Accurate"
+            }
+          ],
+          "name": "Random Hits",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "shooting/heavy-sure-strike",
+              "shooting/back-line-strike",
+              "shooting/random-hits"
+            ],
+            "offer": [
+              {
+                "mod": "Keen"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Wounding"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "Guarded"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/heavy-strike",
+          "mods": [
+            {
+              "mod": "to",
+              "type": "Chaos"
+            },
+            {
+              "mod": "Slow Start"
+            },
+            {
+              "mod": "Slayer"
+            },
+            {
+              "mod": "Cleaving"
+            }
+          ],
+          "name": "Heavy Strike",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/attack-all-foes",
+              "two-handed/heavy-strike",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Slow Start"
+              },
+              {
+                "mod": "Slayer"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Charging"
+              },
+              {
+                "mod": "Guarded"
+              }
+            ],
+            "take": 4
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Priest"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "personality",
+          "name": "Cruel"
+        },
+        {
+          "kind": "personality",
+          "name": "Calm"
+        },
+        {
+          "kind": "personality",
+          "name": "Cynical"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Mira Greaves",
+          "art": "dragonkin-man/berserk",
+          "battle": [
+            "Dual Wield",
+            "Berserk"
+          ]
+        },
+        {
+          "name": "Vane Fallow",
+          "art": "human-woman/animal-handling",
+          "battle": [
+            "Throwing",
+            "Two-handed"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 135496,
+      "name": "Wren Vale",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 12,
+        "DEX": 12,
+        "INT": 7,
+        "CHA": 9,
+        "CON": 10
+      },
+      "hp": 100,
+      "power": 30,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 1,
+        "Mining": 1,
+        "Doctor": 4,
+        "Crafting": 4.5,
+        "Survival": 2.5,
+        "Animal Handling": 4,
+        "Roguery": 2.5,
+        "Two-handed": 5,
+        "Shooting": 5
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/splash-attack",
+          "mods": [
+            {
+              "mod": "to",
+              "type": "Fire"
+            },
+            {
+              "mod": "Heavy"
+            },
+            {
+              "mod": "Slayer"
+            },
+            {
+              "mod": "Warded"
+            }
+          ],
+          "name": "Splash Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes",
+              "two-handed/splash-attack"
+            ],
+            "offer": [
+              {
+                "mod": "to",
+                "type": "Fire"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Slayer"
+              },
+              {
+                "mod": "Warded"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Charging"
+              }
+            ],
+            "take": 4
+          }
+        },
+        {
+          "skill": "Shooting",
+          "ability": "shooting/heavy-sure-strike",
+          "mods": [
+            {
+              "mod": "Potent"
+            },
+            {
+              "mod": "Guarded"
+            },
+            {
+              "mod": "Leech"
+            },
+            {
+              "mod": "to",
+              "type": "Chaos"
+            }
+          ],
+          "name": "Heavy Sure Strike",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "shooting/heavy-sure-strike",
+              "shooting/back-line-strike",
+              "shooting/random-hits"
+            ],
+            "offer": [
+              {
+                "mod": "Potent"
+              },
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "to",
+                "type": "Chaos"
+              },
+              {
+                "mod": "Cleaving"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Evasive"
+              },
+              {
+                "mod": "to",
+                "type": "Frost"
+              }
+            ],
+            "take": 4
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Monk"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "mark",
+          "name": "Sharp-eyed"
+        },
+        {
+          "kind": "personality",
+          "name": "Calm"
+        },
+        {
+          "kind": "personality",
+          "name": "Cruel"
+        },
+        {
+          "kind": "personality",
+          "name": "Greedy"
+        },
+        {
+          "kind": "mood",
+          "name": "Sanguine"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Wren Greaves",
+          "art": "dragonkin-woman/alchemy",
+          "battle": []
+        },
+        {
+          "name": "Cato Fallow",
+          "art": "dragonkin-man/leadership",
+          "battle": [
+            "Two-handed",
+            "Polearm"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 180565,
+      "name": "Sela Ironside",
+      "star": 4,
+      "art": "wolfkin-man/two-handed",
+      "attrs": {
+        "STR": 11,
+        "DEX": 9,
+        "INT": 8,
+        "CHA": 11,
+        "CON": 11
+      },
+      "hp": 101,
+      "power": 27,
+      "skills": {
+        "Nature": 1,
+        "Athletics": 2.5,
+        "Mining": 1,
+        "Lore": 3,
+        "Cooking": 1.5,
+        "Two-handed": 3.5,
+        "Holy Magic": 3
+      },
+      "battle": [
+        {
+          "skill": "Two-handed",
+          "ability": "two-handed/splash-attack",
+          "mods": [
+            {
+              "mod": "Guarded"
+            },
+            {
+              "mod": "Focused"
+            },
+            {
+              "mod": "Quick"
+            }
+          ],
+          "name": "Splash Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "two-handed/splash-attack",
+              "two-handed/heavy-strike",
+              "two-handed/attack-all-foes"
+            ],
+            "offer": [
+              {
+                "mod": "Guarded"
+              },
+              {
+                "mod": "Focused"
+              },
+              {
+                "mod": "Quick"
+              },
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Leech"
+              },
+              {
+                "mod": "Keen"
+              }
+            ],
+            "take": 3
+          }
+        },
+        {
+          "skill": "Holy Magic",
+          "ability": "holy-magic/empowering-attack",
+          "mods": [
+            {
+              "mod": "Accurate"
+            },
+            {
+              "mod": "Charging"
+            },
+            {
+              "mod": "to",
+              "type": "Lightning"
+            }
+          ],
+          "name": "Empowering Attack",
+          "skin": null,
+          "deal": {
+            "abilities": [
+              "holy-magic/rallying-attack",
+              "holy-magic/empowering-attack-all",
+              "holy-magic/empowering-attack"
+            ],
+            "offer": [
+              {
+                "mod": "Accurate"
+              },
+              {
+                "mod": "Charging"
+              },
+              {
+                "mod": "to",
+                "type": "Lightning"
+              },
+              {
+                "mod": "Slow Start"
+              },
+              {
+                "mod": "Heavy"
+              },
+              {
+                "mod": "Wounding"
+              }
+            ],
+            "take": 3
+          }
+        }
+      ],
+      "traits": [
+        {
+          "kind": "race",
+          "name": "wolfkin"
+        },
+        {
+          "kind": "gender",
+          "name": "man"
+        },
+        {
+          "kind": "background",
+          "name": "Mercenary"
+        },
+        {
+          "kind": "body",
+          "name": "Strong"
+        },
+        {
+          "kind": "body",
+          "name": "Fat"
+        },
+        {
+          "kind": "mark",
+          "name": "Sharp-eyed"
+        },
+        {
+          "kind": "personality",
+          "name": "Greedy"
+        },
+        {
+          "kind": "personality",
+          "name": "Quiet"
+        }
+      ],
+      "companions": [
+        {
+          "name": "Kael Fallow",
+          "art": "human-woman/negotiation",
+          "battle": [
+            "Single Weapon",
+            "Lightning Magic"
+          ]
+        },
+        {
+          "name": "Ines Greaves",
+          "art": "wolfkin-woman/dual-wield",
+          "battle": [
+            "Polearm",
+            "Dual Wield"
+          ]
+        }
+      ]
+    }
+  ]
+}

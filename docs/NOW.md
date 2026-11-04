@@ -12,7 +12,8 @@
 
 - Handover received: read the shared rules, records skill, status, findings, vision, docs map, architecture and play guide. `CLAUDE.md` now points to `AGENTS.md` for one shared set of rules; no separate Codex notes needed.
 - Designer request: "your first task after is to find a new game seed that has a wolfkin male with TWO HANDED as its highest star skill, and the STRONG trait at four star so i can use the seeds to play (find 10 seeds for me to hoose)".
-- In flight: find and verify 10 seeds against the current starter generator, offline. Then wait for the designer's playtest feedback. Balance round 11 remains backlog, not a task to start unasked.
+- Done: [E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/) searched 180,565 seeds and verified 10 through full `newGame`, the art selector, and the offline text UI. All are 4★ Strong wolfkin men with the Two-handed portrait (highest-star ties allowed). Seeds: **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**. Comparison and full traits are in E-0049.
+- Next: the designer chooses a seed, plays, and brings feedback. No implementation is in flight. Balance round 11 remains backlog, not a task to start unasked.
 - AI for agent tests/labs stays off. Claude stand-ins or OpenAI spending require the designer's explicit authorization.
 
 ## Where we are (2026-11-03)
@@ -87,7 +88,7 @@
 ### Still open
 - **Balancer:** the auto-player (policy.ts `fitFighters`) should count weak-only mercs by Power; then re-bench with D-0331 to D-0334 in.
 - **After that re-bench:** restore `balance-r7.test.ts` "check skills vary" to 3 skills with the top under 50%.
-- **The designer plays** and brings feedback. Seeds with a 4★ wolfkin man (Strong, Two-handed as his top skill): 47769, 180727, 367595, 398944, 450345, 561108, 135373, 449456, 346135, 189140 (on the code of that time; later skill changes reshuffle them).
+- **The designer plays** and brings feedback. Use the current verified seed list in E-0049 above; the older seed list was replaced after skill changes reshuffled the rolls.
 
 ## How far the balancer has gone (D-0321 metrics, balance.md §2)
 
