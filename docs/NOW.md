@@ -69,8 +69,33 @@
   - Men: revealing 23%, skimpy 18%, non-revealing body-hugging 14%, armored 14%, skintight 13%, non-revealing plain 11%, uniform 7% (plain 4, hugging 3), costume 1%.
   - Women: revealing 26%, skintight 23%, skimpy 17%, uniform 19% (plain 11, hugging 8), non-revealing 10% (hugging 6, plain 4), armored 5%, costume 1%.
 
-### In flight: the E-0041 table redo, done; waiting on the designer's review
-- **Approved (2026-11-04): "keep frost magic wolf. the rest are ok, you may begin."** That means 186 sheets (174 regen and 12 new, about $1.67 at low). The specs are rewritten (workflow `wf_6871cc45-ef9`; all pass `spec-check.mjs`). The 186 sheets are generated ($1.75; old sheets in E-0041 `raw/set-v1/`). The image check (workflow `wf_c179dc31-00a`) is paused at 48 of 186 over token limits; resume it from cache. The flagged sheets so far are in the E-0041 README. Re-rolls are proposed to the designer, never run unasked. Then: move the old regen sheets to `raw/set-v1/`, run `set.mjs`, check the images and **propose** the re-rolls to the designer, without regenerating first (designer, 2026-11-04). The table is in `table/redo-v2.json`; the review page is https://claude.ai/artifact/NE6GzYBvVtMKZh3fQBWNW6.
+### In flight: the E-0041 art redo, at step 1–2 of the agreed plan
+- **The plan (designer, 2026-11-04): "ok finish part (1) and (2) then ask for me yea is the plan?"**
+  1. Finish the image check.
+  2. Propose the re-rolls.
+  3. Ask the designer, and re-roll only the sheets they pick.
+- **Done so far:**
+  - The table was approved ("keep frost magic wolf. the rest are ok, you may begin."): 174 regenerated plus 12 new Berserk sheets.
+  - The specs were rewritten with the earlier runs' lessons and sexy SFW hurt poses (men's tops burst open; `hurtTears` in `prompt.mjs`).
+  - All 186 sheets are generated ($1.75 at low; the set has cost $8.85 in all). The old sheets are in E-0041 `raw/set-v1/`.
+  - Gallery of the new sheets: https://claude.ai/artifact/Kznuh7gxJgiionieddtRQQ (built from the scratchpad `gallery/`; the 7 early flags are outlined).
+  - Table review page: https://claude.ai/artifact/NE6GzYBvVtMKZh3fQBWNW6 (previous account).
+- **Running:** the image check, workflow `wf_c179dc31-00a` (task `wiuqsk77n`). Claude agents only, no OpenAI.
+  - It is resumed from cache. The first 48 sheets are done; the run had paused when the first account hit its weekly limit.
+  - Its script is `~/.claude/projects/-home-irvan-airaider/6c93706d-dca2-4574-8e43-c779fa62031f/workflows/scripts/unit-art-image-check-wf_05653741-fe7.js`.
+  - Its `args.sheets` is `[[key, skill, slug, action], ...]` for every non-keep row of E-0041 `table/redo-v2.json`, in table order (slug = the skill lowercased and hyphenated). To resume: `{scriptPath, resumeFromRunId: "wf_c179dc31-00a", args}`.
+  - The output is `{verdicts, confirmed}`. Each verdict gives severity (reroll, minor or ok), the issues and the fix (reroll or spec, plus spec_change). For each sheet flagged reroll, a second agent tries to refute the flag (`confirm.real`).
+- **Next, when it finishes:**
+  1. Save the output to E-0041 `raw/image-check-v2.json`.
+  2. Build a proposal page: every confirmed re-roll with its image, issue and fix (plain re-roll or a spec change), the "minor" ones listed as optional, and the cost (about $0.009 a sheet). Ask the designer to pick.
+  3. Also propose the wolfkin-man Berserk, from Claude's own spot-check: a wolf head on a body that reads as skin. It needs a spec fix using the fur lessons.
+- **After the designer picks:**
+  1. Make the spec changes, then re-roll the picks with `set.mjs` (first move the old sheets to `raw/set-v1/`).
+  2. Run `v5/scripts/cut-unit-sheets.py` to put the sheets into the game; Berserk is new.
+  3. Write the E-0041 record and a findings entry, then commit.
+- **Rules in force:**
+  - Image re-rolls are proposed first and never run unasked (designer).
+  - The designer said the account's tokens were low (2026-11-04), so keep agent use lean.
 
 #### How it was run (workflow `wf_d3f2aa68-e4e`)
 - **The designer's brief:** "start with four rows per entry: body type, archetype (with sub), cltohing (with sub), and whether this needs to be regenned or resue.d iterate over it, dont just "once and done"".
