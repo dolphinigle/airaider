@@ -67,7 +67,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 ### Rolling a merc's skills
 One reveal call builds the merc (D-0298, D-0304):
 1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character is rolled at 4★, stands first in the roster and is the one sure to fight, with two real battle skills; the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
-2. **Starred-skill count:** 2: 10%, 3: 20%, 4: 25%, 5: 25%, 6: 15%, 7: 5% (sketch); it ignores the merc's star. Battle skills, one or two, take one slot of it together (D-0298).
+2. **Starred-skill slots:** 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.29%, 7: 0.01% (D-0345, replacing D-0298's count sketch). Mean 3.3831 slots; 92% roll 3–4. It ignores the merc's star. Battle skills, one or two, take one slot together (D-0298). Two battle skills therefore make the actual rolled-skill total one higher: 2–8 overall, averaging 3.7831 under the normal battle-count roll. Default 1★ common skills and weak abilities are outside this budget. Existing mercs retain their skills; this affects new rolls.
 3. **Each slot's star** is rolled from a distribution over 1½★–5★ tilted by the merc's star; working weight q^steps with q = 0.4 × 4^((merc★ − 1)/4), sketch (D-0298).
 4. **One wild skill, completely random,** sits outside the deal (D-0298, D-0304).
 5. **The deal:** about 2 × the remaining count, plain random, slightly skewed by the background; it holds no more minimum-star skills than there are rolled stars that meet them. Battle skills are dealt in the same call when the merc has the combat slot (about 4 for 2) (D-0298).

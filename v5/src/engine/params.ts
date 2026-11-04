@@ -135,7 +135,7 @@ export const P = {
     skillAttr: 0.1,          // D-0325 (D-0324): a skill's level × (1 + 0.1 × (its attribute − 10)), at home and in checks
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
     battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
-    starredCount: [[2, 10], [3, 20], [4, 25], [5, 25], [6, 15], [7, 5]] as [number, number][], // D-0298 sketch
+    starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; 1–2 battle skills share one slot
     starTiltQ: { base: 0.4, per: 4 }, // D-0298 sketch: weight q^steps, q = 0.4 × 4^((merc★ − 1)/4)
     dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
     backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal

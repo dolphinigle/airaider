@@ -95,6 +95,7 @@ Rules:
 - **For History, explicit A/An noun-phrase instructions and matching examples produced the requested introduction.** E-0055 applied the form to both fields mechanically; the Persona direction was subsequently superseded by the distinctive-hook requirement in D-0343. History remains grounded in former trade and life up to now. (E-0055, D-0341, D-0343)
 - **A specific behavioral or social pattern can add a distinctive Persona hook beyond the trait list.** In E-0057 the concise acting/relating instruction yielded mercy-as-debt, clinical distance and charm-to-dodge-work hooks on real characters; it was preferred over a broader hook instruction. Four-case direction read, not a reliability guarantee. (E-0057, D-0343)
 - **Profile display order can be changed independently of generation order.** The shared GUI Profile and real CLI show unlabelled Bio then Persona, including Bio-only old saves, while the existing single call still generates Persona before Bio. (E-0058, D-0344)
+- **Concentrating the shared skill-slot roll on three and four reduces skill clutter while preserving battle skills as one bucket.** D-0345 averages 3.3831 slots (3.7831 actual skills); 100,000 real rolls match, seven slots appeared 13 times, and all ten refreshed requested starter seeds passed the engine and offline CLI. (E-0059)
 
 ## Doesn't work
 

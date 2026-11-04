@@ -80,4 +80,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0056](E-0056-v5-compact-descriptor-personas-with-noun-introduction-histor/) | v5 compact descriptor personas with noun-introduction history | lab | done | Persona uses compact personality descriptors; History keeps its A/An life-so-far introduction. | 2026-11-04 |
 | [E-0057](E-0057-v5-persona-prompt-distinctive-character-hooks-beyond-traits/) | v5 persona prompt: distinctive character hooks beyond traits | lab | done | Choose the behavioral/social-pattern instruction; it adds a character hook beyond traits in four real requests. | 2026-11-04 |
 | [E-0058](E-0058-v5-unlabelled-bio-then-persona-presentation/) | v5 unlabelled Bio then Persona presentation | lab | done | GUI and real CLI show unlabelled Bio then Persona; old-save rendering and build pass. | 2026-11-04 |
+| [E-0059](E-0059-v5-fewer-rolled-skill-slots-with-rare-extremes/) | v5 fewer rolled skill slots with rare extremes | sim | done | Mean 3.383 slots; 91.9% at three or four; rare seven-slot draws and ten requested starter seeds verified. | 2026-11-04 |
 <!-- index:end -->

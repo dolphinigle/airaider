@@ -8,7 +8,11 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): ready to compact
+## Current task (2026-11-04): fewer rolled skill slots shipped
+
+**D-0345 accepted and implemented:** rolled skill slots now use 2/3/4/5/6/7 at 5/55/37/2.7/0.29/0.01%. Designer approved the table ("sounds good"). Mean 3.3831 slots, down from 4.3; one or two battle skills still share one slot, giving 3.7831 actual rolled skills on average and a 2–8 actual range. Default common skills, weak abilities and starter coverage grants are outside the roll budget. Existing mercs retain their skills. E-0059's 100,000 real rolls match; 75 roster/AI tests and typecheck pass. Ten refreshed Strong 4★ wolfkin male Two-handed-art seeds passed full engine and actual CLI checks (see below). No implementation or design approval in flight. Next: designer plays and brings feedback; full balance round 11 remains backlog.
+
+**Caching question answered:** user messages can be cached too; stable prefix reuse matters, not System alone. Quest prompt currently mixes some fixed directions after dynamic data. No cache refactor was requested or made. If pursued, measure actual cache-read tokens first (current transport logs omit separate cache-read counts); keep cheap-model prompts short and preserve the accepted voice/one-call principles.
 
 **D-0344 accepted and implemented:** character cards/reveals now display unlabelled Bio first, Persona underneath, in GUI and CLI. The generation order and prompt remain Persona then Bio. E-0058 verifies shared GUI rendering, the actual CLI, and the old-save Bio-only case; build passes. No AI calls or engine changes. No implementation or approval in flight.
 
@@ -26,6 +30,7 @@
 
 ### Shipped this session
 
+- **D-0345 / E-0059:** fewer rolled skill slots, mostly 3–4; extremes preserved; refreshed starter seed list.
 - **D-0344 / E-0058:** unlabelled Bio then Persona on shared GUI profiles and text cards/reveals. Prompt and generation order unchanged.
 
 - **D-0336 / E-0050:** **Luna (Codex)** and **Sol (Codex)** in GUI and CLI, IDs `codex-luna` / `codex-sol`. Saved ChatGPT subscription login is required, API-key env vars are removed, and both share a two-process queue. Luna API remains the default. Existing Sonnet/Haiku stay available. Tests/labs do not spend the OpenAI key.
@@ -38,14 +43,14 @@
 
 ### Files to reread on resume
 
-- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0344 records.
+- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0345 records. For skill-count work: `v5/src/engine/params.ts`, `docs/design/mercs.md`, E-0059 scripts/samples.
 - `v5/src/ai/prompts/recruit.ts` (current paired prompt); `v5/src/engine/text/ai.ts` (field validation/application); `v5/src/web/ui.tsx` (`Profile`); `v5/src/cli/screens/roster.ts` (text display).
 - [E-0053](../experiments/E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/): current prompt renders, zero-context audit, live profiles, screenshots and rerunnable checks. `samples/live.json` has the initial three profiles; `samples/live-135497.json` has the fresh final-prompt starter. The initial starter mixed former trades and triggered removal of the unrelated Quarryman/Laborer example; keep that limitation in mind when selecting samples.
 - [E-0052](../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/): earlier single-field comparisons; these are evidence, not the final paired prompt. [E-0048](../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/) and E-0041's approved table are the archetype/art sources.
 
 ### Playtest seeds
 
-[E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/) verified **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**: 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Skills/stats comparison is in the experiment. Handover was read and deleted as requested; no replacement handover file was created.
+[E-0059](../experiments/E-0059-v5-fewer-rolled-skill-slots-with-rare-extremes/) refreshed and verified **31757, 32388, 52487, 53000, 56458, 57533, 91673, 96699, 101370, 113943** after D-0345: 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Skills/stats comparison is in the experiment. The E-0049 list is historical and was replaced after the count change reshuffled rolls. Handover was read and deleted as requested; no replacement handover file was created.
 
 ## Where we are (2026-11-03)
 
