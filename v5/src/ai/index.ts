@@ -12,7 +12,7 @@ import { P } from '../engine/params';
 import { aiRequests, auditAi, step } from '../engine/index';
 import type { AiRequest, Command, GameEvent, GameState } from '../engine/types';
 import type { AiCallRecord, AiOptions, AiPrompt } from './types';
-import { DEFAULT_PROVIDER, PROVIDERS, isClaudeProvider } from './providers';
+import { DEFAULT_PROVIDER, PROVIDERS, type Provider } from './providers';
 import { questPrompt } from './prompts/quest';
 import { runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
@@ -27,8 +27,8 @@ export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, Provider } 
 export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
 
 /** ui-ai.md: off, or one of the providers */
-export type AiMode = 'off' | 'luna' | 'sonnet' | 'haiku';
-export const AI_MODES: AiMode[] = ['off', 'luna', 'sonnet', 'haiku'];
+export type AiMode = 'off' | Provider;
+export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider[])];
 
 /** every call this process made (the CLI's `ailog` reads the file log instead, across runs) */
 export const aiLog: AiCallRecord[] = [];
@@ -55,7 +55,7 @@ export async function aiCommand(req: AiRequest, opts: AiOptions): Promise<Extrac
   const prompt = promptFor(req), t0 = Date.now();
   const rec: AiCallRecord = {
     at: new Date().toISOString(), kind: req.kind, id: req.id, provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
-    cost: isClaudeProvider(provider) ? 'subscription' : 0, status: 'fallback', prompt: { system: prompt.system, user: prompt.user }, raw: '',
+    cost: provider === 'luna' ? 0 : 'subscription', status: 'fallback', prompt: { system: prompt.system, user: prompt.user }, raw: '',
   };
   let out: Record<string, unknown> | null = null;
   try {

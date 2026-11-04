@@ -15,9 +15,11 @@ import { AiLog } from './ai-log';
 
 const PICKS: { m: AiMode; label: string; missing: string }[] = [
   { m: 'off', label: 'Off', missing: '' },
-  { m: 'luna', label: 'Luna', missing: 'the AI proxy holds no OPENAI_API_KEY' },
+  { m: 'luna', label: 'Luna (API)', missing: 'the AI proxy holds no OPENAI_API_KEY' },
   { m: 'sonnet', label: 'Sonnet', missing: 'the AI proxy found no claude CLI' },
   { m: 'haiku', label: 'Haiku', missing: 'the AI proxy found no claude CLI' },
+  { m: 'codex-luna', label: 'Luna (Codex)', missing: 'the AI proxy found no codex CLI; install Codex and sign in with ChatGPT' },
+  { m: 'codex-sol', label: 'Sol (Codex)', missing: 'the AI proxy found no codex CLI; install Codex and sign in with ChatGPT' },
 ];
 export function AiMenu({ ai, busy, wide }: { ai: GuiAi; busy?: number; wide?: boolean }) {
   const can = (m: AiMode): boolean => m === 'off' || ai.available[m as Exclude<AiMode, 'off'>];

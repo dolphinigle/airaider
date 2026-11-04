@@ -39,6 +39,8 @@ v5/
   saves/               gitignored
 ```
 
+Codex subscription text providers (D-0336) live in `src/ai/codex.ts`, beside the Claude transport. Node and the local proxy route `codex-luna` / `codex-sol` there; the browser uses the same provider IDs. A per-call temporary directory holds the schema and instruction file, and a shared two-process queue bounds the two options.
+
 ## The engine API
 
 ```ts
@@ -106,7 +108,7 @@ npm run -s cli -- curve --seeds 6 --weeks 100 [--every 2]   # the fighter curve:
 npm run -s cli -- retreat 12                     # on the run screen: the next fight plays to 12 s, then the squad leaves (D-0326)
 ```
 
-Each screen prints a header line (the top bar: Week, phase/screen, Gold, Prestige held/in use/free, Morale, Terror, Level cap), the screen's lines (one renderer per screen in `screen.ts`, a generic fallback for the rest), then the numbered choices. `show base` (or `show board`) from a base screen goes back. `--ai off|luna|sonnet|haiku`, `theme`, `ailog`, `prompts`: see AI below.
+Each screen prints a header line (the top bar: Week, phase/screen, Gold, Prestige held/in use/free, Morale, Terror, Level cap), the screen's lines (one renderer per screen in `screen.ts`, a generic fallback for the rest), then the numbered choices. `show base` (or `show board`) from a base screen goes back. `--ai off|luna|sonnet|haiku|codex-luna|codex-sol`, `theme`, `ailog`, `prompts`: see AI below.
 
 ### The auto-player (`policy.ts`)
 
@@ -140,9 +142,9 @@ On v4's shape (D-0208, D-0322, D-0323): the engine never calls a model. Where it
 - **Checks** (`checkReply`, request-only and pure; `auditAi` for the log): picks on their deal and count, Swarm never with Single target, one conversion, lines within length with no digit and no markup (`{m}` required in pass/fail), names Latin. A bad field keeps its fallback; the rest lands (`applyAiText`).
 - **Picks land only while the artifact is unused** (ui-ai.md Open details): a quest on the plan's board, a Stranger still met, a starter before the first End week, a relic in no slot. A late reply lands its text only. Re-handing stars or rolling a new battle skill's ability uses a local rng seeded from the seed and the id, never `s.rng`.
 - **Pruning** (`pruneAi`, after every step): a request whose artifact is gone, or whose week ended, is dropped.
-- **Orchestrator** (`src/ai/`, v4's, browser-safe): `promptFor(req)`, `aiCommand(req, opts)` (one call, never throws, logs to `aiLog`), `settle(state, opts)` (every waiting request, `P.ai.parallel` at once, up to 3 rounds: abilities follow a landed reveal). Providers luna (OpenAI, `openai.ts`), sonnet and haiku (`claude.ts`: one isolated `claude -p` per call, queues Sonnet 2, Haiku 3, 4 processes). Node transports and the log file `saves/ai-calls.jsonl` in `node.ts`; the browser posts to the proxy (`proxy.ts`, `browser.ts` `createGuiAi`); `server/main.ts` is the proxy on port 3212.
+- **Orchestrator** (`src/ai/`, v4's, browser-safe): `promptFor(req)`, `aiCommand(req, opts)` (one call, never throws, logs to `aiLog`), `settle(state, opts)` (every waiting request, `P.ai.parallel` at once, up to 3 rounds: abilities follow a landed reveal). Providers luna (OpenAI, `openai.ts`), codex-luna and codex-sol (`codex.ts`, shared 2-process cap), sonnet and haiku (`claude.ts`: one isolated `claude -p` per call, queues Sonnet 2, Haiku 3, 4 processes). Node transports and the log file `saves/ai-calls.jsonl` in `node.ts`; the browser posts to the proxy (`proxy.ts`, `browser.ts` `createGuiAi`); `server/main.ts` is the proxy on port 3212.
 - **Prompts** (`src/ai/prompts/`, one file per kind + `common.ts`): short, positive, voice from samples marked as from elsewhere, each field says where the game shows it, fields in dependency order, counts in words.
-- **CLI:** `--ai off|luna|sonnet|haiku` on any command (default off; settles after each step), `theme <building> <text…>`, `ailog [--n] [--full] [--provider]`, `prompts [--seed N]` (one of each kind to `test/prompts/*.txt`). The bench always runs offline.
+- **CLI:** `--ai off|luna|sonnet|haiku|codex-luna|codex-sol` on any command (default off; settles after each step), `theme <building> <text…>`, `ailog [--n] [--full] [--provider]`, `prompts [--seed N]` (one of each kind to `test/prompts/*.txt`). The bench always runs offline.
 - **Tests** (`test/ai.test.ts`): fake transports only: prompt rendering, good and bad answers, the rng contract (an AI reply never moves `s.rng`; a seed answered with its own picks plays exactly as with the AI off), every call failing, pruning, the claude command and queues.
 
 ## GUI (`src/web/`, stage 7)

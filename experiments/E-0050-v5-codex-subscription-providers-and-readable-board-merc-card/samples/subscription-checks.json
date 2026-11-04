@@ -1,0 +1,48 @@
+[
+  {
+    "provider": "codex-luna",
+    "model": "gpt-6-luna",
+    "ms": 6460,
+    "tokensIn": 10886,
+    "tokensOut": 78,
+    "cost": "subscription",
+    "status": "ok",
+    "rejected": null,
+    "setup": "default coding preamble"
+  },
+  {
+    "provider": "codex-sol",
+    "model": "gpt-6.1-sol",
+    "ms": 14686,
+    "tokensIn": 11635,
+    "tokensOut": 302,
+    "cost": "subscription",
+    "status": "partial",
+    "rejected": [
+      "drops.1"
+    ],
+    "setup": "default coding preamble"
+  },
+  {
+    "provider": "codex-luna",
+    "model": "gpt-6-luna",
+    "ms": 5007,
+    "tokensIn": 8209,
+    "tokensOut": 75,
+    "cost": "subscription",
+    "status": "ok",
+    "rejected": null,
+    "setup": "game instruction file"
+  },
+  {
+    "provider": "codex-sol",
+    "model": "gpt-6.1-sol",
+    "ms": 15740,
+    "tokensIn": 8245,
+    "tokensOut": 310,
+    "cost": "subscription",
+    "status": "ok",
+    "rejected": null,
+    "setup": "game instruction file"
+  }
+]

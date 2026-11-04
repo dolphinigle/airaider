@@ -10,11 +10,12 @@
 
 ## Current task (2026-11-04)
 
-- Handover received: read the shared rules, records skill, status, findings, vision, docs map, architecture and play guide. `CLAUDE.md` now points to `AGENTS.md` for one shared set of rules; no separate Codex notes needed.
-- Designer request: "your first task after is to find a new game seed that has a wolfkin male with TWO HANDED as its highest star skill, and the STRONG trait at four star so i can use the seeds to play (find 10 seeds for me to hoose)".
-- Done: [E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/) searched 180,565 seeds and verified 10 through full `newGame`, the art selector, and the offline text UI. All are 4★ Strong wolfkin men with the Two-handed portrait (highest-star ties allowed). Seeds: **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**. Comparison and full traits are in E-0049.
-- Next: the designer chooses a seed, plays, and brings feedback. No implementation is in flight. Balance round 11 remains backlog, not a task to start unasked.
-- AI for agent tests/labs stays off. Claude stand-ins or OpenAI spending require the designer's explicit authorization.
+- Handover received and deleted; shared rules live in `AGENTS.md`, with `CLAUDE.md` pointing there. No separate Codex notes needed.
+- **D-0336:** designer approved "yes luna via codex and sol via doex implement". Added Luna (Codex) / Sol (Codex), using saved ChatGPT login, to GUI and CLI; existing API Luna stays the default. Shared two-process queue, isolated instruction/schema files, subscription usage in the log; API keys are excluded.
+- **D-0337:** reorganized quest-board merc cards into identity, vitals, battle abilities, work skills and Job. Skills use two columns, including the text UI. Cards stay readable before quest selection; no information removed.
+- Done: [E-0050](../experiments/E-0050-v5-codex-subscription-providers-and-readable-board-merc-card/): typecheck, 24 focused tests, production build, offline CLI smoke, scratch proxy ping and desktop/mobile GUI checks pass. Both final live Codex checks passed all fields (Luna 5.0 s; Sol 15.7 s), using subscription login. The initial Sol probe had one invalid drop line, correctly retained as fallback. Reviewed screenshots and call summaries live in E-0050 `samples/`.
+- **E-0049 seed choices:** **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**. All verified 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Comparison and traits: [E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/).
+- In flight next: enlarge merc card portraits and switch their face crops from idle sprites to splash art, with a cursory visual check as requested. Restart the designer's v5 GUI/proxy once to load the new server transport; agent never touched 5175/3212. Balance round 11 stays backlog.
 
 ## Where we are (2026-11-03)
 

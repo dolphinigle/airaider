@@ -2,6 +2,7 @@
 // a ping to switch AI mode on when the proxy answers, a log sink that sends each call record to the proxy's file log, and the log read back
 // (designer 2026-10-26: AI query/response log, as v3's AI ledger).
 
+import { emptyProviders } from './providers';
 import type { AiCallRecord, AiReply, Provider, Transport } from './types';
 
 export const proxyTransport = (base = '/ai'): Transport => async (prompt, model, provider) => {
@@ -11,13 +12,13 @@ export const proxyTransport = (base = '/ai'): Transport => async (prompt, model,
   return { text: j.text, tokensIn: j.tokensIn ?? 0, tokensOut: j.tokensOut ?? 0, ...(j.model ? { model: j.model } : {}), ...(j.listUsd != null ? { listUsd: j.listUsd } : {}) };
 };
 
-/** which providers the proxy can serve (luna: it holds a key; sonnet, haiku: it found the claude CLI); all false when it is down */
+/** Which providers the proxy can serve (Luna API: a key; Claude/Codex: their CLI); all false when down. */
 export async function proxyAlive(base = '/ai'): Promise<Record<Provider, boolean>> {
   try {
     const r = await fetch(`${base}/ping`);
     const j = (await r.json()) as { ok?: boolean; providers?: Partial<Record<Provider, boolean>> };
-    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true };
-  } catch { return { luna: false, sonnet: false, haiku: false }; }
+    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true, 'codex-luna': r.ok && j.providers?.['codex-luna'] === true, 'codex-sol': r.ok && j.providers?.['codex-sol'] === true };
+  } catch { return emptyProviders(); }
 }
 
 /** the log sink; resolves once the proxy has the record (or failed), so a log view can read it back */

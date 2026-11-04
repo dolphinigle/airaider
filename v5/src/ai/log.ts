@@ -6,7 +6,7 @@ import type { AiCallRecord } from './types';
 export interface LogTotals {
   calls: number; tokensIn: number; tokensOut: number;
   usd: number;                 // luna: summed list-price USD
-  subscription: number;        // calls the Claude plan paid (sonnet, haiku)
+  subscription: number;        // calls covered by Claude or Codex subscriptions
   listUsd: number;             // those calls' list-price figure, for information
   ok: number; partial: number; fallback: number;
 }

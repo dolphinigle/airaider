@@ -11,9 +11,12 @@ npm run gui        # the AI proxy (3212) and the game (5175) together
 Open **http://localhost:5175**. Pick a seed (or 🎲) and **New game**. The game saves after every step. **☰ Game** exports, imports or starts over.
 
 **AI text:** the dropdown in the header picks it.
-- **Luna** (gpt-6-luna, the game's model): it reads `OPENAI_API_KEY` from `.env`.
+- **Luna (API)** (gpt-6-luna, the game's model): it reads `OPENAI_API_KEY` from `.env`.
+- **Luna (Codex)** (gpt-6-luna) and **Sol (Codex)** (gpt-6.1-sol): use your Codex/ChatGPT subscription through the local `codex` CLI. Sign in with `codex login`; these options require ChatGPT login and do not use the OpenAI API key. Both run at low effort; Luna is the efficient everyday option, Sol is the stronger alternative. They share your Codex usage limits.
 - **Off**: plain text.
 - **Sonnet** and **Haiku**: they run through the `claude` CLI.
+
+After adding a provider, restart `npm run gui` once so the AI proxy picks it up. The text UI accepts `--ai codex-luna` or `--ai codex-sol`.
 
 The rules are the same in every mode. **🧾** beside the dropdown opens the AI log: every call's prompt and answer, with token and cost totals.
 

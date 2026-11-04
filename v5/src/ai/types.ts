@@ -18,12 +18,12 @@ export interface AiCallRecord {
   at: string;                  // ISO time (the orchestrator stamps it; the engine never sees time)
   kind: string;                // quest, run, recruit, abilities, relic, material, forge, theme
   id: string;                  // the request id
-  provider?: Provider;         // luna, sonnet or haiku (D-0275) (absent in logs from before D-0211: luna)
+  provider?: Provider;         // Luna API, Claude or Codex (D-0336) (absent in logs from before D-0211: luna)
   model: string;
   ms: number;
   tokensIn: number;
   tokensOut: number;
-  cost: number | 'subscription'; // luna: USD at the model's list price; sonnet, haiku: 'subscription' (the Claude plan pays)
+  cost: number | 'subscription'; // luna: USD at the model's list price; Claude/Codex: 'subscription'
   listUsd?: number;            // sonnet, haiku: the CLI's list-price figure, for information
   status: 'ok' | 'partial' | 'fallback'; // partial: some fields kept the engine's fallback
   rejected?: string[];         // the fields that kept the fallback

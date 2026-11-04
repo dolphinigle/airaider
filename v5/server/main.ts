@@ -15,11 +15,12 @@ import { P } from '../src/engine/params';
 import { callOpenai } from '../src/ai/openai';
 import { callClaude, claudeBin } from '../src/ai/claude';
 import { loadKey, logToFile, tailLog } from '../src/ai/node';
-import { PROVIDERS, isClaudeProvider, isProvider } from '../src/ai/providers';
+import { callCodex, codexBin } from '../src/ai/codex';
+import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3212);
-const key = loadKey(), claude = claudeBin();
+const key = loadKey(), claude = claudeBin(), codex = codexBin();
 
 const CRASHES = resolve(dirname(fileURLToPath(import.meta.url)), '../saves/crashes.jsonl');
 const body = (req: IncomingMessage, max = 2e6): Promise<string> => new Promise((ok, no) => {
@@ -31,9 +32,13 @@ const send = (res: ServerResponse, code: number, j: unknown): void => { res.writ
 
 createServer(async (req, res) => {
   try {
-    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude } });
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude || !!codex, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude, 'codex-luna': !!codex, 'codex-sol': !!codex } });
     if (req.method === 'POST' && req.url === '/ai/chat') {
       const { prompt, model, provider } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string; provider?: string };
+      if (isCodexProvider(provider)) {
+        if (!codex) return send(res, 503, { error: 'no codex CLI (sign in with ChatGPT)' });
+        return send(res, 200, await callCodex(prompt, provider, model ?? PROVIDERS[provider].model));
+      }
       if (isClaudeProvider(provider)) {
         if (!claude) return send(res, 503, { error: 'no claude CLI' });
         return send(res, 200, await callClaude(prompt, provider, model ?? PROVIDERS[provider].model));
@@ -56,4 +61,4 @@ createServer(async (req, res) => {
     }
     send(res, 404, { error: 'not found' });
   } catch (e) { send(res, 500, { error: e instanceof Error ? e.message : String(e) }); }
-}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'}${key || claude ? '' : ': the game uses fallback text'})`));
+}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'} · Codex: ${codex ? 'CLI found; ChatGPT login required' : 'no CLI'}${key || claude || codex ? '' : ': the game uses fallback text'})`));

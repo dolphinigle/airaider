@@ -87,6 +87,7 @@ Rules:
 - **Ability names follow the input, not the wording.** Every name line that kept the merc's trade and backstory gave trade names (Whaler's Due); leaving them out and giving personality traits gave names that tell the move (Wide Swing, Mercy Denied) (E-0046)
 - **Popular gacha art mixes (E-0048 census): Live A Hero men are 70% hunk/bara/musclegut (84% with bear), mostly in skintight or covered clothes (23% skimpy or open-chested); NIKKE women are curvy 38%, slender 29%, voluptuous 23%, athletic 8% with petite left out; genki is the top archetype in both.** Use these as the standard mix for unit-art tables (E-0048)
 - **For a requested starting portrait, verify the engine's artKey as well as traits and skill stars.** Highest-star ties are valid when ALL_SKILLS order selects the wanted sheet; E-0049 found ten Strong 4-star wolfkin male Two-handed founders and verified every seed through full newGame and the offline text UI. (E-0049, D-0327)
+- **Codex subscription calls can reuse the game's existing structured prompts and field checks through codex exec.** Require ChatGPT login, remove API-key environment variables, isolate the working directory and replace the coding preamble with the game instruction file; both Luna and Sol passed the final live game-field checks. Codex still adds substantial CLI context, so this proves transport correctness rather than prose quality or quota efficiency. (E-0050, D-0336)
 
 ## Doesn't work
 

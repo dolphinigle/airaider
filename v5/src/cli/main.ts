@@ -27,7 +27,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli target <building> <good> <n|off>  make a ticked good until n in stock (D-0324; quote a building name with spaces)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
-       any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku (default off: the AI answers after each step)
+       any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
                     · --fights full (print every hit; by default a fight prints who falls and its result)`;
 
 function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record<string, string> } {

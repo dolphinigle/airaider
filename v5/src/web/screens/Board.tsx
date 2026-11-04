@@ -6,7 +6,7 @@ import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, skillLevel, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
-import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
+import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
 
@@ -58,18 +58,43 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
   const card = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const battle = new Set<string>(m.battle.map(b => b.skill));
   const work = Object.entries(m.skills).filter(([k]) => !battle.has(k)).sort((a, b) => (b[1]?.star ?? 0) - (a[1]?.star ?? 0) || (b[1]?.level ?? 0) - (a[1]?.level ?? 0));
+  const action = toggle ?? (size === 0 ? card : undefined);
   return (
-    <div className={`pick${on ? ' on' : ''}${!toggle ? ' off' : ''}`}>
-      <button type="button" className="pickmain" disabled={!toggle} onClick={() => toggle && send(toggle)} aria-pressed={on} title={toggle?.label ?? 'The squad is full'}>
-        <Face m={m} big />
-        <span className="pickinfo">
-          <span><b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level}</span></span>
-          <span>{m.battle.length ? m.battle.map(b => <span key={b.skill} title={b.name}><SkillChip skill={b.skill} star={m.skills[b.skill]?.star} level={m.skills[b.skill]?.level} /> <span className="note small">{b.name}</span> </span>) : null}{m.weak.map(w => <span key={`weak:${w.base}`} title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}><span className="skc">{SKILL_ICON[w.base] ?? '•'} {w.base} <b>{Math.floor(skillLevel(m, w.base))}</b></span> <span className="note small">{w.name} (weak)</span> </span>)}</span>
-          <span className="note">Power <b className="mono">{power(s, m)}</b> · HP {m.hp}/{maxHp(m)}{m.injuries.length ? ` · 🩹 ${m.injuries.length}/3` : ''} · XP {m.xp}/{xpToNext(m)}{canLevelUp(m) ? ' · level up ready' : ''} · Morale {r1(m.morale)} (cap Lv {m.moraleLevel})</span>
-          <span className="note small">{work.map(([k, v]) => `${SKILL_ICON[k] ?? ''} ${k} ${starText(v?.star ?? 0)} ${Math.floor(v?.level ?? 0)}`).join(' · ')}</span>
-          <span className="note">job: {jobText(s, m.id)}</span>
+    <div className={`pick${on ? ' on' : ''}`}>
+      <button type="button" className="pickmain" disabled={!action} onClick={() => action && send(action)} aria-pressed={on} title={action?.label ?? 'The squad is full'}>
+        <span className="pickhead">
+          <Face m={m} big />
+          <span className="pickidentity"><b>{m.name}</b><span><Stars n={m.star} /> <span className="note">Lv {m.level}</span></span></span>
+          {on && <span className="order">{at === 0 ? 'front' : `#${at + 1}`}{size > 1 && at === 0 ? ' · takes the hits' : ''}</span>}
         </span>
-        {on && <span className="order">{at === 0 ? 'front' : `#${at + 1}`}{size > 1 && at === 0 ? ' · takes the hits' : ''}</span>}
+        <span className="pickstats">
+          <span><span className="note">Power</span><b>{power(s, m)}</b></span>
+          <span><span className="note">HP</span><b>{m.hp}/{maxHp(m)}</b></span>
+          <span><span className="note">XP</span><b>{m.xp}/{xpToNext(m)}</b></span>
+          <span><span className="note">Morale</span><b>{r1(m.morale)}</b></span>
+          <span><span className="note">Level cap</span><b>{m.moraleLevel}</b></span>
+          {m.injuries.length > 0 && <span className="bad">🩹 {m.injuries.length}/3 injuries</span>}
+          {canLevelUp(m) && <span className="good">Level up ready</span>}
+        </span>
+        <span className="picksection">Battle abilities</span>
+        <span className="pickskills battle-skills">
+          {m.battle.map(b => <span className="pickskill" key={b.skill}>
+            <span className="pickskillname">{SKILL_ICON[b.skill]} {b.skill}</span>
+            <span><Stars n={m.skills[b.skill]?.star ?? 0} /> <span className="note">Lv {m.skills[b.skill]?.level ?? 1}</span></span>
+            <span className="note">{b.name}</span>
+          </span>)}
+          {m.weak.map(w => <span className="pickskill" key={`weak:${w.base}`} title="Half power">
+            <span className="pickskillname">{SKILL_ICON[w.base]} {w.base}</span>
+            <span><Stars n={m.skills[w.base]?.star ?? 0} /> <span className="note">Lv {Math.floor(skillLevel(m, w.base))}</span></span>
+            <span className="note">{w.name} · weak</span>
+          </span>)}
+        </span>
+        <span className="picksection">Work skills</span>
+        <span className="pickskills work-skills">{work.map(([k, v]) => <span className="pickskill" key={k}>
+          <span className="pickskillname">{SKILL_ICON[k]} {k}</span>
+          <span><Stars n={v?.star ?? 0} /> <span className="note">Lv {Math.floor(v?.level ?? 0)}</span></span>
+        </span>)}</span>
+        <span className="pickjob"><span className="note">Job</span> {jobOf(s, m.id) ? jobText(s, m.id) : 'Unassigned'}</span>
       </button>
       <div className="row">
         {up && <ChoiceBtn c={up} send={send} kind="small">↑ forward</ChoiceBtn>}

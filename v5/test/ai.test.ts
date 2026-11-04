@@ -1,10 +1,14 @@
 // Stage 6 (D-0323), ui-ai.md "The AI calls": requests, prompts, the field checks and the rng contract. Fake transports only:
 // no model is called and no claude process is spawned here (D-0322: tests never use the OpenAI key).
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
+import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { aiRequests, choices, newGame, step } from '../src/engine/index';
 import type { AiRequest, Command, GameState } from '../src/engine/types';
 import { aiCommand, aiLog, promptFor, settle } from '../src/ai/index';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
+import { callCodex, codexArgs, parseCodexOutput } from '../src/ai/codex';
 import { PROVIDERS, isProvider } from '../src/ai/providers';
 import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
@@ -251,6 +255,64 @@ describe('the rng contract (ui-ai.md checklist 18)', () => {
 
 describe('transports (no model is called)', () => {
   const quest = (): AiRequest => aiRequests(newGame({ seed: 5 })).find(r => r.kind === 'quest')!;
+
+  it('Codex reads structured output and usage, and reports failed or incomplete turns', () => {
+    const events = [
+      { type: 'thread.started', thread_id: 'example' },
+      { type: 'item.completed', item: { type: 'agent_message', text: '{"title":"Ash Road"}' } },
+      { type: 'turn.completed', usage: { input_tokens: 140, cached_input_tokens: 100, output_tokens: 20 } },
+    ].map(e => JSON.stringify(e)).join('\n');
+    expect(parseCodexOutput(events)).toEqual({ text: '{"title":"Ash Road"}', tokensIn: 140, tokensOut: 20 });
+    expect(() => parseCodexOutput('{"type":"turn.failed","error":{"message":"Usage limit reached"}}')).toThrow(/Usage limit/);
+    expect(() => parseCodexOutput('{"type":"error","message":"Sign in with ChatGPT"}')).toThrow(/Sign in with ChatGPT/);
+    expect(() => parseCodexOutput(events.split('\n').slice(0, 2).join('\n'))).toThrow(/no completed turn/);
+    expect(() => parseCodexOutput(events.replace('{\\"title\\":\\"Ash Road\\"}', '[]'))).toThrow(/no structured output/);
+  });
+
+  it('Codex requires ChatGPT authentication, isolated config, schema output, and no shell or subagents', () => {
+    const p = promptFor(quest());
+    for (const provider of ['codex-luna', 'codex-sol'] as const) {
+      const args = codexArgs(provider, '/tmp/schema.json', '/tmp/instructions.txt');
+      expect(args).toContain('forced_login_method="chatgpt"');
+      expect(args).toContain('model_provider="openai"');
+      expect(args).toContain('model_instructions_file="/tmp/instructions.txt"');
+      expect(args).toContain('shell_tool'); expect(args).toContain('multi_agent');
+      for (const flag of ['--ignore-user-config', '--ignore-rules', '--ephemeral', '--output-schema']) expect(args).toContain(flag);
+      expect(args[args.indexOf('--model') + 1]).toBe(PROVIDERS[provider].model);
+      expect(args.join(' ')).not.toContain(p.user);
+    }
+  });
+
+  it('Codex options keep the same field checks and count as subscription calls', async () => {
+    for (const provider of ['codex-luna', 'codex-sol'] as const) {
+      const cmd = await aiCommand(quest(), { transport: fake(), provider });
+      expect(cmd.out).toBeTruthy();
+      expect(aiLog.at(-1)).toMatchObject({ provider, status: 'ok', cost: 'subscription', model: PROVIDERS[provider].model });
+      await aiCommand(quest(), { transport: async () => { throw new Error('codex: Usage limit reached'); }, provider });
+      expect(aiLog.at(-1)).toMatchObject({ status: 'fallback', cost: 'subscription', error: 'codex: Usage limit reached' });
+    }
+  });
+
+  it('Codex subprocess gets the game instructions and schema, strips paid keys, and cleans up', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'airaider-test-codex-')), bin = join(dir, 'codex');
+    writeFileSync(bin, `#!/usr/bin/env node
+const fs = require('node:fs');
+const a = process.argv.slice(2), schema = a[a.indexOf('--output-schema') + 1];
+const out = { instructions: fs.readFileSync(process.cwd() + '/instructions.txt', 'utf8'), schema: JSON.parse(fs.readFileSync(schema, 'utf8')), apiKey: !!process.env.OPENAI_API_KEY, codexKey: !!process.env.CODEX_API_KEY, directory: process.cwd() };
+process.stdin.resume();
+process.stdin.on('end', () => {
+  console.log(JSON.stringify({ type: 'item.completed', item: { type: 'agent_message', text: JSON.stringify(out) } }));
+  console.log(JSON.stringify({ type: 'turn.completed', usage: { input_tokens: 4, output_tokens: 2 } }));
+});
+`, { mode: 0o700 });
+    vi.stubEnv('CODEX_BIN', bin); vi.stubEnv('OPENAI_API_KEY', 'test-only'); vi.stubEnv('CODEX_API_KEY', 'test-only');
+    try {
+      const p = promptFor(quest()), reply = await callCodex(p, 'codex-luna'), out = JSON.parse(reply.text);
+      expect(out).toMatchObject({ instructions: p.system, schema: p.schema, apiKey: false, codexKey: false });
+      expect(existsSync(out.directory)).toBe(false);
+      expect(reply.model).toBe('gpt-6-luna');
+    } finally { vi.unstubAllEnvs(); rmSync(dir, { recursive: true, force: true }); }
+  });
 
   it('builds the claude -p command: model, effort, schema, isolation, the prompt on stdin', () => {
     const p = promptFor(quest()), a = claudeArgs(p);

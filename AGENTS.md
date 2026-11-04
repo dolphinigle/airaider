@@ -51,7 +51,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 `main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked; don't push unless asked.
 
 ## Secrets and AI spend
-- **Game AI model: `gpt-6-luna` for every call (D-0124, design/ui-ai.md)**, in the built game only. `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
+- **Game AI default: `gpt-6-luna` via API (D-0124, design/ui-ai.md).** The designer also approved explicitly selected `codex-luna` (`gpt-6-luna`) and `codex-sol` (`gpt-6.1-sol`) through Codex/ChatGPT subscription login (D-0336). `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
 - **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
 - **Images MUST be cheap (D-0209):** game-generated images always use `gpt-image-2` at `low`, one call per character at 2048x1024 (D-0319). Only art made once and reused (final UI or unit art, never placeholders) may use medium/high, and only on the designer's word. **Price every image batch first, and propose re-rolls instead of running them.**
 

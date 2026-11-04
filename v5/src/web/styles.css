@@ -133,14 +133,23 @@ button { font: inherit; color: inherit; }
 .nd { position: relative; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--edge); background: var(--panel); display: grid; place-items: center; font-size: .78rem; }
 .nd.fight { border-color: #8d7650; } .nd.boss { border-color: var(--blood); background: var(--warn-soft); } .nd.check { border-style: dashed; }
 .nd i { position: absolute; right: -6px; top: -7px; font-style: normal; font-size: .7rem; }
-.squadpick { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
-.pick { border: 2px solid var(--line); border-radius: 9px; padding: 8px; display: grid; gap: 6px; background: var(--panel); }
+.squadpick { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; align-items: start; }
+.pick { border: 2px solid var(--line); border-radius: 9px; padding: 12px; display: grid; gap: 10px; background: var(--panel); }
 .pick.on { border-color: var(--brass); background: var(--brass-soft); }
-.pick.off:not(.on) { opacity: .7; }
-.pickmain { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }
+.pickmain { display: grid; width: 100%; min-width: 0; gap: 8px; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }
 .pickmain:disabled { cursor: default; }
-.pickinfo { display: grid; gap: 2px; font-size: .86rem; }
-.pickinfo > span:first-child { padding-right: 52px; }
+.pickhead { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 64px; }
+.pickidentity { display: grid; gap: 3px; padding-right: 50px; overflow-wrap: anywhere; }
+.pickstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 10px; padding: 8px 0; border-block: 1px solid var(--line); }
+.pickstats > span { display: grid; gap: 1px; font-size: .84rem; }
+.pickstats b { font-family: var(--mono); font-size: .85rem; font-weight: 600; }
+.picksection { font-size: .74rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.pickskills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+.pickskill { display: grid; align-content: start; gap: 2px; min-width: 0; padding: 4px 0; overflow-wrap: anywhere; }
+.pickskillname { font-size: .86rem; font-weight: 600; }
+.pickskill .note { font-size: .8rem; }
+.battle-skills .pickskill { padding: 7px; background: var(--bg); border-radius: 5px; }
+.pickjob { border-top: 1px solid var(--line); padding-top: 8px; font-size: .84rem; }
 .order { position: absolute; right: 0; top: 0; font: 700 .68rem var(--body); text-transform: uppercase; letter-spacing: .05em; background: var(--brass); color: #fff; border-radius: 4px; padding: 1px 6px; }
 
 /* ---------------------------------------------------------------- base grid */

@@ -9,6 +9,12 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Every screen and every action plays as text,** so a text playtest proves the GUI's game (D-0320, D-0322).
 - **The core is fun with the AI off.** The AI only writes text and picks from the engine's deals (D-0289, D-0321).
 
+## Codex subscription options (D-0336)
+
+- `codex-luna`: gpt-6-luna, low effort; GUI label **Luna (Codex)**. `codex-sol`: gpt-6.1-sol, low effort; **Sol (Codex)**. Both are available in the same GUI menu and CLI `--ai` option as the existing providers. Luna API remains the default; Codex is selected explicitly.
+- One ephemeral `codex exec` per artifact uses saved ChatGPT login, the existing game prompt as its instruction file, and the existing JSON schema. Each call runs in a separate temporary directory, ignores user config and project rules, disables shell and subagents, and removes API-key environment variables. ChatGPT authentication is required, so a failed subscription call keeps the fallback rather than using the API key.
+- The two options share a two-process cap. Responses go through the existing engine field checks; failures retain fallback text and report the error in the AI log. Usage is counted as subscription calls, not API dollars. No prompt, engine or game RNG change.
+
 ## The GUI
 
 **Gamey, from the UI mock** (`docs/ui-mock.html`): the mock fixes which screens exist and what they hold; the prototype restyles the layout (D-0320, D-0322). The look is Live A Hero-like: bright, cel-shaded, anime, attractive characters, kemono-friendly (D-0311).
@@ -24,7 +30,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 | Screen | Shows | The player |
 |---|---|---|
-| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill and weak abilities, Power, standing Job. | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
+| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill and weak abilities, Power, standing Job. Merc cards group identity, vitals, battle abilities, work skills and Job; skills use two columns with separate names, stars and levels (D-0337). | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
 | Base grid | Every building as a tile: its current tier image, name, and its workers' faces; away mercs dimmed. A "+ Build" tile. | Looks, builds from what research unlocked, opens any base screen, presses **End week**. Dragging a face to another building is optional (D-0317, D-0320). |
 | Quest run | The squad's sprites always on the left. Travel: the walk pose. A fight: foes enter from the right, the autobattle plays attack and hurt poses. A check: a prop enters from the right (chest, trap, rune stone) and the best merc tries it. Wins and passed checks end in the celebrate pose. HP bars, an event strip, a log. | Watches; nothing waits for a click. **Retreat** is a button, pressable any time (D-0305, D-0319, D-0320). |
 | Reward | The squad's splash art on its own victory background, each merc's result underneath (level-up, injury); gold, goods and Unknowns brought home; skill XP. | Reads; may meet a new Stranger now (D-0320, D-0304). |
@@ -59,11 +65,11 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **Each screen's text form follows the mock's notes:** the base grid as a list of buildings with tier and workers; the Dormitory as rooms with merc and relic; the run as log lines (D-0317, D-0318, D-0320).
 - **`auto --weeks N`:** an auto-player plays whole weeks, reading only the choices and the shown state (D-0322, D-0323).
 - **`bench --seeds N --weeks N [--set k=v]`** runs auto-played seeds offline and prints D-0321's progress metrics (D-0321, D-0323). It is a heavy command and runs alone (D-0323).
-- **`--ai off|luna|sonnet|haiku`** picks the AI mode (D-0323); `ailog` reads the AI call log and `prompts` renders one prompt of each call kind (v4's CLI, carried over by D-0322). The GUI's 🧾 beside the ✍ AI menu opens the same log: every call, newest first, with totals, and each row's prompt and raw answer (v4's AI log, designer 2026-11-03: "add ai log like in v4").
+- **`--ai off|luna|sonnet|haiku|codex-luna|codex-sol`** picks the AI mode (D-0323); `ailog` reads the AI call log and `prompts` renders one prompt of each call kind (v4's CLI, carried over by D-0322). The GUI's 🧾 beside the ✍ AI menu opens the same log: every call, newest first, with totals, and each row's prompt and raw answer (v4's AI log, designer 2026-11-03: "add ai log like in v4").
 
 ## AI modes
 
-- **Four modes:** **off** (the engine's own deals and fallback text), **Luna** (`gpt-6-luna`, reasoning effort low), **Sonnet** (medium effort) and **Haiku**; the last two run on the designer's Claude subscription through the local `claude` CLI (D-0124, D-0211, D-0275, D-0322).
+- **Six modes:** **off** (the engine's own deals and fallback text), **Luna API** (`gpt-6-luna`, low effort), **Sonnet** (medium effort), **Haiku**, **Luna Codex** and **Sol Codex**. Sonnet/Haiku use the Claude subscription; the two Codex modes use ChatGPT login (D-0124, D-0211, D-0275, D-0322, D-0336).
 - **The built game defaults to Luna** (D-0124, D-0275). The player switches in the GUI's AI menu or the CLI's `--ai` (D-0211, D-0275).
 - **Tests, labs and balance runs use off or the Claude stand-ins, never the OpenAI key** (D-0322).
 - **Parallel calls:** at most 2 Sonnet calls at once (D-0211, D-0323); at most 3 Haiku calls and 4 `claude` processes in all (v4's queues, carried over by D-0322).
@@ -149,7 +155,7 @@ None.
 11. `show` and every `do` print a compact screen ending in numbered choices; `do` accepts several ids in a row (D-0322, D-0323).
 12. `auto --weeks N` plays whole weeks using only the choices and the shown state (D-0322, D-0323).
 13. `bench` runs offline and prints the progress metrics (D-0321, D-0323).
-14. The AI mode is one of off, Luna, Sonnet, Haiku, switchable in the GUI and the CLI; the built game defaults to Luna (D-0211, D-0275, D-0322).
+14. The AI mode is one of off, Luna API, Sonnet, Haiku, Luna Codex or Sol Codex (D-0336), switchable in the GUI and the CLI; the built game defaults to Luna (D-0211, D-0275, D-0322).
 15. No test, lab or bench run uses the OpenAI key (D-0322).
 16. The engine never calls a model; it records requests with fallbacks, and `auto --weeks 40` with every AI call failing runs without an error (D-0208, D-0322).
 17. An AI reply with a pick off its deal, or a line with a digit or markup, keeps that field's fallback while valid fields land (D-0304, D-0310).
@@ -164,4 +170,4 @@ None.
 26. A building tile shows the panel of its current tier, and a theme never changes the image (D-0317).
 27. Foes use their family's sheet, normal or boss; the AI only names them (D-0310, D-0323).
 28. No image call uses `medium` or `high` (D-0209, D-0319).
-29. At most 2 Sonnet calls, 3 Haiku calls and 4 `claude` processes run at once (D-0211; v4's queues).
+29. At most 2 Sonnet calls, 3 Haiku calls and 4 `claude` processes run at once (D-0211; v4's queues). The two Codex options share a separate cap of 2 processes (D-0336).

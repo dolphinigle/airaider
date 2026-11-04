@@ -12,7 +12,7 @@ import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
 import { clone } from '../engine/util';
 
-/** --ai off|luna|sonnet|haiku → the options for settle, or null (off, or no transport: the fallbacks stand) */
+/** --ai off|luna|sonnet|haiku|codex-luna|codex-sol → the options for settle, or null (off, or no transport: the fallbacks stand) */
 export function aiOptions(flag: string | undefined): AiOptions | null {
   const mode = (flag ?? 'off') as AiMode; // ui-ai.md Open details: the CLI defaults to off
   if (!AI_MODES.includes(mode)) throw new Error(`--ai must be one of ${AI_MODES.join(', ')}`);

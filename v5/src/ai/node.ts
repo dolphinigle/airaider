@@ -1,4 +1,4 @@
-// Node-only AI pieces: the key (read at run time, never printed), the transports (OpenAI direct for luna, the claude CLI for sonnet/haiku),
+// Node-only AI pieces: the key (read at run time, never printed), the transports (OpenAI direct for luna, the claude CLI for sonnet/haiku and Codex for codex-luna/codex-sol),
 // the call log file.
 // The CLI and the proxy server use these; the browser never imports this file.
 
@@ -8,7 +8,8 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { callOpenai } from './openai';
 import { claudeBin, claudeTransport } from './claude';
-import { isClaudeProvider } from './providers';
+import { isClaudeProvider, isCodexProvider } from './providers';
+import { codexBin, codexTransport } from './codex';
 import type { AiCallRecord, Provider, Transport } from './types';
 
 export const V5_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -30,6 +31,7 @@ export const openaiTransport = (key: string): Transport => (p, model) => callOpe
 
 /** the Node transport for a provider, or why there is none (luna needs OPENAI_API_KEY, sonnet and haiku the claude CLI, logged in) */
 export function nodeTransport(provider: Provider): { transport: Transport } | { missing: string } {
+  if (isCodexProvider(provider)) return codexBin() ? { transport: codexTransport(provider) } : { missing: 'no codex CLI found (sign in with ChatGPT)' };
   if (isClaudeProvider(provider)) return claudeBin() ? { transport: claudeTransport(provider) } : { missing: 'no claude CLI found' };
   const key = loadKey();
   return key ? { transport: openaiTransport(key) } : { missing: 'no OPENAI_API_KEY found' };
