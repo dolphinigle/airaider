@@ -347,4 +347,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0338](D-0338-merc-portraits-use-splash-art-with-larger-card-photos.md) | Merc portraits use splash art with larger card photos | accepted | designer | 2026-11-04 |
 | [D-0339](D-0339-merc-bio-proposal-archetype-behaviour-and-a-personal-twist.md) | Merc bio proposal: archetype, behaviour and a personal twist | accepted | designer | 2026-11-04 |
 | [D-0340](D-0340-bios-describe-identity-in-the-wider-world-beyond-company-sta.md) | Bios describe identity in the wider world beyond company status | accepted | designer | 2026-11-04 |
+| [D-0341](D-0341-bios-summarize-the-character-s-life-up-to-now.md) | Bios summarize the character's life up to now | proposed | designer | 2026-11-04 |
 <!-- index:end -->
