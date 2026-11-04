@@ -22,19 +22,25 @@ Persona stays temperament and individual twist. Bio is a compact account of the 
 
 Review ideal text first, following AGENTS.md; do not tune another prompt or run a new lab before the designer has read these examples.
 
+### Voice and sentence form
+
+Designer: "i think the tone for second wrong is wrong, the "hea has xxx". should be like first like "A ..." i dont know what this is called first person ro smth?"
+
+Use a noun-phrase introduction beginning with "A…", as in a character profile. This is not first-person narration; first person uses I/we. The introductory noun phrase can carry the person's career and experience through a relative clause.
+
 ### Household knight
 
 **Bio:** A household knight who spent his career escorting envoys and leading patrols along the border.
 
 ### Veteran hero
 
-**Bio:** He has defended the town for years, earning his fame through bold rescues and training younger fighters.
+**Bio:** A veteran hero who spent his career defending the town, leading daring rescues and training younger fighters.
 
 These are ideal drafts, not AI output. They show a life spent doing something, rather than inventing a new occupation to account for each known skill.
 
 ## Candidate prompt direction
 
-> bio: a short account of their life up to now, rooted in their former trade: what they have spent their life doing and where it has taken them.
+> bio: a short character profile beginning with "A…", rooted in their former trade and the life they have lived up to now.
 
 The examples and exact wording await the designer's read. Runtime prompt is unchanged in this proposal pass.
 
