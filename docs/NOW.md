@@ -14,6 +14,10 @@
 
 > those are cheesy though? pls look at live the hero or nikke for inspirations. but ready for /compact first.
 
+**Newest goals take priority over older completion notes below.** Preserve both open tasks: (1) natural, characterful quest dialogue in speech bubbles above participating mercs, with optional speech pattern/sample fields; (2) quest-related recruit/material discovery text with meaningful continuity between quest creation, run and reveal. Show revised examples for review before implementation. The current request is a compaction checkpoint, not permission to ship the rejected writing.
+
+**Writing principles to retain:** Persona is a distinctive behavioral/social hook beyond the mechanical trait list (Ryekie: acts like a himbo but is smart underneath), not an adjective list or compulsory verbal gimmick. Bio describes life up to now, starts with an A/An noun-phrase introduction, and omits current captive/company status already shown by mechanics. Cards show unlabelled Bio followed by Persona. Dialogue needs natural reactions and character interaction; merely speaking event exposition or repeating a catchphrase did not meet the bar. Study Live A Hero/NIKKE for inspiration, then propose a small sample set; no copied scripts or forced archetype quotas.
+
 **Next on resume:** read this section, D-0358, E-0074 samples/preview.md and its appended designer review. Then read E-0048’s existing Live A Hero/NIKKE reference work and seek actual dialogue examples from those games (the user explicitly requested looking them up). The previous census is archetype/art inspiration, not sufficient evidence for spoken voice. Study how those games convey personality through natural reactions/exchanges; then show a small new set of examples. Keep prompts short and example-free where requested, and keep speech patterns optional. Do not implement the rejected examples or immediately run another large prompt sweep.
 
 **D-0358 proposed; E-0074 writing rejected as cheesy.** Requested feature: replace flat quest narration as the main presentation with small dialogues by participating mercs, in bubbles above speakers; add optional speech pattern plus a sample sentence alongside Persona/Bio. Designer said examples FIRST, then changes. Runtime data/prompts/UI remain UNCHANGED. E-0074’s three profiles and six bubbles are committed evidence only. Lior’s weather/fieldwork habit, Umber’s “for now” tag and the expository exchanges are not approved style targets. Isolde had no quirk; optionality itself remains intended. Do not treat clarity of event information as approval of dialogue quality.
@@ -38,7 +42,7 @@
 
 **Verification:** typecheck and production build pass; known nonblocking bundle-size warning remains. Actual offline CLI and desktop GUI checks pass with AI off and `/ai/` aborted. Agent 5199 stopped; designer ports untouched. No extra unit tests for presentation-only changes.
 
-**Next:** designer keeps playtesting; D-0357 samples await review. No other implementation pending. Full balance round 11 remains backlog until requested.
+**Earlier UI work is complete.** Current open work is D-0357/D-0358 above; both sets of writing samples were rejected and need a new direction. Full balance round 11 remains backlog until requested.
 
 **D-0354 / E-0070 complete:** Prestige groups now expand into named contributions. Buildings standing starts expanded: Dormitory, Work Yard, War Room and each later building with its own amount. Enabled upgrades list their labels; relics list names and placement; Prestige buildings split into tier/effectiveness, Job work and unique bonus. CLI prints the same itemization. Current and Expected columns remain distinct.
 
