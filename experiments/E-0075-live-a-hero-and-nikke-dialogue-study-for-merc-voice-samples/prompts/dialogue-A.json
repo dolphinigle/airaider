@@ -1,0 +1,63 @@
+{
+  "name": "quest_voice_proposal",
+  "system": "You write brief character dialogue for a fantasy mercenary game. The world is dangerous; the people speak conversationally.",
+  "user": "Dialogue appears in speech bubbles above the mercs.\nQuest: Reopen the river ford so grain wagons can reach town. The undead hold the crossing from a ruined toll shrine.\nMercs: [{\"id\":\"m1\",\"name\":\"Lior\",\"bio\":\"A hill farmer who defended the upland settlements during years of raids.\",\"persona\":\"Plays the good-natured lout and lets people underestimate how much he notices.\",\"speech\":\"Loud and familiar; turns brief and precise when danger is close.\"},{\"id\":\"m2\",\"name\":\"Isolde\",\"bio\":\"A silversmith who supplied the town workshops and took commissions from passing merchants.\",\"persona\":\"Takes charge by correcting people, then gets flustered when they thank her.\",\"speech\":\"\"},{\"id\":\"m3\",\"name\":\"Umber\",\"bio\":\"A whaler who worked the northern coast before a run of poor catches drove him inland.\",\"persona\":\"Openly looks after his own interests and assumes everyone else is doing the same.\",\"speech\":\"Says plainly what he stands to gain or lose.\"}]\nMoments in order: [{\"id\":\"arrival\",\"moment\":\"Before the first fight. Skeletons are rising from the shallows, blocking the ford. The squad is on the bank.\"},{\"id\":\"crossing\",\"moment\":\"After the first fight, before attempting the crossing. A rotten footbridge spans a fast channel on the way to the toll shrine. The supporting rope is fraying. Getting across is still unresolved.\"},{\"id\":\"boss\",\"moment\":\"Before the final fight. An armored skeleton stands at the ruined toll shrine, dragging a chain of bones from the water. It is the leader holding the crossing. The squad has just seen it.\"}]\nAt each moment, write one to three short bubbles. A merc addresses a companion about the immediate problem; a reply responds to what that person said. Let their different wants and reactions carry the news.\nUse everyday spoken phrasing. Let the situation set the mood, and each persona shape what the speaker cares about. An empty speech guide means ordinary speech.\nStay within what the squad can see and knows at that moment. Leave upcoming actions and outcomes open.\nEach bubble fits within twenty-four words. Return each moment once, in order, using the supplied IDs. Across this sample set, let all three mercs speak.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "events"
+    ],
+    "properties": {
+      "events": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "event",
+            "lines"
+          ],
+          "properties": {
+            "event": {
+              "type": "string",
+              "enum": [
+                "arrival",
+                "crossing",
+                "boss"
+              ]
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speaker",
+                  "text"
+                ],
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "enum": [
+                      "m1",
+                      "m2",
+                      "m3"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              },
+              "minItems": 1,
+              "maxItems": 3
+            }
+          }
+        },
+        "minItems": 3,
+        "maxItems": 3
+      }
+    }
+  }
+}

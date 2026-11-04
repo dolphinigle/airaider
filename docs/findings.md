@@ -161,6 +161,7 @@ Rules:
 - **Low-quality gpt-image-2 re-rolls ignore a change toward covered or bulkier, and misdraw counts.** Of 162 redo sheets checked, a 'closed' doublet or coat came out open over a bare chest and lean-to-hunk stayed slender (9 flags), splashes grew a third hand or a second weapon (11), and orcs lost their green skin and tusks (5). For the medium/high redo, name the closure and the bulk more than once and state the orc cues in the face line (E-0041)
 - **Withholding identity and matching scenery do not make ticket text meaningfully related to the quest.** The designer rejected E-0073’s location-only lines; future evaluation must explain the find’s connection to the actual job/events, not merely place it in the same setting. (E-0073)
 - **Clear quest exposition voiced by mercs is not yet good character dialogue.** The designer rejected E-0074’s sample profiles/exchanges as cheesy and requested Live A Hero/NIKKE inspiration before another pass; fixed habits and event clarity alone are not an approved writing target. (E-0074)
+- **Direct-reply instructions alone did not fix forced merc dialogue.** E-0075 studied LAH/NIKKE and tried two short example-free Luna candidates on a fixed authored cast; both still used forced imagery or pay/boots jokes. Authored target exchanges await designer review; neither candidate is ready for runtime. (E-0075)
 
 ## Open
 

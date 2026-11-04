@@ -1,0 +1,47 @@
+{
+  "out": {
+    "events": [
+      {
+        "event": "arrival",
+        "lines": [
+          {
+            "speaker": "m1",
+            "text": "Look at that—river’s coughing up bones. You reckon we can clear the ford?"
+          },
+          {
+            "speaker": "m2",
+            "text": "Don't charge in. The shallows are full of them; watch your footing."
+          }
+        ]
+      },
+      {
+        "event": "crossing",
+        "lines": [
+          {
+            "speaker": "m3",
+            "text": "That rope’s fraying. If the bridge drops, I lose my pay—and maybe my boots."
+          },
+          {
+            "speaker": "m2",
+            "text": "Then stop leaning on it. We need a safer way across."
+          }
+        ]
+      },
+      {
+        "event": "boss",
+        "lines": [
+          {
+            "speaker": "m2",
+            "text": "That armored one’s leading them. Lior, keep your eyes on the chain."
+          },
+          {
+            "speaker": "m1",
+            "text": "Got it. No more jokes—the chain’s moving."
+          }
+        ]
+      }
+    ]
+  },
+  "tokensIn": 8272,
+  "tokensOut": 183
+}

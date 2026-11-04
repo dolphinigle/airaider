@@ -6,7 +6,7 @@ date: 2026-11-05
 decided-by: designer
 supersedes: []
 superseded-by:
-evidence: [E-0074]
+evidence: [E-0074, E-0075]
 sources: []
 ---
 
@@ -33,3 +33,11 @@ Three example-free profile calls and one speaker-attributed dialogue call are in
 > those are cheesy though? pls look at live the hero or nikke for inspirations. but ready for /compact first.
 
 E-0074’s speech/dialogue examples are rejected as cheesy. Keep the requested feature direction (optional speech pattern/example alongside Persona/Bio, short participating-merc dialogue, bubbles above speakers), but do not implement the rejected writing. After compaction, study actual Live A Hero and NIKKE dialogue for inspiration, using the earlier E-0048 archetype work as context rather than treating its census as dialogue evidence. Then return with a small set of new examples for review. No research or new model calls before this compaction checkpoint.
+
+## E-0075 reference study and target proposal — awaiting review
+
+Designer resumed with:
+
+> compacted. continue.
+
+Focused Live A Hero/NIKKE study is saved in docs/reference/lah-nikke-dialogue.md with source provenance. Two short example-free Luna candidates still produced forced imagery and pay/boots jokes; neither is recommended. E-0075 samples/proposal.md contains separately labelled **authored**, unapproved profile fixtures and three target exchanges. This is a writing proposal, not generated recruit results or shipped dialogue. Review these before further prompt tuning. Optional voice fields, speaker bubbles in GUI/CLI, and D-0357 discovery continuity remain unimplemented.

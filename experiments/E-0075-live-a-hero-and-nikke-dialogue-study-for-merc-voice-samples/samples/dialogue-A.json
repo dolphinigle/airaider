@@ -1,0 +1,47 @@
+{
+  "out": {
+    "events": [
+      {
+        "event": "arrival",
+        "lines": [
+          {
+            "speaker": "m1",
+            "text": "Well, the river's coughing up bones. That's a poor welcome."
+          },
+          {
+            "speaker": "m2",
+            "text": "Don't step into the shallows. They're between us and the ford."
+          }
+        ]
+      },
+      {
+        "event": "crossing",
+        "lines": [
+          {
+            "speaker": "m3",
+            "text": "That rope's nearly gone. If it snaps, I lose my boots—and probably more."
+          },
+          {
+            "speaker": "m1",
+            "text": "Then keep your weight off it. See how the current's chewing underneath?"
+          }
+        ]
+      },
+      {
+        "event": "boss",
+        "lines": [
+          {
+            "speaker": "m2",
+            "text": "That armored one is pulling the bones together. It's holding the shrine."
+          },
+          {
+            "speaker": "m3",
+            "text": "If it keeps the ford shut, none of us gets paid. I don't like that."
+          }
+        ]
+      }
+    ]
+  },
+  "tokensIn": 8338,
+  "tokensOut": 181
+}
