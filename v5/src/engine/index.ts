@@ -2,6 +2,7 @@
 // step routes each command tag to its module (ROUTE); choices gathers every module's choices for the open screen.
 
 import { P } from './params';
+import { RESEARCH_NODES } from './data';
 import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
@@ -69,8 +70,14 @@ export function upgradeSave(input: GameState): GameState {
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
   const inn = input.base.buildings.Inn;
   const staleSlots = !!inn && (inn.jobs[0]?.slots !== 1 || 'slot0' in inn.nodes || input.base.prestige.entries.some(e => e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
-  if (!staleSlots && units(input).every(m => Array.isArray(m.weak))) return input;
+  // D-0352: close former free unlocks still unused; preserve buildings and established research branches.
+  const freeUnlocks = ['Farm', 'Inn'].filter(name => input.base.research.includes(name)
+    && !input.base.buildings[name]
+    && !input.base.prestige.entries.some(e => e.kind === 'research' && e.building === name)
+    && !input.base.research.some(id => RESEARCH_NODES[id]?.parents.includes(name)));
+  if (!staleSlots && !freeUnlocks.length && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
+  s.base.research = s.base.research.filter(name => !freeUnlocks.includes(name));
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
   // D-0349 supersedes the paid first slot: preserve the building and staffing, release its obsolete Prestige claim.
   if (staleSlots) {

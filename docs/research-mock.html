@@ -124,7 +124,7 @@ const RESEARCH = {
   Captives: { note: "Housing and the captives' dreads; captives come around tier 2. The two dreads are parallel.", nodes: [
     ["Captive Quarters", null, "Captive cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captive Quarters", "Discipline dread"], ["Training Pit", "Captive Quarters", "Captive XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
-    ["Farm", null, "Vegetables · start", true],
+    ["Farm", null, "Vegetables · T1"],
     ["Tailor", "Farm", "Linen from flax · T1"], ["Kitchen", "Farm", "Gruel from grain · T2"], ["Shrine", "Kitchen", "Holy essence · T4"],
     ["Pasture", "Farm", "Milk · T2"], ["Ritual Site", "Pasture", "Dark essence (beasts) · T4"],
     ["Alchemy Lab", "Farm", "Oil from flowers · T2"], ["Icehouse", "Alchemy Lab", "Frost essence (potion) · T4"], ["Pyre", "Alchemy Lab", "Fire essence (spirits) · T4"],
@@ -135,7 +135,7 @@ const RESEARCH = {
     ["Library", null, "Opens research · build first", true], ["Garden", "Library", "Gardener"], ["Guild Hall", "Library", "Quests completed"], ["Museum", "Library", "Relics in use"],
     ["Armory", "Library", "Mercs' gear"], ["Salon", "Library", "Courtiers"], ["Zoo", "Library", "Keeper"], ["Colosseum", "Library", "Captive gladiators"]] },
   Quest: { note: "Quest buildings are KISS: effectiveness raises quality.", nodes: [
-    ["War Room", null, "Quest board · start", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits · start", true], ["Training Ground", "Inn", "Merc XP"]] },
+    ["War Room", null, "Quest board · start", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits · T1"], ["Training Ground", "Inn", "Merc XP"]] },
 };
 // building tree node: [id, parent, label, subtitle, kind, cost, extra]; kind: build | tier | yield | toggle | slot(repeat) | eff | relic
 const BTREE = {

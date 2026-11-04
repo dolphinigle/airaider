@@ -103,6 +103,7 @@ Rules:
 - **The three-building opening can guide Library construction without blocking ticket recruitment.** Both UIs show the recommendation, and a T1 Inn includes its Recruiter slot; old saves retain their buildings and staffing. (E-0065)
 - **Weekly home previews stay accurate by using the resolution hooks on a copy.** Production, recipe/toggle/need usage, wages and held Prestige match the actual CLI week; worker removal updates both UIs without mutating the save or RNG. (E-0066)
 - **Stock forecasts belong in its existing per-week columns.** Replacing historical Made / wk and Used / wk with current projections, alongside net/after, avoids a duplicate Base panel; actual CLI and browser verify the distinction with stale-flow sentinels. (E-0067)
+- **New research gates need the auto-player to value their former free services.** Farm/Inn require Library research in both UIs; prioritizing Inn research restores hires in the 30-week growth check, and save migration preserves built or paid progress. (E-0068)
 
 ## Doesn't work
 

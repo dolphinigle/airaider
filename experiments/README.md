@@ -89,4 +89,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0065](E-0065-v5-three-building-opening-and-ticket-recruitment-without-inn/) | v5 three-building opening and ticket recruitment without Inn | playtest | done | Yes; both UIs guide the Library, ticket hiring works without Inn, and building the Inn supplies its T1 worker slot. | 2026-11-04 |
 | [E-0066](E-0066-v5-expected-weekly-gains-and-usage-preview/) | v5 expected weekly gains and usage preview | playtest | done | Yes; shared home-resolution hooks match actual weekly results and both UIs update with staffing. | 2026-11-04 |
 | [E-0067](E-0067-v5-weekly-forecast-moved-into-stock/) | v5 weekly forecast moved into Stock | playtest | done | Yes; existing Made / wk and Used / wk columns forecast current work, with net/after, while Base stays uncluttered. | 2026-11-04 |
+| [E-0068](E-0068-v5-farm-and-inn-research-gates/) | v5 Farm and Inn research gates | playtest | done | Yes; Library research precedes construction in both UIs, with compatible saves and normal recruitment afterward. | 2026-11-04 |
 <!-- index:end -->

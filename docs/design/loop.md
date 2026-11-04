@@ -57,10 +57,10 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 
 Claude designs the opening for the prototype (D-0309). Starting numbers are sketches (D-0321).
 - **Roster:** 3 starter mercs, Lv 1 and rolled like recruits (Claude, D-0309). The first is 4★, the player's character, and the one sure to have battle skills (two real ones, designer: "the 4* rolls TWO battle skills"); the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 who can fight). Every starter has two abilities, weak ones filling what its battle skills leave (D-0331).
-- **Buildings, at tier 1:** only Dormitory, Work Yard and War Room (D-0349). Farm and Inn start unlocked but unbuilt. Building the Inn includes its first Recruiter slot at T1. The Library starts unlocked; automatically encourage building it next, to open Prestige and the research tree (D-0349, D-0307).
+- **Buildings, at tier 1:** only Dormitory, Work Yard and War Room (D-0349). Farm and Inn require research after building the Library (D-0352). Building the Inn includes its first Recruiter slot at T1. The Library starts unlocked; automatically encourage building it next, to open Prestige and the research tree (D-0349, D-0307).
 - **Needs:** mercs start with no needs; each need is unlocked by research (D-0300). **Food alone has a penalty at zero:** with no Food served the mercs forage and Food gives negative Morale, so the Mess Hall is the natural first research (D-0307).
 - **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude).
-- **The first weeks (Claude's sketch):** build the Library → research the Mess Hall → build it and serve the Farm's vegetables → first level-ups. One fighter takes the one-merc quests. Ticket reveals and hiring work without an Inn. Build and staff the Inn to gain its weekly tickets (D-0349). Build the Farm for vegetables; it is no longer supplied free.
+- **The first weeks (Claude's sketch):** build the Library → research the Mess Hall → build it and serve the Farm's vegetables → first level-ups. One fighter takes the one-merc quests. Ticket reveals and hiring work without an Inn. Build and staff the Inn to gain its weekly tickets (D-0349). Research and build the Farm for vegetables; it is no longer supplied free.
 
 ## Levels and the Morale gate
 
@@ -117,7 +117,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 - **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: those without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
 - **Starting gold and stock:** sized to the "Library in week 1 plus about 4 weeks of wages" sketch; the numbers are in [balance.md](balance.md) (Claude).
 - **Caps and the attribute:** the Morale cap and the cap of 20 bound a skill's trained level; its attribute then scales the level it works at (D-0325), so a skill may work above its cap (Claude's reading of D-0298, D-0325).
-- **Production and use:** the Stock screen shows each good's stock beside last week's made and used; End week flags any need good whose stock is below this week's need baskets (Claude's reading of D-0308).
+- **Production and use:** the Stock screen shows each good's stock beside this week’s forecast made and used (D-0351); End week flags any need good whose stock is below this week's need baskets (Claude's reading of D-0308).
 - **Shortage:** a need good the week's stock can't cover for every merc with access is not served that week; a per-merc shortage order is a later detail (Claude's reading of D-0291, D-0300, D-0301, D-0308).
 - **Roster cap:** one merc per Dormitory room; a recruit needs a free room (Claude's reading of D-0291, D-0318).
 
@@ -146,7 +146,7 @@ None.
 17. Relics, captives, unforged materials, and captive, relic and material Unknowns can always be sold, including below 0 gold; goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
 19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with two battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).
-20. A new game starts with only Dormitory, Work Yard and War Room built; Library, Farm and Inn unlocked but unbuilt; and no needs unlocked. Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).
+20. A new game starts with only Dormitory, Work Yard and War Room built; Library unlocked but unbuilt, Farm and Inn unresearched (D-0352); and no needs unlocked. Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).
 21. Research and the Prestige counter open only once the Library is built (D-0303, D-0307).
 22. Merc XP comes from quests and from work, so a merc who stays home still levels (D-0291, D-0298).
 23. War Room targeting set this week changes only the board rolled for next week (D-0305).

@@ -1,11 +1,11 @@
 ---
 id: D-0349
 title: The opening has three buildings and the Inn is built before staffing
-status: accepted
+status: superseded
 date: 2026-11-04
 decided-by: designer
 supersedes: [D-0347]
-superseded-by:
+superseded-by: D-0352
 evidence: []
 sources: []
 ---

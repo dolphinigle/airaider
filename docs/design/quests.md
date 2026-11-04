@@ -86,7 +86,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 ### The Inn
 
-- **The Inn starts unlocked but unbuilt.** Building it at T1 includes its first and only Recruiter slot (D-0349). Ticket reveal/hiring works without the Inn; the staffed Inn is a source of weekly tickets.
+- **The Inn requires research before building (D-0352).** Building it at T1 includes its first and only Recruiter slot (D-0349). Ticket reveal/hiring works without the Inn; the staffed Inn is a source of weekly tickets.
 - **The Inn's Recruiter (Leadership, max 1) ends each staffed week with recruit Strangers** (D-0300). Unstaffed, it makes none (D-0300).
 - **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' floor star upward (D-0300). Starting sketch: v4's Merchant floor-star odds table (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per point of output above 1 (E × the Recruiter's W, so the Recruiter's Leadership counts too); never a 5★ floor.
 - **Inn toggles:** wood T2, beer T3, feast T4, each raising effectiveness (D-0300).

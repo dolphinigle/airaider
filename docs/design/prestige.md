@@ -100,7 +100,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 ## The starting base
 
 - **Built at the start, tier 1:** only Dormitory, Work Yard and War Room (D-0349).
-- **Unlocked, not built:** Library, Farm and Inn; encourage the Library next (D-0349).
+- **Unlocked, not built:** Library only; encourage it next. Farm and Inn require research (D-0352).
 - **Not free:** the Mess Hall and every need building are researched (D-0307).
 - First weeks: [loop.md](loop.md).
 
@@ -161,7 +161,7 @@ None.
 13. Repeatable nodes can be bought up to their max, show their count, and show only the next copy's cost (D-0307).
 14. Morale and Prestige research ramp: each node bought in the section raises the price of the next, whatever the order (D-0307).
 15. The six need buildings are equal children of the Dormitory, and none is owned at the start (D-0307).
-16. The starting base owns only Dormitory, Work Yard and War Room; Library, Farm and Inn are unlocked but unbuilt. Encourage the Library next (D-0349).
+16. The starting base owns only Dormitory, Work Yard and War Room; Library is unlocked but unbuilt; Farm and Inn require research (D-0352). Encourage the Library next (D-0349).
 17. The research edges match the section table on this page (D-0307).
 18. Each of the eight Prestige buildings has the Job, slot count and tier 2–4 toggles in its table row; tier 1 has no toggle (D-0300, D-0303).
 19. A Prestige building with no worker in its Job gives no Prestige from it (D-0300, D-0303).

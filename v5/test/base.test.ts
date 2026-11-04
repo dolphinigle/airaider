@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, effLevel, newGame, P, step, upgradeSave, workW } from '../src/engine';
 import {
-  activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
+  activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, makeBuilding, moraleLevelFor, needItems, nodeCost,
   prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
@@ -17,8 +17,9 @@ function rich(seed = 1): GameState {
   s.gold = 1e6;
   s.phase = 'plan';
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
-  for (const building of ['Farm', 'Inn', 'Library']) run(s, { t: 'build', building });
+  run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
+  for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
   RICH.add(s);
   return s;
 }
@@ -89,6 +90,39 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     run(s, { t: 'buy', building: 'Farm', node: 'eff' });
     expect(prestigeInUse(s)).toBe(inUse + P.prestige.otherNode[0]!);
     expect(s.gold).toBeLessThan(g2);
+  });
+  it('D-0352: Farm and Inn require Library research before construction', () => {
+    const s = newGame({ seed: 1 });
+    for (const building of ['Farm', 'Inn']) {
+      expect(s.base.research).not.toContain(building);
+      expect(refused(s, { t: 'build', building })).toBe(true);
+      expect(refused(s, { t: 'research', building })).toBe(true);
+    }
+    run(s, { t: 'build', building: 'Library' });
+    s.gold = 1000; s.stock.wood = 100;
+    for (const building of ['Farm', 'Inn']) {
+      expect(refused(s, { t: 'build', building })).toBe(true);
+      run(s, { t: 'research', building });
+      run(s, { t: 'build', building });
+      expect(s.base.buildings[building]).toBeDefined();
+    }
+    expect(s.base.buildings.Inn!.jobs[0]!.slots).toBe(1);
+  });
+  it('D-0352: unbuilt free unlocks are gated on load; built and paid unlocks remain', () => {
+    const s = newGame({ seed: 1 });
+    s.base.research.push('Farm', 'Inn');
+    const before = JSON.stringify(s), fixed = upgradeSave(s);
+    expect(fixed.base.research).not.toContain('Farm');
+    expect(fixed.base.research).not.toContain('Inn');
+    expect(JSON.stringify(s)).toBe(before);
+    expect(fixed.rng).toEqual(s.rng);
+    expect(upgradeSave(fixed)).toBe(fixed);
+    s.base.buildings.Farm = makeBuilding('Farm', 3);
+    s.base.prestige.entries.push({ id: 'paid-inn', kind: 'research', building: 'Inn', node: null, label: 'Inn', cost: 4, disabled: false, eff: 1, week: 1 });
+    expect(upgradeSave(s)).toBe(s);
+    const chain = newGame({ seed: 1 });
+    chain.base.research.push('Farm', 'Tailor');
+    expect(upgradeSave(chain)).toBe(chain); // preserve an existing researched branch
   });
   it('B4: a building is built only after research has unlocked it', () => {
     const s = rich();
@@ -565,7 +599,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P6: research and upgrades need free Prestige', () => {
     const s = rich();
-    s.base.prestige.held = 2;
+    s.base.prestige.held = prestigeInUse(s) + 2;
     expect(prestigeFree(s)).toBe(2);
     expect(refused(s, { t: 'research', building: 'Mess Hall' })).toBe(true);
     expect(refused(s, { t: 'buy', building: 'Farm', node: 't2' })).toBe(true);
@@ -573,15 +607,16 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P8, P9: the newest entry dims in proportion to the shortfall; past its cost the rest carries back', () => {
     const s = rich();
+    const baseline = prestigeInUse(s);
     research(s, 'Mess Hall'); research(s, 'Tavern'); // 4, 7
     run(s, { t: 'build', building: 'Tavern' });
-    s.base.prestige.held = 2; // 9 short: Tavern (7) to 0%, Mess Hall 2 short of 4 → 50%
+    s.base.prestige.held = baseline + 2; // 9 short: Tavern (7) to 0%, Mess Hall 2 short of 4 → 50%
     applyEff(s);
-    const [a, b] = s.base.prestige.entries;
+    const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
     expect(b!.eff).toBe(0);
     expect(a!.eff).toBeCloseTo(0.5);
     expect(s.base.buildings.Tavern!.eff).toBe(0);
-    s.base.prestige.held = 9; // 2 short on the 7: 5/7
+    s.base.prestige.held = baseline + 9; // 2 short on the 7: 5/7
     applyEff(s);
     expect(s.base.buildings.Tavern!.eff).toBeCloseTo(5 / 7);
     expect(s.base.prestige.entries[0]!.eff).toBe(1);
@@ -662,7 +697,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
     expect(roots).toEqual(['Captive Quarters', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']);
-    expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']);
+    expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
   it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, no Prestige; staffed, per tier + per W × output ÷ max', () => {
     for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) {

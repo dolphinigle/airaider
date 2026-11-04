@@ -737,7 +737,8 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   const injured = s.roster.mercs.some(m => m.injuries.length);
   const prestigeBuilt = Object.keys(s.base.buildings).filter(b => category(b) === 'Prestige').length;
   let v = 10;
-  if (id === 'Mess Hall') v = 100;
+  if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 ? 95 : 50; // D-0352: research the newly gated source of recruits
+  else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (NEED_OF[id] === 'Keep' || NEED_OF[id] === 'Discipline') v = s.roster.captives.length >= 2 ? 45 : 0; // Terror, once there are captives to level
   // a need whose tier-1 item the base can serve now (no goods, or goods it holds or makes) is Morale for everyone at once

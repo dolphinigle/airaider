@@ -8,7 +8,15 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): Stock forecast integrated; designer playtesting
+## Current task (2026-11-04): Farm/Inn research gates shipped; designer playtesting
+
+**D-0352 / E-0068 complete:** Farm and Inn no longer start researched. Build Library → research either at its ordinary Prestige cost → build it. Starting built rooms remain Dormitory, Work Yard and War Room. Library stays unlocked/recommended, building Inn still includes its T1 Recruiter slot, and ticket recruitment remains Inn-independent. The cancelled zero-wood/one-wood-Library idea was never implemented: starting wood remains 6 and Library price is unchanged.
+
+**Current saves:** loading removes unused former free Farm/Inn unlocks, but preserves built buildings, paid research and established descendant branches. Refresh/Continue to load the gates. No current playtest save was edited directly. Auto-player now prioritizes researching the newly gated Inn when it needs recruits; its former default priority left it without hires.
+
+**Verification:** 83 relevant base/engine/integration tests pass across the focused runs, including save migration and legal 40-week auto-play walks; actual CLI and browser verify initial Build excludes both rooms and Library research then construction works. Existing Inn slot is included at T1. Typecheck/build pass; browser has no errors; research screenshot inspected. Test server 5199 stopped, designer ports untouched, no AI spend.
+
+**Next:** designer keeps playtesting and brings feedback. No implementation or approval pending; full balance round 11 remains backlog. Historical E-0065’s free Farm/Inn unlock assumptions are superseded by D-0352.
 
 **D-0351 / E-0067 complete:** designer clarified the forecast belongs in Stock’s existing Made / wk and Used / wk columns, not a new Base panel. Those columns now predict this week from current Jobs/upkeep; Net and After sit in the same goods table. Held Prestige change and wages/gold appear above it. Base’s separate forecast panel is removed in both GUI and CLI. The ordinary End week warning remains. D-0351 supersedes D-0350’s placement; its shared engine calculation remains unchanged.
 
@@ -18,7 +26,7 @@
 
 **Next:** continue designer feedback. No implementation or approval pending; full balance round 11 stays backlog until requested. E-0066’s Base-location checks are historical; use E-0067 for current UI checks.
 
-**D-0349 implemented and verified (E-0065).** New games start with only Dormitory, Work Yard and War Room. Farm and Inn remain unlocked but must be built. The Library gets an automatic recommendation on the quest board and base; the base includes a direct Build Library button. The recommendation disappears once built. Building the Inn includes its only Recruiter slot at T1. Recruit tickets can be revealed and hired without an Inn.
+**D-0349 implemented and verified (E-0065).** New games start with only Dormitory, Work Yard and War Room. Farm and Inn were initially unlocked but unbuilt; D-0352 now requires research first. The Library gets an automatic recommendation on the quest board and base; the base includes a direct Build Library button. The recommendation disappears once built. Building the Inn includes its only Recruiter slot at T1. Recruit tickets can be revealed and hired without an Inn.
 
 **Existing saves:** retain all already-built buildings. Loading a D-0347 save restores its included Recruiter slot, keeps staffing, and removes the obsolete paid-slot node and its Prestige claim. No new starting layout is forced onto an ongoing game. Refresh/Continue to load current rules. Designer ports 5175/3212 untouched; agent test port 5199 stopped.
 
