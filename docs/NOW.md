@@ -8,13 +8,15 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): expected weekly results shipped; designer playtesting
+## Current task (2026-11-04): Stock forecast integrated; designer playtesting
 
-**D-0350 / E-0066 complete:** the base shows **Expected this week** before End week in GUI and CLI: Prestige held before/after and change, wages/gold afterward, and a per-good Gain / Use / Net / After table. It recomputes from current Jobs, full quest squad absences, make-until targets, recipes, toggles and needs, using the same home-resolution hooks on a temporary copy. Reading it never changes the real save or RNG. The End week Prestige warning uses this same result. Home work/upkeep is forecast; quest rewards and casualties may change the final outcome.
+**D-0351 / E-0067 complete:** designer clarified the forecast belongs in Stock’s existing Made / wk and Used / wk columns, not a new Base panel. Those columns now predict this week from current Jobs/upkeep; Net and After sit in the same goods table. Held Prestige change and wages/gold appear above it. Base’s separate forecast panel is removed in both GUI and CLI. The ordinary End week warning remains. D-0351 supersedes D-0350’s placement; its shared engine calculation remains unchanged.
 
-**Verification:** 77 base/engine/preview tests pass; the four targeted tests were rerun after strengthening toggle coverage. Typecheck/build pass. Actual CLI preview matches the resolved week, including simultaneous wood gain/use; GUI shows exact numbers, responds to removing a worker, and fits desktop/mobile (390px), with no browser errors. Mobile panel inspected. No AI spend. Test port 5199 stopped; designer ports untouched.
+**Verification:** actual offline CLI shows current forecasts even with historical flows deliberately set to 999 made / 888 used. Browser verifies one existing Stock table, current values, live worker-removal update, Base-panel absence and desktop/390px fit; mobile inspected, no browser errors. Typecheck/build pass. No new unit tests for this presentation-only move; E-0066’s 77 relevant tests and real-resolution checks established the unchanged calculation. No AI spend, designer ports untouched, agent 5199 stopped.
 
-**Next:** continue designer feedback. No implementation or approval pending; full balance round 11 remains backlog until requested.
+**Preview principles retained:** use the same home-resolution hooks on a temporary copy; account for full quest squad absences, targets, recipes, toggles and needs; show held Prestige change rather than an accumulated payout. Reading it changes no save/RNG. Quest rewards and casualties can change the final result.
+
+**Next:** continue designer feedback. No implementation or approval pending; full balance round 11 stays backlog until requested. E-0066’s Base-location checks are historical; use E-0067 for current UI checks.
 
 **D-0349 implemented and verified (E-0065).** New games start with only Dormitory, Work Yard and War Room. Farm and Inn remain unlocked but must be built. The Library gets an automatic recommendation on the quest board and base; the base includes a direct Build Library button. The recommendation disappears once built. Building the Inn includes its only Recruiter slot at T1. Recruit tickets can be revealed and hired without an Inn.
 

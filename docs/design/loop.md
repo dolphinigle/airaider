@@ -72,7 +72,7 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
 - **Captives** have Terror in place of Morale, gating their own level-up click (D-0299).
 
-Before End week, the base shows **Expected this week** (D-0350): Prestige held and change, wages and gold afterward, and each affected good’s gain, use, net change and stock afterward. It follows current staffing, quest absences, targets, recipes, toggles and needs using the same home-resolution rules. Quest rewards and casualties can change the final outcome. GUI and CLI share the engine preview; reading it changes no save or RNG.
+Before End week, **Stock** shows this week’s forecast in its existing Made / wk and Used / wk columns, with Net and After columns (D-0351). Alongside it: Prestige held and change, wages and gold afterward, and each good’s production, use, net change and stock afterward. It follows current staffing, quest absences, targets, recipes, toggles and needs using the same home-resolution rules. Quest rewards and casualties can change the final outcome. GUI and CLI share the engine preview; reading it changes no save or RNG.
 
 ## Unmet needs and negative gold
 

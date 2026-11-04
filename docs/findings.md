@@ -102,6 +102,7 @@ Rules:
 - **A building with a Job definition but zero owned worker slots should not show an idle warning.** GUI and actual CLI checks distinguish locked, purchased-empty and staffed states; an ordinary unstaffed Farm still warns. The Inn-specific T2 fixtures were subsequently superseded by D-0349. (E-0064)
 - **The three-building opening can guide Library construction without blocking ticket recruitment.** Both UIs show the recommendation, and a T1 Inn includes its Recruiter slot; old saves retain their buildings and staffing. (E-0065)
 - **Weekly home previews stay accurate by using the resolution hooks on a copy.** Production, recipe/toggle/need usage, wages and held Prestige match the actual CLI week; worker removal updates both UIs without mutating the save or RNG. (E-0066)
+- **Stock forecasts belong in its existing per-week columns.** Replacing historical Made / wk and Used / wk with current projections, alongside net/after, avoids a duplicate Base panel; actual CLI and browser verify the distinction with stale-flow sentinels. (E-0067)
 
 ## Doesn't work
 

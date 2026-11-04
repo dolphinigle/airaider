@@ -1,11 +1,11 @@
 ---
 id: D-0350
 title: Show expected home results before ending the week
-status: accepted
+status: superseded
 date: 2026-11-04
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0351
 evidence: [E-0066]
 sources: []
 ---

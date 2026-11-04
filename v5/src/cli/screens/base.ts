@@ -42,12 +42,6 @@ const BASE: Render = s => {
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   out.push(`Plan: ${s.quest.plan.quest ? `${s.quest.board.find(q => q.id === s.quest.plan.quest)?.title} with ${s.quest.plan.squad.map(id => unitName(s, id)).join(', ')}` : 'no quest'}`);
-  const e = previewWeek(s), signed = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
-  out.push('Expected this week (home work and upkeep; quest rewards and casualties may change the result):');
-  out.push(`  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`);
-  out.push(`  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`);
-  for (const g of e.goods) out.push(`  ${g.good}: gain ${signed(g.made)} · use ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}`);
-  if (!e.goods.length) out.push('  No goods produced or used.');
   return out;
 };
 
@@ -165,10 +159,20 @@ const NEEDS_SCREEN: Render = s => {
 };
 
 const STOCK: Render = s => {
-  const goods = [...new Set([...Object.keys(s.stock), ...Object.keys(s.base.flows)])].filter(g => (s.stock[g] ?? 0) > 0.05 || s.base.flows[g]);
-  const out = goods.sort().map(g => `  ${g}: ${r1(s.stock[g] ?? 0)} · made ${r1(s.base.flows[g]?.made ?? 0)} · used ${r1(s.base.flows[g]?.used ?? 0)} · from ${goodSources(g)}`);
-  if (!out.length) out.push('  (no goods)');
-  out.unshift('Goods (stock · last week made · used · where made):');
+  const e = previewWeek(s), forecasts = new Map(e.goods.map(g => [g.good, g]));
+  const goods = [...new Set([...Object.keys(s.stock), ...forecasts.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || forecasts.has(g));
+  const signed = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
+  const out = [
+    'Expected this week (current Jobs and upkeep; quest rewards and casualties may change the result):',
+    `  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`,
+    `  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`,
+    'Goods (stock · forecast made / wk · used / wk · net · after · where made):',
+    ...goods.sort().map(g => {
+      const f = forecasts.get(g), stock = s.stock[g] ?? 0;
+      return `  ${g}: ${r1(stock)} · made ${r1(f?.made ?? 0)} · used ${r1(f?.used ?? 0)} · net ${signed(f?.net ?? 0)} · after ${r1(f?.after ?? stock)} · from ${goodSources(g)}`;
+    }),
+  ];
+  if (!goods.length) out.push('  (no goods)');
   out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
   for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ ${r.type}: ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed'}`);
   return out;
