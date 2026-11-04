@@ -1,0 +1,55 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a human man, once a knight.\nTraits: Sharp-eyed, Gregarious, Optimist.\nThey already know Tailoring (cloth and sewing).\nwork: the three other skills that fit them best, from: Smithing (metal and forges), Animal Handling (calming beasts), Survival (tracking and the wild), Leadership (leading people), Lore (old writing and riddles), Negotiation (talk and bargains).\nroom: the style they prefer for their room, from: Medieval, Japanese, Tribal.\nbackground: their exact former trade in one or two words, a specific kind of knight.\nname: a given name that fits them, starting with Vi.\npersona: a brief comma-separated list of personality descriptors, fitting the traits and conveying an individual twist.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nEach fits within a hundred forty characters. Style examples from other characters:\nPersona: loud, affectionate, deceptively shrewd. Bio: A veteran mercenary who spent his career defending the town and training younger fighters.\nPersona: charming, selfish, loyal only to coin. Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "work",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "bio"
+    ],
+    "properties": {
+      "work": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Smithing",
+            "Animal Handling",
+            "Survival",
+            "Leadership",
+            "Lore",
+            "Negotiation"
+          ]
+        },
+        "minItems": 3,
+        "maxItems": 3
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Medieval",
+          "Japanese",
+          "Tribal"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -77,4 +77,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0053](E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/) | v5 paired persona and profile bio in the recruit prompt | lab | done | Persona then profile Bio is implemented in the existing recruit call and both UIs; checks pass. | 2026-11-04 |
 | [E-0054](E-0054-v5-bios-add-identity-beyond-the-captive-status-already-shown/) | v5 bios add identity beyond the captive status already shown | lab | done | Neutral writing input produced an established-identity Bio without repeating captive status; checks pass. | 2026-11-04 |
 | [E-0055](E-0055-v5-noun-phrase-introductions-for-persona-and-history/) | v5 noun-phrase introductions for persona and history | lab | done | Both live profiles use A/An noun-phrase introductions for Persona and History; checks pass. | 2026-11-04 |
+| [E-0056](E-0056-v5-compact-descriptor-personas-with-noun-introduction-histor/) | v5 compact descriptor personas with noun-introduction history | lab | done | Persona uses compact personality descriptors; History keeps its A/An life-so-far introduction. | 2026-11-04 |
 <!-- index:end -->

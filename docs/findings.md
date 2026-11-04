@@ -93,6 +93,7 @@ Rules:
 - **Persona and role/reputation Bio can be generated together in the existing recruit call and validated independently.** E-0053's four live profiles passed engine field checks, and CLI/GUI ordering, old-save compatibility and single-field fallbacks passed. Small models still sometimes drift from the specified former trade; this is not a semantic-consistency guarantee. (E-0053, D-0339)
 - **Keep current game status out of writing inputs when the UI already communicates it.** Replacing the captive/company introduction and cell wording with neutral character/room inputs, and targeting established wider-world identity, produced a fresh captive Bio about reputation rather than repeating custody; one small directional check. (E-0054, D-0340)
 - **Explicit A/An noun-phrase instructions, paired with history examples in the same form, produced the requested introductions for both Persona and Bio in two fresh live profiles.** History is grounded in former trade and life up to now; this small form check is not a prose-quality guarantee. (E-0055, D-0341)
+- **For a short Persona like calm, patient, use personality descriptors in both the instruction and examples.** The broader archetype/phrase wording still produced role labels (butcher, hunter); explicit descriptors yielded keen-eyed, warm-hearted, buoyant, disarmingly candid in a fresh small check, while History kept its A/An form. (E-0056, D-0342)
 
 ## Doesn't work
 

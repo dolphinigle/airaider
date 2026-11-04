@@ -1,0 +1,85 @@
+[
+  {
+    "name": "starter",
+    "req": {
+      "id": "recruit:m1",
+      "kind": "recruit",
+      "ref": "m1",
+      "week": 1,
+      "captive": false,
+      "fixed": true,
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Strong",
+        "Sharp-eyed",
+        "Calm",
+        "Cruel",
+        "Greedy",
+        "Sanguine"
+      ],
+      "found": "",
+      "wild": "Doctor",
+      "work": {
+        "deal": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "n": 0
+      },
+      "battle": {
+        "deal": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "n": 0
+      },
+      "styles": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Sa",
+      "atom": "bells",
+      "fallback": {
+        "name": "Wren Vale",
+        "persona": "",
+        "bio": "A wolfkin monk from the north road; is running from something.",
+        "work": [
+          "Crafting",
+          "Survival",
+          "Animal Handling",
+          "Roguery"
+        ],
+        "battle": [
+          "Two-handed",
+          "Shooting"
+        ],
+        "room": "Tribal"
+      }
+    },
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Maul"
+        },
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Warrior monk",
+      "name": "Sable",
+      "persona": "steady-eyed butcher, patient hunter, greedy for spoils",
+      "bio": "A former warrior monk who left the cloister to track prey, mend wounds, and sell his strength to mercenary bands."
+    },
+    "bad": [],
+    "tokensIn": 8187,
+    "tokensOut": 93
+  }
+]

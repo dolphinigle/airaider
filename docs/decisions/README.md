@@ -348,4 +348,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0339](D-0339-merc-bio-proposal-archetype-behaviour-and-a-personal-twist.md) | Merc bio proposal: archetype, behaviour and a personal twist | accepted | designer | 2026-11-04 |
 | [D-0340](D-0340-bios-describe-identity-in-the-wider-world-beyond-company-sta.md) | Bios describe identity in the wider world beyond company status | accepted | designer | 2026-11-04 |
 | [D-0341](D-0341-bios-summarize-the-character-s-life-up-to-now.md) | Bios summarize the character's life up to now | accepted | designer | 2026-11-04 |
+| [D-0342](D-0342-persona-is-a-compact-personality-phrase-history-keeps-its-no.md) | Persona is a compact personality phrase; history keeps its noun introduction | accepted | designer | 2026-11-04 |
 <!-- index:end -->

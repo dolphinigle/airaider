@@ -1,0 +1,72 @@
+[
+  {
+    "name": "captive",
+    "req": {
+      "id": "recruit:c11",
+      "kind": "recruit",
+      "ref": "c11",
+      "week": 1,
+      "captive": true,
+      "fixed": false,
+      "race": "human",
+      "gender": "man",
+      "background": "Knight",
+      "traits": [
+        "Sharp-eyed",
+        "Gregarious",
+        "Optimist"
+      ],
+      "found": "",
+      "wild": "Tailoring",
+      "work": {
+        "deal": [
+          "Smithing",
+          "Animal Handling",
+          "Survival",
+          "Leadership",
+          "Lore",
+          "Negotiation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "styles": [
+        "Medieval",
+        "Japanese",
+        "Tribal"
+      ],
+      "initial": "Vi",
+      "atom": "fog",
+      "fallback": {
+        "name": "Sela Blackwell",
+        "persona": "",
+        "bio": "A human knight taken near the ash woods.",
+        "work": [
+          "Leadership",
+          "Lore",
+          "Survival"
+        ],
+        "battle": [],
+        "room": "Medieval"
+      }
+    },
+    "out": {
+      "work": [
+        "Animal Handling",
+        "Leadership",
+        "Negotiation"
+      ],
+      "room": "Medieval",
+      "background": "Hospitaller knight",
+      "name": "Viggo",
+      "persona": "keen-eyed, warm-hearted, buoyant, disarmingly candid",
+      "bio": "A former Hospitaller knight who mended gear, rallied weary comrades, and still expects better days ahead."
+    },
+    "bad": [],
+    "tokensIn": 8144,
+    "tokensOut": 81
+  }
+]
