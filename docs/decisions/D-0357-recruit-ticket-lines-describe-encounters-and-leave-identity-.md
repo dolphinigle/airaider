@@ -1,6 +1,6 @@
 ---
 id: D-0357
-title: Ticket lines describe quest-specific discovery without repeating the subject
+title: Ticket lines naturally describe how Unknowns turn up in the quest
 status: proposed
 date: 2026-11-04
 decided-by: designer
@@ -26,11 +26,19 @@ Latest refinement, verbatim:
 
 > found or met. same for materials. also skip the noun?
 
+Further designer clarification, verbatim:
+
+> dont force it though? the prompt should be natural
+
 ## Revised proposal — awaiting designer review
 
-The ticket prefix already identifies its kind. Start its short quest-specific line with a discovery/encounter verb, leaving the subject implicit. Describe where/how the person or item was found, met, captured or recovered. Leave profession and item identity for the reveal; fit the ticket’s kind.
+Use a short instruction that guides the content while leaving the wording flexible:
 
-Examples:
+> Write a brief, natural line about how each person or item turns up during this quest. Their identity comes with the reveal.
+
+Quest context and discovery are the intended meaning. Earlier found/met/captured fragments illustrate that meaning; they are not required opening words, a grammar template or a noun-removal rule. The ticket prefix already supplies the kind, so repeating a subject is often unnecessary, but natural phrasing takes precedence.
+
+Illustrations discussed:
 
 - Recruit: “Found locked in one of the fort’s cells.”
 - Recruit: “Met sheltering among the ruins.”
@@ -38,6 +46,6 @@ Examples:
 - Material: “Found in a chest beneath the watchtower.”
 - Material: “Recovered from the raiders’ supply wagon.”
 
-The earlier generic joining/work/traveler samples were rejected for lacking quest context. The later subject-noun samples (“A prisoner…”, “A fighter…”, “Someone…”) are replaced by these verb-led fragments.
+The generic joining/work/traveler samples were rejected for lacking quest context. Avoid turning the later preferred samples into a mandatory sentence pattern; this is a direction for short, cheap-model prompts, not another list of restrictions.
 
-No runtime prompt or ticket code changed. Agree on the revised samples before prompt tuning, then render/audit every touched prompt variant as required by AGENTS.md.
+No runtime prompt or ticket code changed. If the designer accepts this direction for implementation, merge it into the relevant existing instruction, render/audit every touched prompt variant, and show a few actual examples before judging the result.
