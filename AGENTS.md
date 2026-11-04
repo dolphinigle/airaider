@@ -25,11 +25,11 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Be terse.** Short answers, no preamble, no recap.
 - **Ask only core design questions.** Details (edge rules, fallbacks, UI warnings, number tweaks) are yours: decide, record, and fix in play. Default to the simplest version (KISS), and to v4's way when v4 solved it (`v4/`, `docs/archive/v4/`). Never add rules nobody asked for. Unanswered points in the designer's reply mean they agree with your recommendation.
 - **Small loops.** Show concrete samples (a seed and week, a screen, a fight log, numbers) and ask for a read often, instead of long solo rounds. When asked to "propose", write the proposal and stop.
-- **Small changes fast** ("bam bam bam"): a change touching a handful of files is edit, test, commit. Save heavy multi-agent passes for big work.
+- **Small changes fast** ("bam bam bam"): a change touching a handful of files is edit, test, commit. Save heavy multi-agent passes for big work. Match review depth to the request: a cursory crop check is a small spot-check, followed by the obvious fixes.
 - **The designer judges design, not code.** Keep engine constraints out of design talk; the engine is yours to solve.
 - **Drafts are not done.** Never call a pass done while items in it are your unreviewed drafts; list those first.
 - **Improvise in drafts:** put your own ideas in design drafts, unlabeled; the designer reviews them.
-- **Writing tone is the designer's.** For AI text and quest voice, show 2–3 short contrasting samples and build on their pick.
+- **Writing tone is the designer's.** For AI text and quest voice, agree on 2–3 short ideal samples first, then tune the prompt toward that level. When the designer calls it acceptable for v5, ship that level and let playtest feedback drive the next refinement (D-0339).
 - **Principles, not instance-patches.** In prompts and code, fix the class, never bolt on the example that failed.
 - **Positive instructions, no ban lists.** In prompts, say what to do; steer voice with samples.
 - **Prompts are for cheap models (D-0278):** short and simple. Adding a rule or input means merging or cutting another first.

@@ -8,18 +8,37 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04)
+## Current task (2026-11-04): ready to compact
 
-- Handover received and deleted; shared rules live in `AGENTS.md`, with `CLAUDE.md` pointing there. No separate Codex notes needed.
-- **D-0336:** designer approved "yes luna via codex and sol via doex implement". Added Luna (Codex) / Sol (Codex), using saved ChatGPT login, to GUI and CLI; existing API Luna stays the default. Shared two-process queue, isolated instruction/schema files, subscription usage in the log; API keys are excluded.
-- **D-0337:** reorganized quest-board merc cards into identity, vitals, battle abilities, work skills and Job. Skills use two columns, including the text UI. Cards stay readable before quest selection; no information removed.
-- Done: [E-0050](../experiments/E-0050-v5-codex-subscription-providers-and-readable-board-merc-card/): typecheck, 24 focused tests, production build, offline CLI smoke, scratch proxy ping and desktop/mobile GUI checks pass. Both final live Codex checks passed all fields (Luna 5.0 s; Sol 15.7 s), using subscription login. The initial Sol probe had one invalid drop line, correctly retained as fallback. Reviewed screenshots and call summaries live in E-0050 `samples/`.
-- **E-0049 seed choices:** **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**. All verified 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Comparison and traits: [E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/).
-- **D-0338 / E-0051 done:** large portraits are 88px and all 384 face assets now come from splash art. Spot-checked 26 entries, corrected seven obvious misses; no generated art. The two-column Skills list now includes battle skills, marked distinctly, in GUI and CLI. Typecheck/build and desktop/mobile GUI checks pass.
-- **D-0339 accepted:** designer says the paired examples are acceptable for v5 and asks to rewrite the prompt. Implemented: recruit call now generates `persona` (temperament + twist) then `bio` (role/standing/reputation), using the accepted style samples. Store Persona separately and Bio in the existing backstory field; show both in GUI/CLI. Keep one call per artifact and independent field fallbacks. Old saves remain usable. E-0053: typecheck, 25 focused tests and production build pass; four live profiles pass engine field validation through Codex Luna; full prompt variants have a zero-context field audit; no broad persona taxonomy or art-table changes.
+All requested changes are committed; implementation commit **`65565851`**. No implementation in flight and no new proposal awaiting approval. The designer requested actual generated examples, then `/compact`, clarifying: "not losing data sry, losing principles". Next: resume as the playtest-feedback agent; the designer plays and brings feedback. Balance round 11 stays backlog until requested.
 
-- Done: E-0053 also checks Persona-before-Bio in the real CLI and desktop/mobile GUI, with independent fallback tests and old-save compatibility. Small-model trade narrowing can still drift; no extra semantic verification gate added. No implementation in flight. Next: the designer plays and brings feedback. Restart the designer's v5 GUI/proxy once to load the new server transport; agent never touched 5175/3212. Balance round 11 stays backlog.
+### Principles to carry forward
 
+- **Designer examples define the target.** Agree on a few ideal texts before tuning prompts. The designer accepted the paired examples as sufficient for v5, including some sameness; ship that bar and use later playtest feedback for refinement. This is now explicit in `AGENTS.md`.
+- **Persona then Bio (D-0339).** Persona = temperament, recognizable archetype and individual twist. Bio = short public introduction: role, standing or reputation, as "A senior hero famous throughout the town for his bravado and skill". The designer corrected the earlier history/why-they-joined interpretation. Keep these two purposes distinct.
+- **The archetype's twist matters.** Ryekie-type means a loud/affectionate show-off who is smart underneath, not automatically stupid. Other characters can be selfish cynics without a hidden caring side. Use LAH/NIKKE archetypes as inspiration, not quotas (E-0048). Latest implementation uses existing traits/skills and approved style examples; it adds no new taxonomy or art-table changes.
+- **Short prompts for cheap models.** Positive instructions and concrete examples; merge/cut when adding instructions. Render all touched variants and use a zero-context field reader. One call per artifact; validation keeps individual bad fields' fallbacks. No runtime rewrite/judge/retry pipeline.
+- **Readability first.** Skill names get individual cells in two columns; battle skills belong in the same Skills list and are marked distinctly. Identity, vitals, abilities, skills and Job are separate card groups.
+- **Photos come from splash art.** Large card portraits are 88px. The designer requested a cursory crop check: 26 sampled entries, seven obvious fixes, then stop. Full art audit was not requested; preserve original splash/pose resolution and spend no image credits on crop fixes.
+- **Small loops, KISS, record and commit.** Accepted decisions outrank design pages; core design belongs to the designer, implementation details to the agent. GUI and CLI ship together. Preserve the safety/spend/port rules in `AGENTS.md`.
+
+### Shipped this session
+
+- **D-0336 / E-0050:** **Luna (Codex)** and **Sol (Codex)** in GUI and CLI, IDs `codex-luna` / `codex-sol`. Saved ChatGPT subscription login is required, API-key env vars are removed, and both share a two-process queue. Luna API remains the default. Existing Sonnet/Haiku stay available. Tests/labs do not spend the OpenAI key.
+- **D-0337 / D-0338 / E-0051:** readable merc cards; all skills in two columns; battle skill markers; larger photos. All 384 face assets were rebuilt from existing splash art. Cursory corrections live in `v5/scripts/cut-unit-sheets.py` (`FACE_CROPS`); `--faces-only` regenerates just portraits. No image generation.
+- **D-0339 / E-0053:** recruit call writes `persona` then `bio`, each up to 140 characters. Store Persona in optional `Merc.persona`; Bio in existing `Merc.backstory`. Both display in GUI reveal/card and CLI. Old saves and completed old bios remain usable and are not regenerated.
+- **Verification:** typecheck, **25 focused tests**, production build, real CLI and desktop/mobile GUI checks pass. Four live Codex Luna profiles passed engine field validation. Small models can still drift from the specified former trade; no extra semantic verification gate added for v5. Only agent ports 5199/5198 were used; test servers are stopped. Designer ports 5175/3212 untouched. A GUI/proxy restart is needed once to load the added server transport; user has not reported doing it.
+
+### Files to reread on resume
+
+- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0339 records.
+- `v5/src/ai/prompts/recruit.ts` (current paired prompt); `v5/src/engine/text/ai.ts` (field validation/application); `v5/src/web/ui.tsx` (`Profile`); `v5/src/cli/screens/roster.ts` (text display).
+- [E-0053](../experiments/E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/): current prompt renders, zero-context audit, live profiles, screenshots and rerunnable checks. `samples/live.json` has the initial three profiles; `samples/live-135497.json` has the fresh final-prompt starter. The initial starter mixed former trades and triggered removal of the unrelated Quarryman/Laborer example; keep that limitation in mind when selecting samples.
+- [E-0052](../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/): earlier single-field comparisons; these are evidence, not the final paired prompt. [E-0048](../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/) and E-0041's approved table are the archetype/art sources.
+
+### Playtest seeds
+
+[E-0049](../experiments/E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/) verified **22628, 31757, 39738, 77295, 96699, 111979, 122194, 135373, 135496, 180565**: 4★ Strong wolfkin men with the Two-handed portrait; highest-star ties allowed. Skills/stats comparison is in the experiment. Handover was read and deleted as requested; no replacement handover file was created.
 
 ## Where we are (2026-11-03)
 
