@@ -101,6 +101,7 @@ Rules:
 - **Summed stock groups stay consistent across GUI and CLI when membership is shared and totals are rounded after summing.** Food and producer groups count each good once; exact fixture totals, hover breakdowns and 1366px/390px layouts pass. A constrained app grid column and wrapping header controls prevent mobile page overflow. (E-0063)
 - **A building with a Job definition but zero owned worker slots should not show an idle warning.** GUI and actual CLI checks distinguish locked, purchased-empty and staffed states; an ordinary unstaffed Farm still warns. The Inn-specific T2 fixtures were subsequently superseded by D-0349. (E-0064)
 - **The three-building opening can guide Library construction without blocking ticket recruitment.** Both UIs show the recommendation, and a T1 Inn includes its Recruiter slot; old saves retain their buildings and staffing. (E-0065)
+- **Weekly home previews stay accurate by using the resolution hooks on a copy.** Production, recipe/toggle/need usage, wages and held Prestige match the actual CLI week; worker removal updates both UIs without mutating the save or RNG. (E-0066)
 
 ## Doesn't work
 

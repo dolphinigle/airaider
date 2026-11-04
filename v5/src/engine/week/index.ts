@@ -9,11 +9,40 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine } from '../types';
-import { consumeNeeds, liftDims, libraryOpen, needsShort, projectDims, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
+import { consumeNeeds, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
-import { err } from '../util';
+import { clone, err } from '../util';
+
+export interface WeekPreview {
+  wages: number;
+  gold: { before: number; after: number; change: number };
+  prestige: { before: number; held: number; change: number; inUse: number; dims: { label: string; eff: number }[] };
+  goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
+}
+
+/** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
+export function previewWeek(s: GameState): WeekPreview {
+  const projected = { ...clone({ ...s, history: [] }), history: s.history };
+  const q = s.quest.board.find(q => q.id === s.quest.plan.quest);
+  const away = q && s.quest.plan.squad.length === q.size ? s.quest.plan.squad : [];
+  projected.quest.run = null;
+  const ev: GameEvent[] = [];
+  homeComing(projected, ev);
+  liftDims(projected, away);
+  runHomeWork(projected, away, ev);
+  recountPrestige(projected, ev);
+  consumeNeeds(projected, ev);
+  const wages = payWages(projected, ev);
+  return {
+    wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
+    goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
+      good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
+    })),
+  };
+}
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
 const BASE_SCREENS: ScreenName[] = ['jobs', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
@@ -134,17 +163,18 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
  * The End week choice with what the player sees first (prestige.md Open details "When Prestige is counted"; loop.md Open
  * details "Unassigned mercs"): idle units, and next week's projected Prestige held with the entries it would dim. The
  * projection counts the Prestige buildings from the Jobs as they stand, less this week's squad (their slots idle): base's
- * projectDims.
+ * shared home-work preview.
  */
 function endChoice(s: GameState): Choice {
-  const p = libraryOpen(s) ? projectDims(s, 0) : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
+  const expected = previewWeek(s);
+  const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected } };
 }
 
 /**

@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { buildCost, buildable, costText, idleUnits, shortOf } from '../../engine/index';
+import { buildCost, buildable, costText, idleUnits, shortOf, type WeekPreview } from '../../engine/index';
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { LibraryGuide, ScreenHead } from './common';
@@ -66,7 +66,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
   const end = byId(cs, 'end'), board = byId(cs, 'board');
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   const idle = idleUnits(s);
-  const pv = end?.preview as { idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null } | undefined;
+  const pv = end?.preview as { expected?: WeekPreview; idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null } | undefined;
   const builds = cs.filter(c => c.cmd.t === 'build').length;
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05);
   return (
@@ -96,6 +96,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
           <div className="row">{stock.length ? stock.map(([g, n]) => <span key={g} className="chip" title={g}>{goodIcon(g)} {g} {r1(n)}</span>) : <span className="note">empty</span>}</div>
         </div>
       </div>
+      {pv?.expected && <ExpectedWeek expected={pv.expected} quest={!!q} />}
       <div className="endbar">
         <div className="note">
           {pv?.idle ? <span className="warnline">{pv.idle} with no Job. </span> : null}
@@ -108,4 +109,24 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
       </div>
     </section>
   );
+}
+
+const signed = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
+
+function ExpectedWeek({ expected: e, quest }: { expected: WeekPreview; quest: boolean }) {
+  return <div className="box">
+    <h3>Expected this week</h3>
+    <p className="note">Home work and upkeep{quest ? ' · quest rewards and casualties may change the result' : ''}.</p>
+    <div className="row">
+      <span className="chip">◆ Prestige held {e.prestige.before} → <b>{e.prestige.held}</b> ({signed(e.prestige.change)}) · {e.prestige.inUse} in use</span>
+      <span className="chip">🪙 Gold {e.gold.before} → <b>{e.gold.after}</b> · wages −{e.wages}</span>
+    </div>
+    {e.goods.length ? <div className="scroll"><table className="tbl">
+      <thead><tr><th>Good</th><th>Gain</th><th>Use</th><th>Net</th><th>After</th></tr></thead>
+      <tbody>{e.goods.map(g => <tr key={g.good}>
+        <td>{goodIcon(g.good)} {g.good}</td><td className="num">{signed(g.made)}</td><td className="num">{g.used > 0 ? '−' : ''}{r1(g.used)}</td>
+        <td className={`num ${g.net > 0 ? 'good' : g.net < 0 ? 'bad' : ''}`}>{signed(g.net)}</td><td className="num">{r1(g.after)}</td>
+      </tr>)}</tbody>
+    </table></div> : <p className="note">No goods produced or used.</p>}
+  </div>;
 }

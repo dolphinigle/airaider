@@ -6,7 +6,7 @@ import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
-  unlockedGoods, NEED_OF, RELIC_NODE,
+  unlockedGoods, previewWeek, NEED_OF, RELIC_NODE,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { relicNodeCost } from '../../engine/base/tree';
@@ -42,6 +42,12 @@ const BASE: Render = s => {
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   out.push(`Plan: ${s.quest.plan.quest ? `${s.quest.board.find(q => q.id === s.quest.plan.quest)?.title} with ${s.quest.plan.squad.map(id => unitName(s, id)).join(', ')}` : 'no quest'}`);
+  const e = previewWeek(s), signed = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
+  out.push('Expected this week (home work and upkeep; quest rewards and casualties may change the result):');
+  out.push(`  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`);
+  out.push(`  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`);
+  for (const g of e.goods) out.push(`  ${g.good}: gain ${signed(g.made)} · use ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}`);
+  if (!e.goods.length) out.push('  No goods produced or used.');
   return out;
 };
 

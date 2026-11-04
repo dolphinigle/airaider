@@ -8,7 +8,13 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): D-0349 opening changes shipped; designer playtesting
+## Current task (2026-11-04): expected weekly results shipped; designer playtesting
+
+**D-0350 / E-0066 complete:** the base shows **Expected this week** before End week in GUI and CLI: Prestige held before/after and change, wages/gold afterward, and a per-good Gain / Use / Net / After table. It recomputes from current Jobs, full quest squad absences, make-until targets, recipes, toggles and needs, using the same home-resolution hooks on a temporary copy. Reading it never changes the real save or RNG. The End week Prestige warning uses this same result. Home work/upkeep is forecast; quest rewards and casualties may change the final outcome.
+
+**Verification:** 77 base/engine/preview tests pass; the four targeted tests were rerun after strengthening toggle coverage. Typecheck/build pass. Actual CLI preview matches the resolved week, including simultaneous wood gain/use; GUI shows exact numbers, responds to removing a worker, and fits desktop/mobile (390px), with no browser errors. Mobile panel inspected. No AI spend. Test port 5199 stopped; designer ports untouched.
+
+**Next:** continue designer feedback. No implementation or approval pending; full balance round 11 remains backlog until requested.
 
 **D-0349 implemented and verified (E-0065).** New games start with only Dormitory, Work Yard and War Room. Farm and Inn remain unlocked but must be built. The Library gets an automatic recommendation on the quest board and base; the base includes a direct Build Library button. The recommendation disappears once built. Building the Inn includes its only Recruiter slot at T1. Recruit tickets can be revealed and hired without an Inn.
 
