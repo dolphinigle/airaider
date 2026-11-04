@@ -4,7 +4,7 @@
 
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, skillLevel, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -57,7 +57,7 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
   const lv = findChoice(cs, 'levelUp', c => c.unit === m.id);
   const card = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const battle = new Set<string>(m.battle.map(b => b.skill));
-  const work = Object.entries(m.skills).filter(([k]) => !battle.has(k)).sort((a, b) => (b[1]?.star ?? 0) - (a[1]?.star ?? 0) || (b[1]?.level ?? 0) - (a[1]?.level ?? 0));
+  const skills = Object.entries(m.skills).sort((a, b) => Number(battle.has(b[0])) - Number(battle.has(a[0])) || (b[1]?.star ?? 0) - (a[1]?.star ?? 0) || (b[1]?.level ?? 0) - (a[1]?.level ?? 0));
   const action = toggle ?? (size === 0 ? card : undefined);
   return (
     <div className={`pick${on ? ' on' : ''}`}>
@@ -80,17 +80,15 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
         <span className="pickskills battle-skills">
           {m.battle.map(b => <span className="pickskill" key={b.skill}>
             <span className="pickskillname">{SKILL_ICON[b.skill]} {b.skill}</span>
-            <span><Stars n={m.skills[b.skill]?.star ?? 0} /> <span className="note">Lv {m.skills[b.skill]?.level ?? 1}</span></span>
             <span className="note">{b.name}</span>
           </span>)}
           {m.weak.map(w => <span className="pickskill" key={`weak:${w.base}`} title="Half power">
             <span className="pickskillname">{SKILL_ICON[w.base]} {w.base}</span>
-            <span><Stars n={m.skills[w.base]?.star ?? 0} /> <span className="note">Lv {Math.floor(skillLevel(m, w.base))}</span></span>
             <span className="note">{w.name} · weak</span>
           </span>)}
         </span>
-        <span className="picksection">Work skills</span>
-        <span className="pickskills work-skills">{work.map(([k, v]) => <span className="pickskill" key={k}>
+        <span className="picksection">Skills</span>
+        <span className="pickskills work-skills">{skills.map(([k, v]) => <span className={`pickskill${battle.has(k) ? ' battle-skill' : ''}`} key={k}>
           <span className="pickskillname">{SKILL_ICON[k]} {k}</span>
           <span><Stars n={v?.star ?? 0} /> <span className="note">Lv {Math.floor(v?.level ?? 0)}</span></span>
         </span>)}</span>

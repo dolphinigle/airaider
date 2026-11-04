@@ -344,4 +344,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0335](D-0335-ability-names-come-from-the-move-s-effect-and-the-merc-s-per.md) | Ability names come from the move's effect and the merc's personality | accepted | designer | 2026-11-03 |
 | [D-0336](D-0336-codex-subscription-text-providers-use-luna-and-sol-through-t.md) | Codex subscription text providers use Luna and Sol through the CLI | accepted | codex | 2026-11-04 |
 | [D-0337](D-0337-quest-board-merc-cards-group-skills-in-two-readable-columns.md) | Quest-board merc cards group skills in two readable columns | accepted | designer | 2026-11-04 |
+| [D-0338](D-0338-merc-portraits-use-splash-art-with-larger-card-photos.md) | Merc portraits use splash art with larger card photos | accepted | designer | 2026-11-04 |
 <!-- index:end -->

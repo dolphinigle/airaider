@@ -82,7 +82,7 @@ button { font: inherit; color: inherit; }
 /* faces */
 .face { width: 30px; height: 30px; border-radius: 6px; background: var(--brass-soft); border: 1.5px solid var(--brass); display: inline-grid; place-items: center; font: 700 .72rem var(--body); color: var(--brass); flex: none; object-fit: cover; }
 .face.cap { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
-.face.big { width: 56px; height: 56px; font-size: 1.15rem; }
+.face.big { width: 88px; height: 88px; font-size: 1.15rem; }
 .face.away { opacity: .45; filter: grayscale(.6); }
 .empty { width: 30px; height: 30px; border-radius: 6px; border: 1.5px dashed var(--edge); display: inline-block; flex: none; }
 
@@ -138,7 +138,7 @@ button { font: inherit; color: inherit; }
 .pick.on { border-color: var(--brass); background: var(--brass-soft); }
 .pickmain { display: grid; width: 100%; min-width: 0; gap: 8px; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }
 .pickmain:disabled { cursor: default; }
-.pickhead { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 64px; }
+.pickhead { position: relative; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 64px; }
 .pickidentity { display: grid; gap: 3px; padding-right: 50px; overflow-wrap: anywhere; }
 .pickstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 10px; padding: 8px 0; border-block: 1px solid var(--line); }
 .pickstats > span { display: grid; gap: 1px; font-size: .84rem; }
@@ -149,6 +149,7 @@ button { font: inherit; color: inherit; }
 .pickskillname { font-size: .86rem; font-weight: 600; }
 .pickskill .note { font-size: .8rem; }
 .battle-skills .pickskill { padding: 7px; background: var(--bg); border-radius: 5px; }
+.work-skills .battle-skill { border-left: 3px solid var(--blood); padding-left: 7px; border-radius: 3px; background: var(--warn-soft); }
 .pickjob { border-top: 1px solid var(--line); padding-top: 8px; font-size: .84rem; }
 .order { position: absolute; right: 0; top: 0; font: 700 .68rem var(--body); text-transform: uppercase; letter-spacing: .05em; background: var(--brass); color: #fff; border-radius: 4px; padding: 1px 6px; }
 

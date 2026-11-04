@@ -6,7 +6,7 @@
 #   Foes: a 2x2 grid of idle, walk / attack, hurt, each half the image wide, facing right (the GUI mirrors them), grounded the same way
 #   (no sideways move). Keyed by family (+ "-boss").
 #   python3 scripts/cut-unit-sheets.py            (from v5/)
-import json, os, sys
+import glob, json, os, sys
 import numpy as np
 from scipy import ndimage
 from PIL import Image
@@ -88,13 +88,21 @@ def ground(cell, wide=False, centre=True):
     out[ys:ye, xs_:xe] = cell[ys - dy:ye - dy, xs_ - dx:xe - dx]
     return out
 
-def face_of(cell, px=256, top_frac=None, dx=0.0):
-    """A square on the head of a standing sprite, its side a fifth of the figure's height. The head is the topmost solid part
+def face_of(cell, px=256, top_frac=None, dx=0.0, crop=None):
+    """A square head-and-shoulders crop from splash art, its side about a quarter of the figure height. The head is the topmost solid part
     near the torso's centre line, so a raised weapon or effect off to the side is skipped."""
+    if crop:
+        # Normalized splash centre and square size, for the few obvious sampled misses.
+        H, W = cell.shape[:2]
+        cx, cy, fraction = crop
+        side = max(8, min(W, H, int(H * fraction)))
+        left = int(np.clip(cx * W - side / 2, 0, W - side))
+        top = int(np.clip(cy * H - side / 2, 0, H - side))
+        return np.asarray(Image.fromarray(cell[top:top + side, left:left + side], 'RGBA').resize((px, px), Image.LANCZOS))
     solid = cell[..., 3] > 128
     x0, y0, x1, y1 = bbox(cell[..., 3])
     fh = y1 - y0
-    side = max(8, int(fh * 0.2))
+    side = max(8, int(fh * 0.26))
     xs = np.where(solid[y0 + int(fh * 0.3):y0 + int(fh * 0.5)])[1]
     cx = int(np.median(xs)) if len(xs) else (x0 + x1) // 2
     # a head row: the solid run through the centre line is about a head wide (a pole is thinner, a flag or blade wider) for a third of a head, in the figure's top 30%
@@ -119,13 +127,16 @@ def face_of(cell, px=256, top_frac=None, dx=0.0):
     im = Image.fromarray(cell[ty:ty + side, fx:fx + side], 'RGBA').resize((px, px), Image.LANCZOS)
     return np.asarray(im)
 
-# Picked by eye (contact grid of candidates) where a prop stands over the head in every pose, so no rule finds it: the Leadership banner.
-# sheet: (head top as a fraction of the idle figure's height, sideways shift in face widths)
-FACE_TOP = {
-    'catkin-woman/leadership': (0.23, -0.25), 'dragonkin-man/leadership': (0.2, 0), 'dragonkin-woman/leadership': (0.2, 0),
-    'elf-woman/leadership': (0.29, 0), 'human-man/leadership': (0.2, 0), 'human-woman/leadership': (0.27, 0.5),
-    'orc-man/leadership': (0.34, 0), 'orc-woman/leadership': (0.24, -0.5), 'wolfkin-man/leadership': (0.2, 0.5),
-    'wolfkin-woman/leadership': (0.15, 0),
+# Splash-only overrides: (centre x / width, centre y / height, square side / height).
+# Idle-sprite offsets no longer apply (D-0338). Seven obvious misses in a cursory 26-entry sample.
+FACE_CROPS = {
+    'dragonkin-woman/two-handed': (0.32, 0.17, 0.29),
+    'elf-man/leadership': (0.41, 0.30, 0.24),
+    'human-man/leadership': (0.39, 0.12, 0.27),
+    'human-woman/leadership': (0.57, 0.07, 0.22),
+    'wolfkin-man/two-handed': (0.50, 0.28, 0.27),
+    'wolfkin-man/leadership': (0.46, 0.25, 0.28),
+    'wolfkin-woman/two-handed': (0.47, 0.16, 0.30),
 }
 
 POSTURE_SCALE = {'kneeling': 2 / 3, 'crouching': 2 / 3, 'sitting': 1 / 2}
@@ -141,6 +152,7 @@ def unit(path, dest, posture, face=None):
     x0, y0, x1, y1 = max(0, x0 - pad), max(0, y0 - pad), min(third, x1 + pad), min(H, y1 + pad)
     fig = sp[y0:y1, x0:x1]
     save(fig, dest + '-splash.webp', 1)
+    save(face_of(fig, crop=face), dest + '-face.webp', 1)
     # sprites: two rows, each split 1:1:2 across the right two thirds
     right, half = W - third, H // 2
     edges = [third, third + right // 4, third + right // 2, W]
@@ -148,7 +160,6 @@ def unit(path, dest, posture, face=None):
         for i, pose in enumerate(poses):
             cell = ground(clean(rgba[row * half:(row + 1) * half, edges[i]:edges[i + 1]]), wide=pose in ('attack', 'work'))
             save(cell, dest + f'-{pose}.webp', 1)
-            if pose == 'idle': save(face_of(cell, top_frac=face[0] if face else None, dx=face[1] if face else 0.0), dest + '-face.webp', 1)
 
 def foe(path, dest):
     rgba = key(np.asarray(Image.open(path).convert('RGB')))
@@ -157,7 +168,20 @@ def foe(path, dest):
         r, c = divmod(i, 2)
         save(ground(clean(rgba[r * H // 2:(r + 1) * H // 2, c * W // 2:(c + 1) * W // 2]), centre=False), dest + f'-{pose}.webp', 1)
 
+def faces_only():
+    paths = sorted(glob.glob(os.path.join(OUT, '*', '*-splash.webp')))
+    for path in paths:
+        dest = path[:-len('-splash.webp')]
+        group = os.path.basename(os.path.dirname(path))
+        face = FACE_CROPS.get(f'{group}/{os.path.basename(dest)}')
+        rgba = np.asarray(Image.open(path).convert('RGBA'))
+        save(face_of(rgba, crop=face), dest + '-face.webp', 1)
+    print(f'Updated {len(paths)} portraits from existing splash art; no other assets changed.')
+
 def main():
+    if '--faces-only' in sys.argv:
+        faces_only()
+        return
     only = sys.argv[1] if len(sys.argv) > 1 else None  # optional group filter, e.g. orc-woman
     meta = {'postures': {}, 'foes': {}}
     for f in sorted(os.listdir(SPECS)):
@@ -174,8 +198,8 @@ def main():
                 sk = slug(sp['skill'])
                 if sp.get('posture'): meta['postures'][f'{group}/{sk}'] = sp['posture']
                 if only and only != group: continue
-                unit(os.path.join(SRC, group, sk + '.png'), os.path.join(OUT, group, sk), sp.get('posture'), FACE_TOP.get(f'{group}/{sk}'))
+                unit(os.path.join(SRC, group, sk + '.png'), os.path.join(OUT, group, sk), sp.get('posture'), FACE_CROPS.get(f'{group}/{sk}'))
         print('done', group, flush=True)
     json.dump(meta, open(META, 'w'), indent=1, sort_keys=True)
 
-main()
+if __name__ == '__main__': main()

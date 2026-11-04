@@ -11,13 +11,13 @@ export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id)?.name ?? id;
 
-/** A grouped merc summary with work skills in two columns (D-0337). */
+/** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
 export function mercLine(s: GameState, m: Merc, n?: number): string {
   // D-0331: weak abilities beside the battle skills (half power, on a non-battle skill)
   const bs = [...m.battle.map(b => `${b.skill} ${starText(m.skills[b.skill]?.star ?? 1)} (${b.name})`), ...m.weak.map(w => `weak ${w.base} ${starText(m.skills[w.base]?.star ?? 1)}${Math.floor(skillLevel(m, w.base))} (${w.name})`)].join(', ') || 'no ability';
-  const work = Object.entries(m.skills).filter(([k]) => !m.battle.some(b => b.skill === k)).sort((a, b) => b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).map(([k, v]) => `${k} ${starText(v!.star)} Lv ${v!.level}`);
+  const work = Object.entries(m.skills).sort((a, b) => Number(m.battle.some(x => x.skill === b[0])) - Number(m.battle.some(x => x.skill === a[0])) || b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).map(([k, v]) => `${m.battle.some(b => b.skill === k) ? '[B] ' : ''}${k} ${starText(v!.star)} Lv ${v!.level}`);
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(34)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${canLevelUp(m) ? ' LEVEL UP' : ''} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Work skills:\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${canLevelUp(m) ? ' LEVEL UP' : ''} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

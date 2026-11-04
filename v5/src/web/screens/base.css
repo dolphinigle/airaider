@@ -94,7 +94,7 @@
 .poses img { height: 64px; width: auto; }
 .sheet h3 { margin-top: 6px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
 .mhead { display: flex; gap: 12px; align-items: center; }
-.mhead .face.big { width: 64px; height: 64px; }
+.mhead .face.big { width: 88px; height: 88px; }
 .bar { display: inline-block; width: 120px; height: 9px; border-radius: 5px; background: var(--line); overflow: hidden; vertical-align: middle; }
 .bar i { display: block; height: 100%; background: var(--brass); }
 .attrs { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; }

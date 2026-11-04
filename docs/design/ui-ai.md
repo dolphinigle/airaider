@@ -21,7 +21,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 - **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322).
 - **Animation comes only from the engine's events** (D-0208), played one after another with a speed toggle and skip (v4's GUI).
-- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320); a character with no image yet shows initials (see Open details for captives).
+- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); large card portraits are 88px and dense job/housing icons stay small; a character with no image yet shows initials (see Open details for captives).
 - **Icons** are v4's emoji for skills, traits and goods (D-0320).
 
 ### The weekly path
@@ -30,7 +30,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 | Screen | Shows | The player |
 |---|---|---|
-| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill and weak abilities, Power, standing Job. Merc cards group identity, vitals, battle abilities, work skills and Job; skills use two columns with separate names, stars and levels (D-0337). | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
+| Quest board | Three quest cards: difficulty, level, family with its Weak/Resist, battle mods, check skills, drops with their ticket lines, gold, length. A squad picker: each merc's face, battle skill and weak abilities, Power, standing Job. Merc cards group identity, vitals, battle abilities, all skills and Job; skills use two columns with separate names, stars and levels, and battle skills have a red edge (D-0337, D-0338). | Picks a quest and ticks its squad, or skips. Ticked mercs are away for the week; their Jobs stay (D-0305, D-0310, D-0320). |
 | Base grid | Every building as a tile: its current tier image, name, and its workers' faces; away mercs dimmed. A "+ Build" tile. | Looks, builds from what research unlocked, opens any base screen, presses **End week**. Dragging a face to another building is optional (D-0317, D-0320). |
 | Quest run | The squad's sprites always on the left. Travel: the walk pose. A fight: foes enter from the right, the autobattle plays attack and hurt poses. A check: a prop enters from the right (chest, trap, rune stone) and the best merc tries it. Wins and passed checks end in the celebrate pose. HP bars, an event strip, a log. | Watches; nothing waits for a click. **Retreat** is a button, pressable any time (D-0305, D-0319, D-0320). |
 | Reward | The squad's splash art on its own victory background, each merc's result underneath (level-up, injury); gold, goods and Unknowns brought home; skill XP. | Reads; may meet a new Stranger now (D-0320, D-0304). |
@@ -126,7 +126,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else Sonnet when the proxy finds the `claude` CLI, else off; the player's pick is remembered per browser. Claude's reading of D-0275 and D-0322.
 - **Captive images:** a captive shows its fixed-set sheet like a merc (D-0327); initials only for a missing file.
 - **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes or `retreat <second>` inside the current fight; the GUI auto-advances, and its Retreat button, pressable any time, cuts a fight under way at its current second (D-0326). `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
-- **Face crop:** a fixed square from the top centre of the splash, adjusted per sheet only if it misses. Claude's reading of D-0320.
+- **Face crop:** a head-and-shoulders square from the splash art, with a few normalized crop overrides for obvious misses found in a cursory sample; no idle-sprite portrait source (D-0338).
 - **Foe sheets' sixth pose** is defeated, in place of working. Claude's reading of D-0323.
 - **Check props:** one prop sheet made once (low, 2048x1024, six props by check kind); until then, the mock's three props (chest, trap, rune stone) chosen by the check's skill. Claude's reading of D-0320.
 - **Ticket lines:** a quest's drops get theirs from the quest card call; the Inn's and the Market's tickets keep the template line (kind, star and a seed noun) in v5. Claude's reading of D-0304.
