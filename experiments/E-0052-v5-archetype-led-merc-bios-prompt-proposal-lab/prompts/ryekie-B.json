@@ -1,0 +1,60 @@
+{
+  "name": "recruit",
+  "system": "You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.",
+  "user": "A new mercenary's card: a wolfkin man, once a mercenary.\nTraits: Strong, Brave, Generous.\nFirst seen as: a wandering mercenary.\nThey already know Nature (plants and weather).\nThey also know Crafting (making and mending), Leadership (leading people), Negotiation (talk and bargains).\nThey fight with Animal Companion (a beast at their side), Frost Magic (frost spells).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their beast or their school of magic.\nroom: the style they want for their bedroom, from: Elven, Martial, Tribal.\nbackground: their exact old trade, one or two words, narrower than Mercenary (as Quarryman for Laborer).\nname: a given name that fits them, starting with R.\nbackstory: a short character bio under one hundred forty characters: their outward manner and a specific personal twist, told plainly about him (he).",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "backstory"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Animal Companion",
+                "Frost Magic"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Elven",
+          "Martial",
+          "Tribal"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "backstory": {
+        "type": "string"
+      }
+    }
+  }
+}

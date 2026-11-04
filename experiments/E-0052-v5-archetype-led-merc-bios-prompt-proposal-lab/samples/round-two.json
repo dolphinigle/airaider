@@ -1,0 +1,176 @@
+[
+  {
+    "fixture": "ryekie",
+    "variant": "D",
+    "intended": {
+      "persona": "loud, sunny musclehead",
+      "twist": "acts dense, but is actually sharp and reads people well"
+    },
+    "bio": "Rurik laughs loud, shares his stew, and plays the fool; then he spots the lie in your smile and knows exactly who needs watching.",
+    "bad": [],
+    "ms": 6335,
+    "tokensIn": 8089,
+    "tokensOut": 84,
+    "out": {
+      "skins": [
+        {
+          "skill": "Animal Companion",
+          "skin": "Snow wolf"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Wolf hunter",
+      "name": "Rurik",
+      "bio": "Rurik laughs loud, shares his stew, and plays the fool; then he spots the lie in your smile and knows exactly who needs watching."
+    }
+  },
+  {
+    "fixture": "akashi",
+    "variant": "D",
+    "intended": {
+      "persona": "brash, tough young adult",
+      "twist": "sincere praise flusters him more than a fight"
+    },
+    "bio": "A brash, tough young sailor leads with a loud voice, but sincere praise leaves him blushing and fumbling for words.",
+    "bad": [],
+    "ms": 4801,
+    "tokensIn": 8075,
+    "tokensOut": 79,
+    "out": {
+      "skins": [
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare fists"
+        }
+      ],
+      "room": "Tropical",
+      "background": "Deckhand",
+      "name": "Alden",
+      "bio": "A brash, tough young sailor leads with a loud voice, but sincere praise leaves him blushing and fumbling for words."
+    }
+  },
+  {
+    "fixture": "anis",
+    "variant": "D",
+    "intended": {
+      "persona": "lively, sarcastic jokester",
+      "twist": "keeps others laughing, but quietly draws a line when they get close"
+    },
+    "bio": "Anwen cracks jokes over the forge, then turns every personal question aside with a grin and a change of subject.",
+    "bad": [],
+    "ms": 9280,
+    "tokensIn": 7240,
+    "tokensOut": 78,
+    "out": {
+      "skins": [
+        {
+          "skill": "Fire Magic",
+          "skin": "Cindercraft"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Japanese",
+      "background": "Trapper",
+      "name": "Anwen",
+      "bio": "Anwen cracks jokes over the forge, then turns every personal question aside with a grin and a change of subject."
+    }
+  },
+  {
+    "fixture": "rapi",
+    "variant": "D",
+    "intended": {
+      "persona": "aloof, reliable soldier",
+      "twist": "cold to strangers, quietly kind to the few who have earned her trust"
+    },
+    "bio": "Cold to strangers, Runa checks every strap and quietly saves the best meal for the few she trusts.",
+    "bad": [],
+    "ms": 10982,
+    "tokensIn": 8087,
+    "tokensOut": 73,
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Warhammer"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Fists"
+        }
+      ],
+      "room": "Elven",
+      "background": "Scout",
+      "name": "Runa",
+      "bio": "Cold to strangers, Runa checks every strap and quietly saves the best meal for the few she trusts."
+    }
+  },
+  {
+    "fixture": "lazy-genius",
+    "variant": "D",
+    "intended": {
+      "persona": "lazy, reclusive alchemist",
+      "twist": "a brilliant brewer who works only when bribed with honey cakes"
+    },
+    "bio": "A reclusive alchemist, he brews brilliant tonics only when paid in honey cakes, and otherwise naps among his bottles.",
+    "bad": [],
+    "ms": 47354,
+    "tokensIn": 7246,
+    "tokensOut": 86,
+    "out": {
+      "skins": [
+        {
+          "skill": "Dual Wield",
+          "skin": "Twin Daggers"
+        },
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        }
+      ],
+      "room": "Arabesque",
+      "background": "Apothecary Apprentice",
+      "name": "Lazlo",
+      "bio": "A reclusive alchemist, he brews brilliant tonics only when paid in honey cakes, and otherwise naps among his bottles."
+    }
+  },
+  {
+    "fixture": "cynic",
+    "variant": "D",
+    "intended": {
+      "persona": "bitter, selfish sellsword",
+      "twist": "sneers at every noble cause; his loyalty lasts exactly as long as the pay"
+    },
+    "bio": "Corvin mocks every noble cause, pockets the coin first, and stays loyal only while the pay keeps coming.",
+    "bad": [],
+    "ms": 47107,
+    "tokensIn": 8083,
+    "tokensOut": 77,
+    "out": {
+      "skins": [
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare Knuckles"
+        }
+      ],
+      "room": "Ancient",
+      "background": "Quarryman",
+      "name": "Corvin",
+      "bio": "Corvin mocks every noble cause, pockets the coin first, and stays loyal only while the pay keeps coming."
+    }
+  }
+]

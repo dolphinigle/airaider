@@ -73,4 +73,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0049](E-0049-v5-starter-seed-search-strong-wolfkin-two-handed-founder/) | v5 starter seed search: Strong wolfkin Two-handed founder | sim | done | Found and verified ten matching founders through full newGame and the offline text UI. | 2026-11-04 |
 | [E-0050](E-0050-v5-codex-subscription-providers-and-readable-board-merc-card/) | v5 Codex subscription providers and readable board merc cards | lab | done | Both Codex subscription models work; grouped two-column merc cards pass desktop/mobile checks. | 2026-11-04 |
 | [E-0051](E-0051-v5-splash-based-merc-portraits-and-larger-card-photos/) | v5 splash-based merc portraits and larger card photos | lab | done | Rebuilt 384 splash portraits, corrected seven sampled misses, enlarged card faces and included battle skills. | 2026-11-04 |
+| [E-0052](E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/) | v5 archetype-led merc bios: prompt proposal lab | lab | done | Propose an explicit persona seed plus present-day bio instruction; await designer review before runtime changes. | 2026-11-04 |
 <!-- index:end -->

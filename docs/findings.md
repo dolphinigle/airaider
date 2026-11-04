@@ -89,6 +89,7 @@ Rules:
 - **For a requested starting portrait, verify the engine's artKey as well as traits and skill stars.** Highest-star ties are valid when ALL_SKILLS order selects the wanted sheet; E-0049 found ten Strong 4-star wolfkin male Two-handed founders and verified every seed through full newGame and the offline text UI. (E-0049, D-0327)
 - **Codex subscription calls can reuse the game's existing structured prompts and field checks through codex exec.** Require ChatGPT login, remove API-key environment variables, isolate the working directory and replace the coding preamble with the game instruction file; both Luna and Sol passed the final live game-field checks. Codex still adds substantial CLI context, so this proves transport correctness rather than prose quality or quota efficiency. (E-0050, D-0336)
 - **Portrait crops must follow their source art.** Splash-based head-and-shoulder crops replace poor idle-sprite portraits; old sprite offsets do not transfer, and a cursory 26-entry splash sample caught seven obvious misses corrected with normalized boxes. (E-0051, D-0338)
+- **An explicit outward persona plus an individual twist carries archetype-led bios better than a general personality-writing instruction.** In six controlled fixtures, instruction alone invented unrelated history; supplying the persona preserved the intended contrast, and naming the output bio with present-day everyday behavior removed the invented past episode. Small directional lab, awaiting the designer's prose judgment. (E-0052, D-0339)
 
 ## Doesn't work
 

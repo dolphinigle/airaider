@@ -1,0 +1,60 @@
+{
+  "name": "recruit",
+  "system": "You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.",
+  "user": "A new mercenary's card: a human man, once a sailor.\nTraits: Brave, Proud, Shy.\nFirst seen as: a wandering mercenary.\nThey already know Leadership (leading people).\nThey also know Cooking (food), Performance (song and show), Crafting (making and mending).\nThey fight with Shooting (a bow), Unarmed (bare fists).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their weapon.\nroom: the style they want for their bedroom, from: Tropical, Ancient, Medieval.\nbackground: their exact old trade, one or two words, narrower than Sailor (as Quarryman for Laborer).\nname: a given name that fits them, starting with A.\nbackstory: a short character bio under one hundred forty characters: their outward manner and a specific personal twist, told plainly about him (he).",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "backstory"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Shooting",
+                "Unarmed"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Tropical",
+          "Ancient",
+          "Medieval"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "backstory": {
+        "type": "string"
+      }
+    }
+  }
+}

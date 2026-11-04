@@ -1,0 +1,11 @@
+# Bio source notes
+
+E-0048 is a character-design census, not a full bio archive. Its family labels and `archetype_note` fields are useful starting impressions; the individual twist needs to survive into the bio.
+
+- The census calls Ryekie a boisterous hero senpai, loud/proud/justice-obsessed. The ideal pool later groups him under golden himbo. The designer supplies the important reading for this task: acts like a himbo but is smart underneath. [Official Ryekie profile](https://live-a-hero.jp/character/ryekie) pairs his very loud, self-assured hero behavior with being the company's top salesperson; it does not explicitly state the designer's exact interpretation.
+- [Official Akashi profile](https://live-a-hero.jp/character/akashi): a guarded manner and strong sense of justice; impressive ability in practice, difficulty performing under pressure. The survey further describes him as short-tempered and flustered by praise. Both are useful ways a broad hothead becomes an individual.
+- [Official Mokdai profile](https://live-a-hero.jp/character/mokdai): approachable equipment specialist, enthusiastic hero nerd and useful strategist; soft-looking body with startling strength. These are outward impression + distinctive specifics, rather than a hiring anecdote.
+- NIKKE's official character introductions, reproduced in [Famitsu's character roundup](https://www.famitsu.com/news/202211/04281372.html), describe Rapi as cold with strangers but kind to people she trusts, and Anis as the cheerful comic who draws a line when intimacy gets close. These contrasts give a social read, rather than merely saying what work they do. The roundup embeds the official account's posts.
+- E-0041's approved table already has `archetype_family` and `twist`. Some golden-himbo twists explicitly say cannot count or forgets plans, which will not yield the designer's smart-underneath example. A richer instruction cannot recover a distinction absent from (or contradicted by) the input. Proposal: use an explicit, curated personality seed; do not silently rewrite the approved art table.
+
+The experiment uses adapted adult medieval fixtures, not copied licensed characters or biographies. Archetypes remain inspiration, not quotas (E-0048).

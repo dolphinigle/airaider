@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ryekie",
+    "gender": "man",
+    "race": "wolfkin",
+    "background": "Mercenary",
+    "traits": [
+      "Strong",
+      "Brave",
+      "Generous"
+    ],
+    "persona": "loud, sunny musclehead",
+    "twist": "acts dense, but is actually sharp and reads people well"
+  },
+  {
+    "id": "akashi",
+    "gender": "man",
+    "race": "human",
+    "background": "Sailor",
+    "traits": [
+      "Brave",
+      "Proud",
+      "Shy"
+    ],
+    "persona": "brash, tough young adult",
+    "twist": "sincere praise flusters him more than a fight"
+  },
+  {
+    "id": "anis",
+    "gender": "woman",
+    "race": "human",
+    "background": "Hunter",
+    "traits": [
+      "Cheerful",
+      "Cynical",
+      "Sociable"
+    ],
+    "persona": "lively, sarcastic jokester",
+    "twist": "keeps others laughing, but quietly draws a line when they get close"
+  },
+  {
+    "id": "rapi",
+    "gender": "woman",
+    "race": "elf",
+    "background": "Soldier",
+    "traits": [
+      "Quiet",
+      "Dutiful",
+      "Reserved"
+    ],
+    "persona": "aloof, reliable soldier",
+    "twist": "cold to strangers, quietly kind to the few who have earned her trust"
+  },
+  {
+    "id": "lazy-genius",
+    "gender": "man",
+    "race": "catfolk",
+    "background": "Apprentice",
+    "traits": [
+      "Clever",
+      "Lazy",
+      "Patient"
+    ],
+    "persona": "lazy, reclusive alchemist",
+    "twist": "a brilliant brewer who works only when bribed with honey cakes"
+  },
+  {
+    "id": "cynic",
+    "gender": "man",
+    "race": "human",
+    "background": "Mercenary",
+    "traits": [
+      "Greedy",
+      "Cruel",
+      "Loner"
+    ],
+    "persona": "bitter, selfish sellsword",
+    "twist": "sneers at every noble cause; his loyalty lasts exactly as long as the pay"
+  }
+]

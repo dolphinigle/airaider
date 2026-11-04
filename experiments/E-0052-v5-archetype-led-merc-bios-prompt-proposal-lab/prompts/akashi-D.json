@@ -1,0 +1,60 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A new mercenary's card: a human man, once a sailor.\nTraits: Brave, Proud, Shy.\nPersona: brash, tough young adult; sincere praise flusters him more than a fight.\nThey already know Leadership (leading people).\nThey also know Cooking (food), Performance (song and show), Crafting (making and mending).\nThey fight with Shooting (a bow), Unarmed (bare fists).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their weapon.\nroom: the style they want for their bedroom, from: Tropical, Ancient, Medieval.\nbackground: their exact old trade, one or two words, narrower than Sailor (as Quarryman for Laborer).\nname: a given name that fits them, starting with A.\nbio: introduce who he is now in a sentence under one hundred forty characters. Make the supplied persona and its twist clear through everyday behaviour.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "bio"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Shooting",
+                "Unarmed"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Tropical",
+          "Ancient",
+          "Medieval"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

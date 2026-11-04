@@ -1,0 +1,27 @@
+{
+  "method": "Main agent manual descriptive reading against explicit fixture intent; not a blind judge, not a designer quality score. Counts are directional on six fixtures, not a reliability estimate.",
+  "round_one": {
+    "A": {
+      "persona_and_twist_clear": 0,
+      "unsupported_past_anecdote": 6,
+      "comment": "All six remain origin/enlistment snippets; none makes the intended two-part personality clear."
+    },
+    "B": {
+      "persona_and_twist_clear": 0,
+      "unsupported_past_anecdote": 6,
+      "comment": "Traits appear, but all six invent a past memento/betrayal/story; the requested unique second side is absent."
+    },
+    "C": {
+      "persona_and_twist_clear": 6,
+      "comment": "All six carry the supplied personality contrast. Akashi, Anis, Rapi and cynic still add a boat, betrayal, riddle habit or past crew betrayal; Ryekie adds a new generosity detail.",
+      "invented_extra_biography": 5
+    }
+  },
+  "round_two": {
+    "D": {
+      "persona_and_twist_clear": 6,
+      "unsupported_past_anecdote": 0,
+      "comment": "All six describe a current person through supplied contrast and behavior; the cynic stays selfish. This is a direction read, not designer approval."
+    }
+  }
+}

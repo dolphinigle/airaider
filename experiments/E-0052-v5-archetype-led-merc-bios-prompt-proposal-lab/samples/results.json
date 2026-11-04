@@ -1,0 +1,524 @@
+[
+  {
+    "fixture": "ryekie",
+    "variant": "A",
+    "intended": {
+      "persona": "loud, sunny musclehead",
+      "twist": "acts dense, but is actually sharp and reads people well"
+    },
+    "bio": "He came from the high pines and signed on when his wolf ate the foreman’s wheel rations.",
+    "bad": [],
+    "ms": 5148,
+    "tokensIn": 8107,
+    "tokensOut": 78,
+    "out": {
+      "skins": [
+        {
+          "skill": "Animal Companion",
+          "skin": "Snow wolf"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Icecraft"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Wolf trapper",
+      "name": "Rurik",
+      "backstory": "He came from the high pines and signed on when his wolf ate the foreman’s wheel rations."
+    }
+  },
+  {
+    "fixture": "ryekie",
+    "variant": "B",
+    "intended": {
+      "persona": "loud, sunny musclehead",
+      "twist": "acts dense, but is actually sharp and reads people well"
+    },
+    "bio": "He gives freely and stands firm in danger, but keeps a place at his fire for the beast that once saved his life.",
+    "bad": [],
+    "ms": 6762,
+    "tokensIn": 8084,
+    "tokensOut": 81,
+    "out": {
+      "skins": [
+        {
+          "skill": "Animal Companion",
+          "skin": "Dire wolf"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Wolf hunter",
+      "name": "Rurik",
+      "backstory": "He gives freely and stands firm in danger, but keeps a place at his fire for the beast that once saved his life."
+    }
+  },
+  {
+    "fixture": "ryekie",
+    "variant": "C",
+    "intended": {
+      "persona": "loud, sunny musclehead",
+      "twist": "acts dense, but is actually sharp and reads people well"
+    },
+    "bio": "He booms like a fool, but reads every face; he gives away his pay to the families of fallen comrades.",
+    "bad": [],
+    "ms": 20173,
+    "tokensIn": 8101,
+    "tokensOut": 81,
+    "out": {
+      "skins": [
+        {
+          "skill": "Animal Companion",
+          "skin": "Frost wolf"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Wolf hunter",
+      "name": "Rurik",
+      "backstory": "He booms like a fool, but reads every face; he gives away his pay to the families of fallen comrades."
+    }
+  },
+  {
+    "fixture": "akashi",
+    "variant": "A",
+    "intended": {
+      "persona": "brash, tough young adult",
+      "twist": "sincere praise flusters him more than a fight"
+    },
+    "bio": "He left a salt-bitten island to earn coin, and found the ale sweeter than the sea.",
+    "bad": [],
+    "ms": 21785,
+    "tokensIn": 8094,
+    "tokensOut": 76,
+    "out": {
+      "skins": [
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare fists"
+        }
+      ],
+      "room": "Tropical",
+      "background": "Net mender",
+      "name": "Aldren",
+      "backstory": "He left a salt-bitten island to earn coin, and found the ale sweeter than the sea."
+    }
+  },
+  {
+    "fixture": "akashi",
+    "variant": "B",
+    "intended": {
+      "persona": "brash, tough young adult",
+      "twist": "sincere praise flusters him more than a fight"
+    },
+    "bio": "He stands proud and brave, but goes shy around a crowd; he learned to sing at sea to keep a lost shipmate’s memory alive.",
+    "bad": [],
+    "ms": 25831,
+    "tokensIn": 8073,
+    "tokensOut": 83,
+    "out": {
+      "skins": [
+        {
+          "skill": "Shooting",
+          "skin": "Longbow"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare hands"
+        }
+      ],
+      "room": "Medieval",
+      "background": "Deckhand",
+      "name": "Alden",
+      "backstory": "He stands proud and brave, but goes shy around a crowd; he learned to sing at sea to keep a lost shipmate’s memory alive."
+    }
+  },
+  {
+    "fixture": "akashi",
+    "variant": "C",
+    "intended": {
+      "persona": "brash, tough young adult",
+      "twist": "sincere praise flusters him more than a fight"
+    },
+    "bio": "He is a brash, tough young man who once steered a whaling boat; sincere praise still makes him blush faster than a brawl.",
+    "bad": [],
+    "ms": 27053,
+    "tokensIn": 8079,
+    "tokensOut": 84,
+    "out": {
+      "skins": [
+        {
+          "skill": "Shooting",
+          "skin": "longbow"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "fists"
+        }
+      ],
+      "room": "Tropical",
+      "background": "Whaler",
+      "name": "Arden",
+      "backstory": "He is a brash, tough young man who once steered a whaling boat; sincere praise still makes him blush faster than a brawl."
+    }
+  },
+  {
+    "fixture": "anis",
+    "variant": "A",
+    "intended": {
+      "persona": "lively, sarcastic jokester",
+      "twist": "keeps others laughing, but quietly draws a line when they get close"
+    },
+    "bio": "She came from the deep woods and signed on when the game stopped paying.",
+    "bad": [],
+    "ms": 30214,
+    "tokensIn": 7253,
+    "tokensOut": 70,
+    "out": {
+      "skins": [
+        {
+          "skill": "Fire Magic",
+          "skin": "Ashcraft"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Elven",
+      "background": "Trapper",
+      "name": "Ada",
+      "backstory": "She came from the deep woods and signed on when the game stopped paying."
+    }
+  },
+  {
+    "fixture": "anis",
+    "variant": "B",
+    "intended": {
+      "persona": "lively, sarcastic jokester",
+      "twist": "keeps others laughing, but quietly draws a line when they get close"
+    },
+    "bio": "She laughs easily and bargains hard, but keeps a stolen snare from the hunter who taught her to leave no one behind.",
+    "bad": [],
+    "ms": 82589,
+    "tokensIn": 7236,
+    "tokensOut": 81,
+    "out": {
+      "skins": [
+        {
+          "skill": "Fire Magic",
+          "skin": "Wildfire"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rimecraft"
+        }
+      ],
+      "room": "Elven",
+      "background": "Trapper",
+      "name": "Anja",
+      "backstory": "She laughs easily and bargains hard, but keeps a stolen snare from the hunter who taught her to leave no one behind."
+    }
+  },
+  {
+    "fixture": "anis",
+    "variant": "C",
+    "intended": {
+      "persona": "lively, sarcastic jokester",
+      "twist": "keeps others laughing, but quietly draws a line when they get close"
+    },
+    "bio": "She cracks jokes to keep the camp laughing, but after a hunter sold her out, she never lets anyone close enough to learn her real name.",
+    "bad": [],
+    "ms": 81433,
+    "tokensIn": 8096,
+    "tokensOut": 84,
+    "out": {
+      "skins": [
+        {
+          "skill": "Fire Magic",
+          "skin": "Cinder Hex"
+        },
+        {
+          "skill": "Frost Magic",
+          "skin": "Rime Ward"
+        }
+      ],
+      "room": "Japanese",
+      "background": "Trapper",
+      "name": "Ada",
+      "backstory": "She cracks jokes to keep the camp laughing, but after a hunter sold her out, she never lets anyone close enough to learn her real name."
+    }
+  },
+  {
+    "fixture": "rapi",
+    "variant": "A",
+    "intended": {
+      "persona": "aloof, reliable soldier",
+      "twist": "cold to strangers, quietly kind to the few who have earned her trust"
+    },
+    "bio": "She left the border forts for pay, quiet company, and fewer speeches.",
+    "bad": [],
+    "ms": 86061,
+    "tokensIn": 8100,
+    "tokensOut": 71,
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "War maul"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Fists"
+        }
+      ],
+      "room": "Elven",
+      "background": "Siege engineer",
+      "name": "Rinna",
+      "backstory": "She left the border forts for pay, quiet company, and fewer speeches."
+    }
+  },
+  {
+    "fixture": "rapi",
+    "variant": "B",
+    "intended": {
+      "persona": "aloof, reliable soldier",
+      "twist": "cold to strangers, quietly kind to the few who have earned her trust"
+    },
+    "bio": "She is quiet, dutiful, and reserved. She keeps the riddles of the soldier who once saved her life, though she cannot recall his face.",
+    "bad": [],
+    "ms": 87407,
+    "tokensIn": 8081,
+    "tokensOut": 87,
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Greatsword"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare fists"
+        }
+      ],
+      "room": "Elven",
+      "background": "Siege guard",
+      "name": "Rinna",
+      "backstory": "She is quiet, dutiful, and reserved. She keeps the riddles of the soldier who once saved her life, though she cannot recall his face."
+    }
+  },
+  {
+    "fixture": "rapi",
+    "variant": "C",
+    "intended": {
+      "persona": "aloof, reliable soldier",
+      "twist": "cold to strangers, quietly kind to the few who have earned her trust"
+    },
+    "bio": "She keeps strangers at arm’s length and never leaves a duty undone. She secretly writes riddles for the few friends she trusts.",
+    "bad": [],
+    "ms": 92292,
+    "tokensIn": 7247,
+    "tokensOut": 81,
+    "out": {
+      "skins": [
+        {
+          "skill": "Two-handed",
+          "skin": "Greatsword"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Fists"
+        }
+      ],
+      "room": "Elven",
+      "background": "Border Scout",
+      "name": "Rielle",
+      "backstory": "She keeps strangers at arm’s length and never leaves a duty undone. She secretly writes riddles for the few friends she trusts."
+    }
+  },
+  {
+    "fixture": "lazy-genius",
+    "variant": "A",
+    "intended": {
+      "persona": "lazy, reclusive alchemist",
+      "twist": "a brilliant brewer who works only when bribed with honey cakes"
+    },
+    "bio": "He left the mountain village after winter work dried up, then joined for steady meals.",
+    "bad": [],
+    "ms": 142412,
+    "tokensIn": 7256,
+    "tokensOut": 74,
+    "out": {
+      "skins": [
+        {
+          "skill": "Dual Wield",
+          "skin": "Twin Knives"
+        },
+        {
+          "skill": "Lightning Magic",
+          "skin": "Storm Calling"
+        }
+      ],
+      "room": "Classical",
+      "background": "Locksmith Apprentice",
+      "name": "Lio",
+      "backstory": "He left the mountain village after winter work dried up, then joined for steady meals."
+    }
+  },
+  {
+    "fixture": "lazy-genius",
+    "variant": "B",
+    "intended": {
+      "persona": "lazy, reclusive alchemist",
+      "twist": "a brilliant brewer who works only when bribed with honey cakes"
+    },
+    "bio": "He seems clever, lazy, and patient; the former apprentice quietly keeps a map of every locked door he has ever passed.",
+    "bad": [],
+    "ms": 142785,
+    "tokensIn": 8089,
+    "tokensOut": 85,
+    "out": {
+      "skins": [
+        {
+          "skill": "Dual Wield",
+          "skin": "Twin Blades"
+        },
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        }
+      ],
+      "room": "Tribal",
+      "background": "Apothecary’s Aid",
+      "name": "Lio",
+      "backstory": "He seems clever, lazy, and patient; the former apprentice quietly keeps a map of every locked door he has ever passed."
+    }
+  },
+  {
+    "fixture": "lazy-genius",
+    "variant": "C",
+    "intended": {
+      "persona": "lazy, reclusive alchemist",
+      "twist": "a brilliant brewer who works only when bribed with honey cakes"
+    },
+    "bio": "He keeps to his stillroom and seems half asleep, but brews with rare brilliance when bribed with honey cakes.",
+    "bad": [],
+    "ms": 148869,
+    "tokensIn": 7252,
+    "tokensOut": 84,
+    "out": {
+      "skins": [
+        {
+          "skill": "Dual Wield",
+          "skin": "Twin daggers"
+        },
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        }
+      ],
+      "room": "Arabesque",
+      "background": "Apothecary apprentice",
+      "name": "Lio",
+      "backstory": "He keeps to his stillroom and seems half asleep, but brews with rare brilliance when bribed with honey cakes."
+    }
+  },
+  {
+    "fixture": "cynic",
+    "variant": "A",
+    "intended": {
+      "persona": "bitter, selfish sellsword",
+      "twist": "sneers at every noble cause; his loyalty lasts exactly as long as the pay"
+    },
+    "bio": "He left the quarry for pay, and says the dust was worse than the masks.",
+    "bad": [],
+    "ms": 147834,
+    "tokensIn": 8096,
+    "tokensOut": 73,
+    "out": {
+      "skins": [
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare Knuckles"
+        }
+      ],
+      "room": "Ancient",
+      "background": "Quarryman",
+      "name": "Cassian",
+      "backstory": "He left the quarry for pay, and says the dust was worse than the masks."
+    }
+  },
+  {
+    "fixture": "cynic",
+    "variant": "B",
+    "intended": {
+      "persona": "bitter, selfish sellsword",
+      "twist": "sneers at every noble cause; his loyalty lasts exactly as long as the pay"
+    },
+    "bio": "He keeps to himself and never spares a foe. He once sold out his own company for a purse of silver, then came back to loot the dead.",
+    "bad": [],
+    "ms": 154064,
+    "tokensIn": 7227,
+    "tokensOut": 88,
+    "out": {
+      "skins": [
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Bare Knuckles"
+        }
+      ],
+      "room": "Ancient",
+      "background": "Quarryman",
+      "name": "Corvin",
+      "backstory": "He keeps to himself and never spares a foe. He once sold out his own company for a purse of silver, then came back to loot the dead."
+    }
+  },
+  {
+    "fixture": "cynic",
+    "variant": "C",
+    "intended": {
+      "persona": "bitter, selfish sellsword",
+      "twist": "sneers at every noble cause; his loyalty lasts exactly as long as the pay"
+    },
+    "bio": "He sneers at every cause and sells his fists to the highest bidder; he once betrayed his own crew to keep a noble's purse for himself.",
+    "bad": [],
+    "ms": 202874,
+    "tokensIn": 8091,
+    "tokensOut": 87,
+    "out": {
+      "skins": [
+        {
+          "skill": "Lightning Magic",
+          "skin": "Stormcraft"
+        },
+        {
+          "skill": "Unarmed",
+          "skin": "Iron Fists"
+        }
+      ],
+      "room": "Ancient",
+      "background": "Quarryman",
+      "name": "Caldus",
+      "backstory": "He sneers at every cause and sells his fists to the highest bidder; he once betrayed his own crew to keep a noble's purse for himself."
+    }
+  }
+]
