@@ -1,11 +1,11 @@
 ---
 id: D-0347
 title: The first Recruiter slot requires Inn tier two
-status: accepted
+status: superseded
 date: 2026-11-04
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0349
 evidence: [E-0062]
 sources: []
 ---

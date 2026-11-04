@@ -99,6 +99,7 @@ Rules:
 - **One shared attribute-to-skill factor keeps work, checks, combat and displayed levels aligned.** Reducing it to 5% per point passed 181 existing tests and the actual offline CLI; points below 10 reduce symmetrically and the separate INT multiplier still applies. (E-0061)
 - **A delayed first Job slot can use the existing paid upgrade tree and active-slot checks.** The Inn Recruiter is unavailable at T1, bought at T2, disabled with its parent and migrated from old free slots; 158 tests plus the actual CLI recruit flow and GUI cards pass. (E-0062)
 - **Summed stock groups stay consistent across GUI and CLI when membership is shared and totals are rounded after summing.** Food and producer groups count each good once; exact fixture totals, hover breakdowns and 1366px/390px layouts pass. A constrained app grid column and wrapping header controls prevent mobile page overflow. (E-0063)
+- **A building with a Job definition but zero owned worker slots should not show an idle warning.** GUI and actual CLI checks distinguish locked, purchased-empty and staffed states; an ordinary unstaffed Farm still warns. The Inn-specific T2 fixtures were subsequently superseded by D-0349. (E-0064)
 
 ## Doesn't work
 

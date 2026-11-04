@@ -21,7 +21,8 @@ function Tile({ s, b, cs, send }: { s: GameState; b: BuildingState } & Pick<Scre
   const away = new Set(s.quest.plan.squad);
   const door = b.name === 'Dormitory' ? byId(cs, 'dorm') : b.name === 'Captive Quarters' ? byId(cs, 'cells') : findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
   const workers = b.jobs.flatMap(j => j.workers), open = b.jobs.reduce((a, j) => a + Math.max(0, j.slots - j.workers.length), 0);
-  const idle = b.jobs.length > 0 && !workers.some(w => !away.has(w));
+  const hasSlots = b.jobs.some(j => j.slots > 0);
+  const idle = hasSlots && !workers.some(w => !away.has(w));
   const rooms = b.rooms.length ? `${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
   const jobNames = (JOBS[b.name] ?? []).map(j => j.name).join(', ');
   return (
@@ -35,7 +36,7 @@ function Tile({ s, b, cs, send }: { s: GameState; b: BuildingState } & Pick<Scre
           {Array.from({ length: open }, (_, i) => <span key={i} className="empty" title="Open slot" />)}
           {!b.jobs.length && <span className="note small">{rooms || (b.name === 'War Room' ? 'the quest board' : 'no Job')}</span>}
         </div>
-        {jobNames && <span className="note small">{jobNames}</span>}
+        {jobNames && <span className="note small">{jobNames}{!hasSlots ? ' · slot locked' : ''}</span>}
         {idle && <span className="flag">idle: {workers.length ? 'worker away' : 'no worker'}</span>}
       </div>
     </button>

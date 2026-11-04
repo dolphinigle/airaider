@@ -30,7 +30,7 @@ function jobsLine(s: GameState, b: BuildingState): string {
 const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
     const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
-    return `b${i + 1} ${b.name} T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${b.jobs.length && !b.jobs.some(j => j.workers.length) ? ' · IDLE (no worker: makes nothing)' : ''}`;
+    return `b${i + 1} ${b.name} T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length) ? ' · IDLE (no worker: makes nothing)' : ''}`;
   });
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);

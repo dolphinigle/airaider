@@ -52,7 +52,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 | Captives | Captives' Yard | none | Keep: water |
 | Captives | Torture Chamber | Captive master (Intimidation, 4; mercs only) | Discipline: the room |
 | Quest | War Room | none | quest quality; reward targeting at T2 |
-| Quest | Inn | Recruiter (Leadership, 1; buy at T2, D-0347) | recruit tickets each week |
+| Quest | Inn | Recruiter (Leadership, 1; included with Build, D-0349) | recruit tickets each week |
 | Quest | Training Ground | Trainer (Leadership, 1) + Trainee (any merc, 2) | XP for trainees |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (any captive, 2) | XP for trainees |
 | Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
@@ -62,7 +62,7 @@ Sources: D-0300 (Jobs, slots, groups), D-0303 (card), D-0305 (Patient Job, Marke
 ## The building card
 
 Every building is a card with three fields: its **Job**, its **toggles**, its **special effects** (D-0303).
-- **Build** unlocks the Job (first slot included, except the Inn Recruiter: bought at T2, D-0347) and the base output: a production building's one starting good, a need building's tier-1 items (D-0303, D-0300).
+- **Build** unlocks the Job (first slot included, including the Inn Recruiter, D-0349) and the base output: a production building's one starting good, a need building's tier-1 items (D-0303, D-0300).
 - **Every other unlock is its own upgrade,** carrying the tier it opens at: each yield, recipe, toggle and special effect. More upgrades are more fun (D-0303).
 - **Tiers 1–4 are effectiveness steps.** Each building (housing excepted, D-0300) has one effectiveness-only upgrade per tier, not listed on the card; it raises the building's effectiveness and its image's tier. Card items unlock at the tier they name (D-0303, D-0307, D-0317).
 - **Each building opens its own mini tree:** Build at the root, each tier a node opening the next set. Repeatable nodes (slots) show their count; a node shows the net cost of its next level (D-0307).
@@ -73,7 +73,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ### Jobs and worker slots
 
 - **One Job per building, one skill.** The card shows the maximum: "Scribe (Lore) (max 2)" (D-0300, D-0303).
-- **The first slot comes with the building; every further slot is bought as an upgrade.** The Inn is the exception: its first and only Recruiter slot is bought at T2 (D-0347). A capped Job notes the tier a late slot opens at ("slot 2 at T3"); an unlimited Job buys slots from the start, each costlier (D-0303, D-0300).
+- **The first slot comes with the building; every further slot is bought as an upgrade.** The Inn includes its first and only Recruiter slot when built at T1 (D-0349). A capped Job notes the tier a late slot opens at ("slot 2 at T3"); an unlimited Job buys slots from the start, each costlier (D-0303, D-0300).
 - **Gatherers and workshops have unlimited slots;** every other building has a set maximum, and Morale Jobs are never unlimited (D-0300).
 - **A building with a Job does nothing unstaffed.** The War Room, Dormitory, Captive Quarters and Captives' Yard have no Job and run without one; the Library opens Prestige and research unstaffed (D-0300, D-0303).
 - **A Job on a specific skill takes only a worker who holds that skill** (the Infirmary's Doctor needs Doctor); a common-skill Job takes anyone (D-0298, D-0299). The magic workshops' Jobs need their battle skill the same way (Claude's reading of D-0299, D-0300).
@@ -192,8 +192,8 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **The relic-slot upgrade:** one Research node priced as a tier-2 node; it opens the slot in every building, present and future (Claude's reading of D-0300).
 - **Relic bonus:** a building mod of about +1% per point of the slot's score (Craftsmanship stars plus wanted stars plus Type/subtype matches, [mercs.md](mercs.md)), capped near +15% (sketch; Claude's reading of D-0299 and D-0302's "small").
 - **Wanted traits:** a worker with one of the Job's wanted traits gets +10% as a worker mod (Claude's reading of D-0303).
-- **Slots:** the Inn Recruiter starts at zero slots and its first slot is a T2 purchase (D-0347); other Jobs start with one. A Job slot takes a merc or a captive unless the card says otherwise; each merc or captive holds one Job. Capped slots without a stated tier open at T1, then T2, T3, T4 in order (Claude's reading of D-0300).
-- **Starting buildings:** the starting base stands at tier 1, Dormitory included ([loop.md](loop.md); D-0307).
+- **Slots:** every Job starts with one slot when its building is built, including the Inn Recruiter (D-0349). A Job slot takes a merc or a captive unless the card says otherwise; each merc or captive holds one Job. Capped slots without a stated tier open at T1, then T2, T3, T4 in order (Claude's reading of D-0300).
+- **Starting buildings:** only Dormitory, Work Yard and War Room stand at T1; Farm and Inn must be built. The Library is the encouraged next build ([loop.md](loop.md); D-0349). Implementation pending at the compaction checkpoint.
 - **Morale building output:** a staffed need building serves its items; its output (E × workforce) adds service points to each served merc's need score, 0.4 points a WP (sketch; E-0039 round 1, was 1 per 4 WP). The Captives' Yard (no Job) adds E alone (Claude's reading of D-0300, D-0303).
 - **Item points:** each served item gives Morale equal to its tier (1 / 2 / 3 / 4, sketch); rooms count once bought and staffed. Terror uses the same points doubled (a dread is double a need), against Morale's level table (Claude's reading of D-0299, D-0300, D-0302).
 - **Access default:** every merc and captive has access to every served good, switched off per merc by the player (Claude's reading of D-0300).

@@ -85,4 +85,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0061](E-0061-v5-five-percent-skill-attribute-scaling/) | v5 five percent skill attribute scaling | sim | done | Shared five-percent scaling verified across work, checks, combat and text display; 181 tests and typecheck pass. | 2026-11-04 |
 | [E-0062](E-0062-v5-tier-two-recruiter-slot/) | v5 tier-two Recruiter slot | sim | done | T1 recruiting blocked; a paid T2 slot enables it; migration, disable and GUI/CLI checks pass. | 2026-11-04 |
 | [E-0063](E-0063-v5-top-bar-goods-category-totals/) | v5 top bar goods category totals | sim | done | Correct category sums in both top bars; desktop/mobile readability and overflow checks pass. | 2026-11-04 |
+| [E-0064](E-0064-v5-locked-worker-slots-do-not-show-idle-warnings/) | v5 locked worker slots do not show idle warnings | sim | done | Locked slots avoid idle flags; purchased empty slots still warn in GUI/CLI. Subsequent D-0349 replaces the Inn tier gate. | 2026-11-04 |
 <!-- index:end -->
