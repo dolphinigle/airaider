@@ -79,4 +79,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0055](E-0055-v5-noun-phrase-introductions-for-persona-and-history/) | v5 noun-phrase introductions for persona and history | lab | done | Both live profiles use A/An noun-phrase introductions for Persona and History; checks pass. | 2026-11-04 |
 | [E-0056](E-0056-v5-compact-descriptor-personas-with-noun-introduction-histor/) | v5 compact descriptor personas with noun-introduction history | lab | done | Persona uses compact personality descriptors; History keeps its A/An life-so-far introduction. | 2026-11-04 |
 | [E-0057](E-0057-v5-persona-prompt-distinctive-character-hooks-beyond-traits/) | v5 persona prompt: distinctive character hooks beyond traits | lab | done | Choose the behavioral/social-pattern instruction; it adds a character hook beyond traits in four real requests. | 2026-11-04 |
+| [E-0058](E-0058-v5-unlabelled-bio-then-persona-presentation/) | v5 unlabelled Bio then Persona presentation | lab | done | GUI and real CLI show unlabelled Bio then Persona; old-save rendering and build pass. | 2026-11-04 |
 <!-- index:end -->

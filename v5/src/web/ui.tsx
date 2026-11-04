@@ -20,11 +20,11 @@ export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; a
   return src && bad !== src ? <img className={cls} src={src} alt={n} title={t} onError={() => setBad(src)} /> : <span className={cls} title={t}>{initials(n)}</span>;
 }
 
-/** D-0339: the personal read first, then the public profile. Older saves can have only Bio. */
+/** D-0344: unlabelled Bio, then Persona. Older saves can have only Bio. */
 export function Profile({ m }: { m: Merc }) {
   return <div className="profile">
-    {m.persona && <p className="flav"><b>Persona</b> {m.persona}</p>}
-    {m.backstory && <p className="flav"><b>Bio</b> {m.backstory}</p>}
+    {m.backstory && <p className="flav">{m.backstory}</p>}
+    {m.persona && <p className="flav">{m.persona}</p>}
   </div>;
 }
 

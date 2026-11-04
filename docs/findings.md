@@ -94,6 +94,7 @@ Rules:
 - **Keep current game status out of writing inputs when the UI already communicates it.** Replacing the captive/company introduction and cell wording with neutral character/room inputs, and targeting established wider-world identity, produced a fresh captive Bio about reputation rather than repeating custody; one small directional check. (E-0054, D-0340)
 - **For History, explicit A/An noun-phrase instructions and matching examples produced the requested introduction.** E-0055 applied the form to both fields mechanically; the Persona direction was subsequently superseded by the distinctive-hook requirement in D-0343. History remains grounded in former trade and life up to now. (E-0055, D-0341, D-0343)
 - **A specific behavioral or social pattern can add a distinctive Persona hook beyond the trait list.** In E-0057 the concise acting/relating instruction yielded mercy-as-debt, clinical distance and charm-to-dodge-work hooks on real characters; it was preferred over a broader hook instruction. Four-case direction read, not a reliability guarantee. (E-0057, D-0343)
+- **Profile display order can be changed independently of generation order.** The shared GUI Profile and real CLI show unlabelled Bio then Persona, including Bio-only old saves, while the existing single call still generates Persona before Bio. (E-0058, D-0344)
 
 ## Doesn't work
 

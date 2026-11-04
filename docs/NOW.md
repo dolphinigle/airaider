@@ -10,12 +10,14 @@
 
 ## Current task (2026-11-04): ready to compact
 
+**D-0344 accepted and implemented:** character cards/reveals now display unlabelled Bio first, Persona underneath, in GUI and CLI. The generation order and prompt remain Persona then Bio. E-0058 verifies shared GUI rendering, the actual CLI, and the old-save Bio-only case; build passes. No AI calls or engine changes. No implementation or approval in flight.
+
 **D-0343 accepted and implemented:** the designer clarified that Persona is not a list of personalities already present in Traits. It adds a distinctive character hook beyond them, e.g. acting like a himbo while actually smart, or treating even flirting as a business negotiation. E-0057 compared two short instructions on four real characters (eight live calls). Chosen instruction: "persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits." All eight passed field checks; selected B yields four useful hooks in the small manual read. Exact runtime-match check, full zero-context prompt audit, 25 focused tests and build pass. Actual examples and comparison are in E-0057 samples/. No implementation or new approval in flight. History retains its A/An life-so-far introduction. D-0342's descriptor-list interpretation is superseded. The designer requested actual generated examples, then `/compact`, clarifying: "not losing data sry, losing principles". Next: resume as the playtest-feedback agent; the designer plays and brings feedback. Balance round 11 stays backlog until requested.
 
 ### Principles to carry forward
 
 - **Designer examples define the target.** Agree on a few ideal texts before tuning prompts. The designer accepted the paired examples as sufficient for v5, including some sameness; ship that bar and use later playtest feedback for refinement. This is now explicit in `AGENTS.md`.
-- **Persona then Bio (D-0339, D-0340).** Persona = temperament, recognizable archetype and individual twist. Bio's target is the character's life up to now, rooted in former trade (accepted D-0341). Persona adds a distinctive character hook beyond the mechanical trait list (D-0343, superseding D-0342); Bio/history keeps an A/An noun-phrase introduction (D-0341). The earlier role/reputation-only interpretation was too narrow. Keep these two purposes distinct. Bio adds identity beyond visible status: "now held captive by the company" repeats a fact already shown by the UI.
+- **Profile meaning and display (D-0339–D-0344).** Persona = temperament, recognizable archetype and individual twist. Bio's target is the character's life up to now, rooted in former trade (accepted D-0341). Persona adds a distinctive character hook beyond the mechanical trait list (D-0343, superseding D-0342); Bio/history keeps an A/An noun-phrase introduction (D-0341). The earlier role/reputation-only interpretation was too narrow. Display Bio then Persona without labels (D-0344); generation stays Persona then Bio. Keep these two purposes distinct. Bio adds identity beyond visible status: "now held captive by the company" repeats a fact already shown by the UI.
 - **The archetype's twist matters.** Ryekie-type means a loud/affectionate show-off who is smart underneath, not automatically stupid. Other characters can be selfish cynics without a hidden caring side. Use LAH/NIKKE archetypes as inspiration, not quotas (E-0048). Latest implementation uses existing traits/skills and approved style examples; it adds no new taxonomy or art-table changes.
 - **Short prompts for cheap models.** Positive instructions and concrete examples; merge/cut when adding instructions. Render all touched variants and use a zero-context field reader. One call per artifact; validation keeps individual bad fields' fallbacks. No runtime rewrite/judge/retry pipeline.
 - **Readability first.** Skill names get individual cells in two columns; battle skills belong in the same Skills list and are marked distinctly. Identity, vitals, abilities, skills and Job are separate card groups.
@@ -23,6 +25,8 @@
 - **Small loops, KISS, record and commit.** Accepted decisions outrank design pages; core design belongs to the designer, implementation details to the agent. GUI and CLI ship together. Preserve the safety/spend/port rules in `AGENTS.md`.
 
 ### Shipped this session
+
+- **D-0344 / E-0058:** unlabelled Bio then Persona on shared GUI profiles and text cards/reveals. Prompt and generation order unchanged.
 
 - **D-0336 / E-0050:** **Luna (Codex)** and **Sol (Codex)** in GUI and CLI, IDs `codex-luna` / `codex-sol`. Saved ChatGPT subscription login is required, API-key env vars are removed, and both share a two-process queue. Luna API remains the default. Existing Sonnet/Haiku stay available. Tests/labs do not spend the OpenAI key.
 - **D-0337 / D-0338 / E-0051:** readable merc cards; all skills in two columns; battle skill markers; larger photos. All 384 face assets were rebuilt from existing splash art. Cursory corrections live in `v5/scripts/cut-unit-sheets.py` (`FACE_CROPS`); `--faces-only` regenerates just portraits. No image generation.
@@ -34,7 +38,7 @@
 
 ### Files to reread on resume
 
-- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0343 records.
+- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0344 records.
 - `v5/src/ai/prompts/recruit.ts` (current paired prompt); `v5/src/engine/text/ai.ts` (field validation/application); `v5/src/web/ui.tsx` (`Profile`); `v5/src/cli/screens/roster.ts` (text display).
 - [E-0053](../experiments/E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/): current prompt renders, zero-context audit, live profiles, screenshots and rerunnable checks. `samples/live.json` has the initial three profiles; `samples/live-135497.json` has the fresh final-prompt starter. The initial starter mixed former trades and triggered removal of the unrelated Quarryman/Laborer example; keep that limitation in mind when selecting samples.
 - [E-0052](../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/): earlier single-field comparisons; these are evidence, not the final paired prompt. [E-0048](../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/) and E-0041's approved table are the archetype/art sources.

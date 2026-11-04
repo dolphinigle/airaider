@@ -80,7 +80,6 @@ button { font: inherit; color: inherit; }
 .skc b { font-family: var(--mono); font-weight: 500; }
 
 .profile { display: grid; gap: 5px; margin-top: 6px; }
-.profile .flav b { font-style: normal; font-size: .8rem; color: var(--muted); margin-right: 5px; }
 
 /* faces */
 .face { width: 30px; height: 30px; border-radius: 6px; background: var(--brass-soft); border: 1.5px solid var(--brass); display: inline-grid; place-items: center; font: 700 .72rem var(--body); color: var(--brass); flex: none; object-fit: cover; }
