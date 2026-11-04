@@ -8,7 +8,11 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current task (2026-11-04): five-percent skill attribute bonus shipped
+## Current task (2026-11-04): T2 Recruiter slot and top-bar goods totals shipped
+
+**D-0347 accepted and implemented:** designer corrected the earlier unbuilt-Inn idea: "or rather the RECRUITER SLOT shouldnt be unlockable from T1". Inn remains prebuilt; Recruiter starts with zero slots, with its first/only slot a paid T2 upgrade. T1 assignment and purchase are blocked. Shared slot logic covers staffing/work and disabled parents; auto-player follows it. Loading an old save removes the free Recruiter slot and excess staffing, preserving bought copies. E-0062: 158 base/engine/integration/quest/roster tests, actual CLI purchase→assign→end week→Stranger flow, GUI T1/T2 checks, typecheck and build pass. Data source and ported ledger agree. No task or approval in flight.
+
+**D-0348 accepted and implemented:** top bars in GUI and CLI show summed stock units by category. Food first (edible raw/prepared goods), remaining goods by their first producer, essences together; each good counts once. Food is always visible; producer groups appear when built or stocked. GUI hover lists each group's goods; the separate Stock screen retains detail. E-0063 verifies exact sums/rounding, actual CLI header, 1366px/390px GUI and both Inn states. Header controls wrap and app width is constrained to prevent phone overflow. Final build passes; only agent test port 5199 used and stopped; no AI spend. Next: designer plays and brings feedback. The full balance round 11 remains backlog.
 
 **D-0346 accepted and implemented:** designer requests "fix change the 10% bonus from attributes to skill (eg str bonus for athletics) to 5%". Shared `P.roster.skillAttr` is now 0.05 per point from 10, everywhere (work, checks, real/weak abilities, Power, board level, GUI/CLI). Existing mappings and separate 1% attribute effects stay as accepted. Athletics 5 with CON 12 works at 5.5; CON 8 at 4.5. E-0061: 181 base/quest/roster/fight tests, typecheck and actual offline CLI pass. A Berserk test target was extended to let both moves fire. Current spec/examples updated. No generator changes: both current seed batches below remain valid. No task or approval in flight; next is designer playtest feedback.
 
@@ -34,6 +38,8 @@
 
 ### Shipped this session
 
+- **D-0347 / E-0062:** first Recruiter slot bought at Inn T2; old free slot migrated; other starting buildings preserved.
+- **D-0348 / E-0063:** summed stock category row in both top bars, with hover breakdowns and mobile wrapping.
 - **D-0346 / E-0061:** universal skill-attribute factor reduced from 10% to 5% per point; both positive and negative points; shared engine and display.
 - **D-0345 / E-0059:** fewer rolled skill slots, mostly 3–4; extremes preserved; refreshed starter seed list.
 - **D-0344 / E-0058:** unlabelled Bio then Persona on shared GUI profiles and text cards/reveals. Prompt and generation order unchanged.
@@ -48,7 +54,7 @@
 
 ### Files to reread on resume
 
-- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0346 records. For attribute scaling: `P.roster.skillAttr`, `effLevel`/`abilityLevel` in roster, E-0061. For skill-count work: `v5/src/engine/params.ts`, `docs/design/mercs.md`, E-0059 scripts/samples.
+- `AGENTS.md` (shared rules; `CLAUDE.md` points there), this page, and the relevant accepted D-0336–D-0348 records. For Recruiter: base `tree.ts`/`rules.ts`/`actions.ts`, `upgradeSave`, E-0062. For stock totals: `engine/stock.ts`, GUI `shell.tsx`, CLI `screen.ts`, E-0063. For attribute scaling: `P.roster.skillAttr`, `effLevel`/`abilityLevel` in roster, E-0061. For skill-count work: `v5/src/engine/params.ts`, `docs/design/mercs.md`, E-0059 scripts/samples.
 - `v5/src/ai/prompts/recruit.ts` (current paired prompt); `v5/src/engine/text/ai.ts` (field validation/application); `v5/src/web/ui.tsx` (`Profile`); `v5/src/cli/screens/roster.ts` (text display).
 - [E-0053](../experiments/E-0053-v5-paired-persona-and-profile-bio-in-the-recruit-prompt/): current prompt renders, zero-context audit, live profiles, screenshots and rerunnable checks. `samples/live.json` has the initial three profiles; `samples/live-135497.json` has the fresh final-prompt starter. The initial starter mixed former trades and triggered removal of the unrelated Quarryman/Laborer example; keep that limitation in mind when selecting samples.
 - [E-0052](../experiments/E-0052-v5-archetype-led-merc-bios-prompt-proposal-lab/): earlier single-field comparisons; these are evidence, not the final paired prompt. [E-0048](../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/) and E-0041's approved table are the archetype/art sources.

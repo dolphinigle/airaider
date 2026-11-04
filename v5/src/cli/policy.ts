@@ -14,7 +14,7 @@
 
 import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
@@ -473,7 +473,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b); // dimmed slot copies don't count (prestige.md: a disabled upgrade goes dark)
-    b.jobs.forEach((_, k) => { for (let c = 0; c < 1 + (act[`slot${k}`] ?? 0); c++) slots.push({ building: b.name, job: k, prio: slotPrio(s, b.name, k, c, x) }); });
+    b.jobs.forEach((_, k) => { for (let c = 0; c < activeSlots(act, k, b.name); c++) slots.push({ building: b.name, job: k, prio: slotPrio(s, b.name, k, c, x) }); });
   }
   slots.sort((a, b) => b.prio - a.prio);
   const place = (patients: Merc[]): { out: Map<string, string>; prio: Map<string, number>; waiting: number } => {
@@ -771,6 +771,8 @@ function slotFull(s: GameState, b: string, job: number): boolean {
 
 function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!, staffed = !bs.jobs.length || staffedBuildings(s).has(b);
+  // D-0347: earn the first Recruiter before staffing it.
+  if (b === 'Inn' && !bs.jobs[0]?.slots && (kind === 'slot' || (kind === 'tier' && bs.tier === 1))) return freeRooms(s) > 0 ? 65 : 35;
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
   const handsShort = (kind === 'room' || kind === 'tier') && idleBuildings(s) > 0 && (kind === 'tier' || gold <= HABITS.roomWageWeeks * Math.max(10, weeklyWages(s)));

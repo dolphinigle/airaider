@@ -72,6 +72,9 @@ export interface NodeDef {
 
 const slug = (kind: string, name: string): string => `${kind}:${name}`;
 
+/** D-0347: a later first-slot tier makes the first slot a purchased upgrade too. */
+export const baseSlots = (building: string, job: number): number => /slot 1 at T[2-4]/.test(JOBS[building]?.[job]?.note ?? '') ? 0 : 1;
+
 /** Capped slot tiers: the card's note ("slot 2 at T3"), a "<Job> slot N" special, else T1, T2, T3 … in order (base.md Open details). */
 function slotTiers(building: string, j: JobDef, max: number): number[] {
   const at: Record<number, number> = {};
@@ -81,7 +84,7 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
     if (m && m[1] === j.name) at[Number(m[2])] = u.tier;
   }
   const out: number[] = [];
-  for (let n = 2, next = 1; n <= max; n++) { const t = at[n] ?? next; out.push(t); next = Math.min(4, t + 1); }
+  for (let n = 1 + baseSlots(building, JOBS[building]!.indexOf(j)), next = 1; n <= max; n++) { const t = at[n] ?? next; out.push(t); next = Math.min(4, t + 1); }
   return out;
 }
 
@@ -116,9 +119,10 @@ function buildTree(name: string): NodeDef[] {
   out.push({ id: 'eff', label: 'Effectiveness', kind: 'eff', tier: 1, parent: 'b', max: 1 });
   for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
   (JOBS[name] ?? []).forEach((j, k) => {
-    if (j.max === 1) return;
+    const initial = baseSlots(name, k);
+    if (j.max === initial) return;
     const copyTiers = j.max == null ? [1] : slotTiers(name, j, j.max);
-    out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - 1, job: k, copyTiers });
+    out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - initial, job: k, copyTiers });
   });
   const need = NEED_OF[name];
   for (const u of def.upgrades) {

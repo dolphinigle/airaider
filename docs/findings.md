@@ -97,6 +97,8 @@ Rules:
 - **Profile display order can be changed independently of generation order.** The shared GUI Profile and real CLI show unlabelled Bio then Persona, including Bio-only old saves, while the existing single call still generates Persona before Bio. (E-0058, D-0344)
 - **Concentrating the shared skill-slot roll on three and four reduces skill clutter while preserving battle skills as one bucket.** D-0345 averages 3.3831 slots (3.7831 actual skills); 100,000 real rolls match, seven slots appeared 13 times, and all ten refreshed requested starter seeds passed the engine and offline CLI. (E-0059)
 - **One shared attribute-to-skill factor keeps work, checks, combat and displayed levels aligned.** Reducing it to 5% per point passed 181 existing tests and the actual offline CLI; points below 10 reduce symmetrically and the separate INT multiplier still applies. (E-0061)
+- **A delayed first Job slot can use the existing paid upgrade tree and active-slot checks.** The Inn Recruiter is unavailable at T1, bought at T2, disabled with its parent and migrated from old free slots; 158 tests plus the actual CLI recruit flow and GUI cards pass. (E-0062)
+- **Summed stock groups stay consistent across GUI and CLI when membership is shared and totals are rounded after summing.** Food and producer groups count each good once; exact fixture totals, hover breakdowns and 1366px/390px layouts pass. A constrained app grid column and wrapping header controls prevent mobile page overflow. (E-0063)
 
 ## Doesn't work
 

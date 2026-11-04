@@ -57,10 +57,10 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 
 Claude designs the opening for the prototype (D-0309). Starting numbers are sketches (D-0321).
 - **Roster:** 3 starter mercs, Lv 1 and rolled like recruits (Claude, D-0309). The first is 4★, the player's character, and the one sure to have battle skills (two real ones, designer: "the 4* rolls TWO battle skills"); the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 who can fight). Every starter has two abilities, weak ones filling what its battle skills leave (D-0331).
-- **Buildings, at tier 1:** Dormitory, Farm, Work Yard, War Room, Inn. The Library is unlocked and is the first thing built; once built it opens Prestige and the research tree (D-0307).
+- **Buildings, at tier 1:** Dormitory, Farm, Work Yard, War Room, Inn. The Inn starts with no Recruiter slot; buy it at T2 (D-0347). The Library is unlocked and is the first thing built; once built it opens Prestige and the research tree (D-0307).
 - **Needs:** mercs start with no needs; each need is unlocked by research (D-0300). **Food alone has a penalty at zero:** with no Food served the mercs forage and Food gives negative Morale, so the Mess Hall is the natural first research (D-0307).
 - **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude).
-- **The first weeks (Claude's sketch):** build the Library → research the Mess Hall → build it and serve the Farm's vegetables → first level-ups. Meanwhile the Inn's Recruiter brings Strangers, and one fighter takes the one-merc quests.
+- **The first weeks (Claude's sketch):** build the Library → research the Mess Hall → build it and serve the Farm's vegetables → first level-ups. One fighter takes the one-merc quests. Recruit through the Inn after upgrading it to T2, buying its Recruiter slot and staffing it (D-0347).
 
 ## Levels and the Morale gate
 

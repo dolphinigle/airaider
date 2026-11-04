@@ -23,7 +23,7 @@ function jobsLine(s: GameState, b: BuildingState): string {
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!;
     const who = j.workers.map(w => { const m = unit(s, w); return `${m?.name ?? w}${def.skill && m ? ` ${effLevelText(m, def.skill)}` : ''}${gone.has(w) ? ' (away)' : ''}`; });
-    return `${def.name} ${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${who.length ? ` [${who.join(', ')}]` : ''}`;
+    return `${def.name} ${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join(', ')}]` : ''}`;
   }).join(' · ');
 }
 

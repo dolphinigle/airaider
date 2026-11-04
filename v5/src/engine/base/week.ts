@@ -49,7 +49,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     const act = activeNodes(s, b), jobs = jobsOf(name);
     // present workers in the worker Job (the first `activeSlots` hold the usable slots)
     const wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
     const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
     const raw = powers.reduce((a, x) => a + x, 0);
     // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
@@ -76,7 +76,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     });
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
-      const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k)).filter(id => !gone.has(id));
+      const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
       if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp) / units.length, E * b.eff, ev));
       // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
       if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
@@ -176,7 +176,7 @@ export function projectedPrestigeOutput(s: GameState, away: string[]): Record<st
   for (const b of Object.values(s.base.buildings)) {
     if (!isPrestigeBuilding(b.name)) continue;
     const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
     const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
     const ne = nodeEffs(s, b);
     const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).reduce((a, t) => a + (ne[t.id] ?? 1), 0) : 0;

@@ -83,4 +83,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0059](E-0059-v5-fewer-rolled-skill-slots-with-rare-extremes/) | v5 fewer rolled skill slots with rare extremes | sim | done | Mean 3.383 slots; 91.9% at three or four; rare seven-slot draws and ten requested starter seeds verified. | 2026-11-04 |
 | [E-0060](E-0060-v5-ten-more-strong-wolfkin-two-handed-starter-seeds/) | v5 ten more Strong wolfkin Two-handed starter seeds | sim | done | Ten additional distinct matching founders verified with full newGame and the actual offline CLI. | 2026-11-04 |
 | [E-0061](E-0061-v5-five-percent-skill-attribute-scaling/) | v5 five percent skill attribute scaling | sim | done | Shared five-percent scaling verified across work, checks, combat and text display; 181 tests and typecheck pass. | 2026-11-04 |
+| [E-0062](E-0062-v5-tier-two-recruiter-slot/) | v5 tier-two Recruiter slot | sim | done | T1 recruiting blocked; a paid T2 slot enables it; migration, disable and GUI/CLI checks pass. | 2026-11-04 |
+| [E-0063](E-0063-v5-top-bar-goods-category-totals/) | v5 top bar goods category totals | sim | done | Correct category sums in both top bars; desktop/mobile readability and overflow checks pass. | 2026-11-04 |
 <!-- index:end -->

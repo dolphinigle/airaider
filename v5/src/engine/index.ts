@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
+import { applyBaseCommand, baseChoices, baseSlots, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { applyAiText, pruneAi, recruitRequest } from './text';
@@ -14,6 +14,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone } from './util';
+export { stockSummary } from './stock';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, levelWhy, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
@@ -21,7 +22,7 @@ export {
 } from './roster';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, activeNodes, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
 } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
@@ -64,9 +65,16 @@ export function newGame(opts: NewGameOpts): GameState {
  */
 export function upgradeSave(input: GameState): GameState {
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
-  if (units(input).every(m => Array.isArray(m.weak))) return input;
+  const staleSlots = Object.values(input.base.buildings).some(b => b.jobs.some((j, k) => baseSlots(b.name, k) === 0 && j.slots !== (b.nodes[`slot${k}`] ?? 0)));
+  if (!staleSlots && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
+  // D-0347: the old free Recruiter slot becomes a purchased T2 upgrade; preserve bought copies.
+  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => {
+    if (baseSlots(b.name, k) !== 0) return;
+    j.slots = b.nodes[`slot${k}`] ?? 0;
+    j.workers = j.workers.slice(0, j.slots);
+  });
   return s;
 }
 

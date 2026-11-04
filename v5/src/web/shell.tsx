@@ -3,7 +3,7 @@
 
 import { useCallback, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameState } from '../engine/types';
-import { topBar, upgradeSave } from '../engine/index';
+import { stockSummary, topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { SAVE, load, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -102,6 +102,12 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad }: { s: GameState; ai: G
           )}
           <input ref={file} type="file" accept="application/json,.json" hidden onChange={e => { const f = e.target.files?.[0]; if (f) readSave(f, onLoad, m => alert(m)); e.target.value = ''; }} />
         </div>
+      </div>
+      <div className="goodsbar" aria-label="Goods in stock">
+        {stockSummary(s).map(group => <div className="goods-total" key={group.name}
+          title={group.goods.map(g => `${g.name}: ${r1(g.amount)}`).join('\n')}>
+          <span>{group.name}</span><b>{r1(group.total)}</b>
+        </div>)}
       </div>
     </header>
   );

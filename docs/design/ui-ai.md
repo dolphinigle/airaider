@@ -19,7 +19,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 **Gamey, from the UI mock** (`docs/ui-mock.html`): the mock fixes which screens exist and what they hold; the prototype restyles the layout (D-0320, D-0322). The look is Live A Hero-like: bright, cel-shaded, anime, attractive characters, kemono-friendly (D-0311).
 
-- **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322).
+- **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322). A compact second row shows summed goods categories (D-0348): Food, then non-food goods by first producer (Work Yard, Mine, Workshop, etc.), with essences together. Each good counts once; GUI hover shows its category breakdown. Food is always visible; producer groups appear when built or stocked. Totals are item units, rounded only for display.
 - **Animation comes only from the engine's events** (D-0208), played one after another with a speed toggle and skip (v4's GUI).
 - **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); large card portraits are 88px and dense job/housing icons stay small; a character with no image yet shows initials (see Open details for captives).
 - **Icons** are v4's emoji for skills, traits and goods (D-0320).
@@ -145,7 +145,7 @@ None.
 1. Every rule and number lives in the engine; the GUI and the text UI render state and choices only (D-0201, D-0322).
 2. Every GUI action has a text-UI choice that does the same thing through the same engine command (D-0201, D-0320).
 3. The GUI has the 15 screens of D-0320, and the weekly path runs Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board (D-0320).
-4. The top bar shows Week, Gold, Prestige, Morale, Terror and Level cap on every screen (D-0320).
+4. The top bar shows Week, Gold, Prestige, Morale, Terror and Level cap on every screen (D-0320), plus summed goods categories in GUI and CLI (D-0348).
 5. The quest run shows the squad on the left, foes or check props entering from the right, the walk pose while travelling and the celebrate pose after a win or passed check (D-0319, D-0320).
 6. The quest run never waits for a click; Retreat is available at any time (D-0305, D-0320).
 7. The Job board lists each Job's slots with menus sorted by the Job's skill level and shows no stars (D-0320).

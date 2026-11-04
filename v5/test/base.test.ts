@@ -1,6 +1,6 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
-import { choices, effLevel, newGame, P, step, workW } from '../src/engine';
+import { choices, effLevel, newGame, P, step, upgradeSave, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
   prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
@@ -104,6 +104,39 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.buildings.Farm!.ticks).toEqual(['vegetables']);
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
     expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
+  });
+  it('D-0347: buy the first Recruiter slot at T2; T1 and a disabled parent cannot recruit', () => {
+    const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;
+    const recruiter = treeOf('Inn').find(n => n.kind === 'slot')!;
+    expect(inn.tier).toBe(1);
+    expect(inn.jobs[0]!.slots).toBe(0);
+    expect([recruiter.id, recruiter.tier, recruiter.max, recruiter.parent]).toEqual(['slot0', 2, 1, 't2']);
+    expect(refused(s, { t: 'buy', building: 'Inn', node: recruiter.id })).toBe(true);
+    expect(refused(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id })).toBe(true);
+    run(s, { t: 'buy', building: 'Inn', node: 't2' });
+    expect(inn.jobs[0]!.slots).toBe(0);
+    run(s, { t: 'buy', building: 'Inn', node: recruiter.id });
+    run(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id });
+    week(s);
+    expect(s.base.output.Inn).toBeGreaterThan(0);
+    const tier = s.base.prestige.entries.find(e => e.building === 'Inn' && e.node === 't2')!;
+    run(s, { t: 'disable', entry: tier.id });
+    week(s);
+    expect(s.base.output.Inn).toBe(0);
+    run(s, { t: 'enable', entry: tier.id });
+    week(s);
+    expect(s.base.output.Inn).toBeGreaterThan(0);
+  });
+  it('D-0347: loading an old free Recruiter slot removes it and its staffing, preserving bought slots', () => {
+    const s = newGame({ seed: 1 }), j = s.base.buildings.Inn!.jobs[0]!;
+    j.slots = 1; j.workers = [s.roster.mercs[0]!.id];
+    const fixed = upgradeSave(s);
+    expect(fixed.base.buildings.Inn!.jobs[0]).toEqual({ slots: 0, workers: [] });
+    expect(j.slots).toBe(1); // load migration never mutates its input
+    expect(fixed.rng).toEqual(s.rng);
+    fixed.base.buildings.Inn!.nodes.slot0 = 1;
+    fixed.base.buildings.Inn!.jobs[0]!.slots = 1;
+    expect(upgradeSave(fixed)).toBe(fixed);
   });
   it('B6: unlimited Jobs buy slots without cap, each costlier; capped Jobs stop at their max', () => {
     const s = rich();

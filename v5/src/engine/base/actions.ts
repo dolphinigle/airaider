@@ -13,7 +13,7 @@ import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
-import { NEED_OF, RELIC_NODE, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { needItems, needServing, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
@@ -243,7 +243,7 @@ export function jobOutput(s: GameState, unit: string, building: string, job: num
 function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNodes(s, b)): Choice[] {
   const out: Choice[] = [];
   jobsOf(b.name).forEach((j, k) => {
-    if (b.jobs[k]!.workers.length >= activeSlots(act, k)) return;
+    if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id)).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
       .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k) } }));
   });
@@ -363,13 +363,13 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
   return entry;
 }
 
-/** A freshly built building at tier 1: its Jobs with their first slot (D-0303), a production building's base goods ticked, housing's starting rooms. */
+/** A freshly built building at tier 1: its Jobs with their initial slots (D-0303, D-0347), a production building's base goods ticked, housing's starting rooms. */
 export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name)): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
   return {
-    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map(() => ({ slots: 1, workers: [] })), toggles: {},
+    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((_, k) => ({ slots: baseSlots(name, k), workers: [] })), toggles: {},
     ticks: isProduction(name) ? [...def.base.goods] : [], relicWants: wants,
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
@@ -476,7 +476,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
       if (!canWork(m, j)) return err(ev, `${m.name} can't work as ${j.name}.`); // D-0298, D-0299
-      if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job)) return err(ev, `${j.name}: no free slot.`);
+      if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
       return info(ev, `${m.name} works as ${j.name} at ${b.name}.`);

@@ -7,7 +7,7 @@ import { COMMON_SKILLS, JOBS, type JobDef } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
 import { effLevel, hasTrait } from '../roster';
 import { allUnits } from '../util';
-import { copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -104,8 +104,8 @@ export function activeNodes(s: GameState, b: BuildingState): Record<string, numb
 export function activeTier(act: Record<string, number>): number {
   return act.t4 ? 4 : act.t3 ? 3 : act.t2 ? 2 : 1;
 }
-/** Job slots usable this week: the first comes with Build, plus each enabled slot copy (D-0303). */
-export const activeSlots = (act: Record<string, number>, job: number): number => 1 + (act[`slot${job}`] ?? 0);
+/** Job slots usable this week: Build's slots plus enabled purchased copies (D-0303, D-0347). */
+export const activeSlots = (act: Record<string, number>, job: number, building: string): number => baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 
 // ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")
 
