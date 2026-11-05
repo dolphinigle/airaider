@@ -3,6 +3,10 @@ The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, g
 
 Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). Images and AI calls: [ui-ai.md](ui-ai.md).
 
+## Accepted next progression direction (D-0385)
+
+[Training and skill progression](training.md) replaces the unit-level track: skills keep their own XP/talent, trainer-linked preparation uses WP, innate randomness is preserved. Unit level/character XP removal is selected direction; replacement HP/wage/squad/healing/quest formulas remain proposed D-0386. Prisoners are sale/preparation candidates in shared holding, Thralls are cell-limited workforce; prisoners have no loans/competitions. Morale/Terror cap merc/thrall skill support; prisoner Terror is unresolved. **The rules below describe the current shipped baseline until this refactor is agreed/implemented**, not a second character-level system to preserve silently.
+
 ## The merc card
 
 A merc has a name, a star, a level with XP, Morale, five attributes, skills (each with a star and a level), traits, injuries and gear (D-0298, D-0304). The card shows all of it, with v4's emoji icons (D-0320). Persona adds a distinctive character hook beyond the listed traits (D-0343); Bio summarizes their life up to now, rooted in their former trade. Traits ground the Persona; the writing adds a particular way of acting, relating or a surprising side; Bio/history uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation); current captive/company status stays in the UI (D-0340). Both are short; the card and reveal show Bio first, then Persona, without labels, in GUI and CLI (D-0344). They come from the same recruit AI call and each keeps its own fallback if validation fails. Older saves may have only Bio, stored under the original backstory field. D-0358 also accepts optional speech-pattern guidance and two distinct short example remarks (D-0361) in the same recruit artifact; ordinary speech needs no distinctive quirk. Those fields guide quest bubbles without replacing Persona or Bio (D-0359); full merc details and CLI show the guidance/examples when present, while older saves keep ordinary speech without forced regeneration.
@@ -135,7 +139,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
 ## Captives
 
-**Request extension under review:** D-0383 separates held/workforce pools and their loan/competition offers, with permanent held-person orders and held-only training traits such as Docile. D-0384 proposes generous shared holding capacity separate from cell-limited workforce, chosen-skill training and promotion through a facility. Exact pool/training rules are not implemented or accepted wholesale. Current shipped captive rules follow below; existing captives are not automatically reclassified.
+**Request extension under review:** D-0385 names Prisoners/Thralls, removes prisoner loans/competitions and retains permanent prisoner buyers plus special preparation qualities such as Docile. D-0386 proposes exact shared holding/cell capacity, trainer WP preparation and induction details; skills-only direction is selected. Exact pool/training rules are not implemented or accepted wholesale. Current shipped captive rules follow below; existing captives are not automatically reclassified.
 - **A captive is a merc that can't go on quests:** the same generator, battle skills included (D-0299).
 - **Captives come as captive tickets** (Strangers you Meet) from quests and the Market; after the reveal the player keeps or passes. Keeping needs a free cell (D-0300, D-0304).
 - **Captives work Jobs and level from their work XP;** the Training Pit's Trainee Job adds XP (D-0299, D-0300).

@@ -1,11 +1,11 @@
 ---
 id: D-0383
 title: Separate prisoner and workforce contracts and centralize training and acquisition preferences
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0374, D-0381]
-superseded-by:
+superseded-by: D-0385
 evidence: []
 sources: []
 ---

@@ -3,6 +3,10 @@ The autobattle: a squad of 1 to 3 mercs fires two locked abilities each on coold
 
 Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, gear, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
 
+## Pending skills-only refactor (D-0385)
+
+Removing actor level/character XP requires replacing its HP/Power/quest dependencies. D-0386 proposes body/CON-based durability and combat-skill-based threat/Power, with explicit wage/squad/healing changes elsewhere. No new numbers are accepted or implemented. The combat rules/formulas below remain the current shipped baseline; they do not validate the new model. Preserve the requested fewer readable hits/actions and longer bosses during the later fast balance pass.
+
 ## The shape of combat
 
 - **Fights are full autobattles.** The player acts before the fight, by picking the squad and its order; inside it the only input is the Retreat button (D-0289, D-0293, D-0305).

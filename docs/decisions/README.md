@@ -389,6 +389,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0380](D-0380-plan-weekly-requests-as-engine-led-opportunities-priced-agai.md) | Plan weekly requests as engine led opportunities priced against their real costs | superseded → D-0382 | designer | 2026-11-05 |
 | [D-0381](D-0381-use-normal-commission-forging-and-batch-request-results-and-.md) | Use normal commission forging and batch request results and prepare held captives for orders | superseded → D-0383 | designer | 2026-11-05 |
 | [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | superseded → D-0384 | designer | 2026-11-05 |
-| [D-0383](D-0383-separate-prisoner-and-workforce-contracts-and-centralize-tra.md) | Separate prisoner and workforce contracts and centralize training and acquisition preferences | accepted | designer | 2026-11-05 |
-| [D-0384](D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md) | Plan prisoner orders workforce loans and a unified weekly training menu | proposed | designer | 2026-11-05 |
+| [D-0383](D-0383-separate-prisoner-and-workforce-contracts-and-centralize-tra.md) | Separate prisoner and workforce contracts and centralize training and acquisition preferences | superseded → D-0385 | designer | 2026-11-05 |
+| [D-0384](D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md) | Plan prisoner orders workforce loans and a unified weekly training menu | superseded → D-0386 | designer | 2026-11-05 |
+| [D-0385](D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md) | Make prisoners sale-only and preparation trainer-limited while preserving innate randomness | accepted | designer | 2026-11-05 |
+| [D-0386](D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) | Refine skill based progression trainer workpoints and costly acquisition leanings | proposed | designer | 2026-11-05 |
 <!-- index:end -->

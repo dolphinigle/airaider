@@ -1,11 +1,11 @@
 ---
 id: D-0384
 title: Plan prisoner orders workforce loans and a unified weekly training menu
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0382]
-superseded-by:
+superseded-by: D-0386
 evidence: [E-0002, E-0027, E-0028, E-0030, E-0085]
 sources: []
 ---

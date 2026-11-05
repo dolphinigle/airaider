@@ -1,40 +1,39 @@
-# Weekly requests
+# Weekly requests and prisoner orders
 
-The selected small-quest types and accepted rules. Catalogue saved by [D-0379](../decisions/D-0379-save-the-six-weekly-request-types-and-their-accepted-variant.md), consolidating D-0372, D-0374, D-0376 and D-0378, with firm corrections in D-0383 (superseding D-0374/D-0381). **Design selected; implementation pending.** Detailed operation and balancing plan is proposed in [D-0384](../decisions/D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md), not accepted by this page.
+Selected request families and accepted directions, saved D-0379 and refined by [D-0385](../decisions/D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md). **Design selected; implementation pending.** Current detailed plan [D-0386](../decisions/D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) supersedes D-0384; its exact curves, unlocks, deadlines and unit-level replacement formulas await review.
 
-## Selected types
+## Contracts
 
-| Type | Player supplies | Accepted variants |
+| Type | Player supplies | Variants |
 |---|---|---|
-| Goods order | Named stock goods, consumed on delivery. | Different goods/bundles; reward may be gold, goods or tickets. |
-| Mercenary hire | Qualified mercenary's week; returns afterward. | Fixed-pay service; competition with performance-dependent rewards. |
-| Captive hire | Workforce OR held captive's week, explicitly separate pool-specific offers; returns afterward (D-0383). | Fixed-pay service; competition with performance-dependent rewards. |
-| Captive buyer | Matching held captive, permanently transferred; workforce loans are separate (D-0383). | Skill/trait qualifications, harder combinations. |
-| Relic buyer | Matching relic, permanently transferred. | Fixed-price qualified order; variable price based on relevant quality/match. |
-| Forging commission | Identified gear material to forge for a client. | Ordinary forge costs/outcomes; retained unassigned finished client gear or assignment/binding accepted D-0383. |
+| Goods order | Named stock goods. | Different goods/bundles; fixed quoted rewards. |
+| Mercenary loan | Qualified mercenary's week; returns afterward. | Fixed pay or performance-priced competition. |
+| Thrall loan | Qualified workforce thrall's week; returns to its reserved cell. | Fixed pay or performance-priced competition. |
+| Relic buyer | Matching relic, permanently transferred. | Fixed-price qualified order or relevant-quality/match-priced offer. |
+| Forging commission | Gear material and normal forge fee; client receives qualifying finished gear. | Normal one-roll outcomes; retained unassigned client stock or own-unit assignment/binding. |
 
-Occupations, goods categories, competition kinds and reward arrangements are variants, not new high-level types. Commission is specifically gear-material forging, replacing the earlier generic craftsman-plus-stock proposal. It does not authorize selling already bound personal gear (D-0376).
+Competitions remain personnel-loan variants. **Prisoners cannot take loans, competitions, quests or routine home jobs.** Names/prisoner versus thrall roles are accepted D-0385.
 
-## Accepted common rules
+## Prisoner Orders
 
-- D-0372 originally fixed current-week offers and instant/one-week fulfilment. Expiry is **reopened for chase/preparation goals** in D-0384; proposed acceptance window, deadline and service duration are separate.
-- New building unlock; Contracts Office is a working name, exact building/unlock terms remain proposed.
-- Integrate smaller requests beside the **single big weekly adventure**; requests do not replace it.
-- Gold, useful goods and tickets may be rewards. Request difficulty stars and ticket quality are separate.
-- Increasing difficulty raises **trained skill-level** qualifications; hardest can combine two skill/trait requirements (D-0383). Natural talent still affects growth/soft caps. This supersedes D-0374's default talent-star gate. Unit level, trained level, talent stars, request difficulty and item quality remain distinct.
-- Competition is a merc/captive hire variant; same one-week commitment/return, variable reward according to performance. Exact scoring, odds and prizes not yet accepted (D-0378).
-- Variable-price relic offers value the submitted relic's relevant properties; quote the selected relic payout before transfer. Variable personnel terms show evaluation/payment basis and range (D-0378).
-- Engine owns mechanics/evaluation/payment; AI writes presentation with fallback. **Result flavor is required in the existing end-of-week batch** (D-0383), from actual resolved facts, not a separate AI judge/result call.
-- Factions/request relationships **after v5**, FT-006.
+Exclusively permanent prisoner buyers, commonly requiring multiple weeks of acquisition/preparation. Requirements can combine a trained skill level, an innate trait or special trainable quality. For example, Nature10 + Docile is preparation-driven; Strong + Smithing10 still requires finding innate Strong. These are shape examples, not a finalized catalogue or price table.
 
-## Captive preparation and preferences (D-0383)
+Prisoners occupy generous shared holding; thralls occupy individual cells. Prisoners can prepare or induct into the workforce, at which point thrall rules apply. Exact capacities/costs and prisoner Terror rule remain in D-0386 review. Current game still has one captive-worker pool.
 
-Held and workforce captives have distinct roles/capacity; names are not decided. **Loans/competitions must specify which pool**, and both pools have their own eligible offers. Permanent held-person buyer/preparation orders use the held pool. Held-only training such as Docile serves those orders, not a generic personality/combat upgrade. Acquire → prepare → fulfil or convert-to-workforce flow accepted. Existing captive workers remain cell-limited; held capacity is separate/more generous. Exact capacities and programs await D-0384 review.
+## Training and RNG
 
-Acquisition control is a persistent **reward preference checklist** on War Room / quest board, replacing a per-order Pursue action. Person filters/unlock/guarantee semantics remain proposed. Training Pit must support selected preparation; a unified Training menu is the recommended option in D-0384. Names Prisoners/Thralls, Contracts/Prisoner Orders views and detailed programs are still proposed.
+[Training and skill progression](training.md) holds the accepted principles. No ordinary innate personality/body trait or skill-talent rewrite through training. Special authored qualities are distinct; proposed Muscular does not substitute for innate Strong. Preparation uses standard trainer work points, with one/two students per staffed trainer depending on upgrades.
 
-## Rejected and pending
+Person goals use learned skill levels, not an overall character level. Removing unit level/character XP is the accepted refinement direction; exact HP/wage/quest replacements are proposed. Talent steeply soft-caps skill progress; Morale/Terror support skills for mercs/thralls. Prisoner Terror gating remains undecided.
 
-Hosting, relic loans, sponsored expeditions and paid burdens are rejected. No separate competition system, tournament bracket or second big adventure approved. D-0373's detailed 24-template pass is paused; its old qualifications/commission proposals are not the spec.
+## Acquisition and presentation
 
-Pending plan D-0384 replaces D-0382/D-0380: role names/eligibility, central weekly Training menu with building capacity, separate prisoner-order/general-contract views, persistent acquisition checklist, preparation deadlines, trained-level requirements, ordinary commission forging/client stock, and batched AI-written purpose/result flavor. Existing targeting has kinds/named goods at War RoomT2, not person filters; Pit gives captive character XP, not selected work-skill XP. No new system implemented yet. Plan review, then events separately, main UI mock afterward.
+Persistent reward preferences live on War Room/quest board and unlock through War Room upgrades. Focus incurs a malus. D-0386 recommends reduced budget on the affected quest, with ticket **leanings** that bias normal generation rather than guarantee a desired trait/skill profile. Specific penalty/odds/filter/unlock details await review. Person filters are not currently implemented; existing targeting only has reward kinds/named goods at WarRoomT2.
+
+Engine owns mechanics, evaluation, training, RNG and payment. AI invents client/motivation/presentation; actual result flavor is required in the existing weekly-report batch, from saved resolved facts. One board batch covers both request areas; no AI judges or per-submission result calls. Numbers/requirements rendered by engine, fallbacks always playable.
+
+## Deadlines, budgets and scope
+
+Random eligible offers and separate Contracts/Prisoner Orders accepted direction. Short bookings occupy one week; preparation orders require longer planning windows. D-0386 retains the initial shared-offer/one-accepted-goal sketches, with exact counts/deadlines still for balancing/review. Before final expiry allow the week's preparation results to be delivered. No mandatory fixed-type slots or automatic doubling of income through two views.
+
+Gold, useful goods and tickets remain rewards, with ticket quality priced separately from request difficulty. Use net preparation/asset/time cost and desired purchases in balancing. Factions/request ties after v5. Hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans/competitions rejected. Older D-0373 detailed catalogue remains paused. No request/training refactor shipped yet; events separately and main UI mock after structure review.
