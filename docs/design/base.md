@@ -3,6 +3,10 @@ The 38 buildings and their cards, the 71 goods, work points and production, and 
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Prestige and research: [prestige.md](prestige.md). Mercs, captives, relics and the Morale level gate: [mercs.md](mercs.md). Quests, tickets and the Market's wares: [quests.md](quests.md). Screens and AI: [ui-ai.md](ui-ai.md).
 
+## Approved next addition — request-unlocking building (D-0370)
+
+A new building will unlock the separate request system, whose offers have deadlines. The current D-0368 proposal calls it Contracts Office; research placement, costs, staffing and exact mechanics await review. This is an approved direction, not a shipped 39th building or an update to the current ledger yet. Events independently make activities more rewarding and do not depend on that building. The main assignment UI/forecast should make home, quest and service commitments easy to compare.
+
 ## The data
 
 - **The ledger** ([production-chains.html](../production-chains.html)) holds every good, recipe, consumer and building card. The build ports its data into the engine's data file; every number lives in data tables, none in code (D-0302, D-0321).

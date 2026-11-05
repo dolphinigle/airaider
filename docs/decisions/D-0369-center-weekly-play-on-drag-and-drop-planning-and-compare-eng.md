@@ -1,11 +1,11 @@
 ---
 id: D-0369
 title: Center weekly play on drag-and-drop planning and compare engine-led AI-written situations
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0370
 evidence: []
 sources: []
 ---

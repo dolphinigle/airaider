@@ -1,6 +1,6 @@
 ---
 id: D-0368
-title: Main weekly assignment UI and separate versus unified event/request proposals
+title: Contracts Office, deadline requests and independent weekly opportunities
 status: proposed
 date: 2026-11-05
 decided-by: designer
@@ -10,50 +10,62 @@ evidence: []
 sources: []
 ---
 
-## Context
+## Context and boundaries
 
-D-0367 asks for weekly decisions/UI discussion before implementing the authorized Prestige ladder. D-0369 requires engine-led AI-written situations and a main drag-and-drop assignment screen with forecast; propose first, then compare two UI mocks. Current Board.tsx confirms a quest squad before entering Base, separating the choices we want the player to weigh together.
+D-0370 accepts separate deadline-based requests behind a new building and independent events that make activities rewarding. The earlier separate-versus-unified comparison is withdrawn. Retain the primary drag-and-drop planning UI, forecast, engine-led AI-written split and meaningful reward sinks. Design and propose first; no implementation or UI mock this turn.
 
-Findings cross-check: E-0002 supports choice before rolls and roster-dependent event options; E-0027's relic uses demonstrate tradeoffs. E-0028 links useful gold to buying bulk goods; E-0026/E-0027 show gold piling without wanted purchases. E-0013 C/C2 and E-0014 warn that raising recovery prices or offering unwanted merchant stock does not create desire. E-0044 warns against making gold buy everything. These are prior findings, not new research or results for this proposal.
+Findings cross-check: E-0002 supports choices shaped by roster skills/traits; E-0027 supports alternative uses for scarce resources. E-0013 C/C2 leaves reserve/expiry's actual fun open; multi-week deadlines are a proposal to test, not a proven improvement. E-0028 supports useful bulk purchases/near-term Prestige goals; E-0013 C/C2, E-0014 and E-0026/27 warn against higher fees or unwanted goods substituting for desired gold uses. E-0044 cautions against gold buying everything. No new experiments/research performed.
 
-## Shared engine and AI split
+## New building — Contracts Office
 
-Engine selects situation templates/deals appropriate to progression and fixes duration, eligible skills/traits, assignments, costs, effects, reward budgets and any odds. AI writes the title, setup and response/request flavor from those dealt facts. Mechanical labels/numbers remain engine-rendered. Use the established fallback and validation behavior with AI off. One generation per situation artifact; no rewrite or judge calls. No prompt designed or model called in this proposal. The earlier suggestion of a fully authored prose pool is withdrawn: author mechanical templates; AI writes the presentation.
+Research on the Quest branch under War Room, then build using ordinary gold/wood rules after Library has opened research. A modest early expansion, not a starting building or a replacement for Market/Inn. Exact cost/timing belongs to balancing. Building it immediately opens requests and generates an initial board. No dedicated clerk required at T1: value comes from fulfilling requests, not occupying an admin slot to reveal them. Start with T1 functionality only; do not invent an upgrade tree before playtesting proves a need.
 
-## Shared primary UI
+## Request board and deadlines
 
-The weekly planning screen is the main workspace, centered on a base board with readable building cards and visible job slots. Use large merc splash portraits. Drag mercs between home slots, the chosen quest's squad slots and staff-request slots. A merc can serve only one weekly commitment. Temporary quest/request assignments preserve their standing home job and visibly mark its vacancy. Click-to-assign is available alongside dragging. Show skill suitability and output change while considering an assignment. Exact swap/invalid-drop handling is implementation detail for the mock.
+Initially show around three outstanding offers, each with an engine-fixed expiry roughly 2–4 weeks away. Refresh expired/completed offers weekly; retain existing offers until their deadline rather than rerolling the board every week. These counts/durations are draft balance parameters. Offer mix follows current buildings, progression and plausible capacity so most offers are actionable or achievable through near-term planning; occasional stretch offers may reward investment. Do not require every offer to be fulfillable immediately or match only goods already in stock.
 
-Layout proposal: Prestige/next reward and stocks across the top; base/building assignment board occupies most of the width; quests and weekly opportunities share a side area; an accessible roster/idle tray and sticky forecast sit below. Full building, stock and merc screens remain detail views. No separate confirm-squad step should lock the player out of comparing home and away options before End week.
+Every request shows exact requirement, reward, final week and current progress/eligibility. Pinning tracks it; no accept/sign/deposit step. Complete if worthwhile; expiry removes the offer with no fine or reputation system in the first version. The time-limited payout and opportunity cost are the pressure. Posted quantities, payout and deadline remain fixed, even when events change production.
 
-Forecast shows projected gold after income/wages/committed costs, key goods made/used/after, Prestige and relevant Morale/level-cap changes. Show the effect of moving a merc before committing. Home/contract amounts and uncertain quest rewards must remain distinguishable. The forecast is part of this screen; Stock remains the detailed breakdown. CLI must expose the same assignment/commitment/preview choices in the eventual game implementation.
+Goods requests: deliver the full quantity from available stock during planning for immediate payment; no partial-delivery bookkeeping. Current stock is the deliverable amount; forecast production is not immediately spendable stock. A final-week warning explicitly shows when delivery closes. Service requests: reserve an eligible merc for one chosen week before expiry; they return after that week's resolution. Final-week service resolves before offer expiry. The last listed week is inclusive for planning delivery or service dispatch. UI must make the distinction between deliverable stock and forecast future production clear.
 
-## Variant A — separate requests and weekly event
+Track requests across weeks. Offers expire after resolving their final week; don't recreate the same expired offer with a fresh deadline automatically. No monthly season, faction relation, negotiation or contract failure penalty needed for this prototype.
 
-A visible weekly condition changes home/quest economics. Alongside it, a small request board (initial mock around 1–3 offers) provides staff services or deliveries. Staff requests have slots accepting relevant mercs; delivery requests reserve required stock. Offers can expire and are optional. Example: a good timber week makes wood work attractive while a birthday client seeks a Performance merc and a delivery buyer seeks wood. The player divides scarce merc time and goods among home growth, requests and the quest.
+## Initial request types
 
-Benefit: multiple competing uses for the roster even when the weekly event is a simple production condition. Cost: more content and competing UI space. Do not assume every visible offer can be fulfilled.
+| Type | Requirement and resolution | Planning role |
+|---|---|---|
+| Goods order | Deliver a named good/quantity for quoted gold. | Reroute production or spend surplus; compare with construction and upkeep. |
+| One-week service | Send one merc meeting a skill/trait requirement; engine confirms eligibility and quoted pay. | A specialist earns money instead of home work or quest participation. |
+| Captive buyer | Transfer a captive meeting explicit traits/quality for quoted gold; transfer permanently removes that captive. | Choose the sale against keeping a useful worker. |
 
-## Variant B — unified weekly event with optional requests
+Examples for the designer's read, not AI prompt demonstrations: timber needed for repairs within three weeks; Performance merc for a party before the deadline; buyer seeking a Strong captive. Exact quantities, levels, pricing and deadline spans remain balancer-owned. Paid services in the first version have explicit qualifying requirements and predictable pay, not a new combat/check minigame. No generic merc selling; only the existing captive-sale domain extends to specific buyers. Requests must not lock biological history or identity through invented narrative requirements.
 
-One weekly situation contains its effects and any responses/assignment offers in the same card. A festival can include a paid performer slot and a supply order; a timber condition can simply alter wood production. No independent request board or unrelated offers. Same assignment and forecast rules as A.
+## Coexistence and reward role
 
-Benefit: compact presentation and coherent weekly context. Cost: fewer independent opportunities; some weeks may produce less of a planning decision. Do not force every event into a request or every week into a popup.
+Requests do not consume the weekly quest slot. A service merc cannot also work or quest that week; the rest of the roster can still take the single quest. Temporary service/quest commitment preserves their standing home Job and visibly leaves that slot inactive. Deliveries cost real stock, not a free extra reward.
 
-## Role and reward proposal
+Regular jobs remain dependable production/services/Prestige. Limited requests mainly pay gold; an appropriate offer should sometimes beat the gold-equivalent value of a specialist's ordinary job enough to justify moving them. Value of delivered inputs and forgone output count against the headline reward. Captive buyers should pay a selective-demand premium over an ordinary sale; balance the net value of losing that worker. Quests retain combat/XP, recruit/ticket and loot reasons. Do not give requests rare-material jackpots that replace the late-game chase.
 
-Requests coexist with the one weekly quest. Staff assigned to a request cannot quest or work at home; another squad can still take the quest. A player may skip the quest to take advantage of home work/requests, as the existing loop already allows home weeks. Requests are optional uses for the roster, not a second combat quest or free extra payout for the same merc. Delivery orders spend actual stock and compete with construction/consumption.
+No exact multiplier or money promise here. Balancer must connect income to wanted purchases: useful buildings/upgrades/room capacity, desirable recruits, materials/goods or forging through existing systems. No new request currency, reputation meter, arbitrary gold drain or new shop proposed. Gold is useful purchasing power, while Prestige remains the visible main aspiration.
 
-Home jobs provide repeatable goods/services/Prestige. Requests focus on limited, situation-dependent gold; a suitable specialist should sometimes earn more gold-equivalent value per merc-week than their normal job, enough to make reassignment worth considering. Delivered goods' input value counts against net reward. Quests retain their larger roster-growth, ticket/loot and combat/XP opportunity; a modest safe request should not dominate a whole quest merely by comparing headline gold totals. Use existing XP rules where applicable; no separate XP scheme proposed here. Exact budgets, risk, frequency, expiry and multiplier relationships are balancer work, not invented numerical promises.
+## Independent weekly events
 
-Gold is the recommended main request payout, with an occasional appropriate stock reward; no new currency. Its purpose is to fund a wanted next improvement: more useful capacity, a building/upgrade, needed goods or a desirable recruit/forge opportunity using existing systems. Do not solve surplus by arbitrary fees, inflated wages or making gold purchase every kind of progression. Sink choices/availability and income require joint balancing; a new shop or sink mechanic is not authorized by this proposal.
+Events do not require the Contracts Office and do not create the request board. One short weekly condition can temporarily favor an available activity: good timber improves wood output; a harvest week boosts farm production; scholarly visitors improve staffed Library output. Choose relevant unlocked activities; there need not be an event every week. Duration/magnitude/frequency are balancing work. Start with favorable opportunities rather than new disasters or mandatory response dialogs.
 
-## Recommendation and mock plan
+A condition applies to its stated activity for its stated week. The player's response is moving people, choosing production and reconsidering the quest, not clicking a second layer of accept buttons. An event can help fulfill an existing request, but requests arise/expire independently and their rewards do not reroll. A production boost increases output, not free gold or permanently accumulated Prestige. Any Prestige boost affects that week's held contribution only.
 
-Recommend comparing both with identical roster, stock, quest and opportunity inputs, using the same assignment-board frame. A is the initial preference because it exposes several competing uses for merc time; B is the simpler alternative. The designer has not chosen either.
+## Engine-led, AI-written
 
-After the proposal is reviewed, open an experiment record and build two desktop UI mocks. Demonstrate at least a quest-versus-request merc move, a home-job move and the corresponding forecast changes. Mocks should use local fixture data with AI off and existing art; they test layout/decisions rather than prompt quality. Do not build live event systems or run models to create a mock. Assess whether the player can locate everyone, see opportunity cost, reassign easily and explain why the reward helps their next goal. Then implement the chosen version and the authorized ladder; fast balance follows, then designer playtest.
+Engine rolls request kind, requirements, quantity, deadline, eligibility and reward from progression/budget rules; separately rolls event activity/effect/duration. AI writes client/setup/title and event prose from those fixed facts. Numbers, deadlines, conditions and payout labels are engine-rendered. Preserve fallback/validation and no mechanical changes from prose. Board/request/event artifacts follow the established one-call-per-artifact rule; no extra rewrite/judge gates. No prompt edits, rendered prompt audits or live calls in this design turn.
+
+## Primary planning UI and next artifact
+
+One main screen: base/building job slots occupy most of desktop width; quest squad and active request cards are alongside; an independent event banner explains the opportunity; Prestige goal and stocks at top; available merc tray and forecast accessible below. Request cards show e.g. wood 2/6, due in two weeks, reward, and Deliver; service cards have a merc drop slot and eligibility. Pinning keeps a deadline visible without visiting another screen. Captive transfers need clear permanent-sale confirmation in the eventual UI.
+
+Drag among home/quest/service slots with large splash portraits, click-to-assign alternative and output comparisons. Goods delivery is a stock action, not a merc slot. Track deadline progress and forecast deliverable amounts without claiming future stock is already available. Forecast distinguishes known work/service income and costs from uncertain quest rewards, plus goods made/used/after, Prestige and relevant Morale/level cap. Actual CLI must expose the same rules when gameplay ships.
+
+After designer review, open an experiment record and make one UI mock for the now-chosen separate systems. Demonstrate a service-versus-quest assignment, a production move during a favorable event, multi-week goods progress and forecast consequences. Use fixture data/existing art, AI off; no gameplay generator needed for the mock. Then implement agreed scope plus the authorized Prestige track, fast balance and designer playtest.
 
 ## Status
 
-Proposal only. No mock, game changes, prompt edits, tests, research, simulations or model calls made. The next response should present both conceptual structures, reward roles, primary UI and balance goals, then stop for the designer's read.
+All concrete mechanics above remain a proposal. Accepted constraints are D-0370's separate requests/deadlines/new building, orthogonal events, primary assignment UI/forecast and engine-led AI-written presentation. No feature code, mock, prices, tests, research, sims or AI calls made.
