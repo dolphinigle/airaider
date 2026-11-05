@@ -113,6 +113,7 @@ Rules:
 - **The designer accepted sparse before/after dialogue and short reactions as the writing shape.** E-0077 compares exact cadence bounds and supplies authored combat/check outcome examples: 2/3/3 selected encounters including the final, one pre-line and one/two post-lines, solo one each. The designer accepted these and allowed interjections; this is design approval, not an empirical playtest or a claim of model reliability. (E-0077, E-0078)
 - **Sparse short merc speech ships through one engine in both UIs without changing rolls.** E-0079 verifies hashed cadence, actual check performer/result, interjections, dead-speaker/late-reply fallbacks and old-save compatibility; 55 focused tests, real CLI, party/solo desktop/narrow GUI and mid-fight Retreat pass. Model voice still varies and invalid phases retain engine fallbacks, with no rewrite calls. (E-0079)
 - **Passing a stored personal speech example into the existing run request needs no extra call.** E-0080 traces Persona, personality traits, speech guide and speechExample through party/solo prompt rendering, retains old optional-field compatibility and unchanged RNG; no live-model quality claim. (E-0080)
+- **Two personal speech examples can use the existing recruit and run calls.** E-0081 validates a distinct pair, verifies storage/run data flow and shared GUI/CLI display access, preserves old single-example saves without a duplicated backfill, and keeps gameplay RNG unchanged. No new live-model quality claim or AI call. (E-0081)
 
 ## Doesn't work
 

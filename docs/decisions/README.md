@@ -367,4 +367,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0358](D-0358-mercs-deliver-quest-narration-in-speech-bubbles-using-indivi.md) | Mercs deliver quest narration in speech bubbles using individual speech patterns | accepted | designer | 2026-11-05 |
 | [D-0359](D-0359-quest-dialogue-uses-hashed-selection-and-validated-phase-fal.md) | Quest dialogue uses hashed selection and validated phase fallbacks | accepted | codex | 2026-11-05 |
 | [D-0360](D-0360-quest-dialogue-receives-each-merc-personal-voice-example.md) | Quest dialogue receives each merc personal voice example | accepted | codex | 2026-11-05 |
+| [D-0361](D-0361-each-character-has-two-personal-speech-examples.md) | Each character has two personal speech examples | accepted | designer | 2026-11-05 |
 <!-- index:end -->

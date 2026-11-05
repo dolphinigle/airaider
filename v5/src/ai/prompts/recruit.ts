@@ -3,6 +3,7 @@
 // the fighting styles, the old trade and the person, then writes Persona and Bio (D-0339).
 // Schema order: picks, skins, name, personality, then life history (D-0341).
 
+import { P } from '../../engine/params';
 import type { RecruitReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
@@ -34,7 +35,7 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `name: a given name that fits them, starting with ${r.initial}.`,
     'persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.',
     'speech: their phrasing or delivery habit, if distinctive; otherwise empty.',
-    'speechExample: one short sentence or interjection in their voice, at most twelve words.',
+    `speechExamples: ${num(P.ai.speechExamples)} different short remarks in their voice, each at most twelve words.`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:',
     'Persona: Acts like a himbo, but is actually very smart underneath.',
@@ -43,6 +44,6 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
     'Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.',
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExample: str, bio: str });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

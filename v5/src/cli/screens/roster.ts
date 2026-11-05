@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
-import { P, abilityLevel, attr, effLevel, levelWhy, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import { P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
@@ -33,7 +33,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(m.speech ? [`  Voice: ${m.speech}`] : []),
-    ...(m.speechExample ? [`  “${m.speechExample}”`] : []),
+    ...voiceExamples(m).map(text => `  “${text}”`),
     `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
     `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
     ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),

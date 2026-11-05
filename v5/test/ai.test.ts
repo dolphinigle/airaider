@@ -28,6 +28,7 @@ const TEXT: Record<string, () => string> = {
 function fakeOut(sc: Sc, key = '', alt = false): unknown {
   if (sc.enum) return alt ? sc.enum[sc.enum.length - 1] : sc.enum[0];
   if (sc.type === 'array') {
+    if (key === 'speechExamples') return ['Ouch!', 'Keep your head down.'];
     const n = sc.maxItems ?? 1, it = sc.items!;
     if (it.enum) return (alt ? [...it.enum].reverse() : it.enum).slice(0, n);
     return Array.from({ length: n }, () => fakeOut(it, key, alt));

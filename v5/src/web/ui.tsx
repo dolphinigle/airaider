@@ -1,3 +1,4 @@
+import { voiceExamples } from '../engine/index';
 // Shared GUI pieces: faces (image or initials), stars, skill chips, splash panels, battle sprites and the silhouette, HP bars and choice buttons.
 // Pure rendering: every button sends a listed choice (D-0201).
 
@@ -26,7 +27,7 @@ export function Profile({ m, voice = false }: { m: Merc; voice?: boolean }) {
     {m.backstory && <p className="flav">{m.backstory}</p>}
     {m.persona && <p className="flav">{m.persona}</p>}
     {voice && m.speech && <p className="flav">Voice: {m.speech}</p>}
-    {voice && m.speechExample && <p className="flav">“{m.speechExample}”</p>}
+    {voice && voiceExamples(m).map((text, i) => <p key={i} className="flav">“{text}”</p>)}
   </div>;
 }
 

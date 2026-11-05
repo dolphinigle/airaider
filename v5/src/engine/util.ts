@@ -52,3 +52,7 @@ export const hashPick = <T>(key: string, xs: readonly T[]): T => xs[hash(key) % 
 export const round1 = (x: number): number => Math.round(x * 10) / 10;
 export const sum = (xs: number[]): number => xs.reduce((a, b) => a + b, 0);
 export const clamp = (x: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, x));
+
+/** D-0361: new pairs, with the original single example retained for old saves. Treat as read-only. */
+export const voiceExamples = (m: Pick<Merc, 'speechExamples' | 'speechExample'>): string[] =>
+  m.speechExamples?.length ? m.speechExamples : m.speechExample ? [m.speechExample] : [];

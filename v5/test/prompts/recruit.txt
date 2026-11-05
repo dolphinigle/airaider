@@ -13,7 +13,7 @@ background: their exact former trade in one or two words, a specific kind of thu
 name: a given name that fits them, starting with Um.
 persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
 speech: their phrasing or delivery habit, if distinctive; otherwise empty.
-speechExample: one short sentence or interjection in their voice, at most twelve words.
+speechExamples: two different short remarks in their voice, each at most twelve words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
 Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:
 Persona: Acts like a himbo, but is actually very smart underneath.
@@ -35,7 +35,7 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "name",
   "persona",
   "speech",
-  "speechExample",
+  "speechExamples",
   "bio"
  ],
  "properties": {
@@ -110,8 +110,13 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "speech": {
    "type": "string"
   },
-  "speechExample": {
-   "type": "string"
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
   },
   "bio": {
    "type": "string"

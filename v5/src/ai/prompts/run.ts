@@ -68,7 +68,7 @@ function dialoguePrompt(r: RunReq): AiPrompt {
   return { name: 'quest_run', system: [
     'Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one short sentence or interjection per bubble, at most twelve words.',
     'before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.',
-    'speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Use their persona, traits, speech guide and sample for fresh in-world replies.',
+    'speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Use their persona, traits, speech guide and personal examples for fresh in-world replies.',
     'Two examples from another quest, for the writing level:',
     "Combat, bandit captain: before Lior: I'll get his attention. / win Isolde: You actually thought that through? / Lior: You sound surprised.",
     "Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.",

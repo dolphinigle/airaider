@@ -1,0 +1,3 @@
+# Zero-context field audit
+
+Independent reader inspected only the full recruit.json and run-party.json renders before any output evaluation. Explained every input/output field. speechExamples means exactly two distinct personal voice remarks (<=12 words each), separate from Persona/traits/delivery and the two shared before/after demonstrations. Run bubbles use declared speaker IDs/actor, before/result alternatives and party/solo limits. No blocker. Duplicate fighting-skill skin entries remain a pre-existing prose/schema limitation; this change does not alter that system. Full solo limits were already audited in E-0080; this change alters personal metadata, not those phase counts. No live output or code supplied to reader.

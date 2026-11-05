@@ -371,6 +371,7 @@ export const P = {
 
   // ------------------------------------------------------------ AI (stage 6)
   ai: {
+    speechExamples: 2,       // D-0361: personal voice samples per character
     dialogueWords: 12,       // D-0358: short utterances, including interjections
     dialogueChars: 100,
     dialogueReplies: 2,

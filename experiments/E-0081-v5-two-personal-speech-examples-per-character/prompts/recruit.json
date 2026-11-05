@@ -1,0 +1,77 @@
+{
+  "name": "recruit",
+  "system": "You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.",
+  "user": "A character's card: a wolfkin man, once a farmer.\nTraits: Strong, Sharp-eyed, Brave, Sanguine.\nThey already know Nature (plants and weather).\nThey also know Performance (song and show), Survival (tracking and the wild).\nThey fight with Frost Magic (frost spells), Two-handed (a big two-handed weapon).\nskins: for each of the two fighting styles above, the name their card shows beside it, one or two plain words: their school of magic or their weapon.\nroom: the style they prefer for their room, from: Gothic, Tribal, Classical.\nbackground: their exact former trade in one or two words, a specific kind of farmer.\nname: a given name that fits them, starting with Li.\npersona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.\nspeech: their phrasing or delivery habit, if distinctive; otherwise empty.\nspeechExamples: two different short remarks in their voice, each at most twelve words.\nbio: a short noun-phrase introduction beginning \"A\" or \"An\", rooted in their former trade and life up to now.\nPersona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:\nPersona: Acts like a himbo, but is actually very smart underneath.\nPersona: Treats every conversation like a business negotiation, even when flirting.\nPersona: Appoints himself everyone's older brother and sulks when nobody needs him.\nBio: A veteran mercenary who spent his career defending the town and training younger fighters.\nBio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "skins",
+      "room",
+      "background",
+      "name",
+      "persona",
+      "speech",
+      "speechExamples",
+      "bio"
+    ],
+    "properties": {
+      "skins": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "skin"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": [
+                "Frost Magic",
+                "Two-handed"
+              ]
+            },
+            "skin": {
+              "type": "string"
+            }
+          }
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "room": {
+        "type": "string",
+        "enum": [
+          "Gothic",
+          "Tribal",
+          "Classical"
+        ]
+      },
+      "background": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "persona": {
+        "type": "string"
+      },
+      "speech": {
+        "type": "string"
+      },
+      "speechExamples": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "bio": {
+        "type": "string"
+      }
+    }
+  }
+}

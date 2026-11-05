@@ -96,5 +96,8 @@ describe('D-0358 sparse dialogue', () => {
     expect(checked.ok.speech).toBe('');
     expect(checked.ok.speechExample).toBe('Ouch!');
     expect(checkReply(req, { speechExample: 'Ouch! Stop that.' }).bad).toContain('speechExample');
+    expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
+    expect(checkReply(req, { speechExamples: ['Ouch!', 'Ouch!'] }).bad).toContain('speechExamples');
+    expect(checkReply(req, { speechExamples: ['Only one.'] }).bad).toContain('speechExamples');
   });
 });

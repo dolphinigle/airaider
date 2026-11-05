@@ -15,7 +15,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
-export { clone } from './util';
+export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
 // read helpers for the UIs (they never compute rules themselves)
 export {
