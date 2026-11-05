@@ -1,11 +1,11 @@
 ---
 id: D-0365
 title: Defer the opening story and contextual guidance until after v5
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0367
 evidence: []
 sources: []
 ---

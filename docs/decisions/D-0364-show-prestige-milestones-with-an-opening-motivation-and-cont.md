@@ -24,24 +24,9 @@ Cross-check findings: E-0028 supports earned Prestige as a near-term goal; rewar
 
 Persistent top strip shows current held Prestige, the next milestone and its reward, from week one even before Library. One-time rewards are granted through existing ticket/stock mechanics on an actual weekly recount. The next target then appears. Reaching a prior peak again does not reissue its reward; falling Prestige does not remove earned rewards. Research still reserves held Prestige normally. Keep save-compatible milestone state and GUI/CLI parity.
 
-Revised proposed opening ladder:
+D-0367 authorizes implementing the track with balancer-owned threshold spacing and small reward quantities. The earlier irregular 5/8/12/16 ladder is withdrawn as a design target, rather than another table awaiting approval. Keep the first reward a 3★ recruit ticket, early cadence around week2–3 then subsequent major reward around week5–6, granular gold/wood rewards and captive tickets instead of material tickets (D-0366). The designer's 4/8/12 suggestion illustrates regular spacing; it is not a locked ladder.
 
-| First reach held Prestige | Reward |
-|---:|---|
-| 5 | 3★ recruit ticket |
-| 8 | 20 gold |
-| 12 | 2 wood |
-| 16 | 30 gold |
-| 20 | 2★ captive ticket |
-| 28 | 3 wood |
-| 36 | 50 gold |
-| 45 | 3½★ recruit ticket |
-| 60 | 5 wood |
-| 75 | 3★ captive ticket |
-
-Target first ticket around week 2–3, second ticket around week 5–6, with smaller stock rewards between. This interprets the original timing request as major-ticket cadence after the request for greater granularity; the designer still reviews that interpretation. Gold/wood rewards help with the next wage/build decision, while tickets punctuate the track. Material tickets are removed from this proposal; their existing quest drops are unchanged. Further campaign rows should follow the same mixed pattern, with amounts set after checking the opening; this table does not claim to settle the entire 240-week campaign.
-
-These are proposed starting values, not simulated results or accepted quantities. Prestige remains a held level, not cumulative weekly earnings. The fast balance pass must check actual held-Prestige growth and source jumps, so opening output does not immediately sweep the early ladder. Tune sources and thresholds together; do not invent time gates or a one-reward-per-week rule. First reward must remain the 3★ recruit ticket. Recruits still level normally; captive tickets use the existing ticket pipeline.
+Prestige remains held, not cumulative. Source jumps and reward timing must be checked together in the fast balance pass. First discuss weekly decisions and their planning UI (D-0368) as requested before any implementation. No feature code or numerical changes yet.
 
 ## Achievement recommendation — separate after v5
 
@@ -55,4 +40,4 @@ Opening story and contextual guidance are explicitly after v5 (D-0365). Weekly r
 
 ## Follow-through / status
 
-Proposal only; no new feature code, thresholds, rewards or saves changed. After the designer reviews this ladder/integration choice, implement the agreed Prestige track, then fast-balance Prestige/research, Morale, quest difficulty and shorter readable normal fights with the requested Loop Hero pacing check. Then return to designer playtesting. No long bench, model calls, research or simulation run for this proposal.
+Proposal only; no new feature code, thresholds, rewards or saves changed. After the requested weekly-event/UI discussion, implement the authorized Prestige track and any agreed event scope, then fast-balance Prestige/research, Morale, quest difficulty and shorter readable normal fights with the requested Loop Hero pacing check. Then return to designer playtesting. No long bench, model calls, research or simulation run for this proposal.

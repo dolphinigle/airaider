@@ -371,6 +371,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0362](D-0362-give-the-opening-an-earned-prestige-milestone-and-earlier-me.md) | Give the opening an earned Prestige milestone and earlier meaningful needs goals | superseded → D-0364 | designer | 2026-11-05 |
 | [D-0363](D-0363-make-prestige-the-opening-goal-and-propose-features-before-f.md) | Make Prestige the opening goal and propose features before fast balancing | accepted | designer | 2026-11-05 |
 | [D-0364](D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md) | Prestige milestone progression and rewards for v5 | proposed | designer | 2026-11-05 |
-| [D-0365](D-0365-defer-the-opening-story-and-contextual-guidance-until-after-.md) | Defer the opening story and contextual guidance until after v5 | accepted | designer | 2026-11-05 |
+| [D-0365](D-0365-defer-the-opening-story-and-contextual-guidance-until-after-.md) | Defer the opening story and contextual guidance until after v5 | superseded → D-0367 | designer | 2026-11-05 |
 | [D-0366](D-0366-pace-prestige-rewards-around-early-campaign-weeks-and-replac.md) | Frequent early Prestige rewards with a first recruit ticket and mixed small rewards | accepted | designer | 2026-11-05 |
+| [D-0367](D-0367-build-the-prestige-ladder-with-balancer-owned-numbers-and-di.md) | Build the Prestige ladder with balancer-owned numbers and discuss weekly decisions first | accepted | designer | 2026-11-05 |
+| [D-0368](D-0368-make-weekly-situations-change-planning-choices-and-surface-t.md) | Make weekly situations change planning choices and surface them on the planning screen | proposed | designer | 2026-11-05 |
 <!-- index:end -->

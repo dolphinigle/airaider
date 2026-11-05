@@ -16,7 +16,7 @@ Objectives such as hiring a mercenary could supply extra direction and rewards. 
 
 ## FT-003 — Random weekly events
 
-**Status:** deferred idea · **Reported:** 2026-11-05
+**Status:** reopened for active proposal/review, D-0367 / D-0368; implementation not yet approved · **Reported:** 2026-11-05
 
 Occasional changing conditions, such as double harvest yield, to interrupt monotony. Designer cited RimWorld as inspiration. Event pool, frequency, positive/negative mix and balance are undecided.
 
@@ -34,4 +34,4 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 ## Source and priority
 
-Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. Keep these deferred ideas out of the v5 milestone slice unless the designer explicitly changes scope; no event rolls, request generation or achievement rewards have been implemented.
+Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 now explicitly reopens weekly situations and supporting planning UI for discussion before coding the milestone slice. D-0368 is an unreviewed small proposal that overlaps requests; it does not authorize the full request-board system. Other deferred scope remains unchanged. No event rolls, request generation or achievement rewards have been implemented.
