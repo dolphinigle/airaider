@@ -18,6 +18,10 @@ Designer, verbatim:
 
 D-0372 fixes the three families, optional current-week deadline, difficulty stars, instant versus one-week timing, mixed rewards and new building unlock. Hosting is rejected. D-0368 remains the broader proposal. This record proposes the **request catalogue only**, not events, UI or implementation. Research: E-0083, building on E-0082.
 
+## Status after designer correction
+
+D-0374 corrects person qualifications to minimum skill stars and permits two combined requirements at highest difficulty. This detailed template pass is paused and unapproved; review high-level types in D-0375 first.
+
 ## Common terms and difficulty
 
 Propose **24 templates: 7 goods orders, 13 services, 4 captive buyers**. Titles identify templates; AI writes clients/situations from engine-dealt terms. Cosmetic title changes do not count as new mechanics. Skill-specific jobs are variants within a template.
@@ -26,7 +30,7 @@ All offers expire with this week's resolution. Goods deliveries and captive tran
 
 Both mercs and captives can qualify for normal services, including safe drills or controlled magic. Security/training/magic are routine services, not a dangerous escort or second adventure. More specific client eligibility must be an explicit term, not an automatic captive specialist ban. No client population or status conversion system.
 
-**Stars below are representative versions, not permanent tiers for entire professions.** Templates vary through larger/advanced inputs, higher working-skill requirements or rarer captive matches. Use 1★–5★ with existing half steps where useful; ticket quality remains separate. Working skill includes existing attribute, gear and Morale/Terror effects. A talented beginner is not automatically a qualified master.
+**Stars below are representative versions, not permanent tiers for entire professions.** Templates vary through larger/advanced inputs, higher minimum skill-star requirements or rarer captive matches. Use 1★–5★ with existing half steps where useful; ticket quality remains separate. D-0374 requires explicit minimum skill stars; highest difficulties can combine two skill/trait requirements. Working level does not substitute for required talent stars.
 
 | Request difficulty | Typical demand, not a fixed numerical formula |
 |---|---|
@@ -36,7 +40,7 @@ Both mercs and captives can qualify for normal services, including safe drills o
 | 4★ | Advanced stock, highly trained specialist or valuable uncommon captive match. |
 | 5★ | Exceptional volume/value, mastery or genuinely rare useful captive match. |
 
-Balancer sets quantities, working-level thresholds, reward amounts and board mix. Gate advanced goods by progression; basic goods do not become exotic because the base is old. Overall unit stars matter only when explicitly requested, not as the default service qualification.
+Balancer sets quantities, minimum skill-star thresholds, reward amounts and board mix. Gate advanced goods by progression; basic goods do not become exotic because the base is old. Overall unit stars matter only when explicitly requested, not as the default service qualification.
 
 ## Goods orders — instant
 
@@ -82,7 +86,7 @@ All 17 existing work skills have a home; actual battle skills also have safe ser
 |---|---|---|---|---|
 | B1 | Laborer wanted | 2★ | Captive with Athletics/Mining qualification, or relevant body trait such as Strong. | Gold or building supplies. |
 | B2 | Specialist wanted | 3★ | Captive with a trained named skill such as Smithing, Doctor, Cooking or Performance. | Gold or recruit/captive ticket. |
-| B3 | Trained fighter wanted | 3★ | Captive with a named real battle skill at stated working level. | Gold or ticket bundle. |
+| B3 | Trained fighter wanted | 3★ | Captive with a named real battle skill at the stated minimum skill stars. | Gold or ticket bundle. |
 | B4 | Particular attendant wanted | 4★ | Stated race/appearance/personality preference; higher-tier variants combine a justified preference with useful skill. | Gold, luxury goods or recruit/relic ticket. |
 
 Begin with one meaningful requirement; add another only where the client and premium justify it. Not every buyer needs two rare traits or a race/gender checklist. Traits are binary, never shown with skill stars. Buyer rewards must be attractive against ordinary captive sale value **and** permanent lost labor. Otherwise the board adds clicking, not choice. Services return the person; buyer transfer is immediate/permanent. No forced sales, captive conversion or betrayal chain.
