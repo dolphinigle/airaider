@@ -8,7 +8,17 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current (2026-11-05): sparse merc speech shipped; continue playtesting
+## Current (2026-11-05): opening progression proposal awaits designer review
+
+**Unreviewed proposal first:** [D-0362](decisions/D-0362-give-the-opening-an-earned-prestige-milestone-and-earlier-me.md). Designer wants a visible attainable goal/reward, earlier meaningful Morale gating and a review of excessive free Prestige; also reports all quests around 98% success. Recommend one focused opening-loop pass: remove blanket standing-building Prestige, tune first Library/research income, add one visible earned-Prestige milestone with a one-time 3-star recruit ticket, make food/housing matter for Lv3/4, and restore a difficulty choice on the board. First reward should arrive in the first couple of deliberate weeks. Exact thresholds are not approved. **Proposal only: stop for designer read, no code, balance values, rewards or saves changed.**
+
+**Recorded future-only:** [future-todo.md](future-todo.md), FT-001 weekly request boards (Performance birthday work; captive requests with traits), FT-002 achievement-like objectives, FT-003 random weekly events such as double harvests. User explicitly said record these for later. Do not implement them as part of the opening proposal.
+
+**Balancer TODO updated:** BT-001 blanket +3 per building/Prestige carrot conflict, BT-002 weak early Morale gate, BT-003 all quests near98%. Current table: Lv2=0 Morale, Lv3/4=1, Lv5=1.5, Lv6=2, Lv7=3, Lv8=4, Lv9=5. Gate starts at Lv3 already but a small bonus permits several levels. Three starting rooms give9 Prestige, Library raises passive baseline to12 before staffing. The 98% estimator result can mean all24 initial local simulations won (smoothing), so validate actual risk before tuning. These are code-read facts, not a new playtest.
+
+**Next:** get the designer’s read of D-0362. If approved, do a small opening playtest/tune loop with actual CLI, including milestone rewards/Prestige/Morale/quest results, before broader balancing. Future variety ideas remain deferred; BT-001–003 currently record-only. D-0357 ticket/discovery continuity and the older round-11 bench remain separate backlog items. No model spend, tests or gameplay changes in this proposal turn.
+
+## Shipped: sparse merc speech and voice profiles
 
 **D-0358 / D-0359 implemented (E-0079).** Quest speech appears above actual mercs in GUI and as attributed 💬 lines in the actual CLI. Engine selects half the encounters rounded up (2/3/3), including final when reached, using hashes independent of gameplay RNG. Each selected encounter keeps setup/result paired: combat/check one before and 1–2 after, solo one each. Check results resolve the actual performer via actor; only the real result branch speaks. Brief interjections such as Ouch! are valid. Short phase fallbacks cover AI off, rejected fields, retreat/wipe and old active saves. Dead participants do not speak; late replies do not rewrite completed nodes.
 
@@ -30,7 +40,7 @@
 
 **Quest pipeline gap remains:** engine skeleton/rewards → one quest-card AI call chooses deals, names/title/hook and ticket strings → validated fields → departure/run call gets hook/names/node kinds → actual person/item rolls and reveal AI. The run call receives neither ticket text nor its drop-node linkage; recruit request carries `found` but recruit prompt ignores it. No carried discovery scene connects the calls. E-0075's authored scene moments are richer than runtime. A voice instruction does not itself solve continuity. D-0357 still has no approved wording/schema.
 
-**Next:** designer continues playtesting; fix concrete feedback. D-0358 speech is complete, so do not restart another prompt sweep or ask for its shape approval. D-0357 discovery continuity is the separate unfinished design task; preserve its natural/example-free instruction preference. No balance retune or round-11 bench requested.
+**Speech follow-up:** D-0358 speech is shipped and D-0361 requires two personal samples on new profiles. Do not restart its prompt sweep. Current priority is D-0362's opening proposal above; D-0357 discovery continuity remains separate.
 
 **Files/IDs:** D-0358 accepted writing/feature; D-0359 technical method; E-0079 README/scripts/full prompt variants/audit/CLI trace. Runtime: engine/quest/dialogue.ts, quest/run.ts, text/ai.ts, types/{quest,text,roster}.ts, params.ts; ai/prompts/{run,recruit}.ts; web/screens/Run.tsx + styles.css, full Merc/Profile; CLI event/merc rendering. New tests: v5/test/dialogue.test.ts. Earlier target E-0077, model evidence E-0078, references E-0075. D-0357 remains proposed.
 
