@@ -1,11 +1,11 @@
 ---
 id: D-0377
 title: Consider relic loans and competitions as additional request types
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0378
 evidence: [E-0084]
 sources: []
 ---
