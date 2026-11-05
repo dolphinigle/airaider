@@ -14,7 +14,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Approved next iteration — pending the staged feature/balance work (D-0363)
 
-Prestige itself is the visible opening aspiration, motivated by an opening story/sequence and a reachable next milestone. Library helps satisfy that aspiration; a construction checklist does not replace it. Remove blanket standing-building Prestige in the staged pass, then tune initial income/research and milestone values together. The current implementation/numbers below remain unchanged at this compaction checkpoint. Exact milestone/reward ladder and presentation still need the new-feature proposal.
+Prestige itself is the visible opening aspiration, with a reachable next milestone. Opening story/sequence presentation is after v5 (D-0365). Library helps satisfy that aspiration; a construction checklist does not replace it. Remove blanket standing-building Prestige in the staged pass, then tune initial income/research and milestone values together. The current implementation/numbers below remain unchanged at this compaction checkpoint. Concrete starting milestone/reward values and achievement placement are proposed in D-0364; they remain unapproved. V5 focuses on that core reward progression, with contextual guidance also deferred.
 
 ## Where Prestige comes from
 
