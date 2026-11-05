@@ -62,7 +62,7 @@ Keep Prestige/next reward visible and reachable, tied to an improvement the play
 
 ### BT-006 — Desirable gold uses and opportunity costs across home, requests and quests
 
-**Priority:** core · **Status:** assigned to later fast balance; request details proposed D-0368; current-week core types/mixed rewards/new building accepted D-0371 · **Reported:** 2026-11-05
+**Priority:** core · **Status:** assigned to later fast balance; request details proposed D-0368; weekly core types/stars/mixed rewards/new building accepted D-0372 · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -70,7 +70,7 @@ Designer, verbatim:
 
 The player must want the reward because it buys something useful and attractive. Jointly tune income, prices, availability and desired purchases across buildings/upgrades/capacity, goods, recruits and forging; use existing systems first. D-0371 explicitly includes gold, goods and tickets as request rewards; tune their value and availability together. Avoid surplus with nothing wanted to buy, arbitrary fees as a substitute for desire, and making gold the only progression resource. Cross-check findings E-0013 C/C2, E-0014, E-0026–0028 and E-0044: higher prices/unwanted merchant stock alone did not make a sink, useful bulk buying helped, all-purpose gold created other problems.
 
-For the proposed requests, compare net reward per assigned merc-week and consumed goods, alongside forgone home output and quest contribution. D-0371 fixes optional current-week requests behind a new building, instant or one-week fulfillment, and independent good/bad events. Tune building affordability/unlock timing, offer quantities/deadlines/refresh and demand premiums together with reward sinks; do not turn every order into an automatic buy-and-resell arbitrage or require every request to be immediately fulfillable. A relevant limited request should sometimes justify moving a specialist; it should not always dominate home work or quests. Check quest-specific roster growth/tickets as well as headline gold. This is a design target, not authorization for a new sink, reward multiplier or economy sweep now. The designer's “probably stolen” comparison is a reference to the desired feeling, not verified research about that game.
+For the proposed requests, compare net reward per assigned merc-week and consumed goods, alongside forgone home output and quest contribution. D-0372 fixes optional star-tiered current-week requests behind a new building, instant or one-week fulfillment, and independent good/bad events introduced at the start of a week around week3–5, never game start. Hosting is rejected. Difficulty stars must reflect actual requirements/commitment; reward-ticket quality is a separate number. Exact onset and tier budgets are for balancing. Tune building affordability/unlock timing, offer quantities/deadlines/refresh and demand premiums together with reward sinks; do not turn every order into an automatic buy-and-resell arbitrage or require every request to be immediately fulfillable. A relevant limited request should sometimes justify moving a specialist; it should not always dominate home work or quests. Check quest-specific roster growth/tickets as well as headline gold. This is a design target, not authorization for a new sink, reward multiplier or economy sweep now. The designer's “probably stolen” comparison is a reference to the desired feeling, not verified research about that game.
 
 ## Balance-pass context
 

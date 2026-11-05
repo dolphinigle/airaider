@@ -4,9 +4,9 @@ Designer ideas recorded for later consideration. These are not approved implemen
 
 ## FT-001 — Deadline request system
 
-**Status:** optional current-week small quests, new building and core types accepted D-0371; detailed proposal D-0368 · **Reported:** 2026-11-05
+**Status:** core weekly types and difficulty stars accepted D-0372; detailed proposal D-0368 · **Reported:** 2026-11-05
 
-Goods orders, mercenary/captive services and captive buyers. Offers last this week only; some resolve instantly, others occupy one week. Mixed gold/goods/ticket rewards. Integrate beside the single big weekly quest. New building remains the unlock; Contracts Office is proposed name. E-0082 researched RimWorld; docs/reference/rimworld-quests-events.md preserves the catalogue. Hosting and skilled commissions are additional ideas for review, not accepted scope. Earlier 2–4-week proposal withdrawn. Main UI mock follows research/design review.
+Goods orders, mercenary/captive services and captive buyers. Offers last this week only; some resolve instantly, others occupy one week. Mixed gold/goods/ticket rewards. Integrate beside the single big weekly quest. New building remains the unlock; Contracts Office is proposed name. E-0082 researched RimWorld; docs/reference/rimworld-quests-events.md preserves the catalogue. Hosting is rejected (D-0372). Skilled commissions remain a possible service variant. Requests use star difficulty tiers. Earlier 2–4-week proposal withdrawn. After compaction draft the request list alone, review, then event list; main UI mock afterward.
 
 ## FT-002 — Achievement-like objectives
 
@@ -16,9 +16,9 @@ Objectives such as hiring a mercenary could supply extra direction and rewards. 
 
 ## FT-003 — Random weekly events
 
-**Status:** independent good and bad events accepted D-0371; mechanics proposed D-0368 · **Reported:** 2026-11-05
+**Status:** start-of-week good/bad events after opening, accepted D-0372; list not drafted · **Reported:** 2026-11-05
 
-Events include favorable opportunities and adverse conditions, independently of the request-unlocking building and request generation. Proposed examples include extra harvest/hunting, favorable trade, heavy rain, crop trouble and temporary Morale pressure. Show on main planning screen and forecast; frequency/effects/duration still undecided. Engine fixes mechanics; AI writes presentation.
+Events include favorable opportunities and adverse conditions, independently of the request-unlocking building and request generation. Proposed examples include extra harvest/hunting, favorable trade, heavy rain, crop trouble and temporary Morale pressure. Start at the beginning of a week around week3–5, never at game start, with Darkest Dungeon town events as the reference. Exact onset/frequency/effects remain undecided. Draft this list after the request-list review. Show conditions on main planning screen/forecast. Engine fixes mechanics; AI writes presentation.
 
 ## FT-004 — Opening story motivating Prestige
 
@@ -34,4 +34,4 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 ## Source and priority
 
-Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 reopens weekly situations and planning UI. Latest D-0371 fixes one-week optional requests, core types, mixed rewards and quest-UI integration, with separate good/bad events and new request-unlocking building retained. RimWorld research/proposal first; main UI mock afterward. D-0368 holds unreviewed details, and E-0082/reference page preserve the research. Other deferred scope unchanged; no mechanics implemented.
+Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 reopens weekly situations and planning UI. Latest D-0372 retains those rules, adds request difficulty stars, rejects hosting and delays start-of-week good/bad events until around week3–5. After compaction, draft requests first and review, then events separately, then main UI mock. D-0368 holds unreviewed details, and E-0082/reference page preserve the research. Other deferred scope unchanged; no mechanics implemented.

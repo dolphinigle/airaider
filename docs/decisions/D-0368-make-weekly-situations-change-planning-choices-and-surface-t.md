@@ -12,7 +12,7 @@ sources: []
 
 ## Context and accepted constraints
 
-D-0371 fixes goods orders, mercenary/captive services and captive buyers; optional requests last only the current week, resolving instantly or after that week; mixed rewards; integrate beside the single big weekly quest. Requests remain separate from good and bad events and unlock through a new building. Research first, propose, main UI mock afterward. The earlier 2–4-week offer durations, gold-only emphasis, positive-only events and separate/unified mock comparison are withdrawn.
+D-0372 accepts the broad request/event direction and fixes goods orders, mercenary/captive services and captive buyers; optional requests last only the current week, resolving instantly or after that week; mixed rewards; integrate beside the single big weekly quest. Requests remain separate from good and bad events and unlock through a new building. Research first, propose, main UI mock afterward. Requests must be tiered by difficulty using stars. Hosting is rejected. Events begin at the start of a week around week3–5, never game start, with Darkest Dungeon town events as the current reference. The earlier 2–4-week offer durations, gold-only emphasis, positive-only events and separate/unified mock comparison are withdrawn.
 
 E-0082 researched base/all-five-DLC RimWorld quest/event categories. The reusable reference is docs/reference/rimworld-quests-events.md. It distinguishes source facts from adaptations and flags incomplete public indexes; it does not claim an internal-ID-complete game-data audit. Relevant patterns include trade orders, pawn lending, hospitality, prison hosting, commissions and paid burdens. These are inspirations, not automatic approval to reproduce all RimWorld systems.
 
@@ -21,6 +21,8 @@ Findings cross-check: E-0002 supports roster-dependent decisions; E-0027 support
 ## Proposed building and weekly offers
 
 Contracts Office: research under War Room after Library opens research, then build with ordinary gold/wood costs. Exact timing/cost belongs to balancing. Not a starting room or a replacement for Inn/Market. On construction, open a small board immediately; no dedicated clerk at T1. Office upgrades wait for a demonstrated need rather than expanding the prototype now.
+
+Tier requests by difficulty using the existing star system. Stars describe requirements/commitment; show any ticket reward's own quality separately. Numerical tier requirements and reward budgets belong to balancing, not a new fixed table at this checkpoint.
 
 At each week's planning phase, show a small selection of requests (three as a starting sketch) beside the big quest. Every card says Instant or 1 week, shows exact inputs/eligibility and one engine-dealt reward bundle, and expires when that week resolves. Unchosen cards disappear without penalty. Full completion only; no deposits, persistent reputation or partial-delivery bookkeeping. One-week services settle before expiry. Completed requests cannot be repeated for extra payment; board does not reroll on moving/assigning a merc.
 
@@ -38,9 +40,9 @@ Offers can require useful skills, traits, quality or goods available at current 
 
 These examples are design illustrations, not added prompt demonstrations. Normal paid services use explicit qualification and predictable completion in the first version. A dangerous combat/escort service would need explicit risk rules and must not silently become a second big quest.
 
-## Research-inspired additions to consider
+## Research-inspired ideas and rejected scope
 
-**Recommendation for the first additional distinct type: one-week hosting.** A visitor consumes an empty Dormitory room and specified food/service capacity, or a client's prisoner consumes an empty cell. Host for this week and return them for payment. This makes spare capacity useful; no merc is automatically added to the permanent roster. Building/spare-capacity eligibility must be explicit. Host/prisoner care need not entail a new raid, betrayal or guest-AI simulation in v5. Visitor hosts are adults.
+**Hosting rejected by the designer (D-0372).** Do not add guest lodging, paid prisoner accommodation, spare-bed/cell rental or a guest-care loop. It remains in the RimWorld reference as outside-game material only.
 
 **Skilled commission is a service variant:** assign a suitable craft/lore/medical specialist, optionally supply stated inputs, and get the quoted reward at week end. It competes with the normal Job without adding a new production minigame. Ship as a small variant if the designer likes it, rather than a fourth independent engine.
 
@@ -58,7 +60,7 @@ Balancer jointly tunes reward source budgets, Office timing, offer frequency/req
 
 ## Independent events — both good and bad
 
-A condition is shown before planning and lasts the current week. It changes a relevant activity, stock requirement, trade or need so the player can respond with assignments, purchases, stored supplies or the quest decision. No request-building requirement and no automatic connection to request generation; a condition can incidentally help/hinder a posted offer without changing its listed payout.
+Introduce events around week3–5, never from game start; exact first eligible week is for balancing. A condition is shown at the start of the week before planning and lasts the current week, following the designer's Darkest Dungeon town-event framing. DD-specific research has not been performed yet; do not claim the example conditions below are verified DD mechanics. It changes a relevant activity, stock requirement, trade or need so the player can respond with assignments, purchases, stored supplies or the quest decision. No request-building requirement and no automatic connection to request generation; a condition can incidentally help/hinder a posted offer without changing its listed payout.
 
 | Example condition | Direction | Decision created |
 |---|---|---|
@@ -77,8 +79,8 @@ Engine determines request family, terms, inputs, eligibility, deadline, rewards 
 
 ## UI next, not this turn
 
-Research/proposal first. After designer read, mock the main assignment workspace with large base-job portraits, quest squad slots, smaller request cards with Instant/1 week and service slots, independent event banner, and integrated forecast. Keep full detailed Stock/Jobs/Merc screens. Show gold/goods/ticket rewards together with costs/absence consequences. Actual CLI parity is required when gameplay ships. Do not implement a live generator merely to make the mock.
+D-0372 fixes the next sequence: checkpoint/compact, request list only, designer read, event list separately, then main UI mock. After content/design review, mock the main assignment workspace with large base-job portraits, quest squad slots, smaller request cards with Instant/1 week and service slots, independent event banner, and integrated forecast. Keep full detailed Stock/Jobs/Merc screens. Show gold/goods/ticket rewards together with costs/absence consequences. Actual CLI parity is required when gameplay ships. Do not implement a live generator merely to make the mock.
 
 ## Status
 
-Proposal only. Accepted constraints in D-0371 do not approve all additional types or exact rules. E-0082 documents outside research; no game code, mock, prices, tests, simulations or AI calls changed/run. Next is designer review, then main UI mock, agreed feature work including ladder, fast balance and designer playtest.
+Proposal only. Accepted direction/corrections are in D-0372; additional service variants and exact rules remain draft. E-0082 documents outside research; no game code, mock, prices, tests, simulations or AI calls changed/run. Next is compaction, then draft requests only and stop for review; draft events in the next loop, then main UI mock, agreed feature work including ladder, fast balance and designer playtest.

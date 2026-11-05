@@ -127,7 +127,7 @@ This section is our design interpretation, not claims about RimWorld mechanics o
 | Downed refugee / rescue | Medical service using an available healer | Specialist time and medicine |
 | Threatened joiner / distress site | Rescue premise for the big weekly quest | Squad and quest opportunity |
 
-First recommendation is the designer's three families: goods orders, mercenary/captive services and captive buyers. Medical help, performance, labor and skilled commissions can vary service requirements without adding whole new systems. Hosting is the strongest next distinct family because it makes empty capacity valuable. Paid burdens and betrayal remain later options rather than automatic v5 scope.
+Airaider ruling after this research (D-0372): core families are goods orders, mercenary/captive services and captive buyers, with difficulty stars. Medical help, performance, labor and skilled commissions are potential service variants. **Designer rejected hosting**, including paid prisoner accommodation; the hosting rows above document RimWorld, not airaider scope. Paid burdens and betrayal remain reference ideas. Events are now framed around Darkest Dungeon town events; that game has not been researched in this record.
 
 For events, propose a mixture of positive and negative one-week conditions disclosed before commitment. Production booms, migrating game and merchant opportunities invite reassignment; heavy rain, crop trouble and temporary service shortages make another activity preferable or create a need to buy supplies. Each should have an understandable effect and a useful possible response; avoid pure unanswerable taxes. Some quiet weeks are legitimate.
 

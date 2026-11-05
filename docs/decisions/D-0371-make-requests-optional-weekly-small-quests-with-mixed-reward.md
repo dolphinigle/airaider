@@ -1,11 +1,11 @@
 ---
 id: D-0371
 title: Make requests optional weekly small quests with mixed rewards and research positive and negative events
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0370]
-superseded-by:
+superseded-by: D-0372
 evidence: []
 sources: []
 ---

@@ -3,9 +3,9 @@ The 38 buildings and their cards, the 71 goods, work points and production, and 
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Prestige and research: [prestige.md](prestige.md). Mercs, captives, relics and the Morale level gate: [mercs.md](mercs.md). Quests, tickets and the Market's wares: [quests.md](quests.md). Screens and AI: [ui-ai.md](ui-ai.md).
 
-## Approved next addition — request-unlocking building (D-0371)
+## Approved next addition — request-unlocking building (D-0372)
 
-A new building will unlock optional requests lasting the current week: goods orders, mercenary/captive services and captive buyers, with instant or one-week fulfillment and gold/goods/ticket rewards. The current D-0368 proposal calls it Contracts Office; research placement, costs, staffing and exact mechanics await review. This is an approved direction, not a shipped 39th building or an update to the current ledger yet. Good and bad events independently affect weekly activities and do not depend on that building. The main assignment UI/forecast should make home, quest and service commitments easy to compare.
+A new building will unlock optional star-tiered requests lasting the current week: goods orders, mercenary/captive services and captive buyers, with instant or one-week fulfillment and gold/goods/ticket rewards. The current D-0368 proposal calls it Contracts Office; research placement, costs, staffing and exact mechanics await review. This is an approved direction, not a shipped 39th building or an update to the current ledger yet. Hosting is rejected. Good and bad events independently affect weekly activities, begin at the start of a week around week3–5 (never at game start), and do not depend on that building. The main assignment UI/forecast should make home, quest and service commitments easy to compare.
 
 ## The data
 
