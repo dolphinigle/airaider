@@ -18,31 +18,30 @@ Designer correction, verbatim:
 
 > for (1) youll have to propose the progression / rewards. also for (1) the question is if we want to also fold achievement to it or separate later. (2): this is for after v5. (3) meh, after v5. in v5 the core conceptis to get the core geampley loop first not these detailing.
 
-Cross-check findings: E-0028 supports earned Prestige as a near-term goal; milestone rewards should feed roster/base/quest choices. Earlier proposals used 5 only as an illustration. Current T1 staffed Prestige output is tier10 + work (20 × output / max slots), so 20 is a proposed first earned-source target after free standing-building Prestige is removed. This is a code-informed draft, not a simulated balance result.
+Cross-check findings: E-0028 supports earned Prestige as a near-term goal; rewards should feed roster/base/quest choices. D-0366 records the designer's corrections: first reward around week 2–3, frequent granular rewards, gold/wood between tickets, first ticket 3★, captives instead of material tickets. The earlier 20-first ladder is withdrawn. Current inflated Library output is not evidence for keeping that ladder.
 
 ## Proposed v5 feature — one Prestige reward track
 
 Persistent top strip shows current held Prestige, the next milestone and its reward, from week one even before Library. One-time rewards are granted through existing ticket/stock mechanics on an actual weekly recount. The next target then appears. Reaching a prior peak again does not reissue its reward; falling Prestige does not remove earned rewards. Research still reserves held Prestige normally. Keep save-compatible milestone state and GUI/CLI parity.
 
-Proposed starting ladder, each row granting one ticket:
+Revised proposed opening ladder:
 
 | First reach held Prestige | Reward |
 |---:|---|
-| 20 | 3★ recruit |
-| 40 | 2★ material |
-| 75 | 3★ relic |
-| 120 | 3½★ recruit |
-| 200 | 3★ material |
-| 300 | 3½★ relic |
-| 450 | 4★ recruit |
-| 650 | 4★ material |
-| 900 | 4★ relic |
-| 1,250 | 4½★ recruit |
-| 1,700 | 5★ recruit |
+| 5 | 3★ recruit ticket |
+| 8 | 20 gold |
+| 12 | 2 wood |
+| 16 | 30 gold |
+| 20 | 2★ captive ticket |
+| 28 | 3 wood |
+| 36 | 50 gold |
+| 45 | 3½★ recruit ticket |
+| 60 | 5 wood |
+| 75 | 3★ captive ticket |
 
-Recruit milestones expand/improve the roster; material/relic milestones strengthen equipment and the base, supporting further Prestige. The first target asks for an operating Prestige source rather than granting a reward for the starting rooms. Item-ticket level should stay relevant to current quest progression using the existing reward-level rules; recruits still level through the normal game.
+Target first ticket around week 2–3, second ticket around week 5–6, with smaller stock rewards between. This interprets the original timing request as major-ticket cadence after the request for greater granularity; the designer still reviews that interpretation. Gold/wood rewards help with the next wage/build decision, while tickets punctuate the track. Material tickets are removed from this proposal; their existing quest drops are unchanged. Further campaign rows should follow the same mixed pattern, with amounts set after checking the opening; this table does not claim to settle the entire 240-week campaign.
 
-These are concrete proposed starting values/rewards. After approval, the fast balance pass checks income/progression against them and reports any needed adjustments. Avoid an opening source skipping the intended early progression; do not add an arbitrary one-reward-per-week rule if several thresholds are legitimately reached.
+These are proposed starting values, not simulated results or accepted quantities. Prestige remains a held level, not cumulative weekly earnings. The fast balance pass must check actual held-Prestige growth and source jumps, so opening output does not immediately sweep the early ladder. Tune sources and thresholds together; do not invent time gates or a one-reward-per-week rule. First reward must remain the 3★ recruit ticket. Recruits still level normally; captive tickets use the existing ticket pipeline.
 
 ## Achievement recommendation — separate after v5
 

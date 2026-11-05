@@ -18,7 +18,7 @@ Latest designer connection, verbatim (2026-11-05):
 
 > (4) earlier stuff about all buildings having prestige is conflicting with the carrot stuff. i think you want the player to feel they have immediate goal to achieve and they should achieve it soon ish, the prestige one.
 
-Tie the proposed source retune to the visible earned-Prestige milestone in [D-0362](decisions/D-0362-give-the-opening-an-earned-prestige-milestone-and-earlier-me.md); a starting baseline must not auto-complete the first goal.
+Tie source retuning to the revised D-0364 proposal and accepted D-0366 constraints: first 3★ recruit ticket around week 2–3; frequent smaller gold/wood rewards; captive tickets instead of materials. Week5–6 for the next major ticket is the current proposed interpretation. These are timing targets, not measured results. A starting baseline must not auto-complete the first goal, and one oversized staffed output jump must not sweep the granular opening ladder. Prestige is held, not accumulated.
 
 ### BT-002 — Morale progression should matter earlier
 

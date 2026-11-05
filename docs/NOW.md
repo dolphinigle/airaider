@@ -8,11 +8,11 @@
 
 **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current (2026-11-05): v5 scope narrowed to Prestige ladder; concrete rewards await review
+## Current (2026-11-05): granular Prestige reward proposal awaits review
 
-**Latest ruling:** [D-0365](decisions/D-0365-defer-the-opening-story-and-contextual-guidance-until-after-.md). Designer says opening story (old feature2) and contextual hints (old feature3) are **after v5**. V5 is about getting the core gameplay loop right. Do not implement those details. Prestige remains the visible aspiration; needs-driven improvement remains a design principle without adding guidance UI.
+**Latest rulings:** D-0366 accepts first 3★ recruit ticket around week 2–3, frequent rewards, gold/wood among them, and captive tickets in place of material tickets. D-0365 defers opening story and contextual hints until after v5. V5 is about the core gameplay loop; Prestige is the visible aspiration.
 
-**Unreviewed proposal first:** updated [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md) now proposes only the Prestige reward track and a concrete ladder. First reach held Prestige20→3★ recruit;40→2★ material;75→3★ relic;120→3½★ recruit;200→3★ material;300→3½★ relic;450→4★ recruit;650→4★ material;900→4★ relic;1250→4½★ recruit;1700→5★ recruit. One ticket each, one-time on actual weekly recount, next target visible; no duplicate reward from recrossing a peak. Values are proposed, not tested or approved.20 starts around an operating T1 Prestige source after the already agreed free-building source removal;5 was only an earlier illustration.
+**Unreviewed proposal first:** D-0364's old 20-first/material ladder is withdrawn. Revised opening: 5→3★ recruit ticket; 8→20 gold; 12→2 wood; 16→30 gold; 20→2★ captive ticket; 28→3 wood; 36→50 gold; 45→3½★ recruit ticket; 60→5 wood; 75→3★ captive ticket. All numerical values remain proposed. Interpret week5–6 as the next major ticket, with small rewards in between; this interpretation also awaits review. Target timings are not measured outcomes. Held Prestige is not cumulative; fast balance must prevent current oversized source jumps from sweeping the ladder. No artificial time/reward gates proposed.
 
 **Achievement question is open:** designer explicitly asks whether to fold achievements into this or separate later. Recommendation in D-0364 is one Prestige track for v5, with general hire/build/checklist achievements after v5. Do not treat this recommendation as designer approval. Story/hints are definitely deferred by D-0365; achievement integration still awaits the designer's read.
 
@@ -26,7 +26,7 @@
 
 **Current code facts:** Morale requirements Lv2=0, Lv3/4=1, Lv5=1.5, Lv6=2, Lv7=3, Lv8=4, Lv9=5, Lv10=8. Gate exists at Lv3 but is weak. Three starting rooms give9 held Prestige; Library construction raises passive baseline to12 before staffed output; staffed T1 Prestige building has10 tier plus work/bonus. Displayed98% can mean all24 initial local fight simulations won via smoothing. These are code reads, not new calibrated outcomes. No gameplay params changed yet.
 
-**Resume files:** D-0364 (narrowed ladder draft); D-0365 (after-v5 scope); D-0363 (accepted direction); balancer-todo.md; future-todo.md. Later engine files: params.ts, base/week.ts, fight/index.ts; GUI Run.tsx/styles.css and top bar; design/{prestige,loop,balance}.md. Current changes are records/proposal/scope only; no agent servers or AI processes running, designer5175/3212 untouched. Shipped code remains fdc10318 (two personal speech examples), a6d6a496 (speech feature), 51fa0132 (voice sample input). The compaction checkpoint was76c0c5e4; current proposal follows it.
+**Resume files:** D-0364 (revised granular ladder draft); D-0366 (accepted cadence/reward constraints); D-0365 (after-v5 scope); D-0363 (accepted direction); balancer-todo.md; future-todo.md. Later engine files: params.ts, base/week.ts, fight/index.ts; GUI Run.tsx/styles.css and top bar; design/{prestige,loop,balance}.md. Current changes are records/proposal/scope only; no agent servers or AI processes running, designer5175/3212 untouched. Shipped code remains fdc10318 (two personal speech examples), a6d6a496 (speech feature), 51fa0132 (voice sample input). The compaction checkpoint was76c0c5e4; current proposal follows it.
 
 ## Shipped: sparse merc speech and voice profiles
 
