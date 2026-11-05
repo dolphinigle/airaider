@@ -1,11 +1,11 @@
 ---
 id: D-0386
 title: Refine skill based progression trainer workpoints and costly acquisition leanings
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0384]
-superseded-by:
+superseded-by: D-0388
 evidence: [E-0012, E-0027, E-0028, E-0030, E-0085]
 sources: []
 ---

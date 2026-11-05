@@ -1,11 +1,11 @@
 ---
 id: D-0385
 title: Make prisoners sale-only and preparation trainer-limited while preserving innate randomness
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0383]
-superseded-by:
+superseded-by: D-0387
 evidence: []
 sources: []
 ---

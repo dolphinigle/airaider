@@ -391,6 +391,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | superseded → D-0384 | designer | 2026-11-05 |
 | [D-0383](D-0383-separate-prisoner-and-workforce-contracts-and-centralize-tra.md) | Separate prisoner and workforce contracts and centralize training and acquisition preferences | superseded → D-0385 | designer | 2026-11-05 |
 | [D-0384](D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md) | Plan prisoner orders workforce loans and a unified weekly training menu | superseded → D-0386 | designer | 2026-11-05 |
-| [D-0385](D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md) | Make prisoners sale-only and preparation trainer-limited while preserving innate randomness | accepted | designer | 2026-11-05 |
-| [D-0386](D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) | Refine skill based progression trainer workpoints and costly acquisition leanings | proposed | designer | 2026-11-05 |
+| [D-0385](D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md) | Make prisoners sale-only and preparation trainer-limited while preserving innate randomness | superseded → D-0387 | designer | 2026-11-05 |
+| [D-0386](D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) | Refine skill based progression trainer workpoints and costly acquisition leanings | superseded → D-0388 | designer | 2026-11-05 |
+| [D-0387](D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md) | Keep real level EXP for mercs and thralls and require Docile for prisoner training | accepted | designer | 2026-11-06 |
+| [D-0388](D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) | Refine support limited HP levels independent skills and Docile prisoner preparation | proposed | designer | 2026-11-06 |
 <!-- index:end -->

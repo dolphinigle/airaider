@@ -1,31 +1,33 @@
-# Training and skill progression
+# Training, real levels and skill progression
 
-Accepted refinement direction [D-0385](../decisions/D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md). **Not implemented.** Current full refinement [D-0386](../decisions/D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) proposes the remaining semantics/numbers and replacements for unit-level dependencies. Current shipped rules still have character level/XP and generic Trainee slots.
+Accepted refinement [D-0387](../decisions/D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md). **Not implemented.** Current full plan [D-0388](../decisions/D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) replaces the earlier unit-level-removal/general-course draft. Current game has actor level/XP and generic trainee slots, but not the new roles/trainer pairs/effective-HP model.
 
-## Progression principles
+## Real and effective unit level
 
-Skills are the development track: trained level, own XP and innate star talent. Direction is to remove unit level/character XP/manual character-level-up action. Existing attributes and innate traits remain. Item/quest levels are separate data, not automatically removed.
+Mercenaries and Thralls retain real unit level and character EXP. Prisoners have no character progression track. Morale supports merc effective level, Terror supports thrall effective level; HP reads **effective level**, wages for wage-paying roles read **real level**. Falling support does not erase real level/EXP. Low support therefore lowers HP without reducing the earned-level wage.
 
-Talent stars steeply soft-cap learning; effort past the soft cap becomes dramatically more expensive. Morale supports merc skill ceilings; Terror supports thrall skill ceilings. **Prisoner Terror gating is unresolved:** D-0386 recommends no Terror cap initially so sale candidates can develop, bounded by talent and actual preparation capacity. No exact new support/XP curve accepted yet. Learned XP is retained on support loss; usable trained skill can be suppressed, not deleted.
+D-0388 proposes effective level = min(real, supported ceiling), using the existing HP curve plus CON modifiers. Retain current support-gated real level-up/EXP banking as the starting recommendation. These exact gate/cap/HP-refresh semantics require plan review; no new numerical curve accepted here. At normal weekly recovery HP must reflect the final support state.
 
-HP, wages, squad unlocks, injury treatment and quest scaling currently depend on unit level. Their proposed replacements are in D-0386; old formulas are not validation of skills-only balance. No highest-work-skill hidden character-level proxy.
+## Independent skill progress
 
-## Trainer-linked students
+Skills keep trained level, own XP and innate star talent. Talent soft caps make further training dramatically harder. Morale/Terror support merc/thrall skills; prisoners have **no Terror skill ceiling** in this version. D-0388 interprets the latest feedback as leaving skills independent of real/effective unit-level ceilings; learned qualifications use actual trained skill, not gear or a fake character level. Lost support suppresses usable skill but retains learned progress.
 
-One unified Training menu. Each trainer's output uses the standard WP system and determines amount trained. A new trainer slot brings associated student capacity; each staffed trainer teaches **one student, upgraded to two**. No active teacher means no usable student capacity. Prisoners are students/preparation candidates, not teaching workers; merc/thrall teachers follow facility eligibility. Exact teacher limits/XP conversion/course WP/fees/upgrade costs are tunable.
+Merc/thrall work/quest/training supplies character EXP and relevant skill XP as applicable. Prisoner training grants skill XP only. Item/quest levels remain separate. Earlier removal of character EXP, body-only HP and skill-priced wages is withdrawn, not a pending alternative.
 
-D-0386 recommends per-student output from the teacher's WP, so unlocking student two expands throughput rather than merely splitting one fixed pool. Skill drill gives XP to one known skill; preparation courses and induction accumulate required WP. Character XP is not a second reward under the new direction. No person simultaneously teaches/studies/works/quests/takes a loan in different activities.
+## Trainer-linked WP students
 
-Buildings provide trainers/capacity; the menu plans their use. Training Ground serves merc teaching, Training Pit captive-role teaching, preparation facilities handle special courses/induction in the current proposal. Exact program/facility mapping, continuation/stop rules and UI remain to review.
+One unified Training menu. Teacher output uses standard WP; one staffed trainer supports **one student, upgraded to two**. A new trainer slot brings associated student capacity; an unstaffed/away coach gives no active teaching. Teachers are working actors as the facility permits, never prisoners. No self/cyclic or simultaneous teacher/student/work/quest/loan activities.
 
-## Innate RNG is preserved
+Recommended per-student output derives from teacher WP, expanding throughput with student two. Selected known-skill lesson converts WP to skill XP with talent penalty; working-role students also receive tuned character EXP, prisoners do not. Induction uses required WP. No general special-quality crafting course remains. Exact teaching rates, slots, fees/upgrade prices and facility mapping remain D-0388 proposal/balance details.
 
-Training does not add/remove ordinary innate body/personality traits, reroll talent stars or manufacture a missing rolled skill set. Special trainable qualities belong to a separate authored category. **Muscular** (trainable) versus **Strong** (innate) is the proposed distinction; they do not substitute in order requirements. Exact tag catalogue and any statistical effects are not accepted merely from these examples.
+## Docile gate and innate RNG
 
-Prisoner preparation tags such as Docile satisfy relevant buyer demand, rather than silently rewriting Persona/Bio or duplicating innate bonuses. Courses apply once, accumulate WP, and do not create a repeatable stack/sale-value loop.
+**Only Docile prisoners may receive skill training.** Normal merc/thrall training has no Docile prerequisite. D-0388 recommends Docile be a rolled prisoner-specific disposition, not a trainable personality/body trait; its origin/rarity awaits review. It is an eligibility flag, not a general worker/combat bonus. No course grants it in that proposed model.
 
-## Role flow and constraints
+Muscular and the broad trainable-body/special-quality system are removed from v5. Training improves existing skills; it cannot add ordinary innate personality/body traits, upgrade talent stars or create a replacement skill set. A Strong + Smithing10 order still requires the right innate candidate, plus Docile if it needs preparation while remaining a prisoner.
 
-Prisoners are prepared for permanent sale or inducted into the workforce; no prisoner loans/competitions/home work. Thralls use individual cells and can work/train/take thrall contracts. Mercs can quest/work/train/take merc contracts. Training competes for real weekly time/capacity and normal support; cheap shared holding does not train everyone at once.
+## Role flow
 
-Detailed request/learner goals and actual results appear in the shared engine forecast/report, with required flavor batched in the existing end-of-week AI call. Engine owns every WP/XP/trait/result decision. Planned implementation includes CLI and GUI, current-save migration and fast balance after review; no game/prompt/model changes performed for this spec record.
+Prisoners: sale as-is, Docile skill training then sale, or workforce induction; no loans/competitions/home production. D-0388 proposes induction may process either disposition, adding real unit level1/EXP0 while retaining learned skills; current saved workers retain their existing real level/EXP. Thralls remain cell-limited and Terror-supported, with no free return into prisoner buyer eligibility. Exact induction/capacity details remain for review.
+
+Shared engine forecast/report exposes support, costs, teaching availability, blocked goals and real/effective level differences. Actual result flavor joins the existing weekly AI batch; AI does not grant traits/XP or judge mechanics. No gameplay/prompt/model/test changes in this planning record.
