@@ -1,11 +1,11 @@
 ---
 id: D-0374
 title: Scale person request difficulty with minimum skill stars and combined qualifications
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0383
 evidence: []
 sources: []
 ---

@@ -5,7 +5,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Approved next request system (D-0379)
 
-[Weekly requests](requests.md) is the canonical selected catalogue: goods orders, mercenary hire, captive hire, captive buyers, relic buyers and gear-material forging commissions. Hire includes fixed-pay and performance-dependent competition variants; relic buyers include fixed and quality/match-based variable prices. Harder person qualifications combine skill/trait requirements; talent-star gates are now reopened toward trainable level goals in D-0382. Requests sit beside the single big adventure; faction ties wait until after v5. Hosting, relic loans, sponsored expeditions and paid burdens are rejected. Design selected, no request implementation yet. Current operating proposal D-0382 replaces D-0380 around actionable acquisition/preparation goals, held-captive requests, and ordinary commission forge outcomes. Offer expiry and trained-level rules are reopened. Request result flavor must be part of the existing end-of-week batch (D-0381). New targeting, training/pool operation and finished-gear handling await review.
+[Weekly requests](requests.md) is the canonical selected catalogue: goods orders, mercenary hire, captive hire, captive buyers, relic buyers and gear-material forging commissions. Hire includes fixed-pay and performance-dependent competition variants; relic buyers include fixed and quality/match-based variable prices. Harder person qualifications combine skill/trait requirements; D-0383 replaces default talent-star gates with trainable skill-level goals. Requests sit beside the single big adventure; faction ties wait until after v5. Hosting, relic loans, sponsored expeditions and paid burdens are rejected. Design selected, no request implementation yet. Current operating proposal D-0384 replaces D-0380 around actionable acquisition/preparation goals, separate held/workforce loans, a unified Training planner, persistent reward checklist and ordinary commission forge outcomes. Preparation deadlines remain proposed; trained skill-level goals are accepted direction D-0383. Request result flavor must be part of the existing end-of-week batch (D-0383). New targeting, training/pool operation and detailed finished-gear UI await review.
 
 ## The board
 
@@ -47,7 +47,7 @@ The card shows, before the pick (D-0305, D-0310):
   - **Targeting applies only to next week's board** (D-0305).
   - **It is a guarantee:** one quest on next week's board carries the wanted drop, inside that quest's budget. The targeted drop is rolled first and its value comes out of the budget (shrunk to fit). The quest it lands on is one of the three at random (D-0305; NOW build notes).
   - **Ticked kinds only tilt the other drops;** they pick the kind, never the exact item or its roll (D-0289, D-0305).
-- **Current targeting has no person gender/trait/skill filter.** D-0382 proposes extending acquisition targeting so a player can pursue a request candidate; that capability is not implemented.
+- **Current targeting has no person gender/trait/skill filter.** D-0384 proposes extending acquisition targeting so a player can pursue a request candidate; that capability is not implemented.
 
 ## A run
 

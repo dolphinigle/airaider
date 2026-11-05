@@ -1,11 +1,11 @@
 ---
 id: D-0381
 title: Use normal commission forging and batch request results and prepare held captives for orders
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0383
 evidence: []
 sources: []
 ---

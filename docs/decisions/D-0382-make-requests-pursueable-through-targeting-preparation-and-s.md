@@ -1,11 +1,11 @@
 ---
 id: D-0382
 title: Make requests pursueable through targeting preparation and separate captive pools
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0380]
-superseded-by:
+superseded-by: D-0384
 evidence: [E-0002, E-0027, E-0028, E-0030, E-0083, E-0084]
 sources: []
 ---

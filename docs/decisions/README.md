@@ -380,13 +380,15 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0371](D-0371-make-requests-optional-weekly-small-quests-with-mixed-reward.md) | Make requests optional weekly small quests with mixed rewards and research positive and negative events | superseded → D-0372 | designer | 2026-11-05 |
 | [D-0372](D-0372-tier-weekly-requests-by-stars-reject-hosting-and-introduce-e.md) | Tier weekly requests by stars, reject hosting and introduce events after the opening weeks | accepted | designer | 2026-11-05 |
 | [D-0373](D-0373-draft-the-weekly-request-catalogue-across-goods-services-and.md) | Draft the weekly request catalogue across goods services and captive buyers | proposed | designer | 2026-11-05 |
-| [D-0374](D-0374-scale-person-request-difficulty-with-minimum-skill-stars-and.md) | Scale person request difficulty with minimum skill stars and combined qualifications | accepted | designer | 2026-11-05 |
+| [D-0374](D-0374-scale-person-request-difficulty-with-minimum-skill-stars-and.md) | Scale person request difficulty with minimum skill stars and combined qualifications | superseded → D-0383 | designer | 2026-11-05 |
 | [D-0375](D-0375-discuss-high-level-request-types-before-expanding-individual.md) | Discuss high level request types before expanding individual templates | superseded → D-0379 | designer | 2026-11-05 |
 | [D-0376](D-0376-add-relic-buyers-and-gear-material-commissions-and-defer-fac.md) | Add relic buyers and gear material commissions and defer factions beyond v5 | accepted | designer | 2026-11-05 |
 | [D-0377](D-0377-consider-relic-loans-and-competitions-as-additional-request-.md) | Consider relic loans and competitions as additional request types | superseded → D-0378 | designer | 2026-11-05 |
 | [D-0378](D-0378-make-competitions-a-personnel-hire-variant-and-add-variable-.md) | Make competitions a personnel hire variant and add variable relic buyer payments | accepted | designer | 2026-11-05 |
 | [D-0379](D-0379-save-the-six-weekly-request-types-and-their-accepted-variant.md) | Save the six weekly request types and their accepted variants | accepted | designer | 2026-11-05 |
 | [D-0380](D-0380-plan-weekly-requests-as-engine-led-opportunities-priced-agai.md) | Plan weekly requests as engine led opportunities priced against their real costs | superseded → D-0382 | designer | 2026-11-05 |
-| [D-0381](D-0381-use-normal-commission-forging-and-batch-request-results-and-.md) | Use normal commission forging and batch request results and prepare held captives for orders | accepted | designer | 2026-11-05 |
-| [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | proposed | designer | 2026-11-05 |
+| [D-0381](D-0381-use-normal-commission-forging-and-batch-request-results-and-.md) | Use normal commission forging and batch request results and prepare held captives for orders | superseded → D-0383 | designer | 2026-11-05 |
+| [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | superseded → D-0384 | designer | 2026-11-05 |
+| [D-0383](D-0383-separate-prisoner-and-workforce-contracts-and-centralize-tra.md) | Separate prisoner and workforce contracts and centralize training and acquisition preferences | accepted | designer | 2026-11-05 |
+| [D-0384](D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md) | Plan prisoner orders workforce loans and a unified weekly training menu | proposed | designer | 2026-11-05 |
 <!-- index:end -->
