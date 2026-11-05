@@ -25,6 +25,10 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Desktop Steam sizing (D-0355):** the content area uses up to 1600px. Quest sprites scale about 200–300px on a 420–560px stage; report work poses occupy 256×192px, pose previews are 96px tall, and reveal/victory art gets larger panels. Narrow screens use fitting fallbacks. Original assets and splash crops stay intact.
 - **Icons** are v4's emoji for skills, traits and goods (D-0320).
 
+### Approved UI direction, mock before implementation (D-0369)
+
+The primary weekly workspace should make merc assignment across base jobs and the quest easy through dragging, with forecast integrated into that screen. It is the main planning UI, not an auxiliary summary. Weekly situations remain engine-led and AI-written. First propose, then compare UI mocks of separate request board plus event versus a unified event that can include requests. D-0368 holds the unreviewed layout and gameplay proposal; neither event structure nor a new screen flow has shipped. Current screens below describe the existing implementation.
+
 ### The weekly path
 
 **Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320).

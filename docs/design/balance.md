@@ -17,6 +17,10 @@ Every number here is a starting sketch for `v5/src/engine/params.ts`; tests move
 10. Trust the RNG: recruits are never boosted; the junk rate rises by itself.
 11. Pen and paper first, then code. 12. One data file; numbers settle only after tests.
 
+## Current playtest priority (D-0369)
+
+Balancing must give the player a clear desirable next goal and rewards they want because useful purchases are within reach. Tune gold income and wanted uses together; do not substitute higher fees for worthwhile purchases. Compare home jobs, prospective requests and quests by net value and opportunity cost, including roster growth and consumed goods. Prestige remains the visible aspiration; exact milestone spacing and small rewards are balancer-owned (D-0367). Request mechanics/reward roles are still proposed in D-0368. The focused handoff is BT-005/006 in [balancer-todo.md](../balancer-todo.md); no economic values have changed.
+
 ## 2. Progress metrics (what the bench computes)
 
 **Events, logged per week by the engine:**

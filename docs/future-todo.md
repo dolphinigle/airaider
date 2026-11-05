@@ -4,7 +4,7 @@ Designer ideas recorded for later consideration. These are not approved implemen
 
 ## FT-001 — Weekly request board
 
-**Status:** deferred idea · **Reported:** 2026-11-05
+**Status:** active conceptual comparison requested in D-0369; implementation not yet approved · **Reported:** 2026-11-05
 
 Give the week specific demands beyond its normal quest board: someone hires a merc with Performance for a birthday party, or wants to hire/buy a captive with particular traits. Let different roster skills and traits become useful. Prices, duration, availability and reward rules are undecided.
 
@@ -34,4 +34,4 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 ## Source and priority
 
-Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 now explicitly reopens weekly situations and supporting planning UI for discussion before coding the milestone slice. D-0368 is an unreviewed small proposal that overlaps requests; it does not authorize the full request-board system. Other deferred scope remains unchanged. No event rolls, request generation or achievement rewards have been implemented.
+Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 reopens weekly situations and supporting planning UI. D-0369 explicitly requests comparing a separate request board plus weekly event against a unified event that can contain requests, using a main drag-and-drop assignment UI with forecast. D-0368 is the mutable unreviewed proposal; propose first, then UI mocks, before gameplay implementation. Other deferred scope remains unchanged. No event rolls, request generation or achievement rewards have been implemented.

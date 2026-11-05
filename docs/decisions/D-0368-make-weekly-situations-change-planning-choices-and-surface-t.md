@@ -1,6 +1,6 @@
 ---
 id: D-0368
-title: Make weekly situations change planning choices and surface them on the planning screen
+title: Main weekly assignment UI and separate versus unified event/request proposals
 status: proposed
 date: 2026-11-05
 decided-by: designer
@@ -12,32 +12,48 @@ sources: []
 
 ## Context
 
-D-0367 asks to discuss weekly decisions and supporting UI before coding the already authorized Prestige ladder. Current Board.tsx presents quests and squad first, then confirms into Base; the weekly situation should inform both quest and home choices before commitment.
+D-0367 asks for weekly decisions/UI discussion before implementing the authorized Prestige ladder. D-0369 requires engine-led AI-written situations and a main drag-and-drop assignment screen with forecast; propose first, then compare two UI mocks. Current Board.tsx confirms a quest squad before entering Base, separating the choices we want the player to weigh together.
 
-Findings cross-check: E-0002 supports choice before rolls and options that depend on the roster; E-0027's relic sell/Comfort/Prestige alternatives support trading between different needs. E-0001/E-0002 warn that unshaped resolution is flat. These are prior findings, not new experiments or proof this proposal will be fun.
+Findings cross-check: E-0002 supports choice before rolls and roster-dependent event options; E-0027's relic uses demonstrate tradeoffs. E-0028 links useful gold to buying bulk goods; E-0026/E-0027 show gold piling without wanted purchases. E-0013 C/C2 and E-0014 warn that raising recovery prices or offering unwanted merchant stock does not create desire. E-0044 warns against making gold buy everything. These are prior findings, not new research or results for this proposal.
 
-## Proposal
+## Shared engine and AI split
 
-Start small: one weekly situation, known before the player commits their squad. Some weeks offer a request with two or three responses; others change the value of existing home assignments. Situations should make a different plan attractive, with visible costs/benefits, rather than act as automatic gifts or obligatory popups. Declining a request is valid. Select situations relevant to the current base/roster. Reuse skills, stock, jobs and weekly rewards; engine-owned authored content works with AI off. Exact rates and numbers belong to balancing.
+Engine selects situation templates/deals appropriate to progression and fixes duration, eligible skills/traits, assignments, costs, effects, reward budgets and any odds. AI writes the title, setup and response/request flavor from those dealt facts. Mechanical labels/numbers remain engine-rendered. Use the established fallback and validation behavior with AI off. One generation per situation artifact; no rewrite or judge calls. No prompt designed or model called in this proposal. The earlier suggestion of a fully authored prose pool is withdrawn: author mechanical templates; AI writes the presentation.
 
-Three concrete shapes for the designer's read:
+## Shared primary UI
 
-| Situation | Decision |
-|---|---|
-| Town festival | Lend a merc with Performance for gold, lend one with Leadership for temporary Prestige, or keep everyone available. A loaned merc is away from home work and the quest for that week. |
-| Timber order | Deliver wood for a quoted gold payment, or keep it for construction. The order is an event-specific sale, not a change to ordinary goods selling. |
-| Good timber | Work Yard wood output is boosted this week. Choose whether to move a useful merc there, keep their normal job, or send them on the quest. No separate response popup is needed: assignment is the decision. |
+The weekly planning screen is the main workspace, centered on a base board with readable building cards and visible job slots. Use large merc splash portraits. Drag mercs between home slots, the chosen quest's squad slots and staff-request slots. A merc can serve only one weekly commitment. Temporary quest/request assignments preserve their standing home job and visibly mark its vacancy. Click-to-assign is available alongside dragging. Show skill suitability and output change while considering an assignment. Exact swap/invalid-drop handling is implementation detail for the mock.
 
-The loan/reservation mechanic and event-specific goods delivery are proposed rules, not existing functionality. Prestige from an event is explicitly temporary held contribution for that week, not cumulative points or permanently free Prestige. Gate situations by relevant facilities/eligible roster so the opening does not show unusable festivals or timber boosts for absent production. A small authored initial pool, roughly six situations across these shapes, is sufficient to playtest; no AI generator or large event framework proposed.
+Layout proposal: Prestige/next reward and stocks across the top; base/building assignment board occupies most of the width; quests and weekly opportunities share a side area; an accessible roster/idle tray and sticky forecast sit below. Full building, stock and merc screens remain detail views. No separate confirm-squad step should lock the player out of comparing home and away options before End week.
 
-## Planning UI proposal
+Forecast shows projected gold after income/wages/committed costs, key goods made/used/after, Prestige and relevant Morale/level-cap changes. Show the effect of moving a merc before committing. Home/contract amounts and uncertain quest rewards must remain distinguishable. The forecast is part of this screen; Stock remains the detailed breakdown. CLI must expose the same assignment/commitment/preview choices in the eventual game implementation.
 
-Evolve the current Quest board into a weekly planning screen: top Prestige/next reward, then a prominent weekly situation card with concrete choices/costs; quests and squad remain visible; alongside them a compact home-team summary with direct assignment controls/links and the resulting forecast. Keep these decisions revisitable before End week. Avoid making the situation a popup encountered after selecting the squad.
+## Variant A — separate requests and weekly event
 
-On desktop, use available width to show quests/squad and home assignments together. Full Base/Jobs/Stock screens remain available for detail. Existing Stock forecast remains the detailed source; the overview repeats only the consequence needed for the current decision. The actual CLI must expose the same situation, responses, reserved mercs and forecast before commitment.
+A visible weekly condition changes home/quest economics. Alongside it, a small request board (initial mock around 1–3 offers) provides staff services or deliveries. Staff requests have slots accepting relevant mercs; delivery requests reserve required stock. Offers can expire and are optional. Example: a good timber week makes wood work attractive while a birthday client seeks a Performance merc and a delivery buyer seeks wood. The player divides scarce merc time and goods among home growth, requests and the quest.
 
-This requires revisiting the board→base confirmation flow, not merely adding a random-event message to the report. Exact screen composition and engine state are implementation work after design approval. Opening story and contextual hint systems remain deferred.
+Benefit: multiple competing uses for the roster even when the weekly event is a simple production condition. Cost: more content and competing UI space. Do not assume every visible offer can be fulfilled.
 
-## Status and next step
+## Variant B — unified weekly event with optional requests
 
-Unreviewed proposal. Present these three examples and UI direction, then stop. Do not implement event mechanics or start balance yet. The Prestige ladder is authorized with balancer-owned numerical values under D-0367; the old irregular ladder is withdrawn as a design target.
+One weekly situation contains its effects and any responses/assignment offers in the same card. A festival can include a paid performer slot and a supply order; a timber condition can simply alter wood production. No independent request board or unrelated offers. Same assignment and forecast rules as A.
+
+Benefit: compact presentation and coherent weekly context. Cost: fewer independent opportunities; some weeks may produce less of a planning decision. Do not force every event into a request or every week into a popup.
+
+## Role and reward proposal
+
+Requests coexist with the one weekly quest. Staff assigned to a request cannot quest or work at home; another squad can still take the quest. A player may skip the quest to take advantage of home work/requests, as the existing loop already allows home weeks. Requests are optional uses for the roster, not a second combat quest or free extra payout for the same merc. Delivery orders spend actual stock and compete with construction/consumption.
+
+Home jobs provide repeatable goods/services/Prestige. Requests focus on limited, situation-dependent gold; a suitable specialist should sometimes earn more gold-equivalent value per merc-week than their normal job, enough to make reassignment worth considering. Delivered goods' input value counts against net reward. Quests retain their larger roster-growth, ticket/loot and combat/XP opportunity; a modest safe request should not dominate a whole quest merely by comparing headline gold totals. Use existing XP rules where applicable; no separate XP scheme proposed here. Exact budgets, risk, frequency, expiry and multiplier relationships are balancer work, not invented numerical promises.
+
+Gold is the recommended main request payout, with an occasional appropriate stock reward; no new currency. Its purpose is to fund a wanted next improvement: more useful capacity, a building/upgrade, needed goods or a desirable recruit/forge opportunity using existing systems. Do not solve surplus by arbitrary fees, inflated wages or making gold purchase every kind of progression. Sink choices/availability and income require joint balancing; a new shop or sink mechanic is not authorized by this proposal.
+
+## Recommendation and mock plan
+
+Recommend comparing both with identical roster, stock, quest and opportunity inputs, using the same assignment-board frame. A is the initial preference because it exposes several competing uses for merc time; B is the simpler alternative. The designer has not chosen either.
+
+After the proposal is reviewed, open an experiment record and build two desktop UI mocks. Demonstrate at least a quest-versus-request merc move, a home-job move and the corresponding forecast changes. Mocks should use local fixture data with AI off and existing art; they test layout/decisions rather than prompt quality. Do not build live event systems or run models to create a mock. Assess whether the player can locate everyone, see opportunity cost, reassign easily and explain why the reward helps their next goal. Then implement the chosen version and the authorized ladder; fast balance follows, then designer playtest.
+
+## Status
+
+Proposal only. No mock, game changes, prompt edits, tests, research, simulations or model calls made. The next response should present both conceptual structures, reward roles, primary UI and balance goals, then stop for the designer's read.
