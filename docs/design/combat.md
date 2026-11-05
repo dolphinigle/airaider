@@ -3,9 +3,9 @@ The autobattle: a squad of 1 to 3 mercs fires two locked abilities each on coold
 
 Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, gear, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
 
-## Pending effective-level HP refinement (D-0387)
+## Pending effective-level HP refinement (D-0389)
 
-Mercs/Thralls retain real unit level/character EXP. Morale/Terror supports effective level; HP uses effective level, wages use earned real level. D-0388 proposes exact cap/refresh/EXP semantics and independent skill progression. Earlier unit-level removal/body-only HP/skill-priced wages is withdrawn. Current combat formulas below are the shipped baseline; they do not yet apply this effective-HP rule. Preserve fewer readable normal-fight hits/actions and longer bosses in the later fast balance pass.
+Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(real, supported cap), HP uses effective level and wages real level. Cap5 permits real6 then stops further character EXP; real earned levels are not erased by support loss. Skills are a separate BASE-level progression track. Current combat formulas below remain shipped baseline; new effective-HP/EXP rules are not yet implemented. Keep fewer readable normal-fight actions and longer bosses in the later fast balance pass.
 
 ## The shape of combat
 

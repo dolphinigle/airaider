@@ -1,11 +1,11 @@
 ---
 id: D-0388
 title: Refine support limited HP levels independent skills and Docile prisoner preparation
-status: proposed
+status: superseded
 date: 2026-11-06
 decided-by: designer
 supersedes: [D-0386]
-superseded-by:
+superseded-by: D-0389
 evidence: [E-0027, E-0028, E-0030, E-0085]
 sources: []
 ---

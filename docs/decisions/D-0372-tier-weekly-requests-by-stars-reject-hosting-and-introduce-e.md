@@ -1,11 +1,11 @@
 ---
 id: D-0372
 title: Tier weekly requests by stars, reject hosting and introduce events after the opening weeks
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0371]
-superseded-by:
+superseded-by: D-0389
 evidence: [E-0082]
 sources: []
 ---

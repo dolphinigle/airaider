@@ -1,11 +1,11 @@
 ---
 id: D-0379
 title: Save the six weekly request types and their accepted variants
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0375]
-superseded-by:
+superseded-by: D-0389
 evidence: []
 sources: []
 ---

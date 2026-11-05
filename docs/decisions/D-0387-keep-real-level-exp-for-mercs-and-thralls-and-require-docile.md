@@ -1,11 +1,11 @@
 ---
 id: D-0387
 title: Keep real level EXP for mercs and thralls and require Docile for prisoner training
-status: accepted
+status: superseded
 date: 2026-11-06
 decided-by: designer
 supersedes: [D-0385]
-superseded-by:
+superseded-by: D-0389
 evidence: []
 sources: []
 ---

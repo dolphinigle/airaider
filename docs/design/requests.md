@@ -1,39 +1,35 @@
-# Weekly requests and prisoner orders
+# Contracts and Prisoner Orders
 
-Selected request families and accepted directions, saved D-0379 and refined by [D-0387](../decisions/D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md). **Design selected; implementation pending.** Current detailed plan [D-0388](../decisions/D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) supersedes D-0388; its exact curves, unlocks, deadlines and real/effective-level and Docile-origin rules await review.
+**Authoritative consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** It contains the agreed design, latest exact quote, worked EXP-cap example, status and remaining details. **Not implemented.** Older proposals are history, not competing instructions.
 
 ## Contracts
 
 | Type | Player supplies | Variants |
 |---|---|---|
-| Goods order | Named stock goods. | Different goods/bundles; fixed quoted rewards. |
-| Mercenary loan | Qualified mercenary's week; returns afterward. | Fixed pay or performance-priced competition. |
-| Thrall loan | Qualified workforce thrall's week; returns to its reserved cell. | Fixed pay or performance-priced competition. |
-| Relic buyer | Matching relic, permanently transferred. | Fixed-price qualified order or relevant-quality/match-priced offer. |
-| Forging commission | Gear material and normal forge fee; client receives qualifying finished gear. | Normal one-roll outcomes; retained unassigned client stock or own-unit assignment/binding. |
+| Goods order | Named stock goods | Different goods/bundles, quoted rewards. |
+| Mercenary loan | Qualified merc's week; returns | Fixed pay or performance-priced competition. |
+| Thrall loan | Qualified thrall's week; returns to reserved cell | Fixed pay or performance-priced competition. |
+| Relic buyer | Matching relic permanently | Fixed price or relevant-quality/match-scaled price, selected-item quote before sale. |
+| Forging commission | Material plus normal forge fee/outcome | Deliver qualifying finished gear; retain unassigned result for another order or own-unit binding. |
 
-Competitions remain personnel-loan variants. **Prisoners cannot take loans, competitions, quests or routine home jobs.** Names/prisoner versus thrall roles are accepted D-0387.
+No prisoner loans/competitions/quests/home work. Commission has one ordinary forge roll, not guaranteed conversion, repeat forging or redirecting already bound gear.
 
 ## Prisoner Orders
 
-Exclusively permanent prisoner buyers, commonly requiring multiple weeks of acquisition/preparation. Requirements can combine learned skill levels and innate identity/traits. Only Docile prisoners can skill-train; D-0388 recommends that gate is itself a rolled prisoner disposition. Strong + Smithing10 still requires finding innate Strong and a candidate eligible to prepare when needed. These are shape examples, not a finalized catalogue or price table.
+Exclusively permanent prisoner buyers, commonly requiring weeks of acquisition/preparation. Harder orders raise **BASE skill**/innate-trait requirements and may combine two meaningful conditions. Training cannot grant innate Strong or other ordinary body/personality traits, change rolled skills or reroll talent.
 
-Prisoners occupy generous shared holding; thralls occupy individual cells. Prisoners can prepare or induct into the workforce, at which point thrall rules apply. Prisoners have no Terror skill ceiling; exact capacities/costs and Docile origin remain in D-0388 review. Current game still has one captive-worker pool.
+Prisoners occupy generous finite shared holding, no individual worker cells. **Docile is earned through Intimidation-led preparation**, then permits prisoner skill lessons. Other lessons do not require Intimidation, but benefit from it. Prisoners have no character EXP/Terror skill ceiling. Thralls occupy individual cells and retain real EXP levels/support-limited HP. See [training.md](training.md).
 
-## Training and RNG
+## Acquisition, deadlines and reward roles
 
-[Training and skill progression](training.md) records the selected real/effective-level and trainer rules. Preparation uses teacher WP with one/two students per staffed trainer. Prisoners need Docile for lessons and receive skill XP only; mercs/thralls retain character EXP and normal skill training. No ordinary innate body/personality/talent rewrite. Muscular/general trainable-quality courses removed.
+Persistent War Room/quest-board reward preferences unlock on War Room. Focused ticket leanings bias actual engine generation, not guarantee a person profile; reduced reward budget on the affected quest pays for better odds at ordinary danger. Metadata survives ticket/reveal/save/load; no current-board reroll or AI-prose-only targeting. Docile is earned rather than an innate acquisition shortcut. Exact penalties/weights/filter limits/unlocks remain tuning details.
 
-Person goals use learned skill levels. D-0388 proposes skills independent of unit level, with talent soft caps and Morale/Terror support for working units. Merc/thrall real level is primarily HP progression: current support sets effective level/HP, earned real level sets wages. Prisoners have no real unit-level track. No new rules implemented yet.
+Offers are random eligible types. Normal bookings occupy one week; preparation orders have visible longer deadlines and an actionable chase route. No reset on acceptance/reassignment/reload; final week's preparation results must be usable before expiry. Initial shared3-offer/one-accepted-goal counts are sketches, not locked values or automatic doubled income from two areas. Delivery remains a player confirmation, not an automatic sale.
 
-## Acquisition and presentation
+Gold, useful goods and tickets can be rewards; request difficulty is distinct from ticket/item/skill quality. Relic/worker/material keep-or-use value, preparation WP/time/cost and wanted purchases drive balancing. No automatic Prestige payout or initial easy material-ticket shortcut. Factions after v5. Hosting, relic loans, sponsored expeditions, paid burdens and prisoner services rejected.
 
-Persistent reward preferences live on War Room/quest board and unlock through War Room upgrades. Focus incurs a malus. D-0388 recommends reduced budget on the affected quest, with ticket **leanings** that bias normal generation rather than guarantee a desired trait/skill profile. Specific penalty/odds/filter/unlock details await review. Person filters are not currently implemented; existing targeting only has reward kinds/named goods at WarRoomT2.
+## Engine, AI and next
 
-Engine owns mechanics, evaluation, training, RNG and payment. AI invents client/motivation/presentation; actual result flavor is required in the existing weekly-report batch, from saved resolved facts. One board batch covers both request areas; no AI judges or per-submission result calls. Numbers/requirements rendered by engine, fallbacks always playable.
+Engine owns all mechanics/budgets/eligibility/WP/XP/levels/Docile/forge/results/transfers. AI writes client purpose/title/presentation and REQUIRED actual result flavor in the existing end-of-week batch. Retain snapshots of instant transfers; no separate per-lesson/result judge calls, fallbacks playable.
 
-## Deadlines, budgets and scope
-
-Random eligible offers and separate Contracts/Prisoner Orders accepted direction. Short bookings occupy one week; preparation orders require longer planning windows. D-0388 retains the initial shared-offer/one-accepted-goal sketches, with exact counts/deadlines still for balancing/review. Before final expiry allow the week's preparation results to be delivered. No mandatory fixed-type slots or automatic doubling of income through two views.
-
-Gold, useful goods and tickets remain rewards, with ticket quality priced separately from request difficulty. Use net preparation/asset/time cost and desired purchases in balancing. Factions/request ties after v5. Hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans/competitions rejected. Older D-0373 detailed catalogue remains paused. No request/training refactor shipped yet; events separately and main UI mock after structure review.
+D-0389 lists remaining tuning/design details and handover sequence: remaining design/events separately, main desktop assignment UI mock, agreed implementation with CLI/GUI parity, focused checks, fast balance, designer playtest. See docs/NOW.md for current shipped state and outstanding broader tasks.

@@ -3,9 +3,9 @@ The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, g
 
 Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). Images and AI calls: [ui-ai.md](ui-ai.md).
 
-## Accepted next progression direction (D-0387)
+## Accepted next progression direction (D-0389)
 
-[Training and skill progression](training.md): mercs/Thralls keep real unit level and character EXP, current Morale/Terror supports effective level and HP, wages use real level. Prisoners have skill progression without character EXP/Terror skill cap and require Docile for lessons. Broad trainable-quality courses/Muscular removed; innate traits/talent/skill availability remain RNG. D-0388 proposes exact real/effective rules and skills independent of unit-level ceilings, replacing the earlier removal/body-only-HP plan. **The rules below describe the current shipped baseline until the refactor is agreed/implemented**, not proof HP already responds to effective level.
+Read the consolidated [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) and [training.md](training.md). Mercs/Thralls retain real EXP levels; effective level/HP is support-limited, wages use real level. Cap5 permits real6 then stops character EXP; no unlimited overbanking. Skills use BASE XP-earned levels independently of unit level. Prisoners have skill progression only, no Terror ceiling, and need earned Docile before skill lessons. Docile preparation requires Intimidation; other lessons do not require it but benefit. No rolled Docile, general trait courses or skill/effective-level wages. **Rules below are the current shipped baseline until implementation**, not proof the new caps/HP/preparation already exist.
 
 ## The merc card
 
@@ -139,7 +139,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
 ## Captives
 
-**Request extension under review:** D-0387 retains Prisoners for sale only and Thralls for work/loans; Docile gates prisoner skill training, not a special-quality course. Prisoners have no Terror skill cap. D-0388 proposes exact shared holding/cell capacity, trainer WP preparation, Docile origin and induction; merc/thrall character EXP is retained. Exact pool/training rules are not implemented or accepted wholesale. Current shipped captive rules follow below; existing captives are not automatically reclassified.
+**Accepted request extension, not implemented:** D-0389 keeps Prisoners for sale only and Thralls for work/loans; Docile is earned by Intimidation-led WP preparation and gates prisoner skill lessons. Prisoners have no Terror skill cap. D-0389 consolidates role/progression/trainer rules, earned Docile and remaining induction/capacity tuning; merc/thrall character EXP is retained. Pool/training rules are not implemented; remaining numerical defaults are identified separately in D-0389. Current shipped captive rules follow below; existing captives are not automatically reclassified.
 - **A captive is a merc that can't go on quests:** the same generator, battle skills included (D-0299).
 - **Captives come as captive tickets** (Strangers you Meet) from quests and the Market; after the reveal the player keeps or passes. Keeping needs a free cell (D-0300, D-0304).
 - **Captives work Jobs and level from their work XP;** the Training Pit's Trainee Job adds XP (D-0299, D-0300).

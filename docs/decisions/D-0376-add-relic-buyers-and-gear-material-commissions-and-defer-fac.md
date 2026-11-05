@@ -1,11 +1,11 @@
 ---
 id: D-0376
 title: Add relic buyers and gear material commissions and defer factions beyond v5
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0389
 evidence: []
 sources: []
 ---

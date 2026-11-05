@@ -1,11 +1,11 @@
 ---
 id: D-0378
 title: Make competitions a personnel hire variant and add variable relic buyer payments
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0377]
-superseded-by:
+superseded-by: D-0389
 evidence: []
 sources: []
 ---

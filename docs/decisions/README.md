@@ -378,14 +378,14 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0369](D-0369-center-weekly-play-on-drag-and-drop-planning-and-compare-eng.md) | Center weekly play on drag-and-drop planning and compare engine-led AI-written situations | superseded → D-0370 | designer | 2026-11-05 |
 | [D-0370](D-0370-separate-deadline-requests-behind-a-new-building-from-activi.md) | Separate deadline requests behind a new building from activity-boosting weekly events | superseded → D-0371 | designer | 2026-11-05 |
 | [D-0371](D-0371-make-requests-optional-weekly-small-quests-with-mixed-reward.md) | Make requests optional weekly small quests with mixed rewards and research positive and negative events | superseded → D-0372 | designer | 2026-11-05 |
-| [D-0372](D-0372-tier-weekly-requests-by-stars-reject-hosting-and-introduce-e.md) | Tier weekly requests by stars, reject hosting and introduce events after the opening weeks | accepted | designer | 2026-11-05 |
+| [D-0372](D-0372-tier-weekly-requests-by-stars-reject-hosting-and-introduce-e.md) | Tier weekly requests by stars, reject hosting and introduce events after the opening weeks | superseded → D-0389 | designer | 2026-11-05 |
 | [D-0373](D-0373-draft-the-weekly-request-catalogue-across-goods-services-and.md) | Draft the weekly request catalogue across goods services and captive buyers | proposed | designer | 2026-11-05 |
 | [D-0374](D-0374-scale-person-request-difficulty-with-minimum-skill-stars-and.md) | Scale person request difficulty with minimum skill stars and combined qualifications | superseded → D-0383 | designer | 2026-11-05 |
 | [D-0375](D-0375-discuss-high-level-request-types-before-expanding-individual.md) | Discuss high level request types before expanding individual templates | superseded → D-0379 | designer | 2026-11-05 |
-| [D-0376](D-0376-add-relic-buyers-and-gear-material-commissions-and-defer-fac.md) | Add relic buyers and gear material commissions and defer factions beyond v5 | accepted | designer | 2026-11-05 |
+| [D-0376](D-0376-add-relic-buyers-and-gear-material-commissions-and-defer-fac.md) | Add relic buyers and gear material commissions and defer factions beyond v5 | superseded → D-0389 | designer | 2026-11-05 |
 | [D-0377](D-0377-consider-relic-loans-and-competitions-as-additional-request-.md) | Consider relic loans and competitions as additional request types | superseded → D-0378 | designer | 2026-11-05 |
-| [D-0378](D-0378-make-competitions-a-personnel-hire-variant-and-add-variable-.md) | Make competitions a personnel hire variant and add variable relic buyer payments | accepted | designer | 2026-11-05 |
-| [D-0379](D-0379-save-the-six-weekly-request-types-and-their-accepted-variant.md) | Save the six weekly request types and their accepted variants | accepted | designer | 2026-11-05 |
+| [D-0378](D-0378-make-competitions-a-personnel-hire-variant-and-add-variable-.md) | Make competitions a personnel hire variant and add variable relic buyer payments | superseded → D-0389 | designer | 2026-11-05 |
+| [D-0379](D-0379-save-the-six-weekly-request-types-and-their-accepted-variant.md) | Save the six weekly request types and their accepted variants | superseded → D-0389 | designer | 2026-11-05 |
 | [D-0380](D-0380-plan-weekly-requests-as-engine-led-opportunities-priced-agai.md) | Plan weekly requests as engine led opportunities priced against their real costs | superseded → D-0382 | designer | 2026-11-05 |
 | [D-0381](D-0381-use-normal-commission-forging-and-batch-request-results-and-.md) | Use normal commission forging and batch request results and prepare held captives for orders | superseded → D-0383 | designer | 2026-11-05 |
 | [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | superseded → D-0384 | designer | 2026-11-05 |
@@ -393,6 +393,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0384](D-0384-plan-prisoner-orders-workforce-loans-and-a-unified-weekly-tr.md) | Plan prisoner orders workforce loans and a unified weekly training menu | superseded → D-0386 | designer | 2026-11-05 |
 | [D-0385](D-0385-make-prisoners-sale-only-and-preparation-trainer-limited-whi.md) | Make prisoners sale-only and preparation trainer-limited while preserving innate randomness | superseded → D-0387 | designer | 2026-11-05 |
 | [D-0386](D-0386-refine-skill-based-progression-trainer-workpoints-and-costly.md) | Refine skill based progression trainer workpoints and costly acquisition leanings | superseded → D-0388 | designer | 2026-11-05 |
-| [D-0387](D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md) | Keep real level EXP for mercs and thralls and require Docile for prisoner training | accepted | designer | 2026-11-06 |
-| [D-0388](D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) | Refine support limited HP levels independent skills and Docile prisoner preparation | proposed | designer | 2026-11-06 |
+| [D-0387](D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md) | Keep real level EXP for mercs and thralls and require Docile for prisoner training | superseded → D-0389 | designer | 2026-11-06 |
+| [D-0388](D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) | Refine support limited HP levels independent skills and Docile prisoner preparation | superseded → D-0389 | designer | 2026-11-06 |
+| [D-0389](D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) | Consolidate prisoner thrall training progression acquisition and request handover | accepted | designer | 2026-11-06 |
 <!-- index:end -->

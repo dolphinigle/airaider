@@ -3,9 +3,9 @@ The weekly board of three quests, the value budget and its rewards, the run with
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Fights, foes, HP and abilities: [combat.md](combat.md). The merc card, injuries as traits, the pickers for mercs and relics, the gear locker: [mercs.md](mercs.md). Buildings, Jobs, effectiveness and goods: [base.md](base.md). The AI calls for the card, the run and the reveals: [ui-ai.md](ui-ai.md). Research that unlocks the Market: [prestige.md](prestige.md).
 
-## Approved next request system (D-0387)
+## Approved next request system (D-0389)
 
-[Requests and Prisoner Orders](requests.md) holds the selected families: ordinary contracts for goods, merc/thrall loans/competitions, relic buyers and normal-forge commissions; Prisoner Orders exclusively permanent prisoner buyers/preparation. No prisoner loans/competitions. [Training](training.md) records trainer/student WP and retained real/effective-unit-level and independent-skill direction. Current refinement D-0388 proposes exact caps/curves/deadlines/role flow and unit-level-dependent quest replacements. War Room acquisition controls unlock and incur a malus; ticket leanings bias person generation, not guaranteed profiles. Required result flavor remains in the existing weekly report. No new system shipped; the existing quest baseline follows below. Factions after v5; rejected types stay rejected.
+[Requests and Prisoner Orders](requests.md) holds the selected families: ordinary contracts for goods, merc/thrall loans/competitions, relic buyers and normal-forge commissions; Prisoner Orders exclusively permanent prisoner buyers/preparation. No prisoner loans/competitions. [Training](training.md) records trainer/student WP and retained real/effective-unit-level and independent-skill direction. D-0389 consolidates agreed caps/role flow and remaining tuning/defaults. War Room acquisition controls unlock and incur a malus; ticket leanings bias person generation, not guaranteed profiles. Required result flavor remains in the existing weekly report. No new system shipped; the existing quest baseline follows below. Factions after v5; rejected types stay rejected.
 
 ## The board
 
@@ -47,7 +47,7 @@ The card shows, before the pick (D-0305, D-0310):
   - **Targeting applies only to next week's board** (D-0305).
   - **It is a guarantee:** one quest on next week's board carries the wanted drop, inside that quest's budget. The targeted drop is rolled first and its value comes out of the budget (shrunk to fit). The quest it lands on is one of the three at random (D-0305; NOW build notes).
   - **Ticked kinds only tilt the other drops;** they pick the kind, never the exact item or its roll (D-0289, D-0305).
-- **Current targeting has no person gender/trait/skill filter.** D-0388 proposes War Room-unlocked costly ticket leanings so a player can pursue a request candidate; that capability is not implemented.
+- **Current targeting has no person gender/trait/skill filter.** D-0389 accepts War Room-unlocked costly ticket leanings so a player can pursue a request candidate; that capability is not implemented.
 
 ## A run
 
