@@ -374,7 +374,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0365](D-0365-defer-the-opening-story-and-contextual-guidance-until-after-.md) | Defer the opening story and contextual guidance until after v5 | superseded → D-0367 | designer | 2026-11-05 |
 | [D-0366](D-0366-pace-prestige-rewards-around-early-campaign-weeks-and-replac.md) | Frequent early Prestige rewards with a first recruit ticket and mixed small rewards | accepted | designer | 2026-11-05 |
 | [D-0367](D-0367-build-the-prestige-ladder-with-balancer-owned-numbers-and-di.md) | Build the Prestige ladder with balancer-owned numbers and discuss weekly decisions first | accepted | designer | 2026-11-05 |
-| [D-0368](D-0368-make-weekly-situations-change-planning-choices-and-surface-t.md) | Contracts Office, deadline requests and independent weekly opportunities | proposed | designer | 2026-11-05 |
+| [D-0368](D-0368-make-weekly-situations-change-planning-choices-and-surface-t.md) | Weekly small quests through Contracts Office and independent good and bad events | proposed | designer | 2026-11-05 |
 | [D-0369](D-0369-center-weekly-play-on-drag-and-drop-planning-and-compare-eng.md) | Center weekly play on drag-and-drop planning and compare engine-led AI-written situations | superseded → D-0370 | designer | 2026-11-05 |
-| [D-0370](D-0370-separate-deadline-requests-behind-a-new-building-from-activi.md) | Separate deadline requests behind a new building from activity-boosting weekly events | accepted | designer | 2026-11-05 |
+| [D-0370](D-0370-separate-deadline-requests-behind-a-new-building-from-activi.md) | Separate deadline requests behind a new building from activity-boosting weekly events | superseded → D-0371 | designer | 2026-11-05 |
+| [D-0371](D-0371-make-requests-optional-weekly-small-quests-with-mixed-reward.md) | Make requests optional weekly small quests with mixed rewards and research positive and negative events | accepted | designer | 2026-11-05 |
 <!-- index:end -->

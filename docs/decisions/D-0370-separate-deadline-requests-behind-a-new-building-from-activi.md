@@ -1,11 +1,11 @@
 ---
 id: D-0370
 title: Separate deadline requests behind a new building from activity-boosting weekly events
-status: accepted
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0369]
-superseded-by:
+superseded-by: D-0371
 evidence: []
 sources: []
 ---
