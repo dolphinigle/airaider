@@ -4,9 +4,9 @@ Designer ideas recorded for later consideration. These are not approved implemen
 
 ## FT-001 — Deadline request system
 
-**Status:** core weekly types and difficulty stars accepted D-0372; system proposal D-0368; qualification correction D-0374; high-level types D-0375 awaiting review · **Reported:** 2026-11-05
+**Status:** six high-level types accepted through D-0376; extra candidates D-0377 await review · **Reported:** 2026-11-05
 
-Goods orders, mercenary/captive services and captive buyers. Offers last this week only; some resolve instantly, others occupy one week. Mixed gold/goods/ticket rewards. Integrate beside the single big weekly quest. New building remains the unlock; Contracts Office is proposed name. E-0082 researched RimWorld; docs/reference/rimworld-quests-events.md preserves the catalogue. Hosting is rejected (D-0372). Skilled commissions remain a possible service variant. Requests use star difficulty tiers. Earlier 2–4-week proposal withdrawn. D-0373/E-0083 now drafts 24 templates (7 goods, 13 services, 4 buyers), with existing skill/goods coverage and representative stars. D-0374 pauses that detailed pass: review high-level types D-0375 first, using minimum skill-star qualifications and up to two skill/trait requirements on hardest requests; then event list; main UI mock afterward.
+Goods orders, mercenary hire, captive hire, captive buyers, relic buyers and commissions forging from identified gear materials for a client. Optional this-week offers; instant or one-week fulfillment; mixed rewards; new building unlock; integrated beside the single big adventure. D-0374 specifies rising minimum skill stars and possible two combined skill/trait requirements on hardest person requests. Exact commission terms remain proposed; personal bound gear stays unsellable. Hosting, sponsored expeditions and paid burdens rejected. D-0377/E-0084 proposes relic loans and competitions for review, not implementation. D-0373's detailed catalogue remains paused. Review types first, then selected variants, events separately, main UI afterward. Broad RimWorld reference E-0082 and request research E-0083/0084 retained.
 
 ## FT-002 — Achievement-like objectives
 
@@ -32,6 +32,12 @@ A short opening sequence/story could establish why the company wants Prestige an
 
 Contextual explanations for Prestige production, Morale/food and workforce bottlenecks, linked to useful actions. The underlying game remains needs-driven; extra guidance UI waits until after v5.
 
+## FT-006 — Factions and requests tied to them
+
+**Status:** after v5, designer D-0376 · **Reported:** 2026-11-05
+
+Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
+
 ## Source and priority
 
-Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim initial feedback is in D-0362; accepted scope is D-0363/D-0365, with the current concrete ladder and achievement-placement question in D-0364. D-0367 reopens weekly situations and planning UI. Latest D-0372 retains those rules, adds request difficulty stars, rejects hosting and delays start-of-week good/bad events until around week3–5. D-0374 corrects qualifications to skill-star minimums/combined requirements and returns discussion to high-level types D-0375; D-0373 detailed templates are paused. Events separately, then main UI mock. D-0368 holds unreviewed details, and E-0082/reference page preserve the research. Other deferred scope unchanged; no mechanics implemented.
+Original future ideas were recorded at the designer's request in D-0362; later accepted scope is D-0363/D-0365. Latest request corrections: D-0374 minimum skill-star/combined requirements and high-level discussion first; D-0376 accepts relic buyers/gear-material commissions, rejects sponsored expeditions/paid burdens and defers factions. D-0377 holds additional unreviewed candidates. Events follow request review, main UI after that. D-0368 remains the broader mechanics proposal; D-0373's detailed templates are paused. Research E-0082/0083/0084 is reference evidence, not implicit design approval. No request/event mechanics implemented.

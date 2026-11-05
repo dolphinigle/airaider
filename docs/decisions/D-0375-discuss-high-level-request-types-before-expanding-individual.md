@@ -16,23 +16,21 @@ D-0374 records the designer's verbatim correction: draft high-level types first,
 
 Findings cross-check: E-0027 supports relics competing between sale/Comfort/Prestige; E-0002 supports roster-dependent requirements; E-0083 keeps net request value/fun open. Existing research includes commissions and explicit paid burdens. These sources do not authorize new types without designer review.
 
-## Proposed types
+## Current types after D-0376 review
 
-| Type | What player gives up | Timing | Status |
-|---|---|---|---|
-| Goods order | Named stock goods, possibly a bundle. | Instant | Accepted core. |
-| Mercenary hire | Qualified mercenary's week, competing with quest/home work. | One week, returns | Accepted core service. |
-| Captive hire | Qualified captive's week, competing with home work. | One week, returns | Accepted core service. |
-| Captive buyer | Matching captive permanently. | Instant | Accepted core. |
-| Relic buyer | A relic matching type/style/quality, competing with its room/building/Prestige use. | Instant | Additional proposal. |
-| Commission | Qualified worker plus specified input goods, making something for a client. | One week | Proposed combined stock/service type. |
-| Sponsored expedition | Choose a big weekly adventure satisfying a client's stated condition, earning an additional quoted reward. | One week, same single big quest | Additional proposal. |
-| Paid burden | Accept an explicit temporary disadvantage, e.g. storing troublesome cargo reduces a named building's output for the week. | One week | Additional proposal, optional burden not independent event. |
+| Type | What player gives up | Timing / status |
+|---|---|---|
+| Goods order | Named stock goods, possibly a bundle. | Instant; accepted core. |
+| Mercenary hire | Qualified mercenary's week. | One week, returns; accepted core. |
+| Captive hire | Qualified captive's week. | One week, returns; accepted core. |
+| Captive buyer | Matching captive permanently. | Instant; accepted core. |
+| Relic buyer | Relic permanently, competing with home/Prestige use. | Instant; accepted D-0376. |
+| Forging commission | Identified gear material used to forge for a client. | Accepted D-0376; exact timing/cost/roll terms still proposed. |
 
-Recommend the first six for the initial request pool. Last two are alternatives for discussion, not commitments or an event draft. Sponsored expeditions must preserve the one-big-adventure rule; paid burdens are chosen contracts, not random bad events. Hosting remains rejected. Barter is a goods order's reward arrangement; labor/performance/healing/security are service variants, not extra high-level types. Permanent merc sales are not proposed. Forged equipment remains bound/not sellable; relic buyers use the existing sellable relic category.
+D-0376 rejects sponsored expeditions and paid burdens, and replaces the generic worker-plus-goods commission with forging from gear material. Hosting remains rejected. Factions and ties between factions/requests are after v5 (FT-006). Do not revive rejected types from source inspiration. Additional relic-loan/competition candidates are proposed in D-0377/E-0084, not accepted here. Barter is a reward arrangement; labor/performance/healing/security are service variants. No permanent merc sale or selling bound gear.
 
 ## Qualifications and next
 
 Use minimum skill stars for person qualifications, increased with request difficulty; highest difficulties may combine two criteria under D-0374. Examples of valid shape: Performance ≥4★; Performance ≥4★ AND gender man; Smithing ≥4★ AND Strong; two specified minimum-star skills. These are requirement-shape examples, not final star-tier budgets or runtime prompt demonstrations. Traits stay binary; do not confuse unit overall stars with skill stars.
 
-Review high-level types first. Then expand only the selected types into variants; events separately afterward, main UI after that. No implementation, simulations, model calls or fresh outside research needed for this correction.
+Review high-level types first. Then expand only the selected types into variants; events separately afterward, main UI after that. No implementation, simulations or model calls. Follow-up research E-0084/D-0377 answers the new request for more candidates.

@@ -382,4 +382,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0373](D-0373-draft-the-weekly-request-catalogue-across-goods-services-and.md) | Draft the weekly request catalogue across goods services and captive buyers | proposed | designer | 2026-11-05 |
 | [D-0374](D-0374-scale-person-request-difficulty-with-minimum-skill-stars-and.md) | Scale person request difficulty with minimum skill stars and combined qualifications | accepted | designer | 2026-11-05 |
 | [D-0375](D-0375-discuss-high-level-request-types-before-expanding-individual.md) | Discuss high level request types before expanding individual templates | proposed | designer | 2026-11-05 |
+| [D-0376](D-0376-add-relic-buyers-and-gear-material-commissions-and-defer-fac.md) | Add relic buyers and gear material commissions and defer factions beyond v5 | accepted | designer | 2026-11-05 |
+| [D-0377](D-0377-consider-relic-loans-and-competitions-as-additional-request-.md) | Consider relic loans and competitions as additional request types | proposed | designer | 2026-11-05 |
 <!-- index:end -->

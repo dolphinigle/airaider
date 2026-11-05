@@ -20,7 +20,7 @@ D-0372 fixes the three families, optional current-week deadline, difficulty star
 
 ## Status after designer correction
 
-D-0374 corrects person qualifications to minimum skill stars and permits two combined requirements at highest difficulty. This detailed template pass is paused and unapproved; review high-level types in D-0375 first.
+D-0374 corrects person qualifications to minimum skill stars and permits two combined requirements at highest difficulty. D-0376 additionally accepts relic buyers, changes commission to forging from gear material and rejects sponsored expeditions/paid burdens. This detailed template pass is paused and unapproved; review high-level types in D-0375 first.
 
 ## Common terms and difficulty
 

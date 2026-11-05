@@ -3,6 +3,10 @@ The weekly board of three quests, the value budget and its rewards, the run with
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Fights, foes, HP and abilities: [combat.md](combat.md). The merc card, injuries as traits, the pickers for mercs and relics, the gear locker: [mercs.md](mercs.md). Buildings, Jobs, effectiveness and goods: [base.md](base.md). The AI calls for the card, the run and the reveals: [ui-ai.md](ui-ai.md). Research that unlocks the Market: [prestige.md](prestige.md).
 
+## Approved next request additions (D-0376)
+
+Alongside the approved goods/person requests, add relic buyers and commissions forging from identified gear material for a client. Relic sale competes with placement/Prestige; commission supplies another material use besides personal forging/ordinary sale. This does not enable selling already bound gear. Exact commission timing, costs and forge-roll treatment remain to be proposed; no request code has shipped. Sponsored expeditions and paid burdens are rejected. Factions/request relationships are after v5 (FT-006). Person qualifications use rising minimum skill stars and possible two combined skill/trait requirements at highest difficulty (D-0374).
+
 ## The board
 
 - **Three quests a week: one easy, one medium, one hard** (D-0305). Each is set against the roster's Power, so none feels like a pushover (D-0305, D-0308).
