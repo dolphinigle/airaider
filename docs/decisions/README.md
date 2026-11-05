@@ -379,4 +379,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0370](D-0370-separate-deadline-requests-behind-a-new-building-from-activi.md) | Separate deadline requests behind a new building from activity-boosting weekly events | superseded → D-0371 | designer | 2026-11-05 |
 | [D-0371](D-0371-make-requests-optional-weekly-small-quests-with-mixed-reward.md) | Make requests optional weekly small quests with mixed rewards and research positive and negative events | superseded → D-0372 | designer | 2026-11-05 |
 | [D-0372](D-0372-tier-weekly-requests-by-stars-reject-hosting-and-introduce-e.md) | Tier weekly requests by stars, reject hosting and introduce events after the opening weeks | accepted | designer | 2026-11-05 |
+| [D-0373](D-0373-draft-the-weekly-request-catalogue-across-goods-services-and.md) | Draft the weekly request catalogue across goods services and captive buyers | proposed | designer | 2026-11-05 |
 <!-- index:end -->

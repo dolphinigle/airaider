@@ -83,4 +83,4 @@ D-0372 fixes the next sequence: checkpoint/compact, request list only, designer 
 
 ## Status
 
-Proposal only. Accepted direction/corrections are in D-0372; additional service variants and exact rules remain draft. E-0082 documents outside research; no game code, mock, prices, tests, simulations or AI calls changed/run. Next is compaction, then draft requests only and stop for review; draft events in the next loop, then main UI mock, agreed feature work including ladder, fast balance and designer playtest.
+Proposal only. Accepted direction/corrections are in D-0372. D-0373 now contains the post-compaction request catalogue draft: 24 templates (7 goods, 13 services, 4 buyers), representative difficulty stars and mixed reward kinds, grounded in E-0083's focused developer-source research. Catalogue, additional service terms and exact numbers await the designer's read. E-0082 remains the broad RimWorld reference. No game code, mock, prices, tests, simulations or AI calls changed/run. Next is request-catalogue review, events in a separate loop, then main UI mock, agreed feature work including ladder, fast balance and designer playtest.
