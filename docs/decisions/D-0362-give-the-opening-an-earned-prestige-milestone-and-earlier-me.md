@@ -1,11 +1,11 @@
 ---
 id: D-0362
 title: Give the opening an earned Prestige milestone and earlier meaningful needs goals
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0364
 evidence: []
 sources: []
 ---

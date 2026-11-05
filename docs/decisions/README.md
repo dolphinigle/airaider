@@ -368,6 +368,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0359](D-0359-quest-dialogue-uses-hashed-selection-and-validated-phase-fal.md) | Quest dialogue uses hashed selection and validated phase fallbacks | accepted | codex | 2026-11-05 |
 | [D-0360](D-0360-quest-dialogue-receives-each-merc-personal-voice-example.md) | Quest dialogue receives each merc personal voice example | accepted | codex | 2026-11-05 |
 | [D-0361](D-0361-each-character-has-two-personal-speech-examples.md) | Each character has two personal speech examples | accepted | designer | 2026-11-05 |
-| [D-0362](D-0362-give-the-opening-an-earned-prestige-milestone-and-earlier-me.md) | Give the opening an earned Prestige milestone and earlier meaningful needs goals | proposed | designer | 2026-11-05 |
+| [D-0362](D-0362-give-the-opening-an-earned-prestige-milestone-and-earlier-me.md) | Give the opening an earned Prestige milestone and earlier meaningful needs goals | superseded → D-0364 | designer | 2026-11-05 |
 | [D-0363](D-0363-make-prestige-the-opening-goal-and-propose-features-before-f.md) | Make Prestige the opening goal and propose features before fast balancing | accepted | designer | 2026-11-05 |
+| [D-0364](D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md) | Show Prestige milestones with an opening motivation and contextual needs guidance | proposed | designer | 2026-11-05 |
 <!-- index:end -->
