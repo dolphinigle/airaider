@@ -1,11 +1,11 @@
 ---
 id: D-0368
 title: Weekly small quests through Contracts Office and independent good and bad events
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0380
 evidence: [E-0082]
 sources: []
 ---

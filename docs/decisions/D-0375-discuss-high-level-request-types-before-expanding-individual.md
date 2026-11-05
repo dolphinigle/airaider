@@ -1,11 +1,11 @@
 ---
 id: D-0375
 title: Discuss high level request types before expanding individual templates
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0379
 evidence: [E-0082, E-0083]
 sources: []
 ---
