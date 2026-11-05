@@ -134,6 +134,8 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301).
 
 ## Captives
+
+**Request extension under review:** D-0381 limits captive request supply to non-working captives and allows held-only preparation traits such as Docile. D-0382 proposes generous shared holding capacity separate from cell-limited workforce, chosen-skill training and promotion through a facility. Exact pool/training rules are not implemented or accepted wholesale. Current shipped captive rules follow below; existing captives are not automatically reclassified.
 - **A captive is a merc that can't go on quests:** the same generator, battle skills included (D-0299).
 - **Captives come as captive tickets** (Strangers you Meet) from quests and the Market; after the reveal the player keeps or passes. Keeping needs a free cell (D-0300, D-0304).
 - **Captives work Jobs and level from their work XP;** the Training Pit's Trainee Job adds XP (D-0299, D-0300).

@@ -386,5 +386,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0377](D-0377-consider-relic-loans-and-competitions-as-additional-request-.md) | Consider relic loans and competitions as additional request types | superseded → D-0378 | designer | 2026-11-05 |
 | [D-0378](D-0378-make-competitions-a-personnel-hire-variant-and-add-variable-.md) | Make competitions a personnel hire variant and add variable relic buyer payments | accepted | designer | 2026-11-05 |
 | [D-0379](D-0379-save-the-six-weekly-request-types-and-their-accepted-variant.md) | Save the six weekly request types and their accepted variants | accepted | designer | 2026-11-05 |
-| [D-0380](D-0380-plan-weekly-requests-as-engine-led-opportunities-priced-agai.md) | Plan weekly requests as engine led opportunities priced against their real costs | proposed | designer | 2026-11-05 |
+| [D-0380](D-0380-plan-weekly-requests-as-engine-led-opportunities-priced-agai.md) | Plan weekly requests as engine led opportunities priced against their real costs | superseded → D-0382 | designer | 2026-11-05 |
+| [D-0381](D-0381-use-normal-commission-forging-and-batch-request-results-and-.md) | Use normal commission forging and batch request results and prepare held captives for orders | accepted | designer | 2026-11-05 |
+| [D-0382](D-0382-make-requests-pursueable-through-targeting-preparation-and-s.md) | Make requests pursueable through targeting preparation and separate captive pools | proposed | designer | 2026-11-05 |
 <!-- index:end -->

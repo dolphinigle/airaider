@@ -1,11 +1,11 @@
 ---
 id: D-0380
 title: Plan weekly requests as engine led opportunities priced against their real costs
-status: proposed
+status: superseded
 date: 2026-11-05
 decided-by: designer
 supersedes: [D-0368]
-superseded-by:
+superseded-by: D-0382
 evidence: [E-0027, E-0028, E-0083, E-0084]
 sources: []
 ---
