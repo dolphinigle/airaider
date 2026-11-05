@@ -22,4 +22,4 @@ Occasional changing conditions, such as double harvest yield, to interrupt monot
 
 ## Source and priority
 
-Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim full feedback and the separate opening-loop proposal are in D-0362. Keep these ideas deferred while the designer reviews that proposal; no event rolls, request generation or achievement rewards have been implemented.
+Designer explicitly asked to “pls just record this first as todo or future todo for now.” Verbatim full feedback and the separate opening-loop proposal are in D-0362. D-0363 requires a new-feature proposal first and keeps these variety ideas deferred; no event rolls, request generation or achievement rewards have been implemented.

@@ -243,3 +243,7 @@ A sensible player, walked with `walk.mjs` (iteration 17): one quest a week (hard
 - **Weeks 180–240:** Lv 17–18; the first tier-4 items wait on Prestige and gold (median need tier still 3 at week 240); goods pile.
 
 **Risks the walk found** (for the bench): manpower, not goods, is the wall (one worker per need building and per Prestige building; rooms and captive cells gate growth); Prestige is a held level, so every non-Prestige buy is net negative and an early wrong buy can lock the opening until Disable; gold peaks mid-game (median about 10k) and goods pile late (about 1.9k WP) because tier 4 runs late; Prestige dips when its workers quest; a run whose two fighters are injured lives on easy quests until the Infirmary stands.
+
+## Next fast pass — after the new-feature stage (D-0363)
+
+Tune earned early Prestige/milestone pacing, meaningful needs/Morale gates, difficulty spread and combat readability together. Normal fights should resolve in fewer meaningful hits/actions than bosses; preserve readable watching rather than increasing playback speed. Measure simulation time, action count and GUI wall-clock pacing separately, and study actual Loop Hero combat as requested before choosing timing targets. Roughly 60-second fights and nearly uniform 98% board odds are designer reports, not a fresh calibrated result. This is a fast pass before the next designer playtest, not an instruction to launch the old full round-11 sweep. No values changed at this checkpoint.

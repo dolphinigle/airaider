@@ -153,3 +153,7 @@ None.
 24. The game has no win screen and no game-over; it plays on indefinitely (D-0309).
 25. Every screen in the weekly path is playable through the text UI on the same engine (D-0320, D-0322).
 26. Before End week, the player can see each good's production and use for the week (D-0308).
+
+## Approved next iteration: needs-driven direction (D-0363)
+
+The opening visibly motivates Prestige. Buildings answer pressures as they arise: Prestige makes Library useful, a level/Morale limit makes food/needs improvements useful, and workforce pressure makes recruitment useful. Guidance exposes these needs and options without a fixed mandatory construction chain. Feature details are proposed first; a fast balance pass follows the agreed implementation, then designer playtesting. Numerical Morale gates belong to that balance phase. Weekly-variety ideas remain deferred. Implementation has not started at the compaction checkpoint.

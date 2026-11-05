@@ -12,6 +12,10 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Every quantity is weekly:** Prestige held is recomputed each week from what the base has and did that week (D-0300).
 - **Prestige opens with the Library.** Until the Library is built, the Prestige bar and the Research screen stay closed (D-0300, D-0307).
 
+## Approved next iteration — pending the staged feature/balance work (D-0363)
+
+Prestige itself is the visible opening aspiration, motivated by an opening story/sequence and a reachable next milestone. Library helps satisfy that aspiration; a construction checklist does not replace it. Remove blanket standing-building Prestige in the staged pass, then tune initial income/research and milestone values together. The current implementation/numbers below remain unchanged at this compaction checkpoint. Exact milestone/reward ladder and presentation still need the new-feature proposal.
+
 ## Where Prestige comes from
 
 - **One system with Morale:** a Prestige building earns from the same four kinds of source as a need building: built things (tiers and upgrades), services (Jobs), relics (its one relic slot), and goods consumed (toggles) (D-0300).
