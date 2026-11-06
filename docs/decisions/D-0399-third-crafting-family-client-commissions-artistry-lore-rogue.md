@@ -26,6 +26,14 @@ Designer, verbatim (2026-11-06, recorded in D-0398): Doctor is a division; "i th
 
 **Recorded as an idea, not a ruling.** It would replace the "visible asks" part of the brief (question 2) with a hidden answer shown through a sketch, and rename Motifs "inspiration material". Claude's assessment and sample are in the session reply; the proposal text above is unchanged until the designer rules.
 
+### Designer's ruling on the guesswork idea (verbatim, 2026-11-06)
+
+> this minigame of guessing what the client want from images is not fun. so i think it should be ditched. lets go back to the drawing board. for the artistry/lore/roguelike what minigame do we awnt? at this point, save and record then ready for /compact first before we go back to the earlier drawing board and see where we let off. its just not fun guessing these
+
+The designer's reason, verbatim: "because ai has \"no intention\" behind the images".
+
+**Rejected (D-0401):** the guessing minigame, in every rendering. The minigame for Artistry, Lore and Roguery is open again. The rest of this proposal (the Chronicle, the visible brief and Ledger, Roguery's Tells sheet with Heat) is unchanged and still waiting for the designer.
+
 ## What the research found
 
 - **No game scores a made work against a client's open brief and the player's own history.** The parts exist separately (Warband poem tastes, CK3 poem themes and Legends, Sims mood paintings, Calico and Canvas scoring, Cultist Simulator aspects), so the combination is new: untested, not contradicted (Y, Z).
