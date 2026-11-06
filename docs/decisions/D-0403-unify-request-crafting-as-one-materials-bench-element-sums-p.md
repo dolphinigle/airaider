@@ -60,6 +60,12 @@ Open for the designer: exact top band with near caps; rerolls kept on a unit; st
 - **Orders:** 3 to 4 a week, mostly dealt at random; being unfillable is fine as long as one is not.
 - Tier II and III Materials, Combine, three-element requests and near caps return in later game stages.
 
+### Designer's three material groups (verbatim, 2026-11-06)
+
+> ok thats good. the reroll thing still neesd to be thought about, but the concept is good. i like this. so i think you still want to divide into three groups, by the material. Smithing/Tailoring/Craft, Alchemy/Medicine/Cooking, and Lore/Roguery/Artistry. The "elements" should be different for each. For example, Alchemy/Cooking element can be Fire/Water/etc. The smithing/tailoring is like Metal/etc. Lore/Artistry materials are inspirations. Materials can have traits too, eg Toxic for the alchemy/cooking (which gives -80% multiplier when used in cooking), etc. what do you think of this system?
+
+**Recorded:** three material groups, each with its own element set and its own materials: Pieces (Smithing, Tailoring, Crafting; elements like Metal), Goods (Alchemy, Medicine, Cooking; Fire, Water and so on), Inspirations (Lore, Roguery, Artistry). Materials may carry traits that change their value by use (Toxic: x0.2 in Cooking). The reroll design is still open (designer). Claude's reading and questions are in the reply of the same date.
+
 ## Consequences
 
 D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
