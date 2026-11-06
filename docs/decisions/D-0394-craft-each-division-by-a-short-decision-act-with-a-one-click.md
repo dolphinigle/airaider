@@ -14,6 +14,12 @@ sources: []
 
 Designer (D-0393 second reply), verbatim: "now the weakest part your research didnt even touch (wtf) is the crafting itself -- do it just "put random materials and go boom"? is that really what most games do? is there a fun minigame or something that widely used or soemthign? or fun? pls research properly wtf are you doing". The earlier proposal (D-0393 section 1) was exactly "preview, then confirm". E-0088 studied the act of crafting in three notes (`experiments/E-0088-*/notes/` H taxonomy and prevalence, I loved minigames, J turn-based and puzzle acts). Playable mocks: https://claude.ai/artifact/UqZCf14Kz34nDQQbeN762g . Nothing here is built or balanced.
 
+### Designer's reply to D-0394 (verbatim, 2026-11-06)
+
+> still not great. pls look around for more. is crafting really this shallow? what is a good core gameplay loop for this money making mech? eg do we want materials we found to have "type tag"? eg "type: weapon base" etc?
+
+D-0394 is therefore provisional. E-0089 studies the whole money-making loop (acquire, process, deliver, reinvest), whether materials should carry type tags, and how orders and demand work. The craft-act findings below stand as evidence.
+
 ## What the research says
 
 - **Yes, most games craft by recipe plus a button.** In the academic survey data ("Crafting in Games", DHQ 2017, 64 systems), 41 of 64 have no outcome variation, and 19 of the 28 item-making systems (68%) are a fixed recipe with a menu act; half of those are fully deterministic. Estimate for commercial games: 60–75% menu and press, 10–15% with a real input choice, under 10% where the act is a puzzle or minigame (H).
