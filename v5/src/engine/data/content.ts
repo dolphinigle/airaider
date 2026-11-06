@@ -18,7 +18,7 @@ export type BattleSkill = (typeof BATTLE_SKILLS)[number];
 export const COMMON_SKILLS = ['Nature', 'Athletics', 'Mining'] as const;
 /** D-0298: held only with a star of 1½★ or more. */
 export const SPECIFIC_SKILLS = [
-  'Cooking', 'Crafting', 'Tailoring', 'Survival', 'Performance', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
+  'Cooking', 'Crafting', 'Tailoring', 'Survival', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
   'Roguery', 'Animal Handling', 'Doctor', 'Alchemy',
 ] as const;
 export type WorkSkill = (typeof COMMON_SKILLS)[number] | (typeof SPECIFIC_SKILLS)[number];
@@ -39,13 +39,13 @@ export const SKILL_ATTR: Record<SkillName, Attr> = {
   'Holy Magic': 'CHA', 'Dark Magic': 'CHA', 'Animal Companion': 'CHA',
   // D-0298: the work skills
   Nature: 'INT', Athletics: 'CON', Mining: 'STR',
-  Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Performance: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
+  Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Artistry: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
   Intimidation: 'STR', Lore: 'INT', Smithing: 'STR', Roguery: 'DEX', 'Animal Handling': 'CHA', Doctor: 'INT', Alchemy: 'INT',
 };
 
 /** D-0298: minimum star to hold a skill (absent = no minimum beyond the kind's: common 1★, specific 1½★). */
 export const SKILL_MIN_STAR: Partial<Record<SkillName, number>> = {
-  Performance: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Alchemy: 3,
+  Artistry: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Alchemy: 3,
   'Fire Magic': 2, 'Frost Magic': 2, 'Lightning Magic': 2, 'Animal Companion': 2, 'Holy Magic': 3, 'Dark Magic': 3,
 };
 
@@ -68,7 +68,7 @@ export const GENDERS = ['man', 'woman'] as const;
 export const BACKGROUNDS: Record<string, SkillName[]> = {
   Soldier: ['Polearm', 'Weapon and Shield', 'Leadership'], Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Shooting', 'Survival', 'Animal Handling'],
   Thief: ['Dual Wield', 'Roguery'], Sailor: ['Single Weapon', 'Athletics'], Laborer: ['Two-handed', 'Athletics', 'Mining'], Thug: ['Unarmed', 'Intimidation'],
-  Bandit: ['Throwing', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Performance', 'Throwing', 'Negotiation'],
+  Bandit: ['Throwing', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Artistry', 'Throwing', 'Negotiation'],
   Cook: ['Cooking', 'Crafting'], Mercenary: ['Two-handed', 'Intimidation'], Monk: ['Unarmed', 'Lore', 'Nature'], Priest: ['Holy Magic', 'Doctor', 'Lore'],
   Apprentice: ['Fire Magic', 'Frost Magic', 'Lightning Magic', 'Lore'], Smith: ['Two-handed', 'Smithing', 'Mining'], Physician: ['Doctor', 'Alchemy'],
   Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Single Weapon'], Knight: ['Weapon and Shield', 'Leadership'],

@@ -7,6 +7,7 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
+import { needsRename, renameSkills } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
@@ -17,6 +18,7 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
+export { needsRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, levelWhy, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
@@ -64,9 +66,11 @@ export function newGame(opts: NewGameOpts): GameState {
 /**
  * A loaded save brought up to the rules now (the CLI's and the GUI's load paths). D-0331: a unit saved before weak abilities
  * gets them filled (the engine's pick, generic names) from a local rng seeded by the seed and its id, never s.rng. Returns
- * the save itself when nothing is missing, else a filled copy.
+ * the save itself when nothing is missing, else a filled copy. D-0410: the old skill name Performance is renamed Artistry throughout.
  */
 export function upgradeSave(input: GameState): GameState {
+  // D-0410: a save that still names the skill Performance loads as Artistry (the loaders back the file up first)
+  if (needsRename(JSON.stringify(input))) input = renameSkills(input);
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
   const inn = input.base.buildings.Inn;
   const staleSlots = !!inn && (inn.jobs[0]?.slots !== 1 || 'slot0' in inn.nodes || input.base.prestige.entries.some(e => e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));

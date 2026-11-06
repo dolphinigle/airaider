@@ -417,4 +417,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0408](D-0408-crafting-is-one-building-the-artisans-hall-with-pieces-at-bu.md) | Crafting is one building, the Artisans' Hall, with Pieces at Build and the Goods and Inspirations wings as upgrade nodes | superseded → D-0409 | claude | 2026-11-06 |
 | [D-0409](D-0409-gold-avenues-corrected-quests-are-the-war-room-only-the-craf.md) | Gold avenues corrected: quests are the War Room only; the crafting building structure is provisional and Claude may change it after playtest | accepted | designer | 2026-11-06 |
 | [D-0410](D-0410-rename-the-performance-skill-to-artistry.md) | Rename the Performance skill to Artistry | accepted | designer | 2026-11-06 |
+| [D-0411](D-0411-save-migration-for-the-artistry-rename-whole-word-rename-plu.md) | Save migration for the Artistry rename: whole-word rename plus backup on load | accepted | claude | 2026-11-07 |
 <!-- index:end -->

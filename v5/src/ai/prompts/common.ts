@@ -25,7 +25,7 @@ export const BATTLE_MOD: Record<string, string> = {
 /** D-0298: what each non-battle skill is about, so a check or a pick reads as a scene */
 export const SKILL: Record<string, string> = {
   Nature: 'plants and weather', Athletics: 'climbing and running', Mining: 'digging and rock', Cooking: 'food', Crafting: 'making and mending',
-  Tailoring: 'cloth and sewing', Survival: 'tracking and the wild', Performance: 'song and show', Negotiation: 'talk and bargains',
+  Tailoring: 'cloth and sewing', Survival: 'tracking and the wild', Artistry: 'art, song and show', Negotiation: 'talk and bargains',
   Leadership: 'leading people', Intimidation: 'threats', Lore: 'old writing and riddles', Smithing: 'metal and forges',
   Roguery: 'locks, traps and sneaking', 'Animal Handling': 'calming beasts', Doctor: 'wounds and sickness', Alchemy: 'potions and poisons',
   // D-0296: the battle skills as the way someone fights

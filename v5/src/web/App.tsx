@@ -3,7 +3,7 @@
 // screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { aiRequests, choices, newGame, step } from '../engine/index';
+import { aiRequests, choices, needsRename, newGame, step, upgradeSave } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { TopBar, StartScreen, Toasts, type Toast } from './shell';
@@ -33,6 +33,24 @@ const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
+/**
+ * The stored save, brought up to the rules. D-0410: a save that still names the skill Performance is copied to a backup key
+ * ("airaider.v5.save.bak-<n>") first, then stored again migrated, so this happens once.
+ */
+export function loadSave(): GameState | null {
+  try {
+    const raw = localStorage.getItem(SAVE);
+    if (!raw) return null;
+    const g = JSON.parse(raw) as GameState;
+    if (g?.v !== 5 || !needsRename(raw)) return g;
+    let n = 1;
+    while (localStorage.getItem(`${SAVE}.bak-${n}`) != null) n++;
+    localStorage.setItem(`${SAVE}.bak-${n}`, raw);
+    const up = upgradeSave(g);
+    store(SAVE, up);
+    return up;
+  } catch { return null; }
+}
 
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {

@@ -5,7 +5,7 @@ import { useCallback, useRef, useState, type Dispatch, type SetStateAction } fro
 import type { GameState } from '../engine/types';
 import { stockSummary, topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
-import { SAVE, load, type Prefs } from './App';
+import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { r1 } from './look';
 import { AiLog } from './ai-log';
@@ -116,7 +116,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
 // ------------------------------------------------------------ the start screen
 
 export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
-  const saved = load<GameState>(SAVE);
+  const saved = loadSave();
   const [msg, setMsg] = useState('');
   const file = useRef<HTMLInputElement | null>(null);
   return (

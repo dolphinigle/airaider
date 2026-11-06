@@ -17,7 +17,7 @@ The build contract for prototype v5 (D-0322, D-0323; carried over from `v4/ARCHI
 ```
 v5/
   src/engine/          pure game logic
-    index.ts           newGame, step (routes by command tag), choices (gathers every module's), upgradeSave (a loaded save brought up to the rules: D-0331 weak abilities), read helpers for UIs
+    index.ts           newGame, step (routes by command tag), choices (gathers every module's), upgradeSave (a loaded save brought up to the rules: D-0331 weak abilities, D-0411 the Performance → Artistry rename; `migrate.ts`, loaders back the save up first), read helpers for UIs
     types.ts, types/   GameState and every shape, one file per system: core (state, path, Command/Choice/GameEvent,
                        report, history), base, roster, quest, fight, text
     params.ts          every tunable (P)
