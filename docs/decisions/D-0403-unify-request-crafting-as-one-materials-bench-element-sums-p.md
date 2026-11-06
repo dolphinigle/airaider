@@ -28,6 +28,23 @@ Designer's proposal (verbatim, 2026-11-06), awaiting confirmation of the details
 
 **Recorded:** an element-to-type compatibility table is a later piece. Some elements do not apply to some request types (Water on a weapon). Water may therefore be a real element; the list in D-0299 (Fire, Ice, Thunder, Holy, Dark, Physical) is not final for materials. The compatibility table also keeps requests legal, since a request never asks for an element its type cannot take.
 
+### Proposed build (Claude, 2026-11-06; artifact https://claude.ai/artifact/SGC5oHurJ2kd2ZifrYxFGE)
+
+A **recipe** is a saved target; a **request** is a client's target. Both use one bench.
+
+- **Material:** Kind (D-0395), element amounts, star qualities (Style, Skill), a tier; stacks by identical profile.
+- **Match:** error = total difference of sums from target. 0 is a full match; 1 caps the band at Good; 2 caps at Fair; more is not deliverable.
+- **Quality:** average star on the asked quality, capped by the crafter's skill. Bands Miss, Fair, Good, Superb.
+- **Skill:** the request type picks the skill. Skill sets picks (2, 3, 4), the highest Material tier, the star cap and reroll labour.
+- **Currencies:** Reforge, Recast, Hone on a Material's star qualities, kept on the unit until it is used; elements never rerolled; minted by Alchemy on the same bench.
+- **Ladder:** tier I one element, tier II two, tier III three or large amounts; Alchemy Combine merges two tier I into a tier II.
+- **Orders:** built from the player's stock (D-0395 fill-path): about 60% fillable from stock, 30% one planned step, 10% long shots (E-0097).
+- **Type to skill:** Weapon/Armor Smithing; Clothes/Tapestry Tailoring; Furniture/Tool Crafting; Oil/Potion/Reagent Alchemy; Medicine/Bandage Doctor; Dish Cooking; Painting/Statue/Song Artistry; Book/Map Lore; Counterfeit/False papers Roguery.
+- **Alternatives considered** (per dial, in the artifact): match as cover-within-a-vessel or ratio-at-any-scale; rerolls per craft only or on the finished Piece; element sums as an affinity profile or potency; skill as tolerance or visibility.
+- **Shelved:** humour ratio bench, Fold and Edits on a Piece (D-0398); Chronicle, Motif hand, Heat, examiner looks (D-0399); D-0402 acts.
+
+Open for the designer: exact top band with near caps; rerolls kept on a unit; stock-built orders; Alchemy Combine; what an element sum does on worn gear; the element list and the type compatibility table; paper test first.
+
 ## Consequences
 
 D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
