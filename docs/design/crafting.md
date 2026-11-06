@@ -27,6 +27,10 @@ Each group has its own elements, Materials, shelf and Market stock. Group elemen
 - Bench: up to 3 Materials, element sums exact. Craftsmanship = average effective star; pay rises with it, the bonus adds 25%. Materials are consumed. "Suggest a set" fills the best exact set from stock (D-0394 Repeat best).
 - **Reroll:** costs a currency (Alchemy-minted) and a bench action; redraws a Material's qualities only; Path-of-Exile risk, no keep-old, no undo (D-0403).
 
+## The Crafting desk (D-0405)
+
+Crafting has its own screen, separate from the Contracts Office. Tabs for Pieces, Goods and Inspirations (a tab appears when its first workshop is built); each shows the week's 3 to 4 client requests, the Materials shelf grouped by element, the bench with Suggest a set, and reroll. Crafters are the group's workshop workers; the Job's skill is the skill tested. **Labour a week = their total work points, one craft each**, in place of the Job's usual good. The hardest request you can take follows the best BASE skill among them (sketch: Tier I from 1, II from 4, III from 7). Materials come from the Market and quest drops; buying them is the gold sink.
+
 ## Later, not slice 1
 
 Tier II/III Materials, three-element requests, Alchemy Combine, near-miss bands, pick count 2/3/4, the Chronicle as a source of Inspirations, Roguery's examiner check and Heat. Shelved: D-0398 ratio bench, Fold and Edits-on-a-Piece; D-0399 Motif hand.

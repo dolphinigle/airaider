@@ -16,13 +16,17 @@ BASE skill level is permanent XP-earned level **before modifiers**. Skill traini
 
 Character EXP stopping does not block otherwise legal skill learning. Working students can earn character EXP up to their unit ceiling and relevant skill EXP; prisoners earn skill EXP only. Apply normal output modifiers afterward; do not confuse modified working skill with base qualifications.
 
-## Teacher/student WP
+## Trainer rows and student places (D-0405, D-0385, D-0386)
 
-One unified menu, real building/trainer capacity. Each staffed trainer supports1 student, upgraded to2; trainer-slot growth brings associated student places. Teacher WP determines amount taught. No active coach means no usable seats, and no self/cyclic/double work/quest/loan/lesson assignments. Working actors teach, not sale-only prisoners.
+The Training Ground has **trainer slots**. A staffed trainer slot opens **one student place**; an upgrade makes it two. No student place exists without a staffed trainer, and each student is assigned to one trainer. The student picks a skill they already hold and a target BASE level; progress builds over weeks and shows goal, progress, weeks left and blockers.
 
-Recommended starting rate derives each student's output from teacher WP; exact rates/fees/upgrades are tunable. Lessons progress toward a chosen known skill/BASE target; completed/paused/away/genuinely blocked lessons do not charge for zero work. Teacher talent/support and learner soft caps remain meaningful.
+**A trainer teaches a skill only up to the trainer's own BASE level in it.** Training therefore spreads a skill but cannot raise the top of it; the top rises by working the skill or hiring a better person. Pace and amount come from the trainer's work points (coaching skill as shipped). The trainer's week is teaching (no quest, loan or other job); the student's home job is saved but idle; no self or cyclic teaching; paused or blocked programs charge nothing. Merc students also earn permitted character XP. Rates are placeholders (balance later).
 
-## Docile preparation and other lessons
+## Docile and prisoners (shelved)
+
+The Prisoner/Thrall split, Docile and prisoner lessons are shelved (D-0404); the text below is D-0389 history, not current build scope.
+
+### Docile preparation and other lessons
 
 **Docile is earned, not rolled.** A non-Docile prisoner can enter Docile preparation; that preparation requires a trainer holding **Intimidation** and accumulates required WP. Completion grants the Docile eligibility state. It does not itself require Docile. Only then may the prisoner receive ordinary skill lessons.
 

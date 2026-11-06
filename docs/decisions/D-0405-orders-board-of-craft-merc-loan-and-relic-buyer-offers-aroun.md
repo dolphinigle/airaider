@@ -1,7 +1,7 @@
 ---
 id: D-0405
 title: Contracts Office board (Supply, Merc loan, Relic buyer), a separate Crafting desk, and teacher/student training slots
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-06
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
@@ -28,7 +28,7 @@ Second round:
 
 Claude: the needs-goods-off-the-board recommendation was wrong (D-0389 section 6 and D-0391 rule 4 keep goods orders), so Supply stays. The "fixed program" reading of (2) was wrong. The teacher and student slot design is in D-0385 (designer quote: "the amount traind should depend on the trainer. New trainer slot unlocks new 'student' slot that gets trained. Each trainer trains 1-2 captives (dependng on upgrades)") and D-0386 "Trainer/student workpoints".
 
-## Decision (proposed; the designer has not formally accepted)
+## Decision (accepted 2026-11-06)
 
 1. **Contracts Office board:** three offers a week, random from three kinds. **Supply** (deliver named home stock; quoted gold above value, below the Market's buy price; finite demand). **Merc loan** (a merc with the named BASE skill, whole week, fixed fee plus skill XP). **Relic buyer** (permanent transfer, fixed price above floor). Mostly unfillable is fine if one is fillable. Cut for now: thrall loans, prisoner orders, competitions, variable relic prices. Needs goods never sell on the Market (D-0301).
 2. **Crafting desk (designer: craft is separate, its own UI):** a separate screen with tabs for Pieces, Goods and Inspirations (a tab appears when its first workshop is built). It holds D-0403 whole: the week's 3 to 4 client requests, the Materials shelf grouped by element, the bench with Suggest a set, and reroll. The Contracts Office never lists crafts. Crafters are the group's workshop workers; the Job's skill is the skill tested; labour a week = their total work points, one craft each, in place of the Job's usual good. Hardest request by the best BASE skill among them (sketch: Tier I from 1, II from 4, III from 7). Materials from Market and quest drops; buying is the gold sink.
@@ -45,4 +45,10 @@ If accepted: design/requests.md becomes the Contracts Office board (Supply, Merc
 
 ## Open
 
-Does the student pick the skill (drawn that way) or is it fixed by the trainer's Job? The Broker job at the Contracts Office. Materials beyond Market and drops.
+Resolved by the designer ("for the 'i assumed' its up to u"): the student picks the skill, from skills both hold, up to the trainer's level. The Broker job at the Contracts Office. Materials beyond Market and drops.
+
+## Acceptance (2026-11-06), verbatim
+
+> yes that consequence is correct. for the "i assumed" its up to u. ok next
+
+The consequence (training spreads a skill but cannot raise the top of it) is confirmed. The skill-pick question is left to Claude: the student picks. Read as acceptance of D-0405 as drawn; the Broker job and Materials beyond Market and drops stay open details for Claude.

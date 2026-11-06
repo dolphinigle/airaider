@@ -57,7 +57,7 @@ A new building unlocks optional [requests](requests.md), integrated beside the s
 | Captives | Torture Chamber | Captive master (Intimidation, 4; mercs only) | Discipline: the room |
 | Quest | War Room | none | quest quality; reward targeting at T2 |
 | Quest | Inn | Recruiter (Leadership, 1; included with Build, D-0349) | recruit tickets each week |
-| Quest | Training Ground | Trainer (Leadership, 1) + Trainee (any merc, 2) | XP for trainees |
+| Quest | Training Ground | Trainer slots (Leadership), each with attached Student places (1, upgrade 2) (D-0405; shipped: Trainer 1 + Trainee 2) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (any captive, 2) | XP for trainees |
 | Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
 

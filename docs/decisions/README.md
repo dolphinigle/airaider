@@ -411,5 +411,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0402](D-0402-third-family-acts-frieze-artistry-concordance-lore-copy-run-.md) | Third family acts: Frieze (Artistry), Concordance (Lore), Copy Run and Cover (Roguery) | rejected → D-0403 | designer | 2026-11-06 |
 | [D-0403](D-0403-unify-request-crafting-as-one-materials-bench-element-sums-p.md) | Unify request crafting as one materials bench: element sums plus star bonus | accepted | designer | 2026-11-06 |
 | [D-0404](D-0404-split-captives-into-prisoners-stock-drill-and-orders-and-thr.md) | Split captives into Prisoners (stock, Drill and Orders) and Thralls (workers), starting from six core issues; trim D-0389 to a first slice | proposed | designer | 2026-11-06 |
-| [D-0405](D-0405-orders-board-of-craft-merc-loan-and-relic-buyer-offers-aroun.md) | Contracts Office board (Supply, Merc loan, Relic buyer), a separate Crafting desk, and teacher/student training slots | proposed | designer | 2026-11-06 |
+| [D-0405](D-0405-orders-board-of-craft-merc-loan-and-relic-buyer-offers-aroun.md) | Contracts Office board (Supply, Merc loan, Relic buyer), a separate Crafting desk, and teacher/student training slots | accepted | designer | 2026-11-06 |
 <!-- index:end -->
