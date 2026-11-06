@@ -1,7 +1,7 @@
 ---
 id: D-0406
 title: Weekly events: a first list of 18 one-week conditions on existing systems, dealt by a small director with a none weight, spacing and calm after hard weeks
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-06
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
@@ -24,11 +24,11 @@ Next item in the redesign queue after D-0405. D-0372 (accepted by the designer, 
 
 Claude's reading: "X bad" means rejected, as in the designer's earlier "hosting bad" (D-0372). So Shortage of X (an event that changed order pay) and program pace are dropped, along with Garrison Levy, Collector in Town and Wedding Season. One consequence to check: workshop output is also the bench's labour (D-0405), so a Smithy Slump halves that week's Smithing crafts; it is workshop-wide, not a change to any request.
 
-## Decision (proposed; the designer has not ruled on revision 2)
+## Decision (accepted 2026-11-06)
 
 1. **What an event is:** a one-week condition shown at the start of the week before planning, bending one existing system. It re-prices a choice the player already makes and never adds a task. It never touches order pay or craft requests (designer). Engine picks type, target, effect and tier; the AI writes only the title and one flavour line.
 2. **Rules that never bend:** no permanent loss, nothing taken before the player can act, selling always works (D-0301), a bad event always carries an engine-written answer line naming the player's own stock and matching people or buildings, no raids, disease or betrayal.
-3. **Families (placeholders, about 85 events from 8 shapes):**
+3. **Families (placeholders, about 85 events from 8 shapes; each event has its own name, listed in design/events.md; workshop events are called Output down/up, never "slump"):**
    - **Workshop Slump** (bad): the whole building's output mild -10% or strong -50%, one per production building (Farm, Pasture, Hunter's Lodge, Work Yard, Mine, Workshop, Tailor, Smithy, Alchemy Lab, Kitchen, Icehouse, Shrine, Ritual Site, Pyre, Laboratory). **Workshop Boom** (good): mild +10% or strong +50%, same 15 buildings.
    - **Need Drain** (bad): one need drains x2, one per need (Hygiene, Food, Drink, Clothing, Entertainment, Medicine). **Need Met Free** (good): one need is met free; every item of that need switches ON automatically for that week only, uses no stock, and the player's own toggles return next week.
    - **Free Stuff** (good): a free recruit of a random star (needs a free room; Inn star odds), a free goods bundle, a free Unknown.
@@ -41,10 +41,16 @@ Claude's reading: "X bad" means rejected, as in the designer's earlier "hosting 
 
 Page and director simulator: https://claude.ai/artifact/XKFY1WeTxBxUQRn9jMqxgi
 
+## Designer rulings on revision 2 (2026-11-06), verbatim
+
+> rename the events so they are not just xxx slumps. other than that the rest should be balancer thing. craft exempt until we test it
+
+Claude's reading: this accepts D-0406 with the rename, leaves density, forecast, scariness, weights, magnitudes, cooldowns and director spacing to the balancer, and **exempts crafts**: output events change a building's goods output only and do not change the Crafting desk's labour until tested. The 60 workshop names and 12 need names are in design/events.md.
+
 ## Consequences
 
 If accepted: a new design page (events), loop.md's weekly path gains the event banner, balancer gets an events item and links Quest Danger to BT-003 (quests near 98%). Seasons, chains and recurring town characters are later layers. Density at one a week is the riskiest point (DD shows about one in 8 to 10 weeks, mostly good) and needs a playtest.
 
 ## Open questions for the designer
 
-1. Dense (two slots, recommended) or sparse? 2. A one-line forecast of next week (recommended yes)? 3. How scary should Quest Danger get; should a failed quest cost more than usual injuries (needs a rule beyond "nothing permanent")? 4. Should crafts be exempt from workshop events?
+None for the designer: density, the optional forecast line and scariness are the balancer's; crafts are exempt (see above).
