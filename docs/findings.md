@@ -115,6 +115,7 @@ Rules:
 - **Passing a stored personal speech example into the existing run request needs no extra call.** E-0080 traces Persona, personality traits, speech guide and speechExample through party/solo prompt rendering, retains old optional-field compatibility and unchanged RNG; no live-model quality claim. (E-0080)
 - **Two personal speech examples can use the existing recruit and run calls.** E-0081 validates a distinct pair, verifies storage/run data flow and shared GUI/CLI display access, preserves old single-example saves without a duplicated backfill, and keeps gameplay RNG unchanged. No new live-model quality claim or AI call. (E-0081)
 - **RimWorld offers several resource commitments beyond combat: goods, lent specialists, guest/prisoner capacity, commissions and explicit paid burdens.** E-0082 catalogues documented Core/five-DLC quests and incidents with coverage gaps; these are reference patterns for weekly requests, not proof of airaider balance or fun. (E-0082)
+- **RimWorld money mostly comes from making goods whose quality and category multiply value; trading is deliberately a loss (buy 140%, sell 60%) and demand is finite.** Our paths should pay for making and finding things, not arbitrage. (E-0086)
 
 ## Doesn't work
 
