@@ -13,6 +13,7 @@ import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
 import { baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach } from '../roster';
 import { err, findUnit, info, round1 } from '../util';
+import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, buildingMods, jobsOf, workerMods, workerW } from './rules';
 
 export const TRAINING = 'Training Ground';
@@ -44,10 +45,11 @@ export function placesLeft(s: GameState, trainer: string): number {
 export const studentsOf = (s: GameState): Merc[] => s.roster.mercs.filter(m => !trainersOf(s).some(t => t.id === m.id));
 export const isTrainer = (s: GameState, unit: string): boolean => trainersOf(s).some(t => t.id === unit);
 
-/** Who is away on the quest this week: a full squad (End week sends only a full one). */
+/** Who is away this week: a full squad on the quest (End week sends only a full one) and the mercs on a Merc loan (D-0405). */
 export function awayNow(s: GameState): string[] {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
-  return s.phase === 'plan' && q && plan.squad.length === q.size ? plan.squad : [];
+  const squad = s.phase === 'plan' && q && plan.squad.length === q.size ? plan.squad : [];
+  return [...squad, ...loanedOut(s).filter(u => !squad.includes(u))];
 }
 
 /** A trainer's output in WP a week as runHomeWork counts it (toggles not counted): W × (1 + worker mods) × (1 + building mods) × efficiency. */
@@ -95,8 +97,8 @@ export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s
   if (lessonsOf(s).filter(x => x.trainer === trainer.id).findIndex(x => x.student === l.student) >= per) {
     return pause(`no free student place: ${trainer.name} has ${per}${per < P.training.placesUpgraded ? ' (the Student place 2 upgrade is dark or not bought)' : ''}`);
   }
-  if (away.includes(trainer.id)) return pause(`${trainer.name} is away on the quest`);
-  if (away.includes(student.id)) return pause(`${student.name} is away on the quest`);
+  if (away.includes(trainer.id)) return pause(`${trainer.name} is away ${loanedOut(s).includes(trainer.id) ? 'on loan' : 'on the quest'}`);
+  if (away.includes(student.id)) return pause(`${student.name} is away ${loanedOut(s).includes(student.id) ? 'on loan' : 'on the quest'}`);
   if (isTrainer(s, student.id)) return pause(`${student.name} is a trainer: a trainer's week is teaching`);
   if (isPatient(s, student.id)) return pause(`${student.name} is resting in the Infirmary`);
   if (level >= l.target) return pause(`target reached (Lv ${l.target}): stop it or set a higher target`);

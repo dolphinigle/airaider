@@ -15,6 +15,7 @@ import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, buildingMods } from './rules';
 import { makeBuilding } from './actions';
 import { dropLessons } from './training';
+import { dropLoans } from '../contracts/read';
 
 export { applyBaseCommand, awayCost, baseChoices, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
@@ -77,4 +78,5 @@ export function evictUnit(s: GameState, unit: string): void {
   }
   delete s.base.noAccess[unit];
   dropLessons(s, unit); // D-0405: its programs end with it
+  dropLoans(s, unit);   // D-0405: an accepted Merc loan goes back on the board
 }

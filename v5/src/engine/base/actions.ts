@@ -10,6 +10,7 @@ import { effLevel, effLevelText } from '../roster';
 import { allUnits, err, findUnit, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
+import { awayIds, loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotOpen, slotScore, slotWants, workerMods, workerW,
@@ -75,7 +76,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
  * Keeper off its Job dimmed the base with no warning while the projection read last week's output).
  */
 export function projectDims(s: GameState, delta: number): { held: number; dims: { label: string; eff: number }[] } {
-  const src = prestigeSources(s, projectedPrestigeOutput(s, s.phase === 'plan' ? s.quest.plan.squad : []));
+  const src = prestigeSources(s, projectedPrestigeOutput(s, s.phase === 'plan' ? awayIds(s) : []));
   const held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + delta + 1e-9);
   return { held, dims: dimsAt(s, held) };
 }
@@ -83,7 +84,7 @@ export function projectDims(s: GameState, delta: number): { held: number; dims: 
 /** Needs whose building stands lit but has no worker home this week (the squad's slots idle, D-0320): flagged on End week,
  *  since one unserved week drops every merc's Morale level at once (E-0039 playtest r4). */
 export function unstaffedNeeds(s: GameState): { need: string; building: string }[] {
-  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
+  const away = new Set(s.phase === 'plan' ? awayIds(s) : []); // the planned squad and the mercs on loan (D-0405)
   const taught = taughtStudents(s, awayNow(s)); // D-0405: a taught student's home Job idles, so they serve nothing this week
   return Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
@@ -121,7 +122,7 @@ export function dreadStatus(s: GameState): { dread: string; building: string; bu
  * are standing (D-0320): the squad's slots idle, so the player plans who goes and who serves.
  */
 export function awayCost(s: GameState, squad: string[]): { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } {
-  const gone = new Set(squad), ms = s.roster.mercs, taught = taughtStudents(s, squad); // D-0405: taught students' home Jobs idle too
+  const gone = new Set([...squad, ...loanedOut(s)]), ms = s.roster.mercs, taught = taughtStudents(s, [...gone]); // D-0405: taught students' home Jobs idle too
   const needs = Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
     if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need) || needFree(s, need)) return []; // D-0406: a need met free serves with nobody home
@@ -136,7 +137,7 @@ export function awayCost(s: GameState, squad: string[]): { needs: { need: string
     return [{ need, building, morale, text }];
   });
   const held = (away: string[]): number => Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0);
-  return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 };
+  return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 }; // projectedPrestigeOutput adds the loans itself, so both sides count them
 }
 
 /**

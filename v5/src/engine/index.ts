@@ -12,6 +12,7 @@ import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
+import { applyContractsCommand, contractsChoices, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
@@ -33,14 +34,15 @@ export {
 } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, quickQuest, restOfRun, worthOf } from './fight';
-export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar } from './week';
-export type { WeekPreview } from './week';
+export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
+export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
+export { OFFICE, awayIds, boardSize, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
-const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> = {
+const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
@@ -48,6 +50,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> =
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',
+  offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
 const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); // free text; D-0324's make-until target takes any number
@@ -56,7 +59,7 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); /
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
-    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] },
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] }, contracts: newContracts(),
     report: null, history: [], tally: {}, nextId: 1,
   };
   s.roster.mercs = starters(s);
@@ -88,8 +91,9 @@ export function upgradeSave(input: GameState): GameState {
   // D-0405: a Training Ground saved with the old Trainee Job (two Jobs, a Trainee slot node) becomes trainer slots with student places
   const tg = input.base.buildings['Training Ground'];
   const staleTraining = !Array.isArray(input.base.lessons) || (!!tg && (tg.jobs.length !== 1 || 'slot1' in tg.nodes));
-  if (!staleSlots && !freeUnlocks.length && !staleTraining && input.events && units(input).every(m => Array.isArray(m.weak))) return input;
+  if (!staleSlots && !freeUnlocks.length && !staleTraining && input.events && input.contracts && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
+  s.contracts ??= newContracts(); // D-0405: a save from before the Contracts Office starts with an empty board (the next week's deal fills it)
   s.events ??= { active: [], past: [] }; // D-0406: a save from before the weekly events starts with none (the next week's draw begins them)
   s.base.research = s.base.research.filter(name => !freeUnlocks.includes(name));
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
@@ -128,6 +132,7 @@ export function step(input: GameState, cmd: Command): StepResult {
     case 'base': applyBaseCommand(s, cmd as Parameters<typeof applyBaseCommand>[1], ev); break;
     case 'roster': applyRosterCommand(s, cmd as Parameters<typeof applyRosterCommand>[1], ev); break;
     case 'quest': applyQuestCommand(s, cmd as Parameters<typeof applyQuestCommand>[1], ev); break;
+    case 'contracts': applyContractsCommand(s, cmd as Parameters<typeof applyContractsCommand>[1], ev); break;
     case 'text': applyAiText(s, cmd as Extract<Command, { t: 'aiText' }>, ev); break;
     default: err(ev, `unrouted command ${cmd.t}`);
   }
@@ -139,5 +144,5 @@ export function step(input: GameState, cmd: Command): StepResult {
 
 /** Every legal command right now: the open screen's system choices first, navigation last. */
 export function choices(s: GameState): Choice[] {
-  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
+  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
 }

@@ -4,7 +4,7 @@
 
 import type { BuildingState, GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput } from '../../engine/index';
+import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput, awayIds } from '../../engine/index';
 import { SKILL_ICON, findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -27,7 +27,7 @@ export function jobMakes(b: BuildingState, k: number): string {
 }
 
 export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState; k: number } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(s.quest.plan.squad);
+  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(awayIds(s));
   const assign = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === k);
   const needShort = !!NEED_OF[b.name] && !js.workers.some(w => !away.has(w));
   return (
@@ -64,7 +64,7 @@ export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState;
 }
 
 export function Jobs({ s, cs, send }: ScreenProps) {
-  const away = new Set(s.quest.plan.squad), idle = idleUnits(s);
+  const away = new Set(awayIds(s)), idle = idleUnits(s);
   const bs = byPos(s).filter(b => b.jobs.length);
   const needIdle = bs.filter(b => NEED_OF[b.name] && !b.jobs.some(j => j.workers.some(w => !away.has(w))));
   const out = Object.entries(s.base.flows).filter(([g, f]) => (s.stock[g] ?? 0) < 0.05 && f.used > 0).map(([g]) => g);

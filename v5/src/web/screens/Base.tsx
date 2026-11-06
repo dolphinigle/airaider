@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf } from '../../engine/index';
+import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf, awayIds, loansOf } from '../../engine/index';
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
@@ -13,12 +13,12 @@ import { BuildingArt } from './kit';
 import type { ScreenProps } from './props';
 
 const DOORS: [string, string, string][] = [
-  ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
+  ['weekplan', 'Week plan', '📋'], ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['contracts', 'Contracts Office', '📜'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
   ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'],
 ];
 
 function Tile({ s, b, cs, send, hit }: { s: GameState; b: BuildingState; hit?: boolean } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const away = new Set(s.quest.plan.squad);
+  const away = new Set(awayIds(s));
   const door = b.name === 'Dormitory' ? byId(cs, 'dorm') : b.name === 'Captive Quarters' ? byId(cs, 'cells') : findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
   const workers = b.jobs.flatMap(j => j.workers), open = b.jobs.reduce((a, j) => a + Math.max(0, j.slots - j.workers.length), 0);
   const hasSlots = b.jobs.some(j => j.slots > 0);
@@ -91,6 +91,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
           <h3>This week</h3>
           {q ? <div className="row">{plan.squad.map(id => <Face key={id} m={unitById(s, id)} away />)}<span><b>{q.title}</b> <span className="note">· {plan.squad.map(id => unitById(s, id)?.name).join(', ')} away; their Jobs idle</span></span></div>
             : <p className="note">No quest: everyone works at home.</p>}
+          {loansOf(s).map(o => <div key={o.id} className="row"><Face m={unitById(s, o.unit!)} away /><span><b>{unitById(s, o.unit!)?.name}</b> <span className="note">· on loan to {o.client} ({o.skill}, {o.fee} gold at End week); their Job idles</span></span></div>)}
           {idle.length > 0 && <div className="row"><span className="flag">No Job</span>{idle.map(id => <Face key={id} m={unitById(s, id)} />)}<span className="note">{idle.map(id => unitById(s, id)?.name).join(', ')}</span></div>}
         </div>
         <div className="box">

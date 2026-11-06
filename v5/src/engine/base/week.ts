@@ -8,6 +8,7 @@ import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLin
 import { allUnits, round1 } from '../util';
 import { gearQuality } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
+import { loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
@@ -41,7 +42,8 @@ const outputToggles = (s: GameState, b: BuildingState, act: Record<string, numbe
  * Toggles run only if the stock covers their input (D-0308); production makes ticked goods lowest stock first (D-0300);
  * the Infirmary's Doctor heals Patients (D-0305). Sets base.flows (made) and base.output. `away`: the squad (slots idle, D-0320).
  */
-export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): WorkLine[] {
+export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): WorkLine[] {
+  const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
   const gone = new Set(away), lines: WorkLine[] = [];
   const taught = taughtStudents(s, away); // D-0405: a taught student's home Job idles this week
   s.base.flows = {};
@@ -178,7 +180,7 @@ function openSlotCount(s: GameState): number {
  * week). runHomeWork's formula without its side effects: a toggle counts if the stock covers it now.
  */
 export function projectedPrestigeOutput(s: GameState, away: string[]): Record<string, number> {
-  const gone = new Set(away), out: Record<string, number> = {}, taught = taughtStudents(s, away);
+  const gone = new Set([...away, ...loanedOut(s)]), out: Record<string, number> = {}, taught = taughtStudents(s, [...gone]);
   for (const b of Object.values(s.base.buildings)) {
     if (!isPrestigeBuilding(b.name)) continue;
     const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');

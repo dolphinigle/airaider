@@ -14,7 +14,12 @@ import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
+import { weekPlan } from './plan';
+import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
 import { clone, err } from '../util';
+
+export { weekPlan } from './plan';
+export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {
   wages: number;
@@ -71,9 +76,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['jobs', 'training', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  jobs: 'Job board', training: 'Training Ground', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -87,12 +92,15 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground'])) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'])) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'roster') s.roster.captives.forEach((m, i) => out.push({ id: `c${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
+    if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
+    // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
+    if (sc === 'weekplan') weekPlan(s).warnings.forEach((w, i) => { if (w.fix) out.push({ id: `wf${i + 1}`, label: `${w.fix.label}: ${w.text}`, group: 'fix', cmd: { t: 'open', screen: w.fix.screen, ...(w.fix.id ? { id: w.fix.id } : {}) } }); });
     if (sc !== 'base' && sc !== 'board') out.push({ id: 'back', label: `Back to the ${mainScreen(s) === 'board' ? 'quest board' : 'base'}`, cmd: { t: 'back' } });
   }
   if (s.phase === 'reward' && sc === 'reward') out.push({ id: 'next', label: 'On to the base report', cmd: { t: 'continue' } });
@@ -151,13 +159,15 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.captives].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   homeComing(s, ev);                              // 2. HP full, injuries stay (D-0305)
-  liftDims(s, away);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
-  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320)
+  const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
+  liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
+  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
   const used = consumeNeeds(s, ev);               // 4. need and dread baskets (D-0300, D-0302)
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
+  const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -169,7 +179,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...lessonSummary(s, work, away), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...contractLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
@@ -183,6 +193,7 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   newWeekRoster(s);
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
+  dealBoard(s, ev);                               // D-0405: the Contracts Office's offers, from the Broker's last week of work
   s.phase = 'plan';
   s.screen = { name: 'board' };
   ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
@@ -224,7 +235,7 @@ export function topBar(s: GameState): { week: number; gold: number; prestige: { 
 /** Units with no Job and not away: flagged before End week (loop.md Open details). */
 export function idleUnits(s: GameState): string[] {
   const working = new Set(Object.values(s.base.buildings).flatMap(b => b.jobs.flatMap(j => j.workers)));
-  const away = new Set(s.quest.plan.squad);
+  const away = new Set(awayIds(s)); // the squad and the mercs on loan (D-0405)
   return [...s.roster.mercs, ...s.roster.captives].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
 }
 
@@ -250,5 +261,6 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
+    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic > 0 ? { contracts: { ...s.contracts.taken } } : {}),
   };
 }

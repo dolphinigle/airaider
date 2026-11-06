@@ -16,7 +16,7 @@ import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/typ
 import {
   P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
-  baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf,
+  baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -61,6 +61,8 @@ export const HABITS = {
   unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
+  brokerSlot: 58,         // the Contracts Office's Broker ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
+  contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
 };
 
 // ------------------------------------------------------------ small reads
@@ -144,7 +146,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -410,6 +412,7 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
   if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === 'Training Ground' || b === 'Training Pit') return 20;
+  if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0405: the Broker's week is what deals the offers (E-0068: the bot must value the new gate)
   return 20;
 }
 
@@ -462,7 +465,7 @@ const staffedBuildings = (s: GameState): Set<string> => {
 
 function staffing(s: GameState, goals: Candidate[]): Staffing {
   const top = goals[0];
-  const units = allUnits(s), away = new Set(s.quest.plan.squad);
+  const units = allUnits(s), away = new Set(awayIds(s)); // the squad and the mercs on a Merc loan (D-0405) take no slot
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
     if (!s.base.buildings[b]) continue;
@@ -555,7 +558,7 @@ function lessonAct(s: GameState): Act | null {
     const st = lessonStatus(s, l);
     if (!st.teaching && /^(target reached|trainer too low|skill capped|no free student place)/.test(st.reason)) { const a = listed(s, at, { t: 'endLesson', student: l.student }); if (a) return a; }
   }
-  const trainers = trainersOf(s).filter(t => placesLeft(s, t.id) > 0), squad = new Set(s.quest.plan.squad);
+  const trainers = trainersOf(s).filter(t => placesLeft(s, t.id) > 0), squad = new Set(awayIds(s));
   if (!trainers.length) return null;
   const trainerJobs = desiredJobs(s).want;
   let best: { student: Merc; trainer: Merc; skill: string; v: number } | null = null;
@@ -569,6 +572,36 @@ function lessonAct(s: GameState): Act | null {
   }
   if (!best || best.v < 1) return null;
   return listed(s, { screen: 'training', id: best.student.id }, { t: 'lesson', student: best.student.id, trainer: best.trainer.id, skill: best.skill, target: baseLevel(best.trainer, best.skill as never) });
+}
+
+// ------------------------------------------------------------ the Contracts Office board (D-0405)
+
+/**
+ * What a player does with the week's offers: fills a Supply from stock the base can spare (beyond a couple of weeks of use and a
+ * cost material's stock), sells a relic beyond the ones kept for slots when the fixed price beats the Market floor, and loans
+ * out a merc the wanted Jobs leave idle (it costs nothing, and pays the fee and skill XP), the best-paying ask first.
+ */
+function contractsAct(s: GameState): Act | null {
+  if (!s.base.buildings['Contracts Office'] || !s.contracts.offers.some(o => o.status === 'open')) return null;
+  const at: Target = { screen: 'contracts' }, cs = peek(s, at).filter(c => c.cmd.t === 'offer');
+  if (!cs.length) return null;
+  const want = desiredJobs(s).want, busy = new Set(lessonsOf(s).flatMap(l => [l.student, l.trainer]));
+  const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => a.star - b.star), sellable = new Set(loose.slice(0, Math.max(0, loose.length - HABITS.keepRelics)).map(r => r.id));
+  let best: { c: Choice; v: number } | null = null;
+  for (const c of cs) {
+    const cmd = c.cmd as Extract<Command, { t: 'offer' }>, pv = c.preview as Record<string, unknown>, gold = Number(pv.gold ?? 0);
+    let v = -1;
+    if (pv.good) { // Supply
+      const g = String(pv.good), keep = Math.max(HABITS.contractKeepWeeks * (s.base.flows[g]?.used ?? 0), wantedGoods(s).has(g) || nowGoods(s).has(g) ? HABITS.materialStock : 0);
+      if ((s.stock[g] ?? 0) - Number(pv.qty) >= keep) v = gold;
+    } else if (cmd.relic) { // Relic buyer
+      if (sellable.has(cmd.relic) && gold > Number(pv.floor ?? Infinity)) v = gold;
+    } else if (cmd.unit) { // Merc loan: only a unit no wanted Job, lesson or squad place needs
+      if (!want.has(cmd.unit) && !busy.has(cmd.unit)) v = gold;
+    }
+    if (v >= 0 && (!best || v > best.v + 1e-9)) best = { c, v };
+  }
+  return best ? { at, cmd: best.c.cmd } : null;
 }
 
 // ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most
@@ -796,6 +829,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
+  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30; // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
   return v - 45 * unbuilt; // finish what it started first
 }
 

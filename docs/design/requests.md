@@ -1,6 +1,6 @@
 # Contracts Office board
 
-The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic buyer. Crafting has its own screen ([crafting.md](crafting.md)). **Accepted by D-0405; not implemented.** Thralls and Prisoner Orders are shelved (D-0404); older request drafts (D-0362 to D-0389) are history except where cited.
+The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic buyer. Crafting has its own screen ([crafting.md](crafting.md)). **Accepted by D-0405; built (D-0418, 2026-11-07).** Thralls and Prisoner Orders are shelved (D-0404); older request drafts (D-0362 to D-0389) are history except where cited.
 
 ## Offers (D-0405, D-0389, D-0391)
 
@@ -14,4 +14,15 @@ The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic
 - Harder offers raise the level or add a second meaningful condition. Terms and due dates never reset on acceptance, reassignment or reload; delivery is the player's confirmation.
 - Needs goods never sell on the Market (D-0301); Supply is the only route for home stock to become gold. No new currency, no automatic Prestige payout.
 - Cut for now: thrall loans, prisoner orders, competitions, variable relic prices, War Room leanings (D-0390 point 5, D-0404). Rejected: hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans.
-- Engine owns every number, eligibility and result; the AI writes client, purpose and title, and result flavor rides the end-of-week batch (D-0389 section 8). Open: the Broker job.
+- Engine owns every number, eligibility and result; the AI writes client, purpose and title, and result flavor rides the end-of-week batch (D-0389 section 8). Today the engine writes the client (a small table) and the ask line; no AI request kind exists for it yet.
+
+## As built (D-0418; every number a placeholder for the balancer, `P.contracts`)
+
+- **The building.** Contracts Office, a root of the Quest research tab (like the Farm and the Inn): the Library's research holds Prestige while it stays on (D-0409); Build costs goods and gold only (tier 2 price); every upgrade holds Prestige. Job: **Broker** (Negotiation, up to 2 slots, slot 2 at T3). Upgrades: Fourth offer (T2), Fifth offer (T3), plus the usual tier steps and effectiveness.
+- **The board.** Dealt when the week begins (after the events), from the Broker's **last week of work**: no Broker at work, no offers (the screen says why). Three offers, each Supply, Merc loan or Relic buyer at equal odds. Terms are stamped when dealt and never change; the board vanishes at End week.
+- **Pay scales with the Broker.** Last week's Broker output (WP) multiplies every payout: x (1 + 0.08 a WP above 1), at most x1.5. No Supply or Relic payout reaches the Market's price (x1.9 cap against the Market's x2), so buying at the Market to sell here never pays.
+- **Supply.** Named home goods (what the base makes, holds or builds with), a bundle worth 4 to 12 WP, paid 1.5 x the good's **tier-frame** value (the Market prices on the frame too). Delivered and paid on accept; listed only when the stock covers it.
+- **Merc loan.** A skill the dealt merc holds and a level up to its BASE level (one higher 35% of the time, so sometimes unfillable). Any merc whose **BASE** level in the skill is at the ask can go (not in the planned squad, not another loan, not a Patient). The merc is away the whole week: its home Job idles, a Training Ground program it is in pauses, it cannot join the quest. Fee = W(level) x 10 x 1.5 x pay; skill XP 20 in that skill, through the usual caps (Morale must support the level). Paid at End week; Cancel before then gives the merc back.
+- **Relic buyer.** A Type and a star or better (60% of the time a Type the player holds); any matching relic, placed or not, leaves for good for the fixed price (1.5 x the Market floor at the ask). The choice shows the relic's own Market floor and where it is placed.
+- **Week plan** (slice B): one screen, every unit and what it does (on the quest, on loan, teaching, studying, working at <building>/<job>, resting, idle) and the warnings with a link to each fix (no Job, a need unserved or short, a paused lesson, a squad not full, no Broker, open offers, a Prestige dim). Pure read: `weekPlan(s)`. Text `weekplan`, ids `wf<n>`.
+- **Ids.** Screen `contracts`; `ca<n>` deliver a Supply, `cl<n>m<merc>` loan a merc, `cr<n>r<relic>` sell a relic, `cx<n>` cancel a loan, `cd<n>` decline (n = the offer's place on the board).

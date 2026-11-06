@@ -5,7 +5,7 @@
 
 import { JOBS } from '../../engine/data';
 import {
-  P, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, trainerOutput, trainersOf, weeksText,
+  P, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, trainerOutput, trainersOf, weeksText, awayIds,
 } from '../../engine/index';
 import type { Merc } from '../../engine/types';
 import { SKILL_ICON, byId, findChoice, r1 } from '../look';
@@ -19,7 +19,7 @@ export function Training({ s, cs, send }: ScreenProps) {
   if (!b) return <section className="screen"><ScreenHead title="Training Ground" crumb="Base › Training" cs={cs} send={send} /><p className="note">Not built.</p></section>;
   const picked = s.screen.id ? s.roster.mercs.find(m => m.id === s.screen.id) : undefined;
   if (picked) return <Picker s={s} cs={cs} send={send} picked={picked} />;
-  const trainers = trainersOf(s), per = placesPerTrainer(s), away = new Set(s.quest.plan.squad);
+  const trainers = trainersOf(s), per = placesPerTrainer(s), away = new Set(awayIds(s));
   const trainerJob = JOBS['Training Ground']![0]!;
   const assign = cs.filter(c => c.cmd.t === 'assign');
   const stale = lessonsOf(s).filter(l => !trainers.some(t => t.id === l.trainer));

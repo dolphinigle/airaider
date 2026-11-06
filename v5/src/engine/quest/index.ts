@@ -15,6 +15,7 @@ import { buyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellable
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
+import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
 import type { Quest } from '../types';
@@ -45,7 +46,7 @@ export function newQuestState(): QuestState {
 
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
 /** Mercs free to go (D-0299: captives never quest; D-0308: a merc with no battle skill may go, for checks). */
-const goers = (s: GameState) => s.roster.mercs;
+const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
 const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'Unidentified relics', material: 'Unidentified materials', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */

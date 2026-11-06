@@ -7,7 +7,7 @@ import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
-  drainMult, needFree, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
+  drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { nodeCost, relicNodeCost } from '../../engine/base/tree';
@@ -15,7 +15,7 @@ import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
-const away = (s: GameState): Set<string> => new Set(s.quest.plan.squad);
+const away = (s: GameState): Set<string> => new Set(awayIds(s)); // the planned squad and the mercs on a Merc loan (D-0405)
 const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === id);
 
 /** One building's Jobs: "Farmer 1/2 [Pell 1.4]" (level in the Job's skill, no stars, D-0320; away marked). */
@@ -43,6 +43,7 @@ const BASE: Render = s => {
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   out.push(`Plan: ${s.quest.plan.quest ? `${s.quest.board.find(q => q.id === s.quest.plan.quest)?.title} with ${s.quest.plan.squad.map(id => unitName(s, id)).join(', ')}` : 'no quest'}`);
+  for (const o of loansOf(s)) out.push(`On loan: ${unitName(s, o.unit!)} to ${o.client} (${o.skill}, ${o.fee} gold at End week; their Job idles)`);
   return out;
 };
 

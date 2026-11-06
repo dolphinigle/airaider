@@ -110,7 +110,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   const est = sel && plan.squad.length ? estimateQuest(s, sel, plan.squad) : null;
   return (
     <section className="screen">
-      <ScreenHead title="Quest board" crumb={`Week ${s.week} · the War Room`} cs={cs} send={send} right={roster && <ChoiceBtn c={roster} send={send} kind="small">Roster</ChoiceBtn>} />
+      <ScreenHead title="Quest board" crumb={`Week ${s.week} · the War Room`} cs={cs} send={send} right={<>{byId(cs, 'weekplan') && <ChoiceBtn c={byId(cs, 'weekplan')} send={send} kind="small">Week plan</ChoiceBtn>}{roster && <ChoiceBtn c={roster} send={send} kind="small">Roster</ChoiceBtn>}</>} />
       <LibraryGuide s={s} cs={cs} send={send} />
       <EventBannerBox s={s} />
       <p className="note">Three quests, easy to hard. Pick one and its squad, or skip and keep everyone home. Squad mercs are away for the week; their Jobs stay.</p>

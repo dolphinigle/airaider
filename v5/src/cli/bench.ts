@@ -10,7 +10,7 @@ import { HABITS, autoPick, goldReserve, goodsShortWp, stallGoldPerWp, wantedGoal
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
 const BIG: TallyKey[] = ['hire', 'keep', 'levelUp', 'build', 'upgrade', 'research'];
-const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge'];
+const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress
 
 /** `--set a.b=1,c.d=[1,2]`: overrides P by path (values as JSON, else strings). */
 export function applySets(spec: string | undefined): string[] {
@@ -240,6 +240,11 @@ function questTable(runs: SeedRun[]): string {
   const cs = runs.flatMap(r => r.weeks.flatMap(w => w.checks)), ok = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.passed, 0), 0);
   const band = (lo: number, hi: number): string => pct(cs.filter(c => c >= lo && c < hi).length / Math.max(1, cs.length));
   out.push(`checks ${cs.length}: passed ${pct(ok / Math.max(1, cs.length))}, mean odds ${pct(cs.reduce((a, b) => a + b, 0) / Math.max(1, cs.length))} · odds <20% ${band(0, 0.2)}, 20-50% ${band(0.2, 0.5)}, 50%+ ${band(0.5, 2)}`);
+  // D-0405: the Contracts Office, all seeds: weeks the office stood, offers taken by kind and the gold they paid
+  const ct = runs.flatMap(r => r.weeks.map(w => w.log));
+  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0);
+  const withOffice = runs.filter(r => r.final.base.buildings['Contracts Office']).length;
+  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks)`);
   return out.join('\n');
 }
 

@@ -26,6 +26,27 @@ export const P = {
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
+  // ------------------------------------------------------------ the Contracts Office board (D-0405, D-0409, design/requests.md; every number a placeholder for the balancer, BT-009)
+  contracts: {
+    offers: 3,               // D-0405: three offers a week (the card's "Fourth offer" / "Fifth offer" upgrades add one each)
+    kindWeights: { supply: 1, loan: 1, relic: 1 } as Record<string, number>, // D-0405: each offer is one of the three kinds, drawn at random
+    // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
+    payPerWp: 0.08,          // sketch: +8% pay per WP of Broker output above 1 (a Negotiation 8 Broker alone is about +25%)
+    payCap: 1.5,             // sketch: the pay factor never passes this
+    // Supply (D-0405): pays supplyMult x the good's value (above value, below the Market's marketMarkup x); finite, one bundle each
+    supplyMult: 1.5,         // D-0405: between the good's value (1) and the Market's price (P.quest.marketMarkup, 2)
+    maxMult: 1.9,            // no Supply or Relic buyer pays more than this x its value or floor, however high the Broker's output: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
+    supplyWp: [4, 12] as [number, number], // sketch: a bundle's worth in WP, drawn from this range
+    supplyTierUp: 0,         // sketch: goods asked are the base's own (used last week or build materials), up to its top tier + this
+    // Merc loan (D-0405): a merc with the named BASE skill >= level, away the whole week; fee = W(level) x wpToGold x loanFeeMult x pay factor
+    loanFeeMult: 1.5,        // sketch: a gold-only person-week pays more than a person-week of home work (D-0391 rule 3)
+    loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
+    loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
+    // Relic buyer (D-0405): a relic of the named Type at the star or better, a fixed price = relicMult x the Market floor at the ask
+    relicMult: 1.5,          // D-0405: fixed price above the floor (P.quest.unknownValue)
+    relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
+  },
+
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)
   events: {
     firstGoodWeek: 3,        // D-0406: nothing in weeks 1 and 2; a scripted good event in week 3
@@ -109,7 +130,7 @@ export const P = {
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
       Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
-      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2,
+      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, 'Contracts Office': 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,

@@ -4,7 +4,7 @@
 // everything that sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { merchantStall } from '../../engine/index';
+import { merchantStall, awayIds } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
@@ -14,7 +14,7 @@ import type { ScreenProps } from './props';
 
 export function Market({ s, cs, send }: ScreenProps) {
   const b = s.base.buildings.Market, job = JOBS.Market?.[0], traders = b?.jobs[0]?.workers ?? [];
-  const away = new Set(s.quest.plan.squad), trading = traderAtWork(s), merchant = merchantStall(s); // an away Trader's slot idles this week; D-0406: the Travelling Merchant's stall needs no Trader, even with no Market built
+  const away = new Set(awayIds(s)), trading = traderAtWork(s), merchant = merchantStall(s); // an away Trader's slot idles this week; D-0406: the Travelling Merchant's stall needs no Trader, even with no Market built
   const sells = cs.filter(c => c.cmd.t === 'sell');
   return (
     <section className="screen">

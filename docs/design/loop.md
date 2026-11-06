@@ -47,7 +47,8 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
 6. **Wages** are paid, even into debt (D-0291, D-0298).
 7. **XP:** merc XP from the quest and from work; skill XP from use (D-0291, D-0298, D-0308).
-8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock (D-0303, D-0305, D-0320).
+7b. **Merc loans:** each Merc loan accepted at the Contracts Office pays its fee and skill XP (the loaned merc's home Job idled in step 3); Supply and Relic buyer deals were paid when accepted (D-0405, D-0418).
+8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock, the Contracts Office's offers from the Broker's last week of work (D-0303, D-0305, D-0320, D-0418).
 
 ### Early weeks and later weeks
 

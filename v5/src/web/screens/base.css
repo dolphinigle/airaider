@@ -31,6 +31,8 @@
 /* Job board */
 .jgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 10px; }
 .jcard { border: 2px solid var(--line); border-radius: 9px; background: var(--bg); padding: 10px; display: grid; gap: 6px; align-content: start; }
+.jgrid > .jcard { min-width: 0; } /* a long option in a select must not stretch its card past the grid */
+.jcard .csel { width: 100%; }
 .jcard.short { border-color: var(--warn); }
 .box > .jcard { background: var(--panel); }
 .jhead { display: flex; justify-content: space-between; gap: 6px 8px; align-items: baseline; flex-wrap: wrap; }

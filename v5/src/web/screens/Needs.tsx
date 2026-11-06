@@ -4,7 +4,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems } from '../../engine/index';
+import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, awayIds } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -16,7 +16,7 @@ const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0)
 
 /** The need's state this week, read from the state (the text UI's Needs screen says the same). */
 function needState(s: GameState, need: string): { text: string; ok: boolean } {
-  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[name], away = new Set(s.quest.plan.squad);
+  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[name], away = new Set(awayIds(s));
   if (!s.base.research.includes(name)) return { text: 'not researched', ok: false };
   if (!b) return { text: 'not built', ok: false };
   if (b.eff <= 0) return { text: 'dark: Prestige short', ok: false };
