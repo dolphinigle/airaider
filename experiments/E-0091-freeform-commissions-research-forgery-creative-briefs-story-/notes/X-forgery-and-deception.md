@@ -72,12 +72,11 @@ Forgery in games falls into three groups:
 
 **Burgle Bros, Chronicles of Crime, Consulting Detective, Fiasco (memory).** A co-op heist alarm that speeds up the guard; scoring by fewest leads or least time; a dice pool tilting toward disaster. Useful only as **heist-as-quest** framing (section 3.5).
 
-### 2.4 Summary table
+### 2.4 Summary table (main examples; the rest are in the text above)
 
 | Game | Player's act | Decision | Risk / detection model | Scoring | Length | Text? |
 |---|---|---|---|---|---|---|
 | Papers, Please | compare fields | which discrepancy to flag | discrepancy = feature disagrees with rule or document | citations, 2 free then −5 | seconds per entrant | yes |
-| Contraband Police | match entries | pair fields | same, plus audit | per-inspection rating | seconds | doc part yes |
 | Obra Dinn | name fates | commit on certainty | confirmed only in threes | completion | hours | yes |
 | D&D/PF1 Forgery | roll once | — (GM sets) | each examiner rolls vs forger's result; familiarity ±2, exemplar +8 | pass/fail per reader | minutes | yes |
 | Shadowrun fake SIN | buy rating 1–6 | rating vs expected scanners | opposed test every use; **burned** on fail | ¥2,500 × rating | per use | yes |
@@ -86,18 +85,12 @@ Forgery in games falls into three groups:
 | Assassin's Creed II | open-world acts | which sink | per-city notoriety; posters 25%, herald 500 fl. 50%, officials | — | real time | sinks yes |
 | Hitman | pick disguise | which role | named enforcers per disguise | mission rating | real time | as a list |
 | CK2/CK3 fabricate claim | assign councillor | which target, which agent | monthly progress; discovery (Secrecy) separate from success | a claim (casus belli) | months to years | yes |
-| Disco Elysium | dialogue checks | when to try | white retry after skill +1, red one-shot | story | per check | yes |
-| FO3 / FNV | speech option | invest in skill | % roll (FO3) vs fixed threshold (FNV) | story | per check | yes |
 | KCD 1/2 | fence stolen goods | where to sell, when | tag fades in 1–2 weeks; fences low and capped purse | gold | per sale | yes |
 | Invisible, Inc. | tactical turns | how fast to move | alarm ticks every turn, 6 levels × 5 silent steps | mission loot | per turn | display yes |
-| Overboard! | lie in dialogue | which lie to whom | NPCs remember; caught → jail | survival, inheritance | 8-hour day, replays | yes, authored |
-| Griftlands | negotiation cards | which arguments | resolve as HP | win/lose | minutes | yes |
+| Overboard! | lie in dialogue | which lie to whom | NPCs remember; caught → jail | escape arrest | one voyage, replays | yes, authored |
 | Forgery Craft | alter, age, persuade | tools, story | not described | money (presumably) | — | partly |
-| Sloppy Forgeries | paint copy | strokes | pixel accuracy | per-pixel score | minutes | no |
-| Counterfeit Monkey | remove letters | which word | dictionary-word rule | puzzle progress | hours | it is text |
 | Masterpiece | auction | bid, resell forgery | hidden value card, $0 forgery | money | 1 hour | yes |
 | Sheriff of Nottingham | bag, declare, bribe | lie or not, bribe size | Sheriff inspects; wrong accusation pays the merchant | goods + gold | 1 hour | needs humans |
-| Coup / Fake Artist / Dead Drop | bluff | claim, challenge | human opponents | elimination / points | 15 min | needs humans |
 
 ---
 
