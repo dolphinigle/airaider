@@ -26,6 +26,18 @@ D-0397 recorded the designer's highlights: Path of Exile's reroll system is "ver
 
 **Settled:** **two engines by output class** (the Edits and Fold for Pieces divisions; the ratio bench for goods divisions), and **Cooking and Alchemy aim at the same thing: client requests** (the order board), not feeding the squad, which the goods and needs system already does. The Mess Table is withdrawn. Cooking's ratio target is therefore a **client's order** (a taste or a dish named by the client, with note rules such as "no Bitter"), exactly as Alchemy's. Divisions still differ by Kinds, slot families, targets and consumers. Sections 1, 4 and 7 below are stale until rewritten; the follow-up paragraph above ("Claude's answer") is superseded where it says Cooking's target is the squad's tastes.
 
+### Designer's order-flow idea (verbatim, 2026-11-06)
+
+> ok i think what might work is this: the "crafting" requests are split to two: the smithing/tailoring/craft and the alchemy/cooking/medicine (add medicine i think) (what other skills can go into here?). so for example, a client requests a New Clothes. then you should assign a TAILORING guy, then find a suitable material, then forge it and hope for the best.
+
+**Recorded as the working shape (Claude's reading, for the designer's ruling):** the request board has **two crafting families**: **Piece orders** (Smithing, Tailoring, Crafting; the Edits and Fold engine) and **Goods orders** (Alchemy, Cooking, Medicine; the ratio bench). Every order runs the same flow: **client request, assign a crafter with the division's skill, choose a suitable Material (by Kind), craft and "hope for the best", then improve with Edits if it is a Piece**. Medicine is a goods division on the **Doctor** skill (salves, bandages, remedies for clients), brewed on the ratio bench.
+
+**Other skills that could join (Claude's suggestions, from the skill list):**
+- **Piece orders:** **Lore** (Scribe: Literature Pieces such as books, scrolls and maps; the Library Job already uses Lore); **the five magic schools** (Fire, Frost, Lightning, Holy, Dark) as **Element enchanters** who add or hone the Element slot using the essences the magic workshops already make; **Survival** (Tool Pieces such as snares and camp gear from hide, bone and wood). Animal Handling (leather, harness) overlaps Tailoring and Crafting and is not needed.
+- **Goods orders:** **Doctor** (Medicine, as ruled), **Roguery** (poisons and shady drugs for dark clients, the same ratio bench with a Bitter/Volatile note; optional and tonal), Animal Handling (feeds and animal remedies; thin, optional).
+- **Not crafting:** Leadership, Negotiation, Intimidation and Performance are social skills used by contracts, hiring and orders, not by a bench.
+Open for the designer: which of Lore, magic enchanting, Survival, Roguery to include, and whether Medicine orders are clients (patients) or goods for the Infirmary.
+
 ## What the research found
 
 - **PoE's rerolls work because the item frame is bounded** (1+1 or 3+3 prefix and suffix slots, groups, tiers, weights), **each currency has one verb and a clear outcome space,** the loops climb from cheap and wide to expensive and narrow, a deterministic bench finishes below the best random rolls, and currency is also the money so every craft is a sink. Harvest's overly deterministic crafting was cut back so items stay "hard to perfect" (R). **Best systems never leave an item worse** (keep the old roll, or failure leaves it unchanged); destroy-on-fail is the pattern players avoid (R; our E-0014).
