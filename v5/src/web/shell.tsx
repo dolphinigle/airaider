@@ -1,11 +1,11 @@
 // The app frame: the top bar on every screen (D-0320: Week, Gold, Prestige, Morale, Terror, Level cap; the AI mode menu, D-0322),
 // the save menu (export, import, back to the title), the start screen (new game with a seed, continue, import) and the toasts.
 
-import { useCallback, useRef, useState, type Dispatch, type SetStateAction } from 'react';
+import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameState } from '../engine/types';
 import { stockSummary, topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
-import { loadSave, type Prefs } from './App';
+import { clearMigrationNote, loadSave, migrationNote, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { r1 } from './look';
 import { AiLog } from './ai-log';
@@ -117,7 +117,8 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
 
 export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const saved = loadSave();
-  const [msg, setMsg] = useState('');
+  const [msg, setMsg] = useState(() => migrationNote() ?? ''); // D-0390, D-0410: what a migration did to the stored save
+  useEffect(() => { clearMigrationNote(); }, []);
   const file = useRef<HTMLInputElement | null>(null);
   return (
     <div className="start">

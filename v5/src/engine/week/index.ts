@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
-import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
+import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { clone, err } from '../util';
@@ -235,7 +235,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     mercs: ms.length, captives: s.roster.captives.length,
     levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
-    xpBlocked: ms.filter(m => m.xp >= xpToNext(m) && !canLevelUp(m)).length,
+    xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
     moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(m => m.star)),
     gearSum: ms.reduce((a, m) => a + (m.gear.locker.find(g => g.id === m.gear.worn)?.mods.reduce((x, y) => Math.max(x, y.star), 0) ?? 0), 0),

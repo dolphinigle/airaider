@@ -11,7 +11,7 @@ Read [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build
 - **Skills are an independent track** (D-0389): each skill has its own BASE level (permanent, XP-earned, before gear, attribute and output modifiers), XP and star. A skill is not capped by the merc's level; Morale support caps its usable part and the star soft-caps it. Orders, loans and training goals read the **BASE** level, so gear cannot stand in for training.
 - **Training** is trainer slots with attached student places, a trainer teaching only up to its own BASE level (D-0405, [training.md](training.md)). Contracts Office offers and Crafting tiers ask BASE skill levels ([requests.md](requests.md), [crafting.md](crafting.md)).
 - **Shelved, not in the design now:** the Prisoner/Thrall split, Docile, prisoner lessons and orders, thrall loans, competitions and War Room leanings (D-0404; the D-0389 parts that need them). Captives stay as shipped (Captives, below).
-- The rules below describe this target. The XP overflow and the support-limited effective level may not be built yet; check the code before relying on them.
+- The XP overflow and the support-limited effective level (HP, usable skills) are **built** (D-0390, implementation choices in [D-0413](../decisions/D-0413-d-0390-implementation-one-full-bar-stopped-above-support-hp-.md)): the bar holds one full bar and a unit above its support gains no XP; the card shows `FULL, HELD` / `STOPPED`. Skills still level only up to the merc's level until the training rework (D-0405) makes them independent.
 
 ## The merc card
 

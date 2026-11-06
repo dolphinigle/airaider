@@ -9,7 +9,7 @@ import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITIES, SKILL_ABILITIES, type DamageType } from '../data';
 import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate } from '../types';
-import { abilityLevel, attr, hasTrait, maxHp } from '../roster';
+import { abilityLevel, attr, hasTrait, maxHp, workingLevel } from '../roster';
 import { SKILL_PASSIVE, specOf, worthOf } from './abilities';
 
 import { runFight } from './sim';
@@ -74,7 +74,7 @@ export function power(s: GameState, m: Merc): number {
   const fm = fightMerc(s, m, maxHp(m)), st = mercStats(m);
   if (!fm.abilities.length) return 0;
   const dps = fm.abilities.reduce((a, ab) => a + (worthOf(ab.id) / 100) * ab.baseDps / st.cdMult * (1 + P.fight.modPower * ab.mods.length), 0);
-  return Math.round(dps * (fm.maxHp / levelRow(m.level).mercHp));
+  return Math.round(dps * (fm.maxHp / levelRow(workingLevel(m)).mercHp));
 }
 
 /**

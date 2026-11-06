@@ -4,7 +4,7 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, needsRename, newGame, step, upgradeSave } from '../engine/index';
+import { P, choices, migrationNotes, newGame, step, upgradeSave } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick } from './policy';
 import { applySets, bench } from './bench';
@@ -43,13 +43,14 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
   const raw = readFileSync(path, 'utf8');
-  const g = upgradeSave(JSON.parse(raw) as GameState); // D-0331: an older save gets its weak abilities
-  if (needsRename(raw)) { // D-0410: Performance became Artistry: keep the old file as <save>.bak-<n>, then write the migrated one
+  const old = JSON.parse(raw) as GameState, notes = migrationNotes(raw, old);
+  const g = upgradeSave(old); // D-0331: an older save gets its weak abilities
+  if (notes.length) { // D-0410, D-0390: a migration that changes the save: keep the old file as <save>.bak-<n>, then write the migrated one
     let n = 1;
     while (existsSync(`${path}.bak-${n}`)) n++;
     copyFileSync(path, `${path}.bak-${n}`);
     writeFileSync(path, JSON.stringify(g));
-    console.error(`Save migrated (Performance is now Artistry); the old file is kept as ${path}.bak-${n}`);
+    console.error(`Save migrated; the old file is kept as ${path}.bak-${n}\n${notes.map(x => `  ${x}`).join('\n')}`);
   }
   return g;
 };

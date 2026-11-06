@@ -9,7 +9,7 @@ import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, starCap, starText, trainedLevel, wage, worthOf, xpToNext,
+  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
@@ -30,6 +30,7 @@ function Art({ m }: { m: Merc }) {
 }
 
 function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
+  const sb = skillBar(m, k);
   const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
   const attrName = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), common = (COMMON_SKILLS as readonly string[]).includes(k);
   // D-0332: battle, specific or common by row colour (the legend under the table)
@@ -41,7 +42,7 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
       <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
       <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t + g) ? <span className="note small"> works at {r1(eff)} with {levelWhy(m, k)}</span> : null}</td>
-      <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td>
+      <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}{sb.frozen ? <span className="chip warn" title="Earned above what Morale supports: no XP until it catches up"> stopped</span> : sb.full ? <span className="chip" title="Bar full for the next level: held, nothing more banks"> held</span> : null}</td>
     </tr>
   );
 }
@@ -50,7 +51,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const m = unitOf(s, s.screen.id ?? '');
   const [sure, setSure] = useState(false);
   if (!m) return <section className="screen"><ScreenHead title="Merc card" cs={cs} send={send} /><p className="note">Gone.</p></section>;
-  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), full = m.xp >= xpToNext(m);
+  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), bar = xpBar(m), full = bar.full;
   const need = P.morale.forLevel[m.level + 1], mor = m.captive ? 'Terror' : 'Morale';
   const fm = m.captive ? null : fightMerc(s, m, maxHp(m));
   const kit = m.gear.locker.find(g => g.id === m.gear.worn);
@@ -79,7 +80,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
               <span className="bar" title={`${m.xp} / ${xpToNext(m)}`}><i style={{ width: `${xpPct}%` }} /></span>
               <span className="mono">{m.xp}/{xpToNext(m) === Infinity ? 'max' : xpToNext(m)}</span>
               <ChoiceBtn c={lv} send={send} kind="small go" why={!full ? 'XP not full yet' : `Needs ${mor} ${need ?? '–'}`}>⤒ Level up{lv ? ` to ${m.level + 1}` : ''}</ChoiceBtn>
-              {full && !lv && need != null && <span className="chip warn">needs {mor} {need} (has {r1(m.morale)})</span>}
+              {bar.frozen ? <span className="chip warn" title={bar.why}>XP stopped: {mor} {r1(m.morale)} supports Lv {bar.support}</span>
+                : full && !lv && need != null ? <span className="chip warn" title="D-0390: the bar holds one full level and takes no more until the click">full, held · needs {mor} {need} (has {r1(m.morale)})</span> : null}
             </span>
           </div>
           <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)} · {m.captive ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>

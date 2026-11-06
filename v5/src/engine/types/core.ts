@@ -122,7 +122,7 @@ export interface WeekLog {
   levelSum: number;        // sum of merc levels
   levelMax: number;
   skillSum: number;        // sum of trained skill levels, mercs and captives
-  xpBlocked: number;       // mercs with full XP whose Morale blocks the click
+  xpBlocked: number;       // mercs whose XP Morale/Terror holds back (D-0390): a full bar whose click it blocks, or a level above what it supports (no XP accrues)
   moraleAvg: number;
   moraleLevelAvg: number;  // average level the mercs' Morale supports
   moraleMax: number;       // highest merc Morale

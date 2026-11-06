@@ -36,7 +36,8 @@ The designer is going to leave Claude to build and balance unattended. **All des
 
 **Morning report (write here):** what is done and tested per job, what failed and why, bench results per profile, the implementation decisions made, and "Questions for the designer (overnight)".
 
-**Questions for the designer (overnight):** (none yet)
+**Questions for the designer (overnight):**
+- XP overflow (D-0413): D-0390's bar holds one full bar, so a week's XP past a small early bar (20 XP at Lv 1) is lost; levelling in weeks 5 to 15 is a little slower (mean level at week 10: 2.3, was 2.9). Keep as is, or let the first levels carry their excess?
 
 ## Also in flight
 

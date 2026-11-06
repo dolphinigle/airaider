@@ -105,9 +105,12 @@ export function effLevelText(m: Merc, skill: SkillName): string {
   return eff !== lv ? `${lv} (${eff} with ${levelWhy(m, skill)})` : `${lv}`;
 }
 
-/** HP from level and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
+/** D-0390: the level a unit works and fights at: its real level, held down to what Morale (Terror) supports (the real level and the wage stay). */
+export const workingLevel = (m: Merc): number => Math.min(m.level, Math.max(1, m.moraleLevel));
+
+/** HP from the working level (D-0390) and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
 export function maxHp(m: Merc): number {
-  return Math.round(levelRow(m.level).mercHp * (1 + P.fight.attrHp * (attr(m, 'CON') - 10)));
+  return Math.round(levelRow(workingLevel(m)).mercHp * (1 + P.fight.attrHp * (attr(m, 'CON') - 10)));
 }
 
 /** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Captives draw none (mercs.md Open details). */
@@ -121,6 +124,45 @@ export function wage(m: Merc): number {
 export const xpToNext = (m: Merc): number => P.roster.xpToNext[m.level] ?? Infinity;
 /** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a captive's Terror) meets the next level's need. */
 export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity);
+/** D-0390: the highest level a unit's Morale (a captive's Terror) supports now; the same comparison as the click's. */
+export function supportLevel(m: Merc): number {
+  let lv = 1;
+  for (let L = 2; L < P.morale.forLevel.length; L++) if (m.morale >= P.morale.forLevel[L]!) lv = L; else break;
+  return lv;
+}
+/** D-0390: the most XP the merc's bar holds: one full bar for the next level (P.roster.xpBank levels' worth). */
+export const xpRoom = (m: Merc): number => xpToNext(m) * P.roster.xpBank;
+
+/** D-0390: the merc's XP bar as the screens show it. */
+export interface XpBar {
+  xp: number;
+  need: number | null;      // XP for the next level; null at the top level
+  full: boolean;            // the bar is full: the one level of overflow is held, nothing more banks
+  frozen: boolean;          // earned level above what Morale supports: no XP accrues until support catches up
+  blocked: boolean;         // support is what stops it: full and the next level's Morale is short, or frozen
+  support: number;          // the level Morale (Terror) supports now
+  needMorale: number | null; // the Morale (Terror) the next level needs
+  why: string;              // a ready line for the screens: "" when nothing stops the bar
+}
+export function xpBar(m: Merc): XpBar {
+  const need = xpToNext(m), maxed = m.level >= P.roster.maxLevel, support = supportLevel(m);
+  const needMorale = maxed ? null : (P.morale.forLevel[m.level + 1] ?? null);
+  const full = !maxed && m.xp >= need, frozen = !maxed && m.level > support;
+  const blocked = !maxed && (frozen || (full && !canLevelUp(m)));
+  const stat = m.captive ? 'Terror' : 'Morale';
+  const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}, below Lv ${m.level}`
+    : blocked ? `bar full and held: Lv ${m.level + 1} needs ${stat} ${needMorale}, has ${round1(m.morale)}`
+    : full ? 'bar full: level up' : '';
+  return { xp: m.xp, need: maxed ? null : need, full, frozen, blocked, support, needMorale, why };
+}
+/** D-0390: a skill's top level now: never above the merc's level (D-0291) or what Morale (Terror) supports. */
+const skillTop = (m: Merc): number => Math.min(m.level, P.roster.maxLevel, supportLevel(m));
+/** D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support). */
+export function skillBar(m: Merc, skill: SkillName): { full: boolean; frozen: boolean } {
+  const sk = m.skills[skill];
+  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false };
+  return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m) };
+}
 const skillXpNeed = (level: number): number => P.roster.skillXpToNext[level] ?? Infinity;
 
 // ------------------------------------------------------------ stars (one picker's numbers, D-0298, D-0299, D-0304)
@@ -659,7 +701,7 @@ function forge(s: GameState, g: Gear, m: Merc, ev: GameEvent[]): void {
 
 // ------------------------------------------------------------ levels and XP
 
-/** D-0298: the click. XP past full is banked into the next level (loop.md Open details); skills at the old level that wait on it level now. */
+/** D-0298: the click. The bar holds at most one bar (D-0390), so little is left over; skills at the old level that wait on it level now. */
 function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.xp -= xpToNext(m);
   m.level++;
@@ -669,27 +711,32 @@ function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
 }
 
-/** Train a skill from its XP: never past the merc's level (hard, D-0291); a skill at the merc's level banks one level's XP and waits (D-0298). */
+/**
+ * Train a skill from its XP: never past the merc's level (hard, D-0291) or what Morale supports (D-0390). A skill at its top banks
+ * one level's XP and waits (D-0298, D-0390); one earned above support (support fell) keeps its level and XP and gains nothing.
+ */
 function settleSkill(m: Merc, skill: SkillName, ev: GameEvent[]): void {
   const sk = m.skills[skill];
   if (!sk) return;
-  const top = Math.min(m.level, P.roster.maxLevel);
+  const top = skillTop(m);
   while (sk.level < top && sk.xp >= skillXpNeed(sk.level)) {
     sk.xp -= skillXpNeed(sk.level);
     sk.level++;
     ev.push({ t: 'skillUp', unit: m.id, skill, level: sk.level, text: `${m.name}'s ${skill} reaches ${sk.level}.` });
   }
-  if (sk.level >= top) sk.xp = Math.min(sk.xp, skillXpNeed(sk.level));
+  if (sk.level === top) sk.xp = Math.min(sk.xp, skillXpNeed(sk.level) * P.roster.xpBank);
 }
 
 /**
  * Skill XP from use only (D-0298, D-0308). Past the star cap it falls steeply: ×0.2 toward the first level past it, ×0.02 the
- * next, then ×0.002 (D-0298 sketch), so a skill gets one, rarely two, levels past its star.
+ * next, then ×0.002 (D-0298 sketch), so a skill gets one, rarely two, levels past its star. D-0390: the bar holds one level's
+ * worth at the skill's top and takes no more; a skill above what Morale supports gains nothing until support catches up.
  */
 export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameEvent[]): void {
   const sk = m.skills[skill];
   if (!sk || amount <= 0 || sk.level >= P.roster.maxLevel) return;
-  const cuts = P.roster.pastCapXp, top = Math.min(m.level, P.roster.maxLevel);
+  const cuts = P.roster.pastCapXp, top = skillTop(m);
+  if (sk.level > top) return; // D-0390: earned above support: no XP accrues
   const rate = (lv: number): number => { const past = lv - starCap(sk.star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
   // each level's XP is taken at that level's rate, so a carry never crosses the star cap at the full rate
   let raw = amount;
@@ -701,7 +748,7 @@ export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameE
     sk.level++;
     ev.push({ t: 'skillUp', unit: m.id, skill, level: sk.level, text: `${m.name}'s ${skill} reaches ${sk.level}.` });
   }
-  if (raw > 0) sk.xp = Math.min(sk.xp + raw * rate(sk.level), skillXpNeed(sk.level)); // D-0298: at the merc's level it banks one level's XP
+  if (raw > 0) sk.xp = Math.min(sk.xp + raw * rate(sk.level), skillXpNeed(sk.level) * P.roster.xpBank); // D-0390: at its top it holds one level's XP
 }
 
 // ------------------------------------------------------------ choices and commands
@@ -844,7 +891,7 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
  * share of the training building's output; mercs.md Open details). Patients rest: no XP (Claude's reading).
  * Quest: each surviving goer P.roster.questXp[difficulty] × (1 + 0.1(L − 1)), the full amount on a win, else by the share of
  * nodes passed (Claude's reading); battle skills that fired and check skills taken gain skill XP. Merc XP does not read
- * INT (D-0334; INT raises non-battle skills instead). XP past full banks (loop.md Open details). Captives: work and Trainee XP only (they never quest).
+ * INT (D-0334; INT raises non-battle skills instead). D-0390: the bar holds one full bar and takes no more; a unit whose Morale (Terror) supports less than its level gains no XP. Captives: work and Trainee XP only (they never quest).
  */
 export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: GameEvent[]): void {
   const p = P.roster, gain = new Map<string, number>();
@@ -882,9 +929,14 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     if (m.level >= p.maxLevel) continue;
     const amount = Math.round(base); // D-0334: merc XP no longer reads INT
     if (amount <= 0) continue;
-    m.xp += amount;
-    ev.push({ t: 'xp', unit: id, amount, text: `${m.name} +${amount} XP (${m.xp}/${xpToNext(m)})${canLevelUp(m) ? ': can level up' : m.xp >= xpToNext(m) ? ': XP full, Morale too low to level' : ''}.` });
+    // D-0390: the bar holds one full bar for the next level and takes no more; earned above support, it takes nothing
+    const bar = xpBar(m), got = bar.frozen ? 0 : Math.max(0, Math.min(amount, xpRoom(m) - m.xp));
+    m.xp += got;
+    const fate = bar.frozen ? `: ${bar.why}` : canLevelUp(m) ? ': can level up' : m.xp >= xpToNext(m) ? `: ${xpBar(m).why}` : '';
+    ev.push({ t: 'xp', unit: id, amount: got, text: `${m.name} +${got} XP (${m.xp}/${xpToNext(m)})${got < amount && !bar.frozen ? `, ${amount - got} over the full bar not kept` : ''}${fate}.` });
   }
+  // D-0390: a skill whose bar waited on support levels now that Morale has caught up
+  for (const m of allUnits(s)) for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
 }
 
 /**
@@ -906,5 +958,5 @@ export function killMerc(s: GameState, id: string, ev: GameEvent[]): void {
   removeUnit(s, id, 'injury', ev);
 }
 
-/** Start of a new week (step 8): nothing in the roster resets weekly (XP, injuries and gear carry). */
-export function newWeekRoster(_s: GameState): void {}
+/** Start of a new week (step 8): XP, injuries and gear carry; HP is full at the working level, which follows this week's Morale (D-0390). */
+export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = maxHp(m); }

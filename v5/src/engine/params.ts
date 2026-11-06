@@ -119,6 +119,7 @@ export const P = {
     traineeSkillXp: 20,      // E-0043 r8b: a merc Trainee's skill XP a week in each battle skill, × the output (two fights' worth at output 1)
     questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
+    xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
     wagePerLevel: 0.03,      // E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298

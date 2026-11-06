@@ -419,4 +419,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0410](D-0410-rename-the-performance-skill-to-artistry.md) | Rename the Performance skill to Artistry | accepted | designer | 2026-11-06 |
 | [D-0411](D-0411-save-migration-for-the-artistry-rename-whole-word-rename-plu.md) | Save migration for the Artistry rename: whole-word rename plus backup on load | accepted | claude | 2026-11-07 |
 | [D-0412](D-0412-the-five-loop-test-ts-failures-were-stale-tests-fixed-in-the.md) | The five loop.test.ts failures were stale tests, fixed in the tests; mercs.md aligned to D-0389/D-0390/D-0404/D-0405 | accepted | claude | 2026-11-07 |
+| [D-0413](D-0413-d-0390-implementation-one-full-bar-stopped-above-support-hp-.md) | D-0390 implementation: one full bar, stopped above support, HP follows the working level, backed-up clamp migration | accepted | claude | 2026-11-07 |
 <!-- index:end -->

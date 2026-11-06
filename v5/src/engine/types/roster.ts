@@ -63,7 +63,7 @@ export interface Merc {
   captive: boolean;
   star: Star;              // nudges probabilities, not a budget (D-0298)
   level: number;           // 1–20 (D-0291)
-  xp: number;              // toward the next level; past full it banks (loop.md Open details)
+  xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
   hp: number;              // between quests always max (D-0305); max from level and CON (roster's maxHp)
   attrs: Record<Attr, number>; // as rolled, 5–15 (D-0298); traits and injuries shift them when read
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
