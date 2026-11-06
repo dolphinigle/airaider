@@ -1,0 +1,15 @@
+import { readFileSync, writeFileSync, copyFileSync } from 'node:fs';
+import { ELEMENTS, STYLES } from './lab4.mjs';
+const W = JSON.parse(readFileSync('raw/wide.json','utf8')), M = JSON.parse(readFileSync('raw/multi.json','utf8'));
+const items = [];
+const VAR = { w1:0, m:1, w3:2 };
+for (const s of W) s.panels.forEach((p,k)=>items.push({ variant: s.tier===1?'w1':'w3', call:s.call, k, ...p }));
+for (const s of M) s.panels.forEach((p,k)=>items.push({ variant:'m', call:s.call, k, ...p, media:s.media[k] }));
+const readers = [[],[],[],[]];
+for (const it of items) readers[(it.call*4+it.k + VAR[it.variant]) % 4].push(it);
+let sd = 5; const rnd = () => (sd = (sd*1103515245+12345) & 0x7fffffff)/0x7fffffff;
+const TYPES = ['Sculpture','Painting','Book','Map','Counterfeit (a forged document, seal or relic copy)','Weapon','Armor or clothes','Furniture','Trinket or jewellery'];
+const head = `You are playing a guessing game for a fantasy mercenary game. Each ITEM is a client's rough hint for something the player must make. For EVERY item answer three things:\n1. type: exactly one of ${TYPES.map(t=>'"'+t+'"').join(', ')}\n2. element: exactly one of ${ELEMENTS.join(', ')} ("Physical" means no magic element)\n3. style: exactly one of ${STYLES.join(', ')}\nAlso give conf 1-5 for the whole answer. Judge only from the image. Open ONLY the image files listed in your file, with the Read tool; do not open, list or search any other file or directory. Answer as a JSON object mapping item number to {"type":..,"element":..,"style":..,"conf":n}. Write the JSON to the output path you were given, then reply with just "done".\n\n`;
+const key = [];
+readers.forEach((list,r)=>{ list.sort(()=>rnd()-0.5); let md = head; list.forEach((x,i)=>{ const src=`raw/wpanels/${x.variant}-${x.call}-${x.k}.jpg`, f=`raw/blind/v${r+1}-${String(i+1).padStart(2,'0')}.jpg`; copyFileSync(src,f); md += `### ITEM ${i+1}\nImage file: ${process.cwd()}/${f}\n\n`; key.push({ reader:r+1, id:i+1, variant:x.variant, call:x.call, k:x.k, type:x.type, element:x.element, style:x.style, media:x.media }); }); writeFileSync(`raw/V${r+1}.md`, md); });
+writeFileSync('raw/key3.json', JSON.stringify(key,null,1)); console.log(readers.map(r=>r.length));
