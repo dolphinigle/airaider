@@ -20,6 +20,8 @@ Designer (D-0393 second reply), verbatim: "now the weakest part your research di
 
 D-0394 is therefore provisional. E-0089 studies the whole money-making loop (acquire, process, deliver, reinvest), whether materials should carry type tags, and how orders and demand work. The craft-act findings below stand as evidence.
 
+> **Amended by D-0397:** Potion Craft's map is rejected ("doesnt fit"); Alchemy takes a Potionomics-style ratio puzzle; each division should have its own "thing", so Cooking's act is reopened; PoE-style rerolls and fusion are being studied (E-0090). The table in section 2 is out of date until then.
+
 ## What the research says
 
 - **Yes, most games craft by recipe plus a button.** In the academic survey data ("Crafting in Games", DHQ 2017, 64 systems), 41 of 64 have no outcome variation, and 19 of the 28 item-making systems (68%) are a fixed recipe with a menu act; half of those are fully deterministic. Estimate for commercial games: 60–75% menu and press, 10–15% with a real input choice, under 10% where the act is a puzzle or minigame (H).

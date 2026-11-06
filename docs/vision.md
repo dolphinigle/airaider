@@ -8,6 +8,8 @@
 
 > This game is basically like RimWorld / Battle Brothers: it's a game about **squad building on top of base building**. (2026-10-19)
 
+> **Songs of Syx's balance principles are the key guiding principle of our game.** (2026-11-06, D-0397)
+
 ## What that means
 
 - **A colony played a week at a time.** Mercs live at the base, work its jobs, and one squad goes out on one quest a week (D-0289).
