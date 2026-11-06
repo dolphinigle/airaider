@@ -137,7 +137,7 @@ describe('loop.md checklist: the week', () => {
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
     s0.base.buildings.Smithy = makeBuilding('Smithy', 9);
-    s0.base.buildings.Farm = makeBuilding('Farm', 8);
+    s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
     s0.quest.market = restockMarket(s0);

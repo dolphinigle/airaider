@@ -3,9 +3,15 @@ The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, g
 
 Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). Images and AI calls: [ui-ai.md](ui-ai.md).
 
-## Accepted next progression direction (D-0389)
+## Progression rules in force (D-0390, D-0389, D-0405)
 
-Read the consolidated [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) and [training.md](training.md). Mercs/Thralls retain real EXP levels; effective level/HP is support-limited, wages use real level. **D-0390 corrects the cap rule:** real level (and each skill level) never exceeds what Morale/Terror supports when levelling; the XP bar holds at most one level of overflow, then stops; if support later falls, earned level stays, effective level/HP/usable skill follow support, wages use real level. Skills use BASE XP-earned levels independently of unit level. Prisoners have skill progression only, no Terror ceiling, and need earned Docile before skill lessons. Docile preparation requires Intimidation; other lessons do not require it but benefit. No rolled Docile, general trait courses or skill/effective-level wages. **Rules below are the current shipped baseline until implementation**, not proof the new caps/HP/preparation already exist.
+Read [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) first (it amends D-0389 where they differ), then [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) for what it did not amend, and [training.md](training.md).
+- **Real level and effective level.** A merc has a real level and real XP. The level it works and fights at is its **effective level**, which follows what its Morale supports; HP and usable skill follow the effective level, and **wages use the real level** (never the effective level or a skill).
+- **The XP bar holds one level of overflow** (D-0390), for the real level and for every skill: it fills for the next level and then stops, nothing banks past one full bar. A level is never gained above what Morale supports at the click. If Morale later falls, the earned level and its XP stay, the effective level and usable skills drop to what Morale supports, wages stay at the real level, and no more XP accrues until Morale catches up. D-0389's "cap 5, real 6" example is void.
+- **Skills are an independent track** (D-0389): each skill has its own BASE level (permanent, XP-earned, before gear, attribute and output modifiers), XP and star. A skill is not capped by the merc's level; Morale support caps its usable part and the star soft-caps it. Orders, loans and training goals read the **BASE** level, so gear cannot stand in for training.
+- **Training** is trainer slots with attached student places, a trainer teaching only up to its own BASE level (D-0405, [training.md](training.md)). Contracts Office offers and Crafting tiers ask BASE skill levels ([requests.md](requests.md), [crafting.md](crafting.md)).
+- **Shelved, not in the design now:** the Prisoner/Thrall split, Docile, prisoner lessons and orders, thrall loans, competitions and War Room leanings (D-0404; the D-0389 parts that need them). Captives stay as shipped (Captives, below).
+- The rules below describe this target. The XP overflow and the support-limited effective level may not be built yet; check the code before relying on them.
 
 ## The merc card
 
@@ -18,12 +24,12 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 ### Level, XP and the level-up click
 - **Levels run 1 to 20,** for mercs and skills alike; reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). Merc XP comes from quests and from home work; skill XP comes from use: a worker's Job skill, both battle skills in a fight, a check's tested skill (D-0291, D-0298, D-0308).
-- **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short, and none is lost; nothing decays (D-0298, D-0308).
-- **The merc's level** caps every skill's trained level, sets HP (about +20% a level, sketch) and raises the Morale need and the wage (D-0291, D-0297, D-0298). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
-- **The Training Ground's Trainee Job** gives a merc XP only while it sits in that Job (D-0300). Detail: [base.md](base.md).
+- **Levelling up is a click, gated by Morale:** when a merc's XP bar is full, the player levels it up only if its Morale meets the next level's need. While Morale is short the bar stays full and stops there: XP never banks past one level of overflow, and nothing already earned decays (D-0298, D-0308, D-0390).
+- **The merc's level** sets HP (about +20% a level, sketch, read at the effective level) and raises the Morale need; the wage follows the real level (D-0291, D-0297, D-0298, D-0390). It does not cap skills: a skill's own level, star and Morale support do (D-0389). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
+- **The Training Ground** teaches through trainer slots and student places (D-0405, [training.md](training.md)). Until that is built the shipped Trainee Job gives a merc XP only while it sits in that Job (D-0300); detail: [base.md](base.md).
 
 ### Morale below the level's need
-- **A merc whose Morale supports only a lower level works and fights with every skill's trained level capped at that level.** HP and the merc's level stay; it lifts as soon as Morale recovers (D-0298).
+- **A merc whose Morale supports only a lower level L works and fights at effective level L:** HP and every skill's usable trained level are capped at L. The earned real level, its XP and the wage stay; the cap lifts as soon as Morale recovers (D-0298, D-0390).
 - **Nobody leaves** over unmet needs or unpaid wages; gold just goes negative (D-0291, D-0298).
 
 ### Attributes
@@ -57,10 +63,10 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
   | 3★ | Alchemy | Holy Magic, Dark Magic |
 
 - **Skill stars run 1★–5★ in half steps.** An unstarred common skill sits at 1★; a starred skill is 1½★ or more (D-0291, D-0298).
-- **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level is at most the merc's level and grows past its star cap only slowly (D-0291, D-0298).
+- **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level grows past its star cap only slowly, and its usable part never exceeds what Morale supports (D-0291, D-0298, D-0389).
 - **Past the star cap, skill XP falls steeply:** −80% for the first level past it, −98% for the next, and so on (sketch), so a skill gets one, rarely two, levels past its star (D-0298).
-- **A skill at the merc's level keeps its XP** and levels when the merc does (D-0298).
-- **Effective skill level = trained level (whole, from XP) + gear mods (decimal).** Every formula that reads a skill level (ability damage, work output, check odds) takes the decimal unrounded, × the attribute's factor above (D-0325, D-0332). The merc-level, star and Morale caps apply to the trained part only (D-0298, D-0304).
+- **A skill's XP bar holds one level of overflow,** like the merc's: full for the next level, it stops there until Morale supports the click (D-0390).
+- **Effective skill level = trained level (whole, from XP) + gear mods (decimal).** Every formula that reads a skill level (ability damage, work output, check odds) takes the decimal unrounded, × the attribute's factor above (D-0325, D-0332). The star and Morale-support caps apply to the trained part only (D-0298, D-0304, D-0389). Requirements (orders, loans, training goals) read the BASE trained level before gear and attribute (D-0389).
 - **Battle skills:** 0, 1 or 2 per merc, one locked ability each; an ability's level is its skill's, attribute factor in (D-0293, D-0298, D-0308, D-0332). The card lists them in the skills table beside the work skills, with their attribute, marked as battle skills; the abilities section stays (D-0332). Abilities and mods: [combat.md](combat.md).
 - **Every merc has exactly 2 abilities** (D-0331). Each one its battle skills leave missing is a **weak ability**: a one-skill fighter gets 1, a merc with no battle skill gets 2. A weak ability:
   - is one of five generic abilities at half budget (50%/s), Physical, with no mods ([combat.md](combat.md));
@@ -135,11 +141,11 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **Recruits arrive as Strangers** (recruit tickets) from the Inn, quests and the Market; Meet reveals them instantly, several at once (D-0300, D-0304, D-0320). Detail: [quests.md](quests.md).
 - **After the reveal the player hires or passes.** Hiring needs a free Dormitory room (one room per merc) (D-0300).
 - **The roster grows by finding better recruits;** some are junk and the player dismisses them (D-0291, D-0321).
-- **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301).
+- **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301). A Contracts Office merc loan sends a merc away for a week and it returns (D-0405).
 
 ## Captives
 
-**Accepted request extension, not implemented:** D-0389 keeps Prisoners for sale only and Thralls for work/loans; Docile is earned by Intimidation-led WP preparation and gates prisoner skill lessons. Prisoners have no Terror skill cap. D-0389 consolidates role/progression/trainer rules, earned Docile and remaining induction/capacity tuning; merc/thrall character EXP is retained. Pool/training rules are not implemented; remaining numerical defaults are identified separately in D-0389. Current shipped captive rules follow below; existing captives are not automatically reclassified.
+**Shelved (D-0404, designer: "current system is fine"):** the Prisoner/Thrall split, Docile, prisoner lessons and orders, and thrall loans (the D-0389 parts) are not built and not in the design; captives work as described here, with Terror in place of Morale for the support-limited rules above.
 - **A captive is a merc that can't go on quests:** the same generator, battle skills included (D-0299).
 - **Captives come as captive tickets** (Strangers you Meet) from quests and the Market; after the reveal the player keeps or passes. Keeping needs a free cell (D-0300, D-0304).
 - **Captives work Jobs and level from their work XP;** the Training Pit's Trainee Job adds XP (D-0299, D-0300).
@@ -183,7 +189,7 @@ Every Type has the same shape (D-0299):
   - A merc's room: follows the merc; the AI picks one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want.
 - **What the score does:** in a building, a small building mod (a trinket); in a room, that merc's Morale; in a cell, that captive's Terror (D-0299, D-0300, D-0303). Each placed relic also adds a little Prestige: [prestige.md](prestige.md) (D-0292).
 - **Relics move freely between slots;** nothing rewards rotating them (D-0292).
-- **Relics sell for gold,** the emergency gold (D-0291, D-0301).
+- **Relics sell for gold,** the emergency gold (D-0291, D-0301); a Contracts Office relic buyer may pay a fixed price above that floor for a matching relic (D-0405).
 
 ## Images
 - **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316). A game never generates unit images.
@@ -215,8 +221,8 @@ Every Type has the same shape (D-0299):
 - **Passing a revealed recruit** leaves nothing; a revealed captive not kept can still be sold. Claude's reading of D-0301 and D-0304.
 - **Faces** (mercs and captives) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
 - **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
-- **Trainee XP** is merc XP, scaled by the training building's output; a merc Trainee also drills each battle skill (20 skill XP a week × the output, about two fights' worth), so a fighter who never quests can catch up (D-0291's catch-up building). Claude's reading of D-0300 (E-0043 round 8b; E-0042: battle skills grew only by fighting, so a new third fighter came to squad 3 at Lv 6 with Power 31).
-- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); a skill at the merc's level banks at most one level's XP. Claude's reading (build).
+- **Trainee XP (shipped, until the D-0405 trainer rework replaces the Trainee Job)** is merc XP, scaled by the training building's output; a merc Trainee also drills each battle skill (20 skill XP a week × the output, about two fights' worth), so a fighter who never quests can catch up (D-0291's catch-up building). Claude's reading of D-0300 (E-0043 round 8b; E-0042: battle skills grew only by fighting, so a new third fighter came to squad 3 at Lv 6 with Power 31).
+- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); merc XP and each skill's XP bank at most one level of overflow (D-0390). Claude's reading (build).
 - **Relic Craftsmanship** is rolled from the relic's star and is not capped by its level (the level caps quality stars only). Claude's reading (build).
 - **Looks:** a Looks body trait is the Very step (±2 CHA) 25% of the time (sketch). Claude's reading (build).
 - **Weak abilities' base skills** are set when the merc is built and set again once its skill picks change (a starter's opening skill, the AI's picks); after that they stay, so a renamed ability keeps its skill. A save from before D-0331 gets its weak abilities on load (the engine's pick, generic names). Claude's reading (build).
@@ -225,13 +231,14 @@ Every Type has the same shape (D-0299):
 None.
 
 ## Build checklist
-1. A merc's level never exceeds 20, and no skill's trained level exceeds the merc's level (D-0291).
-2. With full XP, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, XP keeps accruing and is never lost (D-0298, D-0308).
-3. A merc whose Morale supports a lower level L has every skill's trained level capped at L; its merc level and HP are unchanged, and the cap lifts when Morale recovers (D-0298).
-4. Merc XP comes from quests, home work and the Trainee Job; skill XP only from using that skill, the Trainee Job's drill counting as use of the battle skills (D-0298, D-0300, D-0308; E-0043 round 8b).
+1. A merc's level never exceeds 20, and no skill's trained level exceeds 20; a skill is not capped by the merc's level (D-0291, D-0389).
+2. With a full XP bar, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, the bar holds one level of overflow and takes no more, and earned XP is never lost (D-0298, D-0308, D-0390). The same holds for every skill's bar.
+3. A merc whose Morale supports a lower level L works at effective level L: HP and every skill's usable level are capped at L; its real level, XP and wage are unchanged, and the cap lifts when Morale recovers (D-0298, D-0390).
+4. Merc XP comes from quests, home work and training; skill XP only from using that skill or being taught it (D-0405); until the trainer rework is built the Trainee Job's drill counts as use of the battle skills (D-0298, D-0300, D-0308; E-0043 round 8b).
 5. A skill's XP gain is cut to 20% for the first level past its star cap and to 2% for the next (D-0298).
 6. Star caps follow the table: 1★ 5, 2★ 9, 3★ 13, 4★ 17, 5★ none (D-0298).
-7. Effective skill level = trained level + gear mods, read unrounded by every formula; caps touch only the trained part (D-0298, D-0304).
+7. Effective skill level = trained level + gear mods, read unrounded by every formula; caps touch only the trained part; requirements read the BASE trained level (D-0298, D-0304, D-0389).
+7a. Wages use the real level, never the effective level or a skill (D-0389, D-0390).
 8. Every merc has Nature, Athletics and Mining at 1★ or more; a specific skill appears only with a star of 1½★ or more (D-0298).
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with two battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
