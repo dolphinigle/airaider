@@ -6,7 +6,7 @@
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
 // (base, jobs, building, dorm, cells, needs, research), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //
-// Files: tree.ts (data-derived: trees, costs, goods' values, need items), rules.ts (reading state: active nodes, mods,
+// Files: training.ts (the Training Ground's trainer slots, student places and programs, D-0414), tree.ts (data-derived: trees, costs, goods' values, need items), rules.ts (reading state: active nodes, mods,
 // efficiency, eligibility, relic slots), week.ts (the week hooks), actions.ts (choices and commands).
 
 import { P } from '../params';
@@ -14,10 +14,13 @@ import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, buildingMods } from './rules';
 import { makeBuilding } from './actions';
+import { dropLessons } from './training';
 
 export { applyBaseCommand, awayCost, baseChoices, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
 export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW } from './rules';
+export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, placesLeft, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
+export type { LessonStatus } from './training';
 export { RELIC_NODE, baseSlots, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 
 // ------------------------------------------------------------ the opening
@@ -28,7 +31,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
     buildings, research: [...START_RESEARCH], relicSlots: false,
-    prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {},
   };
 }
 
@@ -73,4 +76,5 @@ export function evictUnit(s: GameState, unit: string): void {
     for (const r of b.rooms) if (r.occupant === unit) r.occupant = null;
   }
   delete s.base.noAccess[unit];
+  dropLessons(s, unit); // D-0405: its programs end with it
 }

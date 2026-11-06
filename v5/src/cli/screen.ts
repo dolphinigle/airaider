@@ -21,20 +21,21 @@ export function header(s: GameState): string {
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
-function effectOf(s: GameState, building: string, w?: { unit: string; note?: string }): string {
+function effectOf(s: GameState, building: string, w?: { unit: string; note?: string; skill?: string }): string {
   if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
     const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
     if (!m || !inj) return 'healed';
     return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left)`;
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
+  if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
   if (BUILDINGS[building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[building] ?? 0)}`;
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'trains the Trainees', 'Training Pit': 'trains the Trainees' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {

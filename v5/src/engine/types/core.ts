@@ -17,7 +17,7 @@ import type { AiState, TextCommand } from './text';
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training';
 /** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -81,7 +81,7 @@ export interface StepResult { state: GameState; events: GameEvent[] }
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
 
 /** What one worker made this week (the report's middle part). */
-export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string }
+export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string; skill?: string; trainer?: string; target?: number }
 
 export interface WeekReport {
   week: number;                          // the week this reports on

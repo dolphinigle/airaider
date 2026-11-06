@@ -17,6 +17,7 @@ export function jobMakes(b: BuildingState, k: number): string {
   if (!j || !def) return '';
   if (j.kind === 'patient') return 'rests to heal injuries';
   if (j.kind === 'trainee') return 'trains: XP from the building';
+  if (b.name === 'Training Ground') return 'teaches its students (the Training Ground screen sets the programs)';
   if (NEED_OF[b.name]) return `serves ${NEED_OF[b.name]}`;
   if (def.category === 'Prestige') return 'adds Prestige';
   if (b.name === 'Inn') return 'recruits: Strangers at the Inn each week';

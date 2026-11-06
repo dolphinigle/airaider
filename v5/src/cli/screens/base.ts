@@ -7,6 +7,7 @@ import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
+  baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { nodeCost, relicNodeCost } from '../../engine/base/tree';
@@ -87,6 +88,34 @@ const BUILDING: Render = s => {
   }
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
+  return out;
+};
+
+/** The Training Ground screen (D-0405): trainers with their student places and programs; a student's id opens the program picker. */
+const TRAINING_SCREEN: Render = s => {
+  const b = s.base.buildings['Training Ground'];
+  if (!b) return ['Training Ground: not built'];
+  const trainers = trainersOf(s), per = placesPerTrainer(s), picked = s.screen.id ? s.roster.mercs.find(m => m.id === s.screen.id) : undefined;
+  const out = [`Training Ground T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · trainer slots ${b.jobs[0]?.workers.length ?? 0}/${b.jobs[0]?.slots ?? 0} · ${per} student place${per > 1 ? 's' : ''} per trainer · a trainer teaches a skill only up to the trainer's own BASE level; ${P.training.xpPerWp} XP a week per WP of the trainer's output (working the skill gives ${P.roster.skillXpWork})`];
+  if (picked) {
+    const have = Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k as never)}`).join(', ');
+    out.push(`Pick a lesson for ${picked.name} (holds ${have}); each option below is a trainer, a skill they know better than ${picked.name}, and a target from the next level up to the trainer's level (the trainer's level first; the target can be changed later with the Set target choices).`);
+    const cur = lessonFor(s, picked.id);
+    if (cur) out.push(`  now: ${lessonLine(s, cur)}`);
+    return out;
+  }
+  if (!trainers.length) out.push('No trainer: assign a unit to the Trainer Job (Job board or this building card); a staffed trainer opens a student place.');
+  for (const t of trainers) {
+    const mine = lessonsOf(s).filter(l => l.trainer === t.id), left = placesLeft(s, t.id);
+    out.push(`Trainer ${t.name} (Leadership ${effLevelText(t, 'Leadership')}; ${r1(trainerOutput(s, t))} WP = ${r1(P.training.xpPerWp * trainerOutput(s, t))} XP a week for each student)${s.quest.plan.squad.includes(t.id) ? ' (on the quest plan)' : ''} · places ${mine.length}/${per}`);
+    for (const l of mine) out.push(`    ${lessonLine(s, l)}`);
+    for (let i = 0; i < left; i++) out.push('    (free student place)');
+  }
+  const stale = lessonsOf(s).filter(l => !trainers.some(t => t.id === l.trainer));
+  for (const l of stale) out.push(`  Unattached: ${lessonLine(s, l)}`);
+  const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && teachable(m, t).length));
+  if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}`);
+  out.push('A taught student\'s home Job idles that week and the trainer does nothing else; a paused program costs nothing (the student keeps working).');
   return out;
 };
 
@@ -214,6 +243,6 @@ const RESEARCH_SCREEN: Render = s => {
 };
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
-  base: BASE, jobs: JOBS_BOARD, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
+  base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
   needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE,
 };

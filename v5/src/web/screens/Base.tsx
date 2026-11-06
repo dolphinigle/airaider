@@ -13,7 +13,7 @@ import { BuildingArt } from './kit';
 import type { ScreenProps } from './props';
 
 const DOORS: [string, string, string][] = [
-  ['jobs', 'Job board', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
+  ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
   ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'],
 ];
 

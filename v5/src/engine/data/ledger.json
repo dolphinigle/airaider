@@ -5261,24 +5261,18 @@
     {
      "name": "Trainer",
      "skill": "Leadership",
-     "slots": 1,
-     "note": ""
-    },
-    {
-     "name": "Trainee",
-     "skill": "any merc",
-     "slots": 2,
-     "note": ""
+     "slots": 3,
+     "note": "slot 2 at T2, slot 3 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "XP for the mercs in the Trainee Job; the trainers' output sets how much."
+    "text": "Trainer slots with attached student places (D-0405): each staffed Trainer opens one student place; the student learns a skill they hold, up to the trainer's own BASE level in it. The trainer's output sets the pace; the trainer's week is teaching and the student's home Job idles."
    },
    "upgrades": [
     {
      "kind": "special",
-     "name": "Trainee slot 2",
+     "name": "Student place 2",
      "tier": 2
     },
     {

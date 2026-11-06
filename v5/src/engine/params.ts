@@ -18,6 +18,14 @@ export const P = {
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
   },
 
+  // ------------------------------------------------------------ the Training Ground: trainer slots and student places (D-0405, D-0385, D-0386; design/training.md)
+  training: {
+    places: 1,               // D-0405: student places a staffed trainer opens
+    placesUpgraded: 2,       // D-0405: with the Training Ground's "Student place 2" upgrade (a throughput upgrade: each student gets the trainer's full output)
+    xpPerWp: 30,             // D-0405 placeholder (balance later): skill XP a week per WP of the trainer's output; working the skill gives skillXpWork (10)
+    previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
+  },
+
   // ------------------------------------------------------------ the week (loop.md)
   week: {
     maxStepsPerWeek: 5000,   // sketch: auto-player guard against a stuck week
@@ -116,7 +124,6 @@ export const P = {
     workXp: 10,              // balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 20,           // balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
-    traineeSkillXp: 20,      // E-0043 r8b: a merc Trainee's skill XP a week in each battle skill, × the output (two fights' worth at output 1)
     questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports

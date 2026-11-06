@@ -343,7 +343,7 @@ describe('E-0042 playtest round 7 fixes', () => {
       work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
     const out = renderScreen(s, []);
     expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
     expect(out).not.toMatch(/its effect/);
   });
 });
@@ -366,16 +366,16 @@ describe('E-0043 playtest round 8 fixes', () => {
 });
 
 describe('E-0043 playtest round 9 fixes', () => {
-  it('the report says a Trainee is training, never the Trainer\'s "trains the Trainees" (the GUI already said "training")', async () => {
+  it('the report says a Student learns a skill, never the Trainer\'s "teaches its students" (D-0405)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     const s = newGame({ seed: 109 }), [a, b] = s.roster.mercs;
     s.phase = 'report'; s.screen = { name: 'report' };
     s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
-      work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Trainee', wp: 1, made: {}, note: 'trainee' }] };
+      work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking' }] };
     const out = renderScreen(s, []);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
-    expect(out).toMatch(/Trainee @ Training Ground\): 1 WP → training/);
-    expect(out.match(/trains the Trainees/g)).toHaveLength(1);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
+    expect(out).toMatch(/Student @ Training Ground\): 1 WP → learns Cooking/);
+    expect(out.match(/teaches its students/g)).toHaveLength(1);
   });
 
   it('Send names a need left unserved again without "Morale about −0" (its score was already 0 last week)', async () => {

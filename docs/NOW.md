@@ -28,7 +28,7 @@ The designer is going to leave Claude to build and balance unattended. **All des
 0. **DONE (1a3a852d, D-0411):** rename Performance to Artistry, with the save migration.
 1. **DONE (2026-11-07):** housekeeping. The 5 stale `test/loop.test.ts` tests were stale, not a code bug: since the Nov 4 opening change (D-0349 to D-0354) a new game starts with three rooms and no Farm (the Farm and Inn need Library research, D-0352), but `staffed()` and the L16 "buy listed when rich" test assumed a Farm. The tests now build the Farm explicitly (done inside the Job 0 commit). design/mercs.md now matches D-0389/D-0390/D-0404/D-0405 (XP overflow, support-limited effective level, skills independent of the merc's level, captive parts shelved). This file trimmed.
 2. XP overflow (D-0390): XP bar holds one level of overflow for character level and every skill; level-up stays gated by support; migration of banked excess XP with an explicit backup, never silent deletion.
-3. Training Ground rework (D-0405, design/training.md): trainer slots, attached student places (1, upgrade 2), a program = a skill the student holds plus a target BASE level, trainer teaches only up to own level, pace from trainer work points (placeholder 30 XP x output a week), trainer's week is teaching, student's home job idle, soft caps, D-0390 overflow, pause with a reason.
+3. **DONE (2026-11-07, D-0414 to D-0416; tests in test/training.test.ts; 40-week bench clean, no stalls):** Training Ground rework (D-0405, design/training.md): trainer slots, attached student places (1, upgrade 2), a program = a skill the student holds plus a target BASE level, trainer teaches only up to own level, pace from trainer work points (placeholder 30 XP x output a week), trainer's week is teaching, student's home job idle, soft caps, D-0390 overflow, pause with a reason.
 4. Weekly events (D-0406, design/events.md): data tables (families, names, weights, week gates) plus the director; start-of-week banner with answer lines in text and GUI; Need Met Free switches the need's items ON for the week only; crafts are exempt from output events.
 5. Contracts Office with Broker job (D-0405; unlocked by Library research): Supply, Merc loan, Relic buyer, 3 offers a week, BASE-skill thresholds; plus a basic Week Plan view (who quests, works, teaches, studies, is on loan) in text and GUI.
 6. Artisans' Hall and Crafting desk, Pieces wing first (D-0403, D-0409; unlocked by Library research, Prestige held by upgrades): Materials (element of the Pieces group, amount 1-3, base star, 0-3 qualities, 0-1 trait), 3-4 client requests, exact element sums, up to 3 picks, Suggest a set, reroll with a currency bought at the Market, labour from Artisans' work points, tier gate by best BASE skill, delivery for gold only (Craftsmanship and qualities change pay; own gear stays on today's forge). Reference UI and flow: `experiments/E-0098-*/bench-mock.html`; data tables are placeholders drafted from the mock. Goods and Inspirations wings as upgrade nodes with data tables if time allows.
@@ -37,6 +37,7 @@ The designer is going to leave Claude to build and balance unattended. **All des
 **Morning report (write here):** what is done and tested per job, what failed and why, bench results per profile, the implementation decisions made, and "Questions for the designer (overnight)".
 
 **Questions for the designer (overnight):**
+- Training (D-0414): only mercs who hold Leadership can take the Trainer Job (the Job's skill is Leadership as shipped), and one merc in sixteen does in the bench's rosters, who is usually the Inn's Recruiter; so the auto-player almost never teaches. Keep Leadership as the coaching skill, or let any merc coach (pace from their own level in the taught skill)? And the placeholder 30 XP per WP a week gives a Leadership 6 trainer about 100 XP a week (a skill Lv 1 to 6 in 3 weeks against 26 working): the balancer should tune it first.
 - XP overflow (D-0413): D-0390's bar holds one full bar, so a week's XP past a small early bar (20 XP at Lv 1) is lost; levelling in weeks 5 to 15 is a little slower (mean level at week 10: 2.3, was 2.9). Keep as is, or let the first levels carry their excess?
 
 ## Also in flight
@@ -47,9 +48,9 @@ The designer is going to leave Claude to build and balance unattended. **All des
 - **After v5:** factions (FT-006), opening story (FT-004), contextual hints (FT-005), broad achievements (FT-002; recommendation: after v5). Rejected: hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans/competitions, the guess-from-image minigame (D-0401), the Frieze/Concordance/Copy Run acts (D-0402).
 - **Research done:** E-0086 to E-0090 gold paths and crafting games; E-0096 to E-0098 the materials bench; E-0082 RimWorld quests/events ([reference](reference/rimworld-quests-events.md)); E-0083–0085 request/captive/training references.
 
-## Code health (2026-11-07, night worktree at 1a3a852d)
+## Code health (2026-11-07, night worktree after Job 3)
 
-`npm run -s typecheck` clean. `npm test`: 20 files, 324 tests, all pass (about 85 s; integration.test.ts is the slow one at 28 s). `rec.mjs check` ok (510 records, decision files in docs/decisions). The 5 `test/loop.test.ts` failures noted earlier were stale tests, fixed (see Job 1).
+`npm run -s typecheck` clean. `npm test`: 22 files, 363 tests, all pass (about 83 s; integration.test.ts is the slow one at 28 s). `rec.mjs check` ok (510 records, decision files in docs/decisions). The 5 `test/loop.test.ts` failures noted earlier were stale tests, fixed (see Job 1).
 
 ## Resume files
 

@@ -14,6 +14,7 @@ import {
   slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { needItems, needServing, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
@@ -82,10 +83,11 @@ export function projectDims(s: GameState, delta: number): { held: number; dims: 
  *  since one unserved week drops every merc's Morale level at once (E-0039 playtest r4). */
 export function unstaffedNeeds(s: GameState): { need: string; building: string }[] {
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
+  const taught = taughtStudents(s, awayNow(s)); // D-0405: a taught student's home Job idles, so they serve nothing this week
   return Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
     if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
-    return b.jobs.some(j => j.workers.some(w => !away.has(w))) ? [] : [{ need, building }];
+    return b.jobs.some(j => j.workers.some(w => !away.has(w) && !taught.has(w))) ? [] : [{ need, building }];
   });
 }
 
@@ -118,12 +120,12 @@ export function dreadStatus(s: GameState): { dread: string; building: string; bu
  * are standing (D-0320): the squad's slots idle, so the player plans who goes and who serves.
  */
 export function awayCost(s: GameState, squad: string[]): { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } {
-  const gone = new Set(squad), ms = s.roster.mercs;
+  const gone = new Set(squad), ms = s.roster.mercs, taught = taughtStudents(s, squad); // D-0405: taught students' home Jobs idle too
   const needs = Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
     if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
     const workers = b.jobs.flatMap(j => j.workers);
-    if (!workers.some(w => gone.has(w)) || workers.some(w => !gone.has(w))) return [];
+    if (!workers.some(w => gone.has(w)) || workers.some(w => !gone.has(w) && !taught.has(w))) return [];
     const loss = ms.length ? ms.reduce((a, m) => a + (m.needs[need] ?? 0) + (need === 'Food' && (m.needs.Food ?? 0) > 0 ? -P.morale.foodPenalty : 0), 0) / ms.length : 0;
     const morale = Math.round(loss * 10) / 10;
     // E-0043 playtest r9: a need left unserved last week too scored 0, so the note read "Morale about −0 each", as if leaving it
@@ -170,6 +172,7 @@ export function baseChoices(s: GameState): Choice[] {
     case 'research': return [...researchChoices(s), ...buildChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
     case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
     case 'jobs': return jobsChoices(s);
+    case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
     case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Captive Quarters');
     case 'needs': return needsChoices(s, sc.id);
     default: return [];
@@ -244,7 +247,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
   const out: Choice[] = [];
   jobsOf(b.name).forEach((j, k) => {
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id)).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !(b.name === TRAINING && lessonFor(s, m.id))).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
       .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k) } }));
   });
   return out;
@@ -476,6 +479,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
       if (!canWork(m, j)) return err(ev, `${m.name} can't work as ${j.name}.`); // D-0298, D-0299
+      if (b.name === TRAINING && lessonFor(s, m.id)) return err(ev, `${m.name} is a student: stop the lesson first (a trainer's week is teaching).`); // D-0405
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
@@ -486,6 +490,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== cmd.unit);
       return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
     }
+    case 'lesson': case 'endLesson': return applyLessonCommand(s, cmd, ev);
     case 'access': {
       const off = s.base.noAccess[cmd.unit] ?? [];
       s.base.noAccess[cmd.unit] = cmd.on ? off.filter(g => g !== cmd.good) : [...off.filter(g => g !== cmd.good), cmd.good];

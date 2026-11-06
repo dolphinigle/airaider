@@ -9,7 +9,7 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
-import { consumeNeeds, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
+import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
@@ -70,9 +70,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['jobs', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['jobs', 'training', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  jobs: 'Job board', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  jobs: 'Job board', training: 'Training Ground', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -86,7 +86,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if (name !== 'cells' || s.base.buildings['Captive Quarters']) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground'])) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -167,7 +167,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     bubbles: [], work, made, used,
     morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...lessonSummary(s, work, away), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
@@ -194,8 +194,10 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
 function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
+  const lessons = lessonNote(s);
   const notes = [
     ...(idle ? [`${idle} with no Job`] : []),
+    ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),

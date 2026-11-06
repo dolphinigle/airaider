@@ -9,7 +9,7 @@ import type { SkillName } from '../src/engine/data';
 const setup = (): { s: GameState; m: Merc } => { const s = newGame({ seed: 3 }); return { s, m: s.roster.mercs[0]! }; };
 /** morale that supports exactly level L (the lowest score that does) */
 const moraleFor = (L: number): number => P.morale.forLevel[L]!;
-const trainee = (m: Merc, wp = 1) => [{ unit: m.id, building: 'Training Ground', job: 'Trainee', wp, made: {} }];
+const trainee = (m: Merc, wp = 1) => [{ unit: m.id, building: 'Training Pit', job: 'Trainee', wp, made: {} }];
 
 describe('D-0390: the merc XP bar', () => {
   it('fills for the next level and stops: nothing past one full bar banks', () => {

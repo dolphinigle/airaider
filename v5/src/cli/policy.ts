@@ -16,6 +16,7 @@ import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/typ
 import {
   P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
+  baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -143,7 +144,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -523,6 +524,51 @@ function jobsAct(s: GameState): Act | null {
     if (squatter) { const u = listed(s, at, { t: 'unassign', unit: squatter }); if (u) return u; }
   }
   return null;
+}
+
+// ------------------------------------------------------------ Training Ground lessons (D-0405)
+
+/** How much a skill is worth to this student: its own Job's skill most, then a battle skill it fights with, then any. */
+function lessonWeight(s: GameState, m: Merc, skill: string): number {
+  const home = jobOf(s, m.id);
+  if (home && JOBS[home.building]?.[home.job]?.skill === skill) return 3;
+  if (m.battle.some(b => b.skill === skill)) return 2;
+  return 1;
+}
+/** Jobs a student is not pulled from: the Prestige buildings, the need servers, the Inn and the Market (their week matters more than a lesson). */
+const keepHome = (s: GameState, m: Merc): boolean => {
+  const home = jobOf(s, m.id);
+  return !!home && (category(home.building) === 'Prestige' || !!NEED_OF[home.building] || home.building === 'Inn' || home.building === 'Market');
+};
+
+/**
+ * What a player does at the Training Ground: stop a program that can never run again (target reached, trainer too low, skill
+ * capped: it only holds a place), else give each free place the lesson worth most: the student's skill the trainer knows
+ * best above it (up to what the student's own level lets it reach), weighted by how much that skill is used (its Job, its
+ * fight), cut a lot past the star cap (a 20% skill),
+ * for students who are not on the quest and whose home Job is not one the base leans on.
+ */
+function lessonAct(s: GameState): Act | null {
+  if (!s.base.buildings['Training Ground']) return null;
+  const at: Target = { screen: 'training' };
+  for (const l of lessonsOf(s)) {
+    const st = lessonStatus(s, l);
+    if (!st.teaching && /^(target reached|trainer too low|skill capped|no free student place)/.test(st.reason)) { const a = listed(s, at, { t: 'endLesson', student: l.student }); if (a) return a; }
+  }
+  const trainers = trainersOf(s).filter(t => placesLeft(s, t.id) > 0), squad = new Set(s.quest.plan.squad);
+  if (!trainers.length) return null;
+  const trainerJobs = desiredJobs(s).want;
+  let best: { student: Merc; trainer: Merc; skill: string; v: number } | null = null;
+  for (const m of studentsOf(s)) {
+    if (lessonFor(s, m.id) || squad.has(m.id) || keepHome(s, m) || trainerJobs.get(m.id)?.startsWith('Training Ground#')) continue;
+    for (const t of trainers) for (const skill of teachable(m, t)) {
+      const lv = baseLevel(m, skill), reach = Math.min(baseLevel(t, skill), skillCap(m)); // the unit's level and Morale cap what a lesson can reach now
+      const v = lessonWeight(s, m, skill) * (reach - lv) * (lv >= starCap(m.skills[skill]!.star) ? 0.2 : 1);
+      if (!best || v > best.v + 1e-9) best = { student: m, trainer: t, skill, v };
+    }
+  }
+  if (!best || best.v < 1) return null;
+  return listed(s, { screen: 'training', id: best.student.id }, { t: 'lesson', student: best.student.id, trainer: best.trainer.id, skill: best.skill, target: baseLevel(best.trainer, best.skill as never) });
 }
 
 // ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most

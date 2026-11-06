@@ -79,14 +79,14 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     expect(maxHp(m)).toBe(hp);
   });
 
-  it('M4: merc XP from work, the Trainee Job and the quest; skill XP only in the skill used', () => {
+  it('M4: merc XP from work, the Training Pit Trainee Job and the quest; skill XP only in the skill used', () => {
     const s = game(), [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
     for (const m of [a, b, c]) { m.attrs.INT = 10; m.traits = m.traits.filter(t => !TRAIT_ATTRS[t.name]?.INT && t.kind !== 'race'); }
     for (const m of [a, b, c]) m.morale = 1e9; // D-0390: support is not what this test is about
     const before = JSON.parse(JSON.stringify(a.skills)) as Merc['skills'];
     weeklyXp(s, [
       { unit: a.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
-      { unit: b.id, building: 'Training Ground', job: 'Trainee', wp: 1, made: {} },
+      { unit: b.id, building: 'Training Pit', job: 'Trainee', wp: 1, made: {} },
     ], false, []);
     expect(a.xp).toBe(P.roster.workXp);
     expect(b.xp).toBe(P.roster.traineeXp);

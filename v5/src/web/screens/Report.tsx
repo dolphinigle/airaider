@@ -13,7 +13,9 @@ import type { ScreenProps } from './props';
 /** What a Job that makes no goods did (the text UI's report says the same). */
 function effect(s: GameState, w: WorkLine): string {
   if (w.note === 'patient') return 'resting in the Infirmary (healing)';
+  if (w.note === 'lesson') return `learns ${w.skill}`; // D-0405
   if (w.note === 'trainee') return 'training';
+  if (w.building === 'Training Ground') return 'teaches its students';
   if (NEED_OF[w.building]) return `serves ${NEED_OF[w.building]}`;
   if (BUILDINGS[w.building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[w.building] ?? 0)}`;
   return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building] ?? 'worked';

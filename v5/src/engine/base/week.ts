@@ -11,6 +11,7 @@ import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
 } from './rules';
+import { TRAINING, lessonLines, taughtStudents } from './training';
 import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
 export { needItems };
 
@@ -41,6 +42,7 @@ const outputToggles = (s: GameState, b: BuildingState, act: Record<string, numbe
  */
 export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): WorkLine[] {
   const gone = new Set(away), lines: WorkLine[] = [];
+  const taught = taughtStudents(s, away); // D-0405: a taught student's home Job idles this week
   s.base.flows = {};
   s.base.output = {};
   for (const name of WORK_ORDER) {
@@ -49,7 +51,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     const act = activeNodes(s, b), jobs = jobsOf(name);
     // present workers in the worker Job (the first `activeSlots` hold the usable slots)
     const wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
     const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
     const raw = powers.reduce((a, x) => a + x, 0);
     // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
@@ -74,6 +76,7 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
       const share = raw > 0 ? powers[i]! / raw : 0;
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
     });
+    if (name === TRAINING) lines.push(...lessonLines(s, present, powers, out, away)); // D-0405: each taught student gets the trainer's share of the output
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
@@ -172,11 +175,11 @@ function openSlotCount(s: GameState): number {
  * week). runHomeWork's formula without its side effects: a toggle counts if the stock covers it now.
  */
 export function projectedPrestigeOutput(s: GameState, away: string[]): Record<string, number> {
-  const gone = new Set(away), out: Record<string, number> = {};
+  const gone = new Set(away), out: Record<string, number> = {}, taught = taughtStudents(s, away);
   for (const b of Object.values(s.base.buildings)) {
     if (!isPrestigeBuilding(b.name)) continue;
     const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
     const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
     const ne = nodeEffs(s, b);
     const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).reduce((a, t) => a + (ne[t.id] ?? 1), 0) : 0;

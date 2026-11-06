@@ -727,6 +727,44 @@ function settleSkill(m: Merc, skill: SkillName, ev: GameEvent[]): void {
   if (sk.level === top) sk.xp = Math.min(sk.xp, skillXpNeed(sk.level) * P.roster.xpBank);
 }
 
+/** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
+const skillRate = (star: number, lv: number): number => { const cuts = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
+
+/** D-0405: a skill's BASE level, the permanent XP-earned level before gear, attributes and caps (training goals and teaching read this). 0 if not held. */
+export const baseLevel = (m: Merc, skill: SkillName): number => m.skills[skill]?.level ?? 0;
+/** D-0390: the highest level a skill can be trained to now (never above the merc's level or what Morale supports), and why. */
+export const skillCap = (m: Merc): number => skillTop(m);
+export function skillCapWhy(m: Merc): string {
+  const top = skillTop(m), stat = m.captive ? 'Terror' : 'Morale';
+  return top >= m.level ? `the unit's level ${m.level}` : `${stat} ${round1(m.morale)} supports Lv ${top}`;
+}
+/** D-0405: the raw XP (before the star-cap cut) that takes a skill from where it stands to `goal`; 0 if it is there. */
+export function skillXpToReach(m: Merc, skill: SkillName, goal: number): number {
+  const sk = m.skills[skill];
+  if (!sk) return 0;
+  let raw = 0;
+  for (let lv = sk.level; lv < Math.min(goal, P.roster.maxLevel); lv++) raw += Math.max(0, skillXpNeed(lv) - (lv === sk.level ? sk.xp : 0)) / skillRate(sk.star, lv);
+  return raw;
+}
+/**
+ * D-0405: weeks of lessons at `xpPerWeek` (raw, before the star-cap cut) to take a skill to `goal`, by the same rules a week
+ * plays (gainSkillXp: star cut, the unit's cap, one bar of overflow): null when it would never get there (capped);
+ * P.training.previewWeeks + 1 when it takes longer than the preview counts.
+ */
+export function lessonWeeks(m: Merc, skill: SkillName, goal: number, xpPerWeek: number): number | null {
+  const sk0 = m.skills[skill];
+  if (!sk0) return null;
+  const c: Merc = { ...m, skills: { ...m.skills, [skill]: { ...sk0 } } }, sk = c.skills[skill]!;
+  if (sk.level >= goal) return 0;
+  for (let w = 1; w <= P.training.previewWeeks; w++) {
+    const before = sk.level * 1e6 + sk.xp;
+    gainSkillXp(c, skill, Math.min(xpPerWeek, skillXpToReach(c, skill, goal)), []);
+    if (sk.level >= goal) return w;
+    if (sk.level * 1e6 + sk.xp <= before + 1e-9) return null;
+  }
+  return P.training.previewWeeks + 1;
+}
+
 /**
  * Skill XP from use only (D-0298, D-0308). Past the star cap it falls steeply: ×0.2 toward the first level past it, ×0.02 the
  * next, then ×0.002 (D-0298 sketch), so a skill gets one, rarely two, levels past its star. D-0390: the bar holds one level's
@@ -735,9 +773,9 @@ function settleSkill(m: Merc, skill: SkillName, ev: GameEvent[]): void {
 export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameEvent[]): void {
   const sk = m.skills[skill];
   if (!sk || amount <= 0 || sk.level >= P.roster.maxLevel) return;
-  const cuts = P.roster.pastCapXp, top = skillTop(m);
+  const top = skillTop(m);
   if (sk.level > top) return; // D-0390: earned above support: no XP accrues
-  const rate = (lv: number): number => { const past = lv - starCap(sk.star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
+  const rate = (lv: number): number => skillRate(sk.star, lv);
   // each level's XP is taken at that level's rate, so a carry never crosses the star cap at the full rate
   let raw = amount;
   while (raw > 0 && sk.level < top) {
@@ -899,13 +937,19 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
   for (const w of work) {
     const m = findUnit(s, w.unit);
     if (!m) continue;
+    // D-0405: a Training Ground lesson. The student's home Job idled; the skill takes P.training.xpPerWp per WP of the trainer's
+    // output, but never past the lesson's goal (`w.target`, already held to the trainer's BASE level); merc XP as a week of work
+    // would give (D-0389: students earn the character XP the bar permits).
+    if (w.note === 'lesson' && w.skill && m.skills[w.skill as SkillName]) {
+      const k = w.skill as SkillName;
+      gainSkillXp(m, k, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, k, w.target ?? P.roster.maxLevel)), ev);
+      add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1)));
+      continue;
+    }
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient') continue;
-    if (job?.kind === 'trainee') {
+    if (job?.kind === 'trainee') { // the Training Pit's captive Trainees (the Training Ground has student places now, D-0405)
       add(m.id, p.traineeXp * w.wp);
-      // E-0043 r8b (Claude's reading of D-0291's catch-up building): a merc Trainee also drills its battle skills, which
-      // otherwise grow only by fighting (E-0042: a new third fighter came to squad 3 at Lv 6 with Power 31 and never caught up)
-      if (!m.captive) for (const b of m.battle) gainSkillXp(m, b.skill, p.traineeSkillXp * w.wp, ev);
       continue;
     }
     add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)

@@ -59,7 +59,7 @@ A new building unlocks optional [requests](requests.md), integrated beside the s
 | Quest | Inn | Recruiter (Leadership, 1; included with Build, D-0349) | recruit tickets each week |
 | Quest | Contracts Office | Broker (Negotiation, 1; D-0405, not built; unlocked by research) | a board of 3 offers: Supply, Merc loan, Relic buyer |
 | Workshop | Artisans' Hall | Artisan (any craft skill, unlimited; D-0409 provisional, not built; unlocked by research) | the Pieces wing of the Crafting desk; Goods and Inspirations wings are upgrades |
-| Quest | Training Ground | Trainer slots (Leadership), each with attached Student places (1, upgrade 2) (D-0405; shipped: Trainer 1 + Trainee 2) | XP for students |
+| Quest | Training Ground | Trainer slots (Leadership, up to 3), each with attached Student places (1, upgrade "Student place 2" makes 2) (D-0405, D-0414; built) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (any captive, 2) | XP for trainees |
 | Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
 
@@ -217,7 +217,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Service needs an item** (build): a unit scores a need's service points only if it gets one of that need's items, or the need has none yet (Discipline at tier 1: service only) (Claude's reading of D-0300).
 - **Traits and Terror** (build): personality and mood Morale applies to mercs only; a captive's Terror is its dreads plus its cell relic (Claude's reading of D-0299).
 - **Work order** (build): gatherers, then workshops, then every other building, in ledger order, so this week's raw goods feed this week's workshops; never by grid position (Claude's reading of D-0300, D-0317).
-- **Patients and Trainees** (build): a healed Patient leaves the Patient Job; each Trainee's work line carries its training building's full output for the roster's XP (Claude's reading of D-0300, D-0305).
+- **Patients and Trainees** (build): a healed Patient leaves the Patient Job; each Trainee's work line (the Training Pit's captives) carries its training building's full output for the roster's XP (Claude's reading of D-0300, D-0305). The Training Ground has no Trainee Job: its students are programs (D-0414).
 - **Renovation** (build): re-theming is free in the prototype until the balancer prices it (Claude's reading of D-0299).
 
 ## Core gaps

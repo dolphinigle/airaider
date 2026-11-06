@@ -420,4 +420,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0411](D-0411-save-migration-for-the-artistry-rename-whole-word-rename-plu.md) | Save migration for the Artistry rename: whole-word rename plus backup on load | accepted | claude | 2026-11-07 |
 | [D-0412](D-0412-the-five-loop-test-ts-failures-were-stale-tests-fixed-in-the.md) | The five loop.test.ts failures were stale tests, fixed in the tests; mercs.md aligned to D-0389/D-0390/D-0404/D-0405 | accepted | claude | 2026-11-07 |
 | [D-0413](D-0413-d-0390-implementation-one-full-bar-stopped-above-support-hp-.md) | D-0390 implementation: one full bar, stopped above support, HP follows the working level, backed-up clamp migration | accepted | claude | 2026-11-07 |
+| [D-0414](D-0414-training-ground-rework-implementation-d-0405-trainer-slots-s.md) | Training Ground rework implementation (D-0405): trainer slots, student places, programs as skill plus target BASE level | accepted | claude | 2026-11-07 |
+| [D-0415](D-0415-training-ground-student-places-enforced-at-run-time-by-list-.md) | Training Ground: student places enforced at run time by list order; picker lists every target | accepted | claude | 2026-11-06 |
+| [D-0416](D-0416-training-a-patient-student-s-lesson-pauses-heal-first-taught.md) | Training: a Patient student's lesson pauses (heal first); taught students count as absent in NOT SERVED and Send cost (D-0405 implementation) | accepted | claude | 2026-11-06 |
 <!-- index:end -->

@@ -65,8 +65,16 @@ export interface PrestigeState {
   sources: Record<string, number>; // last count by source ('buildings', 'upgrades', 'relics', 'Library' …), for the bar's tooltip
 }
 
+/**
+ * A Training Ground program (D-0405): one per student. The student holds `skill` and learns it up to `target` (a BASE level),
+ * taught by `trainer` (a unit in a Trainer slot); the trainer teaches only up to its own BASE level in the skill. Progress is the
+ * student's own skill XP; the program stays (paused, with a reason) when it cannot run and ends when stopped.
+ */
+export interface Lesson { student: string; trainer: string; skill: string; target: number }
+
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
+  lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
   relicSlots: boolean;     // the one relic-slot upgrade (base.md Open details): opens every building's slot
   prestige: PrestigeState;
@@ -92,6 +100,8 @@ export type BaseCommand =
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
+  | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program
+  | { t: 'endLesson'; student: string }                           // D-0405: stop it
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
   | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0300: any relic fits any slot
   | { t: 'unplaceRelic'; relic: string }

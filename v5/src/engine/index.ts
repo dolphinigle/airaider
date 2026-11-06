@@ -22,8 +22,10 @@ export { migrationNotes, needsRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, levelWhy, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
-  ticketValue, topSkill, traderAtWork, trainedLevel, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
+  ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
+export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
+export type { LessonStatus } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
@@ -39,7 +41,7 @@ export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
-  access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forge: 'roster', wear: 'roster', scrap: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
@@ -81,7 +83,10 @@ export function upgradeSave(input: GameState): GameState {
     && !input.base.buildings[name]
     && !input.base.prestige.entries.some(e => e.kind === 'research' && e.building === name)
     && !input.base.research.some(id => RESEARCH_NODES[id]?.parents.includes(name)));
-  if (!staleSlots && !freeUnlocks.length && units(input).every(m => Array.isArray(m.weak))) return input;
+  // D-0405: a Training Ground saved with the old Trainee Job (two Jobs, a Trainee slot node) becomes trainer slots with student places
+  const tg = input.base.buildings['Training Ground'];
+  const staleTraining = !Array.isArray(input.base.lessons) || (!!tg && (tg.jobs.length !== 1 || 'slot1' in tg.nodes));
+  if (!staleSlots && !freeUnlocks.length && !staleTraining && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
   s.base.research = s.base.research.filter(name => !freeUnlocks.includes(name));
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
@@ -92,6 +97,16 @@ export function upgradeSave(input: GameState): GameState {
     delete b.nodes.slot0;
     s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
     applyEff(s);
+  }
+  if (staleTraining) {
+    s.base.lessons ??= [];
+    const g = s.base.buildings['Training Ground'];
+    if (g) { // the Trainee Job goes (its workers are free); the paid Trainee slot's Prestige claim is released, no refund
+      g.jobs = g.jobs.slice(0, 1);
+      delete g.nodes.slot1;
+      s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.building === 'Training Ground' && e.node?.split('#')[0] === 'slot1'));
+      applyEff(s);
+    }
   }
   return s;
 }
