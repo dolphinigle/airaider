@@ -30,6 +30,8 @@ Four research agents (Opus), two at a time, each writing a notes file in `notes/
 
 **Designer, same day (verbatim):** "like in rimworld you can buy expensive stuffs from trader which motivates player to collect gold". The aspirational trader stock pattern (things you cannot easily make, on a visible schedule) is part of agents C and F and of the synthesis; it must be checked against E-0013 C2 (a premium merchant nobody needed failed) and E-0044.
 
+**Designer, same day (verbatim):** "i think a key point is probably we need a repeatable gold sink." Our sinks are mostly one-time (build, upgrade) plus wages; every crafting proposal must say what gold it consumes each week and why the player wants to keep spending.
+
 ## Result
 
 (pending)
