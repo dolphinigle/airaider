@@ -28,6 +28,8 @@ Four research agents (Opus), two at a time, each writing a notes file in `notes/
 
 **Designer, 2026-11-06 (verbatim):** "not just that, it should ask what makes crafting games fun for example. i think most of it has to do with gold and how valuable gold is. this game should have an obvious gold sink per se." Agent F researches gold value and sinks in crafting and shop games; the synthesis must answer "what does the gold buy, and why would the player want it?" for every crafting feature.
 
+**Designer, same day (verbatim):** "like in rimworld you can buy expensive stuffs from trader which motivates player to collect gold". The aspirational trader stock pattern (things you cannot easily make, on a visible schedule) is part of agents C and F and of the synthesis; it must be checked against E-0013 C2 (a premium merchant nobody needed failed) and E-0044.
+
 ## Result
 
 (pending)
