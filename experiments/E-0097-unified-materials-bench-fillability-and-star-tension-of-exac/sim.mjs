@@ -42,3 +42,54 @@ for (const [picks, p2, reqK] of [[3, 0, 3], [3, 0.3, 3], [3, 0.6, 3], [2, 0, 2],
     console.log(`${picks} ${p2} ${String(n).padStart(2)} | ${(100 * ex / N).toFixed(0).padStart(3)} ${(100 * e1 / N).toFixed(0).padStart(3)} ${(100 * e2 / N).toFixed(0).padStart(3)} | ${(100 * ten / Math.max(exN, 1)).toFixed(0).padStart(3)}% | ${(starSum / Math.max(exN, 1)).toFixed(2)}`);
   }
 }
+
+// ---- Mode B: requests built from the player's own stock (fill-path check, D-0395) ----
+function evalAll(st, target, picks) {
+  let exactN = 0, bestEx = -1, bestE1 = -1;
+  for (let k = 1; k <= picks; k++) for (const c of combos(st, k)) {
+    const sum = new Array(E).fill(0); let s = 0;
+    for (const i of c) { for (let e = 0; e < E; e++) sum[e] += st[i].v[e]; s += st[i].s; }
+    let err = 0; for (let e = 0; e < E; e++) err += Math.abs(sum[e] - target[e]);
+    const avg = s / c.length;
+    if (err === 0) { exactN++; if (avg > bestEx) bestEx = avg; }
+    if (err <= 1 && avg > bestE1) bestE1 = avg;
+  }
+  return { exactN, bestEx, bestE1 };
+}
+console.log('\nMode B: request built from a random 2-3 pick subset of the stock (guaranteed fill)');
+console.log('picks p2 stock | avg exact sets | 1 exact set only | gen set is best-star | err<=1 beats best exact by >=0.5 | best exact ★ (gen avg ★)');
+for (const [picks, p2] of [[3, 0], [3, 0.3], [3, 0.6]]) {
+  for (const n of [8, 12, 16, 24]) {
+    let sets = 0, one = 0, genBest = 0, ten = 0, bs = 0, gs = 0;
+    for (let i = 0; i < N; i++) {
+      const st = stock(n, p2);
+      const k = 2 + Math.floor(rnd() * (picks - 1));
+      const idx = new Set(); while (idx.size < k) idx.add(Math.floor(rnd() * n));
+      const tg = new Array(E).fill(0); let gsum = 0;
+      for (const j of idx) { for (let e = 0; e < E; e++) tg[e] += st[j].v[e]; gsum += st[j].s; }
+      const gavg = gsum / k;
+      const r = evalAll(st, tg, picks);
+      sets += r.exactN; if (r.exactN === 1) one++;
+      if (r.bestEx <= gavg + 1e-9) genBest++;
+      if (r.bestE1 >= r.bestEx + 0.5) ten++;
+      bs += r.bestEx; gs += gavg;
+    }
+    console.log(`${picks} ${p2} ${String(n).padStart(2)} | ${(sets / N).toFixed(2)} | ${(100 * one / N).toFixed(0).padStart(3)}% | ${(100 * genBest / N).toFixed(0).padStart(3)}% | ${(100 * ten / N).toFixed(0).padStart(3)}% | ${(bs / N).toFixed(2)} (${(gs / N).toFixed(2)})`);
+  }
+}
+// planned-step requests: remove one generating item from the stock, see how often near/exact still holds
+console.log('\nMode C: one generating material missing from stock ("one planned step")');
+console.log('stock | exact% | err<=1% | err<=2%');
+for (const n of [8, 12, 16, 24]) {
+  let a = 0, b = 0, c2 = 0;
+  for (let i = 0; i < N; i++) {
+    const st = stock(n, 0.3);
+    const k = 2 + Math.floor(rnd() * 2);
+    const idx = new Set(); while (idx.size < k) idx.add(Math.floor(rnd() * n));
+    const tg = new Array(E).fill(0); for (const j of idx) for (let e = 0; e < E; e++) tg[e] += st[j].v[e];
+    const rm = [...idx][0]; const st2 = st.filter((_, j) => j !== rm);
+    const r = evalSets(st2, tg, 3);
+    if (r[0] >= 0) a++; if (r[1] >= 0) b++; if (r[2] >= 0) c2++;
+  }
+  console.log(`${String(n).padStart(2)} | ${(100 * a / N).toFixed(0).padStart(3)} | ${(100 * b / N).toFixed(0).padStart(3)} | ${(100 * c2 / N).toFixed(0).padStart(3)}`);
+}
