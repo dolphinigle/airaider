@@ -36,6 +36,10 @@ Variants (stages 1/2/3): soft caps (off 1 can be Superb, off 2 caps Good) give S
 
 What held: no starvation, no saturation, steady income, buying from the Market is used about once a week, bonus asks are met about 60% of the time. What is thin: under strict caps exactness is rare (4-13%), Superb is almost out of reach (2-8%), rerolls change a band in 2-3% of uses (so the reroll currency has no pull), and stages 2-3 offer about one real choice a week, so the greedy move is obvious. Exact and Superb pull against each other: hard caps make exactness matter but starve Superb; soft caps free Superb but make exactness irrelevant.
 
+### Addendum: the KISS bench (designer, 2026-11-06)
+
+One element per Material (amount 1-3), requests of 1-2 elements, exact sums, up to 3 picks (`node simple.mjs`, 3000 weeks per row). Random request exactly fillable from stock: 14% at stock 8, 28% at 12, 42% at 16, 56% at 20, 65% at 24. A week of 3 random orders plus 1 built from stock has at least one fillable order 89/97/99/100% of the time, with 1.3/1.8/2.2/2.6 fillable orders. Orders that have two or more exact sets: 15/28/42/55/65%, and those sets differ by 0.7-1.2 stars on average, so the star choice is real. No near bands are needed any more. `bench-mock.html` was rewritten to these rules.
+
 ## Verdict
 
 The bench runs and its economy is stable, but a simulation cannot say whether it is fun. The indicators of fun are weak under strict caps and improve with soft caps plus a flawless bonus for exact sums, a shelf of about 24, a Market of about 10, and one stock-built order a week. The designer judges fun by playing `bench-mock.html` (Fun/Fine/Chore per week). Feeds D-0403.

@@ -2,7 +2,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: status bar, then orders / bench / stock+market in a responsive grid, log at the bottom. Mono text carries the numbers so it reads like the text UI. */
+/* Layout: status bar, then orders / bench / stock and market in a responsive grid, log at the bottom. Mono text carries the numbers so it reads like the text UI. */
 :root{
   --bg:#EEF1F4; --panel:#FFFFFF; --ink:#14202B; --muted:#52606D; --line:#D3DAE1; --accent:#0B7285; --accent-bg:#D9F0F4;
   --good:#2F7D4F; --good-bg:#DDF1E4; --warn:#B4620A; --warn-bg:#FBEBD6; --bad:#B3363A; --bad-bg:#F8DFE0;
@@ -30,7 +30,7 @@ button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outlin
 button.go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:500}
 button.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
 select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:7px;padding:4px 6px}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);gap:12px;align-items:start}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:12px;align-items:start}
 @media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
 .box h2{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:500}
@@ -39,12 +39,13 @@ select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(-
 .ord.done{opacity:.45;cursor:default}
 .ord .t{font-weight:500;font-size:14px}
 .ord .m{color:var(--muted);font-size:12px}
-.mats{display:grid;gap:4px;max-height:420px;overflow-y:auto}
+.grp{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:8px 0 3px}
+.mats{display:grid;gap:4px;max-height:430px;overflow-y:auto}
 .mat{display:flex;gap:8px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:7px;padding:5px 8px;font-family:var(--mono);font-size:12.5px;cursor:pointer;background:var(--panel);color:var(--ink);text-align:left;width:100%}
 .mat.on{border-color:var(--accent);background:var(--accent-bg)}
 .mat .st{color:var(--warn)}
+.mat .q{color:var(--muted);font-size:11.5px}
 .mat .pr{color:var(--muted)}
-.tag{font-size:10px;font-family:var(--mono);border-radius:4px;padding:0 5px;background:var(--warn-bg);color:var(--warn);margin-left:4px}
 .eb{display:grid;grid-template-columns:78px 1fr 70px;gap:8px;align-items:center;font-family:var(--mono);font-size:13px;margin-bottom:5px}
 .eb .bk{height:10px;background:var(--line);border-radius:5px;position:relative;overflow:hidden}
 .eb .fl{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:5px}
@@ -52,21 +53,20 @@ select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(-
 .eb .v{text-align:right}
 .eb.ok .v{color:var(--good)} .eb.over .v,.eb.under .v{color:var(--warn)}
 .pv{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px;font-family:var(--mono);font-size:13px}
-.band{display:inline-block;border-radius:5px;padding:1px 8px;font-weight:500}
-.b3{background:var(--good-bg);color:var(--good)} .b2{background:var(--accent-bg);color:var(--accent)} .b1{background:var(--warn-bg);color:var(--warn)} .b0{background:var(--bad-bg);color:var(--bad)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .picks{display:grid;gap:5px;margin:8px 0}
-.pk{display:flex;gap:8px;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:7px;padding:4px 8px;font-family:var(--mono);font-size:12.5px}
+.pk{display:flex;gap:8px;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:7px;padding:4px 8px;font-family:var(--mono);font-size:12.5px;flex-wrap:wrap}
 .log{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:pre-wrap;max-height:220px;overflow-y:auto;background:var(--bg);border-radius:8px;padding:10px}
 .rate{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .hint{font-size:12.5px;color:var(--muted)}
 .set{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-size:13px}
 .set label{display:flex;gap:5px;align-items:center;color:var(--muted)}
+.rrbox{border:1px solid var(--warn);background:var(--warn-bg);border-radius:8px;padding:8px 10px;margin:8px 0;font-family:var(--mono);font-size:12.5px}
 </style>
 
 <div class="wrap">
   <h1>Bench mock</h1>
-  <p class="sub">Play the unified bench by hand. Pick an order, click Materials from your stock until the element bars match the target, tune a weak star with a Recast, deliver for gold. End the week for new drops and a fresh board. After each week say whether it was fun.</p>
+  <p class="sub">Each Material has one element (1 to 3 points), a star that becomes the Craftsmanship, and 0 to 3 qualities with stars. A request wants exact element amounts, sometimes with a quality bonus. Pick up to 3 Materials, match the bars, deliver. End the week and say whether it was fun.</p>
 
   <div class="set" id="settings"></div>
   <div class="bar" id="bar"></div>
@@ -84,124 +84,102 @@ select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(-
 <script>
 const ELEM=['Fire','Ice','Thunder','Holy','Dark','Physical'];
 const E=6;
-const BANDS=['Miss','Fair','Good','Superb'];
-const BAND_MULT=[0,0.5,1.0,1.6];
+const QUAL=['Wolfkin','Elven','Gothic','Tribal','+Spear','+Sword','+Doctor'];
 const STARW=[15,30,30,18,7];
-const STAGES={
-  1:{name:'Stage 1 · tier I, 3 picks',tiers:[1,0,0],picks:3,labour:6,drops:5},
-  2:{name:'Stage 2 · some tier II, 3 picks',tiers:[0.7,0.3,0],picks:3,labour:7,drops:5},
-  3:{name:'Stage 3 · tiers I to III, 4 picks',tiers:[0.4,0.4,0.2],picks:4,labour:8,drops:6}
-};
-const SHELF=24,ORDERS=4,MARKET=10,BUYMAX=3;
+const PICKS=3,LABOUR=6,DROPS=4,SHELF=24,ORDERS=4,MARKET=8,BUYMAX=3,RRCOST=6;
 let seedv=1;
 function rnd(){seedv=(seedv*1664525+1013904223)>>>0;return seedv/4294967296;}
 function pickW(w){let r=rnd()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){r-=w[i];if(r<0)return i;}return w.length-1;}
 const star=()=>1+pickW(STARW);
-let S; // game state
-function cfg(){return {stage:+document.getElementById('stage').value,caps:document.getElementById('caps').value,rr:document.getElementById('rr').value,reg:+document.getElementById('reg').value};}
-function mat(){const st=STAGES[S.stage];const r=rnd();let c=0,t=1;for(let i=0;i<3;i++){c+=st.tiers[i];if(r<c){t=i+1;break;}}
-  const v=new Array(E).fill(0),es=[];while(es.length<t){const e=Math.floor(rnd()*E);if(!es.includes(e))es.push(e);}
-  for(const e of es)v[e]=t===1?1+pickW([2,3,3,2]):1+pickW([3,3,2]);
-  return {id:S.nextId++,v,s:star(),t};}
-const pts=v=>v.reduce((a,b)=>a+b,0);
-const cost=m=>Math.round(5*pts(m.v)*(1+0.35*(m.s-1)));
-const mname=m=>m.v.map((a,e)=>a?ELEM[e]+' '+a:'').filter(Boolean).join(' · ');
-function newOrder(fromStock){const st=STAGES[S.stage];const k=2+Math.floor(rnd()*(st.picks-1));const t=new Array(E).fill(0);
-  for(let i=0;i<k;i++){const m=fromStock&&S.stock.length?S.stock[Math.floor(rnd()*S.stock.length)]:mat();for(let e=0;e<E;e++)t[e]+=m.v[e];}
-  const bonus=rnd()<0.5?(rnd()<0.5?3:4):0;return {t,bonus,points:pts(t),done:false};}
+let S;
+function rollStats(){ // star plus 0-3 qualities, never the element
+  const n=pickW([25,35,28,12]);const q={};
+  while(Object.keys(q).length<n){const name=QUAL[Math.floor(rnd()*QUAL.length)];if(!q[name])q[name]=1+pickW([50,35,15]);}
+  return {s:star(),q};}
+function mat(){return {id:S.nextId++,e:Math.floor(rnd()*E),a:1+Math.floor(rnd()*3),...rollStats()};}
+const qsum=m=>Object.values(m.q).reduce((a,b)=>a+b,0);
+const cost=m=>Math.round(5*m.a*(1+0.35*(m.s-1))+2*qsum(m));
+const qstr=q=>Object.entries(q).map(([k,v])=>k+'★'+v).join(' ');
+function newOrder(fromStock){
+  let t;for(;;){const k=2+Math.floor(rnd()*2);t=new Array(E).fill(0);
+    for(let i=0;i<k;i++){const m=fromStock&&S.stock.length?S.stock[Math.floor(rnd()*S.stock.length)]:mat();t[m.e]+=m.a;}
+    if(t.filter(Boolean).length<=2)break;}
+  let bonus=null;if(rnd()<0.5)bonus={q:QUAL[Math.floor(rnd()*QUAL.length)],min:rnd()<0.5?1:1.5};
+  return {t,bonus,points:t.reduce((a,b)=>a+b,0),done:false};}
 function evalBench(order,ms){
-  const sum=new Array(E).fill(0);let s=0;for(const m of ms){for(let e=0;e<E;e++)sum[e]+=m.v[e];s+=m.s;}
+  const sum=new Array(E).fill(0);let s=0;for(const m of ms){sum[m.e]+=m.a;s+=m.s;}
   let err=0;for(let e=0;e<E;e++)err+=Math.abs(sum[e]-order.t[e]);
   const avg=ms.length?s/ms.length:0;
-  const c=S.cfg.caps;
-  const cap=err===0?3:err===1?(c==='strict'?2:3):err===2?(c==='strict'?1:2):0;
-  const q=avg>=4?3:avg>=3?2:avg>=2?1:0;
-  const band=ms.length?Math.min(cap,q):0;
-  const bonusOk=!!order.bonus&&avg>=order.bonus;
-  let pay=Math.round(10*order.points*BAND_MULT[band]*(bonusOk?1.25:1));
-  const flawless=err===0&&band>0&&c==='exact';
-  if(flawless)pay=Math.round(pay*1.25);
-  return {sum,err,avg,cap,q,band,bonusOk,pay,flawless};}
+  let qavg=0;if(order.bonus&&ms.length)qavg=ms.reduce((a,m)=>a+(m.q[order.bonus.q]||0),0)/ms.length;
+  const bonusOk=!!order.bonus&&qavg>=order.bonus.min;
+  const ok=ms.length>0&&err===0;
+  let pay=ok?Math.round(order.points*2.5*(1+avg)*(bonusOk?1.25:1)):0;
+  return {sum,err,avg,qavg,bonusOk,ok,pay};}
 function newGame(){
   seedv=(Date.now()&0xffffff)+1;
-  const c=cfg();S={cfg:c,stage:c.stage,week:0,gold:100,labour:0,stock:[],market:[],orders:[],sel:-1,bench:[],buys:0,nextId:1,log:[],crafts:0,bands:[0,0,0,0],ratings:{Fun:0,Fine:0,Chore:0},weekStart:0,rated:true,weekGold0:100};
-  S.stock=Array.from({length:8},mat);startWeek(true);}
+  S={reg:+document.getElementById('reg').value,week:0,gold:100,labour:0,stock:[],market:[],orders:[],sel:-1,bench:[],buys:0,nextId:1,log:[],crafts:0,starSum:0,ratings:{Fun:0,Fine:0,Chore:0},pending:false,rr:null,weekGold0:100};
+  S.stock=Array.from({length:10},mat);startWeek(true);}
 function startWeek(first){
-  const st=STAGES[S.stage];S.week++;S.labour=st.labour;S.buys=0;S.bench=[];S.sel=-1;S.rated=false;
-  if(!first)for(let i=0;i<st.drops;i++)S.stock.push(mat());
+  S.week++;S.labour=LABOUR;S.buys=0;S.bench=[];S.sel=-1;S.rr=null;
+  if(!first)for(let i=0;i<DROPS;i++)S.stock.push(mat());
   if(S.stock.length>SHELF){S.stock.sort((a,b)=>cost(b)-cost(a));const d=S.stock.splice(SHELF);const g=d.reduce((a,m)=>a+Math.round(0.4*cost(m)),0);S.gold+=g;logl('Shelf full: sold '+d.length+' cheap Materials for '+g+'g.');}
-  S.orders=Array.from({length:ORDERS},(_,i)=>newOrder(i<S.cfg.reg));
+  S.orders=Array.from({length:ORDERS},(_,i)=>newOrder(i<S.reg));
   S.market=Array.from({length:MARKET},mat);S.weekGold0=S.gold;
-  logl('\n=== Week '+S.week+' ===  drops: '+(first?'starting stock':st.drops+' Materials arrived'));}
+  logl('\n=== Week '+S.week+' ===  '+(first?'starting stock':DROPS+' Materials arrived'));}
 function logl(s){S.log.push(s);}
-function bestFor(order){let best=null;const st=STAGES[S.stage];const n=S.stock.length;
-  const rec=(start,c)=>{if(c.length){const ms=c.map(i=>S.stock[i]);const r=evalBench(order,ms);if(r.band>0&&r.err<=2&&(!best||r.pay>best.r.pay||(r.pay===best.r.pay&&r.err<best.r.err)))best={ms,r};}
-    if(c.length===st.picks)return;for(let i=start;i<n;i++){c.push(i);rec(i+1,c);c.pop();}};
-  rec(0,[]);return best;}
+function bestFor(order){let best=null;const n=S.stock.length;
+  const rec=(start,c,sum)=>{if(c.length){const ms=c.map(i=>S.stock[i]);const r=evalBench(order,ms);if(r.ok&&(!best||r.pay>best.r.pay))best={ms,r};}
+    if(c.length===PICKS)return;for(let i=start;i<n;i++){const m=S.stock[i];if(sum[m.e]+m.a>order.t[m.e])continue;sum[m.e]+=m.a;c.push(i);rec(i+1,c,sum);c.pop();sum[m.e]-=m.a;}};
+  rec(0,[],new Array(E).fill(0));return best;}
+const oname=o=>o.t.map((a,e)=>a?ELEM[e]+' '+a:'').filter(Boolean).join(' · ');
+const sortFn=(a,b)=>b.a-a.a||b.s-a.s;
+function matBtn(m,attr,extra){return '<button class="mat'+(extra&&extra.on?' on':'')+'" '+attr+'="'+m.id+'"><span>'+ELEM[m.e]+' '+m.a+'  <span class="q">'+(qstr(m.q)||'no qualities')+'</span></span><span><span class="st">★'+m.s+'</span>'+(extra&&extra.price?'  <span class="pr">'+extra.price+'g</span>':'')+'</span></button>';}
+function grouped(list,attr,fn){let h='';for(let e=0;e<E;e++){const g=list.filter(m=>m.e===e).sort(sortFn);if(!g.length)continue;h+='<div class="grp">'+ELEM[e]+' · '+g.length+'</div>'+g.map(fn).join('');}return h;}
 // ---- rendering ----
-function fmtBand(b){return '<span class="band b'+b+'">'+BANDS[b]+'</span>';}
 function render(){
-  const st=STAGES[S.stage];
-  document.getElementById('bar').innerHTML='<span>Week <b>'+S.week+'</b></span><span>Gold <b>'+S.gold+'</b></span><span>Bench actions <b>'+S.labour+'</b>/'+st.labour+'</span><span>Picks up to <b>'+st.picks+'</b></span><span class="sp"></span><button id="suggest">Suggest a set</button><button class="go" id="endwk" '+(S.pending?'disabled':'')+'>End week</button>';
+  document.getElementById('bar').innerHTML='<span>Week <b>'+S.week+'</b></span><span>Gold <b>'+S.gold+'</b></span><span>Bench actions <b>'+S.labour+'</b>/'+LABOUR+'</span><span>Picks up to <b>'+PICKS+'</b></span><span class="sp"></span><button id="suggest">Suggest a set</button><button class="go" id="endwk" '+(S.pending?'disabled':'')+'>End week</button>';
   document.getElementById('shelf').textContent=S.stock.length+'/'+SHELF;
-  document.getElementById('orders').innerHTML=S.orders.map((o,i)=>{
-    const tgt=o.t.map((a,e)=>a?ELEM[e]+' '+a:'').filter(Boolean).join(' · ');
-    return '<div class="ord'+(S.sel===i?' sel':'')+(o.done?' done':'')+'" data-ord="'+i+'"><div class="t">'+tgt+'</div><div class="m">'+o.points+' points'+(o.bonus?' · bonus ★'+o.bonus+'+ avg':'')+(o.done?' · delivered':'')+'</div></div>';}).join('');
-  document.getElementById('stock').innerHTML=S.stock.map(m=>{const on=S.bench.includes(m.id);
-    return '<button class="mat'+(on?' on':'')+'" data-mat="'+m.id+'"><span>'+mname(m)+(m.tuned?'<span class="tag">tuned</span>':'')+'</span><span><span class="st">★'+m.s+'</span></span></button>';}).join('')||'<span class="hint">Empty. Buy from the Market.</span>';
-  document.getElementById('market').innerHTML=S.market.map(m=>'<button class="mat" data-buy="'+m.id+'"><span>'+mname(m)+' <span class="st">★'+m.s+'</span></span><span class="pr">'+cost(m)+'g</span></button>').join('')+'<div class="hint" style="margin-top:6px">Buys left this week: '+(BUYMAX-S.buys)+'</div>';
+  document.getElementById('orders').innerHTML=S.orders.map((o,i)=>'<div class="ord'+(S.sel===i?' sel':'')+(o.done?' done':'')+'" data-ord="'+i+'"><div class="t">'+oname(o)+'</div><div class="m">'+o.points+' points'+(o.bonus?' · bonus: '+o.bonus.q+' avg ★'+o.bonus.min+'+':'')+(o.done?' · delivered':'')+'</div></div>').join('');
+  document.getElementById('stock').innerHTML=grouped(S.stock,'data-mat',m=>matBtn(m,'data-mat',{on:S.bench.includes(m.id)}))||'<span class="hint">Empty. Buy from the Market.</span>';
+  document.getElementById('market').innerHTML=grouped(S.market,'data-buy',m=>matBtn(m,'data-buy',{price:cost(m)}))+'<div class="hint" style="margin-top:6px">Buys left this week: '+(BUYMAX-S.buys)+'</div>';
   renderBench();
-  const tot=S.crafts;document.getElementById('score').textContent='Crafts '+tot+' · Fair '+S.bands[1]+' · Good '+S.bands[2]+' · Superb '+S.bands[3]+'   |   Your ratings: Fun '+S.ratings.Fun+' · Fine '+S.ratings.Fine+' · Chore '+S.ratings.Chore;
-  const lg=document.getElementById('log');lg.textContent=S.log.slice(-60).join('\n');lg.scrollTop=lg.scrollHeight;
-}
+  document.getElementById('score').textContent='Crafts '+S.crafts+(S.crafts?' · average Craftsmanship ★'+(S.starSum/S.crafts).toFixed(1):'')+'   |   Your ratings: Fun '+S.ratings.Fun+' · Fine '+S.ratings.Fine+' · Chore '+S.ratings.Chore;
+  const lg=document.getElementById('log');lg.textContent=S.log.slice(-60).join('\n');lg.scrollTop=lg.scrollHeight;}
 function renderBench(){
   const b=document.getElementById('bench');
-  if(S.pending){b.innerHTML='<p style="margin:0 0 8px"><b>Week '+S.week+' done.</b> How was it?</p><div class="rate"><button class="pri" data-rate="Fun">Fun</button><button data-rate="Fine">Fine</button><button data-rate="Chore">Chore</button></div><p class="hint" style="margin-top:8px">Rating starts the next week. Say what felt good or flat; the tally is for you to read back to me.</p>';return;}
+  if(S.pending){b.innerHTML='<p style="margin:0 0 8px"><b>Week '+S.week+' done.</b> How was it?</p><div class="rate"><button class="pri" data-rate="Fun">Fun</button><button data-rate="Fine">Fine</button><button data-rate="Chore">Chore</button></div><p class="hint" style="margin-top:8px">Rating starts the next week. Tell me what felt good or flat.</p>';return;}
   if(S.sel<0){b.innerHTML='<p class="hint">Pick an order on the left. Then click Materials in your stock to put them on the bench.</p>';return;}
   const o=S.orders[S.sel];const ms=S.bench.map(id=>S.stock.find(m=>m.id===id)).filter(Boolean);
   const r=evalBench(o,ms);
   let h='<div style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:6px">Target vs bench</div>';
   for(let e=0;e<E;e++){if(!o.t[e]&&!r.sum[e])continue;const t=o.t[e],s=r.sum[e];const cls=s===t?'ok':s>t?'over':'under';const w=t?Math.min(100,100*s/t):100;
     h+='<div class="eb '+cls+'"><span>'+ELEM[e]+'</span><div class="bk"><div class="fl" style="width:'+w+'%"></div></div><span class="v">'+s+' / '+t+'</span></div>';}
-  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+mname(m)+' <span class="st" style="color:var(--warn)">★'+m.s+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||m.s>=5?'disabled':'')+'>'+(S.cfg.rr==='hone'?'Hone 8g':'Recast 6g')+'</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
-  const full=ms.length>=STAGES[S.stage].picks;
-  h+='<div class="pv"><div>Off by <b>'+r.err+'</b> · average ★<b>'+r.avg.toFixed(1)+'</b>'+(o.bonus?' · bonus needs ★'+o.bonus+'+ '+(r.bonusOk?'<span style="color:var(--good)">met</span>':'<span style="color:var(--warn)">not met</span>'):'')+'</div>';
-  h+='<div style="margin-top:6px">Band: '+fmtBand(r.band)+(r.err>2?' <span class="hint">(off by more than 2: not deliverable)</span>':'')+(r.band>0?'  pays <b>'+r.pay+'g</b>'+(r.flawless?' <span class="tag" style="background:var(--good-bg);color:var(--good)">flawless +25%</span>':''):'')+'</div>';
-  if(r.band>0&&r.q>r.cap)h+='<div class="hint" style="margin-top:4px">Stars would reach '+BANDS[r.q]+', but the miss caps it.</div>';
-  if(ms.length&&r.band===0&&r.err<=2)h+='<div class="hint" style="margin-top:4px">Average star is too low for a Fair band (needs ★2.0).</div>';
-  if(full)h+='<div class="hint" style="margin-top:4px">Bench is full ('+STAGES[S.stage].picks+' picks).</div>';
-  h+='</div><div class="row"><button class="pri" id="deliver" '+(r.band>0&&S.labour>=1&&!o.done?'':'disabled')+'>Deliver (1 action)</button><button id="clear">Clear bench</button></div>';
-  if(o.done)h+='<p class="hint">Already delivered.</p>';
+  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+ELEM[m.e]+' '+m.a+' <span class="st" style="color:var(--warn)">★'+m.s+'</span> <span class="q" style="color:var(--muted)">'+(qstr(m.q)||'no qualities')+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||S.gold<RRCOST||S.rr?'disabled':'')+'>Reroll '+RRCOST+'g</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
+  if(S.rr){const m=S.stock.find(x=>x.id===S.rr.id);h+='<div class="rrbox"><div>Reroll of '+ELEM[m.e]+' '+m.a+' (element and amount never change)</div><div>Old: ★'+S.rr.old.s+'  '+(qstr(S.rr.old.q)||'no qualities')+'</div><div>New: ★'+S.rr.nw.s+'  '+(qstr(S.rr.nw.q)||'no qualities')+'</div><div class="row"><button data-keep="old">Keep old</button><button class="pri" data-keep="new">Take new</button></div></div>';}
+  h+='<div class="pv"><div>Craftsmanship <b>★'+r.avg.toFixed(1)+'</b>'+(o.bonus?' · '+o.bonus.q+' avg ★'+r.qavg.toFixed(1)+' (needs '+o.bonus.min+') '+(r.bonusOk?'<span style="color:var(--good)">bonus met</span>':'<span style="color:var(--warn)">bonus not met</span>'):'')+'</div>';
+  h+='<div style="margin-top:6px">'+(r.ok?'<span style="color:var(--good)">Exact match.</span> Pays <b>'+r.pay+'g</b>':(ms.length?'Off by <b>'+r.err+'</b> element points: cannot deliver.':'Add Materials.'))+'</div></div>';
+  h+='<div class="row"><button class="pri" id="deliver" '+(r.ok&&S.labour>=1&&!o.done&&!S.rr?'':'disabled')+'>Deliver (1 action)</button><button id="clear">Clear bench</button></div>';
   b.innerHTML=h;}
 // ---- actions ----
 document.addEventListener('click',ev=>{
   const t=ev.target.closest('button,.ord');if(!t)return;
-  if(t.dataset.ord!==undefined){const i=+t.dataset.ord;if(S.pending||S.orders[i].done)return;S.sel=i;S.bench=[];render();return;}
-  if(t.dataset.mat!==undefined){if(S.pending||S.sel<0)return;const id=+t.dataset.mat;const i=S.bench.indexOf(id);if(i>=0)S.bench.splice(i,1);else if(S.bench.length<STAGES[S.stage].picks)S.bench.push(id);render();return;}
-  if(t.dataset.rm!==undefined){S.bench=S.bench.filter(x=>x!==+t.dataset.rm);render();return;}
-  if(t.dataset.buy!==undefined){if(S.buys>=BUYMAX)return;const m=S.market.find(x=>x.id===+t.dataset.buy);if(!m||S.gold<cost(m))return;S.gold-=cost(m);S.buys++;S.market=S.market.filter(x=>x!==m);S.stock.push(m);logl('Bought '+mname(m)+' ★'+m.s+' for '+cost(m)+'g.');render();return;}
-  if(t.dataset.rr!==undefined){const m=S.stock.find(x=>x.id===+t.dataset.rr);if(!m||S.labour<1)return;const price=S.cfg.rr==='hone'?8:6;if(S.gold<price)return;
-    S.gold-=price;S.labour--;const old=m.s;let ns;if(S.cfg.rr==='hone')ns=rnd()<0.6?Math.min(5,old+1):old;else ns=star();
-    if(ns>old){m.s=ns;m.tuned=true;}logl((S.cfg.rr==='hone'?'Hone':'Recast')+' '+mname(m)+': ★'+old+' → '+(ns>old?'★'+ns+' (kept new)':(S.cfg.rr==='hone'?'no change':'rolled ★'+ns+', kept ★'+old))+' (−'+price+'g).');render();return;}
-  if(t.id==='clear'){S.bench=[];render();return;}
-  if(t.id==='deliver'){const o=S.orders[S.sel];const ms=S.bench.map(id=>S.stock.find(m=>m.id===id)).filter(Boolean);const r=evalBench(o,ms);if(r.band<1||S.labour<1)return;
-    S.labour--;S.gold+=r.pay;S.crafts++;S.bands[r.band]++;o.done=true;S.stock=S.stock.filter(m=>!ms.includes(m));
-    logl('Delivered '+o.t.map((a,e)=>a?ELEM[e]+' '+a:'').filter(Boolean).join(' · ')+': '+BANDS[r.band]+' (off '+r.err+', ★'+r.avg.toFixed(1)+') +'+r.pay+'g'+(r.flawless?' flawless':'')+(o.bonus?(r.bonusOk?' bonus met':' bonus missed'):''));
+  if(t.dataset.ord!==undefined){const i=+t.dataset.ord;if(S.pending||S.orders[i].done||S.rr)return;S.sel=i;S.bench=[];render();return;}
+  if(t.dataset.mat!==undefined){if(S.pending||S.sel<0||S.rr)return;const id=+t.dataset.mat;const i=S.bench.indexOf(id);if(i>=0)S.bench.splice(i,1);else if(S.bench.length<PICKS)S.bench.push(id);render();return;}
+  if(t.dataset.rm!==undefined){if(S.rr)return;S.bench=S.bench.filter(x=>x!==+t.dataset.rm);render();return;}
+  if(t.dataset.buy!==undefined){if(S.buys>=BUYMAX||S.pending)return;const m=S.market.find(x=>x.id===+t.dataset.buy);if(!m||S.gold<cost(m))return;S.gold-=cost(m);S.buys++;S.market=S.market.filter(x=>x!==m);S.stock.push(m);logl('Bought '+ELEM[m.e]+' '+m.a+' ★'+m.s+' for '+cost(m)+'g.');render();return;}
+  if(t.dataset.rr!==undefined){const m=S.stock.find(x=>x.id===+t.dataset.rr);if(!m||S.labour<1||S.gold<RRCOST||S.rr)return;
+    S.gold-=RRCOST;S.labour--;S.rr={id:m.id,old:{s:m.s,q:{...m.q}},nw:rollStats()};render();return;}
+  if(t.dataset.keep){const m=S.stock.find(x=>x.id===S.rr.id);if(t.dataset.keep==='new'){m.s=S.rr.nw.s;m.q=S.rr.nw.q;logl('Reroll '+ELEM[m.e]+' '+m.a+': took new ★'+m.s+' '+(qstr(m.q)||'no qualities')+' (−'+RRCOST+'g).');}else logl('Reroll '+ELEM[m.e]+' '+m.a+': kept old (−'+RRCOST+'g).');S.rr=null;render();return;}
+  if(t.id==='clear'){if(S.rr)return;S.bench=[];render();return;}
+  if(t.id==='deliver'){const o=S.orders[S.sel];const ms=S.bench.map(id=>S.stock.find(m=>m.id===id)).filter(Boolean);const r=evalBench(o,ms);if(!r.ok||S.labour<1)return;
+    S.labour--;S.gold+=r.pay;S.crafts++;S.starSum+=r.avg;o.done=true;S.stock=S.stock.filter(m=>!ms.includes(m));
+    logl('Delivered '+oname(o)+': Craftsmanship ★'+r.avg.toFixed(1)+' +'+r.pay+'g'+(o.bonus?(r.bonusOk?' bonus met':' bonus missed'):''));
     S.sel=-1;S.bench=[];render();return;}
-  if(t.id==='suggest'){if(S.sel<0){logl('Pick an order first.');render();return;}const b=bestFor(S.orders[S.sel]);if(b){S.bench=b.ms.map(m=>m.id);logl('Suggested: '+b.ms.map(m=>mname(m)+' ★'+m.s).join(' + ')+' → '+BANDS[b.r.band]+' '+b.r.pay+'g');}else{S.bench=[];logl('No deliverable set in your stock for this order. Try the Market.');}render();return;}
-  if(t.id==='endwk'){
-    if(!S.rated){document.getElementById('log').scrollIntoView({block:'nearest'});}
-    const net=S.gold-S.weekGold0;logl('Week '+S.week+' ended: net '+(net>=0?'+':'')+net+'g, '+S.orders.filter(o=>o.done).length+' delivered.');
-    S.pending=true;render();return;}
-  if(t.dataset.rate){S.ratings[t.dataset.rate]++;S.rated=true;S.pending=false;logl('You rated week '+S.week+': '+t.dataset.rate);startWeek(false);render();return;}
+  if(t.id==='suggest'){if(S.sel<0||S.rr){logl('Pick an order first.');render();return;}const b=bestFor(S.orders[S.sel]);if(b){S.bench=b.ms.map(m=>m.id);logl('Suggested: '+b.ms.map(m=>ELEM[m.e]+' '+m.a+' ★'+m.s).join(' + ')+' → ★'+b.r.avg.toFixed(1)+', '+b.r.pay+'g');}else{S.bench=[];logl('No exact set in your stock for this order. Try the Market.');}render();return;}
+  if(t.id==='endwk'){if(S.rr)return;const net=S.gold-S.weekGold0;logl('Week '+S.week+' ended: net '+(net>=0?'+':'')+net+'g, '+S.orders.filter(o=>o.done).length+' delivered.');S.pending=true;render();return;}
+  if(t.dataset.rate){S.ratings[t.dataset.rate]++;S.pending=false;logl('You rated week '+S.week+': '+t.dataset.rate);startWeek(false);render();return;}
   if(t.id==='newgame'){newGame();render();return;}
 });
-function buildSettings(){
-  document.getElementById('settings').innerHTML=
-   '<label>Stage <select id="stage"><option value="1">1 · tier I, 3 picks</option><option value="2">2 · some tier II, 3 picks</option><option value="3">3 · tiers I to III, 4 picks</option></select></label>'+
-   '<label>Off-by rule <select id="caps"><option value="strict">Strict: off 1 caps Good, off 2 caps Fair</option><option value="soft">Soft: off 1 can be Superb, off 2 caps Good</option><option value="exact">Soft + flawless bonus for exact (+25%)</option></select></label>'+
-   '<label>Reroll <select id="rr"><option value="recast">Recast: re-roll the star, keep the better</option><option value="hone">Hone: 60% to gain 1 star</option></select></label>'+
-   '<label>Orders from your stock <select id="reg"><option value="0">0 of 4 (all random)</option><option value="1" selected>1 of 4 (a regular)</option><option value="2">2 of 4</option></select></label>'+
-   '<button id="newgame">New game with these rules</button>';}
-buildSettings();newGame();render();
+document.getElementById('settings').innerHTML='<label>Orders built from your stock <select id="reg"><option value="0">0 of 4</option><option value="1" selected>1 of 4 (a regular)</option><option value="2">2 of 4</option></select></label><button id="newgame">New game</button>';
+newGame();render();
 </script>

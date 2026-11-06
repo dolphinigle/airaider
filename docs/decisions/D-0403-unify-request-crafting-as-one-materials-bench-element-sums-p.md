@@ -45,6 +45,21 @@ A **recipe** is a saved target; a **request** is a client's target. Both use one
 
 Open for the designer: exact top band with near caps; rerolls kept on a unit; stock-built orders; Alchemy Combine; what an element sum does on worn gear; the element list and the type compatibility table; paper test first.
 
+### Designer's simplification (verbatim, 2026-11-06)
+
+> im overwhelmed. lets KISS for now: each material has only one element and can range from 1-3. the materials have star (which will go to craftsmanship), and 0-3 qualities with stars. That way you can make the material list sorted / grouped by their element. dont have three element requests, lets say this is beginning-to-middle game where the requests and materials are still simple-ish.
+
+> order board dealt is mostly unfillable is fine. you get like 3-4 orders per week so as long as one is there its fine.
+
+**Recorded as the current build (supersedes the multi-element, near-band parts of the proposed build above):**
+- **Material:** one Element, amount 1 to 3, a star (becomes the result's Craftsmanship), 0 to 3 qualities each with stars. The stock is grouped by element.
+- **Request:** 1 or 2 elements (no three-element requests), exact amounts, optionally a bonus on a quality's average star.
+- **Match:** exact sums only; no near bands needed (E-0098 addendum: with single-element Materials a week of 4 orders has a fillable one 97-99% of the time at stock 12-16).
+- **Result:** Craftsmanship = average star of the picked Materials; pay rises with it; the bonus adds 25%.
+- **Reroll:** one verb, re-draws a Material's star and qualities (never element or amount), the player sees both and keeps old or takes new.
+- **Orders:** 3 to 4 a week, mostly dealt at random; being unfillable is fine as long as one is not.
+- Tier II and III Materials, Combine, three-element requests and near caps return in later game stages.
+
 ## Consequences
 
 D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
