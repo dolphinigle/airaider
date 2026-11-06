@@ -66,6 +66,12 @@ Open for the designer: exact top band with near caps; rerolls kept on a unit; st
 
 **Recorded:** three material groups, each with its own element set and its own materials: Pieces (Smithing, Tailoring, Crafting; elements like Metal), Goods (Alchemy, Medicine, Cooking; Fire, Water and so on), Inspirations (Lore, Roguery, Artistry). Materials may carry traits that change their value by use (Toxic: x0.2 in Cooking). The reroll design is still open (designer). Claude's reading and questions are in the reply of the same date.
 
+### Designer's confirmations (verbatim, 2026-11-06)
+
+> traits: sounds good. also sometimes harder request can ask for these traits / want the traits. yes metal 4 sword can still carry fire quality -- quality are SEPARATE from these elements. 4-5 elements per group is right. later when we identify a material, player should be given a choice between two options for each i think.
+
+**Recorded:** traits accepted, and a harder request can **ask for** a trait (a Toxic herb is a penalty in Cooking and a requirement in a poison request). Qualities (Skill, Element, Style) are separate from the group elements, which are only the matching vocabulary. 4 to 5 elements per group. **Later:** identifying a material gives the player a choice between two options for each (reading: each hidden quality slot offers two dealt options; the trait question is open).
+
 ## Consequences
 
 D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
