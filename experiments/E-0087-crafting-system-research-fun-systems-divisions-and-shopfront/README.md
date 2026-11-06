@@ -22,6 +22,7 @@ Four research agents (Opus), two at a time, each writing a notes file in `notes/
 - **C:** shopfront versus commissions: shop sims and commission systems; fit to a weekly turn loop.
 - **E:** census of highly rated crafting games (no factory games).
 - **F:** what makes gold valuable and sinks wanted.
+- **G:** Song of Syx and other games' balance principles.
 - **D:** weekly/turn-based and management-sim crafting specifically: cadence, queues, decisions per turn, and the failure modes (chore, solved recipes, spreadsheets).
 
 **Judging criteria (designer, 2026-11-06):** "the core of this game is "squad building" after all and "turn based rimworld"". Every candidate system is tested on: (1) does it make who crafts matter (skill, talent, traits), (2) does it feed squad building (gear, mods or consumables that shape a merc or the squad), (3) does it read as colonist work at a workstation (quality from the worker, bills), (4) is it a weekly, text-playable decision. Agent E additionally surveys highly rated crafting games beyond A–D (no factory games).
@@ -31,6 +32,8 @@ Four research agents (Opus), two at a time, each writing a notes file in `notes/
 **Designer, same day (verbatim):** "like in rimworld you can buy expensive stuffs from trader which motivates player to collect gold". The aspirational trader stock pattern (things you cannot easily make, on a visible schedule) is part of agents C and F and of the synthesis; it must be checked against E-0013 C2 (a premium merchant nobody needed failed) and E-0044.
 
 **Designer, same day (verbatim):** "i think a key point is probably we need a repeatable gold sink." Our sinks are mostly one-time (build, upgrade) plus wages; every crafting proposal must say what gold it consumes each week and why the player wants to keep spending.
+
+**Designer, same day (verbatim):** "same should investigate what others, ESPECIALLYS ONG OF SYX do for balance / balance principles". Agent G researches Song of Syx's balance principles and other management games' sinks, goals and pressure.
 
 ## Result
 
