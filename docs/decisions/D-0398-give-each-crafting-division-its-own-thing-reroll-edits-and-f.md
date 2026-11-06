@@ -38,6 +38,12 @@ D-0397 recorded the designer's highlights: Path of Exile's reroll system is "ver
 - **Not crafting:** Leadership, Negotiation, Intimidation and Performance are social skills used by contracts, hiring and orders, not by a bench.
 Open for the designer: which of Lore, magic enchanting, Survival, Roguery to include, and whether Medicine orders are clients (patients) or goods for the Infirmary.
 
+### Designer's skills ruling and third-family idea (verbatim, 2026-11-06)
+
+> (1) Doctor yes should add. because doctor was lacking in use so adding this is great. i think we should also split the alchemy workbench products to alchemy and doctor ones for consistency. alchemy for stuffs like Oil, Potion. Doctor for medicine, bandages, etc. i thnk we can add a third "crafting" one: performance (rename to artistry)/lore/(???) -- creating artwork, books, and (???). so i think key difference with alchemy: alchemy is based on RECIPES. e.g., healing potion maybe like 2 holy 1 fire element for example. but crafting is more freeform depending on what the client specifically wants for. what do you think? best is if we have a third system for this. what third skill suitable for this?
+
+**Settled:** Doctor is a crafting division (Medicine, bandages, remedies); the Alchemy bench's products split between Alchemy (oil, potions) and Doctor. **Proposed, awaiting ruling:** a third family of freeform client commissions (Artistry, Lore and a third skill) with its own act.
+
 ## What the research found
 
 - **PoE's rerolls work because the item frame is bounded** (1+1 or 3+3 prefix and suffix slots, groups, tiers, weights), **each currency has one verb and a clear outcome space,** the loops climb from cheap and wide to expensive and narrow, a deterministic bench finishes below the best random rolls, and currency is also the money so every craft is a sink. Harvest's overly deterministic crafting was cut back so items stay "hard to perfect" (R). **Best systems never leave an item worse** (keep the old roll, or failure leaves it unchanged); destroy-on-fail is the pattern players avoid (R; our E-0014).
