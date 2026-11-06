@@ -161,8 +161,10 @@ A work is a **row of 3 to 5 panels**; its Type sets the layout (triptych: centre
 TRIPTYCH for Mother Ilse   asks Grief · Battle · Holy   twist: no Fire   Hedda, 3 panels
  [L wing x1] [CENTRE x2] [R wing x1, gilt: Holy x2]    link +1 shared tag · Glory|Grief side by side -1
  Hand: 1 Varro's stand (Grief·Battle)  2 Bell-saint (Glory·Holy)  3 Dagny's vigil (Longing·Merc)  4 Mill fire (Wrath·Fire)
-> 1C 2R 3L   preview: Grief HIT x2 · Battle HIT x2 · Holy HIT x2 (gilt) · link L-C (Longing~Grief) +1 · no clash (R not beside a Grief panel? C is: -1)
- fit 12 -1 = 11 → SUPERB (≥10) · 374g · standing +2      [c]ommit  [m]ove a panel  [u]ndo
+> 3L 1C 2R   Grief HIT x2 (C) +4 · Battle HIT x2 (C) +4 · Holy HIT x2 (gilt R) +4
+            link L-C Longing~Grief +1 · clash C-R Grief|Glory -1        fit 12 → SUPERB (≥10)
+ alt: 2L 1C 3R  Holy loses gilt (+2) · clash L-C -1 · link C-R +1        fit 10 → SUPERB, 0 margin
+ [c]ommit 374g, standing +2   [m]ove a panel   [u]ndo
 ```
 
 ### 4.2 The Repertoire bag (Quacks + Dice Forge + Luck be a Landlord + Patapon)
