@@ -37,3 +37,9 @@ Not picked as base acts: Inspiration dice (echoes the Edits), Forms hand (arithm
 > neither looks strong. did you read what we settled for smtihing and alchemy?
 
 **Claude's reading:** the round 2 acts (Frieze, Concordance, Copy Run, Cover) are three new bespoke engines that ignore what D-0398 settled: Pieces with typed Skill/Element/Style slots, Edits and Fold on a bounded frame, the humour ratio bench, "no destruction", odds shown, and divisions differing by Kind, slot family, target and consumer rather than by a new act. The E-0096 briefs cited D-0399 but not D-0398. Treat D-0402 as not accepted; redesign from the settled engines.
+
+### Designer's direction (verbatim, 2026-11-06)
+
+> we want it to tie to materials. for smtihing, materials are rdirectly crafted to the end result with reroll currencies etc. For alchemy, each material has qualities (eg Doctor stars etc) and elements, the goal is to construct a recipe via elements WHILE getting good qualities.
+
+**Recorded as the constraint:** the third family is a **materials bench**. Materials carry tags and stars; the player constructs the client's wish from materials while keeping the stars high (the Alchemy two-goal shape), not a separate bespoke minigame. Next: a materials-based proposal for the designer's ruling.
