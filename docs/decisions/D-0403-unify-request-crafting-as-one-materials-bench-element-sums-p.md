@@ -72,6 +72,12 @@ Open for the designer: exact top band with near caps; rerolls kept on a unit; st
 
 **Recorded:** traits accepted, and a harder request can **ask for** a trait (a Toxic herb is a penalty in Cooking and a requirement in a poison request). Qualities (Skill, Element, Style) are separate from the group elements, which are only the matching vocabulary. 4 to 5 elements per group. **Later:** identifying a material gives the player a choice between two options for each (reading: each hidden quality slot offers two dealt options; the trait question is open).
 
+### Designer's reroll ruling (verbatim, 2026-11-06)
+
+> reroll should use a currency to reroll material qualities but not the type/base star. thats it.
+
+**Settled:** a reroll costs a **currency** and redraws a Material's **qualities** only. The element, amount ("type") and base star never change. The currency is minted by Alchemy (D-0398). Claude's reading, for the mock: one reroll orb and one bench action per reroll, and the player sees the old and new qualities and keeps old or takes new ("never worse", E-0014). That keep-or-take step is Claude's addition, not the designer's; remove it if unwanted.
+
 ## Consequences
 
 D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.

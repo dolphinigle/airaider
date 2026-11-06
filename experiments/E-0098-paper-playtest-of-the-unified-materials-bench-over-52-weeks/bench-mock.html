@@ -66,7 +66,7 @@ select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(-
 
 <div class="wrap">
   <h1>Bench mock</h1>
-  <p class="sub">Each Material has one element (1 to 3 points), a star that becomes the Craftsmanship, and 0 to 3 qualities with stars. A request wants exact element amounts, sometimes with a quality bonus. Pick up to 3 Materials, match the bars, deliver. End the week and say whether it was fun.</p>
+  <p class="sub">Each Material has one element (1 to 3 points), a star that becomes the Craftsmanship, and 0 to 3 qualities with stars. A reroll orb redraws the qualities only, never the element, amount or star. A request wants exact element amounts, sometimes with a quality bonus. Pick up to 3 Materials, match the bars, deliver. End the week and say whether it was fun.</p>
 
   <div class="set" id="settings"></div>
   <div class="bar" id="bar"></div>
@@ -86,16 +86,17 @@ const ELEM=['Fire','Ice','Thunder','Holy','Dark','Physical'];
 const E=6;
 const QUAL=['Wolfkin','Elven','Gothic','Tribal','+Spear','+Sword','+Doctor'];
 const STARW=[15,30,30,18,7];
-const PICKS=3,LABOUR=6,DROPS=4,SHELF=24,ORDERS=4,MARKET=8,BUYMAX=3,RRCOST=6;
+const PICKS=3,LABOUR=6,DROPS=4,SHELF=24,ORDERS=4,MARKET=8,BUYMAX=3,ORBCOST=8;
 let seedv=1;
 function rnd(){seedv=(seedv*1664525+1013904223)>>>0;return seedv/4294967296;}
 function pickW(w){let r=rnd()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){r-=w[i];if(r<0)return i;}return w.length-1;}
 const star=()=>1+pickW(STARW);
 let S;
-function rollStats(){ // star plus 0-3 qualities, never the element
+function rollQ(){ // 0-3 qualities with stars; a reroll redraws only these
   const n=pickW([25,35,28,12]);const q={};
   while(Object.keys(q).length<n){const name=QUAL[Math.floor(rnd()*QUAL.length)];if(!q[name])q[name]=1+pickW([50,35,15]);}
-  return {s:star(),q};}
+  return q;}
+function rollStats(){return {s:star(),q:rollQ()};}
 function mat(){return {id:S.nextId++,e:Math.floor(rnd()*E),a:1+Math.floor(rnd()*3),...rollStats()};}
 const qsum=m=>Object.values(m.q).reduce((a,b)=>a+b,0);
 const cost=m=>Math.round(5*m.a*(1+0.35*(m.s-1))+2*qsum(m));
@@ -117,7 +118,7 @@ function evalBench(order,ms){
   return {sum,err,avg,qavg,bonusOk,ok,pay};}
 function newGame(){
   seedv=(Date.now()&0xffffff)+1;
-  S={reg:+document.getElementById('reg').value,week:0,gold:100,labour:0,stock:[],market:[],orders:[],sel:-1,bench:[],buys:0,nextId:1,log:[],crafts:0,starSum:0,ratings:{Fun:0,Fine:0,Chore:0},pending:false,rr:null,weekGold0:100};
+  S={reg:+document.getElementById('reg').value,week:0,gold:100,labour:0,stock:[],market:[],orders:[],sel:-1,bench:[],buys:0,nextId:1,log:[],crafts:0,starSum:0,ratings:{Fun:0,Fine:0,Chore:0},pending:false,rr:null,cur:3,weekGold0:100};
   S.stock=Array.from({length:10},mat);startWeek(true);}
 function startWeek(first){
   S.week++;S.labour=LABOUR;S.buys=0;S.bench=[];S.sel=-1;S.rr=null;
@@ -137,11 +138,11 @@ function matBtn(m,attr,extra){return '<button class="mat'+(extra&&extra.on?' on'
 function grouped(list,attr,fn){let h='';for(let e=0;e<E;e++){const g=list.filter(m=>m.e===e).sort(sortFn);if(!g.length)continue;h+='<div class="grp">'+ELEM[e]+' · '+g.length+'</div>'+g.map(fn).join('');}return h;}
 // ---- rendering ----
 function render(){
-  document.getElementById('bar').innerHTML='<span>Week <b>'+S.week+'</b></span><span>Gold <b>'+S.gold+'</b></span><span>Bench actions <b>'+S.labour+'</b>/'+LABOUR+'</span><span>Picks up to <b>'+PICKS+'</b></span><span class="sp"></span><button id="suggest">Suggest a set</button><button class="go" id="endwk" '+(S.pending?'disabled':'')+'>End week</button>';
+  document.getElementById('bar').innerHTML='<span>Week <b>'+S.week+'</b></span><span>Gold <b>'+S.gold+'</b></span><span>Bench actions <b>'+S.labour+'</b>/'+LABOUR+'</span><span>Reroll orbs <b>'+S.cur+'</b></span><span>Picks up to <b>'+PICKS+'</b></span><span class="sp"></span><button id="suggest">Suggest a set</button><button class="go" id="endwk" '+(S.pending?'disabled':'')+'>End week</button>';
   document.getElementById('shelf').textContent=S.stock.length+'/'+SHELF;
   document.getElementById('orders').innerHTML=S.orders.map((o,i)=>'<div class="ord'+(S.sel===i?' sel':'')+(o.done?' done':'')+'" data-ord="'+i+'"><div class="t">'+oname(o)+'</div><div class="m">'+o.points+' points'+(o.bonus?' · bonus: '+o.bonus.q+' avg ★'+o.bonus.min+'+':'')+(o.done?' · delivered':'')+'</div></div>').join('');
   document.getElementById('stock').innerHTML=grouped(S.stock,'data-mat',m=>matBtn(m,'data-mat',{on:S.bench.includes(m.id)}))||'<span class="hint">Empty. Buy from the Market.</span>';
-  document.getElementById('market').innerHTML=grouped(S.market,'data-buy',m=>matBtn(m,'data-buy',{price:cost(m)}))+'<div class="hint" style="margin-top:6px">Buys left this week: '+(BUYMAX-S.buys)+'</div>';
+  document.getElementById('market').innerHTML=grouped(S.market,'data-buy',m=>matBtn(m,'data-buy',{price:cost(m)}))+'<div class="hint" style="margin-top:6px">Buys left this week: '+(BUYMAX-S.buys)+'</div><div class="row"><button id="buyorb" '+(S.gold<ORBCOST?'disabled':'')+'>Buy a reroll orb · '+ORBCOST+'g</button></div><div class="hint" style="margin-top:4px">Orbs stand in for the currency Alchemy would mint.</div>';
   renderBench();
   document.getElementById('score').textContent='Crafts '+S.crafts+(S.crafts?' · average Craftsmanship ★'+(S.starSum/S.crafts).toFixed(1):'')+'   |   Your ratings: Fun '+S.ratings.Fun+' · Fine '+S.ratings.Fine+' · Chore '+S.ratings.Chore;
   const lg=document.getElementById('log');lg.textContent=S.log.slice(-60).join('\n');lg.scrollTop=lg.scrollHeight;}
@@ -154,8 +155,8 @@ function renderBench(){
   let h='<div style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:6px">Target vs bench</div>';
   for(let e=0;e<E;e++){if(!o.t[e]&&!r.sum[e])continue;const t=o.t[e],s=r.sum[e];const cls=s===t?'ok':s>t?'over':'under';const w=t?Math.min(100,100*s/t):100;
     h+='<div class="eb '+cls+'"><span>'+ELEM[e]+'</span><div class="bk"><div class="fl" style="width:'+w+'%"></div></div><span class="v">'+s+' / '+t+'</span></div>';}
-  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+ELEM[m.e]+' '+m.a+' <span class="st" style="color:var(--warn)">★'+m.s+'</span> <span class="q" style="color:var(--muted)">'+(qstr(m.q)||'no qualities')+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||S.gold<RRCOST||S.rr?'disabled':'')+'>Reroll '+RRCOST+'g</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
-  if(S.rr){const m=S.stock.find(x=>x.id===S.rr.id);h+='<div class="rrbox"><div>Reroll of '+ELEM[m.e]+' '+m.a+' (element and amount never change)</div><div>Old: ★'+S.rr.old.s+'  '+(qstr(S.rr.old.q)||'no qualities')+'</div><div>New: ★'+S.rr.nw.s+'  '+(qstr(S.rr.nw.q)||'no qualities')+'</div><div class="row"><button data-keep="old">Keep old</button><button class="pri" data-keep="new">Take new</button></div></div>';}
+  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+ELEM[m.e]+' '+m.a+' <span class="st" style="color:var(--warn)">★'+m.s+'</span> <span class="q" style="color:var(--muted)">'+(qstr(m.q)||'no qualities')+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||S.cur<1||S.rr?'disabled':'')+'>Reroll qualities (1 orb)</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
+  if(S.rr){const m=S.stock.find(x=>x.id===S.rr.id);h+='<div class="rrbox"><div>Reroll of '+ELEM[m.e]+' '+m.a+' ★'+m.s+' (element, amount and star never change)</div><div>Old qualities: '+(qstr(S.rr.old.q)||'none')+'</div><div>New qualities: '+(qstr(S.rr.nw.q)||'none')+'</div><div class="row"><button data-keep="old">Keep old</button><button class="pri" data-keep="new">Take new</button></div></div>';}
   h+='<div class="pv"><div>Craftsmanship <b>★'+r.avg.toFixed(1)+'</b>'+(o.bonus?' · '+o.bonus.q+' avg ★'+r.qavg.toFixed(1)+' (needs '+o.bonus.min+') '+(r.bonusOk?'<span style="color:var(--good)">bonus met</span>':'<span style="color:var(--warn)">bonus not met</span>'):'')+'</div>';
   h+='<div style="margin-top:6px">'+(r.ok?'<span style="color:var(--good)">Exact match.</span> Pays <b>'+r.pay+'g</b>':(ms.length?'Off by <b>'+r.err+'</b> element points: cannot deliver.':'Add Materials.'))+'</div></div>';
   h+='<div class="row"><button class="pri" id="deliver" '+(r.ok&&S.labour>=1&&!o.done&&!S.rr?'':'disabled')+'>Deliver (1 action)</button><button id="clear">Clear bench</button></div>';
@@ -167,9 +168,10 @@ document.addEventListener('click',ev=>{
   if(t.dataset.mat!==undefined){if(S.pending||S.sel<0||S.rr)return;const id=+t.dataset.mat;const i=S.bench.indexOf(id);if(i>=0)S.bench.splice(i,1);else if(S.bench.length<PICKS)S.bench.push(id);render();return;}
   if(t.dataset.rm!==undefined){if(S.rr)return;S.bench=S.bench.filter(x=>x!==+t.dataset.rm);render();return;}
   if(t.dataset.buy!==undefined){if(S.buys>=BUYMAX||S.pending)return;const m=S.market.find(x=>x.id===+t.dataset.buy);if(!m||S.gold<cost(m))return;S.gold-=cost(m);S.buys++;S.market=S.market.filter(x=>x!==m);S.stock.push(m);logl('Bought '+ELEM[m.e]+' '+m.a+' ★'+m.s+' for '+cost(m)+'g.');render();return;}
-  if(t.dataset.rr!==undefined){const m=S.stock.find(x=>x.id===+t.dataset.rr);if(!m||S.labour<1||S.gold<RRCOST||S.rr)return;
-    S.gold-=RRCOST;S.labour--;S.rr={id:m.id,old:{s:m.s,q:{...m.q}},nw:rollStats()};render();return;}
-  if(t.dataset.keep){const m=S.stock.find(x=>x.id===S.rr.id);if(t.dataset.keep==='new'){m.s=S.rr.nw.s;m.q=S.rr.nw.q;logl('Reroll '+ELEM[m.e]+' '+m.a+': took new ★'+m.s+' '+(qstr(m.q)||'no qualities')+' (−'+RRCOST+'g).');}else logl('Reroll '+ELEM[m.e]+' '+m.a+': kept old (−'+RRCOST+'g).');S.rr=null;render();return;}
+  if(t.dataset.rr!==undefined){const m=S.stock.find(x=>x.id===+t.dataset.rr);if(!m||S.labour<1||S.cur<1||S.rr)return;
+    S.cur--;S.labour--;S.rr={id:m.id,old:{q:{...m.q}},nw:{q:rollQ()}};render();return;}
+  if(t.dataset.keep){const m=S.stock.find(x=>x.id===S.rr.id);if(t.dataset.keep==='new'){m.q=S.rr.nw.q;logl('Reroll '+ELEM[m.e]+' '+m.a+' ★'+m.s+': took new qualities '+(qstr(m.q)||'none')+' (1 orb).');}else logl('Reroll '+ELEM[m.e]+' '+m.a+' ★'+m.s+': kept old qualities (1 orb).');S.rr=null;render();return;}
+  if(t.id==='buyorb'){if(S.gold<ORBCOST||S.pending)return;S.gold-=ORBCOST;S.cur++;logl('Bought a reroll orb for '+ORBCOST+'g.');render();return;}
   if(t.id==='clear'){if(S.rr)return;S.bench=[];render();return;}
   if(t.id==='deliver'){const o=S.orders[S.sel];const ms=S.bench.map(id=>S.stock.find(m=>m.id===id)).filter(Boolean);const r=evalBench(o,ms);if(!r.ok||S.labour<1)return;
     S.labour--;S.gold+=r.pay;S.crafts++;S.starSum+=r.avg;o.done=true;S.stock=S.stock.filter(m=>!ms.includes(m));
