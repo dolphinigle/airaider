@@ -2,11 +2,11 @@
 id: E-0096
 title: Third family minigame research: decision acts for Artistry, Lore, Roguery (no guessing)
 date: 2026-11-06
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: Which visible-state decision acts (no hidden answer, no AI-meaning puzzle) make a satisfying 30-90 s turn for creating art, recording lore, and forging counterfeits?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: One verb per skill beats one shared minigame: Frieze (arrange), Concordance (chain), Copy Run and Cover (nerve); proposed as D-0402. # one line, filled in when done: the answer
+decisions: [D-0402]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -16,15 +16,15 @@ The guess-the-client-hint minigame was rejected (D-0401: AI has no intention beh
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+Three zero-context Opus agents, one per skill (A Artistry 41 games, B Lore 55, C Roguery 40), each told the D-0401 constraints and to read E-0088 I/J, E-0091 X/Y/Z and D-0399. Notes in notes/A, B, C. Facts from memory or snippets are marked in the notes.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+Strong acts share: parts with two properties, position with a score preview, stop-or-push with shown odds, output cited later. Five candidates per skill were sketched as text screens; picks: Frieze, Concordance, Copy Run plus Cover. Tells sheet reads as a spreadsheet (every choice at once, obvious best answer). No video game found that scores a composed work on visible rules over hundreds of plays. See the artifact round 2 section.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Each skill gets its own act (arrange, chain, nerve). Proposed as D-0402; paper tests come before code.
 
 ## Next
 

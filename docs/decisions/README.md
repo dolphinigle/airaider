@@ -408,4 +408,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0399](D-0399-third-crafting-family-client-commissions-artistry-lore-rogue.md) | Third crafting family: client Commissions (Artistry, Lore, Roguery) with Chronicle Motifs, a visible brief, the Ledger and a Roguery Tells sheet with Heat | proposed | designer | 2026-11-06 |
 | [D-0400](D-0400-batch-minor-image-generation-as-four-up-quadrant-sheets-icon.md) | Batch minor image generation as four-up quadrant sheets (icons, relic images) | accepted | designer | 2026-11-06 |
 | [D-0401](D-0401-reject-the-guess-the-client-hint-from-an-image-minigame-for-.md) | Reject the guess-the-client-hint-from-an-image minigame for Artistry, Lore and Roguery | rejected | designer | 2026-11-06 |
+| [D-0402](D-0402-third-family-acts-frieze-artistry-concordance-lore-copy-run-.md) | Third family acts: Frieze (Artistry), Concordance (Lore), Copy Run and Cover (Roguery) | proposed | designer | 2026-11-06 |
 <!-- index:end -->
