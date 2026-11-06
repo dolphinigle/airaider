@@ -10,7 +10,7 @@ A **recipe** is a target you know; a **request** is a target someone gives you. 
 |---|---|---|---|
 | Pieces | Smithing, Tailoring, Crafting | Metal, Hide, Cloth, Wood, Bone | Pieces (weapon, armor, clothes, furniture, tool) |
 | Goods | Alchemy, Medicine (Doctor), Cooking | Fire, Water, Earth, Air, Spirit | goods |
-| Inspirations | Lore, Roguery, Artistry | Glory, Grief, Dread, Piety, Wit | Pieces (book, map, painting, statue, counterfeit, false papers) |
+| Inspirations | Lore, Roguery, Performance (D-0408) | Glory, Grief, Dread, Piety, Wit | Pieces (book, map, painting, statue, counterfeit, false papers) |
 
 Each group has its own elements, Materials, shelf and Market stock. Group elements never mix.
 
@@ -27,9 +27,13 @@ Each group has its own elements, Materials, shelf and Market stock. Group elemen
 - Bench: up to 3 Materials, element sums exact. Craftsmanship = average effective star; pay rises with it, the bonus adds 25%. Materials are consumed. "Suggest a set" fills the best exact set from stock (D-0394 Repeat best).
 - **Reroll:** costs a currency (Alchemy-minted) and a bench action; redraws a Material's qualities only; Path-of-Exile risk, no keep-old, no undo (D-0403).
 
+## The Artisans' Hall (D-0408)
+
+Crafting is **one building, the Artisans' Hall**, which hosts the Crafting desk. Build gives the Pieces wing and the first Artisan slot; the Goods and Inspirations wings are upgrade nodes (Prestige plus mostly gold, D-0407), as are more Artisan slots, shelf size, request board 3 to 4 and reroll supply. The existing skill workshops stay home production. Inspirations skills are Lore, Roguery and Performance (no Artistry skill is added). A wing is a card line, so splitting into three buildings later is a data edit.
+
 ## The Crafting desk (D-0405)
 
-Crafting has its own screen, separate from the Contracts Office. Tabs for Pieces, Goods and Inspirations (a tab appears when its first workshop is built); each shows the week's 3 to 4 client requests, the Materials shelf grouped by element, the bench with Suggest a set, and reroll. Crafters are the group's workshop workers; the Job's skill is the skill tested. **Labour a week = their total work points, one craft each**, in place of the Job's usual good. The hardest request you can take follows the best BASE skill among them (sketch: Tier I from 1, II from 4, III from 7). Materials come from the Market and quest drops; buying them is the gold sink.
+Crafting has its own screen, separate from the Contracts Office. Tabs for Pieces, Goods and Inspirations (a tab appears when its first workshop is built); each shows the week's 3 to 4 client requests, the Materials shelf grouped by element, the bench with Suggest a set, and reroll. Crafters are the Hall's **Artisans** (D-0408); the skill the request needs is the skill tested. **Labour a week = their total work points, one craft each**, shared by the open wings. The hardest request you can take follows the best BASE skill among them (sketch: Tier I from 1, II from 4, III from 7). Materials come from the Market and quest drops; buying them is the gold sink.
 
 ## Later, not slice 1
 

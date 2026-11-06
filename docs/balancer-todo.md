@@ -100,6 +100,14 @@ Designer, verbatim:
 
 Raise one-time upgrade and building costs and make the repeatable ones (worker slots, effectiveness, the proposed Refinement track) steeply but gently rising so gold always has a next use. Keep the next purchase about 4–8 weeks of that tier's surplus away (D-0302), index price to ambition (tier, shared counter), not to the bank, and avoid steep exponentials (E-0013 C2). Check gold piles late (E-0027, E-0044). No numbers changed.
 
+### BT-009 — Gold avenues: spec into quests, requests or craft
+
+**Priority:** core · **Status:** D-0407 accepted; assigned to the fast balance phase · **Reported:** 2026-11-06
+
+Designer, verbatim: "the game should open up avenues for making gold and balancer should take this into account: either 'spec' into quest, requests, or craft. both speccing to one and ignoring the rest and speccing a little into evertyhing should work. speccing costs both prestige but mostly gold -- we want to make gold feels valuable by having clear sinks."
+
+Run the bench with profiles: all-in quest, all-in requests, all-in craft, and spread. All four should pass the balance.md lines. Spec nodes (War Room, Inn, Contracts Office, Artisans' Hall) cost Prestige plus mostly gold, with a small goods share. Check gold never piles up (E-0027, E-0044) and always has a next sink (BT-008). BT-004 (unreadable fights) is left alone for now (D-0407).
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
