@@ -7,7 +7,7 @@ import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
-  baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
+  drainMult, needFree, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { nodeCost, relicNodeCost } from '../../engine/base/tree';
@@ -148,9 +148,9 @@ export const terrorLine = (s: GameState): string =>
 function shortWarning(s: GameState): string | null {
   const demand: Record<string, number> = {};
   for (const m of [...s.roster.mercs, ...s.roster.captives]) for (const need of m.captive ? DREADS : NEEDS) {
-    if (!needServing(s, need)) continue;
+    if (!needServing(s, need) || needFree(s, need)) continue; // D-0406: a need met free draws nothing
     const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
-    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) * drainMult(s, need) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
   }
   const short = Object.entries(demand).flatMap(([g, n]) => {
     const f = s.base.flows[g], made = f?.made ?? 0, drawn = f?.drawn ?? 0, have = (s.stock[g] ?? 0) + made - drawn;
@@ -164,10 +164,11 @@ const NEEDS_SCREEN: Render = s => {
   const line = (need: string): string => {
     const bname = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!, b = s.base.buildings[bname];
     // this week: served at End week if it runs and its Job is staffed by someone home (the engine's needServing reads last week)
-    const staffed = !b?.jobs.length || b.jobs.some(j => j.workers.some(w => !away(s).has(w)));
-    const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : !staffed ? 'NOT SERVING (no worker home this week)' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
-    const items = b ? servedItems(s, need).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
-    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}`;
+    const free = needFree(s, need) && !!b && b.eff > 0, staffed = free || !b?.jobs.length || b.jobs.some(j => j.workers.some(w => !away(s).has(w))); // D-0406: met free serves with nobody home
+    const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : !staffed ? 'NOT SERVING (no worker home this week)' : free ? 'serving this week, met free by the event' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
+    const items = b ? servedItems(s, need, free).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
+    const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
+    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${ev}`;
   };
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   if (s.roster.captives.length || s.base.buildings['Captive Quarters']) out.push('Dreads (captives):', ...DREADS.map(n => '  ' + line(n)));

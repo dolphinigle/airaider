@@ -1,6 +1,6 @@
 # Weekly events
 
-Independent good and bad one-week conditions shown at the start of the week before planning, from about week 3 to 5, in the manner of Darkest Dungeon town events. **Accepted by D-0406; not implemented.** Research: E-0099, games list in [reference](../reference/weekly-events-games.md). Every number is a placeholder for the balancer.
+Independent good and bad one-week conditions shown at the start of the week before planning, from about week 3 to 5, in the manner of Darkest Dungeon town events. **Accepted by D-0406; implemented 2026-11-07 (D-0417, `v5/src/engine/events/`, tests `test/events.test.ts`).** Research: E-0099, games list in [reference](../reference/weekly-events-games.md). Every number is a placeholder for the balancer.
 
 ## Rules (D-0406, D-0372, D-0368, D-0370)
 
@@ -55,3 +55,13 @@ Independent good and bad one-week conditions shown at the start of the week befo
 ## Director and weights (placeholders, the balancer's)
 
 Nothing in weeks 1 and 2; a scripted good event in week 3 and a scripted bad one in week 5; then two independent rolls a week (bad about 30%, good about 45%) each with a none weight. At least 2 weeks between bad events; at least one event every 3 weeks; the week after a lost quest, an injury or debt skips the bad slot. Pools are weighted so that **scarier is rarer and later** (mild output change 8, need events 6, Market/Inn 4, strong output change 3, Foul Weather 3, Blood Moon 1.5, Dread Fog 1; strong events from week 8 to 10, Blood Moon from 15, Dread Fog from 20); each weight is multiplied by fit and cut by a cooldown of about 8 weeks, with no repeat on one target within 4 weeks. Open for the balancer: density, the forecast line, how scary Quest Danger gets. Later layers: seasons, chains, recurring town characters.
+
+
+## As built (D-0417)
+
+- **When:** dealt as the week begins, before the board, the Inn and the Market are made; the banner shows on the board and the base, the names on the week's report and its history line. The deal draws only the game's seeded rng, in a fixed order.
+- **Type, then target.** The weights above are per type; a type with no fitting target is out, then the target is picked by fit (a bad Output event needs a staffed building, a bad Need Drain a serving need building, Washed-Out Road a Market, Quiet Road an Inn that recruits, the Surgeon someone hurt; a free recruit needs a free room). One event per target a week.
+- **Schedule:** weeks 1-2 nothing, week 3 a scripted good, week 4 nothing, week 5 a scripted bad (never strong), from week 6 two rolls (`P.events.perRollChance` bad 0.3, good 0.45; `noneWeight` 2). Bad events at least 2 weeks apart; the bad slot is skipped the week after a hard week (a wiped or failed quest, an injury or death, debt); the third empty week forces a good event.
+- **Effects:** Output events scale only the goods a production building makes, never its work output (crafts exempt). Need Drain: baskets draw x2. Need Met Free: the building (built, not dark) counts as serving with every owned item ON, nothing drawn, the player's toggles untouched. Quest Danger and Boon are stamped on each quest card (foes' HP and damage x1.25 / x1.4 with one extra foe at the same strength each / x0.85; gold x1.25), so the shown odds include them; Dread Fog starts the squad at half HP (odds included). Washed-Out Road keeps every other ware and drops the premium tickets; the Travelling Merchant gives a stall even with no Market, no Trader needed; the Caravan and the free-recruit, free-Unknown gifts are Unknown tickets at the Inn's star odds; the Surgeon doubles the Doctor's and Patients' healing.
+- **Banner:** tag, title, flavour line, effect lines (the plain numbers), answer lines (stock, people and buildings of the player's own). Titles and flavour are the fixed fallbacks; no AI call yet.
+- **Balancer knobs:** `P.events` (density: perRollChance, noneWeight; spacing; calmWeeks; cooldowns; weights and minWeek per type; scarinessWeightCurve; every magnitude).

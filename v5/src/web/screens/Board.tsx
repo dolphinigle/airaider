@@ -7,7 +7,7 @@ import { JOBS } from '../../engine/data';
 import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
-import { LibraryGuide, ScreenHead } from './common';
+import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
 import type { ScreenProps } from './props';
 
 const DIFF: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h' };
@@ -112,6 +112,7 @@ export function Board({ s, cs, send }: ScreenProps) {
     <section className="screen">
       <ScreenHead title="Quest board" crumb={`Week ${s.week} · the War Room`} cs={cs} send={send} right={roster && <ChoiceBtn c={roster} send={send} kind="small">Roster</ChoiceBtn>} />
       <LibraryGuide s={s} cs={cs} send={send} />
+      <EventBannerBox s={s} />
       <p className="note">Three quests, easy to hard. Pick one and its squad, or skip and keep everyone home. Squad mercs are away for the week; their Jobs stay.</p>
       <div className="cards3">
         {s.quest.board.map(q => {

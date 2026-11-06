@@ -18,6 +18,7 @@ One turn is one week: pick a quest and its squad, run the base, watch the quest,
 
 The screens run in a fixed loop: **Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320). Every screen also plays as text (D-0320, D-0322).
 
+0. **Start of week (D-0406).** From week 3, an event banner shows above the board and the base: one-week good and bad conditions with their numbers and an answer line ([events.md](events.md)). Nothing in weeks 1 and 2.
 1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go: it does the checks and fights with its two weak abilities (D-0308, D-0331).
 2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
 3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). **Retreat** is an optional button, pressable at any time; a retreat keeps what was found plus a share for the fights cleared (D-0289, D-0305, D-0308).

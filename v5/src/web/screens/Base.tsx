@@ -5,10 +5,10 @@
 import { useState } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { buildCost, buildable, costText, idleUnits, shortOf } from '../../engine/index';
+import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf } from '../../engine/index';
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
-import { LibraryGuide, ScreenHead } from './common';
+import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
 import { BuildingArt } from './kit';
 import type { ScreenProps } from './props';
 
@@ -17,7 +17,7 @@ const DOORS: [string, string, string][] = [
   ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'],
 ];
 
-function Tile({ s, b, cs, send }: { s: GameState; b: BuildingState } & Pick<ScreenProps, 'cs' | 'send'>) {
+function Tile({ s, b, cs, send, hit }: { s: GameState; b: BuildingState; hit?: boolean } & Pick<ScreenProps, 'cs' | 'send'>) {
   const away = new Set(s.quest.plan.squad);
   const door = b.name === 'Dormitory' ? byId(cs, 'dorm') : b.name === 'Captive Quarters' ? byId(cs, 'cells') : findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
   const workers = b.jobs.flatMap(j => j.workers), open = b.jobs.reduce((a, j) => a + Math.max(0, j.slots - j.workers.length), 0);
@@ -26,7 +26,7 @@ function Tile({ s, b, cs, send }: { s: GameState; b: BuildingState } & Pick<Scre
   const rooms = b.rooms.length ? `${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
   const jobNames = (JOBS[b.name] ?? []).map(j => j.name).join(', ');
   return (
-    <button type="button" className={`tile${idle ? ' idle' : ''}`} disabled={!door} onClick={() => door && send(door)} title={door?.label}>
+    <button type="button" className={`tile${idle ? ' idle' : ''}${hit ? ' evt' : ''}`} disabled={!door} onClick={() => door && send(door)} title={door?.label}>
       <div className="pic"><BuildingArt name={b.name} tier={b.tier} />
         <span className="tier">T{b.tier}</span>{b.eff < 1 && <span className="eff" title="Efficiency: Prestige short">{Math.round(b.eff * 100)}%</span>}</div>
       <div className="cap">
@@ -69,15 +69,17 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
   const pv = end?.preview as { idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null } | undefined;
   const builds = cs.filter(c => c.cmd.t === 'build').length;
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05);
+  const hitBuildings = new Set(eventBanner(s).map(b => b.target.building)); // D-0406: the banner's building is outlined
   return (
     <section className="screen">
       <ScreenHead title="Base" crumb={`Week ${s.week} · home`} cs={cs} send={send} right={board && <ChoiceBtn c={board} send={send} kind="small">Quest board</ChoiceBtn>} />
       <LibraryGuide s={s} cs={cs} send={send} />
+      <EventBannerBox s={s} />
       <div className="doors">
         {DOORS.map(([id, label, icon]) => { const c = byId(cs, id); return c ? <button key={id} type="button" className="door" onClick={() => send(c)}>{icon} {label}{id === 'unknowns' && s.roster.tickets.length ? <span className="badge">{s.roster.tickets.length}</span> : null}</button> : null; })}
       </div>
       <div className="grid">
-        {Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).map(b => <Tile key={b.name} s={s} b={b} cs={cs} send={send} />)}
+        {Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).map(b => <Tile key={b.name} s={s} b={b} cs={cs} send={send} hit={hitBuildings.has(b.name)} />)}
         <button type="button" className="tile add" onClick={() => setBuilding(x => !x)}>
           <div className="pic"><span className="plus">+ Build</span></div>
           <div className="cap"><span className="note small">{builds ? `${builds} affordable now` : 'what research has unlocked'}</span></div>

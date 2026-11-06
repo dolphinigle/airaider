@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, stockSummary, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, stockSummary, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -44,6 +44,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
     if (!r) return ['(no report)'];
     return [
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
+      ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
@@ -62,7 +63,9 @@ export function renderScreen(s: GameState, cs: Choice[]): string {
   const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
-  return [header(s), ...guide, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+  // D-0406: the week's event banner, on the screens where the week is planned
+  const banner = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
+  return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
 }
 
 /** One event as a line (empty to skip). */

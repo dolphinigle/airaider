@@ -75,6 +75,13 @@ button { font: inherit; color: inherit; }
 .chip.gold { background: var(--brass-soft); border-color: var(--brass); color: var(--brass); }
 .flag { font: 700 .7rem var(--body); letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--warn); border-radius: 4px; padding: 1px 6px; justify-self: start; }
 .warnline { color: var(--warn); font-weight: 600; }
+/* D-0406 event banner: a tag and a border per good/bad (text stays on the panel colour) */
+.evbanner { display: grid; gap: 8px; }
+.box.evt { background: var(--panel); border-width: 2px; }
+.box.evt.good { border-color: var(--ok); } .box.evt.bad { border-color: var(--warn); }
+.evtag { font: 700 .7rem var(--body); letter-spacing: .05em; text-transform: uppercase; color: #fff; border-radius: 4px; padding: 1px 6px; }
+.evtag.good { background: var(--ok); } .evtag.bad { background: var(--warn); }
+.tile.evt { outline: 3px solid var(--brass); }
 .badge { background: var(--blood); color: #fff; border-radius: 9px; font: 700 .7rem var(--body); padding: 0 6px; margin-left: 5px; }
 .seg { display: inline-flex; border: 1px solid var(--edge); border-radius: 7px; overflow: hidden; }
 .seg button { font: 600 .82rem var(--body); padding: 5px 11px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }

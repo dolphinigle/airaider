@@ -38,6 +38,10 @@ export interface Quest {
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
+  // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change
+  foeMult?: number;        // foes' HP and damage factor (Foul Weather 1.25, Blood Moon 1.4, Hero's Welcome 0.85)
+  foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
+  goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */

@@ -6,7 +6,7 @@ import { chance } from '../rng';
 import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
-import { fightMerc, makeFoes, runFight } from '../fight';
+import { fightMerc, makeFoes, runFight, startHp } from '../fight';
 import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
@@ -43,7 +43,7 @@ export function startRun(s: GameState, ev: GameEvent[]): void {
   const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
   const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, findMerc(s, id)!.hp])),
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!)])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null,
   };
   const text = `The squad sets out: ${quest.title}.`;
@@ -200,7 +200,7 @@ export function retreatRun(s: GameState, ev: GameEvent[], at?: number): void {
 export function bankRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || !run.result || run.paid != null) return;
-  const paid = Math.round(run.banked.gold * goldMult(living(s, run)));
+  const paid = Math.round(run.banked.gold * goldMult(living(s, run)) * (run.quest.goldMult ?? 1)); // D-0406: Favourable Omens
   run.paid = paid;
   s.gold += paid;
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;

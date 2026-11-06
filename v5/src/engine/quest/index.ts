@@ -14,6 +14,7 @@ import { power } from '../fight';
 import { buyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
+import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
 import type { Quest } from '../types';
@@ -169,7 +170,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   s.quest.board = makeBoard(s); // quests.md Open details: unpicked quests vanish; the board rerolls every week
   ev.push({ t: 'board', text: `Week ${s.week}: three quests on the board.` });
   // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their floor star (roster's rows), not their count
-  if (buildingOutput(s, 'Inn') > 0) {
+  if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
       s.roster.tickets.push(t);
@@ -178,6 +179,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
     }
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
-  s.quest.market = s.base.buildings.Market ? restockMarket(s) : [];
+  // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all
+  s.quest.market = s.base.buildings.Market || merchantStall(s) ? eventMarket(s, restockMarket(s)) : [];
   if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
 }

@@ -26,6 +26,43 @@ export const P = {
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
+  // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)
+  events: {
+    firstGoodWeek: 3,        // D-0406: nothing in weeks 1 and 2; a scripted good event in week 3
+    firstBadWeek: 5,         // D-0406: a scripted bad event in week 5 (week 4 is quiet)
+    rollsFrom: 6,            // D-0406: from here two independent rolls a week, bad then good
+    perRollChance: { bad: 0.3, good: 0.45 }, // D-0406: a roll deals an event with this chance (the balancer's density knob)
+    noneWeight: 2,           // D-0406: the roll's "none" entry against the type weights below (more none: fewer events)
+    spacing: { badGapWeeks: 2, maxQuietWeeks: 3 }, // D-0406: at least 2 weeks between bad events; no 3 empty weeks in a row (a good one is forced)
+    calmWeeks: 1,            // D-0406: the bad slot is skipped this many weeks after a hard week (a lost quest, an injury, a death, debt)
+    cooldownWeeks: 8,        // D-0406: an event dealt within this many weeks has its weight cut ...
+    cooldownCut: 0.1,        //   ... to this factor
+    targetRepeatWeeks: 4,    // D-0406: no event on the same target (a building, a need, the quest, the Market ...) within this many weeks
+    keepWeeks: 12,           // sketch: how many weeks of past events the state keeps
+    // D-0406 weights per type (scarier is rarer): the roll picks a type by these, then a target by fit
+    weights: {
+      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, foulWeather: 3, bloodMoon: 1.5, dreadFog: 1 },
+      good: { outputMild: 8, needFree: 6, marketGood: 4, outputStrong: 3, questBoon: 3, freeGoods: 3, freeRecruit: 2, freeUnknown: 1.5 },
+    } as Record<'bad' | 'good', Record<string, number>>,
+    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20 }, good: { outputStrong: 10 } } as Record<'bad' | 'good', Record<string, number>>, // D-0406: heavier events come later (default: from the first deal)
+    scariness: { outputMild: 0, needDrain: 0, marketBad: 0, outputStrong: 1, foulWeather: 1, bloodMoon: 2, dreadFog: 2 } as Record<string, number>, // sketch: a bad type's scariness tier
+    scarinessWeightCurve: [1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
+    // magnitudes (D-0406 families)
+    mild: 0.1,               // Output down/up, mild: ±10% of the building's goods
+    strong: 0.5,             // Output down/up, strong: ±50%
+    drainMult: 2,            // Need Drain: the need's baskets draw ×2
+    foulWeather: 0.25,       // Quest Danger: foes +25%
+    bloodMoon: 0.4,          // foes +40% ...
+    bloodMoonExtraFoes: 1,   // ... and this many extra foes a fight (each as strong as the others)
+    dreadFogHp: 0.5,         // the squad starts a quest at this share of its HP
+    omensGold: 0.25,         // Quest Boon: quest gold +25%
+    heroFoes: -0.15,         // Hero's Welcome: foes -15%
+    surgeonMult: 2,          // Visiting Surgeon: the Infirmary heals ×2
+    washedRoadKeep: 0.5,     // Washed-Out Road: the Market keeps this share of its stock (every other ware), no premium tickets
+    caravanTickets: 1,       // Mercenary Caravan: recruit Strangers (Inn odds) on top of the Inn's
+    freeGoodsWp: 8,          // Windfall Cart: the bundle's worth in WP (a base good, as the Market's own-goods ware)
+  },
+
   // ------------------------------------------------------------ the week (loop.md)
   week: {
     maxStepsPerWeek: 5000,   // sketch: auto-player guard against a stuck week

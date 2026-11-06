@@ -7,6 +7,7 @@ import { BUILDINGS, DREADS, GOODS, NEEDS } from '../data';
 import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine } from '../types';
 import { allUnits, round1 } from '../util';
 import { gearQuality } from '../roster';
+import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
@@ -71,7 +72,8 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     const E = 1 + buildingMods(s, b, act, run);
     const out = jobs.length ? raw * E * b.eff : E * b.eff; // D-0300: a building without a Job outputs E alone
     s.base.output[name] = out;
-    const made = isProduction(name) && out > 0 ? produce(s, b, act, out) : {};
+    // D-0406: an Output event scales the goods a production building makes, never its work output (crafts are exempt)
+    const made = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : {};
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
@@ -80,7 +82,8 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
-      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp) / units.length, E * b.eff, ev));
+      const surgeon = surgeonMult(s); // D-0406: Visiting Surgeon, the Infirmary heals ×2 this week
+      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp * surgeon) / units.length, E * b.eff * surgeon, ev));
       // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
       if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
     });
@@ -272,13 +275,13 @@ export function needServing(s: GameState, need: string): boolean {
   if (!b || b.eff <= 0) return false;
   return jobsOf(name).length === 0 || (s.base.output[name] ?? 0) > 0;
 }
-/** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). */
-export function servedItems(s: GameState, need: string): ReturnType<typeof needItems> {
+/** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). `allOn`: D-0406's Need Met Free, every owned item counts whatever its toggle says. */
+export function servedItems(s: GameState, need: string, allOn = false): ReturnType<typeof needItems> {
   const name = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!;
   const b = s.base.buildings[name];
   if (!b) return [];
   const act = activeNodes(s, b);
-  return needItems(need).filter(i => !i.node || (act[i.node] && b.toggles[i.node] !== false));
+  return needItems(need).filter(i => !i.node || (act[i.node] && (allOn || b.toggles[i.node] !== false)));
 }
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: the item stays in the basket and counts for nothing this week); null if it has access to none. */
@@ -287,31 +290,35 @@ const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
 };
 
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number } // eff: the item's node efficiency (D-0292)
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean } // eff: the item's node efficiency (D-0292)
 
 /** Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short good out). */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
     for (const need of u.captive ? DREADS : NEEDS) {
-      if (!serving(s, need)) continue;
+      const nb = s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
+      // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
+      const free = !u.captive && needFree(s, need) && !!nb && nb.eff > 0;
+      if (!free && !serving(s, need)) continue;
       const items: Basket['items'] = [];
-      const ne = nodeEffs(s, s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!]!);
-      for (const i of servedItems(s, need)) {
+      const ne = nodeEffs(s, nb!);
+      for (const i of servedItems(s, need, free)) {
         const eff = i.node ? (ne[i.node] ?? 1) : 1;
         if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
-        const g = itemGood(s, u, i.goods);
+        const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
         if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
       }
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) * eats });
+      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
 /** Units of each good a basket asks for: Q split evenly across the goods items the unit gets; durables at 1/4 (balance.md). */
 function draws(b: Basket): Record<string, number> {
+  if (b.free) return {}; // D-0406: met free, nothing drawn
   const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
   for (const i of goods) add(out, i.good!, (b.q / goods.length) * (P.base.durableGoods.includes(i.good!) ? P.base.durableRate : 1));
   return out;
@@ -331,7 +338,7 @@ function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { co
   for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
   const cover: Record<string, number> = {};
   for (const [g, n] of Object.entries(demand)) cover[g] = n > EPS ? Math.min(1, Math.max(0, have(g)) / n) : 1;
-  for (const b of bs) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
+  for (const b of bs) if (!b.free) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
   return { cover, demand };
 }
 

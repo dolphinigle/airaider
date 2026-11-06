@@ -4,7 +4,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, SHORTAGE_RULE, needServing, servedItems, needItems } from '../../engine/index';
+import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -20,19 +20,20 @@ function needState(s: GameState, need: string): { text: string; ok: boolean } {
   if (!s.base.research.includes(name)) return { text: 'not researched', ok: false };
   if (!b) return { text: 'not built', ok: false };
   if (b.eff <= 0) return { text: 'dark: Prestige short', ok: false };
+  if (needFree(s, need)) return { text: 'met free by the week\'s event: every item on, nothing drawn', ok: true }; // D-0406: serves with nobody home too
   if (b.jobs.length && !b.jobs.some(j => j.workers.some(w => !away.has(w)))) return { text: 'no worker home this week', ok: false };
   return { text: `serving${b.eff < 1 ? ` at ${Math.round(b.eff * 100)}%` : ''}${needServing(s, need) ? '' : ' (not last week)'}`, ok: true };
 }
 
 function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?: string } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], st = needState(s, need), served = s.base.buildings[name] ? servedItems(s, need) : [];
+  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], st = needState(s, need), free = needFree(s, need), drain = drainMult(s, need), served = s.base.buildings[name] ? servedItems(s, need, free) : [];
   const all = needItems(need), units = (DREADS as readonly string[]).includes(need) ? s.roster.captives : s.roster.mercs;
   const open = findChoice(cs, 'open', c => c.screen === 'needs' && c.id === need);
   return (
     <tr className={tab === need ? 'sel' : ''}>
       <td><b>{NEED_ICON[need]} {need}</b></td>
       <td>{name}</td>
-      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span></td>
+      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span>{drain > 1 && !free && <span className="chip warn" title="D-0406 Need Drain">EVENT: draws ×{drain}</span>}</td>
       <td>
         {served.length ? served.map((i, k) => <span key={k} className="chip served">T{i.tier} {i.label}{i.goods.length ? `: ${i.goods.map(g => `${goodIcon(g)} ${r1(s.stock[g] ?? 0)}`).join(' / ')}` : ''}</span>) : <span className="note">nothing yet</span>}
         {all.length > served.length && <span className="note small" title={all.filter(i => !served.some(x => x.label === i.label && x.tier === i.tier)).map(i => `T${i.tier} ${i.label}`).join(', ')}> +{all.length - served.length} more on its card</span>}

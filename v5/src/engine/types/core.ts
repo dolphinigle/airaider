@@ -8,6 +8,7 @@ import type { RosterCommand, RosterEvent, RosterState } from './roster';
 import type { QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
+import type { EventsState } from './events';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -43,6 +44,7 @@ export interface GameState {
   roster: RosterState;     // mercs, captives, Unknowns, relics, materials (roster.ts)
   quest: QuestState;       // board, plan, run, War Room target, Market (quest.ts)
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
+  events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
@@ -73,7 +75,7 @@ export interface Choice {
   preview?: Record<string, unknown>; // numbers the player sees first (cost, odds, Prestige after, dims …); computed by the engine
 }
 
-export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week'; text: string; week?: number }
+export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
 export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
@@ -94,6 +96,7 @@ export interface WeekReport {
   wages: number;
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
+  events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
 }
 
 // ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)
@@ -136,4 +139,6 @@ export interface WeekLog {
   wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
   quest: { difficulty: string; level: number; outcome: string } | null;
   tally: Tally;            // the week's progress events (balance.md §2)
+  events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
+  hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
 }

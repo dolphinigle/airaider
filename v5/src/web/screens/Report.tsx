@@ -29,6 +29,7 @@ export function Report({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title={`Base report, week ${r.week}`} crumb={r.quest ? `quest: ${r.quest.title} (${r.quest.outcome})` : 'no quest this week'} cs={cs} send={send} />
+      {r.events?.length ? <p className="note"><b>Events this week:</b> {r.events.join(', ')}</p> : null}
       {r.bubbles.length > 0 && (
         <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
       )}

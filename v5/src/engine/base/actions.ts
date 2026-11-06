@@ -9,6 +9,7 @@ import { pick } from '../rng';
 import { effLevel, effLevelText } from '../roster';
 import { allUnits, err, findUnit, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
+import { needFree } from '../events/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotOpen, slotScore, slotWants, workerMods, workerW,
@@ -86,7 +87,7 @@ export function unstaffedNeeds(s: GameState): { need: string; building: string }
   const taught = taughtStudents(s, awayNow(s)); // D-0405: a taught student's home Job idles, so they serve nothing this week
   return Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
-    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
+    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need) || needFree(s, need)) return []; // D-0406: a need met free serves with nobody home
     return b.jobs.some(j => j.workers.some(w => !away.has(w) && !taught.has(w))) ? [] : [{ need, building }];
   });
 }
@@ -123,7 +124,7 @@ export function awayCost(s: GameState, squad: string[]): { needs: { need: string
   const gone = new Set(squad), ms = s.roster.mercs, taught = taughtStudents(s, squad); // D-0405: taught students' home Jobs idle too
   const needs = Object.entries(NEED_OF).flatMap(([building, need]) => {
     const b = s.base.buildings[building];
-    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need)) return [];
+    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need) || needFree(s, need)) return []; // D-0406: a need met free serves with nobody home
     const workers = b.jobs.flatMap(j => j.workers);
     if (!workers.some(w => gone.has(w)) || workers.some(w => !gone.has(w) && !taught.has(w))) return [];
     const loss = ms.length ? ms.reduce((a, m) => a + (m.needs[need] ?? 0) + (need === 'Food' && (m.needs.Food ?? 0) > 0 ? -P.morale.foodPenalty : 0), 0) / ms.length : 0;

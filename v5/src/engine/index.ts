@@ -35,6 +35,8 @@ export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBu
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, power, quickQuest, restOfRun, worthOf } from './fight';
 export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar } from './week';
 export type { WeekPreview } from './week';
+export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
+export type { EventBanner, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
@@ -54,7 +56,7 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); /
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
-    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] },
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] },
     report: null, history: [], tally: {}, nextId: 1,
   };
   s.roster.mercs = starters(s);
@@ -86,8 +88,9 @@ export function upgradeSave(input: GameState): GameState {
   // D-0405: a Training Ground saved with the old Trainee Job (two Jobs, a Trainee slot node) becomes trainer slots with student places
   const tg = input.base.buildings['Training Ground'];
   const staleTraining = !Array.isArray(input.base.lessons) || (!!tg && (tg.jobs.length !== 1 || 'slot1' in tg.nodes));
-  if (!staleSlots && !freeUnlocks.length && !staleTraining && units(input).every(m => Array.isArray(m.weak))) return input;
+  if (!staleSlots && !freeUnlocks.length && !staleTraining && input.events && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
+  s.events ??= { active: [], past: [] }; // D-0406: a save from before the weekly events starts with none (the next week's draw begins them)
   s.base.research = s.base.research.filter(name => !freeUnlocks.includes(name));
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);
   // D-0349 supersedes the paid first slot: preserve the building and staffing, release its obsolete Prestige claim.

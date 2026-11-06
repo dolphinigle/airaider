@@ -13,6 +13,7 @@ import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsSh
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
+import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { clone, err } from '../util';
 
 export interface WeekPreview {
@@ -167,6 +168,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     bubbles: [], work, made, used,
     morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
+    events: eventTitles(s),                         // D-0406: this week's events, named on the report
     lines: [`Gold ${gold0} → ${s.gold}.`, ...lessonSummary(s, work, away), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
@@ -174,11 +176,12 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   s.history.push(weekLog(s, report));
 }
 
-/** Step 8, on leaving the Base report: the week advances; next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
+/** Step 8, on leaving the Base report: the week advances; the week's events are dealt (D-0406); next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
 export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   s.week++;
   s.tally = {};
   newWeekRoster(s);
+  drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
   s.phase = 'plan';
   s.screen = { name: 'board' };
@@ -246,5 +249,6 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
     tally: { ...s.tally },
+    events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
   };
 }

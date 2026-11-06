@@ -11,6 +11,7 @@ import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
 import { abilityLevel, newTicket, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
+import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
@@ -286,6 +287,8 @@ export function makeBoard(s: GameState): Quest[] {
   const wanted = wantedDrop(s, board);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
   for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
+  const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
+  for (const q of board) Object.assign(q, stamp);
   for (const q of board) questRequest(s, q); // ui-ai.md: one quest card call per board quest
   return board;
 }
@@ -293,4 +296,4 @@ export function makeBoard(s: GameState): Quest[] {
 /** Sum of a quest's drop values and gold: equals its budget as generated (quests.md checklist 4). */
 export const questValue = (q: Quest): number =>
   q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0);
-export const questGold = (q: Quest): number => q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
+export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens

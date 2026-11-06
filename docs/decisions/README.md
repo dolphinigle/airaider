@@ -423,4 +423,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0414](D-0414-training-ground-rework-implementation-d-0405-trainer-slots-s.md) | Training Ground rework implementation (D-0405): trainer slots, student places, programs as skill plus target BASE level | accepted | claude | 2026-11-07 |
 | [D-0415](D-0415-training-ground-student-places-enforced-at-run-time-by-list-.md) | Training Ground: student places enforced at run time by list order; picker lists every target | accepted | claude | 2026-11-06 |
 | [D-0416](D-0416-training-a-patient-student-s-lesson-pauses-heal-first-taught.md) | Training: a Patient student's lesson pauses (heal first); taught students count as absent in NOT SERVED and Send cost (D-0405 implementation) | accepted | claude | 2026-11-06 |
+| [D-0417](D-0417-weekly-events-implementation-d-0406-dealt-at-the-start-of-ea.md) | Weekly events implementation (D-0406): dealt at the start of each week before the board, type then target by fit, read by the other systems through one module | accepted | claude | 2026-11-07 |
 <!-- index:end -->

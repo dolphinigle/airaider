@@ -10,6 +10,7 @@ import { seedRng, type RngState } from '../rng';
 import { ABILITIES, SKILL_ABILITIES, type DamageType } from '../data';
 import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate } from '../types';
 import { abilityLevel, attr, hasTrait, maxHp, workingLevel } from '../roster';
+import { startHpShare } from '../events/read';
 import { SKILL_PASSIVE, specOf, worthOf } from './abilities';
 
 import { runFight } from './sim';
@@ -85,13 +86,15 @@ export function power(s: GameState, m: Merc): number {
  */
 export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const n = q.nodes[node], F = P.fight;
-  const count = n?.kind === 'fight' ? n.foes : 2, boss = n?.kind === 'fight' && n.boss;
+  const count0 = n?.kind === 'fight' ? n.foes : 2, boss = n?.kind === 'fight' && n.boss;
+  // D-0406 Blood Moon: extra foes in every fight, each as strong as the others (the fight's totals grow with the count)
+  const extra = q.foeExtra ?? 0, count = count0 + extra;
   // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod scales the foes' HP and damage by P.fight.modThreat, so
   // no mod sets a quest's odds more than its level does (playtest 5: hard read 0–28% with Single target, 95–100% with Swarm)
   // E-0039 r7: and by difficulty, a part level's step between whole quest levels (P.quest.difficultyThreat)
-  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1);
-  const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat;
+  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1) * (q.foeMult ?? 1); // D-0406: Foul Weather, Blood Moon, Hero's Welcome
   const shares = count + (boss ? F.bossShares - 1 : 0);
+  const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
   const names = q.foeNames.length ? q.foeNames : ['Foe'];
   const plain = Array.from({ length: count - (boss ? 1 : 0) }, (_, i) => names[i % names.length]!);
   // D-0295 ("boss doesnt necessarily sit at the back it depends on the boss"): the boss's place in the line comes from its
@@ -189,6 +192,12 @@ export function estimateFight(input: FightInput): FightEstimate {
   const B = F.estimateBands, note = stalled ? 'stalls' : win >= B[0]! ? 'safe' : win >= B[1]! ? 'favoured' : win >= B[2]! ? 'close' : 'outmatched';
   return { power: Math.round(power), foePower: Math.round(foePower), ratio: Math.round(ratio * 100) / 100, win: Math.round(win * 100) / 100, seconds: Math.round(seconds * 10) / 10, hpLost: Math.round(hpLost), note };
 }
+/** The HP a merc starts a quest with: its HP now, less D-0406's Dread Fog (a share of its max HP, never below 1). */
+export function startHp(s: GameState, m: Merc): number {
+  const hp = m.hp || maxHp(m), share = startHpShare(s);
+  return share >= 1 ? hp : Math.max(1, Math.min(hp, Math.round(maxHp(m) * share)));
+}
+
 /**
  * The analytic quest estimate (no sim; the auto-player's quick squad search only, E-0043 r8a): each fight node in turn with
  * HP carried, the expected loss taken front first; a merc that would reach 0 comes back at 1 HP (D-0305); each heals
@@ -198,7 +207,7 @@ export function estimateFight(input: FightInput): FightEstimate {
 export function quickQuest(s: GameState, q: Quest, squad: string[]): QuestEstimate {
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
   if (!ms.length) return { win: 0, fights: [], downs: 0, hurt: 0, dies: 0, note: 'no squad' };
-  const hp: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, m.hp || maxHp(m)]));
+  const hp: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, startHp(s, m)]));
   const fights: FightEstimate[] = [];
   let win = 1, downs = 0;
   q.nodes.forEach((n, i) => {
@@ -237,7 +246,7 @@ const ODDS = new Map<string, QuestEstimate>();
 function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>, from: number, runs: number): QuestEstimate {
   const nodes = q.nodes.map((n, i) => (i >= from && n.kind === 'fight' ? i : -1)).filter(i => i >= 0);
   const base = Object.fromEntries(ms.map(m => [m.id, fightMerc(s, m, 1)]));
-  const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.nodes, q.bossName, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
+  const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
     P.fight, P.quest.difficultyThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
@@ -296,7 +305,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
  */
 export function estimateQuest(s: GameState, q: Quest, squad: string[], runs = P.fight.oddsRuns): QuestEstimate {
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, m.hp || maxHp(m)])), 0, runs);
+  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, startHp(s, m)])), 0, runs);
 }
 
 /**
