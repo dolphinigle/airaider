@@ -2,11 +2,11 @@
 id: E-0095
 title: Four-up client hint sketches from one gpt-image-2 call: type, element and style
 date: 2026-11-06
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: Can one gpt-image-2 call draw four client hint sketches (sculpture, painting, book, counterfeit) in a 2x2 sheet so that a reader can tell the commission type, the relic Element and the relic Style, and is one four-up call better than four separate calls?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: one gpt-image-2 call can draw four hint sketches in a 2x2 sheet at $0.0079 ($0.002 per sketch), 2.4 times cheaper than four calls ($0.0047 each) with no readability loss; readers solved type and element 100% and style 94% at the plain tier, so the hints need a difficulty dial (oblique and cryptic tiers drop to 75 to 88%)
+decisions: [D-0399]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -20,11 +20,25 @@ Designer (D-0399, this session): the client gives the player a sketch hint (a st
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+All calls succeeded; the quadrant crop worked every time (the model respected the 2x2 layout and drew no text). Blind readers (Opus, who saw the type, Element and Style lists), correct share:
+
+| Set | n | Type | Element | Style | All three |
+|---|---|---|---|---|---|
+| Plain, four-up (66 pairs + 2) | 68 | 100% | 100% | 94% | 64 |
+| Plain, four-up, same 32 combos | 32 | 100% | 100% | 88% | 28 |
+| Plain, four single calls, same 32 | 32 | 100% | 100% | 88% | 28 |
+| Oblique, four-up | 16 | 88% | 81% | 88% | 10 |
+| Cryptic, four-up | 16 | 100% | 81% | 75% | 9 |
+
+Chance: type 11% (nine options), Element 17%, Style 9%. The few style misses were Elven, Arabesque and Martial. Counterfeit sketches were always recognised (a relic pinned up with tracing lines and a magnifier).
+
+Prices (gpt-image-2, quality low; image output $30 per million tokens, text input $5 per million, from the public list and not confirmed on OpenAI's page): one four-up call at 1024x1024 used 196 image output tokens and about 400 text input tokens, about $0.0079 per sheet or $0.0020 per sketch; one single call at 1024x768 (the smallest size it accepts) used 134 output and 133 input tokens, about $0.0047 per sketch. So four-up is 2.4 times cheaper per sketch, each sketch is about 500 px, and the four-up result matched the single-call result on the same combos. Spend for this experiment about $0.35.
+
+Samples and a playable version: https://claude.ai/artifact/HSZ2xZA2fxEA3txQ3Feg2J . Caveats: Opus readers are strong and saw the lists, so human players will do worse; n = 16 per hard tier; one prompt per tier; the prompt named the Element and Style imagery explicitly in the plain tier.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Four-up hint sheets are the cheap way to produce client hints (two tenths of a cent each) and they read well. The plain tier is a lookup, so difficulty has to come from the hint style (oblique, cryptic) and should be calibrated with real players, not Opus. Open for the designer: images need a plain-text fallback, and whether the Element and Style lists (6 and 11) are the right answer space for the guess.
 
 ## Next
 
