@@ -47,13 +47,13 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
     | CHA | Holy Magic, Dark Magic, Animal Companion |
 
   - **Common (3), every merc has them:** Nature (INT), Athletics (CON), Mining (STR).
-  - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Survival (DEX), Performance (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
+  - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Survival (DEX), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
 - **Minimum stars** (D-0298): a skill can only be held at or above them.
 
   | Min | Specific | Battle |
   |---|---|---|
   | none | Cooking, Crafting, Tailoring, Survival, Negotiation, Intimidation | Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Shooting, Throwing, Berserk (D-0333) |
-  | 2★ | Performance, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor | Fire, Frost and Lightning Magic, Animal Companion |
+  | 2★ | Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor | Fire, Frost and Lightning Magic, Animal Companion |
   | 3★ | Alchemy | Holy Magic, Dark Magic |
 
 - **Skill stars run 1★–5★ in half steps.** An unstarred common skill sits at 1★; a starred skill is 1½★ or more (D-0291, D-0298).

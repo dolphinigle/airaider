@@ -50,15 +50,15 @@ A new building unlocks optional [requests](requests.md), integrated beside the s
 | Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
 | Morale | Laundry | Launderer (Tailoring, 1) | Clothing: linen |
 | Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2) | Medicine: herbs; heals injuries |
-| Morale | Common Room | Entertainer (Performance, 4) | Entertainment: the Common Room |
+| Morale | Common Room | Entertainer (Artistry, 4) | Entertainment: the Common Room |
 | Morale | Dormitory | none | 4 rooms |
 | Captives | Captive Quarters | none | 2 cells |
 | Captives | Captives' Yard | none | Keep: water |
 | Captives | Torture Chamber | Captive master (Intimidation, 4; mercs only) | Discipline: the room |
 | Quest | War Room | none | quest quality; reward targeting at T2 |
 | Quest | Inn | Recruiter (Leadership, 1; included with Build, D-0349) | recruit tickets each week |
-| Quest | Contracts Office | Broker (Negotiation, 1; D-0405, not built) | a board of 3 offers: Supply, Merc loan, Relic buyer |
-| Workshop | Artisans' Hall | Artisan (any craft skill, unlimited; D-0408, not built) | the Pieces wing of the Crafting desk; Goods and Inspirations wings are upgrades |
+| Quest | Contracts Office | Broker (Negotiation, 1; D-0405, not built; unlocked by research) | a board of 3 offers: Supply, Merc loan, Relic buyer |
+| Workshop | Artisans' Hall | Artisan (any craft skill, unlimited; D-0409 provisional, not built; unlocked by research) | the Pieces wing of the Crafting desk; Goods and Inspirations wings are upgrades |
 | Quest | Training Ground | Trainer slots (Leadership), each with attached Student places (1, upgrade 2) (D-0405; shipped: Trainer 1 + Trainee 2) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (any captive, 2) | XP for trainees |
 | Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |

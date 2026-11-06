@@ -102,11 +102,11 @@ Raise one-time upgrade and building costs and make the repeatable ones (worker s
 
 ### BT-009 — Gold avenues: spec into quests, requests or craft
 
-**Priority:** core · **Status:** D-0407 accepted; assigned to the fast balance phase · **Reported:** 2026-11-06
+**Priority:** core · **Status:** D-0409 accepted (supersedes D-0407); assigned to the fast balance phase · **Reported:** 2026-11-06
 
 Designer, verbatim: "the game should open up avenues for making gold and balancer should take this into account: either 'spec' into quest, requests, or craft. both speccing to one and ignoring the rest and speccing a little into evertyhing should work. speccing costs both prestige but mostly gold -- we want to make gold feels valuable by having clear sinks."
 
-Run the bench with profiles: all-in quest, all-in requests, all-in craft, and spread. All four should pass the balance.md lines. Spec nodes (War Room, Inn, Contracts Office, Artisans' Hall) cost Prestige plus mostly gold, with a small goods share. Check gold never piles up (E-0027, E-0044) and always has a next sink (BT-008). BT-004 (unreadable fights) is left alone for now (D-0407).
+Run the bench with profiles: all-in quest, all-in requests, all-in craft, and spread. All four should pass the balance.md lines. The three avenues are the War Room (quests only; the Inn and the squad are general), the Contracts Office and the Artisans' Hall. Spec nodes cost Prestige (held while on) plus mostly gold, with a small goods share; the Contracts Office and Hall are unlocked by Library research. Watch whether spec is too cheap in Prestige because Builds cost none (D-0409). Check gold never piles up (E-0027, E-0044) and always has a next sink (BT-008). BT-004 (unreadable fights) is left alone for now (D-0409).
 
 ## Balance-pass context
 
