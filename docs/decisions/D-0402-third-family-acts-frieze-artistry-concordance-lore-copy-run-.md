@@ -31,3 +31,9 @@ If accepted, D-0399's Tells sheet is superseded in part; its Chronicle, Motif ha
 ## Options considered
 
 Not picked as base acts: Inspiration dice (echoes the Edits), Forms hand (arithmetic, solved lists), Folio (fallback for Lore), Dossier and Survey strip (fold into Fieldwork), Claim (a small brief input), Route (later disguise act), Web (back to a logic puzzle). Notes: experiments/E-0096-*/notes/A, B, C. Artifact: https://claude.ai/artifact/3FNibtgB8aoHgpxjJFqaTZ
+
+### Designer's reaction (verbatim, 2026-11-06)
+
+> neither looks strong. did you read what we settled for smtihing and alchemy?
+
+**Claude's reading:** the round 2 acts (Frieze, Concordance, Copy Run, Cover) are three new bespoke engines that ignore what D-0398 settled: Pieces with typed Skill/Element/Style slots, Edits and Fold on a bounded frame, the humour ratio bench, "no destruction", odds shown, and divisions differing by Kind, slot family, target and consumer rather than by a new act. The E-0096 briefs cited D-0399 but not D-0398. Treat D-0402 as not accepted; redesign from the settled engines.
