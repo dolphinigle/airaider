@@ -30,7 +30,7 @@ let n=0; const worker = async () => { while (n<todo.length) { const j=todo[n++];
   let rec = { pi:j.pi, style:j.style, kind:j.kind, pair:j.pair, scene:j.scene };
   if (j.kind==='sol') { const r = await codex('gpt-6.1-sol', `Draw this scene: ${j.scene}\nDrawing style — ${STYLES[j.style]}`); Object.assign(rec,{sketch:r.sketch,tin:r.tin,tout:r.tout,ms:r.ms}); }
   else { const prompt = `${IMG[j.style]} Subject: ${j.scene} No text, no letters, no labels, no captions.`; const model = j.kind==='mini'?'gpt-image-1-mini':'gpt-image-2'; const size = j.kind==='mini'?'1024x1024':'1024x768';
-    const r = await image(model,size,prompt); const f=`img/${j.kind}-${j.style}-${j.pi}.jpg`; writeFileSync(new URL('./'+f, import.meta.url).pathname, Buffer.from(r.b64,'base64')); Object.assign(rec,{file:f,tin:r.tin,tout:r.tout}); }
+    const r = await image(model,size,prompt); const f=`raw/images/${j.kind}-${j.style}-${j.pi}.jpg`; writeFileSync(new URL('./'+f, import.meta.url).pathname, Buffer.from(r.b64,'base64')); Object.assign(rec,{file:f,tin:r.tin,tout:r.tout}); }
   res.push(rec); writeFileSync(file, JSON.stringify(res,null,1)); console.log('ok',j.kind,j.style,j.pi);
 } catch(e){ console.log('FAIL',j.kind,j.style,j.pi,e.message.slice(0,120)); } } };
 await Promise.all([worker(),worker(),worker()]);
