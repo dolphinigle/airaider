@@ -22,9 +22,15 @@ Designer's proposal (verbatim, 2026-11-06), awaiting confirmation of the details
 
 **Working shape (Claude's reading, proposed):** one bench for every request. A request names element amounts and an optional bonus star property. The player picks up to N materials (N set by the crafter's skill, 3 at first); each material has element amounts and star qualities. Element sums are hit exactly for the top band; being off by one or two lowers the band cap so every request stays fillable. Averaged stars set the quality. Currencies reroll a material's star qualities, never its elements. Higher-level materials carry several elements. The request type (weapon, book, painting, counterfeit) picks which skill is tested. Artistry, Lore and Roguery become request types; the Chronicle, Motif hand, Heat and the examiner check are deferred.
 
+### Designer's addition (verbatim, 2026-11-06)
+
+> we can make a element -> compability table later. for example, say we have the WATER element. it is not applicable to weapons for example
+
+**Recorded:** an element-to-type compatibility table is a later piece. Some elements do not apply to some request types (Water on a weapon). Water may therefore be a real element; the list in D-0299 (Fire, Ice, Thunder, Holy, Dark, Physical) is not final for materials. The compatibility table also keeps requests legal, since a request never asks for an element its type cannot take.
+
 ## Consequences
 
-D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list must match D-0299 (Fire, Ice, Thunder, Holy, Dark, Physical); the example's Water is not in it. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
+D-0402 is superseded. D-0398's Edits move from the Piece to the material; Fold and the ratio bench need an explicit ruling (kept for own gear, or folded in). D-0399's third-family acts are deferred. The element list is open: D-0299 has six relic elements without Water, and the designer's example uses Water with a later element-to-type compatibility table. Materials need amounts, not one point each, or three picks cannot reach 5 and 3.
 
 ## Options considered
 
