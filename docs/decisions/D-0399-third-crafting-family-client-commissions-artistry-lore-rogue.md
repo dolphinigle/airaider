@@ -10,6 +10,8 @@ evidence: [E-0091, E-0087, E-0088]              # experiments behind it, e.g. [E
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
+> **Superseded in part by D-0403 (2026-11-06):** the third-family acts (Motif hand, Ledger, Tells sheet) are deferred; Lore, Roguery and Artistry are now request types on the Inspirations group of the one materials bench. The Chronicle, Heat and Provenance ideas may return as layers. Read D-0403 and D-0401/D-0402 first.
+
 ## Context
 
 Designer, verbatim (2026-11-06, recorded in D-0398): Doctor is a division; "i think we can add a third "crafting" one: performance (rename to artistry)/lore/(???) -- creating artwork, books ... alchemy is based on RECIPES ... but crafting is more freeform depending on what the client specifically wants for ... best is if we have a third system for this." Then: "Roguery is a very good idea: forgeries is excellent idea", and research first, reusing the earlier results. E-0091 (notes X forgery, Y story-driven artifacts, Z tag scoring) is that research. Nothing here is decided.

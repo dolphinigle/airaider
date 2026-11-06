@@ -10,6 +10,8 @@ evidence: [E-0089, E-0090]
 sources: []
 ---
 
+> **Superseded in part by D-0403 (2026-11-06):** the designer unified all request crafting into one materials bench. D-0398's ratio bench, Fold, and Edits on a Piece are shelved; its reroll-currency idea, Alchemy as mint, request-board rules and quest cards still apply. Sections 1, 4 and 7 stay stale. Read D-0403 for what to build.
+
 ## Context
 
 D-0397 recorded the designer's highlights: Path of Exile's reroll system is "very good"; Potion Craft "doesnt fit"; fusion (PoE Recombinator, Persona) is worth studying; Potionomics is "excellent" and Alchemy should play with ratios; "it would be best if each crafting has their own 'thing'"; WoW crafting orders needed checking; Stardew is "basically our framework for requests"; Song of Syx balance principles are "the key guiding principle"; quest targeting "has to be a proper system" with a Darkest Dungeon style of random weekly quests and maybe 4 offered. E-0090 ran five deep dives (notes R rerolls and currencies, F fusion, P Potionomics and division things, W order sentiment, Q quest targeting). This proposal combines them with D-0393 (divisions, sinks), D-0395 (Kind tags, order book, ladder) and D-0396 (Materials and Pieces). It withdraws D-0394's map act. Nothing is built or balanced.
