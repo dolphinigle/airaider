@@ -4,7 +4,7 @@
 import ledgerJson from './ledger.json';
 import abilitiesJson from './abilities.json';
 import researchJson from './research.json';
-import { WEAK_ABILITY_TABLE, isWorkSkill, isBattleSkill, type SkillName } from './content';
+import { CRAFT_SKILLS, WEAK_ABILITY_TABLE, isWorkSkill, isBattleSkill, type SkillName } from './content';
 
 export * from './content';
 
@@ -36,7 +36,11 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
  * A Job, normalized from the card's `skill` phrase. `skill` null = anyone (the Patient and Trainee Jobs).
  * `who`: which workers fit (D-0299: merc-only, captive-only or either). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job.
  */
-export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'captive'; kind: 'worker' | 'patient' | 'trainee'; note: string }
+export interface JobDef {
+  name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'captive'; kind: 'worker' | 'patient' | 'trainee'; note: string;
+  /** D-0409: "any craft skill" (the Artisan): the unit works at the best of these it holds; `skill` is null. */
+  anyOf?: readonly SkillName[];
+}
 
 /** base.md table: the Torture Chamber's Captive master takes mercs only (the ledger card does not say it). */
 const MERC_ONLY_JOBS = new Set(['Torture Chamber/Captive master']);
@@ -47,7 +51,8 @@ function normJob(building: string, j: JobRow): JobDef {
   const skill = isWorkSkill(fixed) || isBattleSkill(fixed) ? fixed : null;
   const who: JobDef['who'] = /captives? only|any captive/.test(j.skill) ? 'captive' : /any (injured )?merc/.test(j.skill) || MERC_ONLY_JOBS.has(`${building}/${j.name}`) ? 'merc' : 'any';
   const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|captive)/.test(j.skill) ? 'trainee' : 'worker';
-  return { name: j.name, skill, max: j.slots, who, kind, note: j.note };
+  const anyOf = j.skill === 'any craft skill' ? CRAFT_SKILLS : undefined;
+  return { name: j.name, skill, max: j.slots, who, kind, note: j.note, ...(anyOf ? { anyOf } : {}) };
 }
 export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b.jobs.map(j => normJob(b.name, j))]));
 

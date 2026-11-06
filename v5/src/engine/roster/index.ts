@@ -22,7 +22,7 @@ import type {
 } from '../types';
 import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
 import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, recruitRequest, relicDeal, relicName, relicRequest, starText, styleDeal, ticketLine } from '../text';
-import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods } from '../base';
+import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, jobSkillOf, needItems, ownGoods } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], captives: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -953,7 +953,8 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
       continue;
     }
     add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)
-    if (job?.skill) gainSkillXp(m, job.skill, p.skillXpWork, ev);
+    const worked = job ? jobSkillOf(m, job) : null; // D-0409: an Artisan's work trains the craft skill it works at
+    if (worked) gainSkillXp(m, worked, p.skillXpWork, ev);
   }
   const run = s.quest.run;
   if (questRan && run) {

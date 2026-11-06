@@ -47,6 +47,50 @@ export const P = {
     relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
   },
 
+  // ------------------------------------------------------------ the Artisans' Hall's Crafting desk (D-0403, D-0409, design/crafting.md; every number a placeholder for the balancer, BT-009)
+  craft: {
+    picks: 3,                // D-0403 §4: up to three Materials on the bench
+    shelf: 16,               // sketch (E-0098: 16 to 24): Materials the shelf holds; a drop that does not fit is sold
+    shelfUp: 8,              // sketch: the card's "Larger shelf" upgrade adds this
+    startShelf: 8,           // sketch: identified Pieces Materials on the shelf when the Hall is built (E-0098 started with 10)
+    startOrbs: 1,            // sketch: reroll orbs owned when the Hall is built
+    requests: 3,             // D-0403 §3: 3 to 4 requests a week per open wing: 3 at Build ...
+    requestsUp: 1,           // ... 4 with the card's "Fourth request" upgrade
+    fromShelf: 1,            // D-0403 evidence (E-0098): one request a week per wing is built from the shelf, so one is fillable
+    tierWeights: [60, 30, 10], // sketch: a request's tier (I, II, III)
+    tierLevels: [1, 4, 7],   // design/crafting.md sketch: the best BASE skill among the Artisans that Tier I / II / III needs
+    tierMats: [[1, 2], [2, 3], [3, 3]] as [number, number][], // sketch: Materials' worth of elements a request asks, by tier (1-2 elements, never 3, D-0403 §3)
+    bonusChance: 0.5,        // E-0098 mock: half the requests carry a quality bonus ask
+    bonusMin: [[1, 1.5], [1, 1.5], [1.5, 2]] as [number, number][], // sketch: the bonus ask's minimum average star, by tier
+    traitAsk: [0, 0.1, 0.2], // D-0403 §3: a harder request can ask for a trait (chance by tier)
+    // Material rolls (D-0403 §2; weights from the E-0098 mock)
+    starWeights: [15, 30, 30, 18, 7], // base star 1 to 5
+    qualCountWeights: [25, 35, 28, 12], // 0 to 3 qualities
+    qualStarWeights: [50, 35, 15], // a quality's star 1 to 3
+    traitChance: 0.3,        // a Material carries a trait (0 or 1)
+    // prices (gold)
+    valuePerPoint: 6,        // sketch: a Material's worth = this x amount x (1 + starStep x (star - 1)) + the quality and trait terms
+    starStep: 0.35,
+    qualValue: 3,            // per quality star
+    traitValue: 4,
+    marketMarkup: 1.5,       // sketch: the Market stall sells at this x worth (the Supply's mark is P.quest.marketMarkup, 2)
+    sellShare: 0.4,          // E-0098 mock: a shelf Material sells for this share of its worth
+    marketSize: 6,           // sketch: Materials the Market's stall shows a week, per open wing (it rotates every week)
+    buyMax: 3,               // E-0098 mock: Materials bought a week
+    orbPrice: 25,            // sketch: a reroll orb at the Market, until Alchemy mints them (D-0403 §5)
+    orbsForSale: 2,          // sketch: orbs the Market sells a week ...
+    orbsForSaleUp: 2,        // ... plus this with the card's "Reroll supply" upgrade
+    // delivery (D-0403 §4): pay = points x payPerPoint x tier x (1 + payPerStar x (Craftsmanship - 1)) x bonus
+    payPerPoint: 20,         // sketch (E-0098 mock: points x 2.5 x (1 + star), unscaled): gold a point at Craftsmanship 1
+    payPerStar: 0.3,
+    tierPay: [1, 1.3, 1.7],
+    bonusMult: 1.25,         // D-0403 §4: the bonus adds 25%
+    labourPerPoint: 0.5,     // sketch: WP of Artisan work per point of the request
+    queueMax: 6,             // sketch: crafts waiting for labour at once
+    skillXp: 8,              // sketch: skill XP the best Artisan in the craft's skill gains on delivery
+    dropsWin: 2,             // sketch (D-0403: "quest drops"): unidentified Materials a won quest drops, once the Hall stands
+  },
+
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)
   events: {
     firstGoodWeek: 3,        // D-0406: nothing in weeks 1 and 2; a scripted good event in week 3
@@ -130,7 +174,7 @@ export const P = {
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
       Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
-      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, 'Contracts Office': 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
+      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, 'Contracts Office': 2, "Artisans' Hall": 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,

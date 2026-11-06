@@ -1,6 +1,6 @@
 # Crafting: the materials bench
 
-One bench solves every recipe and every client request: pick up to 3 Materials whose element amounts hit the target exactly while keeping their stars high (D-0403). Accepted 2026-11-06; **not implemented**; numbers in the mocks are illustrative, the balancer sets them.
+One bench solves every recipe and every client request: pick up to 3 Materials whose element amounts hit the target exactly while keeping their stars high (D-0403). Accepted 2026-11-06; **built 2026-11-07 (Pieces wing, Goods and Inspirations as stub data, D-0419)**; numbers in the mocks are illustrative, the balancer sets them.
 
 A **recipe** is a target you know; a **request** is a target someone gives you. The request type only decides which skill is tested on the crafter (D-0403).
 
@@ -40,3 +40,12 @@ Crafting has its own screen, separate from the Contracts Office. Tabs for Pieces
 Tier II/III Materials, three-element requests, Alchemy Combine, near-miss bands, pick count 2/3/4, the Chronicle as a source of Inspirations, Roguery's examiner check and Heat. Shelved: D-0398 ratio bench, Fold and Edits-on-a-Piece; D-0399 Motif hand.
 
 Build the Pieces group first: one engine, three data tables (elements, qualities and traits, request types). Every screen has a plain-text form; the reference flow is `experiments/E-0098-*/bench-mock.html`. Open: first-slice tables, the skill's role, how Craftsmanship and qualities become Piece stats, Chronicle feeding Inspirations, the weekly board mix across groups.
+
+## Implementation notes (D-0419; not design changes)
+
+- Code: `v5/src/engine/craft/` (data.ts holds each wing's tables; a wing is one `GroupDef`), text screen `craft` (`v5/src/cli/screens/craft.ts`), the GUI shows it through the generic Stub for now.
+- **Labour:** Craft queues the job (Materials spent, pay stamped); at End week the Artisans' output (WP) finishes the queue oldest first; a craft the week's labour cannot finish carries over weeks. A craft needs points x 0.5 WP. Delivery pays gold. Unused labour is lost. Cancel returns the Materials.
+- **Gate:** Tier I/II/III need an Artisan at home with BASE level 1/4/7 in the request's skill.
+- **Sources:** the Market's weekly stall (the Market building must stand), the Hall's first shelf, and 2 unidentified Materials per won quest; Identify is one free click that rolls qualities and traits. Orbs are bought at the Market.
+- **Requests:** dealt at week start per open wing (3, or 4 with "Fourth request"); one is built from the shelf so it is fillable; the rest are random. Open requests lapse at the next deal.
+- Placeholder numbers: `P.craft`. Own gear stays on the forge; D-0396 Piece stats are not built.

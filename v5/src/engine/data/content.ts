@@ -25,6 +25,8 @@ export type WorkSkill = (typeof COMMON_SKILLS)[number] | (typeof SPECIFIC_SKILLS
 export type SkillName = BattleSkill | WorkSkill;
 export const WORK_SKILLS: readonly WorkSkill[] = [...COMMON_SKILLS, ...SPECIFIC_SKILLS];
 export const ALL_SKILLS: readonly SkillName[] = [...BATTLE_SKILLS, ...WORK_SKILLS];
+/** D-0403, D-0409: the craft skills of the three Crafting-desk groups (Pieces, Goods, Inspirations); the Artisans' Hall's Artisan Job takes any of them. */
+export const CRAFT_SKILLS: readonly WorkSkill[] = ['Smithing', 'Tailoring', 'Crafting', 'Alchemy', 'Doctor', 'Cooking', 'Lore', 'Roguery', 'Artistry'];
 
 /**
  * Every skill's attribute (D-0298 for the work skills, D-0332 for the battle skills, three per attribute): the attribute

@@ -10,7 +10,7 @@ import { HABITS, autoPick, goldReserve, goodsShortWp, stallGoldPerWp, wantedGoal
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
 const BIG: TallyKey[] = ['hire', 'keep', 'levelUp', 'build', 'upgrade', 'research'];
-const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress
+const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract', 'craft']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress
 
 /** `--set a.b=1,c.d=[1,2]`: overrides P by path (values as JSON, else strings). */
 export function applySets(spec: string | undefined): string[] {
@@ -245,6 +245,9 @@ function questTable(runs: SeedRun[]): string {
   const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0);
   const withOffice = runs.filter(r => r.final.base.buildings['Contracts Office']).length;
   out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks)`);
+  // D-0419: the Artisans' Hall, all seeds: crafts delivered and the gold they paid (the desk is played by the bot from Job 7 on)
+  const withHall = runs.filter(r => r.final.base.buildings["Artisans' Hall"]).length, crafts = ct.reduce((a, l) => a + (l.crafts?.crafts ?? 0), 0), craftGold = ct.reduce((a, l) => a + (l.crafts?.gold ?? 0), 0);
+  if (withHall) out.push(`Artisans' Hall: built on ${withHall} of ${runs.length} seeds · crafts delivered ${crafts} · ${craftGold} gold (${r1(craftGold / Math.max(1, ct.length))} a week over all weeks)`);
   return out.join('\n');
 }
 

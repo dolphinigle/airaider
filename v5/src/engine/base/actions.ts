@@ -12,7 +12,7 @@ import { themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  activeNodes, activeSlots, activeTier, applyEff, buildingMods, canWork, costText, dimsAt, jobSkillOf, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
@@ -228,10 +228,11 @@ export function nextTarget(s: GameState, b: BuildingState, g: string): number {
 }
 
 // D-0325: the level the Job reads (the attribute counted)
-const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!; return j.skill ? effLevel(m, j.skill) : 0; };
+const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!, sk = jobSkillOf(m, j); return sk ? effLevel(m, sk) : 0; };
 const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
   const j = JOBS[b]![k]!, away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
-  return `${m.name}${j.skill ? ` (${j.skill} ${effLevelText(m, j.skill)})` : ''} → ${j.name} @ ${b}${away}`;
+  const sk = jobSkillOf(m, j);
+  return `${m.name}${sk ? ` (${sk} ${effLevelText(m, sk)})` : ''} → ${j.name} @ ${b}${away}`;
 };
 
 /**

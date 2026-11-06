@@ -3,7 +3,7 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, type JobDef } from '../data';
+import { COMMON_SKILLS, JOBS, type JobDef, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
 import { effLevel, hasTrait } from '../roster';
 import { allUnits } from '../util';
@@ -168,7 +168,19 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
  * after the Morale cap, gear decimals unrounded: roster `effLevel`), floor 1.
  */
 export function workerW(m: Merc, j: JobDef): number {
-  return j.skill ? workW(Math.max(1, effLevel(m, j.skill))) : 0;
+  const k = jobSkillOf(m, j);
+  return k ? workW(Math.max(1, effLevel(m, k))) : 0;
+}
+/** The skill a unit works a Job at: the Job's own, or for an "any craft skill" Job (D-0409's Artisan) the best it holds by effective level; null for none. */
+export function jobSkillOf(m: Merc, j: JobDef): SkillName | null {
+  if (j.skill || !j.anyOf) return j.skill;
+  let best: SkillName | null = null, lv = -1;
+  for (const k of j.anyOf) {
+    if (!m.skills[k]) continue;
+    const l = effLevel(m, k);
+    if (l > lv) { best = k; lv = l; }
+  }
+  return best;
 }
 /** Worker mods (they add up, D-0302): Diligent/Lazy (D-0298), a wanted theme trait (base.md Open details). D-0325: the attribute is in W now. */
 export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
@@ -186,6 +198,7 @@ export function canWork(m: Merc, j: JobDef): boolean {
   if (j.who === 'captive' && !m.captive) return false;
   if (j.kind === 'patient') return !m.captive && m.injuries.length > 0;
   if (j.kind === 'trainee') return true;
+  if (j.anyOf) return j.anyOf.some(k => !!m.skills[k]); // D-0409: the Artisan takes any unit that holds a craft skill
   return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
 }
 export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];

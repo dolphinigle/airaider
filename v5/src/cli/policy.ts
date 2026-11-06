@@ -20,7 +20,7 @@ import {
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
+import { jobSkillOf, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -492,7 +492,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       const free = units.filter(u => !out.has(u.id) && !away.has(u.id) && canWork(u, j));
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && units.some(u => !away.has(u.id) && canWork(u, j))) waiting++; continue; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at
+      const lvl = (u: Merc): number => { const sk = jobSkillOf(u, j); return sk ? effLevel(u, sk) : 0; }; // D-0325: the level the Job works at
       // best skill first; captives take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.captive ? -1 : 1) - (b.captive ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -829,6 +829,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
+  else if (id === "Artisans' Hall") v = 0; // D-0403, D-0409: the bot does not use the desk yet (Job 7 / BT-009 teaches it: E-0068 says new gates need the bot to value them)
   else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30; // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
   return v - 45 * unbuilt; // finish what it started first
 }

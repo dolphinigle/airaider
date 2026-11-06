@@ -66,8 +66,8 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 39 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(39); // D-0405: the Contracts Office joined the 38
+  it('B1: all 40 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(40); // D-0405: the Contracts Office joined the 38; D-0409: the Artisans' Hall the 39
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'captive']);
@@ -696,7 +696,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
-    expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
+    expect(roots).toEqual(["Artisans' Hall", 'Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0409: the Contracts Office and the Artisans' Hall are roots of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
   it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, no Prestige; staffed, per tier + per W × output ÷ max', () => {

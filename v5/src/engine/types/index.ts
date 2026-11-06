@@ -8,4 +8,5 @@ export * from './fight';
 export * from './text';
 export * from './events';
 export * from './contracts';
+export * from './craft';
 export type { RngState } from '../rng';
