@@ -12,12 +12,14 @@
 //   run     node by node; retreats when the next fight looks lost.
 //   reward / report: reveals, then on.
 
-import type { Choice, Command, GameState, Merc, ScreenName } from '../engine/types';
+import type { Choice, Command, CraftMat, CraftRequest, GameState, Merc, ScreenName } from '../engine/types';
 import {
   P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
+  GROUPS, HALL, NODES, artisans, craftClosedReason, etaWeeks, evalBench, groupOf, labourNow, marketOpen, matValue, openGroups, orbBlock, requestGate, sellPrice, shelfCap, suggestSet,
 } from '../engine/index';
+import type { BenchEval } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { jobSkillOf, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
@@ -63,12 +65,56 @@ export const HABITS = {
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
   brokerSlot: 58,         // the Contracts Office's Broker ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
+  // the gold avenues (D-0409): which of the War Room, the Contracts Office and the Artisans' Hall a player specs into (BT-009). The
+  // weights are the bench's --profile switch (PROFILES below); a weight of 0 leaves that avenue's building unresearched and its upgrades unbought
+  avenue: { warRoom: 0.75, office: 0.75, hall: 0.75 } as AvenueWeights,
+  avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
+  avenueEff: 34,          // ... its effectiveness step
+  avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
+  avenueFocusBonus: 20,   // ... research score added for an all-in avenue
+  hallResearch: 64,       // the Artisans' Hall's research (D-0403, D-0409; E-0068: the bot must value the new gate) ranks with the Contracts Office
+  hallMercs: 5,           // ... once the roster has this many hands (an Artisan is one)
+  marketForHall: 62,      // the Market's research ranks here once the Hall is wanted (Materials and orbs are bought there)
+  artisanSlot: 56,        // the Hall's first Artisan ranks here (below the Inn and the needs; above hands that would idle) while no craft waits
+  artisanBusy: 84,        // ... and here while a craft is queued or the shelf can fill a request at a sensible margin (a WP of craft labour pays several times a WP of goods)
+  artisanCopy: 62,        // a further Artisan (a bought slot) ranks here while craft work waits and either the queue is backed up or a wing skill on the roster has no Artisan
+  maxArtisans: 3,         // the most Artisan slots a player buys
+  artisanBacklog: 2,      // crafts still queued after each of the last two weeks that make the Hall want another Artisan, tier and slot
+  wingAfterCrafts: 2,     // a wing, Fourth request or shelf upgrade is wanted once this many crafts were delivered in the last 8 weeks and the queue ran dry
+  wingScore: 58,          // ... a wing the Artisans can work (a unit holds one of its skills)
+  craftMargin: 1.3,       // a craft is made when its pay is at least this × what its Materials would sell for
+  craftMinNet: 12,        // ... and nets at least this much gold
+  craftEtaWeeks: 3,       // ... and is delivered within this many weeks at the Artisans' labour (the queue ahead counts)
+  craftSpend: 2,          // a Material is bought keeping this × the wage reserve in gold
+  craftBuyPairs: true,    // two Materials bought for one request when neither alone fills it
+  rerollGap: 1,           // a reroll is tried when the bonus ask is short by at most this many stars of the average
+  rerollWorth: 0.5,       // ... and the bonus's 25% of the pay is worth this × an orb's price (an orb already owned is sunk cost)
+  orbBuyWorth: 4,         // an orb is bought only when the bonus is worth this × its price (a reroll lands about one time in four) ...
+  orbSpare: 6,            // ... and gold stands above this many weeks of wages (rerolls are rare)
 };
+
+/** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
+export interface AvenueWeights { warRoom: number; office: number; hall: number }
+export const PROFILES: Record<string, AvenueWeights> = {
+  spread: { warRoom: 0.75, office: 0.75, hall: 0.75 }, // a little of each
+  quest: { warRoom: 1.25, office: 0, hall: 0 },        // all-in quests: the War Room's upgrades only
+  requests: { warRoom: 0, office: 1.25, hall: 0 },     // all-in requests: the Contracts Office
+  craft: { warRoom: 0, office: 0, hall: 1.25 },        // all-in craft: the Artisans' Hall
+};
+/** Switch the auto-player's avenue habits (a policy knob, never an engine change). */
+export function setProfile(name: string): void {
+  const w = PROFILES[name];
+  if (!w) throw new Error(`unknown profile "${name}" (${Object.keys(PROFILES).join('|')})`);
+  HABITS.avenue = { ...w };
+}
+const AVENUE_OF: Record<string, keyof AvenueWeights> = { 'War Room': 'warRoom', 'Contracts Office': 'office', [HALL]: 'hall' };
+/** The weight of the avenue a building belongs to (1 for any other building). */
+const avenueWeight = (b: string): number => { const k = AVENUE_OF[b]; return k ? HABITS.avenue[k] : 1; };
 
 // ------------------------------------------------------------ small reads
 
-type Target = { screen: ScreenName; id?: string };
-interface Act { at: Target; cmd: Command }
+export type Target = { screen: ScreenName; id?: string };
+export interface Act { at: Target; cmd: Command }
 
 const PEEKS = new WeakMap<GameState, Map<string, Choice[]>>();
 /** The choices a screen would list now (choices() with that screen open), cached per state: several tasks look. */
@@ -146,7 +192,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? craftAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -176,6 +222,7 @@ export function pickSquad(s: GameState, size: number, risky = false): string[] {
 function soleJobs(s: GameState, m: Merc): number {
   let n = 0;
   for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) {
+    if (b === HALL) { if (workWaiting(s) && hallLevel(s, m) > 0 && !allUnits(s).some(u => u.id !== m.id && hallLevel(s, u) > 0)) n++; continue; } // the only hand with a wing's skill
     if (j.kind === 'worker' && j.skill && canWork(m, j) && !allUnits(s).some(u => u.id !== m.id && canWork(u, j))) n++;
   }
   return n;
@@ -364,6 +411,48 @@ function usedGoods(s: GameState): Set<string> {
 const needPrio = (need: string, injured: boolean, captives: number): number =>
   need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (captives ? 70 : 0) : 89;
 
+/** The best BASE level in a skill among everyone on the roster (who could be an Artisan, not only those who are). */
+const crewLevel = (s: GameState, skill: string): number => Math.max(0, ...allUnits(s).map(m => baseLevel(m, skill as never)));
+const WAITING = new WeakMap<GameState, boolean>();
+/**
+ * Is craft work waiting for hands: a craft queued, or an open request the shelf can fill at the margin that someone on the roster has
+ * the BASE skill for? It reads no Job (the Artisans may not be placed yet), so the wanted staffing holds still while the desk is played.
+ */
+function workWaiting(s: GameState): boolean {
+  if (!s.base.buildings[HALL] || avenueWeight(HALL) <= 0 || craftClosedReason(s)) return false;
+  return memo(WAITING, s, () => {
+    if (s.craft.queue.length) return true;
+    const groups = new Set<string>(openGroups(s)), none = new Map<string, number>();
+    return s.craft.requests.some(r => {
+      if (r.status !== 'open' || !groups.has(r.group) || crewLevel(s, r.skill) < P.craft.tierLevels[r.tier - 1]!) return false;
+      const sug = suggestSet(s, r);
+      if (!sug) return false;
+      const ev = evalBench(s, r, sug), cost = sug.reduce((a, m) => a + (none.get(m.id) ?? sellPrice(m)), 0);
+      return ev.exact && ev.traitOk && ev.pay >= HABITS.craftMargin * cost && ev.pay - cost >= HABITS.craftMinNet;
+    });
+  });
+}
+
+/** The wing skills the Artisans already placed (this pass) cover at BASE level 1 or more. */
+function hallSkillsCovered(s: GameState, out: Map<string, string>, units: Merc[]): Set<string> {
+  const cov = new Set<string>();
+  for (const [id, key] of out) if (key === `${HALL}#0`) { const m = units.find(u => u.id === id); if (m) for (const g of openGroups(s)) for (const k of groupOf(g).skills) if (baseLevel(m, k) >= 1) cov.add(k); }
+  return cov;
+}
+/** Who the next Artisan slot takes: first a hand with a wing skill the placed Artisans lack (requests testing it are gated out otherwise), then the best level. */
+function hallPick(s: GameState, u: Merc, covered: Set<string>): number {
+  const fresh = Math.max(0, ...openGroups(s).flatMap(g => groupOf(g).skills).filter(k => !covered.has(k)).map(k => baseLevel(u, k)));
+  return hallLevel(s, u) + (fresh > 0 ? 1000 + fresh : 0);
+}
+/**
+ * An Artisan's worth: the best BASE level in a skill of an open wing, 0 for a unit that holds none (the tier gate reads the
+ * request's skill at its BASE level, so a Cook is no Smith; effective level breaks ties).
+ */
+const hallLevel = (s: GameState, u: Merc): number => {
+  const skills = (openGroups(s).length ? openGroups(s) : (['Pieces'] as const)).flatMap(g => groupOf(g).skills), base = Math.max(0, ...skills.map(k => baseLevel(u, k)));
+  return base > 0 ? base + Math.max(...skills.map(k => effLevel(u, k))) / 100 : 0;
+};
+
 interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
 
 /**
@@ -412,6 +501,7 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
   if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === 'Training Ground' || b === 'Training Pit') return 20;
+  if (b === HALL) return copy ? (copy < wantArtisans(s) && workWaiting(s) ? HABITS.artisanCopy : 0) : (workWaiting(s) ? HABITS.artisanBusy : HABITS.artisanSlot) + focusBonus(HALL) / 2; // D-0409: the Artisan's labour finishes every craft; a second Artisan only on a backlog
   if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0405: the Broker's week is what deals the offers (E-0068: the bot must value the new gate)
   return 20;
 }
@@ -489,10 +579,10 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       if (sl.prio <= 0) continue;
       const j = JOBS[sl.building]![sl.job]!, key = `${sl.building}#${sl.job}`;
       // the squad's slots idle this week (D-0320): goers take no slot, so a slot only a goer could work stays open to others
-      const free = units.filter(u => !out.has(u.id) && !away.has(u.id) && canWork(u, j));
+      const free = units.filter(u => !out.has(u.id) && !away.has(u.id) && canWork(u, j) && (sl.building !== HALL || hallLevel(s, u) > 0));
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && units.some(u => !away.has(u.id) && canWork(u, j))) waiting++; continue; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => { const sk = jobSkillOf(u, j); return sk ? effLevel(u, sk) : 0; }; // D-0325: the level the Job works at
+      const lvl = (u: Merc): number => { if (sl.building === HALL) return hallPick(s, u, hallSkillsCovered(s, out, units)); const sk = jobSkillOf(u, j); return sk ? effLevel(u, sk) : 0; }; // D-0325: the level the Job works at
       // best skill first; captives take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.captive ? -1 : 1) - (b.captive ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -602,6 +692,112 @@ function contractsAct(s: GameState): Act | null {
     if (v >= 0 && (!best || v > best.v + 1e-9)) best = { c, v };
   }
   return best ? { at, cmd: best.c.cmd } : null;
+}
+
+// ------------------------------------------------------------ the Artisans' Hall's Crafting desk (D-0403, D-0409; E-0068)
+
+export interface Fill { req: CraftRequest; picks: CraftMat[]; ev: BenchEval; cost: number; v: number }
+export interface DeskPlan { fill: Fill | null; buy: { mat: CraftMat; price: number; group: string; spend: CraftMat[] } | null }
+
+/**
+ * The craft a set of Materials would make, or null when it does not pay: the bench must accept it (exact sums, the tier gate,
+ * the queue), the pay must clear the Materials' worth (what they would sell for, or what was paid for the ones to buy) by
+ * HABITS.craftMargin and craftMinNet, and the Artisans' labour must deliver it within HABITS.craftEtaWeeks. `v`: net gold per WP of
+ * labour, the Hall's scarce resource.
+ */
+function fillOf(s: GameState, req: CraftRequest, picks: CraftMat[], paid: Map<string, number>): Fill | null {
+  const ev = evalBench(s, req, picks);
+  if (!ev.ok) return null;
+  const cost = picks.reduce((a, m) => a + (paid.get(m.id) ?? sellPrice(m)), 0);
+  if (ev.pay < HABITS.craftMargin * cost || ev.pay - cost < HABITS.craftMinNet) return null;
+  const eta = etaWeeks(s, ev.labour);
+  if (eta == null || eta > HABITS.craftEtaWeeks) return null;
+  return { req, picks, ev, cost, v: (ev.pay - cost) / Math.max(0.1, ev.labour) };
+}
+
+const DESK = new Map<string, DeskPlan>();
+/**
+ * What a player does at the desk now: the best craft the shelf can make (most net gold per WP of labour), else the one
+ * Material (or two) from the Market's stall that lets the shelf fill a request at a sensible margin. Cached on what it reads.
+ */
+export function deskPlan(s: GameState): DeskPlan {
+  const c = s.craft, key = JSON.stringify([s.seed, s.gold, weeklyWages(s), labourNow(s), marketOpen(s), shelfCap(s), HABITS.craftMargin, HABITS.craftMinNet, HABITS.craftEtaWeeks, HABITS.craftSpend, HABITS.craftBuyPairs, artisans(s).map(m => [m.id, bestSkills(m)]), c]);
+  const hit = DESK.get(key);
+  if (hit) return hit;
+  const plan: DeskPlan = { fill: null, buy: null };
+  const groups = new Set<string>(openGroups(s)), reqs = c.requests.filter(r => r.status === 'open' && groups.has(r.group) && requestGate(s, r).ok);
+  const none = new Map<string, number>();
+  for (const r of reqs) {
+    const sug = suggestSet(s, r), f = sug && fillOf(s, r, sug, none);
+    if (f && (!plan.fill || f.v > plan.fill.v + 1e-9)) plan.fill = f;
+  }
+  // buy for a request the shelf cannot fill: one stall Material, or two when neither alone does (the first is bought now, the second next)
+  if (!plan.fill && marketOpen(s) && c.buys < P.craft.buyMax && etaWeeks(s, 0.5) != null && (etaWeeks(s, 0.5) ?? 99) <= HABITS.craftEtaWeeks) {
+    const keep = HABITS.craftSpend * goldReserve(s);
+    const offers = c.market.filter(o => groups.has(o.mat.group) && o.price + keep <= s.gold);
+    const withShelf = (...os: typeof offers): GameState => ({ ...s, craft: { ...c, shelf: [...c.shelf, ...os.map(o => o.mat)] } });
+    let best: { v: number; mat: CraftMat; price: number; group: string; spend: CraftMat[] } | null = null;
+    const consider = (r: CraftRequest, os: typeof offers): void => {
+      const h = withShelf(...os), sug = suggestSet(h, r);
+      if (!sug || !os.every(o => sug.some(m => m.id === o.mat.id))) return;
+      const f = fillOf(h, r, sug, new Map(os.map(o => [o.mat.id, o.price])));
+      if (f && (!best || f.v > best.v + 1e-9)) best = { v: f.v, mat: os[0]!.mat, price: os[0]!.price, group: r.group, spend: f.picks };
+    };
+    for (const r of reqs) {
+      const here = offers.filter(o => o.mat.group === r.group && (r.need[o.mat.element] ?? 0) >= o.mat.amount);
+      for (const o of here) consider(r, [o]);
+      if (HABITS.craftBuyPairs && c.buys + 2 <= P.craft.buyMax)
+        for (let i = 0; i < here.length; i++) for (let j = i + 1; j < here.length; j++) if (here[i]!.price + here[j]!.price + keep <= s.gold) consider(r, [here[i]!, here[j]!]);
+    }
+    if (best) { const b = best as { mat: CraftMat; price: number; group: string; spend: CraftMat[] }; plan.buy = { mat: b.mat, price: b.price, group: b.group, spend: b.spend }; }
+  }
+  if (DESK.size > 300) DESK.clear();
+  DESK.set(key, plan);
+  return plan;
+}
+/** A unit's craft skills (the plan reads the Artisans' levels). */
+const bestSkills = (m: Merc): number[] => Object.values(m.skills).map(k => k?.level ?? 0);
+
+/** What a player does at the Crafting desk: identify, make the best craft the shelf can (a reroll when a bonus is just out of reach), else buy toward one. */
+export function craftAct(s: GameState): Act | null {
+  if (!s.base.buildings[HALL] || avenueWeight(HALL) <= 0 || craftClosedReason(s) || !s.craft.opened) return null;
+  if (!artisans(s).length || labourNow(s) <= 0) return null;
+  const at: Target = { screen: 'craft' }, c = s.craft, cs = peek(s, at);
+  const ki = byId(cs, 'ki');
+  if (ki) return { at, cmd: ki.cmd };
+  const groups = openGroups(s), tab = groups.includes(c.tab) ? c.tab : groups[0]!;
+  const toTab = (group: string): Act | null => (group === tab ? null : listed(s, at, { t: 'craftTab', group: group as never }));
+  const plan = deskPlan(s), f = plan.fill;
+  if (f) {
+    const via = toTab(f.req.group);
+    if (via) return via;
+    if (c.bench.request !== f.req.id) return listed(s, at, { t: 'craftSelect', request: f.req.id });
+    const on = c.bench.picks.length === f.picks.length && f.picks.every(m => c.bench.picks.includes(m.id));
+    if (!on) return listed(s, at, { t: 'craftSuggest' });
+    // a reroll is rare: only a bonus just out of reach, whose 25% is worth the orb (an owned orb is sunk; a bought one must pay back)
+    const q = f.req.bonus, gain = f.ev.pay * (P.craft.bonusMult - 1);
+    if (q && !f.ev.bonusMet && q.min - f.ev.qavg <= HABITS.rerollGap) {
+      if (c.orbs > 0 && gain >= HABITS.rerollWorth * P.craft.orbPrice) {
+        const m = [...f.picks].sort((a, b) => (a.quals.find(x => x.q === q.q)?.star ?? 0) - (b.quals.find(x => x.q === q.q)?.star ?? 0))[0]!;
+        const a = listed(s, at, { t: 'craftReroll', mat: m.id });
+        if (a) return a;
+      }
+      if (c.orbs < 1 && gain >= HABITS.orbBuyWorth * P.craft.orbPrice && !orbBlock(s) && s.gold - P.craft.orbPrice > HABITS.orbSpare * weeklyWages(s)) {
+        const a = listed(s, at, { t: 'craftOrb' });
+        if (a) return a;
+      }
+    }
+    return listed(s, at, { t: 'craftMake' });
+  }
+  const b = plan.buy;
+  if (b) {
+    if (c.shelf.length >= shelfCap(s)) { // make room: the least valuable Material the plan does not use goes
+      const junk = c.shelf.filter(m => !b.spend.some(x => x.id === m.id)).sort((x, y) => matValue(x) - matValue(y))[0];
+      return junk ? listed(s, at, { t: 'craftSell', mat: junk.id }) : null;
+    }
+    return toTab(b.group) ?? listed(s, at, { t: 'craftBuy', mat: b.mat.id });
+  }
+  return null;
 }
 
 // ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most
@@ -811,6 +1007,9 @@ const makes = (s: GameState, g: string): boolean => (s.stock[g] ?? 0) > 0.5 || m
 /** Does research of `b` lead to a wanted good (it makes one, or it is a building whose goods some wanted good comes from)? */
 const makesWanted = (b: string, wanted: Set<string>): boolean => [...wanted].some(g => GOODS[g]?.sources.some(x => x.building === b));
 
+/** An all-in avenue (weight at the focus line) is researched sooner. */
+const focusBonus = (b: string): number => (avenueWeight(b) >= HABITS.avenueFocus ? HABITS.avenueFocusBonus : 0);
+
 function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: number): number {
   const sec = Object.values(BUILDINGS).find(b => b.name === id)?.category ?? '';
   const injured = s.roster.mercs.some(m => m.injuries.length);
@@ -825,12 +1024,12 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (sec === 'Prestige') v = prestigeBuilt <= 1 ? 85 : 55;
   // captives: hands with no wage and no room (balance.md: wanted once a need reaches tier 2; sooner when the rooms are full)
   else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
-  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20;
+  else if (id === 'Market') v = Math.max(s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20, avenueWeight(HALL) > 0 && (s.base.research.includes(HALL) || s.base.buildings[HALL]) ? HABITS.marketForHall : 0); // the Hall's Materials and orbs are bought there
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
-  else if (id === "Artisans' Hall") v = 0; // D-0403, D-0409: the bot does not use the desk yet (Job 7 / BT-009 teaches it: E-0068 says new gates need the bot to value them)
-  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30; // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
+  else if (id === HALL) v = avenueWeight(HALL) <= 0 ? 0 : (s.roster.mercs.length >= HABITS.hallMercs && holdsSkill(s, groupOf('Pieces').skills) ? HABITS.hallResearch : 25) + focusBonus(HALL); // D-0403, D-0409 (E-0068): the third gold avenue, once a hand can be an Artisan
+  else if (id === 'Contracts Office') v = avenueWeight(id) <= 0 ? 0 : (s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30) + focusBonus(id); // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
   return v - 45 * unbuilt; // finish what it started first
 }
 
@@ -851,8 +1050,63 @@ function slotFull(s: GameState, b: string, job: number): boolean {
   return [...baseline(s).want.values()].filter(k => k === key).length >= open;
 }
 
-function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
+/** The Hall's record over the last weeks (history is fixed within a week, so what is wanted from it holds still while the bot plays the desk). */
+function deskRecord(s: GameState): { delivered: number; dry: boolean; backlog: boolean } {
+  const h = s.history.slice(-8), last2 = h.slice(-2).filter(x => x.crafts);
+  return {
+    delivered: h.reduce((a, x) => a + (x.crafts?.crafts ?? 0), 0),
+    dry: last2.length >= 2 && last2.every(x => x.crafts!.queued === 0),                 // the queue ran empty two weeks running: the labour had nothing to do
+    backlog: last2.length >= 2 && last2.every(x => x.crafts!.queued >= HABITS.artisanBacklog), // crafts waited two weeks running: the labour is the wall
+  };
+}
+/** How many Artisans a player wants: one, another on a backlog, another while a wing skill on the roster has no Artisan (at most HABITS.maxArtisans). */
+const wantArtisans = (s: GameState): number => Math.min(HABITS.maxArtisans, 1 + (deskRecord(s).backlog ? 1 : 0) + (uncovered(s).length ? 1 : 0));
+/**
+ * The open wings' skills the roster holds that its best Artisan (by hallLevel, over everyone, wherever they work now) does not: requests
+ * testing them are gated out for a lone Artisan. Read from the roster only, never from the Jobs, so the wanted staffing holds still
+ * while units move toward it.
+ */
+function uncovered(s: GameState): string[] {
+  const lead = [...allUnits(s)].sort((a, b) => hallLevel(s, b) - hallLevel(s, a))[0];
+  return openGroups(s).flatMap(g => groupOf(g).skills).filter(k => crewLevel(s, k) >= 1 && !(lead && baseLevel(lead, k) >= 1));
+}
+/** Does anyone on the roster hold one of the skills (at level 1 or more)? */
+const holdsSkill = (s: GameState, skills: readonly string[]): boolean => allUnits(s).some(m => skills.some(k => baseLevel(m, k as never) >= 1));
+
+/** The worth a player puts on one of the Hall's special upgrades (before the avenue weight): wings only when the desk is proven and short of work. */
+function hallSpecial(s: GameState, id: string): number {
+  const rec = deskRecord(s), proven = rec.delivered >= HABITS.wingAfterCrafts && rec.dry, low = 15;
+  const wing = GROUPS.find(g => g.wing === id);
+  if (wing) return proven && holdsSkill(s, wing.skills) ? HABITS.wingScore : low;
+  if (id === NODES.fourthRequest) return proven ? HABITS.wingScore - 8 : low;
+  if (id === NODES.largerShelf) return proven && s.craft.shelf.length >= shelfCap(s) - 1 ? 45 : low;
+  return low; // reroll supply: rerolls are rare
+}
+
+/**
+ * An upgrade of the War Room, the Contracts Office or the Artisans' Hall, scored by the avenue's weight (the player's spec, D-0409,
+ * BT-009): a tier step, a special upgrade or effectiveness is worth a set amount times the weight, weight 0 is never bought; null
+ * leaves the node to the general rules (slots and rooms). The Hall's specials follow its record (hallSpecial) and its tier steps
+ * rank just under the specials they open.
+ */
+function avenueNode(s: GameState, b: string, kind: string, n: { id?: string; tier?: number }, staffed: boolean): number | null {
+  const w = avenueWeight(b);
+  if (w <= 0) return 0;
+  const own = staffed ? 1 : 0.3; // an avenue building nobody works makes nothing
+  if (kind === 'slot') return b === HALL ? (wantArtisans(s) > activeSlots(activeNodes(s, s.base.buildings[b]!), 0, b) && (s.base.buildings[b]!.jobs[0]?.workers.length ?? 0) >= activeSlots(activeNodes(s, s.base.buildings[b]!), 0, b) ? 58 : 0) : null;
+  if (kind === 'eff') return (staffed ? HABITS.avenueEff : 0) * w;
+  if (kind === 'special') return (b === HALL ? hallSpecial(s, n.id ?? '') : HABITS.avenueTier + 4) * w * own;
+  if (kind === 'tier') {
+    if (b !== HALL) return HABITS.avenueTier * w * own;
+    const b0 = s.base.buildings[b]!, opens = treeOf(b).filter(x => x.kind === 'special' && x.tier >= (n.tier ?? 0) && !b0.nodes[x.id]).map(x => hallSpecial(s, x.id));
+    return Math.max(24, ...opens.map(v => v - 2)) * w * own;
+  }
+  return null;
+}
+
+function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; tier?: number; good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!, staffed = !bs.jobs.length || staffedBuildings(s).has(b);
+  if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, n, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
   const handsShort = (kind === 'room' || kind === 'tier') && idleBuildings(s) > 0 && (kind === 'tier' || gold <= HABITS.roomWageWeeks * Math.max(10, weeklyWages(s)));

@@ -1,7 +1,7 @@
 // D-0405, D-0409: the Contracts Office board (Supply, Merc loan, Relic buyer), the Broker Job, and the Week plan view.
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step, upgradeSave } from '../src/engine';
-import { autoPick } from '../src/cli/policy';
+import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
 import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
@@ -445,6 +445,7 @@ describe('D-0405: the Week plan', () => {
 
 describe('E-0068: the auto-player values the office', () => {
   it('researches and builds the office, staffs the Broker and takes offers', () => {
+    setProfile('requests'); // the office's own avenue: the Hall's Market and hands (the Trader also uses Negotiation) stay out of this test
     let s = newGame({ seed: 3 });
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
     s.base.buildings.Library = makeBuilding('Library', 9);
@@ -468,6 +469,7 @@ describe('E-0068: the auto-player values the office', () => {
     expect(s.base.buildings[OFFICE]!.jobs[0]!.workers.length).toBeGreaterThan(0); // the Broker is staffed
     expect(taken).toBeGreaterThan(0); // and offers were taken
     expect(s.history.some(h => h.contracts)).toBe(true);
+    setProfile('spread');
   });
 });
 

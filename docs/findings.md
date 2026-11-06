@@ -129,6 +129,7 @@ Rules:
 - **Darkest Dungeon town events mostly re-price choices the player already makes (a building free, half price or closed this week; one region pays more next quest) and add no task; bad ones close one option and halve its siblings, so every bad event has a detour.** 71 events verified (E-0099)
 - **Flip events (one job down, a neighbour up) and good/bad twins on one knob carry the most decisions per line; every RimWorld bad condition has a named counter (stock, reassignment, purchase).** Against the Storm prints the counter in the effect text (E-0099)
 - **Event directors roll good and bad on separate clocks with an explicit none weight, minimum gaps, a forced calm after a hard week, pity growth for rare events and per-shape cooldowns; roster-fit weighting keeps events fresh (Battle Brothers, CK3, Wildermyth)** (E-0099)
+- **A request tests the skill of its own type, so Hall crafting needs several Artisans with different BASE skills, not one strong one.** A lone Crafting 7 Artisan was gated out of about two thirds of the Pieces board; the auto-player now buys a second Artisan for a skill the lead lacks, and a unit with no wing skill is never placed (the Job's 'any craft skill' otherwise draws a Cook). Staffing wants must not read the current Jobs or they loop (assign, unassign). (E-0100)
 
 ## Doesn't work
 

@@ -5,7 +5,7 @@
 import { P, choices, newGame, step, xpToNext } from '../engine/index';
 import type { GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
-import { HABITS, autoPick, goldReserve, goodsShortWp, stallGoldPerWp, wantedGoal } from './policy';
+import { HABITS, autoPick, goldReserve, goodsShortWp, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
@@ -58,6 +58,8 @@ interface WeekSeen {
   checks: number[];        // each check taken this week: its odds (passed or not, below)
   passed: number;          // checks passed
   errors: number;
+  gold: { quest: number; requests: number; craft: number; other: number }; // gold in this week by avenue (BT-009): quest pay, Contracts Office deals, Hall deliveries, the rest (sales, events)
+  homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
 }
 
 interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; stuck: string | null; errors: string[]; steps: number; final: GameState }
@@ -126,7 +128,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const seen: WeekSeen[] = [], errors: string[] = [];
   let gained: Record<string, number> = {};
   let checks: number[] = [], passed = 0;
-  let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0;
+  let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   while (s.history.length < weeks) {
     const cs = choices(s), c = autoPick(s, cs);
     if (!c) { stuck = `no choice at week ${s.week} ${s.phase}/${s.screen.name}`; break; }
@@ -138,6 +140,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
     for (const e of r.events) if (e.t === 'error') { weekErrors++; if (errors.length < 10) errors.push(`week ${s.week} [${c.id}]: ${e.text}`); }
     const after = r.state;
+    if (after.quest.run?.paid != null && s.quest.run?.paid == null) questGold += after.quest.run.paid; // the run's pay, banked this step
     if (after.history.length > hist) {
       // the week resolved inside this step: wages are in it; count the rest as income
       const log = after.history.at(-1)!;
@@ -161,9 +164,11 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const fighters = s.roster.mercs.filter(m => m.battle.length);
       const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
-      seen.push({ log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      const requests = log.contracts?.gold ?? 0, craft = log.crafts?.gold ?? 0;
+      const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
+      seen.push({ gold: { quest: questGold, requests, craft, other: Math.max(0, goldIn - questGold - requests - craft) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0;
-      goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {};
+      goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
@@ -204,9 +209,29 @@ function seedLine(r: SeedRun): string {
     `  waits on: ${topGoals || '-'}`,
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.captives} captives, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
+    `  gold in a week by avenue: ${avenueLine(w)}`,
     ...(r.stuck ? [`  ! STUCK: ${r.stuck}`] : []),
     ...r.errors.map(e => `  ! ERROR ${e}`),
   ].join('\n');
+}
+
+/** Gold income a week by avenue over some weeks (BT-009): quest pay, Contracts Office deals, Hall deliveries, the rest, and the goods the base made (WP at the peg, not gold). */
+function avenueLine(w: WeekSeen[]): string {
+  const n = Math.max(1, w.length), sum = (f: (x: WeekSeen) => number): number => w.reduce((a, x) => a + f(x), 0) / n;
+  const q = sum(x => x.gold.quest), r = sum(x => x.gold.requests), c = sum(x => x.gold.craft), o = sum(x => x.gold.other), h = sum(x => x.homeWp) * P.base.wpToGold;
+  const total = q + r + c + o, share = (x: number): string => pct(x / Math.max(1e-9, total));
+  return `quest ${r1(q)} (${share(q)}) · requests ${r1(r)} (${share(r)}) · craft ${r1(c)} (${share(c)}) · other ${r1(o)} (${share(o)}) = ${r1(total)} gold; home production ${r1(h)} gold-equivalent in goods`;
+}
+/** Gold by avenue in 30-week bands, mean over seeds. */
+function avenueTable(runs: SeedRun[], weeks: number): string {
+  const rows: string[] = ['weeks    quest requests    craft    other   total   home(goods as gold)'];
+  for (let a = 0; a < weeks; a += 30) {
+    const ws = runs.flatMap(r => r.weeks.slice(a, a + 30)), n = Math.max(1, ws.length);
+    const m = (f: (x: WeekSeen) => number): number => ws.reduce((x, y) => x + f(y), 0) / n;
+    const v = [m(x => x.gold.quest), m(x => x.gold.requests), m(x => x.gold.craft), m(x => x.gold.other)];
+    rows.push([`${a + 1}-${Math.min(weeks, a + 30)}`.padEnd(8), ...v.map(x => r1(x).padStart(8)), r1(v.reduce((x, y) => x + y, 0)).padStart(7), r1(m(x => x.homeWp) * P.base.wpToGold).padStart(10)].join(' '));
+  }
+  return rows.join('\n');
 }
 
 /** The median over seeds at each checkpoint week. */
@@ -251,9 +276,10 @@ function questTable(runs: SeedRun[]): string {
   return out.join('\n');
 }
 
-export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1): void {
+export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string): void {
   const applied = applySets(sets);
-  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
+  if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
+  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
   const runs: SeedRun[] = [];
   for (let seed = from; seed < from + seeds; seed++) runs.push(playSeed(seed, weeks));
   for (const r of runs) console.log(seedLine(r));
@@ -261,6 +287,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(trackTable(runs, weeks));
   console.log('\nQuests:');
   console.log(questTable(runs));
+  console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
+  console.log(avenueTable(runs, weeks));
   const totalWeeks = runs.reduce((a, r) => a + r.weeks.length, 0), secs = runs.reduce((a, r) => a + r.seconds, 0);
   const n = runs.length * weeks;
   const all = runs.flatMap(r => r.weeks);

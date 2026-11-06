@@ -19,7 +19,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
-       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2)
+       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests|craft]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
@@ -140,7 +140,7 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, choices(s)));
       return;
     case 'bench':
-      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1));
+      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1), flags.profile);
       return;
     case 'curve':
       curve(Number(flags.seeds ?? 3), Number(flags.weeks ?? 120), { every: Number(flags.every ?? 2), from: Number(flags.from ?? 1), set: flags.set });
