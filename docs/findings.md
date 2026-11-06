@@ -180,6 +180,7 @@ Rules:
 - **Withholding identity and matching scenery do not make ticket text meaningfully related to the quest.** The designer rejected E-0073’s location-only lines; future evaluation must explain the find’s connection to the actual job/events, not merely place it in the same setting. (E-0073)
 - **Clear quest exposition voiced by mercs is not yet good character dialogue.** The designer rejected E-0074’s sample profiles/exchanges as cheesy and requested Live A Hero/NIKKE inspiration before another pass; fixed habits and event clarity alone are not an approved writing target. (E-0074)
 - **Direct-reply instructions alone did not fix forced merc dialogue.** E-0075 studied LAH/NIKKE and tried two short example-free Luna candidates on a fixed authored cast; both still used forced imagery or pay/boots jokes. Authored target exchanges await designer review; neither candidate is ready for runtime. (E-0075)
+- **A mass A-or-B pick table for identifying Materials is a chore.** 12 Materials had about 19 quality slots (about 30 s), 24 had about 34 (about 50 s), and a pick with no order tag on either option is a coin flip; the designer dropped it, so identify stays engine-dealt. Mock, designer ruling. (E-0098)
 
 ## Open
 
