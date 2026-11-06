@@ -90,6 +90,16 @@ Skill EXP/BASE level is independent of actor ceiling and post-modifier output. A
 
 Measure real/effective HP/support loss alongside unchanged real-level wage, early needs urgency, actual quest difficulty and fewer readable hits (BT-002/003/004). Weekly recovery/forecast must use final support consistently, no stale HP or free toggle heals. Preserve real/skill data and cap distinctions in migrated workers. Balance preparation route/time/cost/reward and acquisition leaning budget tradeoff against actual wanted purchases. No new numerical values or simulations yet.
 
+### BT-008 — Make upgrades much more expensive, especially repeatable ones
+
+**Priority:** core · **Status:** record only; part of D-0393's gold sink, assigned to the fast balance phase · **Reported:** 2026-11-06
+
+Designer, verbatim:
+
+> i think we just need to make a lot of upgrades much more epxnsieve, especiallyt he infinitely repeatable ones, as gold sinks.
+
+Raise one-time upgrade and building costs and make the repeatable ones (worker slots, effectiveness, the proposed Refinement track) steeply but gently rising so gold always has a next use. Keep the next purchase about 4–8 weeks of that tier's surplus away (D-0302), index price to ambition (tier, shared counter), not to the bank, and avoid steep exponentials (E-0013 C2). Check gold piles late (E-0027, E-0044). No numbers changed.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
