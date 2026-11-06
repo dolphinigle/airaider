@@ -406,4 +406,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0397](D-0397-record-designer-feedback-on-crafting-references-poe-rerolls-.md) | Record designer feedback on crafting references: PoE rerolls, fusion, Potionomics ratios, Stardew requests, Song of Syx as the guiding principle | accepted | designer | 2026-11-06 |
 | [D-0398](D-0398-give-each-crafting-division-its-own-thing-reroll-edits-and-f.md) | Give each crafting division its own thing: reroll Edits and fusion for Pieces, ratio bench for Alchemy, and a four-card quest board | proposed | designer | 2026-11-06 |
 | [D-0399](D-0399-third-crafting-family-client-commissions-artistry-lore-rogue.md) | Third crafting family: client Commissions (Artistry, Lore, Roguery) with Chronicle Motifs, a visible brief, the Ledger and a Roguery Tells sheet with Heat | proposed | designer | 2026-11-06 |
+| [D-0400](D-0400-batch-minor-image-generation-as-four-up-quadrant-sheets-icon.md) | Batch minor image generation as four-up quadrant sheets (icons, relic images) | accepted | designer | 2026-11-06 |
 <!-- index:end -->
