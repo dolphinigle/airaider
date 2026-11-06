@@ -14,6 +14,12 @@ sources: []               # archived ideas it brings back, e.g. [archive/v3/ECON
 
 Designer, verbatim (2026-11-06, recorded in D-0398): Doctor is a division; "i think we can add a third "crafting" one: performance (rename to artistry)/lore/(???) -- creating artwork, books ... alchemy is based on RECIPES ... but crafting is more freeform depending on what the client specifically wants for ... best is if we have a third system for this." Then: "Roguery is a very good idea: forgeries is excellent idea", and research first, reusing the earlier results. E-0091 (notes X forgery, Y story-driven artifacts, Z tag scoring) is that research. Nothing here is decided.
 
+### Designer's reply (verbatim, 2026-11-06)
+
+> roguery: counterfeits, false papers | chronicle is good idea from dwarf fortress / rimworld. for the mechanic, pls tell me what systems etc you found from research in an artifact
+
+**Settled:** Roguery's products are **counterfeits and false papers**. The **Chronicle** is a good idea (the designer links it to Dwarf Fortress and RimWorld) and stays as the Motif source (question 1). The mechanic questions stay open; the designer asked for the research systems in an artifact first.
+
 ## What the research found
 
 - **No game scores a made work against a client's open brief and the player's own history.** The parts exist separately (Warband poem tastes, CK3 poem themes and Legends, Sims mood paintings, Calico and Canvas scoring, Cultist Simulator aspects), so the combination is new: untested, not contradicted (Y, Z).

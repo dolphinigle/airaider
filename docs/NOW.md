@@ -8,6 +8,8 @@
 
 ## COMPACTION CHECKPOINT (2026-11-06): resume here
 
+**Commissions family (2026-11-06):** D-0399 proposed (E-0091 done). Settled by the designer: Chronicle as Motif source; Roguery = counterfeits and false papers; Doctor is its own workshop (not Infirmary). Artifact with the research systems: https://claude.ai/artifact/3FNibtgB8aoHgpxjJFqaTZ . Next: rule D-0399 questions 2-7 one by one, then rewrite D-0398 sections 1, 4, 7.
+
 **What this session did:** reviewed Codex's request/prisoner/training design with the designer, set the build order, and then spent most of the time on the **crafting money path** (research E-0086 to E-0090, decisions D-0390 to D-0398, three artifacts). No game code was written. All work is committed except the pending items below.
 
 **Accepted by the designer (law):** D-0390 (XP bar holds one level of overflow; thin request slice first), D-0392 (quests are the starting path; crafting has several divisions; relic showcase postponed), D-0397 (feedback: PoE rerolls liked, Potion Craft rejected, Potionomics ratios for Alchemy, fusion worth studying, Stardew = request framework, **Song of Syx balance principles are the key guiding principle**, quest-chase system needs research, about 4 quests offered).
