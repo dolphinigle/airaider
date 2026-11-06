@@ -24,6 +24,8 @@ The playtest problem is little gameplay between weeks. Today (design/loop.md, ba
 
 Findings cross-check: **E-0027** (quest-only gold with nothing to buy piles up), **E-0028** (bulk buying kept gold useful; captive labour can idle mercs), **E-0013 C2 / E-0014** (a premium shop nobody needs and higher prices do not make a sink), **E-0044** (an always-open Market makes gold the one currency that buys everything). So new income needs matching wanted spending, and no path may loop gold through buy-and-sell.
 
+> **Update (D-0392):** the paths are settled; quests are the starting path and the others branch from it. Forging is being redefined as multi-division crafting (E-0087) and the Showcase is postponed. The Smithing and Showcase sections below are early drafts superseded by that research.
+
 ## Proposal
 
 **A way to earn is a standing "living" the base opens with a building and the people it needs.** All of them are assignments on the one weekly board (D-0369): each person does one thing a week, home job, quest, contract, craft or training. Paths differ in who they use, how reliable they are, what they pay besides gold, and what scales them.

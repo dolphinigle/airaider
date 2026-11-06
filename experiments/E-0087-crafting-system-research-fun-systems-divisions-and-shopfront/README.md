@@ -1,0 +1,31 @@
+---
+id: E-0087
+title: Crafting system research: fun systems, divisions and shopfront versus requests
+date: 2026-11-06
+status: running           # planned | running | done | abandoned
+type: research            # sim | playtest | lab | judge | research
+question: What fun, replayable crafting system with several divisions (smithing, cooking, tailoring, alchemy and so on) fits a 15-minute weekly turn loop, and should it have a shopfront or be requests only?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-0392]             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (D-0392) wants the forging path widened into crafting with several divisions, each with its own kind of material, and asks first for a fun core system, then whether a shopfront or request-only selling suits it. This is the critical next step. We ask: which crafting mechanics in games make players want to craft again, how do games differentiate divisions beyond renaming, and when does a player shop beat commissions? A fun system plus a clear division scheme and a shopfront verdict would end the research; if nothing fits a weekly turn loop we revert to the current one-roll forge.
+
+## Setup
+
+Four research agents (Opus), two at a time, each writing a notes file in `notes/`; Claude reads the notes and the repo's current design, then writes the synthesis and a proposed decision. No game code, no model calls beyond web search, no simulations.
+- **A:** crafting systems with material properties, combination and discovery (what makes them fun).
+- **B:** crafting divisions/professions across games (how they differ in mechanics, not names).
+- **C:** shopfront versus commissions: shop sims and commission systems; fit to a weekly turn loop.
+- **D:** weekly/turn-based and management-sim crafting specifically: cadence, queues, decisions per turn, and the failure modes (chore, solved recipes, spreadsheets).
+
+## Result
+
+(pending)
+
+## Verdict
+
+(pending)
