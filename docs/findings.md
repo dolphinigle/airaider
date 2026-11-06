@@ -118,6 +118,7 @@ Rules:
 - **RimWorld money mostly comes from making goods whose quality and category multiply value; trading is deliberately a loss (buy 140%, sell 60%) and demand is finite.** Our paths should pay for making and finding things, not arbitrage. (E-0086)
 - **Crafting is fun when materials differ along a printed axis, the crafter's skill sets the ceiling, odds are shown before the roll and one bounded gamble sits on a certain base; execution minigames and uniform reroll buttons wear out.** Gold needs repeatable sinks that buy what nothing else sells (RimWorld trader windows), not higher prices. (E-0087)
 - **Most games craft by recipe plus a button (about 60-75%); the loved crafting acts are short turn-based decision puzzles with visible state, skill that adds options, and a one-click repeat after mastery.** Timing minigames wear out. Apply to airaider as one decision act per division. (E-0088)
+- **Crafting is shallow as a button but deep as a loop: depth lives in typed, sourced inputs, demand that pushes back (named orders, saturation, deadlines) and a ladder; a material with no kind, no demand side and no ladder feels thin even with a good craft act.** Every order must keep one concrete fill path (WoW crafting orders failed without it). (E-0089)
 
 ## Doesn't work
 

@@ -401,4 +401,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0392](D-0392-start-on-quests-and-branch-to-other-paths-define-crafting-as.md) | Start on quests and branch to other paths, define crafting as several divisions first, postpone the relic showcase | accepted | designer | 2026-11-06 |
 | [D-0393](D-0393-craft-at-a-workbench-where-the-crafter-sets-the-ceiling-with.md) | Craft at a workbench where the crafter sets the ceiling, with a trader calendar and crafting costs as the repeatable gold sink | proposed | designer | 2026-11-06 |
 | [D-0394](D-0394-craft-each-division-by-a-short-decision-act-with-a-one-click.md) | Craft each division by a short decision act with a one-click repeat, not a recipe button | proposed | designer | 2026-11-06 |
+| [D-0395](D-0395-make-crafting-a-money-loop-of-typed-materials-patron-orders-.md) | Make crafting a money loop of typed materials, patron orders and a ladder, with the craft act as one part | proposed | designer | 2026-11-06 |
 <!-- index:end -->
