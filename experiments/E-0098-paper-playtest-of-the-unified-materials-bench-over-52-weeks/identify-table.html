@@ -1,0 +1,143 @@
+<title>Identify Table</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: batch controls, this week's orders as context, then one wide table grouped by element, with a sticky footer that counts picks and clicks. */
+:root{
+  --bg:#EEF1F4; --panel:#FFFFFF; --ink:#14202B; --muted:#52606D; --line:#D3DAE1; --accent:#0B7285; --accent-bg:#D9F0F4;
+  --good:#2F7D4F; --good-bg:#DDF1E4; --warn:#B4620A; --warn-bg:#FBEBD6;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F161D; --panel:#17212B; --ink:#E6EDF3; --muted:#9AAAB8; --line:#2B3946; --accent:#5CC3D6; --accent-bg:#12343B;
+  --good:#6CCB92; --good-bg:#17372A; --warn:#F0A55A; --warn-bg:#3A2A17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F161D; --panel:#17212B; --ink:#E6EDF3; --muted:#9AAAB8; --line:#2B3946; --accent:#5CC3D6; --accent-bg:#12343B;
+  --good:#6CCB92; --good-bg:#17372A; --warn:#F0A55A; --warn-bg:#3A2A17; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.4;margin:0;
+  padding-block:16px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-family:var(--display);font-size:clamp(24px,4vw,32px);margin:0 0 4px;line-height:1.1}
+.sub{color:var(--muted);margin:0 0 12px;max-width:78ch;font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px;font-size:13px}
+.ctl label{display:flex;gap:6px;align-items:center;color:var(--muted)}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:7px;padding:5px 11px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--ink)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+button.go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:500}
+button.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
+select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:7px;padding:4px 6px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;border-right:1px solid var(--line);border-radius:0}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.orders{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media (max-width:700px){.orders{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.o{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-family:var(--mono);font-size:12px}
+.o b{display:block;font-size:13px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr.g td{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--bg);padding-block:4px}
+td.m{font-family:var(--mono);white-space:nowrap}
+td.m .st{color:var(--warn)}
+.opt{display:inline-flex;gap:5px;align-items:center;font-family:var(--mono);font-size:12px;padding:4px 8px;margin-right:4px;border-radius:6px}
+.opt .l{font-weight:600;color:var(--muted)}
+.opt.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.opt.on .l{color:#fff}
+.opt.sug{background:var(--accent-bg);border-color:var(--accent);color:var(--ink)}
+.dot{display:inline-block;font-size:10px;background:var(--warn-bg);color:var(--warn);border-radius:4px;padding:0 4px}
+.on .dot{background:#fff3;color:#fff}
+.none{color:var(--muted);font-family:var(--mono);font-size:12px}
+.trait{font-family:var(--mono);font-size:12px;color:var(--warn)}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-family:var(--mono);font-size:13px}
+.foot .sp{flex:1}
+.foot b{font-size:15px}
+.done{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.rate{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.hint{font-size:12.5px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <h1>Identify table</h1>
+  <p class="sub">A batch of unidentified Materials. Element, amount and star are visible; each hidden quality slot offers two dealt options, A or B. The trait is rolled and shown. Pick for every slot, then Identify all. Try the three ways to start and the batch sizes, then rate how it felt.</p>
+
+  <div class="ctl">
+    <label>Batch <select id="size"><option value="6">6 Materials</option><option value="12" selected>12 Materials</option><option value="24">24 Materials</option></select></label>
+    <label>Group <select id="grp"><option>Pieces</option><option>Goods</option><option>Inspirations</option></select></label>
+    <span class="seg" id="mode"><button data-mode="blank" aria-pressed="true">Start blank</button><button data-mode="pre" aria-pressed="false">Start pre-picked</button></span>
+    <button id="newb">New batch</button>
+  </div>
+  <div class="orders" id="orders"></div>
+  <div id="doneBox"></div>
+  <div class="tw"><table id="tbl"></table></div>
+  <p class="hint" style="margin-top:8px">A small tag on an option, like O1, means open order 1 asks for that quality. "Pre-picked" lets the engine choose the option that helps your open orders; you only change what you disagree with.</p>
+</div>
+
+<div class="foot" id="foot"></div>
+
+<script>
+const GROUPS={
+  Pieces:{el:['Metal','Hide','Cloth','Wood','Bone'],traits:['Brittle','Sacred','Cursed']},
+  Goods:{el:['Fire','Water','Earth','Air','Spirit'],traits:['Toxic','Rotten','Sacred']},
+  Inspirations:{el:['Glory','Grief','Dread','Piety','Wit'],traits:['Forbidden','Faded','Sacred']}
+};
+const QUALS=['Wolfkin','Elven','Gothic','Tribal','+Spear','+Sword','+Doctor','Fire-touched','Holy-touched','Frost-touched'];
+const STARW=[15,30,30,18,7];
+let seedv=7;
+function rnd(){seedv=(seedv*1664525+1013904223)>>>0;return seedv/4294967296;}
+function pickW(w){let r=rnd()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){r-=w[i];if(r<0)return i;}return w.length-1;}
+let B; // current batch
+const ratings={blank:{Fun:0,Fine:0,Chore:0},pre:{Fun:0,Fine:0,Chore:0}};
+function genBatch(n,group){
+  seedv=(Date.now()&0xffffff)+3;const G=GROUPS[group];
+  const asks=[];while(asks.length<4){const q=QUALS[Math.floor(rnd()*QUALS.length)];if(!asks.includes(q))asks.push(q);}
+  const orders=asks.map((q,i)=>({i:i+1,q,t:[G.el[Math.floor(rnd()*G.el.length)],G.el[Math.floor(rnd()*G.el.length)]]}));
+  const rows=Array.from({length:n},(_,id)=>{
+    const ns=pickW([20,35,30,15]);const slots=[];
+    for(let k=0;k<ns;k++){const a=QUALS[Math.floor(rnd()*QUALS.length)];let b;do{b=QUALS[Math.floor(rnd()*QUALS.length)];}while(b===a);
+      slots.push({opts:[{n:a,st:1+pickW([50,35,15])},{n:b,st:1+pickW([50,35,15])}],pick:null,sug:false});}
+    return {id,e:Math.floor(rnd()*G.el.length),a:1+Math.floor(rnd()*3),s:1+pickW(STARW),slots,trait:rnd()<0.3?G.traits[Math.floor(rnd()*G.traits.length)]:null};});
+  return {group,G,orders,asks,rows,clicks:0,done:false,mode:B?B.mode:'blank'};}
+function suggest(slot,asks){const sc=o=>(asks.includes(o.n)?10:0)+o.st;return sc(slot.opts[0])>=sc(slot.opts[1])?0:1;}
+function applyMode(){B.clicks=0;B.done=false;B.rows.forEach(r=>r.slots.forEach(s=>{s.pick=null;s.sug=false;if(B.mode==='pre'){s.pick=suggest(s,B.asks);s.sug=true;}}));}
+function totalSlots(){return B.rows.reduce((a,r)=>a+r.slots.length,0);}
+function unpicked(){return B.rows.reduce((a,r)=>a+r.slots.filter(s=>s.pick===null).length,0);}
+function render(){
+  document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===B.mode)));
+  document.getElementById('orders').innerHTML=B.orders.map(o=>'<div class="o"><b>Order '+o.i+'</b>'+o.t[0]+' + '+o.t[1]+'<br>bonus: '+o.q+'</div>').join('');
+  const G=B.G;const ts=totalSlots(),left=unpicked();
+  let h='<thead><tr><th>Material</th><th>Slot 1</th><th>Slot 2</th><th>Slot 3</th><th>Trait</th></tr></thead><tbody>';
+  for(let e=0;e<G.el.length;e++){
+    const rows=B.rows.filter(r=>r.e===e).sort((x,y)=>y.a-x.a||y.s-x.s);if(!rows.length)continue;
+    h+='<tr class="g"><td colspan="5">'+G.el[e]+' · '+rows.length+'</td></tr>';
+    rows.forEach(r=>{
+      h+='<tr><td class="m">'+G.el[r.e]+' '+r.a+'  <span class="st">★'+r.s+'</span></td>';
+      for(let k=0;k<3;k++){
+        const s=r.slots[k];
+        if(!s){h+='<td class="none">'+(k===0&&!r.slots.length?'no hidden slots':'')+'</td>';continue;}
+        h+='<td>'+s.opts.map((o,j)=>{const ords=B.orders.filter(x=>x.q===o.n).map(x=>'O'+x.i).join(' ');const on=s.pick===j;
+          return '<button class="opt'+(on?(s.sug?' sug':' on'):'')+'" data-r="'+r.id+'" data-s="'+k+'" data-o="'+j+'"><span class="l">'+'AB'[j]+'</span>'+o.n+' ★'+o.st+(ords?' <span class="dot">'+ords+'</span>':'')+'</button>';}).join('')+'</td>';}
+      h+='<td class="trait">'+(r.trait||'')+'</td></tr>';});}
+  h+='</tbody>';document.getElementById('tbl').innerHTML=h;
+  const secs=Math.round(B.clicks*1.5);const allSecs=Math.round(ts*1.5);
+  document.getElementById('foot').innerHTML='<span>Picks <b>'+(ts-left)+'</b>/'+ts+'</span><span>Your clicks <b>'+B.clicks+'</b> (≈'+secs+' s)</span><span class="hint">Picking all yourself: '+ts+' picks ≈ '+allSecs+' s</span><span class="sp"></span><button id="auto">Auto-pick for my orders</button><button id="allA">All A</button><button class="go" id="ident" '+(left||B.done?'disabled':'')+'>Identify all</button>';
+  document.getElementById('doneBox').innerHTML=B.done?'<div class="done"><b>Identified '+B.rows.length+' Materials.</b> '+B.clicks+' clicks of your own, about '+Math.round(B.clicks*1.5)+' s, for '+ts+' choices ('+ (ts?Math.round(100*(ts-B.clicks)/ts):0)+'% handled by defaults).<div class="rate"><button class="pri" data-rate="Fun">Fun</button><button data-rate="Fine">Fine</button><button data-rate="Chore">Chore</button><button id="nextb">Next batch</button></div><p class="hint" style="margin:8px 0 0">Ratings so far — blank: Fun '+ratings.blank.Fun+' · Fine '+ratings.blank.Fine+' · Chore '+ratings.blank.Chore+' | pre-picked: Fun '+ratings.pre.Fun+' · Fine '+ratings.pre.Fine+' · Chore '+ratings.pre.Chore+'</p></div>':'';}
+document.addEventListener('click',ev=>{
+  const t=ev.target.closest('button');if(!t)return;
+  if(t.dataset.mode){B.mode=t.dataset.mode;applyMode();render();return;}
+  if(t.dataset.o!==undefined){if(B.done)return;const s=B.rows[+t.dataset.r].slots[+t.dataset.s];const j=+t.dataset.o;if(s.pick===j&&!s.sug)return;s.pick=j;s.sug=false;B.clicks++;render();return;}
+  if(t.id==='auto'){if(B.done)return;B.rows.forEach(r=>r.slots.forEach(s=>{if(s.pick===null||s.sug){s.pick=suggest(s,B.asks);s.sug=true;}}));B.clicks++;render();return;}
+  if(t.id==='allA'){if(B.done)return;B.rows.forEach(r=>r.slots.forEach(s=>{if(s.pick===null){s.pick=0;s.sug=true;}}));B.clicks++;render();return;}
+  if(t.id==='ident'){B.done=true;render();return;}
+  if(t.dataset.rate){ratings[B.mode][t.dataset.rate]++;newBatch();return;}
+  if(t.id==='nextb'||t.id==='newb'){newBatch();return;}
+});
+function newBatch(){const mode=B?B.mode:'blank';B=genBatch(+document.getElementById('size').value,document.getElementById('grp').value);B.mode=mode;applyMode();render();}
+document.getElementById('size').addEventListener('change',newBatch);
+document.getElementById('grp').addEventListener('change',newBatch);
+newBatch();
+</script>
