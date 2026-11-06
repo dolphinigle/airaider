@@ -34,6 +34,8 @@ Sketch-only recall by theme (of 9): Water 7, Sky 7, Holy 5, Earth 5, Ruin 5, Glo
 
 Caveats: n = 12 per cell; one prompt, low effort; the reader saw the 12-theme list; one reader per item; no prompt iteration.
 
+Follow-up sample (`sample.mjs`): Luna wrote client notes and a result line for Fire + Water with the theme words forbidden; the designer then asked for as little text as possible, so the pictures carry the puzzle and the engine stamps them.
+
 ## Verdict
 
 The picture cannot be left to Luna freehand: at Sketch and Vague difficulty it is near chance without the note. The riddle text works, and it should do the hiding at hard tiers. Proposal for D-0399: the engine stamps the scene from a fixed glyph library (deterministic, free, the same on reload, decodable by design), degrading it with difficulty; Luna writes the client's voice and riddle, with a leak check so the note never names the answer at the harder tiers. Lore's text twin works as is.
