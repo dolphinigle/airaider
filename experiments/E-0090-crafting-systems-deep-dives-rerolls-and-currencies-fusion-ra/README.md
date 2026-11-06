@@ -2,11 +2,11 @@
 id: E-0090
 title: Crafting systems deep dives: rerolls and currencies, fusion, ratio puzzles, order sentiment, quest targeting
 date: 2026-11-06
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How do rerolls and currency crafting, fusion, ratio puzzles, crafting-order sentiment and quest targeting work in the best games, and what should airaider adopt?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-0397]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: PoE rerolls work through a bounded item frame, one-verb tools and no-destruction safety nets; fusion needs player-chosen inheritance and no hidden odds; Alchemy fits a ratio bench and can mint the reroll reagents; WoW orders are disliked in practice and Stardew/FFXIV boards are the model; a four-card quest board with learnable Kind tables and postings; proposed in D-0398
+decisions: [D-0397, D-0398]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -20,8 +20,14 @@ Research agents (Opus), notes in `notes/`, run in waves because the shared searc
 
 ## Result
 
-(pending)
+Notes R, F, P, W, Q in `notes/`; synthesis in [D-0398](../../docs/decisions/D-0398-give-each-crafting-division-its-own-thing-reroll-edits-and-f.md).
+
+- **R:** PoE's rerolls are decisions because the item frame is bounded (slots, groups, tiers, weights); each currency has one verb; a deterministic bench finishes below the best rolls; currency is also money so every craft is a sink; the best systems never leave an item worse. Proposed seven Edits.
+- **F:** Recombinators went from random to bench-and-dust to a "Predictable" mode; players hated hidden odds and losing both items; Persona moved to player-chosen inheritance. Three fusion designs: Fold, Material Ladder, Unpick and Restitch.
+- **P:** Potionomics' ratio shapes, caps and stability bands, translated into a four-humour Alchemy ratio bench; each division gets its own thing (Cooking Mess Table, Tailoring Livery, Crafting Furnish the Room).
+- **W:** WoW crafting orders liked in theory, disliked in practice; FFXIV Custom Deliveries best liked; ten rules for the board.
+- **Q:** hunting a specific reward is enjoyable with learnable place tables, exact previews and a floor for bad luck; four cards with a posted or wildcard slot.
 
 ## Verdict
 
-(pending)
+D-0398 proposes the combined design. Untested; several sources blocked and marked as memory.

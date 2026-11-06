@@ -119,6 +119,7 @@ Rules:
 - **Crafting is fun when materials differ along a printed axis, the crafter's skill sets the ceiling, odds are shown before the roll and one bounded gamble sits on a certain base; execution minigames and uniform reroll buttons wear out.** Gold needs repeatable sinks that buy what nothing else sells (RimWorld trader windows), not higher prices. (E-0087)
 - **Most games craft by recipe plus a button (about 60-75%); the loved crafting acts are short turn-based decision puzzles with visible state, skill that adds options, and a one-click repeat after mastery.** Timing minigames wear out. Apply to airaider as one decision act per division. (E-0088)
 - **Crafting is shallow as a button but deep as a loop: depth lives in typed, sourced inputs, demand that pushes back (named orders, saturation, deadlines) and a ladder; a material with no kind, no demand side and no ladder feels thin even with a good craft act.** Every order must keep one concrete fill path (WoW crafting orders failed without it). (E-0089)
+- **Rerolls are fun when the item frame is bounded (typed slots, groups, tiers), each tool has one verb, odds are shown, a deterministic bench finishes below the best rolls, and nothing is ever destroyed; currency doubles as the sink.** Crafting orders (WoW) are disliked when unfillable, below cost or gating progression; Stardew and FFXIV boards are liked when skippable, capped and always fillable. Hunting a specific reward needs a learnable place table, an exact preview and a floor for bad luck. (E-0090)
 
 ## Doesn't work
 

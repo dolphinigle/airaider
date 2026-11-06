@@ -404,4 +404,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0395](D-0395-make-crafting-a-money-loop-of-typed-materials-patron-orders-.md) | Make crafting a money loop of typed materials, patron orders and a ladder, with the craft act as one part | proposed | designer | 2026-11-06 |
 | [D-0396](D-0396-unify-relics-and-gear-as-typed-pieces-made-from-kind-tagged-.md) | Unify relics and gear as typed Pieces made from Kind-tagged Materials | proposed | designer | 2026-11-06 |
 | [D-0397](D-0397-record-designer-feedback-on-crafting-references-poe-rerolls-.md) | Record designer feedback on crafting references: PoE rerolls, fusion, Potionomics ratios, Stardew requests, Song of Syx as the guiding principle | accepted | designer | 2026-11-06 |
+| [D-0398](D-0398-give-each-crafting-division-its-own-thing-reroll-edits-and-f.md) | Give each crafting division its own thing: reroll Edits and fusion for Pieces, ratio bench for Alchemy, and a four-card quest board | proposed | designer | 2026-11-06 |
 <!-- index:end -->

@@ -1,0 +1,118 @@
+---
+id: D-0398
+title: Give each crafting division its own thing: reroll Edits and fusion for Pieces, ratio bench for Alchemy, and a four-card quest board
+status: proposed
+date: 2026-11-06
+decided-by: designer
+supersedes: []
+superseded-by:
+evidence: [E-0089, E-0090]
+sources: []
+---
+
+## Context
+
+D-0397 recorded the designer's highlights: Path of Exile's reroll system is "very good"; Potion Craft "doesnt fit"; fusion (PoE Recombinator, Persona) is worth studying; Potionomics is "excellent" and Alchemy should play with ratios; "it would be best if each crafting has their own 'thing'"; WoW crafting orders needed checking; Stardew is "basically our framework for requests"; Song of Syx balance principles are "the key guiding principle"; quest targeting "has to be a proper system" with a Darkest Dungeon style of random weekly quests and maybe 4 offered. E-0090 ran five deep dives (notes R rerolls and currencies, F fusion, P Potionomics and division things, W order sentiment, Q quest targeting). This proposal combines them with D-0393 (divisions, sinks), D-0395 (Kind tags, order book, ladder) and D-0396 (Materials and Pieces). It withdraws D-0394's map act. Nothing is built or balanced.
+
+## What the research found
+
+- **PoE's rerolls work because the item frame is bounded** (1+1 or 3+3 prefix and suffix slots, groups, tiers, weights), **each currency has one verb and a clear outcome space,** the loops climb from cheap and wide to expensive and narrow, a deterministic bench finishes below the best random rolls, and currency is also the money so every craft is a sink. Harvest's overly deterministic crafting was cut back so items stay "hard to perfect" (R). **Best systems never leave an item worse** (keep the old roll, or failure leaves it unchanged); destroy-on-fail is the pattern players avoid (R; our E-0014).
+- **Fusion:** PoE's Recombinator went through random, bench-and-dust and "Predictable" versions, and players hated hidden odds and losing both items. Persona moved from random to player-chosen skill inheritance, and SMT V's Essences carry skills without destroying the demon. Across games: duplicates merge upward (ideally in batch), junk becomes currency, and rising costs cap endless refinement (F).
+- **Potionomics:** recipes are pairs and triples of five magimins in a few ratio shapes; the cauldron caps ingredient count and total magimins; stability bands (Perfect about 1% error); orders in the form of fixed potions with a minimum tier and a deadline; critics call the repeated re-solving "exhausting"; the character's skill does not matter (P).
+- **WoW's crafting orders are liked in theory and disliked in practice:** "ghost towns" on the public board, orders for recipes the crafter cannot make, rewards below the material cost, and progression gated on the board; Blizzard's fixes were number tweaks. FFXIV's Custom Deliveries are the best liked: always fillable, capped at 12 a week, named clients. Stardew's boards are mildly liked as skippable bonuses (W).
+- **Hunting a specific reward is enjoyable when three layers stack:** a place table the player learns, an exact preview before committing, and a floor for bad luck (Darkest Dungeon's heirloom exchange, Monster Hunter's melder). Choice-set size studies do not show harm from more options on average but do when the options are complex and the player is unsure what they want, so 4 is near the ceiling for our dense cards (Q).
+
+## Proposal
+
+### 1. Every division has its own thing (answers D-0397 items 3 and 5)
+
+| Division | Output | Its own thing (the signature act) | Source games | The repeatable sink |
+|---|---|---|---|---|
+| **Smithing** | Pieces (weapons, armor, tools, restraints) | **The Edits and Fold:** PoE-style tools on a Piece (section 2) and **fusion** of donor Pieces (section 3) | Path of Exile, Persona/SMT | Edit fees plus reagents; donors |
+| **Alchemy** | goods (tonics, medicine) **and the reagents the Edits use** | **The ratio bench** (section 4): a Potionomics-style puzzle; Alchemy is also the **mint** of the Edit reagents | Potionomics, PoE orbs | rare reagents, vessel upgrades; its reagents are the Edit currency |
+| **Cooking** | goods (dishes) | **The Mess Table:** a weekly menu that has to cover the squad's loved and disliked flavours, loses value if repeated, and has named pairings to discover; dishes fed to crafters give a bench bonus | Dwarf Fortress, Stardew, Spiritfarer, Dave the Diver | exotic flavours bought weekly, banquets for patrons |
+| **Tailoring** | Pieces (clothes, tapestry, baubles) | **The Livery:** dye each piece for company colours (a squad set bonus), the town's trend (Prestige) or the wearer's taste (Morale); **Recast** (unpick and resew one quality) | Bannerlord banners, Diablo and Monster Hunter sets, FFXIV dyes | dyes, trend re-dyes, livery changes, wear |
+| **Crafting (carpentry)** | Pieces (furniture, tools, decor) | **Furnish the Room:** fill a room's sheet (Comfort, Beauty, Order, Space), the room's rank is the average weighted by its weakest axis, pairs and sets on top; **Add with pick-one-of-three** | RimWorld, Valheim, Two Point, Dwarf Fortress | room refurnishing, rare woods and carving, wear |
+
+Every Piece division uses the same bounded **item frame** (section 2); each division adds its signature verb. No two divisions share an act. The Potion Craft map is dropped.
+
+### 2. The item frame and the Edits (PoE reroll system, D-0397 item 1)
+
+- **Typed slots:** a Piece has up to 4 quality slots in three families, **Skill** (merc-facing power), **Element** (at most one) and **Style** (at most one; the slotted, Prestige-facing power). **Craftsmanship (from the maker's skill) sets how many slots exist**, so a better crafter is a reason to recruit. The star band caps which quality stars can appear (the existing level-cap table). No two qualities of the same skill on one Piece.
+- **Seven Edits**, each one verb, each costing gold plus an Alchemy reagent and one **bench action** of the crafter's labour that week (a Smith 3 has about 3 a week):
+
+| Edit | Does | Safety |
+|---|---|---|
+| Reforge | rerolls every unlocked quality | cheap, wide |
+| Recast | rerolls one chosen quality; you see the new roll and **keep old or take new** | never worse |
+| Add | adds one random quality into an open slot (pay more to see 3 and pick one) | the only real gamble, recoverable by Strip |
+| Strip | removes a quality (random, or chosen for 3×) | cleanup |
+| Hone | raises one quality by half a star; failure leaves the Piece unchanged and adds **pity** (guaranteed on the Nth try) | no destruction |
+| Lock | seals one quality for the next Reforge or Strip (one Lock per Piece) | protection |
+| Inscribe | writes one **known** quality into an open slot, capped below the best random roll, one per Piece | deterministic floor |
+
+- **The sink is volume, not a price ladder:** prices are flat per tier (`P(level) × 1.3^(star−1)`), so a richer company chases higher stars and more Pieces. Labour (bench actions) caps the volume and ties the sink to crafters. **No destruction, ever**; odds shown before every action; one **Pattern** per Piece per week snapshots it before a risky Add.
+- **Targets give rerolls a point:** a merc's kit, an order naming exact qualities, a room's wanted quality.
+
+### 3. Fusion (D-0397 item 4)
+
+Three designs from F, all with one fee rule, `base × star × (1 + times already worked)²`:
+
+1. **Fold (Smithing):** a donor Piece of the same Type gives qualities to the target, up to a cap set by the smith's skill; the target is never consumed; an optional gamble risks only the donor. This is the earlier "fusion bench".
+2. **Material Ladder (every division):** three Materials of the same Kind and star become one of the next star, keeping one chosen mod; it can run in batch and gives duplicate loot a use.
+3. **Unpick and Restitch (Tailoring):** break a Piece down to save one quality on a capped shelf, then stitch it into another Piece; this keeps each Piece unique (Persona's re-summon catalogue would not).
+
+Recommend skipping Persona-style hidden pair charts for Pieces. Bound Pieces never sell, so Fold and Unpick are their only exit.
+
+### 4. Alchemy: the ratio bench (D-0397 item 3)
+
+Four humours (Sanguine, Choler, Phlegm, Melancholy), each reagent with integer humour points and at most one note (Bitter/Sweet, Volatile/Settled, Foul/Clean; opposites cancel). A recipe is a **target ratio** over two or three humours (1:1, 2:1:1, 3:4:3). Stability bands: Perfect ≤ 2%, Very Stable ≤ 5%, Stable ≤ 10%, Unstable ≤ 20%, otherwise sludge. Grade comes from total potency, shifted by stability. **The crafter matters:** skill sets vessel slots and the potency cap (Potionomics' cauldron moved onto the merc), talents add options (Assayer reveals, Steady Hand narrows). Orders add a note rule ("not Bitter"), so each week's problem differs; a one-click repeat runs the solver on current stock, capped at the best grade already proven. Worked text example: see `experiments/E-0090-*/notes/P-potionomics-and-division-things.md` section 2.3. Alchemy also brews the **reagents the Edits use** (for example Solvent for Strip, Quicksilver for Reforge, Fixative for Lock, Aqua Fortis for Hone), so it is the mint of the sink, with a buyer that never fills up.
+
+### 5. The request board (Stardew framework, with W's rules)
+
+The board follows Stardew's Help Wanted and Special Orders shape, FFXIV's capped, always-fillable clients, and WoW's lessons in reverse:
+1. Every order can be filled this week (the fill-path check of D-0395).
+2. The reward visibly beats the input cost.
+3. **Orders are a bonus, not a gate on progression.**
+4. Each order has a named client with an ongoing relationship (standing).
+5. The full reward is shown on the card.
+6. A few orders per division, refreshed once a week; about 3 per division, and **the player is expected to pick 4–6, not all 15**.
+7. Skipping is free; picking is the choice.
+8. Deadlines match production time.
+9. Quality changes the pay, not whether the order can be filled.
+10. The client supplies scarce Materials where an order asks for one, and filling is one action.
+Variety must come from the Kinds, qualities and client arcs; a checklist of identical orders is the failure mode.
+
+### 6. The quest board: four cards and a proper chase system (D-0397 item 5)
+
+- **Four cards per week:** easy, medium, hard, and a **fourth slot that is "posted" when the player has an order or targeting active and "wildcard" otherwise** (difficulty rolled, family rolled with a 50% tilt toward the posted Kind's family). It never shares a family with all three others. War Room output still raises quality, not count. (Q recommends this layout; the alternatives were four equal random cards, or three plus a posting that replaces one.)
+- **Learnable tables:** each quest family leans toward certain Kinds and shows it, so the player learns where hide, herb or bone comes from (Darkest Dungeon regions, Monster Hunter parts). The card shows each drop's **Kind and quality floor** and marks drops that match an open order.
+- **A floor for bad luck:** a quality floor that rises after misses. **A posting:** an order can pay a fee to post its own quest in the fourth slot. Only Kind and quality can be steered, never family, difficulty or mods, so the chase stays a squad decision.
+- **Open:** a paid reroll or scout of the current board conflicts with D-0389 section 7 ("no current-board reroll") and is a designer call.
+
+### 7. Build order
+
+1. **Slice 1:** the item frame and the Edits for Smithing (reagents bought at the Market or trader for now), Fold, the Smithing board and the trader calendar.
+2. **Slice 2:** Alchemy's ratio bench as the reagent mint; the four-card quest board with learnable tables.
+3. **Slice 3:** Cooking's Mess Table, Tailoring's Livery, Crafting's Furnish the Room; postings.
+Quests stay the starting path (D-0392); the crafting-time decision stays postponed.
+
+## Risks
+
+- **Too much machinery.** Seven Edits, three fusions, five divisions and a four-card board is a lot; the build order slices it, and the Edits can start with three tools.
+- **Bench actions and sinks:** make sure labour caps do not feel like a tax and that Alchemy reagents are not a chore to restock.
+- **Spreadsheet solutions** for ratios and Edits; keep inputs dealt and orders varied.
+- **A checklist board** (15 orders) and a **solved quest menu** (always the posted card); see W and Q.
+
+## Questions for the designer
+
+1. **Typed slots** (Skill, Element, Style) with Craftsmanship setting the slot count: agreed? Recommendation: yes.
+2. **Flat prices per tier with labour-capped bench actions** as the PoE-style sink, no rising per-item cost: agreed? Recommendation: yes.
+3. **Alchemy as the mint of the Edit reagents** alongside its ratio bench: agreed? Recommendation: yes.
+4. **The signature things** for Cooking (Mess Table), Tailoring (Livery) and Crafting (Furnish the Room): agreed, or do you want to see the alternates? Recommendation: yes, play them in the order of the build.
+5. **Four quest cards with a "posted or wildcard" fourth slot**, and orders allowed to post quests? Recommendation: yes.
+6. **A paid reroll of the current quest board**: allowed (reversing D-0389) or not? Recommendation: not; a posting and the learnable tables already give the chase.
+
+## Consequences
+
+If accepted: D-0394 is superseded for the acts (its Repeat best rule stays); D-0393's reroll-ladder drop is reversed in favour of the Edits; D-0395's order book gets W's rules; design/quests.md (board, tickets, forging), mercs.md (Pieces, slots) and requests.md change; D-0389 section 7 (War Room leanings) is replaced by Q's learnable tables and postings. No code until accepted.
