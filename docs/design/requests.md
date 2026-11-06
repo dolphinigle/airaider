@@ -1,6 +1,6 @@
 # Contracts and Prisoner Orders
 
-**Authoritative consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** It contains the agreed design, latest exact quote, worked EXP-cap example, status and remaining details. **Not implemented.** Older proposals are history, not competing instructions.
+**Build order per [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md): thin slice first (goods orders, fixed-pay merc/thrall hire, fixed-price relic buyers); prisoner orders, training, competitions, variable prices, commissions and leanings follow. Several chosen ways to earn gold (this board is one of them) are proposed in D-0391. Consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** It contains the agreed design, status and remaining details (its EXP-cap example is void, see D-0390). **Not implemented.** Older proposals are history, not competing instructions.
 
 ## Contracts
 

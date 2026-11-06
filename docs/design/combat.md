@@ -5,7 +5,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Pending effective-level HP refinement (D-0389)
 
-Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(real, supported cap), HP uses effective level and wages real level. Cap5 permits real6 then stops further character EXP; real earned levels are not erased by support loss. Skills are a separate BASE-level progression track. Current combat formulas below remain shipped baseline; new effective-HP/EXP rules are not yet implemented. Keep fewer readable normal-fight actions and longer bosses in the later fast balance pass.
+Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(real, supported cap), HP uses effective level and wages real level. Per D-0390, real level never exceeds what Morale/Terror supports when levelling, and the XP bar (character and each skill) holds at most one level of overflow, then stops; earned real levels are not erased by support loss (D-0390). Skills are a separate BASE-level progression track. Current combat formulas below remain shipped baseline; new effective-HP/EXP rules are not yet implemented. Keep fewer readable normal-fight actions and longer bosses in the later fast balance pass.
 
 ## The shape of combat
 

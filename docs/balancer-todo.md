@@ -84,7 +84,7 @@ Designer, verbatim:
 
 > real level should be capped by morale i think. otherwise wage can get out of control. also you can only "overgain xp" until the next level i think, e.g., say your morale/terror cap is 5. you can level up to 6 then stop getting more xp. this is to encourage getting more morale/terror instead of "grinding" down.
 
-At support cap5, can reach REAL6 then character EXP stops; effective level/HP stays5, wage uses6. No strict real≤5 interpretation and no arbitrary overbank toward7. Support drop retains earned real level/legitimate XP but blocks more XP when above allowed ceiling. Exact spending/gain implementation must honor the example; old excessive stored XP needs explicit backed-up migration, never live-save deletion during handover.
+**Corrected by D-0390** (designer: "xp bar can hold one overflow ... for both real level and skill level"): real level never exceeds support when levelling; the XP bar fills for the next level and stops. Support drop retains earned real level/XP; effective level/HP follow support, wage uses real level, no more XP until support catches up. Exact spending/gain implementation must honor the example; old excessive stored XP needs explicit backed-up migration, never live-save deletion during handover.
 
 Skill EXP/BASE level is independent of actor ceiling and post-modifier output. A character-EXP-paused worker can still legally improve a skill below its own support/talent limits. Preserve steep talent penalties even with strong coaches and2 students, so training does not replace RNG. Docile preparation cannot require Docile already. Tune main general coaching basis/optional Intimidation bonus without silently making all lessons require Intimidation.
 

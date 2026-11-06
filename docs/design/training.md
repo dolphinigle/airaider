@@ -1,12 +1,12 @@
 # Training and progression
 
-**Authoritative consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** Read it before implementing; older rolled-Docile/unit-level-removal drafts are superseded. **Not implemented.** This page is the short current spec; exact tuning/defaults are separated in the decision.
+**Amended by [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) (XP cap, build order); gold paths proposed in D-0391. Consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** Read it before implementing; older rolled-Docile/unit-level-removal drafts are superseded. **Not implemented.** This page is the short current spec; exact tuning/defaults are separated in the decision.
 
 ## Real level, EXP and effective HP
 
 Mercs/Thralls have real unit level and character EXP; Prisoners do not. Let C be Morale-supported merc level or Terror-supported thrall level. Effective unit level = min(real level, C); HP uses effective level, wages for wage-paying roles use REAL level.
 
-**At cap5, real level can reach6, then character EXP stops.** No EXP beyond the permitted one-level-above-support ceiling; discard new overflow at that ceiling rather than bank arbitrary future levels. Do not implement a strict real≤5 rule or continued progression to7. If support drops below an already earned real level, retain that level/legitimate EXP, suppress effective HP and stop further character EXP. Raising support can reopen progression. Wages stay at real level. Apply the same ceiling in manual level-up gain/spend checks; legacy excessive EXP migration must be explicit/backed up later.
+**Corrected by [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md):** real level never exceeds what support (Morale for mercs, Terror for thralls) allows when levelling, and the level-up click stays gated. The XP bar holds **at most one level of overflow**: it may fill for the next level and then stops; nothing banks beyond it. The same applies to every skill's level and XP. If support later falls, the earned real level and its XP stay, effective level (HP, usable skill) follows support, wages use real level, and no more XP accrues until support catches up. (D-0389's "cap 5 → real 6" example is void.) Existing saves with more banked XP need an explicit, backed-up migration.
 
 Normal base recovery uses final supported maxHP; support changes do not create repeated free healing or stale HP above max.
 

@@ -396,4 +396,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0387](D-0387-keep-real-level-exp-for-mercs-and-thralls-and-require-docile.md) | Keep real level EXP for mercs and thralls and require Docile for prisoner training | superseded → D-0389 | designer | 2026-11-06 |
 | [D-0388](D-0388-refine-support-limited-hp-levels-independent-skills-and-doci.md) | Refine support limited HP levels independent skills and Docile prisoner preparation | superseded → D-0389 | designer | 2026-11-06 |
 | [D-0389](D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) | Consolidate prisoner thrall training progression acquisition and request handover | accepted | designer | 2026-11-06 |
+| [D-0390](D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) | Cap the XP bank at one level of overflow, build a thin request slice first, and design several ways to earn gold | accepted | designer | 2026-11-06 |
+| [D-0391](D-0391-offer-several-chosen-ways-to-earn-gold-on-one-weekly-assignm.md) | Offer several chosen ways to earn gold on one weekly assignment board | proposed | designer | 2026-11-06 |
 <!-- index:end -->
