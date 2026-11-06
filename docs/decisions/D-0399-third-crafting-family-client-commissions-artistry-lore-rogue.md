@@ -20,6 +20,12 @@ Designer, verbatim (2026-11-06, recorded in D-0398): Doctor is a division; "i th
 
 **Settled:** Roguery's products are **counterfeits and false papers**. The **Chronicle** is a good idea (the designer links it to Dwarf Fortress and RimWorld) and stays as the Motif source (question 1). The mechanic questions stay open; the designer asked for the research systems in an artifact first.
 
+### Designer's guesswork idea (verbatim, 2026-11-06)
+
+> ooh wait, hmm im thinking with AI we can actually make real art yea (eg ascii art to save tokens). so can make this one ass "guesswork". For example, say painting. say the "answer" is like fire + nature + earth. The client can say give you a "sketch" with ascii art, e.g., mountain with earth with sun. Then you pick the inspiration material (thats the name for this) with the fire and nature element, and another with earth. the AI masks the client requests so it becomes a game of guessing through what the client actually want. harder means more vague. what do you think? can you give smaple?
+
+**Recorded as an idea, not a ruling.** It would replace the "visible asks" part of the brief (question 2) with a hidden answer shown through a sketch, and rename Motifs "inspiration material". Claude's assessment and sample are in the session reply; the proposal text above is unchanged until the designer rules.
+
 ## What the research found
 
 - **No game scores a made work against a client's open brief and the player's own history.** The parts exist separately (Warband poem tastes, CK3 poem themes and Legends, Sims mood paintings, Calico and Canvas scoring, Cultist Simulator aspects), so the combination is new: untested, not contradicted (Y, Z).
