@@ -402,4 +402,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0393](D-0393-craft-at-a-workbench-where-the-crafter-sets-the-ceiling-with.md) | Craft at a workbench where the crafter sets the ceiling, with a trader calendar and crafting costs as the repeatable gold sink | proposed | designer | 2026-11-06 |
 | [D-0394](D-0394-craft-each-division-by-a-short-decision-act-with-a-one-click.md) | Craft each division by a short decision act with a one-click repeat, not a recipe button | proposed | designer | 2026-11-06 |
 | [D-0395](D-0395-make-crafting-a-money-loop-of-typed-materials-patron-orders-.md) | Make crafting a money loop of typed materials, patron orders and a ladder, with the craft act as one part | proposed | designer | 2026-11-06 |
+| [D-0396](D-0396-unify-relics-and-gear-as-typed-pieces-made-from-kind-tagged-.md) | Unify relics and gear as typed Pieces made from Kind-tagged Materials | proposed | designer | 2026-11-06 |
 <!-- index:end -->
