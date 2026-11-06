@@ -16,6 +16,12 @@ Designer, verbatim: "start from the core issues" (asked to design the thrall/pri
 
 Core issues found in today's game: (1) a captive is "a merc that can't quest", both merchandise and cheap worker, so after keep-or-sell nothing is left to decide; (2) captives fill labor slots and idle mercs (E-0028); (3) nothing to invest in: sale is R x (1 + 0.15 x level), skills do not change price, and the shipped Training Pit gives a captive character XP only, never skill XP (roster/index.ts Trainee branch); (4) no buyer wants a particular captive; (5) Terror is invisible upkeep for something that never works (E-0042); (6) D-0389 brings too many concepts at once.
 
+## Shelved by the designer (2026-11-06), verbatim
+
+> ok thrall rework i think postpone first. current system is fine i think. it doesnt sound very fun. shelf it.
+
+Status stays `proposed` (postponed, not rejected): the current captive system stays as shipped, D-0389 stays accepted but unbuilt, and nothing below is to be built. Reopen only if the weekly-gameplay problem still needs the captive pipeline after the crafting bench and request board are played. The six core issues listed in Context are still true and are the starting point if it is reopened.
+
 ## Decision (proposed; the designer has not ruled)
 
 1. **Two roles, as D-0389.** Prisoners are stock in Holding (no work, no Terror, no wage). Thralls are workers with one cell and Terror. Existing captive workers become Thralls on load and keep everything.
