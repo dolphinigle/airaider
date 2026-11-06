@@ -1,7 +1,7 @@
 ---
 id: D-0403
 title: Unify request crafting as one materials bench: element sums plus star bonus
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-06
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0402]            # e.g. [D-0003]
@@ -14,7 +14,7 @@ sources: []               # archived ideas it brings back, e.g. [archive/v3/ECON
 
 D-0392 made crafting a money path; D-0393 to D-0398 designed divisions, Pieces, Edits and a ratio bench. Round 2 of the third family (E-0096, D-0402) proposed three bespoke acts and the designer found them weak ("neither looks strong. did you read what we settled for smtihing and alchemy?"). The designer then simplified to **one bench for every request and recipe**, with Claude drafting the details and the designer correcting them in small loops. Evidence: E-0097 (exact-sum fillability), E-0098 (week-by-week paper playtest and the playable mocks). This record is the **current spec**: it says what to build. The verbatim rulings are logged at the end.
 
-## Decision (current spec, proposed; the designer has agreed to every part below but has not formally accepted the record)
+## Decision (current spec, accepted 2026-11-06)
 
 **One idea:** a **recipe** is a target you know; a **request** is a target someone gives you. Both are solved on one bench: pick Materials whose element amounts hit the target while keeping their stars high.
 
@@ -71,7 +71,7 @@ One bench engine and three data tables (elements, qualities, traits, request typ
 ## Consequences
 
 - **Supersedes D-0402** (rejected). **Shelves, not deletes:** D-0398's ratio bench, Fold and Edits on a Piece (the reroll currency idea and Alchemy as mint survive), D-0399's Motif hand, Ledger and Tells sheet (Chronicle, Heat and Provenance may return as layers). D-0395's Kind tag becomes the Pieces element; D-0396's typed Piece slots become the qualities.
-- design/ pages are updated only when the designer accepts this record.
+- Accepted 2026-11-06; design/crafting.md carries the living spec and design/requests.md points to it.
 - **Open for the designer:** formal acceptance; the first slice's data tables (Pieces elements, traits, request types, quality pool); the skill's role (picks, tier, star cap); how Craftsmanship and qualities become a Piece's stats and slots (D-0396); whether the Chronicle feeds Inspirations; how the weekly board mixes the three groups; what an element sum means on worn gear (recommend display only).
 
 ## Designer rulings log (verbatim, 2026-11-06)
@@ -90,3 +90,5 @@ One bench engine and three data tables (elements, qualities, traits, request typ
 12. "yea too chorey. ok nvm"
 13. "reroll should use a currency to reroll material qualities but not the type/base star. thats it."
 14. "no, no "keep either". it should follow path of exile where reroll is a risk"
+
+**Acceptance (2026-11-06), verbatim:** "yes i accept it. we can refine it later but good enough for now."

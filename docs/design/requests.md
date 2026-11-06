@@ -1,5 +1,7 @@
 # Contracts and Prisoner Orders
 
+> **2026-11-06:** goods orders and forging commissions are now the crafting bench ([crafting.md](crafting.md), D-0403, accepted). The Prisoner/Thrall split and Prisoner Orders are **shelved** (D-0404): no thrall loans, no prisoner orders in the first slice. The board is being redesigned around the bench.
+
 **Build order per [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md): thin slice first (goods orders, fixed-pay merc/thrall hire, fixed-price relic buyers); prisoner orders, training, competitions, variable prices, commissions and leanings follow. Several chosen ways to earn gold (this board is one of them) are proposed in D-0391. Consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** It contains the agreed design, status and remaining details (its EXP-cap example is void, see D-0390). **Not implemented.** Older proposals are history, not competing instructions.
 
 ## Contracts
