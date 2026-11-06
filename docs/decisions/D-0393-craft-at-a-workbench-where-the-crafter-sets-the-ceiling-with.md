@@ -20,7 +20,13 @@ Cross-check of `docs/findings.md`: this answers E-0027 (quest-only gold piles up
 
 > key questions: do we still want the "crafting process" to take wee or isntant? (2) do we want "recipes" or use ai to our advantage instead? eg say we create a "stew" food type. we throw items into the pot and ai determines if its a stew. for divisions, pls divide by the skill required first: smithing, cooking, alchemy, tailoring. anything else? agree with no shopfront for now: i think result are just either sold directly or for fulfilling requests -- i think with this division of key money makers, the request board should be split accordingly. gold sink for trader sounds good. i think we just need to make a lot of upgrades much more epxnsieve, especiallyt he infinitely repeatable ones, as gold sinks. quest consumable bad, too much micro. this "infinite repeatable upgrades with small benefit" is basically your "safe forge refingmenet' but whole-game-wise. what do you think? pls refine
 
-Settled by that reply: divisions are split by the skill required (Smithing, Cooking, Alchemy, Tailoring); no shopfront for now; results are sold directly or used to fulfil requests, and the request board is split by division; the trader calendar is a good gold sink; quest consumables are rejected (too much micro); a lot of upgrades become much more expensive, especially the infinitely repeatable ones, as the main gold sink. The rest below is Claude's refinement for the designer's review.
+### Designer's second reply (verbatim, 2026-11-06)
+
+> ok time is very weak, lets postpone taht deiciosn. add Crafting as another division. now the weakest part your research didnt even touch (wtf) is the crafting itself -- do it just "put random materials and go boom"? is that really what most games do? is there a fun minigame or something that widely used or soemthign? or fun? pls research properly wtf are you doing
+
+Settled by it: **the crafting-time decision (weeks versus instant) is postponed**, and **Crafting (carpentry) is a fifth division now**. The weakest part is the **crafting act itself**: E-0088 researches what the player actually does when crafting and which interactions are fun; section 1 below is provisional until that is done.
+
+Settled by the first reply: divisions are split by the skill required (Smithing, Cooking, Alchemy, Tailoring); no shopfront for now; results are sold directly or used to fulfil requests, and the request board is split by division; the trader calendar is a good gold sink; quest consumables are rejected (too much micro); a lot of upgrades become much more expensive, especially the infinitely repeatable ones, as the main gold sink. The rest below is Claude's refinement for the designer's review.
 
 ## What the research says (short)
 
@@ -33,11 +39,11 @@ Settled by that reply: divisions are split by the skill required (Smithing, Cook
 
 ## Proposal (refined)
 
-### 1. The Workbench, and how long it takes
+### 1. The Workbench (the time rule is postponed; the craft act itself is under research in E-0088)
 
 Every division works the same way. A **crafter** holding the division's skill works a **project** at the division's bench.
 
-- **Projects take weeks.** A project costs work points (WP), the same unit as home jobs (1 WP = 10 gold). The crafter's weekly output W(skill) decides how long it takes; a typical project is 1 to 3 weeks (tunable). Progress persists and the preview shows the finishing week. **One project per crafter, no queue** (no micro), and the crafter is busy: not on the quest, not on a home job. That makes crafting a real choice priced against home output, and it makes who crafts matter twice: quality and speed. Instant crafting would have no cost and no reason to care about the crafter. Today's Smithy forges instantly with no worker (D-0300); under this proposal it needs a Smith.
+- **Time is postponed (designer).** Weeks versus instant is not decided. The following is the earlier proposal, kept for reference: a project costs work points (WP), the same unit as home jobs (1 WP = 10 gold). The crafter's weekly output W(skill) decides how long it takes; a typical project is 1 to 3 weeks (tunable). Progress persists and the preview shows the finishing week. **One project per crafter, no queue** (no micro), and the crafter is busy: not on the quest, not on a home job. That makes crafting a real choice priced against home output, and it makes who crafts matter twice: quality and speed. Instant crafting would have no cost and no reason to care about the crafter. Today's Smithy forges instantly with no worker (D-0300); under this proposal it needs a Smith.
 - **Dealt inputs with printed properties.** What you can make follows what dropped, what you bought and what your other benches made, so there is no solved spreadsheet.
 - **The crafter sets the ceiling.** Skill and talent stars decide inherit slots, seams or tag slots; traits tilt or remove a bad outcome. A better crafter is a reason to recruit.
 - **Preview, then confirm.** Result, odds, cost, weeks and the named beneficiary are shown first. Inputs and a gold fee are consumed at the start.
@@ -61,6 +67,7 @@ The "throw things in the pot" feel is kept, without AI deciding the outcome.
 | **Tailoring** | Tailoring | trims carrying one mod; cloth | **Modify** an existing kit: sew a trim on, botch risk shaves another mod; also garments for the Clothing need | a re-tuned kit; Clothing points |
 | **Cooking** | Cooking | provisions with tags | **Combine** by tag rules into dishes; quality and variety raise the item's points | the Food need, so Morale, so level gates; orders |
 | **Alchemy** | Alchemy | reagents with hidden properties | **Discover**, then brew; side effects on strong tonics | medicine for the Infirmary; **reagents that feed the other benches** (flux and tempering oil for Smithing, dyes for Tailoring, spices for Cooking) |
+| **Crafting** (added by designer) | Crafting | timber and hides by star | **Create** wooden gear parts and base fixtures; quality from the crafter | fixtures for needs and Prestige; parts and hafts that feed Smithing; orders |
 
 - **Anything else?** The skill list also holds Crafting (carpentry), the five magic schools, Doctor, Lore and Survival. **Crafting** is the natural fifth division (wooden gear parts and base fixtures, RimWorld-style quality), and **enchanting by the magic schools** could come after it. Doctor, Lore and Survival do not suggest a division of their own: Doctor's output is medicine (Alchemy, Infirmary), Lore's is research.
 - **Without quest consumables**, each division still has a squad tie that is not per-quest micro: Smithing and Tailoring change what a merc wears; Cooking raises Morale, which gates levels; Alchemy raises other benches' ceilings and heals. The cross-division inputs (Alchemy reagents) are chosen inside a project, not packed per quest.
