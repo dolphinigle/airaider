@@ -66,7 +66,7 @@ select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(-
 
 <div class="wrap">
   <h1>Bench mock</h1>
-  <p class="sub">Each Material has one element (1 to 3 points), a star that becomes the Craftsmanship, and 0 to 3 qualities with stars. A reroll orb redraws the qualities only, never the element, amount or star. A request wants exact element amounts, sometimes with a quality bonus. Pick up to 3 Materials, match the bars, deliver. End the week and say whether it was fun.</p>
+  <p class="sub">Each Material has one element (1 to 3 points), a star that becomes the Craftsmanship, and 0 to 3 qualities with stars. A reroll orb redraws the qualities only, never the element, amount or star, and it is a risk: the new qualities replace the old ones, even if worse. A request wants exact element amounts, sometimes with a quality bonus. Pick up to 3 Materials, match the bars, deliver. End the week and say whether it was fun.</p>
 
   <div class="set" id="settings"></div>
   <div class="bar" id="bar"></div>
@@ -155,7 +155,7 @@ function renderBench(){
   let h='<div style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:6px">Target vs bench</div>';
   for(let e=0;e<E;e++){if(!o.t[e]&&!r.sum[e])continue;const t=o.t[e],s=r.sum[e];const cls=s===t?'ok':s>t?'over':'under';const w=t?Math.min(100,100*s/t):100;
     h+='<div class="eb '+cls+'"><span>'+ELEM[e]+'</span><div class="bk"><div class="fl" style="width:'+w+'%"></div></div><span class="v">'+s+' / '+t+'</span></div>';}
-  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+ELEM[m.e]+' '+m.a+' <span class="st" style="color:var(--warn)">★'+m.s+'</span> <span class="q" style="color:var(--muted)">'+(qstr(m.q)||'no qualities')+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||S.cur<1||S.rr?'disabled':'')+'>Reroll qualities (1 orb)</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
+  h+='<div class="picks">'+(ms.map(m=>'<div class="pk"><span>'+ELEM[m.e]+' '+m.a+' <span class="st" style="color:var(--warn)">★'+m.s+'</span> <span class="q" style="color:var(--muted)">'+(qstr(m.q)||'no qualities')+'</span></span><span><button data-rr="'+m.id+'" '+(S.labour<1||S.cur<1||S.rr?'disabled':'')+'>Reroll qualities (1 orb, risky)</button> <button data-rm="'+m.id+'">Remove</button></span></div>').join('')||'<span class="hint">Bench is empty.</span>')+'</div>';
   if(S.rr){const m=S.stock.find(x=>x.id===S.rr.id);h+='<div class="rrbox"><div>Reroll of '+ELEM[m.e]+' '+m.a+' ★'+m.s+' (element, amount and star never change)</div><div>Old qualities: '+(qstr(S.rr.old.q)||'none')+'</div><div>New qualities: '+(qstr(S.rr.nw.q)||'none')+'</div><div class="row"><button data-keep="old">Keep old</button><button class="pri" data-keep="new">Take new</button></div></div>';}
   h+='<div class="pv"><div>Craftsmanship <b>★'+r.avg.toFixed(1)+'</b>'+(o.bonus?' · '+o.bonus.q+' avg ★'+r.qavg.toFixed(1)+' (needs '+o.bonus.min+') '+(r.bonusOk?'<span style="color:var(--good)">bonus met</span>':'<span style="color:var(--warn)">bonus not met</span>'):'')+'</div>';
   h+='<div style="margin-top:6px">'+(r.ok?'<span style="color:var(--good)">Exact match.</span> Pays <b>'+r.pay+'g</b>':(ms.length?'Off by <b>'+r.err+'</b> element points: cannot deliver.':'Add Materials.'))+'</div></div>';
@@ -169,7 +169,7 @@ document.addEventListener('click',ev=>{
   if(t.dataset.rm!==undefined){if(S.rr)return;S.bench=S.bench.filter(x=>x!==+t.dataset.rm);render();return;}
   if(t.dataset.buy!==undefined){if(S.buys>=BUYMAX||S.pending)return;const m=S.market.find(x=>x.id===+t.dataset.buy);if(!m||S.gold<cost(m))return;S.gold-=cost(m);S.buys++;S.market=S.market.filter(x=>x!==m);S.stock.push(m);logl('Bought '+ELEM[m.e]+' '+m.a+' ★'+m.s+' for '+cost(m)+'g.');render();return;}
   if(t.dataset.rr!==undefined){const m=S.stock.find(x=>x.id===+t.dataset.rr);if(!m||S.labour<1||S.cur<1||S.rr)return;
-    S.cur--;S.labour--;S.rr={id:m.id,old:{q:{...m.q}},nw:{q:rollQ()}};render();return;}
+    S.cur--;S.labour--;const old=m.q;m.q=rollQ();logl('Reroll '+ELEM[m.e]+' '+m.a+' ★'+m.s+': '+(qstr(old)||'none')+'  →  '+(qstr(m.q)||'none')+'  (1 orb, no undo)');render();return;}
   if(t.dataset.keep){const m=S.stock.find(x=>x.id===S.rr.id);if(t.dataset.keep==='new'){m.q=S.rr.nw.q;logl('Reroll '+ELEM[m.e]+' '+m.a+' ★'+m.s+': took new qualities '+(qstr(m.q)||'none')+' (1 orb).');}else logl('Reroll '+ELEM[m.e]+' '+m.a+' ★'+m.s+': kept old qualities (1 orb).');S.rr=null;render();return;}
   if(t.id==='buyorb'){if(S.gold<ORBCOST||S.pending)return;S.gold-=ORBCOST;S.cur++;logl('Bought a reroll orb for '+ORBCOST+'g.');render();return;}
   if(t.id==='clear'){if(S.rr)return;S.bench=[];render();return;}

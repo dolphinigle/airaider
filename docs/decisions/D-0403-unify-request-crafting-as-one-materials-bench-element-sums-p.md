@@ -76,7 +76,13 @@ Open for the designer: exact top band with near caps; rerolls kept on a unit; st
 
 > reroll should use a currency to reroll material qualities but not the type/base star. thats it.
 
-**Settled:** a reroll costs a **currency** and redraws a Material's **qualities** only. The element, amount ("type") and base star never change. The currency is minted by Alchemy (D-0398). Claude's reading, for the mock: one reroll orb and one bench action per reroll, and the player sees the old and new qualities and keeps old or takes new ("never worse", E-0014). That keep-or-take step is Claude's addition, not the designer's; remove it if unwanted.
+**Settled:** a reroll costs a **currency** and redraws a Material's **qualities** only. The element, amount ("type") and base star never change. The currency is minted by Alchemy (D-0398). Claude's reading, for the mock: one reroll orb and one bench action per reroll, and the player sees the old and new qualities and keeps old or takes new ("never worse", E-0014). That keep-or-take step was Claude's addition and is removed by the correction below.
+
+### Designer's correction on the reroll (verbatim, 2026-11-06)
+
+> no, no "keep either". it should follow path of exile where reroll is a risk
+
+**Settled:** the reroll is a **risk**. The new qualities replace the old ones with no keep-old step, as Path of Exile's Chaos orb does; a reroll can come out worse. This overrides Claude's keep-or-take addition above (and the "never worse" rule of D-0398 for this reroll). Protection such as D-0398's Lock (seal one quality) is available later if wanted; not proposed now.
 
 ## Consequences
 
