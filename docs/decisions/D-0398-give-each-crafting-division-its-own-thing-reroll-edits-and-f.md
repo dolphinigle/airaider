@@ -44,6 +44,12 @@ Open for the designer: which of Lore, magic enchanting, Survival, Roguery to inc
 
 **Settled:** Doctor is a crafting division (Medicine, bandages, remedies); the Alchemy bench's products split between Alchemy (oil, potions) and Doctor. **Proposed, awaiting ruling:** a third family of freeform client commissions (Artistry, Lore and a third skill) with its own act.
 
+### Designer's follow-up on the Doctor bench and Roguery (verbatim, 2026-11-06)
+
+> doctor bench should not live in infirmary. this is because infirmary is a MORALE building so it should be split. for the artistry/lore thing pls research first, figure out what other games have good inspiration from. best if you use the previous research results. Roguery is a very good idea: forgeries is excellent idea.
+
+**Settled:** the Doctor bench is its own workshop building (not the Infirmary, which stays a Morale building). **Roguery joins the third family; forgeries are the wanted idea.** The act for the third family is being researched first (E-0091) and nothing is locked.
+
 ## What the research found
 
 - **PoE's rerolls work because the item frame is bounded** (1+1 or 3+3 prefix and suffix slots, groups, tiers, weights), **each currency has one verb and a clear outcome space,** the loops climb from cheap and wide to expensive and narrow, a deterministic bench finishes below the best random rolls, and currency is also the money so every craft is a sink. Harvest's overly deterministic crafting was cut back so items stay "hard to perfect" (R). **Best systems never leave an item worse** (keep the old roll, or failure leaves it unchanged); destroy-on-fail is the pattern players avoid (R; our E-0014).
