@@ -116,6 +116,7 @@ Rules:
 - **Two personal speech examples can use the existing recruit and run calls.** E-0081 validates a distinct pair, verifies storage/run data flow and shared GUI/CLI display access, preserves old single-example saves without a duplicated backfill, and keeps gameplay RNG unchanged. No new live-model quality claim or AI call. (E-0081)
 - **RimWorld offers several resource commitments beyond combat: goods, lent specialists, guest/prisoner capacity, commissions and explicit paid burdens.** E-0082 catalogues documented Core/five-DLC quests and incidents with coverage gaps; these are reference patterns for weekly requests, not proof of airaider balance or fun. (E-0082)
 - **RimWorld money mostly comes from making goods whose quality and category multiply value; trading is deliberately a loss (buy 140%, sell 60%) and demand is finite.** Our paths should pay for making and finding things, not arbitrage. (E-0086)
+- **Crafting is fun when materials differ along a printed axis, the crafter's skill sets the ceiling, odds are shown before the roll and one bounded gamble sits on a certain base; execution minigames and uniform reroll buttons wear out.** Gold needs repeatable sinks that buy what nothing else sells (RimWorld trader windows), not higher prices. (E-0087)
 
 ## Doesn't work
 

@@ -2,11 +2,11 @@
 id: E-0087
 title: Crafting system research: fun systems, divisions and shopfront versus requests
 date: 2026-11-06
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: What fun, replayable crafting system with several divisions (smithing, cooking, tailoring, alchemy and so on) fits a 15-minute weekly turn loop, and should it have a shopfront or be requests only?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-0392]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Crafting fun comes from dealt materials, a crafter-set ceiling, previewed odds and one bounded gamble; divisions differ by output and uncertainty; no shopfront in v1; gold needs a repeatable sink, led by crafting costs and a trader calendar
+decisions: [D-0392, D-0393]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -37,8 +37,13 @@ Four research agents (Opus), two at a time, each writing a notes file in `notes/
 
 ## Result
 
-(pending)
+Seven notes in `notes/` (A fun mechanics, B divisions, C shop versus commission, E census of 27 highly rated crafting games, F gold value and sinks, G Song of Syx and other balance principles; D was folded in). Synthesis and proposal: [D-0393](../../docs/decisions/D-0393-craft-at-a-workbench-where-the-crafter-sets-the-ceiling-with.md).
+
+- **Fun mechanics (A, E):** printed material properties, a crafter-set ceiling (slots, inheritance, fumble tolerance), previewed odds, one chosen bounded gamble, persistent discovery, aimed output. Execution minigames fail in a text UI and wear out.
+- **Divisions (B):** distinct by output consumer and uncertainty type; Cooking and Alchemy, and Tailoring and Smithing, risk collapsing into each other.
+- **Shopfront (C):** chores and a faucet only; commissions plus an aspirational trader fit a weekly loop.
+- **Gold (F, G):** gold is valuable when it buys what nothing else buys, repeatedly. RimWorld's trader works through scarcity and visit windows. Song of Syx: labour as the value unit, same ceiling with different peaks, a runaway income source is a bug.
 
 ## Verdict
 
-(pending)
+Proposed in D-0393: a shared Workbench loop, divisions starting with Smithing then Cooking, Alchemy and Tailoring, no shopfront in v1, crafting costs plus a trader calendar as the repeatable sink. Untested; the bench cannot judge the trader sink, so a hand playtest is needed.

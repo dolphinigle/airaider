@@ -399,4 +399,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0390](D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) | Cap the XP bank at one level of overflow, build a thin request slice first, and design several ways to earn gold | accepted | designer | 2026-11-06 |
 | [D-0391](D-0391-offer-several-chosen-ways-to-earn-gold-on-one-weekly-assignm.md) | Offer several chosen ways to earn gold on one weekly assignment board | proposed | designer | 2026-11-06 |
 | [D-0392](D-0392-start-on-quests-and-branch-to-other-paths-define-crafting-as.md) | Start on quests and branch to other paths, define crafting as several divisions first, postpone the relic showcase | accepted | designer | 2026-11-06 |
+| [D-0393](D-0393-craft-at-a-workbench-where-the-crafter-sets-the-ceiling-with.md) | Craft at a workbench where the crafter sets the ceiling, with a trader calendar and crafting costs as the repeatable gold sink | proposed | designer | 2026-11-06 |
 <!-- index:end -->
