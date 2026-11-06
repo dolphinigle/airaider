@@ -5,10 +5,12 @@ import { BUILDINGS, CRAFT_SKILLS, JOBS, RESEARCH_NODES } from '../src/engine/dat
 import { buildCost, canWork, isProduction, jobSkillOf, makeBuilding, treeOf, workerW } from '../src/engine/base';
 import {
   GROUPS, HALL, NODES, artisans, benchPicks, bestBase, closedReason, dealCraftWeek, dropMaterials, evalBench, fillable, labourNow, matText, matValue, openGroups,
-  openHall, queueWork, requestCount, requestOf, resolveCraft, rollMat, sellPrice, shelfCap, suggestSet, syncDesk, traitMult,
+  openHall, queueEtas, queueWork, requestCount, requestOf, resolveCraft, rollMat, sellPrice, shelfCap, suggestSet, syncDesk, traitMult,
 } from '../src/engine/craft';
 import { bankRun } from '../src/engine/quest/run';
-import { resolveWeek, startNextWeek } from '../src/engine/week';
+import { idNum } from '../src/engine/util';
+import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
+import { buyBlock, etaText, etaWeeks, groupedMats, orbBlock, requestGate, traitText } from '../src/engine/craft';
 import { renderScreen } from '../src/cli/screen';
 import type { Choice, CraftMat, CraftRequest, GameEvent, GameState, Merc } from '../src/engine/types';
 
@@ -778,3 +780,133 @@ function queued2(): { s: GameState } {
   return { s: open2(s) };
 }
 const open2 = (s: GameState): GameState => ({ ...s, screen: { name: 'craft' } });
+
+describe('D-0419 (Job 6b): the read helpers both UIs show, and the Week plan', () => {
+  it('evalBench gives each pick\'s effective star (a trait multiplies it by the skill tested), and the average is their mean', () => {
+    const { s } = hall(5, 4);
+    clearShelf(s);
+    const a = mat(s, { amount: 2, star: 4, trait: 'Heavy' }), b = mat(s, { amount: 2, star: 3 });
+    const smith = request(s, { need: { Metal: 4 }, skill: 'Smithing' }), tailor = request(s, { need: { Metal: 4 }, skill: 'Tailoring', type: 'clothes' });
+    const e1 = evalBench(s, smith, [a, b]), e2 = evalBench(s, tailor, [a, b]);
+    expect(e1.stars).toEqual([4 * 1.2, 3]);
+    expect(e1.craftsmanship).toBeCloseTo((4 * 1.2 + 3) / 2);
+    expect(e2.stars).toEqual([4 * 0.6, 3]);
+    expect(traitText('Pieces', 'Heavy')).toMatch(/x1\.2 in Smithing/);
+    expect(traitText('Pieces', null)).toBe('');
+  });
+
+  it('etaWeeks: the queue ahead plus the craft, over the Artisans\' labour; null with no labour', () => {
+    const { s, art } = hall(5, 4);
+    clearShelf(s);
+    const lab = labourNow(s);
+    expect(lab).toBeGreaterThan(0);
+    expect(etaWeeks(s, lab * 0.5)).toBe(1);
+    expect(etaWeeks(s, lab * 2.5)).toBe(3);
+    expect(etaText(1)).toMatch(/End week/);
+    expect(etaText(3)).toMatch(/about 3 weeks/);
+    expect(etaText(null)).toMatch(/no Artisan labour/);
+    s.craft.queue.push({ id: 'cj900', group: 'Pieces', type: 'tool', skill: 'Crafting', client: 'x', request: 'cq900', mats: [], craftsmanship: 3, bonusMet: false, pay: 10, labour: lab * 2, done: 0, week: 1, text: '' });
+    expect(queueEtas(s)).toEqual([2]);
+    expect(etaWeeks(s, lab)).toBe(3);
+    s.base.buildings[HALL]!.jobs[0]!.workers = [];
+    expect(etaWeeks(s, 1)).toBeNull();
+    expect(queueEtas(s)).toEqual([null]);
+    expect(art.id).toBeTruthy();
+  });
+
+  it('the Craft choice carries the ETA, and the text desk shows it with the bench slots and the trait rule', () => {
+    const { s } = hall(5, 4);
+    let t = open(s);
+    clearShelf(t);
+    mat(t, { amount: 2, star: 4, trait: 'Heavy' }); mat(t, { amount: 2, star: 3 });
+    const r = request(t, { need: { Metal: 4 } });
+    t = play(t, byId(t, `kq${idNum(r.id)}`));
+    t = play(t, byId(t, 'ks'));
+    const kf = byId(t, 'kf');
+    expect((kf.preview as { eta: number }).eta).toBe(1);
+    const text = renderScreen(t, choices(t));
+    expect(text).toMatch(/Traits: Heavy \(x1\.2 in Smithing/);
+    expect(text).toMatch(/effective ★4\.8/);
+    expect(text).toMatch(/\(empty slot\)/);
+    expect(text).toMatch(/delivers at End week/);
+  });
+
+  it('requestGate and the block reasons: tier gate, buys, shelf, gold, Market', () => {
+    const { s } = hall(5, 1);
+    clearShelf(s);
+    const hard = request(s, { tier: 2, skill: 'Smithing' });
+    expect(requestGate(s, hard)).toEqual({ need: P.craft.tierLevels[1], have: 1, ok: false });
+    expect(requestGate(s, request(s, { tier: 1 })).ok).toBe(true);
+    const offer = { mat: rollMat(s, 'Pieces'), price: 20 };
+    expect(buyBlock(s, offer)).toBe('');
+    s.gold = 5;
+    expect(buyBlock(s, offer)).toMatch(/Short of gold/);
+    s.gold = 100; s.craft.buys = P.craft.buyMax;
+    expect(buyBlock(s, offer)).toMatch(/buys a week/);
+    s.craft.buys = 0; s.craft.shelf = Array.from({ length: shelfCap(s) }, () => rollMat(s, 'Pieces'));
+    expect(buyBlock(s, offer)).toMatch(/shelf is full/);
+    delete s.base.buildings.Market;
+    expect(buyBlock(s, offer)).toMatch(/Market/);
+    expect(orbBlock(s)).toMatch(/Market/);
+  });
+
+  it('groupedMats lists by element in the wing\'s order, amount then star', () => {
+    const { s } = hall(5, 4);
+    clearShelf(s);
+    mat(s, { element: 'Wood', amount: 1, star: 5 }); mat(s, { element: 'Metal', amount: 1, star: 2 }); mat(s, { element: 'Metal', amount: 3, star: 1 }); mat(s, { element: 'Metal', amount: 3, star: 4 });
+    const g = groupedMats(s.craft.shelf, 'Pieces');
+    expect(g.map(x => x.element)).toEqual(['Metal', 'Wood']);
+    expect(g[0]!.mats.map(m => [m.amount, m.star])).toEqual([[3, 4], [3, 1], [1, 2]]);
+  });
+
+  it('the Week plan shows the Artisans as crafting, and warns about no Artisan, unused labour and a fillable shelf', () => {
+    const { s, art, other } = hall(5, 4);
+    clearShelf(s);
+    mat(s, { amount: 2 }); mat(s, { amount: 2 });
+    request(s, { need: { Metal: 4 } });
+    let p = weekPlan(s);
+    expect(p.rows.find(r => r.unit === art.id)).toMatchObject({ kind: 'craft' });
+    expect(p.rows.find(r => r.unit === art.id)!.what).toMatch(/crafting at Artisans' Hall: nothing queued/);
+    expect(p.counts.craft).toBe(1);
+    const w = p.warnings.find(x => /labour .* goes unused/.test(x.text))!;
+    expect(w.text).toMatch(/1 client request your shelf can fill/);
+    expect(w.fix).toMatchObject({ screen: 'craft' });
+    // queue a craft: the warning goes, the row says what is queued
+    let t = open(s);
+    t = play(t, byId(t, `kq${idNum(s.craft.requests[0]!.id)}`));
+    t = play(t, byId(t, 'ks'));
+    t = play(t, byId(t, 'kf'));
+    p = weekPlan(t);
+    expect(p.warnings.some(x => /goes unused/.test(x.text))).toBe(false);
+    expect(p.rows.find(r => r.unit === art.id)!.what).toMatch(/1 in the queue/);
+    // no Artisan at home
+    t.base.buildings[HALL]!.jobs[0]!.workers = [];
+    p = weekPlan(t);
+    expect(p.warnings.find(x => /no Artisan at home/.test(x.text))!.text).toMatch(/queued crafts get no labour/);
+    expect(p.rows.find(r => r.unit === other.id)!.kind).not.toBe('craft');
+    // the fix link opens the desk
+    const wf = choices({ ...t, screen: { name: 'weekplan' } }).filter(c => /^wf\d+$/.test(c.id));
+    expect(wf.some(c => c.cmd.t === 'open' && c.cmd.screen === 'craft')).toBe(true);
+  });
+
+  it('the plan always links to the desk once the Hall is lit (a wf choice after the warnings), and following it opens the desk', () => {
+    const { s } = hall(5, 4);
+    const p = weekPlan(s);
+    expect(p.links).toEqual([{ screen: 'craft', label: 'Crafting desk' }]);
+    let t = open(s);
+    t = play(t, byId(t, 'back'));
+    t = play(t, pick(t, c => c.cmd.t === 'open' && c.cmd.screen === 'weekplan'));
+    const link = pick(t, c => c.id === `wf${weekPlan(t).warnings.length + 1}`);
+    expect(link.cmd).toEqual({ t: 'open', screen: 'craft' });
+    expect(renderScreen(t, choices(t))).toMatch(new RegExp(`wf${weekPlan(t).warnings.length + 1}: open the Crafting desk`));
+    t = play(t, link);
+    expect(t.screen.name).toBe('craft');
+    expect(weekPlan(newGame({ seed: 3 })).links).toEqual([]);
+  });
+
+  it('a game without a Hall draws no craft warning', () => {
+    const s = newGame({ seed: 3 });
+    expect(weekPlan(s).warnings.some(w => /Artisan|Hall/.test(w.text))).toBe(false);
+    expect(weekPlan(s).counts.craft).toBe(0);
+  });
+});

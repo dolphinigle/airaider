@@ -45,13 +45,14 @@ const CONTRACTS: Render = s => {
 const WEEKPLAN: Render = s => {
   const p = weekPlan(s), q = s.quest.board.find(x => x.id === s.quest.plan.quest);
   const out = [
-    `Week ${s.week} plan · quest: ${q ? `${q.title} (squad ${s.quest.plan.squad.length}/${q.size})` : 'none'} · ${p.counts.quest} on the quest, ${p.counts.loan} on loan, ${p.counts.teach} teaching, ${p.counts.study} studying, ${p.counts.work} working, ${p.counts.rest} resting, ${p.counts.idle} idle`,
+    `Week ${s.week} plan · quest: ${q ? `${q.title} (squad ${s.quest.plan.squad.length}/${q.size})` : 'none'} · ${p.counts.quest} on the quest, ${p.counts.loan} on loan, ${p.counts.teach} teaching, ${p.counts.study} studying, ${p.counts.work} working, ${p.counts.craft} crafting, ${p.counts.rest} resting, ${p.counts.idle} idle`,
   ];
   for (const r of p.rows) out.push(`  ${r.name}${r.captive ? ' (captive)' : ''}: ${r.what}${r.note ? ` [${r.note}]` : ''}`);
   if (p.warnings.length) {
     out.push('Warnings:');
     p.warnings.forEach((w, i) => out.push(`  ! ${w.text}${w.fix ? ` -> wf${i + 1}: ${w.fix.label}` : ''}`));
   } else out.push('No warnings: everyone has something to do and every need is covered.');
+  p.links.forEach((l, i) => out.push(`  -> wf${p.warnings.length + i + 1}: open the ${l.label}`));
   return out;
 };
 

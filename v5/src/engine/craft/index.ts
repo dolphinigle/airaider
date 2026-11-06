@@ -89,7 +89,45 @@ export function queueWork(s: GameState): { wp: number; weeks: number | null } {
   return { wp, weeks: wp <= EPS ? 0 : lab > EPS ? Math.ceil(wp / lab - EPS) : null };
 }
 
+/**
+ * Weeks until a craft of `labour` WP queued now is delivered at the Artisans' labour as it stands (the queue ahead is done first);
+ * null with no labour. (D-0419: both UIs show it on the Craft button.)
+ */
+export function etaWeeks(s: GameState, labour: number): number | null {
+  const lab = labourNow(s);
+  return lab > EPS ? Math.max(1, Math.ceil((queueWork(s).wp + labour) / lab - EPS)) : null;
+}
+/** The same for each craft in the queue, in queue order (null: no labour). */
+export function queueEtas(s: GameState): (number | null)[] {
+  const lab = labourNow(s);
+  let ahead = 0;
+  return s.craft.queue.map(j => { ahead += j.labour - j.done; return lab > EPS ? Math.max(1, Math.ceil(ahead / lab - EPS)) : null; });
+}
+export const etaText = (w: number | null): string => (w == null ? 'no Artisan labour' : w <= 1 ? 'delivers at End week' : `delivers in about ${w} weeks`);
+
 // -- Materials: text, worth, prices
+
+/** A trait's rule as the group's table words it ('x1.2 in Smithing, x0.6 in Tailoring'); '' for no trait. */
+export const traitText = (group: CraftGroup, trait: string | null): string => (trait ? groupOf(group).traits.find((t: TraitDef) => t.name === trait)?.text ?? '' : '');
+/** A shelf's Materials by element in the group's order, each sorted by amount then star (D-0403 §2): both UIs list them so. */
+export function groupedMats(mats: CraftMat[], group: CraftGroup): { element: string; mats: CraftMat[] }[] {
+  return groupOf(group).elements.map(element => ({ element, mats: mats.filter(m => m.element === element).sort((a, b) => b.amount - a.amount || b.star - a.star) })).filter(g => g.mats.length);
+}
+/** What stops a Market purchase of a stall offer ('' when it can be bought): the Market, the week's buys, the shelf, the gold. */
+export function buyBlock(s: GameState, o: { mat: CraftMat; price: number }): string {
+  const c = s.craft;
+  return !marketOpen(s) ? 'Build the Market to buy Materials.'
+    : c.buys >= P.craft.buyMax ? `Only ${P.craft.buyMax} buys a week.`
+    : c.shelf.length >= shelfCap(s) ? 'The shelf is full: sell a Material first.'
+    : s.gold < o.price ? `Short of gold (${o.price}).` : '';
+}
+export const orbBlock = (s: GameState): string =>
+  !marketOpen(s) ? 'Build the Market to buy orbs.' : s.craft.orbsForSale < 1 ? 'No orbs on sale this week.' : s.gold < P.craft.orbPrice ? `Short of gold (${P.craft.orbPrice}).` : '';
+/** What a request needs from the crew before it can be queued: the tier's BASE skill gate among the Artisans. */
+export function requestGate(s: GameState, req: CraftRequest): { need: number; have: number; ok: boolean } {
+  const need = P.craft.tierLevels[req.tier - 1]!, have = bestBase(s, req.skill);
+  return { need, have, ok: have >= need };
+}
 
 export function matText(m: CraftMat): string {
   const rest = m.known ? [m.quals.map(q => `${q.q}★${q.star}`).join(' ') || 'no qualities', ...(m.trait ? [m.trait] : [])] : ['unidentified'];
@@ -119,6 +157,7 @@ export interface BenchEval {
   traitOk: boolean;         // the requested trait (if any) is among the picks
   gate: { need: number; have: number; ok: boolean }; // the tier's BASE skill gate among the Artisans
   craftsmanship: number;    // the average effective star
+  stars: number[];          // each pick's effective star (base star x its trait's multiplier for the skill tested), in pick order
   qavg: number;             // the bonus quality's average star over the picks (0 with no bonus ask)
   bonusMet: boolean;
   ok: boolean;              // can be queued now
@@ -138,7 +177,8 @@ export function evalBench(s: GameState, req: CraftRequest, picks: CraftMat[]): B
   gate.ok = gate.have >= gate.need;
   // a requested trait counts x1: the request turns its penalty into a requirement (D-0403 §2)
   const eff = (m: CraftMat): number => m.star * (m.trait && m.trait === req.trait ? 1 : traitMult(m.group, m.trait, req.skill));
-  const craftsmanship = picks.length ? picks.reduce((a, m) => a + eff(m), 0) / picks.length : 0;
+  const stars = picks.map(eff);
+  const craftsmanship = picks.length ? stars.reduce((a, b) => a + b, 0) / picks.length : 0;
   const qavg = req.bonus && picks.length ? picks.reduce((a, m) => a + (m.quals.find(q => q.q === req.bonus!.q)?.star ?? 0), 0) / picks.length : 0;
   const bonusMet = !!req.bonus && qavg + EPS >= req.bonus.min;
   const pay = exact && traitOk ? Math.round(req.points * c.payPerPoint * c.tierPay[req.tier - 1]! * (1 + c.payPerStar * Math.max(0, craftsmanship - 1)) * (bonusMet ? c.bonusMult : 1)) : 0;
@@ -149,7 +189,7 @@ export function evalBench(s: GameState, req: CraftRequest, picks: CraftMat[]): B
     : !traitOk ? `The request needs a ${req.trait} Material.`
     : !gate.ok ? `Tier ${'I'.repeat(req.tier)} needs an Artisan with BASE ${req.skill} ${gate.need} (best: ${gate.have}).`
     : s.craft.queue.length >= c.queueMax ? `The queue is full (${c.queueMax} crafts): wait for labour or cancel one.` : '';
-  return { picks, sum, off, exact, traitOk, gate, craftsmanship, qavg, bonusMet, ok: !why, why, pay, labour };
+  return { picks, sum, off, exact, traitOk, gate, craftsmanship, stars, qavg, bonusMet, ok: !why, why, pay, labour };
 }
 
 /** The bench's picks as Materials (in the order picked; ones that left the shelf are dropped). */
@@ -205,9 +245,10 @@ export function rollMat(s: GameState, group: CraftGroup, known = true): CraftMat
 }
 
 const tierName = (t: number): string => 'I'.repeat(t);
+const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
 function requestText(r: Omit<CraftRequest, 'text'>): string {
   const need = Object.entries(r.need).map(([e, n]) => `${e} ${n}`).join(' + ');
-  return `${r.client} wants ${/^[aeiou]/.test(r.type) ? 'an' : 'a'} ${r.type} (${need})${r.bonus ? `, bonus: ${r.bonus.q} average ${stars(r.bonus.min)} or better` : ''}${r.trait ? `, must include a ${r.trait} Material` : ''} · Tier ${tierName(r.tier)} ${r.skill}`;
+  return `${r.client} wants ${an(r.type)} (${need})${r.bonus ? `, bonus: ${r.bonus.q} average ${stars(r.bonus.min)} or better` : ''}${r.trait ? `, must include a ${r.trait} Material` : ''} · Tier ${tierName(r.tier)} ${r.skill}`;
 }
 
 /** One request of a wing; `fromShelf` builds the target from known Materials on the shelf, so it is fillable. */
@@ -341,7 +382,7 @@ export function resolveCraft(s: GameState, ev: GameEvent[]): string[] {
     tally(s, 'craft');
     const smith = artisansAtHome(s).sort((x, y) => baseLevel(y, j.skill as SkillName) - baseLevel(x, j.skill as SkillName))[0];
     if (smith && baseLevel(smith, j.skill as SkillName) > 0) gainSkillXp(smith, j.skill as SkillName, P.craft.skillXp, ev);
-    const text = `Delivered a ${j.type} to ${j.client}: Craftsmanship ${stars(j.craftsmanship)}${j.bonusMet ? ', bonus met' : ''}, ${j.pay} gold.`;
+    const text = `Delivered ${an(j.type)} to ${j.client}: Craftsmanship ${stars(j.craftsmanship)}${j.bonusMet ? ', bonus met' : ''}, ${j.pay} gold.`;
     ev.push({ t: 'craft', kind: 'delivered', text, gold: j.pay });
     lines.push(`Crafting: ${text}`);
   }
@@ -393,11 +434,11 @@ export function craftChoices(s: GameState): Choice[] {
     }
     const ev = evalBench(s, req, picks);
     if (ev.ok) {
-      const q = queueWork(s), lab = labourNow(s);
+      const q = queueWork(s), lab = labourNow(s), eta = etaWeeks(s, ev.labour);
       out.push({
         id: 'kf', group: 'craft', cmd: { t: 'craftMake' },
-        label: `Craft it: ${req.type} for ${req.client}, Craftsmanship ${stars(ev.craftsmanship)}${ev.bonusMet ? ' with the bonus' : ''}, pays ${ev.pay} gold on delivery; ${ev.labour} WP of labour (the Artisans make ${lab} WP a week, ${q.wp} WP queued ahead)`,
-        preview: { pay: ev.pay, labour: ev.labour, craftsmanship: round1(ev.craftsmanship), bonusMet: ev.bonusMet, labourNow: lab, queued: q.wp },
+        label: `Craft it: ${req.type} for ${req.client}, Craftsmanship ${stars(ev.craftsmanship)}${ev.bonusMet ? ' with the bonus' : ''}, pays ${ev.pay} gold on delivery; ${ev.labour} WP of labour (the Artisans make ${lab} WP a week, ${q.wp} WP queued ahead): ${etaText(eta)}`,
+        preview: { pay: ev.pay, labour: ev.labour, craftsmanship: round1(ev.craftsmanship), bonusMet: ev.bonusMet, labourNow: lab, queued: q.wp, eta },
       });
     }
   }
@@ -460,7 +501,7 @@ export function applyCraftCommand(s: GameState, cmd: CraftCommand, ev: GameEvent
       c.queue.push(job);
       req.status = 'taken';
       c.bench = { request: null, picks: [] };
-      ev.push({ t: 'craft', kind: 'queued', text: `Queued a ${req.type} for ${req.client}: ${e.labour} WP of labour, ${e.pay} gold on delivery.` });
+      ev.push({ t: 'craft', kind: 'queued', text: `Queued ${an(req.type)} for ${req.client}: ${e.labour} WP of labour, ${e.pay} gold on delivery.` });
       return;
     }
     case 'craftCancel': {

@@ -40,6 +40,7 @@ export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } f
 export {
   ARTISAN, GROUPS, GROUP_IDS, HALL, NODES, artisans, benchPicks, bestBase, buyPrice, closedReason as craftClosedReason, evalBench, fillable, groupOf, labourNow, lockedGroups, marketOpen, matText, matValue,
   openGroups, orbStock, queueWork, requestCount, requestOf, sellPrice, shelfCap, shelfOf, suggestSet, traitMult,
+  buyBlock, etaText, etaWeeks, groupedMats, orbBlock, queueEtas, requestGate, traitText,
 } from './craft';
 export type { BenchEval, GroupDef } from './craft';
 export { OFFICE, awayIds, boardSize, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
