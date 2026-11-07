@@ -160,8 +160,8 @@ export function slotChanges(s: unknown): { dealt: number; kept: number; mercs: n
 
 /**
  * D-0427 (D-0431): a copy where every relic slot asks a Type: an old Type want becomes its slot's ask (it was the slot's random
- * want), else the Type is dealt from a local rng (seed, id), never s.rng; a room keeps its three wants (the Type want's place takes
- * a random quality want). A building's slot also wants its Job skill's attribute. A placed relic keeps its place: a slot whose ask
+ * want), else the Type is dealt from a local rng (seed, id), never s.rng; a room and a building keep their random want (the Type
+ * want's place takes a random quality want, D-0432). A building's slot also wants its Job skill's attribute. A placed relic keeps its place: a slot whose ask
  * does not take it asks "A or its Type". Every merc gets an equipped slot, empty; a thrall none.
  */
 export function migrateSlots<T>(input: T): T {
@@ -202,6 +202,14 @@ function migrateSlotsCount(s: Obj): { dealt: number; kept: number; mercs: number
     const kept = ws.filter(w => !isTypeWant(w)), skill = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
     const attr = !HOUSING.includes(name) && skill && skill in SKILL_ATTR ? SKILL_ATTR[skill as keyof typeof SKILL_ATTR] : null;
     if (attr && !kept.some(w => w.group === 'Attribute' && w.value === attr)) kept.splice(Math.min(1, kept.length), 0, { group: 'Attribute', value: attr });
+    // D-0432: the old random Type want's place takes a random quality want (never Style: the theme's), as a new building's does
+    const at = ws.findIndex(isTypeWant);
+    if (at >= 0 && !HOUSING.includes(name)) {
+      const r = seedRng(hash(`${seed}:${name}:want`)), group = pick(r, P.slots.buildingWantGroups);
+      const free = QUALITY_VALUES[group].filter(v => !kept.some(w => w.group === group && w.value === v));
+      const style = kept.findIndex(w => w.group === 'Style');
+      kept.splice(style >= 0 ? style : kept.length, 0, { group, value: pick(r, free) });
+    }
     b.relicWants = kept;
   }
   // a placed relic keeps its place: its slot's ask takes its Type ("A or B"), never a silent unplace
@@ -279,7 +287,7 @@ export function migrationNotes(raw: string, s: GameState): string[] {
   }
   if (needsSlotMigration(migrateForge(renameThralls(s)))) {
     const c = slotChanges(migrateForge(renameThralls(s)));
-    notes.push(`Relic slots ask for a Type again (D-0427): ${c.dealt} slot${c.dealt === 1 ? ' is' : 's are'} dealt a Type (an old Type want becomes its slot's Type)${c.kept ? `; ${c.kept} placed relic${c.kept === 1 ? ' keeps its place' : 's keep their place'} (the slot also takes its Type)` : ''}; ${c.mercs ? `${c.mercs} merc${c.mercs === 1 ? ' gets' : 's get'} an empty equipped relic slot` : 'every merc has an equipped relic slot'}.`);
+    notes.push(`Relic slots ask for a Type again (D-0427): ${c.dealt} slot${c.dealt === 1 ? ' is' : 's are'} dealt a Type (an old Type want becomes its slot's Type, and a random quality want takes its place)${c.kept ? `; ${c.kept} placed relic${c.kept === 1 ? ' keeps its place' : 's keep their place'} (the slot also takes its Type)` : ''}; ${c.mercs ? `${c.mercs} merc${c.mercs === 1 ? ' gets' : 's get'} an empty equipped relic slot` : 'every merc has an equipped relic slot'}.`);
   }
   const cuts = xpExcess(migrateForge(renameThralls(s)));
   if (cuts.length) {

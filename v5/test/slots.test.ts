@@ -2,10 +2,12 @@
 // placement, the merc's equipped slot and what it does, the building slot's wants, the room move-in rule, the old-save migration
 // and the auto-player.
 import { describe, expect, it } from 'vitest';
-import { attr, choices, effLevel, migrationNotes, needsSlotMigration, newGame, P, power, step, upgradeSave } from '../src/engine';
+import { aiRequests, attr, choices, effLevel, maxHp, migrationNotes, needsSlotMigration, newGame, P, power, step, upgradeSave } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, slotAsk, unfitText } from '../src/engine/base';
+import { rollWants } from '../src/engine/base/actions';
 import { dealAsk, equipEffect, newMerc, skillLevel, slotScore } from '../src/engine/roster';
-import { seedRng } from '../src/engine/rng';
+import { startHp } from '../src/engine/fight';
+import { pick, seedRng } from '../src/engine/rng';
 import { autoPick } from '../src/cli/policy';
 import type { Command, GameEvent, GameState, Relic, RelicSlotRef } from '../src/engine/types';
 import type { RelicType } from '../src/engine/data';
@@ -156,6 +158,31 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
     expect(s.roster.relics.find(r => r.id === 'r841')!.slot).toBeNull(); // back to the stock with its merc gone
     expect(JSON.parse(JSON.stringify(s))).toEqual(s); // plain JSON
   });
+  it('D-0432: HP follows an equipped CON quality: a merc at max starts its quest at the new max; taking it out never leaves HP above max', () => {
+    let s = newGame({ seed: 9 });
+    const m = s.roster.mercs[0]!, slot: RelicSlotRef = { kind: 'equip', unit: m.id };
+    s.roster.relics.push(relic('r842', m.equipAsk[0]!, { qualities: [{ group: 'Attribute', value: 'CON', star: 3 }] }));
+    s.screen = { name: 'merc', id: m.id, from: 'roster' };
+    const base = maxHp(m);
+    expect(m.hp).toBe(base);
+    s = run(s, { t: 'placeRelic', relic: 'r842', slot }).s;
+    let n = s.roster.mercs[0]!;
+    expect(maxHp(n)).toBeGreaterThan(base);
+    expect(n.hp).toBe(maxHp(n));
+    expect(startHp(s, n)).toBe(maxHp(n));
+    s = run(s, { t: 'unplaceRelic', relic: 'r842' }).s;
+    n = s.roster.mercs[0]!;
+    expect(n.hp).toBe(base);
+    n.hp = base - 5; // a hurt merc keeps its loss, and is never raised past its max
+    s = run(s, { t: 'placeRelic', relic: 'r842', slot }).s;
+    n = s.roster.mercs[0]!;
+    expect(n.hp).toBe(maxHp(n) - 5);
+    s.roster.mercs[0]!.hp = maxHp(s.roster.mercs[0]!); // healed at home with it on, then it moves to another merc
+    s = run(s, { t: 'unplaceRelic', relic: 'r842' }).s;
+    expect(s.roster.mercs[0]!.hp).toBe(base);
+    s = run(s, { t: 'dismiss', unit: m.id }).s;
+    for (const u of s.roster.mercs) expect(u.hp).toBeLessThanOrEqual(maxHp(u));
+  });
 });
 
 describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
@@ -166,6 +193,23 @@ describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
     expect(b.relicAsk.length).toBeGreaterThan(0);
     const r = relic('r851', b.relicAsk[0]!, { craftsmanship: 2.5, traits: ['Sturdy'], qualities: [{ group: 'Skill', value: 'Nature', star: 2 }, { group: 'Attribute', value: 'INT', star: 1 }] });
     expect(slotScore(r, b.relicWants.slice(0, 2))).toBeCloseTo(2.5 + 2 + 1 + P.forge.traits.Sturdy!.slot!);
+  });
+  it('D-0432: the random want is never a Style (the theme sets that), so a theme reply keeps it', () => {
+    const r = seedRng(21);
+    for (let i = 0; i < 200; i++) {
+      const ws = rollWants('Farm', xs => pick(r, xs));
+      expect(ws).toHaveLength(3);
+      expect(ws.some(w => w.group === 'Style')).toBe(false);
+    }
+    let s = newGame({ seed: 5 });
+    const name = Object.keys(s.base.buildings).find(n => n !== 'Dormitory' && s.base.buildings[n]!.relicWants.length === 3)!;
+    const before = s.base.buildings[name]!.relicWants;
+    s = run(s, { t: 'theme', building: name, text: 'a moonlit herb garden' }).s;
+    const req = aiRequests(s).find(x => x.kind === 'theme' && x.ref === name)! as Extract<ReturnType<typeof aiRequests>[number], { kind: 'theme' }>;
+    s = run(s, { t: 'aiText', id: req.id, out: { title: 'Moon Garden', flavor: 'Herbs grow pale under the moon here.', traits: [], style: req.styles[0] } }).s;
+    expect(s.base.buildings[name]!.relicWants).toEqual([...before, { group: 'Style', value: req.styles[0] }]);
+    s = run(s, { t: 'theme', building: name, text: 'a sunlit orchard' }).s; // a new theme drops only the old theme's Style
+    expect(s.base.buildings[name]!.relicWants).toEqual(before);
   });
 });
 
@@ -209,7 +253,10 @@ describe('old saves: slots are dealt a Type, placed relics keep their place (D-0
     expect(up.roster.mercs.every(u => u.equipAsk.length > 0 && u.equipAsk.every(t => P.slots.askTypes.equip.includes(t)))).toBe(true);
     const wy = up.base.buildings['Work Yard']!;
     expect(wy.relicAsk).toEqual(['Decor', 'Restraint']);
-    expect(wy.relicWants).toEqual([{ group: 'Skill', value: 'Athletics' }, { group: 'Attribute', value: 'CON' }]);
+    expect(wy.relicWants.slice(0, 2)).toEqual([{ group: 'Skill', value: 'Athletics' }, { group: 'Attribute', value: 'CON' }]);
+    expect(wy.relicWants).toHaveLength(3); // D-0432: the old Type want's place takes a random quality want, as a new building has
+    expect(P.slots.buildingWantGroups as readonly string[]).toContain(wy.relicWants[2]!.group);
+    expect(wy.relicWants.filter(w => w.group === wy.relicWants[2]!.group && w.value === wy.relicWants[2]!.value)).toHaveLength(1);
     expect(up.base.buildings.Dormitory!.relicAsk).toEqual([]);
     expect(up.roster.relics.map(r => r.slot)).toEqual(save.roster.relics.map(r => r.slot)); // never silently unplaced
     expect(up.roster.relics.every(r => fitsSlot(up, r, r.slot!))).toBe(true);

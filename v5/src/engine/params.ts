@@ -298,6 +298,9 @@ export const P = {
     // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star)
     skillPerStar: 0.4, skillCap: 2,
     attrPerStar: 1, attrCap: 3,
+    // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
+    // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it
+    buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],
   },
 
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")

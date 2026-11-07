@@ -380,7 +380,7 @@ export function rollWants(name: string, rnd: (xs: readonly string[]) => string):
   if (j?.skill) out.push({ group: 'Skill', value: isBattleSkill(j.skill) ? 'Magic' : RELIC_SKILLS.includes(j.skill) ? j.skill : 'Combat' });
   const attr = j?.skill && j.skill in SKILL_ATTR ? SKILL_ATTR[j.skill as SkillName] : null;
   if (attr) out.push({ group: 'Attribute', value: attr });
-  const group = rnd(['Element', 'Style', 'Skill', 'Attribute']) as Want['group'];
+  const group = rnd(P.slots.buildingWantGroups) as Want['group']; // D-0432: never Style (the theme's)
   const value = rnd(QUALITY_VALUES[group].filter(v => !out.some(w => w.group === group && w.value === v)));
   out.push({ group, value });
   return out;

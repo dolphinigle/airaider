@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, type JobDef, type RelicType } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
-import { effLevel, equipEffect, hasTrait, slotScore } from '../roster';
+import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
 import { baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -166,15 +166,19 @@ export function unfitText(s: GameState, slot: RelicSlotRef): string {
 
 /**
  * D-0431: keep each merc's `worn` (its equipped relic's effect, roster equipEffect) in step with Relic.slot: step() calls it after
- * every command, the loaders after a migration. A merc with nothing equipped has none; a thrall never has one.
+ * every command, the loaders after a migration. A merc with nothing equipped has none; a thrall never has one. Its HP moves by
+ * the max HP's change (a CON quality), so a merc at max stays at max and none is left above it (D-0432).
  */
 export function syncWorn(s: GameState): void {
   const by = new Map<string, Relic>();
   for (const r of s.roster.relics) if (r.slot?.kind === 'equip') by.set(r.slot.unit, r);
   for (const m of [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met]) {
-    const r = m.thrall ? undefined : by.get(m.id);
+    const r = m.thrall ? undefined : by.get(m.id), before = maxHp(m);
     if (r) m.worn = equipEffect(r);
     else if (m.worn) delete m.worn;
+    // D-0432: HP follows a CON change by the max's change (D-0305: max between quests stays max), never above the max nor below 1
+    const d = maxHp(m) - before;
+    if (d && m.hp) m.hp = Math.max(1, Math.min(maxHp(m), m.hp + d));
   }
 }
 
