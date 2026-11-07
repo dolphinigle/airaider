@@ -11,7 +11,7 @@ import { chance, float, int, pick, weighted, type RngState } from '../rng';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS, type QualityGroup, type RelicTrait, type RelicType, type WorkSkill } from '../data';
 import type { Choice, ForgeDraft, GameEvent, GameState, Material, Quality, Relic, TicketKind } from '../types';
 import { err, idNum, newId, round1, tally } from '../util';
-import { forgeRequest, materialLead, materialName, relicName, starText } from '../text';
+import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
 import { baseLevel, levelStarCap, rollStar } from './index';
 import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
 import { pensOpen } from './captives';
@@ -184,34 +184,59 @@ function rollTraits(r: RngState): RelicTrait[] {
   return out;
 }
 
-/** The forge: always a relic, never destroys anything; the Material becomes the relic (D-0427). */
-function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
-  const r = s.rng, f = P.forge, g = p.material, d = p.draft;
-  s.gold -= p.gold;
-  const craftsmanship = Math.max(f.floor, Math.min(5, half(p.expected + p.sd * gauss(r))));
-  const first = d.skill ?? (chance(r, f.leanFollow) ? pick(r, g.leans) : pick(r, RELIC_SKILLS));
-  const qualities: Quality[] = [...g.qualities.map(q => ({ ...q })), { group: 'Skill', value: first, star: d.skill ? d.stars : 1 }];
+/**
+ * The draw the forge and a Prestige relic share (forge.md rules 3, 4, 6): Craftsmanship from the bell curve around `expected`
+ * (sd), the Skill quality (the named one, else usually a leaning), maybe a bonus second one, 0–2 unaimed traits. The relic joins
+ * the stock with its `forge` AI request (name and flavor line).
+ */
+function strike(s: GameState, g: Material, type: RelicType, skill: string | null, stars: number, expected: number, sd: number): Relic {
+  const r = s.rng, f = P.forge;
+  const craftsmanship = Math.max(f.floor, Math.min(5, half(expected + sd * gauss(r))));
+  const first = skill ?? (chance(r, f.leanFollow) ? pick(r, g.leans) : pick(r, RELIC_SKILLS));
+  const qualities: Quality[] = [...g.qualities.map(q => ({ ...q })), { group: 'Skill', value: first, star: skill ? stars : 1 }];
   if (chance(r, f.bonusSkill)) { // forge.md rule 3: sometimes a bonus second Skill quality at 1★
     const other = g.leans.filter(x => x !== first);
     qualities.push({ group: 'Skill', value: other.length && chance(r, f.bonusLean) ? pick(r, other) : pick(r, RELIC_SKILLS.filter(x => x !== first)), star: 1 });
   }
   const traits = rollTraits(r);
   const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
-  const relic: Relic = { id, name: relicName(s, id, d.type, lead), type: d.type, star: g.star, level: g.level, craftsmanship, qualities, traits, slot: null, text: g.text };
-  s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);
+  const relic: Relic = { id, name: relicName(s, id, type, lead), type, star: g.star, level: g.level, craftsmanship, qualities, traits, slot: null, text: g.text };
   s.roster.relics.push(relic);
-  s.roster.draft = null;
-  s.roster.forged = { relic: id, expected: round1(p.expected) }; // D-0426 item 5: the reveal and its place choices on the forge screen
-  tally(s, 'forge');
   forgeRequest(s, relic, g.name);
+  return relic;
+}
+
+/** The forge: always a relic, never destroys anything; the Material becomes the relic (D-0427). */
+function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
+  const g = p.material, d = p.draft;
+  s.gold -= p.gold;
+  const relic = strike(s, g, d.type, d.skill, d.stars, p.expected, p.sd), { craftsmanship, qualities, traits } = relic;
+  s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);
+  s.roster.draft = null;
+  s.roster.forged = { relic: relic.id, expected: round1(p.expected) }; // D-0426 item 5: the reveal and its place choices on the forge screen
+  tally(s, 'forge');
   const luck = luckText(craftsmanship, p.expected);
   const used = p.forger.unit ? `${p.forger.name}'s ${p.forger.skill} ${p.forger.level}` : `nobody's ${p.forger.skill}`;
   ev.push({
-    t: 'forge', material: g.id, relic: id, expected: round1(p.expected), craftsmanship,
+    t: 'forge', material: g.id, relic: relic.id, expected: round1(p.expected), craftsmanship,
     text: `Forged ${g.name} into ${relic.name}, a ${d.type} (${p.gold} gold): Craftsmanship ${starText(craftsmanship)}, ${luck} (expected ${round1(p.expected)}★). `
       + `${qualities.map(qualityText).join(', ')}${qualities.length - g.qualities.length > 1 ? ' (a bonus second Skill quality!)' : ''}; `
       + `${traits.length ? `traits ${traits.join(', ')}` : 'no traits'}. Skill used: ${used}.`,
   });
+}
+
+/**
+ * D-0426 item 4 (prestige.md "The ladder"): a Prestige prize relic, finished: a Material rolled at `star` and `level`, struck as the
+ * forge strikes an unaimed draft with no picks (expected Craftsmanship its star, the base spread; no gold, no Smithy, no skill
+ * threshold). Its Type is one an empty open slot asks among its affinities, else one an empty slot asks, else its first affinity,
+ * so it can go into a slot at once (D-0426 item 5). Claude's reading.
+ */
+export function prizeRelic(s: GameState, star: number, level: number): Relic {
+  const id = newId(s, 'g'), rolled = rollMaterial(s.rng, star, level);
+  const g: Material = { id, name: materialName(s, id, materialLead(rolled.qualities)), star, level, ...rolled, text: ticketLine(s, { id, kind: 'material', star }) };
+  const asks = openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
+  const type = g.affinities.find(a => asks.includes(a)) ?? asks[0] ?? g.affinities[0]!;
+  return strike(s, g, type, null, 1, g.star, P.forge.spread.base);
 }
 
 // ------------------------------------------------------------ the forge screen (ids fm fty fsk fst fgo, ARCHITECTURE.md)

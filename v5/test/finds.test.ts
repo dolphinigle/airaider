@@ -1,0 +1,203 @@
+// D-0426 item 4: rare, gated drops with a reveal, and the Prestige carrot ladder. Gating (no Material without the Smithy, no
+// captive without the pens), the drop mix over seeds (loose bounds: drops are mostly gold and goods, a Material is rare, a
+// captive common once the pens stand), the ladder's cycle (small rungs, prizes at known milestones, gated prizes' fallbacks),
+// the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
+import { describe, expect, it } from 'vitest';
+import { P, choices, migrationNotes, needsTargetMigration, newGame, nextRung, step, topBar, upgradeSave } from '../src/engine';
+import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
+import { makeBoard } from '../src/engine/quest';
+import { bankRun } from '../src/engine/quest/run';
+import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, restockMarket, ticketKinds } from '../src/engine/roster';
+import { renderScreen } from '../src/cli/screen';
+import { clone } from '../src/engine/util';
+import type { GameEvent, GameState, Ticket } from '../src/engine/types';
+
+const YARD = "Captives' Yard";
+const finds = (ev: GameEvent[]) => ev.filter((e): e is Extract<GameEvent, { t: 'find' }> => e.t === 'find');
+const plan = (s: GameState, name: GameState['screen']['name'] = 'base'): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, from: 'base' }; return x; };
+/** Every ticket a board's plain drops deal (the War Room's wanted drop off), over `n` boards. */
+function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: number; gold: number } {
+  const out: Ticket[] = [];
+  let slots = 0, filled = 0;
+  for (let i = 0; i < n; i++) for (const q of makeBoard(s)) {
+    slots += P.quest.drops[q.difficulty] ?? 1;
+    for (const node of q.nodes) if (node.drop) { filled++; if (node.drop.kind === 'ticket') out.push(node.drop.ticket); }
+  }
+  return { tickets: out, slots, gold: slots - filled };
+}
+
+describe('D-0426 item 4: drops are gated by the feature and rare', () => {
+  it('no Material without the Smithy and no captive without the pens, from the board, the Market or a ladder prize', () => {
+    const s = newGame({ seed: 4 });
+    s.base.buildings.Market = makeBuilding('Market', 9);
+    expect(ticketKinds(s)).toEqual(['recruit']);
+    const { tickets } = boardTickets(s, 60);
+    for (let i = 0; i < 60; i++) for (const w of restockMarket(s)) if (w.ticket) tickets.push(w.ticket);
+    expect(tickets.length).toBeGreaterThan(100);
+    expect(tickets.every(t => t.kind === 'recruit')).toBe(true);
+    for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);
+  });
+
+  it('over seeds, Unknowns are under half of the drop slots, a Material is rare (a few %), a captive common once the pens stand', () => {
+    let materials = 0, captives = 0, all = 0, slots = 0, gold = 0;
+    for (let seed = 1; seed <= 6; seed++) {
+      const s = newGame({ seed });
+      s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+      s.base.buildings[YARD] = makeBuilding(YARD, 10);
+      const r = boardTickets(s, 40);
+      materials += r.tickets.filter(t => t.kind === 'material').length;
+      captives += r.tickets.filter(t => t.kind === 'captive').length;
+      all += r.tickets.length; slots += r.slots; gold += r.gold;
+    }
+    expect(all / slots).toBeLessThan(0.5);            // mostly gold and goods (P.quest.goldDropShare + goodsDropShare)
+    expect(gold / slots).toBeGreaterThan(0.15);        // a slot that pays gold
+    expect(materials).toBeGreaterThan(0);              // gated, not gone
+    expect(materials / all).toBeLessThan(0.08);        // rare: the weight is 2 of 52 (was 25 of 75)
+    expect(captives / all).toBeGreaterThan(0.2);       // common once the pens stand (D-0428)
+  });
+
+  it('the War Room never targets a Material: no tick choice even with the Smithy, and a ticked recruit never deals one', () => {
+    const s = plan(newGame({ seed: 2 }), 'building');
+    s.screen.id = 'War Room';
+    s.base.buildings['War Room']!.tier = 2;
+    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    const labels = choices(s).filter(c => c.cmd.t === 'target').map(c => (c.cmd as { kind: string }).kind);
+    expect(labels).toContain('recruit');
+    expect(labels).not.toContain('material');
+  });
+});
+
+describe('D-0426 item 4: the Prestige carrot ladder', () => {
+  it('rung timing keeps the 32 + 11k + 0.5k² (+16 from rung 1) curve', () => {
+    expect(rungAt(0)).toBe(32);
+    for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(32 + 11 * k + 0.5 * k * k + 16));
+  });
+
+  it('small rungs (gold, goods) between prizes; the prizes cycle relic, captive, Material, recruit at 3★ and rise by ½★ a round, capped', () => {
+    const L = P.prestige.ladder;
+    expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
+    const prizes = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
+    expect(prizes.slice(0, 8).map(r => r.kind)).toEqual(['relic', 'captive', 'material', 'recruit', 'relic', 'captive', 'material', 'recruit']);
+    expect(prizes.slice(0, 4).every(r => r.star === L.prizeStar)).toBe(true);
+    expect(prizes.slice(4, 8).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
+    expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
+    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'gold' || r.kind === 'goods')).toBe(true);
+  });
+
+  it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Smithy; goods follow the base\'s cost rung', () => {
+    const s = newGame({ seed: 1 }), cap = 8, mat = 12;
+    expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
+    expect(rungFor(s, mat)).toMatchObject({ kind: 'relic', star: rung(mat).star });
+    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: mat } } }).reward).toMatch(/relic \(a material Unknown once a Smithy stands\)/);
+    const t = clone(s);
+    t.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    t.base.buildings[YARD] = makeBuilding(YARD, 10);
+    expect(rungFor(t, cap).kind).toBe('captive');
+    expect(rungFor(t, mat).kind).toBe('material');
+    expect(rungFor(s, 2)).toMatchObject({ kind: 'goods', good: 'wood', amount: rung(2).amount }); // T1 base: wood, 1 WP a unit
+    t.base.buildings['Work Yard']!.tier = 2;
+    expect(['planks', 'stone']).toContain(rungFor(t, 2).good);
+  });
+
+  it('a relic prize is a finished relic in a Type an empty slot asks, with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
+    const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
+    s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
+    const relics = s.roster.relics.length, asks = openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
+    const lines = claimRungs(s, ev);
+    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
+    expect(s.roster.relics).toHaveLength(relics + 1);
+    const x = s.roster.relics.at(-1)!;
+    expect(x.star).toBe(3);
+    expect(asks).toContain(x.type);
+    expect(finds(ev)).toEqual([expect.objectContaining({ at: 'prize', kind: 'relic', ref: x.id, headline: 'A Prestige prize: a 3★ relic!' })]);
+    expect(findView(s, finds(ev)[0]!)?.where).toMatch(/Stock/);
+    const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];
+    t.base.prestige.rungs = 0; t.base.prestige.held = rungAt(0);
+    claimRungs(t, ev2);
+    expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', star: 3, from: 'prestige' });
+    expect(finds(ev2)[0]).toMatchObject({ at: 'prize', kind: 'recruit', ref: t.roster.tickets.at(-1)!.id });
+  });
+
+  it('a small rung has no find moment; the top bar and the header name what the next rung pays and the next prize', () => {
+    const s = newGame({ seed: 1 }), ev: GameEvent[] = [];
+    s.base.prestige.rungs = 1; s.base.prestige.held = rungAt(1);
+    claimRungs(s, ev);
+    expect(finds(ev)).toEqual([]);
+    const g = topBar(s).goal;
+    expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rung(2).amount} wood` });
+    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic' });
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`Next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rung(2).amount} wood · prize at ◆${rungAt(4)}: a 3★ relic`);
+    s.base.prestige.rungs = 4;
+    expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
+  });
+});
+
+describe('D-0426 item 4: each rare find gets a reveal moment', () => {
+  it('rare: every Material and relic, a recruit or captive at P.finds.revealStar when met, an Unknown at P.finds.ticketStar floor when found', () => {
+    expect(rareReveal('material', 1)).toBe(true);
+    expect(rareReveal('relic', 1)).toBe(true);
+    expect(rareReveal('recruit', P.finds.revealStar - 0.5)).toBe(false);
+    expect(rareReveal('captive', P.finds.revealStar)).toBe(true);
+    expect(rareTicket({ kind: 'material', star: 1 })).toBe(true);
+    expect(rareTicket({ kind: 'recruit', star: 1.5 })).toBe(false);
+    expect(rareTicket({ kind: 'recruit', star: P.finds.ticketStar })).toBe(true);
+    expect(findHeadline('reveal', 'material', 4)).toBe('A 4★ Material!');
+    expect(findHeadline('reveal', 'recruit', 3.5)).toBe('A 3½★ recruit!');
+    expect(findHeadline('drop', 'material', 1)).toBe('A rare find: a material Unknown!');
+  });
+
+  it('identifying a material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
+    let s = plan(newGame({ seed: 5 }), 'unknowns');
+    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest');
+    s.roster.tickets.push(m, hi);
+    let r = step(s, { t: 'reveal', ticket: m.id });
+    const f = finds(r.events)[0]!;
+    expect(f).toMatchObject({ at: 'reveal', kind: 'material', ref: r.state.roster.materials.at(-1)!.id });
+    expect(f.headline).toMatch(/^A \d(½)?★ Material!$/);
+    expect(findView(r.state, f)?.name).toContain(r.state.roster.materials.at(-1)!.name);
+    s = r.state;
+    r = step(s, { t: 'reveal', ticket: hi.id });
+    expect(finds(r.events)[0]).toMatchObject({ at: 'reveal', kind: 'recruit', ref: r.state.roster.met.at(-1)!.id });
+    for (let seed = 1; seed <= 12; seed++) {
+      const x = plan(newGame({ seed }), 'unknowns'), lo = newTicket(x, 'recruit', 1, 1, 'inn');
+      x.roster.tickets.push(lo);
+      const y = step(x, { t: 'reveal', ticket: lo.id });
+      const star = y.state.roster.met.at(-1)!.star;
+      expect(finds(y.events).length, `seed ${seed} met at ${star}`).toBe(star >= P.finds.revealStar ? 1 : 0);
+    }
+  });
+
+  it('a rare Unknown come home from a quest gets its moment (the event, the Reward screen in the text UI); a plain one does not', () => {
+    const s = newGame({ seed: 6 });
+    const q = s.quest.board[0]!, plain = newTicket(s, 'recruit', 1, 3, 'quest'), rare = newTicket(s, 'material', 1, 3, 'quest');
+    s.quest.run = { quest: q, squad: [], at: q.nodes.length, hp: {}, banked: { gold: 10, goods: {}, tickets: [plain, rare] }, result: 'win', log: [], injuries: {}, deaths: [], skillUse: {}, paid: null } as unknown as GameState['quest']['run'];
+    const ev: GameEvent[] = [];
+    bankRun(s, ev);
+    expect(finds(ev)).toEqual([expect.objectContaining({ at: 'drop', kind: 'material', ref: rare.id, headline: 'A rare find: a material Unknown!' })]);
+    expect(rareDrops([plain, rare]).map(x => x.ticket.id)).toEqual([rare.id]);
+    s.phase = 'reward'; s.screen = { name: 'reward' };
+    expect(renderScreen(s, [])).toContain('*** A RARE FIND: A MATERIAL UNKNOWN! ***');
+    s.phase = 'plan'; s.screen = { name: 'unknowns', from: 'base' };
+    expect(renderScreen(s, [])).toMatch(/Unidentified material.*RARE FIND/);
+  });
+});
+
+describe('D-0426 item 4: an old save with a ticked Material target loads', () => {
+  it('the tick is cleared (the loaders back the save up first and say so), the rest stays, and twice is a no-op', () => {
+    const old = newGame({ seed: 8 }) as unknown as Record<string, any>;
+    old.quest.target = { kinds: ['recruit', 'material'], good: null };
+    old.roster.tickets.push({ id: 't900', kind: 'material', star: 1.5, level: 3, text: 'Unidentified material ★½: a lump', from: 'quest', week: 1 });
+    const raw = JSON.stringify(old), save = JSON.parse(raw) as GameState;
+    expect(needsTargetMigration(save)).toBe(true);
+    expect(migrationNotes(raw, save).join(' ')).toMatch(/War Room no longer targets them, so its Material tick is cleared/);
+    const up = upgradeSave(save);
+    expect(up.quest.target.kinds).toEqual(['recruit']);
+    expect(up.roster.tickets.at(-1)).toMatchObject({ id: 't900', kind: 'material' }); // old material Unknowns are kept
+    expect(up.rng).toEqual(save.rng);
+    expect(JSON.stringify(upgradeSave(up))).toBe(JSON.stringify(up));
+    expect(migrationNotes(JSON.stringify(up), up).join(' ')).not.toMatch(/Material tick/);
+    expect(choices(up).length).toBeGreaterThan(0);
+  });
+});

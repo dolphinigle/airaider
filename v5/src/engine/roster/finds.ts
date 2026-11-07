@@ -1,0 +1,58 @@
+// engine/roster/finds: rare finds and their reveal moment (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence
+// exciting", "HIGH STAR TICKETS are rare and exciting", "Each rare find gets a clear reveal"). A find is rare when it is a Material
+// (every one), a relic a Prestige prize pays, or a recruit or captive at a high star (P.finds). The engine words a short headline
+// ("A 4★ Material!") and pushes a `find` event beside the event that made it; both UIs show it (the CLI prints it framed, the GUI
+// opens a reveal card) and read the thing itself by `ref` for its name and line as they stand now, so an AI name or flavor line
+// that lands later shows there (the AI is optional flavor; the headline never waits on it).
+
+import { P } from '../params';
+import type { FindAt, FindKind, GameEvent, GameState, Ticket } from '../types';
+import { starText } from '../text';
+import { materialSummary } from './forge';
+import { relicSummary, unitSummary } from './index';
+
+const WORD: Record<FindKind, string> = { recruit: 'recruit', captive: 'captive', material: 'Material', relic: 'relic' };
+/** A star as a number for a headline and a rung's prize ("4★", "3½★"; the screens' ★★★★ rows stay for lists). */
+export const starNum = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
+
+/** A rare Unknown (D-0426 item 4): every material one, a recruit or captive whose floor star is P.finds.ticketStar or more. */
+export const rareTicket = (t: Pick<Ticket, 'kind' | 'star'>): boolean => t.kind === 'material' || t.star >= P.finds.ticketStar;
+/** A rare reveal (D-0426 item 4): every Material and relic, a recruit or captive met at P.finds.revealStar or more. */
+export const rareReveal = (kind: FindKind, star: number): boolean => kind === 'material' || kind === 'relic' || star >= P.finds.revealStar;
+
+/** The engine's headline for a find: "A rare find: a material Unknown!", "A 3½★ recruit!", "A Prestige prize: a 3★ relic!". */
+export function findHeadline(at: FindAt, kind: FindKind, star: number): string {
+  if (at === 'drop') return `A rare find: ${kind === 'material' ? 'a material Unknown' : `a ${starNum(star)} ${kind} Unknown`}!`;
+  if (at === 'prize') return `A Prestige prize: a ${starNum(star)} ${kind === 'relic' ? 'relic' : `${kind} Unknown`}!`;
+  return `A ${starNum(star)} ${WORD[kind]}!`;
+}
+
+/** Push a find's event: its headline, then `detail` (what it is, where it waits). */
+export function pushFind(ev: GameEvent[], at: FindAt, kind: FindKind, star: number, ref: string, detail: string): void {
+  const headline = findHeadline(at, kind, star);
+  ev.push({ t: 'find', at, kind, star, ref, headline, detail, text: `*** ${headline.toUpperCase()} *** ${detail}` });
+}
+
+/** The rare Unknowns among some come home (the Reward screen's highlight, both UIs): each with its headline. */
+export const rareDrops = (tickets: readonly Ticket[]): { ticket: Ticket; headline: string }[] =>
+  tickets.filter(rareTicket).map(ticket => ({ ticket, headline: findHeadline('drop', ticket.kind, ticket.star) }));
+
+/**
+ * A find as it stands now, by its ref (both UIs' reveal card): its name and lines (summary, the AI's flavor line or the line the
+ * Unknown carried), and where it waits. Null once it is gone (sold, revealed into something else, let go).
+ */
+export function findView(s: GameState, f: { kind: FindKind; ref: string }): { name: string; lines: string[]; where: string } | null {
+  const ro = s.roster;
+  const t = ro.tickets.find(x => x.id === f.ref);
+  if (t) return { name: t.text, lines: [`Lv ${t.level}, floor ${starText(t.star)} (the reveal climbs from it, never below)`], where: 'Unknowns: meet or identify it' };
+  const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
+  if (m) {
+    const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
+    return { name: m.name, lines: [unitSummary(m), ...(m.backstory ? [m.backstory] : [])], where };
+  }
+  const g = ro.materials.find(x => x.id === f.ref);
+  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands' };
+  const r = ro.relics.find(x => x.id === f.ref);
+  if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type' };
+  return null;
+}

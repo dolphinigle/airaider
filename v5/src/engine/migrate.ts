@@ -170,6 +170,20 @@ export function migrateForge<T>(input: T): T {
   return s as T;
 }
 
+// ------------------------------------------------------------ D-0426 item 4: a Material is a rare find, never a War Room target
+
+/** D-0426 item 4: true when the War Room still ticks Materials (a ticked kind guaranteed one a week; Materials are rare finds now). */
+export function needsTargetMigration(s: unknown): boolean {
+  return isObj(s) && isObj(s.quest) && isObj(s.quest.target) && Array.isArray(s.quest.target.kinds) && s.quest.target.kinds.includes('material');
+}
+/** D-0426 item 4: a copy with the War Room's Material tick cleared (its other ticks and wanted good stay; Unknowns held are untouched). */
+export function migrateTargets<T>(input: T): T {
+  if (!needsTargetMigration(input)) return input;
+  const s = JSON.parse(JSON.stringify(input)) as Obj, q = s.quest as Obj, t = q.target as Obj;
+  t.kinds = (t.kinds as unknown[]).filter(k => k !== 'material');
+  return s as T;
+}
+
 // ------------------------------------------------------------ D-0427 (D-0431): Type-gated slots, the equipped slot
 
 const HOUSING = ['Dormitory', 'Captive Quarters'];
@@ -322,6 +336,7 @@ export function migrationNotes(raw: string, s: GameState): string[] {
     const c = slotChanges(migrateForge(renameThralls(s)));
     notes.push(`Relic slots ask for a Type again (D-0427): ${c.dealt} slot${c.dealt === 1 ? ' is' : 's are'} dealt a Type (an old Type want becomes its slot's Type, and a random quality want takes its place)${c.kept ? `; ${c.kept} placed relic${c.kept === 1 ? ' keeps its place' : 's keep their place'} (the slot also takes its Type)` : ''}; ${c.mercs ? `${c.mercs} merc${c.mercs === 1 ? ' gets' : 's get'} an empty equipped relic slot` : 'every merc has an equipped relic slot'}.`);
   }
+  if (needsTargetMigration(migrateForge(renameThralls(s)))) notes.push('Materials are rare finds now (D-0426): the War Room no longer targets them, so its Material tick is cleared (Materials still drop from quests and sell at the Market, rarely; material Unknowns you hold stay).');
   if (!s.calendar) { // D-0426
     const v = calendarView(s);
     notes.push(`The calendar starts (D-0426): week ${s.week} is ${v.label}; in ${P.calendar.seasons.filter(x => x.halt).map(x => x.name).join(', ')} no food is gathered${v.next ? ` (next: weeks ${v.next.from} to ${v.next.to})` : ''}, so stock Food. Food is now a requirement: a merc short of Food ${P.food.leaveAt} weeks in a row leaves (the count starts at 0 now).`);

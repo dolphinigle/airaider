@@ -130,6 +130,25 @@ button { font: inherit; color: inherit; }
 .ai-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
 .ai-row small { flex-basis: 100%; text-align: center; }
 
+/* D-0426 item 4: the next goal and its prize in the top bar; a rare find's reveal (above the screen, never over a button) */
+.stat.goal { max-width: 360px; }
+.stat.goal b { font: 600 .9rem var(--body); white-space: normal; line-height: 1.25; }
+.stat.goal.prize b { color: #ffe6a6; }
+.stat.goal small { font-size: .74rem; color: #ffe6a6; line-height: 1.25; }
+.finds { display: grid; gap: 8px; margin: 0 0 12px; }
+.find { display: flex; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 9px; background: #fff6dc; color: #2a2116; border: 2px solid #c99a2e; box-shadow: 0 3px 12px rgba(120, 85, 20, .25); animation: tin .25s ease-out; }
+.find.material, .find.relic { background: #f1ecff; border-color: #7b5fc4; box-shadow: 0 3px 12px rgba(70, 40, 140, .25); }
+.find-icon { font-size: 2rem; line-height: 1; }
+.find-body { flex: 1; display: grid; gap: 2px; min-width: 0; }
+.find-head { font: 700 1.15rem var(--body); color: #6a3f00; }
+.find.material .find-head, .find.relic .find-head { color: #3d2580; }
+.find .note { color: #4a3e2c; margin: 0; }
+.find-where { margin: 0; font-size: .85rem; color: #5a4a30; }
+.find .btn { flex: none; }
+.chip.rare { background: #fff0c2; color: #6a3f00; border-color: #c99a2e; }
+.rare-drop { margin: 0 0 12px; }
+@media (max-width: 640px) { .find { flex-wrap: wrap; } .find-icon { font-size: 1.5rem; } }
+
 /* toasts */
 .toasts { position: fixed; right: 16px; bottom: 16px; display: grid; gap: 6px; z-index: 30; max-width: min(420px, calc(100vw - 32px)); }
 .toast { background: rgba(35, 32, 27, .92); color: #fff; padding: 7px 12px; border-radius: 7px; font-size: .86rem; box-shadow: 0 4px 14px rgba(0,0,0,.3); animation: tin .2s ease-out; }

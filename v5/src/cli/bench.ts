@@ -74,7 +74,10 @@ interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; 
 /** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
 interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
 
-interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState }
+/** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
+ *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
+interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number> }
+interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen }
 
 const wpOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
@@ -146,6 +149,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
   const winterFood: number[] = []; // D-0426
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
+  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {} }, ticketSeen = new Set<string>();
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
     const cs = choices(s), c = autoPick(s, cs);
@@ -164,6 +168,18 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       forged++; forgeGold += before - r.state.gold;
     }
     for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
+    // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
+    if (finds.pensWeek == null && r.state.base.buildings["Captives' Yard"]) finds.pensWeek = r.state.week;
+    if (finds.smithyWeek == null && r.state.base.buildings.Smithy) finds.smithyWeek = r.state.week;
+    for (const t of r.state.roster.tickets) {
+      if (ticketSeen.has(t.id)) continue;
+      ticketSeen.add(t.id);
+      const by = (finds.tickets[t.kind] ??= {});
+      by[t.from] = (by[t.from] ?? 0) + 1;
+      if (t.kind === 'material' && finds.firstMaterial == null) finds.firstMaterial = r.state.week;
+      if (t.kind === 'captive') { if (finds.pensWeek != null) finds.captivesAfterPens++; else finds.captivesBefore++; }
+    }
+    for (const e of r.events) if (e.t === 'find') { const k = `${e.at} ${e.kind}`; finds.events[k] = (finds.events[k] ?? 0) + 1; }
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
     // D-0428, BT-011: the pens' signals: Pit lesson XP (a captive's xp event), captive sales, Captive buyer deals
     for (const e of r.events) {
@@ -210,7 +226,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
   const left = s.roster.fallen.filter(f => f.cause === 'hunger').length; // D-0426: mercs gone over Food (not deaths)
-  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s };
+  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s, finds };
 }
 
 /** Longest run of weeks where `f` holds. */
@@ -353,6 +369,24 @@ function forgeTable(runs: SeedRun[]): string {
 }
 
 /**
+ * D-0426 item 4 (rare gated drops; numbers untuned): per seed, the Unknowns gained by kind and source, Materials found (rare; only
+ * once the Smithy stands) and the first one's week, the captive Unknowns gained after the pens stood (common) and before (must be
+ * none), and the rare-find moments by where (drop, reveal, prize) and kind.
+ */
+function findsTable(runs: SeedRun[]): string {
+  const src = (x: Record<string, number> | undefined): string => (x ? Object.entries(x).map(([k, v]) => `${k} ${v}`).join(', ') : '0');
+  const n = (x: Record<string, number> | undefined): number => Object.values(x ?? {}).reduce((a, b) => a + b, 0);
+  return runs.map(r => {
+    const f = r.finds;
+    return [
+      `seed ${r.seed}: Unknowns gained: recruit ${n(f.tickets.recruit)} (${src(f.tickets.recruit)}) · captive ${n(f.tickets.captive)} (${src(f.tickets.captive)}) · material ${n(f.tickets.material)} (${src(f.tickets.material)})`,
+      `  Materials found ${n(f.tickets.material)} (first week ${f.firstMaterial ?? '-'}; Smithy from week ${f.smithyWeek ?? '- (never built)'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
+      `  rare-find moments: ${Object.entries(f.events).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`,
+    ].join('\n');
+  }).join('\n');
+}
+
+/**
  * D-0428, BT-011 (numbers untuned): what the pens did, all seeds: where the Captives' Yard stood, captives held, the skill XP the
  * Pit taught them, captives sold at the Market floor, sold to a Captive buyer, upgraded to thralls, the captive tickets bought at
  * the Market, and the gold they brought net of those tickets.
@@ -383,6 +417,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(forgeTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');
   console.log(pensTable(runs));
+  console.log('\nFinds (D-0426 item 4: rare gated drops, the Prestige prizes):');
+  console.log(findsTable(runs));
   console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
   console.log(avenueTable(runs, weeks));
   const totalWeeks = runs.reduce((a, r) => a + r.weeks.length, 0), secs = runs.reduce((a, r) => a + r.seconds, 0);

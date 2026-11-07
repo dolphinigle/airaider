@@ -135,7 +135,7 @@ describe('D-0427: Gear is removed; relics lose subtypes; relic Unknowns become m
     expect(up.roster.tickets[0]!.kind).toBe('material');
     expect(up.roster.mercs[0]!.roomAsk).toEqual(['Restraint']); // D-0431: the Subtype want's Type want became the room slot's Type
     expect(up.roster.mercs[0]!.wants.some(w => (w.group as string) === 'Type')).toBe(false);
-    expect(up.quest.target.kinds).toEqual(['material']);
+    expect(up.quest.target.kinds).toEqual([]); // D-0427 made the relic tick a Material one; D-0426 item 4 clears it (no Material target)
     expect(up.ai.requests.some(r => r.id === 'relic:r92' || r.id === 'forge:g90' || r.id === 'material:g91')).toBe(false);
     expect(up.rng).toEqual(save.rng); // the migration never draws from the game's rng
     expect(JSON.stringify(upgradeSave(up))).toBe(text); // twice is a no-op

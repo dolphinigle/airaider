@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { aiRequests, choices, migrationNotes, newGame, step, upgradeSave } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
-import { TopBar, StartScreen, Toasts, type Toast } from './shell';
+import { FindBanner, TopBar, StartScreen, Toasts, type Find, type Toast } from './shell';
 import { Board } from './screens/Board';
 import { BaseGrid } from './screens/Base';
 import { Run } from './screens/Run';
@@ -70,7 +70,7 @@ const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens,
 };
 
-const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen']);
+const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen', 'find']); // D-0426 item 4: a find shows in its own card (FindBanner), not a toast
 
 export function App() {
   const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
@@ -78,6 +78,7 @@ export function App() {
   const gameRef = useRef<GameState | null>(null);
   const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
   const [toasts, setToasts] = useState<Toast[]>([]);
+  const [finds, setFinds] = useState<Find[]>([]); // D-0426 item 4: the rare finds not yet closed (shown once the run has played out)
   const toastId = useRef(1);
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
@@ -103,12 +104,14 @@ export function App() {
     const r = step(g, cmd);
     gameRef.current = r.state;
     setGame(r.state);
+    const found = r.events.filter((e): e is Find => e.t === 'find');
+    if (found.length) setFinds(f => [...f, ...found]);
     return r;
   }, []);
   const send = useCallback((c: Choice) => { const r = act(c.cmd); if (r) toast(r.events); }, [act, toast]);
 
-  const begin = (seed: number): void => { setRunHold(false); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
-  const resume = (g: GameState): void => { setRunHold(false); setGame(g); };
+  const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
+  const resume = (g: GameState): void => { setRunHold(false); setFinds([]); setGame(g); };
 
   // a new screen opens at its top (the page keeps its scroll otherwise: a row clicked low on the Roster opened the card mid-page)
   const screenKey = game ? `${game.phase === 'run' || runHold ? 'run' : game.screen.name}:${game.screen.id ?? ''}` : '';
@@ -130,6 +133,7 @@ export function App() {
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
       <main className="stagewrap">
+        {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
         {showRun
           ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
           : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}

@@ -1,0 +1,77 @@
+// GUI check, rare finds and the Prestige prizes (D-0426 item 4): loads the saves `npx tsx test/gui/finds-save.ts <dir>` writes. On the
+// Unknowns save: the top bar's next goal and what it pays, and the next prize; the Unknowns list marks the rare Unknowns; identifying the
+// material Unknown opens its find card (the engine's headline, the Material's name and where it waits) above the screen, which closes;
+// meeting the 3★ recruit opens one too; then phone width. On the Reward save: the rare drop's highlighted line.
+//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/finds.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
+// The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
+import { chromium } from 'playwright';
+import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+mkdirSync(OUT, { recursive: true });
+const cache = join(homedir(), '.cache', 'ms-playwright');
+const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()
+  .map(d => join(cache, d, 'chrome-headless-shell-linux64', 'chrome-headless-shell')).find(existsSync) : undefined;
+let browser;
+try { browser = await chromium.launch(); } catch { browser = await chromium.launch({ executablePath: process.env.PW_CHROME ?? shell }); }
+const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+const page = await ctx.newPage();
+const errors = [], fails = [];
+page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+page.on('pageerror', e => errors.push(String(e)));
+let n = 0;
+const shot = async (name, full = true) => { const f = join(OUT, `n${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
+const click = sel => page.locator(sel).first().click();
+const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
+const load = async (file, wait) => {
+  await page.goto(URL);
+  await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
+  await page.reload();
+  await click('button:has-text("Continue")');
+  await page.waitForSelector(wait);
+};
+
+await load('finds-unknowns.json', '.tile');
+const goal = page.locator('[data-testid="next-goal"]');
+check(/◆72: 10 wood/.test(await goal.innerText()), 'the top bar names the next rung and what it pays (◆72: 10 wood)');
+const prize = page.locator('[data-testid="next-prize"]');
+check((await prize.count()) === 1 && /prize ◆100: a 3★ relic/.test(await prize.innerText()), 'the top bar names the next prize (◆100: a 3★ relic)');
+await page.locator('header.gamebar').screenshot({ path: join(OUT, `n${String(++n).padStart(2, '0')}-topbar-prize.png`) });
+console.log(join(OUT, `n${String(n).padStart(2, '0')}-topbar-prize.png`));
+
+await click('.door:has-text("Unknowns")');
+await page.waitForSelector('text=to reveal');
+check((await page.locator('.chip.rare').count()) === 2, 'the Unknowns list marks both rare Unknowns');
+check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');
+await click('tr:has-text("material") button:has-text("Identify")');
+await page.waitForSelector('[data-testid="finds"]');
+const card = await page.locator('[data-testid="finds"]').innerText();
+check(/A \d(½)?★ Material!/.test(card) && /forge it at the Smithy/.test(card), 'identifying the material opens its find card (headline, where it waits)');
+await shot('find-material');
+await click('[data-testid="finds"] button:has-text("Got it")');
+check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it closes the find card');
+await click('tr:has-text("recruit") button:has-text("Meet")');
+await page.waitForSelector('[data-testid="finds"]');
+check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the 3★ recruit opens its find card');
+await page.setViewportSize({ width: 390, height: 844 });
+await shot('find-phone');
+const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+check(!wide, 'no horizontal scroll at phone width');
+await page.setViewportSize({ width: 1366, height: 900 });
+
+await load('finds-reward.json', 'text=Brought home');
+const drops = page.locator('[data-testid="rare-drop"]');
+check((await drops.count()) === 1 && /A rare find: a material Unknown!/.test(await drops.innerText()), 'the Reward screen highlights the rare drop (one, the material Unknown)');
+await shot('reward-rare');
+
+await browser.close();
+if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));
+if (errors.length || fails.length) process.exit(1);
+console.log('ok: every step happened, no console errors');

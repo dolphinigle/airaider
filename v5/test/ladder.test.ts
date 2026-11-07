@@ -1,7 +1,7 @@
 // D-0422 (D-0363, D-0366, D-0367; BT-001, BT-003, BT-005): the Prestige ladder, no Prestige for a standing base, the Scribe starter,
 // the odds text and the squad-size threat.
 import { describe, expect, it } from 'vitest';
-import { P, choices, newGame, nextRung, oddsText, rung, rungsPaid, step, topBar } from '../src/engine';
+import { P, choices, newGame, nextRung, oddsText, rung, rungFor, rungsPaid, step, topBar } from '../src/engine';
 import { claimRungs } from '../src/engine/base';
 import { makeFoes } from '../src/engine/fight';
 import type { GameEvent, GameState } from '../src/engine/types';
@@ -26,12 +26,12 @@ describe('D-0363: no Prestige for a standing base', () => {
 });
 
 describe('D-0367: the Prestige ladder', () => {
-  it('rungs rise with held; the first is a 3★ recruit Unknown, then gold, wood, captive and recruit Unknowns cycle', () => {
+  it('rungs rise with held; the first is a 3★ recruit Unknown, then gold and goods with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     expect(ks[0]).toMatchObject({ at: 32, kind: 'recruit', star: 3 });
     expect(ks[1]!.at - ks[0]!.at).toBeGreaterThanOrEqual(P.prestige.ladder.afterFirst); // E-0102: rung 1 sits beyond the second Prestige source's lump
-    expect(ks.slice(1, 7).map(r => r.kind)).toEqual(['gold', 'wood', 'captive', 'gold', 'wood', 'recruit']);
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
     expect(ks[29]!.at).toBeGreaterThan(500);
   });
 
@@ -43,7 +43,7 @@ describe('D-0367: the Prestige ladder', () => {
     expect(pay(s)).toEqual([]);
   });
 
-  it('crossing a rung pays it once: a ticket from "prestige", or gold, or wood; a fall in held takes nothing back and re-crossing pays nothing', () => {
+  it('crossing a rung pays it once: a ticket from "prestige", or gold, or goods (wood at a tier-1 base); a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
     s.base.prestige.held = rung(0).at;
     expect(pay(s)).toHaveLength(1);
@@ -62,7 +62,7 @@ describe('D-0367: the Prestige ladder', () => {
     s.base.prestige.held = rung(2).at;
     const wood = s.stock.wood ?? 0;
     pay(s);
-    expect(s.stock.wood).toBe(wood + rung(2).amount);
+    expect(s.stock.wood).toBe(wood + rungFor(s, 2).amount);
   });
 
   it('one big jump pays every rung it crosses, in order', () => {

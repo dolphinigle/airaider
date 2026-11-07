@@ -4,7 +4,7 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -50,7 +50,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
             const rv = findChoice(cs, 'reveal', c => c.ticket === t.id), sell = sellOf(t.id);
             return (
               <tr key={t.id}>
-                <td>{KIND_ICON[t.kind]} {t.text}</td>
+                <td>{KIND_ICON[t.kind]} {t.text}{rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>}</td>
                 <td>{KIND_WORD[t.kind]} <span className="stars">{starText(t.star)}</span></td>
                 <td className="num">{t.level}</td>
                 <td className="note">{cap(t.from)}, wk {t.week}</td>

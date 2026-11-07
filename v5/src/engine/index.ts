@@ -7,7 +7,7 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
-import { clampXp, migrateCaptives, migrateForge, migrateSlots, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
+import { clampXp, migrateCaptives, migrateForge, migrateSlots, migrateTargets, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsTargetMigration, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, dealAsk, newRoster, rollWeak, rosterChoices, starters } from './roster';
@@ -21,19 +21,21 @@ export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
-export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename } from './migrate';
+export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsTargetMigration, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   foodCountNote, foodCounts, hungerStatus, leavingMercs,
+  findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
 export type { ForgePreview, Forger } from './roster';
-export { nextRung, rung, rungFor, rungsPaid } from './base';
+export { nextRung, rung, rungAt, rungFor, rungsPaid } from './base';
+export type { Rung, RungView } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
@@ -98,6 +100,8 @@ export function upgradeSave(input: GameState): GameState {
   if (needsCaptiveMigration(input)) input = migrateCaptives(input);
   // D-0427: Gear removed (kits discarded), old materials made Materials, relic subtypes and relic Unknowns retired
   if (needsForgeMigration(input)) input = migrateForge(input);
+  // D-0426 item 4: Materials are rare finds, never a War Room target (an old Material tick, or a relic one made a Material tick above, is cleared)
+  if (needsTargetMigration(input)) input = migrateTargets(input);
   // D-0427 (D-0431): relic slots ask a Type again; a placed relic keeps its place (the slot is dealt to take it); every merc gets an equipped slot
   if (needsSlotMigration(input)) { input = migrateSlots(input); syncWorn(input); }
   // D-0390: a bar that banked past one full bar is cut to one (the loaders back the save up and say so first: `migrationNotes`)

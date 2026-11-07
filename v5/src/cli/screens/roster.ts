@@ -5,7 +5,7 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attr, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
-  equipText, hungerStatus, relicIn, slotOpen, slotScore, slotWants, unfitText,
+  equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
@@ -94,7 +94,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   },
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}`));
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''}`)); // D-0426 item 4
     out.push(...metLines(s));
     if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them at the Smithy (base: forge)' : 'forge them once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));

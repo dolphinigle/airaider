@@ -1466,7 +1466,7 @@ function marketAct(s: GameState): Act | null {
   // BT-011 (D-0438): the ignoring player houses no captive and no Material, so it buys neither ticket, plain or premium
   const houses = (k: string): boolean => HABITS.ignoreOptional && (k === 'captive' || k === 'material') ? false
     : k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
-    : k === 'relic' ? openSlots(s).some(x => !relicIn(s, x)) : s.roster.materials.length < HABITS.keepMaterials;
+    : s.roster.materials.length < HABITS.keepMaterials; // a material Unknown (D-0427: no relic Unknown)
   // a plain ticket needs a place only for what must be housed at once: a recruit a room, a captive a pen (a Stranger kept into
   // full pens sells back at its floor, half the Market's markup lost); the ignoring player buys no material ticket either
   const plainHouses = (k: string): boolean => k === 'recruit' || k === 'captive' || (HABITS.ignoreOptional && k === 'material') ? houses(k) : true;

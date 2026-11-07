@@ -255,11 +255,11 @@ export function hungerPreview(s: GameState, expected: WeekPreview = previewWeek(
  * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports); D-0426: the calendar
  * (season, week of the year, the halt now or forecast within P.calendar.forecastWeeks).
  */
-export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: { at: number; reward: string; left: number }; morale: number; terror: number | null; levelCap: number; calendar: CalendarView } {
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: ReturnType<typeof nextRung>; morale: number; terror: number | null; levelCap: number; calendar: CalendarView } {
   const ms = s.roster.mercs, cs = s.roster.thralls, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
-    goal: nextRung(s), // D-0367: the visible Prestige goal, from week one
+    goal: nextRung(s), // D-0367: the visible Prestige goal, from week one; D-0426 item 4: what it pays, and the next big prize (`next`) when it is a small rung
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
     calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast

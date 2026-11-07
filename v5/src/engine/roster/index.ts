@@ -27,6 +27,8 @@ import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText,
 export * from './forge';
 export * from './captives';
 export * from './hunger';
+export * from './finds';
+import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { NEED_OF, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
@@ -639,6 +641,8 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
     result = `${g.name} ${starText(star)} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
   }
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${t.text} → ${result}` });
+  // D-0426 item 4: a rare reveal (every Material, a high-star recruit or captive) gets its moment in both UIs
+  if (rareReveal(t.kind, star)) pushFind(ev, 'reveal', t.kind, star, t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id, result);
 }
 
 // ------------------------------------------------------------ art (D-0327)

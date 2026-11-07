@@ -7,7 +7,7 @@ import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
-import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
+import { attr, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
 
@@ -208,4 +208,6 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
+  // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
+  for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${t.text} (Lv ${t.level}; see Unknowns).`);
 }

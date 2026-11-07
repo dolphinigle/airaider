@@ -2,12 +2,13 @@
 // the save menu (export, import, back to the title), the start screen (new game with a seed, continue, import) and the toasts.
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
-import type { GameState } from '../engine/types';
-import { stockSummary, topBar, upgradeSave } from '../engine/index';
+import type { GameEvent, GameState } from '../engine/types';
+import { findView, stockSummary, topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { clearMigrationNote, loadSave, migrationNote, type Prefs } from './App';
 import { SoundControl } from './sound';
-import { r1 } from './look';
+import { KIND_ICON, r1 } from './look';
+import { Stars } from './ui';
 import { AiLog } from './ai-log';
 
 
@@ -84,7 +85,12 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
       <button type="button" className="prestige-stat" onClick={onPrestige} disabled={!onPrestige} aria-label="Prestige sources" title={`See where Prestige comes from. Next goal: Prestige ${b.goal.at} (${b.goal.left} to go) pays ${b.goal.reward}.`}>
         {p ? stat('Prestige', `${p.held} · ${p.inUse} used`, undefined, '◆') : stat('Prestige', 'closed', 'Build the Library to open research and Prestige', '◆')}
       </button>
-      {stat('Next goal', `◆${b.goal.at}: ${b.goal.reward}`, `${b.goal.left} Prestige to go. Reaching a goal pays once; Prestige is held, not spent.`, '🎯')}
+      {/* D-0426 item 4: the next rung and what it pays; when it is a small rung, the next big prize too */}
+      <div className={`stat goal${b.goal.prize ? ' prize' : ''}`} data-testid="next-goal" title={`${b.goal.left} Prestige to go. Reaching a goal pays once; Prestige is held, not spent.${b.goal.next ? ` The next prize is at Prestige ${b.goal.next.at} (${b.goal.next.left} to go).` : ''}`}>
+        <span>🎯 Next goal</span>
+        <b>◆{b.goal.at}: {b.goal.reward}{b.goal.prize ? ' 🎁' : ''}</b>
+        {b.goal.next && <small data-testid="next-prize">🎁 prize ◆{b.goal.next.at}: {b.goal.next.reward}</small>}
+      </div>
       {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
       {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No thralls' : 'Average Terror of the thralls', '⛓️')}
       {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}
@@ -148,6 +154,39 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         </div>
         {msg && <p className="note bad">{msg}</p>}
       </div>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------ D-0426 item 4: a rare find's reveal moment
+
+export type Find = Extract<GameEvent, { t: 'find' }>;
+/**
+ * The rare finds of the last steps (the engine's `find` events), each until the player closes it: the engine's headline, then the
+ * thing as it stands now (findView: its name and line, which the AI may still be writing, and where it waits). In the page flow,
+ * above the screen, so it never covers a button. The text UI prints the same events.
+ */
+export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[]; onClose: (i: number) => void }) {
+  if (!finds.length) return null;
+  return (
+    <div className="finds" aria-live="polite" data-testid="finds">
+      {finds.slice(0, 3).map((f, i) => {
+        const v = findView(s, f);
+        return (
+          <div key={`${f.ref}:${f.at}:${i}`} className={`find ${f.kind}`} role="status">
+            <div className="find-icon" aria-hidden>{f.at === 'prize' ? '🎁' : KIND_ICON[f.kind] ?? '✨'}</div>
+            <div className="find-body">
+              <div className="find-head">{f.headline} <Stars n={f.star} /></div>
+              {v ? <>
+                <b>{v.name}</b>
+                {v.lines.map((l, k) => <p key={k} className="note">{l}</p>)}
+                <p className="find-where">{v.where}</p>
+              </> : <p className="note">{f.detail}</p>}
+            </div>
+            <button type="button" className="btn small" onClick={() => onClose(i)}>Got it{finds.length > 1 ? ` (${finds.length - 1} more)` : ''}</button>
+          </div>
+        );
+      })}
     </div>
   );
 }

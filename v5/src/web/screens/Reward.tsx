@@ -2,7 +2,7 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, unitSummary, wage } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -61,6 +61,12 @@ export function Reward({ s, cs, send }: ScreenProps) {
         <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
         <div className="vrow">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
       </div>
+      {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)
+        <div key={x.ticket.id} className="find rare-drop" data-testid="rare-drop">
+          <div className="find-icon" aria-hidden>{KIND_ICON[x.ticket.kind]}</div>
+          <div className="find-body"><div className="find-head">{x.headline}</div><b>{x.ticket.text}</b><p className="find-where">Lv {x.ticket.level} · meet or identify it below or on Unknowns</p></div>
+        </div>
+      ))}
       <div className="two">
         <div className="box">
           <h3>Brought home</h3>

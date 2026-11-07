@@ -207,13 +207,16 @@ export const P = {
     buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
     // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
-    // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle` (gold, wood, captive and recruit Unknowns). Balancer-owned numbers.
+    // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small
+    // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: a 3★+ ticket, a relic, a Material,
+    // a captive at known milestones). Balancer-owned numbers.
     ladder: {
       first: 32, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102): 32 is above a lone staffed Library (26 to 28) so the baseline never completes it, reached with the second Prestige source in weeks 2 to 4; afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
-      cycle: ['gold', 'wood', 'captive', 'gold', 'wood', 'recruit'] as ('gold' | 'wood' | 'captive' | 'recruit')[],
+      cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
+      prizes: ['relic', 'captive', 'material', 'recruit'] as ('relic' | 'captive' | 'material' | 'recruit')[], // D-0426 item 4: the n-th prize rung pays prizes[n % 4]; a captive pays a recruit while no pens stand (D-0428), a Material a relic while no Smithy stands (D-0426: found only once unlocked)
+      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a ticket's floor, a relic's Material); +½★ each full round of the prizes, up to 4★
       gold: [20, 6] as [number, number],   // gold at rung k: a + b k
-      wood: [6, 2] as [number, number],
-      captiveStar: 2, recruitStar: 2,
+      goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
     bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic Craftsmanship ~2)
@@ -344,6 +347,12 @@ export const P = {
     buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],
   },
 
+  // ------------------------------------------------------------ rare finds and their reveal (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and exciting"; roster/finds.ts)
+  finds: {
+    ticketStar: 2,           // Claude's reading: an Unknown whose floor star is this or more is a rare find when it comes home (a quest drop's floor reaches 2★ about 1 in 80 at 1★ quests); every material Unknown is one
+    revealStar: 3,           // Claude's reading: a recruit or captive met at this star or more (the reveal's climbed star) is a rare reveal; every Material identified is one, and every relic a Prestige rung pays
+  },
+
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
@@ -372,11 +381,16 @@ export const P = {
     sizeThreat: [1.4, 1.12, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
+    goldDropShare: 0.3,      // D-0426 item 4 (Claude's reading: "quest drops are mostly gold and goods"): a plain drop slot pays its share as gold this often (it stays in the budget's gold), so Unknowns are 45% of the slots (were 75%)
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
                              //   bundles of 33 water or 16 coal ate its gold and twice paid less than the medium, playtest 4)
     ownGoodsDrop: 0.75,      // E-0039 r2 sketch: a goods bundle is one the base uses or builds with this often (quests.md Open details "Goods drops")
     goodsDiscount: 0.5,      //   counted at 50% (the bundle is worth 40% of the budget at home: the 2× goods discount, D-0305)
-    unknownKinds: { recruit: 30, captive: 20, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds)
+    // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
+    // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
+    // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
+    // with the ladder's Material prizes a few (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
+    unknownKinds: { recruit: 30, captive: 20, material: 2 } as Record<string, number>,
     dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },

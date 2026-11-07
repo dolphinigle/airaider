@@ -14,9 +14,9 @@
 import { P } from '../params';
 import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
-import type { GameEvent, GameState } from '../types';
+import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../base';
-import { drawKind, innFloorStar, newTicket } from '../roster';
+import { drawKind, innFloorStar, newTicket, pushFind, rareTicket } from '../roster';
 import { tally } from '../util';
 import { isHalt } from '../calendar';
 import { EVENTS, EVENT_BY_ID, type EventDef, type EventKey } from './data';
@@ -74,7 +74,7 @@ export function isHardWeek(s: GameState): boolean {
 const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };
 
 /** The one-shot events act when dealt; the others are read by the other systems all week (events/read.ts). Returns the note shown with the event. */
-function dealNow(s: GameState, d: EventDef): string | undefined {
+function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | undefined {
   const E = P.events, e = d.effect;
   const give = (n: number): string[] => Array.from({ length: n }, () => {
     const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
@@ -89,6 +89,7 @@ function dealNow(s: GameState, d: EventDef): string | undefined {
       const t = newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market');
       s.roster.tickets.push(t);
       tally(s, 'unknown');
+      if (rareTicket(t)) finds.push(t); // D-0426 item 4: a rare free Unknown gets its find moment, after the event's line
       return `Free Unknown: ${t.text} (see Unknowns).`;
     }
     case 'freeGoods': {
@@ -121,10 +122,11 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
     if (!picks.length && w - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false));
   }
   for (const d of picks) {
-    const note = dealNow(s, d);
+    const found: Ticket[] = [], note = dealNow(s, d, found);
     s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
     s.events.past.push({ week: w, id: d.id, target: d.target, good: d.good });
     ev.push({ t: 'event', event: d.id, text: `${d.good ? 'Good' : 'Bad'} news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
+    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${t.text} (Lv ${t.level}; see Unknowns).`);
   }
 }
 

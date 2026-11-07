@@ -448,4 +448,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0439](D-0439-s6-build-readings-the-food-leave-ladder-the-calendar-s-winte.md) | "S6 build readings: the Food leave ladder, the calendar's winter halt and the auto-player's winter habits (D-0426 items 1 to 3)" | accepted | claude | 2026-11-07 |
 | [D-0440](D-0440-the-food-count-s-forage-grace-ends-by-week-9-at-the-latest-a.md) | "The Food count's forage grace ends by week 9 at the latest, and a Feast Day's free Food does not start it (amends D-0439 item 2)" | accepted | claude | 2026-11-08 |
 | [D-0441](D-0441-the-auto-player-puts-the-food-base-the-mess-hall-and-the-far.md) | "The auto-player puts the food base (the Mess Hall and the Farm) first before Food counts, and keeps the only Food server home" | accepted | claude | 2026-11-08 |
+| [D-0442](D-0442-s7-build-readings-rare-gated-drops-with-a-reveal-moment-and-.md) | "S7 build readings: rare gated drops with a reveal moment and the Prestige carrot ladder (D-0426 item 4)" | accepted | claude | 2026-11-08 |
 <!-- index:end -->
