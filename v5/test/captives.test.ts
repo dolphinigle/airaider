@@ -456,6 +456,34 @@ describe('D-0428: the text UI', () => {
     expect(text).toMatch(new RegExp(`sells ${captivePrice(c)}g`));
     expect(text).toMatch(/lesson seats/);
   });
+
+  it('D-0438 text parity: the CLI pens screen shows the buyers (who fills, who could train toward), each captive\'s buyer, the cells, fee and gold, the waiting Strangers and pensFull; the roster names the captives held', () => {
+    let s = yard(4);
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
+    s.gold = 200;
+    const a = pen(s, 2), b = pen(s, 2), others = [pen(s), pen(s)];
+    a.skills.Cooking = { star: 2, level: 3, xp: 0 };
+    b.skills.Cooking = { star: 2, level: 1, xp: 0 };
+    for (const c of others) delete c.skills.Cooking;
+    const o: CaptiveOffer = { id: 'o952', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'a spice merchant wants a cook.', skill: 'Cooking', level: 3, cond: null, price: 400, until: s.week + 3 };
+    s.contracts = { week: s.week, offers: [o], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
+    s.roster.met.push(newMerc(s, { captive: true, star: 1, dropLevel: 3 }));
+    s = on(s, 'pens');
+    const text = renderScreen(s, choices(s));
+    expect(text).toContain(`Upgrade: ${s.base.buildings[QUARTERS]!.rooms.filter(r => !r.occupant).length}`);
+    expect(text).toMatch(new RegExp(`fee ${P.captives.upgradeFee} gold \\(gold 200\\)`));
+    expect(text).toContain('1. a spice merchant wants a cook. Fills it: ' + a.name + '.');
+    expect(text).toContain(`Captive buyer: fills offer 1 (a spice merchant, 400g)`);
+    expect(text).toContain(`Captive buyer: train Cooking to 3 by week ${o.until} for offer 1 (400g)`);
+    expect(text).toMatch(/1 captive Stranger waiting on Unknowns\./); // the pens are full (4/4)
+    expect(text).toMatch(/No free pen \(4\/4\)/);
+    // with no captive filling it, the buyer's line names who could train toward it
+    const t = clone(s);
+    t.roster.pens = t.roster.pens.filter(c => c.id !== a.id);
+    expect(renderScreen(t, choices(t))).toContain(`Train toward it at the ${PIT} by week ${o.until}: ${b.name}.`);
+    s.screen = { name: 'roster', from: 'base' };
+    expect(renderScreen(s, choices(s))).toMatch(/4 captives in the pens/);
+  });
 });
 
 describe('D-0428: a captive\'s card opens from the pens (ui-ai.md Pens)', () => {

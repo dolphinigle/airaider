@@ -24,7 +24,7 @@ export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
-  PIT, YARD, bestBase, captiveLesson, captivePrice, captiveStatus, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pitOutput, pitSeatsFree, pitStudents, upgradeBlock,
+  PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';

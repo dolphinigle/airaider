@@ -12,12 +12,12 @@
 
 import { P } from '../params';
 import { ALL_SKILLS, type SkillName } from '../data';
-import type { Choice, GameEvent, GameState, Merc } from '../types';
+import type { CaptiveOffer, Choice, GameEvent, GameState, Merc } from '../types';
 import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
 import { activeNodes, activeSlots, freeCells, houseUnit, housingFull, jobOutput } from '../base';
 import { awayIds } from '../contracts/read';
-import { gainSkillXp, lessonWeeks, maxHp, unknownValue } from './index';
+import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unknownValue } from './index';
 
 export const YARD = "Captives' Yard";
 export const PIT = 'Training Pit';
@@ -53,6 +53,33 @@ export function captivePrice(c: Merc): number {
 export const captiveFloorAt = (c: Merc, ask: number): number => floorOf(c.star, c.dropLevel, Math.max(bestBase(c), ask));
 /** The floor of a captive of this star, from an Unknown of this level, whose best BASE skill is `best`. */
 export const floorOf = (star: number, level: number, best: number): number => P.captives.sell.mult * unknownValue(star, level) * (1 + P.captives.sell.perSkill * (best - 1));
+
+// ------------------------------------------------------------ Captive buyers (the Contracts Office's, read here: they ask for the pens' captives)
+
+/** D-0428: does a captive hold a Captive buyer's condition (its gender, its race, or a trait by name)? */
+export const holdsCond = (c: Merc, cond: CaptiveOffer['cond']): boolean => !cond || c.traits.some(t => t.name === cond.value && (cond.kind === 'trait' || t.kind === cond.kind));
+/**
+ * D-0428 item 6, D-0437: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better, the condition held, and
+ * a Market floor below the buyer's fixed price (the price is "above the Market floor"; a captive worth more sells at the Market).
+ */
+export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) < o.price);
+/** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit), their floor at the ask below the price. */
+export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] =>
+  (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level && Math.round(captiveFloorAt(c, o.level)) < o.price);
+/** The captives that hold the ask but sell for more at the Market than the buyer pays (both UIs say why they are not listed). */
+export const captiveDear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) >= o.price);
+/** The open Captive buyers on the board, with their place number on it (the Contracts Office's cc<n> / cd<n> ids). */
+export const captiveBuyers = (s: GameState): { o: CaptiveOffer; n: number }[] =>
+  (s.contracts?.offers ?? []).flatMap((o, i) => (o.kind === 'captive' && o.status === 'open' ? [{ o, n: i + 1 }] : []));
+/** D-0438: the Pens screen's line on one open Captive buyer, both UIs: who fills it now, else who could train toward it at the Pit. */
+export function buyerFit(s: GameState, o: CaptiveOffer): string {
+  const fill = captiveMatches(s, o), near = captiveNear(s, o);
+  return fill.length ? `Fills it: ${fill.map(c => c.name).join(', ')}.` : near.length ? `Train toward it at the ${PIT} by week ${o.until}: ${near.map(c => c.name).join(', ')}.` : 'No captive here fits it.';
+}
+/** D-0438: what the open Captive buyers want of one captive (its card, both UIs): the offer it fills, or the level it could train toward. */
+export const captiveWants = (s: GameState, c: Merc): string[] => captiveBuyers(s).flatMap(({ o, n }) =>
+  captiveMatches(s, o).some(x => x.id === c.id) ? [`fills offer ${n} (${o.client}, ${o.price}g)`]
+    : captiveNear(s, o).some(x => x.id === c.id) ? [`train ${o.skill} to ${o.level} by week ${o.until} for offer ${n} (${o.price}g)`] : []);
 
 // ------------------------------------------------------------ Training Pit lessons (training.md "Captive skill lessons")
 
@@ -184,7 +211,25 @@ export function captiveStatus(s: GameState, c: Merc): string {
   return `Captive ${starText(c.star)} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell or upgrade it on Pens.`;
 }
 
-/** The pens screen as text (both UIs print it): the cap, each captive's stars, BASE skills, traits, price and lesson, and what blocks an upgrade. */
+/** D-0438: the upgrade's state on the Pens screen, both UIs: the free cells, the fee, the gold. */
+export const upgradeLine = (s: GameState): string =>
+  `${s.base.buildings['Captive Quarters'] ? `${freeCells(s)} free cell${freeCells(s) === 1 ? '' : 's'} in Captive Quarters` : 'no Captive Quarters'} · fee ${P.captives.upgradeFee} gold (gold ${s.gold})`;
+/** D-0438: the captive Strangers waiting on Unknowns, for the Pens screen ('' when none); with no free pen the screen adds `pensFull`. */
+export function pensWaiting(s: GameState): string {
+  const n = s.roster.met.filter(m => m.captive).length;
+  return n ? `${n} captive Stranger${n === 1 ? '' : 's'} waiting on Unknowns${freePens(s) > 0 ? ': keep them into a free pen there.' : '.'}` : '';
+}
+/** D-0438: the Roster's line on the captives held ('' when none), both UIs. */
+export function captivesHeld(s: GameState): string {
+  const n = s.roster.pens?.length ?? 0;
+  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell or upgrade them on Pens). Thralls are the cells' workers (D-0428).` : '';
+}
+
+/**
+ * The pens screen as text (the CLI prints it; the GUI's Pens screen draws the same reads, D-0438): the cap, the Pit, the upgrade
+ * (cells, fee, gold, what blocks it), the captive Strangers waiting, the open Captive buyers and who fills or could train toward
+ * each, and each captive's stars, BASE skills, traits, price, lesson and the buyers that want it.
+ */
 export function pensLines(s: GameState): string[] {
   const ro = s.roster;
   if (!pensOpen(s)) return [`No pens: build the ${YARD} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
@@ -192,16 +237,20 @@ export function pensLines(s: GameState): string[] {
   const out = [
     `Pens ${ro.pens.length}/${penCap(s)} (${YARD} T${s.base.buildings[YARD]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office) or upgrade to a thrall (${P.captives.upgradeFee} gold and a free cell).`,
     pit ? `${PIT}: ${pitStudents(s).length}/${P.captives.pitSeats} lesson seats, Trainer output about ${pitOutput(s)} WP = ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} XP a WP)` : `No ${PIT}: build it to train captives' skills.`,
+    `Upgrade: ${upgradeLine(s)}`,
   ];
-  if (!ro.pens.length) out.push('  (no captives: keep one from a captive Stranger on Unknowns)');
+  const block = upgradeBlock(s), waiting = pensWaiting(s), bs = captiveBuyers(s);
+  if (block) out.push(block);
+  if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));
+  if (bs.length) out.push(`Captive buyers on the board (accept on the Contracts Office):`, ...bs.map(({ o, n }) => `  ${n}. ${o.text} ${buyerFit(s, o)}`));
+  out.push(ro.pens.length ? 'Captives:' : '  (no captives: keep one from a captive Stranger on Unknowns)');
   ro.pens.forEach((c, i) => {
     const skills = ALL_SKILLS.filter(k => c.skills[k]).map(k => `${k} ${starText(c.skills[k]!.star)} ${c.skills[k]!.level}${c.skills[k]!.xp ? ` (${round1(c.skills[k]!.xp)}/${P.roster.skillXpToNext[c.skills[k]!.level] ?? '-'} XP)` : ''}`);
     const l = captiveLesson(s, c);
     out.push(`  ${i + 1}. ${c.name} ${starText(c.star)} · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}`,
       `     skills (BASE levels): ${skills.join(', ')}`,
-      `     traits: ${c.traits.map(t => t.name).join(', ')}`);
+      `     traits: ${c.traits.map(t => t.name).join(', ')}`,
+      ...captiveWants(s, c).map(w => `     Captive buyer: ${w}`));
   });
-  const block = upgradeBlock(s);
-  if (block) out.push(block);
   return out;
 }

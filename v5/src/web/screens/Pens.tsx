@@ -4,12 +4,13 @@
 // stars, race, gender, background, every skill with its star and BASE level (the lesson's skill marked), traits, its sale price,
 // its lesson (set or switch with a listed choice that previews the XP a week and the weeks to the next level, or Stop), Sell,
 // Upgrade to a thrall (fee and cell shown, or why not), and its card. Plain screen: every button sends a listed choice; every
-// number is the engine's (choice previews and read helpers). The CLI prints the same screen from `pensLines` (text parity).
+// number is the engine's (choice previews and read helpers: captiveBuyers, buyerFit, captiveWants, upgradeLine, pensWaiting); the CLI prints
+// the same screen from `pensLines`, which is built from those reads (text parity).
 
-import type { CaptiveOffer, Merc } from '../../engine/types';
+import type { Merc } from '../../engine/types';
 import { ALL_SKILLS } from '../../engine/data';
 import {
-  P, PIT, YARD, bestBase, captiveLesson, captiveMatches, captiveNear, captivePrice, freeCells, penCap, pensFull, pensLines, pensOpen, pitOutput, pitStudents, starCap, upgradeBlock, weeksText,
+  P, PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveWants, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitStudents, starCap, upgradeBlock, upgradeLine, weeksText,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
@@ -19,19 +20,13 @@ import type { ScreenProps } from './props';
 
 const traitOf = (c: Merc, kind: string): string => c.traits.find(t => t.kind === kind)?.name ?? '';
 
-/** The open Captive buyers on the board, with their place number (the cc<n> / cd<n> ids). */
-function buyers(s: ScreenProps['s']): { o: CaptiveOffer; n: number }[] {
-  return (s.contracts?.offers ?? []).flatMap((o, i) => (o.kind === 'captive' && o.status === 'open' ? [{ o, n: i + 1 }] : []));
-}
-
 function CaptiveTile({ s, cs, send, c }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { c: Merc }) {
   const lesson = captiveLesson(s, c), sell = findChoice(cs, 'sell', x => x.id === c.id), up = findChoice(cs, 'enthrall', x => x.unit === c.id);
   const train = cs.filter(x => x.cmd.t === 'pitLesson' && x.cmd.unit === c.id && x.cmd.skill), stop = findChoice(cs, 'pitLesson', x => x.unit === c.id && x.skill === null);
   const card = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
   const traits = c.traits.filter(t => !['race', 'gender', 'background'].includes(t.kind));
-  const wanted = buyers(s).flatMap(({ o, n }) => captiveMatches(s, o).some(x => x.id === c.id) ? [`fills offer ${n} (${o.client}, ${o.price}g)`]
-    : captiveNear(s, o).some(x => x.id === c.id) ? [`train ${o.skill} to ${o.level} by week ${o.until} for offer ${n} (${o.price}g)`] : []);
+  const wanted = captiveWants(s, c);
   const pv = up?.preview as { fee?: number; cellsFree?: number } | undefined;
   return (
     <div className="jcard pcard">
@@ -71,8 +66,7 @@ function CaptiveTile({ s, cs, send, c }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
 export function Pens({ s, cs, send }: ScreenProps) {
   if (!pensOpen(s)) return <section className="screen"><ScreenHead title="Pens" crumb="Base › Pens" cs={cs} send={send} /><p className="note">{pensLines(s)[0]}</p></section>;
   const ro = s.roster, yard = s.base.buildings[YARD]!, pit = s.base.buildings[PIT], out = pitOutput(s), xp = Math.round(out * P.captives.xpPerWp);
-  const quarters = s.base.buildings['Captive Quarters'], block = upgradeBlock(s), bs = buyers(s), contracts = byId(cs, 'contracts');
-  const waiting = ro.met.filter(m => m.captive).length;
+  const block = upgradeBlock(s), bs = captiveBuyers(s), contracts = byId(cs, 'contracts'), waiting = pensWaiting(s);
   return (
     <section className="screen">
       <ScreenHead title="Pens" crumb={`Base › ${YARD} · ${ro.pens.length}/${penCap(s)} captives`} cs={cs} send={send} />
@@ -80,18 +74,15 @@ export function Pens({ s, cs, send }: ScreenProps) {
       <div className="box">
         <div className="kv"><span>🔒 Pens</span><span className="mono">{ro.pens.length}/{penCap(s)} (tier {yard.tier}; +{P.captives.pensPerTier} a tier)</span></div>
         <div className="kv"><span>🎯 {PIT}</span><span>{pit ? <>{pitStudents(s).length}/{P.captives.pitSeats} lesson seats · Trainer output {r1(out)} WP = {xp} skill XP a week each{xp <= 0 ? <span className="chip warn">no Trainer at work: lessons pause</span> : null}</> : <span className="note">not built: build it to train captives' skills</span>}</span></div>
-        <div className="kv"><span>⛓ Upgrade</span><span>{quarters ? `${freeCells(s)} free cell${freeCells(s) === 1 ? '' : 's'} in Captive Quarters` : 'no Captive Quarters'} · fee {P.captives.upgradeFee} gold (gold {s.gold})</span></div>
+        <div className="kv"><span>⛓ Upgrade</span><span>{upgradeLine(s)}</span></div>
         {block && <p className="warnline">{block}</p>}
-        {waiting > 0 && <p className="note">{waiting} captive Stranger{waiting === 1 ? '' : 's'} waiting on Unknowns{penCap(s) - ro.pens.length > 0 ? ': keep them into a free pen there.' : '.'}</p>}
-        {waiting > 0 && penCap(s) - ro.pens.length <= 0 && <p className="warnline">{pensFull(s)}</p>}
+        {waiting && <p className="note">{waiting}</p>}
+        {waiting && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
       </div>
       {bs.length > 0 && (
         <div className="box">
           <h3>Captive buyers on the board</h3>
-          {bs.map(({ o, n }) => {
-            const fill = captiveMatches(s, o), near = captiveNear(s, o);
-            return <p key={o.id} className="note">{n}. {o.text} {fill.length ? <b>Fills it: {fill.map(c => c.name).join(', ')}.</b> : near.length ? `Train toward it: ${near.map(c => c.name).join(', ')}.` : 'No captive here fits it.'}</p>;
-          })}
+          {bs.map(({ o, n }) => <p key={o.id} className="note">{n}. {o.text} <b>{buyerFit(s, o)}</b></p>)}
           {contracts ? <ChoiceBtn c={contracts} send={send} kind="small">Contracts Office</ChoiceBtn> : <p className="note small">Sell to a buyer on the Contracts Office screen (Base › Contracts Office).</p>}
         </div>
       )}

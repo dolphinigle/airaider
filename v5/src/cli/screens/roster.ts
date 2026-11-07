@@ -3,7 +3,7 @@
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, voiceExamples, abilityLevel, attr, captiveStatus, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
+  P, voiceExamples, abilityLevel, attr, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
   equipText, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
@@ -84,6 +84,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
     ...(s.roster.thralls.length ? ['Thralls:', ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []),
+    ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {

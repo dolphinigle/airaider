@@ -18,7 +18,7 @@ import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent,
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { baseLevel, captiveFloorAt, captivePrice, floorOf, gainSkillXp, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
+import { baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -81,18 +81,8 @@ export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
 /** The relics that match a Relic buyer's ask: the Type and the star or better. */
 export const relicMatches = (s: GameState, o: RelicOffer) => s.roster.relics.filter(r => r.type === o.type && r.star >= o.star);
 
-/** D-0428: does a captive hold a Captive buyer's condition (its gender, its race, or a trait by name)? */
-const holdsCond = (c: Merc, cond: CaptiveOffer['cond']): boolean => !cond || c.traits.some(t => t.name === cond.value && (cond.kind === 'trait' || t.kind === cond.kind));
-/**
- * D-0428 item 6, D-0437: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better, the condition held, and
- * a Market floor below the buyer's fixed price (the price is "above the Market floor"; a captive worth more sells at the Market).
- */
-export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) < o.price);
-/** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit), their floor at the ask below the price. */
-export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] =>
-  (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level && Math.round(captiveFloorAt(c, o.level)) < o.price);
-/** The captives that hold the ask but sell for more at the Market than the buyer pays (both UIs say why they are not listed). */
-export const captiveDear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) >= o.price);
+// D-0428 item 6, D-0437: captiveMatches / captiveNear / captiveDear / holdsCond read the pens, so they live in roster/captives.ts (the Pens screen shows them too).
+export { captiveDear, captiveMatches, captiveNear } from '../roster';
 /**
  * D-0435 (D-0428 item 6): the highest level, `want` at most and the skill's BASE level at least, that the Training Pit at its pace
  * now (the Trainers at home, pitOutput) takes a captive's skill to in the weeks a Captive buyer stands before its last
