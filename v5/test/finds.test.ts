@@ -11,6 +11,7 @@ import { bankRun } from '../src/engine/quest/run';
 import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, restockMarket, ticketKinds } from '../src/engine/roster';
 import { renderScreen } from '../src/cli/screen';
 import { clone } from '../src/engine/util';
+import { EVENT_BY_ID, dealNow } from '../src/engine/events/director';
 import type { GameEvent, GameState, Ticket } from '../src/engine/types';
 
 const YARD = "Captives' Yard";
@@ -182,6 +183,22 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
     expect(renderScreen(s, [])).toContain('*** A RARE FIND: A MATERIAL UNKNOWN! ***');
     s.phase = 'plan'; s.screen = { name: 'unknowns', from: 'base' };
     expect(renderScreen(s, [])).toMatch(/Unidentified material.*RARE FIND/);
+  });
+
+  it('every Unknown an event gives free (Wandering Sellsword, Mercenary Caravan, free Unknown) gets its moment when rare, and only then (D-0442 item 5)', () => {
+    for (const id of ['free.recruit', 'inn.caravan', 'free.unknown']) {
+      const d = EVENT_BY_ID[id]!, s = newGame({ seed: 11 });
+      let rare = 0;
+      for (let i = 0; i < 300; i++) {
+        const before = s.roster.tickets.length, found: Ticket[] = [];
+        dealNow(s, d, found);
+        const given = s.roster.tickets.slice(before);
+        expect(given.length, id).toBeGreaterThan(0);
+        expect(found.map(t => t.id), id).toEqual(given.filter(rareTicket).map(t => t.id));
+        rare += found.length;
+      }
+      expect(rare, `${id}: some free Unknown at ${P.finds.ticketStar}★ or more in 300 deals`).toBeGreaterThan(0);
+    }
   });
 });
 

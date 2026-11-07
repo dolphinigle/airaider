@@ -73,25 +73,24 @@ export function isHardWeek(s: GameState): boolean {
 
 const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };
 
-/** The one-shot events act when dealt; the others are read by the other systems all week (events/read.ts). Returns the note shown with the event. */
-function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | undefined {
+/**
+ * The one-shot events act when dealt; the others are read by the other systems all week (events/read.ts). Returns the note
+ * shown with the event. Every Unknown an event gives free goes through `free`, so a rare one (rareTicket: D-0442 item 5) lands
+ * in `finds` and gets its find moment after the event's line (D-0426 item 4).
+ */
+export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | undefined {
   const E = P.events, e = d.effect;
-  const give = (n: number): string[] => Array.from({ length: n }, () => {
-    const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
+  const free = (t: Ticket): string => {
     s.roster.tickets.push(t);
     tally(s, 'unknown');
+    if (rareTicket(t)) finds.push(t);
     return t.text;
-  });
+  };
+  const give = (n: number): string[] => Array.from({ length: n }, () => free(newTicket(s, 'recruit', innFloorStar(s), 1, 'inn')));
   switch (e.kind) {
     case 'freeRecruit': return `Free recruit: ${give(1)[0]} (see Unknowns).`;
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
-    case 'freeUnknown': {
-      const t = newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market');
-      s.roster.tickets.push(t);
-      tally(s, 'unknown');
-      if (rareTicket(t)) finds.push(t); // D-0426 item 4: a rare free Unknown gets its find moment, after the event's line
-      return `Free Unknown: ${t.text} (see Unknowns).`;
-    }
+    case 'freeUnknown': return `Free Unknown: ${free(newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market'))} (see Unknowns).`;
     case 'freeGoods': {
       const own = [...ownGoods(s)], g = own.length ? pick(s.rng, own) : 'wood', qty = Math.max(1, Math.round(E.freeGoodsWp / Math.max(0.5, goodValue(g))));
       s.stock[g] = (s.stock[g] ?? 0) + qty;
