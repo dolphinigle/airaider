@@ -22,6 +22,8 @@ for (const file of process.argv.slice(2)) {
     const off = r.diag.income.offer ?? 0;
     console.log(`${String(r.seed).padStart(4)}  ${String(idle(r)).padStart(3)} (${longestIdle(r)})  ${String(Math.max(...r.diag.gold)).padStart(6)}  ${[30, 60, 120].filter(w => w <= W).map(w => at(r.diag.gold, w)).join('/')}  ${[30, 60, 120].filter(w => w <= W).map(w => at(r.diag.rungsAt, w)).join('/')}  ${r1(prem(r) / r.weeks)}  ${r1(off / r.weeks)}`);
   }
+  const idleP = r => r.diag.goals.filter(g => g.gold > 2000 && !g.short.includes('gold') && g.short.includes('Prestige')).length;
+  console.log(`idle gold behind Prestige (over 2000, goal short of Prestige, not of gold): ${runs.reduce((a, r) => a + idleP(r), 0)} of ${sw} (${pct(runs.reduce((a, r) => a + idleP(r), 0) / sw)}); by seed ${runs.map(idleP).join(' ')}`);
   console.log(`idle-gold seed-weeks ${runs.reduce((a, r) => a + idle(r), 0)} of ${sw} (${pct(runs.reduce((a, r) => a + idle(r), 0) / sw)}) · median gold @60/120 ${q(runs.map(r => at(r.diag.gold, 60)), .5)}/${q(runs.map(r => at(r.diag.gold, Math.min(120, W))), .5)} · rungs@120 median ${q(runs.map(r => at(r.diag.rungsAt, Math.min(120, W))), .5)}`);
   const tot = o => Object.values(o).reduce((a, b) => a + b, 0);
   console.log(`income ${r1(tot(inc) / sw)}/wk: ${Object.entries(inc).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => `${k} ${r1(v / sw)} (${pct(v / tot(inc))})`).join(' · ')}`);
