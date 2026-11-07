@@ -5,8 +5,8 @@ date: 2026-11-07
 status: done
 type: sim                 # sim | playtest | lab | judge | research
 question: Does the auto-player (D-0426 item 3 winter habits) get through the first winters on seeds 1 to 6 with no merc leaving over Food, and how much Food does it hold when a winter begins?
-verdict: Yes. 0 of 6 seeds lose a merc over Food through three winters (40 weeks); Food stock the week before the first winter 0 to 20.5 (median 10.5), the second 16.4 to 36.9 (median 18.5); seed 5 came within one week (a streak of 2).
-decisions: [D-0439]
+verdict: Yes then; with the grace bounded (D-0440 re-run), seed 4 loses a merc in the first winter and 2 by week 40, the other 5 seeds 0. Before it, 0 of 6 seeds lost a merc over Food through three winters (40 weeks); Food stock the week before the first winter 0 to 20.5 (median 10.5), the second 16.4 to 36.9 (median 18.5); seed 5 came within one week (a streak of 2).
+decisions: [D-0439, D-0440]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -125,6 +125,21 @@ How the habits got here (same seeds): (1) before any winter habit, 1 to 4 mercs 
 ## Verdict
 
 The S6 auto-player survives the first winter on seeds 1 to 6 with no merc leaving; the stockpile is thin on the seeds whose Farm comes late (weeks 6 to 7), and the Market's food is what carries them. No balance was tuned (the stage's rule); the balancer owns the ladder, the winter length and the price.
+
+## Re-run with the bounded grace (D-0440, 2026-11-08)
+
+A review found the grace above never closed for a base that stays short: the table's "Food counts from week 12" on seed 4 meant no merc could leave in its first winter. D-0440 ends the grace at week 9 (`P.food.countBy`) at the latest, and a Feast Day's free Food no longer starts the count. Same seeds and auto-player, AI off; `winter.ts` for the first winter, then the same loop to week 40:
+
+| seed | Food counts from week | first winter: hungry merc-weeks, longest streak | left over Food (weeks) by week 40 |
+|---|---|---|---|
+| 1 | 5 | 0 of 25, 0 | 0 |
+| 2 | 4 | 0 of 24, 0 | 0 |
+| 3 | 4 | 0 of 24, 0 | 0 |
+| 4 | 9 | 17 of 18, 3 | 2 (weeks 11, 15) |
+| 5 | 7 | 11 of 24, 2 | 0 |
+| 6 | 7 | 0 of 24, 0 | 0 |
+
+Every seed now faces the ladder in the first winter. Seed 4 fails it. Its Mess Hall was researched in week 2, but gold sat at 2 to 17 from week 3 (week 3 went on upgrades and two hires) until week 10, so the Mess Hall came in week 11 and the Farm in week 12. The stage's "survives the first winter on seeds 1 to 6" no longer holds on seed 4. An auto-player habit that saves for the Mess Hall and Farm before `countBy`, or a later `countBy`, is for the balance pass.
 
 ## Next
 

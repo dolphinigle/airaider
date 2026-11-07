@@ -446,4 +446,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0437](D-0437-captive-buyer-priced-from-the-dearest-captive-that-could-fil.md) | Captive buyer priced from the dearest captive that could fill it, and a captive worth more than the price is not a fill (S4 review fix) | accepted | claude | 2026-11-07 |
 | [D-0438](D-0438-s5-build-readings-the-pens-screen-the-auto-player-s-pen-habi.md) | S5 build readings: the Pens screen, the auto-player's pen habits and its ignore switch (BT-011), the bench's pens columns | accepted | claude | 2026-11-07 |
 | [D-0439](D-0439-s6-build-readings-the-food-leave-ladder-the-calendar-s-winte.md) | "S6 build readings: the Food leave ladder, the calendar's winter halt and the auto-player's winter habits (D-0426 items 1 to 3)" | accepted | claude | 2026-11-07 |
+| [D-0440](D-0440-the-food-count-s-forage-grace-ends-by-week-9-at-the-latest-a.md) | "The Food count's forage grace ends by week 9 at the latest, and a Feast Day's free Food does not start it (amends D-0439 item 2)" | accepted | claude | 2026-11-08 |
 <!-- index:end -->

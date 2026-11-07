@@ -412,8 +412,9 @@ describe('D-0405: the Week plan', () => {
     expect(fix.length).toBe(p.warnings.filter(w => w.fix).length);
     const text = renderScreen(t, choices(t));
     expect(text).toMatch(/Week 4 plan/);
-    expect(text).toMatch(/! No Job.*wf1: Job board/);
-    t = play(t, pick(t, c => c.id === 'wf1'));
+    const wf = `wf${p.warnings.findIndex(w => /No Job/.test(w.text)) + 1}`; // its place in the list (D-0440's grace note may come first)
+    expect(text).toMatch(new RegExp(`! No Job.*${wf}: Job board`));
+    t = play(t, pick(t, c => c.id === wf));
     expect(t.screen.name).toBe('jobs');
   });
 

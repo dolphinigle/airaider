@@ -149,6 +149,38 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(s.base.fedSince).toBe(s.week);
     expect(s.roster.mercs[1]!.hunger).toBe(1);
   });
+  it('D-0440: the forage grace ends at P.food.countBy, Mess Hall or not, and both UIs say from which week', () => {
+    let s = newGame({ seed: 7 });
+    const note = new RegExp(`Food counts from week ${P.food.countBy}`);
+    expect(weekPlan(s).warnings.some(w => note.test(w.text))).toBe(true); // the Week plan shows it from week 1
+    expect(choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!.label).not.toMatch(note); // End week only near it
+    s.week = P.food.countBy - P.calendar.forecastWeeks;
+    expect(choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!.label).toMatch(note);
+    s.week = P.food.countBy - 1;
+    s.stock = {}; // no Mess Hall and nothing to eat: no Food is served at all
+    s = weekOn(s);
+    expect(s.base.fedSince).toBeUndefined();
+    expect(s.roster.mercs.every(m => m.hunger == null)).toBe(true);
+    expect(weekPlan(s).warnings.some(w => note.test(w.text))).toBe(false); // from week countBy Food counts
+    for (let i = 0; i < P.food.leaveAt; i++) { s.events.active = []; s = weekOn(s); }
+    expect(s.base.fedSince).toBe(P.food.countBy);
+    expect(s.roster.fallen.filter(f => f.cause === 'hunger')).toHaveLength(P.food.leavePerWeek);
+  });
+  it('D-0440: a Feast Day (Food met free) on a base with no food does not start the count; it still resets a streak', () => {
+    let s = newGame({ seed: 7 });
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); // built, unstaffed, no food
+    s.stock = {};
+    s.events.active = [{ id: 'need.food.free', week: s.week }];
+    s = weekOn(s);
+    expect(s.base.fedSince).toBeUndefined();
+    expect(s.roster.mercs.every(m => m.hunger == null)).toBe(true);
+    const f = fedBase(), m = f.roster.mercs[0]!;
+    m.hunger = 2;
+    f.events.active = [{ id: 'need.food.free', week: f.week }];
+    f.stock = {};
+    const r = weekOn(f);
+    expect(r.roster.mercs.find(x => x.id === m.id)!.hunger).toBeUndefined(); // a free week is fed
+  });
   it('through the week: a base with no food warns on End week and the Week plan, and a merc leaves on the 3rd short week', () => {
     let s = fedBase(3);
     s.stock = {}; // nothing to eat

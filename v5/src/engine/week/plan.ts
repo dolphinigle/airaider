@@ -9,6 +9,7 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
+import { foodCountNote } from '../roster/hunger';
 import { hungerPreview, idleUnits, previewWeek } from './index';
 import { calendarView } from '../calendar';
 import { P } from '../params';
@@ -51,6 +52,8 @@ export function weekPlan(s: GameState): WeekPlan {
   const hunger = hungerPreview(s), mess = s.base.buildings[P.food.from] ? { screen: 'building' as const, id: P.food.from, label: `Open ${P.food.from}` } : { screen: 'stock' as const, label: 'Stock' };
   for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if Food is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : 'this week looks fed'})`, fix: mess });
   if (hunger.some(h => !h.leaving)) warnings.push({ text: `Hungry (Food short last week): ${hunger.filter(h => !h.leaving).map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: mess });
+  const grace = foodCountNote(s); // D-0440: the forage grace's end, shown from week 1
+  if (grace) warnings.push({ text: grace, fix: mess });
   const cal = calendarView(s);
   if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' } });
   const idle = idleUnits(s).map(id => findUnit(s, id)?.name ?? id);

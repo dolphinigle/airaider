@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
-import { canLevelUp, foodCounts, homeComing, hungerStatus, hungerWeek, leavingMercs, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
+import { canLevelUp, foodCountNote, foodCounts, homeComing, hungerStatus, hungerWeek, leavingMercs, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
@@ -224,6 +224,7 @@ function endChoice(s: GameState): Choice {
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if Food is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : '; this week looks fed'})`),
     ...(hunger.some(h => !h.leaving) ? [`Hungry: ${hunger.filter(h => !h.leaving).map(h => h.name).join(', ')}`] : []),
+    ...(foodCountNote(s) && P.food.countBy - s.week <= P.calendar.forecastWeeks ? [foodCountNote(s)!] : []), // D-0440: the grace's end, as near as the winter's forecast
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),

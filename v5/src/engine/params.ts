@@ -178,7 +178,8 @@ export const P = {
 
   // ------------------------------------------------------------ D-0426 item 1: Food is a requirement (mercs.md "Food leave", loop.md rule 14; every number a placeholder for the balancer)
   food: {
-    from: 'Mess Hall',       // D-0426 (Claude's reading): Food counts toward leaving from the first week the Mess Hall feeds a merc in full (base.fedSince); before it the mercs forage (the Morale penalty alone, D-0307)
+    from: 'Mess Hall',       // D-0426 (Claude's reading, D-0439/D-0440): Food counts toward leaving from the first week the Mess Hall feeds a merc in full from stock (base.fedSince; a Feast Day's free Food does not start it), or from game week countBy, whichever comes first; before it the mercs forage (the Morale penalty alone, D-0307)
+    countBy: 9,              // D-0440 (Claude's reading of D-0426 "the first halt lands early to jumpstart the opening"): the forage grace ends by this game week at the latest (the first winter's first week), Mess Hall or not, fed or not; both UIs show "Food counts from week N" until then
     fedShare: 1,             // D-0426 ("any fully fed week resets"): a merc is fed when it eats at least this share of its Food basket's food goods (Woodenware, Pottery: not food, not counted)
     leaveAt: 3,              // D-0426: 1st short week a Hungry thought, the week before this one a warning ("will leave next week"), this many short weeks in a row the merc leaves
     leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest hunger streak first, ties the lowest level (the rest stay warned)
