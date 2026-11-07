@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, baseLevel, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
+  OFFICE, P, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -26,7 +26,8 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
   if (o.kind === 'captive') { // D-0428: the captives that fill it, else the ones that could train toward it at the Pit
     const fill = o.status === 'open' ? captiveMatches(s, o).map(c => `${c.name} ${starText(c.star)} (${o.skill} ${baseLevel(c, o.skill as never)}, floor ${captivePrice(c)})`) : [];
     const near = o.status === 'open' ? captiveNear(s, o).map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)} of ${o.level})`) : [];
-    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fill.length ? `fills it: ${fill.join(', ')}` : `no captive in the pens fills it${near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.join(', ')}` : ''}`}`] : [])];
+    const dear = o.status === 'open' ? captiveDear(s, o).map(c => `${c.name} (floor ${captivePrice(c)})`) : [];
+    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fill.length ? `fills it: ${fill.join(', ')}` : `no captive in the pens fills it${near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.join(', ')}` : ''}`}${dear.length ? `; worth more at the Market than ${o.price}: ${dear.join(', ')}` : ''}`] : [])];
   }
   const match = o.status === 'open' ? relicMatches(s, o).map(r => `${r.name} ${starText(r.star)} (floor ${unknownValue(r.star, r.level)})`) : [];
   return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${match.length ? `you hold: ${match.join(', ')}` : `no ${o.type} relic of ${starText(o.star)} or better`}`] : [])];

@@ -1,9 +1,9 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
+  P, voiceExamples, abilityLevel, attr, captiveStatus, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
   equipText, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
@@ -49,6 +49,21 @@ function mercCard(s: GameState, m: Merc): string[] {
   ];
 }
 
+/** D-0428: a captive's card (opened from the pens): its summary (abilities, attributes), status, Bio and Persona, every skill at its BASE level, traits. */
+function captiveCard(s: GameState, c: Merc): string[] {
+  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} ${skillAttr(k)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
+  return [
+    `${c.name} ${starText(c.star)}: ${unitSummary(c)}`,
+    `  ${captiveStatus(s, c)}`,
+    `  ${c.backstory}`,
+    ...(c.persona ? [`  ${c.persona}`] : []),
+    ...(c.speech ? [`  Voice: ${c.speech}`] : []),
+    ...voiceExamples(c).map(text => `  “${text}”`),
+    `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
+    `  Traits: ${c.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
+  ];
+}
+
 /** D-0427, D-0431: the merc card's two relic slots (a thrall's one: its cell's): the Type each takes, the wants, the relic in it, what does not fit. */
 function slotLines(s: GameState, m: Merc): string[] {
   const h = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
@@ -72,8 +87,8 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {
-    const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === s.screen.id);
-    return m ? mercCard(s, m) : ['(gone)'];
+    const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === s.screen.id), c = m ? undefined : findCaptive(s, s.screen.id ?? '');
+    return m ? mercCard(s, m) : c ? captiveCard(s, c) : ['(gone)']; // D-0428: a captive's card opens from the pens
   },
   unknowns: s => {
     const ro = s.roster, out: string[] = [];

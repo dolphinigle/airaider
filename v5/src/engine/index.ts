@@ -24,7 +24,7 @@ export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
-  PIT, YARD, bestBase, captiveLesson, captivePrice, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pitOutput, pitSeatsFree, pitStudents, upgradeBlock,
+  PIT, YARD, bestBase, captiveLesson, captivePrice, captiveStatus, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pitOutput, pitSeatsFree, pitStudents, upgradeBlock,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
@@ -42,7 +42,7 @@ export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBu
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
 export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
 export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
-export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
+export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';

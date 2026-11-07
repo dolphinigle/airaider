@@ -9,7 +9,7 @@ import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
+  P, abilityLevel, attr, attrBonus, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
@@ -47,9 +47,46 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   );
 }
 
+/** D-0428 (ui-ai.md Pens: "opens its card"): a captive's card: art, Bio and Persona, its status (price, lesson), attributes, every skill at its BASE level, traits. */
+function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { m: Merc }) {
+  const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+  return (
+    <section className="screen">
+      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb="Pens › captive card" cs={cs} send={send} />
+      <div className="mcard">
+        <Art m={m} />
+        <div className="box sheet">
+          <div className="mhead">
+            <Face m={m} big />
+            <div>
+              <h2>{m.name} <Stars n={m.star} /></h2>
+              <p className="note">{captiveStatus(s, m)}</p>
+              <Profile m={m} voice />
+            </div>
+          </div>
+          <h3>Attributes</h3>
+          <div className="attrs">{ATTRS.map(a => <div key={a}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{attr(m, a)}</b><small>{ATTR_DOES[a]}</small></div>)}</div>
+          <h3>Skills (BASE levels)</h3>
+          <div className="scroll"><table className="tbl">
+            <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
+            <tbody>{skills.map(k => { const v = m.skills[k]!, next = P.roster.skillXpToNext[v.level], a = skillAttr(k); return (
+              <tr key={k}><td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td><td><Stars n={v.star} /></td><td className="num">{v.level}</td><td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td><td className="nw">{ATTR_ICON[a]} {a}</td><td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td></tr>
+            ); })}</tbody>
+          </table></div>
+          <h3>Traits</h3>
+          <div className="traits">{m.traits.map((t, i) => <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}</small></span>)}</div>
+        </div>
+      </div>
+      <Rest cs={cs} send={send} handled={[]} />
+    </section>
+  );
+}
+
 export function MercCard({ s, cs, send }: ScreenProps) {
   const m = unitOf(s, s.screen.id ?? '');
   const [sure, setSure] = useState(false);
+  const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
+  if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
   if (!m) return <section className="screen"><ScreenHead title="Merc card" cs={cs} send={send} /><p className="note">Gone.</p></section>;
   const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), bar = xpBar(m), full = bar.full;
   const need = P.morale.forLevel[m.level + 1], mor = m.thrall ? 'Terror' : 'Morale';

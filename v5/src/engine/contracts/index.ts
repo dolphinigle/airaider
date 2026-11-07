@@ -18,7 +18,7 @@ import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent,
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { baseLevel, captivePrice, gainSkillXp, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
+import { baseLevel, captiveFloorAt, captivePrice, floorOf, gainSkillXp, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -83,10 +83,16 @@ export const relicMatches = (s: GameState, o: RelicOffer) => s.roster.relics.fil
 
 /** D-0428: does a captive hold a Captive buyer's condition (its gender, its race, or a trait by name)? */
 const holdsCond = (c: Merc, cond: CaptiveOffer['cond']): boolean => !cond || c.traits.some(t => t.name === cond.value && (cond.kind === 'trait' || t.kind === cond.kind));
-/** D-0428: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better and the condition held. */
-export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond));
-/** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit). */
-export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level);
+/**
+ * D-0428 item 6, D-0437: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better, the condition held, and
+ * a Market floor below the buyer's fixed price (the price is "above the Market floor"; a captive worth more sells at the Market).
+ */
+export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) < o.price);
+/** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit), their floor at the ask below the price. */
+export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] =>
+  (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level && Math.round(captiveFloorAt(c, o.level)) < o.price);
+/** The captives that hold the ask but sell for more at the Market than the buyer pays (both UIs say why they are not listed). */
+export const captiveDear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) >= o.price);
 /**
  * D-0435 (D-0428 item 6): the highest level, `want` at most and the skill's BASE level at least, that the Training Pit at its pace
  * now (the Trainers at home, pitOutput) takes a captive's skill to in the weeks a Captive buyer stands before its last
@@ -102,11 +108,11 @@ export function captiveReach(s: GameState, c: Merc, skill: SkillName, want: numb
 const freshCaptive = (skill: SkillName): Merc => ({ id: 'u0', name: 'a captive', captive: true, skills: { [skill]: { star: 1, level: 1, xp: 0 } } }) as unknown as Merc;
 
 /**
- * D-0428 (the relic buyer's frame, D-0405/D-0418): a Captive buyer's fixed price: the captive floor at the ask (R(star, level) x
- * (1 + P.captives.sell.perSkill x (ask level - 1))) x captiveMult, x captiveCondMult with a condition, x the pay factor, held under maxMult.
+ * D-0428 (the relic buyer's frame, D-0405/D-0418): a Captive buyer's fixed price from the captive floor at the ask (`floor`, see
+ * dealCaptive) x captiveMult, x captiveCondMult with a condition, x the pay factor, held under maxMult.
  */
-export function captiveBuyerPrice(star: number, level: number, ask: number, cond: boolean, factor: number): number {
-  const c = P.contracts, floor = unknownValue(star, level) * P.captives.sell.mult * (1 + P.captives.sell.perSkill * (ask - 1));
+export function captiveBuyerPrice(floor: number, cond: boolean, factor: number): number {
+  const c = P.contracts;
   return Math.round(floor * Math.min(c.maxMult, c.captiveMult * factor * (cond ? c.captiveCondMult : 1)));
 }
 
@@ -166,8 +172,12 @@ function dealCaptive(s: GameState, factor: number): CaptiveOffer {
     const held = pens.filter(x => x.skills[skill] && holdsCond(x, cond));
     level = Math.max(...[freshCaptive(skill), ...held].map(x => captiveReach(s, x, skill, want)));
   }
-  const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), dropLevel = from ? from.dropLevel : levels[Math.floor(levels.length / 2)] ?? 1;
-  const price = captiveBuyerPrice(from ? from.star : 1, dropLevel, level, !!cond, factor), client = clientOf(s, id), until = s.week + c.captiveWeeks - 1;
+  // D-0428 item 6, D-0437 (the price above the Market floor): the floor at the ask of the dearest captive in the pens that could fill it in
+  // time (its own star, Unknown level and best BASE skill), else a fresh 1★ captive's from an Unknown at the roster's median level
+  const fills = pens.filter(x => x.skills[skill] && holdsCond(x, cond) && captiveReach(s, x, skill, level) >= level);
+  const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
+  const floor = fills.length ? Math.max(...fills.map(x => captiveFloorAt(x, level))) : floorOf(1, levels[Math.floor(levels.length / 2)] ?? 1, level);
+  const price = captiveBuyerPrice(floor, !!cond, factor), client = clientOf(s, id), until = s.week + c.captiveWeeks - 1;
   const who = cond ? (cond.kind === 'gender' ? `a ${cond.value}` : cond.kind === 'race' ? `a ${cond.value}` : `one who is ${cond.value}`) : 'a captive';
   return { id, kind: 'captive', status: 'open', client, skill, level, cond, price, until, text: `${client} will pay ${price} gold for ${who} with ${skill} ${level} or better (BASE level), to keep. The offer stands through week ${until}.` };
 }

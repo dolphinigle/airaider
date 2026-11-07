@@ -47,9 +47,12 @@ export function pensFull(s: GameState): string {
 export const bestBase = (m: Merc): number => Math.max(1, ...Object.values(m.skills).map(k => k?.level ?? 0));
 /** D-0428 (D-0404 item 4; balance.md "Sell floor"): R(its star, its Unknown's level) x (1 + 0.15 x (best BASE skill - 1)), so training raises it a little. */
 export function captivePrice(c: Merc): number {
-  const k = P.captives.sell;
-  return Math.round(k.mult * unknownValue(c.star, c.dropLevel) * (1 + k.perSkill * (bestBase(c) - 1)));
+  return Math.round(captiveFloorAt(c, 1));
 }
+/** The same floor, unrounded, once one of the captive's skills stands at `ask` (its best BASE skill then at least that): a Captive buyer's price base (D-0428 item 6). */
+export const captiveFloorAt = (c: Merc, ask: number): number => floorOf(c.star, c.dropLevel, Math.max(bestBase(c), ask));
+/** The floor of a captive of this star, from an Unknown of this level, whose best BASE skill is `best`. */
+export const floorOf = (star: number, level: number, best: number): number => P.captives.sell.mult * unknownValue(star, level) * (1 + P.captives.sell.perSkill * (best - 1));
 
 // ------------------------------------------------------------ Training Pit lessons (training.md "Captive skill lessons")
 
@@ -173,6 +176,12 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
   s.gold -= fee;
   tally(s, 'enthrall');
   ev.push({ t: 'enthrall', unit: c.id, text: `${c.name} becomes a thrall in a cell for ${fee} gold (gold ${s.gold}).${outRelic ? ` ${outRelic} does not fit the cell's slot and goes back to the stock.` : ''}` });
+}
+
+/** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its sale price, its Pit lesson. No Level, XP, wage or Morale: a captive never works. */
+export function captiveStatus(s: GameState, c: Merc): string {
+  const l = captiveLesson(s, c);
+  return `Captive ${starText(c.star)} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell or upgrade it on Pens.`;
 }
 
 /** The pens screen as text (both UIs print it): the cap, each captive's stars, BASE skills, traits, price and lesson, and what blocks an upgrade. */

@@ -16,7 +16,7 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
-import { clone, err } from '../util';
+import { clone, err, idNum } from '../util';
 
 export { weekPlan } from './plan';
 export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
@@ -84,7 +84,7 @@ const LABEL: Partial<Record<ScreenName, string>> = {
 /** The phase's main screen, where `back` returns. */
 export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
 
-/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, th<n> thralls). */
+/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
@@ -97,6 +97,8 @@ export function weekChoices(s: GameState): Choice[] {
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
+    if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)

@@ -5,9 +5,9 @@ import { describe, expect, it } from 'vitest';
 import { choices, migrationNotes, needsCaptiveMigration, needsThrallRename, newGame, P, step, upgradeSave } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
 import { canWork, claimRungs, makeBuilding, rung, rungFor } from '../src/engine/base';
-import { captiveBuyerPrice, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
+import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, baseLevel, bestBase, captivePrice, drawKind, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -213,12 +213,37 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       // D-0435: no Pit here, so the ask is held to a BASE level a captive holds now (or a fresh captive's common skill, Lv 1)
       expect(((COMMON_SKILLS as readonly string[]).includes(o.skill) && o.level <= 1) || captiveMatches(s, o).length > 0, o.text).toBe(true);
       if (o.cond) expect(o.cond.kind === 'gender' ? (GENDERS as readonly string[]).includes(o.cond.value) : o.cond.kind === 'race' ? (RACES as readonly string[]).includes(o.cond.value) : traits.has(o.cond.value), o.text).toBe(true);
-      const floor1 = unknownValue(1, 1) * (1 + P.captives.sell.perSkill * (o.level - 1));
-      expect(o.price).toBeGreaterThan(floor1);
+      // D-0428 item 6: every captive that fills it is paid above its own Market floor, and none that holds the ask is left out for it
+      for (const c of captiveMatches(s, o)) expect(o.price, `${o.text} | ${c.name} floor ${captivePrice(c)}`).toBeGreaterThan(captivePrice(c));
+      expect(captiveDear(s, o).map(c => c.name), o.text).toEqual([]);
     }
     expect(asks.some(o => o.cond)).toBe(true);
-    expect(captiveBuyerPrice(2, 4, 3, false, 1)).toBe(Math.round(unknownValue(2, 4) * (1 + P.captives.sell.perSkill * 2) * P.contracts.captiveMult));
-    expect(captiveBuyerPrice(2, 4, 3, true, 1)).toBeGreaterThan(captiveBuyerPrice(2, 4, 3, false, 1));
+    const floor = floorOf(2, 4, 3);
+    expect(floor).toBe(P.captives.sell.mult * unknownValue(2, 4) * (1 + P.captives.sell.perSkill * 2));
+    expect(captiveBuyerPrice(floor, false, 1)).toBe(Math.round(floor * P.contracts.captiveMult));
+    expect(captiveBuyerPrice(floor, true, 1)).toBeGreaterThan(captiveBuyerPrice(floor, false, 1));
+  });
+
+  it('D-0428 item 6: a buyer pays every captive that fills it above its own floor: a 2★ captive on a common skill, a trained best skill above the ask', () => {
+    const s = yard(8);
+    office(s);
+    const a = pen(s, 2, 3), b = pen(s, 2, 3), c = pen(s, 2, 3);
+    a.skills.Lore = { star: 3, level: 6, xp: 0 };
+    let n = 0;
+    for (let i = 0; i < 300; i++) {
+      s.week = i + 2; s.contracts.offers = [];
+      dealBoard(s, []);
+      for (const o of s.contracts.offers.filter((x): x is CaptiveOffer => x.kind === 'captive')) {
+        for (const x of captiveMatches(s, o)) { n++; expect(o.price, `${o.text} | ${x.name} floor ${captivePrice(x)}`).toBeGreaterThan(captivePrice(x)); }
+        expect(captiveDear(s, o).map(x => x.name), o.text).toEqual([]);
+      }
+    }
+    expect(n).toBeGreaterThan(20);
+    expect([a, b, c].every(x => x.star === 2)).toBe(true);
+    // a captive kept after the deal and worth more than the price is not a fill (it sells for more at the Market)
+    const o: CaptiveOffer = { id: 'o951', kind: 'captive', status: 'open', client: 'a collector', text: 'a collector wants a captive.', skill: 'Lore', level: 1, cond: null, price: captivePrice(a), until: s.week };
+    expect(captiveMatches(s, o).map(x => x.id)).not.toContain(a.id);
+    expect(captiveDear(s, o).map(x => x.id)).toContain(a.id);
   });
 
   it('fill: the matching captives are listed (the rest can train toward it); it leaves for good and pays the fixed price', () => {
@@ -430,5 +455,28 @@ describe('D-0428: the text UI', () => {
     expect(text).toContain(`${c.name}`);
     expect(text).toMatch(new RegExp(`sells ${captivePrice(c)}g`));
     expect(text).toMatch(/lesson seats/);
+  });
+});
+
+describe('D-0428: a captive\'s card opens from the pens (ui-ai.md Pens)', () => {
+  it('each captive on pens lists cpo<id> opening screen merc; the CLI card shows its status and BASE skills, with no merc choices', () => {
+    let s = yard();
+    const c = pen(s, 2);
+    s = on(s, 'pens');
+    const open = choices(s).find(x => x.id === `cpo${idNum(c.id)}`)!;
+    expect(open.cmd).toEqual({ t: 'open', screen: 'merc', id: c.id });
+    s = play(s, open);
+    expect(s.screen).toMatchObject({ name: 'merc', id: c.id });
+    const ids = choices(s).map(x => x.id);
+    expect(ids).toContain('back');
+    expect(ids.some(id => id === 'lv' || id === 'dm' || id.startsWith('rel'))).toBe(false);
+    const text = renderScreen(s, choices(s));
+    expect(text).toContain(`${c.name} `);
+    expect(text).toMatch(new RegExp(`Captive .* sells ${captivePrice(c)}g`));
+    expect(text).toMatch(/Skills \(BASE levels\)/);
+    const card = text.slice(text.indexOf(`${c.name} `), text.indexOf('\n\n', text.indexOf(`${c.name} `)));
+    expect(card).toMatch(/Traits: /);
+    expect(card).not.toMatch(/wage|Morale|Terror|Lv \d+ ·|XP \d/);
+    expect(text).not.toContain('(gone)');
   });
 });
