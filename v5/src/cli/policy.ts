@@ -22,7 +22,7 @@ import {
 import type { BenchEval } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { jobSkillOf, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
+import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -1086,9 +1086,8 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
-  else if (id === HALL) v = avenueWeight(HALL) <= 0 ? 0 : (s.roster.mercs.length >= HABITS.hallMercs && holdsSkill(s, groupOf('Pieces').skills) ? HABITS.hallResearch : 25) + focusBonus(HALL); // D-0403, D-0409 (E-0068): the third gold avenue, once a hand can be an Artisan
-  else if (id === 'Contracts Office') v = avenueWeight(id) <= 0 ? 0 : (s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30) + focusBonus(id); // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
-  return (sec === 'Gatherers' || sec === 'Workshops') && starvesNeed(s, id) ? v : v - 45 * unbuilt; // finish what it started first, but not before the Mess Hall's Farm
+  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30; // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
+  return v - 45 * unbuilt; // finish what it started first
 }
 
 /** Can the Dormitory still add a room at its tier (else only its next tier step makes room)? */

@@ -10,7 +10,6 @@ import { fightMerc, makeFoes, runFight, startHp } from '../fight';
 import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
-import { dropMaterials } from '../craft';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
@@ -207,6 +206,6 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   tally(s, 'unknown', run.banked.tickets.length);
-  if (run.result === 'win') { s.quest.completed++; dropMaterials(s, ev); } // D-0403: the Artisans' Hall's quest drops
+  if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
 }

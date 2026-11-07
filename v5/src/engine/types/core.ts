@@ -10,7 +10,6 @@ import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
 import type { ContractsCommand, ContractsEvent, ContractsState } from './contracts';
-import type { CraftCommand, CraftEvent, CraftState } from './craft';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -20,7 +19,7 @@ import type { CraftCommand, CraftEvent, CraftState } from './craft';
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'craft' | 'weekplan';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan';
 /** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -48,7 +47,6 @@ export interface GameState {
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
-  craft: CraftState;       // D-0403, D-0409: the Artisans' Hall's Crafting desk: Materials, requests, bench, labour queue (engine/craft)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
@@ -67,7 +65,7 @@ export type WeekCommand =
   | { t: 'continue' };                             // reward → report → next week's board
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
-export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | CraftCommand;
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand;
 export type CommandTag = Command['t'];
 
 /** One legal action: a complete command plus what the player must see before picking it (D-0323). */
@@ -81,7 +79,7 @@ export interface Choice {
 
 export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
-export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent | CraftEvent;
+export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
 
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
@@ -110,11 +108,10 @@ export interface WeekReport {
  * big:   hire, keep (roster) · levelUp (roster, mercs and captives) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
  *        · forge (roster)
- * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts),
- *        craft (a delivered craft: craft; a Material identified counts `identify`)
+ * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'dismiss' | 'death' | 'sell' | 'buy' | 'contract' | 'craft';
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'dismiss' | 'death' | 'sell' | 'buy' | 'contract';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {
@@ -147,5 +144,4 @@ export interface WeekLog {
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
   contracts?: { supply: number; loan: number; relic: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
-  crafts?: { crafts: number; gold: number; queued: number }; // D-0403: the Crafting desk this week: crafts delivered, the gold they paid, crafts still in the queue (absent: no Hall)
 }

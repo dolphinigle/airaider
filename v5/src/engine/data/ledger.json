@@ -5434,52 +5434,6 @@
    ],
    "prestigeBonus": "",
    "note": "Offers are dealt at the start of a week from the Broker's last week of work; with no Broker the board stays empty."
-  },
-  {
-   "category": "Quest and other",
-   "name": "Artisans' Hall",
-   "status": "draft",
-   "jobs": [
-    {
-     "name": "Artisan",
-     "skill": "any craft skill",
-     "slots": null,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [],
-    "text": "The Crafting desk (D-0403, D-0409, provisional): Build gives the Pieces wing (Smithing, Tailoring, Crafting Materials: Metal, Hide, Cloth, Wood, Bone). A week's client requests ask exact element sums; pick up to 3 Materials, craft, and the Artisans' work points do the labour; delivery pays gold. The Goods and Inspirations wings are upgrades. (Research it in the Library tree; every upgrade holds Prestige.)"
-   },
-   "upgrades": [
-    {
-     "kind": "special",
-     "name": "Goods wing",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Fourth request",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Larger shelf",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Inspirations wing",
-     "tier": 3
-    },
-    {
-     "kind": "special",
-     "name": "Reroll supply",
-     "tier": 3
-    }
-   ],
-   "prestigeBonus": "",
-   "note": "Requests are dealt at the start of a week for each open wing; a craft that the week's labour cannot finish carries over. Materials and rerolls are bought at the Market."
   }
  ]
 }

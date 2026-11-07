@@ -11,7 +11,6 @@ import { ROSTER_SCREENS } from './screens/roster';
 import { QUEST_SCREENS } from './screens/quest';
 import { FIGHT_EXTRAS } from './screens/fight';
 import { CONTRACT_SCREENS } from './screens/contracts';
-import { CRAFT_SCREENS } from './screens/craft';
 
 export { mercLine } from './screens/common';
 
@@ -37,7 +36,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees', 'Contracts Office': 'raises what next week\'s offers pay', "Artisans' Hall": 'labour on the craft queue (see the report\'s Crafting lines)' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -57,7 +56,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CRAFT_SCREENS };
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS };
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[]): string {
