@@ -1,7 +1,7 @@
 // Market (D-0300, D-0304, D-0320, D-0329; the mock's S.market): the Trader slot (without one only the small stock sells; the
 // Trader opens the full stall and its premium tickets, and their work raises the stall's quality, never its price), the week's
 // stall (Unknowns of each kind and goods at a markup; what needs the Trader greyed with the engine's reason) with Buy, and
-// everything that sells now (relics, captives, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
+// everything that sells now (relics, thralls, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
 import { merchantStall, awayIds } from '../../engine/index';
@@ -55,7 +55,7 @@ export function Market({ s, cs, send }: ScreenProps) {
         {sells.length ? <div className="scroll"><table className="tbl">
           <thead><tr><th>Item</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
           <tbody>{sells.map(c => {
-            const cmd = c.cmd as { kind: string; id: string }, m = cmd.kind === 'captive' ? [...s.roster.captives, ...s.roster.met].find(x => x.id === cmd.id) : undefined;
+            const cmd = c.cmd as { kind: string; id: string }, m = cmd.kind === 'thrall' ? [...s.roster.thralls, ...s.roster.met].find(x => x.id === cmd.id) : undefined;
             return (
               <tr key={c.id}>
                 <td>{m ? <span className="row"><Face m={m} /> {c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</span> : c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</td>
@@ -66,7 +66,7 @@ export function Market({ s, cs, send }: ScreenProps) {
             );
           })}</tbody>
         </table></div> : <p className="note">Nothing to sell.</p>}
-        <p className="note small">Relics, captives and unforged materials sell, always; recruit Strangers, mercs, forged gear and goods never do (D-0300, D-0301, D-0304).</p>
+        <p className="note small">Relics, thralls and unforged materials sell, always; recruit Strangers, mercs, forged gear and goods never do (D-0300, D-0301, D-0304).</p>
       </div>
       <Rest cs={cs} send={send} handled={['buyWare', 'sell']} />
     </section>

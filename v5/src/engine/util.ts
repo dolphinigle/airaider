@@ -30,8 +30,8 @@ export function tally(s: GameState, key: TallyKey, n = 1): void {
 export const err = (ev: GameEvent[], text: string): void => { ev.push({ t: 'error', text }); };
 export const info = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text }); };
 
-/** Mercs then captives. */
-export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.captives];
+/** Mercs then thralls. */
+export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const findUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id);
 export const findMerc = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(u => u.id === id);
 

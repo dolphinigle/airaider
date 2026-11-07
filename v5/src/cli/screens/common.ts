@@ -9,7 +9,7 @@ export type Render = (s: GameState) => string[];
 
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id)?.name ?? id;
+export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id)?.name ?? id;
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
 /** D-0390: the XP bar's state in a word: LEVEL UP (click ready), HELD (bar full, Morale/Terror short), STOPPED (earned above support). */
@@ -25,5 +25,5 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(34)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

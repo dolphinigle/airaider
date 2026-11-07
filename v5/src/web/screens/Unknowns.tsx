@@ -1,5 +1,5 @@
 // Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive, relic and material with its star
-// (the floor) and its line; Meet / Identify one or all (instant); sell a captive, relic or material Unknown at floor (recruit
+// (the floor) and its line; Meet / Identify one or all (instant); sell a captive, relic or material Unknown, or a met thrall-to-be, at floor (recruit
 // Strangers never sell); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified materials (forged from a merc card) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
@@ -10,7 +10,7 @@ import { ScreenHead } from './common';
 import { Rest, relicWhere } from './kit';
 import type { ScreenProps } from './props';
 
-const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'relic', material: 'material (forge at the Smithy)' };
+const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept as a thrall)', relic: 'relic', material: 'material (forge at the Smithy)' };
 
 function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
@@ -19,14 +19,14 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.captive ? 'captive' : `wage ${wage(m)}g/wk`}</span>
+        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.thrall ? 'thrall' : `wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
         <Profile m={m} />
         <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
         <div className="row">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
-          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={s.base.buildings['Captive Quarters'] ? 'No free cell: buy one' : 'Build the Captive Quarters to keep captives'}>Keep</ChoiceBtn>}
+          {!m.thrall && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
+          {m.thrall && <ChoiceBtn c={keep} send={send} kind="small go" why={s.base.buildings['Captive Quarters'] ? 'No free cell: buy one' : 'Build the Captive Quarters to keep thralls'}>Keep</ChoiceBtn>}
           {sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
@@ -41,7 +41,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>} />
-      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant and climbs from the star shown; the line never lies. Recruits never sell; captives, relics and materials sell at their floor.</p>
+      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant and climbs from the star shown; the line never lies. Recruits never sell; captive Strangers (thralls once kept), relics and materials sell at their floor.</p>
       {ro.tickets.length ? (
         <div className="scroll"><table className="tbl">
           <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Floor</th><th /></tr></thead>
@@ -63,8 +63,8 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
       {ro.met.length > 0 && (
         <div className="box">
           <h3>Just met</h3>
-          {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
-          {ro.met.some(m => m.captive) && freeCells(s) <= 0 && <p className="warnline">{housingFull(s, 'cell')}</p>}
+          {ro.met.some(m => !m.thrall) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
+          {ro.met.some(m => m.thrall) && freeCells(s) <= 0 && <p className="warnline">{housingFull(s, 'cell')}</p>}
           {ro.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </div>
       )}
@@ -85,10 +85,10 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
           }) : <p className="note">None yet.</p>}
           <p className="note small">Relics go into slots on building cards, rooms and cells.</p>
         </div>
-        {ro.captives.length > 0 && (
+        {ro.thralls.length > 0 && (
           <div className="box">
-            <h3>Kept captives</h3>
-            {ro.captives.map(m => {
+            <h3>Kept thralls</h3>
+            {ro.thralls.map(m => {
               const sell = sellOf(m.id);
               return <div key={m.id} className="irow"><span className="row"><Face m={m} /> <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
             })}

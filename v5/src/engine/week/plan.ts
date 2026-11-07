@@ -13,7 +13,7 @@ import { idleUnits, previewWeek } from './index';
 import { allUnits, findUnit } from '../util';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
-export interface PlanRow { unit: string; name: string; captive: boolean; kind: PlanKind; what: string; note?: string }
+export interface PlanRow { unit: string; name: string; thrall: boolean; kind: PlanKind; what: string; note?: string }
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 export interface PlanWarning { text: string; fix?: PlanFix }
@@ -24,7 +24,7 @@ export function weekPlan(s: GameState): WeekPlan {
   const full = !!quest && plan.squad.length === quest.size, loans = loansOf(s), lessons = activeLessons(s);
   const trainerIds = new Set(trainersOf(s).map(t => t.id));
   const rows: PlanRow[] = allUnits(s).map(m => {
-    const base = { unit: m.id, name: m.name, captive: m.captive };
+    const base = { unit: m.id, name: m.name, thrall: m.thrall };
     if (plan.squad.includes(m.id)) return { ...base, kind: 'quest' as const, what: full ? `on the quest: ${quest!.title}` : `picked for ${quest?.title ?? 'the quest'} (squad ${plan.squad.length}/${quest?.size ?? '?'}: no quest unless it is filled)`, ...(full ? { note: 'home Job idles' } : {}) };
     const loan = loans.find(o => o.unit === m.id);
     if (loan) return { ...base, kind: 'loan' as const, what: `on loan to ${loan.client}: ${loan.skill}, ${loan.fee} gold + ${loan.xp} XP`, note: 'home Job idles' };

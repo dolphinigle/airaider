@@ -57,7 +57,7 @@ function Relics({ s }: { s: GameState }) {
 }
 
 function Gear({ s }: { s: GameState }) {
-  const holders = [...s.roster.mercs, ...s.roster.captives].filter(m => m.gear.locker.length);
+  const holders = [...s.roster.mercs, ...s.roster.thralls].filter(m => m.gear.locker.length);
   return (
     <>
       {holders.length ? holders.map(m => (
@@ -77,7 +77,7 @@ const TABS = ['Goods', 'Relics', 'Gear'] as const;
 export function Stock({ s, cs, send }: ScreenProps) {
   const expected = previewWeek(s);
   const [tab, setTab] = useState<(typeof TABS)[number]>('Goods');
-  const n = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Gear: s.roster.materials.length + [...s.roster.mercs, ...s.roster.captives].reduce((a, m) => a + m.gear.locker.length, 0) };
+  const n = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Gear: s.roster.materials.length + [...s.roster.mercs, ...s.roster.thralls].reduce((a, m) => a + m.gear.locker.length, 0) };
   return (
     <section className="screen">
       <ScreenHead title="Stock" crumb="Base › Stock" cs={cs} send={send}

@@ -13,10 +13,10 @@ export function Stars({ n }: { n: number }) {
   return n ? <span className="stars" title={`${n}★`}>{starText(n)}</span> : null;
 }
 
-/** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; captives in the warn tone. */
+/** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; thralls in the warn tone. */
 export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; away?: boolean; big?: boolean; title?: string }) {
   const n = m?.name ?? name ?? '?', src = mercImg(m, 'face'), [bad, setBad] = useState('');
-  const cls = `face${m?.captive ? ' cap' : ''}${away ? ' away' : ''}${big ? ' big' : ''}`;
+  const cls = `face${m?.thrall ? ' cap' : ''}${away ? ' away' : ''}${big ? ' big' : ''}`;
   const t = title ?? `${n}${away ? ' (away on the quest)' : ''}`;
   return src && bad !== src ? <img className={cls} src={src} alt={n} title={t} onError={() => setBad(src)} /> : <span className={cls} title={t}>{initials(n)}</span>;
 }
@@ -38,7 +38,7 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
   return (
     <div className={`${className} splash`}>
       {src ? <img src={src} alt={`${name}, splash art`} style={{ height: `${(100 * unitCm(m) * postureFactor(m)) / SPLASH_CM}%` }} />
-        : <Silhouette name={name} tone={m?.captive ? 'cap' : 'merc'} pose={pose} />}
+        : <Silhouette name={name} tone={m?.thrall ? 'cap' : 'merc'} pose={pose} />}
     </div>
   );
 }
@@ -68,7 +68,7 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
 export function Sprite({ m, pose, name }: { m?: Merc; pose: Pose; name?: string }) {
   const src = mercImg(m, pose);
-  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.captive ? 'cap' : 'merc'} pose={pose} />;
+  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose} />;
   return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}><img className="cell" src={src} alt={m?.name ?? name ?? ''} /></span>;
 }
 

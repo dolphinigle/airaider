@@ -35,10 +35,10 @@ export interface RunReq extends ReqBase {
 
 }
 
-/** A met recruit or captive, or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */
+/** A met recruit or thrall-to-be (a captive ticket's Stranger), or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */
 export interface RecruitReq extends ReqBase {
   kind: 'recruit';
-  captive: boolean; fixed: boolean;
+  thrall: boolean; fixed: boolean;
   race: string; gender: string; background: string; traits: string[]; found: string;
   wild: string;                                  // the wild skill, outside the deal
   work: { deal: string[]; n: number };           // non-battle skills: pick n

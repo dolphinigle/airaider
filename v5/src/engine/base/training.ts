@@ -5,8 +5,8 @@
 // Pace: P.training.xpPerWp skill XP a week per WP of the trainer's output (each student gets the trainer's whole output). The
 // trainer's week is teaching; a taught student's home Job idles that week. A program that cannot run pauses with a reason and
 // charges nothing (the student keeps working at home). Progress is the student's own skill XP, so the star soft cap, the
-// unit's cap and D-0390's one bar of overflow apply as they do for every skill. Captive/Docile/thrall lessons are shelved
-// (D-0404): students are mercs. Ids: tr tn tc tx tt tp tov.
+// unit's cap and D-0390's one bar of overflow apply as they do for every skill. Thrall lessons are not built
+// (D-0404; D-0428 gives captives the Pit's skill lessons, a later stage): students are mercs. Ids: tr tn tc tx tt tp tov.
 
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
@@ -41,7 +41,7 @@ export function placesLeft(s: GameState, trainer: string): number {
   if (!trainersOf(s).some(t => t.id === trainer)) return 0;
   return Math.max(0, placesPerTrainer(s) - lessonsOf(s).filter(l => l.trainer === trainer).length);
 }
-/** Mercs who could be students: not captives (shelved), not a trainer. */
+/** Mercs who could be students: not thralls, not a trainer. */
 export const studentsOf = (s: GameState): Merc[] => s.roster.mercs.filter(m => !trainersOf(s).some(t => t.id === m.id));
 export const isTrainer = (s: GameState, unit: string): boolean => trainersOf(s).some(t => t.id === unit);
 
@@ -221,7 +221,7 @@ export function trainingChoices(s: GameState): Choice[] {
   }
   for (const l of lessonsOf(s)) {
     const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer);
-    if (!student?.skills[l.skill as SkillName] || student.captive) continue;
+    if (!student?.skills[l.skill as SkillName] || student.thrall) continue;
     const n = unitNo(s, student);
     out.push({ id: `tx${n}`, label: `Stop ${student.name}'s ${l.skill} lesson`, group: 'lesson', cmd: { t: 'endLesson', student: l.student } });
     out.push({ id: `tc${n}`, label: `Change ${student.name}'s lesson (skill or trainer)`, group: 'open', cmd: { t: 'open', screen: 'training', id: student.id } });

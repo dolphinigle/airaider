@@ -37,7 +37,7 @@ const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
 /**
- * The stored save, brought up to the rules. D-0410, D-0390: a save a migration would change (the old skill name Performance, an XP
+ * The stored save, brought up to the rules. D-0410, D-0390, D-0428: a save a migration would change (the old skill name Performance, the captive keys now thrall, an XP
  * bar banked past one level) is copied to a backup key ("airaider.v5.save.bak-<n>") first, then stored again migrated, so this
  * happens once; what it did is kept as lines under "airaider.v5.save.note" for the start screen (`migrationNote`).
  */

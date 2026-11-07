@@ -33,7 +33,7 @@ export const buildingImg = (name: string, tier: number): string => `img/building
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
 
 export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
-/** A merc's or captive's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
+/** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
 export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
   const k = m ? artKey(m) : null;
   return k ? `img/units/${k}-${pose}.webp` : null;
@@ -83,5 +83,5 @@ export function findChoice(cs: Choice[], t: Command['t'], match: (cmd: Record<st
 }
 export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 
-export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.captives];
-export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id);
+export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
+export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);

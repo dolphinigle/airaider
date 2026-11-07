@@ -152,7 +152,7 @@ function bonusStat(s: GameState, name: string): number | null {
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   switch (name) {
     case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
-    case 'Colosseum': return avg(s.roster.captives.map(worn));
+    case 'Colosseum': return avg(s.roster.thralls.map(worn));
     case 'Armory': return avg(s.roster.mercs.map(worn));
     case 'Museum': { // average quality of relics in use; an empty open slot counts 0
       const slots = openSlotCount(s);
@@ -209,7 +209,7 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
     upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive cell'} ${slot.index + 1}`;
+      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
       return { id: r.id, name: `${r.name} · ${where}`, amount: r.star * slotEff(s, slot) * pr.perRelicStar };
     }),
   };
@@ -300,10 +300,10 @@ interface Basket { unit: Merc; need: string; items: { tier: number; good: string
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
-    for (const need of u.captive ? DREADS : NEEDS) {
+    for (const need of u.thrall ? DREADS : NEEDS) {
       const nb = s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
       // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
-      const free = !u.captive && needFree(s, need) && !!nb && nb.eff > 0;
+      const free = !u.thrall && needFree(s, need) && !!nb && nb.eff > 0;
       if (!free && !serving(s, need)) continue;
       const items: Basket['items'] = [];
       const ne = nodeEffs(s, nb!);
@@ -315,7 +315,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
       }
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
@@ -366,7 +366,7 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
 }
 
 /**
- * Step 4 (D-0300, D-0302): every unit's need (captive: dread) baskets draw from the one stock, only through each need's
+ * Step 4 (D-0300, D-0302): every unit's need (thrall: dread) baskets draw from the one stock, only through each need's
  * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs; returns
  * every good used this week (recipes, toggles, baskets).
  */
@@ -409,30 +409,30 @@ export function moraleLevelFor(morale: number): number {
 
 /** A room's (cell's) relic adds slot score ÷ 3 to its occupant (balance.md; mercs.md "What the score does"). */
 function roomRelicMorale(s: GameState, u: Merc): number {
-  const h = s.base.buildings[u.captive ? 'Captive Quarters' : 'Dormitory'];
+  const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'];
   const i = h?.rooms.findIndex(r => r.occupant === u.id) ?? -1;
   if (i < 0) return 0;
-  const slot = { kind: u.captive ? 'cell' : 'room', index: i } as const;
+  const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
   return r ? slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint * slotEff(s, slot) : 0; // D-0292: × its node's efficiency
 }
 
 /**
- * Step 5 (D-0291, D-0299, D-0300): Morale (a captive's Terror) = the sum of its need (dread) scores + its room relic; mercs add
+ * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
  * their traits (D-0298) and take the Food penalty at zero Food (D-0307: no other need has one). moraleLevel = the highest
  * level that score supports (it caps every trained skill, D-0298).
  */
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
-    if (!m.captive) {
+    if (!m.thrall) {
       v += m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
       if (!((m.needs.Food ?? 0) > 0)) v += P.morale.foodPenalty;
     }
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale);
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: m.moraleLevel, text: `${m.name}: ${m.captive ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${m.moraleLevel}${m.moraleLevel !== before ? `, was ${before}` : ''}).` });
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: m.moraleLevel, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${m.moraleLevel}${m.moraleLevel !== before ? `, was ${before}` : ''}).` });
   }
 }
 

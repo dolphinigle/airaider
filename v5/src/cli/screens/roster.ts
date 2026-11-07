@@ -10,8 +10,8 @@ export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
   const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
-  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
-  if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
+  if (ro.met.some(m => !m.thrall) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
+  if (ro.met.some(m => m.thrall) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
   return out;
 }
 
@@ -30,7 +30,7 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
-    `  ${m.captive ? 'Captive' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.captive ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
@@ -51,11 +51,11 @@ function mercCard(s: GameState, m: Merc): string[] {
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
-    ...(s.roster.captives.length ? ['Captives:', ...s.roster.captives.map((m, i) => mercLine(s, m, i + 1))] : []),
+    ...(s.roster.thralls.length ? ['Thralls:', ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []),
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {
-    const m = [...s.roster.mercs, ...s.roster.captives].find(x => x.id === s.screen.id);
+    const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === s.screen.id);
     return m ? mercCard(s, m) : ['(gone)'];
   },
   unknowns: s => {

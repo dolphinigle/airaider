@@ -20,7 +20,7 @@ import type { ContractsCommand, ContractsEvent, ContractsState } from './contrac
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
   | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan';
-/** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
+/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
 /**
@@ -42,7 +42,7 @@ export interface GameState {
   gold: number;            // may go below 0: wages are paid into debt (D-0298)
   stock: Stock;            // goods on hand (decimals; no cap, no spoilage, D-0301)
   base: BaseState;         // buildings, research, Prestige, access (base.ts)
-  roster: RosterState;     // mercs, captives, Unknowns, relics, materials (roster.ts)
+  roster: RosterState;     // mercs, thralls, Unknowns, relics, materials (roster.ts)
   quest: QuestState;       // board, plan, run, War Room target, Market (quest.ts)
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
@@ -105,7 +105,7 @@ export interface WeekReport {
 
 /**
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
- * big:   hire, keep (roster) · levelUp (roster, mercs and captives) · build, upgrade, research (base)
+ * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
  *        · forge (roster)
  * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
@@ -123,10 +123,10 @@ export interface WeekLog {
   buildings: number;       // buildings standing
   upgrades: number;        // upgrade-tree copies owned (rooms included)
   mercs: number;
-  captives: number;
+  thralls: number;          // D-0428 (was captives)
   levelSum: number;        // sum of merc levels
   levelMax: number;
-  skillSum: number;        // sum of trained skill levels, mercs and captives
+  skillSum: number;        // sum of trained skill levels, mercs and thralls
   xpBlocked: number;       // mercs whose XP Morale/Terror holds back (D-0390): a full bar whose click it blocks, or a level above what it supports (no XP accrues)
   moraleAvg: number;
   moraleLevelAvg: number;  // average level the mercs' Morale supports

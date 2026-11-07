@@ -16,7 +16,7 @@ import { r1, unitName, type Render } from './common';
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
 const away = (s: GameState): Set<string> => new Set(awayIds(s)); // the planned squad and the mercs on a Merc loan (D-0405)
-const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === id);
+const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
 
 /** One building's Jobs: "Farmer 1/2 [Pell 1.4]" (level in the Job's skill, no stars, D-0320; away marked). */
 function jobsLine(s: GameState, b: BuildingState): string {
@@ -139,7 +139,7 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
 
 /** E-0043 r8b: where Terror comes from, and what is missing (base's dreadStatus). */
 export const terrorLine = (s: GameState): string =>
-  `  Terror (caps each captive's level as Morale does): ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}`;
+  `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}`;
 
 /**
  * The shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock plus last
@@ -148,10 +148,10 @@ export const terrorLine = (s: GameState): string =>
  */
 function shortWarning(s: GameState): string | null {
   const demand: Record<string, number> = {};
-  for (const m of [...s.roster.mercs, ...s.roster.captives]) for (const need of m.captive ? DREADS : NEEDS) {
+  for (const m of [...s.roster.mercs, ...s.roster.thralls]) for (const need of m.thrall ? DREADS : NEEDS) {
     if (!needServing(s, need) || needFree(s, need)) continue; // D-0406: a need met free draws nothing
     const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
-    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.captive ? P.morale.dreadFactor : 1) * drainMult(s, need) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.thrall ? P.morale.dreadFactor : 1) * drainMult(s, need) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
   }
   const short = Object.entries(demand).flatMap(([g, n]) => {
     const f = s.base.flows[g], made = f?.made ?? 0, drawn = f?.drawn ?? 0, have = (s.stock[g] ?? 0) + made - drawn;
@@ -172,20 +172,20 @@ const NEEDS_SCREEN: Render = s => {
     return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${ev}`;
   };
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
-  if (s.roster.captives.length || s.base.buildings['Captive Quarters']) out.push('Dreads (captives):', ...DREADS.map(n => '  ' + line(n)));
+  if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)));
   const warn = shortWarning(s);
   if (warn) out.push(warn);
-  const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.captives : s.roster.mercs) : [...s.roster.mercs, ...s.roster.captives];
+  const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
   out.push(tab ? `${tab} tab (access per unit):` : 'Scores last week (next level needs):');
   for (const m of units) {
     const next = P.morale.forLevel[m.level + 1];
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the Food penalty)
     const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
-    const traits = m.captive ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
+    const traits = m.thrall ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
     const acc = tab ? servedItems(s, tab).flatMap(i => i.goods).map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : '[x]'} ${g}`).join(' ') : '';
-    out.push(`  ${m.name} Lv${m.level}: ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
+    out.push(`  ${m.name} Lv${m.level}: ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
   }
   return out;
 };

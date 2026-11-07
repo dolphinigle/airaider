@@ -3,7 +3,7 @@
 // HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
 // sheet) and weak abilities (D-0331: base skill, its level, half power); skills, battle and work (D-0332: battle, common or specific by row
 // colour; star, level, cap, attribute and the level it works at, gear); traits by kind; injuries; gear and locker
-// (wear, scrap, forge a material); room and relic; Dismiss. Captives use the same card (Terror for Morale).
+// (wear, scrap, forge a material); room and relic; Dismiss. Thralls use the same card (Terror for Morale).
 
 import { useState } from 'react';
 import type { Merc } from '../../engine/types';
@@ -52,17 +52,17 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const [sure, setSure] = useState(false);
   if (!m) return <section className="screen"><ScreenHead title="Merc card" cs={cs} send={send} /><p className="note">Gone.</p></section>;
   const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), bar = xpBar(m), full = bar.full;
-  const need = P.morale.forLevel[m.level + 1], mor = m.captive ? 'Terror' : 'Morale';
-  const fm = m.captive ? null : fightMerc(s, m, maxHp(m));
+  const need = P.morale.forLevel[m.level + 1], mor = m.thrall ? 'Terror' : 'Morale';
+  const fm = m.thrall ? null : fightMerc(s, m, maxHp(m));
   const kit = m.gear.locker.find(g => g.id === m.gear.worn);
   // D-0332: the skills table lists every skill, battle skills first, then by star and level
   const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
   const forges = cs.filter(c => c.cmd.t === 'forge');
-  const housing = s.base.buildings[m.captive ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb={`Roster › ${m.captive ? 'captive' : 'merc'} card`} cs={cs} send={send} />
+      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb={`Roster › ${m.thrall ? 'thrall' : 'merc'} card`} cs={cs} send={send} />
       <div className="mcard">
         <Art m={m} />
         <div className="box sheet">
@@ -70,7 +70,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Face m={m} big />
             <div>
               <h2>{m.name} <Stars n={m.star} /></h2>
-              <p className="note">Lv {m.level} {m.captive ? 'captive' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
+              <p className="note">Lv {m.level} {m.thrall ? 'thrall' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
               <Profile m={m} voice />
             </div>
           </div>
@@ -84,7 +84,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
                 : full && !lv && need != null ? <span className="chip warn" title="D-0390: the bar holds one full level and takes no more until the click">full, held · needs {mor} {need} (has {r1(m.morale)})</span> : null}
             </span>
           </div>
-          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)} · {m.captive ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
+          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)} · {m.thrall ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
           {fm && <div className="kv"><span>Power · dodge · damage taken · crit</span><span className="mono">{power(s, m)} · {pct(fm.dodge)} · {pct(fm.damageTaken)} · {pct(fm.crit)}</span></div>}
 
           <h3>Attributes</h3>
@@ -93,7 +93,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
           })}</div>
 
-          {(!m.captive || m.battle.length + m.weak.length > 0) && <>
+          {(!m.thrall || m.battle.length + m.weak.length > 0) && <>
             <h3>Battle</h3>
             {m.battle.map(b => {
               const v = m.skills[b.skill], ab = fm?.abilities.find(x => x.id === b.ability), def = ABILITIES[b.ability];
@@ -148,8 +148,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
 
           <h3>Room · relic</h3>
           {ri >= 0 ? <>
-            <p>{m.captive ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
-            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: m.captive ? 'cell' : 'room', index: ri }} />
+            <p>{m.thrall ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
+            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: m.thrall ? 'cell' : 'room', index: ri }} />
           </> : <p className="note">No room.</p>}
 
           {dm && (

@@ -134,7 +134,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
   put(s, {
-    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, captive: m.captive, fixed,
+    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed,
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'mark', 'personality', 'mood'].includes(t.kind)).map(t => t.name),
     found: m.ticket ? foundWords(m.ticket) : '', wild: d.wild,

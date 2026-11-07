@@ -49,11 +49,11 @@ export function jobOf(s: GameState, unit: string): { building: string; job: numb
 }
 /** A merc resting as a Patient: not a default squad pick (the board's odds and Fill skip it while others can go). */
 export const resting = (s: GameState, unit: string): boolean => { const j = jobOf(s, unit); return j?.building === 'Infirmary' && j.job > 0; };
-/** Free rooms (mercs) and cells (captives): the roster caps (D-0300: each room +1 max mercs, each cell +1 max captives). */
+/** Free rooms (mercs) and cells (thralls): the roster caps (D-0300: each room +1 max mercs, each cell +1 max thralls, D-0428). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
-export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.captives.length;
-/** A unit's Morale (a captive's Terror) as last set at End week, for the roster's level gate (D-0298, D-0299). */
-export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === unit)?.morale ?? 0;
+export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.thralls.length;
+/** A unit's Morale (a thrall's Terror) as last set at End week, for the roster's level gate (D-0298, D-0299). */
+export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === unit)?.morale ?? 0;
 
 /**
  * Last week's output of a building (BaseState.output), for the systems that read it (Inn, War Room, Market, Training).
@@ -66,8 +66,8 @@ export function buildingOutput(s: GameState, name: string): number {
 }
 
 /** Put a unit in the first free room or cell (hire / keep). */
-export function houseUnit(s: GameState, unit: string, captive: boolean): void {
-  const b = s.base.buildings[captive ? 'Captive Quarters' : 'Dormitory'];
+export function houseUnit(s: GameState, unit: string, thrall: boolean): void {
+  const b = s.base.buildings[thrall ? 'Captive Quarters' : 'Dormitory'];
   const room = b?.rooms.find(r => !r.occupant);
   if (room) room.occupant = unit;
 }

@@ -17,7 +17,7 @@ export const STUB_TITLE: Record<ScreenName, string> = {
 
 export function Stub({ s, cs, send }: ScreenProps) {
   const sc = s.screen, title = STUB_TITLE[sc.name] ?? sc.name;
-  const who = sc.name === 'merc' ? [...s.roster.mercs, ...s.roster.captives].find(m => m.id === sc.id)?.name : sc.id;
+  const who = sc.name === 'merc' ? [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === sc.id)?.name : sc.id;
   return (
     <section className="screen" data-stub={sc.name}>
       <ScreenHead title={who ? `${title}: ${who}` : title} crumb="Base ›" cs={cs} send={send} />

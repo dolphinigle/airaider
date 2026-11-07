@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { needsRename, newGame, upgradeSave } from '../src/engine';
+import { choices, migrationNotes, needsRename, needsThrallRename, newGame, upgradeSave } from '../src/engine';
+import { makeBuilding } from '../src/engine/base';
 import { renameSkills } from '../src/engine/migrate';
+import { newMerc } from '../src/engine/roster';
 import type { GameState } from '../src/engine/types';
 
 /** a save as the old rules wrote it: every Artistry written Performance */
@@ -37,5 +39,49 @@ describe('D-0410: Performance is renamed Artistry', () => {
   });
   it('renameSkills renames keys and strings at any depth', () => {
     expect(renameSkills({ a: [{ Performance: 'Performance' }] })).toEqual({ a: [{ Artistry: 'Artistry' }] });
+  });
+});
+
+/** a save as the shipped captive system wrote it (before D-0428): roster.captives, a `captive` flag on every unit, history counts */
+const captiveSave = (): { raw: string; save: GameState } => {
+  let s = newGame({ seed: 7 });
+  s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 9);
+  const kept = newMerc(s, { thrall: true }), met = newMerc(s, { thrall: true });
+  s.roster.thralls.push(kept);
+  s.roster.met.push(met);
+  s = { ...s, history: [{ week: 1, mercs: s.roster.mercs.length, thralls: 1 } as never] };
+  const text = JSON.stringify(s)
+    .replace(/"thralls":/g, '"captives":')
+    .replace(/"thrall":/g, '"captive":');
+  return { raw: text, save: JSON.parse(text) as GameState };
+};
+
+describe('D-0428: the shipped captive is renamed thrall', () => {
+  it('a fresh game uses only the thrall keys', () => {
+    const s = newGame({ seed: 7 });
+    expect(needsThrallRename(s)).toBe(false);
+    expect(JSON.stringify(s)).not.toMatch(/"captives?":/);
+  });
+  it('an old save loads with roster.thralls, the thrall flag and history thralls; the units are the same', () => {
+    const { raw, save } = captiveSave();
+    expect(needsThrallRename(save)).toBe(true);
+    const notes = migrationNotes(raw, save);
+    expect(notes.some(n => /Captives are now thralls \(D-0428\): 2 kept or met captives are thralls/.test(n))).toBe(true);
+    const up = upgradeSave(save);
+    const text = JSON.stringify(up);
+    expect(text).not.toMatch(/"captives?":/);
+    expect(up.roster.thralls).toHaveLength(1);
+    expect(up.roster.thralls[0]!.thrall).toBe(true);
+    expect(up.roster.met[0]!.thrall).toBe(true);
+    expect(up.roster.mercs.every(m => m.thrall === false)).toBe(true);
+    expect((up.history.at(-1) as unknown as { thralls: number }).thralls).toBe(1);
+    expect(up.ai.requests.filter(r => r.kind === 'recruit').every(r => typeof (r as { thrall?: boolean }).thrall === 'boolean')).toBe(true);
+    expect((save.roster as unknown as Record<string, unknown>).captives).toBeDefined(); // the input is not mutated
+    expect(choices(up).length).toBeGreaterThan(0); // the migrated save plays
+  });
+  it('migrating twice is a no-op', () => {
+    const once = upgradeSave(captiveSave().save);
+    expect(needsThrallRename(once)).toBe(false);
+    expect(JSON.stringify(upgradeSave(once))).toBe(JSON.stringify(once));
   });
 });

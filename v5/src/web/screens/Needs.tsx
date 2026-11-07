@@ -27,7 +27,7 @@ function needState(s: GameState, need: string): { text: string; ok: boolean } {
 
 function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?: string } & Pick<ScreenProps, 'cs' | 'send'>) {
   const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], st = needState(s, need), free = needFree(s, need), drain = drainMult(s, need), served = s.base.buildings[name] ? servedItems(s, need, free) : [];
-  const all = needItems(need), units = (DREADS as readonly string[]).includes(need) ? s.roster.captives : s.roster.mercs;
+  const all = needItems(need), units = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
   const open = findChoice(cs, 'open', c => c.screen === 'needs' && c.id === need);
   return (
     <tr className={tab === need ? 'sel' : ''}>
@@ -46,7 +46,7 @@ function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?:
 
 function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<ScreenProps, 'cs' | 'send'>) {
   const goods = [...new Set(servedItems(s, need).flatMap(i => i.goods))];
-  const units: Merc[] = (DREADS as readonly string[]).includes(need) ? s.roster.captives : s.roster.mercs;
+  const units: Merc[] = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
   if (!goods.length) return <div className="box"><h3>{NEED_ICON[need]} {need}: access</h3><p className="note">Nothing served by goods yet.</p></div>;
   return (
     <div className="box">
@@ -92,7 +92,7 @@ function Scores({ s, units, list, word }: { s: GameState; units: Merc[]; list: r
 }
 
 export function Needs({ s, cs, send }: ScreenProps) {
-  const tab = s.screen.id, ms = s.roster.mercs, cps = s.roster.captives;
+  const tab = s.screen.id, ms = s.roster.mercs, cps = s.roster.thralls;
   const cap = ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0;
   const dreads = cps.length > 0 || !!s.base.buildings['Captive Quarters'];
   const out = Object.entries(s.base.flows).filter(([g, f]) => (s.stock[g] ?? 0) < 0.05 && f.used > 0).map(([g]) => g);
@@ -110,7 +110,7 @@ export function Needs({ s, cs, send }: ScreenProps) {
           {cps.length ? <>
             <div className="kv"><span>Terror (average)</span><span className="mono">{r1(avg(cps.map(m => m.morale)))}</span></div>
             <div className="kv"><span>Dreads</span><span>{DREADS.join(' · ')}</span></div>
-          </> : <p className="note">No captives: Terror and the dreads start with the first one kept.</p>}
+          </> : <p className="note">No thralls: Terror and the dreads start with the first one kept.</p>}
         </div>
       </div>
       {(out.length > 0 || lacking.length > 0) && (
@@ -126,7 +126,7 @@ export function Needs({ s, cs, send }: ScreenProps) {
       {tab && <Access s={s} need={tab} cs={cs} send={send} />}
       <h3>Last week, per merc</h3>
       <Scores s={s} units={ms} list={NEEDS} word="Morale" />
-      {cps.length > 0 && <><h3>Per captive</h3><Scores s={s} units={cps} list={DREADS} word="Terror" /></>}
+      {cps.length > 0 && <><h3>Per thrall</h3><Scores s={s} units={cps} list={DREADS} word="Terror" /></>}
       <Rest cs={cs} send={send} handled={['open', 'access']} />
     </section>
   );

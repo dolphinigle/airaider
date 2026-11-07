@@ -34,19 +34,19 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
 
 /**
  * A Job, normalized from the card's `skill` phrase. `skill` null = anyone (the Patient and Trainee Jobs).
- * `who`: which workers fit (D-0299: merc-only, captive-only or either). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job.
+ * `who`: which workers fit (D-0299: merc-only, thrall-only or either; D-0428 renamed captive-only). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job.
  */
-export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'captive'; kind: 'worker' | 'patient' | 'trainee'; note: string }
+export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee'; note: string }
 
-/** base.md table: the Torture Chamber's Captive master takes mercs only (the ledger card does not say it). */
-const MERC_ONLY_JOBS = new Set(['Torture Chamber/Captive master']);
+/** base.md table: the Torture Chamber's Thrall master (D-0428) takes mercs only (the ledger card does not say it). */
+const MERC_ONLY_JOBS = new Set(['Torture Chamber/Thrall master']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();
   const fixed = phrase.replace(/ magic$/, ' Magic'); // the magic workshops' Jobs say "Frost magic" (D-0299: they need the battle skill)
   const skill = isWorkSkill(fixed) || isBattleSkill(fixed) ? fixed : null;
-  const who: JobDef['who'] = /captives? only|any captive/.test(j.skill) ? 'captive' : /any (injured )?merc/.test(j.skill) || MERC_ONLY_JOBS.has(`${building}/${j.name}`) ? 'merc' : 'any';
-  const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|captive)/.test(j.skill) ? 'trainee' : 'worker';
+  const who: JobDef['who'] = /thralls? only|any thrall/.test(j.skill) ? 'thrall' : /any (injured )?merc/.test(j.skill) || MERC_ONLY_JOBS.has(`${building}/${j.name}`) ? 'merc' : 'any';
+  const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|thrall)/.test(j.skill) ? 'trainee' : 'worker';
   return { name: j.name, skill, max: j.slots, who, kind, note: j.note };
 }
 export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b.jobs.map(j => normJob(b.name, j))]));

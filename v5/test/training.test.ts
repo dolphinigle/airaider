@@ -54,7 +54,7 @@ describe('D-0405: student places', () => {
     expect(JOBS[TRAINING]!.map(j => j.name)).toEqual(['Trainer']);
     expect(JOBS[TRAINING]![0]!.max).toBe(3);
     expect(treeOf(TRAINING).some(n => n.id === 'special:Student place 2')).toBe(true);
-    expect(JOBS['Training Pit']!.map(j => j.kind)).toEqual(['worker', 'trainee']); // the captive Pit stays as shipped
+    expect(JOBS['Training Pit']!.map(j => j.kind)).toEqual(['worker', 'trainee']); // the thrall Pit stays as shipped
   });
 });
 

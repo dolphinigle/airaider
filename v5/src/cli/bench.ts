@@ -212,7 +212,7 @@ function seedLine(r: SeedRun): string {
     `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
-    `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.captives} captives, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
+    `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
     ...(r.stuck ? [`  ! STUCK: ${r.stuck}`] : []),
     ...r.errors.map(e => `  ! ERROR ${e}`),
@@ -243,7 +243,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
   const marks = [1, 5, 10, 20, 30, 45, 60, 90, 120, 150, 180, 210, 240].filter(x => x <= weeks);
   if (!marks.includes(weeks)) marks.push(weeks);
   const cols: [string, (w: WeekSeen) => number][] = [
-    ['mercs', w => w.log.mercs], ['capt', w => w.log.captives], ['topLv', w => w.log.levelMax], ['meanLv', w => w.log.levelSum / Math.max(1, w.log.mercs)],
+    ['mercs', w => w.log.mercs], ['thrl', w => w.log.thralls], ['topLv', w => w.log.levelMax], ['meanLv', w => w.log.levelSum / Math.max(1, w.log.mercs)],
     ['star', w => w.log.starAvg], ['Morale', w => w.log.moraleAvg], ['MoLv', w => w.log.moraleLevelAvg], ['walled', w => w.moraleWalled], ['xpShort', w => w.xpShort],
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],

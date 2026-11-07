@@ -44,7 +44,7 @@ function week(s: GameState, away: string[] = []): GameEvent[] {
   if (RICH.has(s)) { s.base.prestige.held = Math.max(s.base.prestige.held, 1000); applyEff(s); }
   consumeNeeds(s, ev);
   setMorale(s, ev);
-  for (const m of [...s.roster.mercs, ...s.roster.captives]) if (PLAIN.has(m)) m.moraleLevel = 20; // keep skills uncapped in work tests
+  for (const m of [...s.roster.mercs, ...s.roster.thralls]) if (PLAIN.has(m)) m.moraleLevel = 20; // keep skills uncapped in work tests
   return ev;
 }
 /** A plain worker: no traits that change work or Morale, attributes 10, the given skills at a level. */
@@ -70,7 +70,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(LEDGER.buildings).toHaveLength(39); // D-0405: the Contracts Office joined the 38
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
-    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'captive']);
+    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'thrall']);
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
@@ -460,10 +460,10 @@ describe('Morale and Terror (B21–B26)', () => {
     const service = buildingOutput(s, 'Mess Hall') * P.morale.servicePerWp;
     for (const m of ms) expect(m.needs.Food).toBeCloseTo(P.morale.itemPoints[0]! * 0.5 + service, 1);
   });
-  it('B26: captives have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
+  it('B26: thralls have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);
-    c.captive = true;
-    s.roster.captives.push(c);
+    c.thrall = true;
+    s.roster.thralls.push(c);
     build(s, 'Captive Quarters'); build(s, "Captives' Yard"); build(s, 'Mess Hall');
     s.stock.water = 100; s.stock.vegetables = 100;
     week(s);
@@ -722,7 +722,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       expect(treeOf(name).find(n => n.kind === 'slot')?.copyTiers ?? [], name).toEqual(slotTiers);
       expect(treeOf(name).filter(n => n.kind === 'toggle').map(n => `${n.label}:${n.consumes!.join('/')}`), name).toEqual(toggles);
     }
-    expect(JOBS.Colosseum![0]!.who).toBe('captive');
+    expect(JOBS.Colosseum![0]!.who).toBe('thrall');
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     build(s, 'Garden');
     week(s);

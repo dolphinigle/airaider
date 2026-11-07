@@ -1,5 +1,5 @@
-// engine/roster: mercs, captives, relics, gear, tickets (Unknowns), reveals, level-ups, wages, XP. Design: docs/design/mercs.md
-// (merc card, captives, relics), quests.md (tickets, the reveal, gear, forging, sale values).
+// engine/roster: mercs, thralls (D-0428: the shipped captives), relics, gear, tickets (Unknowns), reveals, level-ups, wages, XP. Design: docs/design/mercs.md
+// (merc card, thralls, relics), quests.md (tickets, the reveal, gear, forging, sale values).
 //
 // Hook contract (every hook): it receives the state step() already cloned and mutates it in place, pushing events in the
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
@@ -25,7 +25,7 @@ import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, r
 import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods } from '../base';
 
 export function newRoster(): RosterState {
-  return { mercs: [], captives: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
+  return { mercs: [], thralls: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
 }
 
 // ------------------------------------------------------------ reading a merc
@@ -113,18 +113,18 @@ export function maxHp(m: Merc): number {
   return Math.round(levelRow(workingLevel(m)).mercHp * (1 + P.fight.attrHp * (attr(m, 'CON') - 10)));
 }
 
-/** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Captives draw none (mercs.md Open details). */
+/** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Thralls draw none (mercs.md Open details). */
 export function wage(m: Merc): number {
-  if (m.captive) return 0;
+  if (m.thrall) return 0;
   const t = m.traits.reduce((a, x) => a + (P.roster.traitWage[x.name] ?? 0), 0);
   // balance.md: 2 × W(level), rising a little a level as quest pay does (P.roster.wagePerLevel), so wages keep up with quest gold
   return Math.round(P.roster.wagePerW * workW(m.level) * (1 + P.roster.wagePerLevel * (m.level - 1)) * (1 + t));
 }
 
 export const xpToNext = (m: Merc): number => P.roster.xpToNext[m.level] ?? Infinity;
-/** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a captive's Terror) meets the next level's need. */
+/** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need. */
 export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity);
-/** D-0390: the highest level a unit's Morale (a captive's Terror) supports now; the same comparison as the click's. */
+/** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now; the same comparison as the click's. */
 export function supportLevel(m: Merc): number {
   let lv = 1;
   for (let L = 2; L < P.morale.forLevel.length; L++) if (m.morale >= P.morale.forLevel[L]!) lv = L; else break;
@@ -149,7 +149,7 @@ export function xpBar(m: Merc): XpBar {
   const needMorale = maxed ? null : (P.morale.forLevel[m.level + 1] ?? null);
   const full = !maxed && m.xp >= need, frozen = !maxed && m.level > support;
   const blocked = !maxed && (frozen || (full && !canLevelUp(m)));
-  const stat = m.captive ? 'Terror' : 'Morale';
+  const stat = m.thrall ? 'Terror' : 'Morale';
   const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}, below Lv ${m.level}`
     : blocked ? `bar full and held: Lv ${m.level + 1} needs ${stat} ${needMorale}, has ${round1(m.morale)}`
     : full ? 'bar full: level up' : '';
@@ -196,7 +196,7 @@ export function climbStar(r: RngState, floor: number): number {
 
 // ------------------------------------------------------------ making mercs (mercs.md "Rolling a merc's skills", "Traits")
 
-export interface NewMercOpts { captive?: boolean; star?: number; battle?: 0 | 1 | 2; level?: number; ticket?: string | null; dropLevel?: number }
+export interface NewMercOpts { thrall?: boolean; star?: number; battle?: 0 | 1 | 2; level?: number; ticket?: string | null; dropLevel?: number }
 
 /** D-0298: the star a skill must be held at; a starred skill is 1½★ or more. */
 const minStar = (skill: SkillName): number => Math.max(1.5, SKILL_MIN_STAR[skill] ?? 1.5);
@@ -319,13 +319,13 @@ function rollWants(r: RngState, race: Race): Want[] {
 }
 
 /**
- * Build a merc (or captive: the same generator, D-0299) at Lv 1 with every trained skill at 1 (mercs.md Open details).
+ * Build a merc (or thrall: the same generator, D-0299) at Lv 1 with every trained skill at 1 (mercs.md Open details).
  * mercs.md "Rolling a merc's skills": 1 battle count 50/10/40; 2 starred count (battle skills share one slot); 3 each slot's
  * star tilted by the merc's star (each battle skill its own); 4 one wild non-battle skill; 5 the deal (2 × the rest, background
  * ×1.5, minimum stars held back); 6 the engine picks the rest from the deal and hands out the stars.
  */
 export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
-  const r = s.rng, p = P.roster, id = newId(s, opts.captive ? 'c' : 'm'), star = opts.star ?? 1;
+  const r = s.rng, p = P.roster, id = newId(s, opts.thrall ? 'c' : 'm'), star = opts.star ?? 1;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, weighted(r, p.attrOdds, x => x[1])[0]])) as Record<Attr, number>;
   const race = pick(r, RACES), gender = pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
@@ -351,9 +351,9 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const weak = rollWeak(r, { skills, battle: battleStates });                                               // D-0331: two abilities
 
   const m: Merc = {
-    id, name: fallbackName(s, id), captive: !!opts.captive, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
+    id, name: fallbackName(s, id), thrall: !!opts.thrall, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, weak, traits, injuries: [], gear: { worn: null, locker: [] },
-    morale: 0, needs: {}, moraleLevel: 1, wants, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.captive),
+    morale: 0, needs: {}, moraleLevel: 1, wants, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.thrall),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
     deal: {
@@ -448,22 +448,22 @@ export function unknownValue(star: number, level: number): number {
   return Math.round(v.base * Math.pow(v.perHalfStar, (star - 1) * 2) * (1 + v.perLevel * (Math.max(1, level) - 1)));
 }
 
-/** quests.md, balance.md: a ticket's value at its floor star (a captive's × 1.5); the budget and the Market price from it. */
+/** quests.md, balance.md: a ticket's value at its floor star (a captive ticket's × P.quest.thrallSell.mult); the budget and the Market price from it. */
 export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number =>
-  Math.round(unknownValue(t.star, t.level) * (t.kind === 'captive' ? P.quest.captiveSell.mult : 1));
+  Math.round(unknownValue(t.star, t.level) * (t.kind === 'captive' ? P.quest.thrallSell.mult : 1));
 
-/** balance.md "Sell floor": a revealed captive sells at 1.5 × R(its star, the Unknown's level) × (1 + 0.15(captive level − 1)). */
-export function captivePrice(c: Merc): number {
-  const k = P.quest.captiveSell;
+/** balance.md "Sell floor": a revealed thrall (kept, or met from a captive ticket) sells at P.quest.thrallSell.mult × R(its star, the Unknown's level) × (1 + 0.15(its level − 1)) (D-0428). */
+export function thrallPrice(c: Merc): number {
+  const k = P.quest.thrallSell;
   return Math.round(k.mult * unknownValue(c.star, c.dropLevel) * (1 + k.perLevel * (c.level - 1)));
 }
 
-export type SellKind = 'relic' | 'captive' | 'material' | 'ticket';
+export type SellKind = 'relic' | 'thrall' | 'material' | 'ticket';
 export interface Sellable { kind: SellKind; id: string; name: string; price: number }
 
 /**
- * Everything that sells now, at its price (D-0301, D-0304, loop.md checklist 17; balance.md "Sell floor"): relics, kept and
- * met captives (1.5 × R at the captive's level), identified unforged materials, and captive, relic and material Unknowns at
+ * Everything that sells now, at its price (D-0301, D-0304, loop.md checklist 17; balance.md "Sell floor"): relics, kept thralls and
+ * met Strangers from captive tickets (at the thrall price), identified unforged materials, and captive, relic and material Unknowns at
  * their floor. Recruit Strangers, mercs, forged gear and goods never sell. The quest's Market lists these (sell<n>).
  */
 export function sellables(s: GameState): Sellable[] {
@@ -471,8 +471,8 @@ export function sellables(s: GameState): Sellable[] {
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind} ${r.slot.index + 1}`})`);
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: unknownValue(x.star, x.level) });
-  for (const c of ro.captives) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive, kept)`, price: captivePrice(c) });
-  for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive)`, price: captivePrice(c) });
+  for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (thrall)`, price: thrallPrice(c) });
+  for (const c of ro.met.filter(m => m.thrall)) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (met Stranger, a thrall if kept)`, price: thrallPrice(c) });
   for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (material)`, price: unknownValue(g.star, g.level) });
   for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: t.text, price: ticketValue(t) });
   return out;
@@ -486,9 +486,9 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   if (kind === 'relic') ro.relics = ro.relics.filter(x => x.id !== id);
   if (kind === 'material') ro.materials = ro.materials.filter(x => x.id !== id);
   if (kind === 'ticket') ro.tickets = ro.tickets.filter(x => x.id !== id);
-  if (kind === 'captive') {
-    if (ro.captives.some(c => c.id === id)) evictUnit(s, id);
-    ro.captives = ro.captives.filter(c => c.id !== id);
+  if (kind === 'thrall') {
+    if (ro.thralls.some(c => c.id === id)) evictUnit(s, id);
+    ro.thralls = ro.thralls.filter(c => c.id !== id);
     ro.met = ro.met.filter(c => c.id !== id);
   }
   s.gold += it.price;
@@ -602,13 +602,13 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
 
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)
 
-/** Meet or Identify one Unknown: a recruit/captive waits in roster.met; a relic goes to stock; a material is identified. */
+/** Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a relic goes to stock; a material is identified. */
 function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
   const ro = s.roster, star = climbStar(s.rng, t.star); // D-0304: the star climbs from the floor, never below
   ro.tickets = ro.tickets.filter(x => x.id !== t.id);
   let result: string;
   if (t.kind === 'recruit' || t.kind === 'captive') {
-    const m = newMerc(s, { captive: t.kind === 'captive', star, ticket: t.text, dropLevel: t.level });
+    const m = newMerc(s, { thrall: t.kind === 'captive', star, ticket: t.text, dropLevel: t.level });
     ro.met.push(m);
     recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
     result = `${m.name} ${starText(star)}: ${unitSummary(m)}`;
@@ -639,7 +639,7 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
-/** D-0327: the fixed-set sheet a merc or captive shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
+/** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); null while its
  * race, gender or skills are not known (the GUI keeps the silhouette). The slug: lowercased, each run of non-alphanumerics a '-'. */
 export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
@@ -655,7 +655,7 @@ export const unitSummary = (m: Merc): string => {
   const bs = [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ');
   // D-0325: an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep / hire choice shows them (E-0039 playtest r5)
   const at = ATTRS.map(a => `${a} ${attr(m, a)}`).join(' ');
-  return `${m.captive ? 'captive' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
+  return `${m.thrall ? 'thrall' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };
 export const relicSummary = (x: Relic): string =>
   `${x.type}${x.subtype ? '/' + x.subtype : ''}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${q.group}: ${q.value} ${starText(q.star)}`).join('')}`;
@@ -735,7 +735,7 @@ export const baseLevel = (m: Merc, skill: SkillName): number => m.skills[skill]?
 /** D-0390: the highest level a skill can be trained to now (never above the merc's level or what Morale supports), and why. */
 export const skillCap = (m: Merc): number => skillTop(m);
 export function skillCapWhy(m: Merc): string {
-  const top = skillTop(m), stat = m.captive ? 'Terror' : 'Morale';
+  const top = skillTop(m), stat = m.thrall ? 'Terror' : 'Morale';
   return top >= m.level ? `the unit's level ${m.level}` : `${stat} ${round1(m.morale)} supports Lv ${top}`;
 }
 /** D-0405: the raw XP (before the star-cap cut) that takes a skill from where it stands to `goal`; 0 if it is there. */
@@ -791,7 +791,7 @@ export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameE
 
 // ------------------------------------------------------------ choices and commands
 
-const unitNo = (s: GameState, m: Merc): string => (m.captive ? `c${s.roster.captives.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
+const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
 const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet', relic: 'Identify', material: 'Identify' };
 
 /** Choices on the roster, merc, unknowns and reward screens (ids: lv rv hire keep pass dm forge wear scrap). */
@@ -823,8 +823,8 @@ export function rosterChoices(s: GameState): Choice[] {
     if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
     ro.met.forEach(m => {
       const who = `${m.name} ${starText(m.star)} (${unitSummary(m)})`, n = idNum(m.id);
-      if (!m.captive && freeRooms(s) > 0) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
-      if (m.captive && freeCells(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who}`, group: 'met', cmd: { t: 'keep', unit: m.id } });
+      if (!m.thrall && freeRooms(s) > 0) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
+      if (m.thrall && freeCells(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} as a thrall`, group: 'met', cmd: { t: 'keep', unit: m.id } });
       out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
   }
@@ -851,15 +851,15 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       return;
     }
     case 'hire': case 'keep': {
-      const m = ro.met.find(x => x.id === cmd.unit), captive = cmd.t === 'keep';
-      if (!m || m.captive !== captive) return err(ev, 'No such Stranger.');
-      if ((captive ? freeCells(s) : freeRooms(s)) <= 0) return err(ev, captive ? 'No free cell.' : 'No free Dormitory room.'); // D-0300
+      const m = ro.met.find(x => x.id === cmd.unit), thrall = cmd.t === 'keep';
+      if (!m || m.thrall !== thrall) return err(ev, 'No such Stranger.');
+      if ((thrall ? freeCells(s) : freeRooms(s)) <= 0) return err(ev, thrall ? 'No free cell.' : 'No free Dormitory room.'); // D-0300
       ro.met = ro.met.filter(x => x.id !== m.id);
       m.joined = s.week;
-      (captive ? ro.captives : ro.mercs).push(m);
-      houseUnit(s, m.id, captive);
-      tally(s, captive ? 'keep' : 'hire');
-      ev.push({ t: cmd.t, unit: m.id, text: `${captive ? 'Kept' : 'Hired'} ${m.name}.` }); // D-0327: its art is the fixed set's (artKey), no image call
+      (thrall ? ro.thralls : ro.mercs).push(m);
+      houseUnit(s, m.id, thrall);
+      tally(s, thrall ? 'keep' : 'hire');
+      ev.push({ t: cmd.t, unit: m.id, text: `${thrall ? `Kept ${m.name} as a thrall` : `Hired ${m.name}`}.` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
     case 'pass': {
@@ -898,7 +898,7 @@ function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed', ev:
   if (!m) return;
   evictUnit(s, id);
   ro.mercs = ro.mercs.filter(x => x.id !== id);
-  ro.captives = ro.captives.filter(x => x.id !== id);
+  ro.thralls = ro.thralls.filter(x => x.id !== id);
   s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
   ro.fallen.push({ id, name: m.name, week: s.week, cause });
   tally(s, cause === 'injury' ? 'death' : 'dismiss');
@@ -915,7 +915,7 @@ export function homeComing(s: GameState, _ev: GameEvent[]): void {
   for (const m of allUnits(s)) m.hp = maxHp(m);
 }
 
-/** Step 6: wages paid, even into debt (D-0291, D-0298); captives draw none. */
+/** Step 6: wages paid, even into debt (D-0291, D-0298); thralls draw none. */
 export function payWages(s: GameState, ev: GameEvent[]): number {
   const total = s.roster.mercs.reduce((a, m) => a + wage(m), 0);
   s.gold -= total;
@@ -929,7 +929,7 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
  * share of the training building's output; mercs.md Open details). Patients rest: no XP (Claude's reading).
  * Quest: each surviving goer P.roster.questXp[difficulty] × (1 + 0.1(L − 1)), the full amount on a win, else by the share of
  * nodes passed (Claude's reading); battle skills that fired and check skills taken gain skill XP. Merc XP does not read
- * INT (D-0334; INT raises non-battle skills instead). D-0390: the bar holds one full bar and takes no more; a unit whose Morale (Terror) supports less than its level gains no XP. Captives: work and Trainee XP only (they never quest).
+ * INT (D-0334; INT raises non-battle skills instead). D-0390: the bar holds one full bar and takes no more; a unit whose Morale (Terror) supports less than its level gains no XP. Thralls: work and Trainee XP only (they never quest).
  */
 export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: GameEvent[]): void {
   const p = P.roster, gain = new Map<string, number>();
@@ -948,7 +948,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     }
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient') continue;
-    if (job?.kind === 'trainee') { // the Training Pit's captive Trainees (the Training Ground has student places now, D-0405)
+    if (job?.kind === 'trainee') { // the Training Pit's thrall Trainees (the Training Ground has student places now, D-0405)
       add(m.id, p.traineeXp * w.wp);
       continue;
     }

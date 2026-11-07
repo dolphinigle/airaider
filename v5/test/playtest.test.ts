@@ -9,11 +9,11 @@ import { line } from '../src/engine/text/ai';
 import type { FightInput, FightMerc, Foe, GameEvent, GameState } from '../src/engine/types';
 
 describe('E-0039 playtest r2 fixes', () => {
-  it('a fallback name skips a name already held in the fort, among captives or met Strangers', () => {
+  it('a fallback name skips a name already held in the fort, among thralls or met Strangers', () => {
     const s = newGame({ seed: 102 });
     const first = fallbackName(s, 'mX');
     expect(fallbackName(s, 'mX')).toBe(first); // stable while free
-    for (const list of [s.roster.mercs, s.roster.captives, s.roster.met]) {
+    for (const list of [s.roster.mercs, s.roster.thralls, s.roster.met]) {
       const holder = { ...s.roster.mercs[0]!, name: first };
       list.push(holder);
       expect(fallbackName(s, 'mX')).not.toBe(first);

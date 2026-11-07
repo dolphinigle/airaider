@@ -1,4 +1,4 @@
-// The reveal call for a recruit or a captive (D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
+// The reveal call for a recruit or a captive ticket's Stranger, a thrall once kept (D-0428; D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
 // starter at new game, its skills fixed). The model picks the skills from the engine's deals and the room's Style, then names
 // the fighting styles, the old trade and the person, then writes Persona and Bio (D-0339).
 // Schema order: picks, skins, name, personality, then life history (D-0341).

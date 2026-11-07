@@ -47,7 +47,7 @@ const WEEKPLAN: Render = s => {
   const out = [
     `Week ${s.week} plan · quest: ${q ? `${q.title} (squad ${s.quest.plan.squad.length}/${q.size})` : 'none'} · ${p.counts.quest} on the quest, ${p.counts.loan} on loan, ${p.counts.teach} teaching, ${p.counts.study} studying, ${p.counts.work} working, ${p.counts.rest} resting, ${p.counts.idle} idle`,
   ];
-  for (const r of p.rows) out.push(`  ${r.name}${r.captive ? ' (captive)' : ''}: ${r.what}${r.note ? ` [${r.note}]` : ''}`);
+  for (const r of p.rows) out.push(`  ${r.name}${r.thrall ? ' (thrall)' : ''}: ${r.what}${r.note ? ` [${r.note}]` : ''}`);
   if (p.warnings.length) {
     out.push('Warnings:');
     p.warnings.forEach((w, i) => out.push(`  ! ${w.text}${w.fix ? ` -> wf${i + 1}: ${w.fix.label}` : ''}`));

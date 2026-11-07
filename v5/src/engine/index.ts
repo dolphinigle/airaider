@@ -7,7 +7,7 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
-import { clampXp, needsRename, renameSkills, xpExcess } from './migrate';
+import { clampXp, needsRename, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
@@ -19,7 +19,7 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
-export { migrationNotes, needsRename } from './migrate';
+export { migrationNotes, needsRename, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, levelWhy, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
@@ -79,9 +79,11 @@ export function newGame(opts: NewGameOpts): GameState {
 export function upgradeSave(input: GameState): GameState {
   // D-0410: a save that still names the skill Performance loads as Artistry (the loaders back the file up first)
   if (needsRename(JSON.stringify(input))) input = renameSkills(input);
+  // D-0428: the shipped captive is the thrall (roster.captives, the captive flag, recruit requests, history counts)
+  if (needsThrallRename(input)) input = renameThralls(input);
   // D-0390: a bar that banked past one full bar is cut to one (the loaders back the save up and say so first: `migrationNotes`)
   if (xpExcess(input).length) input = clampXp(input);
-  const units = (x: GameState) => [...x.roster.mercs, ...x.roster.captives, ...x.roster.met];
+  const units = (x: GameState) => [...x.roster.mercs, ...x.roster.thralls, ...x.roster.met];
   const inn = input.base.buildings.Inn;
   const staleSlots = !!inn && (inn.jobs[0]?.slots !== 1 || 'slot0' in inn.nodes || input.base.prestige.entries.some(e => e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
   // D-0352: close former free unlocks still unused; preserve buildings and established research branches.

@@ -117,7 +117,7 @@ const find = (cs: Choice[], cmd: Command): Choice | undefined => cs.find(c => sa
 const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + wage(m), 0);
 export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s));
-const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.captives];
+const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 const category = (b: string): string => BUILDINGS[b]?.category ?? '';
 
 /** How much a merc is worth keeping: level, star, battle skills, its best work skill star; injuries count against it. */
@@ -348,7 +348,7 @@ function rewardPick(s: GameState, cs: Choice[]): Choice | undefined {
   const rv = cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all');
   if (rv) return rv;
   for (const m of s.roster.met) {
-    const c = find(cs, { t: m.captive ? 'keep' : 'hire', unit: m.id });
+    const c = find(cs, { t: m.thrall ? 'keep' : 'hire', unit: m.id });
     if (c) return c;
   }
   return undefined;
@@ -376,7 +376,7 @@ function levelAct(s: GameState): Act | null {
   return c ? { at: { screen: 'roster' }, cmd: c.cmd } : null;
 }
 
-/** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives into free cells, else sell them. */
+/** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep thralls (a captive ticket's Strangers) into free cells, else sell them. */
 function unknownsAct(s: GameState): Act | null {
   const at: Target = { screen: 'unknowns' }, ro = s.roster;
   if (!ro.tickets.length && !ro.met.length) return null;
@@ -384,7 +384,7 @@ function unknownsAct(s: GameState): Act | null {
   const rv = cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all');
   if (rv) return { at, cmd: rv.cmd };
   for (const m of ro.met) {
-    if (m.captive) {
+    if (m.thrall) {
       const c = find(cs, { t: 'keep', unit: m.id }) ?? cs.find(x => x.cmd.t === 'sell' && x.cmd.id === m.id) ?? find(cs, { t: 'pass', unit: m.id });
       if (c) return { at, cmd: c.cmd };
       continue;
@@ -426,8 +426,8 @@ function usedGoods(s: GameState): Set<string> {
 }
 
 /** Priority of a need building's first worker (Food first: it alone has a penalty at zero, D-0307). */
-const needPrio = (need: string, injured: boolean, captives: number): number =>
-  need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (captives ? 70 : 0) : 89;
+const needPrio = (need: string, injured: boolean, thralls: number): number =>
+  need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
 
 interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
 
@@ -453,7 +453,7 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   if (x.makers.has(b)) return copy ? 70 : 90; // the top goal waits on its goods
   const need = NEED_OF[b];
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
-  if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.captives.length);
+  if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return 40;
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
@@ -536,7 +536,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
     if (!s.base.buildings[b]) continue;
-    const p = needPrio(need, false, s.roster.captives.length);
+    const p = needPrio(need, false, s.roster.thralls.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
   const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
@@ -560,8 +560,8 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && units.some(u => !away.has(u.id) && canWork(u, j))) waiting++; continue; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
       const lvl = (u: Merc): number => (j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at
-      // best skill first; captives take shared Jobs first, freeing mercs
-      free.sort((a, b) => lvl(b) - lvl(a) || (a.captive ? -1 : 1) - (b.captive ? -1 : 1));
+      // best skill first; thralls take shared Jobs first, freeing mercs
+      free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
       prio.set(free[0]!.id, sl.prio);
     }
@@ -827,14 +827,14 @@ function forgeAct(s: GameState): Act | null {
   return null;
 }
 
-/** Sell what has no use: in debt, anything (Unknowns, materials, loose relics, then captives); else relics and materials past the keep counts. */
+/** Sell what has no use: in debt, anything (Unknowns, materials, loose relics, then thralls); else relics and materials past the keep counts. */
 function sellAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'sell');
   if (!cs.length) return null;
   const ro = s.roster;
   const kindOf = (c: Choice): string => (c.cmd.t === 'sell' ? c.cmd.kind : '');
   if (s.gold < 0) {
-    const order = ['ticket', 'material', 'relic', 'captive'];
+    const order = ['ticket', 'material', 'relic', 'thrall'];
     const placed = new Set(ro.relics.filter(r => r.slot).map(r => r.id));
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };
@@ -905,11 +905,11 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 ? 95 : 50; // D-0352: research the newly gated source of recruits
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
-  else if (NEED_OF[id] === 'Keep' || NEED_OF[id] === 'Discipline') v = s.roster.captives.length >= 2 ? 45 : 0; // Terror, once there are captives to level
+  else if (NEED_OF[id] === 'Keep' || NEED_OF[id] === 'Discipline') v = s.roster.thralls.length >= 2 ? 45 : 0; // Terror, once there are thralls to level
   // a need whose tier-1 item the base can serve now (no goods, or goods it holds or makes) is Morale for everyone at once
   else if (sec === 'Morale' && NEED_OF[id]) v = needItems(NEED_OF[id]!).some(i => i.tier === 1 && (!i.goods.length || i.goods.some(g => makes(s, g)))) ? 75 : 62;
   else if (sec === 'Prestige') v = prestigeBuilt <= 1 ? 85 : 55;
-  // captives: hands with no wage and no room (balance.md: wanted once a need reaches tier 2; sooner when the rooms are full)
+  // thralls: hands with no wage and no room (balance.md: wanted once a need reaches tier 2; sooner when the rooms are full)
   else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
   else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20;
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
@@ -1208,7 +1208,7 @@ function buyAct(s: GameState): Act | null {
 /**
  * Buys at the stall, the small stock with no Trader moved (D-0329): the goods the top goal lacks, a used good the base is out
  * of; with spare gold, stock and Unknowns (recruits while rooms are free); premium tickets with the gold past the goal's,
- * only for what the base can house (a recruit a free room, a captive a free cell, a relic an empty slot, a material a spare
+ * only for what the base can house (a recruit a free room, a captive ticket a free cell (its Stranger kept as a thrall), a relic an empty slot, a material a spare
  * locker place).
  */
 function marketAct(s: GameState): Act | null {

@@ -4,7 +4,7 @@
 /** Goods on hand by good name (the ledger's lowercase name is the id). Decimals; shown to one decimal (base.md). */
 export type Stock = Record<string, number>;
 
-/** One Job's slots on a building, aligned by index with JOBS[building] (data/index.ts). Workers are unit ids (mercs or captives). */
+/** One Job's slots on a building, aligned by index with JOBS[building] (data/index.ts). Workers are unit ids (mercs or thralls). */
 export interface JobState {
   slots: number;           // bought so far; the first comes with Build (D-0303)
   workers: string[];       // standing: kept week to week; a worker away on the quest idles its slot (D-0320)
@@ -13,7 +13,7 @@ export interface JobState {
 /** A Dormitory room or a Captive Quarters cell (D-0318). */
 export interface RoomState {
   variant: number;         // which of the four room/cell images (D-0318); kept for life
-  occupant: string | null; // merc (room) or captive (cell) id; one per room (loop.md roster cap)
+  occupant: string | null; // merc (room) or thrall (cell) id; one per room (loop.md roster cap)
 }
 // Relic placement has ONE source of truth: Relic.slot (types/roster.ts). A room's, cell's or building's relic is found with
 // base's relicIn(s, slot). Room and cell slots open with the room-relic / cell-relic upgrade (D-0300); a room's wants follow

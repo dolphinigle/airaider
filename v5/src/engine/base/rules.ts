@@ -178,13 +178,13 @@ export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
 }
 
 /**
- * D-0298, D-0299, D-0305: can this unit take this Job? merc-only / captive-only, a specific or battle skill held (a common
+ * D-0298, D-0299, D-0305: can this unit take this Job? merc-only / thrall-only, a specific or battle skill held (a common
  * skill: anyone), the Patient Job takes injured mercs, a Trainee Job its kind.
  */
 export function canWork(m: Merc, j: JobDef): boolean {
-  if (j.who === 'merc' && m.captive) return false;
-  if (j.who === 'captive' && !m.captive) return false;
-  if (j.kind === 'patient') return !m.captive && m.injuries.length > 0;
+  if (j.who === 'merc' && m.thrall) return false;
+  if (j.who === 'thrall' && !m.thrall) return false;
+  if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;
   if (j.kind === 'trainee') return true;
   return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
 }

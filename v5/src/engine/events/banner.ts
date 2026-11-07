@@ -30,7 +30,7 @@ const names = (xs: string[]): string => xs.join(', ') || 'nobody';
 
 /** The names of the units working a building's Jobs. */
 const workersOf = (s: GameState, building: string): string[] =>
-  (s.base.buildings[building]?.jobs ?? []).flatMap(j => j.workers).map(id => [...s.roster.mercs, ...s.roster.captives].find(m => m.id === id)?.name).filter((n): n is string => !!n);
+  (s.base.buildings[building]?.jobs ?? []).flatMap(j => j.workers).map(id => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id)?.name).filter((n): n is string => !!n);
 
 function lines(s: GameState, d: EventDef, note?: string): Pick<EventBanner, 'effects' | 'answer' | 'target'> {
   const E = P.events, e = d.effect, mercs = s.roster.mercs;

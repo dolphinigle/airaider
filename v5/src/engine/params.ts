@@ -145,7 +145,7 @@ export const P = {
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     foodPenalty: -2,         // balance.md: Food at zero −2 (D-0307)
     dreadFactor: 2,          // balance.md / D-0299: a dread gives 2 × its item tier and draws 2Q (4Q for two, 2/3 of a merc's 6Q)
-    roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its captive's Terror)
+    roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its thrall's Terror)
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
@@ -187,7 +187,7 @@ export const P = {
     relicSlotNode: 3,        // balance.md: the relic-slot node
   },
 
-  // ------------------------------------------------------------ mercs, captives, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
+  // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
   roster: {
     maxLevel: 20,            // D-0291
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
@@ -302,7 +302,7 @@ export const P = {
     dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
-    captiveSell: { mult: 1, perLevel: 0.15 }, // balance.md: a captive sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early captive sold for 4 quests' gold)
+    thrallSell: { mult: 1, perLevel: 0.15 }, // D-0428 (was captiveSell): balance.md: a thrall sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early thrall, then a captive, sold for 4 quests' gold)
     warRoomStarPerTier: 0.15, // balance.md: quest star 1★; each War Room tier step adds about +15% odds for a star (2★, 3★)
     starFoeFactor: 1.1,      // balance.md: g(L) × 1.1^(quest star − 1)
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes

@@ -14,10 +14,10 @@ import {
 import type { Command, GameEvent, GameState, Merc, Run } from '../src/engine/types';
 
 const game = (seed = 1): GameState => newGame({ seed });
-/** Many fresh mercs (and captives) from one game's rng. */
-function many(n: number, star = 1, captive = false): Merc[] {
+/** Many fresh mercs (and thralls) from one game's rng. */
+function many(n: number, star = 1, thrall = false): Merc[] {
   const s = game(99);
-  return Array.from({ length: n }, (_, i) => newMerc(s, { star: star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5, captive }));
+  return Array.from({ length: n }, (_, i) => newMerc(s, { star: star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5, thrall }));
 }
 /** Send a listed choice by id; fails the test if it is not listed or errors. */
 function by(s: GameState, id: string): { s: GameState; ev: GameEvent[] } {
@@ -193,12 +193,12 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(TRAIT_ATTRS[m.traits.find(t => t.kind === 'background')!.name]).toBeUndefined();
     }
   });
-  it('M28: with the AI off the engine alone builds valid captives too (the same generator)', () => {
-    for (const c of many(50, 1, true)) { expect(c.captive).toBe(true); expect(c.backstory).not.toBe(''); expect(c.level).toBe(1); expect(c.hp).toBe(maxHp(c)); }
+  it('M28: with the AI off the engine alone builds valid thralls too (the same generator)', () => {
+    for (const c of many(50, 1, true)) { expect(c.thrall).toBe(true); expect(c.backstory).not.toBe(''); expect(c.level).toBe(1); expect(c.hp).toBe(maxHp(c)); }
   });
 });
 
-describe('mercs.md checklist: injuries, dismissal, captives', () => {
+describe('mercs.md checklist: injuries, dismissal, thralls', () => {
   it('M14: each injury is −4 to one attribute; the 4th kills and frees the room', () => {
     const s = game(), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
     for (let i = 0; i < 3; i++) expect(injure(s, m.id, ev)).toBe(false);
@@ -219,12 +219,12 @@ describe('mercs.md checklist: injuries, dismissal, captives', () => {
     expect(s.tally.dismiss).toBe(1);
     expect(sellables(s).some(x => s.roster.mercs.some(m => m.id === x.id))).toBe(false);
   });
-  it('M17: a recruit is hired only into a free room, a captive kept only into a free cell', () => {
+  it('M17: a recruit is hired only into a free room, a Stranger from a captive ticket kept (as a thrall) only into a free cell', () => {
     let s = onScreen(game(), 'unknowns');
     s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'));
     s = by(s, 'rvall').s;
     expect(s.roster.met).toHaveLength(2);
-    const rec = s.roster.met.find(m => !m.captive)!;
+    const rec = s.roster.met.find(m => !m.thrall)!;
     expect(listed(s, { t: 'keep' })).toBe(false); // no Captive Quarters yet
     s.base.buildings.Dormitory!.rooms = s.base.buildings.Dormitory!.rooms.slice(0, 3); // full: 3 mercs, 3 rooms
     expect(listed(s, { t: 'hire' })).toBe(false);
@@ -236,30 +236,30 @@ describe('mercs.md checklist: injuries, dismissal, captives', () => {
     expect(s.roster.mercs.map(m => m.id)).toContain(rec.id);
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === rec.id)).toBe(true);
     s = by(s, choices(s).find(c => c.cmd.t === 'keep')!.id).s;
-    expect(s.roster.captives).toHaveLength(1);
-    expect(s.base.buildings['Captive Quarters']!.rooms.some(r => r.occupant === s.roster.captives[0]!.id)).toBe(true);
+    expect(s.roster.thralls).toHaveLength(1);
+    expect(s.base.buildings['Captive Quarters']!.rooms.some(r => r.occupant === s.roster.thralls[0]!.id)).toBe(true);
     expect(s.tally).toMatchObject({ hire: 1, keep: 1 });
   });
-  it('M19/M20: a captive is never on a squad choice; it levels only on the click, gated by Terror', () => {
+  it('M19/M20: a thrall is never on a squad choice; it levels only on the click, gated by Terror', () => {
     let s = game();
-    const c = newMerc(s, { captive: true });
-    s.roster.captives.push(c);
+    const c = newMerc(s, { thrall: true });
+    s.roster.thralls.push(c);
     s.quest.plan.quest = s.quest.board[0]!.id;
     expect(choices(s).some(x => x.cmd.t === 'squad' && x.cmd.unit === s.roster.mercs[0]!.id)).toBe(true); // squad choices are listed
     expect(choices(s).some(x => x.cmd.t === 'squad' && x.cmd.unit === c.id)).toBe(false);
     c.xp = 100; c.morale = -1; // Terror short of Lv 2's 0
     s = onScreen(s, 'roster');
     expect(listed(s, { t: 'levelUp', unit: c.id } as Partial<Command>)).toBe(false);
-    s.roster.captives[0]!.morale = 0;
-    s = by(s, 'lvc1').s;
-    expect(s.roster.captives[0]!.level).toBe(2);
+    s.roster.thralls[0]!.morale = 0;
+    s = by(s, 'lvth1').s;
+    expect(s.roster.thralls[0]!.level).toBe(2);
     expect(s.tally.levelUp).toBe(1);
   });
-  it('captives draw no wage; mercs pay wages into debt', () => {
+  it('thralls draw no wage; mercs pay wages into debt', () => {
     const s = game();
     s.gold = 0;
-    const c = newMerc(s, { captive: true });
-    s.roster.captives.push(c);
+    const c = newMerc(s, { thrall: true });
+    s.roster.thralls.push(c);
     expect(wage(c)).toBe(0);
     const paid = payWages(s, []);
     expect(paid).toBe(s.roster.mercs.reduce((a, m) => a + wage(m), 0));
@@ -309,30 +309,30 @@ describe('mercs.md checklist: relics', () => {
     expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(3.5);
     expect(slotScore(r, [{ group: 'Type', value: 'Decor' }, { group: 'Subtype', value: 'Statue' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + 2 * P.roster.relicMatch + 1);
   });
-  it('M21/L17: relics, captives, materials and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
+  it('M21/L17: relics, thralls, materials and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
     const t = game();
     t.gold = -50;
     t.roster.relics.push(newRelic(t, 2, 5, 'x'));
-    t.roster.captives.push(newMerc(t, { captive: true }));
+    t.roster.thralls.push(newMerc(t, { thrall: true }));
     t.roster.materials.push(newMaterial(t, 2, 5, 'x'));
     t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
-    expect(sell.map(x => x.kind).sort()).toEqual(['captive', 'material', 'relic', 'ticket']);
+    expect(sell.map(x => x.kind).sort()).toEqual(['material', 'relic', 'thrall', 'ticket']);
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
-  it('balance.md sell floor: a revealed captive sells at P.quest.captiveSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
-    const { captivePrice, unknownValue } = await import('../src/engine/roster');
+  it('balance.md sell floor: a revealed thrall sells at P.quest.thrallSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
+    const { thrallPrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
     s.roster.tickets.push(tk);
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10)));
-    expect(captivePrice({ ...c, level: 5 })).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10) * (1 + P.quest.captiveSell.perLevel * 4)));
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(c.star, 10)));
+    expect(thrallPrice({ ...c, level: 5 })).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(c.star, 10) * (1 + P.quest.thrallSell.perLevel * 4)));
   });
 });
 
@@ -365,7 +365,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(s.week).toBe(1); expect(s.phase).toBe('plan');
     expect(s.roster.tickets).toHaveLength(0);
     expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(4);
-    expect(s.roster.met.map(m => m.captive).sort()).toEqual([false, true]);
+    expect(s.roster.met.map(m => m.thrall).sort()).toEqual([false, true]);
     expect(s.roster.met.every(m => m.star >= 1)).toBe(true);
     expect(s.roster.relics[0]!.star).toBeGreaterThanOrEqual(2);
     expect(s.roster.relics[0]!.level).toBe(9);
@@ -610,7 +610,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(topSkill({ skills: { Nature: st(1), Athletics: st(1), Mining: st(1) } })).toBe('Nature');
     expect(topSkill({ skills: { Alchemy: st(2.5), Cooking: st(2.5), Mining: st(1) } })).toBe('Cooking');
   });
-  it('M27: a captive uses its own sheet; a unit with no skills known has none', () => {
+  it('M27: a thrall uses its own sheet; a unit with no skills known has none', () => {
     const cap = many(20, 2, true);
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
@@ -628,7 +628,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
 
 
 describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () => {
-  it('every merc, captive and starter has exactly 2 abilities; its weak ones differ, come from their deal of three, and sit on its top non-battle skills', () => {
+  it('every merc, thrall and starter has exactly 2 abilities; its weak ones differ, come from their deal of three, and sit on its top non-battle skills', () => {
     for (const m of [...many(200), ...many(60, 1, true), ...starters(game(3)), ...game(4).roster.mercs]) {
       expect(m.battle.length + m.weak.length, m.id).toBe(P.roster.abilities);
       expect(new Set(m.weak.map(w => w.ability)).size).toBe(m.weak.length);

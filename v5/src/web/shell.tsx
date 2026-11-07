@@ -86,7 +86,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
       </button>
       {stat('Next goal', `◆${b.goal.at}: ${b.goal.reward}`, `${b.goal.left} Prestige to go. Reaching a goal pays once; Prestige is held, not spent.`, '🎯')}
       {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
-      {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No captives' : 'Average Terror of the captives', '⛓️')}
+      {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No thralls' : 'Average Terror of the thralls', '⛓️')}
       {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}
       <div className="bar-end">
         <AiMenu ai={ai} busy={aiBusy} />

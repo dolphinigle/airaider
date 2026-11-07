@@ -28,7 +28,7 @@ export function WeekPlan({ s, cs, send }: ScreenProps) {
           {p.rows.map(r => (
             <tr key={r.unit}>
               <td><Face m={unitById(s, r.unit)} away={r.kind === 'quest' || r.kind === 'loan'} /></td>
-              <td><b>{r.name}</b>{r.captive ? ' (captive)' : ''}</td>
+              <td><b>{r.name}</b>{r.thrall ? ' (thrall)' : ''}</td>
               <td><span className={`chip${r.kind === 'idle' ? ' gold' : ''}`}>{TAG[r.kind]}</span></td>
               <td>{r.what}{r.note ? <span className="note"> · {r.note}</span> : null}</td>
             </tr>

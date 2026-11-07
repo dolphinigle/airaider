@@ -389,7 +389,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(ids).not.toContain(kit.id);
     for (const x of s.roster.mercs) expect(ids).not.toContain(x.id);
     expect(ids).not.toContain('wood');
-    expect(sellables(s).every(x => ['relic', 'captive', 'material', 'ticket'].includes(x.kind))).toBe(true);
+    expect(sellables(s).every(x => ['relic', 'thrall', 'material', 'ticket'].includes(x.kind))).toBe(true);
   });
 
   it('17. only a Patient (2 slots at most) loses injuries, the oldest first; an injured merc at another Job keeps them', () => {

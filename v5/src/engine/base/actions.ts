@@ -103,11 +103,11 @@ export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
   const step = !b ? `build the ${name}` : tier ? `the next ${kind} opens at ${name} Tier ${tier}` : blocked === 'maxed' ? `every ${kind} is built` : `buy a ${kind} at the ${name}`;
-  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell the captive (Unknowns).`;
+  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell the Stranger (Unknowns).`;
 }
 
-/** Where Terror comes from (D-0299: a captive's Terror is its dread scores; at 0 it caps the captive at Lv 2): each dread, its
- *  core building, and whether that stands and serves now. The cells screens say so (E-0042: 7 captives sat at Terror 0 all game
+/** Where Terror comes from (D-0299: a thrall's Terror is its dread scores; at 0 it caps the thrall at Lv 2): each dread, its
+ *  core building, and whether that stands and serves now. The cells screens say so (E-0042: 7 captive workers, thralls since D-0428, sat at Terror 0 all game
  *  with nothing on screen naming the Captives' Yard). */
 export function dreadStatus(s: GameState): { dread: string; building: string; built: boolean; serving: boolean }[] {
   return Object.entries(NEED_OF).filter(([, n]) => (DREADS as readonly string[]).includes(n)).map(([building, dread]) => ({
@@ -255,12 +255,12 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
   return out;
 }
 /**
- * Stable Job ids (E-0039 playtest r3): `as<unit>b<building>[j<job>]` and `un<unit>`, the unit's roster number (mercs 1.., captives
- * c1..; as roster's `lv<n>`) and the building's number on the base grid (`b<n>`). Positional ids shifted after every assign, so a
+ * Stable Job ids (E-0039 playtest r3): `as<unit>b<building>[j<job>]` and `un<unit>`, the unit's roster number (mercs 1.., thralls
+ * th1..; as roster's `lv<n>`) and the building's number on the base grid (`b<n>`). Positional ids shifted after every assign, so a
  * chained `as2 as3` moved the wrong unit (playtests 1-3).
  */
 const numbered = (cs: Choice[], prefix: string): Choice[] => cs.map((c, i) => ({ ...c, id: `${prefix}${i + 1}` }));
-const unitNo = (s: GameState, m: Merc): string => (m.captive ? `c${s.roster.captives.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
+const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
 const buildingNo = (s: GameState, name: string): number => Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).findIndex(b => b.name === name) + 1;
 function unassignFor(s: GameState, bs: BuildingState[]): Choice[] {
   return bs.flatMap(b => b.jobs.flatMap((j, k) => j.workers.map(id => {
@@ -343,7 +343,7 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   if (!tab) return out;
   const dread = (DREADS as readonly string[]).includes(tab);
   const goods = [...new Set(servedItems(s, tab).flatMap(i => i.goods))];
-  const units = dread ? s.roster.captives : s.roster.mercs, acc: Choice[] = [];
+  const units = dread ? s.roster.thralls : s.roster.mercs, acc: Choice[] = [];
   for (const m of units) for (const g of goods) {
     const on = !(s.base.noAccess[m.id] ?? []).includes(g);
     acc.push({ id: '', label: `${on ? 'Untick' : 'Tick'} ${g} for ${m.name}`, group: 'access', cmd: { t: 'access', unit: m.id, good: g, on: !on } });

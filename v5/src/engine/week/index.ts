@@ -84,7 +84,7 @@ const LABEL: Partial<Record<ScreenName, string>> = {
 /** The phase's main screen, where `back` returns. */
 export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
 
-/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, c<n> captives). */
+/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, th<n> thralls). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
@@ -96,7 +96,7 @@ export function weekChoices(s: GameState): Choice[] {
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
-    if (sc === 'roster') s.roster.captives.forEach((m, i) => out.push({ id: `c${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
@@ -156,7 +156,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
-  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.captives].map(m => [m.id, m.morale]));
+  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   homeComing(s, ev);                              // 2. HP full, injuries stay (D-0305)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
@@ -176,7 +176,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
     bubbles: [], work, made, used,
-    morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
+    morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     lines: [`Gold ${gold0} → ${s.gold}.`, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
@@ -221,10 +221,10 @@ function endChoice(s: GameState): Choice {
 
 /**
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
- * Terror (the captives' mean; null with no captive), Level cap (the lowest level the mercs' Morale supports).
+ * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports).
  */
 export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: { at: number; reward: string; left: number }; morale: number; terror: number | null; levelCap: number } {
-  const ms = s.roster.mercs, cs = s.roster.captives, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
+  const ms = s.roster.mercs, cs = s.roster.thralls, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
     goal: nextRung(s), // D-0367: the visible Prestige goal, from week one
@@ -237,19 +237,19 @@ export function topBar(s: GameState): { week: number; gold: number; prestige: { 
 export function idleUnits(s: GameState): string[] {
   const working = new Set(Object.values(s.base.buildings).flatMap(b => b.jobs.flatMap(j => j.workers)));
   const away = new Set(awayIds(s)); // the squad and the mercs on loan (D-0405)
-  return [...s.roster.mercs, ...s.roster.captives].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
+  return [...s.roster.mercs, ...s.roster.thralls].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
 }
 
 /** One history line: the bench's progress metrics (D-0321). */
 export function weekLog(s: GameState, r: WeekReport): WeekLog {
-  const ms = s.roster.mercs, all = [...ms, ...s.roster.captives];
+  const ms = s.roster.mercs, all = [...ms, ...s.roster.thralls];
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   const run = r.quest ? s.quest.run : null;
   return {
     week: s.week, gold: s.gold, prestigeHeld: s.base.prestige.held, prestigeInUse: prestigeInUse(s),
     research: s.base.research.length, buildings: Object.keys(s.base.buildings).length,
     upgrades: Object.values(s.base.buildings).reduce((a, b) => a + Object.values(b.nodes).reduce((x, y) => x + y, 0), 0),
-    mercs: ms.length, captives: s.roster.captives.length,
+    mercs: ms.length, thralls: s.roster.thralls.length,
     levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,

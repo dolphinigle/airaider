@@ -15,11 +15,11 @@ const FIRST = ['Ash', 'Bryn', 'Cato', 'Dara', 'Edda', 'Fenn', 'Gale', 'Hale', 'I
 const LAST = ['Ashford', 'Blackwell', 'Crane', 'Dunmore', 'Ember', 'Fallow', 'Greaves', 'Holt', 'Ironside', 'Marsh', 'Northway', 'Pike', 'Rook', 'Stone', 'Thorne', 'Vale'];
 
 /**
- * A merc's or captive's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
+ * A merc's or thrall's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
  * among the met Strangers is skipped (E-0039 playtest r2: 25 × 16 names gave two "Jory Northway" within 13 weeks).
  */
 export function fallbackName(s: GameState, key: string): string {
-  const taken = new Set([...s.roster.mercs, ...s.roster.captives, ...s.roster.met].map(m => m.name));
+  const taken = new Set([...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].map(m => m.name));
   let name = '';
   for (let i = 0; i < 50 && (!name || taken.has(name)); i++) {
     const k = i ? `${key}:${i}` : key;
@@ -74,10 +74,10 @@ export const starText = STAR;
 const PLACE_FROM = ['the salt marsh', 'the north road', 'a border village', 'the river towns', 'the hill farms', 'the old capital', 'a fishing port', 'the ash woods'];
 const TURNS = ['left after a bad season', 'is looking for steady pay', 'owes money to the wrong people', 'wants a roof and a meal', 'was thrown out by kin', 'is running from something'];
 
-/** A very short backstory for a revealed merc or captive (D-0309), from its background and race. */
-export function backstoryLine(s: GameState, id: string, background: string, race: string, captive: boolean): string {
+/** A very short backstory for a revealed merc or thrall (D-0309), from its background and race. */
+export function backstoryLine(s: GameState, id: string, background: string, race: string, thrall: boolean): string {
   const from = hashPick(`${s.seed}:${id}:b`, PLACE_FROM), a = /^[aeiou]/i.test(race) ? 'An' : 'A';
-  return captive ? `${a} ${race} ${background.toLowerCase()} taken near ${from}.` : `${a} ${race} ${background.toLowerCase()} from ${from}; ${hashPick(`${s.seed}:${id}:t`, TURNS)}.`;
+  return thrall ? `${a} ${race} ${background.toLowerCase()} taken near ${from}.` : `${a} ${race} ${background.toLowerCase()} from ${from}; ${hashPick(`${s.seed}:${id}:t`, TURNS)}.`;
 }
 
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];

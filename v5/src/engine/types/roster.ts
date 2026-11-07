@@ -1,4 +1,4 @@
-// The roster's state: mercs and captives (one shape), Unknowns (tickets), revealed Strangers waiting, relics and identified
+// The roster's state: mercs and thralls (one shape; D-0428: the shipped captive renamed), Unknowns (tickets), revealed Strangers waiting, relics and identified
 // materials. Rules: docs/design/mercs.md; tickets and gear: quests.md.
 
 import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
@@ -56,11 +56,11 @@ export interface Gear {
   flavor: string;
 }
 
-/** A merc; a captive is the same shape with captive: true (D-0299: a merc that can't quest). */
+/** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */
 export interface Merc {
   id: string;
   name: string;
-  captive: boolean;
+  thrall: boolean;
   star: Star;              // nudges probabilities, not a budget (D-0298)
   level: number;           // 1–20 (D-0291)
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
@@ -72,8 +72,8 @@ export interface Merc {
   traits: Trait[];         // race, gender, background, body, mark, personality, mood (injuries live in `injuries`)
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
   gear: { worn: string | null; locker: Gear[] }; // one kit worn, a locker of 4 (D-0304)
-  morale: number;          // last week's Morale (Terror for a captive) score (D-0291, D-0299)
-  needs: Record<string, number>; // last week's score per need (per dread for a captive): the Needs screen
+  morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
+  needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
@@ -83,7 +83,7 @@ export interface Merc {
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
   ticket: string | null;   // the ticket it was revealed from (its text line)
-  dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a captive's sale floor (balance.md)
+  dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
 }
 
@@ -127,9 +127,9 @@ export interface Relic {
 
 export interface RosterState {
   mercs: Merc[];
-  captives: Merc[];
+  thralls: Merc[];   // D-0428: the shipped captives, in Captive Quarters cells
   tickets: Ticket[];       // Unknowns not yet revealed
-  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (or sale, a captive)
+  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (or sale, a thrall-to-be)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Gear[];       // identified, unforged materials (forge or sell)
   fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' }[];
@@ -139,10 +139,10 @@ export interface RosterState {
 
 export type RosterCommand =
   | { t: 'levelUp'; unit: string }                  // the click, gated by Morale / Terror (D-0298, D-0299)
-  | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and captives
+  | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
-  | { t: 'keep'; unit: string }                     // a met captive → a free cell (D-0300)
+  | { t: 'keep'; unit: string }                     // a met Stranger from a captive ticket → a free cell, as a thrall (D-0300)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | { t: 'forge'; material: string; unit: string }  // Smithy, gold, no worker (D-0300, D-0304)
   | { t: 'wear'; unit: string; gear: string }       // swap kits from the locker between quests (D-0304)
@@ -157,4 +157,4 @@ export type RosterEvent =
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'forge'; unit: string; gear: string; outcome: string; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
-  | { t: 'sell'; kind: 'relic' | 'captive' | 'material' | 'ticket'; id: string; gold: number; text: string };
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'material' | 'ticket'; id: string; gold: number; text: string };

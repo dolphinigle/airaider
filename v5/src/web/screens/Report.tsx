@@ -57,7 +57,7 @@ export function Report({ s, cs, send }: ScreenProps) {
           <div className="kv"><span>Wages</span><span className="mono">🪙 {r.wages}</span></div>
           <div className="kv"><span>Prestige</span><span className="mono">◆ {r.prestige.held} held · {r.prestige.inUse} in use</span></div>
           <div className="morale">{r.morale.map(m => (
-            <span key={m.unit} className={`chip${m.after > m.before + 1e-9 ? ' ok' : m.after < m.before - 1e-9 ? ' warn' : ''}`} title={unitById(s, m.unit)?.captive ? 'Terror' : 'Morale'}>
+            <span key={m.unit} className={`chip${m.after > m.before + 1e-9 ? ' ok' : m.after < m.before - 1e-9 ? ' warn' : ''}`} title={unitById(s, m.unit)?.thrall ? 'Terror' : 'Morale'}>
               {name(m.unit).split(' ')[0]} {r1(m.before)}→{r1(m.after)} · cap Lv {m.level}
             </span>
           ))}</div>

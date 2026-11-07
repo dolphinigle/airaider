@@ -18,7 +18,7 @@ function squadFor(s: GameState, questId: string, size: number): string[] {
 
 /** One merc's combat sheet (combat.md: abilities, hit = %/s × cooldown × base damage, dodge, guard, crit). */
 export function combatSheet(s: GameState, m: Merc): string[] {
-  if (m.captive) return [];
+  if (m.thrall) return [];
   const fm = fightMerc(s, m, maxHp(m));
   const out = [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · dodge ${pct(fm.dodge)} · damage taken ${pct(fm.damageTaken)} · crit ${pct(fm.crit)}`];
   if (!fm.abilities.length) out.push('  no ability: stands idle in a fight (takes hits in front)');
