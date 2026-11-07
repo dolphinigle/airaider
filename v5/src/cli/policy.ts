@@ -1340,7 +1340,7 @@ function buyAct(s: GameState): Act | null {
 
 /**
  * Buys at the stall, the small stock with no Trader moved (D-0329): the goods the top goal lacks, a used good the base is out
- * of; with spare gold, stock and Unknowns (recruits while rooms are free); premium tickets with the gold past the goal's,
+ * of; with spare gold, stock and Unknowns (recruits while rooms are free, captive tickets while a pen is free); premium tickets with the gold past the goal's,
  * only for what the base can house (a recruit a free room, a captive ticket a free pen (D-0428), a relic an empty slot, a material a spare
  * locker place).
  */
@@ -1352,8 +1352,13 @@ function marketAct(s: GameState): Act | null {
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
-  const houses = (k: string): boolean => k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
+  // BT-011 (D-0438): the ignoring player houses no captive and no Material, so it buys neither ticket, plain or premium
+  const houses = (k: string): boolean => HABITS.ignoreOptional && (k === 'captive' || k === 'material') ? false
+    : k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
     : k === 'relic' ? openSlots(s).some(x => !relicIn(s, x)) : s.roster.materials.length < HABITS.keepMaterials;
+  // a plain ticket needs a place only for what must be housed at once: a recruit a room, a captive a pen (a Stranger kept into
+  // full pens sells back at its floor, half the Market's markup lost); the ignoring player buys no material ticket either
+  const plainHouses = (k: string): boolean => k === 'recruit' || k === 'captive' || (HABITS.ignoreOptional && k === 'material') ? houses(k) : true;
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
@@ -1363,7 +1368,7 @@ function marketAct(s: GameState): Act | null {
     if (w.good && used.has(w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
     if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
-    if (w.ticket && !w.premium && price <= spare && (w.ticket.kind !== 'recruit' || freeRooms(s) > 0) && !(HABITS.ignoreOptional && w.ticket.kind === 'material')) return { at, cmd: c.cmd };
+    if (w.ticket && !w.premium && price <= spare && plainHouses(w.ticket.kind)) return { at, cmd: c.cmd };
     if (w.ticket && w.premium && price <= spare - (goal?.gold ?? 0) && houses(w.ticket.kind)) return { at, cmd: c.cmd };
   }
   return null;

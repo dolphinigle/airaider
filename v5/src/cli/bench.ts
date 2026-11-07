@@ -70,7 +70,7 @@ interface WeekSeen {
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
 }
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
-interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number }
+interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; bought: number; boughtGold: number }
 /** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
 interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
 
@@ -143,7 +143,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
-  const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0 };
+  const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
@@ -155,6 +155,9 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     const fp = c.cmd.t === 'forge' ? forgePreview(s, c.cmd) : null; // BT-010: the forge's numbers as the player saw them
     const r = step(s, c.cmd);
     steps++;
+    // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
+    const cw = c.cmd.t === 'buyWare' ? s.quest.market.find(x => x.id === (c.cmd as { ware: string }).ware) : undefined;
+    if (cw?.ticket?.kind === 'captive' && r.events.some(e => e.t === 'market')) { pens.bought++; pens.boughtGold += before - r.state.gold; }
     if (fp && r.events.some(e => e.t === 'forge')) {
       forges.push({ gold: before - r.state.gold, level: fp.forger.level, threshold: fp.threshold, held: s.week - (matSeen.get(fp.material.id) ?? s.week), aimed: fp.aimed });
       forged++; forgeGold += before - r.state.gold;
@@ -284,7 +287,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
-    ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold],
+    ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
     ['rungs', w => w.rungs],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
@@ -347,15 +350,16 @@ function forgeTable(runs: SeedRun[]): string {
 
 /**
  * D-0428, BT-011 (numbers untuned): what the pens did, all seeds: where the Captives' Yard stood, captives held, the skill XP the
- * Pit taught them, captives sold at the Market floor, sold to a Captive buyer, upgraded to thralls, and the gold they brought.
+ * Pit taught them, captives sold at the Market floor, sold to a Captive buyer, upgraded to thralls, the captive tickets bought at
+ * the Market, and the gold they brought net of those tickets.
  */
 function pensTable(runs: SeedRun[]): string {
   const last = runs.map(r => r.weeks.at(-1)), sum = (f: (p: PensSeen) => number): number => last.reduce((a, w) => a + (w ? f(w.pens) : 0), 0);
-  const weeks = runs.reduce((a, r) => a + r.weeks.length, 0), gold = sum(p => p.soldGold + p.buyerGold);
+  const weeks = runs.reduce((a, r) => a + r.weeks.length, 0), gold = sum(p => p.soldGold + p.buyerGold - p.boughtGold);
   const first = runs.map(r => r.weeks.find(w => (w.log.pens ?? 0) > 0)?.week).filter((x): x is number => x != null);
   return [
     `Captives' Yard built on ${runs.filter(r => r.final.base.buildings["Captives' Yard"]).length} of ${runs.length} seeds · first captive held (median week) ${first.length ? median(first) : '-'} · captives held at the end ${last.map(w => w?.log.pens ?? 0).join(' ')} · thralls at the end ${last.map(w => w?.log.thralls ?? 0).join(' ')}`,
-    `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · upgraded ${sum(p => p.upgraded)} · gold from captives ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
+    `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · upgraded ${sum(p => p.upgraded)} · captive tickets bought at the Market ${sum(p => p.bought)} (${sum(p => p.boughtGold)} gold) · gold from captives net of those ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
   ].join('\n');
 }
 

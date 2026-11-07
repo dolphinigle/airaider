@@ -3,14 +3,14 @@
 // switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captives' Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
-import { aiRequests, choices, newGame, step } from '../src/engine';
+import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { OFFICE } from '../src/engine/contracts';
 import { PIT, YARD, newMaterial, newMerc, newTicket } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
-import type { CaptiveOffer, Command, GameState, Merc } from '../src/engine/types';
+import type { CaptiveOffer, Command, GameState, Merc, Ware } from '../src/engine/types';
 
 const QUARTERS = 'Captive Quarters';
 
@@ -52,6 +52,14 @@ function playUntil(s: GameState, want: (c: Command) => boolean, n = 120): { s: G
   }
   return { s, cmd: null, picked };
 }
+
+/** One ticket on the stall (the only ware), cheap, the gold plenty. */
+function stall(s: GameState, kind: 'captive' | 'material', premium: boolean): Ware {
+  const w: Ware = { id: 'm900', kind: 'ticket', ticket: newTicket(s, kind, 2, 3, 'market'), good: null, qty: 1, price: 5, sold: false, needsTrader: false, premium, small: null };
+  s.quest.market = [w]; s.gold = 3000;
+  return w;
+}
+const bought = (picked: Command[]): boolean => picked.some(c => c.t === 'buyWare' && c.ware === 'm900');
 
 afterEach(() => setIgnoreOptional(false));
 
@@ -97,6 +105,15 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
     expect(r.s.roster.thralls.some(t => t.id === (r.cmd as { unit: string }).unit)).toBe(true);
   });
+
+  it('buys a plain captive ticket at the Market only with a free pen (a Stranger kept into full pens sells back at its floor)', () => {
+    const { s } = pensBase([]);
+    stall(s, 'captive', false);
+    expect(freePens(s)).toBeGreaterThan(0);
+    expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
+    while (freePens(s) > 0) s.roster.pens.push(newMerc(s, { captive: true, star: 3, dropLevel: 3 }));
+    expect(bought(playUntil(s, () => false, 200).picked)).toBe(false);
+  });
 });
 
 describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the forge)', () => {
@@ -129,6 +146,19 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     }
     expect(s.history.length).toBe(10);
     for (const b of [QUARTERS, YARD, PIT]) expect(s.base.buildings[b]).toBeUndefined();
+  });
+
+  it('buys no material ticket at the Market, plain or premium (the normal player buys the premium one)', () => {
+    for (const premium of [false, true]) {
+      const s = newGame({ seed: 5 });
+      s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12;
+      s.base.buildings.Smithy = makeBuilding('Smithy', 14);
+      stall(s, 'material', premium);
+      expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
+      setIgnoreOptional(true);
+      expect(bought(playUntil(s, () => false, 200).picked)).toBe(false);
+      setIgnoreOptional(false);
+    }
   });
 });
 
