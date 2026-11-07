@@ -3,9 +3,9 @@ The weekly board of three quests, the value budget and its rewards, the run with
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Fights, foes, HP and abilities: [combat.md](combat.md). The merc card, injuries as traits, the pickers for mercs and Materials, relics and slots: [mercs.md](mercs.md). Forging Materials into relics: [forge.md](forge.md). Buildings, Jobs, effectiveness and goods: [base.md](base.md). The AI calls for the card, the run and the reveals: [ui-ai.md](ui-ai.md). Research that unlocks the Market: [prestige.md](prestige.md).
 
-## Approved next request system (D-0389)
+## Beside the quest: the Contracts Office board (D-0405, D-0428)
 
-[Requests and Prisoner Orders](requests.md) holds the selected families: ordinary contracts for goods, merc/thrall loans/competitions, relic buyers; Prisoner Orders exclusively permanent prisoner buyers/preparation. No prisoner loans/competitions. [Training](training.md) records trainer/student WP and retained real/effective-unit-level and independent-skill direction. D-0389 consolidates agreed caps/role flow and remaining tuning/defaults. War Room acquisition controls unlock and incur a malus; ticket leanings bias person generation, not guaranteed profiles. Required result flavor remains in the existing weekly report. No new system shipped; the existing quest baseline follows below. Factions after v5; rejected types stay rejected.
+The [Contracts Office board](requests.md) holds the weekly offers beside the one big quest: Supply, Merc loan, Relic buyer and Captive buyer (D-0405, D-0418, D-0428). Thrall loans, competitions, prisoner loans and War Room leanings stay cut (D-0390 point 5, D-0405, D-0428). [Training](training.md) records the trainer/student rows, the captive skill lessons and the real/effective-unit-level and independent-skill rules (D-0389, D-0405, D-0428). Required result flavor remains in the existing weekly report. Factions after v5; rejected types stay rejected.
 
 ## The board
 
@@ -77,7 +77,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **"Ticket" is the design name; the game says what the unknown is** ("Stranger ★★ (recruit): a scarred deserter from the salt marsh"). The inventory tab is **Unknowns** (D-0304).
 - **A ticket carries a kind, a star, a level and a text line.** The text is the AI's entry point, and the reveal never contradicts it (D-0300, D-0304).
 - **The star is a first impression: a floor.** The reveal climbs v4's pull ladder from it and can surprise upward, never downward (D-0289, D-0304). Stop chances at each step (sketch, v4): 1★ 50% · 1½★ 60% · 2★ 70% · 2½★ 52% · 3★ 70% · 3½★ 75% · 4★ 80% · 4½★ 85% · 5★ 100%.
-- **Sources** (D-0300, D-0304): recruit Strangers from the Inn, quests and the Market; captive and material Unknowns from quests and the Market only, each only once the feature that uses it is unlocked (D-0426). No home Job makes them.
+- **Sources** (D-0300, D-0304): recruit Strangers from the Inn, quests and the Market; captive and material Unknowns from quests and the Market only, each only once the feature that uses it is unlocked (D-0426). **Captive tickets appear only once the pens are built** (the Captives' Yard, Claude's reading) and are common from then on; a good captive is the rare part (D-0428). Materials stay rare and gated by the forge (D-0427). No home Job makes them.
 
 ### The reveal
 
@@ -87,7 +87,7 @@ The card shows, before the pick (D-0305, D-0310):
   2. The engine deals about 2 × the remaining count from the kind's pool, plain random, filtered by its rules; binary traits are dealt with a hidden rarity weight.
   3. **One AI call** reads the ticket's text and seed nouns, picks from the deals and names the thing. Without the AI, the engine's deal stands.
 - **What each kind rolls:** mercs and captives, Materials: [mercs.md](mercs.md). What a Material becomes: Materials, below.
-- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free cell), sold or passed; a material becomes an identified Material.
+- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free pen), sold or passed, and can later be upgraded to a thrall (a free cell and a gold fee; [mercs.md](mercs.md), D-0428); a material becomes an identified Material.
 
 ### The Inn
 
@@ -107,11 +107,11 @@ The card shows, before the pick (D-0305, D-0310):
 
 - **Without a Trader the stall sells a small stock; the Trader (Negotiation, max 1) opens the full stall** and its premium tickets; selling always works, Trader or not (D-0300, D-0329).
 - **Premium tickets are the late gold sink** (D-0329): with a Trader at work the stall also sells Unknowns better than the week's wares at a higher price, more of them as the Market's tier rises.
-- **The stall sells every Unknown kind from the start, and goods,** at a markup (D-0300, D-0305). It restocks weekly with about seven wares (D-0320).
+- **The stall sells every Unknown kind, and goods,** at a markup (D-0300, D-0305); captive Unknowns only once the pens are built, Materials only once the forge is unlocked (D-0426, D-0428). It restocks weekly with about seven wares (D-0320).
 - **The Trader's output raises the wares' quality, never lowers the price** (D-0300).
 - **A bought ticket costs more than its expected sale,** so buying and selling never loops gold. Sketch: buy at 2 × value (D-0300, D-0305).
 - **Market toggles:** linen T2, iron tools T3, glassware T4 (D-0300).
-- **What sells for gold** (D-0300, D-0301, D-0304; NOW build notes): relics, captives, identified (unforged) Materials, and captive and material Unknowns at their floor value. Goods, currency, mercs and recruit Strangers never sell.
+- **What sells for gold** (D-0300, D-0301, D-0304; NOW build notes): relics, captives (priced by their best BASE skill), thralls (by level), identified (unforged) Materials, and captive and material Unknowns at their floor value (D-0428; [balance.md](balance.md)). Goods, currency, mercs and recruit Strangers never sell. A Captive buyer at the Contracts Office pays above that floor ([requests.md](requests.md)).
 - **Goods bought here also seed production:** a raw gatherable's yield upgrade costs some of that good, from a quest drop or the Market (D-0305). Detail: [base.md](base.md).
 
 ## Not in v5
@@ -155,7 +155,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **Drops that don't fit:** an Unknown that overdraws the budget left falls to 1★, else that slot pays gold; a plain goods drop is whole units of a good that fit its share, 20% of the medium's budget at the quest's level whatever the difficulty (E-0039 round 5: at 20% of its own budget, hard's three bulk bundles ate its gold and twice paid less than the medium). The wanted drop counts as one of the quest's drops. Claude's reading (build).
 - **Targeting detail:** the wanted drop is the named good's bundle, else one Unknown of a ticked kind, on a random quest it fits in; ticked kinds weigh ×3 in the other drops' kind roll, and ticked gold only tilts toward gold; a board rolled while the War Room is below T2 ignores the setting. Claude's reading (build).
 - **Check odds below level:** the level term is signed (a skill below the quest level lowers the odds); a tie for the best merc goes to squad order. A shrink comes off the banked gold first, then the gold still on the line (later fights first), so a check just before a Retreat is not free (E-0039 round 4). A check's drop banks unless the check fails the quest. Claude's reading (build).
-- **Small stock and premium tickets (D-0329):** without a Trader (none in the Job, or the Trader away on the quest) the stall sells the plain 1★ recruit Stranger, the first 2 of the week's wares and the tier-1 always-stocked goods (wood, water, vegetables, flax, herbs, linen) in the smallest bundle (5 units, at the same 2× price a unit; `P.roster.marketSmallGoodTier`; the exit check found every standing good open made 26 of 34 wares buyable without a Trader, not a small stock); the rest of the week's wares and the premium tickets show greyed, "needs the Trader". With one, everything, the standing goods in their tier's bundle (planks, stone and the need goods only with a Trader). Premium tickets: 1 per Market tier, each an Unknown of any kind (the stall's kind odds) at the roster's top level (the wares: its median), its floor star 2 rows up the Inn's rows from the wares' plus half a star (row 0 → row 2, +½: never the plain 1★, mean floor about 1.7★ against 1.06★, higher with Trader output; capped at 4½★), at 4× its value. A recruit or captive's level does not follow the ticket's (only its sale floor does), so a premium Stranger's level makes it dearer, not stronger; its star is the gain. Claude's reading (E-0044).
+- **Small stock and premium tickets (D-0329):** without a Trader (none in the Job, or the Trader away on the quest) the stall sells the plain 1★ recruit Stranger, the first 2 of the week's wares and the tier-1 always-stocked goods (wood, water, vegetables, flax, herbs, linen) in the smallest bundle (5 units, at the same 2× price a unit; `P.roster.marketSmallGoodTier`; the exit check found every standing good open made 26 of 34 wares buyable without a Trader, not a small stock); the rest of the week's wares and the premium tickets show greyed, "needs the Trader". With one, everything, the standing goods in their tier's bundle (planks, stone and the need goods only with a Trader). Premium tickets: 1 per Market tier, each an Unknown of any kind (the stall's kind odds) at the roster's top level (the wares: its median), its floor star 2 rows up the Inn's rows from the wares' plus half a star (row 0 → row 2, +½: never the plain 1★, mean floor about 1.7★ against 1.06★, higher with Trader output; capped at 4½★), at 4× its value. A recruit's level, or a captive's skills, do not follow the ticket's level (only its sale floor does), so a premium Stranger's level makes it dearer, not stronger; its star is the gain (D-0428 for captives). Claude's reading (E-0044).
 - **Market stall:** wares appear once the Market is built; selling works from the Market and Unknowns screens with or without it. Claude's reading (build).
 
 ## Core gaps
@@ -189,10 +189,11 @@ None.
 21. Every reveal uses one picker: engine-rolled numbers, one wild random pick, a deal, one AI pick; with the AI off the engine's deal stands (D-0304, D-0321).
 22. A staffed Inn yields recruit Strangers at week's end; an unstaffed Inn yields none; higher Inn output raises their floor star, not their count (D-0300).
 23. No home Job produces captive or material Unknowns (D-0300, D-0427).
+23a. No captive Unknown is dealt (quest drop, Market ware or premium ticket) before the pens are built; a revealed captive is kept only into a free pen (D-0428).
 24. Materials drop only once the forge is unlocked, and no relic Unknown exists (D-0426, D-0427).
 25. An identified Material has 1 to 2 found qualities (Element, Style, Attribute) and no Skill quality (D-0427).
 26. Forging needs an identified Material and gold, and no worker; its rules are forge.md's (D-0427).
 27. Identified Materials and relics can be sold (D-0301, D-0304, D-0427).
 28. Without a Trader the Market sells a small stock; a Trader opens the full stall and premium tickets; selling works without one; higher Trader output raises the wares' mean star, never lowers a price (D-0300, D-0329).
-29. The Market sells every Unknown kind and goods; a bought Unknown always costs more than its sale value (D-0300, D-0305).
+29. The Market sells every Unknown kind its unlocks allow and goods; a bought Unknown always costs more than its sale value (D-0300, D-0305, D-0426, D-0428).
 30. Goods, currency, mercs and recruit Strangers never sell for gold (D-0301, D-0304).

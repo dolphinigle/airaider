@@ -14,7 +14,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Approved next iteration — pending the staged feature/balance work (D-0363)
 
-Prestige itself is the visible opening aspiration, with a reachable next milestone. Opening story/sequence presentation is after v5 (D-0365). Library helps satisfy that aspiration; a construction checklist does not replace it. Blanket standing-building Prestige is removed (D-0363; `P.prestige.perBuilding` 0, E-0101). The opening's one source is the staffed Library, so the starters always include a Scribe (Lore). D-0367 authorizes the ladder implementation with thresholds and small reward quantities left to balancing; the prior irregular numerical draft is withdrawn. Achievement placement remains open in D-0364. D-0366 fixes the reward direction: first 3★ recruit ticket around week 2–3, frequent granular rewards including gold and wood, and captive tickets replacing the proposed material tickets. Discuss weekly situations and supporting UI before coding (D-0367/D-0368); the ladder shipped in the night balance pass (D-0367, engine/base/ladder.ts, `P.prestige.ladder`; top bar and text header show the next rung). Rung 0 sits at 32, above a lone staffed Library (26 to 28), so the starting baseline never pays it; with the second Prestige source it pays in weeks 2 to 4, and rung 1 sits 16 beyond the normal step so a source's lump does not sweep the early rungs (D-0424, E-0102). V5 focuses on that core reward progression, with contextual guidance also deferred.
+Prestige itself is the visible opening aspiration, with a reachable next milestone. Opening story/sequence presentation is after v5 (D-0365). Library helps satisfy that aspiration; a construction checklist does not replace it. Blanket standing-building Prestige is removed (D-0363; `P.prestige.perBuilding` 0, E-0101). The opening's one source is the staffed Library, so the starters always include a Scribe (Lore). D-0367 authorizes the ladder implementation with thresholds and small reward quantities left to balancing; the prior irregular numerical draft is withdrawn. Achievement placement remains open in D-0364. D-0366 fixes the reward direction: first 3★ recruit ticket around week 2–3, frequent granular rewards including gold and wood, and captive tickets replacing the proposed material tickets (a captive ticket needs the pens built first, D-0428). Discuss weekly situations and supporting UI before coding (D-0367/D-0368); the ladder shipped in the night balance pass (D-0367, engine/base/ladder.ts, `P.prestige.ladder`; top bar and text header show the next rung). Rung 0 sits at 32, above a lone staffed Library (26 to 28), so the starting baseline never pays it; with the second Prestige source it pays in weeks 2 to 4, and rung 1 sits 16 beyond the normal step so a source's lump does not sweep the early rungs (D-0424, E-0102). V5 focuses on that core reward progression, with contextual guidance also deferred.
 
 ## Where Prestige comes from
 
@@ -34,7 +34,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 | Building | Job (skill, max slots) | T2 toggle | T3 toggle | T4 toggle | Bonus grows with |
 |---|---|---|---|---|---|
 | Library | Scribe (Lore, 2; slot 2 at T3) | Lamplight (oil) | Copying (parchment) | Annals (ink) | Prestige spent |
-| Colosseum | Gladiator (Athletics, captives only, 3; slots at T2, T3) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the captives' cells |
+| Colosseum | Gladiator (Athletics, thralls only, 3; slots at T2, T3; D-0428) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the thralls' cells |
 | Salon | Courtier (Roguery, 2; slot 2 at T3) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
 | Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average Craftsmanship of the relics the mercs have equipped |
 | Museum | Curator (Lore, 1) | Draping (linen) | Preserving (spirits) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
@@ -42,7 +42,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 | Zoo | Keeper (Animal Handling, 1) | Grazing (vegetables) | Feeding (meat) | New Stock (beasts) | none in v5 |
 | Guild Hall | Steward (Leadership, 1) | Carpets (linen) | Guest Ale (beer) | Sweetmeats (sweets) | quests completed |
 
-- **The Armory and Colosseum read relics** (D-0427): the Armory the average Craftsmanship of the relics in the mercs' equipped slots, the Colosseum that of the relics in the captives' cells; an empty slot counts 0, as at the Museum. Claude's reading.
+- **The Armory and Colosseum read relics** (D-0427): the Armory the average Craftsmanship of the relics in the mercs' equipped slots, the Colosseum that of the relics in the thralls' cells (D-0428); an empty slot counts 0, as at the Museum. Claude's reading.
 - **The unique bonus is noticeable and soft-capped, about 20% of the building's maximum, never its biggest source** (D-0300). Sketch (Claude's draft in D-0300): bonus = 20% × building max × x / (x + k), with k the stat's value around week 120.
 - **The Museum displays the company's history** (D-0300).
 - **The player picks which Prestige building to research first,** by playstyle (D-0300).
@@ -67,7 +67,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 | Section | Tree |
 |---|---|
 | Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room (the six needs, in any order) |
-| Captives | Captive Quarters → Captives' Yard, Torture Chamber (in parallel), Training Pit |
+| Captives | Captive Quarters (thrall cells) → Captives' Yard (the pens), Torture Chamber (in parallel), Training Pit (D-0428) |
 | Production | Farm ✓ → Tailor, Kitchen (→ Shrine), Pasture (→ Ritual Site), Alchemy Lab (→ Icehouse, Pyre) |
 | Production | Work Yard ✓ → Hunter's Lodge, Smithy (→ Laboratory), Workshop, Mine |
 | Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |
@@ -141,7 +141,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 - **Library bonus stat:** "Prestige spent" is Prestige in use (Claude's reading of D-0300).
 - **Tier and relic nodes:** a tier node is that tier's effectiveness upgrade (the mock's separate Effectiveness node merges into it), and the relic-slot upgrade is one Research node, a root in the Production tab, open once any building reaches tier 2 ([base.md](base.md); Claude's reading of D-0300, D-0303).
 - **Dormitory and Captive Quarters trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
-- **Section gates:** every section is open from the start once the Library stands; captives arrive with quests, not by a gate (Claude's reading of D-0307).
+- **Section gates:** every section is open from the start once the Library stands (Claude's reading of D-0307). Captive tickets appear only once the Captives' Yard and its pens are built (D-0428).
 - **Bonus cap** (build): a unique bonus never exceeds the building's own Prestige that week, so it is never the biggest source (Claude's reading of D-0300).
 - **Held is whole and lit** (build): held rounds down to a whole number; a disabled upgrade adds no small-source Prestige, and a relic counts only in an open slot (Claude's reading of D-0292, D-0307).
 - **Dark tiers and slot copies** (build): a repeatable node's copies that opened at a tier go dark while that tier step is disabled (Claude's reading of D-0307).

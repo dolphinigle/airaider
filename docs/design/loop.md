@@ -20,7 +20,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 
 0. **Start of week (D-0406).** From week 3, an event banner shows above the board and the base: one-week good and bad conditions with their numbers and an answer line ([events.md](events.md)). Nothing in weeks 1 and 2.
 1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go: it does the checks and fights with its two weak abilities (D-0308, D-0331).
-2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
+2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Pens (D-0428), Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
 3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). **Retreat** is an optional button, pressable at any time; a retreat keeps what was found plus a share for the fights cleared (D-0289, D-0305, D-0308).
 4. **Reward.** The squad's splash art and each merc's result (D-0320).
 5. **Base report.** Two or three mercs' speech bubbles (skipped with the AI off), then what each worker made, then consumption and its effect (D-0320).
@@ -32,9 +32,10 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Build or upgrade.** Building and upgrading are instant; there is no construction job (D-0291). Build costs goods and gold; upgrades cost goods, gold and Prestige (D-0301, D-0307).
 - **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
-- **Level-up clicks** for mercs whose XP is full and Morale allows (D-0298).
+- **Level-up clicks** for mercs whose XP is full and Morale allows, and thralls whose Terror allows (D-0298, D-0299).
+- **Captives** (once the pens are built): keep into a pen, train one skill at the Training Pit, sell, fill a Captive buyer, or upgrade to a thrall for a free cell and a gold fee (D-0428). Detail: [mercs.md](mercs.md).
 - **Reveal Unknowns** (meet, identify), several at once, instant in game time; **forge** an identified Material into a relic for gold ([forge.md](forge.md), D-0304, D-0320, D-0427).
-- **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
+- **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, thralls, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427, D-0428). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
 
 ### How the week resolves
@@ -43,7 +44,7 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 1. **The quest runs** live (Retreat is the player's only input) and its rewards are banked: gold, goods, Unknowns (D-0305).
 2. **The squad comes home:** HP heals fully; injuries stay until treated (D-0305).
 3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
-4. **Consumption:** each merc's need baskets, and each captive's Terror basket, draw from stock (D-0300, D-0302, D-0299).
+4. **Consumption:** each merc's need baskets, and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
 6. **Wages** are paid, even into debt (D-0291, D-0298).
 7. **XP:** merc XP from the quest and from work; skill XP from use (D-0291, D-0298, D-0308).
@@ -72,7 +73,7 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **A skill's attribute scales the level it works at, everywhere it is used:** at home and in checks, × (1 + 5% a point above 10) (D-0346, D-0325). Detail: [mercs.md](mercs.md).
 - **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
 - **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
-- **Captives** have Terror in place of Morale, gating their own level-up click (D-0299).
+- **Thralls** have Terror in place of Morale, gating their own level-up click (D-0299, D-0428). Captives in the pens have no level; they grow only in skills, through Training Pit lessons (D-0428).
 
 Before End week, **Stock** shows this week’s forecast in its existing Made / wk and Used / wk columns, with Net and After columns (D-0351). Alongside it: Prestige held and change, wages and gold afterward, and each good’s production, use, net change and stock afterward. It follows current staffing, quest absences, targets, recipes, toggles and needs using the same home-resolution rules. Quest rewards and casualties can change the final outcome. GUI and CLI share the engine preview; reading it changes no save or RNG.
 
@@ -82,14 +83,15 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 - **A need is a score:** an unfilled need is just low; only Food gives a penalty at zero (D-0300, D-0307).
 - **Shared shortfalls may hit everyone** (D-0291), and a use the week's stock can't cover does not run (D-0308), so a missing good costs every merc who used it that Morale.
 - **Gold can go negative.** Wages are paid into debt. Below 0 gold, nothing gold-priced can be bought (buildings, upgrades, forging, the Market); only the weekly wages draw gold (D-0298, Claude's reading).
-- **Selling always works,** so selling relics and captives is the way out of debt: the emergency gold (D-0291, D-0301, D-0320).
+- **Selling always works,** so selling relics, captives and thralls is the way out of debt: the emergency gold (D-0291, D-0301, D-0320, D-0428).
 
 ## The progression spine
 
 - **The spine:** level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level (D-0301). Workers' skills, capped by level, set production; production feeds the need baskets; the baskets set Morale; Morale gates the next level (D-0291, D-0302).
 - **Quests are the oomph on top:** they pay more than home work, and harder quests pay more (D-0305, D-0321). Gold is paid at full value; goods come discounted, so a quest gives more goods than the same work at home (D-0305).
-- **Gold comes from quests and from selling relics, captives, unforged Materials, and captive and material Unknowns** (D-0301, D-0304, D-0427). Goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304).
-- **Gold goes to** building and upgrading, wages, forging, and the Market (recruits and other Unknowns, goods) (D-0301, D-0304, D-0305).
+- **Gold comes from quests, Contracts Office offers and from selling relics, captives, thralls, unforged Materials, and captive and material Unknowns** (D-0301, D-0304, D-0405, D-0427, D-0428). Goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304).
+- **Gold goes to** building and upgrading, wages, forging, the thrall upgrade fee, and the Market (recruits and other Unknowns, goods) (D-0301, D-0304, D-0305, D-0428).
+- **Captives and the forge are semi-optional** (D-0428, BT-011): each needs its unlock first (the pens, the forge), and a player who ignores both still reaches every Prestige rung, only slower.
 - **Prestige** is a level the base holds, from Prestige buildings, their upgrades, workers and relics (D-0292, D-0300). Research and every building upgrade hold it as a spent amount; Disable frees it; falling below what is spent dims the newest purchase first (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **The loop of loops:** Prestige unlocks more things → more things raise Morale → higher levels take harder quests → harder quests bring richer rewards and relics that raise Prestige further (D-0292).
 - **The roster grows by finding better recruits, not by losing people:** recruits are the main gacha; some are junk and the player dismisses them (D-0291, D-0321). Higher-star recruits grow more common as the game goes on (D-0291), through the Inn's effectiveness and higher quest levels and stars, never by an artificial boost (D-0300, D-0321; Claude's reading). Detail: [mercs.md](mercs.md).
@@ -145,7 +147,7 @@ None.
 14. No merc leaves over unpaid wages or an unmet need other than Food; mercs are lost to a 4th injury, by dismissal, or by leaving after several unserved Food weeks in a row (D-0426, not yet built; D-0291, D-0298, D-0305).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
-17. Relics, captives, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427).
+17. Relics, captives, thralls, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427, D-0428).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
 19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with two battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).
 20. A new game starts with only Dormitory, Work Yard and War Room built; Library unlocked but unbuilt, Farm and Inn unresearched (D-0352); and no needs unlocked. Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).
@@ -158,4 +160,4 @@ None.
 
 ## Approved next iteration: needs-driven direction (D-0363)
 
-The opening visibly motivates Prestige. Buildings answer pressures as they arise: Prestige makes Library useful, a skill-support/Morale limit makes food/needs improvements useful, and workforce pressure makes recruitment useful. Needs should motivate those choices without a mandatory construction chain; additional contextual guidance UI and the opening story are after-v5 work (D-0365). Feature details are proposed first; a fast balance pass follows the agreed implementation, then designer playtesting. Numerical Morale gates belong to that balance phase. D-0367 reopens weekly situations and supporting planning UI for discussion before implementing the authorized Prestige ladder. D-0389 consolidates optional star-tiered requests (instant deliveries, one-week services and longer preparation orders) beside the single big weekly quest, unlocked by a new building; hosting is rejected. Independent good/bad events appear at the start of a week after an opening grace period around week3–5, never game start. D-0379 saves request families in [requests.md](requests.md); D-0389 retains sale-only Prisoners/workforce Thralls, trainer WP with paired students and costly leanings; merc/thrall character EXP is kept, effective support level controls HP, real level controls wages, earned Docile gates prisoner lessons; D-0390: the XP bar holds one level of overflow, never a level above support. D-0390 also puts a thin request slice first and D-0391 (proposed) designs several chosen ways to earn gold. D-0389 records confirmed operation and progression rules; [training.md](training.md) records the current spec. Exact tuning and primary assignment UI details remain to be designed. Other future systems remain deferred. No implementation has started.
+The opening visibly motivates Prestige. Buildings answer pressures as they arise: Prestige makes Library useful, a skill-support/Morale limit makes food/needs improvements useful, and workforce pressure makes recruitment useful. Needs should motivate those choices without a mandatory construction chain; additional contextual guidance UI and the opening story are after-v5 work (D-0365). Feature details are proposed first; a fast balance pass follows the agreed implementation, then designer playtesting. Numerical Morale gates belong to that balance phase. D-0367 reopens weekly situations and supporting planning UI for discussion before implementing the authorized Prestige ladder. D-0389 consolidates optional star-tiered requests (instant deliveries, one-week services and longer preparation orders) beside the single big weekly quest, unlocked by a new building; hosting is rejected. Independent good/bad events appear at the start of a week after an opening grace period around week3–5, never game start. The Contracts Office board is in [requests.md](requests.md) (D-0405, D-0428); captives are pen stock and thralls the cell-limited workers (D-0428); trainer WP with paired students (D-0405); merc/thrall character EXP is kept, effective support level controls HP, real level controls wages (D-0389); D-0390: the XP bar holds one level of overflow, never a level above support. D-0390 also puts a thin request slice first and D-0391 (proposed) designs several chosen ways to earn gold. D-0389 records confirmed operation and progression rules; [training.md](training.md) records the current spec. Exact tuning and primary assignment UI details remain to be designed. Other future systems remain deferred. No implementation has started.

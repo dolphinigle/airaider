@@ -1,5 +1,5 @@
 # Relic forge
-Rare Materials are found, shaped by a forge (Type first, Skill qualities, a Craftsmanship cost) into relics that fill Type-gated slots; Gear is removed. Accepted by D-0427; not built.
+Rare Materials are found, shaped by a forge (Type first, Skill qualities, a Craftsmanship cost) into relics that fill Type-gated slots; Gear is removed. Accepted by D-0427; not built. Captives do not use it (D-0428).
 
 Every number on this page is a starting sketch that testing may change (D-0321); the mock that settled the shape is E-0103 (`forge-mock.html`). Slots, score and the merc card: [mercs.md](mercs.md). Tickets, Unknowns and the Market: [quests.md](quests.md). Building slots: [base.md](base.md). Gold sinks and hoarding: BT-005, BT-006, BT-010 in [balancer-todo.md](../balancer-todo.md).
 
@@ -18,7 +18,7 @@ A rare Material is the gamble (what arrives, and what Material currencies do to 
 9. **A relic has** one Type, Craftsmanship, 2 to 4 qualities (found Element, Style, Attribute; forged Skill) and 0 to 2 traits. The slot score keeps D-0299's rule: Craftsmanship stars plus the stars of every wanted quality it holds (plus trait bonuses).
 10. **Slots are Type-gated again** (D-0427, replacing D-0300's "any relic fits"): the engine or AI picks the Type each slot asks for, possibly "A or B"; with the AI off, the engine deals it. A merc has a room relic slot (raises Morale) and one equipped relic slot, both gated; a cell has one; a building has one. Gear and the kit are removed.
 11. **Uses:** sell, fill a Contracts Office relic buyer (a Type plus a quality or trait ask, always fillable by something the player can aim for), or place it in a slot.
-12. **Captives share the core** (D-0427): the captive is the find (its stars, skills and traits stay, D-0389 section 4); training is the last step that gives a temperament shape. Not yet designed.
+12. **Captives do not share the forge** (D-0428, amending D-0427): a person is conditioned, not priced like an object. Captives are free stock in pens that train skills, sell, fill a Contracts Office captive buyer or upgrade to a thrall; see [mercs.md](mercs.md). Like the forge, pens and forging are semi-optional content gated by their unlock (BT-011).
 
 ## Open (not decided)
 - What a Skill quality does on an equipped merc (lean: a small rise to that skill's working level per star, taking over the removed Gear's skill mods); what an Attribute quality does in a building slot (lean: counts toward the slot score when it matches the Job's attribute).

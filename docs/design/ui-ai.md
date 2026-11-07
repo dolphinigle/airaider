@@ -1,7 +1,7 @@
 # Screens, text UI, AI and images
 Two UIs on one engine: the GUI's 15 screens and the weekly path, the agent text UI, the AI modes and calls, and the images (art style; character, foe and building sheets, a fixed set made once).
 
-Every number on this page is a starting sketch that testing may change (D-0321). What each screen's rules mean: [loop.md](loop.md) (week order), [base.md](base.md) (buildings, Jobs, goods, grid), [mercs.md](mercs.md) (merc card, captives, relics), [quests.md](quests.md) (board, run, tickets, Market), [combat.md](combat.md) (fights, foes), [prestige.md](prestige.md) (research).
+Every number on this page is a starting sketch that testing may change (D-0321). What each screen's rules mean: [loop.md](loop.md) (week order), [base.md](base.md) (buildings, Jobs, goods, grid), [mercs.md](mercs.md) (merc card, captives, thralls, relics), [quests.md](quests.md) (board, run, tickets, Market), [combat.md](combat.md) (fights, foes), [prestige.md](prestige.md) (research).
 
 ## One engine, two UIs
 
@@ -21,13 +21,13 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 - **Top bar on every screen:** Week, Gold, Prestige, Morale, Terror, Level cap, and the AI mode menu (D-0320, D-0322). A compact second row shows summed goods categories (D-0348): Food, then non-food goods by first producer (Work Yard, Mine, Workshop, etc.), with essences together. Each good counts once; GUI hover shows its category breakdown. Food is always visible; producer groups appear when built or stocked. Totals are item units, rounded only for display.
 - **Animation comes only from the engine's events** (D-0208), played one after another with a speed toggle and skip (v4's GUI).
-- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); desktop card portraits are 128px and shared job/housing/roster faces are 56px (D-0355); a character with no image yet shows initials (see Open details for captives).
+- **Faces** are square crops of the splash, like Live A Hero's unit icons (D-0320, D-0338); desktop card portraits are 128px and shared job/housing/roster faces are 56px (D-0355); a character with no image yet shows initials (see Open details for captives and thralls).
 - **Desktop Steam sizing (D-0355):** the content area uses up to 1600px. Quest sprites scale about 200–300px on a 420–560px stage; report work poses occupy 256×192px, pose previews are 96px tall, and reveal/victory art gets larger panels. Narrow screens use fitting fallbacks. Original assets and splash crops stay intact.
 - **Icons** are v4's emoji for skills, traits and goods (D-0320).
 
 ### Approved UI direction, mock before implementation (D-0389)
 
-The main desktop workspace supports easy assignment across base jobs, quest, training and ordinary contracts with a shared forecast. Selected direction: Prisoners for sale/preparation only, cell-limited Thralls for work/loans; Contracts and Prisoner Orders separated; unified Training with trainer rows and one/two associated students; War Room-unlocked reward preferences with a malus and ticket leanings. Mercs/Thralls show real unit level/EXP and effective level when support lowers HP; wages follow real level. Prisoner cards have skill progression and Docile eligibility, no unit-EXP gauge. Broad quality courses removed. Current authoritative handover is D-0389, linked from [requests.md](requests.md) and [training.md](training.md); exact numeric caps/curves/filters/timing remain tunable.
+The main desktop workspace supports easy assignment across base jobs, quest, training and ordinary contracts with a shared forecast. Selected direction: captives as free pen stock (train, sell, Captive buyer, upgrade) and cell-limited thralls for work (D-0428); the Contracts Office board ([requests.md](requests.md)); unified Training with trainer rows and one/two associated students (D-0405). Mercs and thralls show real unit level/EXP and effective level when support lowers HP; wages follow real level. Captive cards show skill progression and the sale price, no unit-EXP gauge (D-0428). Broad quality courses removed. Rules: D-0389 as amended by D-0390, D-0405 and D-0428, linked from [requests.md](requests.md) and [training.md](training.md); exact numeric caps/curves/filters/timing remain tunable.
 
 Engine fixes mechanics/results, AI invents client purpose and presentation; one request-board flavor batch and required actual result flavor in the existing weekly report. Fallbacks and shared CLI/GUI previews remain. Independent good/bad start-of-week events begin around week3–5, not game start; their list is a separate later design loop. Main UI mock follows that discussion. No new screen flow has shipped; current screens below describe the legacy implementation.
 
@@ -50,13 +50,14 @@ Engine fixes mechanics/results, AI invents client purpose and presentation; one 
 | Job board | One card per building Job: its slots, who fills them and their level in the Job's skill with the level it works at (no stars; D-0325); away mercs marked; an alert when a need goes short; who has no Job. | Fills or empties a slot from a menu sorted by the level each unit works at. Jobs are standing and carry over every week (D-0320, D-0325). |
 | Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods and sets their make-until targets, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320, D-0324). |
 | Dormitory | A grid of rooms: each room's image, its merc's face, its relic slot. | Slots a relic; buys a room (adds a tile) (D-0318). |
-| Captive Quarters | A grid of cells: image, captive, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320). |
-| Roster | Every merc and captive: level, Power, battle skill and weak abilities, best work skills with stars and levels, standing Job, injuries. | Sorts, compares, opens a merc (D-0320). |
+| Captive Quarters | A grid of cells: image, thrall, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320, D-0428). |
+| Pens | Every captive held and the pen cap: star, skills with stars and BASE levels, traits, sale price, its Training Pit lesson if any (D-0428). | Sells a captive; sets its Pit lesson (train); upgrades it to a thrall (a free cell and the gold fee shown); opens its card (D-0428). |
+| Roster | Every merc and thrall: level, Power, battle skill and weak abilities, best work skills with stars and levels, standing Job, injuries. Captives are on Pens (D-0428). | Sorts, compares, opens a merc (D-0320). |
 | Merc card | Splash and poses (working pose included); name, star, level, unlabelled Bio then Persona (D-0344); XP and the Level up click gated by Morale; HP, wage, Morale; five attributes; battle skills (star, level, cap, ability, mods); weak abilities (base skill, its level, marked half power, D-0331); a skills table of battle and work skills, battle ones marked by row colour (star, level, cap, attribute, and the level it works at with that attribute, D-0325, D-0332); traits by kind with icons; room relic and equipped relic. | Levels up when Morale allows; slots a relic in either slot (D-0298, D-0319, D-0320, D-0427). |
 | Unknowns | Every unknown recruit, captive and material: its star and its text line. | Meets or identifies several at once; forges an identified Material into a relic ([forge.md](forge.md)); sells a captive or material Unknown at floor (recruit Strangers never sell); keeps or lets go after a reveal (D-0291, D-0304, D-0320, D-0427). |
 | Needs | Morale and Terror, each need's core building, how much was met, its tier; the next level cap's requirement. | Reads; follows a need to its building (D-0291, D-0299, D-0320). |
 | Stock | Every good: stock, forecast made and used this week, net and stock afterward, where made; expected Prestige and wages; relics and where they sit. | Reads the current home-work forecast (D-0351); relics unchanged (D-0320). |
-| Market | The week's stall (about seven wares: Unknowns of each kind, goods at a markup); the Trader slot; what can be sold. | Buys (the small stock without a Trader, the full stall and premium tickets with one, D-0329); sells relics, captives, unforged Materials, and captive and material Unknowns any time (D-0300, D-0304, D-0320, D-0427). |
+| Market | The week's stall (about seven wares: Unknowns of each kind, goods at a markup); the Trader slot; what can be sold. | Buys (the small stock without a Trader, the full stall and premium tickets with one, D-0329); sells relics, captives, thralls, unforged Materials, and captive and material Unknowns any time (D-0300, D-0304, D-0320, D-0427, D-0428). |
 | Prestige sources | Held, in use and free; current source contributions and expected sources after this week. | Opens from top-bar Prestige or Base during planning (D-0353). |
 | Research | The tree of buildings and each building's mini tree. | Unlocks buildings and upgrades with Prestige; disables to free Prestige (D-0307, D-0320). |
 
@@ -140,7 +141,8 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 ## Open details
 
 - **CLI AI default:** off; the GUI defaults to Luna when the proxy holds a key, else Sonnet when the proxy finds the `claude` CLI, else off; the player's pick is remembered per browser. Claude's reading of D-0275 and D-0322.
-- **Captive images:** a captive shows its fixed-set sheet like a merc (D-0327); initials only for a missing file.
+- **Captive and thrall images:** a captive or thrall shows its fixed-set sheet like a merc (D-0327, D-0428); initials only for a missing file.
+- **Pens screen** (D-0428): its text, its ids and how a pen-less base reads on the quest and Market screens are not decided; the Captive buyer plays on the Contracts screen ([requests.md](requests.md)).
 - **The quest run in text:** the engine exposes the run node by node; the text UI advances with `go` (or `go all`) and accepts `retreat` between nodes or `retreat <second>` inside the current fight; the GUI auto-advances, and its Retreat button, pressable any time, cuts a fight under way at its current second (D-0326). `show <screen>` opens any of the 15 screens by name. Claude's reading of D-0305 and D-0320 (v4's shape).
 - **Face crop:** a head-and-shoulders square from the splash art, with a few normalized crop overrides for obvious misses found in a cursory sample; no idle-sprite portrait source (D-0338).
 - **Foe sheets' sixth pose** is defeated, in place of working. Claude's reading of D-0323.
@@ -167,6 +169,7 @@ None.
 7. The Job board lists each Job's slots with menus sorted by the Job's skill level and shows no stars (D-0320).
 8. The Building card shows all four tier images with the current one marked, and the upgrade tree in tier columns (D-0303, D-0317, D-0320).
 9. Clicking the Dormitory or Captive Quarters opens a grid with one tile per room or cell, each with its occupant and relic slot (D-0318).
+9a. The Pens screen, its sell, train and upgrade actions, and the Captive buyer on the Contracts screen play in the text UI on the same engine commands as the GUI (D-0428).
 10. `new --seed N` with the AI off gives the same game for the same seed and commands (D-0208, D-0322).
 11. `show` and every `do` print a compact screen ending in numbered choices; `do` accepts several ids in a row (D-0322, D-0323).
 12. `auto --weeks N` plays whole weeks using only the choices and the shown state (D-0322, D-0323).
@@ -177,9 +180,9 @@ None.
 17. An AI reply with a pick off its deal, or a line with a digit or markup, keeps that field's fallback while valid fields land (D-0304, D-0310).
 18. Applying AI replies never draws from the game's rng (D-0208).
 19. Each artifact gets one AI call: a quest card, a run, a reveal, a forge, a battle skill's or weak ability's abilities, a building theme, a week's report bubbles (D-0304, D-0309, D-0320, D-0331).
-20. A recruit's reveal writes Persona (temperament and individual twist) then Bio/history (life up to now, rooted in former trade), each up to 140 characters. Persona adds a distinctive hook beyond the trait list; History uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation). Current captive/company status is already displayed by the UI; the writing input uses a neutral character introduction and room preference (D-0340). The reveal and Merc cards display Bio then Persona without labels in GUI and CLI (D-0344); generation order remains Persona then Bio. Existing saved bios remain usable; the new Bio uses the stored backstory field.
+20. A recruit's reveal writes Persona (temperament and individual twist) then Bio/history (life up to now, rooted in former trade), each up to 140 characters. Persona adds a distinctive hook beyond the trait list; History uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation). Current captive, thrall or company status is already displayed by the UI; the writing input uses a neutral character introduction and room preference (D-0340). The reveal and Merc cards display Bio then Persona without labels in GUI and CLI (D-0344); generation order remains Persona then Bio. Existing saved bios remain usable; the new Bio uses the stored backstory field.
 21. With the AI off, the Base report has no speech bubbles (D-0320).
-22. A merc or captive shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
+22. A merc, captive or thrall shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
 23. A character image call is `gpt-image-2`, `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).
 24. The working pose's prompt names the merc's strongest non-battle skill (D-0319).
 25. Building, room, cell, unit and foe images ship as fixed assets; a game never generates them (D-0317, D-0318, D-0327).

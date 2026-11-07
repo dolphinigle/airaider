@@ -1,19 +1,21 @@
 # Contracts Office board
 
-The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic buyer. **Accepted by D-0405; built (D-0418, 2026-11-07).** Thralls and Prisoner Orders are shelved (D-0404); older request drafts (D-0362 to D-0389) are history except where cited.
+The Contracts Office's weekly board: three offers from four kinds, Supply, Merc loan, Relic buyer and Captive buyer. **Accepted by D-0405 and D-0428; built (D-0418, 2026-11-07) except the Captive buyer (D-0428, not built).** Older request drafts (D-0362 to D-0389) are history except where cited.
 
-## Offers (D-0405, D-0389, D-0391)
+## Offers (D-0405, D-0389, D-0391, D-0428)
 
 | Kind | You supply | You spend | You get |
 |---|---|---|---|
 | Supply | Named stock made at home | The stock | Quoted gold: above the good's value, below the Market's buy price; finite demand |
 | Merc loan | One merc with the named BASE skill at the level | That merc's whole week | Fixed fee plus XP in the skill used |
 | Relic buyer | A relic of the named Type, optionally with a named quality or trait (D-0427) | The relic, permanently | Fixed price above floor |
+| Captive buyer | A captive from the pens with the named BASE skill at the level, optionally a named gender, race or one of its traits (D-0428) | The captive, permanently | Fixed price above the Market floor |
 
-- Three offers a week, random eligible kinds; mostly unfillable is fine if one is fillable (D-0403). Orders and loans ask for **BASE skill level** (D-0389 section 4).
+- Three offers a week, random eligible kinds; mostly unfillable is fine if one is fillable (D-0403). Merc loans and Captive buyers ask for **BASE skill level** (D-0389 section 4, D-0428).
 - Harder offers raise the level or add a second meaningful condition. Terms and due dates never reset on acceptance, reassignment or reload; delivery is the player's confirmation.
 - Needs goods never sell on the Market (D-0301); Supply is the only route for home stock to become gold. No new currency, no automatic Prestige payout.
-- Cut for now: thrall loans, prisoner orders, competitions, variable relic prices, War Room leanings (D-0390 point 5, D-0404). Rejected: hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans.
+- **Captive buyer** (D-0428, designer: "yes add captive buyers"): the fourth kind, replacing D-0389's prisoner orders. The buyer asks for a specific captive (a BASE skill at a level, optionally a gender, a race or one of its traits, the D-0389 section 6 shape); the captive leaves the pens for good at a fixed price above the Market floor, the relic buyer's pricing frame (D-0405, D-0418). An ask is always one a captive the player can train toward could fill, never a trait the engine could not have dealt (D-0428). The premium and how often it appears are the balancer's (BT-011). Captives: [mercs.md](mercs.md); lessons: [training.md](training.md).
+- Cut for now: thrall loans, competitions, variable relic prices, War Room leanings (D-0390 point 5, D-0405, D-0428). Rejected: hosting, relic loans, sponsored expeditions, paid burdens, prisoner loans.
 - Engine owns every number, eligibility and result; the AI writes client, purpose and title, and result flavor rides the end-of-week batch (D-0389 section 8). Today the engine writes the client (a small table) and the ask line; no AI request kind exists for it yet.
 
 ## As built (D-0418; every number a placeholder for the balancer, `P.contracts`)
