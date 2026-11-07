@@ -42,9 +42,9 @@ const accept = page.locator('button:has-text("Deliver")').first();
 if (await accept.count() && await accept.isEnabled()) { await accept.click(); await shot('contracts-accepted'); }
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-// D-0428: the Pens door opens the pens screen (the engine's pensLines, with its sell choices)
+// D-0428: the Pens door opens the Pens screen (test/gui/pens.mjs drives it)
 await click('.door:has-text("Pens")');
-await page.waitForSelector('text=Captives cost nothing');
+await page.waitForSelector('text=Captives are free stock');
 await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');

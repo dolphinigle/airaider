@@ -5,7 +5,6 @@
 // To build one: write screens/<Name>.tsx taking ScreenProps and add it to SCREENS in App.tsx under its ScreenName.
 
 import type { ScreenName } from '../../engine/types';
-import { pensLines } from '../../engine/index';
 import { ChoiceList } from '../ui';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
@@ -23,7 +22,6 @@ export function Stub({ s, cs, send }: ScreenProps) {
     <section className="screen" data-stub={sc.name}>
       <ScreenHead title={who ? `${title}: ${who}` : title} crumb="Base ›" cs={cs} send={send} />
       <div className="stubnote">This screen is a placeholder: its layout from the UI mock comes next. Its actions work below.</div>
-      {sc.name === 'pens' && <div className="box">{pensLines(s).map((l, i) => <p key={i} className="note">{l}</p>)}</div>}
       <ChoiceList cs={cs} send={send} skip={['back']} />
     </section>
   );

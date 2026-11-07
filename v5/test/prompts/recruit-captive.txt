@@ -1,0 +1,84 @@
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a human man, once a witch.
+Traits: Dim, Lustful, Zealous.
+They already know Lore (old writing and riddles).
+work: the two other skills that fit them best, from: Tailoring (cloth and sewing), Negotiation (talk and bargains), Crafting (making and mending), Athletics (climbing and running).
+room: the style they prefer for their room, from: Rustic, Medieval, Japanese.
+background: their exact former trade in one or two words, a specific kind of witch.
+name: a given name that fits them, starting with He.
+persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
+speech: their phrasing or delivery habit, if distinctive; otherwise empty.
+speechExamples: two different short remarks in their voice, each at most twelve words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
+Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:
+Persona: Acts like a himbo, but is actually very smart underneath.
+Persona: Treats every conversation like a business negotiation, even when flirting.
+Persona: Appoints himself everyone's older brother and sulks when nobody needs him.
+Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
+Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "room",
+  "background",
+  "name",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Tailoring",
+     "Negotiation",
+     "Crafting",
+     "Athletics"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Rustic",
+    "Medieval",
+    "Japanese"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  }
+ }
+}

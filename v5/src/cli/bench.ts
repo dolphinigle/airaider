@@ -2,10 +2,10 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { P, choices, forgePreview, newGame, step, xpToNext } from '../engine/index';
+import { P, choices, forgePreview, newGame, rungsPaid, step, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
-import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setProfile, stallGoldPerWp, wantedGoal } from './policy';
+import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
@@ -66,7 +66,11 @@ interface WeekSeen {
   forged: number;          // relics forged so far (cumulative), the gold spent on forging so far, relics placed so far (tally place)
   forgeGold: number;
   placed: number;
+  pens: PensSeen;          // D-0428, BT-011: the pens so far (cumulative): skill XP trained at the Pit, captives sold, sold to a Captive buyer, upgraded, gold
+  rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
 }
+/** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
+interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number }
 /** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
 interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
 
@@ -139,6 +143,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
+  const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0 };
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
@@ -156,6 +161,12 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     }
     for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
+    // D-0428, BT-011: the pens' signals: Pit lesson XP (a captive's xp event), captive sales, Captive buyer deals
+    for (const e of r.events) {
+      if (e.t === 'xp' && r.state.roster.pens.some(c => c.id === e.unit)) pens.xp += e.amount;
+      else if (e.t === 'sell' && e.kind === 'captive') { pens.sold++; pens.soldGold += e.gold; }
+      else if (e.t === 'contract' && e.kind === 'captive') { pens.buyer++; pens.buyerGold += e.gold; }
+    }
     for (const e of r.events) if (e.t === 'error') { weekErrors++; if (errors.length < 10) errors.push(`week ${s.week} [${c.id}]: ${e.text}`); }
     const after = r.state;
     if (after.quest.run?.paid != null && s.quest.run?.paid == null) questGold += after.quest.run.paid; // the run's pay, banked this step
@@ -185,7 +196,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const requests = log.contracts?.gold ?? 0;
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
       placed += log.tally.place ?? 0;
-      seen.push({ forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      pens.upgraded += log.tally.enthrall ?? 0;
+      seen.push({ pens: { ...pens }, rungs: rungsPaid(s), forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -229,9 +241,18 @@ function seedLine(r: SeedRun): string {
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
+    `  Prestige ladder (D-0367, BT-011): ${ladderLine(w)}`,
     ...(r.stuck ? [`  ! STUCK: ${r.stuck}`] : []),
     ...r.errors.map(e => `  ! ERROR ${e}`),
   ].join('\n');
+}
+
+/** BT-011: the rungs paid by the end and the week each was first paid (the ignoring player must reach each, later). */
+function ladderLine(w: WeekSeen[]): string {
+  const firsts: string[] = [];
+  let k = 0;
+  for (const x of w) while (x.rungs > k) { k++; firsts.push(`${k}@wk${x.week}`); }
+  return `${w.at(-1)?.rungs ?? 0} rungs paid by week ${w.at(-1)?.week ?? 0}${firsts.length ? ` (first paid: ${firsts.join(' ')})` : ''}`;
 }
 
 /** Gold income a week by avenue over some weeks (BT-009): quest pay, Contracts Office deals, the rest, and the goods the base made (WP at the peg, not gold). */
@@ -263,6 +284,8 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
+    ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold],
+    ['rungs', w => w.rungs],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
   const head = ['wk', ...cols.map(c => c[0])];
@@ -297,9 +320,9 @@ function questTable(runs: SeedRun[]): string {
   out.push(`checks ${cs.length}: passed ${pct(ok / Math.max(1, cs.length))}, mean odds ${pct(cs.reduce((a, b) => a + b, 0) / Math.max(1, cs.length))} · odds <20% ${band(0, 0.2)}, 20-50% ${band(0.2, 0.5)}, 50%+ ${band(0.5, 2)}`);
   // D-0405: the Contracts Office, all seeds: weeks the office stood, offers taken by kind and the gold they paid
   const ct = runs.flatMap(r => r.weeks.map(w => w.log));
-  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0);
+  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'captive' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0);
   const withOffice = runs.filter(r => r.final.base.buildings['Contracts Office']).length;
-  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks)`);
+  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')}, captive ${sum('captive')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks)`);
   return out.join('\n');
 }
 
@@ -322,10 +345,25 @@ function forgeTable(runs: SeedRun[]): string {
   ].join('\n');
 }
 
-export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string): void {
+/**
+ * D-0428, BT-011 (numbers untuned): what the pens did, all seeds: where the Captives' Yard stood, captives held, the skill XP the
+ * Pit taught them, captives sold at the Market floor, sold to a Captive buyer, upgraded to thralls, and the gold they brought.
+ */
+function pensTable(runs: SeedRun[]): string {
+  const last = runs.map(r => r.weeks.at(-1)), sum = (f: (p: PensSeen) => number): number => last.reduce((a, w) => a + (w ? f(w.pens) : 0), 0);
+  const weeks = runs.reduce((a, r) => a + r.weeks.length, 0), gold = sum(p => p.soldGold + p.buyerGold);
+  const first = runs.map(r => r.weeks.find(w => (w.log.pens ?? 0) > 0)?.week).filter((x): x is number => x != null);
+  return [
+    `Captives' Yard built on ${runs.filter(r => r.final.base.buildings["Captives' Yard"]).length} of ${runs.length} seeds · first captive held (median week) ${first.length ? median(first) : '-'} · captives held at the end ${last.map(w => w?.log.pens ?? 0).join(' ')} · thralls at the end ${last.map(w => w?.log.thralls ?? 0).join(' ')}`,
+    `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · upgraded ${sum(p => p.upgraded)} · gold from captives ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
+  ].join('\n');
+}
+
+export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string, ignore = false): void {
   const applied = applySets(sets);
   if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
-  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
+  setIgnoreOptional(ignore); // BT-011 (D-0428 item 9): the player who ignores the pens and the forge
+  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens, no forge (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
   const runs: SeedRun[] = [];
   for (let seed = from; seed < from + seeds; seed++) runs.push(playSeed(seed, weeks));
   for (const r of runs) console.log(seedLine(r));
@@ -335,6 +373,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(questTable(runs));
   console.log('\nThe forge (D-0427, BT-010):');
   console.log(forgeTable(runs));
+  console.log('\nThe pens (D-0428, BT-011):');
+  console.log(pensTable(runs));
   console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
   console.log(avenueTable(runs, weeks));
   const totalWeeks = runs.reduce((a, r) => a + r.weeks.length, 0), secs = runs.reduce((a, r) => a + r.seconds, 0);

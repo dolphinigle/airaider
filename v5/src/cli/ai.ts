@@ -48,6 +48,10 @@ export const sampleKey = (r: AiRequest): string => (r.kind === 'abilities' && r.
 
 /** One request of every kind from a seeded game (the engine's own hooks on a scratch copy), for `prompts` and the tests. */
 export function sampleRequests(seed: number): AiRequest[] {
+  return sampleEntries(seed).map(([, r]) => r);
+}
+/** The samples by file key: each kind's (sampleKey) plus `recruit-captive`, a captive Stranger's reveal (D-0428: the same recruit call). */
+export function sampleEntries(seed: number): [string, AiRequest][] {
   let s = newGame({ seed });
   const out = new Map<string, AiRequest>();
   const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r)) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(sampleKey(r), r); };
@@ -68,6 +72,12 @@ export function sampleRequests(seed: number): AiRequest[] {
     qualities: [...mat.qualities, { group: 'Skill' as const, value: 'Mining', star: 1 }], traits: ['Sturdy' as const] };
   x.roster.relics.push(relic); forgeRequest(x, relic, mat.name);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
+  // D-0428: a captive ticket's Stranger, met (the reveal's hook, as for a recruit); its Persona and Bio stay neutral (D-0340)
+  const y = clone(s), c = newMerc(y, { captive: true, star: 2, dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });
+  y.roster.met.push(c);
+  y.ai.requests = [];
+  recruitRequest(y, c, false);
+  const capReq = y.ai.requests.find(r => r.kind === 'recruit');
   // a theme, through the engine's command
   const th = step(s, { t: 'theme', building: 'Work Yard', text: 'a moonlit grove tended by woodcutters' }).state;
   take(th);
@@ -77,16 +87,15 @@ export function sampleRequests(seed: number): AiRequest[] {
   // the Base report's bubbles: the run played out, the week resolved
   s = step(s, { t: 'goAll' }).state;
   take(s);
-  return [...out.values()];
+  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : [])];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */
 export function renderPrompts(seed: number): void {
   const dir = resolve(V5_ROOT, 'test/prompts');
   mkdirSync(dir, { recursive: true });
-  for (const r of sampleRequests(seed)) {
+  for (const [k, r] of sampleEntries(seed)) {
     const p = promptFor(r);
-    const k = sampleKey(r);
     writeFileSync(resolve(dir, `${k}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
     console.log(`${k.padEnd(14)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${k}.txt`);
   }

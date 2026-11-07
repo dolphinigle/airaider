@@ -124,6 +124,8 @@ Designer, verbatim: "pens free with cap yes but definitely needs to be built fir
 
 Acceptance test: an auto-player that never builds pens and never forges must still reach every Prestige rung, later than one that uses both. Tune: the pen cap per tier, the upgrade fee, the captive buyer's premium and rate, the skill price slope (R x (1 + 0.15 x (best BASE skill - 1)) is the start), the Pit work-point rate and seat count, and the cell count (the few). Check whether training captives beats just selling them (D-0428 "hollow" worry), and keep BT-010's no-hoarding test for the pens.
 
+Tooling (built, stage S5, D-0438): `bench --ignore` plays the player who ignores both (`HABITS.ignoreOptional`); the bench prints the rungs paid and the week each was first paid per seed, and the pens' signals (captives held, Pit lesson XP, sold, sold to a buyer, upgraded, gold). Smoke E-0104 (untuned, seeds 1 to 3, 60 weeks): rungs by week 60 are 31 / 28 / 28 ignoring against 38 / 36 / 37 normal. Pit lessons barely run (30 skill XP over three seeds), because upgrades empty the pens and few rosters hold Intimidation.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.

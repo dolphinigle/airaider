@@ -444,4 +444,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0435](D-0435-captive-buyer-stands-five-weeks-and-its-ask-is-held-to-what-.md) | Captive buyer stands five weeks and its ask is held to what the Training Pit teaches in time (S4 review fix) | accepted | claude | 2026-11-07 |
 | [D-0436](D-0436-captive-buyer-drawn-at-its-weight-over-its-lifetime-so-it-ke.md) | Captive buyer drawn at its weight over its lifetime so it keeps an equal share of the board (S4 review fix) | accepted | claude | 2026-11-07 |
 | [D-0437](D-0437-captive-buyer-priced-from-the-dearest-captive-that-could-fil.md) | Captive buyer priced from the dearest captive that could fill it, and a captive worth more than the price is not a fill (S4 review fix) | accepted | claude | 2026-11-07 |
+| [D-0438](D-0438-s5-build-readings-the-pens-screen-the-auto-player-s-pen-habi.md) | S5 build readings: the Pens screen, the auto-player's pen habits and its ignore switch (BT-011), the bench's pens columns | accepted | claude | 2026-11-07 |
 <!-- index:end -->

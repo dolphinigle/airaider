@@ -52,7 +52,7 @@ function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
   const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb="Pens › captive card" cs={cs} send={send} />
+      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb="Pens › captive card" cs={cs} send={send} right={<ChoiceBtn c={byId(cs, 'pens')} send={send} kind="small">🔒 Pens</ChoiceBtn>} />
       <div className="mcard">
         <Art m={m} />
         <div className="box sheet">
@@ -77,7 +77,7 @@ function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
           <div className="traits">{m.traits.map((t, i) => <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}</small></span>)}</div>
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={[]} />
+      <Rest cs={cs} send={send} handled={['open']} />
     </section>
   );
 }

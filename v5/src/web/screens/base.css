@@ -194,3 +194,9 @@ button.matcard:hover { border-color: var(--brass); }
 .fitrow:first-child { border-top: 0; }
 .fitscore { font-weight: 700; }
 .offlist summary { cursor: pointer; padding-top: 6px; }
+
+/* D-0428: the Pens screen's captive cards */
+.pcard .jhead .face { width: var(--face-size); height: var(--face-size); }
+.pskills { display: flex; flex-wrap: wrap; gap: 2px; }
+.pskills .chip small { color: var(--muted); }
+.plesson { display: grid; gap: 4px; padding: 6px; border-radius: 7px; background: var(--panel); border: 1px solid var(--line); font-size: .86rem; }

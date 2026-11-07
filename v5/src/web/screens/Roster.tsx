@@ -62,6 +62,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
           </table></div>
         </>
       )}
+      {s.roster.pens.length > 0 && <p className="note">🔒 {s.roster.pens.length} captive{s.roster.pens.length === 1 ? '' : 's'} in the pens (they never work; train, sell or upgrade them on Base › Pens). Thralls are the cells' workers (D-0428).</p>}
       {s.roster.fallen.length > 0 && <p className="note">Gone: {s.roster.fallen.map(f => `${f.name} (${f.cause === 'injury' ? 'died' : 'dismissed'}, week ${f.week})`).join(' · ')}</p>}
       <Rest cs={cs} send={send} handled={['open', 'levelUp']} />
     </section>

@@ -2,7 +2,7 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, maxHp, unitSummary, wage } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -27,7 +27,7 @@ function Victor({ s, id }: { s: GameState; id: string }) {
   );
 }
 
-function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
+function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   return (
     <div className="metcard">
@@ -38,8 +38,8 @@ function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}
-          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why="No free pen">Keep in a pen</ChoiceBtn>}
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why={housingFull(s, 'room')}>Hire</ChoiceBtn>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>Keep in a pen · {s.roster.pens.length}/{penCap(s)}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
       </div>
@@ -77,7 +77,9 @@ export function Reward({ s, cs, send }: ScreenProps) {
         <div className="box">
           <h3>Meet the Strangers now</h3>
           {reveals.length > 0 && <div className="row">{reveals.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" />)}</div>}
-          {s.roster.met.map(m => <Met key={m.id} m={m} cs={cs} send={send} />)}
+          {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
+          {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
+          {s.roster.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </div>
       )}
       <details className="box"><summary className="uh">The run, as it went ({run.log.length} lines)</summary><div className="log">{run.log.map((l, i) => <div key={i}>{l}</div>)}</div></details>

@@ -1,10 +1,10 @@
 // Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive and material with its star (the floor)
-// and its line; Meet / Identify one or all (instant); sell a captive or material Unknown, or a met thrall-to-be, at floor (recruit
-// Strangers never sell); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified
+// and its line; Meet / Identify one or all (instant); sell a captive or material Unknown, or a met captive, at floor (recruit
+// Strangers never sell; a met captive is kept into a pen of the Captives' Yard, D-0428, the pen count shown); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, pensFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -42,7 +42,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>} />
-      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant and climbs from the star shown; the line never lies. Recruits never sell; captive Strangers (thralls once kept), relics and materials sell at their floor.</p>
+      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant and climbs from the star shown; the line never lies. Recruits never sell; captive Strangers (kept into a pen once met), relics and materials sell at their floor.</p>
       {ro.tickets.length ? (
         <div className="scroll"><table className="tbl">
           <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Floor</th><th /></tr></thead>
@@ -65,7 +65,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
         <div className="box">
           <h3>Just met</h3>
           {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
-          {ro.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
+          {ro.met.some(m => m.captive) && (freePens(s) <= 0 ? <p className="warnline">{pensFull(s)}</p> : <p className="note">🔒 Pens {ro.pens.length}/{penCap(s)}: {freePens(s)} free.</p>)}
           {ro.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </div>
       )}

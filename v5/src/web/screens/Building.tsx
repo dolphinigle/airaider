@@ -5,14 +5,40 @@
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_OF, activeNodes, activeTier, costText, nodeState, treeOf, unlockedGoods } from '../../engine/index';
+import { NEED_OF, P, PIT, YARD, activeNodes, activeTier, captiveLesson, costText, nodeState, penCap, pitOutput, pitStudents, treeOf, unlockedGoods } from '../../engine/index';
 import { nodeCost } from '../../engine/base/tree';
-import { findChoice, goodIcon, r1 } from '../look';
-import { ChoiceBtn } from '../ui';
+import { SKILL_ICON, byId, findChoice, goodIcon, r1 } from '../look';
+import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
 import { JobCard } from './Jobs';
-import { BuildingPic, RelicSlot, Rest } from './parts';
+import { BuildingPic, ChoiceSelect, RelicSlot, Rest } from './parts';
 import type { ScreenProps } from './props';
+
+/** D-0428: the Captives' Yard's pens (the door to the Pens screen) and the Training Pit's captive lessons (set, switch, stop). */
+function CaptiveBox({ s, name, cs, send }: { s: GameState; name: string } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const pens = byId(cs, 'pens');
+  if (name === YARD) return (
+    <div className="box">
+      <h3>Pens</h3>
+      <p>{s.roster.pens.length}/{penCap(s)} captives (+{P.captives.pensPerTier} pens a tier). Captives cost nothing and never work: train, sell, fill a Captive buyer or upgrade them to thralls.</p>
+      <ChoiceBtn c={pens} send={send} kind="small go">🔒 Open the Pens</ChoiceBtn>
+    </div>
+  );
+  if (name !== PIT) return null;
+  const seated = pitStudents(s), train = cs.filter(c => c.cmd.t === 'pitLesson' && c.cmd.skill), xp = Math.round(pitOutput(s) * P.captives.xpPerWp);
+  return (
+    <div className="box">
+      <h3>Captive lessons</h3>
+      <p className="note">{seated.length}/{P.captives.pitSeats} seats · the Trainer's {r1(pitOutput(s))} WP = {xp} skill XP a week for each captive in a lesson ({P.captives.xpPerWp} XP a WP). Skill XP only: a captive has no level.</p>
+      {seated.map(c => {
+        const l = captiveLesson(s, c), stop = findChoice(cs, 'pitLesson', x => x.unit === c.id && x.skill === null);
+        return <div key={c.id} className="jslot"><Face m={c} /><div><b>{c.name}</b><span className="lvl">{SKILL_ICON[c.pitSkill!] ?? ''} {c.pitSkill} {c.skills[c.pitSkill!]?.level} · {l.why ? `paused: ${l.why}` : `+${l.xp} XP a week`}</span></div><ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn></div>;
+      })}
+      <ChoiceSelect list={train} send={send} label="Train a captive" placeholder="+ Train a captive's skill…" render={c => c.label.replace(/ at the Training Pit/, '')} />
+      {!s.roster.pens.length && <p className="note small">No captives in the pens{s.base.buildings[YARD] ? '' : ` (build the ${YARD})`}.</p>}
+    </div>
+  );
+}
 
 const KIND_SUB: Record<string, string> = { eff: 'effectiveness', tier: 'building tier', slot: 'worker slot', room: 'one more', yield: 'yield', toggle: 'toggle', special: 'special', relic: 'relic slot' };
 
@@ -174,11 +200,12 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
               <RelicSlot s={s} cs={cs} send={send} slot={{ kind: 'building', building: name }} />
             </div>
           )}
+          <CaptiveBox s={s} name={name} cs={cs} send={send} />
           {aiOn && name !== 'Dormitory' ? <Theme s={s} name={name} send={send} /> : null}
         </div>
       </div>
       <Tree s={s} name={name} cs={cs} send={send} />
-      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil']} />
+      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson']} />
     </section>
   );
 }

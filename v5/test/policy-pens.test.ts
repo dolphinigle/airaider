@@ -1,0 +1,167 @@
+// D-0428 stage S5: the auto-player with the pens (a simple sensible player: sells weak captives, fills a Captive buyer, trains toward
+// a buyer's ask at the Training Pit, upgrades a captive to a thrall when a cell is free and the fee is affordable) and its BT-011
+// switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captives' Yard's card and a captive's
+// card (both UIs), and a captive's reveal makes the recruit AI call.
+import { afterEach, describe, expect, it } from 'vitest';
+import { aiRequests, choices, newGame, step } from '../src/engine';
+import { makeBuilding } from '../src/engine/base';
+import { OFFICE } from '../src/engine/contracts';
+import { PIT, YARD, newMaterial, newMerc, newTicket } from '../src/engine/roster';
+import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
+import { promptFor } from '../src/ai';
+import { clone } from '../src/engine/util';
+import type { CaptiveOffer, Command, GameState, Merc } from '../src/engine/types';
+
+const QUARTERS = 'Captive Quarters';
+
+/** A base on the base screen with the pens built and captives of these stars in them (every skill at BASE 1). */
+function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
+  const s = newGame({ seed });
+  s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 30;
+  s.base.buildings[YARD] = makeBuilding(YARD, 9);
+  const caps = stars.map(star => newMerc(s, { captive: true, star, dropLevel: 3 }));
+  s.roster.pens.push(...caps);
+  return { s, caps };
+}
+/** The Training Pit with a Trainer (mercs[0], Intimidation 4) at work. */
+function pit(s: GameState): void {
+  s.base.buildings[PIT] = makeBuilding(PIT, 10);
+  const t = s.roster.mercs[0]!;
+  t.skills.Intimidation = { star: 3, level: 4, xp: 0 };
+  t.level = 6; t.morale = 50; t.moraleLevel = 6;
+  s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
+}
+/** The Contracts Office with a Captive buyer on its board. */
+function buyer(s: GameState, o: Partial<CaptiveOffer>): CaptiveOffer {
+  s.base.buildings[OFFICE] = makeBuilding(OFFICE, 12);
+  const offer: CaptiveOffer = { id: 'o900', kind: 'captive', status: 'open', client: 'a collector', skill: 'Nature', level: 1, cond: null, price: 999, until: s.week + 4, text: 'a buyer', ...o };
+  s.contracts = { week: s.week, offers: [offer], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
+  return offer;
+}
+/** Play the auto-player's picks (the week stays: End week stops it) until `want` picks a command; the picked commands. */
+function playUntil(s: GameState, want: (c: Command) => boolean, n = 120): { s: GameState; cmd: Command | null; picked: Command[] } {
+  const picked: Command[] = [];
+  for (let i = 0; i < n; i++) {
+    const c = autoPick(s, choices(s));
+    if (!c || c.cmd.t === 'endWeek') return { s, cmd: null, picked };
+    picked.push(c.cmd);
+    const r = step(s, c.cmd);
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    s = r.state;
+    if (want(c.cmd)) return { s, cmd: c.cmd, picked };
+  }
+  return { s, cmd: null, picked };
+}
+
+afterEach(() => setIgnoreOptional(false));
+
+describe('D-0428 S5: the auto-player with the pens', () => {
+  it('sells a weak captive no buyer wants and keeps the good one', () => {
+    const { s, caps } = pensBase([1, 3]);
+    const r = playUntil(s, c => c.t === 'sell' && c.kind === 'captive');
+    expect(r.cmd).toMatchObject({ t: 'sell', kind: 'captive', id: caps[0]!.id });
+    expect(r.s.roster.pens.map(c => c.id)).toEqual([caps[1]!.id]);
+    expect(r.picked.some(c => c.t === 'sell' && c.id === caps[1]!.id)).toBe(false);
+  });
+
+  it('keeps a weak captive a Captive buyer wants, and fills the buyer with it', () => {
+    const { s, caps } = pensBase([1]);
+    buyer(s, { skill: 'Nature', level: 1, price: 999 });
+    const r = playUntil(s, c => (c.t === 'offer' && !!c.unit) || c.t === 'sell');
+    expect(r.cmd).toMatchObject({ t: 'offer', offer: 'o900', unit: caps[0]!.id });
+    expect(r.s.roster.pens).toHaveLength(0);
+    expect(r.s.contracts.taken.captive).toBe(1);
+  });
+
+  it('trains a captive toward a buyer\'s ask at the Training Pit (the buyer\'s skill)', () => {
+    const { s, caps } = pensBase([2, 3]);
+    pit(s);
+    buyer(s, { skill: 'Mining', level: 3, price: 999 });
+    const r = playUntil(s, c => c.t === 'pitLesson');
+    expect(r.cmd).toMatchObject({ t: 'pitLesson', skill: 'Mining' });
+    expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
+    // the second seat goes to the other captive, in its best-star skill below the star cap
+    const r2 = playUntil(r.s, c => c.t === 'pitLesson');
+    expect(r2.cmd).toMatchObject({ t: 'pitLesson' });
+    expect(r2.s.roster.pens.filter(c => c.pitSkill)).toHaveLength(2);
+  });
+
+  it('upgrades a captive to a thrall only with a free cell and the fee affordable', () => {
+    const { s, caps } = pensBase([2, 3]);
+    s.base.buildings[QUARTERS] ??= makeBuilding(QUARTERS, 13);
+    s.gold = 20; // under the fee: no upgrade
+    expect(playUntil(clone(s), c => c.t === 'enthrall').cmd).toBeNull();
+    s.gold = 400;
+    const r = playUntil(s, c => c.t === 'enthrall');
+    expect(r.cmd).toMatchObject({ t: 'enthrall' });
+    expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
+    expect(r.s.roster.thralls.some(t => t.id === (r.cmd as { unit: string }).unit)).toBe(true);
+  });
+});
+
+describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the forge)', () => {
+  it('never wants the Captives group, the Training Pit or a thralls-only building; never forges; sells its Materials', () => {
+    const s = newGame({ seed: 5 });
+    s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12; s.gold = 900;
+    s.base.buildings.Library ??= makeBuilding('Library', 13);
+    s.base.buildings.Smithy = makeBuilding('Smithy', 14);
+    s.roster.mercs[0]!.skills.Smithing = { star: 3, level: 5, xp: 0 };
+    s.roster.materials.push(newMaterial(s, 3, 6, 'Unidentified material ★★★: a strange find'));
+    setIgnoreOptional(true);
+    expect(HABITS.ignoreOptional).toBe(true);
+    const banned = [QUARTERS, YARD, PIT, 'Torture Chamber', 'Colosseum'];
+    expect(candidates(s).filter(c => banned.includes(c.building))).toEqual([]);
+    const r = playUntil(s, () => false, 200);
+    expect(r.picked.some(c => c.t === 'forge' || c.t === 'forgeDraft')).toBe(false);
+    expect(r.picked.some(c => c.t === 'sell' && c.kind === 'material')).toBe(true);
+    setIgnoreOptional(false);
+    // the normal player forges that Material
+    expect(playUntil(s, c => c.t === 'forge', 200).cmd).toMatchObject({ t: 'forge' });
+  });
+
+  it('a 10-week ignoring auto-run builds no pens, cells or Pit and forges nothing', () => {
+    setIgnoreOptional(true);
+    let s = newGame({ seed: 3 });
+    for (let i = 0; i < 20000 && s.history.length < 10; i++) {
+      const c = autoPick(s, choices(s))!;
+      expect(c.cmd.t === 'forge' || c.cmd.t === 'enthrall' || c.cmd.t === 'pitLesson').toBe(false);
+      s = step(s, c.cmd).state;
+    }
+    expect(s.history.length).toBe(10);
+    for (const b of [QUARTERS, YARD, PIT]) expect(s.base.buildings[b]).toBeUndefined();
+  });
+});
+
+describe('D-0428 S5: the Pens door and the captive reveal call', () => {
+  it('the pens open from the Captives\' Yard\'s card and from a captive\'s card', () => {
+    const { s, caps } = pensBase([2]);
+    const card = clone(s); card.screen = { name: 'building', id: YARD, from: 'base' };
+    expect(choices(card).find(c => c.id === 'pens')?.cmd).toEqual({ t: 'open', screen: 'pens' });
+    const m = clone(s); m.screen = { name: 'merc', id: caps[0]!.id, from: 'base' };
+    const t = step(m, choices(m).find(c => c.id === 'pens')!.cmd).state;
+    expect(t.screen.name).toBe('pens');
+    const other = clone(s); other.screen = { name: 'building', id: 'Work Yard', from: 'base' };
+    expect(choices(other).some(c => c.id === 'pens')).toBe(false);
+  });
+
+  it('meeting a captive Stranger makes one recruit call; its prompt renders; a reply names the kept captive (AI off: the fallback stands)', () => {
+    let { s } = pensBase([]);
+    s.screen = { name: 'unknowns', from: 'base' };
+    s.roster.tickets.push(newTicket(s, 'captive', 2, 4, 'quest'));
+    s = step(s, choices(s).find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all')!.cmd).state;
+    const m = s.roster.met[0]!, reqs = aiRequests(s).filter(r => r.kind === 'recruit' && r.ref === m.id);
+    expect(m.captive).toBe(true);
+    expect(reqs).toHaveLength(1);
+    const p = promptFor(reqs[0]!);
+    expect(p.user).toMatch(/^A character's card: /);
+    expect(p.user.length + p.system.length).toBeLessThan(2200);
+    const fallback = m.name;
+    s = step(s, choices(s).find(c => c.cmd.t === 'keep')!.cmd).state;
+    expect(s.roster.pens.at(-1)!.name).toBe(fallback); // AI off: nothing answers, the engine's name stands
+    const req = aiRequests(s).find(r => r.ref === m.id)!;
+    const name = `${(req as { initial: string }).initial}ova`;
+    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Counts every exit before she sits down anywhere.', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
+    expect(after.roster.pens.at(-1)!.name).toBe(name);
+    expect(after.roster.pens.at(-1)!.persona).toBe('Counts every exit before she sits down anywhere.');
+  });
+});
