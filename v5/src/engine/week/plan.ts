@@ -9,7 +9,9 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
-import { idleUnits, previewWeek } from './index';
+import { hungerPreview, idleUnits, previewWeek } from './index';
+import { calendarView } from '../calendar';
+import { P } from '../params';
 import { allUnits, findUnit } from '../util';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
@@ -17,7 +19,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 export interface PlanWarning { text: string; fix?: PlanFix }
-export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number> }
+export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number>; calendar: string; forecast: string | null } // D-0426: the season line and the winter forecast
 
 export function weekPlan(s: GameState): WeekPlan {
   const plan = s.quest.plan, quest = s.quest.board.find(q => q.id === plan.quest);
@@ -45,6 +47,12 @@ export function weekPlan(s: GameState): WeekPlan {
   });
 
   const warnings: PlanWarning[] = [];
+  // D-0426: a merc one short Food week from leaving, and the hungry ones; fixed at the Mess Hall (its Server, its items) or by buying food
+  const hunger = hungerPreview(s), mess = s.base.buildings[P.food.from] ? { screen: 'building' as const, id: P.food.from, label: `Open ${P.food.from}` } : { screen: 'stock' as const, label: 'Stock' };
+  for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if Food is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : 'this week looks fed'})`, fix: mess });
+  if (hunger.some(h => !h.leaving)) warnings.push({ text: `Hungry (Food short last week): ${hunger.filter(h => !h.leaving).map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: mess });
+  const cal = calendarView(s);
+  if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' } });
   const idle = idleUnits(s).map(id => findUnit(s, id)?.name ?? id);
   if (idle.length) warnings.push({ text: `No Job (makes nothing this week): ${idle.join(', ')}`, fix: { screen: 'jobs', label: 'Job board' } });
   for (const u of unstaffedNeeds(s)) warnings.push({ text: `${u.need} NOT SERVED: nobody home at the ${u.building}; every merc's Morale falls`, fix: { screen: 'building', id: u.building, label: `Open ${u.building}` } });
@@ -71,5 +79,6 @@ export function weekPlan(s: GameState): WeekPlan {
   }
   const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;
-  return { rows, warnings, counts };
+  for (const r of rows) { const h = hunger.find(x => x.unit === r.unit); if (h) r.note = [r.note, h.text].filter(Boolean).join(' · '); }
+  return { rows, warnings, counts, calendar: cal.label, forecast: cal.forecast };
 }

@@ -76,6 +76,7 @@ export interface Merc {
   joined: number;          // week hired or kept
   ticket: string | null;   // the ticket it was revealed from (its text line)
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
+  hunger?: number;         // D-0426: Food-short weeks in a row (absent or 0: fed last week); a merc leaves at P.food.leaveAt; mercs only
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
 }
 
@@ -156,7 +157,7 @@ export interface RosterState {
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
   draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
   forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared by the next draft
-  fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' }[];
+  fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' | 'hunger' }[]; // D-0426: 'hunger', a merc who left over Food (not a death)
 }
 
 // ------------------------------------------------------------ commands (engine/roster)
@@ -177,7 +178,7 @@ export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }
   | { t: 'xp'; unit: string; amount: number; skill?: string; text: string }
   | { t: 'reveal'; ticket: string; kind: TicketKind; result: string; text: string }
-  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'enthrall'; unit: string; text: string }
+  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; text: string }
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }

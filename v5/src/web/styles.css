@@ -38,6 +38,12 @@ button { font: inherit; color: inherit; }
 .stat { display: grid; line-height: 1.15; }
 .stat span { font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--bar-muted); }
 .stat b { font-family: var(--mono); font-size: 1.1rem; font-weight: 500; color: #fff; font-variant-numeric: tabular-nums; }
+/* D-0426: the winter forecast on the top bar: light text on the dark bar, amber while it is coming, pale blue in winter */
+.stat.forecast { max-width: 420px; }
+.stat.forecast span { color: #f3c969; }
+.stat.forecast b { font: 600 .8rem var(--body); white-space: normal; color: #ffe6a6; line-height: 1.25; }
+.stat.forecast.now span { color: #bfe3ff; }
+.stat.forecast.now b { color: #e3f3ff; }
 .goodsbar { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 5px; border-top: 1px solid #786047; }
 .goods-total { display: flex; align-items: baseline; gap: 7px; font-size: .78rem; }
 .goods-total span { color: var(--bar-ink); }

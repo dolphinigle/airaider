@@ -4,7 +4,7 @@
 
 import type { GameState, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF } from '../../engine/index';
+import { NEED_OF, P, isHalt } from '../../engine/index';
 import { byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -17,6 +17,7 @@ function effect(s: GameState, w: WorkLine): string {
   if (w.note === 'trainee') return 'training';
   if (w.building === 'Training Ground') return 'teaches its students';
   if (NEED_OF[w.building]) return `serves ${NEED_OF[w.building]}`;
+  if (isHalt(s) && P.calendar.haltBuildings.includes(w.building)) return 'gathers no food in winter'; // D-0426 (the CLI's report says the same)
   if (BUILDINGS[w.building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[w.building] ?? 0)}`;
   return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building] ?? 'worked';
 }

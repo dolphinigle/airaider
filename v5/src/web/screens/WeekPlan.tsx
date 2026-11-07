@@ -14,6 +14,7 @@ export function WeekPlan({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Week plan" crumb={`Week ${s.week} · who does what`} cs={cs} send={send} />
+      <p className="note"><b>{p.calendar}</b>{p.forecast ? <span className="warnline"> · {p.forecast}</span> : null}</p>
       <p className="note">Quest: {q ? <b>{q.title} ({s.quest.plan.squad.length}/{q.size})</b> : 'none'} · {p.counts.quest} on the quest · {p.counts.loan} on loan · {p.counts.teach} teaching · {p.counts.study} studying · {p.counts.work} working · {p.counts.rest} resting · {p.counts.idle} idle</p>
       {p.warnings.length > 0 && <div className="box">
         <h3>Warnings</h3>

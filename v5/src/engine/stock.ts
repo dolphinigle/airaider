@@ -2,8 +2,9 @@
 import { GOODS, LEDGER } from './data';
 import type { GameState } from './types';
 
-const FOOD = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'meal', 'feast', 'bread', 'cheese', 'sweets', 'gruel']);
-const groupOf = (good: string): string => FOOD.has(good) ? 'Food'
+/** The Food group (D-0348): the top bar's Food sum, D-0426's winter halt (calendar.ts) and the hunger ladder's food goods. */
+export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'meal', 'feast', 'bread', 'cheese', 'sweets', 'gruel']);
+const groupOf = (good: string): string => FOOD_GOODS.has(good) ? 'Food'
   : good.endsWith(' essence') ? 'Essences' : GOODS[good]?.sources[0]?.building ?? 'Other';
 const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'].includes(b.category)).map(b => b.name), 'Essences', 'Other'];
 

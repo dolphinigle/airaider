@@ -26,6 +26,8 @@ import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText,
 
 export * from './forge';
 export * from './captives';
+export * from './hunger';
+import { marketMult } from '../calendar';
 import { applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { NEED_OF, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
@@ -553,7 +555,8 @@ export function restockMarket(s: GameState): Ware[] {
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: true, premium: false, small: null, ...w });
   const ticketWare = (t: Ticket, needsTrader: boolean, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader });
-  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold);
+  // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked
+  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold * marketMult(s, g));
   const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'), false)];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
@@ -852,8 +855,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
   }
 }
 
-/** A unit leaves for good (death or dismissal, D-0291): out of its Job, room and the plan's squad. */
-function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed', ev: GameEvent[]): void {
+/** A unit leaves for good (death, dismissal, or D-0426's Food leave from roster/hunger.ts, D-0291): out of its Job, room and the plan's squad. */
+export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed' | 'hunger', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
   evictUnit(s, id);
@@ -861,9 +864,10 @@ function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed', ev:
   ro.thralls = ro.thralls.filter(x => x.id !== id);
   s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
   ro.fallen.push({ id, name: m.name, week: s.week, cause });
-  tally(s, cause === 'injury' ? 'death' : 'dismiss');
+  tally(s, cause === 'injury' ? 'death' : cause === 'hunger' ? 'leave' : 'dismiss');
   ev.push(cause === 'injury'
     ? { t: 'death', unit: id, text: `${m.name} dies of their wounds.` }
+    : cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
     : { t: 'dismiss', unit: id, text: `${m.name} is dismissed and leaves for good.` });
   if (s.screen.name === 'merc' && s.screen.id === id) s.screen = { name: s.screen.from ?? 'base' };
 }

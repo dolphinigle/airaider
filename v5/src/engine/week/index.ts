@@ -10,13 +10,15 @@
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
-import { canLevelUp, homeComing, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
+import { canLevelUp, foodCounts, homeComing, hungerStatus, hungerWeek, leavingMercs, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
+import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
 import { clone, err, idNum } from '../util';
+import { P } from '../params';
 
 export { weekPlan } from './plan';
 export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
@@ -26,6 +28,7 @@ export interface WeekPreview {
   gold: { before: number; after: number; change: number };
   prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
+  fed: Record<string, number>; // D-0426: each merc's projected share of its Food basket eaten this week (1 fed; below P.food.fedShare short)
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
@@ -39,10 +42,11 @@ export function previewWeek(s: GameState): WeekPreview {
   liftDims(projected, away);
   runHomeWork(projected, away, ev);
   recountPrestige(projected, ev);
-  consumeNeeds(projected, ev);
+  const fed: Record<string, number> = {};
+  consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
   return {
-    wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
@@ -167,7 +171,9 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
-  const used = consumeNeeds(s, ev);               // 4. need and dread baskets (D-0300, D-0302)
+  const fed: Record<string, number> = {};
+  const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets (D-0300, D-0302)
+  const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426: Food-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
@@ -184,7 +190,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
@@ -214,27 +220,47 @@ function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s);
   const notes = [
+    ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if Food is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : '; this week looks fed'})`),
+    ...(hunger.some(h => !h.leaving) ? [`Hungry: ${hunger.filter(h => !h.leaving).map(h => h.name).join(', ')}`] : []),
+    ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast } };
+}
+
+export interface HungerLine { unit: string; name: string; streak: number; leaving: boolean; shortNow: boolean; text: string }
+/**
+ * D-0426: the hungry mercs before End week (End week's label and preview, the Week plan): each one's streak, whether one more
+ * short week makes it leave, and whether this week's projection (previewWeek's consumption; quest drops unknown) is short.
+ */
+export function hungerPreview(s: GameState, expected: WeekPreview = previewWeek(s)): HungerLine[] {
+  if (!foodCounts(s)) return [];
+  const leaving = new Set(leavingMercs(s).map(m => m.id));
+  return s.roster.mercs.filter(m => (m.hunger ?? 0) > 0).map(m => ({
+    unit: m.id, name: m.name, streak: m.hunger!, leaving: leaving.has(m.id), shortNow: (expected.fed[m.id] ?? 0) + 1e-9 < P.food.fedShare,
+    text: hungerStatus(m)!.text,
+  }));
 }
 
 /**
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
- * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports).
+ * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports); D-0426: the calendar
+ * (season, week of the year, the halt now or forecast within P.calendar.forecastWeeks).
  */
-export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: { at: number; reward: string; left: number }; morale: number; terror: number | null; levelCap: number } {
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: { at: number; reward: string; left: number }; morale: number; terror: number | null; levelCap: number; calendar: CalendarView } {
   const ms = s.roster.mercs, cs = s.roster.thralls, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
     goal: nextRung(s), // D-0367: the visible Prestige goal, from week one
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
+    calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast
   };
 }
 

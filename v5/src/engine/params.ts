@@ -176,6 +176,27 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
+  // ------------------------------------------------------------ D-0426 item 1: Food is a requirement (mercs.md "Food leave", loop.md rule 14; every number a placeholder for the balancer)
+  food: {
+    from: 'Mess Hall',       // D-0426 (Claude's reading): Food counts toward leaving from the first week the Mess Hall feeds a merc in full (base.fedSince); before it the mercs forage (the Morale penalty alone, D-0307)
+    fedShare: 1,             // D-0426 ("any fully fed week resets"): a merc is fed when it eats at least this share of its Food basket's food goods (Woodenware, Pottery: not food, not counted)
+    leaveAt: 3,              // D-0426: 1st short week a Hungry thought, the week before this one a warning ("will leave next week"), this many short weeks in a row the merc leaves
+    leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest hunger streak first, ties the lowest level (the rest stay warned)
+  },
+
+  // ------------------------------------------------------------ D-0426 item 2: the calendar (base.md "Calendar"; every number a placeholder for the balancer)
+  calendar: {
+    yearWeeks: 12,           // D-0426 (Claude's proposal): a 12-week year
+    startAt: 2,              // D-0426: game week 1 is the year's week 2, so the first winter is weeks 9 to 11 ("around weeks 9 to 11"); stamped into s.calendar at a new game
+    seasons: [               // D-0426: four seasons in year order; a `halt` season stops food gathering
+      { name: 'Spring', weeks: 3, halt: false }, { name: 'Summer', weeks: 3, halt: false },
+      { name: 'Autumn', weeks: 3, halt: false }, { name: 'Winter', weeks: 3, halt: true },
+    ],
+    haltBuildings: ['Farm', 'Pasture', "Hunter's Lodge"], // D-0426 (Claude's reading): in a halt week these make none of their food goods (stock.ts's Food group); their other goods (flax, flowers) and the Kitchen's cooking from stock go on
+    forecastWeeks: 4,        // D-0426 ("forecast from about week 5"): the top bar names the coming halt this many weeks ahead
+    winterFoodMult: 2,       // D-0426: the Market's food goods cost this many times their price in a halt week
+  },
+
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
   prestige: {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)

@@ -151,6 +151,14 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Entertainment is mostly a service:** heavy on workers, light on goods (D-0300).
 - **Goods are the main Morale lever;** a room's relic adds a little (D-0300).
 
+## Calendar (D-0426, built)
+
+- **A year of 12 weeks in four seasons** (Spring, Summer, Autumn, Winter, 3 weeks each); game week 1 is the year's week 2, so the first winter is weeks 9 to 11, then weeks 21 to 23 and so on (Claude's proposal in D-0426; numbers in params `P.calendar`, the balancer's). A save keeps its calendar (`s.calendar.startAt`); an old save gets it from its week.
+- **In winter no food is gathered:** the Farm, the Pasture and the Hunter's Lodge make none of their food goods (vegetables, grain, fruit, milk, honey, meat, fish); their other goods (flax, flowers) take the work, and the Kitchen still cooks from stock (Claude's reading of "food production may be halted"). Food does not spoil, so stockpiling is the answer, and the Market's food costs ×2 in a winter week.
+- **The forecast** is on the top bar (both UIs, the CLI header), on End week and the Week plan from 4 weeks before the halt (week 5 for the first winter), and names the winter while it lasts.
+- **Events compose with it** (D-0406): in a winter week no output event lands on the Farm, the Pasture or the Hunter's Lodge (the calendar already halts their food, so a Locust Summer or a Bumper Harvest there would be a double halt or a dud); need events (Hungry Week, Feast Day) still may, and Feast Day feeds everyone free.
+- **Later (D-0426 item 2, not built):** hazards for other needs (Drink in a dry spell, Clothing in the cold, Medicine in sickness season), one per researched need, as the midgame widening.
+
 ## Terror: the thralls' dreads
 
 - **Thralls have Terror in place of Morale,** with no needs of their own; it gates their level-up click as Morale does (D-0299, D-0308, D-0428). Captives in the pens have no Terror and draw nothing (D-0428).

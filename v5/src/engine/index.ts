@@ -19,11 +19,14 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
+export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
+export type { CalendarView } from './calendar';
 export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
+  foodCounts, hungerStatus, leavingMercs,
   PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
@@ -40,8 +43,8 @@ export {
 export type { SlotFit } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
-export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
-export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
+export { hungerPreview, idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
+export type { HungerLine, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventDef } from './events';
@@ -65,7 +68,7 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); /
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
-    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] }, contracts: newContracts(),
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt },
     report: null, history: [], tally: {}, nextId: 1,
   };
   s.roster.mercs = starters(s);
@@ -82,7 +85,9 @@ export function newGame(opts: NewGameOpts): GameState {
  * A loaded save brought up to the rules now (the CLI's and the GUI's load paths). D-0331: a unit saved before weak abilities
  * gets them filled (the engine's pick, generic names) from a local rng seeded by the seed and its id, never s.rng. Returns
  * the save itself when nothing is missing, else a filled copy. D-0410: the old skill name Performance is renamed Artistry throughout.
- * D-0428: `migrateCaptives` gives an old save empty pens and makes a met captive Stranger a captive (migrate.ts).
+ * D-0428: `migrateCaptives` gives an old save empty pens and makes a met captive Stranger a captive (migrate.ts). D-0426: a save
+ * from before the calendar gets `s.calendar` (its seasons read from its week); its mercs have no hunger count, so the Food leave
+ * ladder starts from 0 on the first week played after the load.
  */
 export function upgradeSave(input: GameState): GameState {
   // D-0410: a save that still names the skill Performance loads as Artistry (the loaders back the file up first)
@@ -108,9 +113,10 @@ export function upgradeSave(input: GameState): GameState {
   // D-0405: a Training Ground saved with the old Trainee Job (two Jobs, a Trainee slot node) becomes trainer slots with student places
   const tg = input.base.buildings['Training Ground'];
   const staleTraining = !Array.isArray(input.base.lessons) || (!!tg && (tg.jobs.length !== 1 || 'slot1' in tg.nodes));
-  if (!staleSlots && !freeUnlocks.length && !staleTraining && input.events && input.contracts && units(input).every(m => Array.isArray(m.weak))) return input;
+  if (!staleSlots && !freeUnlocks.length && !staleTraining && input.events && input.contracts && input.calendar && units(input).every(m => Array.isArray(m.weak))) return input;
   const s = clone(input);
   s.contracts ??= newContracts(); // D-0405: a save from before the Contracts Office starts with an empty board (the next week's deal fills it)
+  s.calendar ??= { startAt: P.calendar.startAt }; // D-0426: a save from before the calendar gets it from its week (no merc carries a hunger count yet, so none leaves before 3 new short weeks)
   s.events ??= { active: [], past: [] }; // D-0406: a save from before the weekly events starts with none (the next week's draw begins them)
   s.base.research = s.base.research.filter(name => !freeUnlocks.includes(name));
   for (const m of units(s)) if (!Array.isArray(m.weak)) m.weak = rollWeak(seedRng(hash(`${s.seed}:${m.id}:weak`)), m);

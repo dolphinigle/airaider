@@ -8,6 +8,7 @@ import { hash } from './util';
 import { rollMaterial } from './roster/forge';
 import { dealAsk } from './roster';
 import type { GameState, Merc } from './types';
+import { calendarView } from './calendar';
 
 /** D-0410: the skill Performance is now Artistry (the old name is only ever the skill in a save). */
 export const RENAMED_SKILLS: Readonly<Record<string, string>> = { Performance: 'Artistry' };
@@ -320,6 +321,10 @@ export function migrationNotes(raw: string, s: GameState): string[] {
   if (needsSlotMigration(migrateForge(renameThralls(s)))) {
     const c = slotChanges(migrateForge(renameThralls(s)));
     notes.push(`Relic slots ask for a Type again (D-0427): ${c.dealt} slot${c.dealt === 1 ? ' is' : 's are'} dealt a Type (an old Type want becomes its slot's Type, and a random quality want takes its place)${c.kept ? `; ${c.kept} placed relic${c.kept === 1 ? ' keeps its place' : 's keep their place'} (the slot also takes its Type)` : ''}; ${c.mercs ? `${c.mercs} merc${c.mercs === 1 ? ' gets' : 's get'} an empty equipped relic slot` : 'every merc has an equipped relic slot'}.`);
+  }
+  if (!s.calendar) { // D-0426
+    const v = calendarView(s);
+    notes.push(`The calendar starts (D-0426): week ${s.week} is ${v.label}; in ${P.calendar.seasons.filter(x => x.halt).map(x => x.name).join(', ')} no food is gathered${v.next ? ` (next: weeks ${v.next.from} to ${v.next.to})` : ''}, so stock Food. Food is now a requirement: a merc short of Food ${P.food.leaveAt} weeks in a row leaves (the count starts at 0 now).`);
   }
   const cuts = xpExcess(migrateForge(renameThralls(s)));
   if (cuts.length) {

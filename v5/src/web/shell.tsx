@@ -88,6 +88,8 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
       {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
       {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No thralls' : 'Average Terror of the thralls', '⛓️')}
       {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}
+      {stat('Season', `${b.calendar.season} · wk ${b.calendar.weekInYear}/${b.calendar.yearWeeks}`, `${b.calendar.label}. In winter no food is gathered (Farm, Pasture, Hunter's Lodge); food keeps, so stock it before (D-0426).`, b.calendar.halt ? '❄️' : '🌱')}
+      {b.calendar.forecast && <div className={`stat forecast${b.calendar.halt ? ' now' : ''}`} title={b.calendar.forecast} data-testid="forecast"><span>{b.calendar.halt ? '❄️ Winter now' : '❄️ Forecast'}</span><b>{b.calendar.forecast}</b></div>}
       <div className="bar-end">
         <AiMenu ai={ai} busy={aiBusy} />
         <SoundControl />

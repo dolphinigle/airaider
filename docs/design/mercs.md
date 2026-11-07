@@ -30,7 +30,12 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 
 ### Morale below the level's need
 - **A merc whose Morale supports only a lower level L works and fights at effective level L:** HP and every skill's usable trained level are capped at L. The earned real level, its XP and the wage stay; the cap lifts as soon as Morale recovers (D-0298, D-0390).
-- **Nobody leaves** over unpaid wages or an unmet need other than Food; gold just goes negative (D-0291, D-0298). A merc whose Food stays unserved several weeks in a row leaves (D-0426; ladder to build).
+- **Nobody leaves** over unpaid wages or an unmet need other than Food; gold just goes negative (D-0291, D-0298). A merc whose Food stays unserved several weeks in a row leaves (D-0426; the ladder below).
+
+### Food leave (D-0426, built)
+- **The ladder:** a merc that eats less than its whole Food basket in a week is short. The 1st short week it is **Hungry** (a thought on its card, the Roster and the report); the 2nd short week in a row End week and the Week plan warn that it **will leave next week**; the 3rd short week in a row it **leaves for good**. Any fully fed week resets the count. Only Food; the other needs stay a score (D-0307). Thralls and captives have no Food need (D-0428).
+- **Claude's readings (numbers in params `P.food`, the balancer's):** the ladder length 3; "fed" is eating at least `fedShare` (1, all) of the basket's food goods (each food item its equal share, base.md "Shortage"; Woodenware and Pottery are not eaten and not counted; a need met free counts as fed); the count starts the first week the Mess Hall feeds a merc in full (before that the mercs forage, with D-0307's Morale penalty only, so a Mess Hall built before the base has any food is no trap); at most one merc leaves a week, the longest hunger streak first, ties the lowest level (the others stay warned).
+- **Leaving** is the dismissal path: out of its Job and room, its equipped relic back to the stock, its lessons and loan dropped, on the report with a clear line and in the Roster's Gone list ("left: Food short"); it is not a death.
 
 ### Attributes
 - **Five: STR, DEX, INT, CHA, CON,** fixed at recruitment, never raised by levels (D-0293, D-0298).

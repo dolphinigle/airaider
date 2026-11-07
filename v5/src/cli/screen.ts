@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, stockSummary, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, isHalt, stockSummary, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -14,11 +14,11 @@ import { CONTRACT_SCREENS } from './screens/contracts';
 
 export { mercLine } from './screens/common';
 
-/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap. */
+/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap; D-0426: the season, week of the year and the winter forecast. */
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige;
   const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
@@ -32,6 +32,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
+  if (isHalt(s) && P.calendar.haltBuildings.includes(building)) return 'gathers no food in winter (D-0426; its other ticked goods go on)';
   if (BUILDINGS[building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[building] ?? 0)}`;
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;

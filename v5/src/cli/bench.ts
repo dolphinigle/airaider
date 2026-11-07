@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { P, choices, forgePreview, newGame, rungsPaid, step, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, choices, forgePreview, isHalt, newGame, rungsPaid, step, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
@@ -74,7 +74,7 @@ interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; 
 /** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
 interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
 
-interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; stuck: string | null; errors: string[]; steps: number; final: GameState }
+interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState }
 
 const wpOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
@@ -144,6 +144,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
   const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
+  const winterFood: number[] = []; // D-0426
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
@@ -188,6 +189,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (s.history.length > hist) {
       for (const p of sanity(s)) if (errors.length < 10) errors.push(`week ${s.history.at(-1)!.week}: ${p}`);
       const log = s.history.at(-1)!, prev = seen.at(-1)?.log;
+      // D-0426: the Food stock the week before each halt (winter) begins
+      if (isHalt(s, log.week + 1) && !isHalt(s, log.week)) winterFood.push(Object.entries(s.stock).reduce((a, [g, n]) => a + (FOOD_GOODS.has(g) ? n : 0), 0));
       const big = BIG.reduce((a, k) => a + (log.tally[k] ?? 0), 0);
       const small = SMALL.reduce((a, k) => a + (log.tally[k] ?? 0), 0) + (prev && log.prestigeHeld > prev.prestigeHeld ? 1 : 0) + log.moraleUp;
       const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale < (P.morale.forLevel[m.level + 1] ?? Infinity));
@@ -206,7 +209,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     }
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
-  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, stuck, errors, steps, final: s };
+  const left = s.roster.fallen.filter(f => f.cause === 'hunger').length; // D-0426: mercs gone over Food (not deaths)
+  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s };
 }
 
 /** Longest run of weeks where `f` holds. */
@@ -241,7 +245,7 @@ function seedLine(r: SeedRun): string {
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
     `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
-    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths}`,
+    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths} · left over Food ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
     `  Prestige ladder (D-0367, BT-011): ${ladderLine(w)}`,

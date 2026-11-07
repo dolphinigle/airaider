@@ -90,6 +90,7 @@ export interface BaseState {
    * (quest, at startNextWeek), the Market's ware quality, the Training buildings' Trainee XP (roster).
    */
   output: Record<string, number>;
+  fedSince?: number;       // D-0426: the first week the Mess Hall fed a merc in full; from then Food counts toward leaving (absent: not yet, the mercs forage)
 }
 
 // ------------------------------------------------------------ commands (engine/base)

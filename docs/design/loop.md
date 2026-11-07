@@ -12,12 +12,13 @@ One turn is one week: pick a quest and its squad, run the base, watch the quest,
 
 - **Open-ended:** level the mercs and the base as high as you can. There is no win screen and no designed loss (D-0309).
 - **Early on, the goal is merc levels;** Prestige then becomes the key driver, and the two feed each other (D-0289, D-0292).
-- **Losses come from injuries, dismissing and (D-0426) a long Food shortfall.** A merc's 4th injury kills; nobody leaves over unpaid wages or an unmet need other than Food. A merc whose Food stays unserved for several weeks in a row leaves (D-0426; ladder and numbers to build; D-0291, D-0298, D-0305).
+- **Losses come from injuries, dismissing and (D-0426) a long Food shortfall.** A merc's 4th injury kills; nobody leaves over unpaid wages or an unmet need other than Food. A merc whose Food stays unserved for several weeks in a row leaves (D-0426: Hungry, then warned, then gone on the 3rd short week in a row; [mercs.md](mercs.md) "Food leave"; D-0291, D-0298, D-0305).
 
 ## The weekly path
 
 The screens run in a fixed loop: **Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board** (D-0320). Every screen also plays as text (D-0320, D-0322).
 
+0. **The calendar (D-0426).** A 12-week year in four seasons; in winter no food is gathered, and the top bar forecasts it about four weeks ahead ([base.md](base.md) "Calendar").
 0. **Start of week (D-0406).** From week 3, an event banner shows above the board and the base: one-week good and bad conditions with their numbers and an answer line ([events.md](events.md)). Nothing in weeks 1 and 2.
 1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go: it does the checks and fights with its two weak abilities (D-0308, D-0331).
 2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Pens (D-0428), Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
@@ -45,6 +46,7 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 2. **The squad comes home:** HP heals fully; injuries stay until treated (D-0305).
 3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
 4. **Consumption:** each merc's need baskets, and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
+4b. **Food leave (D-0426):** each merc's hunger count from what it ate; a merc short 3 weeks in a row leaves ([mercs.md](mercs.md) "Food leave").
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
 6. **Wages** are paid, even into debt (D-0291, D-0298).
 7. **XP:** merc XP from the quest and from work; skill XP from use (D-0291, D-0298, D-0308).
@@ -144,7 +146,7 @@ None.
 11. With no Food served, Food lowers Morale; any other need at zero adds nothing (D-0307).
 12. A merc with full XP can level up only by the player's click, and only if its Morale meets the next level's need; otherwise XP keeps filling and none is lost (D-0298, D-0308).
 13. A merc whose Morale supports only Lv N has every trained skill capped at N; its level and HP do not drop, and the cap lifts as soon as Morale recovers (D-0298).
-14. No merc leaves over unpaid wages or an unmet need other than Food; mercs are lost to a 4th injury, by dismissal, or by leaving after several unserved Food weeks in a row (D-0426, not yet built; D-0291, D-0298, D-0305).
+14. No merc leaves over unpaid wages or an unmet need other than Food; mercs are lost to a 4th injury, by dismissal, or by leaving after 3 unserved Food weeks in a row (D-0426; D-0291, D-0298, D-0305).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
 17. Relics, captives, thralls, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427, D-0428).

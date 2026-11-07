@@ -4,7 +4,7 @@
 // everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { merchantStall, awayIds } from '../../engine/index';
+import { P, isHalt, merchantStall, awayIds } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
@@ -23,6 +23,7 @@ export function Market({ s, cs, send }: ScreenProps) {
         <div className="box">
           <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
             <span className="row end">{traders.length ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
+          {isHalt(s) && <p className="warnline">Winter (D-0426): food costs ×{P.calendar.winterFoodMult} this week; no food is gathered.</p>}
           <p className="note">{merchant ? `The Travelling Merchant is in town this week: ${b ? 'every ware sells with no Trader needed' : 'a one-week stall, no Market built'}. Selling always works.` : b ? 'Without a Trader only the small stock sells. A Trader on the Market\'s Job (the Job board or the Market\'s card) opens the full stall and its premium tickets; their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
         </div>
         <div className="box">

@@ -5,7 +5,7 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attr, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
-  equipText, relicIn, slotOpen, slotScore, slotWants, unfitText,
+  equipText, hungerStatus, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
@@ -35,6 +35,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     mercLine(s, m),
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
+    ...(hungerStatus(m) ? [`  ${hungerStatus(m)!.text} (D-0426)`] : []),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(m.speech ? [`  Voice: ${m.speech}`] : []),
@@ -85,7 +86,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
     ...(s.roster.thralls.length ? ['Thralls:', ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []),
     ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
-    ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
+    ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause === 'hunger' ? 'left: Food short' : f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {
     const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === s.screen.id), c = m ? undefined : findCaptive(s, s.screen.id ?? '');

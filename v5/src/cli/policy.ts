@@ -22,6 +22,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
+  FOOD_GOODS, foodCounts, isHalt, nextHalt,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -93,6 +94,10 @@ export const HABITS = {
   keepCaptiveStar: 2,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it)
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
+  // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
+  foodSlot: 99,           // D-0426: the Mess Hall's Server once Food counts toward leaving (above prestigeHoldSlot 98)
+  winterAhead: 6,         // starts stockpiling a halted food good this many weeks before the halt (make-until targets, ticks, the Farm's hand, Market buys)
+  winterMargin: 1.5,      // ... until the stock covers this many times its use from now to the halt's last week
 };
 
 /** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
@@ -141,6 +146,44 @@ const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id
 const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + wage(m), 0);
 export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s));
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
+
+// ------------------------------------------------------------ D-0426: Food and the winter halt (a player who reads the forecast)
+
+/** The Mess Hall's served Food goods (food only: Woodenware is not eaten) with each one's weekly draw by the mercs who have it. */
+function foodDraws(s: GameState): Map<string, number> {
+  const out = new Map<string, number>();
+  if (!s.base.buildings['Mess Hall']) return out;
+  const items = servedItems(s, 'Food').filter(i => i.goods.length);
+  for (const i of items) for (const g of i.goods) {
+    if (!FOOD_GOODS.has(g)) continue;
+    const eaters = s.roster.mercs.filter(m => !(s.base.noAccess[m.id] ?? []).includes(g)).length;
+    out.set(g, (out.get(g) ?? 0) + (eaters * P.morale.basketQ) / items.length / i.goods.length);
+  }
+  return out;
+}
+/** D-0426: the served Food goods in a pinch: short of the winter stockpile while a halt is near, or eaten faster than made with under HABITS.urgentWeeks of stock. */
+function foodPinch(s: GameState): Set<string> {
+  const out = new Set<string>();
+  for (const [g, draw] of foodDraws(s)) {
+    const st = s.stock[g] ?? 0, made = s.base.flows[g]?.made ?? 0;
+    if (st < winterNeed(s, g) || (made < draw && st < HABITS.urgentWeeks * draw)) out.add(g);
+  }
+  return out;
+}
+/** A good a halt building gathers (the winter stops it). */
+const halted = (g: string): boolean => FOOD_GOODS.has(g) && !!GOODS[g]?.sources.some(x => P.calendar.haltBuildings.includes(x.building));
+/** Weeks of a halted food good's use the stock must hold now: to the last week of a halt within HABITS.winterAhead (0: no halt near). */
+function winterWeeks(s: GameState): number {
+  const h = nextHalt(s);
+  return h && h.inWeeks <= HABITS.winterAhead ? h.to - s.week + 1 : 0;
+}
+/** Units of a halted food good to hold before (and through) a near halt: its use (the mercs' draw, or last week's use with recipes) × weeks × margin. */
+function winterNeed(s: GameState, g: string): number {
+  const weeks = winterWeeks(s);
+  if (!weeks || !halted(g)) return 0;
+  const use = Math.max(foodDraws(s).get(g) ?? 0, s.base.flows[g]?.used ?? 0);
+  return use * weeks * HABITS.winterMargin;
+}
 const category = (b: string): string => BUILDINGS[b]?.category ?? '';
 
 /** How much a merc is worth keeping: level, star, battle skills, its best work skill star; injuries count against it. */
@@ -202,7 +245,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? foodAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -481,6 +524,8 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   if (x.makers.has(b)) return copy ? 70 : 90; // the top goal waits on its goods
   const need = NEED_OF[b];
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
+  // D-0426: once Food counts toward leaving, the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
+  if (need === 'Food' && !copy && foodCounts(s) && x.servable.has(need)) return HABITS.foodSlot;
   if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return 40;
@@ -490,10 +535,13 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
     return neededPrestige(s).has(b) ? HABITS.prestigeHoldSlot : x.prestigeWall ? 94 : 70;
   }
   if (cat === 'Gatherers' || cat === 'Workshops') {
-    const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs); // ticked or not (see servableNeeds)
-    const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
+    // ticked or not (see servableNeeds); D-0426: in a halt week a halt building's food goods are not made, so its hands go where work counts (rotate around the calendar)
+    const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs).filter(g => !(isHalt(s) && halted(g) && P.calendar.haltBuildings.includes(b)));
+    const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0) || (s.stock[g] ?? 0) < winterNeed(s, g);
     const feed = Math.max(0, ...goods.filter(low).map(g => x.feeds.get(g) ?? 0)); // a need good running low: just below its server
     if (feed && !copy) return feed - 0.5;
+    // D-0426: a Food good the mercs eat faster than the base makes it, or short of the winter stockpile: a second hand on it (one; not in a halt week: it gathers no food)
+    if (copy === 1 && !isHalt(s) && goods.some(g => (foodDraws(s).get(g) ?? 0) > 0 && low(g) && ((s.base.flows[g]?.made ?? 0) < (s.base.flows[g]?.used ?? 0) || (s.stock[g] ?? 0) < winterNeed(s, g)))) return 86;
     if (b === 'Work Yard' && !copy) return 75; // wood for every early build
     if (goods.some(g => x.used.has(g) && low(g))) return copy ? 55 : 80;
     // D-0324: with every good at what is enough the building idles (make-until targets): the hand trains instead
@@ -789,16 +837,22 @@ function pensAct(s: GameState): Act | null {
 function wantedAccess(s: GameState): Map<string, Set<string>> {
   const off = new Map<string, Set<string>>();
   const walled = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity);
-  const order = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
+  const order0 = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
+  // D-0426: short Food is shared to the hungriest first, so nobody stays short P.food.leaveAt weeks in a row while others eat
+  const hungry = [...order0].sort((a, b) => (b.hunger ?? 0) - (a.hunger ?? 0));
   for (const need of Object.values(NEED_OF)) {
     if (need === 'Keep' || need === 'Discipline') continue;
+    const order = need === 'Food' ? hungry : order0;
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
       const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
       const supply = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
       const keep = Math.floor(supply / draw + 1e-9);
-      if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
+      // all can have it, or nobody could (D-0426: an empty Food good comes off every basket while another Food good is in stock, so its
+      // empty share does not leave everyone hungry: an item's share never moves while it stays ticked, base.md "Shortage")
+      const other = need === 'Food' && items.some(i => !i.goods.includes(g) && i.goods.some(x => FOOD_GOODS.has(x) && (s.stock[x] ?? 0) > 0.3));
+      if (keep >= order.length || (keep <= 0 && !other)) continue;
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }
   }
@@ -832,8 +886,10 @@ function wantedTicks(s: GameState, b: string): Set<string> | null {
   for (const g of goods) if (!wall.has(g) && (s.stock[g] ?? 0) < wallNeed(s, g)) wall.add(g);
   const short = (g: string): boolean => {
     const st = s.stock[g] ?? 0, used = s.base.flows[g]?.used ?? 0;
-    return wall.has(g) || (used > 0 && st < HABITS.stockWeeks * used) || (now.has(g) && st < HABITS.materialStock) || (next.has(g) && st < HABITS.itemStock);
+    return wall.has(g) || (used > 0 && st < HABITS.stockWeeks * used) || (now.has(g) && st < HABITS.materialStock) || (next.has(g) && st < HABITS.itemStock) || st < winterNeed(s, g); // D-0426: stockpile for the winter
   };
+  // D-0426: a halted food good the winter stockpile lacks is made first, beside the goal's own goods
+  for (const g of goods) if (!wall.has(g) && (s.stock[g] ?? 0) < winterNeed(s, g)) wall.add(g);
   // a maker of what the goal lacks makes that, plus only what runs out within a couple of weeks
   if (goods.some(g => wall.has(g))) return new Set(goods.filter(g => wall.has(g) || ((s.base.flows[g]?.used ?? 0) > 0 && (s.stock[g] ?? 0) < HABITS.urgentWeeks * s.base.flows[g]!.used)));
   const want = goods.filter(short);
@@ -876,7 +932,7 @@ function wallNeed(s: GameState, g: string): number {
 /** What is enough of a good without the goal (the Jobs read this one: the goal reads the Jobs). */
 function enoughBase(s: GameState, g: string): number {
   const used = s.base.flows[g]?.used ?? 0;
-  return Math.ceil(Math.max(HABITS.stockWeeks * used, nowGoods(s).has(g) ? HABITS.materialStock : 0, wantedGoods(s).has(g) ? HABITS.itemStock : 0, 1));
+  return Math.ceil(Math.max(HABITS.stockWeeks * used, nowGoods(s).has(g) ? HABITS.materialStock : 0, wantedGoods(s).has(g) ? HABITS.itemStock : 0, winterNeed(s, g), 1)); // D-0426: the winter stockpile
 }
 function targetsAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
@@ -1122,6 +1178,7 @@ export function candidates(s: GameState): Candidate[] {
   const ahead = top0?.short.includes('goods') ? [top0] : []; // the top goal's goods (pushing every goal's makers spread the hands thin: E-0039 r1)
   const makers = wallMakers(s, ahead), wallGoods = new Set(ahead.flatMap(c => c.materials));
   const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
+  const pinch = foodPinch(s);
   for (const c of raw) {
     const cat = category(c.building);
     // a Prestige wall pushes what earns Prestige soon: upgrades of a staffed Prestige building, the relic slots, and a new
@@ -1133,6 +1190,8 @@ export function candidates(s: GameState): Candidate[] {
       else if (cat === 'Prestige' && c.kind !== 'node' && !idlePrestige) { c.score += 30; c.serves = true; }
     }
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
+    // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
+    if (pinch.size && ((c.kind === 'node' && c.node?.startsWith('slot') && [...pinch].some(g => GOODS[g]?.sources.some(x => x.building === c.building))) || (c.building === 'Market' && c.kind !== 'node'))) { c.score += HABITS.wallPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
     // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -1370,6 +1429,25 @@ function marketAct(s: GameState): Act | null {
     if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
     if (w.ticket && !w.premium && price <= spare && plainHouses(w.ticket.kind)) return { at, cmd: c.cmd };
     if (w.ticket && w.premium && price <= spare - (goal?.gold ?? 0) && houses(w.ticket.kind)) return { at, cmd: c.cmd };
+  }
+  return null;
+}
+
+/**
+ * D-0426: Food at the Market. With the Mess Hall standing, a served Food good whose stock (plus what the base made last week,
+ * none of a halted good in a halt week) is short of this week's draw, or of the winter stockpile while a halt is near, is bought
+ * at the stall (winter prices too), keeping a week's wages in gold. Food comes before every other buy: a merc short of it leaves.
+ */
+function foodAct(s: GameState): Act | null {
+  const draws = foodDraws(s);
+  if (!draws.size) return null;
+  const at: Target = { screen: 'market' };
+  for (const [g, draw] of draws) {
+    const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
+    const want = Math.max(draw, winterNeed(s, g) * (isHalt(s) ? 1 : 0.5)); // before the halt the base makes most of it; in it the stall is the only source
+    if ((s.stock[g] ?? 0) + made >= want) continue;
+    const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
+    if (c && s.gold - Number(c.preview?.price ?? 0) >= goldReserve(s)) return { at, cmd: c.cmd };
   }
   return null;
 }

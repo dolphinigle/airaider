@@ -1,7 +1,7 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, goldMult, nextSquadStep, questGold, starText, targetingOpen, traderAtWork, wareOffer, merchantStall } from '../../engine/index';
+import { P, checkPreview, goldMult, nextSquadStep, questGold, starText, targetingOpen, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
@@ -79,6 +79,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const trader = traderAtWork(s), away = !trader && (b?.jobs[0]?.workers.length ?? 0) > 0;
     // D-0329: without a Trader the small stock sells; the Trader opens the full stall and its premium tickets
     const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall and premium tickets' : `${away ? 'the Trader is away on the quest' : 'no Trader'}: the small stock only`}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
+    if (isHalt(s)) out.push(`Winter (D-0426): food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';
       return `  ${i + 1}. ${w.premium ? 'PREMIUM ' : ''}${w.ticket ? `${w.ticket.text} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${more}${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;

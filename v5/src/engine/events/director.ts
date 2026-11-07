@@ -18,6 +18,7 @@ import type { GameEvent, GameState } from '../types';
 import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../base';
 import { drawKind, innFloorStar, newTicket } from '../roster';
 import { tally } from '../util';
+import { isHalt } from '../calendar';
 import { EVENTS, EVENT_BY_ID, type EventDef, type EventKey } from './data';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
@@ -29,7 +30,8 @@ const staffed = (s: GameState, building: string): boolean => (s.base.output[buil
 export function fit(s: GameState, d: EventDef): number {
   const e = d.effect, b = s.base.buildings;
   switch (e.kind) {
-    case 'output': return !b[e.building] ? 0 : staffed(s, e.building) ? 1 : e.dir > 0 ? 0.25 : 0;
+    // D-0426: in a halt week (winter) the calendar already stops a halt building's food: no output event lands on it (no double halt, no wasted Bumper Harvest)
+    case 'output': return !b[e.building] || (isHalt(s) && P.calendar.haltBuildings.includes(e.building)) ? 0 : staffed(s, e.building) ? 1 : e.dir > 0 ? 0.25 : 0;
     case 'drain': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] && needServing(s, e.need) ? 1 : 0; }
     case 'free': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] ? (needServing(s, e.need) ? 1 : 0.5) : 0; }
     case 'freeRecruit': return freeRooms(s) > 0 ? 1 : 0;

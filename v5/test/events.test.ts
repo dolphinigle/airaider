@@ -146,7 +146,7 @@ describe('D-0406: the director schedule', () => {
     const s = mid(1, 20);
     s.events.past = EVENTS.filter(e => e.effect.kind === 'output' && e.effect.building === 'Farm').map(e => ({ week: 18, id: e.id, target: e.target, good: e.good }));
     for (let i = 0; i < 300; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, i % 2 === 0, new Set(), false)?.target).not.toBe('building:Farm'); }
-    s.week = 22; // 4 weeks on
+    s.week = 24; // 4+ weeks on (D-0426: not 22, a winter week, when no output event lands on the Farm)
     const seen = new Set<string>();
     for (let i = 0; i < 600; i++) { s.rng = seedRng(i + 1); seen.add(pickEvent(s, true, new Set(), false)!.target); }
     expect(seen.has('building:Farm')).toBe(true);

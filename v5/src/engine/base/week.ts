@@ -9,6 +9,7 @@ import { allUnits, round1 } from '../util';
 import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
+import { FOOD_GOODS, haltsGood } from '../calendar';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
@@ -102,7 +103,8 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
  */
 function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): Record<string, number> {
   const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
-  const goods = b.ticks.filter(g => unlocked.has(g)), made: Record<string, number> = {}, skip = new Set<string>();
+  // D-0426: in a halt week (winter) a halt building gathers none of its food goods; its WP go to its other ticked goods
+  const goods = b.ticks.filter(g => unlocked.has(g) && !haltsGood(s, b.name, g)), made: Record<string, number> = {}, skip = new Set<string>();
   const room = (g: string): number => (targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0));
   for (let guard = 0; wp > EPS && guard < 10000; guard++) {
     const g = goods.filter(x => !skip.has(x) && room(x) > EPS).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
@@ -376,17 +378,30 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
  * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs; returns
  * every good used this week (recipes, toggles, baskets).
  */
-export function consumeNeeds(s: GameState, ev: GameEvent[]): Record<string, number> {
+export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: Record<string, number>): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) u.needs = {};
+  if (fed) for (const m of s.roster.mercs) fed[m.id] = 0; // D-0426: no Food basket (the Mess Hall not serving) eats nothing
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
     b.unit.needs[b.need] = needScore(s, b);
+    if (fed && b.need === 'Food' && !b.unit.thrall) fed[b.unit.id] = fedShare(b);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;
   return used;
+}
+
+/**
+ * D-0426 (mercs.md "Food leave"): the share of its Food basket's food goods a merc ate this week, 0 to 1. Each food item counts
+ * equally (its share of the basket never moves, base.md "Shortage"); an item whose good is not food (Woodenware, Pottery) is not
+ * eaten and not counted; a basket met free (D-0406 Feast Day) is whole; a basket with no food item it has access to is 0.
+ */
+function fedShare(b: Basket): number {
+  if (b.free) return 1;
+  const food = b.items.filter(i => i.good && FOOD_GOODS.has(i.good));
+  return food.length ? food.reduce((a, i) => a + i.cover, 0) / food.length : 0;
 }
 
 /**

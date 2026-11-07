@@ -51,6 +51,7 @@ const CONTRACTS: Render = s => {
 const WEEKPLAN: Render = s => {
   const p = weekPlan(s), q = s.quest.board.find(x => x.id === s.quest.plan.quest);
   const out = [
+    `${p.calendar}${p.forecast ? ` · ${p.forecast}` : ''}`,
     `Week ${s.week} plan · quest: ${q ? `${q.title} (squad ${s.quest.plan.squad.length}/${q.size})` : 'none'} · ${p.counts.quest} on the quest, ${p.counts.loan} on loan, ${p.counts.teach} teaching, ${p.counts.study} studying, ${p.counts.work} working, ${p.counts.rest} resting, ${p.counts.idle} idle`,
   ];
   for (const r of p.rows) out.push(`  ${r.name}${r.thrall ? ' (thrall)' : ''}: ${r.what}${r.note ? ` [${r.note}]` : ''}`);

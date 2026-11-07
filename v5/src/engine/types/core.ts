@@ -47,6 +47,7 @@ export interface GameState {
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
+  calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts); an old save gets it from its week (upgradeSave)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
@@ -54,6 +55,9 @@ export interface GameState {
 }
 
 export interface NewGameOpts { seed: number }
+
+/** D-0426: the calendar. `startAt`: the week of the year that game week 1 falls on (stamped from P.calendar at a new game, so a save keeps its seasons). */
+export interface CalendarState { startAt: number }
 
 // ------------------------------------------------------------ commands, choices, events
 
@@ -108,10 +112,10 @@ export interface WeekReport {
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
  *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive upgraded to a thrall, D-0428)
- * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
+ * other: dismiss, death, leave (roster: a merc left over Food, D-0426), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'sell' | 'buy' | 'contract';
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {

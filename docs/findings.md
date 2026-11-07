@@ -134,6 +134,7 @@ Rules:
 - **Quest odds were trivial only in the opening (squad of 1: easy 96, medium 91, hard 88%); a foe factor by squad size (1.4 / 1.12 / 1) plus medium 1.0 / hard 0.95 gives easy 90-96, medium 61-79, hard 35-57 on the shown odds; the pay rises (4.5 / 7.5) keep gold under a 60% wall.** D-0423 (E-0101)
 - **A bench's Morale and level pace depended on two auto-player blind spots, not on gate or XP numbers: the Mess Hall stood with no Farm (a maker of its first item) and the Cook went on quests; fixing both lifted Morale at week 5 from -1.7 to 1.4 and the week-20 level from 2.8 to 4.3.** (E-0102)
 - **A forge where picks always land and cost Craftsmanship on a bell curve, with the gambling on the Material (rare currencies), unaimed random traits and Material Skill/Type leanings, reads as workable to the designer in a playable mock; per-pick odds were retired for it.** Mock, designer judgement, no numbers measured. (E-0103)
+- **The Food leave ladder needs the auto-player to put Food above every other slot and ration short Food to the hungriest first.** Before that, the only Cook held the Library for Prestige and the Needs-access habit starved the same low-ranked mercs, so 1 to 4 mercs left on 4 of 6 seeds; after, 0 of 6 through three winters. A pinch must also push the Farm's slot copy past Prestige saving, or a grown roster outruns one Farmer (E-0105)
 
 ## Doesn't work
 
