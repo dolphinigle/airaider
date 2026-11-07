@@ -1,3 +1,5 @@
+import type { RelicType } from '../data/content';
+
 // The base's state: buildings (tier, upgrade-tree nodes bought, Jobs and workers, toggles, production checklist, relic slot,
 // rooms/cells), research, Prestige entries, access, and last week's goods flows. Rules: docs/design/base.md, prestige.md.
 
@@ -26,7 +28,7 @@ export interface BuildingTheme {
 }
 
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
-export interface Want { group: 'Type' | 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group
+export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want
 
 export interface BuildingState {
   name: string;            // the ledger name, also its id
@@ -36,7 +38,8 @@ export interface BuildingState {
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
   ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
-  relicWants: Want[];      // its one relic slot's wants: Job skill, theme Style, one random (D-0299, D-0303); the relic: Relic.slot
+  relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
+  relicAsk: RelicType[];   // D-0427: the Type(s) its slot takes ("A or B"), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
@@ -104,12 +107,12 @@ export type BaseCommand =
   | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program
   | { t: 'endLesson'; student: string }                           // D-0405: stop it
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
-  | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0300: any relic fits any slot
+  | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0427: only a relic of a Type the slot asks for fits
   | { t: 'unplaceRelic'; relic: string }
   | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
 
-/** Where a relic sits. Housing has its slots in its rooms (D-0300). */
-export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number };
+/** Where a relic sits. Housing has its slots in its rooms (D-0300); a merc's equipped relic slot is the merc's own (D-0427, D-0431). */
+export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number } | { kind: 'equip'; unit: string };
 
 export type BaseEvent =
   | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }

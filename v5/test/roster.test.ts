@@ -285,11 +285,11 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
 
 describe('mercs.md checklist: relics', () => {
   const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: 'x', ...o });
-  it('M26: a slot\'s score counts Craftsmanship, every wanted quality\'s stars, a Type match and trait points (D-0427)', () => {
+  it('M26: a slot\'s score counts Craftsmanship, every wanted quality\'s stars and trait points; Type is a gate, not a score term (D-0427)', () => {
     const r = relic({ craftsmanship: 2, type: 'Decor', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 2 }] });
     expect(slotScore(r, [])).toBe(2);
     expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(3.5);
-    expect(slotScore(r, [{ group: 'Type', value: 'Decor' }, { group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + P.roster.relicMatch + 2 + 1);
+    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + 2 + 1);
     expect(slotScore({ ...r, traits: ['Sturdy', 'Storied'] }, [])).toBe(2 + P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);

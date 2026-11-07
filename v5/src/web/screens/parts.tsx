@@ -4,7 +4,7 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { relicIn, relicSummary, slotOpen, slotScore, slotWants, starText } from '../../engine/index';
+import { askText, equipText, relicIn, relicSummary, slotName, slotOpen, slotScore, slotWants, starText, unfitText } from '../../engine/index';
 import { buildingImg } from '../look';
 import { ChoiceBtn, type Send } from '../ui';
 import './base.css';
@@ -56,7 +56,7 @@ export const wantText = (w: Want[]): string => w.map(x => x.value).join(', ') ||
 /** The entries a relic move would dim next week (the engine's projection in the choice's preview, D-0292). */
 const dimsOf = (c: Choice | undefined): { label: string; eff: number }[] => (c?.preview as { dims?: { label: string; eff: number }[] } | undefined)?.dims ?? [];
 
-/** A relic slot (building, room or cell, D-0300): the relic and its score, take it out, or place one (the engine's choices and their projections). */
+/** A relic slot (building, room, cell or a merc's equipped slot, D-0300, D-0427): the Type it takes, the relic and its score (equipped: its effect), take it out, or place one (the engine's choices and their projections; only relics that fit are offered). */
 export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
   if (!slotOpen(s, slot)) return compact ? <span className="slotrelic" title="No relic slot yet">–</span> : null;
   const r = relicIn(s, slot), wants = slotWants(s, slot);
@@ -66,12 +66,13 @@ export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Ch
     <div className={`relicslot${compact ? ' compact' : ''}`}>
       <div className="row">
         <span className={`slotrelic${r ? ' full' : ''}`} title={r ? relicSummary(r) : 'Empty relic slot'}>{r ? '🏺' : '+'}</span>
-        {r ? <span><b>{r.name}</b> <span className="stars">{starText(r.star)}</span> <span className="note">score {Math.round(slotScore(r, wants) * 10) / 10}</span></span>
+        {r ? <span><b>{r.name}</b> <span className="stars">{starText(r.star)}</span> <span className="note">{slot.kind === 'equip' ? equipText(r, s.roster.mercs.find(m => m.id === slot.unit)) : `score ${Math.round(slotScore(r, wants) * 10) / 10}`}</span></span>
           : <span className="note">empty</span>}
         {take && <ChoiceBtn c={take} send={send} kind="small">Take out</ChoiceBtn>}
       </div>
       {dimsOf(take).length > 0 && <span className="warnline small">Taking it out dims next week: {dimsOf(take).map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}</span>}
-      <span className="note small">wants {wantText(wants)}</span>
+      <span className="note small">takes {askText(s, slot)}{slot.kind === 'equip' ? ' · its Skill and Attribute qualities work on the merc' : ` · wants ${wantText(wants)}`}</span>
+      {unfitText(s, slot) && <span className="note small">{unfitText(s, slot)}</span>}
       <ChoiceSelect list={place} send={send} label="Place a relic" placeholder={r ? 'Swap in a relic…' : 'Place a relic…'} render={c => c.label.replace(/^Place /, '')} />
     </div>
   );
@@ -87,4 +88,4 @@ export const ATTR_ICON: Record<string, string> = { STR: '💪', DEX: '🤸', CON
 export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'non-battle skills', CHA: 'quest gold' };
 
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
-export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);
+export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : r.slot.kind === 'equip' ? slotName(s, r.slot) : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);

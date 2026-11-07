@@ -1,10 +1,11 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
-import type { GameState, Merc } from '../../engine/types';
+import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeLines, forgeOpen, freeCells, freeRooms, housingFull, materialSummary,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
+  equipText, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
@@ -44,8 +45,24 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${P.roster.injuryAttr}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
-    `  Room wants: ${m.wants.map(w => `${w.group}: ${w.value}`).join(', ')}`,
+    ...slotLines(s, m),
   ];
+}
+
+/** D-0427, D-0431: the merc card's two relic slots (a thrall's one: its cell's): the Type each takes, the wants, the relic in it, what does not fit. */
+function slotLines(s: GameState, m: Merc): string[] {
+  const h = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
+  const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
+  const rr = room && relicIn(s, room);
+  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? ', not open yet' : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))}` : 'empty'}`);
+  if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
+  if (!m.thrall) {
+    const eq: RelicSlotRef = { kind: 'equip', unit: m.id }, er = relicIn(s, eq);
+    out.push(`  Equipped relic slot (its Skill and Attribute qualities work on ${m.name}): takes ${m.equipAsk.join(' or ')}: ${er ? `${er.name} ${starText(er.star)} ${er.type} (${equipText(er, m)})` : 'empty'}`);
+    if (!er && unfitText(s, eq)) out.push(`    ${unfitText(s, eq)}`);
+  }
+  return out;
 }
 
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {

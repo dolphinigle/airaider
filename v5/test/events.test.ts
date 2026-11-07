@@ -102,7 +102,7 @@ describe('D-0406: the director schedule', () => {
   });
   it('a hard week is a lost quest, an injury, a death or debt (the history line)', () => {
     let s = newGame({ seed: 2 });
-    s.gold = -5;
+    s.gold = -5000; // deep enough that the week ends in debt whatever the quest pays
     for (let guard = 0; s.history.length < 1 && guard < 200; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     expect(s.history[0]!.hard).toBe(true);
   });

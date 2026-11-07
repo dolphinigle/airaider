@@ -150,7 +150,7 @@ function heal(s: GameState, b: BuildingState, id: string, wp: number, mult: numb
 function bonusStat(s: GameState, name: string): number | null {
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   // prestige.md (D-0427, D-0428, Claude's reading): the Colosseum reads the Craftsmanship of the relics in the thralls' cells, an
-  // empty cell 0; the Armory that of the mercs' equipped relics, a slot not built yet (the next stage), so 0 until then
+  // empty cell 0; the Armory that of the mercs' equipped relics, an empty equipped slot 0 (D-0431)
   const cellCraft = (m: Merc): number => {
     const i = s.base.buildings['Captive Quarters']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
     const r = i >= 0 && slotOpen(s, { kind: 'cell', index: i }) ? relicIn(s, { kind: 'cell', index: i }) : undefined;
@@ -159,10 +159,10 @@ function bonusStat(s: GameState, name: string): number | null {
   switch (name) {
     case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
     case 'Colosseum': return avg(s.roster.thralls.map(cellCraft));
-    case 'Armory': return 0;
-    case 'Museum': { // average quality of relics in use; an empty open slot counts 0
+    case 'Armory': return avg(s.roster.mercs.map(m => relicIn(s, { kind: 'equip', unit: m.id })?.craftsmanship ?? 0));
+    case 'Museum': { // average quality of relics in use; an empty open slot counts 0; the equipped slots are the Armory's (D-0431)
       const slots = openSlotCount(s);
-      return slots ? relicsInUse(s).reduce((a, r) => a + r.star, 0) / slots : 0;
+      return slots ? relicsInUse(s).filter(r => r.slot!.kind !== 'equip').reduce((a, r) => a + r.star, 0) / slots : 0;
     }
     case 'Garden': return Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
     case 'Guild Hall': { // quests completed, this week's included (its history line is written after the recount)
@@ -215,7 +215,7 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
     upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
+      const where = slot.kind === 'building' ? slot.building : slot.kind === 'equip' ? `equipped by ${allUnits(s).find(u => u.id === slot.unit)?.name ?? 'a merc'}` : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
       return { id: r.id, name: `${r.name} · ${where}`, amount: (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, slot) };
     }),
   };

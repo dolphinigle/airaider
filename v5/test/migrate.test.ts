@@ -94,7 +94,8 @@ describe('D-0428: the shipped captive is renamed thrall', () => {
 const kitSave = (): { raw: string; save: GameState } => {
   const s = newGame({ seed: 7 }) as unknown as Record<string, any>;
   const ro = s.roster, m = ro.mercs[0];
-  for (const u of ro.mercs) u.gear = { worn: null, locker: [] };
+  for (const u of ro.mercs) { u.gear = { worn: null, locker: [] }; delete u.roomAsk; delete u.equipAsk; } // before D-0431: no slot Types
+  for (const b of Object.values(s.base.buildings) as Record<string, unknown>[]) delete b.relicAsk;
   m.gear = { worn: 'g90', locker: [{ id: 'g90', name: 'Patched Scout Kit', star: 2, level: 3, mods: [{ skill: 'Lore', star: 1 }], forged: true, owner: m.id, flavor: 'Smells of rain.' }] };
   ro.materials = [{ id: 'g91', name: 'Worn Mercenary Outfit', star: 2.5, level: 9, mods: [{ skill: 'Doctor', star: 2 }, { skill: 'Polearm', star: 1 }], forged: false, owner: null, flavor: 'Unidentified material ★★: a bundle of oily hides' }];
   ro.relics = [{ id: 'r92', name: 'Gothic Statue', type: 'Decor', subtype: 'Statue', star: 2, level: 5, craftsmanship: 2.5, qualities: [{ group: 'Style', value: 'Gothic', star: 1 }], slot: null, text: 'a relic', deal: { subtypes: ['Statue', null], qualities: [[]] } }];
@@ -112,7 +113,7 @@ describe('D-0427: Gear is removed; relics lose subtypes; relic Unknowns become m
     expect(needsForgeMigration(s)).toBe(false);
     expect(upgradeSave(s)).toBe(s);
   });
-  it('an old kit save loads: kits discarded, the material a Material, the relic without subtype, the ticket a material one, the want a Type want', () => {
+  it('an old kit save loads: kits discarded, the material a Material, the relic without subtype, the ticket a material one, the want the room\'s Type', () => {
     const { raw, save } = kitSave();
     expect(needsForgeMigration(save)).toBe(true);
     const notes = migrationNotes(raw, save);
@@ -127,7 +128,8 @@ describe('D-0427: Gear is removed; relics lose subtypes; relic Unknowns become m
     expect(g.affinities.length).toBeGreaterThanOrEqual(1);
     expect(up.roster.relics[0]).toEqual({ id: 'r92', name: 'Gothic Statue', type: 'Decor', star: 2, level: 5, craftsmanship: 2.5, qualities: [{ group: 'Style', value: 'Gothic', star: 1 }], traits: [], slot: null, text: 'a relic' });
     expect(up.roster.tickets[0]!.kind).toBe('material');
-    expect(up.roster.mercs[0]!.wants[0]).toEqual({ group: 'Type', value: 'Restraint' });
+    expect(up.roster.mercs[0]!.roomAsk).toEqual(['Restraint']); // D-0431: the Subtype want's Type want became the room slot's Type
+    expect(up.roster.mercs[0]!.wants.some(w => (w.group as string) === 'Type')).toBe(false);
     expect(up.quest.target.kinds).toEqual(['material']);
     expect(up.ai.requests.some(r => r.id === 'relic:r92' || r.id === 'forge:g90' || r.id === 'material:g91')).toBe(false);
     expect(up.rng).toEqual(save.rng); // the migration never draws from the game's rng

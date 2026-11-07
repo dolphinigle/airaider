@@ -12,14 +12,14 @@
 //   run     node by node; retreats when the next fight looks lost.
 //   reward / report: reveals, then on.
 
-import type { Choice, Command, Difficulty, GameState, Merc, ScreenName } from '../engine/types';
+import type { Choice, Command, Difficulty, GameState, Merc, Relic, ScreenName } from '../engine/types';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft,
+  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk,
 } from '../engine/index';
-import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
+import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
@@ -787,14 +787,18 @@ function targetsAct(s: GameState): Act | null {
 
 // ------------------------------------------------------------ relics, the forge, selling
 
-/** Place the best loose relic in the open empty slot it scores best in (rooms and cells too). */
+/**
+ * Place the best loose relic in the open empty slot it scores best in (rooms, cells and the mercs' equipped slots too); D-0427:
+ * the screens list only the slots a relic fits (its Type is asked). An equipped slot scores by what the relic adds to that merc
+ * (its Skill qualities on skills the merc holds, its Attribute qualities), as a room scores by its wants.
+ */
 function relicAct(s: GameState): Act | null {
   const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => b.star - a.star);
   if (!loose.length) return null;
-  const empty = openSlots(s).filter(x => !relicIn(s, x));
+  const empty = openSlots(s).filter(x => !relicIn(s, x) && loose.some(r => fitsSlot(s, r, x)));
   if (!empty.length) return null;
   const screens: Target[] = [
-    ...new Set(empty.map(x => (x.kind === 'building' ? `building:${x.building}` : x.kind === 'room' ? 'dorm:' : 'cells:'))),
+    ...new Set(empty.map(x => (x.kind === 'building' ? `building:${x.building}` : x.kind === 'equip' ? `merc:${x.unit}` : x.kind === 'room' ? 'dorm:' : 'cells:'))),
   ].map(k => { const [screen, id] = k.split(':') as [ScreenName, string]; return id ? { screen, id } : { screen }; });
   let best: { act: Act; score: number } | null = null;
   for (const at of screens) {
@@ -804,11 +808,18 @@ function relicAct(s: GameState): Act | null {
       if (relicIn(s, cmd.slot)) continue; // empty slots only: no rotating
       const r = loose.find(x => x.id === cmd.relic);
       if (!r) continue;
-      const score = r.star * 10 + slotScore(r, slotWants(s, cmd.slot));
+      const score = r.star * 10 + (cmd.slot.kind === 'equip' ? r.craftsmanship + equipValue(s, r, cmd.slot.unit) : slotScore(r, slotWants(s, cmd.slot)));
       if (!best || score > best.score) best = { act: { at, cmd }, score };
     }
   }
   return best?.act ?? null;
+}
+/** What an equipped relic adds to a merc, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4). */
+function equipValue(s: GameState, r: Relic, unit: string): number {
+  const m = s.roster.mercs.find(x => x.id === unit);
+  if (!m) return 0;
+  const e = equipEffect(r);
+  return Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0);
 }
 
 /**
@@ -818,7 +829,11 @@ function relicAct(s: GameState): Act | null {
 function forgeAct(s: GameState): Act | null {
   if (!s.roster.materials.length || !forgeOpen(s)) return null;
   const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0]!;
-  const type = [...mat.affinities].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level)[0]!;
+  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: an affinity one first (free), else
+  // the asked Type with the best roster skill (an off-affinity Type costs half a star); with no empty slot, the best affinity
+  const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
+  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level);
+  const type = bySkill(mat.affinities.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(mat.affinities)[0]!;
   const want = { material: mat.id, type, skill: null, stars: 1 }, p = forgePreview(s, want);
   if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
   // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill to chance (fsk0), forge (fgo)

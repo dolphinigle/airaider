@@ -5,7 +5,7 @@ import type { BuildingState, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
-  materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
+  materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -76,8 +76,11 @@ const BUILDING: Render = s => {
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
   if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
   const slot = { kind: 'building', building: b.name } as const;
-  if (slotOpen(s, slot)) { const r = relicIn(s, slot); out.push(`  Relic slot (wants ${b.relicWants.map(w => w.value).join(', ') || '-'}): ${r ? `${r.name} ${r.star}★, score ${r1(slotScore(r, b.relicWants))}` : 'empty'}`); }
-  else if (!b.rooms.length) out.push(`  Relic slot: closed (research ${RELIC_NODE})`);
+  if (slotOpen(s, slot)) {
+    const r = relicIn(s, slot), wants = slotWants(s, slot);
+    out.push(`  Relic slot (takes ${askText(s, slot)}; wants ${wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}): ${r ? `${r.name} ${r.star}★ ${r.type}, score ${r1(slotScore(r, wants))}` : 'empty'}`);
+    if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
+  } else if (!b.rooms.length) out.push(`  Relic slot: closed (research ${RELIC_NODE}; it will take ${askText(s, slot)})`);
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   out.push('  Tree (T = opens at tier; ◆ Prestige):');
   for (const n of treeOf(b.name)) {
@@ -127,8 +130,9 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   const out = [`${name} T${h.tier}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
   h.rooms.forEach((r, i) => {
     const slot = { kind, index: i } as const, rel = relicIn(s, slot);
-    const relic = slotOpen(s, slot) ? (rel ? `${rel.name} ${rel.star}★ (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'relic slot empty') : 'no relic slot yet';
+    const relic = slotOpen(s, slot) ? `relic slot takes ${askText(s, slot)}: ${rel ? `${rel.name} ${rel.star}★ ${rel.type} (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'empty'}` : `no relic slot yet (takes ${askText(s, slot)})`;
     out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'} · ${relic}`);
+    if (slotOpen(s, slot) && r.occupant && !rel && unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   });
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
   const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);

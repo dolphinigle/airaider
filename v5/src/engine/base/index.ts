@@ -12,15 +12,16 @@
 import { P } from '../params';
 import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
-import { activeNodes, buildingMods } from './rules';
+import { activeNodes, buildingMods, fitsSlot, relicIn } from './rules';
 import { makeBuilding } from './actions';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
-export { applyBaseCommand, awayCost, baseChoices, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
+export { applyBaseCommand, awayCost, baseChoices, dreadStatus, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
 export { claimRungs, nextRung, rung, rungsPaid } from './ladder';
-export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW } from './rules';
+export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,
+  askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, placesLeft, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { RELIC_NODE, baseSlots, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
@@ -66,13 +67,22 @@ export function buildingOutput(s: GameState, name: string): number {
 }
 
 /** Put a unit in the first free room or cell (hire / keep). */
-export function houseUnit(s: GameState, unit: string, thrall: boolean): void {
+/**
+ * Put a unit in the first free room (cell). D-0427: a relic left in that room by the last occupant stays only if its Type is one
+ * the newcomer's room asks for; otherwise it goes back to the stock (loose), and its name is returned for the caller's line.
+ */
+export function houseUnit(s: GameState, unit: string, thrall: boolean): string | null {
   const b = s.base.buildings[thrall ? 'Captive Quarters' : 'Dormitory'];
-  const room = b?.rooms.find(r => !r.occupant);
-  if (room) room.occupant = unit;
+  const i = b?.rooms.findIndex(r => !r.occupant) ?? -1;
+  if (!b || i < 0) return null;
+  b.rooms[i]!.occupant = unit;
+  const slot = { kind: thrall ? 'cell' : 'room', index: i } as const, r = relicIn(s, slot);
+  if (r && !fitsSlot(s, r, slot)) { r.slot = null; return r.name; }
+  return null;
 }
-/** Take a unit out of its Job and its room (death, dismissal, sale); its room's relic stays in the room. */
+/** Take a unit out of its Job and its room (death, dismissal, sale); its room's relic stays in the room, its equipped relic goes back to the stock (D-0431). */
 export function evictUnit(s: GameState, unit: string): void {
+  for (const r of s.roster.relics) if (r.slot?.kind === 'equip' && r.slot.unit === unit) r.slot = null;
   for (const b of Object.values(s.base.buildings)) {
     for (const j of b.jobs) j.workers = j.workers.filter(w => w !== unit);
     for (const r of b.rooms) if (r.occupant === unit) r.occupant = null;

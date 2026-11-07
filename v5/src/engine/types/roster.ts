@@ -63,6 +63,9 @@ export interface Merc {
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
+  roomAsk: RelicType[];    // D-0427: the Type(s) its room's (a thrall's cell's) relic slot takes, "A or B"; dealt when made (D-0431)
+  equipAsk: RelicType[];   // D-0427: the Type(s) its equipped relic slot takes; [] for a thrall (no equipped slot)
+  worn?: WornEffect | null; // D-0431: what its equipped relic adds, a derived read of Relic.slot kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
@@ -73,6 +76,13 @@ export interface Merc {
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
 }
+
+/**
+ * D-0431 (forge.md Open, Claude's lean): an equipped relic's effect on its merc: a Skill quality raises that skill's working level,
+ * an Attribute quality that attribute (P.slots, small and capped). Derived from the relic placed in the merc's equipped slot; never
+ * edited by hand (Relic.slot stays the one record of where a relic sits).
+ */
+export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>> }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
 export interface MercDeal {

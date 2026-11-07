@@ -14,7 +14,7 @@ import { GOODS, RELIC_TYPES, type RelicType, type SkillName } from '../data';
 import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
+import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { baseLevel, gainSkillXp, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
@@ -164,7 +164,7 @@ export function contractsChoices(s: GameState): Choice[] {
       }
     } else {
       for (const r of relicMatches(s, o)) {
-        const floor = unknownValue(r.star, r.level), where = r.slot ? (r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind} ${r.slot.index + 1}`) : null;
+        const floor = unknownValue(r.star, r.level), where = r.slot ? slotName(s, r.slot) : null;
         out.push({
           id: `cr${n}r${idNum(r.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, relic: r.id },
           label: `Sell ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${where ? `; it leaves ${where}` : ''}`,

@@ -14,18 +14,18 @@ import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
   PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type Race, type SkillName,
+  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
 
 export * from './forge';
-import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods } from '../base';
+import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -33,12 +33,12 @@ export function newRoster(): RosterState {
 
 // ------------------------------------------------------------ reading a merc
 
-/** An attribute as it reads now: rolled + race and trait shifts + injuries (D-0298, D-0305). */
+/** An attribute as it reads now: rolled + race and trait shifts + injuries (D-0298, D-0305) + the equipped relic's Attribute quality (D-0431). */
 export function attr(m: Merc, a: Attr): number {
   let v = m.attrs[a];
   for (const t of m.traits) v += (t.kind === 'race' ? RACE_ATTRS[t.name as Race]?.[a] : TRAIT_ATTRS[t.name]?.[a]) ?? 0;
   for (const i of m.injuries) if (i.attr === a) v += P.roster.injuryAttr;
-  return v;
+  return v + (m.worn?.attrs[a] ?? 0);
 }
 export const hasTrait = (m: Merc, name: string): boolean => m.traits.some(t => t.name === name);
 /** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch). */
@@ -56,8 +56,16 @@ export function trainedLevel(m: Merc, skill: SkillName): number {
   return sk ? Math.min(sk.level, m.level, Math.max(1, m.moraleLevel)) : 0;
 }
 
-/** Effective skill level = the trained level after its caps (D-0298; D-0427 removed the worn kit's decimals). 0 if not held. */
-export const skillLevel = (m: Merc, skill: SkillName): number => trainedLevel(m, skill);
+/**
+ * Effective skill level = the trained level after its caps (D-0298), plus the equipped relic's Skill quality on a skill the merc
+ * holds (D-0431, taking over the removed Gear's decimals; after the caps, as Gear's were). 0 if not held.
+ */
+export function skillLevel(m: Merc, skill: SkillName): number {
+  const t = trainedLevel(m, skill);
+  return t ? t + (m.worn?.skills[skill] ?? 0) : 0;
+}
+/** D-0431: what the equipped relic adds to a skill's level (0: nothing worn, or a skill the merc does not hold). */
+export const wornBonus = (m: Merc, skill: SkillName): number => (trainedLevel(m, skill) ? m.worn?.skills[skill] ?? 0 : 0);
 
 /** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
 export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
@@ -84,13 +92,13 @@ export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, a
 
 /** The attributes that move a skill's working level, for the screens: "CON 12"; a non-battle skill adds INT's 1% (D-0334): "STR 12, INT 11". */
 export function levelWhy(m: Merc, skill: SkillName): string {
-  const a = skillAttr(skill), int = a !== 'INT' && intFactor(m, skill) !== 1 ? `, INT ${attr(m, 'INT')}` : '';
-  return `${a} ${attr(m, a)}${int}`;
+  const a = skillAttr(skill), int = a !== 'INT' && intFactor(m, skill) !== 1 ? `, INT ${attr(m, 'INT')}` : '', w = wornBonus(m, skill);
+  return `${a} ${attr(m, a)}${int}${w ? `, relic +${round1(w)}` : ''}`;
 }
 
 /** D-0325, for the screens: "5" or "5 (5.5 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
 export function effLevelText(m: Merc, skill: SkillName): string {
-  const lv = round1(skillLevel(m, skill)), eff = round1(effLevel(m, skill));
+  const lv = round1(trainedLevel(m, skill)), eff = round1(effLevel(m, skill));
   return eff !== lv ? `${lv} (${eff} with ${levelWhy(m, skill)})` : `${lv}`;
 }
 
@@ -294,11 +302,52 @@ function rollTraits(r: RngState, race: Race, gender: string, background: string)
 
 /** A random want of any group (the engine's own want on every slot, D-0299). */
 function randomWant(r: RngState): Want {
-  // D-0427: no subtypes; Attribute is a quality group (it takes Subtype's place in the deal, so the draws are the same in count)
-  const group = pick(r, ['Type', 'Attribute', 'Skill', 'Element', 'Style'] as const);
-  const value = group === 'Type' ? pick(r, RELIC_TYPES) : group === 'Attribute' ? pick(r, ATTRS)
-    : group === 'Skill' ? pick(r, RELIC_SKILLS) : group === 'Element' ? pick(r, ELEMENTS) : pick(r, STYLES);
+  // D-0427: no subtypes, and Type is the slot's gate (its ask), not a want; Attribute is a quality group
+  const group = pick(r, ['Attribute', 'Skill', 'Element', 'Style'] as const);
+  const value = group === 'Attribute' ? pick(r, ATTRS) : group === 'Skill' ? pick(r, RELIC_SKILLS) : group === 'Element' ? pick(r, ELEMENTS) : pick(r, STYLES);
   return { group, value };
+}
+
+/**
+ * D-0427 (forge.md rule 10), D-0431: deal the Type(s) a relic slot asks for, from `r` (s.rng when the slot is made: a building
+ * when built, a merc's room and equipped slots when the merc is made): one Type of the kind's list, "A or B" P.slots.askTwo of the time.
+ */
+export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): RelicType[] {
+  const list = P.slots.askTypes[kind] as readonly RelicType[], first = pick(r, list);
+  return chance(r, P.slots.askTwo) ? [first, pick(r, list.filter(x => x !== first))] : [first];
+}
+
+/**
+ * D-0431 (forge.md Open, Claude's lean): what a relic does in a merc's equipped slot: each Skill quality raises that skill's working
+ * level P.slots.skillPerStar a star (Combat: every non-magic battle skill; Magic: the five Magic skills), each Attribute quality that
+ * attribute P.slots.attrPerStar a star; each capped (skillCap, attrCap). Element and Style qualities do nothing there.
+ */
+export function equipEffect(relic: Relic): WornEffect {
+  const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
+  for (const q of relic.qualities) {
+    if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
+      const a = q.value as Attr;
+      out.attrs[a] = Math.min(k.attrCap, (out.attrs[a] ?? 0) + q.star * k.attrPerStar);
+    }
+    if (q.group !== 'Skill') continue;
+    const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
+      : isWorkSkill(q.value) ? [q.value] : [];
+    for (const sk of skills) out.skills[sk] = Math.min(k.skillCap, (out.skills[sk] ?? 0) + q.star * k.skillPerStar);
+  }
+  return out;
+}
+const isMagic = (b: string): boolean => b.endsWith(' Magic');
+/** D-0431: an equipped relic's effect as a short line ("+0.8 Doctor, +2 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
+export function equipText(relic: Relic, m?: Merc): string {
+  const e = equipEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
+  const umbrella = new Set(q.map(x => x.value));
+  const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
+  const parts = [
+    ...skills.map(([sk, v]) => `+${round1(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
+    ...q.map(x => `+${round1(Math.min(P.slots.skillCap, x.star * P.slots.skillPerStar))} every ${x.value === 'Combat' ? 'non-magic battle' : 'Magic'} skill`),
+    ...Object.entries(e.attrs).map(([a, v]) => `+${round1(v!)} ${a}`),
+  ];
+  return parts.join(', ') || 'no Skill or Attribute quality';
 }
 
 /** D-0299, D-0303: a room's (cell's) wants follow its unit: one Style (its race's about half the time), one quality, one random. */
@@ -339,11 +388,13 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // the draws keep their order: abilities, then traits, then the room's wants
   const battleStates = battle.map((b, i) => rollBattleSkill(r, b, bStars[i]!)), traits = rollTraits(r, race, gender, background), wants = rollWants(r, race);
   const weak = rollWeak(r, { skills, battle: battleStates });                                               // D-0331: two abilities
+  // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
+  const roomAsk = dealAsk(r, opts.thrall ? 'cell' : 'room'), equipAsk = opts.thrall ? [] : dealAsk(r, 'equip');
 
   const m: Merc = {
     id, name: fallbackName(s, id), thrall: !!opts.thrall, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, weak, traits, injuries: [],
-    morale: 0, needs: {}, moraleLevel: 1, wants, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.thrall),
+    morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.thrall),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
     deal: {
@@ -382,13 +433,10 @@ export function starters(s: GameState): Merc[] {
 
 // ------------------------------------------------------------ relics (mercs.md "Relics"; forging: forge.ts, D-0427)
 
-/** D-0300: a slot's score = Craftsmanship stars + every wanted quality's stars + P.roster.relicMatch per Type match + its traits' slot points (D-0427). */
+/** D-0299, D-0300, D-0427: a slot's score = Craftsmanship stars + every wanted quality's stars + its traits' slot points (Type is the slot's gate, not a score term). */
 export function slotScore(relic: Relic, wants: Want[]): number {
   let score = relic.craftsmanship + traitSlotOf(relic);
-  for (const w of wants) {
-    if (w.group === 'Type') { if (relic.type === w.value) score += P.roster.relicMatch; }
-    else score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
-  }
+  for (const w of wants) score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
   return score;
 }
 const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.slot ?? 0), 0);
@@ -432,7 +480,7 @@ export interface Sellable { kind: SellKind; id: string; name: string; price: num
 export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
-  const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind} ${r.slot.index + 1}`})`);
+  const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${slotName(s, r.slot)})`);
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (thrall)`, price: thrallPrice(c) });
   for (const c of ro.met.filter(m => m.thrall)) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (met Stranger, a thrall if kept)`, price: thrallPrice(c) });
@@ -769,9 +817,9 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       ro.met = ro.met.filter(x => x.id !== m.id);
       m.joined = s.week;
       (thrall ? ro.thralls : ro.mercs).push(m);
-      houseUnit(s, m.id, thrall);
+      const out = houseUnit(s, m.id, thrall); // D-0427: a relic left in the room that the newcomer's slot does not take goes back to the stock
       tally(s, thrall ? 'keep' : 'hire');
-      ev.push({ t: cmd.t, unit: m.id, text: `${thrall ? `Kept ${m.name} as a thrall` : `Hired ${m.name}`}.` }); // D-0327: its art is the fixed set's (artKey), no image call
+      ev.push({ t: cmd.t, unit: m.id, text: `${thrall ? `Kept ${m.name} as a thrall` : `Hired ${m.name}`}.${out ? ` ${out} does not fit the ${thrall ? 'cell' : 'room'}'s slot and goes back to the stock.` : ''}` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
     case 'pass': {

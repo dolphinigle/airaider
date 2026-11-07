@@ -2,10 +2,11 @@
 // loader makes its own backup copy (the CLI a .bak-<n> file, the GUI a localStorage backup key), shows the notes, then
 // runs `upgradeSave` (index.ts) and writes the result.
 import { P } from './params';
-import { RELIC_SKILLS, RELIC_TYPES } from './data';
-import { seedRng } from './rng';
+import { JOBS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TYPES, SKILL_ATTR, type RelicType } from './data';
+import { pick, seedRng } from './rng';
 import { hash } from './util';
 import { rollMaterial } from './roster/forge';
+import { dealAsk } from './roster';
 import type { GameState, Merc } from './types';
 
 /** D-0410: the skill Performance is now Artistry (the old name is only ever the skill in a save). */
@@ -138,6 +139,93 @@ export function migrateForge<T>(input: T): T {
   return s as T;
 }
 
+// ------------------------------------------------------------ D-0427 (D-0431): Type-gated slots, the equipped slot
+
+const HOUSING = ['Dormitory', 'Captive Quarters'];
+const isTypeWant = (w: Obj): boolean => w.group === 'Type';
+const askOk = (v: unknown): boolean => Array.isArray(v) && v.every(x => RELIC_TYPES.includes(x as never));
+/** D-0431: true when a save's slots have no dealt Type yet (a building's `relicAsk`, a unit's `roomAsk`/`equipAsk`) or a want still names a Type. */
+export function needsSlotMigration(s: unknown): boolean {
+  if (!isObj(s)) return false;
+  const bs = isObj(s.base) && isObj(s.base.buildings) ? Object.values(s.base.buildings).filter(isObj) : [];
+  if (bs.some(b => !askOk(b.relicAsk) || list(b.relicWants).some(isTypeWant))) return true;
+  return rawUnits(s).some(m => !askOk(m.roomAsk) || !askOk(m.equipAsk) || list(m.wants).some(isTypeWant));
+}
+
+/** What the slot migration changes: slots dealt a Type, placed relics whose slot was dealt to take them, mercs given an equipped slot. */
+export function slotChanges(s: unknown): { dealt: number; kept: number; mercs: number } {
+  if (!needsSlotMigration(s)) return { dealt: 0, kept: 0, mercs: 0 };
+  return migrateSlotsCount(JSON.parse(JSON.stringify(s)) as Obj);
+}
+
+/**
+ * D-0427 (D-0431): a copy where every relic slot asks a Type: an old Type want becomes its slot's ask (it was the slot's random
+ * want), else the Type is dealt from a local rng (seed, id), never s.rng; a room keeps its three wants (the Type want's place takes
+ * a random quality want). A building's slot also wants its Job skill's attribute. A placed relic keeps its place: a slot whose ask
+ * does not take it asks "A or its Type". Every merc gets an equipped slot, empty; a thrall none.
+ */
+export function migrateSlots<T>(input: T): T {
+  if (!needsSlotMigration(input)) return input;
+  const s = JSON.parse(JSON.stringify(input)) as Obj;
+  migrateSlotsCount(s);
+  return s as T;
+}
+
+function migrateSlotsCount(s: Obj): { dealt: number; kept: number; mercs: number } {
+  const seed = Number(s.seed ?? 0), out = { dealt: 0, kept: 0, mercs: 0 };
+  const fromWants = (ws: Obj[]): RelicType[] => [...new Set(ws.filter(isTypeWant).map(w => String(w.value)).filter(v => RELIC_TYPES.includes(v as never)))].slice(0, 2) as RelicType[];
+  for (const m of rawUnits(s)) {
+    const r = seedRng(hash(`${seed}:${String(m.id)}:ask`)), ws = list(m.wants), thrall = m.thrall === true;
+    if (!askOk(m.roomAsk)) {
+      const old = fromWants(ws);
+      m.roomAsk = old.length ? old : dealAsk(r, thrall ? 'cell' : 'room');
+      out.dealt++;
+    }
+    if (!askOk(m.equipAsk)) { m.equipAsk = thrall ? [] : dealAsk(r, 'equip'); if (!thrall) out.mercs++; }
+    if (ws.some(isTypeWant)) {
+      m.wants = ws.map(w => {
+        if (!isTypeWant(w)) return w;
+        const group = pick(r, ['Attribute', 'Skill', 'Element', 'Style'] as const);
+        return { group, value: pick(r, QUALITY_VALUES[group]) };
+      });
+    }
+  }
+  const bs = isObj(s.base) && isObj(s.base.buildings) ? s.base.buildings : {};
+  for (const [name, b] of Object.entries(bs)) {
+    if (!isObj(b)) continue;
+    const ws = list(b.relicWants);
+    if (!askOk(b.relicAsk)) {
+      const old = fromWants(ws);
+      b.relicAsk = HOUSING.includes(name) ? [] : old.length ? old : dealAsk(seedRng(hash(`${seed}:${name}:ask`)), 'building');
+      if (!HOUSING.includes(name)) out.dealt++;
+    }
+    const kept = ws.filter(w => !isTypeWant(w)), skill = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
+    const attr = !HOUSING.includes(name) && skill && skill in SKILL_ATTR ? SKILL_ATTR[skill as keyof typeof SKILL_ATTR] : null;
+    if (attr && !kept.some(w => w.group === 'Attribute' && w.value === attr)) kept.splice(Math.min(1, kept.length), 0, { group: 'Attribute', value: attr });
+    b.relicWants = kept;
+  }
+  // a placed relic keeps its place: its slot's ask takes its Type ("A or B"), never a silent unplace
+  const ro = isObj(s.roster) ? s.roster : {}, units = rawUnits(s);
+  const room = (house: string, i: number): Obj | undefined => {
+    const h = bs[house];
+    const occ = isObj(h) ? list(h.rooms)[i]?.occupant : undefined;
+    return occ ? units.find(u => u.id === occ) : undefined;
+  };
+  for (const r of list(ro.relics)) {
+    const slot = isObj(r.slot) ? r.slot : null, type = String(r.type);
+    if (!slot) continue;
+    const holder: Obj | undefined = slot.kind === 'building' ? (isObj(bs[String(slot.building)]) ? bs[String(slot.building)] as Obj : undefined)
+      : slot.kind === 'room' ? room('Dormitory', Number(slot.index)) : slot.kind === 'cell' ? room('Captive Quarters', Number(slot.index)) : undefined;
+    const key = slot.kind === 'building' ? 'relicAsk' : 'roomAsk';
+    if (!holder) continue;
+    const ask = (Array.isArray(holder[key]) ? holder[key] : []) as string[];
+    if (ask.includes(type)) continue;
+    holder[key] = ask.length ? [ask[0]!, type] : [type];
+    out.kept++;
+  }
+  return out;
+}
+
 // ------------------------------------------------------------ D-0390: the XP bar holds one level
 
 export interface XpClamp { unit: string; name: string; skill: string | null; from: number; to: number }
@@ -188,6 +276,10 @@ export function migrationNotes(raw: string, s: GameState): string[] {
       ...(c.wants ? [`${c.wants} Subtype want${c.wants === 1 ? ' becomes a Type want' : 's become Type wants'}`] : []),
     ];
     notes.push(`Gear is removed and relics are forged from Materials (D-0427): ${parts.join('; ')}.`);
+  }
+  if (needsSlotMigration(migrateForge(renameThralls(s)))) {
+    const c = slotChanges(migrateForge(renameThralls(s)));
+    notes.push(`Relic slots ask for a Type again (D-0427): ${c.dealt} slot${c.dealt === 1 ? ' is' : 's are'} dealt a Type (an old Type want becomes its slot's Type)${c.kept ? `; ${c.kept} placed relic${c.kept === 1 ? ' keeps its place' : 's keep their place'} (the slot also takes its Type)` : ''}; ${c.mercs ? `${c.mercs} merc${c.mercs === 1 ? ' gets' : 's get'} an empty equipped relic slot` : 'every merc has an equipped relic slot'}.`);
   }
   const cuts = xpExcess(migrateForge(renameThralls(s)));
   if (cuts.length) {

@@ -1,5 +1,5 @@
 # Relic forge
-Rare Materials are found, shaped by a forge (Type first, Skill qualities, a Craftsmanship cost) into relics that fill Type-gated slots; Gear is removed. Accepted by D-0427; built in the engine and text UI (rules 1–7, 9, 11; the GUI forge screen is a plain list until its mock layout, D-0429; the Type-gated slots of rule 10 and the Material currencies are not built yet). Captives do not use it (D-0428).
+Rare Materials are found, shaped by a forge (Type first, Skill qualities, a Craftsmanship cost) into relics that fill Type-gated slots; Gear is removed. Accepted by D-0427; built in the engine and text UI (rules 1–7, 9–11; the GUI forge screen is a plain list until its mock layout, D-0429; rule 10's Type-gated slots, the equipped slot and its effects follow Claude's leans below, D-0431; the AI does not pick the asked Types yet; the Material currencies are not built yet). Captives do not use it (D-0428).
 
 Every number on this page is a starting sketch that testing may change (D-0321); the mock that settled the shape is E-0103 (`forge-mock.html`). Slots, score and the merc card: [mercs.md](mercs.md). Tickets, Unknowns and the Market: [quests.md](quests.md). Building slots: [base.md](base.md). Gold sinks and hoarding: BT-005, BT-006, BT-010 in [balancer-todo.md](../balancer-todo.md).
 

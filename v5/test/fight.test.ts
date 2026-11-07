@@ -681,7 +681,7 @@ describe('Power and the estimate', () => {
     const s = newGame({ seed: 6 }), q = s.quest.board[2]!, fighter = s.roster.mercs.find(m => m.battle.length)!;
     const e = estimateQuest(s, q, [fighter.id]);
     expect(e.fights.length).toBe(q.nodes.filter(n => n.kind === 'fight').length);
-    expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.map(f => f.win)));
+    expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.filter(f => (f.sims?.of ?? 0) > 0).map(f => f.win))); // a fight no run reached shows 0, not a bound
   });
 
   it('runs cheaply: 1,000 three-merc fights well under a few seconds', () => {

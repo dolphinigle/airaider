@@ -137,6 +137,10 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <p>{m.thrall ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
             <RelicSlot s={s} cs={cs} send={send} slot={{ kind: m.thrall ? 'cell' : 'room', index: ri }} />
           </> : <p className="note">No room.</p>}
+          {!m.thrall && <>
+            <h3>Equipped relic</h3>
+            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} />
+          </>}
 
           {dm && (
             <div className="row end">

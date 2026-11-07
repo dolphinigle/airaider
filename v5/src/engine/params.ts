@@ -231,7 +231,6 @@ export const P = {
                              // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
-    relicMatch: 1,           // mercs.md Open details: a Type want's match adds +1 score (D-0427: no subtypes)
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
     abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked (D-0331: three weak ones per weak slot)
     abilities: 2,            // D-0331: every merc has exactly two abilities; weak abilities fill what its battle skills leave
@@ -273,14 +272,32 @@ export const P = {
     bonusLean: 0.6,          // E-0103 mock
     traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
     // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
-    // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" waits on the equipped
-    // slot (next stage); until then it counts as Sturdy's half point (Claude's reading)
+    // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
+    // equipped slot (D-0431 leaves it open: a fight-side change); it still counts as Sturdy's half point (Claude's reading)
     traits: {
       Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 1 },
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
     } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; sell?: number }>,
     // forge.md rule 7, balance.md's forge cost kept: 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
     cost: { base: 30, perLevel: 0.15, perStar: 1.3, aimed: 1.5 },
+  },
+
+  // ------------------------------------------------------------ Type-gated relic slots and the equipped relic (D-0427, forge.md rule 10; readings D-0431)
+  slots: {
+    askTwo: 0.35,            // D-0431 sketch: a slot asks "A or B" this often, else one Type (dealt from s.rng when the building is built or the merc is made)
+    // D-0431 (Claude's reading): the Types each kind of slot is dealt from. Rooms take what furnishes a room, cells what holds a
+    // thrall (D-0299: "Cell relics (Restraint Type)"), the equipped slot what a merc carries; a building any but Restraint
+    askTypes: {
+      building: ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Equipment', 'Provision'],
+      room: ['Furniture', 'Decor', 'Literature', 'Baubles', 'Provision'],
+      cell: ['Restraint', 'Furniture', 'Decor'],
+      equip: ['Equipment', 'Tool', 'Baubles', 'Literature'],
+    } as Record<'building' | 'room' | 'cell' | 'equip', readonly string[]>,
+    // forge.md Open (Claude's lean, D-0431): an equipped relic's Skill quality raises that skill's working level (a skill the merc
+    // holds; Combat: every non-magic battle skill, Magic: the five Magic skills) by this a star, capped; an Attribute quality raises
+    // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star)
+    skillPerStar: 0.4, skillCap: 2,
+    attrPerStar: 1, attrCap: 3,
   },
 
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")

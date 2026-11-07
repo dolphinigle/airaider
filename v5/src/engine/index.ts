@@ -7,10 +7,10 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
-import { clampXp, migrateForge, needsForgeMigration, needsRename, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
+import { clampXp, migrateForge, migrateSlots, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
-import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
+import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
+import { applyRosterCommand, dealAsk, newRoster, rollWeak, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { applyContractsCommand, contractsChoices, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
@@ -19,10 +19,10 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
-export { migrationNotes, needsForgeMigration, needsRename, needsThrallRename } from './migrate';
+export { migrationNotes, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, levelWhy, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   bestForger, firstDraft, forgeGold, forgeLines, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
@@ -34,6 +34,7 @@ export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, librar
 export {
   SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
+  askText, fitsSlot, slotAsk, slotUnit, unfitText,
 } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
@@ -67,6 +68,8 @@ export function newGame(opts: NewGameOpts): GameState {
   };
   s.roster.mercs = starters(s);
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
+  // D-0427, D-0431: the starting buildings' relic slots ask a Type dealt from s.rng (newBase has no rng; a built one is dealt as it is built)
+  for (const b of Object.values(s.base.buildings)) if (!isHousing(b.name)) b.relicAsk = dealAsk(s.rng, 'building');
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
@@ -85,6 +88,8 @@ export function upgradeSave(input: GameState): GameState {
   if (needsThrallRename(input)) input = renameThralls(input);
   // D-0427: Gear removed (kits discarded), old materials made Materials, relic subtypes and relic Unknowns retired
   if (needsForgeMigration(input)) input = migrateForge(input);
+  // D-0427 (D-0431): relic slots ask a Type again; a placed relic keeps its place (the slot is dealt to take it); every merc gets an equipped slot
+  if (needsSlotMigration(input)) { input = migrateSlots(input); syncWorn(input); }
   // D-0390: a bar that banked past one full bar is cut to one (the loaders back the save up and say so first: `migrationNotes`)
   if (xpExcess(input).length) input = clampXp(input);
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.thralls, ...x.roster.met];
@@ -144,7 +149,9 @@ export function step(input: GameState, cmd: Command): StepResult {
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
+  syncWorn(s); // D-0431: an equipped relic's effect follows Relic.slot (placed, taken out, sold, its merc gone)
   settle(s, ev);
+  syncWorn(s);
   pruneAi(s);
   return { state: s, events: ev };
 }

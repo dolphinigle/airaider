@@ -5,7 +5,7 @@ import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, makeBuilding, moraleLevelFor, needItems, nodeCost,
   prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
 } from '../src/engine/base';
-import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
+import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
 import { restockMarket, sellables } from '../src/engine/roster';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
@@ -20,6 +20,9 @@ function rich(seed = 1): GameState {
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
+  // D-0427: slots are Type-gated; these tests place relics of any Type, so every slot here takes every Type (the gate: test/slots.test.ts)
+  for (const b of Object.values(s.base.buildings)) if (b.relicAsk.length) b.relicAsk = [...RELIC_TYPES];
+  for (const m of s.roster.mercs) m.roomAsk = [...RELIC_TYPES];
   RICH.add(s);
   return s;
 }
@@ -493,13 +496,15 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
   });
-  it('B15, B16: one upgrade opens every building\'s slot (none on housing); rooms open with the room-relic node; any relic fits', () => {
+  it('B15, B16: one upgrade opens every building\'s slot (none on housing); rooms open with the room-relic node; a slot takes only its asked Type', () => {
     const s = rich();
+    s.base.buildings.Farm!.relicAsk = ['Restraint', 'Tool'];
     s.roster.relics.push(relic('r1', 2, { type: 'Restraint' }), relic('r2', 1));
     expect(refused(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } })).toBe(true);
     expect(refused(s, { t: 'research', building: 'Relic slots' })).toBe(true); // opens once a building is at tier 2
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
     run(s, { t: 'research', building: 'Relic slots' });
+    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Farm' } })).toBe(true); // a Decor: the Farm takes Restraint or Tool (D-0427)
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Inn' } });
     expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Dormitory' } })).toBe(true);
