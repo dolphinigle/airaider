@@ -1,7 +1,7 @@
 # Combat and foes
 The autobattle: a squad of 1 to 3 mercs fires two locked abilities each on cooldowns against a quest's foes, and wins by Power plus the right answers to the foes' battle mods.
 
-Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, gear, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
+Every number on this page is a starting sketch that testing may change (D-0321). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, relic slots, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
 
 ## Pending effective-level HP refinement (D-0389)
 
@@ -32,7 +32,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **A battle skill gives one ability,** rolled from that skill's pool: the engine deals three, the AI picks one; with the AI off, the engine's pick stands (D-0293, D-0294).
 - **A merc has 0, 1 or 2 battle skills, one ability each, locked for life** with their mods (D-0293, D-0298).
 - **Every merc has exactly 2 abilities:** each one its battle skills leave missing is a weak ability (D-0331; below).
-- **An ability's level is its battle skill's effective level** (trained + gear decimals) × the skill's attribute factor, and scales its damage directly (D-0293, D-0297, D-0304, D-0308, D-0332). Detail: [mercs.md](mercs.md).
+- **An ability's level is its battle skill's effective level** × the skill's attribute factor, and scales its damage directly (D-0293, D-0297, D-0308, D-0332). Detail: [mercs.md](mercs.md).
 - **One hit per use** on its target(s). The one exception is Random Hits: its %/s is split over several hits, each at its own random foe (D-0296, D-0306).
 - **Hit size = the ability's %/s × its cooldown,** in units of the merc's base damage (Open details), so 100%/s on a 5s cooldown is a 500% hit (D-0306).
 - **Abilities carry plain generic names** (Quick Strike, Attack All Foes); the AI renames them in game, and battle skills are skinned for the merc (D-0293, D-0296).
@@ -89,7 +89,7 @@ A merc with fewer than two battle-skill abilities fills each gap with a weak abi
 | Two-Foe Attack | 6s | 200% to each of the front two foes (1.5×) | 50%/s |
 | Weakening Strike | 4s | 140% hit + Weak on the target | 35 + 15 = 50%/s |
 
-- **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level (trained + gear decimals) × the skill's attribute factor, as for any ability (D-0332, replacing D-0331's "without the factor").
+- **Each is based on a non-battle skill and scales with it:** the first weak ability on the merc's highest-star non-battle skill, the second on the next (ties: higher trained level, then the skill list's order). Its level is that skill's effective level × the skill's attribute factor, as for any ability (D-0332, replacing D-0331's "without the factor").
 - **Picks and names:** the engine picks a different one of the five for each weak slot and deals that slot three: its pick and two the merc's other slot doesn't hold. The AI picks one and names it from the base skill (a miner's Quick Strike might read "Pick Jab"). If the other slot's reply took that move first, the move stays and the AI's name still lands, so every weak ability carries an AI name. With the AI off, the engine's pick and the generic name stand.
 - **Training:** a fight trains a weak ability's base skill at the fight's rate, as it does a battle skill; work and checks train it as before (D-0331).
 
@@ -204,8 +204,8 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## The ramp with quest level
 
 - **Foes grow by a hand-tuned table per quest level, not a formula** (D-0297). Sketch: about +20% HP and damage a level, matching a level of merc skill (D-0297, D-0321).
-- **Early rows** keep foes level with a bare merc of that level, so wrong types still win at levels 1–3. **Later rows** run ahead of skill level alone, so by level 18 the squad needs the right types, good gear and decent mods (D-0297).
-- **Skill level is the main Power lever;** gear, Morale (D-0297's "Comfort", renamed by D-0298) and room effects are the extras that close the late gap (D-0297).
+- **Early rows** keep foes level with a bare merc of that level, so wrong types still win at levels 1–3. **Later rows** run ahead of skill level alone, so by level 18 the squad needs the right types and decent mods (D-0297).
+- **Skill level is the main Power lever;** relics, Morale (D-0297's "Comfort", renamed by D-0298) and room effects are the extras that close the late gap (D-0297).
 - **The spread is narrow:** the best normal squad plays about 1 level up, a stupid-optimized one 2–3 (D-0297).
 
 ## HP, injuries, death, Retreat
@@ -267,7 +267,7 @@ None.
 8. Hit size equals %/s × cooldown × base damage, before mods, tokens and type multipliers (D-0306).
 9. Every ability in the ported data sits at 85–115%/s on D-0306's price table (D-0306); each of the five weak abilities sits at 50%/s, Physical, with no mods (D-0331).
 9a. A weak ability's damage scales with its base skill's effective level × that skill's attribute factor (D-0331, D-0332); fights give that skill no XP (D-0331).
-10. Damage scales with the ability's skill level, gear decimals included (D-0297, D-0304), × the skill's attribute factor (D-0332).
+10. Damage scales with the ability's skill level (D-0297) × the skill's attribute factor (D-0332).
 10a. Every battle skill has an attribute; STR still adds damage fight-wide on top of the factor (D-0332).
 11. A sure hit is never dodged and ignores Evasive's cut (D-0293, D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).

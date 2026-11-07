@@ -8,7 +8,7 @@ The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic
 |---|---|---|---|
 | Supply | Named stock made at home | The stock | Quoted gold: above the good's value, below the Market's buy price; finite demand |
 | Merc loan | One merc with the named BASE skill at the level | That merc's whole week | Fixed fee plus XP in the skill used |
-| Relic buyer | A relic of the named Type or subtype | The relic, permanently | Fixed price above floor |
+| Relic buyer | A relic of the named Type, optionally with a named quality or trait (D-0427) | The relic, permanently | Fixed price above floor |
 
 - Three offers a week, random eligible kinds; mostly unfillable is fine if one is fillable (D-0403). Orders and loans ask for **BASE skill level** (D-0389 section 4).
 - Harder offers raise the level or add a second meaningful condition. Terms and due dates never reset on acceptance, reassignment or reload; delivery is the player's confirmation.
@@ -23,6 +23,6 @@ The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic
 - **Pay scales with the Broker.** Last week's Broker output (WP) multiplies every payout: x (1 + 0.08 a WP above 1), at most x1.5. No Supply or Relic payout reaches the Market's price (x1.9 cap against the Market's x2), so buying at the Market to sell here never pays.
 - **Supply.** Named home goods (what the base makes, holds or builds with), a bundle worth 4 to 12 WP, paid 1.5 x the good's **tier-frame** value (the Market prices on the frame too). Delivered and paid on accept; listed only when the stock covers it.
 - **Merc loan.** A skill the dealt merc holds and a level up to its BASE level (one higher 35% of the time, so sometimes unfillable). Any merc whose **BASE** level in the skill is at the ask can go (not in the planned squad, not another loan, not a Patient). The merc is away the whole week: its home Job idles, a Training Ground program it is in pauses, it cannot join the quest. Fee = W(level) x 10 x 1.5 x pay; skill XP 20 in that skill, through the usual caps (Morale must support the level). Paid at End week; Cancel before then gives the merc back.
-- **Relic buyer.** A Type and a star or better (60% of the time a Type the player holds); any matching relic, placed or not, leaves for good for the fixed price (1.5 x the Market floor at the ask). The choice shows the relic's own Market floor and where it is placed.
+- **Relic buyer.** A Type, a star or better, and optionally a quality or trait, no subtype (D-0427); 60% of the time a Type the player holds; any matching relic, placed or not, leaves for good for the fixed price (1.5 x the Market floor at the ask). The choice shows the relic's own Market floor and where it is placed.
 - **Week plan** (slice B): one screen, every unit and what it does (on the quest, on loan, teaching, studying, working at <building>/<job>, resting, idle) and the warnings with a link to each fix (no Job, a need unserved or short, a paused lesson, a squad not full, no Broker, open offers, a Prestige dim). Pure read: `weekPlan(s)`. Text `weekplan`, ids `wf<n>`.
 - **Ids.** Screen `contracts`; `ca<n>` deliver a Supply, `cl<n>m<merc>` loan a merc, `cr<n>r<relic>` sell a relic, `cx<n>` cancel a loan, `cd<n>` decline (n = the offer's place on the board).

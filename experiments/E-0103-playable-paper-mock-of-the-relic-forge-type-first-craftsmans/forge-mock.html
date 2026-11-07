@@ -1,0 +1,290 @@
+<title>Relic Forge Mock</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: three columns on a wide screen (shelf, forge bench, where it fits); one column on a phone. Working tool, not a poster. */
+:root{
+  --bg:#eef1f4; --panel:#ffffff; --panel2:#e6eaef; --ink:#161b22; --mute:#5b6572; --line:#cdd4dc;
+  --accent:#17766a; --accent-ink:#ffffff; --star:#b7791f; --good:#177a3c; --bad:#b4332b; --chip:#dfe5ec; --trait:#6b3fa0;
+  --font:'Chivo',system-ui,sans-serif; --mono:'Chivo Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1318; --panel:#171d24; --panel2:#1f2730; --ink:#e7ecf1; --mute:#93a0ad; --line:#2d3743;
+  --accent:#4fc3b0; --accent-ink:#06201b; --star:#e6b04d; --good:#58c981; --bad:#ef7a70; --chip:#26303b; --trait:#b99be0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1318; --panel:#171d24; --panel2:#1f2730; --ink:#e7ecf1; --mute:#93a0ad; --line:#2d3743;
+  --accent:#4fc3b0; --accent-ink:#06201b; --star:#e6b04d; --good:#58c981; --bad:#ef7a70; --chip:#26303b; --trait:#b99be0; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px}
+*{box-sizing:border-box}
+h1{font-size:22px;font-weight:800;margin:0}
+h2{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 10px;font-weight:600}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.top .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.gold{font-family:var(--mono);font-weight:600;background:var(--panel);border:1px solid var(--line);padding:6px 10px;border-radius:6px}
+.note{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--mute);margin-bottom:14px;font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);gap:14px;align-items:start}
+@media (max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+.panel+.panel{margin-top:14px}
+button,select{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button{cursor:pointer}
+button:hover:not(:disabled){border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:800;padding:10px 14px;width:100%}
+select{max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mat{display:block;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:10px;margin-bottom:8px}
+.mat.sel{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.mat b{font-weight:800}
+.star{color:var(--star);font-family:var(--mono);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.chip{background:var(--chip);border-radius:4px;padding:2px 7px;font-size:12px;font-family:var(--mono)}
+.chip.g{outline:1px solid var(--accent)}
+.chip.hit{background:var(--accent);color:var(--accent-ink)}
+.chip.aff{background:transparent;border:1px dashed var(--mute);color:var(--mute)}
+.chip.tr{background:transparent;border:1px solid var(--trait);color:var(--trait)}
+.chip.ln{background:transparent;border:1px dashed var(--accent);color:var(--accent)}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:9px}
+.row label{color:var(--mute);font-size:13px}
+.row .ctl{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.prev{background:var(--panel2);border-radius:6px;padding:12px;margin:12px 0}
+.big{font-family:var(--mono);font-size:24px;font-weight:600}
+.small{font-size:12px;color:var(--mute)}
+.mono{font-family:var(--mono)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{padding:4px 6px;text-align:left;vertical-align:top}
+tr+tr td{border-top:1px solid var(--line)}
+.slot{padding:8px 0;border-top:1px solid var(--line)}
+.slot:first-of-type{border-top:0}
+.slot.no{opacity:.5}
+.sc{float:right;font-family:var(--mono);font-weight:600}
+.bar{display:flex;align-items:flex-end;gap:3px;height:70px;margin-top:8px}
+.bar div{flex:1;background:var(--accent);min-height:1px;border-radius:2px 2px 0 0}
+.bar div.base{background:var(--star)}
+.bar-l{display:flex;gap:3px}
+.bar-l span{flex:1;text-align:center;font-size:10px;font-family:var(--mono);color:var(--mute)}
+.relic{border:2px solid var(--accent);border-radius:8px;padding:12px;margin-bottom:10px;background:var(--panel2)}
+.lucky{color:var(--good);font-weight:800}.unlucky{color:var(--bad);font-weight:800}
+.cur{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.hist div{padding:3px 0;border-top:1px solid var(--line);font-size:12px}
+.who{background:var(--chip);border-radius:6px;padding:6px 10px;font-size:13px}
+</style>
+
+<div class="top">
+  <h1>Relic Forge Mock</h1>
+  <div class="r">
+    <span class="gold" id="gold"></span>
+    <button id="find">Find a Material</button>
+    <button id="reset">Reset</button>
+  </div>
+</div>
+<div class="note">Paper mock for D-0427 (version 2), all numbers are placeholders. Pick the Type first. Forging needs no merc: the engine reads the best relevant skill in your roster. A Material also leans toward certain Types and Skills: leaning ones are cheaper to pick, and an unaimed forge usually follows its leaning. Your picks always land and cost Craftsmanship, which then lands on a bell curve. The forge also rolls things you cannot aim: random traits (Sturdy and the like) and, sometimes, a bonus second Skill quality. The Material currencies (Reforge, Lift) are where the gambling lives.</div>
+
+<div class="grid">
+  <div>
+    <div class="panel"><h2>Materials shelf</h2><div id="shelf"></div></div>
+    <div class="panel"><h2>Material currencies (very rare)</h2><div id="curs"></div></div>
+    <div class="panel"><h2>Roster (skills that matter here)</h2><div id="roster" class="small"></div></div>
+  </div>
+  <div>
+    <div class="panel" id="bench"></div>
+  </div>
+  <div>
+    <div class="panel"><h2 id="fithead">Where it fits</h2><div id="fits"></div></div>
+    <div class="panel"><h2>Forged relics</h2><div id="relics"></div></div>
+  </div>
+</div>
+
+<script>
+const TYPES=['Furniture','Decor','Tool','Literature','Baubles','Restraint','Equipment','Provision'];
+const NOUN={Furniture:['Chair','Table','Bed','Lamp'],Decor:['Tapestry','Statue','Vase'],Tool:['Pick','Hammer','Awl','Scythe'],Literature:['Codex','Scroll','Map'],Baubles:['Charm','Brooch','Curio'],Restraint:['Chains','Cage','Collar'],Equipment:['Cuirass','Blade','Cloak','Shield'],Provision:['Feast','Elixir','Salve','Stew']};
+const TYPE_SKILLS={Equipment:['Smithing','Tailoring'],Tool:['Smithing'],Restraint:['Smithing'],Decor:['Artistry','Tailoring'],Furniture:['Crafting'],Baubles:['Crafting','Artistry'],Literature:['Lore'],Provision:['Cooking','Alchemy','Doctoring']};
+const ROSTER=[{n:'Dax',sk:{Crafting:9,Smithing:2}},{n:'Brann',sk:{Smithing:8,Mining:5}},{n:'Mira',sk:{Artistry:7,Tailoring:5}},{n:'Tov',sk:{Cooking:6,Alchemy:4}},{n:'Sel',sk:{Lore:6,Doctoring:3}},{n:'Kit',sk:{Smithing:3,Tailoring:2,Cooking:1}},{n:'Kai',sk:{Athletics:6,Combat:5,Crafting:2}},{n:'Vera',sk:{Artistry:4,Magic:6,Lore:3}}];
+const SKILLS=['Smithing','Tailoring','Crafting','Artistry','Lore','Cooking','Alchemy','Doctoring','Mining','Nature','Farming','Intimidation','Negotiation','Leadership','Athletics','Combat','Magic'];
+const STYLES={Tribal:'wolfkin',Elven:'elf',Arabesque:'catfolk',Ancient:'dragonkin',Martial:'orc',Rustic:'north human',Medieval:'west human',Japanese:'east human',Tropical:'south human',Classical:'',Gothic:''};
+const VALS={Element:['Fire','Ice','Thunder','Holy','Dark','Physical'],Style:Object.keys(STYLES),Attribute:['STR','DEX','INT','CHA','CON']};
+const TRAITS=[
+ {n:'Sturdy',w:30,fx:'+0.5 slot score',slot:.5},
+ {n:'Gleaming',w:25,fx:'+1 Prestige when placed'},
+ {n:'Blessed',w:20,fx:'+1 Morale in a room slot'},
+ {n:'Heirloom',w:15,fx:'sells for x1.5',sell:1.5},
+ {n:'Warding',w:10,fx:'carrier is hurt a little less'},
+ {n:'Storied',w:6,fx:'+1 slot score (rare)',slot:1}
+];
+const BONUS_CHANCE=.25;
+const SLOTS=[
+ {n:'Infirmary',eff:'building mod',types:['Furniture','Provision'],wants:[['Skill','Doctoring'],['Element','Holy'],['Style','Classical']]},
+ {n:'Mess Hall',eff:'building mod',types:['Provision','Furniture'],wants:[['Skill','Cooking'],['Style','Rustic']]},
+ {n:'Farm',eff:'building mod',types:['Tool'],wants:[['Skill','Farming'],['Attribute','CON']]},
+ {n:'Smithy',eff:'building mod',types:['Tool','Equipment'],wants:[['Skill','Smithing'],['Element','Fire']]},
+ {n:'Library',eff:'building mod',types:['Literature'],wants:[['Skill','Lore'],['Style','Ancient']]},
+ {n:"Kai's room (wolfkin)",eff:"Kai's Morale",types:['Furniture','Decor'],wants:[['Style','Tribal'],['Skill','Athletics']]},
+ {n:"Kai's equipped relic",eff:'applies to Kai',types:['Equipment','Baubles'],wants:[['Skill','Combat'],['Attribute','STR']]},
+ {n:"Vera's room (elf)",eff:"Vera's Morale",types:['Decor','Baubles'],wants:[['Style','Elven'],['Skill','Artistry']]}
+];
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuf=a=>a.slice().sort(()=>Math.random()-.5);
+function gauss(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+const half=x=>Math.round(x*2)/2;
+const st=n=>{n=half(n);return (Number.isInteger(n)?n:n.toFixed(1))+'★'};
+const q$=q=>`<span class="chip g">${q.g}: ${q.v}${q.g==='Style'&&STYLES[q.v]?' ('+STYLES[q.v]+')':''} <span class="star">${st(q.s)}</span></span>`;
+const t$=t=>`<span class="chip tr" title="${t.fx}">${t.n}: ${t.fx}</span>`;
+
+function genFound(base){return shuf(['Element','Style','Attribute']).slice(0,R(1,2)).map(g=>({g,v:pick(VALS[g]),s:Math.max(1,Math.min(5,Math.round(base)+R(-2,0)))}))}
+const MNOUN=['ironbark slab','bone lot','silk bolt','clay crate','glass shards','salvage hoard','reed bundle','ore chunk'];
+let uid=1;
+function genMat(){
+  const base=pick([1,2,2,3,3,3,4,4,5]);
+  const found=genFound(base);
+  const lead=found.find(q=>q.g!=='Attribute')||found[0];
+  return {id:uid++,base,found,aff:shuf(TYPES).slice(0,R(1,3)),leans:shuf(SKILLS).slice(0,R(1,2)),name:lead.v+' '+pick(MNOUN)};
+}
+function rollTraits(){
+  const r=Math.random(); const n=r<.4?0:r<.85?1:2; const out=[]; const pool=TRAITS.slice();
+  for(let i=0;i<n&&pool.length;i++){
+    const tot=pool.reduce((a,t)=>a+t.w,0); let x=Math.random()*tot, k=0;
+    while(x>pool[k].w){x-=pool[k].w;k++}
+    out.push(pool.splice(k,1)[0]);
+  }
+  return out;
+}
+let S;
+function reset(){
+  uid=1;
+  S={gold:300,mats:[
+    {id:uid++,base:4,found:[{g:'Style',v:'Tribal',s:4},{g:'Attribute',v:'STR',s:2}],aff:['Tool','Equipment'],leans:['Smithing','Combat'],name:'Tribal ironbark slab'},
+    {id:uid++,base:3,found:[{g:'Element',v:'Ice',s:3},{g:'Style',v:'Elven',s:2}],aff:['Furniture','Baubles','Provision'],leans:['Doctoring','Cooking'],name:'Ice-reed bundle'},
+    {id:uid++,base:5,found:[{g:'Element',v:'Holy',s:4}],aff:['Literature','Decor'],leans:['Lore','Doctoring'],name:"Holy saint's relic"}],
+    sel:0,type:'Tool',p1:'(random)',s1:1,second:false,cur:{reforge:2,lift:2},relics:[],last:null,hist:[],sim:null};
+}
+reset();
+
+function bestFor(type){
+  const c=[];
+  ROSTER.forEach(m=>TYPE_SKILLS[type].forEach(s=>{if(m.sk[s])c.push({n:m.n,s,l:m.sk[s]})}));
+  c.sort((a,b)=>b.l-a.l);
+  return S.second?(c[1]||c[0]||{n:'nobody',s:TYPE_SKILLS[type][0],l:0}):(c[0]||{n:'nobody',s:TYPE_SKILLS[type][0],l:0});
+}
+function calc(){
+  const m=S.mats[S.sel]; if(!m) return null;
+  const best=bestFor(S.type);
+  const cap=Math.min(5,Math.floor(m.base));
+  const aimed=S.p1!=='(random)';
+  const star=aimed?Math.min(S.s1,cap):1;
+  const typeCost=m.aff.includes(S.type)?0:.5;
+  const lines=[];
+  if(typeCost) lines.push([S.type+' is off-affinity',.5]);
+  if(aimed){const ln=m.leans.includes(S.p1);const c1=(ln?0:.5)+.5*(star-1); if(c1>0) lines.push(['Skill quality '+S.p1+' '+st(star)+(ln?' (leans, cheaper)':''),c1]);}
+  const thr=Math.min(9,Math.round(2*m.base-1)), short=Math.max(0,thr-best.l);
+  const mult=1+.1*short;
+  const raw=lines.reduce((a,l)=>a+l[1],0);
+  const cost=raw*mult;
+  const exp=Math.max(.5,m.base-cost);
+  const sd=.35+(aimed?.1:0)+.04*short;
+  const gold=Math.round(10*m.base*(aimed?1.5:1));
+  return {m,best,cap,aimed,star,lines,raw,thr,short,mult,cost,exp,sd,gold};
+}
+function draw(c){return Math.max(.5,Math.min(5,half(c.exp+c.sd*gauss())))}
+
+function previewQuals(c){
+  const q=c.m.found.map(x=>({...x}));
+  if(c.aimed) q.push({g:'Skill',v:S.p1,s:c.star});
+  return q;
+}
+function fits(type,quals,craft,traitBonus){
+  return SLOTS.map(s=>{
+    const ok=s.types.includes(type);
+    let score=craft+(traitBonus||0); const hits=[];
+    s.wants.forEach(w=>{const q=quals.find(x=>x.g===w[0]&&x.v===w[1]); if(q){score+=q.s;hits.push(w[0]+':'+w[1])}});
+    return {s,ok,score,hits};
+  }).sort((a,b)=>(b.ok-a.ok)||(b.score-a.score));
+}
+function fitHtml(list){
+  return list.map(f=>`<div class="slot ${f.ok?'':'no'}">
+    <span class="sc">${f.ok?f.score.toFixed(1):'wrong Type'}</span><b>${f.s.n}</b> <span class="small">${f.s.eff} · wants ${f.s.types.join(' or ')}</span>
+    <div class="chips">${f.s.wants.map(w=>{const k=w[0]+':'+w[1];return `<span class="chip ${f.hits.includes(k)?'hit':''}">${k}</span>`}).join('')}</div></div>`).join('');
+}
+
+function doForge(){
+  const c=calc(); if(!c||S.gold<c.gold) return;
+  const craft=draw(c);
+  const q=c.m.found.map(x=>({...x}));
+  const first=c.aimed?S.p1:(Math.random()<.7?pick(c.m.leans):pick(SKILLS));
+  q.push({g:'Skill',v:first,s:c.star});
+  let bonus=false;
+  if(Math.random()<BONUS_CHANCE){const lp=c.m.leans.filter(s=>s!==first);const o=(lp.length&&Math.random()<.6)?pick(lp):pick(SKILLS.filter(s=>s!==first));q.push({g:'Skill',v:o,s:1});bonus=true}
+  const traits=rollTraits();
+  const lead=q.find(x=>x.g==='Style')||q.find(x=>x.g==='Element')||q[0];
+  const r={name:lead.v+' '+pick(NOUN[S.type]),type:S.type,craft,exp:c.exp,quals:q,traits,bonus,base:c.m.base,forger:c.best.n+' ('+c.best.s+' '+c.best.l+')'};
+  S.gold-=c.gold; S.relics.unshift(r); S.last=r;
+  S.hist.unshift({exp:c.exp,got:craft});
+  S.mats.splice(S.sel,1); S.sel=Math.max(0,Math.min(S.sel,S.mats.length-1)); S.sim=null;
+  render();
+}
+function simulate(){const c=calc(); if(!c)return; const bins=Array(10).fill(0); for(let i=0;i<400;i++){bins[Math.round(draw(c)*2)-1]++} S.sim={bins,base:c.m.base,exp:c.exp}; render();}
+
+function sellValue(r){const mult=r.traits.reduce((a,t)=>a*(t.sell||1),1);return Math.round(8*Math.pow(r.craft,1.6)*mult)}
+function traitBonus(r){return r.traits.reduce((a,t)=>a+(t.slot||0),0)}
+function relicCard(r){
+  const d=r.craft-r.exp; const tag=d>=.5?'<span class="lucky">lucky</span>':d<=-.5?'<span class="unlucky">unlucky</span>':'<span class="small">about as expected</span>';
+  return `<div class="relic"><b>${r.name}</b> <span class="small">· ${r.type}</span><br>
+  Craftsmanship <span class="star big">${st(r.craft)}</span> <span class="small">(shown ${r.exp.toFixed(1)}, Material ${r.base}★)</span> ${tag}
+  <div class="chips">${r.quals.map(q$).join('')}</div>
+  <div class="chips">${r.traits.length?r.traits.map(t$).join(''):'<span class="small">No traits rolled.</span>'}</div>
+  <div class="small" style="margin-top:6px">${r.bonus?'<span class="lucky">Bonus second Skill quality!</span> ':''}Skill used: ${r.forger}. Sells for about ${sellValue(r)} g, or fill a Type-matched slot.</div></div>`;
+}
+
+function render(){
+  document.getElementById('gold').textContent='Gold '+S.gold;
+  document.getElementById('shelf').innerHTML=S.mats.length?S.mats.map((m,i)=>`<button class="mat ${i===S.sel?'sel':''}" data-i="${i}"><b>${m.name}</b> <span class="star">${st(m.base)}</span>
+    <div class="chips">${m.found.map(q$).join('')}</div>
+    <div class="chips">${m.aff.map(t=>`<span class="chip aff">Type: ${t}</span>`).join('')}${m.leans.map(s=>`<span class="chip ln">leans ${s}</span>`).join('')}</div></button>`).join(''):'<p class="small">The shelf is empty. Press Find a Material (stands in for a rare quest drop).</p>';
+  document.querySelectorAll('.mat').forEach(b=>b.onclick=()=>{S.sel=+b.dataset.i;S.sim=null;render()});
+  const m=S.mats[S.sel];
+  document.getElementById('curs').innerHTML=`<div class="small">Act on the selected Material before forging. Reforge redraws its found qualities with no keep-old. Lift has a 40% chance to raise its base star by half a star.</div>
+   <div class="cur"><button id="reforge" ${m&&S.cur.reforge?'':'disabled'}>Reforge (${S.cur.reforge})</button><button id="lift" ${m&&S.cur.lift&&m.base<5?'':'disabled'}>Lift (${S.cur.lift})</button></div>`;
+  const rb=document.getElementById('reforge'), lb=document.getElementById('lift');
+  if(rb) rb.onclick=()=>{const mm=S.mats[S.sel]; mm.found=genFound(mm.base); S.cur.reforge--; S.sim=null; render()};
+  if(lb) lb.onclick=()=>{const mm=S.mats[S.sel]; S.cur.lift--; if(Math.random()<.4) mm.base=Math.min(5,mm.base+.5); S.sim=null; render()};
+  document.getElementById('roster').innerHTML=ROSTER.map(r=>`<div><b>${r.n}</b>: ${Object.entries(r.sk).map(([k,v])=>k+' '+v).join(', ')}</div>`).join('');
+
+  const c=calc(); const bench=document.getElementById('bench');
+  if(!c){bench.innerHTML='<h2>Forge</h2><p class="small">Select a Material.</p>';}
+  else{
+    const skillOpts=['(random)',...SKILLS].map(s=>`<option value="${s}" ${s===S.p1?'selected':''}>${s==='(random)'?'(random, usually its leaning)':s+(c.m.leans.includes(s)?' (leans, cheaper)':'')}</option>`).join('');
+    const starOpts=Array.from({length:c.cap},(_,i)=>`<option value="${i+1}" ${i+1===c.star?'selected':''}>${i+1}★</option>`).join('');
+    const sims=S.sim?(()=>{const mx=Math.max(...S.sim.bins);const ge=S.sim.bins.slice(Math.ceil(S.sim.base*2)-1).reduce((a,b)=>a+b,0)/4;return `<div class="small" style="margin-top:10px">400 forges with these picks. The orange bar is the Material's own ${S.sim.base}★. ${ge.toFixed(0)}% reached it or more.</div><div class="bar">${S.sim.bins.map((b,i)=>`<div class="${(i+1)/2===Math.floor(S.sim.base*2)/2?'base':''}" style="height:${Math.max(1,Math.round(b/mx*100))}%" title="${(i+1)/2}★: ${b}"></div>`).join('')}</div><div class="bar-l">${S.sim.bins.map((_,i)=>`<span>${(i+1)/2}</span>`).join('')}</div>`})():'';
+    bench.innerHTML=`<h2>Forge (the last step) · ${c.m.name}</h2>
+     <div class="row"><label for="ty">1. Type</label><div class="ctl"><select id="ty">${TYPES.map(t=>`<option value="${t}" ${t===S.type?'selected':''}>${t}${c.m.aff.includes(t)?' (free, Material leans this way)':' (+½★ cost)'}</option>`).join('')}</select></div></div>
+     <div class="row"><label>Skill used</label><div class="ctl"><span class="who">Best in your roster: <b>${c.best.n}</b>, ${c.best.s} <b class="mono">${c.best.l}</b></span></div></div>
+     <div class="row"><label for="p1">2. Skill quality</label><div class="ctl"><select id="p1">${skillOpts}</select><select id="s1" ${c.aimed?'':'disabled'}>${starOpts}</select></div></div>
+     <div class="small">Threshold for a ${c.m.base}★ Material is ${c.thr}. ${c.best.n}'s ${c.best.s} is ${c.best.l}${c.short?`, so each cost is x${c.mult.toFixed(1)} and the spread is wider`:`: at or over it, so extra skill adds nothing`}. <label><input type="checkbox" id="second" ${S.second?'checked':''}> test: use the second-best</label></div>
+     <div class="prev"><div class="small">Expected Craftsmanship</div>
+       <div><span class="big star">${c.exp.toFixed(1)}★</span> <span class="small">typically ${Math.max(.5,c.exp-c.sd).toFixed(1)} to ${Math.min(5,c.exp+c.sd).toFixed(1)} (68% of results), from the Material's ${c.m.base}★</span></div>
+       <table style="margin-top:8px">${c.lines.length?c.lines.map(l=>`<tr><td>${l[0]}</td><td class="mono">-${l[1]}★</td></tr>`).join(''):'<tr><td class="small">No picks: no cost. The Skill quality will usually be one the Material leans toward, at 1★.</td><td></td></tr>'}
+       ${c.short&&c.lines.length?`<tr><td>Skill shortfall ${c.short} (x${c.mult.toFixed(1)})</td><td class="mono">-${(c.cost-c.raw).toFixed(1)}★</td></tr>`:''}</table>
+       <div style="margin-top:8px">Gold cost <b class="mono">${c.gold}</b></div>
+       <div class="small" style="margin-top:6px">Not aimable, rolled on commit: 0 to 2 random traits (${TRAITS.map(t=>t.n).join(', ')}), and a ${Math.round(BONUS_CHANCE*100)}% chance of a bonus second Skill quality at 1★.</div></div>
+     <button class="primary" id="go" ${S.gold>=c.gold?'':'disabled'}>Forge it${S.gold>=c.gold?'':' (not enough gold)'}</button>
+     <div style="margin-top:8px"><button id="sim">Simulate 400 forges with these picks</button></div>${sims}
+     ${S.last?`<h2 style="margin-top:16px">Last result</h2>${relicCard(S.last)}`:''}`;
+    const $=id=>document.getElementById(id);
+    $('ty').onchange=e=>{S.type=e.target.value;S.sim=null;render()};
+    $('p1').onchange=e=>{S.p1=e.target.value;S.sim=null;render()};
+    $('s1').onchange=e=>{S.s1=+e.target.value;S.sim=null;render()};
+    $('second').onchange=e=>{S.second=e.target.checked;S.sim=null;render()};
+    $('go').onclick=doForge; $('sim').onclick=simulate;
+  }
+  const fitsEl=document.getElementById('fits'), head=document.getElementById('fithead');
+  if(c){head.textContent='Where it would fit (expected)';fitsEl.innerHTML=`<div class="small" style="margin-bottom:6px">Score = Craftsmanship plus the stars of every wanted quality it holds, plus trait bonuses (not shown until forged). Lit chips are matches. Change the Type or Skill quality and watch the scores move.</div>`+fitHtml(fits(S.type,previewQuals(c),c.exp,0))}
+  else if(S.last){head.textContent='Where it fits';fitsEl.innerHTML=fitHtml(fits(S.last.type,S.last.quals,S.last.craft,traitBonus(S.last)))}
+  else {head.textContent='Where it fits';fitsEl.innerHTML='<p class="small">Select a Material.</p>'}
+  document.getElementById('relics').innerHTML=S.relics.length?S.relics.slice(0,6).map(r=>`<div class="relic" style="padding:8px"><b>${r.name}</b> <span class="small">${r.type}</span> <span class="star">${st(r.craft)}</span> <span class="small">(shown ${r.exp.toFixed(1)})</span>
+    <div class="chips">${r.quals.filter(q=>q.g==='Skill').map(q$).join('')}${r.traits.map(t=>`<span class="chip tr">${t.n}</span>`).join('')}</div></div>`).join('')+(S.hist.length>1?`<div class="hist"><div class="small">Shown vs got: ${S.hist.slice(0,8).map(h=>h.exp.toFixed(1)+'→'+h.got).join(' · ')}</div></div>`:''):'<p class="small">None yet.</p>';
+}
+document.getElementById('find').onclick=()=>{S.mats.push(genMat());render()};
+document.getElementById('reset').onclick=()=>{reset();render()};
+render();
+</script>

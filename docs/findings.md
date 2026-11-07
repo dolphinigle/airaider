@@ -133,6 +133,7 @@ Rules:
 - **Without the blanket building Prestige the auto-player deadlocks unless a Scribe (Lore) is a starter, the Library outranks the need servers, and staffed Prestige buildings carry the load (13 x tier + 26 x W): three seeds sat at held 0 or held = in use for 60 to 100 weeks.** D-0422 (E-0101)
 - **Quest odds were trivial only in the opening (squad of 1: easy 96, medium 91, hard 88%); a foe factor by squad size (1.4 / 1.12 / 1) plus medium 1.0 / hard 0.95 gives easy 90-96, medium 61-79, hard 35-57 on the shown odds; the pay rises (4.5 / 7.5) keep gold under a 60% wall.** D-0423 (E-0101)
 - **A bench's Morale and level pace depended on two auto-player blind spots, not on gate or XP numbers: the Mess Hall stood with no Farm (a maker of its first item) and the Cook went on quests; fixing both lifted Morale at week 5 from -1.7 to 1.4 and the week-20 level from 2.8 to 4.3.** (E-0102)
+- **A forge where picks always land and cost Craftsmanship on a bell curve, with the gambling on the Material (rare currencies), unaimed random traits and Material Skill/Type leanings, reads as workable to the designer in a playable mock; per-pick odds were retired for it.** Mock, designer judgement, no numbers measured. (E-0103)
 
 ## Doesn't work
 
@@ -221,3 +222,4 @@ Rules:
 - **Weekly density: Darkest Dungeon shows about one event in 8 to 10 weeks and mostly good; airaider asks for conditions most weeks.** Untested whether weekly conditions stay fresh or become noise (needs playtest) (E-0099)
 - **The shown win chance of an unbroken streak (24 of 24 sims) read 98% and was read as 'every quest is 98%'; the text now says '24 of 24 sims won'.** Whether the displayed spread now reads right in play is the designer's playtest. D-0423 (E-0101)
 - **A Prestige building idle for want of a rare skill (Leadership, Lore) held by the top fighters can dead-end a run at Prestige held = in use (seed 1: 110,161 gold at week 120); the auto-player now keeps one holder home while Prestige is the wall, but a second holder (the Training Ground) is the real fix.** (E-0102)
+- **Do forge picks stay real choices once leanings discount them, and does hoarding for a stronger roster skill vanish under the threshold rule? Untested; needs the hoarding bench (BT-010).** (E-0103)

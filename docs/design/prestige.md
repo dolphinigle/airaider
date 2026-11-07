@@ -34,14 +34,15 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 | Building | Job (skill, max slots) | T2 toggle | T3 toggle | T4 toggle | Bonus grows with |
 |---|---|---|---|---|---|
 | Library | Scribe (Lore, 2; slot 2 at T3) | Lamplight (oil) | Copying (parchment) | Annals (ink) | Prestige spent |
-| Colosseum | Gladiator (Athletics, captives only, 3; slots at T2, T3) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average quality of the captives' gear |
+| Colosseum | Gladiator (Athletics, captives only, 3; slots at T2, T3) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the captives' cells |
 | Salon | Courtier (Roguery, 2; slot 2 at T3) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
-| Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average quality of the mercs' gear |
+| Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average Craftsmanship of the relics the mercs have equipped |
 | Museum | Curator (Lore, 1) | Draping (linen) | Preserving (spirits) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
 | Garden | Gardener (Nature, 1) | Running Water (water) | Fertilizing (fertilizer) | Rich Soil (strong fertilizer) | total value of goods produced |
 | Zoo | Keeper (Animal Handling, 1) | Grazing (vegetables) | Feeding (meat) | New Stock (beasts) | none in v5 |
 | Guild Hall | Steward (Leadership, 1) | Carpets (linen) | Guest Ale (beer) | Sweetmeats (sweets) | quests completed |
 
+- **The Armory and Colosseum read relics** (D-0427): the Armory the average Craftsmanship of the relics in the mercs' equipped slots, the Colosseum that of the relics in the captives' cells; an empty slot counts 0, as at the Museum. Claude's reading.
 - **The unique bonus is noticeable and soft-capped, about 20% of the building's maximum, never its biggest source** (D-0300). Sketch (Claude's draft in D-0300): bonus = 20% × building max × x / (x + k), with k the stat's value around week 120.
 - **The Museum displays the company's history** (D-0300).
 - **The player picks which Prestige building to research first,** by playstyle (D-0300).

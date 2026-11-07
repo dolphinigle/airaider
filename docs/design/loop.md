@@ -33,8 +33,8 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
 - **Level-up clicks** for mercs whose XP is full and Morale allows (D-0298).
-- **Reveal Unknowns** (meet, identify, forge), several at once, instant in game time (D-0304, D-0320).
-- **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, unforged materials, and captive, relic and material Unknowns (at their floor value) (D-0301, D-0304, D-0320). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
+- **Reveal Unknowns** (meet, identify), several at once, instant in game time; **forge** an identified Material into a relic for gold ([forge.md](forge.md), D-0304, D-0320, D-0427).
+- **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
 
 ### How the week resolves
@@ -88,7 +88,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 
 - **The spine:** level ← Morale (weekly upkeep) ← buildings and goods ← production chains ← level (D-0301). Workers' skills, capped by level, set production; production feeds the need baskets; the baskets set Morale; Morale gates the next level (D-0291, D-0302).
 - **Quests are the oomph on top:** they pay more than home work, and harder quests pay more (D-0305, D-0321). Gold is paid at full value; goods come discounted, so a quest gives more goods than the same work at home (D-0305).
-- **Gold comes from quests and from selling relics, captives, unforged materials, and captive, relic and material Unknowns** (D-0301, D-0304). Goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304).
+- **Gold comes from quests and from selling relics, captives, unforged Materials, and captive and material Unknowns** (D-0301, D-0304, D-0427). Goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304).
 - **Gold goes to** building and upgrading, wages, forging, and the Market (recruits and other Unknowns, goods) (D-0301, D-0304, D-0305).
 - **Prestige** is a level the base holds, from Prestige buildings, their upgrades, workers and relics (D-0292, D-0300). Research and every building upgrade hold it as a spent amount; Disable frees it; falling below what is spent dims the newest purchase first (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **The loop of loops:** Prestige unlocks more things → more things raise Morale → higher levels take harder quests → harder quests bring richer rewards and relics that raise Prestige further (D-0292).
@@ -145,7 +145,7 @@ None.
 14. No merc leaves over unpaid wages or an unmet need other than Food; mercs are lost to a 4th injury, by dismissal, or by leaving after several unserved Food weeks in a row (D-0426, not yet built; D-0291, D-0298, D-0305).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
-17. Relics, captives, unforged materials, and captive, relic and material Unknowns can always be sold, including below 0 gold; goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320).
+17. Relics, captives, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
 19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with two battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).
 20. A new game starts with only Dormitory, Work Yard and War Room built; Library unlocked but unbuilt, Farm and Inn unresearched (D-0352); and no needs unlocked. Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).

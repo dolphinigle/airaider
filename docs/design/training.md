@@ -12,7 +12,7 @@ Normal base recovery uses final supported maxHP; support changes do not create r
 
 ## BASE skill progression
 
-BASE skill level is permanent XP-earned level **before modifiers**. Skill training targets, talent caps and skill requirements read BASE level; gear/attributes cannot qualify an undertrained person. Skills have own XP/talent and no overall-unit-level ceiling. Stars steeply soft-cap further learning; support constrains merc/thrall usable base skills, while learned progress is retained if support falls. Prisoner skills have no Terror ceiling.
+BASE skill level is permanent XP-earned level **before modifiers**. Skill training targets, talent caps and skill requirements read BASE level; attributes cannot qualify an undertrained person. Skills have own XP/talent and no overall-unit-level ceiling. Stars steeply soft-cap further learning; support constrains merc/thrall usable base skills, while learned progress is retained if support falls. Prisoner skills have no Terror ceiling.
 
 Character EXP stopping does not block otherwise legal skill learning. Working students can earn character EXP up to their unit ceiling and relevant skill EXP; prisoners earn skill EXP only. Apply normal output modifiers afterward; do not confuse modified working skill with base qualifications.
 

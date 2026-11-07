@@ -37,7 +37,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Gatherer | Mine | Miner (Mining, unlimited) | coal |
 | Workshop | Workshop | Carpenter (Crafting, unlimited) | woodenware |
 | Workshop | Tailor | Tailor (Tailoring, unlimited) | linen |
-| Workshop | Smithy | Smith (Smithing, unlimited) | forging (no good until its metal upgrades) |
+| Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades |
 | Workshop | Alchemy Lab | Alchemist (Alchemy, unlimited) | oil |
 | Workshop | Kitchen | Cook (Cooking, unlimited) | gruel |
 | Workshop | Icehouse | Frostbinder (Frost magic, unlimited) | frost essence |
@@ -94,23 +94,22 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ### Relic slots
 
-- **Exactly one relic slot per building,** Prestige included; housing has its slots in its rooms instead: one per Dormitory room, one per captive cell. Any relic fits; Type, subtype and Style are wants that raise its bonus (D-0300, D-0303).
+- **Exactly one relic slot per building,** Prestige included; housing has its slots instead: a merc has a room relic slot (Morale) and one equipped relic slot, and each captive cell has one (D-0427). How the equipped slot opens is open ([forge.md](forge.md)). Each slot is gated to a Type; Style and qualities are wants that raise its bonus (D-0300, D-0303, D-0427).
 - **One upgrade, bought at tier 2, opens the slot in every building;** the room-relic and cell-relic upgrades open the room and cell slots (D-0300).
 - **Relics are trinkets:** a small building mod, never what makes a building run. Placed by hand (D-0300, D-0302). Relic rules: [mercs.md](mercs.md).
 
 ### Special effects (the essentials only in v5)
 
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
-- **Smithy:** forging turns a material ticket into gear from the start, with no worker (D-0300). Detail: [quests.md](quests.md).
 - **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Detail: [mercs.md](mercs.md).
 - **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground / Pit:** only the Trainee Job gains XP; the Trainer's output sets how much (D-0300). In the shipped game captive Pit training grants character XP, not a selected work skill; D-0389 accepts chosen-skill training for preparation orders. Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 
 ## Goods
 
-- **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (relics and gear) (D-0301).
+- **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (Materials and relics) (D-0301, D-0427).
 - **71 goods,** each with a tier in `GOOD_TIER`: 6 at T1, 23 at T2, 24 at T3, 18 at T4. A good's tier is the lowest tier at which a need, dread or toggle uses it, directly or through what it makes. Tiers are a balance frame: the player never sees a tier gate on a good. No recipe takes a later-tier input (D-0300, D-0301).
-- **Workshops make goods only;** gear and relics come from drops and forging (D-0301).
+- **Workshops make goods only;** Materials come from drops and become relics at the forge ([forge.md](forge.md), D-0301, D-0427).
 - **A good can have several recipes** (a meal is any three of vegetables, meat, fish and fruit), and several buildings can make it (meat from the Pasture and the Hunter's Lodge) (D-0300).
 - **Goods never sell for gold.** The Market sells them at a markup; quests drop them (D-0301, D-0305).
 - **No storage cap and no spoilage** (D-0301).
@@ -122,7 +121,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **The work point (WP)** is a week of work by a skill-1 worker; it is the one value unit, pegged to gold at a rate found by testing (D-0302, D-0321).
 - **Worker output W = 1 + 0.35 × (skill level − 1)** (sketch): 1 at skill 1, about 7.7 at 20 (D-0302). The skill is the Job's, after the Morale cap (D-0298), at the level its attribute makes it: effective level × (1 + 5% × (attribute − 10)) (D-0346, D-0325; [mercs.md](mercs.md)). A Cook at Cooking 5 with CON 12 works at 5.5. W never drops below 1. A magic workshop's battle skill reads its own attribute the same way (D-0332).
 - **Output = Σ over workers [W × (1 + worker mods)] × (1 + building mods)** (D-0302, D-0303).
-  - **Worker mods add up:** traits (Diligent +10%), a wanted theme trait (D-0302, D-0298). Gear mods and the attribute act on the skill level inside W instead (D-0304, D-0325).
+  - **Worker mods add up:** traits (Diligent +10%), a wanted theme trait (D-0302, D-0298). The attribute acts on the skill level inside W instead (D-0325).
   - **Building mods add up:** tier steps and effectiveness upgrades, active toggles, the relic. Up to about +75% at tier 4, so the multiplier runs about ×1.0 / 1.25 / 1.5 / 1.75 by tier (sketch) (D-0302). Built: +5% the tier-1 effectiveness upgrade, +15% a tier step, +8% a running toggle, the relic up to +15% ([balance.md](balance.md)).
   - **The two categories multiply** (D-0302).
 - **Effectiveness E = 1 + building mods.** A building without a Job outputs E alone; each card says what its output does (D-0300).
@@ -195,7 +194,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Building count:** the ledger holds 38 buildings (the table); D-0317's "all 39" image sheets means one sheet per ledger building, so 38 (Claude's reading).
 - **Tier steps:** Build is tier 1. The effectiveness-only upgrade of tiers 2, 3 and 4 is the building's core tier upgrade: buying it raises the tier, swaps the image and opens that tier's items. Tier 1's effectiveness upgrade is a plain upgrade. Housing has a tier step with no effectiveness, which opens that tier's room or cell upgrades. The magic workshops keep the default tier steps and slot upgrades, with no other card items (Claude's reading of D-0300, D-0303, D-0307, D-0317).
 - **The relic-slot upgrade:** one Research node priced as a tier-2 node; it opens the slot in every building, present and future (Claude's reading of D-0300).
-- **Relic bonus:** a building mod of about +1% per point of the slot's score (Craftsmanship stars plus wanted stars plus Type/subtype matches, [mercs.md](mercs.md)), capped near +15% (sketch; Claude's reading of D-0299 and D-0302's "small").
+- **Relic bonus:** a building mod of about +1% per point of the slot's score (Craftsmanship stars plus wanted stars plus trait bonuses, [mercs.md](mercs.md)), capped near +15% (sketch; Claude's reading of D-0299 and D-0302's "small").
 - **Wanted traits:** a worker with one of the Job's wanted traits gets +10% as a worker mod (Claude's reading of D-0303).
 - **Slots:** every Job starts with one slot when its building is built, including the Inn Recruiter (D-0349). A Job slot takes a merc or a captive unless the card says otherwise; each merc or captive holds one Job. Capped slots without a stated tier open at T1, then T2, T3, T4 in order (Claude's reading of D-0300).
 - **Starting buildings:** only Dormitory, Work Yard and War Room stand at T1; Farm and Inn must be researched, then built (D-0352). The Library is the encouraged next build ([loop.md](loop.md); D-0349).
@@ -229,7 +228,7 @@ None.
 2. Building costs goods and gold and no Prestige; every upgrade costs Prestige plus goods and gold (D-0307).
 3. Building and upgrading complete instantly (D-0291).
 4. A building can be built only after research has unlocked it (D-0301, D-0307).
-5. Building a production building gives its first Job slot and its one starting good (the Smithy: forging only); every other yield, recipe, toggle and special is a separate upgrade with a tier (D-0303).
+5. Building a production building gives its first Job slot and its one starting good (the Smithy: no good until its metal upgrade); every other yield, recipe, toggle and special is a separate upgrade with a tier (D-0303).
 6. Every further Job slot is bought; unlimited Jobs accept slot purchases without cap, each costlier; capped Jobs stop at their maximum (D-0300, D-0303).
 7. A building with a Job and no worker in it produces nothing (D-0300).
 8. The War Room, Dormitory, Captive Quarters and Captives' Yard work with no worker; the Library opens research once built, unstaffed (D-0300, D-0307).
@@ -239,10 +238,10 @@ None.
 12. Making a unit consumes its recipe's inputs; a good whose inputs are missing is not made (D-0300, D-0302).
 13. A raw gatherable's yield upgrade costs some of that good; workshop recipes and starting goods do not (D-0305, D-0308).
 14. A toggle consumes only goods of its tier or lower, exists only from tier 2, and does not run in a week the stock can't cover it (D-0300, D-0308).
-15. Every building outside housing has exactly one relic slot, opened for all buildings by one upgrade; every room and cell has one, opened by its housing upgrade (D-0300).
-16. Any relic fits any relic slot (D-0300).
+15. Every building outside housing has exactly one relic slot, opened for all buildings by one upgrade; every room has a room relic slot, every cell has one, opened by its housing upgrade, and every merc has one equipped relic slot (D-0300, D-0427).
+16. A relic fits a relic slot only if its Type is one the slot asks for (D-0427).
 17. A building theme changes only the Job's title, flavor, wanted traits and the relic Style wanted; skill, slot count and output are unchanged (D-0303, D-0308).
-18. The Smithy forges a material ticket into gear with no worker; the Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329).
+18. The Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329).
 19. Goods never sell for gold; the Market sells them at a markup (D-0301, D-0305).
 20. Stock has no cap and goods never spoil (D-0301).
 21. Mercs start with no needs; a need opens only through research of its core building (D-0300, D-0307).

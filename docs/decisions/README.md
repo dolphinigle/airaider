@@ -433,4 +433,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0424](D-0424-balance-a-fix-round-first-rung-32-with-a-gap-the-farm-for-th.md) | Balance A fix round: first rung 32 with a gap, the Farm for the Mess Hall, squads that leave the Cook home, Morale Lv 10 to 17, XP x1.5, quest threat 1 / 0.94 / 0.92 (BT-001, BT-002, BT-003, BT-007) | accepted | claude | 2026-11-07 |
 | [D-0425](D-0425-crafting-dropped-for-now-the-artisans-hall-work-is-removed-f.md) | Crafting dropped for now: the Artisans' Hall work is removed from v5; the spec is shelved | accepted | designer | 2026-11-07 |
 | [D-0426](D-0426-food-becomes-a-requirement-that-mercs-leave-over-a-calendar-.md) | Food becomes a requirement that mercs leave over, a calendar halts food, and relics, Materials, captive tickets and high-star tickets are rare and gated by unlock | accepted | designer | 2026-11-07 |
+| [D-0427](D-0427-finds-are-forged-into-relics-by-aiming-at-type-and-attribute.md) | Finds are forged into relics by aiming at a Type and one forged quality; slots are type-gated again; Gear is removed | accepted | designer | 2026-11-07 |
 <!-- index:end -->

@@ -108,6 +108,14 @@ Designer, verbatim: "the game should open up avenues for making gold and balance
 
 Run the bench with profiles: all-in quest, all-in requests, and spread (`--profile quest|requests|spread`). All three should pass the balance.md lines. The two avenues are the War Room (quests only; the Inn and the squad are general) and the Contracts Office. Spec nodes cost Prestige (held while on) plus mostly gold, with a small goods share; the Contracts Office is unlocked by Library research. Watch whether spec is too cheap in Prestige because Builds cost none. Check gold never piles up (E-0027, E-0044) and always has a next sink (BT-008). BT-004 (unreadable fights) is left alone for now. First numbers (E-0100, with a craft profile that is gone): quests carry 70 to 97% of the gold and the Contracts Office about 6 gold a week, so the avenues are far from balanced.
 
+### BT-010 — No hoarding: waiting for a stronger worker must not be the best play (forge and captive training)
+
+**Priority:** core constraint on the forge design · **Status:** design brainstorm, not built · **Reported:** 2026-11-07
+
+Designer, verbatim: "(for balancer: there must be a mechanic to prevent player hoarding, e.g., say if quality increase proportionally to smithing smith skill, then the optimal play is to hoard until smith is leveld 20 right? need to prevent thsi)"
+
+The class: any process whose result scales with a worker's skill rewards holding the input until the skill is high (RimWorld masterwork hoarding). Fix the class for the forge and for captive training, not the one example. Claude's starting proposal, for the balancer to tune: (1) the **Material's own stars set the ceiling** (trait tier and pin count); worker skill is only a **threshold** to attempt it (about 2 x star - 1, so a 4-star Material needs skill 7, not 20) plus a small, saturating odds bonus, so skill past the threshold buys almost nothing; (2) **time value**: a placed relic earns its slot effect, Prestige and Morale every week, so forging now beats forging later; (3) a **small holding cap** (a few Materials, raised by an upgrade); (4) captives already cost food, a cell and Terror to hold, which is their holding cost. **Acceptance test (E-0068 style):** bench a "hoard until best worker >= X" auto-player policy against "forge on arrival"; forge-on-arrival must score at least as high on Prestige and gold at weeks 30, 60 and 120.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
