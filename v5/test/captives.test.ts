@@ -246,6 +246,25 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     expect(step(t, { t: 'offer', offer: o.id, unit: b.id }).events[0]!.t).toBe('error');
   });
 
+  it('D-0436: standing Captive buyers hold an equal share of the board\'s places, so the other kinds keep their offers', () => {
+    const s = yard(11);
+    office(s);
+    pit(s);
+    for (let i = 0; i < 3; i++) pen(s, 1 + i);
+    const weeks = 3000, n = P.contracts.offers;
+    let captive = 0, other = 0;
+    for (let i = 0; i < weeks; i++) {
+      s.week = i + 2;
+      dealBoard(s, []); // nobody fills or declines: every buyer stands its whole life
+      expect(s.contracts.offers.length).toBe(n);
+      for (const o of s.contracts.offers) o.kind === 'captive' ? captive++ : other++;
+    }
+    const share = captive / (weeks * n), kinds = Object.keys(P.contracts.kindWeights).length;
+    expect(share).toBeGreaterThan(1 / kinds - 0.04);
+    expect(share).toBeLessThan(1 / kinds + 0.04);
+    expect(other / weeks).toBeGreaterThan(n * (1 - 1 / kinds) - 0.15); // about 2.25 Supply, Merc loan and Relic buyer offers a week
+  });
+
   it('D-0435: a Captive buyer stands for captiveWeeks weeks (the rest of the board goes); with a Trainer the ask is one the Pit teaches in time, and a captive trained to it fills it', () => {
     let s = yard(4);
     office(s);

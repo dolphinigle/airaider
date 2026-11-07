@@ -442,4 +442,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0433](D-0433-s3-build-readings-the-forge-screen-layout-the-relic-assignme.md) | S3 build readings: the forge screen layout, the relic assignment from the forge reveal and Stock, the auto-player's swaps and free aim, the bench's forge signals | accepted | claude | 2026-11-07 |
 | [D-0434](D-0434-captive-build-readings-s4-pens-in-the-captives-yard-gated-ca.md) | Captive build readings (S4): pens in the Captives' Yard, gated captive Unknowns, Pit lessons, price, Captive buyer, upgrade, migration | accepted | claude | 2026-11-07 |
 | [D-0435](D-0435-captive-buyer-stands-five-weeks-and-its-ask-is-held-to-what-.md) | Captive buyer stands five weeks and its ask is held to what the Training Pit teaches in time (S4 review fix) | accepted | claude | 2026-11-07 |
+| [D-0436](D-0436-captive-buyer-drawn-at-its-weight-over-its-lifetime-so-it-ke.md) | Captive buyer drawn at its weight over its lifetime so it keeps an equal share of the board (S4 review fix) | accepted | claude | 2026-11-07 |
 <!-- index:end -->

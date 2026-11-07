@@ -177,6 +177,13 @@ export const standingBuyers = (s: GameState, week: number): CaptiveOffer[] =>
   s.base.buildings[OFFICE] && pensOpen(s) ? (s.contracts?.offers ?? []).filter((o): o is CaptiveOffer => o.kind === 'captive' && o.status === 'open' && o.until >= week) : [];
 
 /**
+ * D-0436: a kind's draw weight for a free place. kindWeights are each kind's share of the board's places week by week (D-0405,
+ * requests.md: equal odds); a Captive buyer holds its place captiveWeeks weeks (D-0435), so it is drawn at its share / captiveWeeks
+ * and, with no buyer filled or declined, holds a quarter of the places, the other kinds as many as a one-week offer would.
+ */
+const placeWeight = (k: string): number => P.contracts.kindWeights[k]! / (k === 'captive' ? P.contracts.captiveWeeks : 1);
+
+/**
  * Week start (startNextWeek, after the events): the old board goes and the new one is dealt, a Broker's last week of work
  * deciding whether there is one. D-0435: an open Captive buyer stays until its last week (first on the board, taking one of its
  * places), whether or not the office deals this week. Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
@@ -188,7 +195,7 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   // D-0428: a Captive buyer only once the pens stand (before, the kinds and the draw are as they were)
   const factor = payFactor(s), kinds = Object.keys(P.contracts.kindWeights).filter(k => k !== 'captive' || pensOpen(s));
   for (let i = kept.length, n = boardSize(s); i < n; i++) {
-    const kind = weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
+    const kind = weighted(s.rng, kinds, placeWeight);
     s.contracts.offers.push(kind === 'supply' ? dealSupply(s, factor) : kind === 'loan' ? dealLoan(s, factor) : kind === 'captive' ? dealCaptive(s, factor) : dealRelic(s, factor));
   }
   ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board${kept.length ? ` (${kept.length} Captive buyer${kept.length === 1 ? '' : 's'} from earlier weeks)` : ''}.` });

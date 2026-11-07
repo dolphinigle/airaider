@@ -29,7 +29,7 @@ export const P = {
   // ------------------------------------------------------------ the Contracts Office board (D-0405, D-0409, design/requests.md; every number a placeholder for the balancer, BT-009)
   contracts: {
     offers: 3,               // D-0405: three offers a week (the card's "Fourth offer" / "Fifth offer" upgrades add one each)
-    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds, drawn at random (a Captive buyer only once the pens stand)
+    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds, drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
     payPerWp: 0.08,          // sketch: +8% pay per WP of Broker output above 1 (a Negotiation 8 Broker alone is about +25%)
     payCap: 1.5,             // sketch: the pay factor never passes this
