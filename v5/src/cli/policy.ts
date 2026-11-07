@@ -896,7 +896,10 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
       const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
-      const supply = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
+      // D-0446 (E-0112): a Food good is rationed from the stock on hand only: a keeper short of even part of its share is a short
+      // week (P.food.fedShare 1), and last week's making need not come again (a Farm or Kitchen on another good: seed 3 lost 7 mercs
+      // in weeks 64-70 with 46 vegetables in stock, every merc 3% short of fruit)
+      const supply = (s.stock[g] ?? 0) + (need === 'Food' && FOOD_GOODS.has(g) ? 0 : s.base.flows[g]?.made ?? 0);
       const keep = Math.floor(supply / draw + 1e-9);
       // all can have it, or nobody could (D-0426: an empty Food good comes off every basket while another Food good is in stock, so its
       // empty share does not leave everyone hungry: an item's share never moves while it stays ticked, base.md "Shortage")
