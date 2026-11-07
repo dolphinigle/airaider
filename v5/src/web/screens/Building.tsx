@@ -172,7 +172,6 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
             <div className="box">
               <h3>Relic slot</h3>
               <RelicSlot s={s} cs={cs} send={send} slot={{ kind: 'building', building: name }} />
-              {!cs.some(c => c.cmd.t === 'placeRelic' || c.cmd.t === 'unplaceRelic') && !s.base.relicSlots && <p className="note">Closed: research Relic slots (once a building reaches tier 2).</p>}
             </div>
           )}
           {aiOn && name !== 'Dormitory' ? <Theme s={s} name={name} send={send} /> : null}

@@ -4,7 +4,7 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, type SlotFit } from '../../engine/index';
+import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, type SlotFit } from '../../engine/index';
 import { buildingImg } from '../look';
 import { ChoiceBtn, type Send } from '../ui';
 import './base.css';
@@ -60,7 +60,9 @@ const dimsOf = (c: Choice | undefined): { label: string; eff: number }[] => (c?.
 export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
   if (!slotOpen(s, slot)) return compact
     ? <span className="row"><span className="slotrelic" title="No relic slot yet">–</span><span className="note small">relic slot not open · takes {askText(s, slot)}</span></span>
-    : <span className="note small">Relic slot not open yet (an upgrade on the {slot.kind === 'cell' ? 'Captive Quarters' : 'Dormitory'} card); it will take {askText(s, slot)}.</span>;
+    : <span className="note small">{slot.kind === 'building'
+      ? `Relic slot closed: research ${RELIC_NODE} (opens once a building reaches tier 2); it will take ${askText(s, slot)}.`
+      : `Relic slot not open yet (an upgrade on the ${slot.kind === 'cell' ? 'Captive Quarters' : 'Dormitory'} card); it will take ${askText(s, slot)}.`}</span>;
   const r = relicIn(s, slot), wants = slotWants(s, slot);
   const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
   const take = cs.find(c => c.cmd.t === 'unplaceRelic' && r && c.cmd.relic === r.id);
