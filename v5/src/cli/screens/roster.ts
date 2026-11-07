@@ -3,7 +3,7 @@
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeLines, forgeOpen, freeCells, freeRooms, housingFull, materialSummary,
+  P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
   equipText, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
@@ -14,8 +14,8 @@ export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
   const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
-  if (ro.met.some(m => !m.thrall) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
-  if (ro.met.some(m => m.thrall) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
+  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
+  if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;
 }
 
@@ -86,5 +86,6 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     return out;
   },
   forge: forgeLines, // D-0427 (forge.md): the engine words the forge screen; the GUI's Forge screen prints the same lines
+  pens: pensLines,   // D-0428: the engine words the pens screen (both UIs print it)
 };
 

@@ -19,7 +19,7 @@ const LAST = ['Ashford', 'Blackwell', 'Crane', 'Dunmore', 'Ember', 'Fallow', 'Gr
  * among the met Strangers is skipped (E-0039 playtest r2: 25 × 16 names gave two "Jory Northway" within 13 weeks).
  */
 export function fallbackName(s: GameState, key: string): string {
-  const taken = new Set([...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].map(m => m.name));
+  const taken = new Set([...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met].map(m => m.name));
   let name = '';
   for (let i = 0; i < 50 && (!name || taken.has(name)); i++) {
     const k = i ? `${key}:${i}` : key;

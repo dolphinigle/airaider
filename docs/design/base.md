@@ -5,7 +5,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Request-unlocking building: the Contracts Office (D-0379, D-0405, built D-0418)
 
-The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loan, Relic buyer and Captive buyer offers beside the single big weekly adventure (D-0405, D-0428; the Captive buyer is not built). It is built (research it from the Library, then build it with goods and gold, D-0409; the Broker Job is Negotiation). Independent good/bad start-of-week events begin around week 3–5, never game start (D-0372; [events.md](events.md)). Main desktop assignment UI/forecast should make home, quest and request commitments easy to compare. Innate personality/body traits and talent remain RNG; no trait courses. Working units (mercs, thralls) retain real EXP levels, support-limited effective HP and real-level wages (D-0389, D-0390). Captives are free stock in the pens that train skills, sell, fill a Captive buyer or upgrade to thralls (D-0428; [mercs.md](mercs.md)). See [training.md](training.md). Exact tuning and UI details remain open; no faction system in v5.
+The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loan, Relic buyer and Captive buyer offers beside the single big weekly adventure (D-0405, D-0428; the Captive buyer built in S4, D-0434). It is built (research it from the Library, then build it with goods and gold, D-0409; the Broker Job is Negotiation). Independent good/bad start-of-week events begin around week 3–5, never game start (D-0372; [events.md](events.md)). Main desktop assignment UI/forecast should make home, quest and request commitments easy to compare. Innate personality/body traits and talent remain RNG; no trait courses. Working units (mercs, thralls) retain real EXP levels, support-limited effective HP and real-level wages (D-0389, D-0390). Captives are free stock in the pens that train skills, sell, fill a Captive buyer or upgrade to thralls (D-0428; [mercs.md](mercs.md)). See [training.md](training.md). Exact tuning and UI details remain open; no faction system in v5.
 
 ## The data
 
@@ -57,7 +57,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Captives | Torture Chamber | Thrall master (Intimidation, 4; mercs only) | Discipline: the room |
 | Quest | War Room | none | quest quality; reward targeting at T2 |
 | Quest | Inn | Recruiter (Leadership, 1; included with Build, D-0349) | recruit tickets each week |
-| Quest | Contracts Office | Broker (Negotiation, 2; slot 2 at T3; D-0405, D-0418, built; unlocked by research) | a board of 3 offers a week: Supply, Merc loan, Relic buyer, Captive buyer (D-0428, not built); upgrades Fourth and Fifth offer |
+| Quest | Contracts Office | Broker (Negotiation, 2; slot 2 at T3; D-0405, D-0418, built; unlocked by research) | a board of 3 offers a week: Supply, Merc loan, Relic buyer, Captive buyer (D-0428, D-0434); upgrades Fourth and Fifth offer |
 | Quest | Training Ground | Trainer slots (Leadership, up to 3), each with attached Student places (1, upgrade "Student place 2" makes 2) (D-0405, D-0414; built) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (thralls only, 2) | XP for trainees; skill lessons for captives (D-0428) |
 | Quest | Market | Trader (Negotiation, 1) | the full stall and its premium tickets (a small stock sells without one, D-0329) |

@@ -126,7 +126,7 @@ export type QuestCommand =
   | { t: 'target'; kind: 'gold' | TicketKind | 'goods'; on: boolean } // War Room T2 (D-0305)
   | { t: 'targetGood'; good: string | null }
   | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
-  | { t: 'sell'; kind: 'relic' | 'thrall' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320)
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'before' | 'after'; text: string }

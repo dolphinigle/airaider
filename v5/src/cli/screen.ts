@@ -36,7 +36,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {

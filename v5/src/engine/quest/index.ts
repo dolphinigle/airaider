@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, effLevelText, forgeOpen, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, forgeOpen, innFloorStar, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -97,8 +97,9 @@ export function questChoices(s: GameState): Choice[] {
       if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
     });
   }
-  if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns')) {
-    sellables(s).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
+  if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns' || sc === 'pens')) {
+    // D-0428: the pens screen sells its captives (the Market and Unknowns sell everything that sells)
+    sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
@@ -106,6 +107,7 @@ export function questChoices(s: GameState): Choice[] {
     let n = 0;
     for (const k of TARGET_KINDS) {
       if (k === 'material' && !forgeOpen(s)) continue; // D-0427: no Material drops before the forge stands
+      if (k === 'captive' && !pensOpen(s)) continue;   // D-0428: no captive drops before the pens stand
       const on = t.kinds.includes(k);
       out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }

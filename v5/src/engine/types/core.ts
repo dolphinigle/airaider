@@ -19,8 +19,8 @@ import type { ContractsCommand, ContractsEvent, ContractsState } from './contrac
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge';
-/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427): the Smithy's forge. */
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens';
+/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427): the Smithy's forge. `pens` (D-0428): the captives in the Captives' Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
 /**
@@ -107,11 +107,11 @@ export interface WeekReport {
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
- *        · forge (roster: a Material forged into a relic, D-0427)
+ *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive upgraded to a thrall, D-0428)
  * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'dismiss' | 'death' | 'sell' | 'buy' | 'contract';
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'sell' | 'buy' | 'contract';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {
@@ -124,6 +124,7 @@ export interface WeekLog {
   upgrades: number;        // upgrade-tree copies owned (rooms included)
   mercs: number;
   thralls: number;          // D-0428 (was captives)
+  pens?: number;            // D-0428: captives held in the pens after the week (absent on a line from before the pens)
   levelSum: number;        // sum of merc levels
   levelMax: number;
   skillSum: number;        // sum of trained skill levels, mercs and thralls
@@ -143,5 +144,5 @@ export interface WeekLog {
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
-  contracts?: { supply: number; loan: number; relic: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  contracts?: { supply: number; loan: number; relic: number; captive?: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
 }

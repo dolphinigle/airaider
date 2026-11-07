@@ -3,11 +3,11 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, baseLevel, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
+  OFFICE, P, baseLevel, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
-const KIND = { supply: 'Supply', loan: 'Merc loan', relic: 'Relic buyer' } as const;
+const KIND = { supply: 'Supply', loan: 'Merc loan', relic: 'Relic buyer', captive: 'Captive buyer' } as const;
 
 /** One offer as the board lists it: its place, kind, ask and pay, and what the player holds toward it. */
 export function offerLines(s: GameState, o: Offer, n: number): string[] {
@@ -23,6 +23,11 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
     const taken = o.status === 'accepted' ? ` · ACCEPTED: ${who?.name ?? '?'} goes (cx${n} cancels)${loanCost(s, o.unit ?? '').length ? `; ${loanCost(s, o.unit ?? '').join('; ')}` : ''}` : '';
     return [`${head}: ${o.text}${taken}${state}`, ...(o.status === 'open' ? [`       ${cands.length ? `can go: ${cands.join(', ')}` : `nobody has ${o.skill} ${o.level} (BASE level)`}`] : [])];
   }
+  if (o.kind === 'captive') { // D-0428: the captives that fill it, else the ones that could train toward it at the Pit
+    const fill = o.status === 'open' ? captiveMatches(s, o).map(c => `${c.name} ${starText(c.star)} (${o.skill} ${baseLevel(c, o.skill as never)}, floor ${captivePrice(c)})`) : [];
+    const near = o.status === 'open' ? captiveNear(s, o).map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)} of ${o.level})`) : [];
+    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fill.length ? `fills it: ${fill.join(', ')}` : `no captive in the pens fills it${near.length ? `; train toward it at the Training Pit: ${near.join(', ')}` : ''}`}`] : [])];
+  }
   const match = o.status === 'open' ? relicMatches(s, o).map(r => `${r.name} ${starText(r.star)} (floor ${unknownValue(r.star, r.level)})`) : [];
   return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${match.length ? `you hold: ${match.join(', ')}` : `no ${o.type} relic of ${starText(o.star)} or better`}`] : [])];
 }
@@ -33,12 +38,12 @@ const CONTRACTS: Render = s => {
   const c = s.contracts, broker = b.jobs[0]?.workers.map(id => s.roster.mercs.find(m => m.id === id)).filter(Boolean) ?? [];
   const out = [
     `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none)'} · output last week ${r1(s.base.output[OFFICE] ?? 0)} WP = pay x${payFactor(s).toFixed(2)} (+${Math.round(P.contracts.payPerWp * 100)}% a WP above 1, cap x${P.contracts.payCap}) · ${boardSize(s)} offers a week`,
-    'Supply and Relic buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week.',
+    'Supply, Relic and Captive buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week.',
   ];
   if (c.closed) out.push(c.closed);
   else if (!c.offers.length) out.push(`No board this week (dealt for week ${c.week}).`);
   c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
-  if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan, ${c.taken.relic} relic · ${c.taken.gold} gold`);
+  if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan, ${c.taken.relic} relic, ${c.taken.captive ?? 0} captive · ${c.taken.gold} gold`);
   return out;
 };
 

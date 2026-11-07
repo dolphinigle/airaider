@@ -76,13 +76,15 @@ describe('D-0427: Materials', () => {
 describe('D-0427: no Material before the forge stands, no relic Unknown ever', () => {
   it('without a Smithy the dealt kinds hold no material, and no board drop, Market ware or free Unknown is one', () => {
     const s = newGame({ seed: 5 });
-    expect(ticketKinds(s)).toEqual(['recruit', 'captive']);
+    expect(ticketKinds(s)).toEqual(['recruit']); // D-0428: no captive before the pens either
     s.base.buildings.Market = makeBuilding('Market', 9);
     for (let i = 0; i < 40; i++) {
       for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('material');
       for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') expect(n.drop.ticket.kind).not.toBe('material');
     }
     s.base.buildings.Smithy = makeBuilding('Smithy', 10);
+    expect(ticketKinds(s)).toEqual(['recruit', 'material']);
+    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: the pens open captive Unknowns
     expect(ticketKinds(s)).toEqual(['recruit', 'captive', 'material']);
     const kinds = new Set<string>();
     for (let i = 0; i < 40; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind);

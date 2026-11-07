@@ -3,7 +3,7 @@
 // every button sends a listed choice; every number is the engine's (the offer's stamped terms, the choices' previews).
 
 import { JOBS } from '../../engine/data';
-import { OFFICE, P, boardSize, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, starText, unknownValue } from '../../engine/index';
+import { OFFICE, P, baseLevel, boardSize, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, starText, unknownValue } from '../../engine/index';
 import type { Offer } from '../../engine/types';
 import { goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
@@ -11,7 +11,7 @@ import { ScreenHead } from './common';
 import { ChoiceSelect, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
-const KIND = { supply: '📦 Supply', loan: '🧑‍🔧 Merc loan', relic: '🏺 Relic buyer' } as const;
+const KIND = { supply: '📦 Supply', loan: '🧑‍🔧 Merc loan', relic: '🏺 Relic buyer', captive: '⛓ Captive buyer' } as const;
 
 function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { o: Offer; n: number }) {
   const decline = cs.find(c => c.id === `cd${n}`);
@@ -36,6 +36,15 @@ function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'>
           ? <ChoiceSelect list={pick} send={send} label={`Loan a merc for offer ${n}`} placeholder="+ Send a merc…" render={c => c.label.replace(/^Loan /, '').replace(/ to .* for the week:/, ':')} />
           : <span className="note">Nobody has {o.skill} {o.level} as a BASE level (training spreads a skill, work raises it).</span>}
       </div>}
+    </>;
+  } else if (o.kind === 'captive') { // D-0428: a captive from the pens leaves for good
+    const held = captiveMatches(s, o), near = captiveNear(s, o), pick = cs.filter(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && c.cmd.unit);
+    body = <>
+      <p>{o.text}</p>
+      {o.status === 'open' && (held.length
+        ? <div className="row"><ChoiceSelect list={pick} send={send} label={`Sell a captive for offer ${n}`} placeholder="+ Sell a captive…" render={c => c.label.replace(/^Sell /, '').replace(/ to .* for /, ' for ')} />
+          <span className="note">{held.map(c => `${c.name} ${starText(c.star)} (Market floor ${captivePrice(c)})`).join(' · ')}</span></div>
+        : <p className="note">No captive in the pens fills it{near.length ? `; train toward it at the Training Pit: ${near.map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)})`).join(', ')}` : ''}.</p>)}
     </>;
   } else {
     const held = relicMatches(s, o), pick = cs.filter(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && c.cmd.relic);

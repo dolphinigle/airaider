@@ -49,6 +49,8 @@ export interface Merc {
   id: string;
   name: string;
   thrall: boolean;
+  captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
+  pitSkill?: SkillName;    // D-0428: a captive's Training Pit lesson, the one skill it learns (absent: none); the Pit's Trainer output becomes skill XP
   star: Star;              // nudges probabilities, not a budget (D-0298)
   level: number;           // 1–20 (D-0291)
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
@@ -147,8 +149,9 @@ export interface ForgeDraft { material: string; type: RelicType; skill: string |
 export interface RosterState {
   mercs: Merc[];
   thralls: Merc[];   // D-0428: the shipped captives, in Captive Quarters cells
+  pens: Merc[];      // D-0428: the captives, free stock in the Captives' Yard's pens (captive: true), up to the pen cap
   tickets: Ticket[];       // Unknowns not yet revealed
-  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (or sale, a thrall-to-be)
+  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
   draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
@@ -163,7 +166,9 @@ export type RosterCommand =
   | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
-  | { t: 'keep'; unit: string }                     // a met Stranger from a captive ticket → a free cell, as a thrall (D-0300)
+  | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
+  | { t: 'pitLesson'; unit: string; skill: SkillName | null } // D-0428: a captive's Training Pit lesson (a skill it holds), or null to stop it
+  | { t: 'enthrall'; unit: string }                 // D-0428: a captive → a thrall in a free cell, for the gold fee (one-way)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427: set the forge screen's picks (Type first, then the Skill quality and its stars)
   | ({ t: 'forge' } & ForgeDraft);                  // D-0427: forge the Material into a relic with those picks (Smithy built, gold, no worker)
@@ -172,9 +177,9 @@ export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }
   | { t: 'xp'; unit: string; amount: number; skill?: string; text: string }
   | { t: 'reveal'; ticket: string; kind: TicketKind; result: string; text: string }
-  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death'; unit: string; text: string }
+  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'enthrall'; unit: string; text: string }
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; text: string }
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
-  | { t: 'sell'; kind: 'relic' | 'thrall' | 'material' | 'ticket'; id: string; gold: number; text: string };
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string; gold: number; text: string };

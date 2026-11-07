@@ -29,7 +29,7 @@ export const P = {
   // ------------------------------------------------------------ the Contracts Office board (D-0405, D-0409, design/requests.md; every number a placeholder for the balancer, BT-009)
   contracts: {
     offers: 3,               // D-0405: three offers a week (the card's "Fourth offer" / "Fifth offer" upgrades add one each)
-    kindWeights: { supply: 1, loan: 1, relic: 1 } as Record<string, number>, // D-0405: each offer is one of the three kinds, drawn at random
+    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds, drawn at random (a Captive buyer only once the pens stand)
     // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
     payPerWp: 0.08,          // sketch: +8% pay per WP of Broker output above 1 (a Negotiation 8 Broker alone is about +25%)
     payCap: 1.5,             // sketch: the pay factor never passes this
@@ -45,6 +45,24 @@ export const P = {
     // Relic buyer (D-0405): a relic of the named Type at the star or better, a fixed price = relicMult x the Market floor at the ask
     relicMult: 1.5,          // D-0405: fixed price above the floor (P.quest.unknownValue)
     relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
+    // Captive buyer (D-0428 item 6, requests.md; BT-011): dealt only once the pens stand (kindWeights.captive is skipped before);
+    // a fixed price = captiveMult x the captive floor at the ask (R(star, level) x (1 + captives.sell.perSkill x (ask level - 1)))
+    captiveMult: 1.5,        // D-0428: the relic buyer's pricing frame (D-0405, D-0418), placeholder
+    captiveOwnShare: 0.6,    // sketch: the chance the ask is built from a captive in the pens (one of its skills, its own condition); else a common skill any captive holds
+    captiveUp: [0, 2] as [number, number], // sketch: an ask from a held captive sits this many levels above its BASE level (0: fillable now; above: train toward it)
+    captiveCommon: [2, 4] as [number, number], // sketch: an ask on a common skill (every captive holds it at 1★, star cap 5) at a level in this range
+    captiveCond: 0.35,       // sketch: the chance the ask adds a gender, a race or one of the captive's traits (the harder offer, requests.md)
+    captiveCondMult: 1.2,    // sketch: a condition raises the price by this (held under maxMult with the rest)
+  },
+
+  // ------------------------------------------------------------ captives in the pens, thralls by upgrade (D-0428; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
+  captives: {
+    pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Captives' Yard is built ...
+    pensPerTier: 4,          //   ... + 4 a Yard tier above 1 (Claude's reading: the pens belong to the Yard)
+    sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(its star, its Unknown's level) x (1 + 0.15 x (best BASE skill - 1))
+    pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
+    xpPerWp: 30,             // D-0428 open (BT-011): skill XP a week per WP of the Pit's output (the Training Ground's P.training.xpPerWp), through the star cap
+    upgradeFee: 50,          // D-0428 item 7 (BT-011): gold to upgrade a captive to a thrall (plus a free Captive Quarters cell); about one captive's floor at 2½★
   },
 
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)

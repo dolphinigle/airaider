@@ -7,6 +7,7 @@ import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, fitLines, NEED_OF, RELIC_NODE,
+  PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -82,6 +83,11 @@ const BUILDING: Render = s => {
     if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   } else if (!b.rooms.length) out.push(`  Relic slot: closed (research ${RELIC_NODE}; it will take ${askText(s, slot)})`);
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
+  if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428
+  if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)
+    const seated = pitStudents(s);
+    out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);
+  }
   out.push('  Tree (T = opens at tier; ◆ Prestige):');
   for (const n of treeOf(b.name)) {
     const st = nodeState(s, b, n, act);

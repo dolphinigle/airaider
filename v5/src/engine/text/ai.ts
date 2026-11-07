@@ -371,14 +371,14 @@ export const auditAi = (req: AiRequest, out: Record<string, unknown>): string[] 
 
 // ------------------------------------------------------------ applying (never draws from s.rng)
 
-/** a unit anywhere: hired, kept or met */
-const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
+/** a unit anywhere: hired, kept, in the pens (D-0428) or met */
+const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.pens?.find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
 /** picks still land: a Stranger met and not yet taken, or a starter before the first End week */
 const picksOpen = (s: GameState, m: Merc): boolean =>
   s.roster.met.some(x => x.id === m.id) || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
 /** a name no other unit wears */
 const freeName = (s: GameState, id: string, n: unknown): n is string =>
-  typeof n === 'string' && ![...allUnits(s), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
+  typeof n === 'string' && ![...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
 const say = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text: `✍ ${text}` }); };
 /** a foe name as the fight screen shows it: each word capitalized */
 const titled = (n: string): string => n.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, c: string) => a + c.toUpperCase());

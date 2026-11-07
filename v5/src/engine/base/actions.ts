@@ -103,7 +103,7 @@ export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
   const step = !b ? `build the ${name}` : tier ? `the next ${kind} opens at ${name} Tier ${tier}` : blocked === 'maxed' ? `every ${kind} is built` : `buy a ${kind} at the ${name}`;
-  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell the Stranger (Unknowns).`;
+  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market).`; // D-0428: a thrall comes only from a captive's upgrade
 }
 
 /** Where Terror comes from (D-0299: a thrall's Terror is its dread scores; at 0 it caps the thrall at Lv 2): each dread, its

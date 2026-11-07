@@ -37,11 +37,13 @@ export function renameSkills<T>(value: T): T {
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v);
 const list = (v: unknown): Obj[] => (Array.isArray(v) ? v.filter(isObj) : []);
-/** Every unit in a save, old shape or new: mercs, kept captives or thralls, met Strangers. */
+/** Every unit in a save, old shape or new: mercs, kept captives (the shipped shape) or thralls, the pens' captives (D-0428), met Strangers. */
 const rawUnits = (s: unknown): Obj[] => {
   const ro = isObj(s) && isObj(s.roster) ? s.roster : {};
-  return [...list(ro.mercs), ...list(ro.captives), ...list(ro.thralls), ...list(ro.met)];
+  return [...list(ro.mercs), ...list(ro.captives), ...list(ro.thralls), ...list(ro.pens), ...list(ro.met)];
 };
+/** A unit in the shipped (pre-rename) shape: a `captive` flag and no `thrall` key. A pen captive (D-0428) has both keys. */
+const shippedUnit = (m: Obj): boolean => 'captive' in m && !('thrall' in m);
 
 /**
  * D-0428: true when a save still names the shipped captive (now the thrall) in its keys: `roster.captives`, a unit's `captive`
@@ -50,7 +52,7 @@ const rawUnits = (s: unknown): Obj[] => {
 export function needsThrallRename(s: unknown): boolean {
   if (!isObj(s)) return false;
   if (isObj(s.roster) && 'captives' in s.roster) return true;
-  if (rawUnits(s).some(m => 'captive' in m)) return true;
+  if (rawUnits(s).some(shippedUnit)) return true;
   if (isObj(s.ai) && list(s.ai.requests).some(r => 'captive' in r)) return true;
   return list(s.history).some(h => 'captives' in h);
 }
@@ -61,13 +63,37 @@ export function renameThralls<T>(input: T): T {
   const s = JSON.parse(JSON.stringify(input)) as Obj;
   const ro = s.roster as Obj;
   if ('captives' in ro) { ro.thralls = [...list(ro.thralls), ...list(ro.captives)]; delete ro.captives; }
-  for (const m of rawUnits(s)) if ('captive' in m) { m.thrall = !!m.captive; delete m.captive; }
+  for (const m of rawUnits(s)) if (shippedUnit(m)) { m.thrall = !!m.captive; delete m.captive; }
   if (isObj(s.ai)) for (const r of list(s.ai.requests)) if ('captive' in r) { r.thrall = !!r.captive; delete r.captive; }
   s.history = list(s.history).map(h => {
     if (!('captives' in h)) return h;
     const { captives, ...rest } = h;
     return { ...rest, thralls: captives };
   });
+  return s as T;
+}
+
+// ------------------------------------------------------------ D-0428: captives are pen stock; a thrall only by upgrade
+
+/** D-0428: the met captive Strangers that wait as thralls-to-be (the interim shape S0 left): they become captives, kept into a pen. */
+const metThralls = (s: unknown): Obj[] => (isObj(s) && isObj(s.roster) ? list(s.roster.met) : []).filter(m => m.thrall === true);
+/** D-0428: true when a save has no pens list yet, a met Stranger still waits as a thrall-to-be, or its board's takings lack the captive count. */
+export function needsCaptiveMigration(s: unknown): boolean {
+  if (!isObj(s) || !isObj(s.roster)) return false;
+  if (!Array.isArray(s.roster.pens) || metThralls(s).length) return true;
+  return isObj(s.contracts) && isObj(s.contracts.taken) && !('captive' in s.contracts.taken);
+}
+/**
+ * D-0428: a copy with empty pens (a save with no Captives' Yard has none until it is built), each met captive Stranger made a captive
+ * (kept into a pen, sold or let go; no longer kept into a cell), and the board's takings given a captive count. Thralls keep everything;
+ * old captive Unknowns stay and keep working (their Strangers are captives); an old board has no Captive buyer.
+ */
+export function migrateCaptives<T>(input: T): T {
+  if (!needsCaptiveMigration(input)) return input;
+  const s = JSON.parse(JSON.stringify(input)) as Obj, ro = s.roster as Obj;
+  if (!Array.isArray(ro.pens)) ro.pens = [];
+  for (const m of metThralls(s)) { m.thrall = false; m.captive = true; }
+  if (isObj(s.contracts) && isObj(s.contracts.taken) && !('captive' in s.contracts.taken)) s.contracts.taken.captive = 0;
   return s as T;
 }
 
@@ -272,9 +298,11 @@ export function migrationNotes(raw: string, s: GameState): string[] {
   const notes: string[] = [];
   if (needsRename(raw)) notes.push('Performance is now Artistry (D-0410).');
   if (needsThrallRename(s)) {
-    const n = rawUnits(s).filter(m => m.captive === true).length;
+    const n = rawUnits(s).filter(m => shippedUnit(m) && m.captive === true).length;
     notes.push(`Captives are now thralls (D-0428)${n ? `: ${n} kept or met captive${n === 1 ? ' is a thrall' : 's are thralls'}` : ''}; nothing else changes (the Captive Quarters keeps its name, captive tickets stay).`);
   }
+  const met = metThralls(renameThralls(s)).length;
+  if (met) notes.push(`Captives are pen stock now (D-0428): ${met} met captive Stranger${met === 1 ? ' waits' : 's wait'} as a captive, kept into a pen once the Captives' Yard stands (no longer into a cell), sold or let go; thralls come only from upgrading a captive.`);
   if (needsForgeMigration(s)) {
     const c = forgeChanges(s), parts = [
       c.kits.length ? `${c.kits.length} forged kit${c.kits.length === 1 ? ' is' : 's are'} discarded (${c.kits.slice(0, 6).join(', ')}${c.kits.length > 6 ? ', …' : ''})` : 'no kit was forged',

@@ -139,6 +139,8 @@ describe('the value budget (quests.md "The value budget")', () => {
 
 describe('the War Room (quests.md "The War Room")', () => {
   const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
+  /** D-0428: captive Unknowns are dealt only once the pens (the Captives' Yard) stand. */
+  const pens = (s: GameState): GameState => { s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 20); return s; };
 
   it('7. targeting set this week changes only next week\'s board, where one quest carries the wanted drop inside its budget', () => {
     let s = t2(newGame({ seed: 11 }));
@@ -158,7 +160,7 @@ describe('the War Room (quests.md "The War Room")', () => {
   });
 
   it('7b. a wanted Unknown kind lands on one quest every board, inside its budget', () => {
-    for (const b of boards(t2(newGame({ seed: 12 })), 30, x => { x.quest.target = { kinds: ['captive'], good: null }; })) {
+    for (const b of boards(t2(pens(newGame({ seed: 12 }))), 30, x => { x.quest.target = { kinds: ['captive'], good: null }; })) {
       const hit = b.filter(q => q.targeted);
       expect(hit).toHaveLength(1);
       expect(hit[0]!.nodes.some(n => n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive')).toBe(true);
@@ -173,7 +175,8 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
     s.quest.target = { kinds: ['captive'], good: 'wood' };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
-    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBeGreaterThan(3); // gold, recruit, captive, goods (+ material once a Smithy stands, D-0427)
+    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428; + material once a Smithy stands, D-0427)
+    expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
   });
 
   it('7c. any wanted good, however dear, lands inside one quest\'s budget and leaves no fight gold below 0', () => {
@@ -195,7 +198,7 @@ describe('the War Room (quests.md "The War Room")', () => {
   });
 
   it('8. ticked kinds tilt the kind of the other drops, never the exact item or its roll', () => {
-    const s = t2(newGame({ seed: 14 }));
+    const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
     const captives = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive' ? [n.drop.ticket] : [])));
     const plain = captives(boards(s, 60));

@@ -7,8 +7,9 @@ import { HABITS, autoPick, bestSquad } from '../src/cli/policy';
 import type { GameState } from '../src/engine/types';
 
 /** Play the opening with the auto-player; the week each building first stands. */
-function opening(seed: number, weeks: number): Record<string, number> {
+function opening(seed: number, weeks: number, gold = 0): Record<string, number> {
   let s = newGame({ seed });
+  s.gold += gold;
   const first: Record<string, number> = {};
   let guard = 0;
   while (s.history.length < weeks && guard++ < 6000) {
@@ -24,7 +25,9 @@ describe('E-0102: the opening chain Mess Hall to Farm', () => {
     let ok = 0;
     const seeds = [1, 3, 4, 6, 8];
     for (const seed of seeds) {
-      const f = opening(seed, 9);
+      // D-0428: no captive Unknown drops before the pens, so the opening no longer sells captive Strangers (about 40-110 gold by
+      // week 4 on these seeds); the opening's gold is the balancer's (BT-011), this test is the policy's chain, so gold is not its wall
+      const f = opening(seed, 9, 100);
       if (f['Mess Hall'] != null && f.Farm != null && f.Farm - f['Mess Hall'] <= 3) ok++;
     }
     expect(ok).toBeGreaterThanOrEqual(4);

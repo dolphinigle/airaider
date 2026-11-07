@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
-import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from '../roster';
+import { canLevelUp, homeComing, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
@@ -76,9 +76,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge (Smithy)', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge (Smithy)', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -92,7 +92,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || s.base.buildings.Smithy)) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || s.base.buildings.Smithy) && (name !== 'pens' || pensOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -167,6 +167,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
+  const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
 
   const made: Record<string, number> = {};
@@ -179,7 +180,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
@@ -249,7 +250,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     week: s.week, gold: s.gold, prestigeHeld: s.base.prestige.held, prestigeInUse: prestigeInUse(s),
     research: s.base.research.length, buildings: Object.keys(s.base.buildings).length,
     upgrades: Object.values(s.base.buildings).reduce((a, b) => a + Object.values(b.nodes).reduce((x, y) => x + y, 0), 0),
-    mercs: ms.length, thralls: s.roster.thralls.length,
+    mercs: ms.length, thralls: s.roster.thralls.length, pens: s.roster.pens?.length ?? 0, // D-0428
     levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
@@ -262,6 +263,6 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
-    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic > 0 ? { contracts: { ...s.contracts.taken } } : {}),
+    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),
   };
 }

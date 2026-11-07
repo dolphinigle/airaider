@@ -56,11 +56,14 @@ const captiveSave = (): { raw: string; save: GameState } => {
   return { raw: text, save: JSON.parse(text) as GameState };
 };
 
+/** The shipped captive's keys (D-0428 S0): roster.captives, a unit's `captive` with no `thrall`, a history line's `captives`. D-0428 then gave "captive" to the pen stock (roster.pens, `captive: true` beside `thrall`). */
+const shipped = (s: GameState): boolean => 'captives' in s.roster || [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].some(m => 'captive' in m && !('thrall' in m)) || s.history.some(h => 'captives' in h);
+
 describe('D-0428: the shipped captive is renamed thrall', () => {
   it('a fresh game uses only the thrall keys', () => {
     const s = newGame({ seed: 7 });
     expect(needsThrallRename(s)).toBe(false);
-    expect(JSON.stringify(s)).not.toMatch(/"captives?":/);
+    expect(shipped(s)).toBe(false); // D-0428: "captive" now names only the pen stock (roster.pens, contracts.taken.captive)
   });
   it('an old save loads with roster.thralls, the thrall flag and history thralls; the units are the same', () => {
     const { raw, save } = captiveSave();
@@ -69,10 +72,12 @@ describe('D-0428: the shipped captive is renamed thrall', () => {
     expect(notes.some(n => /Captives are now thralls \(D-0428\): 2 kept or met captives are thralls/.test(n))).toBe(true);
     const up = upgradeSave(save);
     const text = JSON.stringify(up);
-    expect(text).not.toMatch(/"captives?":/);
+    expect(shipped(up)).toBe(false);
+    expect(text).not.toMatch(/"captives":/);
     expect(up.roster.thralls).toHaveLength(1);
     expect(up.roster.thralls[0]!.thrall).toBe(true);
-    expect(up.roster.met[0]!.thrall).toBe(true);
+    expect(up.roster.met[0]!.thrall).toBe(false); // D-0428: a met captive Stranger is a captive now (kept into a pen)
+    expect(up.roster.met[0]!.captive).toBe(true);
     expect(up.roster.mercs.every(m => m.thrall === false)).toBe(true);
     expect((up.history.at(-1) as unknown as { thralls: number }).thralls).toBe(1);
     expect(up.ai.requests.filter(r => r.kind === 'recruit').every(r => typeof (r as { thrall?: boolean }).thrall === 'boolean')).toBe(true);

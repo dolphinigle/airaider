@@ -5,7 +5,7 @@
 
 import { P } from '../params';
 import type { GameEvent, GameState } from '../types';
-import { newTicket } from '../roster';
+import { newTicket, pensOpen } from '../roster';
 import { tally } from '../util';
 
 export interface Rung { index: number; at: number; kind: 'recruit' | 'captive' | 'gold' | 'wood'; amount: number; star: number; text: string }
@@ -24,6 +24,15 @@ export function rung(k: number): Rung {
   }
 }
 
+/**
+ * Rung k as it pays in this game now: D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
+ * Yard stands a captive rung pays a recruit Unknown at P.prestige.ladder.recruitStar instead (no captive ticket before the pens).
+ */
+export function rungFor(s: GameState, k: number): Rung {
+  const r = rung(k), L = P.prestige.ladder;
+  return r.kind === 'captive' && !pensOpen(s) ? { ...r, kind: 'recruit', star: L.recruitStar, text: `a ${L.recruitStar}★ recruit Unknown (a captive one once the pens stand)` } : r;
+}
+
 /** Rungs already paid (a save from before the ladder counts those at or under its held level as paid, silently). */
 export function rungsPaid(s: GameState): number {
   const p = s.base.prestige;
@@ -33,7 +42,7 @@ export function rungsPaid(s: GameState): number {
 
 /** The next rung and how far held is from it, for the top bar and the screens (both UIs read this). */
 export function nextRung(s: GameState): { at: number; reward: string; held: number; left: number } {
-  const r = rung(rungsPaid(s)), held = s.base.prestige.held;
+  const r = rungFor(s, rungsPaid(s)), held = s.base.prestige.held;
   return { at: r.at, reward: r.text, held, left: Math.max(0, r.at - held) };
 }
 
@@ -42,11 +51,11 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   const p = s.base.prestige, lines: string[] = [];
   let k = rungsPaid(s);
   while (rung(k).at <= p.held && k < 200) {
-    const r = rung(k);
+    const r = rungFor(s, k);
     if (r.kind === 'gold') s.gold += r.amount;
     else if (r.kind === 'wood') s.stock.wood = (s.stock.wood ?? 0) + r.amount;
     else { s.roster.tickets.push(newTicket(s, r.kind, r.star, 1, 'prestige')); tally(s, 'unknown'); }
-    const text = `Prestige ${r.at} reached: ${r.text}${r.kind === 'recruit' || r.kind === 'captive' ? ' (see Unknowns)' : ''}.`;
+    const text = `Prestige ${r.at} reached: ${r.text.replace(/ \(a captive one once the pens stand\)$/, '')}${r.kind === 'recruit' || r.kind === 'captive' ? ' (see Unknowns)' : ''}.`;
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text });
     k++;

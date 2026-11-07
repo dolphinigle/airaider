@@ -33,13 +33,13 @@ function Met({ m, cs, send }: { m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.thrall ? 'thrall' : `wage ${wage(m)}`}</span>
+        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
         <p className="note">{unitSummary(m)}</p>
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
-          {!m.thrall && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}
-          {m.thrall && <ChoiceBtn c={keep} send={send} kind="small go" why="No free cell">Keep</ChoiceBtn>}
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free room">Hire</ChoiceBtn>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why="No free pen">Keep in a pen</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
       </div>

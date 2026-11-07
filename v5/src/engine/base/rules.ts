@@ -228,6 +228,7 @@ export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
  * skill: anyone), the Patient Job takes injured mercs, a Trainee Job its kind.
  */
 export function canWork(m: Merc, j: JobDef): boolean {
+  if (m.captive) return false; // D-0428: a captive in the pens holds no Job (never idles a merc or fills a labor slot, E-0028)
   if (j.who === 'merc' && m.thrall) return false;
   if (j.who === 'thrall' && !m.thrall) return false;
   if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;

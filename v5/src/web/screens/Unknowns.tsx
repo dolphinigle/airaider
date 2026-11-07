@@ -4,14 +4,14 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freeCells, freeRooms, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freePens, freeRooms, housingFull, pensFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { MaterialCard, Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
-const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept as a thrall)', material: 'material (forge at the Smithy)' };
+const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept in a pen)', material: 'material (forge at the Smithy)' };
 
 function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
@@ -20,14 +20,14 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level} · {m.thrall ? 'thrall' : `wage ${wage(m)}g/wk`}</span>
+        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
         <Profile m={m} />
         <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
         <div className="row">
-          {!m.thrall && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
-          {m.thrall && <ChoiceBtn c={keep} send={send} kind="small go" why={s.base.buildings['Captive Quarters'] ? 'No free cell: buy one' : 'Build the Captive Quarters to keep thralls'}>Keep</ChoiceBtn>}
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>Keep in a pen</ChoiceBtn>}
           {sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
@@ -64,8 +64,8 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
       {ro.met.length > 0 && (
         <div className="box">
           <h3>Just met</h3>
-          {ro.met.some(m => !m.thrall) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
-          {ro.met.some(m => m.thrall) && freeCells(s) <= 0 && <p className="warnline">{housingFull(s, 'cell')}</p>}
+          {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
+          {ro.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
           {ro.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </div>
       )}

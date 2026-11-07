@@ -7,7 +7,7 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
-import { clampXp, migrateForge, migrateSlots, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
+import { clampXp, migrateCaptives, migrateForge, migrateSlots, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, dealAsk, newRoster, rollWeak, rosterChoices, starters } from './roster';
@@ -19,17 +19,18 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
-export { migrationNotes, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename } from './migrate';
+export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
+  PIT, YARD, bestBase, captiveLesson, captivePrice, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pitOutput, pitSeatsFree, pitStudents, upgradeBlock,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
 export type { ForgePreview, Forger } from './roster';
-export { nextRung, rung, rungsPaid } from './base';
+export { nextRung, rung, rungFor, rungsPaid } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
@@ -41,7 +42,7 @@ export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBu
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
 export { idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
 export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
-export { OFFICE, awayIds, boardSize, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
+export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
@@ -51,7 +52,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
-  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster',
+  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster', pitLesson: 'roster', enthrall: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',
@@ -81,19 +82,22 @@ export function newGame(opts: NewGameOpts): GameState {
  * A loaded save brought up to the rules now (the CLI's and the GUI's load paths). D-0331: a unit saved before weak abilities
  * gets them filled (the engine's pick, generic names) from a local rng seeded by the seed and its id, never s.rng. Returns
  * the save itself when nothing is missing, else a filled copy. D-0410: the old skill name Performance is renamed Artistry throughout.
+ * D-0428: `migrateCaptives` gives an old save empty pens and makes a met captive Stranger a captive (migrate.ts).
  */
 export function upgradeSave(input: GameState): GameState {
   // D-0410: a save that still names the skill Performance loads as Artistry (the loaders back the file up first)
   if (needsRename(JSON.stringify(input))) input = renameSkills(input);
   // D-0428: the shipped captive is the thrall (roster.captives, the captive flag, recruit requests, history counts)
   if (needsThrallRename(input)) input = renameThralls(input);
+  // D-0428: captives are pen stock: empty pens, a met captive Stranger waiting as a thrall-to-be made a captive, the board's captive count
+  if (needsCaptiveMigration(input)) input = migrateCaptives(input);
   // D-0427: Gear removed (kits discarded), old materials made Materials, relic subtypes and relic Unknowns retired
   if (needsForgeMigration(input)) input = migrateForge(input);
   // D-0427 (D-0431): relic slots ask a Type again; a placed relic keeps its place (the slot is dealt to take it); every merc gets an equipped slot
   if (needsSlotMigration(input)) { input = migrateSlots(input); syncWorn(input); }
   // D-0390: a bar that banked past one full bar is cut to one (the loaders back the save up and say so first: `migrationNotes`)
   if (xpExcess(input).length) input = clampXp(input);
-  const units = (x: GameState) => [...x.roster.mercs, ...x.roster.thralls, ...x.roster.met];
+  const units = (x: GameState) => [...x.roster.mercs, ...x.roster.thralls, ...x.roster.pens, ...x.roster.met];
   const inn = input.base.buildings.Inn;
   const staleSlots = !!inn && (inn.jobs[0]?.slots !== 1 || 'slot0' in inn.nodes || input.base.prestige.entries.some(e => e.building === 'Inn' && e.node?.split('#')[0] === 'slot0'));
   // D-0352: close former free unlocks still unused; preserve buildings and established research branches.

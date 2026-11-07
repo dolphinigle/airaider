@@ -314,6 +314,9 @@ describe('D-0405: the auto-player teaches', () => {
     trainer.skills.Leadership = { star: 4, level: 6, xp: 0 };
     trainer.skills.Cooking = { star: 4, level: 4, xp: 0 };
     s.roster.mercs[2]!.skills.Cooking = { star: 4, level: 1, xp: 0 };
+    // D-0428: no captive Unknown drops before the pens, so the opening no longer sells captive Strangers; gold covers the wages
+    // of this setup's Lv 12 mercs (the test is about teaching, not the opening's gold)
+    s.gold = 3000;
     const start = baseLevel(student, 'Cooking');
     let guard = 0, taught = 0, stopped = false;
     while (s.week < 24 && guard++ < 9000) {

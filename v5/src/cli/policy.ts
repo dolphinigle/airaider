@@ -14,7 +14,7 @@
 
 import type { Choice, Command, Difficulty, GameState, Merc, Relic, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
@@ -350,7 +350,7 @@ function rewardPick(s: GameState, cs: Choice[]): Choice | undefined {
   const rv = cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all');
   if (rv) return rv;
   for (const m of s.roster.met) {
-    const c = find(cs, { t: m.thrall ? 'keep' : 'hire', unit: m.id });
+    const c = find(cs, { t: m.captive ? 'keep' : 'hire', unit: m.id });
     if (c) return c;
   }
   return undefined;
@@ -378,7 +378,7 @@ function levelAct(s: GameState): Act | null {
   return c ? { at: { screen: 'roster' }, cmd: c.cmd } : null;
 }
 
-/** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep thralls (a captive ticket's Strangers) into free cells, else sell them. */
+/** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives (a captive ticket's Strangers, D-0428) into free pens, else sell them. Using the pens (lessons, buyers, upgrades) is stage S5's. */
 function unknownsAct(s: GameState): Act | null {
   const at: Target = { screen: 'unknowns' }, ro = s.roster;
   if (!ro.tickets.length && !ro.met.length) return null;
@@ -386,7 +386,7 @@ function unknownsAct(s: GameState): Act | null {
   const rv = cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all');
   if (rv) return { at, cmd: rv.cmd };
   for (const m of ro.met) {
-    if (m.thrall) {
+    if (m.captive) {
       const c = find(cs, { t: 'keep', unit: m.id }) ?? cs.find(x => x.cmd.t === 'sell' && x.cmd.id === m.id) ?? find(cs, { t: 'pass', unit: m.id });
       if (c) return { at, cmd: c.cmd };
       continue;
@@ -1229,7 +1229,7 @@ function buyAct(s: GameState): Act | null {
 /**
  * Buys at the stall, the small stock with no Trader moved (D-0329): the goods the top goal lacks, a used good the base is out
  * of; with spare gold, stock and Unknowns (recruits while rooms are free); premium tickets with the gold past the goal's,
- * only for what the base can house (a recruit a free room, a captive ticket a free cell (its Stranger kept as a thrall), a relic an empty slot, a material a spare
+ * only for what the base can house (a recruit a free room, a captive ticket a free pen (D-0428), a relic an empty slot, a material a spare
  * locker place).
  */
 function marketAct(s: GameState): Act | null {
@@ -1240,7 +1240,7 @@ function marketAct(s: GameState): Act | null {
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, s.base.flows[g]?.used ?? 0);
-  const houses = (k: string): boolean => k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freeCells(s) > 0
+  const houses = (k: string): boolean => k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
     : k === 'relic' ? openSlots(s).some(x => !relicIn(s, x)) : s.roster.materials.length < HABITS.keepMaterials;
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;

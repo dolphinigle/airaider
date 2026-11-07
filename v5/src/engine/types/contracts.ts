@@ -4,7 +4,7 @@
 
 import type { RelicType } from '../data/content';
 
-export type OfferKind = 'supply' | 'loan' | 'relic';
+export type OfferKind = 'supply' | 'loan' | 'relic' | 'captive';
 /** open: on the board; accepted: a Merc loan waiting for End week (the merc is away); done: resolved; declined: turned down. */
 export type OfferStatus = 'open' | 'accepted' | 'done' | 'declined';
 
@@ -22,19 +22,24 @@ export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; q
 export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; level: number; fee: number; xp: number; unit?: string }
 /** Relic buyer: a relic of `type` at `star` or better leaves for good for a fixed `price`. */
 export interface RelicOffer extends OfferBase { kind: 'relic'; type: RelicType; star: number; price: number }
-export type Offer = SupplyOffer | LoanOffer | RelicOffer;
+/**
+ * D-0428 Captive buyer: a captive from the pens whose BASE `skill` is at least `level`, and that holds `cond` when one is asked
+ * (a gender, a race or a trait, by name), leaves for good for a fixed `price`.
+ */
+export interface CaptiveOffer extends OfferBase { kind: 'captive'; skill: string; level: number; cond: { kind: 'gender' | 'race' | 'trait'; value: string } | null; price: number }
+export type Offer = SupplyOffer | LoanOffer | RelicOffer | CaptiveOffer;
 
 export interface ContractsState {
   week: number;            // the week this board was dealt for (0: never)
   offers: Offer[];         // this week's board, in the order dealt (choice ids number them 1..)
   /** The week's takings, for the history line: offers taken by kind and the gold they paid (a loan's fee counts when it resolves). */
-  taken: { supply: number; loan: number; relic: number; gold: number };
+  taken: { supply: number; loan: number; relic: number; captive: number; gold: number }; // captive: D-0428 (an old save's board gains it on load)
   /** Why the board is empty (no office, no Broker at work last week, dark), for both screens; '' when it holds offers. */
   closed: string;
 }
 
 export type ContractsCommand =
-  | { t: 'offer'; offer: string; unit?: string; relic?: string } // accept: a Supply as is, a Merc loan with `unit`, a Relic buyer with `relic`
+  | { t: 'offer'; offer: string; unit?: string; relic?: string } // accept: a Supply as is, a Merc loan with `unit`, a Relic buyer with `relic`, a Captive buyer with `unit` (the captive)
   | { t: 'declineOffer'; offer: string }
   | { t: 'cancelLoan'; offer: string };                          // take back an accepted Merc loan before End week
 

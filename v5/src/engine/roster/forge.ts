@@ -14,6 +14,7 @@ import { err, idNum, newId, round1, tally } from '../util';
 import { forgeRequest, materialLead, materialName, relicName, starText } from '../text';
 import { baseLevel, levelStarCap, rollStar } from './index';
 import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
+import { pensOpen } from './captives';
 
 // ------------------------------------------------------------ the gate
 
@@ -21,10 +22,11 @@ import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
 export const forgeOpen = (s: GameState): boolean => !!s.base.buildings.Smithy;
 
 /**
- * The Unknown kinds that can be dealt now (quest drops, the Market, a free Unknown): recruit and captive always, a Material
- * only once the forge stands (D-0426, D-0427: a base without a forge never receives a Material). No relic kind (D-0427).
+ * The Unknown kinds that can be dealt now (quest drops, the Market, a free Unknown): recruit always, a captive only once the
+ * pens stand (D-0428: the Captives' Yard), a Material only once the forge stands (D-0426, D-0427: a base without a forge never
+ * receives a Material). No relic kind (D-0427).
  */
-export const ticketKinds = (s: GameState): TicketKind[] => (['recruit', 'captive', 'material'] as TicketKind[]).filter(k => k !== 'material' || forgeOpen(s));
+export const ticketKinds = (s: GameState): TicketKind[] => (['recruit', 'captive', 'material'] as TicketKind[]).filter(k => (k !== 'material' || forgeOpen(s)) && (k !== 'captive' || pensOpen(s)));
 /** A dealt kind's weight (P.quest.unknownKinds), 0 for a kind not dealt now. */
 export const kindWeight = (s: GameState, k: TicketKind): number => (ticketKinds(s).includes(k) ? P.quest.unknownKinds[k] ?? 0 : 0);
 /** One Unknown kind drawn by the weights of the kinds dealt now. */

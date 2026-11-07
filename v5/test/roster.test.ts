@@ -217,25 +217,25 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(s.tally.dismiss).toBe(1);
     expect(sellables(s).some(x => s.roster.mercs.some(m => m.id === x.id))).toBe(false);
   });
-  it('M17: a recruit is hired only into a free room, a Stranger from a captive ticket kept (as a thrall) only into a free cell', () => {
+  it('M17: a recruit is hired only into a free room, a Stranger from a captive ticket kept (as a captive, D-0428) only into a free pen', () => {
     let s = onScreen(game(), 'unknowns');
     s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'));
     s = by(s, 'rvall').s;
     expect(s.roster.met).toHaveLength(2);
-    const rec = s.roster.met.find(m => !m.thrall)!;
-    expect(listed(s, { t: 'keep' })).toBe(false); // no Captive Quarters yet
+    const rec = s.roster.met.find(m => !m.captive)!;
+    expect(listed(s, { t: 'keep' })).toBe(false); // no Captives' Yard (no pens) yet
     s.base.buildings.Dormitory!.rooms = s.base.buildings.Dormitory!.rooms.slice(0, 3); // full: 3 mercs, 3 rooms
     expect(listed(s, { t: 'hire' })).toBe(false);
     expect(step(s, { t: 'hire', unit: rec.id }).events[0]!.t).toBe('error');
     s.base.buildings.Dormitory!.rooms.push({ variant: 0, occupant: null });
-    s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 9);
+    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 9);
     const hireId = choices(s).find(c => c.cmd.t === 'hire')!.id;
     s = by(s, hireId).s;
     expect(s.roster.mercs.map(m => m.id)).toContain(rec.id);
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === rec.id)).toBe(true);
     s = by(s, choices(s).find(c => c.cmd.t === 'keep')!.id).s;
-    expect(s.roster.thralls).toHaveLength(1);
-    expect(s.base.buildings['Captive Quarters']!.rooms.some(r => r.occupant === s.roster.thralls[0]!.id)).toBe(true);
+    expect(s.roster.pens).toHaveLength(1);
+    expect(s.roster.thralls).toHaveLength(0); // a thrall comes only from an upgrade (D-0428)
     expect(s.tally).toMatchObject({ hire: 1, keep: 1 });
   });
   it('M19/M20: a thrall is never on a squad choice; it levels only on the click, gated by Terror', () => {
@@ -351,7 +351,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(s.week).toBe(1); expect(s.phase).toBe('plan');
     expect(s.roster.tickets).toHaveLength(0);
     expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(3);
-    expect(s.roster.met.map(m => m.thrall).sort()).toEqual([false, true]);
+    expect(s.roster.met.map(m => !!m.captive).sort()).toEqual([false, true]); // D-0428: a captive ticket's Stranger is a captive
     expect(s.roster.met.every(m => m.star >= 1)).toBe(true);
     expect(s.roster.relics).toHaveLength(0); // D-0427: no relic Unknown; a relic is a forged Material
     expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
@@ -407,6 +407,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const s = game();
     s.base.buildings.Market = makeBuilding('Market', 9);
     s.base.buildings.Smithy = makeBuilding('Smithy', 10); // D-0427: Materials only once the forge stands
+    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: captive Unknowns only once the pens stand
     const kinds = new Set<string>();
     for (let i = 0; i < 30; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);
     expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit']);

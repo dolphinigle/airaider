@@ -4,25 +4,27 @@
 //   Merc loan    a merc whose BASE skill is at least the ask is away the whole week (its home Job idles); paid the fee and the
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
 //   Relic buyer  a relic of the asked Type at the star or better leaves for good for a fixed price. Paid on accept.
+//   Captive buyer (D-0428) a captive from the pens with the asked BASE skill level (and the asked gender, race or trait, if any)
+//                leaves for good for a fixed price above its floor. Paid on accept. Dealt only once the pens stand.
 // Terms are stamped when the offer is dealt: reassigning the Broker, accepting or reloading never changes them. The Broker's
 // output (WP, last week's) scales what offers pay (P.contracts.payPerWp, capped). Thrall loans, prisoner orders and
-// competitions are shelved (D-0404). Choice ids: ca<n> accept a Supply, cl<n>m<merc> loan merc m, cr<n>r<relic> sell relic r,
-// cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
+// competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc> loan merc m, cr<n>r<relic> sell relic r,
+// cc<n>u<captive id number> sell a captive to a Captive buyer (D-0428), cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
 
 import { P, workW } from '../params';
-import { GOODS, RELIC_TYPES, type RelicType, type SkillName } from '../data';
-import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
+import { COMMON_SKILLS, GENDERS, GOODS, RACES, RELIC_TYPES, type RelicType, type SkillName } from '../data';
+import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { baseLevel, gainSkillXp, unknownValue } from '../roster';
+import { baseLevel, captivePrice, gainSkillXp, pensOpen, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
 
 export function newContracts(): ContractsState {
-  return { week: 0, offers: [], taken: { supply: 0, loan: 0, relic: 0, gold: 0 }, closed: '' };
+  return { week: 0, offers: [], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
 }
 
 const CLIENTS = [
@@ -78,6 +80,21 @@ export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
 /** The relics that match a Relic buyer's ask: the Type and the star or better. */
 export const relicMatches = (s: GameState, o: RelicOffer) => s.roster.relics.filter(r => r.type === o.type && r.star >= o.star);
 
+/** D-0428: does a captive hold a Captive buyer's condition (its gender, its race, or a trait by name)? */
+const holdsCond = (c: Merc, cond: CaptiveOffer['cond']): boolean => !cond || c.traits.some(t => t.name === cond.value && (cond.kind === 'trait' || t.kind === cond.kind));
+/** D-0428: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better and the condition held. */
+export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond));
+/** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit). */
+export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level);
+/**
+ * D-0428 (the relic buyer's frame, D-0405/D-0418): a Captive buyer's fixed price: the captive floor at the ask (R(star, level) x
+ * (1 + P.captives.sell.perSkill x (ask level - 1))) x captiveMult, x captiveCondMult with a condition, x the pay factor, held under maxMult.
+ */
+export function captiveBuyerPrice(star: number, level: number, ask: number, cond: boolean, factor: number): number {
+  const c = P.contracts, floor = unknownValue(star, level) * P.captives.sell.mult * (1 + P.captives.sell.perSkill * (ask - 1));
+  return Math.round(floor * Math.min(c.maxMult, c.captiveMult * factor * (cond ? c.captiveCondMult : 1)));
+}
+
 // ------------------------------------------------------------ dealing the board
 
 function dealSupply(s: GameState, factor: number): SupplyOffer {
@@ -108,6 +125,35 @@ function dealRelic(s: GameState, factor: number): RelicOffer {
 }
 
 /**
+ * D-0428 item 6 (requests.md): a Captive buyer. P.contracts.captiveOwnShare of the time (with captives in the pens) it is built on
+ * one of them: one of its skills at its BASE level plus P.contracts.captiveUp (0: fillable now; above: train toward it at the Pit),
+ * and maybe one of its own conditions (its gender, race or a trait); otherwise a common skill every captive holds (1★, its star
+ * cap 5) at a level in P.contracts.captiveCommon, maybe with a gender or a race the generator deals. Never a trait the engine could
+ * not have dealt: the asked trait is a held captive's own. Priced at the ask, from the captive's star and Unknown level (else 1★ and the roster's median level).
+ */
+function dealCaptive(s: GameState, factor: number): CaptiveOffer {
+  const c = P.contracts, id = newId(s, 'o'), pens = s.roster.pens ?? [];
+  const from = pens.length && chance(s.rng, c.captiveOwnShare) ? pick(s.rng, pens) : null;
+  let skill: SkillName, level: number, cond: CaptiveOffer['cond'] = null;
+  if (from) {
+    skill = pick(s.rng, Object.keys(from.skills) as SkillName[]);
+    level = Math.min(P.roster.maxLevel, Math.max(2, baseLevel(from, skill) + int(s.rng, c.captiveUp[0], c.captiveUp[1])));
+    if (chance(s.rng, c.captiveCond)) {
+      const t = pick(s.rng, from.traits.filter(x => x.kind !== 'background'));
+      cond = { kind: t.kind === 'gender' ? 'gender' : t.kind === 'race' ? 'race' : 'trait', value: t.name };
+    }
+  } else {
+    skill = pick(s.rng, COMMON_SKILLS as readonly SkillName[]);
+    level = int(s.rng, c.captiveCommon[0], c.captiveCommon[1]);
+    if (chance(s.rng, c.captiveCond)) cond = chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pick(s.rng, RACES) };
+  }
+  const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), dropLevel = from ? from.dropLevel : levels[Math.floor(levels.length / 2)] ?? 1;
+  const price = captiveBuyerPrice(from ? from.star : 1, dropLevel, level, !!cond, factor), client = clientOf(s, id);
+  const who = cond ? (cond.kind === 'gender' ? `a ${cond.value}` : cond.kind === 'race' ? `a ${cond.value}` : `one who is ${cond.value}`) : 'a captive';
+  return { id, kind: 'captive', status: 'open', client, skill, level, cond, price, text: `${client} will pay ${price} gold for ${who} with ${skill} ${level} or better (BASE level), to keep.` };
+}
+
+/**
  * Week start (startNextWeek, after the events): the old board goes and the new one is dealt, a Broker's last week of work
  * deciding whether there is one. Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
  */
@@ -115,10 +161,11 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   const closed = closedReason(s);
   s.contracts = { ...newContracts(), week: s.week, closed: s.base.buildings[OFFICE] ? closed : '' };
   if (closed || !s.base.buildings[OFFICE]) return;
-  const factor = payFactor(s), kinds = Object.keys(P.contracts.kindWeights);
+  // D-0428: a Captive buyer only once the pens stand (before, the kinds and the draw are as they were)
+  const factor = payFactor(s), kinds = Object.keys(P.contracts.kindWeights).filter(k => k !== 'captive' || pensOpen(s));
   for (let i = 0, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
-    s.contracts.offers.push(kind === 'supply' ? dealSupply(s, factor) : kind === 'loan' ? dealLoan(s, factor) : dealRelic(s, factor));
+    s.contracts.offers.push(kind === 'supply' ? dealSupply(s, factor) : kind === 'loan' ? dealLoan(s, factor) : kind === 'captive' ? dealCaptive(s, factor) : dealRelic(s, factor));
   }
   ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board.` });
 }
@@ -162,6 +209,15 @@ export function contractsChoices(s: GameState): Choice[] {
           preview: { gold: o.fee, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
         });
       }
+    } else if (o.kind === 'captive') {
+      for (const c of captiveMatches(s, o)) {
+        const floor = captivePrice(c);
+        out.push({
+          id: `cc${n}u${idNum(c.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: c.id },
+          label: `Sell ${c.name} ${starText(c.star)} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${c.pitSkill ? `; their ${c.pitSkill} lesson ends` : ''}`,
+          preview: { gold: o.price, leaves: c.name, floor, unit: c.id, matches: captiveMatches(s, o).map(x => x.name) },
+        });
+      }
     } else {
       for (const r of relicMatches(s, o)) {
         const floor = unknownValue(r.star, r.level), where = r.slot ? slotName(s, r.slot) : null;
@@ -179,7 +235,7 @@ export function contractsChoices(s: GameState): Choice[] {
 
 // ------------------------------------------------------------ commands
 
-const take = (s: GameState, kind: Offer['kind'], gold: number): void => { s.contracts.taken[kind]++; s.contracts.taken.gold += gold; tally(s, 'contract'); };
+const take = (s: GameState, kind: Offer['kind'], gold: number): void => { s.contracts.taken[kind] = (s.contracts.taken[kind] ?? 0) + 1; s.contracts.taken.gold += gold; tally(s, 'contract'); };
 
 /** Apply a ContractsCommand (already checked against choices()). */
 export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: GameEvent[]): void {
@@ -211,6 +267,17 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     o.status = 'accepted';
     o.unit = m.id;
     ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${o.fee} gold and ${o.xp} ${o.skill} XP at End week).` });
+    return;
+  }
+  if (o.kind === 'captive') { // D-0428: the captive leaves the pens for good
+    const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
+    if (!c || !captiveMatches(s, o).some(x => x.id === c.id)) return err(ev, 'That captive does not match the ask.');
+    s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
+    s.gold += o.price;
+    o.status = 'done';
+    o.result = `Sold ${c.name} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold.`;
+    take(s, 'captive', o.price);
+    ev.push({ t: 'contract', offer: o.id, kind: 'captive', gold: o.price, text: `${o.result} (gold ${s.gold})` });
     return;
   }
   const r = s.roster.relics.find(x => x.id === cmd.relic);

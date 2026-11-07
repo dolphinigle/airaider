@@ -360,7 +360,7 @@ describe('D-0405: the week report, history and screens', () => {
     t = play(t, pick(t, c => c.id === 'ca1'));
     const w = week(t);
     expect(w.report!.lines.some(l => /Contracts: Delivered 10 wood/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, relic: 0, gold: 22 });
+    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, relic: 0, captive: 0, gold: 22 });
     expect(w.history.at(-1)!.tally.contract).toBe(1);
   });
 
