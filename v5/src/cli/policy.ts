@@ -17,7 +17,7 @@ import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk,
+  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -42,6 +42,7 @@ export const HABITS = {
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
+  swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
   forgeWant: 30,          // D-0427: the Smithy is the forge (Materials drop only once it stands): its research and build score this much more
   enableScore: 66,        // re-enabling a disabled entry ranks with a new need research
   noHandsCut: 40,         // a building with a Job scores this much less while no hand is spare to work it
@@ -788,31 +789,31 @@ function targetsAct(s: GameState): Act | null {
 // ------------------------------------------------------------ relics, the forge, selling
 
 /**
- * Place the best loose relic in the open empty slot it scores best in (rooms, cells and the mercs' equipped slots too); D-0427:
- * the screens list only the slots a relic fits (its Type is asked). An equipped slot scores by what the relic adds to that merc
- * (its Skill qualities on skills the merc holds, its Attribute qualities), as a room scores by its wants.
+ * Place the best loose relic in the open empty slot it scores best in (rooms, cells and the mercs' equipped slots too), from the
+ * Stock screen, which lists every placement at once (D-0426 item 5); D-0427: it lists only the slots a relic fits (its Type is
+ * asked). An equipped slot scores by what the relic adds to that merc (its Skill qualities on skills the merc holds, its Attribute
+ * qualities), as a room scores by its wants. With no empty slot, a swap that raises a scored slot by HABITS.swapGain or more
+ * (the old relic goes back to the stock; every swap raises the total, so swaps cannot loop).
  */
 function relicAct(s: GameState): Act | null {
-  const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => b.star - a.star);
-  if (!loose.length) return null;
-  const empty = openSlots(s).filter(x => !relicIn(s, x) && loose.some(r => fitsSlot(s, r, x)));
-  if (!empty.length) return null;
-  const screens: Target[] = [
-    ...new Set(empty.map(x => (x.kind === 'building' ? `building:${x.building}` : x.kind === 'equip' ? `merc:${x.unit}` : x.kind === 'room' ? 'dorm:' : 'cells:'))),
-  ].map(k => { const [screen, id] = k.split(':') as [ScreenName, string]; return id ? { screen, id } : { screen }; });
-  let best: { act: Act; score: number } | null = null;
-  for (const at of screens) {
-    for (const c of peek(s, at)) {
-      if (c.cmd.t !== 'placeRelic') continue;
-      const cmd = c.cmd;
-      if (relicIn(s, cmd.slot)) continue; // empty slots only: no rotating
-      const r = loose.find(x => x.id === cmd.relic);
-      if (!r) continue;
-      const score = r.star * 10 + (cmd.slot.kind === 'equip' ? r.craftsmanship + equipValue(s, r, cmd.slot.unit) : slotScore(r, slotWants(s, cmd.slot)));
-      if (!best || score > best.score) best = { act: { at, cmd }, score };
+  const loose = s.roster.relics.filter(r => !r.slot);
+  // the engine's cheap read first (no projections): peek the Stock screen only when some loose relic has an empty slot or a swap worth it
+  if (!loose.some(r => slotFits(s, r).some(f => f.fits && (!f.cur || (f.gain ?? 0) >= HABITS.swapGain)))) return null;
+  const at: Target = { screen: 'stock' };
+  let best: { act: Act; score: number } | null = null, swap: { act: Act; gain: number } | null = null;
+  for (const c of peek(s, at)) {
+    if (c.cmd.t !== 'placeRelic') continue;
+    const cmd = c.cmd, r = loose.find(x => x.id === cmd.relic);
+    if (!r) continue;
+    if (relicIn(s, cmd.slot)) { // a swap: scored slots only (no rotating equipped relics)
+      const gain = Number((c.preview as { gain?: number | null } | undefined)?.gain ?? 0);
+      if (cmd.slot.kind !== 'equip' && gain >= HABITS.swapGain && (!swap || gain > swap.gain)) swap = { act: { at, cmd }, gain };
+      continue;
     }
+    const score = r.star * 10 + (cmd.slot.kind === 'equip' ? r.craftsmanship + equipValue(s, r, cmd.slot.unit) : slotScore(r, slotWants(s, cmd.slot)));
+    if (!best || score > best.score) best = { act: { at, cmd }, score };
   }
-  return best?.act ?? null;
+  return best?.act ?? swap?.act ?? null;
 }
 /** What an equipped relic adds to a merc, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4). */
 function equipValue(s: GameState, r: Relic, unit: string): number {
@@ -834,13 +835,16 @@ function forgeAct(s: GameState): Act | null {
   const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
   const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level);
   const type = bySkill(mat.affinities.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(mat.affinities)[0]!;
-  const want = { material: mat.id, type, skill: null, stars: 1 }, p = forgePreview(s, want);
+  // a free aim: an empty slot of that Type wants a Skill the Material leans toward, so naming it at 1 star costs no Craftsmanship
+  const skill = openSlots(s).filter(x => !relicIn(s, x) && slotAsk(s, x).includes(type))
+    .flatMap(x => slotWants(s, x)).find(w => w.group === 'Skill' && mat.leans.includes(w.value))?.value ?? null;
+  const want = { material: mat.id, type, skill, stars: 1 }, p = forgePreview(s, want);
   if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
-  // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill to chance (fsk0), forge (fgo)
+  // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill (fsk), forge (fgo)
   const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft);
   if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
   if (d.type !== type) return listed(s, at, { t: 'forgeDraft', ...d, type });
-  if (d.skill) return listed(s, at, { t: 'forgeDraft', ...d, skill: null, stars: 1 });
+  if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });
   return listed(s, at, { t: 'forge', ...d });
 }
 

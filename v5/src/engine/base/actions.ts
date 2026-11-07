@@ -13,7 +13,7 @@ import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, askText, buildingMods, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotOpen, slotScore, slotWants, workerMods, workerW,
+  slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
@@ -179,6 +179,10 @@ export function baseChoices(s: GameState): Choice[] {
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
     case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Captive Quarters');
     case 'merc': return sc.id ? mercSlotChoices(s, sc.id) : [];
+    // D-0426 item 5: a relic goes into a slot from where it is found: the Stock screen places any loose relic into any open slot
+    // that takes it (or swaps one out); the forge screen places the relic it just made
+    case 'stock': return relicChoices(s, openSlots(s), () => true, false);
+    case 'forge': { const f = s.roster.forged?.relic; return f ? relicChoices(s, openSlots(s), r => r.id === f, false) : []; }
     case 'needs': return needsChoices(s, sc.id);
     default: return [];
   }
@@ -321,15 +325,67 @@ function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
 const slotCode = (s: GameState, slot: RelicSlotRef): string =>
   (slot.kind === 'building' ? `b${buildingNo(s, slot.building)}` : slot.kind === 'equip' ? `e${idNum(slot.unit)}` : `${slot.kind === 'room' ? 'r' : 'c'}${slot.index + 1}`);
-/** D-0427: only a loose relic whose Type the slot asks for is offered (the screens say why the rest do not fit: rules' unfitText). */
-function relicChoices(s: GameState, slots: RelicSlotRef[]): Choice[] {
-  const loose = s.roster.relics.filter(r => !r.slot), place: Choice[] = [], take: Choice[] = [];
+/**
+ * D-0427: only a loose relic whose Type the slot asks for is offered (the screens say why the rest do not fit: rules' unfitText).
+ * D-0426 item 5: each place choice names the slot's asked Type and, over a relic already there (a swap), the score it replaces;
+ * its preview adds `ask`, `score` and `gain` (null for an equipped slot, whose worth is its effect) to the projected dims.
+ */
+function relicChoices(s: GameState, slots: RelicSlotRef[], which: (r: Relic) => boolean = () => true, takeOut = true): Choice[] {
+  const loose = s.roster.relics.filter(r => !r.slot && which(r)), place: Choice[] = [], take: Choice[] = [];
   for (const slot of slots) {
     const cur = relicIn(s, slot);
-    for (const r of loose.filter(x => fitsSlot(s, x, slot))) { const p = projectDims(withRelicAt(s, r.id, slot), 0); place.push({ id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★; ${relicEffect(s, r, slot)}) in ${slotName(s, slot)}${cur ? ` (replaces ${cur.name})` : ''}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: p }); }
-    if (cur) { const p = projectDims(withRelicAt(s, cur.id, null), 0); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
+    for (const r of loose.filter(x => fitsSlot(s, x, slot))) {
+      const p = projectDims(withRelicAt(s, r.id, slot), 0), f = fitOf(s, r, slot, cur ?? null);
+      const swap = cur ? ` (replaces ${cur.name}${f.now != null ? `, score ${round1(f.now)} → ${round1(f.score!)}` : `: ${f.curEffect}`})` : '';
+      place.push({
+        id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★ ${r.type}; ${f.effect}) in ${slotName(s, slot)}, takes ${f.ask.join(' or ')}${swap}${dimText(p.dims)}`,
+        group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: { ...p, ask: f.ask, score: f.score, gain: f.gain },
+      });
+    }
+    if (cur && takeOut) { const p = projectDims(withRelicAt(s, cur.id, null), 0); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
   }
   return [...place, ...take];
+}
+
+/** D-0426 item 5: one open slot as seen from a relic: its asked Type, whether the relic fits, what sits there and the score change. */
+export interface SlotFit {
+  slot: RelicSlotRef; name: string; ask: RelicType[]; fits: boolean;
+  cur: Relic | null;       // the relic in it now (placing swaps it back to the stock)
+  score: number | null;    // the relic's slot score there (null: an equipped slot, whose worth is its effect on the merc)
+  now: number | null;      // the score of the relic there now (0 when empty; null for an equipped slot)
+  gain: number | null;     // score − now
+  effect: string;          // what the relic would do there (relicEffect)
+  curEffect: string;       // what the relic there now does ('' when empty)
+}
+function fitOf(s: GameState, r: Relic, slot: RelicSlotRef, cur: Relic | null): SlotFit {
+  const ask = slotAsk(s, slot), equip = slot.kind === 'equip', wants = slotWants(s, slot);
+  const score = equip ? null : round1(slotScore(r, wants)), now = equip ? null : round1(cur ? slotScore(cur, wants) : 0);
+  return {
+    slot, name: slotName(s, slot), ask, fits: ask.includes(r.type), cur, score, now, gain: score != null && now != null ? round1(score - now) : null,
+    effect: relicEffect(s, r, slot), curEffect: cur ? relicEffect(s, cur, slot) : '',
+  };
+}
+/**
+ * D-0426 item 5 (both UIs' relic assignment): every open slot that asks a Type (an empty room asks none), seen from `r`: fitting
+ * slots first, empty before taken, the best score first, the equipped slots after the scored ones; the slot `r` sits in is left
+ * out. `r` may be a draft's expected relic (the forge's "where it would fit", roster's draftRelic): it needs no id in the stock.
+ */
+export function slotFits(s: GameState, r: Relic): SlotFit[] {
+  const out = openSlots(s).filter(x => slotAsk(s, x).length && !(r.slot && sameSlot(r.slot, x))).map(x => {
+    const cur = relicIn(s, x) ?? null;
+    return fitOf(s, r, x, cur && cur.id === r.id ? null : cur);
+  });
+  const rank = (f: SlotFit): number[] => [f.fits ? 0 : 1, f.cur ? 1 : 0, f.score == null ? 1 : 0, -(f.gain ?? 0)];
+  return out.sort((a, b) => { const x = rank(a), y = rank(b); for (let i = 0; i < x.length; i++) if (x[i] !== y[i]) return x[i]! - y[i]!; return 0; });
+}
+/** The fits as screen lines (both UIs' text): each fitting slot with its score or effect, then the rest in one line by asked Type. */
+export function fitLines(s: GameState, r: Relic, indent = '  '): string[] {
+  const fs = slotFits(s, r), ok = fs.filter(f => f.fits), off = fs.filter(f => !f.fits);
+  const line = (f: SlotFit): string => `${indent}${f.name} (takes ${f.ask.join(' or ')}): ${f.effect}${f.cur ? `, over ${f.cur.name}${f.now != null ? ` (score ${f.now}, ${f.gain! >= 0 ? '+' : ''}${f.gain})` : ` (${f.curEffect})`}` : ', empty'}`;
+  return [
+    ...(ok.length ? ok.map(line) : [`${indent}No open slot takes a ${r.type} now.`]),
+    ...(off.length ? [`${indent}Wrong Type for ${off.length}: ${off.map(f => `${f.name} (${f.ask.join('/')})`).join(', ')}`] : []),
+  ];
 }
 
 /** D-0427, D-0431: the merc card's two slots (a thrall's: its cell's): its room (cell) relic, once that slot is open, and a merc's equipped relic. */

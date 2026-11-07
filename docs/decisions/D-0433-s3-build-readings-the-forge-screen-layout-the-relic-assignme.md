@@ -1,0 +1,29 @@
+---
+id: D-0433
+title: S3 build readings: the forge screen layout, the relic assignment from the forge reveal and Stock, the auto-player's swaps and free aim, the bench's forge signals
+status: accepted          # proposed | accepted | rejected | superseded
+date: 2026-11-07
+decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
+supersedes: []            # e.g. [D-0003]
+superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+evidence: []              # experiments behind it, e.g. [E-0002]
+sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
+---
+
+## Context
+
+Stage S3 of the D-0427 build: the GUI forge screen (D-0429 left it a plain list until its mock layout, E-0103), D-0426 item 5 ("a relic assignment UI in both UIs, so a new relic goes into a slot as soon as it is found"), the AI prompts on the new relic shapes, the auto-player and the bench's BT-010 signals. These are Claude's implementation readings; nothing here is a design ruling, and design/forge.md "Open" stays open for the designer. No new number enters `P` (the auto-player's swap line is a player habit, `HABITS.swapGain`, in policy.ts).
+
+## Decision
+
+- **Where a relic is "found":** raw relics no longer drop (D-0427), so a new relic appears only at the forge. The forge's reveal is the assignment point: the forge screen shows the relic just made (Craftsmanship against the shown value, lucky or unlucky, qualities, traits) and lists a place choice for every open slot that takes it. The state keeps it as `roster.forged = { relic, expected }`, set by the forge and cleared by the next draft (an old save has none; nothing to migrate). The Reward screen gets no assignment because no relic comes home from a quest.
+- **Stock places every loose relic:** the Stock screen lists a place choice for each loose relic into each open slot whose ask takes it (`rel<relic><slot>`, the ids the slot screens already use), a taken slot as a swap (the old relic goes back to the stock). Take-outs stay on the slot's own screen (building card, rooms, merc card), so Stock lists only placements. The GUI opens Stock on its Relics tab while a relic is loose.
+- **What each slot shows from a relic** (`slotFits`, `fitLines`, both UIs): the slot's asked Type, the relic there now, the relic's slot score there and the gain over the one it would replace; an equipped slot shows the relic's effect on the merc instead of a score (its worth is the effect, D-0431), and an empty room is left out (it asks nothing). Fitting slots come first, empty before taken, best score first; the slots of the wrong Type fold into one line. A place choice's label names the asked Type and, for a swap, the score change; its preview carries `ask`, `score` and `gain`.
+- **The forge screen** follows the E-0103 mock: the Materials shelf (found qualities, Type affinities, Skill leanings as chips) and the roster's levels in the chosen Type's skills; the bench (Type first, each option naming its cost, how many empty slots take it and the best forger; who lends the skill; the Skill quality and its stars; the threshold; the expected Craftsmanship with its range, each pick's cost, the gold; what is rolled on commit; Forge or the reason it cannot); and "where it would fit (expected)" from the draft's expected relic (`draftRelic`: the expected Craftsmanship, the found qualities and a named Skill quality; an unaimed one, the bonus one and the traits come on commit). The mock's Material currencies and its 400-forge simulator are not built (currencies are later, D-0427; the simulator was a mock aid). The CLI's forge screen prints the same text, and each Type pick names how many open slots take it.
+- **Auto-player:** places from the Stock screen (one peek, only when the cheap fit read finds an empty fitting slot or a swap worth it); with no empty slot it swaps a loose relic into a scored slot when that raises the slot's score by `HABITS.swapGain` (1) or more (every swap raises the total, so swaps cannot loop; equipped relics are never rotated). When forging, it names a Skill quality only when it is free in Craftsmanship: an empty slot of the chosen Type wants a Skill the Material leans toward, named at 1 star; otherwise the Skill is left to chance.
+- **Bench (BT-010, no tuning):** the checkpoint table gains relics forged, relics placed and gold on forging (cumulative) beside Materials held; a forge section prints the Smithy count, the first forge week, forges per seed and the share aimed, gold on forging and its share of home spending, how long each Material was held before its forge, and the roster's best skill at the forge against the Material's threshold (met, over by 3+, short 1-2, short 3+): the hoarding signal.
+- **AI prompts:** the material and forge calls already carried D-0427's shapes (found qualities with Attribute, Types, leanings, the forged Skill qualities, traits; no subtypes, no Gear). Two wording fixes: a relic Type is worded as a thing the model can picture (`typeWord`: "a piece of furniture", "a provision: a meal, a brew or a remedy"), and the forge call says a relic may be carried, kept in a room or set in a workshop (D-0431's equipped slot), not only placed. The AI does not pick slot Types (forge.md: not yet), so no prompt names one.
+
+## Consequences
+
+Both UIs place a new relic from the forge's reveal and from Stock, with the asked Type and the score change in view; the merc card shows both slots with their asks (an unopened room slot says which Type it will take), building tiles show their asked Type or relic. design/forge.md's status line and "Open" record what the build does; ui-ai.md's Forge and Stock rows follow. Still open for the designer: everything in forge.md "Open"; whether the Reward screen should point to the forge when a Material comes home.

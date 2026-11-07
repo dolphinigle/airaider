@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { P, choices, newGame, step, xpToNext } from '../engine/index';
+import { P, choices, forgePreview, newGame, step, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setProfile, stallGoldPerWp, wantedGoal } from './policy';
@@ -62,7 +62,13 @@ interface WeekSeen {
   size: number;            // BT-003: the board's squad size that week
   odds: Partial<Record<Difficulty, { win: number; downs: number }>>; // BT-003: the shown odds of each card for the squad a player would send, when the week began
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
+  forge: ForgeSeen[];      // D-0427, BT-010: each relic forged this week
+  forged: number;          // relics forged so far (cumulative), the gold spent on forging so far, relics placed so far (tally place)
+  forgeGold: number;
+  placed: number;
 }
+/** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
+interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
 
 interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; stuck: string | null; errors: string[]; steps: number; final: GameState }
 
@@ -132,6 +138,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let checks: number[] = [], passed = 0;
   let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
+  let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
+  const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
     const cs = choices(s), c = autoPick(s, cs);
@@ -139,8 +147,14 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
     if (c.id === 'end') goal = goalGap(s, seen);
     const before = s.gold, hist = s.history.length, stock0 = s.stock;
+    const fp = c.cmd.t === 'forge' ? forgePreview(s, c.cmd) : null; // BT-010: the forge's numbers as the player saw them
     const r = step(s, c.cmd);
     steps++;
+    if (fp && r.events.some(e => e.t === 'forge')) {
+      forges.push({ gold: before - r.state.gold, level: fp.forger.level, threshold: fp.threshold, held: s.week - (matSeen.get(fp.material.id) ?? s.week), aimed: fp.aimed });
+      forged++; forgeGold += before - r.state.gold;
+    }
+    for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
     for (const e of r.events) if (e.t === 'error') { weekErrors++; if (errors.length < 10) errors.push(`week ${s.week} [${c.id}]: ${e.text}`); }
     const after = r.state;
@@ -170,8 +184,9 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
       const requests = log.contracts?.gold ?? 0;
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
-      seen.push({ odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
-      checks = []; passed = 0; odds = {};
+      placed += log.tally.place ?? 0;
+      seen.push({ forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0; odds = {}; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
@@ -247,7 +262,8 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['star', w => w.log.starAvg], ['Morale', w => w.log.moraleAvg], ['MoLv', w => w.log.moraleLevelAvg], ['walled', w => w.moraleWalled], ['xpShort', w => w.xpShort],
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
-    ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
+    ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
+    ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
   const head = ['wk', ...cols.map(c => c[0])];
   const rows = marks.map(m => [String(m), ...cols.map(([, f]) => r1(median(runs.map(r => r.weeks[m - 1]).filter(Boolean).map(w => f(w!)))))]);
@@ -287,6 +303,25 @@ function questTable(runs: SeedRun[]): string {
   return out.join('\n');
 }
 
+/**
+ * D-0427, BT-010 (no hoarding; numbers untuned): what the forge did, all seeds: relics forged and placed, gold on forging, Materials
+ * held, and the hoarding signals: how long a Material waited before its forge, and the roster's best skill at the forge against
+ * the Material's threshold (met, short, or over-levelled: past the threshold more skill gives nothing, so a player who waits for
+ * more skill gains nothing).
+ */
+function forgeTable(runs: SeedRun[]): string {
+  const fs = runs.flatMap(r => r.weeks.flatMap(w => w.forge)), n = Math.max(1, fs.length), last = runs.map(r => r.weeks.at(-1));
+  const share = (f: (x: ForgeSeen) => boolean): string => pct(fs.filter(f).length / n);
+  const held = fs.map(x => x.held).sort((a, b) => a - b), gold = runs.reduce((a, r) => a + (r.weeks.at(-1)?.forgeGold ?? 0), 0);
+  const spent = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.goldSpent, 0), 0);
+  const smithy = runs.filter(r => r.final.base.buildings.Smithy).length, first = runs.map(r => r.weeks.find(w => w.forge.length)?.week).filter((x): x is number => x != null);
+  return [
+    `Smithy built on ${smithy} of ${runs.length} seeds · first forge week (median) ${first.length ? median(first) : '-'} · relics forged ${fs.length} (${runs.map(r => r.weeks.at(-1)?.forged ?? 0).join(' ')} by seed), aimed at a Skill ${share(x => x.aimed)} · placed ${runs.reduce((a, r) => a + (r.weeks.at(-1)?.placed ?? 0), 0)} · Materials held at the end ${last.map(w => w?.log.materials ?? 0).join(' ')}`,
+    `gold on forging ${gold} (${pct(gold / Math.max(1, spent))} of the gold spent at home), ${r1(gold / n)} a forge`,
+    `BT-010 hoarding signals: a Material held before its forge ${held.length ? `median ${median(held)} wk, 90th ${held[Math.floor(0.9 * (held.length - 1))]} wk, max ${held.at(-1)}` : '-'} · best skill at the forge vs the threshold: met ${share(x => x.level >= x.threshold)} (over by 3+ ${share(x => x.level - x.threshold >= 3)}), short 1-2 ${share(x => x.threshold - x.level >= 1 && x.threshold - x.level <= 2)}, short 3+ ${share(x => x.threshold - x.level >= 3)}`,
+  ].join('\n');
+}
+
 export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string): void {
   const applied = applySets(sets);
   if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
@@ -298,6 +333,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(trackTable(runs, weeks));
   console.log('\nQuests:');
   console.log(questTable(runs));
+  console.log('\nThe forge (D-0427, BT-010):');
+  console.log(forgeTable(runs));
   console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
   console.log(avenueTable(runs, weeks));
   const totalWeeks = runs.reduce((a, r) => a + r.weeks.length, 0), secs = runs.reduce((a, r) => a + r.seconds, 0);

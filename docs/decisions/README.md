@@ -439,4 +439,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0430](D-0430-a-material-s-reveal-call-picks-its-non-wild-found-qualities-.md) | A Material's reveal call picks its non-wild found qualities from an engine deal | accepted | claude | 2026-11-07 |
 | [D-0431](D-0431-type-gated-slot-build-readings-s2-dealt-asks-the-equipped-sl.md) | Type-gated slot build readings (S2): dealt asks, the equipped slot, relic effects, migration | accepted | claude | 2026-11-07 |
 | [D-0432](D-0432-s2-review-readings-a-building-s-random-want-is-never-a-style.md) | S2 review readings: a building's random want is never a Style; migrated buildings keep a random want; HP follows an equipped CON change | accepted | claude | 2026-11-07 |
+| [D-0433](D-0433-s3-build-readings-the-forge-screen-layout-the-relic-assignme.md) | S3 build readings: the forge screen layout, the relic assignment from the forge reveal and Stock, the auto-player's swaps and free aim, the bench's forge signals | accepted | claude | 2026-11-07 |
 <!-- index:end -->

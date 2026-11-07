@@ -13,6 +13,7 @@ import type { Choice, ForgeDraft, GameEvent, GameState, Material, Quality, Relic
 import { err, idNum, newId, round1, tally } from '../util';
 import { forgeRequest, materialLead, materialName, relicName, starText } from '../text';
 import { baseLevel, levelStarCap, rollStar } from './index';
+import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
 
 // ------------------------------------------------------------ the gate
 
@@ -138,6 +139,29 @@ const previewOf = (p: ForgePreview): Record<string, unknown> => ({
   threshold: p.threshold, forger: p.forger.name, skill: p.forger.skill, level: p.forger.level, short: p.short, why: p.why,
 });
 
+/**
+ * D-0426 item 5 (the E-0103 mock's "where it would fit"): the relic a draft is expected to make, for the slot fits before committing:
+ * its Type, the expected Craftsmanship, the found qualities and a named Skill quality. An unaimed Skill quality, a bonus one and
+ * the traits are rolled on commit, so they are left out.
+ */
+export function draftRelic(s: GameState, d: ForgeDraft): Relic | null {
+  const p = forgePreview(s, d);
+  if (!p) return null;
+  const g = p.material, q = p.draft;
+  return {
+    id: '', name: `${g.name} as a ${q.type}`, type: q.type, star: g.star, level: g.level, craftsmanship: round1(p.expected),
+    qualities: [...g.qualities.map(x => ({ ...x })), ...(q.skill ? [{ group: 'Skill' as const, value: q.skill, star: q.stars }] : [])], traits: [], slot: null, text: '',
+  };
+}
+/** The forged relic against the Craftsmanship shown before the forge: lucky (half a star or more over), unlucky, or about as expected. */
+export const luckText = (craftsmanship: number, expected: number): 'lucky' | 'unlucky' | 'about as expected' =>
+  craftsmanship - expected >= 0.5 ? 'lucky' : craftsmanship - expected <= -0.5 ? 'unlucky' : 'about as expected';
+/** D-0426 item 5: the relic the forge just made (null once it is gone: sold), with the Craftsmanship shown before it. */
+export function lastForged(s: GameState): { relic: Relic; expected: number; luck: string } | null {
+  const f = s.roster.forged, r = f && s.roster.relics.find(x => x.id === f.relic);
+  return f && r ? { relic: r, expected: f.expected, luck: luckText(r.craftsmanship, f.expected) } : null;
+}
+
 // ------------------------------------------------------------ the draw (forge.md rules 3, 4, 6)
 
 /** A standard normal from s.rng (Box-Muller, two draws). */
@@ -175,9 +199,10 @@ function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
   s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);
   s.roster.relics.push(relic);
   s.roster.draft = null;
+  s.roster.forged = { relic: id, expected: round1(p.expected) }; // D-0426 item 5: the reveal and its place choices on the forge screen
   tally(s, 'forge');
   forgeRequest(s, relic, g.name);
-  const luck = craftsmanship - p.expected >= 0.5 ? 'lucky' : craftsmanship - p.expected <= -0.5 ? 'unlucky' : 'about as expected';
+  const luck = luckText(craftsmanship, p.expected);
   const used = p.forger.unit ? `${p.forger.name}'s ${p.forger.skill} ${p.forger.level}` : `nobody's ${p.forger.skill}`;
   ev.push({
     t: 'forge', material: g.id, relic: id, expected: round1(p.expected), craftsmanship,
@@ -206,8 +231,8 @@ export function forgeChoices(s: GameState): Choice[] {
   };
   RELIC_TYPES.forEach((type, i) => {
     if (type === d.type) return;
-    const b = bestForger(s, type);
-    draftChoice(`fty${i + 1}`, `Type ${type}${g.affinities.includes(type) ? ' (an affinity: free)' : ' (off affinity: +½★ cost)'}, best ${b.name} ${b.skill} ${b.level}`, { ...d, type });
+    const b = bestForger(s, type), n = askedBy(s, type);
+    draftChoice(`fty${i + 1}`, `Type ${type}${g.affinities.includes(type) ? ' (an affinity: free)' : ' (off affinity: +½★ cost)'}, best ${b.name} ${b.skill} ${b.level}${n.open ? `, ${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `, ${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : ', no open slot takes it'}`, { ...d, type });
   });
   if (d.skill) draftChoice('fsk0', 'Skill quality left to chance (usually a leaning, 1★)', { ...d, skill: null, stars: 1 });
   RELIC_SKILLS.forEach((k, i) => { if (k !== d.skill) draftChoice(`fsk${i + 1}`, `Skill quality ${k}${g.leans.includes(k) ? ' (leans: cheaper)' : ''} ${starText(d.skill ? d.stars : 1)}`, { ...d, skill: k, stars: d.skill ? d.stars : 1 }); });
@@ -217,12 +242,27 @@ export function forgeChoices(s: GameState): Choice[] {
   return out;
 }
 
+/** D-0426 item 5: the open slots that take a Type: empty ones, and all of them (a relic there would be swapped out). */
+export function askedBy(s: GameState, type: RelicType): { open: number; all: number } {
+  const xs = openSlots(s).filter(x => slotAsk(s, x).includes(type));
+  return { open: xs.filter(x => !relicIn(s, x)).length, all: xs.length };
+}
+
 /** D-0427 (forge.md): the forge screen's text, for both UIs: the Materials, the picks so far, who lends the skill, the costs, and why it cannot forge. */
 export function forgeLines(s: GameState): string[] {
   const ro = s.roster, out = ['The forge (D-0427): pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
   if (!forgeOpen(s)) return [...out, 'Build the Smithy to forge.'];
   out.push(`Materials (${ro.materials.length}):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
   if (!ro.materials.length) out.push('  none: Materials drop from quests and sell at the Market.');
+  const last = lastForged(s);
+  if (last) { // D-0426 item 5: the reveal, and where the new relic can go (its place choices are listed with the forge's)
+    const r = last.relic;
+    out.push(
+      `Just forged: ${r.name}, a ${r.type}: Craftsmanship ${starText(r.craftsmanship)}, ${last.luck} (shown ${last.expected}★, Material ${starText(r.star)})`,
+      `  ${r.qualities.map(qualityText).join(', ')}; ${r.traits.length ? `traits ${r.traits.map(traitText).join(', ')}` : 'no traits'}`,
+      ...(r.slot ? [`  Placed in ${slotName(s, r.slot)}.`] : [`  Where it fits (place it with the rel choices below, or later from the Stock screen):`, ...fitLines(s, r, '    ')]),
+    );
+  }
   const d = normDraft(s, ro.draft), p = d && forgePreview(s, d);
   if (!d || !p) return [...out, 'Pick a Material below (fm<n>).'];
   const g = p.material;
@@ -234,6 +274,8 @@ export function forgeLines(s: GameState): string[] {
     `  Expected Craftsmanship ${round1(p.expected)}★, typically ${round1(p.low)} to ${round1(p.high)} (68% of results) · gold ${p.gold}${p.why ? ` · cannot forge: ${p.why}` : ''}`,
     `  Rolled on commit, not aimable: 0 to 2 traits (${P.forge.traitCount.map((w, i) => `${i}: ${w}%`).join(', ')}) and a ${Math.round(P.forge.bonusSkill * 100)}% chance of a bonus second Skill quality at 1★.`,
     `  ${previewText(p)}`,
+    `  Where it would fit (expected; the traits and an unaimed Skill quality come on commit):`,
+    ...fitLines(s, draftRelic(s, d)!, '    '),
   );
   return out;
 }
@@ -242,7 +284,7 @@ export function forgeLines(s: GameState): string[] {
 export function applyForgeCommand(s: GameState, cmd: { t: 'forgeDraft' | 'forge' } & ForgeDraft, ev: GameEvent[]): void {
   const { t: _t, ...draft } = cmd, d = normDraft(s, draft);
   if (!d || !forgeOpen(s)) return err(ev, 'Cannot forge that now.');
-  if (cmd.t === 'forgeDraft') { s.roster.draft = d; return; }
+  if (cmd.t === 'forgeDraft') { s.roster.draft = d; s.roster.forged = null; return; }
   const p = forgePreview(s, d)!;
   if (p.why) return err(ev, `Cannot forge: ${p.why}.`);
   forge(s, p, ev);

@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf, awayIds, loansOf } from '../../engine/index';
+import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf, awayIds, loansOf, relicIn, slotOpen } from '../../engine/index';
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
@@ -37,10 +37,17 @@ function Tile({ s, b, cs, send, hit }: { s: GameState; b: BuildingState; hit?: b
           {!b.jobs.length && <span className="note small">{rooms || (b.name === 'War Room' ? 'the quest board' : 'no Job')}</span>}
         </div>
         {jobNames && <span className="note small">{jobNames}{!hasSlots ? ' · slot locked' : ''}</span>}
+        {b.relicAsk.length > 0 && <RelicTag s={s} b={b} />}
         {idle && <span className="flag">idle: {workers.length ? 'worker away' : 'no worker'}</span>}
       </div>
     </button>
   );
+}
+
+/** D-0427: a building's relic slot on its tile: the relic in it, else the Type it takes (closed until the Relic slots research). */
+function RelicTag({ s, b }: { s: GameState; b: BuildingState }) {
+  const slot = { kind: 'building', building: b.name } as const, r = relicIn(s, slot);
+  return <span className="note small" title={slotOpen(s, slot) ? 'Relic slot' : 'Relic slot closed: research Relic slots'}>🏺 {r ? r.name : `takes ${b.relicAsk.join(' or ')}`}{slotOpen(s, slot) ? '' : ' (closed)'}</span>;
 }
 
 function BuildPanel({ s, cs, send, close }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { close: () => void }) {

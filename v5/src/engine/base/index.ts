@@ -14,10 +14,11 @@ import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, buildingMods, fitsSlot, relicIn } from './rules';
 import { makeBuilding } from './actions';
+export type { SlotFit } from './actions';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
-export { applyBaseCommand, awayCost, baseChoices, dreadStatus, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
+export { applyBaseCommand, awayCost, baseChoices, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
 export { claimRungs, nextRung, rung, rungsPaid } from './ladder';
 export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,

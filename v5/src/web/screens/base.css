@@ -159,3 +159,38 @@
 .chip.served { background: var(--ok-soft); border-color: var(--ok); color: #1f5536; }
 @media (max-width: 800px) { .splashimg { max-height: 320px; } }
 .sheet .tbl td:first-child { white-space: nowrap; }
+
+/* the forge (D-0427; the E-0103 mock's three columns, one on a phone) and the relic assignment (D-0426 item 5) */
+.forge { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1.1fr); gap: 12px; align-items: start; }
+@media (max-width: 1100px) { .forge { grid-template-columns: minmax(0, 1fr); } }
+.fcol { display: grid; gap: 12px; min-width: 0; }
+.matcard { display: grid; gap: 4px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; }
+button.matcard { cursor: pointer; }
+button.matcard:hover { border-color: var(--brass); }
+.matcard.sel { border-color: var(--brass); box-shadow: inset 4px 0 0 var(--brass); background: #fffaf0; }
+.qchips { display: flex; flex-wrap: wrap; gap: 3px; }
+.qchips .chip { margin: 0; }
+.chip.q { background: var(--panel); }
+.chip.hit { background: var(--ok-soft); border-color: var(--ok); color: #1f5536; font-weight: 700; }
+.chip.aff { background: transparent; border-style: dashed; border-color: var(--muted); color: var(--muted); }
+.chip.lean { background: transparent; border-style: dashed; border-color: var(--brass); color: #6e5216; }
+.chip.tr { background: #f1eaf8; border-color: #6b3fa0; color: #4f2a7c; }
+.frow { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px; align-items: center; }
+.frow label { color: var(--muted); font-size: .86rem; }
+.frow .csel { max-width: 100%; }
+@media (max-width: 500px) { .frow { grid-template-columns: minmax(0, 1fr); gap: 3px; } }
+.fwho { background: var(--brass-soft); border-radius: 6px; padding: 5px 9px; font-size: .88rem; }
+.prev { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 6px; }
+.bigstar { font: 600 1.6rem var(--mono); color: var(--brass); font-variant-numeric: tabular-nums; }
+.btn.wide { width: 100%; }
+.relcard { border: 2px solid var(--brass); border-radius: 9px; padding: 10px 12px; background: var(--panel); display: grid; gap: 6px; min-width: 0; }
+.relcard .bigstar { font-size: 1.25rem; }
+.box.reveal { border: 2px solid var(--gold); }
+.lucky { color: var(--ok); font-weight: 800; }
+.unlucky { color: var(--blood); font-weight: 800; }
+.irow.best { background: var(--brass-soft); border-radius: 6px; padding-inline: 6px; }
+.fitlist { display: grid; gap: 0; }
+.fitrow { display: grid; gap: 3px; padding: 7px 0; border-top: 1px solid var(--line); }
+.fitrow:first-child { border-top: 0; }
+.fitscore { font-weight: 700; }
+.offlist summary { cursor: pointer; padding-top: 6px; }

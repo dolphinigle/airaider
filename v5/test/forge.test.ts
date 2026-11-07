@@ -3,14 +3,15 @@
 // the result relic, and the screen's choices.
 import { describe, expect, it } from 'vitest';
 import { aiRequests, choices, newGame, P, step } from '../src/engine';
-import { makeBuilding } from '../src/engine/base';
+import { RELIC_NODE, makeBuilding, slotFits } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
-  bestForger, firstDraft, forgeGold, forgePreview, forgeStarCap, forgeThreshold, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
+  bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, forgePreview, forgeStarCap, forgeThreshold, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
   traitMorale, traitPrestige, traitSlot,
 } from '../src/engine/roster';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
-import type { AiRequest, ForgeDraft, GameEvent, GameState, Material } from '../src/engine/types';
+import type { AiRequest, ForgeDraft, GameEvent, GameState, Material, Relic } from '../src/engine/types';
+import { round1 } from '../src/engine/util';
 import { materialLead, materialName, materialRequest } from '../src/engine/text';
 import { materialPrompt } from '../src/ai/prompts/material';
 
@@ -339,5 +340,72 @@ describe('D-0427, mercs.md: a Material is identified with the merc picker', () =
     forged.ai.requests.push(req); // a reply that comes back late
     const after = step(forged, { t: 'aiText', id: req.id, out: { style: req.picks[0]!.deal[1]!, name: 'Late Name', line: 'A late line about the stuff.' } }).state;
     expect(after.roster.relics.at(-1)).toEqual(relic);
+  });
+});
+
+describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)', () => {
+  /** A forge game with building slots open and a Material whose first affinity the Work Yard takes. */
+  function slotGame(): { s: GameState; g: Material; ask: string } {
+    const { s, g } = forgeGame(5);
+    s.base.relicSlots = true;
+    s.base.prestige.entries.push({ id: 'pe998', kind: 'research', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: 0, disabled: false, eff: 1, week: 1 });
+    const ask = s.base.buildings['Work Yard']!.relicAsk[0]!;
+    g.affinities = [ask];
+    return { s, g, ask };
+  }
+  it('the forge keeps the new relic as its reveal, lists its place choices only (no take-outs), and the next draft clears it', () => {
+    const { s, g } = slotGame();
+    const t = forgeIt(s, firstDraft(g)).s, r = t.roster.relics.at(-1)!;
+    expect(t.roster.forged).toEqual({ relic: r.id, expected: round1(forgePreview(s, firstDraft(g))!.expected) });
+    expect(lastForged(t)!.relic.id).toBe(r.id);
+    const place = choices(t).filter(c => c.cmd.t === 'placeRelic');
+    expect(place.length).toBeGreaterThan(0);
+    expect(place.every(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id)).toBe(true);
+    expect(place.some(c => c.cmd.t === 'placeRelic' && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')).toBe(true);
+    expect(choices(t).some(c => c.cmd.t === 'unplaceRelic')).toBe(false);
+    const lines = forgeLines(t).join('\n');
+    expect(lines).toMatch(new RegExp(`Just forged: ${r.name}`));
+    expect(lines).toMatch(/Work Yard \(takes /);
+    const placed = send(t, place.find(c => c.cmd.t === 'placeRelic' && c.cmd.slot.kind === 'building')!.cmd).s;
+    expect(placed.roster.relics.at(-1)!.slot).not.toBeNull();
+    expect(forgeLines(placed).join('\n')).toMatch(/Placed in /);
+    const other = { ...g, id: 'g777', name: 'Other stuff' };
+    placed.roster.materials.push(other);
+    const next = send(placed, { t: 'forgeDraft', ...firstDraft(other) }).s;
+    expect(next.roster.forged).toBeNull();
+    expect(choices(next).some(c => c.cmd.t === 'placeRelic')).toBe(false);
+  });
+  it('the Stock screen places any loose relic into a fitting slot, and over a placed one it is a swap with the score change', () => {
+    const { s, ask } = slotGame();
+    const mk = (id: string, craftsmanship: number): Relic => ({ id, name: `Relic ${id}`, type: ask as Relic['type'], star: 3, level: 6, craftsmanship, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push(mk('r501', 2), mk('r502', 3));
+    s.screen = { name: 'stock', from: 'base' };
+    const cs = choices(s).filter(c => c.cmd.t === 'placeRelic');
+    expect(new Set(cs.map(c => (c.cmd as { relic: string }).relic))).toEqual(new Set(['r501', 'r502']));
+    const wy = (rel: string) => cs.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === rel && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')!;
+    expect(wy('r501').label).toMatch(new RegExp(`takes ${ask}`));
+    const t = send(s, wy('r501').cmd).s;
+    const swap = choices(t).find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === 'r502' && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')!;
+    expect(swap.label).toMatch(/replaces Relic r501, score 2 → 3/);
+    expect(swap.preview).toMatchObject({ score: 3, gain: 1, ask: [ask] });
+    const u = send(t, swap.cmd).s;
+    expect(u.roster.relics.find(r => r.id === 'r502')!.slot).toEqual({ kind: 'building', building: 'Work Yard' });
+    expect(u.roster.relics.find(r => r.id === 'r501')!.slot).toBeNull();
+    expect(choices(u).some(c => c.cmd.t === 'unplaceRelic')).toBe(false); // take-outs stay on the slot's own screen
+  });
+  it('slotFits: fitting slots first with score and gain, an equipped slot by its effect, an empty room asks nothing; draftRelic names only the aimed Skill', () => {
+    const { s, g, ask } = slotGame();
+    const r: Relic = { id: 'r600', name: 'R', type: ask as Relic['type'], star: 2, level: 6, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' };
+    const fs = slotFits(s, r);
+    const firstOff = fs.findIndex(f => !f.fits);
+    expect(fs.slice(0, firstOff < 0 ? fs.length : firstOff).every(f => f.fits)).toBe(true);
+    const wy = fs.find(f => f.slot.kind === 'building' && f.slot.building === 'Work Yard')!;
+    expect(wy).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
+    for (const f of fs) expect(f.ask.length).toBeGreaterThan(0);
+    for (const f of fs.filter(x => x.slot.kind === 'equip')) expect(f.score).toBeNull();
+    const aimed = draftRelic(s, { ...firstDraft(g), skill: g.leans[0]!, stars: 1 })!, plain = draftRelic(s, firstDraft(g))!;
+    expect(aimed.qualities.filter(q => q.group === 'Skill').map(q => q.value)).toEqual([g.leans[0]]);
+    expect(plain.qualities.some(q => q.group === 'Skill')).toBe(false);
+    expect(plain.craftsmanship).toBe(round1(forgePreview(s, firstDraft(g))!.expected));
   });
 });

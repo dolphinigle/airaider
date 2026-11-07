@@ -4,7 +4,7 @@
 
 import type { MaterialReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { SYSTEM, an, gloss, list, obj, str, strEnum, type Schema } from './common';
+import { SYSTEM, gloss, list, obj, str, strEnum, typeWord, type Schema } from './common';
 
 const ASK: Record<string, string> = { Style: 'its look', Element: 'the power it carries', Attribute: 'what it lends whoever bears it' };
 const ATTR: Record<string, string> = { STR: 'strength', DEX: 'deftness', INT: 'wits', CHA: 'charm', CON: 'toughness' };
@@ -14,7 +14,7 @@ export function materialPrompt(r: MaterialReq): AiPrompt {
   const lines = [
     r.found ? `A rare material for the company's forge, first seen as ${r.found}.` : `A rare material for the company's forge, a kind of ${r.stuff}.`,
     ...(r.qualities.length ? [`It carries ${list(r.qualities)}.`] : []),
-    `A smith could make it into ${r.types.map(t => an(t)).join(' or ')}; it suits ${r.leans.map(m => gloss(m)).join(' or ')} work.`,
+    `The forge could make it into ${r.types.map(typeWord).join(', or ')}; it suits ${r.leans.map(m => gloss(m)).join(' or ')} work.`,
     '',
   ];
   for (const q of picks) {

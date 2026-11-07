@@ -152,6 +152,7 @@ export interface RosterState {
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
   draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
+  forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared by the next draft
   fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' }[];
 }
 

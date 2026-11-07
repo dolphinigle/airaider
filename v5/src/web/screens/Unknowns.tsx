@@ -4,11 +4,11 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freeCells, freeRooms, materialSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freeCells, freeRooms, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, relicWhere } from './parts';
+import { MaterialCard, Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept as a thrall)', material: 'material (forge at the Smithy)' };
@@ -74,7 +74,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
           <h3>Materials</h3>
           {ro.materials.length ? ro.materials.map(g => {
             const sell = sellOf(g.id);
-            return <div key={g.id} className="irow"><span><b>{g.name}</b> <Stars n={g.star} /> <span className="note">{materialSummary(g)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
+            return <MaterialCard key={g.id} g={g}>{sell && <span className="row end"><ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn></span>}</MaterialCard>;
           }) : <p className="note">None identified.</p>}
           <p className="note small">Forge one into a relic at the Smithy's forge (Base › Forge){s.base.buildings.Smithy ? '' : ' once a Smithy stands'}.</p>
         </div>
@@ -84,7 +84,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
             const sell = sellOf(r.id);
             return <div key={r.id} className="irow"><span><b>🏺 {r.name}</b> <Stars n={r.star} /> <span className="note">{relicSummary(r)} · {relicWhere(s, r)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
           }) : <p className="note">None yet.</p>}
-          <p className="note small">Relics go into slots on building cards, rooms and cells.</p>
+          <p className="note small">Each slot takes the Type it asks; place a loose relic from the Stock screen (Relics), a building card, a room or the merc card.</p>
         </div>
         {ro.thralls.length > 0 && (
           <div className="box">

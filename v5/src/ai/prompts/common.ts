@@ -47,6 +47,12 @@ export const list = (xs: readonly string[]): string => xs.join(', ');
 /** a count in words (the model never sees a digit, D-0278) */
 export const num = (n: number): string => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] ?? 'several';
 export const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
+/** D-0427: a relic Type as a thing the model can picture, with its article ("a piece of furniture", "a provision: a meal, a brew or a remedy") */
+export const TYPE_WORD: Record<string, string> = {
+  furniture: 'a piece of furniture', decor: 'a piece of decor', tool: 'a tool', literature: 'a book or scroll', baubles: 'a bauble',
+  restraint: 'a restraint', equipment: 'a piece of gear to wear or wield', provision: 'a provision: a meal, a brew or a remedy',
+};
+export const typeWord = (t: string): string => TYPE_WORD[t.toLowerCase()] ?? an(t);
 
 // ------------------------------------------------------------ JSON schema helpers (strict structured outputs: every key required, no extras)
 // The model writes the keys in schema order, so a field that follows from another comes after it.
