@@ -2,6 +2,7 @@
 //   <dir>/food-forecast.json: week 6 (winter forecast on the top bar), a staffed Mess Hall that has fed the mercs before, no food in
 //     stock, one merc Hungry (1 short week) and one a short week from leaving (2): End week and the Week plan warn of it
 //   <dir>/food-winter.json: week 10, a winter week (no food gathered, the Market's food at the winter price), with a Market
+//   <dir>/food-grace.json: week 6, no Mess Hall and Food not counting yet (D-0440): End week's bar names the week Food counts from
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { newGame } from '../../src/engine';
@@ -32,4 +33,7 @@ w.stock = { wood: 6, vegetables: 4 };
 w.base.buildings.Market = makeBuilding('Market', 6);
 w.quest.market = restockMarket(w);
 writeFileSync(join(dir, 'food-winter.json'), JSON.stringify(w));
-console.log(join(dir, 'food-forecast.json'), join(dir, 'food-winter.json'));
+const g = newGame({ seed: 7 }); // D-0440: week 6, no Mess Hall, the grace not ended: End week says from which week Food counts
+g.phase = 'plan'; g.screen = { name: 'base' }; g.week = 6; g.events.active = [];
+writeFileSync(join(dir, 'food-grace.json'), JSON.stringify(g));
+console.log(join(dir, 'food-forecast.json'), join(dir, 'food-winter.json'), join(dir, 'food-grace.json'));

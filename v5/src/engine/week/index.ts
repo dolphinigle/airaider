@@ -221,10 +221,11 @@ function endChoice(s: GameState): Choice {
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
   const hunger = hungerPreview(s, expected), cal = calendarView(s);
+  const grace = foodCountNote(s) && P.food.countBy - s.week <= P.calendar.forecastWeeks ? foodCountNote(s) : null; // D-0440: the grace's end, as near as the winter's forecast
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if Food is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : '; this week looks fed'})`),
     ...(hunger.some(h => !h.leaving) ? [`Hungry: ${hunger.filter(h => !h.leaving).map(h => h.name).join(', ')}`] : []),
-    ...(foodCountNote(s) && P.food.countBy - s.week <= P.calendar.forecastWeeks ? [foodCountNote(s)!] : []), // D-0440: the grace's end, as near as the winter's forecast
+    ...(grace ? [grace] : []),
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
@@ -232,7 +233,7 @@ function endChoice(s: GameState): Choice {
     ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, grace, forecast: cal.forecast } };
 }
 
 export interface HungerLine { unit: string; name: string; streak: number; leaving: boolean; shortNow: boolean; text: string }

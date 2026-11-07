@@ -155,7 +155,9 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(weekPlan(s).warnings.some(w => note.test(w.text))).toBe(true); // the Week plan shows it from week 1
     expect(choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!.label).not.toMatch(note); // End week only near it
     s.week = P.food.countBy - P.calendar.forecastWeeks;
-    expect(choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!.label).toMatch(note);
+    const end = choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!;
+    expect(end.label).toMatch(note); // the CLI prints the label
+    expect((end.preview as { grace?: string }).grace).toMatch(note); // the GUI's End week bar draws the preview's grace line
     s.week = P.food.countBy - 1;
     s.stock = {}; // no Mess Hall and nothing to eat: no Food is served at all
     s = weekOn(s);

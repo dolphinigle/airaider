@@ -74,7 +74,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
   const end = byId(cs, 'end'), board = byId(cs, 'board');
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   const idle = idleUnits(s);
-  const pv = end?.preview as { idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null; hunger?: HungerLine[]; forecast?: string | null } | undefined;
+  const pv = end?.preview as { idle?: number; unserved?: { need: string; building: string }[]; short?: { good: string; have: number; need: number }[]; prestige?: { held: number; dims: { label: string; eff: number }[] } | null; hunger?: HungerLine[]; grace?: string | null; forecast?: string | null } | undefined;
   const builds = cs.filter(c => c.cmd.t === 'build').length;
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05);
   const hitBuildings = new Set(eventBanner(s).map(b => b.target.building)); // D-0406: the banner's building is outlined
@@ -111,6 +111,7 @@ export function BaseGrid({ s, cs, send }: ScreenProps) {
         <div className="note">
           {pv?.hunger?.filter(h => h.leaving).map(h => <span key={h.unit} className="warnline" data-testid="leaving">{h.name} WILL LEAVE if Food is short this week ({h.streak} short weeks in a row; {h.shortNow ? 'this week looks short' : 'this week looks fed'}). </span>)}
           {pv?.hunger?.some(h => !h.leaving) ? <span className="warnline">Hungry: {pv.hunger.filter(h => !h.leaving).map(h => h.name).join(', ')}. </span> : null}
+          {pv?.grace ? <span className="warnline" data-testid="grace">{pv.grace}. </span> : null}
           {pv?.forecast ? <span className="warnline">{pv.forecast}. </span> : null}
           {pv?.idle ? <span className="warnline">{pv.idle} with no Job. </span> : null}
           {pv?.unserved?.length ? <span className="warnline">Not served: {pv.unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}. </span> : null}

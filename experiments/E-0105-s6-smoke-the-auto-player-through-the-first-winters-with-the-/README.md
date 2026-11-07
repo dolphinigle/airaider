@@ -5,8 +5,8 @@ date: 2026-11-07
 status: done
 type: sim                 # sim | playtest | lab | judge | research
 question: Does the auto-player (D-0426 item 3 winter habits) get through the first winters on seeds 1 to 6 with no merc leaving over Food, and how much Food does it hold when a winter begins?
-verdict: Yes then; with the grace bounded (D-0440 re-run), seed 4 loses a merc in the first winter and 2 by week 40, the other 5 seeds 0. Before it, 0 of 6 seeds lost a merc over Food through three winters (40 weeks); Food stock the week before the first winter 0 to 20.5 (median 10.5), the second 16.4 to 36.9 (median 18.5); seed 5 came within one week (a streak of 2).
-decisions: [D-0439, D-0440]
+verdict: Yes. With the food-base habit (D-0441, re-run 2) all 6 seeds get through the first winter with no hungry merc and lose none over Food by week 40. With only the bounded grace (D-0440, re-run 1), seed 4 lost a merc in the first winter and 2 by week 40, the other 5 seeds 0. Before it, 0 of 6 seeds lost a merc over Food through three winters (40 weeks); Food stock the week before the first winter 0 to 20.5 (median 10.5), the second 16.4 to 36.9 (median 18.5); seed 5 came within one week (a streak of 2).
+decisions: [D-0439, D-0440, D-0441]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -140,6 +140,21 @@ A review found the grace above never closed for a base that stays short: the tab
 | 6 | 7 | 0 of 24, 0 | 0 |
 
 Every seed now faces the ladder in the first winter. Seed 4 fails it. Its Mess Hall was researched in week 2, but gold sat at 2 to 17 from week 3 (week 3 went on upgrades and two hires) until week 10, so the Mess Hall came in week 11 and the Farm in week 12. The stage's "survives the first winter on seeds 1 to 6" no longer holds on seed 4. An auto-player habit that saves for the Mess Hall and Farm before `countBy`, or a later `countBy`, is for the balance pass.
+
+## Re-run 2 with the food-base habit (D-0441, 2026-11-08)
+
+The S6 review asked that the stage meet its own acceptance again (the first winter on seeds 1 to 6). It also asked that the auto-player, not the balance pass, fix seed 4. D-0441 makes the food base a habit. From `HABITS.foodBaseAhead` (6) weeks before `countBy`, the Mess Hall and the Farm come first (the Farm first), and nothing else spends their gold. Their research is never disabled in a Prestige dip. The only Food server stays out of an Infirmary bed and, where another squad will do, off the squad. Same seeds, AI off, the auto-player to week 40 (a scratch loop like `winter.ts`, with the build weeks logged):
+
+| seed | Mess Hall / Farm / Market built (week) | Food counts from week | first winter: hungry merc-weeks, longest streak | left over Food by week 40 |
+|---|---|---|---|---|
+| 1 | 2 / 3 / 5 | 4 | 0 of 34, 0 | 0 |
+| 2 | 3 / 3 / 11 | 4 | 0 of 30, 0 | 0 |
+| 3 | 3 / 3 / 31 | 3 | 0 of 24, 0 | 0 |
+| 4 | 3 / 5 / none | 9 | 0 of 19, 0 | 0 |
+| 5 | 3 / 3 / 38 | 3 | 0 of 23, 0 | 0 |
+| 6 | 5 / 3 / 30 | 5 | 0 of 24, 0 | 0 |
+
+Every seed now gets through the first winter with nobody hungry. On the way there, three more ways to lose a merc came up, and D-0441 fixes each: a Prestige dip disabling the Farm's research (seed 6), the only Cook in an Infirmary bed (seed 6, week 24), and the only Cook on two quests in a row (seed 2). A push for the Market in a winter pinch was tried and dropped: the seeds passed without it, and it left the Contracts Office's Broker unstaffed (test/contracts.test.ts). `test/policy-winter.test.ts` now plays seeds 1 to 6.
 
 ## Next
 

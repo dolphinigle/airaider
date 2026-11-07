@@ -1,6 +1,7 @@
 // GUI check, Food leave and the calendar (D-0426): loads the saves `npx tsx test/gui/food-save.ts <dir>` writes. On the forecast save:
 // the top bar's season and winter forecast, End week's leave warning and Hungry line, the Week plan's warnings, the Roster's hunger
-// chips and the merc card's Hungry thought, then phone width; on the winter save: the top bar's "Winter now" and the Market's winter price.
+// chips and the merc card's Hungry thought, then phone width; on the winter save: the top bar's "Winter now" and the Market's winter price;
+// on the grace save (D-0440): End week's bar names the week Food counts from.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/food.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
@@ -82,6 +83,12 @@ await click('.door:has-text("Market")');
 await page.waitForSelector('text=Winter (D-0426)');
 check(true, 'the Market says food costs more in winter');
 await shot('market-winter');
+
+await load('food-grace.json');
+const grace = page.locator('[data-testid="grace"]');
+check((await grace.count()) === 1 && /Food counts from week 9/.test(await grace.innerText()), "End week's bar says from which week Food counts (D-0440)");
+await page.locator('.endbar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-endweek-grace.png`) });
+console.log(join(OUT, `f${String(n).padStart(2, '0')}-endweek-grace.png`));
 
 await browser.close();
 if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));

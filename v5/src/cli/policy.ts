@@ -22,7 +22,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
-  FOOD_GOODS, foodCounts, isHalt, nextHalt,
+  FOOD_GOODS, foodCounts, isHalt, nextHalt, loanedOut,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -59,6 +59,7 @@ export const HABITS = {
   finalistRuns: 24,       // ... played out this many times each (the shown odds play P.fight.oddsRuns; a pick needs less)
   soleJobCost: 0.03,      // win chance it gives up to keep home a unit that alone can work a Job
   awayNeedCost: 0.12,     // win chance it gives up for each need the squad leaves unserved (awayCost: the Mess Hall's only hand on a quest costs everyone 2 Morale and a level, BT-002, E-0068)
+  awayFoodCost: 0.5,      // ... and this much for a squad that takes every hand who could serve Food once it counts (D-0426: every merc has a short week)
   prestigeJobCost: 0.25,  // ... win chance it gives up for each Prestige building's Job whose every possible worker is on the squad, while Prestige held is the wall (idlePrestigeJobs)
   prestigeWallFree: 0.05, // ... Prestige is the wall when the free part of held is under this share of it (plus 5)
   awayPrestigeCost: 0.1,  // ... and, scaled by the share of Prestige held that the squad's absence drops, for the Prestige the leaving costs (the ladder's goal)
@@ -98,6 +99,9 @@ export const HABITS = {
   foodSlot: 99,           // D-0426: the Mess Hall's Server once Food counts toward leaving (above prestigeHoldSlot 98)
   winterAhead: 6,         // starts stockpiling a halted food good this many weeks before the halt (make-until targets, ticks, the Farm's hand, Market buys)
   winterMargin: 1.5,      // ... until the stock covers this many times its use from now to the halt's last week
+  foodBaseAhead: 6,       // D-0440: this many weeks before Food counts (P.food.countBy) a base with no Mess Hall, or none of its first item's makers (the Farm), puts them first
+  foodBasePush: 60,       // ... their research and build score this much more, and the player saves its gold (and Prestige) for them past HABITS.saveWeeks
+  foodMakerFirst: 10,     // ... the maker (the Farm) this much more again: its stock must grow before the winter, the Mess Hall serves it from stock
 };
 
 /** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
@@ -152,8 +156,10 @@ const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thral
 /** The Mess Hall's served Food goods (food only: Woodenware is not eaten) with each one's weekly draw by the mercs who have it. */
 function foodDraws(s: GameState): Map<string, number> {
   const out = new Map<string, number>();
-  if (!s.base.buildings['Mess Hall']) return out;
-  const items = servedItems(s, 'Food').filter(i => i.goods.length);
+  // D-0440: before the Mess Hall stands, once its food base is due, the first item's draw it will serve (the Farm stocks for it)
+  const due = !s.base.buildings['Mess Hall'] && s.week >= P.food.countBy - HABITS.foodBaseAhead;
+  if (!s.base.buildings['Mess Hall'] && !due) return out;
+  const items = (due ? needItems('Food').filter(i => i.tier === 1) : servedItems(s, 'Food')).filter(i => i.goods.length);
   for (const i of items) for (const g of i.goods) {
     if (!FOOD_GOODS.has(g)) continue;
     const eaters = s.roster.mercs.filter(m => !(s.base.noAccess[m.id] ?? []).includes(g)).length;
@@ -185,6 +191,29 @@ function winterNeed(s: GameState, g: string): number {
   return use * weeks * HABITS.winterMargin;
 }
 const category = (b: string): string => BUILDINGS[b]?.category ?? '';
+
+/**
+ * D-0440: the food base still missing: the Mess Hall unbuilt, and the makers of its first-tier Food item's goods (the Farm's
+ * vegetables) while no built building makes every good of one such item. Empty once both stand.
+ */
+function foodBaseMissing(s: GameState): Set<string> {
+  const out = new Set<string>(), tier = s.base.buildings['Mess Hall']?.tier ?? 1;
+  if (!s.base.buildings['Mess Hall']) out.add('Mess Hall');
+  const items = needItems('Food').filter(i => i.tier <= tier && i.goods.length);
+  const made = (g: string): boolean => !!GOODS[g]?.sources.some(x => s.base.buildings[x.building]);
+  if (!items.some(i => i.goods.every(made))) for (const i of items) for (const g of i.goods) for (const x of GOODS[g]?.sources ?? []) out.add(x.building);
+  return out;
+}
+/** D-0440: within HABITS.foodBaseAhead weeks of P.food.countBy (or past it), the food base a sensible player puts first (empty: none due). */
+const foodBaseDue = (s: GameState): Set<string> => (s.week >= P.food.countBy - HABITS.foodBaseAhead ? foodBaseMissing(s) : new Set());
+/** The top food-base purchase (research or build) while one is due: the goal the player saves for. */
+const foodBaseGoal = (s: GameState): Candidate | undefined => (foodBaseDue(s).size ? candidates(s).find(c => c.kind !== 'node' && c.kind !== 'enable' && foodBaseDue(s).has(c.building)) : undefined);
+/** Gold the due food base still costs to build: the Mess Hall and the cheapest maker; 0 when none is due. */
+function foodBaseGold(s: GameState): number {
+  const due = [...foodBaseDue(s)], gold = (b: string): number => buildCost(b).gold;
+  const makers = due.filter(b => b !== 'Mess Hall').map(gold);
+  return (due.includes('Mess Hall') ? gold('Mess Hall') : 0) + (makers.length ? Math.min(...makers) : 0);
+}
 
 /** How much a merc is worth keeping: level, star, battle skills, its best work skill star; injuries count against it. */
 export function mercScore(m: Merc): number {
@@ -307,6 +336,14 @@ function combos<T>(xs: T[], k: number): T[][] {
   return [...combos(t, k - 1).map(c => [h, ...c]), ...combos(t, k)];
 }
 
+/** D-0426: once Food counts, does this squad (with the mercs on loan) take every unit who could work the Mess Hall's Server? */
+function takesServers(s: GameState, squad: string[]): boolean {
+  const server = JOBS['Mess Hall']?.find(j => j.kind === 'worker');
+  if (!server || !s.base.buildings['Mess Hall'] || !foodCounts(s)) return false;
+  const gone = new Set([...squad, ...loanedOut(s)]), can = allUnits(s).filter(u => canWork(u, server));
+  return can.length > 0 && can.every(u => gone.has(u.id));
+}
+
 /**
  * The squad a player would send on this quest: among the top few fighters, the combination the estimate likes best (it reads
  * the quest's Weak/Resist and mods through each merc's abilities), less a little for each Job at home only a goer can work.
@@ -330,7 +367,8 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
     const away = awayCost(s, squad), held = Math.max(1, s.base.prestige.held);
     // BT-002/BT-001 (E-0068): a squad that takes the only hand off a need building or a Prestige building costs the whole base that week
-    const home = HABITS.awayNeedCost * away.needs.length + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad);
+    // D-0426: once Food counts, a squad with every hand who could serve it leaves each merc a short week (a third in a row and one leaves)
+    const home = HABITS.awayNeedCost * away.needs.length + (takesServers(s, squad) ? HABITS.awayFoodCost : 0) + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad);
     const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0) - home;
     return { squad, win: e.win, downs: e.downs, checks, v };
   };
@@ -422,9 +460,13 @@ function rewardPick(s: GameState, cs: Choice[]): Choice | undefined {
 
 // ------------------------------------------------------------ base tasks
 
-/** Entries the base can't run without: Prestige buildings (they hold the rest up) and the Mess Hall (Food has a penalty). */
+/**
+ * Entries the base can't run without: Prestige buildings (they hold the rest up), the Mess Hall (Food has a penalty) and, D-0440
+ * (a merc short of Food leaves), the food base still missing (the Farm's research before it stands) and the makers of the Food served.
+ */
 const essential = (s: GameState, e: { building: string }): boolean =>
-  category(e.building) === 'Prestige' || e.building === 'Mess Hall' || (e.building === 'Infirmary' && s.roster.mercs.some(m => m.injuries.length));
+  category(e.building) === 'Prestige' || e.building === 'Mess Hall' || (e.building === 'Infirmary' && s.roster.mercs.some(m => m.injuries.length))
+  || foodBaseMissing(s).has(e.building) || [...foodDraws(s).keys()].some(g => !!GOODS[g]?.sources.some(x => x.building === e.building));
 
 /**
  * Held below in use (a Prestige dip): Disable the newest non-essential entry, so the shortfall never reaches the Prestige
@@ -480,7 +522,7 @@ function unknownsAct(s: GameState): Act | null {
 function roomAct(s: GameState): Act | null {
   const at: Target = { screen: 'building', id: 'Dormitory' };
   const c = peek(s, at).find(x => x.cmd.t === 'buy' && x.cmd.node === 'room');
-  if (!c || s.gold - Number(c.preview?.gold ?? 0) < goldReserve(s)) return null;
+  if (!c || s.gold - Number(c.preview?.gold ?? 0) < goldReserve(s) + foodBaseGold(s)) return null; // D-0440: the food base's gold stays put
   return { at, cmd: c.cmd };
 }
 
@@ -648,7 +690,10 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const inf = s.base.buildings.Infirmary, pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
   const doc = JOBS.Infirmary?.find(j => j.kind === 'worker');
   const bestDoc = doc ? [...units].filter(u => canWork(u, doc)).sort((a, b) => (doc.skill ? effLevel(b, doc.skill as never) - effLevel(a, doc.skill as never) : 0))[0] : undefined;
-  const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
+  // D-0426: once Food counts, the base's only home hand who can serve it never lies in a bed (the Mess Hall unserved, mercs leave)
+  const server = JOBS['Mess Hall']?.find(j => j.kind === 'worker'), servers = server && s.base.buildings['Mess Hall'] && foodCounts(s) ? units.filter(u => !away.has(u.id) && canWork(u, server)) : [];
+  const soleServer = servers.length === 1 ? servers[0] : undefined;
+  const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
     .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   let r = place(sick);
   // no Doctor: only the badly hurt rest (a Patient still heals slowly, E-0039 r4)
@@ -1066,6 +1111,7 @@ const makesWanted = (b: string, wanted: Set<string>): boolean => [...wanted].som
  * stays at the Food penalty), so the maker of that good is wanted at once. True for a building that is the source of such a good.
  */
 function starvesNeed(s: GameState, building: string): boolean {
+  if (building !== 'Mess Hall' && foodBaseDue(s).has(building)) return true; // D-0440: the Farm before the Mess Hall stands
   const made = { has: (g: string): boolean => !!GOODS[g]?.sources.some(x => s.base.buildings[x.building]) };
   for (const [b, need] of Object.entries(NEED_OF)) {
     const bs = s.base.buildings[b];
@@ -1178,8 +1224,10 @@ export function candidates(s: GameState): Candidate[] {
   const ahead = top0?.short.includes('goods') ? [top0] : []; // the top goal's goods (pushing every goal's makers spread the hands thin: E-0039 r1)
   const makers = wallMakers(s, ahead), wallGoods = new Set(ahead.flatMap(c => c.materials));
   const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
-  const pinch = foodPinch(s);
+  const pinch = foodPinch(s), base = foodBaseDue(s);
   for (const c of raw) {
+    // D-0440: Food counts from week P.food.countBy: the Mess Hall and its first item's maker come first (saved for in buyAct)
+    if (base.has(c.building) && (c.kind === 'research' || c.kind === 'build')) { c.score += HABITS.foodBasePush + (c.building === 'Mess Hall' ? 0 : HABITS.foodMakerFirst); c.serves = true; }
     const cat = category(c.building);
     // a Prestige wall pushes what earns Prestige soon: upgrades of a staffed Prestige building, the relic slots, and a new
     // Prestige building only while every built one has its hand (an unstaffed one earns nothing, D-0300)
@@ -1279,7 +1327,7 @@ function rawCandidates(s: GameState): Candidate[] {
   // (read from the wanted Jobs, never the Jobs as they stand, so the goal holds still while units move)
   const goersAt = new Set(s.quest.plan.squad.map(id => baseline(s).want.get(id)?.split('#')[0]).filter((b): b is string => !!b && category(b) === 'Prestige'));
   const margin = Math.floor(HABITS.prestigeMargin * s.base.prestige.held + [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0));
-  const unbuilt = buildable(s).length;
+  const unbuilt = buildable(s).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
@@ -1296,7 +1344,7 @@ function rawCandidates(s: GameState): Candidate[] {
   if (libraryOpen(s)) {
     for (const r of researchOpen(s)) {
       if (!r.ready || ignored(r.id)) continue;
-      const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === 'Smithy' ? forgeWant() : 0);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === 'Smithy' ? forgeWant() : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
@@ -1385,8 +1433,12 @@ function buyAct(s: GameState): Act | null {
   // E-0039 r6: Prestige comes slowly (it rises a few points a week), so a goal short of it always holds back other Prestige
   // buys but those that earn Prestige; spent a point at a time on slots, a slow riser never reached a 4-point re-enable
   if (top?.short.includes('Prestige')) reserved.add('Prestige');
+  // D-0440: the food base is saved for however far off (past HABITS.saveWeeks): its Prestige, and below its gold nothing else buys
+  const fb = foodBaseGoal(s), fbGold = foodBaseGold(s);
+  if (fb?.short.includes('Prestige')) reserved.add('Prestige');
   for (const c of cs) {
     if (c.short.length) continue;
+    if (fb && c.gold > 0 && !(foodBaseDue(s).has(c.building) && c.kind === 'build') && s.gold - c.gold < goldReserve(s) + fbGold) continue; // nothing else spends the food base's gold
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     const act = candidateAct(c);
@@ -1439,6 +1491,7 @@ function marketAct(s: GameState): Act | null {
  * at the stall (winter prices too), keeping a week's wages in gold. Food comes before every other buy: a merc short of it leaves.
  */
 function foodAct(s: GameState): Act | null {
+  if (!s.base.buildings['Mess Hall']) return null; // nobody is served yet: the stall's food waits for the Mess Hall
   const draws = foodDraws(s);
   if (!draws.size) return null;
   const at: Target = { screen: 'market' };
