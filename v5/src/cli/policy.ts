@@ -14,7 +14,7 @@
 
 import type { Choice, Command, CraftMat, Difficulty, CraftRequest, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, GROUPS, HALL, NODES, artisans, craftClosedReason, etaWeeks, evalBench, groupOf, labourNow, marketOpen, matValue, openGroups, orbBlock, requestGate, sellPrice, shelfCap, suggestSet,
@@ -52,6 +52,10 @@ export const HABITS = {
   squadFinalists: 2,      // ... the analytic estimate's best few, judged on the shown odds (E-0043 r8a)
   finalistRuns: 24,       // ... played out this many times each (the shown odds play P.fight.oddsRuns; a pick needs less)
   soleJobCost: 0.03,      // win chance it gives up to keep home a unit that alone can work a Job
+  awayNeedCost: 0.12,     // win chance it gives up for each need the squad leaves unserved (awayCost: the Mess Hall's only hand on a quest costs everyone 2 Morale and a level, BT-002, E-0068)
+  prestigeJobCost: 0.25,  // ... win chance it gives up for each Prestige building's Job whose every possible worker is on the squad, while Prestige held is the wall (idlePrestigeJobs)
+  prestigeWallFree: 0.05, // ... Prestige is the wall when the free part of held is under this share of it (plus 5)
+  awayPrestigeCost: 0.1,  // ... and, scaled by the share of Prestige held that the squad's absence drops, for the Prestige the leaving costs (the ladder's goal)
   fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
   roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
   itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
@@ -70,7 +74,8 @@ export const HABITS = {
   avenue: { warRoom: 0.75, office: 0.75, hall: 0.75 } as AvenueWeights,
   prestigeHoldSlot: 98,   // a Prestige building whose Prestige holds up what is in use ranks above the need servers (Food 96)
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
-  ladderPushRungs: 2,     // ... for the first this many rungs
+  starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
+  ladderPushRungs: 1,     // ... for the first this many rungs
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
   avenueEff: 34,          // ... its effectiveness step
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
@@ -221,6 +226,25 @@ export function pickSquad(s: GameState, size: number, risky = false): string[] {
   return [...fitFighters(s, risky), ...rest].slice(0, size).sort((a, b) => b.hp - a.hp).map(m => m.id);
 }
 
+/**
+ * E-0102 (E-0068): the Prestige dead end. Held level with what is in use, a built Prestige building (Guild Hall, Museum) idle because
+ * every merc who can work its Job is on the squad (the two Leadership holders were the top fighters, 45 weeks and 100,000 gold at
+ * Prestige 405): the squad that leaves one of them home is worth more than the quest's few points of odds. Counted only while Prestige is the wall.
+ */
+function idlePrestigeJobs(s: GameState, squad: string[]): number {
+  if (prestigeFree(s) > HABITS.prestigeWallFree * s.base.prestige.held + 5) return 0;
+  let n = 0;
+  for (const b of Object.keys(s.base.buildings)) {
+    if (category(b) !== 'Prestige') continue;
+    for (const j of JOBS[b] ?? []) {
+      if (j.kind !== 'worker' || !j.skill) continue;
+      const holders = s.roster.mercs.filter(m => canWork(m, j));
+      if (holders.length && holders.every(m => squad.includes(m.id))) n++;
+    }
+  }
+  return n;
+}
+
 /** Built buildings' worker Jobs only this unit can take: sending it leaves that Job empty for the week. */
 function soleJobs(s: GameState, m: Merc): number {
   let n = 0;
@@ -260,7 +284,10 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
   const value = (squad: string[], e: { win: number; downs: number }): Pick => {
     // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
     const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
-    const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0);
+    const away = awayCost(s, squad), held = Math.max(1, s.base.prestige.held);
+    // BT-002/BT-001 (E-0068): a squad that takes the only hand off a need building or a Prestige building costs the whole base that week
+    const home = HABITS.awayNeedCost * away.needs.length + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad);
+    const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0) - home;
     return { squad, win: e.win, downs: e.downs, checks, v };
   };
   const quick: Pick[] = [];
@@ -1022,6 +1049,22 @@ const makes = (s: GameState, g: string): boolean => (s.stock[g] ?? 0) > 0.5 || m
 /** Does research of `b` lead to a wanted good (it makes one, or it is a building whose goods some wanted good comes from)? */
 const makesWanted = (b: string, wanted: Set<string>): boolean => [...wanted].some(g => GOODS[g]?.sources.some(x => x.building === b));
 
+/**
+ * BT-002 (E-0068): a built need building whose first-tier item's goods nobody makes serves nothing (the Mess Hall without a Farm: Morale
+ * stays at the Food penalty), so the maker of that good is wanted at once. True for a building that is the source of such a good.
+ */
+function starvesNeed(s: GameState, building: string): boolean {
+  const made = { has: (g: string): boolean => !!GOODS[g]?.sources.some(x => s.base.buildings[x.building]) };
+  for (const [b, need] of Object.entries(NEED_OF)) {
+    const bs = s.base.buildings[b];
+    if (!bs || !['Food'].includes(need)) continue; // the one need with a Morale penalty at zero (D-0307)
+    const items = needItems(need).filter(i => i.tier <= bs.tier && i.goods.length);
+    if (items.length && !items.some(i => i.goods.every(g => made.has(g)))
+      && items.some(i => i.goods.some(g => GOODS[g]?.sources.some(x => x.building === building)))) return true;
+  }
+  return false;
+}
+
 /** An all-in avenue (weight at the focus line) is researched sooner. */
 const focusBonus = (b: string): number => (avenueWeight(b) >= HABITS.avenueFocus ? HABITS.avenueFocusBonus : 0);
 
@@ -1041,11 +1084,11 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
   else if (id === 'Market') v = Math.max(s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20, avenueWeight(HALL) > 0 && (s.base.research.includes(HALL) || s.base.buildings[HALL]) ? HABITS.marketForHall : 0); // the Hall's Materials and orbs are bought there
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
-  else if (sec === 'Gatherers' || sec === 'Workshops') v = makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
+  else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
   else if (id === HALL) v = avenueWeight(HALL) <= 0 ? 0 : (s.roster.mercs.length >= HABITS.hallMercs && holdsSkill(s, groupOf('Pieces').skills) ? HABITS.hallResearch : 25) + focusBonus(HALL); // D-0403, D-0409 (E-0068): the third gold avenue, once a hand can be an Artisan
   else if (id === 'Contracts Office') v = avenueWeight(id) <= 0 ? 0 : (s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30) + focusBonus(id); // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
-  return v - 45 * unbuilt; // finish what it started first
+  return (sec === 'Gatherers' || sec === 'Workshops') && starvesNeed(s, id) ? v : v - 45 * unbuilt; // finish what it started first, but not before the Mess Hall's Farm
 }
 
 /** Can the Dormitory still add a room at its tier (else only its next tier step makes room)? */
@@ -1281,7 +1324,7 @@ function rawCandidates(s: GameState): Candidate[] {
   }
   for (const name of buildable(s)) {
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b);

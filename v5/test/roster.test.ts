@@ -89,7 +89,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
       { unit: b.id, building: 'Training Pit', job: 'Trainee', wp: 1, made: {} },
     ], false, []);
     expect(a.xp).toBe(P.roster.workXp);
-    expect(b.xp).toBe(P.roster.traineeXp);
+    expect(b.xp).toBe(Math.min(P.roster.traineeXp, P.roster.xpToNext[1]!)); // the Lv 1 bar (20) holds one level of overflow at most (D-0390)
     expect(c.xp).toBe(0);
     for (const k of Object.keys(a.skills)) expect(a.skills[k as SkillName]!.xp > 0).toBe(k === 'Nature'); // the Farmer's skill only
     expect(before.Nature!.xp).toBe(0);

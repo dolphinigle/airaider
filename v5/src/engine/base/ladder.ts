@@ -12,7 +12,7 @@ export interface Rung { index: number; at: number; kind: 'recruit' | 'captive' |
 
 /** Rung k (0 is the first): its Prestige level and its reward. */
 export function rung(k: number): Rung {
-  const L = P.prestige.ladder, at = Math.max(1, Math.round((L.first + L.linear * k + L.quad * k * k) / L.round) * L.round);
+  const L = P.prestige.ladder, at = Math.max(1, Math.round((L.first + L.linear * k + L.quad * k * k + (k > 0 ? L.afterFirst : 0)) / L.round) * L.round);
   const index = k;
   if (k === 0) return { index, at: L.first, kind: 'recruit', amount: 1, star: L.firstStar, text: `a ${L.firstStar}★ recruit Unknown` };
   const kind = L.cycle[(k - 1) % L.cycle.length]!;

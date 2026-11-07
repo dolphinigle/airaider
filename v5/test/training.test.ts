@@ -316,7 +316,7 @@ describe('D-0405: the auto-player teaches', () => {
     s.roster.mercs[2]!.skills.Cooking = { star: 4, level: 1, xp: 0 };
     const start = baseLevel(student, 'Cooking');
     let guard = 0, taught = 0, stopped = false;
-    while (s.week < 16 && guard++ < 6000) {
+    while (s.week < 24 && guard++ < 9000) {
       const c = autoPick(s, choices(s));
       if (!c) break;
       if (c.cmd.t === 'endLesson') stopped = true;
@@ -325,7 +325,7 @@ describe('D-0405: the auto-player teaches', () => {
       expect(r.events.filter(e => e.t === 'error')).toEqual([]);
       s = r.state;
     }
-    expect(s.week).toBeGreaterThanOrEqual(16);
+    expect(s.week).toBeGreaterThanOrEqual(24); // E-0102: the streams' changes (Farm and Mess Hall first, squads that leave the Cook home) start the lesson a few weeks later
     expect(taught).toBeGreaterThan(0);
     const learners = s.roster.mercs.filter(m => m.id !== trainer.id).map(m => baseLevel(m, 'Cooking'));
     expect(Math.max(...learners)).toBeGreaterThan(start);

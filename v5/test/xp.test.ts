@@ -41,10 +41,10 @@ describe('D-0390: the merc XP bar', () => {
     const { s, m } = setup();
     m.level = 2; m.morale = moraleFor(9); m.moraleLevel = 9; m.xp = 30; // need 32
     const ev: GameEvent[] = [];
-    weeklyXp(s, trainee(m, 1), false, ev); // +20 offered, 2 fit
+    weeklyXp(s, trainee(m, 1), false, ev); // +traineeXp offered, 2 fit
     const e = ev.find(x => x.t === 'xp')!;
     expect(e).toMatchObject({ amount: 2 });
-    expect(e.text).toContain('18 over the full bar not kept');
+    expect(e.text).toContain(`${P.roster.traineeXp - 2} over the full bar not kept`);
   });
 });
 

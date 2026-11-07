@@ -195,8 +195,9 @@ export const P = {
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
     // BT-002 (E-0101): Lv 2 stays an early success (Food served: 0), Lv 3 / 4 / 5-8 now take a deliberate improvement (was 1 / 1 / 1.5 / 2 / 3 / 4: the first Mess Hall alone, about 1.4, carried a merc to Lv 4);
     // one more need's tier-1 item adds about 1.4, so a second need building answers Lv 4, three T1 needs Lv 7, all six T1 needs the Lv 9 anchor;
+    // E-0102 (BT-002): Lv 10-13 steps 11 / 18 / 26 / 36 -> 12 / 21 / 30 / 41 and Lv 15-17 58 / 71 / 84 -> 60 / 73 / 87 (the Morale-walled share sat at 8-9% of mercs with the Farm fix, the line is 10-40%; anchors Lv 9, 14, 18 stay)
     // Lv 10-13 / 15-17 most of the way back toward E-0039 r3's 12 / 18 / 25 / 34 (8 / 14 / 21 / 31 left the Morale-walled share at 7-9% of mercs, the line is 10-40%); the anchors (Lv 9, 14, 18, 20) stay
-    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 11, 18, 26, 36, 44, 58, 71, 84, 95, 125, 165],
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 12, 21, 30, 41, 44, 60, 73, 87, 95, 125, 165],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
@@ -211,7 +212,7 @@ export const P = {
     // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
     // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle` (gold, wood, captive and recruit Unknowns). Balancer-owned numbers.
     ladder: {
-      first: 22, linear: 10, quad: 0.5, round: 1, firstStar: 3,
+      first: 32, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102): 32 is above a lone staffed Library (26 to 28) so the baseline never completes it, reached with the second Prestige source in weeks 2 to 4; afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'wood', 'captive', 'gold', 'wood', 'recruit'] as ('gold' | 'wood' | 'captive' | 'recruit')[],
       gold: [20, 6] as [number, number],   // gold at rung k: a + b k
       wood: [6, 2] as [number, number],
@@ -235,10 +236,10 @@ export const P = {
     maxLevel: 20,            // D-0291
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
     xpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848],
-    workXp: 10,              // balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
+    workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
-    traineeXp: 20,           // balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
-    questXp: { easy: 20, medium: 30, hard: 45 } as Record<string, number>, // balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
+    traineeXp: 30,           // E-0102: x1.5 with workXp; balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
+    questXp: { easy: 30, medium: 45, hard: 68 } as Record<string, number>, // E-0102: x1.5 (was 20 / 30 / 45); balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
@@ -331,7 +332,7 @@ export const P = {
     // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
     // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
     // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
-    difficultyThreat: { easy: 1, medium: 1, hard: 0.95 } as Record<string, number>, // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
+    difficultyThreat: { easy: 1, medium: 0.94, hard: 0.92 } as Record<string, number>, // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     sizeThreat: [1.4, 1.12, 1] as number[],

@@ -74,24 +74,24 @@ All sketches; the decision named is the one each number serves.
 | 7 | 3.10 | 7 | 152 | 4 |
 | 8 | 3.45 | 8 | 188 | 4.5 |
 | **9** | 3.80 | 9 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 11 | 272 | 11 |
-| 11 | 4.50 | 12 | 320 | 18 |
-| 12 | 4.85 | 13 | 372 | 26 |
-| 13 | 5.20 | 14 | 428 | 36 |
+| 10 | 4.15 | 11 | 272 | 12 |
+| 11 | 4.50 | 12 | 320 | 21 |
+| 12 | 4.85 | 13 | 372 | 30 |
+| 13 | 5.20 | 14 | 428 | 41 |
 | **14** | 5.55 | 15 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 17 | 552 | 58 |
-| 16 | 6.25 | 18 | 620 | 71 |
-| 17 | 6.60 | 20 | 692 | 84 |
+| 15 | 5.90 | 17 | 552 | 60 |
+| 16 | 6.25 | 18 | 620 | 73 |
+| 17 | 6.60 | 20 | 692 | 87 |
 | **18** | 6.95 | 21 | 768 | **95** (through T3 ≈ 90 + service) |
 | 19 | 7.30 | 22 | 848 | 125 |
 | **20** | 7.65 | 24 | – | **165** (through T4 ≈ 158 + service) |
 
-- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 10 × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 20 / 30 / 45 (easy / medium / hard) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
+- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
 - **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Captives draw none.
 - **Morale:** each served item gives its tier (1–4) in points; service points on top; Food at zero −2. Traits ±1–2, room relic +score ÷ 3.
 - **Lv 3 to 8 (BT-002, E-0101):** 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5 (were 1 / 1 / 1.5 / 2 / 3 / 4). Lv 2 stays an early success (Food served, 0); a tier-1 item with its service is about 1.4, so the first Mess Hall carries a merc to Lv 2, a second need building to Lv 4, three tier-1 needs to Lv 7 and all six to the Lv 9 anchor.
-- **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
+- **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84; E-0102 to 12 / 21 / 30 / 41 and 60 / 73 / 87, with XP x1.5, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
 ### Baskets, Morale and Terror (D-0299, D-0300, D-0302)
 
@@ -113,7 +113,7 @@ All sketches; the decision named is the one each number serves.
 | A **staffed** Prestige building | 13 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3) |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
 
-The Prestige ladder (D-0366, D-0367, E-0101): rung k at 22 + 10k + 0.5k² held (22, 33, 44, 56, 70, 85 …), the first a 3★ recruit Unknown, then gold, wood, captive and 2★ recruit Unknowns in a cycle; paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
+The Prestige ladder (D-0366, D-0367, E-0101): rung k at 32 + 11k + 0.5k² held, plus 16 from rung 1 on (32, 60, 72, 86, 101, 118 …; E-0102: 32 is above a lone staffed Library at 26 to 28, so the baseline never pays it, and the 16 puts rung 1 beyond the second Prestige source's lump), the first a 3★ recruit Unknown, then gold, wood, captive and 2★ recruit Unknowns in a cycle; paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
 
 | Prestige cost | Value |
 |---|---|
@@ -158,6 +158,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 - **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the medium's budget at the quest's level (round 5: of its own budget, hard's bulk goods ate its gold), counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). The rest are Unknowns: recruit 30%, captive 20%, relic 25%, material 25%. Floor 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
 - **Squad size:** 2 once the second-best fighter reaches Lv 2, 3 once the third-best reaches Lv 6 (E-0039 round 4: off the top fighter's level, Lv 4 / 10 in round 3, squad 3 came with a third fighter at Lv 2–5).
 - **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, gear decimals and attribute factor in, D-0332), not its merc level, taken as the level whose strength (HP × damage, the foe table's merc columns) is the squad's mean strength (E-0039 round 7: the plain mean let a Lv 6 third fighter pull the board from Lv 9 to Lv 7 under two Lv 11–12 fighters): easy at it − 1, medium and hard at it + 1 (E-0039 round 6: with D-0324's heal after each fight the same squads won medium 96% and hard 88% at + 0, at + 1 86% and 68%); hard is 4 fights with 2 battle mods, never Regenerating with Single target or Evasive (round 5: those stall pairs set hard at 0% or ~100% by its mods more than its level; quests.md Open details). **A part level by difficulty** (E-0039 round 7; E-0043 round 8b): medium's foes × 1.1 and hard's × 1.0 in HP and damage (a whole level is 1.2 on each; round 7's 1.18 / 1.08 were set on the analytic estimate, and on the played-out odds left hard under 10% on 40–60% of boards and medium on 40%, at every squad size, `cli curve`): one whole level moved the board's hard odds for the board squad from 92% to 10% at the median (`board.ts`, 4 seeds, weeks 20–120), and these read medium 92%, hard 70% (playtest 5 asked for top-squad hard at 60–80%). The auto-player, choosing by expected value, then took easy 45% of weeks, medium 29%, hard 26%, and won 99%, 90% and 95% of them (round 7's exit bench). **The fighter curve** (`npm run -s cli -- curve`, E-0043 round 8b) prints the board's odds for the auto-player's squad by week band, squad size and difficulty: the mean, the share at 50% or more, the share under 10%, and the boards around each squad-size step.
+- **Board threat (BT-003, D-0423, D-0424; E-0101, E-0102):** the foes' HP and damage also take a part level by difficulty, easy 1 / medium 0.94 / hard 0.92 (E-0101 had 1 / 1 / 0.95; a 0.03 step moves a card's shown odds by about 6 points), and by squad size 1 / 2 / 3, 1.4 / 1.12 / 1 (the founder alone out-fights the table). The shown odds of the squad a player would send read, over 8 seeds x 120 weeks, easy about 90 to 95%, medium 50 to 83% and hard 37 to 75% by 15-week band (seeds vary by 20 to 30 points). The cards are bimodal (a hard card is a sure win or out of reach far more often than in between; a larger fight luck, `formSpread` 0.7, and a smaller Weak/Resist swing did not change it), so a chooser who takes the best card it likely wins takes sure ones: the taken win rates stay 88 to 98%. The board shows the spread; what a careful player picks is theirs.
 - **Checks** (D-0324, D-0346, D-0325: stars never count; the attribute does): level = effective skill level × (1 + 0.05 × (attribute − 10)); pass = 70% + 65% × (level ÷ quest level − 1), clamped 5–95%: trained to the quest level 70%, with a 12–13 attribute about 77–80%, half the level 38%, no skill 5% (E-0039 round 6; rounds 4–5 counted the stars). The check-skill deal leads with up to 3 skills the board's squad answers (passes 50%+), drawn at random among all it answers, then skills someone on the roster answers, never a skill nobody holds (E-0043 round 8b: the random fill made 5% checks a recurring 48–84 g tax); each check takes a squad skill 70% of the time, else one of the rest (bring a specialist); a check fails the quest only if that squad passes it 50% or more (round 7: the top 3 by odds made nearly every check Nature or Athletics and gates at 48% were the only hard losses, playtest 5; round 5: about 3 in 4 checks asked a skill nobody in the squad held). A pass adds 10% of the budget; a fail cuts half that, 5% (E-0043 round 8b: a fair stake); the cut comes off the banked gold first.
 - **Wipe:** keeps what was banked, like a Retreat (E-0039 round 4, ruling c; was 20% of the gold).
 - **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step about +15% for a star).

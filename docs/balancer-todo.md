@@ -6,7 +6,7 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ### BT-001 — Too much Prestige in the early game
 
-**Priority:** high · **Status:** DONE in the night pass (D-0422, E-0101): blanket removed, ladder built, Prestige yields offset · **Reported:** 2026-11-04
+**Priority:** high · **Status:** DONE in the night pass (D-0422, E-0101; fix round D-0424, E-0102): blanket removed, ladder built (first rung 32, paid in weeks 2 to 4, never from the starting baseline, rungs spread), Prestige yields offset · **Reported:** 2026-11-04
 
 Designer, verbatim:
 
@@ -22,7 +22,7 @@ Tie source retuning to the revised D-0364 proposal and accepted D-0366 constrain
 
 ### BT-002 — Morale progression should matter earlier
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 11 / 18 / 26 / 36; anchors kept · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 12 / 21 / 30 / 41, Lv 15 to 17 60 / 73 / 87; anchors kept; the opening's Food chain (Farm, Cook at home) fixed in the auto-player; Morale-walled share 9% (line 10) still short · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -32,7 +32,7 @@ Current minimum Morale by level: Lv2 0; Lv3 1; Lv4 1; Lv5 1.5; Lv6 2; Lv7 3; Lv8
 
 ### BT-003 — Quest board is too safe / little difficulty spread
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101): threat by squad size and difficulty, pay for risk, odds shown as sims · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): threat by squad size and difficulty (medium 0.94, hard 0.92), pay for risk, odds shown as sims; board easy 90-95 / medium 64-76 / hard 45-61%, but the taken win rates stay 94-99% (bimodal cards, E-0102) · **Reported:** 2026-11-05
 
 Designer, verbatim:
 

@@ -29,30 +29,31 @@ describe('D-0367: the Prestige ladder', () => {
   it('rungs rise with held; the first is a 3★ recruit Unknown, then gold, wood, captive and recruit Unknowns cycle', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
-    expect(ks[0]).toMatchObject({ at: 22, kind: 'recruit', star: 3 });
+    expect(ks[0]).toMatchObject({ at: 32, kind: 'recruit', star: 3 });
+    expect(ks[1]!.at - ks[0]!.at).toBeGreaterThanOrEqual(P.prestige.ladder.afterFirst); // E-0102: rung 1 sits beyond the second Prestige source's lump
     expect(ks.slice(1, 7).map(r => r.kind)).toEqual(['gold', 'wood', 'captive', 'gold', 'wood', 'recruit']);
     expect(ks[29]!.at).toBeGreaterThan(500);
   });
 
   it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
     const s = newGame({ seed: 1 });
-    expect(nextRung(s)).toMatchObject({ at: 22, left: 22 });
+    expect(nextRung(s)).toMatchObject({ at: 32, left: 32 });
     expect(rungsPaid(s)).toBe(0);
-    expect(topBar(s).goal).toMatchObject({ at: 22 });
+    expect(topBar(s).goal).toMatchObject({ at: 32 });
     expect(pay(s)).toEqual([]);
   });
 
   it('crossing a rung pays it once: a ticket from "prestige", or gold, or wood; a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
-    s.base.prestige.held = 25;
+    s.base.prestige.held = rung(0).at;
     expect(pay(s)).toHaveLength(1);
-    const t = s.roster.tickets.at(-1)!;
+    const t =s.roster.tickets.at(-1)!;
     expect(t).toMatchObject({ kind: 'recruit', star: 3, from: 'prestige' });
     expect(rungsPaid(s)).toBe(1);
     s.base.prestige.held = 10;
     expect(pay(s)).toEqual([]);
     const gold = s.gold;
-    s.base.prestige.held = 25;
+    s.base.prestige.held = rung(0).at;
     expect(pay(s)).toEqual([]);
     expect(s.gold).toBe(gold);
     s.base.prestige.held = rung(1).at;
@@ -84,15 +85,17 @@ describe('D-0367: the Prestige ladder', () => {
     expect(pay(s)).toHaveLength(1);
   });
 
-  it('a staffed Library at the first recount pays the first rung and the report says so', () => {
+  it('a staffed Library alone never pays the first rung (E-0102: it holds 26 to 28 against 32); the auto-player earns it from the second Prestige source within 10 weeks', () => {
     let s = newGame({ seed: 1 });
     const lines: string[] = [];
-    let guard = 0;
-    while (s.history.length < 3 && guard++ < 3000) {
+    let guard = 0, afterWeek1 = -1;
+    while (s.history.length < 10 && guard++ < 6000) {
       s = step(s, autoPick(s, choices(s))!.cmd).state;
+      if (s.history.length === 1 && afterWeek1 < 0) afterWeek1 = rungsPaid(s);
       for (const l of s.report?.lines ?? []) if (/^Prestige \d+ reached/.test(l) && !lines.includes(l)) lines.push(l);
     }
-    expect(lines[0]).toMatch(/^Prestige 22 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
+    expect(afterWeek1).toBe(0);
+    expect(lines[0]).toMatch(/^Prestige 32 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
     expect(rungsPaid(s)).toBeGreaterThanOrEqual(1);
   });
 });
