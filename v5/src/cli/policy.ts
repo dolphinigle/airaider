@@ -76,6 +76,7 @@ export const HABITS = {
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
   brokerSlot: 58,         // the Contracts Office's Broker ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
+  loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
   // the gold avenues (D-0409): which of the War Room and the Contracts Office a player specs into (BT-009). The
   // weights are the bench's --profile switch (PROFILES below); a weight of 0 leaves that avenue's building unresearched and its upgrades unbought
@@ -623,7 +624,7 @@ function neededPrestige(s: GameState): Set<string> {
   });
 }
 
-interface Staffing { want: Map<string, string>; spare: number; waiting: number }
+interface Staffing { want: Map<string, string>; spare: number; waiting: number; prio: Map<string, number> }
 const STAFF = new WeakMap<GameState, Staffing>();
 
 /**
@@ -701,7 +702,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   // no Doctor: only the badly hurt rest (a Patient still heals slowly, E-0039 r4)
   if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place(sick.filter(m => m.injuries.length >= 2));
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
-  return { want: r.out, spare, waiting: r.waiting };
+  return { want: r.out, spare, waiting: r.waiting, prio: r.prio };
 }
 const jobKey = (s: GameState, unit: string): string | null => { const j = jobOf(s, unit); return j ? `${j.building}#${j.job}` : null; };
 
@@ -777,7 +778,7 @@ function contractsAct(s: GameState): Act | null {
   if (!s.base.buildings['Contracts Office'] || !s.contracts.offers.some(o => o.status === 'open')) return null;
   const at: Target = { screen: 'contracts' }, cs = peek(s, at).filter(c => c.cmd.t === 'offer');
   if (!cs.length) return null;
-  const want = desiredJobs(s).want, busy = new Set(lessonsOf(s).flatMap(l => [l.student, l.trainer]));
+  const staff = desiredJobs(s), want = staff.want, busy = new Set(lessonsOf(s).flatMap(l => [l.student, l.trainer]));
   const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => a.star - b.star), sellable = new Set(loose.slice(0, Math.max(0, loose.length - HABITS.keepRelics)).map(r => r.id));
   let best: { c: Choice; v: number } | null = null;
   for (const c of cs) {
@@ -790,8 +791,9 @@ function contractsAct(s: GameState): Act | null {
       if (sellable.has(cmd.relic) && gold > Number(pv.floor ?? Infinity)) v = gold;
     } else if (cmd.unit && findCaptive(s, cmd.unit)) { // D-0428: a Captive buyer pays above the captive's Market floor (captiveMatches)
       v = gold;
-    } else if (cmd.unit) { // Merc loan: only a unit no wanted Job, lesson or squad place needs
-      if (!want.has(cmd.unit) && !busy.has(cmd.unit)) v = gold;
+    } else if (cmd.unit) { // Merc loan: a unit no lesson needs, with no wanted Job or only a slot under HABITS.loanSlot (staffing's spare line)
+      // B2 (E-0111): was only a unit with no wanted Job at all; hands are never idle past week 30 (E-0107), so a loan never went
+      if (!busy.has(cmd.unit) && (!want.has(cmd.unit) || (staff.prio.get(cmd.unit) ?? 100) < HABITS.loanSlot)) v = gold;
     }
     if (v >= 0 && (!best || v > best.v + 1e-9)) best = { c, v };
   }

@@ -451,4 +451,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0442](D-0442-s7-build-readings-rare-gated-drops-with-a-reveal-moment-and-.md) | "S7 build readings: rare gated drops with a reveal moment and the Prestige carrot ladder (D-0426 item 4)" | accepted | claude | 2026-11-08 |
 | [D-0443](D-0443-s7-review-fix-the-prestige-ladder-s-prizes-are-a-relic-a-cap.md) | "S7 review fix: the Prestige ladder's prizes are a relic, a captive and a recruit, no Material (D-0366), amending D-0442 item 8" | accepted | claude | 2026-11-08 |
 | [D-0444](D-0444-the-auto-player-buys-premium-tickets-from-gold-its-goal-does.md) | The auto-player buys premium tickets from gold its goal does not need, with a Trader put to work for them | accepted | claude | 2026-11-08 |
+| [D-0445](D-0445-the-auto-player-lends-a-merc-to-a-merc-loan-from-a-slot-rank.md) | The auto-player lends a merc to a Merc loan from a slot ranked under 50, not only an unneeded one | accepted | claude | 2026-11-08 |
 <!-- index:end -->
