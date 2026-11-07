@@ -12,7 +12,7 @@ One turn is one week: pick a quest and its squad, run the base, watch the quest,
 
 - **Open-ended:** level the mercs and the base as high as you can. There is no win screen and no designed loss (D-0309).
 - **Early on, the goal is merc levels;** Prestige then becomes the key driver, and the two feed each other (D-0289, D-0292).
-- **Losses come only from injuries and dismissing.** A merc's 4th injury kills; nobody leaves over unmet needs or unpaid wages (D-0291, D-0298, D-0305).
+- **Losses come from injuries, dismissing and (D-0426) a long Food shortfall.** A merc's 4th injury kills; nobody leaves over unpaid wages or an unmet need other than Food. A merc whose Food stays unserved for several weeks in a row leaves (D-0426; ladder and numbers to build; D-0291, D-0298, D-0305).
 
 ## The weekly path
 
@@ -142,7 +142,7 @@ None.
 11. With no Food served, Food lowers Morale; any other need at zero adds nothing (D-0307).
 12. A merc with full XP can level up only by the player's click, and only if its Morale meets the next level's need; otherwise XP keeps filling and none is lost (D-0298, D-0308).
 13. A merc whose Morale supports only Lv N has every trained skill capped at N; its level and HP do not drop, and the cap lifts as soon as Morale recovers (D-0298).
-14. No merc leaves over unmet needs or unpaid wages; mercs are lost only to a 4th injury or by dismissal (D-0291, D-0298, D-0305).
+14. No merc leaves over unpaid wages or an unmet need other than Food; mercs are lost to a 4th injury, by dismissal, or by leaving after several unserved Food weeks in a row (D-0426, not yet built; D-0291, D-0298, D-0305).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
 17. Relics, captives, unforged materials, and captive, relic and material Unknowns can always be sold, including below 0 gold; goods, currency, forged gear, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320).

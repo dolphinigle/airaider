@@ -58,7 +58,7 @@ interface WeekSeen {
   checks: number[];        // each check taken this week: its odds (passed or not, below)
   passed: number;          // checks passed
   errors: number;
-  gold: { quest: number; requests: number; craft: number; other: number }; // gold in this week by avenue (BT-009): quest pay, Contracts Office deals, Hall deliveries, the rest (sales, events)
+  gold: { quest: number; requests: number; other: number }; // gold in this week by avenue (BT-009): quest pay, Contracts Office deals, the rest (sales, events)
   size: number;            // BT-003: the board's squad size that week
   odds: Partial<Record<Difficulty, { win: number; downs: number }>>; // BT-003: the shown odds of each card for the squad a player would send, when the week began
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
@@ -168,9 +168,9 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const fighters = s.roster.mercs.filter(m => m.battle.length);
       const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
-      const requests = log.contracts?.gold ?? 0, craft = log.crafts?.gold ?? 0;
+      const requests = log.contracts?.gold ?? 0;
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
-      seen.push({ odds, size: oddsSize, gold: { quest: questGold, requests, craft, other: Math.max(0, goldIn - questGold - requests - craft) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      seen.push({ odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {};
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -219,20 +219,20 @@ function seedLine(r: SeedRun): string {
   ].join('\n');
 }
 
-/** Gold income a week by avenue over some weeks (BT-009): quest pay, Contracts Office deals, Hall deliveries, the rest, and the goods the base made (WP at the peg, not gold). */
+/** Gold income a week by avenue over some weeks (BT-009): quest pay, Contracts Office deals, the rest, and the goods the base made (WP at the peg, not gold). */
 function avenueLine(w: WeekSeen[]): string {
   const n = Math.max(1, w.length), sum = (f: (x: WeekSeen) => number): number => w.reduce((a, x) => a + f(x), 0) / n;
-  const q = sum(x => x.gold.quest), r = sum(x => x.gold.requests), c = sum(x => x.gold.craft), o = sum(x => x.gold.other), h = sum(x => x.homeWp) * P.base.wpToGold;
-  const total = q + r + c + o, share = (x: number): string => pct(x / Math.max(1e-9, total));
-  return `quest ${r1(q)} (${share(q)}) · requests ${r1(r)} (${share(r)}) · craft ${r1(c)} (${share(c)}) · other ${r1(o)} (${share(o)}) = ${r1(total)} gold; home production ${r1(h)} gold-equivalent in goods`;
+  const q = sum(x => x.gold.quest), r = sum(x => x.gold.requests), o = sum(x => x.gold.other), h = sum(x => x.homeWp) * P.base.wpToGold;
+  const total = q + r + o, share = (x: number): string => pct(x / Math.max(1e-9, total));
+  return `quest ${r1(q)} (${share(q)}) · requests ${r1(r)} (${share(r)}) · other ${r1(o)} (${share(o)}) = ${r1(total)} gold; home production ${r1(h)} gold-equivalent in goods`;
 }
 /** Gold by avenue in 30-week bands, mean over seeds. */
 function avenueTable(runs: SeedRun[], weeks: number): string {
-  const rows: string[] = ['weeks    quest requests    craft    other   total   home(goods as gold)'];
+  const rows: string[] = ['weeks    quest requests    other   total   home(goods as gold)'];
   for (let a = 0; a < weeks; a += 30) {
     const ws = runs.flatMap(r => r.weeks.slice(a, a + 30)), n = Math.max(1, ws.length);
     const m = (f: (x: WeekSeen) => number): number => ws.reduce((x, y) => x + f(y), 0) / n;
-    const v = [m(x => x.gold.quest), m(x => x.gold.requests), m(x => x.gold.craft), m(x => x.gold.other)];
+    const v = [m(x => x.gold.quest), m(x => x.gold.requests), m(x => x.gold.other)];
     rows.push([`${a + 1}-${Math.min(weeks, a + 30)}`.padEnd(8), ...v.map(x => r1(x).padStart(8)), r1(v.reduce((x, y) => x + y, 0)).padStart(7), r1(m(x => x.homeWp) * P.base.wpToGold).padStart(10)].join(' '));
   }
   return rows.join('\n');

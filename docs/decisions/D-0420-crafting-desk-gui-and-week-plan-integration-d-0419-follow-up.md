@@ -1,11 +1,11 @@
 ---
 id: D-0420
 title: Crafting desk GUI and Week plan integration (D-0419 follow-up, Job 6b): plain desk screen, read helpers for both UIs, plan kind craft and a desk link
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-07
 decided-by: claude      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0425            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0098]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

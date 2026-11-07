@@ -75,7 +75,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     const E = 1 + buildingMods(s, b, act, run);
     const out = jobs.length ? raw * E * b.eff : E * b.eff; // D-0300: a building without a Job outputs E alone
     s.base.output[name] = out;
-    // D-0406: an Output event scales the goods a production building makes, never its work output (crafts are exempt)
+    // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
     const made = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : {};
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;

@@ -13,7 +13,7 @@ export function activeDefs(s: GameState): EventDef[] {
 const effects = (s: GameState): EventEffect[] => activeDefs(s).map(d => d.effect);
 const has = (s: GameState, kind: EventEffect['kind']): boolean => effects(s).some(e => e.kind === kind);
 
-/** D-0406 Output down/up: the factor on a production building's goods this week (1 = none). Crafts are exempt: only goods production reads it, never the building's work output (labour). */
+/** D-0406 Output down/up: the factor on a production building's goods this week (1 = none). Work output is exempt: only goods production reads it, never the building's work output (labour). */
 export function outputMult(s: GameState, building: string): number {
   return effects(s).reduce((m, e) => (e.kind === 'output' && e.building === building ? m * Math.max(0, 1 + e.dir * P.events[e.tier]) : m), 1);
 }

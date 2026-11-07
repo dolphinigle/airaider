@@ -1,5 +1,5 @@
 // D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
-// the craft exemption, determinism and the banner.
+// the work-output exemption, determinism and the banner.
 import { describe, expect, it } from 'vitest';
 import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step, upgradeSave } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
@@ -216,11 +216,10 @@ describe('D-0406: Output down and up', () => {
       expect(outputMult(s, e.effect.building === 'Farm' ? 'Mine' : 'Farm'), e.id).toBe(1);
     }
   });
-  it('crafts are exempt: the building\'s work output (its labour) does not change, only the goods it makes', () => {
+  it('work output is exempt: the building\'s work output (its labour) does not change, only the goods it makes', () => {
     const base = yard(), hit = yard('out.work yard.down.strong');
     expect(hit.out).toBeCloseTo(base.out);
     expect(hit.made).toBeLessThan(base.made);
-    expect(outputMult(force(copy(base.s), 'out.work yard.down.strong'), 'Crafting desk')).toBe(1);
   });
   it('the Prestige buildings\' goods follow the same rule (Shrine, Ritual Site, Pyre, Laboratory are workshops)', () => {
     const s = mid();

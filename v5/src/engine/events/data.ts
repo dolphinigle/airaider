@@ -7,7 +7,7 @@ export type EventKey =
   | 'questBoon' | 'freeGoods' | 'freeRecruit' | 'freeUnknown';
 
 export type EventEffect =
-  | { kind: 'output'; building: string; dir: 1 | -1; tier: 'mild' | 'strong' } // a production building's goods ×(1 ± P.events[tier]); crafts are exempt
+  | { kind: 'output'; building: string; dir: 1 | -1; tier: 'mild' | 'strong' } // a production building's goods ×(1 ± P.events[tier]); work output is exempt
   | { kind: 'drain'; need: string }          // the need's baskets draw ×P.events.drainMult
   | { kind: 'free'; need: string }           // the need is met free: every item ON, no stock drawn, this week only
   | { kind: 'freeRecruit' } | { kind: 'freeGoods' } | { kind: 'freeUnknown' }

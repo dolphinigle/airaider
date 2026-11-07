@@ -1,3 +1,5 @@
+> **SHELVED (D-0425, 2026-11-07).** The designer dropped crafting: "lets drop crafting altogether for now." This is the archived spec, not v5 design. The code that built it is preserved at tag `archive/crafting-2026-11-07` (commits 2f29b9ee, 04b11465, ef611af0).
+
 # Crafting: the materials bench
 
 One bench solves every recipe and every client request: pick up to 3 Materials whose element amounts hit the target exactly while keeping their stars high (D-0403). Accepted 2026-11-06; **not implemented**; numbers in the mocks are illustrative, the balancer sets them.

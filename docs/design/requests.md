@@ -1,6 +1,6 @@
 # Contracts Office board
 
-The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic buyer. Crafting has its own screen ([crafting.md](crafting.md)). **Accepted by D-0405; built (D-0418, 2026-11-07).** Thralls and Prisoner Orders are shelved (D-0404); older request drafts (D-0362 to D-0389) are history except where cited.
+The Contracts Office's weekly board: three offers of Supply, Merc loan and Relic buyer. **Accepted by D-0405; built (D-0418, 2026-11-07).** Thralls and Prisoner Orders are shelved (D-0404); older request drafts (D-0362 to D-0389) are history except where cited.
 
 ## Offers (D-0405, D-0389, D-0391)
 
