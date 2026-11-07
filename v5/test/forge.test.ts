@@ -274,3 +274,27 @@ describe('D-0427: relic traits are mild', () => {
     }
   });
 });
+
+describe('D-0427: the auto-player forges by listed steps, the screen text names the reason', () => {
+  it('forges a Material into its best-skilled affinity even when that is not the first one (fm, then fty, then fgo)', async () => {
+    const { autoPick } = await import('../src/cli/policy');
+    const made = forgeGame(3, { affinities: ['Tool', 'Literature'] }), g = made.g;
+    let s = made.s;
+    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; }
+    for (let i = 0; i < 300 && s.phase === 'plan' && s.roster.materials.some(x => x.id === g.id); i++) {
+      const c = autoPick(s, choices(s));
+      if (!c || c.id === 'end') break;
+      s = step(s, c.cmd).state;
+    }
+    expect(s.roster.materials.some(x => x.id === g.id)).toBe(false);
+    expect(s.roster.relics.at(-1)!.type).toBe('Literature');
+  });
+  it('the forge screen text (both UIs) says why it cannot forge, while fgo is not listed', async () => {
+    const { forgeLines } = await import('../src/engine');
+    const { s, g } = forgeGame(4);
+    s.roster.draft = firstDraft(g);
+    s.gold = 1;
+    expect(choices(s).some(c => c.id === 'fgo')).toBe(false);
+    expect(forgeLines(s).join('\n')).toMatch(/cannot forge: not enough gold/);
+  });
+});

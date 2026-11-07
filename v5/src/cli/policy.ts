@@ -17,7 +17,7 @@ import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid, bestForger, forgeOpen, forgePreview,
+  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -821,9 +821,12 @@ function forgeAct(s: GameState): Act | null {
   const type = [...mat.affinities].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level)[0]!;
   const want = { material: mat.id, type, skill: null, stars: 1 }, p = forgePreview(s, want);
   if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
-  const at: Target = { screen: 'forge' }, d = s.roster.draft;
-  if (d && sameCmd({ t: 'forgeDraft', ...d }, { t: 'forgeDraft', ...want })) return listed(s, at, { t: 'forge', ...want });
-  return listed(s, at, { t: 'forgeDraft', ...want });
+  // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill to chance (fsk0), forge (fgo)
+  const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft);
+  if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
+  if (d.type !== type) return listed(s, at, { t: 'forgeDraft', ...d, type });
+  if (d.skill) return listed(s, at, { t: 'forgeDraft', ...d, skill: null, stars: 1 });
+  return listed(s, at, { t: 'forge', ...d });
 }
 
 /** Sell what has no use: in debt, anything (Unknowns, materials, loose relics, then thralls); else relics and materials past the keep counts. */

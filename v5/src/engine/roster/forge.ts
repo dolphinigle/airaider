@@ -218,6 +218,27 @@ export function forgeChoices(s: GameState): Choice[] {
   return out;
 }
 
+/** D-0427 (forge.md): the forge screen's text, for both UIs: the Materials, the picks so far, who lends the skill, the costs, and why it cannot forge. */
+export function forgeLines(s: GameState): string[] {
+  const ro = s.roster, out = ['The forge (D-0427): pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
+  if (!forgeOpen(s)) return [...out, 'Build the Smithy to forge.'];
+  out.push(`Materials (${ro.materials.length}):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
+  if (!ro.materials.length) out.push('  none: Materials drop from quests and sell at the Market.');
+  const d = normDraft(s, ro.draft), p = d && forgePreview(s, d);
+  if (!d || !p) return [...out, 'Pick a Material below (fm<n>).'];
+  const g = p.material;
+  out.push(
+    `Forging ${g.name} ${starText(g.star)}: Type ${d.type}${g.affinities.includes(d.type) ? ' (an affinity)' : ' (off affinity)'} · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a leaning, 1★)'}`,
+    `  Skill used: ${p.forger.unit ? `${p.forger.name}, ${p.forger.skill} ${p.forger.level}` : `nobody holds ${p.forger.skill}`} · threshold ${forgeThreshold(g)} for a ${starText(g.star)} Material${p.short ? `: ${p.short} short, so each cost is x${round1(p.mult)} and the spread is wider` : ': met, more skill adds nothing'}`,
+    ...p.lines.map(l => `  ${l.label}: −${round1(l.cost * p.mult)}★`),
+    ...(p.lines.length ? [] : ['  No picks: no Craftsmanship cost.']),
+    `  Expected Craftsmanship ${round1(p.expected)}★, typically ${round1(p.low)} to ${round1(p.high)} (68% of results) · gold ${p.gold}${p.why ? ` · cannot forge: ${p.why}` : ''}`,
+    `  Rolled on commit, not aimable: 0 to 2 traits (${P.forge.traitCount.map((w, i) => `${i}: ${w}%`).join(', ')}) and a ${Math.round(P.forge.bonusSkill * 100)}% chance of a bonus second Skill quality at 1★.`,
+    `  ${previewText(p)}`,
+  );
+  return out;
+}
+
 /** The forge commands (already checked against choices()). */
 export function applyForgeCommand(s: GameState, cmd: { t: 'forgeDraft' | 'forge' } & ForgeDraft, ev: GameEvent[]): void {
   const { t: _t, ...draft } = cmd, d = normDraft(s, draft);

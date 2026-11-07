@@ -3,7 +3,7 @@
 import type { GameState, Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, freeCells, freeRooms, housingFull, materialSummary, normDraft, previewText,
+  P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeLines, forgeOpen, freeCells, freeRooms, housingFull, materialSummary,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
@@ -68,26 +68,6 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;
   },
-  forge: forgeScreen,
+  forge: forgeLines, // D-0427 (forge.md): the engine words the forge screen; the GUI's Forge screen prints the same lines
 };
 
-/** D-0427 (forge.md): the Smithy's forge: the Materials, the picks so far, who in the roster lends the skill, and what it would make. */
-function forgeScreen(s: GameState): string[] {
-  const ro = s.roster, out = ['The forge (D-0427): pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
-  if (!forgeOpen(s)) return [...out, 'Build the Smithy to forge.'];
-  out.push(`Materials (${ro.materials.length}):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
-  if (!ro.materials.length) out.push('  none: Materials drop from quests and sell at the Market.');
-  const d = normDraft(s, ro.draft), p = d && forgePreview(s, d);
-  if (!d || !p) return [...out, 'Pick a Material below (fm<n>).'];
-  const g = p.material;
-  out.push(
-    `Forging ${g.name} ${starText(g.star)}: Type ${d.type}${g.affinities.includes(d.type) ? ' (an affinity)' : ' (off affinity)'} · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a leaning, 1★)'}`,
-    `  Skill used: ${p.forger.unit ? `${p.forger.name}, ${p.forger.skill} ${p.forger.level}` : `nobody holds ${p.forger.skill}`} · threshold ${forgeThreshold(g)} for a ${starText(g.star)} Material${p.short ? `: ${p.short} short, so each cost is x${r1(p.mult)} and the spread is wider` : ': met, more skill adds nothing'}`,
-    ...p.lines.map(l => `  ${l.label}: −${r1(l.cost * p.mult)}★`),
-    ...(p.lines.length ? [] : ['  No picks: no Craftsmanship cost.']),
-    `  Expected Craftsmanship ${r1(p.expected)}★, typically ${r1(p.low)} to ${r1(p.high)} (68% of results) · gold ${p.gold}${p.why ? ` · cannot forge: ${p.why}` : ''}`,
-    `  Rolled on commit, not aimable: 0 to 2 traits (${P.forge.traitCount.map((w, i) => `${i}: ${w}%`).join(', ')}) and a ${Math.round(P.forge.bonusSkill * 100)}% chance of a bonus second Skill quality at 1★.`,
-    `  ${previewText(p)}`,
-  );
-  return out;
-}

@@ -3021,7 +3021,7 @@
   },
   {
    "name": "Quest and other",
-   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9)."
+   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md (D-0427)."
   }
  ],
  "buildings": [
@@ -3112,7 +3112,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average quality of the thralls' gear",
+   "prestigeBonus": "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)",
    "note": ""
   },
   {
@@ -3202,7 +3202,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average quality of the mercs' gear",
+   "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped (D-0427)",
    "note": ""
   },
   {
@@ -3932,7 +3932,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3."
+    "text": "The forge stands once the Smithy is built: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3."
    },
    "upgrades": [
     {
@@ -5373,7 +5373,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Buy recruit, material, captive and relic tickets, and goods at a markup (D-0305). Output raises the quality of wares, never a discount. Selling relics, thralls and gear always works."
+    "text": "Buy recruit, captive and material Unknowns, and goods at a markup (D-0305, D-0427). Output raises the quality of wares, never a discount. Selling relics, thralls and Materials always works."
    },
    "upgrades": [
     {
