@@ -192,6 +192,7 @@ Rules:
 - **Event complaints: value that does not scale late (level-0 recruits), a bad condition that repeats every week until a quest is done, and a loss taken before the player can act (Thief in the Night); a heavy event before the roster can answer it makes players turn events off** (E-0099)
 - **XP numbers do not buy back the D-0390 bar cap: workXp and questXp x1.3 moved week-20 mean level by 0.0, merc bars -30% by 0.1; the loss (3.48 to 2.81) is the XP a Morale-walled merc gains while waiting, which the cap removes on purpose.** (E-0101)
 - **Quest card odds stay bimodal whatever the luck, threat or Weak / Resist numbers (formSpread 0.45 / 0.7, typeWeak 1.3, levelOffset, minWin 0.4 / 0.5 all tried), so a best-likely-win chooser takes sure cards and the taken win rates stay 94 to 99% while the board shows easy 90-95 / medium 64-76 / hard 45-61%.** (E-0102)
+- **Mirroring the forge for captives does not work.** A person is conditioned, not priced like an object: Value on a bell curve, a Shape pick and unaimed traits felt hollow, and quality bars (Obedience, Clarity) and temperament traits were each dropped. The simple RimWorld-like system (pens, skill training, buyers, upgrade to thrall) is proposed instead (E-0103)
 
 ## Open
 

@@ -116,6 +116,14 @@ Designer, verbatim: "(for balancer: there must be a mechanic to prevent player h
 
 The class: any process whose result scales with a worker's skill rewards holding the input until the skill is high (RimWorld masterwork hoarding). Fix the class for the forge and for captive training, not the one example. Claude's starting proposal, for the balancer to tune: (1) the **Material's own stars set the ceiling** (trait tier and pin count); worker skill is only a **threshold** to attempt it (about 2 x star - 1, so a 4-star Material needs skill 7, not 20) plus a small, saturating odds bonus, so skill past the threshold buys almost nothing; (2) **time value**: a placed relic earns its slot effect, Prestige and Morale every week, so forging now beats forging later; (3) a **small holding cap** (a few Materials, raised by an upgrade); (4) captives already cost food, a cell and Terror to hold, which is their holding cost. **Acceptance test (E-0068 style):** bench a "hoard until best worker >= X" auto-player policy against "forge on arrival"; forge-on-arrival must score at least as high on Prestige and gold at weeks 30, 60 and 120.
 
+### BT-011 — Captives and the forge are semi-optional; captive numbers (D-0428, proposed)
+
+**Priority:** core constraint · **Status:** proposed with D-0428, not built · **Reported:** 2026-11-07
+
+Designer, verbatim: "pens free with cap yes but definitely needs to be built first before you can start getting captive tickets. and same with crafting it should be "semi-optional" content, i.e., you can ignore it if youre ok with progressing slower."
+
+Acceptance test: an auto-player that never builds pens and never forges must still reach every Prestige rung, later than one that uses both. Tune: the pen cap per tier, the upgrade fee, the captive buyer's premium and rate, the skill price slope (R x (1 + 0.15 x (best BASE skill - 1)) is the start), the Pit work-point rate and seat count, and the cell count (the few). Check whether training captives beats just selling them (D-0428 "hollow" worry), and keep BT-010's no-hoarding test for the pens.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
