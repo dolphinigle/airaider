@@ -1,6 +1,7 @@
 // D-0426 item 4: rare, gated drops with a reveal, and the Prestige carrot ladder. Gating (no Material without the Smithy, no
 // captive without the pens), the drop mix over seeds (loose bounds: drops are mostly gold and goods, a Material is rare, a
-// captive common once the pens stand), the ladder's cycle (small rungs, prizes at known milestones, gated prizes' fallbacks),
+// captive common once the pens stand), the ladder's cycle (small rungs, prizes at known milestones, no Material prize (D-0443),
+// a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
 import { P, choices, migrationNotes, needsTargetMigration, newGame, nextRung, step, topBar, upgradeSave } from '../src/engine';
@@ -73,28 +74,28 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(32 + 11 * k + 0.5 * k * k + 16));
   });
 
-  it('small rungs (gold, goods) between prizes; the prizes cycle relic, captive, Material, recruit at 3★ and rise by ½★ a round, capped', () => {
+  it('small rungs (gold, goods) between prizes; the prizes cycle relic, captive, recruit (no Material, D-0443) at 3★ and rise by ½★ a round, capped', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
     expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
     const prizes = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
-    expect(prizes.slice(0, 8).map(r => r.kind)).toEqual(['relic', 'captive', 'material', 'recruit', 'relic', 'captive', 'material', 'recruit']);
-    expect(prizes.slice(0, 4).every(r => r.star === L.prizeStar)).toBe(true);
-    expect(prizes.slice(4, 8).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
+    expect(prizes.slice(0, 6).map(r => r.kind)).toEqual(['relic', 'captive', 'recruit', 'relic', 'captive', 'recruit']);
+    expect(prizes.some(r => (r.kind as string) === 'material')).toBe(false); // D-0366: materials stay a later chase
+    expect(prizes.slice(0, 3).every(r => r.star === L.prizeStar)).toBe(true);
+    expect(prizes.slice(3, 6).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
     expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'gold' || r.kind === 'goods')).toBe(true);
   });
 
-  it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Smithy; goods follow the base\'s cost rung', () => {
-    const s = newGame({ seed: 1 }), cap = 8, mat = 12;
+  it('a gated prize pays its fallback: a captive a recruit with no pens; no prize is a Material even with the Smithy; goods follow the base\'s cost rung', () => {
+    const s = newGame({ seed: 1 }), cap = 8;
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
-    expect(rungFor(s, mat)).toMatchObject({ kind: 'relic', star: rung(mat).star });
-    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: mat } } }).reward).toMatch(/relic \(a material Unknown once a Smithy stands\)/);
+    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
     t.base.buildings.Smithy = makeBuilding('Smithy', 9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
     expect(rungFor(t, cap).kind).toBe('captive');
-    expect(rungFor(t, mat).kind).toBe('material');
+    for (let k = 0; k < 60; k++) expect(rungFor(t, k).kind).not.toBe('material');
     expect(rungFor(s, 2)).toMatchObject({ kind: 'goods', good: 'wood', amount: rung(2).amount }); // T1 base: wood, 1 WP a unit
     t.base.buildings['Work Yard']!.tier = 2;
     expect(['planks', 'stone']).toContain(rungFor(t, 2).good);

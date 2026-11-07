@@ -208,12 +208,12 @@ export const P = {
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
     // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
     // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small
-    // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: a 3★+ ticket, a relic, a Material,
-    // a captive at known milestones). Balancer-owned numbers.
+    // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
+    // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
       first: 32, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102): 32 is above a lone staffed Library (26 to 28) so the baseline never completes it, reached with the second Prestige source in weeks 2 to 4; afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
-      prizes: ['relic', 'captive', 'material', 'recruit'] as ('relic' | 'captive' | 'material' | 'recruit')[], // D-0426 item 4: the n-th prize rung pays prizes[n % 4]; a captive pays a recruit while no pens stand (D-0428), a Material a relic while no Smithy stands (D-0426: found only once unlocked)
+      prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a ticket's floor, a relic's Material); +½★ each full round of the prizes, up to 4★
       gold: [20, 6] as [number, number],   // gold at rung k: a + b k
       goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
@@ -389,7 +389,7 @@ export const P = {
     // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
-    // with the ladder's Material prizes a few (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
+    // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
     unknownKinds: { recruit: 30, captive: 20, material: 2 } as Record<string, number>,
     dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold

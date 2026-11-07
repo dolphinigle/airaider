@@ -449,7 +449,7 @@ describe('E-0068: the auto-player values the office', () => {
     setProfile('requests'); // the office's own avenue: the Trader (who also uses Negotiation) stays out of this test
     const blanket = P.prestige.perBuilding;
     P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 200 stays backed (the real one earns it from staffed Prestige buildings)
-    let s = newGame({ seed: 2 }); // D-0427 and D-0431 changed the rng stream (D-0431: seeds 2, 3, 4 left the Broker unstaffed to week 24); D-0426 item 4's drop mix and ladder changed it again (seed 1 now staffs the Broker 3 weeks in 24 and takes nothing, seed 2 takes a Supply in week 16); the Broker staffing is BT work, not this test
+    let s = newGame({ seed: 1 }); // D-0427 and D-0431 changed the rng stream (D-0431: seeds 2, 3, 4 left the Broker unstaffed to week 24); D-0426 item 4's drop mix and ladder changed it again (seed 1 staffed the Broker 3 weeks in 24, so seed 2), and D-0443's prize cycle again (seeds 2, 4, 6 never staff it; seed 1 staffs it 17 weeks and takes 2); the Broker staffing is BT work, not this test
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 200;

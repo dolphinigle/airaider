@@ -1,18 +1,18 @@
 // engine/base/ladder: the Prestige ladder (D-0363, D-0364, D-0366, D-0367; D-0426 item 4, the carrot ladder): the visible goal. Each
 // rung is a Prestige HELD level; reaching it pays a one-time reward. Rung 0 pays a 3★ recruit Unknown (the opening's bait, D-0366);
-// after it small frequent rungs (gold, goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a Material,
-// a recruit, at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small
-// frequent rewards"). Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes
-// nothing back. The numbers (spacing, quantities, stars, the cycle) are the balancer's: P.prestige.ladder; the cycle is prestige.md's.
+// after it small frequent rungs (gold, goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
+// at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small frequent
+// rewards"; no Material, D-0366: materials stay a later chase, D-0443). Held is never accumulated and a rung is paid once (the
+// claimed count only grows), so a fall in held takes nothing back. The numbers (spacing, quantities, stars, the cycle) are the balancer's: P.prestige.ladder; the cycle is prestige.md's.
 
 import { P } from '../params';
 import { GOODS } from '../data';
 import type { GameEvent, GameState } from '../types';
-import { newTicket, pensOpen, forgeOpen, prizeRelic, pushFind, starNum } from '../roster';
+import { newTicket, pensOpen, prizeRelic, pushFind, starNum } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
 
-export type RungKind = 'recruit' | 'captive' | 'material' | 'relic' | 'gold' | 'goods';
+export type RungKind = 'recruit' | 'captive' | 'relic' | 'gold' | 'goods';
 export interface Rung {
   index: number; at: number; kind: RungKind;
   amount: number;          // gold, or goods units (WP before rungFor names the good)
@@ -51,15 +51,13 @@ export function rung(k: number): Rung {
 
 /**
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
- * Yard stands a captive prize pays a recruit Unknown at its star. D-0426 item 4: a Material is found only once the forge stands, so
- * while no Smithy stands a Material prize pays a relic at its star (the forge's product). A goods rung pays its WP in the build
+ * Yard stands a captive prize pays a recruit Unknown at its star. A goods rung pays its WP in the build
  * material of the base's next cost rung (P.base.costMaterials at its top tier: wood, then planks or stone, then iron or clay,
  * whichever it holds less of), whole units.
  */
 export function rungFor(s: GameState, k: number): Rung {
   const r = rung(k);
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
-  if (r.kind === 'material' && !forgeOpen(s)) return { ...r, kind: 'relic', text: `a ${starNum(r.star)} relic`, note: 'a material Unknown once a Smithy stands' };
   if (r.kind === 'goods') {
     const mats = P.base.costMaterials, top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
     const opts = mats[Math.min(mats.length - 1, top)]!, good = [...opts].sort((a, b) => (s.stock[a] ?? 0) - (s.stock[b] ?? 0))[0]!;
