@@ -450,4 +450,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0441](D-0441-the-auto-player-puts-the-food-base-the-mess-hall-and-the-far.md) | "The auto-player puts the food base (the Mess Hall and the Farm) first before Food counts, and keeps the only Food server home" | accepted | claude | 2026-11-08 |
 | [D-0442](D-0442-s7-build-readings-rare-gated-drops-with-a-reveal-moment-and-.md) | "S7 build readings: rare gated drops with a reveal moment and the Prestige carrot ladder (D-0426 item 4)" | accepted | claude | 2026-11-08 |
 | [D-0443](D-0443-s7-review-fix-the-prestige-ladder-s-prizes-are-a-relic-a-cap.md) | "S7 review fix: the Prestige ladder's prizes are a relic, a captive and a recruit, no Material (D-0366), amending D-0442 item 8" | accepted | claude | 2026-11-08 |
+| [D-0444](D-0444-the-auto-player-buys-premium-tickets-from-gold-its-goal-does.md) | The auto-player buys premium tickets from gold its goal does not need, with a Trader put to work for them | accepted | claude | 2026-11-08 |
 <!-- index:end -->

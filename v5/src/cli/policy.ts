@@ -39,6 +39,7 @@ export const HABITS = {
   retreatBelow: 0.25,     // retreats when the next fight's estimate falls below this
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
+  premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
   urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
   traderWeeks: 4,         // a goal short of goods puts a Trader to work once gold covers its gold plus this many weeks of wages
   prestigeMargin: 0.03,   // keeps this share of Prestige held free (goers take no Prestige Job, so dips are small)
@@ -595,7 +596,8 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
-  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
+  // B2 (E-0110): a premium ticket the player would buy now (gold past the goal's and a few weeks of wages) puts a Trader to work too
+  if (b === 'Market') return (x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold) || premiumWanted(s, x.goalGold) ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
   if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0405: the Broker's week is what deals the offers (E-0068: the bot must value the new gate)
@@ -1480,9 +1482,31 @@ function marketAct(s: GameState): Act | null {
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
     if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
     if (w.ticket && !w.premium && price <= spare && plainHouses(w.ticket.kind)) return { at, cmd: c.cmd };
-    if (w.ticket && w.premium && price <= spare - (goal?.gold ?? 0) && houses(w.ticket.kind)) return { at, cmd: c.cmd };
+    if (w.ticket && w.premium && premiumBuys(s, w.ticket, price, goal?.gold ?? 0)) return { at, cmd: c.cmd };
   }
   return null;
+}
+
+/**
+ * B2 (E-0110): a premium ticket a player buys: gold past the goal's own and HABITS.premiumWeeks of wages pays for it (was gold past
+ * HABITS.pileWeeks of wages plus the goal's: at 15 weeks the Trader almost never worked and premium tickets sold 0.8 gold a week,
+ * E-0107), for what the base can house: a recruit into a free room or, with the rooms full, over the weakest merc it would
+ * replace (premium recruits come at the roster's top level); a captive into a free pen; a Material under HABITS.keepMaterials.
+ * The ignoring player (BT-011) houses no captive and no Material. Reads the stall and the roster, never the Jobs.
+ */
+function premiumBuys(s: GameState, t: { kind: string; star: number; level: number }, price: number, goalGold: number): boolean {
+  if (price > s.gold - goalGold - HABITS.premiumWeeks * weeklyWages(s)) return false;
+  if (t.kind === 'recruit') {
+    if (freeRooms(s) > 0) return true;
+    const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
+    return !!weakest && keepScore(s, weakest) + HABITS.replaceMargin < 1.5 * t.level + 3 * t.star; // mercScore's level and star part
+  }
+  if (HABITS.ignoreOptional) return false;
+  return t.kind === 'captive' ? freePens(s) > 0 : s.roster.materials.length < HABITS.keepMaterials;
+}
+/** B2 (E-0110): an unsold premium ticket on this week's stall that the player would buy now (premiumBuys). */
+function premiumWanted(s: GameState, goalGold: number): boolean {
+  return s.quest.market.some(w => w.premium && !w.sold && w.ticket && premiumBuys(s, w.ticket, w.price, goalGold));
 }
 
 /**
