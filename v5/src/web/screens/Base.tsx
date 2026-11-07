@@ -14,7 +14,7 @@ import type { ScreenProps } from './props';
 
 const DOORS: [string, string, string][] = [
   ['weekplan', 'Week plan', '📋'], ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['contracts', 'Contracts Office', '📜'], ['forge', 'Forge', '⚒️'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
-  ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'],
+  ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'], ['pens', 'Pens', '🔒'],
 ];
 
 function Tile({ s, b, cs, send, hit }: { s: GameState; b: BuildingState; hit?: boolean } & Pick<ScreenProps, 'cs' | 'send'>) {

@@ -5,7 +5,8 @@
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
 //   Relic buyer  a relic of the asked Type at the star or better leaves for good for a fixed price. Paid on accept.
 //   Captive buyer (D-0428) a captive from the pens with the asked BASE skill level (and the asked gender, race or trait, if any)
-//                leaves for good for a fixed price above its floor. Paid on accept. Dealt only once the pens stand.
+//                leaves for good for a fixed price above its floor. Paid on accept. Dealt only once the pens stand. It stays on the
+//                board P.contracts.captiveWeeks weeks (D-0435), the rest of the board going each week, so a captive can be trained toward it.
 // Terms are stamped when the offer is dealt: reassigning the Broker, accepting or reloading never changes them. The Broker's
 // output (WP, last week's) scales what offers pay (P.contracts.payPerWp, capped). Thrall loans, prisoner orders and
 // competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc> loan merc m, cr<n>r<relic> sell relic r,
@@ -17,7 +18,7 @@ import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent,
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { baseLevel, captivePrice, gainSkillXp, pensOpen, unknownValue } from '../roster';
+import { baseLevel, captivePrice, gainSkillXp, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -87,6 +88,20 @@ export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.rost
 /** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit). */
 export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level);
 /**
+ * D-0435 (D-0428 item 6): the highest level, `want` at most and the skill's BASE level at least, that the Training Pit at its pace
+ * now (the Trainers at home, pitOutput) takes a captive's skill to in the weeks a Captive buyer stands before its last
+ * (P.contracts.captiveWeeks - 1 weeks of lessons). With no Trainer at work it is the BASE level: an ask a captive fills now.
+ */
+export function captiveReach(s: GameState, c: Merc, skill: SkillName, want: number): number {
+  const base = baseLevel(c, skill), xp = Math.round(pitOutput(s) * P.captives.xpPerWp), weeks = P.contracts.captiveWeeks - 1;
+  if (xp <= 0 || weeks <= 0) return base;
+  for (let lv = Math.min(want, P.roster.maxLevel); lv > base; lv--) { const w = lessonWeeks(c, skill, lv, xp); if (w != null && w <= weeks) return lv; }
+  return base;
+}
+/** A captive as the generator makes one, for the reach of a common skill (every captive holds it at 1★, Lv 1; D-0298). */
+const freshCaptive = (skill: SkillName): Merc => ({ id: 'u0', name: 'a captive', captive: true, skills: { [skill]: { star: 1, level: 1, xp: 0 } } }) as unknown as Merc;
+
+/**
  * D-0428 (the relic buyer's frame, D-0405/D-0418): a Captive buyer's fixed price: the captive floor at the ask (R(star, level) x
  * (1 + P.captives.sell.perSkill x (ask level - 1))) x captiveMult, x captiveCondMult with a condition, x the pay factor, held under maxMult.
  */
@@ -129,7 +144,9 @@ function dealRelic(s: GameState, factor: number): RelicOffer {
  * one of them: one of its skills at its BASE level plus P.contracts.captiveUp (0: fillable now; above: train toward it at the Pit),
  * and maybe one of its own conditions (its gender, race or a trait); otherwise a common skill every captive holds (1★, its star
  * cap 5) at a level in P.contracts.captiveCommon, maybe with a gender or a race the generator deals. Never a trait the engine could
- * not have dealt: the asked trait is a held captive's own. Priced at the ask, from the captive's star and Unknown level (else 1★ and the roster's median level).
+ * not have dealt: the asked trait is a held captive's own. D-0435: the level is held to what the Pit teaches before the offer's
+ * last week (captiveReach: from that captive, else from the best captive holding the skill and the condition or a fresh one), so
+ * every ask is one a captive can be trained toward in time. Priced at the ask, from the captive's star and Unknown level (else 1★ and the roster's median level).
  */
 function dealCaptive(s: GameState, factor: number): CaptiveOffer {
   const c = P.contracts, id = newId(s, 'o'), pens = s.roster.pens ?? [];
@@ -137,37 +154,44 @@ function dealCaptive(s: GameState, factor: number): CaptiveOffer {
   let skill: SkillName, level: number, cond: CaptiveOffer['cond'] = null;
   if (from) {
     skill = pick(s.rng, Object.keys(from.skills) as SkillName[]);
-    level = Math.min(P.roster.maxLevel, Math.max(2, baseLevel(from, skill) + int(s.rng, c.captiveUp[0], c.captiveUp[1])));
+    level = captiveReach(s, from, skill, Math.max(2, baseLevel(from, skill) + int(s.rng, c.captiveUp[0], c.captiveUp[1])));
     if (chance(s.rng, c.captiveCond)) {
       const t = pick(s.rng, from.traits.filter(x => x.kind !== 'background'));
       cond = { kind: t.kind === 'gender' ? 'gender' : t.kind === 'race' ? 'race' : 'trait', value: t.name };
     }
   } else {
     skill = pick(s.rng, COMMON_SKILLS as readonly SkillName[]);
-    level = int(s.rng, c.captiveCommon[0], c.captiveCommon[1]);
+    const want = int(s.rng, c.captiveCommon[0], c.captiveCommon[1]);
     if (chance(s.rng, c.captiveCond)) cond = chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pick(s.rng, RACES) };
+    const held = pens.filter(x => x.skills[skill] && holdsCond(x, cond));
+    level = Math.max(...[freshCaptive(skill), ...held].map(x => captiveReach(s, x, skill, want)));
   }
   const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), dropLevel = from ? from.dropLevel : levels[Math.floor(levels.length / 2)] ?? 1;
-  const price = captiveBuyerPrice(from ? from.star : 1, dropLevel, level, !!cond, factor), client = clientOf(s, id);
+  const price = captiveBuyerPrice(from ? from.star : 1, dropLevel, level, !!cond, factor), client = clientOf(s, id), until = s.week + c.captiveWeeks - 1;
   const who = cond ? (cond.kind === 'gender' ? `a ${cond.value}` : cond.kind === 'race' ? `a ${cond.value}` : `one who is ${cond.value}`) : 'a captive';
-  return { id, kind: 'captive', status: 'open', client, skill, level, cond, price, text: `${client} will pay ${price} gold for ${who} with ${skill} ${level} or better (BASE level), to keep.` };
+  return { id, kind: 'captive', status: 'open', client, skill, level, cond, price, until, text: `${client} will pay ${price} gold for ${who} with ${skill} ${level} or better (BASE level), to keep. The offer stands through week ${until}.` };
 }
+
+/** D-0435: the open Captive buyers that stand into week `week` (dealt within P.contracts.captiveWeeks, the pens and the office still standing). */
+export const standingBuyers = (s: GameState, week: number): CaptiveOffer[] =>
+  s.base.buildings[OFFICE] && pensOpen(s) ? (s.contracts?.offers ?? []).filter((o): o is CaptiveOffer => o.kind === 'captive' && o.status === 'open' && o.until >= week) : [];
 
 /**
  * Week start (startNextWeek, after the events): the old board goes and the new one is dealt, a Broker's last week of work
- * deciding whether there is one. Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
+ * deciding whether there is one. D-0435: an open Captive buyer stays until its last week (first on the board, taking one of its
+ * places), whether or not the office deals this week. Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
  */
 export function dealBoard(s: GameState, ev: GameEvent[]): void {
-  const closed = closedReason(s);
-  s.contracts = { ...newContracts(), week: s.week, closed: s.base.buildings[OFFICE] ? closed : '' };
+  const closed = closedReason(s), kept = standingBuyers(s, s.week);
+  s.contracts = { ...newContracts(), week: s.week, offers: kept, closed: s.base.buildings[OFFICE] ? closed : '' };
   if (closed || !s.base.buildings[OFFICE]) return;
   // D-0428: a Captive buyer only once the pens stand (before, the kinds and the draw are as they were)
   const factor = payFactor(s), kinds = Object.keys(P.contracts.kindWeights).filter(k => k !== 'captive' || pensOpen(s));
-  for (let i = 0, n = boardSize(s); i < n; i++) {
+  for (let i = kept.length, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
     s.contracts.offers.push(kind === 'supply' ? dealSupply(s, factor) : kind === 'loan' ? dealLoan(s, factor) : kind === 'captive' ? dealCaptive(s, factor) : dealRelic(s, factor));
   }
-  ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board.` });
+  ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board${kept.length ? ` (${kept.length} Captive buyer${kept.length === 1 ? '' : 's'} from earlier weeks)` : ''}.` });
 }
 
 // ------------------------------------------------------------ choices

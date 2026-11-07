@@ -77,16 +77,19 @@ export function renameThralls<T>(input: T): T {
 
 /** D-0428: the met captive Strangers that wait as thralls-to-be (the interim shape S0 left): they become captives, kept into a pen. */
 const metThralls = (s: unknown): Obj[] => (isObj(s) && isObj(s.roster) ? list(s.roster.met) : []).filter(m => m.thrall === true);
-/** D-0428: true when a save has no pens list yet, a met Stranger still waits as a thrall-to-be, or its board's takings lack the captive count. */
+/** D-0435: the board's Captive buyers with no last week (S4's first build dealt them for one week). */
+const undatedBuyers = (s: unknown): Obj[] => (isObj(s) && isObj(s.contracts) ? list(s.contracts.offers) : []).filter(o => o.kind === 'captive' && typeof o.until !== 'number');
+/** D-0428: true when a save has no pens list yet, a met Stranger still waits as a thrall-to-be, its board's takings lack the captive count, or a Captive buyer lacks its last week (D-0435). */
 export function needsCaptiveMigration(s: unknown): boolean {
   if (!isObj(s) || !isObj(s.roster)) return false;
-  if (!Array.isArray(s.roster.pens) || metThralls(s).length) return true;
+  if (!Array.isArray(s.roster.pens) || metThralls(s).length || undatedBuyers(s).length) return true;
   return isObj(s.contracts) && isObj(s.contracts.taken) && !('captive' in s.contracts.taken);
 }
 /**
  * D-0428: a copy with empty pens (a save with no Captives' Yard has none until it is built), each met captive Stranger made a captive
  * (kept into a pen, sold or let go; no longer kept into a cell), and the board's takings given a captive count. Thralls keep everything;
- * old captive Unknowns stay and keep working (their Strangers are captives); an old board has no Captive buyer.
+ * old captive Unknowns stay and keep working (their Strangers are captives); an old board has no Captive buyer. D-0435: a Captive
+ * buyer dealt before it had a last week ends with the week its board was dealt for, as it was dealt.
  */
 export function migrateCaptives<T>(input: T): T {
   if (!needsCaptiveMigration(input)) return input;
@@ -94,6 +97,7 @@ export function migrateCaptives<T>(input: T): T {
   if (!Array.isArray(ro.pens)) ro.pens = [];
   for (const m of metThralls(s)) { m.thrall = false; m.captive = true; }
   if (isObj(s.contracts) && isObj(s.contracts.taken) && !('captive' in s.contracts.taken)) s.contracts.taken.captive = 0;
+  for (const o of undatedBuyers(s)) o.until = Number((s.contracts as Obj).week) || 0;
   return s as T;
 }
 

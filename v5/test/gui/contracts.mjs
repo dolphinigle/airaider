@@ -1,5 +1,5 @@
 // GUI check, the Contracts Office and the Week plan (D-0405): loads a save with the office built, a Broker at work and a dealt
-// board (made with `npx tsx test/gui/contracts-save.ts <path>`), opens both screens, accepts an offer, screenshots to test/screens/.
+// board (made with `npx tsx test/gui/contracts-save.ts <path>`), opens both screens and the Pens, accepts an offer, screenshots to test/screens/.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/contracts.mjs --save <path> [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Prints console errors; exits 1 on any.
 import { chromium } from 'playwright';
@@ -40,6 +40,12 @@ await page.waitForSelector('text=Broker');
 await shot('contracts');
 const accept = page.locator('button:has-text("Deliver")').first();
 if (await accept.count() && await accept.isEnabled()) { await accept.click(); await shot('contracts-accepted'); }
+await click('.shead button:has-text("←")');
+await page.waitForSelector('.tile');
+// D-0428: the Pens door opens the pens screen (the engine's pensLines, with its sell choices)
+await click('.door:has-text("Pens")');
+await page.waitForSelector('text=Captives cost nothing');
+await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('.door:has-text("Week plan")');

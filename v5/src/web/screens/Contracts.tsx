@@ -44,7 +44,7 @@ function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'>
       {o.status === 'open' && (held.length
         ? <div className="row"><ChoiceSelect list={pick} send={send} label={`Sell a captive for offer ${n}`} placeholder="+ Sell a captive…" render={c => c.label.replace(/^Sell /, '').replace(/ to .* for /, ' for ')} />
           <span className="note">{held.map(c => `${c.name} ${starText(c.star)} (Market floor ${captivePrice(c)})`).join(' · ')}</span></div>
-        : <p className="note">No captive in the pens fills it{near.length ? `; train toward it at the Training Pit: ${near.map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)})`).join(', ')}` : ''}.</p>)}
+        : <p className="note">No captive in the pens fills it{near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)})`).join(', ')}` : ''}.</p>)}
     </>;
   } else {
     const held = relicMatches(s, o), pick = cs.filter(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && c.cmd.relic);
@@ -72,7 +72,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Contracts Office" crumb={`Base › Contracts · week ${s.week}`} cs={cs} send={send} />
-      <p className="note">Three offers a week. A Supply and a Relic buyer are delivered and paid when you accept. A Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Loans ask for a BASE skill level. Offers vanish at End week.</p>
+      <p className="note">Three offers a week. A Supply, a Relic buyer and a Captive buyer are delivered and paid when you accept. A Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Loans and Captive buyers ask for a BASE skill level. Offers vanish at End week; a Captive buyer stands until its last week ({P.contracts.captiveWeeks} weeks), so a captive can train toward it at the Training Pit.</p>
       <div className="box">
         <div className="row spread">
           <span><b>Broker</b>: {broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : 'none'} · output last week {r1(s.base.output[OFFICE] ?? 0)} WP</span>
@@ -82,7 +82,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
       </div>
       <div className="jgrid">{c.offers.map((o, i) => <OfferCard key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
       {!c.closed && !c.offers.length && <p className="note">No offers this week.</p>}
-      {c.taken.gold > 0 && <p className="note">Taken this week: {c.taken.supply} supply, {c.taken.loan} loan, {c.taken.relic} relic · {c.taken.gold} gold.</p>}
+      {c.taken.gold > 0 && <p className="note">Taken this week: {c.taken.supply} supply, {c.taken.loan} loan, {c.taken.relic} relic, {c.taken.captive ?? 0} captive · {c.taken.gold} gold.</p>}
       <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan']} />
     </section>
   );

@@ -5,9 +5,9 @@ import { describe, expect, it } from 'vitest';
 import { choices, migrationNotes, needsCaptiveMigration, needsThrallRename, newGame, P, step, upgradeSave } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
 import { canWork, claimRungs, makeBuilding, rung, rungFor } from '../src/engine/base';
-import { captiveBuyerPrice, captiveMatches, dealBoard } from '../src/engine/contracts';
+import { captiveBuyerPrice, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, bestBase, captivePrice, drawKind, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, baseLevel, bestBase, captivePrice, drawKind, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -193,7 +193,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     s.base.output[OFFICE] = 1.5;
   };
 
-  it('never dealt before the pens; once they stand, every ask is one a captive can train toward, priced above its floor', () => {
+  it('never dealt before the pens; once they stand, every ask is one a captive can train toward, priced above its floor; with no Trainer, one a captive fills now', () => {
     const none = newGame({ seed: 8 });
     office(none);
     for (let i = 0; i < 60; i++) { none.week = i + 2; dealBoard(none, []); expect(none.contracts.offers.some(o => o.kind === 'captive')).toBe(false); }
@@ -207,8 +207,11 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     for (const o of asks) {
       const holder = s.roster.pens.find(c => c.skills[o.skill as SkillName]);
       expect((COMMON_SKILLS as readonly string[]).includes(o.skill) || !!holder, o.text).toBe(true); // a common skill (every captive holds it) or a held one
-      expect(o.level).toBeGreaterThanOrEqual(2);
+      expect(o.level).toBeGreaterThanOrEqual(1);
       expect(o.level).toBeLessThanOrEqual(P.roster.maxLevel);
+      expect(o.until).toBe(o.text.match(/through week (\d+)/) ? Number(o.text.match(/through week (\d+)/)![1]) : NaN);
+      // D-0435: no Pit here, so the ask is held to a BASE level a captive holds now (or a fresh captive's common skill, Lv 1)
+      expect(((COMMON_SKILLS as readonly string[]).includes(o.skill) && o.level <= 1) || captiveMatches(s, o).length > 0, o.text).toBe(true);
       if (o.cond) expect(o.cond.kind === 'gender' ? (GENDERS as readonly string[]).includes(o.cond.value) : o.cond.kind === 'race' ? (RACES as readonly string[]).includes(o.cond.value) : traits.has(o.cond.value), o.text).toBe(true);
       const floor1 = unknownValue(1, 1) * (1 + P.captives.sell.perSkill * (o.level - 1));
       expect(o.price).toBeGreaterThan(floor1);
@@ -225,7 +228,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     a.skills.Cooking = { star: 2, level: 3, xp: 0 };
     b.skills.Cooking = { star: 2, level: 1, xp: 0 };
     const race = a.traits.find(t => t.kind === 'race')!.name;
-    const o: CaptiveOffer = { id: 'o950', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'a spice merchant wants a cook.', skill: 'Cooking', level: 3, cond: { kind: 'race', value: race }, price: 140 };
+    const o: CaptiveOffer = { id: 'o950', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'a spice merchant wants a cook.', skill: 'Cooking', level: 3, cond: { kind: 'race', value: race }, price: 140, until: s.week };
     s.contracts = { week: s.week, offers: [o], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
     s = on(s, 'contracts');
     expect(captiveMatches(s, o).map(c => c.id)).toEqual([a.id]);
@@ -241,6 +244,63 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     expect(t.contracts.taken).toMatchObject({ captive: 1, gold: 140 });
     expect(week(t).s.history.at(-1)!.contracts).toMatchObject({ captive: 1 });
     expect(step(t, { t: 'offer', offer: o.id, unit: b.id }).events[0]!.t).toBe('error');
+  });
+
+  it('D-0435: a Captive buyer stands for captiveWeeks weeks (the rest of the board goes); with a Trainer the ask is one the Pit teaches in time, and a captive trained to it fills it', () => {
+    let s = yard(4);
+    office(s);
+    pit(s);
+    for (let i = 0; i < 3; i++) pen(s, 1 + i);
+    const xp = Math.round(pitOutput(s) * P.captives.xpPerWp), W = P.contracts.captiveWeeks;
+    expect(xp).toBeGreaterThan(0);
+    // every ask is reachable in W - 1 weeks of lessons by a captive in the pens (or a fresh one, on a common skill)
+    let target: CaptiveOffer | undefined;
+    for (let i = 0; i < 200 && !target; i++) {
+      s.week = 2 + i * W; s.contracts.offers = [];
+      dealBoard(s, []);
+      for (const o of s.contracts.offers.filter((x): x is CaptiveOffer => x.kind === 'captive')) {
+        expect(o.until).toBe(s.week + W - 1);
+        const fits = s.roster.pens.filter(c => c.skills[o.skill as SkillName] && (!o.cond || c.traits.some(t => t.name === o.cond!.value)));
+        const fresh = (COMMON_SKILLS as readonly string[]).includes(o.skill) && o.level <= captiveReach(s, { ...s.roster.pens[0]!, skills: { [o.skill]: { star: 1, level: 1, xp: 0 } } } as Merc, o.skill as SkillName, o.level);
+        expect(fresh || fits.some(c => { const w = lessonWeeks(c, o.skill as SkillName, o.level, xp); return w != null && w <= W - 1; }), o.text).toBe(true);
+        if (!target && !captiveMatches(s, o).length && fits.length) target = o;
+      }
+    }
+    expect(target, 'an ask above every captive\'s BASE level').toBeDefined();
+    const o = target!, c = s.roster.pens.filter(x => x.skills[o.skill as SkillName] && (!o.cond || x.traits.some(t => t.name === o.cond!.value)))
+      .sort((a, b) => (lessonWeeks(a, o.skill as SkillName, o.level, xp) ?? 99) - (lessonWeeks(b, o.skill as SkillName, o.level, xp) ?? 99))[0]!;
+    s.contracts.offers = [o];
+    s = on(s, 'pens');
+    s = play(s, pick(s, x => x.cmd.t === 'pitLesson' && x.cmd.unit === c.id && x.cmd.skill === o.skill));
+    // week by week: lessons pay at End week, the next week's board keeps the buyer (first, its own id) until the captive fills it
+    let filled = false;
+    for (let w = 0; w < W - 1 && !filled; w++) {
+      const ev: GameEvent[] = [];
+      resolveWeek(s, [], ev);
+      s.week++;
+      dealBoard(s, ev);
+      expect(s.contracts.offers[0]).toMatchObject({ id: o.id, status: 'open', until: o.until });
+      expect(s.contracts.offers.length).toBeLessThanOrEqual(P.contracts.offers + 2);
+      s = on(s, 'contracts');
+      const fill = choices(s).find(x => x.id === `cc1u${idNum(c.id)}`);
+      if (fill) { const g = s.gold; s = play(s, fill); expect(s.gold).toBe(g + o.price); filled = true; }
+    }
+    expect(filled).toBe(true);
+    expect(s.roster.pens.some(x => x.id === c.id)).toBe(false);
+    // past its last week it goes: a fresh buyer dealt now leaves at the end of week until
+    const t = clone(s);
+    const late: CaptiveOffer = { ...o, id: 'o951', status: 'open', until: t.week };
+    t.contracts.offers = [late];
+    t.week++;
+    dealBoard(t, []);
+    expect(t.contracts.offers.some(x => x.id === 'o951')).toBe(false);
+    const keep = clone(s);
+    keep.contracts.offers = [{ ...late, until: keep.week + 1 }];
+    keep.week++;
+    keep.base.buildings[OFFICE]!.jobs[0]!.workers = []; // the office deals nothing this week: the standing buyer stays
+    dealBoard(keep, []);
+    expect(keep.contracts.offers.map(x => x.id)).toEqual(['o951']);
+    expect(keep.contracts.closed).not.toBe('');
   });
 });
 
@@ -290,6 +350,9 @@ describe('D-0428: old saves', () => {
     const o = JSON.parse(JSON.stringify(s)) as Record<string, any>;
     delete o.roster.pens;
     delete o.contracts.taken.captive;
+    // S4's first build: a Captive buyer with no last week
+    o.contracts.week = s.week;
+    o.contracts.offers = [{ id: 'o960', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'x', skill: 'Cooking', level: 2, cond: null, price: 90 }];
     const raw = JSON.stringify(o);
     return { raw, save: JSON.parse(raw) as GameState };
   }
@@ -303,6 +366,7 @@ describe('D-0428: old saves', () => {
     expect(up.roster.pens).toEqual([]);
     expect(up.roster.met[0]).toMatchObject({ captive: true, thrall: false });
     expect(up.contracts.taken.captive).toBe(0);
+    expect(up.contracts.offers[0]).toMatchObject({ id: 'o960', until: save.contracts.week }); // D-0435: it ends as it was dealt
     expect(needsCaptiveMigration(up)).toBe(false);
     expect(JSON.stringify(upgradeSave(up))).toBe(JSON.stringify(up));
     expect((save.roster as unknown as Record<string, unknown>).pens).toBeUndefined(); // the input is not mutated

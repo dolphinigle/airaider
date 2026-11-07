@@ -49,8 +49,9 @@ export const P = {
     // a fixed price = captiveMult x the captive floor at the ask (R(star, level) x (1 + captives.sell.perSkill x (ask level - 1)))
     captiveMult: 1.5,        // D-0428: the relic buyer's pricing frame (D-0405, D-0418), placeholder
     captiveOwnShare: 0.6,    // sketch: the chance the ask is built from a captive in the pens (one of its skills, its own condition); else a common skill any captive holds
-    captiveUp: [0, 2] as [number, number], // sketch: an ask from a held captive sits this many levels above its BASE level (0: fillable now; above: train toward it)
-    captiveCommon: [2, 4] as [number, number], // sketch: an ask on a common skill (every captive holds it at 1★, star cap 5) at a level in this range
+    captiveUp: [0, 2] as [number, number], // sketch: an ask from a held captive sits this many levels above its BASE level (0: fillable now; above: train toward it), held to what the Pit reaches in time (captiveWeeks)
+    captiveCommon: [2, 4] as [number, number], // sketch: an ask on a common skill (every captive holds it at 1★, star cap 5) at a level in this range, held to what the Pit reaches in time (captiveWeeks)
+    captiveWeeks: 5,         // D-0435 (D-0428 item 6: an ask a captive can be trained toward; BT-011): a Captive buyer stays on the board this many weeks (the week dealt included); the ask is held to the level the Pit, at its pace when dealt, teaches in the weeks before the last
     captiveCond: 0.35,       // sketch: the chance the ask adds a gender, a race or one of the captive's traits (the harder offer, requests.md)
     captiveCondMult: 1.2,    // sketch: a condition raises the price by this (held under maxMult with the rest)
   },

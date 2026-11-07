@@ -63,6 +63,7 @@ for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
 }
 await door('Dormitory', '.grid.rooms'); await shot('dorm'); await back();
 if (await page.locator('.door:has-text("Captive Quarters")').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
+if (await page.locator('.door:has-text("Pens")').count()) { await door('Pens', 'text=Captives cost nothing'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
 await door('Roster', '.tbl'); await shot('roster');
 await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');

@@ -24,14 +24,15 @@ export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; leve
 export interface RelicOffer extends OfferBase { kind: 'relic'; type: RelicType; star: number; price: number }
 /**
  * D-0428 Captive buyer: a captive from the pens whose BASE `skill` is at least `level`, and that holds `cond` when one is asked
- * (a gender, a race or a trait, by name), leaves for good for a fixed `price`.
+ * (a gender, a race or a trait, by name), leaves for good for a fixed `price`. D-0435: it stays on the board through week `until`
+ * (P.contracts.captiveWeeks from the week dealt), so a captive can be trained toward it at the Training Pit.
  */
-export interface CaptiveOffer extends OfferBase { kind: 'captive'; skill: string; level: number; cond: { kind: 'gender' | 'race' | 'trait'; value: string } | null; price: number }
+export interface CaptiveOffer extends OfferBase { kind: 'captive'; skill: string; level: number; cond: { kind: 'gender' | 'race' | 'trait'; value: string } | null; price: number; until: number }
 export type Offer = SupplyOffer | LoanOffer | RelicOffer | CaptiveOffer;
 
 export interface ContractsState {
   week: number;            // the week this board was dealt for (0: never)
-  offers: Offer[];         // this week's board, in the order dealt (choice ids number them 1..)
+  offers: Offer[];         // this week's board, in the order dealt (choice ids number them 1..); an open Captive buyer carried from an earlier week comes first (D-0435)
   /** The week's takings, for the history line: offers taken by kind and the gold they paid (a loan's fee counts when it resolves). */
   taken: { supply: number; loan: number; relic: number; captive: number; gold: number }; // captive: D-0428 (an old save's board gains it on load)
   /** Why the board is empty (no office, no Broker at work last week, dark), for both screens; '' when it holds offers. */
