@@ -6,6 +6,7 @@ A rare material for the company's forge, first seen as a bundle of oily hides.
 It carries physical power.
 A smith could make it into a restraint or a tool; it suits Tailoring (cloth and sewing) or Athletics (climbing and running) work.
 
+style: its look, from: Tribal, Arabesque, Medieval.
 name: what the forge shelf calls it, one to three plain words: the stuff it is, with a word for its look or what it carries.
 line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
 
@@ -14,10 +15,19 @@ line: the flavor text under the name, one short sentence on how it looks or feel
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "style",
   "name",
   "line"
  ],
  "properties": {
+  "style": {
+   "type": "string",
+   "enum": [
+    "Tribal",
+    "Arabesque",
+    "Medieval"
+   ]
+  },
   "name": {
    "type": "string"
   },

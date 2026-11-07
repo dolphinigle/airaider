@@ -97,3 +97,5 @@ const MATERIAL_NOUN = ['ironbark slab', 'bone lot', 'silk bolt', 'clay crate', '
 export function materialName(s: GameState, id: string, lead: string): string {
   return `${lead} ${hashPick(`${s.seed}:${id}:k`, MATERIAL_NOUN)}`;
 }
+/** The found quality a Material's fallback name leads with: its first Element or Style, else its first quality. */
+export const materialLead = (qs: readonly { group: string; value: string }[]): string => (qs.find(q => q.group !== 'Attribute') ?? qs[0])?.value ?? '';

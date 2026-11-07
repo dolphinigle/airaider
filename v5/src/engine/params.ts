@@ -481,6 +481,7 @@ export const P = {
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
+    materialDeal: 3,         // sketch: each non-wild found quality's value deal at a Material's reveal, the engine's pick first (mercs.md: the merc picker, D-0299, D-0304, D-0427)
     reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max)
   },
 };

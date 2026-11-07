@@ -11,7 +11,7 @@ import { chance, float, int, pick, weighted, type RngState } from '../rng';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS, type QualityGroup, type RelicTrait, type RelicType, type WorkSkill } from '../data';
 import type { Choice, ForgeDraft, GameEvent, GameState, Material, Quality, Relic, TicketKind } from '../types';
 import { err, idNum, newId, round1, tally } from '../util';
-import { forgeRequest, materialName, relicName, starText } from '../text';
+import { forgeRequest, materialLead, materialName, relicName, starText } from '../text';
 import { baseLevel, levelStarCap, rollStar } from './index';
 
 // ------------------------------------------------------------ the gate
@@ -54,8 +54,7 @@ export function rollMaterial(r: RngState, star: number, level: number): Pick<Mat
 /** D-0427: a Material, made at the reveal of a material Unknown. Its fallback name is its lead found quality and a stuff noun. */
 export function newMaterial(s: GameState, star: number, level: number, text: string): Material {
   const id = newId(s, 'g'), rolled = rollMaterial(s.rng, star, level);
-  const lead = rolled.qualities.find(q => q.group !== 'Attribute') ?? rolled.qualities[0]!;
-  return { id, name: materialName(s, id, lead.value), star, level, ...rolled, text };
+  return { id, name: materialName(s, id, materialLead(rolled.qualities)), star, level, ...rolled, text };
 }
 
 /** A quality as the screens write it: "Style: Tribal 4★". */

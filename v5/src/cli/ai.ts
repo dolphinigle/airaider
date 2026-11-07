@@ -60,6 +60,8 @@ export function sampleRequests(seed: number): AiRequest[] {
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
   if (m.weak[0]) weakRequest(x, m, m.weak[0]); // D-0331: a one-skill fighter's weak ability
   const mat = newMaterial(x, 2, 3, 'Unidentified material ★★: a bundle of oily hides');
+  // two found qualities, so the sample shows a picked one beside the wild one (mercs.md: the merc picker)
+  if (mat.qualities.length < 2) mat.qualities.push({ group: mat.qualities[0]!.group === 'Style' ? 'Element' : 'Style', value: mat.qualities[0]!.group === 'Style' ? 'Fire' : 'Tribal', star: 1 });
   x.roster.materials.push(mat); materialRequest(x, mat);
   // D-0427: a forged relic's naming call (the forge's picks made by hand here: a Tool aimed at Mining, one trait)
   const relic = { id: 'r9001', name: 'Tribal Pick', type: 'Tool' as const, star: 2, level: 3, craftsmanship: 2, slot: null, text: mat.text,

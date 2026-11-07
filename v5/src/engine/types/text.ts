@@ -59,8 +59,14 @@ export interface AbilitiesReq extends ReqBase {
   skin: string;                                  // the weapon, school or beast as the card shows it (E-0040: names came from nowhere)
 }
 
-/** An identified Material (D-0427): its name and a flavor line. `qualities` are its found ones in words, `leans` its Skill leanings, `types` its Type affinities. */
-export interface MaterialReq extends ReqBase { kind: 'material'; found: string; qualities: string[]; leans: string[]; types: string[]; stuff: string }
+/**
+ * An identified Material (D-0427; mercs.md, the merc picker of D-0299, D-0304): `qualities` is the wild found quality in words
+ * (fully random, not picked); each of `picks` deals the values of one other found quality's group, the engine's pick first;
+ * the model picks from them, names it and writes a flavor line. `leans` its Skill leanings, `types` its Type affinities.
+ */
+export interface MaterialReq extends ReqBase {
+  kind: 'material'; found: string; qualities: string[]; picks: { group: string; deal: string[] }[]; leans: string[]; types: string[]; stuff: string;
+}
 
 /** A forged relic (D-0427): its name and a flavor line. The engine made every pick; the model only words it. */
 export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; type: string; qualities: string[]; traits: string[] }

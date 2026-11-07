@@ -15,7 +15,7 @@ import { P } from '../params';
 import { ensureDialogue, shortUtterance } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, STYLES,
+  ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -24,7 +24,7 @@ import type {
 import { allUnits, hash, hashPick, voiceExamples } from '../util';
 import { canLevelUp, handStars, rebaseWeak, rollBattleSkill } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
-import { questPlace, ticketPrefix } from './index';
+import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -174,11 +174,18 @@ const ATTR_WORD: Record<string, string> = { STR: 'strength', DEX: 'deftness', IN
 const qualityWords = (q: { group: string; value: string }): string =>
   q.group === 'Style' ? `the ${q.value} look` : q.group === 'Element' ? `${q.value.toLowerCase()} power` : q.group === 'Attribute' ? ATTR_WORD[q.value] ?? q.value : `help with ${q.value}`;
 
-/** D-0427: an identified Material (roster's reveal): its name and flavor line from its found qualities, Types and leanings. */
+/**
+ * D-0427 (mercs.md: a Material is identified with the merc picker, D-0299, D-0304): an identified Material (roster's reveal).
+ * Its first found quality is the wild one (fully random); every other found quality's value is dealt (hashed from the seed and
+ * id, the engine's pick first, P.ai.materialDeal), and the model picks from the deal, names it and writes its flavor line.
+ */
 export function materialRequest(s: GameState, g: Material): void {
+  const [wild, ...rest] = g.qualities;
+  const picks = rest.map(q => ({ group: q.group, deal: [q.value, ...hashDeal(`${s.seed}:${g.id}:${q.group}`, QUALITY_VALUES[q.group].filter(v => v !== q.value), P.ai.materialDeal - 1)] }));
   put(s, {
-    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: g.qualities.map(qualityWords),
-    leans: [...g.leans], types: g.affinities.map(x => x.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF), fallback: { name: g.name, line: g.text },
+    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: wild ? [qualityWords(wild)] : [], picks,
+    leans: [...g.leans], types: g.affinities.map(x => x.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF),
+    fallback: { name: g.name, line: g.text, ...Object.fromEntries(rest.map(q => [q.group.toLowerCase(), q.value])) },
   });
 }
 
@@ -343,7 +350,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 28, 3));
       break;
     }
-    case 'material': case 'forge': f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 })); break;
+    case 'material': case 'forge': {
+      if (req.kind === 'material') for (const q of req.picks ?? []) f(q.group.toLowerCase(), pickOne(out[q.group.toLowerCase()], q.deal));
+      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
+      break;
+    }
     case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, line(out[`n${i + 1}`], 100, { min: 4 }))); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
@@ -527,10 +538,22 @@ function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unkno
   say(ev, `${m.name}'s ${w.base}: ${w.name} (${ABILITIES[w.ability]?.name ?? w.ability}, weak).`);
 }
 
-/** D-0427: a Material's or forged relic's name and line land whenever they come (they are words only). */
+/**
+ * D-0427: a Material's or forged relic's name and line land whenever they come. A Material's picks (mercs.md, ui-ai.md: they
+ * land before it is forged) land while it is held: forging or selling it removes it, so a late reply finds nothing to change.
+ * A pick changes a found quality's value only (its group and star stay); a fallback name follows a changed lead value.
+ */
 function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : s.roster.relics.find(x => x.id === req.ref);
   if (!g) return;
+  if (req.kind === 'material') {
+    const m = g as Material, named = m.name === materialName(s, m.id, materialLead(m.qualities));
+    for (const p of req.picks ?? []) {
+      const q = m.qualities.find(x => x.group === p.group), v = ok[p.group.toLowerCase()];
+      if (q && typeof v === 'string') q.value = v;
+    }
+    if (named) m.name = materialName(s, m.id, materialLead(m.qualities));
+  }
   if (typeof ok.name === 'string') g.name = ok.name;
   if (typeof ok.line === 'string') g.text = ok.line;
   say(ev, `${req.kind === 'forge' ? 'Forged' : 'The Material is'} ${g.name}: ${g.text}`);

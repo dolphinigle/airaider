@@ -2,15 +2,17 @@
 // the forge's numbers (expected Craftsmanship, spread, gold), the skill threshold (BT-010: no hoarding), determinism by seed,
 // the result relic, and the screen's choices.
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { aiRequests, choices, newGame, P, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
   bestForger, firstDraft, forgeGold, forgePreview, forgeStarCap, forgeThreshold, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
   traitMorale, traitPrestige, traitSlot,
 } from '../src/engine/roster';
-import { FOUND_GROUPS, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
-import type { ForgeDraft, GameEvent, GameState, Material } from '../src/engine/types';
+import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
+import type { AiRequest, ForgeDraft, GameEvent, GameState, Material } from '../src/engine/types';
+import { materialLead, materialName, materialRequest } from '../src/engine/text';
+import { materialPrompt } from '../src/ai/prompts/material';
 
 /** A planning game with a Smithy and gold, on the forge screen, holding one Material. */
 function forgeGame(seed = 1, mat: Partial<Material> = {}): { s: GameState; g: Material } {
@@ -296,5 +298,46 @@ describe('D-0427: the auto-player forges by listed steps, the screen text names 
     s.gold = 1;
     expect(choices(s).some(c => c.id === 'fgo')).toBe(false);
     expect(forgeLines(s).join('\n')).toMatch(/cannot forge: not enough gold/);
+  });
+});
+
+describe('D-0427, mercs.md: a Material is identified with the merc picker', () => {
+  /** A Material with a wild Attribute and a dealt Style, and its reveal request. */
+  function revealed(seed = 6): { s: GameState; g: Material; req: Extract<AiRequest, { kind: 'material' }> } {
+    const { s, g } = forgeGame(seed);
+    g.qualities = [{ group: 'Attribute', value: 'STR', star: 2 }, { group: 'Style', value: 'Tribal', star: 1.5 }];
+    g.name = materialName(s, g.id, materialLead(g.qualities));
+    s.ai.requests = [];
+    materialRequest(s, g);
+    const req = aiRequests(s).find(r => r.kind === 'material' && r.ref === g.id);
+    if (req?.kind !== 'material') throw new Error('no material request');
+    return { s, g, req };
+  }
+  it('deals every found quality but the first (the wild one), the engine\'s value first, from its own group', () => {
+    const { req } = revealed();
+    expect(req.picks.map(p => p.group)).toEqual(['Style']);
+    const deal = req.picks[0]!.deal;
+    expect(deal[0]).toBe('Tribal');
+    expect(deal).toHaveLength(P.ai.materialDeal);
+    expect(new Set(deal).size).toBe(deal.length);
+    for (const v of deal) expect(QUALITY_VALUES.Style).toContain(v);
+    expect(materialPrompt(req).user).toMatch(/^style: its look, from: /m);
+  });
+  it('a dealt pick lands while the Material is held (value only, star kept, no s.rng); an off-deal one keeps the engine\'s', () => {
+    const { s, g, req } = revealed(), other = req.picks[0]!.deal[1]!;
+    const off = QUALITY_VALUES.Style.find(v => !req.picks[0]!.deal.includes(v))!;
+    const bad = step(s, { t: 'aiText', id: req.id, out: { style: off } }).state.roster.materials.find(x => x.id === g.id)!;
+    expect(bad.qualities[1]!.value).toBe('Tribal');
+    const r = step(s, { t: 'aiText', id: req.id, out: { style: other } }), m = r.state.roster.materials.find(x => x.id === g.id)!;
+    expect(m.qualities).toEqual([{ group: 'Attribute', value: 'STR', star: 2 }, { group: 'Style', value: other, star: 1.5 }]);
+    expect(m.name).toBe(materialName(s, g.id, other)); // the fallback name follows its lead value
+    expect(r.state.rng).toEqual(s.rng);
+  });
+  it('a reply after the forge changes nothing: the relic keeps the engine\'s values', () => {
+    const { s, g, req } = revealed();
+    const forged = forgeIt(s, firstDraft(g)).s, relic = forged.roster.relics.at(-1)!;
+    forged.ai.requests.push(req); // a reply that comes back late
+    const after = step(forged, { t: 'aiText', id: req.id, out: { style: req.picks[0]!.deal[1]!, name: 'Late Name', line: 'A late line about the stuff.' } }).state;
+    expect(after.roster.relics.at(-1)).toEqual(relic);
   });
 });
