@@ -2,11 +2,11 @@
 // A plain working screen: tabs per wing (Pieces open at Build, the others locked until their upgrade), the week's client requests,
 // the Materials shelf grouped by element, the Market's stall, the bench with its sums, and the labour queue.
 
-import type { CraftGroup, CraftMat, GameState } from '../../engine/types';
+import type { CraftMat, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  GROUPS, HALL, P, artisans, benchPicks, buyBlock, buyPrice, craftClosedReason, effLevelText, etaText, etaWeeks, evalBench, fillable, groupOf, groupedMats, labourNow, lockedGroups, marketOpen, matText,
-  openGroups, orbBlock, queueEtas, queueWork, requestGate, requestOf, sellPrice, shelfCap, shelfOf, traitText,
+  GROUPS, HALL, P, artisans, benchPicks, bestBase, buyPrice, craftClosedReason, effLevelText, evalBench, fillable, groupOf, labourNow, lockedGroups, marketOpen, matText, openGroups,
+  queueWork, requestOf, sellPrice, shelfCap, shelfOf,
 } from '../../engine/index';
 import { jobSkillOf } from '../../engine/base';
 import { idNum } from '../../engine/util';
@@ -15,10 +15,13 @@ import { r1, type Render } from './common';
 const num = (id: string): string => idNum(id);
 const tierName = (t: number): string => 'I'.repeat(t);
 
-/** Materials grouped by element (the engine's groupedMats: amount then star, D-0403 section 2), one line each. */
-function grouped(mats: CraftMat[], group: CraftGroup, line: (m: CraftMat) => string): string[] {
+/** Materials grouped by element, sorted by amount then star (D-0403 §2). */
+function grouped(mats: CraftMat[], elements: readonly string[], line: (m: CraftMat) => string): string[] {
   const out: string[] = [];
-  for (const g of groupedMats(mats, group)) out.push(`  ${g.element} (${g.mats.length}):`, ...g.mats.map(line));
+  for (const e of elements) {
+    const g = mats.filter(m => m.element === e).sort((a, b) => b.amount - a.amount || b.star - a.star);
+    if (g.length) out.push(`  ${e} (${g.length}):`, ...g.map(line));
+  }
   return out;
 }
 
@@ -40,25 +43,23 @@ const CRAFT: Render = s => {
   const reqs = c.requests.filter(r => r.group === tab);
   out.push(`Client requests this week (${reqs.length}):`);
   for (const r of reqs) {
-    const g = requestGate(s, r);
-    const note = r.status === 'taken' ? 'QUEUED' : `${fillable(s, r) ? 'your shelf can fill it' : 'no exact set on the shelf'}${g.ok ? '' : `; gate: needs BASE ${r.skill} ${g.need} (best ${g.have})`}`;
+    const have = bestBase(s, r.skill), need = P.craft.tierLevels[r.tier - 1]!;
+    const note = r.status === 'taken' ? 'QUEUED' : `${fillable(s, r) ? 'your shelf can fill it' : 'no exact set on the shelf'}${have >= need ? '' : `; gate: needs BASE ${r.skill} ${need} (best ${have})`}`;
     out.push(`  kq${num(r.id)}${r.id === c.bench.request ? ' *' : ''}  ${r.text} [${r.points} pts, Tier ${tierName(r.tier)}; ${note}]`);
   }
 
   // shelf
   const shelf = shelfOf(s, tab);
   out.push(`Materials shelf (${c.shelf.length}/${shelfCap(s)}; ${shelf.length} in ${tab}) - pick with kp<n>:`);
-  out.push(...(shelf.length ? grouped(shelf, tab, m => `    #${num(m.id)} ${matText(m)}${c.bench.picks.includes(m.id) ? '  <- on the bench' : ''}`) : ['  (empty: buy at the Market or win quests)']));
-  const traits = [...new Set(shelf.filter(m => m.trait).map(m => m.trait!))];
-  if (traits.length) out.push(`  Traits: ${traits.map(n => `${n} (${traitText(tab, n)})`).join('; ')}`);
+  out.push(...(shelf.length ? grouped(shelf, def.elements, m => `    #${num(m.id)} ${matText(m)}${c.bench.picks.includes(m.id) ? '  <- on the bench' : ''}`) : ['  (empty: buy at the Market or win quests)']));
   if (c.shelf.some(m => !m.known)) out.push(`  ${c.shelf.filter(m => !m.known).length} unidentified: ki identifies them (no choice to make).`);
 
   // the Market's stall
   if (!marketOpen(s)) out.push('Market stall: build the Market to buy Materials and reroll orbs.');
   else {
     const stall = c.market.filter(o => o.mat.group === tab);
-    out.push(`Market stall (${c.buys}/${P.craft.buyMax} bought; ${c.orbsForSale} reroll orbs at ${P.craft.orbPrice} gold, ko buys one${orbBlock(s) ? ` (${orbBlock(s)})` : ''}) - buy with kb<n>:`);
-    out.push(...grouped(stall.map(o => o.mat), tab, m => { const block = buyBlock(s, { mat: m, price: buyPrice(m) }); return `    #${num(m.id)} ${matText(m)} - ${buyPrice(m)} gold${block ? ` (${block})` : ''}`; }));
+    out.push(`Market stall (${c.buys}/${P.craft.buyMax} bought; ${c.orbsForSale} reroll orbs at ${P.craft.orbPrice} gold, ko buys one) - buy with kb<n>:`);
+    out.push(...grouped(stall.map(o => o.mat), def.elements, m => `    #${num(m.id)} ${matText(m)} - ${buyPrice(m)} gold`));
   }
 
   // the bench
@@ -66,17 +67,15 @@ const CRAFT: Render = s => {
   if (req && req.group === tab) {
     const picks = benchPicks(s), e = evalBench(s, req, picks);
     out.push(`Bench: ${req.type} for ${req.client} (${Object.entries(req.need).map(([k, n]) => `${k} ${e.sum[k] ?? 0}/${n}`).join(', ')}${Object.keys(e.sum).filter(k => !(k in req.need)).map(k => `, ${k} ${e.sum[k]}/0`).join('')})`);
-    picks.forEach((m, i) => out.push(`  on the bench: #${num(m.id)} ${matText(m)}  effective ${stars(e.stars[i]!)}${c.orbs > 0 ? `   (kr${num(m.id)} rerolls its qualities)` : ''}`));
-    for (let i = picks.length; i < P.craft.picks; i++) out.push('  (empty slot)');
-    if (picks.length) out.push(`  Craftsmanship ${stars(e.craftsmanship)}${req.bonus ? ` · bonus ${req.bonus.q} average ${stars(e.qavg)} (needs ${stars(req.bonus.min)}): ${e.bonusMet ? 'met' : 'not met'}` : ''}${e.exact ? ` · pays ${e.pay} gold · ${e.labour} WP of labour, ${etaText(etaWeeks(s, e.labour))}` : ''}`);
+    for (const m of picks) out.push(`  on the bench: #${num(m.id)} ${matText(m)}   (kr${num(m.id)} rerolls its qualities)`);
+    if (picks.length) out.push(`  Craftsmanship ${stars(e.craftsmanship)}${req.bonus ? ` · bonus ${req.bonus.q} average ${stars(e.qavg)} (needs ${stars(req.bonus.min)}): ${e.bonusMet ? 'met' : 'not met'}` : ''}${e.exact ? ` · pays ${e.pay} gold · ${e.labour} WP of labour` : ''}`);
     out.push(`  ${e.ok ? 'Ready: kf crafts it.' : e.why}`);
   } else out.push('Bench: pick a request (kq<n>).');
 
   // the queue
   const q = queueWork(s);
   out.push(`Craft queue (${c.queue.length}/${P.craft.queueMax}): ${q.wp} WP to go${q.weeks == null ? ' (no Artisan labour)' : q.weeks ? `, about ${q.weeks} week${q.weeks === 1 ? '' : 's'} at ${labourNow(s)} WP a week` : ''}`);
-  const etas = queueEtas(s);
-  c.queue.forEach((j, i) => out.push(`  ${j.type} for ${j.client}: ${r1(j.done)}/${j.labour} WP · Craftsmanship ${stars(j.craftsmanship)}${j.bonusMet ? ' + bonus' : ''} · pays ${j.pay} gold · ${etaText(etas[i]!)} (kx${num(j.id)} cancels)`));
+  for (const j of c.queue) out.push(`  ${j.type} for ${j.client}: ${r1(j.done)}/${j.labour} WP · Craftsmanship ${stars(j.craftsmanship)}${j.bonusMet ? ' + bonus' : ''} · pays ${j.pay} gold (kx${num(j.id)} cancels)`);
   if (c.shelf.length >= shelfCap(s)) out.push(`The shelf is full: kv<n> sells a Material (about ${shelf[0] ? sellPrice(shelf[0]) : 0} gold for the first).`);
   return out;
 };

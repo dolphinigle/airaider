@@ -43,7 +43,7 @@ Build the Pieces group first: one engine, three data tables (elements, qualities
 
 ## Implementation notes (D-0419; not design changes)
 
-- Code: `v5/src/engine/craft/` (data.ts holds each wing's tables; a wing is one `GroupDef`), text screen `craft` (`v5/src/cli/screens/craft.ts`) and the GUI `Crafting.tsx` (D-0420: requests, bench of three slots, shelf, Market stall, queue; the Week plan shows Artisans as crafting and links to the desk). Both read the same engine helpers (ETA, gate, block reasons, effective stars).
+- Code: `v5/src/engine/craft/` (data.ts holds each wing's tables; a wing is one `GroupDef`), text screen `craft` (`v5/src/cli/screens/craft.ts`), the GUI shows it through the generic Stub for now.
 - **Labour:** Craft queues the job (Materials spent, pay stamped); at End week the Artisans' output (WP) finishes the queue oldest first; a craft the week's labour cannot finish carries over weeks. A craft needs points x 0.5 WP. Delivery pays gold. Unused labour is lost. Cancel returns the Materials.
 - **Gate:** Tier I/II/III need an Artisan at home with BASE level 1/4/7 in the request's skill.
 - **Sources:** the Market's weekly stall (the Market building must stand), the Hall's first shelf, and 2 unidentified Materials per won quest; Identify is one free click that rolls qualities and traits. Orbs are bought at the Market.

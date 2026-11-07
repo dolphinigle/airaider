@@ -159,30 +159,3 @@
 .chip.served { background: var(--ok-soft); border-color: var(--ok); color: #1f5536; }
 @media (max-width: 800px) { .splashimg { max-height: 320px; } }
 .sheet .tbl td:first-child { white-space: nowrap; }
-
-/* Crafting desk (D-0419): requests | bench | shelf and Market; plain working layout */
-.cdesk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1.25fr); gap: 10px; align-items: start; }
-@media (max-width: 1000px) { .cdesk { grid-template-columns: minmax(0, 1fr); } }
-.cstock { display: grid; gap: 10px; min-width: 0; }
-.ctabs { align-items: center; }
-.creq { border: 2px solid var(--line); border-radius: 8px; background: var(--panel); padding: 8px; display: grid; gap: 6px; }
-.creq.sel { border-color: var(--brass); background: var(--brass-soft); }
-.creq.done { opacity: .7; }
-.cmats { display: grid; gap: 4px; }
-.cmat { display: flex; gap: 6px; align-items: center; justify-content: space-between; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); padding: 2px; }
-.cmat.on { border-color: var(--brass); background: var(--brass-soft); }
-.cmatbtn { flex: 1; text-align: left; background: none; border: 0; padding: 4px 6px; cursor: pointer; min-width: 0; }
-.cmatbtn:disabled { cursor: not-allowed; }
-.cmatface { display: inline-flex; flex-wrap: wrap; gap: 2px 4px; align-items: center; }
-.cstar { color: var(--brass); font-weight: 700; }
-.chip.trait { white-space: normal; }
-.cslots { display: grid; gap: 6px; margin: 8px 0; width: 100%; }
-.cslot { width: 100%; }
-.cslot { border: 1px solid var(--line); border-radius: 7px; padding: 6px 8px; display: grid; gap: 4px; background: var(--panel); }
-.cslot.empty { border-style: dashed; background: none; text-align: center; padding: 14px 8px; }
-.cread { border-top: 1px dashed var(--line); padding-top: 8px; display: grid; gap: 4px; margin-bottom: 8px; }
-.ebar { display: grid; grid-template-columns: 74px 1fr 64px; gap: 8px; align-items: center; font: 500 .84rem var(--mono); }
-.ebar .bk { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
-.ebar .bk i { display: block; height: 100%; background: var(--brass); }
-.ebar.ok .bk i { background: var(--ok); } .ebar.over .bk i { background: var(--blood); }
-.ebar .v { text-align: right; } .ebar.ok .v { color: var(--ok); } .ebar.over .v, .ebar.under .v { color: var(--warn); }

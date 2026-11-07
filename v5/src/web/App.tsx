@@ -26,7 +26,6 @@ import { Research } from './screens/Research';
 import { Prestige } from './screens/Prestige';
 import { Training } from './screens/Training';
 import { Contracts } from './screens/Contracts';
-import { Crafting } from './screens/Crafting';
 import { WeekPlan } from './screens/WeekPlan';
 import type { ScreenProps } from './screens/props';
 
@@ -66,7 +65,7 @@ export function clearMigrationNote(): void { try { localStorage.removeItem(`${SA
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: BaseGrid, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, craft: Crafting, weekplan: WeekPlan,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan,
 };
 
 const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen']);

@@ -9,17 +9,15 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
-import { HALL, artisans, fillable, labourNow, queueWork } from '../craft';
 import { idleUnits, previewWeek } from './index';
 import { allUnits, findUnit } from '../util';
 
-export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'craft' | 'rest' | 'idle';
+export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
 export interface PlanRow { unit: string; name: string; captive: boolean; kind: PlanKind; what: string; note?: string }
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 export interface PlanWarning { text: string; fix?: PlanFix }
-/** `links`: where to go from the plan whatever the warnings say (the Crafting desk once the Hall stands); the UIs match them to the `wf<n>` choices numbered after the warnings. */
-export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; links: PlanFix[]; counts: Record<PlanKind, number> }
+export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number> }
 
 export function weekPlan(s: GameState): WeekPlan {
   const plan = s.quest.plan, quest = s.quest.board.find(q => q.id === plan.quest);
@@ -40,10 +38,6 @@ export function weekPlan(s: GameState): WeekPlan {
       const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
       if (def.kind === 'patient') return { ...base, kind: 'rest' as const, what: `resting in the ${home.building}` };
       if (!usable) return { ...base, kind: 'idle' as const, what: `no usable slot at ${home.building}/${def.name} (the slot is dark or not bought)` };
-      if (home.building === HALL) { // D-0419: the Artisans' labour finishes the craft queue at End week
-        const q = queueWork(s);
-        return { ...base, kind: 'craft' as const, what: `crafting at ${HALL}: ${s.craft.queue.length ? `${s.craft.queue.length} in the queue (${q.wp} WP to go)` : 'nothing queued'}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
-      }
       return { ...base, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
     }
     const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
@@ -71,18 +65,11 @@ export function weekPlan(s: GameState): WeekPlan {
     const open = (s.contracts?.offers ?? []).filter(o => o.status === 'open').length;
     if (open) warnings.push({ text: `${open} offer${open > 1 ? 's' : ''} still open on the Contracts board (they vanish at End week)`, fix: { screen: 'contracts', label: 'Contracts Office' } });
   }
-  const hall = s.base.buildings[HALL];
-  if (hall && s.craft?.opened && hall.eff > 0) {
-    const open = s.craft.requests.filter(r => fillable(s, r)).length, crew = artisans(s).length;
-    if (!crew) warnings.push({ text: `The ${HALL} has no Artisan at home: ${s.craft.queue.length ? 'the queued crafts get no labour' : 'nothing can be crafted'} this week`, fix: { screen: 'craft', label: 'Crafting desk' } });
-    else if (!s.craft.queue.length) warnings.push({ text: `The Artisans' labour (${labourNow(s)} WP) goes unused: nothing is queued${open ? ` (${open} client request${open > 1 ? 's' : ''} your shelf can fill)` : ''}`, fix: { screen: 'craft', label: 'Crafting desk' } });
-  }
   if (s.base.prestige.entries.length || prestigeInUse(s) > 0) {
     const dims = previewWeek(s).prestige.dims;
     if (dims.length) warnings.push({ text: `Prestige next week dims ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`, fix: { screen: 'prestige', label: 'Prestige sources' } });
   }
-  const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, craft: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
+  const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;
-  const links: PlanFix[] = s.base.buildings[HALL] && s.craft?.opened && hall!.eff > 0 ? [{ screen: 'craft', label: 'Crafting desk' }] : [];
-  return { rows, warnings, links, counts };
+  return { rows, warnings, counts };
 }
