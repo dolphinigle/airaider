@@ -7,7 +7,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, restOfRun, starText, step } from '../../engine/index';
+import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, starText, step } from '../../engine/index';
 import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite } from '../ui';
 import { sfx } from '../sound';
@@ -43,7 +43,7 @@ function NextNode({ s }: { s: GameState }) {
     const f = nextFight(s);
     if (!f) return null;
     const e = f.estimate;
-    return <span title={f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}> · next: {n.boss ? 'boss fight' : 'fight'}, {f.foes.length} foes · odds <b>{pct(e.win)}</b> ({e.note}) · about {e.seconds}s · costs about {e.hpLost} HP · the rest: {f.rest.note}</span>;
+    return <span title={f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}> · next: {n.boss ? 'boss fight' : 'fight'}, {f.foes.length} foes · odds <b>{oddsText(e)}</b> ({e.note}) · about {e.seconds}s · costs about {e.hpLost} HP · the rest: {f.rest.note}</span>;
   }
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];

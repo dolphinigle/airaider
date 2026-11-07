@@ -506,7 +506,7 @@ describe('combat.md checklist: foes and battle mods', () => {
     const q = newGame({ seed: 9 }).quest.board[2]!;
     q.size = 2; q.star = 2; q.level = 8; q.difficulty = 'easy'; q.mods = []; // E-0039 r7: no difficulty or mod threat (balance-r7.test)
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
-    const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor;
+    const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor * P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes
     const plain = makeFoes(q, 0);
     expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);
     expect(plain.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(row.foeHp * g, -1);

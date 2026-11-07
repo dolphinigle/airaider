@@ -383,7 +383,7 @@ export function starters(s: GameState): Merc[] {
   // non-fighter first, then the fighters from the last (the first fighter quests most, and a quester's Job idles)
   const order = [...out.filter(x => !x.battle.length), ...out.filter(x => x.battle.length).reverse()];
   (P.start.starterSkills as SkillName[]).forEach((k, i) => {
-    if (out.some(m => m.skills[k])) return;
+    if (out.slice(1).some(m => m.skills[k])) return; // BT-001: held by a starter who stays home (the founder quests most and its Job idles), else one is handed it
     order[i % order.length]!.skills[k] = { star: minStar(k), level: 1, xp: 0 };
   });
   for (const m of out) rebaseWeak(m); // D-0331: an opening skill may now be a starter's top skill

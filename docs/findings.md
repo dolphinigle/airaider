@@ -130,6 +130,8 @@ Rules:
 - **Flip events (one job down, a neighbour up) and good/bad twins on one knob carry the most decisions per line; every RimWorld bad condition has a named counter (stock, reassignment, purchase).** Against the Storm prints the counter in the effect text (E-0099)
 - **Event directors roll good and bad on separate clocks with an explicit none weight, minimum gaps, a forced calm after a hard week, pity growth for rare events and per-shape cooldowns; roster-fit weighting keeps events fresh (Battle Brothers, CK3, Wildermyth)** (E-0099)
 - **A request tests the skill of its own type, so Hall crafting needs several Artisans with different BASE skills, not one strong one.** A lone Crafting 7 Artisan was gated out of about two thirds of the Pieces board; the auto-player now buys a second Artisan for a skill the lead lacks, and a unit with no wing skill is never placed (the Job's 'any craft skill' otherwise draws a Cook). Staffing wants must not read the current Jobs or they loop (assign, unassign). (E-0100)
+- **Without the blanket building Prestige the auto-player deadlocks unless a Scribe (Lore) is a starter, the Library outranks the need servers, and staffed Prestige buildings carry the load (13 x tier + 26 x W): three seeds sat at held 0 or held = in use for 60 to 100 weeks.** D-0422 (E-0101)
+- **Quest odds were trivial only in the opening (squad of 1: easy 96, medium 91, hard 88%); a foe factor by squad size (1.4 / 1.12 / 1) plus medium 1.0 / hard 0.95 gives easy 90-96, medium 61-79, hard 35-57 on the shown odds; the pay rises (4.5 / 7.5) keep gold under a 60% wall.** D-0423 (E-0101)
 
 ## Doesn't work
 
@@ -186,6 +188,7 @@ Rules:
 - **Direct-reply instructions alone did not fix forced merc dialogue.** E-0075 studied LAH/NIKKE and tried two short example-free Luna candidates on a fixed authored cast; both still used forced imagery or pay/boots jokes. Authored target exchanges await designer review; neither candidate is ready for runtime. (E-0075)
 - **A mass A-or-B pick table for identifying Materials is a chore.** 12 Materials had about 19 quality slots (about 30 s), 24 had about 34 (about 50 s), and a pick with no order tag on either option is a coin flip; the designer dropped it, so identify stays engine-dealt. Mock, designer ruling. (E-0098)
 - **Event complaints: value that does not scale late (level-0 recruits), a bad condition that repeats every week until a quest is done, and a loss taken before the player can act (Thief in the Night); a heavy event before the roster can answer it makes players turn events off** (E-0099)
+- **XP numbers do not buy back the D-0390 bar cap: workXp and questXp x1.3 moved week-20 mean level by 0.0, merc bars -30% by 0.1; the loss (3.48 to 2.81) is the XP a Morale-walled merc gains while waiting, which the cap removes on purpose.** (E-0101)
 
 ## Open
 
@@ -214,3 +217,4 @@ Rules:
 - **Weekly training and acquisition preferences remain a design hypothesis.** E-0085 verifies official Monster Rancher scheduling/drills and RimWorld reward preferences; unified preparation, capacities, costs and fun need airaider playtesting. (E-0085)
 - **The unified bench is stable but may not be fun.** Under strict caps exact sums are 4-13% of deliveries, Superb 2-8%, rerolls change a band in 2-3% of uses, and stages 2-3 give about one real choice a week; soft caps with a flawless bonus, a shelf of 24, a Market of 10 and one stock-built order a week raise all four. Fun needs a human play of the mock. Sim, illustrative numbers. (E-0098)
 - **Weekly density: Darkest Dungeon shows about one event in 8 to 10 weeks and mostly good; airaider asks for conditions most weeks.** Untested whether weekly conditions stay fresh or become noise (needs playtest) (E-0099)
+- **The shown win chance of an unbroken streak (24 of 24 sims) read 98% and was read as 'every quest is 98%'; the text now says '24 of 24 sims won'.** Whether the displayed spread now reads right in play is the designer's playtest. D-0423 (E-0101)

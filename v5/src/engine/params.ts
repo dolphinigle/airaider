@@ -13,7 +13,7 @@ export const P = {
     starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
     founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill
     founderBattle: 2 as const, // D-0331 (designer: "the 4* rolls TWO battle skills"): the founder's real battle skills
-    starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter)
+    starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
   },
@@ -193,18 +193,30 @@ export const P = {
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
-    forLevel: [0, 0, 0, 1, 1, 1.5, 2, 3, 4, 5, 8, 14, 21, 31, 44, 55, 67, 80, 95, 125, 165],
+    // BT-002 (E-0101): Lv 2 stays an early success (Food served: 0), Lv 3 / 4 / 5-8 now take a deliberate improvement (was 1 / 1 / 1.5 / 2 / 3 / 4: the first Mess Hall alone, about 1.4, carried a merc to Lv 4);
+    // one more need's tier-1 item adds about 1.4, so a second need building answers Lv 4, three T1 needs Lv 7, all six T1 needs the Lv 9 anchor;
+    // Lv 10-13 / 15-17 most of the way back toward E-0039 r3's 12 / 18 / 25 / 34 (8 / 14 / 21 / 31 left the Morale-walled share at 7-9% of mercs, the line is 10-40%); the anchors (Lv 9, 14, 18, 20) stay
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 11, 18, 26, 36, 44, 58, 71, 84, 95, 125, 165],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
   prestige: {
-    perBuilding: 3,          // balance.md: each building standing (E-0039 r1: was 2)
+    perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
     perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 10,     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall)
-    buildingPerW: 20,        //   + 20 × Σ worker W × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
+    buildingPerTier: 13,     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
+    buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
+    // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
+    // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle` (gold, wood, captive and recruit Unknowns). Balancer-owned numbers.
+    ladder: {
+      first: 22, linear: 10, quad: 0.5, round: 1, firstStar: 3,
+      cycle: ['gold', 'wood', 'captive', 'gold', 'wood', 'recruit'] as ('gold' | 'wood' | 'captive' | 'recruit')[],
+      gold: [20, 6] as [number, number],   // gold at rung k: a + b k
+      wood: [6, 2] as [number, number],
+      captiveStar: 2, recruitStar: 2,
+    },
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
     bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, gear/relic star ~2)
     research: {              // balance.md "Prestige cost"
@@ -300,7 +312,7 @@ export const P = {
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    budgetDifficulty: { easy: 2.5, medium: 4, hard: 6 } as Record<string, number>, // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
+    budgetDifficulty: { easy: 2.5, medium: 4.5, hard: 7.5 } as Record<string, number>, // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
     budgetPerLevel: 0.05,    // E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.15,
@@ -319,7 +331,10 @@ export const P = {
     // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
     // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
     // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
-    difficultyThreat: { easy: 1, medium: 1.1, hard: 1 } as Record<string, number>,
+    difficultyThreat: { easy: 1, medium: 1, hard: 0.95 } as Record<string, number>, // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
+    // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
+    // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
+    sizeThreat: [1.4, 1.12, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three

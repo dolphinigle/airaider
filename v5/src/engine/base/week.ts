@@ -14,6 +14,7 @@ import {
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
 } from './rules';
 import { TRAINING, lessonLines, taughtStudents } from './training';
+import { claimRungs } from './ladder';
 import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
 export { needItems };
 
@@ -199,12 +200,12 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
   const pr = P.prestige, bs = Object.values(s.base.buildings);
   const upgradeEntries = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled); // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
-    buildings: bs.length * pr.perBuilding,
+    ...(pr.perBuilding ? { buildings: bs.length * pr.perBuilding } : {}), // D-0363: no blanket Prestige for a standing building (perBuilding 0); a tuning run may set it back
     upgrades: upgradeEntries.length * pr.perUpgrade,
     relics: relicsInUse(s).reduce((a, r) => a + r.star * slotEff(s, r.slot!), 0) * pr.perRelicStar, // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292)
   };
   const details: Record<string, PrestigeDetail[]> = {
-    buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })),
+    ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
     upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
@@ -246,6 +247,7 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
   s.base.prestige.sources = Object.fromEntries(Object.entries(src).map(([k, v]) => [k, round1(v)]));
   const before = s.base.prestige.held;
   s.base.prestige.held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + EPS);
+  claimRungs(s, ev); // D-0367: the Prestige ladder pays every rung held now reaches
   applyEff(s);
   const inUse = prestigeInUse(s);
   // name what dims, so a Morale or output drop has its cause on the report (E-0039 playtest r4)

@@ -100,6 +100,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     }
     run(s, { t: 'build', building: 'Library' });
     s.gold = 1000; s.stock.wood = 100;
+    s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige, so the research needs a held level
     for (const building of ['Farm', 'Inn']) {
       expect(refused(s, { t: 'build', building })).toBe(true);
       run(s, { t: 'research', building });
@@ -853,6 +854,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     let s = newGame({ seed: 4 });
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
+    s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
     s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
     const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Library')!;
     expect(open.id).toMatch(/^rsb\d+$/);

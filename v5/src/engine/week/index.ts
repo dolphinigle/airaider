@@ -9,7 +9,7 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
-import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
+import { consumeNeeds, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
 import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpBar } from '../roster';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
@@ -185,7 +185,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...contractLines, ...craftLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...craftLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
@@ -230,10 +230,11 @@ function endChoice(s: GameState): Choice {
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
  * Terror (the captives' mean; null with no captive), Level cap (the lowest level the mercs' Morale supports).
  */
-export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; morale: number; terror: number | null; levelCap: number } {
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: { at: number; reward: string; left: number }; morale: number; terror: number | null; levelCap: number } {
   const ms = s.roster.mercs, cs = s.roster.captives, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
+    goal: nextRung(s), // D-0367: the visible Prestige goal, from week one
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
   };

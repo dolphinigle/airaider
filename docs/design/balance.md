@@ -67,21 +67,21 @@ All sketches; the decision named is the one each number serves.
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
-| 3 | 1.70 | 4 | 48 | 1 |
-| 4 | 2.05 | 4 | 68 | 1 |
-| 5 | 2.40 | 5 | 92 | 1.5 |
-| 6 | 2.75 | 6 | 120 | 2 |
-| 7 | 3.10 | 7 | 152 | 3 |
-| 8 | 3.45 | 8 | 188 | 4 |
+| 3 | 1.70 | 4 | 48 | 1.5 |
+| 4 | 2.05 | 4 | 68 | 2.5 |
+| 5 | 2.40 | 5 | 92 | 3 |
+| 6 | 2.75 | 6 | 120 | 3.5 |
+| 7 | 3.10 | 7 | 152 | 4 |
+| 8 | 3.45 | 8 | 188 | 4.5 |
 | **9** | 3.80 | 9 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 11 | 272 | 8 |
-| 11 | 4.50 | 12 | 320 | 14 |
-| 12 | 4.85 | 13 | 372 | 21 |
-| 13 | 5.20 | 14 | 428 | 31 |
+| 10 | 4.15 | 11 | 272 | 11 |
+| 11 | 4.50 | 12 | 320 | 18 |
+| 12 | 4.85 | 13 | 372 | 26 |
+| 13 | 5.20 | 14 | 428 | 36 |
 | **14** | 5.55 | 15 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 17 | 552 | 55 |
-| 16 | 6.25 | 18 | 620 | 67 |
-| 17 | 6.60 | 20 | 692 | 80 |
+| 15 | 5.90 | 17 | 552 | 58 |
+| 16 | 6.25 | 18 | 620 | 71 |
+| 17 | 6.60 | 20 | 692 | 84 |
 | **18** | 6.95 | 21 | 768 | **95** (through T3 ≈ 90 + service) |
 | 19 | 7.30 | 22 | 848 | 125 |
 | **20** | 7.65 | 24 | – | **165** (through T4 ≈ 158 + service) |
@@ -90,7 +90,8 @@ All sketches; the decision named is the one each number serves.
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
 - **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Captives draw none.
 - **Morale:** each served item gives its tier (1–4) in points; service points on top; Food at zero −2. Traits ±1–2, room relic +score ÷ 3.
-- **Morale between the anchors** (E-0039 round 3): Lv 10–13 take 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
+- **Lv 3 to 8 (BT-002, E-0101):** 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5 (were 1 / 1 / 1.5 / 2 / 3 / 4). Lv 2 stays an early success (Food served, 0); a tier-1 item with its service is about 1.4, so the first Mess Hall carries a merc to Lv 2, a second need building to Lv 4, three tier-1 needs to Lv 7 and all six to the Lv 9 anchor.
+- **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
 ### Baskets, Morale and Terror (D-0299, D-0300, D-0302)
 
@@ -106,13 +107,13 @@ All sketches; the decision named is the one each number serves.
 
 | Source | Prestige held |
 |---|---|
-| Each building standing | 3 |
+| ~~Each building standing~~ | 0: removed (D-0363, BT-001; was 3) |
 | Each upgrade owned (each slot copy, room and cell) | 1 |
 | Each relic placed | its star (1–5) |
-| A **staffed** Prestige building | 10 × its tier + 20 × Σ worker W × (1 + building mods) ÷ the Job's max slots |
+| A **staffed** Prestige building | 13 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3) |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
 
-A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
+The Prestige ladder (D-0366, D-0367, E-0101): rung k at 22 + 10k + 0.5k² held (22, 33, 44, 56, 70, 85 …), the first a 3★ recruit Unknown, then gold, wood, captive and 2★ recruit Unknowns in a cycle; paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
 
 | Prestige cost | Value |
 |---|---|

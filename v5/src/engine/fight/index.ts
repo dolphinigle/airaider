@@ -8,7 +8,7 @@
 import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITIES, SKILL_ABILITIES, type DamageType } from '../data';
-import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate } from '../types';
+import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
 import { abilityLevel, attr, hasTrait, maxHp, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { SKILL_PASSIVE, specOf, worthOf } from './abilities';
@@ -92,7 +92,7 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod scales the foes' HP and damage by P.fight.modThreat, so
   // no mod sets a quest's odds more than its level does (playtest 5: hard read 0–28% with Single target, 95–100% with Swarm)
   // E-0039 r7: and by difficulty, a part level's step between whole quest levels (P.quest.difficultyThreat)
-  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1) * (q.foeMult ?? 1); // D-0406: Foul Weather, Blood Moon, Hero's Welcome
+  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1) * (P.quest.sizeThreat[q.size - 1] ?? 1) * (q.foeMult ?? 1); // BT-003: a small squad's foes are stronger per member (the founder alone out-fights the table); D-0406: Foul Weather, Blood Moon, Hero's Welcome
   const shares = count + (boss ? F.bossShares - 1 : 0);
   const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
   const names = q.foeNames.length ? q.foeNames : ['Foe'];
@@ -234,6 +234,16 @@ export function quickQuest(s: GameState, q: Quest, squad: string[]): QuestEstima
 // ------------------------------------------------------------ the shown odds: the real fight, played out (E-0043 round 8a)
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
+/**
+ * BT-003: the odds as a player should read them. The win chance is the share of simulated runs (with a half-run's shrink, so it is
+ * never a flat 0% or 100%): 24 wins of 24 shows as 98%, which read as "every quest is 98%". A streak that settles the odds is shown as
+ * the sims it came from ("24 of 24 sims won"); anything else as the percentage with its sample ("71%, 46 of 64 sims").
+ */
+export function oddsText(e: { win: number; sims?: Sims }): string {
+  const s = e.sims;
+  if (!s || !s.of) return pct(e.win);
+  return s.won === s.of || s.won === 0 ? `${s.won} of ${s.of} sims won` : `${pct(e.win)} (${s.won} of ${s.of} sims)`;
+}
 const ODDS = new Map<string, QuestEstimate>();
 
 /**
@@ -247,7 +257,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   const nodes = q.nodes.map((n, i) => (i >= from && n.kind === 'fight' ? i : -1)).filter(i => i >= 0);
   const base = Object.fromEntries(ms.map(m => [m.id, fightMerc(s, m, 1)]));
   const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    P.fight, P.quest.difficultyThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
+    P.fight, P.quest.difficultyThreat, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));
@@ -285,15 +295,16 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   const fights: FightEstimate[] = per.map(p => {
     const win = share(p.won, p.reached), q0 = p.quick;
     const note = !p.reached ? 'not reached' : p.stalls * 2 > p.reached ? 'stalls' : win >= B[0]! ? 'safe' : win >= B[1]! ? 'favoured' : win >= B[2]! ? 'close' : 'outmatched';
-    return { power: q0?.power ?? 0, foePower: q0?.foePower ?? 0, ratio: q0?.ratio ?? 0, win: Math.round(win * 100) / 100, seconds: p.reached ? Math.round((p.seconds / p.reached) * 10) / 10 : 0, hpLost: p.reached ? Math.round(p.lost / p.reached) : 0, note };
+    return { power: q0?.power ?? 0, foePower: q0?.foePower ?? 0, ratio: q0?.ratio ?? 0, win: Math.round(win * 100) / 100, seconds: p.reached ? Math.round((p.seconds / p.reached) * 10) / 10 : 0, hpLost: p.reached ? Math.round(p.lost / p.reached) : 0, note, sims: { won: p.won, of: p.reached } };
   });
   const win = Math.round(share(wins, done) * 100) / 100, n = Math.max(1, done);
   const mean = downs / n, hurtP = hurt / n, diesP = dies / n;
   // E-0042: runs shown at 84–96% wiped with 4–5 injuries; the odds say what a run costs once someone may go down
   const cost = hurtP >= 0.05 ? `; someone goes down in ${pct(hurtP)} of runs (about ${Math.round(mean * 10) / 10} ${mean >= 0.95 && mean < 1.05 ? 'injury' : 'injuries'} a run)` : '';
   const death = diesP >= 0.01 ? `; a merc dies in ${pct(diesP)} of runs` : '';
+  const sims: Sims = { won: wins, of: done };
   const out: QuestEstimate = { win: ms.length ? win : 0, fights, downs: Math.round(mean * 100) / 100, hurt: Math.round(hurtP * 100) / 100, dies: Math.round(diesP * 100) / 100,
-    note: !ms.length ? 'no squad' : `${pct(win)} to clear ${fights.length} ${fights.length === 1 ? 'fight' : 'fights'}${cost}${death}` };
+    note: !ms.length ? 'no squad' : `${oddsText({ win, sims })} to clear ${fights.length} ${fights.length === 1 ? 'fight' : 'fights'}${cost}${death}`, sims };
   if (ODDS.size > 500) ODDS.clear();
   ODDS.set(key, out);
   return out;

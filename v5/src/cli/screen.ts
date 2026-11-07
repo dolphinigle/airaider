@@ -19,7 +19,7 @@ export { mercLine } from './screens/common';
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige;
   const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no captives)' : r1(b.terror)} · Level cap ${b.levelCap}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no captives)' : r1(b.terror)} · Level cap ${b.levelCap}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */

@@ -4,7 +4,7 @@
 
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
@@ -43,7 +43,7 @@ function QuestCard({ s, q, picked, onPick }: { s: GameState; q: Quest; picked: b
       <div className="kv"><span>Checks</span><span>{checks.length ? checks.map((c, i) => <span key={i} className={`chip${c.fail.kind === 'fail' ? ' warn' : ''}`} title={c.fail.kind === 'fail' ? 'Failing it ends the quest' : `pass +${c.pass.amount}g / fail −${c.fail.amount}g`}>{SKILL_ICON[c.skill]} {c.skill}{c.fail.kind === 'fail' ? ' ☠' : ''}</span>) : <span className="note">none</span>}</span></div>
       <div className="kv"><span>Drops</span><span className="drops">{drops.length ? drops.map((d, i) => <span key={i}>{dropLine(d)}</span>) : <span className="note">none</span>}</span></div>
       <div className="kv"><span>Gold</span><span className="mono">🪙 {questGold(q)} <span className="note">· budget {q.budget}</span></span></div>
-      <div className="kv odds" title={`per fight ${est.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`}><span>Odds{who ? ` (${who})` : ''}</span><span className={`mono ${est.win >= 0.8 ? 'good' : est.win >= 0.5 ? 'mid' : 'bad'}`}>{pct(est.win)}</span></div>
+      <div className="kv odds" title={`per fight ${est.fights.map(f => `${oddsText(f)} ${f.note}`).join(' · ')}`}><span>Odds{who ? ` (${who})` : ''}</span><span className={`mono ${est.win >= 0.8 ? 'good' : est.win >= 0.5 ? 'mid' : 'bad'}`}>{oddsText(est)}</span></div>
       {est.hurt >= 0.05 && <div className="kv" title={est.note}><span>Injuries</span><span className="mono bad">🩹 someone goes down in {pct(est.hurt)} of runs · about {est.downs} a run{est.dies >= 0.01 ? ` · ☠ ${pct(est.dies)}` : ''}</span></div>}
       {q.targeted && <span className="chip gold">War Room target</span>}
     </button>
@@ -127,7 +127,7 @@ export function Board({ s, cs, send }: ScreenProps) {
           {checks.length > 0 && (
             <div className="row">{checks.map((c, i) => <span key={i} className={`chip${c.chance < 0.5 ? ' warn' : ' ok'}`}>{SKILL_ICON[c.skill]} {c.skill}: {c.name} at {c.level} · {pct(c.chance)}{c.failsQuest ? ' · fail ends it' : ''}</span>)}</div>
           )}
-          {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : ''}</p>}
+          {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => oddsText(f)).join(' · ')}` : ''}</p>}
           {ok && <SendCost ok={ok} />}
           <div className="row end">
             <ChoiceBtn c={skip} send={send}>Skip this week</ChoiceBtn>

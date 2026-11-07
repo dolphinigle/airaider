@@ -12,12 +12,12 @@
 //   run     node by node; retreats when the next fight looks lost.
 //   reward / report: reveals, then on.
 
-import type { Choice, Command, CraftMat, CraftRequest, GameState, Merc, ScreenName } from '../engine/types';
+import type { Choice, Command, CraftMat, Difficulty, CraftRequest, GameState, Merc, ScreenName } from '../engine/types';
 import {
   P, activeNodes, activeSlots, activeTier, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  GROUPS, HALL, NODES, artisans, craftClosedReason, etaWeeks, evalBench, groupOf, labourNow, marketOpen, matValue, openGroups, orbBlock, requestGate, sellPrice, shelfCap, suggestSet,
+  rungsPaid, GROUPS, HALL, NODES, artisans, craftClosedReason, etaWeeks, evalBench, groupOf, labourNow, marketOpen, matValue, openGroups, orbBlock, requestGate, sellPrice, shelfCap, suggestSet,
 } from '../engine/index';
 import type { BenchEval } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
@@ -68,6 +68,9 @@ export const HABITS = {
   // the gold avenues (D-0409): which of the War Room, the Contracts Office and the Artisans' Hall a player specs into (BT-009). The
   // weights are the bench's --profile switch (PROFILES below); a weight of 0 leaves that avenue's building unresearched and its upgrades unbought
   avenue: { warRoom: 0.75, office: 0.75, hall: 0.75 } as AvenueWeights,
+  prestigeHoldSlot: 98,   // a Prestige building whose Prestige holds up what is in use ranks above the need servers (Food 96)
+  ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
+  ladderPushRungs: 2,     // ... for the first this many rungs
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
   avenueEff: 34,          // ... its effectiveness step
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
@@ -276,27 +279,37 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
 }
 
 const CHOSEN = new Map<string, { quest: string; squad: string[]; win: number } | null>();
+/** BT-003: what the shown odds say about each card of the board for the squad a player would send (the safe squad), by difficulty; the bench's board-spread table reads it. */
+const ODDS = new Map<string, Partial<Record<Difficulty, { win: number; downs: number }>>>();
+const boardKey = (s: GameState): string => JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.gear.worn, m.moraleLevel])]);
+export function boardOdds(s: GameState): Partial<Record<Difficulty, { win: number; downs: number }>> {
+  chooseQuest(s);
+  return ODDS.get(boardKey(s)) ?? {};
+}
 /**
  * The quest worth taking: the best expected value (win × budget, less downs) among those it likely wins; null = no quest.
  * A squad with a badly hurt merc (more injuries than HABITS.maxInjuriesToGo) is tried only where nobody should go down.
  * Cached on what it reads (the board, the mercs' state), since the board asks it once per click.
  */
 export function chooseQuest(s: GameState): { quest: string; squad: string[]; win: number } | null {
-  const key = JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.gear.worn, m.moraleLevel])]);
+  const key = boardKey(s);
   if (CHOSEN.has(key)) return CHOSEN.get(key)!;
+  const seen: Partial<Record<Difficulty, { win: number; downs: number }>> = {};
   const easy = s.quest.board.find(q => q.difficulty === 'easy')?.budget ?? 0;
   let best: { quest: string; squad: string[]; win: number; value: number } | null = null;
   for (const q of s.quest.board) {
     for (const risky of [false, true]) {
       const e = bestSquad(s, q, risky);
       if (!e) continue;
+      if (!risky) seen[q.difficulty] = { win: e.win, downs: e.downs };
       if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs >= 0.5)) continue;
       const value = e.win * q.budget * (1 + e.checks) - e.downs * HABITS.injuryCost * easy;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win: e.win, value };
       break; // the safer squad, when it qualifies
     }
   }
-  if (CHOSEN.size > 200) CHOSEN.clear();
+  if (CHOSEN.size > 200) { CHOSEN.clear(); ODDS.clear(); }
+  ODDS.set(key, seen);
   const out = best && { quest: best.quest, squad: best.squad, win: best.win };
   CHOSEN.set(key, out);
   return out;
@@ -481,7 +494,9 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   if (cat === 'Prestige') {
     if (copy) return 40;
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
-    return neededPrestige(s).has(b) || x.prestigeWall ? 94 : 70;
+    // BT-001 (E-0101): with no Prestige for a standing building, a Prestige building that holds up what is in use outranks the need servers
+    // (a dimmed base serves nobody; one Cook-Scribe sent to the Mess Hall left the Library empty, held fell to 0 and nothing ever restarted)
+    return neededPrestige(s).has(b) ? HABITS.prestigeHoldSlot : x.prestigeWall ? 94 : 70;
   }
   if (cat === 'Gatherers' || cat === 'Workshops') {
     const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs); // ticked or not (see servableNeeds)
@@ -1093,7 +1108,7 @@ function avenueNode(s: GameState, b: string, kind: string, n: { id?: string; tie
   const w = avenueWeight(b);
   if (w <= 0) return 0;
   const own = staffed ? 1 : 0.3; // an avenue building nobody works makes nothing
-  if (kind === 'slot') return b === HALL ? (wantArtisans(s) > activeSlots(activeNodes(s, s.base.buildings[b]!), 0, b) && (s.base.buildings[b]!.jobs[0]?.workers.length ?? 0) >= activeSlots(activeNodes(s, s.base.buildings[b]!), 0, b) ? 58 : 0) : null;
+  if (kind === 'slot') return b === HALL ? (wantArtisans(s) > activeSlots(activeNodes(s, s.base.buildings[b]!), 0, b) && slotFull(s, b, 0) ? 58 : 0) : null; // slotFull reads the wanted staffing, never the Jobs as they stand (integration test: no assign/unassign loops)
   if (kind === 'eff') return (staffed ? HABITS.avenueEff : 0) * w;
   if (kind === 'special') return (b === HALL ? hallSpecial(s, n.id ?? '') : HABITS.avenueTier + 4) * w * own;
   if (kind === 'tier') {
@@ -1233,6 +1248,9 @@ function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
   return out;
 }
 
+/** D-0367: while the ladder's first rungs are unpaid, what opens or builds a Prestige source ranks higher (E-0068: the bot values the visible goal). */
+const ladderPush = (s: GameState, building: string): number => (rungsPaid(s) < HABITS.ladderPushRungs && category(building) === 'Prestige' ? HABITS.ladderPush : 0);
+
 function rawCandidates(s: GameState): Candidate[] {
   const out: Candidate[] = [], wanted = wantedGoods(s);
   const free = prestigeFree(s), reserve = goldReserve(s);
@@ -1257,13 +1275,13 @@ function rawCandidates(s: GameState): Candidate[] {
   if (libraryOpen(s)) {
     for (const r of researchOpen(s)) {
       if (!r.ready) continue;
-      const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id);
+      const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id) + ladderPush(s, r.id);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
   for (const name of buildable(s)) {
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b);

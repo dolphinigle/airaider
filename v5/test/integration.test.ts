@@ -63,7 +63,7 @@ describe('seams', () => {
 
   it('End week shows next week’s Prestige projection once the Library stands (prestige.md Open details)', () => {
     let s = newGame({ seed: 1 });
-    while (!s.base.buildings.Library) s = step(s, autoPick(s, choices(s))!.cmd).state;
+    while (!s.base.buildings.Library?.jobs[0]?.workers.length) s = step(s, autoPick(s, choices(s))!.cmd).state; // built and staffed (D-0363: an empty Library holds nothing)
     const end = choices({ ...s, phase: 'plan', screen: { name: 'base' } }).find(c => c.id === 'end')!;
     expect(end.label).toMatch(/Prestige next week about \d+/);
     expect((end.preview as { prestige: { held: number } }).prestige.held).toBeGreaterThan(0);

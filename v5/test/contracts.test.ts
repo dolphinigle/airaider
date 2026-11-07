@@ -446,6 +446,8 @@ describe('D-0405: the Week plan', () => {
 describe('E-0068: the auto-player values the office', () => {
   it('researches and builds the office, staffs the Broker and takes offers', () => {
     setProfile('requests'); // the office's own avenue: the Hall's Market and hands (the Trader also uses Negotiation) stay out of this test
+    const blanket = P.prestige.perBuilding;
+    P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 200 stays backed (the real one earns it from staffed Prestige buildings)
     let s = newGame({ seed: 3 });
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
     s.base.buildings.Library = makeBuilding('Library', 9);
@@ -453,7 +455,7 @@ describe('E-0068: the auto-player values the office', () => {
     s.gold = 900;
     s.stock = { wood: 100, planks: 30, stone: 30 };
     for (const m of s.roster.mercs) { m.skills.Negotiation = { star: 3, level: 2, xp: 0 }; }
-    let guard = 0, taken = 0, builtAt = 0;
+    let guard = 0, taken = 0, builtAt = 0, brokerStaffed = false;
     while (s.week < 24 && guard++ < 12000) {
       const c = autoPick(s, choices(s));
       if (!c) break;
@@ -461,15 +463,17 @@ describe('E-0068: the auto-player values the office', () => {
       expect(r.events.filter(e => e.t === 'error')).toEqual([]);
       s = r.state;
       if (s.base.buildings[OFFICE] && !builtAt) builtAt = s.week;
+      if (s.base.buildings[OFFICE]?.jobs[0]?.workers.length) brokerStaffed = true; // a quest may take the Broker some weeks
       if (s.phase === 'report') taken = Math.max(taken, s.history.reduce((a, h) => a + (h.contracts ? h.contracts.supply + h.contracts.loan + h.contracts.relic : 0), 0));
     }
     expect(s.week).toBeGreaterThanOrEqual(24);
     expect(s.base.research).toContain(OFFICE);
     expect(builtAt).toBeGreaterThan(0);
-    expect(s.base.buildings[OFFICE]!.jobs[0]!.workers.length).toBeGreaterThan(0); // the Broker is staffed
+    expect(brokerStaffed).toBe(true); // the Broker is staffed
     expect(taken).toBeGreaterThan(0); // and offers were taken
     expect(s.history.some(h => h.contracts)).toBe(true);
     setProfile('spread');
+    P.prestige.perBuilding = blanket;
   });
 });
 

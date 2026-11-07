@@ -428,4 +428,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0419](D-0419-artisans-hall-and-crafting-desk-implementation-d-0403-d-0409.md) | Artisans' Hall and Crafting desk implementation (D-0403, D-0409): crafts queue and the Artisans' labour finishes them over weeks | accepted | claude | 2026-11-07 |
 | [D-0420](D-0420-crafting-desk-gui-and-week-plan-integration-d-0419-follow-up.md) | Crafting desk GUI and Week plan integration (D-0419 follow-up, Job 6b): plain desk screen, read helpers for both UIs, plan kind craft and a desk link | accepted | claude | 2026-11-07 |
 | [D-0421](D-0421-auto-player-uses-the-artisans-hall-and-gold-avenue-profiles-.md) | Auto-player uses the Artisans' Hall and gold-avenue profiles (D-0403, D-0409, E-0068): craftAct plays the desk, avenue weights are policy knobs | accepted | claude | 2026-11-07 |
+| [D-0422](D-0422-balance-a-remove-the-blanket-building-prestige-build-the-pre.md) | Balance A: remove the blanket building Prestige, build the Prestige ladder, keep the Library staffed (D-0363, D-0366, D-0367; BT-001, BT-005) | accepted | claude | 2026-11-07 |
+| [D-0423](D-0423-balance-a-morale-gating-from-lv-3-and-a-quest-board-with-a-d.md) | Balance A: Morale gating from Lv 3 and a quest board with a difficulty ladder (BT-002, BT-003) | accepted | claude | 2026-11-07 |
 <!-- index:end -->

@@ -282,6 +282,7 @@ describe('D-0403: a Hall dark at the deal', () => {
     dealCraftWeek(st, []); // the week is dealt while it is dark
     expect(st.craft.requests).toEqual([]);
     expect(st.craft.market).toEqual([]);
+    st.base.prestige.held = 50; // D-0363: a standing base holds no Prestige, so the entry needs a held level to come back on
     r = step(st, { t: 'enable', entry: entry.id });
     expect(r.events.some(e => e.t === 'error')).toBe(false);
     st = r.state;

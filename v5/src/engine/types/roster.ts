@@ -106,7 +106,7 @@ export interface Ticket {
   star: Star;
   level: number;
   text: string;            // the line the reveal never contradicts (D-0304)
-  from: 'inn' | 'quest' | 'market' | 'start';
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige';
   week: number;
 }
 

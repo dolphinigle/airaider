@@ -3,9 +3,9 @@
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
 import { P, choices, newGame, step, xpToNext } from '../engine/index';
-import type { GameState, TallyKey, WeekLog } from '../engine/types';
+import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
-import { HABITS, autoPick, goldReserve, goodsShortWp, setProfile, stallGoldPerWp, wantedGoal } from './policy';
+import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
@@ -59,6 +59,8 @@ interface WeekSeen {
   passed: number;          // checks passed
   errors: number;
   gold: { quest: number; requests: number; craft: number; other: number }; // gold in this week by avenue (BT-009): quest pay, Contracts Office deals, Hall deliveries, the rest (sales, events)
+  size: number;            // BT-003: the board's squad size that week
+  odds: Partial<Record<Difficulty, { win: number; downs: number }>>; // BT-003: the shown odds of each card for the squad a player would send, when the week began
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
 }
 
@@ -128,8 +130,10 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const seen: WeekSeen[] = [], errors: string[] = [];
   let gained: Record<string, number> = {};
   let checks: number[] = [], passed = 0;
+  let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   while (s.history.length < weeks) {
+    if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
     const cs = choices(s), c = autoPick(s, cs);
     if (!c) { stuck = `no choice at week ${s.week} ${s.phase}/${s.screen.name}`; break; }
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
@@ -166,8 +170,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
       const requests = log.contracts?.gold ?? 0, craft = log.crafts?.gold ?? 0;
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
-      seen.push({ gold: { quest: questGold, requests, craft, other: Math.max(0, goldIn - questGold - requests - craft) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
-      checks = []; passed = 0;
+      seen.push({ odds, size: oddsSize, gold: { quest: questGold, requests, craft, other: Math.max(0, goldIn - questGold - requests - craft) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0; odds = {};
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
@@ -259,6 +263,16 @@ function questTable(runs: SeedRun[]): string {
     const qs = runs.flatMap(r => r.weeks.map(w => w.log.quest).filter(q => q?.difficulty === d));
     const by = (o: string): number => qs.filter(q => q!.outcome === o).length;
     out.push(`${d.padEnd(6)} ${String(qs.length).padStart(4)} taken · win ${pct(by('win') / Math.max(1, qs.length))} · retreat ${by('retreat')} · wipe ${by('wipe')} · failed check ${by('failed')}`);
+  }
+  // BT-003: what the board offered, by difficulty (the shown odds for the squad a player would send), not only what was taken
+  for (const [label, from, to] of [['wk 1-10', 0, 10], ['wk 11-25', 10, 25], ['wk 26-40', 25, 40], ['wk 41-80', 40, 80], ['wk 81+', 80, 400]] as [string, number, number][]) {
+    const lines: string[] = [];
+    for (const d of ['easy', 'medium', 'hard'] as Difficulty[]) {
+      const os = runs.flatMap(r => r.weeks.slice(from, to).map(w => w.odds[d]).filter((o): o is { win: number; downs: number } => !!o)), n = Math.max(1, os.length);
+      const share = (lo: number, hi: number): string => pct(os.filter(o => o.win >= lo && o.win < hi).length / n);
+      lines.push(`${d} ${r1(os.reduce((a, o) => a + o.win, 0) / n * 100)}% mean (>=90% ${share(0.9, 2)}, 60-90 ${share(0.6, 0.9)}, 30-60 ${share(0.3, 0.6)}, <30 ${share(0, 0.3)}; downs ${r1(os.reduce((a, o) => a + o.downs, 0) / n)})`);
+    }
+    out.push(`board odds ${label}: ${lines.join(' · ')}`);
   }
   const all = runs.reduce((a, r) => a + r.weeks.length, 0), none = runs.reduce((a, r) => a + r.weeks.filter(w => !w.log.quest).length, 0);
   out.push(`no quest ${none} of ${all} weeks (${pct(none / Math.max(1, all))})`);

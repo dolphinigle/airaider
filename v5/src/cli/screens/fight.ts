@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
 
 import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, power, restOfRun, resting, worthOf } from '../../engine/index';
+import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, oddsText, power, restOfRun, resting, worthOf } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -33,7 +33,7 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
   board: s => s.quest.board.map((q, i) => {
     const squad = squadFor(s, q.id, q.size), e = estimateQuest(s, q, squad), gate = gateChance(s, q, squad);
     const ends = gate < 1 ? ` · passes the checks that end it ${pct(gate)}` : '';
-    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}${ends}; per fight ${e.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`;
+    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}${ends}; per fight ${e.fights.map(f => `${oddsText(f)} ${f.note}`).join(' · ')}`;
   }),
   run: s => {
     const f = nextFight(s);
@@ -41,7 +41,7 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
     const e = f.estimate;
     return [
       `Next fight (node ${f.node + 1}): ${f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}`,
-      `  odds ${pct(e.win)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}`,
+      `  odds ${oddsText(e)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}`,
       `  (command \`retreat <second>\`: this fight plays up to that second, then the squad leaves, D-0326)`,
     ];
   },

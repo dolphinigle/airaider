@@ -81,9 +81,10 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
     <header className="gamebar">
       {stat('Week', String(b.week), `Week ${b.week} · ${s.phase}`, '📅')}
       {stat('Gold', String(b.gold), b.gold < 0 ? 'In debt: wages were paid into debt' : undefined, '🪙')}
-      <button type="button" className="prestige-stat" onClick={onPrestige} disabled={!onPrestige} aria-label="Prestige sources" title="See where Prestige comes from">
+      <button type="button" className="prestige-stat" onClick={onPrestige} disabled={!onPrestige} aria-label="Prestige sources" title={`See where Prestige comes from. Next goal: Prestige ${b.goal.at} (${b.goal.left} to go) pays ${b.goal.reward}.`}>
         {p ? stat('Prestige', `${p.held} · ${p.inUse} used`, undefined, '◆') : stat('Prestige', 'closed', 'Build the Library to open research and Prestige', '◆')}
       </button>
+      {stat('Next goal', `◆${b.goal.at}: ${b.goal.reward}`, `${b.goal.left} Prestige to go. Reaching a goal pays once; Prestige is held, not spent.`, '🎯')}
       {stat('Morale', r1(b.morale), 'Average Morale of the mercs', '🙂')}
       {stat('Terror', b.terror == null ? '–' : r1(b.terror), b.terror == null ? 'No captives' : 'Average Terror of the captives', '⛓️')}
       {stat('Level cap', `Lv ${b.levelCap}`, 'The lowest level Morale supports', '⤒')}

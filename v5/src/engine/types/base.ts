@@ -63,6 +63,7 @@ export interface PrestigeState {
   entries: PrestigeEntry[];
   sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
   sources: Record<string, number>; // last count by source ('buildings', 'upgrades', 'relics', 'Library' …), for the bar's tooltip
+  rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
 }
 
 /**
@@ -115,5 +116,5 @@ export type BaseEvent =
   | { t: 'produced'; building: string; good: string; amount: number; text: string }
   | { t: 'consumed'; good: string; amount: number; text: string }
   | { t: 'shortage'; good: string; text: string }
-  | { t: 'prestige'; held: number; inUse: number; text: string }
+  | { t: 'prestige'; held: number; inUse: number; text: string; milestone?: true } // milestone: a ladder rung was paid (D-0367)
   | { t: 'morale'; unit: string; morale: number; level: number; text: string };

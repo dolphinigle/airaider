@@ -6,7 +6,7 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ### BT-001 — Too much Prestige in the early game
 
-**Priority:** high · **Status:** removal agreed; execute in staged opening pass · **Reported:** 2026-11-04
+**Priority:** high · **Status:** DONE in the night pass (D-0422, E-0101): blanket removed, ladder built, Prestige yields offset · **Reported:** 2026-11-04
 
 Designer, verbatim:
 
@@ -22,7 +22,7 @@ Tie source retuning to the revised D-0364 proposal and accepted D-0366 constrain
 
 ### BT-002 — Morale progression should matter earlier
 
-**Priority:** high · **Status:** assigned to fast balance phase after features · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 11 / 18 / 26 / 36; anchors kept · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -32,7 +32,7 @@ Current minimum Morale by level: Lv2 0; Lv3 1; Lv4 1; Lv5 1.5; Lv6 2; Lv7 3; Lv8
 
 ### BT-003 — Quest board is too safe / little difficulty spread
 
-**Priority:** high · **Status:** queued · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101): threat by squad size and difficulty, pay for risk, odds shown as sims · **Reported:** 2026-11-05
 
 Designer, verbatim:
 

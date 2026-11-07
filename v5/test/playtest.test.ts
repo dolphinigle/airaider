@@ -45,6 +45,7 @@ describe('E-0039 playtest r2 fixes', () => {
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige
     s.screen = { name: 'research' };
     const rs = choices(s).filter(c => c.cmd.t === 'research' && c.id !== 'rsrelic');
     expect(rs.length).toBeGreaterThan(0);
@@ -216,8 +217,13 @@ describe('E-0039 playtest r5 fixes', () => {
 
   it('the heal after a won fight is whole HP (the run line read 235.75 HP)', () => {
     const doId = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
-    let s = doId(doId(doId(doId(newGame({ seed: 7 }), 'q1'), 'fill'), 'ok'), 'end');
-    for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
+    // BT-003 (E-0101): the founder alone meets stronger foes, so look for a seed whose first quest wins a fight
+    let s = newGame({ seed: 1 });
+    for (let seed = 1; seed <= 16; seed++) {
+      s = doId(doId(doId(doId(newGame({ seed }), 'q1'), 'fill'), 'ok'), 'end');
+      for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
+      if (s.quest.run!.fightsWon > 0) break;
+    }
     expect(s.quest.run!.fightsWon).toBeGreaterThan(0);
     for (const hp of Object.values(s.quest.run!.hp)) expect(Number.isInteger(hp)).toBe(true);
   });

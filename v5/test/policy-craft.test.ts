@@ -386,7 +386,7 @@ describe('BT-009: the avenue profiles and the Hall as a goal', () => {
     expect(nodesOf(mk(3), HALL)).toContain('slot0');                 // a backlog
     expect(nodesOf(mk(0, true), HALL)).toContain('slot0');           // a skill the lead Artisan lacks
     const s = mk(3);
-    s.base.buildings[HALL]!.jobs[0]!.workers = [];                   // the slot is empty: no second one yet
+    for (const m of s.roster.mercs) for (const k of ['Smithing', 'Tailoring', 'Crafting'] as Skill[]) delete m.skills[k]; // nobody can fill the slot (the wanted staffing, never the Jobs as they stand): no second one yet
     expect(nodesOf(s, HALL)).not.toContain('slot0');
     HABITS.maxArtisans = 1;
     expect(nodesOf(mk(3), HALL)).not.toContain('slot0');
@@ -395,6 +395,8 @@ describe('BT-009: the avenue profiles and the Hall as a goal', () => {
 
 describe('E-0068 / BT-009: the auto-player plays the Hall end to end', () => {
   it('researches and builds the Hall, staffs an Artisan and delivers crafts', () => {
+    const blanket = P.prestige.perBuilding;
+    P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 300 stays backed
     let s = newGame({ seed: 3 });
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 300;
@@ -418,6 +420,7 @@ describe('E-0068 / BT-009: the auto-player plays the Hall end to end', () => {
     expect(builtAt).toBeGreaterThan(0);
     expect(staffed).toBe(true);
     expect(s.history.reduce((a, h) => a + (h.crafts?.crafts ?? 0), 0)).toBeGreaterThan(0);
+    P.prestige.perBuilding = blanket;
   });
 
   it('the bench profiles: quest never builds the Hall or the Office; craft builds the Hall; gold by avenue adds up', () => {
